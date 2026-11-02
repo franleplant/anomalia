@@ -164,11 +164,15 @@ El libro es para lectores humanos. Todo lo de esta lista se corrige siempre, sin
 ### 6.1 Puntuación
 - **Raya (—) fuera del diálogo**: prohibida. Nada de incisos ni aposiciones con raya en la narración. Para incisos: comas, paréntesis (con moderación) o una frase aparte.
 - La raya se usa **solo** para marcar diálogo, según la norma tipográfica española:
-  > —No era plomo —dijo Lucía—. Era otra cosa.
+  > —Esto lo soldó alguien con apuro —dijo Lucía—. Mirá las juntas.
 - **Punto y coma y dos puntos** sí; **puntos suspensivos**, casi nunca en narración.
+- **Comillas**: latinas « » en primer nivel, inglesas “ ” dentro de ellas. Nunca comillas rectas. Títulos de libros, diarios y barcos en cursiva; palabras extranjeras no adaptadas (alemán, inglés) en cursiva.
+- **Puntos suspensivos**: siempre el carácter …, nunca tres puntos.
 - Nada de signos de exclamación en la narración.
 
 ### 6.2 Construcciones
+En boca de un personaje, el contraste negado y las otras construcciones de esta lista se toleran de vez en cuando, porque la gente habla así; en la narración, nunca.
+
 - **Contraste negado** ("No es X, es Y"; "No se trataba de X, sino de Y"; "Más que X, era Y"; "No X. Y."): prohibido como cierre de párrafo y como recurso para hacer un punto. Si hace falta afirmar algo, se afirma directamente.
   - Mal: *No era miedo lo que sentía. Era algo más antiguo.*
   - Bien: *Le temblaban las manos y no quiso mirarlas.*
@@ -193,7 +197,10 @@ Se buscan y se reemplazan siempre:
 - *a pesar de todo*, *después de todo*, *por primera vez en mucho tiempo*
 - Metáforas de luz contra sombra para el bien y el mal.
 
-### 6.4 Prueba final de cada capítulo
+### 6.4 Verificación automática
+`python3 herramientas/lint.py ARCHIVO` revisa mecánicamente esta sección: rayas, comillas, signos, frases vetadas, contraste negado, calcos, posesivo con partes del cuerpo, emociones nombradas, gestos de relleno, repeticiones cercanas, monotonía del largo de oraciones, densidad de adverbios en -mente, extensión. Un capítulo no se cierra con errores de lint. Los avisos se revisan uno por uno: se corrigen o se justifican.
+
+### 6.5 Prueba final de cada capítulo
 Antes de dar por terminado un capítulo, el editor y el lector crítico se preguntan:
 1. ¿Hay alguna frase que suene a resumen, a moraleja o a contratapa? Se borra.
 2. ¿Hay dos párrafos seguidos que empiezan igual o con el mismo ritmo? Se varía.
