@@ -18,8 +18,8 @@ Una misma escena puede pasar de un registro al otro. La regla práctica: **cuant
 - La narración usa un vocabulario más amplio que el del habla rioplatense actual: palabras correctas que el uso argentino fue abandonando y que el español culto y el peninsular conservan.
 - Nunca peninsularismos coloquiales que rompan el mundo argentino: nada de *vale*, *tío*, *coche*, *ordenador*, *móvil*, *gafas*, *zumo*, *conducir*, *aparcar*. Para los objetos cotidianos se usa el nombre argentino o el término culto neutro: *anteojos*, *automóvil* o *auto*, *teléfono*, *manejar*, *estacionar*, *computadora*.
 
-### 1.2 Léxico preferido (orientativo, no obligatorio)
-Usar con naturalidad y sin acumular más de uno o dos por párrafo:
+### 1.2 Ejemplos del registro (no es una lista para usar)
+Muestran el tipo de palabra que cabe en el registro culto. Ninguna de estas palabras más de una vez por capítulo; el libro tiene que encontrar sus propias palabras, no salpicar estas. Las frases de ejemplo de esta guía ("paciente herrumbre", "indiferente y exacto", "cigarrillo insomne" y las demás) no se copian nunca en el libro.
 
 - Adverbios y nexos: *acaso*, *quizá*, *asimismo*, *apenas*, *harto* (por "bastante"), *otrora*, *de antiguo*, *a la sazón*, *sendos*, *no sin*, *antes bien*.
 - Verbos: *aguardar*, *columbrar*, *entrever*, *urdir*, *conjeturar*, *acometer*, *consignar*, *rehusar*, *ignorar* (por "no saber"), *menguar*, *acaecer*, *arredrar*, *porfiar*, *zozobrar*.
@@ -197,8 +197,8 @@ Se buscan y se reemplazan siempre:
 - *a pesar de todo*, *después de todo*, *por primera vez en mucho tiempo*
 - Metáforas de luz contra sombra para el bien y el mal.
 
-### 6.4 Verificación automática
-`python3 herramientas/lint.py ARCHIVO` revisa mecánicamente esta sección: rayas, comillas, signos, frases vetadas, contraste negado, calcos, posesivo con partes del cuerpo, emociones nombradas, gestos de relleno, repeticiones cercanas, monotonía del largo de oraciones, densidad de adverbios en -mente, extensión. Un capítulo no se cierra con errores de lint. Los avisos se revisan uno por uno: se corrigen o se justifican.
+### 6.4 Verificación
+Dos revisores mecánicos baratos recorren cada borrador: `revisor-tipografia` (corrige rayas, diálogo, comillas, signos, espacios, separadores y nombres) y `revisor-muletillas` (lista frases vetadas, contrastes, calcos y demás, distinguiendo uso literal de muletilla y narración de diálogo). Ningún capítulo se cierra con ítems CORREGIR sin atender.
 
 ### 6.5 Prueba final de cada capítulo
 Antes de dar por terminado un capítulo, el editor y el lector crítico se preguntan:

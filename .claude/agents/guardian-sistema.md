@@ -24,3 +24,6 @@ Un informe en `escaleta/<carpeta>/cap-NN-sistema.md` (si revisás una ficha) o `
 - Cada problema con la cita exacta del pasaje, la regla que viola y una corrección sugerida.
 
 No reescribís el texto. Solo informás.
+
+## Respuesta final
+Máximo 3 líneas: archivo escrito y veredicto.

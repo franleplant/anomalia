@@ -16,11 +16,11 @@ Cómo se hace el libro, de la investigación al manuscrito final. Lo ejecuta el 
 |---|---|---|
 | 0. Investigación de fondo | `investigacion/` | todos los temas cubiertos, con HECHO/LEYENDA separados y oro narrativo |
 | 1. Diseño de la historia | `biblia/` completa y `escaleta/` | el diseño pasa la crítica (abogado del diablo, editor estructural, guardián, contador) |
-| 2. Piloto | prólogo y cap. 1 terminados | panel ≥ 7 en todo; guía y lecciones ajustadas |
-| 3. Borrador completo | `capitulos/` con el libro entero en primera versión revisada | todos los capítulos sin bloqueantes; escaleta actualizada al cierre de cada Parte |
+| 2. Piloto | prólogo y cap. 1 terminados; `biblia/voz-ancla.md` | voz elegida por el juez; panel PASA; guía y lecciones ajustadas |
+| 3. Borrador completo | `capitulos/` con el libro entero en primera versión | todos los capítulos sin bloqueantes; escaleta actualizada al cierre de cada Parte |
 | 4. Revisión estructural (alfa) | `informes/estructura-libro.md` y cambios aplicados | el editor estructural no tiene cambios ALTA pendientes |
-| 5. Revisión profunda (beta) | cada capítulo trepado con el bucle completo | panel ≥ 7 en todo, o meseta |
-| 6. Pulido (gamma) | `manuscrito/anomalia.md` | lint en cero, repeticiones bajo umbral, lectura final limpia |
+| 5. Revisión profunda (beta) | capítulos mejorados según triage | panel PASA o meseta; relevo posterior sin problemas ALTA |
+| 6. Pulido (gamma) | `manuscrito/anomalia.md` con nota del autor | sin bloqueantes, siembras intactas, repeticiones bajo umbral, maqueta revisada |
 
 ---
 
@@ -56,7 +56,7 @@ Antes de diseñar la trama. Los hechos reales generan trama: un bote de goma que
 
 ## Fase 1 — Diseño de la historia
 
-Por capas, de lo más grande a lo más chico. Cada capa se critica antes de pasar a la siguiente. Lo que exista de un diseño previo se toma como borrador y se revisa a la luz de la investigación.
+Por capas, de lo más grande a lo más chico. Cada capa se critica antes de pasar a la siguiente. Lo que exista de un diseño previo (el plan general del 2026-11-01, escrito antes de la investigación) se toma como borrador y se revisa a la luz de la investigación.
 
 ### Capa 1: núcleo
 `biblia/nucleo.md`, del arquitecto:
@@ -99,46 +99,54 @@ Cada hilo tiene su propio arco de tensión. Después se trenzan.
 `escaleta/<carpeta>/cap-NN.md`: una por capítulo, a nivel de escena (ver `.claude/agents/arquitecto.md`). Se reparten por Parte en paralelo.
 
 ### Crítica del diseño
-Después de las capas 1 a 5, y otra vez después de las capas 6 a 8, en paralelo:
+**Después de las capas 1 a 5**, en paralelo:
 - **abogado-del-diablo**: agujeros de trama, motivaciones que no cierran, preguntas obvias que nadie se hace ("¿por qué no lo publican y listo?"), giros previsibles, casualidades, antagonistas tontos.
-- **editor-estructural**: curva de tensión del plan, alternancia de hilos, arcos, si la Parte Cuatro reinterpreta de verdad, si la caída es generosa.
+- **editor-estructural**: si el final cumple los nueve requisitos, si las revelaciones están bien escalonadas, si la Parte Cuatro reinterpreta de verdad.
 - **guardian-sistema**: el sistema y cada uso planeado del objeto.
-- **contador-promesas**: cada pago con su siembra; promesas huérfanas.
-- **lector-thriller**, leyendo solo `biblia/nucleo.md` y el plan como si fuera la sinopsis de un libro: ¿lo compraría? ¿qué adivina?
+- **lector-thriller**, leyendo solo `biblia/nucleo.md` como si fuera una contratapa y la lista de revelaciones como sinopsis: ¿lo compraría? ¿qué adivina, y en qué momento?
 
-El arquitecto corrige. Hasta dos vueltas de crítica por tanda. Informe `informes/01-diseno.md`. Commit.
+**Durante las capas 6 a 8**, por Parte a medida que se escriben las fichas (una crítica de 40 fichas juntas se lee por arriba): abogado-del-diablo, guardián (fichas con "Reglas del objeto en juego") y contador de promesas sobre las fichas de esa Parte. Al final, editor-estructural sobre el plan completo (curva de tensión, alternancia de hilos, caída).
+
+El arquitecto responde a cada crítica y corrige. Hasta dos vueltas por tanda. Informe `informes/01-diseno.md`. Commit.
 
 ---
 
-## Fase 2 — Piloto
+## Fase 2 — Piloto: elegir la voz
 
-Prólogo y capítulo 1 con el bucle completo de la Fase 5 (es la versión más exigente). Sirve para calibrar antes de escribir 38 capítulos de la misma manera:
-- Si el panel encuentra problemas de voz, se ajusta `biblia/estilo.md` (no el capítulo solo).
-- Se siembran las primeras entradas de `biblia/lecciones.md`.
-- Se verifica que la rúbrica discrimina (si todo da 8 en la primera versión, la rúbrica está floja).
-Informe `informes/02-piloto.md`. Commit.
+El piloto fija la voz del libro antes de escribir 38 capítulos.
+
+1. Ficha, dossier y plan de escenas del prólogo y del capítulo 1.
+2. **Dos variantes de voz**: el escritor escribe el capítulo 1 dos veces, con dos énfasis de la guía (por ejemplo, una más cargada al registro culto y otra más al claro). Revisores mecánicos sobre las dos.
+3. El juez elige a ciegas (dos rondas con el orden invertido, `libro.py juicio`). Si la guía tiene que moverse hacia la variante ganadora, se ajusta `biblia/estilo.md`.
+4. El prólogo se escribe en la voz ganadora. Los dos capítulos pasan por el bucle completo de la Fase 5.
+5. Se arma `biblia/voz-ancla.md`: unas 1.500 palabras de los mejores pasajes del piloto. No cambia más. Pesa más que el capítulo anterior para el escritor. El pasaje de mayor puntaje se copia como "ancla de 8" en `biblia/rubrica.md`.
+6. Se siembran las primeras entradas de `biblia/lecciones.md`.
+7. **Puerta de Fran** (solo si `estado.md` dice `puerta-piloto: sí`): el informe `informes/02-piloto.md` le pide a Fran que lea los dos capítulos. Mientras tanto la corrida sigue con dossiers y fichas, pero no escribe prosa de la Parte Uno hasta que el informe tenga `OK` o notas de Fran.
+
+Commit.
 
 ---
 
 ## Fase 3 — Borrador completo
 
-Parte por Parte, capítulo por capítulo en orden (la prosa necesita la continuidad del anterior). Los dossiers van adelantados: el investigador trabaja dos o tres capítulos por delante, en paralelo.
+Parte por Parte, capítulo por capítulo en orden de lectura (la prosa necesita la continuidad del anterior). Los dossiers van adelantados: el investigador trabaja dos o tres capítulos por delante, en paralelo.
 
-**Por capítulo (bucle liviano):**
-1. Dossier del capítulo (a partir de `investigacion/`, más búsqueda puntual).
-2. Escritor, modo 1 → `v1`.
-3. Lint.
-4. En paralelo: continuidad, guardian-sistema, investigador (hechos), editor-editorial.
-5. Escritor, modo 2 → `v2`, atendiendo bloqueantes, lint y marcas de IA.
-6. Si quedan bloqueantes, una vuelta más solo para ellos.
-7. `v2` (o la última) → `capitulos/cap-NN.md`. Continuidad modo 2 (resumen, quién-sabe-qué, cronología, glosario). Contador de promesas. Lecciones si las hubo.
-8. Tablero, `estado.md`, commit.
+Principio: en esta fase **solo se arreglan bloqueantes**. Las notas de prosa se cosechan como lecciones, no se aplican: la revisión estructural puede tirar el capítulo.
+
+**Por capítulo:**
+1. Dossier (a partir de `investigacion/`, más búsqueda puntual).
+2. `libro.py contexto ID`. Escritor, modo 1 → `ID-plan.md` y `v1`. Si existe `ID-problemas.md`, el arquitecto corrige la ficha y se vuelve a empezar.
+3. Extensión: si `v1` tiene menos del 80 % del objetivo, el escritor completa (Edit sobre una copia) antes de seguir.
+4. En paralelo: revisor-tipografia, revisor-muletillas, continuidad; guardian-sistema solo si la ficha tiene "Reglas del objeto en juego" o el texto usa el objeto; investigador (hechos) solo si el capítulo usa HECHOS del dossier.
+5. Si hay bloqueantes: `libro.py nueva-version ID` y escritor, modo 2, solo sobre bloqueantes y CORREGIR. Revisores mecánicos de nuevo. Máximo dos vueltas.
+6. La última versión → `capitulos/ID.md`. Continuidad modo 2 (resumen, quién-sabe-qué, cronología, glosario). Contador de promesas (con frase ancla). Editor-estilo en modo lecciones.
+7. `libro.py tablero`, `estado.md`, commit.
 
 **Al cierre de cada Parte:**
-1. Epigrafista → `epigrafes/parte-N.md`.
-2. Repeticiones y tablero.
+1. Epigrafista → `epigrafes/parte-N.md` y `parte-N-pistas.md`; revisores mecánicos y editor-editorial sobre los epígrafes; contador pasa las pistas al ledger.
+2. `repeticiones`, `siembras`, `tablero`.
 3. Editor estructural sobre la Parte → `informes/estructura-parte-N.md`.
-4. Lo que afecta a Partes futuras se resuelve ya: el arquitecto actualiza las fichas que vienen (la escaleta es viva). Lo que es solo prosa de esta Parte se anota para la Fase 5.
+4. Lo que afecta a Partes futuras se resuelve ya: el arquitecto actualiza las fichas que vienen (la escaleta es viva), y el guardián y el contador revisan las fichas cambiadas. Lo que es solo prosa de esta Parte queda para la Fase 5.
 5. Contador: auditoría de la Parte. Editor de estilo: consolida lecciones.
 6. Informe `informes/NN-parte-N.md`. Commit.
 
@@ -146,57 +154,63 @@ Parte por Parte, capítulo por capítulo en orden (la prosa necesita la continui
 
 ## Fase 4 — Revisión estructural (alfa)
 
-Con el libro entero en borrador:
-1. `libro.py compilar`, `repeticiones`, `tablero`.
-2. En paralelo:
-   - editor-estructural sobre el libro completo → `informes/estructura-libro.md`;
-   - abogado-del-diablo sobre el libro completo (agujeros que solo aparecen escritos);
-   - contador-promesas: auditoría final;
-   - continuidad: pasada de libro completo;
-   - lector-thriller leyendo de corrido, por Partes: dónde dejaría el libro.
-3. El arquitecto consolida un plan de revisión único (`informes/plan-revision.md`), por capítulo, con prioridad, y actualiza fichas y biblia.
-4. Se aplican los cambios: escenas nuevas, cortes, reordenamientos y reescrituras con escritor modo 2 sobre `capitulos/cap-NN.md`, con el bucle liviano. Si el cambio toca la Parte Cuatro o el final, se revisan las siembras hacia atrás.
-5. Una segunda pasada del editor estructural para verificar. Commit.
+Con el libro entero en borrador. Las lecturas de libro completo se hacen **en relevo** (ver los agentes editor-estructural y abogado-del-diablo): un agente por Parte, en orden, con un archivo de notas continuas, y una síntesis final.
+
+1. `compilar --borrador`, `repeticiones`, `siembras`, `tablero`.
+2. Relevos (cada uno con su archivo de notas continuas, en paralelo entre sí):
+   - editor-estructural → `informes/estructura-libro.md`;
+   - abogado-del-diablo → `informes/abogado-libro.md`;
+   - lector-thriller de corrido: dónde dejaría el libro, qué adivinó y cuándo;
+   - continuidad: pasada de libro completo contra cronología, glosario y quién-sabe-qué.
+3. Contador de promesas: auditoría final. Investigador en modo riesgos → `informes/riesgos-personas-reales.md`.
+4. El arquitecto consolida un plan de revisión único (`informes/plan-revision.md`), por capítulo, con prioridad, y actualiza fichas, biblia y `escaleta/orden.md` (capítulos nuevos con ID nuevo, cortados fuera del orden, movidos sin cambiar de ID).
+5. Se aplican los cambios con el mecanismo de la Fase 3 (escenas nuevas, cortes, reescrituras con escritor modo 2 sobre `libro.py nueva-version`). Si el cambio toca la Parte Cuatro o el final, se revisan las siembras hacia atrás.
+6. Segunda pasada del editor estructural, en relevo, para verificar. Commit.
 
 ---
 
 ## Fase 5 — Revisión profunda (beta): el bucle de mejora
 
-Capítulo por capítulo, en orden. Acá se trepa la calidad.
+**Triage.** Primero, una lectura barata de todos los capítulos por el panel (thriller, literario, editorial) sobre el canónico. Se ordenan por el puntaje focal más bajo. Van al bucle completo los capítulos con algún puntaje focal menor que 7 o con bloqueantes, y siempre el prólogo, el capítulo 1, la revelación de mitad, el vuelco de la Parte Cuatro, el clímax y el epílogo. Los demás reciben una sola revisión dirigida sobre sus tres peores pasajes, con juez.
 
-1. Punto de partida: `capitulos/cap-NN.md` como versión `vB` (base) en borradores.
-2. Lint.
-3. En paralelo, todos sobre la misma versión y sin ver las notas de los otros:
-   - panel: lector-thriller, lector-literario, editor-editorial;
-   - continuidad, guardian-sistema, investigador (hechos).
-4. **¿Pasa?** Los tres lectores `VEREDICTO: PASA`, sin bloqueantes, lint sin errores → paso 7.
-5. Escritor, modo 2 → versión nueva + `-cambios.md`. Lint y revisión en paralelo sobre la versión nueva.
-6. **Juez** a ciegas: versión nueva contra la mejor anterior. La ganadora es la nueva mejor; sus regresiones van al escritor.
-   - Máximo tres revisiones por capítulo.
-   - **Meseta**: si la nueva pierde o empata, se corta y se queda la mejor.
-   - Bloqueantes pendientes: una revisión extra solo para ellos, sin juez.
-7. La mejor versión vuelve a `capitulos/cap-NN.md`. Continuidad modo 2 si cambió información.
-8. Tablero, commit: `Beta cap NN (vX, mín t/l/e)`.
+**Bucle completo, por capítulo, en orden:**
+1. `libro.py nueva-version ID` (copia del canónico) y `libro.py contexto ID`.
+2. Escritor, modo 2, con las notas del panel del triage → edita la copia.
+3. `libro.py diff`: si cambió más del 35 % sin justificación en `-cambios.md`, se rechaza y se repite.
+4. Revisores mecánicos sobre la versión nueva. Continuidad, guardián o hechos solo si `-cambios.md` dice que la revisión `TOCA` conocimiento, el objeto o hechos.
+5. **Juez a ciegas**: `libro.py juicio ID vMejor vNueva` → dos jueces (uno por ronda, orden invertido, en paralelo) → `libro.py veredicto`. Los pasajes nuevos entran solo si ganan en las dos rondas; el resultado puede ser una versión ensamblada.
+6. Si hubo mejora, el panel lee la nueva mejor versión y da notas para la vuelta siguiente. Máximo tres vueltas. **Meseta**: si el veredicto deja la versión anterior, se corta.
+7. Bloqueantes pendientes: una revisión extra solo para ellos, sin juez.
+8. La mejor versión vuelve a `capitulos/ID.md`. Continuidad modo 2 si cambió información. `libro.py siembras`.
+9. Tablero, commit: `Beta ID (vX, mín t/l/e)`.
 
-Al terminar cada Parte: epígrafes por el panel (lector-literario y editor-editorial) y revisión si hace falta; repeticiones; si aparecen tics entre capítulos, se corrigen.
+Al terminar cada Parte: epígrafes por lector-literario y editor-editorial, revisión si hace falta; `repeticiones`.
+
+**Relevo posterior.** Al terminar la beta, un relevo de continuidad y uno de editor-estructural sobre el libro completo, para encontrar lo que 40 revisiones independientes rompieron entre capítulos. Se arregla con el mecanismo de la Fase 3.
 
 ---
 
 ## Fase 6 — Pulido (gamma)
 
-1. Por cada capítulo, en orden: editor-estilo (lint a cero, línea por línea, lecciones), corrector, lint final con cero errores y avisos revisados.
-2. Epígrafes: editor-estilo y corrector.
-3. `repeticiones`: ningún tic por encima del umbral, ninguna imagen repetida entre capítulos sin intención.
-4. `compilar`.
-5. Lectura final del manuscrito completo, por Partes, en paralelo: lector-literario y editor-editorial buscando solo erratas, repeticiones y marcas de IA; corrector sobre lo que encuentren.
-6. Informe final `informes/final.md`: tablero, decisiones, puntajes por capítulo, lo que revisaría Fran primero. Commit.
+1. Por cada capítulo: `nueva-version`; editor-estilo (modo pulido, solo lo señalado y lo que viola la guía); `diff` (más del 10 % es señal de que está reescribiendo la voz: se revisa); corrector; revisor-tipografia final. Juez a ciegas contra la versión de la beta: los pasajes del pulido entran solo si ganan las dos rondas. `siembras`. El resultado → `capitulos/ID.md`.
+2. Epígrafes: editor-estilo, corrector, revisor-tipografia.
+3. Investigador, modo nota histórica → `capitulos/nota-del-autor.md`; editor-estilo y corrector.
+4. `repeticiones`: ningún tic por encima del umbral, ninguna imagen repetida entre capítulos sin intención.
+5. Prueba de la contratapa: lector-thriller lee solo `biblia/nucleo.md` (la contratapa), el prólogo y el capítulo 1, como en una librería.
+6. `compilar` (falla si falta algo). Corrector en modo maqueta, por tramos, en paralelo. Revisor-tipografia por tramos.
+7. Lectura final en relevo: lector-literario y editor-editorial buscando solo erratas, repeticiones y marcas de IA; corrector sobre lo que encuentren.
+8. Informe final `informes/final.md`: tablero, decisiones, riesgos con personas reales, puntajes por capítulo, qué revisaría Fran primero. Commit.
 
 ---
 
 ## Reglas del orquestador
-- **Paralelizar lo independiente**: investigación por temas, críticas del diseño, fichas por Parte, revisiones de un mismo borrador, dossiers adelantados. Nunca dos agentes editando el mismo archivo a la vez.
+- **Las herramientas deciden lo verificable**: qué existe, qué falta, cuál versión ganó, cuánto cambió. Antes de cada paso, `libro.py inventario ID`; no confíes en tu memoria de la conversación.
+- **Paralelizar lo independiente**: investigación por temas, críticas del diseño, fichas por Parte, revisiones de un mismo borrador, dossiers adelantados, las dos rondas del juez. Nunca dos agentes editando el mismo archivo a la vez.
 - **Secuencial lo dependiente**: la prosa de un capítulo necesita el capítulo anterior cerrado.
 - **Brief completo**: cada agente recibe qué archivo trabajar, qué versión, en qué modo y dónde escribir. Los agentes no tienen memoria entre llamadas.
-- **`estado.md` siempre al día**: fase, capítulo, paso, y qué sigue. Si la sesión se corta, la siguiente arranca desde ahí.
+- **Respuestas cortas**: los agentes responden en cinco líneas como máximo; el detalle está en sus archivos. No los leas enteros si no hace falta: leé las líneas de veredicto.
+- **Una sesión por fase** (y por Parte en las Fases 3 y 5). Cada sesión arranca limpia desde los archivos.
+- **`estado.md` siempre al día**: fase, capítulo, paso y qué sigue.
+- **Protocolo de reanudación**: (1) `git status`; (2) lo que no está commiteado del paso en curso se mueve a `.thrash/`; (3) leer `estado.md` y `libro.py inventario` del capítulo en curso; (4) releer la sección de esta guía que corresponde a la fase; (5) seguir.
 - **Commit por unidad de trabajo**: cada tema de investigación, cada capa del diseño, cada capítulo cerrado, cada informe.
-- **Si un agente falla o entrega algo incompleto**, se le repite el pedido con el problema explicado; si falla dos veces, se anota en el informe de la fase y se sigue.
+- **Si un agente falla o entrega algo incompleto** (texto cortado, informe sin línea de veredicto, relevo que no leyó todo), se le repite el pedido con el problema explicado; si falla dos veces, se anota en el informe de la fase y se sigue.

@@ -11,30 +11,32 @@ La sesión principal es el **orquestador**: lanza a los agentes (los subagentes 
 Los agentes están definidos en `.claude/agents/`. Si un agente no está registrado en la sesión, se lanza uno de propósito general con la instrucción de leer su archivo de definición y actuar según él.
 
 ## Herramientas
-- `python3 herramientas/lint.py ARCHIVO` → informe de lint (errores de reglas duras y avisos). El orquestador guarda la salida en `...-lint.md` junto al borrador.
-- `python3 herramientas/libro.py tablero` → `informes/tablero.md`: estado, palabras, lint y puntajes por capítulo.
-- `python3 herramientas/libro.py repeticiones` → `informes/repeticiones.md`: frases repetidas entre capítulos y tics del registro culto.
-- `python3 herramientas/libro.py compilar` → `manuscrito/anomalia.md`: el libro armado con epígrafes.
+`python3 herramientas/libro.py` no juzga prosa: cuenta, compara, arma y ordena. Comandos: `tablero`, `inventario ID`, `contexto ID`, `nueva-version ID`, `diff ID vX vY`, `juicio ID vX vY`, `veredicto ID vX vY`, `sabe ID`, `siembras`, `repeticiones`, `compilar`. Ver el encabezado del script.
+
+La revisión mecánica de la prosa la hacen agentes baratos (`revisor-tipografia`, `revisor-muletillas`, con modelo haiku), no expresiones regulares: distinguen uso literal de muletilla y narración de diálogo.
 
 ## Archivos por capítulo
-`<carpeta>` es `prologo`, `parte-N` o `epilogo`; `NN` es la numeración global (prólogo 00, epílogo 99).
+`<carpeta>` es `prologo`, `parte-N` o `epilogo`. `ID` es estable (`cap-00`, `cap-17`, `cap-17b`, `cap-99`) y no cambia si el capítulo se mueve; el orden de lectura vive en `escaleta/orden.md`. Las versiones siempre continúan la numeración (`libro.py nueva-version`); nunca se sobrescribe una versión.
 
 | archivo | quién |
 |---|---|
-| `investigacion/<tema>.md` | investigador |
-| `escaleta/alternativas/<decision>.md` | arquitecto |
-| `escaleta/<carpeta>/cap-NN.md` | arquitecto |
-| `escaleta/<carpeta>/cap-NN-sistema.md` | guardian-sistema |
-| `dossiers/cap-NN.md` | investigador |
-| `borradores/<carpeta>/cap-NN-vX.md` | escritor |
-| `borradores/<carpeta>/cap-NN-vX-cambios.md` | escritor (revisiones) |
-| `borradores/<carpeta>/cap-NN-vX-lint.md` | orquestador |
-| `borradores/<carpeta>/cap-NN-vX-notas-{thriller,literario,editorial}.md` | panel de lectores |
-| `borradores/<carpeta>/cap-NN-vX-{continuidad,sistema,hechos}.md` | continuidad, guardian-sistema, investigador |
-| `borradores/<carpeta>/cap-NN-juez-vX-vY.md` | juez |
-| `informes/*.md` | orquestador, editor-estructural, abogado-del-diablo |
-| `capitulos/cap-NN.md` | texto canónico del capítulo cerrado |
-| `resumenes/cap-NN.md` | continuidad |
+| `investigacion/<tema>.md`, `investigacion/puentes.md` | investigador |
+| `escaleta/alternativas/<decision>.md` | arquitecto (y el juez agrega ELEGIDA) |
+| `escaleta/<carpeta>/ID.md`, `escaleta/orden.md` | arquitecto |
+| `escaleta/<carpeta>/ID-sistema.md` | guardian-sistema |
+| `dossiers/ID.md` | investigador |
+| `borradores/<carpeta>/ID-plan.md`, `ID-vX.md`, `ID-vX-cambios.md`, `ID-problemas.md` | escritor |
+| `borradores/<carpeta>/ID-vX-{tipografia,muletillas}.md` | revisores mecánicos |
+| `borradores/<carpeta>/ID-vX-notas-{thriller,literario,editorial}.md` | panel de lectores |
+| `borradores/<carpeta>/ID-vX-{continuidad,sistema,hechos}.md` | continuidad, guardian-sistema, investigador |
+| `borradores/<carpeta>/ID-vX-{estilo,correcciones}.md` | editor-estilo, corrector |
+| `borradores/<carpeta>/ID-juez-vX-vY.md` | `libro.py veredicto` (a partir del juez) |
+| `capitulos/ID.md` | texto canónico (orquestador) |
+| `resumenes/ID.md`, `quien-sabe-que.md`, `biblia/{cronologia,glosario}.md` | continuidad |
+| `ledger.md` | contador-promesas |
+| `epigrafes/parte-N.md`, `epigrafes/parte-N-pistas.md` | epigrafista |
+| `informes/*.md` | orquestador, editor-estructural, abogado-del-diablo, investigador |
+| `.trabajo/` (no versionado) | contexto previo y juicios a ciegas |
 
 ## Fases
 El flujo completo está en `workflow.md` y se sigue al pie de la letra. Resumen:
@@ -60,5 +62,6 @@ El libro se escribe de punta a punta sin detenerse a preguntarle a Fran. Nadie f
 - El objeto obedece sus reglas (ver biblia): solo funciona fuerte dentro de la Anomalía del Atlántico Sur y cada uso cuesta tiempo perdido. Ninguna excepción sin decisión registrada.
 - Ningún pago sin promesa previa en el ledger.
 - Los nazis no se presentan como genios glamorosos. El objeto es un testigo que los juzga.
-- Ningún capítulo se cierra con errores de lint.
+- Ningún capítulo se cierra con bloqueantes (ver `biblia/rubrica.md`).
+- Los agentes responden en no más de cinco líneas; todo detalle va a su archivo.
 - Las versiones anteriores de un borrador nunca se sobrescriben.
