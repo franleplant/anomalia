@@ -77,7 +77,7 @@ No tiene.
 - **P-002** (progreso) Alguien está mirando: el sedán gris de Neuquén en la huella, la llave con dos vueltas y la planilla escuadrada. (La patente anotada en cap-07 se paga acá.) Las dos vueltas son la firma de Ibarra, dejada a propósito: vuelven en cap-15, en la puerta de Melipal, y Lucía las lee como Pedro le enseñó.
 - **P-090** (progreso previo a la siembra de cap-29, visibilidad 1): la planilla mide también cuánto aguanta una mano (columna "sostenido", en lápiz, y la prueba que se corta a 1 min 38 s). En cap-29 Lucía la pasa en limpio; es la siembra del relevo (`revelaciones.md` §6).
 - **P-018** (progreso previo, visibilidad 1; siembra de RV-05, el sobre): Pedro da demasiados datos cuando le preguntan qué hacía en Bariloche de uniforme.
-- **Sin ID** (siembra de cap-13): el gesto de las manos en cueva contra el viento, visto desde adentro. En cap-13 Pedro lo verá desde afuera.
+- **Sin ID** (siembra de cap-13 y de cap-22): la tos corta de Javier sin los años, que vuelve en cap-13 dicha de frente, con una cara (P-100); y el gesto de las manos en cueva contra el viento, visto desde adentro, que el lector ata al cigarrillo de Brandt (cap-00) y que vuelve del otro lado recién en cap-22, por los ojos de Brandt (pedido en `decisiones/parte-2.md`, R-26). Cap-13 no muestra las manos.
 
 ## Promesas que paga
 Ninguna. (P-011 se pagó en cap-08; aquí la astilla cambia de manos, sin pago.)

@@ -57,7 +57,7 @@ Lucía Etchart; mayo de 2026.
 6. Gastón y las servilletas: la mancha que camina, los dos lóbulos, la línea "de treinta y dos mil", que "la dibujamos nosotros". Mar del Plata más adentro que Bariloche. Él le pide que deje de culparlo; ella calla; él se ofende en serio y se va.
 7. El estuche del cronómetro, para darle cuerda; el papel doblado en el forro, que está ahí desde 2004. Esta vez lo desdobla. La ficha de Raúl, horas y fechas de 1997, y "en Constituyentes, la mitad". Lucía la copia a la planilla, con su letra al lado de la de él.
 8. **Escena 3.** El hombre de guantes en la góndola, después junto al auto. "Se procede a recuperar el elemento." Ella aprieta la astilla en el bolsillo.
-9. Él se saca el guante con los dientes y le agarra la muñeca desnuda. Ella pide que la mano deje de tirar; la mano queda quieta y agarrada. Él no puede retirarla ni seguir tirando. Se miran. Ella se quiebra y suelta.
+9. Él se saca el guante con los dientes y le agarra la muñeca desnuda. Ella pide que la mano deje de tirar; la mano queda quieta y agarrada. Él no puede retirarla ni seguir tirando. Se miran. Ella se quiebra y suelta: los dedos se le abren dentro del bolsillo y la astilla cae al fondo, en el pañuelo (R17: la ausencia empieza sin la mano encima).
 10. **La ausencia compartida** (un instante adentro): una muchacha rapada, de frente esta vez, en un cuarto frío con nieve sucia en una ventana alta, dice nombres y números. Vuelven a la vez: 24 minutos cada uno, el cronómetro de ella y el reloj del supermercado. "¿Quién es la femenina?" Él huye. El guante en el asfalto.
 11. Ella anota en el ticket: hora, "contacto piel al soltar: entra; ve lo mismo; 24 min c/u". Guarda el guante.
 12. **Escena 4.** En la cabaña, al alba: la cifra primero. Decide Mar del Plata, donde el campo es más hondo que acá; Pedro maneja. Gancho: la decisión.
@@ -86,7 +86,7 @@ No tiene.
 
 ## Promesas que siembra
 - **P-027** (siembra) Ibarra no vuelve a sacarse los guantes: el guante que se saca con los dientes, la única vez que se le ve la mano; el guante en el asfalto.
-- **P-079** (siembra) El guante de Ibarra: Lucía lo guarda y se lo muestra a Pedro, que lo mira un rato largo (el cuero gastado en la palma). Pago en la Parte Tres o Cuatro, donde lo fije el ledger (cap-23, Pedro frente a los guantes de cuero del portón; o cap-30); eco en cap-34.
+- **P-079** (siembra) El guante de Ibarra: Lucía lo guarda y se lo muestra a Pedro, que lo mira un rato largo (el cuero gastado en la palma). Progreso en cap-23 (Pedro frente a los guantes de cuero del portón); pago en cap-30 (Pedro reconoce el cuero al timón), como lo fija el ledger; eco en cap-34.
 - **P-028** (siembra) La cadena al soltar: los dos entran juntos y ven lo mismo, 24 minutos cada uno.
 - **P-035** (siembra) Dos lóbulos; el africano se ahonda: la servilleta de Gastón.
 - **P-053** (siembra) Caroline y su abuelo: la Fundación Pfister, por boca de Kreimer.

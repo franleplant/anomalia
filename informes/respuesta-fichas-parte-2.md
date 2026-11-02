@@ -1,223 +1,127 @@
-# Respuesta a las críticas de las fichas de la Parte Dos (cap-08 a cap-15)
+# Respuesta a las críticas de las fichas de la Parte Dos, vuelta 3 (cap-08 a cap-15)
 
-Arquitecto. Responde a `informes/estructura-fichas-parte-2.md` (editor estructural: 7 ALTA, 10 MEDIA, 6 BAJA) y a `informes/critica-continuidad-fichas-parte-2.md` (continuidad: 1 GRAVE, 4 AJUSTA, 8 NOTAS). Cada punto dice si quedó **corregido** (y dónde) o **rechazado** (y por qué), con lo que agrega y lo que saca.
+Arquitecto. Responde a `informes/estructura-fichas-parte-2.md` (editor estructural: 2 ALTA, 4 MEDIA, 5 BAJA) y a `informes/critica-continuidad-fichas-parte-2.md` (continuidad: 1 GRAVE, 6 AJUSTA, 6 NOTAS), las dos sobre las fichas que dejaron R-19 a R-25. Cada punto dice si quedó **corregido** (y dónde) o **rechazado** (y por qué), con lo que agrega y lo que saca.
 
-Archivos corregidos: `escaleta/parte-2/cap-08.md` a `cap-15.md` y `decisiones/parte-2.md`. En `decisiones/parte-2.md` hay filas nuevas (R-1 a R-18) y las filas viejas quedan marcadas como revisadas. Hay también pedidos reescritos (7 y 12) y pedidos nuevos (18 a 26). Lo que toca a la biblia, al ledger, al plan o a fichas de otras Partes va como pedido, porque en este paso escribo solo en mi carpeta.
+Archivos corregidos: `escaleta/parte-2/cap-09.md`, `cap-10.md`, `cap-11.md`, `cap-12.md`, `cap-13.md`, `cap-14.md`, `cap-15.md` y `decisiones/parte-2.md`. En `decisiones/parte-2.md` entran las filas R-26 a R-32, y las filas viejas que cambian quedan marcadas. Hay pedidos nuevos (34 a 45). Los pedidos 27 y 28 se completan y el 29 se reemplaza. Lo que toca a la biblia, al ledger, al plan o a fichas de otras Partes va como pedido, porque en este paso escribo solo en mi carpeta.
 
 **Balance.**
 
 Lo que se agrega:
-- una mentira de Lucía ante la ley (una línea de acta);
-- una cuenta antes de medir y un resto de dos minutos;
-- una llamada de Lucía a su madre;
-- un palmo de auto y un paso atrás de Hollis;
-- una línea de marea;
-- dos líneas de separación en la guardia;
-- una frase de Olaciregui mirando una ventana;
-- dos palabras en otra tinta;
-- una pregunta de Lucía a Nadia;
-- una decisión sobre qué vigila la Custodia (el teléfono de Pedro, entero), que explica a la vez tres cosas que hoy no tenían causa: el robo, la frase de la vereda y la carta.
+- una línea de Pedro en la vereda: cree que vigilan el edificio;
+- una prueba de dos o tres segundos antes de que Lucía suelte en la barranca (unas 80 palabras);
+- un intento fallido de Lucía de ir a Huemul (unas 300 palabras, que salen de las fotos del manuscrito);
+- un deseo de Malena frente a Iriarte, sin palabras de más;
+- una visita de Lucía a su madre, en una línea.
 
 Lo que se saca:
-- la orientación de las sillas y la lancha durante el té;
-- "Ana Levín" de la página;
-- la memoria colgada del cuello;
-- el correo de Nadia del viernes;
-- un hallazgo casual (la nota de Raúl);
-- un reconocimiento de manos que llegaba antes de tiempo;
-- una ausencia en Tomás;
-- una cifra repetida (el blindaje).
+- el fósforo de la visión de Pedro;
+- la manera en que redondeaba Lucía como mecanismo del error;
+- una razón falsa para que Pedro sostenga el péndulo;
+- "mi ahijada escribe muy bien" en la vereda;
+- las manos juntas sobre la astilla durante las ausencias;
+- la marcha atrás hacia el vacío;
+- tres frases repetidas ("con una exactitud de más").
 
-No entran personajes ni escenas nuevas. La Parte sigue en 41.500 palabras: dentro de cada capítulo se mueven palabras entre escenas (cap-10, cap-12, cap-13, cap-15) y ninguna extensión total cambia.
-
----
-
-## 1. Continuidad (`informes/critica-continuidad-fichas-parte-2.md`)
-
-### GRAVE
-
-**G-1. La carta de Tomás sigue la versión vieja de cap-06.** Corregido como propone continuidad.
-- **cap-14:** la carta del 3 de mayo es «una línea y una posdata» (escena 1). En la escena 3 Tomás relee la línea y la posdata, y no las toca. Abajo, con la birome y no con la pluma de mayo, agrega «Venga sola.». Después escribe el sobre con remitente.
-- El "por miedo" pasa a: en mayo no sabía de quién tenía que cuidarse ella, y ahora sabe que la física anda con un marino del que el visitante pregunta por el apellido.
-- En la ficha de cap-14 también cambian el Objetivo, la decisión, el beat 10, Recordatorios («sale con dos palabras más, en otra tinta»), Exposición y Promesas (P-076, progreso).
-- **cap-15, escena 3 y beat 7:** una línea con pluma, «Venga sola.» con birome y la posdata. Lucía ve que la fecha es de hace un mes y que la segunda línea se agregó después. Para ella es "otra de un loco", y el lector lo lee al revés.
-- **`decisiones/parte-2.md`:** la fila vieja queda marcada como revisada, y la reemplaza R-1.
-- **Qué agrega:** un gesto (la birome). **Qué saca:** un "sola" sin motivo.
-
-### AJUSTA
-
-**A-1. La mano de Javier.** Corregido. Cap-08 (escena 1 y beat 2) dice ahora «la tapó con la punta del pañuelo, puso la mano encima sin tocarla y dijo "Nicht ansehen"».
-
-**A-2. La caja de lata en dos lugares (= BAJA-1).** Corregido. Pistas de cap-11 dice: «la caja está en el ropero de Javier desde cap-07 y en este capítulo nadie la abre».
-
-**A-3. El guante de Ibarra sin pago.** Corregido con la opción (a).
-- En cap-10, escena 4, Pedro mira el guante un rato largo (el cuero gastado en la palma) antes de devolvérselo a Lucía.
-- La siembra queda como **P-079** en Promesas de cap-10.
-- El pedido 7 a la Parte Tres está reescrito: en cap-23, frente a los guantes del portón, Pedro piensa en ese guante sin nombrar a nadie (vis. 2).
-- Si la Parte Tres no lo toma, queda el eco de cap-34 y cap-10 no cambia.
-- **Qué cuesta:** una frase en cap-23.
-
-**A-4. La memoria del video, siembra sin pago.** Corregido con la segunda opción.
-- En cap-12, Lucía guarda la memoria entre las hojas de la planilla, sin el gesto del cuello.
-- Pido dar de baja P-080 (pedido 20).
-- Rechazo pedir un pago en cap-35 o cap-37: la caída ya tiene sus objetos, y agregar uno de otra Parte para pagar un gesto cuesta más que quitar el gesto.
-
-### NOTAS
-
-- **N-1. Edades.** Corregido. Pedro tiene 64 años en cap-09 (POV y Respiro) y en cap-13 (Emoción y necesidad 4). Para `personajes.md` va el pedido 26.
-- **N-2. La puesta del sol en el Brazo.** Corregido. El 31 de mayo es hacia las 18:20 y la salida, hacia las 09:05. Los dos datos quedan a confirmar en la necesidad 3 de cap-14.
-- **N-3. El domingo 24.** Corregido.
-  - Cap-12, escena 4: fuera de página, se quedan el domingo en Necochea; Lucía pasa el día al teléfono con su madre y con la comisaría, a la noche dice "seguimos" y salen el lunes al alba.
-  - Cap-13, escena 1: Pedro lo dice en una línea.
-- **N-4. Olaciregui y R15.** Corregido junto con ALTA-5. Olaciregui tiene los ojos en la taza o en Tomás durante todo el té. Ya no hay silla orientada en página, así que el gesto queda como control del testigo y no como pista de la inspección.
-- **N-5. Javier tocaba la astilla el 18 de julio.** Va a la biblia como pedido 22 (HS-07). En cap-13 queda una nota para el escritor: el piso de R2 cobró segundos que Zubiría no notó, y la página no lo muestra.
-- **N-6. P-027.** Corregido en cap-10 («no vuelve a sacarse los guantes»). La descripción del ledger va en el pedido 20.
-- **N-7. PF-15.** Corregido. Cap-08, cap-09 y cap-13 usan la misma redacción («lo que muestra lo pone quien lo toca o el lugar»), y cada ficha dice qué mitad sostiene.
-- **N-8.** Nada que hacer.
-
-**Promesas.** P-079 está en cap-10. P-080 se pide dar de baja. P-081 está en cap-11 (reemplaza al "sin ID" de la cuota). P-018 queda como progreso previo en cap-08 y cap-09. P-076 progresa en cap-14 y cap-15.
+Ninguna corrección suma escenas ni personajes, y la extensión total sigue en 41.500 palabras.
 
 ---
 
-## 2. Editor estructural (`informes/estructura-fichas-parte-2.md`)
+## Editor estructural
 
-### ALTA
+**ALTA-1 (cap-11: qué piensa Pedro en la vereda). Corregido con la variante (b); rechazo la (a).**
+- **Qué cambió.** En el gancho, Pedro piensa, en una línea, que a Lucía la ven desde la calle: la ventana con luz a toda hora, una mujer que trabaja sin cenar, una cara que salió en todos los portales. Mira la vereda de enfrente y los autos estacionados (cap-11, Resultado de la escena 3 y beat 12). No piensa en su teléfono ni en Malena. Con eso tienen causa los dos gestos de cap-12: le avisa a Malena del museo y deja que Lucía use su teléfono.
+- **Qué sale.** "mi ahijada escribe muy bien" sale de la vereda, y la fila de R-18 en cap-11 queda solo con "Una fuente." (pedido 43 para `relaciones.md`). También sale "un nombre que Pedro no le dio por teléfono".
+- **El mensaje del domingo, con motivo.** Malena avisa que viene con la cámara, y Pedro le contesta «Sin cámara. Se queda unos días alguien en casa: Lucía, la del Centro.». Lo escribe para proteger a Lucía, y es el mensaje que la expone (beat 7).
+- **Pistas y subtexto.** En Pistas aparece la vigilancia del teléfono, con visibilidad 1. La nota del subtexto le dice al escritor que el lector tiene las piezas y Pedro no, y que cap-20 («Me siguen.») corrige su lectura.
+- **Por qué rechazo la (a).** Agrega una pista falsa a `revelaciones.md`, una semana de sospecha de un padre contra su hija que la Parte Dos no tiene páginas para sostener (Pedro y Malena solo se cruzan en el museo) y una corrección a cap-20. Cap-20 ya tiene su propio desarme de Malena (P-084, el dato del lote salió del padrino). Cuesta más de lo que arregla. (R-30.)
 
-**ALTA-1. El comisario pide la muestra.** Corregido como se propone.
-- Cap-10, escena 1, beat 2: «¿Y la muestra?» «Era de un particular. Se la devolví.» Lucía no da el nombre. El comisario lo anota y no la revisa, porque la orden es sobre el lugar.
-- La decisión de la escena pasa de callar a mentir, y es la primera mentira de Lucía ante la ley, firmada en un acta. El Objetivo y la Pregunta moral se ajustan.
-- Por qué la Custodia no insiste: pedido 18 a `facciones.md` §6.2, que coincide con lo que §1.5 ya dice del segundo allanamiento.
-- Una necesidad nueva (7) para el dossier.
-- **Agrega** unas 100 palabras, que salen de la escena 2.
+**ALTA-2 (cap-13: el fósforo resuelve RV-02). Corregido con la variante principal.**
+- **La visión nueva.** Pedro ve, a la luz del farol, la cara de un muchacho de dieciocho que lo mira de frente, muy cerca, y oye la tos corta de cap-09, ahora dicha hacia él. Reconoce la tos y no la cara. No hay manos, ni fósforo, ni nada que ate los ojos a Brandt (beat 8, Pistas con un límite para el escritor, Revelación, Recordatorios).
+- **El gancho no cambia.**
+- **La simetría no se pierde: se muda.** El otro lado del fósforo se paga en cap-22. Ahí Lucía, por los ojos de Brandt, ve las manos en cueva, el fósforo y arriba la misma cara que Pedro le describió en la guardia (pedido 37, que responde también a continuidad A-2).
+- **Registro.** En cap-09, las manos en cueva quedan como siembra de ese pago. RV-02 suma la cara con visibilidad 2 (pedido 38). P-100 se redacta de nuevo (pedido 39). (R-26.)
+- **Lo que se agrega:** nada. **Lo que se saca:** un detalle.
 
-**ALTA-2. Lo que sabe Olaciregui lo sabe solo quien vigila.** Corregido con la opción sugerida.
-- Cap-11, escena 3 y beat 11: mirando la ventana iluminada, «Saludala a Lucía, que no se olvide de comer.»
-- Beat 9: Pedro no dice por teléfono dónde está ella.
-- La decisión pasa a «no preguntarle cómo sabe dónde está ella». El gancho gana que la ventana es ahora un blanco.
-- Para el escritor: Valeria sigue el teléfono de Pedro (R-11).
+**MEDIA-1 (PF-04: el redondeo). Corregido de otra manera, con la NOTA 1 de continuidad; rechazo el mecanismo propuesto.**
+- **Por qué no redondea el esperado.** Que Lucía lleve 21,55 a 21 no es redondear, es hacer trampa, y una física no lo hace (continuidad tiene razón). El editor mismo mostró que el 25 redondo no produce el error.
+- **Las cifras quedan honestas en las dos fichas.** El esperado es 18,8 y 21,5. Los restos son de un minuto y medio y de dos y veinte con su 25, y de unos dos y unos tres con 25 min 40 s. Crecen con las dos cifras.
+- **La pista falsa pasa a ser de causa, no de cuenta.** Lucía tiene dos puntos, los dos en la costa (mar con escollera, mar abierto), y ninguno tierra adentro, así que lee "más mar, más resto". Cap-19 la desarma con el punto que le falta, en Capilla.
+- **El 25 de cap-09 sigue siendo su número**, pero ya no es el mecanismo del error.
+- **Dónde.** Cap-12 (escena 1, beat 1, Pistas, R8) y cap-13 (escena 2, beat 3, Pistas, Reglas). El pedido 36 reemplaza los pedidos 23, 24 y 29. (R-27.)
 
-**ALTA-3. El error de Lucía sale de un dato verdadero.** Corregido. Las cuentas cierran con `sistema.md` §6: por la profundidad sola serían 25/1,33 ≈ 19 y 25/1,16 ≈ 21,5, y la vigilia de una astilla con uso semanal da el resto.
-- **cap-10:** Gastón escribe en las servilletas el número de campo de cada punto de la costa.
-- **cap-12, escena 1:** antes de medir, la cuenta da «MdP ≈ 19»; la medición da 17 min 20 s. Lucía anota «más hondo: confirma. Y algo más: ¿el mar?».
-- **cap-13, escena 2:** la cuenta da unos 21 y la medición 19 min 10 s. Es más caro que Mar del Plata, y eso lo explica el campo, pero el resto sigue ahí, otra vez junto al mar. La hipótesis se tuerce y se sostiene.
-- **Una corrección al informe:** el resto de la caleta no es menor que el de Mar del Plata, es parecido (unos dos minutos en los dos lugares). Lo que tuerce la hipótesis es el número crudo, y lo que la sostiene es el resto.
-- **Pedidos:** 23, para PF-04, la columna «qué lee Lucía» y la fila del blindaje, y 24, para cap-19, que ya dice casi esto: solo le falta la cuenta del esperado en Capilla, ~17,5.
-- **Agrega** dos líneas de planilla por capítulo.
+**MEDIA-2 (cap-12: el péndulo y R2). Corregido con la variante (b).**
+- Lucía va a hacerlo ella. Pedro ya tiene la mano en la astilla: «Yo tengo tiempo de sobra.». Ella acaba de pagar once minutos y cede con el cronómetro, diciendo la cuenta en voz alta.
+- Sale la razón falsa ("no puede mirar desde adentro"), y la alternativa descartada se corrige en `decisiones/parte-2.md`.
+- No elijo la (a) porque cambiaría la cifra del video y tres pedidos. (R-28.)
 
-**ALTA-4. Hollis tiene una razón para no tocar.** Corregido, con una mecánica distinta de la propuesta.
-- El informe hace que el auto se asiente «mientras Pedro todavía sostiene», y eso rompe R5: lo aquietado no se mueve.
-- En cap-13 el crujido llega después de que Pedro suelta. El auto ya está apoyado en la piedra y nadie lo sostiene. Hollis abre la puerta del acompañante para sacar lo que ella tiene en la mano, el auto se corre un palmo hacia el borde con él colgado de la puerta, Hollis suelta y da un paso atrás. Dos personas que no parpadean y un auto que hace un minuto se paró donde no se para: no toca más.
-- La escena 4 lo recoge: Lucía encuentra la puerta abierta, y el auto está un palmo más afuera, lo que hace más difícil sacarlo.
-- Lo que Hollis le cuenta a Caroline va como pedido 19.
-- **Agrega** unas 100 palabras a la escena 3, que salen de la escena 4.
+**MEDIA-3 (EG-2: la prueba antes de soltar). Corregido, con un ajuste a la mecánica.**
+- **Por qué no "afloja la atención".** Por R2, aflojar la atención ya es empezar la ausencia, así que la prueba no puede ser esa.
+- **La prueba que queda.** Sin sacar la mano, Lucía deja de pedir quietud (R3: cambia el pedido, no corta la atención) y mira el auto y el cronómetro: dos o tres segundos, y el auto no se mueve. Recién entonces pide ver y saca la mano.
+- La nota para el escritor deja de hablar del costo y pasa a hablar de lo que ella observó. La línea de la planilla de la guardia queda como su registro.
+- Son unas 80 palabras dentro de la escena (beat 7, Secuencia). (R-29.)
 
-**ALTA-5. Sacar del té la clave de RV-07.** Corregido como se propone.
-- En cap-14, la página no dice hacia dónde mira cada silla.
-- Durante el té no suena ninguna lancha: el ruido de abajo es el bote del vecino, ya presentado en la escena 1.
-- Los buzos quedan el lunes, leídos como "la Custodia busca algo en el Brazo" (RV-03, P-025).
-- El subtexto de Olaciregui para el escritor: pregunta por Freire porque Pedro fue su chofer en 1996 y conoce el camino.
-- El mapa de RV-07 en `revelaciones.md` no contaba con las sillas en cap-14 (la pista de cap-14 es "¿Se acuerda de algo?", vis. 3), así que no hace falta pedido.
-- La fila de la pista de vis. 1 de `decisiones/parte-2.md` queda marcada como revisada (R-2).
+**MEDIA-4 (cap-15: PF-08 tiene que mover a Lucía). Corregido.**
+- Lucía arma el viaje a Huemul con la astilla, que es su método de la caleta. No hay excursiones en junio, y el lanchero que conoce Facundo no la lleva; el dossier fija el obstáculo (nueva necesidad 6).
+- La carta de Tomás llega mientras espera otra respuesta, y la descarta también porque no dice Huemul.
+- El video le da "la piedra de Huemul" en Capilla, y su respuesta a Nadia es el primer paso del plan que la isla le cerró (escena 3, beats 7, 8 y 12, decisión de la escena 4, Pistas).
+- Las fotos del manuscrito bajan a una línea, y la extensión no cambia. (R-31; pedido 45.)
 
-**ALTA-6. La nota de Raúl es una decisión.** Corregido como se propone.
-- Cap-10, Ubicación y escena 2: Lucía sabe desde 2004 que el papel está doblado en el forro del estuche, lo ve cada vez que le da cuerda y nunca lo desdobló.
-- Esa noche, con las servilletas sobre la mesa, lo saca y lo lee.
-- Beat 7: lo copia a la planilla con su letra al lado de la de él.
-- La decisión de la escena suma «leer la nota que evitó veintidós años», y R-07 gana su primer acto.
+**BAJA-1 (geometría de EG-2). Corregido.**
+- Hollis abre la puerta de Pedro, del lado de la huella, y estira el brazo por encima de él.
+- Hollis ya estaba al lado del auto. Vuelve a la pick-up, da la vuelta en el ensanche de la curva (por donde los pasó) y arranca cuesta arriba. Pedro suelta cuando la pick-up arranca, no cuando desaparece, y todo cabe en el minuto y medio.
+- El auto sale hacia adelante, en primera.
+- Lucía cierra la puerta del conductor.
+- La necesidad 6 suma la maniobra. (R-29.)
 
-**ALTA-7. La persecución, sabida, y la bajada, elegida.** Corregido como se propone.
-- **Cap-13, escena 1:** Lucía le lee a Pedro la patente (la de Necochea) y quiere salir de la ruta. Pedro decide seguir a la vista: «A la vista no hacen nada.» Es un error de oficial con razón propia.
-- **Escena 2:** pleamar hacia las 10:00 y bajamar hacia las 16:30, a confirmar (necesidad 2, con instrucción de avisar si no da). La playa exterior se alcanza por la huella solo con la bajante, y la próxima con luz es mañana, con la pick-up en la meseta toda la noche. Pedro baja contra su manía.
-- **Agrega** unas 80 palabras, a cuenta de la escena 4.
+**BAJA-2 (cap-12, el museo). Corregido con las dos medidas, sin sumar palabras.**
+- Iriarte da tres datos.
+- Malena quiere de él la fuente de la frase del U-530, él se la niega, y ella le desarma los dieciséis para cobrársela.
+- La escena baja a 1.900 palabras y la llamada de Susana sube a 900. (R-32.)
 
-### MEDIA
+**BAJA-3 (la exactitud de más, tres veces). Corregido.**
+- La exactitud queda para Pedro (cap-09).
+- Tomás le pasa la mano a la gata a contrapelo hasta que la gata se baja (cap-14, beat 7 y Emoción).
+- Lucía pela las papas gruesas, mal, y Facundo le saca el cuchillo (cap-15, Emoción).
 
-**MEDIA-1. Pedro reconoce el lugar, no las manos.** Corregido. Cap-08, beat 11: «San Antonio Este, julio del 45. Esto es lo del recibo.»
+**BAJA-4 (cap-15: ¿vio a su madre?). Corregido.** Lo vio una vez, el sábado 30, en el garaje vacío, y desde el martes no le dice dónde está. La ironía es buscada y la vianda se la hace notar (Ubicación, escena 1, R-04).
 
-**MEDIA-2. Una escena de medición.** Corregido de otra manera.
-- No fundo las escenas 1 y 2 de cap-12. Con ALTA-3 y MEDIA-3, la escena 1 deja de ser solo un número: tiene la cuenta del campo, el resto, la vereda que cuenta Pedro y la llamada a Susana, que es la causa del hecho irreversible de la Parte. Fundirla con el cesio metía en 2.400 palabras patrón, llamada, cesio, péndulo, video y decisión.
-- Lo que sí acepto: el blindaje cobra **11 minutos** (unos segundos de atención sobre una fuente chica), así que ya no repite la cifra del patrón.
-- La escena 1 baja a 800 palabras y la 3 sube a 2.200, para MEDIA-7.
-- Siguen tres ausencias en el capítulo. En la Parte que se llama Reglas me parece un precio aceptable, ahora que cada una prueba una cosa distinta (lugar, blindaje, inercia).
-- La fila de `sistema.md` §6 va en el pedido 23.
-
-**MEDIA-3. El robo de los cuadernos tiene causa en página.** Corregido como se propone, con una decisión que cubre también BAJA-6.
-- Cap-12, escena 1: Lucía llama a Susana desde el teléfono de Pedro (cree que el escuchado es el suyo) para preguntarle por los cuadernos y por "la mitad". La noche del sábado los roban.
-- Escena 4: Lucía se acuerda de la llamada y no la nombra.
-- La culpa compartida de R-04 gana objeto: Lucía preguntó y Susana guardaba los cuadernos.
-- **Decisión de base (R-11):** Valeria sigue el teléfono de Pedro entero (llamadas, mensajes y ubicación) desde cap-04. `facciones.md` ya le da «la capacidad de rastrear teléfonos». Esa sola decisión explica el robo, el «que no se olvide de comer» de ALTA-2 y lo que pasa con la foto de la carta (BAJA-6). Va como pedido 21.
-- **Qué agrega:** unas 120 palabras.
-
-**MEDIA-4. Una decisión de Lucía antes del gancho, y un sobre menos.** Corregido como se propone.
-- En cap-15 sale el correo de Nadia del viernes. A las dos llega un solo correo, de tres líneas, con el video.
-- A las tres Lucía contesta: «¿Cuánto tiempo exactamente? ¿Quién lo vio volver?».
-- El gancho sigue siendo pregunta (la de ella, y detrás la del lector).
-- Pedido 25 a cap-17.
-
-**MEDIA-5. La posdata.** Corregido con (a).
-- En cap-15 Lucía lee la posdata, se detiene (es su síntoma, escrito por un desconocido) y elige no ponerla al lado de la planilla. El lector la ve elegir.
-- El beat 10 la vuelve a mostrar doblándola.
-- PF-07 queda con vis. 2. Cap-19 la paga sin cambios, con un agregado en el pedido 24: Lucía sabe que ya la había leído.
-
-**MEDIA-6. Lucía no lee la lista entera.** Corregido.
-- La página de cap-11 da tres entradas: "es shraib mit", "El chico guardó la astilla" (con la causa en boca de Rosa) y "Nicht ansehen".
-- "Ana Levín, Breslau" no se nombra en la Parte Dos y queda en las fotocopias.
-- El chasquido (PF-13) se mantiene, como algo que Javier hace esa tarde y Rosa comenta.
-- La cuenta en castellano de Rosa (pedido de la Parte Cuatro) sigue.
-
-**MEDIA-7. Necochea, un deseo propio de Lucía.** Corregido, con otro objeto.
-- Ni un pedazo de bote ni metal de submarino le dan a Lucía algo que pueda medir con lo que tiene.
-- Lo que sí tiene es la caja larga que vio en su ausencia de cap-08. El museo anuncia "un cajón de los submarinos, hallado en la costa en 1945", y ella va con la cinta métrica.
-- No es la caja: es de otra guerra (necesidad 4).
-- Le da peso al hallazgo del hotel («la única caja era falsa; nadie busca una caja») y hace eco de "Wer einen Mann sucht, sucht keine Kiste".
-- No adelanto la decisión de la caleta: Necochea ya queda en el camino.
-
-**MEDIA-8. La separación se decide en página.** Corregido, con otra mecánica.
-- Que Malena llegue a la guardia antes de las cuatro no es posible (Mar del Plata está a unos 900 km).
-- En cap-13, escena 5, antes de la una, en dos líneas de Pedro: llamó a Malena y ella viene mañana. Lucía vuelve a Bariloche por su madre y por la causa. Él le da las llaves, y la astilla sigue con ella.
-- El gancho de las cuatro no cambia. Cap-15 y R-01 lo recogen.
-
-**MEDIA-9. La suspensión y el viaje.** Corregido.
-- La suspensión no le prohíbe salir de la ciudad: la obliga a fijar domicilio y presentarse cuando la citen. Es una línea del papel en cap-10 (escena 1 y beat 4).
-- La necesidad 2 pide al dossier que confirme o avise.
-- Rechazo convertirlo en una falta que la Parte Tres cobre: sería una consecuencia que ninguna Parte necesita.
-
-**MEDIA-10. Dependencia de la Parte Uno.** Resuelta. Cap-04 ya tiene la línea de Rosa («Está agitado desde ayer… desde que usted le preguntó por ese capitán»), y cap-11, beat 3, la repite en boca de Rosa al mostrar la entrada.
-
-### BAJA
-
-**BAJA-1.** Corregido; es A-2.
-
-**BAJA-2. R5 resuelve por primera vez en cap-10.** Corregido.
-- En cap-10, Reglas: «Resuelve por primera vez un conflicto: la mano deja de tirar y él no puede sacar la astilla; lo que termina el ataque es el terror de Ibarra».
-- En cap-13: «resuelve por segunda vez, y por primera vez algo grande».
-- `plan-general.md` §5 va en el pedido 23.
-
-**BAJA-3. "Hice ruido", hacia la tele, y una sola pérdida de minutos de Tomás.** Corregido.
-- Olaciregui comenta lo que salió en la tele y cierra con la frase.
-- La pérdida de minutos queda solo en la escena 3 (los buzos). En la escena 1 se ven los relojes atrasados, sin ausencia.
-
-**BAJA-4. Las dos vueltas de llave.** Corregido como mensaje.
-- Cap-09: «No es descuido. Quieren que sepamos.»
-- Cap-15: Lucía las lee como Pedro le enseñó.
-
-**BAJA-5. Por qué se quedan en la cabaña.** Corregido en cap-09, escena 3 y beat 11: «Si nos mudamos, nos siguen a la otra. Acá conozco las puertas.»
-
-**BAJA-6. La foto del sobre en el teléfono de Pedro.** Decidido: la Custodia la lee (R-11).
-- El 5 de junio tiene el remitente de Tomás.
-- Pedido 21 a la Parte Tres, con una sugerencia: Olaciregui no toca a Tomás (controla testigos, no los mata) y hace vigilar la casa para ver quién llega. Es lo que ya hacen la lancha de cap-16 y «la Custodia los ve salir» de cap-22.
-- Si la Parte Tres tiene otra causa, este dato queda como refuerzo.
-- La mesa de entradas del CAB (1.19) queda así en cap-15: la carta llega al grupo y Gastón la recibe en mano. El dossier lo confirma (necesidad 3, con instrucción de avisar).
-
-### Observaciones sin punto propio
-
-- **La ceguera ante Kreimer, cuatro veces.** La dejo como el informe propone, como observación para el escritor. Cap-13 ya cambia la forma (pregunta por Dekker), y cap-15 la convierte en un no. Para MEDIA-3 descarté a propósito una causa que pasaba por Kreimer, para no sumar una quinta.
-- **La pick-up que se deja ver.** Rechazado como cambio. Que Hollis se estacione de culata es su manía, y un contratista extranjero en la Patagonia no tiene por qué saber ocultarse; con R-7 la pick-up ya pesa en una decisión (Lucía la reconoce y Pedro elige no huir).
-- **El epígrafe "H. L."** Lo escribe el epigrafista. Sin "Ana Levín" en cap-11, la inicial vuelve a ser una pista de una sola pieza.
+**BAJA-5 (alinear plan y biblia). Pasa al paso serializado.** Los pedidos 34 y 35 completan el 27 y el 28 con lo de esta vuelta. El pedido 44 corrige `facciones.md` §2.4 ("el auto de Pedro").
 
 ---
 
-## 3. Lecciones de oficio que tomo
+## Continuidad
 
-- Una regla del objeto también vale para la escena que se apura: el crujido de Hollis tenía que llegar cuando nadie sostiene, o rompía R5 en la escena grande.
-- Una sola decisión de base, que la Custodia lee el teléfono de Pedro, le da causa a tres hechos sueltos. Es mejor que tres explicaciones.
+**G-1 (cap-13: las manos sobre la astilla durante las ausencias, contra R17). Corregido.**
+- La astilla va sobre la palma de Lucía, apoyada en la consola.
+- Lucía saca la mano al pedir ver, y su ausencia empieza sin contacto.
+- Cuando a Pedro se le corta la atención, el auto se asienta y, con el golpe, la astilla resbala de la consola al piso: la palma de Pedro queda sin contacto en un segundo. R17 le cobra ese segundo y nada que se note.
+- Lucía vuelve primero y levanta la astilla con el pañuelo antes de tocarlo a él.
+- La imagen pasa a ser las dos manos abiertas a un palmo una de otra y la astilla en el piso, entre los pies.
+- Dónde: beats 6 a 9, Escena grande, Reglas. Para `sistema.md` §6, pedido 35. (R-29.)
+- No acepto la alternativa de pagar las manos juntas con R17, porque la regla las dejaría ausentes hasta que alguien las separara, y no hay nadie.
+
+**A-1 (cap-10, la mano en el bolsillo). Corregido.** En el beat 9, los dedos se le abren dentro del bolsillo y la astilla cae al fondo, en el pañuelo.
+
+**A-2 (P-100 sin pago). Corregido con ALTA-2.** El pago va a cap-22 (pedido 37) y la redacción del ledger cambia (pedido 39). El eco en cap-28 queda a criterio de la Parte Cuatro.
+
+**A-3 (P-101, el acta). Pedido 40** a cap-35: una línea con el acta de mayo. No toca mis fichas: la siembra de cap-10 ya está en página.
+
+**A-4 (P-102, «Hice ruido.»). Pedido 41.**
+- La confirmación va a cap-30 (sugerido) o a cap-26.
+- No saco la línea de cap-14: es la única siembra de M-5 en la Parte, y no cuesta nada.
+
+**A-5 (`sistema.md` sin alinear). Pedido 35.** Reúne lo pendiente: el blindaje en once minutos, el auto que se asienta, la línea de R17, la fila R5 de §8 desde cap-10 y la columna "qué lee Lucía" del pedido 36.
+
+**A-6 (HS-07: la astilla en el bolsillo al firmar). Pedido 42**, que reitera el 22 con la redacción de continuidad.
+
+**N-1 (21,5). Aceptado.** Es la base de la respuesta a MEDIA-1.
+
+**N-2 (puesta del sol). Corregido.** Hacia las 18:05, a confirmar en el dossier (cap-13, Ubicación).
+
+**N-3 (P-095). Corregido** en Promesas que paga de cap-13.
+
+**N-4 (P-079). Corregido** en cap-10: progreso en cap-23 y pago en cap-30.
+
+**N-5 (P-006 y P-010 en cap-11). Corregido.** P-006 sale, con la nota de que va en las fotocopias, y P-010 entra. Pedido 39 para el ledger.
+
+**N-6.** No pide nada.
