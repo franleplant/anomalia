@@ -1,178 +1,84 @@
-# Respuesta a las críticas de las fichas de la Parte Cuatro (cap-24 a cap-30)
+# Respuesta: fichas de la Parte Cuatro, vuelta 3
 
-Arquitecto. Responde a `informes/estructura-fichas-parte-4.md` (editor estructural, 6 ALTA, 8 MEDIA, 4 BAJA) y a `informes/critica-continuidad-fichas-parte-4.md` (continuidad, 1 GRAVE, 7 AJUSTA, 8 NOTAS). Cada punto dice si quedó **corregido** (y dónde) o **rechazado** (y por qué), con lo que agrega y lo que saca.
+Arquitecto de la Parte Cuatro. Responde a `informes/estructura-fichas-parte-4.md` (editor estructural, vuelta 3: 1 ALTA, 4 MEDIA, 3 BAJA) y a `informes/critica-continuidad-fichas-parte-4.md` (continuidad, capa 8, segunda pasada: 1 GRAVE, 5 AJUSTA, 6 NOTAS). Este archivo reemplaza la respuesta de la vuelta 1, que queda en la historia de git; la de la vuelta 2 sigue en `informes/respuesta-fichas-parte-4-2.md`.
 
-Archivos corregidos: `escaleta/parte-4/cap-24.md` a `cap-30.md` y `decisiones/parte-4.md` (filas R-1 a R-10 de la revisión 1; las filas viejas de cap-26, cap-28, cap-29 y cap-30 quedan marcadas como revisadas). Lo que toca a la biblia, al ledger, al plan o a fichas de otras Partes va como pedido en `decisiones/parte-4.md` (pedidos 6 y 7 reescritos; 11 a 13 nuevos), porque en este paso escribo solo en mi carpeta.
+Archivos corregidos: `escaleta/parte-4/cap-24.md` a `cap-30.md`. Decisiones: `decisiones/parte-4.md`, fila "Revisión 3" y pedido 16 (lo que toca a la biblia, al ledger y a la Parte Cinco, porque en este paso escribo solo en mi carpeta).
 
-**Balance.** Lo que se agrega:
-- una llamada al juzgado y su respuesta (cap-30), que es el intento fallido que el plan ya tenía y las fichas no mostraban;
-- tres toques de Wade de vis. 1 (una pick-up que no entra, una pregunta por las boyas, una lancha que sondea), sin escenas nuevas;
-- una estufa armada y una pila sobre una silla en casa de Kreimer;
-- un teléfono prendido en el patio y otro prestado con funda de flores;
-- un teléfono fijo en la casa del vecino.
-
-Lo que se saca:
-- una fecha que existía antes de su causa (el miércoles 22 en el plan de Valeria);
-- un descubrimiento repetido (Pedro aprendía en cap-30 un plan que tenía en un pendrive);
-- una cifra que todos sabían (San Matías);
-- el desarme de PF-05 de una mesa con seis entregas (pasa a cap-31);
-- dos prohibiciones médicas (la coda del cardiólogo y el "contra el cardiólogo");
-- una "primera vez" falsa en cap-24;
-- un té de regalo repetido y una tele sin volumen.
-
-Cap-26 baja de 7.000 a 6.700 palabras; la Parte, de 37.500 a 37.200. No entra ningún personaje nuevo ni ninguna escena nueva. Lo agregado son objetos y llamadas dentro de escenas que ya existían, y cada uno tapa un agujero que la crítica nombró.
+Balance: se acepta todo. Ningún punto agrega escenas ni personajes. Lo que se suma en página son unas 40 palabras en cap-30 (la orden sobre la barcaza), una línea de Tomás en cap-27 ("Le dije que no.") y una línea de Rosa en cap-24 ("Duerme solo."). El resto son correcciones de redacción o líneas para el escritor que no llegan a la página. Lo que más saca es MEDIA-4: un gesto repetido cinco veces queda en tres.
 
 ---
 
-## 1. Editor estructural (`informes/estructura-fichas-parte-4.md`)
+## Editor estructural
 
-### ALTA
+**ALTA-1. La ley contesta la barcaza con una orden que nadie hace cumplir, y el pontón espera disponibilidad, no tiempo.** CORREGIDO.
+- (a) Cap-30, beat 7 y Escena 3 (Conflicto). La secretaria lee, además del acta, la falta de efectivos y el permiso, lo que la jueza ordenó sobre la barcaza: prohibición de cargar y de zarpar hasta el reconocimiento, notificada a la contratista por Prefectura. Pedro, como marino, piensa en quién va a estar de noche en esa playa para hacer cumplir un papel. Para el escritor: Gendarmería está en la ruta y Prefectura no tiene barco en el Brazo. La jueza ya no "queda tonta": cree, ordena y no tiene con qué.
+- (b) El pontón deja de esperar al lago. En cap-28 (Resultado de la Escena 3, beat 12, Exposición 3) y en cap-30 (Escena 3, beat 7) el motivo pasa a ser "el primer día en que Prefectura tiene el pontón y los buzos", como en `facciones.md` §6.2. Sale "por el lago abierto" y sale el pronóstico a diez días.
+- (c) Cap-30, Escena 3: una línea para el escritor. La noche del 22 la Custodia carga contra una orden judicial notificada, y eso es lo que Olaciregui calcula y lo que lo apura en cap-32. Olaciregui sabe que el llamado de Pedro no sirvió porque Prefectura le notifica la prohibición a la contratista ese lunes.
+- También cambian el Objetivo, la Revelación (2) y la Necesidad 9 de cap-30 (cómo se notifica una prohibición de navegar y de dónde salen el pontón y los buzos).
+- Costo: unas 40 palabras en el beat 7. A cambio, la Custodia queda violando una orden, y la caída puede usar esa consecuencia penal o dejarla. Pedido 16(a) para `final.md` §2 y `facciones.md` §6.2, y 16(f) para cap-32.
 
-**ALTA-1. La fecha del 22 nace de la jueza.** Corregido (coincide con G-1 de continuidad).
-- **cap-28.** El plan de Valeria trae el método (la barcaza del "estudio batimétrico", la rampa, las eslingas, el malacate, lo hondo del lago) y la ruta original por la boca de tierra, la huella y el portón hasta la costa donde la barcaza lo recibe. No trae fecha: dice "cuando la galería esté abierta". Lo corregí en el Objetivo, en la escena 1, los beats 5 y 12, la Revelación y la Exposición 1.
-- **La jueza.** Ya no queda tonta. Con ese plan cierra lo que el plan usa: pone la consigna sobre la huella, ordena a Prefectura identificar la barcaza y fija el jueves 23 porque es el primer día en que puede cruzar el pontón (`final.md` §2 sin cambios).
-- **cap-29.** Pedro trae el 23, la consigna y la orden sobre la barcaza, sin el 22. Lucía anota "J 23, 10:00". Los dos creen que la ley llegó a tiempo. El ensayo tiene otro motor: el croquis de la clausura, que es lo que la Custodia hace cuando la acorralan. Así, que pasen la semana sin hacer nada deja de ser una pregunta obvia: es la creencia que cap-30 desarma.
-- **Rechazo** la variante de continuidad en que Lucía deduce en voz alta "tienen hasta el 22": le quitaría al gancho de cap-30 ser la primera vez que el día se dice, que es lo que ALTA-2 necesita.
-- **Qué cuesta.** Tres líneas en cap-28 y una en cap-29. Pedido 11 para `plan-general.md` §2.
+**MEDIA-1. Por qué la Custodia no persigue los papeles, y qué ofrece en el muelle.** CORREGIDO.
+- Cap-26, beat 6: una línea para el escritor, fuera de la página. Olaciregui llega, ve qué falta y decide no buscarla. Los papeles son historia y la Armada puede negarla; el núcleo no. Además, perseguir a una física con Wade cerca deja peor rastro que los papeles. Decide comprarla, y esa compra es la oferta de cap-30.
+- Cap-30, beat 11, Escena 3 y P-049: "con los papeles de 1997" pasa a "con la retractación del informe de 1997, que firma Kreimer", porque la carpeta la tiene Lucía desde el 6. Así coincide con `final.md` §3.
+- Costo: una línea fuera de la página y tres palabras en el beat. Pedido 16(f) para cap-33.
 
-**ALTA-2. La ley falla en página; Olaciregui dice la fecha porque ya no sirve.** Corregido como se propone (cap-30: Objetivo, las tres escenas, beats 4 a 13, Revelación, Exposición 1).
-- **Sábado 18.** Después de ver las lámparas, Pedro llama al juzgado de turno desde el fijo del vecino y declara lo que ve con su nombre. Esa es la decisión de la escena 1, y su costo es volver a ponerse delante de una jueza que ya lo tiene imputable.
-- **Domingo.** La consigna sube y no encuentra a nadie.
-- **Lunes.** La secretaria le lee que la contratista acreditó un estudio batimétrico con permiso de Parques y que el pontón no cruza antes del jueves.
-- **Lo que descubre Pedro.** El cambio de ruta (la playa de la galería en lugar del pie de la huella), no el plan.
-- **El muelle.** «Llamaste a tu jueza. Llamala de nuevo. El pontón sale el jueves.» Después vienen la amenaza y el gancho fijo, que queda igual y ahora es la primera vez que el día se dice.
-- **Extensión.** Sin cambios. La escena 1 sube a 1.800 y la 3 baja a 2.300.
+**MEDIA-2. La ruptura es vergüenza de Lucía, no reproche a Pedro.** CORREGIDO.
+- Cap-25, Emoción: una línea para el escritor sobre el dueño del silencio. Ella no le habla porque él la oyó decir "Lo sabía en mayo", y hablarle es hablar de mayo y de 2003. Las fichas siguientes mantienen ese dueño, y el silencio se rompe en cap-29 cuando ella confiesa. R-01 de cap-25 lo repite.
+- Cap-26, Escena 2 (Resultado): se queda "la persona a la que ella no le habla", con el motivo dicho entre paréntesis. Escena 3 (Costo): "soltar lo único que tenía contra Pedro" pasa a "devolverle a Pedro su firma, lo único que ella podía callar por él".
+- Costo: dos líneas, nada en página. Pedido 16(b) para R-01 en `relaciones.md`.
 
-**ALTA-3. El ahumadero: un rastro que alguien sigue.** Corregido en las tres fichas.
-- **cap-24.** Pedro no saca su teléfono en Los Tilos: traduce con el de Rosa («A ver, mi hijo, en el mío», con la funda de flores, que se suma al respiro de Rosa) y apaga el suyo en la vereda hasta cap-28.
-- **cap-25.** El domingo Lucía le dio el lugar a Dekker desde el teléfono de Gastón, con una condición: los teléfonos apagados desde Bariloche. Él llega con el de la empresa prendido «para que no sospechen». Así su duda (¿desertor o anzuelo?) tiene una prueba que sirve para las dos cosas, y las baterías castigan una falta concreta. Pedro avisa desde el teléfono del remisero.
-- **cap-26, beat 11.** A las cuatro, una pick-up pasa despacio por el desvío, frena en la tranquera y no entra (Hollis sigue la última señal de Dekker; el nombre no se dice). «Siempre a esta hora» pasa a tener causa. Lucía decide levantar la mesa a la mañana, y por eso está en Melipal en cap-29.
-- **Qué cuesta.** Unas 120 palabras repartidas en tres fichas. Resuelve también BAJA-1.
+**MEDIA-3. Cap-27: un motivo para la visita conjunta y un disparador para la pregunta.** CORREGIDO, con la primera opción y un cambio.
+- La despedida "camino del aeropuerto" no sirve sola, porque Villa La Angostura queda del lado opuesto al aeropuerto de Bariloche. El motivo lo pone Tomás: el viernes, después de grabar, le pide a Malena que traiga "a los dos, a la señora y al marino". Estuvieron con él en la galería y quiere decirles él, antes de que el marino se vaya, que al visitante le dijo que no. Lucía es la que tiene auto: trae a Pedro y después lo lleva al aeropuerto para el vuelo de esa tarde (cap-28). Son cien kilómetros sin hablarse.
+- Beat 10: Pedro llega con el bolso del viaje, y Tomás dice una sola línea, "Le dije que no.". Emoción del beat 10: la Carga suma la cifra de cap-26 (las horas que perdió cada hombre y las de deriva que Pedro cerró con la estima).
+- Costo: una línea en página y una para el escritor. La línea de Tomás no repite el "No." de la escena 2: se lo cuenta a los dos testigos de la galería.
 
-**ALTA-4. Wade en la Parte y la pista del cable.** Corregido con tres toques de vis. 1, sin escenas nuevas.
-- (a) La pick-up de cap-26 es la consecuencia de la deserción de Dekker en página.
-- (b) cap-30, escena 2 y beat 5: desde el bote, Pedro ve una lancha de Hollis que pasa líneas de sonda pegada a la playa de la galería y no sobre la fosa de las boyas de la Custodia. Como marino nota la diferencia y no la entiende. Tomás: «Acá es hondo enseguida» (P-065).
-- (c) cap-29, escena 1: Dekker, por el teléfono de Gastón, en un renglón: Caroline le preguntó dónde fondeó la Custodia sus boyas, y no le contestó. Es el fondo de `facciones.md` §6.2, 13-17/7, el engaño que ella descubre.
-- **Rechazo** el correo de los abogados de Wade leído en la mesa de cap-26: carga una escena que ALTA-6 manda aliviar, y la pick-up ya muestra la consecuencia.
-- Pedido 6(k) a cap-32 y pedido 12 a `facciones.md`.
+**MEDIA-4. Repartir el gesto del papel al lado y el de no preguntar.** CORREGIDO.
+- (a) El papel al lado queda en tres lugares: cap-24 (el recibo y la traducción), cap-26 beat 12 (la hoja y la constancia junto a la taza) y el gancho de cap-28. En cap-26, beat 10, la isla de las dunas la encuentra Gastón, que ordenó las fotocopias, y se la pasa a Lucía. En el beat 13 Gastón lee en voz alta la birome verde, y el golpe del tercer nombre llega en su voz. Cambian también PF-09 y R-11.
+- (b) Facundo conserva solo las llaves de cap-25; en cap-26 pone pan sin el "no pregunta". En cap-24, Rosa "pregunta si va a comer". Se quedan el no preguntar de Lucía frente a Kreimer y el de Tomás.
+- Costo: redacción en tres beats. Saca dos apariciones de cada gesto y le da a Gastón dos hechos en la mesa antes de "Sabía que no eras vos".
 
-**ALTA-5. Por qué H-41 está abierta.** Corregido, y lo uso también para resolver MEDIA-3.
-- **La causa.** El domingo Olaciregui le pidió a Kreimer que le devolviera H-41 antes de la extracción, y viene el lunes a tomar el té. En abril Kreimer le dijo «papeles viejos, los quemo yo» y no los quemó (`facciones.md` §6.2). Ahora separa lo que lo compromete (la carpeta de 1997 con la constancia, los cuadernos de Raúl, la copia de 2003) en una pila sobre la silla, al lado de la estufa armada sin fuego, y sale a comprar facturas para la visita.
-- **El hallazgo.** Lucía entiende qué iba adónde mirando la estufa, la pila y la caja. Lo gana porque llegó en esa hora, que es lo que decidió en cap-25.
-- **La llamada.** Kreimer dice: «Ernesto. Vino Lucía. Tiene la caja abierta.» Con eso, «Veinte minutos» deja de ser ambiguo: Olaciregui ya venía y ahora viene antes.
-- **El eco.** El título vuelve: Kreimer iba a hacer "para su destrucción" lo que Javier no hizo.
-- **Qué cuesta.** Unas 100 palabras en la escena 1, que pasa de 2.800 a 2.900.
+**BAJA-1. Cap-24: la médica.** CORREGIDO. Beat 8: Rosa anota en verde "Duerme solo." y no llama a la médica.
 
-**ALTA-6. Aliviar la mesa larga.** Corregido.
-- El desarme de PF-05 para Dekker (R19, R5, «nunca empujó», la inercia) sale de cap-26 y pasa a cap-31, junto a las notas de Richter (pedido 6(j)).
-- La isla de las dunas queda en un gesto: Lucía pone la fotocopia al lado de la entrada y no dice nada.
-- El beat 10 queda con la cortina y la bahía de Vogel.
-- La escena 2 baja de 3.400 a 3.000 palabras, y el capítulo a 6.700. Pedidos 11 y 12 a `plan-general.md` (§1, §2, §5 fila R19) y a `revelaciones.md` §3.
+**BAJA-2. Cap-30: rema Pedro.** CORREGIDO. Beat 5: "con Pedro a los remos y Tomás al timón".
 
-### MEDIA
-
-**MEDIA-1. Cap-24: la resistencia de Pedro.** Corregido.
-- **Escena 1.** Es Rosa contra la médica. Pedro pide una hora y pierde el vuelo de la tarde; el costo es ese.
-- **Escena 2.** La resistencia es romper delante del padre lo único que guardó de su servicio, una costura hecha para que nadie la abriera.
-- **Lo que sale.** «No le cree» y la «primera vez del testimonio». La ficha dice ahora que Pedro ya le cree (fue a buscar la caja porque la pidió). La pregunta moral queda en la escena 2.
-- **R-03.** En cap-24, el hijo rompe lo que el padre cosió. «El hijo le cree en voz alta» queda solo en cap-28.
-
-**MEDIA-2. Una cifra que de verdad no sepan.** Corregido, con la segunda opción.
-- La cuenta de estima de Pedro da cuántas horas derivó el U-530 sin nadie al mando frente al sur de Brasil. Dalldorf anota las horas que perdió cada hombre, no las del barco.
-- Es la cifra que le importa a Lucía, porque es la escala de lo que costó mirar, y solo un navegante la calcula.
-- Rechazo la fecha del desembarco: la entrada del 7 de julio ya la deja ver.
-- Necesidad de investigación 3 reescrita.
-
-**MEDIA-3. Qué cuesta dejar la constancia.** Corregido con la opción (b), adaptada a ALTA-5.
-- La constancia estaba en la pila que Kreimer iba a quemar. Lucía se lleva la carpeta y al alba le deja la constancia a Pedro debajo de la hoja del muchacho argentino, sin decirle qué hacer con ella. Su copia de 2003 no la deja en la pila, donde él la iba a quemar por ella: la pone dentro de H-41, boca arriba, con lo que se devuelve a la Custodia.
-- El costo escrito ahora es el verdadero: su vergüenza sobrevive en manos de quien la puede usar, y la firma de Pedro no la decide ella.
-- En cap-28 Pedro pone la constancia sobre la mesa de la jueza junto a su declaración (beats 6 y 13). Gana el gancho de cap-28: la firma de hoy queda al lado de la de 1997.
-- Pedido 7 reescrito: la constancia está en el expediente desde el 13, no vuelve en cap-36.
-
-**MEDIA-4. El gancho pesa en el tercer nombre; por qué Lucía espera.** Corregido (cap-26: Escena 3, beats 12 y 13, Emoción, Gancho).
-- El nombre de Hanna pasa rápido: la ficha avisa que el lector atento lo esperaba.
-- El golpe es el tercer nombre, un hombre con edad y pueblo, con el mismo sonido en la birome verde de Rosa.
-- La demora tiene motivo escrito: Lucía tiene miedo de que la muchacha que vio en Capilla se vuelva una muerta con fecha, como su padre.
-
-**MEDIA-5. La amenaza apunta al futuro.** Corregido. «Si estás en esa playa, hablo yo.»
-- Dejé fuera "el miércoles" de la amenaza para que el día lo diga por primera vez el gancho, en la línea siguiente.
-- P-074 se paga igual en cap-34 y cap-36, y ahora Pedro va a la playa sabiendo el precio (pedido 6(i)).
-
-**MEDIA-6. PF-11: un canal por capítulo.** Corregido. Queda un canal en cada capítulo:
-- cap-24: la línea de Rosa;
-- cap-27: la pregunta;
-- cap-28: la nota de servicio (sale la coda del cardiólogo, beat 6, y en su lugar Pedro guarda la constancia en el sobre; P-040 sale de cap-28);
-- cap-29: el pecho apretado, sin palabra médica;
-- cap-30: la guardia (sale «el frío que el cardiólogo le prohibió»).
-
-Rechazo sacar la línea de Rosa: es su registro y su respiro.
-
-**MEDIA-7. La señal en el Brazo.** Corregido.
-- En la costa no hay señal de celular. La casa del vecino tiene un fijo de disco, el único de esa costa.
-- Por ese fijo pasan todas las llamadas del Brazo: Tomás llama desde ahí (cap-29); Pedro llama al juzgado y le dicta a Lucía; Malena le lee la nota; la cita de Olaciregui la atiende el vecino («lo buscan a usted»).
-- Pedidos 6(h) a cap-32 y 12 a `final.md` §2 y `lugares.md` §5. Necesidad de investigación 8 en cap-30.
-
-**MEDIA-8. "Antes de… te tengo que decir una cosa".** Corregido como eco. En cap-29 (beat 6 y Emoción) Lucía usa a propósito la frase de Pedro en la cámara de frío, como devolución. Pedro la reconoce y no puede contestar sin soltar.
-
-### BAJA
-
-- **BAJA-1.** Resuelto con ALTA-3: «Lo apagaste el domingo en Los Tilos y lo prendiste acá»; «por primera vez desde el domingo pasado».
-- **BAJA-2.** Corregido (cap-29, beat 11 y gancho): es la primera noche sin nubes después del temporal, y las anteriores la ladera no se veía.
-- **BAJA-3.** Corregido (cap-30: Escena 2, beat 6, Pistas y Reglas). Tomás «lo recibe» con la mano ya en el hombro, y Pedro vuelve solo (R4).
-- **BAJA-4.** Corregido. En el muelle Olaciregui llega sin nada en las manos y con los guantes puestos, y no le ofrece la mano; Pedro lo nota. Sale el té en hebras. En cap-28 queda una sola tele (el zócalo); la caravana se ve en el teléfono de Valeria.
-
-### Otros puntos del diagnóstico
-
-- **Previsibilidad de RV-04, RV-05 y RV-10.** No cambio nada, por las razones que da el editor: las fichas ya piden suspenso del cómo y tratan RV-10 como confirmación.
-- **Continuidad menor.** Resuelta en BAJA-1 a BAJA-3.
+**BAJA-3. Cap-30: el motivo de Lucía apunta a Bariloche.** CORREGIDO. Beat 1: "Me quedo porque Nadia me va a llamar cuando la caravana pase por Dina Huapi. No porque me lo pedís." La Escena 1 (Conflicto) dice lo mismo. El beat 1 suma a Gastón y a Valeria en lo de Gastón (A-5).
 
 ---
 
-## 2. Continuidad (`informes/critica-continuidad-fichas-parte-4.md`)
+## Continuidad
 
-### GRAVE
+**G-1. Cap-25: los cinco datos de cap-05, con la figura del pie corregido; P-096.** CORREGIDO.
+- Beat 7 y Exposición 2: la cuenta enumera los datos de cap-05 en el orden en que ella los ignoró. Son el renglón de H-41, la sesión de las 3:12 con la contraseña que nunca cambió, el "enviado a: O. Kreimer", la nota de *La Sonda* y, al final, la figura 3 con el pie "tres corridas; 15/4, 22:41", que solo tenía el PDF mandado a él. Sale "el borrador que solo leyó él". La línea en página es "El pie lo corregí en el PDF que le mandé a él. Solo a él.". "La cuarta línea" pasa a "la última".
+- P-096 entra en "Promesas que paga" de cap-25 (la cuenta) y de cap-26 ("Sabía que no eras vos").
+- Los cinco datos caben en una sola entrada NECESARIO porque son una cuenta y no cinco exposiciones. Pongo los cinco y no cuatro porque así los muestra cap-05 en su beat 9, y la página que hace eco tiene que coincidir con esa.
+- Pedido 16(b) para RV-05 y R-05, y 16(c) para el ledger.
 
-**G-1.** Corregido; ver ALTA-1. Tomo el arreglo de continuidad para cap-28 y para `plan-general.md`. En cap-30 uso el del editor: el 22 llega en el gancho, por primera vez y en boca de Olaciregui. No lo pongo además como deducción de Pedro al ver amarrar la barcaza, porque le restaría novedad al gancho.
+**A-1. Rosa escribe el alemán como suena.** CORREGIDO. Cap-24, beat 1: "dijo: lésen. iémant sol lésen", y la hora cambia por N-2. Beat 3: Pedro lo lee en voz alta al traductor por voz, que escribe "Lesen. Jemand soll lesen." y debajo la traducción. También cambian la Apertura, la Exposición 1 y P-064.
 
-### AJUSTA
+**A-2. Cap-24, Emoción.** CORREGIDO, con la redacción del pedido del prólogo: el lector vio el manual en la caja (cap-04) y la mano sobre la caja (cap-07), y sabe que el cuaderno no se quemó del todo. Agrego una línea: los beats 4 y 5 se escriben como hallazgo y no como confirmación.
 
-**A-1.** Corregido en cap-24 (escena 1) y cap-28 (Emoción del beat 9): «la noche de 1945 que Lucía le contó en la caleta (cap-13), y la cara de su padre a los dieciocho, que vio él». Cap-30, beat 8, queda como estaba.
+**A-3. Pedidos del prólogo.** CORREGIDO. Cap-24, beat 5 y TEXTURA: el borde chamuscado de la primera y la última hoja. Cap-26, beat 8: "9.2.45" en números, fuera de orden, en la entrada del Doktor, como TEXTURA y sin leer la entrada (M-20). P-006 se paga con las dos fuentes. La TEXTURA de cap-26 pasa de "no más de dos" a "no más de tres".
 
-**A-2.** Corregido (cap-29: beats 5 y 7, Reglas). Pedro aprieta con las yemas la astilla contra el costado de la taza y no la suelta. La quietud se toma en el instante en que la taza empieza a volcar, todavía en contacto. Lucía apoya los dedos en la misma astilla (R14). La fila vieja de `decisiones/parte-4.md` queda marcada como revisada (R-10).
+**A-4. MARINO en julio o en agosto.** CORREGIDO en cap-26, beat 10: "agosto de 1945, 1949 y noviembre de 1952; antes de MARINO, en julio de 1945, la cortina es el parte del periscopio". Pedido 16(d) para HS-09.
 
-**A-3.** Corregido con la primera opción. La audiencia es de 15:00 a 19:00, con el primer vuelo del lunes, y la ventana sobre el puerto se conserva. La Necesidad 1 de cap-28 pide al investigador que confirme la llegada con el temporal.
+**A-5. Dónde está Valeria del 13 al 22.** CORREGIDO. Cap-29, beat 3: Valeria vino con Pedro en el mismo vuelo y está en lo de Gastón con Dekker, con el plan y el original del procedimiento. Es una línea de Pedro, sin escena. Cap-30, beat 1: Lucía se queda con Dekker, Gastón y Valeria en lo de Gastón. La vuelta del grupo al ahumadero en cap-31 queda pedida (16(f)).
 
-**A-4.** Corregido.
-- En el diálogo de cap-27: «sesenta y cuatro».
-- En los encabezados de cap-24, cap-28 y cap-30: «64 años (cumple 65 el 11 de septiembre)».
-- El gancho de cap-32 en `final.md` §4 y las fichas de cap-32 y cap-34 van como pedido (6(l) y 12).
+**N-1. "Unas quince horas."** CORREGIDO. Cap-29, beat 4: "unas diecisiete horas", que da la séptima parte con dos horas y media. Pedido 16(e) para `sistema.md` §5.
 
-**A-5.** Corregido. En cap-29, P-038 y P-066 pasan a «Promesas que siembra», como progreso, con el capítulo de pago al lado.
+**N-2. La hora 16:20.** CORREGIDO. No había motivo para el eco y el libro tiene uno solo. La entrada pasa a las 15:10, y la fila de cap-24 en `decisiones/parte-4.md` queda revisada por la fila "Revisión 3".
 
-**A-6.** No toca mis fichas: cap-29 ya no la menciona. La alineación de `sistema.md` §8 (R6) va en el pedido 12.
+**N-3. "Caleta de San Matías."** CORREGIDO. Cap-30, beat 8: "una caleta del golfo San Matías". El tripulante no sabe el nombre.
 
-**A-7.** Hecho por continuidad. Nada que agregar.
+**N-4. La grabación de Tomás en el teléfono de Pedro.** CORREGIDO. Cap-28, beat 3: línea para el escritor, "Malena se la mandó el viernes; le entró al prender el teléfono en la banquina". Con MEDIA-3, Pedro ya sabe el viernes en el hospital que la grabación existe.
 
-### NOTAS
+**N-5. Lo que Pedro sabe de Raúl.** CORREGIDO. Cap-25, beat 6: sabe que Raúl estaba sobrio esa noche en la cámara (cap-23) y lo que dijo todo el mundo después ("el borracho del 97"). El informe "no confiable" no lo conoce hasta cap-26.
 
-- **N-1.** Corregido. En el beat 3 de cap-27, Tomás, mirando las fechas: «El chofer del 96 era su padre de usted. No se bajó del auto.»
-- **N-2.** Corregido (cap-25, P-014): «la frase que ella repite desde la licenciatura», sin el año.
-- **N-3.** Corregido (cap-26, Exposición 1): mirar el cajón abierto cuesta minutos y fragmentos; tocarlo al rolar, horas; a través de la madera, nada.
-- **N-4.** Corregido para conservar la sorpresa de cap-33.
-  - Beat 7: Tomás entiende que Olaciregui lo sabe y que él nunca se lo contó a nadie, y la narración no dice cómo.
-  - Escena 2 y Resultado: sale «por adentro».
-  - Emoción: sale la cascada de cap-22.
-- **N-5.** Corregido: «veinticinco minutos, en mayo» (beat 10 y Exposición 3 de cap-27). Lo de los dieciséis queda como está, sin decimales.
-- **N-6.** Corregido; ver BAJA-3.
-- **N-7.** Va como pedido 12 (HS-07, «epígrafe de cap-30»).
-- **N-8.** Hecho por continuidad. Con ALTA-1 la descripción sigue siendo correcta: la fecha la fija cap-28.
+**N-6. Filas pendientes de `facciones.md` §6.2.** SIN CAMBIO EN FICHAS. Ya están pedidas (pedido 12). Lo repito en 16(g) y le sumo la prohibición de la barcaza (16(a)).
 
-### Cambios en el ledger (§5)
+**§5, cambios en el ledger.** Son de continuidad. Los recojo en el pedido 16(c), junto con P-049 y P-006.
 
-Los acepto. Las consecuencias de esta respuesta van en el pedido 13:
-- P-038 y P-066 con progreso en cap-29;
-- P-074 con la frase nueva;
-- P-018 con progreso en cap-26 (la constancia salvada) y en cap-28 (la constancia entregada a la jueza);
-- P-065 con progreso en cap-30;
-- P-040 sin progreso en cap-28;
-- P-042, con la copia de 2003 dentro de H-41.
+---
+
+## Lo que no se tocó
+- La fecha del 22 sigue diciéndose por primera vez en el gancho de cap-30. La orden sobre la barcaza no la adelanta: prohíbe "hasta el reconocimiento" sin nombrar ninguna noche.
+- Las extensiones no cambian (Parte: 37.200). Las aperturas y los ganchos tampoco.

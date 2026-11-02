@@ -1,19 +1,19 @@
-# Crítica de continuidad: fichas de la Parte Cuatro
+# Crítica de continuidad: fichas de la Parte Cuatro (capa 8, segunda pasada)
 
-Agente: continuidad (modo diseño). Fichas revisadas: `escaleta/parte-4/cap-24.md` a `cap-30.md`, con `decisiones/parte-4.md`. Las comparé con:
-- `biblia/sistema.md`: R2, R4, R5, R10, R11, R14 a R19, la tabla de usos y la planilla de §6, §7 y §8;
-- `biblia/final.md` §2 ("Por qué esa noche") y `biblia/facciones.md` §6.2 (11 a 20 de julio);
-- `biblia/historia-secreta.md`: HS-06, HS-07, HS-10, HS-13 y HS-16;
-- `biblia/personajes.md`: la fecha de nacimiento de Pedro;
-- `escaleta/plan-general.md` §6, el mapa de promesas;
-- las fichas que siembran lo que esta Parte paga: cap-01, cap-03, cap-05, cap-08, cap-13, cap-15, cap-16, cap-21, cap-22 y cap-23;
-- las fichas que reciben lo que esta Parte siembra: cap-31, cap-32, cap-34 y cap-36;
-- `ledger.md` y la crítica de la Parte Tres.
+Agente: continuidad (modo diseño). Fichas revisadas: `escaleta/parte-4/cap-24.md` a `cap-30.md`, en la versión de la capa 8, segunda pasada (`decisiones/parte-4.md`, última fila). Las comparé con:
+- `biblia/sistema.md`: R2, R4, R5, R10, R11, R14 a R18, la regla de bolsillo, la tabla de usos y la planilla del péndulo (§3 y §6);
+- `biblia/final.md` §2 ("Por qué esa noche" y "Por qué la noche es de ellos"), en su versión nueva;
+- `biblia/historia-secreta.md` (HS-07, HS-09, HS-16), `biblia/facciones.md` §6.2 y `biblia/personajes.md`;
+- los pedidos pendientes a esta Parte en `decisiones/prologo.md`, `decisiones/parte-1.md`, `decisiones/parte-2.md`, `decisiones/parte-3.md` y `decisiones/parte-5.md`;
+- las fichas que siembran lo que esta Parte usa (cap-00, cap-05, cap-11, cap-19, cap-22 y cap-23) y las de la Parte Cinco que reciben lo que esta Parte siembra;
+- `ledger.md` y la crítica de la vuelta 2.
 
-Criterio, el mismo de las críticas anteriores:
+Criterio, el mismo de las vueltas anteriores:
 - **GRAVE:** un uso planeado que rompe una regla del objeto; una regla que resuelve algo antes de que el lector la vea; un pago sin siembra; una revelación antes de tiempo; o dos piezas que dicen lo contrario sobre un hecho que la ficha usa.
 - **AJUSTA:** no rompe, pero la ficha o una pieza de la biblia tiene que cambiar.
 - **NOTA:** una precisión.
+
+Lo que pidió la vuelta 2 quedó resuelto en las fichas. Son G-1 (la caja en el ropero de Javier), G-2 (la astilla contra la pesa del péndulo), A-1 a A-5 y N-1 a N-9. Desde la vuelta 2, las fichas solo cambiaron IDs y recordatorios (P-088 a P-092 con su ID; Javier y Rosa en cap-18). Lo que sigue son restos de pedidos de otras Partes que nunca llegaron a estas fichas, y algunos cruces nuevos con la biblia.
 
 ---
 
@@ -21,168 +21,124 @@ Criterio, el mismo de las críticas anteriores:
 
 | cap | uso | cuenta | resultado |
 |---|---|---|---|
-| 24 | ninguno | La astilla la tiene Lucía en Bariloche. Javier apoya la mano en el manual, que no es el objeto. "NICHT ANSEHEN" aparece como palabra escrita | Cuadra. |
-| 25 | ninguno | El cuaderno no es el objeto y nadie lo toca | Cuadra. |
-| 26 | ninguno en escena | Las reglas llegan por documentos: R16 ("Nicht ansehen"), R15 (los marineros que miraban), R11 (Adler, nombrado), R19 y R5 (el protocolo) | Cuadra con §7 y §8: R16 y R19 se confirman acá, y nada se resuelve. Ver N-3. |
-| 27 | ninguno | R2 y R11 dichas como cifra; R15 como textura (el reloj en hora a quince kilómetros) | Cuadra con §8 (R11: "Tomás oye la cuenta"). Ver A-5 y N-4. |
-| 29 | Péndulo de un kilo, un minuto, astilla, Bariloche, martes 14 | P 6.750; unos 16 min | Cuadra con la planilla de §6 (unos 16 a comienzos de julio). Ver N-5. |
-| 29 | La taza: Pedro foco, Lucía releva | Él sostiene un minuto y medio largo; ella, unos dos. Con la astilla despierta (unos 16 min por kilo y minuto) y una taza llena de unos 0,35 kg, da del orden de 15 a 25 min cada uno. La tabla dice unos 15 y unos 20 | Cuadra en orden de magnitud. R2 (hablar no corta) y R14 se prueban antes de resolver (cap-33 y cap-34). Hay un problema de alcance: A-2. |
-| 30 | Pedro mira la ladera con prismáticos a unos 2,5 km | R15, núcleo despierto, P 6.750: más de un minuto | Cuadra con "Tomás mirando el Brazo" (minutos, a pocos kilómetros). Ver N-6. |
-| 30 | Los custodios que suben el núcleo a mano ("Ese se fue") | R15 dentro del túnel: decenas de minutos | Cuadra con §4 (R15, "Consecuencia para las fichas"). |
+| 24 | ninguno | La astilla la tiene Lucía en Bariloche. Javier apoya la mano en el manual. "NICHT ANSEHEN" aparece escrito | Cuadra. |
+| 25 | ninguno | Nadie toca nada; el cuaderno no es el objeto | Cuadra. |
+| 26 | ninguno en escena | R16, R15 y R11 llegan por documentos. R19 y R5 pasan a cap-31. Mirar cuesta minutos y tocar al rolar cuesta horas, tanto en el beat 8 como en la Exposición | Cuadra con `sistema.md` §6 (filas del U-530) y con la nota 18 de §9. |
+| 27 | ninguno | R2 y R11 dichas como cifra ("veinticinco minutos, en mayo"). R15 como textura: el reloj de Anselmo en hora en el hospital | Cuadra. |
+| 29 | Péndulo patrón: un kilo, un minuto, la astilla contra la pesa, Melipal, martes 14 | P 6.750, astilla algo despierta: unos 16 min | Cuadra con la planilla de §6 ("comienzos de julio, Bariloche, ~16 min") y con R18. |
+| 29 | La taza: Pedro foco (un minuto y medio largo), Lucía releva (unos dos) | Unos 0,35 kg a unos 16 min por kilo y minuto: él unos 15 a 17, ella unos 20 a 22 | Cuadra con "él, quince; ella, veinte". El contacto con la astilla no se corta nunca (R18), y R2 y R14 se prueban antes de resolver (cap-33 y cap-34). |
+| 30 | Los custodios suben el núcleo por el túnel ("Ese se fue") | R15 dentro del túnel, con el núcleo despierto: decenas de minutos | Cuadra con §4 y con `final.md` §2 ("los hombres que pierden minutos"). |
+| 30 | Pedro mira la ladera con prismáticos a unos 2,5 km: el sábado sin pensar en el casco, el domingo con la cabeza en él | R15 cobra la atención sobre el núcleo: el sábado nada, el domingo algo más de un minuto | Cuadra con "Tomás mirando el Brazo". Pedro vuelve solo y la mano de Tomás ya está en su hombro (R4). |
 
-**Primera Ley.**
-- Ninguna regla resuelve un conflicto en la Parte.
-- El ensayo de cap-29 es prueba, no solución. Lo que muestra ya se vio antes: R14 sin explicación en cap-13, R2 ("hablar no corta") se ve acá por primera vez, R5 y R18 en cap-13 y cap-22, y R10 en cap-17 y cap-19.
-- Lo que cap-26 explica (R16, R19) se mostró en cap-00 y cap-07 ("Nicht ansehen") y se midió en cap-22 (R15).
+**Primera Ley.** Ninguna regla resuelve un conflicto en la Parte, y el ensayo de cap-29 es una prueba:
+- R14 se mostró sin explicación en cap-13.
+- R2 ("hablar no corta") se ve por primera vez en cap-29.
+- R10 se vio en cap-17 y cap-19.
+- R15 y R16 se midieron en cap-19 y cap-22 antes de que cap-26 las explique.
 
-**Revelación prematura** (`revelaciones.md` §4; `sistema.md` §8).
-- Antes de cap-24, la bitácora es solo recibo y sospecha. Cuadra.
-- Antes de cap-26, nadie entiende "Nicht ansehen": el gancho de cap-24 lo deja sin explicar. Cuadra.
-- El nombre de la operadora 17 no aparece en el patio de cap-25. Cuadra.
-- La lista de Pfister es corta y los 211 nombres quedan para cap-37. Cuadra.
-- H-14 (la mujer de la bahía) sigue escondido: la canción no se traduce en escena. Cuadra.
-- RV-10 sale por amenaza en cap-30, y la confesión queda para cap-36. Cuadra.
-- Una excepción menor: N-4 (P-077 en cap-27).
+**Revelación prematura.**
+- "Nicht ansehen" queda sin explicar hasta cap-26: cuadra.
+- La lista de Pfister es corta, y los 211 nombres quedan para cap-37: cuadra.
+- H-14 sigue escondido: la canción va solo en el epígrafe de cap-27.
+- P-077 queda protegida: cap-27 no carga la cascada, y la narración no dice cómo lo sabe Olaciregui.
+- RV-10 sale por amenaza en cap-30, y la confesión queda para cap-36: cuadra.
+- La excepción es una línea de cap-24 que da por sabido algo que el lector no sabe: A-2.
 
 **Fechas.**
-- Julio de 2026: el 1 cae miércoles; el 5, domingo; el 6, lunes; el 9, jueves; el 10, viernes; el 11, sábado; el 13, lunes; el 14, martes; el 16, jueves; el 17, viernes; el 20, lunes; el 22, miércoles; el 23, jueves.
-- Todas las fichas coinciden. La efeméride de cap-27 también: el U-530 se rindió el 10 de julio de 1945, hace ochenta y un años.
-- El reloj de Anselmo como único reloj salvado del incendio cuadra con cap-23 (pedido 1 de `decisiones/parte-4.md`).
-- Los viajes de Pedro cierran, salvo el del domingo 12 al lunes 13: A-3.
+- Julio de 2026: miércoles 1, jueves 2, sábado 4, domingo 5, lunes 6, jueves 9, viernes 10, sábado 11, domingo 12, lunes 13, martes 14, jueves 16, viernes 17, sábado 18, domingo 19, lunes 20, miércoles 22 y jueves 23. Todas las fichas coinciden entre sí y con `final.md` §2: la barcaza llega a la playa el 20, la subida por el túnel termina el 21, la noche es la del 22 y el pontón llega el 23.
+- "Los tuve diez días" (cap-29) va del lunes 6 al jueves 16: cuadra.
+- El teléfono de Pedro queda apagado del domingo 5 (cap-24) al sábado 11 (cap-28): cuadra con «Lo apagaste el domingo en Los Tilos y lo prendiste acá.».
 
-**Edades.**
-- Tomás tiene 90 y Lucía 45: bien.
-- Pedro nació el 11 de septiembre de 1961, así que en julio tiene 64. Las tres fichas de Pedro dicen 65 (es la N-1 heredada de las Partes Uno y Tres). Esta vez la cifra entra en un diálogo: A-4.
+**Edades.** Pedro tiene 64 (cumple 65 el 11 de septiembre), Tomás 90 y Lucía 45. Bien. `personajes.md`, en los datos de Pedro, sigue diciendo «(65 años)»: es el pedido 12 de `decisiones/parte-4.md`, para el paso serializado.
 
 ---
 
 ## 2. GRAVE
 
-**G-1. Cap-28 pone "miércoles 22" en el plan de Valeria, dos días antes de que la jueza fije el jueves 23.**
+**G-1. Cap-25 sigue haciendo la cuenta con «los tres datos» y «el borrador que solo él leyó»; desde cap-05 son cinco objetos, y el borrador estuvo en la pantalla de todos.**
 
-Cap-28, beat 5 (sábado 11): Valeria «Le pasa, en papel cuadriculado y en un pendrive, el plan de extracción (barcaza, rampa, eslingas, malacate; miércoles 22 a la noche; destino, lo hondo del lago)». La Exposición lo repite: «la Custodia sacará el núcleo el miércoles 22 a la noche con una barcaza que tiene rampa, eslingas y malacate, para hundirlo». Cap-29 lo da por sabido: «Pero lo que trae Pedro le pone fecha a todo: miércoles 22 la Custodia saca el núcleo; jueves 23 a las diez llega la jueza.»
+Cap-25 dice:
+- Exposición 2: «los tres datos que señalan a Kreimer: H-41, la sesión de las 3:12 con el usuario de Lucía, el borrador que solo él leyó»;
+- beat 7: «el borrador que solo leyó él antes de la filtración».
 
-Eso contradice dos piezas que dicen lo mismo:
-- `biblia/facciones.md` §6.2, "Por qué el miércoles 22": la fecha la pone la jueza. La fila del sábado 11 entrega el plan sin fecha.
-- `biblia/final.md` §2, "Por qué esa noche": la Custodia se entera del jueves 23 por el pedido de buzos que Prefectura le hace a la Armada; con el portón cerrado, cambia de ruta (túnel, ladera, playa); subir el núcleo a mano le lleva hasta el 21. Le queda una noche, la del 22.
+Cap-05 dice lo contrario sobre el mismo hecho: «El borrador estuvo abierto en una pantalla que usa todo el grupo, pero la versión que aparece en los portales es la que solo tuvo su maestro». Y su beat 9: «El renglón del inventario, el pendrive, el "enviado a", la nota de *La Sonda*, la figura con el pie corregido.»
 
-Además, la ficha vuelve ilógica a la jueza. El lunes 13 tiene en la mano un plan que dice que el núcleo se hunde el miércoles 22 a la noche, y fija el reconocimiento para el jueves 23 a las diez, doce horas después de la extracción anunciada. Cualquier lector lo nota. Y "Por qué esa noche" (ALTA-3, que pasó dos vueltas) se queda sin causa: si el 22 ya estaba planeado, la jueza no pone el reloj de la Parte, lo confirma por casualidad.
-
-El dato también pasa a cap-30 (el gancho de Olaciregui, que sí es correcto) y a cap-31 a cap-34 (pedido 6a).
+Por qué es GRAVE:
+- **Contradice un hecho que la escena usa.** El lector vio en cap-05 el archivo abierto en la sala, y en cap-10 a Gastón defenderse con «Estaba abierto cuando me senté; lo cerré». Si Lucía dice "solo lo leyó él", la cuenta que la quiebra suena a la misma ceguera que la escena viene a romper. Además, deja en pie la pista falsa que tiene que desarmar (PF-02, P-016): el borrador abierto es justamente lo que hacía posible culpar a Gastón.
+- **Deja un pago sin hacer.** P-096 (PISTA: el pie "tres corridas; 15/4, 22:41", que solo tenía el PDF mandado a Kreimer) se siembra en cap-05 y el ledger la paga en cap-25 y cap-26. Ninguna de las dos fichas la nombra. Es el único dato que prueba de dónde salió la filtración.
+- **Es la tercera vez que se pide.** Lo pidieron `decisiones/parte-1.md` 13 y 31, y la crítica de la Parte Uno (G-1). Ninguna revisión de la Parte Cuatro lo recogió. `revelaciones.md` RV-05 («los tres datos»; «el borrador que solo él leyó») tiene el mismo error, y los escritores de cap-25 leen esa pieza.
 
 **Arreglo:**
-- **Cap-28:** el plan de Valeria sin fecha, o con una vaga ("antes de fin de mes, cuando esté la barcaza"), y con la ruta original por la huella. La Exposición 1 queda así: "la Custodia planea sacar el núcleo con una barcaza que tiene rampa, eslingas y malacate, para hundirlo". La jueza fija el jueves 23 por el temporal y por el pontón de Prefectura, como dice `final.md` §2. La Revelación de cap-28 se corrige igual.
-- **Cap-29:** Pedro trae el jueves 23 a las diez y la consigna, no el miércoles 22. Lucía puede hacer la cuenta en voz alta: si la Custodia se entera, tiene hasta el 22.
-- **Cap-30:** el miércoles 22 llega como deducción de Pedro al ver la barcaza amarrar el 20, y como gancho fijo en boca de Olaciregui («El miércoles a la noche lo hundimos.»). El gancho gana fuerza: es la primera vez que la fecha se dice.
-- **`plan-general.md` §2:** sacar "miércoles 22" del plan de Valeria en la entrada de cap-28 (dice "(barcaza, rampa, eslingas, malacate; miércoles 22)").
+- **Cap-25, Exposición 2:** "los datos que señalan a Kreimer, en el orden en que los ignoró: H-41 retirada antes de que ella midiera; la sesión de las 3:12 con su usuario; el 'enviado a: O. Kreimer'; y la figura 3 de los portales con el pie que ella corrigió a mano solo en el PDF que le mandó a él («tres corridas; 15/4, 22:41»; el archivo de la sala tenía el pie viejo)". Si hacen falta menos, que la última sea la figura: es la que separa a Kreimer de Gastón.
+- **Cap-25, beat 7:** cambiar «el borrador que solo leyó él» por la figura del pie corregido.
+- **Promesas que paga, en cap-25 y cap-26:** "**P-096** (la figura 3 con el pie corregido): en la cuenta (cap-25); «Sabía que no eras vos» (cap-26)".
+- **Paso serializado:** `revelaciones.md` RV-05, "Cómo funciona para el lector" y "Qué hace Lucía": la misma corrección. `relaciones.md`, fila 05 de R-05: «El borrador que solo él leyó» pasa a "la figura que solo él tenía".
 
 ---
 
 ## 3. AJUSTA
 
-**A-1. Cap-24 y cap-28: Pedro no vio la noche de 1945 "por los ojos de Lucía".**
+**A-1. Cap-24: Rosa escribe «Lesen. Jemand soll lesen.» en alemán correcto, y en cap-11 escribe el alemán como suena.**
 
-Cap-24 (Escena 1) dice: «la noche de 1945 que vio por los ojos de Lucía (cap-13)». Cap-28 (Emoción, beat 9) dice: «cap-13 (Pedro ve la noche entera por los ojos de Lucía)».
+Cap-24, beat 1: «dijo: Lesen. Jemand soll lesen.». El beat 3 lo usa: Pedro pasa la frase por el traductor del teléfono de Rosa. Pero la costumbre de Rosa ya está en página. Cap-11, beat 3, cita una entrada de su cuaderno: «17/2, 03:10, es shraib mit». Y en el mismo beat: «Rosa anota al lado cómo suena, dos o tres palabras en su castellano». Una enfermera que no sabe alemán no escribe "Jemand soll" con jota y doble ele. El lector que se acuerda de "es shraib mit" lo nota, y el traductor no reconoce lo que Rosa de verdad escribiría.
 
-En cap-13 son dos focos (R14). No comparten la ausencia ni lo que se ve: ella ve 1945 entero, y él ve solo a su padre mirándolo, en un instante de 200 palabras. La noche entera Pedro la conoce **por el relato** de Lucía al volver (cap-13, beat 10). Si el escritor lo lee literal, escribe un recuerdo de Pedro que R14 prohíbe.
+**Arreglo:** que la entrada diga cómo suena ("dijo: lésen. iémant sol lésen"). En el beat 3, Pedro la dice en voz alta al teléfono de Rosa (el traductor por voz la reconoce), o la corrige él con la grafía del recibo, que es de un alemán. La apertura sigue siendo en documento y gana un rasgo de Rosa. La línea del ledger P-064 (apertura, cuaderno de Rosa) no cambia.
 
-**Arreglo:** "la noche de 1945 que Lucía le contó en la caleta (cap-13), y la cara de su padre a los dieciocho, que vio él". Cap-30, beat 7 («la noche que vio Lucía por los ojos de su padre») está bien.
+**A-2. Cap-24, Emoción: «el lector sabe (cap-00, cap-04, cap-07) que hay algo en ese manual».**
 
-**A-2. Cap-29: la taza tiene que seguir tocando la astilla.**
+En cap-00 el manual no aparece. La ficha de cap-00 dice «El manual no se nombra en cap-00», y el ledger (P-063) lo repite. En cap-04 el manual está dentro de un atado que nadie desata, y en cap-07 nadie toca el atado. El lector no sabe que hay algo en el manual: lo que tiene es la estufa, el recibo y la mano de Javier sobre la caja. Si el escritor cree que el lector ya lo sabe, va a escribir los beats 4 y 5 como confirmación en lugar de hallazgo, y puede subrayar el manual de más.
 
-El beat 5 dice: «Pedro apoya las yemas sobre la astilla, que está parada contra el costado de la taza; Lucía empuja la taza con un dedo; la taza se va, inclinada, y se queda quieta en el aire más allá del borde».
+**Arreglo** (`decisiones/prologo.md`, pedidos 19 y 27, sin aplicar): "el lector vio el manual en la caja (cap-04) y la mano de Javier sobre la caja (cap-07); sabe que el cuaderno no se quemó del todo en la estufa de cap-00 y teme que Pedro no lo encuentre".
 
-Con una astilla, R18 alcanza solo lo que la astilla toca y lo que eso contiene. Si la taza "se va" de la astilla parada a su costado, el contacto se corta antes de la quietud, y la regla que el ensayo prueba queda rota en la misma imagen que la prueba. Después, el beat 7 necesita que la astilla siga contra la taza para que Lucía apoye los dedos y releve.
+**A-3. Pedidos del prólogo que no llegaron a cap-24 ni a cap-26.**
+- **Cap-24** (`decisiones/prologo.md`, pedido 7): HS-07 dice que Javier sacó del fuego el fardo con el hule prendido, así que el cuaderno tiene «el borde de la primera y la última hoja, chamuscado». La ficha tiene el hilo de velas y la letra a lápiz, pero no el borde quemado. Es lo único que une las hojas de cap-24 con la estufa de cap-00 sin flashback. Va en el beat 5 o en TEXTURA, en una línea.
+- **Cap-26** (pedidos 7, 21 y 28): en la entrada del Doktor, «9.2.45» en números, la única fecha fuera de orden entre las de junio. Confirma de dónde sacó Javier «El nueve de febrero» (P-006, que esta ficha paga). Hoy la ficha paga P-006 solo con la fecha del protocolo de Pfister, en el gancho. Así la fecha de Javier no tiene fuente a bordo, y Javier nunca vio el protocolo. Va como TEXTURA del beat 8.
 
-**Arreglo:** que Pedro sostenga la astilla apretada contra el costado de la taza con las yemas, y que la quietud la tome en el instante en que empieza a volcar, todavía en contacto. La taza queda quieta, inclinada más allá del borde, con la astilla pegada y los dedos de Pedro encima. Lucía apoya los suyos en la misma astilla (R14: dos focos aunque se rocen). Hay que corregir también la entrada de cap-29 en `decisiones/parte-4.md` ("Lucía empuja la taza más allá del borde").
+**A-4. Cap-26, beat 10, y HS-09: los avisos de MARINO «en julio de 1945» y MARINO «desde agosto de 1945».**
 
-**A-3. Cap-28: del domingo a la noche en Mar del Plata al juzgado a las diez del lunes.**
+Cap-26 copia HS-09: «los avisos más fuertes caen en julio de 1945, en 1949 y en noviembre de 1952». Pero HS-09 empieza con «Desde agosto de 1945 Zubiría pasa avisos». El escritor de cap-26 pone las copias de MARINO por fecha sobre la mesa, y el lector atento puede ver que el primer pico es anterior al primer aviso. En julio de 1945 la cortina es el parte del periscopio del 18, que el mismo beat nombra al lado.
 
-Escena 3: «lunes 13 de julio, de las 10:00 a las 14:00», en el juzgado federal con jurisdicción en Villa La Angostura. El beat 11 deja a Pedro en Mar del Plata el domingo a la noche: «Domingo a la noche, en la ventana del departamento sobre el puerto, Pedro escribe a mano su última nota de servicio».
+**Arreglo:** en cap-26, "los avisos más fuertes caen en agosto de 1945, en 1949 y en noviembre de 1952; antes, el parte del periscopio del 18 de julio". Paso serializado: HS-09, la misma corrección. (Si MARINO tiene que empezar en julio, se cambia el "desde agosto" de HS-09; lo que no puede quedar es que las dos fechas convivan.)
 
-No hay vuelo de Mar del Plata que lo ponga en un juzgado de la cordillera a las diez del lunes, y menos con Valeria y con el temporal que empieza ese día. Cap-29 confirma que el juzgado no está en Bariloche: Pedro llega el martes "desde el aeropuerto".
+**A-5. Valeria desaparece del 13 al 22, y `final.md` §3 la pone en el grupo desde después del 13.**
 
-**Arreglo:** cualquiera de estas dos opciones.
-1. La audiencia es a la tarde (de 15:00 a 19:00) y salen el lunes con el primer vuelo.
-2. La nota de servicio se escribe el domingo a la noche en el aeropuerto o en el vuelo (pierde la ventana sobre el puerto, que pide el epígrafe de cap-23).
+`final.md` §3 dice de Valeria Medina: «desertora desde el 11 de julio, en el grupo del ahumadero desde después del 13». Cap-31 la hace desplegar «el plan de extracción y el croquis de 1953». En la Parte Cuatro, después de la audiencia del lunes 13 (cap-28), Valeria no aparece ni se nombra:
+- en cap-29 Pedro llega solo a Melipal;
+- en cap-30, beat 1, Pedro quiere a Lucía «con la planilla y con Dekker», sin Valeria.
 
-La primera es más barata. El investigador tiene que fijar la sede (Necesidad 1) antes de elegir.
+`decisiones/parte-5.md`, pedido 1, lo pidió. Además, cap-26, beat 11, deja el ahumadero vacío («nadie duerme otra noche ahí»), y el grupo vuelve a él en cap-31.
 
-**A-4. Cap-27: «¿Cuánto aguanta un hombre de sesenta y cinco con dos stents?»**
-
-Pedro tiene 64 en julio (nació el 11 de septiembre de 1961; así lo dicen `personajes.md` y las fichas de la Parte Tres). Hasta ahora era una NOTA de encabezado (N-1 de las Partes Uno y Tres). Acá la cifra la dice un personaje, en voz alta, sobre sí mismo, y un capitán no se equivoca de edad.
-
-**Arreglo:** "sesenta y cuatro", o "un hombre de mi edad con dos stents". También hay que corregir el encabezado POV de cap-24, cap-28 y cap-30 ("64 años, cumple 65 en septiembre"), como ya está en cap-02 y en la Parte Tres. En la Parte Cinco, cap-32 y cap-34 (julio) tienen el mismo error; cap-36 y cap-38 están bien solo desde el 11 de septiembre.
-
-**A-5. Cap-29 paga P-038 y P-066, que pagan en cap-33 y cap-34.**
-
-En «Promesas que paga», cap-29 lista P-038 («él quince minutos, ella veinte, anotados por separado») y P-066 («la taza no cae en el cambio de manos»). Pero:
-- El ledger paga P-038 en cap-34 (Lucía releva a Tomás).
-- `plan-general.md` §6 paga P-066 en caps. 33-34.
-- `sistema.md` §8 dice que R14 "se prueba" en cap-29 y "resuelve" en cap-33 y cap-34.
-
-La propia `decisiones/parte-4.md` pide que «Promesas que paga» liste solo pagos reales, para que `libro.py` no lea progresos como pagos. Si quedan así, `libro.py` cierra las dos promesas en cap-29, y el clímax pagaría promesas cerradas.
-
-**Arreglo:** pasar P-038 y P-066 a progreso en cap-29. En el ledger ya están como progreso (ver §5).
-
-**A-6. P-033 (blindaje y Richter) ya no se paga en cap-29.**
-
-El ledger la pagaba en cap-29, y `sistema.md` §8 resuelve R6 en "cap-29 (relectura de 1951)". La decisión "PF-08 no se desarma en cap-29" movió las notas de Richter a cap-31, y cap-31 ya la lista entre sus pagos. Cap-29 no la menciona, y está bien.
-
-**Arreglo:**
-- En el ledger, el pago pasa a cap-31 (hecho, ver §5).
-- En `sistema.md` §8, fila R6, "resuelve" pasa a "cap-31 (las notas de Richter traducidas al lado de la planilla)". Es una alineación de la biblia sin cambio de historia, para el paso serializado.
-
-**A-7. Promesas que esta Parte paga y que no tenían fila en el ledger: P-066 y P-069.**
-
-Las dos están sembradas en fichas de la Parte Dos:
-- P-066 en cap-13: «"cambio de manos: el auto no se movió"», con signo de pregunta.
-- P-069 en cap-15: la llave «por las plantas».
-
-Pero la crítica de continuidad de las fichas de la Parte Dos todavía no corrió, así que el ledger no las tenía. Cap-25 y cap-26 (P-069) y cap-29 (P-066) las mueven y las pagan, así que sin fila serían pagos sin siembra.
-
-**Hecho:** les di de alta con siembra en cap-13 y cap-15 y ancla vacía (§5). La crítica de la Parte Dos no tiene que duplicarlas: solo completar la descripción si hace falta.
+**Arreglo:** una línea en cap-29, beat 3: Valeria no voló con él; se quedó a declarar ante la Armada, o llegó a Bariloche y está con Gastón. Así queda dicho dónde está y que el plan de extracción sigue en sus manos. No hace falta escena. Si el grupo vuelve al ahumadero en cap-31, conviene que cap-30, beat 1, diga dónde están Gastón y Dekker.
 
 ---
 
 ## 4. NOTA
 
-**N-1. Cap-27, P-017: el pago no está en los beats.** La sección de pagos dice: «Tomás le dice a Malena, al pasar, que el chofer de 1996 era su padre y que no bajó del auto», y lo ubica en el beat 3. El beat 3 no lo tiene. Tomás lo sabe desde cap-16 («Usted es el muchacho del auto.») y lo calló en cap-21. Falta agregar la línea en el beat 3.
+**N-1. Cap-29, beat 4: «en la ronda pagó la séptima parte porque eran veinticuatro» y «en total, unas quince horas».** Lucía hace la cuenta en voz alta: dos horas y media de quince es la sexta parte, no la séptima. `sistema.md` §5 tiene la misma tensión («suma unas 15 horas»; el foco paga «alrededor de la séptima parte»). Con veintitrés de 30 a 45 minutos, el total da de 14 a 20 horas, y la séptima parte cierra con unas diecisiete. Una física dictando no redondea así. Hay que poner "unas diecisiete horas", o "la sexta parte, más o menos la séptima".
 
-**N-2. Cap-25, P-014: "en 2003".** La sección de pagos dice: «en la cuenta, Lucía dice que la frase que ella usó en 2003 y desde entonces se la enseñó él». La pista dice que RV-08 queda en vis. 2 y que Lucía «no dice qué hizo en 2003». Nombrar el año en la cuenta empuja hacia vis. 3 cuatro capítulos antes de la revelación. Mejor: "la frase que ella repite desde la licenciatura".
+**N-2. Cap-24, beat 1: la entrada «miércoles 1/7, 16:20».** Es la misma hora que la entrada de P-095 («Usted estaba de guardia», 12/4, 16:20). `decisiones/parte-1.md` cambió 22:14 por 22:41 porque «el libro tiene un solo eco». Si la repetición es a propósito (la hora de la merienda en Los Tilos, la hora en que Javier habla), conviene que la ficha lo diga. Si no, mejor otra hora.
 
-**N-3. Cap-26, Exposición 1: minutos y horas.** La ficha dice: «los que tocaban o miraban el cajón pasado el ecuador perdían horas y volvían contando lo mismo». Según `sistema.md` §6 y HS-06 (segunda vuelta), mirar el cajón abierto cuesta minutos y fragmentos; tocarlo al rolar cuesta horas; nunca a través de la madera. El beat 8 y las Reglas lo dicen bien. Hay que alinear la Exposición, para que Lucía no confirme con su planilla una cifra que contradice lo que midió en cap-22.
+**N-3. Cap-30, beat 8: «quedó en la caleta de San Matías».** El lugar canónico es la Caleta de los Loros, en el golfo San Matías (`lugares.md` §9; cap-00). Malena lee la declaración de un tripulante que no sabe el nombre del lugar. Puede decir "en una caleta del golfo San Matías", o el nombre, si Lucía se lo dio. "Caleta de San Matías" no existe.
 
-**N-4. Cap-27 deja ver a P-077 antes de tiempo.** En el beat 7, «Tomás entiende de dónde lo sabe (el hombre lo vio por adentro)». Eso, más 1984 en la lista (beat 3) y la Emoción que carga la cascada de cap-22 («un oficial joven tocar el casco en 1984»), le alcanza al lector atento para unir a Olaciregui con el oficial joven de la cascada. P-077 paga en cap-33, cuando Lucía lo reconoce.
+**N-4. Cap-28, beat 3: la grabación de Tomás en el teléfono de Pedro.** Malena la grabó el viernes 10 en su teléfono, y el de Pedro estuvo apagado del 5 al 11. Puede llegar al prenderlo en la banquina (el beat 1 espera a que agarre señal), pero el escritor tiene que saberlo: "Malena se la mandó el viernes; le entra al prender".
 
-No es GRAVE: lo que se protege es que Lucía lo sepa, y ella no está. Pero el reconocimiento de cap-33 pasa de sorpresa a confirmación. Si se quiere sorpresa: que Tomás entienda que "lo vio" sin que la narración diga "por adentro", y sacar la cascada de la Emoción.
+**N-5. Cap-25, beat 6: «sabe, por lo que ella le contó en Villa La Angostura, lo que le pasó a Raúl Etchart esas semanas».** En cap-23, Lucía le cuenta a Pedro a Raúl sobrio en la cámara («Estaba sobrio. Solo. Anotaba la hora. Estaba contento.»), y calla lo de 2003. Lo que Pedro puede saber de "esas semanas" de 1997 es eso, más lo público (el "borracho del 97"). Alcanza para que las fechas coincidan, pero no para el informe "no confiable", que Pedro no conoce hasta cap-26.
 
-**N-5. Cap-27 y cap-29: veinticinco y dieciséis.**
-- **Los veinticinco.** El viernes 10, en cap-27, Lucía dice «Un kilo, un minuto, con la astilla: veinticinco minutos. Haga la cuenta.» Es el patrón de mayo. En Capilla midió 13 y 11, y no volvió a medir en Bariloche hasta el martes 14. Cuadra, porque cita el patrón, y prepara bien la sorpresa de los dieciséis. Conviene que diga "en mayo".
-- **Los dieciséis.** El 14 de julio la astilla lleva unas tres semanas sin uso desde Capilla. Con R16 (un mes de cajón pierde la mitad de lo ganado) daría algo más de 16, entre 17 y 18. "Unos dieciséis" queda dentro del orden de magnitud. No hay que cambiar nada, pero el escritor no tiene que dar decimales.
-
-**N-6. Cap-30: «Tomás lo saca tocándole el hombro cuando vuelve».** La Escena 2 dice eso. Las Reglas y el beat 6 lo dicen bien: Pedro vuelve solo, y la mano de Tomás ya está en el hombro (R4). "Lo saca" puede leerse como que el toque lo despierta. Hay que decir "lo recibe".
-
-**N-7. HS-07 y la última entrada de Dalldorf.** `historia-secreta.md` HS-07 ("Lo que le dice Dalldorf") dice que "Lesen. Jemand soll lesen." es la frase que Dalldorf escribió en su última entrada "(cap-26)". Las fichas y el pedido 8 la dejan marcada y sin leer en cap-26, y la ponen en el epígrafe de cap-30. Para el paso serializado: "(epígrafe de cap-30)".
-
-**N-8. P-067: la descripción del ledger adelantaba la fecha.** El ledger ponía "el reconocimiento judicial del jueves 23 a las diez" en la siembra de cap-23. Cap-23 tiene solo la inspección de la jueza; la fecha la fija cap-28. Corregí la descripción (§5).
+**N-6. `facciones.md` §6.2 no tiene todavía las filas del pedido 12 de `decisiones/parte-4.md`.** Faltan: domingo 5/7, Olaciregui le pide H-41 a Kreimer; martes 7/7, a las 04:00, Hollis pasa por el desvío; 18 a 20/7, las llamadas de Pedro, el acta de la consigna, el permiso batimétrico y Prefectura. Cap-26 y cap-30 se apoyan en esas filas. Para el paso serializado.
 
 ---
 
 ## 5. Cambios en `ledger.md`
 
-Altas, con ancla vacía hasta que exista el texto:
-- **P-068.** La rampa y las eslingas del plan de Valeria. Siembra en cap-28; pago en cap-32.
-- **P-074.** "Si hablás vos, hablo yo" (1984). Siembra en cap-30; pago en cap-34 (el parte) y cap-36 (la confesión).
-- **P-066.** El relevo. Siembra en cap-13; progreso en cap-29; pago en caps. 33-34 (A-7).
-- **P-069.** La llave de las plantas. Siembra en cap-15; progreso en cap-25; pago en cap-26 (A-7).
+**Altas:** ninguna. Las fichas de cap-24 a cap-30 no siembran promesas sin ID. Todo lo que siembran ya tiene fila: P-049, P-068, P-074, P-088, P-089, P-090, P-091 y P-092. También tienen fila los pagos previstos en la Parte Cinco, verificados en sus fichas: P-049 en cap-33; P-068 en cap-32; P-074 en cap-34 y cap-36; P-088 en cap-32; P-089 en cap-32 y cap-34; P-090 en cap-33; P-091 en cap-34; P-092 en cap-32 a cap-34.
 
-Correcciones:
-- **P-033:** el pago pasa de cap-29 a cap-31 (A-6).
-- **P-039:** el progreso de cap-25 pasa a cap-26 (la ventana de la cocina a las cuatro) y se agrega cap-28 (la última nota de servicio). Es la decisión de `decisiones/parte-4.md`.
-- **P-067:** la descripción separa la inspección (cap-23) de la fecha del reconocimiento (cap-28) (N-8).
+**Correcciones:**
+- **P-079:** el pago pasa de cap-23 a cap-30, beat 10 (Pedro reconoce el guante). Cap-23 queda como progreso: Pedro se acuerda del guante «sin unir una cosa con otra». Es el pedido 15(a) de `decisiones/parte-4.md`, y salen las notas de pedido viejas.
+- **P-065:** progreso en cap-28 (el margen del plan de Valeria descarta la playa porque cae a pique). Pedido 14(b).
+- **P-088:** progreso previo en cap-25 (el teléfono de la empresa de Dekker, prendido toda la noche en el patio; vis. 1), antes de la pick-up de cap-26.
+- **P-096:** se anota que las fichas de cap-25 y cap-26 todavía no la pagan (G-1).
 
-Lo que cap-24 a cap-30 pagan coincide con la columna de pago del ledger: P-003, P-004, P-006, P-008, P-012, P-014 a P-016, P-018 a P-023, P-045, P-052, P-056, P-058, P-059, P-061 a P-064 y P-073. Las excepciones son las de A-5 y A-6. Ninguna promesa que el ledger paga en esta Parte queda sin ficha que la pague.
+**Pagos.** Lo que cap-24 a cap-30 pagan coincide con la columna de pago del ledger: P-002, P-003, P-004, P-006, P-008, P-012, P-014 a P-023, P-045, P-052, P-056, P-058, P-059, P-061 a P-064, P-069, P-073, P-079 y P-082. La excepción es P-096 (G-1). Ningún pago de la Parte queda sin siembra en página: P-017 tiene la suya en cap-14 y cap-16; P-062 y P-023, en cap-00 y cap-12; P-082, en cap-00 y cap-16; P-079, en cap-10 y cap-23.
 
 ---
 

@@ -45,9 +45,9 @@ Ahumadero de Facundo, Colonia Suiza (Bariloche); lunes 6 de julio de 2026, de la
 3. Gastón, con el mate, la mira volver a la cocina; Facundo pregunta "¿Y este?" "Que espere." Suena el teléfono de Gastón: Pedro, desde el teléfono del remisero en el aeropuerto (el suyo está apagado desde Mar del Plata); llega al mediodía, trae algo de su padre, necesita hablar a solas antes.
 4. Pedro llega en un remís, gris, con la campera cerrada hasta arriba. No saluda a Gastón con la broma de siempre. Pide un lugar con puerta. Facundo señala la cámara de frío.
 5. La cámara: dos grados, truchas colgadas de ganchos, la mesa de acero, el ventilador. Pedro saca de adentro de la camisa un repasador de Rosa y lo deja sobre la mesa. No lo abre. "Antes de esto te tengo que decir una cosa." Lucía mira el repasador.
-6. El sobre, dicho como un parte: 1997, una orden de su jefe de entonces, un sobre cerrado, el Centro Atómico, un doctor que lo recibió en mano en la puerta de su oficina, le ofreció café, él no lo tomó, firmó una constancia de entrega, no preguntó. Qué había adentro no lo sabe; sabe, por lo que ella le contó en Villa La Angostura, lo que le pasó a Raúl Etchart esas semanas, y las fechas coinciden. El apellido del doctor: Kreimer. No pide perdón. Se queda parado del otro lado de la mesa.
-7. Lucía no grita. Hace la cuenta en voz alta, con la voz que usa para dictar valores: H-41, que él se llevó el primer día "para tramitar la disposición final"; la sesión de las 3:12 con su usuario en el espectrómetro; el borrador que solo leyó él antes de la filtración. Y la cuarta línea, la que no es un dato: "Lo sabía en mayo. Lo vi en mayo. Le eché la culpa a Gastón." Las truchas se mueven apenas con el ventilador.
-8. Lo que la quiebra es esa cuarta línea. Pedro no la consuela ni se defiende; dice solo que él tampoco preguntó. Lucía apoya las dos manos en el acero helado al lado del repasador, sin tocarlo.
+6. El sobre, dicho como un parte: 1997, una orden de su jefe de entonces, un sobre cerrado, el Centro Atómico, un doctor que lo recibió en mano en la puerta de su oficina, le ofreció café, él no lo tomó, firmó una constancia de entrega, no preguntó. Qué había adentro no lo sabe; sabe, por lo que ella le contó en Villa La Angostura, que Raúl Etchart estaba sobrio esa noche en la cámara, y sabe lo que dijo todo el mundo después ("el borracho del 97"); las fechas coinciden. (El informe "no confiable" Pedro no lo conoce hasta cap-26.) El apellido del doctor: Kreimer. No pide perdón. Se queda parado del otro lado de la mesa.
+7. Lucía no grita. Hace la cuenta en voz alta, con la voz que usa para dictar valores, los datos de cap-05 en el orden en que los ignoró: H-41, retirada a pedido de él con la orden firmada antes de que ella midiera; la sesión de las 3:12 con su usuario en el espectrómetro, la contraseña que él le gestionó y que ella nunca cambió; el "enviado a: O. Kreimer"; la nota de *La Sonda* con el sello de Zubiría; y la última, la que separa a Kreimer de Gastón: la figura 3 de los portales salió con el pie que ella corrigió a mano solo en el PDF que le mandó a él ("tres corridas; 15/4, 22:41"); el archivo abierto en la sala tenía el pie viejo. "El pie lo corregí en el PDF que le mandé a él. Solo a él." Y la línea que no es un dato: "Lo sabía en mayo. Lo vi en mayo. Le eché la culpa a Gastón." Las truchas se mueven apenas con el ventilador.
+8. Lo que la quiebra es esa última línea. Pedro no la consuela ni se defiende; dice solo que él tampoco preguntó. Lucía apoya las dos manos en el acero helado al lado del repasador, sin tocarlo.
 9. Sale de la cámara. No mira a Pedro. Le pide a Facundo las llaves del auto; Facundo se las da sin preguntar. Gastón la ve pasar. Dekker, en el auto, levanta la cabeza y la ve irse; se queda.
 10. **Gancho (decisión).** En la ruta de la costa, con el lago a la derecha y la estepa que empieza en Dina Huapi, Lucía separa del llavero una llave chica con una cinta verde (la de las plantas) y la pone sola en el asiento de al lado. No llama. Acelera.
 
@@ -56,12 +56,13 @@ Ahumadero de Facundo, Colonia Suiza (Bariloche); lunes 6 de julio de 2026, de la
 - **Beat 10:** decisión fría, que el lector siente como herida. Carga: la llave de las plantas que Kreimer le recordó en cap-15.
 - **Medios** (`estilo.md` 3.6): el ritmo (la cuenta en frases de dictado, cada vez más cortas); el objeto cargado (el repasador de Rosa, que nadie toca; la llave con la cinta); la percepción alterada (el zumbido del ventilador, las truchas que giran apenas).
 - **Subtexto:** Pedro no pide perdón porque pedirlo sería pedirle algo. Lucía no lo acusa porque acusarlo sería olvidarse de que ella también calló. Ninguno dice "vos también"; los dos lo saben.
+- **Para el escritor (el dueño del silencio, MEDIA-2):** desde que sale de la cámara, Lucía no le habla a Pedro porque él la oyó decir "Lo sabía en mayo", y hablarle es hablar de mayo y de lo que viene detrás (2003). Es vergüenza de ella, no reproche a él: Pedro hizo lo que la pregunta moral premia (unió el apellido el domingo y lo dijo el lunes, antes de dar el cuaderno). Las fichas de cap-26 y cap-27 mantienen ese dueño; el silencio se rompe en cap-29 cuando ella confiesa, no cuando él se disculpa.
 
 ## Respiro
 Ninguno: la ruptura lo pide. Cap-24 tuvo el caldo de Rosa y cap-26 tiene a Facundo con el pan y a Gastón con el mate. (Facundo pregunta "¿Y este?" por Dekker, pero no se escribe como respiro.)
 
 ## Relaciones
-- **R-01 (Lucía y Pedro):** de "juntos otra vez, con dos secretos" a **ruptura**. Él dice el sobre; ella, delante de él, que sabía lo de Kreimer.
+- **R-01 (Lucía y Pedro):** de "juntos otra vez, con dos secretos" a **ruptura**. Él dice el sobre; ella, delante de él, que sabía lo de Kreimer. La ruptura es de ella: vergüenza, no cuenta pendiente con él.
 - **R-05 (Lucía y Kreimer):** ella hace en voz alta la cuenta de mayo. Lo que se rompe es la ceguera elegida.
 - **R-13 (Lucía y Dekker):** dos físicos en bandos opuestos; ella lo usa y lo hace esperar; él espera.
 - **R-11 (Lucía y Gastón), de fondo:** Gastón la ve salir; "Le eché la culpa a Gastón" se dice en voz alta con Gastón del otro lado de una puerta (él no lo oye; el pago es cap-26).
@@ -80,6 +81,7 @@ Ninguna nueva. Progreso:
 - **P-016** (quién filtró; pista falsa Gastón): "Le eché la culpa a Gastón." (Se termina de pagar en cap-26 con "Sabía que no eras vos".)
 - **P-018** (el sobre de 1997): Pedro lo dice, con el café y la constancia.
 - **P-073** ("Su protocolo tiene una operadora número 17. Yo la vi."): Dekker desertó por ese mensaje y espera en el auto.
+- **P-096** (la figura 3 con el pie corregido): en la cuenta en voz alta, el último dato: "El pie lo corregí en el PDF que le mandé a él. Solo a él." Es el dato que prueba de dónde salió la filtración (se completa en cap-26 con "Sabía que no eras vos").
 - **P-002** (alguien está mirando): la sesión de las 3:12 y el auto en la calle Mitre (cap-08) son Kreimer. (Se completa en cap-26.)
 
 ## Pistas
@@ -101,7 +103,7 @@ Para el lector: Lucía lo sabía y lo dice; el doctor del sobre es Kreimer. No e
 
 ## Exposición
 1. **NECESARIO:** Pedro llevó en 1997 un sobre cerrado al Centro y se lo entregó en mano a Kreimer, firmando una constancia. Vía: confesión en conflicto (Pedro lo dice y no pide perdón).
-2. **NECESARIO:** los tres datos que señalan a Kreimer: H-41, la sesión de las 3:12 con el usuario de Lucía, el borrador que solo él leyó. Vía: discusión (Lucía los dice en voz alta, en el orden en que los ignoró).
+2. **NECESARIO:** los datos que señalan a Kreimer, los de cap-05, en el orden en que los ignoró: H-41 retirada antes de que ella midiera; la sesión de las 3:12 con su usuario; el "enviado a: O. Kreimer"; la nota de *La Sonda*; y al final la figura 3 de los portales con el pie que ella corrigió a mano solo en el PDF que le mandó a él ("tres corridas; 15/4, 22:41"; el archivo de la sala tenía el pie viejo). La figura va última porque es la que separa a Kreimer de Gastón: el borrador estuvo abierto en la pantalla de todos, pero la versión que salió es la que solo tuvo él. Vía: discusión (Lucía los dice en voz alta, en frases de dictado).
 3. **NECESARIO:** Dekker desertó con el protocolo de Pfister porque ella le escribió. Vía: hallazgo (el auto, la carpeta, el teléfono prendido, las SIM afuera).
 - TEXTURA: la temperatura de la cámara en el termómetro de la puerta; el remís desde el aeropuerto.
 

@@ -41,20 +41,20 @@ Residencia Los Tilos, Mar del Plata; domingo 5 de julio de 2026, de las 11:00 a 
 - Decisión de Pedro (cierra la escena de reacción): le va a contar a Lucía el sobre antes de darle el cuaderno, aunque eso le cueste el cuaderno, el lugar a su lado y la amistad. Viaja esa noche. Pregunta moral: callar el sobre y entregar el regalo sería comprarse el lugar con el silencio; hablar es hacerse cargo de haber firmado.
 
 ## Beats
-1. **Apertura en documento.** El cuaderno escolar de tapa azul, birome verde: entradas con fecha, hora y "dijo". La primera, miércoles 1/7, 16:20: le dieron el cancionero del taller de música, lo apretó y "dijo: Lesen. Jemand soll lesen."; después otras, del jueves y el viernes, con la hora: "Dijo: la caja.", otra vez "Lesen", "cuenta en idioma raro". Rosa dice la hora de cada una sin mirar el reloj. Quiere llamar a la médica.
+1. **Apertura en documento.** El cuaderno escolar de tapa azul, birome verde: entradas con fecha, hora y "dijo". La primera, miércoles 1/7, 15:10: le dieron el cancionero del taller de música, lo apretó y "dijo: lésen. iémant sol lésen" (Rosa escribe el alemán como suena, como en cap-11, "es shraib mit"); después otras, del jueves y el viernes, con la hora: "Dijo: la caja.", otra vez "lésen", "cuenta en idioma raro". Rosa dice la hora de cada una sin mirar el reloj. Quiere llamar a la médica.
 2. Pedro llega con la olla de caldo gallego del sábado. La recepcionista le recuerda la cuota de junio. Javier, sentado con la silla corrida hacia la puerta, saluda a Pedro llevándose la mano a una gorra que no tiene y lo llama "cabo". Pedro saca la caja de lata del ropero de su padre, delante de Rosa; Javier no mira la caja: mira el ropero, el lugar donde estuvo dos meses al lado de su cama.
-3. Pedro le pide a Rosa una hora. Su teléfono lo deja en el bolsillo (no lo saca: Valeria lo sigue desde abril). Rosa: "A ver, mi hijo, en el mío." Pasa la frase por el traductor del teléfono de Rosa, que tiene la letra grande y una funda con flores: "Leer. Alguien tiene que leer." Pone el recibo "para su destrucción" al lado, sobre la colcha. No le dice nada; lo deja ahí como dejaría dos partes que no coinciden.
+3. Pedro le pide a Rosa una hora. Su teléfono lo deja en el bolsillo (no lo saca: Valeria lo sigue desde abril). Rosa: "A ver, mi hijo, en el mío." Pedro lee en voz alta, despacio, lo que Rosa escribió como sonaba, al micrófono del traductor del teléfono de Rosa, que tiene la letra grande y una funda con flores; el traductor por voz lo reconoce y escribe "Lesen. Jemand soll lesen." y debajo "Leer. Alguien tiene que leer." Pone el recibo "para su destrucción" al lado, sobre la colcha. No le dice nada; lo deja ahí como dejaría dos partes que no coinciden.
 4. Javier se inclina sobre la caja abierta y apoya la mano abierta sobre el manual de señales de 1943, no sobre el pañuelo vacío de la astilla (la astilla la tiene Lucía). Pedro reconoce el gesto de cap-07. Levanta el manual de debajo de la mano de su padre: pesa demás. Es marino: sabe cómo se encuadernaba un manual de la Armada; el suyo de cadete tenía la mitad de grosor; las tablas de banderas del principio y del final están, el medio no se abre. En la contratapa, una costura que no es de imprenta, de hilo grueso y encerado.
-5. Pedro saca la navaja. Mira a su padre. Javier no saca la mano del borde. Pedro apoya la suya al lado y espera; Javier la retira. Pedro corta la costura punto por punto: hilo de velas. Adentro, hojas cuadriculadas sin tapas, dobladas al medio y cosidas entre las hojas de tablas, con letra alemana a lápiz, columnas de horas y posiciones.
+5. Pedro saca la navaja. Mira a su padre. Javier no saca la mano del borde. Pedro apoya la suya al lado y espera; Javier la retira. Pedro corta la costura punto por punto: hilo de velas. Adentro, hojas cuadriculadas sin tapas, dobladas al medio y cosidas entre las hojas de tablas, con letra alemana a lápiz, columnas de horas y posiciones; el borde de la primera y de la última hoja, chamuscado (HS-07: Javier sacó el fardo del fuego con el hule prendido; una línea, sin flashback: es lo único que une estas hojas con la estufa de cap-00).
 6. Javier mira las hojas en las manos de su hijo y dice, claro, con voz de parte: "Este no lo quemé." Nada más. Vuelve a irse. Rosa, desde la puerta, dice la hora y la anota en verde: "Dijo: Este no lo quemé."
-7. Pedro no fotografía nada. Dobla las hojas en un repasador limpio que le pide a Rosa y se las mete adentro de la camisa, contra la cicatriz. Rosa no pregunta qué es; pregunta si va a comer.
-8. Reacción: en la sala común, con la tele sin volumen, Pedro desdobla el recibo de 1945 y lo lee entero por primera vez como lo que es: un marinero firmó la destrucción de esto, y no lo destruyó. Piensa en su propia firma: 1997, un sobre cerrado, el café que no tomó, un doctor del Centro. El apellido que Lucía dijo el viernes. Se queda quieto el tiempo que tarda Rosa en servir la merienda.
+7. Pedro no fotografía nada. Dobla las hojas en un repasador limpio que le pide a Rosa y se las mete adentro de la camisa, contra la cicatriz. Rosa pregunta si va a comer.
+8. Reacción: en la sala común, con la tele sin volumen, Pedro desdobla el recibo de 1945 y lo lee entero por primera vez como lo que es: un marinero firmó la destrucción de esto, y no lo destruyó. Piensa en su propia firma: 1997, un sobre cerrado, el café que no tomó, un doctor del Centro. El apellido que Lucía dijo el viernes. Se queda quieto el tiempo que tarda Rosa en servir la merienda. Rosa, de paso, anota en verde con la hora: "Duerme solo." No llama a la médica (cierra la apuesta de la escena 1).
 9. Decisión: le va a contar el sobre antes de darle el cuaderno. Rosa: "El doctor no lo deja viajar, mi hijo." Pedro le deja la olla. Rosa le guarda el caldo "para cuando vuelva, mi hijo" (respiro).
 10. En la vereda, ya de noche. Pedro apaga su teléfono y no lo vuelve a prender (hasta cap-28). Antes de subir al transporte vuelve a mirar la ventana de su padre: la silla corrida hacia la puerta.
 11. **Gancho (dato).** En el viaje, con la luz de lectura, saca una sola vez la primera hoja, sin desdoblarla del todo: entre las columnas de horas, dos palabras en mayúsculas de imprenta, subrayadas dos veces. No sabe alemán. Las reconoce de la boca de su padre: NICHT ANSEHEN.
 
 ## Emoción
-- **Beats 4 y 5:** suspenso físico y vergüenza anticipada: el lector sabe (cap-00, cap-04, cap-07) que hay algo en ese manual y teme que Pedro no lo vea; cuando lo ve, teme que lo rompa en vano. Carga: la mano abierta de Javier sobre la caja en cap-07 y la estufa de cap-00.
+- **Beats 4 y 5:** suspenso físico y vergüenza anticipada: el lector vio el manual en la caja (cap-04) y la mano de Javier sobre la caja (cap-07); sabe que el cuaderno no se quemó del todo en la estufa de cap-00 y teme que Pedro no lo encuentre; cuando lo encuentra, teme que lo rompa en vano. El escritor escribe los beats 4 y 5 como hallazgo, no como confirmación. Carga: la mano abierta de Javier sobre la caja en cap-07 y la estufa de cap-00.
 - **Beat 6:** alivio y dolor juntos: "Este no lo quemé." Es la frase de un hombre que guardó ochenta años sin poder decirlo. Carga: el recibo de cap-04, "Usted estaba de guardia" de cap-00.
 - **Beats 8 y 9:** culpa. El lector sabe desde el epígrafe de cap-17 lo que Pedro todavía no había conectado; ahora lo ve conectarlo, y ve que lo primero que decide es contarlo. Ironía dramática pagada.
 - **Medios** (`estilo.md` 3.6): el objeto cargado (la navaja, el hilo de velas, la mano abierta); la acción desplazada (Pedro dobla el repasador con demasiado cuidado); la omisión (Pedro no se dice "mi padre desobedeció"; lo piensa con la forma de un parte).
@@ -81,7 +81,7 @@ Ninguna promesa nueva. Progreso:
 ## Promesas que paga
 - **P-003** (la bitácora existe): las hojas cuadriculadas cosidas en el manual; eco de "para su destrucción" del recibo.
 - **P-063** (el manual de señales de 1943, más grueso): Pedro lo pesa, mide su grosor contra el de su manual de cadete y lo descose.
-- **P-064** ("Lesen. Jemand soll lesen."): la frase del cuaderno de Rosa, traducida ("Leer. Alguien tiene que leer.") y puesta junto al recibo; Pedro busca qué hay que leer y lo encuentra. Se cierra del todo con el epígrafe de cap-30.
+- **P-064** ("Lesen. Jemand soll lesen."): la frase del cuaderno de Rosa, escrita como suena y traducida por voz ("Leer. Alguien tiene que leer.") y puesta junto al recibo; Pedro busca qué hay que leer y lo encuentra. Se cierra del todo con el epígrafe de cap-30.
 - **P-056** (el cuaderno de Rosa como registro): la birome verde con la hora abre el capítulo y registra "Este no lo quemé".
 
 ## Pistas
@@ -102,16 +102,16 @@ El lector aprende que la bitácora del U-530 existe, que estuvo ochenta años co
 - **La cuota de Los Tilos** (cap-18, alguien la pagó): la recepcionista.
 
 ## Exposición
-1. **NECESARIO:** "Lesen. Jemand soll lesen." quiere decir "Leer. Alguien tiene que leer." Vía: objeto (el traductor del teléfono de Rosa, al lado del recibo).
+1. **NECESARIO:** lo que Rosa anotó como sonaba ("lésen. iémant sol lésen") es "Lesen. Jemand soll lesen.": "Leer. Alguien tiene que leer." Vía: objeto (el traductor por voz del teléfono de Rosa, al lado del recibo).
 2. **NECESARIO:** un manual de señales de la Armada de 1943 no tiene ese grosor; la costura no es de imprenta. Vía: hallazgo, por el saber de oficio de Pedro (un párrafo corto, con las manos, no una clase).
 3. **NECESARIO:** Pedro firmó en 1997 la entrega de un sobre a un doctor del Centro, y el apellido es el que oyó el viernes. Vía: objeto (el recibo de su padre le trae su constancia), en una frase de pensamiento, sin flashback.
-- TEXTURA (una o dos): el hilo de velas encerado; las tablas de banderas; la letra a lápiz que se borra en los dobleces.
+- TEXTURA (una o dos): el hilo de velas encerado; las tablas de banderas; la letra a lápiz que se borra en los dobleces; el borde chamuscado de la primera y la última hoja (una línea, beat 5).
 
 ## Reglas del objeto en juego
 Ninguna se usa: el objeto no está en el capítulo (la astilla la tiene Lucía en Bariloche). "Nicht ansehen" aparece como palabra escrita, sin explicación (R16 todavía sin sentido para el lector). Nada se resuelve con el objeto.
 
 ## Apertura
-**En documento** (fija, `final.md` §0): el cuaderno de Rosa, birome verde, "Dijo: Lesen. Jemand soll lesen.", con fecha y hora, entre otras entradas. **Contrapuntea el epígrafe:** el epígrafe es un hombre que exige que un cuaderno se entregue para su destrucción; la primera imagen es otro cuaderno que existe para que alguien se acuerde.
+**En documento** (fija, `final.md` §0): el cuaderno de Rosa, birome verde, "dijo: lésen. iémant sol lésen", con fecha y hora, entre otras entradas. **Contrapuntea el epígrafe:** el epígrafe es un hombre que exige que un cuaderno se entregue para su destrucción; la primera imagen es otro cuaderno que existe para que alguien se acuerde.
 
 ## Gancho final
 **Dato:** en la primera hoja, dos palabras subrayadas que Pedro reconoce de la boca de su padre: "Nicht ansehen". (Cap-23 cerró en pregunta; cap-25 cierra en decisión.)

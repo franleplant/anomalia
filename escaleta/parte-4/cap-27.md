@@ -36,6 +36,7 @@ Hospital de Villa La Angostura, una habitación de dos camas con la otra vacía;
 **Escena 3 (reacción). El vaso.** Viernes 10, mañana y mediodía.
 - Objetivo de Tomás: completar el testimonio y que no le tengan lástima.
 - Conflicto: lo que entendió el jueves no está grabado; Lucía y Pedro llegan juntos y no se hablan; la pregunta de Pedro y la respuesta de Lucía pasan por encima de la cama.
+- Por qué llegan juntos (MEDIA-3): el viernes temprano, después de grabar, Tomás le pide a Malena que traiga "a los dos, a la señora y al marino": estuvieron con él en la galería y quiere decirles él, con su boca y antes de que el marino se vaya, que al visitante le dijo que no. Pedro vuela esa tarde a Mar del Plata desde Bariloche (cap-28); Lucía es la que tiene auto, lo trae y después lo lleva al aeropuerto: cien kilómetros sin hablarse, de ida y de vuelta.
 - Resultado: **sí, pero**. Graba el agregado sobre Anselmo; oye la cuenta y no pregunta.
 - Decisión de Tomás (cierra la escena de reacción, que empezó con la noche sin dormir del jueves): llama a Malena temprano y le pide que grabe "una cosa más": su padre no se ahogó. Después, oye a Lucía y no pregunta nada. Costo: el agregado nombra a la Custodia como asesina; no preguntar es quedarse con la cuenta solo. Pregunta moral: hablar ahora por su padre, que no tuvo testigo.
 
@@ -49,7 +50,7 @@ Hospital de Villa La Angostura, una habitación de dos camas con la otra vacía;
 7. "No." Olaciregui baja la voz: "Usted siempre supo cuándo irse, don Tomás. En el 52 también." Tomás entiende que lo sabe, y que él no se lo contó nunca a nadie. La narración no dice cómo lo sabe. Lo mira. "La próxima vez no me voy." Olaciregui deja el vaso a medio tomar en la mesa de luz, se pone los guantes y se va.
 8. Noche: Tomás saca el reloj de bolsillo de su padre (lo único que se salvó del incendio, porque lo tenía encima la noche de la galería) y lo pone en hora con el reloj de la pared, como todas las noches. No hace falta: está en hora. Se queda mirándolo.
 9. Viernes temprano: llama a Malena desde el teléfono de la enfermería. "Grabe una cosa más." Su padre no se ahogó. Lo dice en tres frases, sin el nombre de nadie más que el del visitante.
-10. Mediodía. Lucía y Pedro llegan juntos y se paran en lados opuestos de la cama. No se hablan. Pedro, como al pasar, mirando la ventana: "¿Cuánto aguanta un hombre de sesenta y cuatro con dos stents?" Lucía, sin mirarlo, saca la planilla: "Un kilo, un minuto, con la astilla: veinticinco minutos, en mayo. Haga la cuenta." Tomás los oye desde la cama. No pregunta nada.
+10. Mediodía. Lucía y Pedro llegan juntos (los mandó llamar Tomás por Malena; Pedro con el bolso del viaje) y se paran en lados opuestos de la cama. No se hablan. Tomás les dice una sola cosa, mirando al techo: "Le dije que no." Pedro, como al pasar, mirando la ventana: "¿Cuánto aguanta un hombre de sesenta y cuatro con dos stents?" Lucía, sin mirarlo, saca la planilla: "Un kilo, un minuto, con la astilla: veinticinco minutos, en mayo. Haga la cuenta." Tomás los oye desde la cama. No pregunta nada.
 11. Se van. En la radio del pasillo, en un micro de efemérides, un locutor dice que un día como hoy, hace ochenta y un años, un submarino alemán se rindió en Mar del Plata. Tomás no le presta atención a la radio.
 12. **Gancho (imagen).** Tomás mira el vaso de plástico de Olaciregui en la mesa de luz, con el té frío hasta la mitad y el saquito adentro.
 
@@ -57,7 +58,7 @@ Hospital de Villa La Angostura, una habitación de dos camas con la otra vacía;
 - **Beats 1 y 2:** calidez y respeto: el lector ve a un hombre de noventa años elegir su perfil para decir la verdad. Carga: el té en la loza buena de cap-06 y cap-14.
 - **Beats 3 y 4:** escalofrío de relectura: las visitas de setenta y tres años eran otra cosa. Carga: "¿Se acuerda de algo, don Tomás?" (cap-14), el lago bajo (cap-21).
 - **Beats 6 y 7:** dolor contenido y una forma de valor que no se parece a la valentía: decir que no desde una cama. Carga: "No viste nada" de Anselmo (cap-00); el retroceso ante Brandt (cap-00). (La cascada de cap-22 no se carga acá: protege la sorpresa de P-077 en cap-33.)
-- **Beat 10:** inquietud doble: el lector cree que Pedro está midiendo su propio sacrificio (PF-11); Tomás oye la cifra. El lector no tiene que leer qué hace Tomás con ella.
+- **Beat 10:** inquietud doble: el lector cree que Pedro está midiendo su propio sacrificio (PF-11); Tomás oye la cifra. El lector no tiene que leer qué hace Tomás con ella. Carga: la cifra de cap-26, las horas que perdió cada hombre que tocó el cajón y las horas de deriva que Pedro mismo cerró con la estima: es lo que la pregunta lleva en la cabeza, y por eso no cae del cielo.
 - **Medios** (`estilo.md` 3.6): la acción desplazada (la mano que busca la gata); el objeto cargado (el vaso de plástico, el reloj que no se atrasa); la omisión (Tomás no piensa en voz alta la cuenta; mira el vaso).
 - **Subtexto:** Olaciregui viene a despedirse sin decirlo; Tomás lo despide sin decirlo. Lucía y Pedro se hablan por la planilla porque no pueden hablarse.
 
