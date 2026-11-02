@@ -25,7 +25,8 @@ Una ficha por capítulo en `escaleta/parte-N/cap-NN.md` (NN con dos dígitos, nu
 - **Necesidades de investigación**: preguntas concretas para el investigador.
 
 ## Reglas
-- La biblia manda. Si algo que necesitás no está en la biblia o la contradice, no lo inventes: anotalo en `escaleta/pendientes.md` y frená para que Fran decida.
+- La biblia manda. Si algo que necesitás no está en la biblia (un personaje secundario, un lugar, un giro, el final), decidilo vos con el criterio de la biblia y de la guía de estilo, registralo en `decisiones.md` (decisión, alternativas descartadas, archivos afectados) y, si corresponde, actualizá la biblia. No frenes a esperar a Fran: lo revisa a la mañana.
+- Si el escritor reporta que una ficha no cierra (`borradores/parte-N/cap-NN-problemas.md`), corregí la ficha y devolvé el capítulo al escritor.
 - Ningún pago sin promesa previa. Si una ficha paga algo que no tiene siembra, agregá la siembra en un capítulo anterior o marcá el problema.
 - Diseñá la Parte Cuatro para que reinterprete las Partes Uno a Tres: planificá desde temprano qué siembras necesita.
 - La Parte Cinco necesita caída real: reservá capítulos para las consecuencias después del clímax.

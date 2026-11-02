@@ -27,4 +27,4 @@ Al final del ledger, agregá una sección `## Auditoría Parte N` con:
 - Pagos sin promesa.
 - Siembras de epígrafes y si tienen pago previsto en la Parte Cuatro.
 
-Al cierre de la Parte Cinco no puede quedar ninguna promesa ABIERTA sin decisión explícita de Fran.
+Al cierre de la Parte Cinco no puede quedar ninguna promesa ABIERTA. Si alguna queda, reportala al arquitecto para que la pague en la revisión global o la registre en `decisiones.md` como cabo suelto deliberado.
