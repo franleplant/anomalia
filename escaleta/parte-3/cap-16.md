@@ -6,7 +6,7 @@ Base: `escaleta/plan-general.md` (§1 Parte Tres, §2 cap-16, §4 epígrafes de 
 Pedro encuentra al que escribió la carta que Lucía no contestó y descubre que ya estuvo en esa puerta en 1996, sentado en el auto del visitante: fue parte del rito sin saberlo. Tomás le cuenta 1952 a medias y le cierra el camino: la física tiene que venir sola. Pedro elige callarle a Lucía lo que vio, y con eso arma, sin quererlo, el viaje solitario de ella en cap-21.
 
 ## POV
-Pedro Freire, 65 años, capitán de navío retirado. Junio de 2026.
+Pedro Freire, 64 años (nació el 11 de septiembre de 1961), capitán de navío retirado. Junio de 2026.
 
 ## Ubicación y fecha
 - **Domingo 7 de junio.** Llega a Villa La Angostura por la ruta del lago, en un auto alquilado en Bariloche. Hotel chico de El Cruce, cerrado a medias (temporada baja). Desde el hotel llama a Rosa para decirle que este domingo no va: el primero que falta desde que Javier entró a Los Tilos.

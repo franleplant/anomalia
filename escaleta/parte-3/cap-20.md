@@ -3,10 +3,10 @@
 Base: `escaleta/plan-general.md` (§2 cap-20), `biblia/facciones.md` §1.4, §2 (el pacto) y §6.2, `biblia/revelaciones.md` (PF-01), `biblia/lugares.md` §12, `biblia/personajes.md` (Malena, Caroline, Valeria, Olaciregui), `escaleta/relaciones.md` (R-02, R-03, R-06, R-12, R-18), `escaleta/hilos.md` (H-05, H-06, H-08, H-10). Decisiones: `decisiones/parte-3.md`. Epígrafe (2016): el retiro; la primera guardia de cuatro; va en `epigrafes/parte-3.md`.
 
 ## Objetivo
-Pedro y Malena se vuelven socios: ella encuentra que el informante de los memos del FBI era un oficial naval argentino y fotografía a su padrino pactando con Caroline; él le da lo que se llevó del archivo. Pedro rechaza el dinero de Wade para su padre y empieza a ganar a Valeria, que le avisa que van a mover "lo de Última Esperanza". Lucía ya va sola hacia el Brazo, sin saber lo que él calló.
+Pedro y Malena se vuelven socios: ella encuentra que el informante de los memos del FBI era un oficial naval argentino y fotografía a su padrino pactando con Caroline; él le da lo que se llevó del archivo. Pedro rechaza el dinero de Wade para su padre y empieza a ganar a Valeria, que le avisa que van a mover "lo de Última Esperanza" y que aceleraron desde que él fue al Brazo. Esta vez Pedro no borra el mensaje: le manda a Lucía el aviso. Ella lo lee y no contesta. Él sigue hacia su padre.
 
 ## POV
-Pedro Freire, 65 años. Junio de 2026.
+Pedro Freire, 64 años (nació el 11 de septiembre de 1961). Junio de 2026.
 
 ## Ubicación y fecha
 - **Jueves 25 de junio.** Buenos Aires: el monoambiente de Malena en Almagro (o la mesa de la redacción de *La Sonda*), la regla para la escala de las fotos, el teléfono que graba.
@@ -32,51 +32,52 @@ Pedro Freire, 65 años. Junio de 2026.
 
 ### Escena 2 — La foto (viernes 26)
 - **Objetivo de Pedro:** acompañar a Malena a ver con quién se reúne su padrino, sin ser visto.
-- **Conflicto:** Olaciregui y Caroline en el bar de un hotel; Malena fotografía; Pedro reconoce los gestos de su mentor (el guante que se saca para dar la mano y se vuelve a poner, el té). Después, Malena le cuenta de dónde vino el dato del lote.
+- **Conflicto:** Olaciregui y Caroline en el bar de un hotel; Pedro sabe desde el domingo 21 que lo siguen ("¿Y La Angostura?") y deja su teléfono apagado en el monoambiente de Malena antes de salir; Malena fotografía; Pedro reconoce los gestos de su mentor (el guante que se saca para dar la mano y se vuelve a poner, el té). Después, Malena le cuenta de dónde vino el dato del lote.
 - **Resultado:** no, y además: su mentor pacta con la nieta de un nazi, y le pasó a su ahijada el dato que destapó todo "por si te sirve para lo de la Base".
 - **La decisión:** no llamar a Olaciregui para pedirle explicaciones, como hubiera hecho hace un mes. Costo: el último hilo de confianza con el hombre que lo sacó de la celda. Pregunta moral: callarle a su mentor lo que sabe, por primera vez, es lealtad a su hija.
 
 ### Escena 3 — La oferta (sábado 27)
 - **Objetivo de Pedro:** saber qué quiere Caroline de él.
-- **Conflicto:** Caroline lo cita con cortesía corporativa: dinero y una clínica de Boston para Javier, "my people" se ocupan de todo, a cambio de "lo que su padre guardó" y de su colaboración; sabe de Los Tilos, de la cuota, del corazón de Pedro. La cuota sigue atrasada y la obra social no existe.
+- **Conflicto:** Caroline lo cita con cortesía corporativa: dinero y una clínica de Boston para Javier, "my people" se ocupan de todo, a cambio de "lo que su padre guardó" y de su colaboración; sabe de Los Tilos, de la cuota, del corazón de Pedro. La cuota de junio sigue atrasada (la de mayo la pagó "un señor") y la obra social no existe.
 - **Resultado:** no: se niega.
 - **La decisión:** rechazar la clínica para su padre. Costo: el cuidado de Javier, que él solo no puede pagar; y entiende que Caroline sabe de Javier porque se lo contó Olaciregui. Pregunta moral: no vende a su padre por su padre.
 
 ### Escena 4 — Constitución (domingo 28). Escena de reacción.
 - **Objetivo de Pedro:** volver a Mar del Plata para el domingo con Javier.
-- **Conflicto:** en el andén lo espera Valeria Medina, que le rastrea el teléfono; duda delante de él, pregunta por el procedimiento, y le avisa. Después, en el tren, Lucía no atiende.
-- **Resultado:** no, y además: van a mover algo en el Brazo, y Lucía va hacia ahí sola, sin saber lo que él sabe de esa casa.
-- **La decisión (cierra la reacción):** bajar del tren en la primera parada para volver a Buenos Aires y tomar el primer vuelo a Bariloche, o seguir hasta su padre. El capítulo deja la pregunta abierta (gancho); la ficha fija que la toma: sigue hasta Mar del Plata esa noche, ve a Javier el lunes temprano y vuela el martes 30 (llega a Villa La Angostura el 1 de julio, cap-23). Costo: llega tarde. Pregunta moral: la guardia con su padre contra la guardia que le debe a Lucía por lo que calló en cap-16.
+- **Conflicto:** en el andén lo espera Valeria Medina, que le rastrea el teléfono; duda delante de él, pregunta por el procedimiento, y le avisa; y le dice por qué ahora: la Custodia aceleró desde que él fue al Brazo. Después, en el tren, Lucía no atiende, y Gastón le escribe que ella sale mañana sola.
+- **Resultado:** no, y además: van a mover algo en el Brazo, su visita a esa casa lo apuró, y Lucía va hacia ahí sola.
+- **La decisión (cierra la reacción):** escribir el aviso que en cap-16 borró, y esta vez mandarlo: «Van a mover algo en el Brazo, frente a lo de Yáñez. No vaya sola. Espéreme: llego el miércoles. P.» Y seguir hasta su padre: Mar del Plata esa noche, Javier el lunes temprano, vuelo el martes 30, Villa La Angostura el 1 de julio (cap-23). Costo: el mensaje dice, sin decirlo, que él conoce esa casa (la mitad de lo que calló), y aun así llega tarde. Ya no puede callar con el motivo de cap-16: hay un peligro con fecha. Pregunta moral: la guardia con su padre contra la guardia que le debe a Lucía; avisa, que es lo que la Armada no hizo, pero no va.
 
 ## Beats
 1. **Apertura en diálogo:** «Te estoy grabando, eh.» Malena, con la regla al costado de una fotocopia de un memo del FBI, le muestra a su padre el dato: MARINO, "Argentine naval officer, Naval Intelligence", sin nombre (P-022; PF-01 empieza a desarmarse).
 2. Malena pregunta por el viejo del Brazo: no encontró nada; "nadie lo visita en los papeles". Pregunta otra vez qué hacía él en el 96. Pedro le pone el teléfono sobre la mesa con las fotos del archivo abiertas; ella pasa una por una con la regla mental; llega a "Freire, P. Candidato." y no dice nada. Él: «Manejé. Esperé en el auto.» Ella deja de grabar (sin decirlo). Le pide copia; él se la da y le pide que no publique.
-3. **El viernes**, el bar del hotel: Pedro de espaldas en la barra, con un café que no toma, viendo en el espejo a Olaciregui sacarse el guante para darle la mano a Caroline; Olaciregui pide té. Malena, en una mesa del fondo, fotografía con el teléfono apoyado en el azucarero.
+3. **El viernes**, antes de salir, Pedro apaga su teléfono y lo deja en la mesa de Malena, al lado de la regla: «Me siguen.» Malena no pregunta quién. El bar del hotel: Pedro de espaldas en la barra, con un café que no toma, viendo en el espejo a Olaciregui sacarse el guante para darle la mano a Caroline; Olaciregui pide té. Malena, en una mesa del fondo, fotografía con el teléfono apoyado en el azucarero.
 4. Afuera, en la vereda, Malena le dice de dónde vino el dato del lote Huemul: se lo pasó su padrino en abril, "por si te sirve para lo de la Base" (R-18). Pedro no contesta; mira la puerta giratoria del hotel como miraría una salida.
 5. **Respiro:** padre e hija comen de parados en un bar de Constitución, un sándwich de miga y un café con leche, discutiendo cuántas fotos son "demasiadas" para una nota (Malena y su regla); ella le dice "pa" dos veces sin darse cuenta.
 6. **El sábado**, Caroline: inglés corporativo y castellano de escuela, agua sin gas a temperatura ambiente, guantes de cuero fino que no se saca. La oferta con cifra: una clínica en Boston para Javier, traslado médico, la deuda de Los Tilos cancelada; a cambio, lo que su padre guardó y "su colaboración con nuestro estudio batimétrico del lago". Dice "my grandfather" sin nombre.
-7. Pedro pregunta, una sola vez, cómo sabe lo de Los Tilos. Caroline sonríe y no contesta. Pedro se levanta, dice "negativo" (en serio) y deja la propina exacta.
+7. Pedro pregunta, una sola vez, cómo sabe lo de Los Tilos. Caroline sonríe y no contesta. Él pregunta por qué no se lo saca a la física, que la tiene en el bolsillo (prueba si Caroline sabe dónde está la astilla). Caroline: «A stone with an invoice is an asset. A stone taken is a lawsuit.» (por qué Wade compra y no quita, después de la caleta: `personajes.md`, Caroline reta a Hollis por escrito). Pedro se levanta, dice "negativo" (en serio) y deja la propina exacta.
 8. **El domingo**, en el andén del tren a Mar del Plata, Valeria Medina, de civil, un teléfono boca abajo. No se presenta: «Usted no me conoce de ningún lado.» Pregunta si lo que él leyó en el archivo "estaba dentro del procedimiento". Pedro no le contesta eso; le dice qué firmó su padre en 1945.
-9. Valeria duda y avisa: «Van a mover lo de Última Esperanza.» Se va antes de que el tren arranque (P-051; R-12).
+9. Valeria duda y avisa: «Van a mover lo de Última Esperanza.» Y antes de irse: «Desde que usted fue al Brazo, aceleraron.» Se va antes de que el tren arranque (P-051; R-12; la reapertura de la ladera queda atada a la visita de Pedro del 8 de junio).
 10. En el tren, Pedro llama a Lucía. No atiende. Llama otra vez. Le escribe Gastón: «Mañana temprano se va a La Angostura. Dice que el viejo la espera a ella sola. No me dijo más.»
-11. **Gancho:** Pedro mira por la ventanilla la pampa que se oscurece y entiende que ella va a llegar a esa puerta sin saber lo que él vio en ella, ni lo que van a mover enfrente; el tren sigue hacia Mar del Plata (pregunta).
+11. Pedro escribe el aviso, como en cap-16; esta vez corrige una palabra y lo manda (decisión).
+12. **Gancho:** el mensaje figura como leído a los pocos minutos. Ella no contesta. Pedro mira por la ventanilla la pampa que se oscurece; el tren sigue hacia Mar del Plata (pregunta: ¿va a esperar?).
 
 ## Emoción
 - **Beat 2:** el lector siente el alivio y el miedo de Pedro al decir la verdad corta después de las mentiras largas; lo carga cap-16 (la llamada con demasiados datos). Medio: ritmo; tres palabras donde antes hubo un párrafo.
 - **Beat 4:** traición en dos direcciones (el mentor usó a la ahijada); lo carga cap-18 ("Volvé a casa. Cuidá a tu viejo."). Medio: percepción alterada; Pedro mira la puerta giratoria.
-- **Beat 11:** culpa y miedo por otra persona; lo carga cap-16 (el mensaje borrado). Medio: omisión; Pedro no se dice lo que calló.
-- **Subtexto:** Malena no dice que tenía miedo de la respuesta del 96 desde hace años; Pedro no dice que la ficha lo humilla; Valeria no dice que leyó algo que la asustó; Caroline no dice quién le habló de Los Tilos.
+- **Beats 11 y 12:** culpa y miedo por otra persona; lo carga cap-16 (el mensaje borrado). Medio: acción desplazada (corrige una palabra, como corrigió una coma en cap-16, y esta vez manda) y omisión ("leído", sin respuesta).
+- **Subtexto:** Malena no dice que tenía miedo de la respuesta del 96 desde hace años; Pedro no dice que la ficha lo humilla ni que su visita apuró la obra; Valeria no dice que leyó algo que la asustó; Caroline no dice quién le habló de Los Tilos; Lucía, del otro lado, no dice por qué no contesta.
 
 ## Respiro
 Padre e hija comiendo de parados en un bar de Constitución, discutiendo la escala de las fotos (beat 5). Es de los dos; ella le dice "pa" sin darse cuenta.
 
 ## Relaciones
 - **R-02, Pedro y Malena:** socios; él le da las fotos y la verdad del 96.
-- **R-06, Pedro y Olaciregui:** la foto con Caroline; Pedro no lo llama.
+- **R-06, Pedro y Olaciregui:** la foto con Caroline; Pedro deja el teléfono para que no lo sigan hasta él; no lo llama.
 - **R-18, Malena y Olaciregui:** ella lo investiga; el dato del lote salió de él.
 - **R-12, Pedro y Valeria:** ella duda y avisa.
 - **R-03, Pedro y Javier:** rechaza la clínica de Boston.
-- **R-01, Lucía y Pedro:** ella no atiende; se va sola.
+- **R-01, Lucía y Pedro:** ella no atiende; él le manda el aviso; ella lo lee y se va sola igual (la decisión de ir sola pasa a ser de ella).
 
 ## Escena grande
 Ninguna.
@@ -110,7 +111,7 @@ Ninguna pieza de la historia secreta se revela entera; HS-08 y HS-09 asoman por 
 ## Exposición
 - NECESARIO: MARINO era un oficial naval argentino. Entra por documento en fragmentos (el memo con la regla) y conflicto (Malena le pregunta qué sabe él).
 - NECESARIO: Olaciregui pacta con Wade, y Wade quiere lo que tiene Pedro. Entra por hallazgo (la foto) y por conflicto (la oferta).
-- NECESARIO: la Custodia va a mover lo del Brazo. Entra por diálogo con conflicto (Valeria duda).
+- NECESARIO: la Custodia va a mover lo del Brazo, y aceleró por la visita de Pedro. Entra por diálogo con conflicto (Valeria duda).
 - TEXTURA: Constitución y el tren a Mar del Plata; el mármol del hotel; la redacción de *La Sonda*.
 
 ## Reglas del objeto en juego
@@ -120,7 +121,7 @@ Ninguna en escena.
 En diálogo: «Te estoy grabando, eh.» Contrapuntea el epígrafe de 2016 (el retiro, la primera guardia de cuatro, un hombre que se queda mirando el puerto solo): el capítulo abre con alguien que le habla y lo graba. No repite el tipo de apertura de cap-19 (imagen quieta) ni su gancho (decisión).
 
 ## Gancho final
-Pregunta: Lucía no atiende; Gastón escribe que se va sola a La Angostura; el tren sigue hacia Mar del Plata. No repite el tipo del gancho de cap-19 (decisión).
+Pregunta: el aviso de Pedro, leído y sin respuesta; el tren sigue hacia Mar del Plata. No repite el tipo del gancho de cap-19 (decisión).
 
 ## Necesidades de investigación
 1. **Archivos del FBI sobre Hitler en la Argentina**: si existe alguna mención real de un informante naval argentino y con qué fórmula (para que MARINO no copie un documento real; la nota del autor lo aclara).

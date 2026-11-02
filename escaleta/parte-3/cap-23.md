@@ -3,43 +3,44 @@
 Base: `escaleta/plan-general.md` (§1 Parte Tres, §2 cap-23), `biblia/final.md` §0 (borde de la Parte Tres), `biblia/facciones.md` §1.4, §3.4 y §6.2 (1 a 3 de julio), `biblia/revelaciones.md` (PF-03, RV-05, P-067, P-073), `biblia/lugares.md` §4 y §5, `escaleta/relaciones.md` (R-01, R-02, R-04, R-09, R-13), `escaleta/hilos.md` (nota 2: cap-23 mueve diez hilos, repartidos en escenas). Decisiones: `decisiones/parte-3.md`. Epígrafe (12 de julio de 2026; Pedro la escribe en cap-28): quién se queda de guardia; va en `epigrafes/parte-3.md`.
 
 ## Objetivo
-Las tres facciones llegan al mismo pueblo y se ven las caras: la Custodia cierra la ladera como obra privada y pone un hombre en la boca de agua; Wade se instala; el Umbral anuncia un descenso sin saber adónde y se arma. La jueza federal mira la obra por primera vez, porque Pedro le habló a un guardaparque. Lucía y Pedro vuelven a estar juntos, cada uno con un secreto, y Lucía busca a Dekker. La Parte cierra en la pregunta equivocada: la bitácora estaría en la caja que se llevó Kreimer.
+Las tres facciones llegan al mismo pueblo y se ven las caras: la Custodia cierra la ladera como obra privada y pone un hombre en la boca de agua; Wade se instala; el Umbral anuncia un descenso sin saber adónde y se arma. El juzgado federal manda a mirar la obra por primera vez, porque Pedro le habló a un guardaparque y porque el incendio de un vecino del lote tiene denuncia. Pedro carga, sin decirlo, que su visita de junio apuró la obra que terminó en el fuego. Lucía y Pedro vuelven a estar juntos, cada uno con un secreto, y Lucía busca a Dekker. La Parte cierra en la pregunta equivocada: la bitácora estaría en la caja que se llevó Kreimer.
 
 ## POV
-Pedro Freire, 65 años. Julio de 2026.
+Pedro Freire, 64 años (nació el 11 de septiembre de 1961). Julio de 2026.
 
 ## Ubicación y fecha
-- **Miércoles 1 de julio, mediodía.** La casa de Tomás quemada: ceniza, la chapa retorcida, un reloj de pared derretido, los palos negros del muelle; Tomás sentado en una piedra frente a la ceniza, con la Chola. La casa del vecino del bote.
+- **Miércoles 1 de julio, mediodía.** La casa de Tomás quemada: ceniza, la chapa retorcida, un reloj de pared derretido, los palos negros del muelle y el casco negro de la lancha; las huellas de la autobomba de los bomberos voluntarios, que vinieron a las seis y media llamados por el vecino y ya se fueron; un patrullero de la policía de Neuquén con un agente que toma nota; Tomás sentado en una piedra frente a la ceniza, con la Chola. La casa del vecino del bote.
 - **Jueves 2.** La huella al lote Dörr y el portón nuevo de la obra ("estudio geotécnico"), seguridad contratada; la seccional de guardaparques; la ruta 231; un hotel de El Cruce con una pick-up estacionada de culata; una cabaña alquilada en La Villa.
-- **Viernes 3.** La cabaña; el aeropuerto de Bariloche (Malena llega en el vuelo de la tarde); de noche, la cabaña.
+- **Viernes 3.** A la mañana, la camioneta del juzgado federal en el portón de la obra; la cabaña; el aeropuerto de Bariloche (Malena llega en el vuelo de la tarde); de noche, la cabaña.
 - **Qué hace el lugar.** Encierro y multitud que empieza: un pueblo de invierno, todavía vacío, que en tres días junta a la Custodia, a Wade, a una jueza y a una caravana anunciada. El Brazo, desde la orilla quemada, es la tumba que todos miran.
 
 ## Extensión objetivo
-**Extensión objetivo**: 5.500 palabras
-- Escena 1, la ceniza: 1.000.
-- Escena 2, lo que vio: 1.400.
-- Escena 3, el portón: 1.700.
+**Extensión objetivo**: 6.000 palabras
+- Escena 1, la ceniza: 1.300.
+- Escena 2, lo que vio: 1.300.
+- Escena 3, el portón: 2.000.
 - Escena 4, la caja: 1.400.
+(Quinientas más que en la primera versión: el Estado en la ceniza, Hollis en persona y el paso a Dekker. Las compensa cap-17, que baja quinientas.)
 
 ## Escenas
 
 ### Escena 1 — La ceniza (miércoles 1, mediodía)
 - **Objetivo de Pedro:** encontrar a Lucía.
-- **Conflicto:** donde estaba la casa que lo recibió en cap-16 hay ceniza; Tomás, en una piedra, con la gata, no habla; Pedro no sabe si Lucía estaba adentro.
-- **Resultado:** sí, pero: Lucía está viva, durmiendo en la casa del vecino; Tomás perdió todo.
-- **La decisión:** sentarse al lado de Tomás y no decir nada, ni preguntar quién fue. Costo: deja pasar la hora en que habría que hacer algo (denunciar, llamar) por quedarse con un viejo. Pregunta moral: el silencio que acompaña, no el que encubre.
+- **Conflicto:** donde estaba la casa que lo recibió en cap-16 hay ceniza; Tomás, en una piedra, con la gata, no habla; Pedro no sabe si Lucía estaba adentro. Los bomberos ya se fueron; el agente de la policía de Neuquén tiene que cerrar su acta y le ofrece a Tomás la versión que tiene a mano: «La estufa a leña, ¿no, don? Se le quedó prendida.» Tomás no contesta. Pedro sabe, por Valeria, que la Custodia aceleró por su visita.
+- **Resultado:** sí, pero: Lucía está viva, durmiendo en la casa del vecino; Tomás perdió todo; y el acta dice "estufa a leña".
+- **La decisión:** no contradecir la versión de la estufa delante del policía, porque Tomás no habla y no le corresponde a él hablar por Tomás; sentarse a su lado y no decir nada. Costo: deja en un acta oficial una versión falsa que cubre a la Custodia, el mismo tipo de papel que él le reprocha a la Armada (el parte del periscopio), y se queda con la culpa de que su visita apuró el fuego. Pregunta moral: el silencio que acompaña y el que encubre, en un mismo gesto; Pedro elige el primero sabiendo que hace también el segundo.
 
 ### Escena 2 — Lo que vio (miércoles 1, tarde)
 - **Objetivo de Pedro:** saber qué le pasó a Lucía y por qué fue sola.
-- **Conflicto:** ella le cuenta lo que vio, también a Raúl sobrio, y calla lo de 2003; él calla que en cap-16 estuvo en esa casa y no se lo dijo; ella sabe, por Tomás, que "un caballero de la Armada" vino antes que ella.
-- **Resultado:** sí, pero: se cuentan lo que pueden y se quedan cada uno con un secreto.
-- **La decisión:** no reprocharle que fue sola, sabiendo que él calló primero. Costo: queda debiendo una verdad que ella no le reclama. Pregunta moral: los dos eligen no pedirse cuentas, y eso los une y los deja solos.
+- **Conflicto:** ella le cuenta lo que vio, también a Raúl sobrio, y calla lo de 2003; él calla lo de 1996 (por qué conocía esa casa); ella sabe, por Tomás, que "un caballero de la Armada" vino antes que ella; él sabe que ella leyó su aviso ("leído") y no esperó.
+- **Resultado:** sí, pero: se cuentan lo que pueden y se quedan cada uno con un secreto, y cada uno con un reproche que no hace.
+- **La decisión:** no reprocharle que leyó el aviso y fue sola, sabiendo que él calló primero. Costo: queda debiendo una verdad que ella no le reclama, y se traga el miedo de las dos noches. Pregunta moral: los dos eligen no pedirse cuentas, y eso los une y los deja solos.
 
 ### Escena 3 — El portón (jueves 2)
 - **Objetivo de Pedro:** ver qué está haciendo la Custodia en la ladera.
-- **Conflicto:** el portón cerrado, la seguridad contratada que no lo deja pasar, unos guantes de cuero que reconoce detrás del alambrado (Ibarra); en el pueblo, la pick-up de culata en un hotel; el video de Ismael; Nadia que llama a Lucía: Funes compró armas.
-- **Resultado:** no, y además: no puede entrar; y cuando cuenta en la seccional lo que vio, deja su nombre.
-- **La decisión:** ir a la seccional de guardaparques y contar, con su grado y su nombre, que en un lote rodeado de Parque se está moviendo tierra sobre una cueva del lago y que vio buzos frente a esa costa en junio. Costo: su nombre en un acta, una semana después del comunicado que lo llama inestable, y la Custodia (que le sigue el teléfono) lo va a saber. Pregunta moral: primera vez que usa a una institución contra otra en lugar de callar.
+- **Conflicto:** el portón cerrado, la seguridad contratada que no lo deja pasar, un hombre detrás del alambrado que revisa dos veces el candado; en el hotel de El Cruce, Hollis, que lo reconoce de la barranca y le paga el café; el video de Ismael; Nadia que llama a Lucía: Funes compró armas.
+- **Resultado:** no, y además: no puede entrar; Wade le muestra que también lo tiene; y cuando cuenta en la seccional lo que vio, deja su nombre.
+- **La decisión:** ir a la seccional de guardaparques y contar, con su grado y su nombre, que en un lote rodeado de Parque se está moviendo tierra sobre una cueva del lago y que vio buzos frente a esa costa en junio. Costo: su nombre en un acta, nueve días después del comunicado que lo llama inestable, y la Custodia (que le sigue el teléfono) lo va a saber. Pregunta moral: primera vez que usa a una institución contra otra en lugar de callar.
 
 ### Escena 4 — La caja (viernes 3). Escena de reacción.
 - **Objetivo de Pedro:** que Lucía y Malena no vean lo que le cobra el corazón.
@@ -48,45 +49,47 @@ Pedro Freire, 65 años. Julio de 2026.
 - **La decisión (cierra la reacción):** guardar el blíster en el bolsillo y no decirle a nadie cuánto le duele. Costo: el corazón, a escondidas (PF-11). Pregunta moral: la guardia de cuatro, aplicada a sí mismo.
 
 ## Beats
-1. **Apertura en diálogo:** el vecino del bote, en la huella, antes de que Pedro baje del auto: «Desde las seis está ahí.» Pedro ve el humo bajo, la chapa retorcida, y a Tomás en una piedra frente a la ceniza, con la Chola en la falda.
-2. Pedro se sienta en otra piedra al lado de Tomás y no dice nada. Un reloj de pared derretido entre las cenizas. La Chola no se deja tocar por Pedro (respiro). Al rato Tomás dice solo: «La señorita está en lo del vecino. Duerme.» (R-09).
-3. **Lo que vio:** Lucía, con la campera de Tomás todavía puesta, le cuenta la cámara, Brandt, Zubiría, la gota; y a Raúl: «Estaba sobrio. Solo. Anotaba la hora.» Y después: «Mi mamá tenía razón.» (R-04, P-013). No dice nada de 2003; Pedro nota que hay algo que salta.
-4. Ella dice que Tomás le contó que "un caballero de la Armada" vino a principios de mes. Lo mira. Él dice: «Fui.» Nada más. Ninguno de los dos pregunta por qué el otro no dijo (R-01: juntos otra vez, con dos secretos). Ella anota en la planilla los doce minutos de la duda y los seis pasos; él mira cómo anota.
-5. **Jueves, el portón:** carteles de "estudio geotécnico", seguridad contratada, el ruido del compresor arriba. Detrás del alambrado, un hombre de guantes de cuero que revisa dos veces que el portón quedó cerrado: Pedro lo reconoce del estacionamiento del CAB por lo que le contó Lucía (Ibarra). En la boca de agua, desde la ruta, un hombre con un bote amarrado frente a la visera (H-05).
-6. Pedro va a la seccional de guardaparques: cuenta lo que vio, con su grado y su nombre; el guardaparque escribe un informe. A la tarde, una camioneta blanca del juzgado federal y la jueza inspeccionando la obra con el guardaparque; los papeles del lote en regla; la jueza mira la ladera un rato largo y se va (P-067).
-7. En El Cruce, la pick-up estacionada de culata en la puerta de un hotel: Hollis se instaló (H-06). En el teléfono de Lucía, el video de Ismael: anuncia la caravana del Descenso "al lugar donde la nave espera", sin decir dónde (P-055). Nadia llama a Lucía: Funes compró armas (P-054). Pedro oye la mitad.
-8. Lucía busca a Dekker por sus publicaciones (es físico; firma papers); encuentra un correo. Escribe, con Pedro al lado, en castellano: «Su protocolo tiene una operadora número 17. Yo la vi.» (P-073). Pedro: «¿Qué protocolo?» Ella: «El del péndulo.» Lo manda.
-9. **Viernes:** Malena llega en el vuelo de la tarde con la cámara y la regla; la Chola se le sube a la falda (respiro). Tomás tose en la cabaña; tiene fiebre; dice que no es nada (siembra de su internación del 4).
+1. **Apertura en diálogo:** el vecino del bote, en la huella, antes de que Pedro baje del auto: «Desde que amaneció está ahí.» Pedro ve el humo bajo, la chapa retorcida, el casco negro de la lancha contra los palos del muelle, el patrullero, y a Tomás en una piedra frente a la ceniza, con la Chola en la falda. El vecino, bajo: «Los bomberos vinieron a las seis y media. Ya no había qué. La lancha era la única que llegaba allá enfrente, ¿sabe?»
+2. El agente de Neuquén le ofrece a Tomás la estufa a leña; Tomás no contesta; el agente escribe. Pedro no dice nada (decisión). Se sienta en otra piedra al lado de Tomás. Un reloj de pared derretido entre las cenizas. La Chola no se deja tocar por Pedro (respiro). Cuando el patrullero se va, Tomás dice solo: «La señorita está en lo del vecino. Duerme.» (R-09).
+3. **Lo que vio:** Lucía, con la campera de Tomás todavía puesta, le cuenta la cámara, Brandt, Zubiría, la gota; y a Raúl: «Estaba sobrio. Solo. Anotaba la hora. Estaba contento.» Y después: «Mi mamá tenía razón.» (R-04, P-013). No dice nada de 2003; Pedro nota que hay algo que salta.
+4. Ella dice que Tomás le contó que "un caballero de la Armada" vino a principios de mes. Lo mira. Él dice: «Fui.» Nada más. Ella saca el teléfono, abre el aviso del domingo, lo deja sobre la mesa entre los dos, y no dice nada; él tampoco (el "No vaya sola" queda a la vista). Ninguno de los dos pregunta por qué el otro no dijo ni por qué no esperó (R-01: juntos otra vez, con dos secretos). Ella anota en la planilla los doce minutos de la duda y los seis pasos; él mira cómo anota.
+5. **Jueves, el portón:** carteles de "estudio geotécnico", seguridad contratada, el ruido del compresor arriba. Detrás del alambrado, un hombre de guantes de cuero que revisa dos veces que el candado del portón quedó cerrado; Pedro no sabe quién es; el lector sí (Ibarra, cap-10 y cap-14). En la boca de agua, desde la ruta, un hombre con un bote amarrado frente a la visera (H-05).
+6. Pedro va a la seccional de guardaparques: cuenta lo que vio, con su grado y su nombre; el guardaparque escribe un informe para la intendencia del Parque y le dice que a la mañana la policía le pasó la denuncia del incendio del vecino del lote; que con las dos cosas "esto va a ir a la federal".
+7. En El Cruce, la pick-up estacionada de culata en la puerta de un hotel. Pedro entra a pedir un café en la barra. Hollis, en una mesa, con el chicle de nicotina, lo reconoce de la barranca de la caleta; cuando Pedro va a pagar, el café ya está pago. Hollis levanta la taza desde la mesa: «For the road, captain.» Pedro deja el billete igual sobre la barra y sale (Wade se instaló y lo tiene contado; H-06, P-002). En la cabaña, en el teléfono de Lucía, el video de Ismael, en dos frases: la caravana del Descenso "al lugar donde la nave espera", sin decir dónde (P-055). Nadia llama a Lucía: Funes compró armas (P-054). Pedro oye la mitad.
+8. **El paso a Dekker.** Lucía busca "Pfister" y encuentra la página de la fundación: Konrad Pfister, 1908-1989, "pionero del guiado inercial", "investigación aplicada en Alemania hasta 1945", una foto de civil, de viejo. Le muestra a Pedro la pantalla y dice en voz alta la cadena, una pieza por vez: «My grandfather's protocols.» «¿Con un péndulo?» Inercia: lo que ella midió con un péndulo que se detiene. Un físico alemán con protocolos hasta 1945, y una muchacha con un número colgado del cuello. «A los presos los numeraban.» Busca a Dekker por sus publicaciones (es físico; firma papers); encuentra un correo. Escribe, con Pedro al lado, en castellano: «Su protocolo tiene una operadora número 17. Yo la vi.» (P-073). Pedro: «¿Y si no existe?» Ella: «Entonces no contesta.» Lo manda: es una apuesta, y ella lo sabe.
+9. **Viernes:** a la mañana, de camino al aeropuerto, Pedro ve en el portón de la obra una camioneta blanca del juzgado federal: un secretario y un perito con el guardaparque, mirando papeles que están en regla; el secretario mira la ladera un rato largo antes de subir (P-067: la jueza todavía no viene; viene su juzgado). A la tarde, Malena llega en el vuelo con la cámara y la regla; la Chola se le sube a la falda (respiro). Tomás tose en la cabaña; tiene fiebre; dice que no es nada (siembra de su internación del 4).
 10. En la cocina, Pedro toma doble dosis con un vaso de agua de la canilla. Malena entra a buscar un mate, lo ve, y no dice nada (P-040; R-02).
 11. A la noche, los tres con el croquis de 1953 en el teléfono de Pedro, que ahora saben dónde es. Pedro: el cuaderno del recibo, Zubiría se lo guardó en el capote (lo vio Lucía en la caleta, cap-13); dónde estará. Lucía, que tiene en la cabeza el sello "S.I.N. C.C. A. Zubiría" de la caja de plomo que midió el primer día: «H-41.» Y después: «Kreimer se la llevó.»
 12. **Gancho:** la frase queda en la mesa; Pedro no reconoce el apellido más que como el del director de Lucía; Lucía no dice nada más (pregunta; PF-03 en su punto más alto).
 
 ## Emoción
-- **Beat 2:** duelo sin palabras; lo carga cap-21 (la casa entera, la loza, los relojes) y cap-16 (la loza buena para Pedro). Medio: objeto cargado (el reloj derretido); omisión (nadie habla).
-- **Beat 4:** el lector ve dos personas que se perdonan sin decirlo lo que el lector sabe que no se dijeron. Lo cargan cap-16 (el mensaje borrado) y cap-21 (la lapicera quieta de Lucía). Medio: ritmo; "Fui." y nada.
+- **Beat 2:** duelo sin palabras y una complicidad que Pedro elige; lo carga cap-21 (la casa entera, la loza, los relojes), cap-16 (la loza buena para Pedro) y cap-18 (el parte del periscopio: un papel oficial falso). Medio: objeto cargado (el reloj derretido, el acta); omisión (nadie habla).
+- **Beat 4:** el lector ve dos personas que se perdonan sin decirlo lo que el lector sabe que no se dijeron. Lo cargan cap-16 (el mensaje borrado), cap-20 (el aviso mandado, "leído") y cap-21 (la lapicera quieta de Lucía). Medio: ritmo; "Fui." y nada; objeto cargado (el teléfono entre los dos).
 - **Beat 10:** el lector ve lo que Lucía no ve y teme por Pedro (PF-11 hace su trabajo); lo carga el epígrafe de 2019 y cap-18 (la celda). Medio: el gesto; Malena busca el mate y no lo encuentra.
 - **Beat 11:** el lector, que sabe desde cap-05 que Lucía calla lo de Kreimer, oye la frase como acusación aunque ella la diga como dato. Medio: omisión; Lucía no dice nada más.
-- **Subtexto:** Lucía calla 2003 y lo que sabe de Kreimer; Pedro calla 1996 y el corazón; Malena calla que vio el blíster; Tomás calla la fiebre.
+- **Subtexto:** Lucía calla 2003 y lo que sabe de Kreimer, y por qué no esperó; Pedro calla 1996, el corazón y que su visita apuró la obra; Malena calla que vio el blíster; Tomás calla la fiebre y quién quemó la casa.
 
 ## Respiro
 La Chola, que no se deja tocar por Pedro (beat 2) y se le sube a la falda a Malena (beat 9). Es de la gata, con Tomás de testigo: «Las mujeres le gustan más, fíjese.»
 
 ## Relaciones
-- **R-09, Pedro y Tomás:** Pedro se sienta a su lado frente a la ceniza y no dice nada.
-- **R-01, Lucía y Pedro:** juntos otra vez, con dos secretos; él no le reprocha que fue sola, ella no le reprocha que él fue antes.
+- **R-09, Pedro y Tomás:** Pedro se sienta a su lado frente a la ceniza y no dice nada, ni ante el policía.
+- **R-01, Lucía y Pedro:** juntos otra vez, con dos secretos; él no le reprocha que leyó el aviso y fue sola, ella no le reprocha que él fue antes y calló.
+- **Pedro y Hollis** (sin relación propia en `relaciones.md`; sostiene H-06): Hollis le paga el café; Pedro sabe que Wade lo tiene contado.
 - **R-04, Lucía y Susana** (por Pedro): "Mi mamá tenía razón."
 - **R-02, Pedro y Malena:** ella ve la doble dosis y no dice nada.
-- **R-13, Lucía y Dekker:** ella le escribe; lo busca para usarlo.
+- **R-13, Lucía y Dekker:** ella le escribe; lo busca para usarlo, con una apuesta.
 - **R-05, Lucía y Kreimer:** "Kreimer se la llevó."
 
 ## Escena grande
 Ninguna. (El capítulo de convergencia reparte diez hilos en cuatro escenas; ninguno se resume.)
 
 ## Promesas que siembra
-- **P-067** La jueza federal con jurisdicción en Villa La Angostura: la inspección de la obra por el informe del guardaparque (al que habló Pedro).
+- **P-067** La jueza federal con jurisdicción en Villa La Angostura: su juzgado manda a mirar la obra (un secretario y un perito, el viernes 3) por el informe del guardaparque, al que habló Pedro, y por la denuncia del incendio del vecino del lote. La jueza en persona queda para cap-28.
+- Siembra sin ID: la versión oficial "estufa a leña" en el acta de la policía de Neuquén (el libro la puede desmentir después; ver `decisiones/parte-3.md`).
 - **P-073** "Su protocolo tiene una operadora número 17. Yo la vi.": el mensaje de Lucía a Dekker.
 - Siembra sin ID: la fiebre y la tos de Tomás (internación del 4, cap-27).
-- Progreso de **P-003** y **P-004** (H-41 y la bitácora: la pregunta), **P-014** y **P-015** ("Kreimer se la llevó"), **P-040** (la doble dosis), **P-050** (Malena llega), **P-052** (el correo a Dekker), **P-054** (Funes compra armas), **P-055** (la caravana), **P-026** (el croquis, ahora con lugar), **P-039** (epígrafe: quién se queda de guardia), **P-071** (los seis pasos en la planilla).
+- Progreso de **P-003** y **P-004** (H-41 y la bitácora: la pregunta), **P-002** (Hollis le paga el café), **P-014** y **P-015** ("Kreimer se la llevó"), **P-040** (la doble dosis), **P-050** (Malena llega), **P-052** (el correo a Dekker), **P-054** (Funes compra armas), **P-055** (la caravana), **P-026** (el croquis, ahora con lugar), **P-039** (epígrafe: quién se queda de guardia), **P-071** (los seis pasos en la planilla).
 
 ## Promesas que paga
 Ninguna completa. (Es el cierre de Parte en pregunta; los pagos de la convergencia van a la Parte Cinco.)
@@ -99,15 +102,15 @@ Ninguna completa. (Es el cierre de Parte en pregunta; los pagos de la convergenc
 - **RV-07**: Tomás enfermo (vis. 1; prepara el hospital de cap-27).
 
 ## Revelación
-- Que la Custodia cerró la ladera como obra privada y vigila la boca de agua; que la jueza federal ya miró la obra.
+- Que la Custodia cerró la ladera como obra privada y vigila la boca de agua; que el juzgado federal ya mandó a mirar la obra; que la lancha quemada era la única que llegaba a la boca de agua.
 - Que Wade, el Umbral y la Custodia están, o van a estar, en el mismo lugar.
 - Para Lucía y Pedro (y el lector): que H-41, la caja de plomo con el sello de Zubiría que se llevó Kreimer, puede tener el cuaderno.
 Ninguna pieza de la historia secreta.
 
 ## Recordatorios
 - **Malena** (cap-20): en persona, con un rasgo (la cámara, la regla) y un acto (busca el mate y ve el blíster).
-- **Ibarra** (cap-14 en persona): los guantes de cuero y la doble revisión del portón.
-- **Hollis** (cap-19): la pick-up de culata.
+- **Ibarra** (cap-14 en persona): los guantes de cuero y la doble revisión del candado; lo reconoce el lector, no Pedro.
+- **Hollis** (cap-19): la pick-up de culata, el chicle, el café pago.
 - **Ismael** (cap-19): el video.
 - **Nadia** (cap-19, cap-22 por mensaje): la llamada.
 - **Dekker** (cap-19): el correo.
@@ -116,7 +119,7 @@ Ninguna pieza de la historia secreta.
 
 ## Exposición
 - NECESARIO: la Custodia trabaja en la ladera con portón y seguridad, y vigila la boca de agua. Entra por hallazgo (el portón, el hombre del bote).
-- NECESARIO: una jueza federal ya inspeccionó la obra. Entra por acción de Pedro (la seccional) y por hallazgo (la camioneta del juzgado).
+- NECESARIO: el juzgado federal ya mandó a mirar la obra. Entra por acción de Pedro (la seccional) y por hallazgo (la camioneta del juzgado en el portón).
 - NECESARIO: H-41, la caja del sello de Zubiría, se la llevó Kreimer el primer día. Entra por diálogo con conflicto (la pregunta de dónde está el cuaderno).
 - TEXTURA: las vacaciones de invierno que empiezan (Neuquén y Río Negro desde el 13); cadenas en las ruedas; la seccional de guardaparques.
 
@@ -124,7 +127,7 @@ Ninguna pieza de la historia secreta.
 Ninguna en escena. La planilla de Lucía registra los doce minutos de la duda y los seis pasos (R15, R18); nada se resuelve.
 
 ## Apertura
-En diálogo: el vecino del bote, «Desde las seis está ahí.», antes de que Pedro baje del auto; después, Tomás en la piedra frente a la ceniza. Hace eco del epígrafe (12 de julio: quién se queda de guardia): un hombre sentado de guardia frente a lo que perdió. No repite el tipo de apertura de cap-22 (continuación directa) ni su gancho (imagen): la imagen de Tomás entra después de la línea de diálogo.
+En diálogo: el vecino del bote, «Desde que amaneció está ahí.», antes de que Pedro baje del auto; después, Tomás en la piedra frente a la ceniza. Hace eco del epígrafe (12 de julio: quién se queda de guardia): un hombre sentado de guardia frente a lo que perdió. No repite el tipo de apertura de cap-22 (continuación directa) ni su gancho (imagen): la imagen de Tomás entra después de la línea de diálogo.
 
 ## Gancho final
 Pregunta: «Kreimer se la llevó.» (`final.md` §0: cierre de la Parte Tres). Sostiene PF-03. No repite el tipo del gancho de cap-22 (imagen), ni el tipo de apertura de cap-24 (documento).

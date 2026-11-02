@@ -6,7 +6,7 @@ Base: `escaleta/plan-general.md` (§1 Parte Tres, §2 cap-18), `biblia/facciones
 Pedro intenta sacar la verdad de su padre del archivo de la institución sin dejar de ser oficial, y la institución lo trata como trata a los testigos: lo encierra, lo libera con una palmada y lo declara inestable. Se lleva en el teléfono el procedimiento que va a matar a Tomás, su propio nombre en una lista y la prueba de lo que le hicieron firmar a su padre.
 
 ## POV
-Pedro Freire, 65 años. Junio de 2026.
+Pedro Freire, 64 años (nació el 11 de septiembre de 1961). Junio de 2026.
 
 ## Ubicación y fecha
 - **Viernes 19 de junio.** Base Naval Mar del Plata: la guardia de la entrada, los carteles del centenario, la oficina de personal donde le niegan los legajos; el pabellón de archivo de ladrillo con las cajas a medio embalar (la Base "en venta" desde el 4, HECHO desmentido por Defensa). Un bar del puerto con el suboficial (R) Basualdo.
@@ -33,8 +33,8 @@ Pedro Freire, 65 años. Junio de 2026.
 
 ### Escena 2 — El archivo (sábado 20, noche)
 - **Objetivo de Pedro:** encontrar los papeles de 1945 que nombran a su padre.
-- **Conflicto:** cajas embaladas, índices que remiten a otros índices, la linterna del teléfono, el tiempo (Basualdo afuera con el cigarrillo como reloj); y lo que encuentra sin buscar: su propio nombre.
-- **Resultado:** sí, pero: encuentra todo lo que buscaba, y además lo que no quería saber de sí mismo.
+- **Conflicto:** cajas embaladas para el traslado del lunes, índices que remiten a otros índices, la linterna del teléfono, el tiempo (Basualdo afuera con el cigarrillo como reloj); y lo que encuentra en la misma carpeta que buscaba otra cosa: su propio nombre.
+- **Resultado:** sí, pero: encuentra lo que buscaba en dos carpetas (la de su padre y la de la clausura), y además lo que no quería saber de sí mismo.
 - **La decisión:** fotografiar también la hoja con su nombre ("no apto por exceso de escrúpulo"), que podría dejar en la caja sin que nadie lo sepa. Costo: guarda la prueba de lo que fue para su mentor. Pregunta moral: el testigo empieza por no editarse a sí mismo.
 
 ### Escena 3 — Valeria y la celda (sábado 20 a domingo 21)
@@ -51,30 +51,30 @@ Pedro Freire, 65 años. Junio de 2026.
 
 ## Beats
 1. **Apertura en documento:** la nota de la oficina de personal, en fragmentos, con su fórmula ("Se informa al Sr. Capitán de Navío (R) que la documentación solicitada no se encuentra disponible para su consulta en razón de…"); Pedro la lee de pie en el pasillo, entre cajas con etiquetas de mudanza.
-2. Basualdo en un bar del puerto, que fue archivero en los noventa: la llave del pabellón "que nadie cambió desde el 82" (respiro); no pregunta para qué; pone una condición: él se queda afuera fumando, y si apaga el cigarrillo es que viene alguien.
+2. Basualdo en un bar del puerto, que fue archivero en los noventa: la llave del pabellón "que nadie cambió desde el 82" (respiro); no pregunta para qué; pone una condición: él se queda afuera fumando, y si apaga el cigarrillo es que viene alguien. Y un reloj: el lunes 22 vienen los camiones de la mudanza, y las cajas del Archivo Especial 45 salen primero; por eso las bajaron al pabellón de la llave vieja, junto al portón de carga, a esperar el traslado y no la custodia de siempre. «Si es esta semana, es mañana. El lunes ya no están.»
 3. **Sábado a la noche:** cruzan el patio; el galpón de buzos a la izquierda; Pedro mira hacia adelante (vis. 1; RV-10). La llave entra con esfuerzo y abre.
-4. El Archivo Especial 45, a medio embalar. Primero lo que buscaba: el parte de vigía del 18 de julio de 1945, periscopio frente a San Antonio Este, firmado "marinero Javier Freire", con la letra de Zubiría en el cuerpo y la de su padre solo en la firma (P-061; PF-14 se desarma: nunca hubo periscopio). El parte de Zubiría del 7 de julio: "el marinero Freire, J., permaneció 4 h 11 min sin responder a estímulos" (la cifra de los registros de la Parte Cinco).
-5. La hoja con los destinos de los siete del puesto de San Antonio Este, y la ficha: "J. Freire. Testigo. Confiable." Pedro lee "Confiable" como lo leería de un subordinado suyo.
-6. La carpeta del procedimiento de clausura, 1953: tres cargas, un croquis de una galería con un túnel y una ladera, sin nombre de lugar, solo coordenadas y "con lo que haya adentro" (P-026). Pedro, que no sabe todavía dónde es, lo fotografía porque el croquis le recuerda la sonda del martes 9 en el Brazo: no lo une.
-7. La lista de custodios, con una columna de fechas de "bautismo" (todas en mayo, sin día de la semana) y nombres que conoce de la cámara de oficiales. En 1996: "Freire, P. Candidato. Hijo de J. Freire. No apto por exceso de escrúpulo." (P-017 releído; R-06).
-8. En el índice de 1997, una línea entre otras: "sobre CAB: entregado; constancia en poder del destinatario" (P-018, vis. 2). Pedro la fotografía con todo lo demás y no se detiene; el escritor no la subraya.
-9. Afuera, el cigarrillo de Basualdo se apaga. Una linterna. Valeria Medina, teniente de navío, dos teléfonos, uno boca abajo: lo conoce por su nombre y por su grado. Lee la lista que él tiene abierta; ve su nombre; lo mira; no le pide el teléfono (P-051). Pedro entiende que no se lo pidió a propósito.
+4. El Archivo Especial 45, a medio embalar. Busca por apellido y encuentra una sola carpeta, "Freire, J. — San Antonio Este, 1945": adentro, el parte de vigía del 18 de julio de 1945, periscopio frente a San Antonio Este, firmado "marinero Javier Freire", con la letra de Zubiría en el cuerpo y la de su padre solo en la firma (P-061; PF-14 se desarma: nunca hubo periscopio); abrochado detrás, el parte de Zubiría del 7 de julio: "el marinero Freire, J., permaneció 4 h 11 min sin responder a estímulos" (la cifra de los registros de la Parte Cinco).
+5. En la misma carpeta, la hoja con los destinos de los siete del puesto de San Antonio Este, y la ficha: "J. Freire. Testigo. Confiable." Pedro lee "Confiable" como lo leería de un subordinado suyo.
+6. La carpeta de al lado, del mismo legajo de Zubiría, se llama "Clausura" (el bautismo y la clausura son una sola doctrina): el procedimiento de 1953, tres cargas, un croquis de una galería con un túnel y una ladera, sin nombre de lugar y sin coordenadas, solo referencias locales ("boca de tierra", "túnel", "cámara", "nivel del lago", cotas en metros desde la playa) y "con lo que haya adentro" (P-026). Pedro lo fotografía porque la ladera dibujada se parece a la que vio el martes 9 en el Brazo, y no puede probarlo: no hay un solo dato que la ubique.
+7. En la misma carpeta, la lista de custodios, con una columna de fechas de "bautismo" (todas en mayo, sin día de la semana) y nombres que conoce de la cámara de oficiales. En 1996: "Freire, P. Candidato. Hijo de J. Freire. No apto por exceso de escrúpulo." (P-017 releído; R-06).
+8. Al cerrar la caja, en el estante de abajo, una caja de plomo chica, embalada, con un rótulo a mano: "H-9 — 1997". Pedro reconoce a medias la sigla (Lucía le nombró H-9 en cap-12) y la fotografía sin tocarla. Pegado a la tapa de la caja de cartón, el índice de 1997, y en él una línea entre otras: "sobre CAB: entregado; constancia en poder del destinatario" (P-018, vis. 2). Pedro fotografía la tapa con todo lo demás y no se detiene; el escritor no la subraya.
+9. Afuera, el cigarrillo de Basualdo se apaga. Una linterna. Valeria Medina, teniente de navío, dos teléfonos, uno boca abajo: lo conoce por su nombre y por su grado. Lee la lista que él tiene abierta; ve su nombre; lo mira; no le pide el teléfono (P-051). En la guardia, delante de él, llena el acta de la detención y en "elementos en poder del causante" escribe "sin elementos". Pedro entiende que no se lo pidió a propósito.
 10. La celda: el banco de cemento, la luz que no se apaga, un dolor que le baja por el brazo izquierdo; cuenta las pastillas que no tiene; a la madrugada se le pasa (P-040).
-11. Domingo a la mañana, Olaciregui en persona, con un regalo chico (un paquete de galletitas para Javier), se saca el guante para darle la mano: «Volvé a casa. Cuidá a tu viejo.» Pedro: «Sí, señor.» Sube al auto. Olaciregui no menciona el teléfono.
-12. **Los Tilos:** la cuota de mayo, paga en efectivo "por un señor muy amable". Javier se lleva la mano a la gorra: «Sin novedad, señor.» Rosa le sirve el caldo que guardó desde el domingo que faltó. **Gancho (martes 23):** el comunicado de la Armada sobre "un oficial retirado con antecedentes cardíacos y emocionales" que "ingresó sin autorización a dependencias en proceso de reorganización"; esa noche suena el teléfono, es Malena, y le dice: «Pa.» (dato).
+11. Domingo a la mañana, Olaciregui en persona, con un regalo chico (un paquete de galletitas para Javier), se saca el guante para darle la mano. Firma el acta de Valeria después de leerla entera, sin cambiar una palabra. En el auto, como al pasar: «¿Y La Angostura? Linda en junio.» Pedro entiende que lo siguieron hasta la casa de Tomás. «Volvé a casa. Cuidá a tu viejo.» Pedro: «Sí, señor.» Olaciregui no menciona el teléfono: sabe que Pedro lleva las fotos y lo deja salir con ellas, porque el comunicado del martes va a convertir cualquier cosa que muestre en la palabra de un inestable (método 2). El escritor no lo explica; el lector lo arma en el gancho.
+12. **Los Tilos:** la cuota de mayo, paga en efectivo "por un señor muy amable". Javier se lleva la mano a la gorra: «Sin novedad, señor.» Rosa le sirve el caldo del domingo (el 14 vino, como siempre; el único domingo que faltó fue el 7). **Gancho (martes 23):** el comunicado de la Armada sobre "un oficial retirado con antecedentes cardíacos y emocionales" que "ingresó sin autorización a dependencias en proceso de reorganización"; esa noche suena el teléfono, es Malena, y le dice: «Pa.» (dato).
 
 ## Emoción
 - **Beat 5:** el lector siente, antes que Pedro, lo que vale "Confiable" en esa institución: lo carga cap-00 (el "Usted estaba de guardia" del 18 de julio y la lapicera). Medio: objeto cargado (la firma torcida, que el lector vio hacerse).
 - **Beat 7:** humillación sin testigos; lo carga cap-16 (el auto de 1996). Medio: acción desplazada; Pedro endereza la pila de carpetas que acaba de desordenar antes de fotografiar su propio nombre.
 - **Beat 12:** el epígrafe vuelve en boca del padre ("Sin novedad") y el lector oye las dos guardias, la de 1945 y una de 1984 que todavía no sabe qué fue. Medio: omisión; Pedro no contesta el parte de su padre.
-- **Subtexto:** Valeria no dice que duda; Olaciregui no dice que pagó la cuota ni que sabe del teléfono; Pedro no dice que leyó su nombre. Malena no dice por qué llama; "pa" lo dice todo.
+- **Subtexto:** Valeria no dice que duda (el acta dice "sin elementos"); Olaciregui no dice que pagó la cuota ni que sabe del teléfono: dice "La Angostura" para que Pedro sepa que lo siguen; Pedro no dice que leyó su nombre. Malena no dice por qué llama; "pa" lo dice todo.
 
 ## Respiro
 El suboficial Basualdo y la llave "que nadie cambió desde el 82", con su método de vigilancia por cigarrillo. Es de Basualdo, con Pedro de interlocutor seco.
 
 ## Relaciones
 - **R-03, Pedro y Javier:** sabe lo que le hicieron firmar a su padre; el padre le da un parte.
-- **R-06, Pedro y Olaciregui:** protector y carcelero; Pedro descubre que alguien pagó la cuota y no pregunta.
+- **R-06, Pedro y Olaciregui:** protector y carcelero; "¿Y La Angostura?": Pedro sabe que lo siguen; descubre que alguien pagó la cuota y no pregunta.
 - **R-12, Pedro y Valeria:** empieza; adversarios; ella no le revisa el teléfono.
 - **R-02, Pedro y Malena:** "pa": ella elige el lado de él.
 - **R-16, Javier y Rosa (y Pedro):** el caldo guardado.
@@ -85,6 +85,7 @@ Ninguna.
 ## Promesas que siembra
 - **P-026** La clausura de tres cargas: el croquis de 1953 con "con lo que haya adentro" (siembra junto con cap-00).
 - **P-051** Valeria Medina, la creyente que duda: no le revisa el teléfono a propósito.
+- Siembra sin ID: la caja de plomo "H-9 — 1997" embalada en el Archivo Especial 45 (vis. 1; `sistema.md` §1; Valeria la entrega al juzgado en cap-36).
 - Progreso de **P-018** (el índice de 1997, vis. 2), **P-019** (la lista de bautismos, fechas en mayo sin día de la semana; la usa Malena en cap-27), **P-040** (la celda), **P-041** (el domingo), **P-050** ("pa"), **P-012** (Zubiría en los papeles).
 
 ## Promesas que paga
@@ -97,6 +98,7 @@ Ninguna.
 - **RV-07** (las visitas de mayo): las fechas de bautismo, todas en mayo (vis. 1; nadie las cruza con el té hasta cap-27).
 - **PF-14** se desarma: el periscopio lo escribió Zubiría.
 - **PF-11** (el sacrificio de Pedro): la celda y el dolor en el pecho la alimentan.
+- **RV-03** (la galería): el croquis sin lugar, que Pedro cree parecido a la ladera del día 9 (vis. 1; nadie puede ubicarlo hasta cap-23).
 
 ## Revelación
 - Que la Armada fabricó el periscopio de 1945 y que a Javier lo clasificaron como "testigo confiable".
@@ -109,10 +111,11 @@ Piezas de la historia secreta: HS-07 (el parte del 18 de julio, por el documento
 - **Olaciregui** (cap-14, POV Tomás): reactivado con su manía (el guante, el regalo chico).
 - **El recibo y la astilla:** la astilla está con Lucía en Capilla; Pedro se toca el bolsillo vacío en la celda (un gesto, no una frase).
 - **Zubiría**: su letra en el parte del periscopio.
+- **H-9** (cap-12, nombrada por Lucía): la caja de plomo embalada, sin abrir.
 
 ## Exposición
 - NECESARIO: el periscopio de 1945 fue un papel fabricado y su padre lo firmó como "testigo confiable". Entra por documento en fragmentos, leído con linterna, con la reacción de Pedro.
-- NECESARIO: hay un procedimiento escrito para cerrar una galería con tres cargas "con lo que haya adentro". Entra por documento (el croquis, una línea).
+- NECESARIO: hay un procedimiento escrito para cerrar una galería con tres cargas "con lo que haya adentro". Entra por documento (el croquis sin lugar, una línea).
 - NECESARIO: Pedro estuvo en la lista de la Custodia y lo descartaron. Entra por hallazgo.
 - TEXTURA: los carteles del centenario; la dársena sin submarinos; el certificado de Neptuno del U-977 en el museo, que Pedro ve de pasada el viernes; la Base "en venta".
 

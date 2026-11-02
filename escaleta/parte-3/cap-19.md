@@ -9,7 +9,7 @@ La revelación de mitad: Lucía, foco de la ronda del solsticio, pregunta "quié
 Lucía Etchart, 45 años. Junio de 2026.
 
 ## Ubicación y fecha
-- **Sábado 20 de junio, mañana.** La pieza del hostal de Capilla del Monte: la planilla del tercer día.
+- **Sábado 20 de junio, mañana.** El patio de tierra del hostal de Capilla del Monte, a pleno sol de invierno: una mesa de chapa, el tendedero, un espinillo; la planilla del tercer día, con Nadia cronometrando.
 - **Noche del sábado 20 al domingo 21** (solsticio). La piedra suelta bajo el Uritorco, fuera del complejo, a tres bajo cero; frontales apagados; el pueblo abajo; luna creciente joven que se pone temprano: después de la medianoche, oscuro.
 - **Domingo 21.** El cerro cerrado al mediodía por un foco de incendio (resolución provincial); la portada, la confitería, el cuartel de bomberos voluntarios, la comisaría.
 - **Lunes 22.** La comisaría (denuncia de Nadia); la casa comunitaria.
@@ -27,9 +27,9 @@ Lucía Etchart, 45 años. Junio de 2026.
 
 ### Escena 1 — La tabla (sábado 20, mañana)
 - **Objetivo de Lucía:** saber si los trece minutos del jueves fueron un error.
-- **Conflicto:** el tercer día da once, menos que el primero en el mismo lugar; dos cosas cambian a la vez y su método pide separarlas. La carta de Tomás al lado de la planilla le habla de relojes que se atrasan.
-- **Resultado:** sí, pero: la tabla se cierra (lejos de todo mar, lo más fuerte: no es el mar, es la profundidad del campo), y aparece algo que no puede ser el campo: el costo baja con el uso.
-- **La decisión:** pedir la ronda para hacer su pregunta y no para medir el péndulo. Costo: renuncia al experimento limpio y entra a la liturgia con una pregunta personal disfrazada de científica. Pregunta moral: la pregunta es su padre, y no se lo dice a nadie.
+- **Conflicto:** para medir de día necesita a alguien con el cronómetro, y el único alguien es Nadia, que va a ver la astilla que Lucía escondió a todo el Umbral. El tercer día da once, menos que el primero en el mismo lugar; dos cosas cambian a la vez y su método pide separarlas. La carta de Tomás al lado de la planilla le habla de relojes que se atrasan.
+- **Resultado:** sí, pero: la tabla se cierra (lejos de todo mar, lo más fuerte: no es el mar, es la profundidad del campo), y aparece algo que no puede ser el campo: el costo baja con el uso. Y Nadia sabe que hay una segunda pieza.
+- **La decisión:** la forma de la pregunta de esa noche. Pedir la ronda ya lo pidió en cap-17; lo nuevo es qué va a decir: no "mi padre", sino «Quién te tocó.», una pregunta de científica que contiene a su padre sin nombrarlo. Costo: renuncia al experimento limpio (el péndulo) y entra a la liturgia con una pregunta personal disfrazada de método; y no le dice a Nadia, que le acaba de sostener el cronómetro, para qué la quiere. Pregunta moral: la pregunta es su padre, y no se lo dice a nadie.
 
 ### Escena 2 — La ronda (noche del 20 al 21). Escena grande (EG-3).
 - **Objetivo de Lucía:** ser el foco y preguntar "quién te tocó", pagando la séptima parte.
@@ -39,28 +39,28 @@ Lucía Etchart, 45 años. Junio de 2026.
 
 ### Escena 3 — La búsqueda (domingo 21 y lunes 22). Escena de reacción.
 - **Objetivo de Lucía:** que alguien busque a Julián antes de que el frío lo mate.
-- **Conflicto:** Ismael y Funes no quieren denunciar para no perder el cerro; el cerro cerrado por incendio; la policía no le cree a "la de los marcianos".
-- **Resultado:** no, y además: nadie sube; Nadia hace la denuncia el lunes; y Nadia le cuenta que Julián ya había tocado la piedra solo y había visto a una muchacha rapada que decía nombres.
+- **Conflicto:** Ismael y Funes no quieren denunciar para no perder el cerro; el cerro cerrado por un foco de incendio que se lleva todas las dotaciones de bomberos voluntarios del valle; el comisario, que la reconoce de la tele, la desprecia, pero no es él quien frena la búsqueda: es el fuego.
+- **Resultado:** no, y además: nadie puede subir hasta que controlen el foco; Nadia hace la denuncia el lunes; y Nadia le cuenta que Julián ya había tocado la piedra solo y había visto a una muchacha rapada que decía nombres.
 - **La decisión (cierra la reacción):** hacer la cuenta en voz alta delante del comisario (un cuerpo inmóvil a cuatro bajo cero aguanta horas, no días) aunque sabe que esa cuenta, dicha por ella, la vuelve a poner en las noticias. Costo: el nombre, otra vez; y la cuenta que se hace a sí misma: la pregunta fue suya. Pregunta moral: habla aunque no le crean.
 
 ### Escena 4 — Los compradores y la carta (martes 23)
 - **Objetivo de Lucía:** irse de Capilla sabiendo qué hacer con lo que vio.
-- **Conflicto:** Caroline, Hollis y Dekker llegan a comprar una piedra que ya no está; Ismael miente que no la vende; Funes los echa; Dekker escribe mientras ella habla y hace una sola pregunta. Nadia le dice que se vaya. Susana, por teléfono.
+- **Conflicto:** Caroline, Hollis y Dekker llegan a comprar una piedra que ya no está; Ismael miente que no la vende; Funes los echa; Dekker escribe mientras ella habla y hace una sola pregunta. Nadia le dice que se vaya. En la tele del hostal, el comunicado de la Armada sobre un oficial retirado "inestable". Susana, por teléfono.
 - **Resultado:** no, y además: no puede decirle nada a su madre, y se va de un pueblo donde un chico sigue perdido.
 - **La decisión:** contestar la carta de Tomás y dejar el lote: ir al lugar, porque vio una cámara de piedra con dos cuerpos y entiende que solo el objeto entero da todo. Costo: deja la búsqueda en manos de otros, y la carta dice "sola". Pregunta moral: deja de buscar la prueba en los papeles que la institución le quitó y va a ver.
 
 ## Beats
-1. **Apertura en imagen quieta:** sobre la mesa de fórmica, la carta de Tomás desplegada, sujeta con el cronómetro de Raúl, al lado de la planilla con su columna de números; el péndulo colgado de la percha, quieto. (La carta nombra los relojes que se atrasan "desde que miro el Brazo"; Lucía subraya esa línea con lápiz.)
-2. La planilla del tercer día: unos once minutos. Bariloche 25, Mar del Plata 17, la caleta 19, Capilla 13 y 11. Lo hondo del campo explica Capilla y desarma "el mar" (PF-04, P-034: R8 cerrada, sin clase: la mitad de la servilleta de Gastón y la nota de Raúl, "en Constituyentes, la mitad"). Pero de 13 a 11 en el mismo lugar no puede ser el campo: se despierta con el uso (R16). Pone la carta al lado: un viejo que mira algo todos los días y pierde minutos (PF-07, sospecha; P-060). Agrega una columna: cuánto aguantó la mano (siembra sin ID de la planilla del relevo).
-3. **La ronda:** la subida, la piedra suelta bajo el cerro; Funes, con la mochila a un paso, dice que la piedra no se le da "a una de afuera"; Ismael lo calla con dulzura; la ronda de veinticuatro sin guantes; Nadia a la izquierda de Lucía, Julián a la derecha. La piedra, tibia, en la palma desnuda; el cronómetro de Raúl apretado contra la mano de Nadia. Antes de empezar, Lucía hace la cuenta en voz alta para que la oigan todos: el pedido cuesta lo que cuesta, ella paga la séptima parte, los demás entre treinta y cuarenta y cinco minutos (siembra sin ID: la cuenta del reparto en voz alta).
-4. Ismael da la fórmula de "pedir permiso". Lucía mete en la liturgia su pregunta, dicha en voz alta: «Quién te tocó.» Suelta.
-5. **Lo que ven todos** (en fragmentos, sin explicación, en el orden de `revelaciones.md` RV-02): un albañil cordobés que en 1950 mete la mano en un cajón de descarte del Laboratorio 2 "porque estaba tibia", y al fondo un cajón abierto con algo curvo, gris y mate, más grande que un hombre; treinta y cinco años de manos de peregrinos; una muchacha rapada que recita nombres; un oficial con uniforme de las SS que la toca una vez, con desgano, sin mirarla; un muchacho en una rompiente; una cámara de piedra con dos cuerpos; un hombre sobrio, de noche, en un laboratorio, con un cronómetro que Lucía reconoce porque lo tiene en la mano, anotando la hora; ella misma, el 8 de mayo, inclinada sobre la bomba de vacío; y, el último, la mano de Pedro sobre la astilla en la barranca de la caleta (P-005, P-013, P-037, R13, R20).
-6. Lucía vuelve a las dos horas y media. Los demás volvieron antes y la están mirando, de pie, con las mantas plateadas sobre los hombros. Una mujer de la ronda: «¿Esa era usted? ¿Ese era su papá?» Lucía, con Funes y con Ismael delante: «Era mi papá. Estaba sobrio.» (RV-08, vis. 3; P-042).
-7. Ismael predica: la nave existe, está viva y llama. Funes, que vio al SS, dice "los alemanes" y "están volviendo". Lucía ve que Julián no mira a nadie: mira la piedra, que Ismael guarda en la cajita.
-8. **Domingo:** a la madrugada Julián no está, y la piedra tampoco. Al mediodía, humo: la provincia cierra el cerro. Ismael y Funes no quieren denunciar ("el Umbral se cuida solo"; "si viene la policía, nos cierran el cerro para siempre"). Lucía llama a los bomberos voluntarios; sube con Nadia hasta la portada, donde las paran. En la comisaría hace la cuenta en voz alta. El comisario la reconoce de la tele (P-030, R11 sin nombrar).
+1. **Apertura en imagen quieta:** en el patio del hostal, el péndulo de un kilo colgado de la soga del tendedero, quieto, sin viento; abajo, en la mesa de chapa, la carta de Tomás desplegada, sujeta con una piedra del patio, al lado de la planilla con su columna de números; el pañuelo de Javier abierto. La posdata, textual, como la escribió en cap-06: «P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.» Lucía subraya con lápiz la última frase (P-076).
+2. Nadia, que vino a buscarla para la noche, le sostiene el cronómetro de Raúl; ve la astilla salir del pañuelo y no pregunta. Lucía la tiene sesenta segundos en la palma y la suelta sobre el pañuelo: «Ahora.» (R17: la cuenta arranca al soltar). Nadia cronometra y, cuando Lucía vuelve, le dice el número antes que nada: unos once minutos. Lucía le pide que no le cuente a nadie de la segunda pieza; Nadia: «¿Y a quién le voy a contar?» (la alianza empieza en el trabajo). La planilla del tercer día: Bariloche 25, Mar del Plata 17, la caleta 19, Capilla 13 y 11. Lo hondo del campo explica Capilla y desarma "el mar" (PF-04, P-034: R8 cerrada, sin clase: la mitad de la servilleta de Gastón y la nota de Raúl, "en Constituyentes, la mitad"). Pero de 13 a 11 en el mismo lugar no puede ser el campo: se despierta con el uso (R16). Pone la carta al lado: un viejo que mira algo todos los días y pierde minutos, y que ya dudó de que fueran los relojes. La sospecha es de ella, no de la carta (PF-07 empieza a desarmarse; P-060). Agrega una columna: cuánto aguantó la mano (siembra sin ID de la planilla del relevo).
+3. **La ronda:** la subida, la piedra suelta bajo el cerro; Funes, con la mochila a un paso, dice que la piedra no se le da "a una de afuera"; Ismael lo calla con dulzura; la ronda de veinticuatro sin guantes; Nadia a la izquierda de Lucía, Julián a la derecha. La piedra, tibia, en la palma derecha desnuda; en la izquierda, el cronómetro de Raúl en marcha, y los dedos de Nadia cerrados sobre los de Lucía alrededor de él (piel con piel, R9). Lucía le pidió a Nadia que, cuando vuelva, le saque el cronómetro de la mano y anote la hora de cada uno. Antes de empezar, Lucía hace la cuenta en voz alta para que la oigan todos: el pedido cuesta lo que cuesta, ella paga la séptima parte, los demás entre treinta y cuarenta y cinco minutos (siembra sin ID: la cuenta del reparto en voz alta).
+4. Ismael da la fórmula de "pedir permiso". Lucía mete en la liturgia su pregunta, dicha en voz alta: «Quién te tocó.» Suelta como le enseñó la liturgia: deja la piedra en la cajita que Ismael sostiene abierta a sus pies (R17).
+5. **Lo que ven todos** (en fragmentos, sin explicación, en el orden de `revelaciones.md` RV-02): un albañil cordobés que en 1950 mete la mano en un cajón de descarte del Laboratorio 2 "porque estaba tibia", y al fondo un cajón abierto con algo curvo, gris y mate, más grande que un hombre; treinta y cinco años de manos de peregrinos; una muchacha rapada que recita nombres; un oficial con uniforme de las SS que la toca una vez, con desgano, sin mirarla; un muchacho en una rompiente; una cámara de piedra con dos cuerpos; en fragmento, sin cara, una mano de hombre que no tiembla, de noche, sobre una mesa de laboratorio, que aprieta un cronómetro que Lucía reconoce porque lo tiene en la otra mano, y una letra que anota la hora (la letra de "en Constituyentes, la mitad"); nada más de él: ni la cara, ni el cuerpo, ni qué toca; ella misma, el 8 de mayo, inclinada sobre la bomba de vacío; y, el último, la mano de Pedro sobre la astilla en la barranca de la caleta (P-005, P-013, P-037, R13, R20).
+6. Lucía vuelve a las dos horas y media. Los demás volvieron antes y la están mirando, de pie, con las mantas plateadas sobre los hombros; Nadia tiene el cronómetro y la planilla con veintitrés horas anotadas. Una mujer de la ronda: «¿Esa era usted? ¿Ese era su papá?» Lucía, con Funes y con Ismael delante: «Era mi papá. Estaba sobrio.» Lo dice por la mano: una mano que no tiembla a esa hora de la noche no es la de un borracho (RV-08, vis. 3; P-042).
+7. Ismael predica: la nave existe, está viva y llama. Funes, que vio al SS, dice "los alemanes" y "están volviendo". Ismael le pregunta a Lucía, delante de todos, por "la otra, la que tocó el señor de la barranca"; Lucía miente: «La tiene él.» (la astilla está en su bolsillo; Nadia, que la vio a la mañana, no dice nada). Julián no mira a nadie: mira la piedra, que Ismael guarda en la cajita. Mientras bajan, le pregunta a Lucía en voz baja: «¿Usted vio todo porque le preguntó así?» Ella, helada, contesta como física, sin mirarlo: «Me mostró lo que tenía. Si uno le pide todo, cobra todo. Por eso se hace en ronda.» Julián oye la mitad que quería oír (el eslabón de P-030: la pregunta de Lucía y su respuesta).
+8. **Domingo:** a la madrugada Julián no está, y la piedra tampoco. Al mediodía, humo: la provincia cierra el cerro. Ismael y Funes no quieren denunciar ("el Umbral se cuida solo"; "si viene la policía, nos cierran el cerro para siempre"). Lucía llama a los bomberos voluntarios: todas las dotaciones del valle están en el foco; la búsqueda arranca cuando lo controlen. Sube con Nadia hasta la portada, donde las paran. En la comisaría hace la cuenta en voz alta. El comisario la reconoce de la tele y la trata como a "la de los marcianos", pero anota la cuenta (P-030, R11 sin nombrar).
 9. **Lunes:** Nadia hace la denuncia. En la vereda de la comisaría le cuenta que Julián ya había tocado la piedra solo, de noche, en mayo, y vio a una muchacha rapada que decía nombres (R-14; H-12). En la mochila de Nadia, Lucía ve las bolsas de suero que se trajo de Rosario (siembra sin ID: el suero). Nadia le dice "doctora"; Lucía le pide que no.
-10. **Martes:** Caroline, Hollis y Dekker en la casa comunitaria a comprar la piedra. Caroline, con guantes de cuero fino, habla de "my grandfather's protocols" y pone una cifra; Ismael se niega con una dulzura que Lucía ya sabe leer (miente: la piedra no está); Funes los echa. Dekker escribe en su cuaderno de tapa dura mientras Lucía, de espaldas, le explica a Ismael la tabla; cuando ella dice "un péndulo de un kilo", Dekker levanta la cabeza: «¿Con un péndulo?» (en castellano de escuela; P-052, P-053). Nadie le contesta.
-11. Nadia la acompaña a la terminal: «Váyase. Usted ya hizo la cuenta.» Lucía llama a Susana desde el hostal y no puede decir nada; Susana: «¿Comiste?» (respiro; R-04).
+10. **Martes:** Caroline, Hollis y Dekker en la casa comunitaria a comprar la piedra. Caroline, que no toca nada ni se acerca a la vitrina, pide agua sin gas, habla de "my grandfather's protocols" y pone una cifra; Ismael se niega con una dulzura que Lucía ya sabe leer (miente: la piedra no está); Funes los echa. Dekker escribe en su cuaderno de tapa dura mientras Lucía, de espaldas, le explica a Ismael la tabla; cuando ella dice "un péndulo de un kilo", Dekker levanta la cabeza: «¿Con un péndulo?» (en castellano de escuela; P-052, P-053). Nadie le contesta.
+11. Nadia la acompaña a la terminal: «Váyase. Usted ya hizo la cuenta.» En el hostal, mientras paga, la tele del mostrador pasa el comunicado de la Armada sobre "un oficial retirado con antecedentes cardíacos y emocionales"; Lucía sabe de quién es y saca el teléfono; no llama (el silencio de cap-16 a cap-23 es también de ella: R-01). Llama a Susana y no puede decir nada; Susana: «¿Comiste?» (respiro; R-04).
 12. **Gancho:** en una hoja de la planilla, Lucía le contesta a Tomás: «Voy. Sola. L. E.», y la manda por encomienda a la terminal de Villa La Angostura, a nombre de él, con el chofer del colectivo internacional. Deja el lote: va al lugar (decisión; M-15).
 
 ## Emoción
@@ -74,9 +74,9 @@ Susana por teléfono: «¿Comiste?» (de Susana). El capítulo no tiene otro; el
 
 ## Relaciones
 - **R-07, Lucía y Raúl:** lo defiende en público; lo ve sobrio, de noche, con el cronómetro.
-- **R-14, Lucía y Nadia (y Julián):** culpa y alianza; la búsqueda juntas; "Váyase".
+- **R-14, Lucía y Nadia (y Julián):** la alianza empieza en el trabajo (el cronómetro del patio, la astilla que Nadia calla); culpa; la búsqueda juntas; "Váyase".
 - **R-15, Lucía e Ismael:** enemigos: él no denuncia y predica la ascensión.
-- **R-01, Lucía y Pedro:** dentro del testigo, la mano de Pedro en la barranca; no se lo cuenta (el beat corta el silencio de cap-16 a cap-18 desde adentro).
+- **R-01, Lucía y Pedro:** dentro del testigo, la mano de Pedro en la barranca; no se lo cuenta; ve el comunicado y no lo llama (el silencio de la relación también es de ella).
 - **R-08, Lucía y Tomás:** le cree y le contesta.
 - **R-04, Lucía y Susana:** la llamada muda.
 - **R-13, Lucía y Dekker:** bandos opuestos; "¿Con un péndulo?".
@@ -84,26 +84,28 @@ Susana por teléfono: «¿Comiste?» (de Susana). El capítulo no tiene otro; el
 ## Escena grande
 **EG-3, la ronda del solsticio** (puesta en escena en `revelaciones.md` RV-02, que manda).
 - **Geografía:** la piedra suelta bajo el cerro, fuera del complejo, con el pueblo abajo; una explanada de pastizal amarillo y espinillos; la senda que baja hacia la portada; el valle con humo; a tres bajo cero; frontales apagados; la luna se puso.
-- **Quién está dónde y qué tiene:** veinticuatro en ronda; Lucía, foco, con la piedra tibia en la palma derecha desnuda y el cronómetro de su padre en la izquierda, apretado contra la mano de Nadia; Nadia a su izquierda, con la mochila del suero a la espalda; Julián a su derecha; Ismael frente a ella en la ronda, con la túnica clara; Funes en la ronda, con la mochila del arma apoyada a un paso; la cajita de madera de la piedra en el piso, junto a Ismael.
-- **Secuencia:** (1) Funes se opone a "una de afuera"; Ismael lo calla con dulzura; (2) Lucía hace la cuenta en voz alta y mete en la liturgia una pregunta de científica, "quién te tocó"; (3) lo que ven pasa del albañil al SS, de la cámara con dos cuerpos a su padre y a ella misma, y termina en la mano de Pedro, de hace tres semanas. **Vuelco:** los demás volvieron antes y la están mirando; "¿Esa era usted? ¿Ese era su papá?"; "Era mi papá. Estaba sobrio." Después, Julián mira la piedra.
+- **Quién está dónde y qué tiene:** veinticuatro en ronda; Lucía, foco, con la piedra tibia en la palma derecha desnuda y el cronómetro de su padre en marcha en la izquierda, con los dedos de Nadia cerrados sobre los suyos; Nadia a su izquierda, con la mochila del suero a la espalda (vuelve entre las primeras, le saca el cronómetro y anota cada vuelta); Julián a su derecha; Ismael frente a ella en la ronda, con la túnica clara; Funes en la ronda, con la mochila del arma apoyada a un paso; la cajita de madera de la piedra en el piso, junto a Ismael.
+- **Secuencia:** (1) Funes se opone a "una de afuera"; Ismael lo calla con dulzura; (2) Lucía hace la cuenta en voz alta y mete en la liturgia una pregunta de científica, "quién te tocó"; (3) lo que ven pasa del albañil al SS, de la cámara con dos cuerpos a la mano de su padre y a ella misma, y termina en la mano de Pedro, de hace tres semanas. **Vuelco:** los demás volvieron antes y la están mirando; "¿Esa era usted? ¿Ese era su papá?"; "Era mi papá. Estaba sobrio." Después, Julián mira la piedra.
 - **Regla del objeto en juego y costo:** R9 (la cadena ve lo mismo), R10 (Lucía unas 2 h 30; los demás entre 30 y 45 min; total unas 15 h), R13 (un solo testigo: la piedra tiene lo que pasó por la astilla en Bariloche y en la caleta), R20 (la piedra da lo suyo nítido y fragmentos del resto). Y Julián (R11, R17): muere por la pregunta de Lucía.
 - **Imagen que se lleva el lector:** veinticuatro personas de pie bajo el cerro, con mantas plateadas, que vuelven de a una y se dan vuelta para mirarla a ella.
 
 ## Promesas que siembra
-- **P-030** Un pedido demasiado grande, en soledad, mata: Julián se va con la piedra y el cerro se cierra (la muerte se confirma en cap-22).
+- **P-030** Un pedido demasiado grande, en soledad, mata: Julián pregunta "¿y si uno le pide todo?", oye "cobra todo" y se va con la piedra; el cerro se cierra (la muerte se confirma en cap-22; progresa en cap-22 y cap-27; se paga en cap-33 y cap-34).
+- **P-078** La piedra del Umbral después de Julián: se va con él a la cumbre (progreso en cap-22; pago en otra Parte, ver `decisiones/parte-3.md`).
 - Siembras sin ID del clímax: la cuenta del reparto en voz alta, antes de soltar; el suero en la mochila de Nadia; la columna de "cuánto aguantó la mano" en la planilla.
-- Progreso de **P-007** (la muchacha rapada que recita; la que vio Julián solo), **P-043** (nombres que nadie entiende), **P-042** ("Estaba sobrio": la declaración de 2003 queda desmentida delante de testigos sin que el lector sepa qué fue), **P-052** ("¿Con un péndulo?"), **P-053** ("my grandfather's protocols"), **P-054** (la mochila de Funes en la ronda), **P-059** (el cajón de 1950, "algo más grande que un hombre"), **P-060** (la carta y los relojes junto a la planilla), **P-028** y **P-029** (la cuenta), **P-036** (no inventa: muestra lo que hay), **P-002** (Wade en el pueblo).
+- Progreso de **P-007** (la muchacha rapada que recita; la que vio Julián solo), **P-043** (nombres que nadie entiende), **P-042** ("Estaba sobrio": la declaración de 2003 queda desmentida delante de testigos sin que el lector sepa qué fue), **P-052** ("¿Con un péndulo?"), **P-053** ("my grandfather's protocols"), **P-054** (la mochila de Funes en la ronda), **P-002** y **P-053** (Ismael pregunta por "la otra"; Lucía miente: el Umbral sabe que hay una segunda pieza), **P-059** (el cajón de 1950, "algo más grande que un hombre"), **P-060** (la carta y los relojes junto a la planilla), **P-028** y **P-029** (la cuenta), **P-036** (no inventa: muestra lo que hay), **P-002** (Wade en el pueblo).
 
 ## Promesas que paga
+- **P-076** La carta de Tomás del 3 de mayo: Lucía subraya "Al principio pensé que eran los relojes." (la sospecha la arma ella; PF-07 empieza a desarmarse).
 - **P-005** "Es schreibt mit": el objeto graba; Lucía se ve a sí misma en una piedra que nunca tocó (eco: el traductor de cap-02, "escribe con").
-- **P-013** Raúl no estaba borracho las primeras noches: el hombre sobrio con el cronómetro (eco de Susana en cap-03: "no estaba borracho"); progreso hacia cap-22.
+- **P-013** Raúl no estaba borracho las primeras noches, en fragmento: la mano que no tiembla, el cronómetro, la letra (eco de Susana en cap-03: "no estaba borracho"); la cara y lo que pensaba quedan para cap-22.
 - **P-034** La fuerza depende de la Anomalía: Capilla, lejos del mar, la más fuerte; la tabla se cierra.
 - **P-037** El objeto graba a quien lo toca: el SS, el albañil, ella misma, la mano de Pedro.
 - **P-044** La piedra viene de Huemul: el albañil y el cajón, vistos desde adentro (paga completo).
 
 ## Pistas
 - **RV-02** se revela (ver Revelación). **PF-04** se desarma (Capilla). **PF-15** se desarma (la piedra le muestra su laboratorio y la mano de Pedro). **PF-07** empieza a desarmarse (la carta al lado de la planilla).
-- **RV-03** (la galería): "una cámara de piedra con dos cuerpos" y el hombre sobrio con el cronómetro (vis. 3).
+- **RV-03** (la galería): "una cámara de piedra con dos cuerpos" y la mano sobria con el cronómetro (vis. 3).
 - **RV-08** (2003): "Era mi papá. Estaba sobrio." (vis. 3: el lector sabe que Lucía calla algo de su padre, no qué).
 - **RV-06** (Hanna): la muchacha rapada y el SS (vis. 2).
 - **RV-05** (el topo): ninguna; Kreimer no aparece entre las manos (el lector no lo nota todavía).
@@ -116,12 +118,12 @@ RV-02, la revelación de mitad: la piedra de los creyentes, la astilla de Javier
 - **Susana** (última en cap-15, por la comida que manda con Facundo): la llamada del beat 11.
 - **Raúl**: en la ronda, sobrio, con el cronómetro (sin resumen: el cronómetro en la mano de Lucía es el mismo).
 - **Pedro** (fuera de escena desde cap-13 en los capítulos de Lucía): su mano en la barranca, dentro del testigo.
-- **Caroline y Dekker** (cap-13, en la foto): en persona, con un rasgo cada uno (los guantes y la cifra; el cuaderno de tapa dura y la pregunta).
+- **Caroline y Dekker** (cap-13, en la foto): en persona, con un rasgo cada uno (el agua sin gas y la cifra, sin tocar nada; el cuaderno de tapa dura y la pregunta). Los guantes de Caroline quedan para cap-20, en POV de Pedro.
 - **La carta de Tomás** (cap-15): abre el capítulo.
 
 ## Exposición
 - NECESARIO: la piedra, la astilla y lo que estaba en el cajón son un solo testigo que graba a todos y sigue grabando. Entra por hallazgo (lo que ven en la ronda) y por conflicto (la pregunta de la mujer de la ronda, la prédica de Ismael, la lectura de Funes).
-- NECESARIO: la fuerza depende de lo hondo del campo y el costo baja con el uso. Entra por objeto (la planilla, con la carta al lado).
+- NECESARIO: la fuerza depende de lo hondo del campo y el costo baja con el uso. Entra por objeto (la planilla, con la carta al lado) y por trabajo compartido (Nadia dice el número).
 - NECESARIO: Julián se fue solo con la piedra a un cerro cerrado, y un cuerpo inmóvil a cuatro bajo cero aguanta horas. Entra por conflicto (la comisaría, la cuenta en voz alta).
 - TEXTURA: el cierre del cerro por resolución provincial; los bomberos voluntarios; "cae uno por año" en boca de un vecino; la Virgen al pie.
 
@@ -134,15 +136,16 @@ RV-02, la revelación de mitad: la piedra de los creyentes, la astilla de Javier
 - El objeto no resuelve nada: muestra. Ninguna regla nueva.
 
 ## Apertura
-En imagen quieta: la carta de Tomás sujeta con el cronómetro de Raúl junto a la planilla, el péndulo quieto en la percha. Hace contrapunto con el epígrafe (1990: Javier le pide a su hijo la radio en vez de contestarle): un viejo que no contesta, una carta que ella no contestó. No repite el tipo de apertura de cap-18 (documento) ni su gancho (dato).
+En imagen quieta: el péndulo quieto colgado de la soga del tendedero en el patio, la carta de Tomás sujeta con una piedra junto a la planilla. Hace contrapunto con el epígrafe (1990: Javier le pide a su hijo la radio en vez de contestarle): un viejo que no contesta, una carta que ella no contestó. No repite el tipo de apertura de cap-18 (documento) ni su gancho (dato).
 
 ## Gancho final
 Decisión: «Voy. Sola. L. E.», por encomienda con el chofer del colectivo; deja el lote y va al lugar. No repite el tipo del gancho de cap-18 (dato).
 
 ## Necesidades de investigación
 1. **Capilla del Monte el 20 y 21 de junio de 2026**: hora del solsticio, salida y puesta del sol, puesta de la luna, temperatura mínima.
-2. **Cierre del Uritorco por incendio**: quién lo dispone, a qué hora, qué hacen los bomberos voluntarios y la policía cuando se denuncia un perdido con el cerro cerrado; cuánto tarda una búsqueda.
+2. **Cierre del Uritorco por incendio**: quién lo dispone, a qué hora, qué hacen los bomberos voluntarios y la policía cuando se denuncia un perdido con el cerro cerrado; si las dotaciones del valle se concentran en el foco y la búsqueda espera a que lo controlen; cuánto tarda una búsqueda.
 3. **Comisaría de Capilla del Monte**: cómo se hace una denuncia de persona desaparecida y quién puede hacerla (Nadia, hermana mayor de edad).
 4. **Encomiendas de las empresas de colectivos** de Córdoba a Villa La Angostura (combinación por Bariloche o Neuquén), tiempo de entrega a la terminal, retiro por el destinatario.
 5. **Suero fisiológico en bolsa**: si una ex enfermera puede tenerlo y cómo lo lleva.
 6. **Hipotermia**: horas de supervivencia de un cuerpo inmóvil, de pie o caído, a −3/−4 °C con viento, sin temblar (para la cuenta de Lucía y para el hallazgo del 24).
+7. **Efectos personales de un muerto en un cerro**: a quién entrega la policía de Córdoba un objeto encontrado en la mano de un fallecido, y si una comunidad puede reclamarlo como propio con fotos o constancias (para que la piedra termine con Funes, cap-22).

@@ -13,10 +13,10 @@ Lucía Etchart, 45 años, física del CAB suspendida. Junio de 2026.
 - **Qué hace el lugar.** Laboratorio y espejo: es el lugar más hondo de la Anomalía del libro y a la vez el más ajeno al método de Lucía. Las mantas térmicas plateadas, los mantras para "pedir permiso", alguien que nombra luces del cielo como si respondieran: todo lo que ella desprecia le da los números más limpios que tuvo. Junio seco, humo de incendios en el valle (siembra del cierre del cerro en cap-19).
 
 ## Extensión objetivo
-**Extensión objetivo**: 5.500 palabras
+**Extensión objetivo**: 5.000 palabras
 - Escena 1, la casa del Umbral: 1.600.
 - Escena 2, la planilla del hostal: 900.
-- Escena 3, la ronda: 2.000.
+- Escena 3, la ronda: 1.500 (contada desde afuera y en elipsis: la subida y la formación en tres líneas; el peso en los que vuelven y en la planilla. La subida, la ronda de cerca y la mochila de Funes en detalle se leen una sola vez, en cap-19).
 - Escena 4, la cuenta y la mochila: 1.000.
 
 ## Escenas
@@ -50,9 +50,9 @@ Lucía Etchart, 45 años, física del CAB suspendida. Junio de 2026.
 2. Ismael en campera de jean: le muestra la piedra, del tamaño de una nuez, tocándola con dos dedos, nunca con la palma. La historia: el abuelo albañil de la obra de Huemul, el cajón de descarte del Laboratorio 2, "se la llevó porque estaba tibia", 1950 (P-044). Lucía mide: tres grados sobre el ambiente. La astilla, en el bolsillo de su campera, envuelta en el pañuelo de Javier.
 3. Julián, veinte años, le explica el vocabulario del grupo en serio ("subir", "pedir permiso", "los Hermanos") y le dice "Nadi" a su hermana; Nadia, con la manta térmica doblada en la mochila, lo corrige con cariño (respiro).
 4. Hollis en la puerta, preguntando "por la piedra", con castellano de manual; Lucía ve por la ventana la pick-up de culata. Le dice a Funes: «Ese hombre es peligroso.» No explica. Funes lo saca con una mano en el codo, sin violencia visible, y se queda mirando la calle (P-054, H-06).
-5. **El hostal:** el péndulo de un kilo colgado de la percha de la puerta, la astilla en la palma, sesenta segundos; el teléfono filmando. Al volver mira el video: unos trece minutos de mujer inmóvil. "13?" en la planilla. Pone al lado la columna de mayo: Bariloche 25, Mar del Plata 17, la caleta 19.
-6. **La subida:** la excursión nocturna registrada en la confitería; el guía del grupo; el frío que sube por los pies; la piedra suelta bajo el cerro. Veinticuatro en ronda, Ismael con la túnica clara y la piedra en la mano; Funes en la ronda, sin la mochila, que deja apoyada contra una piedra a un paso (la mochila que no suelta nunca, soltada por primera vez porque la ronda lo exige).
-7. Ismael pide a los Hermanos Mayores. La ronda se queda inmóvil. Lucía cronometra, con el frontal en rojo, la planilla en una tabla de madera, el reloj de su padre. A los treinta y cinco minutos vuelve el primero.
+5. **El hostal:** el péndulo de un kilo colgado de la percha de la puerta, la astilla en la palma, sesenta segundos; después la deja caer sobre el pañuelo de Javier, abierto en la mesa (suelta: ahí empieza la ausencia y ahí arranca la cuenta del video, R17); el teléfono filmando. Al volver mira el video: unos trece minutos de mujer inmóvil, contados desde que la astilla toca el pañuelo. "13?" en la planilla. Pone al lado la columna de mayo: Bariloche 25, Mar del Plata 17, la caleta 19.
+6. **La subida**, en tres líneas, desde afuera: la excursión registrada en la confitería, el frío por los pies, veinticuatro que forman una ronda bajo el cerro. Funes deja la mochila contra una piedra, a un paso, por primera vez (la ronda lo exige); Lucía lo anota sin entenderlo.
+7. Ismael pide a los Hermanos Mayores con la piedra en la palma y, al decir "subimos", la deja en la cajita de madera abierta a sus pies: ese gesto de la liturgia es el soltar (R17; el contraste con la piedra en el puño de Julián en la cumbre, cap-22). La ronda se queda inmóvil. Lucía cronometra, con el frontal en rojo, la planilla en una tabla de madera, el reloj de su padre. A los treinta y cinco minutos vuelve el primero.
 8. Uno por uno, a medida que vuelven, Lucía les pregunta aparte qué vieron. Una mujer de unos cincuenta años con una manta de hospital, una cocina con azulejos verdes, una voz que dice un nombre. Todos. Nadia vuelve llorando. Julián vuelve último de los veintitrés y dice: «Es mi mamá.» Después, más bajo: «Esta vez la vimos todos.» (vis. 2; RV-02, lo que vio solo antes).
 9. Ismael vuelve a las tres horas. Predica: los Hermanos les devolvieron a la madre de Julián. Lucía escribe en el margen, con letra chica: "no inventa: lo que ve el que tiene más fuerte" (R12; P-036).
 10. Nadia, que volvió hace rato, pasa de uno a otro tomando el pulso a los ausentes; llega a Lucía y se lo toma a ella sin pensarlo: «Está bien, doctora.» (siembra sin ID: Nadia tomando el pulso; R-14).
@@ -74,7 +74,7 @@ Julián explicándole a Lucía el vocabulario del grupo en serio, palabra por pa
 - **R-13, Lucía y Dekker** (sin Dekker): Hollis en el pueblo anuncia a Wade.
 
 ## Escena grande
-Ninguna (la escena grande de la ronda es cap-19, EG-3; esta es su ensayo y tiene que leerse más chica: sin cascada, sin revelación, con la cuenta en papel).
+Ninguna (la escena grande de la ronda es cap-19, EG-3; esta es su ensayo y tiene que leerse más chica: sin cascada, sin revelación, con la cuenta en papel). Se cuenta desde afuera de la ronda y en elipsis; lo que se ve de cerca son los que vuelven y la planilla. La pieza del hostal aparece solo en este capítulo: la medición del tercer día (cap-19) es en el patio, con Nadia.
 
 ## Promesas que siembra
 - **P-036** El objeto no inventa: Ismael pide ángeles y todos vuelven contando a la madre de Julián; "no inventa" en el margen de la planilla.
@@ -112,6 +112,7 @@ Que en la piedra del Umbral el que pide paga más y los demás menos, y que vein
 - **R12 (se muestra):** pedir lo que no está grabado devuelve lo que el testigo tiene en primer plano.
 - **R8 (dato con duda):** trece minutos en Capilla, anotados con signo de pregunta.
 - **R1 y R13**: la ronda es sin guantes; los guantes cortan. Ismael toca con dos dedos (cobra menos, sin saberlo).
+- **R17 (se muestra sin nombre):** Ismael deja la piedra en la cajita al "subir"; Lucía suelta la astilla sobre el pañuelo antes de que arranque la cuenta. Nadie se queda con la mano encima.
 
 ## Apertura
 En acción: Lucía apoya el termómetro de contacto en la tapa de la cajita de la piedra antes de que nadie le dé permiso, mientras Funes la cuenta con el dedo. Contrapuntea el epígrafe: el capitán que "no preguntó" frente a la física que mide antes de pedir permiso. No repite el tipo de apertura de cap-16 (diálogo) ni su gancho (imagen).
