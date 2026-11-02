@@ -9,3 +9,4 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-11-01 23:46 · inicio investigacion · estimación ~72 agentes
 - 2026-11-02 00:18 · fin investigacion · 54 agentes
 - 2026-11-02 00:18 · inicio diseno · estimación ~190 agentes
+- 2026-11-02 01:34 · titulo: los jueces no coincidieron (2 / 4); desempata un tercero

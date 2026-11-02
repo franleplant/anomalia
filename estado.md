@@ -1,6 +1,6 @@
 # Estado
 
-Generado por `herramientas/libro.py estado` el 2026-11-02 01:18. No se edita a mano: sale de los archivos.
+Generado por `herramientas/libro.py estado` el 2026-11-02 01:53. No se edita a mano: sale de los archivos.
 
 - **Última fase terminada:** investigacion
 - **Fases terminadas:** investigacion
@@ -19,5 +19,6 @@ Generado por `herramientas/libro.py estado` el 2026-11-02 01:18. No se edita a m
 - 2026-11-01 23:46 · inicio investigacion · estimación ~72 agentes
 - 2026-11-02 00:18 · fin investigacion · 54 agentes
 - 2026-11-02 00:18 · inicio diseno · estimación ~190 agentes
+- 2026-11-02 01:34 · titulo: los jueces no coincidieron (2 / 4); desempata un tercero
 
 Cómo lanzar y reanudar una fase: ver `CLAUDE.md`. El detalle de cada paso: `workflow.md`.
