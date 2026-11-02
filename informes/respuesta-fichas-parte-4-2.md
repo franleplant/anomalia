@@ -1,85 +1,80 @@
-# Respuesta: fichas de la Parte Cuatro, vuelta 2
+# Respuesta: fichas de la Parte Cuatro, vuelta 2 (sobre la revisión 3)
 
-Arquitecto de la Parte Cuatro. Responde a `informes/estructura-fichas-parte-4-2.md` (editor estructural) y `informes/critica-continuidad-fichas-parte-4-2.md` (continuidad). Archivos corregidos: `escaleta/parte-4/cap-24.md` a `cap-30.md`. Decisiones en `decisiones/parte-4.md` (fila "Revisión 2" y pedido 14).
+Arquitecto de la Parte Cuatro. Responde a `informes/estructura-fichas-parte-4-2.md` (editor estructural) y `informes/critica-continuidad-fichas-parte-4-2.md` (continuidad), las dos escritas sobre las fichas de la revisión 3. Reemplaza la respuesta anterior con este nombre, que queda en la historia de git. Archivos corregidos: `escaleta/parte-4/cap-25.md`, `cap-27.md`, `cap-28.md`, `cap-29.md` y `cap-30.md`. Decisiones en `decisiones/parte-4.md` (fila "Revisión 4" y pedido 17).
 
-Balance: se acepta todo. Ningún punto agrega escenas ni personajes. Casi todos se arreglan con una línea, o con una línea para el escritor que no llega a la página. Los dos que agregan texto en página (ALTA-1 y MEDIA-1) usan siembras que ya estaban: la columna armada del beat 2 de cap-30 y la costa a pique de `final.md` §2. MEDIA-3 saca más de lo que ALTA-1 agrega. Las pocas partes que no tomo tal como vienen están anotadas en cada punto.
+Balance: se acepta todo. Ninguna corrección agrega escenas ni personajes. Lo que entra en página son un renglón (la lancha de Prefectura), dos frases de la secretaria el domingo, una frase de Olaciregui (el ruido), una de Lucía ("Me lo contaste.") y media frase de dictado (el pozo). Sale la lectura de cinco piezas del beat 7 de cap-30, que era el único volcado de la Parte, y cap-30 pasa de trece beats a doce, como pide la plantilla. Extensiones sin cambio: cap-30 sigue en 5.500 (1.800 / 1.450 / 2.250) y la Parte en 37.200.
 
 ---
 
 ## Editor estructural
 
-**ALTA-1. Que la ley falle contestando lo que Pedro denunció, y que la barcaza no cruce el lago.** CORREGIDO.
-- (a) Sale la llamada del gendarme al fijo (cap-30, beat 5). Pedro ve desde la ventana que la camioneta sube y baja, y nadie lo llama. Escena 2, Conflicto y Resultado: "la camioneta de la consigna sube… y baja a la hora".
-- (b) En el beat 7 y en la Escena 3, la secretaria lee tres cosas: el acta del domingo (chapa, candado, sin personal ni máquinas); que no hay efectivos para una guardia nocturna mientras siga lo de la columna armada en la ruta (eco del beat 2); y el permiso de Parques que presentó la contratista. "La jueza mantiene el jueves." Para el escritor queda escrito por qué: el único testigo es un imputado que mira de noche a 2,5 km, contra un acta y un permiso. También cambian el Objetivo, la Emoción del beat 7 y la Necesidad 9 (cómo se labra el acta y cómo informa Gendarmería que no tiene efectivos).
-- (c) La barcaza ya no "entra al Brazo". Estaba fondeada en una caleta del Brazo (`final.md` §2), y el lunes cruza al reparo hasta la playa. Prefectura sigue sin poder sacar el pontón desde La Villa por el lago abierto. El motivo físico ahora vale igual para los dos barcos.
-- Costo: unas 60 palabras en el beat 7. No agrega escenas.
+**ALTA-1. La orden prohíbe cargar y salir del Brazo, y la ley mira de día.** CORREGIDO (cap-30: Objetivo, Extensión, Escena 2, Escena 3, beats 4 a 8, Emoción, Revelación (2), Exposición 1, Necesidad 9, P-105).
+- (a) En todas las menciones, la orden dice que la barcaza se puede mover dentro del Brazo y que no puede cargar ni salir del Brazo hasta el reconocimiento. El cruce del lunes desde la caleta hasta la playa queda dentro de lo que declaró la contratista. Ya no hay una orden violada a la vista.
+- (b) Beat 6: Pedro denuncia que la barcaza se movió, y la secretaria le contesta en un ida y vuelta: que se puede mover, que tiene permiso de Parques, que no puede cargar ni salir, que Prefectura va a verificar, y que la jueza mantiene el jueves.
+- (c) Beat 8: un renglón desde la ventana. La lancha de Prefectura arrima, encuentra la barcaza vacía, el patrón firma sobre la borda y la lancha se vuelve a La Villa antes de oscurecer.
+- (d) El acta del domingo (candado, nadie) y la falta de efectivos para una guardia nocturna pasan a una llamada de la secretaria esa noche, en dos frases (beat 5 y Escena 2). "Nadie lo llama" queda para la mañana.
+- (e) Para el escritor, en la Escena 3: la ley falla porque lo que va a pasar pasa de noche y nadie de la ley viaja de noche, no porque no pueda cruzar el lago de día. Sale "un barco que Prefectura no tiene en el Brazo".
+- Costo: unas 30 palabras netas y ninguna escena. Gana que en cap-32 la Custodia cargue contra una orden verificada y notificada en mano. La registro como **P-105** en la ficha (siembra en los beats 6 y 8, pago en cap-32). El pedido 17(a) reemplaza al 16(a) para `final.md` §2 y `facciones.md` §6.2.
 
-**MEDIA-1. Qué espera el plan y por qué evitaba la playa.** CORREGIDO.
-- En cap-28, "cuando la galería esté abierta" ahora tiene contenido: el túnel entibado de nuevo para subir una tonelada con el compresor, con fecha estimada a fin de mes. Eso cambia el Resultado de la escena 2, los beats 5 y 12 y la Exposición 1. Con fin de mes en el plan, la jueza tiene motivo para creer que el 23 llega a tiempo, y así lo dice el Resultado de la escena 3.
-- En el margen, el plan dice por qué la ruta evita la playa de abajo: es angosta, cae a pique, la rampa apoya mal y se ve desde la costa de Tomás. Lo registro como progreso de P-065 en cap-28.
-- En cap-30, el Resultado de la escena 2 dice que la Custodia va a cargar donde su propio plan decía que no, y que Pedro, como marino, sabe lo que eso cuesta.
-- El pedido a `facciones.md` §1.4 queda en el pedido 14(c).
-- Costo: dos líneas en cap-28 y una en cap-30. A cambio queda sembrado el labio del bajo de cap-32.
+**ALTA-2. Qué hace Pedro con la fecha.** CORREGIDO (cap-30, Escena 3: línea para el escritor después del gancho; pedido 17(a) y (b)).
+- El martes 21 Pedro llama al juzgado con el día y la frase de Olaciregui («El miércoles a la noche lo hundimos»). No menciona 1984, porque la amenaza cubre la playa y el diario, no el juzgado.
+- La jueza hace lo que tiene. El pontón sigue siendo del jueves, pero Gendarmería baja por la huella al primer claro y Prefectura sale de La Villa con la primera luz. Hombres de noche no hay, porque siguen en la ruta, y el único testigo de la frase es un imputado que estaba solo en un muelle.
+- Cap-31 lo dice en una línea, sin escena: "Llamé. Gendarmería baja al alba." Pido que `final.md` §2 cuente tres llamadas (18, 20 y 21) y que el alba de las 07:00 sea, en parte, obra de Pedro.
+- Costo: una línea fuera de página en cap-30 y una en página en cap-31. Agrega una causa a algo que el clímax ya tenía y no cambia la noche. Lo acepto porque contesta la única pregunta con la que el lector cierra la Parte.
 
-**MEDIA-2. Por qué Olaciregui dice el día.** CORREGIDO.
-- Sale «porque ya no le sirve de nada a Pedro saberla». Ahora la fecha es la condición de la amenaza, y Olaciregui la dice para que Pedro sepa qué noche no tiene que estar.
-- La frase pasa a «Si estás en esa playa, o si esto lo lee mi ahijada, hablo yo» (beat 12, P-074). El gancho (beat 13) suma media línea para el escritor.
-- El Subtexto nombra el error de mapa: Olaciregui calcula con instituciones que no llegan, no con gente sentada en una rampa.
-- R-02 tiene ahora causa: Pedro no le cuenta a Malena porque la amenaza cubre el diario de ella.
-- El cambio de redacción de P-074 en el ledger queda pedido (14(b)).
+**MEDIA-1. Cómo sabe Olaciregui el jueves.** CORREGIDO.
+- En cap-30, beat 10, "El pontón sale el jueves" pasa a "Prefectura le pidió buzos a la Armada para el jueves". Pedro, que es de la casa, entiende de dónde viene el dato. La Escena 3 nombra el canal de `facciones.md` §6.2.
+- En cap-28, el Objetivo dice cómo se va a enterar la Custodia. Costo: una frase en página.
 
-**MEDIA-3. La nota de Malena trae solo lo nuevo.** CORREGIDO.
-- Beat 8: "Lo publiqué." para MARINO, y después lo que el lector no tiene: los dieciséis del U-977 en Noruega y el bote que quedó en la caleta.
-- La Exposición 3 ya no marca como NECESARIO que MARINO era Zubiría. También se ajustan la Revelación (3) y los pagos de P-022 y P-012 ("ahora en la prensa").
-- Saca unas 40 palabras.
+**MEDIA-2. Cap-29: la oferta de Caroline cierra "desertor o anzuelo".** CORREGIDO (cap-29: beat 2, Relaciones, Necesidad 6).
+- Lucía tarda en hablar y dice "Me lo contaste.", y lo toma como prueba. Sigue sin entender para qué Caroline quiere las boyas.
+- Para el escritor: Dekker leyó el correo en un locutorio del centro, y el teléfono de la empresa sigue sin SIM en lo de Gastón.
+- R-13 entra en Relaciones: de "lo usa y lo hace esperar" a "le cree", por un hecho.
+- No tomo el gesto de devolverle las SIM: la conversación es por teléfono, a través de Gastón, y el gesto pediría una escena.
 
-**MEDIA-4. La pregunta de Caroline, dentro de una oferta.** CORREGIDO. En cap-29, beat 2, Caroline le ofrece a Dekker volver, con el caso legal caído y el puesto esperándolo, y a cambio le pide una sola cosa: dónde fondeó la Custodia sus boyas. Dekker no contesta. La Pista se ajusta igual. Sigue en vis. 1.
+**BAJA-1. El domingo Pedro dicta una deducción, no la rampa.** CORREGIDO (cap-30, Escena 2, Decisión, y beat 5). Le dicta la ladera, la boca de tierra, las lanchas, la sonda y el helicóptero, y le dice que van a cargar en la playa. La rampa la ve el lunes.
 
-**Previsibilidad (gancho de cap-29).** ACEPTADO como nota. En cap-29, beat 3, el escritor tiene una línea: el croquis se mira una sola vez en la página. No hay otro cambio.
-
-**BAJA-1. Kreimer y la estufa.** CORREGIDO. Cap-26, beat 6, lleva una línea para el escritor: cuando Lucía sale, Kreimer no prende la estufa y deja la copia de 2003 en H-41. Es su primera decisión del lado de ella. Para cap-33 queda en el pedido 14(e).
-
-**BAJA-2. Hollis no entra.** CORREGIDO. Cap-26, beat 11: la orden de Wade es ubicar, no tocar (`final.md` §3).
-
-**BAJA-3. Dekker y el nombre.** CORREGIDO. En cap-26, escena 3, "desde el domingo", lo mismo que en el beat 13 y en cap-25.
-
-**BAJA-4. La noche del lunes y el croquis en papel.** CORREGIDO.
-- En cap-29, escena 1, Pedro llega el martes a la noche. El lunes, el temporal le cerró el vuelo y durmió en la ciudad del juzgado. Lo que trae es el procedimiento entero en papel, con cotas: el croquis que Lucía vio en el teléfono en cap-23 (escena 1 y beat 3).
-- La sede todavía no está fijada (Necesidad 1 de cap-28). La Necesidad 5 de cap-29 deja escrita la alternativa por si la sede resulta ser Bariloche.
-
-**BAJA-5. Cómo sabe Olaciregui.** CORREGIDO. Cap-30, escena 3, tiene una línea para el escritor: el pedido del juzgado a la contratista, que la Custodia recibe el lunes, y setenta y tres años de vigilar la casa de Tomás, que explican también el fijo del vecino.
-
-**BAJA-6. Que quedarse sea decisión de Lucía.** CORREGIDO. Cap-30, beat 1: «Me quedo porque Nadia está en esa ruta. No porque me lo pedís.» La escena 1 suma su motivo (Nadia, la caravana, Ismael), y eso prepara cap-31.
+**BAJA-2. Fórmulas repetidas.** CORREGIDO.
+- Cap-27: el "como al pasar" queda solo para Olaciregui. Tomás habla "sin levantar la vista de la tableta" (beat 3 y P-017) y Pedro pregunta "sin preámbulo" (beat 10).
+- Cap-30: "como marino" queda una sola vez, en el beat 6. En la Escena 2 el oficio se ve en lo que Pedro mira (la popa quedaría sobre lo hondo), y en el beat 4 y en P-088 sigue con los ojos el bote de la sonda. Cap-32 no es de esta carpeta, y su "lo piensa como marino" queda para quien escriba esa ficha.
 
 ---
 
 ## Continuidad
 
-**G-1. La caja de lata está en Los Tilos.** CORREGIDO. En cap-24, Ubicación, Pedro vuela porque su padre pedía la caja, y la casa del Puerto sale. Beat 2: saca la caja del ropero de Javier delante de Rosa, y Javier mira el ropero, no la caja. Escena 1: "voló porque su padre pidió la caja". En la Necesidad 3, "dos meses en un ropero". El beat 4 no cambia.
+**G-1. Cap-27: Pedro no estuvo en la galería.** CORREGIDO (cap-27, Escena 3). El motivo pasa a ser que "estuvieron con él esa semana": la señora en la galería, y el marino en la ceniza, en la seccional y en la cabaña cuando le quemaron la casa (cap-23). Para el escritor queda una nota: Pedro no entró a la galería (cap-22). El motivo de la visita no cambia.
 
-**G-2. El péndulo patrón no toca la astilla (R18).** CORREGIDO en cap-29.
-- Beat 1: Lucía tiene la astilla en la palma desnuda y la apoya contra la pesa en el borde del arco, con la pesa sin velocidad. Al minuto suelta: retira la mano y deja caer la astilla sobre el pañuelo, y ahí empieza la ausencia, como en cap-17 (R17).
-- Reglas suma una línea de R18 para el péndulo.
-- Cap-12 y cap-17 no son de esta carpeta, y tampoco la fila de `sistema.md` §6. Quedan como pedido 14(a).
+**A-1. P-104, el pozo de las 3:12.** CORREGIDO (cap-25: beat 7, Exposición 2, Promesas que paga).
+- La cuenta en voz alta suma media frase de dictado: "y el pozo en la inclusión: quería verla por dentro, él". Con eso contesta qué buscaba la sesión, que es la pregunta del gancho de cap-03.
+- "Los datos de cap-05" pasa a "los de cap-03 y cap-05". El pendrive queda afuera.
+- P-104 entra en los pagos de cap-25.
+- El cambio de persona en la línea de cap-03 va como pedido a la Parte Uno (17(d)).
 
-**A-1. Lo que Javier apretó en cap-07.** CORREGIDO. En cap-24, escena 2, dice ahora "la foto de Amparo… y que esa vez no tocaron el atado". El ajuste de P-063 en el ledger lo hizo continuidad, y lo dejo anotado en el pedido 14(b).
+**A-2. P-102, «Hice ruido.».** CORREGIDO en cap-30, beat 10 (pagos: P-102).
+- Olaciregui lo dice de costado, en la oferta, después de "firma lindo, ya lo conocés": "Lo de tu física en la tele también salió de su escritorio. El ruido lo hice yo, para que miraran el circo y no el lago." Es el eco de la palabra de la siembra, en boca del mismo hombre.
+- El beat 10 solo suma esa frase. La de los buzos (MEDIA-1) reemplaza a otra, así que no se carga de más.
+- Descarto la alternativa de cap-26 (Kreimer: "eso lo pidió Ernesto"). Kreimer pasó el borrador pero no sabe para qué lo quería Olaciregui, y la palabra "ruido" es de Olaciregui.
 
-**A-2. Pedro no sabe de 1970.** CORREGIDO por la vía barata. En cap-28, beat 3, sale "una revisión de su caja en 1970". Queda "ochenta años de vigilancia", y una nota dice que Pedro lo deduce de "Confiable". Rechazo sembrar 1970 en cap-18: cuesta más y la escena no lo necesita.
+**A-3. La orden sobre la barcaza.** CORREGIDO en lo que es de esta carpeta. La contradicción se resuelve con ALTA-1. P-105 queda en la ficha de cap-30, con siembra en los beats 6 y 8 y pago en cap-32. Lo que toca a `final.md` §2, `facciones.md` §6.2, cap-32 y la caída (si usan o no la consecuencia penal) va al pedido 17(a) y (b). El pontón ya espera disponibilidad y no tiempo en las fichas, y `final.md` §2 todavía dice "después del temporal": está pedido desde el 16(a) y se repite en el 17(a).
 
-**A-3. La ruta en dos tramos.** CORREGIDO. En cap-30 cambian el Objetivo, la Revelación (2) y la Exposición 1: "sube el núcleo a mano por el túnel hasta la boca de tierra, para bajarlo el miércoles por la ladera hasta la playa". El Resultado de la escena 1 y el beat 4 dicen ahora lámparas que entran y salen de la boca de tierra, no "por adentro de la ladera".
+**A-4. Piezas de la biblia que contradicen las fichas.** ACEPTADO como pedido, sin cambio en las fichas (no puedo escribir en la biblia en este modo). Lo repito en el pedido 17(e) con la indicación de aplicarlo antes del borrador de cap-25: HS-09, RV-05 y R-05, `facciones.md` §6.2 del 5/7, `sistema.md` §5 y `personajes.md` (Pedro).
 
-**A-4. P-082 en los pagos de cap-27.** CORREGIDO. Se suma a «Promesas que paga» con la siembra (cap-00, cap-16, beat 7) y el eco («Su padre conocía el lago mejor que nadie»; beats 6 y 9).
+**N-1. Cap-30 repite la paleta de cap-23.** CORREGIDO (Paleta y beat 9). Entran la nieve sin pisar sobre la ceniza y el hielo fino entre los pilotes. De cap-23 queda solo el reloj derretido, por P-047. Descarto "el casco negro de la lancha" para que la palabra no compita con el casco del núcleo.
 
-**A-5. P-079, el guante de Ibarra.** CORREGIDO. En cap-30, beat 10, Pedro reconoce en los guantes de Ibarra el cuero del guante que Lucía levantó del asfalto en cap-10, y no dice nada. Se agrega a «Promesas que paga» y a Recordatorios. Cuesta una oración. Al ledger le pido que pase el pago de cap-23 a cap-30 si la ficha de cap-23 no lo toma (14(b)).
+**N-2. Cap-29: la cuenta del reparto.** CORREGIDO. Pasa a ser progreso de P-030, con la redacción del ledger.
 
-**N-1.** CORREGIDO (es BAJA-3).
-**N-2.** CORREGIDO. En cap-26, P-058 dice "recuperados de la pila que Kreimer iba a quemar".
-**N-3.** CORREGIDO. En cap-27, beat 2: "a través de la lana del puño del pulóver".
-**N-4.** CORREGIDO. Queda dicho para el escritor en el beat 4, el beat 6 y Reglas (R15). El sábado Pedro mira lámparas y hombres, con el núcleo dentro del túnel, y no pierde nada. El domingo busca por dónde va a bajar el casco, con la cabeza puesta en él, y pierde más de un minuto. No agrego el hueco chico del sábado, porque gastaría el reloj de Tomás antes de tiempo.
-**N-5.** CORREGIDO. En cap-25, Lucía apaga los teléfonos y les saca la SIM con un clip, y la Necesidad 5 queda para el investigador.
-**N-6.** PEDIDO. `sistema.md` §8, fila R19, no es de esta carpeta: pedido 14(d).
-**N-7.** CORREGIDO. Cap-26, beat 8: minutos por mirar, horas por tocar al rolar.
-**N-8.** CORREGIDO (es BAJA-4).
-**N-9.** CORREGIDO. En cap-30, Recordatorios, Ibarra aparece por última vez en cap-23, detrás del alambrado.
+**N-3. Cap-28: quién tiene el plan.** CORREGIDO (beat 12). En el aeropuerto Pedro le devuelve el plan a Valeria, y la constancia queda en el sobre.
 
-**§5, ledger.** Las altas P-088 a P-092 y las correcciones son de continuidad y del paso serializado. Las fichas ya las respetan. Las que salen de esta vuelta (P-074, P-079, P-065 y P-058) están en el pedido 14(b).
+**N-4. Líneas de pago dirigidas a Kreimer en cap-03 y cap-05.** ACEPTADO como pedido a la Parte Uno (17(d)), con las dos líneas exactas de cap-25.
+
+**N-5. Cap-31 vuelve al ahumadero.** ACEPTADO como pedido a la Parte Cinco (17(b), que repite el 16(f)).
+
+**§5, ledger.** Las altas y correcciones las hace continuidad. Las que tocan a estas fichas están en el pedido 17(c): P-102 pagada en cap-30, P-104 pagada en cap-25 y P-105 con la redacción nueva.
+
+---
+
+## Lo que cambia en el diseño
+
+- **Agrega:** una lancha de Prefectura vista de lejos, una llamada de la secretaria el domingo, una llamada de Pedro el martes (fuera de página en esta Parte) y tres frases en página.
+- **Saca:** la lectura de cinco piezas del beat 7, la excusa de "sin barco" para el día, un beat de cap-30 (quedan doce), dos "al pasar", dos "como marino" y la repetición de la paleta de cap-23.
+- **Cubre:** la orden violada a la vista, la pregunta de por qué Pedro no llama, la filtración sin canal, la duda sobre Dekker, el motivo falso de la visita a Tomás y dos promesas sin pago (P-102 y P-104).

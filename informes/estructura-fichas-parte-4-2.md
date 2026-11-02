@@ -1,6 +1,8 @@
 # Estructura: fichas de la Parte Cuatro (cap-24 a cap-30), vuelta 2
 
-Editor estructural. Objeto: `escaleta/parte-4/cap-24.md` a `cap-30.md` revisadas, contra `informes/estructura-fichas-parte-4.md` (vuelta 1), `informes/respuesta-fichas-parte-4.md`, `biblia/final.md` §2 y §4, `biblia/facciones.md` §1.4 y §6.2, `biblia/lugares.md` §5, `ledger.md` y las fichas de cap-22 y cap-23. Lo que la respuesta corrigió y quedó bien no se repite. Tampoco vuelvo sobre los puntos rechazados (el correo de los abogados de Wade, la deducción del 22 por Lucía, la fecha del desembarco), porque los motivos del rechazo se sostienen.
+Editor estructural. Objeto: `escaleta/parte-4/cap-24.md` a `cap-30.md` en su estado actual, después de `informes/respuesta-fichas-parte-4.md` (se aceptó todo). Las leí contra `informes/estructura-fichas-parte-4.md` (vuelta 1), `biblia/final.md` §2 y §3, `biblia/facciones.md` §6.2, `biblia/revelaciones.md` (RV-10), `historia-secreta.md` (HS-13) y las fichas de cap-31 y cap-32, para ver adónde llegan los hilos. No repito lo que la vuelta 1 corrigió y quedó bien: el pontón que espera disponibilidad, la oferta del muelle con la retractación de Kreimer, el dueño del silencio de Lucía, el motivo de la visita al hospital, el gesto del papel al lado, la médica, los remos y el motivo de Lucía para quedarse. Los rechazos de rondas anteriores siguen cerrados.
+
+Esta vuelta encuentra dos problemas nuevos en el mismo lugar, el lunes 20 y la última línea de la Parte. El primero lo trajo el arreglo de ALTA-1 y el segundo ninguna ronda lo había mirado.
 
 ---
 
@@ -11,57 +13,55 @@ Editor estructural. Objeto: `escaleta/parte-4/cap-24.md` a `cap-30.md` revisadas
 | cap | POV | tensión | qué la sostiene |
 |---|---|---|---|
 | 24 | Pedro | 6 | el manual; suspenso físico |
-| 25 | Lucía | 7 | la cámara de frío; el teléfono prendido en el patio |
-| 26 | Lucía | 8 | Kreimer; la pick-up a las cuatro |
-| 27 | Tomás | 6 | el último té; la frase sobre Anselmo |
-| 28 | Pedro | 7 | la deserción; la firma que lo hace imputable |
-| 29 | Lucía | 6 | la taza; el gancho sube a 7 |
-| 30 | Pedro | 8 | el cerco, la ley que falla, la amenaza |
+| 25 | Lucía | 7 | la cámara de frío |
+| 26 | Lucía | 8 | Kreimer; la pick-up; el tercer nombre |
+| 27 | Tomás | 6 | el último té |
+| 28 | Pedro | 7 | la deserción; la firma |
+| 29 | Lucía | 6 → 7 | la taza; el gancho |
+| 30 | Pedro | 8 | el cerco; la ley que falla; la amenaza |
 
-La meseta de la vuelta 1 se levantó: la pick-up (cap-26), la firma como riesgo (cap-28) y la pregunta de Caroline (cap-29) le ponen presión de afuera. El giro de mitad cambia la estrategia (la ley) y ahora falla en página. Lo que queda flojo es cómo falla (abajo).
+No hay mesetas y la forma es la misma de la vuelta 1. El 8 de cap-30 depende de que el lector crea dos cosas: que la ley falla, y que después del gancho no queda nada que Pedro pueda hacer por la vía de la ley. Las dos tienen hoy un hueco (ALTA-1 y ALTA-2).
 
-### Lógica: la ley falla, pero no contesta lo que Pedro denunció (puntos 13, 14 y 19)
-La vuelta 1 pidió que la ley fallara en página. La ficha de cap-30 lo hace con dos llamadas, pero la respuesta del juzgado no contesta lo que Pedro declaró, y uno de los dos motivos de la falla se contradice en el mismo beat.
+### Lógica: la barcaza zarpa delante de la orden que le prohíbe zarpar (puntos 13, 14 y 19)
+Con el arreglo de ALTA-1, cap-30 dice dos cosas en el mismo beat. El beat 7 empieza así: «una barcaza con rampa y una grúa chica de malacate sale de una caleta del fondo del Brazo, donde estaba fondeada, cruza al reparo y amarra en la playa de la galería». Unas líneas después, la secretaria le lee a Pedro la orden de la jueza: «la barcaza no puede cargar ni zarpar hasta el reconocimiento, notificado a la contratista por Prefectura». Así, el lector ve la orden violada a la mañana, a la vista, y la oye leída al mediodía como si siguiera en pie. Pedro llama justamente para denunciar ese movimiento, y la respuesta no lo nombra. La jueza vuelve a parecer tonta, ahora por algo que ella misma ordenó.
 
-- **Lo que Pedro denuncia y lo que le contestan.** El sábado a la noche Pedro ve «lámparas que bajan y suben por adentro de la ladera, en la boca de tierra». Entonces «Pedro descuelga el fijo y llama al número de turno del juzgado; dice su nombre, dónde está, qué ve.» Denuncia trabajo de noche en una obra paralizada. La consigna sube de día y encuentra que «la boca de tierra está tapada con chapa y candado». El lunes la secretaria contesta otra cosa: el permiso de Parques para la barcaza y el pontón. Nadie dice por qué no hay una guardia de noche en la boca de tierra, que está dentro del lote que la consigna ya custodia (`lugares.md` §5: «portón, carteles de "estudio geotécnico", un generador, reflectores»). Un lector que vio a la jueza cerrar la huella con una consigna se pregunta por qué no la manda arriba de noche. La respuesta ya está escrita en el libro y no se usa. `final.md` §2 dice: «Gendarmería tiene el resto de sus hombres en la ruta con la caravana y la columna de Funes». El beat 2 de cap-30 lo siembra: «un gendarme le cuenta, porque Pedro pregunta con voz de cubierta, que en los autos de la columna encontraron armas». Falta además el motivo que una jueza pesaría de verdad: el testigo es el mismo hombre del que la ficha de cap-28 dice «Pedro queda imputable», que vio luces de noche a dos kilómetros y medio, contra un acta de Gendarmería («nadie, candado») y un permiso por escrito.
-- **La barcaza cruza el lago que el pontón no puede cruzar.** Beat 7: «una barcaza con rampa y una grúa chica de malacate entra al Brazo y amarra en la playa de la galería», y en la misma llamada «Prefectura informa que el pontón no puede cruzar antes del jueves». La escena 3 da el motivo: «por el temporal en el lago abierto». Si la barcaza entra al Brazo el lunes desde afuera, el lago abierto se cruza, y el motivo de Prefectura es falso. `final.md` §2 lo resuelve de otra manera: «con la barcaza que ya está en el Brazo para el "estudio batimétrico"». La ficha tiene que tomar esa versión: el lunes la barcaza no entra al Brazo, se mueve adentro de él, desde una caleta o desde el fondo, hasta la playa.
-- **Un gendarme que le informa a un civil.** «A media mañana, el gendarme llama al fijo: no hay nadie, no hay máquinas, la boca de tierra está tapada con chapa y candado.» Gendarmería no le reporta a un testigo. Pedro ve subir y bajar la camioneta desde la ventana, y el resultado se lo lee la secretaria el lunes.
+Hay además un problema con la "fuerza" que la ficha usa para explicar la falla: «La ley falla en página por plazos y por fuerza, no por credulidad». El motivo es que Prefectura no tiene barco en el Brazo, y `final.md` §2 lo funda en la noche: «Prefectura tiene que venir desde el puerto de La Villa, veinte y tantos kilómetros de lago abierto con nevada y viento del noroeste, y no sale de noche». El lunes 20 es de día, y la misma ficha dice que «después del temporal el lago está quieto». Una lancha de Prefectura cruza veinte kilómetros de lago quieto en una mañana. Que no venga de noche se explica. Que no venga de día a ver una barcaza que violó una orden, no.
 
-→ ALTA-1.
+El arreglo es barato y deja la falla donde la vuelta 1 la quería, en lo que pasa de noche:
+- La orden no prohíbe zarpar. Prohíbe cargar y salir del Brazo hasta el reconocimiento. Así, el cruce del lunes al reparo de la playa entra en lo que la contratista declaró, el estudio batimétrico.
+- El lunes a la tarde la ley mira de día y no encuentra nada. Una lancha de Prefectura arrima a la barcaza amarrada: vacía, papeles en regla, el patrón notificado de la prohibición, que firma. Pedro la ve desde la ventana del vecino, en un renglón. Después la lancha se vuelve a La Villa antes de que oscurezca.
+- La llamada del beat 7 deja de ser una lectura de cinco puntos y pasa a ser un intercambio. Pedro dice que la barcaza se movió, y la secretaria contesta lo que se puede contestar: que se puede mover, que no puede cargar, que Prefectura va a verificar. El acta del domingo (chapa, candado, nada) puede bajar a la noche del domingo, en una llamada de la secretaria, y el lunes queda con una sola pieza. Hoy el beat 7 apila acta, falta de efectivos, permiso, orden y pontón en una sola lectura, y es el único volcado que queda en la Parte.
 
-### Lógica: por qué la huella y por qué no antes (puntos 13 y 14)
-- **"Cuando la galería esté abierta".** El plan de Valeria, sin fecha, depende de esa frase (cap-28, beat 5: «No tiene fecha: "cuando la galería esté abierta".»). Pero la galería está abierta por tierra desde el 1 de julio. `facciones.md` §6.2 dice que «la Custodia entra por tierra al alba», y del 1 al 3 de julio «cierra el lote con portón y seguridad». Entre el 1 y el 13 la Custodia tiene el túnel, el compresor, la barcaza en el Brazo y ninguna jueza encima, y no saca el núcleo. Un lector atento se pregunta qué esperaba. La frase tiene que decir qué falta: el entibado para subir una tonelada por sesenta metros de túnel, por ejemplo, con una fecha estimada de fin de mes. Eso también le da a la jueza un motivo para creer que el 23 llega a tiempo, y hace costosa la decisión de la Custodia (subirlo a mano en una semana: «Ese se fue»).
-- **Por qué la ruta original era la huella.** El plan saca el núcleo «por la boca de tierra, la huella y el portón hasta la costa donde la barcaza lo recibe». Sin embargo, `lugares.md` pone la boca de tierra «en la ladera, unas decenas de metros sobre el lago», justo sobre la playa. Llevar una tonelada kilómetros por huella cuando la playa está abajo pide un motivo, y el motivo existe: en esa playa «a pocos metros de la orilla la costa cae a pique a lo hondo» (`final.md` §2). Ahí una rampa apoya mal, la franja es angosta y la casa de Tomás la ve de frente. Si el plan lo dice, el cambio de ruta de cap-30 es una decisión con costo y no una salida cómoda. Además siembra lo que hace caer el núcleo en cap-32 (la barcaza sobre el labio del bajo).
+La falla queda más dura que ahora. La ley vio la barcaza, la encontró en regla y se fue, y lo que va a pasar pasa de noche, cuando nadie de la ley viaja. → ALTA-1.
 
-→ MEDIA-1.
+### Pregunta obvia: Pedro tiene la fecha y un teléfono que atiende el juzgado (puntos 14 y 16)
+La Parte cierra con la fecha dicha por primera vez: «El miércoles a la noche lo hundimos. Si no se puede, lo cerramos con lo que haya adentro.» A Pedro le quedan entonces un día y medio, un fijo a dos metros y una secretaria que «ya lo conoce por la voz». La condición de la amenaza no cubre el juzgado: «Si estás en esa playa, o si esto lo lee mi ahijada, hablo yo.» El mismo Olaciregui se lo sugiere antes: «Llamaste a tu jueza. Llamala de nuevo. El pontón sale el jueves.» El lector cierra la Parte pensando lo único que se puede pensar ahí: que Pedro llame y diga qué noche es.
 
-### Antagonista que informa: la fecha en el muelle (puntos 15 y 16)
-La escena 3 de cap-30 explica la fecha así: Olaciregui «le dice la fecha porque ya no le sirve de nada a Pedro saberla». Pero sí le sirve. Con esa fecha Lucía lleva a trescientas personas a la playa (`final.md` §3: «Vienen porque Lucía los llamó (cap-31, M-14), con un fin concreto que ella les dice: sentarse en la franja, alrededor del pie de la rampa, y no dejar cargar hasta las diez»). Y la ahijada de Olaciregui publica todo lo que le llega. Hoy el antagonista le entrega al protagonista la llave del clímax, y la ficha lo presenta como algo inocuo.
+Ninguna ficha contesta. Cap-31 y cap-32 no tienen ninguna llamada al juzgado el 21. `final.md` §2 cuenta solo las dos que ya hubo: «llamar no trae a nadie esa noche: Pedro ya llamó el 18 y el 20, y la respuesta fue el jueves». Esas dos llamadas denunciaban luces y una barcaza. Esta otra trae un día, una hora y una amenaza a un testigo de la causa, dichos por el jefe de la Custodia. Una jueza que paralizó la obra y prohibió cargar algo hace con eso. Si no hace nada, el lector culpa al autor. Y si Pedro no llama, el lector lo culpa a él, en la Parte donde le cuesta más mantenerlo de su lado.
 
-Hay dos lecturas posibles. Las dos ya están en la ficha y no se escribieron.
-- **La fecha es el precio de la amenaza.** Antes del día, Olaciregui dice «Solo tienen que quedarse lejos esta semana.», y después dice el día porque necesita que Pedro sepa qué noche no tiene que estar. Para eso la amenaza tiene que cubrir también a la prensa: si sale en el diario, hablo yo. Eso explica algo que la ficha da sin motivo: que Pedro no le cuente a Malena lo que sabe («Pedro no se lo cuenta a ella (él calla lo peor)»).
-- **El error de Olaciregui es de mapa.** Piensa en jueces, Armada y Prefectura, que no llegan antes del jueves, y no en gente sentada en una rampa. Cap-32 ya lo muestra cuando ordena seguir izando con los peregrinos sentados. La ficha tiene que nombrar ese error para el escritor, para que la frase se lea como cálculo equivocado y no como descuido del autor.
+El libro ya tiene la respuesta y no la usa. `final.md` §2 termina el párrafo así: «Eso pone el reloj de la Parte Cuatro y explica por qué el Estado llega al alba: ya venía.» Que el Estado llegue al alba puede ser lo que consigue la llamada de Pedro. El martes 21 Pedro llama y le dice a la secretaria el día y la frase. La jueza hace lo que tiene. El pontón sigue siendo del jueves, pero le ordena a Gendarmería bajar por la huella al primer claro del jueves y a Prefectura salir de La Villa con la primera luz, y no puede poner hombres de noche en la playa, porque siguen en la ruta. Las 07:00 de Gendarmería en `facciones.md` §6.2 («jue 23/7, 07:00-09:40 | justicia») pasan a ser algo que Pedro consiguió. Con eso:
+- la pregunta se contesta en página y la ley vuelve a fallar por lo mismo, la noche;
+- Olaciregui calcula bien, porque la llamada no le cambia la noche, y eso justifica su «por eso dar el día le parece gratis»;
+- y Pedro hace algo con la fecha antes de ir a la playa, de modo que la playa deja de ser lo único que le queda.
 
-→ MEDIA-2.
+El cambio cae en cap-31, que es de Lucía. Basta una línea de Pedro a Lucía o a Malena ("Llamé. Gendarmería baja al alba."), sin escena. Para esta Parte, la ficha de cap-30 tiene que dejar dicho, para el escritor, que la llamada va a ocurrir y qué consigue. → ALTA-2.
 
-### Exposición repetida en el cierre de Parte (puntos 12 y 17)
-La Exposición 3 de cap-30 marca como NECESARIO «MARINO era Zubiría y los señuelos (U-977, el bote de Mar del Sur) desviaron la búsqueda.». Pero el lector lo sabe desde cap-26: la Revelación (3) de cap-26 entrega «que Hitler en la Patagonia fue una cortina de Vogel que Zubiría alimentó como MARINO», y su Exposición 2 dice «MARINO era Zubiría». En cap-30 lo nuevo es solo lo de los dieciséis del U-977 y el bote. La nota de Malena ocupa una llamada en el capítulo que cierra la Parte, y la mitad de lo que dice es repetido. → MEDIA-3.
+### Agujero: de dónde saca Olaciregui el jueves (puntos 13 y 16)
+Cap-28 pone la fecha del reconocimiento «sin notificación a las partes», y el Objetivo agrega «(la Custodia todavía no la sabe)». En cap-30 Olaciregui sabe el día: «El pontón sale el jueves». Para el escritor, la ficha explica solo cómo sabe que Pedro llamó: «Olaciregui sabe que Pedro llamó a la jueza y que no sirvió», por la prohibición notificada a la contratista. La prohibición dice «hasta el reconocimiento» y no da día. El canal existe en `facciones.md` §6.2 («de la fecha por el pedido de buzos de apoyo que Prefectura le hace a la Armada») y en `final.md` §2, pero ninguna ficha lo recoge. Del 13 al 20 el lector oye dos veces que la fecha es secreta, y después el antagonista la dice. Toda la Parte se apoya en que la Custodia sabe que le queda hasta el 22.
 
-### Wade: la pregunta de Caroline (punto 16)
-Cap-29, beat 2: «Caroline le escribió al correo personal, pregunta si él sabe dónde fondeó la Custodia sus boyas; no le contestó.». Caroline le hace esa pregunta a un empleado que desertó con el protocolo, que está del lado de Lucía y al que Hollis rastreó dos noches antes. Así le dice al bando contrario qué le interesa a Wade, y no gana nada a cambio. Le falta un motivo: que la pregunta venga dentro de una oferta ("vuelva; el caso legal se cae; dígame una sola cosa"), para que pedir sea su jugada y no un descuido. La pista sigue en vis. 1. → MEDIA-4.
+Cuesta una frase, y puede ir en la boca de Olaciregui, donde además sirve de amenaza. En el beat 11, la tercera frase de Olaciregui puede decir que Prefectura le pidió buzos a la Armada para el jueves. Así se ve el canal (los jefes navales que oyen), y Pedro, que es de la casa, entiende que la Armada le contó a la Custodia lo que la jueza calló. → MEDIA-1.
 
-### Previsibilidad (punto 18)
-- **Gancho de cap-29** (la Custodia sube por la ladera): el beat 3 da el croquis con «las flechas de la ladera sobre la playa», y el lector vio la geografía en cap-22. Lo adivina antes que Lucía y Pedro, y la ficha lo quiere así («Los dos creen que la ley llegó a tiempo»). Funciona como ironía dramática si el escritor no subraya el croquis más de una vez.
-- **RV-10 y el gancho de cap-30**: sin cambios respecto de la vuelta 1.
-- **El cable de cap-32**: la sonda pegada a la playa y «Acá es hondo enseguida» son pistas justas. Con MEDIA-1 se suma la tercera: la playa donde una rampa apoya mal.
+### Motivación: Dekker y la oferta de Caroline (punto 15; R-13)
+Cap-25 deja abierta una pregunta precisa: «Lucía no sabe si es un desertor o un anzuelo». Nadie la cierra. En cap-29, beat 2, Dekker cuenta que «Caroline le escribió al correo personal y le ofrece volver», con el caso legal caído, a cambio de un dato sobre la Custodia. La reacción de Lucía es: «Lucía no entiende para qué lo quiere saber y vuelve a la planilla.» Es la primera vez desde el auto de cap-25 que la empresa toca a Dekker, y Lucía, que le sacó las SIM con un clip porque desconfiaba, no hace nada con eso. Además, Dekker leyó un correo personal desde lo de Gastón, después de una noche en que una pick-up de Wade ya los encontró por un teléfono.
 
-### Continuidad menor (punto 13)
-- **Kreimer y la estufa.** La decisión de Lucía en cap-26 («Su copia de 2003 no la deja en la pila, donde él la iba a quemar por ella: la pone dentro de H-41, boca arriba, con lo que se devuelve.») tiene un costo que Kreimer puede anular en cuanto ella sale. Le quedan veinte minutos a solas con la estufa armada («al lado de la estufa que no prendió»). La ficha tiene que decir qué hace él, aunque la página no lo muestre: no la quema. Es su primera decisión del lado de ella, y prepara el turno en el agua de cap-33. → BAJA-1.
-- **Hollis no entra.** «frena a la altura de la tranquera, no entra y sigue». Falta para el escritor una línea con el motivo: la orden de Wade es ubicar, no tocar («un muerto en un Parque Nacional extranjero hunde a la empresa más que perder el objeto», `final.md` §3). → BAJA-2.
-- **Dekker y el nombre.** En la escena 3 de cap-26, «Dekker tiene el nombre marcado desde las ocho de la mañana»; en el beat 13, «la página que tiene marcada desde el domingo». Hay que unificar: desde el domingo. → BAJA-3.
-- **Pedro llega el martes.** La audiencia es el lunes 13 «de las 15:00 a las 19:00». En cap-29, la escena 1 dice «A la noche llega Pedro desde el juzgado, empapado, con una fecha y un croquis», y el beat 3, «Pedro llega desde el aeropuerto, empapado», el martes. Falta decir dónde pasó la noche del lunes (depende de la sede, Necesidad 1 de cap-28). Además, Lucía ya vio el croquis en cap-23 («los tres con el croquis de 1953 en el teléfono de Pedro, que ahora saben dónde es.»). En cap-29 lo que Pedro trae es la copia en papel, con cotas, y la ficha tiene que decirlo para que la lectura «como un espectro» no parezca la primera. → BAJA-4.
-- **Cómo sabe Olaciregui.** La ficha dice «Olaciregui sabe que Pedro llamó a la jueza y que no sirvió», y la cita llega al fijo del vecino («Una voz que no se presenta»). Falta para el escritor una línea con las dos fuentes: el pedido del juzgado a la contratista, que la Custodia recibe el lunes, y los setenta y tres años que lleva vigilando la casa de Tomás. → BAJA-5.
-- **Lucía se queda en Bariloche.** «Él le dice que la necesita con la planilla y con Dekker; que si hay que sostener algo, alguien tiene que haber hecho la cuenta antes. Ella se queda.» Lucía cede con un argumento de él. En cap-31 tiene sus propios motivos para quedarse (Nadia, Ismael). Una línea de ella en el beat 1 convierte el quedarse en una decisión suya. → BAJA-6.
+Esa línea puede cerrar R-13, y hoy la deja pasar. Que Dekker cuente él mismo la oferta, sin que nadie le pregunte y sin haberla contestado, es la prueba de que desertó de verdad, y para Lucía tiene que serlo: una frase de ella ("Me lo contaste.") o un gesto (le devuelve las SIM), más una línea para el escritor sobre desde dónde leyó el correo. Así la pregunta de cap-25 se paga en página y la siembra de P-088 deja de leerse como un dato suelto. → MEDIA-2.
+
+### Lógica menor (punto 13)
+- **La rampa del domingo.** El domingo 19, en cap-30, Pedro le dicta a Lucía «la ladera, la playa, la rampa, las lanchas, la sonda pegada a la costa, el helicóptero». Pero la barcaza con la rampa cruza recién el lunes, en el beat 7. El domingo Pedro deduce el cambio de ruta por las lámparas y la consigna, y el Resultado lo dice bien: «la barcaza del plan no lo va a recibir al pie de la huella sino en la playa de la galería». Lo que dicta el domingo tiene que ser la deducción y no la rampa. → BAJA-1.
+
+### Repeticiones (punto 9)
+- **"Como al pasar".** En cap-27, tres personajes dan su dato clave de la misma manera: «Tomás, al pasar, mientras mira las fechas» (el chofer del 96), «Olaciregui, como al pasar, mirando por la ventana» (el padre que conocía el lago) y «Pedro, como al pasar, mirando la ventana» (los stents). Son tres revelaciones con el mismo gesto, dos con la ventana, en un capítulo de 4.500 palabras. La de Olaciregui es la que tiene que quedar, porque es su manera de amenazar. → BAJA-2.
+- **"Como marino".** En cap-30: «Pedro, como marino, sabe lo que eso cuesta», «Pedro, como marino, nota la diferencia y no le encuentra sentido» y «piensa, como marino, quién va a estar de noche en esa playa». Cap-32 lo usa dos veces más. Si llega a la página como fórmula, son cinco en tres capítulos. El oficio se muestra en lo que Pedro ve (la rampa que apoya mal, la sonda donde la costa cae) y no necesita la etiqueta. → BAJA-2.
 
 ### Agencia (punto 4)
 
@@ -69,69 +69,65 @@ Cap-29, beat 2: «Caroline le escribió al correo personal, pregunta si él sabe
 |---|---|
 | la bitácora (24) | Pedro, por oficio |
 | el sobre y la cuenta (25) | Pedro decide contar; Lucía hace la cuenta |
-| H-41 (26) | Lucía llega en la hora en que Kreimer separa para quemar |
-| la pick-up (26) | el teléfono de Dekker, prendido contra la condición de Lucía |
+| H-41 (26) | Lucía decide ir; Kreimer separa para quemar por el pedido de Olaciregui |
+| el tercer nombre (26) | Lucía pide el nombre; Dekker se niega a resumir |
 | Anselmo (27) | la lista de Pedro y la frase de Olaciregui |
 | la jueza (28) | Pedro y Valeria |
-| la Custodia sube a mano (gancho de 29) | respuesta a la consigna de la jueza |
-| la fecha y 1984 (30) | provocadas por la llamada y el no de Pedro; el motivo de Olaciregui, ver MEDIA-2 |
+| la Custodia sube a mano (29) | respuesta a la consigna |
+| la fecha y 1984 (30) | provocadas por la llamada y el no de Pedro |
 
-Ningún giro queda sin provocar.
+Ningún giro queda sin provocar. ALTA-2 suma una consecuencia de Pedro que hoy falta: lo que hace con la fecha.
 
 ### Tema (punto 5)
-Cada protagonista toma una decisión con costo que responde la pregunta moral: Lucía (25, 26, 29), Pedro (24, 28, 30) y Tomás (27). No hay cambios.
+Sin cambios desde la vuelta 1. ALTA-2 importa también acá. Si Pedro no llama, el no del muelle se queda en un no. Si llama, la Parte cierra con alguien que dice lo que sabe a quien corresponde, que es la respuesta de la Parte a la pregunta de `nucleo.md`.
+
+### Previsibilidad (punto 18)
+Sin cambios. La fecha se sigue diciendo por primera vez en el gancho de cap-30. ALTA-1 no la adelanta, porque Prefectura verifica la barcaza sin ninguna fecha. ALTA-2 la usa después del gancho, no antes.
+
+### Bordes y extensión (puntos 8 y 12)
+Aperturas: documento, imagen quieta, acción, diálogo, acción, imagen quieta, continuación. Cierres: dato, decisión, revelación, imagen, decisión, dato, peligro. Ningún tipo pasa del 40 % y no hay dos seguidos. La Parte suma 37.200 palabras. ALTA-1 no agrega: saca dos piezas de la lectura del beat 7 y suma un renglón.
 
 ---
 
 ## 2. Plan de revisión
 
-**ALTA-1. Cap-30: que la ley falle contestando lo que Pedro denunció, y que la barcaza no cruce el lago.** → arquitecto (cap-30: Escena 2, Conflicto; Escena 3, Conflicto; beats 5 y 7; Exposición 1; Necesidad 9)
+**ALTA-1. Cap-30: la orden prohíbe cargar y salir del Brazo, no zarpar, y la ley mira de día y no encuentra nada.** → arquitecto (cap-30: Objetivo; Escena 3, Conflicto; beats 5, 6 y 7; Revelación (2); Exposición 1; Necesidad 9. Pedido para `final.md` §2 y `facciones.md` §6.2)
 Qué cambiar:
-(a) Beat 5: sacar la llamada del gendarme al fijo. Pedro ve desde la ventana que la camioneta sube y baja.
-(b) Beat 7: la secretaria lee tres cosas. El acta de Gendarmería: boca de tierra con candado, sin personal, sin máquinas. La falta de efectivos para una guardia nocturna en el lote mientras dure lo de la columna armada en la ruta (eco del beat 2). Y la presentación de la contratista con el permiso de Parques. Después, «La jueza mantiene el jueves.». La ficha le dice al escritor por qué: el único testigo de las luces es un imputado que mira de noche a dos kilómetros y medio, contra un acta y un permiso.
-(c) La barcaza no «entra al Brazo»: estaba en una caleta del Brazo desde antes, como dice `final.md` §2, y el lunes cruza adentro del brazo, al reparo, hasta la playa. Prefectura sigue sin poder venir desde La Villa por el lago abierto.
-Por qué: hoy la ley contesta otra pregunta que la que Pedro le hizo, y uno de sus dos motivos (el lago no se cruza) lo desmiente la barcaza en el mismo beat. Es el fracaso que cierra la Parte, y si no convence, el lector culpa al autor y no a la Custodia.
-Cuesta: unas 60 palabras en el beat 7 y una línea en el beat 5. No agrega escenas y usa una siembra que ya está (el beat 2).
+(a) En todas las menciones, «prohibición de cargar y de zarpar hasta el reconocimiento» pasa a prohibir cargar y salir del Brazo hasta el reconocimiento. El cruce del lunes desde la caleta hasta la playa queda dentro de lo que la contratista declaró.
+(b) Beat 7: Pedro denuncia el movimiento y la secretaria contesta lo que se puede contestar: que se puede mover, que no puede cargar y que Prefectura va a verificar. La llamada es un intercambio, no una lectura.
+(c) Lunes a la tarde, un renglón desde la ventana del vecino: una lancha de Prefectura arrima a la barcaza, encuentra lo que dice el papel (vacía, en regla, el patrón notificado) y se va hacia La Villa antes de oscurecer.
+(d) El acta del domingo (chapa, candado, nada) pasa a la noche del domingo, en una llamada corta de la secretaria al fijo. El "Nadie lo llama" del beat 5 queda para la mañana.
+(e) Para el escritor: la ley falla porque lo que va a pasar pasa de noche y nadie de la ley viaja de noche. No falla porque no pueda cruzar el lago de día.
+Por qué: hoy la barcaza viola de día la orden que la secretaria lee al mediodía como vigente, y la excusa de que falta un barco no vale un lunes de lago quieto. Es la falla que cierra la Parte, y si no convence, el lector culpa al autor.
+Cuesta: unas 30 palabras netas. Sale media lectura del beat 7 y entran un renglón el lunes y una llamada corta el domingo. No hay escenas nuevas. Gana: la Custodia carga la noche del 22 contra una orden que Prefectura verificó y notificó en mano, lo que da más peso a «Una jueza con buzos frente a dos muertos y un casco, todo» en cap-32.
 
-**MEDIA-1. Cap-28: decir qué espera el plan y por qué evitaba la playa.** → arquitecto (cap-28: beat 5, Exposición 1; cap-30: Escena 2, Resultado; `facciones.md` §1.4, pedido)
-Qué cambiar: en el plan de Valeria, "cuando la galería esté abierta" pasa a nombrar una condición concreta: el túnel entibado para subir una tonelada, con una fecha estimada de fin de mes. La ruta por la huella lleva el motivo escrito en el plan: la playa de abajo es angosta, la costa cae a pique y la rampa no apoya; además se ve desde la casa de Tomás. En cap-30, el Resultado de la escena 2 dice que el cambio de ruta obliga a la Custodia a cargar donde su propio plan decía que no.
-Por qué: la galería está abierta por tierra desde el 1 de julio, y entre el 1 y el 13 nada impide sacar el núcleo. Sin un motivo, el plan sin fecha parece hecho a medida de la jueza, y el cambio a la playa parece fácil cuando es la decisión más arriesgada de la Custodia.
-Cuesta: dos líneas en cap-28 y una en cap-30. Siembra el labio del bajo para cap-32.
+**ALTA-2. Cap-30 (y pedido a cap-31): qué hace Pedro con la fecha.** → arquitecto (cap-30: Escena 3, línea para el escritor después del gancho; Revelación (2); pedido a cap-31; pedido a `final.md` §2 y `facciones.md` §6.2, fila del 21)
+Qué cambiar: en cap-30, una línea para el escritor: el martes 21 Pedro llama al juzgado y le dice a la secretaria el día y la frase de Olaciregui. La jueza hace lo que tiene. El pontón sigue siendo del jueves, pero ordena que Gendarmería baje por la huella al primer claro del jueves y que Prefectura salga de La Villa con la primera luz. Hombres de noche no hay, porque siguen en la ruta con la columna de Funes. En cap-31, una línea en página, sin escena: Pedro se lo dice a Lucía o a Malena ("Llamé. Gendarmería baja al alba."). `final.md` §2 suma esa llamada a las del 18 y el 20, y su «el Estado llega al alba: ya venía» pasa a ser, en parte, obra de Pedro.
+Por qué: la Parte termina con un hombre que tiene la fecha, un teléfono que atiende el juzgado y una amenaza que no cubre el juzgado. El antagonista mismo le dice que llame. Si nadie contesta por qué no llama, el lector se pregunta eso en la última línea de la Parte y entra a la Cinco desconfiando de Pedro o de la jueza.
+Cuesta: una línea fuera de página en cap-30 y una en página en cap-31. Agrega una causa a la llegada del Estado al alba y mantiene intacto lo que el clímax necesita: la noche sigue siendo de ellos.
 
-**MEDIA-2. Cap-30: por qué Olaciregui dice el día.** (Escena 3, Conflicto; beats 11 a 13; Emoción, Subtexto)
-Qué cambiar: la ficha cambia «porque ya no le sirve de nada a Pedro saberla» por el motivo verdadero. El día es la condición de la amenaza: Olaciregui le dice qué noche no tiene que estar. La amenaza cubre la playa y el diario: "Si estás en esa playa, o si esto lo lee mi ahijada, hablo yo". El Subtexto anota el error de Olaciregui: piensa en instituciones que no llegan, no en gente sentada en una rampa.
-Por qué: hoy el antagonista entrega la llave del clímax sin ganar nada. Con el cambio, la entrega es parte de su jugada, el silencio de Pedro con Malena tiene causa y el error de Olaciregui queda sembrado para cap-32.
-Cuesta: media frase en el beat 12 y una línea en el Subtexto. P-074 cambia de redacción en el ledger (pedido).
+**MEDIA-1. Cap-30, beat 11 (y cap-28): cómo sabe Olaciregui el jueves.** → arquitecto (cap-30: beat 11; Escena 3, línea para el escritor; cap-28: Objetivo)
+Qué cambiar: en el beat 11, «El pontón sale el jueves» pasa a una frase que diga que Prefectura le pidió buzos a la Armada para el jueves. Para el escritor, el canal es el de `facciones.md` §6.2. En cap-28, «(la Custodia todavía no la sabe)» queda, con media línea sobre cómo se va a enterar.
+Por qué: el lector oye dos veces que la fecha es secreta y después la dice el antagonista, sin canal. Puesta en su boca, la filtración también amenaza, porque le dice a Pedro que la Armada sigue hablando con él.
+Cuesta: una frase en página y media fuera.
 
-**MEDIA-3. Cap-30: la nota de Malena trae solo lo nuevo.** (beat 8; Exposición 3; Promesas que paga, P-012 y P-022)
-Qué cambiar: la nota pasa a una línea sobre MARINO ("lo publicó") y a lo que el lector no tiene: los dieciséis del U-977 desembarcados en Noruega y el bote que quedó en la caleta. La Exposición 3 deja de marcar como NECESARIO que MARINO era Zubiría, porque eso se entregó en cap-26.
-Por qué: el cierre de Parte gasta una llamada en repetir una revelación de hace cuatro capítulos.
-Cuesta: unas 40 palabras menos.
+**MEDIA-2. Cap-29, beat 2: la oferta de Caroline cierra "desertor o anzuelo".** (cap-29: beat 2; Relaciones, R-13; Necesidades)
+Qué cambiar: después de lo que cuenta Dekker, una frase o un gesto de Lucía que lo registre como prueba: que se lo haya contado él, sin que nadie pregunte y sin contestarle a Caroline, es lo que la decide (por ejemplo, "Me lo contaste.", o le devuelve las SIM). Sigue sin entender para qué Caroline quiere las boyas, y vuelve a la planilla. Para el escritor: desde dónde leyó Dekker el correo personal sin repetir el error del teléfono.
+Por qué: la pregunta abierta de cap-25 no se cierra nunca, y la primera vez que la empresa vuelve a tocar a Dekker, la mujer que le sacó las SIM con un clip no reacciona.
+Cuesta: una frase y una línea para el escritor. Gana R-13, que pasa de "lo usa y lo hace esperar" a "le cree" con un hecho, y la siembra de P-088 queda en un momento de la relación.
 
-**MEDIA-4. Cap-29: la pregunta de Caroline, dentro de una oferta.** (beat 2; Pistas)
-Qué cambiar: el correo de Caroline a Dekker le ofrece volver ("el caso legal se cae") y le pide una sola cosa: dónde fondeó la Custodia sus boyas. Dekker no contesta, y Lucía no entiende para qué lo quiere.
-Por qué: así como está, la antagonista le dice al otro bando qué busca sin sacar nada a cambio.
-Cuesta: media línea.
+**BAJA-1. Cap-30, Escena 2 (Decisión) y beat 6: el domingo Pedro dicta una deducción, no la rampa.** Lo que le dicta a Lucía es la ladera, la boca de tierra, las lanchas, la sonda y el helicóptero, más lo que deduce (que van a cargar en la playa). La rampa la ve el lunes. Cuesta: dos palabras.
 
-**BAJA-1. Cap-26: qué hace Kreimer con la copia de 2003.** Una línea para el escritor: cuando Lucía sale, Kreimer no prende la estufa. Cuesta: nada.
-
-**BAJA-2. Cap-26, beat 11: por qué Hollis no entra.** Una línea para el escritor: la orden es ubicar, no tocar. Cuesta: nada.
-
-**BAJA-3. Cap-26: desde cuándo tiene Dekker el nombre marcado.** Unificar en "desde el domingo". Cuesta: nada.
-
-**BAJA-4. Cap-29: la noche del lunes y el croquis en papel.** Decir dónde pasa Pedro el lunes (según la sede del juzgado) y que lo que trae es la copia en papel, con cotas, del croquis que Lucía ya vio en el teléfono en cap-23. Cuesta: una línea.
-
-**BAJA-5. Cap-30: cómo sabe Olaciregui de la llamada y del fijo.** Una línea para el escritor: el pedido del juzgado a la contratista y la vigilancia de siempre sobre Tomás. Cuesta: nada.
-
-**BAJA-6. Cap-30, beat 1: que quedarse sea decisión de Lucía.** Una línea suya con su propio motivo (Nadia, Ismael, la planilla). Cuesta: una frase.
+**BAJA-2. Cap-27 y cap-30: dos fórmulas que se repiten.** En cap-27 queda el «como al pasar» de Olaciregui. El de Tomás pasa a otra manera de decirlo (lo dice sin levantar la vista de la tableta) y el de Pedro, a la pregunta sin preámbulo. En cap-30, «como marino» se dice una sola vez (el beat 7), y en los demás lugares el oficio se ve en lo que Pedro mira. Cuesta: redacción.
 
 ---
 
 ## 3. Lecciones de oficio
 
-1. **Cuando una institución falla, tiene que fallar ante la pregunta que le hicieron.** La jueza de cap-28 convence porque hace exactamente lo que el plan de Valeria le permite: cierra la huella que el plan usa. En cap-30 tiene que convencer igual: Pedro denuncia luces de noche, y la respuesta tiene que hablar de la noche (no hay gendarmes, el testigo es un imputado), no de otra cosa.
-2. **Un motivo físico no puede valer para uno y no para el otro.** Si el temporal no deja cruzar el pontón, tampoco deja cruzar la barcaza. Antes de dar un motivo, hay que revisar quién más está en el mismo lago ese día.
-3. **El plan del antagonista tiene que explicar lo que no hace.** El plan de Valeria dice cómo y dónde; también tiene que decir por qué todavía no y por qué no por el camino corto. Un "por qué no" bien puesto se convierte en la pista del clímax (la playa donde la rampa apoya mal).
-4. **Cuando un antagonista entrega información, la entrega es parte de su jugada.** La amenaza de 1984 funciona porque Olaciregui no amenaza con hacerle daño: amenaza con contar la verdad. La fecha del 22 tiene que funcionar igual: la dice porque así la amenaza tiene una noche concreta.
+1. **Una orden que se viola a la vista tiene que estar redactada para que no se viole.** Si la barcaza «sale de una caleta» y la orden dice «no puede cargar ni zarpar», el lector ve el incumplimiento antes de que lo note nadie del libro. Para que una institución falle de manera creíble, el papel tiene que ser bueno y lo que pasa tiene que ocurrir donde el papel no llega: de noche, en una playa.
+2. **Una excusa de fuerza vale para una hora del día y no para otra.** Que Prefectura no tenga barco en el Brazo vale la noche del 22, con nieve y sin luna. El lunes 20, con el lago quieto, no vale. Antes de apoyar una espera en la falta de medios, hay que mirar cuándo faltan.
+3. **Cuando el antagonista entrega un dato, el protagonista tiene que hacer algo con él, y la página tiene que mostrar qué.** La fecha de cap-30 es un regalo envenenado. Si Pedro no la lleva a la jueza, el lector se queda pensando en el teléfono, y si la lleva y no sirve para la noche pero sí para el alba, la ley falla por algo que ya entiende.
+4. **Lo que se dice secreto dos veces necesita un canal la tercera.** «sin notificación a las partes» y «la Custodia todavía no la sabe» preparan una filtración. Si la filtración llega sin canal, se lee como descuido, y si el canal lo nombra el antagonista, se lee como poder.
+5. **Una duda abierta sobre un aliado se cierra con un hecho del aliado.** Lucía dudó de Dekker en el patio. La oferta que él mismo le cuenta, sin contestarla, es el hecho, y la página solo tiene que dejar que ella lo registre.
 
-GRAVES: 1
+GRAVES: 2
