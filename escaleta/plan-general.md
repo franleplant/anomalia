@@ -20,7 +20,7 @@ Documentos hermanos: `biblia/layout.md` (manda), `biblia/personajes.md` (reparto
 | 1938-1943 | Italia → Alemania | Pasa a manos alemanas. | INVENCIÓN |
 | 1943-1945 | Instalación subterránea en la Baja Silesia (complejo Riese, mano de obra de Gross-Rosen) | Prüfgruppe Z de Konrad Hessler. Prisioneros obligados a "operarlo". Hanna Lewin, Nr. 17, le recita los nombres de los muertos. Fusilamientos del 9 de febrero de 1945. Hessler huye al oeste con los protocolos. | INVENCIÓN sobre fondo HECHO (Riese, Gross-Rosen, evacuaciones) |
 | marzo-julio 1945 | Noruega → Atlántico Sur | Kessel embarca la caja en el U-530 con cuatro pasajeros. Al entrar en la Anomalía, la tripulación pierde horas y ve lo que el objeto grabó. Adler muere sosteniendo la caja. | INVENCIÓN (el viaje y la rendición del U-530 son HECHO) |
-| noche 6-7 jul 1945 | Caleta de los Loros, Golfo San Matías | Desembarco. Zubiría recibe la caja, a Kessel y a Brandt, y el cuaderno de Wendt "para su destrucción". Javier Freire la toca. | INVENCIÓN (la leyenda de desembarcos en la zona es LEYENDA) |
+| noche 6-7 jul 1945 | Caleta de los Loros, Golfo San Matías | Desembarco. Zubiría recibe la caja, a Kessel y a Brandt, y el cuaderno de Dalldorf "para su destrucción". Javier Freire la toca. | INVENCIÓN (la leyenda de desembarcos en la zona es LEYENDA) |
 | 10 jul 1945 | Mar del Plata | El U-530 se rinde; versiones contradictorias; falta un bote de goma. | HECHO (verificar detalles) |
 | 1945-1949 | Galpón de una estancia sobre el Brazo Última Esperanza | Kessel y Brandt custodian la caja. Zubiría, como informante MARINO, alimenta al FBI con avistamientos de Hitler en Inalco. | INVENCIÓN; los archivos del FBI sobre Hitler son HECHO |
 | 1949-1952 | Isla Huemul | La Custodia lo entrega al proyecto. Richter observa fenómenos que interpreta como fusión. | Proyecto y anuncio: HECHO. El objeto: INVENCIÓN |
@@ -261,7 +261,7 @@ Un registro del objeto, sin contexto: "Registro recibido. Origen: 26°38′S 15�
 **Pagos:** caps. 16, 24-25, 34. La guardia apunta a Pedro como sacrificio: es misdirección deliberada.
 
 ### Parte Cuatro: la bitácora del U-530 (marzo-julio de 1945)
-**Historia.** El navegante Karl Wendt lleva el diario porque el comandante dejó de escribirlo. Embarque de la caja y de Kessel; "Nicht ansehen"; la entrada en el Atlántico Sur; hombres que pierden horas; lo que ven (los prisioneros, la instalación, lo que los pasajeros hicieron); Kessel reconoce una bahía con dunas que nadie más conoce; la tormenta y Adler; "Wer einen Mann sucht, sucht keine Kiste"; el desembarco; el muchacho argentino que la tocó; la última entrada, antes de entregar el cuaderno a Zubiría: pide que alguien lo lea.
+**Historia.** El navegante Karl Dalldorf lleva el diario porque el comandante dejó de escribirlo. Embarque de la caja y de Kessel; "Nicht ansehen"; la entrada en el Atlántico Sur; hombres que pierden horas; lo que ven (los prisioneros, la instalación, lo que los pasajeros hicieron); Kessel reconoce una bahía con dunas que nadie más conoce; la tormenta y Adler; "Wer einen Mann sucht, sucht keine Kiste"; el desembarco; el muchacho argentino que la tocó; la última entrada, antes de entregar el cuaderno a Zubiría: pide que alguien lo lea.
 **Pistas.** Reinterpretan las Partes Uno a Tres; además, la bahía de Kessel (P-009) y Adler (P-030).
 **Regla de tono:** la tripulación tiene miedo y culpa; los pasajeros SS son mezquinos y cobardes, nunca admirables.
 
