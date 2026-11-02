@@ -37,7 +37,7 @@ Los agentes están definidos en `.claude/agents/`. Si un agente no está registr
 | `resumenes/cap-NN.md` | continuidad |
 
 ## Fases
-El flujo completo está en `flujo.md` y se sigue al pie de la letra. Resumen:
+El flujo completo está en `workflow.md` y se sigue al pie de la letra. Resumen:
 
 0. Investigación de fondo (`investigacion/`).
 1. Diseño de la historia por capas: núcleo, historia secreta, sistema, personajes y facciones, final y revelaciones, hilos, plan general, fichas; con crítica del diseño entre capas.
