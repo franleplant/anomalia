@@ -536,7 +536,6 @@ async function gamma() {
   await rol('editor-estilo', 'Leé `informes/repeticiones.md`. Corregí con Edit en `capitulos/` cada tic por encima del umbral y cada imagen repetida entre capítulos sin intención (cambios mínimos; anotalos en `informes/repeticiones-corregidas.md`).', { phase: fase, label: 'repeticiones' })
   await rol('lector-thriller', 'Prueba de la contratapa: leé solo `biblia/nucleo.md` (como contratapa), `capitulos/cap-00.md` y `capitulos/cap-01.md`, como en una librería. ¿Te lo llevás? Escribí `informes/prueba-contratapa.md`.', { phase: fase, schema: S_LECTOR })
   await commit('Gamma: capítulos pulidos', null, fase)
-  await sh('which pandoc || brew install pandoc', fase, 'pandoc')
   await libro('compilar', fase)
   await parallel(['parte-1', 'parte-2', 'parte-3', 'parte-4', 'parte-5'].map(p => () =>
     rol('corrector', `Modo maqueta, tramo ${p} (con el prólogo si es parte-1; con el epílogo y la nota del autor si es parte-5) de \`manuscrito/anomalia.md\`. Corregí en \`capitulos/\` y \`epigrafes/\`, no en el manuscrito.`, { phase: fase, label: `maqueta ${p}` })))
