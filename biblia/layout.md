@@ -13,7 +13,7 @@ Tono: thriller de conspiración con un objeto imposible en el centro, estructura
 - **Magenta, 1933**: supuesto choque de un objeto en Lombardía, supuestamente estudiado en secreto por el régimen fascista (leyenda, no hecho comprobado).
 - **Operación Paperclip**: traslado de científicos alemanes a EE.UU. (von Braun y otros). Hecho comprobado.
 - **U-530**: se rindió en Mar del Plata el 10/07/1945. El comandante había destruido la bitácora, dio versiones contradictorias y faltaba un bote de goma, parecido a uno hallado después en Mar del Sur.
-- **U-977**: se rindió el 17/08/1945. Faltaban 16 tripulantes y tres botes respecto de su propia bitácora.
+- **U-977**: se rindió el 17/08/1945. Dieciséis tripulantes no llegaron a la Argentina porque desembarcaron en Noruega antes del cruce (los británicos los detuvieron), y el U-977 entregó sus papeles; el "faltaban 16" es LEYENDA que nace de ese desembarco. Ver `investigacion/u-boats.md`.
 - **Archivos FBI de avistamientos de Hitler** (1945–1950s): incluyen Bariloche y la zona de la Casa Inalco. Todas las pistas terminaron en nada, pero el FBI las investigó durante años.
 - **Ratlines**: rutas de escape de criminales de guerra hacia Sudamérica. Una parte grande terminó en Argentina.
 - **Proyecto Huemul**: Perón anuncia fusión nuclear controlada en 1951 (Ronald Richter). Fraude expuesto y cerrado en 1952. Las ruinas siguen en la isla del Nahuel Huapi.
