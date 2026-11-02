@@ -247,7 +247,8 @@ Lo que hacen las facciones fuera de página. La columna "el lector lo ve" usa lo
 | 7-8/8 | — | temporal real; la RN 40 entre Villa La Angostura y Bariloche cortada hasta el 8 (HECHO) | textura de cap-35/36 |
 | agosto | Custodia / Armada | Valeria entrega el archivo, con H-9; la Armada ofrece a Pedro los honores a cambio de declarar estrés; Pedro declara ante la jueza y una comisión del Congreso | cap-36 |
 | septiembre | Wade / Umbral / justicia | Caroline en el Senado de EE.UU.; la CNEA ofrece a Lucía volver con retractación; la jueza le niega la sesión; Gastón publica la caída de las 2:14 | cap-37 |
-| sáb 19/9 | Umbral / justicia | la sesión en el depósito del Centro Atómico, de noche y de frente: los ciento ochenta llegan a la puerta delante de la prensa, el oficial del parte abre y los otros prefectos se corren; lo despiertan mirándolo las primeras horas; la Lista; al alba, la jueza imputa a Lucía | cap-37 |
+| sáb 19/9 | Umbral / justicia | la sesión en el depósito del Centro Atómico, de noche y de frente: los ciento ochenta llegan a la puerta delante de la prensa, el oficial del parte abre y los otros prefectos se corren; lo despiertan mirándolo las primeras horas; Lucía pide 2003, las noches de Raúl y a Hanna entera | cap-37 |
+| dom 20/9 | justicia | al alba, la Lista (doscientos once); la jueza pregunta quién abrió la puerta, incorpora la Lista a la causa e imputa a Lucía, ausente; el oficial del parte entrega el arma (sumario) | cap-38 |
 | 30/9 | — | Lucía vuelve después de once días | cap-38 |
 | octubre | — | el lago crece (HECHO, 1/10) y tapa la boca de agua; la historiadora del Museo Gross-Rosen confirma la Lista | cap-38; `lugares.md` |
 | noviembre | — | la nota de Gastón y los testimonios llegan a Abigail Boois en Keetmanshoop | cap-99 |

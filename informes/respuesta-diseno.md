@@ -127,7 +127,7 @@ Balance de esta pasada: no agrega nada al libro; saca dos frases viejas que cont
 
 ### AJUSTA
 - **A-1.** Corregido: lo mata el frío y el corazón; la ficha muestra el frío antes de que suelte. `sistema.md` R11, §6; `final.md` §4, §5.
-- **A-2.** Corregido: en custodia (el galpón del puerto la primera noche, el depósito del Centro Atómico desde el 27 de julio) la vigilia baja (prefectos de espaldas); las dos noches anteriores los de la playa pasan a mirarlo para despertarlo (R16 usada a propósito); con eso las ~1.850 h se sostienen. `sistema.md` §6; `final.md` §10.
+- **A-2.** Corregido: en custodia (el galpón del puerto la primera noche, el depósito del Centro Atómico desde el 27 de julio) la vigilia baja (prefectos de espaldas); los ciento ochenta lo despiertan mirándolo durante las primeras horas de la sesión, antes de que Lucía toque (R16 usada a propósito; las dos noches previas salieron con ALTA-6 de la segunda vuelta, `informes/respuesta-diseno-2.md`); con eso las ~1.850 h se sostienen. `sistema.md` §6; `final.md` §10.
 - **A-3.** Corregido: "la única manera de que la pregunta no me cueste un día"; la ronda de Lucía en `sistema.md` §6 (2 h 30; los demás 30-45 min; ~15 h); veinticuatro en total, en todos los archivos.
 - **A-4.** Corregido: muere en horas, lo encuentran al tercer día.
 - **A-5.** Corregido: unas 5 h en todos los archivos.
