@@ -41,7 +41,7 @@ Hospital de Villa La Angostura, una habitación de dos camas con la otra vacía;
 
 ## Beats
 1. **Apertura en diálogo.** "Del lado bueno, si no le molesta." Tomás le pide a Malena que lo grabe del lado izquierdo, el que no tiene el moretón del suero. Malena: "Lo estoy grabando, eh." Él se acomoda la frazada como si fuera visita.
-2. Tomás dice su nombre, la fecha de nacimiento y el nombre de su padre. Cuenta 1952 sin adornos: la lancha sin luces, el cajón, los dos alemanes, los tiros, el muchacho vivo que le pidió ayuda en un idioma que no sabía, la mano en el casco, lo último que recuerda (la mano de su padre en la muñeca), la ladera cerrada; no sabe que fue su padre el que le separó la mano del casco y no lo dice (`decisiones/prologo.md`, pedido 7). Malena no lo interrumpe; cuando él se calla, ella espera.
+2. Tomás dice su nombre, la fecha de nacimiento y el nombre de su padre. Cuenta 1952 sin adornos: la lancha sin luces, el cajón, los dos alemanes, los tiros, el muchacho vivo que le pidió ayuda en un idioma que no sabía, la mano en el casco, lo último que recuerda (la mano de su padre en la muñeca, a través de la lana del puño del pulóver; `decisiones/prologo.md`, pedido 20), la ladera cerrada; no sabe que fue su padre el que le separó la mano del casco y no lo dice (`decisiones/prologo.md`, pedido 7). Malena no lo interrumpe; cuando él se calla, ella espera.
 3. Malena le muestra en la tableta la lista que fotografió Pedro en el archivo: nombres de custodios y fechas de bautismo. Tomás no reconoce nombres; reconoce las fechas: todas en primeros domingos de mayo. Entre ellas, 1984 (Tomás no se detiene en el año; el lector puede). Tomás, al pasar, mientras mira las fechas: "El chofer del 96 era su padre de usted. No se bajó del auto." Malena no contesta; él no explica (P-017).
 4. Tomás se acuerda de la silla: el visitante se sentaba siempre en la que da a la ventana, de frente a la ladera; él, de espaldas, sirviendo. Un hombre que mira algo mientras le preguntan a otro si se acuerda. Lo dice en voz alta, despacio, para la grabación.
 5. Tarde. Olaciregui entra puntual, con un paquete chico (galletitas de una casa de té de Bariloche) y dos saquitos de té; pide agua caliente a la enfermera y sirve en dos vasos de plástico. Se saca los guantes para dar la mano y se los vuelve a poner. Le ofrece una casa nueva en el pueblo, "con calefacción, cerca del hospital", a cambio de nada que haya que decir. No explica nada.
@@ -85,6 +85,7 @@ Ninguna nueva. Progreso:
 ## Promesas que paga
 - **P-019** (el visitante anual de Tomás): las visitas cubrían la inspección de la galería y los bautismos; la silla frente a la ventana.
 - **P-017** (el muchacho del auto, releído): Tomás le dice a Malena, al pasar, que el chofer de 1996 era su padre y que no bajó del auto; ahora sabe por qué lo traían (beat 3, una línea).
+- **P-082** (a Anselmo lo mató la Custodia; siembra en cap-00, al alba de la galería, y en cap-16, beat 7: «Mi padre se ahogó en el 53. Un día de lago quieto.»): «Su padre conocía el lago mejor que nadie»; Tomás entiende que un hombre que conoce el lago no se ahoga un día de lago quieto, y graba que su padre no se ahogó (beats 6 y 9).
 
 ## Pistas
 - **RV-07:** se revela.

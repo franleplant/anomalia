@@ -25,7 +25,7 @@ Ahumadero de Facundo, Colonia Suiza (Bariloche); lunes 6 de julio de 2026, de la
 - Objetivo de Lucía: saber si puede usar a Dekker sin que Dekker la use a ella.
 - Conflicto: Dekker desertó el domingo con el protocolo de Pfister porque ella le escribió (cap-23). El domingo a la noche Lucía le dio el lugar (un mensaje desde el teléfono de Gastón) con una condición: los dos teléfonos apagados desde que aterriza en Bariloche. Llega con uno prendido, el de la empresa ("por si me llaman, para que no sospechen"), que Wade puede seguir. Lucía no sabe si es un desertor o un anzuelo, y ahora tiene una prueba que sirve para las dos cosas. Él se disculpa demasiado y no quiere leerle nada en un patio.
 - Resultado: **no, y además**. Lucía no lo deja entrar; además Pedro avisó que llega con algo y quiere hablar a solas.
-- Decisión de Lucía: les saca ella misma las baterías a los dos teléfonos y lo hace esperar en el auto, con el protocolo en las rodillas, hasta que ella decida. Costo: humilla a un hombre que se jugó por su mensaje, y lo sabe; y sabe que el teléfono estuvo prendido toda la noche en su patio. Pregunta moral: lo necesita y no se lo dice; lo calla para protegerse.
+- Decisión de Lucía: apaga ella misma los dos teléfonos y les saca la SIM (o la batería, si la tienen; ver Necesidades 5) y lo hace esperar en el auto, con el protocolo en las rodillas, hasta que ella decida. Costo: humilla a un hombre que se jugó por su mensaje, y lo sabe; y sabe que el teléfono estuvo prendido toda la noche en su patio. Pregunta moral: lo necesita y no se lo dice; lo calla para protegerse.
 
 **Escena 2. La cámara de frío.** Mediodía.
 - Objetivo de Lucía: el cuaderno. Objetivo que Pedro trae: decir el sobre antes de darlo.
@@ -41,7 +41,7 @@ Ahumadero de Facundo, Colonia Suiza (Bariloche); lunes 6 de julio de 2026, de la
 
 ## Beats
 1. **Apertura en imagen quieta.** Desde la ventana de la cocina del ahumadero, a las ocho: un auto alquilado con el motor apagado en el patio de ripio, escarcha en el parabrisas, y adentro un hombre con un cuaderno de tapa dura abierto sobre una carpeta gruesa, que no se mueve. Está ahí desde antes del alba.
-2. Lucía sale. Dekker se disculpa dos veces antes de decir buenos días. Desertó el domingo; trajo el protocolo entero, en alemán; reconoció a la operadora número 17 cuando leyó el mensaje de ella. No dice el nombre: "No se lo voy a leer en un estacionamiento." Lucía le pide los teléfonos; uno tiene la pantalla encendida. Él se disculpa una tercera vez. Ella les saca las baterías y se los devuelve. "Espere acá."
+2. Lucía sale. Dekker se disculpa dos veces antes de decir buenos días. Desertó el domingo; trajo el protocolo entero, en alemán; reconoció a la operadora número 17 cuando leyó el mensaje de ella. No dice el nombre: "No se lo voy a leer en un estacionamiento." Lucía le pide los teléfonos; uno tiene la pantalla encendida. Él se disculpa una tercera vez. Ella los apaga, les saca la SIM con un clip de la carpeta del protocolo y se los devuelve. "Espere acá."
 3. Gastón, con el mate, la mira volver a la cocina; Facundo pregunta "¿Y este?" "Que espere." Suena el teléfono de Gastón: Pedro, desde el teléfono del remisero en el aeropuerto (el suyo está apagado desde Mar del Plata); llega al mediodía, trae algo de su padre, necesita hablar a solas antes.
 4. Pedro llega en un remís, gris, con la campera cerrada hasta arriba. No saluda a Gastón con la broma de siempre. Pide un lugar con puerta. Facundo señala la cámara de frío.
 5. La cámara: dos grados, truchas colgadas de ganchos, la mesa de acero, el ventilador. Pedro saca de adentro de la camisa un repasador de Rosa y lo deja sobre la mesa. No lo abre. "Antes de esto te tengo que decir una cosa." Lucía mira el repasador.
@@ -102,7 +102,7 @@ Para el lector: Lucía lo sabía y lo dice; el doctor del sobre es Kreimer. No e
 ## Exposición
 1. **NECESARIO:** Pedro llevó en 1997 un sobre cerrado al Centro y se lo entregó en mano a Kreimer, firmando una constancia. Vía: confesión en conflicto (Pedro lo dice y no pide perdón).
 2. **NECESARIO:** los tres datos que señalan a Kreimer: H-41, la sesión de las 3:12 con el usuario de Lucía, el borrador que solo él leyó. Vía: discusión (Lucía los dice en voz alta, en el orden en que los ignoró).
-3. **NECESARIO:** Dekker desertó con el protocolo de Pfister porque ella le escribió. Vía: hallazgo (el auto, la carpeta, el teléfono prendido, las baterías).
+3. **NECESARIO:** Dekker desertó con el protocolo de Pfister porque ella le escribió. Vía: hallazgo (el auto, la carpeta, el teléfono prendido, las SIM afuera).
 - TEXTURA: la temperatura de la cámara en el termómetro de la puerta; el remís desde el aeropuerto.
 
 ## Reglas del objeto en juego
@@ -119,3 +119,4 @@ Ninguna. El objeto no está en escena: el cuaderno no es el objeto y nadie lo to
 2. **Ruta de Colonia Suiza a Dina Huapi** en auto: tiempo (por la Bustillo o por la circunvalación), qué se ve del lago, dónde empieza la estepa.
 3. **Llegada al aeropuerto de Bariloche un lunes de julio** (vacaciones de invierno de Río Negro desde el 13; antes, temporada baja): remises, tiempo hasta Colonia Suiza.
 4. **Deserción de un empleado de un contratista de defensa de EE.UU.** con documentos de archivo familiar (no clasificados): qué riesgo legal corre y qué haría la empresa el primer día (para el miedo de Dekker, sin cifras).
+5. **Teléfonos de una empresa de defensa de EE.UU. en 2026:** si tienen batería extraíble (casi nunca) y si apagarlo y sacarle la SIM corta de verdad el rastreo, o si hace falta meterlo en algo cerrado (el horno apagado del ahumadero). El costo dramático del gesto no cambia.
