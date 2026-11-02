@@ -121,7 +121,7 @@ async function mecanicos(id, carpeta, v, fase) {
 }
 
 async function especialistas(id, carpeta, v, fase, que) {
-  que = que || ['continuidad', 'sistema', 'hechos', 'sensibilidad']
+  que = que || ['continuidad', 'sistema', 'hechos']
   const base = `borradores/${carpeta}/${id}-v${v}`
   const tareas = []
   if (que.includes('continuidad')) {
@@ -133,9 +133,6 @@ async function especialistas(id, carpeta, v, fase, que) {
   }
   if (que.includes('hechos')) {
     tareas.push(() => rol('investigador', `Modo verificación sobre \`${base}.md\` contra \`dossiers/${id}.md\`. Informe: \`${base}-hechos.md\`. Si el capítulo no usa datos históricos ni técnicos, escribilo en una línea con BLOQUEANTES: 0. En "bloqueantes" devolvé BLOQUEANTES.`, { phase: fase, schema: S_BLOQ, label: `hechos ${id} v${v}` }))
-  }
-  if (que.includes('sensibilidad')) {
-    tareas.push(() => rol('lector-sensibilidad', `Si la ficha de ${id} marca "Material sensible" distinto de "ninguno", revisá \`${base}.md\` e informá en \`${base}-sensibilidad.md\`; si no, devolvé 0 sin escribir. En "bloqueantes" devolvé GRAVES.`, { phase: fase, schema: S_BLOQ, label: `sensibilidad ${id} v${v}` }))
   }
   const rs = await parallel(tareas)
   return rs.filter(Boolean).reduce((s, r) => s + (r.bloqueantes || 0), 0)
@@ -208,7 +205,7 @@ async function capituloBorrador(id, fase) {
       if (vuelta === 2 && (mec || esp)) log(`${id}: quedan bloqueantes después de dos vueltas; se anota en el informe de la Parte`)
       break
     }
-    v = await revisionDirigida(id, carpeta, v, `Solo bloqueantes: atendé los informes \`-continuidad\`, \`-sistema\`, \`-hechos\` (BLOQUEANTES), \`-sensibilidad\` (GRAVES), los CORREGIR de \`-muletillas\` y los pendientes de \`-tipografia\` de v${v}. No toques nada más.`, fase)
+    v = await revisionDirigida(id, carpeta, v, `Solo bloqueantes: atendé los informes \`-continuidad\`, \`-sistema\`, \`-hechos\` (BLOQUEANTES), los CORREGIR de \`-muletillas\` y los pendientes de \`-tipografia\` de v${v}. No toques nada más.`, fase)
   }
   await sh(`cp borradores/${carpeta}/${id}-v${v}.md capitulos/${id}.md`, fase, `cerrar ${id}`)
   await parallel([
@@ -354,10 +351,9 @@ async function diseno() {
       () => rol('abogado-del-diablo', 'Sobre las capas 1 a 5 (`biblia/`): `informes/abogado-diseno.md`. En "graves" devolvé los problemas que ROMPEN EL LIBRO.', { phase: fase, schema: S_CRITICA }),
       () => rol('editor-estructural', 'Crítica de las capas 1 a 5 según `workflow.md` (Fase 1, crítica del diseño): `informes/estructura-diseno.md`.', { phase: fase }),
       () => rol('guardian-sistema', 'Revisá `biblia/sistema.md` y cada uso planeado del objeto en `biblia/`: `informes/sistema-diseno.md`.', { phase: fase }),
-      () => rol('lector-sensibilidad', 'Sobre las capas 1 a 5 (`biblia/`): `informes/sensibilidad-diseno.md`.', { phase: fase }),
       () => rol('lector-thriller', 'Leé SOLO `biblia/nucleo.md` (como contratapa) y la lista de revelaciones de `biblia/revelaciones.md` (como sinopsis). ¿Lo comprarías? ¿Qué adivinás y en qué momento? Escribí `informes/contratapa-diseno.md`. Devolvé VEREDICTO PASA si lo comprarías y no adivinás los giros grandes.', { phase: fase, schema: S_LECTOR }),
     ])
-    await rol('arquitecto', 'Respondé a las críticas de `informes/abogado-diseno.md`, `informes/estructura-diseno.md`, `informes/sistema-diseno.md`, `informes/sensibilidad-diseno.md` y `informes/contratapa-diseno.md` (archivos `informes/respuesta-*.md`) y corregí la biblia.', { phase: fase, label: `respuesta crítica ${ronda}` })
+    await rol('arquitecto', 'Respondé a las críticas de `informes/abogado-diseno.md`, `informes/estructura-diseno.md`, `informes/sistema-diseno.md` y `informes/contratapa-diseno.md` (archivos `informes/respuesta-*.md`) y corregí la biblia.', { phase: fase, label: `respuesta crítica ${ronda}` })
     await commit(`Diseño: crítica de capas, ronda ${ronda}`, null, fase)
     if (!abogado || abogado.graves === 0) break
   }
@@ -443,9 +439,8 @@ async function alfa() {
     () => relevo('continuidad', 'continuidad del libro completo contra cronología, glosario y quién-sabe-qué', 'informes/continuidad-libro.md', fase),
     () => rol('contador-promesas', 'Auditoría final del ledger contra el libro (`capitulos/`): ninguna promesa ABIERTA sin plan.', { phase: fase }),
     () => rol('investigador', 'Modo riesgos sobre el libro completo, Parte por Parte.', { phase: fase }),
-    () => relevo('lector-sensibilidad', 'sensibilidad del libro completo', 'informes/sensibilidad-libro.md', fase),
   ])
-  const plan = await rol('arquitecto', 'Consolidá `informes/plan-revision.md` a partir de los informes de la Fase 4 (`informes/estructura-libro.md`, `abogado-libro.md`, `lector-de-corrido.md`, `continuidad-libro.md`, riesgos, `informes/sensibilidad-libro.md`, auditoría del ledger). Actualizá fichas, biblia y `escaleta/orden.md` (capítulos nuevos con ID nuevo y su ficha, cortados fuera del orden). Devolvé en "cambios" la lista de cambios en orden de lectura.', { phase: fase, schema: S_CAMBIOS, label: 'plan de revisión' })
+  const plan = await rol('arquitecto', 'Consolidá `informes/plan-revision.md` a partir de los informes de la Fase 4 (`informes/estructura-libro.md`, `abogado-libro.md`, `lector-de-corrido.md`, `continuidad-libro.md`, riesgos, auditoría del ledger). Actualizá fichas, biblia y `escaleta/orden.md` (capítulos nuevos con ID nuevo y su ficha, cortados fuera del orden). Devolvé en "cambios" la lista de cambios en orden de lectura.', { phase: fase, schema: S_CAMBIOS, label: 'plan de revisión' })
   await commit('Alfa: plan de revisión', null, fase)
   for (const c of (plan ? plan.cambios : [])) {
     if (c.tipo === 'corte') continue

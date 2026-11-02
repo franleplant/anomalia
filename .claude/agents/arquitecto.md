@@ -30,7 +30,6 @@ Una ficha por capítulo en `escaleta/<carpeta>/ID.md`. El ID es estable y no cam
 - **Revelación**: qué aprende el lector que no sabía.
 - **Reglas del objeto en juego**: qué regla se muestra o se usa; si el objeto resuelve algo, qué sabe ya el lector de esa regla.
 - **Gancho final**.
-- **Material sensible**: si el capítulo muestra víctimas del Holocausto o del genocidio nama, la dictadura, la Armada en esos años, la demencia de Javier, el alcoholismo de Raúl o a los creyentes del Uritorco de cerca, decilo aquí (activa al lector de sensibilidad); si no, "ninguno".
 - **Necesidades de investigación**: preguntas concretas para el investigador.
 
 ## Reglas

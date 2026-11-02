@@ -28,7 +28,7 @@ La revisión mecánica de la prosa la hacen agentes baratos (`revisor-tipografia
 | `borradores/<carpeta>/ID-plan.md`, `ID-vX.md`, `ID-vX-cambios.md`, `ID-problemas.md` | escritor |
 | `borradores/<carpeta>/ID-vX-{tipografia,muletillas}.md` | revisores mecánicos |
 | `borradores/<carpeta>/ID-vX-notas-{thriller,literario,editorial}.md` | panel de lectores |
-| `borradores/<carpeta>/ID-vX-{continuidad,sistema,hechos,sensibilidad}.md` | continuidad, guardian-sistema, investigador, lector-sensibilidad |
+| `borradores/<carpeta>/ID-vX-{continuidad,sistema,hechos}.md` | continuidad, guardian-sistema, investigador |
 | `borradores/<carpeta>/ID-vX-{estilo,correcciones}.md` | editor-estilo, corrector |
 | `borradores/<carpeta>/ID-juez-vX-vY.md` | `libro.py veredicto` (a partir del juez) |
 | `capitulos/ID.md` | texto canónico (orquestador) |
