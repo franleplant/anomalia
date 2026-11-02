@@ -2,14 +2,14 @@
 
 Capa 1 del diseño (`workflow.md`, Fase 1). Premisa, pregunta moral, tema y promesa al lector. Manda `biblia/layout.md`; este archivo lo afina con lo que trajo `investigacion/` y toma como base el borrador previo (`escaleta/plan-general.md`, `biblia/personajes.md`, `biblia/final.md`, `escaleta/prologo/cap-00.md`). Las capas siguientes (historia secreta, sistema, personajes y facciones, final y revelaciones) lo respetan.
 
-**Este archivo no contiene revelaciones.** Se lee también como contratapa (prueba del lector-thriller). Quién es el topo, qué es de verdad el objeto, quién se sacrifica, qué elige Lucía y qué abre el epílogo viven en `biblia/historia-secreta.md`, `biblia/revelaciones.md` y `biblia/final.md`, nunca acá.
+**Este archivo no contiene revelaciones.** Se lee también como contratapa (prueba del lector-thriller). Las revelaciones, el final y el epílogo viven en `biblia/historia-secreta.md`, `biblia/revelaciones.md` y `biblia/final.md`, nunca acá.
 
 ---
 
 ## 1. Premisa
 
 ### En un párrafo (lo que el libro promete en la tapa de atrás)
-Bariloche, otoño de 2026. Lucía Etchart, física del Centro Atómico, cataloga un lote de cajas olvidadas de la Isla Huemul, el proyecto nuclear fallido de Perón. En una muestra encuentra una estructura isotópica que ningún proceso natural produce y que nadie podía fabricar en 1952. La mide tres veces; la cifra no se mueve. A mil quinientos kilómetros, en Mar del Plata, Pedro Freire, capitán de navío retirado, visita como cada domingo a su padre de noventa y nueve años, que tiene demencia y dice frases en un alemán que nunca aprendió. En la caja de recuerdos del viejo hay un recibo de julio de 1945 firmado como testigo, con el nombre de un oficial de la Armada que también aparece en el sello de las cajas de Lucía. Ella vio cómo la institución destruyó a su padre por decir lo que vio, y ayudó a que no le creyeran. Él pasó la vida obedeciendo a la Armada que hizo argentinos a los hijos de un pescador gallego. Cuando él le escribe, ella no le cree; los dos van a tener que desconfiar de la gente que más quieren. Lo que llegó en un submarino alemán cuatro días antes de que se rindiera sigue enterrado en la Patagonia y está despertando, y a quien lo toca le cobra horas de vida. Los que lo esconden desde 1945 ya tienen fecha para hundirlo donde nadie lo vuelva a encontrar; los herederos de quienes lo estudiaron en la Alemania nazi lo quieren para ellos; una comunidad de contactados del Uritorco lo espera como una nave. Los nazis creyeron que era un arma. Se equivocaron.
+Bariloche, otoño de 2026. Lucía Etchart, física del Centro Atómico, cataloga un lote de cajas olvidadas de la Isla Huemul, el proyecto nuclear fallido de Perón. En una muestra encuentra una estructura isotópica que ningún proceso natural produce y que nadie podía fabricar en 1952. La mide tres veces; la cifra no se mueve. A mil quinientos kilómetros, en Mar del Plata, Pedro Freire, capitán de navío retirado, visita como cada domingo a su padre de noventa y nueve años, que tiene demencia y dice frases en un alemán que nunca aprendió; una enfermera las anota con la hora, en birome verde, porque alguien tiene que acordarse por él. En la caja de recuerdos del viejo hay un recibo de julio de 1945 firmado como testigo, con el nombre de un oficial de la Armada que también aparece en el sello de las cajas de Lucía. Ella vio cómo la institución destruyó a su padre por decir lo que vio, y ayudó a que no le creyeran. Él pasó la vida obedeciendo a la Armada que hizo argentinos a los hijos de un pescador gallego. Cuando él le escribe, ella no le cree, hasta que él pone sobre la mesa de un café, envuelta en el pañuelo de su padre, una astilla gris que está tibia. Lo que un submarino alemán dejó en la costa patagónica cuatro días antes de rendirse en Mar del Plata sigue enterrado en la cordillera y está despertando, y a quien lo toca le cobra horas de vida. Los que lo esconden desde 1945 ya tienen fecha para hundirlo donde nadie lo vuelva a encontrar, y los herederos de quienes lo estudiaron en la Alemania nazi lo quieren para ellos. Los nazis creyeron que era un arma. Se equivocaron.
 
 ### Los hechos que la sostienen
 La novela se apoya en hechos documentados y especula en las costuras (ver `biblia/layout.md`, "Especulación", e `investigacion/puentes.md`):
@@ -47,7 +47,7 @@ Versión de trabajo para las fichas: en cada decisión importante, un personaje 
 - **La Comunidad del Umbral**: lo que se vio es revelación, y el costo es ascensión.
 - **La televisión y los cazadores de Hitler**: mucho ruido mirando al hombre equivocado; el ruido también calla.
 
-La elección final del libro (liberar lo que el objeto guarda o enterrarlo otra vez) es esta misma pregunta hecha decisión. Ningún personaje la contesta con un discurso: la contesta con lo que hace y con lo que paga.
+La elección final del libro es esta misma pregunta hecha decisión. Ningún personaje la contesta con un discurso: la contesta con lo que hace y con lo que paga.
 
 ---
 
