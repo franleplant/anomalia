@@ -12,3 +12,4 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-11-02 01:34 · titulo: los jueces no coincidieron (2 / 4); desempata un tercero
 - 2026-11-02 11:41 · fin diseno · 215 agentes
 - 2026-11-02 11:41 · inicio piloto · estimación ~260 agentes
+- 2026-11-02 12:32 · FALLA piloto: revisión de cap-00 v1: consulta capitulos cap-00: salida sin línea JSON legible
