@@ -199,7 +199,7 @@ Al terminar cada Parte: epígrafes por lector-literario y editor-editorial, revi
 3. Investigador, modo nota histórica → `capitulos/nota-del-autor.md`; editor-estilo y corrector.
 4. `repeticiones`: ningún tic por encima del umbral, ninguna imagen repetida entre capítulos sin intención.
 5. Prueba de la contratapa: lector-thriller lee solo `biblia/nucleo.md` (la contratapa), el prólogo y el capítulo 1, como en una librería.
-6. `compilar` (falla si falta algo; genera EPUB y DOCX con pandoc, que se instala con `brew install pandoc` si falta). Corrector en modo maqueta, por tramos, en paralelo. Revisor-tipografia por tramos.
+6. `compilar` (falla si falta algo). El libro es texto: no se generan otros formatos.. Corrector en modo maqueta, por tramos, en paralelo. Revisor-tipografia por tramos.
 7. Lectura final en relevo: lector-literario y editor-editorial buscando solo erratas, repeticiones y marcas de IA; corrector sobre lo que encuentren.
 8. Informe final `informes/final.md`: tablero, decisiones, riesgos con personas reales, puntajes por capítulo, qué revisaría Fran primero. Commit.
 

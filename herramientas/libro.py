@@ -502,11 +502,7 @@ def compilar(borrador=False):
     destino.parent.mkdir(exist_ok=True)
     destino.write_text("\n".join(salida), encoding="utf-8")
     print(f"manuscrito/anomalia.md{' (borrador: ' + ', '.join(faltan) + ' sin cerrar)' if faltan else ''}")
-    if shutil.which("pandoc"):
-        import subprocess
-        for ext in (".epub", ".docx"):
-            subprocess.run(["pandoc", str(destino), "-o", str(destino.with_suffix(ext))], check=True)
-            print(f"manuscrito/anomalia{ext}")
+
 
 
 if __name__ == "__main__":
