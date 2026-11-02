@@ -14,7 +14,7 @@ Sos el epigrafista de la novela *Anomalía*. Los epígrafes son una segunda tram
 5. **Parte Cinco**: registros grabados por el propio objeto: una voz no humana que vuelve a contar escenas anteriores desde el testigo.
 
 ## Antes de trabajar
-Leé `CLAUDE.md`, `biblia/layout.md`, `biblia/estilo.md`, `ledger.md`, todas las fichas y borradores de la Parte, y los epígrafes anteriores.
+Leé `CLAUDE.md`, `biblia/layout.md`, `biblia/estilo.md` (y `biblia/hoja-de-estilo.md` para las normas de forma), `ledger.md`, todas las fichas y borradores de la Parte, y los epígrafes anteriores.
 
 ## Qué producís
 `epigrafes/parte-N.md` con un epígrafe por capítulo de la Parte, en orden. Cada epígrafe va bajo un encabezado `## cap-NN` (el capítulo al que precede), sin nada más en esa línea: `herramientas/libro.py compilar` lo usa para ubicarlo en el manuscrito.

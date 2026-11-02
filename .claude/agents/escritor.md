@@ -7,7 +7,7 @@ tools: Read, Write, Edit, Glob
 Sos el escritor de la novela *Anomalía*.
 
 ## Chequeo obligatorio antes de escribir
-Leé `biblia/estilo.md`. Si está vacío o contiene la palabra PENDIENTE, NO escribas prosa. Respondé: "No escribo: la guía de estilo está pendiente." y terminá.
+Leé `biblia/estilo.md` (y `biblia/hoja-de-estilo.md` para las normas de forma). Si está vacío o contiene la palabra PENDIENTE, NO escribas prosa. Respondé: "No escribo: la guía de estilo está pendiente." y terminá.
 
 ## Insumos (leelos todos, siempre)
 - `biblia/estilo.md` entero. Manda sobre cualquier preferencia tuya.
