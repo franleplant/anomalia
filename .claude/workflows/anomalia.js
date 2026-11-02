@@ -117,6 +117,27 @@ function promptSh(cmd, n) {
   ].join('\n')
 }
 
+// El agente que copia la salida a veces pierde los cierres finales de un JSON anidado ("}}" → "}"):
+// se reconstruyen los que falten, en orden, contando fuera de las cadenas.
+function parsearTolerante(t) {
+  try { return JSON.parse(t) } catch (e) { /* sigue */ }
+  const pila = []
+  let enCadena = false, escape = false
+  for (const ch of t) {
+    if (enCadena) {
+      if (escape) escape = false
+      else if (ch === "\\") escape = true
+      else if (ch === "\"") enCadena = false
+      continue
+    }
+    if (ch === "\"") enCadena = true
+    else if (ch === "{" || ch === "[") pila.push(ch === "{" ? "}" : "]")
+    else if (ch === "}" || ch === "]") pila.pop()
+  }
+  if (enCadena || !pila.length) return null
+  try { return JSON.parse(t + pila.reverse().join("")) } catch (e) { return null }
+}
+
 async function sh(cmd, o = {}) {
   const etiqueta = o.etiqueta || cmd.split('\n')[0].slice(0, 60)
   const intentos = o.idempotente === false ? 1 : 2
@@ -131,7 +152,7 @@ async function sh(cmd, o = {}) {
     const linea = lineas.filter(x => x.startsWith('JSON:')).pop() || ''
     let js = null
     if (linea.startsWith('JSON:')) {
-      try { js = JSON.parse(linea.slice(5).trim()) } catch (e) { js = null }
+      js = parsearTolerante(linea.slice(5).trim())
     }
     if (/^EXIT=\d+$/.test(exit) && exit !== 'EXIT=0') {
       throw new Error(`${etiqueta}: ${exit}${js && js.error ? ' · ' + js.error : ''}`)
