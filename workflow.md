@@ -79,7 +79,7 @@ El marcador de fin es también el informe de la fase: qué se hizo, decisiones, 
 ### Juicio a ciegas
 1. `libro.py juicio ID vA vB` arma `.trabajo/juicio-…/ronda-1/` y `ronda-2/` con los textos como A y B (orden invertido en la segunda) y los pasajes distintos.
 2. Dos jueces en paralelo, uno por ronda, con `model: 'sonnet'`.
-3. `libro.py veredicto ID vA vB` lee los dos veredictos y escribe `borradores/<carpeta>/ID-juez-vA-vB.md`. Un pasaje nuevo entra solo si gana las dos rondas; el resultado puede ser una versión ensamblada. Un veredicto que falta o no se puede leer es un error, nunca una meseta.
+3. `libro.py veredicto ID vA vB` lee los dos veredictos y escribe `borradores/<carpeta>/ID-juez-vA-vB.md`. Un pasaje nuevo entra salvo que alguna ronda prefiera el viejo (IGUAL no lo descarta); el resultado puede ser una versión ensamblada. Un veredicto que falta o no se puede leer es un error, nunca una meseta.
 4. Con `--global` (voces del piloto) solo cuenta el GANADOR; si las rondas no coinciden, decide un tercer juez.
 5. Después de un ensamble, continuidad revisa las costuras en la pasada de corrección.
 
@@ -125,7 +125,7 @@ Nadie frena para esperar a Fran. Él lee `informes/muestra.md`, los informes de 
 - Commit al cerrar cada capítulo, cada informe y cada decisión de biblia. Todo es local: sin remoto, sin push. Borrar es mover a `.thrash/`.
 
 ### Pasos idempotentes
-Antes de cada paso, `libro.py estado-paso ID PASO` (`dossier`, `v1`, `mecanico-vX`, `continuidad-vX`, `hechos-vX`, `notas-vX`, `juicio-vX-vY`, `cerrado`, `resumen`, `sabe`, `ledger`, `estado-hilos`, `lecciones`). Si la salida ya existe, el paso se saltea. Los pasos de cierre de un capítulo que no tienen archivo propio dejan una marca en `.trabajo/hecho/` (`libro.py marcar ID PASO`), así que un corte entre `cerrar` y la memoria se repara al relanzar.
+Antes de cada paso, el script consulta si la salida ya existe (`herramientas/consulta.py`, con la misma lógica que `libro.py estado-paso ID PASO`: `dossier`, `v1`, `mecanico-vX`, `continuidad-vX`, `hechos-vX`, `notas-vX`, `juicio-vX-vY`, `cerrado`, `resumen`, `sabe`, `ledger`, `estado-hilos`, `lecciones`). Si la salida ya existe, el paso se saltea. Los pasos de cierre de un capítulo que no tienen archivo propio, y los pasos de fase, dejan una marca en `.trabajo/hecho/` (`ID-PASO`, la misma que `libro.py marcar ID PASO`), así que un corte entre `cerrar` y la memoria se repara al relanzar.
 
 ### Fallas
 - Cada paso de shell termina en `EXIT=$?` y en una línea `JSON: {…}`; si falta `EXIT=0` o el JSON, el paso falla.
@@ -216,6 +216,7 @@ Fija la voz del libro antes de escribir cuarenta capítulos.
 8. Los dos capítulos pasan por el bucle completo de la beta (Fase 5).
 9. Corrector (modo pruebas y después modo hoja) sobre los dos: siembra `biblia/hoja-de-estilo.md`.
 10. Editor de estilo (modo piloto): `biblia/voz-ancla.md`, las primeras lecciones e `informes/muestra.md`, con el encabezado `## Notas de Fran` al final.
+11. Editor estructural: sección `## Piloto` de `informes/muestras.md` (las mejores líneas de los dos capítulos, copiadas exactas, con su ID).
 
 **Salida**: cap-00 y cap-01 en `capitulos/`, voz ancla, muestra, marcador `informes/fase-2-piloto.md`. Commit.
 
@@ -257,7 +258,8 @@ Capítulo por capítulo en orden de lectura: la prosa necesita la continuidad de
 5. Editor estructural sobre la Parte → `informes/estructura-parte-N.md`.
 6. Arquitecto: responde, y lo que afecta a Partes futuras se resuelve ya (fichas, `escaleta/orden.md`); continuidad revisa las fichas cambiadas (modo diseño). Lo que es solo prosa de esta Parte queda para la beta.
 7. Editor de estilo, modo consolidación (incluye las lecciones de oficio del informe estructural).
-8. `libro.py preguntas`. Marcador `informes/fase-3-borrador-parte-N.md`. Commit.
+8. Editor estructural: sección `## Parte N` de `informes/muestras.md` (entre 60 y 100 de las mejores líneas de la Parte, copiadas exactas, con su ID).
+9. `libro.py preguntas`. Marcador `informes/fase-3-borrador-parte-N.md`. Commit.
 
 ---
 

@@ -61,7 +61,7 @@ VEREDICTO: PASA
 `VEREDICTO: PASA` solo si ninguna dimensión focal está por debajo de 7. Si no, `VEREDICTO: VUELVE`.
 
 ## Bloqueantes (vuelven al escritor aunque los puntajes pasen)
-Se arreglan como correcciones, sin juez (ver `workflow.md`, "Correcciones y creación").
+Se arreglan como correcciones, sin juez (ver `workflow.md`, "Creación y corrección").
 - Problema de tono: un nazi o heredero se lee glamoroso, genial o admirable.
 - Violación del sistema del objeto (`BLOQUEANTES` > 0 en continuidad, punto 3).
 - Error de continuidad o de punto de vista que el lector notaría (`BLOQUEANTES` > 0 en continuidad).

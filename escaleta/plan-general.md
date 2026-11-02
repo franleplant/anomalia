@@ -296,7 +296,7 @@ Las reglas de `biblia/layout.md` se muestran en escena y se matizan sin excepcio
 | R14 | Dos personas pueden pedir cosas distintas a la vez; cada una paga lo suyo | cap-13 | cap-29 | cap-34 |
 | R15 | Cerca del núcleo, con la Anomalía más honda, la atención intensa a distancia ya cobra segundos o minutos (no produce efectos) | cap-06 (Tomás, sin entenderlo) | cap-21 | cap-22 (se mide: está despierto) |
 
-**Revelación prematura (para el guardián del sistema).** Antes del cap. 22 nadie sabe que el objeto graba ni que está despertando; solo hay siembras ambiguas (P-005, P-037, P-047, P-060). Antes del cap. 24 la bitácora solo existe como recibo y como sospecha.
+**Revelación prematura (para continuidad).** Antes del cap. 22 nadie sabe que el objeto graba ni que está despertando; solo hay siembras ambiguas (P-005, P-037, P-047, P-060). Antes del cap. 24 la bitácora solo existe como recibo y como sospecha.
 
 **Qué no hace nunca.** No lee la mente a distancia ni produce efectos sin contacto; no inventa; no funciona fuerte fuera de la Anomalía; no cura, no mata por sí mismo, no devuelve el tiempo perdido; no habla con voz humana.
 

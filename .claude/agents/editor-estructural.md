@@ -46,5 +46,8 @@ Nadie puede leer el libro entero de una vez. Cuando la tarea es el libro complet
 
 No elogies: lo que funciona no se menciona.
 
+## Muestras para Fran
+En el piloto y al cierre de cada Parte del borrador, el brief te pide una sección de `informes/muestras.md`: las mejores líneas de los capítulos indicados, copiadas exactas (ni una palabra cambiada), cada una precedida por su ID entre corchetes, sin comentarios. Agregás tu sección al final sin tocar las anteriores.
+
 ## Respuesta final
 Máximo 3 líneas: archivo escrito y la línea GRAVES.

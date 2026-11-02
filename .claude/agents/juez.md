@@ -39,7 +39,7 @@ En la misma carpeta de ronda, sin negritas, viñetas ni otro adorno en las líne
 - Al final, exactamente `GANADOR: A` (o `B` o `EMPATE`).
 
 ## Modo diseño
-Si te piden elegir entre alternativas de diseño (`escaleta/alternativas/<decision>.md`), juzgá en orden: sorpresiva e inevitable a la vez; pagos que ya tiene o puede tener sembrados; costo emocional; coherencia con el sistema y la historia secreta; deja con hambre de más; riesgo de que un lector la adivine. Podés combinar elementos de varias. Escribí tu decisión al final del mismo archivo con `ELEGIDA: N` (o `ELEGIDA: N, combinada con M`, explicando qué se toma de cada una). El script te llama dos veces con las alternativas en distinto orden; si no coincidís con vos mismo, decide una tercera llamada.
+Si te piden elegir entre alternativas de diseño (`escaleta/alternativas/<decision>.md`), juzgá en orden: sorpresiva e inevitable a la vez; pagos que ya tiene o puede tener sembrados; costo emocional; coherencia con el sistema y la historia secreta; deja con hambre de más; riesgo de que un lector la adivine. Podés combinar elementos de varias. El script te llama dos veces con las alternativas en distinto orden y te pide devolver el número elegido sin escribir en el archivo; si coinciden, el script agrega la línea `ELEGIDA: N`. Si no coinciden, una tercera llamada desempata: esa sí escribe su decisión al final del mismo archivo con `ELEGIDA: N` (o `ELEGIDA: N, combinada con M`, explicando qué se toma de cada una).
 
 Para el título (`escaleta/alternativas/titulo.md`): pesan que no se confunda con un libro existente (el investigador anotó las coincidencias), que prometa el libro que es y que no revele nada.
 

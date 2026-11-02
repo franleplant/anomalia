@@ -1302,7 +1302,7 @@ async function aplicarCambio(it, rutaPlan, pref) {
     await commit(`${FASE}: cambio ${it.n} (${it.tipo}, ${id} v${res.v})`, rutasCap(id), { marcas: marcas.concat([marca]) })
   })
   RESUMEN.push(`cambio ${it.n} (${it.tipo}) en ${id}: v${res.v}`)
-  if (['parte-4', 'epilogo'].includes(info.carpeta) || /final|cl[ií]max/i.test(it.prioridad || '')) {
+  if (['parte-4', 'parte-5', 'epilogo'].includes(info.carpeta)) {
     const s = await L('siembras')
     await restaurarSiembras(s.perdidas)
   }

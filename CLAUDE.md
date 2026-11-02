@@ -21,7 +21,7 @@ Novela de unas 200.000 palabras escrita por un pipeline de agentes. El flujo com
 - Los agentes responden en no más de cinco líneas; todo detalle va a su archivo. La única excepción son los pasos de shell del script, que copian tal cual la última línea `JSON:` y la línea `EXIT=`.
 
 ## Herramientas
-`python3 herramientas/libro.py` no juzga prosa: cuenta, mide, compara, arma y ordena. Cada comando termina con una línea `JSON: {…}` y sale con código distinto de cero si falla. Comandos: `ids`, `inventario`, `estado-paso`, `marcar`, `contexto`, `nueva-version`, `diff`, `juicio`, `veredicto`, `cerrar`, `sabe`, `siembras`, `metricas`, `repeticiones`, `citas`, `verificar-relevo`, `nombres`, `bordes`, `tablero`, `compilar`, `preguntas`, `versiones-finales`, `bitacora`, `estado`, `fase-lista`. Ver el encabezado del script.
+`python3 herramientas/libro.py` no juzga prosa: cuenta, mide, compara, arma y ordena. Cada comando termina con una línea `JSON: {…}` y sale con código distinto de cero si falla. Comandos: `ids`, `inventario`, `estado-paso`, `marcar`, `contexto`, `nueva-version`, `diff`, `juicio`, `veredicto`, `cerrar`, `sabe`, `siembras`, `metricas`, `repeticiones`, `citas`, `verificar-relevo`, `nombres`, `bordes`, `tablero`, `compilar`, `preguntas`, `versiones-finales`, `bitacora`, `estado`, `fase-lista`. Ver el encabezado del script. `herramientas/consulta.py` es el ayudante del workflow: lee los informes (BLOQUEANTES, CORREGIR, GRAVES, ANCLAS, PUNTAJES, VEREDICTO, ELEGIDA, citas) y el estado de cada capítulo con las funciones de `libro.py`, y deja las marcas de `.trabajo/hecho/`.
 
 ## Archivos
 `<carpeta>` es `prologo`, `parte-N` o `epilogo`. `ID` es estable (`cap-00`, `cap-17`, `cap-17b`, `cap-99`) y no cambia si el capítulo se mueve; el orden de lectura vive en `escaleta/orden.md`.
@@ -52,13 +52,15 @@ Novela de unas 200.000 palabras escrita por un pipeline de agentes. El flujo com
 | `capitulos/personajes.md`, `informes/contratapa.md` | arquitecto (gamma) |
 | `resumenes/ID.md`, `quien-sabe-que.md`, `ledger.md` | continuidad |
 | `epigrafes/parte-N.md`, `epigrafes/parte-N-pistas.md` | epigrafista |
-| `epigrafes/parte-N-{mecanico,notas-editorial,notas-literario,continuidad}.md` | corrector, lectores, continuidad |
+| `epigrafes/parte-N-{mecanico,correcciones,notas-editorial,notas-literario,estilo,continuidad}.md` | corrector, lectores, editor-estilo, continuidad |
 | `informes/relevo-<tarea>.md` | los relevos de esa tarea (una sección por Parte, cada una con `LEIDOS:`) |
 | `informes/estructura-*.md` | editor-estructural |
 | `informes/critica-continuidad-*.md`, `informes/continuidad-*.md` | continuidad |
 | `informes/lectura-thriller-*.md` | lector-thriller |
 | `informes/respuesta-*.md`, `informes/plan-revision.md`, `informes/plan-post-beta.md` | arquitecto |
 | `informes/muestra.md` | editor-estilo (piloto); Fran agrega `## Notas de Fran` |
+| `informes/muestras.md` | editor-estructural (una sección por el piloto y por cada Parte del borrador) |
+| `informes/correcciones-nota-del-autor.md`, `informes/pruebas-manuscrito-parte-N.md` | corrector (gamma) |
 | `informes/notas-de-fran.md` | Fran |
 | `informes/fase-<n>-<nombre>.md` | el script: informe de la fase y marcador de fin |
 | `informes/pendientes.md` | el script (bloqueantes abiertos al cerrar; una línea por bloqueante con su ID, que se marca `RESUELTO` al resolverse) |

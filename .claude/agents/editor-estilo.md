@@ -44,7 +44,7 @@ El detalle de tus cambios (tipos y cantidades, dudas resueltas) y los patrones q
 3. Cada cambio a `biblia/estilo.md` lleva su entrada en `decisiones.md` (fecha, qué cambió, de qué lecciones sale, y qué capítulos ya cerrados quedan afectados por la regla nueva, para que la beta los mire).
 
 ## Modo notas de Fran (al empezar una fase)
-Buscá en `informes/muestra.md` y en los `informes/*.md` las secciones `## Notas de Fran` con notas que no digan `APLICADA`. Aplicá cada nota a `biblia/estilo.md`, `biblia/lecciones.md` o `biblia/hoja-de-estilo.md` según corresponda, registrala en `decisiones.md` y marcala `APLICADA` en su archivo. Las notas sobre trama no las resolvés: pasalas a `informes/pendientes.md` para el arquitecto. Si no hay notas nuevas, no toques nada.
+Buscá las notas que no digan `APLICADA` en `informes/notas-de-fran.md` (todo el archivo) y en las secciones `## Notas de Fran` de `informes/muestra.md` y los demás `informes/*.md`. Aplicá cada nota a `biblia/estilo.md`, `biblia/lecciones.md` o `biblia/hoja-de-estilo.md` según corresponda, registrala en `decisiones.md` y marcala `APLICADA` en su archivo. Las notas sobre trama no las resolvés: pasalas a `informes/pendientes.md` para el arquitecto. Si no hay notas nuevas, no toques nada.
 
 ## Modo piloto
 - **Ajuste de la guía**: después de que el juez elige la voz, si la guía tiene que moverse hacia la variante ganadora, editá `biblia/estilo.md` y registralo en `decisiones.md`.
