@@ -10,7 +10,7 @@ Pedro Freire; mayo de 2026. Lo que Lucía ve en su ausencia llega por lo que ell
 
 ## Ubicación y fecha
 - **Escena 1.** Una estación de servicio a la salida de Viedma y la ruta 3 hacia el oeste; martes 26 de mayo, de las 09:00 a las 13:00 (el lunes 25, feriado, manejaron de Necochea a Viedma). Hotel en San Antonio Oeste a la noche.
-- **Escena 2.** Caleta de los Loros: la playa de canto y tosca, la laguna costera, el médano; miércoles 27, de las 10:00 a las 13:00. Marea bajando.
+- **Escena 2.** Caleta de los Loros: la playa de canto y tosca, la laguna costera, el médano; miércoles 27, de las 10:00 a las 13:00. Pleamar hacia las 10:00; la marea baja toda la tarde hasta la bajamar, hacia las 16:30 (a confirmar en el dossier). La playa exterior, al pie del médano, se alcanza por la huella solo con la bajante; la próxima bajamar con luz es la del día siguiente.
 - **Escena 3 (EG-2).** La huella de ripio sobre la barranca, entre la playa y la meseta; miércoles 27, de las 15:20 a las 15:30 (el sol se pone hacia las 17:55).
 - **Escena 4.** El auto trabado en el borde y la huella hasta la ruta 3, de noche; miércoles 27, de las 20:00 a las 22:30. Frío, viento del sur.
 - **Escena 5.** La guardia del hospital de San Antonio Oeste; noche del 27 al jueves 28, hasta las 04:00.
@@ -19,25 +19,25 @@ Pedro Freire; mayo de 2026. Lo que Lucía ve en su ausencia llega por lo que ell
 
 ## Extensión objetivo
 **Extensión objetivo**: 6.000 palabras
-- Escena 1 (la foto y la ruta): 900.
-- Escena 2 (la planilla en la caleta): 900.
-- Escena 3 (la barranca, EG-2): 2.000.
-- Escena 4 (la vuelta en la oscuridad; reacción): 1.400.
-- Escena 5 (el hospital): 800.
+- Escena 1 (la foto y la ruta): 850.
+- Escena 2 (la planilla en la caleta): 950.
+- Escena 3 (la barranca, EG-2): 2.100.
+- Escena 4 (la vuelta en la oscuridad; reacción): 1.250.
+- Escena 5 (el hospital): 850.
 
 ## Escenas
 
 ### Escena 1 — La foto (martes 26)
 - **Objetivo de Pedro:** llegar a la caleta sin que ella vuelva a Bariloche, y sin preguntarle por su madre.
-- **Conflicto:** Lucía no habla de Susana desde el domingo; en el teléfono, una nota del diario de Bariloche: Caroline Pfister Wade, presidenta de la Fundación Pfister, visitó el Centro Atómico con su comitiva; en la foto, a su lado, Kreimer; atrás, un hombre con un cuaderno de tapa dura. Lucía agranda la foto con dos dedos y la mira un rato largo. En el espejo, desde la ruta, una pick-up a distancia fija.
+- **Conflicto:** Lucía no habla de Susana desde el domingo a la noche, cuando dijo "seguimos" en el hotel de Necochea y no la volvió a nombrar (una línea de Pedro: salieron el lunes al alba); en el teléfono, una nota del diario de Bariloche: Caroline Pfister Wade, presidenta de la Fundación Pfister, visitó el Centro Atómico con su comitiva; en la foto, a su lado, Kreimer; atrás, un hombre con un cuaderno de tapa dura. Lucía agranda la foto con dos dedos y la mira un rato largo. En el espejo, desde la ruta, una pick-up a distancia fija. Lucía mira la planilla y le lee la patente: es la de Necochea, la de Mitre. Quiere salir de la ruta, perderla en Viedma, volverse.
 - **Resultado:** *sí, pero.* Siguen al sur, y ella habla, pero de la foto ("¿Quién es ese?", por el del cuaderno) y no de Kreimer al lado de una fundación que ella no conocía hace dos semanas.
-- **La decisión:** no decirle a Lucía que los siguen hasta estar seguro, y seguir. **Costo:** la decide solo, como un oficial, por ella. **Pregunta moral:** callar para no asustar; protección que es también control.
+- **La decisión:** no salir de la ruta ni tratar de despistarla: ir a la caleta igual, a la vista. "Es un lugar público. A la vista no hacen nada." **Costo:** es un error de oficial con razón propia, y lo decide por ella; la pick-up sabe adónde van. **Pregunta moral:** proteger como le enseñaron (no correr, no mostrar miedo) en lugar de preguntarle a ella qué quiere.
 
 ### Escena 2 — La planilla en la caleta (miércoles 27, mañana)
 - **Objetivo de Pedro:** ver dónde estuvo su padre.
-- **Conflicto:** Lucía mide el patrón en la playa, junto al agua: 19 minutos (19 min 10 s), menos que Mar del Plata y más cerca del mar todavía; su hipótesis se tuerce y ella se enoja con el número. Pedro, mientras la cronometra, saca la carta náutica vieja: la declinación de 1945 era otra; con un mapa del 45 se llega al lugar equivocado. Busca el médano alto del este, la playa exterior. Arriba, en la meseta, la pick-up estacionada de culata.
-- **Resultado:** *no, y además.* El número no le da la razón a nadie; y Pedro encuentra el lugar, pero el lugar está vacío: nada de su padre en la playa, salvo el mar que se va.
-- **La decisión:** ir por la huella de la barranca hasta la playa exterior, al pie del médano, con la astilla, para que ella pida ver la noche donde ocurrió. **Costo:** meterse con el auto en una huella de ripio con la pick-up arriba. **Pregunta moral:** Pedro va a mirar lo que su padre calló; elige ver.
+- **Conflicto:** Lucía mide el patrón en la playa, junto al agua. Por la cuenta del campo (los números de Gastón) tendría que dar unos 21 minutos; da 19 min 10 s. Más que Mar del Plata, y eso lo explica el campo, que acá es menos hondo; pero el resto sigue ahí, unos dos minutos que la profundidad no explica, otra vez junto al mar. Su hipótesis se tuerce (más cerca del mar y más caro) y se sostiene por el resto; ella se enoja con el número. Pedro, mientras la cronometra, saca la carta náutica vieja: la declinación de 1945 era otra; con un mapa del 45 se llega al lugar equivocado. Busca el médano alto del este, la playa exterior. Arriba, en la meseta, la pick-up estacionada de culata.
+- **Resultado:** *no, y además.* El número no le da la razón a nadie; y Pedro encuentra el lugar, pero el lugar está vacío: nada de su padre en la playa, salvo el mar que se va. Con la carta náutica y la tabla de mareas, la playa exterior al pie del médano se alcanza por la huella solo con la bajante de esta tarde; la próxima con luz es mañana, con la pick-up en la meseta toda la noche.
+- **La decisión:** bajar ahora por la huella de la barranca hasta la playa exterior, con la astilla, para que ella pida ver la noche donde ocurrió. **Costo:** meterse con el auto en una huella sin salida con la pick-up arriba, contra su manía de mirar las salidas primero; lo elige contra su oficio porque la marea no espera. **Pregunta moral:** Pedro va a mirar lo que su padre calló; elige ver.
 
 ### Escena 3 — La barranca (miércoles 27, tarde). Escena grande: EG-2.
 - **Objetivo de Pedro:** llegar abajo; después, que el auto no se caiga; después, que ella no se quede sola en lo que pida.
@@ -47,43 +47,43 @@ Pedro Freire; mayo de 2026. Lo que Lucía ve en su ausencia llega por lo que ell
 
 ### Escena 4 — La vuelta (miércoles 27, noche). Escena de reacción.
 - **Objetivo de Pedro:** volver a la ruta vivos.
-- **Conflicto:** vuelve de su ausencia en la oscuridad, con el pecho golpeando fuera de compás; Lucía ya volvió (media hora antes) y lo tapó con su campera; el auto está apoyado en el borde, con una rueda contra una piedra; ella le corrige la dosis (él quiere tomar dos); la marea subió; no hay nadie; él no puede hacer fuerza. Lucía le cuenta lo que vio, en pedazos, temblando: la playa, el cajón, el capote de Zubiría donde entró el cuaderno sin abrir; y una cosa que no era de la playa: un mediodía, una mesa, un papel, una lapicera, y la voz de Zubiría: "Usted estaba de guardia". Pedro reconoce la frase del cuaderno de Rosa.
+- **Conflicto:** vuelve de su ausencia en la oscuridad, con el pecho golpeando fuera de compás; Lucía ya volvió (media hora antes), cerró la puerta del acompañante que encontró abierta y lo tapó con su campera; el auto está apoyado en el borde, con una rueda contra una piedra, un palmo más afuera de donde Pedro lo dejó; ella le corrige la dosis (él quiere tomar dos); la marea subió; no hay nadie; él no puede hacer fuerza. Lucía le cuenta lo que vio, en pedazos, temblando: la playa, el cajón, el capote de Zubiría donde entró el cuaderno sin abrir; y una cosa que no era de la playa: un mediodía, una mesa, un papel, una lapicera, y la voz de Zubiría: "Usted estaba de guardia". Pedro reconoce la frase del cuaderno de Rosa.
 - **Resultado:** *sí, pero.* Sacan el auto: ella al volante, en marcha atrás; él afuera, con la linterna del teléfono, guiándola por rumbos como a una lancha en un amarradero ("dos cuartas a babor"), sin tocar nada. El chasis raspa la piedra y sale. Pero él no cuenta lo que vio él.
 - **La decisión (cierra la reacción):** guardarse lo que vio hasta entenderlo. **Costo:** ella le contó todo; él no. **Pregunta moral:** un silencio chico, por pudor, del hombre que acaba de romper el grande de su padre.
 
 ### Escena 5 — El hospital (madrugada del jueves 28)
 - **Objetivo de Pedro:** que no lo dejen internado y que el médico no pregunte demasiado.
-- **Conflicto:** el médico de guardia: "amnesia global transitoria", por las horas que Pedro dice no recordar (dice eso, que no recuerda, porque es lo que se puede decir); el pulso irregular lo deja en observación; Lucía, en la silla, escribe en la planilla una línea con un signo de pregunta: "cambio de manos: el auto no se movió". Pedro se duerme.
+- **Conflicto:** el médico de guardia: "amnesia global transitoria", por las horas que Pedro dice no recordar (dice eso, que no recuerda, porque es lo que se puede decir); el pulso irregular lo deja en observación; Lucía, en la silla, escribe en la planilla una línea con un signo de pregunta: "cambio de manos: el auto no se movió". Antes de la una, la separación, en dos líneas de Pedro: llamó a Malena desde el teléfono de la guardia, y ella viene mañana a llevarlo a Mar del Plata; Lucía dice que vuelve a Bariloche, por su madre y por la causa. Pedro le da las llaves del auto; la astilla sigue con ella. Ninguno discute. Pedro se duerme.
 - **Resultado:** *sí.* (El único sí limpio del capítulo.) A las cuatro se despierta, como todas las noches de su vida desde 2016, y esta vez sabe qué decir.
 - **La decisión (gancho):** decírselo. "Mi padre, a los dieciocho, me miraba." **Costo:** admitir que vio algo que no pidió, y que no entiende. **Pregunta moral:** creerle a su padre, por primera vez, en voz alta.
 
 ## Beats
 1. **Escena 1.** La foto en el teléfono, en la estación de servicio: Caroline, Kreimer a su lado, un hombre con un cuaderno de tapa dura. Lucía la agranda. "¿Quién es ese?"
-2. La ruta 3 hacia el oeste; la pick-up en el espejo, a distancia fija. Pedro no dice nada.
-3. **Escena 2.** La planilla en la playa: 19 min 10 s. "Menos que Mar del Plata." Ella se enoja con el número. La carta náutica de Pedro y la declinación de 1945.
-4. El médano alto del este; la playa exterior; la pick-up arriba, de culata. Deciden bajar por la huella de la barranca.
+2. La ruta 3 hacia el oeste; la pick-up en el espejo, a distancia fija. Lucía le lee la patente de la planilla: la de Necochea. Quiere salir de la ruta. Pedro no sale: "A la vista no hacen nada."
+3. **Escena 2.** La planilla en la playa: la cuenta dice 21; da 19 min 10 s. "El campo lo explica. Y sobra lo mismo que allá. Junto al mar." Ella se enoja con el número. La carta náutica de Pedro y la declinación de 1945.
+4. El médano alto del este; la playa exterior; la pick-up arriba, de culata. Pedro, con la carta y la tabla de mareas: la bajante es ahora o mañana. Mira la huella, mira la pick-up, mira el reloj. Baja.
 5. **Escena 3 (EG-2).** Primera escalada: la pick-up baja detrás de ellos por la huella. Segunda: en una curva, se les cruza adelante y les cierra el paso; Hollis baja a mirar el auto ("What are you carrying?"). Tercera: Pedro da marcha atrás para salir de la trampa y la rueda trasera se va de la huella; el auto empieza a deslizarse de culata hacia el borde.
 6. Lucía, con la astilla en la mano desnuda (la traía para pedir 1945), quiere que el auto se quede quieto: el auto se detiene en seco, inclinado, en un ángulo en que no se sostiene solo.
 7. Vuelco: Pedro pone la mano junto a la de ella sobre la astilla y pide lo mismo antes de que ella suelte. El auto no se mueve en el cambio. Lucía, con la mano todavía en la astilla, deja de pedir quietud y pide ver: la noche de 1945, donde ocurrió. Suelta.
-8. Pedro sostiene un minuto y medio, solo, mientras el auto se asienta en el borde con una rueda contra una piedra. Afuera, Hollis mira a dos personas inmóviles con los ojos abiertos. Pedro suelta. **La ausencia de Pedro** (un instante adentro, no más de 200 palabras): agua negra, un farol, el viento; unas manos jóvenes que hacen cueva contra el viento para prenderle un fósforo a él; y arriba de las manos, la cara: un muchacho de dieciocho años que lo mira a los ojos. Pedro conoce esas manos (cap-09) y no esa cara, que nunca vio tan joven. Hollis se va sin luces, creyendo que los mató.
+8. Pedro sostiene un minuto y medio, solo, mientras el auto se asienta en el borde con una rueda contra una piedra. Afuera, Hollis mira a dos personas inmóviles con los ojos abiertos. Pedro suelta. **La ausencia de Pedro** (un instante adentro, no más de 200 palabras): agua negra, un farol, el viento; unas manos jóvenes que hacen cueva contra el viento para prenderle un fósforo a él; y arriba de las manos, la cara: un muchacho de dieciocho años que lo mira a los ojos. Pedro conoce esas manos (cap-09) y no esa cara, que nunca vio tan joven. Afuera, cuando ya nadie sostiene, Hollis abre la puerta del acompañante para sacarle a Lucía lo que tiene en la mano; el auto cruje y se corre un palmo hacia el borde, con él agarrado a la puerta. Hollis suelta y da un paso atrás. Dos personas que no parpadean y un auto que hace un minuto se paró en un ángulo en el que no se sostiene: no toca. Se va sin luces, creyendo que los mató.
 9. **Escena 4.** Noche. Pedro vuelve con el pecho fuera de compás, tapado con la campera de ella. Ella le corrige la dosis.
 10. Lucía cuenta, temblando, lo que vio: la noche entera por los ojos de Javier; Zubiría que se guarda el cuaderno en el capote sin abrirlo; y un mediodía, un papel, una lapicera, "Usted estaba de guardia". Pedro: "Eso lo dice mi viejo. Está en el cuaderno de Rosa."
 11. Sacan el auto: ella al volante en marcha atrás, él afuera guiándola por rumbos, sin tocar nada. El chasis raspa y sale. Él no cuenta lo suyo.
-12. **Escena 5.** La guardia: "amnesia global transitoria"; observación por el pulso. Lucía escribe en la planilla, con un signo de pregunta: "cambio de manos: el auto no se movió". A las cuatro él se despierta: "Mi padre, a los dieciocho, me miraba." Gancho.
+12. **Escena 5.** La guardia: "amnesia global transitoria"; observación por el pulso. Lucía escribe en la planilla, con un signo de pregunta: "cambio de manos: el auto no se movió". Pedro: "Mañana viene Malena." Lucía: "Yo vuelvo a Bariloche." Él le da las llaves. A las cuatro él se despierta: "Mi padre, a los dieciocho, me miraba." Gancho.
 
 ## Emoción
 - **Escena 1:** inquietud, por omisión (ninguno nombra a Susana ni a Kreimer).
 - **Escena 2:** frustración de ella con un número; una tristeza de él, por percepción alterada (el lugar vacío, el mar que se va).
 - **Escena 3:** el pico de acción: miedo físico, y en el centro un gesto sin palabras (la mano al lado de la mano). Lo cargan cap-00 (la rompiente: la mano de Javier) y cap-09 (las manos del fósforo). El texto no dice "como su padre": el lector lo ve.
 - **Escena 4:** desamparo y cuidado, por acción desplazada (ella le corrige la dosis en lugar de decir que tuvo miedo; él guía el auto por rumbos en lugar de decir lo que vio). Lo carga cap-02 ("Usted estaba de guardia" en el cuaderno de Rosa).
-- **Escena 5:** el golpe emocional de la Parte: un hombre de sesenta y cinco años que se despierta a la hora de su guardia y dice que su padre lo miraba. Lo carga todo R-03 desde cap-02 (un hijo que no le cree).
+- **Escena 5:** el golpe emocional de la Parte: un hombre de sesenta y cuatro años que se despierta a la hora de su guardia y dice que su padre lo miraba. Lo carga todo R-03 desde cap-02 (un hijo que no le cree).
 - **Subtexto:** él no dice que tuvo miedo por ella ni que el corazón le avisó; ella no dice que vio a un chico de dieciocho años firmar un recibo que lo iba a perseguir ochenta años, ni lo que pensó de su propio padre; ninguno de los dos dice que se salvaron uno al otro.
 
 ## Respiro
 De Lucía, en la escena 4: lo tapa con su campera y le corrige la dosis ("Una. La otra a las ocho."), en la oscuridad, con la linterna del teléfono sobre el blíster. Y Pedro guiándola por rumbos con el auto colgado en el borde ("dos cuartas a babor"), que ella no entiende y obedece igual.
 
 ## Relaciones
-- **R-01:** de confianza a deuda mutua. Él pone la mano junto a la de ella; ella vuelve primero y lo cuida. Ella le cuenta todo lo que vio; él se guarda lo suyo hasta las cuatro.
+- **R-01:** de confianza a deuda mutua, y a separados por decisión de los dos, en página. Él pone la mano junto a la de ella; ella vuelve primero y lo cuida. Ella le cuenta todo lo que vio; él se guarda lo suyo hasta las cuatro. En la guardia se separan: él con su hija, ella con su madre y su causa; él le deja el auto.
 - **R-03 Pedro y Javier:** de "lo ve" a "le cree". Por los ojos de Lucía, la noche entera; por los suyos, su padre mirándolo.
 - **R-13 Lucía y Dekker:** empieza, de lejos: el hombre del cuaderno de tapa dura en la foto. "¿Quién es ese?"
 
@@ -95,9 +95,10 @@ De Lucía, en la escena 4: lo tapa con su campera y le corrige la dosis ("Una. L
   1. Primera escalada: la pick-up, que esperaba arriba de culata, baja detrás de ellos por la huella.
   2. Segunda escalada: en la curva, la pick-up los pasa por el lado de la meseta y se les cruza adelante; Hollis baja y camina hacia el auto a mirar qué llevan ("What are you carrying?"). No es un ataque: es una revisión de contratista (M-6).
   3. Tercera escalada: Pedro mete marcha atrás para salir de la trampa; la rueda trasera derecha se va de la huella al ripio suelto; el auto se desliza de culata hacia el borde, despacio y después no tan despacio.
-  4. **Vuelco:** la astilla que traían para mirar 1945 frena el auto: Lucía lo quiere quieto y el auto se detiene en seco, inclinado. Pedro pone la mano junto a la de ella y pide lo mismo antes de que ella suelte; el auto no se mueve en el cambio. Ella cambia de pedido (quiere ver la noche de 1945 donde ocurrió) y suelta. Él sostiene solo un minuto y medio, mientras el auto se asienta con una rueda contra una piedra y el chasis en el borde; suelta. Los dos ausentes. Hollis mira, no entiende, y se va sin luces.
+  4. **Vuelco:** la astilla que traían para mirar 1945 frena el auto: Lucía lo quiere quieto y el auto se detiene en seco, inclinado, delante de Hollis, que lo ve pararse. Pedro pone la mano junto a la de ella y pide lo mismo antes de que ella suelte; el auto no se mueve en el cambio. Ella cambia de pedido (quiere ver la noche de 1945 donde ocurrió) y suelta. Él sostiene solo un minuto y medio, mientras el auto se asienta con una rueda contra una piedra y el chasis en el borde; suelta. Los dos ausentes. Hollis se acerca, abre la puerta del acompañante para sacar lo que ella tiene en la mano, y el auto, ya sin nadie que lo sostenga, cruje y se corre un palmo hacia el borde con él colgado de la puerta. Suelta, da un paso atrás. No toca más: dos personas con los ojos abiertos que no parpadean y un auto que se paró donde no se para. Se va sin luces.
+- **Lo que se lleva Hollis** (fuera de página, para la Parte Tres): le cuenta a Caroline que el auto se detuvo en seco en una pendiente en la que no se sostiene y que los dos quedaron "muertos con los ojos abiertos"; Caroline lo lee como inercia anulada (PF-05) y apura la compra (pedido en `decisiones/parte-2.md`).
 - **Regla del objeto y su costo:** R5 (el auto quieto, fijo, no levantado ni empujado de vuelta a la huella), R14 y su corolario (dos focos, dos pedidos; el relevo, sin explicar), R7 (ella pide ver y ve más nítido donde ocurrió; él no pidió ver y ve lo que el testigo tiene en primer plano ahí), R18 (con una astilla, parar un auto sale caro), R2 y R4. Costo: ella, unas 4 h 30 min; él, unas 5 h. Nadie los cuida: frío, marea, noche; pulso irregular al volver.
-- **La imagen que se lleva el lector:** el auto trabado con una rueda contra una piedra y el chasis en el borde de la barranca; adentro, dos personas inmóviles con los ojos abiertos y las manos juntas sobre una astilla; y la pick-up que se aleja por la huella sin luces.
+- **La imagen que se lleva el lector:** el auto trabado con una rueda contra una piedra y el chasis en el borde de la barranca, la puerta del acompañante abierta al viento; adentro, dos personas inmóviles con los ojos abiertos y las manos juntas sobre una astilla; y la pick-up que se aleja por la huella sin luces.
 
 ## Promesas que siembra
 - **P-066** (siembra) El relevo: el auto no se mueve en el cambio de manos; Lucía lo anota con un signo de pregunta.
@@ -111,7 +112,7 @@ De Lucía, en la escena 4: lo tapa con su campera y le corrige la dosis ("Una. L
 - **P-012** (progreso) Zubiría: su cara joven, su capote, su voz, por los ojos de Javier.
 - **P-003** (progreso) La bitácora: el cuaderno entra al capote de Zubiría sin abrirse.
 - **P-034** (progreso) La caleta, 19 min.
-- **P-002** (progreso) La pick-up; Hollis.
+- **P-002** (progreso) La pick-up, reconocida por la patente; Hollis, que abre la puerta y no toca.
 - **P-039** (progreso, sin subrayar) La guardia de cuatro: se despierta a las cuatro en el hospital.
 
 ## Promesas que paga
@@ -122,15 +123,15 @@ De Lucía, en la escena 4: lo tapa con su campera y le corrige la dosis ("Una. L
 - **RV-02**, visibilidad 2: Pedro vuelve con su padre mirándolo; lo lee como lo que él quería ver (PF-15 se sostiene).
 - **RV-04**, visibilidad 2, y **PF-03** sostenida: Zubiría se guarda el cuaderno en el capote; el lector y los dos creen que la bitácora la tiene la Armada. **Límite para el escritor:** la visión de Lucía no incluye la estufa, la orden de quemar, el manual ni lo que Javier hizo con el cuaderno, ni la frase que Dalldorf le dijo a Javier en la playa: Lucía cuenta que "el alemán le dio un cuaderno al oficial", nada más.
 - **RV-05, el topo**, visibilidad 1: Kreimer al lado de Caroline en la foto.
-- **PF-04** se tuerce: la caleta, junto al mar, da menos que Mar del Plata.
-- **PF-05** sostenida para Wade: "the package".
+- **PF-04** se tuerce y se sostiene: la caleta da más que Mar del Plata (el campo, menos hondo, lo explica), pero el resto que la profundidad no explica sigue ahí, junto al mar.
+- **PF-05** sostenida para Wade: "the package"; y Hollis ve el auto pararse donde no se para (lo que le cuente a Caroline alimenta la lectura de "inercia anulada").
 - **PF-07**, visibilidad 2: "amnesia global transitoria", en boca del médico.
 - **PF-15** sostenida: lo que muestra lo pone quien lo toca o el lugar.
 
 ## Revelación
 El lector ve, por el relato de Lucía, la noche de 1945 entera en el lugar donde ocurrió, y aprende dos cosas: que Zubiría se guardó el cuaderno sin abrirlo (lo cree en la Armada) y que "Usted estaba de guardia" es algo que Zubiría le dijo a Javier un mediodía, sobre un papel. Y aprende, sin saber qué significa, que el objeto le dio a Pedro una mirada desde afuera de su padre: alguien que estaba frente a Javier esa noche.
 - Pieza de la historia secreta que el escritor lee: **HS-07**, con este límite: el párrafo del desembarco, "Lo que vio Javier en la ausencia", "La cortina" (sin que la frase aparezca en el capítulo) y "El parte del periscopio" (para que el mediodía del 18 sea coherente). **No lee** "El cuaderno: la orden de quemarlo" ni "El recibo" más allá de lo que cap-00 ya mostró. `escaleta/prologo/cap-00.md` manda en el detalle de la noche.
-- **Para el escritor, sin decirlo en la página:** la cara que ve Pedro es la de Javier vista por los ojos de Brandt, a quien Javier le prendió el cigarrillo (cap-00, beat 2), grabada cuando Brandt murió apoyado en el casco en 1952. Ni Pedro ni Lucía lo saben; el texto no nombra a Brandt ni sugiere de quién son los ojos. El fragmento del mediodía del 18 de julio es de Javier, que tocaba la astilla en el bolsillo mientras firmaba.
+- **Para el escritor, sin decirlo en la página:** la cara que ve Pedro es la de Javier vista por los ojos de Brandt, a quien Javier le prendió el cigarrillo (cap-00, beat 2), grabada cuando Brandt murió apoyado en el casco en 1952. Ni Pedro ni Lucía lo saben; el texto no nombra a Brandt ni sugiere de quién son los ojos. El fragmento del mediodía del 18 de julio es de Javier, que tocaba la astilla en el bolsillo mientras firmaba (dato pedido para HS-07 en `decisiones/parte-2.md`). En San Antonio Este, con la astilla dormida, el piso de R2 le cobró segundos al soltar: ninguna página lo muestra, y si alguna lo muestra, es un instante que Zubiría no nota.
 
 ## Recordatorios
 - **El recibo de Javier** (cap-04, cap-07): en la guantera.
@@ -146,14 +147,14 @@ El lector ve, por el relato de Lucía, la noche de 1945 entera en el lugar donde
 - **TEXTURA:** la declinación magnética de 1945 en la carta náutica; los loros barranqueros.
 
 ## Reglas del objeto en juego
-- **R5** (resuelve por primera vez algo en la trama: `plan-general.md` §5). El lector ya la vio mostrarse (cap-00, cap-08), probarse (cap-09, la mano de Ibarra en cap-10, el péndulo y el lápiz en cap-12). El auto se detiene y queda fijo; no vuelve a la huella.
+- **R5** (resuelve por segunda vez, y por primera vez algo grande: la vida de los dos). El lector ya la vio mostrarse (cap-00, cap-08), probarse (cap-09; el péndulo y el lápiz en cap-12) y resolver algo chico (la mano de Ibarra en cap-10). El auto se detiene y queda fijo; no vuelve a la huella. Cuando nadie sostiene, el auto vuelve a ser un auto (el palmo de Hollis).
 - **R14 y su corolario, el relevo** (se muestra, sin explicación). Dos focos con dos pedidos; el segundo pide la misma quietud antes de que el primero suelte y lo aquietado no se mueve en el cambio. Nadie lo entiende; Lucía lo anota.
 - **R3.** Lucía cambia de pedido con la mano en la astilla: de quietud a ver.
 - **R7.** Más nítido y más barato donde ocurrió: ella ve la noche entera. Pedro, que no pidió ver, ve lo que el testigo tiene en primer plano en ese lugar.
 - **R18.** Con una astilla, parar un auto sale caro.
 - **R2 y R4.** Cinco horas inmóviles; nadie los despierta ni los cuida; el cuerpo paga (frío, sed, el corazón).
 - **R13**, sin decirlo: la mirada que Pedro recibe es de otro.
-- **Costos** (`sistema.md` §6): Caleta 2026, P ~7.810; ella 4 a 5 h (detener el auto y la noche de 1945); él unas 5 h (detener y sostener un minuto y medio); la planilla de la mañana, ~19 min.
+- **Costos** (`sistema.md` §6): Caleta 2026, P ~7.810; ella 4 a 5 h (detener el auto y la noche de 1945); él unas 5 h (detener y sostener un minuto y medio); la planilla de la mañana, ~19 min (por la profundidad sola, 25 / 1,16 ≈ 21,5: el resto es la vigilia, R16, sin nombrarse).
 
 ## Apertura
 **En documento:** la nota del diario de Bariloche en el teléfono de Lucía, con la foto de la visita de Caroline Pfister Wade al Centro Atómico, Kreimer a su lado y un hombre con un cuaderno de tapa dura detrás. (Cap-12 abrió en acción.) **Contrapunto del epígrafe:** Richter cree oír unas iniciales, "H. L.", y no sabe de quién; Lucía ve una cara en una foto, la agranda con dos dedos, y tampoco sabe de quién.
@@ -163,8 +164,8 @@ El lector ve, por el relato de Lucía, la noche de 1945 entera en el lugar donde
 
 ## Necesidades de investigación
 1. **La huella sobre la barranca de Caleta de los Loros:** si existe una huella de ripio que corra a pocos metros del borde entre la meseta y la playa exterior; altura de la barranca en ese tramo; si un auto común puede bajarla.
-2. **Marea en la caleta el 27 de mayo de 2026:** horas de pleamar y bajamar; si a la noche el agua sube hasta el pie de la barranca.
+2. **Marea en la caleta el 27 y el 28 de mayo de 2026:** horas de pleamar y bajamar (la ficha supone pleamar hacia las 10:00 y bajamar hacia las 16:30 el 27); si la playa exterior al pie del médano se alcanza por tierra solo con bajante; si a la noche el agua sube hasta el pie de la barranca. Si las horas no dan, mover la barranca a la bajante real y avisar al arquitecto.
 3. **Puesta del sol y temperatura** en Caleta de los Loros el 27 de mayo; viento del sur.
-4. **Hospital de San Antonio Oeste:** guardia, cardiología o derivación a Viedma; distancia por ruta desde la caleta; si un médico de guardia diagnosticaría amnesia global transitoria a un hombre de sesenta y cinco que dice haber perdido cinco horas (`sistema.md` §11.5).
+4. **Hospital de San Antonio Oeste:** guardia, cardiología o derivación a Viedma; distancia por ruta desde la caleta; si un médico de guardia diagnosticaría amnesia global transitoria a un hombre de sesenta y cuatro que dice haber perdido cinco horas (`sistema.md` §11.5).
 5. **Diario de Bariloche con notas del Centro Atómico** (sin nombre real del medio): cómo cubriría la visita de una fundación extranjera.
 6. **Un auto con la rueda trasera fuera de una huella de ripio y el chasis apoyado en el borde:** si se lo puede sacar en marcha atrás con piedras bajo la rueda y alguien que guía de afuera.

@@ -6,7 +6,7 @@ Base: `escaleta/plan-general.md` (§2 cap-09, §5 y la planilla del péndulo), `
 El objeto deja de ser un milagro y se vuelve una planilla: Lucía mide con un patrón (un kilo, sesenta segundos, unos veinticinco minutos), Pedro aprende a cronometrar una ausencia y paga la suya para ver a su padre a los dieciocho. Al final de los tres días alguien entró a la cabaña y leyó la planilla: la Custodia sabe que hay una astilla y que se mide.
 
 ## POV
-Pedro Freire, 65 años; mayo de 2026.
+Pedro Freire, 64 años (cumple 65 en septiembre); mayo de 2026.
 
 ## Ubicación y fecha
 - **Escena 1.** Cabaña alquilada en Villa Los Coihues, sobre el lago Gutiérrez, al sur de Bariloche (INVENCIÓN; `lugares.md` §2); sábado 9 de mayo, de las 09:00 a las 18:00.
@@ -37,7 +37,7 @@ Pedro Freire, 65 años; mayo de 2026.
 
 ### Escena 3 — La cabaña revisada (lunes 11)
 - **Objetivo de Pedro:** comprar las pastillas, llevar a Lucía a buscar ropa a Melipal y volver a trabajar.
-- **Conflicto:** al volver, la llave gira dos vueltas para abrir; él dejó una. Adentro no falta nada: la planilla está sobre la mesa, pero escuadrada con el borde, y Lucía nunca escuadra nada. Alguien entró, buscó y leyó.
+- **Conflicto:** al volver, la llave gira dos vueltas para abrir; él dejó una. Adentro no falta nada: la planilla está sobre la mesa, pero escuadrada con el borde, y Lucía nunca escuadra nada. Alguien entró, buscó y leyó, y no lo escondió: Pedro lee las dos vueltas y el escuadrado como lo que son en su oficio, un mensaje ("No es descuido. Quieren que sepamos que entraron."). Mudarse es avisar que lo leyeron y que tienen miedo; se quedan.
 - **Resultado:** *no, y además.* No se llevaron nada porque lo que buscaban estaba en el bolsillo de Pedro; y ahora saben que existe y que se mide.
 - **La decisión (cierra el capítulo):** darle a Lucía la astilla para que la lleve ella encima, siempre, en el pañuelo de su padre. "Usted la mide. Yo miro las puertas." **Costo:** se separa del único objeto de su padre que todavía tiene sentido, y la pone a ella en la mira. **Pregunta moral:** confiar algo heredado a una desconocida en lugar de guardarlo; la lealtad pasa de la familia a la persona que mira.
 
@@ -52,7 +52,7 @@ Pedro Freire, 65 años; mayo de 2026.
 8. Vuelve de golpe con el corazón como saliendo de una apnea. La luz cambió; la estufa se apagó; le duele el brazo. Lucía: "Una hora diez." Lo sacudió, le gritó, lo pellizcó; él no se movió y ella no vio nada.
 9. Él le cuenta lo de las manos y, después, el minuto perdido de abril, en la casa del Puerto, que le echó al corazón.
 10. **Escena 3.** Lunes: la farmacia (cuenta las pastillas en voz baja en el mostrador), la casa de Melipal, la astilla en el bolsillo de su campera, como un arma de guardia. Al volver, en la huella de ripio, se cruzan con un sedán gris que sale; Pedro lee la patente y la busca en su libreta: es la del auto que lo siguió desde Neuquén (cap-07).
-11. La llave gira dos vueltas. Adentro, la planilla escuadrada con el borde de la mesa. Revisa ventanas, el deck, el pastillero: no falta nada. Pedro se toca el bolsillo.
+11. La llave gira dos vueltas. Adentro, la planilla escuadrada con el borde de la mesa. Revisa ventanas, el deck, el pastillero: no falta nada. Pedro se toca el bolsillo. "No es descuido. Quieren que sepamos." Lucía quiere irse; él: "Si nos mudamos, nos siguen a la otra. Acá conozco las puertas."
 12. Le da la astilla a Lucía, en el pañuelo: "Usted la mide. Yo miro las puertas." Gancho: la llave, las dos vueltas, y la astilla, que estaba en su bolsillo.
 
 ## Emoción
@@ -63,7 +63,7 @@ Pedro Freire, 65 años; mayo de 2026.
 - **Subtexto:** él no dice que tiene miedo por ella; dice "anote 25 min 40 s". Ella no dice que se asustó al sacudirlo; dice "una hora diez" y le muestra el brazo pellizcado como prueba de procedimiento. Pedro miente sobre 1996-1997 sin saber del todo que miente: da datos.
 
 ## Respiro
-De los dos, en la escena 2: "Yo tengo tiempo de sobra.", dicho por un cardíaco de sesenta y cinco años, y la risa de Lucía, la primera. Nace de la terquedad de él y de la exactitud de ella.
+De los dos, en la escena 2: "Yo tengo tiempo de sobra.", dicho por un cardíaco de sesenta y cuatro años, y la risa de Lucía, la primera. Nace de la terquedad de él y de la exactitud de ella.
 
 ## Relaciones
 - **R-01 Lucía y Pedro:** de alianza a prueba a socios. Él aprende su método; ella, que él no redondea. Ella le confía su cuerpo cronometrado; él le confía la astilla.
@@ -74,9 +74,9 @@ No tiene.
 
 ## Promesas que siembra
 - **P-031** (siembra) Al ausente no se lo despierta: Lucía sacude, grita y pellizca a Pedro durante 1 h 10 min y no lo despierta; ella no ve nada.
-- **P-002** (progreso) Alguien está mirando: el sedán gris de Neuquén en la huella, la llave con dos vueltas y la planilla escuadrada. (La patente anotada en cap-07 se paga acá.)
+- **P-002** (progreso) Alguien está mirando: el sedán gris de Neuquén en la huella, la llave con dos vueltas y la planilla escuadrada. (La patente anotada en cap-07 se paga acá.) Las dos vueltas son la firma de Ibarra, dejada a propósito: vuelven en cap-15, en la puerta de Melipal, y Lucía las lee como Pedro le enseñó.
 - **Sin ID** (siembra del relevo, `revelaciones.md` §6): la planilla mide también cuánto aguanta una mano (columna "sostenido", y la prueba que se corta a 1 min 38 s).
-- **Sin ID** (siembra de RV-05, el sobre): Pedro da demasiados datos cuando le preguntan qué hacía en Bariloche de uniforme.
+- **P-018** (progreso previo, visibilidad 1; siembra de RV-05, el sobre): Pedro da demasiados datos cuando le preguntan qué hacía en Bariloche de uniforme.
 - **Sin ID** (siembra de cap-13): el gesto de las manos en cueva contra el viento, visto desde adentro. En cap-13 Pedro lo verá desde afuera.
 
 ## Promesas que paga
@@ -84,7 +84,7 @@ Ninguna. (P-011 se pagó en cap-08; aquí la astilla cambia de manos, sin pago.)
 
 ## Pistas
 - **RV-02**, visibilidad 3: Pedro ve a su padre a los dieciocho. Parece un poder de proyectar recuerdos de quien lo toca y de los suyos, no un registro.
-- **PF-15** (lo que muestra lo pone quien lo toca) se sostiene: Pedro pidió ver a su padre y lo vio.
+- **PF-15** (lo que muestra lo pone quien lo toca o el lugar) se sostiene por su mitad de quien lo toca: Pedro pidió ver a su padre y lo vio.
 - **RV-05, el sobre**, visibilidad 1: la mentira con demasiados datos.
 - **R19**, opcional: la pinza no lo activa (se muestra sin comentario).
 

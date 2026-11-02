@@ -3,38 +3,38 @@
 Base: `escaleta/plan-general.md` (§1, Parte Dos; §2 cap-10; §5), `biblia/sistema.md` (R5, R8, R9, R10; §6, "Ibarra agarra la muñeca"), `biblia/revelaciones.md` (RV-02, RV-05; PF-02, PF-12), `biblia/facciones.md` (§1.3 método 2; §1.5; §6.2, 13-16/5), `biblia/personajes.md` (Ibarra, Gastón, Susana, Ismael, Kreimer), `escaleta/hilos.md` (H-01, H-03, H-05, H-06, H-07, H-09, H-11, H-13), `escaleta/relaciones.md` (R-01, R-04, R-05, R-07, R-11, R-15, R-17). Decisiones: `decisiones/parte-2.md`. Epígrafe (notas de Richter: los contadores que se callan junto al material Z): del epigrafista.
 
 ## Objetivo
-La Custodia actúa en el cuerpo de Lucía: el allanamiento le quita el laboratorio, el lote y la protección del Centro, y un hombre de guantes le agarra la muñeca para quitarle la astilla y termina ausente con ella, viendo lo mismo. Lucía, sin institución, encuentra en una nota de su padre la hipótesis del campo y decide irse a medirla donde la Anomalía es más honda que en Bariloche.
+La Custodia actúa en el cuerpo de Lucía: el allanamiento le quita el laboratorio, el lote y la protección del Centro, y un hombre de guantes le agarra la muñeca para quitarle la astilla y termina ausente con ella, viendo lo mismo. Lucía, sin institución, miente por primera vez ante la ley, lee por fin la nota de su padre que guardaba sin leer desde 2004, y con su hipótesis del campo decide irse a medirla donde la Anomalía es más honda que en Bariloche.
 
 ## POV
 Lucía Etchart; mayo de 2026.
 
 ## Ubicación y fecha
 - **Escena 1.** El laboratorio del grupo y el hall del pabellón, Centro Atómico Bariloche; miércoles 13 de mayo, de las 09:30 a las 13:00. **Hace de amenaza:** el lugar de su método se vuelve escena de un procedimiento; "lugar prohibido" desde la suspensión (`lugares.md` §1).
-- **Escena 2.** Su casa de Melipal; jueves 14, de las 17:00 a la noche. **Hace de espejo:** la casa con el cronómetro de su padre en la mesa de luz; la nota de Raúl estaba ahí desde 2004.
+- **Escena 2.** Su casa de Melipal; jueves 14, de las 17:00 a la noche. **Hace de espejo:** la casa con el cronómetro de su padre en la mesa de luz; la nota de Raúl está doblada en el forro de la tapa del estuche desde 2004, y Lucía lo sabe: la ve cada vez que le da cuerda y nunca la desdobló entera.
 - **Escena 3.** El estacionamiento descubierto de un supermercado de Bariloche; viernes 15, hacia las 19:00, ya de noche (puesta a las 18:38). **Hace de trampa:** un lugar público y vacío a la vez, iluminado a medias, con carros sueltos.
 - **Escena 4.** La cabaña de Villa Los Coihues; sábado 16, de las 07:00 a las 08:30, antes de salir a la ruta.
 - **Paleta usada:** Centro: el Geiger calibrado con su etiqueta en manos del perito; el dosímetro de solapa; los pasillos de linóleo y los termos (`lugares.md` §1). Melipal: la madera que cruje con el frío, la estufa, el lago en la ventana. El estacionamiento es nuevo y no tiene paleta en la biblia: carros, luces de sodio, el asfalto con escarcha.
 
 ## Extensión objetivo
 **Extensión objetivo**: 5.000 palabras
-- Escena 1 (el allanamiento): 1.600.
-- Escena 2 (las servilletas y la nota): 1.400.
+- Escena 1 (el allanamiento): 1.700.
+- Escena 2 (las servilletas y la nota): 1.300.
 - Escena 3 (la muñeca): 1.300.
 - Escena 4 (la decisión): 700.
 
 ## Escenas
 
 ### Escena 1 — El allanamiento (miércoles 13)
-- **Objetivo de Lucía:** que no le quiten el trabajo, y que nadie le encuentre la astilla, que lleva en el bolsillo interior de la campera, en el pañuelo de Javier, junto al pendrive con el registro de la sesión de las 03:12 (las fotos del manuscrito alemán del lote, de cap-01, están en su teléfono). El allanamiento no la revisa a ella: se lleva el lote, con lo que queda del fragmento de S-114.
-- **Conflicto:** policías federales y un perito con orden de un juez federal de Bariloche, sobre denuncia de la CNEA, por "manipulación de datos y material sensible". El acta cita dos sesiones con su usuario: la del miércoles 22 de abril a las 3:12 y la del viernes 8 de mayo a las 22:40, con "muestra no inventariada". El lote pasa a depósito judicial; el perito barre las cajas con un Geiger: fondo normal. Kreimer llega y la "defiende" delante del comisario; nombra los fondos que la Fundación Pfister ofrece al Centro "después de este papelón". Le notifican la suspensión. En el hall, la tele: Ismael Cejas defiende a "la física que nos dio la razón".
+- **Objetivo de Lucía:** que no le quiten el trabajo, y que nadie le encuentre la astilla, que lleva en el bolsillo interior de la campera, en el pañuelo de Javier, junto al pendrive con el registro de la sesión de las 03:12 (las fotos del manuscrito alemán del lote, de cap-01, están en su teléfono). La orden es sobre el lugar, no sobre su persona: el allanamiento no la revisa a ella; se lleva el lote, con lo que queda del fragmento de S-114.
+- **Conflicto:** policías federales y un perito con orden de un juez federal de Bariloche, sobre denuncia de la CNEA, por "manipulación de datos y material sensible". El acta cita dos sesiones con su usuario: la del miércoles 22 de abril a las 3:12 y la del viernes 8 de mayo a las 22:40, con "muestra no inventariada". El comisario lee esa línea y le pregunta dónde está la muestra. Lucía, con la campera cerrada: que era de un particular y se la devolvió; el nombre no lo da. El comisario lo anota en el acta y no la revisa (la orden es sobre el lugar). El lote pasa a depósito judicial; el perito barre las cajas con un Geiger: fondo normal. Kreimer llega y la "defiende" delante del comisario; nombra los fondos que la Fundación Pfister ofrece al Centro "después de este papelón". Le notifican la suspensión, con la obligación de fijar domicilio y presentarse cuando la citen; no le prohíben salir de la ciudad (una línea del papel, que ella lee dos veces). En el hall, la tele: Ismael Cejas defiende a "la física que nos dio la razón".
 - **Resultado:** *no, y además.* Pierde el laboratorio, el lote y la protección del Centro; y la defensa de Ismael la termina de hundir delante de sus colegas.
-- **La decisión:** callar la astilla ante la orden de un juez (no la declara; no la nombra; no se saca la campera). Y una segunda, más chica: lee en el acta la lista de cajas del lote, ve que H-41 no está, y da vuelta la hoja sin preguntar. **Costo:** queda del otro lado de la ley que ella siempre respetó; y vuelve a elegir no hacer la cuenta de Kreimer. **Pregunta moral:** callar para proteger al testigo (la astilla) y callar para proteger al maestro: la misma boca cerrada, dos lealtades, una de ellas cómplice.
+- **La decisión:** mentir sobre la astilla ante la orden de un juez ("se la devolví a su dueño"; no da el nombre; no se saca la campera). Es la primera mentira de Lucía ante la ley. Y una segunda, más chica: lee en el acta la lista de cajas del lote, ve que H-41 no está, y da vuelta la hoja sin preguntar. **Costo:** queda del otro lado de la ley que ella siempre respetó, con su mentira firmada en un acta; y vuelve a elegir no hacer la cuenta de Kreimer. **Pregunta moral:** mentir para proteger al testigo (la astilla) y callar para proteger al maestro: la misma boca, dos lealtades, una de ellas cómplice.
 
 ### Escena 2 — Las servilletas (jueves 14)
 - **Objetivo de Lucía:** entender por qué la astilla costó lo que costó, con los únicos datos que le quedan (la planilla de la cabaña).
-- **Conflicto:** en el umbral, una olla de Susana, todavía tibia, sin nota ni llamada. Gastón llega sin avisar con un vino y un mapa en el teléfono; quiere que ella deje de culparlo de la filtración, y para eso le explica lo que ella necesita (la Anomalía en servilletas: la mancha que camina al oeste, que se ahonda, los dos lóbulos, la isolínea "de treinta y dos mil", Mar del Plata más adentro que Bariloche). Ella toma los datos y no le da lo que él vino a buscar. Él se defiende con un dato: la sesión de la computadora compartida del miércoles 29 a las 15:20 ("estaba abierto cuando me senté; lo cerré"), y ella no le contesta. Él se ofende en serio, la única vez del libro, y se va. Sola, abre el estuche del cronómetro de su padre para darle cuerda y encuentra, en el forro de la tapa, la ficha de Raúl que guardó en 2004 sin leerla nunca entera: horas, fechas, y al pie: "en Constituyentes, la mitad".
+- **Conflicto:** en el umbral, una olla de Susana, todavía tibia, sin nota ni llamada. Gastón llega sin avisar con un vino y un mapa en el teléfono; quiere que ella deje de culparlo de la filtración, y para eso le explica lo que ella necesita (la Anomalía en servilletas: la mancha que camina al oeste, que se ahonda, los dos lóbulos, la isolínea "de treinta y dos mil", Mar del Plata más adentro que Bariloche, con el número de campo de cada punto de la costa escrito al lado, de memoria). Ella toma los datos y no le da lo que él vino a buscar. Él se defiende con un dato: la sesión de la computadora compartida del miércoles 29 a las 15:20 ("estaba abierto cuando me senté; lo cerré"), y ella no le contesta. Él se ofende en serio, la única vez del libro, y se va. Sola, abre el estuche del cronómetro de su padre para darle cuerda, como todas las noches desde 2004; en el forro de la tapa está, doblada, la ficha de Raúl que ella guardó ahí y nunca quiso leer entera. Esta noche, con las servilletas de Gastón sobre la mesa (el campo cambia de un lugar a otro), la saca y la lee: horas, fechas, y al pie: "en Constituyentes, la mitad".
 - **Resultado:** *sí, pero.* Tiene una hipótesis (el costo depende del lugar, y el lugar es el campo), pero perdió al único amigo que le quedaba en el Centro.
-- **La decisión:** no pedirle perdón a Gastón ni decirle que sabe que no fue él. **Costo:** el amigo. **Pregunta moral:** sostener una acusación que sabe falsa para no tener que mirar la verdadera; lealtad a Kreimer pagada con Gastón.
+- **La decisión:** no pedirle perdón a Gastón ni decirle que sabe que no fue él; y, sola, leer la nota de su padre que evitó veintidós años. **Costo:** el amigo; y empezar a deberle una idea a Raúl. **Pregunta moral:** sostener una acusación que sabe falsa para no tener que mirar la verdadera (lealtad a Kreimer pagada con Gastón); y, en la misma noche, consultar por primera vez al padre que declaró loco.
 
 ### Escena 3 — La muñeca (viernes 15)
 - **Objetivo de Lucía:** cargar el baúl y volver a Melipal sin que nadie la toque.
@@ -44,18 +44,18 @@ Lucía Etchart; mayo de 2026.
 
 ### Escena 4 — La decisión (sábado 16). Escena de reacción.
 - **Objetivo de Lucía:** decidir qué hacer con lo que tiene: una astilla, una planilla, una regla nueva, la nota de su padre y nadie.
-- **Conflicto:** Pedro la esperó despierto en la cabaña (le escribió a la noche: "estoy bien", nada más); tiene que volver a Mar del Plata para el domingo de su padre; ella no tiene laboratorio. Le cuenta el estacionamiento con la cifra primero ("veinticuatro minutos, los dos") y el miedo después, o nunca. Le describe al hombre por las manos: guantes de cuero, y uno que se sacó con los dientes; le muestra el guante (Pedro lo va a reconocer en cap-23).
+- **Conflicto:** Pedro la esperó despierto en la cabaña (le escribió a la noche: "estoy bien", nada más); tiene que volver a Mar del Plata para el domingo de su padre; ella no tiene laboratorio. Le cuenta el estacionamiento con la cifra primero ("veinticuatro minutos, los dos") y el miedo después, o nunca. Le describe al hombre por las manos: guantes de cuero, y uno que se sacó con los dientes; le muestra el guante, y Pedro lo mira un rato largo, el cuero gastado en la palma, antes de devolvérselo (P-079: lo recuerda en cap-23, frente a otros guantes de cuero).
 - **Resultado:** *sí, pero.* Tiene un plan y un chofer, pero el plan es irse de su ciudad y probar la hipótesis de un padre al que declaró loco.
 - **La decisión (gancho):** ir a Mar del Plata, donde el campo es más hondo que acá, a medir si la astilla cuesta menos; Pedro maneja. Se lleva el Geiger portátil del grupo que quedó en su baúl, con su fuente de verificación. **Costo:** irse de la causa que le abrieron, de su madre, de su casa; y empezar a creerle a Raúl. **Pregunta moral:** hacerse cargo de lo que su padre vio, todavía por la vía de la medición.
 
 ## Beats
 1. **Escena 1.** Golpes en la puerta del laboratorio; la orden; el comisario lee "manipulación de datos y material sensible". Lucía se cierra la campera.
-2. El perito barre las cajas del lote con el Geiger: fondo normal; anota. En el acta, las sesiones del 22 de abril a las 3:12 y del 8 de mayo a las 22:40. Lucía lee la lista de cajas: H-41 no figura. Da vuelta la hoja.
+2. El perito barre las cajas del lote con el Geiger: fondo normal; anota. En el acta, las sesiones del 22 de abril a las 3:12 y del 8 de mayo a las 22:40, "muestra no inventariada". El comisario: "¿Y la muestra?" "Era de un particular. Se la devolví." No da el nombre; el comisario lo anota. Lucía lee la lista de cajas: H-41 no figura. Da vuelta la hoja.
 3. Kreimer llega con facturas que nadie come; la "defiende" delante del comisario; nombra los fondos de la Fundación Pfister. Ella le agradece.
-4. La suspensión, por escrito. En la tele del hall, Ismael: "la física que nos dio la razón". Dos colegas apagan la tele sin mirarla.
+4. La suspensión, por escrito: fijar domicilio, presentarse cuando la citen. En la tele del hall, Ismael: "la física que nos dio la razón". Dos colegas apagan la tele sin mirarla.
 5. **Escena 2.** La olla de Susana en el umbral, tibia. Lucía no llama.
 6. Gastón y las servilletas: la mancha que camina, los dos lóbulos, la línea "de treinta y dos mil", que "la dibujamos nosotros". Mar del Plata más adentro que Bariloche. Él le pide que deje de culparlo; ella calla; él se ofende en serio y se va.
-7. El estuche del cronómetro; la ficha de Raúl, horas y fechas de 1997, y "en Constituyentes, la mitad". Lucía la copia a la planilla.
+7. El estuche del cronómetro, para darle cuerda; el papel doblado en el forro, que está ahí desde 2004. Esta vez lo desdobla. La ficha de Raúl, horas y fechas de 1997, y "en Constituyentes, la mitad". Lucía la copia a la planilla, con su letra al lado de la de él.
 8. **Escena 3.** El hombre de guantes en la góndola, después junto al auto. "Se procede a recuperar el elemento." Ella aprieta la astilla en el bolsillo.
 9. Él se saca el guante con los dientes y le agarra la muñeca desnuda. Ella pide que la mano deje de tirar; la mano queda quieta y agarrada. Él no puede retirarla ni seguir tirando. Se miran. Ella se quiebra y suelta.
 10. **La ausencia compartida** (un instante adentro): una muchacha rapada, de frente esta vez, en un cuarto frío con nieve sucia en una ventana alta, dice nombres y números. Vuelven a la vez: 24 minutos cada uno, el cronómetro de ella y el reloj del supermercado. "¿Quién es la femenina?" Él huye. El guante en el asfalto.
@@ -84,7 +84,8 @@ De Gastón, en la escena 2: las servilletas, la Anomalía que "se corre al oeste
 No tiene.
 
 ## Promesas que siembra
-- **P-027** (siembra) Ibarra no vuelve a tocar el objeto: el guante que se saca con los dientes, la única vez que se le ve la mano; el guante en el asfalto.
+- **P-027** (siembra) Ibarra no vuelve a sacarse los guantes: el guante que se saca con los dientes, la única vez que se le ve la mano; el guante en el asfalto.
+- **P-079** (siembra) El guante de Ibarra: Lucía lo guarda y se lo muestra a Pedro. Pago pedido a cap-23 (Pedro, frente a los guantes de cuero del portón, piensa en este guante sin nombrar a nadie); eco en cap-34.
 - **P-028** (siembra) La cadena al soltar: los dos entran juntos y ven lo mismo, 24 minutos cada uno.
 - **P-035** (siembra) Dos lóbulos; el africano se ahonda: la servilleta de Gastón.
 - **P-053** (siembra) Caroline y su abuelo: la Fundación Pfister, por boca de Kreimer.
@@ -119,7 +120,7 @@ El lector aprende que hay un poder del Estado detrás de la persecución (un jue
 ## Exposición
 - **NECESARIO 1:** la Anomalía es una mancha que camina y se ahonda, y Mar del Plata está más adentro que Bariloche. **Vía:** discusión (Gastón quiere algo a cambio), con objetos (servilletas).
 - **NECESARIO 2:** quien está tocando piel con piel al que suelta entra en la ausencia y ve lo mismo. **Vía:** conflicto (la muñeca) y documento propio (el ticket con la regla anotada).
-- **NECESARIO 3:** Raúl sospechaba que el costo cambiaba con el lugar. **Vía:** hallazgo (la ficha en el estuche), un fragmento de una línea.
+- **NECESARIO 3:** Raúl sospechaba que el costo cambiaba con el lugar. **Vía:** documento que ella decide leer (la ficha en el estuche), un fragmento de una línea.
 - **TEXTURA:** el texto del acta (una línea de jerga judicial); la isolínea "la dibujamos nosotros".
 
 ## Reglas del objeto en juego
@@ -128,8 +129,8 @@ El lector aprende que hay un poder del Estado detrás de la persecución (un jue
 - **R10.** En una cadena de dos, pagan parecido: 24 minutos cada uno.
 - **R7.** Ninguno de los dos pidió ver: ven lo que el testigo tiene en primer plano (la muchacha).
 - **R18.** La astilla alcanza lo que está pegado a ella: la mano que agarra la muñeca de quien la tiene.
-- **R8** (hipótesis, no regla): la ficha de Raúl y el mapa de Gastón. Lucía no la prueba todavía. No se usa un imán.
-- **No resuelve nada:** la quietud de la mano no la salva; la salva el terror de Ibarra después de la ausencia.
+- **R8** (hipótesis, no regla): la ficha de Raúl y el mapa de Gastón, con los números de campo de la costa. Lucía no la prueba todavía. No se usa un imán.
+- **Resuelve por primera vez un conflicto** (Primera Ley cumplida: R5 se mostró en cap-00 y cap-08 y se probó en cap-09): la mano de Ibarra deja de tirar y él no puede sacar la astilla. Lo que termina el ataque, después, es el terror de Ibarra al volver de la ausencia.
 
 ## Apertura
 **En acción:** golpes en la puerta del laboratorio y el comisario que lee la orden mientras el perito ya entra con un Geiger. (Cap-09 abrió en documento.) **Contrapunto del epígrafe:** en el epígrafe los contadores de Richter se callan junto al material Z; acá el Geiger del perito da fondo normal sobre todas las cajas, y eso no la salva: la radiación no es lo que buscan.
@@ -139,7 +140,8 @@ El lector aprende que hay un poder del Estado detrás de la persecución (un jue
 
 ## Necesidades de investigación
 1. **Allanamiento federal sobre denuncia de la CNEA:** qué fuerza lo ejecuta en Bariloche, quién lee la orden, cómo es un acta de allanamiento, si incluye registros informáticos (sesiones de un equipo), si alcanza el cuerpo y la ropa de la investigadora o solo el lugar.
-2. **Suspensión de una investigadora de la CNEA** mientras dura una causa: cómo se notifica, si le prohíbe salir de la ciudad.
+2. **Suspensión de una investigadora de la CNEA** mientras dura una causa: cómo se notifica; la ficha supone que no le prohíbe salir de la ciudad (solo fijar domicilio y presentarse cuando la citen). Si el dossier dice lo contrario, el viaje de cap-10 a cap-15 es una falta y hay que avisar al arquitecto.
+7. **Una muestra citada en un acta que la investigada dice haber devuelto a un particular:** si el comisario puede revisarla en el acto con una orden sobre el lugar, o solo anotar la respuesta.
 3. **Depósito judicial de material de un laboratorio nuclear:** dónde se guarda en Bariloche.
 4. **Geiger portátil de un grupo de análisis de superficies del CAB y su fuente de verificación** (cesio-137 en cantidad exenta, o la que corresponda): si existe, cómo se guarda, si una investigadora puede tenerlo en el baúl de su auto (para cap-12; ver `decisiones/parte-2.md`).
 5. **Estacionamiento de supermercado en Bariloche** a las siete de la tarde de un viernes de mayo: luz, gente, cámaras.

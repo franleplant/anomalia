@@ -26,7 +26,7 @@ Lucía Etchart, 45 años; mayo de 2026. Un solo punto de vista; cortes de escena
 
 ### Escena 1 — El café (7 de mayo)
 - **Objetivo de Lucía:** decidir si el hombre del sobre es un loco o una fuente, sin tocar nada y sin que la vean demasiado con él.
-- **Conflicto:** Pedro no le entrega la astilla para que se la lleve: la pone sobre la mesa en el pañuelo de su padre y no la suelta del todo; ella desconfía de la Armada por oficio y por herencia ("un marino"); en la mesa de al lado la reconocen; él le cuenta, como quien da un dato de servicio, que su padre no la quiso tocar y dijo "Nicht ansehen", y a ella le da risa.
+- **Conflicto:** Pedro no le entrega la astilla para que se la lleve: la pone sobre la mesa en el pañuelo de su padre y no la suelta del todo; ella desconfía de la Armada por oficio y por herencia ("un marino"); en la mesa de al lado la reconocen; él le cuenta, como quien da un dato de servicio, que su padre no la quiso tocar: la tapó con la punta del pañuelo, puso la mano encima y dijo "Nicht ansehen"; a ella le da risa.
 - **Resultado:** *sí, pero.* Acepta medirla, pero con él presente, de noche y fuera de todo protocolo.
 - **La decisión:** medir la astilla en el Centro sin ingresarla al inventario, sin pedir la segunda persona que pide siempre y sin decírselo a la revisión de la CNEA. **Costo:** su propia regla, y la única protección que le queda mientras la revisan. **Pregunta moral:** calla ante su institución para proteger algo que todavía no sabe qué es; es el primer silencio de Lucía en la Parte que no es contra su padre.
 
@@ -50,7 +50,7 @@ Lucía Etchart, 45 años; mayo de 2026. Un solo punto de vista; cortes de escena
 
 ## Beats
 1. **Escena 1.** "Un marino." Lucía lo dice mirando la astilla envuelta en el pañuelo de Javier, sobre la mesa del café; no la toca. Pedro le corrige al mozo hacia dónde da la ventana ("esa da al nornoreste").
-2. Pedro le cuenta Los Tilos en dos frases de parte: su padre puso la mano abierta sobre la caja, no tocó la astilla y dijo "Nicht ansehen". Lucía se ríe. Por la ventana, entre turistas y una chocolatería, una pick-up estacionada de culata (un detalle entre otros; nadie lo comenta).
+2. Pedro le cuenta Los Tilos en dos frases de parte: su padre tapó la astilla con la punta del pañuelo, puso la mano encima sin tocarla y dijo "Nicht ansehen". Lucía se ríe. Por la ventana, entre turistas y una chocolatería, una pick-up estacionada de culata (un detalle entre otros; nadie lo comenta).
 3. Lucía pone las condiciones (guantes, temperatura, nada de manos) y él pone la suya: la astilla no se queda sin él. Acuerdan la noche del viernes, cuando la sala está libre.
 4. **Escena 2.** Viernes al atardecer, en la vereda de Mitre: el auto de Kreimer pasa despacio; Kreimer sonríe; ella lo saluda con la mano. En el auto, no lo llama.
 5. Bustillo, mojones pintados: "Yo ya estuve acá, de uniforme." Ella no pregunta; él no sigue.
@@ -59,14 +59,14 @@ Lucía Etchart, 45 años; mayo de 2026. Un solo punto de vista; cortes de escena
 8. Mano desnuda sobre la astilla, la astilla sobre la mesa. Quiere que el número se quede quieto y quiere saber qué es. La vibración sorda se corta bajo su palma; las turbomoleculares siguen zumbando; el número se queda quieto; la lapicera que temblaba sobre su cuaderno desde abril (cap-01) se queda quieta. Pedro, en la puerta, ve que el vaso de agua de la mesa no tiembla. Ella suelta.
 9. **La ausencia** (adentro dura un instante; no más de 200 palabras): una playa de noche, botes, una caja larga, manos de muchacho en agua negra; al fondo, una muchacha rapada que dice nombres; y la sensación de que algo, sin ojos, la está leyendo a ella.
 10. **Escena 4.** Vuelve de golpe: el cronómetro de su padre dice 2 h 47 min; boca seca; el cuello mojado; Pedro de pie, a un metro, con el termo en la mano: "No la pude despertar." Ella anota la hora en el margen, como hace siempre.
-11. Le pregunta qué dijo mientras estaba ida (nada: estuvo quieta, con los ojos abiertos, sin parpadear). Le describe lo que vio. Pedro saca el teléfono y le muestra la foto del recibo: "San Antonio Este, julio del 45. Esas manos son de mi viejo."
+11. Le pregunta qué dijo mientras estaba ida (nada: estuvo quieta, con los ojos abiertos, sin parpadear). Le describe lo que vio. Pedro saca el teléfono y le muestra la foto del recibo: "San Antonio Este, julio del 45. Esto es lo del recibo." Reconoce el lugar (los botes, la caja larga, la fecha), no las manos: las manos de su padre son de cap-09.
 12. Decide no informar a nadie y medir otra vez mañana, sobre ella, con protocolo, lejos del Centro. Gancho: la playa que vio es la de 1945, y ella no podía saberlo.
 
 ## Emoción
 - **Beats 1 a 3:** fastidio y desconfianza, con una curiosidad que ella no se permite. Lo carga cap-05 (la filtración: cualquiera que le escribe es un loco o un periodista) y cap-07 ("Zubiría" en la foto del recibo).
 - **Beat 4:** una incomodidad sin nombre. La carga cap-05 (la cuenta de Kreimer que eligió no hacer). Subtexto: el saludo automático es lo que ella decidió ser con él; el lector va adelante de ella y la ve no pensar.
 - **Beats 8 a 10:** el pico: horror sereno, por omisión y por objeto cargado. El cronómetro es el de su padre; 2 h 47 min es la clase de cifra que Raúl anotaba en los márgenes. Lo carga cap-03 (Susana: "no estaba borracho las primeras noches") y cap-05 (ve venir el destino de su padre). El texto no nombra a Raúl en la escena 4 hasta que ella anota la hora: el gesto lo dice.
-- **Beat 11:** vértigo. Pedro tampoco dice lo que siente: dice "mi viejo".
+- **Beat 11:** vértigo. Pedro tampoco dice lo que siente: dice "lo del recibo", y el lector oye "mi viejo".
 - **Subtexto:** Lucía no dice "papá" en todo el capítulo. Pedro no le cuenta que en abril perdió un minuto con la astilla y lo achacó al corazón (lo cuenta en cap-09).
 
 ## Respiro
@@ -87,7 +87,7 @@ No tiene. La ausencia de la escena 3 es íntima y en un solo lugar; la escena gr
 - **P-008** (progreso) "Nicht ansehen": Pedro lo cuenta como dato; Lucía se ríe. Eco del epígrafe (el técnico alemán; Richter que se ríe).
 - **P-002** (progreso) Alguien está mirando: la pick-up de culata frente al café; Kreimer en Mitre.
 - **P-007, P-043** (progreso sin nombre) La muchacha rapada que dice nombres, al fondo de la playa.
-- **Sin ID** (siembra de RV-05, el sobre): "Yo ya estuve acá, de uniforme."
+- **P-018** (progreso previo, visibilidad 1; siembra de RV-05, el sobre): "Yo ya estuve acá, de uniforme."
 
 ## Promesas que paga
 - **P-001** El material de Huemul no es terrestre. Eco de la siembra de cap-01 (la cifra en la pantalla, por tercera vez igual): la misma cifra en la pantalla, por cuarta vez, y ahora desde una astilla que llegó en un pañuelo.
@@ -101,7 +101,7 @@ No tiene. La ausencia de la escena 3 es íntima y en un solo lugar; la escena gr
 - **RV-05, el topo**, visibilidad 1: Kreimer los ve desde un auto y sonríe.
 - **RV-05, el sobre**, visibilidad 1: "Yo ya estuve acá, de uniforme", al pasar.
 - **H-06 (Wade)**, visibilidad 1: una pick-up estacionada de culata frente al café (manía de Hollis); ni Lucía ni el narrador la subrayan.
-- **Pistas falsas:** PF-06 (contaminación) se desarma con el TOF-SIMS. PF-15 (lo que muestra lo pone el lugar) queda abierta: Lucía piensa que la astilla muestra "lo que pasó donde la agarraron".
+- **Pistas falsas:** PF-06 (contaminación) se desarma con el TOF-SIMS. PF-15 (lo que muestra lo pone quien lo toca o el lugar) queda abierta por su mitad del lugar: Lucía piensa que la astilla muestra "lo que pasó donde la agarraron".
 
 ## Revelación
 **RV-01, la cosa es real.** El lector aprende que la astilla de Javier y la inclusión de S-114 son el mismo material, que el objeto actúa en 2026 (la mesa deja de vibrar) y que le muestra a una mujer que no sabe nada de 1945 la playa del recibo, a cambio de casi tres horas de su vida.

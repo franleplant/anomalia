@@ -3,13 +3,13 @@
 Base: `escaleta/plan-general.md` (§2 cap-15; borde de la Parte en `biblia/final.md` §0), `biblia/revelaciones.md` (RV-02, RV-05, RV-08, RV-09; PF-01, PF-02, PF-08; §4), `biblia/personajes.md` (Facundo, Gastón, Kreimer, Susana, Nadia, Julián, Ismael, Iriarte), `biblia/facciones.md` (§1.6, Kreimer duda; §3.4; §6.2, 3-6/6), `escaleta/hilos.md` (H-03, H-04, H-07, H-08, H-09), `escaleta/relaciones.md` (R-01, R-04, R-05, R-08, R-11, R-14), `biblia/lugares.md` §2. Decisiones: `decisiones/parte-2.md`. Epígrafe (notas de Richter: la comisión; el pozo de hormigón que todos miran; "Me piden que escriba que fue un error mío. Fue un error mío."): del epigrafista.
 
 ## Objetivo
-Lucía se esconde en el ahumadero del amigo al que acusó y recupera a Gastón sin pruebas; Kreimer la cita a escondidas para aconsejarle que se rinda "como la otra vez", y ella vuelve a no preguntar. Le llega la carta de Tomás y no la contesta: cree que lo que importa está en Huemul y en el lote. La Parte cierra con una pregunta que le apunta a otro lado: un muchacho del Umbral, hermano de la mujer que le escribió, "cruzó el Umbral" con los síntomas exactos de su planilla.
+Lucía se esconde en el ahumadero del amigo al que acusó y recupera a Gastón sin pruebas; Kreimer la cita a escondidas para aconsejarle que se rinda "como la otra vez", y ella vuelve a no preguntar. Le llega la carta de Tomás y no la contesta: cree que lo que importa está en Huemul y en el lote. La Parte cierra con una pregunta que le apunta a otro lado: un muchacho del Umbral, hermano de la mujer que le reenvía el video, "cruzó el Umbral" con los síntomas exactos de su planilla, y Lucía, por primera vez desde el allanamiento, le hace a otro una pregunta de método.
 
 ## POV
 Lucía Etchart; junio de 2026.
 
 ## Ubicación y fecha
-- **Escena 1.** El ahumadero de Facundo en Colonia Suiza (el galpón, la cocina, la mesa larga); miércoles 3 de junio, de las 11:00 a la noche. Lucía volvió de la caleta el 29 de mayo, sola, con el auto de Pedro por la ruta 23; Pedro volvió a Mar del Plata con Malena, a control. El martes 2 encontró la puerta de su casa de Melipal cerrada con dos vueltas de llave; ella deja una (la marca de cap-09). No faltaba nada.
+- **Escena 1.** El ahumadero de Facundo en Colonia Suiza (el galpón, la cocina, la mesa larga); miércoles 3 de junio, de las 11:00 a la noche. Lucía volvió de la caleta el 29 de mayo, sola, con el auto de Pedro por la ruta 23, como decidieron en la guardia (cap-13); Pedro volvió a Mar del Plata con Malena, a control. El martes 2 encontró la puerta de su casa de Melipal cerrada con dos vueltas de llave; ella deja una. La leyó como Pedro le enseñó en la cabaña (cap-09): no es descuido, es la firma; quieren que sepa. No faltaba nada.
 - **Escena 2.** El auto de Kreimer, estacionado en el mirador de una curva de la ruta de circunvalación del lago Gutiérrez (lugar a elegir por el dossier; ver necesidades); jueves 4, a las 16:00, con la luz que ya se va.
 - **Escena 3.** El ahumadero: la cámara de frío, la mesa larga, el televisor de la cocina; viernes 5, de la tarde a la noche.
 - **Escena 4.** El cuarto de huéspedes del ahumadero; sábado 6, a la madrugada.
@@ -20,8 +20,8 @@ Lucía Etchart; junio de 2026.
 **Extensión objetivo**: 5.000 palabras
 - Escena 1 (el ahumadero; Gastón): 1.300.
 - Escena 2 (Kreimer): 1.400.
-- Escena 3 (la carta; el circo; el correo de Nadia): 1.400.
-- Escena 4 (el video del Umbral): 900.
+- Escena 3 (la carta; el circo): 1.300.
+- Escena 4 (el video del Umbral y la respuesta): 1.000.
 
 ## Escenas
 
@@ -39,15 +39,15 @@ Lucía Etchart; junio de 2026.
 
 ### Escena 3 — La carta (viernes 5)
 - **Objetivo de Lucía:** volver a su método: la tabla, el lote, Huemul.
-- **Conflicto:** Gastón trae del Centro un sobre que llegó a mesa de entradas: "A la física del Centro Atómico, la de la televisión. Bariloche." Atrás, un remitente con letra de imprenta: "T. Yáñez, puesto Dörr, Brazo Última Esperanza, Villa La Angostura". Adentro, fechadas el 3 de mayo, un mes antes, dos líneas de letra vieja: «Sé dónde está lo que usted busca. Venga sola.», y una posdata sobre unos relojes que se le atrasan. Le parece otra de las decenas de cartas de locos que llegaron desde la filtración (la fecha y la posdata se lo confirman); cree que lo que importa está en el lote secuestrado y bajo el hormigón de Huemul. Llama a Pedro y se la lee como "otra de un loco"; él le pide una foto, y ella le manda dos, la carta y el sobre, para que no insista. Antes de dormir abre en el teléfono las fotos del manuscrito alemán que catalogó en abril (cap-01): no puede leer la letra; el original está en el lote secuestrado. Lo que importa, piensa, está ahí y en Huemul. En el televisor de la cocina, un programa de cable sobre Hitler en la Patagonia: Iriarte, con casco, cavando cerca de Inalco con un equipo de filmación. En el teléfono, un correo de Nadia Acosta, enfermera de Rosario, preocupada por su hermano Julián, de veinte años, que está en la Comunidad del Umbral y "volvió raro" de una vigilia.
-- **Resultado:** *no, y además.* No vuelve a su método (no tiene laboratorio ni lote); y lo único que le llega es una carta de un viejo, un circo en la tele y una hermana asustada.
-- **La decisión:** no contestar la carta. **Costo:** el que el lector va a ver en la Parte Tres (Tomás espera; Pedro va solo; ella va recién después de la ronda). **Pregunta moral:** desconfiar de un testigo porque no trae pruebas, como desconfió de su padre; ella no lo ve así, y el lector sí.
+- **Conflicto:** Gastón trae del Centro un sobre que llegó a mesa de entradas: "A la física del Centro Atómico, la de la televisión. Bariloche." Atrás, un remitente con letra de imprenta: "T. Yáñez, puesto Dörr, Brazo Última Esperanza, Villa La Angostura". Adentro, fechada el 3 de mayo, un mes antes, una línea de letra vieja con pluma: «Sé dónde está lo que usted busca.»; abajo, con otra tinta, de birome: «Venga sola.»; y una posdata: «P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.» Lucía nota que la fecha es un mes vieja y que la segunda línea se agregó después. Lee la posdata, se detiene en ella (es su síntoma, escrito por un desconocido), y elige no ponerla al lado de la planilla, como elige no hacer la cuenta de Kreimer; el lector la ve elegir. Le parece otra de las decenas de cartas de locos que llegaron desde la filtración (la fecha vieja y la tinta distinta se lo confirman; el lector lo lee al revés); cree que lo que importa está en el lote secuestrado y bajo el hormigón de Huemul. Llama a Pedro y se la lee como "otra de un loco"; él le pide una foto, y ella le manda dos, la carta y el sobre, para que no insista. Antes de dormir abre en el teléfono las fotos del manuscrito alemán que catalogó en abril (cap-01): no puede leer la letra; el original está en el lote secuestrado. Lo que importa, piensa, está ahí y en Huemul. En el televisor de la cocina, un programa de cable sobre Hitler en la Patagonia: Iriarte, con casco, cavando cerca de Inalco con un equipo de filmación.
+- **Resultado:** *no, y además.* No vuelve a su método (no tiene laboratorio ni lote); y lo único que le llega es una carta de un viejo y un circo en la tele.
+- **La decisión:** no contestar la carta. **Costo:** el que el lector va a ver en la Parte Tres (Tomás espera; Pedro va solo; ella va recién después de la ronda). **Pregunta moral:** desconfiar de un testigo porque no trae pruebas, como desconfió de su padre, y después de haber visto en la posdata su propio síntoma; ella no lo ve así, y el lector sí.
 
 ### Escena 4 — Cruzó el Umbral (sábado 6)
 - **Objetivo de Lucía:** dormir.
-- **Conflicto:** a las dos de la mañana, el teléfono: Nadia le reenvía un video de Ismael Cejas. Ismael, de túnica clara, anuncia la vigilia del solsticio en el Uritorco, tres noches desde el jueves 18, y presenta a un miembro que "cruzó el Umbral": un muchacho de veinte años, Julián, que cuenta, con el vocabulario del grupo, que "subió" y que cuando volvió habían pasado horas, que tenía la boca seca, la vejiga llena, las manos heladas, los ojos que no le cerraban; que "lo leían". No dice cómo ni con quién tocó la piedra, ni qué vio (cap-17 y cap-19 guardan que la tocó solo y que vio a una muchacha rapada). Son los síntomas de su planilla, en orden. Ismael dice "la piedra de Huemul".
+- **Conflicto:** a las dos de la mañana, el teléfono: un correo de una desconocida, Nadia Acosta, enfermera de Rosario, tres líneas (su hermano Julián, de veinte años, está en la Comunidad del Umbral y "volvió raro"; "usted es la única que puede entender esto") y un video de Ismael Cejas. Ismael, de túnica clara, anuncia la vigilia del solsticio en el Uritorco, tres noches desde el jueves 18, y presenta a un miembro que "cruzó el Umbral": un muchacho de veinte años, Julián, que cuenta, con el vocabulario del grupo, que "subió" y que cuando volvió habían pasado horas, que tenía la boca seca, la vejiga llena, las manos heladas, los ojos que no le cerraban; que "lo leían". No dice cómo ni con quién tocó la piedra, ni qué vio (cap-17 y cap-19 guardan que la tocó solo y que vio a una muchacha rapada). Son los síntomas de su planilla, en orden. Ismael dice "la piedra de Huemul".
 - **Resultado:** *no, y además.* No duerme; y la piedra de Ismael, que hasta ayer era folclore, hace lo mismo que la astilla, a mil quinientos kilómetros, con un chico que no sabe cronometrar.
-- **La decisión:** no se toma en esta escena: es la pregunta. (La decisión de ir a Capilla la ve el lector en cap-17.)
+- **La decisión:** contestarle a Nadia, a las tres, con dos preguntas de método: «¿Cuánto tiempo exactamente? ¿Quién lo vio volver?» Es la primera pregunta que le hace a otro desde el allanamiento; la que sigue (ir a Capilla) la ve el lector en cap-17. **Costo:** abrirle la planilla a una desconocida y a una secta; dejar de esconderse, por escrito. **Pregunta moral:** romper su silencio por un chico que no conoce, con la herramienta que tiene: preguntar como su padre anotaba.
 
 ## Beats
 1. **Escena 1.** Lucía mete marcha atrás el auto raspado de Pedro en el galpón del ahumadero, con Facundo que le hace señas con un repasador; cierran el portón.
@@ -56,30 +56,30 @@ Lucía Etchart; junio de 2026.
 4. **Escena 2.** El mensaje desde un número que no es el de Kreimer. El mirador, el auto, las facturas que él no come, el traje que le queda grande.
 5. Le ofrece la cabaña; le aconseja rendirse "como la otra vez"; "los de la Marina", como quien habla del tiempo; "acordate de lo que te enseñé".
 6. Ella no pregunta cómo sabe. Dice que no a la cabaña. Él limpia los anteojos. Al despedirse: la llave de su casa, "por las plantas".
-7. **Escena 3.** Gastón trae el sobre de mesa de entradas. «Sé dónde está lo que usted busca. Venga sola.» Lucía lo deja sobre la mesa larga, junto a la planilla.
+7. **Escena 3.** Gastón trae el sobre de mesa de entradas (se lo dio en mano la empleada del grupo; nadie más lo abrió). «Sé dónde está lo que usted busca.» y, en otra tinta, «Venga sola.» La fecha: 3 de mayo. Lucía lo deja sobre la mesa larga, lejos de la planilla.
 8. Por teléfono, a Pedro: "otra de un loco". Él le pide una foto; ella le manda la carta y el sobre, con el remitente, para que no insista. A la noche, las fotos del manuscrito alemán del lote: la letra no se deja leer.
 9. En el televisor de la cocina, el programa de cable: Iriarte con casco cavando cerca de Inalco. Lucía mira cómo toda la cámara apunta a una casa; Facundo cambia de canal.
-10. El correo de Nadia Acosta: su hermano Julián, la Comunidad del Umbral, "volvió raro" de una vigilia.
-11. **Escena 4.** Dos de la mañana: el video que reenvía Nadia. Ismael anuncia la vigilia del solsticio; Julián cuenta que "cruzó el Umbral".
-12. Lucía pone el video al lado de su planilla y cuenta, uno por uno, los síntomas. Son los suyos. "La piedra de Huemul." Gancho.
+10. A la noche, la carta otra vez, sobre la mesa larga: la posdata de los relojes. Lucía la mira, no la acerca a la planilla. La dobla.
+11. **Escena 4.** Dos de la mañana: el correo de Nadia Acosta, tres líneas, y el video. Ismael anuncia la vigilia del solsticio; Julián cuenta que "cruzó el Umbral".
+12. Lucía pone el video al lado de su planilla y cuenta, uno por uno, los síntomas. Son los suyos. "La piedra de Huemul." A las tres contesta: «¿Cuánto tiempo exactamente? ¿Quién lo vio volver?» Gancho.
 
 ## Emoción
 - **Escena 1:** vergüenza aliviada, por acción desplazada (pelar papas con una atención excesiva; no mirar a Gastón) y por el humor de Facundo. Lo carga cap-05 (la acusación) y cap-10 (la ofensa de Gastón).
 - **Escena 2:** el pico del capítulo: una tristeza que ella no se deja sentir, por omisión (la pregunta que no hace) y por objeto cargado (las facturas que él no come; la llave "por las plantas"; la frase de "medir dos veces" dicha por él, que ella siempre creyó suya). Lo cargan cap-01, cap-05 y cap-10. El lector sabe más que Lucía sobre lo que él sabe, y la ve elegir no saberlo.
-- **Escena 3:** desdén cansado por la carta (que el lector, que conoce a Tomás, siente como un error), por ritmo: la carta se lee en dos líneas y se deja.
-- **Escena 4:** inquietud que se vuelve curiosidad científica, por percepción alterada (los síntomas, contados en orden contra la planilla).
+- **Escena 3:** desdén cansado por la carta (que el lector, que conoce a Tomás, siente como un error), por ritmo: la carta se lee en dos líneas y se deja; y un freno de medio segundo en la posdata, que el lector ve y ella decide no ver.
+- **Escena 4:** inquietud que se vuelve curiosidad científica, por percepción alterada (los síntomas, contados en orden contra la planilla), y una decisión escrita a las tres.
 - **Subtexto:** Gastón no dice que la perdonó; Lucía no le dice que sabe que no fue él; Kreimer no dice nada de lo que sabe, y ella no le pregunta nada de lo que sabe; Susana no llama, manda comida.
 
 ## Respiro
 De Facundo, en la escena 1: "Vos, pelá." La cocina como cuartel; la bolsa de papas como sentencia. Y Gastón con la manta y el lago Moreno en enero.
 
 ## Relaciones
-- **R-01:** separados. Ella le lee la carta como "otra de un loco"; él pide una foto (siembra de cap-16).
+- **R-01:** separados (lo decidieron en la guardia de cap-13). Ella le lee la carta como "otra de un loco"; él pide una foto (siembra de cap-16).
 - **R-04 Lucía y Susana:** Lucía no le dice dónde está; Susana manda comida con Facundo, que no explica cómo la encontró.
 - **R-05 Lucía y Kreimer:** los dos callan lo mismo. Él le aconseja rendirse; ella no pregunta y, por primera vez, le dice que no.
 - **R-08 Lucía y Tomás:** empieza la relación por carta: ella no le cree.
 - **R-11 Lucía y Gastón:** reconciliados a medias, sin pruebas.
-- **R-14 Lucía y Nadia (y Julián):** empieza: el correo de Nadia; el video de Julián.
+- **R-14 Lucía y Nadia (y Julián):** empieza: el correo de Nadia con el video de Julián; la respuesta de Lucía, con dos preguntas.
 
 ## Escena grande
 No tiene.
@@ -94,9 +94,11 @@ No tiene.
 - **P-020** (progreso) Hitler: el programa de cable, Iriarte cavando cerca de Inalco.
 - **P-044** (progreso) La piedra de Ismael viene de Huemul: "la piedra de Huemul", en el video.
 - **P-025** (progreso) Dónde está la galería: «Sé dónde está lo que usted busca.»
+- **P-076** (progreso) La carta llega con la fecha vieja, «Venga sola.» en otra tinta y la posdata, que Lucía lee y aparta (pago en cap-19).
 - **P-013** (progreso, sin subrayar) La vianda de Susana, que siempre lo defendió.
 - **Sin ID** (siembra del clímax, `revelaciones.md` §6): el agua del lago en el cuerpo: Lucía se mete al Moreno en enero (Gastón lo dice al pasar).
-- **Sin ID** (siembra de cap-16): la foto de la carta, en el teléfono de Pedro.
+- **Sin ID** (siembra de cap-16): la foto de la carta y del sobre, en el teléfono de Pedro. Para el escritor, sin página: Valeria sigue ese teléfono desde cap-04, así que la Custodia tiene desde el 5 de junio el remitente (ver `decisiones/parte-2.md`; la Parte Tres decide qué hace con eso).
+- **Sin ID** (siembra de cap-17): Lucía ya le escribió a Nadia: "¿Cuánto tiempo exactamente? ¿Quién lo vio volver?"
 
 ## Promesas que paga
 Ninguna.
@@ -106,6 +108,7 @@ Ninguna.
 - **RV-08 (2003)**, visibilidad 2: "como la otra vez".
 - **PF-02** (Gastón filtró): se sostiene por omisión; la reconciliación es sin pruebas.
 - **PF-08** (lo que importa está en Huemul): Lucía no contesta la carta porque cree que lo que importa está en el lote y bajo el hormigón; eco del epígrafe (el pozo que todos miran).
+- **PF-07** (los relojes son la vejez), visibilidad 2: la posdata leída y apartada; la sospecha queda para cap-19.
 - **PF-01** (Hitler): el circo de cable; Lucía entiende que la leyenda hace que todos miren una casa (grieta, no desarme).
 - **RV-02**, visibilidad 2: Julián describe los síntomas exactos de la planilla con otra pieza; "la piedra de Huemul".
 - **RV-09**, visibilidad 2: el epígrafe (la comisión, el pozo de hormigón) contra Kreimer que le pide que firme que fue un error suyo.
@@ -124,7 +127,7 @@ Nada de la historia secreta. El lector aprende que la piedra del Umbral hace lo 
 
 ## Exposición
 - **NECESARIO 1:** Kreimer le aconseja rendirse "como la otra vez" y sabe de "los de la Marina"; ella no pregunta. **Vía:** conflicto (la cita) con objeto (la llave).
-- **NECESARIO 2:** la carta de Tomás dice "Sé dónde está lo que usted busca. Venga sola." y Lucía no la contesta. **Vía:** documento (la carta, entera, son dos líneas) y conflicto (la llamada con Pedro).
+- **NECESARIO 2:** la carta de Tomás dice "Sé dónde está lo que usted busca. Venga sola." (la segunda línea, agregada después) y Lucía no la contesta. **Vía:** documento (la carta, entera, son dos líneas y una posdata) y conflicto (la llamada con Pedro).
 - **NECESARIO 3:** la piedra del Umbral produce los mismos síntomas que la astilla. **Vía:** documento en fragmentos (el video de Julián) contra la planilla.
 - **TEXTURA:** el programa de cable (una imagen: Iriarte con casco); el ahumadero (truchas colgadas, el olor en la ropa).
 
@@ -135,11 +138,11 @@ Ningún uso del objeto en página. La planilla (R2, R4) es el patrón contra el 
 **En acción:** Lucía mete marcha atrás el auto raspado de Pedro en el galpón del ahumadero mientras Facundo le hace señas con un repasador. (Cap-14 abrió en imagen quieta; cap-16, que abre la Parte Tres, abre en diálogo.) **Eco del epígrafe:** a Richter le piden que escriba que fue un error suyo y lo escribe; a Lucía, Kreimer le pide lo mismo "como la otra vez". El capítulo no lo subraya: el lector pone las dos frases juntas.
 
 ## Gancho final
-**Pregunta** (borde de Parte, `final.md` §0). El video de Ismael anuncia la vigilia del solsticio con un miembro, Julián, que "cruzó el Umbral" con los síntomas exactos que Lucía cronometra. ¿Qué es la piedra de Ismael? (Cap-14 cerró en decisión.)
+**Pregunta** (borde de Parte, `final.md` §0). El video de Ismael anuncia la vigilia del solsticio con un miembro, Julián, que "cruzó el Umbral" con los síntomas exactos que Lucía cronometra, y la última línea del capítulo es la pregunta de Lucía a Nadia: «¿Cuánto tiempo exactamente? ¿Quién lo vio volver?» Detrás, la del lector: ¿qué es la piedra de Ismael? (Cap-14 cerró en decisión.)
 
 ## Necesidades de investigación
 1. **Ruta 23 de San Antonio Oeste a Bariloche** a fines de mayo (Valcheta, Maquinchao, Jacobacci): estado, distancia, si se hace en un día; ruta alternativa por la 3 y la 22.
 2. **Un mirador sobre el lago Gutiérrez o en la circunvalación** donde se pueda estacionar un auto sin llamar la atención en junio.
-3. **Mesa de entradas del CAB:** qué hace con cartas dirigidas a "la física de la televisión" después de un escándalo (si las entregan a la persona, a seguridad o al grupo).
+3. **Mesa de entradas del CAB:** qué hace con cartas dirigidas a "la física de la televisión" después de un escándalo (la ficha supone que las pasa al grupo, que se las da en mano a Gastón; si el dossier dice que pasan por seguridad o por la dirección, avisar al arquitecto: cambia quién la ve).
 4. **Programas de cable sobre Hitler en la Patagonia:** cómo se filma una excavación para televisión cerca de un edificio histórico de Bariloche, qué permisos pide, sin nombres reales (plan §8.7). La casa Inalco no se describe por dentro.
 5. **Vigilias del solsticio en el Uritorco:** si se anuncian por video en redes; si una comunidad haría tres noches seguidas (`uritorco.md`, Oro 2, NO VERIFICADO: rasgo de un ritual sin nombre).
