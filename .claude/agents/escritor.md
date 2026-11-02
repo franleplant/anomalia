@@ -16,6 +16,7 @@ Leé `biblia/estilo.md`. Si está vacío o contiene la palabra PENDIENTE, NO esc
 - `biblia/rubrica.md`: cómo te van a juzgar.
 - `biblia/personajes.md` (voces y arcos) y `biblia/glosario.md` (grafía de nombres).
 - La ficha `escaleta/<carpeta>/ID.md` y el dossier `dossiers/ID.md`.
+- `escaleta/estado-hilos.md`: dónde está realmente cada hilo, facción y arco, y la sección "Para el próximo capítulo". Si contradice la ficha, manda el estado de hilos en los hechos y la ficha en los beats; si no se pueden conciliar, reportalo como problema.
 - `.trabajo/contexto-previo-ID.md` (resúmenes de los capítulos anteriores; lo genera el orquestador) y el texto canónico del capítulo anterior en orden de lectura.
 - Lo que cada personaje sabe antes de este capítulo: `quien-sabe-que.md`, solo las filas de capítulos anteriores.
 - Los informes del guardián sobre la ficha, si existen.

@@ -139,8 +139,9 @@ Principio: en esta fase **solo se arreglan bloqueantes**. Las notas de prosa se 
 3. Extensión: si `v1` tiene menos del 80 % del objetivo, el escritor completa (Edit sobre una copia) antes de seguir.
 4. En paralelo: revisor-tipografia, revisor-muletillas, continuidad; guardian-sistema solo si la ficha tiene "Reglas del objeto en juego" o el texto usa el objeto; investigador (hechos) solo si el capítulo usa HECHOS del dossier.
 5. Si hay bloqueantes: `libro.py nueva-version ID` y escritor, modo 2, solo sobre bloqueantes y CORREGIR. Revisores mecánicos de nuevo. Máximo dos vueltas.
-6. La última versión → `capitulos/ID.md`. Continuidad modo 2 (resumen, quién-sabe-qué, cronología, glosario). Contador de promesas (con frase ancla). Editor-estilo en modo lecciones.
-7. `libro.py tablero`, `estado.md`, commit.
+6. La última versión → `capitulos/ID.md`. En paralelo: continuidad modo 2 (resumen, quién-sabe-qué, cronología, glosario); contador de promesas (con frase ancla); editor-estilo en modo lecciones; **cronista** (`escaleta/estado-hilos.md`).
+7. Si el cronista marca deriva ROMPE o AJUSTA: el arquitecto decide si se corrige el capítulo (revisión dirigida) o se actualizan el plan y las fichas futuras, y lo registra en `decisiones.md`.
+8. `libro.py tablero`, `estado.md`, commit.
 
 **Al cierre de cada Parte:**
 1. Epigrafista → `epigrafes/parte-N.md` y `parte-N-pistas.md`; revisores mecánicos y editor-editorial sobre los epígrafes; contador pasa las pistas al ledger.
@@ -181,7 +182,7 @@ Con el libro entero en borrador. Las lecturas de libro completo se hacen **en re
 5. **Juez a ciegas**: `libro.py juicio ID vMejor vNueva` → dos jueces (uno por ronda, orden invertido, en paralelo) → `libro.py veredicto`. Los pasajes nuevos entran solo si ganan en las dos rondas; el resultado puede ser una versión ensamblada.
 6. Si hubo mejora, el panel lee la nueva mejor versión y da notas para la vuelta siguiente. Máximo tres vueltas. **Meseta**: si el veredicto deja la versión anterior, se corta.
 7. Bloqueantes pendientes: una revisión extra solo para ellos, sin juez.
-8. La mejor versión vuelve a `capitulos/ID.md`. Continuidad modo 2 si cambió información. `libro.py siembras`.
+8. La mejor versión vuelve a `capitulos/ID.md`. Continuidad modo 2 si cambió información; cronista si cambió trama. `libro.py siembras`.
 9. Tablero, commit: `Beta ID (vX, mín t/l/e)`.
 
 Al terminar cada Parte: epígrafes por lector-literario y editor-editorial, revisión si hace falta; `repeticiones`.
@@ -207,6 +208,7 @@ Al terminar cada Parte: epígrafes por lector-literario y editor-editorial, revi
 - **Las herramientas deciden lo verificable**: qué existe, qué falta, cuál versión ganó, cuánto cambió. Antes de cada paso, `libro.py inventario ID`; no confíes en tu memoria de la conversación.
 - **Paralelizar lo independiente**: investigación por temas, críticas del diseño, fichas por Parte, revisiones de un mismo borrador, dossiers adelantados, las dos rondas del juez. Nunca dos agentes editando el mismo archivo a la vez.
 - **Secuencial lo dependiente**: la prosa de un capítulo necesita el capítulo anterior cerrado.
+- **El escritor también lee `escaleta/estado-hilos.md`** antes de cada capítulo: es el estado real de la trama, que puede diferir del plan.
 - **Brief completo**: cada agente recibe qué archivo trabajar, qué versión, en qué modo y dónde escribir. Los agentes no tienen memoria entre llamadas.
 - **Respuestas cortas**: los agentes responden en cinco líneas como máximo; el detalle está en sus archivos. No los leas enteros si no hace falta: leé las líneas de veredicto.
 - **Una sesión por fase** (y por Parte en las Fases 3 y 5). Cada sesión arranca limpia desde los archivos.

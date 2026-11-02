@@ -212,6 +212,10 @@ async function capituloBorrador(id, fase) {
     () => rol('contador-promesas', `Capítulo ${id}, texto canónico \`capitulos/${id}.md\`. Completá la columna ancla de las promesas que siembra.`, { phase: fase, label: `ledger ${id}` }),
     () => rol('editor-estilo', `Modo lecciones para ${id}: notas en \`borradores/${carpeta}/${id}-v*-*.md\`.`, { phase: fase, label: `lecciones ${id}` }),
   ])
+  const deriva = await rol('cronista', `Capítulo cerrado: \`capitulos/${id}.md\`. Actualizá \`escaleta/estado-hilos.md\`. En "bloqueantes" devolvé la cantidad de derivas ROMPE más AJUSTA.`, { phase: fase, schema: S_BLOQ, label: `cronista ${id}` })
+  if (deriva && deriva.bloqueantes > 0) {
+    await rol('arquitecto', `El cronista marcó deriva después de ${id} (\`escaleta/estado-hilos.md\`, sección Deriva). Para cada ROMPE o AJUSTA decidí: actualizar plan y fichas futuras, o anotar en \`informes/correcciones-pendientes.md\` el cambio que necesita \`capitulos/${id}.md\` (se aplica en la beta). Registrá las decisiones.`, { phase: fase, label: `arquitecto deriva ${id}` })
+  }
   await libro('tablero', fase)
   await commit(`Borrador ${id} (v${v})`, `Fase 3, ${A.parte}. Cerrado ${id}. Sigue el capítulo siguiente de la Parte.`, fase)
 }
@@ -269,7 +273,10 @@ async function capituloBeta(id, notasIniciales, completo, fase) {
   const bloq = await especialistas(id, carpeta, mejor, fase, ['continuidad'])
   if (bloq > 0) mejor = await revisionDirigida(id, carpeta, mejor, `Solo los BLOQUEANTES de \`-continuidad\` de v${mejor}.`, fase)
   await sh(`cp borradores/${carpeta}/${id}-v${mejor}.md capitulos/${id}.md`, fase, `canónico ${id}`)
-  await rol('continuidad', `Modo 2 sobre \`capitulos/${id}.md\` (corregí solo las filas de este capítulo si cambió información).`, { phase: fase, label: `memoria ${id}` })
+  await parallel([
+    () => rol('continuidad', `Modo 2 sobre \`capitulos/${id}.md\` (corregí solo las filas de este capítulo si cambió información).`, { phase: fase, label: `memoria ${id}` }),
+    () => rol('cronista', `Capítulo revisado en la beta: \`capitulos/${id}.md\`. Si cambió la trama, actualizá \`escaleta/estado-hilos.md\`; si no, no toques nada.`, { phase: fase, label: `cronista ${id}` }),
+  ])
   const s = await libro('siembras', fase)
   if (!/^0 siembras perdidas/m.test(s)) log(`${id}: siembras perdidas:\n${s}`)
   await libro('tablero', fase)

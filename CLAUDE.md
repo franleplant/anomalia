@@ -34,6 +34,7 @@ La revisión mecánica de la prosa la hacen agentes baratos (`revisor-tipografia
 | `capitulos/ID.md` | texto canónico (orquestador) |
 | `resumenes/ID.md`, `quien-sabe-que.md`, `biblia/{cronologia,glosario}.md` | continuidad |
 | `ledger.md` | contador-promesas |
+| `escaleta/estado-hilos.md` | cronista |
 | `epigrafes/parte-N.md`, `epigrafes/parte-N-pistas.md` | epigrafista |
 | `informes/*.md` | orquestador, editor-estructural, abogado-del-diablo, investigador |
 | `.trabajo/` (no versionado) | contexto previo y juicios a ciegas |
