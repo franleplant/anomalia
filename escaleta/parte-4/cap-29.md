@@ -1,0 +1,128 @@
+# cap-29
+
+Parte Cuatro, Vuelco. Base: `escaleta/plan-general.md` (§2, cap-29; §5, R14 y R16; "Siembras del clímax sin ID"), `biblia/revelaciones.md` (RV-08), `biblia/sistema.md` (R2, R5, R10, R14, R16, R17, R18; §6, el ensayo y la planilla), `biblia/historia-secreta.md` (HS-16), `biblia/personajes.md` (Lucía, Susana), `escaleta/relaciones.md` (R-01, R-04, R-07), `escaleta/hilos.md` (H-01, H-04, H-09). Decisiones de esta ficha: `decisiones/parte-4.md`. Epígrafe (Dalldorf, 7 de julio, de vuelta a bordo: el muchacho argentino que sostuvo la caja en la ola y le sostuvo la mirada con el farol): en `epigrafes/parte-4.md`.
+
+## Objetivo
+Lucía cierra la regla de la vigilia (no es el lugar, es el uso), prueba con cronómetro el relevo que va a salvar la playa, y le cuenta a Pedro lo que hizo en 2003 mientras él sostiene una taza en el aire. Esa noche devuelve los cuadernos de su padre y su madre le dice que en 2003 entendió. Al cierre, la Custodia empieza a subir el núcleo.
+
+## POV
+Lucía Etchart, 45 años, 2026.
+
+## Ubicación y fecha
+- **Escenas 1 y 2.** La casa de Lucía en Melipal, Bariloche: la cocina y la mesa; martes 14 y jueves 16 de julio, la semana del temporal. **Qué hace el lugar:** de laboratorio y de confesionario. La casa de madera que cruje con el frío es el único lugar donde ella mide sin permiso de nadie. Paleta (`lugares.md` §2): la madera que cruje con el frío; la estufa; el lago en la ventana, gris y con espuma. Clima (HECHO): lluvia fuerte, ráfagas de hasta 69 km/h, nieve intermitente el 14, nieve y lluvia el 15 y el 16, mínimas de 0 y −1 °C.
+- **Escena 3.** El garaje de la casa de Susana, Bariloche; jueves 16 a la noche. **Qué hace el lugar:** de archivo familiar: donde estaban los cuadernos y de donde los robaron (cap-12). Paleta: el garaje con las cajas de Raúl, la lamparita, la olla que Susana trae sin que nadie la pida.
+- **Coda.** La casa de Melipal; viernes 17, cerca de la medianoche.
+
+## Extensión objetivo
+**Extensión objetivo**: 5.000 palabras
+- Escena 1 (la planilla; Pedro llega con el croquis): 1.400.
+- Escena 2 (el ensayo; 2003): 2.200.
+- Escena 3 (el garaje de Susana): 1.100.
+- Coda (el llamado de Tomás): 300.
+
+## Escenas
+
+**Escena 1. Dieciséis minutos.** Martes 14, mañana a noche.
+- Objetivo de Lucía: saber por qué la astilla le cobra menos que en mayo, en el mismo lugar.
+- Conflicto: el temporal corta la luz dos veces; la planilla dice algo que contradice lo que ella creía (que el campo lo explicaba todo); está sola, sin nadie que la cuide durante la ausencia del péndulo. A la noche llega Pedro desde el juzgado, empapado, con una fecha y un croquis, y entre ellos sigue la ruptura.
+- Resultado: **sí, pero**. Unos dieciséis minutos, contra veinticinco en mayo: no es el lugar, es el uso (R16 cerrada). Pero lo que trae Pedro le pone fecha a todo: miércoles 22 la Custodia saca el núcleo; jueves 23 a las diez llega la jueza.
+- Decisión de Lucía: le abre la puerta a Pedro y, sin hablar de lo de la cámara de frío, le pide el croquis y lo estudia en la mesa como estudia un espectro; después le propone el ensayo: si la segunda mano pide antes de que suelte la primera, la quietud no se corta (lo anotó sin entenderlo en la caleta, cap-13). Costo: ponerse a trabajar con él antes de haber hablado. Pregunta moral: ella sabe que, si la cosa termina en el agua, alguien va a tener que sostener; medirlo es empezar a hacerse cargo.
+
+**Escena 2. La taza.** Jueves 16, tarde, con nieve y lluvia.
+- Objetivo de Lucía: probar el relevo con cronómetro. Objetivo que esconde: decirle a Pedro 2003 antes de que el relevo los vuelva a juntar.
+- Conflicto: el reloj; cada segundo que ella tarda en tocar le cuesta tiempo a Pedro; la vergüenza; Pedro sostiene y no puede contestar sin riesgo de cortar su atención.
+- Resultado: **sí, pero**. La taza no cae (el relevo funciona); pero ella lo dijo a las apuradas, con la mano a punto de tocar, y él queda ausente con lo que oyó.
+- Decisión de Lucía: dice "antes de tocar te tengo que decir una cosa" y la dice entera con el cronómetro corriendo; después apoya los dedos y pide. Costo: ser vista por el único que podía no perdonarla, sin darle tiempo a contestar. Pregunta moral: el silencio sobre 2003 la sostuvo veintitrés años; romperlo mientras el otro paga es el precio exacto.
+
+**Escena 3 (reacción). El garaje.** Jueves 16, noche.
+- Objetivo de Lucía: devolver los cuadernos de su padre a donde estaban.
+- Conflicto: Susana termina las frases de los demás y ofrece comida en lugar de hablar; Lucía no sabe cómo decir que los tuvo diez días sin devolverlos; Susana tiene un secreto propio.
+- Resultado: **sí** (el único sí limpio del capítulo): Susana le dice que los leyó en 2003 y entendió, y que no se lo dijo para no partirla.
+- Decisión de Lucía (cierra la cadena que empezó con 2003 dicho a Pedro): le dice a su madre lo que siente de 2003, en una frase, y se queda a comer. Costo: la distancia educada, que era una protección. Pregunta moral: las dos callaron para cuidarse; deciden dejar de hacerlo.
+
+## Beats
+1. **Apertura en imagen quieta.** El péndulo de un kilo colgado del marco de la puerta de la cocina, detenido en el borde de su arco, inclinado, con el hilo tenso hacia un lado; la astilla sobre la mesa en el pañuelo de Javier, bajo la mano desnuda de Lucía; el cronómetro de su padre corriendo; la lluvia en diagonal contra el vidrio. Un minuto exacto. Lucía suelta.
+2. Vuelve: la estufa más baja, el cronómetro dice unos dieciséis minutos. En la planilla: mayo, veinticinco, acá mismo. Lucía tacha una hipótesis (el campo no se movió en dos meses) y escribe al margen: no es el lugar, es el uso. Agrega a la planilla una columna que ya llevaba en lápiz desde mayo: cuánto aguanta una mano.
+3. Noche: Pedro llega desde el aeropuerto, empapado, con el pecho apretado y un sobre de papel madera. No hablan de la cámara de frío. Él le dice el miércoles 22, el jueves 23 a las diez, la consigna en el portón. Pone sobre la mesa la copia del procedimiento de 1953. Lucía lo lee como un espectro: las tres cargas en el túnel, las flechas de la ladera sobre la playa. Mira el lago por la ventana: "¿A cuánto está?" Pedro: "Cinco grados." Ella: "En enero nado a doce."
+4. Lucía le propone el ensayo y le explica por qué solo dos manos y no una cadena: en la ronda pagó la séptima parte porque eran veinticuatro; lo hace en voz alta con los números de Capilla (Lucía, unas dos horas y media; los demás, de treinta a cuarenta y cinco minutos; en total, unas quince horas), y lo que eso quiere decir para cualquier cosa grande: sola, un pedido así mata; repartido, se paga. Pedro escucha sin anotar.
+5. Jueves. Lucía dobla un repasador en el piso, debajo del borde de la mesa. Llena una taza de café hasta el borde y la apoya con medio fondo afuera. Pedro apoya las yemas sobre la astilla, que está parada contra el costado de la taza; Lucía empuja la taza con un dedo; la taza se va, inclinada, y se queda quieta en el aire más allá del borde, el café ladeado y sin derramarse. Lucía aprieta el cronómetro.
+6. "Antes de tocar te tengo que decir una cosa." Lo dice en menos de un minuto y medio, de pie, mirando la taza: 2003, alumna, Kreimer director de su tesis, la comisión de la CNEA, que declaró que los cuadernos de su padre mostraban confusión y que lo había visto beber de noche, que su declaración cerró el caso, que él murió al año siguiente sin volver a hablarle de física. La taza no se mueve. Pedro tampoco: sigue queriendo lo mismo (hablar no corta la atención; R2).
+7. Lucía apoya dos dedos en la astilla, junto a los de él, y pide la misma quietud. "Soltá." Pedro levanta la mano. La taza no cae (R14, el relevo). Pedro queda ausente, de pie, los ojos abiertos, la mano en el aire a un palmo de la astilla. Lucía mira que no la tenga encima (R17).
+8. Lucía sostiene sola en la cocina, con lo que acaba de decir. Le habla a Pedro ausente: le dice que tiene la campera mal abrochada, que el café era el último del paquete, que el rumbo de la ventana es noroeste aunque él diga otra cosa. (Respiro.) A los dos minutos suelta; la taza cae sobre el repasador y el café se lo come la tela.
+9. Lucía vuelve unos veinte minutos después: Pedro ya volvió, levantó la taza, la lavó y está haciendo otro café con la yerba de ella porque no hay más. No hablan de 2003. Ella anota los dos tiempos en la planilla: él, quince; ella, veinte; la taza, cero centímetros.
+10. Esa noche, el garaje de Susana: Lucía deja sobre la mesa de trabajo de Raúl los cuadernos que trajo de Dina Huapi. Susana trae una olla. Lucía: "Los tuve diez días." Susana: "Los leí en 2003. Enteros." Que entendió que Raúl había visto algo, y que no se lo dijo para no partirla. Lucía dice una frase sobre 2003 (la que el escritor elija; no un discurso). Susana le sirve. Se queda a comer.
+11. Viernes 17, cerca de la medianoche: suena el teléfono. Tomás, desde la casa del vecino, en voz baja, tratándola de usted.
+12. **Gancho (dato).** "Hay luces en el Brazo, señora. Arriba, en la ladera. No hay ruido de máquina." La Custodia está subiendo el núcleo por el túnel, a mano.
+
+## Emoción
+- **Beats 5 a 8:** suspenso físico (la taza) y vergüenza contra reloj; después, ternura absurda (ella le habla a un ausente de la campera mal abrochada). Carga: el auto en la barranca de cap-13 (el cambio de manos que ella anotó sin entender); "Era mi papá. Estaba sobrio." de cap-19; la copia de 2003 dada vuelta en cap-26.
+- **Beat 10:** alivio que duele: lo que las separó lo sabían las dos. Carga: "¿Comiste?" (cap-19), "tu padre" y nunca "Raúl" (cap-03), el robo (cap-12).
+- **Beat 12:** frío. El reloj de la Parte arranca. Carga: el croquis del beat 3.
+- **Medios** (`estilo.md` 3.6): el ritmo (la confesión en frases sin aire, con el cronómetro); la acción desplazada (Lucía habla de la campera); el objeto cargado (la taza ladeada; el repasador que se come el café; los cuadernos sobre la mesa de Raúl).
+- **Subtexto:** Pedro no dice "te perdono" y ella no lo pide; él hace café con lo que hay. Susana no dice "tu padre tenía razón"; sirve.
+
+## Respiro
+Lucía le habla a Pedro ausente, con la taza en el aire, de su campera mal abrochada y del rumbo de la ventana; y al volver, Pedro hace café con la yerba de ella porque el café se lo comió el repasador. Es de los dos.
+
+## Relaciones
+- **R-01 (Lucía y Pedro):** de ruptura a **reconciliación**, un perdón cruzado sin pedirlo: ella dice 2003 mientras él sostiene; él hace café.
+- **R-04 (Lucía y Susana):** **reconciliación**: los cuadernos devueltos; Susana los leyó en 2003 y entendió.
+- **R-07 (Lucía y Raúl):** le dice 2003 a otro, con el cronómetro de él corriendo.
+
+## Escena grande
+Ninguna (el ensayo es la siembra de la escena grande de caps. 32 a 34, no una escena grande).
+
+## Promesas que siembra
+Ninguna nueva. Progreso y siembras sin ID:
+- **P-026** (la clausura de tres cargas): Lucía lee el croquis: las tres cargas en el túnel y las flechas de la ladera sobre la playa.
+- **P-067** (la jueza y el reconocimiento del jueves 23 a las diez): Pedro se lo dice; ella lo anota en la planilla.
+- **P-040** (el corazón de Pedro): llega con el pecho apretado.
+- **P-034** (la fuerza depende de la Anomalía) queda separada de la vigilia en la planilla.
+- Siembra sin ID (`revelaciones.md` §6): el agua del lago en el cuerpo: "¿A cuánto está?" "Cinco grados." "En enero nado a doce."
+- Siembra sin ID: la planilla mide cuánto aguanta una mano (la columna).
+- Siembra sin ID: la cuenta del reparto en la cadena, en voz alta (la segunda vez, después de cap-19).
+
+## Promesas que paga
+- **P-038** (dos pedidos a la vez; cada uno paga lo suyo): él quince minutos, ella veinte, anotados por separado.
+- **P-066** (el relevo): la taza no cae en el cambio de manos.
+- **P-058** (los cuadernos robados de Raúl), en su destino: vuelven a la mesa de Raúl en el garaje.
+
+## Pistas
+- **RV-08:** se revela.
+- **PF-11** (Pedro se sacrifica): Pedro ausente de pie con la mano en el aire, y su pecho apretado al llegar (vis. 1).
+- **PF-08** (lo que importa está bajo el hormigón): no se toca acá; su segundo desarme, con las notas de Richter, es de cap-31 (ver `decisiones/parte-4.md`).
+
+## Revelación
+El lector aprende que en 2003, alumna de licenciatura y con Kreimer como director de tesis, Lucía declaró ante una comisión interna de la CNEA que los cuadernos de su padre mostraban confusión y que lo había visto beber de noche, y que su declaración cerró el caso; y que Susana leyó esos cuadernos en 2003 y entendió. Pieza de `biblia/historia-secreta.md` que el escritor lee: **HS-16**, solo el párrafo "2003-2004".
+
+## Recordatorios
+- **Susana** (en escena por última vez en cap-03; después, por teléfono): termina las frases de los demás, "tu padre", la olla.
+- **La astilla de Javier en su pañuelo** (en uso por última vez en la planilla de Capilla, cap-19): sobre la mesa de la cocina.
+- **El cronómetro de Raúl:** una sola vez por escena, cuando mide.
+
+## Exposición
+1. **NECESARIO:** la planilla en Bariloche da unos dieciséis minutos, menos que en mayo en el mismo lugar: el costo baja con el uso. Vía: hallazgo (la cifra en la planilla, contra la de mayo).
+2. **NECESARIO:** el relevo: si la segunda mano pide antes de que la primera suelte, lo quieto sigue quieto, y cada uno paga su tramo. Vía: objeto (la taza), con cronómetro.
+3. **NECESARIO:** lo que hizo Lucía en 2003. Vía: confesión en conflicto (contra el reloj de lo que paga Pedro).
+- TEXTURA: la temperatura del lago; la cuenta del reparto de Capilla (un párrafo corto, en voz de Lucía, cortado por una pregunta de Pedro).
+
+## Reglas del objeto en juego
+- **R16 (vigilia):** se cierra: no es el lugar, es el uso (dieciséis minutos contra veinticinco).
+- **R14 y el relevo:** probado con cronómetro: la taza no se mueve en el cambio de manos; cada uno paga lo suyo (él unos quince minutos, ella unos veinte; `sistema.md` §6).
+- **R2:** hablar no corta la atención del que sostiene si sigue queriendo lo mismo: Lucía habla, Pedro sostiene, la taza no se mueve.
+- **R5 y R18:** con una astilla, la quietud alcanza lo que la astilla toca y lo que eso contiene: la taza apoyada contra la astilla y el café adentro. Lo quieto queda fijo respecto del piso.
+- **R17:** al soltar, nadie deja la mano encima (Lucía lo controla).
+- **R10:** la cuenta del reparto en voz alta (sin cadena en escena).
+- Lo que el lector ya sabe de estas reglas antes del ensayo: R5 y R18 desde cap-13 y cap-22; el cambio de manos sin explicación desde cap-13; R10 desde cap-17 y cap-19. Nada se resuelve en la trama con el ensayo: es prueba.
+
+## Apertura
+**En imagen quieta:** el péndulo detenido en el borde de su arco, inclinado, con la lluvia en diagonal en el vidrio. **Hace eco del epígrafe:** el epígrafe es un muchacho que sostuvo una caja en una ola y le sostuvo la mirada a un extraño; la apertura es una mujer que sostiene un kilo para medir cuánto cuesta sostener.
+
+## Gancho final
+**Dato:** Tomás llama: luces en la ladera del Brazo, de noche, sin ruido de máquina; la Custodia sube el núcleo a mano. (Cap-28 cerró en decisión; cap-30 cierra en peligro.)
+
+## Necesidades de investigación
+1. **El temporal del 13 al 17 de julio de 2026 en Bariloche** (HECHO en `lugares.md`): cortes de luz, vuelos demorados, estado de la ruta del aeropuerto el martes 14.
+2. **Temperatura del Nahuel Huapi en julio y en enero** cerca de la costa de Melipal (para la frase; sin decimales).
+3. **Una taza de café llena, inclinada unos treinta grados:** cuánto se derrama si cae desde la altura de una mesa sobre un repasador doblado (para que la imagen sea exacta).
+4. **Comisiones internas de la CNEA en 2003** que revisaban apelaciones de investigadores (forma, quiénes declaraban), solo para que la frase de Lucía no tenga un nombre institucional falso.

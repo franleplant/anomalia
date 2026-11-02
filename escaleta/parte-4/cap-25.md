@@ -1,0 +1,120 @@
+# cap-25
+
+Parte Cuatro, Vuelco. Base: `escaleta/plan-general.md` (§2, cap-25), `biblia/revelaciones.md` (RV-05, PF-02), `biblia/historia-secreta.md` (HS-16, HS-17), `biblia/personajes.md` (Lucía, Pedro, Kreimer, Dekker), `escaleta/relaciones.md` (R-01, R-05, R-13), `escaleta/hilos.md` (H-02, H-03, H-06, H-10). Decisiones de esta ficha: `decisiones/parte-4.md`. Epígrafe (Dalldorf, pasado el ecuador: lo que dijo el Doktor antes de tirarse al agua): en `epigrafes/parte-4.md`.
+
+## Objetivo
+Pedro le cuenta a Lucía el sobre de 1997 y dice el apellido Kreimer; Lucía deja de callar lo que sabía desde mayo y hace en voz alta, delante de él, la cuenta que eligió no hacer. Se rompe la amistad, y Lucía sale sola hacia la casa de Kreimer.
+
+## POV
+Lucía Etchart, 45 años, 2026.
+
+## Ubicación y fecha
+Ahumadero de Facundo, Colonia Suiza (Bariloche); lunes 6 de julio de 2026, de las 08:00 a las 13:30. Coda: la ruta de la costa del lago hacia Dina Huapi.
+- **Qué hace el lugar:** de escondite que se vuelve encierro. El único cuarto con puerta es la cámara de frío: ahí se dice lo que no se puede decir delante de Facundo y de Gastón, a dos grados, entre truchas colgadas.
+- **Paleta** (`lugares.md` §2): el desvío de ripio y el humo del ahumadero visto desde la ventana; la cámara de frío; las truchas colgadas. (La mesa larga y el olor en la ropa quedan para cap-26.) Clima: mañana de helada, cielo limpio, sol bajo; el cerro López con nieve.
+
+## Extensión objetivo
+**Extensión objetivo**: 4.500 palabras
+- Escena 1 (Dekker en el auto): 1.200.
+- Escena 2 (la cámara de frío): 2.800.
+- Escena 3 (reacción: la ruta): 500.
+
+## Escenas
+
+**Escena 1. El auto con el motor apagado.** Ventana del ahumadero y el patio de ripio, temprano.
+- Objetivo de Lucía: saber si puede usar a Dekker sin que Dekker la use a ella.
+- Conflicto: Dekker desertó el domingo con el protocolo de Pfister porque ella le escribió (cap-23); es un empleado de Wade, con dos teléfonos que Wade puede seguir, y la noche anterior no durmió; Lucía no sabe si es un desertor o un anzuelo. Él se disculpa demasiado y no quiere leerle nada en un patio.
+- Resultado: **no, y además**. Lucía no lo deja entrar; además Pedro avisó que llega con algo y quiere hablar a solas.
+- Decisión de Lucía: hace que Dekker saque las baterías de los dos teléfonos y espere en el auto, con el protocolo en las rodillas, hasta que ella decida. Costo: humilla a un hombre que se jugó por su mensaje, y lo sabe. Pregunta moral: lo necesita y no se lo dice; lo calla para protegerse.
+
+**Escena 2. La cámara de frío.** Mediodía.
+- Objetivo de Lucía: el cuaderno. Objetivo que Pedro trae: decir el sobre antes de darlo.
+- Conflicto: Pedro podría dejar el repasador en la mesa y callarse; no lo hace. Lucía quiere las hojas y no quiere oír lo que él viene a decir, y menos un apellido que ella ya sabe. La resistencia de ella no es la sorpresa: es haberlo sabido.
+- Resultado: **no, y además**. Ella no toca el cuaderno; y además descubre que la cuenta que se negó a hacer en mayo estaba entera en su cabeza.
+- Decisión de Lucía: hace la cuenta en voz alta, delante de Pedro, punto por punto, y después se va ella (no lo echa), dejando el cuaderno sobre el acero. Costo: el cuaderno, la compañía de Pedro, y la imagen que tenía de sí misma como alguien que mide antes de creer. Pregunta moral: el silencio de Lucía protegía a su maestro y a su propia carrera; romperlo delante de otro es hacerse cargo.
+
+**Escena 3 (reacción). La ruta.** En el auto de Facundo, hacia Dina Huapi.
+- Objetivo de Lucía: llegar antes de pensar.
+- Conflicto: el lago a la derecha, la estepa que empieza; la tentación de llamar a Kreimer y preguntarle (darle la oportunidad de explicarse, que es darle la oportunidad de mentir).
+- Resultado: **sí, pero** (no llama; va sola y sin plan).
+- Decisión de Lucía (cierra la escena de reacción): saca del llavero la llave que él le dio hace años para regarle las plantas y la deja en el asiento del acompañante. Va a entrar sin avisar. Costo: entrar a la casa de un hombre que la quiso como a una hija, por la puerta que él le abrió.
+
+## Beats
+1. **Apertura en imagen quieta.** Desde la ventana de la cocina del ahumadero, a las ocho: un auto alquilado con el motor apagado en el patio de ripio, escarcha en el parabrisas, y adentro un hombre con un cuaderno de tapa dura abierto sobre una carpeta gruesa, que no se mueve. Está ahí desde antes del alba.
+2. Lucía sale. Dekker se disculpa dos veces antes de decir buenos días. Desertó el domingo; trajo el protocolo entero, en alemán; reconoció a la operadora número 17 cuando leyó el mensaje de ella. No dice el nombre: "No se lo voy a leer en un estacionamiento." Lucía le pide los teléfonos, les saca las baterías ella misma y se los devuelve. "Espere acá."
+3. Gastón, con el mate, la mira volver a la cocina; Facundo pregunta "¿Y este?" "Que espere." Mensaje de Pedro desde el aeropuerto: llega al mediodía, trae algo de su padre, necesita hablar a solas antes.
+4. Pedro llega en un remís, gris, con la campera cerrada hasta arriba. No saluda a Gastón con la broma de siempre. Pide un lugar con puerta. Facundo señala la cámara de frío.
+5. La cámara: dos grados, truchas colgadas de ganchos, la mesa de acero, el ventilador. Pedro saca de adentro de la camisa un repasador de Rosa y lo deja sobre la mesa. No lo abre. "Antes de esto te tengo que decir una cosa." Lucía mira el repasador.
+6. El sobre, dicho como un parte: 1997, una orden de su jefe de entonces, un sobre cerrado, el Centro Atómico, un doctor que lo recibió en mano en la puerta de su oficina, le ofreció café, él no lo tomó, firmó una constancia de entrega, no preguntó. Qué había adentro no lo sabe; sabe, por lo que ella le contó en Villa La Angostura, lo que le pasó a Raúl Etchart esas semanas, y las fechas coinciden. El apellido del doctor: Kreimer. No pide perdón. Se queda parado del otro lado de la mesa.
+7. Lucía no grita. Hace la cuenta en voz alta, con la voz que usa para dictar valores: H-41, que él se llevó el primer día "para tramitar la disposición final"; la sesión de las 3:12 con su usuario en el espectrómetro; el borrador que solo leyó él antes de la filtración. Y la cuarta línea, la que no es un dato: "Lo sabía en mayo. Lo vi en mayo. Le eché la culpa a Gastón." Las truchas se mueven apenas con el ventilador.
+8. Lo que la quiebra es esa cuarta línea. Pedro no la consuela ni se defiende; dice solo que él tampoco preguntó. Lucía apoya las dos manos en el acero helado al lado del repasador, sin tocarlo.
+9. Sale de la cámara. No mira a Pedro. Le pide a Facundo las llaves del auto; Facundo se las da sin preguntar. Gastón la ve pasar. Dekker, en el auto, levanta la cabeza y la ve irse; se queda.
+10. **Gancho (decisión).** En la ruta de la costa, con el lago a la derecha y la estepa que empieza en Dina Huapi, Lucía separa del llavero una llave chica con una cinta verde (la de las plantas) y la pone sola en el asiento de al lado. No llama. Acelera.
+
+## Emoción
+- **Beats 6 a 8:** vergüenza más que traición. El lector sabe lo del sobre desde cap-17 y que ella sabía lo de Kreimer desde cap-05; lo que no sabía es cómo suena dicho. Carga: la escena de cap-05 en que Lucía mira la cuenta y acusa a Gastón; "como la otra vez" de cap-15; las facturas que Kreimer trae y no come.
+- **Beat 10:** decisión fría, que el lector siente como herida. Carga: la llave de las plantas que Kreimer le recordó en cap-15.
+- **Medios** (`estilo.md` 3.6): el ritmo (la cuenta en frases de dictado, cada vez más cortas); el objeto cargado (el repasador de Rosa, que nadie toca; la llave con la cinta); la percepción alterada (el zumbido del ventilador, las truchas que giran apenas).
+- **Subtexto:** Pedro no pide perdón porque pedirlo sería pedirle algo. Lucía no lo acusa porque acusarlo sería olvidarse de que ella también calló. Ninguno dice "vos también"; los dos lo saben.
+
+## Respiro
+Ninguno: la ruptura lo pide. Cap-24 tuvo el caldo de Rosa y cap-26 tiene a Facundo con el pan y a Gastón con el mate. (Facundo pregunta "¿Y este?" por Dekker, pero no se escribe como respiro.)
+
+## Relaciones
+- **R-01 (Lucía y Pedro):** de "juntos otra vez, con dos secretos" a **ruptura**. Él dice el sobre; ella, delante de él, que sabía lo de Kreimer.
+- **R-05 (Lucía y Kreimer):** ella hace en voz alta la cuenta de mayo. Lo que se rompe es la ceguera elegida.
+- **R-13 (Lucía y Dekker):** dos físicos en bandos opuestos; ella lo usa y lo hace esperar; él espera.
+- **R-11 (Lucía y Gastón), de fondo:** Gastón la ve salir; "Le eché la culpa a Gastón" se dice en voz alta con Gastón del otro lado de una puerta (él no lo oye; el pago es cap-26).
+
+## Escena grande
+Ninguna.
+
+## Promesas que siembra
+Ninguna nueva. Progreso:
+- **P-052** (Dekker y el protocolo): Dekker llega con el protocolo entero y no lo lee en el patio.
+- **P-069** (la llave de las plantas): la llave con la cinta verde, separada del llavero en el asiento del acompañante.
+
+## Promesas que paga
+- **P-014** ("lo que no se mide dos veces no existe" es de Kreimer): en la cuenta, Lucía dice que la frase que ella usó en 2003 y desde entonces se la enseñó él.
+- **P-015** (Kreimer es el topo): la cuenta en voz alta.
+- **P-016** (quién filtró; pista falsa Gastón): "Le eché la culpa a Gastón." (Se termina de pagar en cap-26 con "Sabía que no eras vos".)
+- **P-018** (el sobre de 1997): Pedro lo dice, con el café y la constancia.
+- **P-073** ("Su protocolo tiene una operadora número 17. Yo la vi."): Dekker desertó por ese mensaje y espera en el auto.
+- **P-002** (alguien está mirando): la sesión de las 3:12 y el auto en la calle Mitre (cap-08) son Kreimer. (Se completa en cap-26.)
+
+## Pistas
+- **RV-05:** se revela (el sobre, para Lucía; el topo, dicho).
+- **PF-02** (Gastón filtró): se desarma en voz de Lucía.
+- **RV-08** (2003): "Lo sabía en mayo" deja ver que Lucía es alguien que calla lo que sabe de su padre y de su maestro (vis. 2); no dice qué hizo en 2003.
+- **RV-06:** Dekker sabe quién es la número 17 y no lo dice (vis. 2): el lector espera el nombre.
+- **PF-11:** nada nuevo (la guardia de cuatro pasa a cap-26; ver `decisiones/parte-4.md`).
+
+## Revelación
+Para el lector: Lucía lo sabía y lo dice; el doctor del sobre es Kreimer. No es sorpresa: es ironía dramática pagada (RV-05). Pieza de `biblia/historia-secreta.md` que el escritor lee: **HS-16**, solo los párrafos "El topo" y "El sobre" (lo que Pedro puede contar: el sobre, la constancia, lo que le pasó a Raúl después). No lee "2003-2004" (es de cap-29).
+
+## Recordatorios
+- **Dekker** (en escena por última vez en cap-19): el cuaderno de tapa dura, la lapicera de tinta, las disculpas de más.
+- **Kreimer** (en escena por última vez en cap-15): entra solo como objetos en la cuenta (H-41 bajo el brazo, las facturas que no come, la frase).
+- **Gastón y Facundo** (Gastón, mensaje en cap-22; Facundo, cap-15): Gastón con el mate; Facundo que da las llaves sin preguntar.
+- **El cronómetro de Raúl:** en el bolsillo de Lucía; no se usa hasta cap-26 (no se nombra más de una vez).
+
+## Exposición
+1. **NECESARIO:** Pedro llevó en 1997 un sobre cerrado al Centro y se lo entregó en mano a Kreimer, firmando una constancia. Vía: confesión en conflicto (Pedro lo dice y no pide perdón).
+2. **NECESARIO:** los tres datos que señalan a Kreimer: H-41, la sesión de las 3:12 con el usuario de Lucía, el borrador que solo él leyó. Vía: discusión (Lucía los dice en voz alta, en el orden en que los ignoró).
+3. **NECESARIO:** Dekker desertó con el protocolo de Pfister porque ella le escribió. Vía: hallazgo (el auto, la carpeta, las baterías).
+- TEXTURA: la temperatura de la cámara en el termómetro de la puerta; el remís desde el aeropuerto.
+
+## Reglas del objeto en juego
+Ninguna. El objeto no está en escena: el cuaderno no es el objeto y nadie lo toca. Nada se resuelve con una regla.
+
+## Apertura
+**En imagen quieta:** un auto con el motor apagado en el patio de ripio, escarcha en el parabrisas, un hombre inmóvil con un cuaderno de tapa dura sobre una carpeta. **Hace eco del epígrafe:** el epígrafe es un hombre que no aguantó lo que vio y se tiró al agua; la apertura es un hombre que leyó lo que su empresa guardaba y no se tiró a ningún lado: se sentó a esperar a que alguien lo escuche.
+
+## Gancho final
+**Decisión:** la llave de las plantas separada del llavero en el asiento del acompañante, en la ruta a Dina Huapi. (Cap-24 cerró en dato; cap-26 cierra en revelación.)
+
+## Necesidades de investigación
+1. **Cámara de frío de un ahumadero artesanal** (plan §8, punto 4): tamaño, puerta (con manija interior), temperatura, si las truchas cuelgan o van en bandejas, ruido del equipo.
+2. **Ruta de Colonia Suiza a Dina Huapi** en auto: tiempo (por la Bustillo o por la circunvalación), qué se ve del lago, dónde empieza la estepa.
+3. **Llegada al aeropuerto de Bariloche un lunes de julio** (vacaciones de invierno de Río Negro desde el 13; antes, temporada baja): remises, tiempo hasta Colonia Suiza.
+4. **Deserción de un empleado de un contratista de defensa de EE.UU.** con documentos de archivo familiar (no clasificados): qué riesgo legal corre y qué haría la empresa el primer día (para el miedo de Dekker, sin cifras).

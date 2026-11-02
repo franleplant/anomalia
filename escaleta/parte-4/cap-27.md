@@ -1,0 +1,125 @@
+# cap-27
+
+Parte Cuatro, Vuelco. Base: `escaleta/plan-general.md` (§2, cap-27), `biblia/revelaciones.md` (RV-07, PF-11), `biblia/historia-secreta.md` (HS-12, HS-13), `biblia/final.md` §5, `biblia/personajes.md` (Tomás, Olaciregui, Malena), `escaleta/relaciones.md` (R-01, R-02, R-08, R-09, R-10), `escaleta/hilos.md` (H-01, H-04, H-05, H-15). Decisiones de esta ficha: `decisiones/parte-4.md`. Epígrafe (Dalldorf: un marinero tararea dormido "una canción de negros" que el pasajero prohibió, y Dalldorf no sabe por qué se la sabe): en `epigrafes/parte-4.md`.
+
+## Objetivo
+Tomás entiende que el té de cada primer domingo de mayo cubría la inspección de la galería y que a su padre lo mataron; graba su testimonio con nombre y apellido y le dice que no a Olaciregui. Deja dicho "La próxima vez no me voy" y oye, sin preguntar nada, cuánto le cuesta a un cuerpo sostener.
+
+## POV
+Tomás Yáñez, 90 años, 2026.
+
+## Ubicación y fecha
+Hospital de Villa La Angostura, una habitación de dos camas con la otra vacía; jueves 9 de julio (feriado) y viernes 10 de julio de 2026. Tomás está internado desde el sábado 4 por la neumonía que le dejó la noche de la galería (frío y agua del 30 de junio al 1 de julio); el médico le anuncia el alta para el lunes 13, a la casa del vecino del bote, donde está la Chola.
+- **Qué hace el lugar:** de encierro y de confesionario. Tomás, que nunca salió del Brazo, está en una cama a quince kilómetros de la ladera, sin ventana al lago; por primera vez en años el reloj de su padre no se le atrasa.
+- **Paleta** (`lugares.md` §4): el hospital del pueblo (nombre: "el hospital"); las casas de veraneo abiertas y llenas por las vacaciones de julio, que se ven por la ventana con autos con cadenas; la memoria de la ceniza de 2011 (Tomás la usa para hablar de despertarse y no reconocer el lugar). Clima: frío seco, nieve en los cerros, el pueblo lleno de turistas.
+
+## Extensión objetivo
+**Extensión objetivo**: 4.500 palabras
+- Escena 1 (Malena graba; la lista; la silla): 1.700.
+- Escena 2 (el último té): 1.400.
+- Escena 3 (reacción: el agregado; la visita de Lucía y Pedro; la radio): 1.400.
+
+## Escenas
+
+**Escena 1. Del lado bueno.** Jueves 9, mañana.
+- Objetivo de Tomás: que alguien sepa lo que pasó en 1952 sin que eso le cueste la vida a nadie más.
+- Conflicto: el miedo de setenta y tres años (tiene la mano donde tendría a la gata cuando miente, y no hay gata); la cámara del teléfono de Malena; la lista que ella trae, que lo obliga a mirar algo que no quiere mirar.
+- Resultado: **sí, pero**. Graba, con nombre y apellido, 1952, Brandt, su padre esa noche; y la lista le muestra que cada primer domingo de mayo, mientras él servía el té, alguien entraba a la galería.
+- Decisión de Tomás: decir su nombre completo y el de su padre al empezar, y no pedir que lo borren después. Costo: la protección que también eran esas visitas; el pueblo va a saber. Pregunta moral: setenta y tres años de silencio comprado con miedo; hablar con nombre es dejar de ser un testigo administrable.
+
+**Escena 2. El último té.** Jueves 9, tarde.
+- Objetivo de Tomás: que el visitante se vaya sin llevarse nada.
+- Conflicto: Olaciregui llega puntual, con un regalo chico y té en saquitos; le ofrece una casa nueva en el pueblo, lejos del Brazo, a cambio de silencio; no explica nada; le recuerda, como al pasar, que su padre "conocía el lago mejor que nadie"; y le dice que él "siempre supo cuándo irse, en el 52 también": Olaciregui lo vio retroceder ante Brandt por sus propios ojos, el día de su bautismo.
+- Resultado: **no, y además**. Le dice que no; y entiende que a su padre lo mataron y que este hombre lo vio por dentro.
+- Decisión de Tomás: "No." Y después, a la frase sobre el 52: "La próxima vez no me voy." Costo: la casa, la protección, y decir en voz alta lo que más le pesa delante del único hombre que lo conoce por dentro. Pregunta moral: el silencio lo mantuvo vivo; el no es el primer acto de un testigo.
+
+**Escena 3 (reacción). El vaso.** Viernes 10, mañana y mediodía.
+- Objetivo de Tomás: completar el testimonio y que no le tengan lástima.
+- Conflicto: lo que entendió el jueves no está grabado; Lucía y Pedro llegan juntos y no se hablan; la pregunta de Pedro y la respuesta de Lucía pasan por encima de la cama.
+- Resultado: **sí, pero**. Graba el agregado sobre Anselmo; oye la cuenta y no pregunta.
+- Decisión de Tomás (cierra la escena de reacción, que empezó con la noche sin dormir del jueves): llama a Malena temprano y le pide que grabe "una cosa más": su padre no se ahogó. Después, oye a Lucía y no pregunta nada. Costo: el agregado nombra a la Custodia como asesina; no preguntar es quedarse con la cuenta solo. Pregunta moral: hablar ahora por su padre, que no tuvo testigo.
+
+## Beats
+1. **Apertura en diálogo.** "Del lado bueno, si no le molesta." Tomás le pide a Malena que lo grabe del lado izquierdo, el que no tiene el moretón del suero. Malena: "Lo estoy grabando, eh." Él se acomoda la frazada como si fuera visita.
+2. Tomás dice su nombre, la fecha de nacimiento y el nombre de su padre. Cuenta 1952 sin adornos: la lancha sin luces, el cajón, los dos alemanes, los tiros, el muchacho vivo que le pidió ayuda en un idioma que no sabía, la mano en el casco, lo último que recuerda (la mano de su padre en la muñeca), la ladera cerrada; no sabe que fue su padre el que le separó la mano del casco y no lo dice (`decisiones/prologo.md`, pedido 7). Malena no lo interrumpe; cuando él se calla, ella espera.
+3. Malena le muestra en la tableta la lista que fotografió Pedro en el archivo: nombres de custodios y fechas de bautismo. Tomás no reconoce nombres; reconoce las fechas: todas en primeros domingos de mayo. Entre ellas, 1984 (Tomás no se detiene en el año; el lector puede).
+4. Tomás se acuerda de la silla: el visitante se sentaba siempre en la que da a la ventana, de frente a la ladera; él, de espaldas, sirviendo. Un hombre que mira algo mientras le preguntan a otro si se acuerda. Lo dice en voz alta, despacio, para la grabación.
+5. Tarde. Olaciregui entra puntual, con un paquete chico (galletitas de una casa de té de Bariloche) y dos saquitos de té; pide agua caliente a la enfermera y sirve en dos vasos de plástico. Se saca los guantes para dar la mano y se los vuelve a poner. Le ofrece una casa nueva en el pueblo, "con calefacción, cerca del hospital", a cambio de nada que haya que decir. No explica nada.
+6. Olaciregui, como al pasar, mirando por la ventana: "Su padre conocía el lago mejor que nadie." Tomás entiende: un hombre que conoce el lago no se ahoga un día de lago quieto. La mano de Tomás busca la gata que no está.
+7. "No." Olaciregui baja la voz: "Usted siempre supo cuándo irse, don Tomás. En el 52 también." Tomás entiende de dónde lo sabe (el hombre lo vio por adentro). Lo mira. "La próxima vez no me voy." Olaciregui deja el vaso a medio tomar en la mesa de luz, se pone los guantes y se va.
+8. Noche: Tomás saca el reloj de bolsillo de su padre (lo único que se salvó del incendio, porque lo tenía encima la noche de la galería) y lo pone en hora con el reloj de la pared, como todas las noches. No hace falta: está en hora. Se queda mirándolo.
+9. Viernes temprano: llama a Malena desde el teléfono de la enfermería. "Grabe una cosa más." Su padre no se ahogó. Lo dice en tres frases, sin el nombre de nadie más que el del visitante.
+10. Mediodía. Lucía y Pedro llegan juntos y se paran en lados opuestos de la cama. No se hablan. Pedro, como al pasar, mirando la ventana: "¿Cuánto aguanta un hombre de sesenta y cinco con dos stents?" Lucía, sin mirarlo, saca la planilla: "Un kilo, un minuto, con la astilla: veinticinco minutos. Haga la cuenta." Tomás los oye desde la cama. No pregunta nada.
+11. Se van. En la radio del pasillo, en un micro de efemérides, un locutor dice que un día como hoy, hace ochenta y un años, un submarino alemán se rindió en Mar del Plata. Tomás no le presta atención a la radio.
+12. **Gancho (imagen).** Tomás mira el vaso de plástico de Olaciregui en la mesa de luz, con el té frío hasta la mitad y el saquito adentro.
+
+## Emoción
+- **Beats 1 y 2:** calidez y respeto: el lector ve a un hombre de noventa años elegir su perfil para decir la verdad. Carga: el té en la loza buena de cap-06 y cap-14.
+- **Beats 3 y 4:** escalofrío de relectura: las visitas de setenta y tres años eran otra cosa. Carga: "¿Se acuerda de algo, don Tomás?" (cap-14), el lago bajo (cap-21).
+- **Beats 6 y 7:** dolor contenido y una forma de valor que no se parece a la valentía: decir que no desde una cama. Carga: "No viste nada" de Anselmo (cap-00); el retroceso ante Brandt (cap-00); la cascada de cap-22, donde Lucía vio a un oficial joven tocar el casco en 1984.
+- **Beat 10:** inquietud doble: el lector cree que Pedro está midiendo su propio sacrificio (PF-11); Tomás oye la cifra. El lector no tiene que leer qué hace Tomás con ella.
+- **Medios** (`estilo.md` 3.6): la acción desplazada (la mano que busca la gata); el objeto cargado (el vaso de plástico, el reloj que no se atrasa); la omisión (Tomás no piensa en voz alta la cuenta; mira el vaso).
+- **Subtexto:** Olaciregui viene a despedirse sin decirlo; Tomás lo despide sin decirlo. Lucía y Pedro se hablan por la planilla porque no pueden hablarse.
+
+## Respiro
+Tomás le pide a Malena que lo grabe "del lado bueno" y se acomoda la frazada como si recibiera visita. Es de Tomás (y de Malena, que no se ríe).
+
+## Relaciones
+- **R-10 (Tomás y Olaciregui):** de "miedo" a **Tomás deja de tener miedo**: el último té, en vaso de plástico; el no; "La próxima vez no me voy."
+- **R-09 (Pedro y Tomás):** Tomás oye la pregunta de Pedro y la respuesta; no pregunta nada (para el lector, Tomás "sabe lo que Pedro planea").
+- **R-08 (Lucía y Tomás):** Lucía contesta con la planilla delante de él; él la oye.
+- **R-01 (Lucía y Pedro):** se hablan por la planilla.
+- **R-02 (Pedro y Malena), visto por Tomás:** Malena trabaja; Pedro la mira trabajar desde la puerta (beat 10, un renglón).
+
+## Escena grande
+Ninguna.
+
+## Promesas que siembra
+Ninguna nueva. Progreso:
+- **P-049** (la oferta de Olaciregui): la casa nueva por el silencio (siembra en cap-27; segunda oferta en cap-30; pago en cap-33).
+- **P-030** (un pedido grande en soledad mata): la cuenta de Lucía que Tomás oye.
+- **P-040** (el corazón de Pedro) y **P-039**: la pregunta de Pedro sostiene la pista falsa.
+- **P-047** (los relojes de Tomás): el reloj de Anselmo, el único que sobrevivió al incendio, en hora en el hospital lejos del Brazo.
+- **P-048** ("¿Se acuerda de algo, don Tomás?"): "La próxima vez no me voy" (el pago, "Me acuerdo de todo", es de cap-33).
+
+## Promesas que paga
+- **P-019** (el visitante anual de Tomás): las visitas cubrían la inspección de la galería y los bautismos; la silla frente a la ventana.
+- **P-017** (el muchacho del auto, releído): Tomás le dice a Malena, al pasar, que el chofer de 1996 era su padre y que no bajó del auto; ahora sabe por qué lo traían (beat 3, una línea).
+
+## Pistas
+- **RV-07:** se revela.
+- **PF-11** (Pedro se sacrifica): se sostiene en su punto más visible hasta ahora: "¿Cuánto aguanta un hombre de sesenta y cinco con dos stents?" (vis. 3).
+- **Sacrificio de Tomás (no es revelación):** "La próxima vez no me voy" es la única siembra del capítulo (vis. 2: el lector la lee como valor de viejo, no como plan).
+- **RV-10** (1984): el año 1984 en la lista de bautismos (vis. 1).
+
+## Revelación
+El lector aprende que el té del primer domingo de mayo, durante setenta y tres años, cubría la inspección anual de la galería y los bautismos de los custodios, y que a Anselmo Yáñez lo mató la Custodia en 1953. Piezas de `biblia/historia-secreta.md` que el escritor lee: **HS-12**, solo el párrafo "Anselmo Yáñez"; **HS-13**, solo los párrafos "Las visitas de mayo" y "Quién visita". No lee nada de la galería que no esté en cap-00 y cap-22.
+
+## Recordatorios
+- **Olaciregui** (en escena por última vez en cap-18; con Tomás, en cap-14): puntual, el regalo chico, los guantes que se saca para dar la mano y se vuelve a poner, el té y nunca café, la voz que baja.
+- **La Chola** (cap-23): está con el vecino del bote; Tomás pregunta por ella a Malena antes de empezar a grabar.
+- **El reloj de Anselmo** (cap-00, cap-22): lo pone en hora a la noche.
+
+## Exposición
+1. **NECESARIO:** las fechas de bautismo de la lista caen todas en primeros domingos de mayo; el visitante se sentaba de frente a la ladera. Vía: hallazgo (la lista en la tableta) y memoria en voz alta para la grabación.
+2. **NECESARIO:** a Anselmo lo mató la Custodia. Vía: conflicto (la frase de Olaciregui, que Tomás entiende sin que nadie la explique).
+3. **NECESARIO:** la regla de bolsillo: un kilo, un minuto, con la astilla, veinticinco minutos de ausencia. Vía: discusión (la pregunta de Pedro y la respuesta de Lucía con la planilla).
+- TEXTURA: la neumonía; el feriado del 9 de julio en un hospital de pueblo; la radio de efemérides.
+
+## Reglas del objeto en juego
+- **R2 y R11:** la regla de bolsillo y su consecuencia (un pedido grande cobra en proporción), dichas en una cifra; nadie la explica. Es la prueba de R11 que pide el plan (§5).
+- **R15:** el reloj de Anselmo no se atrasa en el hospital, lejos del Brazo (textura; Tomás no lo entiende; el lector que lleva la cuenta, sí).
+- El objeto no está en escena y no resuelve nada.
+
+## Apertura
+**En diálogo:** "Del lado bueno, si no le molesta." **Contrapuntea el epígrafe:** el epígrafe es un hombre que tararea dormido una canción que no sabe de dónde le viene; la apertura es un hombre despierto que va a decir, con su nombre, de dónde le viene lo que sabe.
+
+## Gancho final
+**Imagen:** el vaso de plástico con el té frío hasta la mitad y el saquito adentro, en la mesa de luz, el 10 de julio, ochenta y un años después de la rendición del U-530. (Cap-26 cerró en revelación; cap-28 cierra en decisión.)
+
+## Necesidades de investigación
+1. **Hospital de Villa La Angostura** (plan §8, punto 3): si interna a un hombre de noventa años con neumonía o lo deriva a Bariloche; habitaciones; horarios de visita; teléfono para internados.
+2. **El 9 de julio en un hospital de pueblo patagónico:** guardias de feriado.
+3. **Radio local de Villa La Angostura** con micros de efemérides (sin nombre de emisora real si no se verifica).
+4. **Distancia** del hospital del pueblo a la costa del Brazo Última Esperanza (para R15: que quede fuera de los "pocos kilómetros").
+5. **Casas de té de Bariloche** con galletitas de regalo (genéricas, sin marca real).
