@@ -16,7 +16,7 @@ Villa La Angostura; domingo 3 de mayo de 2026, primer domingo de mayo. Otoño: c
 
 **Qué hace el lugar.** De amenaza quieta y de espejo: la ladera de enfrente es la tumba de su padre (en el sentido de Tomás, no literal), de Brandt y de su propia huida; mirarla es lo que hace todas las noches, y mirarla le cobra minutos que él cree que son la muerte. El pueblo, en cambio, creció alrededor de él sin enterarse de nada.
 
-**Paleta usada** (`lugares.md` §4 y §5): en El Cruce, el pueblo de folleto (chocolate, cerveza artesanal) cerrado en otoño y el colectivo urbano que se paga en efectivo al chofer; en la casa, los relojes que corrige cada noche, la loza buena para el visitante, la estufa a leña, la Chola, el banco junto a la ventana con la ladera enfrente; de noche, el Brazo sin luces. El reloj de bolsillo de Anselmo (tapa de níquel, un tiento por cadena) en el cajón de la cómoda. La memoria de la ceniza de 2011 queda para otro capítulo.
+**Paleta usada** (`lugares.md` §4 y §5): en El Cruce, el pueblo de folleto (chocolate, cerveza artesanal) cerrado en otoño y la parada del colectivo internacional que pasa por la ruta a Chile (el de cap-14); en la casa, los relojes que corrige cada noche, la loza buena para el visitante, la estufa a leña, la Chola, el banco junto a la ventana con la ladera enfrente; de noche, el Brazo sin luces. El reloj de bolsillo de Anselmo (tapa de níquel, un tiento por cadena) en el cajón de la cómoda. La memoria de la ceniza de 2011 queda para otro capítulo.
 
 **Restricción** (`revelaciones.md` §4): el punto de vista de Tomás no nombra la boca de agua ni la cueva, ni sabe decir, en palabras, qué hay adentro de la ladera; la narración mira "la ladera de enfrente", "la tierra que se cerró". Es su silencio: el escritor lo respeta como omisión, no como misterio forzado.
 
@@ -36,13 +36,13 @@ Villa La Angostura; domingo 3 de mayo de 2026, primer domingo de mayo. Otoño: c
 
 ### Escena 2 — El té servido (de las 16:00 a la noche)
 - **Objetivo de Tomás:** recibir al visitante como lo recibió setenta y tres veces: la loza buena, el té, las masas, las dos sillas de siempre (la página no dice hacia dónde mira cada una: eso es de cap-27), y la pregunta de siempre, "¿Se acuerda de algo, don Tomás?", con la respuesta de siempre.
-- **Conflicto:** no viene nadie. A las cuatro el té está servido; a las cinco se enfría; a las seis Tomás se levanta y se queda de pie en la ventana, esperando ver llegar la visita por el camino de la costa o por el agua (unos años vino en auto, otros en lancha), y lo que tiene delante del agua es la ladera de enfrente. Mira con la atención de quien espera. Cuando vuelve en sí el té de la mesa tiene otra luz encima y el reloj de la cocina dice que pasaron once minutos que él no vivió. Cree que es la muerte que se acerca, como cree desde hace unos años (R15 sin entender). Le habla a la Chola de usted. Recuerda, sin querer, la única vez que el visitante no vino solo: 1996, un chofer joven que no bajó del auto y lo miró por el parabrisas. Piensa en la física de la tele.
+- **Conflicto:** no viene nadie. A las cuatro el té está servido; a las cinco se enfría; a las seis Tomás se levanta y se queda de pie en la ventana, esperando ver llegar la visita por el camino de la costa o por el agua (unos años vino en auto, otros en lancha), y lo que tiene delante del agua es la ladera de enfrente. Cuando piensa que, si no vienen, "va a pasar algo", la vista se le va del camino a la ladera, como todas las noches, y se queda en la tierra que se cerró, pensando en lo que el visitante viene a preguntarle cada año, sin nombrarlo. Ahí pierde los minutos. Cuando vuelve en sí el té de la mesa tiene otra luz encima y el reloj de la cocina dice que pasaron once minutos que él no vivió. Cree que el reloj saltó y lo atrasa a la hora que él siente, como hace siempre. Cree que es la muerte que se acerca, como cree desde hace unos años (R15 sin entender). Le habla a la Chola de usted. Recuerda, sin querer, la única vez que el visitante no vino solo: 1996, un chofer joven que no bajó del auto y lo miró por el parabrisas. Piensa en la física de la tele.
 - **Resultado:** no, y además. No viene el visitante, y además Tomás descubre que la ausencia del que lo vigila es peor que la vigilancia: si no vienen a preguntarle si se acuerda, es que ya no les importa lo que él se acuerde, o que va a pasar algo.
-- **La decisión:** escribe una carta a la física del Centro Atómico, en papel de carta rayado, con la letra de quien fue a la escuela en 1943. Escribe tres borradores y quema dos en la estufa. El que queda tiene una línea y una posdata: «Sé dónde está lo que usted busca.» y, abajo: «P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.» La fecha, 3 de mayo. Sin "Venga sola": ese día nadie le preguntó todavía por un marino (lo agrega en cap-14, con otra tinta). La posdata no une los relojes con la ladera: Tomás cree que es la muerte (PF-07 sigue en pie hasta cap-19). No la manda: la guarda en el cajón de la cómoda, debajo del reloj de su padre. Costo: nada todavía; es la decisión que no toma (intento fallido de Tomás en la Parte Uno). Pregunta moral: "el que ve, calla, o lo callan"; escribir es romper el silencio, guardar es volver a él.
+- **La decisión:** escribe una carta a la física del Centro Atómico, con pluma, en papel de carta rayado, con la letra de quien fue a la escuela en 1943 (cap-14 y cap-15 dependen de la pluma: "Venga sola." se agrega con birome). Escribe tres borradores y quema dos en la estufa. El que queda tiene una línea y una posdata: «Sé dónde está lo que usted busca.» y, abajo: «P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.» La fecha, 3 de mayo. Sin "Venga sola": ese día nadie le preguntó todavía por un marino (lo agrega en cap-14, con otra tinta). La posdata no une los relojes con la ladera: Tomás cree que es la muerte (PF-07 sigue en pie hasta cap-19). No la manda: la guarda en el cajón de la cómoda, debajo del reloj de su padre. Costo: nada todavía; es la decisión que no toma (intento fallido de Tomás en la Parte Uno). Pregunta moral: "el que ve, calla, o lo callan"; escribir es romper el silencio, guardar es volver a él.
 
 ### Escena 3 — La lancha (noche)
 - **Objetivo de Tomás:** corregir los relojes de la casa, como todas las noches, y acostarse.
-- **Conflicto:** pone en hora el reloj de pared, el de la cocina y el despertador; los tres atrasan otra vez lo de siempre, y más. Antes de cerrar la cortina mira el Brazo. Abajo de la ladera, sobre el agua negra, una lancha con las luces apagadas, quieta, que se adivina por el ruido de un motor chico y un reflejo que no es de nada.
+- **Conflicto:** pone en hora el reloj de pared, el de la cocina y el despertador contra la señal horaria de la radio, como todas las noches; los tres atrasan otra vez lo de siempre, y más, y los adelanta uno por uno. (Para el escritor, no para la página: los relojes no hacen nada; cada vez que Tomás vuelve de una pérdida cree que el reloj saltó y lo atrasa a la hora que él siente, y a la noche la radio lo desmiente. Por eso "se me atrasan" y por eso "Al principio pensé que eran los relojes" es exacto: el error es suyo. `sistema.md` §9: el objeto no produce efectos sin contacto.) Antes de cerrar la cortina mira el Brazo. Abajo de la ladera, sobre el agua negra, una lancha con las luces apagadas, quieta, que se adivina por el ruido de un motor chico y un reflejo que no es de nada.
 - **Resultado:** no. No se acuesta. Se queda mirando.
 - **La decisión:** apaga la luz de la cocina para que no lo vean mirar. Costo: mirar le cobra. El capítulo termina en la imagen, no en lo que él piensa.
 
@@ -51,11 +51,11 @@ Villa La Angostura; domingo 3 de mayo de 2026, primer domingo de mayo. Otoño: c
 2. **El caballero.** En la panadería de El Cruce, un extranjero alto pregunta por "casas históricas, Inalco"; la panadera se ríe; la pick-up de culata en la calle vacía.
 3. **La tele.** La física del Centro en el noticiero del fin de semana; "Huemul". Tomás paga las masas. "¿Viene la visita hoy, don Tomás?" "Si Dios quiere."
 4. **Las cuatro.** El té servido; las dos sillas; las masas en el plato. La Chola en la falda.
-5. **Las seis.** Nadie. Se levanta y espera de pie en la ventana, mirando el camino y el agua por donde llega la visita; enfrente, la ladera. Once minutos que no vivió: la luz en el té, el reloj.
+5. **Las seis.** Nadie. Se levanta y espera de pie en la ventana, mirando el camino y el agua por donde llega la visita. "Va a pasar algo": la vista se le va del camino a la ladera, a la tierra que se cerró. Once minutos que no vivió: la luz en el té, el reloj, que él atrasa a su hora.
 6. **La Chola.** Le explica a la gata, de usted, que la visita no vino, que "fíjese, no avisaron" (respiro).
 7. **El chofer de 1996.** El recuerdo: un muchacho de uniforme que no bajó del auto y lo miró por el parabrisas mientras el visitante tomaba el té.
-8. **Tres borradores.** La carta a la física. Dos a la estufa. El tercero: «Sé dónde está lo que usted busca.», la posdata de los relojes, la fecha. Al cajón, debajo del reloj de su padre.
-9. **Los relojes.** De noche, los pone en hora uno por uno; atrasan más.
+8. **Tres borradores.** La carta a la física, con pluma. Dos a la estufa. El tercero: «Sé dónde está lo que usted busca.», la posdata de los relojes, la fecha. Al cajón, debajo del reloj de su padre.
+9. **Los relojes.** De noche, con la señal horaria de la radio, los pone en hora uno por uno; atrasan más.
 10. **La lancha.** Frente a la ladera, sin luces. Tomás apaga la luz de la cocina y se queda mirando.
 
 ## Emoción
@@ -79,8 +79,8 @@ No tiene.
 ## Promesas que siembra
 - **P-017** El muchacho del auto: el chofer de 1996 que no bajó y lo miró por el parabrisas (beat 7).
 - **P-019** El visitante anual: el té en la loza buena; las dos tazas; "¿Viene la visita hoy, don Tomás?" (beats 1, 3 y 4).
-- **P-047** Los relojes atrasados: los pone en hora uno por uno y atrasan más (beat 9); la posdata de la carta.
-- **P-060** Los minutos que pierde Tomás mirando el Brazo: once minutos de pie en la ventana, esperando la visita (beat 5).
+- **P-047** Los relojes atrasados: los atrasa él al volver de cada pérdida y la radio los encuentra atrasados; los pone en hora uno por uno y atrasan más (beats 5 y 9); la posdata de la carta.
+- **P-060** Los minutos que pierde Tomás mirando el Brazo: once minutos de pie en la ventana, con la vista que se le va del camino a la ladera (beat 5).
 - **P-076** La carta de Tomás del 3 de mayo: «Sé dónde está lo que usted busca.» y la posdata «P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.», en el cajón de la cómoda, debajo del reloj de Anselmo (beat 8). Progreso en cap-14 (agrega "Venga sola." con otra tinta y la manda) y cap-15 (llega con la fecha vieja); pago en cap-19 (PF-07: Lucía subraya "Al principio pensé que eran los relojes.").
 
 ## Promesas que paga
@@ -106,11 +106,11 @@ El lector aprende que el chico del prólogo vive, frente a la ladera de 1952; qu
 - **NECESARIO 1:** todos los primeros domingos de mayo, desde hace setenta y tres años, un oficial toma el té con Tomás; este año no vino. Vía: objeto y conflicto (la loza, las dos tazas, la pregunta de la panadera, la espera).
 - **NECESARIO 2:** Tomás pierde minutos mirando la ladera y lo atribuye a la muerte que se acerca. Vía: hallazgo en el cuerpo (la luz en el té, el reloj).
 - **NECESARIO 3:** Tomás escribe a la física del Centro y no manda la carta. Vía: objeto (los tres borradores, el cajón).
-- **TEXTURA:** la casa de los folletos de Hitler en la boca de la panadera; el colectivo urbano que se paga en efectivo (si Tomás vuelve en colectivo y no con el vecino).
+- **TEXTURA:** la casa de los folletos de Hitler en la boca de la panadera; el colectivo internacional que pasa por la ruta a Chile (si Tomás vuelve en colectivo y no con el vecino).
 
 ## Reglas del objeto en juego
-- **R15, mostrada sin entender** (`sistema.md` §8: se muestra en cap-06): cerca del núcleo despierto, con el campo hondo de 2026, mirarlo con atención cobra; Tomás, a unos dos kilómetros, de pie en la ventana, pierde once minutos en blanco, sin imágenes. No toca nada; no pasa nada físico. Él cree que es la vejez (PF-07).
-- **R16, de fondo:** la mirada atenta sube la vigilia; Tomás es parte del despertar sin saberlo. No se dice.
+- **R15, mostrada sin entender** (`sistema.md` §8: se muestra en cap-06): cerca del núcleo despierto, con el campo hondo de 2026, mirarlo o pensar en él con atención cobra; Tomás, a unos dos kilómetros, de pie en la ventana, pierde once minutos en blanco, sin imágenes, cuando la vista se le va del camino a la ladera y se queda ahí, en lo que hay adentro, aunque no lo nombre. La espera del visitante no cobra nada: cobra la ladera (es la primera vez que el libro muestra R15 y tiene que cumplir sus condiciones al pie de la letra). No toca nada; no pasa nada físico. Él cree que es la vejez (PF-07).
+- **R16, de fondo y en página:** la mirada atenta a la ladera sube la vigilia; Tomás es parte del despertar sin saberlo. Se muestra (la mirada que se queda) y no se dice.
 - Ninguna regla resuelve nada.
 
 ## Apertura

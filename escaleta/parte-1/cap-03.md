@@ -36,7 +36,7 @@ Bariloche; lunes 20 a viernes 24 de abril de 2026. Otoño seco y frío; heladas;
 
 ### Escena 2 — Como los porteños en enero (miércoles 22)
 - **Objetivo de Lucía:** contarle algo a alguien sin contarle nada: necesita oír su propia voz diciendo "capas" a otro físico.
-- **Conflicto:** Gastón tiene ganas de hablar de otra cosa: su estación magnética portátil, el pronóstico geomagnético que mira como otros el del tiempo, la Anomalía del Atlántico Sur que "se corre al oeste como los porteños en enero" y que este año, dice, "ya nos tiene medio adentro". Usa la computadora de análisis del grupo, la que está en la sala del TOF-SIMS con una sola sesión abierta para todos, para bajar sus datos los miércoles a la tarde (dato visible, sin subrayar: lo va a necesitar cap-05); el estudiante del Balseiro de cap-01, el de "kelvin", hace horas en la misma sala. Lucía le habla de la muestra a medias; él lo convierte en chiste conspirativo ("material de Huemul: avisale a la tele").
+- **Conflicto:** Gastón tiene ganas de hablar de otra cosa: su estación magnética portátil, el pronóstico geomagnético que mira como otros el del tiempo, la Anomalía del Atlántico Sur que "se corre al oeste como los porteños en enero" y que este año, dice, "ya nos tiene medio adentro". Dice, al pasar, que a la tarde "baja lo de la estación en la compartida", como todos los miércoles, si el pibe de "kelvin" le deja la silla: la computadora de análisis del grupo, en la sala del TOF-SIMS, que se abre con una cuenta genérica del grupo, siempre abierta para todos (dato visible, sin subrayar, dicho por Gastón: lo va a necesitar cap-05; el estudiante del Balseiro de cap-01 hace horas en esa sala). Lucía le habla de la muestra a medias; él lo convierte en chiste conspirativo ("material de Huemul: avisale a la tele").
 - **Resultado:** no. No consigue hablar en serio; consigue reírse.
 - **La decisión:** no le cuenta qué encontró. Costo: se queda sola con la cifra un día más. Pregunta moral, chica: calla con su mejor amigo para no sonar como su padre.
 
@@ -44,7 +44,7 @@ Bariloche; lunes 20 a viernes 24 de abril de 2026. Otoño seco y frío; heladas;
 - **Objetivo de Lucía:** cumplir con la cena de los jueves con su madre y salir antes de las once.
 - **Conflicto:** Susana termina las frases de Lucía y ofrece comida como respuesta a todo. Vio en *La Sonda* la nota del lote Huemul (la de Malena, que nombra el Centro), la imprimió y la tiene sobre la mesa, y sabe que Lucía está catalogándolo. En la nota, "A. Zubiría" e "Informaciones Navales": el nombre del sello que Lucía fotografió con regla el 13 y de la caja que Kreimer hizo retirar. Lucía lo ve. No dice nada; lo registra la mano: deja el tenedor y da vuelta el papel, boca abajo, para servir el agua. Dice "tu padre" y nunca "Raúl": "Tu padre también empezó con unas muestras viejas." Habla de los cuadernos que tiene en el garaje, "en las cajas de la mudanza, con su letra, que nadie lee"; dice, al pasar, mientras sirve: "No estaba borracho las primeras noches. Eso lo sé yo." Lucía cambia de tema dos veces; la segunda, con una pregunta técnica sobre la estufa.
 - **Resultado:** no, y además. No sale antes de las once, y además se lleva a la casa la frase de su madre.
-- **La decisión:** agarra la llave del garaje que Susana le ofrece "por si querés algo", se la guarda en el bolsillo de la campera y no abre, aunque la puerta está a diez metros. Costo: lo que hay en esos cuadernos podría ser lo único que ayude a leer su cifra, y ella lo sabe; la llave se queda en su bolsillo, sin usar (cap-12 la cobra: entran al garaje sin llave y se llevan los cuadernos). Callar con un objeto en la mano. Pregunta moral: el silencio de Lucía con su madre es el que construyó su vida (2003); el lector no sabe todavía qué es, solo ve que hay algo que no se toca.
+- **La decisión:** agarra la llave del garaje que Susana le ofrece "por si querés algo", se la guarda en el bolsillo de la campera y no abre, aunque la puerta está a diez metros. Costo: lo que hay en esos cuadernos podría ser lo único que ayude a leer su cifra, y ella lo sabe; la llave se queda en su bolsillo, sin usar (pedido 21: cap-12 puede cobrarla con un gesto, cuando entran al garaje sin llave). Callar con un objeto en la mano. Pregunta moral: el silencio de Lucía con su madre es el que construyó su vida (2003); el lector no sabe todavía qué es, solo ve que hay algo que no se toca.
 
 ### Escena 4 — Las 03:12 (viernes 24) — escena de reacción
 Reacción a la cena: Lucía llega al Centro de madrugada porque no durmió.
@@ -57,7 +57,7 @@ Reacción a la cena: Lucía llega al Centro de madrugada porque no durmió.
 1. **"Medilo en otro laboratorio."** Kreimer en la puerta de la oficina, la pantalla con las capas de costado, los anteojos que limpia. En el cuaderno, "no superficial", subrayado, que ella nunca subraya. Lucía asiente.
 2. **Dónde se corta.** Lupa, bisturí, el fragmento bajo la luz. Mide dos veces dónde va el filo; cambia de lugar una vez.
 3. **Cuánto se rompe.** Un tercio, con la inclusión adentro, en un tubo rotulado con su letra; el remito con su firma y la nota técnica de dos páginas que solo dice qué medir. Se queda con el resto.
-4. **El mate.** Miércoles, Gastón, el termo, la computadora compartida del grupo con sus datos magnéticos bajando; el estudiante de "kelvin" en la otra punta de la sala. "Se corre al oeste como los porteños en enero." Lucía se ríe (respiro). No le cuenta.
+4. **El mate.** Miércoles a media mañana, la oficina de Gastón, el termo. "A la tarde bajo lo de la estación en la compartida, si el pibe de kelvin me deja la silla." "Se corre al oeste como los porteños en enero." Lucía se ríe (respiro). No le cuenta.
 5. **La mesa puesta de más.** Jueves, la casa de Susana, la estufa, la mesa puesta para tres por costumbre. Susana termina las frases.
 6. **"Tu padre también."** La nota de *La Sonda* impresa sobre la mesa, el lote, "tu padre también empezó con unas muestras viejas". En la hoja, "A. Zubiría", "Informaciones Navales": Lucía deja el tenedor y da vuelta el papel. Los cuadernos en el garaje.
 7. **"No estaba borracho las primeras noches."** Susana lo dice sirviendo. Lucía pregunta por la estufa.
@@ -103,7 +103,7 @@ Ninguna del ledger. Progreso: P-001 (la cifra, adentro de la inclusión).
 - **RV-03**: "No estaba borracho las primeras noches" (vis. 2: lo dice la madre que siempre lo defendió).
 - **RV-08**: la cena, lo que Lucía no dice (vis. 1).
 - **RV-05**, además: Lucía ve "A. Zubiría" en la nota y no lo dice (vis. 1 para la cuenta de cap-05: Kreimer hizo retirar una caja con el sello de un oficial de inteligencia).
-- **PF-02** (Gastón filtró) se prepara sin pista: Gastón baja sus datos en la computadora compartida del grupo los miércoles a la tarde, y el estudiante de "kelvin" hace horas en esa sala (vis. 1, datos de oficina).
+- **PF-02** (Gastón filtró) se prepara sin pista: Gastón dice que baja sus datos en la computadora compartida del grupo los miércoles a la tarde, y que el estudiante de "kelvin" hace horas en esa sala (vis. 1, datos de oficina).
 - Epígrafe: RV-06 (los tripulantes del U-530 que "perdieron horas"), vis. 1.
 
 ## Revelación
@@ -136,4 +136,4 @@ Pregunta: en el registro del instrumento, una sesión con el usuario de Lucía e
 4. **Magnetómetro portátil** de un geofísico: modelo genérico, qué mide, cómo baja los datos a una computadora de grupo.
 5. **Bariloche a fines de abril de 2026:** temperatura media, primeras nevadas en los cerros.
 6. **Interrogatorios de la tripulación del U-530 (1945-1946):** qué resúmenes llegaron al FBI o a la embajada y si alguno menciona horas perdidas o relojes (para el epígrafe; `u-boats.md`).
-7. **Computadora de análisis compartida:** si es verosímil que un grupo chico use una sola sesión común en la computadora de análisis junto al instrumento (cap-05 depende de eso).
+7. **Computadora de análisis compartida:** si es verosímil que un grupo chico use una cuenta genérica, siempre abierta, en la computadora de análisis junto al instrumento, mientras el software del TOF-SIMS se abre con el usuario personal de la red del Centro (cap-05 depende de eso).

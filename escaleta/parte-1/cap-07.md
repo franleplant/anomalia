@@ -30,9 +30,9 @@ De Mar del Plata a Bariloche; domingo 3 a jueves 7 de mayo de 2026.
 
 ### Escena 1 — "Nicht ansehen" (domingo 3)
 - **Objetivo de Pedro:** ver qué hace su padre con la astilla delante. Si la frase de Rosa ("el chico guardó la astilla") quiere decir algo, quiere saberlo; si no, quiere poder olvidarla.
-- **Conflicto:** trae del departamento la caja de lata entera (la que se llevó de la casa del Puerto en cap-04: los papeles de servicio atados, la foto de Amparo) para que el viejo reconozca sus cosas, y la astilla en el pañuelo. En el deck, con Rosa al lado y el cuaderno abierto, pone la caja en la mesa y desata el pañuelo arriba de la tapa. Javier mira la astilla y no la toca: agarra la punta del pañuelo con dos dedos, la tapa con la tela y apoya encima la mano abierta (el pañuelo entre la palma y la piedra), y dice "Nicht ansehen". Después, a Pedro, en castellano y en presente: "El chico guardó la astilla." Rosa anota las dos frases con la hora. Pedro lo lee como miedo a la piedra. Cuando Pedro levanta la astilla envuelta y quiere guardar la caja en el bolso, Javier saca de adentro el atado de papeles de servicio y lo aprieta contra el pecho: "Eso es mío." No lo suelta.
-- **Resultado:** sí, pero. Su padre reacciona; pero lo que dice no se entiende, y no suelta sus papeles.
-- **La decisión:** le deja la caja a su padre: Rosa guarda el atado adentro, "déjeselo, don Pedro, que así se queda tranquilo", y la caja va al ropero de la habitación de Javier. Pedro se lleva solo el recibo y la astilla en el pañuelo. Costo: deja en Los Tilos lo que el viejo no quiso soltar, sin saber por qué. Pregunta moral: obedece a su padre en lo único que el padre le pidió con las manos. (Para el escritor, no para la página: así la caja, con el manual en el atado, está en Los Tilos para cap-24; el gesto de Javier protege sus papeles de marinero, que es lo que cualquiera lee, y nadie mira el manual.)
+- **Conflicto:** trae del departamento la caja de lata entera (la que se llevó de la casa del Puerto en cap-04: los papeles de servicio atados, la foto de Amparo) para que el viejo reconozca sus cosas, y la astilla en el pañuelo. En el deck, con Rosa al lado y el cuaderno abierto, pone la caja en la mesa y desata el pañuelo arriba de la tapa. Javier mira la astilla y no la toca: agarra la punta del pañuelo con dos dedos, la tapa con la tela y apoya encima la mano abierta (el pañuelo entre la palma y la piedra), y dice "Nicht ansehen". Después le dice a Pedro, en castellano, mirándolo (dicha a él, no recordada; las mismas palabras de cap-04 y de cap-00, con el verbo en pretérito): "El chico guardó la astilla." Rosa anota las dos frases con la hora. Pedro lo lee como miedo a la piedra. Cuando Pedro levanta la astilla envuelta y quiere guardar la caja en el bolso, Javier saca de adentro la foto de Amparo a los veinte, en el muelle, y la aprieta contra el pecho: "Eso es mío." No la suelta. Nadie toca el atado de papeles.
+- **Resultado:** sí, pero. Su padre reacciona; pero lo que dice no se entiende, y no suelta la foto de su mujer.
+- **La decisión:** le deja la caja a su padre: "déjesela, don Pedro, que así se queda tranquilo"; Rosa le saca la foto de las manos despacio, la vuelve a poner en la caja, encima del atado que nadie desató, y la caja va al ropero de la habitación de Javier, para que la foto esté cerca. Pedro se lleva solo el recibo y la astilla en el pañuelo. Costo: deja en Los Tilos lo que el viejo no quiso soltar, sin saber por qué. Pregunta moral: obedece a su padre en lo único que el padre le pidió con las manos. (Para el escritor, no para la página: así la caja, con el manual en el atado, está en Los Tilos para cap-24. El gesto de Javier se apoya en la foto de su mujer, que se lee solo como duelo; el atado no se toca ni se mira, para que nada apunte al manual.)
 
 ### Escena 2 — Las llamadas (domingo 3 a la noche y lunes 4)
 - **Objetivo de Pedro:** salir para Bariloche sin que nadie lo frene.
@@ -44,7 +44,7 @@ De Mar del Plata a Bariloche; domingo 3 a jueves 7 de mayo de 2026.
 - **Objetivo de Pedro:** llegar a Bariloche en tres días cortos, parando cada dos horas, con el pulso controlado.
 - **Conflicto:** la pampa que se vuelve monte, las chacras del Alto Valle, los camiones; el martes en Neuquén duerme mal. El miércoles, saliendo de Neuquén, un sedán gris en el espejo; en El Chocón sigue ahí; en la estación de servicio de Piedra del Águila estaciona lejos y nadie se baja. Pedro mira salidas antes que caras: anota la patente en la libreta, como un parte. En Piedra del Águila decide, como oficial, que lo siguen a él y no a ella: a ella la tiene todo el país en la tele y cualquiera sabe dónde trabaja; lo que el auto no sabe es qué lleva él en el bolsillo. Por eso no le va a pedir una cita: que ella no tenga que entrar a ningún lado con él. El primer cerro con nieve. En el hotel de Bariloche, la conserje le pregunta si quiere la habitación con vista al lago y él dice "afirmativo"; ella se ríe. En el televisor de la habitación, el noticiero local muestra a Lucía saliendo del Centro Atómico entre periodistas, sin contestar nada.
 - **Resultado:** sí, pero. Llega; pero llega seguido.
-- **La decisión:** no le escribe para pedirle una cita. El correo del miércoles lleva una sola foto, la astilla sobre el pañuelo con una regla al costado (la regla la pone porque así hace su hija; un loco no pone escala), y dos líneas: el nombre del hotel (inventado, a dos cuadras de la Mitre) y "Recepción, a su nombre. Desde las 08:00." Ni explicación ni firma con grado. En el sobre, las fotos del recibo (entero y la firma), sin una línea de explicación. La astilla queda en su bolsillo. Costo: le da algo sin pedirle nada, y se queda con lo único que no se puede fotografiar. Pregunta moral: Pedro rompe el silencio de su padre ante una desconocida, pero a medias, como un oficial: entrega el documento, se guarda la prueba.
+- **La decisión:** no le escribe para pedirle una cita. El correo del miércoles lleva una sola foto, la astilla sobre el pañuelo con una regla al costado (la regla la pone como pone escala un oficial que fotografía una avería para un parte; un loco no pone escala), y dos líneas: el nombre del hotel (inventado, a dos cuadras de la Mitre) y "Recepción, a su nombre. Desde las 08:00." Ni explicación ni firma con grado. En el sobre, las fotos del recibo (entero y la firma), sin una línea de explicación. La astilla queda en su bolsillo. Costo: le da algo sin pedirle nada, y se queda con lo único que no se puede fotografiar. Pregunta moral: Pedro rompe el silencio de su padre ante una desconocida, pero a medias, como un oficial: entrega el documento, se guarda la prueba.
 
 ### Escena 4 — Zubiría (jueves 7)
 - **Objetivo de Pedro:** ver quién retira el sobre, sin ser visto.
@@ -55,8 +55,8 @@ De Mar del Plata a Bariloche; domingo 3 a jueves 7 de mayo de 2026.
 ## Beats
 1. **El pañuelo.** En el deck de Los Tilos, Pedro desata el pañuelo sobre la tapa de la caja de lata. Rosa con el cuaderno abierto y la birome verde.
 2. **La mano.** Javier mira la astilla y no la toca: la tapa con la punta del pañuelo y apoya la mano abierta sobre la tela. "Nicht ansehen."
-3. **"El chico guardó la astilla."** A Pedro, en presente. Rosa anota las dos frases con la hora.
-4. **"Eso es mío."** Pedro quiere guardar la caja; Javier aprieta el atado de papeles contra el pecho. Rosa lo guarda en la caja y la caja en el ropero de Javier. Pedro se lleva el recibo y la astilla.
+3. **"El chico guardó la astilla."** Dicha a Pedro, mirándolo, con las mismas palabras de cap-04. Rosa anota las dos frases con la hora.
+4. **"Eso es mío."** Pedro quiere guardar la caja; Javier saca la foto de Amparo y la aprieta contra el pecho. "Déjesela, don Pedro." Rosa vuelve a poner la foto en la caja y la caja en el ropero de Javier. Pedro se lleva el recibo y la astilla.
 5. **"Estás loco."** Malena, por teléfono. Pedro cuenta a medias.
 6. **Bahía Blanca.** Olaciregui llama ("lo del jueves"); Pedro le miente con el nombre del compañero, la calle, la hora. "Cuidate ese corazón."
 7. **"Negativo, doctor."** El cardiólogo; las pastillas contadas para diez días. La piedra no pasa por un escáner; la tarjeta no da para un avión.
@@ -67,7 +67,7 @@ De Mar del Plata a Bariloche; domingo 3 a jueves 7 de mayo de 2026.
 12. **La vereda.** Jueves, 08:40. Ella entra con el teléfono abierto en la foto de la regla, firma el retiro con la hora, sale, abre el sobre en el cordón. Lee 1945, "para su destrucción", "testigo". Pedro le ve la cara. Enfrente, un sedán gris estacionado.
 
 ## Emoción
-- **Beats 1 a 4:** escalofrío para el lector, que sabe lo que dijo Vogel en la rompiente (cap-00: "Nicht ansehen", los alemanes con la cara vuelta) y lo que "el chico" agarró. La mano de Javier sobre la astilla tapada es el objeto cargado: un viejo que tapa algo para que nadie lo mire. "Eso es mío" se lee como lo que es para cualquiera: un viejo que no deja que le saquen sus papeles de marinero. Subtexto: el padre le está diciendo al hijo algo que el hijo no puede oír.
+- **Beats 1 a 4:** escalofrío para el lector, que sabe lo que dijo Vogel en la rompiente (cap-00: "Nicht ansehen", los alemanes con la cara vuelta) y lo que "el chico" agarró. La mano de Javier sobre la astilla tapada es el objeto cargado: un viejo que tapa algo para que nadie lo mire. "Eso es mío" se lee como lo que es para cualquiera: un viejo que no deja que le saquen la foto de su mujer a los veinte (la foto que Pedro vio por primera vez en cap-04). Subtexto: el padre le está diciendo al hijo algo que el hijo no puede oír.
 - **Beats 5 a 7:** vergüenza tranquila: Pedro miente bien, con datos, y lo sabe. La emoción va por el ritmo (la mentira larga, con calle y hora, contra el "Andá tranquilo" corto) y por la omisión: no piensa en lo que hizo.
 - **Beats 8 y 9:** tensión que crece despacio; la libreta con la patente es acción desplazada.
 - **Beat 12:** el reconocimiento, visto de afuera. El lector sabe lo que Lucía no le dijo a nadie (el sello de H-41, la caja que se llevó Kreimer, cap-01; el nombre en la nota de su madre, cap-03); lo nuevo, para ella y para el lector, es el año y el objeto: el hombre del sello mandó destruir en 1945 un cuaderno alemán con un marinero de testigo. Pedro no sabe nada de eso, y ve en la cara de ella que el papel le dijo algo. El sedán gris al fondo es lo único que el lector ve y ellos no miran. La emoción es la de dos personas que todavía no se hablaron y ya comparten un nombre.
@@ -76,7 +76,7 @@ De Mar del Plata a Bariloche; domingo 3 a jueves 7 de mayo de 2026.
 "Afirmativo" a la conserje del hotel (beat 10), cuando le pregunta si quiere la habitación con vista al lago; ella se ríe y le dice "a la orden, capitán", y él no la corrige.
 
 ## Relaciones
-- **R-03 Pedro y Javier**, beat de cap-07: Javier ve la astilla y no la toca; la tapa con el pañuelo y la mano; "Nicht ansehen"; "Eso es mío". Estado: —.
+- **R-03 Pedro y Javier**, beat de cap-07: Javier ve la astilla y no la toca; la tapa con el pañuelo y la mano; "Nicht ansehen"; "Eso es mío", con la foto de Amparo. Estado: —.
 - **R-02 Pedro y Malena**, beat de cap-07: "Estás loco." Él viaja igual. Estado: **sospecha**.
 - **R-06 Pedro y Olaciregui**, beat de cap-07: otra llamada; Pedro le miente y viaja. Estado: **primera mentira**.
 - **R-01 Lucía y Pedro**, beat de cap-07: la foto de la astilla con regla en el correo y el sobre con el recibo; ella lee "Zubiría" en 1945; se encuentran en la vereda. Estado: **desconfianza**.
@@ -87,16 +87,16 @@ No tiene.
 
 ## Promesas que siembra
 - **P-008** "Nicht ansehen" (segunda siembra, después de cap-00): Javier tapa la astilla con el pañuelo y la mano (beat 2).
-- **P-063** El manual de señales (progreso): el atado de papeles que Javier no deja llevar, "Eso es mío", y la caja en el ropero de Javier (beat 4). El manual no se nombra.
-- Sin ID, textura: la patente del auto gris en la libreta de Pedro (beat 9) y el sedán en la vereda (beat 12). Si ninguna ficha posterior la usa, queda como textura; no es un gesto que el lector espere ver pagado.
+- **P-063** El manual de señales (progreso): la caja, con el atado sin desatar adentro, se queda en el ropero de Javier (beat 4). El manual no se nombra; el atado, una sola vez, sin que nadie lo toque.
+- **P-002** (progreso con siembra propia): la patente del sedán gris anotada en la libreta de Pedro (beat 9) y el sedán en la vereda (beat 12). La paga cap-09 ("Pedro lee la patente y la busca en su libreta").
 
 ## Promesas que paga
 Ninguna del ledger. Pago de la Parte para el lector: "Zubiría", que el lector tiene desde cap-00 y cap-01, llega por fin a Lucía (RV-01, vis. 3).
 
-Progreso: P-001, P-002 (el auto gris desde Neuquén y en la vereda), P-004 (el sello de H-41 que Lucía recuerda al leer), P-011 ("el chico guardó la astilla"), P-012 (Zubiría en el recibo de 1945, leído por Lucía), P-041 (el domingo), P-050 (la llamada).
+Progreso: P-001, P-004 (el sello de H-41 que Lucía recuerda al leer), P-011 ("el chico guardó la astilla"), P-012 (Zubiría en el recibo de 1945, leído por Lucía), P-041 (el domingo), P-050 (la llamada).
 
 ## Pistas
-- **RV-04**: "Eso es mío", los papeles de servicio que Javier no suelta, y la caja que se queda en su ropero (vis. 1: un viejo y sus papeles de marinero); "El chico guardó la astilla" (vis. 2).
+- **RV-04**: la caja que se queda en el ropero de Javier por la foto de Amparo (vis. 1: un viejo y la foto de su mujer; el atado no se mira); "El chico guardó la astilla" (vis. 2).
 - **RV-06**: "Nicht ansehen", con la astilla tapada por la mano (vis. 3: orden rara de un alemán; superstición, miedo a la piedra).
 - **RV-01**: "Zubiría" en el recibo de 1945 y en el sello de H-41 (vis. 3; dato al cierre de la Parte).
 - **PF-03** se sostiene: el recibo dice que el cuaderno se destruyó.
@@ -107,11 +107,11 @@ El lector aprende que el hombre del sello de H-41 mandó destruir en 1945 un cua
 
 ## Recordatorios
 - **Rosa y el cuaderno** (último en cap-04 por teléfono): en escena, con la birome verde.
-- **La foto de Amparo** (cap-04): dentro de la caja, sin que nadie la mire (no hace falta reactivarla).
+- **La foto de Amparo** (cap-04): vuelve en las manos de Javier, "Eso es mío"; es lo que deja la caja en Los Tilos.
 - **Kreimer y H-41** (cap-01, hace seis capítulos para Lucía): se reactivan por el nombre del sello que Lucía lee en el recibo; la narración, que es de Pedro, solo ve la cara de ella.
 
 ## Exposición
-- **NECESARIO 1:** Javier, ante la astilla, la tapa, dice "Nicht ansehen" y "El chico guardó la astilla", y no suelta sus papeles. Vía: conflicto en escena (el viejo, la mano, Rosa que anota).
+- **NECESARIO 1:** Javier, ante la astilla, la tapa, dice "Nicht ansehen" y "El chico guardó la astilla", y no suelta la foto de su mujer. Vía: conflicto en escena (el viejo, la mano, Rosa que anota).
 - **NECESARIO 2:** Pedro le miente a Olaciregui y viaja contra el cardiólogo; lo siguen desde Neuquén. Vía: conflicto (las llamadas) y hallazgo (la patente).
 - **NECESARIO 3:** la física del Centro lee en la foto del recibo que Zubiría mandó destruir en 1945 un cuaderno alemán, con un marinero de testigo. Vía: documento (el sobre abierto en la vereda) visto por Pedro.
 - **TEXTURA:** la estación de servicio de Piedra del Águila; el lago del Chocón (uno de los dos, no los dos con detalle).

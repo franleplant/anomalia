@@ -35,7 +35,7 @@ Mar del Plata; sábado 25 a lunes 27 de abril de 2026.
 
 ### Escena 2 — El domingo y la llamada (domingo 26)
 - **Objetivo de Pedro:** preguntarle a su padre por Zubiría y, si no puede, al menos no agitarlo.
-- **Conflicto:** Javier está bien ese día: come el caldo, se lleva la mano a la gorra, cuenta con los dedos en voz baja. Pedro tiene el recibo en el bolsillo interno del saco. Rosa insiste con el cuaderno: "Hay más, don Pedro", las entradas de marzo que el domingo 19 él no quiso leer:
+- **Conflicto:** Javier está bien ese día: come el caldo, se lleva la mano a la gorra, cuenta con los dedos en voz baja. Pedro tiene el recibo en el bolsillo interno del saco. Antes de que Rosa diga nada, Pedro le pide el cuaderno: "¿Qué más dijo en marzo, Rosa?", las entradas que el domingo 19 él no quiso leer. Rosa se lo da sin comentario ("Hay más, don Pedro") y él lee:
   - "Varias noches de marzo. Cuenta con los dedos en un idioma raro. No sé si son números." Rosa le señala a Javier, que está contando ahora mismo.
   - "28/3, 03:40. Hizo un ruido con la lengua, como para llamar a un caballo. Lo repitió tres veces. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo." (Rosa no puede escribir la palabra y no la escribe: la describe.) Rosa la imita mal y se ríe; Javier, en la silla, la repite bien, una vez, mirando a Rosa. Pedro no la registra.
   Pedro empieza a preguntar con un dato: "Papá, ¿te acordás de un capitán… en el sur, en el cuarenta y cinco? Un papel que firmaste de testigo." Javier deja de contar y se calla, como se calla cuando alguien le pone algo en la mano. Pedro no saca el recibo. En el auto, después, llama a Malena: le pregunta por Zubiría sin decirle por qué, con demasiados datos; ella le pregunta de dónde sacó el nombre y le dice "Pedro". De dónde le llegó a ella el dato del lote, Malena no lo dice: "de prensa del Centro". La llamada no pasa de eso.
@@ -46,9 +46,9 @@ Mar del Plata; sábado 25 a lunes 27 de abril de 2026.
 - **Objetivo de Pedro:** pedir el legajo de Zubiría por la vía correcta: la biblioteca y archivo histórico de la Base, como capitán de navío retirado, con su credencial.
 - **Conflicto:** el suboficial de la biblioteca lo trata con respeto, consulta, vuelve y dice que el legajo "no está disponible": no dice que no existe ni que está reservado; dice que no está. Los carteles del centenario en el pasillo. Pedro sale por el muro y la guardia de la entrada, saluda como saludaba, y mira la dársena vacía de lejos.
 - **Esa noche:** suena el teléfono a las 21:30. Olaciregui, "para saludar": cortés, sin apuro, pregunta por Javier ("¿cómo anda tu viejo?") y por Malena ("la nena escribe bien"), le recuerda que el jueves es el portaaviones frente a la costa y que lo van a invitar a verlo desde el Centro Naval. No nombra el legajo. Pedro tampoco. (Una línea en la cabeza de Pedro: Olaciregui es el padrino de Malena; la llevó él a la pila. Así "la nena escribe bien" se lee como lo que es.) Cuelgan. Pedro, a la ventana, entiende y no se lo dice: el pedido de la mañana llegó a Buenos Aires antes de la noche.
-- **Después** (reacción a la llamada): a las 22:40 llama Rosa, de guardia nocturna. "Está agitado desde ayer, don Pedro, desde que usted le preguntó por ese capitán. No durmió la siesta." Recién se despertó y dijo una frase nueva; ella la anotó: "27/4, 22:35. Dijo: El chico guardó la astilla." La causa la tiene Rosa, en voz alta: la pregunta del hijo removió algo. (Para el escritor: es memoria de 1945, la pregunta de Zubiría a Montiel al alba, cap-00; ningún vínculo a distancia con la astilla.) La astilla está sobre la mesa del departamento, en el pañuelo, al lado del recibo.
+- **Después** (reacción a la llamada): a las 22:40 llama Rosa, de guardia nocturna. "Está agitado desde ayer, don Pedro, desde que usted le preguntó por ese capitán. No durmió la siesta." Recién se despertó y dijo una frase nueva; ella la anotó: "27/4, 22:35. Dijo: El chico guardó la astilla." La causa la tiene Rosa, en voz alta: la pregunta del hijo removió algo. (Para el escritor: es memoria de 1945, la pregunta de Zubiría a Montiel al alba, cap-00; ningún vínculo a distancia con la astilla.) La astilla está sobre la mesa del departamento, en el pañuelo, al lado del recibo. Pedro la mira con la frase de Rosa en el oído y deja de creer en la radiación con una cuenta de oficial, en una línea: si fuera lo que él pensó el sábado, el viejo, que la tuvo ochenta años en una caja y en el bolsillo, estaría muerto hace cincuenta. El lavado de manos del sábado queda como primera reacción.
 - **Resultado:** no, y además. La institución le cierra la puerta, y además le hace saber, con una llamada amable, que lo vio golpear.
-- **La decisión:** no le cuenta a Olaciregui lo que encontró (todavía no es mentira: es omisión; la mentira llega en cap-07). Y, con la frase de Rosa en el oído, decide que el domingo próximo le va a llevar la caja a su padre y le va a poner la astilla delante. Costo: lo que no se hace por la vía de la institución se hace por la de la familia, y eso ya es salir de la fila. Pregunta moral: primera vez que Pedro no le cuenta algo a su mentor.
+- **La decisión:** no le cuenta a Olaciregui lo que encontró (todavía no es mentira: es omisión; la mentira llega en cap-07). Y, con la frase de Rosa en el oído y la radiación descartada, decide que el domingo próximo le va a llevar la caja a su padre y le va a poner la astilla delante. Costo: lo que no se hace por la vía de la institución se hace por la de la familia, y eso ya es salir de la fila. Pregunta moral: primera vez que Pedro no le cuenta algo a su mentor.
 
 ## Beats
 1. **La semana.** Seis días tardó en ir: un sábado sin caldo, la olla limpia en el escurridor, la llave de la casa del Puerto en la mano.
@@ -58,11 +58,11 @@ Mar del Plata; sábado 25 a lunes 27 de abril de 2026.
 5. **El recibo.** Doblado en cuatro, los dobleces que reconoce con los dedos antes de leerlo: "para su destrucción", la firma de Zubiría, la de su padre torcida.
 6. **La astilla.** El pañuelo atado; la astilla negra, mate, tibia. La levanta con dos dedos contra la luz y la deja sobre el pañuelo.
 7. **El minuto.** La pava que silba desde hace rato; los dos relojes. El pulso con dos dedos. "Las pastillas." Huemul, "lo atómico": la envuelve agarrándola por la tela y se lava las manos dos veces.
-8. **"Hay más, don Pedro."** Javier come el caldo y cuenta con los dedos. Rosa abre el cuaderno en marzo: la cuenta; el ruido para llamar a un caballo, que Rosa imita mal y Javier repite bien, una vez, mirándola.
+8. **"¿Qué más dijo en marzo?"** Javier come el caldo y cuenta con los dedos. Pedro le pide el cuaderno a Rosa antes de que ella insista y lo abre en marzo: la cuenta; el ruido para llamar a un caballo, que Rosa imita mal y Javier repite bien, una vez, mirándola.
 9. **El capitán.** "Papá, ¿te acordás de un capitán… en el sur, en el cuarenta y cinco? Un papel que firmaste de testigo." Javier deja de contar y se calla. El recibo queda en el saco. En el auto, Malena: "¿De dónde sacaste ese nombre?" "Pedro." "De prensa del Centro."
 10. **La biblioteca.** Los carteles del centenario; el suboficial; "no está disponible".
 11. **Olaciregui.** 21:30, "para saludar": el viejo, la nena (su ahijada), el portaaviones del jueves. Nadie nombra el legajo.
-12. **Rosa.** 22:40: "Está agitado desde ayer, desde que usted le preguntó por ese capitán." "El chico guardó la astilla", con la hora. La astilla en el pañuelo, sobre la mesa, al lado del recibo.
+12. **Rosa.** 22:40: "Está agitado desde ayer, desde que usted le preguntó por ese capitán." "El chico guardó la astilla", con la hora. La astilla en el pañuelo, sobre la mesa, al lado del recibo; si quemara, el viejo estaría muerto hace cincuenta años.
 
 ## Emoción
 - **Beats 4 a 6:** reconocimiento físico. El lector vio el recibo escribirse en cap-00 y la astilla salir del cajón en la rompiente; Pedro no sabe nada. El reconocimiento de los dobleces con los dedos (antes que con los ojos) es el objeto cargado: el papel que le sacaron de las manos de chico vuelve a sus manos.
@@ -74,10 +74,10 @@ Mar del Plata; sábado 25 a lunes 27 de abril de 2026.
 "Carallo", cuando la tapa de la caja se le cae al piso (beat 3), dicho en el gallego de su abuela en la casa donde su abuela lo decía.
 
 ## Relaciones
-- **R-03 Pedro y Javier**, beat de cap-04: la caja de su padre; el recibo con la firma de testigo; la astilla en el pañuelo; el domingo, la pregunta a medias, sin el papel, que agita al viejo. Estado: **el hijo empieza a buscar**.
+- **R-03 Pedro y Javier**, beat de cap-04: la caja de su padre; el recibo con la firma de testigo; la astilla en el pañuelo; el domingo, el cuaderno que esta vez pide él y la pregunta a medias, sin el papel, que agita al viejo. Estado: **el hijo empieza a buscar** (el gesto es de Pedro: en cap-02 no quería leer; en cap-04 pide leer).
 - **R-02 Pedro y Malena**, beat de cap-04: la llamada corta; él pregunta por Zubiría sin decir por qué; ella le dice "Pedro". Estado: **sospecha**.
 - **R-06 Pedro y Olaciregui**, beat de cap-04: llama "para saludar" la noche del legajo; el padrino de Malena. Estado: **mentor** (la llamada es advertencia, no todavía mentira).
-- **R-16 Javier y Rosa (y Pedro)**, beat de cap-04: Rosa insiste con las entradas de marzo; llama con "el chico guardó la astilla" y con la causa. Estado: —.
+- **R-16 Javier y Rosa (y Pedro)**, beat de cap-04: Pedro le pide las entradas de marzo; Rosa llama con "el chico guardó la astilla" y con la causa. Estado: —.
 - Hilos que avanzan: H-02 (el recibo), H-05 (el legajo, la llamada), H-10 (la Base le cierra la primera puerta), H-12 (la cuenta), H-14 (la palabra).
 
 ## Escena grande
@@ -89,7 +89,8 @@ No tiene.
 - **P-063** El manual de señales: "un manual" entre los papeles de servicio atados con piolín, que Pedro no desata ni hojea (beat 4; visibilidad 1). Sin grosor ni tablas: el grosor lo descubre Pedro en cap-24, como marino, comparándolo con el suyo de cadete.
 - **P-043** Los nombres "en un idioma raro": la cuenta con los dedos, en el cuaderno y en la silla (beat 8; movida de cap-02).
 - **P-010** La palabra con chasquidos: "como para llamar a un caballo. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo."; Javier la repite bien, mirando a Rosa (beat 8; movida de cap-02).
-- Sin ID: la foto de Amparo a los veinte en el muelle. No es una siembra que pida pago: Pedro sabe quién es en cuanto la ve (`decisiones.md`, capa 7: la mujer sin nombre se quitó por eso).
+- **P-084** De dónde sacó Malena el dato del lote: "De prensa del Centro" (beat 9; subtexto: calla que vino del padrino). Progreso en cap-11; pago en cap-20.
+- Sin ID: la foto de Amparo a los veinte en el muelle. Pedro sabe quién es en cuanto la ve (`decisiones.md`, capa 7: la mujer sin nombre se quitó por eso). Vuelve en cap-07: es lo que Javier aprieta contra el pecho ("Eso es mío") y lo que deja la caja en Los Tilos.
 
 ## Promesas que paga
 Ninguna del ledger. Pago menor dentro de la Parte: el papel doblado en cuatro que Pedro recordó en cap-02 es el recibo.
@@ -120,7 +121,7 @@ El lector aprende que Javier se quedó con la astilla y con el recibo y que los 
 - **R2, piso de lectura** (`sistema.md` §3 y §6): todo contacto de piel cobra algo aunque no se pida nada; en Mar del Plata 2026 (campo hondo), al soltarla, un minuto, que Pedro atribuye al corazón. La sostiene unos segundos contra la ventana y la deja sobre el pañuelo antes de que empiece el minuto (R17: no la tiene en la mano durante la ausencia). Ausencia en blanco: no ve nada (R15 y el piso no traen imágenes a esta distancia ni con este pedido). Nadie lo ve inmóvil: está solo.
 - **R13, sin explicar:** desde ahora Pedro está grabado en el testigo (lo usa cap-19). El escritor no lo sugiere.
 - **El objeto, físicamente:** tibio unos grados por encima del aire, mate, pizarra húmeda que no moja (`sistema.md` §1).
-- El pañuelo no cuenta como piel: mientras está envuelta, Pedro puede llevarla en el bolsillo. Pedro la agarra por la tela por miedo a la radiación, no por la regla.
+- El pañuelo no cuenta como piel: mientras está envuelta, Pedro puede llevarla en el bolsillo. Pedro la agarra por la tela por miedo a la radiación, no por la regla; el lunes a la noche deja de creer en la radiación (escena 3) y desde entonces la lleva envuelta como la tuvo su padre.
 - Ninguna regla resuelve nada.
 
 ## Apertura

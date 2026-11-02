@@ -80,6 +80,8 @@ No tiene.
 - **P-012** Zubiría, el nombre que Pedro reconocerá: el sello "S.I.N. C.C. A. Zubiría" (beat 1; segunda siembra después de cap-00).
 - **P-014** "Lo que no se mide dos veces no existe" es de Kreimer: él se la dice y se la atribuye a ella (beat 2).
 - **P-015** Kreimer es el topo: hace retirar H-41 con la orden ya firmada antes de que ella mida (beat 5).
+- **P-085** La lapicera que tiembla sobre el cuaderno por la vibración de las bombas, en la mesa del TOF-SIMS (beat 8). Pago en cap-08, cuando la mesa se calla.
+- **P-086** El pabellón viejo del lote Huemul, descrito bien en la escena 1 sin decir para qué va a servir. Pago en cap-35 (el núcleo va a ese pabellón) y cap-37 ("el pabellón de cap-01").
 - **P-075** El manuscrito alemán del lote (las notas de Richter): el sobre de hojas en letra alemana antigua que el traductor no lee, fotografiado hoja por hoja con la regla y catalogado "autor no identificado" (beat 3). Progreso en los epígrafes de la Parte Dos; pago en cap-31 (Dekker lo lee; PF-08).
 
 ## Promesas que paga
