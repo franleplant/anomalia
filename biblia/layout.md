@@ -47,7 +47,12 @@ Tono: thriller de conspiración con un objeto imposible en el centro, estructura
 
 - **Lucía**: física del Centro Atómico Bariloche. Cataloga muestras de Huemul de los archivos recién abiertos. Protagonista.
 - **Pedro Freire**: capitán retirado de la Armada, de la base de Mar del Plata. Nieto de inmigrantes gallegos. Su padre entró a la Armada para volverse "argentino de verdad" y estaba de guardia en julio de 1945 cuando emergió el U-530. Cumplió órdenes que nunca entendió. Pedro heredó la carrera, la lealtad y el silencio. Conflicto: la institución que le dio pertenencia a su familia contra la verdad que esa institución escondió.
-  - *Pendiente:* ¿el padre sigue vivo, muy viejo, o Pedro lo reconstruye solo por papeles?
+  - **Ramón Freire** (padre): sigue vivo. Nació en 1927, tenía 18 años y era marinero en julio de 1945; hoy tiene 99 y vive en un geriátrico de Mar del Plata, con demencia. Pedro (n. 1961, 65 años, capitán de navío retirado) lo visita los domingos.
+    - Ramón tocó el objeto aquella noche de 1945, en la costa, dentro de la Anomalía. Perdió unas horas que nunca pudo explicar y nunca contó.
+    - La demencia hace que esas horas vuelvan en fragmentos: frases sueltas en alemán que no habla, una fecha, un nombre, la descripción de un lugar que nunca visitó. Nadie le cree porque está demente; por eso nadie se molestó en callarlo.
+    - Sus fragmentos son siembras: nunca dan información clara ni resuelven nada por sí solos. Se pagan cuando aparece la bitácora (Parte Cuatro), que confirma lo que Ramón vio.
+    - Además hay papeles: una caja con documentos de servicio que Pedro encuentra en la casa familiar. El nombre que Pedro reconoce en la noticia (Parte Uno) está en esa caja.
+    - Su muerte, si ocurre, la decide la escaleta, con aprobación de Fran.
 - **El viejo de Villa La Angostura**: POV menor, con razones para tener miedo.
 
 ## Facciones
