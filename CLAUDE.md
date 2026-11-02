@@ -16,7 +16,7 @@ El libro se escribe de punta a punta sin detenerse a preguntarle a Fran. Nadie f
 - **Decisiones de trama fuera de la biblia.** Las toma el arquitecto, con criterio de la biblia y de la guía de estilo, y las registra en `decisiones.md` (fecha, decisión, alternativas descartadas, archivos afectados). Si la decisión cambia algo de la biblia, se actualiza la biblia en el mismo commit y se anota en `decisiones.md`. Fran las revisa a la mañana.
 - **Bucles de revisión.** Un capítulo vuelve al escritor como máximo tres veces. Si después de la tercera versión el lector crítico todavía no lo aprueba, se queda la mejor versión, se anota en el informe de la Parte y se sigue.
 - **Estado.** `estado.md` dice siempre en qué fase y capítulo está la corrida y qué paso sigue, para poder retomar si la sesión se corta. Se actualiza en cada commit.
-- **Commits frecuentes.** Commit al cerrar cada capítulo, cada informe y cada decisión de biblia. Si hay remoto configurado, push después de cada commit.
+- **Commits frecuentes.** Commit al cerrar cada capítulo, cada informe y cada decisión de biblia. Todo es local: sin remoto, sin push.
 
 ## Reglas duras
 - Nunca presentar especulación como hecho histórico. Todo dossier separa: HECHO (con fuente) / LEYENDA / INVENCIÓN NUESTRA.
