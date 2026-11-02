@@ -103,6 +103,7 @@ Cada hilo tiene su propio arco de tensión. Después se trenzan.
 - **abogado-del-diablo**: agujeros de trama, motivaciones que no cierran, preguntas obvias que nadie se hace ("¿por qué no lo publican y listo?"), giros previsibles, casualidades, antagonistas tontos.
 - **editor-estructural**: si el final cumple los nueve requisitos, si las revelaciones están bien escalonadas, si la Parte Cuatro reinterpreta de verdad.
 - **guardian-sistema**: el sistema y cada uso planeado del objeto.
+- **lector-sensibilidad**: víctimas, dictadura y Armada, pueblos originarios, demencia, creyentes (`informes/sensibilidad-diseno.md`).
 - **lector-thriller**, leyendo solo `biblia/nucleo.md` como si fuera una contratapa y la lista de revelaciones como sinopsis: ¿lo compraría? ¿qué adivina, y en qué momento?
 
 **Durante las capas 6 a 8**, por Parte a medida que se escriben las fichas (una crítica de 40 fichas juntas se lee por arriba): abogado-del-diablo, guardián (fichas con "Reglas del objeto en juego") y contador de promesas sobre las fichas de esa Parte. Al final, editor-estructural sobre el plan completo (curva de tensión, alternancia de hilos, caída).
@@ -137,7 +138,7 @@ Principio: en esta fase **solo se arreglan bloqueantes**. Las notas de prosa se 
 1. Dossier (a partir de `investigacion/`, más búsqueda puntual).
 2. `libro.py contexto ID`. Escritor, modo 1 → `ID-plan.md` y `v1`. Si existe `ID-problemas.md`, el arquitecto corrige la ficha y se vuelve a empezar.
 3. Extensión: si `v1` tiene menos del 80 % del objetivo, el escritor completa (Edit sobre una copia) antes de seguir.
-4. En paralelo: revisor-tipografia, revisor-muletillas, continuidad; guardian-sistema solo si la ficha tiene "Reglas del objeto en juego" o el texto usa el objeto; investigador (hechos) solo si el capítulo usa HECHOS del dossier.
+4. En paralelo: revisor-tipografia (primero, porque edita) y después revisor-muletillas, continuidad; lector-sensibilidad solo si la ficha marca "Material sensible"; guardian-sistema solo si la ficha tiene "Reglas del objeto en juego" o el texto usa el objeto; investigador (hechos) solo si el capítulo usa HECHOS del dossier.
 5. Si hay bloqueantes: `libro.py nueva-version ID` y escritor, modo 2, solo sobre bloqueantes y CORREGIR. Revisores mecánicos de nuevo. Máximo dos vueltas.
 6. La última versión → `capitulos/ID.md`. En paralelo: continuidad modo 2 (resumen, quién-sabe-qué, cronología, glosario); contador de promesas (con frase ancla); editor-estilo en modo lecciones; **cronista** (`escaleta/estado-hilos.md`).
 7. Si el cronista marca deriva ROMPE o AJUSTA: el arquitecto decide si se corrige el capítulo (revisión dirigida) o se actualizan el plan y las fichas futuras, y lo registra en `decisiones.md`.
@@ -163,7 +164,7 @@ Con el libro entero en borrador. Las lecturas de libro completo se hacen **en re
    - abogado-del-diablo → `informes/abogado-libro.md`;
    - lector-thriller de corrido: dónde dejaría el libro, qué adivinó y cuándo;
    - continuidad: pasada de libro completo contra cronología, glosario y quién-sabe-qué.
-3. Contador de promesas: auditoría final. Investigador en modo riesgos → `informes/riesgos-personas-reales.md`.
+3. Contador de promesas: auditoría final. Investigador en modo riesgos → `informes/riesgos-personas-reales.md`. Lector-sensibilidad en relevo → `informes/sensibilidad-libro.md`.
 4. El arquitecto consolida un plan de revisión único (`informes/plan-revision.md`), por capítulo, con prioridad, y actualiza fichas, biblia y `escaleta/orden.md` (capítulos nuevos con ID nuevo, cortados fuera del orden, movidos sin cambiar de ID).
 5. Se aplican los cambios con el mecanismo de la Fase 3 (escenas nuevas, cortes, reescrituras con escritor modo 2 sobre `libro.py nueva-version`). Si el cambio toca la Parte Cuatro o el final, se revisan las siembras hacia atrás.
 6. Segunda pasada del editor estructural, en relevo, para verificar. Commit.
@@ -198,7 +199,7 @@ Al terminar cada Parte: epígrafes por lector-literario y editor-editorial, revi
 3. Investigador, modo nota histórica → `capitulos/nota-del-autor.md`; editor-estilo y corrector.
 4. `repeticiones`: ningún tic por encima del umbral, ninguna imagen repetida entre capítulos sin intención.
 5. Prueba de la contratapa: lector-thriller lee solo `biblia/nucleo.md` (la contratapa), el prólogo y el capítulo 1, como en una librería.
-6. `compilar` (falla si falta algo). Corrector en modo maqueta, por tramos, en paralelo. Revisor-tipografia por tramos.
+6. `compilar` (falla si falta algo; genera EPUB y DOCX con pandoc, que se instala con `brew install pandoc` si falta). Corrector en modo maqueta, por tramos, en paralelo. Revisor-tipografia por tramos.
 7. Lectura final en relevo: lector-literario y editor-editorial buscando solo erratas, repeticiones y marcas de IA; corrector sobre lo que encuentren.
 8. Informe final `informes/final.md`: tablero, decisiones, riesgos con personas reales, puntajes por capítulo, qué revisaría Fran primero. Commit.
 

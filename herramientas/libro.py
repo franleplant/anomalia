@@ -504,8 +504,9 @@ def compilar(borrador=False):
     print(f"manuscrito/anomalia.md{' (borrador: ' + ', '.join(faltan) + ' sin cerrar)' if faltan else ''}")
     if shutil.which("pandoc"):
         import subprocess
-        subprocess.run(["pandoc", str(destino), "-o", str(destino.with_suffix(".epub"))], check=True)
-        print("manuscrito/anomalia.epub")
+        for ext in (".epub", ".docx"):
+            subprocess.run(["pandoc", str(destino), "-o", str(destino.with_suffix(ext))], check=True)
+            print(f"manuscrito/anomalia{ext}")
 
 
 if __name__ == "__main__":

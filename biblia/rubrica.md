@@ -61,3 +61,4 @@ VEREDICTO: PASA
 - Ítems CORREGIR de `-muletillas.md` o pendientes de `-tipografia.md` sin atender.
 - Menos del 80 % de la extensión objetivo de la ficha.
 - Una siembra del ledger que desapareció del texto (`libro.py siembras`).
+- Problema GRAVE de sensibilidad (`-sensibilidad.md`).

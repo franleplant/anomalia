@@ -62,6 +62,7 @@ Cómo se usa:
     - Sus fragmentos son siembras: nunca dan información clara ni resuelven nada por sí solos. Se pagan cuando aparece la bitácora (Parte Cuatro), que confirma lo que Javier vio.
     - Además hay papeles: una caja con documentos de servicio que Pedro encuentra en la casa familiar. El nombre que Pedro reconoce en la noticia (Parte Uno) está en esa caja.
     - Su muerte, si ocurre, la decide la escaleta, con aprobación de Fran.
+  - **Requisito de diseño:** Pedro (n. 1961) entró a la Armada hacia 1979, en plena dictadura, y la Armada es la fuerza de la ESMA. La novela no puede ignorarlo: la Capa 4 define qué vio, qué supo y qué calló Pedro en esos años, y cómo ese silencio se conecta con el silencio de 1945 que el libro denuncia.
 - **El viejo de Villa La Angostura**: POV menor, con razones para tener miedo.
 
 ## Facciones

@@ -61,7 +61,9 @@ function rol(nombre, tarea, o) {
   const opts = { agentType: 'general-purpose', label: o.label || nombre, phase: o.phase, schema: o.schema || S_HECHO }
   if (o.model) opts.model = o.model
   if (o.effort) opts.effort = o.effort
-  return agent(prompt, opts)
+  // Un agente caído (null) no puede contar como "cero problemas": se reintenta una vez y, si vuelve a caer, se lanza error.
+  return agent(prompt, opts).then(r => r !== null ? r : agent(prompt, Object.assign({}, opts, { label: `${opts.label} (reintento)` })))
+    .then(r => { if (r === null) throw new Error(`El agente ${opts.label} falló dos veces`); return r })
 }
 
 function sh(cmd, fase, etiqueta) {
@@ -112,15 +114,14 @@ async function idsDeParte(parte, fase) {
 // --- Revisión mecánica y especialistas sobre una versión -------------------
 async function mecanicos(id, carpeta, v, fase) {
   const base = `borradores/${carpeta}/${id}-v${v}`
-  const [t, m] = await parallel([
-    () => rol('revisor-tipografia', `Archivo: \`${base}.md\`. Informe: \`${base}-tipografia.md\`. En "bloqueantes" devolvé la cantidad de PENDIENTES.`, { phase: fase, schema: S_BLOQ, model: 'haiku', label: `tipografía ${id} v${v}` }),
-    () => rol('revisor-muletillas', `Archivo: \`${base}.md\`. Informe: \`${base}-muletillas.md\`. En "bloqueantes" devolvé la cantidad de CORREGIR.`, { phase: fase, schema: S_BLOQ, model: 'haiku', label: `muletillas ${id} v${v}` }),
-  ])
+  // La tipografía edita el archivo: va primero; las muletillas leen el texto ya corregido.
+  const t = await rol('revisor-tipografia', `Archivo: \`${base}.md\`. Informe: \`${base}-tipografia.md\`. En "bloqueantes" devolvé la cantidad de PENDIENTES.`, { phase: fase, schema: S_BLOQ, model: 'haiku', label: `tipografía ${id} v${v}` })
+  const m = await rol('revisor-muletillas', `Archivo: \`${base}.md\`. Informe: \`${base}-muletillas.md\`. En "bloqueantes" devolvé la cantidad de CORREGIR.`, { phase: fase, schema: S_BLOQ, model: 'haiku', label: `muletillas ${id} v${v}` })
   return (t ? t.bloqueantes : 0) + (m ? m.bloqueantes : 0)
 }
 
 async function especialistas(id, carpeta, v, fase, que) {
-  que = que || ['continuidad', 'sistema', 'hechos']
+  que = que || ['continuidad', 'sistema', 'hechos', 'sensibilidad']
   const base = `borradores/${carpeta}/${id}-v${v}`
   const tareas = []
   if (que.includes('continuidad')) {
@@ -132,6 +133,9 @@ async function especialistas(id, carpeta, v, fase, que) {
   }
   if (que.includes('hechos')) {
     tareas.push(() => rol('investigador', `Modo verificación sobre \`${base}.md\` contra \`dossiers/${id}.md\`. Informe: \`${base}-hechos.md\`. Si el capítulo no usa datos históricos ni técnicos, escribilo en una línea con BLOQUEANTES: 0. En "bloqueantes" devolvé BLOQUEANTES.`, { phase: fase, schema: S_BLOQ, label: `hechos ${id} v${v}` }))
+  }
+  if (que.includes('sensibilidad')) {
+    tareas.push(() => rol('lector-sensibilidad', `Si la ficha de ${id} marca "Material sensible" distinto de "ninguno", revisá \`${base}.md\` e informá en \`${base}-sensibilidad.md\`; si no, devolvé 0 sin escribir. En "bloqueantes" devolvé GRAVES.`, { phase: fase, schema: S_BLOQ, label: `sensibilidad ${id} v${v}` }))
   }
   const rs = await parallel(tareas)
   return rs.filter(Boolean).reduce((s, r) => s + (r.bloqueantes || 0), 0)
@@ -204,7 +208,7 @@ async function capituloBorrador(id, fase) {
       if (vuelta === 2 && (mec || esp)) log(`${id}: quedan bloqueantes después de dos vueltas; se anota en el informe de la Parte`)
       break
     }
-    v = await revisionDirigida(id, carpeta, v, `Solo bloqueantes: atendé los informes \`-continuidad\`, \`-sistema\`, \`-hechos\` (BLOQUEANTES), los CORREGIR de \`-muletillas\` y los pendientes de \`-tipografia\` de v${v}. No toques nada más.`, fase)
+    v = await revisionDirigida(id, carpeta, v, `Solo bloqueantes: atendé los informes \`-continuidad\`, \`-sistema\`, \`-hechos\` (BLOQUEANTES), \`-sensibilidad\` (GRAVES), los CORREGIR de \`-muletillas\` y los pendientes de \`-tipografia\` de v${v}. No toques nada más.`, fase)
   }
   await sh(`cp borradores/${carpeta}/${id}-v${v}.md capitulos/${id}.md`, fase, `cerrar ${id}`)
   await parallel([
@@ -350,9 +354,10 @@ async function diseno() {
       () => rol('abogado-del-diablo', 'Sobre las capas 1 a 5 (`biblia/`): `informes/abogado-diseno.md`. En "graves" devolvé los problemas que ROMPEN EL LIBRO.', { phase: fase, schema: S_CRITICA }),
       () => rol('editor-estructural', 'Crítica de las capas 1 a 5 según `workflow.md` (Fase 1, crítica del diseño): `informes/estructura-diseno.md`.', { phase: fase }),
       () => rol('guardian-sistema', 'Revisá `biblia/sistema.md` y cada uso planeado del objeto en `biblia/`: `informes/sistema-diseno.md`.', { phase: fase }),
+      () => rol('lector-sensibilidad', 'Sobre las capas 1 a 5 (`biblia/`): `informes/sensibilidad-diseno.md`.', { phase: fase }),
       () => rol('lector-thriller', 'Leé SOLO `biblia/nucleo.md` (como contratapa) y la lista de revelaciones de `biblia/revelaciones.md` (como sinopsis). ¿Lo comprarías? ¿Qué adivinás y en qué momento? Escribí `informes/contratapa-diseno.md`. Devolvé VEREDICTO PASA si lo comprarías y no adivinás los giros grandes.', { phase: fase, schema: S_LECTOR }),
     ])
-    await rol('arquitecto', 'Respondé a las críticas de `informes/abogado-diseno.md`, `informes/estructura-diseno.md`, `informes/sistema-diseno.md` y `informes/contratapa-diseno.md` (archivos `informes/respuesta-*.md`) y corregí la biblia.', { phase: fase, label: `respuesta crítica ${ronda}` })
+    await rol('arquitecto', 'Respondé a las críticas de `informes/abogado-diseno.md`, `informes/estructura-diseno.md`, `informes/sistema-diseno.md`, `informes/sensibilidad-diseno.md` y `informes/contratapa-diseno.md` (archivos `informes/respuesta-*.md`) y corregí la biblia.', { phase: fase, label: `respuesta crítica ${ronda}` })
     await commit(`Diseño: crítica de capas, ronda ${ronda}`, null, fase)
     if (!abogado || abogado.graves === 0) break
   }
@@ -438,8 +443,9 @@ async function alfa() {
     () => relevo('continuidad', 'continuidad del libro completo contra cronología, glosario y quién-sabe-qué', 'informes/continuidad-libro.md', fase),
     () => rol('contador-promesas', 'Auditoría final del ledger contra el libro (`capitulos/`): ninguna promesa ABIERTA sin plan.', { phase: fase }),
     () => rol('investigador', 'Modo riesgos sobre el libro completo, Parte por Parte.', { phase: fase }),
+    () => relevo('lector-sensibilidad', 'sensibilidad del libro completo', 'informes/sensibilidad-libro.md', fase),
   ])
-  const plan = await rol('arquitecto', 'Consolidá `informes/plan-revision.md` a partir de los informes de la Fase 4 (`informes/estructura-libro.md`, `abogado-libro.md`, `lector-de-corrido.md`, `continuidad-libro.md`, riesgos, auditoría del ledger). Actualizá fichas, biblia y `escaleta/orden.md` (capítulos nuevos con ID nuevo y su ficha, cortados fuera del orden). Devolvé en "cambios" la lista de cambios en orden de lectura.', { phase: fase, schema: S_CAMBIOS, label: 'plan de revisión' })
+  const plan = await rol('arquitecto', 'Consolidá `informes/plan-revision.md` a partir de los informes de la Fase 4 (`informes/estructura-libro.md`, `abogado-libro.md`, `lector-de-corrido.md`, `continuidad-libro.md`, riesgos, `informes/sensibilidad-libro.md`, auditoría del ledger). Actualizá fichas, biblia y `escaleta/orden.md` (capítulos nuevos con ID nuevo y su ficha, cortados fuera del orden). Devolvé en "cambios" la lista de cambios en orden de lectura.', { phase: fase, schema: S_CAMBIOS, label: 'plan de revisión' })
   await commit('Alfa: plan de revisión', null, fase)
   for (const c of (plan ? plan.cambios : [])) {
     if (c.tipo === 'corte') continue
@@ -530,6 +536,7 @@ async function gamma() {
   await rol('editor-estilo', 'Leé `informes/repeticiones.md`. Corregí con Edit en `capitulos/` cada tic por encima del umbral y cada imagen repetida entre capítulos sin intención (cambios mínimos; anotalos en `informes/repeticiones-corregidas.md`).', { phase: fase, label: 'repeticiones' })
   await rol('lector-thriller', 'Prueba de la contratapa: leé solo `biblia/nucleo.md` (como contratapa), `capitulos/cap-00.md` y `capitulos/cap-01.md`, como en una librería. ¿Te lo llevás? Escribí `informes/prueba-contratapa.md`.', { phase: fase, schema: S_LECTOR })
   await commit('Gamma: capítulos pulidos', null, fase)
+  await sh('which pandoc || brew install pandoc', fase, 'pandoc')
   await libro('compilar', fase)
   await parallel(['parte-1', 'parte-2', 'parte-3', 'parte-4', 'parte-5'].map(p => () =>
     rol('corrector', `Modo maqueta, tramo ${p} (con el prólogo si es parte-1; con el epílogo y la nota del autor si es parte-5) de \`manuscrito/anomalia.md\`. Corregí en \`capitulos/\` y \`epigrafes/\`, no en el manuscrito.`, { phase: fase, label: `maqueta ${p}` })))

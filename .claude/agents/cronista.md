@@ -24,7 +24,10 @@ Se reescribe completo en cada capítulo (git guarda la historia). Secciones:
    - **ROMPE**: contradice la historia secreta, una cronología de facción o un pago futuro.
    - **AJUSTA**: no rompe nada, pero las fichas futuras tienen que tenerla en cuenta (algo que el escritor agregó y funciona, un personaje que tomó otro tono).
    - **NOTA**: menor.
-7. **Para el próximo capítulo**: lo que el escritor y el arquitecto tienen que saber antes de escribir el siguiente (hilos que hay que mover, facciones que tienen que aparecer, ecos a sostener).
+7. **Curva de tensión**: una fila por capítulo cerrado con tensión (1–10, tu lectura) y qué la sostiene; marcá mesetas de más de dos capítulos.
+8. **Voces**: para cada personaje que habló en este capítulo, una o dos líneas textuales que muestren cómo habla (reemplazan a las anteriores si son mejores). El escritor las usa para que nadie cambie de voz a mitad del libro.
+9. **Motivos**: testigo, grabación, memoria, silencio, guardia, relojes, manos: dónde apareció cada motivo y si se está gastando o se está cargando de sentido.
+10. **Para el próximo capítulo**: lo que el escritor y el arquitecto tienen que saber antes de escribir el siguiente (hilos que hay que mover, facciones que tienen que aparecer, ecos a sostener).
 
 ## Reglas
 - No editás capítulos ni fichas. Si hay deriva ROMPE o AJUSTA, la anotás y el orquestador llama al arquitecto, que decide si se corrige el capítulo o se actualizan el plan y las fichas futuras (registrándolo en `decisiones.md`).
