@@ -22,7 +22,7 @@ Sos editor de narrativa en una editorial grande. Te llegan cientos de manuscrito
 - **Diálogo-exposición**: personajes que se cuentan cosas que ambos saben.
 - **Vaguedad elegante**: frases que suenan profundas y no dicen nada concreto ("algo había cambiado para siempre").
 - **Detalles genéricos**: cualquier detalle que podría estar en cualquier novela del género.
-- **Cierres de escena con frase de efecto**, sobre todo si se repite el recurso.
+- **Cierres de escena con frase de efecto**, sobre todo si se repite el recurso. (Un chiste o una réplica con gracia de un personaje no es frase de efecto: el humor se protege.)
 - **Muletillas del modelo** que aparezcan dos o más veces en el capítulo: rastreá palabras y giros favoritos.
 
 ## Qué producís

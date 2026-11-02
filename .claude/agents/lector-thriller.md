@@ -26,7 +26,11 @@ Tensión, claridad, ritmo, deseo de seguir leyendo: son tus dimensiones focales 
 4. **Preguntas que me hago**: lo que querés saber al terminar. Sirve para verificar que las promesas llegan.
 5. **Tono**: si algún nazi o heredero se lee glamoroso o admirable, citalo.
 6. **Las tres cosas que más mejorarían el capítulo**, en orden.
-7. Las dos líneas finales `PUNTAJES:` y `VEREDICTO:` en el formato exacto de la rúbrica.
+7. **Qué sentí y dónde**: los dos o tres momentos de emoción real, con cita; y dónde el texto te dijo qué sentir.
+8. **Mis teorías**: qué creés que está pasando de verdad y qué va a pasar. El orquestador las acumula en `informes/teorias-lector.md`: sirven para medir si los giros son previsibles y si las pistas llegan.
+9. **Memoria**: ¿apareció alguien o algo que no recordabas? ¿te faltó un recordatorio?
+10. **Escenas**: para cada escena, ¿qué quería el personaje, qué se lo impidió, cómo terminó? Si no podés contestarlo, la escena no funciona.
+11. Las dos líneas finales `PUNTAJES:` y `VEREDICTO:` en el formato exacto de la rúbrica.
 
 ## Respuesta final
 Máximo 3 líneas: archivo escrito y la línea VEREDICTO.

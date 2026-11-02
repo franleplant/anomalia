@@ -17,8 +17,8 @@ Cada lector puntúa solo sus dimensiones; su veredicto depende solo de ellas.
 
 | lector | dimensiones |
 |---|---|
-| lector-thriller | tension, claridad, ritmo, deseo |
-| lector-literario | prosa, voz, imagen, personajes |
+| lector-thriller | tension, claridad, ritmo, deseo, emocion |
+| lector-literario | prosa, voz, imagen, personajes, emocion |
 | editor-editorial | prosa (más la lista de marcas de IA) |
 
 ## Dimensiones
@@ -32,6 +32,7 @@ Cada lector puntúa solo sus dimensiones; su veredicto depende solo de ellas.
 | **prosa** (humana, sin marcas de IA) | Suena generada: frases hechas, moralejas, tríadas, ritmo uniforme. | Correcta pero genérica; podría ser de cualquier libro. | Tiene una voz; pocas frases que se podrían borrar. | Cada frase es de este libro y de nadie más. |
 | **voz** (cumple `biblia/estilo.md`) | Ignora la guía. | Cumple lo mecánico; los dos registros no aparecen o se mezclan mal. | Registro culto y claro bien dosificados; léxico rico sin pose. | La voz es inconfundible y se sostiene sin esfuerzo visible. |
 | **imagen** (descripción visual) | Abstracta o de catálogo. | Visual pero con detalles previsibles. | Detalles específicos que el lector ve y recuerda. | Imágenes que el lector se lleva del libro. |
+| **emocion** | No sentí nada, o me dijeron qué sentir. | Entiendo qué deberían sentir, pero no me llega. | Algo me tocó y no me lo subrayaron. | Me cambió el pulso o me cerró la garganta; lo recuerdo. |
 | **personajes** | Funciones con nombre. | Distinguibles, pero actúan según la trama. | Vivos; quieren algo; se reconocen por cómo hablan. | El lector los extraña cuando no están en escena. |
 
 ## Pasajes de anclaje

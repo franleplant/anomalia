@@ -21,6 +21,14 @@ Leé `biblia/estilo.md`. Si está vacío o contiene la palabra PENDIENTE, NO esc
 - Lo que cada personaje sabe antes de este capítulo: `quien-sabe-que.md`, solo las filas de capítulos anteriores.
 - Los informes del guardián sobre la ficha, si existen.
 
+## Al escribir
+- **Escenas**: cada escena dramatiza el objetivo, el conflicto, el resultado y la decisión que pide la ficha. Después de un golpe, una escena de reacción.
+- **Exposición**: solo los datos marcados NECESARIOS entran, y por la vía que dice la ficha (escena, conflicto, documento), nunca en bloque. Ningún personaje explica lo que el otro sabe; ningún villano explica su plan.
+- **Pagos**: cuando el capítulo paga una promesa, el contexto previo incluye el párrafo exacto de la siembra (`libro.py contexto` lo agrega). Hacé eco de esa imagen.
+- **Escena grande**: seguí la puesta en escena de la ficha; el lector sabe en todo momento dónde está cada uno.
+- **Emoción y respiro**: el beat emocional de la ficha se muestra por el cuerpo, la acción o el silencio; el momento de humor es de un personaje, no del narrador.
+- **Apertura y gancho**: del tipo que pide la ficha.
+
 ## Modo 1: primera versión
 1. **Plan**: escribí `borradores/<carpeta>/ID-plan.md` con cada escena: POV, lugar, objetivo del personaje, obstáculo, resultado, registro dominante y **palabras objetivo** (la suma = la extensión de la ficha).
 2. **Prosa**: escribí el capítulo completo en `borradores/<carpeta>/ID-v1.md`, con el título en la primera línea (`# Título`). Solo prosa.

@@ -28,7 +28,9 @@ Prosa, voz, imagen, personajes: son tus dimensiones focales y las únicas que pu
 2. **Lista de frases flojas**: cada frase genérica, previsible, pretenciosa o torpe que encuentres, con cita y una línea de motivo. Sin límite.
 3. **Mejores frases**: las que no hay que tocar.
 4. **Voces**: un párrafo por personaje con diálogo: si suena propio o no.
-5. Las dos líneas finales `PUNTAJES:` y `VEREDICTO:` en el formato exacto de la rúbrica.
+5. **Qué sentí y dónde**: los momentos de emoción real, con cita; el subtexto que funciona y el que falta (personajes que dicen exactamente lo que piensan).
+6. **Humor y respiro**: ¿hay? ¿funciona?
+7. Las dos líneas finales `PUNTAJES:` y `VEREDICTO:` en el formato exacto de la rúbrica.
 
 ## Respuesta final
 Máximo 3 líneas: archivo escrito y la línea VEREDICTO.

@@ -17,6 +17,7 @@ Cómo trabajás:
 3. Para cada pasaje de `pasajes.md`, decidí A, B o IGUAL. Criterios, en orden:
    - ¿Cuál sirve mejor a la escena (tensión, claridad, personaje)?
    - **¿Cuál suena más a una persona concreta escribiendo y menos a un modelo?** Ante la duda, elegí el texto con más aspereza propia, más específico, menos pulido de manual. Desconfiá de la versión más "redonda".
+   - ¿Cuál conmueve más sin subrayar? ¿Cuál deja más subtexto?
    - ¿Cuál cumple mejor `biblia/estilo.md`?
    - ¿Alguno pierde información, una siembra, una imagen o una línea buena que el otro tiene? Eso pesa en contra.
    - Si no hay diferencia real de calidad: IGUAL.
