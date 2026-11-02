@@ -39,9 +39,9 @@ Clima: invierno húmedo de Mar del Plata, niebla al alba; sol de 07:50 a 18:10 a
 
 ### Escena 3 — El pasillo y el puerto
 - **Objetivo de Pedro:** entregar el cuaderno de Dalldorf a la causa con su declaración ante la jueza.
-- **Conflicto:** en el pasillo del Juzgado Federal de Mar del Plata, antes de la videoconferencia con la jueza, Valeria pasa con dos policías federales y cajas del Archivo Especial 45; ella lleva en las manos una caja de plomo chica (H-9). Después traen a Olaciregui, custodiado, para declarar a continuación. Olaciregui lo mira; Pedro espera la amenaza de 1984, que ya no sirve: Pedro la dijo en la playa sin decirla (el parte).
-- **Resultado:** sí, pero. Amplía la declaración breve que le tomaron en cardiología en julio y entrega las hojas cuadriculadas de Dalldorf, sueltas, envueltas todavía en el repasador de Rosa; quedan en el expediente con número. Olaciregui, después, calla ante la jueza (Valeria se lo dice en la vereda: "No dijo nada"). En el puerto, tres oficiales jóvenes que lo reconocen le hacen la venia contra órdenes. En el bar de la escollera, en la tele, Iriarte dice que siempre supo que había algo; y en el teléfono, Malena publicó los testimonios de la playa.
-- **La decisión:** entregar el cuaderno de su padre al expediente. Costo: la desobediencia de Javier en 1945 se vuelve prueba pública; su padre deja de ser solo suyo. Pregunta moral: el secreto de familia contra el testimonio.
+- **Conflicto:** en el pasillo del Juzgado Federal de Mar del Plata, antes de la videoconferencia con la jueza, Valeria pasa con dos policías federales y cajas del Archivo Especial 45; entre las de los federales, una de plomo con el sello de Zubiría (H-41, la que se llevó la Custodia de Dina Huapi con la copia de 2003 adentro), y ella lleva en las manos una caja de plomo chica (H-9). Después traen a Olaciregui, custodiado, para declarar a continuación. Olaciregui lo mira; Pedro espera la amenaza de 1984, que ya no sirve: Pedro la dijo en la playa sin decirla (el parte).
+- **Resultado:** sí, pero. Amplía la declaración breve que le tomaron en cardiología en julio y entrega las hojas cuadriculadas de Dalldorf, sueltas, envueltas todavía en el repasador de Rosa; quedan en el expediente con número y con reserva (Estados Unidos las reclamaría, y son prueba contra Olaciregui). Declara también la astilla de su padre, que lleva en el bolsillo en el pañuelo de Javier: la jueza no la secuestra (secuestrada, entra al inventario que Estados Unidos ya pide y un perito tiene que tocarla) y la deja constar como bien de Javier Freire, en poder de la familia, sin publicidad. Olaciregui, después, calla ante la jueza (Valeria se lo dice en la vereda: "No dijo nada"). En el puerto, tres oficiales jóvenes que lo reconocen le hacen la venia contra órdenes. En el bar de la escollera, en la tele, Iriarte dice que siempre supo que había algo; y en el teléfono, Malena publicó los testimonios de la playa.
+- **La decisión:** entregar el cuaderno de su padre al expediente y declarar la astilla. Costo: la desobediencia de Javier en 1945 se vuelve prueba; su padre deja de ser solo suyo; la astilla queda con nombre en una causa. Pregunta moral: el secreto de familia contra el testimonio.
 
 ### Escena 4 — El alambrado
 - **Objetivo de Pedro:** decirle a Malena lo de 1984 antes de que lo sepa por otro.
@@ -55,9 +55,9 @@ Clima: invierno húmedo de Mar del Plata, niebla al alba; sol de 07:50 a 18:10 a
 3. Los Tilos, domingo 9: el caldo, la silla corrida hacia la puerta, Javier que se lleva la mano a la gorra que no tiene. Pedro le cuenta la playa, la rompiente, y que un señor se quedó en el agua sosteniendo.
 4. Rosa abre el cuaderno en la entrada del 23 de julio: birome verde, "2:14. Dijo: Ya lo están mirando todos. Que no tengan miedo." Pedro saca el reloj de Tomás del bolsillo. La misma hora. Nadie dice nada. El radiador golpetea.
 5. Javier: "¿Y el señor que se quedó?" Pedro: "Se quedó, papá." Javier dice la palabra con chasquidos, con la entonación con que llama a Rosa de noche. Rosa, por lo bajo: "Ya está con eso." Pedro le pide a Rosa que el cuaderno no salga de Los Tilos. "Esto es de él."
-6. El pasillo del Juzgado Federal de Mar del Plata: Valeria con dos federales y las cajas del archivo; en sus manos, una caja de plomo chica. Se miran; ella hace un gesto con la caja. Traen a Olaciregui custodiado. Se miran. Nadie habla.
-7. La videoconferencia: Pedro amplía su declaración y entrega las hojas cuadriculadas de Dalldorf, sueltas, envueltas todavía en el repasador de Rosa, con el manual descosido al lado. Les ponen un número. En la vereda, Valeria: "No dijo nada. Ni el nombre."
-8. El puerto: los lobos en la banquina, el olor a harina de pescado con viento del sur. Tres oficiales jóvenes en el muelle lo reconocen y le hacen la venia; él, sin gorra, contesta llevándose la mano a la frente, como su padre a los enfermeros. En el bar de la escollera, en la tele, Iriarte con su puntero láser: "Le digo más: yo siempre supe que había algo." En el teléfono, la nota de Malena con los testimonios de la playa.
+6. El pasillo del Juzgado Federal de Mar del Plata: Valeria con dos federales y las cajas del archivo; entre ellas, una de plomo con el sello de Zubiría que Pedro reconoce por lo que le contó Lucía; en las manos de Valeria, una caja de plomo chica. Ella hace un gesto con la caja. Traen a Olaciregui custodiado. Pedro, sentado en el banco, no se pone de pie: es la primera vez que no lo hace cuando pasa ese hombre.
+7. La videoconferencia: Pedro amplía su declaración y entrega las hojas cuadriculadas de Dalldorf, sueltas, envueltas todavía en el repasador de Rosa, con el manual descosido al lado. Les ponen un número; la jueza las reserva. Pedro pone sobre la mesa el pañuelo de su padre, sin abrirlo: la astilla. La jueza no la manda a secuestrar; dicta que conste como bien de Javier Freire, en poder de la familia, sin publicidad. Pedro la vuelve a guardar. En la vereda, Valeria: "No dijo nada. Ni el nombre."
+8. El puerto: los lobos en la banquina, el olor a harina de pescado con viento del sur. Tres oficiales jóvenes en el muelle lo reconocen y le hacen la venia; él, sin gorra, contesta llevándose la mano a la frente, como su padre a los enfermeros. En el bar de la escollera, en la tele, Iriarte con su puntero láser: "Le digo más: yo siempre supe que había algo." En el teléfono, la nota de Malena con los testimonios de la playa; entre las voces, con nombre y apellido, la de Lucía.
 9. Sábado 29, antes del alambrado: Lucía llama. La jueza va a escuchar su pedido en septiembre. "Te van a decir que no." "Ya sé." Ninguno pregunta qué va a hacer el otro.
 10. El alambrado de la Base, desde afuera: el muro, la guardia, los carteles del centenario, y el galpón de buzos lejos, a la espalda de Pedro. Malena: "Te estoy grabando, eh." Pedro le cuenta 1984 sin adjetivos, de espaldas al galpón.
 11. Se da vuelta y lo señala. Le pide que siga grabando. Ella apaga el teléfono igual. Silencio largo; después ella le pide permiso para publicar.
@@ -75,8 +75,8 @@ Iriarte en la tele del bar de la escollera, con el puntero láser sobre un mapa 
 ## Relaciones
 - **R-02 Pedro y Malena:** frente al alambrado, 1984; él le pide que siga grabando y ella apaga el teléfono; le da las notas de servicio. Estado: la verdad dicha.
 - **R-03 Pedro y Javier:** le cuenta todo de la playa; la hora de Rosa; "¿Y el señor que se quedó?". Estado: el hijo que le cuenta.
-- **R-06 Pedro y Olaciregui:** el pasillo del juzgado; Olaciregui calla ante la jueza. Estado: cerrada.
-- **R-12 Pedro y Valeria:** ella entrega el archivo con H-9; el gesto con la caja. Estado: cerrada.
+- **R-06 Pedro y Olaciregui:** el pasillo del juzgado; Pedro no se pone de pie cuando pasa; Olaciregui calla ante la jueza. Estado: cerrada.
+- **R-12 Pedro y Valeria:** ella entrega el archivo con H-9 y H-41; el gesto con la caja. Estado: cerrada.
 - **R-16 Javier y Rosa (y Pedro):** la entrada del 23 de julio, 2:14; Pedro le pide que el cuaderno no salga de Los Tilos. Estado: (el registro guardado).
 - **R-18 Malena y Olaciregui:** él preso y callado; ella publica y no lo visita (dicho por Malena en una línea). Estado: cerrada.
 - Hilos que mueve: H-02 (cierra: el cuaderno de Dalldorf entra a la causa), H-04 (el reloj parado), H-05 (cierra: Valeria entrega el archivo; Olaciregui calla), H-08 (cierra con humor: Iriarte), H-10 (la sanción; la venia; 1984), H-13 (la comisión; la jueza), H-14 (los testimonios publicados; la palabra repetida, vis. 1), H-15 (pregunta abierta: si va a estar despierto para cuidarla).
@@ -86,11 +86,14 @@ Ninguna.
 
 ## Promesas que siembra
 - Ninguna nueva.
-- **Eco de P-003 y P-063**: las hojas de Dalldorf, sueltas desde cap-24 y envueltas en el repasador de Rosa desde cap-25, entran a la causa con número.
+- **Eco de P-003 y P-063**: las hojas de Dalldorf, sueltas desde cap-24 y envueltas en el repasador de Rosa desde cap-25, entran a la causa con número y con reserva.
+- **Eco de P-018** (pagada en caps. 25-26 y cap-28): el sobre de 1997, declarado ante la comisión.
+- **Progreso de P-010** (la palabra con chasquidos): Javier la dice el domingo 9.
+- **Progreso de P-011** (la astilla): consta en la causa como bien de Javier, en poder de la familia Freire, sin secuestro ni publicidad (`final.md` §10 y §13; pedido 6 del epílogo).
 
 ## Promesas que paga
-- **P-018** El sobre de 1997: Pedro lo declara en público.
 - **P-041** Los domingos de Pedro con Javier: el domingo 9.
+- **P-042** (progreso) La declaración de Lucía de 2003: H-41, con la copia adentro, vuelve al juzgado con el archivo de Valeria (pago fuerte en cap-37).
 - **P-050** Malena y Pedro: 1984 dicho; las notas de servicio.
 - **P-051** Valeria Medina: entrega el archivo con H-9.
 - **P-056** El cuaderno de Rosa como registro: la entrada de las 2:14.
@@ -116,7 +119,7 @@ Ninguna revelación para el lector: lo de 1984 ya lo dijo Olaciregui en cap-30 (
 
 ## Exposición
 - **NECESARIO 1.** Pedro declaró ante la comisión (el sobre de 1997) y la Armada lo sanciona: sin honores ni uniforme. Vía: **documento en fragmentos** (la resolución en la mesa), con la reacción de Pedro y dos líneas de recuerdo.
-- **NECESARIO 2.** El cuaderno de Dalldorf y el archivo de la Custodia (con H-9) entran a la causa; Olaciregui calla. Vía: **objeto** (la caja de plomo en manos de Valeria; el cuaderno con número) y una frase de Valeria en la vereda.
+- **NECESARIO 2.** El cuaderno de Dalldorf (con reserva), el archivo de la Custodia (con H-9 y H-41) y la constancia de la astilla entran a la causa; Olaciregui calla. Vía: **objeto** (las cajas de plomo; el cuaderno con número; el pañuelo sobre la mesa) y una frase de Valeria en la vereda.
 - **NECESARIO 3.** La hora de Rosa: 2:14 del 23 de julio. Vía: **documento** (el cuaderno abierto) y **objeto** (el reloj de Tomás), sin una palabra de explicación.
 - TEXTURA: la venia de los oficiales; Iriarte; el temporal del 7 y 8 en la cordillera como noticia.
 

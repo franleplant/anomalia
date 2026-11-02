@@ -3,7 +3,7 @@
 Base: `escaleta/plan-general.md` §2 (cap-38) y §1 (escalada), `biblia/final.md` §0 (cierre de la Parte Cinco), §9, §10 (cap-38) y §12, `biblia/revelaciones.md` RV-11 (pista de cap-38), `biblia/facciones.md` §3.5, §4.3 y §6.3, `biblia/lugares.md` §1, §5, §7 y §9, `escaleta/hilos.md` y `escaleta/relaciones.md`. Con lo que `decisiones/parte-5.md` pasa de cap-37 a este capítulo: el alba del 20 de septiembre en la puerta del depósito (la Lista, la jueza, la imputación, la disolución del Umbral). Epígrafe (va en `epigrafes/parte-5.md`): registro de Lucía Etchart, 8 de mayo de 2026: la mesa de la bomba de vacío; 2 h 47 min.
 
 ## Objetivo
-La caída se despide. Al alba del 20 de septiembre Pedro, de guardia en la puerta del depósito, ve despertar a los de la cadena y dictar los nombres, ve llegar a la jueza e imputar a una mujer ausente, y cuando la jueza pregunta quién abrió la puerta dice la verdad, aunque con eso le entrega al hombre que les abrió. Cuida a Lucía once días. En octubre, en Caleta de los Loros, donde empezó todo, le da la astilla de su padre; el domingo siguiente come con su padre, su hija, Lucía y Rosa; esa noche duerme de corrido por primera vez desde 2016 y nadie hace la guardia de cuatro.
+La caída se despide. Al alba del 20 de septiembre Pedro, de guardia en la puerta del depósito, ve despertar a los de la cadena y dictar los nombres, ve llegar a la jueza e imputar a una mujer ausente, y cuando la jueza pregunta quién abrió la puerta dice la verdad entera: quién abrió y que ellos sabían que esa noche estaba él; con eso entrega al hombre que les abrió y compromete a Lucía y a su hija. Cuida a Lucía once días. En octubre, en Caleta de los Loros, donde empezó todo, le da la astilla de su padre; el domingo siguiente come con su padre, su hija, Lucía y Rosa; esa noche duerme de corrido por primera vez desde 2016 y nadie hace la guardia de cuatro.
 
 ## POV
 Pedro Freire, 65 años. Del domingo 20 de septiembre al lunes 12 de octubre de 2026.
@@ -12,7 +12,7 @@ Pedro Freire, 65 años. Del domingo 20 de septiembre al lunes 12 de octubre de 2
 - **La puerta del pabellón del lote Huemul, Centro Atómico Bariloche, domingo 20 de septiembre, de las 05:00 a las 09:00.** Detalles de `lugares.md` §1 distintos de cap-37: la luz que entra por la puerta abierta; la olla vacía de Facundo en la vereda; el sello del juzgado roto en el piso. Hace de **tribunal**.
 - **El Hospital Zonal de Bariloche, del 20 al 30 de septiembre.** Detalles de §2 distintos de cap-35: el ascensor; una silla de acompañante junto a la ventana. Hace de **puesto de guardia**.
 - **La ruta y Caleta de los Loros, del 3 al 6 de octubre.** Detalles de §9 (2026): la barranca de ripio, los agujeros de los loros en el acantilado, el cartel de área protegida, nadie; el mar que se va y vuelve rápido; la carta náutica vieja de Pedro con la declinación de otro tiempo. Hace de **origen**: el lugar del crimen de 1945, del testimonio de cap-13 y ahora de la despedida. Clima: primavera ventosa, luz larga.
-- **Residencia Los Tilos y el departamento de Pedro frente al puerto, Mar del Plata, domingo 11 y lunes 12 de octubre.** Detalles de §7.3 y §7.1 distintos de cap-36: el deck con las sillas de plástico; la torta de cumpleaños de otra residente; el olor a caldo del domingo; la ventana de la guardia de cuatro; el faro de Punta Mogotes al sur. Hace de **casa**.
+- **Residencia Los Tilos y el departamento de Pedro frente al puerto, Mar del Plata, domingo 11 y lunes 12 de octubre.** Detalles de §7.3 y §7.1 distintos de cap-36: el deck con las sillas de plástico; la caja de alfajores de otra residente (sin torta: la torta es de los cien años, cap-99); el olor a caldo del domingo; la ventana de la guardia de cuatro; el faro de Punta Mogotes al sur. Hace de **casa**.
 
 ## Extensión objetivo
 **Extensión objetivo**: 4.500 palabras
@@ -25,9 +25,9 @@ Pedro Freire, 65 años. Del domingo 20 de septiembre al lunes 12 de octubre de 2
 
 ### Escena 1 — El alba en la puerta
 - **Objetivo de Pedro:** sostener la puerta hasta que Lucía vuelva, sin impedir nada que sea verdad.
-- **Conflicto:** desde las cinco, los de la cadena despiertan de a uno (seis, ocho, diez horas) y dictan a la cámara de Malena los nombres que oyeron; Nadia los escribe en un cuaderno con tres columnas (hora, nombre, quién lo dijo) y marca los que se repiten. Ismael despierta, se queda sentado en la colchoneta y dice que la Comunidad se terminó: que lo que hay ahora es esto, y dicta los nombres que oyó. Susana despierta, se sienta junto a su hija y no la suelta. Al alba llegan la jueza y Gendarmería. La jueza le pregunta a Pedro quién es y qué hace ahí; la hora y lo que pasó adentro los tiene en el video de Malena y en la planilla de Gastón, y no se los pide. Le pregunta lo único que no está filmado: quién abrió la puerta. Pedro vio al oficial sacar la llave mirando a Lucía. Callarlo protege al hombre que les abrió; decirlo lo entrega, y deja dicho también que nadie se lo pidió.
-- **Resultado:** sí, pero. Pedro contesta "De guardia, señora" y después: "La abrió él. Nadie se lo pidió." El oficial asiente a Pedro, entrega su arma reglamentaria a un superior y queda sumariado. La jueza incorpora la Lista a la causa como testimonio, con las actas, e imputa a Lucía, que está ausente en una colchoneta con suero. Nadia le entrega a la jueza, con la Lista, la piedra del Umbral.
-- **La decisión:** decir quién abrió. Costo: le entrega a la jueza al único de uniforme que eligió como ellos, y lo hace delante de él. Pregunta moral: la verdad entera aunque perjudique a un aliado (lo que él no hizo en 1984, ahora contra alguien que no es él).
+- **Conflicto:** desde las cinco, los de la cadena despiertan de a uno (seis, ocho, diez horas) y dictan a la cámara de Malena los nombres que oyeron; Nadia los escribe en un cuaderno con tres columnas (hora, nombre, quién lo dijo) y marca los que se repiten. Ismael despierta, se queda sentado en la colchoneta y dice que la Comunidad se terminó: que lo que hay ahora es esto, y dicta los nombres que oyó. Susana despierta, se sienta junto a su hija y no la suelta. Al alba llegan la jueza y Gendarmería. La jueza le pregunta a Pedro quién es y qué hace ahí; la hora y lo que pasó adentro los tiene en el video de Malena y en la planilla de Gastón, y no se los pide. La apertura no está filmada: Malena llamó a la prensa con la puerta ya abierta, de espaldas, al teléfono; el prefecto que no se corrió dio por radio una versión, y la jueza quiere la de un testigo. Le pregunta quién abrió la puerta. Pedro vio al oficial sacar la llave mirando a Lucía, y sabe lo que no vio nadie de afuera: que Malena tenía los turnos y que Lucía eligió la noche por él. Callar lo protege; decir quién abrió lo entrega; decir también lo de los turnos compromete a Lucía, ausente en la colchoneta, y a su hija, y le saca al oficial algo del peso de haber decidido solo.
+- **Resultado:** sí, pero. Pedro contesta "De guardia, señora" y después: "La abrió él. Nadie se lo pidió." Y sin que se lo pregunte: "Sabíamos que esta noche estaba él." El oficial asiente a Pedro, entrega su arma reglamentaria a un superior y queda sumariado. La jueza incorpora la Lista a la causa como testimonio, con las actas; imputa a Lucía, la que tocó contra la orden, que está ausente en una colchoneta con suero; cita a Pedro, a Malena y a los ciento ochenta como testigos. Nadia le entrega a la jueza, con la Lista, la piedra del Umbral.
+- **La decisión:** decir quién abrió y que sabían que estaba él. Costo: le entrega a la jueza al único de uniforme que eligió como ellos, delante de él, y pone en la causa a Lucía y a Malena por haber elegido la noche. Pregunta moral: la verdad entera aunque perjudique a un aliado y a los suyos (lo que él no hizo en 1984, ahora contra los que quiere).
 
 ### Escena 2 — Once días
 - **Objetivo de Pedro:** estar despierto cuando ella vuelva.
@@ -38,26 +38,26 @@ Pedro Freire, 65 años. Del domingo 20 de septiembre al lunes 12 de octubre de 2
 ### Escena 3 — La caleta
 - **Objetivo de Pedro:** llevar a Lucía, que todavía camina despacio, al lugar donde empezó todo, y darle algo antes de volver a Mar del Plata.
 - **Conflicto:** Pedro no puede manejar (el cardiólogo); maneja Lucía, que tiene desde el 2 de octubre el alta del neurólogo para manejar, en el auto que les presta Gastón, con el magnetómetro de mano "por si acaso" en la guantera. En la radio, el 1 de octubre: el lago creció con las lluvias y el deshielo, Prefectura avisa por los troncos a la deriva; la boca de agua del Brazo quedó tapada, y el gobierno decide no excavar la galería "por ahora". Malena les reenvía un correo: la historiadora del Museo Gross-Rosen, que recibió las actas de la Lista, confirma que los pueblos, las edades y los transportes cuadran con lo documentado, sin que ningún nombre coincida con una víctima real identificable. De noche, en un hotel de San Antonio Oeste, Pedro oye a Lucía dictar al teléfono, en voz baja, un registro: "Tomás Yáñez, 2026. Pedido: sostener. Duración del pedido: cuarenta y un minutos. Costo: excede." En la caleta, la marea se va rápido.
-- **Resultado:** sí, pero. Pedro le da la astilla de su padre, en el pañuelo de su padre. Lucía la agarra con la mano desnuda: está tibia, como siempre. Ninguno sabe qué va a hacer ella con eso.
-- **La decisión:** darle la astilla a Lucía. Costo: el último objeto de la noche de su padre sale de la familia Freire; le da a ella la tentación de volver a mirar. Pregunta moral: la herencia de un testigo se le da a quien eligió mirar, no a quien lleva el apellido.
+- **Resultado:** sí, pero. Pedro le da la astilla de su padre, envuelta en el pañuelo de su padre. Lucía no la desenvuelve: cierra la mano sobre la tela y la siente tibia a través de ella (con la piel, la ausencia se cobraría). Contesta con una hora, mirando el agua: "Once y veinte." Pedro la repite, como se repite un parte. Ninguno sabe qué va a hacer ella con eso.
+- **La decisión:** darle la astilla a Lucía. Costo: el último objeto de la noche de su padre sale de la familia Freire, y lo que consta en la causa ("en poder de la familia", cap-36) deja de ser exacto: Pedro lo sabe y lo hace igual; le da a ella, imputada, la tentación de volver a mirar. Pregunta moral: la herencia de un testigo se le da a quien eligió mirar, no a quien lleva el apellido.
 
 ### Escena 4 — El domingo y la noche
 - **Objetivo de Pedro:** un domingo entero, sin guardia.
 - **Conflicto:** casi ninguno, a propósito; el conflicto es el cuerpo de Pedro, que no sabe estar quieto: se levanta a las cuatro sin despertador desde 2016.
-- **Resultado:** sí, el único sí limpio del capítulo. Caldo gallego en la olla grande de su madre; la torta de cumpleaños de otra residente, que reparten a todos; Javier que saluda a Lucía con la mano en la gorra que no tiene; Rosa que anota algo con birome verde y no dice qué; Malena que le pasa el pan y le dice "pa". Esa noche Pedro se acuesta y duerme de corrido. Se despierta con luz de día, a las ocho.
+- **Resultado:** sí, el único sí limpio del capítulo. Caldo gallego en la olla grande de su madre; la caja de alfajores de otra residente, que cumple noventa y cuatro y reparte a todos; Javier que saluda a Lucía con la mano en la gorra que no tiene; Rosa que anota algo con birome verde y no dice qué; Malena que le pasa el pan y le dice "pa". Esa noche Pedro se acuesta y duerme de corrido. Se despierta con luz de día, a las ocho.
 - **La decisión:** ninguna en la superficie: no poner el despertador, no levantarse a las cuatro. Es la decisión que el libro le venía pidiendo: dejar la guardia. Costo: ninguno; o todo lo que la guardia le daba.
 
 ## Beats
 1. **Apertura, salto de tiempo.** Seis horas después de que Lucía soltara (hacia las once de la noche): Pedro en la puerta del pabellón, de espaldas a la calle, a las cinco de la mañana. Adentro, una mujer de la playa abre los ojos, pide un vaso de agua y, antes de tomarlo, dice un nombre y un pueblo. Malena levanta la cámara.
 2. Los que despiertan dictan, de a uno, lo que oyeron. Nadia los escribe en un cuaderno con tres columnas (hora, nombre, quién lo dijo) y marca con una cruz los que se repiten. Los nombres no son los mismos para todos; se superponen. Ismael despierta, se sienta, se saca la túnica que tenía debajo de la campera y dice que la Comunidad se terminó, que lo que hay ahora es esto, y dicta los suyos. Susana despierta y no suelta la mano de su hija.
-3. Al alba, la jueza y Gendarmería en la vereda, entre las ollas vacías. La jueza a Pedro: "¿Usted quién es?" "De guardia, señora." La jueza no le pide la hora: la tiene filmada. Le pregunta quién abrió la puerta. El oficial del parte está a dos metros. Pedro: "La abrió él. Nadie se lo pidió."
-4. El oficial asiente a Pedro y entrega el arma a un superior. La jueza incorpora la Lista a la causa con las actas e imputa a Lucía, ausente en la colchoneta con el suero colgado de una viga. Nadia le da a la jueza, con el cuaderno de tres columnas, la piedra del Umbral que le pidió a Funes en la playa.
+3. Al alba, la jueza y Gendarmería en la vereda, entre las ollas vacías. La jueza a Pedro: "¿Usted quién es?" "De guardia, señora." La jueza no le pide la hora: la tiene filmada. La puerta, no: le pregunta quién la abrió. El oficial del parte está a dos metros. Pedro: "La abrió él. Nadie se lo pidió." Y después de un momento, sin que se lo pregunte: "Sabíamos que esta noche estaba él." Malena, con la cámara baja, no lo desmiente.
+4. El oficial asiente a Pedro y entrega el arma a un superior. La jueza incorpora la Lista a la causa con las actas, imputa a Lucía, ausente en la colchoneta con el suero colgado de una viga, y cita como testigos a Pedro, a Malena y a los ciento ochenta. Nadia le da a la jueza, con el cuaderno de tres columnas, la piedra del Umbral que le pidió a Funes en la playa.
 5. Once días: el hospital, la sonda, el suero, "estupor"; la silla de acompañante junto a la ventana. Pedro, Susana y Nadia en turnos. Pedro no duerme a las cuatro: no duerme a ninguna hora fija.
 6. El 30 de septiembre, a media mañana, Lucía parpadea. Pedro: "Treinta de septiembre. Once y diez. Diez días y doce horas." Ella le pide la copia del cuaderno de Rosa; la abre en la entrada del 28 de marzo, 03:40; la mira; la cierra.
 7. La ruta, en el auto de Gastón: Lucía maneja, con el alta del neurólogo en la guantera junto al magnetómetro, Pedro de copiloto, con su carta náutica vieja en las rodillas, corrigiéndole rumbos que no hacen falta. En la radio, el lago crecido, los troncos a la deriva, la boca de agua tapada, "por ahora". El correo de la historiadora de Gross-Rosen, leído en voz alta por Pedro en una estación de servicio de la meseta.
 8. Hotel en San Antonio Oeste. Pedro, despierto a las cuatro por costumbre, oye a Lucía dictar al teléfono, en la otra cama, en voz baja: "Tomás Yáñez, 2026. Pedido: sostener. Duración del pedido: cuarenta y un minutos. Costo: excede." No le dice que la oyó.
-9. Caleta de los Loros: la barranca de ripio, los agujeros de los loros, el cartel de área protegida, nadie. La marea que se va. Pedro saca del bolsillo el pañuelo de su padre con la astilla y se lo da. Ella la agarra con la mano desnuda. Está tibia. "Es tuya." Lucía no contesta.
-10. Domingo 11 en Los Tilos: el caldo gallego; la torta de otra residente que cumple noventa y cuatro; Javier que le hace a Lucía la venia con la mano en la gorra que no tiene; Rosa que anota algo y no dice qué; Malena que le pasa el pan: "Tomá, pa."
+9. Caleta de los Loros: la barranca de ripio, los agujeros de los loros, el cartel de área protegida, nadie. La marea que se va. Pedro saca del bolsillo el pañuelo de su padre con la astilla adentro y se lo da. "Es tuya." Ella no lo desenvuelve: cierra la mano sobre la tela. Mira el agua y dice la hora: "Once y veinte." Pedro: "Once y veinte."
+10. Domingo 11 en Los Tilos: el caldo gallego; la caja de alfajores de otra residente que cumple noventa y cuatro (sin torta); Javier que le hace a Lucía la venia con la mano en la gorra que no tiene; Rosa que anota algo y no dice qué; Malena que le pasa el pan: "Tomá, pa."
 11. Esa noche, en el departamento frente al puerto, Pedro se acuesta sin poner el despertador.
 12. **Cierre, consecuencia sin gancho.** Se despierta con luz de día, a las ocho. Por primera vez desde 2016 durmió de corrido. La ventana de la guardia de cuatro, con el puerto atrás y la taza limpia en la mesada, quedó sin nadie.
 
@@ -68,15 +68,15 @@ Pedro Freire, 65 años. Del domingo 20 de septiembre al lunes 12 de octubre de 2
 - **Paz** en los beats 10 a 12: "pa" paga cap-11, cap-18 y la herida de toda la relación con Malena. La ventana vacía carga cap-02 (la guardia de cuatro) y el corazón de todo el libro. Medio: la imagen quieta, sin comentario.
 
 ## Respiro
-El domingo entero: el caldo, la torta de la residente de noventa y cuatro años que reparte porciones con cuchillo de plástico y le pregunta a Lucía si es la novia del capitán ("Negativo", dice Pedro); Javier con la venia; Malena con el pan. Y en la ruta, Pedro de copiloto corrigiendo rumbos con una carta náutica de otro tiempo.
+El domingo entero: el caldo, la residente de noventa y cuatro años que reparte alfajores de una caja de cartón y le pregunta a Lucía si es la novia del capitán ("Negativo", dice Pedro); Javier con la venia; Malena con el pan. Y en la ruta, Pedro de copiloto corrigiendo rumbos con una carta náutica de otro tiempo.
 
 ## Relaciones
-- **R-01 Lucía y Pedro:** once días de guardia; el parte al despertar; la astilla en la caleta. Estado: la herencia.
+- **R-01 Lucía y Pedro:** él la pone en la causa diciendo lo de los turnos; once días de guardia; el parte al despertar; la astilla en la caleta, y ella le contesta con la hora. Estado: la herencia.
 - **R-02 Pedro y Malena:** el domingo, "Tomá, pa." Estado: padre e hija (cerrada).
 - **R-03 Pedro y Javier:** el último domingo del libro, con caldo, Lucía, Malena y Rosa. Estado: (cierra en cap-99).
 - **R-16 Javier y Rosa (y Pedro):** Rosa anota algo y no dice qué. Estado: (cierra en cap-99).
 - **R-14 Lucía y Nadia** (cierre que `relaciones.md` ponía en cap-37): Nadia organiza la Lista, entrega la piedra de su hermano y la cuida once días. Estado: cerrada.
-- **Pedro y el oficial del parte** (P-501): Pedro dice que abrió él; el oficial asiente. Cerrada.
+- **R-19 El oficial del parte** (P-501): Pedro dice que abrió él y que sabían que estaba de guardia; el oficial asiente. Estado: cerrada (el que abrió).
 - **R-15 Lucía e Ismael** (cierre que `relaciones.md` ponía en cap-37): disuelve la Comunidad en la Lista. Estado: cerrada.
 - **R-04 Lucía y Susana**: Susana no le suelta la mano al despertar (sin cambio de estado: ya cerrada en cap-37).
 - Hilos que mueve: H-01 (la astilla pasa a Lucía), H-04 (cierra: el lago tapa la boca de agua; "por ahora"), H-07 (cierra: el Umbral se disuelve en la Lista), H-12 (cierra: la Lista y la confirmación de Gross-Rosen), H-13 (la imputación; la causa abierta), H-14 (la astilla; la entrada del 28 de marzo), H-15 (cierra: nadie hace la guardia de cuatro).
@@ -89,13 +89,13 @@ Ninguna.
 - **P-025** (eco) Dónde está la galería: bajo la ladera y bajo el agua crecida, "por ahora".
 
 ## Promesas que paga
-- **P-011** La astilla de Javier: su destino, en la caleta (y su eco en la última línea de cap-99).
+- **P-011** La astilla de Javier: su destino, en la caleta, envuelta en el pañuelo (y su eco en la última línea de cap-99, con la mano sobre la tela).
 - **P-007 y P-043** Hanna y los nombres: la Lista dictada y confirmada por Gross-Rosen (cierre).
 - **P-039** La guardia de cuatro: esa noche no la hace nadie (cierre).
 - **P-041** Los domingos de Pedro con Javier: el último del libro.
 - **P-050** Malena y Pedro: "pa" (cierre).
 - **P-067** La jueza: incorpora la Lista e imputa a Lucía.
-- **P-501** El oficial del parte: Pedro dice quién abrió; él asiente, entrega el arma y queda sumariado (consecuencia del pago de cap-37; eco de la libreta de cap-34).
+- **P-501** El oficial del parte: Pedro dice quién abrió y que sabían que estaba él; el oficial asiente, entrega el arma y queda sumariado (consecuencia del pago de cap-37; eco de la libreta de cap-34).
 - **P-078** La piedra del Umbral: Nadia se la entrega a la jueza con la Lista (`facciones.md` §3: "la entrega a la justicia en septiembre").
 
 ## Pistas
@@ -117,12 +117,12 @@ La historiadora del Museo Gross-Rosen confirma que la Lista cuadra con lo docume
 - **NECESARIO 1.** La Lista: los que despiertan dictan los nombres; la jueza la incorpora a la causa e imputa a Lucía. Vía: **hallazgo** en escena (la mujer que pide agua y dice un nombre; el cuaderno de Nadia) y **conflicto** breve (la jueza en la puerta).
 - **NECESARIO 2.** El lago creció el 1 de octubre y tapó la boca de agua; el gobierno no excava "por ahora". Vía: **documento** (la radio en el auto), en una línea.
 - **NECESARIO 3.** La confirmación del Museo Gross-Rosen. Vía: **documento** (el correo, leído en voz alta por Pedro en una estación de servicio), en dos líneas.
-- TEXTURA: la sonda y el "estupor"; el hotel de San Antonio Oeste; la torta de la residente.
+- TEXTURA: la sonda y el "estupor"; el hotel de San Antonio Oeste; los alfajores de la residente.
 
 ## Reglas del objeto en juego
 - **R2** (por dentro, un instante; afuera, once días): Lucía vuelve lúcida y con lo que vio intacto.
 - **R4** (al ausente no se lo despierta; no traga): la sonda y el suero del hospital.
-- **R13 y R20**, de lejos: la astilla en la mano de Lucía; tibia, como siempre (`sistema.md` §1); nadie la usa. La astilla da fragmentos, no la cara entera: el lector lo sabe y Lucía también.
+- **R13 y R20**, de lejos: la astilla en la mano de Lucía, a través del pañuelo; tibia, como siempre (`sistema.md` §1); nadie la usa. Con la piel, en la caleta, la ausencia se cobraría (R1, R2): por eso no la desenvuelve. La astilla da fragmentos, no la cara entera: el lector lo sabe y Lucía también.
 - Ninguna regla resuelve nada en el capítulo.
 
 ## Apertura
@@ -133,10 +133,10 @@ La historiadora del Museo Gross-Rosen confirma que la Lista cuadra con lo docume
 
 ## Necesidades de investigación
 1. **Paciente en estupor once días** (`sistema.md` §11, punto 4): qué hace un hospital (sonda, suero, posición, diagnóstico), qué parte da a la justicia si la paciente está imputada.
-2. **Imputación de una persona inconsciente**: cómo se notifica y qué medidas puede tomar la jueza (prohibición de salir del país, de acercarse al depósito); si Lucía puede viajar a Río Negro y Buenos Aires con la causa abierta.
+2. **Imputación de una persona inconsciente**: cómo se notifica y qué medidas puede tomar la jueza (prohibición de salir del país, de acercarse al depósito); si Lucía puede viajar a Río Negro y Buenos Aires con la causa abierta; si a quienes participaron sin tocar el núcleo se los cita como testigos o se los imputa.
 3. **Sumario a un oficial de Prefectura** que abre la puerta de un depósito judicial: qué se le retira en el momento (arma, credencial) y quién; cómo pregunta una jueza a un testigo en el lugar quién abrió.
-8. **Alta para manejar** después de once días de estupor con sonda: qué evalúa un neurólogo y en cuántos días puede darla.
-4. **Crecida del Nahuel Huapi el 1 de octubre de 2026** (HECHO, `patagonia-hoy.md`): cómo lo comunicó Prefectura; cuánto sube el lago en una semana de lluvias y deshielo.
-5. **Ruta Bariloche–San Antonio Oeste–Caleta de los Loros–Mar del Plata** en auto: tramos, horas, dónde se duerme; estación de servicio en la meseta.
-6. **Museo Gross-Rosen** (`final.md` §14, punto 10): qué puede verificar una historiadora de esa institución sobre subcampos, pueblos y transportes, sin nombres reales; cómo contesta un pedido de un periodista extranjero.
-7. **Caleta de los Loros en octubre**: marea, viento, si hay guardaparque y acceso por la barranca.
+4. **Alta para manejar** después de once días de estupor con sonda: qué evalúa un neurólogo y en cuántos días puede darla.
+5. **Crecida del Nahuel Huapi el 1 de octubre de 2026** (HECHO, `patagonia-hoy.md`): cómo lo comunicó Prefectura; cuánto sube el lago en una semana de lluvias y deshielo.
+6. **Ruta Bariloche–San Antonio Oeste–Caleta de los Loros–Mar del Plata** en auto: tramos, horas, dónde se duerme; estación de servicio en la meseta.
+7. **Museo Gross-Rosen** (`final.md` §14, punto 10): qué puede verificar una historiadora de esa institución sobre subcampos, pueblos y transportes, sin nombres reales; cómo contesta un pedido de un periodista extranjero.
+8. **Caleta de los Loros en octubre**: marea, viento, si hay guardaparque y acceso por la barranca; hora de la bajamar del día del viaje (la hora que dice Lucía).

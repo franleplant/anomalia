@@ -10,8 +10,7 @@ Lucía Etchart, 45 años. Septiembre de 2026, hasta la noche del sábado 19; el 
 
 ## Ubicación y fecha
 - **La entrada del personal del Centro Atómico Bariloche, lunes 7 de septiembre** (la oferta). Detalles de `lugares.md` §1: pasillos de linóleo, termos de agua caliente en cada oficina. Hace de **tentación**: la institución que le ofrece volver.
-- **El juzgado, jueves 10** (dossier: sede de la jueza). Hace de **obstáculo**.
-- **El ahumadero de Colonia Suiza, del sábado 12 al martes 15**: el olor que se queda en la ropa; la tele de la cocina. Hace de **sala de guardia**.
+- **El ahumadero de Colonia Suiza, del jueves 10 al martes 15**: el olor que se queda en la ropa; la tele de la cocina; la resolución de la jueza, impresa, sobre la mesa larga. Hace de **sala de guardia**.
 - **El cementerio de Bariloche, sábado 19 a la mañana** (dossier): la tumba de Raúl. Hace de **espejo**.
 - **La puerta del pabellón del lote Huemul y el depósito, sábado 19 a la noche.** Detalles de §1 (el depósito, en septiembre): la avenida Bustillo con las cámaras; el cerco; el pabellón de cap-01; piso de cemento, el núcleo sobre tacos de madera bajo una lona, el sello del juzgado; colchonetas en el piso y suero colgado de las vigas; afuera, la olla de Facundo en la vereda. Hace de **altar y de tribunal**: el lugar donde empezó el catálogo (cap-01) y donde termina el pedido.
 
@@ -20,10 +19,9 @@ Clima: primavera temprana en Bariloche, noches todavía de helada, días más la
 ## Extensión objetivo
 **Extensión objetivo**: 5.500 palabras
 - Escena 1, la credencial (lunes 7): 700.
-- Escena 2, la jueza (jueves 10): 500.
-- Escena 3, la cuenta (ahumadero, 12 a 15): 1.000.
-- Escena 4, la tumba (sábado 19, mañana): 800.
-- Escena 5, la puerta y la cadena (sábado 19, noche): 2.500.
+- Escena 2, la resolución y la cuenta (ahumadero, 10 a 15): 1.200.
+- Escena 3, la tumba (sábado 19, mañana): 800.
+- Escena 4, la puerta y la cadena (sábado 19, noche): 2.800.
 
 ## Escenas
 
@@ -33,49 +31,43 @@ Clima: primavera temprana en Bariloche, noches todavía de helada, días más la
 - **Resultado:** no. Rechaza; deja la credencial sobre el mostrador de la entrada del personal. Es la última vez que entra por esa puerta.
 - **La decisión:** devolver la credencial. Costo: la carrera, el concurso, el Centro que fue su armadura. Pregunta moral: la pertenencia a la institución contra lo que vio.
 
-### Escena 2 — La jueza
-- **Objetivo de Lucía:** que la jueza autorice la sesión.
-- **Conflicto:** Estados Unidos reclama el núcleo; la Cancillería pide prudencia; los peritos médicos dicen que es un riesgo (Lucía misma les dio las cifras: sola, el pedido cuesta unos setenta y siete días y la mata). La jueza no es enemiga: es una jueza.
-- **Resultado:** no. Se la prohíbe.
-- **La decisión:** no pedir de nuevo; no apelar. Costo: lo que haga desde ahora es contra una orden judicial. Pregunta moral: la ley que protege contra la verdad que necesita testigos (escena corta; la decisión se completa en la escena 3).
-
-### Escena 3 — La cuenta
+### Escena 2 — La resolución y la cuenta
 - **Objetivo de Lucía:** decidir si lo hace igual, y cómo, sin que nadie muera.
-- **Conflicto:** en la tele de la cocina, Caroline, en una audiencia del Senado de Estados Unidos, se saca un guante antes de leer y lee una declaración escrita por abogados, sin decir "my grandfather": lo que vio en la playa no lo cuenta nunca. Gastón llega con su nota técnica: Hermanus no registró nada el 23 de julio; la caída del 30 de junio fue la tormenta (Kp 4+); la de las 2:14, en su estación frente al Brazo, fue local y no tiene explicación natural; y el lóbulo africano se ahonda más rápido que el nuestro. La publica como nota técnica y su amigo de Hermanus la hace circular entre los geofísicos del Atlántico Sur. Nadia se opone a la sesión: once días de una persona inmóvil, aunque la cuiden. Lucía hace la cuenta en voz alta: setenta y siete días de pedido; con una cadena de unas ciento ochenta personas, el foco paga la séptima parte (unos once días) y los demás de seis a diez horas (R10).
-- **Resultado:** sí, pero. Lo van a hacer el sábado 19 a la noche, de frente: Nadia con suero y voluntarios, colchonetas, Gastón con la planilla, Malena con la cámara, Facundo cocinando en la vereda "porque es público". La noche la elige Lucía: Malena, que filma la guardia del pabellón desde la Bustillo hace dos semanas para su nota, tiene los turnos, y el oficial del parte está de guardia los sábados a la noche. "Ese sábado está él." No le van a pedir nada: que elija él. La prensa se avisa a la hora de llegar, no antes (Malena llama desde la vereda), para que nadie refuerce la guardia. Pero Pedro no puede estar en la cadena: el corazón.
-- **La decisión:** hacerlo de frente y no a escondidas, la noche en que está él. Costo: la imputación segura; exponer a ciento ochenta personas a un delito; y poner al oficial ante una elección que le puede costar la carrera sin habérselo preguntado. Pregunta moral: la desobediencia que se muestra contra el secreto que protege.
+- **Conflicto:** el jueves 10 llega la resolución de la jueza y Lucía la lee en la mesa larga, en fragmentos: no hay sesión (Estados Unidos reclama el núcleo; la Cancillería pide prudencia; los peritos médicos dicen que es un riesgo, con las cifras que Lucía misma les dio: sola, unos setenta y siete días, y la mata); cita su planilla ("fuera de la Anomalía, se duerme"). La jueza no es enemiga: es una jueza. Malena la publica esa tarde. En la tele de la cocina, Caroline, en una audiencia del Senado de Estados Unidos, se saca un guante antes de leer y lee una declaración escrita por abogados, sin decir "my grandfather": lo que vio en la playa no lo cuenta nunca. Gastón llega con su nota técnica: Hermanus no registró nada el 23 de julio; la caída del 30 de junio fue la tormenta (Kp 4+); la de las 2:14, en su estación frente al Brazo, fue local y no tiene explicación natural; y el lóbulo africano se ahonda más rápido que el nuestro. La publica como nota técnica y su amigo de Hermanus la hace circular entre los geofísicos del Atlántico Sur. Nadia se opone a la sesión: once días de una persona inmóvil, aunque la cuiden. Lucía hace la cuenta en voz alta: setenta y siete días de pedido; con una cadena de unas ciento ochenta personas, el foco paga la séptima parte (unos once días) y los demás de seis a diez horas (R10).
+- **Resultado:** sí, pero. Lo van a hacer el sábado 19 a la noche, de frente: Nadia con suero y voluntarios, colchonetas, Gastón con la planilla, Malena con la cámara, Facundo cocinando en la vereda "porque es público". La noche la elige Lucía: Malena, que filma la guardia del pabellón desde la Bustillo desde principios de septiembre para su nota, tiene los turnos, y el oficial del parte está de guardia los sábados a la noche. "Ese sábado está él." No le van a pedir nada: que elija él. La prensa se avisa cuando la puerta ya esté abierta, no antes (Malena llama desde la vereda), para que nadie refuerce la guardia. Pero Pedro no puede estar en la cadena: el corazón.
+- **La decisión:** no apelar y hacerlo igual, de frente y no a escondidas, la noche en que está él. Costo: lo que haga desde ahora es contra una orden judicial; la imputación segura; exponer a ciento ochenta personas a un delito; y poner al oficial ante una elección que le puede costar la carrera sin habérselo preguntado. Pregunta moral: la ley que protege contra la verdad que necesita testigos; la desobediencia que se muestra contra el secreto que protege.
 
-### Escena 4 — La tumba
+### Escena 3 — La tumba
 - **Objetivo de Lucía:** decirle a su madre qué va a mostrar primero.
 - **Conflicto:** en la tumba de Raúl, Susana, que siempre dijo "tu padre" y nunca "Raúl", tiene que oír que su hija va a mostrarle a ciento ochenta desconocidos lo que declaró en 2003. Susana decide estar en la cadena, a la izquierda de Lucía: "Yo también estaba." Lucía lleva en la mochila el último cuaderno de su padre.
 - **Resultado:** sí, pero. Susana va a estar. Y por primera vez dice "Raúl".
 - **La decisión:** empezar por 2003, delante de su madre. Costo: la vergüenza ante la persona que más la conoce, y que su madre vea a su marido otra vez sobrio en la misma noche. Pregunta moral: mostrar primero lo propio.
 
-### Escena 5 — La puerta y la cadena
+### Escena 4 — La puerta y la cadena
 - **Objetivo de Lucía:** liberar lo que el testigo guarda, empezando por ella, y sobrevivir.
-- **Conflicto:** la puerta del pabellón, con prefectos de guardia y el sello del juzgado; la prensa en la Bustillo, llamada desde la vereda; ciento ochenta personas. La seguridad del Centro no frena a ciento ochenta personas con cámaras en el cerco y se lo deja a Prefectura (dossier, `final.md` §14, punto 5). Adentro, el núcleo lleva dos meses de cajón, dormido (R16): los ciento ochenta lo despiertan mirándolo, y durante horas pierden decenas de minutos de pie, de a muchos, con los ojos abiertos (R15); Lucía espera con la planilla y el cronómetro, contra la ansiedad de todos, a que el costo baje.
-- **Resultado:** sí, pero. El oficial que escribió el parte en la playa, de guardia esa noche como Lucía calculó, abre la puerta sin que nadie se lo pida, y los otros prefectos se corren; la cadena se arma; Lucía toca, pide y suelta. Cuando llega la policía, Nadia, en la puerta, le dice lo que la regla dice: "Si mueven a uno, lo matan." (R17, R4). Nadie entra hasta el alba. El costo es de Lucía: once días.
+- **Conflicto:** la puerta del pabellón, con tres prefectos de guardia y el sello del juzgado; ciento ochenta personas en la vereda de la Bustillo. La seguridad del Centro no frena a ciento ochenta personas en el cerco y se lo deja a Prefectura (dossier, `final.md` §14, punto 5). El oficial del parte abre sin que nadie se lo pida; uno de los otros dos se corre, el tercero no: se planta, mira al oficial y llama por radio a su superior. El oficial le sostiene la mirada sin tocarlo, y los ciento ochenta entran por el costado. Esa llamada es la que trae a la policía más tarde. Recién con la puerta abierta Malena llama a la prensa: la apertura no está filmada; lo que se filma es una puerta ya abierta. Adentro, el núcleo lleva dos meses de cajón, dormido (R16): los ciento ochenta lo despiertan mirándolo, y durante horas pierden decenas de minutos de pie, de a muchos, con los ojos abiertos (R15); Lucía espera con la planilla y el cronómetro, contra la ansiedad de todos, a que el costo baje. Esa espera es la tensión real de la escena.
+- **Resultado:** sí, pero. La cadena se arma; Lucía toca, pide y suelta. Cuando llega la policía, llamada por el prefecto que no se corrió, Nadia, en la puerta, le dice lo que la regla dice: "Si mueven a uno, lo matan." (R17, R4). Nadie entra hasta el alba. El costo es de Lucía: once días.
 - **La decisión:** tocar sin guantes y pedir en voz alta, delante de todos, el orden: 2003, las noches de su padre, Hanna. Costo: once días de su vida; una causa penal; ser para siempre "la que vio". Pregunta moral: la última respuesta de Lucía a la pregunta del libro.
 
 ## Beats
 1. **Apertura, en diálogo.** El gerente, en la entrada del personal, con un termo en la mano: "Firmás y el lunes tenés la credencial." Lucía ya la tiene en la mano. La deja sobre el mostrador. "Ya la tenía."
-2. El juzgado: la nota de Estados Unidos, la Cancillería, los peritos con las cifras que ella misma les dio. La jueza: no. Lucía no pide de nuevo.
-3. El ahumadero: Caroline en la tele, ante el Senado; antes de leer se saca un guante, y lee una declaración de abogados sin decir "my grandfather". Facundo apaga la tele sin preguntar.
+2. Jueves 10, el ahumadero: la resolución impresa sobre la mesa larga, leída en fragmentos (la nota de Estados Unidos, la Cancillería, los peritos con las cifras que ella misma les dio, la planilla citada). No. Lucía no apela. Malena la publica esa tarde.
+3. Caroline en la tele, ante el Senado; antes de leer se saca un guante, y lee una declaración de abogados sin decir "my grandfather". Facundo apaga la tele sin preguntar.
 4. Gastón con la nota técnica impresa: Hermanus, nada el 23 de julio; la del 30 de junio, la tormenta; la de las 2:14, local y sin explicación natural; el lóbulo africano, más rápido. "La tormenta de junio me hizo quedar como un tonto; la de julio no fue tormenta." Va a circular entre los geofísicos del Atlántico Sur.
 5. La cuenta en voz alta, contra Nadia: setenta y siete días sola; once con ciento ochenta; de seis a diez horas cada uno. Nadia acepta con condiciones (colchonetas, suero, voluntarios, ella afuera de la cadena). Facundo: "Doscientos. Cocino en la vereda." Malena pone sobre la mesa los turnos de la guardia del pabellón, anotados desde la Bustillo. Lucía: "Ese sábado está él." Pedro, por teléfono desde Mar del Plata: va a venir; va a estar en la puerta.
 6. La tumba de Raúl, a la mañana del 19. Susana con flores de supermercado. Lucía le dice qué va a mostrar primero. Susana: "Yo también estaba. Ponete a mi lado." Después, mirando la lápida: "Raúl." Lucía lleva en la mochila el último cuaderno de su padre y el cronómetro.
-7. La noche: Malena llama a la prensa desde la vereda cuando ya están todos; la Bustillo se llena de cámaras; ciento ochenta personas de la playa con mantas; Malena con la cámara; Nadia con el suero; Gastón con la planilla; Dekker; Ismael; Susana; Facundo con la olla en la vereda. Pedro llega del aeropuerto, flaco, sin uniforme, y se pone en la puerta.
-8. La puerta: dos prefectos de guardia y el oficial del parte. Lucía no le pide nada; se para delante, sin credencial. El oficial la mira, saca la llave y abre. Los otros se corren. Nadie aplaude. Más tarde, a la policía que llega, Nadia en la puerta: "Si mueven a uno, lo matan." Esperan al alba.
-9. Adentro: el pabellón de cap-01, el núcleo bajo la lona, los tacos, el sello. Los ciento ochenta lo miran y, de a muchos, se quedan quietos con los ojos abiertos, de pie: minutos, decenas de minutos. Lucía anota en el cuaderno de su padre, con la letra de ella en las columnas de él, la hora de antes y de después. Espera a que baje. Pedro, en la puerta, de espaldas a la calle, mirando hacia adentro (1984 al revés).
+7. La noche: ciento ochenta personas de la playa con mantas en la vereda de la Bustillo; Nadia con el suero; Gastón con la planilla; Dekker; Ismael; Susana; Facundo con la olla. Pedro llega del aeropuerto, flaco, sin uniforme. Todavía no hay cámaras.
+8. La puerta: tres prefectos de guardia; uno es el oficial del parte. Lucía no le pide nada; se para delante, sin credencial. El oficial la mira, saca la llave y abre. Uno de los otros se corre. El tercero no: se planta y habla por radio, con los ojos en el oficial; el oficial le sostiene la mirada y no lo toca. Los ciento ochenta entran por el costado. Malena, en la vereda, de espaldas, con el teléfono en la oreja, llama a la prensa; las cámaras llegan a una puerta abierta. Pedro se pone en la puerta.
+9. Adentro: el pabellón de cap-01, el núcleo bajo la lona, los tacos, el sello. Los ciento ochenta lo miran y, de a muchos, se quedan quietos con los ojos abiertos, de pie: minutos, decenas de minutos. Lucía anota en el cuaderno de su padre, con la letra de ella en las columnas de él, la hora de antes y de después. Espera a que baje. Pedro, en la puerta, de espaldas a la calle, mirando hacia adentro (1984 al revés): mira a Lucía y a la gente, no al casco, como decidió en el bote (cap-32). Llega la policía; Nadia, en la puerta: "Si mueven a uno, lo matan." Esperan al alba.
 10. La cadena: colchonetas en el piso, gente sentada mano con mano en cuatro filas que salen de Lucía; Susana a su izquierda; Dekker; Ismael. Lucía se saca la campera, apoya la palma desnuda en el casco y pide en voz alta, para que lo oigan todos: lo que hizo en 2003; las noches de su padre; y después Hanna, entera. Suelta.
 11. **Adentro.** Un instante que contiene todo: la sala de la comisión de 2003 y su propia voz diciendo que vio a su padre beber; Raúl, sobrio, solo, de noche, con la hora en cada línea; y Hanna Lewin, Nr. 17, recitando lo que eligió dejar: nombres, uno detrás de otro, con la edad y el pueblo cuando los sabía, en polaco, en ídish, en húngaro, en alemán; "Es schreibt mit", dicho a alguien. El objeto no da números: cuántos son lo va a saber la Lista que se dicta al alba (cap-38), doscientos once (nota para el escritor: la cifra no va en la prosa de este capítulo). Su muerte no se pide ni se muestra.
-12. **Gancho.** Al final, cuando el pedido ya despertó del todo al núcleo: una mujer en una galería de madera, frente a una bahía con niebla, y un chico rubio que la llama por un nombre que tiene chasquidos, como agua que se corta; detrás, una isla de piedra. Se oye el nombre. Lucía no sabe de quién es. Ahí termina el capítulo.
+12. **Gancho.** Al final, cuando el pedido ya despertó del todo al núcleo: una mujer en una galería de madera, de espaldas, a contraluz contra una bahía con niebla, vista desde la altura de un chico (las manos, la voz, la galería; no la cara); un chico rubio la llama por un nombre que tiene chasquidos, como agua que se corta; detrás, una isla de piedra. Se oye el nombre. Lucía no sabe de quién es. Ahí termina el capítulo.
 
 ## Emoción
 - **Resolución seca** en los beats 1 y 2: dejar la credencial carga cap-35 (la barrera que no abrió) y cap-01 (la institución como armadura). Subtexto: el gerente le ofrece lo que Kreimer le enseñó; Kreimer está muerto.
-- **Una alegría difícil** en el beat 4: Gastón, que en cap-05 fue el sospechoso que ella eligió, tiene la cifra que nadie puede discutir. Lo carga cap-22 (la duda de la tormenta).
+- **Una alegría difícil** en el beat 4 (la escena de la resolución, que carga "Te van a decir que no" de cap-36): Gastón, que en cap-05 fue el sospechoso que ella eligió, tiene la cifra que nadie puede discutir. Lo carga cap-22 (la duda de la tormenta).
 - **Ternura y miedo** en el beat 6: "Raúl", dicho por primera vez por Susana, carga cap-03, cap-29 y todos los "tu padre". Medio: la omisión (Lucía no comenta que su madre dijo el nombre).
-- **Suspenso y asombro** en los beats 8 a 10: la puerta que abre el oficial del parte carga cap-34 (cómo se escribe "Yáñez"); Pedro en la puerta mirando hacia adentro carga 1984 (cap-30, cap-36). Medio: el ritmo (la espera con el cronómetro).
+- **Suspenso y asombro** en los beats 8 a 10: el lector sabe que el oficial va a abrir (cap-34, cap-35); el riesgo está en el tercer prefecto que no se corre y en la radio; después, la espera con el cronómetro, que es lo que el lector no sabe cuánto va a durar. Pedro en la puerta mirando hacia adentro carga 1984 (cap-30, cap-36). Medio: el ritmo (la espera con el cronómetro).
 - **Duelo, justicia y vértigo** en los beats 11 y 12: 2003 visto desde afuera carga cap-29; Raúl sobrio, cap-19 y cap-22; los nombres, cap-02 ("cuenta en un idioma raro"), cap-19, cap-26. El último fragmento abre una puerta que el lector no sabía que había. Medio: la percepción alterada (todo a la vez, nítido, sin tiempo).
 
 ## Respiro
@@ -89,20 +81,20 @@ Facundo en la vereda de la Bustillo, cocinando para doscientos en una olla de ca
 - **R-13 Lucía y Dekker:** en la cadena, ve a la Nr. 17 que leyó en el protocolo. Estado: cerrada (dos que leyeron lo mismo y lo vieron).
 - **R-14 Lucía y Nadia:** el suero; la cuida desde afuera de la cadena (la Lista que organiza va a cap-38). Estado: la enfermera de su ausencia.
 - **R-15 Lucía e Ismael:** en la cadena (su disolución de la Comunidad va a cap-38). Estado: testigo.
+- **R-19 El oficial del parte:** abre la puerta sin que nadie se lo pida y le sostiene la mirada al prefecto que llama por radio. Estado: el que abrió.
 - Hilos que mueve: H-01 (el archivo entero), H-06 (cierra: Caroline en el Senado), H-07 (el Umbral en la cadena), H-09 (cierra: 2003 primero; la retractación rechazada), H-11 (la nota de Gastón; PF-12 se desarma), H-12 (los 211 nombres, revelados en la ausencia), H-13 (la jueza prohíbe), H-14 (el último fragmento, vis. 3), H-15 (Pedro en la puerta).
 
 ## Escena grande
 **EG-6, la sesión del depósito** (`plan-general.md` §3; `final.md` §6 y §10).
 - **Geografía.** La avenida Bustillo frente al Centro Atómico, con la parada del colectivo y las cámaras; el cerco; la puerta del pabellón del lote Huemul, con el sello del juzgado. Adentro: piso de cemento; el núcleo sobre tacos de madera bajo una lona, que se corre; colchonetas en cuatro filas que salen de un punto junto al casco; suero colgado de las vigas. Afuera, la olla de Facundo.
-- **Quién está dónde y qué tiene.** Lucía junto al casco, sin guantes, con el cronómetro de Raúl y su último cuaderno; Susana a su izquierda; Dekker, Ismael y unos ciento ochenta de la playa en la cadena; Nadia con el suero y voluntarios, afuera de la cadena; Gastón con la planilla; Malena con la cámara; Pedro en la puerta, de espaldas a la calle; el oficial del parte y dos prefectos; la prensa en la vereda; Facundo.
-- **Escaladas.** (1) La puerta: el oficial del parte, de guardia la noche que Lucía eligió, abre; los otros prefectos se corren; Nadia frena a la policía con R17. (2) Los ciento ochenta lo despiertan mirándolo y pierden decenas de minutos de pie; Lucía espera con la planilla a que el costo baje. (3) Lucía toca y muestra primero su propia grabación de 2003, delante de su madre.
+- **Quién está dónde y qué tiene.** Lucía junto al casco, sin guantes, con el cronómetro de Raúl y su último cuaderno; Susana a su izquierda; Dekker, Ismael y unos ciento ochenta de la playa en la cadena; Nadia con el suero y voluntarios, afuera de la cadena; Gastón con la planilla; Malena con la cámara (en la vereda, al teléfono, cuando se abre la puerta; adentro después); Pedro en la puerta, de espaldas a la calle; el oficial del parte, un prefecto que se corre y otro que se planta con la radio; la prensa en la vereda, desde que la puerta ya está abierta; Facundo.
+- **Escaladas.** (1) La puerta: el oficial del parte, de guardia la noche que Lucía eligió, abre; uno se corre y el otro llama por radio con los ojos en él; la apertura queda fuera de cuadro; la policía que trajo esa llamada llega y Nadia la frena con R17. (2) Los ciento ochenta lo despiertan mirándolo y pierden decenas de minutos de pie; Lucía espera con la planilla a que el costo baje. (3) Lucía toca y muestra primero su propia grabación de 2003, delante de su madre.
 - **Vuelco.** Hanna entera; los nombres. Y, al final, la mujer de la galería.
 - **Regla del objeto en juego y su costo.** R9 y R10 (la cadena reparte; el foco paga la séptima parte), R15 y R16 (mirar cobra y despierta), R20 (solo el núcleo, a quien pide ver, da el archivo entero), R12 (no inventa: lo que se ve es testimonio), R13 (graba entero: su recuerdo de 2003 quedó grabado cuando tocó la astilla en mayo). Unas 1.850 horas en total; Lucía, once días; los demás, de seis a diez horas.
 - **Imagen que se lleva el lector.** Pedro de espaldas a la calle en la puerta de un pabellón, mirando hacia adentro, donde ciento ochenta personas sentadas de la mano tienen los ojos abiertos; y, al cerrar, la mujer de la galería de madera adentro de la ausencia de Lucía.
 
 ## Promesas que siembra
 - **Progreso de P-009 y P-010** (la isla, la galería, la señora que canta; la palabra con chasquidos): el último instante, con el sonido del nombre. Pago: cap-99.
-- **Progreso de P-035**: el lóbulo africano se ahonda más rápido (consecuencia en cap-99).
 
 ## Promesas que paga
 - **P-007** Hanna Lewin ("Ana Levín, Breslau"; "H. L."): entera.
@@ -114,16 +106,17 @@ Facundo en la vereda de la Bustillo, cocinando para doscientos en una olla de ca
 - **P-042** La declaración de Lucía en 2003: mostrada primero.
 - **P-058** Los cuadernos de Raúl: Lucía escribe las horas de la sesión en las columnas del último.
 - **P-053** Caroline: el Senado; se saca un guante y lee una declaración de abogados; lo que vio no lo cuenta.
-- **P-035** Dos lóbulos; el africano se ahonda (la nota técnica).
+- **P-035** Dos lóbulos; el africano se ahonda (la nota técnica; la consecuencia es de cap-99).
 - **P-039** La guardia: Pedro en la puerta, mirando hacia adentro.
-- **P-067** La jueza: prohíbe la sesión.
+- **P-067** La jueza: prohíbe la sesión (la resolución, en fragmentos).
 - **P-501** El oficial del parte: de guardia la noche que Lucía eligió por él, abre la puerta sin que se lo pidan.
 - **P-502** La credencial: la devuelve en la entrada del personal; esa noche entra de frente.
+- **P-086** El pabellón viejo del lote Huemul (cap-01): la sesión, en el mismo pabellón donde empezó el catálogo.
 
 Ecos (no son pagos: ya se pagaron antes): **P-005** "Es schreibt mit", en boca de Hanna (pagada en cap-19); **P-006** "El nueve de febrero" (pagada en cap-26): la muerte de Hanna no se pide ni se muestra, y el objeto no da fechas (R7); si la fecha aparece, es algo que Hanna dice en voz alta, no un dato.
 
 ## Pistas
-- **RV-11**: el último instante (una mujer en una galería de madera, un chico rubio que la llama por un nombre con chasquidos, una isla de piedra), visibilidad 3; la nota técnica de Gastón que circula entre geofísicos del Atlántico Sur, visibilidad 1.
+- **RV-11**: el último instante (una mujer en una galería de madera, de espaldas y a contraluz, nunca la cara; un chico rubio que la llama por un nombre con chasquidos; una isla de piedra), visibilidad 3; cap-99 depende de que nadie le haya visto la cara; la nota técnica de Gastón que circula entre geofísicos del Atlántico Sur, visibilidad 1.
 - **PF-12** se desarma: el 30 de junio fue la tormenta; el 23 de julio Hermanus no registró nada; la caída de las 2:14 fue local. Queda: no hay otro testigo; lo que agranda el mundo en cap-99 es una memoria.
 - **PF-13** empieza a desarmarse: la palabra con chasquidos es un nombre (de quién, no).
 - **RV-10** (vis. 2): Pedro en la puerta, la guardia de 1984 al revés.
@@ -136,7 +129,7 @@ Ecos (no son pagos: ya se pagaron antes): **P-005** "Es schreibt mit", en boca d
 ## Recordatorios
 - **Susana** (cap-35): flores de supermercado; termina frases; aquí, una frase que no termina nadie.
 - **Caroline** (cap-33): los guantes, en la tele.
-- **Ismael** (cap-34, "Eran muertos"): en la cadena, sin túnica.
+- **Ismael** (cap-34, "Eran muertos"): en la cadena, con la campera de jean y la túnica debajo (se la saca en cap-38).
 - **Dekker** (cap-34): el cuaderno de tapa dura; en la cadena, sin él.
 - **El último cuaderno de Raúl** (cap-26, cap-29): las columnas con la hora antes y después.
 - **El oficial del parte** (cap-34, cap-35).
@@ -144,7 +137,7 @@ Ecos (no son pagos: ya se pagaron antes): **P-005** "Es schreibt mit", en boca d
 ## Exposición
 - **NECESARIO 1.** Por qué hace falta la cadena: sola, el pedido cuesta unos setenta y siete días y la mata; con unos ciento ochenta, ella paga unos once días y los demás de seis a diez horas. Vía: **conflicto** (la cuenta en voz alta contra Nadia).
 - **NECESARIO 2.** La nota de Gastón: el 30 de junio fue la tormenta; la de las 2:14, local y sin explicación natural; el lóbulo africano se ahonda más rápido. Vía: **hallazgo** (Gastón con la nota impresa) y **discusión** breve.
-- **NECESARIO 3.** La jueza prohíbe la sesión (Estados Unidos, la Cancillería, los peritos). Vía: **conflicto** (la audiencia).
+- **NECESARIO 3.** La jueza prohíbe la sesión (Estados Unidos, la Cancillería, los peritos). Vía: **documento en fragmentos** (la resolución sobre la mesa larga), con la cuenta contra Nadia al lado.
 - TEXTURA: Caroline en el Senado; la olla en la vereda; las cámaras en la Bustillo.
 
 ## Reglas del objeto en juego
@@ -160,12 +153,12 @@ Ecos (no son pagos: ya se pagaron antes): **P-005** "Es schreibt mit", en boca d
 **En diálogo**: "Firmás y el lunes tenés la credencial." Contrapunto con el epígrafe fijo (Tomás, 2026: "Pedido: sostener. Duración del pedido: 41 min. Costo: excede."): el registro del hombre que se quedó, antes de una institución que le ofrece a Lucía irse.
 
 ## Gancho final
-**Imagen**, adentro de la ausencia de Lucía: una mujer en una galería de madera a la que un chico rubio llama por un nombre con chasquidos, y una isla de piedra detrás (RV-11, vis. 3). No repite el tipo de cap-36 (decisión). Lo que pasa afuera mientras Lucía está ausente (los que despiertan dictan los nombres, la jueza al alba, la imputación, la disolución del Umbral) no se puede contar desde ella: lo cuenta Pedro en cap-38.
+**Imagen**, adentro de la ausencia de Lucía: una mujer en una galería de madera, de espaldas, sin cara, a la que un chico rubio llama por un nombre con chasquidos, y una isla de piedra detrás (RV-11, vis. 3). No repite el tipo de cap-36 (decisión). Lo que pasa afuera mientras Lucía está ausente (los que despiertan dictan los nombres, la jueza al alba, la imputación, la disolución del Umbral) no se puede contar desde ella: lo cuenta Pedro en cap-38.
 
 ## Necesidades de investigación
 1. **Los 211 nombres** (`historia-secreta.md` HS-04 y §9): nombres polacos, ídish, húngaros y alemanes inventados, con pueblos y edades plausibles para los subcampos de Gross-Rosen, que no coincidan con víctimas reales identificables; la grafía correcta de cada uno (`hoja-de-estilo.md`). La escena usa diez o doce; la Lista completa es para cap-38 y la nota del autor.
 2. **El nombre nama** (`final.md` §14, punto 8; `historia-secreta.md` §9): la escena solo da su sonido; la grafía la fija el dossier del epílogo con una fuente nama.
-3. **Desobediencia a una orden judicial** sobre un elemento secuestrado (`final.md` §14, punto 5): qué delito comete Lucía, qué comete el prefecto que abre, qué hace la jueza al llegar; qué hace la seguridad del Centro Atómico ante ciento ochenta personas con cámaras en el cerco (si se lo deja a Prefectura); qué hace la policía que llega de noche ante gente inmóvil con suero.
+3. **Desobediencia a una orden judicial** sobre un elemento secuestrado (`final.md` §14, punto 5): qué delito comete Lucía, qué comete el prefecto que abre, qué hace el que no se corre (a quién llama por radio y qué le contestan), qué hace la jueza al llegar; si quedan imputados los ciento ochenta o solo la que tocó; qué hace la seguridad del Centro Atómico ante ciento ochenta personas con cámaras en el cerco (si se lo deja a Prefectura); qué hace la policía que llega de noche ante gente inmóvil con suero.
 4. **Cementerio de Bariloche**: dónde estaría enterrado un físico del Centro muerto en 2004.
 5. **Senado de Estados Unidos**: qué tipo de audiencia citaría a la presidenta de un contratista de defensa por un incidente en el extranjero; sin nombres de senadores reales.
 6. **Nota técnica de un observatorio**: cómo se escribe y por dónde circula una nota sobre una caída local del campo total entre servicios geológicos del Atlántico Sur (`final.md` §14, punto 11).

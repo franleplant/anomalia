@@ -40,9 +40,9 @@ Clima: frío seco de la semana posterior al temporal; nieve en los cerros; el so
 
 ### Escena 3 — El bote del vecino (tarde)
 - **Objetivo de Lucía:** asegurar el camino por agua para la noche del 22.
-- **Conflicto:** Tomás, que se mudó a la casa del vecino desde el incendio, quiere llevarlos él, no prestarles el bote; Lucía no quiere que vuelva a acercarse al casco a los noventa años, recién salido del hospital. Gastón, en el patio del vecino, instala su estación magnética portátil apuntando al Brazo y bromea con que es la primera vez que mide algo con público.
-- **Resultado:** no, y además. Tomás no cede: el bote lo lleva él, "porque el lago lo conozco yo", y se queda en el bote. Lucía acepta.
-- **La decisión:** Lucía acepta que Tomás los lleve. Costo: lo pone a unos dos kilómetros y medio por agua del núcleo despierto, la noche más peligrosa. Pregunta moral: proteger al viejo dejándolo afuera o respetar lo que él decidió hacer con lo que vio.
+- **Conflicto:** Tomás, que vive en la casa del vecino desde el lunes 13, cuando le dieron el alta, quiere llevarlos él, no prestarles el bote; Lucía no quiere que vuelva a acercarse al casco a los noventa años, recién salido del hospital. Gastón, en el patio del vecino, instala su estación magnética portátil apuntando al Brazo y bromea con que es la primera vez que mide algo con público.
+- **Resultado:** no, y además. Tomás no cede: el bote lo lleva él, "porque el lago lo conozco yo", y se queda en el bote. Lucía acepta. Lo que sí consigue es el teléfono: el vecino se queda en su casa, junto al fijo (el único de la costa), y si desde la playa ve tres linternas seguidas llama a la comisaría y a Prefectura.
+- **La decisión:** Lucía acepta que Tomás los lleve. Costo: lo lleva a cruzar dos kilómetros y medio de agua hasta el núcleo despierto, la noche más peligrosa. Pregunta moral: proteger al viejo dejándolo afuera o respetar lo que él decidió hacer con lo que vio.
 
 ### Escena 4 — La mesa larga (noche)
 - **Objetivo de Lucía:** cerrar el plan con todo lo que se sabe y dormir dos horas.
@@ -52,12 +52,12 @@ Clima: frío seco de la semana posterior al temporal; nieve en los cerros; el so
 
 ## Beats
 1. **Apertura.** Las mantas térmicas plateadas, dobladas en cuadrados en el piso de la sala del ahumadero, en filas. Lucía las cuenta en voz baja, con el cronómetro de su padre en la otra mano, sin echarlo a andar. Doscientas sesenta y cuatro. Facundo, en la puerta de la cocina, dice que no alcanzan.
-2. Nadia llega con la mochila de suero (las bolsas, los equipos, un tensiómetro) y, sin saludar, le toma el pulso a Lucía. La cuenta clínica: el agua a cinco grados, diez minutos con el agua a la cintura se aguantan; inmóvil en la nieve, una hora con manta, dos sin. Lucía se acuerda del lago en enero, a doce grados, y de la mordida del agua en los tobillos. "Nadie toca." "Nadie toca."
+2. Nadia llega con la mochila de suero (las bolsas, los equipos, un tensiómetro) y, sin saludar, le toma el pulso a Lucía. La cuenta clínica: el agua a cinco grados, diez minutos con el agua a la cintura se aguantan; inmóvil en la nieve, una hora con manta, dos sin. Lucía se acuerda del lago en enero y de la mordida del agua en los tobillos (la cifra ya la dijo ella en cap-29; no se repite). "Nadie toca." "Nadie toca."
 3. El retén sobre la ruta 40: colectivos parados, cadenas, turistas con teléfonos, gendarmes que no saben qué hacer con trescientas personas que rezan en la banquina. Ismael con la campera de jean sobre la túnica. Funes con la mochila, contando gente con el dedo.
 4. La frase del plan, dicha a Ismael delante de Funes. Ismael pregunta si la nave va a "recibirlos". Lucía contesta que no, que lo que hay ahí es un testigo y que lo que necesita es gente que mire. Ismael acepta; dice "testigos" dos veces, probándose la palabra. Funes escupe "maestro" y se lleva a sus hombres a las camionetas.
-5. La casa del vecino: la Chola en el alféizar; Gastón atornilla el trípode de la estación en el patio, frente a la ceniza de la casa de Tomás, y dice que el pronóstico geomagnético está "quieto como un domingo". Tomás revisa el motor del bote del vecino y anuncia, de usted y sin levantar la vista, que mañana los lleva él.
+5. La casa del vecino: la Chola en el alféizar; Gastón atornilla el trípode de la estación en el patio, frente a la ceniza de la casa de Tomás, y dice que el pronóstico geomagnético está "quieto como un domingo". Tomás revisa el motor del bote del vecino y anuncia, de usted y sin levantar la vista, que mañana los lleva él. El vecino muestra el fijo de disco en la cocina; queda la señal: tres linternas desde la playa.
 6. Lucía intenta disuadirlo; Tomás contesta con una pregunta ("¿Y quién le va a decir dónde cae a pique la costa, usted?"). Ella cede.
-7. La mesa larga, de noche. Dekker le pide el teléfono: las fotos de las notas de Richter que Lucía tomó en abril y no abrió en tres meses. Las traduce palabra por palabra: la bola, los contadores, las horas que faltan. Lucía pone la planilla del péndulo al lado. Escribe en el margen de la planilla: «La comisión tenía razón. Richter también vio algo.» No lo manda a nadie (RV-09, P-033).
+7. La mesa larga, de noche. Dekker le pide el teléfono: las fotos de las notas de Richter que Lucía tomó en abril y no abrió en tres meses. Las traduce palabra por palabra: la bola, los contadores, las horas que faltan. Lucía pone la planilla del péndulo al lado. Dekker abre el protocolo de Pfister junto a las fotos y discuten como dos físicos, en dos líneas cada uno: Richter anota que nunca empujó nada y que no respondió a un perro ni a un aparato; "anulación de la inercia" es palabra de Pfister, no de la cosa. Lucía: "Aquieta lo que alguien ve. Nada más." (R19, R5; PF-05 se cae para Dekker). Escribe en el margen de la planilla: «La comisión tenía razón. Richter también vio algo.» No lo manda a nadie (RV-09, P-033).
 8. Valeria despliega el plan de extracción y el croquis de 1953: la rampa de la barcaza, el malacate, las eslingas, y la ladera dibujada con tres cruces en el túnel. Valeria traza con el dedo la línea por donde bajaría el casco si se corta algo; Lucía la pasa a lápiz y raya la franja que queda bajo la ladera. "Ahí no se sienta nadie." Facundo pregunta qué pasa con las piedras que ruedan más lejos. Lucía, delante de todos: mientras Olaciregui esté parado en la orilla, no tira la ladera sobre sí mismo ni sobre trescientos con una cámara enfrente. "Él es el seguro." Nadie se ríe.
 9. Malena, con el teléfono grabando, delante de todos: "Prometeme que no lo vas a tocar." Pedro: "Afirmativo." Malena: "En serio, Pedro." Pedro: "Te lo prometo." Lucía nota que necesitó dos intentos.
 10. Lucía le explica a Pedro el plan de la rampa con el croquis en la mano, de pie, cuando los demás se fueron a dormir: dónde se sientan, por dónde llegan, a qué hora las velas.
@@ -78,7 +78,7 @@ Nadia y Facundo discutiendo cuántas mantas por persona: él, como en una cocina
 - **R-15 Lucía e Ismael:** lo convence con la verdad. Estado: aliados de necesidad.
 - **R-13 Lucía y Dekker:** las notas de Richter traducidas en la mesa. Estado: colegas.
 - **R-11 Lucía y Gastón:** la estación en el patio del vecino. Estado: socios.
-- **R-08 Lucía y Tomás** (sin beat en `relaciones.md`; se suma uno chico): Tomás decide llevarlos él y ella cede. Estado: confianza.
+- **R-08 Lucía y Tomás:** Tomás decide llevarlos él y ella cede. Estado: confianza.
 - **R-12 Pedro y Valeria** (vista por Lucía): Valeria trae el plan y el croquis. Sin cambio de estado.
 - Hilos que mueve: H-01 (planilla, R16), H-04 (Tomás y el bote), H-07 (el Umbral convertido en testigos; Funes suelto), H-11 (la estación de Gastón), H-15 (la guardia), H-13 (la jueza de las diez, como plazo).
 
@@ -87,7 +87,7 @@ Ninguna. Es la víspera de EG-5 (caps. 32 a 34); prepara su geografía (el croqu
 
 ## Promesas que siembra
 - **P-072** La promesa de Pedro a Malena de no volver a tocarlo: "Afirmativo." / "En serio, Pedro." / "Te lo prometo." (pago: cap-32, la rompe; cap-36).
-- **Siembra sin ID del clímax** (`revelaciones.md` §6): el agua del lago a cinco grados dicha en el cuerpo, en boca de Nadia, contra el recuerdo de Lucía nadando en enero a doce.
+- **Progreso de P-089** (el agua a cinco grados, sembrada en cap-29): dicha en el cuerpo, en boca de Nadia, contra el recuerdo de Lucía nadando en enero (sin repetir la cifra).
 - **P-503** (bloque de la Parte Cinco) **La franja y el seguro**: la franja bajo la ladera rayada a lápiz en el croquis, "Ahí no se sienta nadie", y la apuesta dicha: "Él es el seguro" (progreso: cap-32, Pedro ve a Olaciregui de pie en la orilla; pago: cap-33, el radio y el seguro inmóvil a las 02:05; cap-34, la masa cae sobre la franja vacía).
 - **Progreso de P-039** "Alguien tiene que quedarse de guardia" (gancho).
 - **Progreso de P-055** La caravana, convertida en testigos con un plan.
@@ -96,6 +96,7 @@ Ninguna. Es la víspera de EG-5 (caps. 32 a 34); prepara su geografía (el croqu
 - **Progreso de P-068** La rampa y las eslingas, en el plan de Valeria sobre la mesa.
 - **Progreso de P-026** El croquis de las tres cargas, leído por Lucía.
 - **Progreso de P-035 / H-11**: la estación de Gastón queda instalada frente al Brazo (pago de su registro: cap-37).
+- **Progreso de P-092** (el único teléfono de la costa): el vecino se queda junto al fijo con la señal de las tres linternas (pago: cap-33 y cap-34).
 
 ## Promesas que paga
 - **P-075** El manuscrito alemán del lote Huemul: Dekker traduce las fotos que Lucía tomó en abril, al lado de la planilla (desarme de PF-08).
@@ -104,6 +105,7 @@ Ninguna. Es la víspera de EG-5 (caps. 32 a 34); prepara su geografía (el croqu
 ## Pistas
 - **PF-11** (Pedro es el que se va a sacrificar), en su punto más alto antes del agua: la promesa conseguida en dos intentos; "Alguien tiene que quedarse de guardia"; Lucía que no contesta. Visibilidad 3.
 - **PF-08** (lo importante está bajo el hormigón de Huemul) termina de cerrarse: Richter vio el objeto y la comisión dijo la verdad sobre el arco.
+- **PF-05** (es un arma) se cae para Dekker: nunca empujó, nunca respondió a un aparato; "anulación de la inercia" era palabra de Pfister. Para Wade se sostiene hasta cap-33.
 - **RV-09** se revela (ver Revelación).
 
 ## Revelación
@@ -126,6 +128,7 @@ Ninguna. Es la víspera de EG-5 (caps. 32 a 34); prepara su geografía (el croqu
 
 ## Reglas del objeto en juego
 - **R6** (blindaje) y **R5** (quietud), releídas en las notas de Richter: lo que él anotó en 1951 es lo que Lucía midió con el cesio en cap-12 y con el péndulo desde cap-09.
+- **R19** (solo responde a personas y a lo que perciben), dicha en voz alta por última vez antes del clímax, en la discusión de Dekker y Lucía: nunca empujó, nunca respondió a un aparato. Cap-32 a cap-34 resuelven con ella (las eslingas, Hollis, "Todavía no.").
 - **R16** (vigilia) y **R15** (mirar cobra): Lucía decide pedir a los peregrinos que miren y a los que trabajen que no; todavía no sabe que lo va a necesitar, solo que mirar cuesta minutos y que un núcleo mirado se despierta.
 - **R4, R11** (el ausente no tiembla ni traga; un pedido grande en soledad mata): en boca de Nadia, por Julián.
 - Ninguna regla resuelve nada en el capítulo: es preparación.
