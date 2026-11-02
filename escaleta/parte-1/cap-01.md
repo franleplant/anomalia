@@ -10,7 +10,7 @@ Lucía Etchart, 45 años, física del Centro Atómico Bariloche (2026). Un solo 
 
 ## Ubicación y fecha
 Centro Atómico Bariloche, avenida Bustillo, kilómetro 9,5; del lunes 13 al miércoles 15 de abril de 2026. Otoño: sol de 08:12 a 19:20 el 13; heladas a la noche, álamos amarillos, el lago gris. Lucía entra con luz y sale de noche.
-- **Escena 1.** El pabellón viejo donde la CNEA dejó las cajas del lote Huemul, recién llegadas de un depósito de Buenos Aires (el mismo pabellón que en julio será el depósito del núcleo: no se dice, se describe bien para que cap-35 y cap-37 lo reconozcan). Lunes 13, mañana y tarde.
+- **Escena 1.** El pabellón viejo donde la CNEA dejó las cajas del lote Huemul, que llegaron en diciembre de un depósito de Buenos Aires y quedaron apiladas, sin abrir, hasta que la CNEA anunció la catalogación el 24 de marzo (`facciones.md` §6.1: fines de 2025; nadie las abrió antes porque nadie tenía el encargo); el mismo pabellón que en julio será el depósito del núcleo: no se dice, se describe bien para que cap-35 y cap-37 lo reconozcan. Lunes 13, mañana y tarde.
 - **Escena 2.** El mismo pabellón y el pasillo de Protección Radiológica. Martes 14, de 15:00 a 17:40.
 - **Escena 3.** La sala del TOF-SIMS y la oficina del grupo. Martes 14 a la noche y miércoles 15, hasta pasadas las 22:00.
 
@@ -31,11 +31,11 @@ Centro Atómico Bariloche, avenida Bustillo, kilómetro 9,5; del lunes 13 al mi�
 - **Conflicto:** el lote no es lo que dice el anuncio. La CNEA lo presentó a la prensa el 24 de marzo como un homenaje a 75 años del anuncio de Richter, y Lucía tiene trescientas cajas mal inventariadas, con rótulos de tres épocas, y un concurso en el que no le conviene llamar la atención. Kreimer llega con facturas y le asigna el trabajo con cariño y con un plazo: "disposición final" antes de fin de mayo. Le devuelve, como si fuera de ella, la frase que la sostiene: "lo que no se mide dos veces no existe, ¿no decís vos?".
 - **Resultado:** sí, pero. Le dan el catálogo y el control del pabellón, pero el plazo y la palabra "disposición" ya dicen qué espera el Centro: que nada de eso tenga historia.
 - **La decisión:** fotografía y registra la caja de plomo con el sello de la Armada antes de tocarla, y la anota en el inventario con su número (H-41) y la hora, aunque Kreimer le dice que "esas cosas de la Marina" no son de su competencia. Costo: deja escrito que existe. Pregunta moral: lo que se registra ya no se puede callar del todo; ella elige el registro, todavía sin saber de qué.
-- **Lo que pasa además:** en una caja de cartón de muestras, entre los portamuestras envueltos en papel de diario de 1952, un sobre con hojas manuscritas en alemán, sin firma. Lucía no lee alemán más que de manual; lo cataloga como "manuscrito, alemán, c. 1950-1952 por el papel, autor no identificado", lo fotografía hoja por hoja con la regla al costado, como manda su protocolo, y sigue. Visibilidad 1: el lector no sabe que son las notas privadas de Richter (los epígrafes de la Parte Dos).
+- **Lo que pasa además:** en una caja de cartón de muestras, entre los portamuestras envueltos en papel de diario de 1952, un sobre con hojas manuscritas en alemán, sin firma. Las hojas están en letra alemana antigua, de escuela (Kurrent o Sütterlin; un austríaco nacido en 1909 escribía así): Lucía, que no lee alemán más que de manual, le apunta el traductor del teléfono a la primera hoja y el traductor no reconoce ni una palabra. Lo cataloga como "manuscrito, alemán, c. 1950-1952 por el papel, autor no identificado", lo fotografía hoja por hoja con la regla al costado, como manda su protocolo, y sigue. Visibilidad 1: el lector no sabe que son las notas privadas de Richter (los epígrafes de la Parte Dos).
 
 ### Escena 2 — H-41 (martes 14)
 - **Objetivo de Lucía:** medir la caja H-41 antes de que nadie la mueva, porque el sello dice MATERIAL ACTIVO y su protocolo dice que una caja rotulada como activa se mide antes de abrirse, con una segunda persona.
-- **Conflicto:** la caja no da nada. Plomo, un trébol pintado a mano con pincel, el sello lacrado "S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO". El Geiger calibrado de Protección Radiológica marca fondo normal en las seis caras; el frotis da limpio. Una caja de plomo que dice "activo" y no emite nada es una caja que miente sobre su contenido. Lucía pide una segunda persona para abrirla. Kreimer llega antes que el técnico de Protección Radiológica y se la lleva "para tramitar la disposición final", con un carrito y con el remito ya firmado.
+- **Conflicto:** la caja no da nada. Plomo, un trébol pintado a mano con pincel, el sello lacrado "S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO". El Geiger calibrado de Protección Radiológica marca fondo normal en las seis caras; el frotis da limpio. Una caja de plomo que dice "activo" y no emite nada es una caja que miente sobre su contenido. Lucía pide una segunda persona para abrirla: el técnico de Protección Radiológica. El técnico llega con Kreimer, con un carrito y con una orden de retiro ya firmada por Kreimer, que tiene por resolución un papel de asesor del directorio para el lote (sin cargo real reconocible: `personajes.md`, "conserva oficina y firma como asesor"): la caja la retira Protección Radiológica "para tramitar la disposición final", y Kreimer acompaña el carrito. La orden está firmada antes de que ella midiera.
 - **Resultado:** no, y además. No la abre, y además tiene que firmar ella el retiro.
 - **La decisión:** firma el acta de retiro (obedece) y anota al margen del inventario, a mano, la hora exacta con el cronómetro de su padre: "H-41: retirada por O. Kreimer, 14/4, 17:40. Sin abrir. Fondo normal." Costo: deja ir la única caja que no entiende y lo sabe. Pregunta moral: lealtad al maestro, que la protege, o un renglón de más que nadie le pidió. Hace las dos cosas; la segunda es la que el libro va a cobrar (cap-05, cap-25).
 
@@ -48,9 +48,9 @@ Centro Atómico Bariloche, avenida Bustillo, kilómetro 9,5; del lunes 13 al mi�
 ## Beats
 1. **El sello.** Lucía, con guantes de látex, fotografía un sello antes de tocarlo: "S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO". Primero el sello, después la regla para la escala, después la caja entera. Detrás, trescientas cajas del depósito de Buenos Aires, rótulos de 1952, 1978 y 2025 encimados.
 2. **Kreimer y las facturas.** Llega con una bolsa de facturas que no come, le asigna el catálogo, le habla del concurso, le da el plazo. "Lo que no se mide dos veces no existe, ¿no decís vos?" Lucía asiente: cree que la frase es suya.
-3. **El manuscrito.** Entre los portamuestras envueltos en diario de 1952, un sobre con hojas en alemán. Lo fotografía y lo cataloga sin leerlo. Sigue con la caja siguiente.
+3. **El manuscrito.** Entre los portamuestras envueltos en diario de 1952, un sobre con hojas en letra alemana antigua. El traductor del teléfono no reconoce nada. Lo fotografía hoja por hoja y lo cataloga sin leerlo. Sigue con la caja siguiente.
 4. **H-41 medida.** El Geiger con etiqueta de calibración, seis caras, fondo normal; el frotis, limpio. Lucía pide una segunda persona para abrir.
-5. **Kreimer se la lleva.** Llega con un carrito y el remito firmado: "esto es de la Marina, no es catálogo, es disposición final". Ella firma el retiro. Anota la hora al margen con el cronómetro de su padre: 17:40.
+5. **Kreimer se la lleva.** El técnico que ella pidió para abrirla llega con Kreimer, el carrito y la orden de retiro ya firmada: "esto es de la Marina, no es catálogo, es disposición final". Ella firma el retiro al lado de la firma de él. Anota la hora al margen con el cronómetro de su padre: 17:40.
 6. **El litio.** Martes a la noche, la primera corrida de S-114: litio imposible. Lucía sonríe: contaminación, un reactivo de los que mienten en la etiqueta. Lo explica en voz alta a nadie.
 7. **Kelvin.** Un estudiante del Balseiro que hace horas en la sala le pregunta a cuántos grados tiene la platina; ella le corrige "kelvin" en voz baja, sin levantar la vista, y él lo anota (respiro).
 8. **La limpieza.** Rompe vacío, limpia, monta, mide el blanco antes y después. El litio no está. La vibración sorda de las bombas en la mesa le mueve la lapicera sobre el cuaderno.
@@ -79,15 +79,15 @@ No tiene.
 - **P-004** La caja H-41: plomo, trébol pintado a mano, el sello de Zubiría, fondo normal, "retirada por O. Kreimer, 14/4, 17:40. Sin abrir." (beats 4 y 5). Imagen: el renglón a mano en el margen del inventario.
 - **P-012** Zubiría, el nombre que Pedro reconocerá: el sello "S.I.N. C.C. A. Zubiría" (beat 1; segunda siembra después de cap-00).
 - **P-014** "Lo que no se mide dos veces no existe" es de Kreimer: él se la dice y se la atribuye a ella (beat 2).
-- **P-015** Kreimer es el topo: se lleva H-41 con el remito ya firmado (beat 5).
-- Sin ID (pedido en `decisiones/parte-1.md`): el manuscrito en alemán del lote, fotografiado y catalogado (beat 3), origen de las notas de Richter que los epígrafes de la Parte Dos citan y que Lucía tiene abiertas en cap-31.
+- **P-015** Kreimer es el topo: hace retirar H-41 con la orden ya firmada antes de que ella mida (beat 5).
+- **P-075** El manuscrito alemán del lote (las notas de Richter): el sobre de hojas en letra alemana antigua que el traductor no lee, fotografiado hoja por hoja con la regla y catalogado "autor no identificado" (beat 3). Progreso en los epígrafes de la Parte Dos; pago en cap-31 (Dekker lo lee; PF-08).
 
 ## Promesas que paga
 Ninguna del ledger. Eco de cap-00 para el lector: el nombre del sello.
 
 ## Pistas
 - **RV-01** (la cosa es real): la cifra de S-114, tres veces igual, con la explicación del litio a mano (vis. 2).
-- **RV-05** (el topo): Kreimer se lleva H-41 "para tramitar la disposición final" con el remito ya firmado (vis. 3); la frase dicha por él y atribuida a ella (vis. 2); las facturas que trae y no come, el traje que le queda grande (vis. 1).
+- **RV-05** (el topo): Kreimer hace retirar H-41 "para tramitar la disposición final" con la orden ya firmada (vis. 3); la frase dicha por él y atribuida a ella (vis. 2); las facturas que trae y no come, el traje que le queda grande (vis. 1).
 - **PF-06** (contaminación) se sostiene y se ve a medias: el litio era contaminación de verdad y desaparece al limpiar; la estructura de abajo no.
 - **PF-03** (la bitácora está en H-41) queda sembrada sin que nadie la piense: una caja de plomo de la Armada que miente sobre su contenido.
 - Epígrafe: P-020 y P-022 (MARINO busca a un hombre; el capítulo tiene delante una caja).
@@ -123,5 +123,6 @@ Revelación: la cifra en la pantalla por tercera vez, igual, a las 22:41 del mi�
 3. **Protección Radiológica del CAB:** cómo se mide una caja rotulada como activa antes de abrirla (Geiger, frotis), quién firma un retiro de material y qué papel queda.
 4. **Sellos y rótulos de la Armada en 1950-1952:** si una caja de "Informaciones Navales" llevaría "S.I.N." y "C.C." (la ficha de cap-00 dejó el sello para este capítulo); trébol de radiación pintado a mano en los cincuenta (el símbolo es de 1946: verificar que se usara en la Argentina hacia 1952).
 5. **Catalogación de un lote heredado en la CNEA:** qué es "disposición final" en la jerga del organismo y qué plazos son verosímiles.
-6. **Papel y tinta alemanes de 1950-1952**: qué ve una física que no es archivista para fechar a ojo un manuscrito (solo para la línea del catálogo).
+6. **Papel y tinta alemanes de 1950-1952**: qué ve una física que no es archivista para fechar a ojo un manuscrito (solo para la línea del catálogo). Confirmar que un austríaco nacido en 1909 escribiera en Kurrent o Sütterlin hacia 1950, y que un traductor de teléfono de 2026 no lea esa letra manuscrita.
+8. **Asesorías de jubilados en la CNEA:** si es verosímil que un investigador jubilado tenga, por resolución, un papel de asesor para un lote y firme una orden de retiro que ejecuta Protección Radiológica.
 7. **Riesgos:** ningún personal real del CAB (en particular, nadie que pueda leerse como responsable real del TOF-SIMS: `fisica.md`, Riesgos).
