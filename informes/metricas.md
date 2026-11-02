@@ -4,10 +4,10 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 
 | ID | palabras | vs_objetivo | oracion_media | oracion_cv | parrafo_media | parrafo_cv | dialogo | similes_1k | lexico_1k | cautelas_1k | mente_1k | escenas | escena_min | apertura | cierre | alertas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| cap-00 | 5954 | 0.99 | 15.1 | 0.71 | 39.4 | 0.94 | 0.04 | 0.67 | 0.17 | 0.0 | 0.0 | 3 | 947 | narración | narración |  |
+| cap-00 | 5997 | 1.0 | 15.3 | 0.7 | 39.7 | 0.94 | 0.03 | 0.67 | 0.17 | 0.0 | 0.0 | 3 | 951 | narración | narración |  |
 | cap-01 | 5016 | 0.91 | 12.5 | 0.75 | 30.6 | 1.0 | 0.16 | 0.2 | 0.0 | 0.2 | 0.0 | 5 | 532 | narración | narración+corta |  |
-| **media** | | | 13.8 | 0.73 | 35.0 | 0.97 | 0.1 | 0.44 | 0.09 | 0.1 | 0.0 | | | | | |
-| **σ** | | | 1.84 | 0.03 | 6.22 | 0.04 | 0.08 | 0.33 | 0.12 | 0.14 | 0.0 | | | | | |
+| **media** | | | 13.9 | 0.72 | 35.15 | 0.97 | 0.1 | 0.44 | 0.09 | 0.1 | 0.0 | | | | | |
+| **σ** | | | 1.98 | 0.04 | 6.43 | 0.04 | 0.09 | 0.33 | 0.12 | 0.14 | 0.0 | | | | | |
 | **referencia humana** | | | 24.8 | 0.64 | 98.2 | 0.34 | 0.0 | 0.85 | 1.7 | 0.0 | 2.54 | | | | | |
 
 ## Léxico del §1.2 en el libro (más de 8 usos en total es demasiado)

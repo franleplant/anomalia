@@ -13,3 +13,8 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-11-02 11:41 · fin diseno · 215 agentes
 - 2026-11-02 11:41 · inicio piloto · estimación ~260 agentes
 - 2026-11-02 12:32 · FALLA piloto: revisión de cap-00 v1: consulta capitulos cap-00: salida sin línea JSON legible
+- 2026-11-02 12:54 · cap-00: cerrado con v6 (5997 palabras)
+- 2026-11-02 13:16 · cap-00: cerrado con v12 (5986 palabras)
+- 2026-11-02 13:24 · cap-00: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
+- 2026-11-02 13:24 · cap-00: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
+- 2026-11-02 13:24 · cap-00: pasos de cierre hechos (Piloto)

@@ -60,7 +60,7 @@ Rosa anota con birome verde, con fecha, hora y "Dijo:". Todo es memoria de la au
 |---|---|---|---|---|
 | "Es schreibt mit." (Rosa: "es shraib mit"; el traductor: "escribe con") | cap-02; cap-11 (17/2, 03:10) | jerga de armas, delirio | la frase de Hanna en el protocolo: el objeto graba | cap-19; eco en cap-37 |
 | "El nueve de febrero." | cap-02 | un cumpleaños | el fusilamiento de Hanna | cap-26 |
-| "Ana Levín, Breslau." | cap-02 | una novia de juventud | Hanna Lewin, castellanizada por Rosa | cap-26, cap-37 |
+| "Ana Levín, Breslau." | cap-00 (en la ausencia de Javier); cap-02 (reconocimiento) | un nombre de la ausencia; para Pedro, una novia de juventud | Hanna Lewin, castellanizada por Rosa | cap-26, cap-37 |
 | "Usted estaba de guardia." (la última entrada, que Rosa le lee) | cap-02 | lo que le decían sus jefes | lo que le dijo Zubiría el 18 de julio | cap-13 (pago parcial: Lucía lo oye en la caleta), cap-18 |
 | La cuenta con los dedos "en un idioma raro" (marzo) | cap-04; cap-11 (Rosa anota cómo suena) | números | nombres de la lista que recitaba Hanna | cap-26 (el tercer nombre de la lista de Pfister), cap-37 |
 | El ruido con la lengua (28/3, 03:40: "como para llamar a un caballo. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo.") | cap-04; cap-11; cap-36 (dicho) | ruido de viejo (PF-13) | el nombre de la mujer nama que crió a Vogel | cap-37 (el sonido), cap-99 (el nombre) |

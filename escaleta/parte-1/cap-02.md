@@ -85,7 +85,7 @@ No tiene.
 ## Promesas que siembra
 - **P-005** "Es schreibt mit": "es shraib mit" en birome verde y "escribe con" en el traductor (beat 5).
 - **P-006** "El nueve de febrero", con la pregunta de Rosa: "¿cumpleaños de quién?" (beat 5).
-- **P-007** Hanna Lewin: "Ana Levín, Breslau" (beat 5).
+- **P-007** Hanna Lewin: "Ana Levín, Breslau" (beat 5). No es la primera aparición: el lector ya lo oyó en la ausencia de Javier en cap-00 («uno sonaba a Ana Levín, Breslau»). Aquí es **reconocimiento del lector**: la línea del cuaderno se escribe igual, letra por letra, sin subrayarla ni explicarla; Pedro no la reconoce (no leyó el prólogo), el lector sí. Ese reconocimiento es el que prueba, por primera vez, que Javier dice lo que vio en 1945 (Revelación).
 - **P-012** Zubiría: "A. Zubiría" en la nota de Malena y el papel doblado en cuatro (beats 9 y 10).
 - **P-039** La guardia de cuatro (beat 1).
 - **P-040** El corazón: las pastillas contadas en voz baja, el pulso con dos dedos (beats 1 y 2).
@@ -101,7 +101,7 @@ Ninguna del ledger. Pago menor para el lector: "Usted estaba de guardia" (cap-00
 
 ## Pistas
 - **RV-02**: "Es schreibt mit", pasado por el traductor como "escribe con" (vis. 2).
-- **RV-06**: "El nueve de febrero" (vis. 2), "Ana Levín, Breslau" (vis. 2). La cuenta en un idioma raro, en cap-04.
+- **RV-06**: "El nueve de febrero" (vis. 2), "Ana Levín, Breslau" (vis. 2; segunda aparición, la primera fue en cap-00 entre los nombres de la muchacha rapada: el lector la reconoce, cree que Javier repite un nombre de su ausencia, todavía no sabe de quién). La cuenta en un idioma raro, en cap-04.
 - **RV-11** y **PF-13**: en cap-04 (la palabra con chasquidos).
 - **RV-10**: Malena escribe sobre los juicios por la Base y Pedro lee todo lo que ella publica sin preguntarle nada (vis. 2, por omisión); "Usted estaba de guardia" leído por Pedro como dirigido a él (vis. 1).
 - Epígrafe: PF-10 (los dieciséis del U-977) y P-023.
