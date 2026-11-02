@@ -1,0 +1,143 @@
+# cap-31 — Las mantas
+
+Base: `escaleta/plan-general.md` §2 (cap-31) y §1 (escalada de la Parte Cinco), `biblia/final.md` §3, §4 y §13 (ALTA-1), `biblia/revelaciones.md` RV-09 y PF-11, `biblia/sistema.md` R6, R15, R16 y §6, `biblia/facciones.md` §3.4 y §6.2, `escaleta/hilos.md` y `escaleta/relaciones.md`. Decisiones de esta ficha: `decisiones/parte-5.md`. Epígrafe (va en `epigrafes/parte-5.md`, no aquí): registro de Hanna Lewin, Nr. 17, contacto; pedido: guardar; contenido: nombres (sin la cifra).
+
+## Objetivo
+La víspera. Lucía deja de esconderse y convoca: convence a Ismael de traer a unos trescientos peregrinos como testigos con un plan dicho en una frase (sentarse alrededor del pie de la rampa y no dejar cargar hasta las diez, cuando llega la jueza), y con eso carga sobre sí el riesgo de cada uno. Al mismo tiempo cierra, en dos líneas que no publica, lo que midió Richter en 1951 (RV-09). Pedro promete a su hija no tocar el objeto y, esa noche, dice la frase que el libro venía preparando para él.
+
+## POV
+Lucía Etchart, 45 años. Martes 21 de julio de 2026.
+
+## Ubicación y fecha
+Martes 21 de julio de 2026, de las ocho de la mañana a la medianoche. Cuatro lugares, en orden:
+- **El ahumadero de Facundo en Colonia Suiza** (mañana). Detalles de `lugares.md` §2: el desvío de ripio, el humo del ahumadero que se mete en la ropa y no sale, el cerro López encima con nieve. Hace de **refugio que se vuelve cuartel**: el piso de la sala lleno de mantas plateadas, bidones, la mochila de suero.
+- **El campamento de la caravana, en el retén de Gendarmería sobre la ruta 40, a la entrada de Villa La Angostura** (mediodía). Detalles de §4: cadenas en las ruedas, colectivos de doble eje parados en la banquina, el pueblo lleno de turistas de vacaciones de invierno que sacan fotos a los peregrinos. Hace de **obstáculo**: Gendarmería no deja pasar a nadie armado, y la caravana está hace tres días varada; Funes quiere forzar el paso.
+- **La casa del vecino de Tomás, sobre el Brazo, frente a la casa quemada** (tarde). Detalles de §5: después del 1 de julio, la ceniza enfrente, la chapa retorcida; el Brazo sin luces salvo las de la obra. Hace de **espejo**: Tomás mira la ladera desde otra ventana, la misma.
+- **El ahumadero de nuevo** (noche): la mesa larga, ahora cubierta de papeles (las fotos de las notas de Richter, la planilla, el croquis de 1953). Hace de **sala de guardia**.
+
+Clima: frío seco de la semana posterior al temporal; nieve en los cerros; el sol se pone a las 18:43 (`lugares.md` §4). Para la noche siguiente el pronóstico anuncia nevada.
+
+## Extensión objetivo
+**Extensión objetivo**: 4.500 palabras
+- Escena 1, las mantas (ahumadero, mañana): 1.000.
+- Escena 2, el retén (Ismael y Funes): 1.200.
+- Escena 3, el bote del vecino (Gastón y Tomás): 700.
+- Escena 4, la mesa larga (Richter, el croquis, la promesa, la guardia): 1.600.
+
+## Escenas
+
+### Escena 1 — Las mantas (ahumadero, mañana)
+- **Objetivo de Lucía:** saber cuánta gente puede abrigar una noche en la nieve con lo que hay, antes de pedirle a nadie que venga.
+- **Conflicto:** Nadia, recién llegada de Córdoba con las mantas y el suero, le hace la cuenta clínica de lo que Lucía no quiere oír: el agua del lago a cinco grados, cuánto aguanta un cuerpo inmóvil en la nieve, que los ausentes no tiemblan ni tragan (R4, R11). Para Nadia, traer gente es repetir el cerro de Julián.
+- **Resultado:** sí, pero. Nadia se queda y organiza las mantas, con una condición: nadie toca. Lucía lo promete sin estar segura de poder cumplirlo.
+- **La decisión:** Lucía decide que la convocatoria va a ser para mirar, no para tocar, y que cada persona que venga tiene que saber por qué viene. Costo: si algo sale mal, la responsable es ella, con nombre. Pregunta moral: callar el plan para proteger a los peregrinos o decírselo y volverlos testigos.
+
+### Escena 2 — El retén (mediodía)
+- **Objetivo de Lucía:** que Ismael traiga a su gente al Brazo como testigos, no como fieles.
+- **Conflicto:** Ismael quiere el Descenso (que todos toquen la nave y "se vayan con ella"); Funes quiere pasar el retén con la columna armada por la huella de ripio; los dos le recuerdan a Lucía que ella fue la "de afuera" que pidió ser foco en el solsticio y que Julián murió esa noche.
+- **Resultado:** sí, pero. Ismael acepta el plan dicho en una frase (sentarse en la franja alrededor del pie de la rampa, a los dos costados y nunca en la línea por donde bajaría el casco, y no dejar cargar hasta las diez, cuando llega la jueza; sentarse no es tocar), porque ve en él una liturgia posible. Funes no: se va con su columna por su lado.
+- **La decisión:** Lucía le dice a Ismael la verdad completa: que van a estar en la nieve, frente a gente armada, toda la noche, y que la nave no se los va a llevar a ningún lado. Costo: le da a Ismael la única cosa que él puede usar en su contra, la duda; y le deja a Funes suelto. Pregunta moral: la verdad que vacía la fe ajena contra el silencio que la usa.
+
+### Escena 3 — El bote del vecino (tarde)
+- **Objetivo de Lucía:** asegurar el camino por agua para la noche del 22.
+- **Conflicto:** Tomás, que se mudó a la casa del vecino desde el incendio, quiere llevarlos él, no prestarles el bote; Lucía no quiere que vuelva a acercarse al casco a los noventa años, recién salido del hospital. Gastón, en el patio del vecino, instala su estación magnética portátil apuntando al Brazo y bromea con que es la primera vez que mide algo con público.
+- **Resultado:** no, y además. Tomás no cede: el bote lo lleva él, "porque el lago lo conozco yo", y se queda en el bote. Lucía acepta.
+- **La decisión:** Lucía acepta que Tomás los lleve. Costo: lo pone a dos kilómetros por agua del núcleo despierto, la noche más peligrosa. Pregunta moral: proteger al viejo dejándolo afuera o respetar lo que él decidió hacer con lo que vio.
+
+### Escena 4 — La mesa larga (noche)
+- **Objetivo de Lucía:** cerrar el plan con todo lo que se sabe y dormir dos horas.
+- **Conflicto:** tres papeles en la mesa la contradicen. (a) Las notas de Richter, que Dekker traduce de las fotos que ella tomó en abril al catalogar el lote: contadores que se callan, una bola de acero quieta, horas que faltan; es lo mismo que ella mide en su planilla. Su institución vive de "Balseiro desenmascaró a Richter" y ella no quiere rehabilitar a un fraude. (b) El croquis de 1953 y el plan de extracción que trajo Valeria: si el objeto queda expuesto durante la carga, tres cargas en el túnel tiran la ladera sobre la playa, "con lo que haya adentro". (c) Malena le hace prometer a su padre, delante de todos, que no lo va a tocar.
+- **Resultado:** sí, pero. Lucía escribe las dos líneas sobre Richter y no las publica; marca en el croquis la franja bajo la ladera; Pedro promete. Y después dice "Alguien tiene que quedarse de guardia", y ella no le contesta.
+- **La decisión:** Lucía decide no preguntarle a Pedro qué quiso decir. Costo: deja abierta, sin tocarla, la posibilidad de que él se quede. Pregunta moral: el silencio entre amigos que protege a los dos y los deja solos.
+
+## Beats
+1. **Apertura.** Las mantas térmicas plateadas, dobladas en cuadrados en el piso de la sala del ahumadero, en filas. Lucía las cuenta en voz baja, con el cronómetro de su padre en la otra mano, sin echarlo a andar. Doscientas sesenta y cuatro. Facundo, en la puerta de la cocina, dice que no alcanzan.
+2. Nadia llega con la mochila de suero (las bolsas, los equipos, un tensiómetro) y, sin saludar, le toma el pulso a Lucía. La cuenta clínica: el agua a cinco grados, diez minutos con el agua a la cintura se aguantan; inmóvil en la nieve, una hora con manta, dos sin. Lucía se acuerda del lago en enero, a doce grados, y de la mordida del agua en los tobillos. "Nadie toca." "Nadie toca."
+3. El retén sobre la ruta 40: colectivos parados, cadenas, turistas con teléfonos, gendarmes que no saben qué hacer con trescientas personas que rezan en la banquina. Ismael con la campera de jean sobre la túnica. Funes con la mochila, contando gente con el dedo.
+4. La frase del plan, dicha a Ismael delante de Funes. Ismael pregunta si la nave va a "recibirlos". Lucía contesta que no, que lo que hay ahí es un testigo y que lo que necesita es gente que mire. Ismael acepta; dice "testigos" dos veces, probándose la palabra. Funes escupe "maestro" y se lleva a sus hombres a las camionetas.
+5. La casa del vecino: la Chola en el alféizar; Gastón atornilla el trípode de la estación en el patio, frente a la ceniza de la casa de Tomás, y dice que el pronóstico geomagnético está "quieto como un domingo". Tomás revisa el motor del bote del vecino y anuncia, de usted y sin levantar la vista, que mañana los lleva él.
+6. Lucía intenta disuadirlo; Tomás contesta con una pregunta ("¿Y quién le va a decir dónde cae a pique la costa, usted?"). Ella cede.
+7. La mesa larga, de noche. Dekker, palabra por palabra, traduce las fotos de las notas de Richter que Lucía tomó en abril y nunca leyó: la bola, los contadores, las horas que faltan. Lucía pone la planilla del péndulo al lado. Escribe en el margen de la planilla: «La comisión tenía razón. Richter también vio algo.» No lo manda a nadie (RV-09, P-033).
+8. Valeria despliega el plan de extracción y el croquis de 1953: la rampa de la barcaza, el malacate, las eslingas, y la ladera dibujada con tres cruces en el túnel. Valeria traza con el dedo la línea por donde bajaría el casco si se corta algo; Lucía la pasa a lápiz y raya la franja que queda bajo la ladera. "Ahí no se sienta nadie."
+9. Malena, con el teléfono grabando, delante de todos: "Prometeme que no lo vas a tocar." Pedro: "Afirmativo." Malena: "En serio, Pedro." Pedro: "Te lo prometo." Lucía nota que necesitó dos intentos.
+10. Lucía le explica a Pedro el plan de la rampa con el croquis en la mano, de pie, cuando los demás se fueron a dormir: dónde se sientan, por dónde llegan, a qué hora las velas.
+11. **Gancho.** Pedro mira el croquis un rato largo y dice, sin levantar la vista: "Alguien tiene que quedarse de guardia." Lucía no le contesta. Apaga la luz de la mesa.
+
+## Emoción
+- **Inquietud contenida** en los beats 1 y 2: el lector sabe por el cerro de Julián (cap-19, cap-22) lo que es una noche de frío sin cuidado; las mantas contadas cargan esa muerte sin nombrarla. Medio: la acción desplazada (Lucía cuenta mantas cuando lo que cuenta es gente).
+- **Tensión moral** en el beat 4: Ismael probándose la palabra "testigos" carga su fe de treinta años (cap-05, cap-17, cap-19). Subtexto: Lucía lo necesita y él la culpa por Julián; ninguno lo dice.
+- **Ternura y temor** en los beats 9 a 11: la promesa con "afirmativo" primero (el lector conoce el código de Pedro: "afirmativo" en broma, "negativo" en serio) carga la escena de Malena y su padre desde cap-02; "Alguien tiene que quedarse de guardia" lleva en el lector todo PF-11 (la guardia de cuatro, el corazón, la pregunta del hospital de cap-27, 1984 de cap-30). Medio: la omisión (Lucía no contesta y apaga la luz). Subtexto: los dos piensan en el corazón de él y no lo nombran.
+
+## Respiro
+Nadia y Facundo discutiendo cuántas mantas por persona: él, como en una cocina ("una por cabeza, y dos a los flacos"); ella, como en una guardia ("una para el piso y una para arriba, y los flacos son los que tiemblan menos, no más"). Termina en que Facundo le pone un plato de trucha ahumada delante y le dice "comé". Es suyo el humor de la casa.
+
+## Relaciones
+- **R-01 Lucía y Pedro** (beat de cap-31): ella le explica el plan de la rampa; él: "Alguien tiene que quedarse de guardia"; ella no contesta. Estado: aliados con plan.
+- **R-02 Pedro y Malena** (vista por Lucía): la promesa, con "afirmativo" primero. Estado: la promesa.
+- **R-14 Lucía y Nadia:** Nadia llega con las mantas; "nadie toca". Estado: aliadas.
+- **R-15 Lucía e Ismael:** lo convence con la verdad. Estado: aliados de necesidad.
+- **R-13 Lucía y Dekker:** las notas de Richter traducidas en la mesa. Estado: colegas.
+- **R-11 Lucía y Gastón:** la estación en el patio del vecino. Estado: socios.
+- **R-08 Lucía y Tomás** (sin beat en `relaciones.md`; se suma uno chico): Tomás decide llevarlos él y ella cede. Estado: confianza.
+- **R-12 Pedro y Valeria** (vista por Lucía): Valeria trae el plan y el croquis. Sin cambio de estado.
+- Hilos que mueve: H-01 (planilla, R16), H-04 (Tomás y el bote), H-07 (el Umbral convertido en testigos; Funes suelto), H-11 (la estación de Gastón), H-15 (la guardia), H-13 (la jueza de las diez, como plazo).
+
+## Escena grande
+Ninguna. Es la víspera de EG-5 (caps. 32 a 34); prepara su geografía (el croquis, la línea vacía, la franja bajo la ladera) para que el lector la conozca antes de verla de noche.
+
+## Promesas que siembra
+- **P-072** La promesa de Pedro a Malena de no volver a tocarlo: "Afirmativo." / "En serio, Pedro." / "Te lo prometo." (pago: cap-32, la rompe; cap-36).
+- **Siembra sin ID del clímax** (`revelaciones.md` §6): el agua del lago a cinco grados dicha en el cuerpo, en boca de Nadia, contra el recuerdo de Lucía nadando en enero a doce.
+- **Siembra sin ID**: la franja bajo la ladera rayada a lápiz en el croquis: "Ahí no se sienta nadie" (pago: cap-33, el radio; cap-34, la ladera cae sobre la franja vacía).
+- **Progreso de P-039** "Alguien tiene que quedarse de guardia" (gancho).
+- **Progreso de P-055** La caravana, convertida en testigos con un plan.
+- **Progreso de P-054** Funes se va con su columna armada.
+- **Progreso de P-067** La jueza y el reconocimiento de las diez como plazo del plan.
+- **Progreso de P-068** La rampa y las eslingas, en el plan de Valeria sobre la mesa.
+- **Progreso de P-026** El croquis de las tres cargas, leído por Lucía.
+- **Progreso de P-035 / H-11**: la estación de Gastón queda instalada frente al Brazo (pago de su registro: cap-37).
+
+## Promesas que paga
+- **P-033** Blindaje y el anuncio de Richter: las notas de Richter, traducidas, al lado de la planilla; eco del epígrafe de cap-10 (los contadores que se callan) y de la ventana de cap-00 (la bola quieta).
+
+## Pistas
+- **PF-11** (Pedro es el que se va a sacrificar), en su punto más alto antes del agua: la promesa conseguida en dos intentos; "Alguien tiene que quedarse de guardia"; Lucía que no contesta. Visibilidad 3.
+- **PF-08** (lo importante está bajo el hormigón de Huemul) termina de cerrarse: Richter vio el objeto y la comisión dijo la verdad sobre el arco.
+- **RV-09** se revela (ver Revelación).
+
+## Revelación
+**RV-09.** Lo que Richter midió en 1951 (los contadores callados, la bola quieta, las horas que faltan) era el objeto aquietando bajo su atención; el anuncio de la fusión fue un error con un testigo adentro, y la comisión de 1952 dijo la verdad sobre el arco voltaico. Piezas: **HS-10** (lo que vio Richter en el Laboratorio 2) y **HS-11** (el objeto bajo el muelle durante la comisión), solo en lo que cabe en dos líneas: el escritor no lee más que eso. La revelación llega en dos líneas manuscritas en el margen de la planilla, no en un discurso.
+
+## Recordatorios
+- **Nadia** (última escena en cap-19; nombrada en cap-22): se reactiva con su manía, el pulso que toma sin pensar, y con la manta térmica de su mochila.
+- **Ismael** (cap-23): la campera de jean sobre la túnica; habla en plural.
+- **Funes** (cap-23 y fuera en cap-30): la mochila que no suelta; cuenta a la gente con el dedo.
+- **Dekker** (cap-26): traduce palabra por palabra antes de decir la frase entera; se disculpa.
+- **Facundo** (cap-26): "comé".
+- **Valeria** (cap-28): dos teléfonos, uno boca abajo; papel cuadriculado.
+- **El cronómetro de Raúl**: en la mano de Lucía, sin echarlo a andar (beat 1).
+
+## Exposición
+- **NECESARIO 1.** El plan de la noche: sentarse en la franja alrededor del pie de la rampa, a los costados y nunca en la línea de bajada, y no dejar cargar hasta las diez, cuando llega la jueza; sentarse no es tocar. Vía: **conflicto** (Lucía contra Ismael y Funes en el retén).
+- **NECESARIO 2.** El croquis de 1953: si el objeto queda expuesto, tres cargas en el túnel tiran la ladera sobre la playa, "con lo que haya adentro"; la franja bajo la ladera queda vacía. Vía: **documento en fragmentos** con **discusión** (Valeria y Lucía sobre la mesa, con el lápiz).
+- **NECESARIO 3.** El agua a cinco grados y el cuerpo inmóvil en la nieve: cuánto se aguanta. Vía: **conflicto** (Nadia contra Lucía, con el tensiómetro en la mano).
+- TEXTURA (uno o dos, a elección): el retén de Gendarmería y los turistas; el pronóstico geomagnético "quieto"; el humo del ahumadero en la ropa.
+
+## Reglas del objeto en juego
+- **R6** (blindaje) y **R5** (quietud), releídas en las notas de Richter: lo que él anotó en 1951 es lo que Lucía midió con el cesio en cap-12 y con el péndulo desde cap-09.
+- **R16** (vigilia) y **R15** (mirar cobra): Lucía decide pedir a los peregrinos que miren y a los que trabajen que no; todavía no sabe que lo va a necesitar, solo que mirar cuesta minutos y que un núcleo mirado se despierta.
+- **R4, R11** (el ausente no tiembla ni traga; un pedido grande en soledad mata): en boca de Nadia, por Julián.
+- Ninguna regla resuelve nada en el capítulo: es preparación.
+
+## Apertura
+**En imagen quieta** (fijada por `biblia/final.md` §0 como apertura de la Parte Cinco): las mantas térmicas plateadas que Nadia trajo de Córdoba, dobladas en el piso del ahumadero, y Lucía contándolas. Contrapunto con el epígrafe (Hanna, pedido: guardar; contenido: nombres): una mujer que cuenta para cuidar después de un registro de una mujer que contaba para que alguien guardara. No se subraya.
+
+## Gancho final
+**Pregunta.** Pedro: "Alguien tiene que quedarse de guardia." Lucía no contesta (P-039, PF-11). No repite el tipo del cierre de cap-30 (peligro).
+
+## Necesidades de investigación
+1. **Retén de Gendarmería en la ruta 40** a la entrada de Villa La Angostura en vacaciones de invierno: dónde se instalaría, cuánto puede retener una caravana sin orden judicial nueva, qué hace con armas de uso civil en camionetas.
+2. **Estación magnética portátil**: qué equipo lleva un geofísico (magnetómetro de protones o fluxgate), cómo se instala en un patio, qué alimentación necesita para registrar una noche entera con nieve.
+3. **Suero y mantas térmicas**: qué puede llevar una ex enfermera en una mochila (soluciones, equipos de venoclisis) y cuántos ausentes puede atender sola.
+4. **Bote del vecino**: tipo de bote de un poblador del Brazo (madera o fibra, motor fuera de borda), capacidad para cuatro personas en el lago de noche con nevada.
+5. **Fotos de un manuscrito alemán de 1950-1952**: cuánto se lee de una foto de teléfono de letra manuscrita alemana, y si Dekker necesita leer Kurrent o Sütterlin.
