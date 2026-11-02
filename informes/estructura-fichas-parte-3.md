@@ -1,8 +1,8 @@
-# Estructura: fichas de la Parte Tres (cap-16 a cap-23)
+# Estructura: fichas de la Parte Tres, tercera pasada (cap-16 a cap-23)
 
-Editor estructural. Lectura: las ocho fichas de `escaleta/parte-3/`, `escaleta/plan-general.md` (§1 y Parte Tres), `biblia/nucleo.md` §2, `biblia/facciones.md` §6.2, `biblia/revelaciones.md` (tabla y RV-05), `ledger.md`, `informes/respuesta-diseno.md` y `respuesta-diseno-2.md`. No existen todavía `escaleta/estado-hilos.md`, `informes/repeticiones.md`, `bordes.md`, `siembras.md` ni `tablero.md`; los bordes se cuentan a mano desde las fichas.
+Editor estructural. Leí las ocho fichas de `escaleta/parte-3/` en su estado actual (después de la tercera pasada del arquitecto, commit "Diseño: fichas de parte-3"), `decisiones/parte-3.md`, las dos rondas anteriores con sus respuestas (`informes/estructura-fichas-parte-3.md` y `-2.md` en su versión previa, `informes/respuesta-fichas-parte-3.md` y `-2.md`), `escaleta/plan-general.md` §1 y §2 (Parte Tres) y §4 (epígrafes), `biblia/nucleo.md`, `biblia/sistema.md` (R10, R16, R17, R20 y la tabla de usos), `biblia/facciones.md` (método 6 y cronología de junio-julio), `biblia/historia-secreta.md` (1996-1997) y, para cruzar, `escaleta/parte-2/cap-15.md` y `escaleta/parte-4/cap-24.md` y `cap-25.md`.
 
-Los puntos que el arquitecto ya resolvió en las respuestas anteriores (las tres noches del Umbral, M-13; Tomás entra dos veces, A-2; Valeria no revisa el teléfono a propósito, M-10; la boca de agua sin guardia antes del 1 de julio, M-9) no se reabren. Donde un punto toca uno de esos, digo qué falta **en la ficha**, no en la decisión.
+No repito ningún punto rechazado en las respuestas (la regla de la mano pegada, la tercera entrada de Tomás, Pfister reconocido como el SS, sacar los guantes, Hollis revisando la pieza, la frase de "lo entero", Olaciregui corrigiendo el acta). Lo que sigue es nuevo o nace de las correcciones.
 
 ---
 
@@ -12,97 +12,141 @@ Los puntos que el arquitecto ya resolvió en las respuestas anteriores (las tres
 
 | cap | POV | tensión (1-10) | qué la sostiene |
 |---|---|---|---|
-| 16 | Pedro | 5 | el portazo, la vergüenza del auto; cierra con la sonda |
-| 17 | Lucía | 6 | Hollis en el pueblo, la primera ronda, el arma de Funes |
-| 18 | Pedro | 7 | la entrada ilegal, la celda, el comunicado |
-| 19 | Lucía | 9 | EG-3, Julián desaparece |
-| 20 | Pedro | 5 | alianzas e información; ningún peligro físico |
-| 21 | Tomás | 6 | la ladera, el bote de noche |
-| 22 | Lucía | 9 | EG-4, la casa quemada |
-| 23 | Pedro | 6 | convergencia por informe; cierra en un recuerdo |
+| 16 | Pedro | 5 | el portazo, la vergüenza de 1996, la lancha con buzos |
+| 17 | Lucía | 6 | Hollis en el pueblo, la ronda, la culata del arma |
+| 18 | Pedro | 7 | el archivo con reloj (los camiones del lunes), la celda, el comunicado |
+| 19 | Lucía | 9 | EG-3, «Era mi papá. Estaba sobrio.», Julián se va con la piedra |
+| 20 | Pedro | 5 | la foto del pacto, la oferta, el aviso leído sin respuesta |
+| 21 | Tomás | 7 | la obra que se abre, la decisión de la noche, la entrada de espaldas |
+| 22 | Lucía | 10 | EG-4, cinco horas, la casa que arde |
+| 23 | Pedro | 6 | la ceniza, el acta desmentida, «Kreimer se la llevó.» |
 
-La curva tiene la forma que pide el plan (pico de mitad, confirmación, convergencia) y no tiene mesetas de más de dos capítulos. Dos debilidades: cap-20 es el único capítulo de la Parte sin un solo momento de riesgo, y su protagonista recibe cada dato de otro (Malena encuentra MARINO, Malena fotografía, Caroline ofrece, Valeria avisa); y cap-23 cierra la Parte con un dato que el lector y Lucía tienen desde cap-01 (§1.11). El giro de mitad sí cambia la estrategia: Lucía «deja el lote y va al lugar».
+No hay mesetas de más de dos capítulos. El pico de mitad (cap-19) cambia la estrategia de Lucía (deja el lote, va al lugar) y la de Pedro (cap-20: de la vía de la institución a la prensa, las fotos a Malena). La apuesta nueva de la Parte, la vida de otro, está. El valle de cap-20 queda bien puesto entre los dos picos.
 
 ### 1.2 Hilos y puntos de vista
-Alternancia P-L-P-L-P-T-L-P, sin dos seguidos del mismo salvo la regla. Lucía y Pedro no comparten escena desde cap-13 hasta cap-23: diez capítulos con la relación principal en «silencio declarado». Funciona como diseño (los dos callan), pero en cap-17 a cap-19 Lucía no tiene ni un gesto hacia Pedro, aunque en la ronda ve «la mano de Pedro sobre la astilla en la barranca de la caleta» y el martes 23 la Armada publica un comunicado sobre un oficial retirado «con antecedentes cardíacos y emocionales». Una línea en cap-19 (ve el comunicado en la tele del hostal y no llama) haría que el silencio fuera de ella también, y no solo una ausencia de la trama.
+Alternancia P-L-P-L-P-T-L-P sin dos seguidos del mismo POV. Kreimer falta ocho capítulos y vuelve como última palabra de la Parte; Gastón y Susana viven por teléfono. Está elegido así y no lo discuto.
+
+El problema de la Parte es el medio, no los hilos: **el teléfono**. Siete de los ocho capítulos giran en un mensaje en pantalla:
+- cap-16 (beat 10): escribe y borra;
+- cap-19 (beat 11): saca el teléfono y no llama;
+- cap-20 (beats 10 a 12): mensaje de Gastón, aviso mandado, «leído»;
+- cap-21 (beats 5 y 8): guarda el teléfono; en el almacén «lee un mensaje en el teléfono y lo apaga.»;
+- cap-22 (beats 1 y 12): Nadia y el aviso en la misma pantalla; Gastón al volver;
+- cap-23 (beats 4 y 7): el aviso sobre la mesa; una llamada perdida de Los Tilos, el video de Ismael y la llamada de Nadia en el mismo beat.
+
+R-01 vive de esos gestos por diseño ("silencio declarado"), y eso está bien. Lo que sobra es lo que no es R-01: en cap-23, beat 7, tres entregas por teléfono seguidas (Los Tilos, el video, Nadia). Ver MEDIA-5.
 
 ### 1.3 Arcos y relaciones
-Los cambios grandes están ganados en escena: «Era mi papá. Estaba sobrio.» (R-07), «Manejé. Esperé en el auto.» (R-02), «Lo vi. Usted tenía dieciséis. No fue su culpa.» (R-08). Falta uno: el giro de Tomás de cap-21 (§1.4 y ALTA-5).
+Tomás (callar → llevar a alguien a ver → entrar) y Lucía (rigor → «Era mi papá. Estaba sobrio.» → entrar en su padre) están ganados en escena. Pedro gana el paso del callar al declarar con el acta (cap-23).
+
+Queda un hueco en R-01 y R-09 que nació de corregir el aviso. En cap-16 Tomás usa a Pedro de mensajero, «Que venga la física. Sola.», y Pedro le manda a Lucía solo «Estoy en La Angostura. Después le cuento.». En cap-21, «Tomás le dice que vino un caballero de la Armada, a principios de mes, y que él le dijo que viniera ella.». Pedro no le calló a Lucía solo 1996: le calló una invitación que era para ella. Las fichas le dan a su silencio un único motivo, la vanidad ("es la lealtad vieja a su propia imagen", cap-16). El silencio que más pesa, el del mensaje, no tiene motivo ni costo, y Lucía lo descubre en cap-21 sin que nadie lo registre. Ver MEDIA-1.
 
 ### 1.4 Agencia
-Giros grandes de la Parte y quién los causa:
-- Muere Julián: lo provoca la pregunta de Lucía, según el objetivo de cap-19 («Julián, que mira la piedra, se la lleva sola y muere por la pregunta de Lucía.»). Pero ningún beat dice qué pidió Julián ni por qué la pregunta de Lucía lo empujó; lo único que el lector recibe es que Julián ya había tocado la piedra solo «y vio a una muchacha rapada que decía nombres». Sin ese eslabón, la culpa de Lucía es una idea del autor y no una consecuencia (ALTA-2).
-- Pedro preso y declarado inestable: lo causa Pedro.
-- La Custodia empieza a cavar (29/6): acción del antagonista. Ninguna ficha dice qué la dispara. Valeria tiene el teléfono de Pedro desde abril (`facciones.md` §6.2: «Valeria empieza a seguir el teléfono de Pedro»); la Custodia sabe que el 8 de junio Pedro pasó el día en la casa de Tomás, que el 20 entró al archivo y fotografió el croquis, y que el 26 estuvo en el bar del hotel durante el pacto. Nada de eso tiene consecuencia en página.
-- La casa de Tomás quemada: acción del antagonista. `facciones.md` da el motivo (quemar la lancha, «la única que conoce la boca de agua»), pero en las fichas el lector solo ve el fuego («Al alba, la Custodia les quema la casa.»), sin causa visible.
-- Tomás lleva a Lucía: decisión de Tomás, pero sin la escena en que la toma (ALTA-5).
+Cada giro tiene causa en un protagonista:
+- cap-16: Pedro va a la casa.
+- cap-18: Pedro entra al archivo.
+- cap-19: la pregunta de Lucía mata a Julián.
+- cap-21: la Custodia acelera por la visita de Pedro.
+- cap-22: Lucía entra y no espera.
+- cap-22: la casa arde porque la Custodia vio salir el bote.
+- cap-23: el juzgado entra por Pedro.
 
-Quedan dos giros grandes puestos por el antagonista sin que un protagonista los provoque en página (la reapertura y el incendio). El máximo es uno. El arreglo más barato las encadena a lo que hicieron Pedro y Lucía (ALTA-6, ALTA-8).
+Una excepción, y es una victoria gratis: la foto del pacto (cap-20). La escena 2 tiene como objetivo «acompañar a Malena a ver con quién se reúne su padrino, sin ser visto.», pero ninguna ficha dice cómo sabe Malena que Olaciregui se reúne ese viernes, en ese hotel, con Caroline. Es la prueba que rompe a Pedro con su mentor y sostiene P-053, y le llega sin trabajo. Ver MEDIA-2.
 
 ### 1.5 Tema
-Cada protagonista toma una decisión con costo que toca la pregunta moral: Lucía rompe 2003 en público (cap-19); Pedro fotografía su propio nombre y se lo da a Malena (cap-18, cap-20) y firma con su grado en la seccional (cap-23); Tomás lleva a alguien a ver (cap-21). El silencio de Pedro en cap-20 (§1.10, ALTA-1) es el único que no tiene motivo propio y queda como silencio de la trama.
+Cada protagonista toma en la Parte una decisión que contesta la pregunta de `nucleo.md`:
+- Lucía, en la ronda;
+- Pedro, en la seccional;
+- Tomás, en el bote.
+
+La Parte también le cobra al silencio que protege, no solo al que encubre: cap-23, escena 1, el silencio delante del policía que acompaña y encubre a la vez. No hay nada que corregir.
 
 ### 1.6 Revelaciones y promesas
-- **Pago repetido de P-013.** cap-19 muestra «un hombre sobrio, de noche, en un laboratorio, con un cronómetro que Lucía reconoce porque lo tiene en la mano, anotando la hora», y Lucía lo declara en voz alta. cap-22 paga P-013 con «Raúl en 1997, sobrio, solo, de noche, con H-9 en una caja de plomo abierta, la mano desnuda sobre la astilla, anotando la hora en un cuaderno». Es la misma imagen con dos datos más (solo, H-9). La confirmación de EG-4 llega con su golpe emocional ya gastado en EG-3. Lo que cap-22 le da al lector de verdad nuevo es otra cosa: que el núcleo cobra sin tocarlo, los seis pasos, el oficial de 1984, Kreimer ausente y la agonía de Brandt por sus ojos (ALTA-4).
-- **P-030** se siembra y se paga con la misma muerte: la regla («un pedido demasiado grande, en soledad, mata») la descubre el lector con Julián muerto. Está bien, siempre que el pedido de Julián se sepa (ALTA-2).
-- **P-073** («Su protocolo tiene una operadora número 17. Yo la vi.»): el salto de Lucía, que pasa de una muchacha con un cartón a un protocolo de Pfister con números de operadora, no tiene un paso en página (MEDIA-4).
+**H-9 en el teléfono de Pedro (el agujero más caro de la Parte).**
 
-### 1.7 Reglas del objeto
-Bien dosificadas: R9, R10 y R12 se miden en cap-17 antes de pesar en cap-19; R15 se sospecha en cap-16, cap-19 y cap-21 antes de medirse en cap-22. Un choque: la regla del frío. Julián muere «en horas» a cuatro bajo cero en el aire; en cap-22 Lucía pasa unas cinco horas inmóvil con «Agua negra a las rodillas, a 5-7 °C», y Tomás, de noventa años, queda «sentado en el agua con la espalda contra la piedra y los ojos cerrados» y después rema dos kilómetros. Con el agua a esa temperatura el lector que acaba de enterrar a Julián no cree que sobrevivan, y la diferencia (no estaban solos) no explica el frío (ALTA-3).
+*cap-18, beat 8.* «Pedro reconoce a medias la sigla (Lucía le nombró H-9 en cap-12) y la fotografía sin tocarla.»
+
+*cap-22, beat 8.* Lucía ve a «Raúl en 1997, de noche, solo, con H-9 en la caja de plomo abierta y la mano desnuda sobre la astilla».
+
+*cap-23.* Ella le cuenta a Pedro lo que vio de Raúl (beat 3), y a la noche hablan de cajas de plomo con sello. Pedro descarta el archivo («En el archivo no estaba. Leí su legajo entero.») y Lucía dice «H-41.».
+
+En ese momento Pedro tiene en el teléfono la foto de una caja de plomo rotulada "H-9 — 1997", sacada del archivo de la Custodia. La muestra que arruinó al padre de Lucía está en manos de la Armada, y él lo sabe a medias. La ficha no registra ese silencio: su subtexto dice «Pedro calla 1996, el corazón y que su visita apuró la obra».
+
+O Pedro no lo une, y entonces no puede haber "reconocido a medias" la sigla en cap-18. O lo une y calla, y entonces es su secreto más grande de la escena y no está en página.
+
+Además, cap-25 se apoya en esto: Pedro «sabe, por lo que ella le contó en Villa La Angostura, lo que le pasó a Raúl Etchart esas semanas, y las fechas coinciden.». Cap-23 es la siembra de esa confesión y hoy no la siembra. Ver ALTA-2.
+
+Las demás promesas de la Parte se sienten como promesas y los pagos hacen eco. La parte más cuidada de las fichas son las pistas justas sobre Julián (el correo de Nadia, «Esta vez la vimos todos», la pregunta al bajar).
+
+### 1.7 Reglas del objeto: la cuenta de Lucía no sale de su planilla
+Cap-22 hace de "una hora" el error de cálculo de la física: «le cuesta unas cinco horas, cuatro más de las que calculó», «1 h / 5 h». El problema es que la planilla de Lucía en esta misma Parte dice lo contrario:
+- **cap-17.** Un pedido de la ronda cuesta «unas diecinueve horas entre todos, Ismael tres».
+- **cap-19.** "Quién te tocó", contestado en fragmentos, cuesta «total unas 15 h», y ella pagó la séptima parte.
+- **cap-22.** Ahora pide más («Mi padre, entero, y lo que pasó acá.»), sola, a un núcleo en un lugar menos hondo que Capilla (6.750 contra 9.650, `sistema.md`: el costo baja con la profundidad).
+
+Con sus propios números, la cuenta honesta da muchas horas, no una. Que el resultado real sea cinco está bien (`sistema.md`, vigilia 2,5). Lo que no se sostiene es que una física que cronometra todo calcule una hora contra su columna de quince.
+
+La primera ronda preguntó de dónde salían las cinco horas. Esto es otra cosa: el número que la ficha llama "lo que calculó" no tiene cálculo. Con esta cuenta, el lector atento ve a Lucía equivocarse por descuido y no por apuesta, y la escena que debería ser su mayor riesgo calculado queda como imprudencia. Ver ALTA-1.
+
+Las demás reglas que entran en la Parte (R15 medido, R17 decidido en página, R18 con la gota) el lector las entiende antes de que pesen.
 
 ### 1.8 Escenas
-- **Dos rondas y dos planillas.** cap-17 y cap-19 repiten la misma secuencia: la subida, veinticuatro en ronda sin guantes, la mochila de Funes «a un paso», los que vuelven de a uno, Lucía que cuenta. La ficha de cap-17 ya avisa: «esta es su ensayo y tiene que leerse más chica». Además, la escena 2 de cap-17 y la escena 1 de cap-19 son la misma escena (la pieza del hostal, el péndulo en la percha, la columna de números). Ver MEDIA-2.
-- **La decisión de cap-19, escena 1** («pedir la ronda para hacer su pregunta») repite la de cap-17, escena 4, donde Lucía ya pidió ser foco para preguntar por su padre. Lo nuevo de cap-19 es la *forma* de la pregunta («Quién te tocó.»): la ficha tendría que fijar esa como decisión (BAJA-2).
-- **Falta una escena** en cap-21: el momento en que Tomás pasa de «No le dice dónde está la galería.» a la escena 3, cuyo objetivo ya es «llevarla a la boca de agua antes de que la Custodia llegue a la cámara por arriba, sin volver a tocar.» (ALTA-5).
-- **Bordes.** Aperturas: diálogo 3 de 8 (cap-16, cap-20, cap-23: 37,5 %), sin dos seguidas. Cierres: imagen 2, decisión 2, pregunta 2, peligro 1, dato 1; sin dos seguidos. Cumple.
+- **Sobra.** En cap-18, la hoja con los destinos de los siete del puesto: no tiene uso en ninguna ficha del libro (ver 1.12).
+- **Falta.** Un gesto que muestre que la Custodia vigila la lancha de Tomás (ver ALTA-3).
+- **Bordes.**
+  - Aperturas: diálogo 3 de 8 (37,5 %), sin dos seguidas iguales.
+  - Ganchos: imagen 2, peligro 1, dato 1, decisión 2, pregunta 2, sin dos seguidos iguales.
 
 ### 1.9 Repeticiones entre capítulos
-- **Guantes.** Olaciregui «se saca el guante para darle la mano» (cap-18 y cap-20); Caroline «con guantes de cuero fino» (cap-19 y cap-20); Ibarra, «un hombre de guantes de cuero que revisa dos veces que el portón quedó cerrado» (cap-23). Tres antagonistas marcados por la misma prenda en una sola Parte, y en el libro el guante es además una regla del objeto (los guantes cortan). En cap-23 Pedro *identifica* a Ibarra por los guantes, justo donde el motivo ya no distingue a nadie (MEDIA-3).
-- Pedro y las pastillas (cap-16, cap-18, cap-23): progresión, funciona. La gata en la falda de Tomás (cap-16, cap-21): funciona como señal de mentira, pero en cap-21 la señal aparece cuando Lucía cuenta la cámara, y ahí Tomás no miente: o se usa como señal o como gesto, no las dos cosas.
+- **El teléfono** (1.2).
+- **La escritura corregida.** Pedro "corrige una coma" (cap-16) y "corrige una palabra" (cap-20). El eco está buscado.
+- **Las pastillas.** Pedro "cuenta las pastillas" en cap-16 y "cuenta las pastillas que no tiene" en cap-18, y en cap-23 toma doble dosis. Tres en ocho capítulos: es la manía, y no pasa de eso.
+- **La estructura documento + reacción.** Se repite en cap-18 (nueve hallazgos en una escena) y en cap-20 (memo, fotos). Ver MEDIA-4.
 
 ### 1.10 Epígrafes
-Cuentan su segunda historia (1984, 1996, 1997, 2016, 2019, 2021, 2026). El de cap-17 («Llevé un sobre cerrado al Centro Atómico Bariloche.») hace de RV-05 una ironía dramática por diseño (`revelaciones.md`: «para el lector, ironía dramática desde el epígrafe de cap-17»); no se marca.
+La segunda historia (la vida de guardia de Pedro, contada por lo que omite) avanza en cada uno. El de 1990 (cap-19) es el único que no toca el lugar ni el gesto del capítulo que abre. La ficha lo justifica por contrapunto (un viejo que no contesta, una carta que ella no contestó). Alcanza.
 
-### 1.11 Comienzo y final de la Parte
-Abre fuerte («Usted es el muchacho del auto.»). Cierra con «Kreimer se la llevó.», una frase que recuerda un hecho de cap-01 y que el lector ya leyó como sospecha en cap-05. Es el cierre fijado en `final.md` §0 y no lo discuto; pero la escena 4 de cap-23 lo carga poco: llega después de un capítulo en el que cinco hilos entran por informe («Pedro oye la mitad.»: la llamada de Nadia; el video de Ismael en un teléfono; la pick-up estacionada). Ver MEDIA-5.
+### 1.11 Comienzo y final
+«Usted es el muchacho del auto.» abre en el epígrafe, y «Kreimer se la llevó.» cierra en PF-03. Es un buen cierre falso: en el mismo capítulo (beat 7) está sembrada la respuesta verdadera, Javier, que pide «la caja». Con la corrección de ALTA-2, la última línea gana un segundo filo: Pedro la oye con la foto de H-9 en el bolsillo.
 
 ### 1.12 Extensión
-43.500 palabras en ocho capítulos; ninguno parece pedir más de lo que tiene. Si hay que cortar, el lugar es cap-17 (MEDIA-2: unas 800 palabras).
+La Parte suma 43.500 palabras y respeta las cifras del plan. Hay dos escenas sobrecargadas para su cifra:
+- **cap-18, escena 2 (2.000).** Nueve hallazgos con el cigarrillo de Basualdo como reloj: el parte del periscopio, el del 7 de julio, los destinos de los siete, "Testigo. Confiable.", "Clausura" con el croquis, la hoja de consultas, la lista de custodios con "Freire, P.", la caja H-9 y el índice de 1997. Cada uno pide una reacción. «la hoja con los destinos de los siete del puesto de San Antonio Este» no se usa en ninguna otra ficha ni en la biblia, salvo `facciones.md`. Cortarla ahorra unas 80 palabras y un hallazgo.
+- **cap-23, escena 3 (2.000).** Lleva cuatro beats largos: el portón, la seccional, Hollis más la llamada de Los Tilos más el video más la llamada de Nadia, y el razonamiento sobre Dekker con el correo. Ver MEDIA-5.
 
 ### 1.13 Agujeros
-- **cap-22:** la instrucción de Lucía es «si a las cuatro no volvió, que le separe la mano del casco, sin mirarlo; y que la abrigue». Entraron a las 22:30. Una física que acaba de leer que Julián murió de frío «en horas», con las piernas en agua a cinco grados, se da a sí misma cinco horas. Esa cuenta no la haría (ALTA-3).
-- **cap-21:** Tomás tiene «el muelle y la lancha» (cap-22, gancho) y aun así va a «pedirle el bote al vecino sin explicar» para remar dos kilómetros a los noventa años. La razón (el motor se oye; la lancha es la que la Custodia conoce) no está, y es la misma razón por la que después la queman (MEDIA-1; se une a ALTA-8).
-- **cap-18:** la Custodia ordenó embalar el archivo el 4 de junio (`facciones.md` §6.2), sabe desde abril que Pedro busca a Zubiría, y aun así su lista de custodios, el procedimiento de 1953 y el índice de 1997 siguen en cajas que se abren con «la llave del pabellón "que nadie cambió desde el 82"». Pedro encuentra en una noche siete documentos, cinco de ellos sin buscarlos (ALTA-7).
-- **Cronología menor.** «pasó setenta y tres años sin volver» (cap-21) contra «Le rompe a Tomás setenta y cuatro años de silencio.» (cap-22); «Rosa le sirve el caldo que guardó desde el domingo que faltó.» (cap-18), que fue el 7, dos semanas antes; «una semana después del comunicado que lo llama inestable» (cap-23) son nueve días (BAJA-3).
+- **H-9** (1.6; ALTA-2).
+- **La cuenta de una hora** (1.7; ALTA-1).
+- **La estación de Gastón.** «ella le había pedido que mirara su estación esa noche» (cap-22, beat 12). "Esa noche" se decide el martes a la mañana («Esta noche. Remo yo.», cap-21). En la casa de Tomás no hay señal, y el único momento con señal es el almacén, donde la ficha solo dice «en el almacén Lucía lee un mensaje en el teléfono y lo apaga.». Hoy nadie le pidió nada a Gastón. Ver BAJA-1.
 
 ### 1.14 Preguntas obvias
-- ¿Por qué Pedro, que sabe que «Van a mover lo de Última Esperanza» y que Lucía va sola a esa casa al día siguiente, no le escribe dos líneas? Ella no atiende, pero lee: Gastón le escribe a él. La ficha deja la decisión en ir o no ir, y se salta la más barata (ALTA-1).
-- ¿Por qué Wade, que sabe de la astilla por Kreimer (`facciones.md` §1.3) y tiene a Hollis siguiendo a Lucía desde mayo, va a Capilla a comprarles una piedra a los creyentes y no hace nada con la mujer sola que tiene la astilla en el bolsillo, en el mismo pueblo, en la misma sala? (MEDIA-6).
-- ¿Por qué nadie del Umbral le pide nada a Lucía después de que veintitrés personas vieron en la ronda una cámara con dos cuerpos y la mano de un hombre sobre otra pieza? Ismael predica que «la nave existe, está viva y llama»: lo primero que querría es la otra pieza. BAJA dentro de MEDIA-6.
+- **¿Por qué la boca de agua no tenía guardia la noche del 30?** La Custodia tiene desde el 5 de junio la foto de la carta («Valeria sigue ese teléfono desde cap-04, así que la Custodia tiene desde el 5 de junio el remitente», `parte-2/cap-15.md`): sabe que el viejo le escribió a la física "Sé dónde está" y "Venga sola". Sabe de la boca de agua (`facciones.md`: la lancha "la única que conoce la boca de agua"). Y una física conocida duerme el 29 en la casa de enfrente.
+  - La guardia en la boca recién aparece el 1 de julio. La ficha de cap-15 dejó dicho «la Parte Tres decide qué hace con eso», y la Parte Tres no lo decide.
+  - La respuesta está a medio escribir en cap-21: la lancha «es la lancha que la Custodia conoce (la vio en el muelle cada mayo)» y «El motor se oye hasta Correntoso. Y esa lancha la conocen.». Falta que la Custodia vigile esa lancha en página, para que el bote a remo sea ganarle a un antagonista atento y no pasar al lado de uno dormido. Ver ALTA-3.
+- **¿Por qué Lucía tarda cinco días en ir?** La respuesta de la ficha es «estuvo en Bariloche desde el 24, esperando que la encomienda le llegara a él antes que ella». Es una espera de cortesía, en la semana en que la Custodia cava y en la que ella ya decidió ir. El motivo verdadero está en la misma ficha y no se usa: «El 24, en Bariloche, ella había visto el titular». Ver MEDIA-3.
 
 ### 1.15 Motivaciones
-- **Pedro en cap-20** (ver 1.14). El silencio de cap-16 tiene motivo (vergüenza de haber sido el chofer); el de cap-20 ya no es vergüenza: es dejar a Lucía sin un aviso de peligro. Si se sostiene igual, tiene que ser una decisión con nombre.
-- **Lucía entre el 23 y el 29 de junio.** Seis días sin escena entre «Voy. Sola. L. E.» y la huella; y la ficha de cap-22 pide que el 24 haya visto el titular del hallazgo y no lo haya abierto («Recuerda el titular del 24 que no abrió.»). Que la mujer que hizo la cuenta delante del comisario no abra en seis días la noticia de un muerto en el Uritorco es posible como evitación, pero necesita un gesto que lo muestre (MEDIA-7).
+- **Pedro en 1996.** Cap-16, beat 6: Pedro contesta sin adornos «salvo cuando le pregunta por qué en 1996 no bajó del auto: ahí da tres datos de más.». Es la pista de RV-05 (cuando miente, da datos de más). Pero ninguna ficha ni la biblia dice qué esconde: `historia-secreta.md` solo tiene «Pedro no baja del auto. El archivo lo anota», y el epígrafe dice "No me dejaron entrar". Si la verdad es "no me dejaron", no hay nada que mentir. Y "no apto por exceso de escrúpulo" no tiene acto que lo explique: un chofer que no baja y no pregunta es el custodio perfecto. El escritor tiene que escribir una mentira sin saber qué tapa. Ver MEDIA-6 (→ arquitecto).
+- **Pedro en la seccional.** El miércoles calla «porque Tomás no habla y no le corresponde a él hablar por Tomás». El jueves habla por Tomás sin preguntarle: «Lo sabe por quien estuvo con el dueño; no dice más.». El paso es bueno, pero lo dispara el portón, no Tomás, y el motivo del miércoles queda sin desarmar. Ver BAJA-2.
+- **Pedro con Dekker.** Un ex oficial de inteligencia ve a Lucía escribirle al físico de Wade «Su protocolo tiene una operadora número 17. Yo la vi.», que le dice al enemigo que ella vio el archivo por dentro. Solo pregunta «¿Y si no existe?». Le falta la objeción de oficio. Ver BAJA-3.
 
 ### 1.16 Antagonistas
-- **La Custodia es pasiva con lo que sabe.** Sigue el teléfono de Pedro; no reacciona a la visita a Tomás (8/6), y en cap-20 Pedro mira a Olaciregui «en el espejo» del bar del hotel con el teléfono encima, y Olaciregui no se entera, o se entera y no pasa nada. La misma Custodia que fabricó un periscopio en 1945 deja pasar dos señales que la ponen en peligro (ALTA-6).
-- **Olaciregui y el teléfono.** «Olaciregui no menciona el teléfono.» Valeria tiene su motivo (respuesta M-10); Olaciregui no. Si sabe, la ficha tiene que decir por qué lo deja salir con las fotos (el comunicado lo desacredita antes de que publique: es su método 2); si no sabe, alguien de la guardia tendría que haber hecho el inventario de lo que llevaba encima un intruso en un archivo «S.I.N.». Va dentro de ALTA-7.
-- **Antagonistas que explican:** ninguno. Caroline no explica su plan; Olaciregui habla con regalos. Bien.
+- **La Custodia** actúa en cada capítulo de Pedro. Con ALTA-3 deja de ser pasiva la noche que importa.
+- **Wade.** Caroline explica su estrategia en una línea («A stone with an invoice is an asset. A stone taken is a lawsuit.»). Está en el límite del antagonista que explica, pero es una sola frase, y la ficha la deja sin respuesta de Pedro. Se sostiene.
+- **Valeria, en cap-18.** Llega cuando Pedro ya fotografió todo y la ficha no dice cómo lo encuentra. Ella le sigue el teléfono desde cap-04: si lo rastrea, llega tarde a propósito. Hoy es casualidad, y podría ser su primera duda en acto. Ver BAJA-4.
 
 ### 1.17 Volcados
-cap-18, escena 2: siete documentos en 2.000 palabras (el parte del periscopio, el parte de las 4 h 11 min, los destinos de los siete, la ficha «Testigo. Confiable.», el procedimiento de 1953, la lista de custodios con su propia ficha, el índice de 1997). Pedro busca uno («los papeles de 1945 que nombran a su padre»); el resto le cae encima. Es el capítulo con más información de la Parte y la entrega en una sola mesa (ALTA-7).
+No hay volcados de historia. El riesgo es cap-18, escena 2, por acumulación (1.12).
 
 ### 1.18 Previsibilidad
-- **Julián** se ve venir desde cap-17 («Esta vez la vimos todos») y otra vez en cap-19 (mira la cajita). Está bien: es suspenso, no sorpresa.
-- **El oficial de 1984** de la cascada (cap-22: «un oficial joven, en 1984, que toca el casco y ve a Zubiría matando») tiene un solo candidato en el libro: el lector pone el nombre de Olaciregui en cap-22, ocho capítulos antes de RV-10. Sirve si el peso de RV-10 está en la guardia de Pedro y no en la identidad de Olaciregui; conviene que la cascada no muestre de él nada que la escena de cap-30 vaya a contar como nuevo (BAJA-4).
-- **La casa quemada**: el lector la espera desde que Lucía ve luces en el túnel; está bien como pavor.
+- **RV-02 (un solo testigo).** Lo adivina un lector atento en cap-17, beat 8 («Esta vez la vimos todos»). Lo nuevo en cap-19 es verse a sí misma y la mano de Pedro, y eso sigue sorprendiendo.
+- **La muerte de Julián.** Se lee en cap-19, beat 7, y se confirma tres capítulos después por un mensaje. Es pavor buscado. La confirmación por pantalla es coherente con una Lucía que apaga el teléfono, y no la marco.
+- **El incendio.** Se anuncia en cap-21, beat 9 («esa lancha la conocen») y en cap-22, beat 11 («Ya saben quién.»). Llega como consecuencia, no como sorpresa, y así debe ser.
+- **Kreimer como el doctor del sobre.** Lo arma el lector, a más tardar, en la última línea de cap-23. La ficha lo asume ("ironía dramática a medias"), y cap-25 lo paga como ironía. Con ALTA-2 bien resuelto, el lector lo arma un capítulo antes que Pedro, que es lo que conviene.
+- **RV-10 (1984).** El «Ya está.» del oficial joven, el epígrafe y el galpón alcanzan para que un lector atento ponga el nombre en cap-22. Es vis. 2, como pide la ficha.
 
 ### 1.19 Verosimilitud institucional
-- **El incendio sin Estado.** Arde la casa de un vecino de noventa años en Villa La Angostura con muelle y lancha. En cap-23 no aparecen ni bomberos ni la policía de Neuquén ni una pregunta del seguro; la ficha convierte la ausencia en virtud de Pedro («deja pasar la hora en que habría que hacer algo (denunciar, llamar) por quedarse con un viejo»). Lo haría otro: el vecino llama a los bomberos a las seis.
-- **La jueza el mismo día.** Pedro habla en la seccional el jueves y «A la tarde, una camioneta blanca del juzgado federal y la jueza inspeccionando la obra con el guardaparque». Un informe de un guardaparque va a la intendencia del Parque, de ahí a un fiscal federal, y recién después a un juzgado; la jueza en persona esa misma tarde no es verosímil.
-- **La búsqueda en Capilla.** «el cerro cerrado por incendio; la policía no le cree a "la de los marcianos"». Un perdido en un cerro con un foco de incendio es precisamente lo que buscan los bomberos voluntarios; que no suba nadie hasta el 24 pide un obstáculo físico (todas las dotaciones en el foco), no la incredulidad del comisario.
-- **La piedra.** Los bomberos encuentran a Julián «con la piedra en el puño», y «Funes se quedó con la piedra». La piedra es efecto personal de un muerto: va a la policía y después a la familia, es decir, a Nadia, que no se la daría a Funes. Falta el paso.
-Las tres van en ALTA-8 (el incendio y la jueza) y MEDIA-8 (Capilla).
+Los bomberos voluntarios, la policía de Neuquén con su acta, el guardaparque y el juzgado que manda un secretario están bien graduados. El comunicado de la Armada y la celda también. No hay nada nuevo que marcar.
 
 ---
 
@@ -110,83 +154,84 @@ Las tres van en ALTA-8 (el incendio y la jueza) y MEDIA-8 (Capilla).
 
 ### ALTA
 
-**ALTA-1. cap-20, Pedro no avisa a Lucía. → arquitecto**
-Qué cambiar: en el tren, después del mensaje de Gastón, Pedro le escribe a Lucía el aviso de Valeria ("Van a mover algo enfrente de esa casa. No vaya sola. Espéreme.") y lo manda. En cap-21, beat 7, el mensaje que Lucía lee en el almacén puede seguir siendo el de Nadia, pero en cap-21 escena 2 (o al llegar) Lucía ya leyó el de Pedro y fue igual: la decisión de ir sola pasa a ser de ella, con su costo. En cap-23 el secreto de Pedro sigue siendo 1996; el de Lucía suma que lo leyó y no esperó. Si el arquitecto prefiere que Pedro no mande nada, la ficha tiene que poner la decisión en página (escribe el aviso y lo borra, como en cap-16) y decir por qué esta vez: no puede ser solo el reflejo de cap-16, porque ahora hay un peligro concreto.
-Por qué: hoy es el único silencio de la Parte sin motivo, y es el que más cuesta.
-Qué cuesta: una línea en cap-20 y otra en cap-21; si se manda, cap-23 escena 2 gana un reproche posible que los dos eligen no hacer (refuerza la escena, no la cambia).
+**ALTA-1. cap-22: que la hora de Lucía salga de su planilla.**
+- **Qué cambiar.** En la escena 1 (beat 2), la cuenta escrita en la planilla tiene que partir de sus datos y equivocarse por una apuesta, no por descuido. Por ejemplo: *Capilla: 15 h entre todos por fragmentos. Acá, el todo. Pero el núcleo está más despierto: once minutos a dos kilómetros, los relojes de Tomás.* Lucía divide por una vigilia que estima de más, con el único dato que tiene (lo que pierde un viejo que mira desde la otra orilla), y le sale una hora y media. Le pide a Tomás la hora por margen. Las cinco reales siguen saliendo de `sistema.md`.
+- **Qué se gana.** El error pasa a ser de método, el de una física que sobrestima un factor que no puede medir, y R16 (la vigilia) pesa antes de que la nombre nadie. La escena 2 («su cuenta de una hora puede estar mal») cobra sentido: los doce minutos sin tocar le muestran que su divisor estaba mal.
+- **Por qué.** Hoy la protagonista calcula contra su propia planilla. El riesgo más grande que corre en la Parte queda como imprudencia.
+- **Qué cuesta.** Una línea en el beat 2 y media en el beat 4. Nada de trama.
 
-**ALTA-2. cap-19 y cap-22, el pedido de Julián.**
-Qué cambiar: fijar qué pidió Julián y cómo lo sabe Lucía. Propuesta: en cap-19, beat 7, Julián le pregunta a Lucía, en voz baja, si vio a la muchacha "entera" o "en pedacitos", y ella le contesta con la verdad de la física: "la piedra sola da pedacitos; lo entero está en otro lado". En cap-22, beat 1, el mensaje de Nadia trae una frase de la libreta de Julián encontrada con él (o una nota en la cajita): quería ver a la muchacha entera. Así Julián muere por la pregunta de Lucía y por la respuesta que ella le dio, y R20 queda enseñada antes de cap-22.
-Por qué: es el hecho irreversible de la Parte para Lucía (`plan-general.md` §1: «muere Julián por la pregunta de Lucía»); sin el eslabón, la culpa no tiene dónde apoyarse.
-Qué cuesta: unas 100 palabras en cap-19 y una línea en cap-22.
+**ALTA-2. cap-18 y cap-23: H-9 en el teléfono de Pedro (→ arquitecto).**
+- **Qué cambiar.** Elegir una de dos.
+  - **(a), la que prefiero.** En cap-18, beat 8, Pedro fotografía la caja de plomo con todo lo demás y no lee el rótulo: el lector ve "H-9 — 1997", Pedro no. Se saca «reconoce a medias la sigla». Pedro encuentra la foto en cap-24, cuando conecta el recibo con su constancia, y cap-25 gana una prueba material: "las fechas coinciden" pasa a ser una foto.
+  - **(b).** Pedro reconoce la sigla en cap-18 y, en cap-23, cuando Lucía cuenta a Raúl con «H-9 en la caja de plomo abierta» o dice «H-41.», piensa en la foto y no la muestra. Ese silencio entra en Subtexto y en la decisión de la escena 4, con motivo: si H-9 está en la Armada, alguien del Centro se la dio, y él llevó un sobre al Centro en 1997. Es su secreto más grande de la escena.
+- **Por qué.** Hoy Pedro tiene la prueba de lo que le hicieron al padre de Lucía, conversa con ella de cajas de plomo y no dice nada sin que la ficha sepa que calla. El lector atento lo nota en la última página de la Parte.
+- **Qué cuesta.** (a) cuesta media línea en cap-18 y una en cap-24. (b) cuesta una línea en cap-23 y adelanta a cap-23 la vergüenza de cap-25.
 
-**ALTA-3. cap-22, el frío y la hora.**
-Qué cambiar: (a) la instrucción de Lucía pide un tiempo que ella calcularía: una hora y media o dos, con la cuenta de Julián en la cabeza; (b) las cinco horas salen del costo, no del plan: Tomás entra a la hora fijada a separarle la mano, mira lo que no tenía que mirar y se queda él (R15), y vuelve tarde; eso además le da al núcleo un precio que nadie decidió; (c) la geografía pone el casco en la parte seca de la cámara: Lucía inmóvil fuera del agua, Tomás sentado sobre la piedra, no en el agua. El agua a las rodillas queda para el túnel, donde se pasa caminando.
-Por qué: con agua a cinco grados durante cinco horas y un remero de noventa años después, el lector que acaba de enterrar a Julián deja de creer; y hoy la instrucción contradice la lección de cap-19 y cap-22, beat 1.
-Qué cuesta: cambia el beat 2 y el beat 10; las cifras de la planilla (doce minutos, seis pasos) no se tocan. Agrega un costo a Tomás que prepara su internación del 4.
-
-**ALTA-4. cap-22, el Raúl sobrio repite cap-19. → arquitecto**
-Qué cambiar: en cap-19 dejar a Raúl en fragmento: el cronómetro, la mano firme, la letra; no la cara entera. «Era mi papá. Estaba sobrio.» se sostiene igual: lo dice por la mano que no tiembla. En cap-22, el beat 8 no repite la imagen, sino que entra en Raúl (R13 lo grabó entero): Lucía ve lo que él vio al tocar H-9 en 1997 y lee por sobre su hombro lo que anota. Es la primera vez que está adentro de su padre, y lo nuevo es lo que pensaba, no que estaba sobrio.
-Por qué: hoy EG-4 paga P-013 con la misma imagen que EG-3, que ya gastó el golpe en público.
-Qué cuesta: hay que definir qué vio y qué anotó Raúl sin tocar HS-16 más allá de lo permitido (el arquitecto decide cuánto); unas 200 palabras en cap-22.
-
-**ALTA-5. cap-21, falta el giro de Tomás.**
-Qué cambiar: agregar, al final de la escena 2 (lunes de noche), el beat en que Tomás decide. Lo tiene que provocar Lucía: le cuenta lo que vio en la ronda (ya está en el beat 6) y agrega que uno de los dos cuerpos estaba recostado contra el casco, no tirado: el lector y Tomás entienden «a uno lo dejamos vivo». Tomás oye el compresor (que ya está en el beat 6) y hace la cuenta de cuánto le falta a la Custodia para llegar desde arriba. Decisión de esa noche: decirle a la mañana "Mañana a la noche. Remo yo." La escena 3 arranca con la decisión tomada.
-Por qué: es el «intento fallido» de Tomás en la Parte (`plan-general.md` §1: «no volver a tocar, no volver a ir: echa a Pedro y termina llevando a Lucía»); hoy el giro ocurre entre escenas.
-Qué cuesta: unas 300 palabras; se pueden sacar del beat 7 (el pueblo).
-
-**ALTA-6. cap-16, cap-18 y cap-20, la Custodia sabe y reacciona. → arquitecto**
-Qué cambiar: que el teléfono que la Custodia sigue tenga consecuencias visibles. (a) En cap-18, beat 11, Olaciregui, al sacarlo de la celda, nombra el lugar como al pasar ("¿Y La Angostura? Linda en junio."): Pedro entiende que lo siguieron hasta la casa de Tomás, y el lector entiende por qué la Custodia acelera. (b) En cap-20 Pedro deja el teléfono en lo de Malena antes del hotel (ya sabe que lo siguen), o lo lleva y Olaciregui lo ve en el espejo y no se da vuelta: elección del antagonista, no descuido. (c) En cap-21 o cap-23, la reapertura de la ladera queda atada a esas dos cosas por boca de alguien (Valeria en cap-20 puede decirlo: "Desde que usted fue al Brazo, aceleraron.").
-Por qué: hoy la reapertura es un giro del antagonista sin causa protagonista; con esto, lo causa Pedro, y le pesa (su visita apura la obra que termina en el incendio).
-Qué cuesta: tres líneas. Agrega culpa a Pedro en cap-23 sin escena nueva.
-
-**ALTA-7. cap-18, el archivo.**
-Qué cambiar: (a) un reloj: Basualdo sabe que el lunes 22 vienen los camiones de la mudanza y que las cajas de la Custodia son las primeras en salir (por eso están en el pabellón de la llave vieja: esperan el traslado y no la custodia de siempre); eso explica por qué siguen ahí y por qué esa noche; (b) bajar los hallazgos sin búsqueda: el parte de las 4 h 11 min y la hoja de los destinos de los siete pueden ir en la misma carpeta que el parte del periscopio (Pedro busca a su padre y los encuentra con él); la lista de custodios y el procedimiento de 1953 están en la misma caja porque son la misma carpeta (el bautismo y la clausura son una sola doctrina); el índice de 1997 queda como está, una línea; (c) el teléfono: Valeria hace el acta de la detención y escribe "sin elementos"; Olaciregui firma esa acta sin leerla, o la lee y deja salir el teléfono a sabiendas porque el comunicado del martes lo cubre. La ficha elige y lo dice.
-Por qué: hoy la Custodia, que es eficaz en todo el libro, deja su lista de miembros y su orden de enterrar gente en una caja con cerradura de 1982, y el capítulo entrega siete documentos sin que nadie los quiera.
-Qué cuesta: un dato en el beat 2, una frase en el beat 9; ningún documento se pierde.
-
-**ALTA-8. cap-22 y cap-23, el incendio y la jueza. → arquitecto**
-Qué cambiar: (a) causa en página: en cap-22, beat 11, desde el bote Lucía y Tomás ven que las luces del túnel de arriba se detienen en la cámara y alumbran el agua: la Custodia sabe que alguien entró por la boca de agua. En cap-23 el vecino o Tomás dice lo que el lector necesita: la lancha quemada era la única que llegaba ahí. Y cap-21 explica por qué Tomás remó en el bote del vecino y no fue en su lancha (el motor se oye en todo el Brazo; la lancha es la que la Custodia conoce): MEDIA-1 entra acá; (b) el Estado aparece: en cap-23, escena 1, los bomberos voluntarios ya estuvieron, la policía de Neuquén tomó nota de "la estufa a leña", y Pedro elige no contradecir esa versión delante del policía porque Tomás no habla (es su decisión de silencio que acompaña, más concreta); (c) la jueza se mueve por las dos cosas juntas: la denuncia del incendio con la mención del lote vecino y el informe del guardaparque con el nombre de Pedro. Lo que ve el lector el jueves es la camioneta del juzgado con un secretario; la jueza en persona puede quedar para el viernes o para fuera de página, y P-067 se siembra igual.
-Por qué: hoy el segundo giro del antagonista no tiene causa visible, y el capítulo de convergencia muestra un incendio sin policía y una jueza más rápida que cualquier juzgado federal.
-Qué cuesta: unas 300 palabras en cap-23, escena 1; dos líneas en cap-22; una en cap-21. Agrega a la convergencia una versión oficial falsa ("la estufa") que el libro puede desmentir después.
+**ALTA-3. cap-21 (y cap-20): la Custodia vigila la lancha y tiene la carta (→ arquitecto).**
+- **Qué cambiar.**
+  - **Lo que hace la Custodia con la carta.** Decidir lo que la Parte Dos dejó pendiente: la Custodia leyó el 5 de junio "Sé dónde está lo que usted busca. Venga sola." y espera que el viejo lleve a la física, y que la lleve en su lancha, la única que conoce.
+  - **cap-21, beat 1 o 2.** Tomás ve desde la ventana, junto al compresor, un par de binoculares o el reflector de la obra apuntado a su muelle al anochecer, y entiende para quién está.
+  - **cap-21, beat 9.** «Y esa lancha la conocen.» pasa a ser una respuesta a algo que el lector vio.
+  - **cap-20, beat 9 (opcional).** Valeria puede agregar media frase: *Saben que el viejo le escribió.*
+- **Por qué.** Hoy la boca queda sin guardia la única noche que importa frente a un antagonista que tiene la carta, sabe dónde está la boca y tiene a la física enfrente. Con el cambio, Tomás no pasa al lado de un enemigo distraído: lo engaña con un bote a remo. La guardia del 1 de julio y el incendio de la lancha pasan a ser la reacción de quien fue engañado.
+- **Qué cuesta.** Una imagen en cap-21 y una decisión en `facciones.md` §6.2 (pedido).
 
 ### MEDIA
 
-**MEDIA-1. cap-21, la lancha de Tomás.** Una línea: por qué el bote a remo del vecino y no la lancha propia. (Entra en ALTA-8 si se acepta.) Cuesta una línea.
+**MEDIA-1. cap-16: Pedro calla también la invitación de Tomás.**
+- **Qué cambiar.** En la escena 3, la decisión pasa a nombrar las dos cosas que borra: 1996 y la invitación. La segunda tiene motivo propio, que Tomás le dio: «a usted lo conocen». Si lo siguen a él, la física en esa casa es un blanco, y Pedro le saca la invitación para protegerla.
+- **En cap-21, beat 5.** Lucía ata el cabo y también ve eso: él sabía que el viejo la llamaba.
+- **En cap-23, beat 4.** "Fui." carga las dos cosas.
+- **Por qué.** El silencio de Pedro gana una mitad de lealtad, que es la pregunta del libro, y deja de ser solo vanidad. Además el mensaje de Tomás deja de perderse sin costo.
+- **Qué cuesta.** Una línea en cap-16 y media en cap-21.
 
-**MEDIA-2. cap-17 y cap-19, la doble ronda y la doble planilla.** Qué cambiar: contar la ronda de cap-17 desde afuera y en elipsis donde se pueda (la subida y la formación en tres líneas; el peso en los que vuelven y en la planilla), de modo que la subida, la ronda y la mochila de Funes se lean con detalle una sola vez, en cap-19; y sacar la planilla de cap-19 de la pieza del hostal: Lucía mide el tercer día junto a la piedra, a la luz del día, con Nadia cronometrando (la alianza empieza en el trabajo). Por qué: el lector ve dos veces la misma escena en tres capítulos, y dos veces la misma pieza. Cuesta: unas 800 palabras menos en cap-17; cap-19, escena 1, cambia de lugar.
+**MEDIA-2. cap-20: cómo sabe Malena de la reunión.**
+- **Qué cambiar.** Una línea en la escena 1 o al comienzo de la escena 2. Por ejemplo: Olaciregui, su padrino, le suspendió el almuerzo del viernes (*tengo una reunión en el hotel tal*). Malena va a ver con quién: el padrino la usa y ella lo usa.
+- **Por qué.** La foto del pacto es una victoria que hoy llega sin trabajo.
+- **Qué cuesta.** Una línea. Refuerza R-18 y P-084.
 
-**MEDIA-3. Los guantes.** Qué cambiar: dejar el guante solo a Olaciregui (que se lo saca: es su manía desde Parte Uno) y a la regla del objeto. Caroline cambia de rasgo (el agua sin gas y la cifra alcanzan); Ibarra se reconoce en cap-23 por otra cosa que Lucía le haya contado y que Pedro pueda ver de lejos (la doble revisión del portón ya está: alcanza con eso). Por qué: tres antagonistas con la misma prenda se confunden en el momento en que Pedro identifica a uno. Cuesta: nada.
+**MEDIA-3. cap-21 y cap-22: los cinco días de Bariloche son el titular, no la encomienda.**
+- **Qué cambiar.** A «¿por qué tardó?» (cap-21, beat 3), Lucía contesta algo corto que no es verdad (*La encomienda.*), y Tomás no le cree, con la gata en la falda o sin ella. En cap-22, beat 1, el lector entiende que los cinco días fueron el teléfono apagado del 24. La encomienda queda como anuncio, no como excusa.
+- **Por qué.** La espera de cortesía, en la semana en que la Custodia cava y después de haber decidido ir, es una espera para el calendario. La culpa es un motivo que la ficha ya tiene y no usa.
+- **Qué cuesta.** Una línea en cap-21 y media en cap-22. La mentira de Lucía a Tomás hace par con la de Tomás a Lucía («No sé dónde es eso.»).
 
-**MEDIA-4. cap-23, el paso a Dekker.** Qué cambiar: antes de escribirle, Lucía busca a Pfister en la página de la fundación y reconoce en una foto vieja al SS de la ronda y de la cascada. Recién entonces une «my grandfather's protocols», «¿Con un péndulo?» y el «17». Por qué: hoy el salto de una muchacha con un cartón a «Su protocolo tiene una operadora número 17» no tiene escalón, y es la acción que hace desertar a Dekker en cap-25. Cuesta: unas 150 palabras; le da a Lucía un hallazgo propio en un capítulo de POV ajeno.
+**MEDIA-4. cap-18: cortar los destinos de los siete.**
+- **Qué cambiar.** Sacar del beat 5 «la hoja con los destinos de los siete del puesto de San Antonio Este». "J. Freire. Testigo. Confiable." queda sola en la carpeta.
+- **Por qué.** Hay nueve hallazgos en 2.000 palabras con un reloj de cigarrillo, y este no se paga en ningún lado.
+- **Qué cuesta.** Nada. Ahorra unas 80 palabras para la reacción de Pedro a "Confiable".
 
-**MEDIA-5. cap-23, convergencia por informe.** Qué cambiar: de los cinco hilos de la escena 3, uno por lo menos entra por conflicto con Pedro presente: Hollis, por ejemplo, en el hotel de El Cruce, reconoce a Pedro (lo vio en la barranca) y le paga el café; o Funes llama a Lucía y Pedro le saca el teléfono para hablar él. El resto puede seguir por informe. Por qué: la escena que reúne a las tres facciones las muestra en una pantalla y en media llamada. Cuesta: unas 300 palabras; se compensan acortando el video de Ismael.
+**MEDIA-5. cap-23, beat 7: una sola entrega por teléfono.**
+- **Qué cambiar.** Que la llamada de Nadia traiga las dos noticias: Funes compró armas, e Ismael grabó un video anunciando la caravana. Ella se lo manda y Lucía lo pone una vez, en dos frases. La llamada de Los Tilos queda, porque prepara cap-24.
+- **Por qué.** Hoy el beat tiene tres entregas por pantalla seguidas, en un capítulo cuya decisión de cierre también pasa por el teléfono. Es la "convergencia por informe" que la primera ronda sacó, volviendo por otra puerta.
+- **Qué cuesta.** Nada. Ahorra unas 150 palabras a una escena sobrecargada.
 
-**MEDIA-6. cap-17 y cap-19, Wade y el Umbral frente a la astilla. → arquitecto** Qué cambiar: o Hollis intenta algo con la astilla en Capilla (la pieza del hostal revisada mientras Lucía está en la ronda; ella la tiene encima porque la ronda exige el bolsillo), o una línea de Caroline en cap-20 explica por qué prefiere comprar a quitar ("una piedra comprada tiene factura"). Y en cap-19, Ismael le pregunta a Lucía por "la otra", la que tocó el hombre de la barranca, y ella miente. Por qué: hoy los dos bandos que quieren piezas del objeto se cruzan con la mujer que tiene una y no la miran. Cuesta: una escena corta o dos líneas; la revisión de la pieza agrega un peligro a la Parte en su capítulo más tranquilo de Lucía.
-
-**MEDIA-7. cap-19 a cap-22, los seis días de Lucía.** Qué cambiar: una línea en cap-21 o cap-22 que cuente dónde estuvo (en Bariloche, esperando que la encomienda llegara antes que ella) y un gesto del titular que no abrió (lo ve, da vuelta el teléfono). Por qué: hoy el hueco entre el 23 y el 29 y la evitación del 24 son datos sin escena. Cuesta: dos líneas.
-
-**MEDIA-8. cap-19, la búsqueda y la piedra.** Qué cambiar: el obstáculo es físico (todas las dotaciones están en el foco; la búsqueda arranca cuando lo controlan) y el comisario que «la reconoce de la tele» la desprecia, pero no es la razón de que nadie suba. En cap-22, beat 1, el mensaje de Nadia dice cómo terminó la piedra en manos de Funes: la policía se la entregó "a la comunidad" porque Ismael la reclamó como suya con papeles, y Nadia no la quiso. Por qué: verosimilitud institucional en el giro que más pesa en la culpa de Lucía. Cuesta: tres líneas.
+**MEDIA-6. cap-16 y biblia: qué esconde Pedro de 1996 (→ arquitecto).**
+- **Qué cambiar.** Fijar en `historia-secreta.md` (1996) y en cap-16 qué tapa la mentira de los tres datos. Propuesta: a la vuelta, en la ruta, Pedro hizo una sola pregunta (*¿Quién es el viejo, señor?*), Olaciregui no contestó, y Pedro no volvió a preguntar nunca. Esa pregunta es el "exceso de escrúpulo". Lo que le avergüenza no es haber preguntado sino no haber insistido: obedeció al silencio.
+- **Dónde se usa.**
+  - En cap-16, la mentira por exceso tapa esa pregunta.
+  - En cap-18, al leer la ficha, Pedro entiende qué lo descalificó: la única pregunta que hizo.
+  - En cap-20, «Manejé. Esperé en el auto.» sigue siendo la verdad corta, y le falta un pedazo.
+- **Por qué.** Hoy la pista de RV-05 se aplica a una mentira sin contenido, y la ficha del archivo califica un acto que nadie hizo.
+- **Qué cuesta.** Una línea en la biblia, media en cap-16 y media en cap-18.
 
 ### BAJA
 
-**BAJA-1. cap-18, H-9 embalada.** La respuesta A-11 a la crítica del diseño dice que «Pedro la ve embalada en cap-18»; la ficha no la incluye. O se agrega (un cajón de plomo con rótulo, sin abrir, que Pedro no toca) o se corrige la respuesta. Cuesta: una línea.
+**BAJA-1. cap-21, beat 8: el pedido a Gastón.** En el almacén, antes de leer el mensaje de Nadia, Lucía escribe una línea (Tomás la ve teclear): que Gastón mire su estación esa noche. Después lee y apaga. En cap-22, beat 12, Gastón manda la hora de la caída, y es ella quien la cruza con su planilla. Cuesta una línea y tapa un agujero.
 
-**BAJA-2. cap-19, escena 1, la decisión.** Fijar como decisión la forma de la pregunta ("quién te tocó" en vez de "mi padre"), que es lo nuevo; pedir la ronda ya se decidió en cap-17. Cuesta: nada.
+**BAJA-2. cap-23: el permiso de Tomás.** El jueves a la mañana, en la cabaña, Tomás dice una sola cosa antes de que Pedro salga: *La estufa la apagué a las cinco.*. Le da el dato y el permiso, y desarma el motivo del miércoles («no le corresponde a él hablar por Tomás»). Cuesta una línea.
 
-**BAJA-3. Cifras.** Setenta y tres o setenta y cuatro años (cap-21 y cap-22); el caldo guardado dos semanas (cap-18: que sea el del domingo 14, o que Rosa le haga uno nuevo "como el que le guardé"); «una semana después del comunicado» (cap-23: nueve días). Cuesta: nada.
+**BAJA-3. cap-23, beat 8: la objeción de oficio.** Pedro, antes de «¿Y si no existe?»: *Le está diciendo que entró.* Lucía: *Que lo sepa.* La apuesta queda con su precio a la vista. Cuesta una línea.
 
-**BAJA-4. cap-22, el oficial de 1984.** Que la cascada no muestre de él ni cara ni gesto reconocible (el guante, el té): solo la edad y el uniforme. El lector lo adivina igual, pero no por un rasgo que cap-30 vaya a presentar como revelación. Cuesta: nada.
+**BAJA-4. cap-18, beat 9: Valeria llega tarde a propósito.** Una línea: Pedro ve en la guardia la hora del acta, y es media hora después de que el cigarrillo se apagara por primera vez sin que viniera nadie. O, más simple, Valeria le dice que lo vio entrar en su pantalla *hace una hora*. Su primera duda pasa a ser un acto y P-051 arranca antes del "sin elementos". Cuesta una línea.
 
 ---
 
 ## 3. Lecciones de oficio
 
-- **El silencio con motivo es tema; sin motivo es trama.** El mensaje que Pedro escribe y borra en cap-16 funciona porque sabemos qué calla y por qué (el auto de 1996). Cada vez que un personaje no dice algo que lo cambiaría todo, la ficha tiene que nombrar qué protege ese silencio, como pide `nucleo.md`.
-- **El antagonista que vigila tiene que mostrar que vio.** La Custodia de este libro se mide por lo que sabe: cada vez que el lector sepa que alguien sigue un teléfono, conviene una línea que pruebe que lo siguieron (el «Volvé a casa. Cuidá a tu viejo.» de cap-18 ya hace la mitad: le falta el lugar).
-- **Una revelación no se paga dos veces con la misma imagen.** Cuando un fragmento anticipa una escena grande (la ronda de cap-19 antes de la galería de cap-22), el fragmento se queda con una parte y la escena grande trae la otra. La gota quieta a tres pasos es el modelo: nueva, medible, y solo en cap-22.
-- **El costo que nadie eligió pesa más que el que se planifica.** Las cinco horas de Lucía duelen si salen del objeto (Tomás que se queda mirando) y no de una instrucción.
-- **Las cifras del cuerpo tienen que cerrar con las de la muerte.** Si un capítulo enseña que el frío mata en horas (Julián), el siguiente que pone a alguien inmóvil en el frío hace la misma cuenta en voz alta. Lucía lo hace bien en la comisaría; la ficha de cap-22 tiene que hacerlo igual.
-- **Los rasgos de los antagonistas no se comparten.** Un guante, un chicle, un cuaderno de tapa dura: uno por persona y por Parte, para que el lector pueda reconocer a alguien por un detalle, como Pedro intenta en cap-23.
+- **Una cifra que el personaje calcula tiene que salir de los números que el lector ya vio.** Si la protagonista es física, su error tiene que ser de método (un factor estimado de más), no de descuido. Ejemplo bueno de la misma Parte: cap-19 hace la cuenta del esperado («la profundidad sola daría unos 17 y medio») y el resto que sobra es el hallazgo.
+- **Un silencio por escena, con nombre.** Cuando dos personajes callan en la misma mesa (cap-23), la ficha tiene que listar todo lo que cada uno sabe y no dice, también lo que lleva en el teléfono. Lo que el personaje sabe y la ficha olvida, el lector lo nota.
+- **Un antagonista se vence, no se esquiva.** Cuando un protagonista pasa por donde el enemigo debería estar mirando, hay que mostrar al enemigo mirando a otro lado por una razón. Ejemplo: Pedro deja el teléfono en lo de Malena (cap-20, «Me siguen.»). Una línea vuelve activa la vigilancia y astuto al que la burla.
+- **Una noticia por canal.** En un capítulo de convergencia, cada facción entra por un medio distinto: Hollis en persona, el juzgado por una camioneta, el Umbral por una llamada. Ejemplo: «For the road, captain.» vale más que tres resúmenes, porque es un acto.
+- **La excusa del calendario se reemplaza con la herida del personaje.** Si hace falta que alguien tarde, que tarde por algo que ya le pasó en página (el titular del 24), no por logística. Así la espera cuenta algo.
 
-GRAVES: 8
+GRAVES: 3

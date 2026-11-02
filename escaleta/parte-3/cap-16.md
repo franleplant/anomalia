@@ -3,7 +3,7 @@
 Base: `escaleta/plan-general.md` (§1 Parte Tres, §2 cap-16, §4 epígrafes de la Parte Tres), `escaleta/hilos.md` (H-04, H-05, H-10), `escaleta/relaciones.md` (R-02, R-06, R-09), `biblia/lugares.md` §4 y §5, `biblia/personajes.md` (Pedro, Tomás). Decisiones de esta ficha: `decisiones/parte-3.md`. Epígrafe (fijo, 1996): «Acompañé al C.N. Olaciregui a tomar el té con un anciano en Villa La Angostura. No me dejaron entrar.» y el viejo que lo mira por la ventana; va en `epigrafes/parte-3.md`.
 
 ## Objetivo
-Pedro encuentra al que escribió la carta que Lucía no contestó y descubre que ya estuvo en esa puerta en 1996, sentado en el auto del visitante: fue parte del rito sin saberlo. Tomás le cuenta 1952 a medias y le cierra el camino: la física tiene que venir sola. Pedro elige callarle a Lucía lo que vio. Con eso le deja una sola mitad de lo que sabe: que fue a la casa (lo va a saber por Tomás en cap-21), no lo del auto de 1996. El viaje sola no sale de este silencio: lo elige ella en cap-22, con el aviso de Pedro (cap-20) en el teléfono.
+Pedro encuentra al que escribió la carta que Lucía no contestó y descubre que ya estuvo en esa puerta en 1996, sentado en el auto del visitante: fue parte del rito sin saberlo. Tomás le cuenta 1952 a medias y le cierra el camino: la física tiene que venir sola. Pedro elige callarle a Lucía dos cosas: el auto de 1996 y la invitación de Tomás, que era para ella. A ella le va a llegar una sola mitad de lo que él sabe: que fue a la casa y que el viejo la llamaba (lo va a saber por Tomás en cap-21), no lo del auto de 1996. El viaje sola no sale de este silencio: lo elige ella en cap-22, con el aviso de Pedro (cap-20) en el teléfono.
 
 ## POV
 Pedro Freire, 64 años (nació el 11 de septiembre de 1961), capitán de navío retirado. Junio de 2026.
@@ -38,7 +38,7 @@ Pedro Freire, 64 años (nació el 11 de septiembre de 1961), capitán de navío 
 - **Objetivo de Pedro:** que Malena busque quién visitaba a un viejo del Brazo, sin contarle por qué él lo sabe.
 - **Conflicto:** Malena le pregunta qué hacía él en el 96. Pedro contesta con demasiados datos (el modelo del auto, la hora, el frío, que no se bajó): miente por exceso.
 - **Resultado:** no, y además: ella sospecha de nuevo; y, desde la costa, ve trabajar a la Custodia frente a la ladera.
-- **La decisión (cierra la escena de reacción):** escribe un mensaje a Lucía contándole todo (Tomás, la casa, el auto de 1996) y lo borra. Le manda solo: «Estoy en La Angostura. Después le cuento.» Costo: Lucía va a llegar a esa puerta sin saber lo que él sabe (cap-21), y él va a quedar como el que calló (cap-23). Pregunta moral: calla para no contar que fue el chofer; es la lealtad vieja a su propia imagen.
+- **La decisión (cierra la escena de reacción):** escribe un mensaje a Lucía contándole todo (Tomás, la casa, el auto de 1996, «Que venga la física. Sola.») y lo borra. Le manda solo: «Estoy en La Angostura. Después le cuento.» Borra dos cosas, cada una con su motivo. El auto de 1996, para no contar que fue el chofer: la lealtad vieja a su propia imagen. La invitación, por lo que Tomás le dijo en la puerta, «a usted lo conocen»: si lo siguen a él, la física en esa casa es un blanco, y no quiere ser él quien la lleve. Costo: Lucía va a llegar a esa puerta sin saber lo que él sabe (cap-21), y él va a quedar como el que calló, también lo que no era suyo para callar (cap-23). Pregunta moral: una mitad del silencio es vanidad y la otra es lealtad, y desde afuera no se distinguen.
 
 ## Beats
 1. **En el hotel de El Cruce** (domingo a la noche, breve): Pedro llama a Rosa; le dice que este domingo no va; Rosa le dice que Javier preguntó por "el cabo" y que le guarda el caldo. Pedro cuelga y cuenta las pastillas en voz baja.
@@ -46,11 +46,11 @@ Pedro Freire, 64 años (nació el 11 de septiembre de 1961), capitán de navío 
 3. Abre Tomás, con la Chola en brazos. Lo mira de arriba abajo: «Usted es el muchacho del auto.» Portazo. Pedro, en el escalón, mira hacia atrás: el lugar exacto del auto, la ventana de la cocina que da a la huella. Se acuerda de un viejo detrás de ese vidrio y de un capitán de navío que bajó con un paquete chico (P-017).
 4. Pedro vuelve a golpear. Habla a la puerta cerrada: Javier Freire, marinero, julio de 1945; un recibo firmado como testigo; un oficial de apellido Zubiría. Silencio. La puerta se abre.
 5. **El té.** Tomás pone la loza buena en la mesa: «Porque usted ya vino una vez.» (respiro). Un reloj de pared marca una hora que no es; Tomás lo corrige con la uña sin comentar (P-047). La Chola en la falda.
-6. Tomás pregunta más de lo que contesta: quién lo mandó, si el visitante sabe que vino, si la física existe "o es de la televisión". Pedro contesta sin adornos, salvo cuando le pregunta por qué en 1996 no bajó del auto: ahí da tres datos de más.
+6. Tomás pregunta más de lo que contesta: quién lo mandó, si el visitante sabe que vino, si la física existe "o es de la televisión". Pedro contesta sin adornos, salvo cuando le pregunta por qué en 1996 no bajó del auto: ahí da tres datos de más. Tapan lo único que hizo ese día además de manejar: a la vuelta, en la ruta, le preguntó a Olaciregui «¿Quién es el viejo, señor?», no tuvo respuesta y no volvió a preguntar nunca. Lo que le avergüenza no es la pregunta sino haber obedecido al silencio (para el escritor; la página no lo dice: es lo que la mentira tapa).
 7. Pedro, a la mesa, vuelve sobre lo que dijo en la puerta: su padre firmó un recibo como testigo y nunca dijo de qué. Tomás le devuelve, de testigo a testigo, lo que no le había dado: cuenta 1952 a medias, la isla, la lancha de su padre, un cajón largo con flejes, dos alemanes, los de la Armada; y en seguida, sin que Pedro pregunte: "a uno lo dejamos vivo". De su padre dice lo que dice el pueblo, con la fórmula del pueblo: «Mi padre se ahogó en el 53. Un día de lago quieto.», y cambia de tema (P-082: la versión oficial que cap-27 desmiente). No dice adónde fueron ni qué había en el cajón. Mirando por la ventana hacia la ladera, se queda quieto en mitad de una oración, un minuto, la taza a medio camino; vuelve y sigue la frase donde la había dejado (R15 sin explicar; P-060, vis. 1). Pedro lo lee como la edad (PF-07).
 8. Tomás lo despide en la puerta: que venga la física, sola; «a usted lo conocen». Pedro pregunta "¿quién?"; Tomás: «El que lo trajo.»
 9. **Martes.** Desde la curva de la ruta donde el teléfono agarra una raya (abajo, en la costa, no hay señal), Pedro llama a Malena: que busque quién visitaba a un viejo del Brazo Última Esperanza, un tal Yáñez, un primer domingo de mayo. Ella: «¿Y vos cómo sabés qué día venía?» y después: «¿Qué hacías vos en el 96?» Él contesta con el modelo del auto, la hora de salida, la temperatura. Malena se calla un segundo: «Pedro.» Cuelga sin despedirse (P-050).
-10. Pedro escribe el mensaje largo a Lucía; lo borra; manda tres líneas.
+10. Pedro escribe el mensaje largo a Lucía, con la frase de Tomás textual; lo borra; manda tres líneas. Antes de mandarlas mira por el espejo la ruta vacía detrás del auto («a usted lo conocen»).
 11. **La sonda.** Baja a la playa de canto rodado. En la costa de enfrente, una lancha sin nombre fondeada casi contra la ladera, con mucho cabo para tan cerca de tierra; dos buzos bajan pegados a la piedra. Pedro, que fue navegante, lee lo que el lector no sabe leer: ahí la costa no tiene playa debajo del agua, cae a pique (P-065). Anota el rumbo y la hora en el dorso del ticket del hotel.
 
 ## Emoción
@@ -66,7 +66,7 @@ Tomás le sirve el té en la loza buena "porque usted ya vino una vez", y lo tra
 - **R-09, Pedro y Tomás:** empieza en persona en desconfianza; Tomás le cuenta a medias y lo usa de mensajero.
 - **R-02, Pedro y Malena:** ella sospecha de nuevo; la llamada con demasiados datos.
 - **R-06, Pedro y Olaciregui** (sin Olaciregui en escena): Pedro entiende que en 1996 fue parte del rito de su mentor.
-- **R-01, Lucía y Pedro** (a distancia): primer silencio de él hacia ella sobre algo que ella necesita saber. Silencio declarado de la relación (cap-16 a cap-18).
+- **R-01, Lucía y Pedro** (a distancia): primer silencio de él hacia ella sobre algo que ella necesita saber: 1996 y la invitación de Tomás, que era para ella. Silencio declarado de la relación (cap-16 a cap-18).
 
 ## Escena grande
 Ninguna.
@@ -79,7 +79,7 @@ Ninguna.
 - **P-017** El muchacho del auto: «Usted es el muchacho del auto.» paga la siembra de cap-06 (el chofer joven que no bajó) y la del epígrafe; se relee en cap-18 y cap-27.
 
 ## Pistas
-- **RV-05** (el sobre): cuando miente, Pedro da más datos de los necesarios (vis. 1; beats 6 y 9).
+- **RV-05** (el sobre): cuando miente, Pedro da más datos de los necesarios (vis. 1; beats 6 y 9). En el beat 6 tapan la única pregunta que hizo en 1996; cap-18 le dice qué le costó.
 - **RV-07** (las visitas de mayo): Tomás dice "el visitante" y "una vez por año"; Pedro, en la llamada, dice "un primer domingo de mayo" porque lo sabe desde el auto de 1996 (vis. 2: el lector puede notar que Pedro sabe más de lo que cree).
 - **RV-03** (la galería): la lancha sin luces de cap-06 y los buzos de cap-14 vuelven de día, frente a la ladera (vis. 2).
 - **RV-02**: el minuto quieto de Tomás (vis. 1).

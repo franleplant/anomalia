@@ -55,7 +55,7 @@ Lucía Etchart, 45 años, física del CAB suspendida. Junio de 2026.
 7. Ismael pide a los Hermanos Mayores con la piedra en la palma y, al decir "subimos", la deja en la cajita de madera abierta a sus pies: ese gesto de la liturgia es el soltar (R17; el contraste con la piedra en el puño de Julián en la cumbre, cap-22). La ronda se queda inmóvil. Lucía cronometra, con el frontal en rojo, la planilla en una tabla de madera, el reloj de su padre. A los treinta y cinco minutos vuelve el primero.
 8. Uno por uno, a medida que vuelven, Lucía les pregunta aparte qué vieron. Una mujer de unos cincuenta años con una manta de hospital, una cocina con azulejos verdes, una voz que dice un nombre. Todos. Nadia vuelve llorando. Julián vuelve último de los veintitrés y dice: «Es mi mamá.» Después, más bajo: «Esta vez la vimos todos.» (vis. 2; RV-02, lo que vio solo antes).
 9. Ismael vuelve a las tres horas. Predica: los Hermanos les devolvieron a la madre de Julián. Lucía escribe en el margen, con letra chica: "no inventa: lo que ve el que tiene más fuerte" (R12; P-036).
-10. Nadia, que volvió hace rato, pasa de uno a otro tomando el pulso a los ausentes; llega a Lucía y se lo toma a ella sin pensarlo: «Está bien, doctora.» (siembra sin ID: Nadia tomando el pulso; R-14).
+10. Nadia, que volvió hace rato, pasa de uno a otro tomando el pulso a los ausentes; llega a Lucía y se lo toma a ella sin pensarlo: «Está bien, doctora.» (P-099; R-14).
 11. Lucía suma en la planilla: unas diecinueve horas entre todos, Ismael tres, los más cercanos a él un poco más que los lejanos (R10; P-029, siembra). Hace la cuenta para su propia pregunta. Se acerca a Ismael con Funes al lado y le pide la noche del solsticio. "Lo vemos con los Hermanos."
 12. **Gancho:** Funes abre la mochila para sacar las mantas plateadas; entre las mantas, la culata de un arma; él ve que ella la vio, y cierra el cierre despacio (peligro; P-054).
 
@@ -80,7 +80,7 @@ Ninguna (la escena grande de la ronda es cap-19, EG-3; esta es su ensayo y tiene
 - **P-036** El objeto no inventa: Ismael pide ángeles y todos vuelven contando a la madre de Julián; "no inventa" en el margen de la planilla.
 - **P-029** El reparto, el foco paga más: Ismael tres horas, los otros entre 35 y 50 minutos; la suma en la planilla.
 - **P-054** Funes se arma: la culata entre las mantas plateadas.
-- Siembras sin ID del clímax (`revelaciones.md` §6): Nadia tomando el pulso en la ronda; la manta térmica doblada en su mochila.
+- **P-099** Nadia, la que cuida a los ausentes: el pulso a los que siguen ausentes y a Lucía («Está bien, doctora.»); la manta térmica doblada en su mochila (alta de continuidad; progreso en cap-19, el suero; pago en cap-33 y cap-34).
 - Progreso de **P-028** (la cadena: todos ven lo mismo), **P-034** (trece minutos con signo de pregunta), **P-044** (el abuelo albañil), **P-002** (Hollis en el pueblo).
 
 ## Promesas que paga
