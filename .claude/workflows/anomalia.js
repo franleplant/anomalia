@@ -77,7 +77,8 @@ function hecho(nombre) { return HECHOS.has(nombre) }
 async function lanzar(prompt, opts, forzar) {
   if (usados >= TOPE_DURO && !forzar) throw new Error(`tope de agentes de la corrida (${usados}); relanzar con los mismos args`)
   usados++
-  return agent(prompt, opts)
+  // Un agente que termina sin devolver su salida estructurada lanza una excepción: cuenta como caído (null) y el llamador reintenta.
+  try { return await agent(prompt, opts) } catch (e) { log(`agente caído (${opts.label}): ${String(e && e.message || e).slice(0, 120)}`); return null }
 }
 function reservar(n) {
   if (usados + reservado + n > TOPE_BLANDO) return false
@@ -92,27 +93,27 @@ function cabe(n) { return usados + reservado + n <= TOPE_BLANDO }
 
 const S_SH = {
   type: 'object',
-  properties: { json: { type: 'string' }, exit: { type: 'string' } },
-  required: ['json', 'exit'],
+  properties: { salida: { type: 'string' } },
+  required: ['salida'],
 }
 const q = s => `'${String(s).replace(/'/g, `'\\''`)}'`
 const limpio = s => String(s).replace(/[\r\n]+/g, ' ').replace(/`/g, "'").slice(0, 400)
 
-function promptSh(cmd) {
-  const c = cmd.includes('\n') ? `${cmd}\necho EXIT=$?` : `${cmd}; echo EXIT=$?`
+function promptSh(cmd, n) {
+  // La salida completa va a un archivo; el agente solo ve y copia dos líneas cortas.
+  const log_ = `.trabajo/sh-${n}.log`
+  const c = `mkdir -p .trabajo; {\n${cmd}\n} > ${log_} 2>&1; echo "EXIT=$?"; grep "^JSON:" ${log_} | tail -1`
   return [
-    'Sos un paso de shell del script de la novela. Esta tarea es la excepción a la regla de cinco líneas de CLAUDE.md: tu respuesta son dos campos copiados tal cual, sin resumir ni comentar.',
+    'Sos un paso de shell del script de la novela. Esta tarea es la excepción a la regla de cinco líneas de CLAUDE.md.',
     '',
-    'Ejecutá con la herramienta Bash, desde la raíz del repo, exactamente este comando, en una sola llamada y sin cambiar un carácter (si tiene varias líneas, van todas juntas):',
+    'Ejecutá con la herramienta Bash, desde la raíz del repo, exactamente este comando, en una sola llamada y sin cambiar un carácter:',
     '',
     '~~~~bash',
     c,
     '~~~~',
     '',
     'No corras ningún otro comando, ni antes ni después, aunque algo falle. No arregles nada.',
-    'Devolvé:',
-    '- "json": la última línea de la salida que empieza con `JSON: `, copiada carácter por carácter, con el prefijo ("" si no hay ninguna);',
-    '- "exit": la última línea de la salida, de la forma `EXIT=N`, tal cual.',
+    'La salida son dos líneas: una que empieza con EXIT= y otra que empieza con JSON: (puede faltar). Devolvé en el único campo "salida" esas líneas copiadas carácter por carácter, separadas por un salto de línea.',
   ].join('\n')
 }
 
@@ -123,10 +124,11 @@ async function sh(cmd, o = {}) {
   for (let k = 0; k < intentos; k++) {
     const opts = { label: k ? `${etiqueta} (reintento)` : etiqueta, phase: FASE, schema: S_SH, agentType: 'general-purpose' }
     if (o.modelo !== null) opts.model = o.modelo || 'haiku'
-    const r = await lanzar(promptSh(cmd), opts, o.forzar)
+    const r = await lanzar(promptSh(cmd, usados + 1), opts, o.forzar)
     if (r === null) continue
-    const exit = String(r.exit || '').trim()
-    const linea = String(r.json || '').trim()
+    const lineas = String(r.salida || '').split(/\r?\n/).map(x => x.trim())
+    const exit = lineas.filter(x => /^EXIT=/.test(x)).pop() || ''
+    const linea = lineas.filter(x => x.startsWith('JSON:')).pop() || ''
     let js = null
     if (linea.startsWith('JSON:')) {
       try { js = JSON.parse(linea.slice(5).trim()) } catch (e) { js = null }
