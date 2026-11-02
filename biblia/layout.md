@@ -47,10 +47,10 @@ Tono: thriller de conspiración con un objeto imposible en el centro, estructura
 
 - **Lucía**: física del Centro Atómico Bariloche. Cataloga muestras de Huemul de los archivos recién abiertos. Protagonista.
 - **Pedro Freire**: capitán retirado de la Armada, de la base de Mar del Plata. Nieto de inmigrantes gallegos. Su padre entró a la Armada para volverse "argentino de verdad" y estaba de guardia en julio de 1945 cuando emergió el U-530. Cumplió órdenes que nunca entendió. Pedro heredó la carrera, la lealtad y el silencio. Conflicto: la institución que le dio pertenencia a su familia contra la verdad que esa institución escondió.
-  - **Ramón Freire** (padre): sigue vivo. Nació en 1927, tenía 18 años y era marinero en julio de 1945; hoy tiene 99 y vive en un geriátrico de Mar del Plata, con demencia. Pedro (n. 1961, 65 años, capitán de navío retirado) lo visita los domingos.
-    - Ramón tocó el objeto aquella noche de 1945, en la costa, dentro de la Anomalía. Perdió unas horas que nunca pudo explicar y nunca contó.
+  - **Javier Freire** (padre): sigue vivo. Nació en 1927, tenía 18 años y era marinero en julio de 1945; hoy tiene 99 y vive en un geriátrico de Mar del Plata, con demencia. Pedro (n. 1961, 65 años, capitán de navío retirado) lo visita los domingos.
+    - Javier tocó el objeto aquella noche de 1945, en la costa, dentro de la Anomalía. Perdió unas horas que nunca pudo explicar y nunca contó.
     - La demencia hace que esas horas vuelvan en fragmentos: frases sueltas en alemán que no habla, una fecha, un nombre, la descripción de un lugar que nunca visitó. Nadie le cree porque está demente; por eso nadie se molestó en callarlo.
-    - Sus fragmentos son siembras: nunca dan información clara ni resuelven nada por sí solos. Se pagan cuando aparece la bitácora (Parte Cuatro), que confirma lo que Ramón vio.
+    - Sus fragmentos son siembras: nunca dan información clara ni resuelven nada por sí solos. Se pagan cuando aparece la bitácora (Parte Cuatro), que confirma lo que Javier vio.
     - Además hay papeles: una caja con documentos de servicio que Pedro encuentra en la casa familiar. El nombre que Pedro reconoce en la noticia (Parte Uno) está en esa caja.
     - Su muerte, si ocurre, la decide la escaleta, con aprobación de Fran.
 - **El viejo de Villa La Angostura**: POV menor, con razones para tener miedo.
@@ -95,6 +95,24 @@ Aparece la bitácora. Las tripulaciones no contrabandeaban un arma: huían de lo
 ### Parte Cinco — Avalancha
 Todas las facciones se encuentran en el sitio de entierro, dentro de la Anomalía. Lucía usa las reglas que el lector ya conoce, a un costo terrible en tiempo. La elección final: liberar las grabaciones y exponer lo que Argentina, EE.UU. y Europa escondieron desde 1945, o enterrarlo de nuevo.
 **Caída real:** dar espacio a las consecuencias, no cortar en el clímax.
+
+#### Qué tiene que tener el final
+El mejor final posible: todo converge, todo se paga, duele, satisface y deja al lector con hambre de un libro más. Requisitos concretos:
+
+1. **Convergencia total.** Las tres facciones, Lucía, Pedro, Javier (vivo o a través de lo que dejó), el viejo de Villa La Angostura y el objeto chocan en el mismo lugar y en el mismo tramo de capítulos. Ningún hilo se cierra fuera de cámara.
+2. **Cada personaje principal gana algo y paga algo.** Ninguna victoria es gratis. El costo en tiempo perdido del objeto se cobra de verdad, a la vista del lector.
+3. **Un sacrificio que se gana.** Alguien querido por el lector paga el precio más alto, por una decisión propia y coherente con todo su arco. Tiene que doler y tiene que sentirse inevitable en retrospectiva, con siembras desde la Parte Uno. Nada de muerte por shock ni de muerte que después se revierte.
+4. **Pagos en cascada.** El clímax encadena pagos de promesas viejas, uno detrás de otro, incluidas pistas de epígrafes que el lector había olvidado. El lector tiene que sentir que todo estaba ahí desde el principio.
+5. **La solución usa reglas conocidas de forma nueva.** Lucía gana por entender el sistema mejor que nadie, combinando reglas que el lector ya vio por separado. Nada de reglas nuevas en el clímax.
+6. **La elección final pesa.** Liberar o enterrar las grabaciones tiene que ser una decisión moral real, con un costo en cualquiera de las dos direcciones, y tiene que decir quién es Lucía (y quién es Pedro frente a la Armada).
+7. **Resolución emocional antes que resolución de trama.** Los arcos personales (Pedro y la institución, Pedro y su padre, Lucía y la verdad) se cierran en escenas propias, con tiempo, durante la caída.
+8. **Caída generosa.** Varios capítulos después del clímax: consecuencias públicas, duelos, reencuentros, momentos de humor y calidez. El lector se despide de los personajes.
+9. **El último giro abre el mundo.** El epílogo agrega una revelación que recontextualiza el libro entero y hace el mundo más grande: el objeto no es el único, o las grabaciones contienen algo que nadie esperaba, o alguien escuchaba del otro lado. Sembrado de antemano, sorpresivo e inevitable, y que deje al lector desesperado por la continuación sin dejar la historia de este libro incompleta.
+
+---
+
+## Extensión total
+Prólogo + unos 38 capítulos + epílogo, alrededor de 200.000 palabras, con la extensión por capítulo de `biblia/estilo.md`. Las cinco Partes no necesitan tener el mismo largo.
 
 ---
 
