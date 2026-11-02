@@ -1,0 +1,134 @@
+# cap-05 — Lucía
+
+Base: `escaleta/plan-general.md` (§1, Parte Uno: hecho irreversible e intento fallido de Lucía; §2, cap-05), `biblia/personajes.md` (Lucía: decisiones de la Parte Uno; Kreimer; Gastón; Facundo; Susana; Ismael), `biblia/revelaciones.md` (RV-01, RV-02, RV-05, RV-08, PF-02), `biblia/facciones.md` §6.2 (28/4 a 1/5: Kreimer lee el borrador, la Custodia lo filtra; el *Nimitz*), `biblia/historia-secreta.md` (HS-15), `biblia/lugares.md` §1 y §2, `escaleta/relaciones.md` (R-01, R-04, R-05, R-11, R-15) e `informes/respuesta-diseno.md` (ALTA-7). Decisiones propias en `decisiones/parte-1.md`. Epígrafe (va en `epigrafes/parte-1.md`): memo de 1949, una "caja del tamaño de un ataúd" que MARINO llama "los muebles del Führer"; el agente se burla (P-059).
+
+## Objetivo
+Constituyentes confirma y Lucía hace lo que su método le pide: escribe. El borrador que solo leyó su maestro aparece en los portales, y Lucía se vuelve "la física de los marcianos", como su padre fue el físico borracho. Tiene los tres datos que apuntan a Kreimer, mira la cuenta y elige no hacerla: acusa a Gastón. Es la decisión moral de la Parte, en ella. Al final, entre los correos de los locos, uno que no borra.
+
+## POV
+Lucía Etchart (2026).
+
+## Ubicación y fecha
+Bariloche y Colonia Suiza; martes 28 de abril a sábado 2 de mayo de 2026. Otoño frío; el 1 de mayo, feriado.
+- **Escena 1.** La oficina del grupo en el Centro Atómico; martes 28 y miércoles 29.
+- **Escena 2.** El Centro Atómico (el hall con la tele, la Bustillo en la puerta) y el auto de Lucía; jueves 30.
+- **Escena 3.** El ahumadero de Facundo en Colonia Suiza; viernes 1 de mayo, mediodía.
+- **Escena 4.** La casa de Lucía en Melipal; sábado 2, a la noche.
+
+**Qué hace el lugar.** El Centro pasa de refugio a vidriera: la parada del colectivo de la Bustillo se llena de periodistas y la tele del hall la muestra a ella. El ahumadero es la casa de sus amigos y el lugar de la acusación: lo que Lucía rompe ahí es lo que va a necesitar como escondite en cap-15 (el lugar hace de espejo: la cocina de Facundo, donde todos comen, y ella acusando).
+
+**Paleta usada** (`lugares.md` §1 y §2; distinta de cap-01 y cap-03): la parada del colectivo y los ciclistas de la Bustillo, ahora con cámaras; la tele del hall; el mate en el escritorio aunque esté prohibido. Colonia Suiza: el desvío de ripio, el humo del ahumadero, el cerro López encima; el ahumadero por dentro: la mesa larga, el olor que se queda en la ropa (no la cámara de frío: queda para cap-25). Melipal: la madera que cruje con el frío, el lago en la ventana.
+
+## Extensión objetivo
+**Extensión objetivo**: 5.500 palabras
+- Escena 1 (Constituyentes y el borrador): 1.400.
+- Escena 2 (la filtración): 1.700.
+- Escena 3 (el ahumadero, la acusación): 1.600.
+- Escena 4 (el correo): 800.
+
+## Escenas
+
+### Escena 1 — El borrador (martes 28 y miércoles 29)
+- **Objetivo de Lucía:** convertir la cifra en un trabajo que un referí pueda destrozar con argumentos, no con burlas: un borrador para una revista con referato, y antes que nadie, que lo lea su maestro.
+- **Conflicto:** el informe de Constituyentes confirma lo que ella quería que no confirmara: la relación isotópica promedio del fragmento disuelto está fuera de todo lo natural, compatible con la estructura en capas. Ya no hay laboratorio al que mandarla. Escribe toda la noche del martes en la computadora de análisis del grupo, la compartida, porque los datos y el software de gráficos están ahí. El miércoles le manda el PDF a Kreimer, solo a él. Kreimer pasa a media mañana con facturas, le dice "querida", que está muy bien, que le dé unos días para leerlo con calma, que no lo mande todavía a ningún lado. Lleva el traje que le queda grande.
+- **Resultado:** sí, pero. El borrador existe y su maestro lo tiene; pero lo tiene solo él.
+- **La decisión:** no lo manda a la revista hasta que Kreimer lo lea. Costo: le da a otro el tiempo de su hallazgo. Pregunta moral: lealtad al maestro como forma de rigor.
+
+### Escena 2 — La física de los marcianos (jueves 30) — escena de reacción
+Reacción al golpe: la filtración.
+- **Objetivo de Lucía:** que no sea verdad; después, que no la vean; después, saber cómo pasó.
+- **Conflicto:** a la mañana, un portal publica una figura de su borrador y el título "Física del Centro Atómico dice haber hallado material no terrestre en el lote de Huemul"; a la tarde son veinte portales y la televisión. En la tele del hall, el noticiero pasa del portaaviones *Nimitz* frente a Mar del Plata con el presidente a bordo (HECHO, 30/4) a una foto de ella en una credencial vieja, con zócalo: "LA FÍSICA DE LOS MARCIANOS". La CNEA anuncia una revisión de "manipulación de datos y uso de material sensible". Kreimer la llama: "querida", "esto pasa", le cuenta una anécdota de físicos viejos (el ozono que imitó a un meteorito) para enseñarle sin que parezca que le enseña, y le dice que la revisión es "para protegerte". En el teléfono, un comentario debajo de una nota: "¿Etchart? ¿La hija del borracho del 97?". A la noche llama Susana: "Tu padre también…". Lucía corta.
+- **Resultado:** no, y además. No puede detenerlo, y además alguien la puso al lado de su padre en una sola línea.
+- **La decisión** (fin de la escena de reacción): saber quién filtró. Desde el auto, en el estacionamiento del Centro, entra con su usuario a la computadora de análisis del grupo y mira el registro: el borrador fue abierto el miércoles 29 a las 15:20, en la sesión de Gastón, y quedó abierto cuarenta minutos. Es un hecho. Costo: elige el primer hecho que encuentra.
+
+### Escena 3 — El ahumadero (viernes 1 de mayo)
+- **Objetivo de Lucía:** confirmar en la cara de Gastón lo que dice el registro.
+- **Conflicto:** Gastón la invitó a comer al ahumadero "para que no veas la tele". Facundo le pone un plato delante, le ordena que pele papas ("vos, pelá") y le muestra en el teléfono el video viral de Ismael Cejas, de Capilla del Monte, con su "piedra de Huemul" tocada con dos dedos: "la ciencia por fin nos da la razón", "la nave". Lo mira tres veces, riéndose; la tercera, Lucía ya no se ríe: su cifra es ahora el argumento de un hombre de túnica. Lucía tiene los tres datos: el renglón del inventario (H-41, retirada por O. Kreimer, con el remito ya firmado), el pendrive con la sesión de las 03:12 con su usuario (una cuenta que le abrió Kreimer cuando era su doctoranda y cuya contraseña nunca cambió) y el borrador que mandó solo a él. La narración los pone uno al lado del otro, como objetos, y corta antes de la suma. Lucía saca el cuarto dato, el que tiene un nombre que no es el de Kreimer: la sesión de Gastón. Lo acusa en la cocina, en voz baja, con la hora. Gastón no se defiende como un culpable: dice que se sentó a bajar datos y el archivo estaba abierto en la pantalla, que lo cerró, que no lo leyó. Ella no lo escucha. Gastón no se enoja (eso queda para cap-10): se queda callado, lavando el mate.
+- **Resultado:** no. No confirma nada y pierde a su mejor amigo el día que más lo necesitaba.
+- **La decisión:** acusar a Gastón en lugar de hacer la cuenta que da otro nombre. Costo: la amistad, la cocina donde se reía, la verdad que ya tiene en el bolsillo. Pregunta moral, en la protagonista: callar lo que sabe para proteger a quien la formó es lealtad o complicidad, y Lucía elige sin decir que elige. El lector la ve elegir (RV-05).
+
+### Escena 4 — El correo (sábado 2) — escena de reacción
+- **Objetivo de Lucía:** limpiar la casilla de correo, que desde el jueves se llenó de locos: ufólogos, gente que perdió horas en la ruta, un señor que tiene "un pedazo de la nave" en la vitrina.
+- **Conflicto:** borra de a cincuenta. Uno no se deja borrar sin leerlo: "P. Freire, capitán de navío (R)". Asunto: "Huemul". Una línea: «Tengo algo que creo que viene del mismo lugar que sus muestras.» Ninguna foto, un teléfono de Mar del Plata, una firma formal. Lo lee como el de un loco más, uno con grado.
+- **Resultado:** no, y además. No lo contesta, y además no lo borra.
+- **La decisión:** lo mueve a una carpeta sin nombre. Costo: ninguno todavía; es la decisión que no toma. Gancho.
+
+## Beats
+1. **El informe.** Las cifras de Constituyentes en fragmentos, con la reacción de Lucía entre línea y línea: fuera de todo lo natural.
+2. **La noche del borrador.** La computadora compartida, los gráficos, el mate frío. El miércoles, el PDF "enviado a: O. Kreimer". Kreimer con facturas y el traje grande: "dame unos días, querida".
+3. **Los portales.** Jueves a la mañana, una figura suya en un portal; a la tarde, veinte.
+4. **El *Nimitz* y ella.** En la tele del hall, el portaaviones frente a Mar del Plata, el presidente en cubierta, y después su credencial vieja con el zócalo. La CNEA anuncia una revisión.
+5. **"Para protegerte."** Kreimer al teléfono: el ozono que imitó a un meteorito; "esto pasa"; la revisión es para protegerla.
+6. **"La hija del borracho del 97."** Un comentario. Lucía lo lee dos veces. Susana llama: "Tu padre también…". Corta.
+7. **El registro.** En el auto, la sesión de Gastón: miércoles 29, 15:20, cuarenta minutos con el borrador abierto.
+8. **"Vos, pelá."** Viernes, el ahumadero, el humo, el cerro López. Facundo le da papas y le pone el video de Ismael (respiro): la piedra tocada con dos dedos, "la nave", tres veces.
+9. **Los tres datos.** El renglón del inventario, el pendrive, el "enviado a". Uno al lado del otro. La narración no los suma.
+10. **El cuarto dato.** "Estuvo abierto en tu sesión cuarenta minutos." Gastón: "Estaba abierto cuando me senté. Lo cerré." Lucía no escucha. Gastón lava el mate.
+11. **Los locos.** Sábado, Melipal, la madera que cruje: correos de a cincuenta a la papelera.
+12. **P. Freire.** «Tengo algo que creo que viene del mismo lugar que sus muestras.» Lo mueve a una carpeta sin nombre.
+
+## Emoción
+- **Beats 1 y 2:** el lector siente la confianza de Lucía en su maestro como una amenaza, porque vio a Kreimer llevarse H-41 en cap-01 con el remito firmado. Ironía dramática suave.
+- **Beats 3 a 6:** humillación pública con el peso del padre. La carga viene de cap-03 (la cena: "tu padre también empezó con unas muestras viejas"; "no estaba borracho las primeras noches"). La emoción entra por la percepción alterada (el zócalo en mayúsculas después del portaaviones, la frase del comentario leída dos veces) y por el corte de la llamada de Susana, sin explicación.
+- **Beats 8 a 10:** el centro del capítulo. El lector va adelante de Lucía y sabe que ella también sabe. No hay pensamiento explícito: los tres datos como objetos sobre la mesa y la mano que agarra el cuarto (omisión). El lector tiene que sentir vergüenza ajena y entenderla: si hace la cuenta, pierde a quien le enseñó a medir, y con él la frase sobre la que construyó su vida. Subtexto de Gastón: no se defiende porque no puede creer que ella lo diga.
+- **Beat 12:** cansancio con una astilla de curiosidad. La carpeta sin nombre es el gesto.
+
+## Respiro
+Facundo y el video de Ismael (beat 8): "vos, pelá", las papas, y el video mirado tres veces con la misma carcajada en el mismo segundo. Facundo es el humor de la casa y no sabe todavía lo que va a pasar en su cocina.
+
+## Relaciones
+- **R-05 Lucía y Kreimer**, beat de cap-05: el borrador que solo él leyó; la filtración; ella mira la cuenta y acusa a Gastón. Estado: **ella elige no ver**.
+- **R-11 Lucía y Gastón**, beat de cap-05: ella lo acusa con un hecho (el borrador abierto en su sesión). Estado: **acusado**.
+- **R-04 Lucía y Susana**, beat de cap-05: "Tu padre también…"; Lucía corta. Estado: **distancia**.
+- **R-15 Lucía e Ismael**, beat de cap-05: el video, "la ciencia por fin nos da la razón". Estado: **él la usa**.
+- **R-01 Lucía y Pedro**, beat de cap-05: el correo; lo lee como el de un loco y no lo borra. Estado: **un desconocido**.
+- Hilos que avanzan: H-01 (Constituyentes confirma), H-03 (el borrador, la cuenta no hecha), H-07 (Ismael), H-09 (la hija del borracho).
+
+## Escena grande
+No tiene.
+
+## Promesas que siembra
+- **P-015** Kreimer es el topo (siembra de cap-05): el borrador "enviado a: O. Kreimer" y los tres datos sin sumar (beats 2 y 9).
+- **P-016** Quién filtró, con la pista falsa: la sesión de Gastón, miércoles 29, 15:20, cuarenta minutos (beats 7 y 10).
+- **P-042** La declaración de 2003 (siembra de cap-05): Lucía ve venir el destino de su padre en "la hija del borracho del 97" (beat 6).
+- **P-044** La piedra de Ismael viene de Huemul: "mi piedra de Huemul", tocada con dos dedos (beat 8).
+
+## Promesas que paga
+Ninguna. Progreso: P-001 (Constituyentes confirma), P-013 ("Tu padre también…"), P-014 (la frase sostiene la confianza en el maestro).
+
+## Pistas
+- **RV-01**: Constituyentes confirma, tapado por la filtración (vis. 2); el correo de P. Freire, «del mismo lugar que sus muestras» (vis. 3).
+- **RV-02**: "la nave", en el video de Ismael (vis. 3, como chiste); la piedra de Huemul (vis. 2).
+- **RV-05**: el borrador que solo leyó Kreimer y la cuenta no hecha (vis. 3: el lector va adelante); las facturas, el traje grande (vis. 1); "la revisión es para protegerte" (vis. 1).
+- **RV-08**: Lucía ve venir el destino de su padre (vis. 2).
+- **PF-02** se abre: Gastón tuvo el borrador abierto en su sesión (un hecho).
+- Epígrafe: P-059 ("los muebles del Führer", la caja del tamaño de un ataúd, y la burla del agente, que rima con "la física de los marcianos").
+
+## Revelación
+El lector aprende que alguien filtró el borrador y que Lucía tiene en la mano todo lo que hace falta para saber quién, y no lo usa. Aprende también que el padre de Lucía es "el borracho del 97" para cualquiera con un teclado. No se revela ninguna pieza de la historia secreta. Para el escritor: quién filtró es Kreimer, a pedido de la Custodia; la página no lo dice ni lo sugiere más allá de los tres datos; Gastón dice la verdad.
+
+## Recordatorios
+Ninguno pasa de cinco capítulos. Susana (cap-03) vuelve por teléfono; Kreimer (cap-03) con un gesto suyo, las facturas.
+
+## Exposición
+- **NECESARIO 1:** Constituyentes confirma que el fragmento no es natural. Vía: documento en fragmentos (el informe, beat 1).
+- **NECESARIO 2:** el borrador fue solo a Kreimer; se filtró; la CNEA anuncia una revisión. Vía: conflicto (los portales, la tele, la llamada de Kreimer).
+- **NECESARIO 3:** el registro de la computadora del grupo dice que Gastón tuvo el borrador abierto cuarenta minutos. Vía: hallazgo (beat 7) y discusión (beat 10).
+- **TEXTURA:** el *Nimitz* frente a Mar del Plata el mismo día (HECHO; una línea en la tele, sin opinión del narrador); el ozono que imitó a un meteorito (anécdota de Kreimer, `fisica.md` oro 8).
+
+## Reglas del objeto en juego
+Ninguna se muestra. El video de Ismael no muestra nada del objeto: un hombre con una piedra y una teoría; el escritor no le agrega ningún efecto en pantalla.
+
+## Apertura
+En documento: el informe de Constituyentes, una tabla con la relación isotópica promedio y una línea de conclusión, leído en fragmentos con la reacción de Lucía entre línea y línea. **Eco del epígrafe:** el agente del FBI se burla en 1949 de los "muebles del Führer"; el capítulo empieza con un documento serio y termina con su autora convertida en burla (cap-04 abrió en salto de tiempo).
+
+## Gancho final
+Pregunta: el correo de "P. Freire, capitán de navío (R)", «Tengo algo que creo que viene del mismo lugar que sus muestras.», leído como el de un loco, movido a una carpeta sin nombre, sin contestar y sin borrar (cap-04 cerró en dato; cap-06 cierra en imagen).
+
+## Necesidades de investigación
+1. **Constituyentes:** forma de un informe de análisis isotópico (encabezado, tabla, incertidumbre, conclusión), para que el documento de la apertura sea verosímil (`plan-general.md` §8.5).
+2. **Filtración a portales en la Argentina de 2026:** cómo sale una figura de un borrador a un portal (una cuenta anónima, un correo a redacciones) y cuánto tarda en llegar a la televisión.
+3. **Revisión de la CNEA:** qué figura administrativa anuncia un organismo así ("sumario", "revisión", "investigación preventiva") y qué consecuencias tiene antes de una suspensión (cap-10).
+4. **Registro de una computadora compartida de laboratorio:** si es verosímil que muestre qué archivo estuvo abierto en qué sesión y cuánto tiempo (o, si no, qué registro lo mostraría: historial de archivos recientes, servidor de archivos).
+5. **El *Nimitz* frente a Mar del Plata el 30 de abril de 2026:** cómo lo cubrió la televisión (HECHO, `patagonia-hoy.md`).
+6. **Videos de contactistas de Capilla del Monte:** tono y formato, sin nombres reales (`uritorco.md`, Riesgos).

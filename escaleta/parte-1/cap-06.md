@@ -1,0 +1,127 @@
+# cap-06 — Tomás
+
+Base: `escaleta/plan-general.md` (§1, intento fallido de Tomás; §2, cap-06), `biblia/personajes.md` (Tomás; Hollis), `biblia/sistema.md` (R15 y §6: "Tomás mirando el Brazo"; P-047), `biblia/historia-secreta.md` (HS-12, HS-13, HS-17: la inspección de marzo y el té suspendido), `biblia/facciones.md` §6.2 (domingo 3/5: sin té; Hollis pregunta por Inalco; lancha de la Custodia sin luces), `biblia/revelaciones.md` (RV-02, RV-03, RV-07; PF-01, PF-07; §4: antes de cap-22 nadie dice dónde está la galería), `biblia/lugares.md` §4 y §5, `escaleta/relaciones.md` (R-08, R-09, R-10) e `informes/respuesta-diseno.md` (M-21: cap-06 a 3.000 palabras). Decisiones propias en `decisiones/parte-1.md`. Epígrafe (va en `epigrafes/parte-1.md`): memo de noviembre de 1952, la semana del entierro, un aviso urgente sobre Inalco; el agente anota los camiones.
+
+## Objetivo
+Tomás, a los noventa años, espera con el té servido a un visitante que por primera vez en setenta y tres años no viene. La ausencia lo asusta más que las visitas. Ve a la física del Centro en la televisión y le escribe una carta que no manda. Al final, de noche, alguien se mueve sin luces frente a la ladera que él mira desde 1953.
+
+## POV
+Tomás Yáñez, 90 años (2026). Un solo punto de vista.
+
+## Ubicación y fecha
+Villa La Angostura; domingo 3 de mayo de 2026, primer domingo de mayo. Otoño: casas de veraneo cerradas, primeras nevadas posibles en los cerros, el pueblo vacío.
+- **Escena 1.** El Cruce: la panadería; a la mañana. Tomás bajó con el vecino a comprar masas para el visitante.
+- **Escena 2.** La casa de alerce en el puesto de la vieja estancia Dörr, sobre la costa del Brazo Última Esperanza, a unos dos kilómetros por agua de la ladera que se ve desde la ventana de la cocina; de las 16:00 a la noche.
+- **Escena 3.** La misma casa, la ventana de la cocina, el Brazo de noche.
+
+**Qué hace el lugar.** De amenaza quieta y de espejo: la ladera de enfrente es la tumba de su padre (en el sentido de Tomás, no literal), de Brandt y de su propia huida; mirarla es lo que hace todas las noches, y mirarla le cobra minutos que él cree que son la muerte. El pueblo, en cambio, creció alrededor de él sin enterarse de nada.
+
+**Paleta usada** (`lugares.md` §4 y §5): en El Cruce, el pueblo de folleto (chocolate, cerveza artesanal) cerrado en otoño y el colectivo urbano que se paga en efectivo al chofer; en la casa, los relojes que corrige cada noche, la loza buena para el visitante, la estufa a leña, la Chola, el banco junto a la ventana con la ladera enfrente; de noche, el Brazo sin luces. El reloj de bolsillo de Anselmo (tapa de níquel, un tiento por cadena) en el cajón de la cómoda. La memoria de la ceniza de 2011 queda para otro capítulo.
+
+**Restricción** (`revelaciones.md` §4): el punto de vista de Tomás no nombra la boca de agua ni la cueva, ni sabe decir, en palabras, qué hay adentro de la ladera; la narración mira "la ladera de enfrente", "la tierra que se cerró". Es su silencio: el escritor lo respeta como omisión, no como misterio forzado.
+
+## Extensión objetivo
+**Extensión objetivo**: 3.000 palabras
+- Escena 1 (la panadería): 800.
+- Escena 2 (el té, la carta): 1.600.
+- Escena 3 (la lancha): 600.
+
+## Escenas
+
+### Escena 1 — El caballero de la panadería (mañana)
+- **Objetivo de Tomás:** comprar las masas de siempre para el té de siempre, sin hablar con nadie.
+- **Conflicto:** en la fila, un extranjero alto, de pelo corto, con chicle en la boca, le pregunta a la panadera en un castellano de manual por "casas históricas, Inalco". La panadera se ríe y le explica cómo llegar a la casa de los folletos de Hitler. Tomás lo mira estacionar la pick-up de culata en la calle vacía. En la tele de la panadería, el noticiero del fin de semana repite a la física del Centro Atómico: "material no terrestre", "el lote de Huemul", la credencial vieja, el zócalo. Tomás conoce Huemul: espió por una ventana a los catorce años.
+- **Resultado:** no, y además. No sale sin hablar: la panadera le pregunta "¿Viene la visita hoy, don Tomás?", porque todos los años compra lo mismo el mismo día; y además vio dos cosas que no tienen nada que ver y que le dan el mismo miedo.
+- **La decisión:** contesta "Si Dios quiere" y compra las masas igual. Costo: ninguno visible; el ritual sigue. Pregunta moral: el silencio como supervivencia, cumplido a la perfección en público.
+
+### Escena 2 — El té servido (de las 16:00 a la noche)
+- **Objetivo de Tomás:** recibir al visitante como lo recibió setenta y tres veces: la loza buena, el té, las masas, la silla del visitante frente a la ventana y la suya de espaldas a la ladera, y la pregunta de siempre, "¿Se acuerda de algo, don Tomás?", con la respuesta de siempre.
+- **Conflicto:** no viene nadie. A las cuatro el té está servido; a las cinco se enfría; a las seis Tomás, solo, se sienta por primera vez en la silla del visitante, la que mira a la ventana, y mira la ladera. Cuando vuelve en sí el té tiene otra luz encima y el reloj de la cocina dice que pasaron once minutos que él no vivió. Cree que es la muerte que se acerca, como cree desde hace unos años (R15 sin entender). Le habla a la Chola de usted. Recuerda, sin querer, la única vez que el visitante no vino solo: 1996, un chofer joven que no bajó del auto y lo miró por el parabrisas. Piensa en la física de la tele.
+- **Resultado:** no, y además. No viene el visitante, y además Tomás descubre que la ausencia del que lo vigila es peor que la vigilancia: si no vienen a preguntarle si se acuerda, es que ya no les importa lo que él se acuerde, o que va a pasar algo.
+- **La decisión:** escribe una carta a la física del Centro Atómico, en papel de carta rayado, con la letra de quien fue a la escuela en 1943. Escribe tres borradores y quema dos en la estufa. El que queda tiene dos líneas y una posdata: «Sé dónde está lo que usted busca. Venga sola.» y, abajo: «P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.» La fecha, 3 de mayo. No la manda: la guarda en el cajón de la cómoda, debajo del reloj de su padre. Costo: nada todavía; es la decisión que no toma (intento fallido de Tomás en la Parte Uno). Pregunta moral: "el que ve, calla, o lo callan"; escribir es romper el silencio, guardar es volver a él.
+
+### Escena 3 — La lancha (noche)
+- **Objetivo de Tomás:** corregir los relojes de la casa, como todas las noches, y acostarse.
+- **Conflicto:** pone en hora el reloj de pared, el de la cocina y el despertador; los tres atrasan otra vez lo de siempre, y más. Antes de cerrar la cortina mira el Brazo. Abajo de la ladera, sobre el agua negra, una lancha con las luces apagadas, quieta, que se adivina por el ruido de un motor chico y un reflejo que no es de nada.
+- **Resultado:** no. No se acuesta. Se queda mirando.
+- **La decisión:** apaga la luz de la cocina para que no lo vean mirar. Costo: mirar le cobra. El capítulo termina en la imagen, no en lo que él piensa.
+
+## Beats
+1. **La loza buena.** A la mañana, antes de salir, Tomás baja la loza buena del aparador, la lava aunque está limpia, pone dos tazas en la mesa (imagen de la apertura).
+2. **El caballero.** En la panadería de El Cruce, un extranjero con chicle pregunta por "casas históricas, Inalco"; la panadera se ríe; la pick-up de culata en la calle vacía.
+3. **La tele.** La física del Centro en el noticiero del fin de semana; "Huemul". Tomás paga las masas. "¿Viene la visita hoy, don Tomás?" "Si Dios quiere."
+4. **Las cuatro.** El té servido; la silla del visitante frente a la ventana; la suya de espaldas a la ladera. La Chola en la falda.
+5. **Las seis.** Nadie. Se sienta, por primera vez, en la silla del visitante y mira la ladera. Once minutos que no vivió: la luz en el té, el reloj.
+6. **La Chola.** Le explica a la gata, de usted, que la visita no vino, que "fíjese, no avisaron" (respiro).
+7. **El chofer de 1996.** El recuerdo: un muchacho de uniforme que no bajó del auto y lo miró por el parabrisas mientras el visitante tomaba el té.
+8. **Tres borradores.** La carta a la física. Dos a la estufa. El tercero: dos líneas, la posdata de los relojes, la fecha. Al cajón, debajo del reloj de su padre.
+9. **Los relojes.** De noche, los pone en hora uno por uno; atrasan más.
+10. **La lancha.** Frente a la ladera, sin luces. Tomás apaga la luz de la cocina y se queda mirando.
+
+## Emoción
+- **Beats 1 a 3:** ternura y una incomodidad que el lector todavía no sabe nombrar: un hombre de noventa años que prepara un té para alguien que lo vigila. El lector conoce a Tomás a los dieciséis (cap-00, el "No viste nada", la tierra suelta); esa escena carga cada gesto de cuidado de la loza.
+- **Beats 4 a 6:** miedo y soledad mezclados con una costumbre que también era compañía (`personajes.md`: "la visita de mayo le da miedo y también compañía"). El minuto perdido se cuenta por la luz sobre el té y por el reloj (estilo §3.4), nunca con la palabra "ausencia". Subtexto: Tomás nunca se había sentado en esa silla; la silla que mira la ladera es la del que vigila.
+- **Beats 7 y 8:** culpa vieja y una decisión a medias. El lector de la Parte Uno no sabe quién era el chofer (lo sabe en cap-16); siente la mirada por el parabrisas.
+- **Beat 10:** amenaza quieta. La imagen sostiene lo que el lector sabe desde el prólogo: ahí adentro hay algo, y alguien vino a verlo de noche.
+
+## Respiro
+Tomás y la Chola (beat 6): le habla de usted, le explica por qué hoy no hay visita ("fíjese, no avisaron, eso no se hace") y le ofrece una masa que la gata desprecia.
+
+## Relaciones
+- **R-08 Lucía y Tomás**, beat de cap-06: escribe la carta y no la manda. Estado: —.
+- **R-09 Pedro y Tomás**, beat de cap-06: el recuerdo del chofer que no bajó del auto. Estado: —.
+- **R-10 Tomás y Olaciregui (el visitante)**, beat de cap-06: el té servido en la loza buena para un visitante que no viene. Estado: **miedo y costumbre**.
+- Hilos que avanzan: H-04 (el primer domingo de mayo sin visita; la carta), H-05 (la lancha sin luces), H-06 (Hollis pregunta por Inalco), H-08 (Inalco, la casa de los folletos).
+
+## Escena grande
+No tiene.
+
+## Promesas que siembra
+- **P-017** El muchacho del auto: el chofer de 1996 que no bajó y lo miró por el parabrisas (beat 7).
+- **P-019** El visitante anual: el té en la loza buena; las dos sillas; "¿Viene la visita hoy, don Tomás?" (beats 1, 3 y 4).
+- **P-047** Los relojes atrasados: los pone en hora uno por uno y atrasan más (beat 9); la posdata de la carta.
+- **P-060** Los minutos que pierde Tomás mirando el Brazo: once minutos sentado en la silla del visitante (beat 5).
+- Sin ID (pedido en `decisiones/parte-1.md`): la carta de dos líneas y posdata, fechada el 3 de mayo, en el cajón debajo del reloj de Anselmo; se manda en cap-14, llega en cap-15 y la usa cap-19.
+
+## Promesas que paga
+Ninguna. Progreso: P-002 (alguien mira: la lancha, el extranjero), P-020 (Inalco, por Hollis), P-024 y P-025 (la ladera de enfrente, sin decir qué ni dónde).
+
+## Pistas
+- **RV-02**: los relojes de Tomás y los once minutos (vis. 1: manía de viejo).
+- **RV-07**: la loza buena para un visitante que no viene, las sillas (vis. 3: el lector cree que lo vigilan a él).
+- **RV-03**: una lancha sin luces frente a una ladera del Brazo (vis. 2).
+- **PF-01**: el extranjero pregunta por Inalco; la panadera lo manda a la casa de los folletos.
+- **PF-07**: "la muerte que se acerca", la explicación de Tomás para sus minutos.
+- Epígrafe: el aviso urgente sobre Inalco de noviembre de 1952 y los camiones que el agente anota (la semana en que Tomás y su padre llevaron el cajón por agua).
+
+## Revelación
+El lector aprende que el chico del prólogo vive, frente a la ladera de 1952; que todos los primeros domingos de mayo lo visita un oficial y que este año no vino; que Tomás pierde minutos mirando la ladera y cree que se está muriendo; que alguien con una lancha sin luces anda frente a esa ladera; y que un extranjero pregunta por la casa de la leyenda de Hitler. No revela piezas de la historia secreta: lo que el escritor necesita saber es que el visitante no viene porque la Custodia lo suspendió (HS-17) y que la lancha es de la Custodia (sondea la costa: `facciones.md` §6.2). Nada de eso se dice en la página.
+
+## Recordatorios
+- **El reloj de bolsillo de Anselmo** (último en cap-00, en la mano de Tomás en la playa): vuelve en el cajón de la cómoda, en un gesto (Tomás le apoya la carta encima).
+- **Huemul y la ventana del Laboratorio 2** (cap-00, escena 2): vuelve por la tele, como una palabra que Tomás reconoce, sin recuerdo en bloque.
+- **La ladera y la tierra suelta** (cap-00, cierre): vuelve desde la ventana de la cocina.
+
+## Exposición
+- **NECESARIO 1:** todos los primeros domingos de mayo, desde hace setenta y tres años, un oficial toma el té con Tomás; este año no vino. Vía: objeto y conflicto (la loza, las sillas, la pregunta de la panadera, la espera).
+- **NECESARIO 2:** Tomás pierde minutos mirando la ladera y lo atribuye a la muerte que se acerca. Vía: hallazgo en el cuerpo (la luz en el té, el reloj).
+- **NECESARIO 3:** Tomás escribe a la física del Centro y no manda la carta. Vía: objeto (los tres borradores, el cajón).
+- **TEXTURA:** la casa de los folletos de Hitler en la boca de la panadera; el colectivo urbano que se paga en efectivo (si Tomás vuelve en colectivo y no con el vecino).
+
+## Reglas del objeto en juego
+- **R15, mostrada sin entender** (`sistema.md` §8: se muestra en cap-06): cerca del núcleo despierto, con el campo hondo de 2026, mirarlo con atención cobra; Tomás, a unos dos kilómetros, pierde once minutos en blanco, sin imágenes. No toca nada; no pasa nada físico. Él cree que es la vejez (PF-07).
+- **R16, de fondo:** la mirada atenta sube la vigilia; Tomás es parte del despertar sin saberlo. No se dice.
+- Ninguna regla resuelve nada.
+
+## Apertura
+En imagen quieta: dos tazas de la loza buena sobre la mesa de la cocina, todavía vacías, una frente a la ventana y la otra de espaldas a ella, y la ladera en el vidrio. **Contrapunto con el epígrafe:** el memo de noviembre de 1952 anota camiones y avisa sobre Inalco; el chico que esa misma semana cruzó el lago con el cajón tiene ahora noventa años y prepara un té (cap-05 abrió en documento).
+
+## Gancho final
+Imagen: de noche, frente a la ladera, una lancha con las luces apagadas, adivinada por un motor chico y un reflejo; Tomás apaga la luz de la cocina para que no lo vean mirar (cap-05 cerró en pregunta; cap-07 cierra en dato).
+
+## Necesidades de investigación
+1. **El Cruce un domingo de mayo:** qué abre, si una panadería tendría la tele prendida, cómo baja al pueblo un hombre de noventa años que vive sobre el Brazo (vecino, colectivo, remís).
+2. **Qué se ve de noche desde una costa del Brazo a dos kilómetros**: si una lancha sin luces se distingue por el reflejo o solo se oye (`lugares.md` §16.1).
+3. **Sol del 3 de mayo en Villa La Angostura** (puesta y crepúsculo), para las horas del té y de la noche.
+4. **Giros chilotes de un hombre nacido en 1936** en la costa del Nahuel Huapi (personajes: "al tiro", "harto", "fíjese", "¿cierto?"): confirmar que no suenen de otra región.
+5. **Papel de carta y escritura escolar de los años cuarenta** en la Patagonia (caligrafía inglesa, letra inclinada).
