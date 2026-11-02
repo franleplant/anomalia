@@ -6,7 +6,7 @@ Parte Cuatro, Vuelco. Base: `escaleta/plan-general.md` (§2, cap-24; §0.3; §4,
 Pedro encuentra la bitácora del U-530 cosida entre las tapas del manual de señales de su padre: el hombre que "cumplió" toda la vida es el único que desobedeció. Con el recibo de su padre en una mano y el recuerdo de su propia constancia de 1997 en la otra, Pedro conecta el sobre con el apellido Kreimer y decide contárselo a Lucía antes de darle el cuaderno.
 
 ## POV
-Pedro Freire, 65 años, 2026.
+Pedro Freire, 64 años (cumple 65 el 11 de septiembre), 2026.
 
 ## Ubicación y fecha
 Residencia Los Tilos, Mar del Plata; domingo 5 de julio de 2026, de las 11:00 a las 19:00. Coda: el viaje de esa noche hacia Bariloche (medio de transporte según el dossier: ver Necesidades).
@@ -23,34 +23,34 @@ Residencia Los Tilos, Mar del Plata; domingo 5 de julio de 2026, de las 11:00 a 
 ## Escenas
 
 **Escena 1. El cuaderno de Rosa.** Sala de enfermería y habitación de Javier, media mañana.
-- Objetivo de Pedro: calmar a su padre sin que lo mediquen y volver a Bariloche esa misma noche.
-- Conflicto: Rosa quiere llamar a la médica de guardia (Javier no duerme desde el miércoles, se levanta, pide la caja, repite una frase); Pedro no cree que su padre diga nada con sentido: lleva una vida sin creerle, y la noche de 1945 que vio por los ojos de Lucía (cap-13) no le cambió el hábito de los domingos.
-- Resultado: **sí, pero**. Rosa le da una hora antes de llamar a la médica; la frase traducida no le dice nada.
-- Decisión de Pedro: en lugar de discutir, abre la caja de lata sobre la cama y pone el recibo "para su destrucción" al lado de la pantalla del teléfono con la traducción. Costo: dejar entrar en el domingo lo que él separaba del domingo (el caso, Lucía, la Custodia). Pregunta moral: es la primera vez que trata lo que dice su padre como un testimonio y no como un síntoma.
+- Objetivo de Pedro: que no mediquen a su padre antes de entender qué pide.
+- Conflicto: Rosa quiere llamar a la médica de guardia (Javier no duerme desde el miércoles, se levanta, pide la caja, repite una frase en alemán) y tiene razón: un viejo que no duerme se cae. Pedro tiene un vuelo a la tarde y a Lucía esperando lo que pueda traer; quedarse es perderlo. Ya le cree a su padre (fue a buscar la caja porque la pidió; conoce la noche de 1945 que Lucía le contó en la caleta, cap-13, y la cara de su padre a los dieciocho, que vio él): lo que no sabe es qué quiere decir "leer".
+- Resultado: **sí, pero**. Rosa le da una hora antes de llamar a la médica; Pedro pierde el vuelo de la tarde (viaja de noche).
+- Decisión de Pedro: pide la hora y deja de lado el regreso; abre la caja de lata sobre la cama y pone el recibo "para su destrucción" al lado de la pantalla del teléfono de Rosa con la traducción. Costo: el vuelo, y dejar entrar en el domingo lo que él separaba del domingo (el caso, Lucía, la Custodia). Pregunta moral: medicarlo es callarlo; Pedro elige oír lo que su padre insiste en decir antes de que lo duerman.
 
 **Escena 2. El manual.** Habitación de Javier, mediodía.
 - Objetivo de Pedro: entender qué hay que "leer".
-- Conflicto: Javier se pierde y vuelve; la única cosa que el viejo toca es el manual (pone la mano abierta encima, la misma mano que puso sobre la caja en cap-07); cortar la contratapa es romper lo único que su padre guardó de su servicio, y si no hay nada adentro Pedro habrá destruido un recuerdo delante de él.
+- Conflicto: Javier se pierde y vuelve; la única cosa que el viejo toca es el manual (pone la mano abierta encima, las mismas manos que apretaron el atado contra el pecho en cap-07, "Eso es mío"); cortar la contratapa es romper delante de su padre lo único que guardó de su servicio, y desobedecer una costura que alguien hizo para que nadie la abriera; si no hay nada adentro, Pedro habrá destruido un recuerdo delante de él.
 - Resultado: **sí, pero**. Adentro está el cuaderno; el costo es que su padre lo mira hacerlo sin poder decir si quiere.
 - Decisión de Pedro: descose la contratapa con la navaja, delante de su padre, sin pedirle permiso con palabras (le pregunta con la mirada; Javier no saca la mano hasta que Pedro apoya la suya al lado). Después decide no fotografiar las hojas (Valeria le sigue el teléfono desde abril) y se las mete adentro de la camisa. Costo: un documento único viaja sin copia, contra su pecho operado. Pregunta moral: su padre calló ochenta años y guardó; ahora el que guarda es él, y guarda para dar.
 
 **Escena 3 (reacción). El recibo y la constancia.** Habitación, la sala común y la vereda, tarde; el viaje, noche.
 - Objetivo de Pedro: irse sin dejar a su padre mal y sin perder el viaje.
-- Conflicto: el recibo de 1945 (un marinero firmó como testigo una destrucción que no hizo) le trae su propia firma: en 1997 firmó una constancia de entrega de un sobre a "un doctor del Centro"; el viernes, en Villa La Angostura, oyó a Lucía decir "Kreimer se la llevó" (cap-23), y recién ahora el apellido le cae en la mano que firmó. Rosa le dice que el cardiólogo no lo dejaría viajar.
+- Conflicto: el recibo de 1945 (un marinero firmó como testigo una destrucción que no hizo) le trae su propia firma: en 1997 firmó una constancia de entrega de un sobre a "un doctor del Centro"; el viernes, en Villa La Angostura, oyó a Lucía decir "Kreimer se la llevó" (cap-23), y recién ahora el apellido le cae en la mano que firmó. Rosa le dice que el doctor no lo dejaría viajar (es el único canal de PF-11 en el capítulo).
 - Resultado: **no, y además**. No hay manera de llevarle a Lucía el cuaderno limpio: lo que él trae viene con lo que él hizo.
-- Decisión de Pedro (cierra la escena de reacción): le va a contar a Lucía el sobre antes de darle el cuaderno, aunque eso le cueste el cuaderno, el lugar a su lado y la amistad. Viaja esa noche contra el cardiólogo. Pregunta moral: callar el sobre y entregar el regalo sería comprarse el lugar con el silencio; hablar es hacerse cargo de haber firmado.
+- Decisión de Pedro (cierra la escena de reacción): le va a contar a Lucía el sobre antes de darle el cuaderno, aunque eso le cueste el cuaderno, el lugar a su lado y la amistad. Viaja esa noche. Pregunta moral: callar el sobre y entregar el regalo sería comprarse el lugar con el silencio; hablar es hacerse cargo de haber firmado.
 
 ## Beats
 1. **Apertura en documento.** El cuaderno escolar de tapa azul, birome verde: entradas con fecha, hora y "dijo". La primera, miércoles 1/7, 16:20: le dieron el cancionero del taller de música, lo apretó y "dijo: Lesen. Jemand soll lesen."; después otras, del jueves y el viernes, con la hora: "Dijo: la caja.", otra vez "Lesen", "cuenta en idioma raro". Rosa dice la hora de cada una sin mirar el reloj. Quiere llamar a la médica.
 2. Pedro llega con la olla de caldo gallego del sábado y la caja de lata bajo el brazo. La recepcionista le recuerda la cuota de junio. Javier, sentado con la silla corrida hacia la puerta, saluda a Pedro llevándose la mano a una gorra que no tiene y lo llama "cabo".
-3. Pedro le pide a Rosa una hora. Pasa la frase por el traductor del teléfono: "Leer. Alguien tiene que leer." Pone el recibo "para su destrucción" al lado, sobre la colcha. No le dice nada; lo deja ahí como dejaría dos partes que no coinciden.
+3. Pedro le pide a Rosa una hora. Su teléfono lo deja en el bolsillo (no lo saca: Valeria lo sigue desde abril). Rosa: "A ver, mi hijo, en el mío." Pasa la frase por el traductor del teléfono de Rosa, que tiene la letra grande y una funda con flores: "Leer. Alguien tiene que leer." Pone el recibo "para su destrucción" al lado, sobre la colcha. No le dice nada; lo deja ahí como dejaría dos partes que no coinciden.
 4. Javier se inclina sobre la caja abierta y apoya la mano abierta sobre el manual de señales de 1943, no sobre el pañuelo vacío de la astilla (la astilla la tiene Lucía). Pedro reconoce el gesto de cap-07. Levanta el manual de debajo de la mano de su padre: pesa demás. Es marino: sabe cómo se encuadernaba un manual de la Armada; el suyo de cadete tenía la mitad de grosor; las tablas de banderas del principio y del final están, el medio no se abre. En la contratapa, una costura que no es de imprenta, de hilo grueso y encerado.
 5. Pedro saca la navaja. Mira a su padre. Javier no saca la mano del borde. Pedro apoya la suya al lado y espera; Javier la retira. Pedro corta la costura punto por punto: hilo de velas. Adentro, hojas cuadriculadas sin tapas, dobladas al medio y cosidas entre las hojas de tablas, con letra alemana a lápiz, columnas de horas y posiciones.
 6. Javier mira las hojas en las manos de su hijo y dice, claro, con voz de parte: "Este no lo quemé." Nada más. Vuelve a irse. Rosa, desde la puerta, dice la hora y la anota en verde: "Dijo: Este no lo quemé."
 7. Pedro no fotografía nada. Dobla las hojas en un repasador limpio que le pide a Rosa y se las mete adentro de la camisa, contra la cicatriz. Rosa no pregunta qué es; pregunta si va a comer.
 8. Reacción: en la sala común, con la tele sin volumen, Pedro desdobla el recibo de 1945 y lo lee entero por primera vez como lo que es: un marinero firmó la destrucción de esto, y no lo destruyó. Piensa en su propia firma: 1997, un sobre cerrado, el café que no tomó, un doctor del Centro. El apellido que Lucía dijo el viernes. Se queda quieto el tiempo que tarda Rosa en servir la merienda.
 9. Decisión: le va a contar el sobre antes de darle el cuaderno. Rosa: "El doctor no lo deja viajar, mi hijo." Pedro le deja la olla. Rosa le guarda el caldo "para cuando vuelva, mi hijo" (respiro).
-10. En la vereda, ya de noche. Antes de subir al transporte, Pedro vuelve a mirar la ventana de su padre: la silla corrida hacia la puerta.
+10. En la vereda, ya de noche. Pedro apaga su teléfono y no lo vuelve a prender (hasta cap-28). Antes de subir al transporte vuelve a mirar la ventana de su padre: la silla corrida hacia la puerta.
 11. **Gancho (dato).** En el viaje, con la luz de lectura, saca una sola vez la primera hoja, sin desdoblarla del todo: entre las columnas de horas, dos palabras en mayúsculas de imprenta, subrayadas dos veces. No sabe alemán. Las reconoce de la boca de su padre: NICHT ANSEHEN.
 
 ## Emoción
@@ -58,13 +58,13 @@ Residencia Los Tilos, Mar del Plata; domingo 5 de julio de 2026, de las 11:00 a 
 - **Beat 6:** alivio y dolor juntos: "Este no lo quemé." Es la frase de un hombre que guardó ochenta años sin poder decirlo. Carga: el recibo de cap-04, "Usted estaba de guardia" de cap-00.
 - **Beats 8 y 9:** culpa. El lector sabe desde el epígrafe de cap-17 lo que Pedro todavía no había conectado; ahora lo ve conectarlo, y ve que lo primero que decide es contarlo. Ironía dramática pagada.
 - **Medios** (`estilo.md` 3.6): el objeto cargado (la navaja, el hilo de velas, la mano abierta); la acción desplazada (Pedro dobla el repasador con demasiado cuidado); la omisión (Pedro no se dice "mi padre desobedeció"; lo piensa con la forma de un parte).
-- **Subtexto:** el hijo que no le creyó nunca no le pide perdón al padre; le pide la mano para que la saque. El padre no le explica nada; le deja hacer.
+- **Subtexto:** el hijo no le pide perdón al padre por romperle lo que guardó; le pide la mano para que la saque. El padre no le explica nada; le deja hacer.
 
 ## Respiro
-Rosa le guarda el caldo "para cuando vuelva, mi hijo", y antes le pregunta si va a comer mientras él tiene contra el pecho la bitácora de un submarino. Es de Rosa.
+Rosa le presta su teléfono con la funda de flores ("a ver, mi hijo, en el mío"); le guarda el caldo "para cuando vuelva, mi hijo", y antes le pregunta si va a comer mientras él tiene contra el pecho la bitácora de un submarino. Es de Rosa.
 
 ## Relaciones
-- **R-03 (Pedro y Javier):** de "un hijo que cumple" a "el padre desobedeció". Pedro trata por primera vez una frase de su padre como un dato.
+- **R-03 (Pedro y Javier):** de "un hijo que cumple" a "el padre desobedeció". Pedro rompe, delante de su padre y con su permiso sin palabras, lo que el padre cosió. ("El hijo le cree en voz alta" queda para cap-28.)
 - **R-16 (Javier y Rosa, y Pedro):** el cuaderno de Rosa es el que pone a Pedro a buscar. Rosa es testigo de "Este no lo quemé" y lo anota.
 - **R-01 (Lucía y Pedro):** la decisión de él: contarle el sobre antes de darle el cuaderno (fuera de escena para ella).
 - **R-06 (Pedro y Olaciregui), de fondo:** la cuota atrasada que la recepcionista le recuerda es la que Olaciregui pagó una vez (cap-18).
@@ -74,7 +74,7 @@ Ninguna (las seis del libro están en `plan-general.md` §3).
 
 ## Promesas que siembra
 Ninguna promesa nueva. Progreso:
-- **P-040** (el corazón de Pedro): viaja de noche contra el cardiólogo con las hojas contra la cicatriz; Rosa se lo dice.
+- **P-040** (el corazón de Pedro): viaja de noche con las hojas contra la cicatriz; Rosa le dice que el doctor no lo deja.
 - **P-018** (el sobre de 1997): Pedro conecta "un doctor del Centro" con el apellido Kreimer, por el recibo de su padre al lado de su propia firma.
 - **P-008** ("Nicht ansehen"): las dos palabras subrayadas en la primera hoja (gancho); se explican en cap-26.
 
@@ -89,7 +89,7 @@ Ninguna promesa nueva. Progreso:
 - **PF-03** (la bitácora la tiene la Armada o está en H-41): se desarma ("Este no lo quemé"); termina de cerrarse en cap-26, cuando H-41 resulta tener otra cosa.
 - **RV-05** (el sobre): ironía dramática pagada por dentro; Pedro conecta el apellido (vis. 3 para el lector, que lo espera desde cap-17).
 - **RV-06:** "NICHT ANSEHEN" subrayado en la primera hoja (vis. 3): el lector lo nota y espera la explicación.
-- **PF-11** (Pedro se sacrifica): se sostiene: el corazón, el viaje contra el médico (vis. 2).
+- **PF-11** (Pedro se sacrifica): se sostiene por un solo canal, la línea de Rosa (vis. 2).
 - **RV-10** (1984): nada. Pedro piensa en firmas, no en guardias.
 
 ## Revelación
@@ -102,7 +102,7 @@ El lector aprende que la bitácora del U-530 existe, que estuvo ochenta años co
 - **La cuota de Los Tilos** (cap-18, alguien la pagó): la recepcionista.
 
 ## Exposición
-1. **NECESARIO:** "Lesen. Jemand soll lesen." quiere decir "Leer. Alguien tiene que leer." Vía: objeto (el traductor del teléfono de Pedro, al lado del recibo).
+1. **NECESARIO:** "Lesen. Jemand soll lesen." quiere decir "Leer. Alguien tiene que leer." Vía: objeto (el traductor del teléfono de Rosa, al lado del recibo).
 2. **NECESARIO:** un manual de señales de la Armada de 1943 no tiene ese grosor; la costura no es de imprenta. Vía: hallazgo, por el saber de oficio de Pedro (un párrafo corto, con las manos, no una clase).
 3. **NECESARIO:** Pedro firmó en 1997 la entrega de un sobre a un doctor del Centro, y el apellido es el que oyó el viernes. Vía: objeto (el recibo de su padre le trae su constancia), en una frase de pensamiento, sin flashback.
 - TEXTURA (una o dos): el hilo de velas encerado; las tablas de banderas; la letra a lápiz que se borra en los dobleces.

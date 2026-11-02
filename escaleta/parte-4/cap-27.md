@@ -29,8 +29,8 @@ Hospital de Villa La Angostura, una habitación de dos camas con la otra vacía;
 
 **Escena 2. El último té.** Jueves 9, tarde.
 - Objetivo de Tomás: que el visitante se vaya sin llevarse nada.
-- Conflicto: Olaciregui llega puntual, con un regalo chico y té en saquitos; le ofrece una casa nueva en el pueblo, lejos del Brazo, a cambio de silencio; no explica nada; le recuerda, como al pasar, que su padre "conocía el lago mejor que nadie"; y le dice que él "siempre supo cuándo irse, en el 52 también": Olaciregui lo vio retroceder ante Brandt por sus propios ojos, el día de su bautismo.
-- Resultado: **no, y además**. Le dice que no; y entiende que a su padre lo mataron y que este hombre lo vio por dentro.
+- Conflicto: Olaciregui llega puntual, con un regalo chico y té en saquitos; le ofrece una casa nueva en el pueblo, lejos del Brazo, a cambio de silencio; no explica nada; le recuerda, como al pasar, que su padre "conocía el lago mejor que nadie"; y le dice que él "siempre supo cuándo irse, en el 52 también": Olaciregui lo vio retroceder ante Brandt el día de su bautismo (para el escritor; la página no dice cómo lo sabe).
+- Resultado: **no, y además**. Le dice que no; y entiende que a su padre lo mataron y que este hombre sabe lo que él hizo en 1952 sin que nadie se lo haya contado.
 - Decisión de Tomás: "No." Y después, a la frase sobre el 52: "La próxima vez no me voy." Costo: la casa, la protección, y decir en voz alta lo que más le pesa delante del único hombre que lo conoce por dentro. Pregunta moral: el silencio lo mantuvo vivo; el no es el primer acto de un testigo.
 
 **Escena 3 (reacción). El vaso.** Viernes 10, mañana y mediodía.
@@ -42,21 +42,21 @@ Hospital de Villa La Angostura, una habitación de dos camas con la otra vacía;
 ## Beats
 1. **Apertura en diálogo.** "Del lado bueno, si no le molesta." Tomás le pide a Malena que lo grabe del lado izquierdo, el que no tiene el moretón del suero. Malena: "Lo estoy grabando, eh." Él se acomoda la frazada como si fuera visita.
 2. Tomás dice su nombre, la fecha de nacimiento y el nombre de su padre. Cuenta 1952 sin adornos: la lancha sin luces, el cajón, los dos alemanes, los tiros, el muchacho vivo que le pidió ayuda en un idioma que no sabía, la mano en el casco, lo último que recuerda (la mano de su padre en la muñeca), la ladera cerrada; no sabe que fue su padre el que le separó la mano del casco y no lo dice (`decisiones/prologo.md`, pedido 7). Malena no lo interrumpe; cuando él se calla, ella espera.
-3. Malena le muestra en la tableta la lista que fotografió Pedro en el archivo: nombres de custodios y fechas de bautismo. Tomás no reconoce nombres; reconoce las fechas: todas en primeros domingos de mayo. Entre ellas, 1984 (Tomás no se detiene en el año; el lector puede).
+3. Malena le muestra en la tableta la lista que fotografió Pedro en el archivo: nombres de custodios y fechas de bautismo. Tomás no reconoce nombres; reconoce las fechas: todas en primeros domingos de mayo. Entre ellas, 1984 (Tomás no se detiene en el año; el lector puede). Tomás, al pasar, mientras mira las fechas: "El chofer del 96 era su padre de usted. No se bajó del auto." Malena no contesta; él no explica (P-017).
 4. Tomás se acuerda de la silla: el visitante se sentaba siempre en la que da a la ventana, de frente a la ladera; él, de espaldas, sirviendo. Un hombre que mira algo mientras le preguntan a otro si se acuerda. Lo dice en voz alta, despacio, para la grabación.
 5. Tarde. Olaciregui entra puntual, con un paquete chico (galletitas de una casa de té de Bariloche) y dos saquitos de té; pide agua caliente a la enfermera y sirve en dos vasos de plástico. Se saca los guantes para dar la mano y se los vuelve a poner. Le ofrece una casa nueva en el pueblo, "con calefacción, cerca del hospital", a cambio de nada que haya que decir. No explica nada.
 6. Olaciregui, como al pasar, mirando por la ventana: "Su padre conocía el lago mejor que nadie." Tomás entiende: un hombre que conoce el lago no se ahoga un día de lago quieto. La mano de Tomás busca la gata que no está.
-7. "No." Olaciregui baja la voz: "Usted siempre supo cuándo irse, don Tomás. En el 52 también." Tomás entiende de dónde lo sabe (el hombre lo vio por adentro). Lo mira. "La próxima vez no me voy." Olaciregui deja el vaso a medio tomar en la mesa de luz, se pone los guantes y se va.
+7. "No." Olaciregui baja la voz: "Usted siempre supo cuándo irse, don Tomás. En el 52 también." Tomás entiende que lo sabe, y que él no se lo contó nunca a nadie. La narración no dice cómo lo sabe. Lo mira. "La próxima vez no me voy." Olaciregui deja el vaso a medio tomar en la mesa de luz, se pone los guantes y se va.
 8. Noche: Tomás saca el reloj de bolsillo de su padre (lo único que se salvó del incendio, porque lo tenía encima la noche de la galería) y lo pone en hora con el reloj de la pared, como todas las noches. No hace falta: está en hora. Se queda mirándolo.
 9. Viernes temprano: llama a Malena desde el teléfono de la enfermería. "Grabe una cosa más." Su padre no se ahogó. Lo dice en tres frases, sin el nombre de nadie más que el del visitante.
-10. Mediodía. Lucía y Pedro llegan juntos y se paran en lados opuestos de la cama. No se hablan. Pedro, como al pasar, mirando la ventana: "¿Cuánto aguanta un hombre de sesenta y cinco con dos stents?" Lucía, sin mirarlo, saca la planilla: "Un kilo, un minuto, con la astilla: veinticinco minutos. Haga la cuenta." Tomás los oye desde la cama. No pregunta nada.
+10. Mediodía. Lucía y Pedro llegan juntos y se paran en lados opuestos de la cama. No se hablan. Pedro, como al pasar, mirando la ventana: "¿Cuánto aguanta un hombre de sesenta y cuatro con dos stents?" Lucía, sin mirarlo, saca la planilla: "Un kilo, un minuto, con la astilla: veinticinco minutos, en mayo. Haga la cuenta." Tomás los oye desde la cama. No pregunta nada.
 11. Se van. En la radio del pasillo, en un micro de efemérides, un locutor dice que un día como hoy, hace ochenta y un años, un submarino alemán se rindió en Mar del Plata. Tomás no le presta atención a la radio.
 12. **Gancho (imagen).** Tomás mira el vaso de plástico de Olaciregui en la mesa de luz, con el té frío hasta la mitad y el saquito adentro.
 
 ## Emoción
 - **Beats 1 y 2:** calidez y respeto: el lector ve a un hombre de noventa años elegir su perfil para decir la verdad. Carga: el té en la loza buena de cap-06 y cap-14.
 - **Beats 3 y 4:** escalofrío de relectura: las visitas de setenta y tres años eran otra cosa. Carga: "¿Se acuerda de algo, don Tomás?" (cap-14), el lago bajo (cap-21).
-- **Beats 6 y 7:** dolor contenido y una forma de valor que no se parece a la valentía: decir que no desde una cama. Carga: "No viste nada" de Anselmo (cap-00); el retroceso ante Brandt (cap-00); la cascada de cap-22, donde Lucía vio a un oficial joven tocar el casco en 1984.
+- **Beats 6 y 7:** dolor contenido y una forma de valor que no se parece a la valentía: decir que no desde una cama. Carga: "No viste nada" de Anselmo (cap-00); el retroceso ante Brandt (cap-00). (La cascada de cap-22 no se carga acá: protege la sorpresa de P-077 en cap-33.)
 - **Beat 10:** inquietud doble: el lector cree que Pedro está midiendo su propio sacrificio (PF-11); Tomás oye la cifra. El lector no tiene que leer qué hace Tomás con ella.
 - **Medios** (`estilo.md` 3.6): la acción desplazada (la mano que busca la gata); el objeto cargado (el vaso de plástico, el reloj que no se atrasa); la omisión (Tomás no piensa en voz alta la cuenta; mira el vaso).
 - **Subtexto:** Olaciregui viene a despedirse sin decirlo; Tomás lo despide sin decirlo. Lucía y Pedro se hablan por la planilla porque no pueden hablarse.
@@ -88,7 +88,7 @@ Ninguna nueva. Progreso:
 
 ## Pistas
 - **RV-07:** se revela.
-- **PF-11** (Pedro se sacrifica): se sostiene en su punto más visible hasta ahora: "¿Cuánto aguanta un hombre de sesenta y cinco con dos stents?" (vis. 3).
+- **PF-11** (Pedro se sacrifica): se sostiene en su punto más visible hasta ahora: "¿Cuánto aguanta un hombre de sesenta y cuatro con dos stents?" (vis. 3). Es el único canal del capítulo.
 - **Sacrificio de Tomás (no es revelación):** "La próxima vez no me voy" es la única siembra del capítulo (vis. 2: el lector la lee como valor de viejo, no como plan).
 - **RV-10** (1984): el año 1984 en la lista de bautismos (vis. 1).
 
@@ -103,7 +103,7 @@ El lector aprende que el té del primer domingo de mayo, durante setenta y tres 
 ## Exposición
 1. **NECESARIO:** las fechas de bautismo de la lista caen todas en primeros domingos de mayo; el visitante se sentaba de frente a la ladera. Vía: hallazgo (la lista en la tableta) y memoria en voz alta para la grabación.
 2. **NECESARIO:** a Anselmo lo mató la Custodia. Vía: conflicto (la frase de Olaciregui, que Tomás entiende sin que nadie la explique).
-3. **NECESARIO:** la regla de bolsillo: un kilo, un minuto, con la astilla, veinticinco minutos de ausencia. Vía: discusión (la pregunta de Pedro y la respuesta de Lucía con la planilla).
+3. **NECESARIO:** la regla de bolsillo: un kilo, un minuto, con la astilla, veinticinco minutos de ausencia (la cifra de mayo). Vía: discusión (la pregunta de Pedro y la respuesta de Lucía con la planilla).
 - TEXTURA: la neumonía; el feriado del 9 de julio en un hospital de pueblo; la radio de efemérides.
 
 ## Reglas del objeto en juego

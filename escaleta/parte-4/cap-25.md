@@ -23,9 +23,9 @@ Ahumadero de Facundo, Colonia Suiza (Bariloche); lunes 6 de julio de 2026, de la
 
 **Escena 1. El auto con el motor apagado.** Ventana del ahumadero y el patio de ripio, temprano.
 - Objetivo de Lucía: saber si puede usar a Dekker sin que Dekker la use a ella.
-- Conflicto: Dekker desertó el domingo con el protocolo de Pfister porque ella le escribió (cap-23); es un empleado de Wade, con dos teléfonos que Wade puede seguir, y la noche anterior no durmió; Lucía no sabe si es un desertor o un anzuelo. Él se disculpa demasiado y no quiere leerle nada en un patio.
+- Conflicto: Dekker desertó el domingo con el protocolo de Pfister porque ella le escribió (cap-23). El domingo a la noche Lucía le dio el lugar (un mensaje desde el teléfono de Gastón) con una condición: los dos teléfonos apagados desde que aterriza en Bariloche. Llega con uno prendido, el de la empresa ("por si me llaman, para que no sospechen"), que Wade puede seguir. Lucía no sabe si es un desertor o un anzuelo, y ahora tiene una prueba que sirve para las dos cosas. Él se disculpa demasiado y no quiere leerle nada en un patio.
 - Resultado: **no, y además**. Lucía no lo deja entrar; además Pedro avisó que llega con algo y quiere hablar a solas.
-- Decisión de Lucía: hace que Dekker saque las baterías de los dos teléfonos y espere en el auto, con el protocolo en las rodillas, hasta que ella decida. Costo: humilla a un hombre que se jugó por su mensaje, y lo sabe. Pregunta moral: lo necesita y no se lo dice; lo calla para protegerse.
+- Decisión de Lucía: les saca ella misma las baterías a los dos teléfonos y lo hace esperar en el auto, con el protocolo en las rodillas, hasta que ella decida. Costo: humilla a un hombre que se jugó por su mensaje, y lo sabe; y sabe que el teléfono estuvo prendido toda la noche en su patio. Pregunta moral: lo necesita y no se lo dice; lo calla para protegerse.
 
 **Escena 2. La cámara de frío.** Mediodía.
 - Objetivo de Lucía: el cuaderno. Objetivo que Pedro trae: decir el sobre antes de darlo.
@@ -41,8 +41,8 @@ Ahumadero de Facundo, Colonia Suiza (Bariloche); lunes 6 de julio de 2026, de la
 
 ## Beats
 1. **Apertura en imagen quieta.** Desde la ventana de la cocina del ahumadero, a las ocho: un auto alquilado con el motor apagado en el patio de ripio, escarcha en el parabrisas, y adentro un hombre con un cuaderno de tapa dura abierto sobre una carpeta gruesa, que no se mueve. Está ahí desde antes del alba.
-2. Lucía sale. Dekker se disculpa dos veces antes de decir buenos días. Desertó el domingo; trajo el protocolo entero, en alemán; reconoció a la operadora número 17 cuando leyó el mensaje de ella. No dice el nombre: "No se lo voy a leer en un estacionamiento." Lucía le pide los teléfonos, les saca las baterías ella misma y se los devuelve. "Espere acá."
-3. Gastón, con el mate, la mira volver a la cocina; Facundo pregunta "¿Y este?" "Que espere." Mensaje de Pedro desde el aeropuerto: llega al mediodía, trae algo de su padre, necesita hablar a solas antes.
+2. Lucía sale. Dekker se disculpa dos veces antes de decir buenos días. Desertó el domingo; trajo el protocolo entero, en alemán; reconoció a la operadora número 17 cuando leyó el mensaje de ella. No dice el nombre: "No se lo voy a leer en un estacionamiento." Lucía le pide los teléfonos; uno tiene la pantalla encendida. Él se disculpa una tercera vez. Ella les saca las baterías y se los devuelve. "Espere acá."
+3. Gastón, con el mate, la mira volver a la cocina; Facundo pregunta "¿Y este?" "Que espere." Suena el teléfono de Gastón: Pedro, desde el teléfono del remisero en el aeropuerto (el suyo está apagado desde Mar del Plata); llega al mediodía, trae algo de su padre, necesita hablar a solas antes.
 4. Pedro llega en un remís, gris, con la campera cerrada hasta arriba. No saluda a Gastón con la broma de siempre. Pide un lugar con puerta. Facundo señala la cámara de frío.
 5. La cámara: dos grados, truchas colgadas de ganchos, la mesa de acero, el ventilador. Pedro saca de adentro de la camisa un repasador de Rosa y lo deja sobre la mesa. No lo abre. "Antes de esto te tengo que decir una cosa." Lucía mira el repasador.
 6. El sobre, dicho como un parte: 1997, una orden de su jefe de entonces, un sobre cerrado, el Centro Atómico, un doctor que lo recibió en mano en la puerta de su oficina, le ofreció café, él no lo tomó, firmó una constancia de entrega, no preguntó. Qué había adentro no lo sabe; sabe, por lo que ella le contó en Villa La Angostura, lo que le pasó a Raúl Etchart esas semanas, y las fechas coinciden. El apellido del doctor: Kreimer. No pide perdón. Se queda parado del otro lado de la mesa.
@@ -75,7 +75,7 @@ Ninguna nueva. Progreso:
 - **P-069** (la llave de las plantas): la llave con la cinta verde, separada del llavero en el asiento del acompañante.
 
 ## Promesas que paga
-- **P-014** ("lo que no se mide dos veces no existe" es de Kreimer): en la cuenta, Lucía dice que la frase que ella usó en 2003 y desde entonces se la enseñó él.
+- **P-014** ("lo que no se mide dos veces no existe" es de Kreimer): en la cuenta, Lucía dice que la frase que ella repite desde la licenciatura se la enseñó él (sin el año: RV-08 queda en vis. 2).
 - **P-015** (Kreimer es el topo): la cuenta en voz alta.
 - **P-016** (quién filtró; pista falsa Gastón): "Le eché la culpa a Gastón." (Se termina de pagar en cap-26 con "Sabía que no eras vos".)
 - **P-018** (el sobre de 1997): Pedro lo dice, con el café y la constancia.
@@ -87,6 +87,7 @@ Ninguna nueva. Progreso:
 - **PF-02** (Gastón filtró): se desarma en voz de Lucía.
 - **RV-08** (2003): "Lo sabía en mayo" deja ver que Lucía es alguien que calla lo que sabe de su padre y de su maestro (vis. 2); no dice qué hizo en 2003.
 - **RV-06:** Dekker sabe quién es la número 17 y no lo dice (vis. 2): el lector espera el nombre.
+- **Wade (para cap-26 y cap-32):** el teléfono de la empresa prendido toda la noche en el patio del ahumadero (vis. 1): es el rastro que Hollis sigue en cap-26.
 - **PF-11:** nada nuevo (la guardia de cuatro pasa a cap-26; ver `decisiones/parte-4.md`).
 
 ## Revelación
@@ -101,7 +102,7 @@ Para el lector: Lucía lo sabía y lo dice; el doctor del sobre es Kreimer. No e
 ## Exposición
 1. **NECESARIO:** Pedro llevó en 1997 un sobre cerrado al Centro y se lo entregó en mano a Kreimer, firmando una constancia. Vía: confesión en conflicto (Pedro lo dice y no pide perdón).
 2. **NECESARIO:** los tres datos que señalan a Kreimer: H-41, la sesión de las 3:12 con el usuario de Lucía, el borrador que solo él leyó. Vía: discusión (Lucía los dice en voz alta, en el orden en que los ignoró).
-3. **NECESARIO:** Dekker desertó con el protocolo de Pfister porque ella le escribió. Vía: hallazgo (el auto, la carpeta, las baterías).
+3. **NECESARIO:** Dekker desertó con el protocolo de Pfister porque ella le escribió. Vía: hallazgo (el auto, la carpeta, el teléfono prendido, las baterías).
 - TEXTURA: la temperatura de la cámara en el termómetro de la puerta; el remís desde el aeropuerto.
 
 ## Reglas del objeto en juego
