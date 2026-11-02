@@ -23,6 +23,15 @@ Tono: thriller de conspiración con un objeto imposible en el centro, estructura
 
 ---
 
+## Especulación: el material de Jason Jorjani
+La novela usa la especulación de Jason Reza Jorjani como motor de la historia secreta: su lectura de Magenta 1933, de la tecnología que habría pasado del fascismo italiano a la Alemania nazi y de ahí a la posguerra (Paperclip, Sudamérica, la Antártida), y su tesis de que el ocultamiento de lo no humano es un problema geopolítico de Estados, no un rumor de aficionados. Se usa para atar los hechos reales de "Anclas reales" con los temas de ciencia ficción y ovnis en las costuras donde la historia documentada calla.
+
+Cómo se usa:
+- **En la historia secreta** (`biblia/historia-secreta.md`): las conjeturas de Jorjani que mejor encajan con los hechos se vuelven verdad dentro de la ficción (INVENCIÓN NUESTRA basada en su especulación), siempre colgadas de un hecho documentado.
+- **En boca de personajes y facciones**: la versión completa de su relato, con sus fuentes y su retórica, la sostienen personajes que creen en ella. Cada facción toma una parte distinta y se equivoca de una manera distinta.
+- **En los dossiers**: siempre como LEYENDA, atribuida a Jorjani o a quien él cite. Nunca el narrador la afirma como hecho histórico.
+- **Tono**: buena parte de esa tradición presenta a los nazis como depositarios de un saber superior. La novela toma la especulación y le da vuelta al sentido: el objeto no premió a nadie, grabó lo que hicieron. Las facciones que creen en el relato glorioso son las que el final desmiente.
+
 ## Herramientas narrativas (referencia Sanderson)
 
 - **Promesa → Progreso → Pago.** Toda promesa se hace temprano y se paga. Los giros tienen que ser sorpresivos e inevitables a la vez.

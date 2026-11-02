@@ -39,6 +39,7 @@ Antes de diseñar la trama. Los hechos reales generan trama: un bote de goma que
 7. `uritorco`: Capilla del Monte y el Cerro Uritorco; grupos contactados, historia del fenómeno (desde los años ochenta), la economía del turismo ovni, personajes y prácticas reales, cómo se radicaliza un grupo así.
 8. `leyendas`: Magenta 1933, tiempo perdido ("missing time") en la ufología, la mitología nazi-ovni (y por qué la novela la rechaza), los autores de esa tradición. Todo como LEYENDA, con quién lo sostiene.
 9. `patagonia-hoy`: Bariloche, Villa La Angostura, el Nahuel Huapi, rutas, clima por estación, distancias y tiempos de viaje, vida cotidiana; la Armada hoy y sus retirados; geriátricos en Mar del Plata.
+10. `jorjani`: la obra y la especulación de Jason Reza Jorjani sobre ovnis, Magenta 1933, la tecnología del Eje, Paperclip, Sudamérica y la Antártida, y la geopolítica del ocultamiento: libros, ensayos, conferencias y entrevistas, con cita exacta de dónde dice cada cosa. Para cada tesis: qué hechos documentados invoca, qué fuentes cita él (y si existen y dicen eso), qué es pura conjetura. Más las fuentes en las que se apoya o con las que dialoga (ufología italiana sobre Magenta, literatura sobre la tecnología nazi y la Antártida, divulgación de Paperclip), clasificadas igual. Biografía y contexto ideológico del autor, porque afecta la nota de tono.
 
 **Formato de cada archivo de investigación:**
 - HECHO (con fuente), LEYENDA (con quién la sostiene), CONTROVERSIA (versiones en conflicto).
@@ -47,7 +48,9 @@ Antes de diseñar la trama. Los hechos reales generan trama: un bote de goma que
 - Textura: lugares, objetos, vocabulario, sensaciones de época.
 - Riesgos: personas reales o descendientes a los que no se puede atribuir nada inventado.
 
-**Salida:** `investigacion/indice.md` (el orquestador lo arma con el oro narrativo de todos los temas). Commit.
+**Síntesis: puentes.** Con todos los temas listos, un investigador escribe `investigacion/puentes.md`: para cada hecho documentado de la novela, qué especulación (sobre todo de Jorjani) se le puede colgar, cómo une ese hecho con los temas de ciencia ficción y ovnis, y qué uso narrativo tiene (historia secreta, creencia de una facción, pista de epígrafe). Es la materia prima de la Capa 2 del diseño.
+
+**Salida:** `investigacion/indice.md` (el orquestador lo arma con el oro narrativo de todos los temas) y `investigacion/puentes.md`. Commit.
 
 ---
 
@@ -63,6 +66,8 @@ Por capas, de lo más grande a lo más chico. Cada capa se critica antes de pasa
 - La promesa al lector: qué tipo de experiencia es (lo que diría una buena contratapa).
 
 ### Capa 2: la historia secreta
+Se construye sobre `investigacion/puentes.md`: los hechos documentados son los postes y la especulación (Jorjani en primer lugar) es el alambre entre ellos. Ver "Especulación" en `biblia/layout.md`.
+
 `biblia/historia-secreta.md`: lo que **de verdad** pasó entre 1933 y el presente, en orden cronológico, sin importar cuándo ni si el lector se entera. Qué es el objeto y de dónde viene; quién lo tuvo; qué hicieron con él; qué grabó; qué pasó la noche de 1945 en la costa; qué vio Richter; qué decidió Perón y quién ejecutó; qué guardaron las facciones desde entonces. Es el iceberg. La novela es la punta, y la punta solo es creíble si el iceberg es sólido.
 
 ### Capa 3: el sistema
