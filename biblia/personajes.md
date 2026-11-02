@@ -53,16 +53,16 @@ En la prosa, a Zubiría se lo llama siempre por el apellido: "Aurelio" aparece s
 - **Herida.** Ayudó a que no le creyeran a su padre, y la frase con que se lo justificó ("lo que no se mide dos veces no existe") no es suya: se la enseñó Kreimer.
 - **Deseo.** En la superficie: terminar el catálogo del lote Huemul sin escándalo y ganar el concurso. En el fondo: saber si su padre tenía razón sin tener que admitir lo que ella hizo.
 - **Necesidad.** Pasar de medir a atestiguar. Aprender que lo que no se puede medir dos veces igual existe igual (R16) y que se mide de otra manera.
-- **Qué oculta.** 2003, a todos; a Pedro, hasta cap-29. A su madre, que leyó los cuadernos de Raúl en 2003 y entendió más de lo que dijo. A Kreimer, que en 2026 desconfía de él antes de saber por qué.
+- **Qué oculta.** 2003, a todos; a Pedro, hasta cap-29. A su madre, que leyó los cuadernos de Raúl en 2003 y entendió más de lo que dijo. A todos y a sí misma, desde cap-05, la cuenta que señala a Kreimer: la ve y elige no hacerla (ALTA-7); acusa a Gastón en su lugar. La dice en voz alta en cap-25.
 - **Qué cree al empezar.** "Una verdad sin prueba vale lo mismo que una mentira, y quien las confunde termina como papá."
 - **Qué cree al final.** Hay verdades que existen porque alguien las vio y se hizo cargo de haberlas visto. Medir sirve para que te crean; atestiguar es lo que te pide la verdad.
 - **Decisiones por Parte** (la pregunta moral, con su costo).
-  - Uno: no borra la cifra de S-114 ni la explica como contaminación; escribe el borrador que la expone. Costo: la filtración y el ridículo, como su padre.
-  - Dos: usa la astilla en ella misma, sin permiso de nadie, y sigue midiendo suspendida. Costo: el laboratorio, la protección del Centro y horas de su vida.
-  - Tres: entra a la galería y pregunta quién lo tocó, sabiendo que va a ver a su padre. Costo: siete horas, la casa de Tomás, y ver a su padre sobrio.
+  - Uno: no borra la cifra de S-114 ni la explica como contaminación; escribe el borrador que la expone. Costo: la filtración y el ridículo, como su padre. Y la decisión contraria, en la misma Parte: ve que solo Kreimer leyó el borrador y decide no hacer la cuenta; acusa a Gastón. Lealtad o complicidad, en ella.
+  - Dos: usa la astilla en ella misma, sin permiso de nadie, y sigue midiendo suspendida; filma el Geiger que cae a cero junto al cesio y decide no publicarlo cuando ve lo que queda en el video (cap-12, ALTA-2). Costo: el laboratorio, la protección del Centro y horas de su vida.
+  - Tres: es el foco de la ronda del solsticio y pregunta "quién te tocó" delante de veintitrés desconocidos (cap-19); entra a la galería y pide a su padre entero (cap-22). Costo: Julián, que murió por su pregunta; cinco horas; la casa de Tomás; ver a su padre sobrio.
   - Cuatro: después de leer "P. Freire", vuelve a dejar entrar a Pedro (cap-25) y le cuenta 2003 (cap-29). Costo: perdonar sin que le pidan perdón primero, y ser vista.
-  - Cinco: libera, empezando por su propia grabación de 2003. Costo: once días, la carrera, ser para siempre "la que vio".
-- **Gana:** la verdad sobre Raúl; los 211 nombres de Hanna Lewin; la amistad de Pedro; su madre. **Paga:** once días de ausencia (no se despide de Tomás ni acompaña la operación de Pedro); su carrera en la CNEA (rechaza volver con retractación); la exposición pública de 2003.
+  - Cinco: convoca a los peregrinos como testigos (cap-31); en la playa no deja que se hunda y arma el relevo (cap-33); en septiembre, contra la prohibición de la jueza, libera las grabaciones empezando por su propia de 2003 (cap-37). Costo: los que están en el agua porque ella los llamó; Tomás; once días; la carrera; una causa penal; ser para siempre "la que vio".
+- **Gana:** la verdad sobre Raúl; los 211 nombres de Hanna Lewin; la amistad de Pedro; su madre. **Paga:** once días de ausencia en septiembre; no se despide de Tomás (estaba ausente cuando murió); su carrera en la CNEA (rechaza volver con retractación); una imputación por la sesión; la exposición pública de 2003.
 - **Relación con Pedro.** Amistad entre dos personas heridas por la misma institución desde lados opuestos, sin romance (`decisiones.md`). Desconfianza (Uno-Dos), alianza (Dos-Tres), ruptura (Cuatro, el sobre), reconciliación (Cuatro, 2003), y la astilla en la playa (cap-38).
 
 ### Pedro Freire
@@ -74,15 +74,15 @@ En la prosa, a Zubiría se lo llama siempre por el apellido: "Aurelio" aparece s
 - **Herida.** La institución que le dio un nombre a su familia le pidió siempre que no mirara, y él obedeció mejor que su padre. Con Malena, la herida es otra: después de la muerte de Silvia se encerró, y su hija, que escribe sobre crímenes de la dictadura, lo ve como un militar más que cubre a los suyos. Tiene razón en una cosa que ella no sabe.
 - **Deseo.** Entender qué le pasó a su padre la noche de 1945 y que el viejo muera sabiendo que alguien le creyó.
 - **Necesidad.** Darse vuelta. Entender que la guardia se hace por las personas, no por los secretos.
-- **Qué oculta.** A Malena: 1984. A Lucía: el sobre de 1997, que recuerda vagamente y no conecta hasta cap-24. A sí mismo: que Olaciregui lo eligió en 1984 porque obedecía bien.
+- **Qué oculta.** A Malena: 1984 (Olaciregui se lo dice en la cara en cap-30; él se lo confiesa a ella en cap-36). A Lucía: el sobre de 1997, que recuerda vagamente y no conecta hasta cap-24. A sí mismo: que Olaciregui lo eligió en 1984 porque obedecía bien.
 - **Qué cree al empezar.** "La Armada nos dio todo: a mi padre un país, a mí un oficio. A quien te da el nombre no se lo traiciona. Alguien tiene que quedarse de guardia."
 - **Qué cree al final.** La lealtad a la institución es decirle la verdad, aunque sea contra ella. Su padre cumplió órdenes que no entendió; él entiende y decide.
 - **Decisiones por Parte.**
   - Uno: viaja a Bariloche con la caja de su padre contra el consejo de Olaciregui y de su cardiólogo. Costo: la primera mentira a su mentor, y el corazón.
   - Dos: pone la mano junto a la de Lucía para parar el auto en la caleta (cap-13). Costo: cinco horas en el frío con un corazón operado.
   - Tres: entra de noche al archivo de la Base (cap-18). Costo: la celda, el comunicado que lo llama inestable, la ficha con su propio nombre.
-  - Cuatro: le dice que no a Olaciregui en la orilla (cap-30) y rechaza el trato para Lucía. Costo: el mentor, los honores, la cuota del geriátrico que el mentor ofrecía pagar.
-  - Cinco: se queda afuera de la cadena, de guardia, y saca a los ausentes bajo las piedras; después declara (cap-36) y le cuenta 1984 a su hija. Costo: segundo infarto, uniforme, honores.
+  - Cuatro: descose el manual de su padre (cap-24); va a buscar a Valeria con la ficha de su padre (cap-28); le dice que no a Olaciregui en la orilla aunque Olaciregui lo amenaza con 1984 (cap-30). Costo: el mentor, los honores, la cuota del geriátrico que el mentor ofrecía pagar, y que 1984 se sepa.
+  - Cinco: rompe la promesa que le hizo a Malena y detiene el casco con la mano (cap-32); saca a su hija de abajo de las piedras (cap-34); da el parte verdadero; declara (cap-36) y le cuenta 1984 a su hija; en septiembre, de guardia en la puerta del galpón, mirando hacia adentro (cap-37). Costo: segundo infarto, uniforme, honores.
 - **Gana:** a su hija; la verdad de su padre; su voz frente a la Armada. **Paga:** un segundo infarto con daño permanente (no vuelve a navegar); la pérdida de los honores de retiro y del derecho a vestir el uniforme por sanción administrativa (mecanismo exacto, NO VERIFICADO: lo fija el dossier de cap-36); la amistad con Olaciregui; la exposición pública del sobre de 1997.
 
 ### Tomás Yáñez
@@ -99,9 +99,9 @@ En la prosa, a Zubiría se lo llama siempre por el apellido: "Aurelio" aparece s
 - **Decisiones por Parte** (POV menor: Uno, Dos, Tres, Cuatro).
   - Uno: escribe la carta a la física y no la manda. Costo: nada todavía; es la decisión que no toma.
   - Dos: le miente al visitante y manda la carta con el chofer del colectivo (cap-14). Costo: setenta y tres años de silencio comprado con miedo.
-  - Tres: lleva a Lucía a la boca de agua y monta guardia toda la noche (cap-21, cap-22). Costo: la casa.
-  - Cuatro: graba su testimonio y le dice que no a Olaciregui (cap-27). Costo: la protección que también eran esas visitas.
-  - Cinco: para su reloj y sostiene el techo (cap-34). Costo: la vida.
+  - Tres: deja la Chola con el vecino del bote, lleva a Lucía a la boca de agua y monta guardia toda la noche de espaldas a la cámara (cap-21, cap-22). Costo: la casa y la lancha.
+  - Cuatro: graba su testimonio y le dice que no a Olaciregui (cap-27); le pregunta a Lucía cuánto puede sostener un hombre de su edad. Costo: la protección que también eran esas visitas.
+  - Cinco: para su reloj, dice "Me acuerdo de todo" y sostiene el casco y las piedras de la ladera que caen sobre la playa, 41 minutos (cap-34). Costo: la vida (lo mata el frío del agua y el corazón; la ausencia era más larga). Su cuerpo se recupera y se entierra.
 - **Gana:** contar la verdad; quedarse cuando antes huyó; ver a su padre en la última ausencia (no se muestra; se infiere del registro). **Paga:** su casa, incendiada por la Custodia; su vida (es quien se sacrifica, `biblia/final.md`).
 
 ---
@@ -113,22 +113,23 @@ En la prosa, a Zubiría se lo llama siempre por el apellido: "Aurelio" aparece s
 - **Voz.** Frases sueltas, presente y pasado mezclados. Gallego de su madre, alemán que nunca aprendió, partes de servicio de memoria ("Sin novedad, señor"). Llama "meu fillo" a Pedro y a veces "cabo". Cuando está lúcido, habla poco y con exactitud de marinero.
 - **Manías.** Saluda a los enfermeros llevándose la mano a una gorra que no tiene. Cuenta con los dedos. Pide que le corran la silla para ver la puerta. Se calla si alguien le pone algo en la mano.
 - **La noche de 1945.** Ver `escaleta/prologo/cap-00.md` y HS-07. Detuvo el cajón en la rompiente con la mano, perdió 4 h 11 min, se quedó con una astilla, firmó el recibo del cuaderno "para su destrucción" y, el 18 de julio, un parte de vigía por un periscopio que no vio. Zubiría le devolvió el recibo: "Guárdelo usted. Para que se acuerde de lo que firmó." Lo guardó en su caja con la astilla en el pañuelo.
-- **Fragmentos.** Los anota Rosa en su cuaderno (`plan-general.md` §0.3; HS-17): recuerdos de su ausencia de 1945 y ecos que nunca vivió (R21). Son siembras; ninguno resuelve nada solo.
+- **Fragmentos.** Los anota Rosa en su cuaderno (`plan-general.md` §0.3; HS-17): recuerdos de su ausencia de 1945 (la muchacha, los nombres, la isla de las dunas, la palabra con chasquidos, "Nicht ansehen", "Lesen. Jemand soll lesen.") y un solo eco, a las 2:14 del 23 de julio (R21). Son siembras; ninguno resuelve nada solo: cada frase suya se vuelve legible después de que alguien hace algo (en cap-24, "Este no lo quemé" llega cuando Pedro ya tiene las hojas en la mano).
+- **El cuaderno.** El 18 de julio de 1945 Zubiría le dio el cuaderno de Dalldorf para quemarlo con los papeles del puesto; Javier quemó el hule y las hojas de un manual de señales, y cosió el cuaderno entre las tapas del manual (HS-07). Lo hizo por lo que vio en la ausencia y por un hombre que se lo dio como algo vivo y le dijo una frase que no entendió.
 - **Qué oculta.** Todo, y nada: la demencia lo deja decir sin saber qué dice. En sus ratos lúcidos, oculta que se dio vuelta.
 - **Gana:** que le crean en vida; su hijo vivo; los cien años con la familia. **Paga:** su secreto de ochenta años se vuelve público; casi pierde a Pedro.
 
 ### Malena Freire
-- **Datos.** 34 años (n. 1992). Periodista de investigación en *La Sonda* (medio digital ficticio, Buenos Aires); escribe sobre crímenes de la dictadura y archivos. Ahijada de Olaciregui. Escribe la nota del 19 de abril sobre el lote Huemul.
+- **Datos.** 34 años (n. 1992). Periodista de investigación en *La Sonda* (medio digital ficticio, Buenos Aires); escribe sobre crímenes de la dictadura y archivos. Ahijada de Olaciregui. Escribe la nota del 19 de abril sobre el lote Huemul: el dato se lo pasó su padrino, "por si te sirve para lo de la Base", y ella encontró la firma de Zubiría (M-1).
 - **Voz.** Rápida, frontal, humor ácido; cita fechas y números de expediente; le dice "Pedro" a su padre cuando está enojada y "pa" cuando no. Hace preguntas cerradas para que no le contesten con discursos.
 - **Manías.** Graba todo con el teléfono y lo anuncia ("te estoy grabando, eh"). Fotografía documentos con una regla al costado para la escala.
 - **Herida.** Su madre murió y su padre se encerró; ella cubrió los juicios por la Base Naval y nunca le preguntó qué hizo él, porque tenía miedo de la respuesta.
-- **Arco.** De ver a su padre como parte del silencio a publicar sus notas con su permiso. Encuentra los memos del FBI (Dos), descubre MARINO y fotografía a Olaciregui con Caroline (Tres), graba el testimonio de Tomás y publica (Cuatro), carga ausentes en el clímax y, en la caída, oye de su padre lo de 1984.
+- **Arco.** De ver a su padre como parte del silencio a publicar sus notas con su permiso. Encuentra los memos del FBI (Dos), descubre MARINO y fotografía a Olaciregui con Caroline (Tres), graba el testimonio de Tomás y publica (Cuatro), le hace prometer a su padre que no lo va a tocar (cap-31), toma su turno en el relevo y queda ausente con la mano encima a las 2:14 (Cinco) y, en la caída, oye de su padre lo de 1984 y filma la Lista.
 - **Gana:** el padre; la historia. **Paga:** el padrino preso; amenazas; protección de sus fuentes.
 
 ### Raúl Etchart (1948-2004)
-- **Datos.** Físico del CAB, espectrometrista. En 1997 Kreimer le pidió que midiera "unas muestras viejas" del lote Huemul sin decirle por qué; tocó la astilla H-9 y empezó a perder horas, sobrio las primeras noches. Lo anotó todo y lo contó. En 1997 comparó en Constituyentes y anotó "el triple" (su intuición del campo, R8; HS-16). Le encontraron botellas en el laboratorio, un informe lo declaró "no confiable", lo pasaron a un cargo menor. Bebía, sí, cada vez más, después. Apeló; su hija declaró en contra; murió de un ACV en 2004.
+- **Datos.** Físico del CAB, espectrometrista. En 1997 Kreimer le pidió que midiera "unas muestras viejas" del lote Huemul sin decirle por qué; tocó la astilla H-9 y empezó a perder horas, sobrio las primeras noches. Lo anotó todo y lo contó. En 1997 comparó en Constituyentes y anotó "la mitad" (su intuición del campo, R8; HS-16). Le encontraron botellas en el laboratorio, un informe lo declaró "no confiable", lo pasaron a un cargo menor. Bebía, sí, cada vez más, después. Apeló; su hija declaró en contra; murió de un ACV en 2004.
 - **Voz** (en sus cuadernos y en la cascada). Letra apretada, abreviaturas propias, la hora en cada línea; preguntas a sí mismo entre signos de exclamación. Le escribe a Lucía en los márgenes, sin dirigírselo: "L. diría que falta el blanco."
-- **Qué deja.** Los cuadernos (robados en cap-12, recuperados en cap-24), el cronómetro de bolsillo que usa Lucía, una nota que le da a Lucía la hipótesis del campo en cap-10.
+- **Qué deja.** Los cuadernos (robados en cap-12, recuperados en cap-26), el cronómetro de bolsillo que usa Lucía, una nota que le da a Lucía la hipótesis del campo en cap-10.
 
 ### Susana Lombardi de Etchart
 - **Datos.** 74 años (n. 1952). Maestra jubilada, Bariloche. Viuda de Raúl. Guarda sus cosas en el garaje. Siempre lo defendió. Le roban los cuadernos en la Parte Dos (cap-12).
@@ -149,12 +150,12 @@ En la prosa, a Zubiría se lo llama siempre por el apellido: "Aurelio" aparece s
 - **Manías.** Escribe con birome verde para Javier y azul para todo lo demás. Pone la fecha, la hora y "dijo" antes de cada frase.
 
 ### Gastón Quiroga
-- **Datos.** 47 años. Geofísico; mide magnetismo desde un grupo inventado del CAB, con una estación magnética portátil propia y un amigo en el observatorio de Hermanus (Sudáfrica). Amigo de Lucía desde el Balseiro. Casado con Facundo Tello. Es quien le enseña la Anomalía (deriva, profundización, dos lóbulos, la isolínea "de treinta y dos mil"). Lucía sospecha de él por error en la Parte Uno y Dos (pista falsa de la filtración, P-016).
+- **Datos.** 47 años. Geofísico; mide magnetismo desde un grupo inventado del CAB, con una estación magnética portátil propia y un amigo en el observatorio de Hermanus (Sudáfrica). Amigo de Lucía desde el Balseiro. Casado con Facundo Tello. Es quien le enseña la Anomalía (deriva, profundización, dos lóbulos, la isolínea "de treinta y dos mil"). Lucía lo acusa en la Parte Uno y Dos (pista falsa de la filtración, P-016) con un hecho a mano: él tuvo el borrador abierto en la computadora compartida del grupo esa semana; ella sabe que la cuenta da otro nombre.
 - **Voz.** Humor conspirativo en broma ("se corre al oeste como los porteños en enero"). Explica con las manos y con servilletas. Se ofende en serio una sola vez en el libro, cuando Lucía lo acusa.
 - **Manías.** Lleva un magnetómetro de mano en la guantera "por si acaso". Mira el pronóstico geomagnético como otros el del tiempo.
 
 ### Facundo Tello
-- **Datos.** Cerca de cincuenta años. Cocinero, dueño de un ahumadero en Colonia Suiza que sirve de refugio en las Partes Dos a Cuatro. Marido de Gastón. En la caída cocina para trescientos en el gimnasio de Villa La Angostura.
+- **Datos.** Cerca de cincuenta años. Cocinero, dueño de un ahumadero en Colonia Suiza que sirve de refugio en las Partes Dos a Cuatro. Marido de Gastón. En la caída cocina para doscientos en la vereda del galpón de Prefectura, la noche de la sesión.
 - **Voz.** Pocas palabras, todas de cocina; ordena a los demás como en una cocina ("vos, pelá"). El humor de la casa es suyo.
 
 Owen Dekker (sección 4, Wade Meridian) es aliado desde cap-25.
@@ -163,17 +164,17 @@ Owen Dekker (sección 4, Wade Meridian) es aliado desde cap-25.
 - **Datos.** 26 años. Ex enfermera de Rosario. Entró a la Comunidad del Umbral con su hermano Julián después de la muerte de su madre, en 2024. Quiere hablar con los muertos.
 - **Voz.** Clínica cuando tiene miedo (signos vitales, horarios, dosis); tierna con su hermano, cortante con Funes. Le dice "doctora" a Lucía hasta que Lucía le pide que no.
 - **Manías.** Toma el pulso sin pensarlo a quien tiene cerca. Lleva una manta térmica doblada en la mochila.
-- **Arco.** Escribe a Lucía (cap-15) porque teme por Julián; Julián muere; ella rompe con Ismael por no haberlo denunciado y se vuelve aliada; es la primera mano de la cadena por decisión propia; cuida a Lucía en sus once días de ausencia; organiza la Lista. Pasa del consuelo al testimonio.
+- **Arco.** Escribe a Lucía (cap-15) porque teme por Julián; Julián muere; ella rompe con Ismael por no haberlo denunciado y se vuelve aliada; da el suero y cuida a los ausentes en el relevo, toma su turno y Funes la agarra al soltar; cuida a Lucía en sus once días de ausencia; organiza la Lista. Pasa del consuelo al testimonio.
 - **Gana:** un sentido para la muerte de su hermano. **Paga:** la esperanza de hablar con él.
 
 ### Julián Acosta
-- **Datos.** 20 años. Hermano de Nadia. Roba la piedra después de la ronda del solsticio, sube solo por la ladera de afuera del complejo con el cerro cerrado por riesgo de incendio, pide "todo" con la piedra en el puño y muere de frío en la cumbre en tres días (R11, R17). Antes de la ronda ya había tocado la piedra solo, de noche, y vio a una muchacha rapada que decía nombres: eso le cuenta a Nadia (`sistema.md`, ajuste a cap-19).
+- **Datos.** 20 años. Hermano de Nadia. Roba la piedra después de la ronda del solsticio, sube solo por la ladera de afuera del complejo con el cerro cerrado por riesgo de incendio, pide "todo" con la piedra en el puño y muere de frío en la cumbre en horas; lo encuentran los bomberos al tercer día (R11, R17). Antes de la ronda ya había tocado la piedra solo, de noche, y vio a una muchacha rapada que decía nombres: eso le cuenta a Nadia (`sistema.md`, ajuste a cap-19).
 - **Voz.** Entusiasta, con el vocabulario del grupo dicho en serio ("subir", "pedir permiso", "los Hermanos"). Le dice "Nadi" a su hermana.
 
 ### Abigail Boois
-- **Datos.** 44 años. Geofísica del Servicio Geológico de Namibia, nama, de Keetmanshoop. Su tatarabuela llevó a Shark Island en 1906 la piedra que "recuerda" (HS-02). Su familia la guarda. Tiene magnetómetro propio. Solo aparece en el epílogo: en Lüderitz el 23 de julio de 2026 y en Mar del Plata el 2 de marzo de 2027.
+- **Datos.** 44 años. Geofísica del Servicio Geológico de Namibia, nama, de Keetmanshoop. Su familia guarda el nombre de una mujer que en 1906 sacaron de Shark Island para servir en la casa de un oficial alemán de Lüderitzbucht y que volvió a la isla a morir (HS-02); tienen el nombre y no la cara. Llega al libro por su oficio: la nota técnica de Gastón sobre la caída de las 2:14 la lleva a los testimonios de la playa. Solo aparece en el epílogo: en Keetmanshoop en noviembre de 2026 y en Mar del Plata el 2 de marzo de 2027.
 - **Voz.** Inglés formal de científica, afrikáans con su abuela, nama para los nombres; habla despacio y espera la traducción. Dice "my grandmother says" antes de lo que ella misma cree.
-- **Qué trae.** La palabra con chasquidos que Javier dijo en abril es el nombre de su tatarabuela. Una astilla negra en la mano.
+- **Qué trae.** La palabra con chasquidos que Javier dijo en abril es el nombre de esa mujer. Una pregunta: si alguien puede verle la cara.
 
 ---
 
@@ -187,62 +188,62 @@ Las organizaciones, sus objetivos, métodos y la cronología fuera de página es
 - **Manías.** Llega puntual y con un regalo chico. Se saca los guantes para dar la mano y se los vuelve a poner. Pide té, nunca café.
 - **Qué cree.** Que el objeto es "una bomba que no hay que tocar ni regalar" y que el secreto protege a la Patria; en 1984 decidió que lo que vio de Zubiría también era la Patria. Que un testigo que habla de a uno se administra.
 - **Qué oculta.** A Pedro: 1984, el sobre, la ficha "no apto por exceso de escrúpulo". A sí mismo: que lo eligió por obediente.
-- **Arco.** Guardián seguro (Uno y Dos) → negociador (Tres: el trato con Wade, que piensa traicionar) → cercado (Cuatro) → en el clímax entra en la cadena al ponerle la mano en el hombro a Lucía para arrancarla, ve lo que la Custodia hizo y ordena parar; ya no lo escuchan. En la caída calla ante el juez: el hombre que predicó el silencio lo guarda cuando ya no protege nada.
-- **Gana:** ver lo que defendió. **Paga:** la cárcel; su silencio ya no sirve para nada.
+- **Arco.** Guardián seguro (Uno y Dos; le pasa a Malena el dato del lote y le sale mal; filtra la cifra y reconoce "Hice ruido") → negociador (Tres: el trato con Wade, que piensa traicionar) → cercado (Cuatro: el reconocimiento judicial le pone fecha; en la orilla, cuando Pedro dice que no, lo amenaza con 1984) → en el clímax ofrece la salida y, a las 02:05, le agarra la muñeca a Ismael para cortar el relevo y entra en su ausencia (R9): ve, por primera vez, a Hanna, lo que la Custodia guardó setenta y tres años sin mirar. Vuelve a las 02:40, se sienta en las piedras y no da ninguna orden. En la caída calla ante la jueza: el hombre que predicó el silencio lo guarda cuando ya no protege nada.
+- **Gana:** ver, por fin, lo que defendió. **Paga:** la cárcel; su silencio ya no sirve para nada.
 
 ### Néstor Ibarra
 - **Datos.** Suboficial mayor (R), 62 años. Artificiero. Hombre de procedimientos, sin ideas propias. No hizo el bautismo: lo tiene pendiente desde hace años y lo pospone (HS §3).
 - **Voz.** Lenguaje de parte ("se procedió", "el masculino", "el elemento"). Pocas palabras. Dice "afirmativo" sin ironía.
 - **Manías.** Usa guantes de cuero siempre, también adentro. Revisa dos veces que la puerta quedó cerrada.
 - **Qué cree.** Que cumplir es una forma de inocencia.
-- **Arco.** Sombra (Uno) → en cap-10 le agarra la muñeca desnuda a Lucía para quitarle la astilla, entra en su ausencia, ve lo mismo que ella y desde entonces le tiene terror al objeto y nunca más lo toca (P-027) → allana, sigue, incendia la casa de Tomás (Tres) → custodia la extracción (Cuatro) → en el clímax queda fuera de la cadena porque se niega a tocar, ve a su jefe inmóvil y aplica el procedimiento de clausura (Cinco). Es Javier sin la noche de 1945: el que cumplió sin darse vuelta. Preso.
+- **Arco.** Sombra (Uno) → en cap-10 le agarra la muñeca desnuda a Lucía para quitarle la astilla, entra en su ausencia, ve lo mismo que ella y desde entonces le tiene terror al objeto y nunca más lo toca (P-027) → allana, sigue, incendia la casa de Tomás para quemar la lancha que conoce la boca de agua (Tres) → custodia la extracción y arma en el túnel las tres cargas del croquis (Cuatro) → en el clímax queda fuera de la cadena porque se niega a tocar, ve a su jefe inmóvil y aplica el procedimiento de clausura al pie de la letra: "con lo que haya adentro" es tapar el casco donde está, con la ladera, y elige no ver a la gente de la playa (Cinco). Es Javier sin la noche de 1945: el que cumplió sin darse vuelta. Preso.
 
 ### Valeria Medina
 - **Datos.** Teniente de navío, 33 años, en actividad. Analista de inteligencia digital: teléfonos, cámaras, cuentas. Candidata a custodio desde 2024, sin bautismo. Cree en la institución como Pedro a su edad.
 - **Voz.** Neutra, rápida, en siglas; tutea a todos menos a Olaciregui. Cuando duda, pregunta por el procedimiento.
 - **Manías.** Dos teléfonos; uno siempre boca abajo. Toma notas en papel cuadriculado "porque el papel no se hackea".
-- **Arco.** Rastrea a Pedro (Dos, fuera de escena) → lo detiene en el archivo y ve en la lista su nombre (cap-18) → duda y le avisa que "van a mover lo de Última Esperanza" (cap-20) → deserta cuando lee la orden de clausura "con lo que haya adentro" y le pasa el plan de extracción y el procedimiento (cap-28) → carga ausentes en el clímax → en la caída entrega el archivo de la Custodia al juzgado federal. Espejo joven de Pedro.
+- **Arco.** Rastrea a Pedro (Dos, fuera de escena) → lo detiene en el archivo, ve en la lista su nombre y no le revisa el teléfono, a propósito (cap-18) → duda y le avisa que "van a mover lo de Última Esperanza" (cap-20) → leyó la orden de clausura "con lo que haya adentro"; Pedro la va a buscar con la ficha de su padre y ella deserta: le pasa el plan de extracción y el procedimiento (cap-28) → carga ausentes en el clímax → en la caída entrega el archivo de la Custodia al juzgado federal. Espejo joven de Pedro.
 
 ### Osvaldo Kreimer
-- **Datos.** 71 años (n. 1955). Físico; trabajó joven en el proyecto secreto de Pilcaniyeu (PU-84). Jubilado del CAB, conserva oficina y firma como asesor; dirigió la tesis de licenciatura y el doctorado de Lucía. Amigo íntimo de Raúl. Topo de la Custodia en el Centro desde 1995 (HS-16). Viudo, sin hijos; Lucía es la hija que no tuvo. Casa en Dina Huapi. Cáncer de páncreas que no le contó a nadie. Muere el 30 de julio de 2026, después de confesar.
+- **Datos.** 71 años (n. 1955). Físico; trabajó joven en el proyecto secreto de Pilcaniyeu (PU-84). Jubilado del CAB, conserva oficina y firma como asesor; dirigió la tesis de licenciatura y el doctorado de Lucía. Amigo íntimo de Raúl. Topo de la Custodia en el Centro desde 1995 (HS-16). Viudo, sin hijos; Lucía es la hija que no tuvo. Casa en Dina Huapi. Cáncer de páncreas que no le contó a nadie. Muere el 30 de julio de 2026, después de declarar ante la jueza.
 - **Voz.** Didáctico y afectuoso; dice "querida" y "mirá" y cuenta anécdotas de físicos viejos (Oklo, el ozono que imitó a un meteorito) para enseñar sin que parezca. Usa "nosotros" cuando habla del Centro.
 - **Manías.** Limpia los anteojos cuando le preguntan algo difícil. Llega siempre con facturas.
-- **Qué oculta.** Todo lo de 1995-2004; que en 1997 expuso a su amigo sin avisarle; que desde abril tiene la caja H-41 en su estudio y no se la entregó a la Custodia; que la sesión de las 3:12 en el espectrómetro fue suya.
-- **Arco.** Mentor protector (Uno a Tres) → topo confeso (cap-24: le da a Lucía veinte minutos y la bitácora) → en el clímax es la lapicera de la oferta de Olaciregui (debe firmar la retractación del informe de 1997) y en lugar de firmar le toma la mano a Ismael por decisión propia → muere días después.
-- **Gana:** confesar. **Paga:** muere sin el perdón de Lucía en palabras.
+- **Qué oculta.** Todo lo de 1995-2004; que en 1997 expuso a su amigo sin avisarle; que desde abril tiene la caja H-41 en su estudio y no se la entregó a la Custodia; que la sesión de las 3:12 en el espectrómetro fue suya; que le mintió a Olaciregui sobre los cuadernos de Raúl ("los de un borracho") para guardarse la intuición del campo. Por qué filtró: cree que el ridículo la protege, que a los que ya nadie cree no se los toca (M-4).
+- **Arco.** Mentor protector (Uno a Tres; Lucía sabe desde cap-05 y calla) → topo descubierto que no se explica (cap-26: Lucía le pone el cronómetro de Raúl sobre el escritorio; él llama a Olaciregui y le da veinte minutos) → custodiado por Olaciregui → en el clímax es la lapicera de la oferta de Olaciregui (debe firmar la retractación del informe de 1997) y en lugar de firmar se mete al agua con el traje y toma un turno → declara y muere días después.
+- **Gana:** dejar de firmar; declarar. **Paga:** muere sin el perdón de Lucía en palabras.
 
 ### Caroline Pfister Wade
 - **Datos.** 58 años (n. 1968). Presidenta ejecutiva de Wade Meridian Systems (Huntsville, Alabama) y de la Fundación Pfister para la Ciencia. Nieta de Konrad Pfister por su madre; hija del fundador de la empresa. Conoció a su abuelo: tenía 21 cuando murió. Educada, ejecutiva, sin brillo propio; heredó la empresa y una leyenda familiar que nunca leyó entera.
 - **Voz.** Inglés corporativo y castellano de escuela, cortés; dice "we" por la empresa y "my grandfather" sin nombre. Convierte todo en una oferta con cifra.
 - **Manías.** Guantes de cuero fino, siempre (no lo sabe, pero la salvan hasta que se los saca). Agua sin gas a temperatura ambiente.
 - **Qué cree.** Que el objeto es tecnología del Eje (inercia, blindaje), operable con instrumentos y guantes, y que "las grabaciones" son folclore argentino; en privado teme lo que dicen los protocolos.
-- **Arco.** Llega pulida (Dos) → intenta comprar la piedra del Umbral y a Pedro; pacta con Olaciregui (Tres) → pierde a Dekker y descubre que el pacto era falso (Cuatro) → toca el núcleo en el clímax para "tomarlo" y ve a su abuelo eligiendo prisioneros por los ojos de Hanna (R14) → en la caída lee en una audiencia del Senado de EE.UU. una declaración escrita por abogados; la empresa pierde contratos. No se redime.
+- **Arco.** Llega pulida (Dos; reta por escrito a Hollis por el choque de la caleta) → intenta comprar la piedra del Umbral y a Pedro; pacta con Olaciregui (Tres) → pierde a Dekker y descubre que el pacto era falso (Cuatro) → en la playa ofrece y dice lo que pasa si se hunde ("my people" lo recuperan); se saca el guante y toca el núcleo para "tomarlo" hablando de "my grandfather's work", y lo ve eligiendo prisioneros por los ojos de Hanna (R3, R14) → en la caída lee en una audiencia del Senado de EE.UU. una declaración escrita por abogados; la empresa pierde contratos. No se redime.
 - **Gana:** nada que quiera. **Paga:** la empresa y el apellido.
 
 ### Glenn Hollis
 - **Datos.** 49 años. Ex Ejército de EE.UU., contratista de seguridad de Wade Meridian. Práctico, violento, aburrido.
 - **Voz.** Monosílabos; llama "the package" al objeto y "the lady" a Caroline; castellano de manual militar.
 - **Manías.** Mastica chicle de nicotina. Estaciona siempre de culata.
-- **Arco.** Pregunta por Inalco en Villa La Angostura (Uno) → embiste el auto en la caleta (Dos) → acosa al Umbral (Tres) → helicóptero y lanchas (Cuatro) → ataca la barcaza, entra en la cadena al agarrar a un peregrino, se queda quieto por primera vez → intenta salir por el paso Samoré el 24 de julio, lo encuentra cerrado por la nevada (HECHO la fecha, `patagonia-hoy.md`) y lo detienen; deportado.
+- **Arco.** Pregunta por Inalco en Villa La Angostura (Uno) → les cierra el paso en la barranca de la caleta y el auto se va de la huella (Dos) → acosa al Umbral (Tres) → helicóptero y lanchas (Cuatro) → ataca la barcaza y corta a tiros el cable del malacate; entra en la cadena al agarrar a un peregrino en el instante en que suelta, se queda quieto por primera vez → intenta salir por el paso Samoré el 24 de julio, lo encuentra cerrado por la nevada (HECHO la fecha, `patagonia-hoy.md`) y lo detienen; deportado.
 
 ### Owen Dekker
 - **Datos.** 39 años. Físico de Wade Meridian; lee alemán; el único que leyó entero el protocolo de Pfister.
 - **Voz.** Pregunta antes de afirmar; se disculpa demasiado; cuando entiende algo, se queda callado y escribe.
 - **Manías.** Anota en un cuaderno de tapa dura con lapicera de tinta. Traduce en voz alta, palabra por palabra, antes de decir la frase entera.
-- **Arco.** Espejo de Lucía. Entiende que los "operadores" numerados eran prisioneros, que la Nr. 17 era una chica de diecinueve años y que su fundación lleva el nombre de quien la hizo fusilar. Deserta con el protocolo (cap-25) y traduce la bitácora con Lucía (cap-26). Carga ausentes en el clímax. Testifica en EE.UU.
+- **Arco.** Espejo de Lucía. Entiende que los "operadores" numerados eran prisioneros, que la Nr. 17 era una chica de diecinueve años y que su fundación lleva el nombre de quien la hizo fusilar. Lucía lo vio de lejos en el CAB (cap-13) y el 2 de julio le escribe: "Su protocolo tiene una operadora número 17. Yo la vi." Él la reconoce en el protocolo, deserta con él el 5 (cap-25) y traduce la bitácora con Lucía (cap-26). Carga ausentes en el clímax. Testifica en EE.UU.
 
 ### Ismael Cejas
 - **Datos.** 63 años (n. 1963). Ex profesor de física de secundaria en Cosquín. Fundó la Comunidad del Umbral en 1991 alrededor de la astilla que su abuelo, albañil de la obra de Huemul, se llevó en 1950 "porque estaba tibia" (HS-15). Se dice heredero de un maestro contactista de los ochenta, sin nombrarlo (`uritorco.md`, Notas 3).
 - **Voz.** Suave, culto a medias, sincero; mezcla física de manual con el vocabulario del grupo ("la frecuencia del Umbral", "los Hermanos Mayores"). Habla en plural. Cuando miente, se vuelve más dulce.
 - **Manías.** Túnica clara en las vigilias y campera de jean el resto del tiempo. Toca la piedra con dos dedos, nunca con la palma (sin saberlo, cobra menos).
 - **Qué cree.** Que el tiempo perdido es ascensión y que la piedra trae a los Hermanos Mayores; que los nazis robaron la nave y la Argentina la escondió.
-- **Arco.** La filtración de Lucía le confirma treinta años de fe (Uno) → anuncia la vigilia (Dos) → la ronda; no denuncia la desaparición de Julián para no perder el cerro; predica que ascendió; deja crecer a Funes (Tres) → la caravana del Descenso (Cuatro) → convencido por Nadia y Lucía, lleva a su gente como testigos y no como fieles; en la cadena ve muertos, no ángeles (Cinco) → disuelve la Comunidad en la Lista. Gana la verdad; paga la fe.
+- **Arco.** La filtración de Lucía le confirma treinta años de fe (Uno) → anuncia la vigilia (Dos) → la ronda; no denuncia la desaparición de Julián para no perder el cerro; predica que ascendió; deja crecer a Funes (Tres) → la caravana del Descenso (Cuatro) → Lucía lo convence de llevar a su gente como testigos y no como fieles (cap-31); en su turno ve muertos, no ángeles, y Olaciregui le agarra la muñeca al soltar (Cinco) → disuelve la Comunidad en la Lista. Gana la verdad; paga la fe.
 
 ### Sergio Funes
 - **Datos.** 41 años. Ex gendarme exonerado por una causa que no llegó a juicio. Jefe de la "guardia" del Umbral.
 - **Voz.** Órdenes cortas, jerga de fuerza ("el perímetro", "la columna"); a Ismael le dice "maestro" con ironía que solo oye el lector.
 - **Manías.** Una mochila que no suelta nunca. Cuenta a la gente con el dedo.
-- **Arco.** Lleva un arma a la ronda (Tres) → toma la piedra después de la muerte de Julián y arma la guardia → arma la columna de la caravana (Cuatro) → embosca a los custodios en el camino; en el clímax agarra a Nadia para sacarla de la cadena y entra en ella. Detenido; no se redime; queda aturdido.
+- **Arco.** Lleva un arma a la ronda (Tres) → toma la piedra después de la muerte de Julián y arma la guardia → arma la columna de la caravana (Cuatro) → embosca a los custodios en el camino; en el clímax agarra a Nadia del brazo en el instante en que ella suelta, para sacarla, y entra en su ausencia. Detenido; no se redime; queda aturdido.
 
 ### Hugo Iriarte
 - **Datos.** 71 años. Dueño de un museo casero de submarinos y leyendas nazis en Necochea; consultor de un programa de cable sobre Hitler en la Patagonia. Cómico, entusiasta, equivocado. Vehículo de la pista falsa de Hitler y del U-977 (P-020, P-023).
@@ -255,14 +256,14 @@ Las organizaciones, sus objetivos, métodos y la cronología fuera de página es
 ## 5. Personajes del pasado (ficticios)
 
 ### Aurelio Zubiría (1905-1979)
-- **Datos.** Capitán de corbeta de Informaciones Navales en 1944-1945 (sello "S.I.N."). Recibe el cajón, a Vogel y a Brandt en Caleta de los Loros; alimenta como MARINO la pista de Hitler; presta el objeto a Huemul por la puerta de Vogel; lo saca antes de la comisión; lo entierra en 1952 y mata a los alemanes; hace matar a Anselmo Yáñez en 1953; funda la Custodia (HS-07 a HS-13). Guarda el cuaderno de Dalldorf en la caja H-41 como seguro contra sus propios jefes. Bautismo en 1949.
+- **Datos.** Capitán de corbeta de Informaciones Navales en 1944-1945 (sello "S.I.N."). Recibe el cajón, a Vogel y a Brandt en Caleta de los Loros; alimenta como MARINO la pista de Hitler; presta el objeto a Huemul por la puerta de Vogel; lo saca antes de la comisión; lo entierra en 1952 y mata a los alemanes; hace matar a Anselmo Yáñez en 1953; funda la Custodia (HS-07 a HS-13). Manda quemar el cuaderno de Dalldorf (condición de Vogel) por la mano del marinero que firmó como testigo, y ve la ceniza; guarda en la caja H-41 la declaración de Dalldorf y copias de MARINO, su seguro contra sus propios jefes. En 1970 hace revisar la caja de Javier. Bautismo en 1949.
 - **Voz** (en papeles y en la cascada). Cortés, sin apuro, en usted; traduce en voz alta lo que conviene; frases que se vuelven doctrina ("Usted no vio nada", "Usted estaba de guardia", "El General quiere que esto no haya existido nunca").
 
 ### Konrad Pfister (1908-1989)
 - **Datos.** Físico afiliado a las SS, ambicioso y mediano. Funda en 1943 el Prüfgruppe Z en una galería del complejo Riese; usa prisioneros numerados como "operadores"; dicta "Nicht ansehen". En 1945 se entrega a los estadounidenses con los protocolos; Paperclip lo lleva a Wright Field y a Huntsville; muere celebrado como pionero espacial. En 1951 escribe el memo sobre Huemul (HS-14). Nunca tocó el objeto: está grabado solo por los ojos de sus prisioneros. Visto siempre por sus propias palabras y por las grabaciones: un funcionario, nunca un genio.
 
 ### Ewald Vogel (1901-1952)
-- **Datos.** SS-Sturmbannführer, oficial de seguridad del Prüfgruppe Z: elige a los operadores, firma los traslados, manda los fusilamientos del 9 de febrero de 1945. Nacido en Lüderitzbucht, hijo de un oficial de la Schutztruppe; de niño vio desde la casa la isla de los prisioneros (HS-02). Toca el objeto una vez en 1944 y queda grabado con su infancia. Huye al sur con la prueba de sus crímenes y la vende como arma (HS-05). Inventa la cortina: "Wer einen Mann sucht, sucht keine Kiste." Asesinado en la galería en 1952.
+- **Datos.** SS-Sturmbannführer, oficial de seguridad del Prüfgruppe Z: elige a los operadores, firma los traslados, manda los fusilamientos del 9 de febrero de 1945. Nacido en Lüderitzbucht, hijo de un oficial de la Schutztruppe; de niño vio desde la casa la isla de los prisioneros (HS-02). Toca el objeto una vez en 1944 y queda grabado con su infancia: la mujer nama que lo crió, su nombre y su cara (HS-02). Exige que el cuaderno de Dalldorf se destruya. Huye al sur con la prueba de sus crímenes y la vende como arma (HS-05). Inventa la cortina: "Wer einen Mann sucht, sucht keine Kiste." Asesinado en la galería en 1952.
 - **Voz.** Castellano de diccionario; reclama comprobantes; en alemán, órdenes cortas y quejas. Un funcionario asustado, nunca admirable.
 
 ### Werner Brandt (1926-1952)
@@ -270,11 +271,11 @@ Las organizaciones, sus objetivos, métodos y la cronología fuera de página es
 - **Voz.** En 1945, señas y un cigarrillo pedido con dos dedos; en 1952, castellano de galpón y un pueblo con mar del que le habla a Tomás.
 
 ### Ulrich Dalldorf
-- **Datos.** Obersteuermann (navegante) del U-530. Lleva el diario de guerra desde junio de 1945 porque el comandante dejó de escribirlo; anota horas perdidas, lo que se vio, lo que dijo el Doktor antes de saltar, Adler. Entrega el cuaderno a Zubiría en la playa esperando que alguien lo lea. Entre los nueve interrogados en Mar del Plata; menciona una "carga" y Zubiría saca esa hoja (HS-07). Autor de los epígrafes de la Parte Cuatro.
+- **Datos.** Obersteuermann (navegante) del U-530. Lleva el diario de guerra desde junio de 1945 porque el comandante dejó de escribirlo; anota horas perdidas, lo que se vio, lo que dijo el Doktor antes de saltar, Adler. Entrega el cuaderno a Zubiría en la playa esperando que alguien lo lea, y le dice a Javier, el único que le sostiene la mirada, "Lesen. Jemand soll lesen." Entre los nueve interrogados en Mar del Plata; menciona una "carga" y Zubiría saca esa hoja (HS-07). Autor de los epígrafes de la Parte Cuatro.
 - **Voz.** Asientos de navegante: hora, posición, viento, y una frase personal al final, cada vez más larga.
 
 ### Emil Adler
-- **Datos.** Maquinista del U-530. En la tormenta frente al sur de Brasil se tira sobre el cajón suelto y lo sostiene solo; queda ausente día y medio y muere sin volver. Lo entregan al mar. Es el modelo del sacrificio (R11, R17).
+- **Datos.** Maquinista del U-530. En el intento de sacar el cajón por la escotilla de torpedos, con mar gruesa frente al sur de Brasil, el aparejo cede; se tira sobre el cajón suelto y lo sostiene solo; queda ausente día y medio y muere sin volver. Lo entregan al mar. Es el modelo del sacrificio (R11, R17).
 
 ### Hanna Lewin (1925-1945)
 - **Datos.** Judía, nacida en Breslau, estudiante hasta la deportación; "operadora Nr. 17" del Prüfgruppe Z. La primera que entiende que el objeto toma nota: "Es schreibt mit." Cada vez que la obligan a operarlo le recita los nombres de los prisioneros muertos, con la edad y el pueblo cuando los sabe: 211 nombres. Fusilada el 9 de febrero de 1945. Su recitación es el corazón de lo que guarda el testigo.
@@ -348,7 +349,8 @@ Registrados en `decisiones.md` (2026-11-02, capa 4).
 12. **Hollis** cae en el paso Samoré cerrado por la nevada del 24 de julio (HECHO la fecha).
 13. **Pedro paga la cuota de Los Tilos** desde la disolución de la obra social militar (HECHO, DNU 88/2026): presión real que Olaciregui ofrece resolver.
 14. **"Informaciones Navales"** para 1944-1955; "inteligencia naval" para los noventa.
-15. **Abigail Boois** es tataranieta, no bisnieta, de la mujer que llevó la piedra en 1906 (HS-02).
+15. **Abigail Boois** (sin efecto desde la capa 5: no hay piedra ni magnetómetro en escena; ver la ficha).
+16. **Respuesta a la crítica de las capas 1 a 5** (`informes/respuesta-diseno.md`; `decisiones.md` 2026-11-02): decisiones por Parte de Lucía (la cuenta que no hace en cap-05; el video; la ronda; la convocatoria; la sesión contra la ley) y de Pedro (el manual, Valeria, la amenaza de 1984, la promesa rota, la guardia mirando adentro); Tomás en la playa; Javier sin ecos salvo el de las 2:14; Malena, Raúl ("la mitad"), Gastón, Nadia, Julián, Abigail, Olaciregui, Ibarra, Valeria, Kreimer, Caroline, Hollis, Dekker, Ismael, Funes, Zubiría, Dalldorf, Adler y Vogel alineados con `final.md` y `revelaciones.md`.
 
 ---
 
@@ -360,5 +362,5 @@ Registrados en `decisiones.md` (2026-11-02, capa 4).
 4. Escalafón de investigadores de la CNEA en 2026 (nombre del cargo que concursa Lucía).
 5. Edad de retiro de un capitán de navío y de un contraalmirante (Ley 19.101).
 6. Cuota de una residencia geriátrica privada en Mar del Plata en 2026 y qué cubre la nueva obra social militar.
-7. Nombres nama de la familia Boois: grafía del nombre de la tatarabuela (palabra con chasquidos) con un hablante o una fuente nama; sin inventar uno real.
+7. Grafía del nombre de la mujer nama (palabra con chasquidos) con un hablante o una fuente nama; sin inventar uno real.
 8. Modo riesgos: la lista de la sección 7.

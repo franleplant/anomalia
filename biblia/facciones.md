@@ -10,11 +10,10 @@ Capa 4 del diseño (`workflow.md`, Fase 1). Las organizaciones del libro: qué s
 
 | facción | quiere en 2026 | cree que el objeto es | parte del relato que sostiene | se equivoca en | método | límite que la vence |
 |---|---|---|---|---|---|---|
-| **La Custodia** (Archivo Especial 45) | que no exista para nadie: sacarlo de la galería y hundirlo en el lago | "una bomba que no hay que tocar ni regalar"; sabe que graba | el ocultamiento de lo no humano como asunto de soberanía | cree que el secreto protege a la Patria (protege a los culpables) y que un testigo que habla de a uno se administra | silencio con formulario: desacreditar antes que matar, ofertas, papeles, y la clausura como última orden | no entiende el campo ni la cadena; no puede pedir ayuda oficial sin confesar |
+| **La Custodia** (Archivo Especial 45) | que no exista para nadie: sacarlo de la galería y hundirlo en el lago | "una bomba que no hay que tocar ni regalar"; sabe que graba | el ocultamiento de lo no humano como asunto de soberanía | cree que el secreto protege a la Patria (protege a los culpables) y que un testigo que habla de a uno se administra | silencio con formulario: desacreditar antes que matar, ofertas, papeles, y la clausura como última orden | no entiende el campo ni la cadena; no puede pedir ayuda oficial sin confesar; sus propios papeles |
 | **Wade Meridian y la Fundación Pfister** | tenerlo, y que las grabaciones del abuelo no salgan nunca | tecnología del Eje: inercia y blindaje, operable con instrumentos | Magenta → fascismo → Alemania → Paperclip (versión 2010) | no es un arma ni se opera con máquinas (R19); el abuelo no fue un pionero sino un verdugo | dinero, abogados, la fundación, seguridad privada, favores | sin una persona que pague, el objeto no hace nada; lo que muestra los condena |
 | **Comunidad del Umbral** | reunirse con la "nave" para el Descenso | la Nave de los Hermanos Mayores, robada por los nazis y escondida por la Argentina | la versión espiritual: saber superior, ascensión, ecos de la Antártida | el tiempo perdido no es ascensión y la piedra no muestra a nadie que no la haya tocado (R12); pedir más mata (R11) | vigilias, videos, peregrinación; después, la guardia armada de Funes | su piedra funciona de verdad, y por eso Julián muere |
 | **Iriarte y la televisión** | encontrar a Hitler | no saben que existe | la fuga de Hitler en submarino a la Patagonia | buscan a un hombre: es la cortina de Vogel funcionando ochenta años después | museo, cámaras, excavaciones | ninguno: el ruido es su función |
-| **La familia Boois** | guardar los nombres | una piedra que "recuerda" | ninguna | — (acto de fe que resulta cierto) | tocarla y decir los nombres | — |
 
 ---
 
@@ -32,7 +31,7 @@ Es lo contrario de una conspiración poderosa: en 2026 son pocos, viejos y cada 
 - **Valeria Medina**, teniente de navío en actividad, candidata desde 2024: analista digital, no bautizada. Es la primera generación que la Custodia recluta por necesidad técnica y no por linaje.
 - **Osvaldo Kreimer**, el topo en el Centro Atómico desde 1995. No es miembro: es un recurso. Sabe lo justo (HS-16).
 - **Contratados** para la extracción de julio: ocho o nueve hombres (ex buzos civiles, estibadores, un operador de grúa) que creen trabajar en un "estudio geotécnico" de un lote privado. No saben qué cargan.
-- **Fichas del archivo** que importan a la trama: "J. Freire. Testigo. Confiable." (después de 1979); "P. Freire. Candidato; hijo de J. Freire; no apto por exceso de escrúpulo." (1996); el procedimiento de clausura de 1953 con croquis; el parte de vigía del periscopio (1945); la lista de custodios bautizados con fechas.
+- **Fichas del archivo** que importan a la trama: "J. Freire. Testigo. Confiable." (después de 1979); "P. Freire. Candidato; hijo de J. Freire; no apto por exceso de escrúpulo." (1996); el procedimiento de clausura de 1953 con croquis (las cargas tiran el túnel y la ladera); el parte de vigía del periscopio (1945) y el parte de Zubiría de la noche de la caleta, con las 4 h 11 min de Javier; la hoja con los destinos de los siete hombres del puesto de San Antonio, uno muerto en 1946 (B-1); el índice de 1997 ("sobre CAB: entregado; constancia en poder del destinatario"); H-9 en su caja de plomo; la lista de custodios bautizados con fechas.
 
 ### 1.3 Doctrina y método
 La doctrina sale de la experiencia y nunca del entendimiento (HS-09, HS-15): **en la cordillera, cerrado y sin tocar, duerme**. Cada custodio toca el objeto una vez para saber que es real y qué guarda (el bautismo); después no lo toca más.
@@ -46,27 +45,34 @@ El método se aprendió mirando caer a Richter (HS-11) y se aplica a sabiendas d
 6. **Matar solo cuando no queda otra.** Vogel y Brandt (1952), Anselmo Yáñez (1953). En 2026 Olaciregui no ordena matar a nadie: ordena incendiar una casa vacía (Ibarra entiende que está vacía) y aplicar, si falla todo, la clausura de 1953 "con lo que haya adentro". Que esa orden permanente incluya personas es lo que hace desertar a Valeria.
 
 ### 1.4 Qué quiere en 2026 y cómo lo planea
-**Objetivo.** Que el objeto no exista para nadie. Desde la inspección de marzo, Olaciregui sabe que despierta (HS-17); su lógica es la de 1952 bajo el muelle: "lo que no se puede tocar no se despierta". **Plan:** reabrir la boca de tierra, sacar el núcleo por la ladera, cargarlo en una barcaza y hundirlo en la parte honda del lago (más de cuatrocientos metros, `patagonia-hoy.md`), lejos del Brazo. Fecha: **miércoles 22 de julio**, la primera ventana de lago calmo después del temporal de mediados de mes y el día en que llega la barcaza.
+**Objetivo.** Que el objeto no exista para nadie. Desde la inspección de marzo, Olaciregui sabe que despierta y que no hace falta tocarlo: mirarlo cobra (HS-17). Su lógica es la de 1952 bajo el muelle y la del galpón: "lo que nadie puede tocar ni mirar no se despierta". **Plan:** reabrir la boca de tierra, bajar el núcleo por la ladera hasta la playa, cargarlo en una barcaza por la rampa y hundirlo en la parte honda del lago (más de cuatrocientos metros, `patagonia-hoy.md`), lejos de toda costa.
 
-**Por qué no antes.** La boca de tierra se cerró con tres cargas en 1952 y hay que reabrirla a mano y con un compresor, sin llamar la atención, en un lote rodeado de Parque Nacional; los que cavan pierden minutos y tienen accidentes cerca del núcleo despierto (R15); la Custodia no tiene barcaza ni plata para alquilarla. Por eso pacta con Wade (sección 2.4).
+**Por qué no la clausura** (ALTA-4). La orden de 1953 está escrita y es lo más barato que tiene; no le sirve. En 1952 el Brazo estaba desierto; en 2026 una voladura en una ladera dentro del Parque, a la vista de un pueblo de turistas, es lo más visible que puede hacer la Custodia. Y no lo duerme: la voladura cierra la boca de tierra, no la boca de agua, que cada verano seco vuelve a abrirse para cualquier lanchero, y el núcleo queda despierto a dos kilómetros del único testigo vivo. En el fondo del lago nadie lo mira. La clausura queda como contingencia: Ibarra arma las tres cargas en el túnel, según el croquis de 1953, para tirar el túnel y la ladera sobre la playa si el objeto queda expuesto durante la carga.
 
-**Cobertura.** El lote de la galería es privado, anterior al Parque, a nombre de una sociedad pantalla desde 1953 (HS-13; `biblia/lugares.md`). La obra se presenta como "estudio geotécnico" de ese lote, con carteles, un portón y seguridad contratada. Los guardaparques que se acercan ven papeles en regla; uno de ellos hace un informe que en agosto le sirve al juzgado. Ninguna institución es cómplice: la Custodia engaña a todas.
+**Por qué no antes.** La boca de tierra se cerró con tres cargas en 1952 y hay que reabrirla a mano y con un compresor, sin llamar la atención, en un lote rodeado de Parque Nacional; los que cavan pierden minutos y tienen accidentes cerca del núcleo despierto (R15).
+
+**Por qué el miércoles 22** (ALTA-3). La fecha la pone la jueza federal: después del testimonio de Tomás (12 de julio) fija un reconocimiento judicial de la galería para el jueves 23 a las diez, el primer día posible después del temporal, y la notificación llega a la sociedad titular del lote, que es la Custodia. Olaciregui tiene una noche.
+
+**Por qué Wade.** No por plata. La Custodia no puede pedir una barcaza a la Armada ni a Prefectura sin explicar para qué; una fundación extranjera que financia al Centro Atómico puede contratar una barcaza para un "estudio batimétrico" del lago, con permisos y sin preguntas, y trae la batimetría para elegir un fondo de cuatrocientos metros. El precio es contarle a Wade que el objeto existe y dónde va a estar: Olaciregui lo paga con un punto de hundimiento falso (sección 2.4).
+
+**Cobertura.** El lote de la galería es privado, anterior al Parque, a nombre de una sociedad pantalla desde 1953 (HS-13; `biblia/lugares.md`). La obra se presenta como "estudio geotécnico" de ese lote, con carteles, un portón y seguridad contratada. Los guardaparques que se acercan ven papeles en regla; uno de ellos hace un informe que lleva a la jueza federal a inspeccionar la obra (cap-23). Ninguna institución es cómplice: la Custodia engaña a todas.
 
 ### 1.5 Recursos y límites
 - **Tiene:** el archivo; el lote; la llave de la Base; el oído de algunos jefes navales que firman sin preguntar; Kreimer en el Centro; la capacidad de Valeria para rastrear teléfonos; un juez federal de Bariloche dispuesto a firmar una orden de allanamiento sobre una denuncia de la CNEA (ficticio, sin nombre); el apellido de Olaciregui.
 - **No tiene:** gente joven, plata, una orden oficial que pueda mostrar. No puede pedir a la Armada, a Prefectura ni a Gendarmería nada que no pueda justificar con otra razón.
-- **No sabe** (HS §3; `sistema.md` §7): la relación con el campo, la vigilia sin manos, la cadena, el otro testigo, qué hay en H-41.
+- **No sabe** (HS §3; `sistema.md` §7): la relación con el campo, la cadena, qué hay en H-41, que el cuaderno de Dalldorf existe.
 - **Lo que la vence:** su propia doctrina. Cree que el testigo habla de a uno; en el clímax habla a trescientos. Y sus papeles: la constancia de Pedro, la ficha de 1996, el procedimiento de clausura.
 
 ### 1.6 Tensiones internas
-- **Kreimer duda** desde 1997 y, desde abril de 2026, desobedece en silencio: guarda H-41 en lugar de entregarla.
+- **Kreimer duda** desde 1997 y, desde abril de 2026, desobedece en silencio: guarda H-41 en lugar de entregarla, y en mayo le miente a Olaciregui sobre los cuadernos de Raúl ("los cuadernos de un borracho, nada"): se guarda la intuición del campo (M-7).
+- **La filtración, cálculo y error** (M-5). Olaciregui filtra la cifra de Lucía porque el borrador iba a una revista con referato: una publicación revisada es peor que el ridículo, y "la física de los marcianos" la mata antes. El cálculo le sale mal: el ruido despierta a Wade y al Umbral. Lo reconoce una vez, ante Tomás, en el té tardío de cap-14 ("Hice ruido").
 - **Ibarra tiene miedo** desde cap-10, y el miedo lo vuelve más obediente.
 - **Valeria cree** en la institución y no en la Custodia: deserta cuando ve que la Custodia no es la institución.
 - **La Base en venta.** En junio de 2026 circula que el Estado vendería la Base Naval Mar del Plata (HECHO, desmentido por Defensa, `patagonia-hoy.md`). Olaciregui ordena embalar el Archivo Especial 45 para mudarlo si hace falta: en el desorden de cajas, Pedro entra de noche con una llave vieja (cap-18).
 - **Olaciregui y Pedro.** Lo eligió en 1984 y lo descartó en 1996. Lo quiere y lo usa.
 
 ### 1.7 Cómo termina
-Olaciregui, en la cadena, ve lo que defendió y ordena parar; Ibarra ya aplicó la clausura. Olaciregui e Ibarra quedan presos; Olaciregui calla ante el juez. Valeria entrega el archivo al juzgado federal. La Armada niega primero, después habla de "un grupo de retirados" y suprime la partida "Archivo Especial 45". El gobierno decide no excavar la galería "por ahora", con Estados Unidos presionando (`biblia/final.md`). El archivo de la Custodia no contiene nada sobre la dictadura: la oficina estaba aparte. Lo que Olaciregui hizo en 1977-1980 sigue sin probarse.
+Olaciregui entra en la ausencia de Ismael a las 02:05 y ve, por primera vez, lo que la Custodia guardó setenta y tres años sin mirar: Hanna. Mientras está ausente, Ibarra aplica la clausura. Olaciregui vuelve a las 02:40, sale solo del agua, se sienta en las piedras y no da ninguna orden. Olaciregui e Ibarra quedan presos; Olaciregui calla ante la jueza. Valeria entrega el archivo al juzgado federal. La Armada niega primero, después habla de "un grupo de retirados" y suprime la partida "Archivo Especial 45". El gobierno decide no excavar la galería "por ahora", con Estados Unidos presionando (`biblia/final.md`). El archivo de la Custodia no contiene nada sobre la dictadura: la oficina estaba aparte. Lo que Olaciregui hizo en 1977-1980 sigue sin probarse.
 
 ---
 
@@ -87,8 +93,8 @@ Contratista de defensa y espacio de Huntsville, Alabama, fundado por el yerno de
 
 ### 2.4 Método y el pacto con la Custodia
 - **Dinero e instituciones.** La fundación ofrece fondos al Centro Atómico después del escándalo (cap-10); Caroline visita el CAB con comitiva (cap-13); intenta comprar la piedra del Umbral (cap-19) y a Pedro, con una clínica de Boston para Javier (cap-20).
-- **Fuerza.** Hollis sigue a Lucía desde mayo. En la caleta embiste el auto para quedarse con la astilla (cap-13): quieren una muestra para el directorio.
-- **El pacto** (cap-20, 26 de junio, en el bar de un hotel de Buenos Aires; Malena fotografía la reunión). Olaciregui necesita una barcaza y plata; Caroline necesita saber dónde está. El trato: la fundación paga la barcaza y la logística como "estudio batimétrico" del lago; la Custodia hunde el núcleo "en un punto acordado" y le da a Wade las coordenadas para recuperarlo meses después con vehículos de profundidad, cuando nadie mire. Caroline cree que con robots lo va a poder operar (R19: no se puede). Olaciregui nunca piensa cumplir: el punto acordado es falso y el núcleo va a ir a otra parte.
+- **Fuerza.** Hollis sigue a Lucía desde mayo. Wade sabe de la astilla por Kreimer, que trata con la fundación desde la oferta de fondos (cap-10) y, para justificar el pedido de fondos, dice en una reunión que "la chica tiene algo propio" (M-6). En la barranca de la caleta Hollis les cierra el paso para ver qué llevan y el auto de Lucía se va de la huella: un choque de persecución, no un ataque ordenado (cap-13). Caroline lo reta por escrito; el costo legal la asusta más que el objeto.
+- **El pacto** (cap-20, 26 de junio, en el bar de un hotel de Buenos Aires; Malena fotografía la reunión). Olaciregui necesita una barcaza que no tenga que explicar (sección 1.4); Caroline necesita saber dónde está. El trato: la fundación paga la barcaza y la logística como "estudio batimétrico" del lago; la Custodia hunde el núcleo "en un punto acordado" y le da a Wade las coordenadas para recuperarlo meses después con vehículos de profundidad, cuando nadie mire. Caroline cree que con robots lo va a poder operar (R19: no se puede). Olaciregui nunca piensa cumplir: el punto acordado es falso y el núcleo va a ir a otra parte.
 - **La ruptura.** Dekker deserta el 5 de julio con el protocolo. Entre el 13 y el 17 de julio el contratista de batimetría de Wade descubre que en el punto acordado hay ciento y pico de metros, no cuatrocientos: Caroline entiende que la engañaron. Decide tomar el núcleo por la fuerza en la barcaza el 22 (cap-32): helicóptero, dos lanchas, Hollis.
 
 ### 2.5 Recursos y límites
@@ -97,7 +103,7 @@ Contratista de defensa y espacio de Huntsville, Alabama, fundado por el yerno de
 - **No sabe:** que eran prisioneros; que graba; que con máquinas o guantes no hace nada (R1, R19); que a quien toca, lo graba.
 
 ### 2.6 Cómo termina
-Caroline toca el núcleo para "tomarlo" y ve a su abuelo eligiendo prisioneros por los ojos de Hanna (R14). Hollis, detenido en el paso Samoré cerrado por la nevada del 24 de julio, es deportado. Dekker declara en Estados Unidos. En septiembre Caroline lee en una audiencia del Senado una declaración escrita por abogados; la empresa pierde contratos y la fundación cambia de nombre. Nadie de Wade va preso en la Argentina por la noche del 22: la justicia federal los procesa por el ataque de cap-13.
+Caroline, en la playa, ofrece lo que pasa si se hunde (Wade lo recupera en semanas y lo lleva a Huntsville), toca el núcleo para "tomarlo" pensando en su abuelo y lo ve eligiendo prisioneros por los ojos de Hanna (R14). Hollis, detenido en el paso Samoré cerrado por la nevada del 24 de julio, es deportado. Dekker declara en Estados Unidos. En septiembre Caroline lee en una audiencia del Senado una declaración escrita por abogados; la empresa pierde contratos y la fundación cambia de nombre. Nadie de Wade va preso en la Argentina por la noche del 22: la justicia federal los procesa por el ataque de cap-13.
 
 ---
 
@@ -110,17 +116,17 @@ Grupo contactista de Capilla del Monte, Córdoba, fundado en 1991 por Ismael Cej
 Capilla del Monte es el lugar más hondo de la Anomalía en el libro (22.350 nT en 2026; R8): la piedra hace cosas desde 1991 y los miembros pierden tiempo en las vigilias desde hace treinta años. Inventaron la cadena por liturgia, sin saber que es lo que los protege (R9, R10), y conservaron del linaje el gesto que mata: el que se aparta solo (R11). Tienen razón en el lugar por la razón equivocada.
 
 ### 3.3 Gente
-Ismael Cejas (líder), Sergio Funes (la guardia: ocho hombres, tres con armas desde junio), Nadia y Julián Acosta, los fieles. Uno de los miembros es guía habilitado del cerro: por él la ronda del solsticio entra como excursión nocturna guiada, registrada en la confitería del pie (`uritorco.md`, Notas 1). El registro con los nombres de los veinticuatro es una pista que encuentra Malena.
+Ismael Cejas (líder), Sergio Funes (la guardia: ocho hombres, tres con armas desde junio), Nadia y Julián Acosta, los fieles. Uno de los miembros es guía habilitado del cerro: por él las tres noches de la ronda entran como excursiones nocturnas guiadas, registradas en la confitería del pie (`uritorco.md`, Notas 1). La ronda es de veinticuatro (veintitrés más el foco). El registro con los nombres es una pista que encuentra Malena.
 
 ### 3.4 Qué quiere y cómo se radicaliza
 - **Objetivo:** reunir a la comunidad con "la nave" para el Descenso.
 - **Uno y Dos.** La cifra de Lucía filtrada el 30 de abril le confirma a Ismael treinta años de fe: video viral el 1 de mayo, "la ciencia por fin nos da la razón". Anuncia la vigilia del solsticio con un miembro que "cruzó el Umbral" con los síntomas exactos (cap-15).
-- **Tres.** La ronda del 20 al 21 de junio (R9, R10, R12). Julián roba la piedra a la madrugada del 21. Ese mediodía un foco de incendio cerca hace que la provincia cierre el cerro por resolución (como en 2024, HECHO, `uritorco.md`): sin personal arriba. Ismael y Funes no denuncian la desaparición para no perder el cerro; Nadia lo hace el 22. Lo encuentran los bomberos voluntarios el 24, en la cumbre, con la piedra en el puño. Es la profecía fallida (`uritorco.md`, Notas 5): Ismael predica que Julián ascendió y el grupo, en lugar de disolverse, se cierra y sale a buscar gente. Funes toma la piedra y arma la guardia. Caroline intenta comprarla el 23; Funes la echa.
+- **Tres.** Las tres noches del ritual (R9, R10, R12): el jueves 18 Ismael es el foco (cap-17); el viernes 19 Lucía cronometra; la del solsticio, del sábado 20 al domingo 21, Lucía es el foco (cap-19). Julián roba la piedra a la madrugada del 21. Ese mediodía un foco de incendio cerca hace que la provincia cierre el cerro por resolución (como en 2024, HECHO, `uritorco.md`): sin personal arriba. Ismael y Funes no denuncian la desaparición para no perder el cerro; Lucía llama a los bomberos y sube con Nadia hasta donde la dejan; Nadia hace la denuncia el 22. Julián muere de frío en horas; lo encuentran los bomberos voluntarios el 24, en la cumbre, con la piedra en el puño. Es la profecía fallida (`uritorco.md`, Notas 5): Ismael predica que Julián ascendió y el grupo, en lugar de disolverse, se cierra y sale a buscar gente. Funes toma la piedra y arma la guardia. Caroline intenta comprarla el 23; Funes la echa.
 - **Cuatro.** El 2 de julio Ismael anuncia la caravana del Descenso "al lugar donde la nave espera", sin saber todavía dónde es; el 12, el testimonio de Tomás que publica Malena nombra el Brazo Última Esperanza y la caravana sale de Córdoba esa misma noche (unos trescientos, entre miembros y seguidores; autos, dos colectivos alquilados). Antes de salir encuentran el reflejo institucional real: el municipio convoca reuniones y los dueños del cerro lo cierran (`uritorco.md`, Notas 6). Funes arma una columna aparte, en camionetas.
-- **Cinco.** Gendarmería frena la caravana en la ruta por los reportes de un grupo armado (cap-30). El 21 Nadia llega a Villa La Angostura, convence a Ismael de venir como testigos y no como fieles; el 22 los peregrinos cruzan el bosque a pie, con velas, por la senda del Brazo que no junta nieve (`patagonia-hoy.md`, Oro 1).
+- **Cinco.** Gendarmería frena la caravana en la ruta por los reportes de un grupo armado (cap-30). La idea de llevarlos como testigos es de Lucía (M-14): lo que la Custodia no puede hacer delante de trescientos. El 21 Nadia llega a Villa La Angostura y Lucía habla con Ismael (cap-31): que vengan a mirar, no a tocar; el costo es de ella, cada uno de los que después se ofrecen en el agua está ahí porque ella lo llamó. El 22 los peregrinos cruzan el bosque a pie, con velas, por la senda del Brazo que no junta nieve (`patagonia-hoy.md`, Oro 1).
 
 ### 3.5 Cómo termina
-Ismael, en la cadena, ve muertos, no ángeles. En la caída disuelve la Comunidad en **la Lista**: los testigos que reconstruyen entre todos los 211 nombres de Hanna en el gimnasio de Villa La Angostura. Funes, detenido. La piedra del Umbral queda en manos de Nadia, que la entrega a la justicia en septiembre (el destino final, sin resolver en este libro).
+Ismael, en la cadena, ve muertos, no ángeles. En la caída disuelve la Comunidad en **la Lista**: los testigos que reconstruyen entre todos los 211 nombres de Hanna en la sesión de septiembre, en el galpón de Prefectura. Funes, detenido. La piedra del Umbral queda en manos de Nadia, que la entrega a la justicia en septiembre (el destino final, sin resolver en este libro).
 
 ---
 
@@ -129,15 +135,15 @@ Ismael, en la cadena, ve muertos, no ángeles. En la caída disuelve la Comunida
 ### 4.1 Iriarte y la televisión
 Hugo Iriarte, su museo de Necochea y un programa de cable sobre Hitler en la Patagonia (nombre ficticio, sin parecido con programas reales). Creen la leyenda completa: Hitler en submarino, el U-977 y sus "dieciséis que faltaban" (LEYENDA: desembarcaron en Noruega, `u-boats.md`), Inalco, el bote de Mar del Sur. Son la cortina de 1945 funcionando sola. En junio cavan cerca de Inalco para la cámara, sin permiso, y la Custodia no hace nada para frenarlos: le sirven (cap-15). Después del clímax, Iriarte da entrevistas diciendo que siempre supo que había algo.
 
-### 4.2 La familia Boois
-La familia nama que guarda la piedra negra desde antes de 1906 (HS-02): Abigail Boois, su abuela (la que decide) y dos primos. La piedra vive en la casa de Keetmanshoop. A comienzos de julio de 2026, la noche de la cascada (30 de junio al 1 de julio), la piedra se entibia por primera vez en la vida de todos ellos (R21). La abuela decide llevarla a Lüderitz y, como en la tradición, tocarla al salir el sol frente a la isla y decir los nombres. Así están, con las manos sobre ella, la mañana del 23 de julio a las 07:14 (`sistema.md`, R21). Son el espejo de la Custodia: guardan un testigo para que hable, no para que calle.
+### 4.2 Los Boois (solo en el epílogo)
+No son una facción ni tienen ninguna piedra (`decisiones.md`, giro del epílogo 2). Abigail Boois, geofísica de Keetmanshoop, y su abuela guardan el nombre de una mujer de la familia que en 1906 sacaron de Shark Island para servir en la casa de un oficial alemán y que volvió a la isla a morir (HS-02). Tienen el nombre y no la cara. Aparecen solo en cap-99 (noviembre de 2026 y 2 de marzo de 2027).
 
 ### 4.3 Instituciones (no son facciones; reaccionan)
 - **La Armada.** No sabe. Reacciona con comunicados (cap-18: "un oficial retirado con antecedentes cardíacos y emocionales"; cap-28: niega lo publicado), con la oferta de los honores a cambio de declarar estrés (cap-36) y con la sanción administrativa a Pedro. Los oficiales jóvenes que saludan a Pedro en el puerto (cap-36) son la otra Armada. En 2026 no tiene submarinos operativos y su Base cumple cien años (HECHO, PU-94).
 - **La CNEA y el Centro Atómico.** Anuncian la catalogación del lote (sección 6), la revisión del resultado de Lucía (cap-05), su suspensión (cap-10), aceptan los fondos de la Fundación Pfister y, en septiembre, le ofrecen volver con retractación. Su relato oficial es "Balseiro desenmascaró a Richter" (HECHO de fondo, `huemul.md`, Notas 5): desmentirlo en parte cuesta caro adentro.
-- **La justicia federal.** Un juez federal de Bariloche firma el allanamiento de mayo sobre la denuncia de la CNEA; en agosto, con el archivo que entrega Valeria y el informe de los guardaparques, otro juzgado procesa a la Custodia. Ficticios, sin nombre.
+- **La justicia federal.** Un juez federal de Bariloche firma el allanamiento de mayo sobre la denuncia de la CNEA. Una jueza federal con jurisdicción en Villa La Angostura (P-067), distinta, interviene en la obra dentro del Parque por el informe de los guardaparques (cap-23), fija el reconocimiento judicial de la galería para el jueves 23 de julio a las diez (cap-28), frena la caravana con Gendarmería por las armas (cap-30), retiene el núcleo como "elemento secuestrado", procesa a la Custodia con el archivo que entrega Valeria (agosto), prohíbe la sesión de septiembre e imputa a Lucía por hacerla igual (cap-37). Ficticios, sin nombre. Llegan tarde por razones que el libro dice; nunca cómplices.
 - **Gendarmería.** Frena la caravana por los reportes de armas; cumple su función, no es cómplice de nadie.
-- **Prefectura y Parques Nacionales.** Engañados por los papeles de la obra privada; nunca cómplices (`patagonia-hoy.md`, Riesgos).
+- **Prefectura y Parques Nacionales.** Engañados por los papeles de la obra privada; nunca cómplices (`patagonia-hoy.md`, Riesgos). Prefectura custodia el núcleo en un galpón del puerto de La Villa desde el 23 de julio, de espaldas (R15). El oficial que escribió el parte en la playa le deja la puerta a Lucía en septiembre: una persona, no la institución, y lo sumarian.
 - **La prensa.** *La Sonda* (Malena), los portales que publican "la física de los marcianos", la televisión. La Custodia usa la prensa para desacreditar; Malena la usa para atestiguar.
 
 ---
@@ -149,7 +155,7 @@ La familia nama que guarda la piedra negra desde antes de 1906 (HS-02): Abigail 
 - **Wade Meridian** sostiene la cadena tecnológica Magenta → Italia → Alemania → Paperclip, en la versión de 2010 (con la campana, Wright Field y el Papa equivocado, `jorjani.md`, Oro 3). Acierta en la ruta; se equivoca en la naturaleza del objeto y en la de su fundador.
 - **El Umbral** sostiene la versión espiritual: un saber superior que los nazis robaron, la nave, las ciudades bajo el hielo. Acierta en que no es humano; se equivoca en que salve a alguien.
 - **Iriarte y la televisión** sostienen la fuga de Hitler. Es la cortina que Vogel inventó y Zubiría alimentó.
-- **El final desmiente el relato glorioso:** el objeto no premió a los nazis; grabó lo que hicieron. El epílogo toma de esa tradición solo el hielo, como pregunta (HS §5, punto 6).
+- **El final desmiente el relato glorioso:** el objeto no premió a los nazis; grabó lo que hicieron. El epílogo no toma nada de esa tradición: ni hielo ni Antártida.
 
 ---
 
@@ -178,18 +184,19 @@ Lo que hacen las facciones fuera de página. La columna "el lector lo ve" usa lo
 | 6/2/2026 | — | se disuelve la obra social militar (HECHO): empieza la deuda de Pedro con Los Tilos | `patagonia-hoy.md` |
 | domingo 8/3/2026 | Custodia | inspección adelantada por la boca de agua con el lago bajo; el custodio pierde cuarenta minutos sin tocar nada; Olaciregui suspende el té de mayo y empieza a planear la extracción | HS-17 |
 | martes 24/3/2026 | CNEA | a 75 años del anuncio de Richter, el Centro anuncia la catalogación del lote Huemul "recuperado de un depósito" como parte de un aniversario; es público y la Custodia no puede frenarlo sin ruido | nuevo |
-| fines de marzo | Custodia | Kreimer ve en el inventario la caja H-41 con el sello de Zubiría y avisa; Olaciregui le ordena controlar el catálogo sin tocar el inventario: que todo termine en "disposición final" | HS-17 |
+| fines de marzo | Custodia | Kreimer ve en el inventario la caja H-41 con el sello de Zubiría y avisa; Olaciregui le ordena controlar el catálogo sin tocar el inventario: que todo termine en "disposición final"; aprueba que lo catalogue Lucía porque ya declaró una vez (2003) | HS-17 |
+| comienzos de abril | Custodia | la CNEA difunde el anuncio; Olaciregui le pasa a Malena, su ahijada, el contacto de prensa del Centro "por si te sirve para lo de la Base": prefiere una nota aburrida sobre muestras viejas del fraude de Richter a una sensacionalista. Malena, que es buena, encuentra en la cadena de custodia la firma "A. Zubiría" (M-1) | cap-02 |
 
 ### 6.2 Durante el libro
 
 | fecha | quién | qué pasa fuera de página | el lector lo ve |
 |---|---|---|---|
-| lun 13 - mié 15/4 | Custodia | Kreimer asigna el catálogo a Lucía y se lleva H-41 "para tramitar la disposición final"; esa noche la abre en Dina Huapi: la bitácora de Dalldorf y una nota de Zubiría. A Olaciregui le dice "papeles viejos, los quemo yo". No los quema | cap-01; H-41 abierta, cap-24 |
+| lun 13 - mié 15/4 | Custodia | Kreimer asigna el catálogo a Lucía y se lleva H-41 "para tramitar la disposición final"; esa noche la abre en Dina Huapi: la hoja de la declaración de Dalldorf ("carga desembarcada") y copias de los avisos de MARINO. A Olaciregui le dice "papeles viejos, los quemo yo". No los quema | cap-01; H-41 abierta, cap-26 |
 | dom 19/4 | prensa | nota de Malena en *La Sonda*: la cadena de custodia del lote la firma "A. Zubiría" | cap-02 |
 | 20-22/4 | Wade | una alerta de prensa en inglés lleva la nota a la revisión interna; Dekker une "Huemul" con el memo de 1951 | cap-13 (Dekker), cap-25 |
 | mié 22/4, 03:12 | Custodia (Kreimer) | Kreimer mide S-114 de noche con el usuario de Lucía: quiere verlo él | cap-03, gancho; se explica en cap-24 |
 | 25-27/4 | Custodia | Pedro pide el legajo de Zubiría en la Base; el pedido dispara un aviso que la Custodia dejó hace décadas; Olaciregui llama "para saludar"; Valeria empieza a seguir el teléfono de Pedro | cap-04 |
-| 28/4 - 1/5 | Custodia / Umbral | Kreimer lee el borrador de Lucía y se lo pasa a Olaciregui; el jueves 30, la Custodia lo filtra a portales: "la física de los marcianos" (método 2). El mismo día, el *Nimitz* frente a Mar del Plata (HECHO). El 1, video de Ismael | cap-05; la autoría de la filtración, cap-24 |
+| 28/4 - 1/5 | Custodia / Umbral | Kreimer lee el borrador de Lucía y se lo pasa a Olaciregui, creyendo que el ridículo la protege de algo peor ("a los que ya nadie cree no se los toca", M-4); el borrador iba a una revista con referato y Olaciregui prefiere el ridículo a la publicación (M-5); el jueves 30, la Custodia lo filtra a portales: "la física de los marcianos" (método 2). El mismo día, el *Nimitz* frente a Mar del Plata (HECHO). El 1, video de Ismael | cap-05; la autoría, cap-25 (Lucía la sabía) |
 | ~1/5 | Wade | Caroline manda a Hollis a Bariloche con dos hombres | cap-06 |
 | dom 3/5 | Custodia / Wade | primer domingo de mayo sin té por primera vez desde 1953; Hollis pregunta por Inalco en Villa La Angostura; de noche, lancha de la Custodia sin luces sondea la costa de la galería | cap-06 |
 | 4-7/5 | Custodia | un auto de la Custodia sigue a Pedro desde Neuquén | cap-07 |
@@ -197,32 +204,33 @@ Lo que hacen las facciones fuera de página. La columna "el lector lo ve" usa lo
 | 9-11/5 | Custodia | Ibarra revisa la cabaña de Villa Los Coihues: la Custodia sabe que hay una astilla | cap-09 |
 | 13-16/5 | Custodia / Wade | denuncia de la CNEA impulsada por Kreimer; orden de allanamiento; el lote queda en depósito judicial; la Fundación Pfister ofrece fondos al Centro; Ibarra recibe la orden de recuperar la astilla y le agarra la muñeca a Lucía (24 min) | cap-10 |
 | mié 20/5 | Custodia | Olaciregui espera a Pedro en su edificio; antes, le pagó por única vez la cuota atrasada de Los Tilos sin decírselo (Pedro lo descubre en cap-18) | cap-11 |
-| dom 24/5 | Custodia | Ibarra entra a la casa de Susana y se lleva los cuadernos de Raúl; Olaciregui se los da a Kreimer para que evalúe "la teoría del campo" | cap-12; recuperados en cap-24 |
-| ~25/5 | Wade | Caroline visita el CAB con Dekker | cap-13 (noticias) |
-| mié 27/5 | Wade | Hollis embiste el auto en la barranca de la caleta para quedarse con la astilla | cap-13 |
-| dom 31/5 | Custodia | Olaciregui toma el té con Tomás, cuatro semanas tarde, con Ibarra de guantes; dos buzos contratados miden la costa del Brazo | cap-14 |
-| 3-6/6 | Custodia | Kreimer, por su cuenta, cita a Lucía, le aconseja rendirse y nombra a "la Custodia" | cap-15 |
+| dom 24/5 | Custodia | Ibarra entra a la casa de Susana y se lleva los cuadernos de Raúl; Olaciregui se los da a Kreimer para que evalúe "la teoría del campo". Kreimer le miente: "los cuadernos de un borracho, nada" (M-7) | cap-12; recuperados en cap-26 |
+| ~25/5 | Wade | Caroline visita el CAB con Dekker; Kreimer, en la reunión por los fondos, dice que "la chica tiene algo propio" | cap-13 (noticias; Lucía ve a Dekker de lejos) |
+| mié 27/5 | Wade | Hollis los sigue hasta la caleta y les cierra el paso en la barranca para ver qué llevan; el auto se va de la huella | cap-13 |
+| dom 31/5 | Custodia | Olaciregui toma el té con Tomás, cuatro semanas tarde, con Ibarra de guantes; reconoce "Hice ruido"; dos buzos contratados miden la costa del Brazo | cap-14 |
+| 3-6/6 | Custodia | Kreimer, por su cuenta, cita a Lucía y le aconseja rendirse "como la otra vez"; habla de "los de la Marina" | cap-15 |
 | jue 4/6 | — | prensa: la Base Naval estaría en venta; Defensa lo niega (HECHO). Olaciregui ordena embalar el archivo | cap-18 |
 | 7-9/6 | Custodia | lancha con buzos frente a la galería | cap-16 |
-| 18-21/6 | Umbral | la ronda (sáb 20 a dom 21); Julián se va a la madrugada; el cerro se cierra por incendio al mediodía | cap-17 |
-| 19-23/6 | Custodia | Pedro entra al archivo embalado; Valeria lo detiene; noche en la celda; Olaciregui lo libera; comunicado de la Armada | cap-18 |
-| 22-24/6 | Umbral / Wade | Nadia denuncia la desaparición el 22; los bomberos encuentran a Julián el 24; Funes toma la piedra; Caroline intenta comprarla el 23 | cap-19 |
+| jue 18 - dom 21/6 | Umbral | las tres noches: el 18, Ismael foco (cap-17); el 19, Lucía cronometra; del 20 al 21, Lucía foco (cap-19); Julián se va a la madrugada con la piedra; el cerro se cierra por incendio al mediodía | cap-17, cap-19 |
+| 19-23/6 | Custodia | Pedro entra al archivo embalado; Valeria lo detiene y no le revisa el teléfono, a propósito (su primera duda); noche en la celda; Olaciregui lo libera; comunicado de la Armada | cap-18 |
+| 21-24/6 | Umbral / Wade | Lucía llama a los bomberos y sube con Nadia hasta donde la dejan; Nadia denuncia la desaparición el 22; los bomberos encuentran a Julián el 24; Funes toma la piedra; Caroline intenta comprarla el 23. Lucía contesta la carta de Tomás | cap-19 |
 | vie 26/6 | Custodia / Wade | el pacto en Buenos Aires; Malena fotografía la reunión. Caroline cita a Pedro; Valeria le avisa | cap-20 |
 | 29-30/6 | Custodia | empieza la reapertura de la boca de tierra; los contratados pierden minutos y uno se lastima (R15) | cap-21 |
-| mar 30/6 - mié 1/7 | Custodia / Boois | la cascada; firma magnética en el magnetómetro de Gastón y en Hermanus, con la duda de la tormenta real (Kp 4+); la Custodia entra por tierra al alba; Ibarra incendia la casa de Tomás creyéndola vacía. En Keetmanshoop, la piedra de los Boois amanece tibia | cap-22; cap-99 |
-| 1-3/7 | todos | la Custodia cierra el lote con portón y seguridad; Hollis se instala en un hotel de Villa La Angostura; Ismael anuncia la caravana (jue 2); Funes compra armas | cap-23 |
-| sáb 4/7 | Custodia (Kreimer) | Kreimer confiesa, llama a Olaciregui delante de Lucía y le da veinte minutos y la bitácora. Desde ese día Olaciregui lo tiene custodiado en su casa | cap-24 |
-| dom 5/7 | Wade | Dekker deserta con el protocolo | cap-25 |
-| 7-8/7 | — | traducción en el ahumadero | cap-26 |
+| mar 30/6 - mié 1/7 | Custodia | la cascada; firma magnética en el magnetómetro de Gastón y en Hermanus, que es la tormenta real (Kp 4+); la Custodia entra por tierra al alba; Ibarra incendia la casa de Tomás creyéndola vacía, para quemar la lancha, la única que conoce la boca de agua (M-8); la Chola estaba con el vecino | cap-22 |
+| 1-3/7 | todos | la Custodia cierra el lote con portón y seguridad, y desde ahora pone un hombre con un bote en la boca de agua; Hollis se instala en un hotel de Villa La Angostura; Ismael anuncia la caravana (jue 2); Funes compra armas. El 2, Lucía le escribe a Dekker: "Su protocolo tiene una operadora número 17. Yo la vi." (ALTA-12) | cap-23 |
+| dom 5/7 | Wade / Custodia | Dekker deserta con el protocolo y busca a Lucía; en Los Tilos, Pedro descose el manual de su padre | cap-24, cap-25 |
+| lun 6/7 | Custodia (Kreimer) | Pedro le cuenta el sobre a Lucía en el ahumadero; Lucía va a Dina Huapi; Kreimer llama a Olaciregui delante de ella y le da veinte minutos. Desde esa noche Olaciregui lo tiene custodiado en su casa | cap-25, cap-26 |
+| 6-7/7 | — | traducción en el ahumadero | cap-26 |
 | 9-10/7 | Custodia | último té de Olaciregui con Tomás en el hospital: le ofrece una casa nueva por su silencio | cap-27 |
-| sáb 11/7 | Custodia | Valeria lee la orden de clausura "con lo que haya adentro" y deserta: le pasa a Pedro el plan de extracción (barcaza, miércoles 22) y el procedimiento | cap-28 |
-| dom 12/7 | prensa / Umbral / Custodia | Malena publica el testimonio de Tomás (sin la ubicación exacta); la Armada niega; la caravana sale de Córdoba a la noche; Olaciregui decide no adelantar la fecha porque la barcaza no puede llegar antes | cap-28 |
+| sáb 11/7 | Custodia | Pedro va a buscar a Valeria (ALTA-12) con la ficha "J. Freire. Testigo. Confiable." y lo que la Custodia hizo con un hombre confiable; ella ya leyó la orden de clausura "con lo que haya adentro". Deserta: le pasa el plan de extracción (barcaza, rampa, eslingas, malacate) y el procedimiento con el croquis | cap-28 |
+| dom 12/7 | prensa / Umbral / Custodia / justicia | Malena publica el testimonio de Tomás (sin la ubicación exacta, pero nombra el Brazo); la Armada niega; la caravana sale de Córdoba a la noche. La jueza federal fija el reconocimiento judicial de la galería para el jueves 23 a las diez, después del temporal; la notificación llega a la sociedad del lote: la extracción queda forzada al miércoles 22 | cap-28 |
 | 13-17/7 | Wade | temporal real en Bariloche; el contratista de batimetría descubre que el punto acordado es falso; Caroline decide tomar el núcleo en la barcaza | cap-29 (fondo); cap-32 |
-| 18-20/7 | todos | Gendarmería frena la caravana en la ruta; el helicóptero de Wade sobrevuela el Brazo; Olaciregui pide parlamento con Pedro en la orilla y le ofrece el trato para Lucía | cap-30 |
-| mar 21/7 | Umbral | Nadia llega; Ismael acepta venir como testigo; Funes no | cap-31 |
-| mié 22/7 | todos | la avalancha (`biblia/final.md`). Kreimer viene con Olaciregui como la lapicera de la oferta | cap-32 |
-| jue 23/7, 02:14 | todos / Boois | la liberación; en Lüderitz, 07:14, los Boois con las manos en la piedra pierden cinco horas | cap-33, cap-99 |
-| jue 23/7, madrugada | Custodia | Ibarra aplica la clausura; Tomás sostiene 41 minutos | cap-34 |
+| 18-20/7 | todos | Gendarmería frena la caravana en la ruta; el helicóptero de Wade sobrevuela el Brazo; Olaciregui pide parlamento con Pedro en la orilla, le ofrece el trato para Lucía y la cuota, y cuando Pedro dice que no lo amenaza con 1984 | cap-30 |
+| mar 21/7 | Umbral | Nadia llega; Lucía convence a Ismael de venir como testigo; Funes no. Malena le hace prometer a Pedro que no lo va a tocar | cap-31 |
+| mié 22/7 | todos | la avalancha (`biblia/final.md` §4). Kreimer viene con Olaciregui como la lapicera de la oferta. 22:10, Hollis corta el cable del malacate; 22:12, Pedro detiene el casco | cap-32 |
+| mié 22/7, 22:24 - jue 23/7, 09:40 | todos | el relevo | cap-33, cap-34 |
+| jue 23/7, 02:13-02:55 | Custodia | Ibarra aplica la clausura; Tomás sostiene 41 minutos; muere a las 03:50 | cap-34 |
+| jue 23/7, 07:00-09:40 | justicia | Gendarmería por la huella; Prefectura, guardaparques, el pontón y los buzos del reconocimiento; la grúa | cap-34 |
 
 ### 6.3 Después del clímax
 
@@ -231,12 +239,15 @@ Lo que hacen las facciones fuera de página. La columna "el lector lo ve" usa lo
 | 23-24/7 | justicia | detenciones de Olaciregui, Ibarra, Funes y los contratados; Gendarmería y Prefectura en el Brazo | cap-35 (contado) |
 | vie 24/7 | Wade | Hollis intenta salir por el paso Samoré, cerrado por nevada (HECHO), y lo detienen | cap-35 |
 | jue 30/7 | Custodia | muere Kreimer, después de declarar | cap-35 |
-| 3-5/8 | — | Lucía despierta después de once días | cap-35 |
 | 7-8/8 | — | temporal real; la RN 40 entre Villa La Angostura y Bariloche cortada hasta el 8 (HECHO) | textura de cap-35/36 |
-| agosto | Custodia / Armada | Valeria entrega el archivo; la Armada ofrece a Pedro los honores a cambio de declarar estrés; Pedro declara ante el juez y una comisión del Congreso | cap-36 |
-| septiembre | Wade / Umbral | Caroline en el Senado de EE.UU.; la Lista en el gimnasio de Villa La Angostura; la historiadora del Museo Gross-Rosen; la CNEA ofrece a Lucía volver con retractación | cap-37 |
-| octubre | — | el lago crece (HECHO, 1/10) y tapa la boca de agua | cap-37/38; `lugares.md` |
-| 2/3/2027 | Boois | Abigail en Mar del Plata para los cien años de Javier | cap-99 |
+| agosto | Custodia / Armada | Valeria entrega el archivo, con H-9; la Armada ofrece a Pedro los honores a cambio de declarar estrés; Pedro declara ante la jueza y una comisión del Congreso | cap-36 |
+| septiembre | Wade / Umbral / justicia | Caroline en el Senado de EE.UU.; la CNEA ofrece a Lucía volver con retractación; la jueza le niega la sesión; Gastón publica la caída de las 2:14 | cap-37 |
+| 17-18/9 | — | los de la playa pasan de a turnos a mirar el núcleo para despertarlo (R16) | cap-37 |
+| sáb 19/9 | Umbral / justicia | la sesión en el galpón de Prefectura, de noche; la Lista; al alba, la jueza imputa a Lucía | cap-37 |
+| 30/9 | — | Lucía vuelve después de once días | cap-38 |
+| octubre | — | el lago crece (HECHO, 1/10) y tapa la boca de agua; la historiadora del Museo Gross-Rosen confirma la Lista | cap-38; `lugares.md` |
+| noviembre | — | la nota de Gastón y los testimonios llegan a Abigail Boois en Keetmanshoop | cap-99 |
+| 2/3/2027 | — | Abigail en Mar del Plata para los cien años de Javier | cap-99 |
 
 ---
 
@@ -264,7 +275,8 @@ Registrados en `decisiones.md` (2026-11-02, capa 4).
 8. **Julián** muere con el cerro cerrado por incendio y sin denuncia del Umbral; lo encuentran los bomberos.
 9. **La caravana** sale el 12 de julio, cuando el testimonio de Tomás nombra el Brazo; antes no sabían adónde ir.
 10. **Gendarmería** frena la caravana por sus propias razones (armas), no por pedido de la Custodia.
-11. **La familia Boois** toca la piedra al alba en Lüderitz desde que se entibió con la cascada (resuelve el pendiente de `sistema.md` R21).
+11. **Los Boois** (sin efecto desde la capa 5: no hay piedra; Abigail solo en el epílogo).
+14. **Respuesta a la crítica de las capas 1 a 5** (`informes/respuesta-diseno.md`; `decisiones.md` 2026-11-02): por qué la extracción y no la clausura, por qué Wade, por qué el 22 (el reconocimiento judicial); la jueza en §4.3; Kreimer miente sobre los cuadernos de Raúl; la filtración como cálculo que sale mal; Malena llega al lote por Olaciregui; Hollis sabe de la astilla por Kreimer y el choque es de persecución; Ibarra quema la lancha; las tres noches del Umbral; Lucía busca a Dekker y Pedro a Valeria; la boca de agua con guardia desde el 1 de julio; Lucía convoca a los peregrinos; Olaciregui en la cadena; la sesión de septiembre contra la prohibición.
 12. **La Base en venta** (junio, HECHO) explica que el archivo esté embalado cuando Pedro entra.
 13. **Olaciregui no ordena matar en 2026**; la orden permanente de clausura sí incluye personas, y eso hace desertar a Valeria.
 
@@ -278,4 +290,4 @@ Registrados en `decisiones.md` (2026-11-02, capa 4).
 4. Cierre del Uritorco por riesgo de incendio en junio: si es verosímil fuera de la temporada de incendios fuerte (agosto-septiembre).
 5. Tiempo y ruta de un colectivo alquilado Capilla del Monte-Villa La Angostura; dónde puede haber un control de Gendarmería en la RN 40 o la RN 237.
 6. Audiencia del Senado de EE.UU. del 3/2/2026: tema exacto y comisión, para no atribuirle nada que no trató.
-7. Hora de salida del sol en Lüderitz el 23/7/2026 (`sistema.md`, Necesidades 3).
+7. Señal de teléfono en el Brazo Última Esperanza; tiempo de un reconocimiento judicial después de una denuncia; custodia de un elemento secuestrado por Prefectura (`final.md` §14).

@@ -95,7 +95,7 @@ Capa 4 del diseño (`workflow.md`, Fase 1). A cada lugar principal, y a la Anoma
 - Cadenas en las ruedas, máquinas que despejan nieve de las orillas al centro, colectivos grandes que no suben al cerro Bayo.
 - La memoria de la ceniza: "como sal gruesa", techos que se hundían con la lluvia (HECHO, 2011).
 - El hospital del pueblo (nombre con una sola fuente: la prosa dice "el hospital").
-- El gimnasio municipal donde se arma la Lista (INVENCIÓN, caída).
+- El galpón de Prefectura en el puerto de La Villa (INVENCIÓN, caída): chapa, piso de cemento, el núcleo sobre tacos de madera bajo una lona, los prefectos de espaldas mirando la puerta; en septiembre, colchonetas, suero colgado de las vigas, ciento ochenta personas con las manos tomadas, y Pedro en la puerta mirando hacia adentro. Ahí se arma la Lista.
 
 **Clima en las fechas.** Más lluvioso que Bariloche (gradiente de la cordillera, HECHO); primeras nevadas en mayo y junio, nieve fuerte en julio y agosto; mínimas de invierno de hasta −15 °C (HECHO, municipio). El 22 de julio el sol se pone a las 18:43; la luna, cerca del cuarto creciente, se pone hacia la medianoche (cálculo propio): **a las 02:14 del 23 no hay luna**, y con nieve y nubes, tampoco estrellas. La noche del 22 al 23 no tiene registro meteorológico propio: el libro le pone nevada (`patagonia-hoy.md`, Notas 1). Vacaciones de invierno: Buenos Aires del 20 al 31 de julio; Neuquén y Río Negro, en su mayoría del 13 al 24 (HECHO con una discrepancia): el pueblo está lleno de turistas la noche del clímax.
 
@@ -114,14 +114,15 @@ Capa 4 del diseño (`workflow.md`, Fase 1). A cada lugar principal, y a la Anoma
 
 INVENCIÓN, con la geografía a confirmar en el dossier (HS-12; `historia-secreta.md` §9):
 - **El lote Dörr.** Un lote privado anterior al Parque sobre la costa del Brazo, de la vieja colonia (que exista uno ahí es NO VERIFICADO; `facciones.md` §9). Fue la estancia de Gottlieb Dörr; desde 1953, de una sociedad pantalla de la Custodia: "lote cerrado". Quedan las ruinas del galpón de 1945-1949 entre los ñires.
-- **La boca de agua.** Una cueva natural en la ladera, con la entrada al nivel del lago, que los lancheros Yáñez usaban para resguardar la lancha en los temporales. Con el lago alto queda sumergida; con el lago bajo se entra en bote, agachando la cabeza bajo una visera de roca negra. En 2026, por el verano seco, está abierta todo el libro.
-- **La cámara.** Adentro, la cueva se abre en una cámara de unos pocos metros por lado, con el piso en parte inundado por el lago: agua quieta, negra, que en cap-22 se queda lisa como vidrio alrededor de la mano de Lucía. Ahí está el núcleo desde 1952, sobre el cajón deshecho, y lo que queda de Vogel y de Brandt (Brandt al pie del casco, recostado como quedó). Cómo se conservan los cuerpos en una cueva fría y húmeda, NO VERIFICADO (adipocira posible: dossier de cap-22).
+- **La boca de agua.** Una cueva natural en la ladera, con la entrada al nivel del lago, que los lancheros Yáñez usaban para resguardar la lancha en los temporales. Con el lago alto queda sumergida; con el lago bajo se entra en bote, agachando la cabeza bajo una visera de roca negra. En 2026, por el verano seco, está abierta todo el libro. Hasta el 1 de julio nadie la vigila: un bote amarrado frente a una cueva del Parque llamaría la atención de todos los lancheros, y la Custodia hace setenta y tres años que vigila al único que la conoce (Tomás). Después de la cascada pone un hombre con un bote frente a la visera (M-9).
+- **La cámara.** Adentro, la cueva se abre en una cámara de unos pocos metros por lado, con el piso en parte inundado por el lago: agua quieta, negra, que en cap-22 se queda lisa como vidrio alrededor de la mano de Lucía. Ahí está el núcleo desde 1952, sobre el cajón deshecho, y lo que queda de Vogel y de Brandt (Brandt al pie del casco, recostado como quedó). Gotea del techo: en cap-22 una gota se queda quieta en el aire a tres pasos del casco (R18). Cómo se conservan los cuerpos en una cueva fría y húmeda, NO VERIFICADO (adipocira posible: dossier de cap-22).
 - **El túnel y la boca de tierra.** En 1952 se abrió desde arriba un túnel de unos sesenta metros que baja hasta la cámara, con entibado de madera; la boca de tierra quedó en la ladera, unas decenas de metros sobre el lago, entre coihues y cipreses, y se cerró con tres cargas. En 2026 la Custodia la reabre: portón, carteles de "estudio geotécnico", un generador, reflectores, un compresor, tierra removida, hombres con casco que pierden minutos.
-- **La casa de Tomás.** En el puesto de la estancia, sobre la costa del Brazo, a unos dos kilómetros por agua de la galería y con la ladera a la vista desde la ventana de la cocina (condición de R15). Casa de alerce que levantó Anselmo, muelle de palos, huella de ripio hasta la ruta 231. Se quema el 1 de julio.
+- **La casa de Tomás.** En el puesto de la estancia, sobre la costa del Brazo, a unos dos kilómetros por agua de la galería y con la ladera a la vista desde la ventana de la cocina (condición de R15). Casa de alerce que levantó Anselmo, muelle de palos, huella de ripio hasta la ruta 231. Se quema el 1 de julio con el muelle y la lancha (Ibarra quema la lancha que conoce la boca de agua). La Chola está esa noche con el vecino que después le presta el bote.
 
 **Paleta.**
 - La senda: coihues altos, el tronco caído del coihue grande que le daba nombre (textura, NO VERIFICADO), el puente, la laguna chica, la playa.
 - La ladera: tierra suelta que no es del lugar, raíces cortadas, el cartel de la obra.
+- La playa de la galería: franja angosta de canto rodado, una piedra blanca de cuarzo a seis pasos del borde del bajo (la marca del radio, cap-33), el borde del bosque al costado por donde llega la senda, la rampa de la barcaza; en la noche del clímax, tres fogones, mantas plateadas, velas.
 - La visera de roca de la boca de agua y el ruido del agua golpeando adentro.
 - La cámara: frío parejo, olor a piedra mojada, el casco más tibio que el aire (siempre unos grados), la linterna que no alcanza las paredes, el polvo quieto en la luz.
 - Lo que dejó 1952: un pedazo de fleje, la lona podrida, un rótulo "Muestras de mineral. Yacimiento Huemul (Mendoza)" (HS-11).
@@ -133,12 +134,12 @@ INVENCIÓN, con la geografía a confirmar en el dossier (HS-12; `historia-secret
 
 **Qué significa.**
 - **Tomás:** la tumba de su padre, de Brandt y de su propia huida. La ve desde la ventana desde 1953. Ir es volver al minuto en que retrocedió.
-- **Lucía:** el lugar donde va a ver a su padre sobrio (cap-22) y donde se va a mostrar a sí misma (cap-33).
+- **Lucía:** el lugar donde va a ver a su padre sobrio (cap-22) y donde arma el relevo (cap-33).
 - **Pedro:** la última guardia.
 - **La Custodia:** su sacramento (el bautismo) y su vergüenza.
 - **Hace:** de amenaza (la clausura, el frío, el núcleo despierto que cobra solo por mirarlo) y de altar.
 
-**Cómo cambia.** Un nombre en un cartel chico (Uno) → lanchas sin luces y buzos (Dos) → la obra, la cascada, la casa quemada (Tres) → el lote sitiado (Cuatro) → la avalancha y la clausura (Cinco) → una ladera caída con un viejo adentro; en octubre el lago crece (HECHO) y tapa la boca de agua: el Brazo vuelve a ser un brazo.
+**Cómo cambia.** Un nombre en un cartel chico (Uno) → lanchas sin luces y buzos (Dos) → la obra, la cascada, la casa quemada (Tres) → el lote sitiado (Cuatro) → la avalancha y la clausura (Cinco) → una ladera caída sobre la playa y la galería cerrada con Vogel y Brandt adentro; en octubre el lago crece (HECHO) y tapa la boca de agua: el Brazo vuelve a ser un brazo.
 
 ---
 
@@ -266,8 +267,8 @@ INVENCIÓN, con la geografía a confirmar en el dossier (HS-12; `historia-secret
 
 **Qué es.** HECHO de fondo: Lüderitz, en la costa de Namibia; Shark Island, campo de concentración alemán durante el genocidio herero y nama (1904-1908); el pueblo de la infancia de Vogel (Lüderitzbucht). Lüderitz estaba fuera de la Anomalía en 1906 y entra hacia 1948; el lóbulo africano se ahonda unos 80 nT por año (`anomalia-atlantico-sur.md`). Hermanus, el observatorio magnético sudafricano, a unos 800 km. Diferencia horaria con la Argentina: cinco horas (UTC+2). Coordenadas del registro del prólogo: 26°38′S 15°09′E. **No investigado** (HS §9): la isla hoy, la memoria nama, el clima de julio.
 
-**Paleta** (provisoria, a confirmar en el dossier de cap-99): bahía, niebla, dunas, viento que no para, la isla de piedra; la mañana de invierno; una familia con las manos sobre una piedra negra; el magnetómetro de Abigail.
-**Qué significa.** Para Vogel niño, la imagen que nadie nombra en su casa; para Javier, "la isla de las dunas" que todos leen como Huemul (cap-11); para los Boois, el lugar de los nombres. **Hace:** de revelación (el epílogo).
+**Paleta** (provisoria, a confirmar en el dossier de cap-99): bahía, niebla, dunas, viento que no para, la isla de piedra; una casa con galería de madera frente a la bahía (INVENCIÓN); Keetmanshoop, tierra adentro, donde vive Abigail con su abuela. En el libro Lüderitz no se pisa en presente: aparece grabado (cap-11, cap-26, cap-33, cap-37) y contado (cap-99).
+**Qué significa.** Para Vogel niño, la imagen que nadie nombra en su casa y la mujer que lo crió; para Javier, "la isla de las dunas" que todos leen como Huemul (cap-11); para los Boois, el lugar donde murió una mujer de la familia de la que tienen el nombre y no la cara. **Hace:** de revelación (el epílogo).
 **Límite.** Las víctimas herero y nama nunca son decorado; nada del campo se describe más allá de lo que el dossier documente.
 
 ---
@@ -290,14 +291,14 @@ Lugares que el lector ve solo dentro de una ausencia o en documentos. Se muestra
 - **Mapas.** El mapa de Gastón con la mancha que camina de año en año; dos lóbulos que se separan.
 - **Satélites y astronautas**, como analogía que Lucía usa sabiendo que es solo analogía (PU-92).
 - **El tiempo.** Lo único que la gente percibe: las ausencias que cobra el objeto, más largas o más cortas según el lugar.
-- **La firma** (R21): una caída breve en un registro, en dos lugares a la vez de los dos lados del océano.
+- **La firma** (R21): una caída breve en un registro; en junio, la tormenta en los dos lados del océano; en julio, solo acá y sin explicación natural.
 
 **Qué significa.**
-- **Lucía:** una variable que su padre intuyó y nadie le creyó ("en Constituyentes, el triple"); al final, la única explicación del "por qué ahora".
+- **Lucía:** una variable que su padre intuyó y nadie le creyó ("en Constituyentes, la mitad"); al final, la única explicación del "por qué ahora".
 - **Pedro:** un marino sabe que el norte magnético se mueve; los mapas viejos mienten (la declinación de Caleta de los Loros). Lo entiende como navegante antes que como físico.
 - **Tomás:** no la conoce; la vive como relojes que atrasan.
 - **Gastón:** su oficio y su chiste.
-- **Abigail:** el otro lóbulo, el suyo.
+- **Abigail:** el otro lóbulo, el suyo, que se ahonda más rápido: en doce años Lüderitz va a estar más hondo que el Brazo hoy.
 - **La Custodia:** no la conoce; su doctrina ("en la cordillera duerme") acertó por casualidad y deja de acertar.
 - **Hace:** de reloj del libro (`nucleo.md`, "por qué ahora"): no se negocia con casualidades.
 
@@ -306,7 +307,7 @@ Lugares que el lector ve solo dentro de una ausencia o en documentos. Se muestra
 - **Dos:** una hipótesis (una nota de Raúl, los mapas de Gastón), datos con una pista falsa (el mar) y la tabla cerrada en Capilla.
 - **Tres:** la razón de que el núcleo despierte; una firma con la duda de la tormenta.
 - **Cinco:** una firma sin explicación natural, la noche más quieta del índice.
-- **Epílogo:** el otro lóbulo responde. La Anomalía deja de ser un fondo y se vuelve un mapa con dos puntos.
+- **Epílogo:** el otro lóbulo se ahonda hacia Lüderitz. La Anomalía deja de ser un fondo y se vuelve un mapa con dos puntos, y una pregunta política: dónde tiene que estar el testigo.
 
 ---
 
