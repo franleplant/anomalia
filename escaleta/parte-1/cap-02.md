@@ -93,7 +93,8 @@ No tiene.
 - **P-050** Malena y Pedro: el mensaje escrito y borrado, el teléfono boca abajo (beat 11).
 - **P-056** El cuaderno de Rosa como registro: tapa azul, birome verde, fecha, hora y "Dijo:" (beats 4 a 7).
 - P-010 (la palabra con chasquidos) y P-043 (la cuenta con los dedos) se siembran en cap-04, escena 2 (MEDIA-5 de `informes/estructura-fichas-parte-1.md`).
-- Sin ID: "Usted estaba de guardia" en el cuaderno (§0.3 del plan; se paga en cap-13 y cap-18).
+- **P-095** "Usted estaba de guardia" en el cuaderno (12/4, 16:20), que Rosa le lee y Pedro oye como dirigido a él (beat 6; §0.3 del plan). Pago parcial en cap-13, pago en cap-18; ecos en cap-34 y cap-36.
+- **P-081** La cuota atrasada de Los Tilos: el sobre de "segundo aviso", la parte que paga con la tarjeta con el sobre abierto en la mano (beats 2 y 8). Pago en cap-18.
 
 ## Promesas que paga
 Ninguna del ledger. Pago menor para el lector: "Usted estaba de guardia" (cap-00) vuelve en birome verde.
