@@ -1,0 +1,138 @@
+# cap-14 — El té tardío (Parte Dos, Reglas)
+
+Base: `escaleta/plan-general.md` (§1, Parte Dos, intento fallido de Tomás; §2 cap-14), `biblia/personajes.md` (Tomás, Olaciregui, Ibarra), `biblia/historia-secreta.md` (§3, Tomás y Olaciregui; HS-13, solo como fondo del arquitecto), `biblia/facciones.md` (§1.3, la visita; §1.6, "Hice ruido"; §6.2, 31/5), `biblia/sistema.md` (R15; §6, "Tomás mirando el Brazo"), `biblia/revelaciones.md` (RV-02, RV-03, RV-07; PF-07; §4), `biblia/lugares.md` §4 y §5, `escaleta/hilos.md` (H-04, H-05), `escaleta/relaciones.md` (R-10; R-08 y R-09 en silencio). Decisiones: `decisiones/parte-2.md`. Epígrafe (notas de Richter: los obreros que se llevan piedras de recuerdo del cajón de descarte; la caja número 41 donde el hombre de la Marina "guarda papeles que no son míos"): del epigrafista.
+
+## Objetivo
+El visitante de mayo llega cuatro semanas tarde, con un hombre de guantes, y por primera vez en setenta y tres años pregunta más de lo que pregunta siempre: quién vino, quién preguntó por el Brazo, si vino un marino retirado de apellido Freire. Tomás le miente con la gata en la falda, y lo que aprende de la pregunta le da una razón a la carta que escribió el 3 de mayo y no mandó ("Venga sola"): le pone su nombre al sobre y la entrega en mano al chofer del colectivo internacional.
+
+## POV
+Tomás Yáñez, 90 años; mayo y junio de 2026.
+
+## Ubicación y fecha
+- **Escena 1.** La casa de alerce de Tomás, en el puesto de la vieja estancia Dörr, sobre la costa del Brazo Última Esperanza; sábado 30 de mayo, de la tarde a la noche.
+- **Escena 2.** La misma casa, la cocina con la ventana a la ladera; domingo 31, de las 16:00 a las 17:30. El sol se pone hacia las 17:55.
+- **Escena 3.** La misma ventana y el muelle de palos; lunes 1 de junio, a la mañana.
+- **Escena 4.** La ruta 231, al final de la huella de ripio, en la parada del colectivo internacional hacia Bariloche; martes 2 de junio, a las 08:40 (todavía oscuro: el sol sale hacia las 09:05).
+- **Qué hace el lugar:** de encierro y de espejo (`lugares.md` §4 y §5). La casa mira a la ladera desde 1953; la ventana es el lugar del que Tomás no puede sacar los ojos y al que el visitante siempre le da la cara. En otoño el pueblo está vacío y la casa más.
+- **Paleta usada:** relojes que corrige cada noche; la loza buena; la estufa a leña; la Chola; el banco junto a la ventana; la ladera enfrente; el Brazo de noche sin luces. Coihues y ñires; una primera nevada en los cerros. No usar la ceniza de 2011 ni el pueblo de los folletos.
+- **Límite de revelación prematura** (`revelaciones.md` §4): Tomás sabe dónde está la galería y lo calla; el narrador, en su punto de vista, tampoco lo dice. La ladera se nombra como "la ladera" o "enfrente"; nada de cuevas, bocas, visera ni de cómo se entra. Nada de que las visitas cubren una inspección: Tomás no lo sabe (cap-27).
+
+## Extensión objetivo
+**Extensión objetivo**: 4.000 palabras
+- Escena 1 (el aviso y los relojes): 900.
+- Escena 2 (el té): 1.700.
+- Escena 3 (los buzos; la carta): 700.
+- Escena 4 (el colectivo): 700.
+
+## Escenas
+
+### Escena 1 — El aviso (sábado 30)
+- **Objetivo de Tomás:** que el domingo no lo agarre desprevenido.
+- **Conflicto:** el vecino del bote sube por la huella a avisarle que "mañana viene el caballero de mayo", que lo llamaron a él; Tomás saca la loza buena que había guardado el 3 de mayo y la lava; a la noche corrige los relojes, que se atrasaron más que nunca; mira el Brazo desde la ventana y pierde minutos sin saberlo (el reloj de la cocina le dice que es más tarde de lo que era); en el borde del sueño, la voz de Brandt, de memoria: una palabra alemana que se entiende sin saber alemán.
+- **Resultado:** *no, y además.* No está preparado: los relojes le dicen que se muere, y la memoria le devuelve lo de 1952 con más fuerza que nunca.
+- **La decisión:** sacar del cajón de la cómoda, de debajo del reloj de su padre, la carta del 3 de mayo que no mandó (dos líneas y una posdata sobre los relojes, cap-06), y dejarla arriba de la mesa, donde el visitante la podría ver. **Costo:** un riesgo que corre a propósito, a medias. **Pregunta moral:** dejar que lo descubran para no tener que decidir él.
+
+### Escena 2 — El té (domingo 31)
+- **Objetivo de Tomás:** que el visitante se vaya rápido y sin preguntar nada nuevo.
+- **Conflicto:** Olaciregui llega puntual, con un regalo chico, se saca los guantes para darle la mano y se los vuelve a poner; pide té. Ibarra viene manejando y esta vez entra: se queda de pie, de espaldas a la ventana, sin sacarse los guantes ni para agarrar la taza. Olaciregui se sienta donde se sentó siempre, de cara a la ventana; Tomás, como siempre, de espaldas a la ladera. "¿Se acuerda de algo, don Tomás?" Y después, preguntas que no hizo nunca: quién vino al pueblo, quién preguntó por el Brazo, por casas viejas, por Inalco; si vino un marino retirado, un tal Freire, con una física del Centro Atómico. Tomás, con la Chola en la falda, contesta preguntas con preguntas. En un momento, a sus espaldas, el motor de una lancha en el Brazo, que se apaga; Olaciregui no mira por la ventana y sigue hablando. Al irse, mirando la tele apagada, Olaciregui dice como para sí: "Hice ruido." Tomás no entiende. La carta sigue arriba de la mesa, debajo del azucarero, sin sobre; nadie la mira.
+- **Resultado:** *sí, pero.* El visitante se va sin saber nada nuevo; pero Tomás sabe ahora que la física no está sola, que la buscan, y que el visitante tiene miedo.
+- **La decisión:** mentir. "Nadie, fíjese. Acá no viene nadie." **Costo:** setenta y tres años de silencio que vuelve a comprar con miedo; y la mentira lo ata: si la física viene, el visitante lo va a saber. **Pregunta moral:** el silencio que lo mantuvo vivo, elegido una vez más, por última vez.
+
+### Escena 3 — Los buzos (lunes 1)
+- **Objetivo de Tomás:** saber qué buscan.
+- **Conflicto:** desde la ventana, una lancha frente a la ladera y dos buzos que bajan y suben, miden, tiran una cuerda con plomo; Tomás los mira y pierde minutos (el sol cambió de lugar en el agua sin que él lo viera moverse). Recuerda el auto de 1996 y al chofer joven que no bajó. Relee la carta del 3 de mayo: «Sé dónde está lo que usted busca. Venga sola.» y la posdata de los relojes. En mayo escribió "sola" por miedo; ahora sabe por qué: el marino del que preguntó el visitante.
+- **Resultado:** *no, y además.* No sabe qué miden; y sabe que se le acaba el tiempo, el suyo y el del secreto.
+- **La decisión (escena de reacción):** no cambiar la carta y escribir en el sobre su nombre y su dirección como remitente: "T. Yáñez, puesto Dörr, Brazo Última Esperanza, Villa La Angostura". Al frente: "A la física del Centro Atómico, la de la televisión. Bariloche." **Costo:** deja de ser el que calla, y lo firma: si el sobre cae en otras manos, el visitante sabe quién escribió. **Pregunta moral:** el testigo que pone su nombre; la carta no dice nada, el sobre dice quién.
+
+### Escena 4 — El colectivo (martes 2)
+- **Objetivo de Tomás:** que la carta llegue sin pasar por el correo del pueblo, que no es de fiar.
+- **Conflicto:** la huella de ripio de noche, con la linterna, el frío; el colectivo internacional que para porque lo conoce; el chofer que pregunta si es una carta de amor; el sobre dice "A la física del Centro Atómico, la de la televisión. Bariloche." y el chofer se ríe, y lo da vuelta y lee el nombre de Tomás.
+- **Resultado:** *sí, pero.* La carta sale; pero queda en manos de un chofer que se ríe, dirigida a una mujer que no sabe quién es.
+- **La decisión (gancho):** dársela. **Costo:** setenta y tres años. **Pregunta moral:** la primera vez que Tomás elige que alguien sepa.
+
+## Beats
+1. **Escena 1.** El cajón de la cómoda entreabierto, el reloj de bolsillo de Anselmo sobre un papel doblado en dos, y la Chola dormida en el banco de la ventana. El vecino del bote sube por la huella: "mañana viene el caballero de mayo". Tomás saca la loza buena que había guardado el 3 de mayo, cuando no vino nadie, y la lava; le explica a la Chola, de usted, que mañana se porte.
+2. A la noche corrige los relojes: se atrasaron más que nunca. Mira el Brazo desde la ventana; cuando vuelve a mirar el reloj de la cocina, es más tarde de lo que creía. Piensa que es la muerte, que se acerca.
+3. En el borde del sueño, la voz de Brandt, de memoria, pidiéndole algo en alemán. Se levanta, saca de la cómoda, de debajo del reloj de su padre, la carta del 3 de mayo y la deja sobre la mesa, debajo del azucarero, sin sobre.
+4. **Escena 2.** Olaciregui, puntual, con un regalo chico; el guante que se saca y se vuelve a poner; pide té. Ibarra entra, de pie, de espaldas a la ventana, sin sacarse los guantes ni para la taza.
+5. Cada uno en su silla de siempre: el visitante frente a la ventana; Tomás de espaldas a la ladera. "¿Se acuerda de algo, don Tomás?"
+6. Las preguntas nuevas: quién vino, quién preguntó por el Brazo, por Inalco; si vino un marino retirado, un tal Freire, con la física del Centro. La Chola en la falda. "¿Y quién va a venir, fíjese, a ver a un viejo?"
+7. A sus espaldas, una lancha en el Brazo; el motor se apaga. Olaciregui no mira la ventana; sigue con el té. Tomás tampoco se da vuelta.
+8. Al irse, frente a la tele apagada, Olaciregui: "Hice ruido." Ibarra revisa dos veces que la tranquera quedó cerrada.
+9. **Escena 3.** Lunes: una lancha frente a la ladera, dos buzos, una cuerda con plomo. Tomás mira y pierde minutos: el sol se corrió en el agua. Se acuerda del chofer joven de 1996, que no bajó del auto.
+10. Relee la carta del 3 de mayo y la posdata; no le cambia una letra. Escribe el sobre: al frente, "A la física del Centro Atómico, la de la televisión. Bariloche."; atrás, con letra de imprenta, su nombre y su dirección.
+11. **Escena 4.** Martes, todavía de noche: la huella con la linterna, la ruta 231, el colectivo internacional que para.
+12. El chofer: "¿Es de amor, don Tomás?" "Fíjese que algo así." Se la da. Gancho.
+
+## Emoción
+- **Escena 1:** soledad y miedo viejo, por objeto cargado (la loza buena lavada dos veces; los relojes) y por percepción alterada (el tiempo que se le escapa mirando el Brazo). Lo carga cap-06 (el té para nadie, la carta que no mandó) y cap-00 (el reloj de Anselmo, Brandt vivo detrás de la tierra).
+- **Escena 2:** el pico: miedo contenido debajo de la cortesía, por acción desplazada (Tomás acaricia a la gata; sirve el té con una exactitud de más) y por omisión (no se da vuelta cuando suena la lancha; el texto no dice por qué). El lector, que vio a Ibarra en cap-10, ve los guantes y siente lo que Tomás no sabe. "Hice ruido" no lo entiende Tomás; el lector sí (cap-05).
+- **Escena 3:** resignación que se vuelve decisión, por ritmo (frases largas mirando el agua; dos líneas cuando escribe).
+- **Escena 4:** calidez inesperada y alivio, por el humor del chofer.
+- **Subtexto:** Olaciregui no dice qué teme ni qué vino a hacer la lancha; Tomás no dice que sabe que la física existe y que la busca; Ibarra no dice nada en todo el capítulo.
+
+## Respiro
+De Tomás y el chofer, en la escena 4: "¿Es de amor, don Tomás?" "Fíjese que algo así." Y en la escena 1, Tomás que le explica a la Chola, de usted, que mañana se porte bien con las visitas.
+
+## Relaciones
+- **R-10 Tomás y Olaciregui:** de control a miedo, de los dos lados. El visitante pregunta más que nunca; Tomás miente mejor que nunca; los dos se dan cuenta de que el otro tiene miedo.
+- **R-08 Lucía y Tomás** (en silencio, desde Tomás): le escribe sin saber quién es; "Venga sola".
+- **R-09 Pedro y Tomás** (en silencio): "un tal Freire"; el chofer de 1996, recordado.
+
+## Escena grande
+No tiene.
+
+## Promesas que siembra
+- **P-048** (siembra) "¿Se acuerda de algo, don Tomás?"
+- **P-019** (progreso) El visitante anual: llega tarde, pregunta más, trae a Ibarra.
+- **P-047** (progreso) Los relojes atrasados, más que nunca.
+- **P-060** (progreso) Los minutos que pierde mirando el Brazo (el sol que se corre en el agua).
+- **P-024** (progreso) Brandt: la voz, de memoria, en el borde del sueño.
+- **P-025** (progreso) Dónde está la galería: los buzos frente a la ladera; Tomás lo sabe y no lo dice.
+- **P-027** (progreso) Ibarra no se saca los guantes ni para agarrar la taza.
+- **P-017** (progreso, visibilidad 1) El chofer joven de 1996, que no bajó del auto.
+- **P-002** (progreso) La Custodia sabe de Lucía y de Pedro ("un tal Freire").
+- **Sin ID** (siembra de cap-16 y cap-19): Tomás sabe por el visitante que la física anda con un marino retirado; "Venga sola" tiene desde ahora esa razón. El remitente del sobre es lo que lleva a Pedro a la casa (cap-16) y a Lucía a contestar por encomienda (cap-19).
+- **Sin ID** (siembra de RV-07, visibilidad 1): las sillas de siempre (el visitante frente a la ventana, Tomás de espaldas a la ladera) y la lancha que suena a espaldas de Tomás durante el té.
+
+## Promesas que paga
+Ninguna.
+
+## Pistas
+- **RV-07**, visibilidad 3 en la escena y 1 en el detalle: Olaciregui llega tarde con Ibarra de guantes y pregunta "¿Se acuerda de algo?" (se lee como control del testigo); la silla de cara a la ventana y la lancha a espaldas de Tomás (visibilidad 1).
+- **RV-02**, visibilidad 1: los relojes y los minutos mirando el Brazo; **PF-07** sostenida: Tomás cree que es la vejez, la muerte que se acerca.
+- **RV-03**, visibilidad 2: los buzos frente a la ladera.
+- **RV-05, el sobre**, visibilidad 1: el chofer joven de 1996.
+- **M-5 (la filtración como error):** "Hice ruido."
+
+## Revelación
+Nada de la historia secreta en página. El lector aprende que el visitante de mayo es el mismo hombre que llama a Pedro "para saludar", que la Custodia busca a Lucía y a Pedro hasta en la casa de un viejo del Brazo, y que el visitante tiene miedo de algo. El escritor no lee ninguna pieza HS (HS-12 y HS-13 se revelan en cap-22 y cap-27).
+
+## Recordatorios
+- **Tomás** (cap-06): vuelve por sus manías en acción (la loza buena, los relojes, la gata en la falda cuando miente), no por resumen.
+- **Ibarra** (cap-10): los guantes, que no se saca; nada de su terror explícito.
+- **Olaciregui** (cap-11): el guante que se saca y se vuelve a poner; el regalo chico; el té.
+- **La lancha sin luces** (cap-06): vuelve de día, con buzos.
+- **Hollis** (cap-06, cap-13): por las preguntas de Olaciregui ("Inalco", "un extranjero").
+- **La carta de cap-06:** vuelve como objeto, de debajo del reloj de Anselmo, y sale sin cambios.
+
+## Exposición
+- **NECESARIO 1:** el visitante busca a Lucía y a Pedro, y tiene miedo. **Vía:** conflicto (las preguntas nuevas, la mentira de Tomás) y una frase suelta ("Hice ruido").
+- **NECESARIO 2:** Tomás manda la carta del 3 de mayo con su nombre en el sobre, y ahora sabe por qué escribió "sola". **Vía:** objeto (la carta releída; el sobre con remitente).
+- **TEXTURA:** el colectivo internacional y su chofer; la tranquera que Ibarra revisa dos veces.
+
+## Reglas del objeto en juego
+- **R15** (se sigue mostrando sin entender, como en cap-06): mirar el Brazo con atención, a unos dos kilómetros del núcleo despierto, le cobra minutos a Tomás (el reloj de la cocina; el sol en el agua). No hay contacto, no hay efecto físico, no hay imágenes: la ausencia viene en blanco. Tomás cree que es la vejez.
+- Ningún otro uso del objeto. Los buzos no tocan nada en página.
+
+## Apertura
+**En imagen quieta:** el cajón de la cómoda entreabierto, el reloj de bolsillo de Anselmo sobre un papel doblado en dos (la carta del 3 de mayo), y la Chola dormida en el banco de la ventana, con la ladera detrás. (Cap-13 abrió en documento; cap-06 abrió con las tazas de la loza buena, que aquí no abren: el detalle no se repite en la apertura del mismo lugar.) **Contrapunto del epígrafe:** en el epígrafe el hombre de la Marina guarda en una caja papeles que no son suyos; en el capítulo, Tomás deja a la vista, debajo del azucarero, el único papel que podría delatarlo, y el hombre de la Marina no lo mira.
+
+## Gancho final
+**Decisión.** Tomás le da la carta al chofer del colectivo internacional: «Sé dónde está lo que usted busca. Venga sola.» (Cap-13 cerró en revelación; cap-15 cierra en pregunta.)
+
+## Necesidades de investigación
+1. **Colectivo internacional por la ruta 231** (Bariloche–Villa La Angostura–Osorno o Puerto Montt): si para a pedido en una parada de la ruta cerca del Brazo; horario de paso hacia Bariloche a fines de mayo; si un chofer aceptaría llevar una carta en mano (plan §8.8).
+2. **Buzos en el Nahuel Huapi en junio:** temperatura del agua, equipo, si una lancha con buzos frente a una costa del Parque Nacional llama la atención de los guardaparques.
+3. **Salida y puesta del sol** en Villa La Angostura el 31 de mayo y el 2 de junio.
+4. **Primeras nevadas** en los cerros del Brazo a fines de mayo (textura).
