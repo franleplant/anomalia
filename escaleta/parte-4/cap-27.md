@@ -75,7 +75,9 @@ Tomás le pide a Malena que lo grabe "del lado bueno" y se acomoda la frazada co
 Ninguna.
 
 ## Promesas que siembra
-Ninguna nueva. Progreso:
+- **P-091** («La próxima vez no me voy»): Tomás a Olaciregui, en el hospital, cuando Olaciregui le dice que "en el 52 también" supo cuándo irse (beat 7; vis. 2: el lector lo lee como valor de viejo, no como plan). Se paga en cap-34: Tomás no se va.
+
+Progreso:
 - **P-049** (la oferta de Olaciregui): la casa nueva por el silencio (siembra en cap-27; segunda oferta en cap-30; pago en cap-33).
 - **P-030** (un pedido grande en soledad mata): la cuenta de Lucía que Tomás oye.
 - **P-040** (el corazón de Pedro) y **P-039**: la pregunta de Pedro sostiene la pista falsa.
@@ -90,14 +92,14 @@ Ninguna nueva. Progreso:
 ## Pistas
 - **RV-07:** se revela.
 - **PF-11** (Pedro se sacrifica): se sostiene en su punto más visible hasta ahora: "¿Cuánto aguanta un hombre de sesenta y cuatro con dos stents?" (vis. 3). Es el único canal del capítulo.
-- **Sacrificio de Tomás (no es revelación):** "La próxima vez no me voy" es la única siembra del capítulo (vis. 2: el lector la lee como valor de viejo, no como plan).
+- **Sacrificio de Tomás (no es revelación):** "La próxima vez no me voy" (P-091) es la única siembra del capítulo (vis. 2: el lector la lee como valor de viejo, no como plan).
 - **RV-10** (1984): el año 1984 en la lista de bautismos (vis. 1).
 
 ## Revelación
 El lector aprende que el té del primer domingo de mayo, durante setenta y tres años, cubría la inspección anual de la galería y los bautismos de los custodios, y que a Anselmo Yáñez lo mató la Custodia en 1953. Piezas de `biblia/historia-secreta.md` que el escritor lee: **HS-12**, solo el párrafo "Anselmo Yáñez"; **HS-13**, solo los párrafos "Las visitas de mayo" y "Quién visita". No lee nada de la galería que no esté en cap-00 y cap-22.
 
 ## Recordatorios
-- **Olaciregui** (en escena por última vez en cap-18; con Tomás, en cap-14): puntual, el regalo chico, los guantes que se saca para dar la mano y se vuelve a poner, el té y nunca café, la voz que baja.
+- **Olaciregui** (en escena con diálogo por última vez en cap-18; visto de lejos por Pedro en el bar de cap-20; con Tomás, en cap-14): puntual, el regalo chico, los guantes que se saca para dar la mano y se vuelve a poner, el té y nunca café, la voz que baja.
 - **La Chola** (cap-23): está con el vecino del bote; Tomás pregunta por ella a Malena antes de empezar a grabar.
 - **El reloj de Anselmo** (cap-00, cap-22): lo pone en hora a la noche.
 

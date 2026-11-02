@@ -96,8 +96,8 @@ Ninguna promesa nueva. Progreso:
 El lector aprende que la bitácora del U-530 existe, que estuvo ochenta años cosida en el manual de señales de la caja de Javier, y que Javier no la quemó. Pieza de `biblia/historia-secreta.md` que el escritor lee: **HS-07**, solo el párrafo "El cuaderno: la orden de quemarlo" (Javier quemó el hule y las hojas del medio del manual, y cosió el cuaderno entre las tablas). El escritor no lee el resto de HS-07. Lo que la escena no dice: cómo fue la noche de la estufa (no hay flashback); por qué la Custodia nunca se llevó la caja (HS-13: en 1970 la revisaron y vieron un manual; no se cuenta acá).
 
 ## Recordatorios
-- **Rosa** (última en escena en cap-11): se reactiva por la birome verde, la hora dicha sin mirar el reloj, "mi hijo".
-- **Javier** (último en escena en cap-11): la mano a la gorra que no tiene, la silla corrida hacia la puerta, "cabo".
+- **Rosa** (última en escena en cap-18, el caldo del domingo; por teléfono en cap-16): se reactiva por la birome verde, la hora dicha sin mirar el reloj, "mi hijo".
+- **Javier** (último en escena en cap-18, "Sin novedad, señor"): la mano a la gorra que no tiene, la silla corrida hacia la puerta, "cabo".
 - **Valeria** (cap-20): no aparece; entra como la razón por la que Pedro no fotografía (le sigue el teléfono).
 - **La cuota de Los Tilos** (cap-18, alguien la pagó): la recepcionista.
 

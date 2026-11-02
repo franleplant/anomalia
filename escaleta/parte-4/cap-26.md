@@ -88,6 +88,7 @@ Ninguna nueva. Progreso:
 - **P-009** (la isla de piedra): Lüderitzbucht, donde nació Vogel; la "galería de madera" y "la señora que canta" de cap-11 no se explican (H-14 sigue escondido).
 - **P-064** ("Lesen"): la última entrada del cuaderno existe y Dekker la marca; no se lee (va en el epígrafe de cap-30).
 - **P-011** (la astilla): el muchacho argentino de la entrada del 7 de julio sostuvo la caja en la ola (no se cita; ver epígrafe de cap-29).
+- **P-088** (el cable de Wade), progreso previo a la siembra (vis. 1): la pick-up que frena en la tranquera a las cuatro y no entra; Wade se mueve en página antes de que cap-29 y cap-30 siembren la pista.
 
 ## Promesas que paga
 - **P-004** (la caja H-41): la declaración de Dalldorf y las copias de MARINO, no la bitácora.
@@ -117,7 +118,7 @@ Ninguna nueva. Progreso:
 - **RV-08** (2003): la copia de su declaración, dada vuelta (vis. 3): el lector sabe que Lucía esconde algo de su padre y que es un documento con su firma.
 - **RV-11** (la mujer de la bahía): Vogel reconoce la bahía (vis. 2). Nada de la mujer: la escena no traduce la entrada de "una canción de negros" (va en el epígrafe de cap-27).
 - **PF-11** (Pedro se sacrifica): la guardia de cuatro en la ventana (vis. 2; el canal del capítulo es la guardia, sin cuerpo ni médico).
-- **El cable de cap-32 (Wade):** la pick-up de Hollis en el desvío (vis. 1): Wade se mueve en página.
+- **El cable de cap-32 (Wade, P-088):** la pick-up de Hollis en el desvío (vis. 1): Wade se mueve en página.
 - **RV-10** (1984): nada.
 
 ## Revelación
@@ -154,7 +155,7 @@ El objeto no está en escena; se leen sus reglas en documentos de otros, y Lucí
 1. **Hoja de declaración de un interrogatorio naval de julio de 1945** en Mar del Plata (forma, idioma, sello, mecanografiada o manuscrita, intérprete), para la de Dalldorf (`revelaciones.md` §7, punto 3).
 2. **Copias carbónicas y papel de 1945-1952** guardados en una caja de plomo: cómo se ven en 2026.
 3. **Posiciones, velocidad y corrientes del U-530** frente al sur de Brasil en junio de 1945 (si hay datos públicos), para que la cuenta de estima de Pedro dé un número de horas de deriva plausible sin una cifra falsa; cómo se calcula la deriva de un barco sin gobierno con la corriente de Brasil.
-7. **Rastreo de un teléfono corporativo** que estuvo prendido una noche y se apagó a las 08:00: con qué precisión y con cuánto retraso una empresa privada puede saber dónde estuvo (para la pick-up, sin tecnicismos en la página).
 4. **Vocabulario de un protocolo de las SS en 1944:** "Häftling", "Bedienungsperson" u otro término para los operadores; cómo se anotaba un fusilamiento en un registro interno.
 5. **Nombres polacos, ídish, húngaros y alemanes** de mujeres y hombres de los subcampos de Gross-Rosen en 1944 (para inventar una docena que no coincida con víctimas reales identificables; HS-04, límite).
 6. **Dina Huapi:** tipo de casas al borde de la estepa, vista al lago, viento; si una casa de un físico jubilado tendría teléfono fijo en 2026.
+7. **Rastreo de un teléfono corporativo** que estuvo prendido una noche y se apagó a las 08:00: con qué precisión y con cuánto retraso una empresa privada puede saber dónde estuvo (para la pick-up, sin tecnicismos en la página).
