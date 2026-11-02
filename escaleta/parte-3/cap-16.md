@@ -3,7 +3,7 @@
 Base: `escaleta/plan-general.md` (§1 Parte Tres, §2 cap-16, §4 epígrafes de la Parte Tres), `escaleta/hilos.md` (H-04, H-05, H-10), `escaleta/relaciones.md` (R-02, R-06, R-09), `biblia/lugares.md` §4 y §5, `biblia/personajes.md` (Pedro, Tomás). Decisiones de esta ficha: `decisiones/parte-3.md`. Epígrafe (fijo, 1996): «Acompañé al C.N. Olaciregui a tomar el té con un anciano en Villa La Angostura. No me dejaron entrar.» y el viejo que lo mira por la ventana; va en `epigrafes/parte-3.md`.
 
 ## Objetivo
-Pedro encuentra al que escribió la carta que Lucía no contestó y descubre que ya estuvo en esa puerta en 1996, sentado en el auto del visitante: fue parte del rito sin saberlo. Tomás le cuenta 1952 a medias y le cierra el camino: la física tiene que venir sola. Pedro elige callarle a Lucía lo que vio, y con eso arma, sin quererlo, el viaje solitario de ella en cap-21.
+Pedro encuentra al que escribió la carta que Lucía no contestó y descubre que ya estuvo en esa puerta en 1996, sentado en el auto del visitante: fue parte del rito sin saberlo. Tomás le cuenta 1952 a medias y le cierra el camino: la física tiene que venir sola. Pedro elige callarle a Lucía lo que vio. Con eso le deja una sola mitad de lo que sabe: que fue a la casa (lo va a saber por Tomás en cap-21), no lo del auto de 1996. El viaje sola no sale de este silencio: lo elige ella en cap-22, con el aviso de Pedro (cap-20) en el teléfono.
 
 ## POV
 Pedro Freire, 64 años (nació el 11 de septiembre de 1961), capitán de navío retirado. Junio de 2026.
@@ -47,7 +47,7 @@ Pedro Freire, 64 años (nació el 11 de septiembre de 1961), capitán de navío 
 4. Pedro vuelve a golpear. Habla a la puerta cerrada: Javier Freire, marinero, julio de 1945; un recibo firmado como testigo; un oficial de apellido Zubiría. Silencio. La puerta se abre.
 5. **El té.** Tomás pone la loza buena en la mesa: «Porque usted ya vino una vez.» (respiro). Un reloj de pared marca una hora que no es; Tomás lo corrige con la uña sin comentar (P-047). La Chola en la falda.
 6. Tomás pregunta más de lo que contesta: quién lo mandó, si el visitante sabe que vino, si la física existe "o es de la televisión". Pedro contesta sin adornos, salvo cuando le pregunta por qué en 1996 no bajó del auto: ahí da tres datos de más.
-7. Tomás cuenta 1952 a medias: la isla, la lancha de su padre, un cajón largo con flejes, dos alemanes, los de la Armada; "a uno lo dejamos vivo". No dice adónde fueron ni qué había en el cajón. Mirando por la ventana hacia la ladera, se queda quieto en mitad de una oración, un minuto, la taza a medio camino; vuelve y sigue la frase donde la había dejado (R15 sin explicar; P-060, vis. 1). Pedro lo lee como la edad (PF-07).
+7. Pedro, a la mesa, vuelve sobre lo que dijo en la puerta: su padre firmó un recibo como testigo y nunca dijo de qué. Tomás le devuelve, de testigo a testigo, lo que no le había dado: cuenta 1952 a medias, la isla, la lancha de su padre, un cajón largo con flejes, dos alemanes, los de la Armada; y en seguida, sin que Pedro pregunte: "a uno lo dejamos vivo". De su padre dice lo que dice el pueblo, con la fórmula del pueblo: «Mi padre se ahogó en el 53. Un día de lago quieto.», y cambia de tema (P-082: la versión oficial que cap-27 desmiente). No dice adónde fueron ni qué había en el cajón. Mirando por la ventana hacia la ladera, se queda quieto en mitad de una oración, un minuto, la taza a medio camino; vuelve y sigue la frase donde la había dejado (R15 sin explicar; P-060, vis. 1). Pedro lo lee como la edad (PF-07).
 8. Tomás lo despide en la puerta: que venga la física, sola; «a usted lo conocen». Pedro pregunta "¿quién?"; Tomás: «El que lo trajo.»
 9. **Martes.** Desde una playa de canto rodado del Brazo, Pedro llama a Malena: que busque quién visitaba a un viejo del Brazo Última Esperanza, un tal Yáñez, un primer domingo de mayo. Ella: «¿Y vos cómo sabés qué día venía?» y después: «¿Qué hacías vos en el 96?» Él contesta con el modelo del auto, la hora de salida, la temperatura. Malena se calla un segundo: «Pedro.» Cuelga sin despedirse (P-050).
 10. Pedro escribe el mensaje largo a Lucía; lo borra; manda tres líneas.
@@ -55,7 +55,7 @@ Pedro Freire, 64 años (nació el 11 de septiembre de 1961), capitán de navío 
 
 ## Emoción
 - **Beat 3:** vergüenza sin nombre. El lector sabe por el epígrafe lo que Pedro todavía está armando; lo carga el epígrafe de 1996 y cap-06 (el chofer que no bajó del auto). Medio: percepción alterada; Pedro ve el lugar del auto antes que la casa, y el escalón se vuelve enorme.
-- **Beat 7:** el lector reconoce el prólogo en la boca del viejo y siente lo que Tomás no dice (Brandt vivo detrás de la tierra). Medio: omisión; Tomás esquiva el dónde y la palabra "ayuda".
+- **Beat 7:** el lector reconoce el prólogo en la boca del viejo y siente lo que Tomás no dice (Brandt vivo detrás de la tierra). Tomás habla porque el otro también es hijo de un testigo: setenta y tres años de callar se abren una rendija por esa sola razón, y se cierran con el ahogado. Medio: omisión; Tomás esquiva el dónde y la palabra "ayuda".
 - **Beat 10:** la culpa de callar, en Pedro, que es la falta que él le reprocha a la Armada. Medio: acción desplazada; escribe y borra, corrige una coma de un mensaje que va a borrar.
 - **Subtexto:** Tomás sabe que el que le golpea la puerta trabajó para el visitante; Pedro sabe que el viejo tiene miedo y no pregunta de qué. Ninguno nombra a Olaciregui en voz alta: el epígrafe ya lo hizo.
 
@@ -73,7 +73,7 @@ Ninguna.
 
 ## Promesas que siembra
 - **P-065** La costa del Brazo cae a pique: la lancha fondeada con mucho cabo casi contra la ladera, los buzos que bajan pegados a la piedra; Pedro lo anota en el ticket.
-- Progreso de **P-047** (el reloj de pared que Tomás corrige con la uña), **P-060** (el minuto quieto mirando la ladera, vis. 1), **P-019** (el visitante "una vez por año"; Tomás no dice el día: lo dice Pedro sin darse cuenta, ver beat 9), **P-024** ("a uno lo dejamos vivo"), **P-025** (Tomás sabe dónde y no lo dice), **P-050** (la llamada), **P-041** (el domingo que falta).
+- Progreso de **P-047** (el reloj de pared que Tomás corrige con la uña), **P-060** (el minuto quieto mirando la ladera, vis. 1), **P-019** (el visitante "una vez por año"; Tomás no dice el día: lo dice Pedro sin darse cuenta, ver beat 9), **P-024** ("a uno lo dejamos vivo"), **P-025** (Tomás sabe dónde y no lo dice), **P-082** ("se ahogó en el 53, un día de lago quieto": la versión del pueblo, que cap-27 desmiente), **P-050** (la llamada), **P-041** (el domingo que falta).
 
 ## Promesas que paga
 - **P-017** El muchacho del auto: «Usted es el muchacho del auto.» paga la siembra de cap-06 (el chofer joven que no bajó) y la del epígrafe; se relee en cap-18 y cap-27.

@@ -51,12 +51,12 @@ Tomás Yáñez, 90 años. Junio de 2026.
 2. Cuando vuelve la mirada a la cocina, el reloj de pared marca once minutos menos que la radio. Corrige los tres relojes de la casa; el de bolsillo de su padre, también. No es la noche: es la mañana. Cierra la cortina (P-047, P-060).
 3. A la tarde, el ruido del ripio. Lucía, sola, con una valija chica, se presenta por el apellido. Él la reconoce de la televisión. «Usted vino sola.» «Usted me lo pidió.» Él pregunta por qué tardó; ella: estuvo en Bariloche desde el 24, esperando que la encomienda le llegara a él antes que ella (cubre los días del 24 al 28).
 4. El té: esta vez no en la loza buena (la loza buena es para el visitante y para el que vino una vez; ella es otra cosa). Lucía apoya el termómetro de contacto en la taza, se disculpa, y le pregunta cuántos minutos atrasa cada reloj y desde qué año. Él le contesta con exactitud de lanchero; ella anota.
-5. Tomás le dice que vino un caballero de la Armada, a principios de mes, y que él le dijo que viniera ella. Lucía se queda quieta con la lapicera; saca el teléfono, mira un mensaje (Tomás no sabe cuál: el lector sí, el aviso de Pedro, y el del 9, "Estoy en La Angostura"), y lo pone boca abajo sobre el hule. Es la cara de quien ata un cabo, no la de quien se entera. Tomás no dice lo del auto de 1996.
+5. Tomás le dice que vino un caballero de la Armada, a principios de mes, y que él le dijo que viniera ella. Lucía se queda quieta con la lapicera; saca el teléfono, mira un mensaje (Tomás no sabe cuál: el lector sí, el aviso de Pedro, y el del 9, "Estoy en La Angostura"), y lo guarda en el bolsillo de la campera, junto a la carta de él (el boca abajo es de Valeria; Lucía guarda). Es la cara de quien ata un cabo, no la de quien se entera. Tomás no dice lo del auto de 1996.
 6. Ella le cuenta lo que vio en la ronda: una cámara de piedra con dos cuerpos. Tomás pone la gata en la falda. «No sé dónde es eso.» (miente; la gata en la falda es su señal, desde cap-16). «¿Y usted qué quiere ver ahí?» Ella no contesta.
 7. **Escena 3.** De noche, desde el sillón, a oscuras, Lucía agrega sin que se lo pidan: uno de los dos no estaba tirado; estaba sentado contra algo grande, recostado, como si hubiera esperado. Tomás, en la cama, entiende lo que el lector ya sabe: el que dejaron vivo (P-024). Oye el compresor hasta las diez; después, el silencio; hace la cuenta de cuánto túnel le falta a la Custodia. Se levanta antes del alba, corrige los relojes, y cuando ella se despierta le dice solo: «Esta noche. Remo yo.»
 8. **Martes, el pueblo:** van en el colectivo urbano a comprar pilas y pan; en el almacén Lucía lee un mensaje en el teléfono y lo apaga. Vuelve cambiada; no dice qué. Tomás no pregunta (el lector, que dejó a Julián perdido en cap-19, sospecha).
 9. **Respiro:** Tomás lleva a la Chola a la casa del vecino y le explica, de usted, por qué se queda ahí esta noche: «Usted ya está grande para estos paseos.» Le pide el bote a remo al vecino sin explicar; el vecino mira la lancha de Tomás en el muelle y no pregunta (en el Brazo nadie pregunta). A Lucía, de vuelta, le dice por qué no la lancha: «El motor se oye hasta Correntoso. Y esa lancha la conocen.»
-10. De noche, sin luna, rema él, despacio, pegado a la costa. Lucía lleva la linterna, el cronómetro, la planilla en una bolsa de nailon. En un tramo, Tomás saca el remo y lo hunde vertical contra la piedra: no toca fondo. «Acá no hay playa abajo. Cae derecho.» (P-065).
+10. De noche, sin luna, rema él, despacio, pegado a la costa. Lucía lleva la linterna, el cronómetro, la planilla en una bolsa de nailon, un par de medias secas en la misma bolsa y dos mantas de la casa, una para cada uno (Tomás no se saca la campera). Cuando ella acomoda las mantas en el fondo del bote, Tomás: «En este no entra ni un cajón de manzanas.» (el bote lleva dos personas y nada más; la lancha era la que cargaba). En un tramo, Tomás saca el remo y lo hunde vertical contra la piedra: no toca fondo. «Acá no hay playa abajo. Cae derecho.» (P-065).
 11. La visera de roca negra, la boca de agua abierta por el lago bajo, el ruido del agua golpeando adentro. Tomás amarra a una raíz. No mira hacia adentro. Ella le pide que la espere afuera. «Yo ya lo toqué una vez. No lo toco más.» (P-048). Lucía le pregunta cuánto perdió; «tres horas»; ella lo anota.
 12. **Gancho:** Lucía agacha la cabeza y pasa la visera; Tomás, con la linterna de mano y el reloj de su padre, se da vuelta de espaldas a la cueva, y entra detrás de ella así, de espaldas (decisión).
 
@@ -73,7 +73,7 @@ Tomás le explica a la Chola, de usted, por qué se queda con el vecino esta noc
 ## Relaciones
 - **R-08, Lucía y Tomás:** de la carta a la confianza; él le miente una vez (no sabe dónde) y esa noche decide llevarla.
 - **R-09, Pedro y Tomás** (a distancia): Tomás calla lo de 1996 a Lucía.
-- **R-01, Lucía y Pedro** (a distancia): Lucía ata que Pedro vino antes y no le dijo, con el aviso que le mandó en el teléfono y que ella no siguió; el capítulo no le da más reacción que la lapicera quieta y el teléfono boca abajo.
+- **R-01, Lucía y Pedro** (a distancia): Lucía ata que Pedro vino antes y no le dijo, con el aviso que le mandó en el teléfono y que ella no siguió; el capítulo no le da más reacción que la lapicera quieta y el teléfono guardado en el bolsillo.
 
 ## Escena grande
 Ninguna (prepara EG-4, cap-22).
@@ -81,7 +81,7 @@ Ninguna (prepara EG-4, cap-22).
 ## Promesas que siembra
 - **P-048** "Yo ya lo toqué una vez. No lo toco más." (siembra junto con cap-14).
 - Progreso de **P-065** (el remo que no toca fondo), **P-047** (los relojes, más atrasados que nunca), **P-060** (los minutos de Tomás, ahora de día), **P-025** (Tomás miente que no sabe, y después la lleva), **P-024** (el hombre recostado: Tomás entiende que es el que dejaron vivo).
-- Siembra sin ID para cap-22 y cap-23: la lancha de Tomás es la única que la Custodia conoce y la que no usan esa noche.
+- Siembra sin ID para cap-22 y cap-23: la lancha de Tomás es la única que la Custodia conoce, la que no usan esa noche, y la única de esa costa que carga peso (el bote del vecino lleva dos personas y nada más; beat 10: «En este no entra ni un cajón de manzanas.»).
 
 ## Promesas que paga
 Ninguna completa. P-025 y P-060 se pagan en cap-22.

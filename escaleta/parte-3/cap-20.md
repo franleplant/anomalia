@@ -43,10 +43,10 @@ Pedro Freire, 64 años (nació el 11 de septiembre de 1961). Junio de 2026.
 - **La decisión:** rechazar la clínica para su padre. Costo: el cuidado de Javier, que él solo no puede pagar; y entiende que Caroline sabe de Javier porque se lo contó Olaciregui. Pregunta moral: no vende a su padre por su padre.
 
 ### Escena 4 — Constitución (domingo 28). Escena de reacción.
-- **Objetivo de Pedro:** volver a Mar del Plata para el domingo con Javier.
+- **Objetivo de Pedro:** llegar a Mar del Plata esa noche para ver a Javier el lunes temprano. (Es el segundo domingo de junio que no pasa con su padre, después del 7: P-041. El tren llega de noche; Javier lo ve el lunes. Cap-24 no puede decir que el 7 fue el único.)
 - **Conflicto:** en el andén lo espera Valeria Medina, que le rastrea el teléfono; duda delante de él, pregunta por el procedimiento, y le avisa; y le dice por qué ahora: la Custodia aceleró desde que él fue al Brazo. Después, en el tren, Lucía no atiende, y Gastón le escribe que ella sale mañana sola.
 - **Resultado:** no, y además: van a mover algo en el Brazo, su visita a esa casa lo apuró, y Lucía va hacia ahí sola.
-- **La decisión (cierra la reacción):** escribir el aviso que en cap-16 borró, y esta vez mandarlo: «Van a mover algo en el Brazo, frente a lo de Yáñez. No vaya sola. Espéreme: llego el miércoles. P.» Y seguir hasta su padre: Mar del Plata esa noche, Javier el lunes temprano, vuelo el martes 30, Villa La Angostura el 1 de julio (cap-23). Costo: el mensaje dice, sin decirlo, que él conoce esa casa (la mitad de lo que calló), y aun así llega tarde. Ya no puede callar con el motivo de cap-16: hay un peligro con fecha. Pregunta moral: la guardia con su padre contra la guardia que le debe a Lucía; avisa, que es lo que la Armada no hizo, pero no va.
+- **La decisión (cierra la reacción):** escribir el aviso que en cap-16 borró, y esta vez mandarlo: «Van a mover algo en el Brazo, frente a lo de Yáñez. No vaya sola. Espéreme: llego el miércoles. P.» Y seguir hasta su padre: Mar del Plata esa noche, Javier el lunes temprano, vuelo el martes 30 (el último del día, el único con lugar en temporada alta, que aterriza de noche en Bariloche), Villa La Angostura el miércoles 1 a la mañana (cap-23). Costo: el mensaje dice, sin decirlo, que él conoce esa casa (la mitad de lo que calló), y aun así llega tarde. Ya no puede callar con el motivo de cap-16: hay un peligro con fecha. Pregunta moral: la guardia con su padre contra la guardia que le debe a Lucía; avisa, que es lo que la Armada no hizo, pero no va.
 
 ## Beats
 1. **Apertura en diálogo:** «Te estoy grabando, eh.» Malena, con la regla al costado de una fotocopia de un memo del FBI, le muestra a su padre el dato: MARINO, "Argentine naval officer, Naval Intelligence", sin nombre (P-022; PF-01 empieza a desarmarse).
@@ -55,11 +55,11 @@ Pedro Freire, 64 años (nació el 11 de septiembre de 1961). Junio de 2026.
 4. Afuera, en la vereda, Malena le dice de dónde vino el dato del lote Huemul: se lo pasó su padrino en abril, "por si te sirve para lo de la Base" (R-18). Pedro no contesta; mira la puerta giratoria del hotel como miraría una salida.
 5. **Respiro:** padre e hija comen de parados en un bar de Constitución, un sándwich de miga y un café con leche, discutiendo cuántas fotos son "demasiadas" para una nota (Malena y su regla); ella le dice "pa" dos veces sin darse cuenta.
 6. **El sábado**, Caroline: inglés corporativo y castellano de escuela, agua sin gas a temperatura ambiente, guantes de cuero fino que no se saca. La oferta con cifra: una clínica en Boston para Javier, traslado médico, la deuda de Los Tilos cancelada; a cambio, lo que su padre guardó y "su colaboración con nuestro estudio batimétrico del lago". Dice "my grandfather" sin nombre.
-7. Pedro pregunta, una sola vez, cómo sabe lo de Los Tilos. Caroline sonríe y no contesta. Él pregunta por qué no se lo saca a la física, que la tiene en el bolsillo (prueba si Caroline sabe dónde está la astilla). Caroline: «A stone with an invoice is an asset. A stone taken is a lawsuit.» (por qué Wade compra y no quita, después de la caleta: `personajes.md`, Caroline reta a Hollis por escrito). Pedro se levanta, dice "negativo" (en serio) y deja la propina exacta.
+7. Pedro pregunta, una sola vez, cómo sabe lo de Los Tilos. Caroline sonríe y no contesta. Pedro no nombra la astilla. La nombra ella, al guardar la carpeta: «Your friend the physicist keeps it in her pocket. I know. I'd rather have a receipt.» Y después: «A stone with an invoice is an asset. A stone taken is a lawsuit.» Pedro no contesta: entiende que Wade sabe dónde está la pieza y elige, por ahora, no tocarla, y que "por ahora" depende de una factura. (por qué Wade compra y no quita, después de la caleta: `personajes.md`, Caroline reta a Hollis por escrito). Pedro se levanta, dice "negativo" (en serio) y deja la propina exacta.
 8. **El domingo**, en el andén del tren a Mar del Plata, Valeria Medina, de civil, un teléfono boca abajo. No se presenta: «Usted no me conoce de ningún lado.» Pregunta si lo que él leyó en el archivo "estaba dentro del procedimiento". Pedro no le contesta eso; le dice qué firmó su padre en 1945.
 9. Valeria duda y avisa: «Van a mover lo de Última Esperanza.» Y antes de irse: «Desde que usted fue al Brazo, aceleraron.» Se va antes de que el tren arranque (P-051; R-12; la reapertura de la ladera queda atada a la visita de Pedro del 8 de junio).
 10. En el tren, Pedro llama a Lucía. No atiende. Llama otra vez. Le escribe Gastón: «Mañana temprano se va a La Angostura. Dice que el viejo la espera a ella sola. No me dijo más.»
-11. Pedro escribe el aviso, como en cap-16; esta vez corrige una palabra y lo manda (decisión).
+11. Pedro escribe el aviso, como en cap-16, con todo lo de la semana sumado: Valeria, y una americana que sabe en qué bolsillo está la astilla. Esta vez corrige una palabra y lo manda (decisión).
 12. **Gancho:** el mensaje figura como leído a los pocos minutos. Ella no contesta. Pedro mira por la ventanilla la pampa que se oscurece; el tren sigue hacia Mar del Plata (pregunta: ¿va a esperar?).
 
 ## Emoción
@@ -86,7 +86,9 @@ Ninguna.
 - Ninguna nueva. Progreso de **P-022** (MARINO, oficial naval sin nombre), **P-051** (Valeria duda y avisa), **P-053** (Caroline y "my grandfather"; el pacto), **P-050** (socios; "pa"), **P-019** (Malena recibe la lista de bautismos que va a cruzar en cap-27), **P-039** (epígrafe de 2016: la primera guardia de cuatro), **P-018** (Malena tiene el índice de 1997 y no lo lee todavía).
 
 ## Promesas que paga
-Ninguna completa: es un capítulo de progreso y de alianzas. (MARINO como Zubiría y la cortina se pagan en cap-26 y cap-30.)
+- **P-084** De dónde sacó Malena el dato del lote Huemul: en la vereda del hotel le cuenta que se lo pasó su padrino en abril, "por si te sirve para lo de la Base" (beat 4; eco de "de prensa del Centro", cap-04, y de "una fuente", cap-11).
+
+El resto es progreso y alianzas. (MARINO como Zubiría y la cortina se pagan en cap-26 y cap-30.)
 
 ## Pistas
 - **PF-01** empieza a desarmarse: el informante de Hitler era un oficial naval argentino (vis. 3; el lector todavía no sabe que era Zubiría ni para qué).

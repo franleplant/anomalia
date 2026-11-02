@@ -47,7 +47,7 @@ Lucía Etchart, 45 años, física del CAB suspendida. Junio de 2026.
 
 ## Beats
 1. **Apertura en acción:** Lucía, en la puerta de la casa comunitaria, apoya el dorso de la mano en el vidrio de la vitrina y después el termómetro de contacto en la tapa de la cajita de madera, antes de que nadie le dé permiso; Funes, a dos metros, la está contando con el dedo.
-2. Ismael en campera de jean: le muestra la piedra, del tamaño de una nuez, tocándola con dos dedos, nunca con la palma. La historia: el abuelo albañil de la obra de Huemul, el cajón de descarte del Laboratorio 2, "se la llevó porque estaba tibia", 1950 (P-044). Lucía mide: tres grados sobre el ambiente. La astilla, en el bolsillo de su campera, envuelta en el pañuelo de Javier.
+2. Ismael en campera de jean: le muestra la piedra, del tamaño de una nuez, tocándola con dos dedos: para mostrarla, nunca con la palma (liturgia del Umbral; no cambia el costo). La historia: el abuelo albañil de la obra de Huemul, el cajón de descarte del Laboratorio 2, "se la llevó porque estaba tibia", 1950 (P-044). Lucía mide: tres grados sobre el ambiente. La astilla, en el bolsillo de su campera, envuelta en el pañuelo de Javier.
 3. Julián, veinte años, le explica el vocabulario del grupo en serio ("subir", "pedir permiso", "los Hermanos") y le dice "Nadi" a su hermana; Nadia, con la manta térmica doblada en la mochila, lo corrige con cariño (respiro).
 4. Hollis en la puerta, preguntando "por la piedra", con castellano de manual; Lucía ve por la ventana la pick-up de culata. Le dice a Funes: «Ese hombre es peligroso.» No explica. Funes lo saca con una mano en el codo, sin violencia visible, y se queda mirando la calle (P-054, H-06).
 5. **El hostal:** el péndulo de un kilo colgado de la percha de la puerta, la astilla en la palma, sesenta segundos; después la deja caer sobre el pañuelo de Javier, abierto en la mesa (suelta: ahí empieza la ausencia y ahí arranca la cuenta del video, R17); el teléfono filmando. Al volver mira el video: unos trece minutos de mujer inmóvil, contados desde que la astilla toca el pañuelo. "13?" en la planilla. Pone al lado la columna de mayo: Bariloche 25, Mar del Plata 17, la caleta 19.
@@ -111,7 +111,7 @@ Que en la piedra del Umbral el que pide paga más y los demás menos, y que vein
 - **R9 y R10 (se muestran y se miden):** la cadena de la ronda entra junta en la ausencia y ve lo mismo; el foco paga alrededor de la séptima parte. Lucía lo cronometra; no resuelve nada todavía.
 - **R12 (se muestra):** pedir lo que no está grabado devuelve lo que el testigo tiene en primer plano.
 - **R8 (dato con duda):** trece minutos en Capilla, anotados con signo de pregunta.
-- **R1 y R13**: la ronda es sin guantes; los guantes cortan. Ismael toca con dos dedos (cobra menos, sin saberlo).
+- **R1 y R13**: la ronda es sin guantes; los guantes cortan. Ismael la muestra con dos dedos: es liturgia, no regla. Mostrarla sin pedir nada cuesta el piso de R2 (segundos), con dos dedos o con la palma; el costo sube con lo pedido, la atención y la mano encima (R2, R17), no con cuánta piel toca.
 - **R17 (se muestra sin nombre):** Ismael deja la piedra en la cajita al "subir"; Lucía suelta la astilla sobre el pañuelo antes de que arranque la cuenta. Nadie se queda con la mano encima.
 
 ## Apertura
