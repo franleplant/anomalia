@@ -2,12 +2,12 @@
 
 Esta guía gobierna toda la prosa del libro: capítulos, epígrafes y cualquier texto que llegue al lector. Ante una duda que la guía no resuelve, se elige la opción más sobria. Si `biblia/lecciones.md` contradice esta guía, manda esta guía. Las normas de forma (números, siglas, cursivas, lenguas extranjeras) están en `biblia/hoja-de-estilo.md`. La guía solo cambia con una entrada en `decisiones.md`.
 
-La voz combina dos registros que se alternan según la escena:
+La voz combina dos registros que se alternan según la escena. **La base es el claro**: la voz que se eligió en el piloto (cap-01) es seca, específica y áspera, y el culto entra sobre ella, no al revés.
 
-- **Registro culto** (sección 2): léxico amplio y algo antiguo, adjetivos inesperados, ironía seca, precisión de inventario. Manda en aperturas de capítulo, reflexión, descripción de lugares y épocas, documentos y epígrafes.
-- **Registro claro** (sección 3): prosa transparente, concreta, visual, con la geografía de la escena siempre legible. Manda en acción, en el uso del objeto y en todo momento donde el lector necesite entender qué pasa y dónde está cada uno.
+- **Registro claro** (sección 3): prosa transparente, concreta, visual, con la geografía de la escena siempre legible. Es la voz por defecto del libro: manda en acción, en el uso del objeto, en el trabajo del personaje y en todo momento donde el lector necesite entender qué pasa y dónde está cada uno.
+- **Registro culto** (sección 2): precisión de inventario, enumeración heterogénea, ironía seca, alguna frase larga bien construida y, con mucha menos frecuencia, una palabra antigua o un adjetivo inesperado. Pesa más en documentos y epígrafes, en la descripción de lugares y épocas y en los momentos en que el personaje tiene tiempo para mirar; en la narración aparece sobre todo como exactitud, no como adorno.
 
-Una misma escena puede pasar de un registro al otro. La regla práctica: **cuanto más rápido ocurre algo, más clara es la frase; cuanto más tiempo hay para mirar, más rica**.
+Una misma escena puede pasar de un registro al otro. La regla práctica: **cuanto más rápido ocurre algo, más clara es la frase; cuanto más tiempo hay para mirar, más rica**. Rica quiere decir más exacta y mejor ordenada antes que más ornamentada: el narrador mira con el oficio del personaje y no se luce.
 
 ---
 
@@ -15,7 +15,7 @@ Una misma escena puede pasar de un registro al otro. La regla práctica: **cuant
 
 ### 1.1 Variedad
 - Español culto general, con tono argentino. La argentinidad está en la mirada, la ironía, los lugares, los objetos y el diálogo; no en el léxico de la narración.
-- La narración usa un vocabulario más amplio que el del habla rioplatense actual: palabras correctas que el uso argentino fue abandonando y que el español culto y el peninsular conservan.
+- La narración usa un vocabulario más amplio que el del habla rioplatense actual: palabras correctas que el uso argentino fue abandonando y que el español culto y el peninsular conservan. Esa amplitud está, sobre todo, en la palabra exacta: la del oficio del personaje de punto de vista (el instrumento, el procedimiento, la pieza) y el nombre preciso de los objetos. La palabra antigua es la excepción, no la textura.
 - Nunca peninsularismos coloquiales que rompan el mundo argentino: nada de *vale*, *tío*, *coche*, *ordenador*, *móvil*, *gafas*, *zumo*, *conducir*, *aparcar*. Para los objetos cotidianos se usa el nombre argentino o el término culto neutro: *anteojos*, *automóvil* o *auto*, *teléfono*, *manejar*, *estacionar*, *computadora*.
 
 ### 1.2 Ejemplos del registro (no es una lista para usar)
@@ -63,6 +63,8 @@ Pocos adjetivos, y los que hay sorprenden: atribuyen a una cosa una cualidad que
 
 Mal: *el viejo, oscuro y tenebroso edificio abandonado*.
 Bien: *el edificio, que nadie había tenido la cortesía de demoler*.
+
+La hipálage y el adjetivo moral se gastan rápido: unos pocos por capítulo, en los momentos quietos. Muchas veces el adjetivo mejor es el que mide (un color exacto, un tamaño, un estado: *cuarteado*, *gastado hasta el cemento*), y el detalle concreto hace el trabajo que haría el adjetivo inesperado.
 
 ### 2.2 Enumeración heterogénea
 Listas que mezclan lo trivial, lo íntimo y lo inquietante, en un orden que parece casual y no lo es. El último elemento es el que importa.
@@ -233,7 +235,7 @@ Se buscan y se reemplazan siempre:
 - Metáforas de luz contra sombra para el bien y el mal.
 - Las vecinas de estas frases también cuentan: *una combinación de*, *aquello no tenía forma de miedo*, *dejó escapar el aire*. Cambiar la palabra no cambia el tic.
 
-Los símiles (*como si*, *como un*, *como una*) no están prohibidos, pero se gastan: `libro.py metricas` los cuenta por capítulo, y un capítulo muy por encima del promedio del libro se revisa.
+Los símiles (*como si*, *como un*, *como una*) no están prohibidos, pero se gastan: `libro.py metricas` los cuenta por capítulo, y un capítulo muy por encima del promedio del libro se revisa. La comparación de molde *como quien…* o *con la cara (la lentitud, la honestidad) de quien…* es la que antes se vuelve tic: como mucho una por capítulo, y el símil nunca cierra un párrafo.
 
 ### 6.4 Verificación
 El `corrector` en modo mecánico (modelo barato) recorre cada borrador: corrige la tipografía (rayas, diálogo, comillas, signos, espacios, separadores, nombres) y lista lo demás de esta sección (frases vetadas, contrastes, calcos, gestos, doblaje, voseo mezclado), distinguiendo uso literal de muletilla y narración de diálogo. `libro.py metricas` y `libro.py repeticiones` miden lo que se puede contar (largo de oraciones y párrafos, símiles, marcas de cautela, palabras de 1.2, ecos entre capítulos); sus alertas orientan a los editores y nunca bloquean. Ningún capítulo se cierra con ítems CORREGIR sin atender, salvo que quede `cerrado-con-pendientes` y anotado en `informes/pendientes.md`.
