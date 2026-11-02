@@ -1,8 +1,10 @@
 # Crítica de continuidad: fichas del epílogo
 
-Agente: continuidad (modo diseño). Ficha revisada: `escaleta/epilogo/cap-99.md`, con `decisiones/epilogo.md`. Contra `biblia/sistema.md` (R7, R8, R12, R13, R20, R21, §1, §3 y §6), `biblia/historia-secreta.md` (HS-02, HS-07, HS-17), `biblia/revelaciones.md` (RV-11, PF-09, PF-12, PF-13, §6), `biblia/final.md` (§0, §11), `biblia/personajes.md`, `escaleta/plan-general.md` (caps. 35 a 38 y 99, §6), `escaleta/hilos.md`, `escaleta/relaciones.md`, `investigacion/anomalia-atlantico-sur.md` y `ledger.md`.
+Agente: continuidad (modo diseño). Ficha revisada: `escaleta/epilogo/cap-99.md` (cuarta tanda), con `decisiones/epilogo.md`. Revisé el sistema (`biblia/sistema.md` §0, §1, R1, R2, R7, R9, R10, R13, R15, R16, R20, R21) y las promesas contra `ledger.md`. Para los pagos y los pedidos leí también las fichas que el epílogo cobra o de las que depende: cap-00, cap-04, cap-11, cap-13, cap-26, cap-33, cap-35, cap-36, cap-37 y cap-38, además de `biblia/historia-secreta.md` (HS-02, HS-17), `biblia/final.md` §11, `biblia/personajes.md` (Abigail) y `escaleta/relaciones.md`.
 
-Criterio (el de las críticas de diseño): **GRAVE** es un uso planeado que rompe una regla del objeto, una regla que resuelve algo antes de que el lector la vea, un pago sin siembra o dos piezas que dicen cosas opuestas sobre un hecho que la ficha usa. **AJUSTA**: no rompe, pero la ficha o una ficha anterior tiene que cambiar. **NOTA**: precisión.
+Criterio, el mismo de las vueltas anteriores. **GRAVE**: un uso planeado que rompe una regla del objeto, una regla que resuelve algo antes de que el lector la vea, un pago sin siembra o dos piezas que dicen cosas opuestas sobre un hecho que la ficha usa. **AJUSTA**: no rompe nada, pero una ficha tiene que cambiar. **NOTA**: precisión.
+
+Lo que las vueltas anteriores pedían y ya está resuelto: la astilla en el pañuelo, en cap-99 y en cap-38 («Ella no lo desenvuelve: cierra la mano sobre la tela.»); la entrada del 28 de marzo copiada de cap-04 tal cual, sin palabra escrita; la peregrina joven del Umbral, que en cap-33 la ve de espaldas y no oye el nombre; la mujer de espaldas en cap-37; la astilla declarada en cap-36 sin secuestro ni publicidad; el motivo de Malena en acto (cap-36, «ni para la causa ni para Malena»); la edad de Lucía (46); «hora argentina» y «sin correlato regional».
 
 ---
 
@@ -10,70 +12,91 @@ Criterio (el de las críticas de diseño): **GRAVE** es un uso planeado que romp
 
 | uso | resultado |
 |---|---|
-| Ningún uso en escena. «No hay contacto en escena y nadie usa el objeto.» | Correcto en las dos escenas, salvo la mano en el bolsillo: ver G-1. |
-| La mano de Lucía «sobre la astilla» en la última línea | **Choca con R1, R2 y R13 si hay piel** (G-1). |
-| R13: Vogel grabado en 1944 con su infancia | Cuadra. R13 graba «en cualquier lugar del planeta», así que Silesia (afuera) no importa. Lüderitz en 1906 estaba fuera de la AAS (34.320 nT), pero eso no cuenta: la infancia entra por la memoria de Vogel en 1944, no por el lugar. |
-| R7 y R20: Javier en 1945, la peregrina en cap-33, Lucía en cap-37 | Cuadra. Javier pidió quietud y vio fragmentos del primer plano; la peregrina, con el núcleo muy despierto (R20, segundo párrafo); Lucía, al final de la sesión (ver N-7 de `critica-continuidad-diseno-2.md`, que depende de la ficha de cap-37). |
-| R20: la astilla no da la cara | Cuadra. La cara se grabó por la mano de Vogel en el casco, no a través de la astilla. Con la astilla llegan solo fragmentos sin pedirlos. Mostrársela a Abigail exige que ella esté ausente (R7) y en cadena con Lucía como foco, con la mano en el núcleo (R9, R20). La ficha lo deja implícito en «la mano en el núcleo» y alcanza. |
-| R8: «en doce años Lüderitz va a estar más hondo que el Brazo hoy» | Cuadra. Lüderitz 2026: 26.230 nT; Brazo y Villa La Angostura 2026: 25.220-25.280; Lüderitz baja unos 80 nT por año (`anomalia-atlantico-sur.md`, puntos 3 y 4). 980/80 = 12,3 años. |
-| R12: la palabra de Javier es testimonio | Cuadra. |
-| R21: sin eco | Cuadra. La palabra es memoria (HS-07, HS-17). La nota de Gastón dice lo mismo que `sistema.md` R21: caída de las 02:14 sin explicación natural y Hermanus sin registro. |
-| §1: «la astilla tibia no es señal de nada nuevo» | Cuadra: el objeto está «más tibio que el aire (unos grados, siempre, en cualquier clima)». |
+| Ningún uso en escena: «No hay contacto de piel en escena y nadie usa el objeto.» | Cuadra en las dos escenas. |
+| La última línea, con la mano sobre el pañuelo: «le faltaría desatarlo» | Cuadra. R13 excluye «el pañuelo de Javier», así que no hay lectura ni cobro (R2, piso), y la tentación queda literal. |
+| R15 con la astilla a menos de un palmo, en Mar del Plata (P alta), en el momento de mayor atención de Lucía | Cuadra, pero la ficha no dice por qué (ver N-3). |
+| R7 y R20: la cara solo la ve quien está ausente; con la astilla, fragmentos; entera, solo con la mano en el núcleo | Cuadra. |
+| R7, la hipótesis de Lüderitz (beat 11) | Cuadra como hipótesis que Lucía no resuelve. El texto de R7 todavía se lee en contra (ver N-2). |
+| R8: «si el núcleo alguna vez estuviera allá no se dormiría»; «en doce años Lüderitz va a estar más hondo que el Brazo hoy» | Cuadra (Lüderitz ya está adentro en 2026; 980 nT a unos 80 por año dan 12,3 años). |
+| R12 y R21: la palabra es memoria de 1945, no eco | Cuadra con HS-17. |
+| R13: la infancia de Vogel, grabada como recuerdo cuando lo toca en 1944; el «chico rubio» visible | Cuadra. R13 graba «lo que la persona ve en ese momento, lo que recuerda, lo que es»: el chico puede estar en el recuerdo. |
+| **R9: quién oyó el nombre en la sesión de septiembre** | **Choca** (G-1). |
 | Primera Ley | Nada se resuelve con el objeto. La pregunta de Abigail queda abierta. |
 
 ---
 
 ## 2. GRAVE
 
-**G-1. La mano sobre la astilla, con piel, cobra.** La última línea está fijada en `final.md` §0: «Lucía tenía la mano en el bolsillo, sobre la astilla, y la astilla estaba tibia.» La ficha la escribe en el momento de mayor atención de Lucía: «Lucía piensa qué haría falta para darle la cara a Abigail». Pero el sistema dice:
-- R13: «Cualquier contacto de piel desnuda con el material» graba.
-- R2, piso: «Todo contacto de piel cobra algo aunque no se pida nada»; dentro de la Anomalía, «segundos a un par de minutos». Mar del Plata 2026 es el lugar más hondo de la escena (P 8.950, fuerza 1,33).
-- R2: «La atención intensa sin pedido concreto se cobra como pedido». Y R1: «"Atención" es querer algo con fuerza mientras se lo toca».
+**G-1. La cadena de cap-37 vio lo mismo que Lucía, y el epílogo da por hecho que el nombre lo oyó ella sola.**
+El epílogo está armado sobre una sola testigo del último instante: Lucía «lo oyó en el último instante de septiembre (cap-37)»; Abigail llama a la abuela y «le dice en nama que está delante de la que la vio»; en el beat 10, el que podría mirar «con lo que hay en este cuarto, solo podría ser ella».
 
-Con piel, Lucía quiere ver la cara mientras toca la astilla. Eso es un pedido de mostrar: ausencia, inmóvil delante de Abigail, y fragmentos sin pedirlos (R20). Un lector que siguió la planilla durante cuatro Partes lee en la última línea del libro que la protagonista se va o que la regla se rompió. Además, la ficha se contradice: dice «nadie toca nada» (Reglas, R8) y al mismo tiempo pone la mano «sobre la astilla».
-**Arreglo (sin tocar la línea fijada):** la astilla está en el bolsillo envuelta en el pañuelo de Javier, como desde cap-00, cap-04 y cap-08. El pañuelo no cuenta como piel (R13: «No cuentan: guantes, ropa, papel, el pañuelo de Javier»). La tibieza se siente a través de la tela. Agregar una línea en Recordatorios («La astilla», beat 5) y en Reglas del objeto en juego: la mano sobre el pañuelo, no sobre la piedra, y la tentación es desatarlo. Pedido a cap-38: Pedro le da la astilla envuelta en el pañuelo. Pasa lo mismo con el eco de cap-00 («la mano en el bolsillo, sobre la astilla tibia»): allí ya está «envuelta en su pañuelo» (cap-00, P-011), así que la rima queda exacta.
+Pero R9 dice de la cadena: «Todos entran juntos en la ausencia y ven lo mismo.» En cap-37 la cadena son unas ciento ochenta personas, «gente sentada mano con mano en cuatro filas que salen de Lucía», con Susana, Dekker e Ismael. Y el último instante no está separado de lo que ven los demás: «Al final, cuando el pedido ya despertó del todo al núcleo», «Se oye el nombre. Lucía no sabe de quién es.» Según el sistema, ese nombre lo oyeron todos. En cap-38, al alba, «Los que despiertan dictan, de a uno, lo que oyeron.», con la cámara de Malena encendida, y la Lista entra a la causa. Así que en noviembre circularía, además del testimonio de la peregrina, el de decenas de personas que oyeron un nombre con chasquidos que nadie supo escribir. Entonces Lucía no es «la que la vio» y la apertura documental pierde su razón de ser. `informes/estructura-fichas-epilogo.md` marca lo mismo desde la lógica de la trama; acá lo marco porque es una contradicción con una regla del sistema.
+
+La prueba a ciegas no se cae: la entrada de Rosa es del 28 de marzo, anterior a todo. Lo que se cae es la exclusividad.
+
+**Arreglo (recomendado, (a): no toca cap-99 y le cuesta una línea a tres piezas):**
+- `biblia/sistema.md` R9, una precisión que se desprende de R2 y de R10: la cadena ve lo mismo mientras está adentro, pero cada uno vuelve cuando terminó de pagar lo suyo. Lo que el núcleo despierto agrega por su cuenta al final de un pedido largo, cuando lo pedido ya se mostró (los fragmentos de R7, «Con el núcleo muy despierto»), le llega solo a quien sigue adentro, y en una cadena grande esa persona es el foco, el que más paga («el foco paga alrededor de la séptima parte del total»). No resuelve nada con el objeto: dice quién oyó qué.
+- Cap-37, beat 12: que el último instante quede marcado como posterior a lo pedido y como de Lucía sola (por ejemplo, *ya sin las manos de los otros*), sin explicar la regla.
+- Cap-38, beat 2: una línea desde Pedro de que nadie de la cadena trae otra cosa que los nombres de Hanna (cap-38 ya dice «Los nombres no son los mismos para todos; se superponen.»; falta que ninguno dicte un nombre con chasquidos).
+
+(b) La otra salida es aceptar que muchos lo oyeron. Entonces cap-99 cambia: el beat 1 abre con la Lista o con varios testimonios, la condición de la abuela deja de apuntar a una persona y Abigail busca a la foco por otra razón. Es más caro, y tampoco resuelve A-1.
 
 ---
 
 ## 3. AJUSTA
 
-**A-1. Edad de Lucía.** La ficha dice «Lucía Etchart, 45 años, imputada en la causa, fuera de la CNEA (marzo de 2027)». `personajes.md`: «Nacida el 14 de febrero de 1981». El 2 de marzo de 2027 tiene **46**. Corregir la ficha. Las otras fechas cuadran: el 14 de noviembre de 2026 es sábado; el 2 de marzo de 2027 es martes, y ese día Javier, nacido el 2 de marzo de 1927, cumple cien años.
+**A-1. Abigail no tiene de dónde saber que Lucía vio a la mujer.** El único testimonio que leyó es el de la peregrina, y la peregrina no es Lucía. En su correo, Abigail pide hablar con la física por otra razón: «quiere hablar con la física que sostuvo la sesión». Lucía no le contó a nadie lo que oyó: al despertar abre la copia del cuaderno y la cierra «sin decir nada» (cap-38), y lo de octubre lo escribe en su registro. Pero la escena 2 hace que Abigail la trate como «la que la vio» (beats 6 y 7) y que la abuela oiga eso por teléfono. Además, la ficha dice que Lucía sabe para qué viene Abigail «Desde que Malena le dijo "Namibia" y "la mujer de la galería"», y no dice cómo pasa de Lucía a Malena, y de Malena a Abigail, que Lucía también la vio.
+**Arreglo**, una de dos:
+- Una línea en Ubicación («Por qué ese día»): en octubre Lucía le dijo a Malena, y a nadie más, que al final oyó una mujer en una galería. Malena se lo escribe a Abigail en diciembre, sin el nombre y sin Vogel (*la física también la oyó, al final de la sesión*). Así la condición de la abuela apunta a alguien y la evitación de Lucía tiene más peso: sabe que Abigail sabe.
+- O que en el beat 7 Abigail le diga a la abuela que está delante de *la física de la sesión* y no de "la que la vio", y que sea en el beat 9 donde Lucía revela que la oyó. Así el beat 9 suma una sorpresa para Abigail.
+Con la salida (b) de G-1, este punto vuelve a ser obligatorio.
 
-**A-2. La astilla y la causa.** La jueza imputa a Lucía por tocar el núcleo y lo tiene como «elemento secuestrado en la causa» (cap-35). En cap-36 Pedro declara todo, con el cuaderno de Dalldorf y el sobre de 1997, y Valeria entrega H-9. Ninguna ficha dice qué pasa con la astilla de Javier, que figura en la planilla de Lucía y en el video del cesio (cap-12). Si no entra a la causa, un lector se pregunta por qué la jueza se la deja a la imputada. El argumento de cap-35 (fuera de la Anomalía se duerme) no sirve: Mar del Plata y Bariloche están dentro. Pedido para la ficha de cap-36 o cap-38: una línea que lo resuelva (por ejemplo, la astilla se declara y la jueza la deja en poder de la familia como bien de Javier, con depositario). La ficha de cap-99 puede quedar igual si cap-36 o cap-38 lo resuelven.
+**A-2. El nombre de Vogel no es público en ninguna ficha, y «Ewald» no aparece antes de cap-99.** El beat 9 da por hecho que «Abigail conoce el apellido por la prensa (el SS de la galería) y no pregunta nada sobre él», y Recordatorios dice «nombrado por última vez en cap-26; en la prensa desde la galería». El origen es `decisiones/epilogo.md` («la prensa lo nombra desde agosto»), pero ninguna ficha de la Parte Cinco lo siembra. Lo único publicado sobre la galería es el testimonio de Tomás (`final.md` §4: «El 12 de julio Malena publica el testimonio de Tomás (dos alemanes muertos en 1952 en una cueva del Brazo).»), y Tomás no sabía los nombres. La bitácora y el cuaderno de Dalldorf están reservados (cap-36). Sin el apellido en la prensa, el beat 10 («lo pregunta después de saber de quién es la memoria donde está esa cara») no se sostiene, porque para Abigail «Vogel» es un nombre suelto.
+Además, Lucía dice «que el chico de la casa se llamaba Ewald Vogel», y ninguna ficha anterior muestra el nombre de pila: el memo es «E. Vogel», y cap-26 dice solo «Vogel». El lector recibiría un nombre nuevo en la confesión.
+**Arreglo:** (1) una línea en una ficha de la Parte Cinco (cap-35 o cap-36, en la prensa que Pedro ve en el bar; o cap-38, en lo que la jueza hace público) donde la prensa nombre a *Ewald Vogel, oficial de las SS*, enterrado en la galería en 1952, sin Lüderitzbucht; (2) o, si no, que en el beat 1 o el 4 Abigail lo lea en el teléfono como dato del caso. Desde la escena 2 no se puede mostrar, porque el punto de vista es de Lucía. Para el nombre de pila, que cap-26 lo muestre una vez en el protocolo o en la bitácora («SS-Sturmbannführer Ewald Vogel», HS-04), o que Lucía diga solo «Vogel».
 
-**A-3. Cómo sabe Abigail que la profundidad importa.** El beat 11 solo tiene fuerza si Abigail sabe que el objeto funciona más donde el campo es más débil (R8). `personajes.md` le da «sabe que la Anomalía va hacia Lüderitz», pero no dice de dónde sacó que eso afecta al objeto. Fuentes posibles que ya existen: la planilla con la que Lucía le explicó a la jueza que fuera de la Anomalía se duerme (cap-35), si llegó a la prensa, o un párrafo de la nota técnica de Gastón. Elegir una y nombrarla en el beat 1, en la lista de lo que Abigail tiene en el teléfono.
-
-**A-4. Pedido 6 de `decisiones/epilogo.md` (que la palabra no se publique).** Toda la prueba a ciegas depende de que Malena no publique ni el cuaderno de Rosa ni la palabra de Javier (cap-36). En cap-36 Javier «repite la palabra con chasquidos» delante de Pedro, el mismo capítulo en que Malena publica los testimonios. La ficha de cap-36 tiene que dejar en página que Malena no la oye o no la usa. Si no, la prueba de Abigail se cae y P-056 pierde su pago.
+**A-3. La torta de la residente ya no existe en cap-38.** La ficha la usa como contraste en dos lugares: «en el domingo de octubre de cap-38 la torta era ajena, de la residente de noventa y cuatro» (Ubicación) y «con la torta ajena de la residente de noventa y cuatro» (Respiro). Cap-38 dice ahora otra cosa: «la caja de alfajores de otra residente (sin torta: la torta es de los cien años, cap-99)». La fila «Cap-38 y cap-99 no se pisan» de `decisiones/epilogo.md` también quedó vieja. **Arreglo:** *alfajores ajenos en octubre; la torta de él en marzo*, en la ficha y en la decisión. El contraste se mantiene, y queda mejor: esta es la primera torta del libro.
 
 ---
 
 ## 4. NOTA
 
-- **N-1. «Ahora tiene dueño» / «dueña».** El beat 9 dice «Ahora tiene dueño»; «Promesas que paga», P-046, dice «ahora el nombre tiene dueña». El nombre es el de la mujer: «dueña». Unificar.
-- **N-2. La caída «local».** En el teléfono de una namibia, «local» se puede leer como hora de Namibia (UTC+2; las 02:14 argentinas son las 07:14 allá, `anomalia-atlantico-sur.md`). La nota de Gastón dice «local» en el sentido de no regional. Que la ficha diga «hora argentina» en el beat 1 o que la nota diga «sin correlato regional».
-- **N-3. PF-12 y Lüderitz.** «Lüderitz va a estar más hondo» puede despertar al lector que esperaba otro testigo (PF-12): que algo allá se despierte. La ficha ya prohíbe insinuar otro objeto. Precisar en Exposición, NECESARIO 3: la frase habla del núcleo (por ejemplo, "si alguna vez estuviera allá"), no de algo que despierte en Namibia.
-- **N-4. Orden en que llega Abigail.** RV-11 (Puesta en escena) dice que la nota técnica de Gastón la llevó a los testimonios; la ficha abre con el testimonio en la prensa y la nota en otra pestaña. `personajes.md` admite las dos vías. No contradice nada, pero conviene alinear RV-11 con la ficha.
-- **N-5. «La línea que dictó en octubre».** `sistema.md` R7 dice que los registros son «la transcripción de Lucía (cap-35)», y el plan dice «transcripción de Lucía de octubre de 2026». La ficha dice «dictó». El dato cuadra: Lucía vuelve el 30 de septiembre. El verbo cambia una imagen (¿a quién le dicta?). Que la ficha diga «escribió» o «transcribió», y que `sistema.md` R7 deje de atarlo a cap-35.
-- **N-6. Lo que Lucía sabe en el beat 9.** Para concluir «el chico era Vogel» le hacen falta tres cosas: Vogel nació en Lüderitzbucht y reconoció la bahía (cap-26, bitácora), la escena de la galería (cap-37) y el nombre nama. Las tiene. Que la ficha de cap-26 deje a Lucía, no solo al lector, con el memo de «E. Vogel, born Lüderitzbucht» (el epígrafe de cap-04 es del lector). Ese es el pedido 4 de `decisiones/epilogo.md`; aquí solo se confirma que lo necesita.
+- **N-1. Paréntesis viejo en Reglas (R13).** «Cap-38, beat 9, todavía se la hace agarrar con la mano desnuda en la caleta, sin costo»: ya no es cierto, porque cap-38 la da envuelta. El pedido 8e de `decisiones/epilogo.md` está hecho. Hay que sacar el paréntesis para que el escritor no lo lea como una tensión abierta.
+- **N-2. R7 todavía se lee en contra de la hipótesis de Lucía.** El título de la regla dice «Más nítido y más barato donde ocurrió.», pero el cuerpo dice «Lo grabado en un lugar se muestra entero y a menor costo en ese lugar». Leído al pie de la letra, el lugar de la infancia de Vogel es Silesia, donde se grabó, y no Lüderitz. La ficha lo trata bien: es una hipótesis y no se resuelve («Si cuenta donde ocurrió, en Lüderitz, frente a la bahía, la galería se vería entera.»). El pedido 13(b) a `sistema.md` sigue abierto: hay que dejar la ambigüedad escrita como deliberada y sin resolver en este libro, para que nadie la cierre por accidente.
+- **N-3. R15 y la astilla a un palmo.** R15 limita el cobro sin contacto a «el núcleo (no una astilla, cuyo alcance sin contacto es un palmo)». La mano de Lucía está sobre la tela, a menos de un palmo, en Mar del Plata («Mar del Plata está dentro de la Anomalía, pero nadie toca nada.») y con atención intensa. Lo que la salva es la vigilia. Nadie usa la astilla desde julio (cap-35), y R16 dice «en un mes de cajón pierde la mitad de lo ganado»: en marzo está dormida. Basta media línea en Reglas (R16) para que un escritor no le haga perder un minuto en la última página.
+- **N-4. La entrada del 11 de octubre no tiene hora.** Rosa anota siempre fecha y hora (P-056; «28/3, 03:40.»; la misma ficha le hace anotar «2/3, 17:20.»). «11/10. Vino la doctora. Le hizo la venia. Comió todo.» rompe el formato. Hay que agregar una hora de mediodía (por ejemplo *11/10, 13:30.*), que el dossier o el escritor fijan.
+- **N-5. Estados interiores de Abigail en la escena de Lucía.** «Abigail entiende que la física no va a decir nada.», «Abigail también: lo que esperaba, si esperaba algo, no ocurrió.» y «Abigail no pregunta qué dijo el señor: lo oyó.» son indicaciones para el escritor. En la página tienen que llegar por lo que Lucía ve (un gesto, una pausa, lo que Abigail hace con el teléfono), nunca narradas desde adentro.
+- **N-6. De dónde saca Lucía «1906».** El registro de octubre dice «1906»: se pagan P-046 y el epígrafe del prólogo. Para fijar ese año Lucía necesita el año de nacimiento de Vogel (1901, HS-02) y la edad del chico, o las fechas del campo de Shark Island. Conviene que el memo del epígrafe de cap-04, que es un perfil de 1947, diga *born 1901*, o que cap-26 lo muestre. Si no, el año queda como dato que Lucía buscó después. R7 lo permite (los datos que el objeto no pudo darle «los agregó ella después»), pero vale la pena decidirlo.
+- **N-7. Abigail habla nama en el beat 7.** `personajes.md` le da «afrikáans con su abuela, nama para los nombres». Que en la llamada le hable en nama a la abuela puede ser un gesto elegido (es la condición, y es la lengua del nombre). Si es así, que la ficha lo diga en media línea. Y que la investigación 6 confirme que Abigail lo habla.
+- **N-8. Pedidos a la biblia que siguen abiertos** (no afectan la ficha): `personajes.md` (Abigail) sigue diciendo «La palabra con chasquidos que Javier dijo en abril» (pedido 14); HS-02 sigue diciendo «La única cara de esa mujer que existe en el mundo está dentro del testigo» (pedido 11); R7 sigue diciendo «Los "registros" de la Parte Cinco son la transcripción de Lucía (cap-35)» (pedido 13a).
 
 ---
 
 ## 5. Promesas
 
-**Pagos.** Todos los que la ficha paga tienen siembra antes: P-009 (cap-11), P-010 (cap-02), P-011 (cap-00, cap-04), P-035 (cap-10; pago en cap-37, consecuencia aquí), P-045 (epígrafe de cap-04), P-046 (epígrafe del prólogo), P-056 (cap-02) y P-070 (cap-33). Los pagos sin ID (el último instante de cap-37 y la nota de Gastón) están en el plan de cap-37. Coincide con «Siembras por objetivo», Epílogo, de `plan-general.md` §6, más P-056.
+**Pagos.** Todos tienen siembra antes, y las ocho filas del ledger que dicen cap-99 coinciden con «Promesas que paga»:
+- P-009: cap-11, con progreso en cap-00, cap-26, cap-33 y cap-37.
+- P-010: cap-04, la entrada del 28/3, 03:40, copiada tal cual.
+- P-011: cap-00 y cap-04; destino en cap-38, envuelta.
+- P-035: cap-10, pagada en cap-37; en cap-99, su consecuencia.
+- P-045: epígrafe de cap-04, con pago parcial en cap-26.
+- P-046: epígrafe del prólogo.
+- P-056: cap-02.
+- P-070: cap-33, publicada en cap-36.
 
-**Siembras.** Ninguna con ID, por decisión registrada (`decisiones/epilogo.md`, «Sin ID nuevo»): la pregunta de quién se queda con el núcleo queda fuera de este libro. Correcto: una promesa con ID sin pago dentro del libro sería una siembra perdida. La condición de la abuela, el correo sin el nombre y la prueba a ciegas se siembran y se pagan dentro del capítulo. No paso promesas nuevas al ledger.
+Hay dos pagos sin fila en el ledger, que ahora la tienen:
+- Lo que Rosa anota el domingo 11 de octubre. Cap-38 lo siembra («Rosa anota algo y no dice qué») y cap-99 lo paga con «11/10. Vino la doctora. Le hizo la venia. Comió todo.». Solo constaba en `relaciones.md` (R-16). Pasa a **P-097**.
+- La cuota atrasada (P-081), que se paga en cap-18. En cap-99 vuelve como eco, y la fila lo registra.
 
-**Cambios en `ledger.md` (hechos), los de esta tanda:**
-1. Columna `ancla` agregada, vacía en todas las filas hasta que exista el texto.
-2. P-045: «Kessel» pasa a **Vogel**, con la siembra en el epígrafe de cap-04.
-3. P-046: texto nuevo, «26°38′S 15°09′E. 1906. Un nombre.» (transcripción de Lucía, octubre de 2026), sin «acuses a "estación 2"».
-4. P-009: «una galería de madera» y «una señora que canta», con el progreso en cap-26, cap-33, cap-37 y el epígrafe de cap-27.
-5. P-010, P-011, P-035 y P-056: pagos alineados con el plan y con esta ficha (destino de la astilla en cap-38 y cap-99; consecuencia de P-035 en cap-99; P-056 también en cap-24 y cap-99).
-6. P-057: deja de pagarse en cap-99 (el ledger lo decía; el plan y la ficha, no): se siembra en cap-34 con el reloj y se paga en cap-36.
-7. **P-070 dada de alta** (los testimonios de la playa; siembra en cap-33, pago en cap-36 y cap-99), porque esta ficha la paga y el ledger no la tenía.
+Los pagos sin ID (el último instante de cap-37, la nota de Gastón y la resolución de la jueza) tienen siembra en cap-37. G-1 y A-1 son sobre quién oyó el nombre y quién sabe que lo oyó, no sobre la siembra.
 
-**Pendiente para las críticas de las fichas de cada Parte** (`plan-general.md` §6: «de a una Parte»): el alta de P-061 a P-069 y de P-071 a P-074; los renombres de P-016, P-051, P-052 y P-054; los pagos movidos de `revelaciones.md` §6 en las demás filas; P-026 con el sentido nuevo, y P-057 como progreso de P-047, si se mantiene lo que decía `critica-continuidad-diseno-2.md` §6. P-070 queda en el ledger después de P-060 hasta que entren las demás.
+**Siembras.** El capítulo no siembra ninguna promesa nueva con ID, y estoy de acuerdo con «Sin ID nuevo». La pregunta de quién se queda con el núcleo es la de `historia-secreta.md` §5, punto 6, y no se paga en este libro. Las dos condiciones de la abuela, el correo sin el nombre, la prueba a ciegas y la hora que Rosa anota debajo de la grafía se siembran y se pagan dentro del capítulo. No paso promesas nuevas del epílogo al ledger.
+
+**Cambios en `ledger.md` (hechos):**
+1. **P-097, alta:** lo que Rosa anota el domingo 11 de octubre. Siembra en cap-38, pago en cap-99, ancla vacía.
+2. **P-010:** se suma como progreso cap-38 (Lucía, al despertar, abre la copia en la entrada del 28/3 y la cierra).
+3. **P-056:** se suma como progreso cap-38. El pago en cap-99 queda así: Abigail escribe el nombre en el renglón y Rosa anota debajo «2/3, 17:20.», con la hora provisoria hasta el dossier (pedido 10 de `decisiones/epilogo.md`).
+4. **P-081:** se suma el eco en cap-99 (la cuota, el día de los cien años).
 
 ---
 

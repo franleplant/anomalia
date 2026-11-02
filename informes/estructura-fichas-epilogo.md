@@ -1,120 +1,93 @@
-# Estructura: fichas del epílogo (cap-99)
+# Estructura: fichas del epílogo (cap-99), vuelta 3
 
-Editor estructural. Objeto: `escaleta/epilogo/cap-99.md`, contra `biblia/final.md` §0 y §11, `biblia/revelaciones.md` (RV-11, PF-12, PF-13), `biblia/historia-secreta.md` (HS-02, HS-17, §5), `biblia/sistema.md` (R1, R3, R7, R13, R20), `biblia/personajes.md`, `escaleta/plan-general.md` (caps. 11, 26, 33, 36, 37, 38, 99), `escaleta/hilos.md` (H-14), `decisiones/epilogo.md`, `ledger.md` y las respuestas a las dos rondas anteriores. No se repite nada de lo que ya resolvieron M-16 y MEDIA-2 (el camino de Abigail hasta Mar del Plata) ni se discute la forma del final elegida en `final.md` (Lucía no contesta; última línea fija).
+Editor estructural. Objeto: `escaleta/epilogo/cap-99.md` en su cuarta tanda, leída contra `decisiones/epilogo.md`, `informes/respuesta-fichas-epilogo.md` y `informes/respuesta-fichas-epilogo-2.md`, las fichas que el epílogo cobra (`escaleta/prologo/cap-00.md`, `escaleta/parte-5/cap-35.md` a `cap-38.md`) y `biblia/sistema.md` (R7, R9, R10, R20), `biblia/revelaciones.md` (RV-11) e `biblia/historia-secreta.md`. No repito nada que las respuestas corrigieron ni lo que rechazaron con motivo: Abigail no invoca R7, R7 queda como hipótesis de Lucía, Abigail no pregunta por la astilla y la sala común se queda.
 
 ---
 
 ## 1. Diagnóstico
 
-### Lógica: información que Lucía ya tiene (puntos 13 y 15)
-La escena 2 está construida como si Lucía descubriera en Los Tilos lo que el plan le da meses antes. Beat 8: «Lucía ve lo que importa: la fecha es de abril de 2026, antes de la playa, antes de cualquier publicación.» Beat 9: «Ahora sabe quién era el chico.» Pero:
-- Tiene copia del cuaderno desde cap-11: «Rosa les da copia del cuaderno (P-056).» En cap-26 trabaja con «las fotocopias del cuaderno de Rosa, con la birome verde, ordenadas por fecha» (`revelaciones.md`, RV-05).
-- En cap-26 ya cruzó la isla con Vogel: «Vogel reconoce la bahía; Lucía lo coteja con la copia del cuaderno de Rosa (PF-09 se desarma; P-045).»
-- En cap-37 ve y oye, como último instante, «una mujer en una galería de madera a la que un chico rubio llama por un nombre con chasquidos, y una isla de piedra detrás».
-- En octubre pone las coordenadas de Lüderitz y el año en su transcripción (P-046), y el domingo 11 de octubre (cap-38) pasa el día con Javier, que repite la palabra.
+### Lógica: ciento ochenta personas oyeron el nombre (puntos 13, 14 y 6)
+El epílogo está armado sobre una testigo única. Lucía es «la que la vio»; Abigail «espera que "la que la vio" hable primero»; Malena le reenvía los correos a Lucía «porque eso le toca decirlo a la que lo vio»; en el beat 10, la que podría mirar la cara «con lo que hay en este cuarto, solo podría ser ella». Del lado de Namibia, el único documento es el testimonio de la peregrina de cap-33.
 
-Una física con esas cuatro piezas sabe en octubre que la palabra de Javier es el nombre que el chico Vogel le decía a esa mujer. Lo único que no sabe es quién era ella y si queda alguien que la recuerde. El beat 9 de la ficha la hace descubrir a Vogel; tiene que hacerla confrontar lo que ya sabía y no hizo. Y el objetivo de la escena 2 queda falso: Lucía no puede llegar a Los Tilos dispuesta a contestar «a lo que sea que le pregunten», sabiendo que viene una nama de Namibia por el testimonio de la peregrina. Sabe a qué viene. Lo mismo vale para «Abigail no dice a qué viene. Lucía no pregunta.»: hoy es un empate sin motivo; con lo que Lucía sabe, su no preguntar es evitación, y esa evitación es la pregunta moral (`nucleo.md` §2: qué se calla, a quién protege, qué cuesta). → ALTA-1.
+Pero el último instante de cap-37 no lo vio Lucía sola. `sistema.md` R9 dice de la cadena: «Todos entran juntos en la ausencia y ven lo mismo.» En cap-37 hay unos ciento ochenta de la playa, más Susana, Dekker e Ismael, mano con mano con el foco, y el gancho dice: «Se oye el nombre. Lucía no sabe de quién es.» Lo oyeron todos. Al alba, en cap-38, «Los que despiertan dictan, de a uno, lo que oyeron.», y Nadia los anota en «un cuaderno con tres columnas (hora, nombre, quién lo dijo)». Malena los filma. Esa Lista entra a la causa y va a Gross-Rosen.
 
-### Lógica: "la única cara" (puntos 13 y 14)
-El objetivo afirma que «la única cara de esa mujer está dentro del testigo», como HS-02. En el plan la vieron al menos tres personas vivas: Javier en 1945 (la recuerda tanto que dice su nombre), la peregrina en la playa (cap-33) y Lucía en cap-37. La pregunta de Abigail, «si ella puede verle la cara», tiene entonces una respuesta obvia que la ficha no contempla: "yo la vi". Un lector atento la hace en el beat 10. Si lo que vio Lucía fue un instante sin cara (la mujer de espaldas, a contraluz, vista desde la altura de un chico de cinco años), el diseño se sostiene, pero hoy ni la ficha ni los pedidos a cap-33 y cap-37 lo fijan. → ALTA-2.
+De ahí salen tres agujeros:
+- En noviembre, lo que circula sobre la mujer de la galería no es el testimonio suelto de una peregrina de julio. Son decenas de personas que en septiembre, a la vista de la prensa, dictaron un nombre que no era de Hanna y que nadie supo escribir. El beat 1 abre con la fuente más débil y deja afuera la fuerte.
+- La condición de la abuela («si la vieron, van a saber cómo se llamaba») y la espera de Abigail apuntan a Lucía sin motivo. Cualquiera de los ciento ochenta podría haberlo dicho. Hace falta una razón para que Abigail cruce el océano a buscar a la foco.
+- La confesión del beat 9 («que la oyó, en septiembre; que no le vio la cara») no le da a nadie nada nuevo, salvo el nombre de Vogel. Y lo de «lo sabe desde octubre y no hizo nada» lo comparten ciento ochenta.
 
-### Agencia y casualidad (puntos 4 y 16)
-El único giro del epílogo (Javier dice el nombre delante de Abigail) lo dispara una casualidad: «En el deck, el teléfono de Abigail: su abuela.» La abuela llama justo cuando Abigail está al alcance del oído de Javier. Además, la prueba que diseña Abigail apunta a otra persona: ella no sabe que Javier existe (Malena no publicó la palabra); va a «callar el nombre hasta que alguien allá lo diga primero» y escribe que «quiere hablar con la física que sostuvo la sesión». La prueba se cumple por un tercero que nadie convocó. En la escena 2 nadie con nombre de protagonista provoca nada: Javier habla por un sonido casual, Rosa saca el cuaderno, Abigail pregunta y explica, Lucía calla. En la escena 1 el método tampoco es de Abigail: es la condición de la abuela, que ella «acepta como científica, no como nieta».
+El arreglo no quita nada; mejora el viaje. La Lista y las actas tienen un renglón que dice, más o menos, «un nombre con chasquidos (no se pudo escribir)», dictado por muchos. Ahí está lo que lee Abigail en noviembre, junto al testimonio de la peregrina, y por eso tiene que viajar: un nombre que no se puede escribir solo se oye. La prueba a ciegas no cambia, porque nadie lo escribió. La abuela dice "si lo oyeron, que lo digan ellos". Abigail busca a Lucía porque es la foco, la del pedido y la que volvió última, y porque es la única que no habló, que es justo lo que Malena sabe. La confesión de Lucía conserva lo que solo ella tiene: Vogel, Lüderitzbucht y la bitácora. Así Malena sabe que Lucía «lo vio» porque la filmó junto con los otros, y se cierra también el hueco de cómo lo sabía. El beat 10 cambia una palabra: los ciento ochenta vieron lo mismo que Lucía, de espaldas, y la cara solo la tiene el que la vio por los ojos de Vogel. → ALTA-1.
 
-Hay un segundo problema en la misma cadena: la condición de la abuela es que «el nombre no se escribe ni se manda», y en el beat 8 Abigail lo escribe en el cuaderno de una desconocida («Abigail pide la birome. Rosa duda y le da la verde.»). La ficha lo trata como gesto de prueba sin costo, y es el momento en que el nombre sale de la familia después de ciento veinte años. → ALTA-3.
+### Reglas del objeto: la última línea depende de un gesto que cap-38 anula (puntos 7 y 11)
+La tensión de los beats 10 a 12 es «le faltaría desatarlo»: la piel cobra (R2, piso) y la mano de Lucía se queda sobre la tela. Cap-38, tal como está, hace lo contrario cinco meses antes: «Ella la agarra con la mano desnuda. Está tibia.» Pasa en Caleta de los Loros, dentro de la Anomalía, sin ausencia ni costo. La ficha de cap-99 cree que esto no la afecta: «Cap-99 no cambia con ninguna de las dos salidas: en marzo la lleva envuelta.» Sí la afecta. El lector que vio a Lucía sostener la astilla con la mano desnuda sin perder un minuto no puede leer el pañuelo como tentación: lo lee como costumbre. La última imagen del libro pierde la única amenaza que tiene. El pedido 8(e) lleva dos tandas «abierto». Para cap-99 no son dos salidas iguales, y la ficha tiene que decir que no lo son. → ALTA-2.
 
-### Previsibilidad (punto 18)
-El lector llega al epílogo con todo menos la identidad de la mujer: en cap-26 «la isla era la infancia de Vogel: pista pagada» (`revelaciones.md`, RV-11); en cap-37 la palabra se vuelve nombre («la palabra de Javier es un nombre; de quién, no»); la escena 1 cuenta la historia de la familia. Al empezar la escena 2, un lector atento sabe que Javier va a decir el nombre y que va a coincidir. La ficha programa los beats 7 y 8 como «El golpe» y el beat 9 como revelación de Vogel; ninguno de los dos sorprende. Lo que el epílogo trae de nuevo es otra cosa: que hay una familia viva que guardó el nombre sin la cara, que la prueba es a ciegas y con fecha, y que la cara solo se puede pedir donde Lucía no puede ir. Si la ficha no redistribuye el peso, el escritor va a gastar palabras en una sorpresa que no existe. → ALTA-4.
+### Motivaciones: Abigail no espera la respuesta (puntos 15 y 17)
+Abigail cruzó un océano por una sola pregunta, la de `personajes.md`: «si alguien puede verle la cara». En el beat 10 la hace. En el 11, «Abigail no espera la respuesta para decir lo suyo». Una científica que diseñó una prueba a ciegas y llevó a su abuela en el teléfono no llena el silencio que sigue a la única pregunta del viaje. Lo llena porque la trama necesita que Lucía no tenga que contestar. Así se desinfla el costo que la ficha le pone a Lucía («deja sin respuesta a la única persona que vino a pedirle algo que solo ella sabe dar»): si Abigail no espera, Lucía no deja a nadie sin respuesta.
 
-### Reglas del objeto en la última línea (punto 7)
-La última línea pone la mano de Lucía «sobre la astilla» mientras, según la Emoción, «Lucía piensa qué haría falta para darle la cara a Abigail». Por `sistema.md`, «"Atención" es querer algo con fuerza mientras se lo toca», y querer ver hace que el objeto muestre (R3), en Mar del Plata, dentro de la Anomalía. Con contacto de piel y ese deseo, la regla dice ausencia en plena fiesta. La ficha dice «La mano en el bolsillo es la tentación, no una promesa», pero no fija si hay piel. En cap-00 y cap-08 la astilla va envuelta en el pañuelo de Javier, que «no cuenta» como contacto (R13). → MEDIA-1.
+Además, la mitad de lo que dice Abigail Lucía ya lo sabe. «El lóbulo africano se ahonda más rápido que el de acá» está en la nota de Gastón de cap-37 («y el lóbulo africano se ahonda más rápido que el nuestro»), que Lucía leyó impresa. Dicho a Lucía, es para el lector. Lo nuevo para ella es la proyección («en doce años Lüderitz va a estar más hondo que el Brazo hoy») y el reclamo. → ALTA-3.
 
-### Exposición (punto 17)
-El beat 11 entrega tres datos en boca de un personaje que llegó media hora antes, a cien palabras del final: el lóbulo africano, Lüderitz en doce años, el reclamo namibio. «No es una amenaza: es un dato, y ella es geofísica.» Abigail habla para que el lector se entere de la continuación, no porque quiera algo. El sistema le da un motivo que la ficha no usa: «Lo grabado en un lugar se muestra entero y a menor costo en ese lugar» (R7). La infancia de Vogel se grabó en Lüderitz, y la Anomalía va hacia allá: el dato de Abigail puede ser su pedido (allá la cara se vería entera), y eso convierte «sacando el núcleo de la Argentina», que hoy es una opción abstracta de Lucía, en la cosa que Abigail le pone delante. → MEDIA-2.
+### Lógica: Lucía sabe "desde que Malena le dijo Namibia" (punto 13)
+El Objetivo de la escena 2 dice: «Desde que Malena le dijo "Namibia" y "la mujer de la galería" sabe que la palabra de Javier es el nombre», y en la misma oración enumera cómo lo sabía antes (cap-11, cap-26, cap-37, la línea de octubre). El beat 9 y la Decisión dicen «lo sabe desde octubre». Lo que le trae Malena en noviembre no es la palabra, que Lucía ya tenía. Le trae a una familia viva que la busca. El escritor que siga esta oración pondrá el saber de Lucía en el lugar equivocado y debilitará el «desde octubre» de la confesión. → BAJA-1.
 
-### Tema y decisión final (puntos 5 y 11)
-La escena 2 dice «Termina en una decisión.» y, dos líneas después, «Es una decisión que todavía no tomó.» Las dos cosas no pueden ser verdad a la vez. Tampoco dice qué calla Lucía, a quién protege y qué le cuesta romperlo, que es lo que `nucleo.md` §2 pide de cada decisión importante. Con ALTA-1 resuelto, Lucía calla dos cosas (que el chico era Vogel y que ella vio a la mujer, o no le vio la cara) y una tercera que no puede dar (la cara). El silencio sobre Vogel («Lucía no lo dice en voz alta: Abigail vino por la mujer, no por el chico, y Lucía no le agrega ese peso.») protege a Abigail y la deja sin una información que es de su familia. Hoy se presenta como delicadeza; es la misma estructura que el libro condena en Vogel (lo supo y lo calló). La ficha tiene que mirarlo de frente o el último capítulo repite sin querer el pecado que acusa. → MEDIA-3.
+### Lógica: el permiso de Pedro sobre el cuaderno (puntos 15 y 3)
+En cap-36 Pedro le pide a Rosa que el cuaderno no salga de Los Tilos, y la ficha lo recuerda: «Pedro, que en cap-36 le pidió a Rosa que el cuaderno no saliera "ni para Malena"». En el beat 8, Rosa saca el cuaderno, Malena lee en voz alta la entrada del 28 de marzo y la traduce para una desconocida, y la desconocida escribe en él. La ficha no le da a Pedro ningún gesto. Rosa rompe un pedido de Pedro delante de Pedro sin mirarlo. Basta una mirada de Rosa y que Pedro asienta: es la última decisión de Pedro sobre el secreto de su padre (R-03), y se paga con un movimiento de cabeza. → MEDIA-1.
 
-### Verosimilitud: qué es público en noviembre de 2026 (puntos 14 y 19)
-Para noviembre hay una causa federal con la Lista, una comisión del Congreso, la bitácora y el cuaderno de Dalldorf en el expediente, un reclamo de Estados Unidos y la prensa encima (caps. 36 y 37). Es muy difícil que "un oficial SS nacido en Lüderitzbucht" no haya salido en ningún diario, y la prensa namibia, que levanta un testimonio entre sesenta, lo cruzaría en un día. Si es público, Abigail llega sabiendo que el chico rubio es Vogel y el silencio de Lucía del beat 9 no protege nada. Tampoco tiene motivo escrito el pedido 6 (Malena, periodista, no publica la palabra de su abuelo aunque sabe que una peregrina oyó una lengua con chasquidos). → MEDIA-4.
+### Casualidades: la entrada del 11 de octubre leída al vuelo (punto 16)
+Rosa va hacia atrás desde marzo de 2027 hasta marzo de 2026 y, por el camino, «Lucía la lee al vuelo, de costado, en verde» justo en la entrada que cap-38 dejó sin decir. Leer de costado una línea concreta mientras pasan cinco meses de páginas es puesto por el autor. Hay otro problema físico: un año de entradas con fecha y hora cabe mal en el cuaderno que Rosa lleva «en el bolsillo del uniforme». Las dos cosas se arreglan con lo mismo. Rosa trae dos cuadernos, o va a buscar el del año pasado. En ese caso se detiene en octubre porque se acuerda de lo que anotó, y no por suerte. Así el pago de R-16 queda en manos de Rosa. → BAJA-2.
 
-### La prueba a ciegas depende de lo que oyó la peregrina (punto 13)
-El pedido 5 fija la frase de la peregrina pero no prohíbe que haya oído el nombre. Si en cap-33 la peregrina cuenta que el chico llamaba a la mujer «por un nombre», o lo imita, y Malena lo publica, la prueba se cae. → MEDIA-5.
+### Extensión de la escena 2 (punto 12)
+La escena 2 tiene 2.200 palabras para ocho beats: la fiesta con respiro, la llegada, la llamada, el cuaderno, la confesión, la pregunta, Lüderitz y la mano. El beat 8 solo acumula la pregunta "¿lo dijiste vos?", la pregunta por el pasado, la búsqueda con la entrada del 11/10, la lectura y la traducción, el permiso de la abuela, la birome, la grafía, «Eso», el corte y la hora. Son unas 275 palabras por beat, y el beat 8 necesita por lo menos 500. O la escena sube a 2.500 (el capítulo a 3.800), o sale algo del beat 8. Lo prescindible es la traducción de "como para llamar a un caballo" y el giro de que suena peor en inglés: el lector ya lo leyó en cap-04 y en cap-11. → MEDIA-2.
 
-### Escena 1 (puntos 8 y 15)
-- La transmisión del recuerdo no tiene camino: la mujer «volvió a la isla a morir», y la familia sabe que en la casa del oficial «cuidaba a un chico de la casa». ¿Quién lo contó? Un hijo que quedó afuera, una sobreviviente de la isla, otra sirvienta. Es una línea, pero sin ella la historia de la abuela suena a la que el lector necesita. → BAJA-1 (con el punto 1 de investigación).
-- La abuela cede rápido: el conflicto de la escena es si el nombre se manda, no si se dice, y lo dice en el beat 3. Funciona si el beat 4 pesa; ALTA-3 le da más peso.
-
-### Escena 2: tiempos y motivaciones (punto 15)
-Cuatro meses entre el correo y el viaje sin causa, y Malena que lleva a una desconocida a la fiesta de los cien años de su abuelo contra la voluntad de Rosa. La razón de la fecha puede ser simple (es el único día que Lucía viaja a Mar del Plata; Abigail necesita licencia y pasajes), pero la ficha tiene que tenerla. → BAJA-2.
-
-### Continuidad con el ledger
-`ledger.md` todavía apunta a cap-99 para «P-057 "Ya lo están mirando todos" (Javier, 2:14)» y llama Kessel al de P-045. La ficha hace bien en no pagar P-057 (se paga en cap-36), pero continuidad tiene que corregir el ledger. → BAJA-3.
+### Contabilidad de pedidos (punto 13)
+`decisiones/epilogo.md` sigue marcando el pedido 6 como «Sigue abierto» y dice «Preferencia del epílogo: (b)». Cap-36 ya eligió (a): la astilla «consta en la causa como bien de Javier, en poder de la familia Freire, sin secuestro ni publicidad». La media línea del beat 12 que dependía de (b), la de la astilla que no debería tener, no va. → BAJA-3.
 
 ---
 
 ## 2. Plan de revisión
 
-**ALTA-1. Lucía sabe a qué viene Abigail.** (cap-99, escena 2: Objetivo, Conflicto, beats 6, 8 y 9; Emoción beat 9)
-Qué cambiar: el objetivo de Lucía deja de ser «que el día sea de Javier» con disposición a contestar; pasa a ser que el día sea de Javier **a pesar de** que sabe, desde que Malena le nombró Namibia, para qué viene esa mujer. Su «no pregunta» del beat 6 es evitación consciente. El beat 8 deja de ser descubrimiento: Lucía no necesita ver la fecha (tiene la fotocopia desde mayo); lo que la golpea es ver a Abigail escribir el nombre debajo, en la grafía que Lucía no tenía. El beat 9 deja de ser «Ahora sabe quién era el chico» y pasa a ser lo que hizo con lo que sabía: en octubre escribió «1906. Un nombre.» en un registro y no buscó a nadie (imputada, sin CNEA, con la jueza encima: razones verdaderas). Y Abigail cruzó el océano para encontrarla.
-Por qué: tal como está, la escena le hace olvidar a la protagonista cuatro capítulos de su propia investigación; un lector que pasó por cap-26 y cap-37 lo nota.
-Cuesta: cambia el sentido del beat 9 sin agregar palabras; agrega una línea de culpa en Lucía que el libro ya sostiene (el silencio de 2003). Ajustar en `revelaciones.md` RV-11 el «Quién se entera» (Lucía no se entera: confirma).
+**ALTA-1. La cadena oyó el nombre.** → arquitecto (cap-99: Lo que el lector ya sabe, beat 1, beat 4, Conflicto de la escena 2, beats 6, 9 y 10, Ubicación "Lo que Malena sabe"; pedido a cap-38 y a `revelaciones.md` RV-11)
+Qué cambiar: reconocer R9 en el epílogo. En cap-38, una línea: entre los nombres que dictan al alba, varios de la cadena dicen uno que no es de Hanna, con chasquidos; Nadia lo anota como sonido, sin letras, y marca la cruz de los que se repiten. En cap-99:
+- El beat 1 suma, en la misma nota de prensa, que en la Lista hay un nombre que nadie pudo escribir. La apertura sigue teniendo un solo documento.
+- La abuela dice "si lo oyeron, que lo digan ellos".
+- Abigail viene a buscar a la foco porque es la única que no declaró nada.
+- La confesión del beat 9 se queda con lo que solo Lucía tiene: Ewald Vogel, Lüderitzbucht y que lo sabe desde octubre.
+- En el beat 10, "los que estaban en la cadena tampoco le vieron la cara".
+Si el arquitecto prefiere que el último fragmento sea solo de la foco, tiene que escribirlo en R9 o en R20 y sembrarlo antes de cap-37. Es una regla nueva en el último tramo, y la desaconsejo.
+Por qué: hoy el epílogo pone a una testigo única donde el sistema puso ciento ochenta. Un lector que aprendió R9 con planilla lo ve en el beat 1.
+Cuesta: una línea en cap-38 y unas cuatro líneas de ficha en cap-99, sin cambiar la extensión. A cambio, el viaje de Abigail gana un motivo físico: un nombre que no se puede escribir solo se oye.
 
-**ALTA-2. Lo que vio Lucía de la mujer.** → arquitecto (pedidos a cap-33 y cap-37; `historia-secreta.md` HS-02)
-Qué cambiar: fijar en los pedidos 5 y 7 que en el fragmento la mujer no se ve de frente (de espaldas, a contraluz contra la bahía, desde la altura del chico: las manos, la voz, la galería), y que la peregrina tampoco le vio la cara. En la ficha, beat 10: Abigail pregunta si puede verle la cara, y el lector sabe, porque estuvo en cap-37, que Lucía la vio y no le vio la cara; el silencio de Lucía incluye eso. Corregir «la única cara» por "la única cara que alguien vio de frente" o equivalente en HS-02 y en el Objetivo, o asumir que Javier la vio de frente en 1945 y que esa cara se pierde con él (es más fuerte: el único vivo que vio esa cara tiene cien años y demencia, y está en la sala).
-Por qué: hoy la pregunta central del epílogo tiene una respuesta obvia que nadie da.
-Cuesta: una línea en cada pedido y una en el beat 10. Si se elige la opción de Javier, agrega una mirada de Lucía a Javier en el beat 10, sin palabras.
+**ALTA-2. La astilla envuelta en cap-38.** → arquitecto (cap-38, beat 9 y Resultado de la escena 3; cap-99, Reglas R13)
+Qué cambiar: cerrar el pedido 8(e) con la salida envuelta. Pedro le da la astilla en el pañuelo, Lucía la recibe sobre la tela y no la desenvuelve, y la nota tibia a través de ella. En cap-99, borrar «Cap-99 no cambia con ninguna de las dos salidas» y escribir que la última línea exige que el lector no haya visto piel sin costo después de cap-35. Si cap-38 quiere la mano desnuda, la ausencia se cobra en página (un minuto, contado por Pedro), y cap-99 tiene que recordarlo.
+Por qué: la última imagen del libro solo amenaza si la piel cobra; cap-38 enseña que no.
+Cuesta: media línea en cap-38. Agrega peso a la última línea del libro sin agregar palabras.
 
-**ALTA-3. Que el nombre lo provoque una decisión, y que escribirlo cueste.** (cap-99, beats 4, 7 y 8)
-Qué cambiar: plantar en la escena 1 (beat 4) que la abuela le pide a Abigail que la llame cuando esté delante de "la que la vio"; quiere oír ella misma si alguien allá dice el nombre ("si la vieron, van a saber cómo se llamaba" pasa a ser una prueba que la abuela quiere presenciar). En la escena 2, cuando Lucía no pregunta y Abigail entiende que la física no va a decir nada, Abigail sale al deck y llama a su abuela a propósito. Javier oye los chasquidos y dice el nombre; la abuela lo oye por el teléfono. Entonces el beat 8: Abigail escribe el nombre en el cuaderno con la abuela todavía en línea, con su permiso o contra él (que la ficha elija), y eso es lo que le cuesta: el nombre sale de la familia.
-Por qué: el único giro del epílogo hoy depende de que una llamada llegue en el minuto justo; con el cambio, lo causa la decisión de Abigail (llamar cuando Lucía calla) y lo cierra la de la abuela. La condición de la abuela, que la ficha introduce como conflicto, se cobra en página en vez de romperse sin que nadie lo note.
-Cuesta: dos líneas en la escena 1 y unas sesenta palabras en la escena 2. Cambia el disparador elegido en `decisiones/epilogo.md` solo en quién llama (sigue siendo el sonido, no la cara de Abigail).
+**ALTA-3. Abigail espera.** (cap-99, beats 10 y 11; Exposición NECESARIO 3)
+Qué cambiar: después de la pregunta, Abigail espera y el silencio de Lucía dura en página. Mide la espera con algo de la sala: la tele sin volumen, Javier que mira la puerta, el teléfono boca abajo de Malena. Lo de Lüderitz llega como respuesta a ese silencio («entonces allá»), no como algo que lo esquiva. Sale «más rápido que el de acá», porque Lucía lo leyó en la nota de Gastón. Quedan la proyección de los doce años, el «no se dormiría» y el reclamo.
+Por qué: la Decisión de Lucía cuesta solo si alguien espera una respuesta que no llega; hoy Abigail la exime.
+Cuesta: ninguna palabra más. Se cambia el orden y se saca media frase de exposición.
 
-**ALTA-4. Mover el peso de la escena 2 a lo que es nuevo.** (cap-99: Objetivo, Emoción beats 7 y 8, Previsibilidad)
-Qué cambiar: reescribir el Objetivo y la Emoción sabiendo que el lector adivina en la escena 1 que Javier va a decir el nombre. Los beats 7 y 8 se escriben como confirmación esperada (suspenso por el cuándo y por quién lo oye), no como golpe; la sorpresa la cargan la abuela en el teléfono (ALTA-3), la grafía nama debajo de la letra de Rosa y lo que Lucía calla (ALTA-1, ALTA-2). Sacar del Objetivo la premisa de que en la escena 2 «El lector se entera de que la palabra con chasquidos que Javier repite desde abril es el nombre de una prisionera nama de Shark Island que crió a Vogel»: el lector se entera en la escena 1, y casi del todo en cap-37.
-Por qué: un escritor que siga la ficha va a poner el clímax emocional del epílogo en un hecho que el lector ya sabe.
-Cuesta: nada en extensión; reordena dónde va la intensidad.
+**MEDIA-1. Pedro autoriza el cuaderno.** (cap-99, beat 8; Relaciones R-03 y R-16)
+Qué cambiar: antes de abrir el cuaderno, Rosa mira a Pedro y Pedro asiente.
+Por qué: sin eso, Rosa rompe delante de Pedro lo que él le pidió en cap-36, y Pedro asiste mudo a la última vez que el secreto de su padre sale de la familia.
+Cuesta: una oración. Le da a Pedro una decisión en el último capítulo.
 
-**MEDIA-1. La astilla en el pañuelo.** (cap-99, beat 12, Recordatorios, Reglas)
-Qué cambiar: la astilla va en el bolsillo envuelta en el pañuelo de Javier (cap-00, cap-04, cap-08), y la mano está sobre el pañuelo. La tibieza se siente a través de la tela. La última línea no cambia.
-Por qué: con piel y con el deseo de ver la cara, R1 y R3 mandan ausencia. Con el pañuelo, la tentación es literal: le falta desenvolverla.
-Cuesta: media línea en el beat 5 y una en Reglas.
+**MEDIA-2. La escena 2 no cabe en 2.200.** (cap-99, Extensión, beat 8)
+Qué cambiar: subir la escena 2 a 2.500 palabras (el capítulo a 3.800) o sacar del beat 8 la traducción de "como para llamar a un caballo" y su comentario, unas 60 palabras. En los dos casos, fijar unas 500 para el beat 8.
+Por qué: el golpe del capítulo está en el beat 8, y con el reparto actual el escritor tiene que comprimir justo ese.
+Cuesta: 300 palabras, o ninguna si se corta.
 
-**MEDIA-2. Que el dato de Abigail sea un pedido.** (cap-99, beat 11; Reglas, R7)
-Qué cambiar: el beat 11 sigue siendo geofísica, pero con un deseo detrás. Abigail sabe por la nota de Gastón que el objeto actúa donde el campo es débil; si dice que en doce años Lüderitz va a estar más hondo que el Brazo hoy, está diciendo que allá también podría funcionar, y que lo grabado en un lugar se ve entero en ese lugar (R7, que Lucía conoce desde cap-13). No lo pide; lo deja dicho. La frase sobre el reclamo namibio queda como lo que hace pesar lo anterior.
-Por qué: hoy el beat es un anuncio de continuación en boca de una recién llegada; con el cambio, la última pregunta que Lucía no contesta tiene dos caras (la cara de la mujer y el lugar del núcleo) y la mano en el bolsillo responde a las dos.
-Cuesta: unas treinta palabras; ninguna regla nueva.
+**BAJA-1. "Desde octubre", no "desde Namibia".** (cap-99, Objetivo de la escena 2) Qué cambiar: «Desde que Malena le dijo "Namibia"…» pasa a "Desde octubre sabe…; desde noviembre sabe que alguien la busca". Por qué: la oración contradice la confesión. Cuesta: nada.
 
-**MEDIA-3. Nombrar el silencio de Lucía.** (cap-99, Decisión de Lucía, beat 9, Pregunta moral)
-Qué cambiar: resolver la contradicción entre «Termina en una decisión.» y «Es una decisión que todavía no tomó.»: la decisión es no decir "no se puede" (eso sí lo decide) y no prometer (también). Escribir qué calla (que el chico era Vogel; que la vio, o no le vio la cara), a quién protege (a Abigail, a sí misma, a la causa) y qué cuesta. Para el silencio sobre Vogel: o Lucía lo calla sabiendo que repite el gesto de Vogel, y la ficha lo marca como costo, o lo dice, en una frase, y el peso pasa a Abigail (la alternativa que `decisiones/epilogo.md` descartó por "explicación"; con ALTA-1 deja de ser explicación y pasa a ser confesión).
-Por qué: el libro termina sobre la pregunta moral; la ficha tiene que saber qué silencio es.
-Cuesta: dos líneas de ficha; en prosa, nada o una frase.
+**BAJA-2. El cuaderno del año pasado.** (cap-99, beats 5 y 8) Qué cambiar: Rosa lleva dos cuadernos, o va a buscar el de 2026, y se detiene en el 11 de octubre porque se acuerda de lo que anotó. Por qué: quita la casualidad de leer al vuelo y el cuaderno de un año en el bolsillo. Cuesta: media línea.
 
-**MEDIA-4. Qué es público de Vogel en noviembre de 2026.** → arquitecto (`final.md` §10 y §11; pedido 6)
-Qué cambiar: decidir si el nombre y el lugar de nacimiento de Vogel salieron en la prensa con la causa. Si salieron, Abigail llega sabiéndolo, el beat 9 cambia (Lucía no tiene nada que ahorrarle; lo que calla es otra cosa) y la escena 1 puede usarlo como resistencia de la abuela (la cara de ella guardada en la cabeza de ese hombre). Si no salieron, dar una razón (la jueza reservó la bitácora; la prensa siguió la Lista y no al SS). Dar también el motivo de Malena para no publicar la palabra de Javier (protegerlo; Rosa se lo pidió).
-Por qué: es la pregunta obvia de un lector que siguió la causa en caps. 36 y 37.
-Cuesta: una línea en cap-36 o cap-37 y una en la ficha.
-
-**MEDIA-5. La peregrina no oyó el nombre.** (pedido 5 a cap-33)
-Qué cambiar: agregar al pedido que la peregrina oyó a la mujer cantar con chasquidos pero no oyó al chico llamarla, o no lo puede repetir.
-Por qué: si el nombre sale en los testimonios publicados, la prueba a ciegas de Abigail se cae.
-Cuesta: media línea en el pedido.
-
-**BAJA-1. Quién llevó el recuerdo a la familia.** (cap-99, beat 3; investigación 1)
-Qué cambiar: una línea de la abuela sobre cómo lo saben (quién lo contó, cuándo). Por qué: la mujer murió en la isla; sin camino, el recuerdo parece dado por la trama. Cuesta: una oración.
-
-**BAJA-2. Por qué el 2 de marzo y por qué la fiesta.** (cap-99, escena 2; beat 6)
-Qué cambiar: una línea (Malena eligió el único día en que Lucía viaja; Abigail necesitó meses de licencia y pasajes). Por qué: hoy la cita en el cumpleaños parece puesta para que Javier esté. Cuesta: una oración.
-
-**BAJA-3. Ledger.** (continuidad)
-Qué cambiar: P-057 sin cap-99 (se paga en cap-36); P-045 con Vogel; P-046 con el texto nuevo. Unificar «Piensa la línea que dictó en octubre» con «Es transcripción de Lucía de octubre» (`revelaciones.md` §5): o dictó o transcribió. Cuesta: nada en el libro.
+**BAJA-3. Pedido 6.** (`decisiones/epilogo.md`) Qué cambiar: marcar el pedido 6 como hecho con la salida (a) de cap-36 y retirar la media línea del beat 12 que dependía de (b). Por qué: el pedido dice lo contrario de la ficha vigente. Cuesta: nada.
 
 ---
 
 ## 3. Lecciones de oficio
 
-- **Un personaje no puede olvidar lo que el plan le dio.** Antes de escribir que alguien "descubre" algo en un capítulo final, recorrer los capítulos donde tuvo esa pieza en la mano. En cap-99, Lucía tiene la fotocopia del cuaderno desde cap-11 y oyó el nombre en cap-37: lo que le queda no es descubrir sino hacerse cargo. Una escena de confirmación pesa cuando el personaje ya sabía y no hizo nada.
-- **El disparador de un giro sale de una decisión plantada.** Si una llamada dispara el pago, que alguien haya decidido hacerla y que el lector lo sepa de antes (la abuela que pide que la llamen cuando esté delante de quien la vio). Lo mismo con una condición: si un personaje pone una regla ("el nombre no se escribe"), la escena que la rompe tiene que mostrar que se rompe y quién paga.
-- **El dato que cierra un libro tiene que ser un deseo.** La geofísica de Abigail sirve como final cuando dice lo que ella quiere (allá se vería la cara), no cuando informa sobre la continuación.
+- **Antes de hacer única a una testigo, contar quién más estaba.** Si una regla del objeto reparte lo que se ve, cada fragmento tiene tantos testigos como la cadena. En cap-99, Abigail busca a Lucía porque es la foco y la única que no habló, no porque sea la única que oyó.
+- **El silencio de un personaje pesa lo que espera el otro.** Una pregunta sin respuesta se escribe con alguien que espera en página. En cap-99, el no contestar de Lucía vale si Abigail se queda esperando y lo de Lüderitz llega como respuesta al silencio.
+- **Una amenaza física se cuida en todos los capítulos que la tocan.** Si la última imagen depende de que la piel cobre, ningún capítulo anterior puede mostrar piel gratis. En cap-38, la astilla se recibe envuelta.
 
-GRAVES: 4
+GRAVES: 3
