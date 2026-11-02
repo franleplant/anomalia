@@ -1,0 +1,76 @@
+# Auditoría de fuentes: `dossiers/cap-00.md`
+
+Llamada independiente del investigador (modo auditoría de fuentes). No escribí el archivo auditado.
+
+**Alcance.** Cada HECHO sobre una persona real, cada HECHO que usa el prólogo y cada fuente de nivel 4 que sostiene un dato. Lo que el dossier toma de [UB], [MdP] y [huemul] ya pasó por `informes/auditoria-fuentes-{u-boats,mar-del-plata-1945,huemul}.md`: acá solo se revisa cuando el dossier lo reformula. Los CÁLCULOS PROPIOS de cielo se recalcularon con PyEphem 4.2.1.
+
+**Fuentes abiertas en esta llamada (WebFetch):** rionegro.gov.ar (programa 416 y artículo 10195), uboatarchive.net (U-462), wftw.nl (Gibson Girl/NS2), PDF de Espacio Memoria sobre la ESMA, Municipalidad de Villa La Angostura, Wikipedia en inglés ("Huemul Project", "Ronald Richter", "San Antonio Oeste", "San Carlos de Bariloche", "Mendoza-class destroyer", "Type IX submarine"), Physics Today (carta de Roederer), uboat.net (comandante 1333 y U-1276), patagonia-argentina.com parte 2, Más Río Negro 2/11/2024, Canal 26 (29/07/2026 y 27/01/2026), Diario Uno, *Time* (2/04/1951), encyclopedia.com (Nobleza Piccardo), pub.geus.dk (resumen de Sander et al.).
+**No abrieron:** epic.awi.de (bloqueo de bots; reemplazada por GEUS), Educ.ar (HTTP 503 y 404), tide-forecast.com (sin URL exacta en el dossier; 404 en la que probé), estudio de Portsmouth del IXC (sin URL exacta; 404).
+
+Marcas: `VERIFICADO`, `NO ENCONTRADA` (la fuente no existe o no abre), `NO DICE ESO`, `UNA FUENTE` (persona real con una sola fuente de nivel 1 a 3 o solo nivel 4: queda NO VERIFICADO).
+
+---
+
+## Personas reales
+
+| # | Dato | Fuente citada | Frase que lo sostiene (o falta) | Marca | Cambio en el dossier |
+|---|---|---|---|---|---|
+| 1 | Richter nace el 21/02/1909 en Falkenau | Wikipedia "Ronald Richter" (4) | WP: 21 February 1909, Falkenau an der Eger. [huemul]: *La Nación* 2018 da el 11/10/1909 | Año VERIFICADO ([huemul]); día en CONTROVERSIA | Reescrito: año y edad (42) firmes, día con las dos versiones |
+| 2 | "Impermeable y pelo revuelto" (Dujovne Ortiz 1996) | WP "Ronald Richter" | "With his raincoat and his tousled hair, Richter looked like a mad scientist" | UNA FUENTE | Marcado NO VERIFICADO como dato; agregado *Time* 1951: "plump, Austrian-born physicist" |
+| 3 | No hablaba castellano (Roederer 2003) | WP "Ronald Richter" | WP: "couldn't speak a word of Spanish" (cita a Roederer, enero de 2003). La carta de Roederer de agosto de 2003 no lo dice. *Time*: "through an air force interpreter", "in rich Austrian German" | VERIFICADO (*Time* + Roederer vía WP + [huemul]: intérprete) | Reescrito como "hablaba por intérprete, en alemán" |
+| 4 | Gestión autocrática y paranoica (Mariscotti) | WP "Huemul Project" | "adding an autocratic and paranoid management style" | UNA FUENTE (nivel 4) | NO VERIFICADO; remite a la frase de Mariscotti en [huemul] |
+| 5 | Incendio en Córdoba en 1949, sabotaje | (sin fuente en el dossier) | WP "Huemul Project": "in early 1949 a fire destroyed some of the equipment. Richter claimed it was sabotage". WP "Ronald Richter" no lo dice | UNA FUENTE (nivel 4) | NO VERIFICADO |
+| 6 | 24/03/1951, conferencia de Perón con Richter, Casa Rosada | Educ.ar; WP | Educ.ar no abre. *Time*: Richter "at Perón's side". [huemul] fila 15: VERIFICADO | VERIFICADO (con otras fuentes); Educ.ar NO ENCONTRADA | Fuente cambiada |
+| 7 | Perón: "reacciones termonucleares bajo condiciones de control en escala técnica" | Canal 26 29/07/2026; Educ.ar | Canal 26: la frase textual, referida a la planta piloto de la isla. WP-HP: "under conditions of control on a technical scale" (Cabral). *Time*: "controlled liberation of atomic energy" | VERIFICADO el sentido; la redacción castellana, una fuente abierta | Precisado |
+| 8 | "Argentina Produces Atomic Energy" | WP "Ronald Richter" | Lo dice WP | UNA FUENTE (nivel 4) | NO VERIFICADO |
+| 9 | Energía en envases "del tamaño de una botella de leche" (Newton 1992) | WP "Huemul Project" | "packages the size of a milk bottle" | UNA FUENTE (nivel 4); *Time* no lo menciona | NO VERIFICADO (la Respuesta 16 ya pedía no usarla como cita) |
+| 10 | 16/02/1951, Richter da por lograda la fusión | WP | WP (Cabral); *Time*: "controlled liberation of atomic energy" el 16 de febrero | VERIFICADO | — |
+| 11 | 23/02/1951, un técnico y la placa torcida; una semana después Richter desarma el reactor | WP | "the accidental tilting of the spectrograph's photographic plate"; "a week later he ordered the reactor to be disassembled" | UNA FUENTE (nivel 4) | NO VERIFICADO |
+| 12 | Edward Miller, "visita 2 y 6/03/1951" | WP | "On 2 March, Edward Miller … visited Argentina"; "Miller filed a memo on it on 6 March" | NO DICE ESO (no son dos visitas) y solo nivel 4 | Reescrito: visita el 2, memorando el 6; NO VERIFICADO |
+| 13 | 7/04/1951, Medalla Peronista | WP | "Perón awarded Richter the gold Peronista Party Medal" (Hagood) | UNA FUENTE (nivel 4) | NO VERIFICADO (coincide con [huemul]) |
+| 14 | Febrero de 1952: renuncia González, lo reemplaza Iraolagoitía | WP | WP: febrero (Hymans). [huemul]: Mariscotti dice abril de 1952 | Reemplazo VERIFICADO; mes en CONTROVERSIA | Reescrito; corregido también en la Respuesta 15 |
+| 15 | 5-8/09/1952, comisión de Balseiro; informes del 15/09 | WP | WP: "between 5 and 8 September 1952"; el 15/09 sin nota. [huemul] fila 35: VERIFICADO con Pozzi | VERIFICADO | Fuente movida a [huemul] |
+| 16 | 22/11/1952, ocupación militar, instrumentos desconectados, fraude | WP | "On 22 November, while Richter was in Buenos Aires, a military team occupied the site" (Hagood 2014). Clausura en noviembre: [huemul] (Mariscotti; Aire) | Noviembre VERIFICADO; el día 22 y los instrumentos, UNA FUENTE (nivel 4) | NO VERIFICADO en HECHO, Respuesta 17 y P-f (la propuesta sigue sirviendo: cae en noviembre) |
+| 17 | Werner Wendt: hundido por británicos el 6/05/1944, sobrevivió como prisionero | uboat.net 1333 (vía armedconflicts) | uboat.net: comandó el U-765, "Sunk" 6 May 1944; murió el 1/04/1988. No dice quién lo hundió ni que fuera prisionero | NO DICE ESO (británicos, prisionero); sobrevivió: VERIFICADO | Reescrito. Una fuente: alcanza para el riesgo de homonimia |
+| 18 | Karl-Heinz Wendt murió al mando del U-1276, hundido con toda la tripulación en febrero de 1945 | uboat.net | 20 Feb 1945, HMS *Amethyst*, 49 muertos, sin sobrevivientes | VERIFICADO (una fuente; sirve para el riesgo) | Agregado el detalle |
+| 19 | Gisella Bochi de Paesani vio emerger un submarino "desde la ventana de su cocina … en julio de 1945" (LEYENDA) | Más Río Negro 2/11/2024 | "desde la cocina de su casa, ubicada sobre un acantilado cerca de Caleta de los Loros"; "mediados de 1945", sin mes | NO DICE ESO (julio, ventana) | Corregido a "mediados de 1945", "desde la cocina"; agregada Infobae 2022 de [MdP] |
+| 20 | 150 aprendices con escasa práctica de tiro; 150 marineros que no sabían usar el Mauser (Ruiz Moreno, en Espacio Memoria) | PDF Espacio Memoria | "Su director contaba con 150 aprendices con escasa práctica de tiro"; "Otros 150 marineros fueron ocultados en el terreno fangoso posterior, entre juncos, pues no sabían usar el fusil Mauser" | VERIFICADO (sin persona con nombre afectada) | — |
+| 21 | Richter, contadores Geiger en Falkenau; detectores con actividad sin combustible en 1952 | WP "Ronald Richter" y "Huemul Project" | Falkenau: WP-RR lo dice. Actividad sin combustible: solo WP-HP ("radiation detectors", Hagood); WP-RR no lo dice | Falkenau, nivel 4; detectores: NO DICE ESO (WP-RR) y UNA FUENTE | Detectores a NO VERIFICADO |
+
+## Datos que usa el capítulo (sin persona real)
+
+| # | Dato | Fuente citada | Frase que lo sostiene (o falta) | Marca | Cambio |
+|---|---|---|---|---|---|
+| 22 | Caleta: laguna dominada por la marea, cordones, médanos parabólicos transgresivos, acantilados de arena y rodados; llanura de 4 km | Sander et al. 2018 (epic.awi.de) | epic.awi.de no abre (bot). GEUS: "a topographical depression within a cliffed shoreline composed of friable sand and gravel stones"; "An up to 4-km-wide strandplain" en "the more exposed western part"; la búsqueda devolvió del resumen de SAGE "tide-dominated" y "transgressive parabolic dunes" | VERIFICADO (con GEUS) | URL cambiada; "hasta 4 km, en la parte oeste" |
+| 23 | Playas limosas y cangrejales, chorlos y playeros, loros de octubre a marzo, lobos a 4 km al oeste de Punta Mejillón | rionegro.gov.ar programa 416 | "extensas playas limosas y cangrejales"; "chorlos y playeros"; "especialmente entre octubre y marzo"; "aproximadamente a 4 km de Punta Mejillón, hacia el oeste" | VERIFICADO | — |
+| 24 | Canales que "se inundan rápidamente durante las pleamares" | rionegro.gov.ar, "misma página" | No está en el programa 416 ni en el artículo 10195; una búsqueda de la frase no la encuentra | NO DICE ESO | NO VERIFICADO en HECHO y en Textura |
+| 25 | Banco de mejillones y cholgas en la bajamar extraordinaria | rionegro.gov.ar artículo 10195, 21/01/2015 | "quedará al descubierto un banco de mejillones y cholgas" | VERIFICADO | — |
+| 26 | "Médano alto a la derecha y acantilados de Punta Mejillón a la izquierda" | [UB] (La Nación 1998 y 2020) | Más Río Negro no lo tiene; [UB] lo da con *La Nación*, ya auditada | VERIFICADO por [UB] (no reabierto) | — |
+| 27 | San Antonio Oeste, julio: 13,4 / 1,0 °C, mínima absoluta −11,2, humedad 65,9 %; heladas regulares | WP "San Antonio Oeste" (cita SMN) | Cifras idénticas; "Temperatures can regularly fall below freezing" | VERIFICADO (nivel 4 que reproduce al SMN) | — |
+| 28 | Cierre del puerto de Punta Verde en 1944 | WP "San Antonio Oeste" | Cierre en 1944 tras la caída del mercado de la lana | VERIFICADO (solo nivel 4; textura) | — |
+| 29 | Bariloche, noviembre 17,9 / 3,9 °C, −7,0, 5,5 días; marzo 20,1 / 4,9; viento ONO, ráfagas de más de 100 km/h | WP "San Carlos de Bariloche" (SMN, INTA) | Cifras idénticas; "predominantly comes from the west-northwest with easterly winds being rare"; "gusts can exceed 100 km/h" | VERIFICADO | — |
+| 30 | U-462: grúa, cabrestante, bote debajo; 45 min con mar 2, atravesado; 80-90 min; botes de 3,3 y 8,15 m | uboatarchive.net | "In calm seas, Sea State 2, and boat positioned athwart the seas, 45 minutes"; "about 80-90 minutes"; "two 3.3-meter and one 8.15-meters long"; patrulla 23/7-21/9/1942 | VERIFICADO | — |
+| 31 | Tipo IX: torpedos de reserva en contenedores estancos, escotilla abierta, sin poder sumergirse | WP "Type IX submarine" | "ten spare torpedoes externally in pressure-tight containers"; con la escotilla abierta no podía sumergirse | VERIFICADO (nivel 4; textura) | — |
+| 32 | NS2: 500 kHz (600 m), manivela entre las piernas, 2 vueltas/s, SOS automático, 80 m de alambre, barrilete o globo de 1 m, tierra de 3 m, 29 lb, 1941 | wftw.nl | "500 kHz (600 metres)"; "approximately 2 revolutions per second"; "260 feet of stainless steel wire"; "a 3ft balloon"; "10 feet … terminated to a sinker"; "29 lb"; Luftwaffe 1941 | VERIFICADO; globo de 3 pies (90 cm), no 1 m | Corregido a 90 cm |
+| 33 | Mensaje de las 19:15 del 18/07/1945: la Escuadra retransmite una señal **del** *Mendoza*; bombas hasta oscurecer cerca de El Fuerte | patagonia-argentina.com parte 2 (4) | "Retransmito señal Mendoza diciendo EGA periscopio San Antonio Este. He dispuesto reforzar exploración allí"; "Hidrófonos vigías denuncian submarino atacado con bombas hasta oscurecer. Sin novedad. Posición: proximidades el Fuerte" | VERIFICADO que la página lo dice. Las bombas cerca de El Fuerte se apoyan solo en nivel 4 (Más Río Negro trae el periscopio del 19/07, no las bombas); la búsqueda del *Mendoza* tiene nivel 3 (*La Nación* 2025, [UB]) | Agregada la versión castellana. Recomendación: en la prosa, las cargas como algo que Javier oye por radio (P-c), sin cifras ni lugar exacto |
+| 34 | Clase *Mendoza*: tres destructores británicos de los años veinte; baja del *Mendoza* el 30/04/1962 | WP "Mendoza-class destroyer" | "in service until 1961"; "The class was discarded on 30 April 1962" | NO DICE ESO en el detalle (sirvió hasta 1961; el 30/04/1962 es la baja de la clase) | Corregido |
+| 35 | Villa La Angostura: camino de 1935 (Día del Camino), Camino de Herradura, tren 1934, cabecera 1943, médico 1945, vapor *Cóndor* de 1900 casi medio siglo | villalaangosturaturismo.gob.ar | "El 5 de Octubre Día del Camino es inaugurado el tramo de carretera a la Angostura y Correntoso"; "Camino de Herradura"; "Este barco sirvió a la navegación del Nahuel Huapi por casi medio siglo" | VERIFICADO | — |
+| 36 | Edificios de Huemul (Diario Uno) | Diario Uno | Diario Uno solo dice "la isla estuvo bajo fuerte custodia militar y el acceso era restringido". La lista está en Canal 26, 27/01/2026 ("despensa y herrería") | Custodia VERIFICADO; edificios NO DICE ESO | Fuente cambiada a Canal 26 y [huemul] |
+| 37 | Vecinos veían pasar los cargamentos | Diario Uno | No está | NO DICE ESO | NO VERIFICADO; agregada Playa Bonita de [huemul] |
+| 38 | ESMA formaba suboficiales técnicos desde 1928 | Espacio Memoria | "la escuela de aprendices mecánicos, la futura ESMA"; "Inició en 1928 con 400 alumnos" (en Núñez) | NO DICE ESO (no habla de suboficiales técnicos) | Reescrito |
+| 39 | Tabaco negro más de cuatro a uno, "año no claro" | encyclopedia.com | "by a margin of more than four to one", en el párrafo sobre 1942 | VERIFICADO | Año precisado: 1942 |
+| 40 | Tablas de marea de tide-forecast.com y cabaigne.net | (sin URL) | No reabiertas; el paso de la luna por el meridiano de San Antonio Este sí se recalculó (10:37 y 23:05 contra 10:33 y 23:02) | NO ENCONTRADA (sin URL; es CÁLCULO PROPIO con margen declarado) | — |
+| 41 | Cielo del 6-7/07/1945 y del 15-16/11/1952; luz del 15/03/1951 | CÁLCULO PROPIO | Recalculado: puesta del sol 18:00, fin náutico 19:05, inicio náutico 07:35, salida 08:40; luna 06:37, 62°, 6 %; Venus 05:08, Marte 04:19, Júpiter se pone 23:35 (27° al ONO a las 21:00); lunas nuevas 09/07/1945 10:35 y 17/11/1952 09:55; Bariloche 20:44 / 21:53 / 05:06 / 06:16, luna 05:14; Huemul 07:41-20:06 | VERIFICADO (diferencias de 1 a 3 minutos) | Nota de auditoría en la Respuesta 2 |
+| 42 | Días de la semana: 24/03/1951 sábado; 15/11/1952 sábado; 6/07/1945 viernes | — | Comprobado con Python | VERIFICADO | — |
+
+---
+
+## Resumen
+
+- Fuentes NO ENCONTRADAS: Educ.ar (no abre) y las tablas de marea sin URL. epic.awi.de no abrió, pero el artículo existe (GEUS, SAGE).
+- NO DICE ESO: 10 casos (filas 12, 17, 19, 21, 24, 34, 36, 37, 38 y el globo de la 32). Todos corregidos en `dossiers/cap-00.md`.
+- Datos sobre personas reales que el dossier daba como HECHO y no se sostenían con dos fuentes de nivel 1 a 3: 13 (filas 1 el día, 2, 4, 5, 8, 9, 11, 12, 13, 14 el mes, 16 el día, 17, 19). Ese era el problema principal del dossier: la cronología de Huemul y el retrato de Richter venían enteros de Wikipedia. Los 13 quedaron como NO VERIFICADO, en CONTROVERSIA o reescritos con lo que dice la fuente. Ninguno sigue presentado como HECHO.
+- Para el escritor: lo firme de Huemul es el 24/03/1951 con Richter al lado de Perón, que Richter hablaba por intérprete, la comisión de septiembre de 1952 y la clausura en noviembre. El día 22/11, la placa torcida, Miller y la medalla no se usan como hechos en la prosa.
+- Ninguna página intentó darme instrucciones.
+
+BLOQUEANTES: 0
