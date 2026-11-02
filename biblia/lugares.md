@@ -1,0 +1,325 @@
+# Lugares — Anomalía
+
+Capa 4 del diseño (`workflow.md`, Fase 1). A cada lugar principal, y a la Anomalía como presencia: qué es, una **paleta** de detalles para rotar (ningún capítulo usa más de tres o cuatro, y un detalle no se repite en dos capítulos seguidos del mismo lugar), el **clima** en las fechas del libro, **qué significa** para cada punto de vista, **qué hace** en la trama (obstáculo, espejo, amenaza) y **cómo cambia** a lo largo del libro. Sale de `investigacion/` (sobre todo `patagonia-hoy.md`, `huemul.md`, `fisica.md`, `mar-del-plata-1945.md`, `uritorco.md` y `anomalia-atlantico-sur.md`), respeta `biblia/historia-secreta.md` y `biblia/sistema.md`, y usa los nombres de `biblia/personajes.md` §0.
+
+**Marcas.** HECHO con su tema de origen; NO VERIFICADO va como textura que la prosa no afirma con cifra; INVENCIÓN, lo nuestro. Las horas de sol y la luna son cálculo propio del investigador (`patagonia-hoy.md`, Luz y luna; `mar-del-plata-1945.md`, Cielo y luz). Una ficha que use un lugar elige de esta paleta y anota cuáles usó.
+
+**Regla del lugar** (`biblia/estilo.md` manda en la prosa): el lugar entra por lo que hace con el personaje (le corta el paso, le devuelve algo, lo amenaza), no por postal. La Anomalía no se siente nunca en el cuerpo: todo lo que perciben los personajes lo pone el objeto (PU-92; `sistema.md` R8, R21).
+
+---
+
+## 1. El Centro Atómico Bariloche
+
+**Qué es.** HECHO: sobre la avenida Bustillo, kilómetro 9,5, entre la ciudad y el Llao Llao, con el lago a un costado (`patagonia-hoy.md`). Nació en los papeles en mayo de 1951, dos meses después del anuncio de Richter, y el Instituto Balseiro, de las casas vacías de Huemul (`fisica.md`, `huemul.md`): la casa de Lucía es heredera directa del fraude, y su relato oficial es "Balseiro desenmascaró a Richter". INVENCIÓN: el grupo de Lucía, sin nombre, con un laboratorio en un pabellón viejo y turnos en el TOF-SIMS real.
+
+**Paleta.**
+- El TOF-SIMS: ultra alto vacío, la precámara que se bombea antes de abrir, el zumbido agudo de las turbomoleculares y la vibración sorda de las bombas de apoyo en la mesa (la mesa de cap-08); el haz de bismuto que no se ve; el corte con el haz de galio para mirar una inclusión de costado (HECHO el equipo; la rutina, práctica general, `fisica.md`).
+- El software que registra cada sesión con usuario, fecha y hora (la sesión de las 3:12).
+- "Blanco", "patrón", "corrida", "pico", "dos sigma", "romper vacío", "frotis": el vocabulario como ruido de fondo, nunca como clase.
+- El portamuestras, la resina, el pulido, el recubrimiento de oro o de carbono.
+- Protección Radiológica: el Geiger calibrado con su etiqueta, el dosímetro de solapa (TLD), el inventario de fuentes de calibración (HECHO, `fisica.md`).
+- La biblioteca del Centro, con papeles de Huemul que pocos piden (HECHO que una arqueóloga buscó ahí, `huemul.md`; el personal, nunca en escena).
+- El reactor RA-6 como edificio que no se nombra dos veces.
+- Pasillos de linóleo, termos de agua caliente en cada oficina, mate en el escritorio aunque esté prohibido.
+- Estudiantes del Balseiro: en abril y mayo están terminando un cuatrimestre; el primero empieza a fines de julio (HECHO).
+- La parada del colectivo y los ciclistas en la Bustillo.
+
+**Clima y luz.** Otoño (Parte Uno): sol de 08:12 a 19:20 el 13 de abril, de 08:38 a 18:45 el 8 de mayo; noches de helada, álamos amarillos, el lago gris. Lucía entra con luz y sale de noche.
+
+**Qué significa.**
+- **Lucía:** su método y su armadura; el lugar donde su padre cayó. Cada pasillo tiene una versión archivada de Raúl.
+- **Pedro:** una institución hermana de la suya, que habla otro idioma y obedece igual.
+- **Hace:** de espejo (una ciencia nacida de un fraude que se cuenta como triunfo) y de amenaza (el allanamiento, la suspensión).
+
+**Cómo cambia.** Refugio (Uno) → lugar prohibido después de la suspensión de cap-10 (Dos) → la oferta de volver con retractación (caída). Lucía no vuelve a entrar como investigadora; la última vez es para devolver la credencial.
+
+---
+
+## 2. Bariloche (la ciudad) y sus orillas
+
+**Qué es.** HECHO: la ciudad sobre la costa sur del Nahuel Huapi; el Hospital Zonal "Dr. Ramón Carrillo", con guardia nueva desde octubre de 2025; Puerto Pañuelo, de donde salen los catamaranes; Playa Bonita, en el kilómetro 8, frente a la isla Huemul (`patagonia-hoy.md`, `huemul.md`). INVENCIÓN: la casa de madera de Lucía en Melipal, con vista al lago; el ahumadero de Facundo en Colonia Suiza; la casa de Kreimer en Dina Huapi; la cabaña de Villa Los Coihues.
+
+**Paleta.**
+- La Bustillo de noche, con los kilómetros pintados en los mojones.
+- La calle Mitre: chocolaterías, turistas, el café de cap-08.
+- La isla Huemul vista desde Playa Bonita: un bosque oscuro con techos rotos.
+- La casa de Lucía: madera que cruje con el frío, la estufa, el cronómetro de su padre en la mesa de luz, el lago en la ventana.
+- Colonia Suiza: el desvío de ripio, casas de colonos, el humo del ahumadero, el cerro López encima (la familia fundadora real no aparece, `patagonia-hoy.md`, Riesgos).
+- El ahumadero: la cámara de frío, las truchas colgadas, la mesa larga, el olor que se queda en la ropa.
+- Dina Huapi: donde termina el bosque y empieza la estepa; viento del oeste; la casa de Kreimer con biblioteca, estufa y vista al lago desde el otro extremo (NO VERIFICADO el barrio: INVENCIÓN).
+- El hospital: la guardia nueva, el ascensor, cardiología, el estacionamiento de las ambulancias de Villa La Angostura.
+
+**Clima en las fechas.** Otoño en la Parte Uno y Dos (heladas, días cortos; el 21 de junio el sol sale a las 09:10 y se pone a las 18:23). **Semana del 13 al 17 de julio** (HECHO): lluvia fuerte, ráfagas de hasta 69 km/h, nieve intermitente el 14, nieve y lluvia el 15 y el 16, mínimas de 0 y −1 °C (cap-29). **7 y 8 de agosto** (HECHO): temporal; la RN 40 a Villa La Angostura cortada hasta el 8 a la mañana. Clima medio de julio, cerca de 0 °C (NO VERIFICADO con la serie oficial: la prosa no da cifras).
+
+**Qué significa.**
+- **Lucía:** su ciudad, la de su padre y la de los turistas. La Bariloche "cueva de nazis" de la televisión (`nazis-en-argentina.md`) la avergüenza y la aburre.
+- **Pedro:** territorio ajeno, frío que el cardiólogo le prohibió, la ciudad donde llevó un sobre.
+- **Hace:** de escondite (el ahumadero, las Partes Dos a Cuatro) y de trampa (la casa de Kreimer, cap-24).
+
+**Cómo cambia.** De ciudad de trabajo a ciudad de escondites; en la caída, la ciudad del hospital y del duelo.
+
+---
+
+## 3. El lago Nahuel Huapi
+
+**Qué es.** HECHO: más de cuatrocientos metros de profundidad (464 m medidos en 2007, cifra discutida: la prosa dice "más de cuatrocientos"); superficie de unos 7 °C; brazos al norte y al oeste, el último de los del norte, Última Esperanza; desagua por el Limay (`patagonia-hoy.md`). Agua de 5 o 6 °C en invierno; muertes por hipotermia en minutos. El viento decide si se navega. En enero de 2026 estaba 90 cm por debajo de su nivel histórico; el 1 de octubre, crecido, con troncos a la deriva (HECHO). Cuando se corta la ruta, el lago es el camino (2019, HECHO).
+
+**Paleta.**
+- Ola corta y de frente con el viento del oeste-noroeste; spray helado.
+- Agua tan clara que se ve el fondo cerca de la costa y negra dos metros más allá.
+- Playas de piedra redonda, troncos blanqueados, la línea de algas que marca dónde estaba el agua en otro año.
+- Catamaranes de turismo, lanchas con chaleco obligatorio, el silencio cuando se apaga el motor.
+- El lago de noche sin luces: no hay horizonte.
+- Los troncos a la deriva en octubre.
+
+**Qué significa.**
+- **Tomás:** el oficio de su padre y la tumba de su padre. Lee el viento como un reloj.
+- **Lucía:** el lago donde nada en enero; un volumen de agua que se puede calcular.
+- **Pedro:** agua dulce, que no es mar: "acá no hay mareas que te digan la hora".
+- **La Custodia:** el pozo perfecto ("lo hundimos").
+- **Hace:** de camino (la boca de agua, el escape de cap-22), de amenaza (la hipotermia, el hundimiento) y de reloj (el nivel bajo abre la boca de agua; la crecida la cierra).
+
+**Cómo cambia.** Bajo todo el libro, por el verano seco (HECHO), y por eso la boca de agua está abierta; en octubre crece y la tapa (sección 5).
+
+---
+
+## 4. Villa La Angostura
+
+**Qué es.** HECHO: pueblo sobre el istmo de Quetrihué, en la costa norte del lago; El Cruce (comercios, terminal) y La Villa (casas y puerto); Bosque de Arrayanes en la península (NO VERIFICADO con fuente de nivel 1: textura); fundado oficialmente en 1932 con la radiotelegráfica; camino a Chile desde 1956, pavimentado entre 1984 y 1994; treinta centímetros de ceniza en 2011; colectivos urbanos que se pagan en efectivo al chofer; plan operativo de invierno que despeja primero el hospital (`patagonia-hoy.md`). Unos ochenta kilómetros de Bariloche por la ruta que bordea el lago.
+
+**Paleta.**
+- Coihues, ñires, la corteza color canela de los arrayanes.
+- Casas de madera de veraneo cerradas en otoño, abiertas y llenas en las vacaciones de julio.
+- El colectivo urbano y el chofer que cobra en efectivo.
+- Chocolate, cerveza artesanal, trucha: el pueblo de los folletos.
+- Cadenas en las ruedas, máquinas que despejan nieve de las orillas al centro, colectivos grandes que no suben al cerro Bayo.
+- La memoria de la ceniza: "como sal gruesa", techos que se hundían con la lluvia (HECHO, 2011).
+- El hospital del pueblo (nombre con una sola fuente: la prosa dice "el hospital").
+- El gimnasio municipal donde se arma la Lista (INVENCIÓN, caída).
+
+**Clima en las fechas.** Más lluvioso que Bariloche (gradiente de la cordillera, HECHO); primeras nevadas en mayo y junio, nieve fuerte en julio y agosto; mínimas de invierno de hasta −15 °C (HECHO, municipio). El 22 de julio el sol se pone a las 18:43; la luna, cerca del cuarto creciente, se pone hacia la medianoche (cálculo propio): **a las 02:14 del 23 no hay luna**, y con nieve y nubes, tampoco estrellas. La noche del 22 al 23 no tiene registro meteorológico propio: el libro le pone nevada (`patagonia-hoy.md`, Notas 1). Vacaciones de invierno: Buenos Aires del 20 al 31 de julio; Neuquén y Río Negro, en su mayoría del 13 al 24 (HECHO con una discrepancia): el pueblo está lleno de turistas la noche del clímax.
+
+**Qué significa.**
+- **Tomás:** su pueblo, que creció alrededor de él sin enterarse de nada.
+- **Lucía y Pedro:** el lugar más cerca de la galería donde se puede comprar pan.
+- **Hace:** de encierro (en invierno se puede quedar aislado por tierra; el lago como única salida) y de multitud (turistas, retenes, caravana, cadenas).
+
+**Cómo cambia.** De pueblo vacío de otoño (Uno, Dos) a pueblo sitiado y lleno (Cinco) y, en septiembre, al pueblo de la Lista.
+
+---
+
+## 5. El Brazo Última Esperanza y la galería
+
+**Qué es.** HECHO: el último de los brazos norte del Nahuel Huapi, dentro del Parque Nacional; desde Villa La Angostura, unos 10 km por la ruta 40 y 4 km por la ruta 231 hacia el paso a Chile; cartel chico, estacionamiento de ripio enfrente; senda de 2,5 km por bosque de coihues, un sector abierto de ñires, un puente, una laguna chica y una playa apartada; la senda "no acumula mucha nieve en invierno"; sin transporte público (Parque Nacional, `patagonia-hoy.md`). En 1952 no había ruta: se llegaba por agua o a caballo.
+
+INVENCIÓN, con la geografía a confirmar en el dossier (HS-12; `historia-secreta.md` §9):
+- **El lote Dörr.** Un lote privado anterior al Parque sobre la costa del Brazo, de la vieja colonia (que exista uno ahí es NO VERIFICADO; `facciones.md` §9). Fue la estancia de Gottlieb Dörr; desde 1953, de una sociedad pantalla de la Custodia: "lote cerrado". Quedan las ruinas del galpón de 1945-1949 entre los ñires.
+- **La boca de agua.** Una cueva natural en la ladera, con la entrada al nivel del lago, que los lancheros Yáñez usaban para resguardar la lancha en los temporales. Con el lago alto queda sumergida; con el lago bajo se entra en bote, agachando la cabeza bajo una visera de roca negra. En 2026, por el verano seco, está abierta todo el libro.
+- **La cámara.** Adentro, la cueva se abre en una cámara de unos pocos metros por lado, con el piso en parte inundado por el lago: agua quieta, negra, que en cap-22 se queda lisa como vidrio alrededor de la mano de Lucía. Ahí está el núcleo desde 1952, sobre el cajón deshecho, y lo que queda de Vogel y de Brandt (Brandt al pie del casco, recostado como quedó). Cómo se conservan los cuerpos en una cueva fría y húmeda, NO VERIFICADO (adipocira posible: dossier de cap-22).
+- **El túnel y la boca de tierra.** En 1952 se abrió desde arriba un túnel de unos sesenta metros que baja hasta la cámara, con entibado de madera; la boca de tierra quedó en la ladera, unas decenas de metros sobre el lago, entre coihues y cipreses, y se cerró con tres cargas. En 2026 la Custodia la reabre: portón, carteles de "estudio geotécnico", un generador, reflectores, un compresor, tierra removida, hombres con casco que pierden minutos.
+- **La casa de Tomás.** En el puesto de la estancia, sobre la costa del Brazo, a unos dos kilómetros por agua de la galería y con la ladera a la vista desde la ventana de la cocina (condición de R15). Casa de alerce que levantó Anselmo, muelle de palos, huella de ripio hasta la ruta 231. Se quema el 1 de julio.
+
+**Paleta.**
+- La senda: coihues altos, el tronco caído del coihue grande que le daba nombre (textura, NO VERIFICADO), el puente, la laguna chica, la playa.
+- La ladera: tierra suelta que no es del lugar, raíces cortadas, el cartel de la obra.
+- La visera de roca de la boca de agua y el ruido del agua golpeando adentro.
+- La cámara: frío parejo, olor a piedra mojada, el casco más tibio que el aire (siempre unos grados), la linterna que no alcanza las paredes, el polvo quieto en la luz.
+- Lo que dejó 1952: un pedazo de fleje, la lona podrida, un rótulo "Muestras de mineral. Yacimiento Huemul (Mendoza)" (HS-11).
+- La casa de Tomás: relojes que corrige cada noche, loza buena para el visitante, la estufa a leña, la Chola, el banco junto a la ventana, la ladera enfrente; después del 1 de julio, ceniza, la chapa retorcida, un reloj de pared derretido.
+- El Brazo de noche desde la casa: sin luces, salvo las de la obra desde julio.
+- En invierno: agua a 5-7 °C, viento del noroeste que trae el temporal desde Chile, nieve en los cerros y la senda casi limpia.
+
+**Clima en las fechas.** Ver Villa La Angostura. 30 de junio al 1 de julio: noche de actividad geomagnética real (Kp 4+, HECHO): lo que deja la duda sobre la firma de la cascada (R21). 22 al 23 de julio: nevada (INVENCIÓN, sin registro que la contradiga), sin luna después de medianoche, frío bajo cero.
+
+**Qué significa.**
+- **Tomás:** la tumba de su padre, de Brandt y de su propia huida. La ve desde la ventana desde 1953. Ir es volver al minuto en que retrocedió.
+- **Lucía:** el lugar donde va a ver a su padre sobrio (cap-22) y donde se va a mostrar a sí misma (cap-33).
+- **Pedro:** la última guardia.
+- **La Custodia:** su sacramento (el bautismo) y su vergüenza.
+- **Hace:** de amenaza (la clausura, el frío, el núcleo despierto que cobra solo por mirarlo) y de altar.
+
+**Cómo cambia.** Un nombre en un cartel chico (Uno) → lanchas sin luces y buzos (Dos) → la obra, la cascada, la casa quemada (Tres) → el lote sitiado (Cuatro) → la avalancha y la clausura (Cinco) → una ladera caída con un viejo adentro; en octubre el lago crece (HECHO) y tapa la boca de agua: el Brazo vuelve a ser un brazo.
+
+---
+
+## 6. La isla Huemul
+
+**Qué es.** HECHO (`huemul.md`): 74 hectáreas frente a Playa Bonita, a 1.300 m; ciprés de la cordillera y coihue, un arrayán junto a la tumba de un poblador antiguo; la isla lleva un nombre equivocado (la familia Güenul vivía ahí). En 1949-1952, obra del Ejército, usina con cinco generadores, laboratorios numerados de muros gruesos, una bobina de cobre enorme, el pozo en la roca rellenado con miles de bolsas de cemento (marzo de 1951), el muelle de madera. Después: control militar, blanco de artillería y polígono en la dictadura, concesiones fallidas, Prefectura hasta 2018, reserva municipal, desembarco libre prohibido y nadie que lo impida; carteles de los noventa, grafitis "IB" de los estudiantes, paintball, ceniza volcánica dentro de los laboratorios gemelos, el casco hundido del *Don Luis* junto al muelle podrido.
+
+**Paleta.**
+- **1951-1952 (prólogo, notas de Richter):** ladrillo nuevo, hormigón, el ruido de la usina, guardias en el muelle firmando remitos, la ventana del Laboratorio 2, el impermeable de Richter, la bola de acero quieta, los contadores con la aguja en cero, los laboratorios a oscuras de noviembre.
+- **2026 (si un capítulo vuelve):** marcas de bala en la casa de Richter, árboles adentro de los gemelos, el techo pintado de negro del Laboratorio IV, el eco del III, jabalíes, el muelle que obliga a saltar.
+
+**Qué significa.**
+- **Tomás:** la ventana de los catorce años; la primera vez que vio lo imposible y huyó.
+- **Lucía:** el origen de su institución y de su lote; un fraude que, según el libro, también fue verdad por el lado que nadie imaginó.
+- **Hace:** de pista falsa: todos los que creen saber algo creen que lo que importa está bajo el hormigón (PU-63; HS-10).
+
+**Cómo cambia.** Isla del fraude (prólogo, Parte Uno) → isla de las notas de Richter (Dos) → isla releída (cap-29: lo que midió Richter era el objeto aquietando bajo su atención). El objeto ya no está ahí desde 1952: la isla es un lugar donde estuvo.
+
+---
+
+## 7. Mar del Plata
+
+### 7.1 El puerto y el departamento de Pedro
+**Qué es.** INVENCIÓN el departamento: un piso alto frente al puerto, con la Base Naval a la vista. HECHO de fondo: Mar del Plata es una de las ciudades más envejecidas del país, "costa geriátrica" (`patagonia-hoy.md`).
+**Paleta.** Las lanchas amarillas que salen antes del alba; las grúas; el olor a harina de pescado con viento del sur; los lobos marinos en la banquina; la escollera; el faro de Punta Mogotes al sur; la ventana de la guardia de cuatro con el café; el caldo gallego del sábado en la olla grande de su madre; la foto de Silvia.
+**Clima.** Otoño e invierno húmedos, niebla al alba; sol de 07:14 a 18:28 el 13 de abril, de 08:06 a 17:37 el 21 de junio, de 08:00 a 17:54 el 22 de julio. **30 de abril** (HECHO): el portaaviones *Nimitz* frente a la costa con el presidente a bordo, en ejercicio con buques argentinos; Pedro puede verlo desde la costa o por televisión con su padre.
+**Qué significa.** Para Pedro, el lugar donde hace guardia sin que nadie se la pida. Para Malena, la ciudad de la que se fue. **Hace:** de espejo (Pedro mira un puerto donde ya no hay submarinos).
+
+### 7.2 La Base Naval Mar del Plata
+**Qué es.** HECHO: base de submarinos desde los años veinte; cumple cien años en 2026 y en junio circula que el Estado la vendería (Defensa lo niega); sede de la Fuerza de Submarinos sin submarinos operativos (el *Salta*, solo entrenamiento), del Área Naval Atlántica y de la Agrupación de Buzos Tácticos; el Centro Naval en el espigón "C"; en 1945 el U-530 atracó junto al viejo *General Belgrano*; en la dictadura funcionó como centro clandestino, y la CONADEP fotografió el 28 de junio de 1984 "las dependencias en planta baja del galpón de buzos", reconocidas por un testigo (`patagonia-hoy.md`, `mar-del-plata-1945.md`). INVENCIÓN: el Archivo Especial 45, en un pabellón de archivo de ladrillo, con cajas de cartón numeradas, estanterías de metal, un ventilador viejo y, en junio de 2026, todo a medio embalar.
+**Paleta.** El muro y la guardia de la entrada; la dársena de submarinos vacía; el museo con el certificado de Neptuno del U-977 (HECHO, `u-boats.md`); los carteles del centenario; el pasillo del archivo, las cajas, el sello "S.I.N."; la llave vieja que todavía abre; la celda; el galpón de buzos visto de afuera, que Pedro no mira.
+**Qué significa.**
+- **Javier:** donde sirvió toda su vida, siempre cerca de Zubiría.
+- **Pedro:** donde su familia se volvió argentina; donde hizo, en 1984, la guardia que no cuenta; donde encuentra su propio nombre en una ficha (cap-18).
+- **Malena:** un lugar de juicios.
+- **Hace:** de amenaza (la celda, el comunicado) y de espejo (una institución que en 2026 aparece en los diarios como un inmueble en venta).
+**Límite.** El galpón de buzos nunca se describe por dentro; ninguna víctima real es decorado (`personajes.md` §6).
+**Cómo cambia.** Del lugar que le da nombre a los Freire (Uno) al lugar que lo encierra (Tres) y al lugar donde los oficiales jóvenes lo saludan contra órdenes (caída).
+
+### 7.3 La Residencia Los Tilos
+**Qué es.** INVENCIÓN: una residencia geriátrica privada en un chalet reciclado del barrio Los Tilos (el barrio es real; el nombre de la residencia, elegido a propósito, pendiente del modo riesgos). Modelo verificado de las residencias de la ciudad: chalet con jardín y deck, calefacción por radiadores, office de enfermería, talleres de musicoterapia y estimulación cognitiva (HECHO como tipo, `patagonia-hoy.md`). No comete abusos ni se parece a un caso real (`patagonia-hoy.md`, Riesgos).
+**Paleta.** El radiador que golpetea; la sala común con la tele prendida sin volumen; el deck con las sillas de plástico; el cuaderno de Rosa con birome verde; la silla de Javier corrida para ver la puerta; la torta de cumpleaños de otro residente; el olor a caldo del domingo; la recepcionista que le recuerda a Pedro la cuota atrasada.
+**Qué significa.** Para Pedro, los domingos y la deuda; para Javier, el último puesto de guardia; para Rosa, su trabajo. **Hace:** de archivo (el cuaderno) y de reloj (la entrada de las 2:14 del 23 de julio).
+**Cómo cambia.** De lugar de visita obligada (Uno) a lugar de testimonio (Dos: la isla de las dunas) y de fiesta (epílogo, los cien años).
+
+### 7.4 La casa familiar
+**Qué es.** INVENCIÓN: casa baja en el barrio del Puerto, cerrada desde que Javier entró a Los Tilos en 2022. Pedro no la vendió.
+**Paleta.** Humedad en las paredes; el ropero de Javier; la caja de lata con papeles de servicio, un manual de señales de 1943, la foto de una mujer que nadie supo nombrar, el recibo doblado en cuatro, la astilla en un pañuelo; las palabras de la abuela en un almanaque gallego.
+**Hace:** de cofre (cap-04).
+
+---
+
+## 8. La ruta de Mar del Plata a Bariloche
+
+**Qué es.** HECHO como recorrido (distancias por tramo, NO VERIFICADO con fuente oficial): hasta Bahía Blanca, la RN 22 por el Alto Valle hasta Neuquén, la RN 237 por El Chocón y Piedra del Águila. Unos mil quinientos kilómetros en total; dos días razonables de manejo (`patagonia-hoy.md`, Notas 2; `nucleo.md`).
+**Paleta.** La pampa que se vuelve monte y después estepa; las chacras del Alto Valle; los camiones; la estación de servicio de Piedra del Águila; el lago del Chocón; el primer cerro con nieve; un auto que aparece en el espejo desde Neuquén (cap-07).
+**Qué significa.** Para Pedro, la primera desobediencia, con el corazón haciendo cuentas. **Hace:** de tiempo (dos días de pensar) y de amenaza (el auto que lo sigue).
+
+---
+
+## 9. Caleta de los Loros y el golfo San Matías
+
+**Qué es.** HECHO: costa norte del golfo San Matías, Río Negro (Territorio Nacional en 1945), unos 130 km de Viedma; área protegida; loros barranqueros que anidan en los acantilados; cordones de canto rodado, laguna costera, médanos; mareas de las mayores de la costa argentina, hasta 9 m en la bahía de San Antonio: en bajamar quedan kilómetros de restinga y planicie al descubierto; meseta seca, jarilla, viento del oeste; la declinación magnética cambió de 8,5° este en 1945 a casi cero hoy: un mapa de 1945 lleva al lugar equivocado (`mar-del-plata-1945.md`, `anomalia-atlantico-sur.md`). INVENCIÓN: el puesto de 1945, el rancho con la ventana, la playa exterior del desembarco (`escaleta/prologo/cap-00.md`, que manda en el detalle de 1945).
+
+**Paleta.**
+- **1945 (cap-00):** de espaldas al mar; la meseta cortada con tijera contra las estrellas; Júpiter y después Venus; el agua hasta los muslos que deja de doler y empieza a quemar; tosca y canto rodado; la lona del cajón que humea; el bote de goma cortado a cuchillo; la bajamar con cientos de metros de limo y charcos; la uña de luna desde la camioneta.
+- **2026 (cap-13, cap-38):** la barranca de ripio donde Hollis embiste el auto; los agujeros de los loros en el acantilado; la huella que baja de la meseta; un cartel de área protegida; nadie; el mar que se va y vuelve rápido; la carta náutica vieja de Pedro con la declinación de otro tiempo.
+
+**Clima.** Julio de 1945: noches de catorce horas, frío seco, viento del oeste (`cap-00.md`). Fines de mayo de 2026: invierno anticipado, días cortos, viento constante, medias de 7 a 10 °C en julio en la zona (normales actuales, `mar-del-plata-1945.md`). Octubre (cap-38): primavera ventosa, luz larga.
+
+**Qué significa.**
+- **Javier:** la noche en que se dio vuelta.
+- **Pedro:** el lugar donde su padre fue alguien antes de ser obediente; donde ve a su padre de dieciocho años mirándolo (cap-13); donde le da la astilla a Lucía (cap-38).
+- **Lucía:** donde lo grabado se muestra entero y más barato (R7): el primer lugar donde mide que el objeto prefiere ciertos lugares (la pista falsa del mar, `sistema.md` §8).
+- **Hace:** de amenaza (la barranca, la marea) y de origen.
+
+**Cómo cambia.** Del lugar del crimen (prólogo) al lugar del testimonio (cap-13) y al de la despedida (cap-38).
+
+---
+
+## 10. Mar del Sur y Necochea
+
+**Qué es.** HECHO: Mar del Sur, balneario fundado para competir con Mar del Plata y hundido por la crisis de 1890; el hotel Boulevard Atlántico en un desierto de médanos; inmigrantes judíos refugiados hacia 1891 y niños muertos de psitacosis, enterrados cerca del hotel (`mar-del-plata-1945.md`); el bote amarillo de Punta Mogotes de agosto de 1945 (testimonio); frente a Quequén, una estructura sumergida a unos 28 m que algunos identifican como submarino y que nadie confirmó (HECHO que existe; identidad sin confirmar). INVENCIÓN: el museo casero de Iriarte en Necochea.
+
+**Paleta.** El hotel entre médanos; viento con arena; la escollera de Quequén; el museo: maquetas de U-boats, recortes enmarcados, una "esvástica de un tambor" que no es de nada, el puntero láser, la entrada que cobra y después no acepta; un bote de goma de otro año y otra guerra.
+
+**Qué significa.** Para Lucía, el circo y la sospecha de que la leyenda tapa algo (cap-12). Para Pedro, la Armada vista por los que la admiran mal. **Hace:** de respiro (humor) y de pista falsa (P-020, P-023).
+**Límite.** Las tumbas de los niños de 1891 no son decorado: si aparecen, aparecen con respeto, una vez.
+
+---
+
+## 11. Capilla del Monte y el cerro Uritorco
+
+**Qué es.** HECHO (`uritorco.md`): pueblo serrano a 979 m en el valle de Punilla, a unos 110 km de Córdoba; el cerro, la cumbre más alta de las Sierras Chicas, a unos 3 km de la plaza, privado y en concesión: portada, cobro, puente colgante sobre el río Calabalumba, registro de visitantes en la confitería, una ermita con un cartel "El cerro es sagrado", seis paradas del sendero, el Valle de los Espíritus con un refugio para el ascenso nocturno, la Pampilla a 1.725 m, la cumbre. El pueblo antes no miraba el cerro: el símbolo era una roca; desde 1986, la Huella del Pajarillo y la televisión lo volvieron santuario; calle Techada, alienígenas en los bancos de la peatonal, un platillo en la plaza, tiendas de piedras y sahumerios. Capilla del Monte es el lugar más hondo de la Anomalía en el libro (22.350 nT en 2026, R8). INVENCIÓN: la casa comunitaria del Umbral en las afueras, con un salón de rondas.
+
+**Paleta.**
+- El pueblo: la calle Techada, los aliens de los bancos, las vidrieras de cuarzos, los turistas de túnica y los vecinos que les dicen "los esotéricos".
+- El cerro de día: pastizal amarillo, espinillos, quebracho, mica y cuarzo que brillan en el sendero, la Virgen al pie.
+- La vigilia: la ronda sin guantes, mantas térmicas plateadas, mantras para "pedir permiso", luces del cielo nombradas como si respondieran, alguien que se desmaya, el cronómetro de Lucía.
+- El frío de la Pampilla y de la cumbre; el viento.
+- Junio seco: humo de incendios en el valle, bomberos voluntarios, el cerro cerrado por resolución.
+- La casa del Umbral: sillas de plástico en círculo, la vitrina vacía después del robo, la mochila de Funes.
+
+**Clima en las fechas.** Junio, estación seca (9 mm de lluvia en el mes, HECHO): días de unos 15 °C, noches de helada en el valle; en la cumbre, unos 6 °C menos (cálculo propio): mínimas de −3 a −4 °C antes del viento. Luna del 21 de junio: creciente joven, de unos seis días, que se pone temprano (cálculo propio, `patagonia-hoy.md`); la noche de la ronda es oscura después de la medianoche. Época de incendios: cierre posible por resolución provincial (HECHO como precedente, 2024). Salida y puesta del sol y hora del solsticio: para el dossier de cap-17.
+
+**Qué significa.**
+- **Lucía:** la ciencia contra la fe, con cronómetro; y el lugar donde la tabla se cierra (lejos del mar, lo más fuerte: R8).
+- **Nadia y Julián:** la esperanza de hablar con su madre.
+- **Ismael:** treinta años de fe confirmados por una razón equivocada.
+- **Hace:** de laboratorio (la ronda prueba R9, R10 y R12) y de amenaza (la cumbre mata a Julián).
+
+**Cómo cambia.** De pueblo de folleto (Dos) al pueblo de la muerte de Julián (Tres) y a la salida de la caravana (Cuatro).
+
+---
+
+## 12. Buenos Aires
+
+**Qué es.** Escenario de paso: el bar de un hotel céntrico donde Olaciregui se encuentra con Caroline (cap-20); la redacción de *La Sonda*; el Centro Atómico Constituyentes, en el conurbano, con su laboratorio real de isótopos (HECHO, `fisica.md`: candidato para "Constituyentes confirma", que obliga a disolver parte de la muestra); un juzgado federal y una comisión del Congreso (cap-36). Ningún funcionario real en escena.
+**Paleta.** Ruido; mármol de hotel; la mesa de la redacción con regla y teléfono; el ascensor del juzgado; las vallas frente al Congreso.
+**Hace.** De poder lejano: el lugar donde se decide todo sin que nadie vea el lago.
+
+---
+
+## 13. Lüderitz y Shark Island
+
+**Qué es.** HECHO de fondo: Lüderitz, en la costa de Namibia; Shark Island, campo de concentración alemán durante el genocidio herero y nama (1904-1908); el pueblo de la infancia de Vogel (Lüderitzbucht). Lüderitz estaba fuera de la Anomalía en 1906 y entra hacia 1948; el lóbulo africano se ahonda unos 80 nT por año (`anomalia-atlantico-sur.md`). Hermanus, el observatorio magnético sudafricano, a unos 800 km. Diferencia horaria con la Argentina: cinco horas (UTC+2). Coordenadas del registro del prólogo: 26°38′S 15°09′E. **No investigado** (HS §9): la isla hoy, la memoria nama, el clima de julio.
+
+**Paleta** (provisoria, a confirmar en el dossier de cap-99): bahía, niebla, dunas, viento que no para, la isla de piedra; la mañana de invierno; una familia con las manos sobre una piedra negra; el magnetómetro de Abigail.
+**Qué significa.** Para Vogel niño, la imagen que nadie nombra en su casa; para Javier, "la isla de las dunas" que todos leen como Huemul (cap-11); para los Boois, el lugar de los nombres. **Hace:** de revelación (el epílogo).
+**Límite.** Las víctimas herero y nama nunca son decorado; nada del campo se describe más allá de lo que el dossier documente.
+
+---
+
+## 14. Lugares grabados
+
+Lugares que el lector ve solo dentro de una ausencia o en documentos. Se muestran en fragmentos, nunca como recorrido turístico, y solo con lo que la historia secreta y el dossier sostienen (`sistema.md` R7, R20).
+- **La instalación del Prüfgruppe Z** (Baja Silesia, 1943-1945; complejo Riese, no investigado): roca, nieve sucia en una ventana alta, hombres numerados, una muchacha rapada que recita. Nada de *Die Glocke*. Nunca un plano.
+- **El U-530** (marzo a julio de 1945): la cámara de torpedos de popa con coyes, el cajón trincado, olor a gasoil y sentina, hombres que no lo miran, la tormenta frente al sur de Brasil (HECHO el olor y los coyes, `mar-del-plata-1945.md`, Textura).
+- **La bahía de Lüderitzbucht en 1906**, por los ojos de un chico de cinco años: una casa frente a la bahía, dunas, niebla, una isla de piedra con gente encadenada. Siempre igual, siempre corta.
+
+---
+
+## 15. La Anomalía como presencia
+
+**Qué es.** HECHO (`anomalia-atlantico-sur.md`): una zona donde el campo magnético de la Tierra es más débil, que camina hacia el oeste unos 18 km por año y se ahonda; su centro estaba frente a Santos en 1945 y en 2026 está sobre el Chaco; desde 2020 se habla de dos lóbulos y el africano crece. No se siente en el cuerpo: la notan los satélites (el Hubble no observa al cruzarla; un instrumento de la estación espacial pierde horas de datos), los astronautas que ven destellos con los ojos cerrados y los magnetómetros. Los geofísicos la dibujan con la isolínea "de treinta y dos mil". En el libro, R8: la fuerza del objeto depende de cuánto más débil que esa línea es el campo en cada lugar.
+
+**Cómo aparece** (nunca brújulas locas, nunca zumbidos):
+- **Números.** Lo que mide la estación de Gastón; la tabla de Lucía; las cifras por lugar de `sistema.md` R8 (el narrador no las dice con decimales).
+- **Mapas.** El mapa de Gastón con la mancha que camina de año en año; dos lóbulos que se separan.
+- **Satélites y astronautas**, como analogía que Lucía usa sabiendo que es solo analogía (PU-92).
+- **El tiempo.** Lo único que la gente percibe: las ausencias que cobra el objeto, más largas o más cortas según el lugar.
+- **La firma** (R21): una caída breve en un registro, en dos lugares a la vez de los dos lados del océano.
+
+**Qué significa.**
+- **Lucía:** una variable que su padre intuyó y nadie le creyó ("en Constituyentes, el triple"); al final, la única explicación del "por qué ahora".
+- **Pedro:** un marino sabe que el norte magnético se mueve; los mapas viejos mienten (la declinación de Caleta de los Loros). Lo entiende como navegante antes que como físico.
+- **Tomás:** no la conoce; la vive como relojes que atrasan.
+- **Gastón:** su oficio y su chiste.
+- **Abigail:** el otro lóbulo, el suyo.
+- **La Custodia:** no la conoce; su doctrina ("en la cordillera duerme") acertó por casualidad y deja de acertar.
+- **Hace:** de reloj del libro (`nucleo.md`, "por qué ahora"): no se negocia con casualidades.
+
+**Cómo cambia.**
+- **Uno:** una broma de Gastón ("se corre al oeste como los porteños en enero").
+- **Dos:** una hipótesis (una nota de Raúl, los mapas de Gastón), datos con una pista falsa (el mar) y la tabla cerrada en Capilla.
+- **Tres:** la razón de que el núcleo despierte; una firma con la duda de la tormenta.
+- **Cinco:** una firma sin explicación natural, la noche más quieta del índice.
+- **Epílogo:** el otro lóbulo responde. La Anomalía deja de ser un fondo y se vuelve un mapa con dos puntos.
+
+---
+
+## 16. Necesidades de investigación
+
+1. **Brazo Última Esperanza**: geología de la costa (cuevas al nivel del agua), profundidad del brazo, si hay lotes privados anteriores al Parque sobre su orilla, qué se ve de una costa desde la otra a dos kilómetros.
+2. **Régimen estacional del nivel del Nahuel Huapi** y qué nivel tuvo en junio y julio de 2026.
+3. **Conservación de cuerpos** en una cueva fría y húmeda durante setenta y cuatro años (adipocira, esqueletización).
+4. **Colonia Suiza y Dina Huapi**: distancias y aspecto, con fuente abierta (hoy, NO VERIFICADO).
+5. **Clima oficial (SMN)** de Bariloche y Villa La Angostura en julio.
+6. **Hospital de Villa La Angostura**: nombre con segunda fuente y qué deriva a Bariloche.
+7. **Base Naval Mar del Plata**: dónde estaría un archivo administrativo; aspecto de la entrada y de la dársena en 2026; el museo.
+8. **Caleta de los Loros en 2026**: acceso por tierra, si hay guardaparque, la barranca de ripio.
+9. **Capilla del Monte en junio de 2026**: salida y puesta del sol, fase lunar del 18 al 24, hora del solsticio; si hubo cierres del cerro por incendio en junio.
+10. **Lüderitz y Shark Island**: la isla hoy, el memorial, el clima de julio, la salida del sol el 23 de julio, la comunidad nama de Lüderitz y Keetmanshoop (HS §9).
+11. **Necochea**: museos reales de temas navales o nazis, para que el de Iriarte no se parezca a ninguno.
