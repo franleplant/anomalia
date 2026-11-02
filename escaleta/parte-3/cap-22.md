@@ -141,7 +141,7 @@ RV-03. Lucía está dentro de su padre en 1997: sobrio, solo, con H-9, viendo un
 - El objeto no resuelve el conflicto: muestra. La gota es demostración, no solución. Lo que el lector ya sabe: R3 (cap-08), R4 (cap-00, cap-09), R15 (sospecha en cap-19, cap-21), R17 (cap-17, cap-19, Julián en el beat 1), R18 (cap-13, la astilla para un auto sale cara), R20 (cap-19).
 
 ## Apertura
-Continuación directa de cap-21: el bote bajo la visera, la cabeza agachada, el teléfono con el mensaje de Nadia en la mano de Lucía. Contrapuntea el epígrafe de 2021 (Malena no vino al responso): una ausencia en una ceremonia, y Lucía que no abrió un titular. No repite el tipo de apertura de cap-21 (acción) ni su gancho (decisión).
+Continuación directa de cap-21: el bote bajo la visera, la cabeza agachada, el teléfono con el mensaje de Nadia en la mano de Lucía. Contrapuntea el epígrafe de 2021 (Malena no vino al responso): una ausencia en una ceremonia, y Lucía que no abrió un titular. No repite el tipo de apertura de cap-21 (salto de tiempo) ni su gancho (decisión).
 
 ## Gancho final
 Imagen: antes del alba, de noche todavía, desde el lago, la casa de Tomás arde con el muelle y la lancha. No repite el tipo del gancho de cap-21 (decisión).

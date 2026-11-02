@@ -63,7 +63,7 @@ Pregunta que se contesta en tres tiempos: es real (cap-08), es un testigo despie
 - **cap-29.** El péndulo en Melipal, unos dieciséis minutos: no es el lugar, es el uso. El ensayo de la taza: pedir antes de que el otro suelte; hablar no corta la atención (R14, R16, P-038, P-066).
 - **cap-30.** Pedro, mirando la ladera con la cabeza puesta en el casco, pierde más de un minuto; Tomás: "No lo mire así" (R15).
 - **cap-31.** Dekker traduce las notas de Richter que Lucía fotografió en abril: lo que midió en 1951 era el objeto (RV-09, P-033, P-075); la cuenta clínica de Nadia (cuánto aguanta un cuerpo en el agua).
-- **cap-32.** Pedro pierde cuatro minutos mirando el casco; lo detiene con la mano desnuda en el agua: el palmo liso como un vidrio (R5, R15, R19, P-032).
+- **cap-32.** Pedro, que lo aprendió en cap-30, no mira el casco y deja su bajada al oído de Tomás («El malacate cambió de ruido.»); lo detiene con la mano desnuda en el agua: el palmo liso como un vidrio (R5, R15, R19, P-032).
 - **cap-33.** El relevo de diez minutos con el cronómetro; el radio de seis pasos y la piedra blanca; los ausentes adentro; las ofertas rechazadas; los que tocan quedan presos (R9, R10, R14, R16, R18, P-503).
 - **cap-34.** Tomás sostiene las piedras y el casco 41 minutos; "Todavía no."; los ausentes salen; a las 02:55 Lucía pide el casco antes de que él suelte (R4, R14, R17, R18, R19, P-031, P-503).
 - **cap-35.** Lucía le confiesa a la jueza la astilla, con fechas y lugares; fuera de la Anomalía se duerme; el núcleo, al pabellón del Centro Atómico (R8).

@@ -102,7 +102,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 07 | "Estás loco." Él cuenta a medias y viaja igual. | sospecha |
 | 11 | Ella trae los memos del FBI con la regla al costado; "¿Quién te pasó lo de Zubiría?" "Una fuente."; antes de irse, "pa". | tregua |
 | 12 | (POV Lucía.) En Necochea desarma a Iriarte con números de expediente; padre e hija se ríen de lo mismo sin mirarse. | tregua |
-| 16 | Él le pide que busque quién visitaba a un viejo del Brazo; "¿Y vos cómo sabés qué día venía?" "¿Qué hacías vos en el 96?"; él contesta con demasiados datos. | ella sospecha de nuevo |
+| 16 | Él le pide que busque quién visitaba a un viejo del Brazo; "¿Y vos cómo sabés qué día venía?" "¿Qué hacías vos en el 96?"; él contesta con demasiados datos y ella se lo nombra («Cuando mentís me das la temperatura.»); él no contesta. | ella sospecha de nuevo |
 | 18 | El comunicado de la Armada; ella lo llama esa noche y le dice "pa". | ella elige el lado de él |
 | 20 | MARINO; él le da las fotos del archivo y el 96 ("Manejé."); ella le dice de dónde vino el dato; comen de parados y ella le dice "pa" dos veces. | socios |
 | 23 | Lo ve tomar doble dosis y no dice nada. | — |

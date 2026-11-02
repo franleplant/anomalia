@@ -16,18 +16,18 @@ Miércoles 22 de julio de 2026, de las 19:15 a las 22:12. El Brazo Última Esper
 
 ## Extensión objetivo
 **Extensión objetivo**: 6.000 palabras
-- Escena 1, el bote (19:15 a 21:50): 2.300.
-- Escena 2, la orilla (21:50 a 22:10): 2.200.
+- Escena 1, el bote (19:15 a 21:50): 2.200.
+- Escena 2, la orilla (21:50 a 22:10): 2.300 (las cien palabras de los cuatro minutos que salieron de la escena 1; ALTA-1 de `informes/estructura-plan-2.md`).
 - Escena 3, el cable (22:10 a 22:12): 1.500.
 
 ## Escenas
 
 ### Escena 1 — El bote
 - **Objetivo de Pedro:** llevar a Lucía hasta la playa sin que los vean y contar al enemigo antes de bajar: hombres, armas, posiciones, cajones.
-- **Conflicto:** para contar tiene que mirar con los prismáticos hacia la obra iluminada, y el casco está ahí, a trescientos metros, bajando por la ladera; mirarlo cobra (R15). Pedro pierde unos minutos sin enterarse; vuelve con la mano de Lucía en la manga y el cronómetro en la otra mano de ella: "Cuatro minutos. No lo mire." Tomás, al timón, no mira la ladera desde que salieron.
-- **Resultado:** sí, pero. Pedro cuenta lo que hay (tres custodios viejos armados, ocho contratados, Ibarra, Olaciregui con un hombre de traje que lleva un portafolios), pero su corazón le avisa con el sobresalto del regreso, y Lucía lo vio irse.
-- **La decisión:** Pedro sigue mirando con los prismáticos, pero a los hombres y no al casco: decide hacer la guardia mirando a las personas. Costo: no ve cuánto falta para que el casco llegue a la rampa; se lo tiene que decir Tomás, por el ruido del malacate. Pregunta moral: mirar lo que la institución le dice que importa (el objeto) o a quienes están en peligro.
-- **Escena de reacción** al final: cuando Pedro vuelve de los cuatro minutos, decide no tomar la pastilla delante de Lucía. La toma cuando ella mira las velas.
+- **Conflicto:** para contar tiene que mirar con los prismáticos hacia la obra iluminada, y el casco está ahí, a trescientos metros, bajando por la ladera. Pedro ya sabe lo que aprendió el domingo en la ventana del vecino (cap-30): mirarlo con la cabeza puesta en él cobra (R15). Lo aplica desde que sale el bote: cuenta hombres, armas y cajones y no le pone los ojos al casco. Lo que le cuesta es el único dato que necesita para el plan de Lucía, cuánto le falta al casco para llegar a la rampa: para saberlo tendría que mirarlo, y no lo mira. Tomás, al timón, no mira la ladera desde que salieron: sigue el casco por el ruido.
+- **Resultado:** sí, pero. Pedro cuenta lo que hay (tres custodios viejos armados, ocho contratados, Ibarra, Olaciregui con un hombre de traje que lleva un portafolios), pero la hora del casco en la rampa no es suya: es del oído de un hombre de noventa años, y dos horas y media quieto en un bote apagado sobre agua a cinco grados le aprietan el pecho.
+- **La decisión:** fiarse del oído de Tomás en vez de sus propios ojos: deja el casco al ruido del malacate que Tomás lee y hace la guardia mirando a las personas. Costo: no ve cuánto falta para que el casco llegue a la rampa; se lo tiene que decir Tomás, y un marino que siempre midió con sus ojos deja la marcación en manos de otro. Pregunta moral: mirar lo que la institución le dice que importa (el objeto) o a quienes están en peligro.
+- **Escena de reacción** al final (después del contratado que cae y de la espera): con el frío del agua subiéndole por los pies y el pecho apretado, decide no tomar la pastilla delante de Lucía. La toma cuando ella mira las velas.
 
 ### Escena 2 — La orilla
 - **Objetivo de Pedro:** sostener la línea del plan de Lucía frente a Olaciregui hasta las diez de la mañana: que con la rampa ocupada la barcaza no zarpe.
@@ -44,10 +44,10 @@ Miércoles 22 de julio de 2026, de las 19:15 a las 22:12. El Brazo Última Esper
 ## Beats
 1. **Apertura, en acción.** Por los prismáticos, en la ladera iluminada, un contratado de casco amarillo que tira de una soga con la cara vuelta hacia el bosque tropieza, cae de rodillas y no se levanta: queda quieto, con los ojos abiertos, mientras los otros le pasan por al lado sin mirarlo. Pedro baja los prismáticos. En el bote del vecino, apagado, a trescientos metros de la playa, Tomás al timón, Lucía con la planilla bajo la campera.
 2. Lo que se ve desde el agua: los reflectores, el generador, el camino de tablones y rodillos que baja de la boca de tierra a la playa, el malacate en la barcaza amarrada con la rampa baja. Los contratados cargan "como los alemanes", piensa Pedro, y se acuerda de la mano abierta de su padre sobre la caja en Los Tilos (cap-07), no de 1945.
-3. Pedro cuenta hombres y pierde cuatro minutos mirando el casco (R15). Lucía: "Cuatro minutos. No lo mire." Él cambia de blanco: a los hombres. Tomás, sin mirar: "Ahora está en la rampa. El malacate cambió de ruido."
+3. Pedro cuenta hombres, armas y cajones con los prismáticos, y cada vez que el casco le entra en el campo baja el ocular a los hombres: lo del domingo (cap-30) ya está aplicado, no se vuelve a aprender. Lo que no sabe es cuánto le falta al casco; no lo mira para saberlo. Tomás, sin mirar: "Ahora está en la rampa. El malacate cambió de ruido." Pedro no levanta los prismáticos para comprobarlo: se lo cree.
 4. Ibarra, con guantes de cuero, entra al túnel cargando tres cajones uno por uno. Tomás, sin levantar la vista del agua: "Tres." (P-026; eco de los tres cajones que contó en 1952.)
 5. Hacia las 21:00, arriba, en la huella, unos faros que bajaban se detienen y quedan cruzados; un bocinazo largo; después nada. Pedro: "Funes." Lucía anota la hora en la planilla: la huella quedó cortada por una camioneta atravesada.
-6. A las 21:45, en el borde del bosque, al costado de la playa, se encienden las velas: primero diez, después cien, después más de las que se pueden contar. Es la señal acordada (cap-31). Tomás arranca el motor.
+6. A las 21:45, en el borde del bosque, al costado de la playa, se encienden las velas: primero diez, después cien, después más de las que se pueden contar. Es la señal acordada (cap-31). Mientras Lucía mira las velas, Pedro, con el pecho apretado por el frío y la espera, se toma la pastilla sin que ella lo vea (escena de reacción). Tomás arranca el motor.
 7. Desembarcan a las 21:50. Tomás se queda en el bote. Lucía baja a los peregrinos del bosque a la franja con Valeria, que les marca dónde sentarse. Se sientan alrededor del pie de la rampa, a los dos costados, con las velas, y dejan vacía una línea recta hasta el agua. Con gente en el labio la barcaza no puede levantar la rampa. Al bajar, Pedro ve a Malena mirar el teléfono, "sin señal", y guardarlo para grabar: en el Brazo no hay a quién llamar.
 8. Pedro camina hasta Olaciregui en la orilla. Olaciregui, sin mirarlo, a Ibarra: "Seguí." Pedro lee la razón él mismo, en una línea, con lo que Olaciregui le dijo en cap-30: hundido, nadie prueba qué era; con la jueza de las diez frente a dos muertos y un casco, se prueba todo. Pedro: "Con la rampa ocupada no se zarpa." Y, más bajo: la barcaza carga contra una orden que Prefectura verificó y le notificó en mano al patrón el lunes 20 (cap-30); Olaciregui lo sabe y no contesta: lo que pasa de noche en esa playa no lo hace cumplir nadie (P-105). Es la playa que su propio plan descartaba (angosta, a pique, la rampa apoya mal, se ve desde enfrente; cap-28): el error de Olaciregui es de mapa, no contó con gente sentada en la rampa. Olaciregui lo mira por primera vez. Pedro piensa, como marino, que ese hombre de pie en la orilla, a dos pasos de la rampa, es el seguro del plan de Lucía: nadie tira una ladera sobre su propio puesto de mando.
 9. A un paso de Olaciregui, un hombre de traje con un portafolios de cuero gastado limpia los anteojos. Pedro lo ubica primero por la foto del diario de Bariloche, al lado de Caroline (cap-13), y lo confirma por la mano que en 1997 recibió el sobre y le ofreció café (P-018, eco). Kreimer lo reconoce también. Ninguno dice nada.
@@ -79,12 +79,12 @@ Ninguno: es el primer tiempo del clímax, y lo rodean cap-31 (Nadia y Facundo co
 - **Quién está dónde y qué tiene.** En la orilla, junto al pie de la rampa: Olaciregui (guantes, abrigo largo), Kreimer (traje, portafolios con la retractación y una lapicera), tres custodios viejos armados. En el túnel: Ibarra, con las tres cargas del croquis. En la ladera y la playa: ocho contratados que creen hacer un "estudio geotécnico". En la barcaza: dos hombres en el malacate. En el bote del vecino: Tomás (timón, el reloj de su padre en el bolsillo), Lucía (planilla, cronómetro, el croquis), Pedro (prismáticos, la caja de pastillas). En el borde del bosque y después en la franja: unos trescientos peregrinos con velas, Ismael, Nadia con suero y mantas, Malena con el teléfono, Gastón, Facundo con termos y leña, Valeria, Dekker. En la huella, arriba: Funes y su columna, armados. En la caleta del Brazo: Caroline, Hollis y seis hombres en dos lanchas.
 - **Secuencia y escaladas.** (1) La bajada: los contratados con la cara vuelta, uno que cae ausente; Ibarra con los tres cajones. (2) La rampa ocupada: las velas bajan a la franja; Olaciregui ordena seguir izando delante de trescientos. (3) El corte del cable: Hollis tira al malacate a propósito; el casco se desliza por la línea vacía y entra al agua hasta el labio.
 - **Vuelco.** Pedro en el agua: el gesto de su padre, con la promesa rota.
-- **Regla del objeto en juego y su costo.** R15 (mirar cobra: el contratado; los cuatro minutos de Pedro); R5 y R19 (la quietud; la eslinga no lo sostiene, hace falta una mano que lo vea); costo de Pedro: 12 minutos sostenidos, 2 h 20 de ausencia al soltar (se paga en cap-33).
+- **Regla del objeto en juego y su costo.** R15 (mirar cobra: el contratado; Pedro que no mira el casco y lo deja al oído de Tomás); R5 y R19 (la quietud; la eslinga no lo sostiene, hace falta una mano que lo vea); costo de Pedro: 12 minutos sostenidos, 2 h 20 de ausencia al soltar (se paga en cap-33).
 - **Imagen que se lleva el lector.** La mano desnuda de un hombre de sesenta y cuatro años en el borde de un casco gris oscuro, el agua a la cintura, y alrededor de la mano un palmo de agua lisa como un vidrio mientras la nieve cae en el resto del lago.
 
 ## Promesas que siembra
 - Ninguna nueva. Todo el capítulo es progreso y pago.
-- **Progreso de P-503** (Pedro ve a Olaciregui de pie en la orilla y lo piensa como el seguro), **P-026** (las tres cargas: Tomás las cuenta), **P-039** (Pedro hace guardia mirando a las personas), **P-040** (el sobresalto del regreso; la pastilla escondida), **P-092** ("sin señal"; el fijo está enfrente, con la señal de las tres linternas).
+- **Progreso de P-503** (Pedro ve a Olaciregui de pie en la orilla y lo piensa como el seguro), **P-026** (las tres cargas: Tomás las cuenta), **P-039** (Pedro hace guardia mirando a las personas), **P-040** (el frío y la espera en el bote; la pastilla escondida), **P-092** ("sin señal"; el fijo está enfrente, con la señal de las tres linternas).
 - **Eco de P-018** (pagada en caps. 25-26 y cap-28): Pedro reconoce a Kreimer por el sobre.
 
 ## Promesas que paga
@@ -122,7 +122,7 @@ El lector aprende que el ataque de Wade es un plan y no un error: cortar el cabl
 - TEXTURA: los prismáticos de Pedro; el chicle de Hollis; el ruido del malacate que cambia; el teléfono de Malena "sin señal" (por qué la noche es de ellos, `final.md` §2); enfrente, la ventana de la cocina del vecino con la luz prendida, junto al fijo.
 
 ## Reglas del objeto en juego
-- **R15** (cerca del núcleo despierto, mirar cobra): el contratado que cae ausente; los cuatro minutos de Pedro con los prismáticos; Tomás que no mira la ladera. Ya probada en cap-21 y cap-22: aquí resuelve (los custodios cargan sin mirar).
+- **R15** (cerca del núcleo despierto, mirar cobra): el contratado que cae ausente; Pedro, que ya la aprendió en cap-30, no mira el casco y se fía del oído de Tomás; Tomás que no mira la ladera. Ya probada en cap-21, cap-22 y cap-30: aquí resuelve (los custodios cargan sin mirar).
 - **R5** (quietud; nunca empuja): Pedro detiene el casco que resbala. El lector la conoce desde cap-00, cap-08, cap-10 y cap-13.
 - **R19** (solo personas, solo lo percibido): las eslingas y el malacate no lo sostienen; hace falta una mano que lo vea.
 - **R18** (alcance del núcleo): todavía no se usa; queda para cap-33.

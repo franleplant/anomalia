@@ -119,7 +119,7 @@ Lo que cree el lector al empezar cap-19: el objeto proyecta recuerdos de quien l
 | "Eso es mío": Javier aprieta la foto de Amparo; la caja, con el atado sin tocar, queda en su ropero de Los Tilos | cap-07 | todos miran la astilla tapada y oyen "Nicht ansehen" | 1 | un viejo y la foto de su mujer |
 | "El chico guardó la astilla" (la pregunta de Zubiría a Montiel al alba de 1945, dicha sin el signo) | cap-04, cap-07 | se lee como que habla de la astilla | 2 | — |
 | la ficha "J. Freire. Testigo. Confiable." | cap-18 | Pedro la lee como una humillación a su padre | 2 | la Custodia lo tenía controlado |
-| "Lesen. Jemand soll lesen." (lo que Dalldorf le dijo a Javier en la playa; la primera entrada es del miércoles 1/7, 16:20, cuando le dan el cancionero del taller) | cap-24, apertura | Rosa la anota con la hora, entre otros fragmentos ("Dijo: la caja.") | 2 | otro delirio; un lector atento recuerda la playa |
+| "Lesen. Jemand soll lesen." (lo que Dalldorf le dijo a Javier en la playa; la primera entrada es del miércoles 1/7, 15:10, cuando le dan el cancionero del taller; no 16:20, que es la hora de P-095) | cap-24, apertura | Rosa la anota con la hora, entre otros fragmentos ("Dijo: la caja.") | 2 | otro delirio; un lector atento recuerda la playa |
 
 Lo que cree el lector al empezar cap-24: la bitácora la tiene la Custodia, o está en la caja H-41 que se llevó Kreimer (PF-03). Se quita el fragmento "Lo quemé, mi capitán. Lo quemé." de cap-11: regalaba el vuelco (B-3).
 
