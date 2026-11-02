@@ -88,6 +88,7 @@ Ninguna.
 - **Progreso de P-011** (la astilla): la jueza sabe que existe; Lucía, que la tenía prestada desde cap-09, se la devuelve a Pedro en el pañuelo para que la declare él (cap-36); en cap-38 vuelve a ella, "Es tuya".
 - **Eco de P-014 y P-015** (Kreimer): las facturas y "una hora quince".
 - **P-505** (bloque de la Parte Cinco) **El pedido de sesión de Lucía**: el escrito del viernes 31 a la jueza, con su nombre y su documento, y la credencial al lado del teléfono (progreso: cap-36, «Te van a decir que no.»; pago: cap-37, la resolución que lo niega, cita la planilla y Malena publica; consecuencia: cap-99).
+- **P-506** (alta de continuidad, vuelta 4) **El pasaporte de Lucía**: la jueza se lo pide después de la confesión, aparte de que el núcleo no sale "por ahora" (progreso: cap-38, imputada, el viaje a la caleta es dentro del país; pago: cap-99, vuelve una vez en la cabeza de Lucía después de «Entonces allá.»).
 
 ## Promesas que paga
 - **P-101** La mentira del acta del allanamiento (cap-10, «Era de un particular. Se la devolví.»): la jueza la lee en voz alta; Lucía: "En mayo firmé que la había devuelto. No la devolví." Es lo que la vuelve sospechosa en su propia causa.
