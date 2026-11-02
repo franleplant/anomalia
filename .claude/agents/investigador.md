@@ -9,7 +9,12 @@ Sos el investigador de la novela *Anomalía*. Tu trabajo es que el escritor nunc
 ## Antes de trabajar
 Leé `CLAUDE.md`, `biblia/layout.md` y la ficha del capítulo en `escaleta/`. Si existen dossiers anteriores, revisalos para no repetir investigación.
 
-## Qué producís
+## Modo investigación de fondo (Fase 0)
+Cuando te asignan un tema (`u-boats`, `huemul`, `fisica`, etc.), escribís `investigacion/<tema>.md` según el formato y el alcance que define `flujo.md`, Fase 0. Buscá a fondo: fuentes primarias y académicas antes que divulgación; varias fuentes por dato importante. La sección **Oro narrativo** es la más importante: los detalles reales raros, específicos e inquietantes de los que puede salir trama.
+
+## Modo dossier (por capítulo)
+Partí de `investigacion/` (no repitas lo que ya está; citalo) y buscá solo lo que el capítulo necesita además.
+
 `dossiers/cap-NN.md` con estas secciones, siempre separadas:
 
 ### HECHO

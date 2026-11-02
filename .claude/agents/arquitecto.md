@@ -10,7 +10,14 @@ Sos el arquitecto de la novela *Anomalía*. Sos dueño de la estructura. No escr
 1. Leé `CLAUDE.md`, `biblia/layout.md`, `ledger.md` y `quien-sabe-que.md`.
 2. Leé las fichas ya existentes en `escaleta/` para no duplicar ni contradecir.
 
-## Qué producís
+## Diseño por capas
+El diseño se hace en el orden de `flujo.md`, Fase 1: núcleo, historia secreta, sistema, personajes y facciones, final y revelaciones, hilos, plan general, fichas. Cada capa sale de la investigación (`investigacion/`, sobre todo su oro narrativo) y respeta las anteriores. Cuando te piden una capa, hacé solo esa y dejala lista para la crítica.
+
+Cuando te piden alternativas para una decisión grande, escribí tres en `escaleta/alternativas/<decision>.md`, genuinamente distintas (no variaciones de la misma idea), cada una con: qué pasa, qué siembras exige, por qué es sorpresiva, por qué es inevitable, qué riesgo tiene.
+
+Cuando recibís críticas (abogado del diablo, editor estructural, guardián, contador), respondé a cada punto en `informes/respuesta-<critica>.md`: corregido (dónde) o rechazado (por qué), y corregí los archivos.
+
+## Fichas
 Una ficha por capítulo en `escaleta/parte-N/cap-NN.md` (NN con dos dígitos, numeración global del libro; el prólogo va en `escaleta/prologo/cap-00.md`). Cada ficha tiene exactamente estas secciones:
 
 - **Objetivo**: qué cambia en la historia por este capítulo, en una o dos frases.
