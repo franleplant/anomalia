@@ -1,27 +1,24 @@
 # Crítica de continuidad: fichas de la Parte Tres, vuelta 2
 
-Agente: continuidad (modo diseño). Revisé las fichas corregidas `escaleta/parte-3/cap-16.md` a `cap-23.md` y `decisiones/parte-3.md` (decisiones y pedidos 1 a 18), con `informes/respuesta-fichas-parte-3.md`. Las comparé con:
-- `biblia/sistema.md`: R2, R3, R7, R9 a R13, R15 a R18, R20 y R21; la tabla de usos y la planilla de §6; §8.
-- `biblia/revelaciones.md`: RV-02, RV-03, RV-06, §4 y §6.
-- `biblia/facciones.md` §6.2 y `biblia/personajes.md` (Pfister).
-- Las fichas que esta Parte toca hacia atrás (cap-10, cap-12, cap-13) y hacia adelante (cap-27, cap-33, cap-34, cap-38).
-- `ledger.md` y las críticas de continuidad de la Parte Dos y del prólogo (vuelta 2).
+Agente: continuidad (modo diseño). Revisé las fichas `escaleta/parte-3/cap-16.md` a `cap-23.md` en su estado actual, después de las correcciones de `informes/respuesta-fichas-parte-3.md`. Las comparé con:
+- `biblia/sistema.md`: R2, R3, R4, R7, R8, R9, R10, R11, R13, R15 a R18, R20 y R21; la regla de bolsillo, la tabla de usos, la planilla y §8.
+- La ficha del prólogo (`escaleta/prologo/cap-00.md`, que manda en la noche de 1952) y las de cap-01, cap-13 y cap-15 hacia atrás; cap-24, cap-25 y cap-27 hacia adelante.
+- `escaleta/relaciones.md` (R-01, R-14), `biblia/facciones.md` §6.2, `decisiones/parte-3.md` (pedidos 1 a 33) y `ledger.md`.
 
-Criterio, el mismo de las críticas anteriores:
-- **GRAVE:** un uso planeado que rompe una regla del objeto; una regla que resuelve algo antes de que el lector la vea; un pago sin siembra; una revelación antes de tiempo; o dos piezas que dicen lo contrario sobre un hecho que la ficha usa.
-- **AJUSTA:** no rompe, pero la ficha o una pieza de la biblia tiene que cambiar.
+Criterio, el de las vueltas anteriores:
+- **GRAVE:** un uso del objeto que rompe una regla; una regla que resuelve algo antes de que el lector la vea; un pago sin siembra; una revelación antes de tiempo; o dos piezas que dicen lo contrario sobre un hecho que la ficha usa.
+- **AJUSTA:** no rompe, pero una ficha o una pieza de la biblia tiene que cambiar.
 - **NOTA:** una precisión.
 
 **Lo de la vuelta 1 quedó resuelto en las fichas.**
-- G-1: cap-19 cita la posdata de cap-06 y paga P-076.
-- G-2: el croquis no tiene ni lugar ni coordenadas.
-- A-1: el péndulo y la piedra se sueltan antes de que empiece la cuenta.
-- A-2: los dedos de Nadia cierran sobre los de Lucía, y Nadia anota.
-- A-3: P-030 es progreso en cap-22.
-- A-4: de 22:30 a 06:30, y el fuego antes del alba.
-- A-5: H-9 está en el estante.
-- A-6: P-077 se paga por la voz, y cap-33 ya la reconoce en «Soltalo, Pedrito».
-- N-1 a N-8: corregidas.
+- G-1: la agonía de Brandt va en el orden de cap-00, y «Lucía oye un golpe, no tres».
+- A-1: P-079 es progreso en cap-23; el pago sigue en cap-30.
+- A-2: la estufa tiene siembra en cap-21 («Tomás ahoga el fuego de la estufa con la pala de la ceniza») y el permiso en cap-23 («La estufa la apagué yo. Antes de salir.»).
+- A-3: P-093 está entre los pagos de cap-22, con «Muestras de mineral. Yacimiento Huemul (Mendoza)» letra por letra.
+- N-1: Tomás le separa la mano «agarrándola por el puño de la campera, por encima de la tela, como Anselmo a él en 1952».
+- N-2, N-3 y N-6: corregidas. N-5 va como pedido 30. Sobre N-4, ver N-6 de esta vuelta.
+
+Lo nuevo de esta vuelta sale casi todo de las correcciones: el silencio doble de Pedro, el teléfono de Lucía, la foto de H-9 y la cuenta de cap-22. Varios puntos coinciden con `informes/estructura-fichas-parte-3-2.md` (ALTA-1, ALTA-2, MEDIA-1). Los anoto desde lo que sabe cada uno y desde las fechas, sin repetir el argumento de oficio.
 
 ---
 
@@ -29,158 +26,162 @@ Criterio, el mismo de las críticas anteriores:
 
 | cap | uso | cuenta | resultado |
 |---|---|---|---|
-| 16 | Tomás, un minuto quieto mirando la ladera | R15; núcleo despierto, P ~6.750, dos kilómetros | Cuadra con "Tomás mirando el Brazo". |
-| 17 | Péndulo en el hostal; suelta sobre el pañuelo | Capilla, P 9.650, primer día: ~13 min | Cuadra con la planilla. R17 bien resuelto. |
-| 17 | Primera ronda, Ismael foco; deja la piedra en la cajita al "subir" | Ismael 3 h; veintitrés de 35 a 50 min; ~19 h | Cuadra con R10. La regla de los "dos dedos": A-3. |
-| 19 | Péndulo, tercer día, Nadia cronometra | ~11 min; tabla 25 / 17 / 19 / 13 / 11 | Cuadra; R8 se cierra y R16 se prueba (§8). |
-| 19 | Ronda del solsticio, Lucía foco | ~2 h 30; veintitrés de 30 a 45 min; ~15 h | Cuadra con la tabla. Hay un número mal escrito (A-4) y la cajita está en dos lugares (N-1). |
-| 19 | Julián solo, con la piedra en el puño | R11 y R17; muere en horas; lo encuentran el 24 | Cuadra ("al tercer día"). |
+| 16 | Tomás, un minuto quieto mirando la ladera | R15; núcleo despierto, P ~6.750, dos kilómetros | Cuadra. Pedro lo lee como la edad (PF-07). |
+| 17 | Péndulo en el hostal: la astilla contra la pesa, suelta sobre el pañuelo | Capilla, P 9.650, primer día: ~13 min | Cuadra con la planilla, R17 y R18. |
+| 17 | Primera ronda, Ismael foco; la piedra en la cajita al "subir" | Ismael 3 h; veintitrés de 35 a 50 min; ~19 h | Cuadra con R10. Los dos dedos son liturgia. |
+| 19 | Péndulo, tercer día, Nadia cronometra | ~11 min; esperado por profundidad ~17,5 (25 × 6.750 / 9.650) | Cuadra; R8 se cierra y R16 se prueba. Mar del Plata y la caleta, esperados ~19 y ~21: cuadran. |
+| 19 | Ronda del solsticio, Lucía foco | ~2 h 30; veintitrés de 30 a 45 min; ~15 h | Cuadra con la tabla, R9 y R20. |
+| 19 | Julián, solo, con la piedra en el puño | R11 y R17; muere en horas; lo encuentran el 24 | Cuadra ("al tercer día"). |
 | 21 | Un contratado inmóvil con la pala; Tomás, once minutos | R15 | Cuadra. |
-| 22 | La duda: Lucía a un palmo, doce minutos; Tomás, un minuto a un brazo | R15, R4 | Cuadra. Medir el casco ya cobra: N-4. |
-| 22 | La cascada; la mano separada a la hora; Tomás cuatro horas en la roca | Núcleo despierto; pide ver y aquieta la gota (R3); ~5 h; R17 | Cuadra con la tabla, R17 y R18. Lo que se ve del oficial de 1984: G-2. Cómo se nombra lo que ve: A-1. |
-| 18, 20, 23 | ninguno | La astilla está con Lucía; en cap-18, el bolsillo vacío de Pedro | Cuadra. |
+| 22 | La duda: Lucía, del termómetro a la mano a un palmo, doce minutos; Tomás, un minuto a un brazo | R15, R4 | Cuadra. |
+| 22 | La cascada; la mano separada a la hora; Tomás, unos minutos más | Lucía calcula «1 h 30» y paga 5 h; R3, R17, R18, R20 | Cuadra con la tabla y con la vigilia 2,5 como orden de magnitud. La cuenta escrita: N-4. La fila de la tabla: N-5. |
+| 18, 20, 23 | ninguno | La astilla está con Lucía; en cap-23 la planilla solo anota | Cuadra. |
 
-**Primera Ley.** Ninguna regla resuelve un conflicto en la Parte, y las que cap-22 da por sabidas tienen su siembra antes:
+**Primera Ley.** Ninguna regla resuelve un conflicto en la Parte. Lo que cap-22 da por sabido tiene siembra antes:
 - R3 en cap-08.
 - R4 en cap-00 y cap-09.
 - R15 en cap-06, cap-16, cap-19 y cap-21.
-- R17 en cap-17, cap-19 y Julián.
-- R18 en cap-13.
+- R17 en cap-00, cap-17, cap-19 y Julián.
+- R18 en cap-13, cap-17 y cap-19.
 - R20 en cap-19.
 
-**Revelación prematura** (`revelaciones.md` §4).
+La mano separada a la hora salva a Lucía, pero la ficha la presenta como cuenta pagada, no como solución. R17 resuelve en cap-34.
+
+**Revelación prematura** (`revelaciones.md` §4). Cuadra:
 - Nadie sabe que el objeto graba antes de cap-19.
-- MARINO no tiene nombre en cap-20.
-- El índice de 1997 dice "sobre CAB", sin apellido.
-- La lista de bautismos no da el día de la semana.
-- Pedro no une "Kreimer" con el sobre.
+- Nadie sabe que el núcleo está despierto antes de cap-22: Lucía escribe «Núcleo despierto» en el bote, como estimación, dentro del mismo capítulo que lo mide.
+- MARINO no tiene nombre en cap-20, y el índice de 1997 dice "sobre CAB", sin apellido.
+- La cascada no dice "mayo", "bautismo" ni "1984" (ver N-1).
 
-Todo eso cuadra. El riesgo que queda está en las etiquetas de la cascada, que pueden adelantar RV-07 (A-1).
+**Fechas y edades.** Cuadran:
+- Del jueves 18 (primer día en Capilla) al sábado 20 (tercer día).
+- El comunicado del martes 23 y «nueve días después» (jueves 2).
+- Julián encontrado el 24; el aviso de Pedro, el domingo 28; Lucía en lo de Tomás, el lunes 29.
+- La cascada de unas 23:00 a las 04:00, «Las cuatro y diez.», el fuego antes del alba y los bomberos a las seis y media.
+- Pedro deja La Villa el sábado 4 (pedido 5), y en cap-23 le dice a Rosa que va el sábado.
 
-**Fechas y edades.** No cambiaron respecto de la vuelta 1, y las nuevas cuadran:
-- el aviso del domingo 28, que en cap-21 es "de anoche";
-- «nueve días después del comunicado» (del martes 23 al jueves 2);
-- el vuelo del martes 30 y la llegada del miércoles 1;
-- Lucía en Bariloche desde el 24;
-- la hora del juzgado, el viernes 3.
+Edades:
+- Tomás: 90.
+- Lucía: 45, y 16 en 1997.
+- Pedro: 64.
 
-Pedro tiene 64 en las cuatro fichas. De noviembre de 1952 a junio de 2026 van setenta y tres años.
+Lo que no cuadra son el teléfono de Lucía (A-1) y la hora de llegada de Pedro (N-3).
 
 ---
 
 ## 2. GRAVE
 
-**G-1. Cap-23 hace descubrir a Lucía una página que ya leyó en cap-12, y con otro texto.** El beat 8 dice: «Lucía busca "Pfister" y encuentra la página de la fundación: Konrad Pfister, 1908-1989, "pionero del guiado inercial"». Después agrega: «Inercia: lo que ella midió con un péndulo que se detiene.»
+**G-1. La invitación que Pedro "calla" ya la tenía Lucía, y cap-21 la hace descubrir algo que sabía.**
 
-Pero cap-12 (Parte Dos) ya hace que Lucía quiera «probar algo que leyó en la página de la Fundación Pfister ("pionero en la anulación de la inercia")», y la escena termina en «No la anula, la congela.». Pedro estaba ahí y sostuvo el péndulo, y desde cap-13 Lucía conoce a Caroline por la foto con Kreimer. El problema es doble:
-1. **Dos textos distintos de la misma página.** "Guiado inercial" en una ficha y "anulación de la inercia" en la otra. El lector que lee las dos escenas ve que no coinciden.
-2. **Un hallazgo que ya ocurrió.** El beat presenta como descubrimiento, delante de Pedro, una cadena (Pfister, inercia, péndulo) que los dos armaron juntos cinco semanas antes.
+Cap-16, Objetivo: «Pedro elige callarle a Lucía dos cosas: el auto de 1996 y la invitación de Tomás, que era para ella.». La escena 3 le da a la segunda mitad su propio motivo: «si lo siguen a él, la física en esa casa es un blanco, y no quiere ser él quien la lleve». Cap-21, beat 5, cobra ese silencio: Lucía ata un cabo de dos puntas, «el caballero vino antes que ella, y sabía que el viejo la llamaba a ella». Cap-23 hace que «Fui.» cargue las dos cosas.
 
-**Arreglo:** que en cap-23 Lucía vuelva a la página que ya conoce, con la frase de cap-12 copiada letra por letra («pionero en la anulación de la inercia»), y que lo nuevo de la cadena sea lo que trajo la Parte Tres: «My grandfather's protocols.», «¿Con un péndulo?» y el número colgado del cuello. Pedro puede decir "la del péndulo con el lápiz", y alcanza. Hay que agregar la frase de la página a la última tabla de `biblia/hoja-de-estilo.md` (textos que se repiten idénticos) y corregir la decisión de cap-23 en `decisiones/parte-3.md` ("guiado inercial").
+Pero cap-15, beat 8, dice lo contrario: Lucía lee la carta («Sé dónde está lo que usted busca.» y «Venga sola.»), Pedro le pide una foto y «ella le manda la carta y el sobre, con el remitente, para que no insista». Desde el 5 de junio Pedro sabe que el viejo la llama a ella, porque ella se lo mostró. En cap-21 Lucía no puede enterarse de eso, y cap-16 no puede contarlo como algo que él le esconde. Además, cap-20 se apoya en esas mismas fotos («Saben que el viejo le escribió.»), así que la Parte usa el hecho en los dos sentidos.
 
-**G-2. Cap-22: el «Ya está.» del oficial de 1984 se dice cuando el objeto ya no lo puede grabar.** El beat 6 dice que el oficial, «al volver, dice en voz alta, a alguien fuera de cuadro» «Ya está.», y que esa voz es lo único que Lucía se lleva. P-077 se paga entero con ella en cap-33.
+Lo que Pedro sí le calla desde el 8 es otra cosa: que el viejo existe, está lúcido y habla de 1952, de un cajón, de dos alemanes y de «a uno lo dejamos vivo». Lucía, en cambio, leyó la carta como «otra de un loco».
 
-El problema está en dos reglas:
-- R13 graba «lo que la persona ve en ese momento, lo que recuerda, lo que es» mientras hay contacto de piel.
-- R2: «La ausencia empieza cuando se corta el pedido: cuando la persona saca la mano o cuando su atención se quiebra, lo que pase primero.»
+**Arreglo:**
+- **Cap-16, Objetivo y escena 3:** la segunda mitad del silencio es que el viejo es real y sabe: Pedro borra del mensaje lo que Tomás le contó y «Que venga la física. Sola.», que es la confirmación en persona de lo que ella cree una carta de loco. El motivo «a usted lo conocen» sigue sirviendo: si ella sabe que el viejo es real, va, y si lo siguen a él, la casa es un blanco.
+- **Cap-21, beat 5:** la segunda punta del cabo pasa a ser que él lo vio, habló con él y le dejó creer que era un loco.
+- **Cap-23, beat 4:** «Fui.» carga eso.
 
-El oficial vuelve de su ausencia con la mano ya separada del casco. Si hubiera vuelto con la mano encima, R17 le habría alargado la ausencia, y la doctrina de un solo contacto no deja a ningún otro custodio tocando en ese momento. Lo que dice "al volver" no queda grabado en ningún lado. El objeto le mostraría a Lucía algo que nunca grabó, y eso rompe R12 y R13 en la escena grande de la Parte.
-
-**Arreglo:** que el oficial diga «Ya está.» con la palma todavía sobre el casco, a alguien fuera de cuadro, en el momento en que decide que terminó y antes de levantar la mano. Es lo último que el objeto graba de él, y en ese instante empieza su ausencia (donde ve a Zubiría matando). La palabra y el pago de cap-33 no cambian. Hay que corregir igual RV-03 en el paso serializado (pedido 12) y la fila de P-077 en el ledger (ya está hecho).
+Es la misma línea que propone MEDIA-1 de estructura. La traigo como GRAVE porque, tal como está, dos fichas dicen lo contrario sobre lo que Lucía sabe el 29 de junio, y cap-21 lo usa.
 
 ---
 
 ## 3. AJUSTA
 
-**A-1. Cap-22: las etiquetas de la cascada no son de Lucía.** El beat 6 nombra «las inspecciones de mayo y los bautismos en segundos, manos que tocan un minuto y se van» y a «un oficial joven, en 1984, que toca el casco y ve a Zubiría matando». El beat 3 dice «lo que queda de Brandt al pie, sobre el banco, recostado como quedó; lo que queda de Vogel, más lejos, en el agua baja».
+**A-1. El teléfono de Lucía del 24 al 30: cuándo llega el mensaje de Nadia.** Las fichas dicen:
+- cap-21, beat 3: «el titular del 24 y el teléfono apagado, cinco días en una pieza de Bariloche»;
+- cap-22, escena 1: el 24 Lucía «había apagado el teléfono y no lo había abierto»;
+- cap-20, beat 12: del aviso de Pedro del domingo 28, «el mensaje figura como leído a los pocos minutos», y Gastón sabe que ella sale «Mañana temprano»;
+- cap-21, beat 8: el martes, en el almacén, «después lee un mensaje y apaga el teléfono», y cap-22 trata ese mensaje de Nadia como nuevo para ella.
 
-Para el diseñador, las etiquetas sirven. En la prosa, desde el punto de vista de Lucía, no:
-- **"Mayo" y "1984".** R7 dice: «El objeto no habla, no escribe, no da números ni fechas.» Además, "inspecciones de mayo" junto al visitante de cada mayo (el epígrafe de 1996 y lo que Pedro dijo en cap-16) le da al lector la cuenta de RV-07, que `revelaciones.md` §4 protege hasta cap-27. La ficha misma dice «el lector no los une al té», y la palabra "mayo" se lo facilita.
-- **"Bautismos".** La palabra está en la lista de custodios que Pedro fotografió en cap-18 y le pasó a Malena en cap-20. Lucía recién la puede oír en cap-23.
-- **"Brandt" y "Vogel".** Lucía no conoce los nombres al entrar a la cámara. Por dentro de Brandt sabe quién es él (R13), pero no antes de tocar, y cap-13 ya fijó para esta pieza que «el texto no nombra a Brandt ni sugiere de quién son los ojos».
+Del 24 al 28 son cinco días, y el domingo a la noche el teléfono está prendido. Hasta ahí cuadra. Lo que ninguna ficha fija es la fecha del mensaje de Nadia. Si llegó antes del domingo, el domingo estaba en la pantalla con el aviso de Pedro, y cap-21 y cap-22 no se sostienen.
 
-**Arreglo:** una línea en la ficha (Exposición o Escena grande) que le diga al escritor qué percibe Lucía: hombres de uniforme de distintas épocas que tocan un minuto y se van; un oficial joven con un uniforme que ella fecha "de los ochenta" por el corte, si quiere; los cuerpos como "el recostado" y "el otro" hasta que la cascada la pone dentro de Brandt. Nada de "mayo" ni de "bautismo" en su cabeza. Lo mismo vale para RV-03 en el paso serializado.
+**Arreglo:** fijar en cap-22, escena 1, que Nadia lo manda el lunes 29: la policía le devolvió la piedra a la comunidad, Funes se la quedó, y recién entonces Nadia escribe. Ese día Lucía está en la costa del Brazo, sin señal (P-092), y lo lee el martes en el almacén. La otra salida es la de ALTA-1 de estructura (el chat de Nadia sin abrir), y también sirve. Hay que cambiar además «no lo había abierto», que hoy se lee como que no volvió a prender el teléfono: que diga hasta cuándo.
 
-**A-2. P-079, el guante de Ibarra, se queda sin pago.** Cap-10 lo siembra con este pedido: «Pago pedido a cap-23 (Pedro, frente a los guantes de cuero del portón, piensa en este guante sin nombrar a nadie)» (`decisiones/parte-2.md`, pedido 7). La respuesta a MEDIA-3 retiró la identificación, y cap-23 dice ahora «Pedro no sabe quién es; el lector sí (Ibarra, cap-10 y cap-14)». Las dos cosas no chocan: el pedido de la Parte Dos tampoco pedía que lo identificara, solo que pensara en el guante. Pero la ficha borró el pensamiento junto con la identificación, y la promesa quedó sin pago (el eco de cap-34 no la paga).
+**A-2. P-100 (la cara del muchacho del fósforo) sigue sin pago, y cap-22 es el lugar natural.** El ledger lo tiene como pista sin ficha que la pague. En cap-13, en la guardia del hospital, Pedro dice «Mi padre, a los dieciocho, me miraba.». Es Javier visto por los ojos de Brandt, a quien le prendió el cigarrillo en la caleta (cap-00, beat 2). Cap-22 pone a Lucía dentro de Brandt («Lucía sabe quién es solo por dentro de él») y lista «el cigarrillo de 1945» como carga del beat 9, pero no une esos ojos con lo que vio Pedro. Por R13, Brandt quedó grabado entero, también lo que recordaba, y el núcleo le da a Lucía el archivo como índice (R20). No rompe nada que ella lo vea.
 
-**Arreglo:** en el beat 5 de cap-23, media línea: Pedro mira los guantes de cuero del hombre del candado y se acuerda del guante que Lucía le mostró en cap-10, el cuero gastado en la palma, sin unir una cosa con otra. Hay que anotar P-079 en «Promesas que paga».
+**Arreglo:** en el beat 9, antes de la noche de 1952, un fragmento de la memoria de Brandt: unas manos jóvenes que hacen cueva contra el viento para prenderle un fósforo y, arriba, la cara de un muchacho. Lucía reconoce lo que Pedro dijo a las cuatro de la mañana en el hospital y no lo dice. Va en cap-23, beat 3, en lo que le cuenta a Pedro, o se guarda para cap-28. Si no entra en cap-22, el pago queda para cap-28, como propuso la crítica de la Parte Dos, y la ficha de cap-28 lo tiene que listar. Lo anoté en el ledger.
 
-**A-3. Cap-17 inventa una regla: tocar con dos dedos "cobra menos".** Reglas del objeto: «Ismael toca con dos dedos (cobra menos, sin saberlo).» `sistema.md` no hace depender el costo de cuánta piel toca: sube con lo pedido, con la atención y con la mano encima (R2, R17). Además, el beat 2 dice «tocándola con dos dedos, nunca con la palma», y en el beat 7 Ismael pide «con la piedra en la palma».
+**A-3. Cap-23 rompe el silencio declarado de R-14.** Cap-22, Relaciones: «silencio declarado desde acá hasta cap-30». `relaciones.md`, R-14, también lo declara: «cap-23 a cap-30». Pero cap-23, beat 7, dice «En la cabaña, Nadia llama a Lucía y trae las dos noticias juntas», y le manda el video de Ismael. Es un beat de la relación (Nadia elige llamarla a ella), dentro del silencio.
 
-**Arreglo:** que los dos dedos sean liturgia, sin efecto en el costo. Para mostrarla sin pedir nada, Ismael paga el piso de R2, que son segundos, con dos dedos o con la palma. Hay que borrar el paréntesis y cambiar "nunca con la palma" por "para mostrarla, nunca con la palma".
+**Arreglo**, una de dos:
+- que la noticia llegue sin Nadia: Lucía ve el video de Ismael en las redes, y lo de las armas lo cuenta Malena, que llega el viernes;
+- o pedir a `relaciones.md` que el silencio de R-14 empiece en cap-24, con la llamada de cap-23 como su último beat, y corregir la línea de cap-22.
 
-**A-4. Cap-19: «Nadia tiene el cronómetro y la planilla con veintitrés horas anotadas».** Se lee como veintitrés horas de costo total, y la ronda suma unas quince (la misma ficha y R10). Lo que Nadia anotó son veintitrés vueltas: la hora a la que volvió cada uno. **Arreglo:** "con veintitrés vueltas anotadas", o "con la hora de cada uno de los veintitrés".
+**A-4. La foto de H-9: cap-23 promete un cobro que cap-25 no tiene.** Cap-23, escena 2, cierra el costo de no mostrar la foto «guardada con su propia vergüenza (cap-25 la cobra)», y en Pistas: «cap-25 le da el motivo entero». La ficha de cap-25 no nombra H-9, la foto ni la ficha de 1996. El pedido 31 de `decisiones/parte-3.md` deja el cobro como opción: en cap-25, «"las fechas coinciden" puede ser la foto puesta sobre la mesa», y solo exige que «Ninguna de las dos fichas tiene que contradecir que la calló.». La respuesta lo confirma: «No obliga a cambiar nada.». Así, el escritor de cap-23 deja una deuda con fecha que nadie cobra. El pago de P-098 está en cap-36 y no depende de esto.
 
-**A-5. P-082 sigue sin la versión oficial antes de cap-27.** La crítica del prólogo (vuelta 2, A-4) pidió a la Parte Uno o a la Tres una línea con lo que dice el pueblo: que Anselmo "se ahogó en el 53, un día de lago quieto". Cap-27 desmiente justamente eso, con «Su padre conocía el lago mejor que nadie.» y «un hombre que conoce el lago no se ahoga un día de lago quieto». Ninguna ficha de esta Parte lo trae. El lugar natural es cap-16, beat 7: entre «la isla, la lancha de su padre, un cajón largo con flejes», Tomás dice cómo murió su padre con la fórmula del pueblo y cambia de tema. También puede ir en cap-21, en la cabeza de Tomás frente a la ladera. Sin eso, cap-27 paga contra un hecho que el lector no tiene.
+**Arreglo:** en cap-23, cambiar "cap-25 la cobra" y "cap-25 le da el motivo entero" por lo que de verdad pasa ("queda debiendo hasta cap-36", o la ficha que la cobre). O, si el arquitecto quiere el cobro en cap-25, pasar el pedido 31 de "puede" a "tiene que". Anoté el progreso de cap-23 en P-098.
 
-**A-6. Una siembra nueva sin pago: el acta de la "estufa a leña".** Cap-23 la siembra a propósito («el libro la puede desmentir después»), y ninguna ficha de las Partes Cuatro y Cinco la desmiente. La di de alta como **P-087**, con el pago "sin ficha todavía". Alcanza con una línea en cap-34, cap-35 o cap-36: el procedimiento de clausura o la declaración de Valeria ponen el incendio del 1 de julio en la cuenta de la Custodia, o Tomás, antes de morir, le dice a alguien quién fue. Si nadie lo va a pagar, hay que sacar la frase de la ficha y dejar el acta como textura.
+**A-5. La culpa de Pedro por el fuego no tiene pago.** Cap-20 le da dos datos: «Desde que usted fue al Brazo, aceleraron.» y «Saben que el viejo le escribió.» (por las fotos que están en su teléfono). Cap-23 los convierte en el peso de la Parte: «Pedro carga, sin decirlo, que su visita de junio apuró la obra que terminó en el fuego.». Ninguna ficha posterior lo retoma: no lo dice, no lo paga y no lo usa. El mismo teléfono le pone un costo más, sin registrar: el aviso del domingo («Van a mover algo en el Brazo, frente a lo de Yáñez. No vaya sola. Espéreme: llego el miércoles. P.») sale por un teléfono que él sabe que leen. Le dice a la Custodia qué semana mirar la lancha (eso cuadra con el reflector del lunes en cap-21) y deja expuesta a Valeria. Para la parte de oficio, ver ALTA-2 de estructura.
 
-**A-7. Pagos del ledger que las fichas no anotan.** Pedido 11 dice que las fichas usan P-001 a P-074, P-076, P-077 y P-078. Pero desde las críticas de la Parte Dos y del prólogo el ledger tiene filas que esta Parte paga en sus beats y no lista:
-- **P-081**, la cuota de mayo: la paga cap-18 en el beat 12 («la cuota de mayo, paga en efectivo "por un señor muy amable"»).
-- **P-084**, el dato del lote: lo paga cap-20 en el beat 4 («se lo pasó su padrino en abril, "por si te sirve para lo de la Base"»). Cap-20 dice «Ninguna completa: es un capítulo de progreso y de alianzas.».
-- **P-083**, R17: tiene sus pagos parciales en cap-19 (Julián) y cap-22 (Tomás le separa la mano a Lucía).
-
-**Arreglo:** agregarlos a «Promesas que paga» de cap-18, cap-20, cap-19 y cap-22. El escritor tiene que saber que esas líneas son un pago y no pueden caerse en la revisión.
+**Arreglo:**
+- Lo di de alta en el ledger como **P-106**, siembra en cap-20 y cap-23, pago sin ficha. El lugar más económico es cap-27: frente a Tomás internado, Pedro lo dice o Tomás le contesta sin que lo diga. También sirve cap-30.
+- Si el aviso sigue entero, `facciones.md` §6.2 (pedido 15) tiene que anotar que la Custodia lo leyó el domingo 28, porque es lo que pone el reflector sobre la lancha, y por qué no sospecha de Valeria hasta el 11 de julio.
 
 ---
 
 ## 4. NOTA
 
-- **N-1. Cap-19: dónde está la cajita.** El beat 4 dice que Lucía «deja la piedra en la cajita que Ismael sostiene abierta a sus pies». La Escena grande pone a «Ismael frente a ella en la ronda, con la túnica clara» y «la cajita de madera de la piedra en el piso, junto a Ismael». En una ronda, el que está enfrente no puede sostener una cajita a los pies de ella. Conviene elegir: la cajita en el piso, a los pies de Lucía, que Ismael dejó ahí antes de ocupar su lugar.
-- **N-2. Cap-19: dos líneas de Promesas que no coinciden con los beats.**
-  - La siembra de P-030 dice «Julián pregunta "¿y si uno le pide todo?"», y el beat 7 dice «¿Usted vio todo porque le preguntó así?». El ancla va a ser la del beat, y conviene que la ficha cite esa.
-  - La línea de P-002 y P-053 dice «(Ismael pregunta por "la otra"; Lucía miente: el Umbral sabe que hay una segunda pieza)». P-053 es Caroline y su abuelo. Esa línea es de P-002 sola.
-- **N-3. Cap-23: «La lancha era la única que llegaba allá enfrente, ¿sabe?».** Lo dice el vecino cuyo bote llegó allá esa misma noche. Conviene "la única que sabía llegar" o "que conocían": lo que se quema es el conocimiento, no la capacidad (M-8).
-- **N-4. Cap-22, beat 3: «Mide: el casco, cuatro grados sobre el aire».** Para medir hay que estar a menos de un brazo del casco y con la atención puesta en él, así que R15 cobra desde ese momento. Los doce minutos pueden empezar ahí, con el termómetro en la mano, y la duda a un palmo los continúa. Si no, el escritor tiene que hacer la medición muy breve.
-- **N-5. Cap-23: «a la mañana la policía le pasó la denuncia del incendio del vecino del lote».** El acta dice "estufa a leña" y nadie denunció nada (Tomás no habló y Pedro calló). Lo que la policía le pasa al guardaparque es el acta de un incendio junto al Parque, no una denuncia. Hay que cambiar la palabra aquí, en el Objetivo y en P-067.
-- **N-6. RV-03 y `sistema.md` R15 en el paso serializado.** El pedido 12 ya cubre "a la hora", "setenta y tres" y el banco seco. Faltan otras dos cosas:
-  - RV-03 dice «Al alba, desde el lago, ven arder su casa», que tiene que pasar a "antes del alba", como en `facciones.md` (pedido 15).
-  - R15, "En la cámara", dice que Tomás pierde "unos minutos más" la segunda vez. La ficha agrega que se queda cuatro horas en la roca y pierde minutos cada vez que abre los ojos. No choca, pero conviene escribirlo igual en las dos piezas.
-- **N-7. El domingo 28.** Cap-20 pone como objetivo de la escena 4 «volver a Mar del Plata para el domingo con Javier», pero el tren llega de noche, y Pedro ve a Javier el lunes. Es el segundo domingo que falta en junio (P-041). No pide cambio: conviene que el escritor lo sepa y que cap-24 no diga que el 7 fue el único.
+- **N-1. Cap-22: dónde oye Lucía la palabra "bautismo".** La nota de percepción dice «la palabra la oye recién en cap-23», pero cap-23 no la trae: Pedro no le muestra las fotos del archivo, y en la mesa del viernes solo está el croquis. La primera vez que la palabra aparece después es en cap-27, con Malena y Tomás. Hay que corregir la nota ("la oye después de cap-23") o darle a cap-23 la línea donde la oye.
+- **N-2. Cap-23: el orden de las fotos en el teléfono de Pedro.** El beat 3 pone la foto de H-9 «entre la de "Confiable" y la de su propia ficha». En cap-18 el orden es otro: "Confiable" (beat 5), la clausura y la hoja de consultas (beat 6), la lista con su ficha de 1996 (beat 7) y después la caja H-9 (beat 8). La escena 2 lo dice bien («dos fotos más allá, está su ficha de 1996»): la ficha va antes de H-9, no después. Hay que corregir el beat 3.
+- **N-3. Cap-23: la hora de llegada de Pedro.** El beat 4 dice «El vuelo aterrizó a las once. La ruta estaba cerrada en el Correntoso hasta las ocho.». Cap-20 lo pone en «Villa La Angostura el miércoles 1 a la mañana (cap-23)». La escena 1 de cap-23 lo hace llegar a la ceniza al "mediodía". Con la ruta abierta a las ocho y una hora y media de camino, llega a media mañana. Hay que poner "media mañana" en cap-23, o una razón para la demora, como las cadenas o la fila en el Correntoso.
+- **N-4. Cap-22: la cuenta de la planilla.** «Capilla: 15 h entre todos, fragmentos. Acá: el todo, sola. Donde pasó. Núcleo despierto: 11 min a 2 km (Tomás). ÷ 10.» Hay dos cosas:
+  - El dato «11 min» tiene que estar en la planilla desde cap-21. Hoy el beat 4 dice «Él le contesta con exactitud de lanchero; ella anota.». Que la ficha diga que el número de esa mañana es once, para que el escritor no lo invente distinto.
+  - La cuenta deja afuera la profundidad. La cerró ella misma en cap-19: Capilla es 1,43 y el Brazo, 1,00. Con ese factor, la estimación sube a unas dos horas, y la instrucción «a la hora» sigue siendo margen. Lucía puede equivocarse en el divisor (es la apuesta), pero no olvidarse del campo diez días después de cerrarlo. Basta con sumar "× 1,4" a la línea.
+- **N-5. `sistema.md`, tabla de usos, fila "La cascada".** El pedido dice «quién lo tocó (y quietud del agua)»; cap-22 y `revelaciones.md` dicen «Mi padre, entero, y lo que pasó acá.». El pedido 33 corrige el costo de esa fila. Tiene que corregir también el pedido.
+- **N-6. Textos que se repiten idénticos.** La última tabla de `hoja-de-estilo.md` sigue vacía (pedido 20). Los de esta Parte:
+  - "pionero en la anulación de la inercia" (cap-12 y cap-23);
+  - el aviso de Pedro (cap-20, citado en parte en cap-22 y cap-23);
+  - «Muestras de mineral. Yacimiento Huemul (Mendoza)» (cap-00 y cap-22);
+  - "Quién te tocó. Todo." (cap-19 y cap-22).
+- **N-7. Cap-22, beat 11: la Custodia ya cava a las cuatro.** «Del otro lado de la tierra del túnel de 1952, una pala contra el entibado, voces, una luz que se filtra.» `facciones.md` §6.2 dice que «la Custodia entra por tierra al alba». No chocan: a las cuatro cavan y al alba entran. Pero esa luz desmiente la cuenta de Tomás («la cuenta da días»), y Lucía la usa en el beat 1 para no esperar («el túnel de arriba da días»). El error es del lanchero y puede quedar. Lo que la ficha no puede hacer es usarlo como urgencia (BAJA-3 de estructura).
 
 ---
 
 ## 5. Promesas
 
 **Pagos de la Parte, todos con siembra:**
-- P-017 en cap-16 y cap-18.
-- P-061 en cap-18.
+- P-017 en cap-16 (releído en cap-18).
+- P-061 y P-081 en cap-18.
 - P-044 en cap-17 y cap-19.
-- P-076, P-005, P-013, P-034 y P-037 en cap-19.
-- P-001, P-013, P-024, P-025, P-034, P-037 y P-060 en cap-22.
+- P-076, P-005, P-013, P-034, P-037 y P-083 (parcial) en cap-19.
+- P-084 en cap-20.
+- P-001, P-013, P-024, P-025, P-034, P-037, P-060, P-083 (parcial) y P-093 en cap-22.
+- P-087 en cap-23, con la siembra de la estufa en cap-21.
 
-A esa lista le faltan P-081, P-083 y P-084 (A-7). P-079 se queda sin pago (A-2), y P-077 depende de G-2.
+P-079 es progreso en cap-23. Lo que falta pagar está en A-2 (P-100) y A-5 (P-106).
 
 **Siembras con ID de la Parte, todas con pago previsto:**
-- P-036, P-029 y P-054 en cap-17.
-- P-026 y P-051 en cap-18.
+- P-065 en cap-16.
+- P-036, P-029, P-054 y P-099 en cap-17.
+- P-026, P-051 y P-098 en cap-18.
 - P-030 y P-078 en cap-19.
 - P-048 en cap-21.
 - P-071 y P-077 en cap-22.
-- P-067 y P-073 en cap-23.
+- P-067, P-073 y P-087 en cap-23.
 
-P-078 se paga en cap-38. P-077 se paga en cap-33.
+La excepción es P-106 (A-5), que no tiene pago.
 
-**Siembras sin ID:**
-- La caja "H-9 — 1997" (cap-18) tiene pago en cap-36.
-- La lancha de Tomás, la única que la Custodia conoce (cap-21), se paga en cap-23.
-- La fiebre de Tomás (cap-23) se paga en cap-27.
-- Las del clímax (cap-17, cap-19, cap-22) siguen en su lugar.
-- El acta de la "estufa a leña" no tenía pago: ahora es P-087 (A-6).
+**Siembras sin ID** (no salen de la Parte o ya tienen fila):
+- La lancha de Tomás, la única que la Custodia conoce y que mira con el reflector (cap-21): se paga en cap-23.
+- La estufa ahogada (cap-21): sostiene P-087, y la anoté como progreso previo.
+- La fiebre de Tomás (cap-23): se paga en cap-27.
+- La cuenta del reparto en voz alta (cap-19) y la de «1 h 30 / 5 h» (cap-22): son progresos de P-029 y P-030.
 
 **Cambios en `ledger.md`:**
-1. **Alta nueva, P-087:** la versión oficial de la "estufa a leña" en el acta de la policía de Neuquén. Siembra en cap-23, pago "sin ficha todavía" (A-6), ancla vacía.
-2. **Pedido 17, aplicado:**
-   - **P-002:** progreso en cap-19 (Ismael pregunta por "la otra") y en cap-23 (Hollis le paga el café).
-   - **P-013:** el pago de cap-22 es Raúl por dentro.
-   - **P-067:** el texto pasa al juzgado (un secretario y un perito, el viernes 3), y la jueza en persona va en cap-28. Lo dejé como "acta del incendio" (N-5).
-   - **P-076:** el pago en cap-19, con la frase subrayada.
-   - **P-077:** es la voz, no la cara, dicha con la mano en el casco (G-2). El pago es cap-33 («Soltalo, Pedrito»), y saqué la nota de que ninguna ficha lo pagaba.
-   - **P-078:** progreso en cap-22 (la policía la devuelve a la comunidad y la guarda Funes), cap-33 y cap-34. El pago es cap-38, y saqué la nota vieja.
-3. **Notas:**
-   - **P-079:** la ficha de cap-23 (vuelta 2) todavía no lo paga (A-2).
-   - **P-082:** sigue sin la versión del ahogado, con el pedido a cap-16 o cap-21 (A-5).
+1. **Alta nueva, P-106:** la culpa de Pedro (su visita apuró la obra; su teléfono les dio la carta). Siembra en cap-20 y cap-23, pago "sin ficha todavía", ancla vacía (A-5).
+2. **P-017:** progresos en cap-18 (lo descartaron por la pregunta de 1996, «¿Quién es el viejo, señor?») y en cap-20 («Manejé. Esperé en el auto.»).
+3. **P-024:** saqué la nota de G-1 de la vuelta 1 como pendiente; queda como resuelta.
+4. **P-035:** progreso en cap-21 (el pedido a Gastón desde el almacén).
+5. **P-051:** la siembra de cap-18 suma el acta con la hora de ingreso y "sin elementos"; progreso en cap-20, con la frase del aviso.
+6. **P-083:** el pago parcial de cap-22 suma el puño de la campera, como Anselmo.
+7. **P-087:** progreso previo en cap-21 (la estufa ahogada) y el permiso de cap-23; saqué la nota de A-2 como pendiente.
+8. **P-093:** saqué la nota de A-3; cap-22 ya lo lista entre sus pagos.
+9. **P-098:** progreso en cap-23 (Pedro calla la foto), con la nota de A-4.
+10. **P-100:** la nota de que cap-22 todavía no lo paga, con la propuesta de A-2.
 
 ---
 
-GRAVES: 2
+GRAVES: 1
