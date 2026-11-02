@@ -15,7 +15,7 @@ Decisiones ortotipográficas del libro. Complementa `biblia/estilo.md` (la voz) 
 ## Siglas, cargos y nombres
 - Siglas sin puntos ni plural con s (*CNEA*, *FBI*, *CAB*, *los FBI* no: *los agentes del FBI*).
 - Cargos y rangos en minúscula (*el capitán de corbeta Zubiría*, *el presidente*). Excepción de época: *el General* para Perón, con mayúscula, en el diálogo y en documentos de 1945–1955, como se usaba.
-- Instituciones con mayúscula en las palabras significativas (*Armada Argentina*, *Base Naval Mar del Plata*, *Centro Atómico Bariloche*). Nombres propios extranjeros de instituciones en redonda, sin cursiva (Kriegsmarine, *Wehrmacht*).
+- Instituciones con mayúscula en las palabras significativas (*Armada Argentina*, *Base Naval Mar del Plata*, *Centro Atómico Bariloche*). Nombres propios extranjeros de instituciones en redonda, sin cursiva (Kriegsmarine, Wehrmacht).
 - Designaciones de submarinos en redonda (*el U-530*); nombres propios de buques en cursiva (*el* Belgrano).
 - Títulos de obras (libros, diarios, películas) en cursiva; títulos de capítulos de este libro con mayúscula solo inicial (nunca al estilo inglés).
 
