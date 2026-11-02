@@ -8,3 +8,4 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-11-01 23:45 · FALLA investigacion: agent({schema}): subagent completed without calling StructuredOutput (after in-conversation nudge)
 - 2026-11-01 23:46 · inicio investigacion · estimación ~72 agentes
 - 2026-11-02 00:18 · fin investigacion · 54 agentes
+- 2026-11-02 00:18 · inicio diseno · estimación ~190 agentes

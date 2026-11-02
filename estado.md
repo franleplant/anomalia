@@ -1,6 +1,6 @@
 # Estado
 
-Generado por `herramientas/libro.py estado` el 2026-11-02 00:18. No se edita a mano: sale de los archivos.
+Generado por `herramientas/libro.py estado` el 2026-11-02 00:22. No se edita a mano: sale de los archivos.
 
 - **Última fase terminada:** investigacion
 - **Fases terminadas:** investigacion
@@ -18,5 +18,6 @@ Generado por `herramientas/libro.py estado` el 2026-11-02 00:18. No se edita a m
 - 2026-11-01 23:45 · FALLA investigacion: agent({schema}): subagent completed without calling StructuredOutput (after in-conversation nudge)
 - 2026-11-01 23:46 · inicio investigacion · estimación ~72 agentes
 - 2026-11-02 00:18 · fin investigacion · 54 agentes
+- 2026-11-02 00:18 · inicio diseno · estimación ~190 agentes
 
 Cómo lanzar y reanudar una fase: ver `CLAUDE.md`. El detalle de cada paso: `workflow.md`.
