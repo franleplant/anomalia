@@ -44,7 +44,7 @@ Lucía Etchart; mayo de 2026.
 
 ### Escena 4 — La decisión (sábado 16). Escena de reacción.
 - **Objetivo de Lucía:** decidir qué hacer con lo que tiene: una astilla, una planilla, una regla nueva, la nota de su padre y nadie.
-- **Conflicto:** Pedro la esperó despierto en la cabaña (le escribió a la noche: "estoy bien", nada más); tiene que volver a Mar del Plata para el domingo de su padre; ella no tiene laboratorio. Le cuenta el estacionamiento con la cifra primero ("veinticuatro minutos, los dos") y el miedo después, o nunca. Le describe al hombre por las manos: guantes de cuero, y uno que se sacó con los dientes; le muestra el guante, y Pedro lo mira un rato largo, el cuero gastado en la palma, antes de devolvérselo (P-079: lo recuerda en cap-23, frente a otros guantes de cuero).
+- **Conflicto:** Pedro la esperó despierto en la cabaña (le escribió a la noche: "estoy bien", nada más); tiene que volver a Mar del Plata para el domingo de su padre; ella no tiene laboratorio. Le cuenta el estacionamiento con la cifra primero ("veinticuatro minutos, los dos") y el miedo después, o nunca. Le describe al hombre por las manos: guantes de cuero, y uno que se sacó con los dientes; le muestra el guante, y Pedro lo mira un rato largo, el cuero gastado en la palma, antes de devolvérselo (P-079: lo recuerda después, frente a otros guantes de cuero).
 - **Resultado:** *sí, pero.* Tiene un plan y un chofer, pero el plan es irse de su ciudad y probar la hipótesis de un padre al que declaró loco.
 - **La decisión (gancho):** ir a Mar del Plata, donde el campo es más hondo que acá, a medir si la astilla cuesta menos; Pedro maneja. Se lleva el Geiger portátil del grupo que quedó en su baúl, con su fuente de verificación. **Costo:** irse de la causa que le abrieron, de su madre, de su casa; y empezar a creerle a Raúl. **Pregunta moral:** hacerse cargo de lo que su padre vio, todavía por la vía de la medición.
 
@@ -53,7 +53,7 @@ Lucía Etchart; mayo de 2026.
 2. El perito barre las cajas del lote con el Geiger: fondo normal; anota. En el acta, las sesiones del 22 de abril a las 3:12 y del 8 de mayo a las 22:40, "muestra no inventariada". El comisario: "¿Y la muestra?" "Era de un particular. Se la devolví." No da el nombre; el comisario lo anota. Lucía lee la lista de cajas: H-41 no figura. Da vuelta la hoja.
 3. Kreimer llega con facturas que nadie come; la "defiende" delante del comisario; nombra los fondos de la Fundación Pfister. Ella le agradece.
 4. La suspensión, por escrito: fijar domicilio, presentarse cuando la citen. En la tele del hall, Ismael: "la física que nos dio la razón". Dos colegas apagan la tele sin mirarla.
-5. **Escena 2.** La olla de Susana en el umbral, tibia. Lucía no llama.
+5. **Escena 2.** La olla de Susana en el umbral, tibia. Lucía no llama. Un mensaje de Pedro desde la cabaña: «¿La tiene encima?»; ella contesta «Sí.» y nada más.
 6. Gastón y las servilletas: la mancha que camina, los dos lóbulos, la línea "de treinta y dos mil", que "la dibujamos nosotros". Mar del Plata más adentro que Bariloche. Él le pide que deje de culparlo; ella calla; él se ofende en serio y se va.
 7. El estuche del cronómetro, para darle cuerda; el papel doblado en el forro, que está ahí desde 2004. Esta vez lo desdobla. La ficha de Raúl, horas y fechas de 1997, y "en Constituyentes, la mitad". Lucía la copia a la planilla, con su letra al lado de la de él.
 8. **Escena 3.** El hombre de guantes en la góndola, después junto al auto. "Se procede a recuperar el elemento." Ella aprieta la astilla en el bolsillo.
@@ -67,6 +67,7 @@ Lucía Etchart; mayo de 2026.
 - **Escena 2:** culpa, por el objeto cargado (la olla de Susana sin nota; las servilletas de Gastón) y por el ritmo (frases cortas cuando él se va). Pico en el beat 7: la letra de su padre, la hora en cada línea, como ella; el lector siente lo que ella no dice. Lo carga cap-03 (la cena con Susana) y cap-08 (2 h 47 min).
 - **Escena 3:** terror físico, y después la extrañeza de haber estado adentro del mismo instante que el hombre que la atacaba. La carga cap-08 (la muchacha, al fondo; ahora de frente).
 - **Subtexto:** con Kreimer, gratitud dicha y una cuenta no hecha; con Gastón, una disculpa no dicha; con Susana, una llamada no hecha. Lucía en todo el capítulo calla tres veces a tres personas, y el lector las cuenta.
+- **Para el escritor, sin decirlo en la página:** Ibarra va al bolsillo de Lucía y no al de Pedro por el mensaje del jueves («¿La tiene encima?» «Sí.»): Valeria lee el teléfono de Pedro entero desde cap-04 (`decisiones/parte-2.md`, R-11). Nadie lo nombra; el mensaje está en la página (beat 5) y el lector atento puede unirlo.
 
 ## Respiro
 De Gastón, en la escena 2: las servilletas, la Anomalía que "se corre al oeste como los porteños en enero" (eco de cap-03), un mapa dibujado con birome sobre papel que se rompe, y la línea "de treinta y dos mil" que "dibujamos nosotros". Es calidez aunque termine mal.
@@ -85,7 +86,7 @@ No tiene.
 
 ## Promesas que siembra
 - **P-027** (siembra) Ibarra no vuelve a sacarse los guantes: el guante que se saca con los dientes, la única vez que se le ve la mano; el guante en el asfalto.
-- **P-079** (siembra) El guante de Ibarra: Lucía lo guarda y se lo muestra a Pedro. Pago pedido a cap-23 (Pedro, frente a los guantes de cuero del portón, piensa en este guante sin nombrar a nadie); eco en cap-34.
+- **P-079** (siembra) El guante de Ibarra: Lucía lo guarda y se lo muestra a Pedro, que lo mira un rato largo (el cuero gastado en la palma). Pago en la Parte Tres o Cuatro, donde lo fije el ledger (cap-23, Pedro frente a los guantes de cuero del portón; o cap-30); eco en cap-34.
 - **P-028** (siembra) La cadena al soltar: los dos entran juntos y ven lo mismo, 24 minutos cada uno.
 - **P-035** (siembra) Dos lóbulos; el africano se ahonda: la servilleta de Gastón.
 - **P-053** (siembra) Caroline y su abuelo: la Fundación Pfister, por boca de Kreimer.
@@ -141,8 +142,8 @@ El lector aprende que hay un poder del Estado detrás de la persecución (un jue
 ## Necesidades de investigación
 1. **Allanamiento federal sobre denuncia de la CNEA:** qué fuerza lo ejecuta en Bariloche, quién lee la orden, cómo es un acta de allanamiento, si incluye registros informáticos (sesiones de un equipo), si alcanza el cuerpo y la ropa de la investigadora o solo el lugar.
 2. **Suspensión de una investigadora de la CNEA** mientras dura una causa: cómo se notifica; la ficha supone que no le prohíbe salir de la ciudad (solo fijar domicilio y presentarse cuando la citen). Si el dossier dice lo contrario, el viaje de cap-10 a cap-15 es una falta y hay que avisar al arquitecto.
-7. **Una muestra citada en un acta que la investigada dice haber devuelto a un particular:** si el comisario puede revisarla en el acto con una orden sobre el lugar, o solo anotar la respuesta.
-3. **Depósito judicial de material de un laboratorio nuclear:** dónde se guarda en Bariloche.
-4. **Geiger portátil de un grupo de análisis de superficies del CAB y su fuente de verificación** (cesio-137 en cantidad exenta, o la que corresponda): si existe, cómo se guarda, si una investigadora puede tenerlo en el baúl de su auto (para cap-12; ver `decisiones/parte-2.md`).
-5. **Estacionamiento de supermercado en Bariloche** a las siete de la tarde de un viernes de mayo: luz, gente, cámaras.
-6. **Hora de puesta del sol** en Bariloche el 15 de mayo de 2026.
+3. **Una muestra citada en un acta que la investigada dice haber devuelto a un particular:** si el comisario puede revisarla en el acto con una orden sobre el lugar, o solo anotar la respuesta.
+4. **Depósito judicial de material de un laboratorio nuclear:** dónde se guarda en Bariloche.
+5. **Geiger portátil de un grupo de análisis de superficies del CAB y su fuente de verificación** (cesio-137 en cantidad exenta, o la que corresponda): si existe, cómo se guarda, si una investigadora puede tenerlo en el baúl de su auto (para cap-12; ver `decisiones/parte-2.md`).
+6. **Estacionamiento de supermercado en Bariloche** a las siete de la tarde de un viernes de mayo: luz, gente, cámaras.
+7. **Hora de puesta del sol** en Bariloche el 15 de mayo de 2026.

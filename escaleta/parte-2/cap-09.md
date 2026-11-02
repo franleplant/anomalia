@@ -43,7 +43,7 @@ Pedro Freire, 64 años (cumple 65 en septiembre); mayo de 2026.
 
 ## Beats
 1. **Escena 1.** La planilla de Lucía, vista por Pedro: columnas a lápiz (fecha, hora, lugar, masa, pedido, sostenido, ausencia, "cortó por", notas). Una prueba por vez.
-2. Con guantes de látex, la astilla contra el péndulo de un kilo: nada. Con una pinza: nada. Lucía anota "nada" dos veces, con la misma letra.
+2. Con guantes de látex, la astilla apoyada contra la pesa del péndulo de un kilo (R18: alcanza lo que toca): nada. Con una pinza: nada. Lucía anota "nada" dos veces, con la misma letra.
 3. Primera prueba con la mano desnuda, "lo que aguante": el péndulo se queda fijo en mitad del arco, no flota ni se va, quieto respecto de la mesa. A 1 min 38 s algo la distrae (el tic del cronómetro de su padre) y el péndulo sigue su arco desde donde estaba. Ella suelta y se va. Pedro cronometra desde que suelta hasta que parpadea, como ella le enseñó: 41 min.
 4. A la tarde, el patrón: sesenta segundos exactos. 25 min 40 s. Ella le pide que anote veinticinco; él anota 25 min 40 s. Discuten. Gana él: "En un parte no se redondea."
 5. Ella le pregunta qué hacía en Bariloche "de uniforme". Él contesta con demasiados datos: un curso, el nombre del instructor, el hotel, el menú del casino, la nevada de ese año.
@@ -75,7 +75,7 @@ No tiene.
 ## Promesas que siembra
 - **P-031** (siembra) Al ausente no se lo despierta: Lucía sacude, grita y pellizca a Pedro durante 1 h 10 min y no lo despierta; ella no ve nada.
 - **P-002** (progreso) Alguien está mirando: el sedán gris de Neuquén en la huella, la llave con dos vueltas y la planilla escuadrada. (La patente anotada en cap-07 se paga acá.) Las dos vueltas son la firma de Ibarra, dejada a propósito: vuelven en cap-15, en la puerta de Melipal, y Lucía las lee como Pedro le enseñó.
-- **Sin ID** (siembra del relevo, `revelaciones.md` §6): la planilla mide también cuánto aguanta una mano (columna "sostenido", y la prueba que se corta a 1 min 38 s).
+- **P-090** (progreso previo a la siembra de cap-29, visibilidad 1): la planilla mide también cuánto aguanta una mano (columna "sostenido", en lápiz, y la prueba que se corta a 1 min 38 s). En cap-29 Lucía la pasa en limpio; es la siembra del relevo (`revelaciones.md` §6).
 - **P-018** (progreso previo, visibilidad 1; siembra de RV-05, el sobre): Pedro da demasiados datos cuando le preguntan qué hacía en Bariloche de uniforme.
 - **Sin ID** (siembra de cap-13): el gesto de las manos en cueva contra el viento, visto desde adentro. En cap-13 Pedro lo verá desde afuera.
 

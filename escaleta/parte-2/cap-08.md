@@ -9,7 +9,7 @@ La cosa es real y le pasa a Lucía en el cuerpo: la astilla de Javier es el mism
 Lucía Etchart, 45 años; mayo de 2026. Un solo punto de vista; cortes de escena con `* * *`.
 
 ## Ubicación y fecha
-- **Escena 1.** Un café sin nombre de la calle Mitre, Bariloche, a dos cuadras del hotel de Pedro; jueves 7 de mayo, media mañana, una hora después de la vereda del hotel (cap-07). Lucía trae el sobre de cap-07 (las fotos del recibo y de la astilla, con una regla al costado) y sabe desde la vereda que "Zubiría" es el sello de la H-41 que figura en su inventario como "retirada por O. Kreimer, 14/4, 17:40". Pedro trae la astilla en el pañuelo, en el bolsillo, y el recibo original. Temporada baja: chocolaterías con poca gente, turistas brasileños de campera nueva. **Hace de obstáculo:** desde el 30 de abril Lucía es "la física de los marcianos" y en un café de Mitre la miran; sentarse con un marino retirado es otra noticia.
+- **Escena 1.** Un café sin nombre de la calle Mitre, Bariloche, a dos cuadras del hotel de Pedro; jueves 7 de mayo, media mañana, una hora después de la vereda del hotel (cap-07). Lucía trae el sobre de cap-07 (las fotos del recibo, con una regla al costado) y, en el teléfono, la foto de la astilla con regla que Pedro le mandó por correo el miércoles 6 y sabe desde la vereda que "Zubiría" es el sello de la H-41 que figura en su inventario como "retirada por O. Kreimer, 14/4, 17:40". Pedro trae la astilla en el pañuelo, en el bolsillo, y el recibo original. Temporada baja: chocolaterías con poca gente, turistas brasileños de campera nueva. **Hace de obstáculo:** desde el 30 de abril Lucía es "la física de los marcianos" y en un café de Mitre la miran; sentarse con un marino retirado es otra noticia.
 - **Escena 2.** La vereda del mismo café y la avenida Bustillo hasta el kilómetro 9,5; viernes 8 de mayo, al caer el sol (puesta a las 18:45). **Hace de espejo:** la ruta que Lucía hace todos los días, vista con un desconocido que ya la hizo "de uniforme".
 - **Escena 3.** El laboratorio del grupo, en el pabellón viejo del Centro Atómico, sala del TOF-SIMS; noche del viernes 8, de las 21:30 a la 01:00. **Hace de amenaza y de espejo:** el templo del método se vuelve el lugar donde a su padre le pasó lo mismo; el software registra la sesión con su usuario, fecha y hora (la misma clase de registro que la delató con las 3:12 en cap-03).
 - **Escena 4.** La misma sala y el estacionamiento vacío del pabellón; madrugada del sábado 9, de la 01:00 a las 02:30. Helada.
@@ -91,7 +91,7 @@ No tiene. La ausencia de la escena 3 es íntima y en un solo lugar; la escena gr
 
 ## Promesas que paga
 - **P-001** El material de Huemul no es terrestre. Eco de la siembra de cap-01 (la cifra en la pantalla, por tercera vez igual): la misma cifra en la pantalla, por cuarta vez, y ahora desde una astilla que llegó en un pañuelo.
-- **Sin ID** (imagen de cap-01): la lapicera que tiembla sobre el cuaderno por la vibración de la bomba se queda quieta. Eco exacto de la siembra.
+- **P-085** La lapicera que tiembla sobre el cuaderno por la vibración sorda de la bomba de apoyo (cap-01) se queda quieta bajo la palma de Lucía. Eco exacto de la siembra: la misma lapicera, el mismo cuaderno, la misma mesa.
 - **P-011** La astilla de Javier (primer pago: qué es). Eco de cap-00 ("envuelta en su propio pañuelo"; "la astilla tibia"): Lucía la desenvuelve del mismo pañuelo y la termocupla dice tibia.
 
 ## Pistas
