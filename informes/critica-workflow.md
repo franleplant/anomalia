@@ -1,3 +1,5 @@
+> Nota: esta crítica es anterior a la reescritura del pipeline (noviembre de 2026); describe archivos y agentes retirados, como `lint.py`. Es historia, no instrucción vigente: ver `workflow.md`.
+
 # Critique of the *Anomalía* workflow
 
 Reviewer: "workflow" (critical review). Scope: `workflow.md` (formerly `flujo.md`), `CLAUDE.md`, `.claude/agents/*.md`, `biblia/estilo.md`, `biblia/rubrica.md`, `biblia/lecciones.md`, `biblia/layout.md`, `herramientas/lint.py`, `herramientas/libro.py`. Story-content files were not reviewed.
