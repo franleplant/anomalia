@@ -1,85 +1,47 @@
-# Respuesta a las críticas de las fichas del prólogo (cap-00)
+# Respuesta a las críticas de fichas del prólogo, vuelta 3 (cap-00)
 
-Arquitecto. Responde a `informes/estructura-fichas-prologo.md` (editor estructural, 5 GRAVES) y `informes/critica-continuidad-fichas-prologo.md` (continuidad, 2 GRAVES). Cada punto: **corregido** (dónde) o **rechazado** (por qué), con lo que agrega y lo que saca.
+Arquitecto del prólogo. Responde a `informes/estructura-fichas-prologo.md` (segunda pasada de la capa 8; GRAVES: 0) y a `informes/critica-continuidad-fichas-prologo.md` (GRAVES: 1). Las correcciones están en `escaleta/prologo/cap-00.md`; las decisiones y los pedidos, en `decisiones/prologo.md` ("Capa 8, tercera vuelta"; pedidos 23 a 25 reemplazados, 29 a 31 nuevos). La biblia y las fichas de otras Partes no las toco en este modo: van como pedidos al paso serializado.
 
-Archivos corregidos: `escaleta/prologo/cap-00.md` y `decisiones/prologo.md`. Lo que toca a la biblia, al ledger, al plan o a fichas de otras Partes va como pedido en `decisiones/prologo.md` (pedidos 5 a 8 reescritos, 10 a 12 nuevos), porque en este paso escribo solo en mi carpeta.
-
-**Balance.** Agrega: una frase de Zubiría en la cámara («Déjelo. Ese ya no está.») y unas sesenta palabras de Brandt llegando al casco; dos líneas al alba de la galería (la orden del lunes y el farol que sube); un guardia en Huemul; una pregunta de Zubiría a Montiel al alba de 1945; una línea de Zubiría que llama a Javier a la orilla; la repetición de una frase de Vogel; media línea del cabo. Saca: el manual de la estufa, la hora entera de Tomás en la ventana, la señal de reforzar, El Fuerte, los 42 km y el hidrófono, un bote que nadie había contado, un «no vio nada» de tres, la edad de Brandt en boca de Tomás, un subrayado del narrador. La extensión total no cambia (6.000: coda 600 → 800, Huemul 1.200 → 1.000). Todo lo que se agrega es una decisión de un personaje en escena (Zubiría deja vivo a Brandt, Zubiría deja vivo a Anselmo, Zubiría deja la astilla con el chico, el guardia lo agarra); lo que se saca son descuidos, casualidades o datos del narrador.
+**Balance.** Agrega: dos notas para el escritor (por qué Zubiría deja a Brandt; quién trae a Tomás), una línea de geografía de la cámara y el orden de lo que Brandt vive a oscuras. Saca: una lectura equivocada que la escena desmentía, un ahorro de bala que contradecía el remate de Vogel, una excepción implícita a R2, un chico sin quien lo haya puesto en la lancha, una desconfianza sin objeto, una caída sin lugar, dos colores para el mismo casco, una fórmula repetida y la palabra «solo». En la página no entra ningún personaje, escena ni explicación nueva; los beats conservan su secuencia y su resultado. No rechazo nada: cada arreglo cuesta una nota o un detalle y quita un agujero.
 
 ---
 
-## 1. Editor estructural (`informes/estructura-fichas-prologo.md`)
+## Lo grave
 
-### ALTA
+**Continuidad G-1. La dinamita le corta la atención a Brandt. Corregido** (beat 11, nota; Reglas R2 y R17; Pistas RV-03 / R17; Revelación). El orden ahora es: el arma que se levanta y la mano de Zubiría en el caño; el chico que tropieza; los faroles que se van con Tomás cargado; la oscuridad, despierto, horas, oyendo trabajar en la boca; el primer golpe de la dinamita le corta la atención (R2, como la sirena al doctor de la escena 2) y ahí empieza la ausencia con la mano encima (R17). No oye despierto los otros dos golpes. Las horas van de los tiros (~02:30) a la dinamita, antes del alba; Tomás sigue sin oír la dinamita. Cap-22 beat 9 y `sistema.md` §6: pedidos 23 (b) y 25. Descarto, como continuidad, la excepción para quien "se aferra".
+Costo: nada en página; gana una escena para cap-22 (Brandt solo, a oscuras, oyendo cómo lo tapan).
 
-**ALTA-1. La mano del padre.** Corregido, con la versión de continuidad (G-1) en lugar de la manga: Anselmo le cierra la muñeca **por encima del puño del pulóver de lana** y tira. Beat 11, Reglas (nueva línea R9, muda), Relaciones. Elegí la lana porque conserva la memoria que cap-27 necesita ("la mano del padre en la muñeca", ahora a través de la lana; pedido 7) y cuesta lo mismo: dos palabras. Agrega una siembra muda de R9 para la relectura; deja abierto si Anselmo sabía.
+## Estructura
 
-**ALTA-2. Brandt vivo por elección de Zubiría.** Corregido como propone. Beat 11: después de los tiros Brandt pide ayuda a Tomás; Tomás retrocede; Brandt se arrastra al cajón y apoya la mano en el casco, ojos abiertos, sin parpadear; un hombre levanta el arma y Zubiría lo para con dos dedos en el caño: «Déjelo. Ese ya no está.», y que nadie se acerque al cajón. Tomás retrocede de esos ojos y cae con la mano en el casco del otro lado. Agrega unas sesenta palabras y una frase del antagonista; saca el descuido que hacía tonto a Zubiría en su presentación. Muestra R17 en una segunda mano antes de la de Tomás. HS-12 ("horas o un día después" para la muerte) sigue valiendo; cambia solo cuándo llega al casco (pedido 5). Cap-22 repite la frase desde la grabación de Brandt (pedido 6).
+**MEDIA-1 (A). La razón de Zubiría para no dispararle a Brandt. Corregido** (beat 11, nota; Reglas R2; Pistas RV-03 / R17; Revelación). Zubiría ya no lee mal: ve el parpadeo y el vaho, sabe que Brandt no está ausente (vio a Javier en 1945), y no le dispara a un hombre con la mano en el casco que ve el arma, porque en 1945 vio lo que hace con una tonelada alguien que toca eso y quiere algo (R19 del revés). La tierra lo termina igual. «Déjelo. Ese ya no está.» es una orden dicha como dato. Explica el remate de Vogel (no toca nada) y «que nadie se acerque al cajón», y le da origen visible a «con lo que haya adentro». Lo que el lector reconoce en cap-22 cambia de forma: no un error de lectura, sino la confianza en que la tierra calla, cuando el objeto grabó todo, Zubiría incluido. Pedidos 23 (a) y 24.
+Costo: dos líneas de nota, ninguna en página. Esto deja sin efecto lo que continuidad daba por resuelto en la vuelta 2 ("Zubiría lo lee mal"): la mitad que se conserva es que Brandt está despierto, y esa no cambia.
 
-**ALTA-3. La salida de la playa y la razón para que Anselmo viva.** Corregido, juntando (a) y (b) en una sola imagen. Beat 12: cuando Tomás despierta, Zubiría todavía está al pie de la ladera con un farol; le dice a Anselmo, sin mirar al chico, «El lunes, en el muelle de la isla, a la hora de siempre. Usted y el chico.» y sube con sus tres hombres entre los coihues hacia el casco de la estancia Dörr. La lancha está; los Yáñez vuelven en ella a su casa, a dos kilómetros por agua (Ubicación). Cambié "mañana a las ocho" por "el lunes": de 05:30 a las 08:00 no hay cuatro o cinco horas de lago hasta Huemul, y el domingo no hay servicio. Subtexto en Emoción: el tuteo del padre carga que le prestaron la vida. Agrega dos líneas; cierra dos preguntas de la última página y siembra la muerte de cap-06 sin anunciarla.
+**MEDIA-2 (C). RV-07 y la línea del lunes. Corregido en la ficha; el resto, pedido 29.** P-082 y Pistas pasan la línea «El lunes, en el muelle de la isla, a la hora de siempre. Usted y el chico.» a vis. 3, y declaran la muerte de Anselmo como ironía dramática desde cap-16. Pistas aclara que lo escondido de RV-07 son las visitas de mayo, de las que cap-00 no tiene pista. La fila del mapa en `revelaciones.md` y el ajuste de foco de cap-27 (confirmación en una línea; vuelco en las visitas de mayo) no son de esta carpeta: pedido 29. Descarto bajar la línea del lunes a logística: le quita al tuteo la mitad de lo que carga y deja a MEDIA-3 sin eco.
+Costo: una fila en el mapa y un ajuste de foco en cap-27; nada en la página del prólogo.
 
-**ALTA-4. Sacar el manual de la estufa.** Corregido como propone. Coda: sobre la pila va el cuaderno envuelto en su hule; el manual no se nombra (es uno más de los papeles). Zubiría sale cuando el hule prende; la escena sigue diez o veinte segundos con Javier echando papeles y corta en una acción de rutina (cierra la puerta de la estufa, va a la radio). P-063 y Pistas: en cap-00 la siembra es solo la aguja y el hilo; las tres piezas de RV-04 quedan en escenas distintas. Pedidos 8 y 10: cap-04 deja de remitir al manual "sobre la mesa del puesto", y el ledger y `revelaciones.md` dejan de poner "la estufa" en P-063. Saca una línea; devuelve PF-03 al lector hasta cap-24.
+**MEDIA-3 (B). Quién trae a Tomás. Corregido** (beat 10, nota; Revelación). Zubiría pidió a los dos: la lancha necesita un hombre al timón y otro en la proa y el malacate, y el chico garantiza que el padre cumpla (el método de «Usted, que sabe de botes» y «Usted alumbre»). En la página, Anselmo no le explica a Tomás por qué viene. «Usted y el chico» del alba repite esa orden. HS-12: pedido 24.
+Costo: una línea de nota; gana el eco del alba y la culpa del padre en el tuteo.
 
-**ALTA-5. Quién envolvió la astilla.** Corregido con (a), modificada. No acepto la frase "oída en el borde del sueño": el ausente no oye (R4) y vuelve de golpe (R2). La versión que queda:
-- En la rompiente, Zubiría traduce «Dice que el chico agarró una astilla. Que no la mire.» (sin cambio: en ese instante el chico la tiene en el puño, "guardó" sería falso).
-- Fuera de la vista de Javier (nota para el escritor en el beat 5): Zubiría manda a Montiel sacarle la astilla del puño con el pañuelo del propio Javier, sin tocarla, y metérsela en el bolsillo. Un minuto de R17 dentro de las 4 h 11 min.
-- Al alba (beat 6), con Javier despierto y lúcido, Zubiría le pregunta a Montiel: «¿El chico guardó la astilla?» «Sí, señor.» Es el origen literal de la frase de cap-04 y cap-07, que Javier repite de viejo sin el signo de pregunta. La página de cap-04 y cap-07 no cambia; cambia la fila del plan ("Javier habla de sí mismo" → la pregunta de Zubiría; pedido 10) y el pago de cap-08 (pedido 12).
-- Por qué se la deja en 1945: nadie quiere llevar encima lo que hizo eso y que el alemán no quiere que se mire; el que ya pagó, que la tenga, como el que firmó guarda el recibo. Zubiría no sabe todavía que graba (1949).
-Rechazada (b) (la guarda Javier): obliga a borrar «No recuerda haberla guardado», que es una de las pocas cosas raras que el lector se lleva de la noche, y deja la frase de cap-04 sin origen oído. Agrega una línea de diálogo al alba y una nota fuera de página; saca una pregunta que el diseño contestaba contra R2.
+**BAJA-1 (E). La tapa se abre por el comprobante. Corregido** (beat 11): «Vogel quiere ver la carga antes de firmar la entrega (el funcionario de los comprobantes de 1945)».
 
-### MEDIA
+**BAJA-2 (F). Dónde está Tomás en la cámara. Corregido** (beat 11): una línea de geografía para el escritor: piso en parte inundado hacia el lago; cajón en lo seco, a lo largo de la pared del fondo, tapa hacia la cámara; Tomás alumbra desde la punta izquierda, de espaldas a la esquina; los hombres de Zubiría, entre el cajón y el túnel; Brandt cae a dos metros del medio del cajón. Tomás retrocede, se queda sin lugar contra la esquina, tropieza con la punta del cajón y, para no caer, apoya la mano adentro, en el casco.
 
-**MEDIA-1. Richter parpadea mientras sostiene.** Corregido (es también A-2 de continuidad). Beat 8 y Reglas: mientras sostiene, transpira, traga, mueve los labios y parpadea despacio; la sirena le da un respingo (R2: un susto corta la atención), levanta la mano, la bola cae, los Geiger vuelven a sonar y él deja de parpadear. Eso hace huir a Tomás. La escena gana el cambio visible en el instante clave. Pedido 11 para R2 y §6 de `sistema.md`.
+**BAJA-3 (D). «Solo» en el corte de la estufa. Corregido** (beat 7; Pistas RV-04): corta en la puerta de hierro y el atizador, con la voz de Zubiría que contesta al Comando desde el cuarto de al lado.
 
-**MEDIA-2. Huemul con oposición y sin casualidad.** Corregido. (a) Tomás llega a la ventana por un encargo: una lata de querosén para la puerta de atrás del Laboratorio 2, que está cerrada. (b) Mira minutos, no una hora (la hora era de Richter); al huir lo agarra un guardia de ronda que lo reconoce y lo devuelve al muelle de una oreja, delante del padre. (c) Contexto para el escritor en el beat 8 y pedido 5: desde 1949 Anselmo lleva a Huemul lo que produce la estancia Dörr; el trabajo se lo consiguió Dörr, informante de Zubiría; por eso el lanchero de la isla es el que conoce la cueva del Brazo, y por eso vive a cuatro horas de la isla: lleva la carga de la estancia una vez por semana. Agrega un guardia y una línea de contexto; saca la victoria gratis y la casualidad. Escena 2: 1.000 palabras.
+**BAJA-4. Un color; una sola fórmula «como quien». Corregido** (beats 3, 5 y 11). Casco y astilla: "gris oscuro, mate", como `sistema.md` §1 (descarto "negro mate", que contradice la biblia). Las fichas de otras Partes que dicen "casco negro" (cap-23, cap-32, cap-34, `plan-general.md`) se alinean por el pedido 31. En el beat 3, Dalldorf da el cuaderno «con las dos manos»; «como quien firma» queda solo en el beat 11.
 
-**MEDIA-3. La coda, menos cosas y en su día.** Corregido. El beat 7 queda en cuatro movimientos con hora: 10 (una línea de radio, y otra días después), 18 a mediodía (parte y recibo), 18 a la tarde (estufa; "mañana se levanta el puesto"), 18 a la noche (rayas). El puesto se levanta el 19, fuera de página: se resuelve la contradicción del puesto levantado y la guardia de radio. La señal de reforzar sale (es del 19, HS-07). El Fuerte, los 42 km y el hidrófono salen; el *Mendoza* entra solo si lo nombra Zubiría al leer las hojas. Gancho de la coda reescrito sin los 42 km. Coda: 800. Rechazado mover la estufa a la mañana del 19: la coda terminaría en la estufa, que es justo donde no hay que cortar (ALTA-4).
+## Continuidad, el resto
 
-**MEDIA-4. Los botes y el paso de Javier a la orilla.** Corregido, salvo el destino del bote. Llega **un** bote de goma (Dalldorf, tres marineros, Vogel); Zubiría llama a Javier a sujetarlo («Usted, que sabe de botes. Con el farol.»): segunda vuelta, con permiso. Dalldorf y los tres marineros vuelven al submarino en la lancha del destacamento; Brandt vuelve sentado en el cajón y se queda; los otros dos regresan al submarino después de la descarga. El bote de Vogel queda en la arena y es el que Javier ve cortado. EG-1 dice desde cuándo está Javier en la orilla. Rechazado llevar el bote en la camioneta al alba: HS-07 lo deja en la playa y lo que se lleva Zubiría es la caja de la manivela; no hay razón para mover eso. Sin cambio de extensión.
+**A-1. Pedidos 22 a 28 sin aplicar. No se puede corregir desde esta carpeta: se actualizan y se suben de prioridad.** En este modo no escribo en la biblia ni en fichas de otras Partes. En `decisiones/prologo.md` los pedidos 23, 24 y 25 se reemplazan por versiones que ya incluyen G-1, MEDIA-1 y MEDIA-3 (cap-22 deja de decir que Zubiría mata a Brandt; HS-12 deja de decir que lo lee como ido; §6 fija las horas despierto hasta el primer golpe). Encabeza la lista una nota al paso serializado: llevan tres vueltas abiertos y tienen que aplicarse antes de la fase de borrador. La lista "manda esta ficha" de Revelación se actualizó con lo nuevo.
 
-### BAJA
+**A-2. El pilote necesita que cap-31 nombre el muelle. Pedido 30.** Una de las dos líneas manuscritas de RV-09 dice que el objeto estaba bajo el muelle durante la comisión: paga P-094 y desarma PF-08. Cap-00 no cambia.
 
-**BAJA-1. La edad de Brandt.** Corregido: "uno joven, un muchacho todavía" en el beat 10; en el gancho, "el muchacho que le pidió ayuda".
+**N-1. Gris o negro. Corregido** con BAJA-4.
 
-**BAJA-2. El paralelo, sin subrayar.** Corregido las dos cosas. Beat 11: Tomás mira porque tiene el farol y tiene miedo; la ficha dice que el paralelo lo hace el lector. Beat 9: en la cocina de 1951 el padre dice «De la isla, usted no habla.» Quedan dos «no vio/no viste nada» (Zubiría a Javier, Anselmo a Tomás) y el contraste usted/tú se conserva.
+**N-2. La mano de Anselmo no es R17. Corregido** (Relaciones: "R2, R9; contraste con R17"; P-083: la mano del padre figura como contraste, la separación corta el pedido antes de que haya ausencia; Reglas R17 lo dice en una línea).
 
-**BAJA-3. Dónde está la cocina en 1951.** Corregido: en la casa del puesto de la estancia Dörr, sobre el Brazo; viven ahí desde 1949 (Ubicación, beat 9). Tomás nació en Villa La Angostura; la mudanza coincide con el trabajo de Huemul (pedido 5 para `personajes.md`).
+**N-3. La sangre de Brandt. Sin cambio**, como propone continuidad: «no pide nada concreto» ya lo cubre.
 
-**BAJA-4. La estufa, físicamente.** Corregido: fuera de página, Javier saca el fardo con el hule prendido; el borde de la primera y la última hoja del cuaderno queda chamuscado. Pedido 7: detalle de manos para Pedro en cap-24.
+**N-4. Horas y edades. Sin cambio.** La única hora nueva (el primer golpe de la dinamita, antes del alba) cae dentro de las tres horas de ausencia de Tomás, que sigue sin oírla.
 
-**BAJA-5. La ventana del puestero.** Corregido con la segunda opción: el cabo vuelve en la misma escena y dice que les pidió que apagaran porque hay maniobras. Media línea; no hace falta pago en cap-18.
-
-### Puntos sin plan (1.19)
-La carga de 1952 en el muelle con guardias todavía en la isla queda como pregunta al investigador (Necesidades 10, ampliada, con salida si no cuadra).
-
----
-
-## 2. Continuidad (`informes/critica-continuidad-fichas-prologo.md`)
-
-### GRAVE
-
-**G-1. La mano de Anselmo y R9.** Corregido como propone (ver ALTA-1): por encima del puño del pulóver de lana. Beat 11 y Reglas (R9 nueva, R17 actualizada).
-
-**G-2. «El nueve de febrero».** Corregido con (a). Dalldorf anotó la confesión del Doktor con la fecha del fusilamiento en números, «9.2.45»; Javier la ve el 18 de julio al coser (beat 7, nota fuera de página; Revelación la excluye de la página). Pedidos 5 (HS-06, HS-07), 7 (cap-26 la confirma en la bitácora) y 11 (R21: memoria de su ausencia "o de lo que vio y oyó despierto esa semana"). La página del prólogo no cambia. Rechazada (b): levanta «ni fechas legibles», anticipa Silesia y fuerza R7.
-
-### AJUSTA
-
-**A-1. La astilla en el puño.** Corregido (ver ALTA-5). Coincido con continuidad en el qué (sacarla con el pañuelo, sin piel, enseguida) y difiero en el quién y en la frase: la saca Montiel por orden de Zubiría (Zubiría nunca toca el objeto, HS-12), y «guardó» no va en la traducción de la rompiente, donde sería falso, sino en la pregunta del alba, que Javier oye despierto. La letra de cap-04 y cap-07 coincide con su origen.
-
-**A-2. Richter.** Corregido (ver MEDIA-1), con las tres partes: atención visible, Geiger que vuelven a sonar al caer la bola, bola de rodamiento de cientos de gramos. Pedido 11 para R2 ("horas") y §6.
-
-**A-3. Fuentes de la ausencia.** Corregido: "una isla de piedra con gente con cadenas" dentro de las 200 palabras; para el escritor, la muchacha dice entre los nombres uno con una ciudad, el suyo (sin destacarlo en página; "Hanna" sigue prohibido).
-
-**A-4. «Wer einen Mann sucht…» entera.** Corregido con la segunda opción: Zubiría no contesta y Vogel la repite más alto, a un paso de Javier; Javier la oye entera y clara dos veces. La página sigue destacando solo «Mann» y «Kiste». Pedido 12 para cap-11.
-
-**A-5. La última línea de la noche, sobre el pañuelo.** Corregido: "la mano en el bolsillo, sobre el pañuelo, y la astilla tibia a través de la tela"; en página, «sobre la astilla tibia, envuelta». Concuerda con el G-1 del epílogo.
-
-### NOTA
-
-- **N-1.** Aceptada: pedido 5 para HS-07 y `personajes.md` ("ve prender el hule y sale"). Protege el vuelco: Zubiría no vio qué se quemó.
-- **N-2.** Corregido: "siete años de galpón y de isla".
-- **N-3.** Sigue en el pedido 5, ahora junto con lo demás de HS-07.
-- **N-4.** Sin cambio: la ficha ya dice qué hacer si el investigador no confirma.
-
-### Promesas
-Sin cambio en IDs. P-011, P-012, P-024 y P-063 reescritas en la ficha; los cambios de ledger y plan van en el pedido 10.
+**Promesas.** P-093 y P-094 quedan como las anotó continuidad en el ledger; la ficha ya tiene las dos siembras (el rótulo del muelle y el pilote con la soga cortada). P-094 depende del pedido 30.

@@ -1,92 +1,82 @@
-# Crítica de continuidad: fichas del prólogo
+# Crítica de continuidad: fichas del prólogo (capa 8, segunda pasada)
 
-Agente: continuidad (modo diseño). Ficha revisada: `escaleta/prologo/cap-00.md`, con `decisiones/prologo.md`. La comparé con `biblia/sistema.md` (R1, R2, R4 a R7, R9, R13, R15 a R18, R20, R21, §3, §6 y §8), `biblia/historia-secreta.md` (HS-04, HS-07, HS-09 a HS-13), `biblia/personajes.md` (Javier, Tomás, Vogel, Brandt), `biblia/revelaciones.md` §6, `escaleta/plan-general.md` (tabla de frases de Javier, §6), las fichas de cap-02 y cap-04 y `ledger.md`.
+Agente: continuidad, en modo diseño. Ficha revisada: `escaleta/prologo/cap-00.md`, en su versión del commit «Diseño: fichas de prologo». Esa versión no cambia ningún beat y agrega en Revelación la lista «Donde la biblia todavía no se alineó, manda esta ficha». La comparé con `biblia/sistema.md` (R1, R2, R4 a R7, R9, R13, R15 a R18, R20, R21, §3 regla de bolsillo, §6 tabla de usos, §8 orden), `biblia/historia-secreta.md` (HS-07, HS-11, HS-12), `biblia/personajes.md`, `biblia/revelaciones.md`, las fichas que pagan lo del prólogo (cap-16, cap-22, cap-24, cap-26, cap-27, cap-31), `ledger.md` y `decisiones/prologo.md` (pedidos 22 a 28). También leí las críticas anteriores (vueltas 1 y 2) para no repetir lo que ya está resuelto.
 
-Criterio (el de las críticas de diseño): **GRAVE** es un uso planeado que rompe una regla del objeto, una regla que resuelve algo antes de que el lector la vea, un pago sin siembra o dos piezas que dicen cosas opuestas sobre un hecho que la ficha usa. **AJUSTA**: no rompe, pero la ficha o una pieza de la biblia tiene que cambiar. **NOTA**: precisión.
+Usé el mismo criterio que en las vueltas anteriores. **GRAVE**: un uso planeado que rompe una regla del objeto, un pago sin siembra o dos piezas que se contradicen sobre un hecho que la ficha usa. **AJUSTA**: no rompe nada, pero hay que cambiar una pieza. **NOTA**: una precisión.
+
+**Lo que ya quedó resuelto.** G-1 de la vuelta 2: Brandt está en atención, despierto, y Zubiría lo lee mal. A-1: el calce y el medio palmo. A-2: la caja de manivela y el carrete aparecen en el beat 2. A-4: «Mi padre se ahogó en el 53. Un día de lago quieto.» está en cap-16. A-5: corregido en la ficha del prólogo, pero sigue abierto en cap-24 (ver A-1). N-1: el corte con el atizador en la mano. N-2: «9.2.45» es la única fecha fuera de orden. N-3: cap-27 tiene «a través de la lana».
 
 ---
 
 ## 1. Usos del objeto
 
-| uso | cuenta con la regla de bolsillo (§3) | resultado |
-|---|---|---|
-| Javier detiene el cajón en la rompiente (núcleo dormido, Caleta 1945, fuerza 0,39) | 25 min × 10 (una tonelada) × 3 a 5 min (detener más sostener) ÷ 10 (núcleo) ÷ 0,39 = de 3 h 10 a 5 h 20 | Cuadra con 4 h 11 min. R1, R5, R2, R4 y R18 (el palmo de agua lisa queda dentro del alcance) bien mostrados. |
-| La astilla en el puño de Javier al soltar | — | **R17 sin resolver** y la frase de cap-04 sin origen: A-1. |
-| Lo que Javier ve en la ausencia (R7, R20: pidió quietud, ve el primer plano y fragmentos) | — | Cuadra con HS-07, salvo tres fuentes de lo que Javier dice de viejo: G-2 y A-3. |
-| Richter: la bola quieta y los Geiger mudos (núcleo, vigilia media, Huemul 1951, fuerza 0,22) | Una hora sosteniendo la bola: 25 min × 0,5 a 1 (bola de cientos de gramos a un kilo) × 60 ÷ 10 ÷ 0,22 ÷ 1,5 a 2,5 = de 2 a 7,5 h, más el blindaje | No rompe (no se ve en página), pero no cuadra con la tabla, y el «no parpadea» mezcla atención y ausencia: A-2. |
-| Tomás con la mano en el casco (núcleo dormido, Brazo 1952; R2, piso con atención intensa) | 3 h, como en la tabla | Cuadra. Pero la mano del padre en la muñeca lo mete en la cadena: **G-1**. |
-| Tomás mira el núcleo abierto (1952) y la ventana (1951) | R15 pide P ≥ 6.000; el Brazo tiene ~1.500 | Cuadra: mirar no cobra. |
-| R13: «algo, sin ojos, le está tomando nota» | — | Cuadra con §8 (se muestra en cap-00 y cap-08) y con la regla de revelación prematura (solo una sensación). |
-| Primera Ley | — | Nada se resuelve con una regla que el lector no vio: salvar las piernas de Brandt es demostración, no trama. |
-| Dentro de la Anomalía | Caleta 29.370 nT; Huemul y Brazo ~30.500 | Cuadra con la tabla de R8. |
-
-Fechas comprobadas: el 6 de julio de 1945 cae viernes; el 10, martes; el 18, miércoles (ocho días después del 10). El 24 de marzo de 1951 cae sábado y el 15 de noviembre de 1952 también. Edades: Javier, nacido el 2/3/1927, tiene 18; Tomás, nacido el 9/5/1936, tiene 14 y 16; Brandt tiene 19 y 26; Montiel, clase 1924, tiene 21. Todo cuadra.
+| uso | reglas | cuenta | resultado |
+|---|---|---|---|
+| Javier detiene el cajón (núcleo, Caleta 1945, P 2.630, 0,39, dormido) | R1, R5, R2, R18, R17 | Una tonelada da ×10 sobre el patrón. Con el núcleo, ÷10. Con el campo, ÷0,39. Resultado: unos 64 min de ausencia por minuto sostenido. Detener cuenta 1 a 2 min; el sostén mientras llegan los tablones y calzan, 2 a 3 min. Total: de 3 h a 5 h 20. | La ficha da 4 h 11. Cuadra. El minuto con la astilla en el puño (R17) entra en esa cifra. Suelta a la 01:04 y vuelve a las 05:15. |
+| El cajón después de «Suelte» | R5 | Cae medio palmo contra el calce, fuera de la vista de Javier. | Cuadra. |
+| Montiel abre el puño, los marineros cargan a Javier | R4 | — | Cuadra. |
+| Lo que ve Javier | R7, R20 (núcleo con pedido de quietud: primer plano y fragmentos), R12 | Hanna, la voz, Lüderitz, la mujer que canta. | Cuadra: todo eso está grabado (Vogel lo tocó en 1944). |
+| Richter: la bola y los Geiger (Huemul 1951) | R5, R6, R2 (el susto corta la atención) | Una bola de rodamiento del tamaño de una nuez pesa unos 180 g. | Cuadra en la ficha. La biblia no está alineada: A-1. |
+| Tomás con la mano en el casco (1952) | R2 (piso con atención intensa), R9 (la lana), R4 | 3 h, de 02:30 a 05:30. | Cuadra. Su ausencia empieza cuando el padre le separa la mano. |
+| Brandt con la mano en el casco | R2, R13, R17 | Despierto horas, después ausente hasta morir. | La dinamita le corta la atención: **G-1**. |
+| R13: «algo, sin ojos, le toma nota» | R13 | — | Cuadra. Es solo una sensación. |
+| R15 en 1952 | R15 exige P de 6.000 o más | P ~1.500 | No se aplica, y la ficha no la usa. Cuadra. |
+| Primera Ley | — | — | Nada se resuelve con una regla que el lector no vio. Salvar las piernas de Brandt es una demostración. |
 
 ---
 
 ## 2. GRAVE
 
-**G-1. La mano de Anselmo mete a Anselmo en la ausencia de Tomás (R9).** El beat 11 dice: «Lo último que siente es la mano de su padre, que bajó al oír los tiros, cerrándole la muñeca y separándole la mano del casco.» Entonces Tomás está consciente hasta que el padre lo toca, y la ausencia empieza cuando se separa la mano, con la piel del padre sobre la muñeca. Eso es R9 al pie de la letra: «Quien está en contacto de piel con el foco en el instante en que suelta comparte la ausencia y lo que se ve.» El ejemplo de la propia regla es una muñeca: «Funes agarra a Nadia de la muñeca mojada». Con R9 y R10, Anselmo queda ausente junto a Tomás y las 3 h se reparten entre los dos (alrededor de una hora y media cada uno). Así nadie saca a Tomás de la cámara, Anselmo no está despierto en la playa a las 05:30 y Anselmo vería lo mismo que Tomás. El lector aprende R9 en cap-10, con Ibarra agarrando la muñeca de Lucía, y desde ahí la escena de 1952 se lee como un error. No es el caso de cap-22: allí Tomás le separa la mano a Lucía cuando ella ya está ausente (R17 y R4: tocar después no te mete).
-**Arreglo (el más barato, conserva el pedido 7 de `decisiones/prologo.md`):** el padre le cierra la muñeca por encima del puño del pulóver o de la manga del saco, porque es noviembre y de noche sobre el lago. La ropa corta la cadena (R9: «Agarrar a alguien de la manga o del brazo con ropa no mete a nadie en su ausencia»). Tomás siente la mano a través de la lana. Hay que cambiar el beat 11 y la línea de R17 en «Reglas del objeto en juego». Hay otra salida, peor: que la ausencia empiece con la caída (un golpe corta la atención, R2), con la mano todavía en el casco, y que el padre la separe después (R17). Esa versión le quita a Tomás el último recuerdo que el pedido 7 necesita.
+**G-1. La dinamita le corta la atención a Brandt en el acto (R2). La ficha la hace durar horas.**
 
-**G-2. «El nueve de febrero» no tiene de dónde salir.** Cap-02 pone en el cuaderno de Rosa «2/3, 23:50 (su cumpleaños). Dijo: El nueve de febrero.», y cap-26 lo paga con la fecha del fusilamiento en el protocolo (P-006). Pero `sistema.md` dice que «todo lo demás que dice Javier es memoria de su ausencia de 1945» (R21) y que el objeto «no habla, no escribe, no da números ni fechas» (R7). La ficha cierra la última salida: «Ni Silesia, ni fechas legibles, ni la palabra "nazi", ni "Hanna".» Javier no sabe alemán, y la fecha llega en castellano. Además, Vogel tocó el objeto en 1944, antes del 9 de febrero, así que esa fecha tampoco puede venir de su grabación. Hoy ninguna pieza del diseño explica cómo la sabe Javier. Cuando cap-26 haga coincidir la fecha con el protocolo, el lector va a preguntarse de dónde la sacó.
-**Arreglo (hay que elegir uno y registrarlo):**
-- (a) **El cuaderno** (el que recomiendo). Dalldorf anota la confesión del Doktor antes de que salte (HS-06), con la fecha del fusilamiento en números: "9.2.45". Javier ve esa fecha el 18 de julio, cuando cose las hojas (HS-07). No necesita leer alemán: el día y el mes van en el mismo orden que en la Argentina. Hay que agregar en HS-07 "lo que vio al coser" y en R21 "o del cuaderno que cosió", y cap-24 o cap-26 lo confirman cuando Pedro abre la bitácora. La ficha del prólogo no cambia en página, porque el cosido queda fuera de escena.
-- (b) **La ausencia.** Un fragmento grabado por los ojos de alguien que tocó el objeto después del 9 de febrero (el Doktor, en el U-530) muestra un papel con "9.2.45". Para eso la ficha tiene que levantar «ni fechas legibles» solo para ese papel, y R7 tiene que aclarar que una imagen grabada de un papel no es el objeto dando fechas. Es más caro y anticipa Silesia.
+La nota del beat 11 deja a Brandt despierto mientras se cierra la boca y después: «el chico que tropieza, la boca de tierra que se cierra con tres golpes, la oscuridad. Horas después, cuando el dolor o el frío le quiebran la atención, empieza la ausencia con la mano todavía encima (R17) y ya no vuelve». Pero R2 dice: «Un golpe, un susto o un dolor súbito sí la cortan». La misma ficha lo muestra en la escena 2: «el doctor da un respingo y levanta la mano de la caja», y en Reglas lo explica así: «el respingo de la sirena le corta la atención (R2: un susto la corta)». Si la sirena de una lancha basta para cortar la atención del doctor, una carga de dinamita en el túnel, a pocos metros y en la oscuridad, le corta la atención a Brandt con el primer golpe. No puede oír los otros dos despierto.
+
+Cap-22 hereda el problema. En el beat 9 la cascada pasa por los ojos de Brandt: «la boca de tierra que se cierra con tres golpes; la oscuridad; la agonía de Brandt, entera, con la palma contra el casco tibio». Ahí la oscuridad viene después de los golpes, y Brandt la vive despierto. Cuando el lector llega a cap-22 ya vio en el prólogo que un susto corta la atención, así que la secuencia contradice una regla que la novela le mostró.
+
+**Arreglo, de una línea en cada pieza, sin tocar la página del prólogo:**
+- cap-00, nota del beat 11. El orden pasa a ser el arma que se levanta, la mano de Zubiría en el caño y el chico que tropieza. Después vienen los faroles que se van con los hombres, que cargan a Tomás: **la oscuridad, despierto, horas**. Recién entonces, el primer golpe de la boca que se cierra le corta la atención (R2, como la sirena al doctor). La ausencia empieza con la mano encima (R17) y ya no vuelve. Las «horas» se mantienen: van de los tiros, hacia las 02:30, hasta la dinamita, antes del alba. Además la escena gana: Brandt queda solo, en la oscuridad, oyendo cómo trabajan en la boca.
+- cap-22, beat 9. Cambia a "la oscuridad; el primer golpe de la boca que se cierra; y después la agonía de Brandt, entera, ya ausente, con la palma contra el casco tibio". Lo que ve un ausente con el núcleo es el primer plano (R7, R20). Lo que queda grabado de esas horas es el cuerpo que se apaga, no la cámara.
+- La fila de Brandt en la tabla de §6 de `sistema.md` tiene que decir lo mismo (ver A-1).
+
+Opción descartada: decir que el golpe no corta la atención de quien "se aferra". Eso abre una excepción a R2 que no está escrita, en la misma escena donde el lector aprende que un susto la corta.
 
 ---
 
 ## 3. AJUSTA
 
-**A-1. La astilla en el puño de Javier: R17 y «El chico guardó la astilla.»** El beat 5 dice: «Con la otra mano Javier aprieta algo que se desprendió al golpe: una astilla negra, del largo de un dedo.» Después viene «Javier obedece. Suelta.», y suelta el cajón, pero la astilla sigue en el puño, con piel. R17 dice que, mientras haya mano sobre el material, la ausencia se alarga. Al despertar, Javier «No recuerda haberla guardado ni haberla envuelto.» Alguien se la sacó del puño y la envolvió, y la ficha no dice quién ni cuándo. Hay dos problemas:
-1. **Para el sistema:** si se la sacan enseguida, las 4 h 11 min siguen valiendo. Pedido para la ficha, en la parte que no se ve en página y es para el escritor, y para HS-07: Zubiría, que acaba de oír a Vogel, se la saca del puño con el pañuelo del propio Javier sin tocarla (R13: el pañuelo no cuenta; R4: tocar al ausente no lo mete en la ausencia) y se la mete en el bolsillo. Que HS-07 diga por qué se la deja en 1945. HS-13 explica solo la revisión de 1970.
-2. **Para la hoja de estilo:** cap-04 y cap-07 tienen la frase «El chico guardó la astilla.», que es memoria (R21) y tiene que coincidir letra por letra con su origen. La ficha la escribe en boca de Zubiría como «Dice que el chico agarró una astilla. Que no la mire.» `escaleta/alternativas/vuelco-parte-cuatro.md` la citaba con «guardó». Arreglo: que Zubiría traduzca "Dice que el chico guardó la astilla. Que no la mire." En la página lo último que Javier oye antes de soltar sigue siendo eso, y cap-08 lo paga como literal. Hay que corregir también la fila de `plan-general.md` y `revelaciones.md`, que dice «Javier habla de sí mismo»: repite lo que tradujo Zubiría.
+**A-1. Los pedidos a la biblia (22 a 28 de `decisiones/prologo.md`) siguen sin aplicar.** Lo verifiqué en los archivos. La ficha ya dice «manda esta ficha», pero eso solo le sirve al escritor de cap-00. Los escritores de cap-22, cap-24, cap-27 y cap-31 leen la biblia.
+- `historia-secreta.md` HS-07 sigue diciendo «Zubiría no lee alemán» y «Zubiría ve arder el hule y ve la ceniza.». La ficha de cap-24 manda leer ese párrafo (pedido 22).
+- `historia-secreta.md` HS-12, sobre Olaciregui en 1984, dice «a Zubiría, su modelo, matando a Brandt». La sección Revelación de cap-22 dice «Zubiría matando a Vogel y a Brandt». En el prólogo, Zubiría remata a Vogel y deja vivo a Brandt (pedidos 23 y 24). Es la tercera vuelta en que esto sigue abierto. Si esta vuelta tampoco lo corrige, el escritor de cap-22 va a escribir que Zubiría mata a Brandt.
+- `sistema.md` R2 («Cómo se ve») sigue diciendo «Richter, una hora parado frente a la mesa», y falta la línea sobre cómo se ve la atención. En §6, la fila de Richter dice «una hora o más cada vez», y la de Brandt dice deseo "ninguno" y costo «hasta morir; agonía grabada entera». Según la ficha y G-1, tendría que decir: atención sin pedido (aferrarse); despierto desde los tiros hasta el primer golpe de la dinamita; después, ausencia con la mano encima hasta morir. R21 sigue diciendo «todo lo demás que dice Javier es memoria de su ausencia de 1945», con «Lesen. Jemand soll lesen.» y «Nicht ansehen» como ejemplos, pero Javier oyó las dos frases despierto (pedido 25).
+- `personajes.md` (Tomás) sigue con «un hombre de guardapolvo inmóvil una hora frente a una mesa» (pedido 26).
+- cap-24, en Emoción, sigue diciendo «el lector sabe (cap-00, cap-04, cap-07) que hay algo en ese manual». El manual no aparece en cap-00 (pedido 27).
+- cap-26 todavía no tiene «9.2.45» en la entrada del Doktor (pedido 28, prioridad baja).
 
-**A-2. Richter: la hora de atención no puede verse como una ausencia.** El beat 8 dice: «Está inmóvil; Tomás lo vigila el tiempo que tarda su padre en descargar (una hora, hasta la sirena de la lancha) y en ese tiempo el hombre no parpadea.» Después: «Suena la sirena; el doctor levanta la mano de la caja y la bola, de golpe, cae y rebota.» Hay tres problemas:
-- El cap-00 le enseña al lector que no parpadear y tener los ojos abiertos es el signo de la ausencia (Montiel). Si Richter no parpadea mientras la bola sigue en el aire, el lector aprende que el efecto sigue durante la ausencia, que es lo contrario de R2 («Mientras dura la atención no se paga nada visible; el efecto ocurre.») y de R5. Arreglo: durante la hora, Richter está quieto pero vivo (suda, mueve los labios, parpadea despacio). El cambio se ve al soltar: la bola cae y él deja de parpadear.
-- Con la mano levantada, también se corta el blindaje (R5: lo aquietado sigue su curso). Los Geiger tienen que volver a sonar en el mismo instante en que cae la bola. Es una imagen gratis y le sirve a la relectura de cap-29 y cap-31 (RV-09).
-- La cuenta: una hora sosteniendo la bola cuesta de 2 a 7,5 h según la masa (§1). La tabla de §6 dice «una hora o más cada vez», y R2 pone como ejemplo de ausencia «Richter, una hora parado frente a la mesa»: allí la hora es la ausencia, y en la ficha es la atención. `personajes.md` (Tomás) dice lo mismo que la ficha. Arreglo: la ficha fija la bola en cientos de gramos (una bola de rodamiento), §6 pasa a "horas" y R2 cambia el ejemplo ("Richter, horas parado frente a la mesa").
-
-**A-3. Fuentes que faltan en la ausencia de Javier.** Lo que Javier dice de viejo tiene que estar en la noche de 1945 (R21). Hay dos huecos:
-- **Las cadenas.** P-009 y la tabla de frases del plan tienen «gente con cadenas» (cap-11), y HS-07 dice «la bahía con dunas y la isla encadenada». La ficha solo tiene «una bahía con niebla y dunas, una isla de piedra, y en una galería de madera una mujer que canta y un chico que la llama con una palabra que chasquea». Hay que agregar "y en la isla gente con cadenas" dentro de las 200 palabras.
-- **«Ana Levín, Breslau».** La ficha da nombres en un idioma que Javier no conoce, pero no dice que la muchacha diga el suyo. Para el escritor, no para la página: entre los nombres, ella dice uno con una ciudad, el suyo. La página puede dejarlo sin escribir (la prohibición de nombrar a "Hanna" sigue valiendo).
-
-**A-4. «Wer einen Mann sucht, sucht keine Kiste» entera en cap-11.** La ficha deja a Javier con dos sonidos: «Javier no la entiende y se queda con dos sonidos». En cap-11 la repite entera (tabla de frases del plan), como memoria (`decisiones/prologo.md`). Con «Lesen. Jemand soll lesen.» el libro ya acepta que Javier repita una frase alemana corta que oyó una vez, pero la oyó clara y de frente. Esta la oye entre el ruido de la rompiente. Arreglo: que la oiga entera y clara, aunque la página solo destaque «Mann» y «Kiste» (la frase sigue sin escribirse entera), o que Vogel la repita una segunda vez, más alto, porque Zubiría no contesta. Cualquiera de las dos sostiene la cita entera de cap-11.
-
-**A-5. La rima de la última línea, sobre el pañuelo.** El beat 6 cierra con «la mano en el bolsillo, sobre la astilla tibia». La astilla está envuelta, pero el escritor puede leer piel. Si hay piel, R2 (piso) le cobra a Javier minutos en la camioneta, y además se cae el arreglo de G-1 de `critica-continuidad-fichas-epilogo.md`, que pone la mano de Lucía sobre el pañuelo. Hay que escribir en la ficha: "la mano en el bolsillo, sobre el pañuelo, y la astilla tibia a través de la tela". En página la rima se mantiene.
+**A-2. La pista del pilote necesita que cap-31 nombre el muelle.** El beat 10 siembra, sin subrayarlo, «los tablones mojados alrededor de un pilote con una soga cortada»: ahí estuvo el cajón amarrado bajo el agua durante la comisión (HS-11). El pago es RV-09, en cap-31. Pero la ficha de cap-31 limita HS-11 a «dos líneas» y no dice que mencionen el muelle. Si no lo mencionan, la pista queda sin pago (en el ledger es la nueva P-094). Arreglo: una de esas dos líneas de la planilla dice que el objeto estaba bajo el muelle durante la comisión.
 
 ---
 
 ## 4. NOTA
 
-- **N-1. HS-07 y la estufa.** HS-07 dice «Zubiría ve arder el hule y ve la ceniza.» La ficha dice que «Se queda en la puerta hasta que el hule prende» y se va. No es un choque si Zubiría vuelve a ver la ceniza fuera de página, pero alinear HS-07 ("ve prender el hule") protege el vuelco de cap-24: Zubiría no vio qué se quemó.
-- **N-2. «siete años de galpón».** El beat 10 dice «en un castellano de siete años de galpón». Fueron cuatro de galpón y tres en Huemul (`personajes.md`: «Siete años de custodio forzado en el galpón y en Huemul»). Mejor "siete años de país" o "de galpón y de isla".
-- **N-3. Zubiría y el alemán.** El pedido 5 de `decisiones/prologo.md` sigue pendiente: HS-07 todavía dice «Zubiría no lee alemán» sin decir que lo entiende hablado. No hay contradicción, pero el escritor de cap-26 lee HS-07 y no la ficha.
-- **N-4. Lo que ya está en Necesidades.** Venus a las 05:15, cuatro minutos después de salir, sobre la cresta del médano (punto 3), y la maniobra de 01:30 a 02:30 (punto 14) dependen del investigador. La ficha ya dice qué hacer si no cuadran.
+- **N-1. Gris o negro.** En el mismo beat 11, el casco es «algo curvo, gris, mate, más grande que un hombre» y, unas líneas después, Tomás «apoya la mano en el casco negro: tibio». `sistema.md` §1 dice "gris oscuro, mate". A la luz de un farol puede verse negro, pero conviene usar un solo color para que el escritor no lo cambie. Propongo "gris oscuro" o "gris" en los dos lugares.
+- **N-2. La mano de Anselmo no es R17.** En Relaciones dice «(R17, R9)», y P-083 cuenta la mano del padre como R17. Pero Tomás todavía no estaba ausente cuando el padre le separó la mano: esa separación corta el pedido (R2) y es lo que hace que R17 no se aplique. Así funciona como contraste con Brandt, a quien nadie le separa la mano, y la ficha ya lo explica bien en la nota del beat 11. Solo hay que corregir la sigla: "R2, R9; contraste con R17".
+- **N-3. La sangre de Brandt.** «la sangre le moja la manga» mientras está en atención. Esto es correcto porque Brandt no pide nada concreto (R19: solo se aquieta lo que se quiere quieto). Si el escritor lo escribiera como "quiere que la sangre pare", el objeto se la pararía. La nota «no pide nada concreto» ya lo cubre. No hay que cambiar nada.
+- **N-4. Horas.** Pleamar ~21:45, desembarco 21:00, cajón ~01:00, suelta 01:04, vuelve 05:15 (Venus a las 05:11, bajamar a las 03:55). Tiros 02:30, despertar 05:30, noche cerrada hasta las 05:08. Edades: Brandt tiene 19 en 1945 y 26 en 1952; Tomás, 14 en marzo de 1951 (cumple en mayo) y 16 en noviembre de 1952. «Setenta y tres años de silencio» lleva a 2025-2026. Todo cuadra.
 
 ---
 
 ## 5. Promesas
 
-**Pagos.** Ninguno, y es correcto: es el primer capítulo.
+**Pagos:** ninguno, y está bien: es el primer capítulo.
 
-**Siembras con ID que ya estaban en el ledger con cap-00:** P-003, P-008, P-011, P-012, P-024, P-025, P-026, P-032, P-033 y P-037. Todas tienen pago previsto. Cada imagen de la ficha coincide con su fila. Sobre P-011, ver A-1 y A-5.
+**Siembras de la ficha contra el ledger:** P-003, P-008, P-011, P-012, P-024, P-025, P-026, P-032, P-033, P-037, P-047, P-061 a P-065, P-082 y P-083 tienen fila con siembra o progreso en cap-00 y un pago previsto. Los progresos sin nombre (P-005, P-007, P-009, P-010, P-021, P-043, P-059) también están registrados. No hay siembras sin pago. P-082 ya no tiene el hueco de la vuelta 2: la versión oficial de la muerte de Anselmo está sembrada en cap-16.
 
-**Siembras nuevas, dadas de alta en `ledger.md` con ancla vacía** (los IDs propuestos en `revelaciones.md` §6 y `plan-general.md` §6; pedido 1 de `decisiones/prologo.md`):
-1. **P-061** El periscopio de San Antonio Este. Siembra cap-00; pago cap-18 y cap-26. La ficha de cap-18 ya lo paga.
-2. **P-062** El bote de goma cortado a cuchillo. Siembra cap-00; pago cap-30, con P-023.
-3. **P-063** El manual de señales de 1943, más grueso. Siembra cap-00, cap-04 y cap-07; pago cap-24.
-4. **P-064** «Lesen. Jemand soll lesen.». Siembra cap-00, cap-24 (apertura) y el epígrafe de cap-24; pago cap-24 y el epígrafe de cap-30.
-5. **P-065** La costa del Brazo cae a pique. Siembra temprana en cap-00 («Acá es hondo enseguida»), sigue en cap-16, cap-21 y cap-22; pago cap-32 (pedido 3).
+**Promesas nuevas que pasé a `ledger.md`** (con el ancla vacía hasta que exista el texto):
+- **P-093 `PISTA:`** el rótulo «Muestras de mineral. Yacimiento Huemul (Mendoza)» que Tomás lee en el muelle sin entenderlo (RV-03, visibilidad 1). Siembra en cap-00. Pago en cap-22 (el rótulo podrido en la cámara; también figura en `lugares.md`).
+- **P-094 `PISTA:`** el pilote del muelle de Huemul con una soga cortada y los tablones mojados alrededor (el cajón estuvo amarrado bajo el agua durante la comisión, HS-11; desarma PF-08). Siembra en cap-00. Pago en cap-31 (RV-09), con la condición de A-2.
 
-**Otros cambios en `ledger.md`:**
-- **P-047:** cap-00 entra como siembra de origen, antes de cap-06 (pedido 2).
-- **Progresos sin nombre en cap-00** (pedido 4): P-005, P-007, P-009, P-010, P-021, P-043 y P-059. Cap-00 queda en su lista de progreso con una glosa. La siembra con nombre sigue donde estaba.
-
-**Siembras sin pago:** ninguna. **Pagos sin siembra:** el de P-006 en cap-26 tiene siembra en página (cap-02), pero la siembra no tiene origen posible dentro del sistema (G-2).
-
-**Pistas sin ID** (el rótulo «Muestras de mineral. Yacimiento Huemul (Mendoza)», la cueva que suena hueca, la aguja de velero y el hilo encerado, la mano del doctor sobre la caja): no las paso al ledger con ID nuevo. Van como `PISTA:` en el cierre de cap-00, con su ancla textual, cuando exista el texto. La aguja y el hilo quedan cubiertos por la fila de P-063.
+**Pagos sin siembra:** ninguno.
 
 ---
 
-GRAVES: 2
+GRAVES: 1
