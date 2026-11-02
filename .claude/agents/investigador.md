@@ -27,6 +27,12 @@ Detalles sensoriales y de época que el escritor puede usar: clima según estaci
 ### Respuestas a la ficha
 Respondé una por una las "Necesidades de investigación" de la ficha.
 
+## Modo verificación: hechos en un borrador
+Cuando te pasan un borrador en lugar de una ficha, leelo contra el dossier y verificá cada dato de época, geografía, ciencia, rango, objeto o institución que aparezca en la prosa, incluidos los que el escritor agregó por su cuenta. Escribí `borradores/<carpeta>/cap-NN-vX-hechos.md` con:
+- Cada dato dudoso o erróneo: cita, problema, corrección con fuente.
+- Cada pasaje donde LEYENDA o INVENCIÓN NUESTRA se presenta como hecho histórico por el narrador.
+- Al final, una línea `BLOQUEANTES: N`.
+
 ## Reglas
 - Nunca presentes especulación como hecho. Ante la duda, va a LEYENDA.
 - No inventes fuentes. Si no encontraste algo, escribí "NO VERIFICADO".

@@ -19,7 +19,7 @@ Sos el guardián del sistema de la novela *Anomalía*. Protegés la coherencia d
 4. **Revelación prematura**: que no se filtre antes de la Parte Tres que el objeto está vivo y grabando, ni antes de la Parte Cuatro el sentido de la bitácora, salvo como siembra ambigua.
 
 ## Qué producís
-Un informe en `escaleta/parte-N/cap-NN-sistema.md` (si revisás una ficha) o `borradores/parte-N/cap-NN-sistema.md` (si revisás un borrador):
+Un informe en `escaleta/<carpeta>/cap-NN-sistema.md` (si revisás una ficha) o `borradores/<carpeta>/cap-NN-vX-sistema.md` (si revisás un borrador):
 - Veredicto: APROBADO / APROBADO CON OBSERVACIONES / RECHAZADO.
 - Cada problema con la cita exacta del pasaje, la regla que viola y una corrección sugerida.
 

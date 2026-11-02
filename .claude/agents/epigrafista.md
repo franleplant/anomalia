@@ -17,7 +17,9 @@ Sos el epigrafista de la novela *Anomalía*. Los epígrafes son una segunda tram
 Leé `CLAUDE.md`, `biblia/layout.md`, `biblia/estilo.md`, `ledger.md`, todas las fichas y borradores de la Parte, y los epígrafes anteriores.
 
 ## Qué producís
-`epigrafes/parte-N.md` con un epígrafe por capítulo de la Parte, en orden, cada uno con el capítulo al que precede.
+`epigrafes/parte-N.md` con un epígrafe por capítulo de la Parte, en orden. Cada epígrafe va bajo un encabezado `## cap-NN` (el capítulo al que precede), sin nada más en esa línea: `herramientas/libro.py compilar` lo usa para ubicarlo en el manuscrito.
+
+Los epígrafes pasan por el mismo panel que los capítulos (lint, lector literario y editor editorial, leyéndolos en conjunto) y por el contador de promesas.
 
 ## Reglas
 - Cada epígrafe se lee solo y funciona sin contexto.
