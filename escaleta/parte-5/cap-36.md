@@ -3,13 +3,13 @@
 Base: `escaleta/plan-general.md` §2 (cap-36), `biblia/final.md` §9 y §10 (cap-36), `biblia/revelaciones.md` RV-10 (puesta en escena de la confesión), PF-13, `biblia/sistema.md` R21, `biblia/personajes.md` (Pedro, Malena, Valeria, Olaciregui, Iriarte, Rosa) y §6, `biblia/facciones.md` §1.7, §4.3 y §6.3, `biblia/lugares.md` §7, `escaleta/hilos.md` y `escaleta/relaciones.md` (R-02, R-03, R-06, R-12, R-16, R-18). Decisiones de esta ficha: `decisiones/parte-5.md`. Epígrafe (va en `epigrafes/parte-5.md`): registro de un oficial, 1984: pedido, saber; lo que vio.
 
 ## Objetivo
-Agosto. Pedro cierra tres cuentas sin uniforme: con la Armada (rechaza los honores a cambio de declararse estresado y declara, sobre de 1997 incluido; el cuaderno de Dalldorf entra a la causa), con su padre (le cuenta la playa y la entrada de Rosa de las 2:14 le devuelve la hora del reloj de Tomás) y con su hija (le confiesa 1984 de espaldas al galpón de buzos y se da vuelta para señalarlo). Termina dándole a Malena sus notas de servicio para publicar.
+Agosto. Pedro cierra tres cuentas sin uniforme: con la Armada (declaró ante la comisión, sobre de 1997 incluido, y la Armada lo sanciona; no apela; el cuaderno de Dalldorf entra a la causa), con su padre (le cuenta la playa y la entrada de Rosa de las 2:14 le devuelve la hora del reloj de Tomás) y con su hija (le confiesa 1984 de espaldas al galpón de buzos y se da vuelta para señalarlo). Termina dándole a Malena sus notas de servicio para publicar.
 
 ## POV
-Pedro Freire, 65 años, retirado, dos semanas después de la angioplastia. Agosto de 2026.
+Pedro Freire, 64 años (cumple 65 en septiembre), retirado, dos semanas después de la angioplastia. Agosto de 2026.
 
 ## Ubicación y fecha
-- **Buenos Aires, martes 4 de agosto**: una oficina de la Armada (sin nombre de edificio ni de persona real) y, a la tarde, una sala de comisión del Congreso. Hace de **obstáculo**: el lenguaje del formulario.
+- **El departamento de Pedro frente al puerto, Mar del Plata, viernes 7 de agosto**: la mesa de la cocina, el sobre con membrete. La comisión del Congreso (Buenos Aires, martes 4) solo en recuerdo. Detalles de §7.1 distintos de cap-38 (que usa la ventana de la guardia de cuatro): la mesa, el placard con el uniforme. Hace de **obstáculo**: el lenguaje de la resolución.
 - **Residencia Los Tilos, Mar del Plata, domingo 9 de agosto**. Detalles de `lugares.md` §7.3: el radiador que golpetea; la tele prendida sin volumen; la silla de Javier corrida para ver la puerta. Hace de **archivo y de reloj** (el cuaderno de Rosa).
 - **El Juzgado Federal de Mar del Plata y el puerto, jueves 13 de agosto**. La declaración ante la jueza por videoconferencia (dossier); el pasillo; después, el puerto. Detalles de §7.1: los lobos marinos en la banquina; el olor a harina de pescado con viento del sur; la escollera. Hace de **espejo**: la Armada que lo sanciona y la Armada que lo saluda.
 - **El alambrado de la Base Naval Mar del Plata, desde afuera, sábado 29 de agosto**. Detalles de §7.2: el muro y la guardia de la entrada; los carteles del centenario; el galpón de buzos visto de lejos, que Pedro no mira. Límite: el galpón nunca por dentro; ningún nombre, rostro ni testimonio real (`personajes.md` §6). Hace de **altar al revés**: el lugar donde no se dio vuelta.
@@ -17,19 +17,19 @@ Pedro Freire, 65 años, retirado, dos semanas después de la angioplastia. Agost
 Clima: invierno húmedo de Mar del Plata, niebla al alba; sol de 07:50 a 18:10 aproximadamente a mediados de agosto (dossier); el 7 y 8 de agosto, temporal en la cordillera (HECHO, `patagonia-hoy.md`), que en Mar del Plata es solo una noticia en la tele.
 
 ## Extensión objetivo
-**Extensión objetivo**: 5.000 palabras
-- Escena 1, el formulario y la comisión (Buenos Aires): 1.200.
+**Extensión objetivo**: 4.200 palabras
+- Escena 1, la resolución (Mar del Plata, con la comisión en recuerdo): 400.
 - Escena 2, la hora de Rosa (Los Tilos): 1.400.
 - Escena 3, el pasillo y el puerto (Mar del Plata): 1.200.
 - Escena 4, el alambrado: 1.200.
 
 ## Escenas
 
-### Escena 1 — El formulario y la comisión
-- **Objetivo de Pedro:** declarar entero ante una comisión del Congreso sin que la Armada lo convierta antes en un enfermo.
-- **Conflicto:** en una oficina de la Armada, un abogado de la institución le pone delante un texto ya escrito: que "actuó bajo un cuadro de estrés agudo" y que sus declaraciones "deben valorarse en ese contexto"; a cambio, conserva los honores de retiro y el derecho a vestir el uniforme. Es el parte del periscopio de su padre (cap-00, cap-18), con otra fecha.
-- **Resultado:** no, y además. No firma. A la tarde declara ante la comisión, incluido el sobre de 1997 que él mismo llevó al Centro Atómico. La Armada lo sanciona: pierde los honores y el uniforme (mecanismo: dossier).
-- **La decisión:** no firmar y contar el sobre en público. Costo: el uniforme que su padre se puso para ser argentino de verdad; la imagen del oficial obediente que le dio de comer a tres generaciones. Pregunta moral: la lealtad a la institución como silencio o como verdad dicha contra ella.
+### Escena 1 — La resolución
+- **Objetivo de Pedro:** leer entera la consecuencia de lo que dijo el martes ante la comisión del Congreso.
+- **Conflicto:** la Armada no ofrece nada: notifica. La resolución, en fragmentos, lo sanciona por "declaraciones públicas" ante la comisión (donde contó el sobre de 1997 que él mismo llevó al Centro Atómico, con Malena en la fila de prensa) y le retira los honores de retiro y el derecho a vestir el uniforme (mecanismo: dossier). El texto dice lo que él dijo con las palabras de otro; es el parte del periscopio de su padre (cap-00, cap-18), con otra fecha.
+- **Resultado:** no. No hay a quién contestarle.
+- **La decisión:** no apelar. Costo: el uniforme que su padre se puso para ser argentino de verdad, colgado en el placard sin derecho a usarlo; la imagen del oficial obediente que le dio de comer a tres generaciones. Pregunta moral: la lealtad a la institución como silencio o como verdad dicha contra ella.
 
 ### Escena 2 — La hora de Rosa
 - **Objetivo de Pedro:** contarle a su padre todo lo que pasó en la playa, aunque no lo entienda.
@@ -40,7 +40,7 @@ Clima: invierno húmedo de Mar del Plata, niebla al alba; sol de 07:50 a 18:10 a
 ### Escena 3 — El pasillo y el puerto
 - **Objetivo de Pedro:** entregar el cuaderno de Dalldorf a la causa con su declaración ante la jueza.
 - **Conflicto:** en el pasillo del Juzgado Federal de Mar del Plata, antes de la videoconferencia con la jueza, Valeria pasa con dos policías federales y cajas del Archivo Especial 45; ella lleva en las manos una caja de plomo chica (H-9). Después traen a Olaciregui, custodiado, para declarar a continuación. Olaciregui lo mira; Pedro espera la amenaza de 1984, que ya no sirve: Pedro la dijo en la playa sin decirla (el parte).
-- **Resultado:** sí, pero. Declara y entrega el cuaderno cosido; queda en el expediente con número. Olaciregui, después, calla ante la jueza (Valeria se lo dice en la vereda: "No dijo nada"). En el puerto, tres oficiales jóvenes que lo reconocen le hacen la venia contra órdenes. En el bar de la escollera, en la tele, Iriarte dice que siempre supo que había algo; y en el teléfono, Malena publicó los testimonios de la playa.
+- **Resultado:** sí, pero. Amplía la declaración breve que le tomaron en cardiología en julio y entrega las hojas cuadriculadas de Dalldorf, sueltas, envueltas todavía en el repasador de Rosa; quedan en el expediente con número. Olaciregui, después, calla ante la jueza (Valeria se lo dice en la vereda: "No dijo nada"). En el puerto, tres oficiales jóvenes que lo reconocen le hacen la venia contra órdenes. En el bar de la escollera, en la tele, Iriarte dice que siempre supo que había algo; y en el teléfono, Malena publicó los testimonios de la playa.
 - **La decisión:** entregar el cuaderno de su padre al expediente. Costo: la desobediencia de Javier en 1945 se vuelve prueba pública; su padre deja de ser solo suyo. Pregunta moral: el secreto de familia contra el testimonio.
 
 ### Escena 4 — El alambrado
@@ -50,13 +50,13 @@ Clima: invierno húmedo de Mar del Plata, niebla al alba; sol de 07:50 a 18:10 a
 - **La decisión:** darle a Malena sus notas de servicio para que las publique. Costo: lo que calló cuarenta y dos años, con su letra, en manos de su hija y de cualquiera. Pregunta moral: callar lo que uno vio, ahora sí, contra sí mismo.
 
 ## Beats
-1. **Apertura, en documento.** El texto que la Armada le pone delante, en fragmentos: "…bajo un cuadro de estrés agudo…", "…deben valorarse en ese contexto…", "…conservando los honores…". Pedro lo lee dos veces, con la mano en el bolsillo sobre el reloj de Tomás. Piensa en el parte de vigía de su padre, ya escrito, con la lapicera al lado. No firma.
-2. La sala de la comisión: Pedro declara con la voz de dar partes. Cuenta el sobre de 1997: el Centro Atómico, el doctor, el café que no tomó, la constancia que firmó. Malena en la fila de prensa, anotando, sin mirarlo.
+1. **Apertura, en documento.** La resolución, en fragmentos: "…habiendo formulado declaraciones públicas ante la Comisión…", "…se dispone el retiro de los honores…", "…y del derecho al uso del uniforme…". Pedro la lee dos veces en la mesa de la cocina, con la mano en el bolsillo sobre el reloj de Tomás. Piensa en el parte de vigía de su padre, escrito por otro.
+2. El martes, en dos líneas de recuerdo: la sala de la comisión, su voz de dar partes, el sobre de 1997 (el doctor, el café que no tomó, la constancia que firmó); Malena en la fila de prensa, anotando sin mirarlo. Pedro guarda la resolución en el placard, al lado del uniforme. No apela.
 3. Los Tilos, domingo 9: el caldo, la silla corrida hacia la puerta, Javier que se lleva la mano a la gorra que no tiene. Pedro le cuenta la playa, la rompiente, y que un señor se quedó en el agua sosteniendo.
 4. Rosa abre el cuaderno en la entrada del 23 de julio: birome verde, "2:14. Dijo: Ya lo están mirando todos. Que no tengan miedo." Pedro saca el reloj de Tomás del bolsillo. La misma hora. Nadie dice nada. El radiador golpetea.
 5. Javier: "¿Y el señor que se quedó?" Pedro: "Se quedó, papá." Javier dice la palabra con chasquidos, con la entonación con que llama a Rosa de noche. Rosa, por lo bajo: "Ya está con eso." Pedro le pide a Rosa que el cuaderno no salga de Los Tilos. "Esto es de él."
 6. El pasillo del Juzgado Federal de Mar del Plata: Valeria con dos federales y las cajas del archivo; en sus manos, una caja de plomo chica. Se miran; ella hace un gesto con la caja. Traen a Olaciregui custodiado. Se miran. Nadie habla.
-7. La videoconferencia: Pedro declara y entrega el cuaderno de Dalldorf, cosido todavía en las tapas del manual. Le ponen un número. En la vereda, Valeria: "No dijo nada. Ni el nombre."
+7. La videoconferencia: Pedro amplía su declaración y entrega las hojas cuadriculadas de Dalldorf, sueltas, envueltas todavía en el repasador de Rosa, con el manual descosido al lado. Les ponen un número. En la vereda, Valeria: "No dijo nada. Ni el nombre."
 8. El puerto: los lobos en la banquina, el olor a harina de pescado con viento del sur. Tres oficiales jóvenes en el muelle lo reconocen y le hacen la venia; él, sin gorra, contesta llevándose la mano a la frente, como su padre a los enfermeros. En el bar de la escollera, en la tele, Iriarte con su puntero láser: "Le digo más: yo siempre supe que había algo." En el teléfono, la nota de Malena con los testimonios de la playa.
 9. Sábado 29, antes del alambrado: Lucía llama. La jueza va a escuchar su pedido en septiembre. "Te van a decir que no." "Ya sé." Ninguno pregunta qué va a hacer el otro.
 10. El alambrado de la Base, desde afuera: el muro, la guardia, los carteles del centenario, y el galpón de buzos lejos, a la espalda de Pedro. Malena: "Te estoy grabando, eh." Pedro le cuenta 1984 sin adjetivos, de espaldas al galpón.
@@ -64,7 +64,7 @@ Clima: invierno húmedo de Mar del Plata, niebla al alba; sol de 07:50 a 18:10 a
 12. **Gancho.** Pedro saca del bolsillo de la campera un sobre con sus notas de servicio (las de 1984, 1990, 1996, 1997, 2016, 2019, 2021 y la del 12 de julio) y se lo da: "Publicalas." Ella lo agarra con las dos manos.
 
 ## Emoción
-- **Indignación fría** en el beat 1: el formulario carga el parte del periscopio (cap-00) y "Usted estaba de guardia" (cap-02, cap-18). Medio: el objeto cargado (la lapicera al lado, como en 1945) y la mano sobre el reloj de Tomás.
+- **Indignación fría** en los beats 1 y 2: la resolución carga el parte del periscopio (cap-00) y "Usted estaba de guardia" (cap-02, cap-18). Medio: el objeto cargado (el uniforme en el placard) y la mano sobre el reloj de Tomás.
 - **Escalofrío y consuelo** en los beats 4 y 5: la hora de Rosa y el reloj parado. Lo cargan cap-34 (Nadia le da el reloj) y cap-02 (Rosa anota con fecha y hora). Subtexto: Javier sabía algo esa noche y no sabe que lo sabía; Pedro tampoco sabe qué hacer con eso, y no lo dice. "¿Y el señor que se quedó?" es una pregunta de guardia: un viejo marinero pregunta por el relevo.
 - **Orgullo triste** en el beat 8: la venia de los oficiales jóvenes, contestada con la mano en la frente sin gorra (el gesto de Javier). Iriarte en la tele corta la solemnidad.
 - **Vergüenza y alivio** en los beats 10 y 11: la confesión de 1984. Lo cargan la nota "Sin novedad" (epígrafe de cap-18), la amenaza de cap-30 y el parte de cap-34. Medio: la omisión (el narrador no entra al galpón; la voz del hombre, sin descripción) y la acción desplazada (Malena apaga el teléfono).
@@ -86,7 +86,7 @@ Ninguna.
 
 ## Promesas que siembra
 - Ninguna nueva.
-- **Eco de P-003 y P-063**: el cuaderno de Dalldorf, cosido en el manual, entra a la causa con número.
+- **Eco de P-003 y P-063**: las hojas de Dalldorf, sueltas desde cap-24 y envueltas en el repasador de Rosa desde cap-25, entran a la causa con número.
 
 ## Promesas que paga
 - **P-018** El sobre de 1997: Pedro lo declara en público.
@@ -115,7 +115,7 @@ Ninguna revelación para el lector: lo de 1984 ya lo dijo Olaciregui en cap-30 (
 - **Las notas de servicio**: el lector las leyó como epígrafes de la Parte Tres sin saber de dónde salían; acá se sabe (P-050).
 
 ## Exposición
-- **NECESARIO 1.** La Armada le ofrece conservar los honores si firma que actuó bajo estrés; él no firma y la Armada lo sanciona. Vía: **documento en fragmentos** (el texto en la mesa), con la reacción de Pedro.
+- **NECESARIO 1.** Pedro declaró ante la comisión (el sobre de 1997) y la Armada lo sanciona: sin honores ni uniforme. Vía: **documento en fragmentos** (la resolución en la mesa), con la reacción de Pedro y dos líneas de recuerdo.
 - **NECESARIO 2.** El cuaderno de Dalldorf y el archivo de la Custodia (con H-9) entran a la causa; Olaciregui calla. Vía: **objeto** (la caja de plomo en manos de Valeria; el cuaderno con número) y una frase de Valeria en la vereda.
 - **NECESARIO 3.** La hora de Rosa: 2:14 del 23 de julio. Vía: **documento** (el cuaderno abierto) y **objeto** (el reloj de Tomás), sin una palabra de explicación.
 - TEXTURA: la venia de los oficiales; Iriarte; el temporal del 7 y 8 en la cordillera como noticia.
@@ -125,15 +125,15 @@ Ninguna revelación para el lector: lo de 1984 ya lo dijo Olaciregui en cap-30 (
 - Ninguna regla se usa con contacto en el capítulo.
 
 ## Apertura
-**En documento**: el texto que la Armada le pone delante, "…bajo un cuadro de estrés agudo…", en fragmentos. Contrapunto con el epígrafe (un oficial, 1984: pedido, saber; lo que vio): el registro del bautismo de Olaciregui, el hombre que vio a Zubiría matar y decidió llamarlo Patria, antes de un formulario que le pide a Pedro que llame estrés a lo que vio.
+**En documento**: la resolución de la Armada, "…habiendo formulado declaraciones públicas…", en fragmentos. Contrapunto con el epígrafe (un oficial, 1984: pedido, saber; lo que vio): el registro del bautismo de Olaciregui, el hombre que vio a Zubiría matar y decidió llamarlo Patria, antes de una resolución que castiga a Pedro por llamar por su nombre lo que vio.
 
 ## Gancho final
 **Decisión**: Pedro le da a Malena sus notas de servicio para publicar (P-050), el origen de los epígrafes de la Parte Tres. Pregunta abierta del capítulo (no es el gancho): qué va a hacer Lucía con el no de la jueza, y si él va a estar despierto para cuidarla. No repite el tipo de cap-35 (pregunta).
 
 ## Necesidades de investigación
-1. **Sanción administrativa a un capitán de navío retirado** por declaraciones públicas: qué mecanismo le quita honores y el derecho a vestir el uniforme (`personajes.md`, Pedro: NO VERIFICADO; lo fija este dossier).
+1. **Sanción administrativa a un capitán de navío retirado** por declaraciones públicas: qué mecanismo le quita honores y el derecho a vestir el uniforme, cómo se notifica y en cuántos días (`personajes.md`, Pedro: NO VERIFICADO; lo fija este dossier).
 2. **Comisión del Congreso**: qué comisión citaría a un oficial retirado por un hecho así, cómo se declara (público o reservado), si la prensa está en la sala. Sin nombres de legisladores reales.
-3. **Declaración por videoconferencia** desde el Juzgado Federal de Mar del Plata ante una jueza federal de otra jurisdicción (exhorto); cómo se incorpora un documento (el cuaderno) a la causa.
+3. **Ampliación de declaración por videoconferencia** desde el Juzgado Federal de Mar del Plata ante una jueza federal de otra jurisdicción (exhorto), después de una declaración breve tomada en el hospital en julio; cómo se incorpora un documento (las hojas) a la causa.
 4. **Secuestro de un archivo en la Base Naval Mar del Plata** por la justicia federal: quién lo ejecuta, cómo se embala, cómo se transporta una caja de plomo.
 5. **La Base Naval en agosto de 2026**: aspecto del alambrado desde la calle, desde dónde se ve el galpón de buzos (de lejos), los carteles del centenario.
 6. **Venia sin gorra**: si un oficial en actividad saluda a un retirado sancionado, qué gesto haría y qué se contesta sin cubrecabeza.

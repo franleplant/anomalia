@@ -6,7 +6,7 @@ Base: `escaleta/plan-general.md` §2 (cap-32) y §3 (EG-5, primer tiempo), `bibl
 La noche del 22 converge en la playa de la galería. El plan de Lucía funciona (con trescientas velas sentadas alrededor de la rampa, la barcaza no puede zarpar) hasta que Wade, a propósito, le corta a tiros el cable al malacate: el núcleo se desliza por la línea que Lucía dejó vacía y entra al agua hasta el borde del bajo. Pedro rompe la promesa que le hizo a su hija la noche anterior y repite el gesto de su padre en 1945: lo detiene con la mano desnuda, en el agua helada.
 
 ## POV
-Pedro Freire, 65 años, capitán de navío retirado, dos stents. Miércoles 22 de julio de 2026.
+Pedro Freire, 64 años (cumple 65 en septiembre), capitán de navío retirado, dos stents. Miércoles 22 de julio de 2026.
 
 ## Ubicación y fecha
 Miércoles 22 de julio de 2026, de las 19:15 a las 22:12. El Brazo Última Esperanza: primero el agua frente a la playa de la galería, en el bote del vecino; después la playa.
@@ -38,7 +38,7 @@ Miércoles 22 de julio de 2026, de las 19:15 a las 22:12. El Brazo Última Esper
 ### Escena 3 — El cable
 - **Objetivo de Pedro:** que nadie muera con los tiros, y después que el casco no se vaya a lo hondo.
 - **Conflicto:** a las 22:10 dos lanchas entran desde la caleta del Brazo; Hollis tira al malacate, a propósito, y al aire, no a la gente (la orden es de Caroline, en la segunda lancha). El cable se corta con el casco a medio subir; la rampa cede; el núcleo se desliza por la línea vacía que Lucía marcó, cruza el canto rodado y entra al agua hasta el labio del bajo, ladeado, resbalando. Si se va, queda a ciento y pico metros, donde llegan los vehículos de Wade.
-- **Resultado:** sí, pero. Pedro lo detiene con la mano desnuda en el borde, con el agua a la cintura. Rompió la promesa; tiene sesenta y cinco años, dos stents y el agua a cinco grados.
+- **Resultado:** sí, pero. Pedro lo detiene con la mano desnuda en el borde, con el agua a la cintura. Rompió la promesa; tiene sesenta y cuatro años, dos stents y el agua a cinco grados.
 - **La decisión:** romper la promesa a Malena y tocarlo. Costo: la palabra dada a su hija la noche anterior, delante de todos; el corazón; la ausencia que vendrá al soltar. Pregunta moral: la lealtad a la promesa (a los suyos) contra hacerse cargo de lo que vio. Es la decisión de su padre en 1945, y Pedro lo sabe en el cuerpo, no en palabras.
 
 ## Beats
@@ -48,12 +48,12 @@ Miércoles 22 de julio de 2026, de las 19:15 a las 22:12. El Brazo Última Esper
 4. Ibarra, con guantes de cuero, entra al túnel cargando tres cajones uno por uno. Tomás, sin levantar la vista del agua: "Tres." (P-026; eco de los tres cajones que contó en 1952.)
 5. Hacia las 21:00, arriba, en la huella, unos faros que bajaban se detienen y quedan cruzados; un bocinazo largo; después nada. Pedro: "Funes." Lucía no contesta.
 6. A las 21:45, en el borde del bosque, al costado de la playa, se encienden las velas: primero diez, después cien, después más de las que se pueden contar. Es la señal acordada (cap-31). Tomás arranca el motor.
-7. Desembarcan a las 21:50. Tomás se queda en el bote. Lucía baja a los peregrinos del bosque a la franja con Valeria, que les marca dónde sentarse. Se sientan alrededor del pie de la rampa, a los dos costados, con las velas, y dejan vacía una línea recta hasta el agua. Con gente en el labio la barcaza no puede levantar la rampa.
-8. Pedro camina hasta Olaciregui en la orilla. Olaciregui, sin mirarlo, a Ibarra: "Trescientos testigos de un cajón que se hunde no prueban nada. Una jueza con buzos frente a dos muertos y un casco, todo. Seguí." Pedro: "Con la rampa ocupada no se zarpa." Olaciregui lo mira por primera vez.
+7. Desembarcan a las 21:50. Tomás se queda en el bote. Lucía baja a los peregrinos del bosque a la franja con Valeria, que les marca dónde sentarse. Se sientan alrededor del pie de la rampa, a los dos costados, con las velas, y dejan vacía una línea recta hasta el agua. Con gente en el labio la barcaza no puede levantar la rampa. Al bajar, Pedro ve a Malena mirar el teléfono, "sin señal", y guardarlo para grabar: en el Brazo no hay a quién llamar.
+8. Pedro camina hasta Olaciregui en la orilla. Olaciregui, sin mirarlo, a Ibarra: "Trescientos testigos de un cajón que se hunde no prueban nada. Una jueza con buzos frente a dos muertos y un casco, todo. Seguí." Pedro: "Con la rampa ocupada no se zarpa." Olaciregui lo mira por primera vez. Pedro piensa, como marino, que ese hombre de pie en la orilla, a dos pasos de la rampa, es el seguro del plan de Lucía: nadie tira una ladera sobre su propio puesto de mando.
 9. A un paso de Olaciregui, un hombre de traje con un portafolios de cuero gastado limpia los anteojos. Pedro tarda en ubicarlo y lo ubica por la mano que en 1997 recibió el sobre y le ofreció café (P-018, eco). Kreimer lo reconoce también. Ninguno dice nada.
 10. Veinte minutos de nadie que cede. El malacate sube el casco de a palmos por la rampa. Las velas no se mueven. Malena graba desde el borde del bosque; Olaciregui la ve y le hace a Pedro, en voz baja, un comentario sobre lo bien que salió la chica. Pedro no contesta.
-11. 22:10. Dos lanchas entran desde la caleta; en la segunda, una mujer de guantes. Tiros: al aire, al malacate. Los contratados y los peregrinos se tiran al suelo. El cable se corta con un chasquido que Pedro conoce de cubierta. La rampa cede. El casco se desliza por la línea vacía, cruza el canto rodado y entra al agua hasta el labio del bajo, ladeado, resbalando hacia lo hondo.
-12. **Gancho.** 22:12. Pedro se mete en el lago hasta la cintura y pone la mano desnuda en el borde del casco. Se detiene. El agua alrededor de su mano se queda lisa como un vidrio (la segunda y última vez de esa imagen en el libro, después de cap-00). Sesenta y cinco años, dos stents, el agua a cinco grados.
+11. 22:10. Dos lanchas entran desde la caleta; en la segunda, una mujer de guantes. Tiros: al aire, al malacate. Los contratados y los peregrinos se tiran al suelo. Pedro lee la orden en la puntería: un muerto en un Parque Nacional extranjero, con una cámara filmando, es otra causa y otro país; un cable cortado es un accidente de obra. El cable se corta con un chasquido que Pedro conoce de cubierta. La rampa cede. El casco se desliza por la línea vacía, cruza el canto rodado y entra al agua hasta el labio del bajo, ladeado, resbalando hacia lo hondo.
+12. **Gancho.** 22:12. Pedro se mete en el lago hasta la cintura y pone la mano desnuda en el borde del casco. Se detiene. El agua alrededor de su mano se queda lisa como un vidrio (la segunda y última vez de esa imagen en el libro, después de cap-00). Sesenta y cuatro años, dos stents, el agua a cinco grados.
 
 ## Emoción
 - **Inquietud y pavor físico** en los beats 1 a 4: el contratado que cae y queda ausente carga lo que el lector sabe desde cap-06 y cap-22 (mirar cobra). El "Tres." de Tomás carga los tres cajones del prólogo. Medio: la percepción alterada (por los prismáticos, todo nítido y sin sonido).
@@ -75,16 +75,16 @@ Ninguno: es el primer tiempo del clímax, y lo rodean cap-31 (Nadia y Facundo co
 
 ## Escena grande
 **EG-5, primer tiempo: la rompiente** (`plan-general.md` §3; `final.md` §4, cap-32).
-- **Geografía.** La franja de canto rodado entre el agua y la ladera, angosta; a pocos metros de la orilla la costa cae a pique. Arriba, la boca de tierra reabierta, unas decenas de metros sobre el lago, con el túnel de 1952; de ella baja un camino de tablones y rodillos hasta la playa. La barcaza amarrada a la playa, con la rampa baja sobre el canto rodado y el malacate en cubierta. La senda llega por el costado: el borde del bosque desde donde esperan los peregrinos no está bajo la ladera. La piedra blanca de cuarzo, a seis pasos del borde del bajo, todavía no significa nada. Enfrente, a dos kilómetros por agua, la ceniza de la casa de Tomás y, al lado, la casa del vecino con la estación de Gastón.
+- **Geografía.** La franja de canto rodado entre el agua y la ladera, angosta; a pocos metros de la orilla la costa cae a pique. Arriba, la boca de tierra reabierta, unas decenas de metros sobre el lago, con el túnel de 1952; de ella baja un camino de tablones y rodillos hasta la playa. La barcaza amarrada a la playa, con la rampa baja sobre el canto rodado y el malacate en cubierta. La senda llega por el costado: el borde del bosque desde donde esperan los peregrinos no está bajo la ladera. La piedra blanca de cuarzo, a seis pasos del borde del bajo, todavía no significa nada. Enfrente, a unos dos kilómetros y medio por agua, la ceniza de la casa de Tomás y, al lado, la casa del vecino con la estación de Gastón.
 - **Quién está dónde y qué tiene.** En la orilla, junto al pie de la rampa: Olaciregui (guantes, abrigo largo), Kreimer (traje, portafolios con la retractación y una lapicera), tres custodios viejos armados. En el túnel: Ibarra, con las tres cargas del croquis. En la ladera y la playa: ocho contratados que creen hacer un "estudio geotécnico". En la barcaza: dos hombres en el malacate. En el bote del vecino: Tomás (timón, el reloj de su padre en el bolsillo), Lucía (planilla, cronómetro, el croquis), Pedro (prismáticos, la caja de pastillas). En el borde del bosque y después en la franja: unos trescientos peregrinos con velas, Ismael, Nadia con suero y mantas, Malena con el teléfono, Gastón, Facundo con termos y leña, Valeria, Dekker. En la huella, arriba: Funes y su columna, armados. En la caleta del Brazo: Caroline, Hollis y seis hombres en dos lanchas.
 - **Secuencia y escaladas.** (1) La bajada: los contratados con la cara vuelta, uno que cae ausente; Ibarra con los tres cajones. (2) La rampa ocupada: las velas bajan a la franja; Olaciregui ordena seguir izando delante de trescientos. (3) El corte del cable: Hollis tira al malacate a propósito; el casco se desliza por la línea vacía y entra al agua hasta el labio.
 - **Vuelco.** Pedro en el agua: el gesto de su padre, con la promesa rota.
 - **Regla del objeto en juego y su costo.** R15 (mirar cobra: el contratado; los cuatro minutos de Pedro); R5 y R19 (la quietud; la eslinga no lo sostiene, hace falta una mano que lo vea); costo de Pedro: 12 minutos sostenidos, 2 h 20 de ausencia al soltar (se paga en cap-33).
-- **Imagen que se lleva el lector.** La mano desnuda de un hombre de sesenta y cinco años en el borde de un casco negro, el agua a la cintura, y alrededor de la mano un palmo de agua lisa como un vidrio mientras la nieve cae en el resto del lago.
+- **Imagen que se lleva el lector.** La mano desnuda de un hombre de sesenta y cuatro años en el borde de un casco negro, el agua a la cintura, y alrededor de la mano un palmo de agua lisa como un vidrio mientras la nieve cae en el resto del lago.
 
 ## Promesas que siembra
 - Ninguna nueva. Todo el capítulo es progreso y pago.
-- **Progreso de P-026** (las tres cargas: Tomás las cuenta), **P-018** (Pedro reconoce a Kreimer por el sobre), **P-039** (Pedro hace guardia mirando a las personas), **P-040** (el sobresalto del regreso; la pastilla escondida).
+- **Progreso de P-503** (Pedro ve a Olaciregui de pie en la orilla y lo piensa como el seguro), **P-026** (las tres cargas: Tomás las cuenta), **P-018** (Pedro reconoce a Kreimer por el sobre), **P-039** (Pedro hace guardia mirando a las personas), **P-040** (el sobresalto del regreso; la pastilla escondida).
 
 ## Promesas que paga
 - **P-008** "Nicht ansehen", en su forma de 2026: los contratados cargan con la cara vuelta, uno cae ausente en la ladera.
@@ -113,9 +113,9 @@ El lector aprende que el ataque de Wade es un plan y no un error: cortar el cabl
 
 ## Exposición
 - **NECESARIO 1.** Por qué esa noche y por qué la Custodia sigue: la jueza llega a las diez con buzos; hundido, nadie prueba qué era; con la jueza frente a dos muertos y un casco, se prueba todo. Vía: **discusión** (Olaciregui a Ibarra, para que Pedro oiga; Pedro le contesta).
-- **NECESARIO 2.** Wade corta el cable a propósito para que el núcleo caiga donde ella lo alcanza. Vía: **hallazgo** (Pedro ve a qué tiran y quién viene en la segunda lancha) en una línea de pensamiento de navegante.
+- **NECESARIO 2.** Wade corta el cable a propósito para que el núcleo caiga donde ella lo alcanza, y no tira a la gente porque necesita que parezca un accidente de obra. Vía: **hallazgo** (Pedro ve a qué tiran y quién viene en la segunda lancha) en una línea de pensamiento de navegante.
 - **NECESARIO 3.** La costa cae a pique a pocos metros: si el casco pasa el labio, se va a lo hondo. Vía: **objeto** (el casco ladeado en el borde, el agua negra dos metros más allá) y la frase de Tomás de cap-31 que Pedro recuerda en el agua.
-- TEXTURA: los prismáticos de Pedro; el chicle de Hollis; el ruido del malacate que cambia.
+- TEXTURA: los prismáticos de Pedro; el chicle de Hollis; el ruido del malacate que cambia; el teléfono de Malena "sin señal" (por qué la noche es de ellos, `final.md` §2).
 
 ## Reglas del objeto en juego
 - **R15** (cerca del núcleo despierto, mirar cobra): el contratado que cae ausente; los cuatro minutos de Pedro con los prismáticos; Tomás que no mira la ladera. Ya probada en cap-21 y cap-22: aquí resuelve (los custodios cargan sin mirar).
@@ -129,12 +129,12 @@ El lector aprende que el ataque de Wade es un plan y no un error: cortar el cabl
 **En acción**: por los prismáticos de Pedro, un contratado que tira de una soga con la cara vuelta se cae de rodillas y queda inmóvil con los ojos abiertos; los demás le pasan por al lado sin mirarlo. Contrapunto con el epígrafe (Javier, 18 años, quietud, 4 h 11 min): el registro del padre que miró, antes de los hombres que no miran.
 
 ## Gancho final
-**Imagen, con el peligro adentro**: el agua lisa como un vidrio alrededor de la mano de Pedro, y él con sesenta y cinco años, dos stents y el agua a cinco grados. No repite el tipo de cap-31 (pregunta) ni lo repite cap-33 (peligro).
+**Imagen, con el peligro adentro**: el agua lisa como un vidrio alrededor de la mano de Pedro, y él con sesenta y cuatro años, dos stents y el agua a cinco grados. No repite el tipo de cap-31 (pregunta) ni lo repite cap-33 (peligro).
 
 ## Necesidades de investigación
 1. **Barcaza con rampa en el Nahuel Huapi**: qué embarcación de carga puede amarrar en una playa de canto rodado, qué malacate lleva, cuánto tarda en izar una tonelada por una rampa y qué pasa con la rampa si se corta el cable bajo carga.
 2. **Prismáticos de un marino retirado** de noche contra reflectores: qué se ve a trescientos metros con nieve fina.
 3. **Disparos a un cable de acero de malacate** desde una lancha en movimiento: si es verosímil cortarlo, o si alcanza con dañar el tambor o el freno (la ficha acepta cualquiera de las dos si el resultado es el mismo).
-4. **Agua a cinco grados hasta la cintura**: qué siente un hombre de sesenta y cinco años con dos stents en los primeros dos minutos (el reflejo de la respiración, el dolor en las piernas); el dossier de hipotermia de `final.md` §14, punto 2.
+4. **Agua a cinco grados hasta la cintura**: qué siente un hombre de sesenta y cuatro años con dos stents en los primeros dos minutos (el reflejo de la respiración, el dolor en las piernas); el dossier de hipotermia de `final.md` §14, punto 2.
 5. **Velas en la nieve con viento del noroeste**: qué velas llevaría una caravana (con vaso, faroles) para que se vean desde el agua.
 6. **Caleta del Brazo donde quedan botadas las lanchas de Hollis**: distancia a la playa de la galería; tiempo en lancha.
