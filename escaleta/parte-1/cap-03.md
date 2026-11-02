@@ -57,7 +57,7 @@ Reacción a la cena: Lucía llega al Centro de madrugada porque no durmió.
 1. **"Medilo en otro laboratorio."** Kreimer en la puerta de la oficina, la pantalla con las capas de costado, los anteojos que limpia. En el cuaderno, "no superficial", subrayado, que ella nunca subraya. Lucía asiente.
 2. **Dónde se corta.** Lupa, bisturí, el fragmento bajo la luz. Mide dos veces dónde va el filo; cambia de lugar una vez.
 3. **Cuánto se rompe.** Un tercio, con la inclusión adentro, en un tubo rotulado con su letra; el remito con su firma y la nota técnica de dos páginas que solo dice qué medir. Se queda con el resto.
-4. **El mate.** Miércoles a media mañana, la oficina de Gastón, el termo. "A la tarde bajo lo de la estación en la compartida, si el pibe de kelvin me deja la silla." "Se corre al oeste como los porteños en enero." Lucía se ríe (respiro). No le cuenta.
+4. **El mate.** Miércoles a media mañana, la oficina de Gastón, el termo. "A la tarde bajo lo de la estación en la compartida, si el pibe de kelvin me deja la silla." "Se corre al oeste como los porteños en enero." Lucía se ríe (respiro): ella en enero se metió en el lago hasta los tobillos en Melipal y salió a los diez segundos, con los pies mordidos (media línea de Gastón, que se acuerda: "y saliste corriendo"). No le cuenta.
 5. **La mesa puesta de más.** Jueves, la casa de Susana, la estufa, la mesa puesta para tres por costumbre. Susana termina las frases.
 6. **"Tu padre también."** La nota de *La Sonda* impresa sobre la mesa, el lote, "tu padre también empezó con unas muestras viejas". En la hoja, "A. Zubiría", "Informaciones Navales": Lucía deja el tenedor y apoya la jarra del agua sobre el nombre. Los cuadernos en el garaje.
 7. **"No estaba borracho las primeras noches."** Susana lo dice sirviendo. Lucía pregunta por la estufa.
@@ -87,7 +87,7 @@ No tiene.
 
 ## Promesas que siembra
 - **P-002** Alguien está mirando a Lucía: la sesión del miércoles 22, 03:12, con su usuario, y el cráter que dejó en la inclusión (beats 9 y 10).
-- **P-104** `PISTA:` el cráter de las 03:12: un pozo cuadrado de perfil en profundidad en un punto de la inclusión que ella no midió, medido con la escala (beat 10). Pago: cap-25, en la cuenta en voz alta («me hiciste un pozo en la inclusión para verla vos»; pedido 39).
+- **P-104** `PISTA:` el cráter de las 03:12: un pozo cuadrado de perfil en profundidad en un punto de la inclusión que ella no midió, medido con la escala (beat 10). Pago: cap-25, en la cuenta en voz alta, dicha a Pedro, en tercera persona: "y el pozo en la inclusión: quería verla por dentro, él".
 - **P-013** Raúl no estaba borracho las primeras noches: dicho por Susana sirviendo (beat 7).
 - **P-014** "Lo que no se mide dos veces no existe" (segunda siembra): Kreimer manda medir otra vez, y Lucía obedece la frase que cree suya (beat 1).
 - **P-034** La fuerza depende de la Anomalía: "se corre al oeste como los porteños en enero"; "ya nos tiene medio adentro" (beat 4).

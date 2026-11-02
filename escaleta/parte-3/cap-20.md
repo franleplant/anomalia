@@ -86,6 +86,7 @@ Ninguna.
 - Ninguna nueva. Progreso de **P-022** (MARINO, oficial naval sin nombre), **P-051** (Valeria duda y avisa), **P-053** (Caroline y "my grandfather"; el pacto), **P-050** (socios; "pa"), **P-019** (Malena recibe la lista de bautismos que va a cruzar en cap-27), **P-039** (epígrafe de 2016: la primera guardia de cuatro), **P-018** (Malena tiene el índice de 1997 y no lo lee todavía).
 
 ## Promesas que paga
+- **P-107** La Custodia lee el teléfono de Pedro: Pedro lo apaga y lo deja en la mesa de Malena, «Me siguen.» (beat 3). Eco de la siembra de cap-10: el «¿La tiene encima?» que la Custodia leyó antes de que Ibarra fuera al bolsillo de Lucía.
 - **P-084** De dónde sacó Malena el dato del lote Huemul: en la vereda del hotel le cuenta que se lo pasó su padrino en abril, "por si te sirve para lo de la Base" (beat 4; eco de "de prensa del Centro", cap-04, y de "una fuente", cap-11).
 
 El resto es progreso y alianzas. (MARINO como Zubiría y la cortina se pagan en cap-26 y cap-30.)

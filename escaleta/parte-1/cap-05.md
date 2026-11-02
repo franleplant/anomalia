@@ -100,7 +100,7 @@ No tiene.
 
 ## Promesas que siembra
 - **P-015** Kreimer es el topo (siembra de cap-05): el borrador "enviado a: O. Kreimer", la contraseña que no cambia y los cinco datos sin sumar (beats 2 y 9).
-- **P-096** La figura 3 del portal con el pie "tres corridas; 15/4, 22:41", que solo tenía el PDF corregido en la oficina y mandado a Kreimer; el archivo de la pantalla de la sala tenía el pie viejo (beats 2 y 3). Pago: cap-25 ("El pie de la figura lo corregí en el PDF que te mandé a vos") y cap-26.
+- **P-096** La figura 3 del portal con el pie "tres corridas; 15/4, 22:41", que solo tenía el PDF corregido en la oficina y mandado a Kreimer; el archivo de la pantalla de la sala tenía el pie viejo (beats 2 y 3). Pago: cap-25 ("El pie lo corregí en el PDF que le mandé a él. Solo a él.", dicho a Pedro) y cap-26 ("Sabía que no eras vos").
 - **P-016** Lucía sabe quién filtró y acusa a otro (pista falsa): el estudiante vio a Gastón con el borrador en la pantalla el miércoles 29 hacia las 15:20; el borrador estaba abierto porque lo dejó ella (beats 2, 7 y 10). Pago: cap-25 ("Le eché la culpa a Gastón") y cap-26 ("Sabía que no eras vos").
 - **P-042** La declaración de 2003 (siembra de cap-05): Lucía ve venir el destino de su padre en "la hija del borracho del 97" (beat 6).
 - **P-044** La piedra de Ismael viene de Huemul: "mi piedra de Huemul", tocada con dos dedos (beat 8).

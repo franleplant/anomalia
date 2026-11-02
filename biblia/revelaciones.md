@@ -290,6 +290,7 @@ Lo que cree el lector al empezar cap-24: la bitácora la tiene la Custodia, o es
 | la isla de piedra, la niebla, las dunas, las cadenas, "una galería de madera" y "una señora que canta" | cap-11 | todos piensan en Huemul; Lucía anota que dunas y niebla no cuadran | 3 | Huemul (PF-09) |
 | Vogel reconoce la bahía de la ausencia de un marinero: Lüderitzbucht; Lucía pone al lado "la isla de las dunas" de las fotocopias de Rosa | cap-26 | dentro de la bitácora, que el lector lee por Hanna | 2 | la isla era la infancia de Vogel: pista pagada |
 | un marinero oye "una canción de negros" en la ausencia y Vogel lo hace callar | epígrafe de cap-27 | frase personal de Dalldorf, sin escena | 2 | — |
+| al final de la ronda, cuando los demás ya volvieron, Lucía sola oye una voz de mujer que canta lejos, sin imagen, en una lengua que no reconoce; anota «al final, sola: una voz» | cap-19 | un renglón más en la planilla, dentro de la revelación de mitad; nadie de la ronda la menciona | 1 | un resto de la ronda; siembra de R9 (lo último le llega solo al foco) |
 | los dos lóbulos; el africano se ahonda más rápido | cap-10, cap-37 | la servilleta de Gastón; el dato en la caída | 2 | ciencia de fondo; el otro lado responde (PF-12) |
 | los testimonios de la playa publicados por Malena | cap-36 | fin de un arco, como prensa | 1 | — |
 | una peregrina joven del Umbral vuelve de su turno diciendo que vio "una señora que cantaba, en una casa con galería"; la vio de espaldas y no oyó ningún nombre | cap-33 | una voz entre sesenta; Lucía la oye y no la anota | 1 | — |

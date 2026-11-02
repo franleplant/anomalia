@@ -50,7 +50,7 @@ Lucía Etchart; mayo de 2026.
 
 ## Beats
 1. **Escena 1.** Golpes en la puerta del laboratorio; la orden; el comisario lee "manipulación de datos y material sensible". Lucía se cierra la campera.
-2. El perito barre las cajas del lote con el Geiger: fondo normal; anota. En el acta, las sesiones del 22 de abril a las 3:12 y del 8 de mayo a las 22:40, "muestra no inventariada". El comisario: "¿Y la muestra?" "Era de un particular. Se la devolví." No da el nombre; el comisario lo anota. Lucía lee la lista de cajas: H-41 no figura. Da vuelta la hoja.
+2. El perito corta la faja de la CNEA que las cajas del lote y la caja de S-114 tienen desde el jueves 30 de abril y las barre con el Geiger: fondo normal; anota. El lote pasa de precinto administrativo a depósito judicial (una línea: "pierde el lote" es esa escalada). En el acta, las sesiones del 22 de abril a las 3:12 y del 8 de mayo a las 22:40, "muestra no inventariada". El comisario: "¿Y la muestra?" "Era de un particular. Se la devolví." No da el nombre; el comisario lo anota. Lucía lee la lista de cajas: H-41 no figura. Da vuelta la hoja.
 3. Kreimer llega con facturas que nadie come; la "defiende" delante del comisario; nombra los fondos de la Fundación Pfister. Ella le agradece.
 4. La suspensión, por escrito: fijar domicilio, presentarse cuando la citen. En la tele del hall, Ismael: "la física que nos dio la razón". Dos colegas apagan la tele sin mirarla.
 5. **Escena 2.** La olla de Susana en el umbral, tibia. Lucía no llama. Un mensaje de Pedro desde la cabaña: «¿La tiene encima?»; ella contesta «Sí.» y nada más.

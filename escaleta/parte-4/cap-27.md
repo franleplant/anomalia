@@ -51,7 +51,7 @@ Hospital de Villa La Angostura, una habitación de dos camas con la otra vacía;
 8. Noche: Tomás saca el reloj de bolsillo de su padre (lo único que se salvó del incendio, porque lo tenía encima la noche de la galería) y lo pone en hora con el reloj de la pared, como todas las noches. No hace falta: está en hora. Se queda mirándolo.
 9. Viernes temprano: llama a Malena desde el teléfono de la enfermería. "Grabe una cosa más." Su padre no se ahogó. Lo dice en tres frases, sin el nombre de nadie más que el del visitante.
 10. Mediodía. Lucía y Pedro llegan juntos (los mandó llamar Tomás por Malena; Pedro con el bolso del viaje) y se paran en lados opuestos de la cama. No se hablan. Tomás les dice una sola cosa, mirando al techo: "Le dije que no." Pedro, sin preámbulo: "¿Cuánto aguanta un hombre de sesenta y cuatro con dos stents?" Lucía, sin mirarlo, saca la planilla: "Un kilo, un minuto, con la astilla: veinticinco minutos, en mayo. Haga la cuenta." Tomás los oye desde la cama. No pregunta nada.
-11. Se van. En la radio del pasillo, en un micro de efemérides, un locutor dice que un día como hoy, hace ochenta y un años, un submarino alemán se rindió en Mar del Plata. Tomás no le presta atención a la radio.
+11. Lucía sale primero. Pedro se queda un momento al pie de la cama y empieza a decirlo: que fue al Brazo, que por su teléfono supieron de la carta. Tomás no lo deja terminar: saca de abajo de la almohada el reloj de su padre, el único que se salvó, lo abre, lo mira y dice «Acá no atrasa.» Lo cierra. No explica (no lo sabe explicar); es lo único que tiene para decirle que eso ya estaba allá antes de Pedro. No lo absuelve del todo; tampoco lo deja seguir (P-106). Se van. En la radio del pasillo, en un micro de efemérides, un locutor dice que un día como hoy, hace ochenta y un años, un submarino alemán se rindió en Mar del Plata. Tomás no le presta atención a la radio.
 12. **Gancho (imagen).** Tomás mira el vaso de plástico de Olaciregui en la mesa de luz, con el té frío hasta la mitad y el saquito adentro.
 
 ## Emoción
@@ -86,6 +86,7 @@ Progreso:
 - **P-048** ("¿Se acuerda de algo, don Tomás?"): "La próxima vez no me voy" (el pago, "Me acuerdo de todo", es de cap-33).
 
 ## Promesas que paga
+- **P-106** (la culpa de Pedro por el fuego, cap-20 y cap-23): Pedro la empieza a decir al pie de la cama; Tomás contesta antes de que termine, con el reloj de su padre: «Acá no atrasa.» (beat 11).
 - **P-019** (el visitante anual de Tomás): las visitas cubrían la inspección de la galería y los bautismos; la silla frente a la ventana.
 - **P-017** (el muchacho del auto, releído): Tomás le dice a Malena, sin levantar la vista de la tableta, que el chofer de 1996 era su padre y que no bajó del auto; ahora sabe por qué lo traían (beat 3, una línea).
 - **P-082** (a Anselmo lo mató la Custodia; siembra en cap-00, al alba de la galería, y en cap-16, beat 7: «Mi padre se ahogó en el 53. Un día de lago quieto.»): «Su padre conocía el lago mejor que nadie»; Tomás entiende que un hombre que conoce el lago no se ahoga un día de lago quieto, y graba que su padre no se ahogó (beats 6 y 9).
@@ -97,7 +98,7 @@ Progreso:
 - **RV-10** (1984): el año 1984 en la lista de bautismos (vis. 1).
 
 ## Revelación
-El lector aprende que el té del primer domingo de mayo, durante setenta y tres años, cubría la inspección anual de la galería y los bautismos de los custodios, y que a Anselmo Yáñez lo mató la Custodia en 1953. Piezas de `biblia/historia-secreta.md` que el escritor lee: **HS-12**, solo el párrafo "Anselmo Yáñez"; **HS-13**, solo los párrafos "Las visitas de mayo" y "Quién visita". No lee nada de la galería que no esté en cap-00 y cap-22.
+El lector aprende que el té del primer domingo de mayo, durante setenta y tres años, cubría la inspección anual de la galería y los bautismos de los custodios (el peso del vuelco está acá), y confirma que a Anselmo Yáñez lo mató la Custodia en 1953: el lector lo sospecha desde cap-16 («Mi padre se ahogó en el 53. Un día de lago quieto.» contra el «Usted y el chico» de cap-00); es ironía dramática, y el capítulo la confirma en una línea, como prueba y no como sorpresa. Piezas de `biblia/historia-secreta.md` que el escritor lee: **HS-12**, solo el párrafo "Anselmo Yáñez"; **HS-13**, solo los párrafos "Las visitas de mayo" y "Quién visita". No lee nada de la galería que no esté en cap-00 y cap-22.
 
 ## Recordatorios
 - **Olaciregui** (en escena con diálogo por última vez en cap-18; visto de lejos por Pedro en el bar de cap-20; con Tomás, en cap-14): puntual, el regalo chico, los guantes que se saca para dar la mano y se vuelve a poner, el té y nunca café, la voz que baja.
@@ -106,7 +107,7 @@ El lector aprende que el té del primer domingo de mayo, durante setenta y tres 
 
 ## Exposición
 1. **NECESARIO:** las fechas de bautismo de la lista caen todas en primeros domingos de mayo; el visitante se sentaba de frente a la ladera. Vía: hallazgo (la lista en la tableta) y memoria en voz alta para la grabación.
-2. **NECESARIO:** a Anselmo lo mató la Custodia. Vía: conflicto (la frase de Olaciregui, que Tomás entiende sin que nadie la explique).
+2. **NECESARIO:** a Anselmo lo mató la Custodia (confirmación de lo que el lector ya sospecha desde cap-16, en una línea). Vía: conflicto (la frase de Olaciregui, que Tomás entiende sin que nadie la explique).
 3. **NECESARIO:** la regla de bolsillo: un kilo, un minuto, con la astilla, veinticinco minutos de ausencia (la cifra de mayo). Vía: discusión (la pregunta de Pedro y la respuesta de Lucía con la planilla).
 - TEXTURA: la neumonía; el feriado del 9 de julio en un hospital de pueblo; la radio de efemérides.
 
