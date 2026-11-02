@@ -1,12 +1,22 @@
-# Estado de la corrida
+# Estado
 
-- **Fase:** muestra para Fran (adelanto del piloto), con la Fase 0 empezada.
-- **Hecho:** plan general en borrador (`escaleta/plan-general.md`, `biblia/personajes.md`, `biblia/final.md`, ledger con 60 promesas), escrito antes de la investigación: se revisa en la Fase 1.
-- **En curso:** investigación de fondo de `u-boats`, `mar-del-plata-1945` y `anomalia-atlantico-sur` (los temas que pide la primera escena del prólogo).
-- **Sigue (muestra):**
-  1. Arquitecto → ficha `escaleta/prologo/cap-00.md` (las tres escenas; la muestra usa la 1: Caleta de los Loros, 6-7 de julio de 1945, Javier).
-  2. Investigador → `dossiers/cap-00.md`.
-  3. Escritor → dos variantes de voz de la escena 1 (culta y clara); revisores mecánicos; juez a ciegas en dos rondas.
-  4. Sobre la ganadora: panel, continuidad, guardián, hechos → revisión dirigida → juez → tipografía y corrector.
-  5. `informes/muestra.md` con unas 100 líneas y notas del proceso.
-- **Después:** resto de la Fase 0 (siete temas), Fase 1 completa.
+Generado por `herramientas/libro.py estado` el 2026-11-02 00:18. No se edita a mano: sale de los archivos.
+
+- **Última fase terminada:** investigacion
+- **Fases terminadas:** investigacion
+- **Fase siguiente:** diseno
+- **Capítulos cerrados:** 0 de 1 · **palabras:** 0
+- **Último cerrado en orden de lectura:** — · **primer abierto:** cap-00
+- **Cerrados con pendientes:** ninguno (ver `informes/pendientes.md`)
+- **Preguntas para Fran:** 799 (ver `informes/preguntas-para-fran.md`)
+
+## Últimas líneas de la bitácora
+
+- 2026-11-01 23:43 · FALLA investigacion: '.trabajo/consulta.py' no quedó igual al del script; relanzar
+- 2026-11-01 23:44 · FALLA investigacion: '.trabajo/consulta.py' no quedó igual al del script; relanzar
+- 2026-11-01 23:44 · inicio investigacion · estimación ~72 agentes
+- 2026-11-01 23:45 · FALLA investigacion: agent({schema}): subagent completed without calling StructuredOutput (after in-conversation nudge)
+- 2026-11-01 23:46 · inicio investigacion · estimación ~72 agentes
+- 2026-11-02 00:18 · fin investigacion · 54 agentes
+
+Cómo lanzar y reanudar una fase: ver `CLAUDE.md`. El detalle de cada paso: `workflow.md`.
