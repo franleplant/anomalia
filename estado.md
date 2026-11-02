@@ -1,11 +1,11 @@
 # Estado
 
-Generado por `herramientas/libro.py estado` el 2026-11-02 03:06. No se edita a mano: sale de los archivos.
+Generado por `herramientas/libro.py estado` el 2026-11-02 03:21. No se edita a mano: sale de los archivos.
 
 - **Última fase terminada:** investigacion
 - **Fases terminadas:** investigacion
 - **Fase siguiente:** diseno
-- **Capítulos cerrados:** 0 de 1 · **palabras:** 0
+- **Capítulos cerrados:** 0 de 40 · **palabras:** 0
 - **Último cerrado en orden de lectura:** — · **primer abierto:** cap-00
 - **Cerrados con pendientes:** ninguno (ver `informes/pendientes.md`)
 - **Preguntas para Fran:** 799 (ver `informes/preguntas-para-fran.md`)

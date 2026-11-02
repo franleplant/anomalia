@@ -176,8 +176,8 @@ La facción que el editor estructural vio enfriarse entre cap-06 y cap-13 y que 
 - **cap-10.** En la tele del hall del Centro, Ismael defiende a "la física que nos dio la razón" y Lucía pierde lo poco que le quedaba de reputación (decisión de esta capa: mantiene el hilo vivo en la Parte Dos).
 - **cap-15.** Ismael anuncia la vigilia del solsticio con un miembro que "cruzó el Umbral"; correo de Nadia por su hermano (P-055).
 - **cap-17.** Primera noche: Ismael foco; la madre de Julián; Funes con un arma en la mochila (P-036, P-054).
-- **cap-19.** La ronda del solsticio con Lucía de foco; Julián se va con la piedra; el cerro cerrado; la búsqueda; Funes toma la piedra; Caroline intenta comprarla (RV-02, P-030).
-- **cap-22.** Arranque: los bomberos encontraron a Julián el 24, en la cumbre, con la piedra en el puño (R11, R17).
+- **cap-19.** La ronda del solsticio con Lucía de foco; Julián se va con la piedra; el cerro cerrado; la búsqueda; Caroline intenta comprarla y Funes la echa (RV-02, P-030).
+- **cap-22.** Arranque: los bomberos encontraron a Julián el 24, en la cumbre, con la piedra en el puño; Funes se quedó con la piedra (R11, R17; P-054). Movido de cap-19 en la capa 7: cap-19 termina el 23, antes del hallazgo.
 - **cap-23.** Ismael anuncia la caravana del Descenso sin saber adónde (P-055).
 - **cap-28.** El testimonio de Tomás nombra el Brazo y la caravana sale de Córdoba.
 - **cap-30.** Gendarmería frena la caravana en la ruta por las armas de Funes.
