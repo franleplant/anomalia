@@ -1,116 +1,146 @@
 # Estructura: fichas de la Parte Dos, vuelta 2 (cap-08 a cap-15)
 
-Editor estructural. Objeto: `escaleta/parte-2/cap-08.md` a `cap-15.md` tal como quedaron después de `informes/respuesta-fichas-parte-2.md`, contrastadas con `decisiones/parte-2.md` (R-1 a R-18), `biblia/sistema.md` (R2, R5, R9, R16, R18; §6), `biblia/revelaciones.md` (RV-06, PF-01, PF-04), `biblia/facciones.md` §6.2 y `escaleta/parte-1/cap-06.md`. No repito lo que el arquitecto rechazó con motivo (la pick-up que se deja ver, la suspensión como falta, la fusión de las escenas de medición de cap-12). Casi todos los puntos de esta vuelta vienen de las correcciones de la vuelta 1, y dos de ellas salen de propuestas mías.
+Editor estructural. Objeto: `escaleta/parte-2/cap-08.md` a `cap-15.md` tal como quedaron después de `informes/respuesta-fichas-parte-2.md` (R-26 a R-32 en `decisiones/parte-2.md`), contrastadas con `biblia/sistema.md` (R2, R5, R14, R17; §6), `biblia/facciones.md` (§1, §6.2), `escaleta/plan-general.md` §3, `escaleta/parte-1/cap-05.md` y la corrección de EG-1 en `informes/respuesta-fichas-prologo-2.md`. No vuelvo sobre lo rechazado con motivo (la pick-up que se deja ver, la suspensión como falta, la fusión de las escenas de medición de cap-12, la variante (a) de la vereda) ni sobre lo corregido en la vuelta 1, salvo donde la corrección dejó un hueco nuevo.
 
 ---
 
 ## 1. Diagnóstico
 
 ### 1.1 Curva de tensión, hilos, bordes, extensión
-La curva no cambia: 08, 10 y 13 son los golpes, y 15 cierra ahora con una decisión de método. Aperturas: diálogo, documento, acción, imagen quieta, acción, documento, imagen quieta, acción (acción 3 de 8, 37 %). Cierres: revelación, peligro, decisión, peligro, dato, revelación, decisión, pregunta. Ningún tipo pasa del 40 % y no hay dos capítulos seguidos iguales. La suma da 41.500 palabras. Nada que pedir.
 
-### 1.2 Revelaciones y promesas
+| cap | 08 | 09 | 10 | 11 | 12 | 13 | 14 | 15 |
+|---|---|---|---|---|---|---|---|---|
+| tensión | 7 | 6 | 8 | 6 | 5 | 9 | 4 | 5 |
 
-**A. Cap-12 dice en voz alta la cortina de RV-06.** Al corregir MEDIA-7 (mía), la escena 3 sumó la caja medida con cinta, y la reflexión de la noche quedó así: «A la noche, en el hotel: la leyenda mira a un hombre; la única caja era falsa; nadie busca una caja.» (beat 11). El Resultado repite: «Lucía ve que toda la leyenda mira a un hombre y a una casa; la única caja que tiene es falsa, y nadie más busca una.» Seis días antes, en cap-11, el lector oyó «"Wer einen Mann sucht, sucht keine Kiste." Pedro lo pasa por el traductor del teléfono, como en abril: "Quien busca a un hombre no busca una caja."» `revelaciones.md` esconde esa frase en cap-11 con visibilidad 2 y con una lectura falsa: «Javier lo dice con la astilla en la mesa; todos piensan en Hitler». Cap-12 deshace ese escondite. La protagonista traduce la frase a su propia situación (un hombre que todos miran, una caja que nadie busca), y el lector atento arma "Hitler fue la cortina" en cap-12, catorce capítulos antes de cap-26. La respuesta del arquitecto lo buscó a propósito («hace eco de "Wer einen Mann sucht, sucht keine Kiste"»), pero no es un eco: es la misma frase dicha otra vez y con la lectura correcta. La grieta de PF-01 ya tiene lugar en cap-15 («Lucía mira cómo toda la cámara apunta a una casa»), y ahí no se cruza con ninguna caja. → ALTA-2.
+Los golpes siguen en 08, 10 y 13. La suma da 41.500 palabras.
 
-**B. PF-04: el resto no es «lo mismo»; crece, y ese es el dato justo.** Cap-13 hace decir a Lucía: «la cuenta dice 21; da 19 min 10 s. "El campo lo explica. Y sobra lo mismo que allá. Junto al mar."» Las cuentas de las fichas no dan eso con ninguna base:
-- Con el patrón exacto de cap-09 (25 min 40 s): Mar del Plata esperaba 25:40 / 1,33 ≈ 19:18 y midió 17:20, así que sobran unos 2 minutos. La caleta esperaba 25:40 / 1,16 ≈ 22:08 y midió 19:10, así que sobran unos 3.
-- Con el redondeo (25): sobran 1:28 en Mar del Plata y 2:23 en la caleta.
+Las aperturas declaradas son diálogo, documento, acción, imagen quieta, acción, documento, imagen quieta y acción. Ningún tipo pasa del 40 %. Pero cap-12 declara una apertura y los beats escriben otra. La Apertura pide «el péndulo que se balancea colgado de la campana del extractor», y el beat 1 empieza por «La cuenta en el margen de la planilla, con los números de Gastón y su 25: "MdP: 18,8".». Un escritor que sigue los beats abre en documento, y cap-13 abre en documento: quedan dos capítulos seguidos con la misma apertura. → BAJA-1.
 
-En los dos casos el resto crece cerca de un 50 % en seis días. Esto es lo que manda R16: entre el 21 y el 27 la astilla se usó dos veces (el cesio y el péndulo de Pedro). Las cifras de la ficha están bien y la frase que las lee está mal. Además, la ficha calcula con «unos 21», o sea con el 25 redondo, y cap-09 hizo de ese redondeo una escena: «Ella le pide que anote veinticinco; él anota 25 min 40 s. Discuten. Gana él: "En un parte no se redondea."» Ahí está la pista falsa justa que la vuelta 1 buscó. Lucía calcula con su 25 (el sesgo que el capítulo ya mostró), ve un resto parecido y le echa la culpa al mar. Con el 25:40 de Pedro, el resto crece con el tiempo y no con la costa. El lector que hace la cuenta puede verlo, y cap-19 lo desarma con la cifra que Pedro se negó a redondear. → MEDIA-1.
+### 1.2 Agencia: dos casualidades en la Parte
 
-### 1.3 Escenas y punto de vista
+Los giros grandes son estos:
+- RV-01 (cap-08): lo provoca Lucía.
+- El allanamiento (cap-10): lo provoca la sesión «muestra no inventariada» de cap-08.
+- Ibarra (cap-10): lo provoca el mensaje «¿La tiene encima?».
+- El robo de los cuadernos (cap-12): lo provoca la llamada a Susana.
+- La barranca (cap-13).
+- El gancho del Umbral (cap-15).
 
-**C. EG-2: el beat que ALTA-4 agregó no lo puede ver nadie.** El POV de cap-13 es «Pedro Freire; mayo de 2026. Lo que Lucía ve en su ausencia llega por lo que ella cuenta al volver, en fragmentos; lo que Pedro ve en la suya, por su instante adentro.» El beat 8 pone la razón de Hollis después de que los dos soltaron: «Afuera, cuando ya nadie sostiene, Hollis abre la puerta del acompañante para sacarle a Lucía lo que tiene en la mano; el auto cruje y se corre un palmo hacia el borde, con él agarrado a la puerta.» En ese momento Pedro y Lucía están ausentes, con los ojos abiertos y sin ver lo de afuera (R2, R7). El paso atrás de Hollis, su razón («no toca») y su partida («Se va sin luces, creyendo que los mató.») pasan sin testigo en un capítulo de un solo punto de vista. La ficha también pide como «imagen que se lleva el lector» «la pick-up que se aleja por la huella sin luces», que ningún personaje con POV puede ver. Y «sin luces» no significa nada a las 15:30, con el sol hasta las 17:55. El arquitecto movió el crujido a cuando nadie sostiene para salvar R5, y tenía razón. Pero al moverlo dejó fuera de página la respuesta a la pregunta que ALTA-4 abría (por qué Hollis no se lleva el paquete). La escena 4 deja las huellas (la puerta abierta, el palmo), y con eso el lector sabe que Hollis tocó la puerta, pero no por qué se fue. → ALTA-1.
+Dos de ellos se resuelven por suerte o llegan por suerte, y la regla permite uno. Los dos puntos que siguen tratan cada uno.
 
-**D. Cap-13, el vuelco: Lucía suelta en el peor momento sin un motivo en la ficha.** «Lucía, con la mano todavía en la astilla, deja de pedir quietud y pide ver: la noche de 1945, donde ocurrió. Suelta.» Con el auto colgado de una barranca de quince metros y Hollis a dos pasos, ella deja la quietud en manos de un cardíaco que acaba de poner la mano y cambia el pedido por una visión. Es el centro de EG-2 (`plan-general.md` §3) y no lo discuto. Lo que falta es por qué lo hace. La ficha tiene el motivo, pero no lo escribe: Lucía sabe por la planilla (cap-09, el 1 min 38 s) que la atención se le va a cortar sola, y que cuando se corte va a pagar horas de todos modos. Si va a pagar, quiere que sea por algo, y vino a eso. Sin esa línea, el escritor va a escribir a una física que arriesga dos vidas por curiosidad. → MEDIA-2.
+**A. EG-2: lo que salva el auto es una piedra que nadie puso.** En la barranca, cuando Pedro suelta, «Ya sin nadie que sostenga, el auto se asienta: cede un palmo hacia el borde y calza la rueda contra una piedra». Las Reglas lo confirman: «Cuando nadie sostiene, el auto vuelve a ser un auto (el palmo que cede al soltar Pedro).» Si la piedra no estuviera ahí, los dos caen ausentes quince metros. La escena grande de la Parte termina bien por el terreno, no por lo que hizo nadie.
 
-### 1.4 Lógica
+El prólogo tuvo el mismo problema y ya lo resolvió. En EG-1, «Zubiría manda a Montiel y a dos marineros a calzar el cajón con dos tablones y el hombro del lado de la tosca», y la respuesta lo justificó así: «Gana un acto competente del antagonista que da sentido a la orden.» Cap-13 se construye como espejo de la rompiente: la decisión de Pedro es «el gesto de su padre en la rompiente, hecho por otra persona». Le falta justo el gesto que en 1945 hizo que soltar fuera seguro.
 
-**E. Cap-15: Lucía arma su escondite por el teléfono que cree escuchado, y se lo dice al topo.** Desde cap-12 cree que la escuchan a ella: «con el teléfono de Pedro (el suyo, cree, es el que escuchan desde el allanamiento)». En cap-15 necesita «un lugar que la Custodia no conozca», y sin embargo «Gastón le abrió el galpón por teléfono sin preguntas». Al día siguiente, en el mirador, la decisión es «no aceptar la cabaña: se queda con Gastón». Si se lo dice a Kreimer, le entrega el escondite al único que el lector sabe que informa. El ahumadero es el refugio de las Partes Dos a Cuatro (`lugares.md` §2; cap-25 y cap-26 pasan ahí), y la ficha lo quema dos veces en su primer capítulo, sin que nadie cobre la consecuencia. → MEDIA-3.
+La piedra deja además abierta la pregunta que el lector va a hacerse: ¿por qué nadie calza la rueda mientras el auto está quieto? Pedro va al volante, del lado de la huella, y el auto está fijo respecto del suelo (R5). Puede bajar, poner piedras bajo la rueda trasera y volver.
 
-**F. R-11 alcanza para el robo, pero no da el dato de la vereda ni el de la muñeca.** La decisión de base (Valeria lee el teléfono de Pedro entero desde cap-04) es buena, y en dos lugares la ficha la usa sin decir de dónde sale el dato:
-- Cap-11: Pedro, por teléfono, «No dice dónde está ella ni que se queda en su casa». La ubicación del teléfono de Pedro dice dónde está Pedro, no que Lucía está arriba, en la cocina. `decisiones/parte-2.md` dice que R-11 «también da el dato de ALTA-2», pero en las fichas no hay ningún mensaje de Pedro que lo contenga. El único candidato es el que tuvo que mandarle a Malena para el lunes en la cocina con Lucía.
-- Cap-10: el acta dice que la muestra se devolvió «de un particular», y la Custodia sabe desde cap-09 que la astilla estaba con Pedro («lo que buscaban estaba en el bolsillo de Pedro»). Aun así, Ibarra va a buscarla al bolsillo de Lucía dos días después. Algo le dijo que la tiene ella.
+De ahí sale también el punto de motivación que quedó a medias. La nota de R-29 dice «lo que la deja soltar es lo que acaba de observar, no un cálculo de costo». Lo que Lucía observó prueba que el relevo funciona. No le dice por qué soltar en ese momento, con Hollis al lado del auto («Hollis, que ya estaba junto al auto»). Tampoco le dice por qué dejar el auto en manos de un cardíaco cuya atención, según su propia planilla, no va a durar: en cap-09 la de ella se cortó así, «A 1 min 38 s algo la distrae (el tic del cronómetro de su padre) y el péndulo sigue su arco desde donde estaba.». Lucía sabe que cuando se corte la última atención el auto vuelve a ser un auto. Soltar sin calzar es apostar dos vidas a una piedra que no conoce.
 
-Ninguno de los dos es un agujero si la ficha nombra el mensaje. → BAJA-1.
+Si Pedro calza la rueda mientras ella sostiene, las tres cosas se ordenan:
+- Lucía sostiene más tiempo, se acerca a su minuto y medio y la atención se le empieza a ir. Ese es el reloj de la escena y el porqué del momento.
+- Pedro vuelve y pone la mano.
+- Ella prueba el relevo, ve el auto calzado y quieto, y suelta para que el costo que va a pagar igual le compre lo que vino a buscar.
+- El palmo que cede termina contra la piedra que puso Pedro. → ALTA-2.
 
-**G. Cuatro días en Mar del Plata sin medir.** Cap-10 decide «ir a Mar del Plata, donde el campo es más hondo que acá, a medir si la astilla cuesta menos». Llegan el domingo 17, y el patrón se mide recién el jueves 21 (cap-12, escena 1). Una física que manejó mil quinientos kilómetros para un experimento no espera cuatro días sin motivo. → BAJA-2.
+**B. El gancho de la Parte le llega a Lucía en un correo, y lo que trae ella ya lo sabía.** Con la corrección de R-31, Lucía quiere llevar la astilla a Huemul y la isla se le cierra. Eso funciona. Pero el paso siguiente sigue llegando de afuera: «a las dos de la mañana, el teléfono: un correo de una desconocida». La ficha lo presenta como si fuera nuevo: «y la piedra de Ismael, que hasta ayer era folclore». Para Lucía no es nuevo. En cap-05, en la misma cocina y con el mismo Facundo, él «le muestra en el teléfono el video viral de Ismael Cejas, de Capilla del Monte, con su "piedra de Huemul"», y ella lo mira tres veces. Una física que el viernes 5 busca un pedazo de Huemul y no lo encuentra tiene en la memoria a un hombre que dice tener uno. Lo tiene desde hace un mes y en esa cocina. La ficha la deja sin pensar en él hasta que una desconocida le escribe esa misma noche. La frase del beat 12, «Lo que no pudo llevar a la isla está, en pedazo, a mil quinientos kilómetros, en las manos de un chico.», tendría que ser la conclusión de su propia búsqueda, no algo que le cae encima. → MEDIA-2.
 
-**H. Malena en Necochea.** «Malena llega de Mar del Plata con su carpeta» al museo de Iriarte y desarma cada dato. Nada en cap-11 ni en cap-12 dice quién la llamó ni por qué está ahí. Llega justo cuando la escena la necesita. → BAJA-3.
+### 1.3 Lógica: el teléfono de Lucía
 
-**I. Cap-13, «ahora».** La decisión de la escena 2 es «bajar ahora por la huella de la barranca hasta la playa exterior»; la escena 2 termina a las 13:00 y la barranca empieza a las 15:20. → BAJA-4.
+**C. El refugio de tres Partes depende de un teléfono del que las fichas no dicen nada.** La Custodia tiene «la capacidad de Valeria para rastrear teléfonos» (`facciones.md` §1) y la usa con Pedro hasta la ubicación: en cap-14, «por la ubicación del teléfono de Pedro (Valeria lo sigue desde cap-04), Pedro no estuvo nunca en el Brazo». Lucía es el blanco principal de la Custodia desde cap-03, y ella misma cree que la escuchan: «(el suyo, cree, es el que escuchan desde el allanamiento)» (cap-12). En cap-15 se esconde con cuidado («No avisa por su teléfono, que cree escuchado desde el allanamiento (cap-12)»), pero el teléfono sigue prendido en el ahumadero:
+- «Kreimer la cita por un mensaje desde un número que no es el suyo»;
+- «a las dos de la mañana, el teléfono: un correo de una desconocida».
 
-**J. Cap-14: Olaciregui pregunta lo que ya sabe.** Con R-11, la Custodia tiene la ubicación del teléfono de Pedro: sabe que el 31 de mayo Pedro estuvo en la caleta, en el hospital de San Antonio Oeste y en Mar del Plata, nunca en el Brazo. «si vino un marino retirado, un tal Freire, con una física del Centro Atómico» deja entonces de ser una pregunta: es una prueba del testigo, y Tomás la pasa a medias (miente sobre el extranjero de la panadería de cap-06, dice la verdad sobre Freire). El subtexto de la ficha («pregunta por Freire porque Pedro fue su chofer en 1996») sigue valiendo, pero un escritor que no sabe que Olaciregui conoce la respuesta va a escribir a un oficial que pregunta a ciegas. → BAJA-5.
+Hay dos salidas, y las dos traen consecuencias que hoy no están escritas:
+- Si la Custodia sigue el teléfono de Lucía, sabe del ahumadero desde el 3 de junio. Eso contradice el pedido 32 («Kreimer no sabe dónde se esconde Lucía (cap-15: "Tengo dónde")»), que apoya la cadena de la Parte Tres en el número de Facundo que llega el 5 por el teléfono de Pedro.
+- Si no lo sigue, la ironía de cap-12 (llama desde el teléfono vigilado para cuidarse del que no lo está) es buena, pero el lector de 2026 necesita una razón. Por qué Valeria tiene el de Pedro y no el de la mujer que la Custodia persigue desde abril.
 
-### 1.5 Agencia, tema, arcos
-Con ALTA-1 tal como propongo, la retirada de Hollis vuelve a tener causa en página, y esa causa la produce la quietud que Pedro sostiene. El resto no cambia respecto de la vuelta 1.
+Además, Lucía deja prendido en su escondite el teléfono que cree escuchado, y eso la hace descuidada en el único rasgo en que la ficha la quiere cuidadosa. → ALTA-1.
 
-### 1.6 Previsibilidad
+### 1.4 Revelaciones
 
-| giro | dónde se paga | cuándo lo adivina un lector atento | por qué |
-|---|---|---|---|
-| Hitler fue la cortina de una caja (RV-06) | cap-26 | cap-12 | ver A |
-| el resto es el uso, no el mar (PF-04) | cap-19 | cap-13 con MEDIA-1, para quien haga la cuenta | hoy, nunca: la ficha afirma una igualdad que sus números desmienten |
-| el té cubre la inspección (RV-07) | cap-27 | no antes | corregido |
-| Hanna Lewin | cap-26 | no antes | corregido |
+**D. Cap-12: el Resultado del museo dice lo que las Pistas prohíben.** El Resultado de la escena 3 es «La caja no es la caja y Hitler es humo». Las Pistas dicen «**PF-01** (Hitler): sostenida. Malena desarma datos, no la leyenda», y para el escritor «el cajón vuelve como objeto, nunca como conclusión». La grieta de PF-01 está reservada a cap-15. La vuelta 1 quitó del capítulo «la leyenda mira a un hombre», pero dejó en el Resultado una conclusión de Lucía sobre Hitler. Esa conclusión llega el día en que mide un cajón, seis días después de oír «Quien busca a un hombre no busca una caja.». El escritor lee el Resultado antes que las Pistas, y con esa línea Lucía saca la conclusión que cap-26 tiene que guardar. → MEDIA-1.
+
+### 1.5 Escenas y extensión
+
+**E. Cap-12: la escena que siembra el gancho tiene 800 palabras y la que lo cobra tiene 900.** En la escena 1 pasan muchas cosas: tres días de armar el patrón, la cuenta, Pedro que cuenta la vereda, la medición, la nota «¿el mar?» y la llamada a Susana con la llave del garaje en el bolsillo. Esa llamada es la primera pregunta por Raúl en veintitrés años y la causa del robo. Todo eso entra en «Escena 1 (la cuenta, la planilla y la llamada a Susana): 800.». La escena 4 tiene 900 palabras y la propia ficha dice que no trae «nada nuevo en la trama». La llamada del jueves es la siembra que hace justo el gancho de cap-12, y con 800 palabras repartidas en seis cosas el escritor la va a resolver en un párrafo. → BAJA-2.
+
+### 1.6 Repeticiones entre capítulos
+
+**F. La pregunta que no se hace, cinco veces en ocho capítulos.**
+- Cap-08: Lucía saluda a Kreimer y no lo llama.
+- Cap-10: «y vuelve a elegir no hacer la cuenta de Kreimer».
+- Cap-11: «Pedro calla delante del mentor como Lucía calla delante de Kreimer; los dos eligen no hacer la pregunta que tienen en la boca.».
+- Cap-13: «¿Quién es ese?» en lugar de Kreimer en la foto.
+- Cap-15: no pregunta cómo sabe Kreimer de «los de la Marina», y además con la carta «elige no ponerla al lado de la planilla, como elige no hacer la cuenta de Kreimer; el lector la ve elegir.».
+
+La progresión existe (el saludo automático, la hoja dada vuelta, el «Tengo dónde»), pero la estructura de escena es siempre la misma: el antagonista deja una pieza, el personaje la ve y elige no sumarla, y el narrador hace notar la elección. El arquitecto ya lo detectó en R-11 («otra escena de ceguera ante Kreimer, ya repetida cuatro veces»). En cap-15 hay dos en el mismo capítulo, y la de la carta está escrita con la fórmula de Kreimer. → BAJA-3.
 
 ---
 
 ## 2. Plan de revisión
 
-### ALTA
+**ALTA-1. Cap-12 (escena 1), cap-15 (escenas 1 a 4) y `decisiones/parte-2.md`: decidir qué pasa con el teléfono de Lucía. → arquitecto.**
+- **Qué cambiar.** Una fila de decisión con dos datos:
+  - por qué la Custodia sigue el teléfono de Pedro y no el de Lucía, o si lo sigue;
+  - qué hace Lucía con su teléfono cuando se esconde.
+- **La variante que recomiendo.** Valeria sigue el de Pedro porque el aviso de cap-04 lo marcó a él, y el de Lucía, en el que la Custodia no necesita meterse porque tiene a Kreimer, no lo sigue. Basta una línea en la nota para el escritor de cap-11 o cap-12.
+- **Además.** Lucía, que cree escuchado el suyo, lo deja apagado en Melipal el martes 2, cuando encuentra las dos vueltas de llave.
+- **Consecuencias en cap-15.** El mensaje de Kreimer le llega por correo o por Gastón, y el correo de Nadia lo lee en el teléfono de Facundo, el mismo que usa para el lanchero y para Pedro.
+- **Por qué.** El escondite de las Partes Dos a Cuatro y la cadena del pedido 32 dependen de que la Custodia no la ubique. Hoy el teléfono que ella cree vigilado está prendido en el ahumadero, y el lector que sabe que Valeria ubica teléfonos se hace la pregunta en la primera página.
+- **Qué cuesta.** Una fila de decisión y tres líneas en cap-15. Si la variante es la otra (la Custodia la ubica), cuesta reescribir el pedido 32 y explicar por qué la Custodia deja en paz el ahumadero.
 
-**ALTA-1. cap-13, escena 3 (EG-2): la razón de Hollis, dentro del punto de vista de Pedro.** `→ arquitecto` (EG-2, `plan-general.md` §3; `sistema.md` §6, fila "La caleta y el auto").
-- Beat 8: Hollis llega a la puerta durante el minuto y medio en que Pedro sostiene solo, despierto. Abre la puerta del acompañante y estira la mano hacia la astilla, debajo de las dos manos. Pedro lo ve: no puede soltar ni hablar (hablar mientras se sostiene es de cap-29, y cap-09 lo reserva: «Hablar no se prueba aquí (es de cap-29).»), y solo lo mira. Hollis ve tres cosas: un auto parado en un ángulo en el que no se sostiene, una mujer con los ojos abiertos que no parpadea y un viejo que lo mira sin moverse, con la mano sobre lo que él vino a buscar. Lee lo que un contratista lee: si se lleva eso, el auto se cae con los dos adentro, y eso deja de ser una revisión y pasa a ser un homicidio. Suelta la puerta, que queda abierta, da un paso atrás y se va. Pedro ve la pick-up irse por la huella. Recién después suelta.
-- Al soltar Pedro, ya sin nadie que sostenga, el auto se asienta y se corre el palmo hacia el borde, hasta la piedra. R5 se cumple igual que en la versión del arquitecto: lo aquietado no se mueve mientras alguien sostiene, y el palmo llega cuando nadie lo hace. La escena 4 recoge la puerta abierta y el palmo como hoy.
-- Sacar «sin luces» (son las 15:30) y «creyendo que los mató» (no lo puede saber nadie con POV). Lo que Hollis cree va al pedido 19, para que lo cuente él en la Parte Tres.
-- Variante si el arquitecto prefiere el crujido después de que sueltan: dejarlo fuera de página entero. La escena 4 lo muestra por sus huellas (la puerta abierta, el palmo, ninguna pick-up), Lucía pregunta en la planilla "¿por qué no se la llevó?", y la respuesta llega en la Parte Tres por boca de Hollis o de Caroline. En los dos casos se corrige la «imagen que se lleva el lector».
-- Por qué: hoy la escena grande tiene su momento decisivo en un lugar que ningún personaje con punto de vista puede ver. Cuesta: unas 60 palabras que se mueven dentro de la escena 3, sin cambiar la extensión. A cambio, la retirada de Hollis queda causada por la quietud que Pedro sostiene, y Pedro ve con sus ojos la victoria que se pagó.
+**ALTA-2. Cap-13, EG-2 (beats 6 a 8, Escena grande, Reglas): que el auto lo calce Pedro y que eso le dé a Lucía el porqué del momento. → arquitecto.**
+- **Qué cambiar.**
+  - El auto se detiene con la mano de Lucía. Pedro, del lado de la huella, baja, junta piedras y calza la rueda trasera bajo el auto quieto, con Hollis mirando a dos pasos.
+  - Mientras tanto Lucía sostiene y el cronómetro corre hacia su minuto y medio de cap-09. La atención empieza a irse y ella lo sabe.
+  - Pedro vuelve, pone la palma al lado de la de ella y pide lo mismo. Ella prueba el relevo como está escrito, ve el auto calzado y quieto, y suelta pidiendo 1945. La nota para el escritor dice las dos cosas: lo que observó (el relevo y la rueda calzada) y que la atención se le iba igual.
+  - Sigue lo de Hollis.
+  - Cuando Pedro suelta, el palmo termina contra las piedras que puso él.
+  - En las Reglas, el palmo deja de ser «el auto vuelve a ser un auto» por sí solo: es el auto contra el calce.
+- **Por qué.**
+  - La escena grande de la Parte termina bien por una piedra que estaba ahí, y es la segunda casualidad de la Parte.
+  - Lucía suelta con el antagonista al lado y sin razón para hacerlo en ese momento.
+  - EG-1 resolvió lo mismo con Zubiría y los tablones. Cap-13 es su espejo, y el gesto de calzar es oficio de marino («Como un barco fondeado», cap-12).
+- **Qué cuesta.**
+  - Unas 150 palabras en la escena 3.
+  - El sostén de Lucía pasa de unos segundos a uno o dos minutos. Su costo sube, pero sigue dentro de «ella 4 a 5 h» (`sistema.md` §6).
+  - La geometría tiene que dejar a Pedro bajar del lado de la huella con el auto quieto (ya lo permite: Hollis abre esa puerta).
+  - Un pedido para `sistema.md` §6 y `plan-general.md` §3.
 
-**ALTA-2. cap-12, escena 3: la caja medida sin la frase de la cortina.**
-- Beat 11 y Resultado: sacar «la única caja era falsa; nadie busca una caja» y «la leyenda mira a un hombre». Lucía mide el cajón, no es el que vio, y lo anota en la planilla como una medición fallida ("no es: 1,40 contra ~2 m; tablas, sin lona"). Lo que se lleva de Necochea es la pick-up y la patente, no una idea sobre la leyenda.
-- La grieta de PF-01 queda solo en cap-15, frente a la tele («toda la cámara apunta a una casa»), donde no hay ninguna caja al lado.
-- La decisión de la caleta sigue saliendo de la caja que no era: si en un museo no está lo que vio, va a buscarlo donde lo vio.
-- Por qué: con la frase de Javier traducida seis días antes, la reflexión de Lucía le da al lector la cortina de RV-06 en cap-12. Cuesta: nada. La escena pierde una frase, y cap-26 recupera el golpe de «Wer einen Mann sucht, sucht keine Kiste» leído en la bitácora.
+**MEDIA-1. Cap-12, escena 3 (Resultado): sacar «Hitler es humo».**
+- **Qué cambiar.** El Resultado queda solo con la caja que no es la caja y con la pick-up que los siguió mil quinientos kilómetros. Lo que Lucía se lleva es una medición fallida y una patente, como dice la línea siguiente.
+- **Por qué.** Con esa línea, Lucía saca una conclusión sobre la leyenda el día en que mide un cajón, y es justo la que las Pistas del mismo capítulo le prohíben al escritor.
+- **Qué cuesta.** Cuatro palabras.
 
-### MEDIA
+**MEDIA-2. Cap-15, escenas 3 y 4: que Lucía llegue a la piedra de Ismael antes que el correo.**
+- **Qué cambiar.** Elegir una de dos variantes.
+  - (a) Después del segundo lanchero, en la misma cocina de cap-05, Lucía le pide a Facundo el video de Ismael, el de la «piedra de Huemul», que miraron riéndose. Busca lo nuevo de Ismael y encuentra el anuncio de la vigilia con Julián. Les escribe a los contactos del Umbral. El correo de Nadia llega a las dos como respuesta a esa búsqueda, o porque Nadia vio el comentario de Lucía.
+  - (b) Se deja el correo como está, y la escena 3 cierra con Lucía buscando el video viejo de Ismael cuando se le cierra la isla. El correo llega cuando ella ya está mirando la piedra.
+- **Por qué.** Hoy el gancho de la Parte llega por azar a una protagonista que ya tenía la respuesta desde cap-05, en la misma cocina. Con la piedra de cap-13 son dos casualidades en una Parte. Con ALTA-2 y esta, no queda ninguna.
+- **Qué cuesta.** (a), unas 150 palabras en la escena 3 y un ajuste a la escena 4 (la primera línea de Nadia cambia), y gana un eco de cap-05 («vos, pelá», el video, la misma mesa). (b), dos líneas.
 
-**MEDIA-1. cap-12 y cap-13: el resto crece, y Lucía calcula con su 25.** `→ arquitecto` (pedido 23, PF-04 y `sistema.md` §6).
-- Cap-12, beat 1: Lucía hace la cuenta con 25 («MdP ≈ 19»), el número redondo que cap-09 le negó. Pedro, que cronometra, no dice nada.
-- Cap-13, beat 3: «la cuenta dice 21; da 19 min 10 s». Lucía ve un resto parecido ("sobra casi lo mismo que allá; junto al mar"). La frase de la ficha pasa de «lo mismo» a algo que ella cree y que los números no sostienen.
-- Pedido para cap-19: Pedro saca el 25 min 40 s de la planilla de la cabaña, y con esa cifra el resto de Mar del Plata es de 2 minutos, el de la caleta de 3 y el de Capilla todavía más. No es el mar: es el tiempo.
-- Por qué: hoy la ficha afirma una igualdad que sus propias cifras desmienten, y la pista falsa depende de que nadie haga la cuenta. Así, el error de Lucía sale de su propio sesgo, que el libro ya mostró, y la pista es justa. Cuesta: dos palabras por capítulo y una línea en cap-19. A cambio, cap-09 («En un parte no se redondea») recibe su pago.
+**BAJA-1. Cap-12, beat 1: abrir con el péndulo, como dice la Apertura.**
+- **Qué cambiar.** El beat 1 empieza en el péndulo que se balancea bajo la campana y la mano que se cierra, y la cuenta en el margen («MdP: 18,8») pasa a un flashback de una línea o al beat 2.
+- **Por qué.** Si el escritor sigue los beats, cap-12 y cap-13 abren los dos en documento.
+- **Qué cuesta.** Reordenar un beat.
 
-**MEDIA-2. cap-13, beat 7: una línea para el escritor sobre por qué Lucía cambia de pedido.** Sabe por la planilla que la atención se le va a cortar sola (cap-09), y que cuando se corte va a pagar horas de todos modos. Si va a pagar, que sea por la noche de 1945, que es lo que vino a buscar. El texto no lo dice: lo muestra su mano, que no tiembla, y el cronómetro en la otra. Por qué: hoy el vuelco de EG-2 parece una imprudencia. Cuesta: nada en página.
+**BAJA-2. Cap-12, Extensión: pasar 300 palabras de la escena 4 a la escena 1.**
+- **Qué cambiar.** Escena 1 con 1.100 palabras y escena 4 con 600. Las 300 van a la llamada a Susana.
+- **Por qué.** La llamada es la causa del gancho del capítulo y la primera pregunta por Raúl en veintitrés años. Hoy comparte 800 palabras con otras cinco cosas, mientras que la escena 4, por su propia ficha, no trae «nada nuevo en la trama».
+- **Qué cuesta.** Nada en el total.
 
-**MEDIA-3. cap-15, escenas 1 y 2: el escondite no pasa por su teléfono ni por Kreimer.**
-- Escena 1: Lucía llega al ahumadero sin avisar, o avisa desde el teléfono de Facundo. Coincide con lo que ella cree desde cap-12.
-- Escena 2: rechaza la cabaña sin decir dónde está ("Tengo dónde"). Kreimer no pregunta, y ese silencio de él es el segundo indicio de la escena para el lector.
-- Por qué: el refugio de tres Partes queda quemado en su primer capítulo por una protagonista que hace justo lo que ella misma evita en cap-12. Cuesta: una frase. Y el "no" a Kreimer gana un borde: es la primera vez que le oculta algo de frente.
-
-### BAJA
-
-**BAJA-1. cap-10 y cap-11: el mensaje que lee Valeria.** En los dos casos, el dato sale de un mensaje del teléfono de Pedro, y la ficha lo nombra para el escritor, sin página.
-- Cap-11: el mensaje del domingo a Malena para la cita del lunes: "Lucía se queda en casa".
-- Cap-10: el del jueves 14 a Lucía: "¿La tiene encima?" "Sí".
-- Así R-11 explica lo que `decisiones/parte-2.md` dice que explica.
-
-**BAJA-2. cap-11 o cap-12: por qué el patrón espera al jueves.** Una línea: el péndulo de un kilo y el soporte se arman con lo que se consigue en Mar del Plata, o Lucía mide el lunes y el martes y la medición del jueves es la primera limpia (la mesa ya no cojea). La llamada a Susana sigue siendo del jueves.
-
-**BAJA-3. cap-12, escena 3: por qué está Malena.** Una línea: Pedro le avisa que van al museo, o Malena prepara una nota sobre Iriarte para "lo de la Base".
-
-**BAJA-4. cap-13, escena 2: «ahora» pasa a "esta tarde, con la bajante".**
-
-**BAJA-5. cap-14, Emoción (subtexto): Olaciregui sabe que Freire no vino.** Para el escritor: Olaciregui pregunta lo que ya sabe para ver si Tomás miente; Tomás miente sobre el extranjero de la panadería y dice la verdad sobre Freire, y Olaciregui anota lo primero. Eso le da a la Custodia una razón para vigilar la casa, que la Parte Tres usa (pedido 21).
+**BAJA-3. Cap-15, escena 3 (Conflicto y Emoción): sacar la fórmula de Kreimer de la escena de la carta.**
+- **Qué cambiar.** La carta se aparta por su propio motivo (no dice Huemul; la fecha vieja; el desdén por las cartas de locos), sin «como elige no hacer la cuenta de Kreimer». Así la única pregunta no hecha del capítulo es la del mirador, que es el centro de la escena 2.
+- **Por qué.** Es la quinta escena de la Parte con la misma estructura, y la segunda dentro de cap-15.
+- **Qué cuesta.** Una frase.
 
 ---
 
 ## 3. Lecciones de oficio
 
-- **Un beat que agrega una razón tiene que pasar por los ojos de alguien.** En la barranca, la razón de Hollis existe solo si Pedro, despierto con la mano en la astilla, ve el paso atrás. En un capítulo de un solo POV, lo que pasa mientras todos están ausentes solo puede llegar a la página por sus huellas.
-- **Un eco repite la imagen, no la explicación.** «Quien busca a un hombre no busca una caja» vuelve bien como objeto (un cajón medido con cinta que no es el que ella vio), y vuelve mal como conclusión («nadie busca una caja»). Al lector le alcanza con la caja para recordar la frase. La explicación se guarda para cap-26.
-- **Una pista numérica justa tiene que soportar que el lector haga la cuenta.** Si la ficha da 25 min 40 s, 1,33, 17:20, 1,16 y 19:10, alguien va a dividir. El error del personaje tiene que estar en cómo lee esos números, no en los números. El mejor error es uno que el libro ya le mostró al personaje (el 25 redondo de cap-09).
-- **Una decisión de base se apoya en un hecho concreto.** "Valeria lee el teléfono de Pedro" explica tres cosas solo si cada una tiene detrás un mensaje que se pueda señalar. Una regla de vigilancia sin el mensaje que la alimenta es una casualidad con otro nombre.
+- **Una salvación tiene que tener autor.** Cuando el objeto deja de sostener, lo que queda en pie tiene que ser algo que un personaje puso ahí antes. La rompiente de cap-00 lo hace bien: Zubiría manda calzar el cajón y recién entonces dice «Suelte, marinero». El lector siente que soltar fue una decisión y no una apuesta.
+- **El porqué del momento sale del reloj que el libro ya mostró.** El 1 min 38 s de cap-09 es un dato que el lector tiene. Si una escena pide que alguien suelte en un instante preciso, el mejor motivo es ese reloj interno que se acaba, porque el lector lo reconoce sin que nadie lo explique.
+- **Lo que el personaje vio una vez sigue en su cabeza.** Si en cap-05 Lucía mira tres veces la «piedra de Huemul» de Ismael, en cap-15 es ella la que tiene que acordarse cuando la isla se cierra. Un recuerdo propio pesa más que un correo ajeno, y además da el eco de la cocina.
+- **La herramienta del secreto se usa con la misma lógica que el secreto.** Una protagonista que cree que la escuchan apaga el teléfono antes de esconderse. Cada uso de un teléfono en una ficha de persecución necesita saber quién lo sigue, aunque la página no lo diga.
 
 GRAVES: 2

@@ -94,6 +94,7 @@ No tiene.
 - **P-016** (progreso) Quién filtró: Gastón se ofende en serio; ella no lo absuelve.
 - **P-034** (progreso) La fuerza depende de la Anomalía: las servilletas y "la mitad".
 - **P-004** (progreso, visibilidad 1) La caja H-41: no figura en el acta; Lucía da vuelta la hoja.
+- **P-107** (siembra; PISTA, visibilidad 1) La Custodia lee el teléfono de Pedro: el mensaje «¿La tiene encima?» «Sí.» y, al otro día, Ibarra en el bolsillo de Lucía y no en el de Pedro. Progreso en cap-11, cap-12 y cap-15; pago en cap-20 («Me siguen.»).
 - **Sin ID** (siembra de H-13, la ley): el juez federal de Bariloche, la causa, el lote en depósito judicial.
 
 ## Promesas que paga

@@ -85,6 +85,7 @@ No tiene.
 - **P-050** (progreso) Malena y Pedro: "pa".
 - **P-056** (progreso) El cuaderno de Rosa como registro: las fotocopias.
 - **P-012** (progreso) Zubiría: "¿Quién te pasó lo de Zubiría?"
+- **P-107** (progreso) La Custodia lee el teléfono de Pedro: el mensaje del domingo a Malena («Sin cámara. Se queda unos días alguien en casa: Lucía, la del Centro.») y «Saludala a Lucía» tres días después. Pago en cap-20.
 - **P-081** (siembra; también cap-02) La cuota atrasada de Los Tilos; Pedro esquiva a la recepcionista. Olaciregui la paga ese martes sin decírselo (`facciones.md` §6.2); Pedro lo descubre en cap-18.
 
 ## Promesas que paga
@@ -97,7 +98,7 @@ Ninguna. (La entrada "Usted estaba de guardia" progresa; se paga en cap-13 y cap
 - **RV-02**, visibilidad 2: "Es schreibt mit" leído por Lucía con la hora; para ella, todavía "escribe con".
 - **RV-04**, nada: no hay ninguna pista del manual de señales en este capítulo (la caja está en el ropero de Javier desde cap-07 y en este capítulo nadie la abre). El fragmento "Lo quemé, mi capitán" no existe (`decisiones.md`).
 - **RV-05, el sobre**, visibilidad 1: Pedro da demasiados datos cuando no quiere decir algo.
-- **La vigilancia del teléfono de Pedro**, visibilidad 1: el mensaje del domingo a Malena («Sin cámara. Se queda unos días alguien en casa: Lucía, la del Centro.») y, tres días después, «Saludala a Lucía». Pedro lo lee como vigilancia del edificio; el lector puede unir las dos frases. No es pista falsa registrada: es la lectura de un personaje, que cap-20 corrige («Me siguen.»).
+- **La vigilancia del teléfono de Pedro (P-107)**, visibilidad 1: el mensaje del domingo a Malena («Sin cámara. Se queda unos días alguien en casa: Lucía, la del Centro.») y, tres días después, «Saludala a Lucía». Pedro lo lee como vigilancia del edificio; el lector puede unir las dos frases. No es pista falsa registrada: es la lectura de un personaje, que cap-20 corrige («Me siguen.»).
 
 ## Revelación
 El lector no aprende ninguna pieza de la historia secreta como tal: recibe dos frases y una isla que va a leer mal. Aprende que Olaciregui sabe dónde está Lucía en este momento: la Custodia vigila a Pedro. El escritor no lee ninguna pieza HS para este capítulo. Los memos que trae Malena son los ficticios de los epígrafes de la Parte Uno (los reales no nombran Bariloche ni Inalco): el escritor los cita en fragmentos y sin fechas que contradigan `epigrafes/parte-1.md`.
