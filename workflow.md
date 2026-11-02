@@ -121,7 +121,7 @@ El piloto fija la voz del libro antes de escribir 38 capítulos.
 4. El prólogo se escribe en la voz ganadora. Los dos capítulos pasan por el bucle completo de la Fase 5.
 5. Se arma `biblia/voz-ancla.md`: unas 1.500 palabras de los mejores pasajes del piloto. No cambia más. Pesa más que el capítulo anterior para el escritor. El pasaje de mayor puntaje se copia como "ancla de 8" en `biblia/rubrica.md`.
 6. Se siembran las primeras entradas de `biblia/lecciones.md`.
-7. **Puerta de Fran** (solo si `estado.md` dice `puerta-piloto: sí`): el informe `informes/02-piloto.md` le pide a Fran que lea los dos capítulos. Mientras tanto la corrida sigue con dossiers y fichas, pero no escribe prosa de la Parte Uno hasta que el informe tenga `OK` o notas de Fran.
+7. **Muestra para Fran**: `informes/muestra.md` con las cerca de 100 mejores líneas que produjo el piloto, tal cual salieron del bucle, con una nota corta de qué pasó en cada paso (variantes, veredictos del juez, puntajes). La corrida no espera: Fran la lee cuando quiera, y si deja notas en el archivo, se aplican a la guía y a las lecciones antes de seguir con la prosa siguiente.
 
 Commit.
 
