@@ -35,6 +35,8 @@ Nadie puede leer el libro entero de una vez. Cuando la tarea es el libro complet
 `informes/estructura-<diseno|plan|parte-N|libro>.md`:
 1. Diagnóstico por cada punto, con citas.
 2. **Plan de revisión**: cambios concretos, cada uno con capítulo, qué cambiar, por qué y prioridad (ALTA: el libro es peor sin esto; MEDIA; BAJA). Máximo 15 ALTA por Parte. Los cambios de trama se marcan `→ arquitecto`.
+3. Las lecciones de estructura que sirven para los capítulos que vienen (cómo abrir, cómo cerrar, cuánto respiro, cómo dosificar pistas), agregadas a `biblia/lecciones.md` en la sección **Estructura**, con el mismo formato positivo.
+
 No elogies: lo que funciona no se menciona.
 
 ## Respuesta final
