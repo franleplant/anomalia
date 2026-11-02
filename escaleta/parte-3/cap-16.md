@@ -1,0 +1,117 @@
+# cap-16 — El muchacho del auto
+
+Base: `escaleta/plan-general.md` (§1 Parte Tres, §2 cap-16, §4 epígrafes de la Parte Tres), `escaleta/hilos.md` (H-04, H-05, H-10), `escaleta/relaciones.md` (R-02, R-06, R-09), `biblia/lugares.md` §4 y §5, `biblia/personajes.md` (Pedro, Tomás). Decisiones de esta ficha: `decisiones/parte-3.md`. Epígrafe (fijo, 1996): «Acompañé al C.N. Olaciregui a tomar el té con un anciano en Villa La Angostura. No me dejaron entrar.» y el viejo que lo mira por la ventana; va en `epigrafes/parte-3.md`.
+
+## Objetivo
+Pedro encuentra al que escribió la carta que Lucía no contestó y descubre que ya estuvo en esa puerta en 1996, sentado en el auto del visitante: fue parte del rito sin saberlo. Tomás le cuenta 1952 a medias y le cierra el camino: la física tiene que venir sola. Pedro elige callarle a Lucía lo que vio, y con eso arma, sin quererlo, el viaje solitario de ella en cap-21.
+
+## POV
+Pedro Freire, 65 años, capitán de navío retirado. Junio de 2026.
+
+## Ubicación y fecha
+- **Domingo 7 de junio.** Llega a Villa La Angostura por la ruta del lago, en un auto alquilado en Bariloche. Hotel chico de El Cruce, cerrado a medias (temporada baja). Desde el hotel llama a Rosa para decirle que este domingo no va: el primero que falta desde que Javier entró a Los Tilos.
+- **Lunes 8.** La huella de ripio desde la ruta 231 hasta el puesto de la vieja estancia Dörr, sobre el Brazo Última Esperanza; la casa de alerce de Tomás, el muelle de palos, la ladera enfrente. Primera nevada floja en los cerros; lluvia fina abajo.
+- **Martes 9.** Una playa de canto rodado del Brazo, a un kilómetro de la casa, del lado de la ruta; la costa de enfrente.
+- **Qué hace el lugar.** Espejo: Pedro reconoce la curva de la huella antes que la casa; el cuerpo se acuerda de haber esperado ahí. La ventana de la cocina, con la ladera a la vista, es el lugar desde donde Tomás lo miró en 1996 (el epígrafe). El Brazo hace de amenaza callada: la lancha de la Custodia está trabajando en la costa de enfrente y nadie del pueblo la mira. Detalles de `lugares.md`: coihues y ñires, la casa de alerce, relojes que atrasan, la loza buena, la Chola, el banco junto a la ventana, el colectivo internacional que pasa por la ruta.
+
+## Extensión objetivo
+**Extensión objetivo**: 5.000 palabras
+- Escena 1, la puerta: 1.800.
+- Escena 2, el té: 1.700.
+- Escena 3, la llamada y la sonda: 1.500.
+
+## Escenas
+
+### Escena 1 — La puerta (lunes 8, mañana)
+- **Objetivo de Pedro:** que el que escribió la carta lo reciba y le diga qué sabe.
+- **Conflicto:** Tomás lo reconoce antes de que Pedro hable y le cierra la puerta. Pedro no entiende por qué.
+- **Resultado:** no, y además: el portazo le devuelve un recuerdo que no buscaba (el auto, la huella, un viejo detrás de un vidrio).
+- **La decisión:** volver a golpear y decir la verdad entera de su lado: el nombre de su padre, el recibo, Zubiría. Es la primera vez que le cuenta el recibo a alguien que no es Lucía. Costo: entregarle a un desconocido el secreto de su padre sin saber de qué lado está. Pregunta moral: rompe el silencio de la familia para que otro rompa el suyo.
+
+### Escena 2 — El té (lunes 8, mediodía y tarde)
+- **Objetivo de Pedro:** saber dónde está "lo que usted busca" y qué tiene que ver con su padre.
+- **Conflicto:** Tomás cuenta de a pedazos, contesta preguntas con preguntas, tiene la gata en la falda cuando miente; en mitad de una frase se queda mirando el Brazo y se ausenta un minuto. No dice dónde.
+- **Resultado:** sí, pero: Tomás cuenta 1952 a medias (un cajón desde la isla, su padre lanchero, hombres de la Armada, dos alemanes, "a uno lo dejamos vivo") y lo despide: «Que venga la física. Sola.»
+- **La decisión:** no insistir con el dónde y aceptar la condición. Costo: se va sin la ubicación y con la orden de un viejo que le desconfía. Pregunta moral: respeta el silencio de otro, que es lo que él mismo pide para sí.
+
+### Escena 3 — La llamada y la sonda (martes 9). Escena de reacción.
+- **Objetivo de Pedro:** que Malena busque quién visitaba a un viejo del Brazo, sin contarle por qué él lo sabe.
+- **Conflicto:** Malena le pregunta qué hacía él en el 96. Pedro contesta con demasiados datos (el modelo del auto, la hora, el frío, que no se bajó): miente por exceso.
+- **Resultado:** no, y además: ella sospecha de nuevo; y, desde la costa, ve trabajar a la Custodia frente a la ladera.
+- **La decisión (cierra la escena de reacción):** escribe un mensaje a Lucía contándole todo (Tomás, la casa, el auto de 1996) y lo borra. Le manda solo: «Estoy en La Angostura. Después le cuento.» Costo: Lucía va a llegar a esa puerta sin saber lo que él sabe (cap-21), y él va a quedar como el que calló (cap-23). Pregunta moral: calla para no contar que fue el chofer; es la lealtad vieja a su propia imagen.
+
+## Beats
+1. **En el hotel de El Cruce** (domingo a la noche, breve): Pedro llama a Rosa; le dice que este domingo no va; Rosa le dice que Javier preguntó por "el cabo" y que le guarda el caldo. Pedro cuelga y cuenta las pastillas en voz baja.
+2. **La huella** (lunes): al doblar desde la ruta 231, la curva entre ñires le resulta conocida antes de entender por qué; frena donde la huella se abre frente a la casa, en el mismo lugar donde estacionó en 1996, sin saberlo. Golpea.
+3. Abre Tomás, con la Chola en brazos. Lo mira de arriba abajo: «Usted es el muchacho del auto.» Portazo. Pedro, en el escalón, mira hacia atrás: el lugar exacto del auto, la ventana de la cocina que da a la huella. Se acuerda de un viejo detrás de ese vidrio y de un capitán de navío que bajó con un paquete chico (P-017).
+4. Pedro vuelve a golpear. Habla a la puerta cerrada: Javier Freire, marinero, julio de 1945; un recibo firmado como testigo; un oficial de apellido Zubiría. Silencio. La puerta se abre.
+5. **El té.** Tomás pone la loza buena en la mesa: «Porque usted ya vino una vez.» (respiro). Un reloj de pared marca una hora que no es; Tomás lo corrige con la uña sin comentar (P-047). La Chola en la falda.
+6. Tomás pregunta más de lo que contesta: quién lo mandó, si el visitante sabe que vino, si la física existe "o es de la televisión". Pedro contesta sin adornos, salvo cuando le pregunta por qué en 1996 no bajó del auto: ahí da tres datos de más.
+7. Tomás cuenta 1952 a medias: la isla, la lancha de su padre, un cajón largo con flejes, dos alemanes, los de la Armada; "a uno lo dejamos vivo". No dice adónde fueron ni qué había en el cajón. Mirando por la ventana hacia la ladera, se queda quieto en mitad de una oración, un minuto, la taza a medio camino; vuelve y sigue la frase donde la había dejado (R15 sin explicar; P-060, vis. 1). Pedro lo lee como la edad (PF-07).
+8. Tomás lo despide en la puerta: que venga la física, sola; «a usted lo conocen». Pedro pregunta "¿quién?"; Tomás: «El que lo trajo.»
+9. **Martes.** Desde una playa de canto rodado del Brazo, Pedro llama a Malena: que busque quién visitaba a un viejo del Brazo Última Esperanza, un tal Yáñez, un primer domingo de mayo. Ella: «¿Y vos cómo sabés qué día venía?» y después: «¿Qué hacías vos en el 96?» Él contesta con el modelo del auto, la hora de salida, la temperatura. Malena se calla un segundo: «Pedro.» Cuelga sin despedirse (P-050).
+10. Pedro escribe el mensaje largo a Lucía; lo borra; manda tres líneas.
+11. **La sonda.** En la costa de enfrente, una lancha sin nombre fondeada casi contra la ladera, con mucho cabo para tan cerca de tierra; dos buzos bajan pegados a la piedra. Pedro, que fue navegante, lee lo que el lector no sabe leer: ahí la costa no tiene playa debajo del agua, cae a pique (P-065). Anota el rumbo y la hora en el dorso del ticket del hotel.
+
+## Emoción
+- **Beat 3:** vergüenza sin nombre. El lector sabe por el epígrafe lo que Pedro todavía está armando; lo carga el epígrafe de 1996 y cap-06 (el chofer que no bajó del auto). Medio: percepción alterada; Pedro ve el lugar del auto antes que la casa, y el escalón se vuelve enorme.
+- **Beat 7:** el lector reconoce el prólogo en la boca del viejo y siente lo que Tomás no dice (Brandt vivo detrás de la tierra). Medio: omisión; Tomás esquiva el dónde y la palabra "ayuda".
+- **Beat 10:** la culpa de callar, en Pedro, que es la falta que él le reprocha a la Armada. Medio: acción desplazada; escribe y borra, corrige una coma de un mensaje que va a borrar.
+- **Subtexto:** Tomás sabe que el que le golpea la puerta trabajó para el visitante; Pedro sabe que el viejo tiene miedo y no pregunta de qué. Ninguno nombra a Olaciregui en voz alta: el epígrafe ya lo hizo.
+
+## Respiro
+Tomás le sirve el té en la loza buena "porque usted ya vino una vez", y lo trata de usted también a la Chola cuando la baja de la mesa. Es de Tomás, y lo pone en escena antes de que la carta lo vuelva trágico.
+
+## Relaciones
+- **R-09, Pedro y Tomás:** empieza en persona en desconfianza; Tomás le cuenta a medias y lo usa de mensajero.
+- **R-02, Pedro y Malena:** ella sospecha de nuevo; la llamada con demasiados datos.
+- **R-06, Pedro y Olaciregui** (sin Olaciregui en escena): Pedro entiende que en 1996 fue parte del rito de su mentor.
+- **R-01, Lucía y Pedro** (a distancia): primer silencio de él hacia ella sobre algo que ella necesita saber. Silencio declarado de la relación (cap-16 a cap-18).
+
+## Escena grande
+Ninguna.
+
+## Promesas que siembra
+- **P-065** La costa del Brazo cae a pique: la lancha fondeada con mucho cabo casi contra la ladera, los buzos que bajan pegados a la piedra; Pedro lo anota en el ticket.
+- Progreso de **P-047** (el reloj de pared que Tomás corrige con la uña), **P-060** (el minuto quieto mirando la ladera, vis. 1), **P-019** (el visitante "una vez por año"; Tomás no dice el día: lo dice Pedro sin darse cuenta, ver beat 9), **P-024** ("a uno lo dejamos vivo"), **P-025** (Tomás sabe dónde y no lo dice), **P-050** (la llamada), **P-041** (el domingo que falta).
+
+## Promesas que paga
+- **P-017** El muchacho del auto: «Usted es el muchacho del auto.» paga la siembra de cap-06 (el chofer joven que no bajó) y la del epígrafe; se relee en cap-18 y cap-27.
+
+## Pistas
+- **RV-05** (el sobre): cuando miente, Pedro da más datos de los necesarios (vis. 1; beats 6 y 9).
+- **RV-07** (las visitas de mayo): Tomás dice "el visitante" y "una vez por año"; Pedro, en la llamada, dice "un primer domingo de mayo" porque lo sabe desde el auto de 1996 (vis. 2: el lector puede notar que Pedro sabe más de lo que cree).
+- **RV-03** (la galería): la lancha sin luces de cap-06 y los buzos de cap-14 vuelven de día, frente a la ladera (vis. 2).
+- **RV-02**: el minuto quieto de Tomás (vis. 1).
+- **PF-07** se sostiene: Pedro lee el minuto de Tomás como la edad, igual que leyó el suyo como el corazón.
+
+## Revelación
+Pedro descubre que en 1996 manejó el auto del visitante de mayo a esa casa: fue parte del rito sin saberlo (el lector lo sospechaba por cap-06 y lo sabe por el epígrafe; lo nuevo es que Pedro lo sabe y lo calla). Pieza de la historia secreta: HS-12, **parcial** (que en 1952 Tomás y su padre llevaron un cajón desde la isla con dos alemanes y hombres de la Armada, y que a uno lo dejaron vivo; no dónde, no el objeto, no el contacto de Tomás) y HS-13, **parcial** (que un oficial visita a Tomás una vez por año desde hace décadas; no qué cubre la visita).
+
+## Recordatorios
+- **Javier y Rosa** (última escena en cap-11; cap-13 por los ojos de Lucía): reactivados por la llamada del beat 1 (Rosa, el caldo guardado, "el cabo").
+- **Malena** (última en cap-12): la llamada del beat 9, con su "Pedro" de enojo.
+- **El recibo** (cap-04, cap-07): Pedro lo cita de memoria en la puerta.
+
+## Exposición
+- NECESARIO: Pedro estuvo en esa puerta en 1996, como chofer del visitante. Entra por hallazgo (la curva de la huella, la ventana) y por conflicto (el portazo).
+- NECESARIO: el viejo vio en 1952 algo que la Armada enterró con un hombre vivo, y sabe dónde, y no lo dice. Entra por conflicto (las preguntas con preguntas, la gata).
+- NECESARIO: la costa del Brazo cae a pique frente a la ladera. Entra por hallazgo de oficio (el cabo de la lancha, el ticket).
+- TEXTURA: El Cruce y La Villa; la ceniza de 2011 "como sal gruesa", que Tomás nombra cuando Pedro pregunta por el techo nuevo; el colectivo internacional por la ruta.
+
+## Reglas del objeto en juego
+- **R15**, sin explicar: Tomás pierde un minuto mirando la ladera; el núcleo está a dos kilómetros por agua. Pedro y el lector lo leen como la edad.
+- Ninguna regla resuelve nada en el capítulo. El objeto no está en escena.
+
+## Apertura
+En diálogo: la primera línea de prosa es «Usted es el muchacho del auto.» (`final.md` §0, borde de la Parte Tres). El escritor puede anteponer como máximo una oración de lugar (la puerta, la gata), pero el capítulo arranca en esa frase; los beats 1 y 2 entran después, en una vuelta atrás de pocas líneas desde el escalón. Hace eco directo del epígrafe ("No me dejaron entrar"): el viejo que en 1996 lo miró por la ventana es el que ahora no lo deja entrar.
+
+## Gancho final
+Imagen: desde la playa, la lancha sin nombre fondeada casi contra la ladera, los buzos que bajan pegados a la piedra, y Pedro anotando el rumbo en el dorso de un ticket. No repite el tipo del cierre de cap-15 (pregunta).
+
+## Necesidades de investigación
+1. **Vuelos y alquiler de autos** Mar del Plata–Bariloche a comienzos de junio de 2026 (o la ruta en auto) y tiempo de la ruta 40 y la 231 hasta el Brazo con lluvia.
+2. **Hoteles de El Cruce abiertos en temporada baja** (sin nombre real en la prosa).
+3. **Fondeo cerca de una costa a pique en el Nahuel Huapi**: cuánto cabo y qué maniobra haría una lancha chica para que bajen buzos pegados a la ladera; si una ecosonda portátil se vería desde la costa.
+4. **Clima de Villa La Angostura entre el 7 y el 9 de junio de 2026** (lluvia, cota de nieve).
+5. **Qué modelo de auto oficial** usaría un capitán de navío de inteligencia en 1996 para un viaje largo (para los datos de más del beat 9).

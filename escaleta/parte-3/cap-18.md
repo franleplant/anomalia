@@ -1,0 +1,134 @@
+# cap-18 — Archivo Especial 45
+
+Base: `escaleta/plan-general.md` (§1 Parte Tres, §2 cap-18), `biblia/facciones.md` §1 (la Custodia; la Base en venta, §1.6), `biblia/lugares.md` §7.2 y §7.3, `biblia/personajes.md` (Pedro, Valeria, Olaciregui, Javier), `biblia/revelaciones.md` (PF-14, RV-05, RV-10), `escaleta/relaciones.md` (R-02, R-03, R-06, R-12), `escaleta/hilos.md` (H-05, H-10). Decisiones: `decisiones/parte-3.md`. Epígrafe (fijo): «28.6.84. Guardia en puerta. Orden: vista al frente. Sin novedad.», sin decir qué puerta; va en `epigrafes/parte-3.md`.
+
+## Objetivo
+Pedro intenta sacar la verdad de su padre del archivo de la institución sin dejar de ser oficial, y la institución lo trata como trata a los testigos: lo encierra, lo libera con una palmada y lo declara inestable. Se lleva en el teléfono el procedimiento que va a matar a Tomás, su propio nombre en una lista y la prueba de lo que le hicieron firmar a su padre.
+
+## POV
+Pedro Freire, 65 años. Junio de 2026.
+
+## Ubicación y fecha
+- **Viernes 19 de junio.** Base Naval Mar del Plata: la guardia de la entrada, los carteles del centenario, la oficina de personal donde le niegan los legajos; el pabellón de archivo de ladrillo con las cajas a medio embalar (la Base "en venta" desde el 4, HECHO desmentido por Defensa). Un bar del puerto con el suboficial (R) Basualdo.
+- **Sábado 20, noche.** La Base de noche: la dársena de submarinos vacía, el cruce por el patio con el galpón de buzos a la izquierda, que Pedro no mira; el Archivo Especial 45: estanterías de metal, cajas de cartón numeradas, el sello "S.I.N.", un ventilador viejo.
+- **Sábado 20 a domingo 21.** Una celda de la Base. Domingo a media mañana, la puerta de la Base y el auto de Olaciregui.
+- **Domingo 21, tarde.** Residencia Los Tilos.
+- **Lunes 22 y martes 23.** El departamento frente al puerto; la ventana de la guardia de cuatro.
+- **Qué hace el lugar.** Amenaza y espejo: la casa que le dio el apellido a los Freire, hoy un inmueble que los diarios ponen en venta, lo encierra. El galpón de buzos, visto de afuera y sin mirarlo, es una omisión que el lector todavía no sabe leer. Viento del sur con olor a harina de pescado.
+
+## Extensión objetivo
+**Extensión objetivo**: 5.500 palabras
+- Escena 1, "no disponible": 1.200.
+- Escena 2, el archivo: 2.000.
+- Escena 3, Valeria y la celda: 1.400.
+- Escena 4, Los Tilos y el comunicado: 900.
+
+## Escenas
+
+### Escena 1 — "No disponible" (viernes 19)
+- **Objetivo de Pedro:** pedir por la vía reglamentaria el legajo de su padre y el de Zubiría.
+- **Conflicto:** la nota que le dan, cortés y firmada: no disponible por reorganización del archivo; un oficial joven que no lo mira; las cajas en el pasillo.
+- **Resultado:** no, y además: le niegan los dos legajos y le dicen, sin querer, dónde están (el pabellón embalado).
+- **La decisión:** llamar a Basualdo, el suboficial retirado que fue archivero, y pedirle la llave vieja. Costo: arrastra a un amigo a una falta y deja de pedir por la vía de la institución. Pregunta moral: la lealtad a la institución contra la lealtad a lo que la institución guarda de su padre.
+
+### Escena 2 — El archivo (sábado 20, noche)
+- **Objetivo de Pedro:** encontrar los papeles de 1945 que nombran a su padre.
+- **Conflicto:** cajas embaladas, índices que remiten a otros índices, la linterna del teléfono, el tiempo (Basualdo afuera con el cigarrillo como reloj); y lo que encuentra sin buscar: su propio nombre.
+- **Resultado:** sí, pero: encuentra todo lo que buscaba, y además lo que no quería saber de sí mismo.
+- **La decisión:** fotografiar también la hoja con su nombre ("no apto por exceso de escrúpulo"), que podría dejar en la caja sin que nadie lo sepa. Costo: guarda la prueba de lo que fue para su mentor. Pregunta moral: el testigo empieza por no editarse a sí mismo.
+
+### Escena 3 — Valeria y la celda (sábado 20 a domingo 21)
+- **Objetivo de Pedro:** salir de la Base con el teléfono.
+- **Conflicto:** lo detiene una teniente de navío joven que sabe quién es; la noche en la celda con un dolor en el pecho que no sabe si es el corazón o el miedo; a la mañana, Olaciregui en persona, cordial, lo "salva".
+- **Resultado:** sí, pero: sale con el teléfono, y sale porque su mentor lo deja salir.
+- **La decisión:** contestarle a Olaciregui "Sí, señor" y subirse al auto, en lugar de pedir un abogado o un parte. Costo: acepta la protección del hombre que lo puso en la lista; el comunicado viene igual. Pregunta moral: el "Sí, señor" de su padre en la playa, en su boca.
+
+### Escena 4 — Los Tilos y el comunicado (domingo 21 a martes 23). Escena de reacción.
+- **Objetivo de Pedro:** ver a su padre después de leer "Testigo. Confiable." y pagar la cuota atrasada.
+- **Conflicto:** en la administración le dicen que la cuota de mayo está paga, en efectivo, "por un señor"; Javier lo saluda con la mano en la gorra que no tiene y le da un parte; el martes, el comunicado de la Armada.
+- **Resultado:** no, y además: la institución lo compró sin preguntarle y después lo declaró inestable.
+- **La decisión (cierra la reacción):** no pregunta quién pagó (lo sabe), y esa noche, cuando suena el teléfono y es Malena, atiende. Costo: deja de proteger a su hija de lo que él es. Pregunta moral: callar quién pagó es la última cortesía al mentor.
+
+## Beats
+1. **Apertura en documento:** la nota de la oficina de personal, en fragmentos, con su fórmula ("Se informa al Sr. Capitán de Navío (R) que la documentación solicitada no se encuentra disponible para su consulta en razón de…"); Pedro la lee de pie en el pasillo, entre cajas con etiquetas de mudanza.
+2. Basualdo en un bar del puerto, que fue archivero en los noventa: la llave del pabellón "que nadie cambió desde el 82" (respiro); no pregunta para qué; pone una condición: él se queda afuera fumando, y si apaga el cigarrillo es que viene alguien.
+3. **Sábado a la noche:** cruzan el patio; el galpón de buzos a la izquierda; Pedro mira hacia adelante (vis. 1; RV-10). La llave entra con esfuerzo y abre.
+4. El Archivo Especial 45, a medio embalar. Primero lo que buscaba: el parte de vigía del 18 de julio de 1945, periscopio frente a San Antonio Este, firmado "marinero Javier Freire", con la letra de Zubiría en el cuerpo y la de su padre solo en la firma (P-061; PF-14 se desarma: nunca hubo periscopio). El parte de Zubiría del 7 de julio: "el marinero Freire, J., permaneció 4 h 11 min sin responder a estímulos" (la cifra de los registros de la Parte Cinco).
+5. La hoja con los destinos de los siete del puesto de San Antonio Este, y la ficha: "J. Freire. Testigo. Confiable." Pedro lee "Confiable" como lo leería de un subordinado suyo.
+6. La carpeta del procedimiento de clausura, 1953: tres cargas, un croquis de una galería con un túnel y una ladera, sin nombre de lugar, solo coordenadas y "con lo que haya adentro" (P-026). Pedro, que no sabe todavía dónde es, lo fotografía porque el croquis le recuerda la sonda del martes 9 en el Brazo: no lo une.
+7. La lista de custodios, con una columna de fechas de "bautismo" (todas en mayo, sin día de la semana) y nombres que conoce de la cámara de oficiales. En 1996: "Freire, P. Candidato. Hijo de J. Freire. No apto por exceso de escrúpulo." (P-017 releído; R-06).
+8. En el índice de 1997, una línea entre otras: "sobre CAB: entregado; constancia en poder del destinatario" (P-018, vis. 2). Pedro la fotografía con todo lo demás y no se detiene; el escritor no la subraya.
+9. Afuera, el cigarrillo de Basualdo se apaga. Una linterna. Valeria Medina, teniente de navío, dos teléfonos, uno boca abajo: lo conoce por su nombre y por su grado. Lee la lista que él tiene abierta; ve su nombre; lo mira; no le pide el teléfono (P-051). Pedro entiende que no se lo pidió a propósito.
+10. La celda: el banco de cemento, la luz que no se apaga, un dolor que le baja por el brazo izquierdo; cuenta las pastillas que no tiene; a la madrugada se le pasa (P-040).
+11. Domingo a la mañana, Olaciregui en persona, con un regalo chico (un paquete de galletitas para Javier), se saca el guante para darle la mano: «Volvé a casa. Cuidá a tu viejo.» Pedro: «Sí, señor.» Sube al auto. Olaciregui no menciona el teléfono.
+12. **Los Tilos:** la cuota de mayo, paga en efectivo "por un señor muy amable". Javier se lleva la mano a la gorra: «Sin novedad, señor.» Rosa le sirve el caldo que guardó desde el domingo que faltó. **Gancho (martes 23):** el comunicado de la Armada sobre "un oficial retirado con antecedentes cardíacos y emocionales" que "ingresó sin autorización a dependencias en proceso de reorganización"; esa noche suena el teléfono, es Malena, y le dice: «Pa.» (dato).
+
+## Emoción
+- **Beat 5:** el lector siente, antes que Pedro, lo que vale "Confiable" en esa institución: lo carga cap-00 (el "Usted estaba de guardia" del 18 de julio y la lapicera). Medio: objeto cargado (la firma torcida, que el lector vio hacerse).
+- **Beat 7:** humillación sin testigos; lo carga cap-16 (el auto de 1996). Medio: acción desplazada; Pedro endereza la pila de carpetas que acaba de desordenar antes de fotografiar su propio nombre.
+- **Beat 12:** el epígrafe vuelve en boca del padre ("Sin novedad") y el lector oye las dos guardias, la de 1945 y una de 1984 que todavía no sabe qué fue. Medio: omisión; Pedro no contesta el parte de su padre.
+- **Subtexto:** Valeria no dice que duda; Olaciregui no dice que pagó la cuota ni que sabe del teléfono; Pedro no dice que leyó su nombre. Malena no dice por qué llama; "pa" lo dice todo.
+
+## Respiro
+El suboficial Basualdo y la llave "que nadie cambió desde el 82", con su método de vigilancia por cigarrillo. Es de Basualdo, con Pedro de interlocutor seco.
+
+## Relaciones
+- **R-03, Pedro y Javier:** sabe lo que le hicieron firmar a su padre; el padre le da un parte.
+- **R-06, Pedro y Olaciregui:** protector y carcelero; Pedro descubre que alguien pagó la cuota y no pregunta.
+- **R-12, Pedro y Valeria:** empieza; adversarios; ella no le revisa el teléfono.
+- **R-02, Pedro y Malena:** "pa": ella elige el lado de él.
+- **R-16, Javier y Rosa (y Pedro):** el caldo guardado.
+
+## Escena grande
+Ninguna.
+
+## Promesas que siembra
+- **P-026** La clausura de tres cargas: el croquis de 1953 con "con lo que haya adentro" (siembra junto con cap-00).
+- **P-051** Valeria Medina, la creyente que duda: no le revisa el teléfono a propósito.
+- Progreso de **P-018** (el índice de 1997, vis. 2), **P-019** (la lista de bautismos, fechas en mayo sin día de la semana; la usa Malena en cap-27), **P-040** (la celda), **P-041** (el domingo), **P-050** ("pa"), **P-012** (Zubiría en los papeles).
+
+## Promesas que paga
+- **P-061** El parte del periscopio: el parte de vigía del 18 de julio de 1945 con la letra de Zubiría y la firma de Javier (paga cap-00; vuelve en cap-26).
+- **P-017** releído: "Freire, P. Candidato." explica el auto de 1996 desde el lado de la Custodia.
+
+## Pistas
+- **RV-10** (1984): el epígrafe sin decir qué puerta (vis. 2); Pedro cruza el patio sin mirar el galpón de buzos (vis. 1); "Sin novedad, señor" en boca de Javier hace eco del epígrafe (vis. 1).
+- **RV-05** (el sobre): "sobre CAB: entregado; constancia en poder del destinatario" (vis. 2).
+- **RV-07** (las visitas de mayo): las fechas de bautismo, todas en mayo (vis. 1; nadie las cruza con el té hasta cap-27).
+- **PF-14** se desarma: el periscopio lo escribió Zubiría.
+- **PF-11** (el sacrificio de Pedro): la celda y el dolor en el pecho la alimentan.
+
+## Revelación
+- Que la Armada fabricó el periscopio de 1945 y que a Javier lo clasificaron como "testigo confiable".
+- Que existe un procedimiento de clausura de 1953 de tres cargas "con lo que haya adentro".
+- Que la Custodia probó a Pedro como candidato en 1996 y lo descartó por "exceso de escrúpulo".
+Piezas de la historia secreta: HS-07 (el parte del 18 de julio, por el documento); HS-13, parcial (la lista de custodios, el procedimiento de 1953, la ficha de 1996; no qué es un bautismo ni dónde está la galería).
+
+## Recordatorios
+- **Javier y Rosa** (última escena en persona en cap-11): un acto cada uno (el parte, el caldo guardado).
+- **Olaciregui** (cap-14, POV Tomás): reactivado con su manía (el guante, el regalo chico).
+- **El recibo y la astilla:** la astilla está con Lucía en Capilla; Pedro se toca el bolsillo vacío en la celda (un gesto, no una frase).
+- **Zubiría**: su letra en el parte del periscopio.
+
+## Exposición
+- NECESARIO: el periscopio de 1945 fue un papel fabricado y su padre lo firmó como "testigo confiable". Entra por documento en fragmentos, leído con linterna, con la reacción de Pedro.
+- NECESARIO: hay un procedimiento escrito para cerrar una galería con tres cargas "con lo que haya adentro". Entra por documento (el croquis, una línea).
+- NECESARIO: Pedro estuvo en la lista de la Custodia y lo descartaron. Entra por hallazgo.
+- TEXTURA: los carteles del centenario; la dársena sin submarinos; el certificado de Neptuno del U-977 en el museo, que Pedro ve de pasada el viernes; la Base "en venta".
+
+## Reglas del objeto en juego
+Ninguna en escena. El procedimiento de clausura es la regla de la Custodia, no del objeto; el lector la registra para cap-34.
+
+## Apertura
+En documento: la nota que le niega los legajos, en fragmentos, interrumpida por Pedro que la lee en el pasillo entre cajas de mudanza. Hace eco del epígrafe por la forma (otro papel naval con su fórmula) y lo contrapuntea por el fondo: el de 1984 dice "Sin novedad"; el de 2026, "no disponible". No repite el tipo de apertura de cap-17 (acción) ni su gancho (peligro).
+
+## Gancho final
+Dato: el texto del comunicado de la Armada ("antecedentes cardíacos y emocionales") y, esa noche, Malena que dice «Pa.» No repite el tipo del gancho de cap-17 (peligro).
+
+## Necesidades de investigación
+1. **Base Naval Mar del Plata en junio de 2026**: guardias nocturnas, accesos de un retirado, quién detiene a un retirado dentro de una dependencia y dónde lo retiene; si existe una celda o un calabozo en la Base y cómo se llama.
+2. **Sanciones a un oficial retirado** que entra sin autorización: qué régimen se le aplica, cómo se formula un comunicado de la Armada de ese tipo (sin copiar uno real).
+3. **Formato de un parte de vigía de 1945** y de una nota de personal de 2026 (fórmulas, firmas, sellos).
+4. **Archivos de inteligencia naval** de la época: cómo se rotulaban las cajas ("S.I.N.") y los índices.
+5. **Residencia geriátrica privada en Mar del Plata**: cómo se paga una cuota atrasada en efectivo y si administración lo registra sin nombre.
+6. Riesgo: el galpón de buzos solo de afuera; ningún nombre real de oficiales ni de víctimas (`personajes.md` §6).
