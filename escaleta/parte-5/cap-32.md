@@ -31,9 +31,9 @@ Miércoles 22 de julio de 2026, de las 19:15 a las 22:12. El Brazo Última Esper
 
 ### Escena 2 — La orilla
 - **Objetivo de Pedro:** sostener la línea del plan de Lucía frente a Olaciregui hasta las diez de la mañana: que con la rampa ocupada la barcaza no zarpe.
-- **Conflicto:** Olaciregui ordena seguir izando delante de trescientos y explica por qué en una frase, a Ibarra, para que Pedro la oiga. A su lado, con un portafolios, está el hombre del sobre de 1997: el doctor que le ofreció café. Malena graba desde el borde del bosque; Olaciregui la ve. Kreimer reconoce a Pedro y limpia los anteojos.
+- **Conflicto:** Olaciregui ordena seguir izando delante de trescientos, sin una razón: "Seguí." Pedro la lee solo, con lo que le dijo en el muelle quemado (cap-30): con la jueza a las diez, es esta noche o nunca. A su lado, con un portafolios, está el hombre del sobre de 1997: el doctor que le ofreció café. Malena graba desde el borde del bosque; Olaciregui la ve. Kreimer reconoce a Pedro y limpia los anteojos.
 - **Resultado:** no, y además. Nadie cede veinte minutos; el malacate sube el casco de a palmos por la rampa con gente sentada en el labio, y Pedro entiende que Olaciregui va a izar aunque se le vuelque la barcaza.
-- **La decisión:** Pedro se queda al lado de su mentor, entre él y la rampa, desarmado, en lugar de volver con Lucía. Costo: queda al alcance de la amenaza de cap-30 ("Si hablás vos, hablo yo") con su hija filmando a diez metros. Pregunta moral: callar 1984 para que Malena no lo oiga ahí, o hablar delante de todos.
+- **La decisión:** Pedro se queda al lado de su mentor, entre él y la rampa, desarmado, en lugar de volver con Lucía. Costo: cumple la condición de la amenaza de cap-30 ("Si estás en esa playa, o si esto lo lee mi ahijada, hablo yo") con su hija filmando a diez metros. Pregunta moral: callar 1984 para que Malena no lo oiga ahí, o hablar delante de todos.
 
 ### Escena 3 — El cable
 - **Objetivo de Pedro:** que nadie muera con los tiros, y después que el casco no se vaya a lo hondo.
@@ -49,7 +49,7 @@ Miércoles 22 de julio de 2026, de las 19:15 a las 22:12. El Brazo Última Esper
 5. Hacia las 21:00, arriba, en la huella, unos faros que bajaban se detienen y quedan cruzados; un bocinazo largo; después nada. Pedro: "Funes." Lucía anota la hora en la planilla: la huella quedó cortada por una camioneta atravesada.
 6. A las 21:45, en el borde del bosque, al costado de la playa, se encienden las velas: primero diez, después cien, después más de las que se pueden contar. Es la señal acordada (cap-31). Tomás arranca el motor.
 7. Desembarcan a las 21:50. Tomás se queda en el bote. Lucía baja a los peregrinos del bosque a la franja con Valeria, que les marca dónde sentarse. Se sientan alrededor del pie de la rampa, a los dos costados, con las velas, y dejan vacía una línea recta hasta el agua. Con gente en el labio la barcaza no puede levantar la rampa. Al bajar, Pedro ve a Malena mirar el teléfono, "sin señal", y guardarlo para grabar: en el Brazo no hay a quién llamar.
-8. Pedro camina hasta Olaciregui en la orilla. Olaciregui, sin mirarlo, a Ibarra: "Trescientos testigos de un cajón que se hunde no prueban nada. Una jueza con buzos frente a dos muertos y un casco, todo. Seguí." Pedro: "Con la rampa ocupada no se zarpa." Olaciregui lo mira por primera vez. Pedro piensa, como marino, que ese hombre de pie en la orilla, a dos pasos de la rampa, es el seguro del plan de Lucía: nadie tira una ladera sobre su propio puesto de mando.
+8. Pedro camina hasta Olaciregui en la orilla. Olaciregui, sin mirarlo, a Ibarra: "Seguí." Pedro lee la razón él mismo, en una línea, con lo que Olaciregui le dijo en cap-30: hundido, nadie prueba qué era; con la jueza de las diez frente a dos muertos y un casco, se prueba todo. Pedro: "Con la rampa ocupada no se zarpa." Olaciregui lo mira por primera vez. Pedro piensa, como marino, que ese hombre de pie en la orilla, a dos pasos de la rampa, es el seguro del plan de Lucía: nadie tira una ladera sobre su propio puesto de mando.
 9. A un paso de Olaciregui, un hombre de traje con un portafolios de cuero gastado limpia los anteojos. Pedro lo ubica primero por la foto del diario de Bariloche, al lado de Caroline (cap-13), y lo confirma por la mano que en 1997 recibió el sobre y le ofreció café (P-018, eco). Kreimer lo reconoce también. Ninguno dice nada.
 10. Veinte minutos de nadie que cede. El malacate sube el casco de a palmos por la rampa. Las velas no se mueven. Malena graba desde el borde del bosque; Olaciregui la ve y le hace a Pedro, en voz baja, un comentario sobre lo bien que salió la chica. Pedro: "Salió sola."
 11. 22:10. Dos lanchas entran desde la caleta; en la segunda, una mujer de guantes. Tiros: al aire, al malacate. Los contratados y los peregrinos se tiran al suelo. Pedro lee la orden en la puntería: un muerto en un Parque Nacional extranjero, con una cámara filmando, es otra causa y otro país; un cable cortado es un accidente de obra. Y entiende, tarde, la lancha que el domingo pasaba sonda pegada a esta playa y no sobre las boyas (cap-30): Caroline quiere que caiga acá, donde su batimetría llega. El cable se corta con un chasquido que Pedro conoce de cubierta. La rampa cede. El casco se desliza por la línea vacía, cruza el canto rodado y entra al agua hasta el labio del bajo, ladeado, resbalando hacia lo hondo.
@@ -58,7 +58,7 @@ Miércoles 22 de julio de 2026, de las 19:15 a las 22:12. El Brazo Última Esper
 ## Emoción
 - **Inquietud y pavor físico** en los beats 1 a 4: el contratado que cae y queda ausente carga lo que el lector sabe desde cap-06 y cap-22 (mirar cobra). El "Tres." de Tomás carga los tres cajones del prólogo. Medio: la percepción alterada (por los prismáticos, todo nítido y sin sonido).
 - **Asombro** en el beat 6: las velas. Lo carga cap-31 (la convocatoria, las mantas contadas). Medio: el ritmo (la cifra que deja de poder contarse).
-- **Asco frío** en los beats 8 a 10: Olaciregui razona como un contador delante de trescientas personas; Kreimer limpia los anteojos. Lo cargan cap-30 (la amenaza de 1984) y cap-25 (el sobre). Subtexto: Olaciregui le habla de Malena a Pedro como de una hija propia; Pedro calla 1984 delante de ella.
+- **Asco frío** en los beats 8 a 10: Olaciregui ordena "Seguí." delante de trescientas personas, sin dar una razón; Kreimer limpia los anteojos. Lo cargan cap-30 (la amenaza de 1984) y cap-25 (el sobre). Subtexto: Olaciregui le habla de Malena a Pedro como de una hija propia; Pedro calla 1984 delante de ella.
 - **Terror y reconocimiento** en los beats 11 y 12: el gesto de Javier en la rompiente (cap-00, cap-13) repetido por su hijo. El lector siente la promesa rota antes de que nadie la nombre. Medio: el objeto cargado (el agua lisa como un vidrio) y la omisión (Pedro no piensa en Malena; el lector sí).
 
 ## Respiro
@@ -93,9 +93,9 @@ Ninguno: es el primer tiempo del clímax, y lo rodean cap-31 (Nadia y Facundo co
 - **P-065** La costa del Brazo cae a pique: el casco queda en el labio del bajo; si se va, se va a ciento y pico metros.
 - **P-068** La rampa y las eslingas del plan de Valeria: la rampa ocupada, el malacate, el cable.
 - **P-072** La promesa de Pedro a Malena: la rompe.
-- **P-054** Funes se arma: la emboscada en la huella (vista de lejos: los faros cruzados).
+- **P-054** Funes se arma: la emboscada en la huella (vista de lejos: los faros cruzados; a quién emboscó, la camioneta de la Custodia que esperaba a los contratados, lo cuenta Facundo en cap-34).
 - **P-055** La caravana del Umbral: las velas por la senda, sentadas en la franja.
-- **P-067** La jueza y el reconocimiento del jueves a las diez: por qué esa noche, dicho por Olaciregui.
+- **P-067** La jueza y el reconocimiento del jueves a las diez: por qué esa noche, leído por Pedro detrás de un "Seguí." sin razones.
 - **P-088** El cable de Wade: Hollis tira al malacate para que el núcleo caiga junto a la playa, donde su sonda pasó el domingo (cap-30).
 - **P-089** El agua a cinco grados: Pedro hasta la cintura.
 
@@ -115,7 +115,7 @@ El lector aprende que el ataque de Wade es un plan y no un error: cortar el cabl
 - **La mano abierta de Javier sobre la caja** (cap-07): el recuerdo que Pedro tiene al ver a los contratados.
 
 ## Exposición
-- **NECESARIO 1.** Por qué esa noche y por qué la Custodia sigue: la jueza llega a las diez con buzos; hundido, nadie prueba qué era; con la jueza frente a dos muertos y un casco, se prueba todo. Vía: **discusión** (Olaciregui a Ibarra, para que Pedro oiga; Pedro le contesta).
+- **NECESARIO 1.** Por qué esa noche y por qué la Custodia sigue: la jueza llega a las diez con buzos; hundido, nadie prueba qué era; con la jueza frente a dos muertos y un casco, se prueba todo. Vía: **conflicto** (Olaciregui ordena "Seguí." sin explicarlo; Pedro lee la razón en una línea de pensamiento, con lo que Olaciregui le dijo en cap-30, y le contesta que con la rampa ocupada no se zarpa).
 - **NECESARIO 2.** Wade corta el cable a propósito para que el núcleo caiga donde ella lo alcanza, y no tira a la gente porque necesita que parezca un accidente de obra. Vía: **hallazgo** (Pedro ve a qué tiran y quién viene en la segunda lancha) en una línea de pensamiento de navegante.
 - **NECESARIO 3.** La costa cae a pique a pocos metros: si el casco pasa el labio, se va a lo hondo. Vía: **objeto** (el casco ladeado en el borde, el agua negra dos metros más allá) y la frase de Tomás de cap-31 que Pedro recuerda en el agua.
 - TEXTURA: los prismáticos de Pedro; el chicle de Hollis; el ruido del malacate que cambia; el teléfono de Malena "sin señal" (por qué la noche es de ellos, `final.md` §2); enfrente, la ventana de la cocina del vecino con la luz prendida, junto al fijo.

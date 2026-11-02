@@ -1,218 +1,253 @@
-# Crítica de continuidad: fichas de la Parte Cinco
+# Crítica de continuidad: fichas de la Parte Cinco, tercera vuelta
 
-Agente: continuidad (modo diseño). Fichas revisadas: `escaleta/parte-5/cap-31.md` a `cap-38.md`, con `decisiones/parte-5.md`. Las comparé con:
-- `biblia/sistema.md`: las tres leyes, R2, R4, R5, R8, R9, R10, R11, R14 a R21, la regla de bolsillo (§3), la tabla de usos (§6) y el orden de aprendizaje (§8);
-- `biblia/final.md` §2 y §4 (la noche del 22 al 23, minuto a minuto);
-- `biblia/historia-secreta.md` (HS-13) y `biblia/revelaciones.md` (RV-10, RV-11, PF-13, §4);
-- `biblia/personajes.md`: la fecha de nacimiento de Pedro y 1984;
-- las fichas que siembran lo que esta Parte paga: cap-04, cap-11, cap-22, cap-24, cap-25 y cap-30;
-- la ficha que recibe lo que esta Parte siembra: cap-99;
-- `ledger.md` y la crítica de la Parte Cuatro.
+Agente: continuidad (modo diseño). Fichas revisadas: `escaleta/parte-5/cap-31.md` a `cap-38.md`, en la segunda pasada de la capa 8 (`decisiones/parte-5.md`, última sección), que responde a la vuelta 2 de esta crítica (`informes/critica-continuidad-fichas-parte-5-2.md`) y a la del editor. Las comparé con:
+- `biblia/sistema.md`: R2, R4, R5, R8 a R11, R13 a R21, la regla de bolsillo (§3), la tabla de usos (§6) y el orden de aprendizaje (§8);
+- `biblia/personajes.md` (Raúl, Nadia, Funes) y `biblia/historia-secreta.md` (H-41, H-9);
+- las fichas que siembran lo que esta Parte paga (cap-30 en particular) y la que recibe lo que esta Parte siembra (cap-99);
+- `ledger.md` y la vuelta 2.
 
 Criterio, el mismo de las críticas anteriores:
 - **GRAVE:** un uso planeado que rompe una regla del objeto; una regla que resuelve algo antes de que el lector la vea; un pago sin siembra; una revelación antes de tiempo; o dos piezas que dicen lo contrario sobre un hecho que la ficha usa.
 - **AJUSTA:** no rompe, pero la ficha o una pieza de la biblia tiene que cambiar.
 - **NOTA:** una precisión.
 
+Lo que la vuelta 2 pidió quedó bien resuelto:
+- G-1: la puerta queda fuera de cuadro, y el prefecto que se planta llama por radio.
+- A-1: el guante de Ibarra se acomoda, no se saca.
+- A-2: Caroline vuelve a la 01:10.
+- A-3: los custodios esperan el frío, salvo un resto, ver A-1.
+- A-4: la astilla devuelta a Pedro y declarada, sin secuestro.
+- A-5: H-41 vuelve en las cajas.
+- A-6: el fijo y las tres linternas.
+- A-7: PF-05 se cae para Dekker.
+- A-8: P-080 y P-087 tienen pago.
+- A-9: las promesas listadas.
+- A-10: el orden de las tres zonas y Valeria al bote.
+- Las notas N-1 a N-11.
+
+Lo que sigue es nuevo, o vino con las correcciones.
+
 ---
 
 ## 1. Usos del objeto
 
-Hice las cuentas con la regla de bolsillo de `sistema.md` §3: 25 min por kilo y minuto con la astilla dormida en Bariloche; raíz cúbica de la masa; con el núcleo, la décima parte; dividido por la vigilia.
-
 | cap | uso | cuenta | resultado |
 |---|---|---|---|
-| 31 | ninguno | Las reglas llegan releídas (R5 y R6 en las notas de Richter) o dichas (R4 y R11 en boca de Nadia) | Cuadra. Nada se resuelve. |
-| 32 | Pedro mira el casco por los prismáticos a 300 m | R15, núcleo despierto: cuatro minutos | Cuadra con "segundos o minutos a cientos de metros". |
-| 32 | El contratado que cae ausente en la ladera | R15 trabajando con la cabeza en el núcleo | Cuadra con §4 (consecuencia para las fichas) y con cap-30 ("Ese se fue"). |
-| 32-33 | Pedro detiene y sostiene el casco, 22:12-22:24 | 1 t: ×10; núcleo: ÷10; vigilia 2,5: unos 10 min por minuto. 12 min más la detención: unas 2 h 10 a 2 h 20 | Cuadra: 2 h 20, vuelve a las 00:44. |
-| 33 | Lucía, primer turno, 22:24-22:34 | 10 min a vigilia 2,5: unos 100 min | Cuadra: 1 h 40, vuelve a las 00:14. |
-| 33 | Caroline, ~00:30, "tomarlo" | R3 y R14: un foco con un pedido imposible; unos 40 min | Cuadra con la tabla. Hay un problema de lugar: A-5. |
-| 33 | Funes y Nadia ~00:50; Hollis con un peregrino | R9 y R10 al soltar, con la piel mojada o desnuda | Cuadra. Lo de Hollis no está en la tabla, pero entra en R9 y no cambia ninguna cifra. |
-| 33 | Kreimer, 01:10 | vigilia ~3,3: unos 75 min | Cuadra: "Una hora quince" en cap-35. |
-| 33-34 | Olaciregui e Ismael, 02:05 | La mitad cada uno, unos 34 min | Cuadra: vuelven a las 02:40. |
-| 34 | Malena, interrumpida a las 02:14 | Un turno cortado, con la mano encima hasta que Pedro se la separa (R17) | Cuadra: 1 h 30, vuelve poco antes de las 03:50. |
-| 34 | Tomás, 02:14-02:55 | 100 t: raíz cúbica, unas 46 veces; núcleo ÷10; vigilia 3,8: unos 30 min por minuto. 41 min más la detención de piedras que caen, más el casco: unas 30 h | Cuadra: "más de un día; excede". |
-| 34 | Lucía, segundo turno, 02:55-03:05 | 10 min a vigilia 3,8: unos 66 min | Cuadra: vuelve a las 04:15. El problema es dónde caen las piedras al soltar Tomás: **G-1**. |
-| 35 | ninguno | R8 y R16 explicadas a la jueza con la planilla; los prefectos de espaldas (R15) | Cuadra con §4 ("En custodia"): la orden de traslado del 27 coincide. |
-| 36 | ninguno | El eco de las 2:14 (R21) es el único eco del libro, y "¿Y el señor que se quedó?" queda marcado como no eco | Cuadra. |
-| 37 | La liberación: los 180 miran antes; Lucía es el foco de la cadena | 1.850 h en total; Lucía paga la séptima parte, unos 11 días; los demás, de 6 a 10 h | Cuadra con la tabla y con R20 (el archivo entero, solo con el núcleo y a quien pide ver). |
-| 38 | ninguno | La astilla, tibia, en la mano de Lucía; nadie pide nada | Cuadra. Ver N-6 sobre los "once días". |
+| 31 | ninguno | Las notas de Richter se leen como documento; R19 y R5 se dicen en voz alta | Cuadra. Ninguna regla resuelve nada. |
+| 32 | Contratados que miran el casco; Pedro con prismáticos a 300 m | R15, núcleo despierto: uno cae ausente; Pedro, cuatro minutos | Cuadra con la tabla (minutos, sin contacto). |
+| 32 | Pedro detiene y sostiene el casco, 22:12 a 22:24 | 12 min; 2 h 20 al soltar (vuelve a las 00:44) | Cuadra con §6. La quietud de lo que resbala ya se vio en cap-00, cap-13 y cap-22. |
+| 33 | Relevo de diez minutos por mano: Lucía 22:24-22:34, ausente hasta las 00:14 | 1 h 40 | Cuadra. |
+| 33 | Caroline, 00:30, "tomarlo" mientras un peregrino sostiene | R14: unos 40 min; vuelve a la 01:10 | Cuadra. |
+| 33 | Funes agarra la muñeca mojada de Nadia al soltar (00:50); Hollis, la mano desnuda de un peregrino | R9, R10: la mitad cada uno; los dos vuelven hacia la 01:30 | Cuadra. Ven lo que ve el foco (la muchacha), no lo que buscaban. |
+| 33 | Kreimer, turno a la 01:10 | 1 h 15 | Cuadra con §6 y con «Una hora quince.» de cap-35. |
+| 33 | Olaciregui agarra a Ismael al soltar (02:05) | La mitad cada uno, unos 34 min; vuelven a las 02:40 | Cuadra con §6 y con cap-34, beat 7. Ver N-2 sobre la curva. |
+| 34 | Malena, de turno desde las 02:05; la piedra le corta la atención a las 02:14 con la mano encima | R2, R17: 1 h 30; Pedro le separa la mano | Cuadra. |
+| 34 | Tomás, 02:14-02:55: las piedras que entran en seis pasos y el casco | R5, R18, R19: excede; muere a las 03:50 del frío y del corazón | Cuadra. Relevarlo de las piedras es imposible por R19 ("Todavía no."). |
+| 34 | Lucía, segundo turno, 02:55 | §6: hasta las 03:05; 1 h 10, vuelve a las 04:15 | El número cuadra. **Falta quién la releva a las 03:05: A-5.** |
+| 35 | ninguno con contacto | Los prefectos lo custodian de espaldas (R15) | Cuadra. |
+| 36 | ninguno | El eco de Javier a las 2:14 (R21), único del libro | Cuadra con R21. |
+| 37 | Los ciento ochenta despiertan al núcleo mirándolo y pierden decenas de minutos (R15, R16) | §6 | Cuadra. |
+| 37 | La sesión: Lucía foco, cadena de unos ciento ochenta, mostrar 2003, Raúl y Hanna | 77 días sola; con la cadena, unos 11 días para ella y de 6 a 10 h para cada uno; unas 1.850 h en total | Cuadra con §6 y R10. Soltó hacia las 23:00 del 19, vuelve el 30 a las 11:10: «Diez días y doce horas.» cuadra. **La línea de Nadia en la puerta contradice R4: G-1.** |
+| 38 | La astilla en la mano de Lucía, a través del pañuelo | R1: sin piel no hay uso | Cuadra. |
 
-**Primera Ley.** Todas las reglas que resuelven en el clímax se mostraron y se probaron antes:
-- R14 y el relevo: mostrado en cap-13, probado en cap-29.
-- R18 y los seis pasos: medido en cap-22.
-- R15: probada en cap-21, cap-22 y cap-30.
-- R9 y R10: mostradas en cap-10 y cap-17, probadas en cap-19.
-- R2, "hablar no corta": se ve en cap-29.
-- R19: el protocolo en cap-26.
-- R8, "lejos se duerme": se cierra en cap-19.
-
-El golpe que corta la atención de Malena no tiene siembra propia, pero no resuelve nada: crea el problema. Cuadra.
+**Primera Ley.** En las escenas que resuelven no aparece ninguna regla nueva:
+- R14, el relevo, se vio en cap-13 y se probó en cap-29.
+- R18, el alcance, se midió en cap-22.
+- R19 y R2 se dicen en cap-29 y cap-31.
+- R9 y R10 se ven en cap-10, cap-17 y cap-19.
+- La escala de cap-34 es nueva en tamaño, no en regla.
 
 **Revelación prematura.**
-- Cap-33, en la ausencia de Lucía: ni nombres enteros ni Silesia por su nombre.
-- Los 211 nombres solo en cap-37, y la cifra recién con la Lista de cap-38.
-- La palabra con chasquidos es un nombre solo en el último instante de cap-37: sin Shark Island, sin Vogel y sin dueño.
-- RV-11 sube como pide `revelaciones.md`: vis. 1 en cap-33 y cap-36, vis. 3 en cap-37, vis. 2 en cap-38.
-- El sacrificio de Tomás queda protegido hasta cap-34.
+- Los 211 nombres llegan en cap-37 y la cifra en cap-38.
+- Silesia no se nombra en cap-33.
+- La cara de la mujer de la galería no se ve nunca.
+- Shark Island y Vogel quedan para cap-99.
 
 Cuadra.
 
-**Fechas.**
-- Julio de 2026: el 21 es martes, el 22 miércoles, el 23 jueves, el 24 viernes, el 25 sábado y el 27 lunes.
-- Agosto: el 4 es martes, el 9 domingo, el 13 jueves y el 29 sábado.
-- Septiembre: el 7 es lunes, el 10 jueves y el 19 sábado.
-- Octubre: el 11 es domingo.
+**Fechas.** Todos los días de la semana coinciden con el calendario de 2026:
+- Julio: martes 21, viernes 24, lunes 27, martes 28, miércoles 29 y viernes 31.
+- Agosto: martes 4, viernes 7, domingo 9, jueves 13 y sábado 29.
+- Septiembre: lunes 7, jueves 10, sábado 19 y domingo 20.
+- Octubre: domingo 11.
 
-Todas las fichas coinciden. La luna cerca del cuarto creciente el 22 de julio, que se pone hacia la medianoche, cuadra con la luna nueva del 14. Lo de 1984 coincide con `personajes.md` y RV-10: el 28 de junio, cuarenta y dos años antes.
-
-**Fecha del plan de Valeria.** La crítica de la Parte Cuatro (G-1) sacó el "miércoles 22" del plan de Valeria. Cap-31 lo respeta: el plan llega sin fecha. Pero el pedido 1 de `decisiones/parte-5.md` todavía lo pone: «(barcaza, rampa, malacate, eslingas, miércoles 22)». Ver N-1.
+Pedro tiene 64 hasta el 11 de septiembre y 65 desde cap-37. Tomás tiene 90 y Lucía 45. La luna cerca del cuarto creciente, que se pone hacia la medianoche del 22, coincide con la fase de esos días.
 
 ---
 
 ## 2. GRAVE
 
-**G-1. Cap-34, 02:55: las piedras que suelta Tomás caen dentro del radio, donde la ficha deja el bote, el fogón de Pedro y a Lucía.**
+**G-1. Cap-37: la línea que frena a la policía dice lo contrario de R4 y de lo que el lector acaba de ver en la playa.**
 
-R5 dice: «Cuando la atención se corta, lo aquietado sigue su curso desde donde quedó». Las piedras quietas son las que «entran en los seis pasos» (beat 4). Cuando Tomás suelta, caen ahí, dentro del radio, siguiendo la pendiente hacia el casco y el agua. Lucía pide solo el casco, así que no las sostiene. La "franja vacía" es justamente lo que queda fuera del radio, bajo la ladera (cap-33: «fuera del radio, bajo la ladera, la franja vacía a propósito»).
+Cap-37, Resultado de la escena 4: «Nadia, en la puerta, le dice lo que la regla dice: "Si mueven a uno, lo matan." (R17, R4)». El beat 9 repite la frase, y "Nadie entra hasta el alba" depende de ella.
 
-Aun así, la ficha dice, en el beat 8: «Tomás saca la mano; las piedras caen sobre la franja vacía; él queda de pie, con los ojos abiertos.» (lo mismo en la escena 3). Y dentro del radio deja tres cosas:
-- **El bote.** «El bote del vecino amarrado en la orilla dentro del radio» (geografía). Malena, ausente, sigue en él después de las 02:55: «Malena, que volvió en el bote poco antes, llega al fogón» (beat 9, hacia las 03:50).
-- **Los fogones.** Cap-33 pone adentro «los tres fogones, las mantas y los ausentes acostados», y Pedro «trabaja en los fogones» (beat 1). Después de que caen las piedras, a Tomás «Lo acuestan en la manta de Nadia junto al fogón de Pedro.» (beat 8).
-- **Lucía y Tomás,** en el agua junto al casco, debajo de lo que cae.
+R4 dice lo contrario: «Se lo puede cargar, abrigar, acostar, sacar de un lugar.» R17 habla de la mano que queda sobre el material. Cuando llega la policía, Lucía todavía no tocó. Y cuando toca, suelta, y nadie de la cadena tiene la mano en el casco.
 
-`final.md` §4 lo resolvía a medias: «Tomás también está del lado del agua: las piedras que sostiene caen hacia la tierra». La ficha no lo copió, y tampoco alcanza para el bote ni para el fogón. Un lector que siguió el radio en cap-33 ve caer cien toneladas sobre el lugar donde la ficha sigue poniendo gente.
+El lector vio la regla en acción dos capítulos antes. Cap-34: «Sacan a todos por el agua, bajo las piedras quietas, hasta el bote del vecino». Y la ficha la paga: «Al ausente no se lo despierta; se lo carga: el rescate.» (P-031). La propia Nadia cargó ausentes esa noche. Si la frase entra como "lo que la regla dice", el lector que siguió el sistema la ve mentir sin que el libro lo sepa.
 
-**Arreglo** (cap-34; alinear después `final.md` §4, 02:55):
-1. A las 02:55 el radio está vacío: «sale el último» quiere decir que también sale el bote. Que el bote cruce con los ausentes hasta la playa del costado antes del relevo, y que Malena vuelva en esa playa.
-2. Desde las 02:50, el fogón de Pedro es uno que Facundo prende en la playa del costado, fuera del radio y fuera de la ladera. Ahí cae Pedro con el pecho, ahí acuestan a Tomás y ahí muere.
-3. El beat 8 dice dónde caen las piedras: dentro del radio ya vacío, sobre los fogones abandonados y el canto rodado, del lado de tierra del casco. Lucía y Tomás quedan del lado del lago, y el casco los cubre (la frase de `final.md`). Hay que corregir la escena 3 igual.
-4. Dekker y Gastón sacan a Tomás por el agua, por el costado del casco, después de que caen las piedras.
+**Arreglo, una de dos:**
+- **La verdad que alcanza.** Nadia dice lo cierto, que basta para que nadie entre de noche: *No se despiertan. No tragan. Si se llevan a uno, se lo llevan con suero, al frío, y son ciento ochenta.* La policía no tiene dónde poner a ciento ochenta inmóviles con suero, y espera. Hay que corregir el Resultado, el beat 9, R-14 en `escaleta/relaciones.md` («"Si mueven a uno, lo matan."») y la decisión de `decisiones/parte-5.md` que la cita con «(R17)».
+- **Una mentira dicha como tal.** Nadia miente a sabiendas, y la ficha lo dice: el lector lo sabe por cap-34 y Lucía no la oye porque está por tocar. Es un callar o hablar más, del lado de la enfermera. Hay que sacar «lo que la regla dice» y las siglas.
+
+Recomiendo la primera: la segunda pide un beat que el capítulo no tiene lugar para sostener.
 
 ---
 
 ## 3. AJUSTA
 
-**A-1. Cap-36: el cuaderno de Dalldorf ya no está cosido.**
+**A-1. Cap-33: queda un resto de la razón vieja de los custodios.**
+- Escena 4, ya corregida: «porque su arma es el frío: esperan que el relevo se rompa solo antes del alba».
+- Reglas del objeto, R2, todavía con la versión anterior: «cada facción tiene su razón para no golpear (Wade, el accidente de obra; la Custodia, las cargas y el alba; Funes, que quiere entrar)».
 
-El beat 7 dice: «entrega el cuaderno de Dalldorf, cosido todavía en las tapas del manual». "Eco de P-003 y P-063" lo repite («cosido en el manual»). Pero en cap-24 Pedro lo descose («Pedro corta la costura punto por punto: hilo de velas.»), se lo mete adentro de la camisa y en cap-25 lo trae envuelto en un repasador de Rosa.
+El escritor lee las dos. "Las cargas y el alba" es justo lo que ALTA-1 y A-3 sacaron: las cargas como plazo convierten la apuesta de cap-31 en un error de Lucía (P-503).
 
-**Arreglo:** "entrega las hojas cuadriculadas de Dalldorf, sueltas, con el manual descosido al lado" (o "envueltas todavía en el repasador de Rosa", que es más del capítulo).
+**Arreglo:** *la Custodia, el frío: espera que el relevo se rompa solo antes del alba*.
 
-**A-2. Cap-38: la entrada de Rosa es del 28 de marzo, no de abril.**
+**A-2. Cap-33, escena 2: a las 22:20 Lucía razona con algo que pasa a las 23:40.**
 
-El beat 6 dice: «la abre en la entrada de abril; la mira; la cierra.» Lo repiten la escena 2 y Pistas. Pero la entrada de la palabra con chasquidos es de marzo:
-- cap-04 la siembra como «28/3, 03:40. Hizo un ruido con la lengua»;
-- cap-99 la busca por esa fecha: «busca la entrada del 28 de marzo, 03:40».
+Conflicto de la escena 2 (22:20 a 22:34), entre los motivos de Lucía para no llevar a los ausentes a la playa del costado: «y desde las 23:40 ese borde va a ser de Funes». Es una anticipación: Lucía no sabe a las 22:20 que Funes va a bajar, ni a qué hora. El beat 5 ya no la tiene, pero el escritor arma la escena con el Conflicto.
 
-Si Lucía abre una página de abril, en cap-99 busca otra cosa, y el eco se pierde.
+**Arreglo:** *y la senda baja a ese borde, y Funes está arriba, en la huella, con armas*. Es lo que ella sabe desde las 21:00 (cap-32, beat 5). Las 23:40 se quedan en la planilla de Gastón.
 
-**Arreglo:** "la abre en la entrada del 28 de marzo, a las 03:40", en cap-38 y en `decisiones/parte-5.md` (fila de cap-38). Ya corregí el ledger (P-056, ver §5).
+**A-3. P-074: las fichas citan mal la amenaza de cap-30.**
 
-Para el paso serializado: `revelaciones.md` (RV-11, «la palabra con chasquidos que repite desde abril») debería decir "desde marzo". No es mi archivo.
+En cap-30, beat 12, Olaciregui dice: «Si estás en esa playa, o si esto lo lee mi ahijada, hablo yo.» El ledger tiene la misma frase. La Parte Cinco cita otra:
+- cap-32, escena 2: «queda al alcance de la amenaza de cap-30 ("Si hablás vos, hablo yo")»;
+- cap-34, Emoción: «no dice "Si hablás vos, hablo yo"»; y P-074: «"Si hablás vos, hablo yo": Pedro habla, delante de Olaciregui.»;
+- cap-36, P-074: «"Si hablás vos, hablo yo": Olaciregui no habla; Pedro lo dice él.»
 
-**A-3. P-077 no tiene pago: Lucía nunca reconoce la voz de Olaciregui.**
+No es solo la letra, también la condición. En cap-30 la amenaza se dispara si Pedro está en la playa, y Pedro va sabiendo el precio («el día del gancho es la noche que la condición nombra»). En la Parte Cinco se dispara si Pedro habla. Si el escritor de cap-32 pone a Pedro a recordarla con las palabras de la ficha, contradice el texto de cap-30.
 
-Cap-22 siembra al oficial joven de 1984 sin cara, con una sola voz («Ya está.»): Lucía «la va a reconocer cuando la oiga en persona». El ledger paga P-077 en cap-33, y es un pedido explícito a la Parte Cinco. Cap-33 es la primera vez que Lucía oye a Olaciregui («Soltalo, Pedrito», beat 2), pero ni los beats ni las promesas que paga incluyen el reconocimiento. Es la última Parte: si no se paga acá, queda abierta en la auditoría del libro.
+**Arreglo:** citar la frase de cap-30 en las cuatro fichas. La lógica no cambia: Pedro está en la playa, cumple la condición y después habla él primero (cap-34). Y Olaciregui, que podía hablar, calla (cap-36).
+
+**A-4. Cap-34: falta decir por dónde se puede pasar a la playa del costado sin el bote.**
+
+La ficha justifica el bote con el paso cerrado: «por tierra ya no se puede, la masa de la ladera tapó la franja que había que cruzar a pie». Pero tres veces más alguien pasa a pie por el agua:
+- Olaciregui, en el beat 7: «sale solo por el agua hasta la playa del costado»;
+- Dekker y Gastón con Tomás: «Dekker y Gastón lo sacan por el agua, por el costado del casco, hasta la playa del costado»;
+- el relevo, en el beat 10: «El relevo hasta el día, desde el agua, entrando por la playa del costado.»
+
+No hay contradicción si el agua es vadeable y la tierra no. Pero la ficha no lo dice, y ALTA-2 descansa en esa geografía, porque explica por qué los ausentes quedaron en el radio. El lector va a preguntar por qué hace falta el bote si se puede ir caminando por el agua.
+
+**Arreglo:** una línea en la Geografía de la escena grande. Entre la orilla y el bajo queda una franja de agua por la cintura, al pie de la masa caída, que se puede vadear de a uno. Cargar ausentes por ahí, en agua a cinco grados, de a dos por cuerpo, es lo que el bote evita. Así sirve para los que caminan (Olaciregui, los del relevo, Dekker y Gastón con un solo cuerpo) y no para una docena de ausentes.
+
+**A-5. Cap-34: nadie releva a Lucía a las 03:05.**
+
+`sistema.md` §6: «Lucía, segundo turno | 02:55-03:05». Cap-34, beat 8: «02:55: sale el último, y el bote con él; el radio queda vacío.» Lucía queda sola en el agua con el casco. Dekker y Gastón se van con Tomás hacia la playa del costado. La escena 4 dice «el relevo sigue hasta el día con Lucía otra vez en la planilla», pero entre las 02:55 y las 04:15 la ficha no tiene a nadie que apoye la palma antes de que Lucía suelte. Si nadie llega, a las 03:05 el casco se va del labio y la noche se pierde fuera de página.
+
+**Arreglo:** en el beat 8 o el 9, media línea vista por Pedro desde el fogón. Por ejemplo: Dekker deja a Tomás en la manta, vuelve por el agua y releva a Lucía a las 03:05, y Gastón la saca y la trae al fogón. El relevo de la madrugada queda así entre Dekker, Gastón y los peregrinos que vadean desde la playa del costado (A-4).
+
+**A-6. Cap-38: Pedro sabe lo de los turnos, y cap-37 no se lo cuenta.**
+
+Cap-38, escena 1: Pedro «sabe lo que no vio nadie de afuera: que Malena tenía los turnos y que Lucía eligió la noche por él». Sobre eso se apoya «Sabíamos que esta noche estaba él.»
+
+En cap-37 la elección pasa en el ahumadero, y Pedro está en otra parte. El beat 5 dice: «Lucía: "Ese sábado está él." Pedro, por teléfono desde Mar del Plata: va a venir; va a estar en la puerta.» Así como está, no se sabe si Pedro oye esa frase.
+
+Es el punto 2 del modo revisión: nadie actúa sobre algo que todavía no sabe. Y el "sabíamos" de Pedro compromete a Lucía y a Malena: tiene que ser verdad para él.
+
+**Arreglo:** que Pedro esté en altavoz cuando Lucía lo dice, o que Malena se lo cuente en el beat 7, cuando él llega del aeropuerto. Media línea.
+
+**A-7. Cap-35: no se sabe qué es lo que no sale del país.**
+- Escena 2, Resultado: «ordena que no salga del país "por ahora"». El sujeto parece el núcleo, que es el objetivo de la escena.
+- Beat 4: «No va a salir del país "por ahora".» Ahí parece Lucía.
+- Cap-99 lo lee como una prohibición para Lucía: «sin poder salir del país (cap-35, "por ahora")».
+
+Además, hasta cap-38 Lucía es testigo, no imputada. Una prohibición de salir del país para una testigo pide, como mínimo, que la ficha la diga con su sujeto.
+
+**Arreglo:** que la escena diga las dos cosas por separado. El núcleo no sale "por ahora", y la jueza le pide a Lucía el pasaporte o le prohíbe salir porque ya es sospechosa, después de la confesión. Si solo vale lo primero, cap-99 tiene que dejar de decir que Lucía no puede salir del país (pedido al paso serializado).
+
+**A-8. P-101: cap-35 paga la mentira del acta y no lo sabe.**
+
+En el acta del allanamiento de cap-10 Lucía firmó: «Era de un particular. Se la devolví.» (P-101, con pago previsto en cap-35, escena 2). En cap-35, beat 4, le dice a la jueza: «En mi bolso. Es de Javier Freire; me la prestaron. La declara su hijo.» Eso desmiente su propia acta, firmada, delante de una jueza federal. La ficha no lo nombra, y es justo lo que vuelve a Lucía sospechosa en su propia causa.
+
+**Arreglo:** una línea en el beat 4. La jueza tiene el acta del allanamiento en la carpeta y se la lee, o Lucía la nombra antes de que se la lean: *En mayo firmé que la había devuelto. No la devolví.* Hay que listar **P-101** en Promesas que paga.
+
+**A-9. P-094: el muelle de Huemul no llega a cap-31.**
+
+El ledger le pide a cap-31 que pague la pista de cap-00 (el pilote con la soga cortada: el cajón estuvo bajo el muelle durante la comisión, HS-11). La ficha nombra la pieza en Revelación, «(el objeto bajo el muelle durante la comisión)». Pero ningún beat la pone en página: las dos líneas de Lucía son «La comisión tenía razón. Richter también vio algo.» Sin el muelle, la pista de cap-00 queda sembrada sin pago, y RV-09 explica a Richter pero no por qué la comisión no encontró nada.
+
+**Arreglo:** en el beat 7, que Dekker traduzca una línea de Richter sobre el muelle o el agua durante la visita de la comisión, y que Lucía la una con el pilote de 1952 en una frase de pensamiento. La anotación del margen puede seguir siendo de dos líneas. Hay que listar **P-094** en Promesas que paga.
+
+**A-10. Cap-31, cap-35 y cap-37 siembran dos cosas que cap-99 paga sin ID.**
+
+La ficha de cap-99 dice: «Sin ID: el último instante de la ausencia de Lucía en cap-37 (la mujer de espaldas, el chico rubio, el nombre), la nota técnica de Gastón (cap-37) y la resolución de la jueza que cita la planilla de Lucía (cap-37), que traen a Abigail.»
+- El último instante ya tiene ID: P-009 y P-010.
+- Las otras dos son pagos sin promesa en el ledger, y las siembra esta Parte:
+  - la estación de Gastón: cap-31, «la estación de Gastón queda instalada frente al Brazo (pago de su registro: cap-37)»; cap-33, "Kp 0"; cap-37, la nota que circula entre los geofísicos del Atlántico Sur;
+  - el pedido de sesión: cap-35, el gancho con el escrito a la jueza; cap-36, «Te van a decir que no.»; cap-37, la resolución que lo niega, cita la planilla y Malena publica.
+
+Las doy de alta en el ledger como **P-504** y **P-505** (sección 5).
 
 **Arreglo:**
-- En el beat 2 o el 3 de cap-33, Lucía reconoce la voz del oficial de la cascada en la de Olaciregui, en una línea y sin explicación. Le pone nombre.
-- Agregar P-077 a «Promesas que paga».
-
-No adelanta nada: el lector tiene RV-10 desde cap-30. Lo nuevo es que lo sepa ella, y eso carga la escena: rechaza la oferta del hombre que vio a Zubiría matar y decidió llamarlo Patria.
-
-**A-4. P-078 no tiene pago: la piedra del Umbral desaparece.**
-
-Funes se quedó con la piedra en el puño de Julián (cap-19 y cap-22). `facciones.md` §3 fija su destino: «La piedra del Umbral queda en manos de Nadia, que la entrega a la justicia en septiembre». Ninguna ficha de la Parte la nombra. En cap-33 Funes queda ausente con Nadia, y en cap-34 Gendarmería lo desarma. Lo natural es que la piedra pase a Nadia ahí, pero no está escrito.
-
-**Arreglo:**
-- **Cap-34, beat 10:** Gendarmería desarma a Funes y Nadia se queda con la piedra, que estaba en su mochila o en la de él. Una línea, vista por Pedro.
-- **Cap-38, beat 4:** al alba, Nadia se la da a la jueza junto con la Lista. Pagar P-078 en cap-38.
-
-**A-5. Cap-33: Caroline toca el casco sentada en el canto rodado.**
-
-El beat 9 dice: «queda ausente, sentada en el canto rodado con la mano todavía en el aire». El casco está en el labio del bajo, y el que lo sostiene tiene el agua a la cintura (cap-32 y cap-33). Para tocarlo, Caroline tiene que estar en el agua. Y R2 dice que el ausente conserva la postura que tenía, así que tiene que quedar de pie en el agua.
-
-Lo mismo, más leve, con Tomás: «lo deja a un palmo del casco, a los noventa años, con el agua a las rodillas» (escena 5). A un palmo del casco el agua llega a la cintura, como dicen cap-34 y R11 («con el agua a cinco grados»). Las rodillas valen para Olaciregui, que agarra a Ismael con el brazo estirado.
-
-**Arreglo:**
-- Caroline queda ausente de pie en el agua hasta la cintura, con la mano a un palmo del casco. La sacan dos peregrinos y la sientan en el canto rodado (R4).
-- Tomás tiene el agua a la cintura.
-
-**A-6. Pedro tiene 64 en julio y agosto, no 65 (heredado: A-4 de la Parte Cuatro).**
-
-Pedro nació el 11 de septiembre de 1961.
-- **Cap-32.** El encabezado («Pedro Freire, 65 años, capitán de navío retirado, dos stents.») y, peor, el gancho, en la voz del narrador desde su POV: «Sesenta y cinco años, dos stents, el agua a cinco grados.» La ficha lo repite en la escena 3, en Escena grande y en Necesidades.
-- **Cap-34.** «Pedro Freire, 65 años.», y la necesidad de investigación 2.
-- **Cap-36.** «Pedro Freire, 65 años, retirado, dos semanas después de la angioplastia.» Es agosto.
-
-Cap-38 (desde el 20 de septiembre) está bien.
-
-**Arreglo:** "64 años, cumple 65 en septiembre" en los encabezados, y "sesenta y cuatro" en el gancho de cap-32.
-
-**A-7. Cap-31 no lista el pago de P-075.**
-
-El ledger paga en cap-31 P-075, el manuscrito alemán que Lucía fotografió en cap-01, además de P-033. La ficha hace el pago (beat 7: Dekker traduce las fotos de abril), pero en «Promesas que paga» solo lista P-033. Sin la línea, `libro.py` deja P-075 abierta.
-
-**Arreglo:** agregar "**P-075** El manuscrito alemán del lote Huemul: Dekker traduce las fotos que Lucía tomó en abril, al lado de la planilla (desarme de PF-08)."
+- **cap-31:** P-504 en Promesas que siembra, en lugar de «Progreso de P-035 / H-11». P-035 es la de los lóbulos; la estación es la firma de R21.
+- **cap-33:** progreso de P-504 ("Kp 0").
+- **cap-35:** P-505 en Promesas que siembra (el gancho).
+- **cap-36:** progreso de P-505 (beat 9).
+- **cap-37:** P-504 y P-505 en Promesas que paga.
+- **Paso serializado:** cap-99 tiene que pasar las dos de "sin ID" a sus pagos.
 
 ---
 
 ## 4. NOTA
 
-**N-1. `decisiones/parte-5.md`, pedido 1:** «(barcaza, rampa, malacate, eslingas, miércoles 22)». La Parte Cuatro (G-1) dejó el plan de Valeria sin fecha: el 22 lo deduce Pedro y lo dice Olaciregui en cap-30. Cap-31 ya lo respeta. Hay que sacar "miércoles 22" del pedido para que el paso serializado no lo vuelva a meter en cap-28 o cap-29.
+**N-1. Listados de promesas.**
+- **Cap-38** siembra **P-097** («Rosa que anota algo con birome verde y no dice qué»), que paga cap-99, y dice «Ninguna nueva». Listarla.
+- **Cap-36** paga **P-098** (la caja de plomo chica de cap-18, «una caja de plomo chica (H-9)») y solo la nombra dentro de P-051. Listarla.
+- **Cap-33 y cap-34** pagan **P-099** (Nadia: el suero, "nadie toca solo", sacar, separar, abrigar) y no la listan.
+- **Cap-34** lista «**P-027** Ibarra no vuelve a tocar el objeto: aplica la orden sin tocar nada.» El ledger cambió esa promesa en la Parte Dos. Ahora es "Ibarra no vuelve a sacarse los guantes", y el pago es que Gendarmería lo baja «con los guantes de cuero puestos» (beat 10). Corregir la descripción.
+- **Cap-35** paga **P-031** «en boca de Malena y de los médicos (cuerpos que llegaron al hospital en mantas, ninguno muerto salvo Tomás)», pero ningún beat lo tiene. Media línea en el beat 2, o sacarla de los pagos: ya la pagó cap-34.
 
-**N-2. Cap-37 lista pagos que ya se pagaron:**
-- P-006: «"El nueve de febrero" (eco: la fecha está; la muerte no se muestra)». El ledger la paga en cap-26.
-- P-005: «Es schreibt mit». Ya paga en cap-19.
+**N-2. La curva de los turnos.**
+- Cap-33, escena grande, dice «de 1 h 40 los primeros a menos de una hora hacia las dos».
+- §6: Kreimer, 1 h 15 a la 01:10; el turno de Ismael a las 02:05, unos 68 minutos, la mitad para cada uno; Lucía, 1 h 10 a las 02:55.
 
-Las dos son ecos y van como progreso (`decisiones/parte-4.md`: «Promesas que paga» solo con pagos reales).
+A las dos todavía cuesta algo más de una hora, y el turno de Lucía a las 02:55, con la vigilia más alta (~3,8), cuesta más que el de Ismael a las 02:05. Para el escritor alcanza *de 1 h 40 a algo más de una hora hacia las dos*. Lo de las 02:55 es de `sistema.md` §6 (pedido al arquitecto): o Lucía sostiene algo más de diez minutos, o vuelve antes de las 04:15. "Tres y cincuenta" y la hora de su regreso no dependen de que sean las 04:15 exactas.
 
-También hay que mirar "la fecha está": el objeto no da números ni fechas (R7, `sistema.md` §2). Si la fecha aparece en la ausencia, tiene que ser algo que Hanna dice en voz alta, no un dato.
+**N-3. Kreimer bajo custodia.** Cap-35: «con un policía federal en la puerta». Ninguna ficha lo detiene. Cap-34 le da a Gendarmería a Funes, a Ibarra y a Olaciregui, pero no a Kreimer, que a las 02:14 está ausente en el radio y sale en el bote. Media línea en cap-34, beat 10: un gendarme anota su nombre junto a la manta.
 
-**N-3. P-043, «doscientos once»:** cap-37 la paga con la cifra, pero la cifra la da la Lista en cap-38, como dice la misma ficha (beat 11). En cap-37 el pago es "los nombres enteros"; la cifra es de cap-38. El escritor de cap-37 no puede poner "doscientos once" en la narración: Lucía está ausente y no lo sabe.
+**N-4. Cap-33, escena 1: «que lo duerme fuera de la Anomalía con Hanna adentro (Caroline lo acaba de decir y Olaciregui lo acaba de aceptar)».** Caroline dice Huntsville, robots y "my grandfather's work". Wade no sabe que fuera de la Anomalía se duerme (§7) ni quién es Hanna. Lo de dormirlo con Hanna adentro es la lectura de Lucía. Conviene que el paréntesis diga *(Caroline acaba de decir adónde se lo lleva)*, para que el escritor no le ponga a ella en la boca lo que sabe Lucía.
 
-**N-4. Distancia de la casa del vecino al núcleo.**
-- Cap-31: «lo pone a dos kilómetros por agua del núcleo despierto».
-- Cap-30: «a unos dos kilómetros y medio por agua».
+**N-5. Cap-33: cuatro minutos para mucho.** Entre las 22:20 (fin de las ofertas) y las 22:24 (Lucía entra al agua) caben la cuenta, la discusión con Nadia, el radio con la piedra blanca, los tres fogones, la subida de Valeria al túnel, la bajada a empujones y el pase de la planilla a Gastón. Las 22:24 son fijas (§6: Pedro sostiene 12 minutos). Solución barata: la cuenta y el radio son órdenes dichas en esos cuatro minutos; los fogones y lo de Valeria pasan mientras Lucía está en el agua, y ella los ve desde ahí. El beat 6 lo admite si se reordena.
 
-Las dos caben en R15 (menos de tres kilómetros). Hay que elegir una; sugiero la de cap-30, que es la que vio Pedro con los prismáticos.
+**N-6. Cap-38: «tiene desde el 2 de octubre el alta del neurólogo para manejar».** Es dos días después de once días de estupor con sonda. La ficha ya lo manda al dossier (punto 4). Si el dossier no lo sostiene, maneja Malena o el viaje se corre unos días: la caleta es del 3 al 6 y el domingo 11 no se mueve.
 
-**N-5. Cap-35:**
-- «La Chola, que el vecino cuida desde el 30 de junio». El incendio es la madrugada del 1 de julio (cap-23: los bomberos vinieron a las seis y media). Mejor: "desde el incendio".
-- «el agua del 22 y el cáncer de páncreas»: el turno de Kreimer fue a la 01:10 del jueves 23. "El agua de esa noche" no se equivoca.
-
-**N-6. Cap-38, «"Treinta de septiembre. Once y diez. Once días."»** Lucía suelta «hacia las once de la noche» del 19, así que a las 11:10 del 30 pasaron diez días y medio. La tabla dice "unos once días" y en la cuenta está bien. Pero es un parte de Pedro, el hombre que no redondea, a una física que pregunta la hora. Hay dos salidas: "Diez días y medio", o que despierte el 30 a la noche. La primera le queda mejor a Pedro.
-
-**N-7. Siembras sin ID en cap-31.**
-- La franja bajo la ladera rayada a lápiz («Ahí no se sienta nadie») se paga en cap-33 y cap-34.
-- El agua a cinco grados en boca de Nadia es una siembra del clímax que `revelaciones.md` §6 deja sin ID a propósito.
-
-No las di de alta en el ledger para no crear IDs que las fichas no usan. Si el paso serializado quiere que `libro.py` siga la franja, puede ser P-503, con siembra en cap-31 y pago en cap-33 y cap-34.
+**N-7. Para el paso serializado: dos promesas sin pago y la Parte Cinco es la última oportunidad.**
+- **P-100** (la cara del muchacho del fósforo) y **P-102** («Hice ruido.») siguen sin ficha que las pague, y al cierre de la Parte Cinco no puede quedar ninguna abierta sin plan.
+- P-102 cabe en esta Parte sin costo, en cap-33 (beat 2, entre las ofertas) o en cap-36 (Valeria en la vereda, «No dijo nada. Ni el nombre.», con una línea sobre la filtración que ella encontró en el archivo).
+- P-100 es de cap-22 o cap-28, como propone el ledger.
 
 ---
 
 ## 5. Cambios en `ledger.md`
 
-Altas, con ancla vacía hasta que exista el texto:
-- **P-072.** La promesa de Pedro a Malena. Siembra en cap-31; pago en cap-32 (la rompe) y cap-36.
-- **P-501.** El oficial del parte. Siembra en cap-34; progreso en cap-35; pago en cap-37; consecuencia en cap-38. Es el bloque propio de `decisiones/parte-5.md`; dejé el número que usan las fichas, y el paso serializado puede renumerarla.
-- **P-502.** La credencial de Lucía. Siembra en cap-35; pago en cap-37. Mismo bloque.
+Alta, con ancla vacía hasta que exista el texto:
+- **P-504. La estación magnética de Gastón frente al Brazo.** Siembra en cap-31 (la instala en el patio del vecino, la víspera); progreso en cap-33 ("Kp 0"); pago en cap-37 (la caída local de las 2:14, sin explicación natural; desarma PF-12); consecuencia en cap-99 (la nota le llega a Abigail). Es distinta de P-035.
+- **P-505. El pedido de sesión de Lucía.** Siembra en cap-35 (el escrito del viernes 31); progreso en cap-36 («Te van a decir que no.»); pago en cap-37 (la resolución que lo niega, cita la planilla y Malena publica); consecuencia en cap-99.
 
-Correcciones:
-- **P-038:** el pago pasa a "cap-33 (Caroline paga su pedido imposible); cap-34 (Lucía releva a Tomás)". Cap-33 lo paga y cap-34 lo repite con el relevo.
-- **P-056:** "la entrada de abril" pasa a "la entrada del 28/3, 03:40", y se agrega la del 23/7 en cap-36 (A-2).
-- **P-077 y P-078:** la nota "ninguna ficha lo paga" ahora remite a A-3 y A-4.
+Correcciones (pedido 19 de `decisiones/parte-5.md` y esta vuelta):
+- **P-011:** progreso en cap-35 (devuelta a Pedro) y cap-36 (declarada, sin secuestro).
+- **P-042:** cap-36 queda como progreso, con H-41 en las cajas (A-5 de la vuelta 2, resuelto); cap-37, el pago.
+- **P-079:** eco en cap-33 (el guante acomodado, no sacado) y cap-34; la contradicción de la vuelta 2 queda resuelta.
+- **P-089:** progreso en cap-31 (Nadia, sin repetir la cifra); sale la nota de A-9.
+- **P-092:** progreso en cap-31 y cap-32; pago en cap-33 (la planilla) y cap-34 (la llamada de las 22:35).
+- **P-501:** la consecuencia de cap-38 suma «Sabíamos que esta noche estaba él.»; nota a A-6.
+- **P-503:** nota: A-3 de la vuelta 2 resuelto, con el resto que señala A-1.
 
-Lo que cap-31 a cap-38 pagan coincide con la columna de pago del ledger en estas promesas: P-005, P-007, P-008, P-011, P-013, P-018, P-024, P-026 a P-032, P-035, P-036, P-039 a P-043, P-047 a P-055, P-057, P-058, P-065 a P-068, P-070, P-071 y P-074.
+Ya estaban hechos en el ledger: P-057 sembrada en cap-34; P-080 y P-087 con pago en cap-35; P-086 con pago en cap-35 y cap-37; P-078 con progreso en cap-33 y cap-34 y pago en cap-38; P-043 dividida entre cap-37 y cap-38.
 
-Las excepciones:
-- P-075 no está listada en cap-31 (A-7).
-- P-077 y P-078 no tienen pago (A-3 y A-4).
-- P-006 y P-005 aparecen como pagos en cap-37 y son ecos (N-2).
+Pendientes de las fichas, sin cambio en el ledger hasta que se corrijan:
+- P-074, la frase (A-3);
+- P-094, el pago en cap-31 (A-9);
+- P-101, el pago en cap-35 (A-8);
+- P-097, P-098 y P-099, los listados (N-1).
 
-No hay pagos sin siembra. Quedan abiertas a propósito, con pago en cap-99: P-009, P-010, P-035 (consecuencia), P-045, P-046 y P-070.
+**Pagos.** Lo que cap-31 a cap-38 pagan coincide con la columna de pago del ledger en: P-007, P-008, P-011, P-013, P-024, P-026 a P-033, P-035, P-036, P-038 a P-043, P-047 a P-055, P-057, P-058, P-065 a P-068, P-070 a P-072, P-074, P-075, P-077, P-078, P-080, P-083, P-086 a P-092 y P-501 a P-503.
+
+Las excepciones son:
+- los pagos que hacen las fichas sin listarlos (N-1: P-097, P-098 y P-099; A-8: P-101);
+- el que el ledger pone en cap-31 y la ficha no hace en página (A-9: P-094).
+
+Ningún pago de la Parte queda sin siembra, una vez que existen P-504 y P-505. Quedan abiertas a propósito, con pago en cap-99: P-009, P-010, P-035 (consecuencia), P-045, P-046, P-056 (la entrada del 28 de marzo), P-070 (Namibia), P-097, P-504 y P-505 (las consecuencias).
 
 ---
 

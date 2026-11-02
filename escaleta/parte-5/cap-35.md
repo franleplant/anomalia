@@ -28,14 +28,14 @@ Clima: después de la nevada del 22, frío seco; el paso Samoré cerrado por nev
 
 ### Escena 1 — Cardiología (escena de reacción)
 - **Objetivo de Lucía:** comprobar con sus ojos la cifra que le dieron: que Pedro está vivo y cuánto le costó.
-- **Conflicto:** Pedro lo minimiza todo; Malena le cuenta lo que su padre no dice: el segundo infarto se confirmó en la ambulancia, la angioplastia, daño permanente, no vuelve a navegar. En la tele del pasillo, Hollis detenido en el paso Samoré, cerrado por la nevada; Caroline, que cruzó el jueves antes del cierre, ya está en Chile, cubierta por una nota de Estados Unidos. Susana llega con dos táperes: uno para Lucía y otro "para el capitán".
+- **Conflicto:** Pedro lo minimiza todo; Malena le cuenta lo que su padre no dice: el segundo infarto se confirmó en la ambulancia, la angioplastia, daño permanente, no vuelve a navegar. Susana llega con dos táperes: uno para Lucía y otro "para el capitán".
 - **Resultado:** sí, pero. Está vivo; no va a volver a ser el que era. La jueza la cita para el día siguiente en el galpón, y Lucía dice que va a pedir que la escuchen otro día. Pedro, que la oye desde la cama, le ordena ir: "Andá a declarar lo que vimos."
 - **La decisión:** obedecerle, por primera vez una orden de él, y dejar la guardia junto a la cama. Costo: deja a Pedro con Malena, sin ella, en los días en que el corazón decide; y acepta que él ya no le pide que se cuide sino que hable. Pregunta moral: el cuidado de uno contra el testimonio que les debe a todos.
 
 ### Escena 2 — El galpón
 - **Objetivo de Lucía:** que el núcleo no salga de la Argentina.
-- **Conflicto:** la jueza la cita como testigo en el galpón del puerto de La Villa, donde Prefectura guarda el "elemento secuestrado en la causa": Estados Unidos pidió por nota llevárselo para "análisis"; la Cancillería pide prudencia. La jueza le pregunta lo único que importa: cómo sabe lo que dice la planilla. Lucía puede contestar con los números de la playa, que vieron trescientos, o con la verdad entera: que usó la astilla, sin permiso, desde mayo, en su laboratorio, en Mar del Plata, en la caleta y en Capilla. La segunda respuesta la vuelve sospechosa en su propia causa. Que fuera de acá se duerme (R8), el lector ya lo oyó en la playa: a la jueza le llega en una línea. Los prefectos lo custodian de espaldas desde la primera noche, cuando dos perdieron minutos mirándolo (R15); entre ellos está el oficial joven que escribió el parte de Pedro en la playa.
-- **Resultado:** sí, pero. La jueza la escucha, ve la planilla y la memoria con el video del cesio, pregunta dónde está la astilla (Lucía la tiene en el bolso desde mayo, prestada; es de Javier Freire: "La declara su hijo"), ordena que no salga del país "por ahora" y le dice que es testigo, no perito: no lo va a tocar.
+- **Conflicto:** la jueza la cita como testigo en el galpón del puerto de La Villa, donde Prefectura guarda el "elemento secuestrado en la causa": Estados Unidos pidió por nota llevárselo para "análisis" y, en la misma nota, la liberación de un ciudadano detenido el viernes en el paso Samoré, cerrado por la nevada, con una camioneta llena de equipos: Hollis, el que tiró al cable (Caroline cruzó a Chile el jueves, antes del cierre); la Cancillería pide prudencia. La jueza le pregunta lo único que importa: cómo sabe lo que dice la planilla. Lucía puede contestar con los números de la playa, que vieron trescientos, o con la verdad entera: que usó la astilla, sin permiso, desde mayo, en su laboratorio, en Mar del Plata, en la caleta y en Capilla. La segunda respuesta la vuelve sospechosa en su propia causa, y desmiente lo que firmó en mayo en el acta del allanamiento («Era de un particular. Se la devolví.»), que la jueza tiene en la carpeta. Que fuera de acá se duerme (R8), el lector ya lo oyó en la playa: a la jueza le llega en una línea. Los prefectos lo custodian de espaldas desde la primera noche, cuando dos perdieron minutos mirándolo (R15); entre ellos está el oficial joven que escribió el parte de Pedro en la playa.
+- **Resultado:** sí, pero. La jueza la escucha, ve la planilla y la memoria con el video del cesio, pregunta dónde está la astilla (Lucía la tiene en el bolso desde mayo, prestada; es de Javier Freire: "La declara su hijo") y dice dos cosas por separado: el núcleo no sale del país "por ahora"; y a Lucía, que acaba de desmentir un acta firmada, le pide el pasaporte: no sale del país mientras dure la causa. Es testigo, no perito: no lo va a tocar.
 - **La decisión:** confesar la astilla, con fechas y lugares, y sacar de entre las hojas de la planilla la memoria con el video del cesio (el Geiger en cero, ella once minutos inmóvil, que no publicó en mayo) para que la planilla valga como prueba. Costo: queda como sospechosa en su propia causa, y el núcleo se vuelve asunto de Estados. Pregunta moral: callar para conservar una chance de tocarlo, o hablar aunque la deje afuera.
 
 ### Escena 3 — La orilla y la barrera
@@ -52,15 +52,15 @@ Clima: después de la nevada del 22, frío seco; el paso Samoré cerrado por nev
 
 ## Beats
 1. **Apertura, en diálogo.** Pedro, en la cama de cardiología, le dice a la enfermera que esa ventana no da al norte, que da al nornordeste, "medio cuarta". Lucía entra en ese momento y le corrige los miligramos que él acaba de decir de memoria. La enfermera los deja solos.
-2. Malena, en el pasillo, le dice lo que su padre no dijo: el segundo infarto, confirmado en la ambulancia; la angioplastia; daño permanente. En la tele, Hollis detenido en el paso Samoré, cerrado por la nevada, con una camioneta llena de equipos; "la presidenta de Wade", en Chile desde el jueves. Susana llega con dos táperes: "Este es para el capitán." Lucía dice que mañana no va al galpón; Pedro, desde la cama: "Andá a declarar lo que vimos." Ella va.
+2. Malena, en el pasillo, le dice lo que su padre no dijo: el segundo infarto, confirmado en la ambulancia; la angioplastia; daño permanente. Susana llega con dos táperes: "Este es para el capitán." Lucía dice que mañana no va al galpón; Pedro, desde la cama: "Andá a declarar lo que vimos." Ella va.
 3. El galpón del puerto de La Villa: chapa, cemento, la lona sobre el casco; los prefectos de espaldas, mirando la puerta. El oficial joven de la playa le hace a Lucía un gesto corto con la cabeza.
-4. La jueza: la nota de Estados Unidos, la Cancillería. Lucía saca la planilla. La jueza le pregunta cómo sabe lo que dice ese papel. Lucía tarda y le dice cómo: con la astilla, sin permiso, desde mayo, con fechas y lugares; saca de entre las hojas la memoria y la deja al lado de la planilla: el video de Mar del Plata, el Geiger en cero, ella once minutos inmóvil. La jueza deja de escribir. Pregunta dónde está la astilla. "En mi bolso. Es de Javier Freire; me la prestaron. La declara su hijo." Esa noche, en cardiología, Lucía deja el pañuelo de Javier con la astilla adentro en la mesa de luz de Pedro: "Es de tu papá. Declarala vos." Pedro la guarda en el cajón sin abrir el pañuelo. Que lejos de acá se duerme va en una línea. La jueza: "Usted es testigo, doctora. No es perito." No va a salir del país "por ahora".
+4. La jueza: la nota de Estados Unidos, que pide el elemento y la liberación de un ciudadano detenido en Samoré (Hollis); la Cancillería. Lucía saca la planilla. La jueza le pregunta cómo sabe lo que dice ese papel. Lucía tarda y le dice cómo: con la astilla, sin permiso, desde mayo, con fechas y lugares; saca de entre las hojas la memoria y la deja al lado de la planilla: el video de Mar del Plata, el Geiger en cero, ella once minutos inmóvil. La jueza deja de escribir. Pregunta dónde está la astilla, abre la carpeta en el acta del allanamiento de mayo y lee en voz alta: «Era de un particular. Se la devolví.» Lucía: "En mayo firmé que la había devuelto. No la devolví. Está en mi bolso. Es de Javier Freire; me la prestaron. La declara su hijo." Esa noche, en cardiología, Lucía deja el pañuelo de Javier con la astilla adentro en la mesa de luz de Pedro: "Es de tu papá. Declarala vos." Pedro la guarda en el cajón sin abrir el pañuelo. Que lejos de acá se duerme va en una línea. La jueza: "Usted es testigo, doctora. No es perito." El núcleo no sale del país "por ahora"; a Lucía le pide el pasaporte.
 5. El entierro en el cementerio del pueblo, con nieve en los bordes. La ceremonia en la orilla del Brazo, frente a la ceniza: la chapa retorcida, y entre los escombros, el reloj de pared derretido, con las agujas pegadas a la esfera. Le piden que diga algo. No dice nada. El vecino, al lado, cuenta que vino un perito del juzgado y que el acta del incendio ya no dice "estufa a leña".
 6. La Chola se le sube a la falda. El vecino: "Llévesela. A usted la eligió." Lucía la lleva en el auto, en una caja de cartón con agujeros, hablándole de usted sin darse cuenta.
 7. En la Bustillo, de vuelta, la credencial no abre la barrera del personal. El guardia, que la conoce, le dice que tiene orden. Desde la parada del colectivo ve el pabellón del lote Huemul con dos prefectos de espaldas en la puerta y el sello del juzgado; uno es el del parte: el destacamento vino con el elemento. Guarda la credencial en la billetera.
 8. El miércoles 29, la habitación de Kreimer, dos pisos abajo de Pedro (los dos declararon el 28, cada uno en su cama); el policía en la puerta. Lucía deja la bolsa de facturas en la mesa de luz. Kreimer limpia los anteojos. No se explica. Pregunta cuánto le cobró el turno. "Una hora quince." Él asiente como cuando ella le traía una corrida limpia.
 9. Ella no le dice que lo perdona. Se va. El jueves 30 la cama está deshecha y el policía ya no está.
-10. **Gancho.** El viernes 31, en la cocina de Melipal, con la Chola en la silla de enfrente, Lucía escribe a la jueza pidiendo una sesión con el núcleo, con su nombre y su número de documento. Lo manda. ¿La va a dejar tocarlo?
+10. **Gancho.** El viernes 31, en la cocina de Melipal, con la Chola en la silla de enfrente, Lucía escribe a la jueza pidiendo una sesión con el núcleo, con su nombre y su número de documento. Lo manda. Después saca de la billetera la credencial que no abrió la barrera y la pone al lado del teléfono. ¿Qué va a hacer cuando le digan que no?
 
 ## Emoción
 - **Alivio y miedo** en los beats 1 y 2: el humor de hospital carga cap-08 (Pedro le corrige al mozo el rumbo de la ventana) y cap-13 (ella le corrige la dosis). Subtexto: los dos hablan de rumbos y miligramos para no hablar de Tomás, que murió a dos metros de los dos.
@@ -77,7 +77,7 @@ El hospital: Pedro corrigiéndole a la enfermera el rumbo de la ventana ("medio 
 - **R-05 Lucía y Kreimer:** la visita del 29 con facturas; él no se explica, ella no lo perdona en palabras; muere el 30. Estado: cerrada sin perdón en palabras.
 - **R-08 Lucía y Tomás:** el entierro; la ceremonia; la Chola se queda con ella. Estado: cerrada sin despedida.
 - **R-19 El oficial del parte:** el único prefecto que la mira; después, en la puerta del pabellón. Estado: el que mira.
-- Hilos que mueve: H-01 (R8, R15 en custodia), H-03 (cierra: Kreimer declara y muere), H-04 (el entierro), H-06 (Hollis detenido en Samoré; Estados Unidos reclama), H-13 (elemento secuestrado; el traslado al Centro Atómico), H-15 (cardiología; los miligramos).
+- Hilos que mueve: H-01 (R8, R15 en custodia), H-03 (cierra: Kreimer declara y muere), H-04 (el entierro), H-06 (Hollis detenido en Samoré, en la nota de Estados Unidos que reclama el elemento), H-13 (elemento secuestrado; el traslado al Centro Atómico), H-15 (cardiología; los miligramos).
 
 ## Escena grande
 Ninguna.
@@ -87,9 +87,10 @@ Ninguna.
 - **Progreso de P-501** (el oficial del parte): de espaldas como los demás en el galpón, le hace a Lucía un gesto con la cabeza.
 - **Progreso de P-011** (la astilla): la jueza sabe que existe; Lucía, que la tenía prestada desde cap-09, se la devuelve a Pedro en el pañuelo para que la declare él (cap-36); en cap-38 vuelve a ella, "Es tuya".
 - **Eco de P-014 y P-015** (Kreimer): las facturas y "una hora quince".
+- **P-505** (bloque de la Parte Cinco) **El pedido de sesión de Lucía**: el escrito del viernes 31 a la jueza, con su nombre y su documento, y la credencial al lado del teléfono (progreso: cap-36, «Te van a decir que no.»; pago: cap-37, la resolución que lo niega, cita la planilla y Malena publica; consecuencia: cap-99).
 
 ## Promesas que paga
-- **P-031** Al ausente se lo carga: la cuenta de lo que hicieron en la playa, en boca de Malena y de los médicos (cuerpos que llegaron al hospital en mantas, ninguno muerto salvo Tomás).
+- **P-101** La mentira del acta del allanamiento (cap-10, «Era de un particular. Se la devolví.»): la jueza la lee en voz alta; Lucía: "En mayo firmé que la había devuelto. No la devolví." Es lo que la vuelve sospechosa en su propia causa.
 - **P-040** El corazón de Pedro: el segundo infarto confirmado; daño permanente.
 - **P-067** La jueza federal: retiene el núcleo como elemento secuestrado y lo manda al Centro Atómico.
 - **P-080** La memoria con el video del cesio: guardada entre las hojas de la planilla desde cap-12, sale a la mesa de la jueza (el silencio de mayo, que protegía al testigo, se rompe para que el testigo se quede en el país).
@@ -105,14 +106,14 @@ Ninguna para el lector: que lejos de la Anomalía el núcleo se duerme ya lo dij
 
 ## Recordatorios
 - **Susana** (última escena en cap-29): con un táper, terminándole a alguien una frase.
-- **Hollis** (cap-33): en la tele, detenido en Samoré.
+- **Hollis** (cap-33): en la nota de Estados Unidos, detenido en Samoré (no hay tele en este capítulo).
 - **La Chola** (cap-31, en el alféizar del vecino): no se deja agarrar; elige.
 - **Las facturas de Kreimer** (cap-01).
 - **El oficial del parte** (cap-34): el único prefecto que la mira.
 - **La memoria del video del cesio** (cap-12): entre las hojas de la planilla desde mayo; aparece cuando la saca, sin historia.
 
 ## Exposición
-- **NECESARIO 1.** El núcleo queda en la Argentina como elemento secuestrado, y Lucía queda como testigo y sospechosa: confesó la astilla. Vía: **conflicto** (la jueza le pregunta cómo lo sabe, con la planilla y la memoria en la mesa y la nota de Estados Unidos al lado).
+- **NECESARIO 1.** El núcleo queda en la Argentina como elemento secuestrado, y Lucía queda como testigo y sospechosa: confesó la astilla, desmintió el acta de mayo y entrega el pasaporte. Vía: **conflicto** (la jueza le pregunta cómo lo sabe, con la planilla y la memoria en la mesa y la nota de Estados Unidos al lado).
 - **NECESARIO 2.** El núcleo va al pabellón del lote Huemul del Centro Atómico, bajo Prefectura y sello del juzgado, y la CNEA no deja entrar a Lucía. Vía: **conflicto** (la barrera que no abre).
 - **NECESARIO 3.** El segundo infarto de Pedro, con daño permanente. Vía: **discusión** (Malena en el pasillo contra lo que su padre minimiza).
 - TEXTURA: Hollis en Samoré; la causa con "elemento secuestrado"; la caja de cartón con agujeros.
@@ -126,7 +127,7 @@ Ninguna para el lector: que lejos de la Anomalía el núcleo se duerme ya lo dij
 **En diálogo**: Pedro le corrige a la enfermera el rumbo de la ventana. Contrapunto con el epígrafe (Tomás, 16 años, 1952: pedido, ninguno; 3 h): el chico que no pidió nada y se fue, en la cabeza del capítulo en que lo entierran por haberse quedado.
 
 ## Gancho final
-**Pregunta**: Lucía manda el escrito pidiendo una sesión; si la jueza la va a dejar tocarlo. No repite el tipo de cap-34 (imagen).
+**Pregunta**: Lucía manda el escrito pidiendo una sesión y pone la credencial al lado del teléfono; qué va a hacer cuando le digan que no (que le van a decir que no lo sabe ella y lo sabe el lector). No repite el tipo de cap-34 (imagen).
 
 ## Necesidades de investigación
 1. **Hospital Zonal de Bariloche**: cardiología y angioplastia; si un paciente bajo custodia judicial puede estar internado en el mismo hospital; cómo declara un imputado desde la cama (`final.md` §14).
@@ -135,3 +136,4 @@ Ninguna para el lector: que lejos de la Anomalía el núcleo se duerme ya lo dij
 4. **Nota diplomática** de Estados Unidos pidiendo un "elemento secuestrado" en una causa argentina: qué forma tiene, a quién va, qué contesta la Cancillería (sin afirmar nada falso: la escena lo resume).
 5. **Paso Samoré cerrado el 24 de julio de 2026** (HECHO, `patagonia-hoy.md`): qué hace Gendarmería en el control del lado argentino con un extranjero que quiere salir.
 6. **Gatos y mudanzas**: si una gata vieja tolera un viaje de ochenta kilómetros en caja (textura).
+7. **Testigo que se vuelve sospechosa en la misma declaración**: si la jueza puede retenerle el pasaporte o prohibirle salir del país en ese acto, y cómo consta un acta firmada que la propia declarante desmiente.
