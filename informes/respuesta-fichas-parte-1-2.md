@@ -1,26 +1,26 @@
-# Respuesta a las críticas de las fichas de la Parte Uno, vuelta 2 (cap-01 a cap-07)
+# Respuesta a las críticas de las fichas de la Parte Uno, vuelta 4 (cap-01 a cap-07)
 
-Arquitecto. Responde a `informes/estructura-fichas-parte-1-2.md` (editor estructural: 2 ALTA, 4 MEDIA, 5 BAJA) y a `informes/critica-continuidad-fichas-parte-1-2.md` (continuidad: 1 GRAVE, 4 AJUSTA, 8 NOTAS). Para cada punto digo si quedó **corregido** (y dónde) o **rechazado** (y por qué), y qué agrega y qué saca.
+Arquitecto. Responde a `informes/estructura-fichas-parte-1-2.md` (editor estructural, vuelta 4: 1 ALTA, 2 MEDIA, 6 BAJA) y a `informes/critica-continuidad-fichas-parte-1-2.md` (continuidad, vuelta 2: 1 GRAVE, 4 AJUSTA, 4 NOTAS). Para cada punto digo si quedó **corregido** (y dónde) o **rechazado** (y por qué), y qué agrega y qué saca.
 
-Corregí `escaleta/parte-1/cap-01.md` a `cap-07.md` (cap-06 sin cambio de palabras) y `decisiones/parte-1.md`. En el §1.2 de ese archivo van las filas R-19 a R-29. Los pedidos 1, 3, 12, 13, 18 y 22 quedan reescritos, y el 25 al 29 son nuevos. Lo que toca a la biblia, al ledger o a fichas de otras Partes va como pedido, porque en este paso escribo solo en mi carpeta.
+Corregí `escaleta/parte-1/cap-02.md`, `cap-03.md`, `cap-04.md`, `cap-05.md` y `cap-07.md` (cap-01 y cap-06 no cambian) y `decisiones/parte-1.md`: filas R-39 a R-43 en el §1.5 y pedidos 41 a 46 en el §2. Lo que toca a la biblia, al ledger o a fichas de otras Partes va como pedido, porque en este paso escribo solo en mi carpeta.
 
 **Balance.**
 
 Lo que se agrega:
-- el pie de una figura corregido en el PDF;
-- una pantalla de contraseña que se cierra;
-- la vista de Tomás que pasa del camino a la ladera, y la radio contra la que pone en hora los relojes;
-- una línea de oficial sobre la radiación;
-- el gesto de Pedro de pedir el cuaderno;
-- la foto de un loco en una vitrina.
+- una tercera razón de oficio de Pedro, una línea;
+- un favor de Kreimer en una llamada que ya existía, una línea;
+- un cajón con llave en cap-03, en lugar de un bolsillo;
+- un formulario en la biblioteca de la Base, media línea;
+- una mirada de Pedro al sedán.
 
 Lo que se saca:
-- la lectura de "papeles de marinero" del atado de Javier;
-- "la atención de quien espera";
-- la manía de Malena que nadie había sembrado;
-- la escena de Gastón en la sala de la computadora, que pasa a ser una frase suya.
+- la anécdota del ozono (unas 150 palabras de la escena más cargada de la Parte);
+- "por el remito" en la llamada de Malena;
+- el segundo bolsillo seguido de cap-03;
+- "Pedro no lo piensa";
+- la insistencia de Rosa que cap-04 ya no tiene.
 
-No entran personajes, escenas ni palabras: la Parte sigue en 34.500. Cada agregado es una o dos líneas dentro de una escena que ya existía, y casi todos cierran un hueco que el lector le habría cobrado al autor.
+No entran personajes ni escenas. La Parte sigue en 34.500 palabras: la escena 2 de cap-05 gana una línea de Kreimer y pierde la anécdota. Ninguna corrección agrega una explicación: tres convierten en decisión de un personaje lo que hoy parecía descuido del autor (la foto de Pedro, el instrumento libre, la muestra a salvo).
 
 ---
 
@@ -28,41 +28,52 @@ No entran personajes, escenas ni palabras: la Parte sigue en 34.500. Cada agrega
 
 ### ALTA
 
-**ALTA-1. Un dato que diga que la filtración salió del correo.** Corregido en cap-05 (R-19).
-- **Escena 1.** El miércoles a la mañana Lucía exporta el PDF y ve que el pie de la figura 3 todavía dice "dos corridas". Kreimer ya está en la puerta, así que lo corrige a mano en el PDF y no en el archivo: "tres corridas; 13/4, 22:41". Lo manda desde su correo del Centro y cierra el correo. El archivo que queda abierto en la pantalla de la sala tiene el pie viejo.
-- **Escena 2.** El portal publica la figura 3 con el pie nuevo. Lucía la ve en el teléfono, en el hall, antes de que llegue el estudiante.
-- **Beats 2, 3, 9 y 10.** Los datos pasan a ser cinco (el renglón, el pendrive, el "enviado a", la nota y la figura), y el estudiante es el sexto.
-- **Objetivo, Revelación, Emoción, Pistas, Exposición, P-015.** Se corrigieron para decir que el borrador estuvo en la pantalla de todos, pero que la versión que salió es la que solo tuvo Kreimer.
-- **Por qué el pie y no otra cosa.** Elegí el pie y no una figura agregada o el encabezado del PDF. Una figura nueva pide explicar por qué no estaba en el archivo. El encabezado lo podría tener también alguien que imprimiera desde la pantalla. El pie corregido solo en el PDF es oficio puro: se escribe en una línea y no admite otra lectura.
-- **Qué cuesta.** Dos líneas en cap-05 y la figura en el pedido 13 a cap-25 y cap-26. Con esto la culpa de "Le eché la culpa a Gastón" existe en página.
-
-**ALTA-2. Tomás pierde los minutos por la razón que dice la regla.** Corregido en cap-06 (R-23), junto con A-1 de continuidad.
-- **Escena 2 y beat 5.** Tomás espera de pie mirando el camino y el agua. Cuando piensa que, si no vienen, "va a pasar algo", la vista se le va a la ladera, a la tierra que se cerró, y piensa en lo que el visitante viene a preguntarle cada año, sin nombrarlo. Ahí pierde los once minutos.
-- **Lo que sale.** "Mira con la atención de quien espera."
-- **Reglas.** Dicen que la espera no cobra y que cobra la ladera, y que R16 queda mostrada en página. P-060 se corrigió en el mismo sentido.
-- **Lo que no cambia.** Las sillas siguen sin describirse, y la lancha no se ata a la visita. RV-07 queda a salvo.
-- **Qué cuesta.** Una línea.
+**ALTA-1. La foto de la astilla es un riesgo que Pedro calcula.** Corregido en cap-07, escena 3 y beat 9 (R-39).
+- Después de «papel y no correo» y «recepción y no cita» entra una tercera razón, del mismo oficial: **la foto pasa y el nombre no**. A la casilla de la física de los marcianos le llegan desde el jueves cien fotos de piedras negras; para el que la lea, una más no dice nada; lo único que la distingue es la regla, y la regla la lee una física, no un revisor. "Zubiría", en cambio, se lo dice todo a quien lo leyó el lunes 27. Pedro decide que el riesgo vale.
+- La razón ya estaba en la ficha como nota para el escritor («un loco no pone escala») y en cap-05 («un señor que manda la foto de su "pedazo de la nave"… sin escala»). Ahora es el cálculo de Pedro.
+- **Lo que no pido a cap-09.** La Custodia se entera de la astilla por Ibarra, en la cabaña (`facciones.md` §6.2, fila 9-11/5), no por la foto. La apuesta de Pedro sale bien sin que la página lo diga. Para que eso sea cierto en la biblia, el pedido 43 fija que Valeria sigue la ubicación del teléfono de Pedro y no el contenido, y que la revisión no lee el correo de Lucía (es también A-3 de continuidad). La Base de cap-07 ya lo dice así.
+- **Qué cuesta.** Una línea. Agrega una apuesta de Pedro; no agrega escena ni explicación.
 
 ### MEDIA
 
-**MEDIA-1. Javier aprieta la foto de Amparo, no el atado.** Corregido en cap-07 (R-25). El editor corrige su propia propuesta y tiene razón.
-- Javier saca la foto de su mujer a los veinte y la aprieta contra el pecho: "Eso es mío". Rosa le dice "déjesela, don Pedro", le saca la foto de las manos despacio y la vuelve a poner en la caja, encima del atado que nadie desató. La caja va al ropero "para que la foto esté cerca".
-- La foto de cap-04 deja de ser una imagen sin función y pasa a ser la razón visible por la que la caja se queda en Los Tilos.
-- **Qué cuesta.** cap-24 no pierde nada. Los pedidos 12 y 18 cambian "las manos que apretaron el atado" por "la foto de Amparo".
+**MEDIA-1. Kreimer le deja el instrumento.** Corregido en cap-05: escena 2 (tarde), beat 6, Emoción, Relaciones (R-05), Pistas (RV-05), Exposición (NECESARIO 2) e investigación 3 (R-40).
+- En la llamada de «para protegerte», Kreimer le avisa, como favor de maestro, que la revisión se va a llevar la muestra, y que el equipo lo siga usando, que eso lo arregla él con la gerencia. La página no lo subraya. Para el escritor: lo que ella mida pasa por el registro que él lee.
+- La faja va sobre S-114 y sobre las cajas del lote, cada cosa en su lugar: S-114 sale del cajón con llave de la oficina de Lucía (BAJA-1), en una caja con faja y acta que ella firma; las cajas se precintan en el pabellón viejo (corrijo el lugar, como pide 1.19). Su usuario sigue abierto.
+- «Ya no puede medir» pasa a «tiene el instrumento y no tiene qué medir»: la frase de su vida se da vuelta igual, y cap-08 tiene sala.
+- Pistas suma "el equipo seguí usándolo, eso lo arreglo yo" (vis. 1). Cap-10 lee la sesión del 8/5 en el acta; cap-25 lo cobra.
+- Pedidos: cap-08, una línea de Lucía al abrir la sesión (pedido 42); `facciones.md` §6.2, fila del 28/4 al 1/5 (pedido 43, que reemplaza al 37).
+- **Qué cuesta.** Una línea de diálogo en una llamada que ya existía. Le da a Kreimer un gesto entre cap-05 y cap-08 y cierra el agujero del instrumento sin inventar un permiso.
 
-**MEDIA-2. Pedro deja de creer que la astilla quema.** Corregido en cap-04, escena 3, beat 12 y Reglas (R-26). El lunes a la noche, con la astilla en la mesa y la frase de Rosa en el oído, Pedro hace una cuenta de oficial: si fuera lo que pensó el sábado, el viejo, que la tuvo ochenta años, estaría muerto hace cincuenta. Elegí cap-04 y no cap-07, porque así la decisión de llevársela al padre tiene esa razón. El lavado de manos queda como primera reacción. Cuesta una línea.
+**MEDIA-2. El reloj de la escena 2 de cap-05.** Corregido en cap-05, escena 2 y beats 3 a 7 (R-41). Tomé el orden que propone el editor, que es también el de N-2 de continuidad:
+- **mañana, en la oficina:** los portales en el teléfono;
+- **mediodía, en el hall:** el *Nimitz*, el zócalo, la revisión; el mensaje de Gastón y, treinta segundos después, el estudiante;
+- **tarde:** la llamada de Kreimer y la faja;
+- **noche, en Melipal:** el comentario y Susana.
 
-**MEDIA-3. Pedro pide el cuaderno.** Corregido en cap-04, escena 2, beat 8 y Relaciones (R-26). "¿Qué más dijo en marzo, Rosa?", antes de que ella insista. Las entradas no cambian, y "Hay más, don Pedro" queda como la respuesta de Rosa. El cambio de estado de R-03 lo hace ahora Pedro: en cap-02 no quería leer, en cap-04 pide leer. Además se rompe la repetición de "Rosa insiste". No cuesta palabras.
-
-**MEDIA-4. La contraseña que no cambia, como acto.** Corregido en cap-05, escena 1 y beat 2 (R-20). El martes a la mañana Lucía abre la pantalla de cambio de contraseña, escribe la actual y cierra. Una línea, sin pensamiento. Para el escritor, la ficha dice por qué: cambiarla sería admitir que alguien la tiene, y el único que la tuvo es Kreimer. Lo acepto porque hoy el lector se lo cobraría al autor como un descuido. Como acto es la misma ceguera que la llave del garaje.
+La ficha pone ese reloj al principio de la escena y le dice al escritor que no lo cambie. Lucía elige el hecho del estudiante entera, antes de la faja; la pérdida de la tarde cae sobre una mujer que ya eligió y la confirma. La escena de reacción sigue terminando en la decisión: a la noche, después de cortarle a Susana, abre el cuaderno y mira "15:20", la única hora del día que tiene un nombre al lado (la propuesta de continuidad). Los beats quedan en 12: 3 portales, 4 el *Nimitz*, 5 el estudiante, 6 "para protegerte" y la faja, 7 la hija del borracho y la hora anotada.
+- **Qué cuesta.** Nada en palabras.
 
 ### BAJA
 
-- **BAJA-1.** Corregido en cap-07, escena 3 (R-27). La regla la pone como pone escala un oficial que fotografía una avería para un parte. Sale la manía de Malena, que no estaba sembrada.
-- **BAJA-2.** Corregido en cap-05, escena 4 y beat 11. Uno de los locos manda la foto de su "pedazo de la nave": una piedra negra en una vitrina, sin escala y con flechas rojas. La foto de cap-07 se lee por contraste, sin que nadie lo piense.
-- **BAJA-3.** Corregido con la opción barata, en cap-03, escena 2, beat 4 y Pistas (R-22). La escena sigue en la oficina de Gastón a la mañana. Gastón dice al pasar que a la tarde "baja lo de la estación en la compartida, si el pibe de kelvin le deja la silla".
-- **BAJA-4.** Corregido en cap-02, escena 3, y en la necesidad de investigación 4 (R-28). La firma está en un remito de traslado de 1953 del legajo del depósito de Buenos Aires, que prensa del Centro le pasó escaneado a Malena con el anuncio. No está en las cajas que cataloga Lucía. Queda unido a P-084 (Malena no dice de dónde lo sacó).
-- **BAJA-5.** Aceptado como pedido 25 a cap-24 o cap-25: una línea de por qué Kreimer dijo "Medilo en otro laboratorio" contra la orden de Olaciregui. La ficha de cap-03 no cambia.
+**BAJA-1. Lucía se lleva lo que queda de S-114.** Corregido en cap-03, escena 4, beat 11 y Gancho (R-42).
+- S-114 vive en el desecador de la sala, al alcance de todo el grupo; ahí la encontró el de las 03:12 (nota para el escritor).
+- La decisión pasa a ser: copia el registro a un pendrive, desmonta S-114 y se la lleva a su cajón con llave. Sale «lo guarda en el bolsillo del pantalón»: cap-03 ya no cierra dos escenas seguidas con el bolsillo.
+- En cap-05 la faja cae sobre su cajón (MEDIA-1).
+- **Qué cuesta.** Una línea. Contesta la pregunta obvia de 1.14.
+
+**BAJA-2. Sin «por el remito».** Corregido en cap-07, escena 2. Malena dice que la llaman de otras redacciones. No pido la línea de la Armada en cap-08 ni en cap-11: las redacciones no salen a buscar a Zubiría y no hay promesa que pagar.
+
+**BAJA-3. Sale la anécdota del ozono.** Corregido en cap-05, escena 2, beat 6 y Exposición (R-41). Con el reloj y la línea nueva de Kreimer la escena no da para diez golpes más una anécdota. Kreimer conserva su manera de enseñar en «esto pasa», «para protegerte» y el favor del equipo. La anécdota pasa a cap-10 como pedido optativo (44), cuando Kreimer la "defiende".
+- **Qué cuesta.** Nada; ahorra unas 150 palabras, que pagan la línea de MEDIA-1.
+
+**BAJA-4. El cráter se paga en página.** Corregido como pedido (41, que reemplaza al 39 y deja de ser optativo). Va en cap-25 y no en cap-24, como propone continuidad (A-2): cap-24 no nombra la sesión y cap-25 ya la pone en la cuenta en voz alta. La línea: «Me hiciste un pozo en la inclusión para verla vos.» Las Pistas de cap-03 cambian "cap-24" por cap-25 y cap-03 lista **P-104** con ese pago.
+
+**BAJA-5. Pedro mira el sedán una vez.** Corregido en cap-07, escena 4, beat 12, Emoción y Gancho (R-43). Sale «Pedro no lo piensa». Pedro registra el sedán estacionado enfrente, con la patente de la libreta, y no se va. La última imagen sigue siendo la cara de ella: en el beat y en el Gancho el sedán va antes de la cara.
+
+**BAJA-6. Las entradas de marzo las pide Pedro.** Corregido en cap-02, escena 2 (R-43): «en cap-04 las pide Pedro: antes de que Rosa diga nada, le pide el cuaderno».
+
+### Pendiente fuera de esta carpeta
+Cap-08 (pedido 35): sigue abierto. El pedido 42 le suma el instrumento y el lugar del precinto.
 
 ---
 
@@ -70,47 +81,29 @@ No entran personajes, escenas ni palabras: la Parte sigue en 34.500. Cada agrega
 
 ### GRAVE
 
-**G-1. La caja de lata: cap-24, RV-04 y el plan siguen con la versión vieja.** No está en mi carpeta: lo resuelve el paso serializado, con los pedidos 12 y 18. Los reescribí para que cubran todo lo que lista continuidad:
-- se borra el viaje a la casa del Puerto;
-- Rosa baja la caja del estante del ropero;
-- en el beat 2, Pedro llega solo con el caldo;
-- en la necesidad 3, "dos meses en un ropero de Los Tilos";
-- en RV-04, "el manual del atado que vio en cap-04" y la fila de la tabla de promesas;
-- en el plan, cap-04, cap-07 y cap-24.
-
-Además los alineé con MEDIA-1: en cap-07 lo que se aprieta es la foto de Amparo, y el atado no se toca. La frase que cap-24 ya había tomado ("las mismas manos que apretaron el atado") tiene que cambiar otra vez. Las fichas de la Parte Uno no necesitan nada más.
+**G-1. Tres piezas dicen todavía que Kreimer fue el único que leyó el borrador.** Aceptado; no toca ninguna ficha de esta Parte. El pedido 34 sigue abierto y el 45 lo precisa con el texto exacto de continuidad para RV-05 ("Cómo funciona", tabla de pistas y puesta en escena de cap-25) y para el plan, cap-25. Cap-08, escena 2, «el único que leyó el borrador» pasa a «el único que tuvo el PDF» (pedidos 34 y 42). Lo resuelve el paso serializado.
 
 ### AJUSTA
 
-- **A-1.** Corregido junto con ALTA-2 (cap-06).
-- **A-2. Con qué cuenta se abre la computadora compartida.** Corregido como propone continuidad, en cap-03 (escena 2 y necesidad 7) y cap-05 (escena 1, escena 3 y necesidad 4) (R-21). La computadora de la sala se abre con una cuenta genérica del grupo, siempre abierta. La cuenta personal de Lucía abre el software del TOF-SIMS, y con ella se abrió la sesión de las 03:12. Ya no dice "y la computadora del grupo". El pedido 13 lo explica y el pedido 3 (cap-10) cambió "sesión común" por "cuenta genérica".
-- **A-3. Hacia dónde se mueven los relojes.** Corregido con el mecanismo de continuidad, en cap-06 (escena 2, escena 3, beats 5 y 9, P-047) (R-24).
-  - Al volver de una pérdida, Tomás cree que el reloj saltó y lo atrasa a la hora que siente.
-  - A la noche, contra la señal horaria de la radio, los encuentra atrasados y los adelanta.
-  - La posdata queda letra por letra, y "Al principio pensé que eran los relojes" queda exacto, porque el error es suyo.
-  - La nota para el escritor cita §9: el objeto no produce efectos sin contacto.
-  - Lo descarté porque cambiar "atrasan" en seis piezas cuesta más que una nota. El pedido 27 avisa a `sistema.md`, `personajes.md`, cap-19 y cap-34.
-- **A-4. Pedidos a la biblia sin tomar.** No están en mi carpeta. Los pedidos 19, 20, 22, 23 y 24 siguen en pie para el paso serializado, sin cambios salvo el 22, al que sumé la foto de Amparo y la vista de Tomás.
+**A-1. Cap-08, escena 1 (pedido 35).** Aceptado; sigue abierto, tal cual. El pedido 42 le agrega (e) corregido (S-114 precintada desde el cajón de Lucía; las cajas en el pabellón viejo) y (g) el usuario abierto por Kreimer.
+
+**A-2. El cráter no tiene pago (P-104).** Corregido: pedido 41 (cap-25, beat 7) y P-104 en las Promesas de cap-03, con ancla en el beat 10. Ver BAJA-4. `facciones.md` §6.2 cambia "cap-24" por cap-25 (pedido 41).
+
+**A-3. La foto de la astilla por el canal inseguro.** Corregido en cap-07, escena 3 (la tercera razón de oficio, ver ALTA-1) y en la Base de cap-07. La línea de `facciones.md` §6.2, fila del 25-27/4 (Valeria sigue la ubicación, no el contenido; la revisión no lee el correo de Lucía), va en el pedido 43.
+
+**A-4. Piezas de la biblia sin alinear (pedidos 23, 32, 33 y 38).** Aceptado; siguen abiertos sin cambios. No tocan las fichas de esta Parte. Lo resuelve el paso serializado.
 
 ### NOTAS
 
-- **N-1.** Corregido en cap-07, escena 1 y beat 3. "En presente" pasa a "dicha a Pedro, mirándolo, no recordada; las mismas palabras de cap-04 y de cap-00, con el verbo en pretérito".
-- **N-2.** Corregido en cap-06, escena 2 y beat 8. La carta es "con pluma", y la ficha nota que cap-14 y cap-15 dependen de eso.
-- **N-3.** Corregido en cap-06, Paleta y Textura. Es el colectivo internacional que pasa por la ruta a Chile. Pedido 28 a `personajes.md`.
-- **N-4.** Corregido en cap-03, escena 3. La llave queda sin usar, y cap-12 "puede cobrarla con un gesto" (pedido 21, que es optativo). Ya no afirma un pago que cap-12 no hace.
-- **N-5.** Sin cambio. El pedido 10 (cap-18, el legajo del lunes 27) sigue en pie y es optativo.
-- **N-6.** Corregido en el pedido 1. Ahora nombra la línea de cap-08 que hay que cambiar ("el sobre y, en el teléfono, la foto de la astilla").
-- **N-7.** Corregido en cap-07, Promesas. La patente pasa de "sin ID, textura" a progreso de P-002, con pago en cap-09, y sale de la lista de progresos para no duplicarla.
-- **N-8.** Pedido 26 a `sistema.md`: alinear la tabla de §6 y HS-17 con R15 (desde hacia 2014-2015). cap-06 no da año y no cambia.
+**N-1. "Pedido por escrito".** Corregido en cap-04, escena 3 y beat 10 (R-43): el suboficial le hace llenar un formulario de pedido con su nombre, su credencial y el de Zubiría (media línea). Lo prefiero a cambiar cap-07 porque el formulario es además el registro que dispara el aviso de la Custodia, y cap-18 lo puede encontrar (pedido 46, que precisa el 10).
+
+**N-2. El orden de la escena 2 de cap-05.** Corregido; ver MEDIA-2. Tomé el cierre que propone continuidad: la decisión se ve otra vez a la noche, en la hora anotada.
+
+**N-3. `facciones.md` §6.2, fila del 28/4 al 1/5.** Corregido como pedido 43, que reemplaza al 37 y le suma el favor de Kreimer y el lugar de cada faja.
+
+**N-4. Ledger.** Tomado. Las descripciones que corrigió continuidad cuadran con las fichas de esta vuelta. P-104 queda con pago en cap-25 (pedido 41).
 
 ### Promesas (§5)
-
-Las fichas usan los IDs nuevos de continuidad:
-- **P-084** en cap-04 ("De prensa del Centro"; progreso en cap-11, pago en cap-20). La ficha de cap-02 nombra para el escritor el remito que prensa le pasó a Malena.
-- **P-085** en cap-01 (la lapicera que tiembla; pago en cap-08).
-- **P-086** en cap-01 (el pabellón viejo; pago en cap-35 y cap-37).
-
-El pedido 29 lleva al ledger lo que cambia en esta vuelta:
-- P-063 en cap-07, con la caja en el ropero por la foto y el atado sin tocar;
-- P-002, con la patente;
-- P-015 y P-016, con la figura 3 como quinto dato.
+- **P-104** entra en las Promesas que siembra de cap-03 (beat 10), con pago en cap-25.
+- Ningún pago nuevo. Ninguna siembra sale.
+- El favor de Kreimer con el equipo va sin ID: es pista de RV-05 (vis. 1), dentro de P-015, y la cobra cap-10 con la sesión del 8/5 en el acta.

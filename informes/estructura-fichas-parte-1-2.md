@@ -1,6 +1,8 @@
-# Estructura: fichas de la Parte Uno, vuelta 2 (cap-01 a cap-07)
+# Estructura: fichas de la Parte Uno (cap-01 a cap-07), vuelta 4
 
-Editor estructural. Objeto: `escaleta/parte-1/cap-01.md` a `cap-07.md` en su versión corregida, contrastadas con `informes/estructura-fichas-parte-1.md` (vuelta 1), `informes/respuesta-fichas-parte-1.md`, `biblia/facciones.md` §6 y `biblia/sistema.md` (R1, R15, tabla §6). No repito lo que la respuesta corrigió ni lo que rechazó con motivo (la opción b de MEDIA-2, la falta de un gesto nuevo en cap-02). Esta vuelta mira sobre todo si los arreglos se sostienen y si abrieron agujeros nuevos.
+Editor estructural. Leí `escaleta/parte-1/cap-01.md` a `cap-07.md` en su versión actual (después de `informes/respuesta-fichas-parte-1.md`), mi crítica anterior (`informes/estructura-fichas-parte-1.md`) y su respuesta, `escaleta/plan-general.md` (Parte Uno y Parte Dos), `biblia/facciones.md` (§2 a §6.2) y las fichas de cap-08, cap-09 y cap-20 en lo que reciben de esta Parte. No existen `informes/bordes.md`, `siembras.md`, `metricas.md`, `tablero.md`, `repeticiones.md` ni `escaleta/estado-hilos.md`: cuento bordes y repeticiones a mano.
+
+Las correcciones de la vuelta anterior se tomaron todas. No repito lo resuelto ni lo rechazado (la biblioteca de la Base, Hollis en la panadería). Esta vuelta mira sobre todo lo que esas correcciones agregaron: el precinto, el cráter, el mensaje de Gastón, la llamada de Malena y las dos razones de oficio de Pedro.
 
 ---
 
@@ -8,90 +10,81 @@ Editor estructural. Objeto: `escaleta/parte-1/cap-01.md` a `cap-07.md` en su ver
 
 ### 1.1 Curva de tensión
 
-| cap. | POV | tensión (1-10) | qué la sostiene | qué la baja |
-|---|---|---|---|---|
-| 01 | Lucía | 4 → 6 | H-41 que miente; la tercera cifra | el lector sabe que es real |
-| 02 | Pedro | 4 → 5 | el sobre de la cuota; «Usted estaba de guardia» leído por Rosa; el mensaje borrado | — |
-| 03 | Lucía | 4 → 6 | cuánto se rompe; el nombre en la nota; las 03:12 | — |
-| 04 | Pedro | 5 → 7 | el recibo, el minuto, «no está disponible», la causa en boca de Rosa | — |
-| 05 | Lucía | 7 → 8 | la filtración, el estudiante, la acusación | ver A |
-| 06 | Tomás | 4 → 5 | la espera, la lancha | — |
-| 07 | Pedro | 5 → 8 | la mentira, el auto gris, la vereda con el sedán | — |
+| cap | POV | tensión | qué la sostiene |
+|---|---|---|---|
+| 01 | Lucía | 5 | H-41 retirada; la cifra tres veces |
+| 02 | Pedro | 3 | la cuota; el cuaderno; Zubiría en la nota |
+| 03 | Lucía | 6 | cuánto se rompe; las 03:12 y el cráter |
+| 04 | Pedro | 6 | la astilla y el minuto; el legajo; Olaciregui; Rosa |
+| 05 | Lucía | 8 | la filtración; el precinto; la acusación |
+| 06 | Tomás | 5 | el té sin visita; la lancha |
+| 07 | Pedro | 7 | la mentira; el sedán; la vereda |
 
-La meseta de cap-01 a cap-04 bajó a tres capítulos entre 4 y 6, y cada uno tiene ahora un costo propio (la cuota, el bisturí, la llave). Queda dentro de lo que la Parte aguanta después de un prólogo de 10. Sin cambios.
+Sin mesetas. El cráter le da a cap-03 un gancho que el lector no contesta solo.
 
 ### 1.2 Hilos y puntos de vista
-Sin cambios respecto de la vuelta 1. Tomás sigue siendo el hilo que más se enfría (cap-06 a cap-14), por diseño.
+La alternancia funciona. Malena reacciona ahora a su nota (cap-07). Pero la llamada abre un hilo que nadie sigue (1.14).
 
 ### 1.3 Arcos y relaciones
-Los arcos de Pedro y Lucía se sostienen. Un punto nuevo, causado por MEDIA-5: Rosa abre el cuaderno delante de Pedro en los tres capítulos de él, y dos veces con el mismo motor. Cap-02: «Rosa insiste, con la hora de cada entrada y la birome verde.» Cap-04: «Rosa insiste con el cuaderno: "Hay más, don Pedro"». La relación R-03 cambia de estado en cap-04 («el hijo empieza a buscar»), pero en la escena el que empuja sigue siendo Rosa. El cambio de estado no está ganado en escena por Pedro. → MEDIA-3.
+R-11 tiene ahora a Gastón en página cerca del golpe. R-01 termina con un acto de Lucía. Nada que cambiar en los arcos.
 
 ### 1.4 Agencia
-Sin cambios: la filtración es el único giro del antagonista y la provoca Lucía. Ver A, que toca la otra mitad de ese giro: si Lucía *podía saber*.
+Sin cambios desde la vuelta anterior: un solo giro del antagonista sin que lo provoque un protagonista (la visita que no viene). La decisión de Lucía de ir al hotel tiene ahora una causa en página: el precinto.
 
 ### 1.5 Tema
-Las tres decisiones morales siguen en página. La de Lucía depende de A.
+Nada que cambiar.
 
 ### 1.6 Revelaciones y promesas
-
-**A. El arreglo de ALTA-4 deshace la cuenta que Lucía elige no hacer.** La vuelta 1 pidió un hecho verdadero y ambiguo contra Gastón; la respuesta lo dio, y el hecho está bien. Pero el mecanismo que lo hace posible cambia lo que Lucía sabe. Cap-05: «Escribe toda la noche del martes en la computadora de análisis del grupo, la de la sala del TOF-SIMS, que tiene una sola sesión para todos», y a la mañana «Lucía deja el borrador abierto en la pantalla de la sala». El borrador pasó horas abierto en una pantalla que usa todo el grupo. La ficha sigue diciendo, en el Objetivo, «El borrador que solo leyó su maestro aparece en los portales», y en la Revelación, «Lucía tiene en la mano todo lo que hace falta para saber quién, y no lo usa». Las dos frases ya no son ciertas. El dato más fuerte de los cuatro, el «enviado a: O. Kreimer» (solo él lo tenía), se cae: lo podía tener cualquiera que se sentara en esa silla. Con eso, acusar a Gastón deja de ser ceguera elegida y pasa a ser una inferencia razonable con un testigo. La decisión moral de la Parte pierde el peso que tiene que tener, y cap-25 («Le eché la culpa a Gastón») y cap-26 («Sabía que no eras vos») pagan una culpa que en página no existe.
-
-Hace falta un dato que distinga la copia de la pantalla de la copia del correo, y que Lucía tenga delante. La ficha ya lo tiene a medias: «un portal publica una figura de su borrador». Si la figura publicada sale del PDF y no del archivo abierto (una figura que Lucía agregó al exportar a la mañana, o el encabezado del PDF, o el pie de figura que corrigió solo en esa versión), Lucía lo ve en el portal y sabe que la filtración salió del correo. El testigo sigue diciendo la verdad, Gastón sigue diciendo la verdad, y Lucía elige el quinto dato contra uno que no admite dos lecturas. → ALTA-1.
-
-**B. RV-04: "Eso es mío" apunta al atado más de lo que la ficha calcula.** La vuelta 1 propuso que Javier no dejara llevar sus papeles de servicio, y la respuesta lo hizo. Leído con el resto de la Parte, el gesto pesa más de lo que pensé. El lector sabe, desde cap-00 y cap-04, que Javier desobedeció y se guardó la astilla, y lee en el recibo «un (1) cuaderno de navegación en idioma alemán, para su destrucción». En cap-07, el viejo saca de la caja exactamente el atado: «Javier saca de adentro el atado de papeles de servicio y lo aprieta contra el pecho: "Eso es mío."» Para un lector de thrillers que ya sospecha que el marinero que guardó la astilla pudo guardar también el cuaderno, eso es vis. 2, no vis. 1, y lo pone en el atado. La caja tiene otro objeto que hace el mismo trabajo sin apuntar: la foto de Amparo, que hoy no tiene función («No es una siembra que pida pago»). Un viejo que aprieta contra el pecho la foto de su mujer a los veinte se lee solo como lo que es, y la caja se queda en Los Tilos igual porque la foto está adentro. → MEDIA-1. Corrijo mi propia propuesta de la vuelta 1.
-
-**C. La regla con la que Pedro manda la foto no está sembrada.** Cap-07: «(la regla la pone porque así hace su hija; un loco no pone escala)». En ninguna ficha de la Parte Malena pone una regla al lado de nada; la manía es de Lucía (cap-01). Así como está, la razón es del autor, no de Pedro. Pedro tiene una razón propia: es oficial y «anota la patente en la libreta, como un parte». Un marino fotografía una avería con escala. → BAJA-1.
+El cierre de la Parte le da al lector algo nuevo: Lucía hace la cuenta Freire-Freire antes que Pedro. El cráter de cap-03 queda dentro de P-002, y su respuesta («quiere verlo él», cap-24) es optativa (pedido 39). Si cap-24 no nombra el cráter, un gancho de pregunta queda sin pago explícito. Con que cap-24 lo nombre una vez alcanza (BAJA-4).
 
 ### 1.7 Reglas del objeto
-
-**D. Los once minutos de Tomás rompen R15.** El arreglo de ALTA-2 sacó las sillas, y eso está bien. Pero ahora Tomás está «de pie en la ventana, esperando ver llegar la visita por el camino de la costa o por el agua», y la ficha remata: «Mira con la atención de quien espera.» La atención está en el camino y en el visitante, no en la ladera. `sistema.md` R15 cobra por «Mirarlo o pensar en él con atención, cerca». Si Tomás mira el camino pensando en el visitante, no pierde nada. Es la primera vez que el libro muestra R15 (`sistema.md` §8), y las Reglas de la ficha lo afirman: «Tomás, a unos dos kilómetros, de pie en la ventana, pierde once minutos en blanco». El escritor lo va a escribir como espera y la regla va a quedar enseñada mal: que se pierden minutos sin pensar en el núcleo. La ficha ya tiene la causa justa en la escena: la ausencia del visitante le hace pensar que «va a pasar algo». Si eso lo lleva a mirar la ladera (la mirada se le va, como todas las noches, del camino a la tierra que se cerró), R15 cobra por la razón correcta y RV-07 no se toca, porque lo que une la ladera con la visita es el miedo de Tomás, no la orientación de una silla. → ALTA-2.
-
-**E. Pedro cree que la astilla es radiactiva y la lleva cinco días encima.** BAJA-1 de la vuelta 1 se corrigió: Pedro la envuelve y «se lava las manos dos veces en la pileta de la cocina (cree que la protege de la radiación». Pero después de esa escena la lleva en el bolsillo hasta Bariloche, al lado de un corazón con dos stents, y en cap-07 la desata delante de su padre de noventa y nueve años y de Rosa. Un hombre que se lava dos veces las manos por miedo a la radiación no hace eso sin cambiar de idea, y la ficha no dice cuándo cambia. La razón de oficial está a mano: su padre la tuvo ochenta años en una caja y en el bolsillo, y vive. Una línea en cap-04 (la noche del lunes, la astilla en la mesa) o en cap-07 (antes de salir para Los Tilos). → MEDIA-2.
+Nada nuevo.
 
 ### 1.8 Escenas
-
-**F. La razón por la que Lucía va al hotel choca con un loco de cap-05.** ALTA-5 está corregida: la foto con regla. Pero cap-05 sembró, en la misma casilla, «un señor que tiene "un pedazo de la nave" en la vitrina». Una foto de una piedra negra es exactamente lo que mandan los locos de esa casilla. Bien usado, el choque ayuda: si el lector ve en cap-05 la foto del loco (una piedra en una vitrina, sin escala, con flechas), la foto de cap-07 se lee por contraste, en la cabeza del lector, sin que Lucía tenga que pensar nada en un capítulo que no es de ella. → BAJA-2.
-
-**G. Cap-03, escena 2: lugar y hora no cuadran con lo que la escena tiene que sembrar.** El encabezado: «El estacionamiento y la oficina de Gastón, miércoles 22 a media mañana, con mate.» La escena: Gastón «Usa la computadora de análisis del grupo, la que está en la sala del TOF-SIMS con una sola sesión abierta para todos, para bajar sus datos los miércoles a la tarde», y el beat 4 lo pone ahí: «la computadora compartida del grupo con sus datos magnéticos bajando». La escena está en la oficina de Gastón a la mañana y siembra algo que pasa en otra sala a la tarde. Cap-05 depende de que el lector haya visto ese hábito. → BAJA-3.
+- **cap-05, escena 2: el reloj de la escena no cierra.** La ficha pone a Lucía con el teléfono «en el hall, antes de que llegue el estudiante», a la mañana. Después dice «a la tarde son veinte portales y la televisión», y el mensaje de Gastón llega «mientras la tele pasa el zócalo». Los beats lo ordenan de otra forma: el estudiante es el beat 7, después de la faja de la tarde (beat 5) y de «A la noche llama Susana» (beat 6). El escritor no sabe si el estudiante llega a la mañana, a la tarde o de noche, ni si el mensaje de Gastón viene antes o después del precinto. Importa por dos razones. El mensaje de Gastón tiene que estar «treinta segundos» antes del estudiante y cerca del zócalo. Y el orden de los golpes decide qué pesa más cuando Lucía elige el hecho del estudiante (MEDIA-2).
+- **cap-05, escena 2, densidad.** En 1.900 palabras entran diez cosas: los portales, el *Nimitz*, el zócalo, el anuncio de la revisión, la llamada de Kreimer con la anécdota del ozono, el precinto, el comentario, Susana, el mensaje de Gastón y el estudiante. Es una escena de reacción con forma de lista (BAJA-3).
+- **Bordes.** Aperturas: acción, imagen quieta, diálogo, salto de tiempo, documento, imagen quieta, acción. Cierres: revelación, decisión, pregunta, dato, pregunta, imagen, dato. Ningún tipo pasa del 40 % y no hay dos seguidos iguales.
 
 ### 1.9 Repeticiones entre capítulos
-Ver 1.3 (Rosa insiste dos veces). La repetición del log de Lucía quedó resuelta.
+- **El objeto dado vuelta** quedó resuelto (la jarra sobre el nombre).
+- **"Anotar la hora"** baja a ocho. Es el motivo del libro y está en su límite: el escritor no agrega ninguna.
+- **"Guardarse algo en el bolsillo".** cap-03 cierra dos escenas seguidas con el mismo gesto: la llave «en el bolsillo de la campera» y el registro, que «copia el registro a un pendrive y lo guarda en el bolsillo del pantalón». Después, en cap-07, el recibo y la astilla viajan en el bolsillo de Pedro. BAJA-1 cambia el segundo gesto de cap-03 por uno que además hace falta.
+
+### 1.10 Epígrafes
+Nada que cambiar.
 
 ### 1.11 Comienzo y final
-El sedán en la vereda y el contenido nuevo del recibo arreglan el gancho. Sin cambios.
+La apertura cumple `final.md` §0, y el final también, con la mirada de Lucía. El problema del cierre está en la escena anterior: el correo que lo prepara contradice la razón que la misma escena acaba de dar (ALTA-1).
 
 ### 1.12 Extensión
-34.500 palabras, la cifra del plan. Los cambios que propongo no suman palabras.
+La Parte sigue en 34.500 palabras. Ningún cambio de este informe agrega palabras netas.
 
 ### 1.13 Agujeros
+**cap-07, escena 3: Pedro manda por la casilla vigilada lo único que quiere esconder.** En Piedra del Águila, la ficha le da a Pedro este razonamiento: lo siguen a él, y «lo que el auto no sabe es qué lleva él en el bolsillo». Después da la primera razón de oficio: «la casilla de una física bajo revisión la lee la revisión». Por eso el correo no dice "Zubiría". Y lo que manda por esa casilla es «El correo del miércoles lleva una sola foto, la astilla sobre el pañuelo con una regla al costado», que es justamente lo que el auto no sabe. La escena protege el nombre, que está en veinte portales desde el jueves, y entrega el objeto. Un lector de thriller lo ve en la misma página. Además el libro lo cobra: el 9 al 11 de mayo la Custodia ya sabe que hay una astilla (`facciones.md` §6.2, cap-09). Hoy eso parece un descuido del autor. Puede ser un riesgo calculado de Pedro que sale mal (ALTA-1).
 
-**H. Lucía no cambia la contraseña.** Cap-03 cierra con una sesión ajena con su usuario y Lucía copia el registro a un pendrive. Cap-05 da por sentado que la contraseña es la de siempre: la cuenta «que le gestionó Kreimer cuando era su doctoranda y cuya contraseña nunca cambió». Una física cuidadosa que acaba de encontrar a alguien midiendo con su nombre, y que se guarda la prueba, cambia la contraseña esa misma mañana, salvo que elija no hacerlo. Si elige no hacerlo, es otro "no" del tamaño de la llave del garaje, y la ficha lo tiene que mostrar como acto; si no lo muestra, el lector lo lee como descuido del autor. El acto tiene sentido para ella: cambiarla es admitir que alguien la tiene, y el único que la tuvo es Kreimer. → MEDIA-4.
-
-**I. Dónde estaba la firma de Zubiría que encontró Malena.** Cap-02: «Malena encontró que la cadena de custodia de una parte del lote la firma, en 1953, "A. Zubiría".» La vuelta 1 preguntó por qué la periodista encuentra en el lote una firma que la física que lo cataloga no encontró, y la respuesta no lo contestó. Con ALTA-6, Lucía ve el nombre en la nota y se lo calla; el lector atento se pregunta además por qué no lo tiene ella. Basta con que la ficha diga que el papel no está en las cajas: es un remito de 1953 del legajo del depósito de Buenos Aires, que prensa del Centro le pasó a Malena junto con el anuncio (`facciones.md` §6.1). → BAJA-4.
+**cap-05 y cap-08: el precinto deja libre el instrumento sin que nadie lo diga.** La revisión precinta «en la sala lo que queda de S-114 y las cajas del lote», y la ficha concluye «ya no puede medir». Ocho días después, cap-08 la pone a medir en la misma sala, con su usuario, de noche, «sin decírselo a la revisión de la CNEA». Un organismo que investiga a una física por «manipulación de datos» y le precinta la muestra le suspende el acceso al instrumento, o al menos su usuario. La necesidad de investigación 3 de cap-05 ya lo pregunta: «si deja el instrumento libre para otras muestras (cap-08 lo usa)». Pero la ficha no tiene respuesta si la investigación dice que no. Hace falta una razón en página, y la mejor la tiene el antagonista (MEDIA-1).
 
 ### 1.14 Preguntas obvias
-Las tres de la vuelta 1 (por qué maneja, por qué lleva la cola, por qué nadie traduce) están contestadas en página.
+- **¿Por qué Lucía no pone a salvo lo que queda de S-114 después del cráter?** El viernes 24 sabe que alguien gastó de noche, con su usuario, micrones de lo único que tiene. No cambia la contraseña (cap-05, y eso es carácter: cambiarla sería admitir quién la tiene). Pero tampoco hace nada con la muestra, que queda donde la encontró el de las 03:12 hasta el precinto del jueves 30. La ficha no dice dónde guarda S-114. Una física que midió dos veces dónde cortar se lleva la muestra (BAJA-1).
+- **¿Qué hacen las otras redacciones con Zubiría?** En cap-07 Malena dice que «la llaman de otras redacciones por el remito». Si el nombre de un oficial de Informaciones Navales está en todas las redacciones desde el 30 de abril, alguien le pregunta a la Armada por él. La Custodia tiene un problema de prensa que no aparece en ninguna ficha posterior, y la llamada abre una promesa que nadie paga (BAJA-2).
 
 ### 1.15-1.16 Motivaciones y antagonistas
-
-**J. Kreimer manda confirmar afuera lo que la Custodia quiere enterrar.** Cap-03: «Kreimer pasa por la oficina, ve la pantalla, limpia los anteojos y dice: "Medilo en otro laboratorio."» `facciones.md` §6.1: «Olaciregui le ordena controlar el catálogo sin tocar el inventario: que todo termine en "disposición final"». Mandar un fragmento a Constituyentes saca la cifra del CAB y la hace oficial: es lo contrario de la orden. Hay una razón buena y es de Kreimer: no puede decir otra cosa sin traicionar su propia frase («lo que no se mide dos veces no existe»), y decir "archivalo" lo delataría ante ella. La ficha no tiene que decirlo; cap-24 o cap-25, donde se explica la sesión de las 03:12, sí. → BAJA-5.
+- **Pedro en la vereda.** La decisión de la escena 4 dice que Pedro «rompe su propio procedimiento sabiendo que el auto gris lo trajo hasta este hotel». La línea del sedán, dos frases antes, dice «(una sola mención; Pedro no lo piensa)». Si lo sabe, lo piensa, aunque sea una vez. Y si no lo piensa, la decisión no le cuesta lo que dice (BAJA-5).
+- **Kreimer** no explica nada. Hoy no tiene ningún gesto entre «para protegerte» y el auto de cap-08. MEDIA-1 le da uno que además es pista.
 
 ### 1.17 Volcados de investigación
 Ninguno.
 
 ### 1.18 Previsibilidad
-
-| giro | dónde se paga | cuándo lo adivina un lector atento | por qué |
-|---|---|---|---|
-| la cosa es real (RV-01) | cap-08 | cap-00 | diseño |
-| Kreimer es el topo (RV-05) | cap-24-25 | cap-01 | diseño; ver A: si cae el «enviado a», la pista se debilita para Lucía, no para el lector |
-| la bitácora existe (RV-04) | cap-24 | cap-07 | ver B; con MEDIA-1, no antes de cap-18 |
-| el té cubría la inspección (RV-07) | cap-27 | no antes de cap-22 | corregido; ver D para que el arreglo no rompa R15 |
-| «El chico guardó la astilla» es literal | cap-08 | cap-04 | con causa en boca de Rosa; ya no enseña una regla falsa |
-| Pedro fue el chofer de 1996 (P-017) | cap-16 | cap-07 | sin cambios |
+- **RV-05:** el lector lo tiene en cap-01; es el diseño.
+- **La cuenta Freire-Freire:** el lector la adivina en cuanto lee "Mro. Javier Freire", porque tiene la firma del correo desde cap-05. Está bien: lo nuevo es que la haga ella, y más rápido que él.
 
 ### 1.19 Verosimilitud institucional
-El cargo de asesor de Kreimer y la llegada del lote en diciembre quedaron bien. Ver H (contraseña) e I (de dónde sale el documento de 1953).
+- **El precinto y el instrumento.** Ver 1.13 (MEDIA-1).
+- **Las cajas del lote.** Están en el pabellón viejo (cap-01, escena 1), no en la sala del TOF-SIMS. La ficha precinta las dos cosas «en la sala». Corrección de lugar dentro de MEDIA-1.
+
+### Pendiente fuera de esta carpeta
+cap-08 sigue diciendo «el único que leyó el borrador» (escena 2) y «sabe desde la vereda» (escena 1). Los dos están en el pedido 35 del arquitecto. No los cuento: los anoto para que el pedido no se pierda.
 
 ---
 
@@ -99,51 +92,50 @@ El cargo de asesor de Kreimer y la llegada del lote en diciembre quedaron bien. 
 
 ### ALTA
 
-**ALTA-1. cap-05: un dato que diga que la filtración salió del correo.**
-- Escena 1: Lucía exporta el PDF a la mañana y, al exportar, agrega algo que el archivo abierto en la pantalla no tiene. Por ejemplo, la figura 3 (el perfil con la tercera corrida) o el pie corregido de esa figura. La página lo muestra en una línea, como trabajo de oficio.
-- Escena 2: la figura que publica el portal es esa. Lucía la reconoce en el teléfono, en el hall, antes de que llegue el estudiante.
-- Beat 9: los cuatro datos pasan a ser cinco con nombre de Kreimer (el renglón, el pendrive, el «enviado a», la nota y la figura); el estudiante es el sexto, y el único con otro nombre.
-- Corregir el Objetivo y la Revelación: el borrador estuvo en la pantalla de todos, pero la versión que salió es la que solo tuvo Kreimer.
-- Por qué: con el borrador abierto en una sesión compartida, acusar a Gastón es razonable y deja de ser ceguera elegida. La decisión moral de la Parte y los pagos de cap-25 y cap-26 dependen de que Lucía *sepa*. Cuesta: dos líneas; el pedido a cap-25 suma "la figura 3" a la lista de lo que Lucía sabía.
-
-**ALTA-2. cap-06: que Tomás pierda los minutos por la razón que dice la regla.**
-- Escena 2 y beat 5: Tomás espera de pie en la ventana mirando el camino y el agua, como hoy. Cuando piensa que, si no vienen, «va a pasar algo», la mirada se le va del camino a la ladera, como todas las noches, y se queda en la tierra que se cerró. Ahí pierde los once minutos.
-- Sacar «Mira con la atención de quien espera.» y poner en Reglas que la atención está en la ladera y en lo que hay adentro, aunque Tomás no lo nombre.
-- No se describe ninguna silla; la visita y la ladera se unen por el miedo de Tomás, no por la orientación de un mueble (RV-07 queda a salvo).
-- Por qué: es la primera vez que el libro muestra R15, y hoy la muestra cobrando por esperar a una persona. Cap-19, cap-22 y la playa se apoyan en que la regla se entienda bien. Cuesta: una línea; R16 («la mirada atenta sube la vigilia») queda además mostrada en página.
+**ALTA-1. cap-07, escena 3: que la foto de la astilla sea un riesgo que Pedro calcula, no una contradicción.**
+- **Qué cambiar.** En la escena 3, después de «papel y no correo», una línea más del mismo oficial. Para el que lea la casilla, una piedra negra en un pañuelo es lo que le manda cualquier loco: la casilla está llena de esas fotos. Lo único que la distingue es la regla, y la regla la lee una física, no un revisor. Pedro decide que la foto pasa como una más y que el riesgo vale. Ese razonamiento es justo el que la ficha ya le da sin decirlo: «un loco no pone escala». Así pasa de ser una nota para el escritor a ser el cálculo de Pedro.
+- **Por qué.** Es el cierre de la Parte, y la escena dice en la misma página que el objeto es lo que el auto no sabe y que la casilla está leída, y después manda el objeto por la casilla. Con la línea, el error pasa a ser de Pedro y no del libro. El libro ya lo cobra en cap-09 (la Custodia sabe que hay una astilla).
+- **Qué cuesta.** Una línea en la escena 3. Agrega una apuesta de Pedro que el lector puede ver perder dos capítulos después. → arquitecto (cap-09 o cap-20): si la Custodia supo de la astilla por la foto, que una línea lo deje deducir. Si lo supo por otra vía, la línea de Pedro se queda igual y sigue siendo un riesgo que tomó.
 
 ### MEDIA
 
-**MEDIA-1. cap-07, escena 1 y beat 4: Javier aprieta la foto de Amparo, no el atado.** → arquitecto (RV-04, pedido a cap-24).
-- Javier saca de la caja la foto de su mujer a los veinte y la aprieta contra el pecho: «Eso es mío.» Rosa: *déjesela, don Pedro, que así se queda tranquilo*. La foto vuelve a la caja, con el atado de papeles sin que nadie lo toque, y la caja va al ropero.
-- Por qué: con el recibo y la astilla a la vista, un viejo que no suelta el atado apunta al escondite (vis. 2). La foto se lee solo como duelo y le da función a una imagen que hoy no la tiene. Cuesta: cap-24 no pierde nada, porque la caja está en el mismo ropero. Pierde la lectura de "papeles de marinero", que era del lector y no de Pedro.
+**MEDIA-1. cap-05, escena 2: Kreimer le deja el instrumento.** → arquitecto (cap-08, una línea; `facciones.md` §6.2, fila 28/4 a 1/5).
+- **Qué cambiar.** En la llamada de «para protegerte», Kreimer le dice que la revisión se va a llevar la muestra, pero que el equipo lo siga usando, que eso lo arregla él con la gerencia. Lo dice como favor de maestro. Cuando llega la faja, la faja es solo sobre S-114, en la sala, y sobre las cajas, en el pabellón. El usuario de Lucía sigue abierto. Se corrige además el lugar: las cajas del lote se precintan en el pabellón viejo.
+- **Por qué.** Sin una razón en página, cap-08 tiene a una física bajo revisión midiendo de noche en el mismo instrumento donde le precintaron la muestra (1.13). La razón más barata es la del antagonista, y además es pista justa. Kreimer quiere que ella siga midiendo, porque lo que mida pasa por el registro que él lee (cap-24, «quiere verlo él»). El lector la ve de nuevo con vis. 1, y cap-10 la cobra cuando la sesión del 8/5 aparece en el acta del allanamiento.
+- **Qué cuesta.** Una línea de diálogo en una llamada que ya existe. Lo que agrega es un gesto de Kreimer entre cap-05 y cap-08, donde hoy no tiene ninguno.
 
-**MEDIA-2. cap-04 o cap-07: Pedro deja de creer que la astilla quema.** Una línea de oficial: *si fuera lo que pienso, el viejo estaría muerto hace cincuenta años*. Lo mejor es en cap-04, la noche del lunes, con la astilla sobre la mesa y la frase de Rosa en el oído: así la decisión de llevársela al padre tiene esa razón. Cuesta: una línea; el lavado de manos de cap-04 queda como primera reacción y no como creencia que la trama olvida.
+**MEDIA-2. cap-05, escena 2: fijar el reloj de la escena.**
+- **Qué cambiar.** Que la escena y los beats den el mismo orden, con hora. Una propuesta:
+  - **mañana:** los portales en el teléfono, en la oficina;
+  - **mediodía:** en el hall, el *Nimitz*, el zócalo y el anuncio de la revisión; el mensaje de Gastón y, treinta segundos después, el estudiante;
+  - **tarde:** la llamada de Kreimer y la faja;
+  - **noche:** el comentario y Susana.
 
-**MEDIA-3. cap-04, escena 2: Pedro pide el cuaderno.** Pedro, con el recibo en el saco, le pide a Rosa el cuaderno (*¿qué más dijo en marzo?*) antes de que ella insista. Las entradas son las mismas. Por qué: el estado de R-03 en cap-04 es «el hijo empieza a buscar», y hoy lo empuja Rosa por segunda vez; el cambio de cap-02 (no quiere leer) a cap-04 (pide leer) es el arco de Pedro en un gesto. Cuesta: nada; rompe además la repetición de "Rosa insiste".
-
-**MEDIA-4. cap-05, escena 1: la contraseña que no cambia, como acto.** El martes a la mañana, antes de escribir, Lucía abre la pantalla de cambio de contraseña de la red del Centro, escribe la actual y cierra sin cambiarla. Una línea, sin pensamiento. Por qué: hoy es un descuido que el lector le cobra al autor; como acto es la misma ceguera que la llave del garaje y suma a la cuenta que no hace (el único que tuvo esa contraseña es Kreimer). Cuesta: una línea en una escena de 2.000 palabras.
+  En este orden, Lucía elige el hecho del estudiante antes de que le precinten la muestra, y la faja cae sobre una mujer que ya eligió. Si el arquitecto prefiere el orden de los beats de hoy (estudiante al final), entonces el mensaje de Gastón no puede llegar «mientras la tele pasa el zócalo», y la frase «antes de que llegue el estudiante» sale de la mañana.
+- **Por qué.** La escena tiene diez cosas y hoy dos órdenes distintos. El escritor va a elegir uno, y el que elija decide qué pesa en la decisión de Lucía.
+- **Qué cuesta.** Nada en palabras. Se reordenan los beats 3 a 7.
 
 ### BAJA
 
-**BAJA-1. cap-07, escena 3:** la regla en la foto es oficio de marino (fotografiar una avería con escala), no manía de Malena, que no está sembrada.
+**BAJA-1. cap-03, escena 4: Lucía se lleva lo que queda de S-114.** La decisión pasa a ser esta: copia el registro y saca lo que queda de la muestra del lugar de siempre, a su cajón con llave. Ese gesto reemplaza a «lo guarda en el bolsillo del pantalón» como cierre, y así cap-03 deja de cerrar dos escenas seguidas con el bolsillo (1.9). Dice además dónde vive S-114: la ficha tiene que decir dónde la encontró el de las 03:12 (en un desecador de la sala, al alcance de todo el grupo). Cuesta una línea. En cap-05 la faja cae sobre el cajón de ella, y la pérdida es más suya.
 
-**BAJA-2. cap-05, escena 4:** de los locos, uno manda la foto de su «pedazo de la nave» en la vitrina, sin escala. Cap-07 queda leído por contraste.
+**BAJA-2. cap-07, escena 2: sacar «por el remito».** Que Malena diga que la llaman de otras redacciones, sin decir que es por el remito. El nombre de Zubiría ya está en su nota de abril, y nadie necesita que la prensa salga a buscarlo (1.14). Si el arquitecto quiere que las redacciones pregunten por Zubiría, → arquitecto: una línea en cap-08 o cap-11 con la respuesta de la Armada ("no hay registros"), que además es la misma puerta que encontró Pedro en cap-04.
 
-**BAJA-3. cap-03, escena 2:** pasar la escena a la sala del TOF-SIMS el miércoles después de comer (Gastón baja datos, el mate, el estudiante en la otra punta), o dejarla en la oficina a la mañana y que Gastón diga, al pasar, que a la tarde *baja lo de la estación en la compartida*. Lo segundo es más barato.
+**BAJA-3. cap-05, escena 2: si no entra en 1.900 palabras, sale la anécdota del ozono.** La anécdota es TEXTURA, y Kreimer ya enseña sin parecer que enseña con «esto pasa» y «para protegerte». Ahorra unas 150 palabras en la escena más cargada de la Parte. La anécdota puede ir a cap-10, cuando Kreimer la "defiende".
 
-**BAJA-4. cap-02, escena 3, y necesidad de investigación 4:** la firma de Zubiría está en un remito de 1953 del legajo del depósito, que prensa del Centro le dio a Malena, no en las cajas que cataloga Lucía.
+**BAJA-4. Pedido a cap-24: que nombre el cráter.** → arquitecto (pedido 39, que pasa de optativo a necesario). Una línea: lo que buscaba la sesión de las 03:12 era ver la inclusión por dentro, y para eso hizo el pozo. Así el gancho de cap-03 se paga en página.
 
-**BAJA-5. Pedido a cap-24 o cap-25:** cuando se explique la sesión de las 03:12, una línea de por qué Kreimer dijo «Medilo en otro laboratorio» contra la orden de Olaciregui: no podía decir otra cosa sin contradecir su frase y delatarse. → arquitecto (pedido).
+**BAJA-5. cap-07, escena 4: Pedro mira el sedán una vez.** Sale «Pedro no lo piensa». Entra una línea en el beat 12: Pedro registra el sedán estacionado enfrente, con la misma patente de la libreta, y no se va. La decisión «rompe su propio procedimiento» pasa a costarle en página. La última imagen sigue siendo la cara de ella.
+
+**BAJA-6. cap-02, escena 2: corregir la nota sobre las entradas de marzo.** Dice «Rosa se las muestra en cap-04, cuando insiste ("hay más, don Pedro")». En cap-04 ya no insiste ella: «Antes de que Rosa diga nada, Pedro le pide el cuaderno». La nota tiene que decir que Pedro las pide en cap-04. Si no, el escritor de cap-02 deja preparada una insistencia de Rosa que cap-04 no tiene. Cuesta nada.
 
 ---
 
 ## 3. Lecciones de oficio
 
-1. **Cuando un arreglo cambia un objeto, revisar qué sabe ahora cada personaje.** El borrador abierto en la pantalla de todos (cap-05) arregló un registro imposible y, de paso, le quitó a Lucía la certeza que la hacía culpable. Antes de dar por cerrado un cambio de mecanismo, releer la lista de lo que el personaje "tiene en la mano".
-2. **Una regla del objeto se enseña bien la primera vez o se enseña mal para siempre.** En la primera aparición de una regla, el personaje tiene que cumplir sus condiciones al pie de la letra, aunque no las conozca: Tomás pierde minutos porque mira la ladera (cap-06), no porque espere.
-3. **Un objeto que el lector ya asoció a un secreto no puede ser el que el personaje aprieta.** Si el lector sabe que Javier guardó la astilla, cualquier cosa que Javier no suelte se vuelve sospechosa. Para sacar algo de escena sin señalarlo, el gesto se apoya en otro objeto con carga propia (la foto de Amparo).
-4. **Una creencia de un personaje dura hasta que el personaje la cambia en página.** Pedro cree que la astilla es radiactiva (cap-04); si la lleva en el bolsillo, el lector necesita ver el momento en que deja de creerlo.
-5. **El estado de una relación lo cambia el personaje del POV, no el secundario.** Si cap-04 dice «el hijo empieza a buscar», el gesto que lo muestra tiene que ser de Pedro: pedir el cuaderno.
+1. **Cuando la ficha le da a un personaje un razonamiento, todo lo que hace en esa escena tiene que pasar por él.** Pedro piensa que la casilla está leída y que el auto no sabe qué lleva. Entonces la foto de la astilla necesita su propia razón (la foto se confunde con la de cualquier loco, y solo la regla la distingue), o la escena se desmiente sola.
+2. **Una pérdida que vuelve inevitable una decisión no puede quitar la herramienta que necesita el capítulo siguiente sin decir qué deja.** El precinto le saca a Lucía la muestra. Si no dice qué pasa con el instrumento, cap-08 no tiene sala. La mejor forma de decirlo es con un personaje que quiere algo: Kreimer le deja el equipo.
+3. **En una escena de reacción con muchos golpes, cada golpe va con una hora.** El orden decide qué pesa en la decisión. Si el estudiante llega antes del precinto, Lucía elige a Gastón entera. Si llega después, elige a Gastón ya sin muestra.
+4. **La reacción a un daño incluye proteger lo que queda.** Lucía mide el cráter. El gesto que sigue es llevarse la muestra, y ese gesto hace más suya la pérdida que viene.
 
-GRAVES: 2
+GRAVES: 1

@@ -49,9 +49,9 @@ Bariloche; lunes 20 a viernes 24 de abril de 2026. Otoño seco y frío; heladas;
 ### Escena 4 — Las 03:12 (viernes 24) — escena de reacción
 Reacción a la cena: Lucía llega al Centro de madrugada porque no durmió.
 - **Objetivo de Lucía:** preparar el informe de las tres corridas para Kreimer: la imagen de S-114 para la figura y los archivos del registro del instrumento para adjuntar.
-- **Conflicto:** en el registro de sesiones del software hay una que no hizo: miércoles 22, de 03:12 a 04:40, con su usuario, sobre S-114. Esa noche ella dormía en Melipal, con el cronómetro de su padre en la mesa de luz. Nadie del grupo tiene turno a esa hora. Monta lo que queda de S-114 para la imagen del informe y, en la cámara del instrumento, ve un cráter que no hizo: un pozo cuadrado de un perfil en profundidad, en un punto de la inclusión que ella no midió, al lado de su corte del lunes (para el escritor: ella conoce sus marcas, el corte con galio y las tres corridas; esta no es suya). Mide el cráter con la escala de la imagen, como midió dos veces dónde iba el filo.
+- **Conflicto:** en el registro de sesiones del software hay una que no hizo: miércoles 22, de 03:12 a 04:40, con su usuario, sobre S-114. Esa noche ella dormía en Melipal, con el cronómetro de su padre en la mesa de luz. Nadie del grupo tiene turno a esa hora. Saca lo que queda de S-114 del desecador de la sala, donde la deja siempre, al alcance de todo el grupo (para el escritor: ahí la encontró también el de las 03:12), la monta para la imagen del informe y, en la cámara del instrumento, ve un cráter que no hizo: un pozo cuadrado de un perfil en profundidad, en un punto de la inclusión que ella no midió, al lado de su corte del lunes (para el escritor: ella conoce sus marcas, el corte con galio y las tres corridas; esta no es suya). Mide el cráter con la escala de la imagen, como midió dos veces dónde iba el filo.
 - **Resultado:** no, y además. No puede cerrar el informe, y además la cifra ya no es solo suya: alguien la midió con su nombre, y para medirla gastó micrones de lo único que tiene.
-- **La decisión:** no lo denuncia ni lo comenta; copia el registro a un pendrive y lo guarda en el bolsillo del pantalón. Costo: empieza a callar algo que no sabe qué es. El capítulo termina antes de que ella haga ninguna cuenta.
+- **La decisión:** no lo denuncia ni lo comenta; copia el registro a un pendrive, desmonta S-114 y no la devuelve al desecador: se la lleva a su oficina y la guarda en su cajón con llave. Costo: empieza a callar algo que no sabe qué es, y protege lo que queda sin decirle a nadie de qué. El capítulo termina antes de que ella haga ninguna cuenta.
 
 ## Beats
 1. **"Medilo en otro laboratorio."** Kreimer en la puerta de la oficina, la pantalla con las capas de costado, los anteojos que limpia. En el cuaderno, "no superficial", subrayado, que ella nunca subraya. Lucía asiente.
@@ -64,7 +64,7 @@ Reacción a la cena: Lucía llega al Centro de madrugada porque no durmió.
 8. **La llave.** Susana se la ofrece; Lucía la agarra, dice que es tarde, se la guarda en la campera y no abre. Maneja por la Bustillo de noche contando mojones, con la llave en el bolsillo.
 9. **El registro.** Viernes, 07:40. Bajar los archivos; la lista de sesiones; la línea del miércoles 22, 03:12, su usuario, S-114.
 10. **El cráter.** Monta S-114 para la imagen del informe: un pozo cuadrado en la inclusión, en un punto que ella no midió. Lo mide con la escala.
-11. **El pendrive.** Copia el registro, lo guarda en el bolsillo, cierra el software. Afuera aclara.
+11. **El cajón.** Copia el registro a un pendrive y cierra el software. Desmonta S-114 y, en lugar del desecador, la lleva a su oficina: el cajón con llave. Afuera aclara.
 
 ## Emoción
 - **Beats 1 a 3:** orgullo profesional que se vuelve miedo concreto: lo que confirma la cifra es destruirla un poco. El lector siente el costo en el gesto del bisturí (acción desplazada: mide dos veces dónde corta y cambia de lugar). La tensión no es si la cifra es real, que el lector sabe desde cap-00, sino cuánto le cuesta a ella. Carga: cap-01, la tercera cifra.
@@ -87,6 +87,7 @@ No tiene.
 
 ## Promesas que siembra
 - **P-002** Alguien está mirando a Lucía: la sesión del miércoles 22, 03:12, con su usuario, y el cráter que dejó en la inclusión (beats 9 y 10).
+- **P-104** `PISTA:` el cráter de las 03:12: un pozo cuadrado de perfil en profundidad en un punto de la inclusión que ella no midió, medido con la escala (beat 10). Pago: cap-25, en la cuenta en voz alta («me hiciste un pozo en la inclusión para verla vos»; pedido 39).
 - **P-013** Raúl no estaba borracho las primeras noches: dicho por Susana sirviendo (beat 7).
 - **P-014** "Lo que no se mide dos veces no existe" (segunda siembra): Kreimer manda medir otra vez, y Lucía obedece la frase que cree suya (beat 1).
 - **P-034** La fuerza depende de la Anomalía: "se corre al oeste como los porteños en enero"; "ya nos tiene medio adentro" (beat 4).
@@ -100,7 +101,7 @@ Ninguna del ledger. Progreso: P-001 (la cifra, adentro de la inclusión).
 
 ## Pistas
 - **RV-01**: la cifra, tres veces más, ahora adentro de la inclusión (vis. 2). **PF-06** se desarma para Lucía (no para el Centro: el argumento del litio sigue a mano para usarlo contra ella).
-- **RV-05**: "Medilo en otro laboratorio" (vis. 2, como cariño de maestro); la sesión de las 03:12 con su usuario (vis. 2 para Lucía, que sospecha de cualquiera; el lector, que vio a Kreimer con la orden firmada en cap-01, ya sabe quién: el gancho no pregunta quién) y el cráter que dejó (vis. 2: alguien quería ver la inclusión por dentro; cap-24 lo explica, "quiere verlo él").
+- **RV-05**: "Medilo en otro laboratorio" (vis. 2, como cariño de maestro); la sesión de las 03:12 con su usuario (vis. 2 para Lucía, que sospecha de cualquiera; el lector, que vio a Kreimer con la orden firmada en cap-01, ya sabe quién: el gancho no pregunta quién) y el cráter que dejó (vis. 2: alguien quería ver la inclusión por dentro; cap-25 lo cobra en la cuenta en voz alta, "quiere verlo él", P-104).
 - **RV-03**: "No estaba borracho las primeras noches" (vis. 2: lo dice la madre que siempre lo defendió).
 - **RV-08**: la cena, lo que Lucía no dice (vis. 1).
 - **RV-05**, además: Lucía ve "A. Zubiría" en la nota y no lo dice (vis. 1 para la cuenta de cap-05: Kreimer hizo retirar una caja con el sello de un oficial de inteligencia).
@@ -128,7 +129,7 @@ Ninguno pasa de cinco capítulos. El cronómetro de Raúl aparece una vez, en la
 En diálogo: "Medilo en otro laboratorio.", Kreimer en la puerta de la oficina, limpiándose los anteojos, antes de que Lucía termine de girar la pantalla. **Contrapunto con el epígrafe:** el memo de 1946 archiva como "color" a unos tripulantes del U-530 que perdieron horas; Kreimer manda medir otra vez para que nada quede archivado mal (cap-02 abrió en imagen quieta).
 
 ## Gancho final
-Pregunta: en el registro del instrumento, una sesión con el usuario de Lucía el miércoles 22 a las 03:12, sobre S-114, mientras ella dormía, y en la muestra un cráter que ella no hizo. Lucía guarda la copia en el bolsillo. La pregunta no es quién (el lector lo sabe desde cap-01) sino qué buscaba esa sesión y cuánto de lo único que tiene se gastó de noche (cap-02 cerró en decisión; cap-04 cierra en dato).
+Pregunta: en el registro del instrumento, una sesión con el usuario de Lucía el miércoles 22 a las 03:12, sobre S-114, mientras ella dormía, y en la muestra un cráter que ella no hizo. Lucía copia el registro y se lleva lo que queda de la muestra a su cajón con llave. La pregunta no es quién (el lector lo sabe desde cap-01) sino qué buscaba esa sesión y cuánto de lo único que tiene se gastó de noche (cap-02 cerró en decisión; cap-04 cierra en dato).
 
 ## Necesidades de investigación
 1. **Constituyentes** (`plan-general.md` §8.5): qué laboratorio de la CNEA mediría el fragmento en una semana, cuánta masa necesita un TIMS o un ICP-MS para una relación isotópica, cómo se manda una muestra entre centros (remito, transporte, firma).
