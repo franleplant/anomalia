@@ -1,6 +1,6 @@
 # Estado
 
-Generado por `herramientas/libro.py estado` el 2026-11-04 01:45. No se edita a mano: sale de los archivos.
+Generado por `herramientas/libro.py estado` el 2026-11-04 01:51. No se edita a mano: sale de los archivos.
 
 - **Última fase terminada:** diseno
 - **Fases terminadas:** investigacion, diseno
