@@ -34,7 +34,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Mro. Javier Freire | «Mro. Javier Freire» | aclaración de la firma del testigo, con letra de Zubiría | cap-00 | texto que se repite idéntico |
 | Vigía: Marinero Javier Freire | «Vigía: Marinero Javier Freire» | línea del parte de vigía del 18/7/1945 | cap-00 | texto que se repite idéntico |
 | Lesen. Jemand soll lesen. | «Lesen. Jemand soll lesen.» | | cap-00 | alemán sin cursiva ni traducción en página; en página va partido por el inciso: «—Lesen —le dijo, bajo—. Jemand soll lesen.» |
-| Nicht ansehen | «Nicht ansehen» | | cap-00 | en diálogo, sin cursiva |
+| Nicht ansehen | «Nicht ansehen» | | cap-00 | en diálogo, en cursiva: «—*Nicht ansehen* —dijo.» (la hoja de estilo, cap-00 v34, cerró el criterio); en cap-07 la dice Javier, bajo, a la mano; en el cuaderno de Rosa, como le suena: «nisht ansejen» |
 | Mann / Kiste | «Mann», «Kiste» | palabras que Javier pesca de la frase de Vogel | cap-00 | entre comillas latinas en página; criterio de cursiva pendiente para el corrector |
 | Hilfe | *Hilfe* | lo que Brandt le pide a Tomás en la cámara (1952) | cap-00 | en página en cursiva, como réplica de diálogo: «—*Hilfe*.»; el resto del alemán de cap-00 va sin cursiva («Lesen», «Nicht ansehen», «Es schreibt mit»): criterio pendiente para el corrector |
 | Es schreibt mit | «Es schreibt mit» | | cap-00 | entre comillas latinas, sin cursiva |
@@ -82,7 +82,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Pedro Freire | Pedro (Freire) | hijo de Javier, capitán retirado de la Armada; vive frente al puerto de Mar del Plata | cap-02 | en cap-02 la narración dice solo «Pedro»; la recepcionista: «Capitán Freire», «capitán» (no «capitán de navío» en página); a Javier le dice «papá»; Javier a él, «*Meu fillo*» |
 | Meu fillo | *Meu fillo* | «mi hijo», en gallego | cap-02 | en cursiva; Javier se lo dice a Pedro y a Rosa |
 | Cabo | «Cabo» | lo que Javier le dice a Pedro para que corra la silla | cap-02 | réplica de una palabra: «—Cabo.» |
-| Rosa | Rosa | enfermera de Los Tilos; anota lo que dice Javier | cap-02 | apellido (Benítez) no dado en página; dice «mi hijo» a Pedro y «don Javier»; «¡Ndeee!» al reírse (guaraní, con tres e, entre signos de exclamación) |
+| Rosa | Rosa | enfermera de Los Tilos; anota lo que dice Javier | cap-02 | apellido (Benítez) no dado en página; dice «mi hijo» a Pedro y «don Javier»; a Pedro también «don Pedro» (cap-04, dos veces, sin Javier delante; cap-07, «Déjesela, don Pedro», delante de Javier: desde ahí, deliberado); «¡Ndeee!» al reírse (guaraní, con tres e, entre signos de exclamación) |
 | don Javier | don Javier | cómo llama Rosa a Javier | cap-02 | «don» en minúscula |
 | la recepcionista | la recepcionista (de Los Tilos) | | cap-02 | sin nombre |
 | el enfermero joven | el enfermero joven | empuja el carrito de los vasitos de la medicación | cap-02 | sin nombre |
@@ -171,7 +171,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | centro gallego | el almanaque del centro gallego | el de la cocina de la casa del Puerto | cap-04 | «centro gallego» en minúscula; en el margen, con la letra de la abuela: «fariña», «leite», «perexil» (texto que se repite idéntico, sin cursiva, entre comillas latinas) |
 | atado de papeles de servicio | el atado (de papeles de servicio) | lo de arriba de la caja de lata: la libreta de embarque, unas fojas con el sello de la Base y un manual | cap-04 | «un piolín cruzado dos veces»; Pedro no lo desata; «un manual», sin rasgos |
 | libreta de embarque | la libreta de embarque | de Javier, en el atado | cap-04 | minúscula |
-| la astilla | la astilla | lo que hay en el pañuelo de Javier: «De piedra, o de algo que se parecía a la piedra: gris oscura, mate, angosta, con un filo de un lado y el otro lado partido» | cap-04 | «del largo de un dedo»; tibia; «la superficie de una pizarra recién mojada»; en boca de Javier, «la astilla» |
+| la astilla | la astilla | lo que hay en el pañuelo de Javier: «De piedra, o de algo que se parecía a la piedra: gris oscura, mate, angosta, con un filo de un lado y el otro lado partido» | cap-04 | «del largo de un dedo»; mide «siete centímetros y dos milímetros» (cap-07, con la regla); tibia; «la superficie de una pizarra recién mojada»; en boca de Javier, «la astilla» |
 | el pañuelo | el pañuelo (de Javier) | pañuelo de hombre, atado por las cuatro puntas, en que estaba la astilla | cap-04 | «de un color que alguna vez había sido blanco»; «tan gastado que en el doblez la tela dejaba pasar la luz» |
 | el papel de la cocina | el papel de la cocina | el recibo de San Antonio Este, el que Javier le sacó a Pedro de los dedos a los nueve años | cap-04 | «Era el papel de la cocina.»; hoja de libreta, rayada, a lápiz, doblada en cuatro |
 | golfo San Matías | el golfo San Matías | | cap-04 | «El golfo San Matías, la costa de Río Negro, al norte de la península» |
@@ -193,7 +193,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Prensa del Centro | «De Prensa del Centro» | lo que Malena dice que es la fuente del remito | cap-04 | texto que se repite idéntico; «Prensa» con mayúscula (ya en cap-01) |
 | entradas de marzo del cuaderno de Rosa | «Varias noches de marzo. Cuenta con los dedos en un idioma raro. No sé si son números.» · «28/3, 03.40. Hizo un ruido con la lengua, como para llamar a un caballo. Lo repitió tres veces. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo.» | | cap-04 | texto que se repite idéntico (cap-11, cap-38 y cap-99 copian la del 28/3 tal cual); ampliación del esquema (`decisiones.md`, deriva de cap-04, A-4): «Dijo:» solo en las entradas que citan habla; las que describen lo que Rosa no sabe escribir van sin «Dijo:», y la que resume varias noches va sin fecha ni hora |
 | suai, drai, jérshel | «suai», «drai», «jérshel» | cómo le suenan a Rosa tres palabras de la cuenta de Javier | cap-04 | sin cursiva, entre comillas latinas, con la tilde de «jérshel»; escritas debajo de la entrada de marzo, más chico; «jérshel» es lo que cap-26 coteja con "Herschel" (deriva de cap-04, A-3) |
-| entrada del 27/4 | leída en voz alta: «Veintisiete del cuatro. Veintidós treinta y cinco. Dijo: El chico guardó la astilla.» | | cap-04 | escrita, con el esquema: «27/4, 22.35. Dijo: El chico guardó la astilla.» (hora con punto; no se ve escrita en cap-04) |
+| entrada del 27/4 | leída en voz alta: «Veintisiete del cuatro. Veintidós treinta y cinco. Dijo: El chico guardó la astilla.» | | cap-04 | escrita, con el esquema: «27/4, 22.35. Dijo: El chico guardó la astilla» (hora con punto; sin punto dentro de las comillas, `decisiones.md`, A-6 de cap-07; no se ve escrita en cap-04) |
 | la casa del Puerto, cocina | la cocina de la casa del Puerto | | cap-04 | reloj de pared, almanaque del centro gallego, azucarero, calefón con la llave de paso del gas, pava, hornalla |
 | Osvaldo | Osvaldo | nombre de pila de Kreimer | cap-05 | primera vez en página, en boca de Lucía: «—¿Cuántos días, Osvaldo?»; la narración sigue diciendo «Kreimer» |
 | Lu | Lu | Lucía, en boca de Gastón | cap-05 | «Estaba abierto cuando me senté, Lu.»; solo Gastón |
@@ -251,3 +251,38 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el reloj de Anselmo | el reloj de su padre, el de bolsillo | reloj de bolsillo de Anselmo Yáñez, en el cajón de arriba de la cómoda, entre los pañuelos | cap-06 | tapa de níquel pelada en el borde, tiento de cuero trenzado en lugar de cadena; el único reloj de la casa que Tomás no pone en hora (cap-21 lo pone en hora por primera vez en años) |
 | el bajo de los juncos | la punta del bajo de los juncos | punta del Brazo que dobla la lancha del visitante antes de verse desde la casa | cap-06 | minúsculas |
 | P. D. | P. D. | posdata de la carta de Tomás | cap-06 | con espacio entre las letras; la carta va en bloque citado, un párrafo por línea, fecha en cifras «3 de mayo de 2026.» |
+| *deck* | el *deck* (de Los Tilos) | la terraza de tablas de la parte de atrás de la residencia, con el pasto hasta el cerco de ligustro | cap-07 | en cursiva; sillas y mesa de plástico |
+| la pieza de Javier | la pieza de Javier | en Los Tilos, al final del pasillo del fondo, la última antes de la puerta de emergencia | cap-07 | el ropero, con la caja de lata en el estante del medio |
+| entradas del 3/5 del cuaderno de Rosa | «3/5, 13.25. Dijo: nisht ansejen» · «3/5, 13.26. Dijo: El chico guardó la astilla» | | cap-07 | texto que se repite idéntico (cap-11 las copia); minúscula en «nisht ansejen», como suena; sin punto dentro de las comillas (`decisiones.md`, A-6 de cap-07) |
+| cuaderno de Rosa | el cuaderno (de tapa azul) | | cap-02 | entradas en birome verde; vive en la cartera de Rosa, en el perchero del office |
+| Garmendia | Garmendia; «el Tito Garmendia» | compañero de promoción de Pedro, en Punta Alta, operado de la cadera: el de la mentira a Olaciregui | cap-07 | solo nombrado; Pedro no lo llama; pendiente del modo riesgos (`decisiones.md`, N-9 de cap-07) |
+| Humberto Primo | «Humberto Primo al cuatrocientos» | la calle de Garmendia en Punta Alta, en la mentira | cap-07 | número en letras; pendiente del modo riesgos |
+| Punta Alta | Punta Alta | ciudad junto a Bahía Blanca | cap-07 | Puerto Belgrano no se nombra |
+| Bahía Blanca | Bahía Blanca | donde Pedro duerme el lunes 4, en un hotel de la avenida | cap-07 | |
+| Tres Arroyos | Tres Arroyos | almuerzo del lunes 4 (los silos) | cap-07 | |
+| la 22 | la 22 | la ruta nacional 22, de Bahía Blanca a Neuquén | cap-07 | en la narración, «la 22», sin sigla |
+| Río Colorado | Río Colorado | | cap-07 | |
+| Choele Choel | Choele Choel | | cap-07 | dos palabras, sin tilde |
+| el Alto Valle | el Alto Valle | las chacras del Alto Valle del río Negro | cap-07 | mayúsculas |
+| Neuquén | Neuquén | donde Pedro duerme el martes 5 | cap-07 | |
+| El Chocón | El Chocón | el lago, a la izquierda de la ruta hacia el sur | cap-07 | «El» con mayúscula |
+| RN 237 | «RN 237» | la ruta de Neuquén a Bariloche | cap-07 | con sigla solo en la libreta |
+| Piedra del Águila | Piedra del Águila | la estación de servicio a la entrada del pueblo | cap-07 | |
+| Confluencia | Confluencia | la estación cerrada, con los surtidores embolsados | cap-07 | |
+| Dina Huapi | Dina Huapi | | cap-07 | ya en `lugares.md` (la casa de Kreimer) |
+| la ruta 40 | la ruta 40 | en el noticiero de Bariloche | cap-07 | |
+| la libreta | la libreta (de tapas negras) | de Pedro: horas, kilometraje, la patente | cap-07 | |
+| líneas de la libreta | «6/5, 09.55. RN 237. Sedán blanco, 4 p. AD 615 JX» · «11.50, Piedra del Águila. Mismo. No carga. Nadie baja» | | cap-07 | texto que se repite idéntico (cap-09 copia la primera); sin punto dentro de las comillas |
+| el sedán blanco | el sedán (blanco); «el auto blanco» | el auto que sigue a Pedro desde Neuquén | cap-07 | cuatro puertas, antena de látigo atornillada sobre el baúl, sin vidrios oscuros; la página no dice de quién es |
+| AD 615 JX | «AD 615 JX» | la patente del sedán blanco | cap-07 | con espacios; pendiente del modo riesgos |
+| la regla | la regla de plástico de veinte centímetros | de Pedro, del escritorio, «desde los tiempos de las cartas náuticas» | cap-07 | |
+| el cardiólogo | el médico; el cardiólogo | médico de Pedro en Mar del Plata | cap-07 | sin nombre; trata a Pedro de usted y por el apellido («Freire»); el control del 12, movido |
+| la calle Mitre | la Mitre; la calle Mitre | Bariloche: la casa de fotocopias al lado de una casa de cambio; el hotel a dos cuadras | cap-07 | |
+| Hotel Ñirihuau | el Hotel Ñirihuau | hotel inventado, a dos cuadras de la Mitre, en una calle que sube | cap-07 | con eñe y tilde en la u; pendiente del modo riesgos |
+| correo del miércoles 6 | «Hotel Ñirihuau.» / «Recepción, a su nombre. Desde las 08.00.» / «P. Freire» | el segundo correo de Pedro a Lucía, sin asunto, con la foto de la astilla | cap-07 | texto que se repite idéntico, en bloque citado; sin grado |
+| el sobre | el sobre de papel madera | con las dos fotos del recibo en diez por quince | cap-07 | en el frente, en letra de imprenta: «Lucía Etchart» |
+| la conserje | la conserje (de la tarde) | del Hotel Ñirihuau, de unos treinta años, pelo corto | cap-07 | sin nombre; «A la orden, capitán»; la de la noche es otra |
+| la recepcionista de la mañana | la recepcionista (de la mañana) | del Hotel Ñirihuau | cap-07 | sin nombre; distinta de la recepcionista de Los Tilos |
+| el playero | el playero (de Piedra del Águila) | un muchacho de gorro de lana | cap-07 | sin nombre; le dice «jefe» a Pedro |
+| Llegué. Bien. | «Llegué. Bien.» | el mensaje de Pedro a Malena, el miércoles 6 | cap-07 | mayúscula y punto (registro escrito de Pedro); texto que se repite idéntico |
+| el cronómetro | el cronómetro (de su padre) | de Raúl, de Lucía | cap-03 | en cap-07, visto por Pedro: redondo, de metal, «el botón arriba, en la corona, y la tapa gastada en el borde» |

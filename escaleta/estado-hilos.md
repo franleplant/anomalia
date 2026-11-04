@@ -1,58 +1,59 @@
-# Estado de los hilos después de cap-06
+# Estado de los hilos después de cap-07
 
-Foto del estado del libro **después de cap-06** («La loza buena», Tomás, El Cruce y la casa del puesto sobre el Brazo, domingo 3 de mayo de 2026), sobre el texto cerrado en `capitulos/cap-06.md` (v12, idéntico a v11: v6 más dos de las tres sustituciones de la deriva de cap-06 en `decisiones.md`, N-5 y N-9; la de N-1 se deshizo en v11 y el texto dice «al pie»). Solo lo que está en página; lo que todavía no se reveló no entra.
+Foto del estado del libro **después de cap-07** («A su nombre», Pedro, de Los Tilos a la vereda del Hotel Ñirihuau, domingo 3 a jueves 7 de mayo de 2026), sobre el texto cerrado en `capitulos/cap-07.md` (idéntico a v10 y a v9: v7 es la revisión dirigida de la deriva de v3, ocho sustituciones, N-1, N-2, N-4, N-5 y N-6 de `decisiones.md`; v9 parte en dos el parlamento de Olaciregui sin cambiar una palabra; v8 y v10, del mecánico, no cambiaron datos). Rehecha sobre ese texto: la foto anterior estaba hecha sobre v6. Cierra la Parte Uno. Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | Avanza: R15 en página por primera vez, sin entender y sin contacto. Tomás, de pie en la ventana a unos dos kilómetros, espera la visita mirando el camino y el agua (la espera no cobra); cuando piensa que «iba a pasar algo», la vista se le va a la ladera, «adonde la tierra se había cerrado, y ahí paró», y pierde once minutos en blanco (de las seis y cinco a las seis y dieciséis). El costo se ve por el reloj, la luz que dejó la taza y la cadera. Él atrasa los relojes a la hora que tiene en el cuerpo y a la noche la radio lo desmiente (R-24): los relojes no hacen nada. R16 de fondo: mira el pie de la ladera todas las noches. Ningún efecto físico, ningún contacto | 0 |
-| H-02 La bitácora | Sin movimiento | 2 |
-| H-03 El topo | Sin movimiento (la filtración llega a Villa La Angostura como noticia: la credencial de Lucía en el noticiero del fin de semana) | 1 |
-| H-04 La galería y Tomás | Avanza fuerte (fin de la dormancia): el chico de 1952 vive, a punto de cumplir noventa, frente a la ladera; setenta y tres visitas del primer domingo de mayo con la misma pregunta; este año no viene nadie; la carta «Sé dónde está lo que usted busca.», escrita y guardada en la cómoda, bajo el reloj de su padre. Nadie nombra la galería, la boca ni la cueva | 0 |
-| H-05 La Custodia y la extracción | Avanza sin nombre: el visitante no viene ni avisa por primera vez en setenta y tres años; de noche, una lancha sin luces sondea al pie de la ladera (se corta y vuelve un poco más a la izquierda). En la página nadie la atribuye; el recuerdo de 1996 suma un chofer de uniforme | 0 |
-| H-06 Wade Meridian | Empieza: el caballero alto, pelo al ras, campera verde sin marca, castellano de libro, pregunta por «casas históricas. Inalco.»; la doble cabina gris de culata, con la trompa hacia la calle; no compra nada, se queda con el folleto sobre el volante. Sin nombre, sin Wade | 0 |
-| H-07 El Umbral | Sin movimiento | 1 |
-| H-08 La cortina de Hitler | Avanza: la casa de Inalco, «¿La de Hitler?», «está en todos los folletos»; la panadera sostiene la leyenda en broma («Yo digo que el pan se lo llevaban de acá») y manda al extranjero a mirarla desde el agua (PF-01). El epígrafe de P-059 sigue sin escribir | 0 |
-| H-09 Raúl y 2003 | Sin movimiento | 1 |
-| H-10 Pedro y la Armada | Sin movimiento para el lector (el chofer de uniforme de 1996 no tiene nombre ni arma) | 2 |
-| H-11 La Anomalía | Sin movimiento (el campo cobra en la ventana, pero nadie lo nombra ni lo mide) | 1 |
-| H-12 Hanna y los nombres | Sin movimiento | 3 |
+| H-01 El objeto y sus reglas | Avanza sin uso y sin costo: la astilla, gris oscura, «del largo de un dedo», sobre el pañuelo en la mesa del deck. Nadie la toca con la piel en todo el capítulo: Pedro la desata y la ata por las puntas; Javier la tapa con la punta del pañuelo y apoya encima la palma (R13: la tela no cuenta) y dice «*Nicht ansehen*» (R16 en página por segunda vez, sin sentido para nadie). En el hotel, Pedro la fotografía sobre el pañuelo con la regla: «siete centímetros y dos milímetros». Ninguna pérdida de tiempo en página (la foto del hotel no muestra costo: Pedro mira la foto, no la piedra; ningún reloj lo desmiente). Ninguna regla resuelve nada | 0 |
+| H-02 La bitácora | Avanza por el papel: Lucía lee en la foto del recibo que en 1945 Zubiría recibió «un (1) cuaderno de navegación en idioma alemán, para su destrucción» (PF-03 se sostiene: el cuaderno se habría destruido). El atado de la caja, con lo que tenga adentro, queda sin desatar en el ropero de Javier | 0 |
+| H-03 El topo | Rozado: la nota de Malena, en veinte portales desde el jueves; Pedro da por hecho que la casilla de una física «bajo revisión» la lee la revisión. Nadie piensa en quién filtró el *paper*. No cuenta como avance | 2 |
+| H-04 La galería y Tomás | Sin movimiento | 1 |
+| H-05 La Custodia y la extracción | Avanza sin nombre: un sedán blanco sigue a Pedro desde Neuquén (El Chocón, Piedra del Águila, la rotonda de Bariloche) y el jueves está estacionado frente al hotel, con el motor apagado. Olaciregui llama «para saludar», pregunta «¿Andás por acá?» y lo invita el miércoles; recibe la mentira de Bahía Blanca (P-121). Nadie en la página une el auto con Olaciregui | 0 |
+| H-06 Wade Meridian | Sin movimiento | 1 |
+| H-07 El Umbral | Sin movimiento | 2 |
+| H-08 La cortina de Hitler | Sin movimiento | 1 |
+| H-09 Raúl y 2003 | Rozado: Lucía saca un cronómetro de bolsillo (botón en la corona, tapa gastada) para firmar con la hora; Pedro no sabe de quién es. El lector que recuerda cap-03 lo reconoce. No cuenta como avance | 2 |
+| H-10 Pedro y la Armada | Avanza fuerte: primera mentira de Pedro a su mentor (Garmendia, Punta Alta, «El corazón»); faltó al acto del jueves en el Centro Naval; «El procedimiento decía volver adentro», y no vuelve. Le dicen «capitán» y no corrige | 0 |
+| H-11 La Anomalía | Sin movimiento (nadie la nombra; Bariloche aparece con lluvia y aguanieve, sin campo) | 2 |
+| H-12 Hanna y los nombres | Sin movimiento | 4 |
 | H-13 La ley | No empezó | — |
-| H-14 La mujer de la bahía | Sin movimiento (dormancia declarada) | 3 |
-| H-15 La guardia | Rozada sin la palabra: Tomás mira el pie de la ladera todas las noches y, frente a la lancha, apaga la luz y se queda mirando. No cuenta como avance | 3 |
-| H-16 Los epígrafes | `epigrafes/` sigue sin existir (faltan los del prólogo y de cap-01 a cap-06; el de cap-06, el memo de noviembre de 1952 con el aviso sobre Inalco y los camiones) | — |
+| H-14 La mujer de la bahía | Sin movimiento (dormancia declarada) | 4 |
+| H-15 La guardia | Avanza con la palabra: en la ruta «paró cada dos horas, como en una guardia»; en el lobby elige el puesto (de espaldas a la escalera, de cara a la puerta, las dos maneras de llegar a la vereda); al final se queda de frente en la vereda con el sedán a la vista. Contra el cardiólogo | 0 |
+| H-16 Los epígrafes | `epigrafes/` existe y está vacía (faltan los del prólogo y de cap-01 a cap-07; el de cap-07, el último memo de 1953, "We were looking for a man.") | — |
 
 ## Facciones
 
 | facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
 |---|---|---|---|
-| La Custodia | Solo por ausencia y por una lancha: el visitante del primer domingo de mayo no viene ni avisa; de noche, un motor chico sin luces al pie de la ladera. La página no dice de quién es la lancha ni por qué no vino nadie | `facciones.md` §6.2, dom 3/5: primer domingo sin té desde 1953 (HS-17, la inspección de marzo); la lancha de la Custodia sondea la costa de la galería. Coincide. Del 4 al 7/5, un auto de la Custodia sigue a Pedro desde Neuquén (cap-07) | — |
-| Wade Meridian | Hollis (sin nombre) pregunta por Inalco en la panadería de El Cruce, se lleva un folleto, estaciona de culata | dom 3/5: Hollis pregunta por Inalco en Villa La Angostura. Coincide | alerta de seis capítulos sin actuar **levantada** |
-| Comunidad del Umbral | Nada | Prepara la vigilia (Parte Dos) | 1 capítulo |
-| Iriarte y la televisión | El noticiero del fin de semana repite a Lucía (la credencial, «LA FÍSICA DE LOS MARCIANOS», «material no terrestre», «lote de Huemul»); sin cadena ni nombre | Parte Dos | — |
-| Instituciones | Ninguna en página (la navegación nocturna sin permiso, solo como pensamiento de Tomás) | — | — |
+| La Custodia | Un sedán blanco, AD 615 JX, con antena de látigo, sigue a Pedro desde Neuquén, se deja ver en Piedra del Águila (no carga, nadie baja), lo pierde en la costanera y el jueves a las 08.40 está estacionado frente al Hotel Ñirihuau. Olaciregui llama el domingo 3 y pregunta dónde va a estar Pedro. La página no atribuye el auto | `facciones.md` §6.2, 4-7/5: un auto de la Custodia sigue a Pedro desde Neuquén; Valeria sigue la ubicación de su teléfono, no sus correos (pedido 43). Coincide. La Custodia se entera de la astilla por una sola vía, Ibarra en cap-09 (`decisiones.md`, A-9 de cap-07): Valeria sigue llamadas, mensajes y ubicación, no la galería ni el correo de Pedro; la casilla del Centro la lee la revisión de la CNEA, no la Custodia, y la foto de la astilla queda como una piedra más entre cien | — |
+| Wade Meridian | Nada | Hollis en la zona del lago (cap-06); Parte Dos | 1 capítulo |
+| Comunidad del Umbral | Nada | Prepara la vigilia (Parte Dos) | 2 capítulos |
+| Iriarte y la televisión | Veinte portales con la nota de Malena; dos radios, un diario de Córdoba y uno de Madrid la llaman; el jueves 30 la cara de Lucía cortó el *Nimitz*; el noticiero local de Bariloche la muestra saliendo del Centro entre seis o siete periodistas. Sin cadena ni nombre | Parte Dos | — |
+| Instituciones | La Armada: el acto del portaaviones en el Centro Naval, el jueves 30 (Pedro faltó). La CNEA solo como «revisión» en la cabeza de Pedro | — | — |
 
 ## Arcos
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Tomás | Cumple el silencio a la perfección en público («Si Dios quiere»); la ausencia del que lo vigila le da más miedo que la vigilancia; escribe a la física y no manda la carta; cree que los minutos son la muerte; apaga la luz para que no lo vean mirar | En su lugar: decisión de la Parte Uno (escribe la carta y no la manda; costo: nada todavía). "El que ve, calla" sigue en pie |
-| Hollis | Primera aparición: pregunta por Inalco, se lleva un folleto, estaciona de culata | En su lugar (Uno: pregunta por Inalco). Masca algo (A-8, aceptado: R-13 revisada) |
-| el visitante (Olaciregui, sin nombre) | No viene; en el recuerdo, setenta y tres veces la misma pregunta; en 1996, con chofer | En su lugar (HS-17) |
-| Lucía | Solo en la tele de la panadería, con la foto de la credencial | Fuera de escena hasta cap-07 (la vereda del hotel, el jueves 7) |
-| Pedro | Fuera de escena (para el lector, el chofer de 1996 todavía no es nadie) | cap-07: Los Tilos el mismo domingo 3; sale a Bariloche el lunes 4 |
-| Kreimer, Gastón, Susana, Facundo, Ismael | No aparecen | Parte Dos |
+| Pedro | Hace la decisión de la Parte Uno completa: obedece a su padre en lo que pidió con las manos (deja la caja), le miente a Olaciregui y al cardiólogo, le cuenta a Malena la mitad, maneja mil quinientos kilómetros con la astilla, entrega el recibo en papel y sin nombrar a Zubiría, y al final rompe su propio procedimiento: se queda en la vereda donde ella lo ve, con el sedán enfrente | En su lugar (`plan-general.md`, Parte Uno: hecho irreversible e intento de Pedro). Cap-08: el café, con la astilla en la mesa |
+| Javier | Ve la astilla después de ochenta años y la tapa; «*Nicht ansehen*»; dice a su hijo, mirándolo, «El chico guardó la astilla.»; no suelta la foto de Amparo | En su lugar (RV-04 vis. 2; RV-06 vis. 3). El "Sin novedad, señor" sigue sin salir |
+| Rosa | Anota con hora; guarda la caja en el ropero; le dice «don Pedro» | En su lugar (R-16) |
+| Malena | Sospecha y lo dice («Estás loco»); cuando él empieza «Lo del remito…», lo corta: «Ya te dije de dónde salió» | En su lugar (R-02: sospecha; P-084 cerrado para Pedro). No le cuenta a Olaciregui lo que sabe del viaje (`decisiones.md`, A-7 de cap-07) |
+| Olaciregui | Llama, invita, recibe la mentira y corta él («Andá tranquilo») | En su lugar (R-06: primera mentira) |
+| Lucía | Vista solo por Pedro: en la tele entre periodistas; en el hotel retira el sobre, pregunta quién lo dejó, lo lee en el cordón y lo mira | En su lugar (cap-07 fija el encuentro). Cap-08 la toma una hora después, en el café de Mitre |
+| Tomás, Hollis | No aparecen | Tomás: cap-14 saca la carta; Hollis: Parte Dos |
+| Kreimer, Gastón, Susana, Facundo, Ismael | No aparecen | Parte Dos (Kreimer, en cap-08, pasa en auto por Mitre) |
 
 ## Lo que el lector ya vio de la historia secreta
 
-- Todo lo de las fotos de cap-00 a cap-05.
-- El chico de 1952, Tomás, vive en 2026 frente a la ladera donde quedó lo que enterraron; no le dice a nadie que se acuerda.
-- Desde 1953, cada primer domingo de mayo, un visitante (en 1996, con un chofer de uniforme) le pregunta «¿Se acuerda de algo, don Tomás?»; los visitantes cambiaron dos veces. En 2026 no vino nadie y nadie avisó.
-- Tomás pierde minutos cuando la mirada se le queda en la ladera; cree que se está muriendo. Sus relojes "se le atrasan" porque él los atrasa al volver.
-- Esa noche, alguien navega sin luces al pie de la ladera.
-- Un extranjero de castellano de libro pregunta por Inalco el mismo día.
-- Tomás escribió que sabe dónde está lo que la física busca, y guardó la carta.
+- Todo lo de las fotos de cap-00 a cap-06.
+- Javier, ante la astilla, repite la orden de Vogel en la rompiente («*Nicht ansehen*») y la tapa sin tocarla; a su hijo le dice «El chico guardó la astilla.» Nadie en la página lo entiende.
+- La caja de lata, con el atado de papeles de servicio sin desatar, queda en el ropero de Javier en Los Tilos.
+- Lucía, que tiene el apellido Zubiría por el sello de H-41 y la nota de *La Sonda*, lee ahora el recibo de 1945 (el cuaderno alemán «para su destrucción», el marinero testigo, «Mro. Javier Freire») y mira a Pedro. Los dos que tienen el nombre se encontraron.
+- A Pedro lo sigue un sedán blanco desde Neuquén hasta la puerta del hotel. Nadie dice de quién es.
+- Olaciregui sabe, por Pedro, una mentira sobre dónde está; Malena y el cardiólogo saben otras dos versiones.
 
 ## Curva de tensión
 
@@ -65,15 +66,16 @@ Foto del estado del libro **después de cap-06** («La loza buena», Tomás, El 
 | cap-04 | 6 | «Dijo: El chico guardó la astilla.», con la astilla sobre la mesa | escena 1 sube de 3 a 6 (el recibo; el minuto perdido) y baja a 5; escena 2 en 4-5; escena 3 sube por amenaza con buenos modales (5-6) y cierra en 7 con la llamada de Rosa |
 | cap-05 | 7 | «Avisale a la tele —dijo—. Eso dijiste.», con los cinco datos en el bolsillo | escena 1 en 4-5 (la confirmación, la noche en vela; ironía dramática con Kreimer); escena 2 sube por golpes con hora (6: los portales; 7: el zócalo y la revisión; baja un punto con el mensaje de Gastón y sube con el estudiante; 7: la faja; 8: «la hija del borracho del 97» y el corte a Susana); escena 3 baja al respiro (3: «Vos, pelá», «Juan Mul») y sube a 8 (los cinco datos, la acusación, la canilla abierta); escena 4 baja a 4 (los locos) y cierra en pregunta (5). Sube un punto sobre cap-04: el hecho irreversible de Lucía en la Parte Uno |
 | cap-06 | 5 | «apagó la luz de la cocina, para que no lo vieran mirar», con el motor sin luces al pie de la ladera | escena 1 en 3-4 (ternura de la loza; el caballero y la camioneta de culata, 4; la tele con Huemul, 5; «¿Viene la visita hoy, don Tomás?», 4); escena 2 sube despacio por espera (4 a las cuatro, 5 con los caños del guardaganado, 6 en los once minutos y los relojes atrasados a mano), baja al respiro con la Chola (3), sube con el chofer de 1996 (5) y la carta (5); escena 3 sube de 3 (los relojes, la casa callada) a 7 (el motor, el reflejo, la luz apagada). Bajada deliberada después de cap-05: amenaza quieta, no golpes |
+| cap-07 | 7 | «Lo estaba mirando.», con el sedán blanco estacionado enfrente | escena 1 sube de 4 a 6 («*Nicht ansehen*», la mano sobre la tela; «El chico guardó la astilla.», 6) y baja a 4 con la foto y el «don»; escena 2 en 4-5 (Malena, 5: «¿Qué sabés vos, papá?»; la mentira larga a Olaciregui, 5; el cardiólogo, 3); escena 3 sube de 3 (la ruta) a 7 (el sedán que baja a setenta; Piedra del Águila, el pulso en ochenta y ocho), baja al respiro (3: «Afirmativo») y queda en 5 (la tele, el correo, el sobre); escena 4 sube por espera (5) hasta 8 (ella lee, levanta la vista, el sedán enfrente). Cierre de la Parte Uno: sube dos puntos sobre cap-06 |
 
 ## Voces
 
 Las líneas de origen están en `biblia/personajes.md`. Aquí se agregan por capítulo, sin reemplazar.
 
-- **Zubiría** — cap-00: «Usted no vio nada, marinero.» · «Usted estaba de guardia.» · «Guárdelo usted. Para que se acuerde de lo que firmó.» · (1952, sin nombre) «Déjelo. Ese ya no está.» Coincide con la voz de origen. cap-01 a cap-04: no habla (sello, firma, nota, recibo). cap-05: no habla; su apellido en la nota de *La Sonda*, en el teléfono de Lucía.
-- **Vogel** — cap-00: «Necesito un comprobante. Por la carga.» · «Nicht ansehen». En 1952: «Mi pasaje. Y el comprobante.» Coincide.
+- **Zubiría** — cap-00: «Usted no vio nada, marinero.» · «Usted estaba de guardia.» · «Guárdelo usted. Para que se acuerde de lo que firmó.» · (1952, sin nombre) «Déjelo. Ese ya no está.» Coincide con la voz de origen. cap-01 a cap-04: no habla (sello, firma, nota, recibo). cap-05: no habla; su apellido en la nota de *La Sonda*, en el teléfono de Lucía. cap-07: no habla; su letra en la foto del recibo, «la letra inclinada de un hombre que escribía rápido y bien», y la aclaración del testigo escrita por él.
+- **Vogel** — cap-00: «Necesito un comprobante. Por la carga.» · «Nicht ansehen». En 1952: «Mi pasaje. Y el comprobante.» Coincide. cap-07: su orden, en boca de Javier.
 - **Javier Freire (18 años)** — cap-00: «Yo no vi ningún periscopio, señor.» · «Sí, señor.» Coherente con el viejo.
-- **Javier Freire (99 años)** — cap-02: «—*Meu fillo*.» · «—Cabo.» En el cuaderno: «es shraib mit», «El nueve de febrero», «Ana Levín, Breslau», «Usted estaba de guardia». cap-04: «Meu fillo»; el ruido con la lengua; la cuenta sin voz; «Dijo: El chico guardó la astilla.» Coincide. El "Sin novedad, señor" de la voz de origen todavía no salió. cap-05: no aparece.
+- **Javier Freire (99 años)** — cap-02: «—*Meu fillo*.» · «—Cabo.» En el cuaderno: «es shraib mit», «El nueve de febrero», «Ana Levín, Breslau», «Usted estaba de guardia». cap-04: «Meu fillo»; el ruido con la lengua; la cuenta sin voz; «Dijo: El chico guardó la astilla.» Coincide. cap-05 y cap-06: no aparece. cap-07: «—*Nicht ansehen* —dijo.» (bajo, a la mano) · «—El chico guardó la astilla.» (a Pedro, mirándolo, en castellano) · «—Eso es mío —dijo.» Coincide (frases sueltas, el alemán que nunca aprendió, exactitud cuando está lúcido). El "Sin novedad, señor" todavía no salió.
 - **Montiel** — cap-00: «Cuatro horas así —dijo Montiel—. Con los ojos abiertos. No había forma de despertarlo.» Coincide.
 - **El navegante (Dalldorf)** — cap-00: «Lesen —le dijo, bajo—. Jemand soll lesen.»
 - **Brandt** — cap-00: señas; «—*Hilfe*.» Coincide.
@@ -81,155 +83,174 @@ Las líneas de origen están en `biblia/personajes.md`. Aquí se agregan por cap
 - **Anselmo Yáñez** — cap-00: «De la isla, usted no habla.» · «Acá es hondo enseguida.» · «No viste nada.» Coincide.
 - **Tomás Yáñez (14-16 años)** — cap-00: «Tres.» (en presente, ver Tomás Yáñez, 89 años)
 - **Hanna (sin nombre)** — cap-00: «Es schreibt mit». Coincide.
-- **Lucía** — cap-01: «Dice. Por eso mañana la mido, y para abrirla pido una segunda persona.» · «Una caja que dice activo y no da nada, o miente o tiene buen plomo. En los dos casos alguien tiene que saber qué tiene adentro.» · «Quiero una copia.» · «No son grados, son kelvin». cap-03: «—Está adentro —dijo Lucía—. A treinta micrones de la cara da lo mismo que en la cara.» · «—Ya sé lo de Oklo.» · «Tiene que ser azul, con la punta apenas amarilla. Si es toda amarilla quema mal, le falta aire. Larga monóxido.» · «—La busco en el teléfono.» cap-04: no aparece. cap-05: «—Once páginas. Te lo iba a llevar.» · «—¿Cuántos días, Osvaldo?» · «—Constituyentes dio 1,370. El cociente al revés. Si lo das vuelta…» · «—Es para el acta. Si después alguien dice que la muestra cambió, la foto es lo único que…» · «—La puta madre —dijo, en voz alta, a la salamandra.» · «—A ver. Bajar una semana de datos tarda diez minutos.» · «—¿Material de Huemul? Avisale a la tele —dijo—. Eso dijiste.» Coincide: sale por fin el "a ver" para frenar a otro (contra Gastón); cuando algo la toca se vuelve técnica (la hora, el acta, el cociente al revés); con Kreimer pide y no exige. La puteada a la salamandra es nueva y está dentro de la voz (sola, en voz alta).
-- **Kreimer** — cap-01: «Querida —dijo Kreimer—. Ya está resuelto.» · «Es un formulario interno, Lucía.» · «no te enamores de ninguna piedra. el viernes paso con facturas. O.» cap-03: «—Por eso, querida. Esto lo viste vos, con tu equipo y tu calibración.» · «—Entonces cortá bien.» cap-04: no aparece. cap-05: «—Querida.» · «—Mandámelo al correo.» · «—En el auto no se duerme, se espera.» · «Mirá, una cosa así se manda una sola vez. Si sale con un agujero, el agujero es lo único que va a leer la gente.» · «—No me cuentes el final, querida.» · «—El referí no te conoce desde los veinte años.» · «Yo leo despacio. Me lo merezco, ¿no?» · «—Lo leo y lo mandás.» · «La revisión es para protegerte, Lucía.» · «—No importa quién, querida. Importa lo que hacemos ahora.» · «¿Comiste? Comé algo.» Coincide ("querida", "mirá", la anécdota de la cafetera de cápsulas como la de los físicos viejos; cuida con comida). La anécdota del ozono salió del capítulo (pedido 44: puede ir a cap-10).
-- **El técnico de Protección Radiológica** — cap-01: «La orden dice sin apertura» · «Atrás no lo lee nadie —dijo el técnico—. Al legajo va lo de adelante.» cap-05: «—Vengo por el rótulo del lote —dijo el técnico, antes que nadie, mirando la caja—. No es que haga falta.» Coherente (habla de papeles, se disculpa sin decirlo).
-- **El estudiante del Balseiro** — cap-01: «¿A cuántos grados tenés la platina? Mañana a las ocho la necesito fría.» · «¿Salió algo?» cap-03: no habla. cap-05: «—¿Ya salió? […] Te vi recién. Una locura.» · «—Bueno, salió en la tele.» · «Ayer a la tarde Gastón tenía tu *paper* en la pantalla de la sala, el de las capas. La figura de los puntitos.» · «—Tres y veinte, más o menos. […] Bajando sus datos, supongo.» · «¿Es verdad lo del iridio?» Coherente (contento, sin malicia, la libretita).
+- **Lucía** — cap-01: «Dice. Por eso mañana la mido, y para abrirla pido una segunda persona.» · «Una caja que dice activo y no da nada, o miente o tiene buen plomo. En los dos casos alguien tiene que saber qué tiene adentro.» · «Quiero una copia.» · «No son grados, son kelvin». cap-03: «—Está adentro —dijo Lucía—. A treinta micrones de la cara da lo mismo que en la cara.» · «—Ya sé lo de Oklo.» · «Tiene que ser azul, con la punta apenas amarilla. Si es toda amarilla quema mal, le falta aire. Larga monóxido.» · «—La busco en el teléfono.» cap-04: no aparece. cap-05: «—Once páginas. Te lo iba a llevar.» · «—¿Cuántos días, Osvaldo?» · «—Constituyentes dio 1,370. El cociente al revés. Si lo das vuelta…» · «—Es para el acta. Si después alguien dice que la muestra cambió, la foto es lo único que…» · «—La puta madre —dijo, en voz alta, a la salamandra.» · «—A ver. Bajar una semana de datos tarda diez minutos.» · «—¿Material de Huemul? Avisale a la tele —dijo—. Eso dijiste.» Coincide. cap-06: solo en la tele. cap-07 (vista desde Pedro, sin nombre en la narración): «—Me dejaron un sobre a mi nombre —dijo la mujer—. Etchart.» · «—¿Quién lo dejó?» · «—¿Está alojado acá?» Coincide (preguntas cortas, de dato; firma con la hora, mirando el cronómetro).
+- **Kreimer** — cap-01: «Querida —dijo Kreimer—. Ya está resuelto.» · «Es un formulario interno, Lucía.» · «no te enamores de ninguna piedra. el viernes paso con facturas. O.» cap-03: «—Por eso, querida. Esto lo viste vos, con tu equipo y tu calibración.» · «—Entonces cortá bien.» cap-04: no aparece. cap-05: «—Querida.» · «—Mandámelo al correo.» · «—En el auto no se duerme, se espera.» · «Mirá, una cosa así se manda una sola vez. Si sale con un agujero, el agujero es lo único que va a leer la gente.» · «—No me cuentes el final, querida.» · «—El referí no te conoce desde los veinte años.» · «Yo leo despacio. Me lo merezco, ¿no?» · «—Lo leo y lo mandás.» · «La revisión es para protegerte, Lucía.» · «—No importa quién, querida. Importa lo que hacemos ahora.» · «¿Comiste? Comé algo.» Coincide. La anécdota del ozono salió del capítulo (pedido 44: puede ir a cap-10). cap-06 y cap-07: no aparece.
+- **El técnico de Protección Radiológica** — cap-01: «La orden dice sin apertura» · «Atrás no lo lee nadie —dijo el técnico—. Al legajo va lo de adelante.» cap-05: «—Vengo por el rótulo del lote —dijo el técnico, antes que nadie, mirando la caja—. No es que haga falta.» Coherente.
+- **El estudiante del Balseiro** — cap-01: «¿A cuántos grados tenés la platina? Mañana a las ocho la necesito fría.» · «¿Salió algo?» cap-03: no habla. cap-05: «—¿Ya salió? […] Te vi recién. Una locura.» · «—Bueno, salió en la tele.» · «Ayer a la tarde Gastón tenía tu *paper* en la pantalla de la sala, el de las capas. La figura de los puntitos.» · «—Tres y veinte, más o menos. […] Bajando sus datos, supongo.» · «¿Es verdad lo del iridio?» Coherente.
 - **La mujer de la gerencia** — cap-05 (sin voz de origen, sin nombre): «—No está previsto.» · «—El acta describe la caja, doctora. La caja no va a cambiar.» · «Si quiere, ponga lo que quiera en observaciones.»
-- **Pedro Freire** — cap-02 y cap-04 como en la foto anterior. cap-05: no habla; escribe: «Tengo algo que creo que viene del mismo lugar que sus muestras.» · «P. Freire» · «Capitán de navío (R)». Coincide (una oración, punto final, firma de oficio). Falta todavía "afirmativo" (cap-07).
-- **Rosa** — cap-02 y cap-04 como en la foto anterior. cap-05: no aparece.
-- **La recepcionista de Los Tilos** — cap-02; cap-04 no habla. cap-05: no aparece.
-- **Malena** — cap-04 como en la foto anterior. cap-05: no aparece.
-- **Ernesto Olaciregui** — cap-04 como en la foto anterior. cap-05: no aparece.
-- **El suboficial de la biblioteca de la Base** — cap-04. cap-05: no aparece.
-- **Gastón Quiroga** — cap-03: «—El escritorio es de hierro —dijo—. Le miente.» · «—La Anomalía. […] Se va para el oeste, como los porteños en enero. Este año ya nos tiene medio adentro.» · «—¿Material de Huemul? […] Avisale a la tele.» · «—Si tu roca se pone a hablar —dijo—, a mí primero. La tele, después.» cap-04: no aparece. cap-05: «viernes mediodía en lo de facu. hay trucha. para que no veas la tele» · «allá la única pantalla es la del ahumador. marca 70 grados todo el día y nadie se queja» · «—No hay tele —dijo—. Te lo había prometido.» · «—Un portaaviones. […] Ese ya está más adentro que nosotros. Por eso le dan bola.» · «—Los miércoles bajo los datos. […] Si el pibe de kelvin me deja la silla.» · «—Estaba abierto cuando me senté, Lu.» · «—¿Qué me estás preguntando?» · «—¿Vos me estás diciendo que yo le mandé tu *paper* a los diarios?» Coincide (humor conspirativo en broma, sobre la tele y la Anomalía, nunca sobre ella; "Lu"). El filo («Le cambió el tono a la mitad de la frase») no llega a la ofensa en serio de cap-10: no subirlo antes.
-- **Susana** — cap-03 como en la foto anterior. cap-05: «—Lucía. Estoy viendo la tele. ¿Estás en tu casa? ¿Comiste?» · «Escuchame una cosa. Tu padre también…» Coincide ("tu padre", nunca "Raúl"; la comida).
-- **Facundo Tello** — cap-05 (primera vez en página): «—Vos, pelá —dijo—. Finitas. La cáscara gruesa la cobro.» · «—Esto me lo mandó mi hermana desde Córdoba —dijo—. Mirá.» · «—Otra —dijo Facundo, y lo volvió a poner.» · «—Me llaman […] Vos, seguí.» Coincide (pocas palabras, todas de cocina, ordena como en una cocina).
-- **Ismael Cejas (sin nombre en página: el hombre del video)** — cap-05: «—Esta es mi piedra de Huemul —dijo, con una voz suave, de maestro de primer grado.» · «—Hermanos. La ciencia por fin nos da la razón. Treinta años nos dijeron que estábamos locos, y ahora una física del Centro Atómico Bariloche lo dice con sus aparatos: eso no es de acá. Nosotros siempre lo llamamos por su nombre. La nave.» Coincide (suave, plural, sincero; "Hermanos"; ex profesor).
-- **Tomás Yáñez (89 años)** — cap-06 (primera vez en presente): «—Lo de siempre.» · «—¿Y por qué no iba a venir?» · «—Si Dios quiere —dijo Tomás.» · «—Fíjese —le dijo—. No avisaron. Setenta y tres años y no avisaron. Eso no se hace, ¿cierto?» · «—Usted tampoco —le dijo Tomás—. Bueno.» · «A mí me da lo mismo, ¿sabe? Que vengan o que no vengan. A mi edad.» Por escrito: «Sé dónde está lo que usted busca.» · «P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.» Al visitante, cada año: «De nada, señor». Coincide con la voz de origen: usted a la gata, "fíjese", "¿cierto?", contesta con otra pregunta cuando tiene miedo, la gata en la falda cuando miente («A mí me da lo mismo»), "el caballero" por el extranjero, "el visitante" por el de mayo. Todavía no salieron "al tiro" ni "harto": no hace falta forzarlos.
-- **Glenn Hollis (sin nombre en página: el caballero)** — cap-06 (primera vez): «—Buenos días —dijo el caballero cuando le tocó—. Busco casas históricas. Inalco.» · «—Desde el agua —dijo el caballero.» · «—*Okay*. Gracias.» Coincide (pocas palabras, castellano «de los que se aprenden en un libro»; el *Okay* en cursiva). La marca de castellano rima con la de Vogel (`castellano de diccionario`): N-4 de `cap-06-v5-continuidad.md`.
-- **La panadera de El Cruce** — cap-06 (sin voz de origen, sin nombre): «—¿La de Hitler? —Cortó el hilo con los dientes—. Esa está en todos los folletos, tiene ahí en la puerta.» · «Yo digo que el pan se lo llevaban de acá.» · «—¿Lo de siempre, don Tomás?» · «—¿Y? ¿Viene la visita hoy, don Tomás?» · «Usted es más puntual que el colectivo de Chile.»
-- **El visitante (Zubiría, su segundo y Olaciregui, sin nombre en página)** — cap-06, en el recuerdo de Tomás: «¿Se acuerda de algo, don Tomás?». La misma pregunta setenta y tres veces; cap-14 la repite letra por letra.
+- **Pedro Freire** — cap-02 y cap-04 como en la foto de cap-04. cap-05: escribe «Tengo algo que creo que viene del mismo lugar que sus muestras.» · «P. Freire» · «Capitán de navío (R)». cap-07: «—¿Qué pasa, papá? […] Es la tuya. La de la caja.» · «—Ya la guardo […]. No la mires, si no querés.» · «—Listo […]. Ya no está.» · «—Es tuya, papá. […] Te la hago copiar y el domingo te traigo dos. Una para la mesa de luz.» · a Malena: «—Me voy unos días» · «—Al sur. […] Encontré una caja del abuelo, en la casa. Hay un papel con la firma de ese Zubiría. Un papel de la Marina, viejo. Se lo quiero mostrar a la física. A la de la tele.» · «—Casi.» · «—¿Te parece mal?» · «—No.» · a Olaciregui: «—El corazón» · «—Esta semana no, Ernesto. Me voy a Bahía Blanca, a lo de Garmendia, el Tito Garmendia, de mi promoción, que vive en Punta Alta, en Humberto Primo al cuatrocientos. […]» · al médico: «—Negativo, doctor. No voy a manejar.» · «—Con mi hija. Maneja ella.» · «—Entendido.» · a la conserje: «—Afirmativo —dijo Pedro.» Por escrito: «6/5, 09.55. RN 237. Sedán blanco, 4 p. AD 615 JX» · «11.50, Piedra del Águila. Mismo. No carga. Nadie baja» · «Hotel Ñirihuau.» / «Recepción, a su nombre. Desde las 08.00.» / «P. Freire» · a Malena: «Llegué. Bien.» · a Malena, cortado: «—Lo del remito… —empezó él.» Coincide: sale por fin "afirmativo" (en broma) y "negativo" (en serio, para mentir); miente con demasiados datos (Garmendia, la calle, Tres Arroyos); respuestas de una palabra a la hija («Casi.», «Sí.», «No.»); la libreta como parte; por escrito, mayúscula y punto, como el correo de cap-05 (la minúscula queda como marca de Kreimer).
+- **Rosa** — cap-02 y cap-04 como en la foto de cap-04. cap-07: «—Ahora sí —dijo.» · «—Esa no se la oí nunca. […] Ni de noche.» · «—La primera la puse como suena […]. Como la de febrero.» · «—Déjesela, don Pedro […], que así se queda tranquilo.» · «—En el ropero de él, mi hijo. […] A esa pieza no entra nadie sin que yo sepa. Y la foto la quiere cerca.» · a Javier: «—Vamos […]. La ponemos donde usted la vea.» En el cuaderno: «3/5, 13.25. Dijo: nisht ansejen» · «3/5, 13.26. Dijo: El chico guardó la astilla». Coincide ("mi hijo", "usted" a Javier, la hora exacta, práctica). Ver AJUSTA nuevo B-1 sobre el «don».
+- **La recepcionista de Los Tilos** — cap-02; cap-04 no habla. cap-07: no aparece.
+- **Malena** — cap-04 como en la foto de cap-04. cap-07: «—Veinte portales, pa […]. Desde el jueves.» · «—No me digas otra vez lo del centenario de la Base, que te corto. […] ¿Qué sabés vos, papá?» · «—Son mil quinientos kilómetros, pa.» · «—¿Vas solo? Sí o no.» · «—¿Y el cardiólogo?» · «—Le escribe todo el país, pa. Yo vi lo que le ponen abajo de las notas.» · «—Me parece que tenés sesenta y cuatro años y dos stents, y que me estás contando la mitad.» · «—Mandame una foto ahora y te digo si sirve.» · «—Estás loco —dijo.» · «—Ya te dije de dónde salió. […] Avisame cuando llegues. Un mensaje. Uno.» Coincide (preguntas cerradas, "pa" y el "papá" de enojo; baja la voz en lugar de subirla; corta ella).
+- **Ernesto Olaciregui** — cap-04 como en la foto de cap-04. cap-07: «—Pedro. ¿Cómo está tu viejito?» · «—Me alegro. Me alegro mucho.» · «El jueves te extrañamos en el Centro Naval. […] Te habíamos guardado una silla adelante.» · «—¿Qué dice el doctorcito?» · «—Hacele caso. ¿Y la nena? ¿Hablaste con la nena?» · «—Me imagino. Con esa nota. […] Veinte diarios, me dijeron.» · «¿Y esta semana? ¿Andás por acá? El miércoles te quería invitar a casa, a tomar un té. Hace mucho que no hablamos tranquilos.» · «—Andá tranquilo […]. Cuidate ese corazón.» Coincide (diminutivos, volumen bajo, sin ruido detrás; corta la mentira a la mitad). "Pedrito" y la Patria con mayúscula, todavía no.
+- **El suboficial de la biblioteca de la Base** — cap-04. cap-07: no aparece.
+- **Gastón Quiroga** — cap-03 y cap-05 como en la foto de cap-05. cap-06 y cap-07: no aparece.
+- **Susana** — cap-03 y cap-05 como en la foto de cap-05. cap-07: no aparece.
+- **Facundo Tello** — cap-05: «—Vos, pelá —dijo—. Finitas. La cáscara gruesa la cobro.» · «—Esto me lo mandó mi hermana desde Córdoba —dijo—. Mirá.» · «—Otra —dijo Facundo, y lo volvió a poner.» · «—Me llaman […] Vos, seguí.» Coincide.
+- **Ismael Cejas (sin nombre en página: el hombre del video)** — cap-05: «—Esta es mi piedra de Huemul —dijo, con una voz suave, de maestro de primer grado.» · «—Hermanos. La ciencia por fin nos da la razón. […] La nave.» Coincide.
+- **Tomás Yáñez (89 años)** — cap-06: «—Lo de siempre.» · «—¿Y por qué no iba a venir?» · «—Si Dios quiere —dijo Tomás.» · «—Fíjese —le dijo—. No avisaron. Setenta y tres años y no avisaron. Eso no se hace, ¿cierto?» · «—Usted tampoco —le dijo Tomás—. Bueno.» · «A mí me da lo mismo, ¿sabe? Que vengan o que no vengan. A mi edad.» Por escrito: «Sé dónde está lo que usted busca.» · «P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.» Coincide. cap-07: no aparece.
+- **Glenn Hollis (sin nombre en página: el caballero)** — cap-06: «—Buenos días —dijo el caballero cuando le tocó—. Busco casas históricas. Inalco.» · «—Desde el agua —dijo el caballero.» · «—*Okay*. Gracias.» Coincide. cap-07: no aparece.
+- **La panadera de El Cruce** — cap-06 (sin voz de origen): «—¿La de Hitler? […]» · «Yo digo que el pan se lo llevaban de acá.» · «Usted es más puntual que el colectivo de Chile.»
+- **El visitante** — cap-06, en el recuerdo de Tomás: «¿Se acuerda de algo, don Tomás?».
 - **El locutor de la radio** — cap-06: «Nueve en punto en Bariloche y la zona».
+- **El cardiólogo de Pedro** — cap-07 (primera vez, sin voz de origen, sin nombre): «—¿Qué pasa, Freire, que me mueve el control?» · «—¿Bariloche en mayo? […] Frío no. Esfuerzo no. […] Y no me diga que se va a manejar solo mil quinientos kilómetros.» · «Lleve medicación de más. La de la mañana no me la saltee. Y si el pecho le aprieta, pare, siéntese y llame. No se me haga el marino.» Trata de usted y por el apellido.
+- **El playero de Piedra del Águila** — cap-07 (sin nombre): «—Lleno, jefe, que hasta Bariloche no hay nada […]. La de Confluencia está cerrada hace años. Le tapan los surtidores con bolsas y todo.»
+- **La conserje de la tarde del Hotel Ñirihuau** — cap-07 (sin nombre): «—A la orden, capitán. Cuarto piso, la del fondo.»
+- **La recepcionista de la mañana del Hotel Ñirihuau** — cap-07 (sin nombre): «—Firme acá, por favor. Con la hora.» · «—Lo dejaron anoche. […] Un señor, dice acá.» · «—Eso no se lo puedo decir. […] Lo que está a su nombre sí se lo doy.»
 
-En cap-06 no aparece en escena ningún personaje de la foto anterior salvo Tomás (Lucía, solo como foto en la tele). Ningún personaje se aleja de su voz de origen. Hollis masca algo en página (A-8, aceptado en `decisiones.md`): no es voz, es manía.
+En cap-07 nadie se aleja de su voz de origen. La marca de la foto anterior («llegué. bien.») quedó resuelta en v7.
 
 ## Motivos
 
 | motivo | dónde apareció | estado |
 |---|---|---|
-| testigo | cap-00 a cap-05 como en la foto anterior. cap-06: Tomás, el testigo de 1952 al que interrogan una vez por año; el chofer de 1996 que lo mira por el parabrisas «sin bajar los ojos»; la panadera, testigo del pueblo («Todos los años lo mismo, el mismo día, las mismas masas»); Tomás mira al extranjero por la vidriera; al final apaga la luz «para que no lo vieran mirar»: el testigo que no quiere que lo vean | se carga del lado de Tomás. El par mirar/ser mirado queda dicho: no repetir en la Parte Uno |
-| grabación | cap-06: la carta (tres borradores, dos quemados: lo escrito que se destruye y lo que se guarda); la tele que repite la credencial; la radio como registro de la hora verdadera | se mantiene. La carta queda en el cajón: cap-14 la saca |
-| memoria | cap-06: «¿Se acuerda de algo, don Tomás?» / «De nada, señor»; Huemul «con olor a gasoil y a cemento húmedo, y con una ventana alta de vidrio sucio»; el chofer de 1996; la maestra de 1943; el padre que «lo habría sabido por el olor» | se carga fuerte: la pregunta de la memoria es la columna de Tomás hasta cap-33 |
-| silencio | cap-06: «Si Dios quiere» en público; las dos cartas quemadas; la tercera guardada; la mirada que se queda en «lo que el visitante venía a preguntarle todos los años sin preguntárselo», sin nombrarlo. El reloj de Anselmo sobre la carta es el único objeto sobre un papel (lo exige la ficha y P-076) | saturado: cap-07 no suma objetos sobre papeles ni papeles quemados |
-| guardia | cap-06: sin la palabra; Tomás mira el pie de la ladera todas las noches y, frente a la lancha, se queda mirando a oscuras | vuelve con Pedro en cap-07 con su nombre; el de Tomás queda como vigilia, sin la palabra, hasta cap-21 |
-| relojes | cap-06: el centro del capítulo como objetos: el de la cocina encima de la puerta del patio, el de pared con péndulo en el comedor, el despertador de la pieza, la señal horaria de la radio, el reloj de bolsillo de Anselmo que no se pone en hora; el minutero corrido a mano para atrás y después para adelante. Horas en letras en la narración; en cifras solo la fecha de la carta | cargado al máximo: cap-07 no corrige ningún reloj de cocina (cap-04 ya lo hizo con Pedro) ni pone horas de reloj contra el cuerpo salvo el pulso de Pedro, que es suyo |
-| manos | cap-06: las dos manos en el marco de la puerta de la camioneta; la mano quieta sobre el lomo de la gata; el dorso de los dedos en la tetera; las dos palmas alisando el saco; la uña que abre el vidrio del reloj; el dedo que suelta el péndulo; la mano que busca la tecla sin mirarla. Escribir con pluma: la mano sobre el papel que la ficha pide | sigue cargado: cap-07 no suma manos sobre un papel; la mano de Pedro con la astilla en el bolsillo es la suya y no se repite con otro objeto |
+| testigo | cap-00 a cap-06 como en las fotos anteriores. cap-07: el recibo con «Mro. Javier Freire» de testigo, leído por Lucía; Rosa testigo de Javier con el cuaderno; Pedro que mira desde el sillón y pasa a ser mirado («Lo estaba mirando.»); la recepcionista, testigo con firma y hora | el par mirar/ser mirado, que cap-06 dio por dicho, lo gasta cap-07 por pedido de su ficha y de `final.md` §0. **Saturado** para la apertura de la Parte Dos: cap-08 y cap-09 no cierran en una mirada |
+| grabación | cap-07: el cuaderno de Rosa con dos entradas; la libreta de tapas negras con la patente; las fotos del recibo y de la astilla con regla; las copias de diez por quince; el cuaderno de retiros del hotel con firma y hora; el correo. Todo registro de papel o de teléfono | se carga, con una sola salida: la Custodia sabrá de la astilla por Ibarra en cap-09 (`decisiones.md`, A-9 de cap-07). El empleado de las fotocopias no vuelve; el cuaderno de retiros existe y ninguna ficha lo usa; la casilla la lee la revisión, no la Custodia |
+| memoria | cap-07: Javier reconoce la astilla y no la caja; «El chico guardó la astilla.»; la foto de Amparo que Pedro vio por primera vez ocho días antes; Pedro recuerda la mano de su padre en la cocina de cuando tenía nueve años | se mantiene |
+| silencio | cap-07: el atado que nadie toca; Malena que no dice de dónde salió el remito; Pedro que no nombra a Zubiría por escrito; Lucía que no abre el sobre adentro y mueve los labios sin voz. Ningún papel quemado. Un objeto junto a un papel: la regla al costado del recibo para la foto (la pide el oficio, no el silencio) | sigue saturado: cap-08 no suma objetos sobre papeles |
+| guardia | cap-07: con la palabra («como en una guardia»); el puesto en el lobby; el centinela que se queda de frente en la vereda | vuelve con Pedro, como pedía cap-06. El de Tomás sigue como vigilia sin la palabra hasta cap-21 |
+| relojes | cap-07: Rosa anota la hora «sin buscar el reloj del pasillo»; el pulso contra el reloj del tablero (de Pedro); el reloj de la recepción a las ocho y treinta y ocho; el cronómetro de Lucía. Ningún reloj corregido | sin cargar más: ninguno se atrasa ni se pone en hora. El cronómetro queda para Lucía (H-09) |
+| manos | cap-07: la palma de Javier sobre el pañuelo, con el peso del brazo (la de la ficha); la mano izquierda de Javier abierta sobre la manta, «la palma hacia abajo»; la mano de Pedro abierta sobre el bulto del bolsillo en el lobby; la foto contra el pecho con las manos cruzadas; el pulgar de la uña partida | **saturado**: tres palmas que aprietan hacia abajo en un capítulo (N-8 de la v3: se quedan, `decisiones.md`). Cap-08 tiene la mano de Lucía y la astilla en la mesa: que no apriete hacia abajo una palma abierta |
 
 **Lugares, detalles ya usados (rotar):**
-- Caleta, puesto de San Antonio Este, Huemul, Brazo en 1952; casa del Puerto, departamento de Pedro, Los Tilos, Base Naval, Centro Naval; Centro Atómico, la Bustillo, Melipal, el ahumadero de Colonia Suiza: ver las fotos de cap-00 a cap-05 (sin cambios).
-- El Cruce (nuevo): más perros que gente; casas de chocolate con persianas bajas; la cervecería de la esquina con «Abrimos el viernes» escrito con fibra; olor a leña de los fondos; la estación de servicio donde el vecino carga gasoil; la calle vacía hasta la ruta; el colectivo de Chile blanco y alto, con las cortinas corridas, rumbo a la aduana. La panadería: tres mesitas para el café, la heladera de gaseosas que zumba, la tele sin sonido en un soporte de hierro en la esquina, la vitrina de las tortas, la caja atada con hilo de bobina, el exhibidor de folletos en la puerta, la vidriera; masas secas de manteca con guinda y alfajorcitos de maicena. Quedan: la terminal, la parada del colectivo, La Villa y el puerto, el Bosque de Arrayanes (textura).
-- La casa de Tomás en 2026 (nueva en presente): la cocina con la mesa, la ventana con la ladera en el vidrio, el aparador con la loza buena (siete tazas, cuatro platos, guarda de espigas), la pava, la tetera con cubreteteras de lana, la estufa a leña de ciprés con la chapa y la esquina donde no quema, el reloj encima de la puerta del patio colgado de un clavo, la puerta del patio por donde entra de costado el sol de la tarde, la radio, la tecla de la luz; el comedor con el reloj de pared de péndulo (la llave en el capitel); el dormitorio con la cómoda y el cajón de los pañuelos; el cajón de los manteles con el block, la lapicera y la tinta; afuera, la huella con el guardaganado al pie de la loma, el camino de la costa entre los coihues hasta la curva, el muelle de tablas, la punta del bajo de los juncos, la playa de piedras de abajo; enfrente, la ladera con luz arriba al amanecer y al atardecer, y de noche del mismo negro que el agua. Quedan: el banco junto a la ventana (paleta de `lugares.md`), el patio, el bote, el taller, la ceniza de 2011 (reservada por la ficha), la tele de la casa (A-2).
-- El Brazo de noche (2026, nuevo): cielo cubierto y bajo, el resplandor sucio de la luna detrás de las nubes al este, sin viento, el agua que lame las piedras, el ueste que se anuncia. No repetir el negro sin costura entre agua y tierra.
+- Caleta, puesto de San Antonio Este, Huemul, Brazo en 1952; casa del Puerto, Base Naval, Centro Naval; Centro Atómico, la Bustillo, Melipal, el ahumadero; El Cruce, la casa de Tomás, el Brazo de noche: ver las fotos de cap-00 a cap-06 (sin cambios).
+- Los Tilos (nuevo en cap-07): el deck de la parte de atrás, el rectángulo de pasto hasta el cerco de ligustro, las sillas de plástico apiladas de a cinco contra la baranda, la mesa de plástico; la sala común detrás del vidrio con la tele del partido; el office con la cartera en el perchero; la pieza de Javier al final del pasillo del fondo, la última antes de la puerta de emergencia; el ropero con el estante del medio. Quedan: la torta de otro residente (cap-38), el comedor, el jardín de adelante.
+- Departamento de Pedro (cap-07): la silla con el saco colgado; la ventana con la Base y el submarino; la cocina con el caldo, los frascos y el freezer; la cochera con la linterna, el inflador de pie; la mesa de la cocina con las pastillas en montoncitos.
+- La ruta (nueva): los silos de Tres Arroyos; el hotel de la avenida en Bahía Blanca, con la cama contra la pared de la escalera; la 22, el monte bajo y gris, Río Colorado, el puente, Choele Choel; las chacras del Alto Valle, los álamos pelados, los galpones de empaque, la fila de camiones petroleros; Neuquén de noche; la barda a la salida; El Chocón azul de pileta contra las bardas coloradas, con la banquina ancha; la estación de Piedra del Águila (techo de chapa, cuatro surtidores, minimercado, la manguera del aire, el camino de tierra junto al lavadero); Confluencia con los surtidores embolsados y la cadena; el primer cerro con nieve; Dina Huapi bajo la lluvia; la primera rotonda; la costanera con lluvia a las cuatro de la tarde. Quedan para otros capítulos: la meseta de noche, Villa La Angostura (cap-16, P-017).
+- Bariloche (cap-07): en la Mitre, la casa de fotocopias al lado de una casa de cambio; el Hotel Ñirihuau (lobby de alfombra bordó, sillón de cuero de cara a la puerta, mostrador a la izquierda, pasillo del desayunador con la cocina y la salida de servicio a la derecha, casillero de madera con el estante de abajo, el ascensor, la habitación del cuarto piso al fondo con ventana al lago y televisor sobre la cómoda, el escritorio con lámpara); la calle que sube, la chocolatería de enfrente con la persiana a media altura y la camioneta de reparto, la esquina con semáforo, la bajada hacia el lago, la maceta de la entrada, el cordón con aguanieve gris; al fondo de la calle, los cerros de la otra orilla, donde pega el sol a las 08.38 y baja por las laderas, mientras la vereda queda en claridad, sin sol (rima con la ladera con luz arriba de Tomás en cap-06: N-1 de `cap-07-v7-continuidad.md`; no usarla una tercera vez en la Parte Dos). Quedan: el café de Mitre (cap-08), la Bustillo de noche (cap-08), el Centro Cívico, el lago con sol.
 
 ## Relaciones
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-10 Tomás y Olaciregui (el visitante) | Miedo y costumbre: el té en la loza buena para un visitante que por primera vez no viene; la pregunta de setenta y tres años, recordada; «Eso no se hace, ¿cierto?» | 0 |
-| R-08 Lucía y Tomás | Empieza: una carta sin mandar a una física que solo vio en la tele | 0 |
-| R-09 Pedro y Tomás | Empieza (sin que el lector lo sepa): el muchacho del auto de 1996 que lo miró por el parabrisas | 0 |
-| Tomás y Anselmo (sin ID) | El reloj de su padre en la cómoda, el único que no pone en hora; la lancha amarrada «con la proa para afuera»; el ueste que «su padre lo habría sabido por el olor» | 0 |
-| Tomás y Brandt (sin ID) | Rozada: la mirada que se para en «lo que el visitante venía a preguntarle», sin nombre | 0 |
-| R-05 Lucía y Kreimer; R-11 Lucía y Gastón; R-04 Lucía y Susana; R-07 Lucía y Raúl; R-15 Lucía e Ismael; R-01 Lucía y Pedro | Como en cap-05 | 1 |
-| R-03 Pedro y Javier; R-02 Pedro y Malena; R-06 Pedro y Olaciregui; R-16 Javier y Rosa; R-18 Malena y Olaciregui; Javier y Zubiría | Como en cap-04 | 2 |
+| R-01 Lucía y Pedro | **Desconfianza** (empieza en persona): la foto de la astilla con regla, el sobre con el recibo; ella lee, levanta la vista y lo mira; todavía no se hablaron | 0 |
+| R-03 Pedro y Javier | Javier tapa la astilla, «*Nicht ansehen*», «El chico guardó la astilla.» dicho a él; «Eso es mío»; Pedro le deja la caja: lo obedece en lo que el padre le pidió con las manos. Le promete dos copias de la foto «el domingo» (ver C-1) | 0 |
+| R-02 Pedro y Malena | **Sospecha**: «¿Qué sabés vos, papá?», «Estás loco»; él le cuenta la mitad y le niega la foto; «Un mensaje. Uno.» | 0 |
+| R-06 Pedro y Olaciregui | **Primera mentira**: Garmendia, Punta Alta, «El corazón» | 0 |
+| R-16 Javier y Rosa (y Pedro) | Rosa anota, saca la foto de las manos de Javier de a poco y guarda la caja; a Pedro le dice «don» | 0 |
+| R-18 Malena y Olaciregui | Rozada desde él: «¿Y la nena? ¿Hablaste con la nena?», «Con esa nota». Malena no le cuenta lo del viaje (A-7) | 0 |
+| Javier y Zubiría (sin ID) | El recibo con las dos firmas; «El chico guardó la astilla.» (la pregunta de 1945, para el lector) | 0 |
+| R-10 Tomás y Olaciregui; R-08 Lucía y Tomás; R-09 Pedro y Tomás; Tomás y Anselmo; Tomás y Brandt | Como en cap-06 | 1 |
+| R-05 Lucía y Kreimer; R-11 Lucía y Gastón; R-04 Lucía y Susana; R-07 Lucía y Raúl (el cronómetro, sin nombre: rozada); R-15 Lucía e Ismael | Como en cap-05 | 2 |
 | R-12 a R-14, R-17, R-19 | No empezaron | — |
 
-**Alerta:** ninguna. R-10, Tomás y Anselmo, y Tomás y Brandt salen de los cinco capítulos sin beat.
+**Alerta:** ninguna.
 
 ## Agencia
 
-Tomás reacciona en la escena 1 (cumple el ritual, no habla con el extranjero) y en la espera; empuja a medias en la escena 2 (escribe la carta, la primera ruptura del silencio en setenta y tres años, y la guarda) y en la 3 apaga la luz para mirar sin ser visto. Su capítulo de punto de vista anterior (cap-00, 1952) era de reacción, pero hay cinco capítulos en medio y el capítulo de punto de vista anterior del libro (cap-05, Lucía) empuja. Sin alerta. La ficha declara la carta como "la decisión que no toma": cap-14 tiene que ser la que toma.
+Pedro empuja en las cuatro escenas: lleva la astilla a su padre, decide viajar y miente para que nadie lo frene, elige cómo entregar (papel, recepción, foto con regla) y al final se queda en la vereda. Lo único que no decide es la caja (la decide Rosa, y él acepta). El capítulo de punto de vista anterior (cap-06, Tomás) empujaba a medias. Sin alerta.
 
 ## Tema: hablar o callar
 
-- **Tomás:** calla en público y con perfección («Si Dios quiere», «Lo de siempre»); habla con la gata y le miente («A mí me da lo mismo»); habla por escrito a una desconocida, quema dos intentos y guarda el tercero. Costo: ninguno todavía; el miedo de que lo encuentren «de pie en la ventana, con la boca abierta».
-- **El visitante:** calla por ausencia: no viene y no avisa. Su pregunta de siempre es hablar para que el otro calle.
-- **La panadera:** habla de lo que todo el pueblo sabe (Hitler, el primer domingo) sin saber lo que dice.
-- **Hollis:** habla lo justo para preguntar y no compra nada.
-- **La tele:** habla sin sonido.
+- **Pedro:** calla con su mentor (miente con demasiados datos) y con el médico; habla a medias con su hija; habla a la física por papel y sin nombrar a Zubiría; al final no habla, pero se deja ver. Costo: la confianza de cuarenta años con Olaciregui; el corazón (ochenta y ocho de pulso, el frío que el médico le prohibió); dejar de mirar sin ser mirado, con el sedán enfrente.
+- **Javier:** habla tres veces, y lo que dice nadie lo entiende: «*Nicht ansehen*», «El chico guardó la astilla.», «Eso es mío.»
+- **Rosa:** anota; habla con autoridad sobre la caja.
+- **Malena:** habla de frente y calla de dónde salió el remito. Costo: corta sin saber la otra mitad.
+- **Olaciregui:** habla para saber dónde va a estar Pedro, y lo corta cuando ya sabe.
+- **Lucía:** pregunta quién dejó el sobre; no lo abre adentro; mueve los labios sin voz.
 
 ## Última aparición
 
 | personaje / objeto / lugar | última aparición |
 |---|---|
-| Tomás Yáñez | cap-06 (en la ventana de la cocina, a oscuras, el domingo 3 de mayo después de las nueve); antes, cap-00 |
-| Anselmo Yáñez | cap-06 (en el recuerdo: la lancha con la proa para afuera, el olor del ueste, su reloj); cap-00 en persona |
-| la Chola | cap-06 (primera vez; al lado de la estufa y en la falda) |
-| la panadera de El Cruce, el vecino de la camioneta | cap-06 (primera vez) |
-| Glenn Hollis | cap-06 (primera vez, sin nombre: la panadería y su doble cabina gris de culata, el domingo 3 a media mañana) |
-| el visitante (Olaciregui) | cap-06 como ausencia y recuerdo, sin nombre; Olaciregui en persona, cap-04 |
-| el chofer de 1996 | cap-06 (recuerdo) |
-| Lucía Etchart | cap-05 en escena (Melipal, sábado 2 a la noche); cap-06 en la tele de la panadería (la foto de la credencial) |
-| Osvaldo Kreimer, Gastón Quiroga, Facundo Tello, Susana, el estudiante del Balseiro, el técnico de Protección Radiológica, la mujer de la gerencia, la hermana de Facundo, el de Hermanus | cap-05 |
-| Raúl | cap-05 (en el comentario de la hija del borracho; en la frase cortada de Susana) |
-| Ismael Cejas | cap-05 (en video, sin nombre en página) |
-| Pedro Freire | cap-04 en escena; cap-05 por su correo (viernes 1, 22.47) |
-| Javier, Rosa, Malena | cap-04 |
-| el suboficial y el cabo de la Base, el enfermero, la recepcionista de Los Tilos, Amparo, la abuela | cap-04 |
+| Pedro Freire | cap-07 (en la vereda del Hotel Ñirihuau, Bariloche, jueves 7 de mayo hacia las 08.45, de frente a Lucía, con las manos afuera de los bolsillos) |
+| Javier Freire | cap-07 (en su pieza de Los Tilos, en la silla frente al ropero, la mano izquierda sobre la manta; domingo 3) |
+| Rosa | cap-07 (Los Tilos, domingo 3) |
+| Malena | cap-07 (por teléfono el domingo 3 a las 21.10; por mensaje, un pulgar, el miércoles 6) |
+| Ernesto Olaciregui | cap-07 (por teléfono, domingo 3 a las 21.40); antes, cap-06 como ausencia; cap-04 |
+| el cardiólogo de Pedro | cap-07 (primera vez, por teléfono, lunes 4 a las 08.00) |
+| Garmendia («el Tito») | cap-07 (solo nombrado, en la mentira; Pedro no lo llama) |
+| el playero de Piedra del Águila; la conserje y la recepcionista de la mañana del Hotel Ñirihuau | cap-07 (primera vez) |
+| Lucía Etchart | cap-07 (en la tele del hotel, miércoles 6; en la vereda del Hotel Ñirihuau, jueves 7) |
+| Tomás Yáñez, la Chola, la panadera, el vecino, Glenn Hollis | cap-06 |
+| Osvaldo Kreimer, Gastón Quiroga, Facundo Tello, Susana, el estudiante del Balseiro, el técnico de Protección Radiológica, la mujer de la gerencia | cap-05 |
+| Raúl | cap-05 (nombrado); su cronómetro, cap-07 |
+| Ismael Cejas | cap-05 (en video) |
+| la recepcionista de Los Tilos, el suboficial y el cabo de la Base, el enfermero, la abuela | cap-04 |
+| Amparo | cap-07 (en la foto) |
 | Silvia | cap-02 |
-| Zubiría | cap-05 (su apellido en la nota de *La Sonda*); cap-00 en persona (en cap-06 es uno de "los visitantes", sin nombre) |
-| Vogel, Brandt, Dalldorf, Montiel, el cabo, el doctor, la muchacha rapada | cap-00 |
-| la carta de Tomás del 3 de mayo | cap-06 (doblada en tres, al fondo del cajón de arriba de la cómoda, entre los pañuelos, debajo del reloj de Anselmo) |
-| el reloj de bolsillo de Anselmo | cap-06 (en el cajón de arriba de la cómoda, sobre la carta, con el tiento enroscado al costado; no se pone en hora); antes, cap-00 |
-| los relojes de la casa de Tomás (cocina, pared, despertador) | cap-06 (en hora a las nueve de la noche del domingo 3; el despertador al borde de la mesa, del lado de la puerta, para llevarlo a la pieza) |
-| la loza buena | cap-06 (lavada y en el aparador) |
-| la lapicera fuente, el block de carta, el frasco de tinta azul | cap-06 (sacados del cajón de los manteles; dónde quedaron no se dice) |
-| la lata inglesa de té | cap-06 (vacía) |
-| la lancha sin luces | cap-06 (al pie de la ladera, con el motor en marcha) |
-| la doble cabina gris de Hollis, el folleto | cap-06 (de culata frente a la panadería de El Cruce) |
-| la tele de la panadería (credencial, «LA FÍSICA DE LOS MARCIANOS») | cap-06 |
-| S-114, S-114-B, el informe de Constituyentes, el borrador, los pendrives, la llave del cajón, el cuaderno de Lucía, el teléfono de Lucía, el termo, la medialuna, la campera de Lucía, las cajas del lote, H-41, la nota de *La Sonda*, la piedra del hombre del video, el correo de P. Freire | cap-05 (como en la foto anterior) |
-| la astilla, el recibo, la caja de lata, el pañuelo | cap-04 |
-| los cuadernos de Raúl, el cronómetro, el magnetómetro, la estufa de Susana | cap-03 |
+| Zubiría | cap-07 (su letra y su firma, en la foto del recibo); cap-00 en persona |
+| Vogel, Brandt, Dalldorf, Montiel, el cabo, el doctor, la muchacha rapada | cap-00 (la orden de Vogel, en boca de Javier, cap-07) |
+| la astilla | cap-07 (en el pañuelo con nudo doble, en el bolsillo de afuera del saco de Pedro, en la vereda del hotel) |
+| el pañuelo | cap-07 (con la astilla) |
+| el recibo de 1945 (original) | cap-07 (en el bolsillo de adentro del saco de Pedro, desde el 25/4) |
+| las dos fotos del recibo (papel entero; firmas), en diez por quince, y el sobre de papel madera | cap-07 (en las manos de Lucía, afuera del sobre, en la vereda). Quedan con Lucía, en Melipal: el allanamiento de cap-10 no las encuentra (A-9) |
+| el empleado de la casa de fotocopias de la Mitre | cap-07 (no vuelve: A-9) |
+| las fotos del recibo y de la astilla en el teléfono de Pedro | cap-07 |
+| el correo del miércoles 6 (con la foto de la astilla) | cap-07 (en el teléfono de Lucía, abierto en el mostrador) |
+| el correo del viernes 1 | cap-07 (sin respuesta; en la carpeta sin nombre, cap-05) |
+| la caja de lata, la foto de Amparo, el atado de papeles de servicio | cap-07 (en el ropero de la pieza de Javier, estante del medio, la puerta abierta un palmo; la foto boca arriba sobre el atado) |
+| el cuaderno de tapa azul de Rosa, la birome verde | cap-07 (entradas del 3/5, 13.25 y 13.26; cerrado con la birome adentro) |
+| la libreta de tapas negras de Pedro | cap-07 (con la patente y la línea de Piedra del Águila) |
+| la regla de plástico de veinte centímetros | cap-07 (en la habitación del hotel) |
+| el pastillero (diez días) | cap-07 |
+| el sedán blanco AD 615 JX | cap-07 (estacionado frente al Hotel Ñirihuau, motor apagado, jueves 7 a la mañana) |
+| el auto de Pedro | cap-07 (en Bariloche) |
+| el cuaderno de retiros del Hotel Ñirihuau | cap-07 (con la firma y la hora de Lucía) |
+| el cronómetro (de Raúl) | cap-07 (en el bolsillo del pantalón de Lucía); antes, cap-03 |
+| el submarino de la Base | cap-07 (amarrado, domingo 3 a la noche) |
+| la carta de Tomás, el reloj de Anselmo, los relojes de la casa, la loza, la lancha sin luces, la doble cabina gris | cap-06 |
+| S-114, S-114-B, el informe de Constituyentes, el borrador, los pendrives, la llave del cajón, el cuaderno de Lucía, las cajas del lote, H-41, la nota de *La Sonda*, la piedra del hombre del video | cap-05 (la nota de Malena, nombrada en cap-07: veinte portales) |
+| los cuadernos de Raúl, el magnetómetro, la estufa de Susana | cap-03 |
 | el manuscrito alemán | cap-01 |
-| el cuaderno en hule, el parte del periscopio, el cajón y el casco, el bote cortado | cap-00 |
+| el cuaderno en hule, el parte del periscopio, el cajón y el casco, el bote cortado | cap-00 (el cuaderno, nombrado en el recibo, cap-07) |
+| Los Tilos, el departamento de Pedro, la ruta, El Chocón, Piedra del Águila, la Mitre, el Hotel Ñirihuau | cap-07 |
 | la casa de Tomás, El Cruce, la panadería, el Brazo y la ladera de enfrente (2026) | cap-06 |
-| Centro Atómico, la Bustillo, Melipal, el ahumadero de Colonia Suiza | cap-05 |
-| casa del Puerto, Los Tilos, Base Naval, departamento de Pedro | cap-04 |
-| laboratorio de preparación, oficina de Gastón, casa de Susana | cap-03 |
-| Protección Radiológica | cap-01 |
-| caleta, isla Huemul, galería y playa de piedras (1952) | cap-00 |
+| Centro Atómico (en la tele), la Bustillo, Melipal, el ahumadero | cap-05 (el Centro, en el noticiero, cap-07) |
+| casa del Puerto, Base Naval | cap-04 (la Base, desde la ventana, cap-07) |
 
-Capítulos desde el último respiro: 0 (Tomás y la Chola: «No avisaron», la masa de la guinda que la gata desprecia, «Usted tampoco»).
+Capítulos desde el último respiro: 0 («Afirmativo», la risa por la nariz de la conserje, «A la orden, capitán»).
 
-## Apertura y cierre de cap-06
+## Apertura y cierre de cap-07
 
-- **Apertura:** en imagen quieta (las dos tazas de la loza buena boca arriba sobre la mesa y la ladera en el vidrio de la ventana, sin decir hacia dónde mira cada una). Distinta de cap-05 (documento).
-- **Cierre:** en imagen (la lancha sin luces adivinada por el motor y el reflejo; Tomás apaga la luz). Distinto de cap-05 (pregunta); cap-07 cierra en dato. Última oración: «Quedaron el vidrio frío contra la oreja, el agua y la ladera, del mismo negro las dos, y en el medio, ahora sin cortarse, el motor.»
+- **Apertura:** en acción (Pedro desata el pañuelo por las puntas sobre la caja; Rosa destapa la birome verde). Distinta de cap-06 (imagen quieta).
+- **Cierre:** en imagen con dato: la cara de ella que lo mira, con el sedán enfrente; el dato (la cuenta Freire-Freire) queda del lado de Pedro, que «se le ocurrió que había firmado los dos». La ficha pedía cierre en dato y en la cara de ella; la página se inclina a la imagen, como cap-06. Cap-08 cierra en revelación (ficha): no en imagen. Última oración: «Lo estaba mirando.»
 
 ## AJUSTA y notas
 
-Foto rehecha sobre v12 (cierre corregido por la deriva de cap-06). Frente a v6 cambian dos frases: «el ciprés chisporroteaba al prender y a esa hora le gustaba la casa callada» (N-5: el silencio que deja oír el motor) y «—¿La de Hitler? —Cortó el hilo con los dientes—.» (N-9). Ninguna toca un ancla, un dato de la cronología ni una fila de `quien-sabe-que.md`. El último informe de continuidad es `borradores/parte-1/cap-06-v11-continuidad.md` (`BLOQUEANTES: 1`, `AJUSTA: 1`), y el capítulo cerró con ese bloqueante en `informes/pendientes.md`. No hay fotos posteriores (cap-06 es el último capítulo cerrado).
+El último informe de continuidad es `borradores/parte-1/cap-07-v7-continuidad.md` (`BLOQUEANTES: 0`, `AJUSTA: 1`: el cierre anterior estaba hecho sobre v6). Los mecánicos de v8 y v10 no tocaron datos (v9 solo partió en dos un parlamento). Este cierre rehace resumen, filas de cap-07 en `quien-sabe-que.md`, cronología, glosario, ledger con anclas y esta foto. No hay fotos posteriores (cap-07 es el último capítulo cerrado).
 
-**Bloqueante abierto (pendiente).**
-- **N-1 sin aplicar.** `decisiones.md` (deriva de cap-06) pidió «a la ladera, al pie, adonde la tierra se había cerrado» → `a la ladera, arriba, entre los árboles, adonde la tierra se había cerrado`. v7 lo aplicó; v11 lo deshizo para que coincidiera con la primera ancla de P-060; v12 cerró con «al pie». En página la tierra cerrada queda al pie, contra cap-00 (la boca, `unas decenas de metros arriba, entre los árboles`, ancla de P-025), y junto con la lancha «al pie de la ladera» acerca la mirada a la boca de agua antes de lo que permite `revelaciones.md` §4. **Para las fichas:** ninguna toma «al pie» como dato de dónde está la boca ni de dónde se cerró la tierra; manda cap-00. **Para quien aplique N-1:** el ancla de P-060 se cambia en el mismo cierre (el ledger ya lo anota en P-060 y P-025).
+**AJUSTA de la v3, resueltos por el arquitecto (`decisiones.md`, deriva de cap-07):**
+- **A-1. La mentira a Olaciregui** (manda el capítulo): Garmendia, «el Tito Garmendia», Punta Alta, Humberto Primo al cuatrocientos, operado de la cadera; salida el lunes a las nueve, almuerzo en Tres Arroyos, vuelta el jueves a la noche. Pedro durmió en Bahía Blanca y no llamó a Garmendia. Olaciregui la sabe por el teléfono y no la nombra: «Saludala a Lucía» (cap-11), «¿Y La Angostura?» (cap-18). Nadie va a Punta Alta. Nueva promesa P-121.
+- **A-2. El cardiólogo** sabe «Bariloche» y cree que maneja la hija; el control del 12 quedó movido. Ninguna ficha lo pone en escena.
+- **A-3. El sedán y la patente:** «6/5, 09.55. RN 237. Sedán blanco, 4 p. AD 615 JX» y «11.50, Piedra del Águila. Mismo. No carga. Nadie baja»; antena de látigo, sin vidrios oscuros; libreta de tapas negras. Cap-09 copia la línea letra por letra (P-002, anclas puestas).
+- **A-4. La astilla mide siete centímetros y dos milímetros** (glosario).
+- **A-5. El correo y el hotel:** «Hotel Ñirihuau.» / «Recepción, a su nombre. Desde las 08.00.» / «P. Freire», sin asunto, con la foto. El hotel está en `lugares.md` §2 con su orientación. El cuaderno de retiros existe y ninguna ficha lo usa.
+- **A-6. Las entradas de Rosa del 3/5** sin punto dentro de las comillas; la del 27/4 pasa a la misma forma (glosario corregido). El «don» de Rosa desde aquí es deliberado (ver B-1).
+- **A-7. Lo que sabe Malena** desde el domingo 3 (fila de `quien-sabe-que.md`); no se lo cuenta a Olaciregui.
+- **A-8. La caja** en el estante del medio del ropero de la pieza de Javier, la última del pasillo del fondo, foto boca arriba sobre el atado. Cap-24 la saca de ahí (P-063, anclas puestas).
+- **A-9. Una sola vía de filtración:** Ibarra, en cap-09. Ni el teléfono (sin galería ni correo) ni la casilla (la lee la revisión de la CNEA) ni el empleado de las fotocopias. Las dos copias de diez por quince quedan con Lucía, en Melipal.
 
-**AJUSTA de cap-06, ya resueltas en `decisiones.md` (2026-11-04):**
-- **A-1. El chofer de 1996** (manda el capítulo): uniforme, la trompa hacia la casa, el motor en marcha con el humo enroscado atrás, la mirada por el parabrisas sostenida cuando Tomás se asomó, sigue en el auto cuando el visitante se va. Cap-14, cap-16 y cap-34 ajustados; ninguna ficha dice "la única vez". P-017.
-- **A-2. La casa de Tomás** (manda el capítulo; `lugares.md` §5 completo): muelle de tablas sobre palos; guardaganado al pie de la loma, sin tranquera; los tres relojes en su lugar; una tele chica en el comedor que Tomás casi no prende (la de cap-14). Glosario: `el muelle de tablas` sin la nota.
-- **A-3. El pueblo sabe que la visita es el primer domingo** («Porque es el primer domingo.»): nadie usa esa fuente; Hollis no la oyó y no vuelve a la panadería.
-- **A-4. La carta:** fecha en cifras arriba, sin saludo ni lugar, la línea, la firma, la P. D., sin secante. En cap-14, `Venga sola.` con birome en el renglón libre entre la línea y la firma.
-- **A-5. Los relojes de la noche del 3:** cocina, nueve menos doce; pared, nueve menos once; despertador, nueve menos cuatro. Si cap-19 o cap-22 citan números, son estos.
-- **A-6. Dos vehículos grises:** la doble cabina gris de Hollis queda; el sedán de la Custodia que sigue a Pedro en cap-07 y cap-09 pasa a **blanco**. A Hollis lo identifica estacionar de culata. Ledger P-002 actualizado.
-- **A-7. La carta doblada en tres**, también en cap-14. P-076.
-- **A-8. Hollis masca algo:** aceptado (R-13 revisada); cap-13 cuenta con que el lector ya lo vio mascar.
-- **A-9. El reloj de Anselmo no se pone en hora:** cap-21 lo pone en hora por primera vez en años; cap-27, "como todas las noches desde el bote". P-047; glosario, `el reloj de Anselmo`.
+**Notas de la v3:** N-1, N-2, N-4, N-5 y N-6 se aplicaron en v7 (la luz de las 08.38 en los cerros de la otra orilla; lo que Pedro alcanza a ver desde el sillón y la inferencia por la cabeza quieta; la conserje toma solo el documento; «Leyó por encima del brazo»; «Llegué. Bien.»). N-3 (el sedán que reaparece) queda como pista de oficio; N-7 (el lunes 4 sin pagar la cuota) lo cubren cap-11 y cap-18; N-8 (las tres palmas) se queda; N-9 va al investigador en modo riesgos («Garmendia», «Humberto Primo al cuatrocientos», «AD 615 JX», «Hotel Ñirihuau»).
 
-**Notas:**
-- **N-2. La lancha y el extranjero.** La panadera manda a Hollis a mirar «desde el agua» y esa noche hay una lancha. Es de la Custodia (`facciones.md` §6.2); la ambigüedad sirve. Que las fichas de la Parte Dos no la tomen como de Hollis. P-120.
-- **N-3.** «Un año, el noventa y seis, el visitante había venido con chofer.» no dice "única vez" (Olaciregui acompañó al segundo visitante de 1980 a 1983).
-- **N-7. Los vecinos son uno** (`decisiones.md`): el de la camioneta es "el vecino del bote" de cap-14, cap-21, cap-23 y cap-30. Glosario actualizado.
-- **N-8.** «Abajo de la cara decía Huemul.» comprime el zócalo y la línea que corre; vale como memoria de Tomás.
-- **«el noventa y seis».** El mecánico de v12 lo deja como DUDA (la hoja pide años en cifras); `decisiones.md` dice que no se toca y es ancla de P-017. Falta que la hoja de estilo registre la excepción (pedido al corrector).
-- **Ledger.** Anclas de cap-06 en P-017, P-019, P-020, P-047, P-060 y P-076, y progresos en P-002, P-024, P-025, P-115 y P-120: `libro.py siembras` las encuentra todas en v12. En este cierre: P-002 (sedán blanco, A-6), P-025 y P-060 (N-1 pendiente). Sigue perdida, de antes y de otro ID, un ancla de P-104 (cap-03).
-- **Memoria de este ID.** Resumen, filas de `quien-sabe-que.md` (Tomás, la panadera, Hollis), cronología del domingo 3 (con los once minutos y las pérdidas de la noche) y glosario (don Tomás, la Chola, El Cruce, Inalco, el caballero, el visitante, el guardaganado, el ueste, el muelle de tablas, el reloj de Anselmo, P. D. y otros). Rehechos sobre v12: el glosario cierra las notas de `el vecino` y `el muelle de tablas` y suma `el reloj de Anselmo`; resumen, filas y cronología no cambian (las dos frases nuevas no mueven ningún dato).
+**AJUSTA vigentes:**
+- **B-1. «Rosa no le había dicho nunca don.» contradice cap-04.** En `capitulos/cap-04.md` Rosa le dice «—Hay más, don Pedro.» y, por teléfono, «Está agitado desde ayer, don Pedro.». La decisión A-6 da el «Déjesela, don Pedro» de cap-07 como primera vez y no cuenta esas dos. Un lector atento lo nota. No reescribo cap-04 ni este texto: para la próxima revisión de cap-07, la frase puede pasar a «Delante de su padre, Rosa no le había dicho nunca don.» (las dos de cap-04 fueron sin Javier delante: en el office y por teléfono), o cortarse. El glosario ya registra los dos usos.
+- **C-1 (nuevo de este cierre). «Te la hago copiar y el domingo te traigo dos.»** Pedro le promete a Javier dos copias de la foto de Amparo para el domingo 10, y ese domingo está en la cabaña de Villa Los Coihues (cap-09). El ledger daba cap-16 como «el primer domingo que falta» (P-041): el primero es el 10. No rompe nada, pero cap-11 (domingo 17, Los Tilos) tiene que contar con un domingo faltado y con una promesa: o trae las copias, o Rosa o Javier no las piden y Pedro se acuerda. La foto original está en la caja del ropero; para copiarla Pedro tendría que sacarla, y nadie abre la caja en cap-11 (ficha): si las trae, las hizo de otra copia o no las trae.
 
-## Para el próximo capítulo (cap-07, Pedro, Mar del Plata a Bariloche, domingo 3 a jueves 7 de mayo de 2026)
+**Notas de la v7 (no cuentan):** N-1, la luz en los cerros de la otra orilla rima con la ladera de Tomás de cap-06 (Lugares, arriba); N-2, la firma torcida repite una imagen de cap-04 (Para el próximo capítulo); N-3, la patente de memoria (ídem); N-4, «Lo del remito…» (ídem); N-5, la tabla de textos que se repiten de la hoja de estilo todavía no tiene las entradas del 3/5, las líneas de la libreta, el correo del miércoles ni «Llegué. Bien.»: pedido al corrector (el glosario ya las tiene).
 
-- La escena 1 de cap-07 es el mismo domingo 3 que cap-06. Si Olaciregui aparece ese domingo o el lunes en Mar del Plata, es coherente con el té suspendido, y la página de Pedro no puede decir ni insinuar por qué ese año no fue a Villa La Angostura (Pedro no sabe de las visitas hasta cap-16).
-- A-6: el sedán que sigue a Pedro desde Neuquén es **blanco** (ficha de cap-07 ajustada). Hollis estaciona de culata, maneja una doble cabina gris y el domingo 3 está en Villa La Angostura.
-- Clima en la zona del lago: el domingo 3 a la noche, cielo cubierto y sin viento; el ueste con lluvia «a la madrugada, o mañana». Si Pedro llega a Bariloche el miércoles 6, que el dossier lo cruce con esto. La luna del domingo 3 no se vio en el Brazo.
-- La credencial de Lucía con el pelo largo sigue en los noticieros del fin de semana: si Pedro la ve en la tele en la ruta o en el hotel, es esa foto y ese zócalo.
-- Relojes y manos, cargados al máximo por cap-06: Pedro no corrige un reloj de cocina (ya lo hizo en cap-04); ningún objeto sobre un papel ni papeles quemados en cap-07 (silencio saturado). El pulso de Pedro es suyo.
-- Pedro mandó el correo el viernes 1 a las veintidós y cuarenta y siete; Lucía no contestó; está en una carpeta sin nombre. S-114 bajo faja; el instrumento abierto con su usuario. Lucía y Gastón no se hablan desde el viernes.
+## Para el próximo capítulo (cap-08, Lucía, café de Mitre, jueves 7 de mayo a media mañana; Bustillo y Centro, viernes 8)
+
+- Lucía sale de la vereda con las dos fotos de diez por quince en la mano, fuera del sobre; el sobre de papel madera con su nombre en imprenta; el documento en el bolsillo de adentro de la campera oscura; el cronómetro en el bolsillo del pantalón; el pelo atado; las botas mojadas por el agua del cordón; los pómulos colorados. Firmó el retiro en el cuaderno del hotel con la hora. No se dijeron una palabra.
+- Lo que Lucía tiene de Pedro por escrito: el correo del viernes 1 (asunto «Huemul», una oración, «P. Freire» / «Capitán de navío (R)», un teléfono de Mar del Plata) y el del miércoles 6 (hotel, «Recepción, a su nombre. Desde las 08.00.», «P. Freire», la foto de la astilla con la regla). No sabe que él la vio en la tele ni que lo siguen.
+- **El sedán:** Lucía no lo ve en página (estaba a su espalda). Si cap-08 lo menciona desde Lucía, tiene que verlo ella. Pedro lo vio y no se movió: puede decírselo o callarlo.
+- Pedro tiene: la astilla en el pañuelo con nudo doble (bolsillo de afuera del saco), el recibo original (bolsillo de adentro), la libreta de tapas negras; la regla en la habitación del cuarto piso al fondo; saco y bufanda. Lo que Pedro sabe de «*Nicht ansehen*»: que su padre lo dijo bajo, a la mano, tapando la astilla; no sabe qué significa. «El chico guardó la astilla.» se la dijo a él.
+- Clima: cero grados el jueves a la mañana, aguanieve gris en el cordón (no nieve en la vereda); a las 08.38 el sol pega en lo alto de los cerros de la otra orilla y en la vereda hay claridad, no sol (la fachada de enfrente mira al oeste: `lugares.md` §2). Si el café de Mitre tiene sol a media mañana, que sea sol alto del norte, no el de la vereda del hotel. El miércoles llovió.
+- La mentira a Olaciregui vence el jueves 7 a la noche («El jueves a la noche estoy acá»). Malena espera un solo mensaje y ya lo recibió.
+- Imágenes de cap-07 que no se repiten en el café: la palma que aprieta hacia abajo; el pañuelo desatado por las puntas de a una (si Pedro lo desata, otra manera); el filo apuntando a alguien; la nube del aliento; el cronómetro abierto con el pulgar (Lucía puede usarlo, no describirlo igual).
+- B-1: el «don Pedro» de Rosa no es primera vez para el libro (cap-04 lo tiene dos veces).
+- La patente: Pedro la sabe de memoria desde la vereda («Le leyó la patente sin abrir la libreta»). En cap-09 la confirma en la libreta; no la *reconoce* (N-3 de `cap-07-v7-continuidad.md`).
+- «Lo del remito…»: Pedro ya intentó una vez preguntarle a Malena y ella lo cortó; cap-11 y cap-20 cuentan con eso (N-4 de `cap-07-v7-continuidad.md`).
+- La firma del testigo «torcida hacia el renglón de abajo» va dos veces (cap-04 y cap-07): cap-08, cuando Pedro le muestra el original, describe la firma de otra manera o no la describe.
+- La promesa de las dos copias de la foto de Amparo «el domingo» (C-1): el domingo 10 Pedro está en la cabaña (cap-09).
+- Las cuentas que el lector ya hizo en la vereda (Zubiría de H-41 y de 1945; Freire testigo y P. Freire) no se explican de nuevo en el café: Lucía las tiene y empieza sabiendo quién es él (ficha).
