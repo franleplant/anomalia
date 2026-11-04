@@ -202,8 +202,8 @@ Cada uso planeado, con lo que pide y lo que cuesta. Un uso nuevo tiene que caber
 | Raúl con H-9 | 1997, Bariloche, ~4.800, y en Buenos Aires, ~8.600 | astilla, dormida al principio | saber qué es | horas por noche; en Buenos Aires, "la mitad" para lo mismo (su intuición del campo) | R8, R20 |
 | Tomás mirando el Brazo | desde ~2018, ~6.000-6.750 | núcleo, despertando | ninguno | minutos; cree que es la vejez; relojes atrasados | R15 |
 | Custodio en la inspección de marzo | 3/2026, cámara, 6.750 | núcleo, despierto | ninguno (mirar) | 40 min sin tocar | R15 |
-| Pedro levanta la astilla | cap-04, Mar del Plata, 8.950 | astilla, dormida | ninguno | un minuto; lo achaca al corazón | R2 (piso) |
-| Lucía: la mesa y la lectura | cap-08, Bariloche, 6.750 | astilla, dormida ochenta años | quietud chica + saber qué es | 2 h 47 min; ve la playa de 1945 | R3, R5, R7, R20 |
+| Pedro levanta la astilla | cap-02, Mar del Plata (la casa del Puerto), 8.950 | astilla, dormida | ninguno | un minuto; lo achaca al corazón | R2 (piso) |
+| Lucía: la mesa y la lectura | cap-07 (desde afuera) y cap-08 (desde adentro), Bariloche, 6.750 | astilla, dormida ochenta años | quietud chica + saber qué es | 2 h 47 min; ve fragmentos de lo grabado (el péndulo, la muchacha que dice nombres, las manos en el agua), no la playa entera | R3, R5, R7, R20 |
 | Pedro: su padre | cap-09, Bariloche | astilla, despertando | mostrar | 1 h 10 min; Javier a los dieciocho | R7, R20 |
 | La prueba del péndulo (protocolo de Lucía, ver abajo) | caps. 09 a 29 | astilla | quietud patrón | de 25 a 11 minutos según lugar y fecha | R8, R16 |
 | Ibarra agarra la muñeca | cap-10, Bariloche | astilla | quietud: que la mano de Ibarra deje de tirar (la mano se queda quieta y sigue agarrada; nunca "que la suelte") | 24 min cada uno; ven lo mismo | R5, R9, R10 |
@@ -266,22 +266,22 @@ Primera Ley de Sanderson: ninguna regla resuelve un conflicto antes de que el le
 
 | regla | se muestra | se prueba o se confirma | resuelve |
 |---|---|---|---|
-| R1 contacto y atención | cap-00 (Javier) | cap-08, cap-09 (Lucía: sin querer nada, casi nada; con guantes, nada) | cap-33 |
-| R2 ausencia al soltar; piso de lectura; regla de bolsillo | cap-00 (marea, cielo, 4 h; Tomás, 3 h) | cap-08, cap-09 a cap-29 (planilla) | cap-33 (Lucía arma el relevo con la cuenta), cap-34 |
+| R1 contacto y atención | cap-00 (Javier) | cap-07, cap-09 (Lucía: sin querer nada, casi nada; con guantes, nada) | cap-33 |
+| R2 ausencia al soltar; piso de lectura; regla de bolsillo | cap-00 (sin cifra: la marea, el cielo y los cortes en blanco; rediseño 2026-11-04), cap-02 (el minuto de Pedro) | cap-07 y cap-08 (2 h 47), cap-09 a cap-29 (planilla) | cap-33 (Lucía arma el relevo con la cuenta), cap-34 |
 | R3 lo que se quiere elige el efecto | cap-08 | cap-09, cap-12, cap-13 | cap-33 |
-| R4 al ausente no se lo despierta; se lo carga | cap-00 (Montiel, "no había forma"), cap-08 | cap-09, cap-13, cap-22 (Tomás sacude a Lucía y no vuelve) | cap-34 |
+| R4 al ausente no se lo despierta; se lo carga | cap-07 (Pedro la sacude), cap-08 ("No la pude despertar") | cap-09, cap-13, cap-22 (Tomás sacude a Lucía y no vuelve) | cap-34 |
 | R5 quietud (no empuja) | cap-00 (cajón, bola de acero) | cap-08, cap-10, cap-13, cap-29 | cap-13 (el auto), cap-32 a cap-34 (el casco, las piedras) |
 | R6 blindaje | cap-00 (Geiger) | cap-12; epígrafes de la Parte Dos | cap-29 (relectura de 1951) |
-| R7 muestra solo a ausentes; más donde ocurrió | cap-00 (Javier), cap-08 | cap-09, cap-13 | cap-33 |
+| R7 muestra solo a ausentes; más donde ocurrió | cap-08 | cap-09, cap-13 | cap-33 |
 | R8 profundidad del campo | cap-03 (la broma de Gastón) | cap-10 (hipótesis: mapas de Gastón y una nota de Raúl, "en Constituyentes, la mitad"), cap-12 y cap-13 (más fuerte en la costa: pista falsa del mar), cap-19 (Capilla: lejos del mar y lo más fuerte; tabla cerrada, cero cerca de 32.000) | cap-22 (por qué despierta ahora) |
 | R9 cadena al soltar | cap-10 (Ibarra) | cap-17 y cap-19 (las rondas) | cap-33 (quien toca para impedir, entra), cap-37 |
 | R10 reparto; el foco paga la séptima parte | cap-17 (cronometrado) | cap-19 (Lucía hace la cuenta), cap-29 | cap-37 (sin cadena, la mataría) |
 | R11 pedido grande en soledad mata | cap-19 (Julián, con Lucía buscándolo) | cap-26 (Adler), cap-27 (Pedro pregunta y Tomás oye la cuenta) | cap-33 (nadie solo: el relevo), cap-34 |
 | R12 no inventa | cap-17 | cap-19 | cap-37 (nadie puede desmentirlo) |
-| R13 graba; astilla y núcleo, un testigo | cap-00 y cap-08 (sensación de que "toma nota") | cap-19 (revelación de mitad), cap-22 | cap-37 |
+| R13 graba; astilla y núcleo, un testigo | cap-08 («Y a ella la estaban leyendo.») | cap-19 (revelación de mitad), cap-22 | cap-37 |
 | R14 dos focos, dos pagos; el relevo | cap-13 (el auto no se mueve en el cambio) | cap-29 (la taza, con cronómetro) | cap-33, cap-34 |
 | R15 atención sin contacto cerca del núcleo | cap-06 (Tomás, sin entenderlo) | cap-19 (sospecha: los relojes de Tomás contra la planilla), cap-21, cap-22 (Lucía lo mide) | cap-32 (los custodios cargan sin mirar), cap-33 (el que trabaja no lo mira; los peregrinos lo despiertan mirando) |
-| R16 vigilia | cap-00 y cap-07 ("Nicht ansehen", sin sentido todavía) | cap-19 (el costo baja con el uso), cap-22 (está despierto), cap-26 ("Nicht ansehen" explicado por la bitácora) | cap-33 (la multitud lo despierta del todo), cap-37 (lo despiertan a propósito) |
+| R16 vigilia | cap-00 (los alemanes descargan sin mirar) y cap-04 ("Nicht ansehen", sin sentido todavía) | cap-19 (el costo baja con el uso), cap-22 (está despierto), cap-26 ("Nicht ansehen" explicado por la bitácora) | cap-33 (la multitud lo despierta del todo), cap-37 (lo despiertan a propósito) |
 | R17 la mano encima sigue pagando | cap-00 ("Suelte, marinero") | cap-19 (la piedra en el puño de Julián), cap-22 (Brandt apoyado en el casco; Tomás le separa la mano a Lucía) | cap-34 (lo primero, separar la mano) |
 | R18 tamaño de la pieza; alcance del núcleo | cap-13 (la astilla para un auto: cara) | cap-22 (la gota quieta a tres pasos; Lucía cuenta seis) | cap-33 (los ausentes dentro del radio), cap-34 |
 | R19 solo personas; solo lo percibido | cap-09 (un aparato o un animal no lo activa: opcional) | cap-26 (el protocolo: perros y aparatos, nada) | cap-32 a cap-34 (las eslingas no lo sostienen; hace falta una mano; nadie lo opera con guantes) |
