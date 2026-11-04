@@ -1238,6 +1238,14 @@ async function cierreParteBorrador(p, ids) {
     await commit(`Borrador ${p}: informe estructural y respuesta`, null, { marcas: [`${pre}-estructura`] })
     RESUMEN.push(`informe estructural de la ${p}; ${fichas.length} fichas futuras ajustadas`)
   }
+  if (!hecho(`${pre}-evaluacion`)) {
+    // Lectura fría de la Parte entera contra el pedido de Fran; sus cinco mejoras se aplican antes de la Parte siguiente.
+    await rol('evaluador', `Evaluación fría de la ${p}: leé completos, en orden, ${lista} en \`capitulos/\` (con \`${epi}\`). Escribí \`informes/evaluacion-${p}.md\`.`, { label: `evaluación ${p}`, salidas: [`informes/evaluacion-${p}.md`] })
+    await enSerie(() => rol('arquitecto', `Leé \`informes/evaluacion-${p}.md\` (evaluación fría de la ${p}). Aplicá ya, en las fichas de las Partes que vienen y en \`escaleta/plan-general.md\`, cada una de sus cinco mejoras que sea de trama, ritmo, personajes o estructura; lo que pida reescribir capítulos de esta Parte anotalo en \`informes/plan-revision.md\` (sección \`## Desde la evaluación de la ${p}\`) para la alfa. Registrá las decisiones.`, { label: `arquitecto evaluación ${p}` }))
+    await enSerie(() => rol('editor-estilo', `Leé \`informes/evaluacion-${p}.md\`. Aplicá en \`biblia/estilo.md\` (con su entrada en \`decisiones.md\`) cada una de sus cinco mejoras que sea de voz, prosa o recursos repetidos, para que los capítulos siguientes ya salgan corregidos.`, { label: `estilo evaluación ${p}` }))
+    await commit(`Borrador ${p}: evaluación fría y ajustes`, null, { marcas: [`${pre}-evaluacion`] })
+    RESUMEN.push(`evaluación fría de la ${p} en informes/evaluacion-${p}.md`)
+  }
   if (!hecho(`${pre}-consolidacion`)) {
     await enSerie(() => rol('editor-estilo', `Modo consolidación (cierre de la ${p}), incluidas las lecciones de oficio de \`informes/estructura-${p}.md\`.`, { label: `consolidación ${p}` }))
     await commit(`Borrador ${p}: consolidación de lecciones`, ['biblia', 'decisiones.md'], { marcas: [`${pre}-consolidacion`] })
