@@ -79,7 +79,7 @@ Tomás le explica a la Chola, de usted, por qué se queda con el vecino esta noc
 Ninguna (prepara EG-4, cap-22).
 
 ## Promesas que siembra
-- **P-048** "Yo ya lo toqué una vez. No lo toco más." (siembra junto con cap-14). Paga además **P-137** (rediseño 2026-11-04): el prólogo cortó en blanco cuando Tomás tropezó; el lector se entera acá de que lo tocó.
+- **P-048** "Yo ya lo toqué una vez. No lo toco más." (siembra junto con cap-14). Paga además **P-137** (rediseño 2026-11-04): el prólogo cortó (`* * *`) cuando Tomás tropezó; el lector se entera acá de que lo tocó.
 - Progreso de **P-065** (el remo que no toca fondo), **P-047** (los relojes, más atrasados que nunca), **P-060** (los minutos de Tomás, ahora de día), **P-025** (Tomás miente que no sabe, y después la lleva), **P-024** (el hombre recostado: Tomás entiende que es el que dejaron vivo).
 - Siembra sin ID para cap-23: la estufa ahogada con la pala antes de salir (beat 10; sostiene el pago de P-087).
 - Siembra sin ID para cap-22 y cap-23: la lancha de Tomás es la única que la Custodia conoce y la que vigila con el reflector (beat 7), la que no usan esa noche, y la única de esa costa que carga peso (el bote del vecino lleva dos personas y nada más; beat 10: «En este no entra ni un cajón de manzanas.»).

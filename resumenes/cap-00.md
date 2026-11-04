@@ -1,0 +1,21 @@
+# cap-00 — Testigos (Prólogo)
+
+**Qué pasa.** 6 al 7 de julio de 1945, una caleta del golfo San Matías. Javier Freire, dieciocho años, centinela de espaldas al mar, oye un diésel y se da vuelta. Zubiría lo manda al bote: tres marineros, un hombre de barba y uno de civil que pide un comprobante. Le enciende un cigarrillo al más flaco. El de la barba le da a Zubiría un paquete en hule que Zubiría no abre, y a Javier le dice «*Jemand soll lesen*». Javier firma sin poder leerla una hoja a lápiz: «Firme acá. De testigo.» Los alemanes bajan un cajón con la cara vuelta; Javier pesca «Mann» y «Kiste». Una ola lo ladea sobre el del cigarrillo; Javier mete la mano por la rajadura, toca algo tibio y el cajón se para; el agua alrededor de su muñeca se alisa. Tablones; recién entonces, «Suelte, marinero». Despierta con la bajamar, una luz nueva en el cielo, Montiel callado y algo tibio envuelto en su pañuelo. «Usted no vio nada, marinero.» «Sí, señor.»
+
+Marzo de 1951: Tomás Yáñez, catorce años, ve en Huemul una bola de acero quieta en el aire sobre un cajón rajado; la bola cae y el doctor lo mira. El 24 el padre apaga la radio: «De la isla, usted no habla.»
+
+Noviembre de 1952: la lancha de Anselmo lleva el cajón «Muestras de mineral», explosivos, dos alemanes y el de civil a la ladera frente a la casa. En la cámara matan al viejo; el joven, herido, pide «*Hilfe*», Tomás retrocede, el joven apoya la mano en el casco: «Déjelo. Ese ya no está.» Tomás tropieza. Despierta al alba con el reloj del padre: la boca está cerrada. «No viste nada.»
+
+**Qué aprende cada uno.** Javier: que eso detiene lo que cae, y que firmó sin leer. Tomás: que hay un hombre vivo enterrado y que lo visto se calla.
+
+**Apertura:** imagen quieta. **Cierre:** imagen. Última oración: «Abajo, a dos pasos de sus zapatos, el lago estaba quieto y no tenía una sola marca.»
+
+**Imágenes ya usadas: no repetir**
+- Resaca como «cajón de bulones»; la ventana que se apaga.
+- Cigarrillo con dos dedos; manos hechas cueva.
+- Grafito como surcos de bajante; firma torcida.
+- Lona que humea como lomo de caballo; agua que empieza a quemar.
+- Tibieza de piedras del muelle; agua quieta como la dársena.
+- Bote en tres tajos; uña de luna.
+- Zapatos «de una limpieza ofensiva».
+- Puntales que lloran resina; reloj con tiento; lago sin marca.

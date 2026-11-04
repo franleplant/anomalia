@@ -6,45 +6,45 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 
 | término | grafía canónica | qué es | primera aparición | notas (variantes prohibidas, tratamiento, cursiva) |
 |---|---|---|---|---|
-| Javier Freire | Javier Freire | marinero voluntario de la Armada en 1945; padre de Pedro; n. 2/3/1927 | — | aclaración del recibo: «Mro. Javier Freire» (abreviatura de marinero) |
-| Zubiría | Zubiría | capitán de corbeta de la Armada (1945), Servicio de Informaciones Navales; «el de civil» en 1952 | — | firma «A. Zubiría, C.C.» |
-| Vogel | Vogel | SS-Sturmbannführer Ewald Vogel, oficial de seguridad del Prüfgruppe Z (HS-04) | — | Zubiría lo trata de «señor Vogel» |
-| Brandt | Brandt | Werner Brandt, marinero alemán del U-530, diecinueve años en 1945 (HS-06) | — | |
-| Dalldorf | Dalldorf | el suboficial navegante del U-530 que entrega el cuaderno | — | en el recibo: «el suboficial navegante del submarino alemán» |
-| Montiel | Montiel | marinero conscripto, compañero de Javier en la caleta | — | |
+| Javier Freire | Javier Freire | marinero voluntario de la Armada en 1945; padre de Pedro; n. 2/3/1927 | cap-00 | aclaración del recibo: «Mro. Javier Freire» (abreviatura de marinero); en cap-00, «Javier Freire, marinero voluntario, dieciocho años cumplidos en marzo»; «Freire» en boca de Zubiría |
+| Zubiría | Zubiría | capitán de corbeta de la Armada (1945), Servicio de Informaciones Navales; «el de civil» en 1952 | cap-00 | firma «A. Zubiría, C.C.»; en cap-00, «el capitán Zubiría» una vez y «Zubiría» en la escena 1; en la escena 3 no se lo nombra («el de civil») |
+| Vogel | Vogel | SS-Sturmbannführer Ewald Vogel, oficial de seguridad del Prüfgruppe Z (HS-04) | — (en cap-00 sin nombre: «el de civil» en la escena 1; «el alemán viejo», «el viejo» en la escena 3) | Zubiría lo trata de «señor Vogel» |
+| Brandt | Brandt | Werner Brandt, marinero alemán del U-530, diecinueve años en 1945 (HS-06) | — (en cap-00 sin nombre: «el más flaco», «el muchacho del cigarrillo»; en 1952, «el alemán joven», «el joven», «el muchacho») |  |
+| Dalldorf | Dalldorf | el suboficial navegante del U-530 que entrega el cuaderno | — (en cap-00 sin nombre: «el de la barba», «el de la proa») | en el recibo: «el suboficial navegante del submarino alemán» |
+| Montiel | Montiel | marinero conscripto correntino, de Goya, clase 24, compañero de Javier en la caleta | cap-00 | sin nombre de pila |
 | el cabo radiotelegrafista | el cabo radiotelegrafista | marinero del puesto de San Antonio Este | — | sin nombre |
-| Tomás Yáñez | Tomás Yáñez | hijo del lanchero; n. 9/5/1936 | — | nunca «Barría» (nombre descartado, `biblia/personajes.md`) |
-| Anselmo Yáñez | Anselmo Yáñez | lanchero, padre de Tomás; muere en 1953 | — | trata de usted a su hijo; lo tutea una sola vez («No viste nada.») |
-| el doctor | el doctor | Richter, visto por Tomás en el Laboratorio 2 | — | no se lo nombra en el prólogo |
-| el de civil | el de civil | Zubiría en 1952, visto por Tomás | — | |
-| el General | el General | | — | solo en boca del de civil; mayúscula |
+| Tomás Yáñez | Tomás Yáñez | hijo del lanchero; n. 9/5/1936 | cap-00 | nunca «Barría» (nombre descartado, `biblia/personajes.md`) |
+| Anselmo Yáñez | Anselmo Yáñez | lanchero, padre de Tomás; muere en 1953 | cap-00 | trata de usted a su hijo; lo tutea una sola vez («No viste nada.»); «Anselmo Yáñez» una vez, en el muelle; después «el padre», «Anselmo» |
+| el doctor | el doctor | Richter, visto por Tomás en el Laboratorio 2 | cap-00 | no se lo nombra en el prólogo |
+| el de civil | el de civil | Zubiría en 1952, visto por Tomás | cap-00 | AJUSTA de cap-00: en la escena 1 el rótulo es de Vogel («El de civil bajó último»); en la escena 3, de Zubiría. Las fichas que citen el prólogo aclaran a quién se refiere |
+| el General | el General |  | cap-00 | solo en boca del de civil; mayúscula |
 | el Comando | el Comando | | — | mayúscula |
 | la Escuadra | la Escuadra | | — | mayúscula |
 | Base Naval Mar del Plata | Base Naval Mar del Plata; la Base | | — | «la Base» con mayúscula |
 | San Antonio Este | San Antonio Este | puesto del destacamento; lugar del recibo | — | |
 | golfo San Matías | el golfo San Matías | | — | |
 | la playa exterior | la playa exterior | playa al pie del médano, fuera de la caleta | — | minúscula |
-| isla Huemul | isla Huemul | | — | «isla» en minúscula |
-| Laboratorio 2 | Laboratorio 2 | pabellón de Huemul | — | número en cifra |
-| estancia Dörr | estancia Dörr | | — | con diéresis; «las casas de la estancia» (no «el casco», reservado al objeto) |
-| el Brazo | el Brazo | Brazo Última Esperanza del Nahuel Huapi | — | |
+| isla Huemul | isla Huemul |  | cap-00 | «isla» en minúscula; en cap-00, «La isla Huemul» y «la isla» |
+| Laboratorio 2 | Laboratorio 2 | pabellón de Huemul | cap-00 | número en cifra |
+| estancia Dörr | estancia Dörr |  | cap-00 | con diéresis; «las casas de la estancia» (no «el casco», reservado al objeto); en cap-00, «el puesto de la estancia Dörr» |
+| el Brazo | el Brazo | Brazo Última Esperanza del Nahuel Huapi | cap-00 |  |
 | *Mendoza* | *Mendoza* | buque de la Escuadra (1945) | — | cursiva, el artículo en redonda («el *Mendoza*») |
-| Yacimiento Huemul (Mendoza) | «Muestras de mineral. Yacimiento Huemul (Mendoza)» | rótulo del cajón de 1952 (HS-11) | — | texto que se repite idéntico |
-| «Explosivo» | «Explosivo» | rótulo de los tres cajones chicos | — | |
+| Yacimiento Huemul (Mendoza) | «Muestras de mineral. Yacimiento Huemul (Mendoza)» | rótulo del cajón de 1952 (HS-11) | cap-00 | texto que se repite idéntico |
+| «Explosivo» | «Explosivo» | rótulo de los tres cajones chicos | cap-00 | en letra roja |
 | recibo de San Antonio Este | «San Antonio Este, 7 de julio de 1945.» / «Recibí del suboficial navegante del submarino alemán, cuyo número no consta, un (1) cuaderno de navegación en idioma alemán, para su destrucción.» | | — | texto que se repite idéntico; se transcribe una sola vez (cap-02); firmado el 6, fechado el 7 |
 | Mro. Javier Freire | «Mro. Javier Freire» | aclaración de la firma del testigo, con letra de Zubiría | — | texto que se repite idéntico |
-| Lesen. Jemand soll lesen. | «Lesen. Jemand soll lesen.» | lo que Dalldorf le dice a Javier | — | sin traducción en página |
+| Lesen. Jemand soll lesen. | «Lesen. Jemand soll lesen.» | lo que Dalldorf le dice a Javier | cap-00 | sin traducción en página; en cap-00 partida por la acotación y en cursiva: «—*Lesen* —le dijo, bajo—. *Jemand soll lesen*.» |
 | Nicht ansehen | «Nicht ansehen» | | — | en el prólogo queda el acto, no las palabras (rediseño, punto 1) |
-| Mann / Kiste | «Mann», «Kiste» | palabras que Javier pesca de la frase de Vogel | — | |
-| Hilfe | *Hilfe* | lo que Brandt le pide a Tomás en la cámara (1952) | — | criterio de cursiva del alemán: hoja de estilo |
+| Mann / Kiste | «Mann», «Kiste» | palabras que Javier pesca de la frase de Vogel | cap-00 |  |
+| Hilfe | *Hilfe* | lo que Brandt le pide a Tomás en la cámara (1952) | cap-00 | criterio de cursiva del alemán: hoja de estilo |
 | Es schreibt mit | «Es schreibt mit» | | — | |
 | Ana Levín, Breslau | Ana Levín, Breslau | como lo oye Javier (Hanna Lewin, de Breslau) | — | grafía castellanizada; no es el nombre canónico |
 | Breslau | Breslau | | — | |
-| tosca | tosca | | — | |
-| malacate | malacate | | — | |
-| entibado | entibado | | — | |
-| querosén | querosén | | — | forma única del libro; nunca «kerosén» ni «kerosene» |
-| coihue | coihue, coihues | árbol | — | sin tilde, con h |
+| tosca | tosca |  | cap-00 |  |
+| malacate | malacate |  | cap-00 |  |
+| entibado | entibado |  | cap-00 |  |
+| querosén | querosén |  | cap-00 | forma única del libro; nunca «kerosén» ni «kerosene» |
+| coihue | coihue, coihues | árbol | cap-00 | sin tilde, con h |
 | Lucía Etchart | Lucía (Etchart) | física del Centro Atómico Bariloche; protagonista de 2026 | — | |
 | Kreimer | Kreimer (Osvaldo) | maestro de Lucía; asesor del directorio para el lote Huemul | — | en documentos «O. Kreimer» |
 | el técnico | el técnico (de Protección Radiológica) | | — | sin nombre |
@@ -54,7 +54,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el Balseiro | el Balseiro | Instituto Balseiro | — | |
 | la Bustillo | la Bustillo | avenida Bustillo | — | |
 | Protección Radiológica | Protección Radiológica | sector del Centro | — | mayúsculas iniciales |
-| la Marina / la Armada | la Marina, la Armada | | — | |
+| la Marina / la Armada | la Marina, la Armada |  | cap-00 |  |
 | lote Huemul | lote Huemul | las cajas llegadas del depósito de Buenos Aires | — | «lote» en minúscula |
 | proyecto Huemul | proyecto Huemul | | — | «proyecto» en minúscula |
 | H-41 | H-41 | la caja de plomo del sello de Zubiría | — | con guion |
@@ -122,7 +122,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | carallo | *carallo* | palabrota gallega | — | en cursiva |
 | atado de papeles de servicio | el atado (de papeles de servicio) | en la caja de lata | — | |
 | la astilla | la astilla | lo que hay en el pañuelo de Javier | — | |
-| el pañuelo | el pañuelo (de Javier) | | — | |
+| el pañuelo | el pañuelo (de Javier) |  | cap-00 | en cap-00, «su propio pañuelo», sin la palabra astilla |
 | Solicitud de consulta | «Solicitud de consulta» | la hoja de pedido de la biblioteca de la Base | — | texto que se repite idéntico (cap-18 la vuelve a mostrar) |
 | No está disponible | «No está disponible» | | — | texto que se repite idéntico |
 | archivo general | el archivo general (de la Armada) | en San Telmo, Buenos Aires | — | minúscula |
@@ -156,7 +156,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el camino de la costa | el camino de la costa | | — | |
 | el ueste | el ueste | el viento del oeste, en el punto de vista de Tomás | — | grafía a propósito; no corregir |
 | el muelle de tablas | el muelle de tablas | el muelle de la casa de Tomás | — | |
-| el reloj de Anselmo | el reloj de su padre, el de bolsillo | | — | el único reloj de la casa que Tomás no pone en hora hasta cap-21 |
+| el reloj de Anselmo | el reloj de su padre, el de bolsillo |  | cap-00 | el único reloj de la casa que Tomás no pone en hora hasta cap-21; en cap-00, «el reloj de bolsillo de Anselmo, el de tapa de níquel, con un tiento por cadena» |
 | P. D. | P. D. | posdata de la carta de Tomás | — | con espacio entre las letras |
 | Garmendia | Garmendia; «el Tito Garmendia» | compañero de promoción de Pedro, en Punta Alta | — | pendiente del modo riesgos |
 | Humberto Primo | «Humberto Primo al cuatrocientos» | | — | pendiente del modo riesgos |
@@ -174,3 +174,19 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el cardiólogo | el cardiólogo | médico de Pedro en Mar del Plata | — | sin nombre |
 | la calle Mitre | la Mitre; la calle Mitre | Bariloche | — | |
 | Hotel Ñirihuau | el Hotel Ñirihuau | hotel inventado de Bariloche (`biblia/lugares.md`) | — | con eñe y tilde en la u; pendiente del modo riesgos |
+| Goya | Goya | pueblo de Corrientes de donde es Montiel | cap-00 | |
+| el cabo | el cabo | cabo del puesto, a caballo, en la caleta | cap-00 | sin nombre |
+| Mogotes | el faro de Mogotes | faro de Mar del Plata | cap-00 | |
+| jarilla | la jarilla | arbusto de la meseta | cap-00 | |
+| médano | el médano (alto) | el que cierra la caleta por el este | cap-00 | |
+| Mauser | el Mauser | fusil de Javier | cap-00 | sin cursiva |
+| caramañola | la caramañola | cantimplora de Montiel (mate cocido) | cap-00 | |
+| capote | el capote | de Zubiría, en 1945 | cap-00 | |
+| hule | el hule | envoltorio del paquete de Dalldorf | cap-00 | en cap-00 «un paquete», nunca «cuaderno» |
+| bote de goma | el bote de goma | el del desembarco, cortado a cuchillo | cap-00 | |
+| la lancha del destacamento | la lancha del destacamento | | cap-00 | |
+| canto rodado | canto rodado | | cap-00 | |
+| el del lanchero | «el del lanchero» | como el guardia llama a Tomás | cap-00 | |
+| flejes | flejes (de hierro) | del cajón nuevo de 1952 | cap-00 | |
+| barreta | la barreta | | cap-00 | |
+| guardapolvo | el guardapolvo | del doctor | cap-00 | |

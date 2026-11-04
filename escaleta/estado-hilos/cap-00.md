@@ -1,0 +1,157 @@
+# Estado de los hilos después de cap-00
+
+Foto del estado del libro **después del prólogo** (cap-00, «Testigos»), sobre el texto cerrado en `capitulos/cap-00.md` (v6, ficha rediseñada del 2026-11-04). Solo lo que está en página; lo que todavía no se reveló no entra.
+
+## Hilos
+
+| hilo | dónde está | capítulos sin moverse |
+|---|---|---|
+| H-01 El objeto y sus reglas | Visto dos veces, sin nombre ni explicación. 1945: Javier toca por la rajadura algo «tibio», «liso, sin brillo», sin borde, quiere que no caiga y el cajón se para en la rompiente; el agua alrededor de su muñeca se alisa (R1, R5). 1951: la bola de acero quieta en el aire mientras el doctor tiene la mano adentro, los contadores en cero; cae cuando él levanta la mano (R5, R6). El costo (R2) solo por omisión: Javier despierta con la bajamar y otra luz en el cielo; Tomás, con el cielo claro. Nadie dice que se pierde tiempo | 0 |
+| H-02 La bitácora | El de la barba le da a Zubiría «un paquete» en hule atado con piolín, esperando que lo abra; Zubiría lo mete en el capote sin abrirlo. «*Jemand soll lesen*», sin traducir, a Javier. Javier firma «De testigo» una hoja a lápiz que no leyó; Zubiría la guarda en el bolsillo del capote. La palabra «cuaderno» no está en página ni el texto del recibo | 0 |
+| H-03 El topo | No empezó | — |
+| H-04 La galería y Tomás | La galería existe: en la ladera de coihues frente a la casa de los Yáñez, sobre el Brazo, con un túnel entibado hasta una cámara de piedra donde se oye el lago; al costado de la playa, la roca negra donde el lago golpea «contra algo que sonaba hueco». Boca cerrada al alba, con Brandt vivo adentro. Tomás vio y calla | 0 |
+| H-05 La Custodia y la extracción | Zubiría (sin organización a la vista) recibe el cajón en 1945 y, como «el de civil» sin nombre, lo entierra en 1952 con tres hombres armados; «El General quiere que esto no haya existido nunca»; cita a Anselmo y a Tomás el lunes en el muelle de la isla | 0 |
+| H-06 Wade Meridian | No empezó | — |
+| H-07 El Umbral | No empezó | — |
+| H-08 La cortina de Hitler | No empezó (el lector ya vio que lo que bajó del submarino es una caja, no un hombre: P-021, «Mann», «Kiste») | — |
+| H-09 Raúl y 2003 | No empezó | — |
+| H-10 Pedro y la Armada | No empezó (la Armada de 1945 ya hace firmar sin leer y ordena «Usted no vio nada») | — |
+| H-11 La Anomalía | No empezó: el campo no se siente ni se nombra | — |
+| H-12 Hanna y los nombres | **No se abrió en página**: el rediseño sacó la ausencia de Javier. `escaleta/hilos.md` lo abre en cap-00; ahora su primera aparición es cap-02 (AJUSTA para `hilos.md`, del arquitecto) | — |
+| H-13 La ley | No empezó | — |
+| H-14 La mujer de la bahía | Solo el epígrafe del prólogo (P-046, coordenadas, 1906, un nombre) | 0 |
+| H-15 La guardia | No empezó (motivo sembrado: los centinelas de espaldas al mar; Javier, centinela, que se da vuelta) | — |
+| H-16 Los epígrafes | Epígrafe del prólogo en página (`epigrafes/parte-1.md`, cap-00) | 0 |
+
+## Facciones
+
+| facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
+|---|---|---|---|
+| La Custodia | 1945: Zubiría pone a los centinelas de espaldas, recibe el paquete sin abrirlo, hace firmar a Javier, ordena calzar el cajón, le habla al oído a Montiel, «Usted no vio nada, marinero.». 1952: el de civil y tres hombres matan a Vogel, dejan a Brandt vivo, cierran la boca, citan a Anselmo y al chico. El lector no conoce ninguna organización | Coincide con HS-07, HS-09, HS-12. Fuera de página ya pasaron 1953 (la muerte de Anselmo, el primer visitante de mayo) y todo hasta abril de 2026; en cap-01 H-41 sale del Centro | — |
+| Wade Meridian | Nada | Memo de Pfister (1951); revisión interna en 2026; entra en cap-06 | — |
+| Comunidad del Umbral | Nada | Existe desde 1991; entra en cap-05 | — |
+| Iriarte y la televisión | Nada | Parte Dos | — |
+| Instituciones | El Gobierno anuncia por radio las «reacciones termonucleares» (24/3/1951); la Armada recibe en secreto | — | — |
+
+## Arcos
+
+| personaje | dónde está | dónde debería estar |
+|---|---|---|
+| Javier Freire (1945) | Desobedece con los ojos (se da vuelta) y con la mano (detiene el cajón); obedece con la mano (firma sin leer) y con la boca («Sí, señor»). Tiene algo tibio en el pañuelo y no lo saca | Origen del silencio de ochenta años: en su lugar |
+| Tomás Yáñez (1951-1952) | Aprende que lo visto se calla; retrocede cuando Brandt le pide «*Hilfe*»; al «No viste nada» no contesta y mira la ladera | Origen de la culpa que paga en cap-34: en su lugar |
+| Anselmo Yáñez | Calla y protege: apaga la radio, hace contar los cajones, tutea al hijo una sola vez | Muere en 1953 (fuera de página) |
+| Lucía Etchart | No apareció | Entra en cap-01 |
+| Pedro Freire | No apareció (el lector conoce al padre antes que al hijo, R-03) | Entra en cap-02 |
+
+## Lo que el lector ya vio de la historia secreta
+
+- Un submarino alemán desembarcó en julio de 1945, de noche, en una caleta patagónica, alemanes y un cajón largo, recibidos en secreto por un capitán de la Armada que puso a los centinelas mirando a tierra (HS-07, en lo que muestra la página).
+- El navegante le dio al capitán un paquete en hule para que lo leyera y el capitán no lo abrió; Javier firmó de testigo un papel que no leyó.
+- Lo que hay en el cajón está tibio y se detiene en seco cuando alguien lo toca y lo quiere quieto; a Javier le falta un pedazo de la noche; se llevó algo envuelto en el pañuelo.
+- El cajón pasó por la isla Huemul (marzo de 1951: la bola quieta, los contadores en cero, «el doctor»).
+- En noviembre de 1952 salió de Huemul rotulado «Muestras de mineral. Yacimiento Huemul (Mendoza)» y se enterró en una galería frente a la casa de los Yáñez, en el Brazo, con un alemán muerto y otro vivo con la mano en el casco; a Tomás le falta un pedazo de esa noche.
+- Lo que el lector **no** vio (no entra en ninguna ficha como sabido): la ausencia de Javier, la cifra de horas, la astilla nombrada, el texto del recibo, «Nicht ansehen» en palabras, el 18 de julio, la ausencia del doctor, la mano de Tomás en el casco, la mano de Anselmo que lo separa, cómo se cerró la boca.
+
+## Curva de tensión
+
+| cap | tensión (1-10) | pico | nota |
+|---|---|---|---|
+| cap-00 | 7 | la rompiente (escena 1); los tiros en la cámara (escena 3) | dos picos con un valle (Huemul); cierra en imagen quieta |
+
+## Voces
+
+Las líneas de origen están en `biblia/personajes.md`.
+
+- **Javier** (cap-00): «Sí, señor.» Habla una sola vez, en servicio; la voz está en la percepción (el padre, el puerto, los botes). Coincide con la de origen.
+- **Zubiría** (cap-00): «Usted, que sabe de botes.» / «Usted no vio nada, marinero.» / (1952) «El General quiere que esto no haya existido nunca.» / «Déjelo. Ese ya no está.» Coincide.
+- **Vogel** (cap-00): «Un comprobante firmado. Es imprescindible.» Coincide (castellano de diccionario).
+- **Dalldorf** (cap-00): «*Lesen*» / «*Jemand soll lesen*.» Sin asiento de navegante en página.
+- **Brandt** (cap-00): «Mi pueblo tiene mar» / «Mar verdadero. Dos veces cada día se va, lejos, y la gente camina abajo, en el barro.» / «Siempre vuelve.» / «Cada día un poco más tarde, pero vuelve.» / «*Hilfe*.» Coincide.
+- **Anselmo** (cap-00): «De la isla, usted no habla.» / «Cada vez que yo le pregunte, me los cuenta.» / «No tiene cubierta, señor.» / «Acá es hondo enseguida.» / «No viste nada.» Coincide.
+- **Montiel** (cap-00): «Sí, señor.» Nada más. La línea de origen de `personajes.md` (Cuatro horas así. Con los ojos abiertos.) no se usó: queda libre para la ficha que lo traiga (cap-13 o cap-18).
+- **Tomás** (cap-00, 14 y 16 años): «Tres.» / «¿Y vuelve?» / «¿Cuántos años tiene usted?» Chico de pocas palabras; la voz de viejo empieza en cap-06.
+- **El guardia** (cap-00): «Vos sos el del lanchero.» / «Andaba por las ventanas.»
+
+## Motivos
+
+| motivo | dónde apareció | estado |
+|---|---|---|
+| testigo | título; «Firme acá. De testigo.»; Javier mira la caja «porque los demás no la miraban»; Tomás alumbra | se carga |
+| grabación | — | sin usar (no se revela antes de la Parte Tres) |
+| memoria | los huecos de Javier y Tomás; «Usted no vio nada» / «No viste nada» | se carga |
+| silencio | Montiel que no habla; «De la isla, usted no habla»; Tomás que no contesta; el lago sin marca | se carga |
+| guardia | los centinelas de espaldas al mar; la orden de mirar la meseta | sembrado |
+| relojes | el reloj de bolsillo de Anselmo (abierto contra la brasa; las cinco y media) | sembrado |
+| manos | la mano por la rajadura; la mano desnuda del doctor; la mano de Brandt en el casco; las manos negras de Anselmo; la mano de Javier en el bolsillo | se carga; no gastar la imagen de la mano en el bolsillo, sobre algo tibio, hasta el final del libro |
+
+**Lugares, detalles ya usados (rotar).**
+- Caleta: la meseta como raya negra, la jarilla, la huella, la ventana del rancho; la resaca de canto rodado; la tosca; la bajamar de limo y charcos, olor a azufre y alga; la uña de luna sobre el golfo.
+- Huemul: piedras pintadas de blanco, ladrillos y portland bajo lonas, el zumbido de la usina, la tabla de álamo con el número; el muelle vacío con el pilote mojado.
+- Cocina del puesto: la ventana sobre el Brazo y la ladera de coihues; la radio.
+- Galería: el malacate de troncos, los puntales de coihue que lloran resina, la cámara donde se oye el lago; la playa de piedras angosta, la roca negra que suena hueca.
+
+## Relaciones
+
+| relación | punto | capítulos sin beat |
+|---|---|---|
+| R-03 Pedro y Javier | El lector conoce al padre a los dieciocho; Pedro todavía no existe en página | — |
+| R-10 Tomás y Olaciregui | Nace fuera de página (1953); la escena es su origen | — |
+| R-01, R-02, R-04 a R-09, R-11 a R-17, R-19 | No empezaron | — |
+| R-18 Malena y Olaciregui | Antes del libro, fuera de página | — |
+| Javier y Brandt (sin ID) | El cigarrillo encendido con las manos hechas cueva; Javier le salva las piernas | 0 |
+| Tomás y Brandt (sin ID) | El pueblo con mar; «*Hilfe*»; Tomás retrocede | 0 |
+| Tomás y Anselmo (sin ID) | Usted siempre; el tuteo una sola vez | 0 |
+
+## Agencia
+
+Javier empuja (se da vuelta, mete la mano) y después obedece; Tomás mira (la ventana) y después solo reacciona (retrocede). Primer capítulo: sin alerta.
+
+## Tema: hablar o callar
+
+- Javier: calla con la boca («Sí, señor») después de hacer lo contrario de callar con las manos; costo: un hueco, una firma, un objeto que va a cargar.
+- Tomás: elige no preguntar en la cocina (1951) y no contesta «No viste nada» (1952); costo: un hombre vivo detrás de la tierra.
+- Anselmo: calla para proteger (la radio, «No viste nada»).
+- Montiel: calla; lo que Zubiría le dijo no se oye.
+
+## Última aparición
+
+| quién / qué | última aparición |
+|---|---|
+| Javier (1945), Montiel, Zubiría (1945) | cap-00, escena 1 |
+| Dalldorf, Vogel (1945) | cap-00, escena 1 (Vogel, también escena 3, muerto) |
+| Brandt | cap-00, escena 3 (vivo en la cámara) |
+| Tomás (1951-1952), Anselmo | cap-00, escena 3 |
+| el doctor | cap-00, escena 2 |
+| el cajón y lo de adentro | cap-00 (enterrado en la galería) |
+| el paquete en hule, la hoja firmada | cap-00 (en el capote de Zubiría) |
+| lo envuelto en el pañuelo | cap-00 (bolsillo de Javier) |
+| el reloj de Anselmo | cap-00 (en la mano de Tomás) |
+| el bote de goma cortado | cap-00 (en la playa de la caleta) |
+| caleta, Huemul, la cocina del puesto, la galería | cap-00 |
+
+Capítulos desde el último respiro: 0 (el cigarrillo de Brandt; la cuenta de los cajones; el pueblo con mar).
+
+## Apertura y cierre
+
+- **Apertura:** imagen quieta («A los centinelas los habían puesto de espaldas al mar.»).
+- **Cierre:** imagen («el lago estaba quieto y no tenía una sola marca.»).
+
+## AJUSTA (para las fichas futuras)
+
+- **A-1. Los dos huecos van con `* * *`**, no con línea en blanco como pedía la ficha: el hueco de Javier (después de «el agua alrededor de la muñeca volvió a moverse») y el de Tomás (después de «tropezó contra la punta del cajón»). Las fichas de cap-13 y cap-22, que remiten a esos huecos, no los llaman «corte en blanco». El ancla de P-137 ya es texto.
+- **A-2. «El de civil» nombra a dos hombres**: a Vogel en la escena 1 y a Zubiría en la escena 3. Las fichas que citen el prólogo dicen a quién se refieren. Zubiría no se nombra en la escena 3; Vogel, Brandt y Dalldorf no se nombran en todo el prólogo.
+- **A-3. P-111, la hora del despertar.** En página Javier despierta todavía de noche, con Venus ya sobre el médano, y Zubiría llega **después**: no estuvo para tomar la hora del despertar con su reloj. El parte de cap-18 toma la hora de Montiel o la da de segunda mano (unos minutos después de las 05:15, por Venus). Montiel no dice que fueron cuatro horas en el prólogo.
+- **A-4. Lo que Dalldorf entrega es «un paquete» en hule** atado con piolín, no un cuaderno: nadie en el libro puede recordar haber visto un cuaderno en la playa; el recibo lo nombra. La hoja firmada quedó en el bolsillo del capote, «del otro lado del hule».
+- **A-5. El pueblo de Brandt**: mar con marea grande y planicie de barro («Dos veces cada día se va, lejos»); cap-22 lo respeta.
+- **A-6. Vogel en 1952** se reconoce por el sobretodo de cuero y el «castellano de diccionario», no por los anteojos (solo de 1945). Corregido en P-130.
+- **A-7. El doctor mira a Tomás** («Tenía la boca abierta y lo estaba mirando a él»): `biblia/personajes.md` (Tomás) todavía habla de un doctor que deja de parpadear.
+- **A-8. Fecha de 1952 sin día en página**: «En noviembre de 1952». El sábado 15 queda en la cronología, de diseño. Tomás tiene «dieciséis años».
+- **A-9. H-12 no abre en cap-00** (la ausencia de Javier salió con el rediseño). `escaleta/hilos.md` lo da en cap-00. Las notas viejas del ledger que daban progreso de cap-00 en P-005, P-007, P-009, P-010, P-028 y P-043 se corrigieron en este cierre.
+- **A-10. La escena 1 no nombra San Antonio Este, el golfo San Matías ni el U-530**: «la caleta», «el golfo», «el submarino». Los nombres le llegan al lector después.
+
+## Para el próximo capítulo
+
+- Cap-01 (Lucía, 2026): el lector viene de 1952 con un hombre vivo enterrado y un cajón que detiene lo que cae. No repetir las imágenes de `resumenes/cap-00.md`.
+- Nadie en 2026 sabe nada de lo de cap-00 en página: `quien-sabe-que.md` solo tiene filas de Javier, Montiel, Tomás y Anselmo.
+- Las promesas sembradas en cap-00 ya tienen ancla en el ledger (P-003, P-008, P-011, P-012, P-024, P-025, P-026, P-032, P-033, P-047, P-062, P-063, P-064, P-065, P-082, P-083, P-093, P-094, P-103, P-109, P-110, P-111, P-137).
+- Cap-02 paga P-003 (el texto del recibo) y P-011 (la astilla): el lector no vio ninguna de las dos cosas; la página de cap-02 es información nueva, no confirmación.
