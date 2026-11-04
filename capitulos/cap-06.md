@@ -58,21 +58,17 @@ Pasadas las seis se levantó. La Chola se bajó de un salto y fue a echarse al l
 
 Setenta y tres veces el visitante había venido. Los visitantes habían cambiado, dos veces en todos esos años, y la pregunta no había cambiado nunca. Se sentaba, probaba el té, elogiaba la loza, preguntaba por la gata o por el invierno, y después, con la taza en el plato, preguntaba: «¿Se acuerda de algo, don Tomás?». Y Tomás contestaba lo que había contestado desde los dieciséis años, «De nada, señor», y el visitante decía que mejor, que a cierta edad era mejor así, y miraba un rato más el lago, y se iba.
 
-Si no venían, iba a pasar algo. El camino de la costa estaba vacío hasta la curva. El agua estaba vacía. La vista se le fue del camino al agua y del agua a la ladera, al pie, adonde la tierra se había cerrado, y ahí paró, en lo que el visitante venía a preguntarle todos los años sin preguntárselo.
+Si no venían, iba a pasar algo. El camino de la costa estaba vacío hasta la curva. El agua estaba vacía. La vista se le fue del camino al agua y del agua a la ladera, al pie, adonde la tierra se había cerrado, y ahí paró.
 
 El reloj de la cocina marcaba las seis y dieciséis.
 
 El sol ya no estaba en la mesa. La taza de la izquierda tenía encima una luz gris, pareja, la misma que la otra. En la ladera de enfrente la parte de arriba también estaba oscura, y en el cielo, encima, quedaba una franja amarillenta que se iba poniendo verde. A Tomás le dolía la cadera de estar parado, y no se acordaba de haber estado parado tanto.
 
-Arrimó la silla a la puerta del patio, se subió con cuidado, descolgó el reloj del clavo y le corrió el minutero para atrás, hasta las seis y seis, que era la hora que él tenía en el cuerpo. Lo volvió a colgar. Fue al comedor e hizo lo mismo con el de pared, el del péndulo, abriéndole el vidrio con la uña. Hacía unos años que los relojes de la casa saltaban así, de golpe, y los traía de vuelta. A la noche la radio le decía otra cosa. Así empezaba, pensó, a su edad. Uno se iba de a ratos, primero un rato chico, después uno más largo, y un día no volvía. Lo que no le gustaba era pensar que alguien entrara a la casa en uno de esos ratos y lo encontrara de pie en la ventana, con la boca abierta.
-
-Volvió a la silla, y la Chola, después de pensarlo, a la falda.
+Arrimó la silla a la puerta del patio, se subió con cuidado, descolgó el reloj del clavo y le corrió el minutero para atrás, hasta las seis y seis, que era la hora que él tenía en el cuerpo. Lo volvió a colgar. Fue al comedor e hizo lo mismo con el de pared, el del péndulo, abriéndole el vidrio con la uña. Hacía unos años que los relojes de la casa saltaban así, de golpe, y los traía de vuelta. A la noche la radio le decía otra cosa. Así empezaba, pensó, a su edad. Uno se iba de a ratos, primero un rato chico, después uno más largo, y un día no volvía. Lo que no le gustaba era pensar que alguien entrara a la casa en uno de esos ratos y lo encontrara de pie en la ventana, con la boca abierta. Volvió a la silla, y la Chola, después de pensarlo, a la falda.
 
 —Fíjese —le dijo—. No avisaron. Setenta y tres años y no avisaron. Eso no se hace, ¿cierto?
 
-La gata se acomodó con la cola sobre la nariz.
-
-Tomás partió una masa por la mitad, la de la guinda, y se la puso delante del hocico. La Chola la olió, la miró y dio vuelta la cara hacia la estufa.
+La gata se acomodó con la cola sobre la nariz. Tomás partió una masa por la mitad, la de la guinda, y se la puso delante del hocico. La Chola la olió, la miró y dio vuelta la cara hacia la estufa.
 
 —Usted tampoco —le dijo Tomás—. Bueno. —Se comió las dos mitades—. A mí me da lo mismo, ¿sabe? Que vengan o que no vengan. A mi edad.
 
@@ -86,9 +82,7 @@ Fue al aparador y sacó del cajón de los manteles el block de papel de carta, e
 
 «Señora: Usted no me conoce. En noviembre de 1952 yo tenía dieciséis años y mi padre», escribió, y levantó la lapicera. Leyó lo que había escrito. Arrancó la hoja, la estrujó, abrió la puerta de la estufa y la tiró sobre las brasas. El papel se abrió solo sobre la brasa y se puso negro desde el borde; la tinta duró un momento más que el papel, azul sobre negro, y después también se fue.
 
-«Señora física: No sé si lo que sabe un viejo le sirve a usted para algo. Yo a la isla la vi por una ventana», escribió en la hoja siguiente. Esa la dobló en cuatro antes de tirarla a la estufa, para no leerla otra vez.
-
-La tercera la escribió sin pararse.
+«Señora física: No sé si lo que sabe un viejo le sirve a usted para algo. Yo a la isla la vi por una ventana», escribió en la hoja siguiente. Esa la dobló en cuatro antes de tirarla a la estufa, para no leerla otra vez. La tercera la escribió sin pararse.
 
 > 3 de mayo de 2026.
 
@@ -104,7 +98,7 @@ La dejó secar un rato, sin secante, porque no tenía. Después la dobló en tre
 
 «Nueve en punto en Bariloche y la zona», dijo el locutor de la radio, y empezaron las noticias.
 
-Tomás tenía el reloj de la cocina en la mano, descolgado, y el despertador, que había traído de la pieza, sobre la mesa, al lado de la tetera vacía. El de la cocina marcaba las nueve menos doce. El despertador, las nueve menos cuatro. Fue hasta el comedor y abrió el vidrio del de pared: nueve menos once. Los fue poniendo en hora uno por uno, con la radio de fondo, el de pared primero, después el de la cocina, al final el despertador. Le dio cuerda al de pared con la llave que vivía arriba, en el capitel de la caja, y le paró y le soltó el péndulo con un dedo para que tomara el golpe. Al despertador le dio cuerda hasta que la llave se puso dura y lo dejó al borde de la mesa, del lado de la puerta, para no olvidarse de llevarlo a la pieza. Cuatro minutos atrasaban casi todas las noches. Esta vez eran más.
+Tomás tenía el reloj de la cocina en la mano, descolgado, y el despertador, que había traído de la pieza, sobre la mesa, al lado de la tetera vacía. El de la cocina marcaba las nueve menos doce. El despertador, las nueve menos cuatro. Fue hasta el comedor y abrió el vidrio del de pared: nueve menos once. Los fue poniendo en hora uno por uno, con la radio de fondo, el de pared primero, después el de la cocina, al final el despertador. Le dio cuerda al de pared con la llave que vivía arriba, en el capitel de la caja, y lo paró y le soltó el péndulo con un dedo para que tomara el golpe. Al despertador le dio cuerda hasta que la llave se puso dura y lo dejó al borde de la mesa, del lado de la puerta, para no olvidarse de llevarlo a la pieza. Cuatro minutos atrasaban casi todas las noches. Esta vez eran más.
 
 Las tazas ya estaban lavadas y en el aparador. La estufa se había bajado a brasas y no le puso leña; el ciprés chisporroteaba al prender y a esa hora le gustaba la casa callada. Apagó la radio. Fue a cerrar la cortina de la ventana grande.
 
