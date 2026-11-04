@@ -6,7 +6,7 @@
 Pedro, ahogado por la cuota del geriátrico, decide vender la casa de su abuelo para que no le den el alta a su padre; vaciándola con su hija, encuentra el papel que su padre firmó en 1945 y una astilla tibia envuelta en un pañuelo. El nombre del papel es el de la nota que Malena publicó esa mañana. Pedro deja de ser un hijo que visita y pasa a ser uno que pregunta.
 
 ## POV
-Pedro Freire, 65 años; 2026. Percepción de oficial (`personajes.md`): rumbos, salidas, jerarquías, olores del puerto.
+Pedro Freire, 64 años (cumple 65 el 11 de septiembre); 2026. Percepción de oficial (`personajes.md`): rumbos, salidas, jerarquías, olores del puerto.
 
 ## Ubicación y fecha
 - **Escena 1.** Departamento de Pedro frente al puerto de Mar del Plata, sábado 18 de abril, 04:00. **Qué hace el lugar:** de guardia sin objeto: la ventana al puerto de noche, el único submarino amarrado, el café. Se muestra una sola vez en la Parte (la guardia de cuatro; `personajes.md`).
@@ -21,7 +21,7 @@ Pedro Freire, 65 años; 2026. Percepción de oficial (`personajes.md`): rumbos, 
 
 ### Escena 1 — El segundo aviso (sábado, 04:00)
 - **Objetivo de Pedro:** hacer las cuentas para pagar la cuota de Los Tilos sin pedirle nada a nadie.
-- **Conflicto:** el "segundo aviso": dos cuotas atrasadas y el alta administrativa si no se regulariza antes del jueves 30 de abril (P-081); la jubilación no alcanza y la obra social militar se disolvió en febrero.
+- **Conflicto:** el "segundo aviso": dos cuotas atrasadas y el alta administrativa si no se regulariza antes del jueves 30 de abril (P-081); el haber de retiro no alcanza y la obra social militar se disolvió en febrero.
 - **Resultado:** no. Las cuentas no dan.
 - **Decisión:** ir a hablar en persona y no llamar a Olaciregui, que una vez le ofreció "lo que necesites". Costo: el orgullo. Pregunta moral: no deberle nada a la institución.
 
@@ -45,7 +45,7 @@ Pedro Freire, 65 años; 2026. Percepción de oficial (`personajes.md`): rumbos, 
 
 ## Beats
 1. **El aviso.** Las cuatro de la mañana; el café; el submarino amarrado abajo, solo. Sobre la mesa, la carta de Los Tilos, en fragmentos: «segundo aviso», «dos (2) cuotas», «alta administrativa del residente», «antes del 30 de abril». Pedro hace la cuenta de cabeza, en cuotas y en meses, y no da. En el teléfono, el nombre de Olaciregui en las llamadas de hace meses; no lo llama.
-2. **La administradora.** En la oficina de Los Tilos, con "don Pedro" en cada frase, le dice que sin garantía no hay plazo. Pedro ofrece la casa del Puerto con más datos de los necesarios (metros, año de construcción, que el techo es nuevo): cuando miente da más datos, y acá no miente, y se oye igual. Firma un compromiso: el 30, o el alta.
+2. **La administradora.** En la oficina de Los Tilos, con "don Pedro" en cada frase, le dice que sin garantía no hay plazo. Pedro ofrece la casa del Puerto con más datos de los necesarios (metros, año de construcción, que el techo es nuevo): cuando miente da más datos, y acá no miente, y se oye igual. Firma un compromiso privado de pago: paga con la venta de la casa antes del 30, o el alta. Firma «por poder»: el poder que su padre le dio ante escribano en 2021, cuando todavía firmaba, amplio de administración y disposición (CCyC art. 375 e; `dossiers/cap-02.md`); Pedro lo trae en la carpeta y no lo lee: se lo sabe. La palabra "garantía" es de la administradora, comercial, no registral; la carta dice "conforme al contrato de internación", sin artículo de ley.
 3. **El cuaderno de Rosa.** Rosa lo para en el pasillo con el cuaderno escolar de tapa azul y la birome verde: anota lo que dice don Javier "porque alguien tiene que acordarse por él". Pedro lee de mala gana tres entradas, una debajo de otra, con la fecha, la hora y "Dijo:" de Rosa: «es shraib mit» (lo pasa por el traductor del teléfono: «escribe junto»; P-005), «El nueve de febrero» (P-006), «Ana Levín, Breslau» (P-007; Pedro piensa en una novia de juventud de su padre y no pregunta). Cierra el cuaderno. Rosa lo vuelve a abrir en la última y la lee ella: «12/4, 16.20. Dijo: Usted estaba de guardia.» (P-095). «Anote, nomás, Rosa.» Todo es nuevo para el lector: ninguna de estas frases salió en el prólogo.
 4. **Javier.** En el cuarto, la silla vuelta hacia la ventana del lado del mar. Javier lo saluda con la mano a la gorra que no tiene; le dice "meu fillo". Pedro le cuenta que va a vender la casa; Javier no contesta; cuenta algo con los dedos. Rosa se ríe en guaraní de algo que dijo otro viejo en el pasillo (respiro).
 5. **Malena.** Domingo a las diez, en la vereda de la casa del Puerto, Malena con el termo y el mate y la nota de *La Sonda* de esa mañana en el teléfono: el lote Huemul en el Centro Atómico, la cadena de custodia firmada en un remito de 1953 por "A. Zubiría, C.C." Está orgullosa y no lo dice; él no la leyó y no lo dice. Ella vino a pelear la venta: los veranos, la abuela, el caldo. Discuten mientras cargan bolsas (conflicto abierto, frases de más de los dos; ella pregunta cerrado, él contesta con rumbos y metros). Ella se ríe cuando él dice "afirmativo" a la pregunta de si va a tirar la radio de la abuela (respiro).
@@ -128,5 +128,5 @@ R1 y R2 en su piso: Pedro la levanta sin querer nada en especial, mirándola, y 
 
 ## Necesidades de investigación
 1. Qué es un "alta administrativa" en una residencia geriátrica privada de Mar del Plata y cómo se comunica (carta, plazo, intimación).
-2. Qué garantía acepta una residencia para un plan de pagos (un inmueble, un compromiso de venta) y si un hijo puede ofrecer un inmueble que es de su padre (titularidad de Javier; el poder o la curatela: Pedro tiene un poder general de 2021, a confirmar en el dossier).
+2. Qué garantía acepta una residencia para un plan de pagos (un inmueble, un compromiso de venta) y si un hijo puede ofrecer un inmueble que es de su padre (titularidad de Javier; el poder o la curatela: Pedro tiene un poder general amplio de administración y disposición de 2021; resuelto en `dossiers/cap-02.md` y `decisiones.md`, 2026-11-04, correcciones de fichas por los dossiers).
 3. Una caja de lata de galletitas marplatense de los años cincuenta o sesenta (marca, tamaño).
