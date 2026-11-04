@@ -1,5 +1,7 @@
 # cap-06 — Tomás
 
+**Rediseño del 2026-11-04** (`informes/evaluacion-parte-1.md`; `decisiones.md`). La evaluación elogia este capítulo entero: la secuencia, la carta, la posdata y el gancho se conservan; el capítulo se escribe de cero igual, sin heredar el texto. Cambios: (1) **[Borges: Tomás piensa en ese registro]** en los beats 5 y 7: la meditación sobre los ratos en que "uno se iba", con la cautela erudita de un viejo que leyó poco y pensó mucho (*acaso*, *no es imposible que*), y el adjetivo moral en un momento quieto; es el capítulo donde la voz se acerca más a Borges (`personajes.md`, Tomás, percepción); (2) el prólogo ya no muestra que Tomás tocó el casco: el capítulo no lo dice ni lo insinúa (P-137 se paga en cap-21); (3) los ganchos vecinos cambian: cap-05 cierra en revelación y cap-07 en peligro; (4) Tomás no mira puertas ni anota horas: corrige relojes porque se le atrasan, y eso es suyo.
+
 Base: `escaleta/plan-general.md` (§1, intento fallido de Tomás; §2, cap-06), `biblia/personajes.md` (Tomás; Hollis), `biblia/sistema.md` (R15 y §6: "Tomás mirando el Brazo"; P-047), `biblia/historia-secreta.md` (HS-12, HS-13, HS-17: la inspección de marzo y el té suspendido), `biblia/facciones.md` §6.2 (domingo 3/5: sin té; Hollis pregunta por Inalco; lancha de la Custodia sin luces), `biblia/revelaciones.md` (RV-02, RV-03, RV-07; PF-01, PF-07; §4: antes de cap-22 nadie dice dónde está la galería), `biblia/lugares.md` §4 y §5, `escaleta/relaciones.md` (R-08, R-09, R-10) e `informes/respuesta-diseno.md` (M-21: cap-06 a 3.000 palabras). Decisiones propias en `decisiones/parte-1.md`. Epígrafe (va en `epigrafes/parte-1.md`): memo de noviembre de 1952, la semana del entierro, un aviso urgente sobre Inalco; el agente anota los camiones.
 
 ## Objetivo
@@ -51,9 +53,9 @@ Villa La Angostura; domingo 3 de mayo de 2026, primer domingo de mayo. Otoño: c
 2. **El caballero.** En la panadería de El Cruce, un extranjero alto pregunta por "casas históricas, Inalco"; la panadera se ríe; la pick-up de culata en la calle vacía.
 3. **La tele.** La física del Centro en el noticiero del fin de semana; "Huemul". Tomás paga las masas. "¿Viene la visita hoy, don Tomás?" "Si Dios quiere."
 4. **Las cuatro.** El té servido; las dos sillas; las masas en el plato. La Chola en la falda.
-5. **Las seis.** Nadie. Se levanta y espera de pie en la ventana, mirando el camino y el agua por donde llega la visita. "Va a pasar algo": la vista se le va del camino a la ladera, a la tierra que se cerró. Once minutos que no vivió: la luz en el té, el reloj, que él atrasa a su hora.
+5. **Las seis.** **[Borges: Tomás piensa en ese registro]** Nadie. Se levanta y espera de pie en la ventana, mirando el camino y el agua por donde llega la visita. "Va a pasar algo": la vista se le va del camino a la ladera, a la tierra que se cerró. Once minutos que no vivió: la luz en el té, el reloj, que él atrasa a su hora.
 6. **La Chola.** Le explica a la gata, de usted, que la visita no vino, que "fíjese, no avisaron" (respiro).
-7. **El chofer de 1996.** El recuerdo: un muchacho de uniforme que no bajó del auto y lo miró por el parabrisas mientras el visitante tomaba el té.
+7. **El chofer de 1996.** **[Borges: enumeración heterogénea, corta]** antes del recuerdo, lo que los visitantes trajeron en setenta y tres mayos, en una frase que mezcla lo trivial y lo terrible (un frasco de dulce de rosa mosqueta, un mayo la noticia de que el General volvía, un paraguas que nadie volvió a buscar, la pregunta de siempre); la lista larga queda para cap-14. El recuerdo: un muchacho de uniforme que no bajó del auto y lo miró por el parabrisas mientras el visitante tomaba el té.
 8. **Tres borradores.** La carta a la física, con pluma. Dos a la estufa. El tercero: «Sé dónde está lo que usted busca.», la posdata de los relojes, la fecha. Al cajón, debajo del reloj de su padre.
 9. **Los relojes.** De noche, con la señal horaria de la radio, los pone en hora uno por uno; atrasan más.
 10. **La lancha.** Frente a la ladera, sin luces. Tomás apaga la luz de la cocina y se queda mirando.
@@ -117,7 +119,7 @@ El lector aprende que el chico del prólogo vive, frente a la ladera de 1952; qu
 En imagen quieta: dos tazas de la loza buena sobre la mesa de la cocina, todavía vacías, y la ladera en el vidrio de la ventana (sin decir hacia dónde mira cada taza). **Contrapunto con el epígrafe:** el memo de noviembre de 1952 anota camiones y avisa sobre Inalco; el chico que esa misma semana cruzó el lago con el cajón tiene ahora ochenta y nueve años y prepara un té (cap-05 abrió en documento).
 
 ## Gancho final
-Imagen: de noche, frente a la ladera, una lancha con las luces apagadas, adivinada por un motor chico y un reflejo; Tomás apaga la luz de la cocina para que no lo vean mirar (cap-05 cerró en pregunta; cap-07 cierra en dato).
+Imagen: de noche, frente a la ladera, una lancha con las luces apagadas, adivinada por un motor chico y un reflejo; Tomás apaga la luz de la cocina para que no lo vean mirar (cap-05 cerró en revelación; cap-07 cierra en peligro).
 
 ## Necesidades de investigación
 1. **El Cruce un domingo de mayo:** qué abre, si una panadería tendría la tele prendida, cómo baja al pueblo un hombre de ochenta y nueve años que vive sobre el Brazo (vecino, colectivo, remís).

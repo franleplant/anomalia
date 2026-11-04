@@ -52,7 +52,7 @@ Pedro Freire, 65 años; 2026. Percepción de oficial (`personajes.md`): rumbos, 
 6. **La caja.** Arriba del ropero de los abuelos, una caja de lata de galletitas. Adentro: papeles de servicio atados con piolín y un manual entre ellos, que Pedro no desata (P-063, vis. 1); la foto de Amparo a los veinte en el muelle (P-116); un pañuelo de hombre anudado por las puntas; y, doblado en cuatro, un papel de libreta escrito a lápiz.
 7. **El recibo.** Pedro lo desdobla. **Es la única transcripción del recibo en el libro** (P-003), con el encabezado y la fecha que fija `dossiers/cap-00.md`, Respuesta 10 (fechado en «San Antonio Este», no en la caleta): «Recibí del suboficial navegante del submarino alemán, cuyo número no consta, un (1) cuaderno de navegación en idioma alemán, para su destrucción.» La firma, «A. Zubiría, C.C.»; abajo, como testigo, la firma de su padre, torcida hacia el renglón de abajo, con la jota cayéndose, y la aclaración en letra de otro, «Mro. Javier Freire» (O-14: la firma se describe con el detalle que la va a identificar después). Se lee en fragmentos, cortado por Malena, que se acerca por encima del hombro y lee el nombre antes que él: «Zubiría. Ese es mi Zubiría.» El lector reconoce la hoja que Javier firmó sin leer en el prólogo y lee por primera vez qué decía.
 8. **El papel en las manos.** Malena quiere fotografiarlo con la regla al costado. Pedro le saca el papel de las manos, lo dobla. Recuerdo de una línea: su padre, en esa misma casa, sacándole a él de chico un papel doblado en cuatro de las manos (P-012). «¿Qué hizo el abuelo?» «Cumplió.» «Eso dicen todos los de la Base.» Ella se va con el termo; desde la puerta: «Pedro.» (le dice Pedro cuando está enojada). P-144.
-9. **La astilla.** Solo, al anochecer, con la persiana que golpea. Desata el pañuelo: una astilla gris oscura, mate, del largo de un dedo; tibia, en una casa donde el aire está a doce grados (P-011: el lector reconoce el peso del bolsillo de Javier y ve por primera vez qué era). La levanta con la mano desnuda y la mira, queriendo saber qué es. El reloj de la cocina, el de Amparo, saltó un minuto contra el suyo; Pedro se busca el pulso con dos dedos en el cuello y se lo achaca al corazón (PF-07, P-115; el pulso, una vez en la Parte, y acá decide algo: no llama al médico). La vuelve a envolver.
+9. **La astilla.** Solo, al anochecer, con la persiana que golpea. Desata el pañuelo: una astilla gris oscura, mate, del largo de un dedo; tibia, en una casa donde el aire está a doce grados (P-011: el lector reconoce el peso del bolsillo de Javier y ve por primera vez qué era). La levanta con la mano desnuda y la mira, queriendo saber qué es. El reloj de la cocina, el de Amparo, saltó un minuto contra el suyo; Pedro se sienta, espera que el pecho le diga algo, y se lo achaca al corazón (PF-07, P-115; sin tomarse el pulso: el pulso queda para la escalera de cap-04). La vuelve a envolver.
 10. **La pregunta.** Llama a Malena. «¿De dónde sacaste el nombre?» «¿Ahora te interesa?» «Malena.» «De prensa del Centro.» Corta (P-084). Gancho.
 
 ## Emoción
@@ -79,7 +79,7 @@ Ninguna.
 - **P-007** «Ana Levín, Breslau».
 - **P-011** La astilla, tibia.
 - **P-039** (siembra tenue) La guardia de cuatro.
-- **P-040** El corazón de Pedro (el pulso, una vez).
+- **P-040** El corazón de Pedro (el pecho que espera, sin pulso: el pulso va en cap-04).
 - **P-041** Los domingos de Pedro con Javier (acá es sábado: la excepción por la administración).
 - **P-050** Malena y Pedro.
 - **P-056** El cuaderno de Rosa.
