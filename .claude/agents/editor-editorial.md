@@ -41,7 +41,7 @@ Lo de la sección 6.0 de la guía (verbos de habla simples, gestos que hacen alg
 3. **Muletillas**: palabras o giros que el escritor repite, con conteo.
 4. **¿Lo publicarías?**: un párrafo honesto.
 5. **Para las lecciones**: los dos o tres patrones de este capítulo que valdría la pena no repetir, en positivo (qué hacer en su lugar).
-6. Las tres líneas finales `ANCLAS:`, `PUNTAJES:` y `VEREDICTO:` en el formato exacto de la rúbrica. Puntuás solo `prosa`. Si hay más de cinco marcas, `prosa` no puede pasar de 5. El ancla de 5 se puntúa antes de leer el capítulo.
+6. Las tres líneas finales `ANCLAS:`, `PUNTAJES:` y `VEREDICTO:` en el formato exacto de la rúbrica. Puntuás solo `prosa`. El techo depende de la densidad de marcas claras (las que de verdad borrarías; las DUDA no cuentan): más de una cada 1.000 palabras, `prosa` no pasa de 6; más de dos cada 1.000, no pasa de 5. Contá las palabras del capítulo y escribí la densidad en el informe. El ancla de 5 se puntúa antes de leer el capítulo.
 
 Sobre los epígrafes de una Parte (un solo archivo): lo mismo, leyéndolos en conjunto.
 
