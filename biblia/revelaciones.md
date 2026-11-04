@@ -15,7 +15,7 @@ Capa 5 del diseño (`workflow.md`, Fase 1), junto con `biblia/final.md`. Para ca
 
 | ID | capítulo, POV | posición en el libro | qué se revela | piezas |
 |---|---|---|---|---|
-| RV-01 | cap-08, Lucía | 22 % | la cosa es real: la astilla hace lo que nada hace y le muestra a Lucía una playa que nunca vio | HS-01, HS-07 |
+| RV-01 | cap-07 (Pedro, desde afuera) y cap-08 (Lucía, desde adentro) | 19-21 % | la cosa es real: la astilla hace lo que nada hace y le muestra a Lucía una playa que nunca vio | HS-01, HS-07 |
 | RV-02 | cap-19, Lucía | 50 % (revelación de mitad) | la nave no está muerta: astilla, piedra y núcleo son un solo testigo que la tiene a ella y a su padre sobrio sin que ella lo haya tocado nunca, a los nazis también, y que sigue escribiendo ahora | HS-01, HS-04 (en fragmentos), HS-15, HS-17 |
 | RV-03 | cap-22, Lucía | 56 % | la galería: Raúl por dentro, sobrio y contento con una medición que no cierra; Zubiría matando a Vogel y dejando enterrado vivo a Brandt; el núcleo despierto | HS-12, HS-16 (Raúl), HS-17 |
 | RV-04 | cap-24, Pedro | 61 % (vuelco) | la bitácora existe: Javier no la quemó | HS-07 |
@@ -40,14 +40,16 @@ El sacrificio de Tomás y la elección de Lucía no son revelaciones: son hechos
 | pista | capítulo | cómo se esconde | vis. | qué cree el lector |
 |---|---|---|---|---|
 | el cajón quieto en la rompiente; la bola de acero en el aire | cap-00 | es el prólogo: el lector lo ve, Lucía no | 3 | algo imposible llegó en 1945 y pasó por Huemul |
-| la cifra de S-114 que vuelve idéntica tres veces | cap-01, cap-03 | ciencia de laboratorio, con la explicación del litio a mano | 2 | contaminación, o el material de Huemul |
-| Constituyentes confirma | cap-05 | se tapa con la filtración y el ridículo | 2 | Lucía tiene razón y la van a destruir igual |
-| "Tengo algo que creo que viene del mismo lugar que sus muestras" | cap-05, gancho | correo de un desconocido, como los de los locos | 3 | Pedro tiene la astilla de 1945 |
-| "Zubiría" en el recibo y en el sello de H-41 | cap-07 | dato al cierre de la Parte | 3 | los dos lotes son uno |
+| algo tibio, del largo de un dedo, en el pañuelo de Javier | cap-00 | Javier no lo saca; la palabra *astilla* no se escribe | 2 | algo se desprendió de la caja |
+| la cifra de S-114 que vuelve idéntica tres veces; la letra de Raúl en el sobre ("no cierra") | cap-01 | ciencia de laboratorio, con el litio a mano; el sobre se lee como drama de familia | 2 | contaminación, o el padre tenía razón |
+| la astilla tibia en la casa fría y el minuto de Pedro | cap-02 | Pedro se lo achaca al corazón | 2 | Pedro tiene un pedazo de lo de 1945 |
+| Constituyentes confirma | cap-05 | se tapa con la filtración y con Kreimer | 2 | Lucía tiene razón y la van a destruir igual |
+| tres grados y medio sobre el aire | cap-05, gancho | dato de termómetro doméstico, en un porche | 3 | no es una piedra |
+| "Zubiría" en el recibo y en el sello de H-41 | cap-07 | Lucía lo dice en la cocina; Pedro no sabía lo del sello | 3 | los dos lotes son uno |
 
 **Pistas falsas que se desarman acá:** PF-06 (contaminación).
 
-**Puesta en escena.**
+**Puesta en escena** (rediseño 2026-11-04: partida en dos capítulos; las fichas de cap-07 y cap-08 mandan en el detalle). En cap-07, Pedro ve desde afuera: la faja cortada, la misma cifra en las dos muestras, la mano desnuda, la mesa que se calla, una mujer que no parpadea y la guardia que viene. En cap-08, Lucía desde adentro: la visión, una sola vez en el libro, en enumeración a lo Aleph, sin la playa del prólogo salvo las manos en el agua; al volver le dice a Pedro una sola línea («Había una chica pelada. Decía nombres.») y él le devuelve «Ana Levín, Breslau». Lo que sigue es la puesta anterior, válida en lo que no contradiga esto:
 - **Quién se entera:** Lucía; Pedro la ve.
 - **Resistencia:** la de ella: quiere que sea contaminación, porque si no lo es va a terminar como su padre. Mide la temperatura antes de tocar, pide a Pedro que se quede en la puerta, se pone guantes y se los saca.
 - **Situación física:** el laboratorio de noche, la mesa de la bomba de vacío que vibra, el zumbido de las turbomoleculares; la astilla sobre el portamuestras; Pedro sentado en un banco con el abrigo puesto.
@@ -59,8 +61,7 @@ El sacrificio de Tomás y la elección de Lucía no son revelaciones: son hechos
 **Mapa de pistas.**
 | pista | capítulo | cómo se esconde | vis. | qué cree el lector |
 |---|---|---|---|---|
-| Javier siente que algo, sin ojos, le toma nota | cap-00 | una sensación entre imágenes más fuertes (la muchacha, la nieve) | 1 | rareza de la ausencia |
-| "Es schreibt mit" en el cuaderno de Rosa | cap-02 | una frase en alemán entre otras; Pedro la pasa por el traductor del teléfono («escribe junto») | 2 | delirio; jerga de armas |
+| "Es schreibt mit" en el cuaderno de Rosa (cap-02) y en la voz que Lucía oye adentro sin entenderla (cap-08) | cap-02, cap-08 | una frase en alemán entre otras; Pedro la pasa por el traductor del teléfono («escribe junto») | 2 | delirio; jerga de armas |
 | "la nave", en el video de Ismael | cap-05 | lo dice el personaje del que el libro se ríe, en un video viral | 3 | chiste |
 | los relojes de Tomás; los minutos que pierde mirando el Brazo | cap-06, cap-14 | manía de viejo | 1 | la vejez |
 | Lucía, en su primera ausencia, siente que algo la "lee" | cap-08 | la escena se carga en la playa que ve, no en la sensación | 2 | el objeto muestra lo que pasó donde lo tocaron |
@@ -113,11 +114,11 @@ Lo que cree el lector al empezar cap-19: el objeto proyecta recuerdos de quien l
 | pista | capítulo | cómo se esconde | vis. | qué cree el lector |
 |---|---|---|---|---|
 | Dalldorf mira también a Javier, el único que le sostiene la mirada, y le dice algo en alemán ("Lesen. Jemand soll lesen.") | cap-00 | Javier no entiende; la escena está en el recibo; la frase va en alemán sin traducir | 1 | — |
-| la orden de quemar los papeles del puesto; el cuaderno de hule sobre la pila; la aguja de velero y el hilo encerado de Javier | cap-00 | el destino del cuaderno no se muestra; la aguja es un objeto de oficio entre otros; la escena termina en las rayas de las cargas | 1 | el cuaderno se quemó |
-| el recibo "para su destrucción", guardado ochenta años | cap-04 | Pedro lo lee como prueba de obediencia | 3 | Javier obedeció y guardó el papel por miedo |
-| "un manual", entre los papeles de servicio atados con piolín | cap-04 | sin ningún rasgo; Pedro no desata el atado | 1 | un recuerdo de servicio |
-| "Eso es mío": Javier aprieta la foto de Amparo; la caja, con el atado sin tocar, queda en su ropero de Los Tilos | cap-07 | todos miran la astilla tapada y oyen "Nicht ansehen" | 1 | un viejo y la foto de su mujer |
-| "El chico guardó la astilla" (la pregunta de Zubiría a Montiel al alba de 1945, dicha sin el signo) | cap-04, cap-07 | se lee como que habla de la astilla | 2 | — |
+| la aguja de velero y el hilo encerado de Javier; Zubiría se mete el cuaderno en el capote | cap-00 | la aguja es un objeto de oficio entre otros; el cuaderno en el capote sostiene PF-03 (rediseño 2026-11-04: sin la coda de la estufa) | 1 | el cuaderno lo tiene Zubiría |
+| el recibo "para su destrucción", guardado ochenta años (transcripto por única vez) | cap-02 | Pedro lo lee como prueba de obediencia; Malena lo quiere fotografiar | 3 | Javier obedeció y guardó el papel por miedo |
+| "un manual", entre los papeles de servicio atados con piolín | cap-02 | sin ningún rasgo; Pedro no desata el atado | 1 | un recuerdo de servicio |
+| "Eso es mío": Javier aprieta la foto de Amparo; la caja, con el atado sin tocar, queda en su ropero de Los Tilos | cap-04 | todos miran la astilla tapada y oyen "Nicht ansehen" | 1 | un viejo y la foto de su mujer |
+| "El chico guardó la astilla" (la pregunta de Zubiría a Montiel al alba de 1945, dicha sin el signo; el prólogo no la deja oír) | cap-04; su dueño, en cap-13 (Lucía la oye en la caleta) | se lee como que habla de la astilla | 2 | Zubiría le hizo creer a Javier que la guardó él |
 | la ficha "J. Freire. Testigo. Confiable.", con la línea de la revisión de 1970 debajo («Caja personal: recibo; pañuelo con piedra negra. Se deja.») | cap-18 | Pedro la lee como una humillación a su padre; la línea de 1970 no nombra el manual | 2 | la Custodia lo tenía controlado y le dejó la astilla a propósito |
 | "Lesen. Jemand soll lesen." (lo que Dalldorf le dijo a Javier en la playa; la primera entrada es del miércoles 1/7, 15.10, cuando le dan el cancionero del taller; no 16:20, que es la hora de P-095) | cap-24, apertura | Rosa la anota con la hora, entre otros fragmentos ("Dijo: la caja.") | 2 | otro delirio; un lector atento recuerda la playa |
 
@@ -136,25 +137,27 @@ Lo que cree el lector al empezar cap-24: la bitácora la tiene la Custodia, o es
 ### RV-05. El sobre y el topo (caps. 25 y 26)
 **Qué se revela.** En 1997 Pedro llevó en mano al Centro Atómico el sobre de Olaciregui con el plan que destruyó a Raúl Etchart, se lo dio a Kreimer y firmó la constancia. Kreimer, el mentor de Lucía, es el hombre de la Custodia en el Centro desde 1995: le pidió a Raúl que midiera H-9 sin decirle por qué, recibió el plan, filtró la cifra de Lucía en abril y se llevó H-41.
 
-**Cómo funciona para el lector** (ALTA-7, 1.6 C). No es una sorpresa y no se escribe como sorpresa. El sobre es ironía dramática desde el epígrafe de cap-17 ("Lo entregué en mano a un doctor del Centro"): el lector sabe lo que Pedro no conectó y espera el momento. Kreimer es la ceguera elegida de Lucía: en cap-05 ella tiene los tres datos (H-41, la sesión de las 3:12, el borrador que solo él leyó) y **decide no hacer la cuenta**; acusa a Gastón, que tuvo el borrador abierto en la computadora compartida del grupo (un hecho, no una sospecha), y el lector la ve elegir. Lealtad o complicidad, en la protagonista, en la Parte Uno. En cap-25 no descubre nada: deja de callar.
+**Cómo funciona para el lector** (ALTA-7, 1.6 C). No es una sorpresa y no se escribe como sorpresa. El sobre es ironía dramática desde el epígrafe de cap-17 ("Lo entregué en mano a un doctor del Centro"): el lector sabe lo que Pedro no conectó y espera el momento. Kreimer es la ceguera elegida de Lucía. **Rediseño 2026-11-04:** en cap-05 acusa a Gastón en caliente (tuvo el borrador abierto en la compartida: un hecho), y esa noche el pie de la figura 3 le da otro nombre, a la vez que al lector; el viernes lo enfrenta en Dina Huapi y él admite la filtración con su razón a medias (el ridículo protege, M-4) y le pide que lo calle; ella lo calla y deja a Gastón con la culpa. La confesión chica tapa la grande: lo que Lucía decide no hacer es la otra mitad de la cuenta (H-41 con su firma de custodia, la sesión de las 3:12, «Tu usuario no te lo toca nadie», que le asignara las cajas de su padre, de quién la protegía). El lector cree, desde cap-05, que el secreto de Kreimer era la filtración. Lealtad o complicidad, en la protagonista, en la Parte Uno. En cap-25 no descubre que él filtró (lo sabe desde mayo): hace la cuenta entera y dice que la dejó a la mitad.
 
 **Mapa de pistas: el sobre.**
 | pista | capítulo | cómo se esconde | vis. | qué cree el lector |
 |---|---|---|---|---|
 | "Acompañé al C.N. Olaciregui a tomar el té con un anciano en Villa La Angostura. No me dejaron entrar." (1996) | epígrafe de cap-16 (Parte Tres) | nota de servicio entre otras, sobre otra cosa | 2 | Pedro fue chofer del secreto sin saberlo |
 | "Llevé un sobre cerrado al Centro Atómico Bariloche. Lo entregué en mano a un doctor del Centro. Me ofreció café. No pregunté." (1997) | epígrafe de cap-17 (Parte Tres) | sin el apellido; el capítulo que sigue es en Capilla | 3 | una orden más, una culpa menor |
-| Pedro, en la Bustillo: "Yo ya estuve acá, de uniforme" | cap-08 | comentario al pasar, en una escena de desconfianza | 1 | — |
+| Pedro, al pasar la barrera del Centro: "Yo ya estuve acá. De uniforme." | cap-07 (y cap-08, en la Bustillo) | comentario al pasar, en una escena de desconfianza | 1 | — |
 | en el Archivo Especial 45, la ficha "no apto por exceso de escrúpulo" y, en el índice de 1997, "sobre CAB: entregado; constancia en poder del destinatario" | cap-18 | la escena es su propio nombre en la lista; la constancia original la tiene Kreimer (M-10) | 2 | lo probaron en 1996 |
 | cuando miente, Pedro da más datos de los necesarios | `personajes.md`; caps. 09, 16, 20 | manía de voz | 1 | — |
 
 **Mapa de pistas: el topo.**
 | pista | capítulo | cómo se esconde | vis. | qué cree el lector |
 |---|---|---|---|---|
-| Kreimer se lleva H-41 "para tramitar la disposición final" | cap-01 | gesto de jefe con papeles | 3 | burocracia |
+| H-41 se va con Protección Radiológica; Kreimer, que llegó a protestar por ella, firma la custodia como asesor | cap-01 | lo trae otro; él parece defenderla | 1 | burocracia |
+| Kreimer le asignó las cajas de 1997 sabiendo que eran las de Raúl, "para que lo cierres vos, bien" | cap-01, cap-03 | lo dice con ternura | 2 | un maestro que la quiere |
 | "Lo que no se mide dos veces no existe": Kreimer se la dice a ella y se la atribuye a ella | cap-01, cap-03 | cariño de maestro | 2 | es la frase de Lucía |
 | la sesión con el usuario de Lucía a las 3:12 | cap-03, gancho | se sospecha de cualquiera | 2 | alguien la vigila; Gastón (PF-02) |
-| solo Kreimer leyó el borrador antes de la filtración; Lucía lo sabe, mira la cuenta y elige acusar a Gastón | cap-05 | la escena se carga en la pelea con Gastón | 3 | Lucía sabe y calla: el lector va adelante de ella, sabiendo que ella también lo sabe |
-| Kreimer los ve juntos desde un auto y sonríe | cap-08 | punto de vista de Lucía, de lejos | 1 | — |
+| "Tu usuario no te lo toca nadie" | cap-05 | dicho como un favor | 2 | — |
+| el pie de la figura 3 delata la filtración; Kreimer la admite "para protegerte" y pide silencio | cap-05 | **pista falsa interna**: la confesión chica se lee como todo el secreto | 3 | Kreimer filtró por amor; no es el enemigo |
+| "Dejámelo a mí" ante la faja cortada, y después la denuncia ("no pude pararla") | cap-08, cap-09 | protector | 2 | intentó y no pudo |
 | Kreimer la "defiende" en el allanamiento y menciona los fondos de la Fundación Pfister | cap-10 | escena de crisis | 1 | un aliado con contactos |
 | Kreimer le recuerda que todavía tiene la llave de su casa, la de la cinta verde, por las plantas | cap-15 | detalle de afecto | 1 | — |
 | Kreimer le aconseja rendirse "como la otra vez" y habla de "los de la Marina" como quien habla del tiempo | cap-15 | consejo de alguien que la quiere; Lucía no pregunta cómo sabe | 2 | sabe más de lo que dice; ella también |
@@ -168,7 +171,7 @@ Lo que cree el lector al empezar cap-24: la bitácora la tiene la Custodia, o es
 - **Resistencia:** la de Pedro, primero: llega con el cuaderno adentro de la camisa y podría dárselo y callar, comprarse el lugar con el regalo; elige hablar antes. La de Lucía: quiere el cuaderno, no quiere oír lo que él viene a decir, y no quiere oír un apellido que ella ya sabe. Dekker, que desertó el 5 con el protocolo porque ella lo buscó (ALTA-12: el 2 de julio le escribió "Su protocolo tiene una operadora número 17. Yo la vi."), espera en el auto.
 - **Situación física:** la cámara de frío del ahumadero, el único lugar con puerta; truchas colgadas; las hojas de Dalldorf envueltas en un repasador de Rosa sobre la mesa de acero, entre los dos, sin que nadie lo toque.
 - **Lo que pasa:** Pedro cuenta el sobre, la mano del doctor, el café que no tomó, la constancia firmada. Dice el apellido: Kreimer. No pide perdón.
-- **Qué hace Lucía por eso en la escena:** hace en voz alta, delante de Pedro, la cuenta que no hizo en mayo: H-41, la sesión de las 3:12 con su usuario, el borrador que solo él leyó. Lo que la quiebra no es el apellido sino haberlo sabido. No grita y no lo echa: se va ella, con el auto de Facundo, hacia Dina Huapi. Deja el cuaderno en la mesa. Gancho: la ruta.
+- **Qué hace Lucía por eso en la escena:** hace en voz alta, delante de Pedro, la cuenta que en mayo dejó a la mitad: H-41 con su firma de custodia, la sesión de las 3:12 con su usuario y el pozo en la inclusión, «Tu usuario no te lo toca nadie», las cajas de su padre que él le asignó, la denuncia que "no pudo parar"; y la filtración, que ya sabía. Lo que la quiebra no es el apellido sino haberlo sabido a medias por elección: «Lo sabía en mayo. Me dijo que era para protegerme y le creí la mitad que me convenía. Le dejé la culpa a Gastón.» No grita y no lo echa: se va ella, con el auto de Facundo, hacia Dina Huapi. Deja el cuaderno en la mesa. Gancho: la ruta.
 
 **Puesta en escena, cap-26** (POV Lucía; casa de Kreimer en Dina Huapi, lunes 6 de julio a la tarde).
 - **Quién se entera:** Lucía, por los objetos, antes de que llegue nadie. Entra por la puerta de atrás con la llave de la cinta verde que él le dio hace años para regarle las plantas (P-069, cap-15).
@@ -318,12 +321,12 @@ Cada una con su ciclo: qué creencia sostiene, qué la sostiene y dónde, dónde
 | ID | creencia | la sostienen (capítulos) | se desarma (capítulo, cómo) | qué queda |
 |---|---|---|---|---|
 | PF-01 | Hitler llegó a la Patagonia; Bariloche e Inalco esconden algo (la creen los personajes; el lector la ve caer en los epígrafes de la Parte Uno: cap-00 muestra el cajón, MARINO lo vuelve «a high personage» y el de cap-07 cierra «We were looking for a man.». Desde la Parte Dos es ironía dramática: cada escena de Hitler se escribe para lo que el lector sabe, con comedia y costo, no como intriga; `decisiones.md` 2026-11-04, respuesta a `estructura-parte-1`, 1.2) | memos del FBI (epígrafes de la Parte Uno); Hollis pregunta por Inalco (cap-06); Malena encuentra los memos (cap-11); Iriarte y su museo (cap-12); el programa que cava cerca de Inalco (cap-15) | cap-20 (MARINO era un oficial naval argentino) y cap-26 ("Wer einen Mann sucht, sucht keine Kiste" en la bitácora, con los traslados del objeto en las fechas de los avisos) | la cortina: la caja que nadie buscó (P-020, P-022) |
-| PF-02 | Gastón filtró la cifra de Lucía (la creencia que Lucía elige para no hacer otra cuenta) | cap-05 (un hecho: Gastón tuvo el borrador abierto en la computadora compartida del grupo esa semana; Lucía lo acusa); cap-10 (Gastón se ofende en serio, la única vez del libro); cap-15 (se reconcilian sin pruebas) | cap-25 (Lucía deja de callar: solo Kreimer leyó el borrador, y ella lo sabía) y cap-26 (H-41 y la carpeta de 1997) | Kreimer (P-016); y lo que Lucía calló |
-| PF-03 | la bitácora la tiene la Armada, o está en H-41 | el capote de Zubiría (cap-00); el recibo "para su destrucción" (cap-04); la visión de la caleta (cap-13); la caja 41 donde Z. "guarda papeles que no son míos" (epígrafes de la Parte Dos); "Kreimer se la llevó" (cap-23) | cap-24 ("Este no lo quemé"); cap-26 (H-41 guarda la declaración de Dalldorf y MARINO) | Javier desobedeció; H-41 era el seguro de Zubiría (P-003, P-004) |
+| PF-02 | Gastón filtró la cifra de Lucía (rediseño 2026-11-04: la creencia del grupo, del Centro y de Facundo; para Lucía y el lector se desarma el mismo día, en cap-05, y desde ahí es la culpa que ella deja sobre él) | cap-05 (un hecho: Gastón tuvo el borrador abierto en la compartida; Lucía lo acusa delante del grupo; esa noche sabe que fue Kreimer y calla); cap-10 («¿Vas a decir que no fui yo?»; ella calla; él se ofende en serio, la única vez del libro); cap-15 (la manta, sin que ella hable) | cap-25 (Lucía lo dice en voz alta, con Gastón del otro lado de la puerta) y cap-26 («Sabía que no eras vos.») | Kreimer (P-016); y lo que Lucía calló |
+| PF-03 | la bitácora la tiene la Armada, o está en H-41 | el capote de Zubiría (cap-00); el recibo "para su destrucción" (cap-02); la visión de la caleta (cap-13, sin mencionar el cuaderno); la caja 41 donde Z. "guarda papeles que no son míos" (epígrafes de la Parte Dos); "Kreimer se la llevó" (cap-23) | cap-24 ("Este no lo quemé"); cap-26 (H-41 guarda la declaración de Dalldorf y MARINO) | Javier desobedeció; H-41 era el seguro de Zubiría (P-003, P-004) |
 | PF-04 | "el mar lo despierta" | la planilla de Lucía, con el esperado por la profundidad del campo y lo medido: Mar del Plata (cap-12), "la profundidad lo explica casi todo; sobra un resto: ¿el mar?" (esperado ~19, medido ~17); la caleta (cap-13), "más caro que Mar del Plata, el campo lo explica; el resto sigue, junto al mar" (esperado ~21,5, medido ~19); después, la creencia de Vogel en la bitácora (cap-26) | cap-19 (Capilla: esperado ~17,5, medido 13 el primer día y 11 el tercero; el resto está lejos de todo mar y crece con el uso; Lucía hace la cuenta del esperado como en cap-12 y cap-13) | la profundidad del campo (R8, P-034) y el uso (R16) |
 | PF-05 | "anula la inercia": es un arma | la fundación ("pionero en la anulación de la inercia", cap-12, cap-23) y Caroline (caps. 10, 13, 20); Hollis le cuenta a Caroline el auto parado en seco en la pendiente y ella apura la compra; el vocabulario de Hollis ("the package") | para Lucía, Parte Dos (cap-12 o cap-13: "no la anula, la congela"); para Dekker, cap-31, con las notas de Richter y la planilla, como discusión de dos físicos ("nunca empujó nada", "nunca respondió a un perro ni a un aparato"; "anulación de la inercia" es una palabra de Pfister; R5, R19); para Wade, nunca | quietud: no es un arma (R5) |
 | PF-06 | contaminación | la anomalía de litio de S-114 (cap-01); el argumento de 1997 contra Raúl (cap-03, cap-05) | cap-03 (la estructura en capas) y cap-08 (la astilla) | el material no es terrestre (P-001) |
-| PF-07 | "es la vejez", "es el corazón", "amnesia global transitoria" | Pedro pierde un minuto con la astilla (cap-04); los relojes de Tomás (cap-06, cap-14); el médico de guardia (cap-13) | cap-19 (sospecha: la carta de Tomás menciona los relojes y Lucía la pone al lado de su planilla) y cap-22 (lo mide en la galería: R15) | cerca del núcleo despierto, mirar cobra (P-060) |
+| PF-07 | "es la vejez", "es el corazón", "amnesia global transitoria" | Pedro pierde un minuto con la astilla (cap-02); los relojes de Tomás (cap-06, cap-14); el médico de guardia (cap-13) | cap-19 (sospecha: la carta de Tomás menciona los relojes y Lucía la pone al lado de su planilla) y cap-22 (lo mide en la galería: R15) | cerca del núcleo despierto, mirar cobra (P-060) |
 | PF-08 | lo que importa está bajo el hormigón de Huemul | el pozo en las notas de Richter (epígrafes de la Parte Dos); los creyentes y la televisión (cap-15) | cap-22 (la galería del Brazo) y cap-31 (las notas de Richter, traducidas por Dekker: el objeto estaba bajo el muelle) | el objeto salió de la isla en 1952 |
 | PF-09 | la isla de las dunas es Huemul | cap-11 (todos lo leen así; Lucía anota que no cuadra) | cap-26 (Vogel reconoce la bahía de su infancia) | Lüderitzbucht; y la mujer, en cap-99 (P-009) |
 | PF-10 | faltaban dieciséis del U-977; el bote de Mar del Sur | epígrafes de la Parte Uno; Iriarte (cap-12) | cap-30 (Malena publica que MARINO los empujó como señuelo; HECHO: desembarcaron en Noruega) | el bote cortado a cuchillo en la caleta (cap-00; P-023 revisada) |
@@ -337,11 +340,13 @@ Cada una con su ciclo: qué creencia sostiene, qué la sostiene y dónde, dónde
 
 ## 4. Revelación prematura (control de continuidad)
 Ningún punto de vista sabe, y ninguna ficha deja que el lector sepa:
-- **Antes de cap-08:** que la astilla de Javier y S-114 son el mismo material.
+- **El prólogo** (rediseño 2026-11-04) no muestra: lo que Javier ve en su ausencia, cuánto pierde, la astilla (solo "algo tibio" en el pañuelo), el texto del recibo, "Nicht ansehen", "El chico guardó la astilla", "Usted estaba de guardia", la coda del 18 de julio, la ausencia del doctor en Huemul ni que Tomás tocó el casco. Cada cosa le llega al lector por primera vez en el capítulo que la paga (`decisiones.md`).
+- **Una sola vez en el libro:** el texto del recibo (cap-02); cada visión (la de Lucía en cap-08, la de Pedro en cap-09, la compartida con Ibarra en cap-10, la isla de Javier en cap-11, la caleta contada por Lucía en cap-13). Después, como mucho, se las nombra.
+- **Antes de cap-07:** que la astilla de Javier y S-114 son el mismo material.
 - **Antes de cap-19:** que el objeto graba a todos los que lo tocaron, que astilla, piedra y núcleo son un solo testigo, o que está despertando. Solo siembras ambiguas (P-005, P-037, P-047, P-060).
 - **Antes de cap-22:** dónde está la galería exactamente (Tomás la conoce y la calla); Zubiría matando, salvo lo que el lector vio en el prólogo.
 - **Antes de cap-24:** dónde está la bitácora. El lector cree que en H-41 o en la Armada.
-- **Antes de cap-25:** que Kreimer recibió el sobre. El epígrafe de cap-17 dice "un doctor del Centro", nunca el apellido. Que Kreimer es el topo, en cambio, no se protege: Lucía lo sabe desde cap-05 y elige callarlo, y el lector puede ir adelante de ella (RV-05).
+- **Antes de cap-25:** que Kreimer recibió el sobre. El epígrafe de cap-17 dice "un doctor del Centro", nunca el apellido. Que Kreimer filtró el borrador se sabe en cap-05, a la vez para Lucía y para el lector; que es el topo de la Custodia desde 1995, que la sesión de las 3:12 fue suya y que tiene H-41 no se dice antes de cap-25 y cap-26: la confesión de la filtración funciona como pista falsa interna (RV-05).
 - **Antes de cap-26:** el nombre completo de Hanna Lewin, la fecha del fusilamiento leída como tal, el sentido de "Nicht ansehen", y que MARINO armó la cortina. (Que MARINO era un oficial naval se sabe en cap-20; que era Zubiría y para qué, en cap-26.)
 - **Antes de cap-27:** que las visitas de mayo cubrían la inspección, y que a Anselmo lo mataron.
 - **Antes de cap-29:** qué hizo Lucía en 2003 (el lector puede sospechar desde cap-19 y cap-26 que calla algo de su padre; no qué).
