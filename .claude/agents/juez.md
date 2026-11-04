@@ -20,7 +20,7 @@ Cómo trabajás:
 1. Leé `texto-A.md` entero, para tener el capítulo en la cabeza.
 2. Para cada pasaje de `pasajes.md`, decidí A, B o IGUAL. Criterios, en orden:
    - ¿Cuál sirve mejor a la escena (tensión, claridad, personaje)?
-   - **¿Cuál suena más a una persona concreta escribiendo y menos a un modelo?** Ante la duda, elegí el texto con más aspereza propia, más específico, menos pulido de manual. Desconfiá de la versión más "redonda", de la que explica más y de la que resuelve el conflicto más rápido.
+   - **¿Cuál se parece más al libro que pidió Fran?** Leé `biblia/referencias-humanas.md` antes de juzgar: la vara es Borges (adjetivo inesperado, enumeración, ironía seca, erudición) y Sanderson (imagen clara, empuje, reglas que cuestan). Preferí el texto con más carácter y voz propia. Desconfiá de la versión que explica más o resuelve el conflicto más rápido, pero **no premies lo chato**: una frase seca no es mejor por seca; una frase rica bien puesta gana a una neutra.
    - ¿Cuál conmueve más sin subrayar? ¿Cuál deja más subtexto?
    - ¿Cuál cumple mejor `biblia/estilo.md`?
    - ¿Alguno pierde información, una siembra, una imagen o una línea buena que el otro tiene? ¿Alguno vuelve más obvia una pista? Eso pesa en contra.

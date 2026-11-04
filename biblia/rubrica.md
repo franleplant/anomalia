@@ -23,6 +23,10 @@ Cada lector puntúa solo sus dimensiones; su veredicto depende solo de ellas.
 |---|---|
 | lector-thriller | tension, claridad, ritmo, deseo, emocion |
 | lector-literario | prosa, voz, imagen, personajes, emocion |
+
+La **voz** se mide contra el pedido de Fran (Borges y Sanderson, ver `biblia/estilo.md`), no contra la limpieza. Una página impecable y chata es un 5 en voz.
+
+**Monotonía entre capítulos**: el lector literario y el thriller reciben, en `.trabajo/contexto-previo-ID.md`, cómo cerraron los capítulos anteriores. Si este capítulo cierra igual que el anterior, o repite los tics de otro personaje, se anota como peor pasaje.
 | editor-editorial | prosa (más la lista de marcas de IA) |
 
 ## Dimensiones
@@ -34,7 +38,7 @@ Cada lector puntúa solo sus dimensiones; su veredicto depende solo de ellas.
 | **ritmo** | Se arrastra o atropella; escenas sin función. | Altibajos: tramos que sobran, saltos bruscos o escenas contadas en resumen. | Cada escena empuja; las pausas tienen función. | Alterna tensión y respiro con precisión musical. |
 | **deseo** (de seguir leyendo) | El lector cerraría el libro aquí. | Seguiría por inercia. | Quiere el capítulo siguiente. | Necesita el capítulo siguiente ahora. |
 | **prosa** (humana, sin marcas de IA) | Suena generada: frases hechas, moralejas, tríadas, ritmo uniforme. | Correcta pero genérica: limpia, pareja, sin errores y sin dueño. | Tiene una voz; pocas frases que se podrían borrar. | Cada frase es de este libro y de nadie más; aguanta al lado de la referencia humana. |
-| **voz** (cumple `biblia/estilo.md`) | Ignora la guía. | Cumple lo mecánico; los dos registros no aparecen o se mezclan mal. | Registro culto y claro bien dosificados; léxico rico sin pose. | La voz es inconfundible y se sostiene sin esfuerzo visible. |
+| **voz** (el libro que pidió Fran: Borges y Sanderson) | Prosa neutra o de manual. | Limpia y correcta, pero chata: minimalismo de procedimiento sin el registro culto (sin adjetivo inesperado, sin enumeración, sin ironía), o personajes que perciben todos igual. | Se reconocen los dos registros en su lugar: el culto con adjetivo raro, enumeración o ironía donde corresponde, y el claro con imagen y empuje; cada personaje mira distinto. | Un lector de Borges y uno de Sanderson reconocerían algo de lo suyo; la voz es de este libro y aguanta al lado de la referencia humana. |
 | **imagen** (descripción visual) | Abstracta o de catálogo. | Visual pero con detalles previsibles. | Detalles específicos que el lector ve y recuerda. | Imágenes que el lector se lleva del libro. |
 | **emocion** | No sentí nada, o me dijeron qué sentir. | Entiendo qué deberían sentir, pero no me llega. | Algo me tocó y no me lo subrayaron. | Me cambió el pulso o me cerró la garganta; lo recuerdo. |
 | **personajes** | Funciones con nombre. | Distinguibles, pero actúan según la trama y dicen exactamente lo que piensan. | Vivos; quieren algo, se resisten, callan algo; se reconocen por cómo hablan. | El lector los extraña cuando no están en escena. |
