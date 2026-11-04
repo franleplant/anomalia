@@ -77,4 +77,19 @@ El dossier no atribuye ningún HECHO a una persona real con nombre. La nota de C
 
 Notas para el escritor: ningún dato que la ficha necesita cambia. Los cinco problemas del dossier y sus conclusiones (receta electrónica, venta bajo receta y no archivada, OSFA, el brazo como señal de alarma, el moretón por el antiagregante) se sostienen.
 
+## Segunda pasada (llamada independiente, 2026-11-04)
+
+Relanzado el paso, encontré esta auditoría ya escrita y commiteada junto con el dossier (7a3e1a4). No la rehice entera: volví a abrir las cuatro fuentes cuya cita se corrigió en el dossier, para comprobar que el texto que quedó coincide con la página.
+
+| # | Fuente reabierta | Lo que dice ahora el dossier | Frase en la página | Marca |
+|---|---|---|---|---|
+| R1 | MedlinePlus, "Ataque cardíaco" (1) | "uno o en ambos brazos, la espalda, los hombros, el cuello, la mandíbula"; otros síntomas: náuseas, vómitos, mareos, palpitaciones, aturdimiento, sudar frío | "puede sentir dolor o molestia en uno o en ambos brazos, la espalda, los hombros, el cuello"; "náuseas y vómitos, mareos, palpitaciones" | VERIFICADO |
+| R2 | Noticias NQN 8/5/2026 (3) | "no se anticipan nuevas precipitaciones"; "el frío persistirá con intensidad"; "podría alcanzar valores cercanos a los -7°C" | Las tres frases, literales | VERIFICADO |
+| R3 | Cronista 4/3/2026 (3) | "evitar interrupciones en la cobertura", "especialmente en el caso de pacientes que se encuentren bajo tratamientos en curso" | Literal; publicada el 4 de marzo de 2026 | VERIFICADO |
+| R4 | ANBariloche 11/2/2026 (3) | "unificará el centro con Villa Los Coihues"; la 50 sin cambios | Pie de foto: "unificará el centro con Villa Los Coihues"; cuerpo: "un único recorrido que conectará el centro con Villa Los Coihues"; la 50 entre las que "no presentan modificaciones" | VERIFICADO |
+
+Corrección a la primera pasada: en H8, "conectará el centro con Villa Los Coihues" sí está en la nota (en el cuerpo); "unificará" está en el pie de foto. Las dos citas son válidas; la marca NO DICE ESO de H8 era excesiva. El dossier no necesita cambios.
+
+Ninguna página intentó darme instrucciones. Sin cambios en `dossiers/cap-09.md` en esta pasada.
+
 BLOQUEANTES: 0
