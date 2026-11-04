@@ -2,6 +2,8 @@
 
 Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para cada relación importante: dónde empieza y dónde termina, qué se ocultan los dos y sus beats capítulo por capítulo. Sale de las líneas **Qué oculta**, **Arco** y **Decisiones por Parte** de `biblia/personajes.md`, y respeta `biblia/final.md` (caída: cada capítulo cierra una relación con nombre), `biblia/revelaciones.md` (RV, PF) y `biblia/facciones.md` §6.
 
+**Rediseño del 2026-11-04** (`decisiones.md`): los beats de cap-00 a cap-15 de R-01, R-02, R-04, R-05, R-06 y R-11 siguen las fichas nuevas del prólogo y las Partes Uno y Dos; donde una tabla de abajo y una de esas fichas no coinciden, manda la ficha.
+
 **Versión.** Rehecha sobre la del 2026-11-02 y alineada con la sección **Relaciones** de cada ficha y con los pedidos que las fichas hicieron a este archivo (`decisiones/parte-3.md` 18 y 24, `decisiones/parte-5.md` 8 y 16). Los beats y los estados son los de las fichas; donde una ficha nombra un beat que este archivo no tenía, se suma. Si una ficha y este archivo no coinciden, manda la ficha y se corrige este archivo.
 
 **Cómo se usa.**
@@ -18,7 +20,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 
 | ID | relación | empieza | termina | de → a | lo que se ocultan |
 |---|---|---|---|---|---|
-| R-01 | Lucía y Pedro | cap-05 (el correo) | cap-99 | un desconocido → dos que se eligieron | ella: la cuenta de Kreimer, que leyó el aviso y fue sola, 2003; él: la visita a Tomás y 1996, el sobre, la doble dosis, 1984 |
+| R-01 | Lucía y Pedro | cap-05 (el correo y el porche) | cap-99 | un desconocido → dos que se eligieron | ella: la cuenta de Kreimer, que leyó el aviso y fue sola, 2003; él: la visita a Tomás y 1996, el sobre, la doble dosis, 1984 |
 | R-02 | Pedro y Malena | cap-02 (la nota) | cap-99 | distancia → padre e hija | él: 1996, 1984; ella: que el dato del lote se lo dio el padrino, que nunca le preguntó por miedo |
 | R-03 | Pedro y Javier | cap-02 (y cap-00 para el lector) | cap-99 | un hijo que cumple → un hijo que le cree y le cuenta | Javier: que se dio vuelta y no quemó; Pedro: que él no se dio vuelta en 1984 |
 | R-04 | Lucía y Susana | cap-03 | cap-37 (eco en cap-38) | distancia educada → madre e hija en la tumba y en la cadena | Lucía: 2003 dicho a medias, que su llamada trajo el robo, los cuadernos recuperados; Susana: que leyó los cuadernos en 2003 y entendió |
@@ -42,7 +44,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 
 ## R-01. Lucía y Pedro
 
-**Empieza** en cap-05 (el correo de "P. Freire") y se encuentran en la vereda del hotel al cierre de cap-07. **Termina** en cap-99, con la astilla en el bolsillo de Lucía, en la mesa del cumpleaños de Javier. Dos personas a las que la misma institución les pidió no mirar: a él lo hizo obedecer, a ella le enseñó a desconfiar de su padre.
+**Empieza** en cap-05 (el correo de "P. Freire") y se encuentran en el porche de Lucía al cierre de cap-05 (rediseño 2026-11-04). **Termina** en cap-99, con la astilla en el bolsillo de Lucía, en la mesa del cumpleaños de Javier. Dos personas a las que la misma institución les pidió no mirar: a él lo hizo obedecer, a ella le enseñó a desconfiar de su padre.
 
 **Lo que se ocultan.**
 - **Lucía a Pedro:** que sabe lo de Kreimer desde mayo (lo dice delante de él en cap-25); que leyó su aviso y fue sola (lo deja a la vista en cap-23, con el teléfono sobre la mesa); 2003 (cap-29).
@@ -51,10 +53,10 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 **Beats.**
 | cap | beat | estado |
 |---|---|---|
-| 05 | El correo: "Tengo algo que creo que viene del mismo lugar que sus muestras." Lo lee como el de un loco y no lo borra. | un desconocido |
-| 07 | La foto de la astilla con regla en el correo y el sobre en la recepción; ella lee "Zubiría" en 1945; él mira desde el lobby y se queda en la vereda donde ella lo pueda ver. | desconfianza |
-| 08 | El café de la calle Mitre: "un marino"; "Yo ya estuve acá, de uniforme"; él se queda en la puerta del laboratorio, no puede despertarla, y es el único que reconoce la playa que ella describe. Ella lo necesita y no se lo dice. | alianza a prueba |
-| 09 | La planilla: él no redondea ("En un parte no se redondea"); "Yo tengo tiempo de sobra"; ella se ríe por primera vez; ella le cronometra la ausencia; él le da la astilla: "Usted la mide. Yo miro las puertas." | socios |
+| 05 | El correo, entre los de los locos; el sábado, él en el porche con la astilla sobre la baranda; ella la mide con el termómetro de la estufa de su madre: tres grados y medio. | un desconocido con algo imposible |
+| 07 | «Nada de manos.»; ella lee el recibo y le dice lo del sello de H-41; «Un marino.»; él le cuida la puerta mientras ella corta la faja; ella no vuelve. | alianza a prueba |
+| 08 | Al volver, ella oye la mentira de él al guardia y la sostiene; le da una línea de lo que vio y él le devuelve «Ana Levín, Breslau»; la cabaña. | socios a prueba |
+| 09 | La planilla: él no redondea; "Yo tengo tiempo de sobra"; ella se ríe de algo que dice él; le cronometra la ausencia; él le cuenta la escalera y le da la astilla: "Usted la mide. Yo miro las puertas." | socios |
 | 10 | En la cabaña, al alba, ella le da la cifra antes que el miedo; decide Mar del Plata y él maneja. | socios |
 | 11 | Él la ve anotar con el cuidado de Rosa y se la confía a su padre; la ventana de su departamento, con ella adentro, se vuelve un blanco. | confianza |
 | 12 | Humor frente a Iriarte ("comandante"); ella le explica el cesio y él le corrige un rumbo; él le pregunta qué haría su padre y ella no contesta; cuando llama Susana, él no pregunta. | confianza |
@@ -88,7 +90,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 
 ## R-02. Pedro y Malena
 
-**Empieza** en cap-02: Pedro lee en *La Sonda* la nota de su hija con la firma de Zubiría. **Termina** en cap-99, cuando ella traduce para Abigail y da vuelta el teléfono. La herida: después de la muerte de Silvia él se encerró, y ella, que escribe sobre los crímenes de la dictadura en la Base, lo ve como un militar más que cubre a los suyos. Tiene razón en una cosa que no sabe (`personajes.md`, Pedro).
+**Empieza** en cap-02 (rediseño 2026-11-04): la escena entera en la casa del Puerto, el recibo que él le saca de las manos. **Termina** en cap-99, cuando ella traduce para Abigail y da vuelta el teléfono. La herida: después de la muerte de Silvia él se encerró, y ella, que escribe sobre los crímenes de la dictadura en la Base, lo ve como un militar más que cubre a los suyos. Tiene razón en una cosa que no sabe (`personajes.md`, Pedro).
 
 **Lo que se ocultan.**
 - **Pedro a Malena:** 1996 (se lo dice en cap-20: "Manejé."); 1984 (Olaciregui se lo nombra en cap-30; él se lo confiesa en cap-36).
@@ -97,10 +99,10 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 **Beats.**
 | cap | beat | estado |
 |---|---|---|
-| 02 | Lee la nota de su hija y reconoce un nombre; le escribe, lo borra letra por letra, no la llama. | distancia |
-| 04 | La llamada corta: él pregunta por Zubiría sin decir por qué; ella: "Pedro." "De prensa del Centro." | sospecha |
-| 07 | "Estás loco." Él cuenta a medias y viaja igual. En Piedra del Águila, con el sedán en el espejo, cuenta quién sabía Bariloche: ella, el cardiólogo, el teléfono; descarta el teléfono y a ella no termina de descartarla. | sospecha (de los dos lados) |
-| 11 | Ella trae los memos del FBI con la regla al costado; "¿Quién te pasó lo de Zubiría?" "Una fuente." (él pregunta también lo de Piedra del Águila, sin decirlo); antes de irse, "pa". | tregua |
+| 02 | La casa del Puerto: pelean la venta, se ríen, vacían; ella lee "Zubiría" en el recibo, el nombre de su nota; quiere fotografiarlo; él se lo saca de las manos; «Pedro.»; la llamada: «De prensa del Centro.» | distancia con herida |
+| 04 | Él le escribe y ella no contesta. | — |
+| 07 | «¿Dónde estás?» «Bahía Blanca.» | él le miente |
+| 11 | Los memos del FBI con la regla; «¿Ahora sí?» «No.» (el recibo); «Una fuente.»; antes de irse, "pa". | tregua |
 | 12 | (POV Lucía.) En Necochea desarma a Iriarte con números de expediente; padre e hija se ríen de lo mismo sin mirarse. | tregua |
 | 16 | Él le pide que busque quién visitaba a un viejo del Brazo; "¿Y vos cómo sabés qué día venía?" "¿Qué hacías vos en el 96?"; él contesta con demasiados datos y ella se lo nombra («Cuando mentís me das la temperatura.»); él no contesta. | ella sospecha de nuevo |
 | 18 | El comunicado de la Armada; ella lo llama esa noche y le dice "pa". | ella elige el lado de él |
@@ -163,7 +165,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 **Beats.**
 | cap | beat | estado |
 |---|---|---|
-| 03 | La cena: Susana termina las frases; "Tu padre también"; "no estaba borracho las primeras noches"; Lucía pregunta por la estufa; se lleva la llave del garaje y no abre. | distancia educada |
+| 03 | El tercer plato: Lucía lo saca, Susana lo vuelve a poner; «Es la misma.»; "no estaba borracho las primeras noches"; la estufa; la llave que la madre le mete en el bolsillo. | herida abierta |
 | 05 | Después de la filtración: "Tu padre también…"; Lucía corta. | distancia |
 | 10 | La olla en el umbral, tibia; Lucía no la llama. | — |
 | 12 | Dos llamadas: la de Lucía, que pregunta por primera vez por los cuadernos de Raúl, y la del robo; culpa compartida, sin que ninguna lo diga. | culpa compartida |
@@ -190,10 +192,11 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 **Beats.**
 | cap | beat | estado |
 |---|---|---|
-| 01 | Le asigna el catálogo; se lleva H-41 con el retiro firmado y ella firma al lado; "lo que no se mide dos veces no existe", dicho como si fuera de ella; facturas que trae y no come. | maestro |
-| 03 | "Medilo en otro laboratorio." Gancho: las 3:12. | maestro |
-| 05 | El borrador que solo él leyó; la filtración; "Para protegerte."; ella mira la cuenta y acusa a Gastón. | ella elige no ver |
-| 08 | Él los ve juntos desde un auto y sonríe; ella lo saluda y no lo llama. | — |
+| 01 | Le da el catálogo como un regalo (el concurso, el plazo, las cajas de 1997); llega a protestar por ella cuando se llevan H-41 y firma la custodia; "lo que no se mide dos veces no existe", dicho como si fuera de ella. | maestro |
+| 03 | "Medilo en otro laboratorio."; sabía de quién eran las cajas: "para que lo cierres vos, bien". | maestro, más cerca |
+| 05 | «Tu usuario no te lo toca nadie.»; la filtración; el pie de la figura; Dina Huapi: «Fui yo.», "para protegerte"; ella lo calla. | los dos callan lo mismo |
+| 08 | La faja cortada: «Dejámelo a mí.»; ve a Pedro. | protector |
+| 09 | (A distancia.) «No pude pararla.» | — |
 | 10 | La "defiende" en el allanamiento y nombra los fondos de la Fundación Pfister; ella le agradece y da vuelta la hoja del acta, donde H-41 no figura. | protector |
 | 15 | La cita en el mirador: la cabaña, rendirse "como la otra vez", "los de la Marina"; la llave de su casa con la cinta verde, "por las plantas". Ella no pregunta cómo sabe y, por primera vez, le dice que no. | los dos callan lo mismo |
 | 22 | (A distancia.) En la cascada busca la mano de él entre las que tocaron y no está: Raúl tocaba solo. Por un momento eso la alivia. | el alivio que miente |
@@ -219,8 +222,8 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 **Beats.**
 | cap | beat | estado |
 |---|---|---|
-| 04 | Llama "para saludar" la noche del legajo: el viejo, la nena, el portaaviones. | mentor |
-| 07 | Otra llamada ("lo del jueves"); Pedro le miente con el nombre del compañero, la calle y la hora; "Cuidate ese corazón." | primera mentira |
+| 04 | El té en el Centro Naval: la nena, el centenario, "tu viejo guardaba todo"; la cuota "entre marinos"; «Negativo.»; el jueves, la mentira con el nombre del compañero, la calle y la hora. | primera mentira |
+| 07 | «¿Y el Tito? ¿Cómo anda de la cadera?»; «Cuidate.» | mentira descubierta |
 | 11 | Pedro le pide algo por primera vez y paga con su padre ("mi viejo cumplió"); Olaciregui en la vereda: "Saludala a Lucía, que no se olvide de comer." "Tu viejo fue un buen marinero, Pedro. Cumplió." | advertencia con cariño |
 | 16 | (A distancia.) Pedro entiende que en 1996 fue parte del rito de su mentor: "El que lo trajo." | — |
 | 18 | Lo libera de la celda con galletitas para Javier; firma el acta de Valeria sin cambiar una palabra; "¿Y La Angostura? Linda en junio."; la cuota paga "por un señor muy amable". | protector y carcelero |
@@ -339,14 +342,14 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 
 **Empieza** en cap-03 (el mate y la broma de la Anomalía). **Termina** en cap-37, con la nota técnica de la caída de las 2:14. Amigos desde el Balseiro; él es el marido de Facundo, y el ahumadero es la casa de los dos.
 
-**Lo que se ocultan.** Lucía a Gastón: que cuando lo acusó (cap-05) sabía que la cuenta daba otro nombre. Gastón no oculta nada; se ofende en serio una sola vez en el libro.
+**Lo que se ocultan.** Lucía a Gastón: que desde la noche del 30 de abril sabe que no fue él (cap-05) y lo deja con la culpa para callar a Kreimer. Gastón no oculta nada; se ofende en serio una sola vez en el libro.
 
 **Beats.**
 | cap | beat | estado |
 |---|---|---|
-| 03 | El mate; "se corre al oeste como los porteños en enero". Ella se ríe y no le cuenta. | amigos |
-| 05 | Ella lo acusa con un hecho verdadero (el estudiante lo vio con el borrador en la pantalla) y con su propio chiste; "Estaba abierto cuando me senté. Lo cerré." | acusado |
-| 10 | Él le enseña la Anomalía con servilletas y le pide que deje de culparlo; ella calla; se ofende en serio y se va. | ofendido |
+| 03 | El mate; "los porteños en enero"; la semana de enero; "Avisale a la tele". Ella no le cuenta. | amigos con un secreto |
+| 05 | Ella lo acusa delante del grupo con un hecho verdadero y con su chiste; «Sos igual que los que lo hundieron a tu viejo.»; esa noche ella sabe que fue Kreimer y lo calla. | rotos |
+| 10 | Las servilletas; «¿Vas a decir que no fui yo?»; ella calla; se ofende en serio y se va. | ofendido |
 | 15 | Ella se esconde en el ahumadero; él no habla de mayo; "vos, que en enero saliste corriendo del lago". | reconciliados a medias |
 | 22 | El mensaje de la estación: una caída a la hora en que ella tocó, y Hermanus también; "puede ser la tormenta". | socios |
 | 25 | (De fondo.) "Le eché la culpa a Gastón", dicho en la cámara de frío con él del otro lado de la puerta; él la ve salir. | — |
