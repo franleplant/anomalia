@@ -139,7 +139,7 @@ El lector ve, por el relato de Lucía, la noche de 1945 entera en el lugar donde
 - **La carta náutica de Pedro y la declinación** (`lugares.md` §9): el marino lee el lugar antes que el físico.
 - **La tos corta de Javier** (cap-09): vuelve, ahora dicha de frente, con una cara.
 - **Kreimer** (cap-10): en la foto, al lado de Caroline.
-- **Hollis** (cap-08, cap-12): en persona por primera vez en la Parte; sus manías (de culata, chicle de nicotina, "the package").
+- **Hollis** (cap-06, cap-08, cap-12): en persona por primera vez en la Parte; sus manías (de culata, chicle de nicotina, "the package"). En cap-06 el lector ya lo vio, sin nombre, mascar algo con los dientes de adelante en la panadería de El Cruce (la doble cabina gris de culata): el chicle se nombra acá por primera vez y el gesto tiene que ser el mismo, para que el lector que quiera ate al caballero de la panadería.
 
 ## Exposición
 - **NECESARIO 1:** Zubiría se guardó el cuaderno del alemán sin abrirlo. **Vía:** el relato de Lucía en fragmentos, con conflicto (Pedro le pregunta dos veces; ella no está segura de nada salvo de eso).

@@ -232,3 +232,22 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la carpeta sin nombre | la carpeta sin nombre | donde Lucía guarda el correo de Freire | cap-05 | «abajo de «Enviados»» |
 | Capilla del Monte | Capilla del Monte | | cap-05 | solo como destino de un paquete turístico en la casilla de Lucía |
 | Jacobacci, Maquinchao | Jacobacci; Maquinchao | | cap-05 | en el correo del señor de Rosario («la ruta 23, entre Jacobacci y Maquinchao») |
+| don Tomás | don Tomás | cómo lo llaman en el pueblo (la panadera) y el visitante | cap-06 | «don» en minúscula; Tomás no tiene edad dicha por el narrador (89; él puede decir «noventa») |
+| la Chola | la Chola | la gata vieja de Tomás | cap-06 | con artículo y mayúscula; Tomás le habla de usted («Fíjese», «Usted tampoco») |
+| El Cruce | El Cruce | el centro comercial de Villa La Angostura sobre la ruta | cap-06 | «El» en mayúscula: «En El Cruce» |
+| Inalco | Inalco | la casa de la leyenda de Hitler, en los folletos | cap-06 | en boca de Hollis: «Busco casas históricas. Inalco.»; la panadera: «¿La de Hitler?» |
+| el caballero | el caballero | Hollis en cap-06, visto por Tomás | cap-06 | Glenn Hollis sin nombre en página; «caballero» es como Tomás llama a cualquier hombre que no conoce; dice «*Okay*» en cursiva |
+| la panadera | la panadera | la que atiende la panadería de El Cruce | cap-06 | sin nombre; a Tomás le dice «don Tomás» y lo trata de usted |
+| el vecino | el vecino | vecino de Tomás con camioneta (estribo flojo) y bote, que lo baja al pueblo | cap-06 | sin nombre; vive siguiendo la huella; es el mismo que `el vecino del bote` de cap-14, cap-21, cap-23 y cap-30 |
+| el visitante | el visitante | el oficial que toma el té con Tomás cada primer domingo de mayo (Zubiría, su segundo, Olaciregui) | cap-06 | así lo nombra Tomás; plural "los visitantes" cuando piensa en los tres; nunca el nombre en cap-06 |
+| la loza buena | la loza buena | la loza de la guarda de espigas, para el visitante | cap-06 | quedan siete tazas y cuatro platos |
+| el guardaganado | el guardaganado | reja de caños sobre un pozo al pie de la loma; suena cuando cruza un auto | cap-06 | en una palabra |
+| la huella | la huella | el camino de tierra al pie de la loma de la casa de Tomás | cap-06 | distinta de «el camino de la costa» (a la izquierda de la ventana, entre los coihues) |
+| el camino de la costa | el camino de la costa | | cap-06 | se ve desde la ventana de la cocina hasta la curva |
+| coihue | coihue, coihues | árbol | cap-06 | sin tilde, con h |
+| el colectivo de Chile | el colectivo de Chile | el colectivo internacional que pasa por la ruta rumbo a la aduana | cap-06 | sin empresa en página; en boca de la panadera, «el colectivo de Chile» |
+| el ueste | el ueste | el viento del oeste, en boca o en pensamiento de Tomás | cap-06 | grafía chilota a propósito, solo en el punto de vista de Tomás; no corregir a "oeste" |
+| el muelle de tablas | el muelle de tablas | el muelle de la casa de Tomás | cap-06 | tablas sobre palos; después del incendio (cap-23) quedan los palos |
+| el reloj de Anselmo | el reloj de su padre, el de bolsillo | reloj de bolsillo de Anselmo Yáñez, en el cajón de arriba de la cómoda, entre los pañuelos | cap-06 | tapa de níquel pelada en el borde, tiento de cuero trenzado en lugar de cadena; el único reloj de la casa que Tomás no pone en hora (cap-21 lo pone en hora por primera vez en años) |
+| el bajo de los juncos | la punta del bajo de los juncos | punta del Brazo que dobla la lancha del visitante antes de verse desde la casa | cap-06 | minúsculas |
+| P. D. | P. D. | posdata de la carta de Tomás | cap-06 | con espacio entre las letras; la carta va en bloque citado, un párrafo por línea, fecha en cifras «3 de mayo de 2026.» |

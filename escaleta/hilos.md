@@ -134,7 +134,7 @@ De la persecución administrada (Partes Uno y Dos) al plan con fecha (Parte Cuat
 - **cap-02.** La nota de Malena con la firma "A. Zubiría" en la cadena de custodia (el dato vino de Olaciregui, fuera) (P-012).
 - **cap-04.** El legajo de Zubiría "no está disponible"; esa noche Olaciregui llama "para saludar".
 - **cap-06.** Una lancha con las luces apagadas en el Brazo.
-- **cap-07.** Un sedán gris sigue a Pedro desde Neuquén; Pedro anota la patente; otra llamada de Olaciregui (P-002).
+- **cap-07.** Un sedán blanco sigue a Pedro desde Neuquén; Pedro anota la patente; otra llamada de Olaciregui (P-002).
 - **cap-09.** El mismo sedán sale de la huella; la cabaña cerrada con dos vueltas y la planilla escuadrada; la astilla estaba en el bolsillo de Pedro (P-002).
 - **cap-10.** Allanamiento; suspensión; el hombre de guantes y la muñeca de Lucía; su terror (P-027).
 - **cap-11.** Olaciregui en la vereda: "Saludala a Lucía, que no se olvide de comer." "Tu viejo fue un buen marinero, Pedro. Cumplió."

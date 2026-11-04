@@ -11,7 +11,7 @@ Tomás Yáñez, 90 años; mayo y junio de 2026.
 ## Ubicación y fecha
 - **Escena 1.** La casa de alerce de Tomás, en el puesto de la vieja estancia Dörr, sobre la costa del Brazo Última Esperanza; sábado 30 de mayo, de la tarde a la noche.
 - **Escena 2.** La misma casa, la cocina con la ventana a la ladera; domingo 31, de las 16:00 a las 17:30. El sol se pone hacia las 18:20 (a confirmar en el dossier).
-- **Escena 3.** La misma ventana y el muelle de palos; lunes 1 de junio, a la mañana.
+- **Escena 3.** La misma ventana y el muelle de tablas; lunes 1 de junio, a la mañana.
 - **Escena 4.** La ruta 231, al final de la huella de ripio, en la parada del colectivo internacional hacia Bariloche; martes 2 de junio, a las 08:40 (todavía oscuro: el sol sale hacia las 09:05).
 - **Qué hace el lugar:** de encierro y de espejo (`lugares.md` §4 y §5). La casa mira a la ladera desde 1953; la ventana es el lugar del que Tomás no puede sacar los ojos y al que el visitante siempre le da la cara. En otoño el pueblo está vacío y la casa más.
 - **Paleta usada:** relojes que corrige cada noche; la loza buena; la estufa a leña; la Chola; el banco junto a la ventana; la ladera enfrente; el Brazo de noche sin luces. Coihues y ñires; una primera nevada en los cerros. No usar la ceniza de 2011 ni el pueblo de los folletos.
@@ -51,16 +51,16 @@ Tomás Yáñez, 90 años; mayo y junio de 2026.
 - **La decisión (gancho):** dársela. **Costo:** setenta y tres años. **Pregunta moral:** la primera vez que Tomás elige que alguien sepa.
 
 ## Beats
-1. **Escena 1.** El cajón de la cómoda entreabierto, el reloj de bolsillo de Anselmo sobre un papel doblado en dos, y la Chola dormida en el banco de la ventana. El vecino del bote sube por la huella: "mañana viene el caballero de mayo". Tomás saca la loza buena que había guardado el 3 de mayo, cuando no vino nadie, y la lava; le explica a la Chola, de usted, que mañana se porte.
+1. **Escena 1.** El cajón de la cómoda entreabierto, el reloj de bolsillo de Anselmo sobre un papel doblado en tres, entre los pañuelos, y la Chola dormida en el banco de la ventana. El vecino del bote (el mismo vecino de la camioneta de cap-06, que vive siguiendo la huella) sube por la huella: "mañana viene el caballero de mayo". Tomás saca la loza buena que había guardado el 3 de mayo, cuando no vino nadie, y la lava; le explica a la Chola, de usted, que mañana se porte.
 2. A la noche corrige los relojes, uno por uno: se atrasaron más que nunca. Piensa que es la muerte, que se acerca.
 3. En el borde del sueño, la voz de Brandt, de memoria, pidiéndole algo en alemán. Se levanta, saca de la cómoda, de debajo del reloj de su padre, la carta del 3 de mayo y la deja sobre la mesa, debajo del azucarero, sin sobre.
 4. **Escena 2.** Olaciregui, puntual, con un regalo chico; el guante que se saca y se vuelve a poner; pide té. Ibarra entra, de pie, de espaldas a la ventana, sin sacarse los guantes ni para la taza.
 5. Cada uno en su silla de siempre, sin que la página diga hacia dónde da cada una. Olaciregui, sentado delante del azucarero, con los ojos en la taza o en Tomás. Tomás ve desde su silla el borde del papel doblado debajo del azucarero. "¿Se acuerda de algo, don Tomás?"
 6. Las preguntas nuevas: quién vino, quién preguntó por el Brazo, por Inalco; si vino un marino retirado, un tal Freire, con la física del Centro. La carta a la física está a un palmo del que pregunta. La Chola en la falda. Olaciregui estira la mano hacia el azucarero; Tomás se adelanta, lo levanta, le pone una cucharada en la taza como un anfitrión y lo devuelve a su lugar, encima de la carta. "¿Y quién va a venir, fíjese, a ver a un viejo?"
 7. Abajo, el motor del bote del vecino, que vuelve al muelle y se apaga. Nadie lo comenta. Tomás le pasa la mano a la gata a contrapelo, y la gata se baja de la falda.
-8. Al irse, frente a la tele apagada, Olaciregui habla de lo que salió en ella (la física, los marcianos, el circo) y cierra: "Hice ruido.", como un comentario sobre la tele. Ibarra revisa dos veces que la tranquera quedó cerrada.
-9. **Escena 3.** Lunes: una lancha frente a la ladera, dos buzos, una cuerda con plomo. Tomás mira y pierde minutos: el sol se corrió en el agua. Se acuerda del chofer joven de 1996, que no bajó del auto.
-10. Relee la línea del 3 de mayo y la posdata; no las toca. Abajo de la línea, con la birome, agrega: «Venga sola.» Escribe el sobre: al frente, "A la física del Centro Atómico, la de la televisión. Bariloche."; atrás, con letra de imprenta, su nombre y su dirección.
+8. Al irse, frente a la tele apagada, Olaciregui habla de lo que salió en ella (la física, los marcianos, el circo) y cierra: "Hice ruido.", como un comentario sobre la tele (la tele chica del comedor, que Tomás casi no prende: `lugares.md` §5). Ibarra, el último en salir, prueba dos veces el picaporte de la puerta que Tomás ya cerró. Abajo, los caños del guardaganado suenan cuando pasa el auto.
+9. **Escena 3.** Lunes: una lancha frente a la ladera, dos buzos, una cuerda con plomo. Tomás mira y pierde minutos: el sol se corrió en el agua. Se acuerda del chofer joven de 1996, que no bajó del auto (como en cap-06: uniforme, la trompa hacia la casa, el motor en marcha, la mirada por el parabrisas cuando Tomás se asomó; nada más que eso, y ni "la única vez" ni que fuera el único que acompañó al visitante).
+10. Relee la línea del 3 de mayo y la posdata; no las toca. En el renglón libre entre la línea y la firma (la carta de cap-06: fecha en cifras arriba, sin saludo ni lugar, la línea, la firma con nombre y apellido, la P. D. abajo), con la birome, agrega: «Venga sola.» Vuelve a doblarla en tres. Escribe el sobre: al frente, "A la física del Centro Atómico, la de la televisión. Bariloche."; atrás, con letra de imprenta, su nombre y su dirección.
 11. **Escena 4.** Martes, todavía de noche: la huella con la linterna, la ruta 231, el colectivo internacional que para.
 12. El chofer: "¿Es de amor, don Tomás?" "Fíjese que algo así." Se la da. Gancho.
 
@@ -118,14 +118,14 @@ Nada de la historia secreta en página. El lector aprende que el visitante de ma
 ## Exposición
 - **NECESARIO 1:** el visitante busca a Lucía y a Pedro, y tiene miedo. **Vía:** conflicto (las preguntas nuevas, la mentira de Tomás) y una frase suelta ("Hice ruido").
 - **NECESARIO 2:** Tomás manda la carta del 3 de mayo con "Venga sola." agregado en otra tinta y su nombre en el sobre. **Vía:** objeto (la carta releída; la birome; el sobre con remitente).
-- **TEXTURA:** el colectivo internacional y su chofer; la tranquera que Ibarra revisa dos veces.
+- **TEXTURA:** el colectivo internacional y su chofer; el picaporte que Ibarra prueba dos veces (la misma firma que las dos vueltas de llave de cap-09); los caños del guardaganado.
 
 ## Reglas del objeto en juego
 - **R15** (se sigue mostrando sin entender, como en cap-06): mirar el Brazo con atención, a unos dos kilómetros del núcleo despierto, le cobra minutos a Tomás una vez en página, en la escena 3 (el sol en el agua). En la escena 1 solo se ven los relojes atrasados. No hay contacto, no hay efecto físico, no hay imágenes: la ausencia viene en blanco. Tomás cree que es la vejez.
 - Ningún otro uso del objeto. Los buzos no tocan nada en página.
 
 ## Apertura
-**En imagen quieta:** el cajón de la cómoda entreabierto, el reloj de bolsillo de Anselmo sobre un papel doblado en dos (la carta del 3 de mayo), y la Chola dormida en el banco de la ventana, con la ladera detrás. (Cap-13 abrió en documento; cap-06 abrió con las tazas de la loza buena, que aquí no abren: el detalle no se repite en la apertura del mismo lugar.) **Contrapunto del epígrafe:** en el epígrafe el hombre de la Marina guarda en una caja papeles que no son suyos; en el capítulo, Tomás deja a la vista, debajo del azucarero, el único papel que podría delatarlo, y el hombre de la Marina no lo mira.
+**En imagen quieta:** el cajón de la cómoda entreabierto, el reloj de bolsillo de Anselmo sobre un papel doblado en tres (la carta del 3 de mayo, como la dobló en cap-06), y la Chola dormida en el banco de la ventana, con la ladera detrás. (Cap-13 abrió en documento; cap-06 abrió con las tazas de la loza buena, que aquí no abren: el detalle no se repite en la apertura del mismo lugar.) **Contrapunto del epígrafe:** en el epígrafe el hombre de la Marina guarda en una caja papeles que no son suyos; en el capítulo, Tomás deja a la vista, debajo del azucarero, el único papel que podría delatarlo, y el hombre de la Marina no lo mira.
 
 ## Gancho final
 **Decisión.** Tomás le da la carta al chofer del colectivo internacional: «Sé dónde está lo que usted busca. Venga sola.» (Cap-13 cerró en revelación; cap-15 cierra en pregunta.)
