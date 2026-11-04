@@ -55,7 +55,7 @@ De Mar del Plata a Bariloche; domingo 3 a jueves 7 de mayo de 2026.
 ## Beats
 1. **El pañuelo.** En el deck de Los Tilos, Pedro desata el pañuelo sobre la tapa de la caja de lata. Rosa con el cuaderno abierto y la birome verde.
 2. **La mano.** Javier mira la astilla y no la toca: la tapa con la punta del pañuelo y apoya la mano abierta sobre la tela. "Nicht ansehen."
-3. **"El chico guardó la astilla."** Dicha a Pedro, mirándolo, con las mismas palabras de cap-04. Rosa anota las dos frases con la hora.
+3. **"El chico guardó la astilla."** Dicha a Pedro, mirándolo, con las mismas palabras de cap-04. Rosa anota las dos frases con la hora, con el esquema de cap-02 (fecha, hora con punto, «Dijo:»), y la alemana como le suena a ella, igual que «es shraib mit»: la grafía y la hora que fije la página de cap-07 son las que cap-11 copia letra por letra (deriva de cap-04 v5, A-4).
 4. **"Eso es mío."** Pedro quiere guardar la caja; Javier saca la foto de Amparo y la aprieta contra el pecho. "Déjesela, don Pedro." Rosa vuelve a poner la foto en la caja y la caja en el ropero de Javier. Pedro se lleva el recibo y la astilla.
 5. **"Estás loco."** Llama Malena: su nota en veinte portales; "¿Qué sabés vos, papá?". Pedro cuenta a medias.
 6. **Bahía Blanca.** Olaciregui llama ("lo del jueves"); el jueves, Pedro estaba frente a la tele cuando apareció ella. "El corazón." Le miente con el nombre del compañero, la calle, la hora. "Cuidate ese corazón."
@@ -108,6 +108,8 @@ El lector aprende que la física une sola el apellido del testigo con el del cor
 ## Recordatorios
 - **Rosa y el cuaderno** (último en cap-04 por teléfono): en escena, con la birome verde. Rosa está de turno ese domingo 3: el cuaderno sale de su cartera, en el perchero del office (cap-02; deriva de cap-02 v5, AJUSTA 7).
 - **Las manos de Javier** (cap-02, recuerdo de 1970): la uña del pulgar partida al medio. La mano que tapa la astilla y aprieta la foto no tiene otro rasgo que lo contradiga.
+- **Rosa, de día** (cap-04, deriva A-5): el lunes 27 pidió «Que los vea de día. De noche no.»; Pedro trae la caja el domingo 3 a la siesta, con Rosa de turno de día. Rosa tiene el teléfono de Pedro desde cap-04 y lo usó una vez; no hace falta explicarlo.
+- **Lo que Malena ya sabe** (cap-04, deriva A-1): desde el domingo 26, que su padre busca a «un Zubiría, capitán de corbeta, de Informaciones, que en 1945 habría estado en el sur», con la excusa del compañero de promoción y la publicación del centenario, que ella no creyó («Pedro.»). En la llamada del domingo 3 lo usa: si él vuelve a la excusa, ella se la nombra. Él le cuenta a medias lo que el domingo 26 le negó. Ella sigue sin decir de dónde sacó el remito más allá de «De Prensa del Centro» (P-084).
 - **La foto de Amparo** (cap-04): vuelve en las manos de Javier, "Eso es mío"; es lo que deja la caja en Los Tilos.
 - **Kreimer y H-41** (cap-01, hace seis capítulos para Lucía): se reactivan por el nombre del sello que Lucía lee en el recibo; la narración, que es de Pedro, solo ve la cara de ella.
 

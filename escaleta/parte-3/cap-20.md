@@ -106,6 +106,7 @@ Ninguna pieza de la historia secreta se revela entera; HS-08 y HS-09 asoman por 
 
 ## Recordatorios
 - **Malena** en persona por primera vez desde cap-12: su manía (la regla, "te estoy grabando, eh").
+- **Lo que Malena sabe desde abril** (cap-04, deriva A-1): el domingo 26 su padre le preguntó por «un Zubiría, capitán de corbeta, de Informaciones, que en 1945 habría estado en el sur», con la excusa del compañero de promoción, y ella le contestó «De Prensa del Centro». En la vereda del hotel (beat 4), cuando le dice que el dato del lote se lo pasó su padrino, los dos saben que esa mentira y la de él fueron el mismo día; ninguno lo dice. Malena no le contó a Olaciregui la pregunta de su padre (la Custodia lo supo por el pedido en la Base, cap-18): si la página lo toca, es en lo que ella calla.
 - **Caroline** (cap-19, POV Lucía): un acto (la cifra) y un rasgo (los guantes, el agua sin gas).
 - **Valeria** (cap-18): el teléfono boca abajo; pregunta por el procedimiento.
 - **Gastón** (fuera de escena desde cap-15 en esta Parte): un mensaje.
