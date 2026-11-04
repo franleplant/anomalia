@@ -109,7 +109,7 @@ Ninguna.
 - **PF-02** (Gastón filtró): se sostiene por omisión; la reconciliación es sin pruebas.
 - **PF-08** (lo que importa está en Huemul): la creencia la mueve: arma el viaje a la isla con la astilla y se le cierra; no contesta la carta porque no dice Huemul; se acuerda sola de la "piedra de Huemul" de Ismael (cap-05) cuando la isla se le cierra, y contesta a Nadia porque es la testigo de esa piedra. Las dos cartas de desconocidos que dejó de lado (la de Tomás, la de Nadia) se separan en una sola cosa: la de Nadia trae la piedra de Huemul. Eco del epígrafe (el pozo que todos miran).
 - **PF-07** (los relojes son la vejez), visibilidad 2: la posdata leída y apartada; la sospecha queda para cap-19.
-- **PF-01** (Hitler): el circo de cable; Lucía entiende que la leyenda hace que todos miren una casa (grieta, no desarme).
+- **PF-01** (Hitler): el circo de cable; Lucía entiende que la leyenda hace que todos miren una casa (grieta, no desarme). **Para el lector, PF-01 ya cayó** en los epígrafes de la Parte Uno («We were looking for a man.», cap-07): la escena se escribe para lo que el lector sabe, como ironía (comedia y costo para los personajes), no como intriga (`decisiones.md` 2026-11-04, respuesta a `estructura-parte-1`, 1.2).
 - **RV-02**, visibilidad 2: Julián describe los síntomas exactos de la planilla con otra pieza; "la piedra de Huemul".
 - **RV-09**, visibilidad 2: el epígrafe (la comisión, el pozo de hormigón) contra Kreimer que le pide que firme que fue un error suyo.
 

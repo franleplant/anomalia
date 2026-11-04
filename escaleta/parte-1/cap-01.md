@@ -82,6 +82,8 @@ No tiene.
 - **P-015** Kreimer es el topo: hace retirar H-41 con la orden ya firmada antes de que ella mida (beat 5).
 - **P-085** La lapicera que tiembla sobre el cuaderno por la vibración de las bombas, en la mesa del TOF-SIMS (beat 8). Pago en cap-08, cuando la mesa se calla.
 - **P-086** El pabellón viejo del lote Huemul, descrito bien en la escena 1 sin decir para qué va a servir. Pago en cap-35 (el núcleo va a ese pabellón) y cap-37 ("el pabellón de cap-01").
+- **P-135** Las cajas: «trescientas cuatro, según su cuenta del viernes; trescientas, según el remito» (escena 1, voz-ancla; ya en página). Pago en cap-10: el acta del allanamiento cuenta «trescientas tres» y no lista H-41 (`decisiones.md` 2026-11-04, respuesta a `estructura-parte-1`, BAJA-1).
+- **P-136** La carpeta celeste del técnico de Protección Radiológica (las cuatro de la tarde del martes: la cierra y la pone debajo de otra; ya en página). Se paga en el mismo capítulo, en la beta: a las cinco y cuarto, cuando dice «La copia queda en Protección. Va al legajo.», el técnico abre la carpeta celeste que tapó a las cuatro y que trajo con el carrito, y mete la copia firmada adelante de lo que ya tenía (el legajo del retiro estaba armado antes de que Lucía pidiera a alguien para abrir la caja). Una línea, sin comentario: el técnico sabía del retiro antes que ella (`facciones.md` §6.2). Sin pago en otra Parte.
 - **P-075** El manuscrito alemán del lote (las notas de Richter): el sobre de hojas en letra alemana antigua que el traductor no lee, fotografiado hoja por hoja con la regla y catalogado "autor no identificado" (beat 3). Progreso en los epígrafes de la Parte Dos; pago en cap-31 (Dekker lo lee; PF-08).
 
 ## Promesas que paga

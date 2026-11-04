@@ -99,12 +99,12 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 |---|---|---|
 | 02 | Lee la nota de su hija y reconoce un nombre; le escribe, lo borra letra por letra, no la llama. | distancia |
 | 04 | La llamada corta: él pregunta por Zubiría sin decir por qué; ella: "Pedro." "De prensa del Centro." | sospecha |
-| 07 | "Estás loco." Él cuenta a medias y viaja igual. | sospecha |
-| 11 | Ella trae los memos del FBI con la regla al costado; "¿Quién te pasó lo de Zubiría?" "Una fuente."; antes de irse, "pa". | tregua |
+| 07 | "Estás loco." Él cuenta a medias y viaja igual. En Piedra del Águila, con el sedán en el espejo, cuenta quién sabía Bariloche: ella, el cardiólogo, el teléfono; descarta el teléfono y a ella no termina de descartarla. | sospecha (de los dos lados) |
+| 11 | Ella trae los memos del FBI con la regla al costado; "¿Quién te pasó lo de Zubiría?" "Una fuente." (él pregunta también lo de Piedra del Águila, sin decirlo); antes de irse, "pa". | tregua |
 | 12 | (POV Lucía.) En Necochea desarma a Iriarte con números de expediente; padre e hija se ríen de lo mismo sin mirarse. | tregua |
 | 16 | Él le pide que busque quién visitaba a un viejo del Brazo; "¿Y vos cómo sabés qué día venía?" "¿Qué hacías vos en el 96?"; él contesta con demasiados datos y ella se lo nombra («Cuando mentís me das la temperatura.»); él no contesta. | ella sospecha de nuevo |
 | 18 | El comunicado de la Armada; ella lo llama esa noche y le dice "pa". | ella elige el lado de él |
-| 20 | MARINO; él le da las fotos del archivo y el 96 ("Manejé."); ella le dice de dónde vino el dato; comen de parados y ella le dice "pa" dos veces. | socios |
+| 20 | MARINO; él le da las fotos del archivo y el 96 ("Manejé."); ella le dice de dónde vino el dato (y con Valeria en el andén él entiende que el que lo delató en mayo fue su teléfono, no ella); comen de parados y ella le dice "pa" dos veces. | socios |
 | 23 | Lo ve tomar doble dosis y no dice nada. | — |
 | 27 | (POV Tomás.) Graba el testimonio; él la mira trabajar desde la puerta. | — |
 | 28 | Ella publica el testimonio; la Armada niega; la nota "explotó"; él no le pide que espere. | — |
