@@ -1,132 +1,122 @@
-# cap-01 — Lucía
+# cap-01 — El lote
 
-Base: `escaleta/plan-general.md` (§2, cap-01; §1, Parte Uno), `biblia/personajes.md` (Lucía, Kreimer, Raúl), `biblia/sistema.md` (§1 y R13), `biblia/revelaciones.md` (RV-01, RV-05, PF-06), `biblia/historia-secreta.md` (HS-10, HS-13, HS-17), `biblia/facciones.md` §6, `biblia/lugares.md` §1, `escaleta/hilos.md`, `escaleta/relaciones.md` (R-05, R-07) e `investigacion/fisica.md` (TOF-SIMS, Propuestas B y C). Decisiones propias en `decisiones/parte-1.md`. Epígrafe (va en `epigrafes/parte-1.md`, no acá): memo del FBI de agosto de 1945, primer aviso de MARINO sobre un "high personage" desembarcado en la costa sur y la Casa Inalco (P-020, P-022).
+**Rediseño del 2026-11-04** (`informes/evaluacion-parte-1.md`; `decisiones.md`). Reemplaza la ficha anterior; el capítulo se escribe de cero. Cambios: Kreimer deja de estar señalado (sin formulario con fecha de ayer, "querida" una vez como mucho, el retiro de H-41 lo trae Protección Radiológica y él llega detrás a protestar); el reloj de la disposición final se planta con fecha y con lo que Lucía quiere (el concurso); el miedo de Lucía entra en el cuerpo (la lapicera que tiembla y que ella cree su mano); la muestra que mide es la que midió su padre en 1997, y eso es el gancho; el corte de la sierra y los procedimientos van en una línea cada uno.
 
 ## Objetivo
-Lucía recibe el catálogo del lote Huemul, deja que su maestro se lleve sin abrir la única caja sellada por la Armada y encuentra en una inclusión de la muestra S-114 una estructura isotópica que sobrevive a la explicación de la contaminación. Al final del capítulo la cifra está en la pantalla por tercera vez, igual, y Lucía sabe que si la sostiene puede terminar como su padre.
+Lucía, que quiere cerrar limpio un catálogo para ganar un concurso, encuentra en una muestra del lote Huemul una cifra que ningún proceso natural produce, la repite tres veces y descubre que su padre, el "borracho del 97", midió esa misma piedra y escribió que no cerraba. El catálogo deja de ser un trámite: medir es repetirlo.
 
 ## POV
-Lucía Etchart, 45 años, física del Centro Atómico Bariloche (2026). Un solo punto de vista en todo el capítulo.
+Lucía Etchart, 45 años; 2026.
 
 ## Ubicación y fecha
-Centro Atómico Bariloche, avenida Bustillo, kilómetro 9,5; del lunes 13 al miércoles 15 de abril de 2026. Otoño: sol de 08:12 a 19:20 el 13; heladas a la noche, álamos amarillos, el lago gris. Lucía entra con luz y sale de noche.
-- **Escena 1.** El pabellón viejo donde la CNEA dejó las cajas del lote Huemul, que llegaron en diciembre de un depósito de Buenos Aires y quedaron apiladas, sin abrir, hasta que la CNEA anunció la catalogación el 24 de marzo (`facciones.md` §6.1: fines de 2025; nadie las abrió antes porque nadie tenía el encargo); el mismo pabellón que en julio será el depósito del núcleo: no se dice, se describe bien para que cap-35 y cap-37 lo reconozcan. Lunes 13, mañana y tarde.
-- **Escena 2.** El mismo pabellón y el pasillo de Protección Radiológica. Martes 14, de 15:00 a 17:40.
-- **Escena 3.** La sala del TOF-SIMS y la oficina del grupo. Martes 14 a la noche y miércoles 15, hasta pasadas las 22:00.
+Centro Atómico Bariloche: el pabellón viejo donde se apilan las cajas del lote y la sala del TOF-SIMS; lunes 13 a miércoles 15 de abril de 2026, de noche el último tramo. **Qué hace el lugar:** de archivo y de espejo. El pabellón viejo (P-086: piso de cemento gastado hasta el cemento, tubos fluorescentes de los que prende uno de cada dos, el frío que sube del piso, rótulos de 1952, 1978 y 2025 encimados) guarda el lote que llegó en 2025 y, aparte, contra la pared, tres cajas de 1997 con el estarcido "DISPOSICIÓN FINAL" que nunca se dispusieron. La sala del TOF-SIMS es el lugar de Lucía: la mesa que vibra sorda con las bombas de apoyo, el zumbido de las turbomoleculares, la pantalla que es lo único iluminado a las diez de la noche. Clima: otoño, 4 a 12 °C, primeras heladas, lago quieto a la mañana (`lugares.md`).
 
-**Qué hace el lugar.** De armadura y de espejo: es el método de Lucía, la institución que nació de las ruinas de Huemul y se cuenta su historia como "Balseiro desenmascaró a Richter", y el edificio donde cayó su padre; cada pasillo tiene una versión archivada de Raúl. Es también la primera amenaza, todavía amable: el que manda en el catálogo es Kreimer.
+**Extensión objetivo**: 5.000 palabras
 
-**Paleta usada** (`lugares.md` §1; no repetir en cap-03 los mismos detalles): la precámara que se bombea antes de abrir y la vibración sorda de las bombas de apoyo en la mesa del TOF-SIMS (siembra física de la mesa de cap-08: Lucía apoya ahí el cuaderno y la lapicera tiembla); el Geiger de Protección Radiológica con su etiqueta de calibración; los pasillos de linóleo con un termo de agua caliente en cada oficina y el mate prohibido en el escritorio; estudiantes del Balseiro que terminan el cuatrimestre.
-
-## Extensión objetivo
-**Extensión objetivo**: 5.500 palabras
-- Escena 1 (el sello, el lote, Kreimer): 1.900.
-- Escena 2 (H-41): 1.300.
-- Escena 3 (S-114, el litio y la cifra): 2.300.
+- Escena 1 (el sello y el lote): 1.400. Escena 2 (H-41): 1.000. Escena 3 (S-114): 1.600. Escena 4 (el sobre): 1.000.
 
 ## Escenas
 
 ### Escena 1 — El sello (lunes 13)
-- **Objetivo de Lucía:** abrir el lote con protocolo, caja por caja, sin que nadie pueda decir después que contaminó algo o que se salteó un paso.
-- **Conflicto:** el lote no es lo que dice el anuncio. La CNEA lo presentó a la prensa el 24 de marzo como un homenaje a 75 años del anuncio de Richter, y Lucía tiene trescientas cajas mal inventariadas, con rótulos de tres épocas, y un concurso en el que no le conviene llamar la atención. Kreimer llega con facturas y le asigna el trabajo con cariño y con un plazo: "disposición final" antes de fin de mayo. Le devuelve, como si fuera de ella, la frase que la sostiene: "lo que no se mide dos veces no existe, ¿no decís vos?".
-- **Resultado:** sí, pero. Le dan el catálogo y el control del pabellón, pero el plazo y la palabra "disposición" ya dicen qué espera el Centro: que nada de eso tenga historia.
-- **La decisión:** fotografía y registra la caja de plomo con el sello de la Armada antes de tocarla, y la anota en el inventario con su número (H-41) y la hora, aunque Kreimer le dice que "esas cosas de la Marina" no son de su competencia. Costo: deja escrito que existe. Pregunta moral: lo que se registra ya no se puede callar del todo; ella elige el registro, todavía sin saber de qué.
-- **Lo que pasa además:** en una caja de cartón de muestras, entre los portamuestras envueltos en papel de diario de 1952, un sobre con hojas manuscritas en alemán, sin firma. Las hojas están en letra alemana antigua, de escuela (Kurrent o Sütterlin; un austríaco nacido en 1909 escribía así): Lucía, que no lee alemán más que de manual, le apunta el traductor del teléfono a la primera hoja y el traductor no reconoce ni una palabra. Lo cataloga como "manuscrito, alemán, c. 1950-1952 por el papel, autor no identificado", lo fotografía hoja por hoja con la regla al costado, como manda su protocolo, y sigue. Visibilidad 1: el lector no sabe que son las notas privadas de Richter (los epígrafes de la Parte Dos).
+- **Objetivo de Lucía:** organizar el catálogo para terminarlo antes del plazo y que nadie pueda decir nada de ella.
+- **Conflicto:** trescientas cajas, un plazo corto ("antes del 29 de mayo, disposición final") que la Gerencia quiere cerrado antes del jurado del concurso, y un inventario de 1953 que hay que leer para saber qué hay.
+- **Resultado:** sí, pero. Arma el método y el plazo le alcanza; pero Kreimer le agrega "ya que estás" las tres cajas de 1997, y en el inventario viejo hay cosas que no se catalogan con una planilla (un manuscrito alemán, una piedra "tibia").
+- **Decisión:** aceptar las tres cajas de 1997 sin preguntar de qué disposición eran. Costo: no lo sabe todavía; el lector lo paga en la escena 4. Pregunta moral: hace lo que le piden sin mirar de dónde viene.
 
 ### Escena 2 — H-41 (martes 14)
-- **Objetivo de Lucía:** medir la caja H-41 antes de que nadie la mueva, porque el sello dice MATERIAL ACTIVO y su protocolo dice que una caja rotulada como activa se mide antes de abrirse, con una segunda persona.
-- **Conflicto:** la caja no da nada. Plomo, un trébol pintado a mano con pincel, el sello lacrado "S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO". El Geiger calibrado de Protección Radiológica marca fondo normal en las seis caras; el frotis da limpio. Una caja de plomo que dice "activo" y no emite nada es una caja que miente sobre su contenido. Lucía pide una segunda persona para abrirla: el técnico de Protección Radiológica. El técnico llega con Kreimer, con un carrito y con una orden de retiro ya firmada por Kreimer, que tiene por resolución un papel de asesor del directorio para el lote (sin cargo real reconocible: `personajes.md`, "conserva oficina y firma como asesor"): la caja la retira Protección Radiológica "para tramitar la disposición final", y Kreimer acompaña el carrito. La orden está firmada antes de que ella midiera.
-- **Resultado:** no, y además. No la abre, y además tiene que firmar ella el retiro.
-- **La decisión:** firma el acta de retiro (obedece) y anota al margen del inventario, a mano, la hora exacta con el cronómetro de su padre: "H-41: retirada por O. Kreimer, 14/4, 17:40. Sin abrir. Fondo normal." Costo: deja ir la única caja que no entiende y lo sabe. Pregunta moral: lealtad al maestro, que la protege, o un renglón de más que nadie le pidió. Hace las dos cosas; la segunda es la que el libro va a cobrar (cap-05, cap-25).
+- **Objetivo de Lucía:** abrir con testigo la caja de plomo con el sello de Zubiría y catalogarla.
+- **Conflicto:** el técnico que pidió como segunda persona llega con Protección Radiológica y una orden de retiro firmada por la Gerencia; Kreimer llega atrás, agitado, a protestar por ella, y termina firmando como asesor responsable del lote.
+- **Resultado:** no. La caja se va sin abrir. Ella firma el retiro.
+- **Decisión:** firmar después de buscar en el formulario la casilla de las mediciones previas y no encontrarla (O-18: intenta algo de su oficio antes de ceder). Costo: el primer trazo le sale seco y lo repasa. Pregunta moral: firma la salida de lo que no vio.
 
-### Escena 3 — S-114 (martes 14 a la noche, miércoles 15)
-- **Objetivo de Lucía:** terminar la caracterización de rutina de una muestra cualquiera del lote, S-114 (roca del depósito de Richter con una inclusión oscura de pocos micrones), para cerrar el lote como "material terrestre, sin interés" y volver a lo suyo.
-- **Conflicto:** la primera corrida en el TOF-SIMS da una relación de litio absurda. Es la anomalía esperable en una muestra de Huemul (Richter trabajaba con litio) y tiene explicación a mano: reactivos comerciales de litio con composición alterada, contaminación posterior a los años cincuenta (`fisica.md`, Propuesta C). Lucía la explica así y se alivia. Limpia la superficie, rompe vacío, vuelve a montar, mide el blanco antes y después. El litio desaparece: era contaminación. Pero el perfil en profundidad de la inclusión muestra otra cosa debajo: un mismo elemento alternando capas casi puras de un isótopo y del otro, con un período que se repite (`fisica.md`, Propuesta B; el dossier fija el elemento y la cifra).
-- **Resultado:** no, y además. La contaminación existía y no explica nada: la estructura vuelve dos veces, en dos puntos distintos de la inclusión. A las 22:41 del miércoles, en la tercera corrida, la cifra es la misma.
-- **La decisión:** no borra los datos ni archiva la corrida como "artefacto", que es lo que el plazo y Kreimer esperan; los guarda con su usuario y nombre de archivo propio y escribe la hora en el margen de su cuaderno. Costo: si la cifra es lo que parece, ella es la que la tiene; si es un error, es su error, como el de su padre. Pregunta moral: callar por rigor (no está medido en otro lado) o sostener lo que vio. Todavía elige lo primero en voz alta y lo segundo con las manos.
+### Escena 3 — S-114 (martes 14 a miércoles 15, noche)
+- **Objetivo de Lucía:** medir rápido las muestras de roca para el catálogo, una tarde por bandeja.
+- **Conflicto:** una inclusión gris en la muestra S-114 da litio imposible; lo atribuye a contaminación; limpia; el litio se va y aparece algo peor: capas.
+- **Resultado:** no, y además. No es contaminación; y además la cifra vuelve idéntica tres veces.
+- **Decisión:** no corregir la cifra: cambiar el procedimiento y medir otra vez. Costo: el plazo y el sueño; y la cifra queda en el sistema con su usuario y su hora. Pregunta moral: el rigor como lealtad a lo que vio, contra el catálogo limpio que le conviene.
+
+### Escena 4 — El sobre (miércoles 15, pasadas las once)
+- **Objetivo de Lucía:** cerrar la ficha de S-114 con su procedencia, como cualquier otra, esa misma noche.
+- **Conflicto:** la bandeja de S-114 salió de la caja 1997-3, una de las de la disposición que nunca se hizo; son las once, el pabellón está helado y medio a oscuras, y la carpeta de sobres de 1997 se puede abrir mañana.
+- **Resultado:** no, y además. La ficha no se cierra; y además el sobre de la piedra tiene la letra de su padre.
+- **Decisión:** ir esa noche y abrir la carpeta de 1997 en lugar de dejarla para la mañana: el procedimiento antes que el sueño. Costo: lo que encuentra. Pregunta moral: mirar de dónde viene lo que mide, aunque sea de su casa. (La reacción es la apertura de cap-03.)
 
 ## Beats
-1. **El sello.** Lucía, con guantes de látex, fotografía un sello antes de tocarlo: "S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO". Primero el sello, después la regla para la escala, después la caja entera. Detrás, trescientas cajas del depósito de Buenos Aires, rótulos de 1952, 1978 y 2025 encimados.
-2. **Kreimer y las facturas.** Llega con una bolsa de facturas que no come, le asigna el catálogo, le habla del concurso, le da el plazo. "Lo que no se mide dos veces no existe, ¿no decís vos?" Lucía asiente: cree que la frase es suya.
-3. **El manuscrito.** Entre los portamuestras envueltos en diario de 1952, un sobre con hojas en letra alemana antigua. El traductor del teléfono no reconoce nada. Lo fotografía hoja por hoja y lo cataloga sin leerlo. Sigue con la caja siguiente.
-4. **H-41 medida.** El Geiger con etiqueta de calibración, seis caras, fondo normal; el frotis, limpio. Lucía pide una segunda persona para abrir.
-5. **Kreimer se la lleva.** El técnico que ella pidió para abrirla llega con Kreimer, el carrito y la orden de retiro ya firmada: "esto es de la Marina, no es catálogo, es disposición final". Ella firma el retiro al lado de la firma de él. Anota la hora al margen con el cronómetro de su padre: 17:40.
-6. **El litio.** Martes a la noche, la primera corrida de S-114: litio imposible. Lucía sonríe: contaminación, un reactivo de los que mienten en la etiqueta. Lo explica en voz alta a nadie.
-7. **Kelvin.** Un estudiante del Balseiro que hace horas en la sala le pregunta a cuántos grados tiene la platina; ella le corrige "kelvin" en voz baja, sin levantar la vista, y él lo anota (respiro).
-8. **La limpieza.** Rompe vacío, limpia, monta, mide el blanco antes y después. El litio no está. La vibración sorda de las bombas en la mesa le mueve la lapicera sobre el cuaderno.
-9. **Las capas.** El perfil en profundidad: un isótopo, el otro, el primero, con un período que no cambia. Repite en otro punto de la inclusión. Igual.
-10. **La tercera.** Miércoles, 22:41 en el cronómetro de su padre: la cifra en la pantalla por tercera vez, idéntica. Lucía escribe la hora en el margen y no apaga la pantalla.
+1. **El sello.** En el pabellón viejo, con guantes de látex, Lucía fotografía un sello de lacre antes de tocarlo: «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO». Primero el sello, después con la regla, después la caja entera: una caja de plomo con un trébol pintado a mano, rotulada H-41. Detrás, el lote: unas trescientas cajas con rótulos de tres épocas encimados.
+2. **Kreimer y el plazo.** Kreimer llega con una bolsa de facturas, de buen humor, y le da el trabajo como un regalo: el catálogo, la disposición final "antes del 29 de mayo" (P-139), y que la Gerencia lo quiere cerrado antes del jurado de junio: «Cerrás esto limpio y el concurso es tuyo.» (P-119). Ya en la puerta: las tres cajas contra la pared son de 1997, "una disposición que nunca se hizo; catalogalas también, ya que estás". Lucía le dice que sí. Él cita, como si fuera de ella: «Lo que no se mide dos veces no existe, ¿no es lo que decís vos?» (P-014); ella cree que la frase es suya.
+3. **[Borges: documento con falsa erudición] El inventario de 1953.** Para saber qué hay en las cajas, Lucía lee el "Inventario de remanentes" de 1953, escrito a máquina por un escribiente de la Aeronáutica que se tomaba en serio las palabras. Tres o cuatro asientos en página, nada más: la precisión ridícula de lo inútil y la vaguedad de lo que importa. Uno de ellos, con la caja que después será la 1997-3: «Una (1) piedra de procedencia mendocina según el rótulo y patagónica según el sentido común, tibia al tacto, circunstancia que el suscripto atribuye a la estufa.» Lucía lo lee en voz alta para nadie y se ríe (respiro). Entre los portamuestras envueltos en diario de 1952, un sobre con hojas manuscritas en letra alemana antigua que no puede leer: las fotografía hoja por hoja con la regla y las cataloga como "manuscrito, alemán, sin traducir" (P-075). Siguiente caja.
+4. **H-41.** Martes. Geiger con etiqueta de calibración, seis caras: fondo normal; el frotis, limpio. Pide una segunda persona para abrir.
+5. **El retiro.** El técnico llega con el carrito de Protección Radiológica y una orden de retiro firmada por la Gerencia: "material de la Armada; no es catálogo; disposición final". Kreimer entra atrás, agitado, a protestar por ella delante del técnico ("esto se avisa"), y termina firmando el remito en el renglón de "custodia: asesor responsable del lote" (vis. 1 de RV-05: nadie lo subraya, es su cargo). Lucía lee el formulario buscando la casilla de las mediciones previas; tiene casillas para el peso, el destino y tres firmas. Firma al lado de Kreimer; el primer trazo sale seco y lo repasa. La caja se va en el carrito.
+6. **El litio.** Martes a la noche, la primera corrida de S-114 (una roca clara con una inclusión gris oscura cerca del borde, sacada de una bandeja de la caja 1997-3): litio imposible. Lucía casi sonríe: un reactivo de los que mienten en la etiqueta (PF-06). Al estudiante del Balseiro que le pregunta a cuántos grados tiene la platina le contesta «kelvin» en voz baja sin levantar la vista, y él lo anota (respiro).
+7. **La lapicera.** Rompe vacío, limpia, monta, mide el blanco antes y después; el litio no está. Apoya la lapicera en el cuaderno y la lapicera tiembla. Lucía se mira la mano. No es la mano: es la mesa, la vibración sorda de las bombas de apoyo. La deja temblar (P-085; el miedo en el cuerpo, sin nombrarlo).
+8. **Las capas.** El perfil en profundidad: un isótopo de iridio, el otro, el primero, con un período que no cambia. El iridio de la Tierra tiene una sola proporción entre sus dos isótopos, en cualquier roca: 0,593. Esto son capas de uno y capas del otro (P-001; lo dice ella, en su cabeza, en las palabras de alguien que se lo explicaría a un alumno). Repite en otro punto de la inclusión: igual.
+9. **La tercera.** Miércoles, 22:41 en el cronómetro de su padre (la única hora del capítulo): la cifra por tercera vez, 0,731, idéntica. Escribe en el margen «tres corridas; 15/4, 22:41» (P-096: el pie de la figura 3 del borrador sale de acá).
+10. **El sobre.** Para cerrar la ficha, busca la procedencia: la bandeja vino de la caja 1997-3. Vuelve al pabellón con la luz de un tubo de cada dos. La carpeta de sobres de identificación de esa caja; el sobre de la piedra, con la posición en la bandeja. Debajo del rótulo de 1953, a lápiz, una letra apretada que conoce mejor que la suya: «11/97. Ir: 0,62? no cierra. R. E.» (P-138). Gancho.
 
 ## Emoción
-- **Beats 1 a 3:** competencia y frío; el lector disfruta ver a alguien que hace las cosas bien. El sello lleva el nombre que el prólogo le enseñó al lector: Zubiría, el oficial de la rompiente y de la galería. El lector sabe lo que Lucía no; esa ventaja es la tensión del capítulo (carga: cap-00, escenas 1 y 3).
-- **Beat 5:** incomodidad sin nombre. Lucía no protesta: anota una hora. La emoción entra por la acción desplazada (el renglón de más en el margen) y el subtexto es el de toda la relación: ella le debe a Kreimer su carrera y él le está sacando algo de las manos con una sonrisa. Lo que no se dicen: él sabe qué es "S.I.N."; ella no pregunta.
-- **Beats 6 a 10:** alivio y después vértigo. La contaminación consuela porque es lo que se dijo de su padre (el lector todavía no lo sabe: lo intuye por cómo ella se aferra a la palabra). La tercera cifra se siente en el ritmo: oraciones cada vez más cortas, la hora escrita, la pantalla que no apaga.
-- **Subtexto del capítulo:** el cronómetro es de Raúl y nadie lo nombra. Lucía no piensa en su padre en todo el capítulo; lo usa para medir.
+- **Escena 1:** fastidio y ambición (el lector tiene que querer que gane el concurso); humor con el inventario. **Subtexto:** Kreimer le da el lote como un regalo y la frase como si fuera de ella; ninguno de los dos dice que en el lote hay cajas de 1997.
+- **Escena 2:** frustración contenida, por acción desplazada (lee el formulario con atención excesiva). Lo carga el beat 1: el lector vio el sello.
+- **Escena 3:** el miedo físico en el beat 7 (la mano), sin nombre; después, la excitación fría de un número que no se va. Lo carga lo que el lector sabe del prólogo (algo llegó y pasó por Huemul): el lector va un paso adelante y la escena se escribe para eso (O-13).
+- **Escena 4:** el golpe del capítulo: la letra del padre. Por omisión: la página no dice qué siente; dice cómo es la letra (apretada, el signo de pregunta doble). Lo carga el beat 7: la mano que no tiembla.
 
 ## Respiro
-Dos, los dos de Lucía y de Kreimer: "kelvin" corregido en voz baja al estudiante (beat 7) y las facturas de Kreimer, que ofrece, deja sobre la mesa y no come (beat 2), con Lucía que se lleva una medialuna sin preguntar.
+De Lucía: el inventario de 1953 leído en voz alta («circunstancia que el suscripto atribuye a la estufa») y su risa sola en el pabellón; «kelvin» al estudiante. De Kreimer, que es simpático y tiene que serlo: las facturas, el regalo del concurso.
 
 ## Relaciones
-- **R-05 Lucía y Kreimer**, beat de cap-01: le asigna el catálogo; se lleva H-41; "lo que no se mide dos veces no existe", dicho como si fuera de ella; las facturas que trae y no come. Estado: **maestro**.
-- **R-07 Lucía y Raúl**, beat de cap-01: cronometra el lote con el reloj de su padre (el cronómetro de bolsillo; una sola aparición como manía, en el beat 5, y una como reloj en el 10). Estado: **lo usa sin pensarlo**.
-- Hilos que avanzan: H-01 (S-114), H-03 (H-41 y la frase), H-09 (el cronómetro).
+- **R-05 Lucía y Kreimer:** maestro. Él le da el catálogo, el plazo, el concurso y la frase; firma la custodia de H-41 después de protestar por ella. Estado: maestro.
+- **R-07 Lucía y Raúl:** de usar sin pensarlo (el cronómetro) a encontrarlo en su trabajo: la letra en el sobre. Estado: abierta.
 
 ## Escena grande
-No tiene.
+Ninguna.
 
 ## Promesas que siembra
-- **P-001** El material de Huemul no es terrestre: la cifra de la inclusión de S-114, idéntica tres veces (beat 10).
-- **P-004** La caja H-41: plomo, trébol pintado a mano, el sello de Zubiría, fondo normal, "retirada por O. Kreimer, 14/4, 17:40. Sin abrir." (beats 4 y 5). Imagen: el renglón a mano en el margen del inventario.
-- **P-012** Zubiría, el nombre que Pedro reconocerá: el sello "S.I.N. C.C. A. Zubiría" (beat 1; segunda siembra después de cap-00).
-- **P-014** "Lo que no se mide dos veces no existe" es de Kreimer: él se la dice y se la atribuye a ella (beat 2).
-- **P-015** Kreimer es el topo: hace retirar H-41 con la orden ya firmada antes de que ella mida (beat 5).
-- **P-085** La lapicera que tiembla sobre el cuaderno por la vibración de las bombas, en la mesa del TOF-SIMS (beat 8). Pago en cap-08, cuando la mesa se calla.
-- **P-086** El pabellón viejo del lote Huemul, descrito bien en la escena 1 sin decir para qué va a servir. Pago en cap-35 (el núcleo va a ese pabellón) y cap-37 ("el pabellón de cap-01").
-- **P-135** Las cajas: «trescientas cuatro, según su cuenta del viernes; trescientas, según el remito» (escena 1, voz-ancla; ya en página). Pago en cap-10: el acta del allanamiento cuenta «trescientas tres» y no lista H-41 (`decisiones.md` 2026-11-04, respuesta a `estructura-parte-1`, BAJA-1).
-- **P-136** La carpeta celeste del técnico de Protección Radiológica (las cuatro de la tarde del martes: la cierra y la pone debajo de otra; ya en página). Se paga en el mismo capítulo, en la beta: a las cinco y cuarto, cuando dice «La copia queda en Protección. Va al legajo.», el técnico abre la carpeta celeste que tapó a las cuatro y que trajo con el carrito, y mete la copia firmada adelante de lo que ya tenía (el legajo del retiro estaba armado antes de que Lucía pidiera a alguien para abrir la caja). Una línea, sin comentario: el técnico sabía del retiro antes que ella (`facciones.md` §6.2). Sin pago en otra Parte.
-- **P-075** El manuscrito alemán del lote (las notas de Richter): el sobre de hojas en letra alemana antigua que el traductor no lee, fotografiado hoja por hoja con la regla y catalogado "autor no identificado" (beat 3). Progreso en los epígrafes de la Parte Dos; pago en cap-31 (Dekker lo lee; PF-08).
+- **P-001** La cosa es real: «capas de uno y capas del otro»; 0,731 tres veces.
+- **P-004** H-41: plomo, sello de Zubiría, fondo normal; se va sin abrir, con la firma de Kreimer como custodia.
+- **P-012** Zubiría, en el sello.
+- **P-014** «Lo que no se mide dos veces no existe», dicha por Kreimer como de ella.
+- **P-075** El manuscrito alemán, fotografiado hoja por hoja.
+- **P-085** La lapicera que tiembla sobre el cuaderno por la mesa, y la mano de Lucía que no.
+- **P-086** El pabellón viejo.
+- **P-096** «tres corridas; 15/4, 22:41» en el margen.
+- **P-112** (PF-06) El litio y la contaminación.
+- **P-119** El concurso de junio: «Cerrás esto limpio y el concurso es tuyo.»
+- **P-138** (nueva) El sobre de S-114 con la letra de Raúl: «11/97. Ir: 0,62? no cierra. R. E.» Pago: cap-03 (Susana: "tu padre también empezó con unas muestras viejas"; Lucía: "Es la misma."), cap-22 (Raúl por dentro, midiendo), cap-37.
+- **P-139** (nueva) La disposición final del lote, "antes del 29 de mayo". Progreso: cap-05 (la revisión la adelanta al lunes 11 de mayo). Pago: cap-07 (Lucía rompe la faja de S-114 para medir antes) y cap-10 (el lote no se dispone: va a depósito judicial).
+- **P-015** (vis. 1) Kreimer firma la custodia de H-41; Kreimer le dio a Lucía un lote con la letra de su padre adentro.
 
 ## Promesas que paga
-Ninguna del ledger. Eco de cap-00 para el lector: el nombre del sello.
+Ninguna.
 
 ## Pistas
-- **RV-01** (la cosa es real): la cifra de S-114, tres veces igual, con la explicación del litio a mano (vis. 2).
-- **RV-05** (el topo): Kreimer hace retirar H-41 "para tramitar la disposición final" con la orden ya firmada (vis. 3); la frase dicha por él y atribuida a ella (vis. 2); las facturas que trae y no come, el traje que le queda grande (vis. 1).
-- **PF-06** (contaminación) se sostiene y se ve a medias: el litio era contaminación de verdad y desaparece al limpiar; la estructura de abajo no.
-- **PF-03** (la bitácora está en H-41) queda sembrada sin que nadie la piense: una caja de plomo de la Armada que miente sobre su contenido.
-- Epígrafe: P-020 y P-022 (MARINO busca a un hombre; el capítulo tiene delante una caja).
+- **RV-01** (vis. 2): la cifra que vuelve idéntica tres veces.
+- **RV-05** (vis. 1): Kreimer le asignó las cajas de 1997 "ya que estás" y firma la custodia de H-41. Nadie lo subraya.
+- **RV-03 / RV-08** (vis. 2): Raúl midió esta piedra en 1997 y escribió "no cierra": el lector registra que el "borracho" tenía algo.
+- **RV-09** (vis. 1): el manuscrito alemán.
+- **PF-06** (contaminación): se sostiene media escena y cae en la misma escena para Lucía (cae del todo para el lector en cap-05).
+- **Inventario de 1953** (vis. 1, RV-01): la piedra "tibia al tacto".
 
 ## Revelación
-El lector aprende que el sello de Zubiría llegó hasta 2026 dentro de una institución científica, y que en el lote de Huemul hay un material con una estructura que nadie sabe fabricar. No se revela ninguna pieza de `biblia/historia-secreta.md` al escritor: lo que necesita de HS-10 está acá (H-41 es una caja de plomo con un sello falso de "material activo"; el lote viajó de un depósito de la CNEA en Buenos Aires; en el lote hay un manuscrito en alemán) y no se explica en la página.
+El lector aprende que en el lote Huemul hay un material imposible y que el padre de Lucía ya lo había medido. No revela ninguna pieza de `biblia/historia-secreta.md` (HS-16 queda para después: la página da solo el sobre).
 
 ## Recordatorios
-- **Zubiría** (último en cap-00): vuelve como sello, sin persona.
-- **Huemul** (cap-00, escena 2): vuelve como lote y como aniversario; la isla no aparece.
-- Nada más lleva más de cinco capítulos sin aparecer: es el primer capítulo del presente.
+Ninguno.
 
 ## Exposición
-- **NECESARIO 1:** el lote Huemul llegó desde un depósito de Buenos Aires y la CNEA anunció su catalogación por los 75 años del anuncio de Richter; Kreimer quiere "disposición final" antes de fin de mayo. Vía: conflicto (la conversación del plazo con Kreimer, beat 2).
-- **NECESARIO 2:** H-41 es una caja de plomo con un sello de la Armada que dice "material activo" y no emite nada, y se la lleva Kreimer sin abrir. Vía: hallazgo y objeto (el Geiger, el frotis, el renglón del inventario, beats 4 y 5).
-- **NECESARIO 3:** la inclusión de S-114 tiene una estructura en capas que la contaminación no explica y que vuelve idéntica. Vía: hallazgo (tres corridas, con el litio descartado por medio, beats 6 a 10).
-- **TEXTURA** (uno o dos, no más): que el CAB nació por decreto en mayo de 1951, dos meses después del anuncio; los reactivos de litio de etiqueta mentirosa. Nunca la historia de Huemul en bloque.
+1. **NECESARIO:** el iridio de la Tierra tiene una sola proporción entre sus isótopos; esto tiene capas. Vía: hallazgo (la pantalla), en una línea de Lucía.
+2. **NECESARIO:** el lote tiene fecha de disposición final y el concurso depende de cerrarlo. Vía: conflicto (Kreimer se lo da como regalo).
+3. **NECESARIO:** Raúl Etchart midió esta piedra en 1997. Vía: objeto (el sobre).
+- TEXTURA: el TOF-SIMS, primero de Sudamérica; el depósito de la CNEA vaciado en 2025; la historia de Huemul (Lucía la sabe; no se cuenta). El corte con galio y los detalles de la limpieza, en una línea.
 
 ## Reglas del objeto en juego
-- **R13, sin explicar:** Lucía trabaja siempre con guantes de látex; nadie pierde tiempo con S-114. El lector no sabe que el guante la salva; el escritor no lo sugiere.
-- **El objeto, físicamente** (`sistema.md` §1): un laboratorio mide la estructura isotópica en capas y ninguna radiactividad. Nada más: la inclusión es microscópica y no se calienta ni hace nada.
-- Ninguna regla resuelve nada.
+Ninguna en uso. R13 de lejos: la inclusión es un fragmento del mismo material (el lector puede sospecharlo por el inventario, "tibia al tacto").
 
 ## Apertura
-En acción: Lucía, con guantes de látex, fotografía el sello antes de tocarlo («S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO»), primero sin regla y después con la regla al costado. Fijada por `biblia/final.md` §0 como apertura de la Parte Uno. **Contrapunto con el epígrafe:** el memo de agosto de 1945 busca a un hombre desembarcado en la costa sur; la primera imagen del presente es una caja.
+**En acción** (`final.md` §0): Lucía, con guantes de látex, fotografía un sello antes de tocarlo. Hace eco del epígrafe de cap-01 (un memo del FBI que busca a un hombre): el capítulo busca una caja.
 
 ## Gancho final
-Revelación: la cifra en la pantalla por tercera vez, igual, a las 22:41 del miércoles; Lucía anota la hora en el margen y no apaga la pantalla. El capítulo termina en la pantalla, no en lo que ella piensa (cap-00 cerró en imagen; cap-02 cierra en decisión).
+**Revelación:** el sobre con la letra de su padre, «11/97. Ir: 0,62? no cierra. R. E.». La última línea es la letra, o una línea de Lucía sobre la letra; no un gesto de guardar ni una cifra anotada por ella.
 
 ## Necesidades de investigación
-1. **Dossier de cap-01, la cifra:** elemento y relación de las capas de S-114 (Propuesta B de `fisica.md`) y la anomalía de litio que se descarta primero (Propuesta C); cómo se ve en un perfil en profundidad de TOF-SIMS y qué número exacto "vuelve idéntico" (período o relación dentro de la capa).
-2. **Rutina de una sesión de TOF-SIMS** sobre una inclusión de pocos micrones en roca: montaje en resina, pulido, recubrimiento, tiempos de bombeo de la precámara, cuántas corridas caben en una noche, cómo se registra cada sesión (usuario, fecha y hora: lo usa cap-03).
-3. **Protección Radiológica del CAB:** cómo se mide una caja rotulada como activa antes de abrirla (Geiger, frotis), quién firma un retiro de material y qué papel queda.
-4. **Sellos y rótulos de la Armada en 1950-1952:** si una caja de "Informaciones Navales" llevaría "S.I.N." y "C.C." (la ficha de cap-00 dejó el sello para este capítulo); trébol de radiación pintado a mano en los cincuenta (el símbolo es de 1946: verificar que se usara en la Argentina hacia 1952).
-5. **Catalogación de un lote heredado en la CNEA:** qué es "disposición final" en la jerga del organismo y qué plazos son verosímiles.
-6. **Papel y tinta alemanes de 1950-1952**: qué ve una física que no es archivista para fechar a ojo un manuscrito (solo para la línea del catálogo). Confirmar que un austríaco nacido en 1909 escribiera en Kurrent o Sütterlin hacia 1950, y que un traductor de teléfono de 2026 no lea esa letra manuscrita.
-8. **Asesorías de jubilados en la CNEA:** si es verosímil que un investigador jubilado tenga, por resolución, un papel de asesor para un lote y firme una orden de retiro que ejecuta Protección Radiológica.
-7. **Riesgos:** ningún personal real del CAB (en particular, nadie que pueda leerse como responsable real del TOF-SIMS: `fisica.md`, Riesgos).
+1. Cómo se archivaban los sobres de identificación de muestras en una caja de la CNEA de 1997 (carpeta aparte, sobre por posición de bandeja): verosimilitud.
+2. Qué instrumento del CAB podía medir en 1997 la relación ¹⁹¹Ir/¹⁹³Ir en un grano, y qué promedio le daría una estructura en capas (para que «0,62?» tenga el orden de magnitud correcto; `fisica.md`, Propuesta B).
+3. El estarcido o rótulo de una "disposición final" de la CNEA en 1997.

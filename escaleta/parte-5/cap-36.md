@@ -10,7 +10,7 @@ Pedro Freire, 64 años (cumple 65 en septiembre), retirado, dos semanas después
 
 ## Ubicación y fecha
 - **El departamento de Pedro frente al puerto, Mar del Plata, viernes 7 de agosto**: la mesa de la cocina, el sobre con membrete. La comisión del Congreso (Buenos Aires, martes 4) solo en recuerdo. Detalles de §7.1 distintos de cap-38 (que usa la ventana de la guardia de cuatro): la mesa, el placard con el uniforme. Hace de **obstáculo**: el lenguaje de la resolución.
-- **Residencia Los Tilos, Mar del Plata, domingo 9 de agosto**. Detalles de `lugares.md` §7.3: el radiador que golpetea; la tele prendida sin volumen; la silla de Javier corrida para ver la puerta. Hace de **archivo y de reloj** (el cuaderno de Rosa).
+- **Residencia Los Tilos, Mar del Plata, domingo 9 de agosto**. Detalles de `lugares.md` §7.3: el radiador que golpetea; la tele prendida sin volumen; la silla de Javier vuelta hacia la ventana, del lado del mar. Hace de **archivo y de reloj** (el cuaderno de Rosa).
 - **El Juzgado Federal de Mar del Plata y el puerto, jueves 13 de agosto**. La declaración ante la jueza por videoconferencia (dossier); el pasillo; después, el puerto. Detalles de §7.1: los lobos marinos en la banquina; el olor a harina de pescado con viento del sur; la escollera. Hace de **espejo**: la Armada que lo sanciona y la Armada que lo saluda.
 - **El alambrado de la Base Naval Mar del Plata, desde afuera, sábado 29 de agosto**. Detalles de §7.2: el muro y la guardia de la entrada; los carteles del centenario; el galpón de buzos visto de lejos, que Pedro no mira. Límite: el galpón nunca por dentro; ningún nombre, rostro ni testimonio real (`personajes.md` §6). Hace de **altar al revés**: el lugar donde no se dio vuelta.
 
@@ -47,12 +47,12 @@ Clima: invierno húmedo de Mar del Plata, niebla al alba; sol de 07:50 a 18:10 a
 - **Objetivo de Pedro:** decirle a Malena lo de 1984 antes de que lo sepa por otro.
 - **Conflicto:** Malena graba todo y lo anuncia ("te estoy grabando, eh"); hace años que tiene miedo de la respuesta. Pedro tiene que decirlo sin convertirlo en su tragedia. Antes, Lucía lo llamó: la jueza va a escuchar su pedido en septiembre; Pedro: "Te van a decir que no." "Ya sé."
 - **Resultado:** sí, pero. Lo dice: el 28 de junio de 1984, guardia en la puerta del galpón de buzos, de espaldas, con la orden de mirar hacia afuera; una voz de hombre que reconocía un lugar por el ruido de una persiana; no se dio vuelta. Se da vuelta ahora para señalarlo. Le pide que siga grabando; ella apaga el teléfono igual. Después le pide permiso para publicar.
-- **La decisión:** darle a Malena sus notas de servicio para que las publique. Costo: lo que calló cuarenta y dos años, con su letra, en manos de su hija y de cualquiera. Pregunta moral: callar lo que uno vio, ahora sí, contra sí mismo.
+- **La decisión:** darle a Malena sus notas de servicio para que las publique (paga P-144: en cap-02 le sacó de las manos el recibo de su abuelo; acá le pone sus papeles en la mano). Costo: lo que calló cuarenta y dos años, con su letra, en manos de su hija y de cualquiera. Pregunta moral: callar lo que uno vio, ahora sí, contra sí mismo.
 
 ## Beats
 1. **Apertura, en documento.** La resolución, en fragmentos: "…habiendo formulado declaraciones públicas ante la Comisión…", "…se dispone el retiro de los honores…", "…y del derecho al uso del uniforme…". Pedro la lee dos veces en la mesa de la cocina, con la mano en el bolsillo sobre el reloj de Tomás. Piensa en el parte de vigía de su padre, escrito por otro.
 2. El martes, en dos líneas de recuerdo: la sala de la comisión, su voz de dar partes, el sobre de 1997 (el doctor, el café que no tomó, la constancia que firmó); Malena en la fila de prensa, anotando sin mirarlo. Pedro guarda la resolución en el placard, al lado del uniforme. No apela.
-3. Los Tilos, domingo 9: el caldo, la silla corrida hacia la puerta, Javier que se lleva la mano a la gorra que no tiene. Pedro le cuenta la playa, la rompiente, y que un señor se quedó en el agua sosteniendo.
+3. Los Tilos, domingo 9: el caldo, la silla vuelta hacia la ventana del lado del mar, Javier que se lleva la mano a la gorra que no tiene. Pedro le cuenta la playa, la rompiente, y que un señor se quedó en el agua sosteniendo.
 4. Rosa abre el cuaderno en la entrada del 23 de julio: birome verde, "2:14. Dijo: Ya lo están mirando todos. Que no tengan miedo." Pedro saca el reloj de Tomás del bolsillo. La misma hora. Nadie dice nada. El radiador golpetea.
 5. Javier: "¿Y el señor que se quedó?" Pedro: "Se quedó, papá." Javier dice la palabra con chasquidos, con la entonación con que llama a Rosa de noche. Rosa, por lo bajo: "Ya está con eso." Pedro le pide a Rosa que el cuaderno no salga de Los Tilos. "Esto es de él."
 6. El pasillo del Juzgado Federal de Mar del Plata: Valeria con dos federales y las cajas del archivo; en las manos, una caja de plomo chica, con el rótulo a mano "H-9 — 1997" que Pedro fotografió en el estante de abajo (cap-18). Ella hace un gesto con la caja. Traen a Olaciregui custodiado. Pedro, sentado en el banco, no se pone de pie: es la primera vez que no lo hace cuando pasa ese hombre.
@@ -113,7 +113,7 @@ Ninguna revelación para el lector: lo de 1984 ya lo dijo Olaciregui en cap-30 (
 
 ## Recordatorios
 - **Rosa y el cuaderno de tapa azul** (última escena en cap-28): birome verde, fecha, hora y "dijo". Rosa está de turno ese domingo; el cuaderno sale de su cartera, en el perchero del office (cap-02). Las entradas en página van como en cap-02: fecha, hora con punto, paréntesis si lo hay y «Dijo:».
-- **Javier** (cap-28): la mano a la gorra que no tiene; la silla corrida hacia la puerta.
+- **Javier** (cap-28): la mano a la gorra que no tiene; la silla vuelta hacia la ventana del lado del mar.
 - **Iriarte** (última vez en cap-15, Parte Dos): el puntero láser y "le digo más". Se reactiva con el rasgo, sin resumen.
 - **Valeria** (cap-33): dos teléfonos, uno boca abajo; aquí, una caja de plomo en las manos.
 - **Las notas de servicio**: el lector las leyó como epígrafes de la Parte Tres sin saber de dónde salían; acá se sabe (P-050).

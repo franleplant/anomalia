@@ -102,6 +102,8 @@ Ninguno: el capítulo es el golpe de la Parte, y lo rodean dos capítulos con ca
 - **P-001** El material de Huemul no es terrestre: el casco entero, el núcleo.
 - **P-013** Raúl no estaba borracho: Lucía está en él, sobrio, solo, de noche, con H-9, y lee lo que anota (eco de Susana, "no estaba borracho las primeras noches", de la mano que no tiembla de cap-19 y de la nota "en Constituyentes, la mitad").
 - **P-024** Brandt enterrado vivo: por sus ojos, despierto, de los tiros al primer golpe de la dinamita; después, su agonía entera, en el cuerpo (eco del prólogo: el cigarrillo, la palabra de ayuda, la oscuridad oyendo trabajar en la boca; y del hombre recostado de cap-21).
+- **P-137** (rediseño 2026-11-04) Por los ojos de Brandt, el muchacho de dieciséis que retrocede, tropieza y apoya la mano en el casco, y el padre que baja y se la separa: el hueco del prólogo, visto desde el otro lado.
+- **P-138** (rediseño 2026-11-04) Raúl por dentro, midiendo de noche: entre lo que anota, la piedra con la inclusión gris y el sobre donde escribe «no cierra» (eco del sobre de cap-01, sin repetir la cifra).
 - **P-025** Dónde está la galería: la boca de agua del Brazo.
 - **P-093** El rótulo del cajón: «Muestras de mineral. Yacimiento Huemul (Mendoza)», podrido en la madera del cajón deshecho, letra por letra el que Tomás leyó en el muelle de Huemul en cap-00 (beat 10).
 - **P-100** La cara del muchacho del fósforo: por los ojos de Brandt, las manos hechas cueva, el fósforo y la cara de un muchacho de dieciocho que lo mira, con la tos corta; Lucía reconoce lo que Pedro dijo en la guardia de cap-13 («Mi padre, a los dieciocho, me miraba.») y se lo guarda (beat 9; eco de cap-00, beat 2, y de la ausencia de Pedro en cap-13). Pedro no lo sabe todavía.

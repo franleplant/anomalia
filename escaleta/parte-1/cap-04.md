@@ -1,141 +1,139 @@
-# cap-04 — Pedro
+# cap-04 — Disculpe, capitán
 
-Base: `escaleta/plan-general.md` (§2, cap-04), `biblia/personajes.md` (Pedro, Javier, Malena, Olaciregui, Rosa), `biblia/sistema.md` (R2, piso de lectura; R13; §6, "Pedro levanta la astilla"), `biblia/revelaciones.md` (RV-04, PF-03, PF-07), `biblia/historia-secreta.md` (HS-07, HS-13: la caja revisada en 1970), `biblia/facciones.md` §6.2 (25-27/4), `biblia/lugares.md` §7.2, §7.3 y §7.4, `escaleta/relaciones.md` (R-02, R-03, R-06, R-16) y la ficha de `cap-00` (el recibo, el pañuelo, el manual). Decisiones propias en `decisiones/parte-1.md`. Epígrafe (va en `epigrafes/parte-1.md`): memo de 1947, perfil de un pasajero fugado, "E. Vogel, born Lüderitzbucht, SW Africa", que MARINO empuja como rastro (P-045, RV-11).
+**Rediseño del 2026-11-04** (`informes/evaluacion-parte-1.md`; `decisiones.md`). Reemplaza la ficha anterior; el capítulo se escribe de cero. El antagonismo toma cara: Olaciregui en persona, con la oferta de pagar la cuota, y un hombre de guantes que entra de noche a la casa del Puerto y tira a Pedro por la escalera (la escena de peligro físico de la Parte Uno). El reloj de Los Tilos se cumple y Pedro pierde la casa. Javier dice dos frases que el lector no conoce ("Nicht ansehen"; "El chico guardó la astilla").
 
 ## Objetivo
-Pedro abre la caja de su padre y encuentra el papel que le sacaron de las manos de chico: un recibo de 1945, "para su destrucción", firmado por Zubiría con su padre de testigo, y una astilla tibia. Intenta averiguar quién era Zubiría por la vía de la institución, la institución le cierra la puerta y su mentor lo llama esa misma noche. Al final, su padre, agitado desde que Pedro le preguntó por "un capitán", dice en la otra punta de la ciudad una frase sobre la astilla que Pedro tiene sobre la mesa.
+Pedro intenta entender por la vía de la institución qué firmó su padre, y la institución le contesta con cortesía, con una oferta de plata y con un hombre en la oscuridad. Pierde la casa de su abuelo el día del corte, entiende que lo siguen y decide ir a Bariloche con la astilla, mintiéndole por primera vez a su mentor.
 
 ## POV
-Pedro Freire (2026).
+Pedro Freire; 2026.
 
 ## Ubicación y fecha
-Mar del Plata; sábado 25 a lunes 27 de abril de 2026.
-- **Escena 1.** La casa familiar en el barrio del Puerto, cerrada desde 2022; sábado 25, de 09:00 a 13:00. Pedro siguió pagando el gas y el agua de la casa, sin decidir qué hacer con ella (carácter; una línea, cuando la pava empieza a calentar).
-- **Escena 2.** Residencia Los Tilos y el auto estacionado en la puerta; domingo 26, de 11:00 a 14:30.
-- **Escena 3.** La Base Naval Mar del Plata (la biblioteca) y el departamento frente al puerto; lunes 27, de 10:00 a 23:00.
+- **Escena 1.** Residencia Los Tilos, el deck del fondo, domingo 26 de abril, mediodía. Paleta: las sillas de plástico al sol, el radiador que golpetea adentro, la silla de Javier vuelta hacia el lado del mar.
+- **Escena 2.** Biblioteca de la Base Naval Mar del Plata, lunes 27 a la mañana (los carteles de lona del centenario, 1926–2026; el mostrador; la ventana a un patio con un mástil sin bandera); el departamento de Pedro, lunes 22:40 (la llamada de Rosa).
+- **Escena 3.** El Centro Naval de Mar del Plata (salón de té, ventanales a la rambla, mozos que conocen a Olaciregui por el apellido), martes 28, 17:00. **Qué hace el lugar:** de pertenencia: es el club que la Armada le dio a la familia; ahí lo compran.
+- **Escena 4.** La casa del Puerto, miércoles 29, 03:00 a 04:30. La escalera angosta de madera que sube a los dos cuartos de arriba, sin baranda del lado de la pared; el ropero de los abuelos, abierto y vacío arriba; la luz de la calle que entra por la persiana suelta. **Qué hace el lugar:** de trampa: es la casa que Pedro conoce de memoria y la oscuridad se la cambia. Clima: noche de otoño, 8 °C, viento sur.
+- **Escena 5.** Una escribanía del centro, jueves 30, 11:00; la ruta, viernes 1 de mayo antes del alba.
 
-**Qué hace el lugar.** La casa familiar hace de cofre (y de reproche: Pedro no la vendió ni la abrió en cuatro años). La Base hace de amenaza con buenos modales: la institución que le dio el nombre a los Freire le dice que un legajo de 1945 "no está disponible" en el año de su centenario. El departamento, de noche, se vuelve el lugar donde lo encuentran.
+**Extensión objetivo**: 5.500 palabras
 
-**Paleta usada** (`lugares.md` §7.2 a §7.4; distinta de cap-02): en la casa, la humedad en las paredes, el ropero de Javier, la caja de lata, las palabras de la abuela en un almanaque gallego; en Los Tilos, el olor a caldo del domingo y el office de enfermería; en la Base, el muro y la guardia de la entrada, los carteles del centenario, la dársena de lejos, con el único submarino amarrado donde Pedro lo ve desde su ventana (cap-02), que no sale; de noche, en el departamento, los lobos marinos en la banquina oídos desde la ventana. El galpón de buzos no se nombra ni se mira (se reserva para cap-18 y cap-36).
-
-## Extensión objetivo
-**Extensión objetivo**: 4.700 palabras
-- Escena 1 (la caja): 1.800.
-- Escena 2 (Los Tilos, las entradas de marzo y Malena): 1.200.
-- Escena 3 (la Base, Olaciregui, Rosa): 1.700.
+- Escena 1: 900. Escena 2: 1.000. Escena 3: 1.200. Escena 4 (peligro): 1.500. Escena 5: 900.
 
 ## Escenas
 
-### Escena 1 — La caja de lata (sábado 25)
-- **Objetivo de Pedro:** encontrar la caja de lata de su padre en el ropero, sacar los papeles de la pensión que le sirven para la cuota (es lo que se dice) y ver qué papel con el nombre de Zubiría guardó su padre (es lo que busca).
-- **Conflicto:** la casa no quiere abrirse (la puerta hinchada por la humedad, el ropero trabado) y la caja tampoco: la tapa oxidada se le cae al piso con un ruido de lata ("carallo"). Adentro, en este orden: un atado de papeles de servicio de Javier con un piolín (la libreta de embarque, unas fojas, un manual: Pedro los nombra con la vista y no desata el piolín); una foto de Amparo, su madre, a los veinte, en el muelle, que Pedro no había visto nunca; el recibo doblado en cuatro, a lápiz, "fechado en San Antonio Este", "un (1) cuaderno de navegación en idioma alemán, para su destrucción", con la firma de Zubiría y su aclaración y, abajo, la firma torcida de su padre como testigo, con la aclaración que escribió Zubiría: "Mro. Javier Freire" (cap-07 la necesita: Lucía lee el apellido). Es el papel de la cocina: lo reconoce por los dobleces antes que por las palabras. Y un pañuelo atado con algo adentro. Pedro desata el pañuelo: una astilla negra, del largo de un dedo, mate, tibia como algo que estuvo en un bolsillo. La levanta con dos dedos para verla contra la ventana y la vuelve a dejar sobre el pañuelo abierto.
-- **Pierde un minuto, al soltarla:** el reloj de la cocina, que puso en hora al entrar, y el de su teléfono no coinciden con lo que él sabe que hizo; la pava que había puesto a calentar silba desde hace rato y él no la oyó empezar. No ve nada. Se sienta, se toma el pulso con dos dedos, lo achaca al corazón y a las pastillas (PF-07). Después junta las dos cosas que tiene: el nombre del recibo es el de la nota de Malena sobre el lote de Huemul, y Huemul, para un marino de su edad, es "lo atómico". Una piedra negra y tibia guardada con ese nombre puede ser una esquirla de algo que no se toca. La envuelve en el pañuelo agarrándola por la tela, sin volver a tocarla con los dedos, y se lava las manos dos veces en la pileta de la cocina (cree que la protege de la radiación; el lector sabe que no emite nada y que la tela, por otra razón, sí lo protege).
-- **Resultado:** sí, pero. Encuentra lo que buscaba, pero lo que encontró no es una prueba de obediencia y nada más: es una orden de destruir un cuaderno alemán que su padre firmó como testigo.
-- **La decisión:** se lleva la caja entera al departamento (los papeles de la pensión, que es lo que se dice, están adentro), con el recibo en el bolsillo del saco y la astilla envuelta aparte, y cierra la casa. Costo: lleva encima algo que no entiende y que su padre escondió ochenta años. Pregunta moral: lee el recibo como prueba de que su padre obedeció y guardó el papel por miedo, y eso le da una forma de seguir siendo leal: entender sin acusar.
+### Escena 1 — «Nicht ansehen» (domingo 26)
+- **Objetivo de Pedro:** que su padre reconozca la astilla y le diga algo que sirva.
+- **Conflicto:** Javier la mira y la tapa; no le explica nada; se aferra a la foto de Amparo.
+- **Resultado:** no, y además. No le explica nada; y además dice dos palabras en un idioma que no habla.
+- **Decisión:** dejar la caja en el ropero de su padre (la casa se vacía) y llevarse él el recibo y la astilla. Costo: separa lo que su padre guardó junto ochenta años.
 
-### Escena 2 — El domingo y la llamada (domingo 26)
-- **Objetivo de Pedro:** preguntarle a su padre por Zubiría y, si no puede, al menos no agitarlo.
-- **Conflicto:** Javier está bien ese día: come el caldo, se lleva la mano a la gorra, cuenta con los dedos en voz baja. Pedro tiene el recibo en el bolsillo interno del saco. Rosa está de turno ese domingo (el cuaderno vive en su cartera, en el perchero del office, y se va con ella: deriva de cap-02 v5, AJUSTA 7). Antes de que Rosa diga nada, Pedro le pide el cuaderno: "¿Qué más dijo en marzo, Rosa?", las entradas que el domingo 19 él no quiso leer. Rosa se lo da sin comentario ("Hay más, don Pedro") y él lee:
-  - "Varias noches de marzo. Cuenta con los dedos en un idioma raro. No sé si son números." Y debajo, en birome verde, cómo le suenan a Rosa dos o tres palabras, escritas en su castellano, entre comillas (pedido de la Parte Cuatro: una de esas grafías es el tercer nombre de la lista de Pfister que Gastón lee en voz alta en cap-26; el escritor de cap-04 la fija con el de cap-26; Pedro las lee como ruido y pasa). Rosa le señala a Javier, que está contando ahora mismo.
-  - "28/3, 03.40. Hizo un ruido con la lengua, como para llamar a un caballo. Lo repitió tres veces. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo." (Rosa no puede escribir la palabra y no la escribe: la describe.) Rosa la imita mal y se ríe; Javier, en la silla, la repite bien, una vez, mirando a Rosa. Pedro no la registra.
-  Pedro empieza a preguntar con un dato: "Papá, ¿te acordás de un capitán… en el sur, en el cuarenta y cinco? Un papel que firmaste de testigo." Javier deja de contar y se calla, como se calla cuando alguien le pone algo en la mano. Pedro no saca el recibo. En el auto, después, llama a Malena: le pregunta por Zubiría sin decirle por qué, con demasiados datos; ella le pregunta de dónde sacó el nombre y le dice "Pedro". De dónde le llegó a ella el dato del lote, Malena no lo dice: "de prensa del Centro". La llamada no pasa de eso.
-- **Resultado:** no, y además. Su padre no contesta y él no le cuenta a su hija; además, la hija ahora sospecha que él sabe algo, y el padre, que no contestó, oyó la pregunta.
-- **La decisión:** no le muestra el recibo a su padre. Costo: se queda solo con el papel. Pregunta moral: protege a su padre callando, como su padre lo protegió a él sacándole el papel de las manos. Lo mismo, una generación después.
+### Escena 2 — No está disponible (lunes 27)
+- **Objetivo de Pedro:** el legajo de Zubiría, por la vía de la institución.
+- **Conflicto:** "No está disponible", después de once minutos de teléfono en la oficina de al lado; la consulta no se numera.
+- **Resultado:** no. Y a la noche, Rosa: su padre dijo otra frase.
+- **Decisión:** no hacer el pedido por escrito con la ley de acceso (deja rastro y plazo); esperar. Costo: queda a merced de quien atendió el teléfono.
 
-### Escena 3 — "No está disponible" (lunes 27) — escena de reacción al final
-- **Objetivo de Pedro:** pedir el legajo de Zubiría por la vía correcta: la biblioteca y archivo histórico de la Base, como capitán de navío retirado, con su credencial.
-- **Conflicto:** el suboficial de la biblioteca lo trata con respeto, le hace llenar un formulario de pedido (su nombre, su credencial, "Zubiría, A., Informaciones Navales, 1945"; media línea), consulta, vuelve y dice que el legajo "no está disponible": no dice que no existe ni que está reservado; dice que no está. Los carteles del centenario en el pasillo. Pedro sale por el muro y la guardia de la entrada, saluda como saludaba, y mira de lejos la dársena, con el submarino amarrado de siempre.
-- **Esa noche:** suena el teléfono a las 21:30. Olaciregui, "para saludar": cortés, sin apuro, pregunta por Javier ("¿cómo anda tu viejo?") y por Malena ("la nena escribe bien"), le recuerda que el jueves es el portaaviones frente a la costa y que lo van a invitar a verlo desde el Centro Naval. No nombra el legajo. Pedro tampoco. (Una línea en la cabeza de Pedro: Olaciregui es el padrino de Malena; la llevó él a la pila. Así "la nena escribe bien" se lee como lo que es.) Cuelgan. Pedro, a la ventana, entiende y no se lo dice: el pedido de la mañana llegó a Buenos Aires antes de la noche.
-- **Después** (reacción a la llamada): a las 22:40 llama Rosa, de guardia nocturna. "Está agitado desde ayer, don Pedro, desde que usted le preguntó por ese capitán. No durmió la siesta." Recién se despertó y dijo una frase nueva; ella la anotó: "27/4, 22.35. Dijo: El chico guardó la astilla." La causa la tiene Rosa, en voz alta: la pregunta del hijo removió algo. (Para el escritor: es memoria de 1945, la pregunta de Zubiría a Montiel al alba, cap-00; ningún vínculo a distancia con la astilla.) La astilla está sobre la mesa del departamento, en el pañuelo, al lado del recibo. Pedro la mira con la frase de Rosa en el oído y deja de creer en la radiación con una cuenta de oficial, en una línea: si fuera lo que él pensó el sábado, el viejo, que la tuvo ochenta años en una caja, al lado de sus papeles, estaría muerto hace cincuenta. El lavado de manos del sábado queda como primera reacción.
-- **Resultado:** no, y además. La institución le cierra la puerta, y además le hace saber, con una llamada amable, que lo vio golpear.
-- **La decisión:** no le cuenta a Olaciregui lo que encontró (todavía no es mentira: es omisión; la mentira llega en cap-07). Y, con la frase de Rosa en el oído y la radiación descartada, decide que el domingo próximo le va a llevar la caja a su padre y le va a poner la astilla delante. Costo: lo que no se hace por la vía de la institución se hace por la de la familia, y eso ya es salir de la fila. Pregunta moral: primera vez que Pedro no le cuenta algo a su mentor.
+### Escena 3 — El té (martes 28)
+- **Objetivo de Pedro:** que su mentor le explique quién fue Zubiría sin tener que preguntarle.
+- **Conflicto:** Olaciregui no nombra el legajo, sabe que la casa se vende (Pedro no se lo dijo) y le ofrece pagar la cuota de Los Tilos "entre marinos".
+- **Resultado:** no, y además. No le explica nada; y además le ofrece algo que Pedro necesita.
+- **Decisión:** «Negativo.» Rechaza la plata. Costo: la casa. Pregunta moral: no deberle a la institución lo que la institución calla.
+
+### Escena 4 — La escalera (miércoles 29, madrugada). Escena de peligro.
+- **Objetivo de Pedro:** terminar de vaciar la casa antes de la escribanía, de noche, porque no duerme.
+- **Conflicto:** hay alguien arriba, con linterna, en el ropero vacío; en la escalera angosta se cruzan.
+- **Resultado:** no, y además. No lo detiene ni le ve más que la cara y los guantes; y además cae y el corazón le avisa.
+- **Decisión:** no llamar a la policía ni a la guardia de la Base (el hombre le dijo "capitán": es de la casa). Costo: queda solo con lo que vio. Pregunta moral: protege a la institución aun después de que la institución lo tiró por la escalera. Escena de reacción al final (en el piso): termina en la decisión.
+
+### Escena 5 — El jueves 30
+- **Objetivo de Pedro:** pagar Los Tilos antes del corte.
+- **Conflicto:** el comprador ofrece poco y sabe que Pedro tiene fecha; en la tele de la escribanía, una física de Bariloche y la palabra Huemul.
+- **Resultado:** sí, pero. Paga: firma el boleto con la seña y Los Tilos cobra. Pero la casa se fue.
+- **Decisión:** ir a Bariloche con la astilla; escribirle a la física desde el correo del Centro; mentirle a Olaciregui cuando llame. Costo: la primera mentira a su mentor; el corazón, contra el cardiólogo.
 
 ## Beats
-1. **La semana.** Seis días tardó en ir: un sábado sin caldo, la olla limpia en el escurridor, la llave de la casa del Puerto en la mano.
-2. **La casa.** La puerta hinchada que abre con el hombro (el esfuerzo que el cardiólogo le prohibió); humedad, el ropero de Javier, el almanaque gallego de su abuela con palabras escritas al margen.
-3. **"Carallo."** La tapa de la caja de lata se le cae al piso (respiro).
-4. **Lo que hay.** Los papeles de servicio atados con piolín (la libreta de embarque, unas fojas, un manual), que no desata; la foto de Amparo a los veinte en el muelle, que no conocía.
-5. **El recibo.** Doblado en cuatro, los dobleces que reconoce con los dedos antes de leerlo: "para su destrucción", la firma de Zubiría, la de su padre torcida.
-6. **La astilla.** El pañuelo atado; la astilla negra, mate, tibia. La levanta con dos dedos contra la luz y la deja sobre el pañuelo.
-7. **El minuto.** La pava que silba desde hace rato; los dos relojes. El pulso con dos dedos. "Las pastillas." Huemul, "lo atómico": la envuelve agarrándola por la tela y se lava las manos dos veces.
-8. **"¿Qué más dijo en marzo?"** Javier come el caldo y cuenta con los dedos. Pedro le pide el cuaderno a Rosa antes de que ella insista y lo abre en marzo: la cuenta; el ruido para llamar a un caballo, que Rosa imita mal y Javier repite bien, una vez, mirándola.
-9. **El capitán.** "Papá, ¿te acordás de un capitán… en el sur, en el cuarenta y cinco? Un papel que firmaste de testigo." Javier deja de contar y se calla. El recibo queda en el saco. En el auto, Malena: "¿De dónde sacaste ese nombre?" "Pedro." "De prensa del Centro."
-10. **La biblioteca.** Los carteles del centenario; el suboficial; el formulario con el nombre de Zubiría; "no está disponible".
-11. **Olaciregui.** 21:30, "para saludar": el viejo, la nena (su ahijada), el portaaviones del jueves. Nadie nombra el legajo.
-12. **Rosa.** 22:40: "Está agitado desde ayer, desde que usted le preguntó por ese capitán." "El chico guardó la astilla", con la hora. La astilla en el pañuelo, sobre la mesa, al lado del recibo; si quemara, el viejo estaría muerto hace cincuenta años.
+1. **El deck.** Domingo. Pedro trae la caja de lata a Los Tilos porque la casa se vacía; Rosa le hace lugar arriba del ropero de Javier. En el deck, sobre la tapa de la caja, desata el pañuelo. Javier mira la astilla; con la punta del pañuelo la tapa y apoya encima la mano abierta: «Nicht ansehen.» (P-008: el lector no conoce la frase; la oye por primera vez). Rosa la anota con la hora. Javier saca de la caja, sin buscarla, la foto de Amparo y la aprieta: «Eso es mío.» (P-116). Se le cae la tapa a Pedro: «Carallo.» (respiro). La caja vuelve al ropero con el atado de papeles arriba, sin tocar (P-063, vis. 2; Rosa la pone boca arriba, encima del atado). Pedro se lleva el recibo y la astilla en el bolsillo de la campera.
+2. **La biblioteca.** Lunes. «Solicitud de consulta»; en "Documentación solicitada": «Zubiría, A., Informaciones Navales, 1945»; el "Motivo" en blanco. El suboficial llama desde la oficina de al lado; once minutos; «No está disponible, capitán.» «¿No está, o no está disponible?» «No está disponible, señor.» La consulta no se numera (P-117). Al salir, el submarino amarrado, el único. (Escena breve: la evaluación la marca como el nivel del libro; no más de mil palabras.)
+3. **Rosa, 22:40.** Rosa llama: don Javier está agitado desde que el domingo le mostraron "esa piedra"; a las 22.35 dijo, y ella lo anotó: «El chico guardó la astilla.» (P-114). La astilla está sobre la mesa de Pedro, en el pañuelo. El lector no sabe de dónde sale la frase (en el prólogo la pregunta de Zubiría a Montiel no se oyó).
+4. **El té.** Martes, Centro Naval. Olaciregui llega puntual, con una caja de alfajores para Javier; se saca el guante para darle la mano y se lo vuelve a poner; pide té. Habla del centenario de la Base, de "la nena" («salió lindo lo de la nena»), del portaaviones *Nimitz* que va a estar frente a la ciudad el jueves. No nombra el legajo. Entre una cosa y otra: «Me dijeron que vendés lo del Puerto. Tu viejo guardaba todo, ¿no?» Pedro no le dijo a nadie de la venta más que a la administradora y a Malena. La oferta: la cuota de Los Tilos, «entre marinos», sin papeles (P-049, siembra temprana; P-081). «Negativo.» Olaciregui no insiste: «Cuidate ese corazón.» (antagonista con cara: cortés, culto, una cita clásica sin decir de quién).
+5. **La casa a oscuras.** Miércoles, 03:00. Pedro no duerme y va a la casa del Puerto a terminar de vaciarla antes de la escribanía. Abre con su llave; la puerta de atrás está entornada; arriba, una linterna en el cuarto de los abuelos, la puerta del ropero abierta, el lugar vacío donde estuvo la caja. Pedro sube por la escalera angosta (sin baranda del lado de la pared), con el teléfono como linterna.
+6. **La escalera.** Primera escalada: la linterna de arriba se apaga cuando la del teléfono la toca. Segunda: un hombre baja rápido, de frente, y en la escalera no caben dos. Tercera: el hombre no lo empuja: lo aparta con el antebrazo como se aparta una puerta, y Pedro pierde el escalón y cae cinco o seis peldaños de espaldas contra la pared. **Vuelco:** el teléfono, en el piso, le ilumina al hombre la cara desde abajo: sesenta años, pelo al ras, cara de suboficial, guantes de cuero. El hombre se detiene en el último escalón, lo mira caído, y dice, sin agitarse: «Disculpe, capitán.» Sale por la puerta de atrás (P-141, P-079 siembra temprana).
+7. **El piso.** Reacción. Pedro en el piso del pasillo, la espalda contra la pared: el pecho le avisa. Cuenta las pastillas en la palma a la luz del teléfono y se toma una; se busca el pulso con dos dedos en el cuello y lo cuenta contra el reloj (la única vez en la Parte). Se toca el bolsillo de la campera: la astilla está ahí, en el pañuelo. El hombre buscaba la caja; la caja está en Los Tilos. «Capitán»: lo conocía. Decide no llamar a nadie.
+8. **La escribanía.** Jueves 30, 11:00. El comprador, un desarrollador que va a tirar la casa, ofrece menos de lo que vale porque sabe que hay fecha; Pedro firma el boleto con la seña («Se procedió a vender la casa», piensa en voz pasiva, como un parte; P-140). Con la seña paga Los Tilos esa tarde: no le dan el alta a su padre. En la tele de la sala de espera, sin volumen, un zócalo: «LA FÍSICA DE LOS MARCIANOS», una mujer de pelo corto en una foto de credencial, "Centro Atómico Bariloche", "Huemul", y en otro canal el *Nimitz* frente a Mar del Plata.
+9. **El correo.** A la noche, desde la casilla de contacto del Centro Atómico, escribe en cuatro líneas, con mayúscula y punto: «Tengo algo que creo que viene del mismo lugar que sus muestras.» Firma «P. Freire, capitán de navío (R)» (P-118). Malena no contesta su mensaje. El cardiólogo, por teléfono, le dice que ni se le ocurra manejar mil quinientos kilómetros.
+10. **La mentira.** Olaciregui llama "para saludar" y pregunta cómo le fue con la casa. Pedro le miente con más datos de los necesarios: se va unos días a Bahía Blanca, a lo del Tito Garmendia, de su promoción, operado de la cadera, en Punta Alta, Humberto Primo al cuatrocientos; vuelve el jueves 7 (P-121). Cuelga. Viernes, antes del alba, pone primera hacia el oeste. Gancho.
 
 ## Emoción
-- **Beats 4 a 6:** reconocimiento físico. El lector vio el recibo escribirse en cap-00 y la astilla salir del cajón en la rompiente; Pedro no sabe nada. El reconocimiento de los dobleces con los dedos (antes que con los ojos) es el objeto cargado: el papel que le sacaron de las manos de chico vuelve a sus manos.
-- **Beat 7:** miedo que se disfraza de rutina. La percepción alterada (la pava que silba desde hace rato) y la acción desplazada (el pulso, las pastillas). El lector sabe lo que es un minuto perdido: lo vio cobrarse en horas en cap-00.
-- **Beats 8 y 9:** inquietud y tristeza por omisión: el lector, que vio cap-00, oye en la cuenta y en el chasquido lo que Pedro no registra; un hijo que pregunta a medias y no muestra el papel, y una hija que lo oye mentir. Subtexto de los dos lados: él calla el recibo; ella calla que el dato vino del padrino.
-- **Beats 10 a 12:** la puerta cerrada con buenos modales; la llamada amable que es una advertencia (el lector la lee así; Pedro también, y no se lo dice); y la frase de Rosa, con su causa dicha por ella (la pregunta del domingo), que hace que el lector, no Pedro, piense en la rompiente y en la pregunta de Zubiría al alba.
+- **Escena 1:** extrañeza y ternura; por objeto cargado (la foto de Amparo).
+- **Escena 2:** frustración fría; lo carga cap-02 (el recibo).
+- **Escena 3:** la amenaza dentro del cariño. **Subtexto:** Olaciregui le dice "sé lo que hacés" con "salió lindo lo de la nena" y "tu viejo guardaba todo"; Pedro le dice "no te debo nada" con "negativo".
+- **Escena 4:** miedo físico, por fin: el lector siente la escalera, la caída y el corazón. Lo cargan cap-02 (el pecho que espera) y la escena 3 (la cortesía de Olaciregui: el "Disculpe, capitán" tiene la misma temperatura).
+- **Escena 5:** pérdida, por omisión (la casa se vende en una frase en voz pasiva); después, la decisión.
 
 ## Respiro
-"Carallo", cuando la tapa de la caja se le cae al piso (beat 3), dicho en el gallego de su abuela en la casa donde su abuela lo decía.
+De Pedro: «Carallo.» cuando se le cae la tapa de la caja (escena 1), y la cara de Rosa cuando lo oye. Ninguno en la escena 4.
 
 ## Relaciones
-- **R-03 Pedro y Javier**, beat de cap-04: la caja de su padre; el recibo con la firma de testigo; la astilla en el pañuelo; el domingo, el cuaderno que esta vez pide él y la pregunta a medias, sin el papel, que agita al viejo. Estado: **el hijo empieza a buscar** (el gesto es de Pedro: en cap-02 no quería leer; en cap-04 pide leer).
-- **R-02 Pedro y Malena**, beat de cap-04: la llamada corta; él pregunta por Zubiría sin decir por qué; ella le dice "Pedro". Estado: **sospecha**.
-- **R-06 Pedro y Olaciregui**, beat de cap-04: llama "para saludar" la noche del legajo; el padrino de Malena. Estado: **mentor** (la llamada es advertencia, no todavía mentira).
-- **R-16 Javier y Rosa (y Pedro)**, beat de cap-04: Pedro le pide las entradas de marzo; Rosa llama con "el chico guardó la astilla" y con la causa. Estado: —.
-- Hilos que avanzan: H-02 (el recibo), H-05 (el legajo, la llamada), H-10 (la Base le cierra la primera puerta), H-12 (la cuenta), H-14 (la palabra).
+- **R-06 Pedro y Olaciregui:** de la llamada para saludar al té en persona: la oferta, el "negativo", la mentira del jueves. Estado: mentor, ya mentido.
+- **R-03 Pedro y Javier:** "Nicht ansehen"; "Eso es mío". Estado: un hijo que pregunta.
+- **R-16 Javier y Rosa (y Pedro):** Rosa llama con la frase. Estado: —.
+- **R-02 Pedro y Malena:** no contesta. Estado: —.
 
 ## Escena grande
-No tiene.
+No es una de las seis del plan; se pone en escena como tal porque es el peligro físico de la Parte.
+- **Geografía:** la puerta de atrás, que da al patio, entornada; la cocina abajo; la escalera de madera angosta, catorce peldaños, pegada a la pared de la medianera y sin baranda de ese lado (del otro, una baranda de caño); arriba, un pasillo corto y los dos cuartos; el de los abuelos con el ropero abierto. La única luz, la de la calle por la persiana suelta del cuarto de arriba, y las dos linternas.
+- **Quién está dónde y qué tiene:** Pedro abajo, entrando por la puerta de la calle, con la llave, el teléfono y la astilla en el bolsillo de la campera; el hombre arriba, con guantes de cuero, una linterna, nada en las manos más que eso.
+- **Secuencia:** tres escaladas y un vuelco (beats 5 a 7).
+- **La regla del objeto:** ninguna. La astilla no hace nada: está en un bolsillo, y Pedro no sabe todavía que puede hacer algo.
+- **La imagen que se lleva el lector:** la cara del hombre iluminada desde abajo por el teléfono caído, y los guantes; «Disculpe, capitán.»
 
 ## Promesas que siembra
-- **P-003** La bitácora existe: el recibo, "un (1) cuaderno de navegación en idioma alemán, para su destrucción" (beat 5; segunda siembra después de cap-00).
-- **P-011** La astilla de Javier: tibia, en el mismo pañuelo de 1945 (beat 6; segunda siembra).
-- **P-063** El manual de señales: "un manual" entre los papeles de servicio atados con piolín, que Pedro no desata ni hojea (beat 4; visibilidad 1). Sin grosor ni tablas: el grosor lo descubre Pedro en cap-24, como marino, comparándolo con el suyo de cadete.
-- **P-043** Los nombres "en un idioma raro": la cuenta con los dedos, en el cuaderno y en la silla (beat 8; movida de cap-02).
-- **P-010** La palabra con chasquidos: "como para llamar a un caballo. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo."; Javier la repite bien, mirando a Rosa (beat 8; movida de cap-02).
-- **P-084** De dónde sacó Malena el dato del lote: "De prensa del Centro" (beat 9; subtexto: calla que vino del padrino). Progreso en cap-11; pago en cap-20.
-- Sin ID: la foto de Amparo a los veinte en el muelle. Pedro sabe quién es en cuanto la ve (`decisiones.md`, capa 7: la mujer sin nombre se quitó por eso). Vuelve en cap-07: es lo que Javier aprieta contra el pecho ("Eso es mío") y lo que deja la caja en Los Tilos.
+- **P-008** «Nicht ansehen.», con la astilla tapada y la mano abierta encima.
+- **P-049** (siembra temprana) La oferta de Olaciregui: la cuota "entre marinos".
+- **P-063** (vis. 2) La caja con el atado, en el ropero de Javier.
+- **P-079** (siembra temprana) Los guantes de cuero del hombre de la escalera.
+- **P-114** «El chico guardó la astilla.» (27/4, 22.35).
+- **P-117** La «Solicitud de consulta» sin número.
+- **P-118** El correo de «P. Freire, capitán de navío (R)».
+- **P-121** La mentira a Olaciregui (Bahía Blanca, Humberto Primo al cuatrocientos).
+- **P-141** (nueva) El hombre de la escalera: «Disculpe, capitán.» (Ibarra; sin nombre en la página). Pago: cap-10 (Lucía, con la descripción de Pedro, lo reconoce en el estacionamiento: los guantes, el "se procede"), cap-30 (Pedro lo ve al timón y lo nombra).
+- **P-002** (progreso) Alguien está mirando: Olaciregui sabe lo de la casa.
 
 ## Promesas que paga
-Ninguna del ledger. Pago menor dentro de la Parte: el papel doblado en cuatro que Pedro recordó en cap-02 es el recibo.
-
-Progreso: P-002 (la llamada de Olaciregui), P-012 (Zubiría: la firma en el recibo), P-040 (el pulso), P-041 (el domingo), P-050 (la llamada con Malena), P-056 (Rosa anota con la hora).
+- **P-081** (de cap-02): el corte del 30 se cumple; Los Tilos cobra.
+- **P-116** (de cap-02): «Eso es mío.»
+- **P-140** (de cap-02), progreso: el boleto firmado (el pago es el cartel de cap-11).
 
 ## Pistas
-- **RV-04**: el recibo "para su destrucción", guardado ochenta años (vis. 3: Pedro lo lee como prueba de obediencia); "un manual", nombrado entre los papeles atados (vis. 1, sin ningún rasgo); "El chico guardó la astilla" (vis. 2: se lee como que habla de la astilla, con causa en la pregunta del hijo). **PF-03** se sostiene: el cuaderno se destruyó con testigo. **Límite (deriva de cap-00 v30):** cap-00 dejó en página que el hule «se encogía con el calor y dejaba ver el canto de las hojas» cuando Javier cerró la estufa; acá nadie dice ni subraya que el cuaderno "ardió entero" o "se quemó": PF-03 se sostiene solo por el recibo («para su destrucción») y por cómo lo lee Pedro.
-- **RV-06**: la cuenta en un idioma raro (vis. 1). **RV-11**: la palabra con chasquidos, dicha con la entonación con que Javier llama a Rosa cuando tiene miedo (vis. 2). **PF-13** se sostiene: un ruido para llamar a un caballo.
-- **PF-07**: el minuto perdido, achacado al corazón y a las pastillas.
-- Epígrafe: RV-11 y P-045 ("E. Vogel, born Lüderitzbucht").
+- **RV-02** (vis. 2): «Nicht ansehen» con la mano encima: se lee como miedo de un viejo a una piedra.
+- **RV-04** (vis. 1): «Eso es mío»; (vis. 2) «El chico guardó la astilla».
+- **RV-10** (vis. 1): el Centro Naval, el centenario, Olaciregui que tutea a Pedro desde siempre.
+- **PF-07** (el corazón): sostenida (Pedro cae y el corazón le avisa: el lector y él tienen otra razón para el pecho).
 
 ## Revelación
-El lector aprende que Javier se quedó con la astilla y con el recibo y que los guardó juntos ochenta años; que el recibo dice "para su destrucción"; que la astilla está tibia y le cobra un minuto a quien la toca; y que la Armada sigue cuidando el nombre de Zubiría en 2026. No se revela ninguna pieza nueva de la historia secreta. Para el escritor (no para la página): el manual es el escondite del cuaderno (HS-07) y por eso no se subraya ni se describe; Pedro no lo saca del atado. La frase de Javier es memoria de 1945 removida por la pregunta del hijo, no un aviso de la astilla.
+El lector aprende que la institución que Pedro pidió por escrito le contesta con un hombre en la oscuridad, y que ese hombre sabía quién era. Ninguna pieza de la historia secreta.
 
 ## Recordatorios
-- **El manual de señales:** no se nombra en cap-00 (es uno más de los papeles del puesto); aparece como "un manual" en el atado, sin que nadie lo conecte.
-- **El pañuelo de Javier** (cap-00, beat 6): el mismo pañuelo, ahora gastado.
-- **Amparo** (nombrada en la biblia, nunca en página): primera aparición, en una foto.
-- **Las manos de Javier** (cap-02, recuerdo de 1970): «una mano ancha, con la uña del pulgar partida al medio». Si la escena 2 muestra las manos que cuentan, la uña sigue partida (o con la marca); no se le da a la mano otro rasgo que la contradiga.
-- **Viudo** (NECESARIO 2 de cap-02, que la página no dio): media línea, por acción o por objeto (la foto de Silvia, la cama de un lado, la casa del Puerto), sin biografía. Puede ir en la escena 1 o en la noche del lunes.
-- **El office de Los Tilos** (cap-02): un cuarto angosto con armario de chapa con candado, mesada con pileta, ventanita alta al patio de servicio y el perchero con la cartera de Rosa; da al pasillo y está pegado a la sala común (por la pared se oye el radiador). El golpeteo del radiador es solo ruido: ninguna ficha lo usa como señal (`sistema.md`, ningún efecto a distancia).
+- **Malena** (cap-02): reactivada por una ausencia: no contesta.
+- **El submarino amarrado** (cap-02): una línea al salir de la Base.
 
 ## Exposición
-- **NECESARIO 1:** el recibo de 1945: San Antonio Este, un cuaderno alemán "para su destrucción", firma de Zubiría, testigo Javier Freire. Vía: documento en fragmentos, leído en el orden en que Pedro lo despliega.
-- **NECESARIO 2:** la astilla es tibia y, al tocarla, Pedro pierde un minuto que no puede explicar. Vía: objeto (la pava, los relojes, el pulso).
-- **NECESARIO 3:** la Armada no le da el legajo de Zubiría y su antiguo jefe lo llama esa noche. Vía: conflicto (la biblioteca, la llamada).
-- **TEXTURA:** el centenario de la Base (los carteles, una sola vez; en cap-02 no se usó); el portaaviones del jueves 30 (lo nombra Olaciregui: es HECHO, `patagonia-hoy.md`).
+1. **NECESARIO:** la Armada no da el legajo de Zubiría. Vía: conflicto (el mostrador).
+2. **NECESARIO:** Olaciregui es el mentor de Pedro, padrino de Malena, y sabe más de lo que dice. Vía: conflicto (el té).
+3. **NECESARIO:** alguien de la casa entró a buscar lo que guardó Javier. Vía: acción (la escalera).
+- TEXTURA: el archivo general de San Telmo y el mensaje naval de depuración congelado por un juez (una línea, si entra); el centenario de la Base; el *Nimitz*.
 
 ## Reglas del objeto en juego
-- **R2, piso de lectura** (`sistema.md` §3 y §6): todo contacto de piel cobra algo aunque no se pida nada; en Mar del Plata 2026 (campo hondo), al soltarla, un minuto, que Pedro atribuye al corazón. La sostiene unos segundos contra la ventana y la deja sobre el pañuelo antes de que empiece el minuto (R17: no la tiene en la mano durante la ausencia). Ausencia en blanco: no ve nada (R15 y el piso no traen imágenes a esta distancia ni con este pedido). Nadie lo ve inmóvil: está solo.
-- **R13, sin explicar:** desde ahora Pedro está grabado en el testigo (lo usa cap-19). El escritor no lo sugiere.
-- **El objeto, físicamente:** tibio unos grados por encima del aire, mate, pizarra húmeda que no moja (`sistema.md` §1).
-- El pañuelo no cuenta como piel: mientras está envuelta, Pedro puede llevarla en el bolsillo. Pedro la agarra por la tela por miedo a la radiación, no por la regla; el lunes a la noche deja de creer en la radiación (escena 3) y desde entonces la lleva envuelta como la tuvo su padre.
-- Ninguna regla resuelve nada.
+Ninguna en uso. Javier tapa la astilla y no la mira: la regla de la vigilia (R16) se muestra sin sentido.
 
 ## Apertura
-Salto de tiempo: "Seis días tardó en ir." Un sábado sin caldo y la llave de la casa del Puerto en la mano (la decisión de cap-02 se cumple una semana después; la demora es el carácter). **Contrapunto con el epígrafe:** el FBI tiene un perfil prolijo de un fugitivo alemán; un marinero argentino tiene una caja de lata en un ropero húmedo, y en ella lo único que prueba que ese fugitivo pisó la costa (cap-03 abrió en diálogo).
+**En acción:** en el deck de Los Tilos, Pedro desata el pañuelo sobre la tapa de la caja. Distinta de la apertura de cap-03 (diálogo) y de cap-02 (documento).
 
 ## Gancho final
-Dato: la llamada de Rosa con la frase nueva, "El chico guardó la astilla", anotada a las 22:35, mientras la astilla está sobre la mesa de Pedro, en el pañuelo, al lado del recibo (cap-03 cerró en pregunta; cap-05 cierra en pregunta: no son seguidos).
+**Decisión:** la mentira dicha con demasiados datos y, el viernes antes del alba, primera hacia el oeste. La última línea es el acto de arrancar, no un objeto guardado.
 
 ## Necesidades de investigación
-1. **Biblioteca y archivo histórico de la Base Naval Mar del Plata:** si un retirado puede consultar legajos de oficiales de 1945 y dónde estarían (Archivo General de la Armada en Buenos Aires u otro), y qué respuesta burocrática recibe un pedido así ("no disponible", "en guarda", "reservado").
-2. **Manual de señales de la Armada Argentina de 1943-1945:** formato, tapas, grosor, si un marinero conservaba uno al levantar un puesto (`revelaciones.md` §7.2).
-3. **Papel de libreta y lápiz conservados ochenta años** en una caja de lata en una casa húmeda de Mar del Plata: cómo se ven los dobleces y el grafito.
-4. **El portaaviones del 30 de abril de 2026** (HECHO, `patagonia-hoy.md`): si hubo invitaciones a oficiales retirados o actos en el Centro Naval.
-5. **Casas del barrio del Puerto** cerradas: humedad, salitre, cómo quedan cuatro años después; si el gas y el agua siguen conectados cuando el dueño paga las boletas sin vivir ahí.
+1. El Centro Naval de Mar del Plata (o el club náutico de oficiales que corresponda en 2026): si tiene salón de té con vista a la rambla; si no, un lugar equivalente de oficiales retirados.
+2. Plazos y forma de un boleto de compraventa con seña en Mar del Plata; si un hijo con poder general puede firmarlo por su padre; qué porcentaje es una seña habitual.
+3. La medicación de Pedro (dos stents, 2019): qué se toma en una crisis de angina en el piso (nitrito sublingual) y qué le diría un cardiólogo de manejar 1.500 km.
+4. Fecha y lugar del *Nimitz* frente a Mar del Plata (jueves 30 de abril de 2026, HECHO según `patagonia-hoy.md`; confirmar).
