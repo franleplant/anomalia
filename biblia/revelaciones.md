@@ -183,7 +183,8 @@ Lo que cree el lector al empezar cap-24: la bitácora la tiene la Custodia, o es
 | pista | capítulo | cómo se esconde | vis. | qué cree el lector |
 |---|---|---|---|---|
 | "El nueve de febrero" | cap-02 | fecha suelta en el cuaderno de Rosa | 2 | un cumpleaños |
-| "Ana Levín, Breslau" | cap-02 | Rosa castellaniza el nombre | 2 | una novia de juventud |
+| "Ana Levín, Breslau" | cap-00 | uno entre los nombres que recita la muchacha rapada en la ausencia de Javier, «y el siguiente ya era otro» | 1 | una víctima entre muchas |
+| "Ana Levín, Breslau" | cap-02 | Rosa castellaniza el nombre; el lector lo reconoce del prólogo | 2 | Javier repite lo que vio en 1945; Pedro: una novia de juventud |
 | Javier cuenta "en un idioma raro"; Rosa escribe al lado cómo suena | cap-04, cap-11 | números, en el castellano de Rosa | 1 | delirio |
 | "H. L." | epígrafes de la Parte Dos | iniciales que Richter "cree oír" | 2 | nada |
 | la muchacha rapada que recita | cap-00, cap-08, cap-17, cap-19 | fragmento de las ausencias | 3 | una víctima sin nombre |
