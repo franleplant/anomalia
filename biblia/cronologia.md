@@ -41,13 +41,14 @@ Línea de tiempo de todo lo que pasa en el libro, en el pasado y en el presente.
 | 1978 | — | segunda capa de rótulos del lote: etiquetas con sello de inventario y número tachado | — | cap-01 | — |
 | mayo de 1951 | — | el Centro nace por decreto, dos meses después del anuncio de Huemul (en boca de Kreimer) | — | cap-01 | — |
 | diciembre de 2025 | depósito de Buenos Aires → Centro | el depósito despacha el lote Huemul (el remito dice trescientas cajas); rótulos de 2025 impresos, «LOTE HUEMUL» | — | cap-01 | — |
-| enero de 2026 | pabellón viejo del Centro | la foto de las cajas tomada desde arriba (la que lleva la gacetilla); desde entonces nadie las tocó | — | cap-01 | — |
-| mar 24/3/2026 | Centro | la gacetilla del aniversario («puesta en valor»), pegada con cinta en la puerta corrediza del pabellón | — | cap-01 | — |
+| enero de 2026 | pabellón viejo del Centro | la foto de las cajas tomada desde arriba (la que lleva la gacetilla) | — | cap-01 | — |
+| fines de febrero de 2026 | sala del TOF-SIMS | sesión de seis horas con el usuario «servicio», sin muestra ni comentario; en la segunda pantalla, «cambio de emisor, cañón de Bi» | — | cap-01 | — |
+| mar 24/3/2026 | Centro | la gacetilla del aniversario («puesta en valor»), pegada con cinta en la puerta corrediza del pabellón; al pie, en negrita, el decreto de mayo de 1951 | — | cap-01 | — |
 | vie 10/4/2026 | pabellón | Lucía cuenta trescientas cuatro cajas | Lucía | cap-01 | — |
 | vie 10/4/2026 | — | sale la resolución que le da a Lucía el catálogo y a Kreimer el papel de asesor del directorio para el lote («El viernes salió la resolución», dicho el lunes 13) | — | cap-01 | — |
 | lun 13/4/2026, 08:30 | pabellón | Lucía llega; helada en el pasto, sol bajo | Lucía | cap-01 | — |
 | lun 13/4/2026, mañana | pabellón | fotos 0412 a 0414 del sello de la caja cuarenta y uno; Kreimer llega con facturas, le da el catálogo y el plazo (disposición final antes de fin de mayo), le pide que no numere la caja | Lucía, Kreimer | cap-01 | — |
-| lun 13/4/2026, 10:52 | pabellón | Lucía anota la caja como H-41 («las once menos ocho») | Lucía, Kreimer | cap-01 | — |
+| lun 13/4/2026, 10:52 | pabellón | Lucía anota la caja como H-41 («las once menos ocho»), con medidas «30 × 18 × 14 cm aprox.» y fotos 0412 a 0414 | Lucía, Kreimer | cap-01 | — |
 | lun 13/4/2026 (fecha del formulario) | Centro | Kreimer pide el retiro de H-41 «sin apertura» y la gerencia lo autoriza, los dos con fecha 13/04/2026 («cuando vi que la numeraste») | Kreimer | cap-01 | — |
 | lun 13/4/2026, tarde | pabellón, hilera de cartón | caja sesenta y tres: el sobre con once hojas en letra alemana antigua; el traductor no detecta texto; fotos con regla y renglón del catálogo | Lucía | cap-01 | — |
 | lun 13/4/2026, cerca de las 19:00 | pabellón, hilera del fondo | Lucía elige S-114 de la caja de rocas (hilera 9) y la embolsa; la bolsa de facturas queda con una sola medialuna menos | Lucía | cap-01 | — |
@@ -57,16 +58,16 @@ Línea de tiempo de todo lo que pasa en el libro, en el pasado y en el presente.
 | mar 14/4/2026, 15:00 | pasillo de Protección Radiológica | Lucía retira el detector (calibrado en febrero) y pide al técnico como segunda persona para abrir H-41 a las cinco | Lucía, el técnico | cap-01 | — |
 | mar 14/4/2026, entre las 15:00 y las 16:00 | pabellón | mide H-41: fondo de 0,11 µSv/h en la nave y en las seis caras (0,12 la del trébol, 0,10 la de atrás); seis frotis | Lucía | cap-01 | — |
 | mar 14/4/2026, 16:00 | Protección Radiológica | entrega los frotis; el técnico corta un teléfono («sí, sí, después lo vemos») y esconde una carpeta celeste | Lucía, el técnico | cap-01 | — |
-| mar 14/4/2026, 17:15 | pabellón | entran el técnico (frotis limpios) y Kreimer con el formulario de retiro ya firmado; Lucía firma la entrega | Lucía, Kreimer, el técnico | cap-01 | — |
+| mar 14/4/2026, 17:15 | pabellón | entran el técnico (frotis limpios) y Kreimer con el formulario de retiro ya firmado; Lucía pide copia (queda en el legajo de Protección), quiere fotografiarlo y Kreimer tapa la firma de la gerencia con la palma; Lucía firma la entrega; Kreimer guarda el formulario en el saco | Lucía, Kreimer, el técnico | cap-01 | — |
 | mar 14/4/2026, 17:40 | pabellón | H-41 sale en el carrito, sin abrir, con Kreimer al lado bajo el paraguas; Lucía escribe el renglón del margen con el cronómetro | Lucía, Kreimer, el técnico | cap-01 | — |
 | mar 14/4/2026, 20:20 | sala del TOF-SIMS | S-114 a la precámara | Lucía | cap-01 | — |
 | mar 14/4/2026, 21:10 | sala del TOF-SIMS | S-114 a la cámara principal; blanco limpio; corrida de superficie | Lucía, el estudiante del Balseiro | cap-01 | — |
-| mar 14/4/2026, 21:40 | sala del TOF-SIMS | espectro de superficie: litio 7/6 ≈ 49, contaminación; el estudiante pregunta «¿A cuántos grados tenés la platina?» y Lucía: «No son grados, son kelvin»; veinte minutos de cesio, saca la muestra con guantes de látex, limpieza, carbono nuevo, remontaje | Lucía, el estudiante | cap-01 | — |
+| mar 14/4/2026, 21:40 | sala del TOF-SIMS | espectro de superficie: litio 7/6 ≈ 49, contaminación; el estudiante pregunta «¿A cuántos grados tenés la platina?» (la necesita fría el miércoles a las 8) y Lucía: «No son grados, son kelvin» (294); veinte minutos de cesio, saca la muestra con guantes de látex, limpieza, carbono nuevo, remontaje | Lucía, el estudiante | cap-01 | — |
 | mié 15/4/2026, pasada la medianoche | sala del TOF-SIMS | segunda medición: el litio no está; perfil en profundidad: capas alternadas de iridio 191/193; cociente 0,731 | Lucía | cap-01 | — |
-| mié 15/4/2026, 01:40 | sala del TOF-SIMS → la Bustillo | termina el perfil; Lucía se va a su casa; lago negro, sin luna | Lucía | cap-01 | — |
-| mié 15/4/2026, 10:00 | sala del TOF-SIMS | perfilómetro: cráter de 20 µm de lado; pares de capas de unos 24 nm; registro del equipo de tres meses sin iridio; resina y roca sin iridio | Lucía | cap-01 | — |
+| mié 15/4/2026, 01:40 | sala del TOF-SIMS → la Bustillo | termina el perfil; Lucía se va a su casa por la Bustillo | Lucía | cap-01 | — |
+| mié 15/4/2026, 10:00 | sala del TOF-SIMS | perfilómetro: cráter de 20 µm de lado; pares de capas de unos 24 nm; registro del equipo de tres meses (la sesión «servicio» de febrero); resina, roca a 100 µm y portamuestras vacío sin iridio | Lucía | cap-01 | — |
 | mié 15/4/2026, mediodía | — | mensaje de Kreimer: «no te enamores de ninguna piedra. el viernes paso con facturas. O.» | Lucía | cap-01 | — |
-| mié 15/4/2026, 15:00 a 19:30 | sala del TOF-SIMS | segundo punto de la inclusión, a 40 µm del primero: 0,729; la celda de S-114 pasa de «Material terrestre. Sin interés para el catálogo» a «En curso» | Lucía | cap-01 | — |
+| mié 15/4/2026, 15:00 a 19:30 | sala del TOF-SIMS | segundo punto de la inclusión, a 40 µm del primero: 0,729; rehace la calibración de la escala de masas (igual a la del martes); la celda de S-114 pasa de «Material terrestre. Sin interés para el catálogo» a «En curso» | Lucía | cap-01 | — |
 | mié 15/4/2026, 20:45 | sala del TOF-SIMS | tercera corrida, al lado del primer cráter | Lucía | cap-01 | — |
 | mié 15/4/2026, 22:20 | sala del TOF-SIMS | se va el estudiante («¿Salió algo?»); Lucía guarda LE_S114_IR_01 y _02 en su carpeta personal | Lucía, el estudiante | cap-01 | — |
 | mié 15/4/2026, 22:41 | sala del TOF-SIMS | tercera corrida: 0,731; guarda LE_S114_IR_03; no apaga la pantalla | Lucía | cap-01 | — |

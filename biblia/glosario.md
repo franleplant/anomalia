@@ -74,3 +74,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | microsievert | microsievert | | cap-01 | la unidad en letras; la cifra en número, como dato de laboratorio («0,11 microsievert por hora»); en la cronología, µSv/h |
 | kelvin | kelvin | unidad de temperatura | cap-01 | minúscula, sin «grados»: «No son grados, son kelvin» |
 | bolas de fraile | bolas de fraile | facturas | cap-01 | también «medialunas de manteca, de grasa», «vigilantes» |
+| servicio (usuario) | «servicio» | usuario del registro del TOF-SIMS sin nombre de persona | cap-01 | entre comillas latinas, minúscula; la sesión de fines de febrero |
+| cambio de emisor, cañón de Bi | «cambio de emisor, cañón de Bi» | nota en la segunda pantalla del registro de la sesión «servicio» | cap-01 | texto de registro; «Bi» con el símbolo químico |
+| legajo | el legajo | donde queda la copia del formulario de retiro en Protección Radiológica | cap-01 | «Al legajo va lo de adelante» |
+| Entrega | «Entrega» | casillero del formulario de retiro donde firma Lucía | cap-01 | con mayúscula y entre comillas, como los otros casilleros: «Solicitante», «Motivo», «Autoriza» |

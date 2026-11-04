@@ -62,7 +62,7 @@ Reacción a la cena: Lucía llega al Centro de madrugada porque no durmió.
 6. **"Tu padre también."** La nota de *La Sonda* impresa sobre la mesa, el lote, "tu padre también empezó con unas muestras viejas". En la hoja, "A. Zubiría", "Informaciones Navales": Lucía deja el tenedor y apoya la jarra del agua sobre el nombre. Los cuadernos en el garaje.
 7. **"No estaba borracho las primeras noches."** Susana lo dice sirviendo. Lucía pregunta por la estufa.
 8. **La llave.** Susana se la ofrece; Lucía la agarra, dice que es tarde, se la guarda en la campera y no abre. Maneja por la Bustillo de noche contando mojones, con la llave en el bolsillo.
-9. **El registro.** Viernes, 07:40. Bajar los archivos; la lista de sesiones; la línea del miércoles 22, 03:12, su usuario, S-114.
+9. **El registro.** Viernes, 07:40. Bajar los archivos; la lista de sesiones; la línea del miércoles 22, 03:12, su usuario, S-114. (Para el escritor: la sesión «servicio» de fines de febrero, que Lucía ya revisó en cap-01, fue un cambio de emisor, cañón de Bi; si aparece en la lista, es eso y no se reabre.)
 10. **El cráter.** Monta S-114 para la imagen del informe: un pozo cuadrado en la inclusión, en un punto que ella no midió. Lo mide con la escala.
 11. **El cajón.** Copia el registro a un pendrive y cierra el software. Desmonta S-114 y, en lugar del desecador, la lleva a su oficina: el cajón con llave. Afuera aclara.
 
