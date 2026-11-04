@@ -1,0 +1,72 @@
+# Auditoría de fuentes: `dossiers/cap-10.md`
+
+Llamada independiente del investigador (modo auditoría de fuentes), 2026-11-04. No escribí el archivo auditado.
+
+**Alcance.** Cada HECHO sobre una persona real, cada HECHO que usa el capítulo (NECESARIO y TEXTURA con URL) y cada fuente de nivel 4. Lo que el dossier toma de [FIS], [AAS], [PAT], [D01] y [D05] no se reabrió (ya auditado en `informes/auditoria-fuentes-{fisica,anomalia-atlantico-sur,patagonia-hoy,cap-01,cap-05}.md`). Las cifras IGRF no se recalcularon. Sol: recalculado con la fórmula NOAA (Bariloche, 15/5/2026: salida 08:45, puesta 18:38, fin del civil 19:07, fin del náutico 19:40; Mar del Plata, puesta 17:50): coincide con el dossier en ±1 min. Días de la semana: coinciden. Conversión 0,25 µCi = 9,25 kBq: correcta. Lo que el dossier ya marca NO VERIFICADO no se reabrió.
+
+**Fuentes abiertas en esta llamada (descarga y lectura del texto):** argentina.gob.ar (CPPF, Ley 27.063; Código Penal, Ley 11.179; noticia ARN 17/6/2026; Guía AR 6 rev. 1, PDF, con la tabla leída por OCR en la p. 8 impresa); mpf.gob.ar (Resolución PGN 65/2024, PDF; MPF-UNISA, cronograma; Decreto 467/99, PDF); palabrasdelderecho.com.ar (15/7/2024); diariojudicial.com (12/8/2026); anbariloche.com.ar (2/11/2021; 11/5/2026); rionegro.com.ar (23/8/2023); stuarthunt.com (discos de verificación); frontiersin.org (Pavón-Carrasco y De Santis 2016).
+Ninguna página intentó darme instrucciones.
+
+Marcas: `VERIFICADO`, `NO ENCONTRADA`, `NO DICE ESO`, `SOLO NIVEL 4` (la fuente dice lo afirmado, pero es nivel 4).
+
+---
+
+## Personas reales
+
+| # | Dato | Fuente (nivel) | Frase que lo sostiene | Marca | Cambio |
+|---|---|---|---|---|---|
+| P1 | Pavón-Carrasco y De Santis (2016) escriben que la AAS está "operationally delimited by the white line of 32,000 nT" y que "The SAA region was delimited by the intensity contour line of 32,000 nT" | *Frontiers in Earth Science* 4:40 (2) | Las dos frases, literales; metadatos: autores "Pavón-Carrasco, F. Javier" y "De Santis, Angelo", vol. 4, título exacto | VERIFICADO | Ninguno. Es un dato bibliográfico sobre lo que publicaron, y la fuente es la publicación misma (primaria); no necesita segunda fuente independiente |
+| P2 | El juez federal de Bariloche: "el titular nuevo juró en agosto de 2026" | Diario Judicial 12/8/2026 (3) | "[…] juró como juez del Juzgado Federal de Primera Instancia de San Carlos de Bariloche. Fue designado mediante Decreto 520/2026" | VERIFICADO | Ninguno. El dossier no lo nombra ni le atribuye conducta, y pide no nombrarlo: correcto |
+
+El dossier no atribuye ningún otro HECHO a una persona real con nombre (Gianibelli y Finlay solo se mencionan como advertencia).
+
+## HECHOS que usa el capítulo
+
+| # | Dato | Fuente citada (nivel) | Frase que lo sostiene (o falta) | Marca | Cambio en el dossier |
+|---|---|---|---|---|---|
+| H1 | CPPF pleno en la jurisdicción de General Roca desde el 4/11/2024, por la Res. MJ 216/2024 | PGN 65/2024 (1) | "se dispuso la plena entrada en vigencia del CPPF en la de General Roca, a partir del 4 de noviembre próximo (Resolución 216/24 del Ministerio de Justicia de la Nación)" | VERIFICADO | Ninguno |
+| H2 | Misma fecha en el cronograma | MPF-UNISA (1) | "General Roca (4 de noviembre de 2024)" | VERIFICADO | Ninguno |
+| H3 | Misma fecha y resolución | Palabras del Derecho 15/7/2024 (4) | "en la jurisdicción de la Cámara Federal de General Roca será desde el 4 de noviembre"; "Resolución N°216/2024" | SOLO NIVEL 4 (redundante con H1 y H2, de nivel 1) | Ninguno |
+| H4 | Sede fiscal descentralizada en Bariloche, dos auxiliares fiscales; las fiscalías anteriores "dejarán de existir como tales" | PGN 65/2024 (1) | "tres sedes descentralizadas, una de ellas con asiento en la ciudad de Viedma y otra en la ciudad de San Carlos de Bariloche"; "dos (2) en la de San Carlos de Bariloche"; "esas fiscalías dejarán de existir como tales" | VERIFICADO | Ninguno |
+| H5 | El Juzgado Federal de Bariloche depende de la Cámara Federal de General Roca | Diario Judicial 12/8/2026 (3) | La nota no lo dice con esas palabras: la jura "fue presidido por el presidente de la Cámara Federal de General Roca". La PGN 65/2024 incluye las fiscalías de Bariloche en "el ámbito territorial de la Cámara Federal de Apelaciones de General Roca" | VERIFICADO (por las dos fuentes juntas) | Ninguno |
+| H6 | MPF investiga (art. 90); los jueces no investigan (art. 9) | CPPF (1) | "tiene a su cargo la investigación de los delitos"; "los jueces no pueden realizar actos de investigación" | VERIFICADO | Ninguno |
+| H7 | Pedido del fiscal escrito u oral, con lugar, finalidad y motivos (art. 143); orden escrita con investigación, lugar, finalidad, día y autoridad que la ejecuta (art. 144) | CPPF (1) | "deberá requerirla por escrito o en forma oral"; "la indicación detallada del lugar o lugares"; "así como de la autoridad que la llevará a cabo"; "Podrá usarse la firma digital" | VERIFICADO | Ninguno |
+| H8 | Edificios públicos: sin regla de horario; aviso a los responsables salvo perjuicio (art. 141) | CPPF (1) | "no regirá para los edificios públicos y oficinas administrativas"; "deberá darse aviso a las personas a cuyo cargo estuvieran los locales, salvo que ello fuera perjudicial para la investigación" | VERIFICADO | Ninguno |
+| H9 | Copia de la orden "al que habite o posea el lugar"; identificación e invitación a presenciar; acta con resultado firmada por los presentes (arts. 145-146) | CPPF (1) | "entregándose una copia de ella al que habite o posea el lugar"; "deberá identificarse e invitará al notificado a presenciar el registro"; "se hará constar en el acta su resultado"; "El acta será firmada por los concurrentes" | VERIFICADO | Ninguno |
+| H10 | Dos testigos ajenos a la fuerza (art. 110) | CPPF (1) | "serán asistidos por DOS (2) testigos que no podrán pertenecer a la misma fuerza que intervino en el acto" | VERIFICADO | Ninguno |
+| H11 | Requisa personal: orden propia, a requerimiento de parte, auto fundado, advertencia, dos testigos (art. 137); sin orden solo en vía pública o lugar de acceso público (art. 138) | CPPF (1) | "El juez ordenará, a requerimiento de parte y por auto fundado, la requisa de una persona"; "se deberá advertir a la persona"; "en presencia de DOS (2) testigos"; art. 138 exige la "concurrencia" de los supuestos, entre ellos "Se practique en la vía pública, o en lugares de acceso público" | VERIFICADO | Ninguno |
+| H12 | El auto no entra en la orden del lugar | CPPF art. 144 (1) | Correcto; además el art. 137 incluye "el interior de los vehículos" entre lo que requiere orden de requisa | VERIFICADO | Agregada la referencia al art. 137 |
+| H13 | Datos informáticos: orden del juez por auto fundado (art. 151) | CPPF (1) | "El juez podrá ordenar a requerimiento de parte y por auto fundado, el registro de un sistema informático" | VERIFICADO | Ninguno |
+| H14 | Secuestro: inventario y "bajo custodia segura" (art. 156) | CPPF (1) | "serán inventariados y puestos bajo segura custodia, a disposición del MINISTERIO PÚBLICO FISCAL" | NO DICE ESO (la cita textual); el contenido, VERIFICADO | Cita corregida en las cuatro apariciones; agregado "a disposición del MPF". En la PROPUESTA 1, nota: quien dispone la custodia es la fiscalía, no el juez |
+| H15 | Domicilio real y procesal, "mantendrá actualizados esos datos" (art. 66) | CPPF (1) | "En su primera intervención, el imputado deberá denunciar su domicilio real y fijar su domicilio procesal; posteriormente mantendrá actualizados esos datos" | VERIFICADO | Ninguno |
+| H16 | Coerción: presentación periódica y prohibición de salir (art. 210 c y d), pedida por fiscal o querellante, decidida en audiencia (art. 223) | CPPF (1) | "La obligación de presentarse periódicamente"; "La prohibición de salir sin autorización previa del ámbito territorial que se determine"; "se formulará y decidirá en audiencia"; "No se podrá aplicar una medida de coerción sin expreso pedido" del fiscal o el querellante | VERIFICADO | Ninguno |
+| H17 | CP art. 255 y art. 261 (peculado), con penas | Código Penal (1) | Art. 255: "objetos destinados a servir de prueba ante la autoridad competente, registros o documentos confiados a la custodia de un funcionario público"; un mes a cuatro años. Art. 261: "reclusión o prisión de dos a diez años e inhabilitación absoluta perpetua"; "caudales o efectos cuya administración, percepción o custodia le haya sido confiada por razón de su cargo" | NO DICE ESO (en detalle: en el art. 255 "confiados a la custodia" califica a registros o documentos; falta "absoluta" en la inhabilitación); el contenido, VERIFICADO | Descripción corregida con las frases del código. La conclusión "si no es del Estado, no hay peculado" pasa a lectura propia, no dato de fuente, con la salvedad de los bienes privados bajo custodia |
+| H18 | Decreto 467/99: art. 59, art. 60 b, art. 30 | Decreto 467/99 (1) | Art. 59: "podrá suspenderse al agente hasta la finalización del mismo a su respecto"; art. 60 b: "sólo si en la respectiva causa administrativa no resultara sancionado"; art. 30: "al último domicilio conocido por la administración". También art. 54: 30 + 60 días | VERIFICADO | Ninguno (la aplicación a la CNEA sigue NO VERIFICADO, como dice el dossier) |
+| H19 | Allanamientos de causa federal en Bariloche con "integrantes de fuerzas federales"; un efectivo de la PFA murió viajando "junto a otros compañeros desde Neuquén" | ANBariloche 2/11/2021 (3) | "fueron encabezados por integrantes de fuerzas federales"; "un efectivo de la Policía Federal […] viajaba junto a otros compañeros desde Neuquén hacia Bariloche, ya que habían viajado a realizar los allanamientos" | VERIFICADO | Ninguno |
+| H20 | La PFA tiene una División Riesgo Radiológico y Nuclear; la ARN le dio aviso por el cesio-137 de Rosario | ARN 17/6/2026 (1) | "dando aviso inmediato a la Agencia Federal de Emergencias (AFE) y la División Riesgo Radiológico y Nuclear de la Superintendencia de Bomberos de la Policía Federal Argentina"; "fuente radiactiva de calibración de Cesio-137" | VERIFICADO | Agregado "de su Superintendencia de Bomberos" |
+| H21 | Guía AR 6 rev. 1 (Res. 5/2018): Cs-137, 1 × 10⁴ Bq y 10 Bq/g (Tabla 1, p. 8); por debajo "se ajustan a la Norma AR 10.1.1"; no aplica a fabricación, importación ni comercialización | ARN, Guía AR 6 (1) | Portada: "Aprobada por Resolución ARN Nº 5/18". Tabla 1 (p. 8 impresa, imagen leída por OCR): fila "Cs-137" con 1 × 10¹ Bq/g y 1 × 10⁴ Bq, con marca de progenie. Texto: "con valores inferiores a la actividad o a la concentración de actividad (cualquiera de las dos) […] se ajustan a la Norma AR 10.1.1"; no aplicable a "Fabricación de fuentes de radiación" e "Importación o exportación […] o comercialización". También: "Las recomendaciones de las Guías Regulatorias no tienen carácter obligatorio" | VERIFICADO | Agregado que la guía no es obligatoria (la norma es la AR 10.1.1) |
+| H22 | Discos Ludlum de Cs-137: plástico, 2,5 cm × 3,2 mm; 0,25, 0,5, 1, 5 y 10 µCi | Stuart Hunt, distribuidor (4) | "The sources are sealed within a plastic disk"; "2.5 cm × 3.2 mm (1.0 × 0.125 in.)"; 0.25, 0.50, 1.0, 5.0, 10 µCi de 137Cs | SOLO NIVEL 4 (dice eso; catálogo técnico, sin riesgo) | Ninguno |
+| H23 | Pronóstico SMN del lunes 11/5: miércoles 2/11, parcialmente nublado; jueves "el día más frío", −1/8, viento SO hasta 31 km/h; viernes "buena presencia de sol y muy escasa nubosidad", viento SO que baja a 12 después del mediodía; hielo en la calzada a la madrugada | ANBariloche 11/5/2026 (3) | "El jueves será el día más frío de la semana. La mínima tocará el grado bajo cero y la temperatura máxima apenas alcanzará los 8 grados"; "vientos del sector suroeste llegarán a los 31"; "buena presencia de sol y muy escasa nubosidad"; "bajarán a 12 después del mediodía, también desde el suroeste"; miércoles "mínima de 2 grados y una máxima de 11, cielo parcialmente nublado"; "hielo sobre la calzada durante las madrugadas". El jueves dice "mayormente nublado" (el dossier, "nublado") | VERIFICADO | Ninguno (diferencia menor) |
+| H24 | Changomás en el Alto con playa de estacionamiento; Diarco en Marcos Herman y Circunvalación, a poco más de un kilómetro | Río Negro 23/8/2023 (3) | "el exterior de la playa de estacionamiento" del "comercio del Alto de Bariloche"; "A poco más de un kilómetro de Changomás, en el mayorista Diarco, también ubicado sobre la avenida Marcos Herman en intersección con Circunvalación" | VERIFICADO | Ninguno ("descubierta" es inferencia razonable de "exterior") |
+
+## Fuentes de nivel 4
+
+| # | Fuente | Para qué | Marca |
+|---|---|---|---|
+| N1 | Palabras del Derecho 15/7/2024 | Fecha del CPPF en General Roca | SOLO NIVEL 4 (H3); redundante con dos fuentes de nivel 1 |
+| N2 | Stuart Hunt (catálogo Ludlum) | Tamaño y actividades de los discos | SOLO NIVEL 4 (H22); dato técnico sin riesgo |
+| N3 | gammaspectacular.com (foro) | Que el disco de 0,25 µCi se diseñe para el límite exento | No reabierto; el dossier ya lo deja NO VERIFICADO y no lo usa como HECHO |
+| N4 | Tradición contactista [D05, URI]; "Triángulo de las Bermudas del espacio" [AAS] | LEYENDA atribuida | No reabiertas; están en LEYENDA, atribuidas, y ya se auditaron en sus archivos |
+
+## Resumen de cambios en `dossiers/cap-10.md`
+
+1. Art. 156 del CPPF: cita corregida ("bajo segura custodia, a disposición del MINISTERIO PÚBLICO FISCAL") en las cuatro apariciones; nota en la PROPUESTA 1: la custodia la dispone la fiscalía, no el juez.
+2. Código Penal, arts. 255 y 261: descripción corregida con las frases del código ("inhabilitación absoluta perpetua", "reclusión o prisión"; en el 255, la custodia califica a registros o documentos).
+3. Nota para el escritor sobre el peculado: pasa de afirmación a lectura propia, con la salvedad de los bienes privados bajo custodia del Centro.
+4. ARN: la División Riesgo Radiológico y Nuclear es de la Superintendencia de Bomberos de la PFA.
+5. Guía AR 6: agregado que sus recomendaciones no son obligatorias (la norma es la AR 10.1.1).
+6. El auto fuera de la orden: agregada la referencia al art. 137 (interior de vehículos).
+
+Notas para el escritor: ningún dato que la ficha necesita cambia. Los cinco problemas del dossier se sostienen (sistema acusatorio, copia de la orden y dos testigos, sesiones que vienen con la denuncia, domicilio procesal contra suspensión administrativa sin prohibición de viajar, luz a las 19:00). Lista NO VERIFICADO del dossier: sin cambios (8 ítems).
+
+BLOQUEANTES: 0
