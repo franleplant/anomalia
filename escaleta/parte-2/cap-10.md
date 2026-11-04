@@ -116,7 +116,7 @@ El lector aprende que hay un poder del Estado detrás de la persecución (un jue
 - **Gastón** (cap-05): vuelve con un acto (las servilletas) y una ofensa.
 - **Ismael** (cap-05): en la tele del hall, defendiéndola.
 - **Las 3:12** (cap-03): en el acta, en boca del comisario.
-- **H-41** (cap-01, cap-07): una ausencia en una lista.
+- **H-41** (cap-01, cap-07): una ausencia en una lista. (Para el escritor: en cap-01 Kreimer dijo que iba "Al depósito de Protección Radiológica"; nadie pregunta ahí. Si alguien lo hiciera, la caja salió del depósito la misma noche del 14/4 con la firma de Kreimer: `facciones.md` §6.2.)
 - **El cronómetro de Raúl:** su estuche, que Lucía abre para darle cuerda (la manía hace algo en la escena).
 
 ## Exposición

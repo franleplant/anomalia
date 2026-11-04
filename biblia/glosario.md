@@ -41,3 +41,35 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | tosca | tosca | | cap-00 | |
 | malacate | malacate | | cap-00 | |
 | entibado | entibado | | cap-00 | |
+| Lucía | Lucía | física del grupo de análisis de superficies; protagonista de 2026 | cap-01 | en cap-01 el apellido (Etchart) no aparece en página; iniciales en los archivos: «LE_» |
+| Kreimer | Kreimer | maestro de Lucía; asesor del directorio para el lote Huemul | cap-01 | en documentos «O. Kreimer»; nombre de pila (Osvaldo) no dado en cap-01; firma los mensajes «O.»; dice «querida», «mirá», «nosotros» por el Centro |
+| el técnico | el técnico (de turno, de Protección Radiológica) | hombre de unos cincuenta con el dosímetro en la solapa | cap-01 | sin nombre |
+| el estudiante del Balseiro | el estudiante (del Balseiro) | hace horas en la sala del TOF-SIMS | cap-01 | sin nombre; el estudiante de «kelvin»: en cap-01 pregunta «¿A cuántos grados tenés la platina?» y Lucía lo corrige («No son grados, son kelvin»); es el mismo del «¿Salió algo?» |
+| el Centro | el Centro | Centro Atómico Bariloche | cap-01 | mayúscula; en cap-01 nunca se nombra completo |
+| el Balseiro | el Balseiro | Instituto Balseiro | cap-01 | |
+| la Bustillo | la Bustillo | avenida Bustillo | cap-01 | «la panadería de la Bustillo» |
+| el directorio | el directorio | | cap-01 | minúscula; «asesor del directorio» |
+| la gerencia | la gerencia | | cap-01 | minúscula |
+| Protección Radiológica | Protección Radiológica | sector del Centro | cap-01 | mayúsculas iniciales; también «el depósito de Protección Radiológica» |
+| Prensa | Prensa | área de prensa del Centro | cap-01 | mayúscula, en boca de Kreimer |
+| la Marina / la Armada | la Marina, la Armada | | cap-01 | Kreimer dice las dos: «Esas cosas de la Marina», «adonde diga la Armada» |
+| lote Huemul | lote Huemul | las cajas recuperadas del depósito de Buenos Aires | cap-01 | «lote» en minúscula; en la etiqueta de 2025, «LOTE HUEMUL» en mayúsculas |
+| H-41 | H-41 | la caja de plomo del sello de Zubiría | cap-01 | numeración del inventario de Lucía: H-1, H-2… con guion |
+| S.I.N. C.C. A. Zubiría | «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO» | sello lacrado de H-41 | cap-01 | texto que se repite idéntico; siglas con puntos por ser texto de época (excepción a «siglas sin puntos»); Lucía no sabe qué es S.I.N. |
+| renglón de H-41 | «H-41: retirada por O. Kreimer, 14/4, 17.40. Sin abrir. Fondo normal.» | lo que Lucía escribe al margen del inventario | cap-01 | texto que se repite idéntico; hora con punto (documento), no «17:40» |
+| renglón del inventario de H-41 | «H-41. Caja de plomo, 30 × 18 × 14 cm aprox. Trébol pintado a mano. Sello lacrado: S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO. Sin abrir. Fotos 0412 a 0414» | | cap-01 | texto de planilla |
+| Asesor del directorio para el lote Huemul | «Asesor del directorio para el lote Huemul» | lo que Kreimer escribe a mano en el formulario | cap-01 | |
+| Retiro sin apertura para tramitar disposición final | «Retiro sin apertura para tramitar disposición final» | «Motivo» del formulario de retiro | cap-01 | texto que se repite idéntico |
+| disposición final | disposición final | | cap-01 | sin comillas en la narración |
+| S-114 | S-114 | fragmento de roca clara, del tamaño de una uña, con una inclusión negra de unos ochenta micrones | cap-01 | con guion; caja de rocas, hilera 9; numeración S-101, S-102… |
+| TOF-SIMS | TOF-SIMS | espectrómetro del grupo | cap-01 | con guion |
+| HUEMUL_CATALOGO | HUEMUL_CATALOGO | carpeta del lote en el servidor | cap-01 | sin tilde, guion bajo |
+| ARTEFACTOS | ARTEFACTOS | subcarpeta para las corridas que no sirven | cap-01 | |
+| LE_S114_IR_01 | LE_S114_IR_01, LE_S114_IR_02, LE_S114_IR_03 | las tres corridas de iridio, en la carpeta personal de Lucía | cap-01 | sin la palabra Huemul |
+| Lo que no se mide dos veces no existe | «Lo que no se mide dos veces no existe, ¿no decís vos?» | la frase, dicha por Kreimer y atribuida a Lucía | cap-01 | texto que se repite idéntico |
+| frotis | frotis | | cap-01 | |
+| precámara | precámara | | cap-01 | sin guion |
+| perfilómetro | perfilómetro | | cap-01 | |
+| microsievert | microsievert | | cap-01 | la unidad en letras; la cifra en número, como dato de laboratorio («0,11 microsievert por hora»); en la cronología, µSv/h |
+| kelvin | kelvin | unidad de temperatura | cap-01 | minúscula, sin «grados»: «No son grados, son kelvin» |
+| bolas de fraile | bolas de fraile | facturas | cap-01 | también «medialunas de manteca, de grasa», «vigilantes» |

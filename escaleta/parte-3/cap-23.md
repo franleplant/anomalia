@@ -117,7 +117,7 @@ Ninguna pieza de la historia secreta.
 - **Funes** (cap-19): en el cuadro del video de Ismael, con un arma larga. Nadia no aparece (silencio declarado de R-14).
 - **Dekker** (cap-19): el correo.
 - **Kreimer** (en escena por última vez en cap-15): su nombre en la última línea de la Parte. Hace seis capítulos que no aparece en persona; se reactiva por la caja H-41, sin resumen.
-- **H-41** (cap-01, cap-07): el sello que Lucía midió el primer día.
+- **H-41** (cap-01, cap-07): el sello que Lucía midió el primer día. En cap-01 salió en el carrito de Protección Radiológica, con Kreimer al lado bajo el paraguas, rumbo "al depósito de Protección Radiológica"; "Kreimer se la llevó" sigue siendo lo que Lucía sabe (lo dice su renglón: «retirada por O. Kreimer»). Nadie pregunta en Protección Radiológica; si alguien lo hace, la caja salió de ahí esa misma noche con la firma de Kreimer (`facciones.md` §6.2).
 - **H-9** (cap-18, la foto en el teléfono de Pedro): un gesto, la mano sobre el bolsillo, sin sacarla.
 - **Javier y Rosa** (en escena por última vez en cap-18): la llamada perdida de Los Tilos y la de vuelta, en tres líneas (Javier pide «la caja»; Pedro va el sábado). Prepara el viaje del sábado 4 y el disparador de cap-24 sin adelantar "Lesen".
 

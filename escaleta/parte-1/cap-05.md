@@ -113,6 +113,7 @@ Ninguna. Progreso: P-001 (Constituyentes confirma), P-013 ("Tu padre también…
 - **RV-02**: "la nave", en el video de Ismael (vis. 3, como chiste); la piedra de Huemul (vis. 2).
 - **RV-05**: la figura con el pie que solo tenía el PDF de Kreimer y la cuenta no hecha (vis. 3: el lector va adelante); la contraseña que no cambia (vis. 1); las facturas, el traje grande (vis. 1); "la revisión es para protegerte" (vis. 1); "el equipo seguí usándolo, eso lo arreglo yo" (vis. 1: favor de maestro; cap-10 lee la sesión del 8/5 en el acta y cap-25 lo cobra).
 - **RV-08**: Lucía ve venir el destino de su padre (vis. 2).
+- **RV-05, refuerzo opcional:** el mensaje de Kreimer de cap-01, «no te enamorés de ninguna piedra», con la hora anotada en el margen del cuaderno, puede volver en la cuenta que Lucía no hace (al lado de uno de los cinco datos, sin sumar un sexto ni cambiar los cinco).
 - **PF-02** se abre: Gastón tuvo el borrador en la pantalla un miércoles a la tarde, y lo vio un testigo sin malicia (un hecho verdadero que admite dos lecturas).
 - Epígrafe: P-059 ("los muebles del Führer", la caja del tamaño de un ataúd, y la burla del agente, que rima con "la física de los marcianos").
 
@@ -138,7 +139,7 @@ En documento: el informe de Constituyentes, una tabla con la relación isotópic
 Pregunta: el correo de "P. Freire, capitán de navío (R)", «Tengo algo que creo que viene del mismo lugar que sus muestras.», leído como el de un loco, movido a una carpeta sin nombre, sin contestar y sin borrar (cap-04 cerró en dato; cap-06 cierra en imagen).
 
 ## Necesidades de investigación
-1. **Constituyentes:** forma de un informe de análisis isotópico (encabezado, tabla, incertidumbre, conclusión), para que el documento de la apertura sea verosímil (`plan-general.md` §8.5).
+1. **Constituyentes:** forma de un informe de análisis isotópico (encabezado, tabla, incertidumbre, conclusión), para que el documento de la apertura sea verosímil (`plan-general.md` §8.5). Rehacer las cuentas del dossier de cap-01 con los tamaños del texto cerrado: inclusión de unos 80 µm (no 10) dentro de un fragmento del tamaño de una uña (no 2 × 2 × 2 mm), del que se mandó un tercio con parte del grano; la masa de iridio disuelta es cientos de veces mayor, y la tabla tiene que reflejarlo.
 2. **Filtración a portales en la Argentina de 2026:** cómo sale una figura de un borrador a un portal (una cuenta anónima, un correo a redacciones) y cuánto tarda en llegar a la televisión.
 3. **Revisión de la CNEA:** qué figura administrativa anuncia un organismo así ("sumario", "revisión", "investigación preventiva") y qué consecuencias tiene antes de una suspensión (cap-10). Quién resguarda la muestra y los datos el mismo día (gerencia, Protección Radiológica), cómo es un precinto de laboratorio (faja, acta, firma). Si lo normal es suspender el acceso al instrumento, la ficha ya lo cubre: Kreimer, asesor del directorio para el lote, lo arregla con la gerencia (cap-08 lo usa).
 4. **Computadora compartida de laboratorio:** que sea verosímil una cuenta genérica del grupo, siempre abierta, en la computadora de análisis junto al instrumento, y que el usuario personal de la red del Centro abra el software del TOF-SIMS (y su registro de sesiones). Si un visor de PDF común permite corregir un pie sobre el PDF exportado (anotación o edición de texto).
