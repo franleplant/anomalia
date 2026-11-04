@@ -172,3 +172,39 @@ Cuadrado, porque el haz de pulverización barre un cuadrado; los de cap-01 tiene
 - [AUDITORÍA] La temperatura del lago en enero (8 °C, de un resultado de búsqueda; otra nota da 12 a 15 °C en diciembre).
 - [AUDITORÍA] La frase de Wermuth "within a week": una sola fuente (informe del agregado naval).
 - Nombres "Gastón Quiroga" y "Kreimer" en el CAB (una búsqueda, no concluyente).
+
+---
+
+## Actualización por el rediseño (2026-11-04)
+
+Ficha nueva: `escaleta/parte-1/cap-03.md` (rediseño; `decisiones.md`, entradas 6, 8 y 14). Cambios que tocan hechos: el corte y el envío a Constituyentes van el **lunes 20** (el tercio sale "en una caja a las cinco"); el mate con Gastón el miércoles 22 al mediodía; la cena con Susana y la estufa de tiro balanceado con llama amarilla el jueves 23; la sesión ajena es del miércoles 22 de 03:12 a 04:40; Kreimer cita a "un tal Ruysbroeck, en un tratado de 1702".
+
+### Qué sigue valiendo y qué no
+- **Sigue valiendo todo:** el corte (problemas 1 y 2, la opción A), Constituyentes, el registro y el cráter (problema 4, Respuestas 3, 7 y 8), la Anomalía de Gastón, el epígrafe. El bisturí ya no aparece en la ficha: el corte va "en un párrafo"; la sierra sigue siendo lo exacto.
+- **Sigue en pie el problema 3, ahora contra la ficha nueva.** La ficha dice "primeras heladas; el viernes amanece a −1 °C". El pronóstico publicado esa semana daba mínimas de unos 5 °C de lunes a viernes, lluvia el viernes hasta el mediodía con posible nieve mezclada, y **la primera mínima bajo cero recién el sábado 25 (−2 °C)** (ANBariloche, 22/4/2026, arriba) (3). Es pronóstico, no registro, pero no hay fuente para −1 °C el viernes 24. `PROPUESTA`: "el viernes amanece frío y mojado, cerca de cero" o mover la helada al sábado; si la ficha conserva el −1, es licencia sin respaldo.
+- **El envío cambia de día:** el dossier viejo hablaba de mandar el martes 21 o el viernes 24 ([D05] fijaba "recibida el 27/4"). Con el envío el lunes 20 a las 17:00 y el informe el martes 28 (cap-05), son ocho días: "una semana" de la ficha calza. La fecha de recepción del informe de [D05] tiene que correr al martes 21 o miércoles 22 (ver la actualización de `dossiers/cap-05.md`).
+
+### HECHO
+- **NECESARIO (beat 6, necesidad 3). La llama amarilla.** "El color de la llama siempre debe ser azul con los extremos transparentes"; "Una llama amarilla o anaranjada indica mal funcionamiento de los artefactos"; cuando falta oxígeno "se produce una combustión incompleta del combustible y se forma monóxido de carbono", un gas "inodoro, incoloro e insípido"; las verificaciones las hacen "instaladores matriculados" y solo se instalan artefactos aprobados por institutos avalados por el ENARGAS (ANBariloche, 7/5/2021, "Cinco claves para cuidarse del monóxido de carbono", https://www.anbariloche.com.ar/noticias/2021/05/07/80249-cinco-claves-para-cuidarse-del-monoxido-de-carbono) (3). Las mismas recomendaciones circulan en La Capital de Mar del Plata con el mismo título (resultado de búsqueda, no abierto) (3).
+- **TEXTURA (la línea exacta de una física).** Una estufa de **tiro balanceado** toma el aire de afuera y saca los gases afuera por un conducto doble, sin usar el aire del cuarto (principio general del artefacto; sin fuente técnica abierta: NO VERIFICADO). Por eso la llama amarilla en un tiro balanceado dice "quema mal, falta aire o el quemador está sucio", y el monóxido sale al patio **si el conducto está sano**; si el conducto está fisurado o mal sellado, entra. La línea correcta de Lucía, con la voz de dictar valores: "Llama amarilla: combustión incompleta, falta aire. Larga monóxido. Si el caño de afuera está sano, se va; si no, lo respirás vos." Nada de "explota" ni de "gas que se escapa": es otra cosa.
+- **NECESARIO (beat 1). Ruysbroeck es un nombre real.** Jan van Ruusbroec (Ruysbroeck), místico flamenco, nacido hacia 1293 en Ruisbroek, cerca de Bruselas, y muerto el 2 de diciembre de 1381 en Groenendaal; canónigo agustino, fundador de la abadía de Groenendaal (Britannica, "Jan van Ruysbroeck", https://www.britannica.com/biography/Jan-van-Ruysbroeck; Deutsche Biographie, "Ruusbroec, Jan van", https://www.deutsche-biographie.de/pnd118750496.html; ambos vistos en resultado de búsqueda, no abiertos: NO VERIFICADO el texto) (3, 1). **No escribió nada en 1702.** La cita de Kreimer es apócrifa a propósito (`decisiones.md`, entrada 12: citas apócrifas atribuidas con precisión sospechosa). Que el nombre sea el de un místico medieval real la vuelve más borgeana (el tratado es imposible para quien sabe) y no tiene riesgo de difamación (murió en 1381). **La nota del autor tiene que declararla inventada.** "Un tal Ruysbroeck" funciona: Kreimer no dice cuál.
+- **TEXTURA. Las anécdotas verdaderas de Kreimer** (Oklo, el ozono de Thiemens que imitó a un meteorito): están en [FIS], "Lo que la naturaleza hace y parece imposible", con fuente (2). Usar solo lo que ahí está verificado: "mayo de 1972, una planta francesa" para Oklo (la fecha tiene CONTROVERSIA, [FIS]).
+
+### LEYENDA
+- Nada nuevo.
+
+### INVENCIÓN NUESTRA
+- De la ficha: el tercer plato de Susana desde 2004 (P-142), «Es la misma.», «No estaba borracho las primeras noches.», la llave del garaje en el bolsillo, el tratado de Ruysbroeck de 1702 (apócrifo), la sesión de las 03:12 con el usuario de Lucía, el cráter de más, el pendrive.
+- **`PROPUESTA` — quién puede abrir una sesión con el usuario de otro** (necesidad 1, sin fuente nueva): un administrador del dominio de red del Centro puede restablecer una contraseña o habilitar un acceso; un asesor con cuenta de red gestionada por él mismo (R-6, R-21) puede tener la contraseña porque la tramitó. Lo verosímil para la página es no explicarlo: la sesión existe, con el usuario de ella. Que el software de IONTOF registre usuario, inicio y fin: sigue NO VERIFICADO para esa marca (práctica general documentada en el NIST, arriba).
+
+### Respuestas a la ficha nueva
+1. **Cómo registra el TOF-SIMS las sesiones y si otro puede abrir con el usuario de ella.** Lo que ya está arriba (Respuestas 3 y 7): práctica general documentada (NIST, 1), NO VERIFICADO para IONTOF; ver PROPUESTA.
+2. **Cuánto tarda Constituyentes.** Una semana es verosímil como favor entre colegas (digestión en tubo de Carius de uno a varios días; NO VERIFICADO el tiempo) (Respuesta 1 y TEXTURA "Cuánto tarda", arriba). Con envío el lunes 20 y el informe el martes 28, cierra.
+3. **La estufa de tiro balanceado con llama amarilla.** Combustión incompleta por falta de aire o quemador sucio; produce monóxido; en un tiro balanceado los gases salen afuera si el conducto está sano (ANBariloche, 3; el principio del artefacto, NO VERIFICADO con fuente técnica). Línea sugerida en HECHO.
+
+### NO VERIFICADO (de esta actualización)
+- Una helada el viernes 24 de abril de 2026 (el pronóstico daba la primera el sábado 25).
+- Principio técnico del tiro balanceado con fuente del ENARGAS o de un fabricante.
+- Biografía de Ruusbroec con página abierta (solo resultados de búsqueda de Britannica y la Deutsche Biographie).
+
+RIESGO de páginas: ninguna página visitada en esta actualización intentó dar instrucciones.

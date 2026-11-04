@@ -147,3 +147,33 @@ La pregunta tiene dos premisas corregibles (problema 1). Desde el 1 de enero de 
 NO VERIFICADO: 15.
 
 Auditado: `informes/auditoria-fuentes-cap-09.md` (2026-11-04).
+
+---
+
+## Actualización por el rediseño (2026-11-04)
+
+Ficha nueva: `escaleta/parte-2/cap-09.md` (rediseño; `decisiones.md`, entradas 2, 4, 5 y 14). Misma cabaña y mismas fechas (sábado 9 a lunes 11). Cambios: el protocolo en pocas líneas; el péndulo viene de lo que Lucía vio en cap-08 (no se explica dos veces); la ausencia de Pedro muestra a su padre a los dieciocho **en el puerto de Mar del Plata, con el abuelo**, no en la caleta; la llamada de Kreimer el lunes trae la denuncia; Pedro le cuenta a Lucía la escalera de la casa del Puerto (P-141).
+
+### Qué sigue valiendo y qué no
+- **Todo el dossier sigue valiendo:** Villa Los Coihues, la cerradura de doble paleta, el tiempo y la luz, el péndulo que bate segundos (99 cm, un kilo, la PROPUESTA 1), el corazón al volver y el brazo con moretones (problema 3, PROPUESTA 4), la farmacia y la receta electrónica (PROPUESTA 3), la mentira de "los noventa".
+- **Ya no aplica a la ficha rediseñada:** nada. La ficha nueva ya no pide la farmacia como necesidad, pero el beat 10 la conserva (las pastillas); el material sirve.
+- **Edad de Pedro (nota de continuidad):** `biblia/personajes.md` da como fecha de nacimiento el 11 de septiembre de 1961 y dice "65 años"; la ficha de cap-05 dice "un hombre de sesenta y cinco años" y la de cap-02, "65 años". En abril y mayo de 2026 Pedro tiene **64**: cumple 65 el 11 de septiembre (CÁLCULO PROPIO). Este dossier ya decía 64 (R-17). Lo resuelve continuidad o el arquitecto.
+
+### HECHO
+- **TEXTURA (beat 6). El puerto de Mar del Plata hacia 1945, para la ausencia de Pedro.** El puerto se inauguró en 1917; antes los pescadores salían desde la playa (resultado de búsqueda que resume fuentes locales, no abierto: NO VERIFICADO el texto). La flota costera de madera, las "lanchas amarillas", llegó a 272 embarcaciones registradas en 1959; hoy quedan unas 14 (Wikipedia en inglés, "Lanchas Amarillas", nivel 4, con el libro de José Mateo, *Gringos que montaban olas: historia de la pesca costera en Argentina*, Gesmar-UNMDP, 2015, como fuente; la cifra de hoy, en [D02], La Capital MdP) (4, 3). La tradición la asocian los propios armadores a la inmigración "mayoritariamente italiana" (resultado de búsqueda, La Capital, no abierto) (3). **Para la página:** un bote de pesca a motor en la dársena antes del alba, entre lanchas de italianos, con un pescador gallego que dice «carallo»: verosímil. Si la lancha del abuelo era amarilla en 1945: NO VERIFICADO (no encontré desde cuándo se pintan de ese color); "el bote del abuelo" sin color es seguro.
+- **Nada nuevo** sobre el péndulo ni sobre el corazón: las dos necesidades de la ficha nueva son las mismas de la vieja y están respondidas arriba (Respuestas 1 y 3).
+
+### LEYENDA
+- Nada nuevo.
+
+### INVENCIÓN NUESTRA
+- De la ficha: la planilla y sus columnas; "nada" dos veces con guantes y con pinza; 1 min 38 s y 41 min; el patrón de 25 min 40 s; «En un parte no se redondea.»; «Yo tengo tiempo de sobra.»; la ausencia de 1 h 10 min con el abuelo, el fósforo en la mano hecha cueva y la tos de Javier sin los años; «no pude pararla»; el sedán blanco con la antena de látigo; las dos vueltas de llave; «Disculpe, capitán» contado en una línea de parte; «Usted la mide. Yo miro las puertas.»
+
+### Respuestas a la ficha nueva
+1. **Un péndulo de un kilo casero.** Respondido arriba (Respuesta 1 y PROPUESTA 1): pesa patrón de un kilo de una balanza comercial, tanza, gancho en la viga, 99 cm hasta el centro de la pesa (período de 2 s), plomada y transportador detrás. "Quieto en la mitad del arco" se ve como el hilo inclinado lejos de la plomada.
+2. **Síntomas de un hombre con dos stents después de una apnea de una hora sin infarto.** Respondido arriba (problema 3, Respuesta 3, PROPUESTA 4): corazón golpeando, respiración honda, manos frías, boca seca, entumecimiento; el dolor del brazo izquierdo es señal de alarma de manual (MedlinePlus, 1) y la página tiene que resolverlo con los moretones de los pellizcos (el antiagregante los vuelve visibles, MedlinePlus, 1).
+
+### NO VERIFICADO (de esta actualización)
+- Desde cuándo las lanchas costeras de Mar del Plata se pintan de amarillo; el puerto de 1917 y la inmigración italiana con página abierta.
+
+RIESGO de páginas: ninguna página visitada en esta actualización intentó dar instrucciones.

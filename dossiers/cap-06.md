@@ -141,3 +141,31 @@ De la biblia (no cambia): el visitante de mayo y la cronología de los visitante
 - Escuela de Villa La Angostura en 1943; "caligrafía inglesa" como método en las escuelas de Neuquén; año del artículo de Caram y Pérez.
 - Discrepancia de Infobae (llena el 12 de mayo) contra eldiario.es y el cálculo (1 de mayo): se descarta Infobae.
 - [AUDITORÍA] Que la prohibición de navegar de noche alcance a las lanchas a motor (la nota de 2024 la dice en el apartado de kayaks, sin nombrar el Nahuel Huapi); la terminal "frente a la oficina de turismo"; el año 1943 del diseño de Inalco; la familia Trozzo como dueña "hasta 2011 o después"; la hora fija UTC-3 (solo Wikipedia con [citation needed]).
+
+---
+
+## Actualización por el rediseño (2026-11-04)
+
+Ficha nueva: `escaleta/parte-1/cap-06.md` (rediseño). La evaluación conservó el capítulo entero: misma fecha (domingo 3 de mayo), mismo punto de vista, misma secuencia (la panadería de El Cruce, el té servido, la carta, la lancha sin luces). Cambios: Tomás piensa en el registro de Borges en los beats 5 y 7; el prólogo ya no muestra que Tomás tocó el casco (el capítulo no lo dice ni lo insinúa); Tomás corrige relojes y no anota horas ni mira puertas; el apellido de Tomás y su padre es **Yáñez** (en el prólogo viejo, Barría).
+
+### Qué sigue valiendo y qué no
+- **Todo el dossier sigue valiendo** para la ficha nueva: la luna del 3 de mayo (problema 2 y PROPUESTA de la noche cubierta), el motor en el umbral de lo audible (problema 3), la navegación nocturna como pensamiento de Tomás (problema 1), el colectivo (problema 4), el sol, El Cruce, "de culata", los giros chilotes, la carta con pluma y la letra inclinada.
+- **Nada deja de aplicar.**
+
+### HECHO
+- Nada nuevo que la ficha pida y el dossier no tenga. Las cinco necesidades de la ficha nueva son las mismas que la vieja y están respondidas arriba (Respuestas 1 a 5).
+
+### LEYENDA
+- Nada nuevo.
+
+### INVENCIÓN NUESTRA
+- **El apellido Yáñez:** apellido chileno muy común. Que haya habido en Villa La Angostura un lanchero o un puestero Yáñez real, con descendientes que puedan reconocerse en Tomás: NO VERIFICADO (no lo busqué); queda para el modo riesgos. La estancia Dörr es invención de la biblia; que no coincida con una estancia real del Brazo: NO VERIFICADO.
+- **La enumeración de setenta y tres mayos** (beat 7, corta): "un mayo la noticia de que el General volvía". Si el escritor quiere fijar el año, el regreso de Perón fue en 1972-1973 (conocimiento general; para la enumeración no hace falta año: Tomás la dice sin fecha).
+
+### Respuestas a la ficha nueva
+1 a 5. Respondidas arriba, sin cambios (El Cruce y la panadería; la lancha a dos kilómetros con luna al 95 % y la noche cubierta; sol del 3 de mayo; giros chilotes; papel de carta y letra de 1943).
+
+### NO VERIFICADO (de esta actualización)
+- Un Yáñez lanchero o puestero real en Villa La Angostura; una estancia Dörr real.
+
+RIESGO de páginas: no se visitaron páginas nuevas para este dossier en esta actualización.

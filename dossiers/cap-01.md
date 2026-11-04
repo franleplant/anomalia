@@ -165,3 +165,42 @@ La figura existe en la administración pública nacional: el Decreto 1.421/02, a
 - Las tapas de los diarios de 1952 (luto por Eva Perón, etc.).
 - Un oficial real de apellido Zubiría en la Armada de los cuarenta (búsqueda sin resultado, no concluyente).
 - [AUDITORÍA] La abreviatura "CC" (solo nivel 4); que Sütterlin no entrara a las escuelas austríacas (solo nivel 4); que el traductor no lea Kurrent (solo nivel 4, comercial); COLEX 1955-1963 (solo Wikipedia); Bíró: llegada en 1943, Eterpen desde 1945 y el origen de "birome"; la parada de colectivo "Centro Atómico".
+
+---
+
+## Actualización por el rediseño (2026-11-04)
+
+Ficha nueva: `escaleta/parte-1/cap-01.md` (rediseño; `decisiones.md`, entradas 4, 6, 8 y 14). Cambios que tocan hechos: S-114 sale de la caja 1997-3; el gancho es el sobre con «11/97. Ir: 0,62? no cierra. R. E.» (P-138, HS-16 ampliada); la orden de retiro de H-41 la trae Protección Radiológica y Kreimer firma la custodia; plazo "antes del 29 de mayo" (P-139).
+
+### Qué sigue valiendo y qué no
+- **Sigue valiendo todo lo de la cifra** (iridio en capas, 0,731 / 0,729 / 0,731, período de unos 24 nm, natural ¹⁹¹Ir/¹⁹³Ir = 0,593), Protección Radiológica, el sello, el manuscrito, la "disposición final" en sus dos jergas, el clima del 13 al 15 de abril. La ficha nueva expresa la proporción como ¹⁹¹Ir/¹⁹³Ir (0,593 natural; 0,731 en S-114), que es el cociente de espesores de este dossier: coherente. CÁLCULO PROPIO: 0,3723/0,6277 = 0,5931 (CIAAW).
+- **El problema 3 (el asesor no ordena) quedó resuelto por la ficha**: la orden viene firmada por la Gerencia y Kreimer firma la custodia como "asesor responsable del lote".
+- **Nada del dossier viejo deja de aplicar.**
+
+### HECHO
+- **NECESARIO (beat 10, necesidad 2). Qué podía medir iridio en el CAB en 1997: el reactor RA-6 y la activación neutrónica.** El TOF-SIMS llegó en 2019 [FIS]: en 1997 no existía. Lo que el CAB sí tenía era el **RA-6**, reactor experimental de 1 MW que opera desde 1982 (Wikipedia, nivel 4, vía [FIS]); hoy alberga un laboratorio de análisis por activación neutrónica para muestras ambientales y geológicas (CNEA, "RA-6: aplicaciones", [FIS]) (1). Que ese laboratorio midiera en 1997: NO VERIFICADO (la página es de hoy). El iridio se mide por activación con dos reacciones: ¹⁹¹Ir(n,γ)¹⁹²Ir y ¹⁹³Ir(n,γ)¹⁹⁴Ir; la primera "offers greater sensitivity" que la segunda, y las constantes k0 y Q0 de la primera "have been lacking" hasta un trabajo de 2014 (Chilian, Sneyers, Vermaercke y Kennedy, "Measurement of k0 and Q0 values for iridium isotopes", *Journal of Radioanalytical and Nuclear Chemistry* 300(2):609-613, 2014; resumen en https://researchportal.sckcen.be/en/publications/measurement-of-k0-and-q0-values-for-iridium-isotopes/) (2). Es decir: en 1997 un físico que quisiera sacar la proporción de los dos isótopos de iridio de las dos actividades (¹⁹²Ir, de unos 74 días; ¹⁹⁴Ir, de unas 19 horas: vidas medias de conocimiento general, NO VERIFICADO con fuente abierta) dependía de constantes nucleares y de un espectro de neutrones mal conocidos. **Consecuencia (CÁLCULO PROPIO):** una proporción con incertidumbre de varios por ciento, quizá más, que puede quedar entre lo natural y lo raro: un número con signo de pregunta. «Ir: 0,62?» es exactamente lo que da un método que ve algo raro y no tiene precisión para decidir.
+- **TEXTURA. Raúl, "espectrometrista".** La biblia lo llama así (HS-16). La activación neutrónica se lee por **espectrometría gamma** (las líneas del ¹⁹²Ir y del ¹⁹⁴Ir en un detector de germanio): un espectrometrista gamma del CAB en 1997 es coherente con el instrumento que había. La ficha no necesita nombrar el método; si el escritor quiere una palabra, "activación" o "el reactor".
+- **NECESARIO (necesidad 3). "Disposición final" antes de 1998.** La Ley 25.018 (1998) fija la "disposición final" como etapa de la gestión de residuos radiactivos (arriba, HECHO) (1). La CNEA ya trabajaba en almacenamiento definitivo desde fines de los setenta (artículo de la revista *Redes*, UNQ, resultado de búsqueda, no abierto) (2) y el Área de Gestión de Ezeiza hacía disposición en trincheras antes de cambiar de método (pregunta de Diputados, resultado de búsqueda, sin fecha) (1). Que la expresión se estarciera en cajas de la CNEA en 1997: NO VERIFICADO; que circulara en la jerga nuclear y administrativa de esos años es verosímil (la jerga de bienes del Estado la usa también, arriba).
+- **TEXTURA. El inventario de 1953 y quién lo escribe.** En 1953 la conducción de la energía atómica ya era de la Marina (Iraolagoitía desde 1952) [HUE; investigación, "Huemul era del Ejército y la Aeronáutica; la Marina llega al final"] (2). Un "escribiente de la Aeronáutica" inventariando remanentes de Huemul en 1953 no es imposible (la Aeronáutica estuvo en el origen del proyecto), pero es menos natural que uno de la Marina o de la Dirección Nacional de la Energía Atómica. Quién inventarió Huemul en 1953: NO VERIFICADO. Ver PROPUESTA.
+
+### LEYENDA
+- Nada nuevo.
+
+### INVENCIÓN NUESTRA
+- De la ficha y la biblia: la caja 1997-3, la carpeta de sobres por posición de bandeja, el sobre con la letra de Raúl, «11/97. Ir: 0,62? no cierra. R. E.» (HS-16), el inventario de 1953 y su asiento sobre la piedra "tibia al tacto", la orden de retiro, el concurso de junio.
+- **`PROPUESTA` — cómo midió Raúl en 1997.** Activación neutrónica en el RA-6, con espectrometría gamma. Un promedio del fragmento, no las capas (HS-16: "solo un promedio raro"). **Por qué 0,62 y no 0,731:** si la inclusión es la misma, un promedio sin errores daría 0,731. Hay dos lecturas verosímiles, para que el arquitecto elija una o deje las dos en la duda de Raúl: (a) el método: constantes nucleares y espectro de neutrones mal conocidos en 1997 (HECHO arriba) sesgan la proporción y la acercan a lo esperado; (b) la mezcla: si en la muestra de 1997 había iridio natural además del de la inclusión (un fragmento más grande, otra fase con iridio común, o contaminación de un crisol), un 0,62 equivale a que solo una quinta parte del iridio medido venía de la inclusión (CÁLCULO PROPIO: fracción de ¹⁹¹Ir 0,3827 en la mezcla, entre 0,3723 natural y 0,4223 de la inclusión). Las dos son coherentes con "no cierra" y con el signo de pregunta. La página no explica nada de esto.
+- **`PROPUESTA` — el escribiente de 1953.** "Un escribiente de la Marina" o "de la Dirección" en lugar "de la Aeronáutica", salvo que el arquitecto quiera la rareza a propósito (ver HECHO).
+- **`PROPUESTA` — la carpeta de sobres.** Lo verosímil en un archivo de muestras (práctica general, sin norma de la CNEA encontrada: NO VERIFICADO): una carpeta de cartón con un sobre por posición de bandeja, numerados como la bandeja ("1997-3 / B2 / 14"), con el rótulo viejo pegado o copiado y anotaciones a lápiz de quien midió. Que Raúl escribiera debajo del rótulo de 1953 es coherente con esa costumbre.
+
+### Respuestas a la ficha nueva
+1. **Sobres de identificación en una caja de la CNEA de 1997.** Verosímil; norma o práctica documentada de la CNEA: NO VERIFICADO. Ver PROPUESTA.
+2. **Qué instrumento del CAB podía medir en 1997 la proporción de iridio, y qué promedio daría una estructura en capas.** El RA-6 (desde 1982) con activación neutrónica y espectrometría gamma; que el laboratorio de activación funcionara en 1997: NO VERIFICADO. Un promedio exacto de capas puras da la misma cifra que el cociente de espesores (0,731). "0,62?" pide un método impreciso o una mezcla con iridio natural (PROPUESTA). El orden de magnitud es correcto: está entre lo natural (0,593) y lo de la inclusión (0,731), a un 5 % de lo natural, que es justo lo que un método de 1997 no podía separar del error.
+3. **El estarcido de "disposición final" en 1997.** La expresión es de la jerga nuclear y de bienes del Estado; la ley que la fija es de 1998 y la práctica de disposición de la CNEA es anterior. El formato del estarcido: NO VERIFICADO; mayúsculas de plantilla, "DISPOSICIÓN FINAL", con el año o el número de partida al lado, es verosímil.
+
+### NO VERIFICADO (de esta actualización)
+- Que el laboratorio de activación del RA-6 midiera en 1997; vidas medias del ¹⁹²Ir y el ¹⁹⁴Ir con fuente abierta.
+- Quién inventarió Huemul en 1953.
+- Práctica de la CNEA para sobres de identificación de muestras; formato de un estarcido de disposición final en 1997.
+- Los artículos de *Redes* (UNQ) y de Diputados sobre la disposición de residuos (resultados de búsqueda).
+
+RIESGO de páginas: ninguna página visitada en esta actualización intentó dar instrucciones.

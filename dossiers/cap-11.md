@@ -134,3 +134,42 @@ No encontré ninguna con fuente (NO VERIFICADO). Que una rotisería o casa de co
 RIESGO de páginas: ninguna página visitada intentó dar instrucciones.
 
 Auditoría de fuentes (2026-11-04, llamada independiente): ver `informes/auditoria-fuentes-cap-11.md`. Cambios: centenario (cita textual, sin «cuna»; puertas abiertas a NO VERIFICADO), FRUS doc. 124 agregado, expediente del FBI de The Black Vault marcado como solo nivel 4, AFP como segunda fuente de Shark Island.
+
+---
+
+## Actualización por el rediseño (2026-11-04)
+
+Ficha nueva: `escaleta/parte-2/cap-11.md` (rediseño; `decisiones.md`, entradas 3, 4, 9 y 14). Mismas fechas (domingo 17 a miércoles 20 de mayo) y mismos lugares. Cambios: Rosa le muestra a Lucía las entradas de **marzo** («suai», «drai», «jérshel»; el ruido con la lengua del 28/3), que el lector no vio; la casa del Puerto con el cartel de «DEMOLICIÓN» y el ropero vacío por la ventana (pago de P-140); Malena pide otra vez la foto del recibo y Pedro dice «No.»; la silla de Javier mira hacia el mar.
+
+### Qué sigue valiendo y qué no
+- **Sigue valiendo todo:** el traductor (problemas 1 y 2), el Día de la Armada del domingo 17 (problema 3), los memos y el FBI real después de 1947 (problema 4, Respuesta 3, PROPUESTA de dónde los encuentra Malena), el sol, la luna y los pronósticos, la Ley 26.529 y las fotocopias, las harineras, Huemul contra la isla de Javier.
+- **Sigue en pie el problema 1:** la ficha nueva conserva «Quien busca a un hombre no busca una caja.» como salida del traductor; el traductor da «Si buscas un hombre, no buscas una caja.» (prueba reproducible, arriba). Corregir en la ficha o en la prosa.
+- **La rotisería del caldo:** la ficha nueva ya no pide la necesidad 4, pero el beat 1 conserva el caldo comprado; la Respuesta 4 sirve.
+
+### HECHO
+- **NECESARIO (beat 2, necesidad 1). Qué son «suai», «drai» y «jérshel».** Dos números y un nombre:
+  - **«suai»** es *zwei* (dos) en alemán, que se pronuncia con [ts] inicial; en ídish el dos es *tsvey* (fuentes de nivel 4: languagesandnumbers.com y Wiktionary, vistas en resultado de búsqueda, no abiertas). Una oreja hispanohablante que no tiene [ts] lo oye como "s": «suai» calza mejor con el alemán que con el ídish (CÁLCULO PROPIO de fonética, sin fuente).
+  - **«drai»** es *drei* (tres) en alemán o *dray* en ídish: suenan igual; las dos grafías llevan a «drai».
+  - **«jérshel»** es **Hershel**, nombre de pila ídish, diminutivo de *Hirsh* ("ciervo"), forma vernácula del hebreo *Tzvi*; variantes Herschel, Hirshel (sitios de nombres en inglés y JewishGen, vistos en resultado de búsqueda, nivel 4, no abiertos: NO VERIFICADO con fuente académica). En el castellano del Paraguay la *h* aspirada extranjera se escribe con *j*: «jérshel» es la grafía natural de Rosa (conocimiento general, sin fuente).
+  - **Conclusión:** «suai», «drai» y «jérshel» no son polaco (dos y tres en polaco son *dwa* y *trzy*; conocimiento general). Son lo que la biblia pide: nombres y números de la lista de Hanna, que recita "en polaco, en ídish, en húngaro y en alemán" (`historia-secreta.md`, HS-04): dos números en alemán (o ídish) y un nombre ídish entre ellos. Coherente con "nombres, y entre los nombres, números" de cap-08. Se leen como ruido (O-19).
+  - **Una observación de grafía, para el arquitecto (no es corrección):** en la ortografía del guaraní, *ch* se pronuncia [ʃ], como la *sh* inglesa (conocimiento general; NO VERIFICADO con fuente abierta). Una enfermera paraguaya bilingüe podría escribir el sonido [ʃ] como *ch* («jérchel», «es chraib mit») y no como *sh*, que es grafía del inglés. «sh» queda verosímil si Rosa la tomó del inglés de la tele; el glosario ya fijó «jérshel» y «es shraib mit» (`biblia/glosario.md`): no cambiar sin decisión.
+- **NECESARIO (beat 7, P-140). El cartel de demolición tres semanas después del boleto.** El boleto del jueves 30 de abril no transfiere el dominio: obliga a escriturar (CCyC y iProfesional, ver la actualización de `dossiers/cap-04.md`) (1, 3). Un permiso municipal de demolición en Mar del Plata lo pide el propietario o quien tenga su autorización: requisitos y plazos, NO VERIFICADO (no lo busqué en esta llamada). **Consecuencia:** el lunes 18 de mayo la casa es todavía de Javier; un cartel del desarrollador que dice «DEMOLICIÓN» es verosímil como anuncio o como apuro del comprador si el boleto le dio la posesión, no como obra en curso. `PROPUESTA` en INVENCIÓN NUESTRA.
+- **NECESARIO (necesidad 2). Los memos del FBI son ficticios.** Respondido arriba (problema 4 y Respuesta 3): ningún documento real del FBI nombra Bariloche ni Inalco [NAZ]; el FBI retiró sus agregados de América Latina en 1947 (FRUS, 1); la oficina de Buenos Aires actual es de 1997 (DOJ OIG, 1). Malena no puede presentarlos con archivo, número ni fecha verificables; la nota del autor los declara inventados.
+
+### LEYENDA
+- Nada nuevo (Hitler en Bariloche e Inalco, atribuida, arriba).
+
+### INVENCIÓN NUESTRA
+- De la ficha: las entradas de marzo («suai», «drai», «jérshel»; «28/3, 03.40. Dijo:» y el ruido con la lengua «como para llamar a un caballo. No es guaraní.»), la isla de piedra con dunas, niebla y cadenas, «una galería de madera», «una señora que canta», «Wer einen Mann sucht, sucht keine Kiste.», «Hitler.», las fotocopias, el mensaje que expone a Lucía, el cartel, Malena con la regla, «¿Ahora sí?» «No.», «Una fuente.», «pa», «Mi viejo cumplió.», «Saludala a Lucía, que no se olvide de comer.», «Tu viejo fue un buen marinero, Pedro. Cumplió.»
+- **`PROPUESTA` — el cartel.** Un cartel de obra del desarrollador con el render del edificio y «DEMOLICIÓN» o «PRÓXIMAMENTE», colgado en la fachada con permiso del vendedor que firmó el boleto (Pedro lo firmó sin leer la cláusula, o la leyó y no tenía cómo negarse: la seña ya estaba en Los Tilos). Así la imagen se sostiene sin obra en curso: la casa entera, el ropero vacío por la ventana, y el cartel. Si el boleto dio la posesión, el desarrollador ya tiene la llave; si no, Pedro todavía la tiene (ver la PROPUESTA de la seña en `dossiers/cap-04.md`).
+
+### Respuestas a la ficha nueva
+1. **Grafía de los números como los oiría una enfermera paraguaya.** «suai» = *zwei*, «drai» = *drei*/*dray*, «jérshel» = Hershel (nombre ídish). Las grafías del glosario son verosímiles; la *j* por la *h* aspirada es natural en el castellano del Paraguay; la *sh* es la opción menos guaraní (ver la observación). Fuentes de nivel 4, NO VERIFICADO con fuente académica.
+2. **Los memos del FBI sobre Bariloche e Inalco son ficticios.** Arriba (problema 4, Respuesta 3, PROPUESTA (a)): sin archivo, número ni fecha en página; la nota del autor lo dice.
+
+### NO VERIFICADO (de esta actualización)
+- Números ídish y el nombre Hershel con fuente académica (solo sitios de nivel 4 vistos en búsqueda).
+- La pronunciación de *ch* en guaraní con fuente abierta; la convención paraguaya de *j* por *h* aspirada.
+- Requisitos y plazos de un permiso de demolición en Mar del Plata; si el boleto da la posesión.
+
+RIESGO de páginas: ninguna página visitada en esta actualización intentó dar instrucciones.

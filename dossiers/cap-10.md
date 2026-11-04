@@ -15,7 +15,7 @@ Días de la semana comprobados con Python: miércoles 13, jueves 14, viernes 15 
 
 2. **La orden no se lee: se entrega en copia.** El código manda entregar copia a quien está a cargo del lugar e invitarlo a presenciar el registro (CPPF, art. 145). El comisario puede leer el encabezado en voz alta, pero el gesto que exige la ley es darle la hoja. Y hacen falta **dos testigos que no sean de la fuerza** (art. 110). En un pabellón del CAB los testigos más a mano son dos empleados del Centro: si uno es un colega, Lucía firma su mentira delante de él.
 
-3. **Las sesiones del 22/4 y del 8/5 no salen del allanamiento: vienen con la denuncia.** Los registros del software son de la CNEA; la denuncia los adjunta y la orden los transcribe entre los motivos. Lo que Lucía oye en boca del comisario es la orden (sus motivos), no el acta. El acta es lo que se escribe después: lo que se encontró, lo que se secuestró, la respuesta de ella. La lista de cajas con «trescientas tres» es el **inventario del secuestro** (art. 156), dentro del acta. Así funciona el beat 2 tal como está, con una palabra cambiada.
+3. **Las sesiones del 22/4 y del 8/5 no salen del allanamiento: vienen con la denuncia.** (La fecha 8/5 ya no aplica a la ficha rediseñada: es el 7/5 a las 22:40.) Los registros del software son de la CNEA; la denuncia los adjunta y la orden los transcribe entre los motivos. Lo que Lucía oye en boca del comisario es la orden (sus motivos), no el acta. El acta es lo que se escribe después: lo que se encontró, lo que se secuestró, la respuesta de ella. La lista de cajas con «trescientas tres» es el **inventario del secuestro** (art. 156), dentro del acta. Así funciona el beat 2 tal como está, con una palabra cambiada.
 
 4. **"Fijar domicilio" es procesal (penal); la suspensión es administrativa (CNEA). Son dos papeles.** El penal: en su primera intervención, la imputada denuncia domicilio real y fija domicilio procesal (art. 66). Prohibirle salir de la ciudad es una **medida de coerción** que solo puede imponer un juez, a pedido del fiscal, **en audiencia** (arts. 210 y 223): no puede venir en un acta de allanamiento. El administrativo: la CNEA la suspende por el art. 59 del Decreto 467/99 (proceso originado en hechos del servicio) [D05]. Ninguno de los dos papeles le prohíbe viajar. **El viaje de cap-10 a cap-15 no es una falta.** Conviene que la "línea que lee dos veces" sea la ausencia de esa prohibición o la frase de art. 66 ("mantendrá actualizados esos datos"): si se muda, tiene que avisar; si viaja, no.
 
@@ -199,3 +199,38 @@ De la biblia (no cambia): la astilla, R5, R7, R9, R10, R18 (`sistema.md`); la Cu
 - Cálculos propios: sol y luna (fórmula NOAA, Python); campo (IGRF-14, `ppigrf` 2.1.0).
 
 Ninguna página intentó dar instrucciones.
+
+---
+
+## Actualización por el rediseño (2026-11-04)
+
+Ficha nueva: `escaleta/parte-2/cap-10.md` (rediseño; `decisiones.md`, entradas 4, 5, 6 y 14). Cambios que tocan hechos: la denuncia de la CNEA viene de la faja cortada en cap-07 y de la sesión del **jueves 7 de mayo a las 22:40** (no del viernes 8); el lote va a depósito judicial; la escena del guante es en el **estacionamiento de un supermercado de la avenida de los Pioneros**, viernes 15 a las 19:00, "de noche, con la luz anaranjada de las columnas y la escarcha en los autos"; Lucía reconoce a Ibarra por los guantes que Pedro le describió.
+
+### Qué sigue valiendo y qué no
+- **Sigue valiendo todo:** el sistema acusatorio federal en Bariloche (problema 1), la copia de la orden y los dos testigos (problema 2), las sesiones que vienen con la denuncia (problema 3), domicilio y coerción (problema 4), la suspensión (Decreto 467/99, art. 59), la Policía Federal y su División Riesgo Radiológico y Nuclear, el depósito judicial (PROPUESTA 1), la tabla de la Anomalía para las servilletas, "la mitad" de Raúl, el sol del viernes 15.
+- **Corrección de fecha:** donde este dossier dice "el 8 de mayo a las 22:40" (problema 3 y PROPUESTA 2), la ficha rediseñada dice **el 7 de mayo a las 22:40** (cap-07 y cap-08 nuevos: la sesión abierta el jueves). La línea de la orden queda: «…sesiones iniciadas con el usuario de la investigadora el 22 de abril a las 03:12 y el 7 de mayo a las 22:40, la última con la observación "muestra no inventariada"».
+- **Sigue en pie el problema 5, ahora contra la ficha nueva:** a las 19:00 del viernes 15 el sol se puso hacia las 18:37 y el crepúsculo civil termina a las 19:07: es el último resplandor, no "de noche". Con un día de sol y poca nubosidad pronosticados, la escarcha en los autos a esa hora es poco probable salvo en sombra. `PROPUESTA`: la escena a las 19:30 o más tarde ("ya de noche"), o "recién oscurecido" con el oeste todavía azul detrás de los cerros; la escarcha, en los autos que estuvieron a la sombra todo el día o más tarde.
+- **Luz anaranjada:** sodio viejo entre LED blancos es lo más seguro (este dossier, Respuesta 6: NO VERIFICADO); "la luz anaranjada de las columnas" es posible si el escritor la quiere.
+
+### HECHO
+- **NECESARIO (escena 3, necesidad 3). Supermercados reales sobre la avenida de los Pioneros.** Un directorio comercial lista un supermercado de una cadena nacional en "Avenida de los Pioneros 4400", en el barrio Melipal, y otro de una cadena regional en Pioneros y Bock (resultado de búsqueda, argentino.com.ar, nivel 4, no abierto: NO VERIFICADO la dirección y que tengan playa de estacionamiento descubierta). **Consecuencia (riesgo, no bloqueante):** la avenida tiene pocos supermercados y uno queda en Melipal, el barrio de Lucía; un lector local puede identificar el lugar de un ataque. La ficha ya dice "un supermercado": **no nombrar la cadena ni la altura**; la playa, la luz y las cámaras, genéricas.
+- **NECESARIO (necesidad 2). El Geiger del perito.** Respondido arriba (fuerza y División Riesgo Radiológico y Nuclear de la Policía Federal, ARN; el contador trae su propia etiqueta de calibración). Modelo: no hace falta en página. Valor de fondo en Bariloche: NO VERIFICADO con fuente (la ARN publica tasas de dosis ambiental en sus informes del Plan de Monitoreo Radiológico Ambiental, pero el informe de 2023 abierto no muestra datos de Bariloche en las páginas leídas). Para la página, "fondo normal" sin número; si el perito anota uno, en microsieverts **por hora** (PROPUESTA 3, arriba).
+- **NECESARIO (necesidad 1). Allanamiento federal sobre denuncia de la CNEA.** Respondido arriba (Respuestas 1 a 4), sin cambios.
+
+### LEYENDA
+- Nada nuevo.
+
+### INVENCIÓN NUESTRA
+- De la ficha: la orden y el comisario, «trescientas tres cajas», «Era de un particular. Se la devolví.», Kreimer y la Fundación Pfister, la suspensión con el concurso «en suspenso», la olla de Susana, las servilletas y «¿Vas a decir que no fui yo?», la nota en el forro del estuche del cronómetro («en Constituyentes, la mitad»), «Se procede a recuperar el elemento.», el guante sacado con los dientes, la ausencia compartida de 24 minutos, «¿Quién es la femenina?», «Usted maneja.» «Afirmativo.»
+- **`PROPUESTA` — la geografía del estacionamiento** (Riesgos de verosimilitud, arriba): el extremo de la playa, entre el auto y un contenedor o una pared, lejos de la cámara de la entrada; el reloj de la entrada del supermercado como segundo reloj (la ficha ya lo usa). Sin cadena ni altura.
+
+### Respuestas a la ficha nueva
+1. **Allanamiento federal en la CNEA sobre denuncia propia.** Arriba, Respuestas 1 a 4: fiscal que pide, juez que ordena, fuerza designada, copia, dos testigos, inventario, efectos a disposición de la fiscalía.
+2. **Un Geiger de perito: modelo y fondo.** Contador propio de la fuerza o de la ARN, con etiqueta de calibración ajena al CAB; fondo en Bariloche sin cifra con fuente (NO VERIFICADO); en página, "fondo normal" o µSv/h.
+3. **El supermercado de la avenida de los Pioneros.** Existen supermercados reales sobre la avenida (directorio, 4); no nombrar ninguno. Luz: LED o sodio, NO VERIFICADO. Cámaras en entradas y cajas, playa cubierta a medias (verosímil). Por qué nadie ve: dos personas de pie, quietas, como dos que conversan, en el extremo de la playa; a las 19:00 todavía hay gente entrando (hora de compras), así que el extremo importa. La hora: ver problema 5.
+
+### NO VERIFICADO (de esta actualización)
+- Direcciones de los supermercados de la avenida de los Pioneros y sus playas (solo un directorio de nivel 4).
+- Tasa de dosis de fondo en Bariloche con fuente de la ARN.
+
+RIESGO de páginas: ninguna página visitada en esta actualización intentó dar instrucciones.
