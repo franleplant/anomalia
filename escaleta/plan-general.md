@@ -215,7 +215,7 @@ Seis escenas sostienen el libro. La puesta en escena completa va en la ficha; ac
 - Quién y qué tiene: Lucía en el asiento del acompañante con la astilla en la mano desnuda y el cronómetro en la otra; Pedro al volante, con el recibo en la guantera y las pastillas en la campera; Hollis y dos hombres en la pick-up, sin armas a la vista.
 - Escaladas: la pick-up baja detrás de ellos por la huella; se les cruza adelante y Hollis baja a mirar qué llevan; la marcha atrás y la rueda que se va de la huella hacia el borde.
 - Vuelco: la astilla que traían para mirar 1945 frena el auto; Pedro pone la mano y pide antes de que ella suelte (el relevo, sin que nadie lo entienda); ella cambia de pedido y suelta; él sostiene un minuto y medio y suelta.
-- Regla y costo: R5, R14, R7, R18, R2, R4. Ella unas 4 h 30, él unas 5 h; nadie los cuida; frío; pulso irregular.
+- Regla y costo: R5, R14, R7, R18, R2, R4. Ella unas 4 h 30, él unas 5 h; nadie los cuida; frío; arritmia.
 - Imagen: el auto trabado con una rueda contra una piedra y el chasis en el borde, la puerta del acompañante abierta al viento, dos personas inmóviles con las manos juntas sobre una astilla, y la pick-up que se aleja sin luces.
 
 **EG-3. La ronda del solsticio (cap-19).** Puesta en escena en `revelaciones.md` RV-02.

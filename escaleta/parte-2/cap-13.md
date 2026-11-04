@@ -48,7 +48,7 @@ Pedro Freire; 2026.
 
 ### Escena 5 — La guardia (jueves 28, madrugada)
 - **Objetivo de Pedro:** que no lo internen.
-- **Conflicto:** "amnesia global transitoria", el pulso, Malena que viene.
+- **Conflicto:** "amnesia global transitoria", el monitor, Malena que viene.
 - **Resultado:** no. Lo dejan en observación; ella vuelve a Bariloche.
 - **Decisión:** separarse: él con su hija, ella con su causa; le da las llaves del auto. Costo: la sociedad, por ahora.
 
@@ -65,7 +65,7 @@ Pedro Freire; 2026.
 10. **La vuelta.** Noche. Pedro vuelve con el pecho fuera de compás, tapado con la campera de ella; el auto un palmo más afuera, la rueda de adelante contra la tosca. La astilla, en el pañuelo, en el bolsillo de Lucía. Ella le corrige la dosis: «Una. La otra a las ocho.» (respiro; P-040).
 11. **Lo que vio ella.** Lucía cuenta, temblando, una sola vez en el libro (R7, R20: la noche de Javier por dentro, donde ocurrió), y solo lo que el prólogo no mostró: un muchacho tirado en la arena con los ojos abiertos, cuatro horas; otro muchacho, correntino, que le abre el puño con un pañuelo y le guarda algo en el bolsillo del pantalón; un oficial que llega en una camioneta sin luces y le pregunta al correntino, bajo: «¿El chico guardó la astilla?», y el correntino que dice «Sí, señor.» (P-114: el lector oye por primera vez la pregunta que Javier repite sin el signo); y un mediodía, una mesa, un papel ya escrito, una lapicera: «Usted estaba de guardia.», y el mismo oficial que le devuelve un papel doblado en cuatro: «Guárdelo usted. Para que se acuerde de lo que firmó.» (P-095, pago parcial; P-003: así volvió el recibo). Pedro: «Eso lo dice mi viejo. Está en el cuaderno de Rosa.»
 12. **Los rumbos.** Sacan el auto: ella al volante, en primera, hacia la curva libre; él afuera guiándola por rumbos, «dos cuartas a babor», que ella no entiende y obedece igual (respiro). Él no cuenta lo suyo.
-13. **La guardia.** El hospital: "amnesia global transitoria" (PF-07); observación por el pulso. Lucía escribe en la planilla, con un signo de pregunta: «cambio de manos: el auto no se movió». Pedro: «Mañana viene Malena.» Lucía: «Yo vuelvo a Bariloche.» Él le da las llaves. A las cuatro, la hora de su guardia, se despierta. Gancho: «Mi padre, a los dieciocho, me miraba.» (P-100: lo que vio él, en la ausencia: la cara del muchacho a la luz de un farol, que lo miraba a él.)
+13. **La guardia.** El hospital: "amnesia global transitoria" (PF-07); observación por la arritmia del monitor. Lucía escribe en la planilla, con un signo de pregunta: «cambio de manos: el auto no se movió». Pedro: «Mañana viene Malena.» Lucía: «Yo vuelvo a Bariloche.» Él le da las llaves. A las cuatro, la hora de su guardia, se despierta. Gancho: «Mi padre, a los dieciocho, me miraba.» (P-100: lo que vio él, en la ausencia: la cara del muchacho a la luz de un farol, que lo miraba a él.)
 
 ## Emoción
 - **Escena 1:** inquietud, por omisión (ninguno nombra a Kreimer en la foto).

@@ -61,7 +61,7 @@ Clima: otoño, primeras heladas; el viernes amanece a -1 °C.
 - **Escena 1:** alivio y trampa: el maestro la entiende y eso la ata. El lector tiene que quererlo. **Subtexto:** él no dice para qué quiere que lo cierre ella; ella no dice que el sobre le dio miedo.
 - **Escena 2:** calidez con una sombra (la broma de la tele, que el lector va a recordar). **Subtexto:** ella no le cuenta y él se da cuenta de que no le cuenta.
 - **Escena 3:** el centro emocional de Lucía en la Parte Uno. Por objeto cargado (el plato) y por acción desplazada (la estufa). **Subtexto:** las dos saben algo de 2003 que no dicen; la madre dice "tu padre" y nunca "Raúl".
-- **Escena 4:** frío; por percepción alterada (cuenta cráteres como si contara gente).
+- **Escena 4:** frío; por percepción alterada (cuenta los cráteres otra vez, y otra, y el número no cambia).
 
 ## Respiro
 De Gastón y Lucía: "los porteños en enero" y la semana de enero sin teléfono, y "vos, que saliste a los diez segundos".

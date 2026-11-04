@@ -305,10 +305,10 @@ Hilo escondido (RV-11): casi todo en visibilidad 1 y 2. El lector no sabe que es
 ### H-15. La guardia
 Sostiene la pista falsa del sacrificio de Pedro (PF-11, por un canal por capítulo) y paga por Tomás.
 - **cap-02.** La guardia de cuatro; las pastillas contadas en voz baja; la cuota; "Usted estaba de guardia" en el cuaderno de Rosa (P-039, P-040).
-- **cap-04.** El minuto perdido con la astilla; el pulso con dos dedos; "Las pastillas."
+- **cap-04.** El minuto perdido con la astilla; las pastillas contadas en la palma; el pecho que afloja (sin pulso: es de Nadia).
 - **cap-07.** "Negativo, doctor": viaja contra el cardiólogo.
 - **cap-09.** Le cuenta a Lucía el minuto de abril, que le echó al corazón.
-- **cap-13.** Cinco horas en el frío; pulso irregular; "amnesia global transitoria" (P-040, PF-07).
+- **cap-13.** Cinco horas en el frío; arritmia; "amnesia global transitoria" (P-040, PF-07).
 - **cap-18.** Noche en la celda con dolor en el brazo izquierdo; el comunicado (P-040).
 - **epígrafes de la Parte Tres.** 2016, la primera guardia de cuatro; 2019, dos stents; la nota del 12 de julio de 2026, en cap-23, sobre quién se queda de guardia (PF-11).
 - **cap-23.** Pedro toma doble dosis; Malena lo ve y no dice nada (P-040).

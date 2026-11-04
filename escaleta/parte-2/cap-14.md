@@ -26,7 +26,7 @@ La casa de Tomás en el puesto de la vieja estancia Dörr, sobre el Brazo Últim
 ### Escena 2 — El té (domingo 31)
 - **Objetivo de Tomás:** que el visitante se vaya sin saber nada.
 - **Conflicto:** las preguntas nuevas (un marino retirado de apellido Freire, la física); el visitante estira la mano hacia el azucarero.
-- **Resultado:** sí, pero. Se va sin la carta; pero dice «Hice ruido.» y deja a un hombre que prueba dos veces el picaporte.
+- **Resultado:** sí, pero. Se va sin la carta; pero dice «Hice ruido.» y deja a un hombre que pone en su lugar la silla que corrió.
 - **Decisión:** mentir: «¿Y quién va a venir, fíjese, a ver a un viejo?», y servirle él el azúcar, devolviendo el azucarero encima de la carta. Costo: setenta y tres años de silencio comprados con miedo, en una cucharada.
 
 ### Escena 3 — Los buzos (lunes 1). Escena de reacción.
@@ -49,7 +49,7 @@ La casa de Tomás en el puesto de la vieja estancia Dörr, sobre el Brazo Últim
 5. **«¿Se acuerda de algo, don Tomás?»** Cada uno en su silla de siempre (la página no dice hacia dónde mira cada una: es de cap-27). Tomás ve el borde del papel debajo del azucarero. La pregunta de siempre (P-048).
 6. **Las preguntas nuevas.** Quién vino; quién preguntó por el Brazo, por Inalco; si vino un marino retirado, un tal Freire, con la física del Centro. La carta a la física está a un palmo del que pregunta. La Chola en la falda. Olaciregui estira la mano hacia el azucarero; Tomás se adelanta, lo levanta, le pone una cucharada en la taza como un anfitrión y lo devuelve a su lugar, encima de la carta. «¿Y quién va a venir, fíjese, a ver a un viejo?»
 7. **El bote.** Abajo, el motor del bote del vecino que vuelve al muelle y se apaga. Nadie lo comenta. Tomás le pasa la mano a la gata a contrapelo, y la gata se baja de la falda.
-8. **«Hice ruido.»** Al irse, frente a la tele apagada, Olaciregui habla de lo que salió en ella (la física, los marcianos, el circo) y cierra: «Hice ruido.», como un comentario sobre la tele (P-102). Ibarra, el último en salir, prueba dos veces el picaporte de la puerta que Tomás ya cerró. Los caños del guardaganado suenan cuando pasa el auto.
+8. **«Hice ruido.»** Al irse, frente a la tele apagada, Olaciregui habla de lo que salió en ella (la física, los marcianos, el circo) y cierra: «Hice ruido.», como un comentario sobre la tele (P-102). Ibarra, el último en salir, pone en su lugar, con los guantes puestos, la silla que había corrido, exacta sobre la marca del piso (la puerta es de Pedro y la segunda vez de Lucía, `estilo.md` §3.1). Los caños del guardaganado suenan cuando pasa el auto.
 9. **Los buzos.** Lunes: una lancha frente a la ladera, dos buzos, una cuerda con plomo. Tomás mira y pierde minutos: el sol se corrió en el agua (R15, P-060). Se acuerda del chofer joven de 1996, que no bajó del auto (uniforme, la trompa hacia la casa, el motor en marcha, la mirada por el parabrisas; nada más).
 10. **«Venga sola.»** Relee la línea y la posdata; no las toca. En el renglón libre entre la línea y la firma, con birome, agrega: «Venga sola.» La vuelve a doblar en tres. El sobre: «A la física del Centro Atómico, la de la televisión. Bariloche.»; atrás, con letra de imprenta, su nombre y su dirección (P-076).
 11. **El colectivo.** Martes, todavía de noche: la huella con la linterna, la ruta 231, el colectivo internacional que para.
