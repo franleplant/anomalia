@@ -2,7 +2,7 @@
 
 Generado por `herramientas/libro.py tablero`. ⚠ = menos del 80 % de la extensión objetivo; ✂ = más del 130 % o más de 7.000 palabras (al editor estructural, para cortes). «Deriva» = medidas a más de 2σ de la media del libro o de la referencia humana (ver `informes/metricas.md`): informan, no bloquean.
 
-**Palabras totales:** 37224
+**Palabras totales:** 37211
 
 | ID | parte | ficha | dossier | versiones | mejor | cerrado | palabras | objetivo | % | extensión | deriva | pendientes | puntajes de la mejor versión |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Generado por `herramientas/libro.py tablero`. ⚠ = menos del 80 % de la extensi
 | cap-03 | Parte Uno | ✓ | ✓ | 8 | v8 | ✓ | 3807 | 4400 | 87% |  | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:lexico_1k↓, léxico:acaso×2 |  |  |
 | cap-04 | Parte Uno | ✓ | ✓ | 12 | v12 | ✓ | 4238 | 4700 | 90% |  | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:cautelas_1k↑ | ⛔ cerrado con pendientes |  |
 | cap-05 | Parte Uno | ✓ | ✓ | 12 | v12 | ✓ | 5902 | 6300 | 94% |  | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓ | ⛔ cerrado con pendientes |  |
-| cap-06 | Parte Uno | ✓ | ✓ | 12 | v12 | ✓ | 3005 | 3000 | 100% |  | ref:oracion_media↓, parrafo_media↑, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓ | ⛔ cerrado con pendientes |  |
+| cap-06 | Parte Uno | ✓ | ✓ | 18 | v18 | ✓ | 2992 | 3000 | 100% |  | ref:oracion_media↓, parrafo_media↑, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓ | ⛔ cerrado con pendientes |  |
 | cap-07 | Parte Uno | ✓ | ✓ | 10 | v10 | ✓ | 5443 | 6300 | 86% |  | ref:oracion_media↓, ref:oracion_cv↑, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓ |  |  |
 | cap-08 | Parte Dos | ✓ |  | 0 |  |  |  | 6000 |  |  |  |  |  |
 | cap-09 | Parte Dos | ✓ |  | 0 |  |  |  | 5000 |  |  |  |  |  |

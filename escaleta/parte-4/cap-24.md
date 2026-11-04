@@ -101,6 +101,7 @@ El lector aprende que la bitácora del U-530 existe, que estuvo ochenta años co
 - **Javier** (último en escena en cap-18, "Sin novedad, señor"): la mano a la gorra que no tiene, la silla corrida hacia la puerta, "cabo".
 - **Valeria** (cap-20): no aparece; entra como la razón por la que Pedro no fotografía (le sigue el teléfono).
 - **La cuota de Los Tilos** (cap-18, alguien la pagó): la recepcionista.
+- ***Nicht ansehen*** (cap-08; deriva de cap-08 v3, A-3): Pedro no sabe alemán, pero desde cap-08 sabe lo que dicen las dos palabras («No mirarla. Más o menos.», se lo dijo Lucía). En el gancho las reconoce y sabe qué dicen; lo que no sabe es por qué su padre las escribió subrayadas. Eso es lo que explica cap-26.
 
 ## Exposición
 1. **NECESARIO:** lo que Rosa anotó como sonaba ("lésen. iémant sol lésen") es "Lesen. Jemand soll lesen.": "Leer. Alguien tiene que leer." Vía: objeto (el traductor por voz del teléfono de Rosa, al lado del recibo).

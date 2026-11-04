@@ -131,6 +131,7 @@ Piezas de `biblia/historia-secreta.md` que el escritor lee: **HS-04** (Hanna, "N
 - **Malena** (cap-23): sus memos del FBI, ordenados por fecha en la mesa al lado de MARINO.
 - **Rosa** (cap-24): las fotocopias con la birome verde, que Gastón ordena.
 - **Olaciregui** (cap-18 en escena): como "Ernesto", del otro lado del teléfono de Kreimer.
+- ***Nicht ansehen*** (cap-08; deriva de cap-08 v3, A-3): Lucía y Pedro saben el sentido literal desde cap-08 («No mirarla. Más o menos.»). La bitácora no les trae la traducción sino la regla (mirarlo lo despertaba, R16): nadie dice "quiere decir no mirarla" como si fuera nuevo.
 
 ## Exposición
 1. **NECESARIO:** por qué huían: pasado el ecuador, los que miraban el cajón abierto perdían minutos y volvían con fragmentos, y los que lo tocaban al rolar perdían horas; todos contaban lo mismo; a través de la madera, nada. "Nicht ansehen" era la regla para no despertarlo. Vía: documento en fragmentos + discusión entre Dekker y Lucía por una palabra.
