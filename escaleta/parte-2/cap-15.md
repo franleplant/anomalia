@@ -28,7 +28,7 @@ Lucía Etchart; junio de 2026.
 ### Escena 1 — Vos, pelá (miércoles 3)
 - **Objetivo de Lucía:** desaparecer un tiempo sin pedirle perdón a nadie.
 - **Conflicto:** desde que encontró su puerta con dos vueltas de llave necesita un lugar que la Custodia no conozca, y el único que tiene es el del hombre al que acusó. No avisa: su teléfono está apagado desde el martes. Llega sin anunciarse, y Facundo le abre el portón del galpón sin preguntas para que esconda adentro el auto raspado de Pedro; Facundo la pone a pelar papas sin saludarla ("vos, pelá") y, al rato, le deja sobre la mesa el teléfono viejo del ahumadero, el de los pedidos, sin preguntarle por el suyo; Gastón llega a la noche y no habla de mayo; ella tampoco. Al rato aparece una vianda de Susana: la trajo Facundo, que no explica cómo la encontró su madre. Lucía, que volvió a Bariloche "por su madre" (cap-13) y la vio una sola vez, el sábado, en el garaje vacío, y desde el martes no le dijo dónde está, la nota en la vianda: la madre la cuida a ciegas.
-- **Resultado:** *sí, pero.* Se reconcilian, pero sin pruebas: él no pide nada y ella no dice "no fuiste vos". Gastón le tira una manta: "vos que te metés al Moreno en enero, no te vas a morir de frío acá".
+- **Resultado:** *sí, pero.* Se reconcilian, pero sin pruebas: él no pide nada y ella no dice "no fuiste vos". Gastón le tira una manta: "vos, que en enero saliste corriendo del lago, no te vas a morir de frío acá".
 - **La decisión:** quedarse ahí y no decirle a Gastón lo que sabe. **Costo:** la amistad recuperada queda apoyada en un silencio. **Pregunta moral:** aceptar el perdón de quien no tiene que perdonarla, sin pagarle con la verdad.
 
 ### Escena 2 — Como la otra vez (jueves 4)
@@ -52,7 +52,7 @@ Lucía Etchart; junio de 2026.
 ## Beats
 1. **Escena 1.** Lucía mete marcha atrás el auto raspado de Pedro en el galpón del ahumadero, con Facundo que le hace señas con un repasador; cierran el portón.
 2. Facundo, sin saludarla, le pone un cuchillo y una bolsa de papas: "Vos, pelá."
-3. Gastón llega a la noche, no habla de mayo. Le tira una manta: "vos que te metés al Moreno en enero". La vianda de Susana, que trajo Facundo sin explicar cómo.
+3. Gastón llega a la noche, no habla de mayo. Le tira una manta: "vos, que en enero saliste corriendo del lago". La vianda de Susana, que trajo Facundo sin explicar cómo.
 4. **Escena 2.** El correo, en el teléfono del ahumadero: decenas de desconocidos sin abrir (uno de Rosario, "mi hermano", que pasa en la lista) y uno de Kreimer desde una cuenta que no es la suya. El mirador, el auto, las facturas que él no come, el traje que le queda grande.
 5. Le ofrece la cabaña; le aconseja rendirse "como la otra vez"; "los de la Marina", como quien habla del tiempo; "acordate de lo que te enseñé".
 6. Ella no pregunta cómo sabe. Dice que no a la cabaña: "Tengo dónde." Él no pregunta dónde; limpia los anteojos. Al despedirse: la llave de su casa, "por las plantas".
@@ -71,7 +71,7 @@ Lucía Etchart; junio de 2026.
 - **Subtexto:** Gastón no dice que la perdonó; Lucía no le dice que sabe que no fue él; Kreimer no dice nada de lo que sabe, y ella no le pregunta nada de lo que sabe; Susana no llama, manda comida.
 
 ## Respiro
-De Facundo, en la escena 1: "Vos, pelá." La cocina como cuartel; la bolsa de papas como sentencia. Y Gastón con la manta y el lago Moreno en enero.
+De Facundo, en la escena 1: "Vos, pelá." La cocina como cuartel; la bolsa de papas como sentencia. Y Gastón con la manta y el lago de enero, los diez segundos.
 
 ## Relaciones
 - **R-01:** separados (lo decidieron en la guardia de cap-13). Ella le lee la carta como "otra de un loco"; él pide una foto (siembra de cap-16).
@@ -96,7 +96,7 @@ No tiene.
 - **P-025** (progreso) Dónde está la galería: «Sé dónde está lo que usted busca.»
 - **P-076** (progreso) La carta llega con la fecha vieja, «Venga sola.» en otra tinta y la posdata, que Lucía lee y aparta (pago en cap-19).
 - **P-013** (progreso, sin subrayar) La vianda de Susana, que siempre lo defendió.
-- **P-089** (siembra temprana; la siembra con ID es de cap-29, «En enero nado a doce»): el agua del lago en el cuerpo: Lucía se mete al Moreno en enero (Gastón lo dice al pasar, con la manta).
+- **P-089** (siembra temprana; la siembra con ID es de cap-29, «En enero, a doce, no aguanté diez segundos.»): el agua del lago en el cuerpo: Lucía, en enero, salió corriendo del lago a los diez segundos (cap-03, «Hasta los tobillos. Diez segundos.»; Gastón lo repite al pasar, con la manta).
 - **P-107** (progreso; también siembra de cap-16) La Custodia lee el teléfono de Pedro: la foto de la carta y del sobre, mandada desde el teléfono del ahumadero. Para el escritor, sin página: Valeria sigue ese teléfono desde cap-04, así que la Custodia tiene desde el 5 de junio el remitente y un número de Colonia Suiza, el del ahumadero de Facundo (ver `decisiones/parte-2.md`, pedido 32; la Parte Tres decide qué hace con eso). Pago en cap-20 («Me siguen.»).
 - **Sin ID** (siembra de cap-17): Lucía ya le escribió a Nadia: "¿Cuánto tiempo exactamente? ¿Quién lo vio volver?"
 

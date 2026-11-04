@@ -112,6 +112,7 @@ No tiene. La ausencia de la escena 3 es íntima y en un solo lugar; la escena gr
 - **El pañuelo de Javier** (cap-04, cap-07): la astilla se desenvuelve de ese pañuelo sobre la mesa del café, y vuelve a él en el laboratorio.
 - **Kreimer** (cap-05): reactivado por un acto en escena, el auto que pasa despacio y la sonrisa. Nada de resumen.
 - **Hollis** (cap-06): la pick-up de culata, sin nombre.
+- **S-114** (cap-03): Lucía la saca de la cajita del cajón con llave de su oficina, no del desecador; es la lámina de 1,5 mm, con la cara entera, cuatro cuadrados de 20 µm (tres suyos y el de las 03.12) y la zanja del galio. La astilla se monta al lado, sin cortar.
 
 ## Exposición
 - **NECESARIO 1:** la astilla y S-114 son el mismo material. **Vía:** hallazgo, en la pantalla del TOF-SIMS, contra la resistencia de Lucía (quiere que dé otra cosa).

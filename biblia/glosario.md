@@ -62,7 +62,8 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Asesor del directorio para el lote Huemul | «Asesor del directorio para el lote Huemul» | lo que Kreimer escribe a mano en el formulario | cap-01 | |
 | Retiro sin apertura para tramitar disposición final | «Retiro sin apertura para tramitar disposición final» | «Motivo» del formulario de retiro | cap-01 | texto que se repite idéntico |
 | disposición final | disposición final | | cap-01 | sin comillas en la narración |
-| S-114 | S-114 | fragmento de roca clara, del tamaño de una uña, con una inclusión negra de unos ochenta micrones | cap-01 | con guion; caja de rocas, hilera 9; numeración S-101, S-102… |
+| S-114 | S-114 | fragmento de roca clara, del tamaño de una uña, con una inclusión negra de unos ochenta micrones | cap-01 | con guion; caja de rocas, hilera 9; numeración S-101, S-102…; desde cap-03 (deriva de cap-03, A-5): el fragmento tiene unos 2,5 mm de espesor; la inclusión es un grano de unos 80 µm en la cara y una línea negra del mismo ancho que baja unos 2 mm hacia adentro; después del corte del martes 21/4, S-114 es «la lámina de arriba», de 1,5 mm, con la cara entera y la línea hasta 1,5 mm de hondo; en la cara, tres cuadrados de Lucía de 20 µm (dos pegados en el extremo del punto 1, uno en el otro extremo), la zanja del galio y, del otro lado de la zanja, el cuarto cuadrado, ajeno |
+| S-114-B | «S-114-B» | la sección inferior de S-114 que Lucía manda a disolver a Constituyentes | cap-03 | con guion y B mayúscula; un tercio del fragmento (unos 0,85 mm de los 2,5), con 350 µm de la línea negra; tubo con tapa a rosca, etiqueta con la letra de Lucía |
 | TOF-SIMS | TOF-SIMS | espectrómetro del grupo | cap-01 | con guion |
 | HUEMUL_CATALOGO | HUEMUL_CATALOGO | carpeta del lote en el servidor | cap-01 | sin tilde, guion bajo |
 | ARTEFACTOS | ARTEFACTOS | subcarpeta para las corridas que no sirven | cap-01 | |
@@ -129,3 +130,38 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el submarino | el submarino (amarrado en la Base) | | cap-02 | sin nombre ni número en página; «con la vela a oscuras» |
 | lanchas amarillas | las lanchas amarillas | | cap-02 | flota costera del puerto; motor gasolero |
 | chapita de bronce | el llavero de la casa del Puerto | «tres llaves con una chapita de bronce» | cap-02 | |
+| Gastón | Gastón | geofísico del Centro, amigo de Lucía | cap-03 | en cap-03 el apellido (Quiroga) no aparece en página; mate, termo, chistes; llama al estudiante «el pibe de kelvin» |
+| Susana | Susana | la madre de Lucía | cap-03 | en cap-03 el apellido no aparece en página; Lucía le dice «mamá»; ella dice «Tu padre», nunca el nombre |
+| tu padre | tu padre | Raúl Etchart, en boca de Susana («Tu padre también empezó con unas muestras viejas») | cap-03 | en cap-03 el nombre de Raúl no aparece en página |
+| Melipal | Melipal | barrio de Bariloche sobre la Bustillo donde vive Lucía; ahí se metió al lago en enero | cap-03 | «el desvío de Melipal»; «el agua de Melipal» |
+| casa de Susana | la casa de Susana | en Bariloche, «en una calle en subida, en la ciudad» | cap-03 | estufa de tiro balanceado empotrada en la pared del living; reloj de pared de la cocina con números de cerámica; aparador con frutero y cajón de arriba; patio con la luz apagada; garaje al fondo del patio, a diez metros de la puerta de la cocina, con persiana gris que se traba |
+| estufa de tiro balanceado | estufa de tiro balanceado | la del living de Susana | cap-03 | la llama tiene que ser «azul, con la punta apenas amarilla»; en cap-03 está «alta y amarilla»; el gasista vino en marzo |
+| la llave del garaje | una llave sola, de latón, con un cartoncito | la del garaje de Susana | cap-03 | de latón, no de bronce (la chapita de bronce es de Pedro, cap-02); cartoncito atado con hilo de cocina, con letra chica y apretada de Susana: «Garaje» |
+| Garaje | «Garaje» | lo que dice el cartoncito de la llave | cap-03 | texto que se repite idéntico, mayúscula inicial |
+| salamandra | la salamandra | la de la casa de Lucía en Melipal | cap-03 | leña seca («Seca y cara») |
+| el concurso | el concurso | al que Lucía se presentó en marzo | cap-03 | todavía sin fecha |
+| Constituyentes | Constituyentes | centro de la CNEA donde disuelven y miden S-114-B | cap-03 | sin «Centro Atómico» delante en la narración; «En Constituyentes la disuelven» |
+| TIMS | TIMS | espectrómetro de Constituyentes que «mide sobre todo uranio» | cap-03 | sigla sin puntos |
+| ICP | ICP | el otro equipo de Constituyentes | cap-03 | sigla sin puntos; Kreimer: «un ICP» |
+| Oklo | Oklo | la anécdota de los franceses que Kreimer empieza y Lucía corta | cap-03 | «Ya sé lo de Oklo.» |
+| los seminarios del Balseiro | los seminarios del Balseiro | | cap-03 | ya en cap-01 |
+| corte con galio | el corte (con haz de galio); la zanja | corte transversal en el TOF-SIMS, en el borde del grano | cap-03 | «haz de galio»; «La zanja del galio»; unos treinta micrones de hondo |
+| no superficial | «no superficial» | lo que Lucía anota en el cuaderno el lunes 20, subrayado dos veces | cap-03 | texto que se repite idéntico, minúscula |
+| cuadrado | cuadrado, pozo | los cráteres de 20 µm en la cara de S-114 | cap-03 | Lucía dice «tres pozos míos»; la narración, «Sus tres cuadrados» y «un cuarto cuadrado»; «cráter» no se usa en cap-03 |
+| lupa binocular | la lupa binocular | | cap-03 | a veinte aumentos, con escala en el ocular |
+| sierra de baja velocidad | la sierra de baja velocidad | en su mesada aparte, al fondo del laboratorio de preparación | cap-03 | disco de 0,15 mm; contrapeso de 25 gramos; tambor del micrómetro; refrigerante con aceite soluble |
+| laboratorio de preparación | el laboratorio de preparación | | cap-03 | minúscula |
+| remito de S-114-B | «Fragmento de roca incluido en resina, sección inferior. S-114-B» | lo que Lucía escribe en «Descripción» | cap-03 | texto que se repite idéntico; firmado por Lucía |
+| desecador | el desecador | el de la sala del TOF-SIMS, al lado de la puerta, con tapa esmerilada y etiqueta del grupo | cap-03 | «sobre la sílica azul», «en el estante de siempre» |
+| registro de sesiones | la lista de sesiones | | cap-03 | la hora va con punto: «Miércoles 22. Inicio, 03.12. Fin, 04.40. Usuario, el suyo. Muestra, S-114.» (texto que se repite idéntico); las fichas siguen diciendo «las 03:12» como nombre del hecho |
+| planilla de reservas | la planilla de reservas | pegada en la puerta de la sala del TOF-SIMS | cap-03 | «8 a 12», con la letra del estudiante |
+| la compartida | la compartida; la computadora compartida | la de la sala del TOF-SIMS, con la cuenta del grupo | cap-03 | «esa máquina no la cierra nadie» |
+| cámara óptica | la cámara óptica | del TOF-SIMS | cap-03 | escala sobreimpresa abajo a la derecha |
+| *mouse*, *software* | *mouse*; *software* | | cap-03 | en cursiva |
+| magnetómetro | el magnetómetro (de mano) | el de Gastón, del tamaño de un teléfono viejo, con pantallita verde | cap-03 | «El escritorio es de hierro» y «Le miente.» |
+| la estación | la estación (magnética) de Gastón | «arriba, en la casilla, con una batería de auto» | cap-03 | mide desde el miércoles 15/4; el aparato del subsuelo mide «de 20.000 nanoteslas para arriba» |
+| nanotesla | nanoteslas | | cap-03 | en boca de Gastón: «20.000 nanoteslas», «veinticinco mil y pico», «a 5.000 del piso» |
+| la Anomalía | la Anomalía | la Anomalía Magnética del Atlántico Sur | cap-03 | mayúscula; en cap-03 nunca con el nombre completo |
+| Hermanus | Hermanus | estación geomagnética de Sudáfrica | cap-03 | «el de Hermanus», un colega de Gastón |
+| pronóstico geomagnético | el pronóstico geomagnético | | cap-03 | barras verdes |
+| *La Sonda*, nota impresa | «Huemul, en cajas: la firma de la Marina en el lote que llegó a Bariloche» | | cap-03 | cap-03 copia el título, «A. Zubiría, C.C.» y la frase de Informaciones Navales letra por letra; la nota dice «unas trescientas cajas» (son trescientas cuatro) |

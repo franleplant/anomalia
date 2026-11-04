@@ -115,7 +115,8 @@ El lector aprende que hay un poder del Estado detrás de la persecución (un jue
 - **Susana** (cap-05): la olla en el umbral, sin nota.
 - **Gastón** (cap-05): vuelve con un acto (las servilletas) y una ofensa.
 - **Ismael** (cap-05): en la tele del hall, defendiéndola.
-- **Las 3:12** (cap-03): en el acta, en boca del comisario.
+- **Las 3:12** (cap-03): en el acta, en boca del comisario. Datos fijados en página (deriva de cap-03 v5, A-10): la sesión duró una hora y veintiocho minutos (03.12 a 04.40); esa noche Lucía se acostó antes de las once en Melipal, con el cronómetro en la mesa de luz, y no se despertó hasta las siete; la planilla de reservas tiene al estudiante el miércoles «8 a 12» y nada antes de las ocho; el pendrive tiene la lista de sesiones entera, desde enero. Lo que va a depósito judicial de S-114 es la lámina de 1,5 mm de la cajita del cajón de su oficina (el tercio inferior, S-114-B, se disolvió en Constituyentes).
+- **La Anomalía con cifras** (cap-03): Gastón ya dijo en página «veinticinco mil y pico», «a cinco mil del piso» y «Faltan noventa años»; en las servilletas no las presenta como dato nuevo: las usa o las da por sabidas. Lo mismo vale para cap-12, cap-13 y cap-19.
 - **H-41** (cap-01, cap-07): una ausencia en una lista. (Para el escritor: en cap-01 Kreimer dijo que iba "Al depósito de Protección Radiológica"; nadie pregunta ahí. Si alguien lo hiciera, la caja salió del depósito la misma noche del 14/4 con la firma de Kreimer: `facciones.md` §6.2.)
 - **El cronómetro de Raúl:** su estuche, que Lucía abre para darle cuerda (la manía hace algo en la escena).
 

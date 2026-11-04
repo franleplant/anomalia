@@ -87,7 +87,7 @@ Ninguna. Es la víspera de EG-5 (caps. 32 a 34); prepara su geografía (el croqu
 
 ## Promesas que siembra
 - **P-072** La promesa de Pedro a Malena de no volver a tocarlo: "Afirmativo." / "En serio, Pedro." / "Te lo prometo." (pago: cap-32, la rompe; cap-36).
-- **Progreso de P-089** (el agua a cinco grados, sembrada en cap-29): dicha en el cuerpo, en boca de Nadia, contra el recuerdo de Lucía nadando en enero (sin repetir la cifra).
+- **Progreso de P-089** (el agua a cinco grados, sembrada en cap-29): dicha en el cuerpo, en boca de Nadia, contra el recuerdo de Lucía en enero, los tobillos y los diez segundos (sin repetir la cifra).
 - **P-503** (bloque de la Parte Cinco) **La franja y el seguro**: la franja bajo la ladera rayada a lápiz en el croquis, "Ahí no se sienta nadie", y la apuesta dicha: "Él es el seguro" (progreso: cap-32, Pedro ve a Olaciregui de pie en la orilla; pago: cap-33, el radio y el seguro inmóvil a las 02:05; cap-34, la masa cae sobre la franja vacía).
 - **Progreso de P-039** "Alguien tiene que quedarse de guardia" (gancho).
 - **Progreso de P-055** La caravana, convertida en testigos con un plan.
@@ -142,7 +142,7 @@ Ninguna. Es la víspera de EG-5 (caps. 32 a 34); prepara su geografía (el croqu
 
 ## Necesidades de investigación
 1. **Retén de Gendarmería en la ruta 40** a la entrada de Villa La Angostura en vacaciones de invierno: dónde se instalaría, cuánto puede retener una caravana sin orden judicial nueva, qué hace con armas de uso civil en camionetas.
-2. **Estación magnética portátil**: qué equipo lleva un geofísico (magnetómetro de protones o fluxgate), cómo se instala en un patio, qué alimentación necesita para registrar una noche entera con nieve.
+2. **Estación magnética portátil**: qué equipo lleva un geofísico (magnetómetro de protones o fluxgate), cómo se instala en un patio, qué alimentación necesita para registrar una noche entera con nieve (cap-03 fijó la suya: «arriba, en la casilla, con una batería de auto»; y el de Hermanus como colega).
 3. **Suero y mantas térmicas**: qué puede llevar una ex enfermera en una mochila (soluciones, equipos de venoclisis) y cuántos ausentes puede atender sola.
 4. **Bote del vecino**: tipo de bote de un poblador del Brazo (madera o fibra, motor fuera de borda), capacidad para cuatro personas en el lago de noche con nevada.
 5. **Fotos de un manuscrito alemán de 1950-1952**: cuánto se lee de una foto de teléfono de letra manuscrita alemana, y si Dekker necesita leer Kurrent o Sütterlin.

@@ -347,7 +347,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | 03 | El mate; "se corre al oeste como los porteños en enero". Ella se ríe y no le cuenta. | amigos |
 | 05 | Ella lo acusa con un hecho verdadero (el estudiante lo vio con el borrador en la pantalla) y con su propio chiste; "Estaba abierto cuando me senté. Lo cerré." | acusado |
 | 10 | Él le enseña la Anomalía con servilletas y le pide que deje de culparlo; ella calla; se ofende en serio y se va. | ofendido |
-| 15 | Ella se esconde en el ahumadero; él no habla de mayo; "vos que te metés al Moreno en enero". | reconciliados a medias |
+| 15 | Ella se esconde en el ahumadero; él no habla de mayo; "vos, que en enero saliste corriendo del lago". | reconciliados a medias |
 | 22 | El mensaje de la estación: una caída a la hora en que ella tocó, y Hermanus también; "puede ser la tormenta". | socios |
 | 25 | (De fondo.) "Le eché la culpa a Gastón", dicho en la cámara de frío con él del otro lado de la puerta; él la ve salir. | — |
 | 26 | Al alba: "Sabía que no eras vos." Él le ceba un mate y no contesta. | la verdad dicha |
