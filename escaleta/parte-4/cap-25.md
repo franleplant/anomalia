@@ -82,7 +82,7 @@ Ninguna nueva. Progreso:
 - **P-018** (el sobre de 1997): Pedro lo dice, con el café y la constancia.
 - **P-073** ("Su protocolo tiene una operadora número 17. Yo la vi."): Dekker desertó por ese mensaje y espera en el auto.
 - **P-096** (la figura 3 con el pie corregido): en la cuenta en voz alta, el último dato: "El pie lo corregí en el PDF que le mandé a él. Solo a él." Es el dato que prueba de dónde salió la filtración (se completa en cap-26 con "Sabía que no eras vos").
-- **P-104** (el cráter de las 03:12, cap-03): en la cuenta, al lado de la sesión de las 3:12: "y el pozo en la inclusión: quería verla por dentro, él". Contesta qué buscaba esa sesión (el gancho de cap-03); la línea de cap-03 tiene que citar esta, en tercera persona (pedido 17).
+- **P-104** (el cráter de las 03:12, cap-03): en la cuenta, al lado de la sesión de las 3:12: "y el pozo en la inclusión: quería verla por dentro, él". Contesta qué buscaba esa sesión (el gancho de cap-03); la línea de cap-03 tiene que citar esta, en tercera persona (pedido 17). La lámina está en depósito judicial desde cap-10 (bajo faja desde el 30/4, sin foto con escala y fuera del acta: deriva de cap-05, A-2): Lucía dice el pozo de memoria, como lo midió en la pantalla en cap-03 (veinte micrones, del otro lado de la zanja), sin mostrar nada.
 - **P-002** (alguien está mirando): la sesión de las 3:12 y el auto en la calle Mitre (cap-08) son Kreimer. (Se completa en cap-26.)
 
 ## Pistas

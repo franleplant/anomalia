@@ -111,6 +111,7 @@ Facundo en la vereda de la Bustillo, cocinando para doscientos en una olla de ca
 - **P-067** La jueza: prohíbe la sesión (la resolución, en fragmentos).
 - **P-501** El oficial del parte: de guardia la noche que Lucía eligió por él, abre la puerta sin que se lo pidan.
 - **P-502** La credencial: la devuelve en la entrada del personal; esa noche entra de frente.
+- **P-119** El concurso de junio (cap-05, «Junio, dicen.»; en suspenso desde cap-10): el gerente lo ofrece «intacto», todavía sin sustanciar en septiembre; ella lo pierde al devolver la credencial.
 - **P-086** El pabellón viejo del lote Huemul (cap-01): la sesión, en el mismo pabellón donde empezó el catálogo.
 - **P-504** La estación de Gastón frente al Brazo: la caída local de las 2:14, sin explicación natural, en la nota técnica (PF-12 se desarma; la nota que le llega a Abigail es consecuencia de cap-99).
 - **P-505** El pedido de sesión: la resolución del jueves 10 lo niega, cita la planilla y Malena la publica.

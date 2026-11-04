@@ -139,7 +139,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la llave del garaje | una llave sola, de latón, con un cartoncito | la del garaje de Susana | cap-03 | de latón, no de bronce (la chapita de bronce es de Pedro, cap-02); cartoncito atado con hilo de cocina, con letra chica y apretada de Susana: «Garaje» |
 | Garaje | «Garaje» | lo que dice el cartoncito de la llave | cap-03 | texto que se repite idéntico, mayúscula inicial |
 | salamandra | la salamandra | la de la casa de Lucía en Melipal | cap-03 | leña seca («Seca y cara») |
-| el concurso | el concurso | al que Lucía se presentó en marzo | cap-03 | todavía sin fecha |
+| el concurso | el concurso | al que Lucía se presentó en marzo | cap-03 | sin fecha en cap-03; en cap-05 el jurado es en junio («Junio, dicen.»); en suspenso desde la suspensión de cap-10 (13/5, según la ficha) mientras dure la causa (deriva de cap-05, A-1) |
 | Constituyentes | Constituyentes | centro de la CNEA donde disuelven y miden S-114-B | cap-03 | sin «Centro Atómico» delante en la narración; «En Constituyentes la disuelven» |
 | TIMS | TIMS | espectrómetro de Constituyentes que «mide sobre todo uranio» | cap-03 | sigla sin puntos |
 | ICP | ICP | el otro equipo de Constituyentes | cap-03 | sigla sin puntos; Kreimer: «un ICP» |
@@ -195,3 +195,40 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | suai, drai, jérshel | «suai», «drai», «jérshel» | cómo le suenan a Rosa tres palabras de la cuenta de Javier | cap-04 | sin cursiva, entre comillas latinas, con la tilde de «jérshel»; escritas debajo de la entrada de marzo, más chico; «jérshel» es lo que cap-26 coteja con "Herschel" (deriva de cap-04, A-3) |
 | entrada del 27/4 | leída en voz alta: «Veintisiete del cuatro. Veintidós treinta y cinco. Dijo: El chico guardó la astilla.» | | cap-04 | escrita, con el esquema: «27/4, 22.35. Dijo: El chico guardó la astilla.» (hora con punto; no se ve escrita en cap-04) |
 | la casa del Puerto, cocina | la cocina de la casa del Puerto | | cap-04 | reloj de pared, almanaque del centro gallego, azucarero, calefón con la llave de paso del gas, pava, hornalla |
+| Osvaldo | Osvaldo | nombre de pila de Kreimer | cap-05 | primera vez en página, en boca de Lucía: «—¿Cuántos días, Osvaldo?»; la narración sigue diciendo «Kreimer» |
+| Lu | Lu | Lucía, en boca de Gastón | cap-05 | «Estaba abierto cuando me senté, Lu.»; solo Gastón |
+| Facundo | Facundo | dueño del ahumadero de Colonia Suiza, amigo de Gastón | cap-05 | el apellido (Tello) no aparece en página; Gastón le dice «Facu» (en el mensaje, en minúscula: «lo de facu»); habla de cocina: «Vos, pelá» |
+| la hermana de Facundo | la hermana (de Facundo) | vive en Córdoba; le manda el video del hombre de túnica | cap-05 | sin nombre (deriva de cap-05, A-5) |
+| ahumadero de Colonia Suiza | el ahumadero (de Facundo) | casa con venta de trucha y ciervo ahumados en Colonia Suiza | cap-05 | «el ahumadero»; la máquina es «el ahumador» («la única pantalla es la del ahumador»); el galpón del ahumador; «lo de Facu» |
+| Colonia Suiza | Colonia Suiza | | cap-05 | «El desvío a Colonia Suiza era de ripio desde la ruta» |
+| el López | el López | cerro López | cap-05 | sin «cerro» delante en la narración |
+| QA-2026-0417 | «Informe de análisis N.º QA-2026-0417» | el informe de Constituyentes sobre S-114-B | cap-05 | «N.º» con punto y voladita; en bloque citado, como documento |
+| Comisión Nacional de Energía Atómica | Comisión Nacional de Energía Atómica; la CNEA | | cap-05 | completo en el membrete y en boca de la locutora; «la CNEA» en la narración |
+| Centro Atómico Constituyentes | Centro Atómico Constituyentes | | cap-05 | completo solo en el membrete del informe; en la narración, «Constituyentes» |
+| Laboratorio de Química Analítica | Laboratorio de Química Analítica | el de Constituyentes | cap-05 | solo en el membrete |
+| tubo de Carius | tubo de Carius | | cap-05 | «digestión en tubo de Carius (agua regia, 240 °C, 16 h)» |
+| ICP-MS | ICP-MS | | cap-05 | con guion; en cap-03 «ICP» |
+| Dra. L. Etchart | «Dra. L. Etchart» | Lucía como solicitante del informe | cap-05 | solo en el documento |
+| el pendrive «GRUPO» | un pendrive de trabajo | uno de los del cajón de la sala del TOF-SIMS | cap-05 | «con un pedazo de cinta de papel que decía «GRUPO» en birome»; distinto del pendrive de la lista de sesiones |
+| la caja de texto | la caja de texto | la que Lucía pone sobre el pie de la figura 3 | cap-05 | texto que se repite idéntico: «tres corridas; 15/4, 22.41» (hora con punto); «en otra letra», «un poco corrida hacia la izquierda respecto del renglón» |
+| figura 3 | la figura 3 | la del cociente 191 sobre 193 de cada corrida, con la línea punteada en 0,593 | cap-05 | «figura» en minúscula y cifra; el estudiante: «La figura de los puntitos» |
+| O. Kreimer. Borrador | «O. Kreimer. Borrador» | el renglón de la bandeja de enviados | cap-05 | texto que se repite idéntico; cuerpo del correo: «Leelo cuando puedas. L.» |
+| bola de fraile | bola de fraile | factura | cap-05 | minúscula |
+| bar del Centro | el bar del Centro | | cap-05 | minúscula en «bar» |
+| pabellón nuevo, pabellón viejo | el pabellón nuevo; el pabellón viejo | edificios del Centro (en el viejo, las cajas del lote) | cap-05 | minúscula |
+| la mujer de la gerencia | la mujer de la gerencia | | cap-05 | sin nombre; unos cincuenta años, saco azul, carpeta de cartón; le dice «doctora» |
+| el acta | el acta | la del precinto de S-114 | cap-05 | texto que se repite idéntico: «una (1) caja conteniendo fragmento de roca incluido en resina, rotulado S-114»; observaciones de Lucía: «Lámina superior de S-114, 1,5 mm, cara pulida, inclusión expuesta»; firma «Responsable de la muestra» |
+| la faja | la faja | papel engomado con sello violeta y firma | cap-05 | minúscula |
+| revisión interna | la revisión (interna) | la de la CNEA | cap-05 | por «manipulación de datos y uso de material sensible» (texto que se repite idéntico, entre comillas) |
+| título del portal | «Física del Centro Atómico dice haber hallado material no terrestre en el lote de Huemul» | | cap-05 | texto que se repite idéntico |
+| LA FÍSICA DE LOS MARCIANOS | «LA FÍSICA DE LOS MARCIANOS» | el zócalo de la tele | cap-05 | en mayúsculas, texto que se repite idéntico |
+| *Nimitz* | el *Nimitz* | el portaaviones frente a Mar del Plata | cap-05 | en cursiva; Gastón: «Un portaaviones»; en cap-04, «lo del portaaviones», sin nombre |
+| la hija del borracho del 97 | «¿Etchart? ¿La hija del borracho del 97?» | el comentario del portal | cap-05 | texto que se repite idéntico, en bloque citado; «97» en cifras |
+| el hombre del video | el hombre (del video) | Ismael Cejas, sin nombre en página | cap-05 | pelo gris, túnica clara, mantel de flores, cerro pelado; «Hermanos»; «mi piedra de Huemul»; «la nave»; no nombrarlo hasta que la página lo nombre |
+| LA CIENCIA CONFIRMA LO QUE SABÍAMOS | «LA CIENCIA CONFIRMA LO QUE SABÍAMOS» | el título del video | cap-05 | mayúsculas amarillas |
+| la nave | «la nave» | lo que el hombre del video y los suyos llaman a lo de Huemul | cap-05 | en minúscula, entre comillas cuando lo dice otro |
+| Juan Mul | «Juan Mul» | lo que los subtítulos automáticos escriben por Huemul | cap-05 | chiste; no volver a usar como apodo de Huemul en boca de nadie |
+| P. Freire, capitán de navío (R) | «P. Freire, capitán de navío (R)» | el remitente del correo «Huemul» | cap-05 | firma en dos renglones: «P. Freire» / «Capitán de navío (R)» (en la firma, mayúscula inicial); cuerpo, texto que se repite idéntico: «Tengo algo que creo que viene del mismo lugar que sus muestras.»; sin «Mro.» |
+| la carpeta sin nombre | la carpeta sin nombre | donde Lucía guarda el correo de Freire | cap-05 | «abajo de «Enviados»» |
+| Capilla del Monte | Capilla del Monte | | cap-05 | solo como destino de un paquete turístico en la casilla de Lucía |
+| Jacobacci, Maquinchao | Jacobacci; Maquinchao | | cap-05 | en el correo del señor de Rosario («la ruta 23, entre Jacobacci y Maquinchao») |

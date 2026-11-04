@@ -113,7 +113,7 @@ Ninguna. Progreso: P-001 (Constituyentes confirma), P-013 ("Tu padre también…
 - **RV-02**: "la nave", en el video de Ismael (vis. 3, como chiste); la piedra de Huemul (vis. 2).
 - **RV-05**: la figura con el pie que solo tenía el PDF de Kreimer y la cuenta no hecha (vis. 3: el lector va adelante); la contraseña que no cambia (vis. 1); las facturas, el traje grande (vis. 1); "la revisión es para protegerte" (vis. 1); "el equipo seguí usándolo, eso lo arreglo yo" (vis. 1: favor de maestro; cap-10 lee la sesión del 8/5 en el acta y cap-25 lo cobra).
 - **RV-08**: Lucía ve venir el destino de su padre (vis. 2).
-- **RV-05, refuerzo opcional:** el mensaje de Kreimer de cap-01, «no te enamorés de ninguna piedra», con la hora anotada en el margen del cuaderno, puede volver en la cuenta que Lucía no hace (al lado de uno de los cinco datos, sin sumar un sexto ni cambiar los cinco).
+- **RV-05, refuerzo opcional:** el mensaje de Kreimer de cap-01, «no te enamores de ninguna piedra», con la hora anotada en el margen del cuaderno, puede volver en la cuenta que Lucía no hace (al lado de uno de los cinco datos, sin sumar un sexto ni cambiar los cinco).
 - **PF-02** se abre: Gastón tuvo el borrador en la pantalla un miércoles a la tarde, y lo vio un testigo sin malicia (un hecho verdadero que admite dos lecturas).
 - Epígrafe: P-059 ("los muebles del Führer", la caja del tamaño de un ataúd, y la burla del agente, que rima con "la física de los marcianos").
 
