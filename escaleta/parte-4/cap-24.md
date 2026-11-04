@@ -83,6 +83,7 @@ Ninguna promesa nueva. Progreso:
 - **P-063** (el manual de señales de 1943, más grueso): Pedro lo pesa, mide su grosor contra el de su manual de cadete y lo descose.
 - **P-064** ("Lesen. Jemand soll lesen."): la frase del cuaderno de Rosa, escrita como suena y traducida por voz ("Leer. Alguien tiene que leer.") y puesta junto al recibo; Pedro busca qué hay que leer y lo encuentra. Se cierra del todo con el epígrafe de cap-30.
 - **P-056** (el cuaderno de Rosa como registro): la birome verde con la hora abre el capítulo y registra "Este no lo quemé".
+- **P-108** (la pista de la estufa, cap-00): el borde chamuscado de la primera y la última hoja (beat 5) se apoya en la imagen ya plantada, el hule que «se encogía con el calor y dejaba ver el canto de las hojas»; el eco es "el canto de las hojas", chamuscado, en una línea y sin flashback.
 
 ## Pistas
 - **RV-04:** se revela (ver Revelación).

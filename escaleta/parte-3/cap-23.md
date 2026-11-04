@@ -99,7 +99,7 @@ El resto es cierre de Parte en pregunta; los pagos de la convergencia van a la P
 ## Pistas
 - **PF-03** en su punto más alto: "Kreimer se la llevó." (vis. 3; el lector cree que la bitácora está en H-41).
 - **RV-05** (el topo): la frase se lee también como acusación (vis. 3); Pedro calla la foto de H-9 (vis. 1: el lector sabe que la tiene; el motivo, 1996, lo tiene el lector desde cap-18; la foto queda debiendo hasta cap-36, P-098); Pedro no reconoce el apellido (ironía dramática a medias: el lector no sabe todavía el nombre del doctor del epígrafe de cap-17).
-- **RV-04** (la bitácora): el capote de Zubiría en el recuerdo de Lucía (vis. 2), que sostiene PF-03.
+- **RV-04** (la bitácora): el capote de Zubiría en el recuerdo de Lucía (vis. 2), que sostiene PF-03. **Límite (deriva de cap-00 v30):** nadie dice ni subraya que el cuaderno "ardió entero" ni que se quemó en la estufa (cap-00 dejó a la vista el canto de las hojas); la pregunta es dónde está, no si existe.
 - **PF-11**: la doble dosis; el epígrafe de la última nota de servicio (quién se queda de guardia).
 - **RV-07**: Tomás enfermo (vis. 1; prepara el hospital de cap-27).
 

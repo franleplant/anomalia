@@ -98,7 +98,7 @@ Ninguna del ledger. Pago menor dentro de la Parte: el papel doblado en cuatro qu
 Progreso: P-002 (la llamada de Olaciregui), P-012 (Zubiría: la firma en el recibo), P-040 (el pulso), P-041 (el domingo), P-050 (la llamada con Malena), P-056 (Rosa anota con la hora).
 
 ## Pistas
-- **RV-04**: el recibo "para su destrucción", guardado ochenta años (vis. 3: Pedro lo lee como prueba de obediencia); "un manual", nombrado entre los papeles atados (vis. 1, sin ningún rasgo); "El chico guardó la astilla" (vis. 2: se lee como que habla de la astilla, con causa en la pregunta del hijo). **PF-03** se sostiene: el cuaderno se destruyó con testigo.
+- **RV-04**: el recibo "para su destrucción", guardado ochenta años (vis. 3: Pedro lo lee como prueba de obediencia); "un manual", nombrado entre los papeles atados (vis. 1, sin ningún rasgo); "El chico guardó la astilla" (vis. 2: se lee como que habla de la astilla, con causa en la pregunta del hijo). **PF-03** se sostiene: el cuaderno se destruyó con testigo. **Límite (deriva de cap-00 v30):** cap-00 dejó en página que el hule «se encogía con el calor y dejaba ver el canto de las hojas» cuando Javier cerró la estufa; acá nadie dice ni subraya que el cuaderno "ardió entero" o "se quemó": PF-03 se sostiene solo por el recibo («para su destrucción») y por cómo lo lee Pedro.
 - **RV-06**: la cuenta en un idioma raro (vis. 1). **RV-11**: la palabra con chasquidos, dicha con la entonación con que Javier llama a Rosa cuando tiene miedo (vis. 2). **PF-13** se sostiene: un ruido para llamar a un caballo.
 - **PF-07**: el minuto perdido, achacado al corazón y a las pastillas.
 - Epígrafe: RV-11 y P-045 ("E. Vogel, born Lüderitzbucht").
