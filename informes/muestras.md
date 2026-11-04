@@ -191,3 +191,193 @@
 [cap-01] La mesa vibraba.
 
 [cap-01] Lucía no la apagó.
+
+## Parte 1
+
+[cap-00] Un diésel lejos, grave, de barco grande, de los que su padre reconocía por la marcha antes de verlos doblar la escollera.
+
+[cap-00] Del cuarto de al lado llegaba la voz de Zubiría, que contestaba al Comando: «Recibido. Sin novedad en el puesto».
+
+[cap-00] Las agujas estaban caídas, todas, contra el cero.
+
+[cap-00] Lo último que sintió fue la mano de su padre cerrándole la muñeca por encima del puño del pulóver de lana, y tirando, hasta separarle la mano del casco.
+
+[cap-00] Todavía sentía en la muñeca, sobre la lana, la mano de su padre.
+
+[cap-01] Arriba, a ocho metros, corría la viga de un puente grúa sin gancho ni motor; nadie había levantado nada con ella desde antes de que Lucía naciera.
+
+[cap-01] —Yo soy asesor del directorio para el lote. Quiere decir que firmo cosas y vengo a tomar mate donde está prohibido.
+
+[cap-01] La letra era alemana antigua, de escuela: picos, ganchos, una ese larga que pasaba por debajo del renglón, una línea apretada que se repetía hasta el borde como un alambrado.
+
+[cap-01] El iridio de la Tierra tenía una sola proporción entre sus dos isótopos, en cualquier roca: 191 sobre 193, 0,593. Esto eran capas de uno y capas del otro.
+
+[cap-01] Kreimer se inclinó y apoyó la palma abierta sobre el formulario, encima de la firma de la gerencia.
+
+[cap-02] Sobre la mesa, delante de la ventana, había puesto las pastillas en fila, en el orden en que iban a ir.
+
+[cap-02] Eran cuatro. Las volvió a contar desde la otra punta, porque así las contaba siempre, y dio lo mismo.
+
+[cap-02] Venía del mar a ras del agua y se comió primero la punta de la escollera y después los faroles, de a uno, de afuera para adentro, hasta que quedaron los cuatro más cercanos y las grúas, que asomaban por encima.
+
+[cap-02] Sacó de abajo de la mesada la olla de su madre, de aluminio, con una abolladura del lado de la manija izquierda que tenía desde antes de que él supiera hablar, y la llenó hasta la marca que no estaba marcada en ningún lado y que él sabía igual.
+
+[cap-02] Entre una cosa y otra volvía a la mesa. Leía el total. Volvía a la cocina.
+
+[cap-02] —En la residencia saben que a don Javier le cambio el pañal a las seis y le doy la pastilla a las ocho. —Puso un dedo sobre el cuaderno—. Esto es mío.
+
+[cap-02] —Mi padre no habla alemán, Rosa.
+
+[cap-02] —A las tres y diez hablaba.
+
+[cap-02] —Doce del cuatro. Dieciséis y veinte. Domingo, después de que se fue el hijo. Dijo: Usted estaba de guardia.
+
+[cap-02] —Me lo dijo a mí. Yo estaba ahí. —Rosa le puso la tapa a la birome—. Pero mirando la puerta.
+
+[cap-02] —Le sirve a él —dijo, y abrió la puerta.
+
+[cap-02] Ella estaba en la palabra «gacetilla».
+
+[cap-02] Era una mano ancha, con la uña del pulgar partida al medio, y le sacó el papel de entre los dedos sin tironear.
+
+[cap-02] No la llamó. El botón verde estaba en la esquina de la pantalla, debajo del pulgar.
+
+[cap-03] —Medilo en otro laboratorio.
+
+[cap-03] —Ya sé lo de Oklo.
+
+[cap-03] Giró el tambor para el otro lado, una división por vez, contando en voz baja, y lo dejó en 1,50.
+
+[cap-03] —El escritorio es de hierro —dijo—. Le miente.
+
+[cap-03] —Si tu roca se pone a hablar —dijo—, a mí primero. La tele, después.
+
+[cap-03] Susana había puesto la mesa para tres.
+
+[cap-03] El vidrio estaba frío y mojado por fuera, y el agua de la base empezó a hacer en el papel una rueda gris.
+
+[cap-03] —Tu padre también empezó con unas muestras viejas —dijo Susana. Partía el pan con las manos, sin mirarla.
+
+[cap-03] —Ricas y saladas. —Susana le pasó un pedazo de pan—. Comé con pan, que se compensa.
+
+[cap-03] —No estaba borracho las primeras noches —dijo, mientras servía—. Eso lo sé yo.
+
+[cap-03] Y del otro lado de la zanja, sobre el grano, en el pedazo que ella había dejado libre a propósito para la próxima vez, un cuarto cuadrado, más oscuro que la cara, con el mismo borde limpio que los suyos.
+
+[cap-04] Seis días tardó en ir.
+
+[cap-04] El cardiólogo le había prohibido eso, el frío y las escaleras con bolsas, en ese orden, con la lapicera apuntándole.
+
+[cap-04] En la cocina, el reloj de pared se había parado a las cuatro y diez de algún día.
+
+[cap-04] Lo dijo con la elle larga, como su abuela en esa misma cocina, que le había enseñado la palabra a los seis años y, en la misma tarde, que no era para decir delante de las señoras. No había ninguna.
+
+[cap-04] Pedro puso el índice debajo de «cuyo número no consta» y lo dejó ahí. En treinta y dos años de partes él había escrito muchas veces «no consta». Nunca de algo que tuviera delante.
+
+[cap-04] La de la derecha se torcía hacia el renglón de abajo, con la jota cayéndose y una efe que no cerraba, la firma de alguien que todavía no tenía firma.
+
+[cap-04] Pedro había firmado hojas así.
+
+[cap-04] Estaba tibia, con la tibieza de algo que alguien se acababa de sacar del bolsillo, en una casa que llevaba cuatro años sin calefacción.
+
+[cap-04] Pasaron diez segundos. El reloj tenía un minuto más que él.
+
+[cap-04] En el auto puso la caja en el asiento del acompañante y le pasó el cinturón por encima.
+
+[cap-04] —Bajito —dijo Rosa—. Como un chico que no quiere despertar a nadie.
+
+[cap-04] —Al médico le digo si come y si duerme —dijo Rosa—. Y si se cayó.
+
+[cap-04] —¿No está, o no está disponible?
+
+[cap-04] —No se numera, capitán. Es una consulta.
+
+[cap-04] Esa noche lavó un plato, un vaso y un tenedor; hacía cinco años que lavaba uno de cada cosa.
+
+[cap-04] Olaciregui la había tenido en brazos frente a la pila bautismal, en 1992, después de sacarse los guantes para no rasparla.
+
+[cap-04] —Que los vea de día —dijo Rosa—. De noche no.
+
+[cap-05] Hacía una semana Kreimer le había dicho que la midiera en otro laboratorio. Este era el otro laboratorio.
+
+[cap-05] A cada objeción le tocaba una figura o una tabla, y a ninguna una opinión.
+
+[cap-05] —En el auto no se duerme, se espera.
+
+[cap-05] —El referí no te conoce desde los veinte años.
+
+[cap-05] > allá la única pantalla es la del ahumador. marca 70 grados todo el día y nadie se queja
+
+[cap-05] —El acta describe la caja, doctora. La caja no va a cambiar.
+
+[cap-05] > ¿Etchart? ¿La hija del borracho del 97?
+
+[cap-05] —La puta madre —dijo, en voz alta, a la salamandra.
+
+[cap-05] —Vos, pelá —dijo—. Finitas. La cáscara gruesa la cobro.
+
+[cap-05] —Un portaaviones. —Gastón se sirvió uno para él—. Ese ya está más adentro que nosotros. Por eso le dan bola.
+
+[cap-05] Los subtítulos automáticos escribían «la ciencia por fin nos da razón» sin el artículo y «Juan Mul» en lugar de Huemul.
+
+[cap-05] Afuera, alguien pidió medio kilo de ciervo y preguntó si aceptaban tarjeta.
+
+[cap-05] Gastón no cerró la canilla.
+
+[cap-05] Sin escala, la piedra podía medir un centímetro o un metro. Apretó suprimir.
+
+[cap-05] Era un loco con grado. En el Centro también había, y firmaban igual de prolijo.
+
+[cap-06] Eran de la loza buena, la de la guarda de espigas, de la que quedaban siete tazas y cuatro platos.
+
+[cap-06] En El Cruce había más perros que gente.
+
+[cap-06] Así dejaba amarrada su padre la lancha las noches que sabía que iba a tener que salir apurado: con la proa para afuera.
+
+[cap-06] La palabra la conocía con olor a gasoil y a cemento húmedo, y con una ventana alta de vidrio sucio.
+
+[cap-06] Tomás le devolvió el saludo a la camioneta, que ya no lo veía, y se volvió a sentar.
+
+[cap-06] Setenta y tres veces el visitante había venido.
+
+[cap-06] Si no venían, iba a pasar algo.
+
+[cap-06] A Tomás le dolía la cadera de estar parado, y no se acordaba de haber estado parado tanto.
+
+[cap-06] —Fíjese —le dijo—. No avisaron. Setenta y tres años y no avisaron. Eso no se hace, ¿cierto?
+
+[cap-06] El té estaba pasado y negro. Se lo tomó igual.
+
+[cap-06] > P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.
+
+[cap-06] Era el único reloj de la casa que Tomás no ponía en hora.
+
+[cap-06] El Brazo no tenía horizonte.
+
+[cap-06] A esa hora, en mayo, con el lago así, no andaba en el agua nadie que tuviera que pedir permiso.
+
+[cap-06] Tomás estiró la mano hacia la pared, buscó la tecla sin mirarla y apagó la luz de la cocina, para que no lo vieran mirar.
+
+[cap-07] —Esa no se la oí nunca. —Rosa no le sacaba los ojos de encima a Javier—. Ni de noche.
+
+[cap-07] Pedro conocía la frase.
+
+[cap-07] Javier se la llevó contra el pecho, boca abajo sobre el pulóver, y cruzó encima las dos manos.
+
+[cap-07] Rosa no le había dicho nunca don. Pedro la miró.
+
+[cap-07] —Me parece que tenés sesenta y cuatro años y dos stents, y que me estás contando la mitad.
+
+[cap-07] Se sentó con el saco puesto y no salió.
+
+[cap-07] —Negativo, doctor. No voy a manejar.
+
+[cap-07] A las tres se despertó con el corazón haciendo cuentas solo, y lo dejó hacerlas, boca arriba, hasta que se cansó.
+
+[cap-07] —Afirmativo —dijo Pedro.
+
+[cap-07] Recién en ese momento, con ella quieta en el cordón y la claridad en la foto, a Pedro se le ocurrió que había firmado los dos.
+
+[cap-07] El procedimiento decía volver adentro.
+
+[cap-07] Ella tenía los pómulos colorados de frío y la boca cerrada. Lo estaba mirando.
