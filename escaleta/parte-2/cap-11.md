@@ -1,133 +1,116 @@
-# cap-11 — Cumplió (Parte Dos, Reglas)
+# cap-11 — Cumplió
 
-Base: `escaleta/plan-general.md` (§0.3 el cuaderno de Rosa; §1, Parte Dos, intento fallido de Pedro; §2 cap-11), `biblia/revelaciones.md` (RV-02, RV-06, RV-11; PF-01, PF-09, PF-13), `biblia/personajes.md` (Javier, Rosa, Malena, Olaciregui), `biblia/facciones.md` §6.2 (20/5), `escaleta/hilos.md` (H-02, H-05, H-08, H-10, H-14), `escaleta/relaciones.md` (R-01, R-02, R-03, R-06, R-16, R-18), `biblia/lugares.md` §7. Decisiones: `decisiones/parte-2.md`. Epígrafe (notas de Richter: las horas que faltan en su cuaderno, con la hora anotada antes y después): del epigrafista.
+**Rediseño del 2026-11-04** (`informes/evaluacion-parte-1.md`; `decisiones.md`). Reemplaza la ficha anterior; el capítulo se escribe de cero. Cambios: Rosa le muestra a Lucía entradas que el lector **no** vio (las de marzo: la cuenta en un idioma raro, el ruido con la lengua), no las de cap-02 y cap-04; la casa del Puerto aparece con el cartel de la demolición; Malena le vuelve a pedir el recibo y él vuelve a decir que no; la silla de Javier mira hacia el mar.
 
 ## Objetivo
-Javier, con la astilla sobre la mesa, describe un lugar que todos toman por Huemul y dice en alemán la frase de la cortina, que todos leen como Hitler; Rosa entrega su cuaderno y Malena trae los memos del FBI. Pedro intenta proteger a Lucía con su mentor y recibe la respuesta en la puerta de su edificio: la Custodia sabe quién es ella, y "cumplió" ya no es un elogio.
+En Mar del Plata, Lucía conoce a la fuente de las frases y a su registro; Javier dice dónde estuvo sin saber dónde fue; Malena trae los memos del FBI y un "una fuente"; Pedro le pide por primera vez algo a su mentor y paga con su padre. Olaciregui contesta en la vereda nombrando a Lucía: la ventana del departamento, con ella adentro, es un blanco.
 
 ## POV
-Pedro Freire; mayo de 2026.
+Pedro Freire; 2026.
 
 ## Ubicación y fecha
-- **Escena 1.** Residencia Los Tilos, Mar del Plata; domingo 17 de mayo, de las 12:00 a las 15:30 (llegaron de la ruta a la mañana, sin dormir). La caja de lata de Javier está en el ropero de su habitación desde el 3 de mayo (cap-07); en este capítulo nadie la abre. **Hace de archivo:** el cuaderno de Rosa, la silla de Javier corrida para ver la puerta (`lugares.md` §7.3). **Hace de reloj:** Rosa anota la hora de todo.
-- **Escena 2.** El departamento de Pedro frente al puerto; lunes 18, a la tarde, y martes 19 a la mañana. **Hace de espejo:** un puerto con un solo submarino amarrado que no sale (cap-02), y la cocina de Silvia con una periodista en la mesa.
-- **Escena 3.** La vereda del edificio de Pedro; miércoles 20, hacia las 19:00, ya de noche (puesta 17:47). **Hace de amenaza:** la puerta propia como lugar de guardia ajena.
-- **Paleta usada:** Los Tilos: el radiador que golpetea; la sala común con la tele sin volumen; la silla de Javier hacia la puerta; la recepcionista y la cuota. Departamento: las lanchas amarillas antes del alba; la foto de Silvia; la ventana de la guardia de cuatro. Vereda: olor a harina de pescado con viento del sur.
+- **Escena 1.** Residencia Los Tilos, la sala común; domingo 17 de mayo, mediodía. La mesa con el cuaderno de Rosa, la planilla de Lucía y, entre los dos, la astilla en el pañuelo. La silla de Javier vuelta hacia la ventana, del lado del mar.
+- **Escena 2.** La casa del Puerto (de afuera) y el departamento de Pedro frente al puerto; lunes 18. El cartel del desarrollador en la fachada, "DEMOLICIÓN"; la cocina de Pedro con la mesa llena de fotocopias.
+- **Escena 3.** El departamento y la vereda del edificio; martes 19 y miércoles 20, de noche. Paleta: el viento del sur, las luces del puerto, el submarino amarrado, un auto estacionado enfrente con el motor apagado. **Qué hace el lugar:** de casa que se vuelve vidriera.
 
-## Extensión objetivo
 **Extensión objetivo**: 5.000 palabras
-- Escena 1 (Los Tilos): 2.300.
-- Escena 2 (Malena; la llamada): 1.700.
-- Escena 3 (la puerta): 1.000.
+
+- Escena 1: 2.100. Escena 2: 1.700. Escena 3: 1.200.
 
 ## Escenas
 
-### Escena 1 — La isla de piedra (domingo 17)
-- **Objetivo de Pedro:** que su padre diga algo que sirva, con Lucía delante, sin que Rosa llame a la médica.
-- **Conflicto:** Rosa no quiere que agiten a Javier (el domingo 3, después de ver la astilla, pasó dos noches sin dormir); Pedro no trae caldo (no hubo sábado: estaban en la ruta) y compró uno en una rotisería que Rosa huele y deja en la mesada; la recepcionista lo espera con la cuota atrasada (el resto que Pedro prometió en cap-02 para «a principios de mayo», «El lunes cuatro, seguro.», no llegó: el lunes 4 estaba por salir a la ruta) y Pedro la esquiva por el pasillo del deck; Lucía anota todo lo que dice Javier, con la hora al margen, y Pedro la ve escribir con el mismo cuidado que Rosa; Javier mira la astilla en su pañuelo y no la toca.
-- **Resultado:** *sí, pero.* Javier habla: la isla de piedra, la niebla, las dunas, las cadenas, "una galería de madera", "una señora que canta", y en alemán "Wer einen Mann sucht, sucht keine Kiste"; pero todos lo leen mal (Huemul; Hitler), y Lucía anota que dunas y niebla no cuadran. Rosa, en cambio de la médica, les da las fotocopias de su cuaderno.
-- **La decisión:** poner la astilla en la mesa delante de su padre, contra lo que pide Rosa. **Costo:** la noche de Javier (Rosa llama el lunes: no durmió) y la confianza de Rosa. **Pregunta moral:** usar a su padre como testigo sin su permiso; el viejo no puede decir que no.
+### Escena 1 — El registro (domingo 17)
+- **Objetivo de Pedro:** que Lucía oiga a su padre y lo tome en serio.
+- **Conflicto:** Lucía quiere un registro con horas y Rosa tiene uno; Javier habla con la astilla en la mesa y lo que dice no cuadra con nada.
+- **Resultado:** sí, pero. Lucía lo toma en serio; pero lo que anota es "no cuadra", y Rosa dice "Hitler".
+- **Decisión:** dejar la astilla en la mesa delante de su padre, sabiendo que lo agita. Costo: el viejo no duerme esa noche. Pregunta moral: usa a su padre como fuente.
 
-### Escena 2 — La tregua y la llamada (lunes 18 y martes 19)
-- **Objetivo de Pedro:** el lunes, que Malena no convierta a Lucía en nota; el martes, que alguien con poder deje en paz a Lucía.
-- **Conflicto:** Malena llega de Buenos Aires con fotocopias de los memos del FBI (los avisos de un informante sobre Hitler en Bariloche e Inalco, que ella fotografió en un archivo para "lo de la Base") y con su regla para la escala; Lucía, que salió en todos los portales como "la física de los marcianos", no quiere estar en la cocina de una periodista; Malena no promete nada. Pedro le pregunta quién le pasó el dato del lote y la firma de Zubiría para su nota de abril; ella contesta "una fuente" y cambia de tema. (La pregunta lleva la cuenta de Piedra del Águila, cap-07: Bariloche lo sabían ella y el cardiólogo, y el teléfono él lo descartó. Pedro no se lo dice; el lector, que lo vio pensarlo, oye la segunda pregunta debajo de la primera.) Antes de irse le dice "pa" una vez, sin darse cuenta. El martes, solo en la cocina, Pedro llama a Olaciregui: quiere que use sus contactos para que "dejen tranquila a una investigadora del Centro" a la que allanaron y que un hombre agredió en un estacionamiento. Para no decir de quién se trata, da demasiados datos. Le recuerda que su padre "cumplió con la Armada toda la vida". No dice dónde está ella ni que se queda en su casa.
-- **Resultado:** *no, y además.* Malena se va con más preguntas que las que trajo; Olaciregui promete "averiguar", con la voz con que habla del tiempo.
-- **La decisión:** llamar a su mentor y pedirle protección para Lucía invocando la lealtad de su padre. **Costo:** pone el nombre de su padre y su propia lealtad sobre la mesa de alguien que, sin que él lo sepa, es el que la persigue; y expone a Lucía. **Pregunta moral:** la lealtad como moneda: cree que la institución le debe algo por el silencio de su familia, y lo cobra.
+### Escena 2 — El cartel y los memos (lunes 18)
+- **Objetivo de Pedro:** que Malena y Lucía no se crucen.
+- **Conflicto:** Malena viene con los memos del FBI y con la regla; Lucía no quiere estar; Malena le vuelve a pedir el recibo.
+- **Resultado:** no, y además. Se cruzan; y además Malena no dice de dónde sacó a Zubiría.
+- **Decisión:** «No.» al recibo, otra vez. Costo: la hija que se va, pero esta vez con "pa". Pregunta moral: sigue callando lo de su padre ante su hija.
 
-### Escena 3 — La puerta (miércoles 20)
-- **Objetivo de Pedro:** subir al departamento, donde Lucía está trabajando la planilla, sin hablar con nadie.
-- **Conflicto:** Olaciregui lo espera en la vereda, de sobretodo, con una caja chica de alfajores "para tu viejito". Se saca el guante para darle la mano y se lo vuelve a poner. Le habla de la Base y del centenario; no dice qué averiguó. Antes de irse, mirando hacia arriba, hacia la ventana iluminada, dice algo que no salió en ningún diario y que Pedro no le contó: que ella está arriba, ahora, y cómo trabaja: «Saludala a Lucía, que no se olvide de comer.» Y: «Tu viejo fue un buen marinero, Pedro. Cumplió.»
-- **Resultado:** *no, y además.* Pedro no consigue protección: consigue una advertencia con cariño, y la certeza de que su mentor sabe dónde está ella ahora, en su cocina, cosa que solo sabe quien vigila. Lo que Pedro piensa (una línea de su punto de vista, para el escritor y para la página): que vigilan el edificio. La ventana con luz a toda hora, una mujer en la mesa que trabaja sin cenar, una cara que salió en todos los portales: eso se ve desde la vereda de enfrente. Piensa en la calle, en un auto estacionado, en el portero. En el teléfono no: lo descartó en Piedra del Águila con la regla de su oficio (sin un juez nadie lo sigue). En Malena, que estuvo el lunes en esa cocina, piensa medio segundo, y la ventana iluminada se la saca de la cabeza.
-- **La decisión:** no preguntarle cómo sabe dónde está ella. **Costo:** el silencio de siempre, ahora a sabiendas; la amenaza queda sin nombre. **Pregunta moral:** Pedro calla delante del mentor como Lucía calla delante de Kreimer; los dos eligen no hacer la pregunta que tienen en la boca.
+### Escena 3 — La vereda (martes 19 y miércoles 20)
+- **Objetivo de Pedro:** que su mentor deje tranquila a Lucía.
+- **Conflicto:** pedirle algo a Olaciregui es decirle que hay algo; Pedro da demasiados datos.
+- **Resultado:** no, y además. Olaciregui no promete nada; y además lo espera en la vereda y nombra a Lucía.
+- **Decisión:** pagar con su padre: «Mi viejo cumplió.» Costo: le entrega a su mentor la palabra que la Armada usa para callar. Pregunta moral entera.
 
 ## Beats
-1. **Escena 1.** La mesa de la sala común: el cuaderno azul de Rosa con la birome verde, la planilla de Lucía con el lápiz, y entre los dos, la astilla en el pañuelo. La silla de Javier corrida hacia la puerta.
-2. Pedro esquiva a la recepcionista por el deck. Rosa huele el caldo de rotisería y lo deja en la mesada sin decir nada; le dice a Pedro que el domingo 3 su padre no durmió.
-3. Rosa le muestra a Lucía el cuaderno con la hora de cada frase. La página da tres entradas, no la lista: "17/2, 03.10. Dijo: es shraib mit"; "27/4, 22.35. Dijo: El chico guardó la astilla", con la causa en boca de Rosa ("esa la dijo después de que don Pedro le preguntó por el capitán; estaba agitado", cap-04); y la del 3/5 tal como la fijó cap-07, letra por letra: «3/5, 13.25. Dijo: nisht ansejen» (si se lee también la de abajo, «3/5, 13.26. Dijo: El chico guardó la astilla»), sin punto dentro de las comillas (deriva de cap-04 v5, A-4; deriva de cap-07 v3, A-6). Lucía las lee con la hora; el resto del cuaderno va en las fotocopias del beat 6, sin leerse en página ("Ana Levín, Breslau" no se nombra en la Parte Dos). Esa tarde Javier vuelve a contar con los dedos en el idioma raro; Rosa no anota nada nuevo: las grafías de la cuenta («suai», «drai», «jérshel») ya están en el cuaderno desde marzo (cap-04) y van en las fotocopias, sin leerse en página (deriva de cap-04 v5, A-3: cap-11 no sube su visibilidad). Entre los números, el ruido con la lengua, y Rosa: "Eso hace, como para llamar a un caballo. No es guaraní." (la frase de la entrada del 28/3, 03.40, de cap-04; si Lucía lee la entrada, se copia tal como está en cap-04, sin «Dijo:»).
-4. Javier mira la astilla. Habla: una isla de piedra en una bahía con niebla, dunas, gente con cadenas, "una galería de madera", "una señora que canta". Rosa y Pedro piensan en Huemul. Lucía anota y, al margen: "dunas y niebla: no cuadra".
-5. Javier, en alemán, claro: "Wer einen Mann sucht, sucht keine Kiste." Pedro lo pasa por el traductor del teléfono, como en abril: "Quien busca a un hombre no busca una caja." Rosa: "Hitler." Nadie la corrige.
-6. Rosa, en lugar de llamar a la médica, saca las fotocopias que ya tenía hechas "por si el doctor las pedía" y se las da a Lucía. Javier saluda a Lucía con la mano en una gorra que no tiene.
-7. **Escena 2.** El domingo a la noche Malena le escribe que viene el lunes con los memos, y que trae la cámara. Pedro le contesta para que no la traiga, para proteger a Lucía: «Sin cámara. Se queda unos días alguien en casa: Lucía, la del Centro.» El mensaje que escribe para cuidarla es el que la expone; la página lo muestra sin subrayar. Lunes: Malena en la cocina, la regla al costado de cada fotocopia de los memos para la escala. Los avisos de un informante, Bariloche, Inalco, "high personage". Lucía no quiere estar ahí; Malena no promete nada.
-8. "¿Quién te pasó lo de Zubiría?" "Una fuente." Antes de irse, "pa". Pedro no lo comenta.
-9. Martes: Pedro llama a Olaciregui. Da demasiados datos, pero no dice dónde está Lucía; dice "mi viejo cumplió". Olaciregui va a "averiguar".
-10. **Escena 3.** Miércoles a la noche, en la vereda: Olaciregui, el sobretodo, los alfajores para Javier, el guante que se saca y se vuelve a poner.
-11. Charla de la Base y del centenario (de Malena, nada); nada de lo que averiguó. Al irse, con los ojos en la ventana de arriba: «Saludala a Lucía, que no se olvide de comer.» Y «Tu viejo fue un buen marinero, Pedro. Cumplió.»
-12. Pedro mira la ventana de su departamento, con la luz prendida, donde ella está; la ventana es ahora un blanco. Piensa: desde la vereda se la ve. Mira la vereda de enfrente, los autos estacionados. No pregunta. Gancho.
+1. **La mesa.** Apertura en imagen quieta: el cuaderno azul con la birome verde, la planilla con el lápiz, la astilla en el pañuelo entre los dos. La silla de Javier vuelta hacia la ventana del lado del mar. Rosa huele el caldo de rotisería y lo deja en la mesada sin decir nada.
+2. **Marzo.** Rosa le muestra a Lucía las entradas que Pedro nunca quiso leer, las de marzo (nuevas para el lector): Javier contando con los dedos en un idioma raro, que Rosa anotó como sonaba, «suai», «drai», «jérshel» (P-043; se leen como números y ruido, O-19); y «28/3, 03.40. Dijo:», y en lugar de una palabra, la descripción de Rosa: un ruido con la lengua, «como para llamar a un caballo. No es guaraní.» (P-010, PF-13). Lucía las lee con la hora y no pregunta nada.
+3. **La isla.** Javier mira la astilla. Habla, despacio, como quien describe algo que tiene delante: una isla de piedra en una bahía con niebla, dunas, gente con cadenas, «una galería de madera», «una señora que canta» (P-009). Es la única vez que el libro da esa visión antes de cap-26; Lucía no la vio (cap-08 no la tiene). Rosa y Pedro piensan en Huemul. Lucía anota y, al margen: «dunas y niebla: no cuadra» (PF-09).
+4. **«Wer einen Mann sucht.»** Javier, en alemán, claro: «Wer einen Mann sucht, sucht keine Kiste.» Pedro lo pasa por el traductor del teléfono: «Quien busca a un hombre no busca una caja.» Rosa: «Hitler.» Nadie la corrige (P-021; PF-01 como ironía para el lector, que en el prólogo oyó «Mann» y «Kiste» en la boca de Vogel).
+5. **Las fotocopias.** Rosa, en lugar de llamar a la médica, saca las fotocopias del cuaderno que ya tenía hechas "por si el doctor las pedía" y se las da a Lucía (P-056). Javier saluda a Lucía con la mano en una gorra que no tiene (respiro).
+6. **El mensaje.** Domingo a la noche, Malena le escribe que viene el lunes con los memos y la cámara. Pedro, para proteger a Lucía, contesta: «Sin cámara. Se queda unos días alguien en casa: Lucía, la del Centro.» El mensaje que escribe para cuidarla es el que la expone (P-107; la página no lo subraya).
+7. **El cartel.** Lunes temprano, Pedro lleva a Lucía por la calle de la casa del Puerto: en la fachada, el cartel del desarrollador, «DEMOLICIÓN». Por la ventana de arriba se ve el ropero de los abuelos, abierto y vacío (P-140 pago). Él le dice dónde estaba la caja. No le dice lo que costó.
+8. **Malena.** En la cocina, Malena con la regla al costado de cada fotocopia: los avisos de un informante del FBI, Bariloche, Inalco, "high personage". Lucía no quiere estar; Malena no promete nada. Malena le pide a su padre, delante de Lucía, la foto del recibo: «¿Ahora sí?» «No.» (P-144). «¿Quién te pasó lo de Zubiría?» «Una fuente.» (P-084, progreso). Antes de irse, a él, bajo: «pa». Pedro no lo comenta.
+9. **La llamada.** Martes: Pedro llama a Olaciregui y le pide que dejen tranquila "a una investigadora del Centro". Da demasiados datos (el juez, la faja, el concurso), no dice dónde está ella; dice «mi viejo cumplió». Olaciregui va a "averiguar". Esa semana paga la cuota de mayo de Los Tilos sin decirlo (fuera de página; P-081, se sabe en cap-18).
+10. **La vereda.** Miércoles a la noche, en la vereda del edificio: Olaciregui, el sobretodo, una caja de alfajores para Javier, el guante que se saca para darle la mano y se vuelve a poner. Charla del centenario de la Base. Nada de lo que averiguó.
+11. **«Cumplió.»** Al irse, con los ojos en la ventana iluminada del tercer piso: «Saludala a Lucía, que no se olvide de comer.» Y: «Tu viejo fue un buen marinero, Pedro. Cumplió.»
+12. **La ventana.** Pedro mira la ventana de su departamento, con la luz prendida y ella adentro, desde la vereda: se la ve. Mira los autos estacionados enfrente. No pregunta. Gancho.
 
 ## Emoción
-- **Escena 1:** ternura incómoda, por objeto cargado (el caldo comprado: la primera vez en años que no lo cocinó) y por acción desplazada (Pedro esquiva una deuda por el deck). El pico es el beat 5: el alemán claro en la boca de un viejo que no sabe alemán; lo carga cap-02 ("Es schreibt mit", el traductor) y cap-07 ("Nicht ansehen"). Lucía escribiendo como Rosa: Pedro ve en dos mujeres el cuidado que él no tuvo.
-- **Escena 2:** con Malena, distancia que se afloja una sílaba ("pa"); por omisión: ninguno de los dos comenta. La carga cap-04 y cap-07 ("Pedro"; "Estás loco").
-- **Escena 3:** el pico del capítulo: miedo, por percepción alterada (Pedro registra el guante, la mirada a la ventana, "que no se olvide de comer", el verbo "cumplió" que él mismo usó por teléfono). Lo carga cap-04 (la primera llamada "para saludar") y cap-07 (la mentira).
-- **Subtexto:** Malena no dice que el dato se lo dio su padrino; Olaciregui no dice qué averiguó ni cómo sabe dónde está ella (para el escritor: Valeria sigue el teléfono de Pedro entero desde cap-04, y el dato sale de su respuesta del domingo a Malena, beat 7, que la página muestra sin subrayar; por teléfono, el martes, Pedro no dijo dónde estaba ella. Pedro no lo deduce: cree que vigilan el edificio, y por eso en cap-12 deja que Lucía use su teléfono y le avisa a Malena del museo. El lector tiene las piezas para pensar en el teléfono; Pedro lo descartó en cap-07 por procedimiento, aparta a Malena a medias y piensa en la calle. La lectura correcta llega en cap-20, "Me siguen."); Pedro no le dice a Lucía, al subir, lo que le dijeron en la vereda (se lo dice en cap-12, por la planilla, de costado).
+- **Escena 1:** asombro y ternura (Javier saluda a Lucía); inquietud por la isla. **Subtexto:** Pedro usa a su padre; Rosa lo sabe y lo deja.
+- **Escena 2:** la pérdida de la casa, en una imagen (el ropero vacío por la ventana) y no en una frase. Malena y Lucía: dos mujeres que desconfían de lo mismo por razones distintas.
+- **Escena 3:** la amenaza dentro del cariño, otra vez, más cerca. Lo cargan cap-04 (el té, "tu viejo guardaba todo") y cap-02 ("Cumplió", la palabra que Pedro le dijo a Malena del abuelo).
 
 ## Respiro
-De Malena, en la escena 2: la regla que pone al costado de cada fotocopia "para la escala", hasta al lado de la taza de café que Pedro le sirve. Y Javier, en la escena 1, que saluda a Lucía con la mano en la gorra que no tiene.
+Javier saluda a Lucía con la mano en la gorra que no tiene; Malena y su regla, que Lucía mira con respeto profesional.
 
 ## Relaciones
-- **R-01:** confianza. Pedro la ve anotar con el cuidado de Rosa; se la confía a su padre.
-- **R-02 Pedro y Malena:** tregua; "pa" una vez. Ella oculta de dónde sacó el dato.
-- **R-03 Pedro y Javier:** el padre habla con la astilla delante; el hijo lo usa.
-- **R-06 Pedro y Olaciregui:** de mentor a advertencia con cariño. Pedro le pide algo por primera vez y paga con su padre.
-- **R-16 Javier y Rosa (y Pedro):** Rosa da copia de su cuaderno; desde acá el registro sale de la residencia.
-- **R-18 Malena y Olaciregui** (de lejos): "una fuente". (Olaciregui no nombra a Malena en la vereda: la ahijada vuelve en cap-20.)
+- **R-01 Lucía y Pedro:** él le confía a su padre y su cuaderno; ella anota con cuidado. Estado: confianza.
+- **R-02 Pedro y Malena:** «No.» al recibo; «Una fuente.»; «pa». Estado: tregua.
+- **R-06 Pedro y Olaciregui:** «Mi viejo cumplió.»; «Saludala a Lucía.» Estado: advertencia con cariño.
+- **R-16 Javier y Rosa:** las fotocopias. Estado: Rosa entrega el registro.
 
 ## Escena grande
-No tiene.
+Ninguna.
 
 ## Promesas que siembra
-- **P-009** (siembra) La isla de piedra, con dunas, niebla, cadenas, "una galería de madera" y "una señora que canta".
-- **P-021** (siembra) "Wer einen Mann sucht, sucht keine Kiste", traducida por el teléfono.
-- **P-003** (progreso) La bitácora existe: Pedro, al ver la astilla en la mesa, piensa en el recibo "para su destrucción" y en el cuaderno que, cree, se quemó con testigo. Una línea.
-- **P-005, P-043** (progreso) Las entradas de Rosa con hora, leídas por Lucía. (P-006, "El nueve de febrero", no se lee en página: va en las fotocopias.)
-- **P-010** (progreso) El chasquido: Javier lo hace esa tarde y Rosa lo comenta ("No es guaraní").
-- **P-020** (progreso) Hitler en Bariloche e Inalco: los memos de Malena; "Hitler", dice Rosa.
-- **P-041** (progreso) Los domingos de Pedro con Javier.
-- **P-050** (progreso) Malena y Pedro: "pa".
-- **P-056** (progreso) El cuaderno de Rosa como registro: las fotocopias.
-- **P-012** (progreso) Zubiría: "¿Quién te pasó lo de Zubiría?"
-- **P-107** (progreso) La Custodia lee el teléfono de Pedro: el mensaje del domingo a Malena («Sin cámara. Se queda unos días alguien en casa: Lucía, la del Centro.») y «Saludala a Lucía» tres días después. Pago en cap-20.
-- **P-081** (siembra; también cap-02) La cuota atrasada de Los Tilos; Pedro esquiva a la recepcionista. Olaciregui la paga ese martes sin decírselo (`facciones.md` §6.2); Pedro lo descubre en cap-18.
+- **P-009** La isla de piedra con dunas, niebla y cadenas; la galería de madera; la señora que canta.
+- **P-010** El ruido con la lengua (PF-13).
+- **P-021** «Wer einen Mann sucht, sucht keine Kiste.»
+- **P-043** La cuenta en un idioma raro.
+- **P-056** Las fotocopias del cuaderno de Rosa.
+- **P-107** El mensaje que expone a Lucía.
+- **P-133** (PF-13) La palabra con chasquidos es un ruido de viejo.
 
 ## Promesas que paga
-Ninguna. (La entrada "Usted estaba de guardia" progresa; se paga en cap-13 y cap-18.)
+- **P-140** (de cap-02): el cartel y el ropero vacío.
+- **P-081** (de cap-02), progreso: la cuota de mayo, pagada por otro (se sabe en cap-18).
 
 ## Pistas
-- **RV-11**, visibilidad 3 en la imagen y nula en el sentido: la isla de piedra, la galería de madera, la señora que canta. Todos piensan en Huemul (**PF-09**); Lucía anota que no cuadra.
-- **PF-13**, visibilidad 2: la palabra con chasquidos en el cuaderno, "no es guaraní"; nadie se detiene.
-- **RV-06**, visibilidad 2: "Wer einen Mann sucht, sucht keine Kiste"; todos piensan en Hitler (**PF-01** sostenida por los memos de Malena). **Para el lector, PF-01 ya cayó** en los epígrafes de la Parte Uno («We were looking for a man.», cap-07): la escena se escribe para lo que el lector sabe, como ironía (comedia y costo para los personajes), no como intriga (`decisiones.md` 2026-11-04, respuesta a `estructura-parte-1`, 1.2).
-- **RV-02**, visibilidad 2: "Es schreibt mit" leído por Lucía con la hora; para ella, todavía «escribe junto».
-- **RV-04**, nada: no hay ninguna pista del manual de señales en este capítulo (la caja está en el ropero de Javier desde cap-07 y en este capítulo nadie la abre). El fragmento "Lo quemé, mi capitán" no existe (`decisiones.md`).
-- **RV-05, el sobre**, visibilidad 1: Pedro da demasiados datos cuando no quiere decir algo.
-- **La vigilancia del teléfono de Pedro (P-107)**, visibilidad 1: el mensaje del domingo a Malena («Sin cámara. Se queda unos días alguien en casa: Lucía, la del Centro.») y, tres días después, «Saludala a Lucía». Pedro lo lee como vigilancia del edificio; el lector puede unir las dos frases. No es pista falsa registrada: es la lectura de un personaje, que cap-20 corrige («Me siguen.»).
+- **RV-11** (vis. 1): el ruido con la lengua; "una señora que canta".
+- **RV-06** (vis. 2): la cuenta en un idioma raro.
+- **PF-09** (la isla es Huemul): sostenida.
+- **PF-01** (Hitler): "Hitler", dicho por Rosa; ironía para el lector.
+- **RV-10** (vis. 1): el centenario de la Base en boca de Olaciregui.
 
 ## Revelación
-El lector no aprende ninguna pieza de la historia secreta como tal: recibe dos frases y una isla que va a leer mal. Aprende que Olaciregui sabe dónde está Lucía en este momento: la Custodia vigila a Pedro. El escritor no lee ninguna pieza HS para este capítulo. Los memos que trae Malena son los ficticios de los epígrafes de la Parte Uno (los reales no nombran Bariloche ni Inalco): el escritor los cita en fragmentos y sin fechas que contradigan `epigrafes/parte-1.md`.
+El lector aprende que Javier vio un lugar que no es Huemul ni la Patagonia (aunque nadie lo sabe todavía) y que la Custodia sabe dónde duerme Lucía. Ninguna pieza de la historia secreta.
 
 ## Recordatorios
-- **Rosa y su cuaderno** (cap-02, cap-04, cap-07): las entradas con hora (N-6), para que en cap-24 la hora de "Lesen" se lea como costumbre. Rosa está de turno ese domingo 17; el cuaderno sale de su cartera, en el perchero del office (cap-02), y las entradas en página van con hora con punto y «Dijo:», como en cap-02.
-- **Malena** (cap-07): reactivada por un acto (la regla, la cámara) y no por resumen. Desde el domingo 3 sabe que su padre fue solo y en auto a Bariloche a mostrarle a «la física. A la de la tele» un papel de la Marina con la firma de Zubiría, sacado de «una caja del abuelo»; él le negó la foto. No se lo contó a su padrino y no se lo cuenta (deriva de cap-07 v3, A-7).
-- **La mentira a Olaciregui** (cap-07; deriva de cap-07 v3, A-1): Pedro le dijo que iba a Bahía Blanca, a lo de «el Tito Garmendia, de mi promoción, que vive en Punta Alta, en Humberto Primo al cuatrocientos», operado de la cadera, y que volvía el jueves 7. Ningún otro dato (ni Puerto Belgrano, ni mujer, ni hijos). Olaciregui sabe por la ubicación del teléfono que era mentira y no la nombra en la vereda: su forma de decirlo es «Saludala a Lucía» (y en cap-18, «¿Y La Angostura?»).
-- **El «don» de Rosa** (cap-04, cap-07; corrige la deriva A-6 según `estructura-parte-1`, ALTA-3): Rosa le dice «don Pedro» desde cap-04, sin Javier delante («Hay más, don Pedro.», en el office; «Está agitado desde ayer, don Pedro.», por teléfono), cuando quiere que le haga caso o le trae algo que pesa. «Déjesela, don Pedro» (cap-07) es la primera vez delante del padre (la beta pone «Delante de su padre, Rosa no le había dicho nunca don.»). En este capítulo, con Javier en la mesa, el «don» ya no es nuevo: no se subraya. A Javier, siempre «don Javier».
-- **Olaciregui** (cap-07, por teléfono): primera vez en persona en el libro; manías de `personajes.md` (el guante, el regalo chico).
-- **La cuota de Los Tilos** (cap-02): la recepcionista en el pasillo. Lo prometido en cap-02 fue «a principios de mayo», «El lunes cuatro, seguro.»: si la recepcionista lo dice, dice esa fecha, no otra.
+- **Rosa** (cap-04): reactivada por un acto (las fotocopias).
+- **Olaciregui** (cap-07, por teléfono): en persona, con el guante y el regalo.
+- **La casa del Puerto** (cap-04): el cartel.
 
 ## Exposición
-- **NECESARIO 1:** Javier describe un lugar con dunas y niebla que Lucía anota como incompatible con Huemul. **Vía:** documento (la planilla de Lucía, al margen) y discusión mínima con Rosa.
-- **NECESARIO 2:** "Wer einen Mann sucht, sucht keine Kiste" quiere decir "quien busca a un hombre no busca una caja", y todos lo leen como Hitler. **Vía:** objeto (el traductor del teléfono) y Rosa, que lo dice.
-- **NECESARIO 3:** Olaciregui sabe dónde está Lucía ahora, y Pedro cree que vigilan el edificio. **Vía:** conflicto (la vereda; "que no se olvide de comer", con los ojos en la ventana) y la línea de Pedro mirando la vereda de enfrente.
-- **TEXTURA:** un fragmento de un memo ("high personage"); el centenario de la Base.
+1. **NECESARIO:** Javier describe un lugar con dunas, niebla y cadenas. Vía: diálogo (el viejo) y la nota de Lucía.
+2. **NECESARIO:** el FBI buscó a Hitler en Bariloche por un informante. Vía: documento en fragmentos (los memos, con la regla).
+3. **NECESARIO:** Olaciregui sabe que Lucía está en el departamento. Vía: conflicto (la vereda).
+- TEXTURA: el centenario; la cuota.
 
 ## Reglas del objeto en juego
-Ningún uso del objeto. La astilla está en la mesa, en su pañuelo, y nadie la toca: Javier no la toca, como en cap-07. Lo que dice Javier es memoria de su ausencia de 1945 (`sistema.md` R21: no hay eco en este capítulo). El escritor no sugiere que la astilla "lo hace hablar".
+Ninguna en uso: la astilla está en la mesa y Javier la mira. (R16 de fondo: la atención la despierta; nadie lo sabe.)
 
 ## Apertura
-**En imagen quieta:** la mesa de la sala común, con el cuaderno azul de Rosa y su birome verde, la planilla de Lucía y su lápiz, la astilla en el pañuelo entre los dos, y la silla de Javier corrida para ver la puerta. (Cap-10 abrió en acción.) **Eco del epígrafe:** Richter anota la hora antes y después de las horas que le faltan; en la mesa hay dos mujeres que anotan la hora de cada frase de un viejo al que le faltan ochenta años.
+**En imagen quieta:** la mesa con el cuaderno, la planilla y la astilla. Distinta de cap-10 (acción).
 
 ## Gancho final
-**Peligro.** Olaciregui, en la vereda: «Tu viejo fue un buen marinero, Pedro. Cumplió.», después de mirar la ventana y mandarle saludos a Lucía. Pedro mira la ventana iluminada de su departamento, donde ella trabaja, y no pregunta. (Cap-10 cerró en decisión; cap-12 cierra en dato.)
+**Peligro:** la ventana iluminada con Lucía adentro, vista desde la vereda donde estuvo Olaciregui. Distinto de cap-10 (decisión).
 
 ## Necesidades de investigación
-1. **Residencias geriátricas de Mar del Plata:** si el personal de enfermería puede entregar copia de sus notas sobre un residente a la familia sin pasar por la dirección médica.
-2. **Mar del Plata, 17 a 20 de mayo de 2026:** puesta del sol, clima.
-3. **Los memos ficticios del FBI de los epígrafes de la Parte Uno:** dónde los encuentra Malena en el mundo del libro (un archivo estadounidense digitalizado, una colección de la embajada) sin chocar con los archivos reales ni con el FBI Vault (`nazis-en-argentina.md`); la nota del autor lo aclara.
-4. **Rotiserías de Mar del Plata que venden caldo gallego los domingos** (textura).
+1. Grafía de los números en ídish o polaco tal como los oiría una enfermera paraguaya (`decisiones.md`: «suai», «drai», «jérshel»): confirmar con el dossier.
+2. Los memos del FBI sobre Bariloche e Inalco: son ficticios (`personajes.md` §6); que Malena no los presente como reales.
