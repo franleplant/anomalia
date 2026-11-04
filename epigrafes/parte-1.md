@@ -12,7 +12,7 @@
 >
 > Source places him now in a house on Lake Nahuel Huapi, reached by water, known locally as Inalco. He travels with a small party and considerable baggage.
 >
-> Source does not use the name.
+> Source does not use the name. He does not need to.
 >
 > [TACHADO] has been asked to look at the house from the lake.
 >
@@ -72,7 +72,7 @@
 >
 > I asked the source whether the Führer travels inside, with his furniture. Source did not answer, and did not seem to find the question amusing.
 >
-> Army trucks have been on the lake road at night this month.
+> Army trucks have been on the lake road at night this month. Source does not mention them.
 >
 > R. J. T.
 
@@ -100,7 +100,7 @@
 >
 > MARINO has not called since December. His last notice was that the personage had died, and that there would be nothing to bury.
 >
-> Attached: dates of notices received from this source, 1945–1952, and dates of Army movements on the southern roads reported to this office.
+> Attached: dates of notices received from this source, 1945–1952, and dates of Army movements on the southern roads reported to this office. Each came after trucks had moved on the roads of the south. I note it for the record, since no one has asked.
 >
 > We were looking for a man.
 >
