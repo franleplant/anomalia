@@ -194,7 +194,7 @@ Lo que hacen las facciones fuera de página. La columna "el lector lo ve" usa lo
 
 | fecha | quién | qué pasa fuera de página | el lector lo ve |
 |---|---|---|---|
-| lun 13 - mié 15/4 | Custodia | Kreimer asigna el catálogo a Lucía y se lleva H-41 "para tramitar la disposición final"; esa noche la abre en Dina Huapi: la hoja de la declaración de Dalldorf ("carga desembarcada") y copias de los avisos de MARINO. A Olaciregui le dice "papeles viejos, los quemo yo". No los quema | cap-01; H-41 abierta, cap-26 |
+| lun 13 - mié 15/4 | Custodia | Kreimer asigna el catálogo a Lucía y se lleva H-41 "para tramitar la disposición final" (en página, martes 14 a las 17:40: la caja sale en el carrito de Protección Radiológica, que empuja el técnico, rumbo "al depósito de Protección Radiológica"; el técnico sabía del retiro antes que Lucía); esa misma noche Kreimer la saca del depósito con su firma de asesor, sin que quede en el inventario del lote, y la abre en Dina Huapi: la hoja de la declaración de Dalldorf ("carga desembarcada") y copias de los avisos de MARINO. A Olaciregui le dice "papeles viejos, los quemo yo". No los quema | cap-01; H-41 abierta, cap-26 |
 | dom 19/4 | prensa | nota de Malena en *La Sonda*: la cadena de custodia del lote la firma "A. Zubiría" | cap-02 |
 | 20-22/4 | Wade | una alerta de prensa en inglés lleva la nota a la revisión interna; Dekker une "Huemul" con el memo de 1951 | cap-13 (Dekker), cap-25 |
 | mié 22/4, 03:12 | Custodia (Kreimer) | Kreimer mide S-114 de noche con el usuario de Lucía: quiere verlo él | cap-03, gancho; se explica en cap-24 |

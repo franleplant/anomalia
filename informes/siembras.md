@@ -2,7 +2,7 @@
 
 Generado por `herramientas/libro.py siembras`. Una siembra perdida es bloqueante: el escritor la restaura como corrección.
 
-- Promesas: 115 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 7 · sin texto todavía: 84
+- Promesas: 118 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 83
 
 ## Perdidas
 
@@ -10,21 +10,21 @@ Ninguna.
 
 ## Sin ancla
 
-P-001, P-004, P-014, P-015, P-075, P-085, P-086
+Ninguna.
 
 ## Densidad
 
 | ID | siembras | pagos |
 |---|---|---|
-| cap-00 | 25 | 1 |
-| cap-01 | 8 | 1 |
+| cap-00 | 28 | 1 |
+| cap-01 | 9 | 1 |
 | cap-02 | 13 | 0 |
-| cap-03 | 7 | 1 |
+| cap-03 | 7 | 2 |
 | cap-04 | 7 | 0 |
 | cap-05 | 5 | 0 |
 | cap-06 | 5 | 0 |
 | cap-07 | 2 | 0 |
-| cap-08 | 3 | 4 |
+| cap-08 | 3 | 5 |
 | cap-09 | 2 | 0 |
 | cap-10 | 8 | 2 |
 | cap-11 | 4 | 0 |
@@ -34,7 +34,7 @@ P-001, P-004, P-014, P-015, P-075, P-085, P-086
 | cap-15 | 4 | 0 |
 | cap-16 | 2 | 1 |
 | cap-17 | 5 | 1 |
-| cap-18 | 3 | 5 |
+| cap-18 | 3 | 6 |
 | cap-19 | 3 | 7 |
 | cap-20 | 1 | 2 |
 | cap-21 | 2 | 0 |
@@ -43,7 +43,7 @@ P-001, P-004, P-014, P-015, P-075, P-085, P-086
 | cap-24 | 1 | 8 |
 | cap-25 | 0 | 3 |
 | cap-26 | 0 | 18 |
-| cap-27 | 2 | 4 |
+| cap-27 | 2 | 5 |
 | cap-28 | 1 | 1 |
 | cap-29 | 4 | 2 |
 | cap-30 | 5 | 8 |
@@ -67,7 +67,7 @@ P-001, P-004, P-014, P-015, P-075, P-085, P-086
 - P-005: de cap-02 a cap-19 (17 capítulos sin tocarla)
 - P-005: de cap-19 a cap-37 (18 capítulos sin tocarla)
 - P-006: de cap-11 a cap-26 (15 capítulos sin tocarla)
-- P-007: de cap-02 a cap-37 (35 capítulos sin tocarla)
+- P-007: de cap-02 a cap-19 (17 capítulos sin tocarla)
 - P-008: de cap-08 a cap-24 (16 capítulos sin tocarla)
 - P-009: de cap-11 a cap-99 (28 capítulos sin tocarla)
 - P-010: de cap-04 a cap-99 (35 capítulos sin tocarla)
@@ -123,3 +123,5 @@ P-001, P-004, P-014, P-015, P-075, P-085, P-086
 - P-104: de cap-10 a cap-24 (14 capítulos sin tocarla)
 - P-108: de cap-00 a cap-24 (24 capítulos sin tocarla)
 - P-109: de cap-00 a cap-24 (24 capítulos sin tocarla)
+- P-110: de cap-00 a cap-27 (27 capítulos sin tocarla)
+- P-111: de cap-00 a cap-18 (18 capítulos sin tocarla)
