@@ -45,35 +45,63 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | entibado | entibado |  | cap-00 |  |
 | querosén | querosén |  | cap-00 | forma única del libro; nunca «kerosén» ni «kerosene» |
 | coihue | coihue, coihues | árbol | cap-00 | sin tilde, con h |
-| Lucía Etchart | Lucía (Etchart) | física del Centro Atómico Bariloche; protagonista de 2026 | — | |
-| Kreimer | Kreimer (Osvaldo) | maestro de Lucía; asesor del directorio para el lote Huemul | — | en documentos «O. Kreimer» |
-| el técnico | el técnico (de Protección Radiológica) | | — | sin nombre |
-| el estudiante del Balseiro | el estudiante (del Balseiro) | hace horas en la sala del TOF-SIMS | — | sin nombre |
-| el Centro | el Centro | Centro Atómico Bariloche | — | mayúscula |
+| Lucía Etchart | Lucía (Etchart) | física del Centro Atómico Bariloche; protagonista de 2026 | cap-01 | en cap-01, «Lucía» en la narración; «la doctora Etchart» en boca de Kreimer; «doctora» en boca del técnico y del gendarme |
+| Kreimer | Kreimer (Osvaldo) | maestro de Lucía; asesor del directorio para el lote Huemul | cap-01 | en documentos «O. Kreimer»; en cap-01 solo «Kreimer» (sin nombre de pila) y «doctor» en boca del técnico; «querida» una vez («Firmá, querida») |
+| el técnico | el técnico (de Protección Radiológica) | | cap-01 | sin nombre; de la edad de Lucía, dosímetro en la solapa; trata a Lucía de «doctora» y de usted |
+| el estudiante del Balseiro | el estudiante (del Balseiro) | hace horas en la sala del TOF-SIMS | cap-01 | sin nombre; en cap-01, «el estudiante del Balseiro», «el de la capucha» |
+| el Centro | el Centro | Centro Atómico Bariloche | cap-01 | mayúscula |
 | Centro Atómico Bariloche | Centro Atómico Bariloche | | — | en la narración, «el Centro» |
-| el Balseiro | el Balseiro | Instituto Balseiro | — | |
-| la Bustillo | la Bustillo | avenida Bustillo | — | |
-| Protección Radiológica | Protección Radiológica | sector del Centro | — | mayúsculas iniciales |
+| el Balseiro | el Balseiro | Instituto Balseiro | cap-01 | |
+| la Bustillo | la Bustillo | avenida Bustillo | cap-01 | |
+| Protección Radiológica | Protección Radiológica | sector del Centro | cap-01 | mayúsculas iniciales |
 | la Marina / la Armada | la Marina, la Armada |  | cap-00 |  |
-| lote Huemul | lote Huemul | las cajas llegadas del depósito de Buenos Aires | — | «lote» en minúscula |
+| la gerencia | la gerencia | la del Centro | cap-01 | minúscula (`hoja-de-estilo.md`) |
+| el pabellón viejo | el pabellón viejo; el viejo | donde está el lote Huemul | cap-01 | minúscula; «el viejo» en boca del gendarme |
+| el gendarme | el gendarme | el de la guardia del Centro (Gendarmería custodia los centros de la CNEA; la barrera de cap-07) | cap-01 | sin nombre; la garita; nunca «vigilador» ni «guardia privada» (texto de la v6, corregido por deriva) |
+| Recepción | Recepción | sector del Centro que recibe los bultos | cap-01 | mayúscula |
+| Marchetti | Marchetti | catalogador de 1887 de los minerales de un conde piamontés, citado por Kreimer | cap-01 | INVENCIÓN (falsa erudición de Kreimer); «Si existió Marchetti.» «Existió el prólogo.» |
+| inventario de 1953 | el inventario de 1953 | catorce hojas de papel cebolla a máquina, de la Dirección Nacional de la Energía Atómica | cap-01 | asientos con número y cantidades en letra y cifra: «Una (1)»; la máquina de la e alta |
+| Dirección Nacional de la Energía Atómica | Dirección Nacional de la Energía Atómica | | cap-01 | mayúsculas iniciales |
+| tibia al tacto | «Una (1) piedra de procedencia mendocina según el rótulo y patagónica según el sentido común, tibia al tacto, circunstancia que el suscripto atribuye a la estufa.» | asiento 88 del inventario de 1953 | cap-01 | texto que se repite idéntico |
+| 1997-1, 1997-2, 1997-3 | 1997-1, 1997-2, 1997-3; la caja 1997-3 | las tres cajas de cartón corrugado de 1997 | cap-01 | estarcido «DISPOSICIÓN FINAL» en mayúsculas |
+| Separadas en 1997 | «Separadas en 1997. Motivo: s/d» | procedencia de las tres cajas en la planilla de Lucía | cap-01 | texto que se repite idéntico |
+| Manuscrito, alemán, sin traducir | «Manuscrito, alemán, sin traducir» | descripción del manuscrito en la planilla | cap-01 | texto que se repite idéntico |
+| S.I.N.: ? | «S.I.N.: ?» | la observación de Lucía sobre el sello | cap-01 | |
+| formulario de retiro | el formulario (de Protección Radiológica) | la orden de retiro de H-41 | cap-01 | textos en página: «Bulto: H-41. Contenido declarado:», «Peso estimado:», «Destino: Depósito transitorio», «Material de la Armada. No es catálogo. Disposición final»; renglón de custodia; sin fecha en página |
+| depósito transitorio | «Depósito transitorio» | destino de H-41 en el formulario | cap-01 | |
+| la carpeta de sobres | la carpeta (de los sobres) | carpeta de cartón gris con un sobre por posición de cada bandeja de 1997-3 | cap-01 | numeración de sello de goma: «1997-3 / A / 1» a «1997-3 / D / 24» |
+| bandeja B, posición 14 | «Caja 1997-3, bandeja B, posición 14. Rótulo original: ver sobre» | procedencia de S-114 en la planilla | cap-01 | texto que se repite idéntico |
+| Piedra. Laboratorio 2. Ver inventario | «Piedra. Laboratorio 2. Ver inventario» | rótulo de 1953 recortado y pegado en el sobre de S-114 | cap-01 | texto que se repite idéntico; a máquina, con la e alta |
+| la nota de Raúl en el sobre | «11/97. Ir: 0,62? no cierra. R. E.» | | cap-01 | texto que se repite idéntico; a lápiz; el signo de pregunta repasado dos veces |
+| tres corridas | «tres corridas; 15/4, 22.41» | lo que Lucía escribe en el margen del cuaderno | cap-01 | texto que se repite idéntico; la hora con punto |
+| turbomoleculares | las turbomoleculares | bombas del TOF-SIMS | cap-01 | |
+| bombas de apoyo | las bombas de apoyo | | cap-01 | |
+| perfil en profundidad | el perfil (en profundidad) | | cap-01 | |
+| perfilómetro | el perfilómetro | | cap-01 | |
+| haz de galio | el haz de galio | | cap-01 | |
+| portamuestras | portamuestras | | cap-01 | invariable |
+| microsievert | microsievert por hora | | cap-01 | en letras en la narración |
+| el contador | el contador (de Protección Radiológica) | | cap-01 | en cap-01, «contador» y «la sonda»; no «Geiger» |
+| Campo del Cielo | Campo del Cielo | | cap-01 | |
+| lote Huemul | lote Huemul | las cajas llegadas del depósito de Buenos Aires | cap-01 | «lote» en minúscula |
 | proyecto Huemul | proyecto Huemul | | — | «proyecto» en minúscula |
-| H-41 | H-41 | la caja de plomo del sello de Zubiría | — | con guion |
-| S.I.N. C.C. A. Zubiría | «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO» | sello lacrado de H-41 | — | texto que se repite idéntico; siglas con puntos por ser texto de época |
-| disposición final | disposición final | | — | |
-| S-114 | S-114 | fragmento de roca del lote con una inclusión negra | — | con guion |
-| TOF-SIMS | TOF-SIMS | espectrómetro del grupo | — | con guion |
-| Lo que no se mide dos veces no existe | «Lo que no se mide dos veces no existe» | la frase de Kreimer | — | |
-| frotis | frotis | | — | |
-| precámara | precámara | | — | sin guion |
-| kelvin | kelvin | unidad de temperatura | — | minúscula, sin «grados» |
-| bolas de fraile | bolas de fraile | facturas | — | minúscula |
+| H-41 | H-41 | la caja de plomo del sello de Zubiría | cap-01 | con guion |
+| S.I.N. C.C. A. Zubiría | «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO» | sello lacrado de H-41 | cap-01 | texto que se repite idéntico; siglas con puntos por ser texto de época |
+| disposición final | disposición final | | cap-01 | |
+| S-114 | S-114 | roca clara de grano fino, de once milímetros por siete, con una mancha gris oscura cerca de un borde (la inclusión) y un grano opaco de unos diez micrones | cap-01 | con guion |
+| TOF-SIMS | TOF-SIMS | espectrómetro del grupo | cap-01 | con guion |
+| Lo que no se mide dos veces no existe | «Lo que no se mide dos veces no existe» | la frase de Kreimer | cap-01 | en cap-01, en boca de Kreimer y atribuida a ella: «Lo que no se mide dos veces no existe, ¿no es lo que decís vos?» |
+| frotis | frotis | | cap-01 | |
+| precámara | precámara | | cap-01 | sin guion |
+| kelvin | kelvin | unidad de temperatura | cap-01 | minúscula, sin «grados» |
+| bolas de fraile | bolas de fraile | facturas | cap-01 | minúscula |
 | legajo | el legajo | | — | |
 | la figura 3 | la figura 3 | figura del borrador de Lucía que se filtra | — | «figura» en minúscula y cifra |
 | la faja | la faja | precinto de papel engomado | — | minúscula |
-| la compartida | la compartida; la computadora compartida | la de la sala del TOF-SIMS | — | |
-| planilla de reservas | la planilla de reservas | de la sala del TOF-SIMS | — | |
+| la compartida | la compartida; la computadora compartida | la de la sala del TOF-SIMS | cap-01 | |
+| planilla de reservas | la planilla de reservas | de la sala del TOF-SIMS | cap-01 | |
 | desecador | el desecador | | — | |
-| el cronómetro | el cronómetro (de su padre) | de Raúl, de Lucía | — | |
+| el cronómetro | el cronómetro (de su padre) | de Raúl, de Lucía | cap-01 | «el cronómetro de bolsillo de su padre, el de tapa de acero con una abolladura vieja en el borde»; lo lleva en el bolsillo del pantalón |
 | Pedro Freire | Pedro (Freire) | hijo de Javier, capitán de navío retirado de la Armada | — | |
 | capitán de navío (R) | «capitán de navío (R)» | | — | |
 | capitán de corbeta | capitán de corbeta | grado de Zubiría | — | minúscula |
@@ -105,11 +133,11 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | lanchas amarillas | las lanchas amarillas | flota costera del puerto | — | |
 | Gastón | Gastón (Quiroga) | geofísico del Centro, amigo de Lucía | — | |
 | Susana | Susana (Lombardi de Etchart) | la madre de Lucía | — | |
-| Raúl Etchart | Raúl Etchart | padre de Lucía, muerto en 2004 | — | |
+| Raúl Etchart | Raúl Etchart | padre de Lucía, muerto en 2004 | — | en cap-01 no se lo nombra: «su padre» y la firma «R. E.» |
 | Melipal | Melipal | barrio de Bariloche donde vive Lucía | — | |
 | estufa de tiro balanceado | estufa de tiro balanceado | la de Susana | — | |
 | Garaje | «Garaje» | lo que dice el cartoncito de la llave del garaje de Susana | — | |
-| el concurso | el concurso | al que Lucía se presentó; jurado en junio | — | |
+| el concurso | el concurso | al que Lucía se presentó; jurado en junio | cap-01 | |
 | Constituyentes | Constituyentes | Centro Atómico Constituyentes (CNEA) | — | |
 | TIMS | TIMS | | — | sigla sin puntos |
 | ICP-MS | ICP-MS | | — | con guion |

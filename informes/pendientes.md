@@ -16,3 +16,4 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-08: BLOQUEANTE continuidad (2, ver borradores/parte-2/cap-08-v5-continuidad.md) · cerrado-con-pendientes · RESUELTO (capítulo archivado en .thrash/parte-uno-voz-vieja para reescribirlo)
 - cap-08: CORREGIR sin resolver (4, ver borradores/parte-2/cap-08-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO (capítulo archivado en .thrash/parte-uno-voz-vieja para reescribirlo)
 - cap-00: CORREGIR sin resolver (12, ver borradores/prologo/cap-00-v6-mecanico.md) · cerrado-con-pendientes
+- cap-01: CORREGIR sin resolver (2, ver borradores/parte-1/cap-01-v6-mecanico.md) · cerrado-con-pendientes

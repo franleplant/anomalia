@@ -88,7 +88,7 @@ El lector cree que la quemaron, que la tiene la Armada o que está en H-41 (PF-0
 
 ### H-03. El topo
 No es una sorpresa: es una cuenta que Lucía tiene en cap-05 y elige no hacer (RV-05). El lector va adelante de ella.
-- **cap-01.** Lucía mide H-41 y pide una segunda persona; Kreimer llega con el retiro firmado; ella firma al lado y anota "retirada por O. Kreimer, 14/4, 17:40"; "lo que no se mide dos veces no existe", dicho por él y atribuido a ella (P-004, P-014).
+- **cap-01.** Lucía mide H-41 por fuera (fondo en las seis caras, frotis limpio) y pide una segunda persona para abrirla; el martes a media mañana Protección Radiológica viene con el retiro ya firmado por la gerencia; Kreimer llega detrás a protestar por ella, firma la custodia como asesor y le pide que firme; ella firma al lado de él, sin casillero para lo que midió (el formulario no tiene fecha ni margen: nada de "retirada por" ni de hora); «Lo que no se mide dos veces no existe, ¿no es lo que decís vos?», dicho por él y atribuido a ella (P-004, P-014; deriva de cap-01 v3, 2026-11-04).
 - **cap-03.** "Medilo en otro laboratorio."; gancho: la sesión con el usuario de Lucía a las 3:12 (P-002).
 - **cap-05.** El PDF "enviado a: O. Kreimer"; los cinco datos uno al lado del otro; acusa a Gastón (P-015, P-016, PF-02).
 - **cap-08.** Kreimer los ve juntos desde un auto y sonríe; ella lo saluda y no lo llama (vis. 1).
