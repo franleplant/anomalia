@@ -33,7 +33,7 @@ Clima: invierno húmedo de Mar del Plata, niebla al alba; sol de 07:50 a 18:10 a
 
 ### Escena 2 — La hora de Rosa
 - **Objetivo de Pedro:** contarle a su padre todo lo que pasó en la playa, aunque no lo entienda.
-- **Conflicto:** Rosa no quiere que lo agiten; Javier se va y vuelve. Pedro le cuenta la rompiente, la mano, el agua, y a Tomás, que se quedó. Rosa, sin decir nada, abre el cuaderno de tapa azul en la entrada del jueves 23 de julio, birome verde, 2:14: "Dijo: Ya lo están mirando todos. Que no tengan miedo." Pedro saca del bolsillo el reloj de Tomás: parado a las 2:14.
+- **Conflicto:** Rosa no quiere que lo agiten; Javier se va y vuelve. Pedro le cuenta la rompiente, la mano, el agua, y a Tomás, que se quedó. Rosa, sin decir nada, abre el cuaderno de tapa azul en la entrada del jueves 23 de julio, birome verde: "23/7, 02.14. Dijo: Ya lo están mirando todos. Que no tengan miedo." Pedro saca del bolsillo el reloj de Tomás: parado a las 2:14.
 - **Resultado:** sí, pero. El padre le cree en voz alta a su manera: pregunta "¿Y el señor que se quedó?" (lo que Pedro acaba de contarle, vuelto pregunta de guardia) y después dice, con la entonación con que llama a Rosa cuando tiene miedo de noche, la palabra con chasquidos. Pedro no sabe qué hacer con la hora.
 - **La decisión:** pedirle a Rosa que el cuaderno no salga de Los Tilos, ni para la causa ni para Malena. Costo: guarda el único registro de la hora fuera del expediente; elige un silencio, a sabiendas. Pregunta moral: hay cosas que se callan para cuidar a alguien y no para cubrirse; Pedro lo aprende con su padre.
 
@@ -112,7 +112,7 @@ Ninguna.
 Ninguna revelación para el lector: lo de 1984 ya lo dijo Olaciregui en cap-30 (RV-10); aquí es confesión. Lo nuevo es la hora de Rosa: a las 2:14 del 23 de julio Javier dijo "Ya lo están mirando todos. Que no tengan miedo." (R21, el único eco del libro). No revela piezas de `biblia/historia-secreta.md`.
 
 ## Recordatorios
-- **Rosa y el cuaderno de tapa azul** (última escena en cap-28): birome verde, fecha, hora y "dijo".
+- **Rosa y el cuaderno de tapa azul** (última escena en cap-28): birome verde, fecha, hora y "dijo". Rosa está de turno ese domingo; el cuaderno sale de su cartera, en el perchero del office (cap-02). Las entradas en página van como en cap-02: fecha, hora con punto, paréntesis si lo hay y «Dijo:».
 - **Javier** (cap-28): la mano a la gorra que no tiene; la silla corrida hacia la puerta.
 - **Iriarte** (última vez en cap-15, Parte Dos): el puntero láser y "le digo más". Se reactiva con el rasgo, sin resumen.
 - **Valeria** (cap-33): dos teléfonos, uno boca abajo; aquí, una caja de plomo en las manos.

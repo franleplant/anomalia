@@ -10,7 +10,7 @@ Pedro Freire; mayo de 2026.
 
 ## Ubicación y fecha
 - **Escena 1.** Residencia Los Tilos, Mar del Plata; domingo 17 de mayo, de las 12:00 a las 15:30 (llegaron de la ruta a la mañana, sin dormir). La caja de lata de Javier está en el ropero de su habitación desde el 3 de mayo (cap-07); en este capítulo nadie la abre. **Hace de archivo:** el cuaderno de Rosa, la silla de Javier corrida para ver la puerta (`lugares.md` §7.3). **Hace de reloj:** Rosa anota la hora de todo.
-- **Escena 2.** El departamento de Pedro frente al puerto; lunes 18, a la tarde, y martes 19 a la mañana. **Hace de espejo:** un puerto sin submarinos, y la cocina de Silvia con una periodista en la mesa.
+- **Escena 2.** El departamento de Pedro frente al puerto; lunes 18, a la tarde, y martes 19 a la mañana. **Hace de espejo:** un puerto con un solo submarino amarrado que no sale (cap-02), y la cocina de Silvia con una periodista en la mesa.
 - **Escena 3.** La vereda del edificio de Pedro; miércoles 20, hacia las 19:00, ya de noche (puesta 17:47). **Hace de amenaza:** la puerta propia como lugar de guardia ajena.
 - **Paleta usada:** Los Tilos: el radiador que golpetea; la sala común con la tele sin volumen; la silla de Javier hacia la puerta; la recepcionista y la cuota. Departamento: las lanchas amarillas antes del alba; la foto de Silvia; la ventana de la guardia de cuatro. Vereda: olor a harina de pescado con viento del sur.
 
@@ -24,7 +24,7 @@ Pedro Freire; mayo de 2026.
 
 ### Escena 1 — La isla de piedra (domingo 17)
 - **Objetivo de Pedro:** que su padre diga algo que sirva, con Lucía delante, sin que Rosa llame a la médica.
-- **Conflicto:** Rosa no quiere que agiten a Javier (el domingo 3, después de ver la astilla, pasó dos noches sin dormir); Pedro no trae caldo (no hubo sábado: estaban en la ruta) y compró uno en una rotisería que Rosa huele y deja en la mesada; la recepcionista lo espera con la cuota atrasada y Pedro la esquiva por el pasillo del deck; Lucía anota todo lo que dice Javier, con la hora al margen, y Pedro la ve escribir con el mismo cuidado que Rosa; Javier mira la astilla en su pañuelo y no la toca.
+- **Conflicto:** Rosa no quiere que agiten a Javier (el domingo 3, después de ver la astilla, pasó dos noches sin dormir); Pedro no trae caldo (no hubo sábado: estaban en la ruta) y compró uno en una rotisería que Rosa huele y deja en la mesada; la recepcionista lo espera con la cuota atrasada (el resto que Pedro prometió en cap-02 para «a principios de mayo», «El lunes cuatro, seguro.», no llegó: el lunes 4 estaba por salir a la ruta) y Pedro la esquiva por el pasillo del deck; Lucía anota todo lo que dice Javier, con la hora al margen, y Pedro la ve escribir con el mismo cuidado que Rosa; Javier mira la astilla en su pañuelo y no la toca.
 - **Resultado:** *sí, pero.* Javier habla: la isla de piedra, la niebla, las dunas, las cadenas, "una galería de madera", "una señora que canta", y en alemán "Wer einen Mann sucht, sucht keine Kiste"; pero todos lo leen mal (Huemul; Hitler), y Lucía anota que dunas y niebla no cuadran. Rosa, en cambio de la médica, les da las fotocopias de su cuaderno.
 - **La decisión:** poner la astilla en la mesa delante de su padre, contra lo que pide Rosa. **Costo:** la noche de Javier (Rosa llama el lunes: no durmió) y la confianza de Rosa. **Pregunta moral:** usar a su padre como testigo sin su permiso; el viejo no puede decir que no.
 
@@ -43,7 +43,7 @@ Pedro Freire; mayo de 2026.
 ## Beats
 1. **Escena 1.** La mesa de la sala común: el cuaderno azul de Rosa con la birome verde, la planilla de Lucía con el lápiz, y entre los dos, la astilla en el pañuelo. La silla de Javier corrida hacia la puerta.
 2. Pedro esquiva a la recepcionista por el deck. Rosa huele el caldo de rotisería y lo deja en la mesada sin decir nada; le dice a Pedro que el domingo 3 su padre no durmió.
-3. Rosa le muestra a Lucía el cuaderno con la hora de cada frase. La página da tres entradas, no la lista: "17/2, 03:10, es shraib mit"; "27/4, 22:35, El chico guardó la astilla", con la causa en boca de Rosa ("esa la dijo después de que don Pedro le preguntó por el capitán; estaba agitado", cap-04); y "3/5, Nicht ansehen". Lucía las lee con la hora; el resto del cuaderno va en las fotocopias del beat 6, sin leerse en página ("Ana Levín, Breslau" no se nombra en la Parte Dos). Esa tarde Javier vuelve a contar con los dedos en el idioma raro y Rosa anota al lado cómo suena, dos o tres palabras en su castellano (siembra que cap-26 coteja con la lista de Pfister); entre los números, el ruido con la lengua, y Rosa: "Eso hace, como para llamar a un caballo. No es guaraní."
+3. Rosa le muestra a Lucía el cuaderno con la hora de cada frase. La página da tres entradas, no la lista: "17/2, 03.10. Dijo: es shraib mit"; "27/4, 22.35. Dijo: El chico guardó la astilla", con la causa en boca de Rosa ("esa la dijo después de que don Pedro le preguntó por el capitán; estaba agitado", cap-04); y "3/5, Nicht ansehen". Lucía las lee con la hora; el resto del cuaderno va en las fotocopias del beat 6, sin leerse en página ("Ana Levín, Breslau" no se nombra en la Parte Dos). Esa tarde Javier vuelve a contar con los dedos en el idioma raro y Rosa anota al lado cómo suena, dos o tres palabras en su castellano (siembra que cap-26 coteja con la lista de Pfister); entre los números, el ruido con la lengua, y Rosa: "Eso hace, como para llamar a un caballo. No es guaraní."
 4. Javier mira la astilla. Habla: una isla de piedra en una bahía con niebla, dunas, gente con cadenas, "una galería de madera", "una señora que canta". Rosa y Pedro piensan en Huemul. Lucía anota y, al margen: "dunas y niebla: no cuadra".
 5. Javier, en alemán, claro: "Wer einen Mann sucht, sucht keine Kiste." Pedro lo pasa por el traductor del teléfono, como en abril: "Quien busca a un hombre no busca una caja." Rosa: "Hitler." Nadie la corrige.
 6. Rosa, en lugar de llamar a la médica, saca las fotocopias que ya tenía hechas "por si el doctor las pedía" y se las da a Lucía. Javier saluda a Lucía con la mano en una gorra que no tiene.
@@ -95,7 +95,7 @@ Ninguna. (La entrada "Usted estaba de guardia" progresa; se paga en cap-13 y cap
 - **RV-11**, visibilidad 3 en la imagen y nula en el sentido: la isla de piedra, la galería de madera, la señora que canta. Todos piensan en Huemul (**PF-09**); Lucía anota que no cuadra.
 - **PF-13**, visibilidad 2: la palabra con chasquidos en el cuaderno, "no es guaraní"; nadie se detiene.
 - **RV-06**, visibilidad 2: "Wer einen Mann sucht, sucht keine Kiste"; todos piensan en Hitler (**PF-01** sostenida por los memos de Malena).
-- **RV-02**, visibilidad 2: "Es schreibt mit" leído por Lucía con la hora; para ella, todavía "escribe con".
+- **RV-02**, visibilidad 2: "Es schreibt mit" leído por Lucía con la hora; para ella, todavía «escribe junto».
 - **RV-04**, nada: no hay ninguna pista del manual de señales en este capítulo (la caja está en el ropero de Javier desde cap-07 y en este capítulo nadie la abre). El fragmento "Lo quemé, mi capitán" no existe (`decisiones.md`).
 - **RV-05, el sobre**, visibilidad 1: Pedro da demasiados datos cuando no quiere decir algo.
 - **La vigilancia del teléfono de Pedro (P-107)**, visibilidad 1: el mensaje del domingo a Malena («Sin cámara. Se queda unos días alguien en casa: Lucía, la del Centro.») y, tres días después, «Saludala a Lucía». Pedro lo lee como vigilancia del edificio; el lector puede unir las dos frases. No es pista falsa registrada: es la lectura de un personaje, que cap-20 corrige («Me siguen.»).
@@ -104,10 +104,10 @@ Ninguna. (La entrada "Usted estaba de guardia" progresa; se paga en cap-13 y cap
 El lector no aprende ninguna pieza de la historia secreta como tal: recibe dos frases y una isla que va a leer mal. Aprende que Olaciregui sabe dónde está Lucía en este momento: la Custodia vigila a Pedro. El escritor no lee ninguna pieza HS para este capítulo. Los memos que trae Malena son los ficticios de los epígrafes de la Parte Uno (los reales no nombran Bariloche ni Inalco): el escritor los cita en fragmentos y sin fechas que contradigan `epigrafes/parte-1.md`.
 
 ## Recordatorios
-- **Rosa y su cuaderno** (cap-02, cap-04, cap-07): las entradas con hora (N-6), para que en cap-24 la hora de "Lesen" se lea como costumbre.
+- **Rosa y su cuaderno** (cap-02, cap-04, cap-07): las entradas con hora (N-6), para que en cap-24 la hora de "Lesen" se lea como costumbre. Rosa está de turno ese domingo 17; el cuaderno sale de su cartera, en el perchero del office (cap-02), y las entradas en página van con hora con punto y «Dijo:», como en cap-02.
 - **Malena** (cap-07): reactivada por un acto (la regla, la cámara) y no por resumen.
 - **Olaciregui** (cap-07, por teléfono): primera vez en persona en el libro; manías de `personajes.md` (el guante, el regalo chico).
-- **La cuota de Los Tilos** (cap-02): la recepcionista en el pasillo.
+- **La cuota de Los Tilos** (cap-02): la recepcionista en el pasillo. Lo prometido en cap-02 fue «a principios de mayo», «El lunes cuatro, seguro.»: si la recepcionista lo dice, dice esa fecha, no otra.
 
 ## Exposición
 - **NECESARIO 1:** Javier describe un lugar con dunas y niebla que Lucía anota como incompatible con Huemul. **Vía:** documento (la planilla de Lucía, al margen) y discusión mínima con Rosa.

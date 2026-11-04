@@ -78,3 +78,54 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | cambio de emisor, cañón de Bi | «cambio de emisor, cañón de Bi» | nota en la segunda pantalla del registro de la sesión «servicio» | cap-01 | texto de registro; «Bi» con el símbolo químico |
 | legajo | el legajo | donde queda la copia del formulario de retiro en Protección Radiológica | cap-01 | «Al legajo va lo de adelante» |
 | Entrega | «Entrega» | casillero del formulario de retiro donde firma Lucía | cap-01 | con mayúscula y entre comillas, como los otros casilleros: «Solicitante», «Motivo», «Autoriza» |
+| Pedro Freire | Pedro (Freire) | hijo de Javier, capitán retirado de la Armada; vive frente al puerto de Mar del Plata | cap-02 | en cap-02 la narración dice solo «Pedro»; la recepcionista: «Capitán Freire», «capitán» (no «capitán de navío» en página); a Javier le dice «papá»; Javier a él, «*Meu fillo*» |
+| Meu fillo | *Meu fillo* | «mi hijo», en gallego | cap-02 | en cursiva; Javier se lo dice a Pedro y a Rosa |
+| Cabo | «Cabo» | lo que Javier le dice a Pedro para que corra la silla | cap-02 | réplica de una palabra: «—Cabo.» |
+| Rosa | Rosa | enfermera de Los Tilos; anota lo que dice Javier | cap-02 | apellido (Benítez) no dado en página; dice «mi hijo» a Pedro y «don Javier»; «¡Ndeee!» al reírse (guaraní, con tres e, entre signos de exclamación) |
+| don Javier | don Javier | cómo llama Rosa a Javier | cap-02 | «don» en minúscula |
+| la recepcionista | la recepcionista (de Los Tilos) | | cap-02 | sin nombre |
+| el enfermero joven | el enfermero joven | empuja el carrito de los vasitos de la medicación | cap-02 | sin nombre |
+| Amparo | Amparo | madre de Pedro, mujer de Javier | cap-02 | nombrada una vez («Su madre se llamaba Amparo») |
+| Silvia | Silvia | mujer de Pedro (muerta; "viudo" no se dice en cap-02) | cap-02 | solo la foto en la heladera |
+| Malena | Malena (Freire) | hija de Pedro, periodista de *La Sonda* | cap-02 | en cap-02 no aparece en persona; firma la nota con su nombre; en el chat escribe «pa» |
+| Residencia Los Tilos | Residencia Los Tilos; Los Tilos | residencia geriátrica de Javier en Mar del Plata | cap-02 | «Residencia» con mayúscula en el membrete; en la narración, «Los Tilos» |
+| office | el office (de enfermería) | cuarto de enfermería de Los Tilos | cap-02 | sin cursiva |
+| la sala común | la sala común | de Los Tilos, da al jardín del fondo | cap-02 | minúscula |
+| Segundo aviso | «Segundo aviso» | encabezado del aviso de deuda de Los Tilos | cap-02 | texto que se repite idéntico, en negrita en el original |
+| renglones del aviso | «Cuota básica + dependencia, marzo» · «Cuota básica + dependencia, abril» | | cap-02 | texto que se repite idéntico, con el signo «+» |
+| Fecha de corte | «Fecha de corte: 30/04/2026» | | cap-02 | texto que se repite idéntico (fecha con ceros y barras: es documento) |
+| línea del IOSFA | «Atento a la disolución del IOSFA (DNU 88/2026), la cobertura parcial de la prestación queda suspendida. El saldo se factura al familiar responsable» | línea agregada a los avisos del mes | cap-02 | texto que se repite idéntico |
+| IOSFA | IOSFA | la obra social de las Fuerzas Armadas, disuelta | cap-02 | sigla sin puntos; Pedro después dice «La obra social nueva» |
+| DNU 88/2026 | DNU 88/2026 | decreto de la disolución del IOSFA | cap-02 | sigla sin puntos |
+| el Instituto | el Instituto | el que le paga el haber a Pedro (Instituto de Ayuda Financiera para Pago de Retiros y Pensiones Militares; en página nunca completo) | cap-02 | mayúscula; lo que cobra es «el haber», no «jubilación» |
+| haber | el haber (de marzo, de abril) | lo que cobra Pedro del Instituto | cap-02 | nunca «jubilación» |
+| *La Sonda* | *La Sonda* | medio digital donde publica Malena | cap-02 | cursiva, con el artículo dentro de la cursiva |
+| título de la nota de Malena | «Huemul, en cajas: la firma de la Marina en el lote que llegó a Bariloche» | | cap-02 | texto que se repite idéntico (cap-03 lo copia) |
+| Centro Atómico Bariloche | Centro Atómico Bariloche | | cap-02 | completo solo en la nota de Malena; en la narración, «el Centro» |
+| proyecto Huemul | proyecto Huemul | | cap-02 | «proyecto» en minúscula |
+| puesta en valor | «puesta en valor» | fórmula de la gacetilla oficial | cap-02 | entre comillas latinas, citada por Malena; ya en cap-01 |
+| remito de traslado | remito de traslado (de 1953) | papel de la cadena de custodia del lote | cap-02 | minúscula; consigna «isla Huemul» y «depósito de Buenos Aires» |
+| Recibí conforme | «Recibí conforme» | renglón del remito | cap-02 | entre comillas latinas |
+| A. Zubiría, C.C. | «A. Zubiría, C.C.» | firma del remito de 1953 | cap-02 | texto que se repite idéntico (cap-03 lo copia); siglas con puntos por ser texto de época |
+| frase de la nota sobre Zubiría | «Zubiría, capitán de corbeta, revistaba en el Servicio de Informaciones Navales.» | | cap-02 | texto que se repite idéntico (cap-03 lo copia) |
+| Servicio de Informaciones Navales | Servicio de Informaciones Navales | | cap-02 | mayúsculas iniciales; Pedro lo lee como «Informaciones Navales»; para el lector, el «S.I.N.» del sello de H-41 |
+| cadena de custodia | cadena de custodia | | cap-02 | minúscula |
+| al que tuvo acceso | «al que tuvo acceso» | lo único que dice la nota del origen del remito | cap-02 | texto que se repite idéntico |
+| cierre de la nota | «Al cierre de esta nota no hubo respuesta.» | | cap-02 | texto que se repite idéntico |
+| mensaje borrado | «Leí tu nota. ¿De dónde sacaste lo de Zubiría?» | lo que Pedro escribe a Malena y borra | cap-02 | texto que se repite idéntico; nunca enviado |
+| feliz cumple pa | «feliz cumple pa» | último mensaje de Malena (septiembre) | cap-02 | minúsculas, sin puntuación |
+| entradas del cuaderno de Rosa | «17/2, 03.10. Dijo: es shraib mit» · «2/3, 23.50 (su cumpleaños). Dijo: El nueve de febrero» · «9/3, 04.05. Dijo: Ana Levín, Breslau. Le pregunté quién es. No contestó» | | cap-02 | texto que se repite idéntico; esquema fijo para todo el libro: fecha, hora con punto, paréntesis si lo hay, «Dijo:» (`decisiones.md`, deriva de cap-02, AJUSTA 5); al margen de la del 2/3: «¿cumpleaños de quién?» |
+| entrada del 12/4 | leída en voz alta: «Doce del cuatro. Dieciséis y veinte. Domingo, después de que se fue el hijo. Dijo: Usted estaba de guardia.» | | cap-02 | en página, de lo escrito solo se ven «(domingo, después de que se fue el hijo)» y «la hora con un punto en el medio»; si otro capítulo la muestra escrita, sigue el esquema fijo de las entradas |
+| es shraib mit | «es shraib mit» | como escribe Rosa lo que oye (*Es schreibt mit*) | cap-02 | sin cursiva; grafías que Pedro prueba: «es schreib mit»; con la te: «es schreibt mit» (no escrita en página) |
+| salidas del traductor | «compártelo conmigo» · «escríbelo» · «escribe junto» | | cap-02 | texto que se repite idéntico; la que queda en pantalla: «escribe junto» (no «escribe con») |
+| el nueve de febrero | «El nueve de febrero» | | cap-02 | en letras, con mayúscula inicial en la entrada |
+| Breslau | Breslau | | cap-02 | Pedro no sabe qué es («Podía ser un lugar o un apellido») |
+| caja de lata | la caja de lata (de galletitas) | caja de Javier con papeles, arriba del ropero de la casa del Puerto | cap-02 | |
+| casa del Puerto | la casa del Puerto | casa de la familia Freire, cerrada en 2022 | cap-02 | «Puerto» con mayúscula (el barrio) |
+| querosén | querosén | | cap-00 | forma única del libro («estufa a querosén»); nunca «kerosén» ni «kerosene» |
+| caldo | caldo (gallego), con repollo blanco | | cap-02 | la madre lo hacía con repollo, no con grelos; ingredientes en página: alubias, unto, lacón, huesos de caña, repollo, papas |
+| alubias | alubias | | cap-02 | no «porotos» en la receta de la madre |
+| la Base | la Base | Base Naval Mar del Plata | cap-02 | mayúscula; «el muelle de la Base», «el juicio por la Base» |
+| el submarino | el submarino (amarrado en la Base) | | cap-02 | sin nombre ni número en página; «con la vela a oscuras» |
+| lanchas amarillas | las lanchas amarillas | | cap-02 | flota costera del puerto; motor gasolero |
+| chapita de bronce | el llavero de la casa del Puerto | «tres llaves con una chapita de bronce» | cap-02 | |

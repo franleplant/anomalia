@@ -257,7 +257,7 @@ El reloj físico del "por qué ahora" (`nucleo.md` §5).
 
 ### H-12. Hanna y los nombres
 - **cap-00.** En la ausencia de Javier, una muchacha rapada que dice nombres, y "Es schreibt mit".
-- **cap-02.** "Es shraib mit", "escribe con"; el nueve de febrero; Ana Levín, Breslau (P-005, P-006, P-007).
+- **cap-02.** "Es shraib mit", «escribe junto»; el nueve de febrero; Ana Levín, Breslau (P-005, P-006, P-007).
 - **cap-04.** "¿Qué más dijo en marzo?": Javier cuenta con los dedos en un idioma raro; Rosa lo anota como suena (P-043).
 - **epígrafes de la Parte Dos.** Richter: "una muchacha que dice nombres"; "H. L." (P-007).
 - **cap-08.** En la primera ausencia de Lucía, la muchacha rapada al fondo de la playa (vis. 1).
@@ -291,7 +291,7 @@ El Estado no es cómplice ni salvador: llega cuando puede (`facciones.md` §4.3)
 Hilo escondido (RV-11): casi todo en visibilidad 1 y 2. El lector no sabe que es un hilo hasta el último instante de cap-37.
 - **epígrafe del prólogo.** "26°38′S 15°09′E. 1906. Un nombre." (P-046).
 - **cap-00.** En la ausencia de Javier, un instante más viejo: una bahía con niebla, una isla de piedra con gente con cadenas, una mujer que canta en una galería de madera y un chico que la llama con una palabra que chasquea.
-- **cap-04.** La entrada del 28 de marzo, 03:40: el ruido para llamar a un caballo, "No es guaraní", "como cuando me llama a mí de noche si tiene miedo"; Javier lo repite bien, una vez, mirando a Rosa (P-010, PF-13).
+- **cap-04.** La entrada del 28 de marzo, 03.40: el ruido para llamar a un caballo, "No es guaraní", "como cuando me llama a mí de noche si tiene miedo"; Javier lo repite bien, una vez, mirando a Rosa (P-010, PF-13).
 - **epígrafe de cap-04.** "E. Vogel, born Lüderitzbucht, SW Africa" (P-045).
 - **cap-11.** La isla de piedra, la niebla, las dunas, las cadenas, "una galería de madera", "una señora que canta"; Lucía anota "dunas y niebla: no cuadra" (P-009, PF-09).
 - **cap-26.** Vogel reconoce la bahía en la bitácora; Lucía pone al lado la isla de las dunas de las fotocopias de Rosa (PF-09 se desarma).

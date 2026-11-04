@@ -99,7 +99,7 @@ Susana por teléfono: «¿Comiste?» (de Susana). El capítulo no tiene otro; el
 
 ## Promesas que paga
 - **P-076** La carta de Tomás del 3 de mayo: Lucía subraya "Al principio pensé que eran los relojes." (la sospecha la arma ella; PF-07 empieza a desarmarse).
-- **P-005** "Es schreibt mit": el objeto graba; Lucía se ve a sí misma en una piedra que nunca tocó (eco: el traductor de cap-02, "escribe con").
+- **P-005** "Es schreibt mit": el objeto graba; Lucía se ve a sí misma en una piedra que nunca tocó (eco: el traductor de cap-02, «escribe junto»).
 - **P-013** Raúl no estaba borracho las primeras noches, en fragmento: la mano que no tiembla, el cronómetro, la letra (eco de Susana en cap-03: "no estaba borracho"); la cara y lo que pensaba quedan para cap-22.
 - **P-034** La fuerza depende de la Anomalía: Capilla, lejos del mar, la más fuerte; la tabla se cierra.
 - **P-037** El objeto graba a quien lo toca: el SS, el albañil, ella misma, la mano de Pedro.

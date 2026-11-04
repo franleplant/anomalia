@@ -53,7 +53,7 @@ Pedro Freire, 65 años. Del domingo 20 de septiembre al lunes 12 de octubre de 2
 3. Al alba, la jueza y Gendarmería en la vereda, entre las ollas vacías. La jueza a Pedro: "¿Usted quién es?" "De guardia, señora." La jueza no le pide la hora: la tiene filmada. La puerta, no: le pregunta quién la abrió. El oficial del parte está a dos metros. Pedro: "La abrió él. Nadie se lo pidió." Y después de un momento, sin que se lo pregunte: "Sabíamos que esta noche estaba él." La jueza se da vuelta hacia Malena: "¿Usted tenía los turnos?" Malena, con la cámara baja: "Sí." La jueza lo hace constar.
 4. El oficial asiente a Pedro y entrega el arma a un superior. La jueza incorpora la Lista a la causa con las actas, imputa a Lucía, ausente en la colchoneta con el suero colgado de una viga, y cita como testigos a los ciento ochenta; deja constancia de que va a evaluar la situación de Pedro y de Malena. Nadia le da a la jueza, con el cuaderno de tres columnas, la piedra del Umbral que le pidió a Funes en la playa.
 5. Once días: el hospital, la sonda, el suero, "estupor"; la silla de acompañante junto a la ventana. Pedro, Susana y Nadia en turnos. Pedro no duerme a las cuatro: no duerme a ninguna hora fija.
-6. El 30 de septiembre, a media mañana, Lucía parpadea. Pedro: "Treinta de septiembre. Once y diez. Diez días y doce horas." Ella le pide la copia del cuaderno de Rosa; la abre en la entrada del 28 de marzo, 03:40; la mira; la cierra.
+6. El 30 de septiembre, a media mañana, Lucía parpadea. Pedro: "Treinta de septiembre. Once y diez. Diez días y doce horas." Ella le pide la copia del cuaderno de Rosa; la abre en la entrada del 28 de marzo, 03.40; la mira; la cierra.
 7. La ruta, en el auto de Gastón: Lucía maneja, con el alta del neurólogo en la guantera junto al magnetómetro, Pedro de copiloto, con su carta náutica vieja en las rodillas, corrigiéndole rumbos que no hacen falta. En la radio, el lago crecido, los troncos a la deriva, la boca de agua tapada, "por ahora". El correo de la historiadora de Gross-Rosen, leído en voz alta por Pedro en una estación de servicio de la meseta: los pueblos, las edades, los transportes y el subcampo cuadran; de ese subcampo no quedó ninguna lista.
 8. Hotel en San Antonio Oeste. Pedro, despierto a las cuatro por costumbre, oye a Lucía dictar al teléfono, en la otra cama, en voz baja: "Tomás Yáñez, 2026. Pedido: sostener. Duración del pedido: cuarenta y un minutos. Costo: excede." No le dice que la oyó.
 9. Caleta de los Loros: la barranca de ripio, los agujeros de los loros, el cartel de área protegida, nadie. La marea que se va. Pedro saca del bolsillo el pañuelo de su padre con la astilla adentro y se lo da. "Es tuya." Ella no lo desenvuelve: cierra la mano sobre la tela. La mano sobre la tela; mira el agua: "Tibia." Pedro: "Tibia."
@@ -101,14 +101,15 @@ Ninguna.
 - **P-078** La piedra del Umbral: Nadia se la entrega a la jueza con la Lista (`facciones.md` §3: "la entrega a la justicia en septiembre").
 
 ## Pistas
-- **RV-11**: la astilla pasa a Lucía (vis. 2); Lucía abre la copia del cuaderno de Rosa en la entrada del 28 de marzo, 03:40, y la cierra sin decir nada (vis. 2: el lector que recuerda la palabra con chasquidos y el último instante de cap-37 sospecha qué busca; Pedro no). Ningún nombre, ninguna Namibia, ningún Vogel.
+- **RV-11**: la astilla pasa a Lucía (vis. 2); Lucía abre la copia del cuaderno de Rosa en la entrada del 28 de marzo, 03.40, y la cierra sin decir nada (vis. 2: el lector que recuerda la palabra con chasquidos y el último instante de cap-37 sospecha qué busca; Pedro no). Ningún nombre, ninguna Namibia, ningún Vogel.
 - La transcripción de Lucía de los registros (beat 8): el lector entiende de dónde salen los epígrafes de la Parte Cinco; se oye solo el de Tomás. El registro sin sujeto del prólogo no se oye.
 
 ## Revelación
 La Lista es verosímil y es el único registro que existe de esas doscientas once personas: la historiadora del Museo Gross-Rosen confirma que los pueblos, las edades, los transportes y el subcampo de mujeres cuadran con lo documentado, y que la lista nominal de ese subcampo se perdió en la evacuación de febrero de 1945. El testigo como único archivo. La regla del autor (nombres inventados que no coincidan con víctimas reales identificables) va en la nota final y en el dossier, nunca en boca de un personaje. No revela ninguna pieza de `biblia/historia-secreta.md`.
 
 ## Recordatorios
-- **Rosa** (cap-36): birome verde; anota con hora.
+- **Rosa** (cap-36): birome verde; anota con hora. Está de turno el domingo 11; el cuaderno sale de su cartera (cap-02).
+- **El submarino** (cap-02): la ventana de la guardia de cuatro da a una dársena con un solo submarino amarrado, que no sale. Si la imagen final muestra el puerto, el submarino sigue ahí, quieto, sin comentario; ninguna línea dice que la dársena está vacía.
 - **Javier** (cap-36): la mano a la gorra que no tiene.
 - **Gastón** (cap-37): el magnetómetro de mano en la guantera, "por si acaso".
 - **La carta náutica vieja de Pedro con la declinación de 1945** (`lugares.md` §9; cap-13).

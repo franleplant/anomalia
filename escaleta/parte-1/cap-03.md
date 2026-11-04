@@ -119,6 +119,7 @@ Ninguno pasa de cinco capítulos. El cronómetro de Raúl aparece una vez, en la
 - **NECESARIO 2:** confirmar en Constituyentes exige disolver parte de la muestra. Vía: conflicto (dónde y cuánto corta, beats 2 y 3).
 - **NECESARIO 3:** el padre de Lucía tuvo un problema con "unas muestras viejas" y dejó cuadernos en el garaje de Susana. Vía: discusión a medias en la cena (beats 6 y 7). Nada de 1997 ni de 2003 en bloque: ni fechas, ni comisión, ni "no confiable".
 - **TEXTURA:** la Anomalía que se corre al oeste (en boca de Gastón, como chiste; sin cifras); el TIMS de Constituyentes que "mide sobre todo uranio".
+- **Texto fijo de la nota impresa (cap-02; deriva de cap-02 v5, AJUSTA 6).** Si la página cita la nota de *La Sonda*, copia letra por letra lo que cap-02 dejó en página: la firma del remito, «A. Zubiría, C.C.», y la frase «Zubiría, capitán de corbeta, revistaba en el Servicio de Informaciones Navales.». La firma del remito no es el sello de H-41 (cap-01: «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO»): Lucía reconoce el nombre y el grado, no el sello. La nota no dice de dónde salió el remito (solo «al que tuvo acceso *La Sonda*»; P-084).
 
 ## Reglas del objeto en juego
 - **R8, mostrada sin explicar** (`sistema.md` §8: se muestra en cap-03): la broma de Gastón. Nadie la conecta con la muestra.

@@ -106,7 +106,8 @@ Progreso: P-001, P-004 (el sello de H-41 que Lucía recuerda al leer), P-011 ("e
 El lector aprende que la física une sola el apellido del testigo con el del correo y encuentra a Pedro antes de que él se presente, y que las dos personas que tienen el nombre de Zubiría se acaban de encontrar. Y que a Pedro lo siguen hasta la vereda. No se revela ninguna pieza de la historia secreta; para el escritor, el auto gris es de la Custodia (`facciones.md` §6.2) y nadie en la página lo dice.
 
 ## Recordatorios
-- **Rosa y el cuaderno** (último en cap-04 por teléfono): en escena, con la birome verde.
+- **Rosa y el cuaderno** (último en cap-04 por teléfono): en escena, con la birome verde. Rosa está de turno ese domingo 3: el cuaderno sale de su cartera, en el perchero del office (cap-02; deriva de cap-02 v5, AJUSTA 7).
+- **Las manos de Javier** (cap-02, recuerdo de 1970): la uña del pulgar partida al medio. La mano que tapa la astilla y aprieta la foto no tiene otro rasgo que lo contradiga.
 - **La foto de Amparo** (cap-04): vuelve en las manos de Javier, "Eso es mío"; es lo que deja la caja en Los Tilos.
 - **Kreimer y H-41** (cap-01, hace seis capítulos para Lucía): se reactivan por el nombre del sello que Lucía lee en el recibo; la narración, que es de Pedro, solo ve la cara de ella.
 

@@ -10,7 +10,7 @@ Pedro Freire, 64 años (nació el 11 de septiembre de 1961). Junio de 2026.
 
 ## Ubicación y fecha
 - **Viernes 19 de junio.** Base Naval Mar del Plata: la guardia de la entrada, los carteles del centenario, la oficina de personal donde le niegan los legajos; el pabellón de archivo de ladrillo con las cajas a medio embalar (la Base "en venta" desde el 4, HECHO desmentido por Defensa). Un bar del puerto con el suboficial (R) Basualdo.
-- **Sábado 20, noche.** La Base de noche: la dársena de submarinos vacía, el cruce por el patio con el galpón de buzos a la izquierda, que Pedro no mira; el Archivo Especial 45: estanterías de metal, cajas de cartón numeradas, el sello "S.I.N.", un ventilador viejo.
+- **Sábado 20, noche.** La Base de noche: la dársena con el único submarino amarrado (cap-02), quieto y a oscuras, el cruce por el patio con el galpón de buzos a la izquierda, que Pedro no mira; el Archivo Especial 45: estanterías de metal, cajas de cartón numeradas, el sello "S.I.N.", un ventilador viejo.
 - **Sábado 20 a domingo 21.** Una celda de la Base. Domingo a media mañana, la puerta de la Base y el auto de Olaciregui.
 - **Domingo 21, tarde.** Residencia Los Tilos.
 - **Lunes 22 y martes 23.** El departamento frente al puerto; la ventana de la guardia de cuatro.
@@ -110,6 +110,7 @@ Piezas de la historia secreta: HS-07 (el parte del 18 de julio, por el documento
 
 ## Recordatorios
 - **Javier y Rosa** (última escena en persona en cap-11): un acto cada uno (el parte, el caldo guardado).
+- **La cuota** (cap-02, cap-11): lo que Pedro prometió en cap-02 fue «a principios de mayo», «El lunes cuatro, seguro.», y no llegó (cap-11: Olaciregui paga el atraso el martes 19). Si administración nombra una fecha, es esa.
 - **Olaciregui** (cap-14, POV Tomás): reactivado con su manía (el guante, el regalo chico).
 - **El recibo y la astilla:** la astilla está con Lucía en Capilla; Pedro se toca el bolsillo vacío en la celda (un gesto, no una frase).
 - **Zubiría**: su letra en el parte del periscopio.
@@ -119,7 +120,7 @@ Piezas de la historia secreta: HS-07 (el parte del 18 de julio, por el documento
 - NECESARIO: el periscopio de 1945 fue un papel fabricado y su padre lo firmó como "testigo confiable". Entra por documento en fragmentos, leído con linterna, con la reacción de Pedro.
 - NECESARIO: hay un procedimiento escrito para cerrar una galería con tres cargas "con lo que haya adentro". Entra por documento (el croquis sin lugar, una línea).
 - NECESARIO: Pedro estuvo en la lista de la Custodia y lo descartaron. Entra por hallazgo.
-- TEXTURA: los carteles del centenario; la dársena sin submarinos; el certificado de Neptuno del U-977 en el museo, que Pedro ve de pasada el viernes; la Base "en venta".
+- TEXTURA: los carteles del centenario; la dársena con un solo submarino, que no sale; el certificado de Neptuno del U-977 en el museo, que Pedro ve de pasada el viernes; la Base "en venta".
 
 ## Reglas del objeto en juego
 Ninguna en escena. El procedimiento de clausura es la regla de la Custodia, no del objeto; el lector la registra para cap-34.
