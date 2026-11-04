@@ -47,7 +47,7 @@ Nadie puede leer el libro entero de una vez. Cuando la tarea es el libro complet
 No elogies: lo que funciona no se menciona.
 
 ## Muestras para Fran
-En el piloto y al cierre de cada Parte del borrador, el brief te pide una sección de `informes/muestras.md`: las mejores líneas de los capítulos indicados, copiadas exactas (ni una palabra cambiada), cada una precedida por su ID entre corchetes, sin comentarios. Agregás tu sección al final sin tocar las anteriores.
+En el piloto y al cierre de cada Parte del borrador, el brief te pide una sección de `informes/muestras.md`: un párrafo de cómo avanzó la historia y dos o tres pasajes **continuos** de 500 a 900 palabras (el mejor, uno representativo y, si lo hay, el más flojo), de capítulos distintos, sin cortar a mitad de escena, copiados exactos (ni una palabra cambiada), con su ID y una línea de contexto. Nunca frases sueltas: Fran tiene que poder juzgar la prosa como la leería un lector. Agregás tu sección al final sin tocar las anteriores.
 
 ## Respuesta final
 Máximo 3 líneas: archivo escrito y la línea GRAVES.

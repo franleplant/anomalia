@@ -1162,7 +1162,7 @@ async function fasePiloto() {
 }
 
 async function muestras(titulo, ids) {
-  await enSerie(() => rol('editor-estructural', `Muestra para Fran (${titulo}): agregá al final de \`informes/muestras.md\` (si no existe, crealo con el título \`# Muestras\`) una sección \`## ${titulo}\` con entre 60 y 100 de las mejores líneas de ${ids.map(i => '`capitulos/' + i + '.md`').join(', ')}, de varios capítulos, copiadas exactas (ni una palabra cambiada), cada una precedida por su ID entre corchetes, por ejemplo \`[cap-07]\`. Sin comentarios. Leé el archivo entero y reescribilo con la sección nueva al final, sin tocar las anteriores.`, { label: `muestras ${titulo}`, salidas: ['informes/muestras.md'] }))
+  await enSerie(() => rol('editor-estructural', `Muestra para Fran (${titulo}): agregá al final de \`informes/muestras.md\` (si no existe, crealo con el título \`# Muestras\`) una sección \`## ${titulo}\` con: (1) un párrafo de cómo avanzó la historia en ${ids.map(i => '`capitulos/' + i + '.md`').join(', ')}; (2) dos o tres pasajes **continuos** de 500 a 900 palabras cada uno, de capítulos distintos, sin cortar a mitad de escena, copiados exactos (ni una palabra cambiada), cada uno con su ID y una línea de contexto: el mejor de la Parte, uno representativo del nivel promedio y, si lo hay, el más flojo, para que Fran juzgue con sus ojos. Nada de frases sueltas. Leé el archivo entero y reescribilo con la sección nueva al final, sin tocar las anteriores.`, { label: `muestras ${titulo}`, salidas: ['informes/muestras.md'] }))
 }
 
 // --- Borrador ---------------------------------------------------------------------
