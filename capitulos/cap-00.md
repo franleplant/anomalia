@@ -48,7 +48,7 @@ No había comido en quién sabía cuántos días y pedía un papel.
 
 El de la gorra de visera desenvolvió el paquete. Era un cuaderno envuelto en hule, atado con piolín. Se lo dio a Zubiría con las dos manos y siguió mirándolo, esperando. Zubiría lo sopesó y no lo abrió. El de la gorra miró a los otros, uno por uno, y terminó en Javier, que tenía el farol en la mano y le sostuvo la mirada.
 
-—Lesen —le dijo, bajo—. Jemand soll lesen.
+—*Lesen* —le dijo, bajo—. *Jemand soll lesen*.
 
 Javier no entendió nada. Se quedó con la cara del hombre, que seguía mirando el cuaderno en las manos de Zubiría.
 
@@ -76,11 +76,11 @@ Varó de proa. Tendieron dos tablones de la borda a la arena. Arriba, sobre la c
 
 Era un cajón de madera tapado con una lona, del largo de un ataúd y algo más. La lona estaba mojada y humeaba en el frío, como el caballo del cabo cuando había vuelto del rancho. Javier dejó el farol en la arena y se metió en el agua hasta los muslos junto a los tablones. Al minuto el frío dejó de doler y empezó a quemar.
 
-—Nicht ansehen —dijo Vogel desde la arena.
+—*Nicht ansehen* —dijo Vogel desde la arena.
 
 Los alemanes se dieron vuelta. Brandt bajó de la carga, se puso de espaldas en el agua, entre la lancha y la tosca, y guiaba el cajón por los tablones sin mirarlo, con las manos atrás, palpando las esquinas. Los otros dos hacían lo mismo desde la proa, con la cara hacia el golfo. Cargaban un ataúd sin mirarlo. Los marineros argentinos tiraban de las cuerdas y miraban los pies.
 
-Vogel le hablaba a Zubiría en alemán, de pie en la arena seca, con la mano extendida hacia la meseta. Entre el ruido del agua Javier pescó un sonido que volvía, «Mann», y al final una palabra que sonaba a algo que se cierra, «Kiste». Zubiría no contestó. Vogel dio un paso hacia el agua, quedó a un metro de Javier, y repitió la frase entera, más alto y despacio, separando las palabras como para un sordo. Javier la oyó toda, clara, y no entendió una sola palabra. Miró la caja.
+Vogel le hablaba a Zubiría en alemán, de pie en la arena seca, con la mano extendida hacia la meseta. Entre el ruido del agua Javier pescó un sonido que volvía, «Mann», y al final una palabra que sonaba a algo que se cierra, «Kiste». Zubiría no contestó. Vogel dio un paso hacia el agua, quedó a un metro de Javier y repitió la frase entera, más alto y despacio, separando las palabras como para un sordo. Javier la oyó toda, clara, y no entendió una sola palabra. Miró la caja.
 
 Hacia la una, una ola más larga que las otras entró por debajo de la popa y la levantó. El cajón resbaló por los tablones de una sola vez. Golpeó la tosca con un ruido seco de madera y una tabla del costado se rajó de punta a punta. La caja se ladeó hacia Brandt, que estaba de espaldas, en el agua, con las piernas atrapadas entre el casco de la lancha y la piedra.
 
@@ -150,7 +150,7 @@ Se quedó en la puerta, con las manos atrás. El hule tardó en agarrar. Cuando 
 
 —Señor, el Comando.
 
-Zubiría fue. Javier siguió echando papeles al fuego, uno detrás de otro, con la cara caliente de la estufa. Una planilla. Un sobre. Otra planilla. Arriba de todo, el hule se encogía con el calor y dejaba ver el canto de las hojas. Cerró la puerta de hierro de la estufa con el atizador y se quedó con el atizador en la mano. Del cuarto de al lado llegaba la voz de Zubiría, que contestaba al Comando: «Recibido. Sin novedad en el puesto.»
+Zubiría fue. Javier siguió echando papeles al fuego, uno detrás de otro, con la cara caliente de la estufa. Una planilla. Un sobre. Otra planilla. Arriba de todo, el hule se encogía con el calor y dejaba ver el canto de las hojas. Cerró la puerta de hierro de la estufa con el atizador y se quedó con el atizador en la mano. Del cuarto de al lado llegaba la voz de Zubiría, que contestaba al Comando: «Recibido. Sin novedad en el puesto».
 
 A la noche le tocó la guardia de radio con el cabo. El cabo copiaba el tráfico de la Escuadra y le pasaba las hojas a Zubiría, sentado entre los dos, que leía en voz alta una línea de cada una. El *Mendoza* buscaba del otro lado del golfo el periscopio del parte de mediodía y le tiraba cargas de profundidad. Desde el puesto no se veía ni se oía nada.
 
