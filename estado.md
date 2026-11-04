@@ -1,6 +1,6 @@
 # Estado
 
-Generado por `herramientas/libro.py estado` el 2026-11-03 22:17. No se edita a mano: sale de los archivos.
+Generado por `herramientas/libro.py estado` el 2026-11-03 22:19. No se edita a mano: sale de los archivos.
 
 - **Última fase terminada:** diseno
 - **Fases terminadas:** investigacion, diseno
@@ -12,7 +12,6 @@ Generado por `herramientas/libro.py estado` el 2026-11-03 22:17. No se edita a m
 
 ## Últimas líneas de la bitácora
 
-- 2026-11-02 11:41 · fin diseno · 215 agentes
 - 2026-11-02 11:41 · inicio piloto · estimación ~260 agentes
 - 2026-11-02 12:32 · FALLA piloto: revisión de cap-00 v1: consulta capitulos cap-00: salida sin línea JSON legible
 - 2026-11-02 12:54 · cap-00: cerrado con v6 (5997 palabras)
@@ -20,5 +19,6 @@ Generado por `herramientas/libro.py estado` el 2026-11-03 22:17. No se edita a m
 - 2026-11-02 13:24 · cap-00: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
 - 2026-11-02 13:24 · cap-00: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
 - 2026-11-02 13:24 · cap-00: pasos de cierre hechos (Piloto)
+- 2026-11-03 22:19 · cap-00: pasos de cierre hechos (Piloto)
 
 Cómo lanzar y reanudar una fase: ver `CLAUDE.md`. El detalle de cada paso: `workflow.md`.
