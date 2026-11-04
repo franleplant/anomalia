@@ -2,6 +2,8 @@
 
 Se imita la manera, no las frases: nada de este archivo se copia en el libro.
 
+> **SUSPENDIDA** (`decisiones.md` 2026-11-04, por orden de Fran). Estos pasajes son de la voz clara que eligió el juez en el piloto, y esa elección se revirtió: aplanaba la prosa y no tiene Borges (`informes/evaluacion-parte-1.md`). Mientras no haya capítulos escritos en la voz nueva de `biblia/estilo.md`, **la vara es `biblia/referencias-humanas.md`**, y nadie (escritor, jueces, lectores, editores) usa este archivo como modelo de voz. Siguen valiendo como ejemplo de claridad de acción y de detalle de oficio, nada más. Cuando haya pasajes de la voz nueva aprobados, el editor de estilo arma una voz ancla nueva y registra el cambio en `decisiones.md`.
+
 Pasajes del piloto copiados exactos de `capitulos/cap-00.md` y `capitulos/cap-01.md` (v34 de los dos), con una línea que dice por qué está cada uno. Es la voz que ganó el juicio de voz (cap-01 v4, la variante clara) y que el panel y la beta sostuvieron. Este archivo no cambia más. No entra ningún pasaje que el panel haya marcado como flojo.
 
 ## cap-00, «De espaldas al mar»

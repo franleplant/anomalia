@@ -1,27 +1,32 @@
 # Guía de estilo — Anomalía
 
-Esta guía gobierna toda la prosa del libro: capítulos, epígrafes y cualquier texto que llegue al lector. Ante una duda que la guía no resuelve, se elige la opción más sobria. Si `biblia/lecciones.md` contradice esta guía, manda esta guía. Las normas de forma (números, siglas, cursivas, lenguas extranjeras) están en `biblia/hoja-de-estilo.md`. La guía solo cambia con una entrada en `decisiones.md`.
+Esta guía gobierna toda la prosa del libro: capítulos, epígrafes y cualquier texto que llegue al lector. Si `biblia/lecciones.md` contradice esta guía, manda esta guía. Las normas de forma (números, siglas, cursivas, lenguas extranjeras, documentos insertos) están en `biblia/hoja-de-estilo.md`. La guía solo cambia con una entrada en `decisiones.md`.
 
-La voz combina dos registros que se alternan según la escena. **La base es el claro**: la voz que se eligió en el piloto (cap-01) es seca, específica y áspera, y el culto entra sobre ella, no al revés.
+**La vara es `biblia/referencias-humanas.md`.** Cada rasgo de esta guía sale de un pasaje de Borges o de Sanderson copiado ahí, y se cita por su número (B1, B2, B3, S1, S2, S3). Ante una duda que la guía no resuelve, se elige la opción que más se parezca a esos pasajes; entre dos que se parecen igual, la más clara. La opción más neutra no es la más segura: un capítulo correcto y chato no cumple esta guía.
 
-- **Registro claro** (sección 3): prosa transparente, concreta, visual, con la geografía de la escena siempre legible. Es la voz por defecto del libro: manda en acción, en el uso del objeto, en el trabajo del personaje y en todo momento donde el lector necesite entender qué pasa y dónde está cada uno.
-- **Registro culto** (sección 2): precisión de inventario, enumeración heterogénea, ironía seca, alguna frase larga bien construida y, con mucha menos frecuencia, una palabra antigua o un adjetivo inesperado. Pesa más en documentos y epígrafes, en la descripción de lugares y épocas y en los momentos en que el personaje tiene tiempo para mirar; en la narración aparece sobre todo como exactitud, no como adorno.
+## La voz
 
-Una misma escena puede pasar de un registro al otro. La regla práctica: **cuanto más rápido ocurre algo, más clara es la frase; cuanto más tiempo hay para mirar, más rica**. Rica quiere decir más exacta y mejor ordenada antes que más ornamentada: el narrador mira con el oficio del personaje y no se luce.
+Fran pidió (decisión del 2026-11-04, que revierte la elección de voz del piloto): **tono argentino, vocabulario culto y amplio, Borges y Sanderson, y un libro que no se pueda soltar.**
+
+- **De Borges** (sección 2): el adjetivo inesperado, la enumeración heterogénea, la precisión de inventario, la falsa erudición, la ironía seca, lo metafísico tratado como un trámite y un narrador que, en momentos elegidos, mira por encima del hombro del personaje y dice algo que el personaje no diría.
+- **De Sanderson** (sección 3): la claridad visual, la geografía de la escena siempre legible y las reglas del objeto aprendidas en escena por alguien que quiere algo ya y lo paga caro. El empuje: cada escena tiene un deseo, un reloj y un costo.
+- **Argentina** en la ironía, en el diálogo, en los lugares y objetos, en el humor y en la manera de desconfiar de las instituciones.
+
+Las dos maneras se alternan según el pulso de la escena. **Cuanto más rápido ocurre algo, más clara es la frase (Sanderson); cuanto más tiempo hay para mirar, más Borges.** Más Borges quiere decir más rico de verdad: el adjetivo que nadie esperaba, la lista que junta un mar y una baldosa, la frase larga con punto y coma, la ironía de un expediente. Un capítulo que solo tiene la mitad clara está a medio escribir; las dosis mínimas de cada rasgo están en 2.12.
 
 ---
 
 ## 1. Lengua
 
 ### 1.1 Variedad
-- Español culto general, con tono argentino. La argentinidad está en la mirada, la ironía, los lugares, los objetos y el diálogo; no en el léxico de la narración.
-- La narración usa un vocabulario más amplio que el del habla rioplatense actual: palabras correctas que el uso argentino fue abandonando y que el español culto y el peninsular conservan. Esa amplitud está, sobre todo, en la palabra exacta: la del oficio del personaje de punto de vista (el instrumento, el procedimiento, la pieza) y el nombre preciso de los objetos. La palabra antigua es la excepción, no la textura.
+- Español culto, con tono argentino. La argentinidad está en la mirada, la ironía, los lugares, los objetos y el diálogo.
+- La narración usa un vocabulario más amplio que el habla rioplatense de hoy: palabras correctas que el uso argentino fue dejando y que el español culto conserva, el término exacto del oficio de cada personaje (el instrumento, el procedimiento, la pieza, la maniobra) y el nombre preciso de cada cosa. La palabra rara o antigua tiene su lugar en las ventanas del narrador (2.9), en los documentos (2.10) y en los momentos quietos; en la acción, se retira. La amplitud se mide por la variedad: un capítulo rico usa muchas palabras distintas y no repite ninguna rara.
 - Nunca peninsularismos coloquiales que rompan el mundo argentino: nada de *vale*, *tío*, *coche*, *ordenador*, *móvil*, *gafas*, *zumo*, *conducir*, *aparcar*. Para los objetos cotidianos se usa el nombre argentino o el término culto neutro: *anteojos*, *automóvil* o *auto*, *teléfono*, *manejar*, *estacionar*, *computadora*.
 
 ### 1.2 Ejemplos del registro (no es una lista para usar)
 Muestran el tipo de palabra que cabe en el registro culto. Ninguna de estas palabras (ni sus conjugaciones y derivados: *aguardaba*, *columbró*, *urdido*) más de una vez por capítulo ni más de ocho veces en todo el libro; el libro tiene que encontrar sus propias palabras, no salpicar estas. Cambiar una palabra de la lista por su vecina del mismo registro (*acaso* por *tal vez*, *herrumbre* por *óxido*) no resuelve nada: lo que se evita es el tic. `libro.py metricas` cuenta estas palabras por capítulo y en el libro.
 
-Las frases de ejemplo de esta guía ("paciente herrumbre", "indiferente y exacto", "cigarrillo insomne" y las demás), las de `biblia/lecciones.md`, las de `biblia/voz-ancla.md` y las líneas de voz de las fichas de `biblia/personajes.md` no se copian nunca en el libro, ni en el molde: muestran una manera, no ofrecen frases. Si una frase del capítulo repite la forma de un ejemplo aunque cambien las palabras (*más tibio que…*, *un ruido de … contra un plato*, la tapa que se limpia aunque estaba limpia), se cambia por una medida o por un detalle de la escena. La línea de voz de una ficha dice la manera del personaje; en página, el personaje dice otra frase con esa manera.
+Las frases de ejemplo de esta guía, las de `biblia/lecciones.md`, las de `biblia/voz-ancla.md`, los pasajes de `biblia/referencias-humanas.md` y las líneas de voz de las fichas de `biblia/personajes.md` no se copian nunca en el libro, ni en el molde: muestran una manera, no ofrecen frases. Si una frase del capítulo repite la forma de un ejemplo aunque cambien las palabras (*más tibio que…*, *un ruido de … contra un plato*, *vio todos los espejos y ninguno*), se cambia. La línea de voz de una ficha dice la manera del personaje; en página, el personaje dice otra frase con esa manera.
 
 - Adverbios y nexos: *acaso*, *quizá*, *asimismo*, *apenas*, *harto* (por "bastante"), *otrora*, *de antiguo*, *a la sazón*, *sendos*, *no sin*, *antes bien*.
 - Verbos: *aguardar*, *columbrar*, *entrever*, *urdir*, *conjeturar*, *acometer*, *consignar*, *rehusar*, *ignorar* (por "no saber"), *menguar*, *acaecer*, *arredrar*, *porfiar*, *zozobrar*.
@@ -31,14 +36,16 @@ Las frases de ejemplo de esta guía ("paciente herrumbre", "indiferente y exacto
 Prohibido el arcaísmo de cartón piedra: *empero*, *mas* (por "pero"), *otrosí*, *vuestra merced*, *asaz*, salvo dentro de un documento de época que lo justifique.
 
 ### 1.3 Diálogo
-- Los personajes argentinos vosean, porque así hablan. Su vocabulario es el de cada uno: Lucía habla como una física de cuarenta y tantos; Pedro como un marino formado en los años setenta; el padre de Pedro y el viejo de Villa La Angostura tratan de usted y hablan con giros de otra época.
+- Los personajes argentinos vosean, porque así hablan. El vocabulario es el de cada uno (`biblia/personajes.md`): Lucía habla como una física de cuarenta y tantos; Pedro como un marino formado en los años setenta; el padre de Pedro y Tomás tratan de usted y hablan con giros de otra época.
 - Lunfardo y modismos, con mesura: uno bien puesto vale más que diez. Nada de "boludo" como muletilla de cada línea.
 - Los alemanes hablan un español traducido, formal, sin acento escrito fonéticamente. Los demás hablantes no argentinos y las lenguas extranjeras siguen `biblia/hoja-de-estilo.md`.
 - Voseo coherente en cada parlamento (*vos sabés*, *tenés*, *mirá*), pretérito simple (*¿viste?*), *ustedes* y nunca *vosotros*, sin leísmo. Quien tutea, tutea siempre. Las formas exactas están en `biblia/hoja-de-estilo.md`.
 - Los personajes no explican lo que ambos ya saben. Si el lector necesita un dato, se busca otra vía.
-- Cada personaje debe ser reconocible sin acotación. Prueba: tapar los nombres y ver si se distinguen.
-- **Subtexto.** En las escenas cargadas, los personajes hablan de otra cosa. La herida, la mentira y la necesidad que `biblia/personajes.md` le da a cada uno no se dicen nunca en voz alta ni se explican en la narración: se ven en lo que el personaje evita, en lo que cambia de tema, en lo que hace con las manos mientras habla de otra cosa.
-- **Resistencia.** Cada conversación importante tiene una: alguien no quiere decir, no quiere creer o quiere otra cosa. Nadie acepta una afirmación extraordinaria a la primera. Los personajes regatean, mienten, se van por las ramas, se guardan información. *Tenés razón*, *de acuerdo* y *entiendo* son raros, y un conflicto planteado en una escena no se disuelve en el párrafo siguiente.
+- Cada personaje es reconocible sin acotación. Prueba: tapar los nombres y ver si se distinguen. Además del léxico, se distinguen por la **velocidad** (Malena dispara preguntas cerradas; Tomás contesta con otra pregunta y tarda), por **lo que no oyen** (cada uno contesta a lo que le importa, no a lo que le dijeron) y por **cuánto hablan**.
+- **Subtexto.** En las escenas cargadas, los personajes hablan de otra cosa. La herida, la mentira y la necesidad que `biblia/personajes.md` le da a cada uno no se explican en la narración: se ven en lo que el personaje evita, en lo que cambia de tema, en lo que hace con las manos mientras habla de otra cosa. Subtexto no quiere decir calma: alguien puede gritar por una taza para no gritar por su padre.
+- **Resistencia.** Cada conversación importante tiene una: alguien no quiere decir, no quiere creer o quiere otra cosa. Nadie acepta una afirmación extraordinaria a la primera. Los personajes regatean, mienten, se van por las ramas, se guardan información, se interrumpen, se enojan. *Tenés razón*, *de acuerdo* y *entiendo* son raros, y un conflicto planteado en una escena no se disuelve en el párrafo siguiente.
+- **Temperatura.** El diálogo sube y baja (3.8): hay quien levanta la voz, quien dice una tontería, quien habla de más porque está nervioso, solo o borracho, y quien corta al otro a mitad de frase.
+- **Eco.** La réplica que repite la del otro (*—Seca y cara. —Seca y cara.*) es un recurso fuerte y de un solo uso: **uno por capítulo**, el que cambie algo (una palabra que el otro corrige, una ironía que da vuelta el sentido). Los demás se escriben como respuesta.
 - **Los antagonistas no explican.** Actúan, amenazan con poco y mienten. Ningún villano cuenta su plan ni su filosofía en un parlamento largo; lo que el lector tiene que saber de ellos lo descubre por lo que hacen.
 - **Español de doblaje**, fuera del diálogo y casi siempre dentro: *¿Qué sucede?*, *Maldición*, *Diablos*, *Demonios*, *Bien hecho*, *Vamos, vamos*, y *¿Estás bien?* o *Lo siento* como reflejo. Son traducciones del inglés; un argentino dice otra cosa o no dice nada.
 
@@ -48,84 +55,197 @@ Prohibido el arcaísmo de cartón piedra: *empero*, *mas* (por "pero"), *otrosí
 - Calcos del inglés: *tomar lugar*, *hacer sentido*, *a nivel de*, *es por eso que*, *en base a*, *jugar un rol*, *aplicar para*, *asumir* (por "suponer"), *eventualmente* (por "finalmente"), *realizar* (por "darse cuenta").
 - Gerundio de posterioridad: *cayó al suelo, rompiéndose la pierna* → *cayó al suelo y se rompió la pierna*.
 - Pasiva con *ser* cuando hay agente natural: *la muestra fue analizada por Lucía* → *Lucía analizó la muestra*.
-- Otros calcos de sintaxis: *estar siendo* + participio; *comenzó a* + infinitivo como muletilla; *su* repetido donde el artículo basta; cadenas de *el cual*; el adjetivo antepuesto a la inglesa (*la pequeña mujer*); *simplemente*, *literalmente*; *lucir* por "verse"; *a la luz de*, *en términos de*, *dar sentido*.
+- Otros calcos de sintaxis: *estar siendo* + participio; *comenzó a* + infinitivo como muletilla; *su* repetido donde el artículo basta; cadenas de *el cual*; el adjetivo descriptivo antepuesto a la inglesa por reflejo (*la pequeña mujer*, *el oscuro pasillo*); *simplemente*, *literalmente*; *lucir* por "verse"; *a la luz de*, *en términos de*, *dar sentido*. El epíteto antepuesto que valora o sorprende es del español culto y de Borges (*memorables ojos*, *el populoso mar*, B1 y B3) y no es calco: ver 2.1.
 
 ---
 
-## 2. Registro culto: rasgos concretos
+## 2. Borges: rasgos concretos
 
-### 2.1 Adjetivo inesperado y escaso
-Pocos adjetivos, y los que hay sorprenden: atribuyen a una cosa una cualidad que pertenece a otra (hipálage) o una cualidad moral a un objeto. Un adjetivo exacto reemplaza a tres previsibles.
+### 2.1 Adjetivo inesperado
+Base: B1 (*memorables ojos*, *piel cetrina*) y B3 (*el populoso mar*, *convexos desiertos*, *la violenta cabellera*). Pocos adjetivos, y los que hay sorprenden: atribuyen a una cosa una cualidad que pertenece a otra (hipálage), una cualidad moral a un objeto, o un juicio que el narrador no se molesta en justificar. Un adjetivo así reemplaza a tres previsibles.
 
-> Fumaba un cigarrillo insomne frente a la paciente herrumbre de los muelles.
+> Le ofrecieron una silla de una incomodidad reglamentaria.
 
-> El lago, indiferente y exacto, devolvía la isla.
+> El depósito conservaba con avaricia el frío de 1953.
 
 Mal: *el viejo, oscuro y tenebroso edificio abandonado*.
 Bien: *el edificio, que nadie había tenido la cortesía de demoler*.
 
-La hipálage y el adjetivo moral se gastan rápido: unos pocos por capítulo, en los momentos quietos. Muchas veces el adjetivo mejor es el que mide (un color exacto, un tamaño, un estado: *cuarteado*, *gastado hasta el cemento*), y el detalle concreto hace el trabajo que haría el adjetivo inesperado.
+El adjetivo que mide (un color exacto, un estado: *cuarteado*) sigue siendo el de la acción y el del oficio. El inesperado va en los momentos quietos, en las ventanas (2.9) y en la primera mirada a un lugar o a una persona; nunca dos en la misma oración, y nunca el mismo molde dos veces en el capítulo. Dosis en 2.12.
 
 ### 2.2 Enumeración heterogénea
-Listas que mezclan lo trivial, lo íntimo y lo inquietante, en un orden que parece casual y no lo es. El último elemento es el que importa.
+Base: B1 (*un rostro, una palabra, una brújula, un aviso de cigarrillos*) y B3. Listas que mezclan lo trivial, lo íntimo, lo histórico y lo atroz, en un orden que parece casual y no lo es. El elemento que hiere va al final o cerca del final, y se dice con la misma voz que los otros.
 
 > En la caja había tres cartas sin abrir, un manual de señales de 1943, la fotografía de una mujer que nadie supo nombrar y una llave que no correspondía a ninguna puerta de la casa.
 
+La enumeración tiene el número de elementos que pide la cosa: cuatro, siete o doce, casi nunca tres (6.2, tríadas). Fuera de las visiones (2.8), al menos una por capítulo.
+
 ### 2.3 Precisión de inventario
-Fechas, nombres de oficinas, números de expediente, horas, medidas. La exactitud produce verosimilitud y, a veces, ironía: un documento oficial demasiado preciso es sospechoso.
+Base: B2 (*las nubes australes del amanecer del 30 de abril de 1882*). Fechas, nombres de oficinas, números de expediente, horas, medidas. La exactitud produce verosimilitud y, a veces, ironía: un documento oficial demasiado preciso es sospechoso.
 
 > El parte consigna la hora de la rendición con una exactitud que ningún otro parte de esa semana se tomó la molestia de tener.
 
-La precisión de inventario es un rasgo de la voz, no una licencia para volcar el dossier: ver 3.7.
+La precisión es un rasgo de la voz, no una licencia para volcar el dossier ni para enumerar sin jerarquía: un inventario elige (3.2, 3.7).
 
 Límite duro (ver `CLAUDE.md`): la precisión nunca convierte especulación en hecho. El narrador solo afirma lo que el dossier marca como HECHO o lo que es INVENCIÓN NUESTRA dentro de la ficción. Lo que es LEYENDA se atribuye a alguien: *según el FBI*, *dicen en Bariloche*, *Richter escribió*.
 
 ### 2.4 Cautela erudita y litote
-La duda elegante es de los documentos, de los epígrafes y del pensamiento del personaje de punto de vista en estilo indirecto libre. El narrador en tercera limitada no opina ni duda por su cuenta (sección 3.1), así que nunca dice *creo*. Herramientas: *acaso*, *quizá*, *no es imposible que*, *no sin*, *no ignoraba*.
+Base: B1 (*si bien pertenecía*, *no permití que me ablandaran*). La duda elegante es de los documentos, de los epígrafes, de las ventanas del narrador (2.9) y del pensamiento del personaje en estilo indirecto libre. Herramientas: *acaso*, *quizá*, *no es imposible que*, *no sin*, *no ignoraba*, *si bien*, la conjetura atribuida (*según Dörr*, *dicen que*).
 
 > No ignoraba que el informe mentía. Le faltaba saber a quién.
 
-> Pedro releyó el parte. Acaso el capitán había creído que destruir la bitácora bastaba.
+> Acaso el capitán creyó que quemar el cuaderno bastaba, error en el que la Armada iba a perseverar con una constancia digna de mejores causas. Firmó el acta de destrucción a las once y diez.
 
-Dosis, una sola para toda la guía: en la narración de un capítulo, **no más de cuatro marcas de cautela en total**, y nunca dos en la misma página. Cuentan también las de todos los días: *tal vez*, *quizás*, *parecía*, *casi*, *de algún modo*, *algo así como*. Si cada frase duda, el narrador parece inseguro y no erudito. `libro.py metricas` cuenta las marcas por capítulo.
+Dosis, una sola para toda la guía. Hay dos clases de cautela y se cuentan aparte:
+- **Erudita** (*acaso*, *quizá*, *no es imposible que*, *no sin*, la conjetura atribuida): de dos a cinco por capítulo en la narración, puestas donde el narrador sabe que no sabe.
+- **De todos los días** (*tal vez*, *parecía*, *casi*, *de algún modo*, *algo así como*): no más de cuatro por capítulo. Si cada frase duda, el narrador parece inseguro y no erudito.
+
+Nunca dos marcas de cautela en el mismo párrafo. El narrador nunca dice *creo*. `libro.py metricas` cuenta todas juntas (*acaso*, *quizá*, *tal vez*, *parecía*, *casi*, *creo*); el total de un capítulo no pasa de ocho.
 
 ### 2.5 Ironía seca
-Se dice lo terrible con calma. Se deja que el hecho juzgue. Nunca se subraya la ironía ni se le guiña el ojo al lector.
+Base: B1, donde un nazi se describe a sí mismo como severo y justo, y sus propias palabras lo condenan. Se dice lo terrible con calma y se deja que el hecho juzgue. Nunca se subraya la ironía ni se le guiña el ojo al lector.
 
 > La Comisión concluyó que no había existido fusión alguna. No dijo qué había existido.
 
-Esta es la herramienta principal para la nota de tono: los nazis, Richter y los funcionarios que encubren no se condenan con adjetivos; se los describe con exactitud y el lector juzga.
+> El informe elogia la disciplina de los operadores, que nadie había tenido ocasión de poner en duda.
+
+Es la herramienta principal de la nota de tono: los nazis, Richter y los funcionarios que encubren no se condenan con adjetivos; se los describe con exactitud, se los deja hablar con su vocabulario de oficina, y el lector juzga. La ironía también es del narrador frente a las instituciones de 2026 (la CNEA, la Armada, la prensa), y del humor argentino frente a lo solemne. Al menos dos por capítulo (2.12).
 
 ### 2.6 Lo metafísico tratado como un trámite
-El objeto graba, el tiempo se pierde, la memoria es un archivo. Esos temas se tratan con el tono de quien cataloga, no de quien se maravilla. El asombro lo pone el lector.
+Base: B2 (*cada reconstrucción había requerido un día entero*). El objeto graba, el tiempo se pierde, la memoria es un archivo. Esos temas se tratan con el tono de quien cataloga, cobra o archiva, no de quien se maravilla. El asombro lo pone el lector.
 
 > Las grabaciones no distinguían entre lo importante y lo demás. Conservaban con igual minucia una ejecución y el ruido de una cuchara contra un plato.
 
+> El objeto no hacía diferencias de rango: grabó al contraalmirante con la misma minucia que al chofer, y a los dos les cobró en horas.
+
+En todo capítulo donde aparece el objeto o el tiempo perdido, al menos una vez.
+
 ### 2.7 Sintaxis
-- Frases de largo variado. Predominio de la frase media y clara; cada tanto, una frase larga bien construida con subordinadas, seguida de una corta.
-- Puntuación clásica: punto, coma, punto y coma, dos puntos. Los dos puntos sirven para la consecuencia o la enumeración.
-- Nada de fragmentos sin verbo usados para efecto ("Silencio. Oscuridad. Nada."), salvo una vez por capítulo como mucho.
+Base: B1 y B2, con su período largo y su punto y coma, y S1, con su frase corta de apertura.
+- Frases de largo muy variado. En los momentos quietos, una frase larga bien construida (cuarenta palabras o más, con subordinadas y punto y coma, que ordena lo que se ve de lo general a lo que importa) seguida de una corta. En la acción, frases cortas y una acción por frase (3.3).
+- Puntuación clásica: punto, coma, punto y coma, dos puntos. Los dos puntos sirven para la consecuencia, la enumeración y la vuelta irónica.
+- La generalización a la manera de Borges (*no hay cosa en el mundo que no sea germen de un Infierno posible*) es bienvenida en las ventanas (2.9): dice algo del mundo, de una institución o de una época, nunca la moraleja de lo que siente el personaje, y va en medio del párrafo, no como su última oración (6.2, cierres).
+- Fragmentos sin verbo usados para efecto ("Silencio. Oscuridad. Nada."): una vez por capítulo como mucho (6.4).
+- Variar el molde: el capítulo no se apoya en una sola forma (*Hizo X, sin Y*; *Lo dijo Z, con W*; sujeto-verbo-objeto en todas). Si tres oraciones seguidas tienen la misma forma, una cambia.
+
+### 2.8 Las visiones del objeto: a la manera del Aleph
+Base: B3. Cuando el objeto le muestra a alguien lo que grabó (`biblia/sistema.md`: solo a los ausentes, y solo lo que grabó por los ojos de quien lo tocó), la visión se escribe como una **enumeración heterogénea larga**: el testigo lo anotó todo y lo devuelve todo junto, sin jerarquía aparente, y el lector siente el vértigo de la cantidad.
+
+- **Extensión.** Una visión mayor (una ausencia larga, el núcleo, una cadena), de 120 a 350 palabras, en una o dos oraciones largas con punto y coma. Una visión menor (una astilla, minutos), de 40 a 120 palabras; también enumera.
+- **Mezcla.** Lo vasto y lo ínfimo (una bahía entera y la costura de una manga), lo histórico y lo doméstico, lo atroz dicho con la misma voz que lo trivial; épocas y lugares que se tocan sin aviso.
+- **Concreción de Sanderson.** Cada elemento se puede ver o tocar: un objeto, un gesto, una cifra, un sonido que se siente en el cuerpo, un nombre escrito. Nada de *algo*, *figuras*, *sin ojos*, *una presencia*. Cada elemento es de alguien: el lector tiene que poder adivinar, a veces, por los ojos de quién se ve.
+- **La paradoja.** Una vez por visión mayor, un elemento que da vuelta la cuenta (en B3, *vi todos los espejos del planeta y ninguno me reflejó*): lo que el testigo no pudo grabar, o lo que grabó desde todos los ángulos menos uno.
+- **El final.** El elemento que hiere va último o penúltimo, y es lo que el personaje se lleva al volver.
+- **Las reglas mandan.** La lista solo contiene lo que alguien que tocó el objeto vio; las pistas que entran en una visión respetan la visibilidad de `biblia/revelaciones.md` en ese capítulo (O-19). Una visión no resuelve nada sola.
+- **Variar la forma.** La anáfora (*vio…, vio…, vio…*) es la marca del Aleph y se usa como mucho una vez por capítulo; otras visiones enumeran con *había*, con el punto y coma solo o en presente. Dos visiones del mismo capítulo no empiezan igual.
+- **Entrada y salida.** La visión entra en medio de un pedido con urgencia (3.4) y se corta en seco con el costo: el reloj, el cuerpo, la luz cambiada.
+
+> Vio una caleta con la marea bajando y las botas de seis hombres que no miraban el agua; vio el fondo de una taza de loza, con una guinda pintada; vio escarcha que crecía hacia adentro de un galpón; vio un pizarrón con una cuenta borrada a medias; vio un perro que ladraba sin sonido en un andén nevado; vio todas las manos que lo habían tocado y ninguna era la suya; vio, en una cocina que podía estar en Breslau o en cualquier parte, a una mujer que cortaba pan contra el pecho, y el cuchillo venía hacia ella.
+
+### 2.9 Las ventanas del narrador
+El narrador es tercera persona limitada (3.1), pero no es una cámara. En momentos elegidos abre una **ventana**: una frase, a veces dos, donde la voz sabe un poco más que el personaje sobre el mundo (no sobre la trama) y lo dice con la manera de Borges. Las ventanas son lo que hace que el libro suene a alguien.
+
+Una ventana puede ser:
+- **un adjetivo raro** o una hipálage (2.1) en la primera mirada a un lugar o a una persona;
+- **una ironía seca** (2.5) sobre una institución, un documento, una época;
+- **una cautela erudita** (2.4): *acaso*, *no es imposible que*, la conjetura atribuida;
+- **una generalización** que sale del caso hacia el mundo (2.7), en medio del párrafo;
+- **un dato de archivo** que el personaje no tiene pero el mundo sí: el año en que se fundó la oficina, cuántos otros firmaron ese mismo formulario, qué fue del edificio. Nunca un dato de la trama por venir, nunca lo que siente otro personaje, nunca una pista que `biblia/revelaciones.md` no habilite.
+
+> Pedro esperó en la antesala, debajo del retrato de un almirante que algún conscripto de los años sesenta había restaurado con más fervor que talento.
+
+> Lucía firmó, cosa que en la CNEA, como en toda institución que sobrevivió a sus fundadores, servía sobre todo para saber después a quién culpar, y le devolvió la birome al técnico.
+
+Reglas: **de tres a seis ventanas por capítulo**, al menos una en las primeras mil palabras (el lector aprende pronto que esa voz existe); nunca en medio de una acción (3.3); nunca dos en el mismo párrafo; nunca como última oración de una escena. Cada ventana se apoya en lo que el personaje está mirando en ese momento: la voz se asoma sobre su hombro, no se va a otra parte. La ventana sigue siendo del narrador aunque el personaje sea culto: Kreimer o Tomás pueden pensar con esa manera (2.11), y entonces no cuenta como ventana.
+
+### 2.10 Documentos y falsa erudición dentro del capítulo
+Base: «Tlön, Uqbar, Orbis Tertius» (referencias humanas, lista de Borges, 3): el documento que contamina la realidad, la nota al pie que sabe más que el texto, la enciclopedia que se contradice. Los epígrafes ya lo hacen (sección 5); los capítulos también.
+
+- **Al menos un documento por capítulo**, dentro de la escena: una ficha de catálogo, un parte, un informe, un remito, la entrada de un registro, una nota de un cuaderno, un rótulo con su historia, un correo institucional. Corto (de 30 a 250 palabras), con el formato de `biblia/hoja-de-estilo.md` (documentos insertos; rótulos y planillas) e intercalado con la reacción de quien lo lee (3.7).
+- **Pedantería de su género**: abreviaturas, referencias cruzadas (*véase*, *cf.*), una conjetura atribuida, una errata, una contradicción con otro documento, una remisión a algo que falta. La ironía está en lo que el documento consigna con exactitud y en lo que omite.
+- **Mueve la historia**: trae un dato que el lector usa, una pista o una fecha que contradice otra. Un documento que solo decora se corta.
+- **Límite duro.** Los documentos del libro son ficticios (INVENCIÓN NUESTRA) salvo los que el dossier marca como HECHO y cita. Nunca se le atribuye a una persona real, a un archivo real o a una obra real un texto que no escribió; la falsa erudición vive dentro de la ficción, y la nota del autor la separa.
+
+> **H-27.** Fragmento de roca volcánica con inclusión metálica, 41 g. Procedencia: isla Huemul, Laboratorio 2 (según rótulo; el rótulo es posterior a la caja). Figura en el inventario de 1953 como «piedra de sostén» y en el de 1978 como «muestra de referencia», sin que ningún documento intermedio explique el ascenso. Cf. H-26 (faltante).
+
+### 2.11 Personajes que piensan así
+La manera de Borges no es solo del narrador. Algunos personajes la tienen por su cuenta, y en su diálogo o en su punto de vista la voz sube sin que cuente como ventana:
+- **Kreimer**: culto, viejo, anecdótico; enseña con historias de físicos muertos y cita sin decir de quién. Su erudición es también su máscara.
+- **Olaciregui**: cita a los clásicos sin nombrarlos y habla de la Patria con la misma cortesía con que habla de un expediente. Su elegancia es la de la ironía de B1: lo condena lo que dice bien.
+- **Tomás**: lo metafísico como trámite le sale solo, con el vocabulario de un lanchero chilote (*al principio pensé que eran los relojes*). Es el personaje que más cerca está de B2.
+- **Dalldorf**, en sus asientos: hora, posición, viento y una frase personal cada vez más larga.
+
+### 2.12 Dosis mínimas por capítulo
+Cada capítulo cumple estos mínimos y no pasa estos máximos. Los cuenta el escritor antes de entregar y los revisan el editor editorial y el lector literario (6.4). La ficha puede bajar un mínimo con una razón escrita (un capítulo casi todo de acción cumple la mitad de los mínimos de Borges en las escenas que respiran); no puede saltearlo.
+
+| rasgo | mínimo | máximo | sección |
+|---|---|---|---|
+| adjetivo inesperado (hipálage, adjetivo moral, epíteto que valora) | 4 | 10 | 2.1 |
+| enumeración heterogénea, fuera de las visiones | 1 | 3 | 2.2 |
+| ironía seca | 2 | — | 2.5 |
+| lo metafísico como trámite (si aparece el objeto o el tiempo perdido) | 1 | — | 2.6 |
+| frase larga bien construida (40 palabras o más) en un momento quieto | 3 | — | 2.7 |
+| visión del objeto como enumeración (si hay visión) | todas | — | 2.8 |
+| ventanas del narrador | 3 | 6 | 2.9 |
+| documento dentro de la escena | 1 | — | 2.10 |
+| cautela erudita | 2 | 5 | 2.4 |
+| palabras cultas o de oficio distintas, ninguna repetida | 8 | — | 1.1 |
+| escena con un deseo contra un reloj (Sanderson) | 1 | — | 3.4 |
+| escena a temperatura alta (conflicto abierto o alguien que habla de más) | 1 | — | 3.8 |
+| respiro de humor, según la ficha y 3.5 | — | — | 3.5 |
+
+Los máximos importan tanto como los mínimos: un capítulo con veinte adjetivos inesperados es una parodia de Borges, no Borges.
 
 ---
 
-## 3. Registro claro: rasgos concretos
+## 3. Sanderson: rasgos concretos
 
-### 3.1 Punto de vista profundo
+### 3.1 Punto de vista y percepción
 - Tercera persona limitada, en pasado.
 - Un solo punto de vista por escena. El cambio de punto de vista exige corte de escena (línea en blanco con `* * *`).
 - Todo lo que se describe pasa por la cabeza del personaje: lo que nota, lo que sabe, lo que su oficio le hace ver. El narrador no sabe más que el personaje dentro de la escena: lo que el personaje no puede saber (lo que el otro siente o comió, lo que tiene a la espalda, lo que no se lee a esa distancia) no se afirma; se pone lo que ve. Y lo que sabe, el lector lo lee entero: si el personaje oye una palabra, la página la escribe, en lugar de rodearla para traducirla después.
+- La única excepción son las ventanas del narrador (2.9), que saben del mundo y nunca de la trama ni del otro.
 
 > «—*Hilfe*.» y, en el párrafo siguiente, «Tomás retrocedió un paso.»: la palabra está y nadie la traduce.
 
-La misma sala, dos personajes:
+**Cada punto de vista percibe distinto.** No basta con que cada uno note cosas de su oficio: cambia qué mira primero, con qué lo compara, cómo mide el tiempo, qué sintaxis tiene su cabeza y qué se le escapa. Si en una escena se tapa el nombre y no se sabe por los ojos de quién se mira, la escena se reescribe.
 
-> **Lucía:** Los frascos estaban rotulados a mano, con tinta que había virado al marrón. Alguien había usado plomo de baja calidad para el blindaje; lo delataban las manchas blancas de carbonato en las juntas.
+- **Lucía** (física): mira contra una línea de base. Lo primero que ve es lo que no cuadra con lo esperado, y lo nombra con unidades. Compara con instrumentos y con magnitudes, no con imágenes de poeta. Mide el tiempo con el cronómetro de su padre. Su cabeza es rápida, impaciente, irónica, con frases cortas que se alargan cuando algo la toca y se vuelven más técnicas cuanto más le duele. Lo que siente le llega como ruido en la medición: la mano que tiembla en el micrómetro, la cifra que relee tres veces. Tiene deseo (el concurso, saber si su padre tenía razón), miedo (ser él) y humor propio; los tres se ven en su indirecto libre.
+- **Pedro** (marino, oficial de inteligencia retirado): mira el espacio como una carta náutica y un puesto de guardia: rumbos, distancias, salidas, quién está a espaldas de quién. Lee los documentos por lo que no consta. Compara con el mar, con la Armada, con el puerto de su infancia gallega. Mide el tiempo en guardias y por el cuerpo enfermo (las pastillas, el frío que le prohibieron). Su cabeza tiene la ironía de la cámara de oficiales y la culpa ordenada como un parte. Cuando miente, piensa en datos de más.
+- **Tomás** (lanchero y carpintero de ribera, noventa años): mira el agua, la madera, el tiempo que va a hacer y la luz sobre la ladera. Compara con la lancha, con su padre, con el año de la ceniza. Mide el tiempo por la luz y por los relojes que corrige. Su cabeza trata de usted hasta a la gata, mezcla 1952 con hoy sin avisar, y vuelve trámite lo sobrenatural (2.11). Es lento y cortés, y tiene miedo.
+- **Javier** (1945, marinero voluntario de diecisiete años): mira como hijo de pescador: rompiente, nudos, velas, marea. No sabe los nombres de las estrellas ni de los alemanes. Obedece antes de pensar y piensa con la voz de su padre. Frases simples, concretas, un muchacho.
+- **Abigail** (epílogo, geofísica nama): mira por capas de traducción: piensa en inglés, oye a su abuela en afrikáans, guarda los nombres en nama. Mide con instrumentos y desconfía de lo que dice antes de decirlo.
 
-> **Pedro:** La puerta tenía cerradura de cuartel, de las que la Armada dejó de comprar en los ochenta. Había una sola salida y estaba a espaldas de quien se sentara en el escritorio. Mal lugar para recibir a nadie.
+**Tabla de tics exclusivos.** Un tic es de un solo personaje en todo el libro. En los demás está prohibido, en la narración y en el diálogo, salvo que la escena lo use como dato (un personaje que imita a otro a propósito). La frecuencia de cada tic en su dueño la fija 3.5 (una o dos veces por capítulo, donde haga algo).
+
+| tic | dueño | prohibido en |
+|---|---|---|
+| anotar la hora en el margen, cronometrar | Lucía | todos los demás (Rosa fecha sus entradas como documento, 2.10; no es un gesto suyo en página) |
+| medir el blanco, pedir una segunda medición | Lucía | todos los demás |
+| mirar la puerta, sentarse de cara a la salida, contar salidas | Pedro | todos los demás, Javier incluido (pedido al arquitecto, `decisiones.md` 2026-11-04) |
+| contar las pastillas | Pedro | todos los demás |
+| la guardia de las cuatro, mirar el puerto | Pedro | todos los demás |
+| datos de más al mentir | Pedro | todos los demás (los otros mienten de otra manera: Ismael se vuelve dulce, Tomás contesta con otra pregunta y tiene la gata en la falda) |
+| tomarle el pulso a alguien o tomarse el pulso | Nadia | todos los demás, Pedro incluido (pedido al arquitecto) |
+| corregir los relojes | Tomás | todos los demás |
+| la loza buena, la gata en la falda | Tomás | todos los demás |
+| contar con los dedos; la mano a una gorra que no tiene | Javier | todos los demás |
+| birome verde y "dijo"; el cuaderno de tapa azul | Rosa | todos los demás |
+| limpiarse los anteojos | Kreimer | todos los demás |
+| sacarse los guantes para dar la mano | Olaciregui | todos los demás (Ibarra y Caroline no se los sacan nunca) |
+| un teléfono boca abajo | Valeria | todos los demás |
+| contar gente con el dedo | Funes | todos los demás |
+| fotografiar con una regla al costado; "te estoy grabando" | Malena | todos los demás |
+| doblar un papel por sus dobleces, el bolsillo de adentro con cierre | nadie como tic: una vez por Parte, donde el papel importa | todos |
+| darse vuelta contra la pared | nadie como tic: una vez en el libro, donde cargue | todos |
+
+Lo que no es de nadie (contar objetos, anotar algo, mirar por la ventana) no se convierte en tic de todos: si en un capítulo tres personajes cuentan cosas, dos dejan de contar.
 
 ### 3.2 Descripción visual concreta
+Base: S1 (*Caía ceniza del cielo.*: el mundo raro dicho como un dato de clima, y en tres oraciones el lector sabe dónde está, quién manda y qué hora es).
 - Cada escena establece dónde estamos, cuándo y quién está presente **antes de que el lector se pierda**: a veces en la primera línea, a veces después de un diálogo o de una acción que ya está en marcha. Si todas las escenas abren con lugar, hora y personaje, el molde se nota.
 - Descripción por detalles específicos, no por categorías: no *muebles viejos* sino *una cómoda con un cajón que había que levantar para abrir*. El gesto, el detalle, la medida y la comparación salen de este personaje o de esta escena, no del repertorio de cualquier novela: la física mide en centímetros y micrones, no *del tamaño de una uña*; en el momento del prodigio o del cuerpo, nada de símil de diccionario (*lisa como un vidrio*, *el frío como un golpe*); el gesto de manual del que gana tiempo (limpiar los anteojos mirando la lluvia) se corta con un acto de la escena. En las transiciones (llegar, irse, manejar), un detalle que solo tiene ese lugar y no el clima de cualquier libro: ni la lluvia de fondo en cada escena, ni la ruta de noche como *túnel*, ni la fórmula del pueblo chico, ni el uniforme del agente del género. Así, de la Mitre queda «una casa de fotocopias al lado de una casa de cambio».
+- **Jerarquía.** Una descripción elige: lo primero que vería este personaje, lo que importa para la escena y uno que no encaja. Un lugar descrito con diez objetos de igual peso es inventario, no mirada (el lobby de cap-07, la oficina de Rosa contada dos veces igual).
 - Pocos sentidos por vez: uno o dos detalles sensoriales bien elegidos superan a cinco.
 - Luz, temperatura y sonido según el dossier: el invierno de Bariloche, el viento de Mar del Plata, la sequedad de Capilla del Monte.
 
@@ -133,40 +253,85 @@ La misma sala, dos personajes:
 - El lector siempre sabe dónde está cada personaje y qué tiene en las manos.
 - Una acción importante por frase. Causa antes que efecto.
 - Las consecuencias físicas duran: el cansancio, el frío, una herida, el tiempo perdido.
-- Durante la acción el registro culto se retira casi por completo. Vuelve cuando la escena respira.
+- Durante la acción la manera de Borges se retira casi por completo: ni ventanas ni adjetivos raros. Vuelve cuando la escena respira.
 
 > Lucía apoyó la palma sobre el fragmento. Estaba tibio, más tibio que su mano. Pensó en la cifra del espectrómetro, solo en eso, y la mesa dejó de vibrar. Afuera ya no había sol. El reloj de la pared marcaba las seis y diez; cuando entró eran las tres.
 
-### 3.4 El sistema se muestra, no se explica
-- Las reglas del objeto se aprenden en escena: un personaje prueba, falla, mide, prueba de nuevo.
+### 3.4 El sistema se aprende con urgencia
+Base: S2 (la regla en el cuerpo: tragar, quemar, los sentidos que se abren, con un dato del mundo que cambia) y S3 (la regla probada a tientas, contra alguien, *agotando con desesperación sus últimas reservas*). En Sanderson nadie aprende una regla mirando: la aprende porque necesita algo ya y la regla es lo único que tiene.
+
+- **Deseo y reloj.** Cada uso del objeto, y cada escena donde se aprende una regla, tiene un personaje que quiere algo concreto en ese momento (que algo no se caiga, que el otro no se vaya, que el número no se mueva antes de que llegue alguien) y algo que lo apura: una hora límite, alguien que se acerca, algo que cae, un plazo que el lector ya conoce.
+- **La regla en el cuerpo.** Lo que el objeto hace se ve y se siente: la temperatura, lo que se quieta alrededor, lo que el personaje deja de oír. Clara como un procedimiento, aunque el personaje no la entienda.
+- **Probar, fallar, volver a probar**, y que cada intento cueste más que el anterior.
+- **El costo en la página**: la hora en el reloj, la luz distinta, una conversación que el personaje no recuerda, alguien que ya no está.
+- **La consecuencia cambia el plan.** Después de usar el objeto, el personaje no puede hacer lo que iba a hacer.
 - Nadie da clases sobre el objeto. Si hace falta explicación, sale de un personaje que tiene motivos para darla y un interlocutor que tiene motivos para no creerla.
-- Cada uso del objeto muestra el costo en la página: la hora en el reloj, la luz distinta, una conversación que el personaje no recuerda.
 - El objeto nunca resuelve un problema con una regla que el lector no haya visto antes (Primera Ley; ver `biblia/layout.md`).
+- **Procedimiento con presión.** Un bloque de procedimiento técnico (cortar una muestra, redactar un informe, esperar en un hall) no pasa de unas 300 palabras sin una presión que lo empuje: alguien que va a llegar, un plazo, un error que se puede cometer. Si no la tiene, se lo reduce a lo que deja la pista.
+
+> El portón del depósito había empezado a cerrarse y Kreimer llegaba en cuatro minutos. Lucía apretó la astilla dentro del bolsillo y quiso que el portón se quedara donde estaba. Se quedó, a un palmo del riel, con el motor zumbando en vano y la tela entibiándose contra la palma. Pasó de costado, raspándose el hombro con la chapa. Cuando soltó, el reloj del pasillo marcaba las once y cuarenta, y Kreimer ya estaba ahí, con las facturas.
 
 ### 3.5 Estructura de escena y capítulo
 - Cada escena tiene un objetivo del personaje, un obstáculo y un resultado que cambia algo. El resultado más común es *sí, pero…* o *no, y además…*; un *sí* limpio, como mucho uno por capítulo.
-- Cada capítulo hace al menos una promesa o paga una. Cierra con lo que pide la ficha: un peligro, una pregunta, una decisión, una imagen, un dato o una consecuencia sin gancho. No todos los capítulos terminan en una frase corta dramática; el tipo de cierre y el de apertura varían de un capítulo al siguiente (la ficha los fija).
-- Antes de cerrar el capítulo se leen juntos los finales de las escenas y de los tramos dentro de cada escena. Si todos rematan igual (la réplica que se queda con la última palabra, el gesto mudo, la imagen quieta, la negación), al menos uno pasa a un acto en seco o a un trámite, y la cadencia de un cierre no se repite en el siguiente. El cierre del capítulo se lee contra el del anterior: si aquel guardó algo en un bolsillo o terminó en una mirada, este cierra en otra cosa. Cuando el capítulo tiene gancho, el gancho es la última línea: lo que el personaje guarda, ata o cierra va antes o en la apertura del capítulo siguiente (cap-01 termina en la cifra y en «Lucía no la apagó.», y nada después).
+- Cada capítulo hace al menos una promesa o paga una, y deja al lector sabiendo algo que no sabía: si el lector ya lo vio (en el prólogo, en otro punto de vista), el capítulo no lo redescubre; avanza más allá (O-13).
+- **Cierres**: ver 3.9.
 - Las aperturas de capítulo orientan pronto al lector, pero no siempre igual: en acción, en diálogo, en un documento, en una imagen quieta, en un salto de tiempo o continuando la escena anterior.
 - Alternancia de puntos de vista entre capítulos para sostener la tensión entre hilos.
-- Humor y calidez: la ficha dice dónde va el respiro. No todos los capítulos lo necesitan, pero ninguna Parte pasa dos capítulos seguidos sin uno. El humor es seco y nace del personaje (la manía, la réplica, la terquedad), nunca del narrador que guiña el ojo; una réplica con gracia no es una "frase de efecto" y no se corta como tal.
-- Las manías de los personajes (el cronómetro de Lucía, los relojes de Tomás) aparecen cuando hacen algo en la escena, no como etiqueta en cada capítulo: una vez por capítulo, como mucho, salvo que la escena gire en torno a ella. Lo mismo con los demás rasgos de la ficha (la muletilla, el apodo, el objeto): uno o dos por capítulo, contados juntos antes de cerrar; si están todos, el lector ve la ficha. Ninguna escena se arma para que el rasgo salga, nadie entra a darle el pie, y el mejor uso es el que cambia de función: «—A ver —dijo, en voz alta, y se calló.», la muletilla con que Lucía frena a los otros, usada para frenarse ella. Si la manía ya hizo una mentira en un capítulo vecino, la siguiente es más corta o hace otra cosa. La hora anotada, la manía que es columna del libro, pesa cuando una sola hora decide algo («15.20 Gastón», la única con un nombre al lado): una por capítulo que cambie algo; las demás entran dentro de la acción y en las manos del personaje, no como arranque de cada párrafo ni como remate de cada escena.
+- Humor y calidez: la ficha dice dónde va el respiro. No todos los capítulos lo necesitan, pero ninguna Parte pasa dos capítulos seguidos sin uno. El humor nace del personaje (la manía, la réplica, la terquedad, la tontería dicha en serio) y de la ironía del narrador frente a las instituciones (2.5, 2.9); nunca le guiña el ojo al lector. Una réplica con gracia no es una "frase de efecto" y no se corta como tal.
+- Las manías de los personajes (tabla de 3.1) aparecen cuando hacen algo en la escena, no como etiqueta en cada capítulo: una vez por capítulo, como mucho, salvo que la escena gire en torno a ella. Lo mismo con los demás rasgos de la ficha (la muletilla, el apodo, el objeto): uno o dos por capítulo, contados juntos antes de cerrar; si están todos, el lector ve la ficha. Ninguna escena se arma para que el rasgo salga, nadie entra a darle el pie, y el mejor uso es el que cambia de función: «—A ver —dijo, en voz alta, y se calló.», la muletilla con que Lucía frena a los otros, usada para frenarse ella. La hora anotada es de Lucía y pesa cuando una sola hora decide algo («15.20 Gastón», la única con un nombre al lado): una por capítulo que cambie algo.
 
 ### 3.6 Cómo se muestra la emoción
-Prohibir nombrar la emoción (6.2) no alcanza: hay que saber qué hacer en su lugar. El cuerpo en piloto automático (el corazón que late, el nudo en el estómago) tampoco sirve. Lo que funciona:
-- **La acción desplazada**: el personaje hace otra cosa con una atención excesiva (ordena papeles, limpia un instrumento que está limpio).
-- **La percepción alterada**: lo que nota cambia; un detalle trivial se vuelve enorme, o deja de oír lo que le dicen.
+En la narración, la emoción no se nombra (6.2); en el diálogo, alguien puede decir *tengo miedo* o gritar, si la escena lo empuja. Lo que funciona en la narración:
+- **La acción desplazada**: el personaje hace otra cosa con una atención excesiva.
+- **La percepción alterada**: lo que nota cambia; un detalle trivial se vuelve enorme, o deja de oír lo que le dicen. Para Lucía, el ruido en la medición (3.1).
+- **El estallido**: el personaje hace algo desproporcionado (cortar el teléfono, tirar la carpeta, reírse fuera de lugar) y la escena no lo explica.
 - **La omisión**: lo que no se dice ni se mira; la narración esquiva justo lo que importa.
 - **El ritmo**: las oraciones se acortan, o se alargan en una sola frase sin aire.
 - **El objeto cargado**: algo que una escena anterior cargó de sentido vuelve, y el lector siente lo que el personaje no dice.
+- **El indirecto libre**: el deseo y el miedo del personaje dichos con sus palabras y su ironía, sin el nombre de la emoción (*Si la cifra era cierta, el concurso se lo iba a ganar otro, y su padre, desde donde estuviera, iba a tener razón*).
 
-Cada escena de carga de la ficha (campo **Emoción**) usa alguno de estos medios, y el lector tiene que poder decir qué sintió el personaje sin que el texto lo nombre.
+Cada escena de carga de la ficha (campo **Emoción**) usa alguno de estos medios, y el lector tiene que poder decir qué sintió el personaje sin que el texto lo nombre. La emoción también vive en los personajes de 2026: no se concentra en los viejos.
 
 ### 3.7 Exposición e investigación
 - El dossier es para no equivocarse, no para usarlo entero. Una escena usa dos o tres detalles del dossier, los que el personaje de punto de vista notaría. Los datos NECESARIOS de la ficha entran; la TEXTURA, uno o dos por capítulo.
 - Ningún párrafo de exposición de más de unas 120 palabras sin una acción, un conflicto o una reacción que lo corte.
-- Los documentos dentro del capítulo se dan en fragmentos, intercalados con la reacción de quien los lee.
+- Los documentos dentro del capítulo (2.10) se dan en fragmentos, intercalados con la reacción de quien los lee.
+- **Sin recapitulaciones.** Nadie repasa en un párrafo las pruebas que el lector ya tiene, ni el razonamiento que la escena ya hizo, ni el texto de un documento que el lector ya leyó entero. Si el personaje llega a una conclusión, se ve la conclusión y el acto que provoca; el lector hace la cuenta.
 - Un personaje que vuelve después de varios capítulos se reactiva con un rasgo o un acto en escena, nunca con un párrafo de resumen ni con un diálogo entre dos que ya lo conocen.
+
+### 3.8 Temperatura variable
+El libro no puede tener una sola temperatura. La calma controlada en todas las escenas (nadie levanta la voz, nadie dice una tontería, todos hacen las cosas *sin apuro* y *de a uno*) es la marca de máquina más fácil de oler en esta Parte Uno.
+
+- **Al menos una escena por capítulo a temperatura alta**: conflicto abierto (alguien levanta la voz, insulta, se va, rompe algo, dice algo de lo que se arrepiente), o alguien que **habla de más** por algo distinto de mentir: nervios, soledad, entusiasmo, vino, miedo. Gastón conspirativo, Susana que termina las frases de los demás, Iriarte con su puntero láser, Malena que no deja contestar.
+- **Gente que se equivoca en voz alta**: alguien dice una tontería, una frase torpe, una broma que no sale. No todos los parlamentos son precisos.
+- **Diálogo que se pisa**: interrupciones (la raya que corta: *—Pero si yo…*), preguntas sin respuesta, respuestas a otra pregunta, dos personajes que hablan de cosas distintas a la vez.
+- **Contraste de temperatura dentro del capítulo**: una escena alta al lado de una quieta; nunca tres escenas seguidas en el mismo registro emocional.
+- **Las muletillas de la calma** (*sin apuro*, *de a uno*, *sin tironear*, *sin levantar la voz*, *despacio*, *lo dejó ahí*) son un recurso, no el clima: cada una, una vez por capítulo como mucho (6.4).
+
+> —No me digas querida. —Lucía tiró la carpeta sobre el escritorio y se le abrió en el piso, las hojas para todos lados—. Veinticinco años diciéndome querida y ahora me decís que lo mande a otro laboratorio, como si yo no supiera…
+>
+> —Lucía.
+>
+> —…como si yo no supiera medir.
+
+### 3.9 Tipos de cierre
+El cierre de cada capítulo es de uno de estos tipos, y la ficha dice cuál:
+1. **En mitad de una acción**: algo empezó y no terminó (la puerta que se abre, el auto que frena, la mano que ya tocó).
+2. **Una línea de diálogo**: la última palabra la tiene un personaje, y cambia algo.
+3. **Una decisión**: el personaje elige, y el lector sabe que va a costar.
+4. **Un peligro**: alguien o algo llega, falla, se rompe.
+5. **Un dato nuevo**: una revelación, una cifra, un nombre que el lector no tenía.
+6. **Una pregunta abierta**: el capítulo deja una pregunta precisa (O-17).
+7. **Un documento**: el capítulo termina en lo que dice un papel.
+8. **Una imagen**: algo que se ve y queda; nunca la postal del paisaje (el lago, el cielo, el silencio).
+9. **Una consecuencia sin gancho**: la escena baja, el lector respira.
+
+Reglas:
+- **Dos capítulos seguidos** en el orden de lectura (`escaleta/orden.md`) **no cierran con el mismo tipo**, ni con la misma cadencia (la frase corta seguida de silencio, la negación).
+- **El cierre en guardar un objeto, dejarlo en algún lado o anotar una cifra o una hora va a lo sumo una vez por Parte**, contando todos los capítulos de la Parte. Lo mismo con el cierre en una mirada.
+- Cuando el capítulo tiene gancho, el gancho es la última línea: lo que el personaje guarda, ata o cierra va antes o en la apertura del capítulo siguiente.
+- **Finales de escena.** Antes de cerrar el capítulo se leen juntos los finales de las escenas y de los tramos dentro de cada escena. Si todos rematan igual (la réplica que se queda con la última palabra, el gesto mudo, la imagen quieta, la negación), al menos uno pasa a otro tipo de esta lista. No más de dos escenas de un capítulo cierran con el mismo tipo.
+- La negación de un acto como remate (*Lucía no lo dijo.*) va una vez por capítulo como mucho, y es la que calla algo que el lector sabe y otro personaje no.
 
 ---
 
@@ -182,45 +347,48 @@ Cada escena de carga de la ficha (campo **Emoción**) usa alguno de estos medios
 
 ## 5. Epígrafes y documentos
 
-- Los documentos (memos, notas, bitácoras, registros) usan el registro culto llevado al extremo propio de cada tipo de documento: burocracia exacta, jerga técnica de época, abreviaturas navales.
+- Los documentos (memos, notas, bitácoras, registros, catálogos) usan la manera de Borges llevada al extremo propio de cada tipo de documento: burocracia exacta, jerga técnica de época, abreviaturas navales, referencias cruzadas, la falsa erudición de 2.10.
 - Cada uno se lee solo y además suma a la segunda trama.
 - Las tachaduras se indican como [TACHADO]; los fragmentos ilegibles, como [ILEGIBLE].
-- Los registros del objeto (Parte Cinco) no imitan una voz humana: enumeran, fechan y describen sin adjetivos morales. Su neutralidad es lo que juzga.
+- Los registros del objeto (Parte Cinco) no imitan una voz humana: enumeran, fechan y describen sin adjetivos morales, a la manera de 2.8 sin el *vio*. Su neutralidad es lo que juzga.
+- El límite duro de 2.10 vale para todos: lo inventado nunca se presenta como documento real.
 
 ---
 
-## 6. Prohibiciones (marcas de texto generado)
+## 6. Lo que se corrige
 
-El libro es para lectores humanos. Lo de 6.1 a 6.3 se corrige siempre; lo de 6.0 está bien y no se toca. Esta sección se lee al final, justo antes de escribir o corregir.
+Esta sección es corta a propósito: una guía hecha de prohibiciones produce prosa chata, y eso fue lo que pasó en la Parte Uno. Lo de 6.1 a 6.3 se corrige siempre; lo de 6.0 está bien y no se toca; las cuentas están en 6.4; lo de 6.6 se usa con moderación. Se lee al final, justo antes de escribir o corregir, y después de las secciones 2 y 3.
 
 ### 6.0 Lo que está bien
-Una guía hecha solo de prohibiciones produce prosa sin cuerpo. Esto se usa sin culpa, con moderación:
+Esto se usa sin culpa, y ningún corrector lo "arregla":
 - *dijo* y *preguntó* como verbos de habla por defecto; muchas veces, ninguno.
-- Un gesto que hace algo en la escena: que revela, que interrumpe, que cambia lo que el otro va a decir. Asentir, encogerse de hombros o mirar por la ventana están bien cuando hacen eso; lo que se evita es el gesto de relleno entre parlamentos.
-- La oración simple y declarativa. Una página de frases llanas bien elegidas no necesita adorno.
-- Los nexos comunes, una vez: *en ese momento*, *y entonces*, *después de todo*, *a pesar de todo*, *por primera vez en mucho tiempo*. Uno por capítulo es español normal; tres son un tic (aviso, no prohibición).
+- Un gesto que hace algo en la escena: que revela, que interrumpe, que cambia lo que el otro va a decir.
+- La oración simple y declarativa, y la frase larga con punto y coma.
+- El adjetivo inesperado, la enumeración larga, la ventana del narrador, la ironía, la cautela erudita, dentro de sus dosis (2.12).
+- El grito, el insulto, la interrupción y la tontería en el diálogo (3.8). El signo de exclamación en el diálogo.
+- Los nexos comunes, una vez: *en ese momento*, *y entonces*, *después de todo*, *a pesar de todo*, *por primera vez en mucho tiempo*.
 - La repetición deliberada de una palabra cuando el sinónimo sería más torpe.
+- El lunfardo bien puesto y la mala palabra en boca de quien la diría.
 
 ### 6.1 Puntuación
-- **Raya (—) solo para el diálogo**, según la norma tipográfica española; fuera del diálogo, prohibida: nada de incisos ni aposiciones con raya en la narración. Para incisos: comas, paréntesis (con moderación) o una frase aparte.
+- **Raya (—) solo para el diálogo**, según la norma tipográfica española; en la narración, los incisos van con comas, paréntesis (con moderación) o en una frase aparte.
   > —Esto lo soldó alguien con apuro —dijo Lucía—. Mirá las juntas.
-- **Punto y coma y dos puntos** sí. **Puntos suspensivos**: casi nunca en narración, y siempre el carácter …, nunca tres puntos.
-- **Comillas**: latinas « » en primer nivel, inglesas “ ” dentro de ellas. Nunca comillas rectas. Títulos de libros, diarios y barcos en cursiva; palabras extranjeras no adaptadas (alemán, inglés) en cursiva.
+- **Puntos suspensivos**: casi nunca en la narración, y siempre el carácter …, nunca tres puntos.
+- **Comillas**: latinas « » en primer nivel, inglesas “ ” dentro de ellas. Nunca comillas rectas. Títulos de libros, diarios y barcos en cursiva; palabras extranjeras no adaptadas en cursiva.
 - Nada de signos de exclamación en la narración.
 
 ### 6.2 Construcciones
-En boca de un personaje, el contraste negado y las otras construcciones de esta lista se toleran de vez en cuando, porque la gente habla así; en la narración, nunca.
+En boca de un personaje, estas construcciones se toleran de vez en cuando, porque la gente habla así; en la narración, se corrigen.
 
-- **Contraste negado y frases armadas para el oído** ("No es X, es Y"; "No se trataba de X, sino de Y"; "Más que X, era Y"; "No X. Y."; la simetría de dos miembros, *Había pedido de día, y era de día*; la antítesis de fórmula, *se oía y no se veía*; la hendida que retiene el dato para soltarlo al final, *Lo que salió fue iridio*): prohibidos como cierre de párrafo y como recurso para hacer un punto. Se dice el hecho, la cifra o el acto, de una vez. Prueba: si la oración tiene dos mitades que se miran, o un *lo que* que demora el sujeto, se queda la mitad que trae el dato.
+- **Contraste negado y frases armadas para el oído** ("No es X, es Y"; "No se trataba de X, sino de Y"; "No X. Y."; la hendida que retiene el dato para soltarlo al final, *Lo que salió fue iridio*): se dice el hecho, la cifra o el acto, de una vez. La litote de 2.4 (*no ignoraba*) no es contraste negado.
   - Mal: *No era miedo lo que sentía. Era algo más antiguo.*
   - Bien: *Le temblaban las manos y no quiso mirarlas.*
-- **Tríadas automáticas**: tres adjetivos, tres sustantivos, tres negaciones, tres *ni* o tres frases paralelas como reflejo (tres *Miró* seguidos). Una enumeración tiene el número de elementos que pide la cosa: dos, cuatro o uno que mida valen tanto como tres. Ante una tríada, se queda el elemento que hace el trabajo: «la aguja de velero y el carretel de hilo encerado», dos, porque eran dos.
-- **Cierres de párrafo y de escena: terminar en el hecho.** Se borran la frase sentenciosa que resume la moraleja o el sentimiento, el paraprosdokian (la frase que termina con un giro inesperado para causar efecto) y la oración que interpreta lo que la escena ya mostró. Prueba: tapar la última oración; si se entiende igual, se va. Lo mismo con la cola que mide o justifica un gesto (*un rato más largo de lo que hacía falta*, *porque nadie la miraba*). Si la escena muestra una discrepancia, las dos cifras van en la página y la resta la hace el lector. Una pista que vuelve (una frase del prólogo en boca de Javier, un objeto sembrado) se muestra y nada más: sin *como había quedado*, sin *como en 1945*, sin el nombre que la ata a un sospechoso; si el personaje no hace la cuenta, el narrador tampoco. Cuando el personaje espera y mira, el párrafo termina en lo que mira. La negación de un acto como remate (*Lucía no lo dijo.*) va una o dos veces por capítulo, la que calla algo que el lector sabe y otro personaje no, nunca dos con el mismo molde y nunca con la cola en *tampoco* (*A Malena tampoco.*); la cola en *sin* (*sin mirar*, *sin frenar*) se deja donde lo que no pasa es el dato, y las demás oraciones terminan en lo que la mano sí hace. Una réplica con gracia no es frase de efecto (3.5).
-  - Bien: «A las nueve y media sonó el teléfono.» y, cortada la llamada, «El pedido lo había firmado a las diez y cuarto.»: con las dos horas, la cuenta la hace el lector.
-- **Párrafos de una sola línea y fragmentos sin verbo para dramatismo**: uno por escena, elegido, el que marca el giro («Javier se dio vuelta.»); los demás se pegan al párrafo vecino como última oración. Los fragmentos sin verbo, además, una vez por capítulo como mucho (2.7).
-- **Preguntas retóricas del narrador**: prohibidas. Los personajes pueden preguntarse cosas en estilo indirecto libre, con mesura.
-- **Nombrar la emoción** en lugar de mostrarla: *sintió miedo*, *una oleada de tristeza la invadió*. Se muestra por el cuerpo, la acción o el pensamiento (3.6).
-- **Gestos de relleno entre parlamentos**: asentir, suspirar, tragar saliva, soltar el aire, encogerse de hombros, sonreír o reírse como reacción, tocarse algo para comprobar que sigue ahí. Entre dos parlamentos, si hace falta algo, que sea un acto con lo que el personaje tiene en las manos; si no hay acto, nada: el parlamento siguiente alcanza. «—El lunes es pronto. —Kreimer partió la medialuna en dos y le ofreció la mitad, que no agarró—.» Los gestos de manual del modelo (*ladeó la cabeza*, *apretó la mandíbula*, *dejó escapar una risa*, *sus labios se curvaron*, *se le cortó la respiración*, *su mente corría*, *una pequeña sonrisa*, *arqueó una ceja*, *entrecerró los ojos*), uno en todo el capítulo como mucho, y solo si no hay otro mejor. Si el gesto hace algo en la escena, ver 6.0.
+- **Tríadas automáticas**: tres adjetivos, tres sustantivos, tres negaciones o tres frases paralelas como reflejo. Una enumeración tiene el número de elementos que pide la cosa (2.2).
+- **Cierres de párrafo y de escena: terminar en el hecho.** Se borran la frase sentenciosa que resume la moraleja o el sentimiento, el paraprosdokian (la frase que termina con un giro inesperado para causar efecto) y la oración que interpreta lo que la escena ya mostró. Prueba: tapar la última oración; si se entiende igual y no aporta un hecho, se va. Una pista que vuelve se muestra y nada más, sin *como había quedado* ni el nombre que la ata a un sospechoso. La generalización de una ventana (2.9) va en medio del párrafo, nunca al final. Una réplica con gracia no es frase de efecto (3.5).
+- **Nombrar la emoción** en la narración en lugar de mostrarla: *sintió miedo*, *una oleada de tristeza la invadió* (3.6).
+- **Gestos de manual del modelo** (*ladeó la cabeza*, *apretó la mandíbula*, *dejó escapar una risa*, *sus labios se curvaron*, *se le cortó la respiración*, *su mente corría*, *una pequeña sonrisa*, *arqueó una ceja*, *entrecerró los ojos*, *tragó saliva*, *soltó el aire*): uno en todo el capítulo como mucho. Entre dos parlamentos, si hace falta algo, que sea un acto con lo que el personaje tiene en las manos; si no hay acto, nada. «—El lunes es pronto. —Kreimer partió la medialuna en dos y le ofreció la mitad, que no agarró—.»
+- **Preguntas retóricas del narrador**. Los personajes pueden preguntarse cosas en estilo indirecto libre.
+- **Marcas de segundo orden** (las que la evaluación de la Parte Uno encontró, y que un editor entrenado huele): la temperatura uniforme (3.8); la planificación visible, cuando cada siembra vuelve simétrica y a horario, como tachando una lista (una siembra puede volver torcida, tarde o en otra boca); la recapitulación para el lector (3.7); el detalle sin jerarquía (3.2); la sintaxis pareja (2.7); todos los personajes percibiendo igual (3.1).
 
 ### 6.3 Frases y palabras vetadas
 Se buscan y se reemplazan siempre:
@@ -235,15 +403,51 @@ Se buscan y se reemplazan siempre:
 - Metáforas de luz contra sombra para el bien y el mal.
 - Las vecinas de estas frases también cuentan: *una combinación de*, *aquello no tenía forma de miedo*, *dejó escapar el aire*. Cambiar la palabra no cambia el tic.
 
-Los símiles (*como si*, *como un*, *como una*) no están prohibidos, pero se gastan: `libro.py metricas` los cuenta por capítulo, y un capítulo muy por encima del promedio del libro se revisa. La comparación de molde (*como quien…*, *como se* + verbo, *con la cara (la lentitud, la honestidad) de quien…*, *la cara de alguien que…*) es la que antes se vuelve tic: una por capítulo, la mejor, y las demás se cambian por lo que hacen el cuerpo o el objeto; el símil nunca cierra un párrafo.
+### 6.4 Cuentas
+Lo que se cuenta antes de cerrar un capítulo. Los mínimos de la voz están en 2.12; acá van los máximos de lo que se gasta.
 
-### 6.4 Verificación
-El `corrector` en modo mecánico (modelo barato) recorre cada borrador: corrige la tipografía (rayas, diálogo, comillas, signos, espacios, separadores, nombres) y lista lo demás de esta sección (frases vetadas, contrastes, calcos, gestos, doblaje, voseo mezclado), distinguiendo uso literal de muletilla y narración de diálogo. `libro.py metricas` y `libro.py repeticiones` miden lo que se puede contar (largo de oraciones y párrafos, símiles, marcas de cautela, palabras de 1.2, ecos entre capítulos); sus alertas orientan a los editores y nunca bloquean. Ningún capítulo se cierra con ítems CORREGIR sin atender, salvo que quede `cerrado-con-pendientes` y anotado en `informes/pendientes.md`.
+| qué | máximo por capítulo |
+|---|---|
+| comparación de molde (*como quien…*, *como se* + verbo, *con la cara de quien…*) | 1, y ningún símil cierra un párrafo |
+| símiles (*como si*, *como un*, *como una*) | `libro.py metricas`: muy por encima del promedio del libro, se revisa |
+| marcas de cautela | 2.4 (erudita 2 a 5; de todos los días 4; total 8) |
+| cada palabra de 1.2 | 1 (y 8 en el libro) |
+| fragmentos sin verbo para efecto | 1 |
+| párrafos de una sola línea para dramatismo | 1 por escena, el que marca el giro; los demás se pegan al vecino |
+| gestos de manual (6.2) | 1 |
+| cada nexo común de 6.0 | 1 (tres son un tic: aviso, no prohibición) |
+| eco de diálogo (réplica que repite la del otro) | 1 (1.3) |
+| cada muletilla de calma (*sin apuro*, *de a uno*, *sin tironear*, *sin levantar la voz*, *despacio*, *lo dejó ahí*) | 1 (3.8) |
+| negación de un acto como remate | 1 (3.9) |
+| colas en *sin* (*sin mirar*, *sin frenar*) al final de oración | 3, y solo donde lo que no pasa es el dato |
+| cada manía o rasgo de la ficha | 1 o 2, contados juntos (3.5) |
+| ventanas del narrador, adjetivos inesperados, enumeraciones | 2.12 |
+
+| qué | máximo por Parte |
+|---|---|
+| cierre de capítulo en guardar un objeto o anotar una cifra o una hora | 1 (3.9) |
+| cierre de capítulo en una mirada | 1 (3.9) |
+| un mismo gesto firma (el papel por sus dobleces, el bolsillo de adentro, el pañuelo atado) | 1 (O-10) |
+
+**Verificación.** El `corrector` en modo mecánico recorre cada borrador: corrige la tipografía (rayas, diálogo, comillas, signos, espacios, separadores, nombres) y lista lo de 6.1 a 6.3 y los máximos de esta tabla, distinguiendo uso literal de muletilla y narración de diálogo. El editor editorial y el lector literario cuentan los mínimos de 2.12 y los tics de la tabla de 3.1, y un capítulo por debajo de un mínimo de la voz es una marca tan seria como uno con una frase vetada. `libro.py metricas` y `libro.py repeticiones` miden lo que se puede contar (largo de oraciones y párrafos, símiles, marcas de cautela, palabras de 1.2, ecos entre capítulos); sus alertas orientan y nunca bloquean. Ningún capítulo se cierra con ítems CORREGIR sin atender, salvo que quede `cerrado-con-pendientes` y anotado en `informes/pendientes.md`.
 
 ### 6.5 Prueba final de cada capítulo
 Antes de dar por terminado un capítulo, el editor y el lector crítico se preguntan:
-1. ¿Alguna frase suena a resumen, a moraleja o a contratapa, algún párrafo explica lo que la escena ya mostró o vuelca datos que la escena no necesita? Se corta. La imagen fuerte y el razonamiento van una sola vez, en el lugar y por el canal donde rinden: si lo va a decir un personaje, el narrador no lo adelanta ni lo explica después; si ya lo dijo el narrador (o un cuaderno, un cartel, un documento de la escena), el personaje no lo repite; si un acto ya es el razonamiento, nadie lo anuncia ni lo vuelve a contar («se las secó en el pantalón y se las volvió a lavar»: el segundo lavado dice lo que teme). Si una frase anticipa con las mismas palabras la imagen de un momento mayor, la primera se baja a un dato llano. Un motivo se muestra una vez, se recuerda una vez y se paga: la tercera es subrayado. El plan del personaje se cuenta una vez, y cuando se rompe alcanza con nombrarlo.
-2. ¿Hay dos párrafos seguidos que empiezan igual o con el mismo ritmo? Se varía. Antes, se cuentan los motivos del capítulo: un gesto, un giro, un verbo o un nexo que vuelve se queda donde cambia algo en la escena; en los usos neutros se borra o se escribe el acto (el sinónimo no resuelve el tic, 1.2; la repetición deliberada de 6.0 sigue valiendo donde hace trabajo). El verbo de pausa (*se quedó*) y el de comienzo (*empezó a*) se cambian por lo que el personaje hace. Dos personajes no comparten el mismo gesto ni la misma marca de habla con las mismas palabras, salvo que el eco sea un dato; entre épocas, dos o tres ecos elegidos alcanzan, y la vuelta se dice con otras palabras. Las escenas del capítulo no abren todas con día y hora, dos llamadas de la misma escena no entran con el mismo molde (*El teléfono sonó. Era X.*), la misma idea dicha con otras palabras la segunda vez ya es tic, y la marca escrita de un personaje (el mensaje en minúsculas de Kreimer) es solo suya. Lo que es señal del sistema (el parpadeo lento de la atención) se queda donde marca atención o ausencia, y solo ahí.
-3. ¿Algún personaje habla como el narrador? Se corrige.
+1. ¿Alguna frase suena a resumen, a moraleja o a contratapa, algún párrafo explica lo que la escena ya mostró, recapitula lo que el lector ya tiene o vuelca datos que la escena no necesita? Se corta. La imagen fuerte y el razonamiento van una sola vez, en el lugar y por el canal donde rinden: si lo va a decir un personaje, el narrador no lo adelanta ni lo explica después; si ya lo dijo el narrador (o un documento de la escena), el personaje no lo repite; si un acto ya es el razonamiento, nadie lo anuncia. Un motivo se muestra una vez, se recuerda una vez y se paga: la tercera es subrayado. El plan del personaje se cuenta una vez, y cuando se rompe alcanza con nombrarlo.
+2. ¿Hay dos párrafos seguidos que empiezan igual o con el mismo ritmo? Se varía. Antes, se cuentan los motivos del capítulo: un gesto, un giro, un verbo o un nexo que vuelve se queda donde cambia algo en la escena; en los usos neutros se borra o se escribe el acto (el sinónimo no resuelve el tic, 1.2). El verbo de pausa (*se quedó*) y el de comienzo (*empezó a*) se cambian por lo que el personaje hace. Dos personajes no comparten el mismo gesto ni la misma marca de habla (tabla de 3.1). Las escenas del capítulo no abren todas con día y hora, y la misma idea dicha con otras palabras la segunda vez ya es tic.
+3. ¿Algún personaje habla como el narrador, o percibe como otro personaje? Se corrige (3.1).
 4. ¿Algún detalle podría estar en cualquier novela? Se reemplaza por uno que solo pueda estar en esta (3.2).
 5. ¿Algún personaje dice en voz alta lo que debería quedar debajo, o cede, cree o colabora demasiado rápido? Se le devuelve la resistencia.
+6. ¿Están los mínimos de 2.12? Leído al lado de un pasaje de `biblia/referencias-humanas.md`, ¿se oye la misma clase de voz, o solo una prosa limpia? Si solo es limpia, falta Borges.
+7. ¿Hay una escena donde alguien quiere algo ya y le cuesta, y una a temperatura alta? ¿El cierre es de otro tipo que el del capítulo anterior? ¿Un lector de thriller pasaría a la página siguiente?
+
+### 6.6 Con moderación
+Estas cosas ya no son prohibiciones; se gastan rápido y se usan donde hacen trabajo:
+- La simetría de dos miembros y la antítesis (*se oía y no se veía*): una por capítulo, en una ventana o en un momento quieto, nunca como cierre.
+- La negación de remate y la cola en *sin* (6.4).
+- Sonreír, reírse, asentir o encogerse de hombros entre parlamentos, cuando hacen algo en la escena.
+- El párrafo de una sola línea y el fragmento sin verbo (6.4).
+- La hora al arranque de una escena: no en todas.
+- El símil: los mejores son los que salen del oficio del punto de vista (3.1); los de diccionario se cambian.
+- El personaje que se pregunta cosas en indirecto libre.
+- La pista que vuelve: una vez dicha con las mismas palabras (un fragmento de Javier, un documento); las demás, con otras palabras o torcida (6.2, planificación visible).
