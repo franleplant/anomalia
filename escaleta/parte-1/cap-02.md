@@ -1,137 +1,132 @@
-# cap-02 — Pedro
+# cap-02 — La casa del Puerto
 
-Base: `escaleta/plan-general.md` (§0.3, el cuaderno de Rosa; §2, cap-02), `biblia/personajes.md` (Pedro, Javier, Rosa, Malena), `biblia/revelaciones.md` (RV-02, RV-06, RV-10, RV-11, PF-13), `biblia/lugares.md` §7.1 y §7.3, `escaleta/relaciones.md` (R-02, R-03, R-16), `escaleta/hilos.md` (H-12, H-14, H-15) e `informes/critica-continuidad-diseno-2.md` (N-6: entradas de Rosa con hora). Decisiones propias en `decisiones/parte-1.md`. Epígrafe (va en `epigrafes/parte-1.md`): memo del FBI de septiembre de 1945, MARINO empuja a "los dieciséis que faltan" del U-977 y un bote hallado en Mar del Sur (P-023, PF-10).
+**Rediseño del 2026-11-04** (`informes/evaluacion-parte-1.md`; `decisiones.md`). Reemplaza la ficha anterior; el capítulo se escribe de cero. Junta lo que antes eran dos capítulos de Pedro sin hechos nuevos (el viejo cap-02 y el viejo cap-04): la cuota de Los Tilos con fecha de corte, el cuaderno de Rosa con frases que el lector **no** conoce, la escena entera de Malena, el recibo (la única vez que se transcribe en el libro) y la astilla, que el lector ve por primera vez acá.
 
 ## Objetivo
-Presentar a Pedro en su guardia sin nadie que se la pida y a Javier diciendo, sin saber, las frases que el libro va a pagar durante trescientas páginas; al final, un nombre leído en la nota de su hija, Zubiría, saca a Pedro de su rutina: decide ir a buscar la caja de su padre.
+Pedro, ahogado por la cuota del geriátrico, decide vender la casa de su abuelo para que no le den el alta a su padre; vaciándola con su hija, encuentra el papel que su padre firmó en 1945 y una astilla tibia envuelta en un pañuelo. El nombre del papel es el de la nota que Malena publicó esa mañana. Pedro deja de ser un hijo que visita y pasa a ser uno que pregunta.
 
 ## POV
-Pedro Freire, 64 años (cumple 65 en septiembre), capitán de navío retirado (2026). Un solo punto de vista.
+Pedro Freire, 65 años; 2026. Percepción de oficial (`personajes.md`): rumbos, salidas, jerarquías, olores del puerto.
 
 ## Ubicación y fecha
-Mar del Plata; sábado 18 y domingo 19 de abril de 2026. Sol de 07:14 a 18:28 el 13 de abril (algo más tarde el 18); otoño húmedo, niebla al alba.
-- **Escena 1.** El departamento frente al puerto, sábado 18, de 04:00 a 08:00 y la mañana.
-- **Escena 2.** Residencia Los Tilos, domingo 19, de 11:00 a 15:00.
-- **Escena 3.** El departamento, domingo 19 a la noche.
+- **Escena 1.** Departamento de Pedro frente al puerto de Mar del Plata, sábado 18 de abril, 04:00. **Qué hace el lugar:** de guardia sin objeto: la ventana al puerto de noche, el único submarino amarrado, el café. Se muestra una sola vez en la Parte (la guardia de cuatro; `personajes.md`).
+- **Escena 2.** Residencia Los Tilos, sábado 18, mediodía: la oficina de la administración y el cuarto de Javier (la silla vuelta hacia la ventana del lado del mar, aunque desde ahí no se ve). **Qué hace el lugar:** de amenaza amable: todos le dicen "don Pedro" y le cobran.
+- **Escena 3.** La casa del Puerto (la casa que levantó el abuelo pescador en el barrio del puerto, cerrada desde 2022): domingo 19, de las 10 a las 18. Paleta: olor a encierro y a sal; el ropero de los abuelos con la caja de lata arriba; la cocina de Amparo con la olla del caldo; el cuarto chico que fue de Malena en los veranos; las gaviotas del puerto; el viento del sur que golpea una persiana suelta. **Qué hace el lugar:** de herencia que se pierde: lo que se vende es lo que se encuentra. Clima: otoño marplatense, 12 a 18 °C, viento.
 
-**Qué hace el lugar.** De espejo: Pedro mira un puerto donde queda un solo submarino, amarrado todo el verano contra el muelle de la Base y que no sale (deriva de cap-02 v5, AJUSTA 3), desde la ventana de una guardia que nadie le asignó; en Los Tilos, el último puesto de guardia de su padre. Los Tilos hace también de archivo (el cuaderno) y de deuda (la cuota).
+**Extensión objetivo**: 5.200 palabras
 
-**Paleta usada** (`lugares.md` §7.1 y §7.3): la ventana de la guardia de cuatro con el café; las lanchas amarillas que salen antes del alba; el caldo gallego en la olla grande de su madre; la foto de Silvia (una sola vez, sin comentario). En Los Tilos: el radiador que golpetea; la sala común con la tele prendida sin volumen; la silla de Javier corrida para ver la puerta; la recepcionista que le recuerda la cuota. No usar todavía el deck ni la torta de cumpleaños de otro residente (cap-07 y cap-38).
-
-## Extensión objetivo
-**Extensión objetivo**: 4.300 palabras
-- Escena 1 (la guardia, el sobre y el caldo): 700.
-- Escena 2 (Los Tilos y el cuaderno): 2.300.
-- Escena 3 (la nota de Malena): 1.300.
+- Escena 1: 500. Escena 2: 1.500. Escena 3: 2.900. Escena 4: 300.
 
 ## Escenas
 
-### Escena 1 — La guardia de cuatro (sábado 18)
-- **Objetivo de Pedro:** cumplir el día como cumple todos: despertarse a las cuatro, hacer café, mirar el puerto hasta las ocho, contar las pastillas, cocinar el caldo del sábado para llevarle a su padre.
-- **Conflicto:** el sobre de Los Tilos, "segundo aviso", que abre a las cuatro y veinte con el café: la cuota de marzo y la de abril, un monto con dos renglones y una fecha de corte, el 30 de abril; abajo, una línea impresa sobre la obra social militar disuelta en febrero (HECHO). Lo que cobra es el haber del Instituto, no una jubilación: el de abril se empieza a pagar el 30, el mismo día del corte, con un cronograma que llega hasta el 19 de mayo. Es la oposición de la escena: una cuenta que no cierra en una vida ordenada como una guardia sin relevo. El pulso, que cuenta con dos dedos en la muñeca después de la pastilla de las ocho, sube un poco.
-- **Resultado:** sí, pero. Cumple, y el caldo queda hecho; pero la cifra queda sobre la mesa toda la mañana.
-- **La decisión:** vuelve a meter la hoja en el sobre, lo pone debajo del frasco de las pastillas y decide pagar una parte el domingo con la tarjeta, sin decírselo a nadie, tampoco a Malena. Costo: la tarjeta queda al límite (lo cobra cap-07: no hay plata para un avión). Pregunta moral: el silencio como orden doméstico; lo que no se dice no existe todavía.
+### Escena 1 — El segundo aviso (sábado, 04:00)
+- **Objetivo de Pedro:** hacer las cuentas para pagar la cuota de Los Tilos sin pedirle nada a nadie.
+- **Conflicto:** el "segundo aviso": dos cuotas atrasadas y el alta administrativa si no se regulariza antes del jueves 30 de abril (P-081); la jubilación no alcanza y la obra social militar se disolvió en febrero.
+- **Resultado:** no. Las cuentas no dan.
+- **Decisión:** ir a hablar en persona y no llamar a Olaciregui, que una vez le ofreció "lo que necesites". Costo: el orgullo. Pregunta moral: no deberle nada a la institución.
 
-### Escena 2 — El cuaderno de Rosa (domingo 19)
-- **Objetivo de Pedro:** pasar el domingo con su padre sin que el viejo se agite, darle el caldo, y salir con la conciencia en paz.
-- **Conflicto:** Rosa quiere mostrarle el cuaderno de tapa azul. Pedro no quiere leerlo: las frases de su padre son, para él, ruido de la demencia, y leerlas es admitir que su padre dice cosas que él no entiende. Rosa insiste, con la hora de cada entrada y la birome verde. Javier, en la silla corrida para ver la puerta, se lleva la mano a una gorra que no tiene cuando entra el enfermero; le dice "meu fillo" a Pedro y una vez "cabo".
-- **Las entradas que lee Pedro** (fecha, hora y "Dijo:", como las escribe Rosa; propuestas para el escritor, que puede ajustar las horas pero no el orden ni el contenido). Pedro lee tres y cierra el cuaderno; Rosa lo vuelve a abrir en la última página y se la lee ella. Las otras dos entradas de marzo (la cuenta con los dedos y el ruido con la lengua) están en el cuaderno y Pedro no llega a ellas: en cap-04 las pide Pedro: antes de que Rosa diga nada, le pide el cuaderno (el escritor de cap-02 no deja preparada ninguna insistencia de Rosa).
-  - "17/2, 03.10. Dijo: es shraib mit." (Rosa lo escribió como lo oyó; Pedro prueba variantes en el traductor del teléfono hasta que una da alemán: "Es schreibt mit"; el traductor devuelve «compártelo conmigo», «escríbelo» y, con la te final, «escribe junto», que es la que Pedro deja en pantalla. Lo descarta: «Mi padre no habla alemán, Rosa.»)
-  - "2/3, 23.50 (su cumpleaños). Dijo: El nueve de febrero." (Rosa al costado: "¿cumpleaños de quién?")
-  - "9/3, 04.05. Dijo: Ana Levín, Breslau. Le pregunté quién es. No contestó."
-  - (Pedro cierra el cuaderno.) "12/4, 16.20 (domingo, después de que se fue el hijo). Dijo: Usted estaba de guardia." Rosa la lee en voz alta, con la birome en la mano.
-- **Resultado:** no, y además. Pedro no le cree a su padre y no quiere seguir leyendo; además, Rosa le lee la última entrada, la del domingo pasado, apenas él se fue, y Pedro la oye como dirigida a él. No lo dice.
-- **La decisión:** le pide a Rosa que siga anotando ("anote, nomás, Rosa, si a usted le sirve") y no le pide copia. Costo: deja el registro en manos de otra y se queda sin él. Pregunta moral: callar es, para Pedro, una forma de respeto; no preguntarle a su padre qué quiere decir es no exponerlo, y también es no saber.
-- **Además:** al salir, la recepcionista le recuerda la cuota atrasada; Pedro paga una parte con la tarjeta, con el sobre abierto en la mano, y dice que el resto lo trae a principios de mayo, con más datos de los necesarios («El lunes cuatro, seguro.»; deriva de cap-02 v5, AJUSTA 2). (Sin "afirmativo": el de la Parte es el de cap-07.)
+### Escena 2 — Los Tilos (sábado)
+- **Objetivo de Pedro:** conseguir un plazo.
+- **Conflicto:** la administradora no da plazo sin una garantía; Rosa lo para en el pasillo con el cuaderno.
+- **Resultado:** sí, pero. Consigue que el corte espere al 30 si firma un compromiso con una garantía; la única garantía que tiene es la casa del Puerto.
+- **Decisión:** poner la casa en venta el lunes; vaciarla el domingo. Costo: la casa del abuelo, donde nació su padre. Pregunta moral: protege a su padre con lo único que su padre le dejó.
 
-### Escena 3 — La nota de Malena (domingo 19, noche) — escena de reacción
-Reacción a la última entrada ("Usted estaba de guardia"), que Pedro se llevó puesta.
-- **Objetivo de Pedro:** leer la nota de su hija en *La Sonda*, como lee todo lo que ella publica, sin decírselo.
-- **Conflicto:** la nota es sobre el lote Huemul que el Centro Atómico Bariloche empieza a catalogar; Malena encontró que la cadena de custodia de una parte del lote la firma, en 1953, "A. Zubiría", en un remito de traslado del legajo del depósito de Buenos Aires (para el escritor: el remito no está en las cajas que cataloga Lucía; se lo pasó a Malena escaneado, con el anuncio, el contacto de prensa del Centro, `facciones.md` §6.1; Malena no dice en la nota de dónde lo sacó, P-084). Pedro conoce el nombre: lo leyó de chico en un papel doblado en cuatro que su padre le sacó de las manos sin decir nada, en la cocina de la casa del Puerto. No sabe más que eso. La nota menciona de pasada, porque Malena es Malena, que Zubiría era un oficial de Informaciones Navales.
-- **Resultado:** no, y además. No entiende qué hace ese nombre en una nota de su hija, y además no puede preguntárselo: hace meses que no la llama para nada que no sea un cumpleaños.
-- **La decisión:** no llama a Malena: le escribe un mensaje ("Leí tu nota. ¿De dónde sacaste lo de Zubiría?"), lo mira, lo borra letra por letra y deja el teléfono boca abajo. El lector lee el mensaje antes de que se borre. Decide ir a la casa familiar del Puerto, cerrada desde 2022, a buscar la caja de lata de su padre. Costo: abrir algo que su padre cerró; mentirse a sí mismo que es para la cuota (hay papeles de la pensión en esa caja). Pregunta moral: buscar sin preguntar es la forma de Pedro de romper un silencio sin romper una lealtad.
+### Escena 3 — La caja de lata (domingo)
+- **Objetivo de Pedro:** vaciar la casa rápido, sin abrir nada, y que Malena no lo convenza de no vender.
+- **Conflicto:** Malena vino de Buenos Aires a pelear la venta; encuentran la caja; ella ve el recibo y el nombre de su nota.
+- **Resultado:** no, y además. No vacía rápido ni sin abrir; y además pelea con su hija y se queda con un papel que no entiende.
+- **Decisión:** sacarle el recibo de las manos a Malena antes de que lo fotografíe, como su padre le sacó a él un papel de las manos de chico. Costo: la hija, que se va. Pregunta moral, entera: calla lo que su padre firmó para proteger a su padre, delante de una periodista que es su hija.
+
+### Escena 4 — La astilla (domingo, al anochecer). Escena de reacción.
+- **Objetivo de Pedro:** cerrar la caja y seguir.
+- **Conflicto:** el pañuelo anudado; lo de adentro está tibio en una casa helada; lo levanta y el reloj de la cocina le roba un minuto.
+- **Resultado:** no. No puede seguir.
+- **Decisión:** llamar a Malena y preguntarle de dónde sacó el nombre. Costo: rendirse a medias, después de haberla echado.
 
 ## Beats
-1. **Las cuatro.** Pedro se despierta sin despertador, hace café, mira el puerto por la ventana. Las lanchas amarillas salen antes del alba. Cuenta las pastillas en voz baja.
-2. **El sobre y el caldo.** Abre el "segundo aviso": dos cuotas, la fecha de corte, el haber del Instituto que empieza a pagarse el 30. Lo guarda debajo del frasco. Pica, hierve, prueba en la olla grande de su madre.
-3. **Los Tilos.** Javier en la silla corrida para ver la puerta; la mano a la gorra que no tiene cuando pasa el enfermero; "meu fillo". El radiador golpetea. La tele sin volumen.
-4. **Rosa y el guaraní.** Rosa ríe con una palabra en guaraní cuando Javier le derrama el caldo y le dice "mi hijo" a Pedro (respiro). Saca el cuaderno de tapa azul.
-5. **Las frases.** Pedro lee de mala gana. "Es shraib mit": prueba en el traductor del teléfono hasta que da alemán y una traducción, «escribe junto». El nueve de febrero, "¿cumpleaños de quién?". Ana Levín, Breslau. Cierra el cuaderno.
-6. **Rosa insiste.** Abre el cuaderno en la última página y la lee ella: la entrada del domingo pasado, apenas él salió. "Usted estaba de guardia."
-7. **"Anote, nomás, Rosa."** Pedro devuelve el cuaderno sin pedir copia.
-8. **La cuota.** La recepcionista; paga una parte con el sobre en la mano; el resto, «a principios de mayo», «El lunes cuatro, seguro.»
-9. **La nota.** De noche, en el teléfono: *La Sonda*, la firma de su hija, el lote Huemul, "A. Zubiría", Informaciones Navales.
-10. **El papel doblado en cuatro.** El recuerdo: la cocina de la casa del Puerto, un papel con ese nombre, la mano de su padre que se lo saca sin una palabra.
-11. **Malena en la pantalla.** Escribe "Leí tu nota. ¿De dónde sacaste lo de Zubiría?"; lo borra letra por letra. No llama. Deja el teléfono boca abajo.
-12. **La decisión.** Mañana no. El sábado: la casa del Puerto, la caja de lata.
+1. **El aviso.** Las cuatro de la mañana; el café; el submarino amarrado abajo, solo. Sobre la mesa, la carta de Los Tilos, en fragmentos: «segundo aviso», «dos (2) cuotas», «alta administrativa del residente», «antes del 30 de abril». Pedro hace la cuenta en el margen y no da. En el teléfono, el nombre de Olaciregui en las llamadas de hace meses; no lo llama.
+2. **La administradora.** En la oficina de Los Tilos, con "don Pedro" en cada frase, le dice que sin garantía no hay plazo. Pedro ofrece la casa del Puerto con más datos de los necesarios (metros, año de construcción, que el techo es nuevo): cuando miente da más datos, y acá no miente, y se oye igual. Firma un compromiso: el 30, o el alta.
+3. **El cuaderno de Rosa.** Rosa lo para en el pasillo con el cuaderno escolar de tapa azul y la birome verde: anota lo que dice don Javier "porque alguien tiene que acordarse por él". Pedro lee de mala gana tres entradas, una debajo de otra, con la fecha, la hora y "Dijo:" de Rosa: «es shraib mit» (lo pasa por el traductor del teléfono: «escribe junto»; P-005), «El nueve de febrero» (P-006), «Ana Levín, Breslau» (P-007; Pedro piensa en una novia de juventud de su padre y no pregunta). Cierra el cuaderno. Rosa lo vuelve a abrir en la última y la lee ella: «12/4, 16.20. Dijo: Usted estaba de guardia.» (P-095). «Anote, nomás, Rosa.» Todo es nuevo para el lector: ninguna de estas frases salió en el prólogo.
+4. **Javier.** En el cuarto, la silla vuelta hacia la ventana del lado del mar. Javier lo saluda con la mano a la gorra que no tiene; le dice "meu fillo". Pedro le cuenta que va a vender la casa; Javier no contesta; cuenta algo con los dedos. Rosa se ríe en guaraní de algo que dijo otro viejo en el pasillo (respiro).
+5. **Malena.** Domingo a las diez, en la vereda de la casa del Puerto, Malena con el termo y el mate y la nota de *La Sonda* de esa mañana en el teléfono: el lote Huemul en el Centro Atómico, la cadena de custodia firmada en un remito de 1953 por "A. Zubiría, C.C." Está orgullosa y no lo dice; él no la leyó y no lo dice. Ella vino a pelear la venta: los veranos, la abuela, el caldo. Discuten mientras cargan bolsas (conflicto abierto, frases de más de los dos; ella pregunta cerrado, él contesta con rumbos y metros). Ella se ríe cuando él dice "afirmativo" a la pregunta de si va a tirar la radio de la abuela (respiro).
+6. **La caja.** Arriba del ropero de los abuelos, una caja de lata de galletitas. Adentro: papeles de servicio atados con piolín y un manual entre ellos, que Pedro no desata (P-063, vis. 1); la foto de Amparo a los veinte en el muelle (P-116); un pañuelo de hombre anudado por las puntas; y, doblado en cuatro, un papel de libreta escrito a lápiz.
+7. **El recibo.** Pedro lo desdobla. **Es la única transcripción del recibo en el libro** (P-003), con el encabezado y la fecha que fija `dossiers/cap-00.md`, Respuesta 10 (fechado en «San Antonio Este», no en la caleta): «Recibí del suboficial navegante del submarino alemán, cuyo número no consta, un (1) cuaderno de navegación en idioma alemán, para su destrucción.» La firma, «A. Zubiría, C.C.»; abajo, como testigo, la firma de su padre, torcida hacia el renglón de abajo, con la jota cayéndose, y la aclaración en letra de otro, «Mro. Javier Freire» (O-14: la firma se describe con el detalle que la va a identificar después). Se lee en fragmentos, cortado por Malena, que se acerca por encima del hombro y lee el nombre antes que él: «Zubiría. Ese es mi Zubiría.» El lector reconoce la hoja que Javier firmó sin leer en el prólogo y lee por primera vez qué decía.
+8. **El papel en las manos.** Malena quiere fotografiarlo con la regla al costado. Pedro le saca el papel de las manos, lo dobla. Recuerdo de una línea: su padre, en esa misma casa, sacándole a él de chico un papel doblado en cuatro de las manos (P-012). «¿Qué hizo el abuelo?» «Cumplió.» «Eso dicen todos los de la Base.» Ella se va con el termo; desde la puerta: «Pedro.» (le dice Pedro cuando está enojada). P-144.
+9. **La astilla.** Solo, al anochecer, con la persiana que golpea. Desata el pañuelo: una astilla gris oscura, mate, del largo de un dedo; tibia, en una casa donde el aire está a doce grados (P-011: el lector reconoce el peso del bolsillo de Javier y ve por primera vez qué era). La levanta con la mano desnuda y la mira, queriendo saber qué es. El reloj de la cocina, el de Amparo, saltó un minuto contra el suyo; Pedro se busca el pulso con dos dedos en el cuello y se lo achaca al corazón (PF-07, P-115; el pulso, una vez en la Parte, y acá decide algo: no llama al médico). La vuelve a envolver.
+10. **La pregunta.** Llama a Malena. «¿De dónde sacaste el nombre?» «¿Ahora te interesa?» «Malena.» «De prensa del Centro.» Corta (P-084). Gancho.
 
 ## Emoción
-- **Beats 1 y 2:** soledad ordenada con una cuenta que no cierra. El lector siente lo que Pedro no nombra a través de la precisión (las pastillas contadas, el horario, la olla de su madre, la cifra del sobre releída): un hombre que hace guardia porque no sabe qué otra cosa hacer con la noche. Carga: ninguna previa; esta es la escena que cargará la última de cap-38 (la ventana sin nadie).
-- **Beats 5 a 7:** inquietud para el lector, que vio cap-00: sabe que "Usted estaba de guardia" es lo que Zubiría le dijo a Javier el 18 de julio, que "Es schreibt mit" suena a lo que Javier sintió en la rompiente, y que la muchacha que recita nombres existe. Pedro no sabe nada y por eso la escena duele: el lector va adelante y el hijo no le cree al padre. Subtexto: Pedro lee la última entrada como una acusación de su padre, y hay algo de verdad que el lector todavía no conoce (1984; vis. 1).
-- **Beats 9 a 12:** el nombre conocido, por omisión: la narración no explica qué siente Pedro con el recuerdo de la mano de su padre; muestra la mano. El mensaje escrito y borrado, y el teléfono boca abajo, son el gesto de toda la relación con Malena: callar con las manos.
+- **Escena 1:** el ahogo de un hombre ordenado que no puede pagar; lo carga la ventana al puerto (el submarino solo).
+- **Escena 2:** humillación amable; el cuaderno de Rosa como fastidio. **Subtexto:** Rosa le da a Pedro lo que su padre dice; Pedro no quiere oírlo porque oírlo es aceptar que su padre se está yendo.
+- **Escena 3:** el pico del capítulo es el beat 8: el gesto heredado. Por objeto cargado: el papel doblado en cuatro que su padre le sacó de las manos (recuerdo de una línea, en la misma casa). La página no dice "como su padre": lo hace. **Subtexto:** Malena no le dice que tiene miedo de lo que hizo él; él no le dice que tiene miedo de lo que hizo su padre.
+- **Escena 4:** inquietud física; por percepción alterada (el reloj de Amparo que adelanta y el pulso).
 
 ## Respiro
-Rosa y el guaraní (beat 4): se ríe en guaraní cuando Javier le derrama caldo en el delantal y lo reta con cariño; y "meu fillo" de Javier, dicho sin saber a quién. El "afirmativo" de la Parte queda para cap-07.
+De Malena y Pedro: "afirmativo" a la radio de la abuela, y la risa de ella antes de la pelea. De Rosa: la risa en guaraní en el pasillo.
 
 ## Relaciones
-- **R-03 Pedro y Javier**, beat de cap-02: el domingo, el caldo, "meu fillo"; Javier dice cosas en un alemán que no habla; Pedro no le cree. Estado: **un hijo que cumple**.
-- **R-16 Javier y Rosa (y Pedro)**, beat de cap-02: Rosa le muestra las frases con fecha y hora. Estado: — (la enfermera que anota).
-- **R-02 Pedro y Malena**, beat de cap-02: lee la nota de su hija y reconoce un nombre; le escribe, lo borra, no la llama. Estado: **distancia**.
-- Hilos que avanzan: H-05 (la firma de Zubiría en la nota), H-10 (la Base desde la ventana; Informaciones Navales), H-12 (Ana Levín, el nueve de febrero), H-15 (la guardia de cuatro, las pastillas, la cuota). H-12 (la cuenta) y H-14 (la palabra) pasan a cap-04.
+- **R-02 Pedro y Malena:** empieza con una escena entera: trabajan juntos, se ríen, pelean; él le saca el papel de las manos; «Pedro.»; la llamada y la mentira de ella. Estado: distancia con herida.
+- **R-03 Pedro y Javier:** un hijo que vende la casa del padre para pagarle la cama; no quiere oír el cuaderno. Estado: un hijo que cumple.
+- **R-16 Javier y Rosa:** el cuaderno como registro. Estado: —.
 
 ## Escena grande
-No tiene.
+Ninguna.
 
 ## Promesas que siembra
-- **P-005** "Es schreibt mit": "es shraib mit" en birome verde y «escribe junto» en el traductor (beat 5).
-- **P-006** "El nueve de febrero", con la pregunta de Rosa: "¿cumpleaños de quién?" (beat 5).
-- **P-007** Hanna Lewin: "Ana Levín, Breslau" (beat 5). No es la primera aparición: el lector ya lo oyó en la ausencia de Javier en cap-00 («uno sonaba a Ana Levín, Breslau»). Aquí es **reconocimiento del lector**: la línea del cuaderno se escribe igual, letra por letra, sin subrayarla ni explicarla; Pedro no la reconoce (no leyó el prólogo), el lector sí. Ese reconocimiento es el que prueba, por primera vez, que Javier dice lo que vio en 1945 (Revelación).
-- **P-012** Zubiría: "A. Zubiría" en la nota de Malena y el papel doblado en cuatro (beats 9 y 10).
-- **P-039** La guardia de cuatro (beat 1).
-- **P-040** El corazón: las pastillas contadas en voz baja, el pulso con dos dedos (beats 1 y 2).
-- **P-041** Los domingos con Javier (beats 3 a 7).
-- **P-050** Malena y Pedro: el mensaje escrito y borrado, el teléfono boca abajo (beat 11).
-- **P-056** El cuaderno de Rosa como registro: tapa azul, birome verde, fecha, hora y "Dijo:" (beats 4 a 7).
-- P-010 (la palabra con chasquidos) y P-043 (la cuenta con los dedos) se siembran en cap-04, escena 2 (MEDIA-5 de `informes/estructura-fichas-parte-1.md`).
-- **P-095** "Usted estaba de guardia" en el cuaderno (12/4, 16.20), que Rosa le lee y Pedro oye como dirigido a él (beat 6; §0.3 del plan). Pago parcial en cap-13, pago en cap-18; ecos en cap-34 y cap-36.
-- **P-081** La cuota atrasada de Los Tilos: el sobre de "segundo aviso", la parte que paga con la tarjeta con el sobre abierto en la mano (beats 2 y 8). Pago en cap-18.
+- **P-003** El recibo «para su destrucción» (la única transcripción).
+- **P-005** «es shraib mit» / «escribe junto».
+- **P-006** «El nueve de febrero».
+- **P-007** «Ana Levín, Breslau».
+- **P-011** La astilla, tibia.
+- **P-039** (siembra tenue) La guardia de cuatro.
+- **P-040** El corazón de Pedro (el pulso, una vez).
+- **P-041** Los domingos de Pedro con Javier (acá es sábado: la excepción por la administración).
+- **P-050** Malena y Pedro.
+- **P-056** El cuaderno de Rosa.
+- **P-063** (vis. 1) El manual entre los papeles atados.
+- **P-081** La cuota de Los Tilos y el corte del 30 de abril.
+- **P-084** «De prensa del Centro.»
+- **P-095** «Usted estaba de guardia» (12/4, 16.20).
+- **P-115** (PF-07) El minuto perdido, achacado al corazón.
+- **P-116** La foto de Amparo a los veinte.
+- **P-134** (PF-11, siembra tenue) La guardia de cuatro.
+- **P-140** (nueva) La casa del Puerto puesta como garantía: se vende para pagar Los Tilos. Progreso: cap-04 (el boleto, el jueves 30). Pago: cap-11 (el cartel de demolición; Pedro le muestra a Lucía el ropero vacío por la ventana).
+- **P-144** (nueva) Malena vio el recibo y quiso fotografiarlo; el padre se lo sacó de las manos. Pago: cap-36 (Pedro le da a Malena sus notas de servicio, en la mano, para publicar: el gesto al revés).
 
 ## Promesas que paga
-Ninguna del ledger. Pago menor para el lector: "Usted estaba de guardia" (cap-00) vuelve en birome verde.
+- **P-003** (de cap-00): el papel que Javier firmó sin leer: acá se lee.
+- **P-011** (de cap-00): lo que pesaba en el bolsillo, tibio: acá se ve.
 
 ## Pistas
-- **RV-02**: "Es schreibt mit", pasado por el traductor como «escribe junto» (vis. 2).
-- **RV-06**: "El nueve de febrero" (vis. 2), "Ana Levín, Breslau" (vis. 2; segunda aparición, la primera fue en cap-00 entre los nombres de la muchacha rapada: el lector la reconoce, cree que Javier repite un nombre de su ausencia, todavía no sabe de quién). La cuenta en un idioma raro, en cap-04.
-- **RV-11** y **PF-13**: en cap-04 (la palabra con chasquidos).
-- **RV-10**: Malena escribe sobre los juicios por la Base y Pedro lee todo lo que ella publica sin preguntarle nada (vis. 2, por omisión); "Usted estaba de guardia" leído por Pedro como dirigido a él (vis. 1).
-- Epígrafe: PF-10 (los dieciséis del U-977) y P-023.
+- **RV-01** (vis. 2): la astilla tibia en una casa fría; el minuto.
+- **RV-02** (vis. 2): «es shraib mit», «escribe junto».
+- **RV-04** (vis. 3): el recibo "para su destrucción"; (vis. 1) el manual atado.
+- **RV-06** (vis. 2): «El nueve de febrero», «Ana Levín, Breslau».
+- **PF-07** (el corazón): empieza.
+- **PF-03** (la bitácora la tiene la Armada): el recibo dice que se destruyó; el lector vio a Zubiría guardársela en el capote.
 
 ## Revelación
-El lector aprende que Javier, el marinero de la rompiente, vive, tiene noventa y nueve años y dice en voz alta, sin entenderlo, lo que vio en su ausencia de 1945, y que alguien lo anota con la hora. Y que el nombre de Zubiría está en una nota de prensa de 2026 sobre el lote de Huemul, firmada por la nieta de Javier. No revela piezas nuevas de la historia secreta: lo que dice Javier es memoria (HS-17, "Lo que vuelve en Javier"); el escritor no necesita saber qué significa cada frase y no debe sugerirlo.
+El lector aprende qué firmó Javier y qué tenía en el bolsillo. Piezas de `biblia/historia-secreta.md` que el escritor lee: **HS-07**, solo el texto del recibo y la astilla. Nada de cómo volvió el recibo a manos de Javier (cap-13).
 
 ## Recordatorios
-- **Javier** (último en cap-00, a los dieciocho): vuelve a los noventa y nueve con un gesto de cap-00, la mano a la gorra; sin resumen de su vida.
-- **"Usted estaba de guardia"** (cap-00, coda): vuelve en el cuaderno.
-- **El recibo doblado en cuatro** (cap-00, coda): vuelve como recuerdo de infancia, sin que Pedro sepa qué era.
+Ninguno.
 
 ## Exposición
-- **NECESARIO 1:** Javier tiene demencia, está en Los Tilos y Rosa anota lo que dice con fecha, hora y "Dijo:". Vía: objeto (el cuaderno, leído en fragmentos con la reacción de Pedro).
-- **NECESARIO 2:** Pedro es capitán de navío retirado, con un corazón operado, viudo, y paga de su bolsillo una cuota atrasada. Vía: acción y objeto (las pastillas, el pulso, el sobre abierto con la cifra, la recepcionista). Nada de biografía en bloque; la Escuela Naval y los destinos no entran.
-- **NECESARIO 3:** la nota de Malena nombra a "A. Zubiría" en la cadena de custodia del lote Huemul, y Pedro conoce ese nombre de un papel de su padre. Vía: documento en fragmentos y recuerdo.
-- **TEXTURA:** la disolución de la obra social militar en febrero (una línea en el sobre); que la Base cumple cien años este año (un cartel visto desde la ventana, si el escritor quiere; no se repite en cap-04).
+1. **NECESARIO:** Javier firmó en 1945 como testigo la destrucción de un cuaderno alemán, con un oficial de apellido Zubiría. Vía: documento (el recibo, en fragmentos, con Malena interrumpiendo).
+2. **NECESARIO:** Zubiría es el mismo nombre del lote del Centro Atómico. Vía: conflicto (Malena lo reconoce).
+3. **NECESARIO:** si no paga antes del 30, le dan el alta a su padre. Vía: documento (la carta) y conflicto (la administradora).
+- TEXTURA: la disolución de la obra social militar en febrero de 2026; el centenario de la Base; el submarino amarrado. Una línea cada una, como mucho.
 
 ## Reglas del objeto en juego
-Ninguna se muestra. Lo que dice Javier es memoria de su ausencia de 1945 (R7, R13 como siembra, sin explicar). El escritor no le da a ninguna frase un sentido.
+R1 y R2 en su piso: Pedro la levanta sin querer nada en especial, mirándola, y pierde un minuto (`sistema.md` §6). No resuelve nada.
 
 ## Apertura
-En imagen quieta: las cuatro de la mañana, la ventana, el café que humea, el puerto todavía de noche y las pastillas en fila sobre la mesa. **Eco del epígrafe:** el memo de septiembre de 1945 empuja a todo el mundo a mirar el mar de Mar del Plata buscando submarinos que no vienen; Pedro mira el mismo puerto ochenta años después, con un solo submarino amarrado que no sale (cap-01 abrió en acción).
+**En documento:** el "segundo aviso" de Los Tilos, en fragmentos, a las cuatro de la mañana. Contrapuntea el epígrafe (memo del FBI que da por cierta una pista falsa): este papel es exacto y cruel.
 
 ## Gancho final
-Decisión: Pedro borra el mensaje a su hija, deja el teléfono boca abajo y decide ir el sábado a la casa del Puerto a buscar la caja de su padre (cap-01 cerró en revelación; cap-03 cierra en pregunta).
+**Pregunta:** «De prensa del Centro.» y el corte. Una línea de diálogo, no un objeto guardado: la astilla ya se envolvió antes de la llamada.
 
 ## Necesidades de investigación
-1. **Traductor del teléfono:** qué da hoy un traductor automático para "Es schreibt mit" y para variantes fonéticas mal escritas ("es shraib mit"). Si la traducción fuera "toma nota" o "graba", la pista sube de visibilidad: el escritor usa una salida neutra y la ficha se ajusta. (Resuelto: el dossier dio «compártelo conmigo», «escríbelo» y «escribe junto»; la página usa las tres.)
-2. **Residencias geriátricas de Mar del Plata en 2026:** cuota, avisos de deuda, qué pasa con un residente cuya obra social se disolvió (el DNU de febrero, `patagonia-hoy.md`).
-3. **Cómo anota una enfermera de residencia:** si es verosímil un cuaderno personal además del registro de enfermería (y si la residencia lo permitiría).
-4. **Cadena de custodia de un lote de la CNEA:** cómo sería un remito de traslado de 1953 del legajo del depósito de Buenos Aires con la firma de un oficial de la Armada, y si es verosímil que prensa del Centro le pase una copia escaneada a una periodista junto con el anuncio (el papel no viaja en las cajas del lote; la nota la escribe Malena, la ficha no la cita entera).
-5. **Caldo gallego**: receta de casa de pescadores de Cangas, para que el escritor no la invente.
+1. Qué es un "alta administrativa" en una residencia geriátrica privada de Mar del Plata y cómo se comunica (carta, plazo, intimación).
+2. Qué garantía acepta una residencia para un plan de pagos (un inmueble, un compromiso de venta) y si un hijo puede ofrecer un inmueble que es de su padre (titularidad de Javier; el poder o la curatela: Pedro tiene un poder general de 2021, a confirmar en el dossier).
+3. Una caja de lata de galletitas marplatense de los años cincuenta o sesenta (marca, tamaño).
