@@ -1,127 +1,106 @@
-# cap-09 — La planilla (Parte Dos, Reglas)
+# cap-09 — En un parte no se redondea
 
-Base: `escaleta/plan-general.md` (§2 cap-09, §5 y la planilla del péndulo), `biblia/sistema.md` (R1, R2, R3, R4, R5, R7, R19, R20; §6, "Pedro: su padre" y "La prueba del péndulo"), `biblia/revelaciones.md` (RV-02, RV-05; PF-15), `escaleta/hilos.md` (H-01, H-05), `escaleta/relaciones.md` (R-01, R-03), `biblia/facciones.md` §6.2 (9-11/5). Decisiones de esta ficha: `decisiones/parte-2.md`. El epígrafe (notas de Richter: la bola de acero que se queda quieta en el aire una hora y que nadie más vio) lo escribe el epigrafista.
+**Rediseño del 2026-11-04** (`informes/evaluacion-parte-1.md`; `decisiones.md`). Reemplaza la ficha anterior; el capítulo se escribe de cero. Cambios: el protocolo va en pocas líneas (Pedro no entiende la física y no la narra); el péndulo sale de lo que Lucía vio (cap-08), sin decirlo dos veces; la ausencia de Pedro muestra a su padre a los dieciocho en el puerto de Mar del Plata, no en la caleta (el lector ya vio la caleta: la visión trae algo nuevo); la llamada de Kreimer convierte el reloj de la disposición en una denuncia.
 
 ## Objetivo
-El objeto deja de ser un milagro y se vuelve una planilla: Lucía mide con un patrón (un kilo, sesenta segundos, unos veinticinco minutos), Pedro aprende a cronometrar una ausencia y paga la suya para ver a su padre a los dieciocho. Al final de los tres días alguien entró a la cabaña y leyó la planilla: la Custodia sabe que hay una astilla y que se mide.
+Lucía mide el costo y Pedro le pone el cuerpo. Aprenden el precio con número (un kilo quieto un minuto, veinticinco minutos de ausencia), Pedro ve a su padre joven, y al tercer día alguien entra a la cabaña a buscar la astilla y deja todo como estaba para que sepan. La disposición del lote no se hace: hay una denuncia.
 
 ## POV
-Pedro Freire, 64 años (cumple 65 en septiembre); mayo de 2026.
+Pedro Freire; 2026. Percepción (`personajes.md`): ve el protocolo como un parte, la cabaña como un fondeadero, la planilla como un libro de guardia.
 
 ## Ubicación y fecha
-- **Escena 1.** Cabaña alquilada en Villa Los Coihues, sobre el lago Gutiérrez, al sur de Bariloche (INVENCIÓN; `lugares.md` §2); sábado 9 de mayo, de las 09:00 a las 18:00.
-- **Escena 2.** La misma cabaña; domingo 10, de las 15:00 a las 17:30 (el sol se pone hacia las 18:40; Pedro vuelve con menos luz).
-- **Escena 3.** Bariloche (una farmacia del centro, la casa de Lucía en Melipal) y la cabaña; lunes 11, de las 10:00 a las 13:30.
-- **Qué hace el lugar:** de refugio con paredes finas. Pedro la eligió por las salidas (una puerta al frente, una al deck, la huella de ripio que se ve desde la ventana), como elige un fondeadero; el lugar le devuelve al final esa misma manía: la puerta es lo que lo delata.
-- **Paleta** (INVENCIÓN, para esta ficha; ninguno se repite en cap-10): la estufa a leña que tira mal; el piso de madera que cruje con la helada; el lago Gutiérrez gris, sin una lancha; los coihues mojados. La cerradura de doble paleta de la puerta del frente, que se traba si se gira de más.
+La cabaña de Villa Los Coihues (troncos, estufa a leña, una mesa larga, un deck sobre la huella de ripio, dos puertas: la de adelante y la de la cocina), sábado 9 a lunes 11 de mayo; la farmacia y la casa de Lucía en Melipal, el lunes. Clima: nieve vieja en las sombras, sol bajo, 0 a 8 °C. **Qué hace el lugar:** de laboratorio sin paredes: una cabaña con dos puertas que Pedro cuenta y que no alcanzan.
 
-## Extensión objetivo
-**Extensión objetivo**: 5.000 palabras
-- Escena 1 (el protocolo): 1.900.
-- Escena 2 (Pedro y su padre): 1.700.
-- Escena 3 (la cabaña revisada): 1.400.
+**Extensión objetivo**: 4.800 palabras
+
+- Escena 1: 1.800. Escena 2: 1.700. Escena 3: 1.300.
 
 ## Escenas
 
-### Escena 1 — El protocolo (sábado 9)
-- **Objetivo de Pedro:** servir para algo sin entender nada, y que a ella no le pase nada.
-- **Conflicto:** el método de Lucía lo deja afuera ("usted cronometra, no opina"); una prueba por vez; él quiere frenarla después de verla inmóvil la primera vez; ella le pide que redondee la cifra en la planilla y él no.
-- **Resultado:** *sí, pero.* La planilla tiene su patrón (un kilo, sesenta segundos, 25 min 40 s), pero ella pagó en un día más de una hora de ausencias y él la vio dos veces con los ojos abiertos sin estar.
-- **La decisión:** anotar la cifra exacta que marca el cronómetro y no la redonda que ella le pide ("anote veinticinco"). **Costo:** el fastidio de ella; la primera discusión. **Pregunta moral:** el parte verdadero contra el cómodo; Pedro, que firmó partes toda su vida, esta vez escribe lo que vio.
+### Escena 1 — La planilla (sábado 9)
+- **Objetivo de Pedro:** que ella no se haga daño.
+- **Conflicto:** ella quiere medir lo que aguanta su cuerpo y anotarlo redondeado; él no la deja redondear.
+- **Resultado:** sí, pero. Tienen el patrón (25 min 40 s); pero el patrón es el cuerpo de ella.
+- **Decisión:** anotar la cifra exacta contra la voluntad de ella: «En un parte no se redondea.» Costo: la primera discusión. Pregunta moral: decir lo que pasó exacto, aunque incomode.
 
-### Escena 2 — Su padre a los dieciocho (domingo 10)
-- **Objetivo de Pedro:** ver qué vio su padre en 1945.
-- **Conflicto:** Lucía se niega (dos stents, el costo no se sabe, nadie sabe qué hace el corazón al volver); él insiste: "Yo tengo tiempo de sobra." Ella se ríe por primera vez de algo que él dice, y cede con condiciones (cronómetro, ella al lado, ni un minuto más de sesenta segundos de pedido).
-- **Resultado:** *sí, pero.* Lo ve, pero desde adentro, por los ojos de su padre: las manos, no la cara; y paga 1 h 10 min, más de lo que ella había calculado. Ella lo sacudió durante la ausencia y no lo despertó; tampoco vio nada.
-- **La decisión (cierra la escena, que es también su reacción):** contarle a Lucía que en abril, en la casa del Puerto, perdió un minuto con la astilla y lo achacó al corazón (cap-04). **Costo:** admitirle una debilidad a una desconocida que no confía en los marinos. **Pregunta moral:** romper un silencio chico, el primero suyo en el libro, a favor de alguien que no es la Armada.
+### Escena 2 — Su padre (domingo 10)
+- **Objetivo de Pedro:** ver a su padre a los dieciocho.
+- **Conflicto:** ella se niega: el corazón; él insiste.
+- **Resultado:** sí, pero. Lo ve; pero pierde una hora y diez, y ella no pudo hacer nada mientras.
+- **Decisión:** probar con su propio cuerpo («Yo tengo tiempo de sobra.»). Costo: una hora y diez y el corazón. Pregunta moral: se da vuelta hacia su padre por primera vez.
 
-### Escena 3 — La cabaña revisada (lunes 11)
-- **Objetivo de Pedro:** comprar las pastillas, llevar a Lucía a buscar ropa a Melipal y volver a trabajar.
-- **Conflicto:** al volver, la llave gira dos vueltas para abrir; él dejó una. Adentro no falta nada: la planilla está sobre la mesa, pero escuadrada con el borde, y Lucía nunca escuadra nada. Alguien entró, buscó y leyó, y no lo escondió: Pedro lee las dos vueltas y el escuadrado como lo que son en su oficio, un mensaje ("No es descuido. Quieren que sepamos que entraron."). Mudarse es avisar que lo leyeron y que tienen miedo; se quedan.
-- **Resultado:** *no, y además.* No se llevaron nada porque lo que buscaban estaba en el bolsillo de Pedro; y ahora saben que existe y que se mide.
-- **La decisión (cierra el capítulo):** darle a Lucía la astilla para que la lleve ella encima, siempre, en el pañuelo de su padre. "Usted la mide. Yo miro las puertas." **Costo:** se separa del único objeto de su padre que todavía tiene sentido, y la pone a ella en la mira. **Pregunta moral:** confiar algo heredado a una desconocida en lugar de guardarlo; la lealtad pasa de la familia a la persona que mira.
+### Escena 3 — Las dos vueltas de llave (lunes 11). Escena de reacción (a la llamada de Kreimer).
+- **Objetivo de Pedro:** que nadie sepa que están acá.
+- **Conflicto:** Kreimer llama: no hay disposición; hay una denuncia. Al volver de la farmacia, un sedán sale de la huella; la llave da dos vueltas; adentro, todo está más ordenado.
+- **Resultado:** no, y además. Saben que están ahí; y además lo dejaron saber a propósito.
+- **Decisión:** quedarse («Acá conozco las puertas») y darle a ella la astilla: «Usted la mide. Yo miro las puertas.» Costo: él pierde el objeto de su padre de su bolsillo. Pregunta moral: la guardia por la persona, no por el secreto (primera vez, sin que él lo sepa).
 
 ## Beats
-1. **Escena 1.** La planilla de Lucía, vista por Pedro: columnas a lápiz (fecha, hora, lugar, masa, pedido, sostenido, ausencia, "cortó por", notas). Una prueba por vez.
-2. Con guantes de látex, la astilla apoyada contra la pesa del péndulo de un kilo (R18: alcanza lo que toca): nada. Con una pinza: nada. Lucía anota "nada" dos veces, con la misma letra.
-3. Primera prueba con la mano desnuda, "lo que aguante": el péndulo se queda fijo en mitad del arco, no flota ni se va, quieto respecto de la mesa. A 1 min 38 s algo la distrae (el tic del cronómetro de su padre) y el péndulo sigue su arco desde donde estaba. Ella suelta y se va. Pedro cronometra desde que suelta hasta que parpadea, como ella le enseñó: 41 min.
-4. A la tarde, el patrón: sesenta segundos exactos. 25 min 40 s. Ella le pide que anote veinticinco; él anota 25 min 40 s. Discuten. Gana él: "En un parte no se redondea."
-5. Ella le pregunta qué hacía en Bariloche "de uniforme". Él contesta con demasiados datos: un curso, el nombre del instructor, el hotel, el menú del casino, la nevada de ese año.
-6. **Escena 2.** Pedro pide probar; ella se niega y le dice por qué. "Yo tengo tiempo de sobra." Ella se ríe, por primera vez.
-7. Él apoya la palma sobre la astilla, en el pañuelo, y piensa en su padre a los dieciocho. Suelta: los dedos se abren y la astilla queda en la mesa, sobre el pañuelo (R17). **La ausencia** (un instante adentro, no más de 200 palabras): agua negra hasta los muslos, un frío que deja de doler; unas manos jóvenes que hacen cueva contra el viento para prender un fósforo, y Pedro reconoce el gesto, porque su padre prendía así los cigarrillos en el muelle toda la vida; una tos corta que es la de Javier sin los años. Nada de lo que vio esa noche Javier además de eso: Pedro pidió a su padre, no la noche.
-8. Vuelve de golpe con el corazón como saliendo de una apnea. La luz cambió; la estufa se apagó; le duele el brazo. Lucía: "Una hora diez." Lo sacudió, le gritó, lo pellizcó; él no se movió y ella no vio nada.
-9. Él le cuenta lo de las manos y, después, el minuto perdido de abril, en la casa del Puerto, que le echó al corazón.
-10. **Escena 3.** Lunes: la farmacia (cuenta las pastillas en voz baja en el mostrador), la casa de Melipal, la astilla en el bolsillo de su campera, como un arma de guardia. Al volver, en la huella de ripio, se cruzan con un sedán blanco que sale, con la antena de látigo atornillada sobre el baúl; Pedro lee la patente y la busca en su libreta de tapas negras: «AD 615 JX», la del auto que lo siguió desde Neuquén (cap-07; se copia letra por letra de la línea «6/5, 09.55. RN 237. Sedán blanco, 4 p. AD 615 JX»). El sedán no tiene vidrios oscuros (deriva de cap-07 v3, A-3).
-11. La llave gira dos vueltas. Adentro, la planilla escuadrada con el borde de la mesa. Revisa ventanas, el deck, el pastillero: no falta nada. Pedro se toca el bolsillo. "No es descuido. Quieren que sepamos." Lucía quiere irse; él: "Si nos mudamos, nos siguen a la otra. Acá conozco las puertas."
-12. Le da la astilla a Lucía, en el pañuelo: "Usted la mide. Yo miro las puertas." Gancho: la llave, las dos vueltas, y la astilla, que estaba en su bolsillo.
+1. **La planilla.** Apertura en documento: la planilla de Lucía vista por Pedro, columnas a lápiz (fecha, hora, lugar, masa, pedido, sostenido, ausencia, "cortó por", notas). Una prueba por vez.
+2. **Guantes y pinza.** Con guantes, la astilla contra la pesa de un péndulo de un kilo: nada; con pinza: nada (R1). Lucía anota "nada" dos veces, con la misma letra. Pedro pregunta por qué un péndulo; ella no contesta (la línea ya la dijo en cap-08).
+3. **La mano.** Mano desnuda, "lo que aguante": el péndulo se queda fijo en la mitad del arco, quieto respecto de la mesa; a 1 min 38 s un tic del cronómetro la distrae y el péndulo sigue su arco desde donde estaba. Ella suelta y se va. Pedro cronometra desde que suelta hasta que parpadea, como ella le enseñó: 41 min.
+4. **El patrón.** A la tarde, sesenta segundos exactos: 25 min 40 s. Ella le pide que anote veinticinco. Él anota 25 min 40 s. «En un parte no se redondea.» Gana él.
+5. **«Yo tengo tiempo de sobra.»** Domingo. Pedro pide probar; ella se niega y le dice por qué (los stents, el frío). «Yo tengo tiempo de sobra.» Ella se ríe de algo que dice él por primera vez (respiro).
+6. **El puerto.** Él apoya la palma sobre la astilla en el pañuelo y piensa en su padre a los dieciocho. Suelta. **La ausencia** (un instante adentro, no más de 200 palabras, una sola vez en el libro): la dársena de Mar del Plata antes del alba, un bote de pesca con el motor en marcha, la voz de un viejo que dice «carallo» cuando se le escapa un cabo (el abuelo); unas manos jóvenes que hacen cueva contra el viento para prender un fósforo, y Pedro reconoce el gesto, porque su padre prendía así los cigarrillos en el muelle toda la vida; una tos corta que es la de Javier sin los años. No la caleta: Pedro pidió a su padre, no la noche (R3, R20).
+7. **La vuelta.** Vuelve con el corazón como saliendo de una apnea; la luz cambió; la estufa se apagó; le duele el brazo izquierdo. Lucía: «Una hora diez.» Lo sacudió, le gritó, lo pellizcó; él no se movió y ella no vio nada (R4; P-031: tocar al ausente no te mete).
+8. **El minuto de abril.** Él le cuenta el puerto en dos frases, y después el minuto perdido en la casa del Puerto, que le achacó al corazón (PF-07 empieza a moverse para ella, no para él).
+9. **La llamada.** Lunes, temprano: Kreimer llama a Lucía. Pedro ve la cara de ella mientras escucha. Cuando corta: no hay disposición el lunes; la Gerencia hizo una denuncia por la faja y el uso del instrumento; «no pude pararla» (P-139, P-143; el lector sabe en cap-26 quién la empujó).
+10. **El sedán.** La farmacia (las pastillas, sin contarlas en voz alta), la casa de Melipal (Lucía busca ropa). Al volver, en la huella de ripio, un sedán blanco con la antena de látigo sale despacio; Pedro busca la patente en su libreta: la de la ruta y la del hotel (P-002).
+11. **Dos vueltas.** La llave da dos vueltas: él había dado una. Adentro, la planilla escuadrada con el borde de la mesa; nada falta. Pedro se toca el bolsillo de la campera: la astilla está ahí. «No es descuido. Quieren que sepamos.» Ahí, y no antes, le cuenta la escalera de la casa del Puerto en una línea de parte: un suboficial de sesenta años, pelo al ras, guantes de cuero, «Disculpe, capitán» (P-141, progreso: es lo que deja a Lucía reconocerlo en cap-10). Lucía quiere irse; él: «Si nos mudamos, nos siguen a la otra. Acá conozco las puertas.»
+12. **La astilla.** Se la da en el pañuelo: «Usted la mide. Yo miro las puertas.» Gancho, peligro: alguien vino a buscarla, y estaba en su bolsillo.
 
 ## Emoción
-- **Beats 3 y 4:** miedo de Pedro al verla ausente, por acción desplazada: cronometra con una exactitud de más, discute por cuarenta segundos. Lo carga cap-08 (no la pudo despertar).
-- **Beats 7 a 9:** el pico: reconocer a su padre por un gesto de las manos. Objeto cargado: el fósforo y la cueva de las manos, que el lector vio en cap-00 (Javier le enciende un cigarrillo a Brandt "con la mano hecha cueva contra el viento"). El lector sabe para quién era ese fósforo; Pedro no ve a quién se lo prende (no ve la cara del otro: mira las manos). El texto no dice qué siente Pedro: dice lo que hace con las manos al volver (se mira las suyas).
-- **Beat 6:** calidez seca, la primera entre los dos. La carga la desconfianza de cap-08.
-- **Beats 11 y 12:** amenaza fría, por percepción alterada: Pedro nota la llave y el escuadrado antes que nada.
-- **Subtexto:** él no dice que tiene miedo por ella; dice "anote 25 min 40 s". Ella no dice que se asustó al sacudirlo; dice "una hora diez" y le muestra el brazo pellizcado como prueba de procedimiento. Pedro miente sobre 1996-1997 sin saber del todo que miente: da datos.
+- **Escena 1:** cuidado que discute; humor seco.
+- **Escena 2:** el primer golpe de Pedro: ver a su padre joven con su abuelo. Por objeto cargado: el fósforo en la mano hecha cueva (el lector lo vio en el prólogo; Pedro lo vio toda la vida en el muelle). **Subtexto:** él no dice que lloró; ella no dice que tuvo miedo.
+- **Escena 3:** amenaza quieta: lo ordenado da más miedo que lo roto.
 
 ## Respiro
-De los dos, en la escena 2: "Yo tengo tiempo de sobra.", dicho por un cardíaco de sesenta y cuatro años, y la risa de Lucía, la primera. Nace de la terquedad de él y de la exactitud de ella.
+«Yo tengo tiempo de sobra.» y la risa de Lucía (escena 2).
 
 ## Relaciones
-- **R-01 Lucía y Pedro:** de alianza a prueba a socios. Él aprende su método; ella, que él no redondea. Ella le confía su cuerpo cronometrado; él le confía la astilla.
-- **R-03 Pedro y Javier:** en su ausencia, Pedro ve a su padre a los dieciocho desde adentro: las manos, el fósforo, la voz. Lo ve; todavía no le cree.
+- **R-01 Lucía y Pedro:** de socios a prueba a socios: no redondea; ella le cronometra la ausencia; él le da la astilla. Estado: socios.
+- **R-03 Pedro y Javier:** lo ve a los dieciocho, con su abuelo. Estado: de un hijo que pregunta a uno que vio.
+- **R-05 Lucía y Kreimer** (a distancia): «no pude pararla». Estado: —.
 
 ## Escena grande
-No tiene.
+Ninguna.
 
 ## Promesas que siembra
-- **P-031** (siembra) Al ausente no se lo despierta: Lucía sacude, grita y pellizca a Pedro durante 1 h 10 min y no lo despierta; ella no ve nada.
-- **P-002** (progreso) Alguien está mirando: el sedán blanco de Neuquén en la huella, la llave con dos vueltas y la planilla escuadrada. (La patente anotada en cap-07 se paga acá.) Las dos vueltas son la firma de Ibarra, dejada a propósito: vuelven en cap-15, en la puerta de Melipal, y Lucía las lee como Pedro le enseñó.
-- **P-090** (progreso previo a la siembra de cap-29, visibilidad 1): la planilla mide también cuánto aguanta una mano (columna "sostenido", en lápiz, y la prueba que se corta a 1 min 38 s). En cap-29 Lucía la pasa en limpio; es la siembra del relevo (`revelaciones.md` §6).
-- **P-018** (progreso previo, visibilidad 1; siembra de RV-05, el sobre): Pedro da demasiados datos cuando le preguntan qué hacía en Bariloche de uniforme.
-- **Sin ID** (siembra de cap-13 y de cap-22): la tos corta de Javier sin los años, que vuelve en cap-13 dicha de frente, con una cara (P-100); y el gesto de las manos en cueva contra el viento, visto desde adentro, que el lector ata al cigarrillo de Brandt (cap-00) y que vuelve del otro lado recién en cap-22, por los ojos de Brandt (pedido en `decisiones/parte-2.md`, R-26). Cap-13 no muestra las manos.
+- **P-031** Al ausente no se lo despierta; tocarlo no te mete.
+- **P-100** (vis. 1) La cara del muchacho de dieciocho: en esta ausencia Pedro ve las manos y oye la tos, no la cara (la cara, en cap-13).
+- **P-002** (progreso) El sedán; la cabaña revisada.
 
 ## Promesas que paga
-Ninguna. (P-011 se pagó en cap-08; aquí la astilla cambia de manos, sin pago.)
+- **P-139** (de cap-01), progreso: no hay disposición; hay denuncia (pago en cap-10).
+- **P-115** (de cap-02), progreso: el minuto de abril contado.
 
 ## Pistas
-- **RV-02**, visibilidad 3: Pedro ve a su padre a los dieciocho. Parece un poder de proyectar recuerdos de quien lo toca y de los suyos, no un registro.
-- **PF-15** (lo que muestra lo pone quien lo toca o el lugar) se sostiene por su mitad de quien lo toca: Pedro pidió ver a su padre y lo vio.
-- **RV-05, el sobre**, visibilidad 1: la mentira con demasiados datos.
-- **R19**, opcional: la pinza no lo activa (se muestra sin comentario).
+- **RV-02** (vis. 3): Pedro ve a su padre a los dieciocho; parece que la astilla proyecta recuerdos de quien la tocó (se lee como poder, no como registro).
+- **RV-05** (vis. 1): «no pude pararla».
+- **PF-07** (el corazón, la vejez): para Lucía empieza a dudar.
 
 ## Revelación
-Nada de la historia secreta. El lector aprende el precio con número (el patrón: un kilo, un minuto, unos veinticinco minutos de ausencia en Bariloche) y que el objeto le muestra a Pedro a su padre en 1945. El escritor no lee ninguna pieza HS para este capítulo.
+El lector aprende el precio con número y que la astilla muestra a quien la tocó. Ninguna pieza de la historia secreta.
 
 ## Recordatorios
-- **El corazón de Pedro** (cap-02, cap-07): las pastillas contadas en voz baja en el mostrador de la farmacia; el sobresalto al volver de la ausencia.
-- **La caja de lata y el minuto de abril** (cap-04): reactivados por la confesión de Pedro, en una frase, no en un resumen.
-- **Malena** (cap-07): sin escena; no hace falta (vuelve en cap-11).
-- **Para el escritor, cómo se entera la Custodia** (deriva de cap-07 v3, A-9): de la astilla se entera acá, por Ibarra y la planilla, y por ninguna otra vía. Valeria sigue del teléfono de Pedro las llamadas, los mensajes y la ubicación (`decisiones/parte-2.md`, R-11), no la galería de fotos ni la cuenta de correo (R-39); la casilla del Centro la lee la revisión de la CNEA, que no es la Custodia, y la foto de la astilla queda ahí como una piedra más entre cien; el empleado de la casa de fotocopias de la Mitre no vuelve. El sedán que dejó de estar en el espejo y reapareció en cap-07 no se explica en página.
+- **La casa del Puerto** (cap-04): en una frase de Pedro.
+- **Kreimer** (cap-08): por teléfono.
 
 ## Exposición
-- **NECESARIO 1:** el patrón: un kilo quieto un minuto cuesta unos veinticinco minutos de ausencia. **Vía:** documento (la planilla) con conflicto (la discusión por el redondeo).
-- **NECESARIO 2:** al ausente no se lo despierta. **Vía:** conflicto (Lucía lo sacude; el brazo pellizcado como prueba).
-- **NECESARIO 3:** alguien entró y sabe. **Vía:** hallazgo (la llave, la planilla escuadrada).
-- **TEXTURA:** cómo se arma un péndulo patrón con material de laboratorio (un dato, si el dossier lo trae).
+1. **NECESARIO:** el patrón: un kilo quieto un minuto cuesta unos veinticinco minutos de ausencia. Vía: documento con conflicto (el redondeo).
+2. **NECESARIO:** la astilla muestra a quien la tocó, a quien la toca y pide. Vía: acción (la ausencia de Pedro).
+3. **NECESARIO:** la Custodia sabe dónde están. Vía: hallazgo (las dos vueltas).
+- TEXTURA: la farmacia; el pronóstico; la cabaña.
 
 ## Reglas del objeto en juego
-- **R1.** Con guantes, nada; sin contacto de piel, ningún efecto.
-- **R19** (opcional). Con una pinza, nada: no responde a una herramienta.
-- **R5.** El péndulo queda fijo respecto de la mesa, en mitad del arco; cuando la atención se corta, sigue desde donde quedó.
-- **R2.** Sostener cuesta mientras dura; la atención se quiebra con un pensamiento que se mete (el tic del cronómetro) y el costo se cobra al soltar. Hablar no se prueba aquí (es de cap-29).
-- **R3 y R7.** Pedro quiere ver a su padre y lo ve en la ausencia; Lucía, despierta, no ve nada.
-- **R20.** La astilla da lo suyo: la noche de Javier desde adentro.
-- **R4.** Sacudirlo, gritarle, pellizcarlo: nada.
-- **Costos** (`sistema.md` §6): patrón ~25 min (25 min 40 s); la prueba de 1 min 38 s, ~41 min; Pedro, mostrar, 1 h 10 min.
-- **No resuelve nada.**
+R1 (guantes y pinza: nada), R2 (ausencia al soltar, con número), R3 (lo que se pide elige: quietud del péndulo; ver a su padre), R4, R5 (quieto, no levantado), R7 y R20 (ve a quien la tocó; lejos de donde pasó, un fragmento). R19 opcional (un aparato no la activa): no entra.
 
 ## Apertura
-**En documento:** la planilla de Lucía, vista por Pedro, con las columnas a lápiz y las dos primeras filas que dicen "nada". (Cap-08 abrió en diálogo.) **Eco del epígrafe:** Richter vio la bola de acero quieta una hora y nadie más la vio; acá el péndulo se queda quieto y hay un testigo con un cronómetro que se niega a redondear.
+**En documento:** la planilla. Distinta de cap-08 (continuación directa).
 
 ## Gancho final
-**Peligro.** La llave gira dos vueltas; él dejó una. Alguien entró, leyó la planilla, buscó la astilla, y la astilla estaba en el bolsillo de Pedro. Ahora la lleva Lucía. (Cap-08 cerró en revelación; cap-10 cierra en decisión.)
+**Peligro:** buscaron la astilla y estaba en su bolsillo. La astilla pasa de mano antes del gancho: el gancho es la amenaza, no el objeto.
 
 ## Necesidades de investigación
-1. **Péndulo patrón:** cómo arma Lucía una prueba repetible con material de laboratorio (masa de un kilo, soporte, cómo se mide la detención sin instrumentos del Centro) (`sistema.md` §11.7).
-2. **Villa Los Coihues en mayo:** cabañas de alquiler en temporada baja, distancia al centro de Bariloche, cerraduras de doble paleta, acceso por ripio.
-3. **Un cardíaco con dos stents que vuelve de una apnea de una hora:** qué siente al volver (palpitaciones, sudor frío), sin diagnóstico.
-4. **Farmacias de Bariloche:** si un jubilado de la Armada sin obra social compra su medicación por receta archivada de otra provincia (la obra social se disolvió en febrero; `patagonia-hoy.md`).
+1. Un péndulo de un kilo casero (de qué se cuelga en una cabaña; período razonable) para que "quieto en la mitad del arco" se vea bien.
+2. Síntomas de un hombre con dos stents después de una apnea de una hora (dolor en el brazo, pulso irregular) sin que sea un infarto.
