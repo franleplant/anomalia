@@ -134,7 +134,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | cap | beat | estado |
 |---|---|---|
 | 00 | (Javier joven.) Detiene el cajón, firma el recibo, oye "Usted estaba de guardia" y guarda el recibo devuelto. | — |
-| 02 | El domingo, el caldo, "meu fillo"; Javier dice cosas en un alemán que no habla; Pedro no le cree. | un hijo que cumple |
+| 02 | La visita es el sábado 18, adelantada por la administración (no es una falta: el domingo 19 vacía la casa); sin caldo esa semana; Javier dice cosas en un alemán que no habla; Pedro no le cree. | un hijo que cumple |
 | 04 | La caja de lata, el recibo, la astilla; el domingo, Pedro pide él el cuaderno y hace la pregunta a medias, sin el papel; el viejo se calla y se agita. | el hijo empieza a buscar |
 | 07 | Javier tapa la astilla con el pañuelo y apoya la mano: "Nicht ansehen"; "El chico guardó la astilla", mirándolo; "Eso es mío", con la foto de Amparo. | — |
 | 09 | En su ausencia, Pedro ve las manos de su padre a los dieciocho haciendo cueva para el fósforo. | lo ve |
@@ -465,7 +465,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | 04 | Pedro le pide las entradas de marzo; Rosa imita mal el ruido del caballo; a la noche llama: "El chico guardó la astilla", con la hora y la causa. | — |
 | 07 | Rosa anota las dos frases con la hora; vuelve a poner la foto de Amparo en la caja y la caja en el ropero. | — |
 | 11 | En vez de llamar a la médica, les da las fotocopias que ya tenía hechas; desde acá el registro sale de la residencia. | — |
-| 16 | Pedro falta un domingo por primera vez; Rosa: Javier preguntó por "el cabo"; le guarda el caldo. | — |
+| 16 | Pedro falta un domingo; Rosa: Javier preguntó por "el cabo"; le guarda el caldo. (El 19 de abril de cap-02 no cuenta como falta: fue visita adelantada al sábado 18.) | — |
 | 18 | Rosa le sirve el caldo del domingo; Javier: "Sin novedad, señor." | — |
 | 24 | El cuaderno de Rosa pone a Pedro a buscar ("Lesen"); el traductor del teléfono de Rosa; Rosa anota "Este no lo quemé"; le da el repasador; "El doctor no lo deja viajar, mi hijo." | — |
 | 28 | Rosa en la mesa cuando Javier dice "Miré"; lo anota en verde. | — |

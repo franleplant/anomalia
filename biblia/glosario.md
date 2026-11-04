@@ -20,9 +20,9 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el General | el General |  | cap-00 | solo en boca del de civil; mayúscula |
 | el Comando | el Comando | | — | mayúscula |
 | la Escuadra | la Escuadra | | — | mayúscula |
-| Base Naval Mar del Plata | Base Naval Mar del Plata; la Base | | — | «la Base» con mayúscula |
-| San Antonio Este | San Antonio Este | puesto del destacamento; lugar del recibo | — | |
-| golfo San Matías | el golfo San Matías | | — | |
+| Base Naval Mar del Plata | Base Naval Mar del Plata; la Base | | cap-02 | «la Base» con mayúscula |
+| San Antonio Este | San Antonio Este | puesto del destacamento; lugar del recibo | cap-02 | |
+| golfo San Matías | el golfo San Matías | | cap-02 | |
 | la playa exterior | la playa exterior | playa al pie del médano, fuera de la caleta | — | minúscula |
 | isla Huemul | isla Huemul |  | cap-00 | «isla» en minúscula; en cap-00, «La isla Huemul» y «la isla» |
 | Laboratorio 2 | Laboratorio 2 | pabellón de Huemul | cap-00 | número en cifra |
@@ -32,14 +32,14 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Yacimiento Huemul (Mendoza) | «Muestras de mineral. Yacimiento Huemul (Mendoza)» | rótulo del cajón de 1952 (HS-11) | cap-00 | texto que se repite idéntico |
 | «Explosivo» | «Explosivo» | rótulo de los tres cajones chicos | cap-00 | en letra roja |
 | recibo de San Antonio Este | «San Antonio Este, 7 de julio de 1945.» / «Recibí del suboficial navegante del submarino alemán, cuyo número no consta, un (1) cuaderno de navegación en idioma alemán, para su destrucción.» | | — | texto que se repite idéntico; se transcribe una sola vez (cap-02); firmado el 6, fechado el 7 |
-| Mro. Javier Freire | «Mro. Javier Freire» | aclaración de la firma del testigo, con letra de Zubiría | — | texto que se repite idéntico |
+| Mro. Javier Freire | «Mro. Javier Freire» | aclaración de la firma del testigo, con letra de Zubiría | cap-02 | texto que se repite idéntico |
 | Lesen. Jemand soll lesen. | «Lesen. Jemand soll lesen.» | lo que Dalldorf le dice a Javier | cap-00 | sin traducción en página; en cap-00 partida por la acotación y en cursiva: «—*Lesen* —le dijo, bajo—. *Jemand soll lesen*.» |
 | Nicht ansehen | «Nicht ansehen» | | — | en el prólogo queda el acto, no las palabras (rediseño, punto 1) |
 | Mann / Kiste | «Mann», «Kiste» | palabras que Javier pesca de la frase de Vogel | cap-00 |  |
 | Hilfe | *Hilfe* | lo que Brandt le pide a Tomás en la cámara (1952) | cap-00 | criterio de cursiva del alemán: hoja de estilo |
 | Es schreibt mit | «Es schreibt mit» | | — | |
-| Ana Levín, Breslau | Ana Levín, Breslau | como lo oye Javier (Hanna Lewin, de Breslau) | — | grafía castellanizada; no es el nombre canónico |
-| Breslau | Breslau | | — | |
+| Ana Levín, Breslau | Ana Levín, Breslau | como lo oye Javier (Hanna Lewin, de Breslau) | cap-02 | grafía castellanizada; no es el nombre canónico; en cap-02, en la entrada del 9/3: «Ana Levín, Breslau.» |
+| Breslau | Breslau | | cap-02 | |
 | tosca | tosca |  | cap-00 |  |
 | malacate | malacate |  | cap-00 |  |
 | entibado | entibado |  | cap-00 |  |
@@ -102,35 +102,59 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | planilla de reservas | la planilla de reservas | de la sala del TOF-SIMS | cap-01 | |
 | desecador | el desecador | | — | |
 | el cronómetro | el cronómetro (de su padre) | de Raúl, de Lucía | cap-01 | «el cronómetro de bolsillo de su padre, el de tapa de acero con una abolladura vieja en el borde»; lo lleva en el bolsillo del pantalón |
-| Pedro Freire | Pedro (Freire) | hijo de Javier, capitán de navío retirado de la Armada | — | |
+| Pedro Freire | Pedro (Freire) | hijo de Javier, capitán de navío retirado de la Armada | cap-02 | |
 | capitán de navío (R) | «capitán de navío (R)» | | — | |
-| capitán de corbeta | capitán de corbeta | grado de Zubiría | — | minúscula |
-| Rosa | Rosa (Benítez) | enfermera de Los Tilos; anota lo que dice Javier | — | |
-| cuaderno de Rosa | el cuaderno (de tapa azul) | | — | entradas en birome verde |
-| entradas del cuaderno de Rosa | esquema: fecha, hora con punto, «Dijo:» | | — | ver `decisiones.md`; la del 28/3, texto que se repite idéntico: «28/3, 03.40. Hizo un ruido con la lengua, como para llamar a un caballo. Lo repitió tres veces. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo.» (fichas de cap-11, cap-99) |
-| es shraib mit | «es shraib mit» | como escribe Rosa lo que oye (*Es schreibt mit*) | — | |
-| escribe junto | «escribe junto» | lo que da el traductor | — | |
-| el nueve de febrero | «El nueve de febrero» | | — | en letras |
+| capitán de corbeta | capitán de corbeta | grado de Zubiría | cap-02 | minúscula; en cap-02, «C.C.» como abreviatura (Pedro la usó cuatro años en sus partes) |
+| Rosa | Rosa (Benítez) | enfermera de Los Tilos; anota lo que dice Javier | cap-02 | |
+| cuaderno de Rosa | el cuaderno (de tapa azul) | | cap-02 | entradas en birome verde; en cap-02, «un cuaderno escolar de tapa azul, de los de cuadritos», con la etiqueta «Don Javier» en birome verde |
+| entradas del cuaderno de Rosa | esquema: fecha, hora con punto, «Dijo:» | | cap-02 | ver `decisiones.md`; la del 28/3, texto que se repite idéntico: «28/3, 03.40. Hizo un ruido con la lengua, como para llamar a un caballo. Lo repitió tres veces. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo.» (fichas de cap-11, cap-99); en cap-02, tres en bloque citado y «Usted estaba de guardia» entre comillas en la narración (forma única pendiente de la hoja de estilo, P-095) |
+| es shraib mit | «es shraib mit» | como escribe Rosa lo que oye (*Es schreibt mit*) | cap-02 | en cap-02, en redonda dentro del bloque citado |
+| escribe junto | «escribe junto» | lo que da el traductor | cap-02 | en cap-02, Pedro lo dice: «Escribe junto.»; el traductor, con la grafía de Rosa, da «compártelo conmigo» |
+| el nueve de febrero | «El nueve de febrero» | | cap-02 | en letras |
 | suai, drai, jérshel | «suai», «drai», «jérshel» | cómo le suenan a Rosa tres palabras de la cuenta de Javier | — | con la tilde de «jérshel» |
-| Amparo | Amparo | madre de Pedro, mujer de Javier | — | |
+| Amparo | Amparo | madre de Pedro, mujer de Javier | cap-02 | |
 | Silvia | Silvia | mujer de Pedro, muerta | — | |
-| Malena | Malena (Freire) | hija de Pedro, periodista de *La Sonda* | — | |
-| Residencia Los Tilos | Residencia Los Tilos; Los Tilos | residencia geriátrica de Javier en Mar del Plata | — | |
-| office | el office (de enfermería) | de Los Tilos | — | sin cursiva |
-| la sala común | la sala común | de Los Tilos | — | minúscula |
+| Malena | Malena (Freire) | hija de Pedro, periodista de *La Sonda* | cap-02 | |
+| Residencia Los Tilos | Residencia Los Tilos; Los Tilos | residencia geriátrica de Javier en Mar del Plata | cap-02 | |
+| office | el office (de enfermería) | de Los Tilos | cap-02 | sin cursiva |
+| la sala común | la sala común | de Los Tilos | cap-02 | minúscula |
+| la administradora | la administradora (de Los Tilos) | dirige la administración de Los Tilos; trata a Pedro de «don Pedro» | cap-02 | sin nombre; minúscula |
+| don Pedro | «don Pedro» | cómo lo llaman en Los Tilos | cap-02 | |
+| alta administrativa | «alta administrativa»; el alta | lo que Los Tilos amenaza con dar a Javier | cap-02 | la ley provincial no conoce la palabra (habla de ingreso, egreso y baja) |
+| Segundo aviso | «Ref.: Residente Javier Freire. Segundo aviso.» | la carta de Los Tilos del 15/4/2026 | cap-02 | texto que se repite idéntico, como el de la línea siguiente |
+| saldo impago | «Se registra a la fecha un saldo impago de dos (2) cuotas mensuales (marzo y abril de 2026), concepto: Cuota básica + dependencia.» | la carta de Los Tilos | cap-02 | texto que se repite idéntico |
+| compromiso privado de pago | «COMPROMISO PRIVADO DE PAGO» | lo que Pedro firma en Los Tilos el 18/4 | cap-02 | en mayúsculas en el documento; en la narración, minúscula |
+| p.p. Javier Freire | «p.p. Javier Freire» | cómo firma Pedro por su padre | cap-02 | minúsculas con puntos |
+| poder general amplio | poder general amplio de administración y disposición | el poder de 2021 de Javier a Pedro | cap-02 | «el poder» |
+| la carpeta de los papeles de su padre | la carpeta (de los papeles de su padre) | de Pedro | cap-02 | |
 | la pieza de Javier | la pieza de Javier | en Los Tilos | — | |
-| *deck* | el *deck* (de Los Tilos) | | — | en cursiva |
+| *deck* | el *deck* (de Los Tilos) | | cap-02 | en cursiva |
 | DNU 88/2026 | DNU 88/2026 | decreto de la disolución de la obra social militar | — | sigla sin puntos |
-| haber | el haber | lo que cobra Pedro como retirado | — | nunca «jubilación» |
-| *La Sonda* | *La Sonda* | medio digital donde publica Malena | — | cursiva, con el artículo dentro |
-| cadena de custodia | cadena de custodia | | — | minúscula |
-| A. Zubiría, C.C. | «A. Zubiría, C.C.» | firma del remito de 1953 | — | texto que se repite idéntico |
+| haber | el haber | lo que cobra Pedro como retirado | cap-02 | nunca «jubilación» |
+| *La Sonda* | *La Sonda* | medio digital donde publica Malena | cap-02 | cursiva, con el artículo dentro |
+| cadena de custodia | cadena de custodia | | cap-02 | minúscula |
+| A. Zubiría, C.C. | «A. Zubiría, C.C.» | firma del remito de 1953 | cap-02 | texto que se repite idéntico; también firma del recibo de San Antonio Este (cap-02) |
 | Servicio de Informaciones Navales | Servicio de Informaciones Navales | | — | mayúsculas iniciales |
-| caja de lata | la caja de lata (de galletitas) | caja de Javier con papeles | — | |
-| casa del Puerto | la casa del Puerto | casa de la familia Freire en Mar del Plata | — | «Puerto» con mayúscula |
-| caldo | caldo (gallego) | | — | |
-| el submarino | el submarino (amarrado en la Base) | | — | |
-| lanchas amarillas | las lanchas amarillas | flota costera del puerto | — | |
+| caja de lata | la caja de lata (de galletitas) | caja de Javier con papeles | cap-02 | en cap-02 siempre «la lata» o «una lata de galletitas»; nunca «caja» |
+| casa del Puerto | la casa del Puerto | casa de la familia Freire en Mar del Plata | cap-02 | «Puerto» con mayúscula |
+| barrio del Puerto | el barrio del Puerto | Mar del Plata | cap-02 | «Puerto» con mayúscula |
+| la banquina | la banquina (de los pescadores) | del puerto de Mar del Plata | cap-02 | |
+| escollera Sur | la escollera Sur | Mar del Plata, con el farol en la punta | cap-02 | «Sur» con mayúscula |
+| *Salta* | el *Salta* | el submarino amarrado solo en la dársena de la Base | cap-02 | en cursiva |
+| guardia de alba | la guardia de alba | la que Pedro hace de cuatro a ocho | cap-02 | |
+| Aldosivi | Aldosivi | club de fútbol de Mar del Plata | cap-02 | |
+| la inmobiliaria de la Independencia | una inmobiliaria de la Independencia | tasa la casa del Puerto | cap-02 | «la Independencia», la avenida |
+| la playa de los pescadores | la playa de los pescadores | donde Malena aprendió a nadar | cap-02 | minúscula |
+| el cuarto chico | el cuarto chico (del fondo) | de la casa del Puerto; de Malena en los veranos | cap-02 | |
+| la cama turca | la cama turca | del cuarto chico | cap-02 | |
+| dormitorio de los abuelos | el dormitorio de los abuelos | arriba, en la casa del Puerto | cap-02 | |
+| la olla del caldo | la olla (de aluminio) del caldo | de Amparo | cap-02 | |
+| la radio de Amparo | la radio (a transistores, color crema) | en la sala de la casa del Puerto | cap-02 | |
+| el reloj de la cocina | el reloj (eléctrico) de la cocina; el de su madre | con segundero rojo | cap-02 | |
+| grelos | «grelos» | lo que diría una receta de Galicia | cap-02 | entre comillas en la narración |
+| caldo | caldo (gallego) | | cap-02 | |
+| el submarino | el submarino (amarrado en la Base) | | cap-02 | en cap-02, el *Salta* |
+| lanchas amarillas | las lanchas amarillas | flota costera del puerto | cap-02 | |
 | Gastón | Gastón (Quiroga) | geofísico del Centro, amigo de Lucía | — | |
 | Susana | Susana (Lombardi de Etchart) | la madre de Lucía | — | |
 | Raúl Etchart | Raúl Etchart | padre de Lucía, muerto en 2004 | — | en cap-01 no se lo nombra: «su padre» y la firma «R. E.» |
@@ -146,10 +170,17 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | pronóstico geomagnético | el pronóstico geomagnético | | — | |
 | la Anomalía | la Anomalía | la Anomalía Magnética del Atlántico Sur | — | mayúscula |
 | Hermanus | Hermanus | estación geomagnética de Sudáfrica | — | |
-| Ernesto Olaciregui | Olaciregui (Ernesto) | jefe de la Custodia; mentor de Pedro y padrino de Malena | — | «Pedrito» |
+| Ernesto Olaciregui | Olaciregui (Ernesto) | jefe de la Custodia; mentor de Pedro y padrino de Malena | cap-02 | «Pedrito» |
 | carallo | *carallo* | palabrota gallega | — | en cursiva |
-| atado de papeles de servicio | el atado (de papeles de servicio) | en la caja de lata | — | |
-| la astilla | la astilla | lo que hay en el pañuelo de Javier | — | |
+| Meu fillo | *Meu fillo* | «mi hijo» en gallego; Javier a Pedro | cap-02 | en cursiva |
+| mi hijo | «Mi hijo» | cómo le dice Rosa a Pedro | cap-02 | |
+| Ndeee | *Ndeee* | guaraní, de Rosa, para reírse y para retar | cap-02 | en cursiva, tres e |
+| Afirmativo | «Afirmativo.» | Pedro, en broma | cap-02 | |
+| compártelo conmigo | «compártelo conmigo» | lo que da el traductor la primera vez | cap-02 | |
+| *stents* | los *stents* | del corazón de Pedro | cap-02 | en cursiva |
+| Richter | Richter | Ronald Richter | cap-02 | primera vez nombrado en página, por Malena: «las de Richter» |
+| atado de papeles de servicio | el atado (de papeles de servicio) | en la caja de lata | cap-02 | |
+| la astilla | la astilla | lo que hay en el pañuelo de Javier | cap-02 | |
 | el pañuelo | el pañuelo (de Javier) |  | cap-00 | en cap-00, «su propio pañuelo», sin la palabra astilla |
 | Solicitud de consulta | «Solicitud de consulta» | la hoja de pedido de la biblioteca de la Base | — | texto que se repite idéntico (cap-18 la vuelve a mostrar) |
 | No está disponible | «No está disponible» | | — | texto que se repite idéntico |
@@ -157,7 +188,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | San Telmo | San Telmo | | — | |
 | Centro Naval | el Centro Naval | el club de oficiales | — | mayúsculas |
 | *Nimitz* | el *Nimitz* | el portaaviones frente a Mar del Plata | — | en cursiva |
-| Prensa del Centro | «De Prensa del Centro» | lo que Malena dice que es su fuente | — | |
+| Prensa del Centro | «De Prensa del Centro» | lo que Malena dice que es su fuente | cap-02 | |
 | Ibarra | Ibarra | custodio, el de los guantes | — | sin nombre en página en la escalera: «Disculpe, capitán.» |
 | Facundo | Facundo (Tello) | dueño del ahumadero de Colonia Suiza | — | |
 | ahumadero de Colonia Suiza | el ahumadero (de Facundo) | | — | |
@@ -189,7 +220,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Garmendia | Garmendia; «el Tito Garmendia» | compañero de promoción de Pedro, en Punta Alta | — | pendiente del modo riesgos |
 | Humberto Primo | «Humberto Primo al cuatrocientos» | | — | pendiente del modo riesgos |
 | Punta Alta | Punta Alta | | — | |
-| Bahía Blanca | Bahía Blanca | | — | |
+| Bahía Blanca | Bahía Blanca | | cap-02 | |
 | Neuquén | Neuquén | | — | |
 | el Alto Valle | el Alto Valle | | — | mayúsculas |
 | El Chocón | El Chocón | | — | |
@@ -198,8 +229,8 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la ruta 40 | la ruta 40 | | — | |
 | la libreta | la libreta (de tapas negras) | de Pedro | — | |
 | el sedán blanco | el sedán (blanco) | el auto de la Custodia que sigue a Pedro | — | |
-| la regla | la regla (de veinte centímetros) | de Pedro | — | |
-| el cardiólogo | el cardiólogo | médico de Pedro en Mar del Plata | — | sin nombre |
+| la regla | la regla (de veinte centímetros) | de Pedro | cap-02 | en cap-02 la regla es de Malena: «una regla de plástico transparente» |
+| el cardiólogo | el cardiólogo | médico de Pedro en Mar del Plata | cap-02 | sin nombre |
 | la calle Mitre | la Mitre; la calle Mitre | Bariloche | — | |
 | Hotel Ñirihuau | el Hotel Ñirihuau | hotel inventado de Bariloche (`biblia/lugares.md`) | — | con eñe y tilde en la u; pendiente del modo riesgos |
 | Goya | Goya | pueblo de Corrientes de donde es Montiel | cap-00 | |
