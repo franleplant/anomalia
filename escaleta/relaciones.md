@@ -224,7 +224,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 **Beats.**
 | cap | beat | estado |
 |---|---|---|
-| 02 | (A distancia.) El nombre en el teléfono, con el «lo que necesites» de las fiestas; Pedro no lo llama. "El padrino" en boca de Malena. | mentor, a distancia |
+| 02 | (A distancia.) El nombre en el teléfono, con el «lo que necesites» que Olaciregui le dijo en el velorio de Silvia (2021), «con las dos manos encima de la suya»; Pedro no lo llama (deriva de cap-02 v3, A-1; la llamada de las fiestas de 2025 es texto archivado). "El padrino" en boca de Malena. | mentor, a distancia |
 | 04 | Pedro pregunta a la mañana por el hombre de la escalera en el café del puerto; la llamada al mediodía; el té de las cinco en el Centro Naval: la mano con las dos, la nena, el centenario, «Me dijo la nena que vendés lo del Puerto. Tu viejo guardaba todo, ¿no?» (P-153), «Cuando entré yo, Pedro, los de la guerra eran retratos.», la oferta, «Negativo.»; el martes a la noche, la mentira (Bahía Blanca, el Tito). | mentor, ya mentido |
 | 07 | Domingo 3, al desayuno: «¿Y el Tito? ¿Cómo anda de la cadera?»; «Cuidate.» | mentira descubierta |
 | 11 | Pedro le pide algo por primera vez y paga con su padre ("mi viejo cumplió"); Olaciregui en la vereda: "Saludala a Lucía, que no se olvide de comer." "Tu viejo fue un buen marinero, Pedro. Cumplió." | advertencia con cariño |

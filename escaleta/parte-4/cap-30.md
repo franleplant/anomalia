@@ -92,7 +92,7 @@ Ninguna (la playa de caps. 32 a 34 es la EG-5; acá solo se ve de lejos).
 - **P-023** (los dieciséis del U-977 y el bote de Mar del Sur): señuelos de MARINO; los dieciséis desembarcaron en Noruega (HECHO).
 - **P-079** (el guante de Ibarra, cap-10): Pedro reconoce en los guantes de cuero de Ibarra, al timón, el guante que Lucía levantó del asfalto y le mostró; no dice nada (beat 9). El eco de cap-34 (Ibarra no se saca los guantes) queda con su primer término.
 - **P-102** («Hice ruido.», cap-14): Olaciregui, de costado, en la oferta: «El ruido lo hice yo, para que miraran el circo y no el lago»; la filtración de la cifra de Lucía fue un cálculo suyo, con lo que salió del escritorio de Kreimer (beat 10). Eco de la palabra de la siembra; Pedro no contesta.
-- **P-152** («Por qué ahora y no en ochenta años», cap-04; progreso en cap-18): Olaciregui, en la oferta (beat 10): la astilla se dejó con Javier mientras era una piedra; la cifra de Lucía la volvió otra cosa. Una línea, de costado, pegada al ruido de P-102.
+- **P-152** (siembra en cap-02, ancla de la página: «Ochenta años sin que nadie de la Armada preguntara por esa lata, y la venían a buscar a días de que la casa cambiara de dueño.»; deriva de cap-02 v3, A-9; progreso en cap-18). El eco toma esas palabras; Pedro no sabe de 1970 hasta cap-18, así que su «ochenta años» era su creencia: Olaciregui, en la oferta (beat 10): la astilla se dejó con Javier mientras era una piedra; la cifra de Lucía la volvió otra cosa. Una línea, de costado, pegada al ruido de P-102.
 - **P-062** (el bote de goma cortado a cuchillo en la caleta): el bote que faltaba del U-530 quedó en la caleta, según la declaración de un tripulante de 1945; el lector lo vio en cap-00.
 
 ## Pistas

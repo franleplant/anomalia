@@ -1,0 +1,175 @@
+# Estado de los hilos después de cap-02
+
+Foto del estado del libro **después de cap-02** («La casa del Puerto»), sobre el texto cerrado en `capitulos/cap-02.md` (v6, ficha de la tercera reescritura del 2026-11-05; escena de la escalera según `informes/ancla-escalera.md`). Solo lo que está en página; lo que todavía no se reveló no entra.
+
+## Hilos
+
+| hilo | dónde está | capítulos sin moverse |
+|---|---|---|
+| H-01 El objeto y sus reglas | Primer uso en el presente: Pedro levanta la astilla con la mano desnuda en la cocina de la casa del Puerto, mirándola, sin pedir nada, y el reloj de Amparo avanza una raya que para él fueron «dos segundos» (R1, R2 en su piso; dentro de la Anomalía). La astilla está tibia a través de la tela. Javier la tapa y no la mira (R16 de fondo, sin sentido todavía). Nadie la une con S-114 ni con el cajón; el lector puede | 0 |
+| H-02 La bitácora | El recibo «para su destrucción», única transcripción, en la caja de lata; nadie firma que se haya quemado. El manual atado con piolín, sin desatar (P-063, vis. 1), sube al ropero de Javier en Los Tilos (vis. 2) | 0 |
+| H-03 El topo | Sin mover (Kreimer no aparece) | 1 |
+| H-04 La galería y Tomás | Sin mover | 2 |
+| H-05 La Custodia y la extracción | Efecto visible: un hombre con llave y guantes entra a la casa del Puerto la madrugada del lunes 20, va al ropero vacío, le da el grado a Pedro y se va. «el padrino» sabe la venta por Malena. Ninguna organización nombrada | 0 |
+| H-06 Wade Meridian | No empezó | — |
+| H-07 El Umbral | No empezó | — |
+| H-08 La cortina de Hitler | Epígrafe de cap-02 (MARINO, los dieciséis del U-977, el bote de Mar del Sud, la embajada que prefiere el relato del informante); la página no la toca | 0 |
+| H-09 Raúl y 2003 | Sin mover | 1 |
+| H-10 Pedro y la Armada | Abre: la obra social militar disuelta; «Cumplió.» / «Eso dicen todos los de la Base.»; el suboficial que se cuadra; «Ochenta años sin que nadie de la Armada preguntara por esa lata»; no llama a la guardia de la Base y busca afuera (la nota) | 0 |
+| H-11 La Anomalía | No empezó por su nombre (el minuto ocurre dentro de ella) | — |
+| H-12 Hanna y los nombres | Abre: «es shraib mit», «El nueve de febrero», «Ana Levín, Breslau» («La nombra de noche.») en el cuaderno de Rosa | 0 |
+| H-13 La ley | No empezó | — |
+| H-14 La mujer de la bahía | Sin mover (epígrafe del prólogo) | 2 |
+| H-15 La guardia | Abre tenue: «12/4, 16.20. Dijo: Usted estaba de guardia»; la escollera antes del alba; el sueño de pie «como en las guardias de cadete»; la silla de cara al patio. La guardia de cuatro no se muestra (P-039) | 0 |
+| H-16 Los epígrafes | Epígrafe de cap-02 en página | 0 |
+
+## Facciones
+
+| facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
+|---|---|---|---|
+| La Custodia | Un hombre de guantes, con llave, entra a la casa del Puerto la madrugada del lunes 20, encuentra vacío el estante del ropero y se va después de la pelea | Coincide (`facciones.md`, sáb 18 a lun 20/4): Malena le contó la venta a Olaciregui; Olaciregui pidió en Los Tilos las llaves de Javier el sábado 18 (fuera de página, P-159); manda a Ibarra por la «piedra negra». No sabe adónde fue la lata ni si Pedro la abrió. El lunes 20: el café del puerto, el té a las cinco (cap-04) | — |
+| Wade Meridian | Nada | Entra en cap-06 | — |
+| Comunidad del Umbral | Nada | Entra en cap-08 | — |
+| Iriarte y la televisión | Nada | Parte Dos | — |
+| Instituciones | Los Tilos: el segundo aviso, la garantía, el compromiso; un decreto disolvió la obra social militar en febrero; la inmobiliaria va el lunes a sacar fotos | — | — |
+| Prensa | La nota de Malena en *La Sonda* (domingo 19) | Coincide | — |
+
+## Arcos
+
+| personaje | dónde está | dónde debería estar |
+|---|---|---|
+| Pedro Freire | De hijo que paga y visita a uno que busca: firma la casa como garantía sin pedirle nada a nadie, no entra a ver a su padre el sábado, el domingo le muestra la astilla; le saca el recibo a Malena antes de la foto; pelea en la escalera; no llama a la guardia y lee la nota hasta el nombre de Lucía | En su lugar |
+| Malena Freire | Pelea la venta, ofrece plata, graba, llamó al padrino; ve el recibo con su Zubiría y se va sin la foto; a la noche no le da la fuente | En su lugar (distancia con herida) |
+| Javier Freire | Mudo salvo «*Nicht ansehen*.», «Eso es mío.» y «*Carallo*»; tapa la astilla, se queda con la foto | En su lugar |
+| Rosa Benítez | Registra; le pide a Pedro que se acuerde por él; frena su mano: «Así no.» | En su lugar |
+| Lucía Etchart | No aparece; Pedro sabe su nombre | Reabre en cap-03 |
+
+## Lo que el lector ya vio de la historia secreta
+
+- Todo lo de las fotos de cap-00 y cap-01.
+- El papel que Javier firmó «De testigo» sin leer en cap-00 es un recibo de Zubiría por un cuaderno de navegación alemán «para su destrucción», fechado en San Antonio Este el 7/7/1945; nadie firma que se haya destruido, y el lector vio a Zubiría guardárselo en el capote (PF-03).
+- Lo que Javier tenía tibio en el pañuelo es una astilla gris, mate, del largo de un dedo; quien la toca mirándola pierde tiempo.
+- Javier, a los noventa y tantos, dice en sueños cosas en alemán y un nombre, «Ana Levín, Breslau»; le dijo a Rosa «Usted estaba de guardia».
+- Javier guardó ochenta años la lata y la bajaba una vez por año sin abrirla delante de nadie.
+- Alguien de la Armada, con llave, buscó la lata la noche en que la casa se vaciaba.
+- Lo que el lector **no** vio: quién mandó al hombre de la escalera ni su nombre, de quién era la llave, qué es el manual, quién es Ana Levín, qué significa «*Nicht ansehen*», cómo volvió el recibo a manos de Javier, de dónde sacó Malena el dato.
+
+## Curva de tensión
+
+| cap | tensión (1-10) | pico | nota |
+|---|---|---|---|
+| cap-00 | 7 | la rompiente (escena 1); los tiros en la cámara (escena 3) | dos picos con un valle (Huemul); cierra en imagen quieta |
+| cap-01 | 5 | el retiro de H-41 (escena 1); la letra en el sobre (escena 3) | sube por acumulación; valle en la medición repetida |
+| cap-02 | 6 | el recibo (escena 2); la escalera (escena 4) | doméstico que se carga (aviso, pelea, astilla, el *deck*) y un pico físico corto al final; cierra en decisión |
+
+## Voces
+
+Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 y cap-01 siguen en sus fotos.
+
+- **Pedro** (cap-02): «Alta —dijo Pedro, y dejó el papel sobre el escritorio—. Como si se hubiera curado.» / «Afirmativo.» / «Cumplió.» / «—El que esté arriba, que baje.» Coincide: ironía por lo bajo y en diálogo, «afirmativo» una vez (racionado: no vuelve en la Parte Uno), «papá» en castellano, «*Carallo*» cuando se le cae algo, datos de más cuando miente (la casa a la administradora; la familia de Batán). Una cifra en su percepción: «Para él habían sido dos segundos.» (NOTA de la v3; `personajes.md`: sin cifras). Vigilar.
+- **Malena** (cap-02): «Pa. Es sobre la Base.» / «Te estoy grabando, eh. Para que después no digas que no te pregunté.» / «Eso dicen todos los de la Base.» / «Pedro.» Coincide: «Pedro» enojada, «pa» cuando no; pregunta cerrada («¿Debés más de una cuota?»).
+- **Rosa** (cap-02): «Alguien se tiene que acordar por él, y yo no doy abasto.» / «Yo tampoco, y la anoto igual. La nombra de noche.» / «Déjelo, mi hijo —dijo Rosa—. Así no.» Coincide: «mi hijo», guaraní dicho bajo; no dice horas en escena.
+- **Javier** (cap-02): «—*Nicht ansehen*.» / «Eso es mío.» / «*Carallo*.» Coincide (frases sueltas; el gallego de su madre). Sin «meu fillo» todavía.
+- **La administradora** (sin nombre): «La mitad no frena el aviso, don Pedro. El aviso lo frena el saldo.» / «Es el término.»
+- **El hombre de la escalera** (Ibarra, sin nombre en página): «—Disculpe, capitán.» Sin «se procede» todavía; coherente con pocas palabras.
+
+## Motivos
+
+| motivo | dónde apareció | estado |
+|---|---|---|
+| testigo | la firma de Javier como testigo; «De su padre constaba una sola cosa, que había estado ahí, mirando.» | se carga (pieza central) |
+| grabación | Malena graba la pelea con el teléfono y no lo apaga; el cuaderno de Rosa como registro | se carga (no es la grabación del objeto) |
+| memoria | «Alguien se tiene que acordar por él»; la casa del abuelo; el gesto heredado del papel sacado de las manos | se carga |
+| silencio | Pedro no llama a Olaciregui ni a la guardia; «Cumplió.»; Javier no explica; la lata nunca abierta delante de nadie | se carga |
+| guardia | «Usted estaba de guardia»; las guardias de cadete; la silla de cara al patio | sembrado |
+| relojes | el reloj eléctrico de Amparo, que arranca con la luz y avanza una raya | se carga (un uso; el cronómetro de Raúl no aparece) |
+| manos | la mano abierta de Javier sobre el pañuelo; la foto apretada con la palma; la mano desnuda de Pedro en la astilla; la palma despellejada | se carga |
+
+**Lugares, detalles ya usados (rotar).**
+- Los Tilos, oficina: la carpeta de plástico, la pantalla vuelta hacia él, la birome de la administradora. Pasillo: la puerta entornada, la tele sin volumen, el golpe del radiador. *Deck*: la manta en las rodillas, la silla vuelta al mar, la mesa de plástico, las baldosas. Estacionamiento: la agenda del teléfono.
+- Casa del Puerto: la puerta de calle que roza el piso; el olor a encierro y sal; el reloj eléctrico que arranca con la llave de la luz; la persiana del frente con la ráfaga del sur; la olla del caldo y la radio de la abuela; la escalera angosta pegada a la medianera y la tabla que cruje delante del ropero; el ropero de cedro; la valija de cartón; el patio con pasto helado; la cortada detrás de la medianera.
+
+## Relaciones
+
+| relación | punto | capítulos sin beat |
+|---|---|---|
+| R-02 Pedro y Malena | Distancia con herida: trabajan, se ríen una vez, pelean; ella llamó al padrino y lo graba; él le levanta el papel; «Pedro.»; la llamada de la noche, «De prensa del Centro.» | 0 |
+| R-03 Pedro y Javier | El hijo que vende la casa para pagarle la cama, no entra a verlo el sábado y el domingo le pregunta; Javier tapa la astilla y se queda con la foto | 0 |
+| R-16 Javier y Rosa (y Pedro) | Abre: el cuaderno; «Usted estaba de guardia» dicho a ella; «Así no.» | 0 |
+| R-06 Pedro y Olaciregui | Abre a distancia: el número en el teléfono, «lo que necesites» en el velorio de Silvia, «el padrino» en boca de Malena; Pedro no lo llama | 0 |
+| R-05 Lucía y Kreimer | Sin beat | 1 |
+| R-07 Lucía y Raúl | Sin beat | 1 |
+| R-18 Malena y Olaciregui | «Lo llamé al padrino.» (antes del libro, fuera) | 0 |
+| R-01 Lucía y Pedro | Previa: Pedro lee su nombre | — |
+| R-04, R-08 a R-15, R-17, R-19 | No empezaron | — |
+| Javier y Brandt, Tomás y Brandt, Tomás y Anselmo (sin ID) | Sin beat | 2 |
+
+## Agencia
+
+Pedro empuja: firma la garantía, llama a la inmobiliaria, abre la lata, le levanta el papel a Malena, lleva la astilla a su padre, sube la escalera contra el intruso, lo persigue, no llama a la guardia y busca a la física. Sin alerta.
+
+## Tema: hablar o callar
+
+- Pedro: calla ante Olaciregui (no pide), ante Malena («Cumplió.»; le saca el recibo) y ante la Base (no llama a la guardia); pregunta a su padre y a Malena. Costo: la hija que se va; queda solo con lo que vio.
+- Malena: habla (la nota, el padrino, la grabación) y calla la fuente («De prensa del Centro.»).
+- Javier: calla, salvo dos palabras que nadie entiende.
+- Rosa: anota, y frena a Pedro.
+
+## Última aparición
+
+| quién / qué | última aparición |
+|---|---|
+| Pedro Freire | cap-02, escena 4 (sentado en el último escalón de la casa del Puerto, madrugada del lunes 20, con la nota en el teléfono) |
+| Malena Freire | cap-02, escena 4 (la llamada desde el auto, domingo 19 a la noche) |
+| Javier Freire | cap-02, escena 3 (el *deck*, la foto de Amparo contra la manta) |
+| Rosa Benítez y su cuaderno | cap-02, escena 3 (el *deck*) |
+| la administradora de Los Tilos | cap-02, escena 1 |
+| el hombre de la escalera (Ibarra) | cap-02, escena 4 (se va por la medianera; un motor en la cortada) |
+| Olaciregui | cap-02 (nombre en el teléfono; «el padrino») |
+| el recibo de 1945 | cap-02, escena 4 (en la campera de Pedro) |
+| la astilla en el pañuelo anudado | cap-02, escena 4 (en la campera de Pedro) |
+| la caja de lata con el atado y el manual | cap-02, escena 3 (estante de arriba del ropero de la pieza de Javier, Los Tilos) |
+| la foto de Amparo a los veinte | cap-02, escena 3 (en las manos de Javier) |
+| el compromiso de pago (copia sellada) | cap-02, escena 1 |
+| la nota de *La Sonda* | cap-02, escena 4 (en el teléfono de Pedro) |
+| la grabación de Malena | cap-02, escena 2 |
+| la casa del Puerto | cap-02, escena 4 (puerta de calle trabada con una silla; la inmobiliaria va el lunes) |
+| Lucía Etchart | cap-01 (su nombre, en cap-02, escena 4) |
+| Kreimer, S-114, H-41, el sobre de Raúl | cap-01 |
+| todo lo de cap-00 | cap-00 |
+
+Capítulos desde el último respiro: 0 («Afirmativo.» y la risa de Malena; «*Carallo*» dos veces en el *deck*).
+
+## Apertura y cierre
+
+- **Apertura:** en documento (el «SEGUNDO AVISO» en fragmentos).
+- **Cierre:** decisión, el acto de leer: «La investigadora a cargo se llamaba Lucía Etchart.»
+
+## AJUSTA (para las fichas futuras)
+
+Sobre v6. Retoma los AJUSTA de `borradores/parte-1/cap-02-v3-continuidad.md`, que la v4 a la v6 no tocaron (solo correcciones mecánicas).
+
+- **A-1. El «lo que necesites» de Olaciregui fue en el velorio de Silvia**, con las dos manos encima de la de Pedro, no por teléfono en las fiestas. `biblia/cronologia.md` (fila de diciembre de 2025) y `escaleta/relaciones.md` (R-06) siguen con la versión de la ficha: para continuidad (cronología) y el arquitecto (relaciones). El té de cap-04 cuenta con el velorio, no con una llamada de 2025.
+- **A-2. El aviso se lee en la oficina de Los Tilos**, delante de la administradora, con el pelo mojado; la fila de la cronología (sáb 18/4, mañana) lo pone en el departamento de Pedro. Corregir la fila.
+- **A-3. La foto de Amparo queda con Javier**, contra la manta; la lata sube al ropero sin ella. `lugares.md` §7.3 y las fichas que la busquen en la lata (cap-24) tienen que contarlo así. P-116 PAGADA en cap-02.
+- **A-4. El cuerpo de Pedro después de la escalera:** palma derecha despellejada, hombro que no le deja levantar el brazo. Cap-04 (el cilindro, el café) lo muestra en una línea, sin volverlo lesión de la Parte. La rodilla izquierda no aparece en cap-02.
+- **A-5. La mentira de Batán:** «La compra una familia de Batán» (tres chicos, electricista, la fachada blanca), y Rosa lo mira. El comprador de cap-04 no es esa familia. Rosa puede acordarse.
+- **A-6. Javier bajaba la lata una vez por año** y la volvía a subir sin abrirla delante de nadie. Cap-18 y cap-24 no lo pueden contradecir.
+- **A-7. Pedro sabe desde cap-02** el nombre de Lucía Etchart, el lote Huemul en el Centro Atómico Bariloche, el remito de 1953 firmado «A. Zubiría, C.C.» y que la investigadora le cortó a Malena el viernes. Coincide con la llamada de cap-03 (P-154).
+- **A-8. El hombre pasó al lado de la silla** donde dormía Pedro, a oscuras, «y había ido derecho» (inferencia de Pedro). Cap-09, cap-10 y cap-30 deciden si lo vio; no pueden afirmar lo contrario de pasada.
+- **A-9. Anclas de P-152 y P-159** son las frases de página: «Ochenta años sin que nadie de la Armada preguntara por esa lata, y la venían a buscar a días de que la casa cambiara de dueño.» y «El hombre había abierto con llave.» La frase de la ficha (*Ochenta años la había dejado en paz la Armada*) no está; la cronología del lunes 20 la cita: corregir la fila. Pedro no sabe de 1970.
+- **A-10. La casa del Puerto es de dos plantas**, de ladrillo, levantada por el abuelo «cuando llegó de Galicia, con dos hermanos y sin un arquitecto»; la cocina da al norte. `lugares.md` §7.4 dice casa baja: para el arquitecto. Cap-04 (el boleto) no lo contradice.
+- **A-11. P-144 sin las manos:** Pedro levanta el recibo de la valija antes del foco; no se lo saca a Malena de las manos. La cronología del domingo 19 (*Pedro se lo saca a Malena de las manos*) y las fichas de cap-11 y cap-36 lo recuerdan así.
+- **A-12. La guardia de cuatro no se muestra** (P-039 tenue): `personajes.md` (Pedro, Manías) dice que se muestra una vez en cap-02. Decisión del arquitecto.
+- **A-13. Malena grabó la pelea** («Te estoy grabando, eh.») con Pedro diciendo cuánto debe, y no lo apagó. Dato nuevo: la grabación existe en el teléfono de Malena. Las fichas de cap-11 y cap-36 la pueden usar o ignorar, pero no negarla.
+- **A-14. La lata contiene, después de cap-02,** solo el atado con el manual; la foto la tiene Javier; recibo y astilla, Pedro. La valija de cartón y lo demás del ropero de los abuelos quedaron en bolsas o en la casa.
+- **A-15. Malena llegó antes que Pedro** y lo esperaba en el escalón de la vereda; no hay micro de la noche en página. La cronología del domingo 19 sirve.
+- **A-16. Pedro trabó la puerta de calle con una silla y cerró con llave la del patio**, guardándose la llave: el intruso tenía otra. Cap-04 (cambio del cilindro) parte de ahí.
+
+## Para el próximo capítulo
+
+- Cap-03 (Lucía, Bariloche, lunes 20/4): nadie del lado de Lucía sabe nada de cap-02. Pedro sabe su nombre desde la madrugada del lunes 20; la llamada que ella corta (P-154) puede contar con eso.
+- Pedro queda sentado en el último escalón de la casa del Puerto, de madrugada, con el hombro y la palma lastimados, el recibo y la astilla en la campera. Cap-04 lo retoma el lunes 20 al amanecer.
+- La lata está en el ropero de Javier en Los Tilos; la Custodia no lo sabe.
+- No repetir las imágenes de `resumenes/cap-00.md`, `resumenes/cap-01.md` ni `resumenes/cap-02.md`.
+- Anclas de cap-02 en el ledger, cotejadas con v6 (`libro.py siembras`: 0 perdidas, 0 sin ancla): P-003, P-005, P-006, P-007, P-008, P-011, P-012, P-039, P-040, P-041, P-050, P-056, P-061, P-063, P-079, P-081, P-084, P-095, P-115, P-116 (PAGADA), P-134, P-140, P-141, P-144, P-152, P-153, P-159. Progreso previo de P-049 (el velorio) anotado.

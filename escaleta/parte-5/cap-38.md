@@ -67,7 +67,7 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de 
 - **Asombro y orgullo dolido** en los beats 1 a 4: la Lista, dictada por gente que se despierta con frío y pide agua, carga cap-02 ("cuenta en un idioma raro") y cap-37 (los nombres en la ausencia de Lucía). "De guardia, señora" carga 1984 al revés (cap-36, cap-37). "La abrió él. Nadie se lo pidió." carga el parte de cap-34 y la libreta donde ese mismo oficial escribió "Yáñez". Subtexto: Pedro entrega al hombre que les abrió porque es lo que ese hombre haría, y el oficial se lo agradece con la cabeza.
 - **Ternura contenida** en los beats 5 y 6: el parte antes del abrazo carga "Tres y cincuenta" de cap-34, la hora que él le dio cuando ella no estuvo. Medio: la omisión (no hay abrazo en página).
 - **Melancolía luminosa** en los beats 7 a 9: el dictado que Pedro oye carga el epígrafe fijo de cap-37 (el lector entiende de dónde salen los registros de la Parte Cinco). La astilla carga cap-00 (el pañuelo de Javier), cap-04 (Pedro la encuentra), cap-08 (el café). Medio: el objeto cargado.
-- **Paz** en los beats 10 a 12: "pa" paga cap-11, cap-18 y la herida de toda la relación con Malena. La ventana vacía carga cap-02 (la guardia de cuatro) y todo el libro. Medio: la imagen quieta, sin comentario.
+- **Paz** en los beats 10 a 12: "pa" paga cap-11, cap-18 y la herida de toda la relación con Malena. La ventana vacía carga la guardia de cuatro (epígrafe de cap-20, cap-26) y todo el libro. Medio: la imagen quieta, sin comentario.
 
 ## Respiro
 El domingo entero: el caldo, la residente de noventa y cuatro años que reparte alfajores de una caja de cartón y le pregunta a Lucía si es la novia del capitán ("Negativo", dice Pedro); Javier con la venia; Malena con el pan. Y en la ruta, Pedro de copiloto corrigiendo rumbos con una carta náutica de otro tiempo.
@@ -111,7 +111,7 @@ La Lista es verosímil y es el único registro que existe de esas doscientas onc
 
 ## Recordatorios
 - **Rosa** (cap-36): birome verde; anota con hora. Está de turno el domingo 11; el cuaderno sale de su cartera (cap-02).
-- **El submarino** (cap-02): la ventana de la guardia de cuatro da a una dársena con un solo submarino amarrado, que no sale. Si la imagen final muestra el puerto, el submarino sigue ahí, quieto, sin comentario; ninguna línea dice que la dársena está vacía.
+- **El submarino** (`lugares.md` §7.1; ya no está en cap-02, deriva de cap-02 v3, A-12): la ventana de la guardia de cuatro da a una dársena con un solo submarino amarrado, que no sale. Si la imagen final muestra el puerto, el submarino sigue ahí, quieto, sin comentario; ninguna línea dice que la dársena está vacía.
 - **Javier** (cap-36): la mano a la gorra que no tiene.
 - **Gastón** (cap-37): el magnetómetro de mano en la guantera, "por si acaso".
 - **La carta náutica vieja de Pedro con la declinación de 1945** (`lugares.md` §9; cap-13).
