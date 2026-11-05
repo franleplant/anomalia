@@ -10,7 +10,7 @@ Tomás Yáñez, 90 años, 2026.
 
 ## Ubicación y fecha
 Hospital de Villa La Angostura, una habitación de dos camas con la otra vacía; jueves 9 de julio (feriado) y viernes 10 de julio de 2026. Tomás está internado desde el sábado 4 por la neumonía que le dejó la noche de la galería (frío y agua del 30 de junio al 1 de julio); el médico le anuncia el alta para el lunes 13, a la casa del vecino del bote, donde está la Chola.
-- **Qué hace el lugar:** de encierro y de confesionario. Tomás, que nunca salió del Brazo, está en una cama a quince kilómetros de la ladera, sin ventana al lago; por primera vez en años el reloj de su padre no se le atrasa.
+- **Qué hace el lugar:** de encierro y de confesionario. Tomás, que nunca salió del Brazo, está en una cama a quince kilómetros de la ladera, sin ventana al lago; por primera vez en años el reloj de bolsillo de su padre no se le atrasa.
 - **Paleta** (`lugares.md` §4): el hospital del pueblo (nombre: "el hospital"); las casas de veraneo abiertas y llenas por las vacaciones de julio, que se ven por la ventana con autos con cadenas; la memoria de la ceniza de 2011 (Tomás la usa para hablar de despertarse y no reconocer el lugar). Clima: frío seco, nieve en los cerros, el pueblo lleno de turistas.
 
 ## Extensión objetivo
@@ -51,7 +51,7 @@ Hospital de Villa La Angostura, una habitación de dos camas con la otra vacía;
 8. Noche: Tomás saca el reloj de bolsillo de su padre (lo único que se salvó del incendio, porque lo tenía encima la noche de la galería) y lo pone en hora con el reloj de la pared, como todas las noches desde el bote (hasta cap-21 era el único reloj de la casa que no ponía en hora, cap-06). No hace falta: está en hora. Se queda mirándolo.
 9. Viernes temprano: llama a Malena desde el teléfono de la enfermería. "Grabe una cosa más." Su padre no se ahogó. Lo dice en tres frases, sin el nombre de nadie más que el del visitante.
 10. Mediodía. Lucía y Pedro llegan juntos (los mandó llamar Tomás por Malena; Pedro con el bolso del viaje) y se paran en lados opuestos de la cama. No se hablan. Tomás les dice una sola cosa, mirando al techo: "Le dije que no." Pedro, sin preámbulo: "¿Cuánto aguanta un hombre de sesenta y cuatro con dos stents?" Lucía, sin mirarlo, saca la planilla: "Un kilo, un minuto, con la astilla: veinticinco minutos, en mayo. Haga la cuenta." Tomás los oye desde la cama. No pregunta nada.
-11. Lucía sale primero. Pedro se queda un momento al pie de la cama y empieza a decirlo: que fue al Brazo, que por su teléfono supieron de la carta. Tomás no lo deja terminar: saca de abajo de la almohada el reloj de su padre, el único que se salvó, lo abre, lo mira y dice «Acá no atrasa.» Lo cierra. No explica (no lo sabe explicar); es lo único que tiene para decirle que eso ya estaba allá antes de Pedro. No lo absuelve del todo; tampoco lo deja seguir (P-106). Se van. En la radio del pasillo, en un micro de efemérides, un locutor dice que un día como hoy, hace ochenta y un años, un submarino alemán se rindió en Mar del Plata. Tomás no le presta atención a la radio.
+11. Lucía sale primero. Pedro se queda un momento al pie de la cama y empieza a decirlo: que fue al Brazo, que por su teléfono supieron de la carta. Tomás no lo deja terminar: saca de abajo de la almohada el reloj de bolsillo de su padre, el único que se salvó, lo abre, lo mira y dice «Acá no atrasa.» Lo cierra. No explica (no lo sabe explicar); es lo único que tiene para decirle que eso ya estaba allá antes de Pedro. No lo absuelve del todo; tampoco lo deja seguir (P-106). Se van. En la radio del pasillo, en un micro de efemérides, un locutor dice que un día como hoy, hace ochenta y un años, un submarino alemán se rindió en Mar del Plata. Tomás no le presta atención a la radio.
 12. **Gancho (imagen).** Tomás mira el vaso de plástico de Olaciregui en la mesa de luz, con el té frío hasta la mitad y el saquito adentro.
 
 ## Emoción
@@ -82,7 +82,7 @@ Progreso:
 - **P-049** (la oferta de Olaciregui): la casa nueva por el silencio (siembra en cap-27; segunda oferta en cap-30; pago en cap-33).
 - **P-030** (un pedido grande en soledad mata): la cuenta de Lucía que Tomás oye.
 - **P-040** (el corazón de Pedro) y **P-039**: la pregunta de Pedro sostiene la pista falsa.
-- **P-047** (los relojes de Tomás): el reloj de Anselmo, el único que sobrevivió al incendio, en hora en el hospital lejos del Brazo.
+- **P-047** (los relojes de Tomás): el reloj de bolsillo de Anselmo, el único que sobrevivió al incendio, en hora en el hospital lejos del Brazo.
 - **P-048** ("¿Se acuerda de algo, don Tomás?"): "La próxima vez no me voy" (el pago, "Me acuerdo de todo", es de cap-33).
 
 ## Promesas que paga
@@ -103,7 +103,7 @@ El lector aprende que el té del primer domingo de mayo, durante setenta y tres 
 ## Recordatorios
 - **Olaciregui** (en escena con diálogo por última vez en cap-18; visto de lejos por Pedro en el bar de cap-20; con Tomás, en cap-14): puntual, el regalo chico, los guantes que se saca para dar la mano y se vuelve a poner, el té y nunca café, la voz que baja.
 - **La Chola** (cap-23): está con el vecino del bote; Tomás pregunta por ella a Malena antes de empezar a grabar.
-- **El reloj de Anselmo** (cap-00, cap-22): lo pone en hora a la noche.
+- **El reloj de bolsillo de Anselmo** (cap-00, cap-06, cap-22): lo pone en hora a la noche. Anselmo tenía dos relojes; el de pared se quemó (cap-23).
 
 ## Exposición
 1. **NECESARIO:** las fechas de bautismo de la lista caen todas en primeros domingos de mayo; el visitante se sentaba de frente a la ladera. Vía: hallazgo (la lista en la tableta) y memoria en voz alta para la grabación.
@@ -113,7 +113,7 @@ El lector aprende que el té del primer domingo de mayo, durante setenta y tres 
 
 ## Reglas del objeto en juego
 - **R2 y R11:** la regla de bolsillo y su consecuencia (un pedido grande cobra en proporción), dichas en una cifra; nadie la explica. Es la prueba de R11 que pide el plan (§5).
-- **R15:** el reloj de Anselmo no se atrasa en el hospital, lejos del Brazo (textura; Tomás no lo entiende; el lector que lleva la cuenta, sí).
+- **R15:** el reloj de bolsillo de Anselmo no se atrasa en el hospital, lejos del Brazo (textura; Tomás no lo entiende; el lector que lleva la cuenta, sí).
 - El objeto no está en escena y no resuelve nada.
 
 ## Apertura

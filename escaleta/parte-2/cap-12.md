@@ -90,7 +90,7 @@ Ninguna.
 - **PF-05** (anula la inercia): desarmada para Lucía.
 - **PF-10** (los dieciséis): sostenida por Iriarte; desarmada en parte por Malena.
 - **PF-01** (Hitler): ironía.
-- **Hollis** (vis. 2): la pick-up, con patente.
+- **Hollis** (vis. 2): la pick-up gris plomo, con patente (cap-06, cap-08).
 
 ## Revelación
 El lector aprende que el objeto congela, no anula; y que el campo importa. Ninguna pieza de la historia secreta.

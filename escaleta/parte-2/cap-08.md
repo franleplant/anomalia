@@ -44,7 +44,7 @@ Lucía Etchart; 2026. Percepción (`personajes.md`): adentro de la ausencia no h
 4. **El nombre.** Lucía le dice una sola línea de lo que vio, la que no puede no decir: «Había una chica pelada. Decía nombres.» Pedro tarda. «Ana Levín, Breslau.» Lucía no entiende; él le cuenta en dos frases el cuaderno de Rosa (P-007, progreso). Para el lector es nuevo: la frase de Javier tiene un cuerpo. Lucía no pregunta más esa noche.
 5. **La faja.** Viernes, 08:40, sin dormir. El técnico de la Gerencia viene a preparar la disposición del lunes y encuentra la faja cortada sobre la caja de S-114 (P-143). Pregunta; ella no explica.
 6. **«Dejámelo a mí.»** Kreimer llega a los diez minutos, con la nieve en los hombros del saco. Mira la faja, mira a Lucía, mira por la puerta abierta a Pedro de pie en el pasillo con el termo. «¿Y el señor?» «Un amigo.» Kreimer al técnico, con autoridad de asesor, y después a ella, bajo: «Dejámelo a mí.» Ella le cree (P-015, vis. 2; el lector sabe desde cap-05 que Kreimer miente cuando protege, y no sabe cuánto).
-7. **La nieve.** En el estacionamiento, la primera nevada del año. Una pick-up estacionada de culata frente a la barrera, con un hombre de pelo corto que mastica algo y no baja (Hollis, vis. 1; nadie lo nombra). Pedro la mira sin decir nada; Lucía ve la pick-up y no la registra (el lector sí).
+7. **La nieve.** En el estacionamiento, la primera nevada del año. Una pick-up gris plomo, grande y nueva, estacionada de culata frente a la barrera, con un hombre de pelo corto que mastica algo y no baja (Hollis, vis. 1; nadie lo nombra). Pedro la mira sin decir nada; Lucía ve la pick-up y no la registra (el lector sí).
 8. **«Yo ya estuve acá.»** Sábado, la Bustillo hacia el oeste en el auto de Pedro, con restos de nieve en la sombra de los coihues. Ella quiere saber dónde estuvo él "de uniforme"; él contesta con un curso y una nevada; ella no le cree y lo deja (P-018, progreso, vis. 1). Él le cuenta que alquiló una cabaña con su nombre, pagada en efectivo, en Villa Los Coihues.
 9. **El plan.** En la cabaña, en la mesa larga, Lucía dibuja una planilla con columnas a lápiz. Pedro pregunta por qué un péndulo. «Porque es lo que vi.» (una línea; la visión no se vuelve a contar). Decide medir sobre ella misma, con un patrón fijo y él con el cronómetro (R2, R3 como protocolo). Gancho: la decisión dicha en voz alta, con la condición de él: «Si no vuelve, ¿qué hago?» «Anotar la hora.»
 
@@ -82,7 +82,7 @@ Ninguna.
 - **RV-06** (vis. 2): la muchacha rapada que dice nombres y números; el número cosido.
 - **RV-04** (vis. 1): las manos del muchacho en el agua.
 - **RV-05** (vis. 2): «Dejámelo a mí»; Kreimer ve a Pedro.
-- **Hollis** (vis. 1): la pick-up de culata.
+- **Hollis** (vis. 1): la pick-up gris plomo de culata (cap-06, vista por Tomás en El Cruce).
 
 ## Revelación
 **RV-01.** El lector aprende que la astilla y la muestra son el mismo material y que tocarlo cuesta horas y muestra algo que la que lo toca no pudo ver nunca. Piezas que el escritor lee, solo para la enumeración: **HS-04** (el péndulo, los números, Hanna recitando, sin nombres) y **HS-07** (las manos en el agua, el fósforo). Nada más de la historia secreta.

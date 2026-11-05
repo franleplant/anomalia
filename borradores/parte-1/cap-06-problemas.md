@@ -1,0 +1,4 @@
+# Problemas de cap-06 (v1)
+
+1. **«La única vez que el visitante no vino solo» (ficha, escena 2) contra `biblia/personajes.md` (Tomás, Historia):** de 1979 a 1983 vino el segundo de Zubiría con un oficial joven de acompañante desde 1980 (Olaciregui). Si los dos bajaban a tomar el té, 1996 no fue la única vez que el visitante vino acompañado. La página dice «Del único que no bajó del auto», que vale con cualquiera de las dos lecturas. Que el arquitecto decida si la ficha o la biblia se corrigen; cap-14, cap-16 y cap-27 no deberían decir «la única vez que vino acompañado».
+2. **La carta no tiene firma.** La ficha pide la fecha, una línea y la posdata, y nada más; la página la deja sin firma. Si cap-15 necesita que Lucía sepa quién la escribió por la carta misma (y no por el sobre o el remitente que agrega cap-14), hace falta una decisión.

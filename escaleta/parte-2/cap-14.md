@@ -43,15 +43,15 @@ La casa de Tomás en el puesto de la vieja estancia Dörr, sobre el Brazo Últim
 
 ## Beats
 1. **El cajón.** Apertura en imagen quieta: el cajón de la cómoda entreabierto, el reloj de bolsillo de Anselmo sobre un papel doblado en tres, entre los pañuelos, y la Chola dormida en el banco de la ventana. El vecino del bote sube por la huella: «mañana viene el caballero de mayo». Tomás saca la loza buena que había guardado el 3, cuando no vino nadie, y la lava; le explica a la Chola, de usted, que mañana se porte.
-2. **[Borges: Tomás piensa en ese registro; enumeración heterogénea] Los mayos.** A la noche, corrigiendo los relojes uno por uno (se atrasaron más que nunca), Tomás repasa setenta y tres mayos en una sola enumeración que mezcla lo trivial, lo íntimo y lo terrible, y cuyo último elemento es el que importa: el año del paraguas que nadie volvió a buscar, el del frasco de dulce de rosa mosqueta, el de la noticia de que el General volvía, el del visitante que no se sacó el sombrero, el del visitante que lloró en el baño y salió como si nada, el del chofer que no bajó del auto, el del año siguiente al volcán, con la ceniza todavía en las canaletas; y todos, sin excepción, la misma pregunta. Cautela erudita de viejo (*acaso*, *no es imposible que*), un adjetivo moral en un momento quieto. Piensa que lo que se atrasa no son los relojes, que es la muerte que se acerca (PF-07).
-3. **La voz.** En el borde del sueño, la voz de Brandt, de memoria, pidiéndole algo en alemán (sin la mano, sin el casco: solo la voz). Se levanta, saca de la cómoda, de debajo del reloj de su padre, la carta del 3 de mayo y la deja sobre la mesa, debajo del azucarero.
+2. **[Borges: Tomás piensa en ese registro; enumeración heterogénea] Los mayos.** A la noche, corrigiendo los relojes uno por uno (se atrasaron más que nunca), Tomás repasa setenta y tres mayos en una sola enumeración que mezcla lo trivial, lo íntimo y lo terrible, y cuyo último elemento es el que importa: el del visitante que no se sacó el sombrero, el del visitante que lloró en el baño y salió como si nada, el del año de la guerra, en que el visitante le pidió que dejara la radio prendida y no tocó las masas, el del que vino con el brazo enyesado y Tomás le partió las masas en la tazita, el del año siguiente al volcán, con la ceniza todavía en las canaletas; y el último, este, en que no vino nadie el día que tenía que venir. Ninguna imagen de la enumeración de cap-06 se repite (el dulce de rosa mosqueta, el almanaque de buques, el General, el paraguas, el pésame, la pregunta, el chofer de 1996, que vuelve en el beat 9); si alguna se nombra, va como recuerdo en una palabra, sin la imagen. El paraguas negro sigue colgado detrás de la puerta: si la página lo muestra, es como objeto de la casa, no en la lista. Cautela erudita de viejo (*acaso*, *no es imposible que*), un adjetivo moral en un momento quieto. Piensa que lo que se atrasa no son los relojes, que es la muerte que se acerca (PF-07).
+3. **La voz.** En el borde del sueño, la voz de Brandt, de memoria, pidiéndole algo en alemán (sin la mano, sin el casco: solo la voz). Se levanta, saca de la cómoda, de debajo del reloj de bolsillo de su padre, la carta del 3 de mayo y la deja sobre la mesa, debajo del azucarero.
 4. **El caballero.** Domingo. Olaciregui, puntual, con un regalo chico; el guante que se saca y se vuelve a poner; pide té. El otro entra y se queda de pie, de espaldas a la ventana, sin sacarse los guantes de cuero ni para la taza (Ibarra; el lector lo reconoce por cap-04 y cap-10; Tomás no sabe su nombre).
 5. **«¿Se acuerda de algo, don Tomás?»** Cada uno en su silla de siempre (la página no dice hacia dónde mira cada una: es de cap-27). Tomás ve el borde del papel debajo del azucarero. La pregunta de siempre (P-048).
 6. **Las preguntas nuevas.** Quién vino; quién preguntó por el Brazo, por Inalco; si vino un marino retirado, un tal Freire, con la física del Centro. La carta a la física está a un palmo del que pregunta. La Chola en la falda. Olaciregui estira la mano hacia el azucarero; Tomás se adelanta, lo levanta, le pone una cucharada en la taza como un anfitrión y lo devuelve a su lugar, encima de la carta. «¿Y quién va a venir, fíjese, a ver a un viejo?»
 7. **El bote.** Abajo, el motor del bote del vecino que vuelve al muelle y se apaga. Nadie lo comenta. Tomás le pasa la mano a la gata a contrapelo, y la gata se baja de la falda.
 8. **«Hice ruido.»** Al irse, frente a la tele apagada, Olaciregui habla de lo que salió en ella (la física, los marcianos, el circo) y cierra: «Hice ruido.», como un comentario sobre la tele (P-102; paga P-148, «La gente lee Huemul y piensa en marcianos.», de cap-04). Ibarra, el último en salir, pone en su lugar, con los guantes puestos, la silla que había corrido, exacta sobre la marca del piso (la puerta es de Pedro y la segunda vez de Lucía, `estilo.md` §3.1). Los caños del guardaganado suenan cuando pasa el auto.
 9. **Los buzos.** Lunes: una lancha frente a la ladera, dos buzos, una cuerda con plomo. Tomás mira y pierde minutos: el sol se corrió en el agua (R15, P-060). Se acuerda del chofer joven de 1996, que no bajó del auto (uniforme, la trompa hacia la casa, el motor en marcha, la mirada por el parabrisas; nada más).
-10. **«Venga sola.»** Relee la línea y la posdata; no las toca. En el renglón libre entre la línea y la firma, con birome, agrega: «Venga sola.» La vuelve a doblar en tres. El sobre: «A la física del Centro Atómico, la de la televisión. Bariloche.»; atrás, con letra de imprenta, su nombre y su dirección (P-076).
+10. **«Venga sola.»** Relee la línea y la posdata; no las toca. La carta no tiene saludo ni firma (cap-06): el lugar y la fecha, la línea y la P. D. En el renglón libre entre la línea y la P. D., con birome, agrega: «Venga sola.» No la firma: quién la escribe lo dice el remitente del sobre (cap-15: «una carta de un desconocido»). La vuelve a doblar en tres. El sobre: «A la física del Centro Atómico, la de la televisión. Bariloche.»; atrás, con letra de imprenta, su nombre y su dirección (P-076).
 11. **El colectivo.** Martes, todavía de noche: la huella con la linterna, la ruta 231, el colectivo internacional que para.
 12. **«¿Es de amor?»** El chofer: «¿Es de amor, don Tomás?» «Fíjese que algo así.» Se la da. Gancho.
 
@@ -73,7 +73,6 @@ La casa de Tomás en el puesto de la vieja estancia Dörr, sobre el Brazo Últim
 Ninguna.
 
 ## Promesas que siembra
-- **P-048** «¿Se acuerda de algo, don Tomás?»
 - **P-102** «Hice ruido.»
 - **P-076** (progreso) «Venga sola.»; el sobre con remitente.
 
@@ -81,6 +80,7 @@ Ninguna.
 - **P-019** (de cap-06), progreso: el visitante vino tarde.
 - **P-047** (de cap-00 y cap-06), progreso: los relojes.
 - **P-060** (de cap-06), progreso: los minutos mirando los buzos.
+- **P-048** (de cap-06), progreso: «¿Se acuerda de algo, don Tomás?», en página por segunda vez; la respuesta de siempre es otra pregunta (cap-06), y la mentira del beat 6 también lo es.
 - **P-148** (de cap-04): «La gente lee Huemul y piensa en marcianos.», pagada con «Hice ruido.» frente a la tele (beat 8); el lector une el té del martes 28 con el zócalo del jueves 30.
 
 ## Pistas
@@ -94,7 +94,7 @@ El lector aprende que la Custodia sabe de Pedro y de Lucía y que busca algo en 
 
 ## Recordatorios
 - **Ibarra** (cap-10): los guantes, sin nombre.
-- **El reloj de Anselmo** (cap-06): en el cajón.
+- **El reloj de bolsillo de Anselmo** (cap-06): en el cajón. Anselmo tiene dos relojes en página: el de pared, el del péndulo, en el comedor, y el de bolsillo, de tapa de níquel con su tiento; cuando la ficha dice "el reloj de Anselmo" es el de bolsillo.
 
 ## Exposición
 1. **NECESARIO:** el visitante pregunta por Pedro y por Lucía. Vía: conflicto (el té).
@@ -114,3 +114,4 @@ R15 (Tomás pierde minutos mirando, sin entender).
 ## Necesidades de investigación
 1. El colectivo internacional por la ruta 231: horario de madrugada en junio; si el chofer acepta encomiendas de mano.
 2. Buzos en el Brazo a comienzos de junio: temperatura del agua (unos 7 °C), equipo.
+3. El primer domingo de mayo de 1982 (el 2, el día del hundimiento del *General Belgrano*; confirmar fecha y a qué hora se supo en el país): qué daba la radio esa tarde. La página no nombra el buque; es el "año de la guerra" del beat 2.
