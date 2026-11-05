@@ -2,24 +2,11 @@
 
 Generado por `herramientas/libro.py siembras`. Una siembra perdida es bloqueante: el escritor la restaura como corrección.
 
-- Promesas: 163 · siembras perdidas: 14 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 121
+- Promesas: 167 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 125
 
 ## Perdidas
 
-- P-003: «un (1) cuaderno de navegación en idioma alemán, para su destrucción» no está en cap-00
-- P-003: «Alguien que no era su padre había tenido que aclarar debajo quién era su padre.» no está en cap-00
-- P-008: «Nicht ansehen» no está en cap-00
-- P-008: «como quien aguanta una puerta del otro lado» no está en cap-00
-- P-011: «Era una astilla del largo de un dedo, gris oscura, mate» no está en cap-00
-- P-011: «Estaba tibia, en una cocina donde se le veía el aliento» no está en cap-00
-- P-012: «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO» no está en cap-00
-- P-012: «Ese es mi Zubiría.» no está en cap-00
-- P-020: «Busco casas históricas. Inalco.» no está en epígrafe cap-01
-- P-020: «¿La de Hitler? Por tierra no llega, señor, es por el lago.» no está en epígrafe cap-01
-- P-047: «Estaba once minutos atrás. Nunca tanto.» no está en cap-00
-- P-047: «le corrió las agujas hacia atrás con la uña, hasta donde le decía el cuerpo, sin» no está en cap-00
-- P-063: «el lomo de un manual» no está en cap-00
-- P-063: «sobre el atado que nadie había desatado» no está en cap-00
+Ninguna.
 
 ## Sin ancla
 
@@ -31,23 +18,23 @@ Ninguna.
 |---|---|---|
 | cap-00 | 24 | 1 |
 | cap-01 | 20 | 1 |
-| cap-02 | 28 | 1 |
+| cap-02 | 29 | 1 |
 | cap-03 | 20 | 5 |
 | cap-04 | 13 | 2 |
-| cap-05 | 11 | 7 |
+| cap-05 | 11 | 5 |
 | cap-06 | 9 | 0 |
-| cap-07 | 8 | 5 |
-| cap-08 | 4 | 6 |
-| cap-09 | 2 | 1 |
-| cap-10 | 9 | 6 |
+| cap-07 | 11 | 8 |
+| cap-08 | 4 | 5 |
+| cap-09 | 1 | 1 |
+| cap-10 | 8 | 7 |
 | cap-11 | 8 | 4 |
 | cap-12 | 4 | 1 |
 | cap-13 | 5 | 2 |
-| cap-14 | 2 | 1 |
+| cap-14 | 2 | 2 |
 | cap-15 | 4 | 0 |
 | cap-16 | 2 | 1 |
 | cap-17 | 5 | 1 |
-| cap-18 | 4 | 10 |
+| cap-18 | 4 | 11 |
 | cap-19 | 4 | 8 |
 | cap-20 | 1 | 4 |
 | cap-21 | 3 | 1 |
@@ -59,7 +46,7 @@ Ninguna.
 | cap-27 | 3 | 5 |
 | cap-28 | 1 | 1 |
 | cap-29 | 4 | 3 |
-| cap-30 | 5 | 13 |
+| cap-30 | 5 | 14 |
 | cap-31 | 3 | 4 |
 | cap-32 | 0 | 12 |
 | cap-33 | 1 | 15 |
@@ -104,7 +91,7 @@ Ninguna.
 - P-036: de cap-19 a cap-37 (18 capítulos sin tocarla)
 - P-038: de cap-13 a cap-29 (16 capítulos sin tocarla)
 - P-039: de cap-13 a cap-37 (24 capítulos sin tocarla)
-- P-040: de cap-04 a cap-34 (30 capítulos sin tocarla)
+- P-040: de cap-02 a cap-34 (32 capítulos sin tocarla)
 - P-041: de cap-04 a cap-34 (30 capítulos sin tocarla)
 - P-045: de cap-04 a cap-26 (22 capítulos sin tocarla)
 - P-045: de cap-26 a cap-99 (13 capítulos sin tocarla)
@@ -172,3 +159,5 @@ Ninguna.
 - P-155: de cap-05 a cap-25 (20 capítulos sin tocarla)
 - P-157: de cap-04 a cap-18 (14 capítulos sin tocarla)
 - P-158: de cap-11 a cap-24 (13 capítulos sin tocarla)
+- P-159: de cap-02 a cap-18 (16 capítulos sin tocarla)
+- P-160: de cap-04 a cap-18 (14 capítulos sin tocarla)
