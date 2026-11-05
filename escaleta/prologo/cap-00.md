@@ -6,7 +6,7 @@
 El lector ve llegar algo a la costa patagónica desde un submarino alemán cuatro días antes de la rendición oficial, lo ve detener en seco una caja de una tonelada bajo la mano de un marinero de dieciocho años, y ve a la Armada hacer firmar papeles y ordenar que nadie vio nada. Siete años después, la misma caja sale de Huemul y se entierra en el Brazo Última Esperanza con un hombre vivo adentro. Quedan abiertas cuatro preguntas que el libro paga una por una: qué firmó Javier, qué lleva envuelto en su pañuelo, qué le pasó en las horas en que el mar se fue, y qué le pasó a Tomás entre el tropiezo y el alba.
 
 ## POV
-- Escena 1: Javier Freire, 18 años, marinero voluntario de la Armada (noche del 6 al 7 de julio de 1945). Percepción de hijo de pescador (`personajes.md`, Javier; `estilo.md` §3.1): rompiente, marea, nudos, olores; a un hombre lo mide por si serviría en un bote; no nombra lo que no conoce.
+- Escena 1: Javier Freire, 18 años, marinero voluntario de la Armada (noche del 6 al 7 de julio de 1945). Percepción de hijo de pescador (`personajes.md`, Javier; `estilo.md` §5.2): rompiente, marea, nudos, olores; a un hombre lo mide por si serviría en un bote; no nombra lo que no conoce.
 - Escena 2: Tomás Yáñez, 14 años (marzo de 1951).
 - Escena 3: Tomás Yáñez, 16 años (noche del 15 al 16 de noviembre de 1952).
 
