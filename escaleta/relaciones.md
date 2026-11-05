@@ -56,7 +56,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 03 | La llamada: «Un señor Freire, por el lote.»; Zubiría; «¿Es pariente de la periodista?» «No llamo por ella.»; «Y otra cosa. Por teléfono, no.» «Entonces, no.» Ella corta y se queda con la mano en el teléfono. | un desconocido que ella cortó |
 | 04 | (POV Pedro.) Él espera frente a la barrera y la sigue hasta Melipal; el porche: «Usted me llamó.» «Y usted me cortó.» «Y ahora me siguió.»; la astilla sobre la baranda, «La otra cosa.» (P-154); ella la mide con el termómetro de la estufa de su madre: tres grados y medio. | un desconocido que trae algo imposible |
 | 05 | Esa misma noche, en la cocina: «Nada de manos.»; él le cuenta la escalera en una línea; ella lee el recibo y le dice lo del sello de H-41 («Y usted me cortó.»); «No mirarla. Más o menos.»; «Un marino.»; quedan para el domingo 3. | alianza a prueba |
-| 07 | Él le cuida la puerta mientras ella corta la faja; ella no vuelve; él le miente a la guardia por ella («Ya terminó la exposición.») y ella, al volver, la sostiene; le da una línea de lo que vio y él le devuelve «Ana Levín, Breslau»; «Usted también me siguió a mí.»; salen juntos a la vista por la barrera. | socios a prueba |
+| 07 | Él le cuida la puerta mientras ella corta la faja; ella no vuelve; él le miente a la guardia por ella («Ya terminó la exposición.») y ella, al volver, la sostiene; le da una línea de lo que vio y él le devuelve «Ana Levín, Breslau»; «Usted también me siguió a mí.»; a oscuras, ella nombra a Malena y él contesta con su propia mentira («Mi hija cree que estoy en Bahía Blanca.»); ella le calla a Kreimer; salen juntos a la vista por la barrera. | socios a prueba |
 | 08 | Él le trae al de la escalera en el camión y una cabaña pagada en efectivo; ella le pide que la cronometre: «Anotar la hora.» | socios a prueba |
 | 09 | La planilla: él no redondea; "Yo tengo tiempo de sobra"; ella se ríe de algo que dice él; le cronometra la ausencia; él le cuenta la escalera y le da la astilla: "Usted la mide. Yo miro las puertas." | socios |
 | 10 | En la cabaña, al alba, ella le da la cifra antes que el miedo; decide Mar del Plata y él maneja. | socios |
@@ -103,7 +103,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 |---|---|---|
 | 02 | La casa del Puerto: pelean la venta, se ríen, vacían; «Lo llamé al padrino.» «Es mi padrino, Pedro.»; ella lee "Zubiría" en el recibo, el nombre de su nota; quiere fotografiarlo; él se lo saca de las manos; «Pedro.»; a la noche, la llamada: «De prensa del Centro.» | distancia con herida |
 | 04 | En el té, «Me dijo la nena»: Pedro sabe por quién lo supo el padrino y no termina la cuenta; le escribe y ella no contesta. | — |
-| 07 | «dónde estás» (en minúscula y sin signos, como escribe ella) «Bahía Blanca.» | él le miente |
+| 07 | «dónde estás» (en minúscula y sin signos, como escribe ella) «Bahía Blanca.»; a la noche, la misma mentira dicha delante de Lucía. | él le miente |
 | 11 | Los memos del FBI con la regla; «¿Ahora sí?» «No.» (el recibo); «Una fuente.»; antes de irse, "pa". | tregua |
 | 12 | (POV Lucía.) En Necochea desarma a Iriarte con números de expediente; padre e hija se ríen de lo mismo sin mirarse. | tregua |
 | 16 | Él le pide que busque quién visitaba a un viejo del Brazo; "¿Y vos cómo sabés qué día venía?" "¿Qué hacías vos en el 96?"; él contesta con demasiados datos y ella se lo nombra («Cuando mentís me das la temperatura.»); él no contesta. | ella sospecha de nuevo |

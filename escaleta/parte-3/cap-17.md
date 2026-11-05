@@ -86,6 +86,7 @@ Ninguna (la escena grande de la ronda es cap-19, EG-3; esta es su ensayo y tiene
 - Progreso de **P-028** (la cadena: todos ven lo mismo), **P-034** (trece minutos con signo de pregunta), **P-044** (el abuelo albañil), **P-002** (Hollis en el pueblo).
 
 ## Promesas que paga
+- **P-119** (de cap-01), progreso: el concurso de junio. A la mañana, antes de la casa comunitaria, media línea en el teléfono: un correo de Personal del CAB, del martes 16, el día en que el jurado tenía que sesionar: la sustanciación del cargo queda «postergada sin fecha» por la causa. Lucía lo archiva sin contestar y saca el termómetro. Sin glosa: el lector se acuerda de «Cerrás esto limpio y el concurso es tuyo.» (cap-01). Prepara cap-37 («intacto, todavía sin sustanciar») (MEDIA-5 de `informes/estructura-parte-1.md`, tercera reescritura).
 - **P-044** La piedra de Ismael viene de Huemul: el abuelo albañil, el cajón de descarte, "porque estaba tibia" (eco del video de cap-05 y del epígrafe de cap-14). Pago completo en cap-19, con el albañil visto desde adentro.
 
 ## Pistas
@@ -100,6 +101,8 @@ Que en la piedra del Umbral el que pide paga más y los demás menos, y que vein
 ## Recordatorios
 - **Hollis** (última aparición en persona en cap-13): reactivado con un acto (la puerta, el chicle, la pick-up de culata).
 - **Nadia** (solo un correo en cap-15): en persona, con un gesto (el pulso).
+- **El concurso** (cap-01, cap-10): la fecha pasa en página, en media línea (P-119).
+- **Los días fuera de página de Lucía** (del sábado 6 al jueves 18 de junio; `plan-general.md` §13.1): una frase, como hecho, con un acto suyo y su costo: le contestó a Nadia pidiendo ver una ronda con sus condiciones de física (planilla, cronómetro, termómetro) y viajó sola con la astilla. Sin repaso de cap-15 ni del viaje.
 - **El cronómetro de Raúl**: en la mano de Lucía en la ronda (manía con función: es el reloj de la planilla).
 - **La astilla y el pañuelo de Javier**: en el bolsillo de Lucía, que la tiene prestada para la planilla desde la Parte Dos.
 

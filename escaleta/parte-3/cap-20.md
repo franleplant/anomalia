@@ -91,6 +91,8 @@ Ninguna.
 - **P-107** La Custodia lee el teléfono de Pedro: Pedro lo apaga y lo deja en la mesa de Malena, «Me siguen.» (beat 3). Eco de la siembra de cap-10: el «¿La tiene encima?» que la Custodia leyó antes de que Ibarra fuera al bolsillo de Lucía.
 - **P-084** De dónde sacó Malena el dato del lote Huemul: en la vereda del hotel le cuenta que se lo pasó su padrino en abril, "por si te sirve para lo de la Base" (beat 4; eco de "de prensa del Centro", cap-04, y de "una fuente", cap-11).
 
+- **P-163** (de cap-04) Olaciregui fuera de las fotos: «A mi edad uno sale en las fotos de los otros, de fondo.» Sale en una, de fondo: la de Malena, con el teléfono apoyado en el azucarero, donde el primer plano es la mesa del bar y él está atrás, dándole la mano a Caroline con las dos (beat 3). La página no cita la frase del té; el lector que la recuerda la oye. Cierra la promesa que el ledger dejaba sin pago fijo.
+
 El resto es progreso y alianzas. (MARINO como Zubiría y la cortina se pagan en cap-26 y cap-30.)
 
 ## Pistas

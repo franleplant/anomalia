@@ -58,7 +58,7 @@ Escena 1: 1.300 (el registro, no más de 350). Escena 2: 1.500. Escena 3: 1.400.
 ## Emoción
 - **Pregunta que tira el capítulo:** qué vio, y qué cuesta verlo.
 - **Escena 1:** extrañeza y miedo, por la forma: una física frente a una columna de unidades vacía. Lo cargan cap-07 (Pedro solo en la puerta) y cap-02 (el cuaderno de Rosa, que el lector reconoce en «Es schreibt mit»).
-- **Escena 2:** respiro y amenaza: la risa con Facundo y, al día siguiente, el hombre de los guantes con los nombres de los dos. **Subtexto:** con Facundo calla lo que sabe de Gastón; con Pedro, lo que vio.
+- **Escena 2:** respiro y amenaza: la risa con Facundo y, al día siguiente, el hombre de los guantes con los nombres de los dos. **Subtexto:** con Facundo calla lo que sabe de Gastón; con Pedro, lo que vio y lo que sabe de Kreimer. Él le trae lo de la planilla entero; ella, que en cap-07 le preguntó por Malena y oyó «Bahía Blanca», no le devuelve el nombre de Kreimer. La cuenta desigual no se dice (ALTA-1 de `informes/estructura-parte-1.md`, tercera reescritura).
 - **Escena 3:** la decisión de una científica que se pone ella misma bajo el instrumento; calidez seca entre los dos.
 
 ## Respiro
@@ -95,6 +95,7 @@ Ninguna.
 ## Recordatorios
 - **Facundo**: primera aparición en persona. El lector ya sabe que Gastón está casado (cap-05: «—Gastón tiene marido y tiene amigos.»): Facundo entra como ese marido, sin explicarlo de nuevo (deriva de cap-05, tercera reescritura, A-6).
 - **Kreimer** (cap-07): un mensaje.
+- **Malena** (cap-07, a oscuras): Lucía sabe que la periodista es la hija de Pedro y que él le dijo «Bahía Blanca»; la página no vuelve sobre eso salvo, si cabe, en una mirada de ella al teléfono de él cuando suena.
 - **De la barrera de cap-07** (deriva de cap-07, tercera reescritura): Lucía ya vio al de los guantes en la cabina («Lucía miró la cabina.»); el auto de ella quedó en el estacionamiento del Centro y vuelve el miércoles con Pedro; el de la planilla del domingo es el gendarme de la ronda, el de la mañana era otro; Pedro firmó el egreso con el apellido entero.
 
 ## Exposición
