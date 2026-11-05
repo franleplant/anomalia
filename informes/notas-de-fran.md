@@ -17,3 +17,9 @@ Transcriptas tal cual las dijo Fran (por chat), con lo que piden en concreto.
 2. **Borges de verdad.** Borges es economía: resume años en una frase, elige un solo detalle, cuenta una conspiración en diez páginas, piensa una idea hasta el final. La enumeración del Aleph es una excepción en su obra, no su manera. Fuera las dosis mínimas de rasgos borgeanos y el adorno.
 3. **Pedro sano y activo.** Sin cardiopatía. Puede tener achaques (una rodilla, la espalda, los anteojos), pero es un hombre de sesenta y pico que está bien y actúa con el cuerpo.
 4. **Prosa que fluye.** Frases que se leen de corrido, sin cadenas de subordinadas ni comas apiladas. La historia avanza en cada escena.
+
+## 2026-11-05 · Sobre `informes/ancla-escalera.md`
+
+> Esta muestra es mucho mejor, andá por acá.
+
+Fran aprueba el ancla de la escalera como dirección: ritmo, economía, Pedro que actúa y frases que fluyen. Es la vara de la tercera reescritura y la voz ancla del libro.
