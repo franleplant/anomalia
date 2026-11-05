@@ -146,7 +146,7 @@ La frase se lee de corrido en voz alta, sin volver atrás y sin tomar aire en el
 
 ### 4.2 El párrafo
 - Largo variado. En la narración rara vez pasa de unas 120 palabras.
-- **El párrafo-torrente** (una sola oración larga, *y… y…*, que desborda en el pico emocional) va como mucho una vez por Parte, donde la ficha lo pide. Las demás pérdidas de control se escriben de otra manera: frases cortas, el cuerpo que va rápido, el silencio, un acto fuera de carácter, dos réplicas rotas.
+- **Sin párrafo-torrente** (una sola oración larga, *y… y…*, que desborda en el pico emocional): no va en el libro. Las pérdidas de control se escriben de otra manera: frases cortas, el cuerpo que va rápido, el silencio, un acto fuera de carácter, dos réplicas rotas.
 - Dos párrafos seguidos no empiezan igual, y tres oraciones seguidas no tienen el mismo molde.
 - El párrafo de una sola línea marca el giro de la escena: uno por escena.
 
@@ -256,7 +256,7 @@ Solo máximos. Ninguna fila es una meta.
 
 | qué | máximo por Parte |
 |---|---|
-| párrafo-torrente | 1 |
+| párrafo-torrente | 0 |
 | página de testigo | 1, si la ficha la pide |
 | cierre en guardar un objeto o anotar una cifra; cierre en una mirada | 1 cada uno |
 | apertura o cierre con una luz que se mueve en la oscuridad | 0 |

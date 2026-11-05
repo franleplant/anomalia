@@ -1688,3 +1688,8 @@ Fuente: `informes/notas-de-fran.md`. Fran aprobó `informes/ancla-escalera.md` c
 ### 2026-11-05 · Nombres: Basualdo
 - **Decisión.** `libro.py nombres` empareja Basualdo con Brandt, Bustillo y varios lugares en B. Se registra como excepción: Brandt es de 1952 y nunca comparte escena con Basualdo, y el resto son lugares. Basualdo entra en `biblia/personajes.md` (aparece en cap-04 y cap-18).
 - **Archivos.** `biblia/personajes.md`.
+
+### 2026-11-05 · Notas de Fran: marcadas APLICADA; sin párrafo-torrente (editor de estilo)
+- **Decisión.** Las líneas de `informes/notas-de-fran.md` que no decían APLICADA (las citas de Fran sobre la Parte Uno y su aprobación del ancla de la escalera) quedan marcadas: ya están aplicadas en las entradas de arriba (estilo nuevo, Pedro sano, voz ancla). Se cierra lo que quedaba del editor de estilo en «Pedro sano»: `biblia/estilo.md` §4.2 deja de permitir un párrafo-torrente por Parte y dice que no va en el libro, y el máximo por Parte de §6.4 baja de 1 a 0 (notas 4 y 3: prosa que fluye; la pérdida de control de Pedro es la pelea de la escalera). La percepción de Pedro en §3.1 ya era la de un hombre sano y activo. Pasan al arquitecto, en `informes/pendientes.md`: el dolor del brazo y del pecho de Pedro en la ficha de cap-18, y la coletilla «la oración-torrente es una sola en el libro, la de cap-02» de las fichas de cap-10, 13, 14, 18, 21, 22, 25, 27 y 28.
+- **Descartadas.** Dejar el párrafo-torrente con máximo 1 por Parte (contradice la decisión «Pedro sano» y la ficha de cap-02, y es el tipo de oración que se traba).
+- **Archivos.** `biblia/estilo.md` (§4.2, §6.4), `informes/notas-de-fran.md`, `informes/pendientes.md`.
