@@ -1,558 +1,454 @@
 # Repeticiones en el libro
 
-Generado por `herramientas/libro.py repeticiones`. Textos: 9. Palabras: 38084. Cuentan, no juzgan: los lee el editor de estilo y el editor estructural.
+Generado por `herramientas/libro.py repeticiones`. Textos: 9. Palabras: 38313. Cuentan, no juzgan: los lee el editor de estilo y el editor estructural.
 
 ## Ecos de cinco o más palabras entre textos
 
 Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni términos del glosario).
 
-- «en el bolsillo de adentro del saco»: cap-03, cap-04, cap-05, cap-07
-- «en el bolsillo de adentro»: cap-03, cap-04, cap-05, cap-07
-- «guardó el teléfono en el bolsillo del pantalón»: cap-00, cap-01, cap-05
-- «sobre el escritorio al lado del teclado y»: cap-01, cap-03, cap-05
-- «lápiz con una letra inclinada y»: cap-00, cap-02, cap-04
-- «reloj de la cocina marcaba las»: cap-03, cap-04, cap-06
-- «la cama con la luz apagada y»: cap-02, cap-04, cap-07
-- «sobre la mesa al lado del»: cap-01, cap-02, cap-06
-- «de espaldas a la ventana»: cap-00, cap-02, cap-05
-- «dejó la taza en el plato»: cap-05, cap-06, cap-07
-- «la foto de la credencial»: cap-05, cap-06, cap-07
-- «en el bolsillo del saco»: cap-01, cap-03, cap-04
-- «el vidrio de la ventana»: cap-02, cap-05, cap-06
-- «el respaldo de la silla»: cap-03, cap-05, cap-07
-- «del largo de un dedo»: cap-00, cap-04, cap-07
-- «la mesa de la cocina»: cap-04, cap-06, cap-07
-- «el dorso de la mano»: cap-00, cap-01, cap-05
-- «a las diez y cuarto»: cap-04, cap-05, cap-07
-- «no te enamores de ninguna piedra el viernes paso con facturas o»: cap-01, cap-05
-- «ventanita alta que daba al patio de servicio»: cap-02, cap-04
-- «sobre el escritorio al lado del teclado»: cap-03, cap-05
-- «guardó el teléfono en el bolsillo del»: cap-01, cap-05
-- «pasó la muestra a la cámara principal»: cap-01, cap-03
-- «si el pibe de kelvin me deja la silla»: cap-03, cap-05
-- «ropero a dos metros de la cabecera de»: cap-04, cap-07
-- «la calibración de la escala de masas»: cap-01, cap-05
-- «el destino depósito de buenos aires»: cap-02, cap-03
-- «que en 1945 habría estado en el sur»: cap-04, cap-07
-- «bolsillo de adentro de la campera»: cap-05, cap-07
-- «hacia el renglón de abajo con la»: cap-04, cap-07
-- «se secó las manos en el delantal»: cap-04, cap-05
-- «la montó en el portamuestras la»: cap-01, cap-03
-- «de cualquier roca de la tierra»: cap-01, cap-05
-- «escribió con letra de imprenta»: cap-04, cap-07
-- «sacó el teléfono del bolsillo»: cap-02, cap-05
-- «se dio vuelta contra la pared»: cap-02, cap-04
-- «el renglón de recibí conforme»: cap-02, cap-03
-- «pedro juntó las cuatro puntas»: cap-04, cap-07
-- «la letra más chica que tenía»: cap-01, cap-05
-- «los vasitos de la medicación»: cap-02, cap-04
-- «con el teléfono debajo de la»: cap-02, cap-05
-- «en el bolsillo de afuera del»: cap-04, cap-07
-- «la había tenido ochenta años»: cap-04, cap-07
-- «en el bolsillo del pantalón»: cap-00, cap-05
-- «la panadería de la bustillo»: cap-01, cap-05
-- «los dos isótopos del iridio»: cap-01, cap-03
-- «a las ocho tomó la pastilla»: cap-02, cap-04
-- «treinta micrones de hondo y»: cap-03, cap-05
-- «dejó el cucharón en la olla»: cap-03, cap-07
-- «café y miró el puerto hasta»: cap-04, cap-07
-- «un colectivo que frenaba en»: cap-04, cap-07
-- «la casilla del centro tenía»: cap-05, cap-07
-- «dedos de la mano izquierda»: cap-02, cap-04
-- «la hoja sobre el mostrador»: cap-02, cap-04
-- «la ventana con el teléfono»: cap-02, cap-04
-- «muchacha de veinte años en»: cap-04, cap-07
-- «contra la pared del fondo»: cap-00, cap-04
-- «en el margen del cuaderno»: cap-01, cap-05
-- «el carrito de los vasitos»: cap-02, cap-04
-- «a las nueve menos cuarto»: cap-00, cap-01
-- «la ladera de enfrente la»: cap-00, cap-06
-- «la mitad de la medialuna»: cap-01, cap-05
-- «puso la regla al costado»: cap-01, cap-07
-- «la aguja de los segundos»: cap-02, cap-04
-- «que le trajera una cifra»: cap-03, cap-05
-- «del respaldo de la silla»: cap-04, cap-05
-- «la colgó del respaldo de»: cap-05, cap-07
-- «la puerta con el hombro»: cap-01, cap-07
-- «a las diez menos veinte»: cap-01, cap-07
-- «lo metió en el bolsillo»: cap-03, cap-04
-- «dejó las hojas sobre el»: cap-03, cap-05
-- «apoyada en el borde de»: cap-00, cap-04
-- «del tamaño de una nuez»: cap-00, cap-05
-- «lo abrió con el pulgar»: cap-01, cap-07
-- «de 20 micrones de lado»: cap-01, cap-03
-- «lo siguió con los ojos»: cap-02, cap-06
-- «sentado en la cama con»: cap-02, cap-04
-- «otro lado de la puerta»: cap-02, cap-05
-- «de la campera lo abrió»: cap-02, cap-05
-- «caja con las dos manos»: cap-04, cap-07
-- «el teléfono en la mano»: cap-04, cap-07
-- «la cabecera de la cama»: cap-04, cap-07
-- «a la altura del pecho»: cap-00, cap-02
-- «con la primera luz en»: cap-00, cap-06
-- «al lado del teclado y»: cap-01, cap-05
-- «con la uña del pulgar»: cap-02, cap-04
-- «dejó la cuchara en el»: cap-03, cap-04
-- «el pulgar y el índice»: cap-04, cap-07
-- «de cara a la puerta y»: cap-04, cap-07
-- «miró contra la luz de»: cap-05, cap-07
-- «hileras de tres y de»: cap-01, cap-05
-- «la puerta de la sala»: cap-01, cap-03
-- «un beso en la frente»: cap-02, cap-07
-- «arriba y la de abajo»: cap-02, cap-07
-- «del lacre de la caja»: cap-03, cap-05
-- «mesa de a un pliegue»: cap-04, cap-07
-- «del otro lado se oyó»: cap-04, cap-05
-- «y se volvió a sentar»: cap-05, cap-06
-- «y media de la noche»: cap-00, cap-04
-- «con las dos manos y»: cap-00, cap-03
-- «al pie de la ladera»: cap-00, cap-06
-- «a las ocho y veinte»: cap-01, cap-07
-- «a las siete y media»: cap-01, cap-02
-- «el borde de la olla»: cap-03, cap-05
-- «y la volvió a poner»: cap-03, cap-04
-- «a las ocho y media»: cap-01, cap-05
-- «la fecha y la hora»: cap-01, cap-07
-- «de pie junto a la»: cap-00, cap-07
+- «lo guardó en el bolsillo del pantalón contra el»: cap-00, cap-02, cap-03, cap-05
+- «y escribió en el margen del cuaderno con la»: cap-01, cap-03, cap-05, cap-07
+- «había una astilla gris oscura mate del largo de un dedo con»: cap-00, cap-02, cap-05
+- «escribió en el margen del cuaderno con la»: cap-01, cap-03, cap-07
+- «el miércoles a las tres y doce»: cap-03, cap-04, cap-05
+- «la guardó en el bolsillo del»: cap-00, cap-01, cap-03
+- «le puso la mano en el caño y»: cap-00, cap-04, cap-07
+- «en el bolsillo del pantalón»: cap-00, cap-03, cap-05
+- «lo guardó en el bolsillo de»: cap-01, cap-02, cap-03
+- «sobre la mesa al lado de la»: cap-04, cap-05, cap-07
+- «las manos en los bolsillos»: cap-05, cap-06, cap-07
+- «el bolsillo de la campera»: cap-01, cap-04, cap-07
+- «se echó atrás en la silla»: cap-01, cap-04, cap-07
+- «un pañuelo en la cabeza y»: cap-02, cap-04, cap-07
+- «sobre la mesa al lado del»: cap-04, cap-05, cap-07
+- «el bolsillo de la camisa»: cap-02, cap-04, cap-07
+- «lo abrió con el pulgar»: cap-01, cap-05, cap-07
+- «del largo de un dedo»: cap-00, cap-02, cap-05
+- «30 de abril de 2026»: cap-02, cap-05, cap-07
+- «la mesa al lado del»: cap-04, cap-05, cap-07
+- «la llave de la luz»: cap-02, cap-06, cap-07
+- «huemul tengo algo que creo que viene del mismo lugar que sus muestras puedo llevárselo en persona p freire capitán de»: cap-04, cap-05
+- «para la investigadora a cargo del lote huemul tengo»: cap-04, cap-05
+- «un dedo con un borde recto y el otro quebrado»: cap-02, cap-05
+- «un zócalo en letras blancas la física de los»: cap-04, cap-05
+- «cuatro líneas con mayúscula y punto»: cap-04, cap-05
+- «teléfono del bolsillo de la campera»: cap-05, cap-07
+- «una regla de plástico transparente»: cap-02, cap-07
+- «a cuatro cuadras de la banquina»: cap-02, cap-04
+- «así todas las mañanas porque él»: cap-02, cap-04
+- «la cabeza y el viento de frente»: cap-02, cap-04
+- «un pañuelo de hombre de algodón»: cap-02, cap-05
+- «la jota más larga que el resto»: cap-00, cap-02
+- «un lote de ocho sesenta y seis»: cap-02, cap-04
+- «apellido y nombre freire pedro»: cap-04, cap-07
+- «la confitería del centro naval»: cap-04, cap-07
+- «adentro con el motor en marcha»: cap-06, cap-07
+- «lucía levantó la mano derecha»: cap-01, cap-07
+- «del pantalón el cronómetro de»: cap-01, cap-05
+- «pedro se sentó en el borde de»: cap-02, cap-07
+- «arriba del ropero de su padre»: cap-02, cap-04
+- «veinte años en el muelle con»: cap-02, cap-04
+- «la espalda contra la pared y»: cap-04, cap-07
+- «opaco de unos diez micrones»: cap-01, cap-03
+- «el pelo pegado a la frente»: cap-01, cap-03
+- «la vibración de las bombas»: cap-01, cap-07
+- «mañanas porque él lo pedía»: cap-02, cap-04
+- «el teléfono en el bolsillo»: cap-02, cap-07
+- «el bolsillo de una campera»: cap-04, cap-07
+- «la puerta de atrás estaba»: cap-00, cap-04
+- «sacó el teléfono buscó un»: cap-01, cap-03
+- «de pocos micrones de lado»: cap-01, cap-03
+- «la pantalla se apagó sola»: cap-02, cap-05
+- «de todo doblado en cuatro»: cap-02, cap-07
+- «se sacó el guante derecho»: cap-04, cap-07
+- «dejó el teléfono sobre la»: cap-05, cap-07
+- «para tener las dos manos»: cap-01, cap-07
+- «de los abuelos el ropero»: cap-02, cap-04
+- «por encima del hombro de»: cap-02, cap-07
+- «sin dar vuelta la cabeza»: cap-03, cap-07
+- «cajón de los cubiertos y»: cap-03, cap-05
+- «birome atada con un hilo»: cap-04, cap-07
+- «la biblioteca de la base»: cap-04, cap-07
+- «tres grados y medio dijo»: cap-05, cap-07
+- «la mano en el picaporte»: cap-01, cap-07
+- «en el bolsillo del saco»: cap-02, cap-06
+- «boca abajo en la mesada»: cap-02, cap-04
+- «la mesa después dejó la»: cap-03, cap-07
+- «una linterna en la mano»: cap-04, cap-07
+- «una mujer de pelo corto»: cap-04, cap-06
+- «en la página del centro»: cap-04, cap-05
+- «y escribió en el margen»: cap-05, cap-07
+- «no le sacó los ojos de»: cap-00, cap-06
+- «después en cuatro y se»: cap-00, cap-02
+- «las cinco de la mañana»: cap-00, cap-05
+- «la mano en el bolsillo»: cap-00, cap-05
+- «dedos torpes de frío y»: cap-00, cap-01
+- «firmó en el renglón de»: cap-01, cap-05
+- «la palma sobre la mesa»: cap-01, cap-07
+- «a las diez menos cinco»: cap-02, cap-05
+- «se levantó a buscar el»: cap-03, cap-06
+- «en voz alta delante de»: cap-04, cap-05
+- «frente a mar del plata»: cap-04, cap-05
+- «al lado de la puerta y»: cap-04, cap-07
+- «por la puerta de atrás»: cap-04, cap-05
+- «en las cajas de huemul»: cap-05, cap-06
+- «la ventana que daba al»: cap-06, cap-07
+- «sacó el teléfono y le»: cap-02, cap-07
+- «la cocina y arriba la»: cap-02, cap-04
+- «las tres de la mañana»: cap-03, cap-04
+- «la miró y la volvió a»: cap-04, cap-05
+- «la luz amarilla de la»: cap-04, cap-07
+- «lo dejó sobre la mesa»: cap-05, cap-07
+- «un frasco de dulce de»: cap-06, cap-07
+- «se llevó dos dedos a»: cap-00, cap-02
+- «un hombre de su edad»: cap-01, cap-07
+- «en las seis caras el»: cap-01, cap-07
+- «el lunes a las nueve»: cap-02, cap-04
+- «al lado de la panera»: cap-03, cap-07
+- «con el saco puesto y»: cap-05, cap-06
+- «el jueves a la noche»: cap-05, cap-07
+- «de pie al lado de la»: cap-06, cap-07
+- «las dos manos en el»: cap-01, cap-06
+- «el borde de la cama»: cap-02, cap-07
+- «al lado de la caja»: cap-01, cap-05
+- «al lado de la taza»: cap-02, cap-04
+- «el café en la mano»: cap-03, cap-05
+- «se rió con la boca»: cap-03, cap-04
+- «a las diez y media»: cap-03, cap-05
+- «a las once y media»: cap-03, cap-05
+- «la tapa y sacó la»: cap-04, cap-07
+- «no se iba a ir»: cap-01, cap-03
 
 ## Frases cortas repetidas (3 y 4 palabras, en 2+ textos y 3+ veces)
 
-- «ciento noventa y»: 17 veces (cap-01×15, cap-03×2)
-- «se dio vuelta»: 10 veces (cap-00×3, cap-02, cap-04×2, cap-05, cap-06, cap-07×2)
-- «ciento noventa y tres»: 9 veces (cap-01×8, cap-03)
-- «bolsillo de adentro»: 9 veces (cap-03, cap-04×2, cap-05×3, cap-07×3)
-- «las dos manos»: 9 veces (cap-00, cap-01, cap-03×2, cap-04×2, cap-06, cap-07×2)
-- «ciento noventa y uno»: 8 veces (cap-01×7, cap-03)
-- «cerró la puerta»: 8 veces (cap-00, cap-02, cap-03, cap-04, cap-05×2, cap-06, cap-07)
-- «el bolsillo de adentro»: 7 veces (cap-03, cap-04×2, cap-05×2, cap-07×2)
-- «con las dos manos»: 7 veces (cap-00, cap-01, cap-03, cap-04×2, cap-06, cap-07)
-- «la mano izquierda»: 7 veces (cap-02, cap-04×3, cap-07×3)
-- «lado de la puerta»: 6 veces (cap-02×2, cap-03×2, cap-05, cap-06)
-- «las nueve menos»: 6 veces (cap-00, cap-01, cap-03, cap-04, cap-06×2)
-- «bolsillo de afuera del»: 5 veces (cap-04, cap-07×4)
-- «adentro de la campera»: 5 veces (cap-01, cap-05×3, cap-07)
-- «el bolsillo de afuera»: 5 veces (cap-04, cap-07×4)
-- «respaldo de la silla»: 5 veces (cap-03, cap-04, cap-05×2, cap-07)
-- «la puerta abierta»: 5 veces (cap-03, cap-07×4)
-- «dio vuelta la»: 5 veces (cap-02×2, cap-04×2, cap-06)
-- «lucía miró la»: 5 veces (cap-03×3, cap-05×2)
-- «a dos metros»: 5 veces (cap-00, cap-01, cap-02, cap-04, cap-07)
-- «depósito de buenos aires»: 4 veces (cap-01, cap-02×2, cap-03)
-- «bolsillo de adentro de»: 4 veces (cap-05×3, cap-07)
-- «bolsillo del pantalón»: 4 veces (cap-00×2, cap-05, cap-07)
-- «la ladera de enfrente»: 4 veces (cap-00, cap-06×3)
-- «aguja de los segundos»: 4 veces (cap-02, cap-04×3)
-- «la cocina marcaba las»: 4 veces (cap-03, cap-04, cap-06×2)
-- «de la cocina marcaba»: 4 veces (cap-03, cap-04, cap-06×2)
-- «al lado del teclado»: 4 veces (cap-01×2, cap-03, cap-05)
-- «el cuaderno abierto»: 4 veces (cap-02, cap-03, cap-05×2)
-- «el renglón de abajo»: 4 veces (cap-04, cap-07×3)
-- «guardó el teléfono»: 4 veces (cap-01×2, cap-05×2)
-- «las cuatro puntas»: 4 veces (cap-04×2, cap-07×2)
-- «las ocho y media»: 4 veces (cap-00, cap-01, cap-05, cap-07)
-- «etiqueta de 1952»: 4 veces (cap-01×3, cap-05)
-- «los dos isótopos»: 4 veces (cap-01×3, cap-03)
-- «levantó la vista»: 4 veces (cap-03, cap-05, cap-06, cap-07)
-- «cómo se llamaba»: 4 veces (cap-00×3, cap-05)
-- «levantó la mano»: 4 veces (cap-00×3, cap-02)
-- «de arriba abajo»: 4 veces (cap-00, cap-01, cap-06, cap-07)
-- «volvió a poner»: 4 veces (cap-02, cap-03, cap-04, cap-05)
-- «la misma letra»: 4 veces (cap-02, cap-04, cap-05, cap-07)
-- «un rato largo»: 4 veces (cap-00, cap-04, cap-05×2)
-- «el pelo largo»: 4 veces (cap-00, cap-05, cap-06, cap-07)
-- «pedro miró la»: 4 veces (cap-02, cap-04, cap-07×2)
-- «y lo dejó ahí»: 4 veces (cap-04×2, cap-05×2)
-- «bolsillo del guardapolvo»: 3 veces (cap-01×2, cap-03)
-- «con una letra inclinada»: 3 veces (cap-00, cap-02, cap-04)
-- «teléfono en el bolsillo»: 3 veces (cap-01×2, cap-05)
-- «bolsillo de adentro del»: 3 veces (cap-04×2, cap-07)
-- «juntó las cuatro puntas»: 3 veces (cap-04, cap-07×2)
-- «bolsillo de la campera»: 3 veces (cap-02, cap-03×2)
-- «espaldas a la ventana»: 3 veces (cap-00, cap-02, cap-05)
-- «mitad de la medialuna»: 3 veces (cap-01, cap-05×2)
-- «arriba a la izquierda»: 3 veces (cap-01, cap-02, cap-07)
-- «con letra de imprenta»: 3 veces (cap-04, cap-05, cap-07)
-- «foto de la credencial»: 3 veces (cap-05, cap-06, cap-07)
-- «el bolsillo del saco»: 3 veces (cap-01, cap-03, cap-04)
-- «los dos isótopos del»: 3 veces (cap-01×2, cap-03)
-- «de la mano izquierda»: 3 veces (cap-02, cap-04×2)
-- «vidrio de la ventana»: 3 veces (cap-02, cap-05, cap-06)
-- «con el motor apagado»: 3 veces (cap-04, cap-06, cap-07)
-- «la regla al costado»: 3 veces (cap-01, cap-07×2)
-- «letra más chica que»: 3 veces (cap-01, cap-02, cap-05)
-- «treinta micrones de»: 3 veces (cap-03×2, cap-05)
-- «de adentro del saco»: 3 veces (cap-04×2, cap-07)
-- «la letra inclinada»: 3 veces (cap-00, cap-04, cap-07)
-- «la puerta de atrás»: 3 veces (cap-00×2, cap-05)
-- «marcaba las seis y»: 3 veces (cap-00, cap-06×2)
-- «se puso la campera»: 3 veces (cap-01, cap-03, cap-05)
-- «con la luz apagada»: 3 veces (cap-02, cap-04, cap-07)
-- «se volvió a sentar»: 3 veces (cap-04, cap-05, cap-06)
-- «letra inclinada y»: 3 veces (cap-00×2, cap-02)
-- «a las nueve menos»: 3 veces (cap-00, cap-01, cap-04)
-- «levantar la vista»: 3 veces (cap-01, cap-04, cap-07)
-- «en el mismo lugar»: 3 veces (cap-01, cap-05×2)
-- «volvió a la silla»: 3 veces (cap-01, cap-03, cap-06)
-- «patio de servicio»: 3 veces (cap-02×2, cap-04)
-- «mirando la puerta»: 3 veces (cap-02, cap-04, cap-05)
-- «arriba del ropero»: 3 veces (cap-02×2, cap-07)
-- «debajo del nombre»: 3 veces (cap-02×2, cap-07)
-- «detrás del vidrio»: 3 veces (cap-03, cap-04, cap-07)
-- «y subió el cierre»: 3 veces (cap-03×2, cap-05)
-- «mesa de la cocina»: 3 veces (cap-04, cap-06, cap-07)
-- «y cerró la puerta»: 3 veces (cap-04, cap-05×2)
-- «las diez y cuarto»: 3 veces (cap-04, cap-05, cap-07)
-- «una ventana alta»: 3 veces (cap-00, cap-04, cap-06)
-- «dorso de la mano»: 3 veces (cap-00, cap-01, cap-05)
-- «largo de un dedo»: 3 veces (cap-00, cap-04, cap-07)
-- «pie de la ladera»: 3 veces (cap-00, cap-06×2)
-- «quedó un momento»: 3 veces (cap-01, cap-02, cap-05)
-- «miró el cuaderno»: 3 veces (cap-02×2, cap-07)
-- «sacó el teléfono»: 3 veces (cap-02, cap-04, cap-05)
-- «todas las noches»: 3 veces (cap-03, cap-06×2)
-- «cara a la puerta»: 3 veces (cap-04, cap-07×2)
-- «debajo del brazo»: 3 veces (cap-05, cap-07×2)
-- «taza en el plato»: 3 veces (cap-05, cap-06, cap-07)
-- «la mano abierta»: 3 veces (cap-00, cap-03, cap-07)
-- «dio vuelta para»: 3 veces (cap-01, cap-02, cap-07)
-- «abrió la puerta»: 3 veces (cap-01, cap-02, cap-06)
-- «la mesa al lado»: 3 veces (cap-01, cap-02, cap-06)
+- «las dos manos»: 10 veces (cap-00×2, cap-01×2, cap-02, cap-03, cap-04, cap-05, cap-06, cap-07)
+- «sacó el teléfono»: 9 veces (cap-01, cap-02×2, cap-03, cap-05×3, cap-07×2)
+- «con dos dedos»: 9 veces (cap-00×2, cap-02×3, cap-04, cap-05×2, cap-07)
+- «en voz alta»: 9 veces (cap-01, cap-02, cap-03, cap-04, cap-05×4, cap-07)
+- «la puerta de atrás»: 8 veces (cap-00×2, cap-04×4, cap-05×2)
+- «con las dos manos»: 8 veces (cap-00×2, cap-01, cap-02, cap-03, cap-04, cap-05, cap-06)
+- «bolsillo del pantalón»: 7 veces (cap-00, cap-03, cap-05×3, cap-07×2)
+- «la mano derecha»: 7 veces (cap-00, cap-01, cap-02, cap-04×2, cap-07×2)
+- «bolsillo de la campera»: 6 veces (cap-01, cap-04×2, cap-05, cap-07×2)
+- «la mesa al lado»: 6 veces (cap-04×3, cap-05, cap-07×2)
+- «foto de credencial»: 5 veces (cap-04, cap-05, cap-06×2, cap-07)
+- «lado de la puerta»: 5 veces (cap-04×2, cap-07×3)
+- «cerró la puerta»: 5 veces (cap-04×3, cap-05, cap-07)
+- «grados y medio»: 5 veces (cap-03, cap-05×2, cap-07×2)
+- «se dio vuelta»: 5 veces (cap-00, cap-03, cap-05×2, cap-06)
+- «el bolsillo del pantalón»: 4 veces (cap-00, cap-03, cap-05×2)
+- «cajón de los cubiertos»: 4 veces (cap-03, cap-05×3)
+- «guardó en el bolsillo»: 4 veces (cap-00, cap-01, cap-02, cap-03)
+- «escribió en el margen»: 4 veces (cap-01, cap-05×2, cap-07)
+- «bolsillo de la camisa»: 4 veces (cap-02, cap-04×2, cap-07)
+- «mano en el bolsillo»: 4 veces (cap-00×2, cap-05×2)
+- «las cajas de huemul»: 4 veces (cap-02, cap-05, cap-06×2)
+- «casilla de contacto»: 4 veces (cap-04, cap-05×3)
+- «tres grados y medio»: 4 veces (cap-05×2, cap-07×2)
+- «sacó el teléfono y»: 4 veces (cap-02×2, cap-05, cap-07)
+- «todas las mañanas»: 4 veces (cap-02, cap-03, cap-04, cap-06)
+- «mesa al lado del»: 4 veces (cap-04×2, cap-05, cap-07)
+- «levantó la mano»: 4 veces (cap-00, cap-01, cap-07×2)
+- «leyó dos veces»: 4 veces (cap-00, cap-04×2, cap-05)
+- «las dos curvas»: 4 veces (cap-01, cap-05×3)
+- «prendió la luz»: 4 veces (cap-06, cap-07×3)
+- «dio vuelta la»: 4 veces (cap-02, cap-05, cap-06, cap-07)
+- «las dos tazas»: 4 veces (cap-05, cap-06×3)
+- «puso la mano»: 4 veces (cap-00×2, cap-07×2)
+- «en voz baja»: 4 veces (cap-01, cap-04, cap-05, cap-06)
+- «30 de abril»: 4 veces (cap-02×2, cap-05, cap-07)
+- «regla de plástico transparente»: 3 veces (cap-02, cap-07×2)
+- «del bolsillo del pantalón»: 3 veces (cap-05, cap-07×2)
+- «vibración de las bombas»: 3 veces (cap-01, cap-07×2)
+- «puerta de atrás estaba»: 3 veces (cap-00, cap-04×2)
+- «el margen del cuaderno»: 3 veces (cap-01, cap-03, cap-07)
+- «en el bolsillo derecho»: 3 veces (cap-04×2, cap-05)
+- «una foto de credencial»: 3 veces (cap-04, cap-06, cap-07)
+- «la casilla de contacto»: 3 veces (cap-04, cap-05×2)
+- «manos en los bolsillos»: 3 veces (cap-05, cap-06, cap-07)
+- «la ladera de enfrente»: 3 veces (cap-00, cap-06×2)
+- «que el estado reserva»: 3 veces (cap-01, cap-05, cap-07)
+- «lucía levantó la mano»: 3 veces (cap-01, cap-07×2)
+- «el bolsillo del saco»: 3 veces (cap-02×2, cap-06)
+- «pañuelo en la cabeza»: 3 veces (cap-02, cap-04, cap-07)
+- «miércoles a las tres»: 3 veces (cap-03, cap-04, cap-05)
+- «firmó en el renglón»: 3 veces (cap-01×2, cap-05)
+- «abrió con el pulgar»: 3 veces (cap-01, cap-05, cap-07)
+- «levantó el teléfono»: 3 veces (cap-02×2, cap-04)
+- «cerró la puerta del»: 3 veces (cap-04×2, cap-05)
+- «mirando la ventana»: 3 veces (cap-00, cap-02, cap-07)
+- «se llevó dos dedos»: 3 veces (cap-00×2, cap-02)
+- «encima del renglón»: 3 veces (cap-01×2, cap-05)
+- «abajo en la mesada»: 3 veces (cap-02, cap-04×2)
+- «dejó sobre la mesa»: 3 veces (cap-05, cap-07×2)
+- «los ojos abiertos»: 3 veces (cap-00, cap-07×2)
+- «llevó dos dedos a»: 3 veces (cap-00×2, cap-02)
+- «se miró las manos»: 3 veces (cap-00, cap-03, cap-05)
+- «letra de imprenta»: 3 veces (cap-01, cap-04, cap-07)
+- «de dulce de leche»: 3 veces (cap-01, cap-04, cap-07)
+- «atrás en la silla»: 3 veces (cap-01, cap-04, cap-07)
+- «doblado en cuatro»: 3 veces (cap-02×2, cap-07)
+- «arriba del ropero»: 3 veces (cap-02, cap-04×2)
+- «avisale a la tele»: 3 veces (cap-03×2, cap-05)
+- «el teléfono vibró»: 3 veces (cap-04, cap-05, cap-07)
+- «lucía no contestó»: 3 veces (cap-05, cap-07×2)
+- «largo de un dedo»: 3 veces (cap-00, cap-02, cap-05)
+- «levantó la vista»: 3 veces (cap-01, cap-05×2)
+- «se echó atrás en»: 3 veces (cap-01, cap-04, cap-07)
+- «echó atrás en la»: 3 veces (cap-01, cap-04, cap-07)
+- «foto de su madre»: 3 veces (cap-02, cap-04×2)
+- «boca abajo en la»: 3 veces (cap-02, cap-04×2)
+- «la boca abierta»: 3 veces (cap-00, cap-03, cap-07)
+- «le puso la mano»: 3 veces (cap-00, cap-07×2)
+- «papel de diario»: 3 veces (cap-01×2, cap-05)
+- «llave de la luz»: 3 veces (cap-02, cap-06, cap-07)
+- «la mano abierta»: 3 veces (cap-04×2, cap-07)
+- «ochenta años en»: 3 veces (cap-04, cap-05×2)
+- «mismo lugar que»: 3 veces (cap-04, cap-05, cap-07)
+- «levantó la tapa»: 3 veces (cap-05, cap-07×2)
+- «hizo la cuenta»: 3 veces (cap-01, cap-02, cap-04)
+- «las seis caras»: 3 veces (cap-01×2, cap-07)
+- «en veinte años»: 3 veces (cap-01, cap-05×2)
+- «30 de abril de»: 3 veces (cap-02, cap-05, cap-07)
+- «la última hoja»: 3 veces (cap-05×2, cap-07)
+- «el mismo lugar»: 3 veces (cap-06, cap-07×2)
+- «de pie al lado»: 3 veces (cap-06, cap-07×2)
+- «pie al lado de»: 3 veces (cap-06, cap-07×2)
+- «las dos cosas»: 3 veces (cap-00, cap-01, cap-07)
+- «lucía dejó el»: 3 veces (cap-03, cap-07×2)
+- «hizo un ruido»: 3 veces (cap-05, cap-07×2)
+- «el lunes 11»: 3 veces (cap-05×2, cap-07)
+- «iba a ir»: 3 veces (cap-01, cap-02, cap-03)
 
 ## Copias de la biblia (lecciones, guía de estilo, referencias humanas)
 
-- «en el bolsillo de adentro de la campera» (biblia/lecciones.md): cap-03, cap-04, cap-05, cap-07
-- «en el bolsillo de adentro del saco» (biblia/lecciones.md): cap-03, cap-04, cap-05, cap-07
-- «en el bolsillo de adentro» (biblia/lecciones.md): cap-03, cap-04, cap-05, cap-07
-- «reloj de la cocina marcaba las seis y dieciséis» (biblia/lecciones.md): cap-03, cap-04, cap-06
-- «abierto sobre la mesa al lado del» (biblia/lecciones.md): cap-01, cap-02, cap-06
-- «había firmado a las diez y cuarto» (biblia/lecciones.md): cap-04, cap-05, cap-07
-- «reloj de la cocina marcaba las» (biblia/lecciones.md): cap-03, cap-04, cap-06
-- «la foto de la credencial» (biblia/lecciones.md): cap-05, cap-06, cap-07
-- «el vidrio de la ventana» (biblia/lecciones.md): cap-02, cap-05, cap-06
-- «en la casilla del centro tenía dos correos firmados con el mismo apellido» (biblia/lecciones.md): cap-05, cap-07
-- «se torcía hacia el renglón de abajo con la jota cayéndose» (biblia/lecciones.md): cap-04, cap-07
-- «pasó la muestra a la cámara principal a las nueve y diez» (biblia/lecciones.md): cap-01, cap-03
-- «anotó la hora del mensaje en el margen del cuaderno» (biblia/lecciones.md): cap-01, cap-05
-- «si el pibe de kelvin me deja la silla» (biblia/lecciones.md): cap-03, cap-05
-- «torcida hacia el renglón de abajo la» (biblia/lecciones.md): cap-04, cap-07
-- «el nombre del lacre de la caja que» (biblia/lecciones.md): cap-03, cap-05
-- «la casilla del centro tenía» (biblia/lecciones.md): cap-05, cap-07
-- «la ladera de enfrente la» (biblia/lecciones.md): cap-00, cap-06
-- «del lacre de la caja» (biblia/lecciones.md): cap-03, cap-05
-- «las cajas eran trescientas cuatro según su cuenta del viernes trescientas según el remito del depósito de buenos aires que» (biblia/lecciones.md): cap-01
-- «a disposición final kreimer apoyó el paraguas contra la mesa de caballetes te estoy sacando un problema» (biblia/lecciones.md): cap-01
-- «los dos isótopos del mismo elemento se pulverizan igual y el cociente no dependía de la calibración» (biblia/lecciones.md): cap-01
-- «hasta los tobillos diez segundos gastón le sacó el mate vacío para cebarle otro y saliste corriendo» (biblia/lecciones.md): cap-03
-- «tierra tenía una sola proporción entre sus dos isótopos en cualquier roca 191 sobre 193 0 593» (biblia/lecciones.md): cap-01
-- «la tecla de la luz del patio con el plástico amarillento alrededor donde la tocaban los dedos» (biblia/lecciones.md): cap-03
-- «kreimer se quitó los anteojos y le pasó el pañuelo a un vidrio contestó antes de llegar al» (biblia/lecciones.md): cap-01
-- «el lunes es pronto kreimer partió la medialuna en dos y le ofreció la mitad que no agarró» (biblia/lecciones.md): cap-05
-- «el cielo estaba claro arriba de un celeste lavado y la playa todavía estaba en la sombra» (biblia/lecciones.md): cap-00
-- «un cartel escrito con fibra abrimos el viernes pegado del lado de adentro del vidrio» (biblia/lecciones.md): cap-06
-- «para el lote quiere decir que firmo cosas y vengo a tomar mate donde está prohibido» (biblia/lecciones.md): cap-01
-- «la pantalla le iluminaba la mano y le ponía un reflejo blanco en el vidrio de» (biblia/lecciones.md): cap-02
-- «como se calla una máquina cuando alguien le corta el combustible con la mano» (biblia/lecciones.md): cap-00
-- «con la derecha la levantó por el borde la corrió y metió los dedos adentro» (biblia/lecciones.md): cap-07
-- «silbaba fuerte con la nota sostenida de una pava que llevaba rato y él no» (biblia/lecciones.md): cap-04
-- «lo que el visitante venía a preguntarle todos los años sin preguntárselo» (biblia/lecciones.md): cap-06
-- «los dos lo hicieron con la cara vuelta hacia la pared sin mirar adentro» (biblia/lecciones.md): cap-00
-- «se buscó el pulso en el cuello debajo de la mandíbula con dos dedos y» (biblia/lecciones.md): cap-04
-- «javier la oyó toda clara y no entendió una sola palabra miró la caja» (biblia/lecciones.md): cap-00
-- «otra era levantar una piedra mirarla contra una ventana y dejarla» (biblia/lecciones.md): cap-04
-- «por cómo se le quedó quieta la cabeza pedro supo que los ojos se» (biblia/lecciones.md): cap-07
-- «la mano con el chorizo iba a decir ricas ricas y saladas susana» (biblia/lecciones.md): cap-03
-- «lo contó contra la aguja del reloj que acababa de poner en hora» (biblia/lecciones.md): cap-04
-- «ella se rió por cortesía él dejó de contar y le pagó el cortado» (biblia/lecciones.md): cap-05
-- «la luna ya había salido baja sobre el lago del lado del pueblo» (biblia/lecciones.md): cap-05
-- «los cerros del otro lado del lago que se veían al fondo de la» (biblia/lecciones.md): cap-07
-- «no había comido en quién sabía cuántos días y pedía un papel» (biblia/lecciones.md): cap-00
-- «tenía al lado del contador la cerró y la puso debajo de otra» (biblia/lecciones.md): cap-01
-- «tenía el termo inclinado con el chorro a punto de salir y no» (biblia/lecciones.md): cap-03
-- «brasas y no le puso leña el ciprés chisporroteaba al prender» (biblia/lecciones.md): cap-06
-- «dijo el técnico sin sacar los ojos de la correa del carrito» (biblia/lecciones.md): cap-01
-- «del nahuel huapi un anuncio por la radio en 1951 un fracaso» (biblia/lecciones.md): cap-02
-- «el vidrio de la panadería la tele había vuelto a la foto de» (biblia/lecciones.md): cap-06
-- «figura 3 con el círculo rojo y el pie dentro de su caja de» (biblia/lecciones.md): cap-05
-- «en la mano la letra de zubiría escribiendo el nombre de un» (biblia/lecciones.md): cap-07
-- «texto en la otra letra apenas corrida hacia la izquierda» (biblia/lecciones.md): cap-05
-- «que la anomalía se corrió un kilómetro y medio este mes» (biblia/lecciones.md): cap-05
-- «de pared con la llave que vivía arriba en el capitel de» (biblia/lecciones.md): cap-06
-- «en una ventana alta había nieve sucia contra el vidrio» (biblia/lecciones.md): cap-00
-- «desenroscó el pistón y miró subir la tinta en el visor» (biblia/lecciones.md): cap-06
-- «el cuaderno en una página nueva y escribió 09 40 1 en» (biblia/lecciones.md): cap-05
-- «rosa la puso en la caja boca arriba encima del atado» (biblia/lecciones.md): cap-07
-- «salir y no lo dejaba salir lucía miró la servilleta» (biblia/lecciones.md): cap-03
-- «el grano negro sus tres cuadrados de bordes nítidos» (biblia/lecciones.md): cap-03
-- «el primer trazo salió en seco y tuvo que repasarlo» (biblia/lecciones.md): cap-01
-- «la aguja de velero y el carretel de hilo encerado» (biblia/lecciones.md): cap-00
-- «disposición final la última etapa de un residuo o» (biblia/lecciones.md): cap-01
-- «pedro dobló el ticket por la mitad lo metió en el» (biblia/lecciones.md): cap-02
-- «y javier sintió el chasquido en su propia lengua» (biblia/lecciones.md): cap-00
-- «él acomodó una carpeta celeste que tenía al lado» (biblia/lecciones.md): cap-01
-- «la misma fuente y el mismo tamaño que las otras» (biblia/lecciones.md): cap-01
-- «las agujas estaban caídas todas contra el cero» (biblia/lecciones.md): cap-00
-- «tomás no le preguntó cómo se llamaba el pueblo» (biblia/lecciones.md): cap-00
-- «el muchacho seguía sentado contra el cajón con» (biblia/lecciones.md): cap-00
-- «el departamento en su bolsa adentro de la caja» (biblia/lecciones.md): cap-04
-- «como había quedado el miércoles a la mañana en» (biblia/lecciones.md): cap-05
-- «le paró y le soltó el péndulo con un dedo para» (biblia/lecciones.md): cap-06
-- «una antena de látigo atornillada sobre el baúl» (biblia/lecciones.md): cap-07
-- «buscando la casilla de las mediciones previas» (biblia/lecciones.md): cap-01
-- «una casa de fotocopias al lado de una casa de» (biblia/lecciones.md): cap-07
-- «te conviene que el lote se vuelva una novela» (biblia/lecciones.md): cap-01
-- «una línea que alguien había agregado a todos» (biblia/lecciones.md): cap-02
-- «el viejo estaría muerto hacía cincuenta años» (biblia/lecciones.md): cap-04
-- «que no se acerque nadie había dicho zubiría» (biblia/lecciones.md): cap-00
-- «era su frase la decía en los seminarios del» (biblia/lecciones.md): cap-01
-- «cuando se levantó a buscar el agua caliente» (biblia/lecciones.md): cap-06
-- «se lo iba a decir a nadie a malena tampoco» (biblia/lecciones.md): cap-02
-- «más letras en ese papel se acordaba de esa» (biblia/lecciones.md): cap-02
-- «lucía lo leyó de nuevo palabra por palabra» (biblia/lecciones.md): cap-05
-- «zanja del galio una raya recta al costado» (biblia/lecciones.md): cap-03
-- «una camioneta con patente de buenos aires» (biblia/lecciones.md): cap-05
-- «tocó algo tibio en medio del agua helada» (biblia/lecciones.md): cap-00
-- «un residuo o en bienes del estado lo que» (biblia/lecciones.md): cap-01
-- «la hoja tenía casillas para el peso para» (biblia/lecciones.md): cap-01
-- «un chico que no quiere despertar a nadie» (biblia/lecciones.md): cap-04
-- «física bajo revisión la leía la revisión» (biblia/lecciones.md): cap-07
-- «del cabo cuando había vuelto del rancho» (biblia/lecciones.md): cap-00
-- «tenía la fecha de ayer lucía no lo dijo» (biblia/lecciones.md): cap-01
-- «ruido de lata que llenó la casa vacía y» (biblia/lecciones.md): cap-04
-- «se calló como se callaba cuando alguien» (biblia/lecciones.md): cap-04
-- «un capitán no le haga caso si está raro» (biblia/lecciones.md): cap-04
-- «de hitler cortó el hilo con los dientes» (biblia/lecciones.md): cap-06
-- «la estufa se había bajado a brasas y no» (biblia/lecciones.md): cap-06
-- «se rió con la boca cerrada por la nariz» (biblia/lecciones.md): cap-07
-- «la claridad que venía del lado del lago» (biblia/lecciones.md): cap-07
-- «no da nada o miente o tiene buen plomo» (biblia/lecciones.md): cap-01
-- «de río negro al norte de la península» (biblia/lecciones.md): cap-04
-- «el recibo lo dobló por sus dobleces y» (biblia/lecciones.md): cap-04
-- «y la primera línea era todo el cuerpo» (biblia/lecciones.md): cap-05
-- «el procedimiento decía volver adentro» (biblia/lecciones.md): cap-07
-- «puso el giro y esperó con la mano en» (biblia/lecciones.md): cap-04
-- «a las nueve y media sonó el teléfono» (biblia/lecciones.md): cap-04
-- «ese ya está más adentro que nosotros» (biblia/lecciones.md): cap-05
-- «de la tierra se juntaban sin costura» (biblia/lecciones.md): cap-06
-- «el teléfono le vibró en la mano era» (biblia/lecciones.md): cap-05
-- «como si hubiera subido una escalera» (biblia/lecciones.md): cap-05
-- «caja que se había llevado kreimer y» (biblia/lecciones.md): cap-05
-- «el cruce había más perros que gente» (biblia/lecciones.md): cap-06
-- «un ruido de granizo sobre chapa el» (biblia/lecciones.md): cap-00
-- «tomás se acordaba de la cámara del» (biblia/lecciones.md): cap-00
-- «había dejado en el departamento en» (biblia/lecciones.md): cap-04
-- «la tercera la escribió sin pararse» (biblia/lecciones.md): cap-06
-- «se llevó dos dedos a los labios y» (biblia/lecciones.md): cap-00
+- «había una astilla gris oscura mate del largo de un dedo con» (biblia/lecciones.md): cap-00, cap-02, cap-05
+- «del largo de un dedo» (biblia/lecciones.md): cap-00, cap-02, cap-05
+- «le daban vuelta la silla así todas las mañanas porque él» (biblia/lecciones.md): cap-02, cap-04
+- «rosa la giraba así todas las mañanas porque él» (biblia/lecciones.md): cap-02, cap-04
+- «un dedo con un borde recto y el otro quebrado» (biblia/lecciones.md): cap-02, cap-05
+- «cuando se levantó a buscar el agua caliente» (biblia/lecciones.md): cap-03, cap-06
+- «las cinco de la mañana antes» (biblia/lecciones.md): cap-00, cap-05
+- «la vibración de las bombas» (biblia/lecciones.md): cap-01, cap-07
+- «mañanas porque él lo pedía» (biblia/lecciones.md): cap-02, cap-04
+- «se levantó a buscar el» (biblia/lecciones.md): cap-03, cap-06
+- «a las diez y media» (biblia/lecciones.md): cap-03, cap-05
+- «a las nueve golpearon la puerta dos veces con el costado del puño era facundo el marido de gastón con la campera de trabajo todavía oliendo al humo de ciprés del ahumadero» (biblia/lecciones.md): cap-05
+- «la cnea que había sobrevivido al télex al fax al correo electrónico y a tres planes de modernización del estado salía de mesa de entradas» (biblia/lecciones.md): cap-03
+- «así atracaba su padre cuando sabía que iba a tener que salir rápido con la popa al muelle y la proa al agua abierta» (biblia/lecciones.md): cap-06
+- «la birome no largó tinta en la primera curva de la l la volvió a pasar por encima con fuerza» (biblia/lecciones.md): cap-01
+- «en la superficie el rectángulo blanco de la ventana el té estaba oscuro del color que tenía» (biblia/lecciones.md): cap-06
+- «había encontrado algo en unas cajas viejas y las dos le hicieron lo mismo en el estómago» (biblia/lecciones.md): cap-06
+- «pedro leyó las dos hojas enteras no estaba quién tasaba la casa ni cuánto era la seña y» (biblia/lecciones.md): cap-02
+- «la astilla con las puntas del pañuelo sin volver a tocarla e hizo otra vez los nudos» (biblia/lecciones.md): cap-02
+- «la seña y no decía qué pasaba si la venta se firmaba el 30 y el dinero llegaba el 4» (biblia/lecciones.md): cap-02
+- «las turbomoleculares zumbaban más fino que cualquier motor de una sala de máquinas» (biblia/lecciones.md): cap-07
+- «en la compartida quedó la versión de la noche abierta con el pie de siempre» (biblia/lecciones.md): cap-05
+- «con la letra de alguien acostumbrado a llenar libros de guardia que no» (biblia/lecciones.md): cap-02
+- «que nadie había usado en veintidós años y que nadie había guardado» (biblia/lecciones.md): cap-03
+- «de los pescadores a trescientos metros al nordeste de esta puerta» (biblia/lecciones.md): cap-02
+- «no tenían nada que ver un caballero que preguntaba por la casa de» (biblia/lecciones.md): cap-06
+- «el alemán viejo se sacudió la tierra del sobretodo con la mano y» (biblia/lecciones.md): cap-00
+- «un frasco de vidrio grueso con tapa del tamaño de una olla» (biblia/lecciones.md): cap-07
+- «lucía se miró las manos estaban quietas sobre el cuaderno» (biblia/lecciones.md): cap-05
+- «buscando dónde iban las mediciones previas el fondo y el» (biblia/lecciones.md): cap-01
+- «el país entero iba a aprender el nombre de la isla por» (biblia/lecciones.md): cap-00
+- «quince días hábiles para contestar con un acto fundado» (biblia/lecciones.md): cap-04
+- «lo que el visitante venía a preguntarle todos los años» (biblia/lecciones.md): cap-06
+- «hace unos años al principio pensé que eran los relojes» (biblia/lecciones.md): cap-06
+- «los dos lo hicieron con la cara vuelta hacia la pared» (biblia/lecciones.md): cap-00
+- «cada e quedaba medio milímetro por encima del renglón» (biblia/lecciones.md): cap-01
+- «cosa que en once años de oficina no había hecho nunca» (biblia/lecciones.md): cap-03
+- «agarró la cuchara de servir para ponerle más a lucía» (biblia/lecciones.md): cap-03
+- «con un sobretodo azul abotonado hasta el último ojal» (biblia/lecciones.md): cap-04
+- «muros de hormigón tan gruesos como un remo es largo» (biblia/lecciones.md): cap-00
+- «no se oía nunca y se sentía siempre en la madera de» (biblia/lecciones.md): cap-01
+- «sacó del bolsillo del pantalón un reloj de bolsillo» (biblia/lecciones.md): cap-07
+- «el sábado 24 a la hora del almuerzo la radio de la» (biblia/lecciones.md): cap-00
+- «tengo enfrente un lugar vacío con un plato servido» (biblia/lecciones.md): cap-03
+- «dos cajas grises con un ruido sordo que se subía a» (biblia/lecciones.md): cap-07
+- «con la cara que pedro estaba seguro ponía cuando» (biblia/lecciones.md): cap-07
+- «la astilla quedó bajo la palma desnuda de lucía» (biblia/lecciones.md): cap-07
+- «quedaba medio milímetro por encima del renglón» (biblia/lecciones.md): cap-01
+- «susana tenía la cuchara de servir en la mano» (biblia/lecciones.md): cap-03
+- «que ninguno de sus pasajeros iba a ver nunca» (biblia/lecciones.md): cap-07
+- «de un lado del arroyo los coihues y el lago» (biblia/lecciones.md): cap-05
+- «en una bolsa de lona con precinto numerado» (biblia/lecciones.md): cap-03
+- «del tambor de la perilla fina y otro poco» (biblia/lecciones.md): cap-03
+- «un numerador de palanca de bronce ocioso» (biblia/lecciones.md): cap-04
+- «y se obligó a respirar por la nariz como» (biblia/lecciones.md): cap-07
+- «el baúl y le acomodó el pulpo dos veces» (biblia/lecciones.md): cap-03
+- «de la cocina estaba prendida la cocina» (biblia/lecciones.md): cap-00
+- «quería su pasaje quería un comprobante» (biblia/lecciones.md): cap-00
+- «sin que nadie hubiera averiguado nunca» (biblia/lecciones.md): cap-03
+- «acordaba de que le hubiera dicho nunca» (biblia/lecciones.md): cap-04
+- «los pasos se callaron del otro lado de» (biblia/lecciones.md): cap-07
+- «cuatro pozos de perfil en profundidad» (biblia/lecciones.md): cap-05
+- «custodia asesor responsable del lote» (biblia/lecciones.md): cap-01
+- «con la bolsa de facturas en la mano» (biblia/lecciones.md): cap-01
+- «una mujer que había encontrado algo» (biblia/lecciones.md): cap-06
+- «el cielo estaba claro arriba de un» (biblia/lecciones.md): cap-00
+- «la primera mitad del grano el filo» (biblia/lecciones.md): cap-03
+- «a las cuatro y media pasó un motor» (biblia/lecciones.md): cap-06
+- «al principio había creído que eran» (biblia/lecciones.md): cap-06
 - «las había despachado en diciembre» (biblia/lecciones.md): cap-01
-- «yo soy asesor del directorio para» (biblia/lecciones.md): cap-01
-- «se podían contar con los dedos de» (biblia/lecciones.md): cap-02
-- «nunca de algo que tuviera delante» (biblia/lecciones.md): cap-04
-- «diecisiete en un cuarto de minuto» (biblia/lecciones.md): cap-04
-- «adonde la tierra se había cerrado» (biblia/lecciones.md): cap-06
-- «sin cruzar por delante del vidrio» (biblia/lecciones.md): cap-07
-- «su padre se quedó con la mano en» (biblia/lecciones.md): cap-00
-- «un dedo para que tomara el golpe» (biblia/lecciones.md): cap-06
-- «la marea había empezado a bajar» (biblia/lecciones.md): cap-00
-- «levín breslau y el siguiente ya» (biblia/lecciones.md): cap-00
-- «se hacía con un escritorio roto» (biblia/lecciones.md): cap-01
-- «del balseiro desde el doctorado» (biblia/lecciones.md): cap-01
-- «más chico que un grano de arena» (biblia/lecciones.md): cap-01
-- «la orden dice sin apertura dijo» (biblia/lecciones.md): cap-01
-- «eran seis horas sin una palabra» (biblia/lecciones.md): cap-01
-- «al mediodía le llegó un mensaje» (biblia/lecciones.md): cap-01
-- «los dedos lo supieron antes que» (biblia/lecciones.md): cap-04
-- «el teléfono sonó en la mano era» (biblia/lecciones.md): cap-05
-- «campera verde sin ninguna marca» (biblia/lecciones.md): cap-06
-- «uno sonaba a ana levín breslau» (biblia/lecciones.md): cap-00
-- «que nadie se acercara al cajón» (biblia/lecciones.md): cap-00
-- «aires que las había despachado» (biblia/lecciones.md): cap-01
-- «le pareció que le faltaba algo» (biblia/lecciones.md): cap-02
-- «puso un dedo sobre el cuaderno» (biblia/lecciones.md): cap-02
-- «ella nunca le había preguntado» (biblia/lecciones.md): cap-02
-- «apoyó las manos en el respaldo» (biblia/lecciones.md): cap-03
-- «de los dos lados del mostrador» (biblia/lecciones.md): cap-04
-- «cierre del bolsillo de adentro» (biblia/lecciones.md): cap-05
-- «se dio vuelta por el vidrio de» (biblia/lecciones.md): cap-06
-- «franja negra cortada a tijera» (biblia/lecciones.md): cap-00
-- «cargaban un ataúd sin mirarlo» (biblia/lecciones.md): cap-00
-- «el destino y para tres firmas» (biblia/lecciones.md): cap-01
-- «que alguien cortaba con regla» (biblia/lecciones.md): cap-02
-- «había escrito en el traductor» (biblia/lecciones.md): cap-02
-- «le había dicho a nadie en voz» (biblia/lecciones.md): cap-03
-- «están muy saladas ya sé se me» (biblia/lecciones.md): cap-03
-- «pedro había firmado hojas así» (biblia/lecciones.md): cap-04
-- «la mano rígida contra la ceja» (biblia/lecciones.md): cap-04
-- «la astilla la había dejado en» (biblia/lecciones.md): cap-04
-- «le habría pedido a cualquiera» (biblia/lecciones.md): cap-05
-- «le dio cuerda al de pared con» (biblia/lecciones.md): cap-06
-- «la casilla de una física bajo» (biblia/lecciones.md): cap-07
-- «el iridio de la tierra tenía» (biblia/lecciones.md): cap-01
-- «esa noche en la cena tampoco» (biblia/lecciones.md): cap-02
-- «había hecho entre una hora y» (biblia/lecciones.md): cap-04
-- «el reloj tenía un minuto más» (biblia/lecciones.md): cap-04
-- «el pedido lo había firmado a» (biblia/lecciones.md): cap-04
-- «figura 3 con el círculo rojo» (biblia/lecciones.md): cap-05
-- «en el portal la figura 3 con» (biblia/lecciones.md): cap-05
-- «algo le estaba tomando nota» (biblia/lecciones.md): cap-00
-- «agregado a todos los avisos» (biblia/lecciones.md): cap-02
-- «marca que no estaba marcada» (biblia/lecciones.md): cap-02
-- «para que alguien se acuerde» (biblia/lecciones.md): cap-02
-- «había dicho y ella nunca le» (biblia/lecciones.md): cap-02
-- «dos dedos y lo contó contra» (biblia/lecciones.md): cap-04
+- «veinticinco mil doscientos y pico» (biblia/lecciones.md): cap-03
+- «toda la vida poniendo tres platos» (biblia/lecciones.md): cap-03
+- «un cantero de malvones obedientes» (biblia/lecciones.md): cap-04
+- «eran dos cosas que no tenían nada» (biblia/lecciones.md): cap-06
+- «creído que eran los relojes solos» (biblia/lecciones.md): cap-06
+- «como los vaciaba a bordo antes de» (biblia/lecciones.md): cap-07
+- «el correo interno de la cnea que» (biblia/lecciones.md): cap-03
+- «la hora en que volvían los botes» (biblia/lecciones.md): cap-06
+- «sé dónde está lo que usted busca» (biblia/lecciones.md): cap-06
+- «y la lapicera tembló con la mesa» (biblia/lecciones.md): cap-07
+- «estaba cuando empezó la guardia» (biblia/lecciones.md): cap-00
+- «haz de galio la montó en resina» (biblia/lecciones.md): cap-01
+- «pibe de kelvin me deja la silla» (biblia/lecciones.md): cap-03
+- «tengo directorio hasta las seis» (biblia/lecciones.md): cap-05
+- «de que salga la primera lancha» (biblia/lecciones.md): cap-00
+- «que había adentro estaba tibio» (biblia/lecciones.md): cap-00
+- «con el agua a dieciséis grados» (biblia/lecciones.md): cap-02
+- «una división más del tambor de» (biblia/lecciones.md): cap-03
+- «levantó la derecha del pañuelo» (biblia/lecciones.md): cap-04
+- «me dijo qué quiere decir s i n» (biblia/lecciones.md): cap-07
+- «del tamaño de una nuez grande» (biblia/lecciones.md): cap-00
+- «el viento venía del sur de la» (biblia/lecciones.md): cap-02
+- «esta casa se me atrasan desde» (biblia/lecciones.md): cap-06
+- «las tres letras del principio» (biblia/lecciones.md): cap-07
+- «atrasan desde hace unos años» (biblia/lecciones.md): cap-06
+- «con la cara vuelta hacia la» (biblia/lecciones.md): cap-00
+- «el frotis algo con unidades» (biblia/lecciones.md): cap-01
+- «los miércoles si el pibe de» (biblia/lecciones.md): cap-03
 - «usuario no te lo toca nadie» (biblia/lecciones.md): cap-05
-- «tenía un nombre al lado era» (biblia/lecciones.md): cap-05
-- «que se iba poniendo verde a» (biblia/lecciones.md): cap-06
+- «la taza del visitante ya no» (biblia/lecciones.md): cap-06
+- «los relojes de esta casa se» (biblia/lecciones.md): cap-06
+- «el domingo usted no me dijo» (biblia/lecciones.md): cap-07
 - «antes de firmar la entrega» (biblia/lecciones.md): cap-00
-- «el decreto de mayo de 1951» (biblia/lecciones.md): cap-01
-- «como los porteños en enero» (biblia/lecciones.md): cap-03
-- «una palabra en el medio la» (biblia/lecciones.md): cap-03
-- «habría que subirlas a algo» (biblia/lecciones.md): cap-03
-- «no le sacaba ningún brillo» (biblia/lecciones.md): cap-04
-- «en el agua una raya blanca» (biblia/lecciones.md): cap-04
-- «ya sé me enteré a la tarde» (biblia/lecciones.md): cap-05
-- «usted para que se acuerde» (biblia/lecciones.md): cap-00
-- «marcaba las seis y cuarto» (biblia/lecciones.md): cap-00
-- «la mano en la muñeca para» (biblia/lecciones.md): cap-00
-- «no había pasado un minuto» (biblia/lecciones.md): cap-00
-- «el peso para el destino y» (biblia/lecciones.md): cap-01
-- «las secó en el pantalón y» (biblia/lecciones.md): cap-04
-- «única que tenía un nombre» (biblia/lecciones.md): cap-05
-- «el sol pegó en lo alto de» (biblia/lecciones.md): cap-07
-- «lo alto de los cerros del» (biblia/lecciones.md): cap-07
-- «los ojos se le paraban en» (biblia/lecciones.md): cap-07
-- «le paraban en la mitad de» (biblia/lecciones.md): cap-07
-- «la mano en la perilla de» (biblia/lecciones.md): cap-00
-- «dice activo y no da nada» (biblia/lecciones.md): cap-01
-- «no son grados son kelvin» (biblia/lecciones.md): cap-01
-- «todos los avisos del mes» (biblia/lecciones.md): cap-02
-- «boca abajo sobre la mesa» (biblia/lecciones.md): cap-02
-- «no la había oído empezar» (biblia/lecciones.md): cap-04
-- «pantalón y se las volvió» (biblia/lecciones.md): cap-04
-- «se rió sin dejar de atar» (biblia/lecciones.md): cap-06
-- «el peso en la pierna que» (biblia/lecciones.md): cap-06
-- «marinero y en la casilla» (biblia/lecciones.md): cap-07
+- «le acercó y le disparó una» (biblia/lecciones.md): cap-00
+- «me lo rebotan en recepción» (biblia/lecciones.md): cap-01
+- «el chico guardó la astilla» (biblia/lecciones.md): cap-04
+- «un folleto y una mujer que» (biblia/lecciones.md): cap-06
+- «un ruido parejo de árboles» (biblia/lecciones.md): cap-06
+- «el renglón de abajo con la» (biblia/lecciones.md): cap-07
+- «bordo antes de una guardia» (biblia/lecciones.md): cap-07
+- «la dársena a las cinco de» (biblia/lecciones.md): cap-00
+- «mañana antes de que salga» (biblia/lecciones.md): cap-00
+- «del lado del golfo detrás» (biblia/lecciones.md): cap-00
+- «lo primero que vio fue la» (biblia/lecciones.md): cap-00
+- «que nadie iba a ver nunca» (biblia/lecciones.md): cap-03
+- «golpeteo de las bombas de» (biblia/lecciones.md): cap-03
+- «como le habían enseñado a» (biblia/lecciones.md): cap-06
+- «quieta como la dársena a» (biblia/lecciones.md): cap-00
+- «la estación en el baúl y» (biblia/lecciones.md): cap-03
+- «como le dolía después de» (biblia/lecciones.md): cap-06
+- «vuélvase a mar del plata» (biblia/lecciones.md): cap-07
 - «usted que sabe de botes» (biblia/lecciones.md): cap-00
-- «los labios y los separó» (biblia/lecciones.md): cap-00
-- «acuerde de lo que firmó» (biblia/lecciones.md): cap-00
-- «el cajón con la mano en» (biblia/lecciones.md): cap-00
-- «lo que salió fue iridio» (biblia/lecciones.md): cap-01
-- «nunca se lo había dicho» (biblia/lecciones.md): cap-02
-- «la mano en la palanca a» (biblia/lecciones.md): cap-04
-- «que la calle se vaciara» (biblia/lecciones.md): cap-04
-- «y a ninguna una opinión» (biblia/lecciones.md): cap-05
-- «la cerró sin tocar nada» (biblia/lecciones.md): cap-05
-- «la mañana en su oficina» (biblia/lecciones.md): cap-05
-- «se aprenden en un libro» (biblia/lecciones.md): cap-06
-- «está lo que usted busca» (biblia/lecciones.md): cap-06
-- «el capitel de la caja y» (biblia/lecciones.md): cap-06
-- «foto de diez por quince» (biblia/lecciones.md): cap-07
-- «a ver si volvía a nevar» (biblia/lecciones.md): cap-07
+- «la mano por la rajadura» (biblia/lecciones.md): cap-00
+- «tomás se miró las manos» (biblia/lecciones.md): cap-00
+- «la mano y se dirigió al» (biblia/lecciones.md): cap-00
+- «de civil se le acercó y» (biblia/lecciones.md): cap-00
+- «dónde pongo lo que medí» (biblia/lecciones.md): cap-01
+- «el espesor de las capas» (biblia/lecciones.md): cap-01
+- «que ya no llamaba nadie» (biblia/lecciones.md): cap-03
+- «chico no se acordaba de» (biblia/lecciones.md): cap-04
+- «la casa de un folleto y» (biblia/lecciones.md): cap-06
+- «color que tenía el lago» (biblia/lecciones.md): cap-06
+- «como entraba el agua en» (biblia/lecciones.md): cap-06
+- «un río de la estepa que» (biblia/lecciones.md): cap-07
+- «de la meseta de frente» (biblia/lecciones.md): cap-00
 - «el zumbido de la usina» (biblia/lecciones.md): cap-00
-- «del brazo a la oreja y» (biblia/lecciones.md): cap-00
-- «la oreja y lo bajó así» (biblia/lecciones.md): cap-00
-- «la perilla de la radio» (biblia/lecciones.md): cap-00
+- «se dirigió al de civil» (biblia/lecciones.md): cap-00
 - «la sombra de la ladera» (biblia/lecciones.md): cap-00
-- «primera vez en su vida» (biblia/lecciones.md): cap-00
-- «su vida que lo tuteaba» (biblia/lecciones.md): cap-00
-- «estado lo que se hacía» (biblia/lecciones.md): cap-01
-- «a ver dijo en voz alta» (biblia/lecciones.md): cap-01
-- «dijo y abrió la puerta» (biblia/lecciones.md): cap-02
-- «pedro las leyó una vez» (biblia/lecciones.md): cap-04
-- «palanca a que la calle» (biblia/lecciones.md): cap-04
-- «pierna que no le dolía» (biblia/lecciones.md): cap-06
-- «el negro del agua y el» (biblia/lecciones.md): cap-06
-- «el lago a la izquierda» (biblia/lecciones.md): cap-07
-- «del tamaño de una uña» (biblia/lecciones.md): cap-01
-- «se las volvió a lavar» (biblia/lecciones.md): cap-04
-- «leyó una vez y siguió» (biblia/lecciones.md): cap-04
-- «se metía en la lana y» (biblia/lecciones.md): cap-05
-- «la isla era una obra» (biblia/lecciones.md): cap-00
-- «se rió de ella misma» (biblia/lecciones.md): cap-04
-- «la mano era su madre» (biblia/lecciones.md): cap-05
-- «olor que se metía en» (biblia/lecciones.md): cap-05
-- «el mar se había ido» (biblia/lecciones.md): cap-00
-- «la mano en el casco» (biblia/lecciones.md): cap-00
-- «el borde de la hoja» (biblia/lecciones.md): cap-01
-- «voz alta y se calló» (biblia/lecciones.md): cap-01
-- «el canto de la mano» (biblia/lecciones.md): cap-02
-- «la caja y le paró y» (biblia/lecciones.md): cap-06
-- «la mitad de la hoja» (biblia/lecciones.md): cap-07
-- «el mar se oía y no» (biblia/lecciones.md): cap-00
-- «y se saca la foto» (biblia/lecciones.md): cap-01
-- «40 1 en el margen» (biblia/lecciones.md): cap-05
-- «lana y en el pelo» (biblia/lecciones.md): cap-05
-- «oía y no se veía» (biblia/lecciones.md): cap-00
-- «y a pan con moho» (biblia/lecciones.md): cap-00
+- «la isla ya en manos de» (biblia/lecciones.md): cap-01
+- «la cortó con el haz de» (biblia/lecciones.md): cap-01
+- «no está vacío le serví» (biblia/lecciones.md): cap-03
+- «en los cerros de atrás» (biblia/lecciones.md): cap-06
+- «otro lado de la cadena» (biblia/lecciones.md): cap-07
+- «otro lado de la puerta» (biblia/lecciones.md): cap-07
+- «en manos de la marina» (biblia/lecciones.md): cap-01
+- «lo pongo en el margen» (biblia/lecciones.md): cap-01
+- «la lámpara de la mesa» (biblia/lecciones.md): cap-07
+- «la madera de la mesa» (biblia/lecciones.md): cap-01
+- «el lago a la hora en» (biblia/lecciones.md): cap-06
+- «se subía a la madera» (biblia/lecciones.md): cap-07
+- «en la tapa del termo» (biblia/lecciones.md): cap-07
+- «dos cosas a la vez» (biblia/lecciones.md): cap-00
+- «al principio pensé que eran los relojes» (biblia/estilo.md): cap-06
+- «con la misma voz que» (biblia/estilo.md): cap-00
+- «a las once y diez» (biblia/estilo.md): cap-05
 
 ## Textos que se repiten iguales (hoja de estilo)
 
-- «> San Antonio Este, 7 de julio de 1945. / > Recibí del suboficial navegante del submarino alemán, cuyo número no consta, un (1) cuaderno de navegación en idioma alemán, para su destrucción.»: cap-00: 1 exactas
-- «Mro. Javier Freire»: cap-00: 1 exactas; cap-04: 1 exactas; cap-07: 1 exactas
-- «Vigía: Marinero Javier Freire»: cap-00: 1 exactas
+- «> San Antonio Este, 7 de julio de 1945. / > Recibí del suboficial navegante del submarino alemán, cuyo número no consta, un (1) cuaderno de navegación en idioma alemán, para su destrucción.»: no aparece
+- «Mro. Javier Freire»: cap-02: 1 exactas
+- «Vigía: Marinero Javier Freire»: no aparece
 - «—Lesen —le dijo, bajo—. Jemand soll lesen.»: cap-00: 1 exactas
 - «—Nicht ansehen»: no aparece
 - «Mann, Kiste»: no aparece
-- «Es schreibt mit»: cap-00: 1 exactas
-- «Ana Levín, Breslau»: cap-00: 1 exactas; cap-02: 1 exactas
+- «Es schreibt mit»: no aparece
+- «Ana Levín, Breslau»: cap-02: 1 exactas
 - «—Hilfe.»: no aparece
-- «un castellano de diccionario»: cap-00: 1 exactas, variantes: su castellano de diccionario; cap-06: 0 exactas, variantes: puestas un castellano de
+- «un castellano de diccionario»: cap-00: 1 exactas, variantes: su castellano de diccionario | en un castellano de
 - «Muestras de mineral. Yacimiento Huemul (Mendoza)»: cap-00: 1 exactas
 - «Explosivo»: no aparece
-- «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO»: cap-01: 2 exactas
-- «H-41. Caja de plomo, 30 × 18 × 14 cm aprox. Trébol pintado a mano. Sello lacrado: S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO. Sin abrir. Fotos 0412 a 0414»: cap-01: 1 exactas
-- «Lo que no se mide dos veces no existe, ¿no decís vos?»: cap-01: 1 exactas
-- «Asesor del directorio para el lote Huemul»: cap-01: 1 exactas, variantes: soy asesor del directorio para el lote
-- «Retiro sin apertura para tramitar disposición final»: cap-01: 1 exactas
-- «H-41: retirada por O. Kreimer, 14/4, 17.40. Sin abrir. Fondo normal»: cap-01: 1 exactas; cap-05: 1 exactas
-- «Manuscrito, alemán, letra antigua, 11 h., tinta de pluma. c. 1950–1952 por contexto (envuelto con diario de 1952). Autor no identificado»: cap-01: 1 exactas
-- «S-114. Caja de rocas, hilera 9. Etiqueta original 1952, etiqueta 1978 coincidente»: cap-01: 1 exactas
-- «Material terrestre. Sin interés para el catálogo»: cap-01: 1 exactas
+- «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO»: cap-01: 1 exactas; cap-07: 1 exactas
+- «H-41. Caja de plomo, 30 × 18 × 14 cm aprox. Trébol pintado a mano. Sello lacrado: S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO. Sin abrir. Fotos 0412 a 0414»: no aparece
+- «Lo que no se mide dos veces no existe, ¿no decís vos?»: cap-01: 0 exactas, variantes: no digan lo que no se mide dos veces no existe no
+- «Asesor del directorio para el lote Huemul»: no aparece
+- «Retiro sin apertura para tramitar disposición final»: no aparece
+- «H-41: retirada por O. Kreimer, 14/4, 17.40. Sin abrir. Fondo normal»: no aparece
+- «Manuscrito, alemán, letra antigua, 11 h., tinta de pluma. c. 1950–1952 por contexto (envuelto con diario de 1952). Autor no identificado»: no aparece
+- «S-114. Caja de rocas, hilera 9. Etiqueta original 1952, etiqueta 1978 coincidente»: no aparece
+- «Material terrestre. Sin interés para el catálogo»: no aparece
 - «En curso»: no aparece
-- «Li superficial, 7/6 ≈ 49. Reactivo empobrecido, etiqueta no lo dice. Contaminación. Limpiar»: cap-01: 1 exactas
-- «0,731 / nat. 0,593»: cap-01: 1 exactas
-- «22.41. 0,731»: cap-01: 1 exactas
-- «> no te enamores de ninguna piedra. el viernes paso con facturas. O.»: cap-01: 1 exactas; cap-05: 1 exactas
-- «cambio de emisor, cañón de Bi»: cap-01: 1 exactas
-- «No son grados, son kelvin»: cap-01: 1 exactas
+- «Li superficial, 7/6 ≈ 49. Reactivo empobrecido, etiqueta no lo dice. Contaminación. Limpiar»: no aparece
+- «0,731 / nat. 0,593»: no aparece
+- «22.41. 0,731»: no aparece
+- «> no te enamores de ninguna piedra. el viernes paso con facturas. O.»: no aparece
+- «cambio de emisor, cañón de Bi»: no aparece
+- «No son grados, son kelvin»: no aparece
 
 ## Léxico del §1.2 (máximo uno por capítulo; más de 8 en el libro es demasiado)
 
 - cap-03: acaso×2
-- En el libro: apenas 5, acaso 2, consignar 1
+- En el libro: acaso 8, quizá 5, apenas 4, aguardar 2, consignar 2, zaguán 2, no sin 1, ignorar 1
 
 ## Cautelas y símiles por capítulo (por 1.000 palabras)
 
-- cap-00: cautelas 0 (0.0) [-] · símiles 1 (0.17) · -mente 0
-- cap-01: cautelas 0 (0.0) [-] · símiles 1 (0.21) · -mente 0
-- cap-02: cautelas 0 (0.0) [-] · símiles 1 (0.24) · -mente 0
-- cap-03: cautelas 1 (0.26) [casi×1] · símiles 2 (0.53) · -mente 0
-- cap-04: cautelas 2 (0.47) [parecía×1, casi×1] · símiles 1 (0.24) · -mente 0
-- cap-05: cautelas 0 (0.0) [-] · símiles 2 (0.34) · -mente 0
-- cap-06: cautelas 1 (0.33) [casi×1] · símiles 0 (0.0) · -mente 0
-- cap-07: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
+- cap-00: cautelas 3 (0.59) [quizá×1, casi×2] · símiles 2 (0.4) · -mente 0
+- cap-01: cautelas 3 (0.67) [acaso×1, quizá×1, casi×1] · símiles 2 (0.45) · -mente 0
+- cap-02: cautelas 3 (0.65) [acaso×1, quizá×1, parecía×1] · símiles 1 (0.22) · -mente 0
+- cap-03: cautelas 3 (0.73) [acaso×2, casi×1] · símiles 0 (0.0) · -mente 1
+- cap-04: cautelas 2 (0.38) [acaso×1, quizá×1] · símiles 0 (0.0) · -mente 0
+- cap-05: cautelas 3 (0.52) [acaso×1, parecía×2] · símiles 1 (0.17) · -mente 0
+- cap-06: cautelas 1 (0.35) [acaso×1] · símiles 1 (0.35) · -mente 0
+- cap-07: cautelas 4 (0.76) [acaso×1, quizá×1, casi×2] · símiles 2 (0.38) · -mente 0
 - epígrafes: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
 
 ## Familias de imágenes (por 10.000 palabras; capítulos con más usos)
 
-- luz y sombra: 56 (14.7) · cap-00×14, cap-04×10, cap-06×8
-- aliento y respiración: 5 (1.3) · cap-07×3, cap-00×1, cap-05×1
-- peso: 12 (3.2) · cap-01×3, cap-00×2, cap-04×2
-- metal: 17 (4.5) · cap-00×4, cap-01×3, cap-02×3
-- silencio y quietud: 0 (0.0) · 
-- hilos y tejido: 24 (6.3) · cap-06×7, cap-00×5, cap-04×4
-- eco y vibración: 6 (1.6) · cap-01×3, cap-00×1, cap-04×1
-- frío: 31 (8.1) · cap-00×9, cap-05×5, cap-07×5
-- ceniza y polvo: 3 (0.8) · cap-04×2, cap-03×1
+- luz y sombra: 70 (18.3) · cap-00×16, cap-07×14, cap-04×12
+- aliento y respiración: 4 (1.0) · cap-03×2, cap-00×1, cap-07×1
+- peso: 13 (3.4) · cap-00×5, cap-01×3, cap-02×2
+- metal: 12 (3.1) · cap-07×4, cap-00×2, cap-01×2
+- silencio y quietud: 3 (0.8) · cap-00×1, cap-05×1, cap-07×1
+- hilos y tejido: 16 (4.2) · cap-00×5, cap-06×4, cap-03×2
+- eco y vibración: 11 (2.9) · cap-07×5, cap-01×3, cap-00×1
+- frío: 31 (8.1) · cap-01×8, cap-00×6, cap-05×5
+- ceniza y polvo: 5 (1.3) · cap-01×2, cap-06×2, cap-03×1
 
 ## Marcas de personaje (más de 2 en un capítulo se nota)
 
-- Lucía: cronómetro: 7 · cap-01×4 ⚠, cap-03×1, cap-07×2
+- Lucía: cronómetro: 6 · cap-01×1, cap-03×2, cap-05×3 ⚠
 - Pedro: guardia de cuatro: 0 · -
-- Pedro: caldo gallego: 11 · cap-02×6 ⚠, cap-04×2, cap-07×3 ⚠
-- Tomás: relojes: 28 · cap-00×5 ⚠, cap-02×2, cap-03×3 ⚠, cap-04×6 ⚠, cap-06×9 ⚠, cap-07×3 ⚠
-- Tomás: la Chola: 7 · cap-06×7 ⚠
+- Pedro: caldo gallego: 6 · cap-02×5 ⚠, cap-04×1
+- Tomás: relojes: 19 · cap-00×5 ⚠, cap-02×1, cap-03×1, cap-06×10 ⚠, cap-07×2
+- Tomás: la Chola: 8 · cap-06×8 ⚠
 
 ## Gestos y frases de manual en el libro (por 10.000 palabras)
 
-- frunció: 1 (0.3)
-- se encogió de hombros: 1 (0.3)
 - parpadeó: 1 (0.3)
+- no sin: 1 (0.3)
+- no ignoraba: 1 (0.3)
+- no es imposible: 1 (0.3)
