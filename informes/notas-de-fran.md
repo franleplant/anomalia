@@ -13,10 +13,10 @@ Transcriptas tal cual las dijo Fran (por chat), con lo que piden en concreto.
 
 ### Lo que piden
 
-1. **Avanzar por defecto.** La descripción es la excepción y se gana su lugar; por defecto la escena avanza. Fuera los inventarios (bolsillos, objetos, cifras de ambiente).
-2. **Borges de verdad.** Borges es economía: resume años en una frase, elige un solo detalle, cuenta una conspiración en diez páginas, piensa una idea hasta el final. La enumeración del Aleph es una excepción en su obra, no su manera. Fuera las dosis mínimas de rasgos borgeanos y el adorno.
-3. **Pedro sano y activo.** Sin cardiopatía. Puede tener achaques (una rodilla, la espalda, los anteojos), pero es un hombre de sesenta y pico que está bien y actúa con el cuerpo.
-4. **Prosa que fluye.** Frases que se leen de corrido, sin cadenas de subordinadas ni comas apiladas. La historia avanza en cada escena.
+1. **Avanzar por defecto.** La descripción es la excepción y se gana su lugar; por defecto la escena avanza. Fuera los inventarios (bolsillos, objetos, cifras de ambiente). APLICADA (`biblia/estilo.md` 2, 2026-11-05)
+2. **Borges de verdad.** Borges es economía: resume años en una frase, elige un solo detalle, cuenta una conspiración en diez páginas, piensa una idea hasta el final. La enumeración del Aleph es una excepción en su obra, no su manera. Fuera las dosis mínimas de rasgos borgeanos y el adorno. APLICADA (`biblia/estilo.md` 3 y 6.4, `biblia/lecciones.md`, agentes, 2026-11-05)
+3. **Pedro sano y activo.** Sin cardiopatía. Puede tener achaques (una rodilla, la espalda, los anteojos), pero es un hombre de sesenta y pico que está bien y actúa con el cuerpo. APLICADA en la guía (`biblia/estilo.md` 5.2, 2026-11-05); la ficha de Pedro la cambia el arquitecto.
+4. **Prosa que fluye.** Frases que se leen de corrido, sin cadenas de subordinadas ni comas apiladas. La historia avanza en cada escena. APLICADA (`biblia/estilo.md` 4, `biblia/voz-ancla.md`, 2026-11-05)
 
 ## 2026-11-05 · Sobre `informes/ancla-escalera.md`
 

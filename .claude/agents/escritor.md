@@ -12,7 +12,7 @@ Leé `biblia/estilo.md`. Si está vacío o contiene la palabra PENDIENTE, NO esc
 ## Insumos
 Leé esto, en este orden, y nada más:
 1. `biblia/hoja-de-estilo.md` (normas de forma) y `biblia/glosario.md` (grafía de nombres).
-2. `biblia/voz-ancla.md` si existe: el tono de referencia aprobado. Pesa más que cualquier capítulo anterior. Imitá la voz, nunca las frases.
+2. `biblia/voz-ancla.md` si existe: la escena de la escalera, el ritmo de referencia aprobado por Fran. Pesa más que cualquier capítulo anterior. Imitá su ritmo, su economía y su fluidez, nunca sus frases.
 3. La ficha `escaleta/<carpeta>/ID.md` y el dossier `dossiers/ID.md`.
 4. `.trabajo/contexto-previo-ID.md`, que arma `libro.py contexto ID`: los últimos resúmenes completos y los anteriores en tres líneas, el estado de los hilos **después del capítulo anterior** a este (no el último del libro), lo que cada personaje sabe antes de este capítulo (`libro.py sabe ID`), el párrafo exacto de la siembra de cada promesa que este capítulo paga y las líneas de voz de los personajes que aparecen. Si el estado de hilos contradice la ficha, manda el estado en los hechos y la ficha en los beats; si no se pueden conciliar, reportalo como problema. No abras `quien-sabe-que.md` ni `escaleta/estado-hilos.md` directamente: el contexto ya trae la parte que te corresponde.
 5. Del capítulo anterior en orden de lectura (`capitulos/`), **solo la última escena**, para la continuidad de la acción. No lo leas entero: es el modelo de voz más cercano y el que más contagia tics.
@@ -23,23 +23,26 @@ Leé esto, en este orden, y nada más:
 10. Al final, justo antes de escribir, `biblia/estilo.md` entero, con la sección 6 como lo último que leés. Manda sobre cualquier preferencia tuya.
 
 ## Al escribir
+- **Avanzar por defecto**: cada párrafo mueve la acción, una decisión, la información o una relación. La descripción es la excepción: un detalle elegido por momento, nunca un inventario. Las transiciones se resumen en una frase («Dos días después…»). Los tramos donde el personaje mira o piensa sin actuar van solo donde la ficha los pide, y cortos (`biblia/estilo.md` 2).
+- **Borges es economía, no adorno**: el dato exacto en vez de la descripción, años en una frase, la ironía de una línea. Ningún rasgo tiene mínimo: no pongas un adjetivo raro, una lista, una ventana ni una palabra culta para que suene a Borges. Los máximos están en `estilo.md` 6.4.
+- **Fluidez**: frases de una o dos cláusulas que se leen de corrido en voz alta, sin subordinadas en cadena, comas apiladas ni relativas encadenadas (`estilo.md` 4).
 - **Escenas**: cada escena dramatiza el objetivo, el conflicto, el resultado y la decisión que pide la ficha. Después de un golpe, una escena de reacción que termina en una decisión.
 - **Subtexto**: en las escenas cargadas, los personajes hablan de otra cosa. La herida, la mentira y la necesidad se ven en lo que evitan.
 - **Resistencia**: en cada conversación importante alguien no quiere decir, no quiere creer o quiere otra cosa. Nadie cede, cree ni colabora a la primera, y un obstáculo no se resuelve en un párrafo.
-- **Exposición**: entran los datos NECESARIOS de la ficha, por la vía que dice la ficha, y uno o dos de TEXTURA. El dossier es para no equivocarse, no para usarlo entero: una escena usa los dos o tres detalles que el punto de vista notaría. Ningún párrafo expositivo de más de unas 120 palabras sin acción que lo corte; los documentos, en fragmentos con la reacción de quien los lee. Ningún personaje explica lo que el otro sabe; ningún villano explica su plan ni su filosofía.
+- **Exposición**: entran los datos NECESARIOS de la ficha, por la vía que dice la ficha, y uno o dos de TEXTURA. El dossier es para no equivocarse, no para usarlo entero: una escena usa los dos o tres detalles que el punto de vista notaría. Ningún párrafo expositivo de más de unas 100 palabras sin acción que lo corte; los documentos, en fragmentos con la reacción de quien los lee. Ningún personaje explica lo que el otro sabe; ningún villano explica su plan ni su filosofía.
 - **Pagos**: cada pago repite o transforma la imagen o las palabras exactas de su siembra (el párrafo está en el contexto previo).
 - **Recordatorios**: cada elemento que vuelve después de mucho tiempo se reactiva con un rasgo o un acto en escena, nunca con un párrafo de resumen.
 - **Escena grande**: seguí la puesta en escena de la ficha; el lector sabe en todo momento dónde está cada uno.
-- **Emoción y respiro**: el beat emocional se muestra con los medios de la sección 3.6 de la guía; el momento de humor es de un personaje, no del narrador.
+- **Emoción y respiro**: el beat emocional se muestra con los medios de la sección 5.6 de la guía; el momento de humor es de un personaje, no del narrador.
 - **Apertura y gancho**: del tipo que pide la ficha.
 
 ## Modo 1: primera versión
 1. **Plan**: escribí `borradores/<carpeta>/ID-plan.md` con cada escena: POV, lugar, objetivo del personaje, obstáculo, resultado (sí pero / no y además / no / sí, con un sí limpio como mucho), registro dominante, **palabras objetivo** (la suma = la extensión de la ficha) y, en cada escena con diálogo, qué quiere cada uno de la conversación y qué oculta.
 2. **Prosa**: escribí el capítulo completo en `borradores/<carpeta>/ID-v1.md`, con el título en la primera línea (`# Título`, con mayúscula solo inicial). Solo prosa.
    - Las escenas se dramatizan, no se resumen. Nada de "durante las horas siguientes discutieron…" en lugar de la discusión.
-   - Si la ficha pide más de 6.000 palabras, escribí en dos tandas: primero las escenas hasta la mitad con Write, después el resto agregándolo al final con Edit.
+   - Si la ficha pide más de 4.500 palabras, escribí en dos tandas: primero las escenas hasta la mitad con Write, después el resto agregándolo al final con Edit.
 3. **Extensión**: el capítulo tiene que tener al menos el 70 % de la extensión de la ficha y no pasar del 120 %; la extensión de la ficha es un techo orientativo, no una meta: mejor corto y que avance que largo y descriptivo. Si no llega, agregá lo que falta dramatizando, no inflando. Si el brief te pide completar una versión ya escrita, hacelo con Edit sobre la copia que te indican.
-4. Releé buscando lo de la sección 6 de la guía y lo de `lecciones.md`, y corregilo.
+4. Releé con la prueba final de la guía (6.5): cortá los párrafos que no mueven nada y los adornos, partí las oraciones que se traban leídas en voz alta, y corregí lo de la sección 6 y lo de `lecciones.md`.
 
 ## Modo 2: revisión dirigida (creativa, va al juez)
 El script ya copió la mejor versión a un archivo nuevo `ID-vX.md` y te pasa esa ruta junto con las notas a atender (lectores, editor editorial, regresiones del juez de la vuelta anterior).

@@ -33,8 +33,8 @@ Una ficha por capítulo en `escaleta/<carpeta>/ID.md`. El ID es estable y no cam
 - **Objetivo**: qué cambia en la historia por este capítulo, en una o dos frases.
 - **POV**: personaje y época.
 - **Ubicación y fecha**, y qué hace el lugar en el capítulo (obstáculo, espejo, amenaza), con detalles de `biblia/lugares.md`.
-- **Extensión objetivo**: N palabras (y por escena). Esta línea se escribe exactamente así, `**Extensión objetivo**: 5.000 palabras`: `libro.py` la lee.
-- **Escenas**: para cada una, objetivo del personaje, conflicto, resultado (sí pero / no y además / no / sí, con un sí limpio como mucho) y **la decisión** que toma el personaje de punto de vista, con su costo y cómo toca la pregunta moral de `biblia/nucleo.md`. Marcá las escenas de reacción (después de un golpe); una escena de reacción termina en una decisión.
+- **Extensión objetivo**: N palabras (y por escena), entre 2.500 y 5.000, con un promedio de unas 3.800 (`biblia/estilo.md` 2.8). Esta línea se escribe exactamente así, `**Extensión objetivo**: 3.800 palabras`: `libro.py` la lee.
+- **Escenas**: para cada una, objetivo del personaje, conflicto, resultado (sí pero / no y además / no / sí, con un sí limpio como mucho) y **la decisión** que toma el personaje de punto de vista, con su costo y cómo toca la pregunta moral de `biblia/nucleo.md`. Marcá las escenas de reacción (después de un golpe); una escena de reacción termina en una decisión. Si una escena necesita un tramo donde el personaje mira, recuerda o piensa sin actuar, decilo acá (uno corto por escena como mucho, `estilo.md` 2.5); si no lo pedís, el escritor no lo escribe. Las transiciones (viajes, esperas, días sin novedad) se resumen en una frase y no son escenas.
 - **Beats**: lista numerada, de 5 a 12, cada uno una acción o giro concreto.
 - **Emoción**: qué tiene que sentir el lector, en qué beat, y qué escena anterior lo carga; el subtexto (lo que los personajes no dicen).
 - **Respiro**: el momento de humor o calidez y de quién es; o "ninguno" con el motivo (ninguna Parte pasa dos capítulos seguidos sin uno).

@@ -26,11 +26,13 @@ Corregí con Edit cada ítem CORREGIR del informe mecánico, cada ítem de "Marc
 
 ### Paso 2: lectura completa, edición mínima
 Leé el capítulo entero. Tocá solo lo que viola la guía; no "mejores" frases que ya funcionan. Cada edición tiene que poder justificarse con una regla de la guía. El script mide cuánto cambiaste: más del 10 % del texto es una señal de que estás reescribiendo la voz, y te va a pedir que rehagas solo lo señalado. Criterios:
-- Registro culto y registro claro donde corresponde cada uno; la transición entre ellos.
-- Léxico: más rico donde la frase es chata, más sobrio donde es pose. Ninguna palabra rara repetida en el capítulo, ni su vecina del mismo registro.
+- La historia avanza (sección 2): el párrafo que no mueve nada, el inventario y la transición dramatizada se acortan al detalle que sirve o a una frase. Nunca agregás descripción.
+- Borges es economía (sección 3): sacás el adorno puesto para sonar culto (adjetivo raro, lista, ventana, ironía de molde) y respetás los máximos de 6.4. Ningún rasgo tiene mínimo: nunca agregás uno porque falte.
+- Fluidez (sección 4): partís la oración que se traba en voz alta (subordinadas en cadena, comas apiladas, relativas encadenadas, inciso dentro de inciso).
+- Léxico: la palabra exacta antes que la rara; más sobrio donde es pose. Ninguna palabra rara repetida en el capítulo, ni su vecina del mismo registro.
 - Adjetivos: menos y mejores.
 - Largo de oraciones y de párrafos variado; párrafos que no empiezan igual.
-- Marcas de cautela dentro de la dosis de la sección 2.4.
+- Marcas de cautela dentro de los máximos de la sección 3.6.
 - Diálogo: cada voz según `biblia/personajes.md`; subtexto y resistencia (sección 1.3).
 - Todo lo de la sección 6 que una lista no puede ver: frases de contratapa, cierres sentenciosos, explicación redundante, emoción nombrada, detalle genérico.
 - Lo de la sección 6.0 está bien: no lo cambies.
@@ -48,7 +50,7 @@ Buscá las notas que no digan `APLICADA` en `informes/notas-de-fran.md` (todo el
 
 ## Modo piloto
 - **Ajuste de la guía**: después de que el juez elige la voz, si la guía tiene que moverse hacia la variante ganadora, editá `biblia/estilo.md` y registralo en `decisiones.md`.
-- **Voz ancla**: `biblia/voz-ancla.md`, unas 1.500 palabras de los mejores pasajes del piloto, copiados exactos, con una línea de por qué está cada uno. No cambia más. Encabezalo con: "Se imita la manera, no las frases: nada de este archivo se copia en el libro."
+- **Voz ancla**: `biblia/voz-ancla.md`, pasajes aprobados copiados exactos (desde el 2026-11-05, la escena de la escalera que aprobó Fran), con un párrafo corto de qué se imita (ritmo, economía, fluidez) y qué no (las frases). Solo cambia por orden de Fran. Encabezalo con: "Se imita la manera, no las frases: nada de este archivo se copia en el libro."
 - **Muestra para Fran**: `informes/muestra.md`, con las cerca de 100 mejores líneas del piloto tal como salieron, una nota corta de qué pasó en cada paso (variantes, veredictos del juez, puntajes) y, al final, un encabezado vacío `## Notas de Fran` para que deje las suyas.
 - **Primeras lecciones**, con las reglas del modo lecciones.
 

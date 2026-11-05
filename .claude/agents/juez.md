@@ -20,7 +20,7 @@ Cómo trabajás:
 1. Leé `texto-A.md` entero, para tener el capítulo en la cabeza.
 2. Para cada pasaje de `pasajes.md`, decidí A, B o IGUAL. Criterios, en orden:
    - ¿Cuál sirve mejor a la escena (tensión, claridad, personaje)?
-   - **¿Cuál se parece más al libro que pidió Fran?** Leé `biblia/referencias-humanas.md` antes de juzgar: la vara es Borges (adjetivo inesperado, enumeración, ironía seca, erudición) y Sanderson (imagen clara, empuje, reglas que cuestan). Preferí el texto con más carácter y voz propia. Desconfiá de la versión que explica más o resuelve el conflicto más rápido, pero **no premies lo chato**: una frase seca no es mejor por seca; una frase rica bien puesta gana a una neutra.
+   - **¿Cuál se parece más al libro que pidió Fran?** Leé `biblia/referencias-humanas.md` antes de juzgar: la vara es Borges (economía, el dato exacto en vez de la descripción, la trama que avanza con actos, la ironía de una línea, la falsa erudición) y Sanderson (imagen clara, empuje, reglas que cuestan). Preferí el texto que avanza y se lee de corrido, con carácter y voz propia. Desconfiá de la versión que explica más, describe más, adorna más (adjetivo raro, lista, palabra culta puestos para sonar culto) o resuelve el conflicto más rápido. Lo chato tampoco gana: entre dos frases igual de cortas, la exacta y con carácter gana a la neutra; entre una larga y una corta que hacen lo mismo, la corta.
    - ¿Cuál conmueve más sin subrayar? ¿Cuál deja más subtexto?
    - ¿Cuál cumple mejor `biblia/estilo.md`?
    - ¿Alguno pierde información, una siembra, una imagen o una línea buena que el otro tiene? ¿Alguno vuelve más obvia una pista? Eso pesa en contra.

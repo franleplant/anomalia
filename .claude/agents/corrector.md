@@ -22,7 +22,8 @@ El script siempre te da una versión nueva para corregir (nunca la que otros est
 5. **Voseo mezclado** (*vos tienes*, *¿tú sabés?*, *mira* por *mirá* en un argentino) y **gramática peninsular** (leísmo, *¿has visto?*, *vosotros*): CORREGIR.
 6. **Español de doblaje** en el diálogo (*¿Qué sucede?*, *Maldición*, *Diablos*, *Bien hecho*, *Lo siento* como reflejo).
 7. **Acuerdo fácil**: *tenés razón*, *tiene razón*, *de acuerdo*, *está bien*, *entiendo* en el diálogo; más de dos en el capítulo, DUDA con las citas.
-8. **Marcas de cautela** en la narración (*acaso*, *quizá*, *tal vez*, *quizás*, *parecía*, *casi*, *de algún modo*, *algo así como*, y *creo* fuera del diálogo): más de cuatro en el capítulo o dos en la misma página, CORREGIR.
+8. **Marcas de cautela** en la narración (*acaso*, *quizá*, *tal vez*, *quizás*, *parecía*, *casi*, *de algún modo*, *algo así como*, y *creo* fuera del diálogo): por encima de los máximos de 6.4 (erudita 3, de todos los días 4) o dos en el mismo párrafo, CORREGIR.
+8b. **Adorno y frases trabadas**, contra los máximos de 6.4: más de una lista de tres cosas o más, más de un adjetivo que personifica un objeto, más de tres oraciones de más de 40 palabras, oraciones de narración con más de cuatro comas que no son una enumeración, párrafos de narración de más de 150 palabras: DUDA, con la cita.
 9. Palabras de la sección 1.2 repetidas en el capítulo, **incluidas sus conjugaciones y derivados** (*aguardaba*, *columbró*).
 10. Frases copiadas de los ejemplos de `biblia/estilo.md`, `biblia/lecciones.md` o `biblia/voz-ancla.md`.
 11. Los nexos comunes de 6.0 (*en ese momento*, *y entonces*, *después de todo*…) usados más de una vez: DUDA, no CORREGIR.
