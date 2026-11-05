@@ -52,7 +52,7 @@ Hospital de Villa La Angostura, una habitación de dos camas con la otra vacía;
 7. "No." Olaciregui baja la voz: "Usted siempre supo cuándo irse, don Tomás. En el 52 también." Tomás entiende que lo sabe, y que él no se lo contó nunca a nadie. La narración no dice cómo lo sabe. Lo mira. "La próxima vez no me voy." Olaciregui deja el vaso a medio tomar en la mesa de luz y se va sin darle la mano.
 8. Noche: Tomás saca el reloj de bolsillo de su padre (lo único que se salvó del incendio, porque lo tenía encima la noche de la galería) y lo pone en hora con el reloj de la pared, como todas las noches desde el bote (hasta cap-21 era el único reloj de la casa que no ponía en hora, cap-06). No hace falta: está en hora. Se queda mirándolo.
 9. Viernes temprano: llama a Malena desde el teléfono de la enfermería. "Grabe una cosa más." Su padre no se ahogó. Lo dice en tres frases, sin el nombre de nadie más que el del visitante.
-10. Mediodía. Lucía y Pedro llegan juntos (los mandó llamar Tomás por Malena; Pedro con el bolso del viaje) y se paran en lados opuestos de la cama. No se hablan. Tomás les dice una sola cosa, mirando al techo: "Le dije que no." Pedro, sin preámbulo: "¿Cuánto aguanta un hombre de sesenta y cuatro con dos stents?" Lucía, sin mirarlo, saca la planilla: "Un kilo, un minuto, con la astilla: veinticinco minutos, en mayo. Haga la cuenta." Tomás los oye desde la cama. No pregunta nada.
+10. Mediodía. Lucía y Pedro llegan juntos (los mandó llamar Tomás por Malena; Pedro con el bolso del viaje) y se paran en lados opuestos de la cama. No se hablan. Tomás les dice una sola cosa, mirando al techo: "Le dije que no." Pedro, sin preámbulo: "¿Cuánto aguanta un hombre de sesenta y cuatro en el agua a cinco grados, quieto?" Lucía, sin mirarlo, saca la planilla: "Un kilo, un minuto, con la astilla: veinticinco minutos, en mayo. Haga la cuenta." Tomás los oye desde la cama. No pregunta nada.
 11. Lucía sale primero. Pedro se queda un momento al pie de la cama y empieza a decirlo: que fue al Brazo, que por su teléfono supieron de la carta. Tomás no lo deja terminar: saca de abajo de la almohada el reloj de bolsillo de su padre, el único que se salvó, lo abre, lo mira y dice «Acá no atrasa.» Lo cierra. No explica (no lo sabe explicar); es lo único que tiene para decirle que eso ya estaba allá antes de Pedro. No lo absuelve del todo; tampoco lo deja seguir (P-106). Se van. En la radio del pasillo, en un micro de efemérides, un locutor dice que un día como hoy, hace ochenta y un años, un submarino alemán se rindió en Mar del Plata. Tomás no le presta atención a la radio.
 12. **Gancho (imagen).** Tomás mira el vaso de plástico de Olaciregui en la mesa de luz, con el té frío hasta la mitad y el saquito adentro.
 
@@ -85,7 +85,7 @@ Ninguna.
 Progreso:
 - **P-049** (la oferta de Olaciregui): la casa nueva por el silencio (siembra en cap-27; segunda oferta en cap-30; pago en cap-33).
 - **P-030** (un pedido grande en soledad mata): la cuenta de Lucía que Tomás oye.
-- **P-040** (el corazón de Pedro) y **P-039**: la pregunta de Pedro sostiene la pista falsa.
+- **P-040** (el cuerpo de Pedro y el agua fría) y **P-039**: la pregunta de Pedro sostiene la pista falsa.
 - **P-047** (los relojes de Tomás): el reloj de bolsillo de Anselmo, el único que sobrevivió al incendio, en hora en el hospital lejos del Brazo.
 - **P-048** ("¿Se acuerda de algo, don Tomás?"): "La próxima vez no me voy" (el pago, "Me acuerdo de todo", es de cap-33).
 
@@ -97,7 +97,7 @@ Progreso:
 
 ## Pistas
 - **RV-07:** se revela.
-- **PF-11** (Pedro se sacrifica): se sostiene en su punto más visible hasta ahora: "¿Cuánto aguanta un hombre de sesenta y cuatro con dos stents?" (vis. 3). Es el único canal del capítulo.
+- **PF-11** (Pedro se sacrifica): se sostiene en su punto más visible hasta ahora: "¿Cuánto aguanta un hombre de sesenta y cuatro en el agua a cinco grados, quieto?" (vis. 3). Es el único canal del capítulo.
 - **Sacrificio de Tomás (no es revelación):** "La próxima vez no me voy" (P-091) es la única siembra del capítulo (vis. 2: el lector la lee como valor de viejo, no como plan).
 - **RV-10** (1984): el año 1984 en la lista de bautismos (vis. 1).
 

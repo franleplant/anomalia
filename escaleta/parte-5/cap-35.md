@@ -11,7 +11,7 @@ Lucía Etchart, 45 años. Del viernes 24 al viernes 31 de julio de 2026.
 Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada. La ironía sobre instituciones es de ella y de los documentos, como mucho un aparte por capítulo, y la dice o la piensa ella, no el narrador (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
 
 ## Ubicación y fecha
-- **Hospital Zonal de Bariloche** (viernes 24 y miércoles 29). Detalles de `lugares.md` §2: la guardia nueva; cardiología; el estacionamiento donde descargan las ambulancias de Villa La Angostura. Hace de **refugio con reloj**: Pedro está vivo y dañado, y dos pisos más abajo Kreimer se está muriendo bajo custodia.
+- **Hospital Zonal de Bariloche** (viernes 24 y miércoles 29). Detalles de `lugares.md` §2: la guardia nueva; clínica médica; el estacionamiento donde descargan las ambulancias de Villa La Angostura. Hace de **refugio con reloj**: Pedro está vivo y dañado, y dos pisos más abajo Kreimer se está muriendo bajo custodia.
 - **El galpón de Prefectura en el puerto de La Villa** (sábado 25). Detalles de §4: chapa, piso de cemento, el núcleo sobre tacos de madera bajo una lona, los prefectos de espaldas mirando la puerta. Hace de **espejo**: el Estado custodia el testigo como lo custodiaba la Custodia, sin mirarlo, pero con un sello y un expediente.
 - **El cementerio de Villa La Angostura** (NO VERIFICADO: dossier) **y la orilla del Brazo frente a la casa quemada** (lunes 27). Detalles de §5: la ceniza, la chapa retorcida, el reloj de pared derretido; el Brazo de día, quieto. Hace de **espejo**: Tomás tiene una tumba con nombre, que su padre no tuvo.
 - **La entrada del Centro Atómico Bariloche sobre la avenida Bustillo** (lunes 27, al volver). Detalles de §1: la parada del colectivo y los ciclistas en la Bustillo; la barrera del personal. Hace de **obstáculo**.
@@ -21,18 +21,18 @@ Clima: después de la nevada del 22, frío seco; el paso Samoré cerrado por nev
 
 ## Extensión objetivo
 **Extensión objetivo**: 4.400 palabras
-- Escena 1, cardiología (viernes 24): 1.200.
+- Escena 1, la sala de clínica (viernes 24): 1.200.
 - Escena 2, el galpón (sábado 25): 800.
 - Escena 3, la orilla y la barrera (lunes 27): 1.400.
 - Escena 4, las facturas y el escrito (miércoles 29 a viernes 31): 1.000.
 
 ## Escenas
 
-### Escena 1 — Cardiología (escena de reacción)
+### Escena 1 — La sala de clínica (escena de reacción)
 - **Objetivo de Lucía:** comprobar con sus ojos la cifra que le dieron: que Pedro está vivo y cuánto le costó.
-- **Conflicto:** Pedro lo minimiza todo; Malena le cuenta lo que su padre no dice: el segundo infarto se confirmó en la ambulancia, la angioplastia, daño permanente, no vuelve a navegar. Susana llega con dos táperes: uno para Lucía y otro "para el capitán".
+- **Conflicto:** Pedro lo minimiza todo; Malena le cuenta lo que su padre no dice: la hipotermia grave, y la mano derecha, una lesión por inmersión en frío con daño permanente de los nervios: no la vuelve a cerrar del todo, no vuelve a navegar ni a nadar en invierno. Susana llega con dos táperes: uno para Lucía y otro "para el capitán".
 - **Resultado:** sí, pero. Está vivo; no va a volver a ser el que era. La jueza la cita para el día siguiente en el galpón, y Lucía dice que va a pedir que la escuchen otro día. Pedro, que la oye desde la cama, le ordena ir: "Andá a declarar lo que vimos."
-- **La decisión:** obedecerle, por primera vez una orden de él, y dejar la guardia junto a la cama. Costo: deja a Pedro con Malena, sin ella, en los días en que el corazón decide; y acepta que él ya no le pide que se cuide sino que hable. Pregunta moral: el cuidado de uno contra el testimonio que les debe a todos.
+- **La decisión:** obedecerle, por primera vez una orden de él, y dejar la guardia junto a la cama. Costo: deja a Pedro con Malena, sin ella, en los días en que la mano decide si vuelve; y acepta que él ya no le pide que se cuide sino que hable. Pregunta moral: el cuidado de uno contra el testimonio que les debe a todos.
 
 ### Escena 2 — El galpón
 - **Objetivo de Lucía:** que el núcleo no salga de la Argentina.
@@ -48,13 +48,13 @@ Clima: después de la nevada del 22, frío seco; el paso Samoré cerrado por nev
 
 ### Escena 4 — Las facturas
 - **Objetivo de Lucía:** ver a Kreimer una vez, antes de que la causa o la muerte lo saquen de su alcance.
-- **Conflicto:** Kreimer está internado en el mismo hospital, dos pisos abajo de Pedro, con un policía federal en la puerta: el agua de esa noche y el cáncer de páncreas que no le contó a nadie. Declaró ante la jueza desde la cama el martes 28, la misma mañana en que la jueza le tomó a Pedro, en cardiología, una declaración breve. Lucía entra con una bolsa de facturas, como él durante veinte años. Él limpia los anteojos y no se explica. Ella no le pregunta nada que él pueda contestar con una anécdota.
+- **Conflicto:** Kreimer está internado en el mismo hospital, dos pisos abajo de Pedro, con un policía federal en la puerta: el agua de esa noche y el cáncer de páncreas que no le contó a nadie. Declaró ante la jueza desde la cama el martes 28, la misma mañana en que la jueza le tomó a Pedro, en la sala de clínica, una declaración breve. Lucía entra con una bolsa de facturas, como él durante veinte años. Él limpia los anteojos y no se explica. Ella no le pregunta nada que él pueda contestar con una anécdota.
 - **Resultado:** no. No hay explicación ni perdón. Hablan de un número: él le pregunta cuánto le cobró el turno; ella le dice "Una hora quince." El jueves 30, cuando Lucía sube a ver a Pedro, la cama de abajo está deshecha y el policía ya no está. Coda, el viernes 31 en Melipal: el escrito a la jueza.
 - **La decisión:** no decirle que lo perdona, y llevarle las facturas igual. Costo: lo deja morir sin la palabra que él no pidió y ella no tiene. Pregunta moral: el silencio como verdad, no como encubrimiento. En la coda, la segunda decisión: mandar a la jueza, con su nombre, el pedido de una sesión con el núcleo, aunque la causa la tenga como testigo, el Centro no la deje entrar y la jueza ya le haya dicho que no lo va a tocar. Costo: dejar constancia de que quiere hacer lo que le prohibieron.
 
 ## Beats
-1. **Apertura, en diálogo.** Pedro, en la cama de cardiología, le dice a la enfermera que esa ventana no da al norte, que da al nornordeste, "medio cuarta". Lucía entra en ese momento y le corrige los miligramos que él acaba de decir de memoria. La enfermera los deja solos.
-2. Malena, en el pasillo, le dice lo que su padre no dijo: el segundo infarto, confirmado en la ambulancia; la angioplastia; daño permanente. Susana llega con dos táperes: "Este es para el capitán." Lucía dice que mañana no va al galpón; Pedro, desde la cama: "Andá a declarar lo que vimos." Ella va.
+1. **Apertura, en diálogo.** Pedro, en la cama, con la mano derecha vendada, le dice a la enfermera que esa ventana no da al norte, que da al nornordeste, "medio cuarta". Lucía entra en ese momento y le corrige la temperatura que él acaba de decir de memoria, la de su último parte. La enfermera los deja solos.
+2. Malena, en el pasillo, le dice lo que su padre no dijo: la hipotermia grave y la mano, daño permanente de los nervios. Susana llega con dos táperes: "Este es para el capitán." Lucía dice que mañana no va al galpón; Pedro, desde la cama: "Andá a declarar lo que vimos." Ella va.
 3. El galpón del puerto de La Villa: chapa, cemento, la lona sobre el casco; los prefectos de espaldas, mirando la puerta. El oficial joven de la playa le hace a Lucía un gesto corto con la cabeza.
 4. La jueza: la nota de Estados Unidos, que pide el elemento y la liberación de un ciudadano detenido en Samoré (Hollis); la Cancillería. Lucía saca la planilla. La jueza le pregunta cómo sabe lo que dice ese papel. Lucía tarda y le dice cómo: con la astilla, sin permiso, desde mayo, con fechas y lugares; saca de entre las hojas la memoria y la deja al lado de la planilla: el video de Mar del Plata, el Geiger en cero, ella once minutos inmóvil. La jueza deja de escribir. Pregunta dónde está la astilla, abre la carpeta en el acta del allanamiento de mayo y lee en voz alta: «Era de un particular. Se la devolví.» Lucía: "En mayo firmé que la había devuelto. No la devolví. Está en mi bolso. Es de Javier Freire; me la prestaron. La declara su hijo." Esa noche, en cardiología, Lucía deja el pañuelo de Javier con la astilla adentro en la mesa de luz de Pedro: "Es de tu papá. Declarala vos." Pedro la guarda en el cajón sin abrir el pañuelo. Que lejos de acá se duerme va en una línea. La jueza: "Usted es testigo, doctora. No es perito." El núcleo no sale del país "por ahora"; a Lucía le pide el pasaporte.
 5. El entierro en el cementerio del pueblo, con nieve en los bordes. La ceremonia en la orilla del Brazo, frente a la ceniza: la chapa retorcida, y entre los escombros, el reloj de pared derretido, con las agujas pegadas a la esfera. Le piden que diga algo. No dice nada. El vecino, al lado, cuenta que vino un perito del juzgado y que el acta del incendio ya no dice "estufa a leña".
@@ -65,13 +65,13 @@ Clima: después de la nevada del 22, frío seco; el paso Samoré cerrado por nev
 10. **Gancho.** El viernes 31, en la cocina de Melipal, con la Chola en la silla de enfrente, Lucía escribe a la jueza pidiendo una sesión con el núcleo, con su nombre y su número de documento. Lo manda. Después saca de la billetera la credencial que no abrió la barrera y la pone al lado del teléfono. ¿Qué va a hacer cuando le digan que no?
 
 ## Emoción
-- **Alivio y miedo** en los beats 1 y 2: el humor de hospital carga cap-08 (Pedro le corrige al mozo el rumbo de la ventana) y cap-13 (ella le corrige la dosis). Subtexto: los dos hablan de rumbos y miligramos para no hablar de Tomás, que murió a dos metros de los dos.
+- **Alivio y miedo** en los beats 1 y 2: el humor de hospital carga cap-08 (Pedro le corrige al mozo el rumbo de la ventana) y cap-13 (el termómetro en la frente y «En un parte no se redondea»). Subtexto: los dos hablan de rumbos y grados para no hablar de Tomás, que murió a dos metros de los dos.
 - **Indignación contenida y miedo** en los beats 3 y 4: un Estado que guarda el testigo sin mirarlo, como la Custodia; la diferencia es el expediente. Y la confesión: el lector sabe desde mayo lo que Lucía hizo y la ve entregarlo. Medio: la percepción alterada (Lucía ve que todos los prefectos están de espaldas menos uno, que la saluda) y la omisión (la jueza deja de escribir).
 - **Pena sin consuelo** en los beats 5 y 6: Lucía no estuvo cuando él murió (lo carga "Tres y cincuenta" de cap-34, la hora que le dio otro). El reloj de pared derretido carga los relojes atrasados de cap-06 a cap-22. Medio: la omisión (no dice nada) y el objeto cargado. La Chola carga cap-06, cap-21 y cap-23: Tomás le hablaba de usted.
 - **Una tristeza vieja** en los beats 8 y 9: las facturas cargan cap-01 (las que él traía y no comía). "Una hora quince" es la manera en que Lucía y Kreimer hablaron siempre: por los números. Subtexto: él quiere ser medido; ella le da la cifra y nada más.
 
 ## Respiro
-El hospital: Pedro corrigiéndole a la enfermera el rumbo de la ventana ("medio cuarta"), Lucía corrigiéndole a él los miligramos, y Susana con un táper para "el capitán", que Pedro acepta diciendo "afirmativo".
+El hospital: Pedro corrigiéndole a la enfermera el rumbo de la ventana ("medio cuarta"), Lucía corrigiéndole a él los grados, y Susana con un táper para "el capitán", que Pedro acepta diciendo "afirmativo".
 
 ## Relaciones
 - **R-01 Lucía y Pedro:** el humor de hospital; él le ordena ir a declarar y ella obedece por primera vez; esa noche ella le devuelve la astilla de su padre. Estado: amigos.
@@ -79,7 +79,7 @@ El hospital: Pedro corrigiéndole a la enfermera el rumbo de la ventana ("medio 
 - **R-05 Lucía y Kreimer:** la visita del 29 con facturas; él no se explica, ella no lo perdona en palabras; muere el 30. Estado: cerrada sin perdón en palabras.
 - **R-08 Lucía y Tomás:** el entierro; la ceremonia; la Chola se queda con ella. Estado: cerrada sin despedida.
 - **R-19 El oficial del parte:** el único prefecto que la mira; después, en la puerta del pabellón. Estado: el que mira.
-- Hilos que mueve: H-01 (R8, R15 en custodia), H-03 (cierra: Kreimer declara y muere), H-04 (el entierro), H-06 (Hollis detenido en Samoré, en la nota de Estados Unidos que reclama el elemento), H-13 (elemento secuestrado; el traslado al Centro Atómico), H-15 (cardiología; los miligramos).
+- Hilos que mueve: H-01 (R8, R15 en custodia), H-03 (cierra: Kreimer declara y muere), H-04 (el entierro), H-06 (Hollis detenido en Samoré, en la nota de Estados Unidos que reclama el elemento), H-13 (elemento secuestrado; el traslado al Centro Atómico), H-15 (la sala de clínica; la mano; los grados).
 
 ## Escena grande
 Ninguna.
@@ -94,7 +94,7 @@ Ninguna.
 
 ## Promesas que paga
 - **P-101** La mentira del acta del allanamiento (cap-10, «Era de un particular. Se la devolví.»): la jueza la lee en voz alta; Lucía: "En mayo firmé que la había devuelto. No la devolví." Es lo que la vuelve sospechosa en su propia causa.
-- **P-040** El corazón de Pedro: el segundo infarto confirmado; daño permanente.
+- **P-040** El cuerpo de Pedro y el agua fría: la hipotermia y la mano derecha, daño permanente; no vuelve a nadar en invierno.
 - **P-067** La jueza federal: retiene el núcleo como elemento secuestrado y lo manda al Centro Atómico.
 - **P-080** La memoria con el video del cesio: guardada entre las hojas de la planilla desde cap-12, sale a la mesa de la jueza (el silencio de mayo, que protegía al testigo, se rompe para que el testigo se quede en el país).
 - **P-086** El pabellón viejo del lote Huemul (cap-01): el núcleo va ahí, con sello, y la credencial no abre.
@@ -118,7 +118,7 @@ Ninguna para el lector: que lejos de la Anomalía el núcleo se duerme ya lo dij
 ## Exposición
 - **NECESARIO 1.** El núcleo queda en la Argentina como elemento secuestrado, y Lucía queda como testigo y sospechosa: confesó la astilla, desmintió el acta de mayo y entrega el pasaporte. Vía: **conflicto** (la jueza le pregunta cómo lo sabe, con la planilla y la memoria en la mesa y la nota de Estados Unidos al lado).
 - **NECESARIO 2.** El núcleo va al pabellón del lote Huemul del Centro Atómico, bajo Prefectura y sello del juzgado, y la CNEA no deja entrar a Lucía. Vía: **conflicto** (la barrera que no abre).
-- **NECESARIO 3.** El segundo infarto de Pedro, con daño permanente. Vía: **discusión** (Malena en el pasillo contra lo que su padre minimiza).
+- **NECESARIO 3.** La mano derecha de Pedro, con daño permanente. Vía: **discusión** (Malena en el pasillo contra lo que su padre minimiza).
 - TEXTURA: Hollis en Samoré; la causa con "elemento secuestrado"; la caja de cartón con agujeros.
 
 ## Reglas del objeto en juego
@@ -133,7 +133,7 @@ Ninguna para el lector: que lejos de la Anomalía el núcleo se duerme ya lo dij
 **Pregunta**: Lucía manda el escrito pidiendo una sesión y pone la credencial al lado del teléfono; qué va a hacer cuando le digan que no (que le van a decir que no lo sabe ella y lo sabe el lector). No repite el tipo de cap-34 (imagen).
 
 ## Necesidades de investigación
-1. **Hospital Zonal de Bariloche**: cardiología y angioplastia; si un paciente bajo custodia judicial puede estar internado en el mismo hospital; cómo declara un imputado desde la cama (`final.md` §14).
+1. **Hospital Zonal de Bariloche**: internación por hipotermia grave y lesión por inmersión en frío de una mano; si un paciente bajo custodia judicial puede estar internado en el mismo hospital; cómo declara un imputado desde la cama (`final.md` §14).
 2. **Cementerio de Villa La Angostura** (`final.md` §14, punto 6): si existe y dónde; si no, dónde se entierra a alguien del pueblo.
 3. **Depósito judicial en el Centro Atómico** (`final.md` §14, punto 4b): si una jueza federal de otra jurisdicción puede ordenarlo, quién custodia y con qué cerco; cómo se le retira a una investigadora suspendida el acceso al predio.
 4. **Nota diplomática** de Estados Unidos pidiendo un "elemento secuestrado" en una causa argentina: qué forma tiene, a quién va, qué contesta la Cancillería (sin afirmar nada falso: la escena lo resume).

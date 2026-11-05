@@ -129,7 +129,7 @@ La peregrina de Cosquín, setenta años, que reparte mate entre turnos a gente c
 
 ## Pistas
 - **RV-11** (la mujer de la bahía): "una señora que cantaba, en una casa con galería", una voz entre muchas, en boca de una peregrina joven, sin subrayar; la vio de espaldas, no le vio la cara y no oyó el nombre (cap-99 depende de eso). Visibilidad 1. Lucía la oye y no la anota.
-- **PF-11** se sostiene: Pedro, el primero en el agua, sale con dos horas veinte de ausencia y el corazón de un cardíaco; el lector teme por él. Tomás entra al agua: el lector lo lee como gesto de cierre de su arco, no como el sacrificio.
+- **PF-11** se sostiene: Pedro, el primero en el agua, sale con dos horas veinte de ausencia, hipotérmico, con la mano derecha que no le cierra; el lector teme por él. Tomás entra al agua: el lector lo lee como gesto de cierre de su arco, no como el sacrificio.
 - **PF-05** (es un arma) se cae para Caroline sin que lo diga: toca para "tomarlo" y no consigue nada.
 
 ## Revelación

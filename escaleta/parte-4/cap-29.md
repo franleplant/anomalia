@@ -84,7 +84,7 @@ Ninguna (el ensayo es la siembra de la escena grande de caps. 32 a 34, no una es
 Progreso y siembras sin ID:
 - **P-026** (la clausura de tres cargas): Lucía lee el croquis: las tres cargas en el túnel y las flechas de la ladera sobre la playa.
 - **P-067** (la jueza y el reconocimiento del jueves 23 a las diez): Pedro se lo dice; ella lo anota en la planilla.
-- **P-040** (el corazón de Pedro): llega con el pecho apretado.
+- **P-040** (el cuerpo de Pedro): llega empapado y con la rodilla izquierda rígida del viaje; no se sienta hasta que ella se lo dice.
 - **P-034** (la fuerza depende de la Anomalía) queda separada de la vigilia en la planilla.
 - Progreso de **P-030** (un pedido demasiado grande, en soledad, mata): la cuenta del reparto en la cadena, en voz alta (sola, un pedido así mata; repartido, se paga), la segunda vez después de cap-19.
 

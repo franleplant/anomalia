@@ -85,7 +85,7 @@ Ninguna.
 - **P-047** (de cap-00 y cap-06), progreso: los relojes.
 - **P-060** (de cap-06), progreso: los minutos mirando los buzos.
 - **P-048** (de cap-06), progreso: «¿Se acuerda de algo, don Tomás?», en página por segunda vez; la respuesta de siempre es otra pregunta (cap-06), y la mentira del beat 6 también lo es.
-- **P-148** (de cap-04): «La gente lee Huemul y piensa en marcianos.», pagada con «Hice ruido.» frente a la tele (beat 8); el lector une el té del martes 28 con el zócalo del jueves 30.
+- **P-148** (de cap-04): «La gente lee Huemul y piensa en marcianos.», pagada con «Hice ruido.» frente a la tele (beat 8); el lector une el té del lunes 20 de abril con la filtración del jueves 30.
 
 ## Pistas
 - **RV-07** (vis. 3): las preguntas del visitante; la carta a un palmo.

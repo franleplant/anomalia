@@ -8,7 +8,7 @@ Pedro y Malena se vuelven socios: ella encuentra que el informante de los memos 
 ## POV
 Pedro Freire, 64 años (nació el 11 de septiembre de 1961). Junio de 2026.
 
-Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas («Dos salidas, y las dos a su espalda»); ni temperaturas, ni escalones, ni pastillas contadas en número. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha. Sin apartes irónicos del narrador sobre instituciones ni objetos personificados: el humor de Pedro es de cámara de oficiales, dicho en diálogo y por lo bajo («Un marino.»), nunca una generalización (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas («Dos salidas, y las dos a su espalda»); ni temperaturas, ni escalones, ni cifras del cuerpo. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha. Sin apartes irónicos del narrador sobre instituciones ni objetos personificados: el humor de Pedro es de cámara de oficiales, dicho en diálogo y por lo bajo («Un marino.»), nunca una generalización (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
 
 ## Ubicación y fecha
 - **Jueves 25 de junio.** Buenos Aires: el monoambiente de Malena en Almagro (o la mesa de la redacción de *La Sonda*), la regla para la escala de las fotos, el teléfono que graba.
@@ -40,7 +40,7 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de 
 
 ### Escena 3 — La oferta (sábado 27)
 - **Objetivo de Pedro:** saber qué quiere Caroline de él.
-- **Conflicto:** Caroline lo cita con cortesía corporativa: dinero y una clínica de Boston para Javier, "my people" se ocupan de todo, a cambio de "lo que su padre guardó" y de su colaboración; sabe de Los Tilos, de la cuota, del corazón de Pedro. La cuota de junio sigue atrasada (la de mayo la pagó "un señor") y la obra social no existe.
+- **Conflicto:** Caroline lo cita con cortesía corporativa: dinero y una clínica de Boston para Javier, "my people" se ocupan de todo, a cambio de "lo que su padre guardó" y de su colaboración; sabe de Los Tilos, de la cuota, de la casa vendida. La cuota de junio sigue atrasada (la de mayo la pagó "un señor") y la obra social no existe.
 - **Resultado:** no: se niega.
 - **La decisión:** rechazar la clínica para su padre. Costo: el cuidado de Javier, que él solo no puede pagar; y entiende que Caroline sabe de Javier porque se lo contó Olaciregui. Pregunta moral: no vende a su padre por su padre.
 
@@ -108,7 +108,7 @@ Ninguna pieza de la historia secreta se revela entera; HS-08 y HS-09 asoman por 
 
 ## Recordatorios
 - **Malena** en persona por primera vez desde cap-12: su manía (la regla, "te estoy grabando, eh").
-- **Lo que Malena sabe desde abril** (cap-02; reescritura de la Parte Uno del 2026-11-05): el domingo 19 a la noche, desde el auto frente a la casa del Puerto, su padre le preguntó de dónde había sacado el nombre de Zubiría y ella le contestó «De prensa del Centro.»; el sábado 18 le había contado al padrino que su padre vendía y vaciaba la casa (P-153). En la vereda del hotel (beat 4), cuando le dice que el dato del lote se lo pasó su padrino, Pedro sabe lo que ella no sabe: que esa mentira fue unas horas antes de la escalera, y que lo de la casa el padrino lo supo por ella; no se lo dice (ella no supo nunca de la escalera). La pregunta de su padre por Zubiría no se la contó a Olaciregui (la Custodia lo supo por el pedido en la Base, cap-18). Del viaje a Bariloche supo por él solo «Bahía Blanca.» (cap-07); Olaciregui supo la verdad por el teléfono (deriva de cap-07 v3, A-7).
+- **Lo que Malena sabe desde abril** (cap-02; reescritura de la Parte Uno del 2026-11-05): el domingo 19 a la noche, desde el auto frente a la casa del Puerto, su padre le preguntó de dónde había sacado el nombre de Zubiría y ella le contestó «De prensa del Centro.»; el sábado 18 le había contado al padrino que su padre vendía y vaciaba la casa (P-153). En la vereda del hotel (beat 4), cuando le dice que el dato del lote se lo pasó su padrino, Pedro sabe lo que ella no sabe: que esa mentira fue unas horas antes de la escalera, y que lo de la casa el padrino lo supo por ella; no se lo dice (ella no supo nunca de la escalera). La pregunta de su padre por Zubiría no se la contó a Olaciregui (la Custodia supo de Pedro por el café del puerto, la ficha del 20/4 de cap-18). Del viaje a Bariloche supo por él solo «Bahía Blanca.» (cap-07); Olaciregui supo la verdad por el teléfono (deriva de cap-07 v3, A-7).
 - **Caroline** (cap-19, POV Lucía): un acto (la cifra) y un rasgo (los guantes, el agua sin gas).
 - **Valeria** (cap-18): el teléfono boca abajo; pregunta por el procedimiento.
 - **Gastón** (fuera de escena desde cap-15 en esta Parte): un mensaje.

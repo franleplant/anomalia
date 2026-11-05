@@ -8,7 +8,7 @@ Pedro encuentra la bitácora del U-530 cosida entre las tapas del manual de señ
 ## POV
 Pedro Freire, 64 años (cumple 65 el 11 de septiembre), 2026.
 
-Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas («Dos salidas, y las dos a su espalda»); ni temperaturas, ni escalones, ni pastillas contadas en número. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha. Sin apartes irónicos del narrador sobre instituciones ni objetos personificados: el humor de Pedro es de cámara de oficiales, dicho en diálogo y por lo bajo («Un marino.»), nunca una generalización (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas («Dos salidas, y las dos a su espalda»); ni temperaturas, ni escalones, ni cifras del cuerpo. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha. Sin apartes irónicos del narrador sobre instituciones ni objetos personificados: el humor de Pedro es de cámara de oficiales, dicho en diálogo y por lo bajo («Un marino.»), nunca una generalización (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
 
 ## Ubicación y fecha
 Residencia Los Tilos, Mar del Plata; domingo 5 de julio de 2026, de las 11:00 a las 19:00. Coda: el viaje de esa noche hacia Bariloche (medio de transporte según el dossier: ver Necesidades).
@@ -76,7 +76,7 @@ Ninguna (las seis del libro están en `plan-general.md` §3).
 
 ## Promesas que siembra
 Ninguna promesa nueva. Progreso:
-- **P-040** (el corazón de Pedro): viaja de noche con las hojas contra la cicatriz; Rosa le dice que el doctor no lo deja.
+- **P-040** (el cuerpo de Pedro): viaja de noche con las hojas contra el pecho; Rosa le dice que con ese frío no se viaja.
 - **P-018** (el sobre de 1997): Pedro conecta "un doctor del Centro" con el apellido Kreimer, por el recibo de su padre al lado de su propia firma.
 - **P-008** ("Nicht ansehen"): las dos palabras subrayadas en la primera hoja (gancho); se explican en cap-26.
 
