@@ -11,12 +11,17 @@ Prosa escrita por personas: es la vara del libro. Los lectores y el juez la usan
 
 ## Borges (registro culto)
 
+**Qué se toma de Borges y qué no.** Borges es un narrador económico, no un descriptor. Se toma: la economía (un cuento de espionaje o de crimen entero en diez páginas, a buen paso); el resumen de años en una frase («Emma, desde 1916, guardaba el secreto»); el detalle único elegido entre cien posibles, en lugar de los cien; la idea pensada hasta el fondo, hasta su última consecuencia; la ironía de una sola línea, que no se explica; la trama que avanza en cada párrafo, con fechas, horas y actos. No se toma: la enumeración larga, el adjetivo raro puesto como adorno, el inventario de objetos o de rasgos, la erudición de vitrina. La enumeración caótica del Aleph es una excepción en su obra (un recurso para un objeto que contiene todo, usado una vez), no su manera; tampoco son su manera los catálogos de Funes. Cuando la prosa del libro se acerque a Borges, que sea por la velocidad y la precisión, nunca por la lista.
+
 Pasajes recomendados, en el orden en que más sirven:
 1. **«Deutsches Requiem»** (*El Aleph*): un nazi narra y el texto lo juzga sin adjetivos. Es la nota de tono del libro.
-2. **«Funes el memorioso»** (*Ficciones*): el que no puede olvidar; el objeto como grabador.
-3. **«Tlön, Uqbar, Orbis Tertius»** (*Ficciones*): la falsa erudición, el documento que contamina la realidad. Útil para los epígrafes.
-4. **«El Aleph»** (*El Aleph*): la enumeración heterogénea del Aleph.
-5. **«El Sur»** (*Ficciones*): sobriedad, destino, Argentina.
+2. **«El jardín de senderos que se bifurcan»** (*Ficciones*): espionaje, Primera Guerra, agentes del Imperio alemán. Un documento enmarca la trama en un párrafo y la persecución arranca en la segunda frase. El más afín al libro.
+3. **«Emma Zunz»** (*El Aleph*): una carta, una decisión y un plan en una noche; la venganza contada con fechas y actos, sin psicología de más.
+4. **«Tema del traidor y del héroe»** (*Ficciones*): la conspiración, el archivo que la delata y la ironía final en una línea. Útil también para los epígrafes y para los documentos ficticios.
+5. **«El Sur»** (*Ficciones*): sobriedad, destino, Argentina; una vida resumida en un párrafo.
+6. **«Tlön, Uqbar, Orbis Tertius»** (*Ficciones*): solo para los epígrafes (el documento que contamina la realidad), no para la prosa narrativa.
+
+No se recomiendan como modelo de prosa la enumeración de «El Aleph» ni «Funes el memorioso»: enseñan el inventario, que es justo lo que el libro debe evitar.
 
 ### Pasaje B1
 Obra y páginas: «Deutsches Requiem», *El Aleph* (1949). Páginas no disponibles.
@@ -28,21 +33,44 @@ Edición y fuentes:
 > Hombre de memorables ojos, de piel cetrina, de barba casi negra, David Jerusalem era el prototipo del judío sefardí, si bien pertenecía a los depravados y aborrecidos Ashkenazim. Fui severo con él; no permití que me ablandaran ni la compasión ni su gloria. Yo había comprendido hace muchos años que no hay cosa en el mundo que no sea germen de un Infierno posible; un rostro, una palabra, una brújula, un aviso de cigarrillos, podrían enloquecer a una persona, si ésta no lograra olvidarlos. ¿No estaría loco un hombre que continuamente se figurara el mapa de Hungría?
 
 ### Pasaje B2
-Obra y páginas: «Funes el memorioso», *Ficciones* (1944). Páginas no disponibles.
+Obra y páginas: «El jardín de senderos que se bifurcan», *Ficciones* (1944), el arranque: el párrafo del marco y el comienzo de la declaración de Yu Tsun, cortado a mitad de párrafo (después de «Imperio alemán?»). Página 120 del PDF citado abajo (no es la paginación de un libro impreso).
 Edición y fuentes:
 - Texto base: Jorge Luis Borges, *Cuentos completos* (edición de 2011, según el ePub «Titivillus» reproducido en PDF en https://carlosfilo.github.io/filosofia/Cuentos%20completos%20-%20Jorge%20Luis%20Borges.pdf)
-- Cotejo: http://www.literatura.us/borges/funes.html (OCR de otra edición). Coincide salvo variantes de edición y erratas de escaneo: allí «treinta de abril de mil ochocientos ochenta y dos» por «30 de abril de 1882», «Río Negro» por «río Negro», «etc.» por «etcétera», «vastagos» por «vástagos».
-- Las cursivas no se conservan en la extracción del PDF.
+- Cotejo: http://www.literatura.us/borges/jardin.html (otra edición). Coincide salvo variantes de edición: allí «veinticuatro» y «veintinueve» por «24» y «29»; una errata de escaneo («anfíguo» por «antiguo»).
+- En el original, después de «asesinado» va una llamada a nota del editor; se omite. Las cursivas se transcriben como en el PDF.
 
-> Nosotros, de un vistazo, percibimos tres copas en una mesa; Funes, todos los vástagos y racimos y frutos que comprende una parra. Sabía las formas de las nubes australes del amanecer del 30 de abril de 1882 y podía compararlas en el recuerdo con las vetas de un libro en pasta española que sólo había mirado una vez y con las líneas de la espuma que un remo levantó en el río Negro la víspera de la acción del Quebracho. Esos recuerdos no eran simples; cada imagen visual estaba ligada a sensaciones musculares, térmicas, etcétera. Podía reconstruir todos los sueños, todos los entresueños. Dos o tres veces había reconstruido un día entero; no había dudado nunca, pero cada reconstrucción había requerido un día entero.
+> En la página 242 de la *Historia de la Guerra Europea* de Liddell Hart, se lee que una ofensiva de trece divisiones británicas (apoyadas por mil cuatrocientas piezas de artillería) contra la línea Serre-Montauban había sido planeada para el 24 de julio de 1916 y debió postergarse hasta la mañana del día 29. Las lluvias torrenciales (anota el capitán Liddell Hart) provocaron esa demora —nada significativa, por cierto. La siguiente declaración, dictada, releída y firmada por el doctor Yu Tsun, antiguo catedrático de inglés en la Hochschule de Tsingtao, arroja una insospechada luz sobre el caso. Faltan las dos páginas iniciales.
+>
+> «… y colgué el tubo. Inmediatamente después, reconocí la voz que había contestado en alemán. Era la del capitán Richard Madden. Madden, en el departamento de Viktor Runeberg, quería decir el fin de nuestros afanes y —pero eso parecía muy secundario, o *debía parecérmelo*— también de nuestras vidas. Quería decir que Runeberg había sido arrestado, o asesinado. Antes que declinara el sol de ese día, yo correría la misma suerte. Madden era implacable. Mejor dicho, estaba obligado a ser implacable. Irlandés a las órdenes de Inglaterra, hombre acusado de tibieza y tal vez de traición ¿cómo no iba a abrazar y agradecer este milagroso favor: el descubrimiento, la captura, quizá la muerte, de dos agentes del Imperio alemán?
 
 ### Pasaje B3
-Obra y páginas: «El Aleph», *El Aleph* (1949), la enumeración. Páginas no disponibles. El pasaje empieza a mitad de párrafo y se corta a mitad de la enumeración.
+Obra y páginas: «Emma Zunz», *El Aleph* (1949), los dos primeros párrafos (la carta y la decisión) y la primera frase del cuarto (el plan). Se omite el tercer párrafo (el recuerdo del padre); la omisión se marca con […]. Páginas 214-215 del PDF citado abajo.
 Edición y fuentes:
 - Texto base: Jorge Luis Borges, *Cuentos completos* (edición de 2011, según el ePub «Titivillus» reproducido en PDF en https://carlosfilo.github.io/filosofia/Cuentos%20completos%20-%20Jorge%20Luis%20Borges.pdf)
-- Cotejo: https://www.menorca.info/opinion/firmas-del-dia/2016/12/06/1530512/borges-vigila.html (cita la misma secuencia; coincide palabra por palabra).
+- Cotejo: https://www.literatura.us/borges/emmazunz.html (OCR de otra edición). Coincide salvo variantes de edición y erratas de escaneo: allí «catorce» y «tres» por «14» y «3», «Río» por «Rio», «contínuo» por «continuo», palabras pegadas («zaguánuna», «Feino», «asucuarto») y «Nueve diez» por «Nueve o diez».
 
-> Vi el populoso mar, vi el alba y la tarde, vi las muchedumbres de América, vi una plateada telaraña en el centro de una negra pirámide, vi un laberinto roto (era Londres), vi interminables ojos inmediatos escrutándose en mí como en un espejo, vi todos los espejos del planeta y ninguno me reflejó, vi en un traspatio de la calle Soler las mismas baldosas que hace treinta años vi en el zaguán de una casa en Fray Bentos, vi racimos, nieve, tabaco, vetas de metal, vapor de agua, vi convexos desiertos ecuatoriales y cada uno de sus granos de arena, vi en Inverness a una mujer que no olvidaré, vi la violenta cabellera, el altivo cuerpo, vi un cáncer en el pecho, vi un círculo de tierra seca en una vereda, donde antes hubo un árbol,
+> El 14 de enero de 1922, Emma Zunz, al volver de la fábrica de tejidos Tarbuch y Loewenthal, halló en el fondo del zaguán una carta, fechada en el Brasil, por la que supo que su padre había muerto. La engañaron, a primera vista, el sello y el sobre; luego, la inquietó la letra desconocida. Nueve o diez líneas borroneadas querían colmar la hoja; Emma leyó que el señor Maier había ingerido por error una fuerte dosis de veronal y había fallecido el 3 del corriente en el hospital de Bagé. Un compañero de pensión de su padre firmaba la noticia, un tal Fein o Fain, de Rio Grande, que no podía saber que se dirigía a la hija del muerto.
+>
+> Emma dejó caer el papel. Su primera impresión fue de malestar en el vientre y en las rodillas; luego de ciega culpa, de irrealidad, de frío, de temor; luego, quiso ya estar en el día siguiente. Acto continuo comprendió que esa voluntad era inútil porque la muerte de su padre era lo único que había sucedido en el mundo, y seguiría sucediendo sin fin. Recogió el papel y se fue a su cuarto. Furtivamente lo guardó en un cajón, como si de algún modo ya conociera los hechos ulteriores. Ya había empezado a vislumbrarlos, tal vez; ya era la que sería.
+>
+> […]
+>
+> No durmió aquella noche, y cuando la primera luz definió el rectángulo de la ventana, ya estaba perfecto su plan.
+
+### Pasaje B4
+Obra y páginas: «Tema del traidor y del héroe», *Ficciones* (1944), la conspiración (dos párrafos seguidos, desde «El 2 de agosto de 1824») y el párrafo final. Se omite el párrafo de la representación en Dublin; la omisión se marca con […]. Páginas 146-147 del PDF citado abajo.
+Edición y fuentes:
+- Texto base: Jorge Luis Borges, *Cuentos completos* (edición de 2011, según el ePub «Titivillus» reproducido en PDF en https://carlosfilo.github.io/filosofia/Cuentos%20completos%20-%20Jorge%20Luis%20Borges.pdf)
+- Cotejo: http://www.literatura.us/borges/tema.html (OCR de otra edición). Coincide salvo una variante de edición («Éste firmó, su propia sentencia», con coma) y erratas de escaneo (puntos sueltos en «que.el» y «ese.»).
+- Las cursivas se transcriben como en el PDF.
+
+> El 2 de agosto de 1824 se reunieron los conspiradores. El país estaba maduro para la rebelión; algo, sin embargo, fallaba siempre: algún traidor había en el cónclave. Fergus Kilpatrick había encomendado a James Nolan el descubrimiento de este traidor. Nolan ejecutó su tarea: anunció en pleno cónclave que el traidor era el mismo Kilpatrick. Demostró con pruebas irrefutables la verdad de la acusación; los conjurados condenaron a muerte a su presidente. Éste firmó su propia sentencia, pero imploró que su castigo no perjudicara a la patria.
+>
+> Entonces Nolan concibió un extraño proyecto. Irlanda idolatraba a Kilpatrick; la más tenue sospecha de su vileza hubiera comprometido la rebelión; Nolan propuso un plan que hizo de la ejecución del traidor el instrumento para la emancipación de la patria. Sugirió que el condenado muriera a manos de un asesino desconocido, en circunstancias deliberadamente dramáticas, que se grabaran en la imaginación popular y que apresuraran la rebelión. Kilpatrick juró colaborar en ese proyecto, que le daba ocasión de redimirse y que su muerte rubricaría.
+>
+> […]
+>
+> En la obra de Nolan, los pasajes imitados de Shakespeare son los *menos* dramáticos; Ryan sospecha que el autor los intercaló para que una persona, en el porvenir, diera con la verdad. Comprende que él también forma parte de la trama de Nolan… Al cabo de tenaces cavilaciones, resuelve silenciar el descubrimiento. Publica un libro dedicado a la gloria del héroe; también eso, tal vez, estaba previsto.
 
 ---
 
