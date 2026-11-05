@@ -1,0 +1,5 @@
+# cap-03 — Problemas
+
+1. **Día del tercer plato.** La ficha pone la cena el jueves 23 con la mesa para tres; `biblia/personajes.md` (Susana, Manías) dice «Los viernes pone la mesa para tres desde 2004». La v1 no nombra el día de la costumbre (Susana: «La primera semana lo puse sin darme cuenta…»). Decide el arquitecto: o la ficha pasa la cena al viernes (choca con la escena 4, viernes 07.40), o la biblia dice «cuando viene Lucía» o «cada noche».
+2. **El viento «del Otto».** La paleta de la escena 2 pide el viento que baja del Otto; el dossier da viento del sudoeste el miércoles 22, y el Otto queda al este del Centro. La v1 dice «Del lado de los cerros bajaba un viento», sin nombrar el cerro.
+3. **Zubiría en la nota de *La Sonda*.** Lucía fotografió el lacre «S.I.N. C.C. A. Zubiría» en cap-01; al ver «A. Zubiría, C.C.» en el facsímil del remito lo reconoce (una oración) y no lo dice. No lee el cuerpo de la nota, así que no decodifica S.I.N. Si la ficha de cap-05 o de cap-07 daba el reconocimiento por nuevo, hay que ajustarla.

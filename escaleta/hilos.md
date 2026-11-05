@@ -243,7 +243,7 @@ La pista falsa más ruidosa del libro (PF-01) y la tesis de la Parte Cuatro: la 
 
 ### H-11. La Anomalía
 El reloj físico del "por qué ahora" (`nucleo.md` §5).
-- **cap-03.** Gastón: se corre al oeste "como los porteños en enero" (R8 mostrada).
+- **cap-03.** Gastón: «La Anomalía se muda al oeste, veinte kilómetros por año, como media Buenos Aires en enero.» (R8 mostrada).
 - **cap-10.** Las servilletas: la mancha que camina, los dos lóbulos, la isolínea de treinta y dos mil "que la dibujamos nosotros"; Mar del Plata más adentro que Bariloche (P-034, P-035).
 - **cap-12.** "MdP ≈ 19": la profundidad lo explica casi todo; sobra un resto (PF-04).
 - **cap-13.** La caleta: el campo lo explica; el resto sigue, junto al mar (PF-04).

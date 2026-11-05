@@ -347,7 +347,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 **Beats.**
 | cap | beat | estado |
 |---|---|---|
-| 03 | El mate; "los porteños en enero"; la semana de enero; "Avisale a la tele". Ella no le cuenta. | amigos con un secreto |
+| 03 | El mate; "media Buenos Aires en enero"; la semana de enero; "Avisale a la tele". Ella no le cuenta. | amigos con un secreto |
 | 05 | Ella lo acusa delante del grupo con un hecho verdadero y con su chiste; «Sos igual que los que lo hundieron a tu viejo.»; esa noche ella sabe que fue Kreimer y lo calla. | rotos |
 | 10 | Las servilletas; «¿Vas a decir que no fui yo?»; ella calla; se ofende en serio y se va. | ofendido |
 | 15 | Ella se esconde en el ahumadero; él no habla de mayo; "vos, que en enero saliste corriendo del lago". | reconciliados a medias |

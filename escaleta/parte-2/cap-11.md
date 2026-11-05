@@ -45,7 +45,7 @@ Pedro Freire; 2026.
 5. **Las fotocopias.** Rosa, en lugar de llamar a la médica, saca las fotocopias del cuaderno que ya tenía hechas "por si el doctor las pedía" y se las da a Lucía (P-056). Javier saluda a Lucía con la mano en una gorra que no tiene (respiro).
 6. **El mensaje.** Domingo a la noche, Malena le escribe que viene el lunes con los memos y la cámara. Pedro, para proteger a Lucía, contesta: «Sin cámara. Se queda unos días alguien en casa: Lucía, la del Centro.» El mensaje que escribe para cuidarla es el que la expone (P-107; la página no lo subraya).
 7. **El cartel.** Lunes temprano, Pedro lleva a Lucía por la calle de la casa del Puerto: en la fachada, el cartel del desarrollador, con el render del edificio y «DEMOLICIÓN», colgado por la cláusula del boleto (cap-04): la casa todavía es de Javier hasta la escritura y Pedro todavía tiene la llave; no hay obra. Por la ventana de arriba se ve el ropero de los abuelos, abierto y vacío (P-140 pago). Él le dice dónde estaba la caja. No le dice lo que costó.
-8. **Malena.** En la cocina, Malena con la regla al costado de cada fotocopia: los avisos de un informante del FBI, Bariloche, Inalco, "high personage". Lucía no quiere estar; Malena no promete nada. Malena le pide a su padre, delante de Lucía, la foto del recibo: «¿Ahora sí?» «No.» (P-144). «¿Quién te pasó lo de Zubiría?» «Una fuente.» (P-084, progreso). Antes de irse, a él, bajo: «pa». Pedro no lo comenta.
+8. **Malena.** En la cocina, Malena con la regla al costado de cada fotocopia: los avisos de un informante del FBI, Bariloche, Inalco, "high personage". Lucía no quiere estar; Malena no promete nada. Lucía la reconoce por la voz antes que por la cara: «Usted me llamó en abril. Le corté.» Malena: «Me acuerdo.» Pedro, que no sabía, no dice nada (P-147; deriva de cap-03, A-6: el punto de vista de Pedro solo ve el diálogo). Malena le pide a su padre, delante de Lucía, la foto del recibo: «¿Ahora sí?» «No.» (P-144). «¿Quién te pasó lo de Zubiría?» «Una fuente.» (P-084, progreso). Antes de irse, a él, bajo: «pa». Pedro no lo comenta.
 9. **La llamada.** Martes: Pedro llama a Olaciregui y le pide que dejen tranquila "a una investigadora del Centro". Da demasiados datos (el juez, la faja, el concurso), no dice dónde está ella; dice «mi viejo cumplió». Olaciregui va a "averiguar". Esa semana paga la cuota de mayo de Los Tilos sin decirlo (fuera de página; P-081, se sabe en cap-18).
 10. **La vereda.** Miércoles a la noche, en la vereda del edificio: Olaciregui, el sobretodo, una caja de alfajores para Javier, el guante que se saca para darle la mano y se vuelve a poner. Charla del centenario de la Base. Nada de lo que averiguó.
 11. **«Cumplió.»** Al irse, con los ojos en la ventana iluminada del tercer piso: «Saludala a Lucía, que no se olvide de comer.» Y: «Tu viejo fue un buen marinero, Pedro. Cumplió.»
@@ -78,6 +78,7 @@ Ninguna.
 - **P-133** (PF-13) La palabra con chasquidos es un ruido de viejo.
 
 ## Promesas que paga
+- **P-147** (de cap-03): Lucía une el apellido: la periodista que la llamó el viernes 17 de abril es la hija de Pedro (cap-05, beat 8, ya lo deja sospechar).
 - **P-140** (de cap-02): el cartel y el ropero vacío.
 - **P-081** (de cap-02), progreso: la cuota de mayo, pagada por otro (se sabe en cap-18).
 
