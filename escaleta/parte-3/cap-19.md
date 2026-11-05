@@ -128,6 +128,7 @@ RV-02, la revelación de mitad: la piedra de los creyentes, la astilla de Javier
 - **La carta de Tomás** (cap-15): abre el capítulo.
 
 ## Exposición
+- **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): once minutos, en el patio (de 13 a 11 en el mismo lugar: el uso). La tabla entera entra como documento (la planilla), no en la prosa; las dos horas y media, dichas una vez. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.
 - NECESARIO: la piedra, la astilla y lo que estaba en el cajón son un solo testigo que graba a todos y sigue grabando. Entra por hallazgo (lo que ven en la ronda) y por conflicto (la pregunta de la mujer de la ronda, la prédica de Ismael, la lectura de Funes).
 - NECESARIO: la fuerza depende de lo hondo del campo y el costo baja con el uso. Entra por objeto (la planilla, con la carta al lado) y por trabajo compartido (Nadia dice el número).
 - NECESARIO: Julián se fue solo con la piedra a un cerro cerrado, y un cuerpo inmóvil a cuatro bajo cero aguanta horas. Entra por conflicto (la comisaría, la cuenta en voz alta).

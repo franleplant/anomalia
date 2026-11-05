@@ -137,6 +137,7 @@ RV-03. Lucía está dentro de su padre en 1997: sobrio, solo, con H-9, viendo un
 - **Zubiría** (cap-13, por los ojos de Javier): la misma cara, siete años mayor, ahora por los de Brandt.
 
 ## Exposición
+- **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): seis pasos (el alcance del núcleo, R18; lo cobra cap-33). «1 h / 5 h» va escrito en la planilla, como documento; los doce minutos sin tocar se dicen una vez. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.
 - NECESARIO: el núcleo está en la cámara y despierto: cobra sin tocarlo. Entra por hallazgo medido (el cronómetro, los doce minutos).
 - NECESARIO: Raúl estaba sobrio y solo con H-9, y lo que vio y anotó era el trabajo de un físico. Entra por hallazgo (la cascada, por dentro), sin explicación.
 - NECESARIO: el alcance de lo que el núcleo aquieta es de unos seis pasos. Entra por objeto (la gota) y medición (los pasos contados).

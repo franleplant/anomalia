@@ -351,8 +351,9 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | cap | beat | estado |
 |---|---|---|
 | 03 | El mate; "media Buenos Aires en enero"; la semana de enero; "Avisale a la tele". Ella no le cuenta. | amigos con un secreto |
-| 05 | Ella lo acusa delante del grupo con una fila del registro de la compartida (su usuario, el borrador, 15.20) y con su chiste; él: «Leé la otra columna.», y se va; esa noche ella sabe que fue Kreimer y lo calla. (Desde la alfa; segunda evaluación de la parte-1, mejora 3.) | rotos |
-| 10 | Las servilletas; «¿Vas a decir que no fui yo?»; ella calla; él se va callado (la herida es la de cap-05). | ofendido |
+| 05 | Ella lo acusa delante del grupo con una fila del registro de la compartida (su usuario, el borrador, 15.20) y con su chiste; él: «Leé la otra columna.», y se va; esa noche ella sabe que fue Kreimer y lo calla. (Desde la alfa; segunda evaluación de la parte-1, mejora 3.) Tercera evaluación, mejora 3 (alfa): acusa con la sesión de las 03:12 en la cabeza, por rabia; esa noche la Gerencia le suspende a él el usuario y Kreimer no lo levanta. | rotos |
+| 07 | (A distancia, alfa.) El lunes, el técnico no lo deja entrar a la sala de la compartida; Lucía mira la faja; Pedro lo ve sin saber quién es. | — |
+| 10 | Las servilletas, porque no tiene usuario; una línea de lo que le costó, dicha sin chiste; «¿Vas a decir que no fui yo?»; ella calla; él se va callado (la herida es la de cap-05). | ofendido |
 | 15 | Ella se esconde en el ahumadero; él no habla de mayo; "vos, que en enero saliste corriendo del lago". | reconciliados a medias |
 | 22 | El mensaje de la estación: una caída a la hora en que ella tocó, y Hermanus también; "puede ser la tormenta". | socios |
 | 25 | (De fondo.) "Le eché la culpa a Gastón" y "Me dijo que leyera la otra columna. No la leí.", dichos en la cámara de frío con él del otro lado de la puerta; él la ve salir. | — |

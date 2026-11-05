@@ -99,6 +99,7 @@ Ninguna.
 - **De la barrera de cap-07** (deriva de cap-07, tercera reescritura): Lucía ya vio al de los guantes en la cabina («Lucía miró la cabina.»); el auto de ella quedó en el estacionamiento del Centro y vuelve el miércoles con Pedro; el de la planilla del domingo es el gendarme de la ronda, el de la mañana era otro; Pedro firmó el egreso con el apellido entero.
 
 ## Exposición
+- **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): ninguna medida: la cifra del capítulo es la que falta, la columna de unidades vacía del registro; en la prosa, como mucho la hora que anota («Anotar la hora.»). Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.
 1. **NECESARIO:** lo que ve no viene de ella y no tiene unidad. Vía: documento (el registro).
 2. **NECESARIO:** el hombre de la escalera tiene los nombres de los dos y puede saber dónde vive ella. Vía: conflicto (Pedro en la cocina, con lo que le contó el gendarme).
 3. **NECESARIO:** van a medir el costo sobre ella, con un patrón. Vía: objeto (la planilla) y decisión.

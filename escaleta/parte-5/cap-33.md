@@ -145,6 +145,7 @@ El lector aprende que Olaciregui prefiere que el núcleo termine en manos de Wad
 - **Los guantes de Ibarra** (cap-10, P-079): la única vez que se le vio la mano fue en cap-10; a las 02:07 se acomoda el guante, no se lo saca.
 
 ## Exposición
+- **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): diez minutos por mano. Las horas de la planilla (la letra de Gastón) entran como documento, no como prosa de Lucía. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.
 - **NECESARIO 1.** Por qué no se lo puede atar ni sacar de noche: liso, sobre el labio, cualquier tirón de costado lo vuelca; malacate sin cable, rampa rota; solo desde abajo, con luz y buzos. Vía: **conflicto** (Ibarra grita eslingas; Pedro, desde el agua, le contesta; la eslinga que resbala).
 - **NECESARIO 2.** Dejar que se hunda es dárselo a Wade, que lo saca de la Anomalía y lo duerme. Vía: **discusión** (las ofertas de Olaciregui y Caroline, y la respuesta de Lucía).
 - **NECESARIO 3.** El relevo y el radio: diez minutos por mano; la palma; pedir antes de que el otro suelte; los ausentes y los fogones hasta la piedra blanca; la franja bajo la ladera vacía; el que trabaja no mira. Vía: **la cuenta en voz alta**, con la planilla y el croquis en la mano, interrumpida por Valeria subiendo al túnel. La planilla vive en la mano de Lucía, no en la prosa: ninguna tabla en el texto (`final.md` §12).

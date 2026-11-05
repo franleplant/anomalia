@@ -116,6 +116,7 @@ Ninguna para el lector: que lejos de la Anomalía el núcleo se duerme ya lo dij
 - **La memoria del video del cesio** (cap-12): entre las hojas de la planilla desde mayo; aparece cuando la saca, sin historia.
 
 ## Exposición
+- **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): «Una hora quince.», dicha por Kreimer. La planilla no se cita. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.
 - **NECESARIO 1.** El núcleo queda en la Argentina como elemento secuestrado, y Lucía queda como testigo y sospechosa: confesó la astilla, desmintió el acta de mayo y entrega el pasaporte. Vía: **conflicto** (la jueza le pregunta cómo lo sabe, con la planilla y la memoria en la mesa y la nota de Estados Unidos al lado).
 - **NECESARIO 2.** El núcleo va al pabellón del lote Huemul del Centro Atómico, bajo Prefectura y sello del juzgado, y la CNEA no deja entrar a Lucía. Vía: **conflicto** (la barrera que no abre).
 - **NECESARIO 3.** La mano derecha de Pedro, con daño permanente. Vía: **discusión** (Malena en el pasillo contra lo que su padre minimiza).

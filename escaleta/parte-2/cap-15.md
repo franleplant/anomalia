@@ -106,6 +106,7 @@ El lector aprende que la piedra de Ismael hace lo mismo que la astilla. Ninguna 
 - **Ismael** (cap-10): el video.
 
 ## Exposición
+- **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): ninguna nueva: el capítulo gira en una pregunta de tiempo sin número («¿Cuánto tiempo exactamente?»). Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.
 1. **NECESARIO:** alguien escribió que sabe dónde está "lo que usted busca". Vía: objeto (la carta).
 2. **NECESARIO:** un chico del Umbral tuvo los síntomas de la planilla. Vía: hallazgo (el video al lado de la planilla).
 3. **NECESARIO:** Kreimer le dio la llave de su casa. Vía: objeto.

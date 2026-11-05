@@ -110,6 +110,7 @@ El lector aprende que en 2003, alumna de licenciatura y con Kreimer como directo
 - **El garaje de Susana** (cap-03, en página): al fondo del patio, a diez metros de la puerta de la cocina, visible desde la ventana del living; la persiana se traba («Hay que levantarla un poco antes de girar»); cajas de vino de cartón que se ablandan de abajo con la humedad; la llave de latón con el cartoncito «Garaje» (letra de Susana), que Lucía lleva desde abril en el bolsillo de adentro de la campera.
 
 ## Exposición
+- **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): dieciséis minutos, menos que en mayo en el mismo lugar (no es el lugar, es el uso). «Cinco grados» entra en diálogo como siembra del clímax (P-089), no como medición de ella. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.
 1. **NECESARIO:** la planilla en Bariloche da unos dieciséis minutos, menos que en mayo en el mismo lugar: el costo baja con el uso. Vía: hallazgo (la cifra en la planilla, contra la de mayo).
 2. **NECESARIO:** el relevo: si la segunda mano pide antes de que la primera suelte, lo quieto sigue quieto, y cada uno paga su tramo. Vía: objeto (la taza), con cronómetro.
 3. **NECESARIO:** lo que hizo Lucía en 2003. Vía: confesión en conflicto (contra el reloj de lo que paga Pedro).

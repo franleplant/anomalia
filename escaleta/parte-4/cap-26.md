@@ -136,6 +136,7 @@ Piezas de `biblia/historia-secreta.md` que el escritor lee: **HS-04** (Hanna, "N
 - ***Nicht ansehen*** (cap-08; deriva de cap-08 v3, A-3): Lucía y Pedro saben el sentido literal desde cap-08 («No mirarla. Más o menos.»). La bitácora no les trae la traducción sino la regla (mirarlo lo despertaba, R16): nadie dice "quiere decir no mirarla" como si fuera nuevo.
 
 ## Exposición
+- **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): 17: «Nr. 17». La cuenta de estima de las horas del U-530 es de Pedro, una vez, y no se repite en la prosa de ella. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.
 1. **NECESARIO:** por qué huían: pasado el ecuador, los que miraban el cajón abierto perdían minutos y volvían con fragmentos, y los que lo tocaban al rolar perdían horas; todos contaban lo mismo; a través de la madera, nada. "Nicht ansehen" era la regla para no despertarlo. Vía: documento en fragmentos + discusión entre Dekker y Lucía por una palabra.
 2. **NECESARIO:** la cortina: "Wer einen Mann sucht, sucht keine Kiste"; los avisos de MARINO caen en las fechas de los traslados; MARINO era Zubiría. Vía: cotejo de Pedro (fechas en la mesa).
 3. **NECESARIO:** Hanna Lewin, Nr. 17, fusilada el 9 de febrero de 1945; sus muertos son los nombres que cuenta Javier. Vía: documento (protocolo) + conflicto (Dekker se niega a resumir la lista) + cotejo con el cuaderno de Rosa.

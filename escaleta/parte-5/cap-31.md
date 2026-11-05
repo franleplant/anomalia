@@ -124,6 +124,7 @@ Ninguna. Es la víspera de EG-5 (caps. 32 a 34); prepara su geografía (el croqu
 - **El cronómetro de Raúl**: en la mano de Lucía, sin echarlo a andar (beat 1).
 
 ## Exposición
+- **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): doscientas sesenta y cuatro mantas. La cuenta clínica de Nadia, en su voz y sin cifras repetidas por Lucía. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.
 - **NECESARIO 1.** El plan de la noche: sentarse en la franja alrededor del pie de la rampa, a los costados y nunca en la línea de bajada, y no dejar cargar hasta las diez, cuando llega la jueza; sentarse no es tocar. Vía: **conflicto** (Lucía contra Ismael y Funes en el retén).
 - **NECESARIO 2.** El croquis de 1953: si el objeto queda expuesto, tres cargas en el túnel tiran la ladera sobre la playa, "con lo que haya adentro"; la franja bajo la ladera queda vacía, y lo demás lo cubre la apuesta (Olaciregui de pie en la orilla es el seguro). Vía: **documento en fragmentos** con **discusión** (Valeria y Lucía sobre la mesa, con el lápiz).
 - **NECESARIO 3.** El agua a cinco grados y el cuerpo inmóvil en la nieve: cuánto se aguanta. Vía: **conflicto** (Nadia contra Lucía, con el tensiómetro en la mano).

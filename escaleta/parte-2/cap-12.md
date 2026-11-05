@@ -59,7 +59,7 @@ Clima: otoño atlántico, viento del sur, 10 a 15 °C.
 9. **[Borges: documento con falsa erudición] El museo.** Necochea, el museo de Iriarte. Los carteles plastificados de las vitrinas, en fragmentos que Lucía lee mientras Iriarte habla: la precisión de lo inverificable («Según fuentes que este museo no está autorizado a revelar, el U-977 desembarcó dieciséis hombres y una caja del tamaño de un piano en una playa que el museo prefiere no nombrar.»), la cita de "un filósofo en un podcast" sin nombre, la fecha exacta de algo que no pasó. Iriarte con el puntero láser: «le digo más», "faltaban dieciséis" (P-023), "llegarán dentro de una semana" (PF-14, vis. 1), «comandante» a Pedro. Cobra la entrada y después no la acepta (respiro).
 10. **El cajón.** El cajón "de 1945": Lucía lo mide con la cinta; no es el que vio. En la planilla, como una medición más: «no es: 1,40 contra ~2 m; tablas, sin lona». Malena llega y le desarma los dieciséis a Iriarte con un número de expediente; él no se ofende, le pide que lo repita «para el programa» y sigue sin dar la fuente. Padre e hija se ríen de lo mismo sin mirarse.
 11. **La pick-up.** En la vereda, la pick-up de culata: la del Centro, el 8 de mayo. Lucía anota la patente en la planilla. A la noche, en el hotel: si lo que vio no está en un museo, va a buscarlo donde lo vio. Decide la caleta.
-12. **El garaje.** Domingo, 08:00: Susana llama. Entraron al garaje y se llevaron los cuadernos de Raúl (P-058). Lucía se acuerda de su llamada del jueves, desde un teléfono que no era el suyo, y no la nombra. Gancho.
+12. **El garaje.** Domingo, 08:00: Susana llama. Entraron al garaje y se llevaron los cuadernos de Raúl (P-058). Lucía se acuerda de su llamada del jueves, desde un teléfono que no era el suyo. La última línea es de Susana, una pregunta que queda abierta en la página («¿Qué tenían esos cuadernos, Lucía?» o equivalente, en su voz); el capítulo no cierra en un «no la nombra» (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5). Gancho.
 
 ## Emoción
 - **Escena 1:** la emoción de tener razón con su padre, sin decirlo; la llave: la madre que la conoce mejor que ella (objeto cargado, de cap-03).
@@ -102,6 +102,7 @@ El lector aprende que el objeto congela, no anula; y que el campo importa. Ningu
 - **Malena** (cap-11): en Necochea.
 
 ## Exposición
+- **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): 17 min 20 s, contra los unos 19 que esperaba (la pregunta del mar, PF-04). El cesio se dice por el Geiger en cero, sin minutos; el 1,40 del cajón queda en la planilla. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.
 1. **NECESARIO:** en Mar del Plata cuesta menos que en Bariloche. Vía: hallazgo (la planilla).
 2. **NECESARIO:** no anula la inercia: congela; no empuja. Vía: conflicto (el lápiz, el péndulo que no se va).
 3. **NECESARIO:** la leyenda del U-977 no tiene el cajón. Vía: discusión (Iriarte y Malena).
@@ -114,7 +115,7 @@ R5 (congela, no empuja), R6 (blindaje del cesio), R8 (más hondo, menos costo). 
 **En diálogo:** Lucía le pide a Pedro que se calle; enseguida, el péndulo que se balancea colgado del extractor. Distinta de cap-11 (imagen quieta) y de cap-13 (documento). Cambia de acción a diálogo para que la Parte Dos no pase el 50 % de aperturas en narración (BAJA-6 de `informes/estructura-parte-1.md`).
 
 ## Gancho final
-**Dato:** se llevaron los cuadernos de Raúl; ella sabe por qué y no lo dice. Distinto de cap-11 (peligro).
+**Dato:** se llevaron los cuadernos de Raúl; ella sabe por qué. La última línea es la pregunta de Susana por teléfono, que queda abierta; no «y no lo dice» (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5). Distinto de cap-11 (peligro).
 
 ## Necesidades de investigación
 1. Fuente de verificación de cesio-137 de un Geiger portátil de laboratorio: actividad y conteo típico.

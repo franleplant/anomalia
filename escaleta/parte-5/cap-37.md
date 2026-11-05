@@ -142,6 +142,7 @@ Ecos (no son pagos: ya se pagaron antes): **P-005** "Es schreibt mit", en boca d
 - **El oficial del parte** (cap-34, cap-35).
 
 ## Exposición
+- **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): ciento ochenta testigos. La cifra de la Lista no va en la prosa (ya en la ficha); la cuenta contra Nadia se dice una vez. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.
 - **NECESARIO 1.** Por qué hace falta la cadena: sola, el pedido cuesta unos setenta y siete días y la mata; con unos ciento ochenta, ella paga unos once días y los demás de seis a diez horas. Vía: **conflicto** (la cuenta en voz alta contra Nadia).
 - **NECESARIO 2.** La nota de Gastón: el 30 de junio fue la tormenta; la de las 2:14, local y sin explicación natural; el lóbulo africano se ahonda más rápido. Vía: **hallazgo** (Gastón con la nota impresa) y **discusión** breve.
 - **NECESARIO 3.** La jueza prohíbe la sesión (Estados Unidos, la Cancillería, los peritos). Vía: **discusión** (Nadia con la resolución subrayada contra la cuenta de Lucía; una sola línea citada).

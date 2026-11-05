@@ -107,6 +107,7 @@ Que en la piedra del Umbral el que pide paga más y los demás menos, y que vein
 - **La astilla y el pañuelo de Javier**: en el bolsillo de Lucía, que la tiene prestada para la planilla desde la Parte Dos.
 
 ## Exposición
+- **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): unas diecinueve horas entre todos (R10). Los 13 del hostal quedan en la planilla, con su duda; las 3 h de Ismael, dichas una vez si hacen falta. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.
 - NECESARIO: en la ronda sin guantes todos ven lo mismo y el costo se reparte; el que pide paga más. Entra por hallazgo (la planilla, los relojes, la suma en papel).
 - NECESARIO: el objeto no inventa: piden ángeles y ven a una muerta que uno de ellos recuerda. Entra por conflicto (Ismael predica, Lucía escribe en el margen, Julián nombra a su madre).
 - NECESARIO: la piedra salió del cajón de descarte de Huemul en 1950. Entra por objeto y por la historia de familia contada por un creyente.

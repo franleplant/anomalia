@@ -204,6 +204,7 @@ Cada uso planeado, con lo que pide y lo que cuesta. Un uso nuevo tiene que caber
 | Tomás mirando el Brazo | desde ~2018, ~6.000-6.750 | núcleo, despertando | ninguno | minutos; cree que es la vejez; relojes atrasados | R15 |
 | Custodio en la inspección de marzo | 3/2026, cámara, 6.750 | núcleo, despierto | ninguno (mirar) | 40 min sin tocar | R15 |
 | Pedro levanta la astilla | cap-02, Mar del Plata (la casa del Puerto), 8.950 | astilla, dormida | ninguno | un minuto; lo achaca al sueño de pie | R2 (piso) |
+| Pedro y el termómetro (desde la alfa; tercera evaluación de la parte-1, mejora 4; `plan-general.md` §14.4) | cap-05, Bariloche (la cocina de Melipal), 6.750 | astilla, dormida | quietud chica, por reflejo: que no caiga el termómetro de contacto que se le resbaló a Lucía; se queda en el aire, entre la mesa y el piso, un instante, dentro del alcance de la astilla (R18), y cae cuando ella grita | alrededor de un minuto (el piso; la regla de bolsillo da segundos); Lucía lo mide con el cronómetro; él vuelve sin saber que se fue: «El domingo también.» | R1, R2, R3 (mostrada), R5 |
 | Lucía: la mesa y la lectura | cap-07 (desde afuera, domingo 3 de mayo, y la vuelta) y cap-08 (su registro), Bariloche, 6.750 | astilla, dormida ochenta años | quietud chica + saber qué es | 2 h 47 min; ve fragmentos de lo grabado (el péndulo, la muchacha que dice nombres, las manos en el agua), no la playa entera | R3, R5, R7, R20 |
 | Pedro: su padre | cap-09, Bariloche | astilla, despertando | mostrar | 1 h 10 min; Javier a los dieciocho | R7, R20 |
 | La prueba del péndulo (protocolo de Lucía, ver abajo) | caps. 09 a 29 | astilla | quietud patrón | de 25 a 11 minutos según lugar y fecha | R8, R16 |
@@ -268,10 +269,10 @@ Primera Ley de Sanderson: ninguna regla resuelve un conflicto antes de que el le
 | regla | se muestra | se prueba o se confirma | resuelve |
 |---|---|---|---|
 | R1 contacto y atención | cap-00 (Javier) | cap-07, cap-09 (Lucía: sin querer nada, casi nada; con guantes, nada) | cap-33 |
-| R2 ausencia al soltar; piso de lectura; regla de bolsillo | cap-00 (sin cifra: la marea, el cielo y los dos cortes `* * *` dentro de la escena; rediseño 2026-11-04), cap-02 (el minuto de Pedro) | cap-07 y cap-08 (2 h 47), cap-09 a cap-29 (planilla) | cap-33 (Lucía arma el relevo con la cuenta), cap-34 |
-| R3 lo que se quiere elige el efecto | cap-07 | cap-09, cap-12, cap-13 | cap-33 |
+| R2 ausencia al soltar; piso de lectura; regla de bolsillo | cap-00 (sin cifra: la marea, el cielo y los dos cortes `* * *` dentro de la escena; rediseño 2026-11-04), cap-02 (el minuto de Pedro), cap-05 (el minuto de Pedro en la cocina, medido por Lucía; desde la alfa) | cap-07 y cap-08 (2 h 47), cap-09 a cap-29 (planilla) | cap-33 (Lucía arma el relevo con la cuenta), cap-34 |
+| R3 lo que se quiere elige el efecto | cap-05 (el reflejo de Pedro con el termómetro; desde la alfa), cap-07 | cap-09, cap-12, cap-13 | cap-33 |
 | R4 al ausente no se lo despierta; se lo carga | cap-07 (Pedro la sacude; "No la pude despertar") | cap-09, cap-13, cap-22 (Tomás sacude a Lucía y no vuelve) | cap-34 |
-| R5 quietud (no empuja) | cap-00 (cajón, bola de acero) | cap-07 (la mesa), cap-10, cap-13, cap-29 | cap-13 (el auto), cap-32 a cap-34 (el casco, las piedras) |
+| R5 quietud (no empuja) | cap-00 (cajón, bola de acero) | cap-05 (el termómetro en el aire un instante; desde la alfa), cap-07 (la mesa), cap-10, cap-13, cap-29 | cap-13 (el auto), cap-32 a cap-34 (el casco, las piedras) |
 | R6 blindaje | cap-00 (Geiger) | cap-12; epígrafes de la Parte Dos | cap-29 (relectura de 1951) |
 | R7 muestra solo a ausentes; más donde ocurrió | cap-08 | cap-09, cap-13 | cap-33 |
 | R8 profundidad del campo | cap-03 (la broma de Gastón) | cap-10 (hipótesis: mapas de Gastón y una nota de Raúl, "en Constituyentes, la mitad"), cap-12 y cap-13 (más fuerte en la costa: pista falsa del mar), cap-19 (Capilla: lejos del mar y lo más fuerte; tabla cerrada, cero cerca de 32.000) | cap-22 (por qué despierta ahora) |
