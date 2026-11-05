@@ -1,0 +1,19 @@
+# Notas de Fran
+
+## 2026-11-05 · Sobre la Parte Uno (segunda reescritura), después de leer la escena de la escalera
+
+Transcriptas tal cual las dijo Fran (por chat), con lo que piden en concreto.
+
+> Che, está interesante, pero aún le falta bastante trabajo.
+>
+> - Tiene demasiados detalles, es como demasiado descriptivo y le cuesta avanzar. Hay momentos para ser descriptivo y hay momentos para avanzar; acá siempre, por defecto, es Tolkien haciendo sus descripciones.
+> - Me parece que reemplazaste el estilo Borges por la parte de *El Aleph* en donde describe el Aleph. Si bien es muy famoso, no representa exactamente la escritura de Borges. Borges no es un loco que describe sin más, es un autor legendario, y lo convertiste en un idiota.
+> - Pedro, siendo viejo y enfermo, se pone bastante aburrido. Hagámoslo más joven o al menos no enfermo. Puede tener achaques, pero no lo hagas todo el tiempo un decrépito. Conozco gente de 60 que está bastante bien físicamente.
+> - Las palabras no fluyen, se traban; a la historia le cuesta mucho avanzar.
+
+### Lo que piden
+
+1. **Avanzar por defecto.** La descripción es la excepción y se gana su lugar; por defecto la escena avanza. Fuera los inventarios (bolsillos, objetos, cifras de ambiente).
+2. **Borges de verdad.** Borges es economía: resume años en una frase, elige un solo detalle, cuenta una conspiración en diez páginas, piensa una idea hasta el final. La enumeración del Aleph es una excepción en su obra, no su manera. Fuera las dosis mínimas de rasgos borgeanos y el adorno.
+3. **Pedro sano y activo.** Sin cardiopatía. Puede tener achaques (una rodilla, la espalda, los anteojos), pero es un hombre de sesenta y pico que está bien y actúa con el cuerpo.
+4. **Prosa que fluye.** Frases que se leen de corrido, sin cadenas de subordinadas ni comas apiladas. La historia avanza en cada escena.
