@@ -93,7 +93,7 @@ Ninguna.
 **RV-01**, desde adentro: lo que la astilla le mostró a Lucía, que no pudo haberlo visto nunca. Piezas que el escritor lee, solo para el registro: **HS-04** (el péndulo, los números, Hanna recitando, sin nombres) y **HS-07** (las manos en el agua, el fósforo).
 
 ## Recordatorios
-- **Facundo**: primera aparición en persona (Gastón y él son pareja; una línea lo deja claro sin explicarlo).
+- **Facundo**: primera aparición en persona. El lector ya sabe que Gastón está casado (cap-05: «—Gastón tiene marido y tiene amigos.»): Facundo entra como ese marido, sin explicarlo de nuevo (deriva de cap-05, tercera reescritura, A-6).
 - **Kreimer** (cap-07): un mensaje.
 
 ## Exposición

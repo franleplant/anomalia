@@ -38,7 +38,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | recibo de San Antonio Este | «San Antonio Este, 7 de julio de 1945.» / «Recibí del suboficial navegante del submarino alemán, cuyo número no consta, un (1) cuaderno de navegación en idioma alemán, para su destrucción.» | | — | texto que se repite idéntico (ficha de cap-02, beat 5; `dossiers/cap-00.md`, Respuesta 10); se transcribe una sola vez (cap-02); firmado el 6, fechado el 7 |
 | Mro. Javier Freire | «Mro. Javier Freire» | aclaración de la firma del testigo, con letra de Zubiría | — | texto que se repite idéntico |
 | Lesen. Jemand soll lesen. | «Lesen. Jemand soll lesen.» | lo que Dalldorf le dice a Javier | cap-00 | sin traducción en página; en cap-00 partida por la acotación y en cursiva: «—*Lesen* —le dijo, bajo—. *Jemand soll lesen*.» |
-| Nicht ansehen | «Nicht ansehen» | lo que dice Javier con la mano abierta sobre la astilla tapada | — | en el prólogo queda el acto, no las palabras (rediseño, punto 1); desde la reescritura del 2026-11-05 se oye en cap-02, en el *deck* (antes, cap-04); en cursiva: «*Nicht ansehen*»; en cap-07 Lucía lo traduce como puede: «No mirarla. Más o menos.»; nadie lo entiende antes de cap-26 |
+| Nicht ansehen | «Nicht ansehen» | lo que dice Javier con la mano abierta sobre la astilla tapada | — | en el prólogo queda el acto, no las palabras (rediseño, punto 1); desde la reescritura del 2026-11-05 se oye en cap-02, en el *deck* (antes, cap-04); en cursiva: «*Nicht ansehen*»; en cap-05, Pedro se lo repite a Lucía en la cocina y ella lo traduce como puede: «No mirarla —dijo—. Más o menos.» y «No mirarla, o no mirar»; nadie lo entiende antes de cap-26 |
 | Mann / Kiste | «Mann», «Kiste» | palabras que Javier pesca de la frase de Vogel | cap-00 |  |
 | Hilfe | *Hilfe* | lo que Brandt le pide a Tomás en la cámara (1952) | cap-00 | criterio de cursiva del alemán: hoja de estilo |
 | Es schreibt mit | «Es schreibt mit» | | — | |
@@ -93,8 +93,8 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | kelvin | kelvin | unidad de temperatura | cap-01 | minúscula, sin «grados» |
 | bolas de fraile | bolas de fraile | facturas | cap-01 | minúscula |
 | legajo | el legajo | | — | |
-| la figura 3 | la figura 3 | figura del borrador de Lucía que se filtra | — | «figura» en minúscula y cifra |
-| la faja | la faja | precinto de papel engomado con sello | — | minúscula; la de S-114: «faja N.º 0031» |
+| la figura 3 | la figura 3 | figura del borrador de Lucía que se filtra | cap-05 | «figura» en minúscula y cifra |
+| la faja | la faja | precinto de papel engomado con sello | cap-05 | minúscula; la de S-114: «faja N.º 0031»; en cap-05, de papel engomado (el rollo del de la gerencia), sin sello descrito |
 | la compartida | la compartida; la computadora compartida | la de la sala del TOF-SIMS | — | |
 | planilla de reservas | la planilla de reservas | de la sala del TOF-SIMS | cap-01 | |
 | desecador | el desecador | el de la sala del TOF-SIMS | cap-03 | desde Pedro, «un frasco de vidrio grueso con tapa, del tamaño de una olla» (ficha de cap-07): «frasco» es de Pedro; los capítulos de Lucía dicen desecador |
@@ -152,12 +152,12 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Garaje | «Garaje» | lo que dice el cartoncito de la llave del garaje de Susana | cap-03 | texto que se repite idéntico; cartoncito atado con hilo de bordar, con su letra de maestra (ficha de cap-03) |
 | el concurso | el concurso | al que Lucía se presentó; jurado en junio | cap-01 | |
 | Constituyentes | Constituyentes | Centro Atómico Constituyentes (CNEA) | cap-03 | el laboratorio es «Química analítica» |
-| TIMS | TIMS | | — | sigla sin puntos |
-| ICP-MS | ICP-MS | | — | con guion; Kreimer puede decir «el ICP» |
+| TIMS | TIMS | | cap-05 | sigla sin puntos |
+| ICP-MS | ICP-MS | | cap-05 | con guion; Kreimer puede decir «el ICP» |
 | Química analítica | Química analítica | el laboratorio de Constituyentes que mide S-114-B | cap-03 | «Química» con mayúscula, «analítica» en minúscula |
-| tubo de Carius | tubo de Carius | | — | «Carius» con mayúscula (`sistema.md`) |
+| tubo de Carius | tubo de Carius | | cap-05 | «Carius» con mayúscula (`sistema.md`) |
 | agua regia | agua regia | | — | minúscula (`sistema.md`) |
-| CNEA | la CNEA | Comisión Nacional de Energía Atómica | — | |
+| CNEA | la CNEA | Comisión Nacional de Energía Atómica | cap-05 | |
 | Mesa de Entradas | Mesa de Entradas | del Centro | cap-01 | mayúsculas |
 | la carpeta gris | la carpeta gris | la de los sobres de la caja 1997-3, con el sobre de S-114; en el cajón de abajo del escritorio de Lucía, con llave (P-146) | cap-03 | |
 | Oklo | Oklo | | — | no está en las fichas de la Parte Uno reescrita |
@@ -184,17 +184,17 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Facundo | Facundo (Tello) | dueño del ahumadero de Colonia Suiza; marido de Gastón | — | tiene una hermana en Córdoba, sin nombre |
 | ahumadero de Colonia Suiza | el ahumadero (de Facundo) | | — | |
 | Colonia Suiza | Colonia Suiza | | — | |
-| Dina Huapi | Dina Huapi | la casa de Kreimer | — | |
-| revisión interna | la revisión (interna) | la de la CNEA | — | |
-| LA FÍSICA DE LOS MARCIANOS | «LA FÍSICA DE LOS MARCIANOS» | el zócalo de la tele | — | en mayúsculas, texto que se repite idéntico |
-| la hija del borracho del 97 | «¿La hija del borracho del 97?» | el comentario anónimo | — | texto que se repite idéntico; «97» en cifras |
+| Dina Huapi | Dina Huapi | la casa de Kreimer, de una planta, al este de Bariloche por la ruta | cap-05 | la estufa a leña está en el estudio (`lugares.md`; cap-05) |
+| revisión interna | la revisión (interna) | la de la CNEA | cap-05 | «la revisión interna» en boca del de la gerencia; después «la revisión» |
+| LA FÍSICA DE LOS MARCIANOS | «LA FÍSICA DE LOS MARCIANOS» | el título del primer portal que publica la figura 3 (cap-05); el zócalo de la tele, si una ficha lo usa | cap-05 | en mayúsculas, texto que se repite idéntico |
+| la hija del borracho del 97 | «¿La hija del borracho del 97?» | lo que dice un hombre sin nombre delante de la ventanilla de Mesa de Entradas | cap-05 | texto que se repite idéntico; «97» en cifras |
 | Ismael Cejas | Ismael (Cejas) | fundador de la Comunidad del Umbral | — | |
 | la nave | «la nave» | lo que el Umbral llama a lo de Huemul | — | minúscula |
 | Capilla del Monte | Capilla del Monte | | — | |
-| «15.20 Gastón» | «15.20 Gastón» | lo que Lucía anota | — | texto que se repite idéntico; hora con punto |
-| acta de resguardo | el acta (de resguardo) | la de la faja de S-114 | — | |
-| el de la gerencia | el de la gerencia | hombre joven que precinta S-114 | — | sin nombre |
-| el jefe del grupo | el jefe del grupo | el de Lucía en el Centro | — | sin nombre; minúscula |
+| «15.20 Gastón» | «15.20 Gastón» | lo que Lucía anota en el margen del registro de accesos | cap-05 | texto que se repite idéntico; hora con punto |
+| acta de resguardo | el acta (de resguardo) | la de la faja de S-114 | cap-05 | en página, «el acta»; texto que se repite idéntico: «Se coloca faja N.º 0031 sobre caja con muestra S-114 (lámina con cuatro (4) pozos de análisis), que queda en el desecador de la sala. Presentes:» |
+| el de la gerencia | el de la gerencia | hombre joven que precinta S-114 | cap-05 | sin nombre |
+| el jefe del grupo | el jefe del grupo | el de Lucía en el Centro | cap-05 | sin nombre; minúscula |
 | el termómetro infrarrojo | el termómetro infrarrojo | el de Lucía, comprado el miércoles 22/4 para la estufa de su madre (antes, lunes 27/4) | — | de la ferretería de la Onelli (`lugares.md`); lo estrena en el porche el jueves 23 (cap-04); cap-07 lo trae a la sala |
 | la calle Onelli | la calle Onelli; la Onelli | Bariloche | — | (`lugares.md`) |
 | «M. Freire, *La Sonda*» | «M. Freire, *La Sonda*» | cómo figura Malena en las llamadas perdidas de Lucía (cap-10); el pedido de entrevista por correo de cap-05 salió con la tercera reescritura (P-147) | — | texto que se repite idéntico; la llamada del viernes 17 fue «Freire, de *La Sonda*» |
@@ -213,10 +213,17 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | nlarrea | nlarrea | usuario del estudiante del Balseiro en el TOF-SIMS | — | minúscula, sin punto (`decisiones.md`, A-5 de cap-03) |
 | S114_perfil_04 | «S114_perfil_04» | el archivo de la sesión del miércoles 22 de 03.12 a 04.40 | cap-03 | sin guion, con guiones bajos |
 | registro de sesiones | el registro de sesiones | del TOF-SIMS; fila: «22/04/2026 · 03.12 · 04.40 · letchart · S114_perfil_04» | cap-03 | fecha con barras, horas con punto, separador «·» (ficha de cap-03, beat 9) |
+| gquiroga | gquiroga | usuario de Gastón en la carpeta del grupo | cap-05 | minúscula, sin punto; texto que se repite idéntico en la fila del registro de accesos |
+| borrador_S114.docx | «borrador_S114.docx» | el archivo del borrador de Lucía en la carpeta del grupo | cap-05 | sin guion, con guion bajo |
+| registro de accesos | el registro de accesos | el de la carpeta del grupo en el servidor, que da sistemas; fila: «29/04/2026 · 15.20.07 · gquiroga · borrador_S114.docx» | cap-05 | distinto del registro de sesiones del TOF-SIMS; hora con segundos; «otras columnas» a la derecha (`decisiones.md`, deriva de cap-05, A-1); texto que se repite idéntico |
+| ¿La caja de Hitler en el Nahuel Huapi? | «¿La caja de Hitler en el Nahuel Huapi?» | el título del segundo portal | cap-05 | texto que se repite idéntico |
+| el informe de Constituyentes | el informe (de Constituyentes) | dos hojas con el logo de la CNEA, «1 de 2» | cap-05 | textos que se repiten idénticos: «Muestra: S-114-B. Fragmento de roca con inclusión opaca visible. Recibida el 21/4/2026.»; «¹⁹³Ir/¹⁹¹Ir = 1,370 ± 0,003 (natural: 1,686).»; «No se conoce material terrestre ni meteorítico con esta composición.» |
+| guantes de nitrilo | los guantes de nitrilo | la caja del cajón de la cocina de Lucía | cap-05 | |
+| Trieste | Trieste | donde Kreimer estaba en un congreso un verano del doctorado de Lucía | cap-05 | |
 | don Tomás | don Tomás | cómo lo llaman en el pueblo | cap-06 | «don» en minúscula |
 | la Chola | la Chola | la gata vieja de Tomás | cap-06 | con artículo y mayúscula |
 | El Cruce | El Cruce | el centro comercial de Villa La Angostura sobre la ruta | cap-06 | «El» en mayúscula |
-| Inalco | Inalco | la casa de la leyenda de Hitler | epígrafe de cap-01 (memos); en prosa, cap-06 | |
+| Inalco | Inalco | la casa de la leyenda de Hitler | epígrafe de cap-01 (memos); en prosa, cap-05 | en cap-05, en el epígrafe de la foto del segundo portal, «en la orilla de enfrente»; cap-06 ya no la presenta (`decisiones.md`, deriva de cap-05, A-4) |
 | Glenn Hollis | Hollis (Glenn) | jefe de seguridad de Wade Meridian | cap-06 | «el caballero» para Tomás; sin nombre en cap-06; la pick-up de culata |
 | la panadera | la panadera | la de la panadería de El Cruce | cap-06 | sin nombre |
 | el vecino | el vecino | vecino de Tomás con camioneta y bote | cap-06 | es el mismo «vecino del bote» de cap-14, cap-21, cap-23 y cap-30 (`lugares.md`) |

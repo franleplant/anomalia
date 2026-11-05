@@ -41,3 +41,4 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - notas de Fran (prosa que fluye, 2026-11-05), para el arquitecto: las fichas de cap-10, cap-13, cap-14, cap-18, cap-21, cap-22, cap-25, cap-27 y cap-28 dicen «la oración-torrente es una sola en el libro, la de cap-02»; ya no hay ninguna (ficha de cap-02 y `biblia/estilo.md` §4.2). Ajustar la coletilla.
 - cap-01: CORREGIR sin resolver (1, ver borradores/parte-1/cap-01-v6-mecanico.md) · cerrado-con-pendientes
 - cap-03: CORREGIR sin resolver (1, ver borradores/parte-1/cap-03-v6-mecanico.md) · cerrado-con-pendientes
+- cap-05: CORREGIR sin resolver (1, ver borradores/parte-1/cap-05-v6-mecanico.md) · cerrado-con-pendientes

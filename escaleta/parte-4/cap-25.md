@@ -103,7 +103,7 @@ Para el lector: Lucía lo sabía y lo dice; el doctor del sobre es Kreimer. No e
 ## Recordatorios
 - **Dekker** (en escena por última vez en cap-19): el cuaderno de tapa dura, la lapicera de tinta, las disculpas de más.
 - **Kreimer** (en escena por última vez en cap-15): entra solo como objetos en la cuenta (H-41 bajo el brazo, las facturas que no come, la frase).
-- **Gastón y Facundo** (Gastón, mensaje en cap-22; Facundo, cap-15): Gastón con el mate; Facundo que da las llaves sin preguntar.
+- **Gastón y Facundo** (Gastón, mensaje en cap-22; Facundo, cap-15): Gastón con el mate; Facundo que da las llaves sin preguntar. Si la cuenta nombra «la otra columna», es la de la acción (un cierre, desde la compartida, donde el borrador seguía abierto desde la sesión de ella); Lucía no la leyó en cap-05 y no la lee en escena (deriva de cap-05, tercera reescritura, A-1).
 - **El cronómetro de Raúl:** en el bolsillo de Lucía; no se usa hasta cap-26 (no se nombra más de una vez).
 
 ## Exposición
