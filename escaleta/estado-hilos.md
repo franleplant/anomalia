@@ -1,59 +1,60 @@
-# Estado de los hilos después de cap-03
+# Estado de los hilos después de cap-04
 
-Foto del estado del libro **después de cap-03** («El tercer plato», Parte Uno), sobre el texto cerrado en `capitulos/cap-03.md` (ficha rediseñada del 2026-11-04; cerrado con pendientes: tres CORREGIR de `cap-03-v6-mecanico.md`, en `informes/pendientes.md`; rehecha sobre v12, el canónico corregido por la deriva de v6: `decisiones.md`, N-1 a N-5, N-7 y R13 de cap-03) y su epígrafe (`epigrafes/parte-1.md`, cap-03). Solo lo que está en página; lo que todavía no se reveló no entra.
+Foto del estado del libro **después de cap-04** («Disculpe, capitán», Parte Uno), sobre el texto cerrado en `capitulos/cap-04.md` (ficha rediseñada del 2026-11-04; v10: v4 más la corrección de la deriva de v3 —A-7 y N-1 a N-8 de `decisiones.md`— y dos pasadas mecánicas; informe de continuidad de v3: `BLOQUEANTES: 0`, `AJUSTA: 15`; informe de v5: `borradores/parte-1/cap-04-v5-continuidad.md`) y su epígrafe (`epigrafes/parte-1.md`, cap-04). Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | No aparece. La astilla sigue en el pañuelo, en la lata, en el auto de Pedro (cap-02). Lo único del sistema en página es R8 en broma (Gastón) y, de lejos, el tiempo perdido de Raúl («no sabía qué hora era»), que nadie une con nada | 1 |
-| H-02 La bitácora | No se mueve en el capítulo; el epígrafe de cap-03 suma la hoja 6 que falta de las declaraciones del U-530 | 1 |
-| H-03 El topo | Se mueve sin cara. Kreimer sabía que las cajas de 1997 eran de Raúl y se las dio a propósito («Sí —dijo Kreimer—. Por eso te las di.»), dicho con ternura. La sesión del miércoles 22 de 03.12 a 04.40 con el usuario de Lucía y el cuarto pozo, más hondo, sin autor en página. El lector no tiene ninguna razón dada para pensar en Kreimer | 0 |
-| H-04 La galería y Tomás | Dormido, declarado (cap-01 a cap-05) | 3 |
-| H-05 La Custodia y la extracción | Sin rostro. «A. Zubiría, C.C.» en el facsímil de *La Sonda*; Lucía lo reconoce del lacre y no lo dice. «Material de la Armada» (cap-01) no vuelve | 0 |
+| H-01 El objeto y sus reglas | Sin uso. La astilla pasa del pañuelo abierto en el *deck* (Javier la tapa sin tocarla: «*Nicht ansehen*.», R16 sin sentido para nadie) a un nudo llano en el bolsillo derecho de la campera de Pedro, y de ahí a la mesa del living, junto al salero, sin desatar. Nadie la toca con la piel. Rosa: «Acá no la quería.» El «sin saber cuánto tiempo» del piso es la nitroglicerina, no el objeto | 0 |
+| H-02 La bitácora | El recibo de San Antonio Este sale del bolsillo de la camisa y se abre al lado de la mano de Javier, que no lo mira; viaja con la astilla. «Para su destrucción» no se lee. El epígrafe de cap-04 (serial 17) da el perfil de Vogel | 0 |
+| H-03 El topo | No se mueve en página (Kreimer no aparece). El zócalo del jueves 30 dice que la cifra salió afuera; quién la sacó, no | 1 |
+| H-04 La galería y Tomás | Dormido, declarado (cap-01 a cap-05) | 4 |
+| H-05 La Custodia y la extracción | Toma cara. La Base contesta «No está disponible» después de once minutos de teléfono; Olaciregui sabe de la casa y ofrece la cuota; un hombre de guantes entra al ropero vacío de los abuelos y le dice a Pedro «Disculpe, capitán.» Pedro concluye «Era de la casa.» | 0 |
 | H-06 Wade Meridian | No empezó | — |
 | H-07 El Umbral | No empezó | — |
-| H-08 La cortina de Hitler | Epígrafe de cap-03 (memo del 11/2/1946, serial 9): declaraciones del U-530, «lost hours» frente al sur de Brasil, el hombre de pie en la cámara de popa, los relojes de pulsera que atrasan, la hoja 6 que falta, «Filed for color.» El capítulo no la toca | 0 |
-| H-09 Raúl y 2003 | Abre en la mesa de Susana. «Tu padre también empezó con unas muestras viejas.» «Ya sé. Es la misma.» «No estaba borracho las primeras noches»: volvía a las cuatro, a las cinco, sobrio, preguntando la hora; «Después sí.»; «cuando lo llamaron de la comisión»: Lucía lo corta dos veces y se va a la estufa. 2003 no se nombra; la declaración de Lucía no está en página. El tercer plato desde hace veintidós años. Los cuadernos, rotulados, en el garaje | 0 |
-| H-10 Pedro y la Armada | No se mueve | 1 |
-| H-11 La Anomalía | Abre, en broma: Gastón, la estación en el baúl, «Veinticinco mil doscientos y pico», «a cinco mil del piso», «se muda al oeste, veinte kilómetros por año»; «Bariloche estaba adentro de la Anomalía» | 0 |
-| H-12 Hanna y los nombres | No se mueve | 1 |
-| H-13 La ley | No se mueve (el registro de sesiones y la planilla de reservas serán prueba en cap-10, no todavía) | — |
-| H-14 La mujer de la bahía | Sin tocar | 3 |
-| H-15 La guardia | No se mueve | 1 |
-| H-16 Los epígrafes | Epígrafe de cap-03 en página | 0 |
+| H-08 La cortina de Hitler | Epígrafe de cap-04 (memo del 3/6/1947, serial 17): «E. Vogel, born Lüderitzbucht, SW Africa», salido por mar en marzo de 1947, quizá «farther south than anyone looks». El capítulo no la toca | 0 |
+| H-09 Raúl y 2003 | No se mueve | 1 |
+| H-10 Pedro y la Armada | Se abre de lleno: la credencial de retirado, el saludo al grado, los carteles del centenario 1926–2026, el submarino amarrado, el único; el legajo que no se numera; el Centro Naval «que la Armada les había dejado a sus oficiales para después»; el mentor que paga el té. Pedro protege a la institución (no llama a la guardia de la Base) y le miente a su mentor | 0 |
+| H-11 La Anomalía | No se mueve (el zócalo dice Huemul y Bariloche, no la Anomalía) | 1 |
+| H-12 Hanna y los nombres | No se mueve. Javier dice «*Nicht ansehen*» y «El chico guardó la astilla»: no son nombres | 2 |
+| H-13 La ley | Se toca: la ley de acceso (quince días hábiles, acto fundado) que Pedro no usa; la orden de no innovar de un juez federal sobre los legajos; la capacidad de Javier, que el escribano pregunta una vez y Pedro afirma; el poder de 2021 | 0 |
+| H-14 La mujer de la bahía | Sin tocar | 4 |
+| H-15 La guardia | No se mueve como guardia de cuatro: Pedro no duerme desde la una y está en la casa a las tres; el cabo de guardia de la Base; «La guardia de la Base era peor» | 2 |
+| H-16 Los epígrafes | Epígrafe de cap-04 en página | 0 |
 
 ## Facciones
 
 | facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
 |---|---|---|---|
-| La Custodia | Su huella, sin nombre: la sesión de las 03.12 y el cuarto pozo (es Kreimer, `facciones.md` §6.2, «quiere verlo él»); Kreimer recibe la cifra de S-114 el lunes 20 a las 08:30 y manda a Lucía a Constituyentes | 26-30/4: Pedro pide el legajo de Zubiría (lunes 27, cap-04); Valeria sigue su teléfono; Olaciregui lo invita al té del martes 28; 28/4-1/5: Kreimer lee el borrador y se lo pasa a Olaciregui | — (actuó en página en cap-03, por la huella) |
-| Wade Meridian | Nada | 20-22/4: la alerta de prensa lleva la nota de Malena a la revisión interna; Dekker une «Huemul» con el memo de 1951 (en página recién en cap-13) | — (no entró) |
-| Comunidad del Umbral | Nada | Entra en cap-05 | — |
-| Iriarte y la televisión | Nada. «Avisale a la tele»: la broma de Gastón anticipa el zócalo de cap-05 | Parte Dos | — |
-| Instituciones | El CAB: el correo interno de la CNEA, Mesa de Entradas, la bolsa de las cinco; Química analítica de Constituyentes (ICP, una semana); el registro de sesiones y la planilla de reservas. *La Sonda*: la nota del domingo circula en el Centro y entre las jubiladas | — | — |
-| FBI (epígrafes) | Memo del 11/2/1946, serial 9: U-530 | Memos de cap-04 a cap-07 | — |
+| La Custodia | En página: el suboficial de la biblioteca consulta por teléfono y no numera; Olaciregui (té del martes 28) sabe de la venta, ofrece la cuota «entre marinos», pregunta si Javier «Sigue hablando» y no pregunta a qué fue Pedro a la biblioteca; el hombre de la escalera (Ibarra, sin nombre) en el ropero vacío, el miércoles 29 a las tres; Olaciregui llama «para saludar» el jueves 30 y oye la mentira | Coincide con `facciones.md` (26-30/4): el aviso que dispara el pedido, Valeria y el teléfono de Pedro (fuera de página), el té, Ibarra en la casa. 28/4-1/5: Kreimer pasa el borrador a Olaciregui; el jueves 30 la filtración («LA FÍSICA DE LOS MARCIANOS», en página solo como zócalo). Desde el viernes 1: sabe dónde está el teléfono de Pedro (la mentira de Bahía Blanca vence en la ruta) | — |
+| Wade Meridian | Nada | ~1/5: Caroline manda a Hollis a Bariloche (cap-06) | — (no entró) |
+| Comunidad del Umbral | Nada | El 1/5, el video de Ismael (cap-05) | — |
+| Iriarte y la televisión | El zócalo sin volumen de la escribanía: «LA FÍSICA DE LOS MARCIANOS», una mujer de pelo corto, «Centro Atómico Bariloche», «Huemul»; el *Nimitz* en otro canal | Parte Dos | — |
+| Instituciones | La Base Naval (biblioteca, mostrador, numerador); el Centro Naval; Los Tilos y el estudio que acepta el boleto; la escribanía de la San Martín; la casilla de contacto del Centro Atómico (otro lector posible del correo); el cardiólogo | — | — |
+| FBI (epígrafes) | Memo del 3/6/1947, serial 17: Vogel | Memos de cap-05 a cap-07 | — |
 
 ## Arcos
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Lucía Etchart | Quiere que le digan que se equivocó y nadie puede; manda a medir afuera para que la cifra deje de ser suya. Calla tres veces: el sobre (a Kreimer), el lote (a Gastón), la comisión (a su madre). Dice una verdad que duele, «Es la misma.». El humor de órdenes de magnitud ya se oye entero. Termina sabiendo que alguien mide de noche con su nombre. No denuncia: guarda la prueba | En su lugar: *medir es repetirlo* ya tiene a su madre en la mesa. Cap-05: el informe, la filtración, Gastón |
-| Kreimer | El maestro que sabía y se lo dice con ternura; consejo bueno de físico; Oklo y Ruysbroeck; «Para que lo cierres vos —dijo él—. Bien.» El lector tiene que quererlo y lo quiere | En su lugar |
-| Susana | Pone el tercer plato, sirve, ofrece comida, dice «tu padre» y nunca «Raúl»; por primera vez dice algo de las primeras noches y quiere decir lo de la comisión; da la llave | En su lugar (distancia educada que se rompe en una cena; la reconciliación es de cap-29) |
-| Gastón | Amigo de broma; huele algo, pregunta una vez, acepta «Cajas.» y no insiste. La compartida, los miércoles a la tarde | En su lugar: la pista falsa (P-016) queda cargada para cap-05 |
-| Raúl Etchart | Presente por la madre y por el plato; el cronómetro en el bolsillo de Lucía | Abierto |
-| Pedro, Malena, Javier, Rosa | No aparecen | Cap-04 |
+| Pedro Freire | Intenta entender por la institución y la institución le contesta con cortesía, con plata y con un hombre a oscuras. Rechaza la plata («Negativo.»), pierde la casa del abuelo, salva la cuota de su padre, miente dos veces (al escribano por su padre, a Olaciregui por él) y sale hacia el oeste contra el cardiólogo, con la astilla. Todavía protege a la Armada: no denuncia | En su lugar: de "un hijo que cumple" a "un hombre que se va sin permiso". Cap-07: la ruta, Lucía |
+| Javier | Tapa la astilla, «*Nicht ansehen*.», «Eso es mío.» con la foto de Amparo, se ríe de «Carallo», y de noche, «El chico guardó la astilla.» | En su lugar (lo que dice sin saber) |
+| Rosa | Anota sin entender; llama a las 22:40; no quiere la piedra en Los Tilos; «A cualquier hora» | En su lugar |
+| Olaciregui | Entra en persona: guantes, alfajores, té con limón sacado a tiempo, centenario, retratos, una cita sin autor, la oferta, «Cuidate ese corazón.» Antagonista cortés; Pedro todavía lo quiere y ya le miente. En página es el padrino de Malena («en 1992 había sido el padrino de Malena») | En su lugar (mentor, ya mentido) |
+| Malena | Ausente: no contesta | En su lugar (cap-07, el teléfono) |
+| Lucía | Solo como «una mujer de pelo corto» en una foto de credencial | Cap-05 |
+| Kreimer, Susana, Gastón | No aparecen | Cap-05 |
 
 ## Lo que el lector ya vio de la historia secreta
 
-- Todo lo de las fotos de cap-00 a cap-02.
-- Kreimer sabía en abril que las cajas de 1997 eran de Raúl y se las dio a Lucía a propósito.
-- El grano de la inclusión de S-114 no es una capa de superficie: baja hacia adentro, «una hebra opaca de casi un milímetro y medio».
-- Raúl, según Susana, volvía de noche sobrio sin saber qué hora era; bebió después; lo llamó una comisión.
-- Alguien con acceso a la sala y al usuario de Lucía midió S-114 el miércoles 22 de 03.12 a 04.40 y la miró por dentro.
-- La Anomalía se corre al oeste (en broma, sin que nadie la una con la muestra).
-- Lo que el lector **no** vio: quién usó el usuario, qué declaró Lucía en 2003, qué hay en los cuadernos, por qué Kreimer quería que lo cerrara ella.
+- Todo lo de las fotos de cap-00 a cap-03.
+- Javier, a los noventa y nueve, tapa la astilla y dice en alemán que no la miren; de noche, que «el chico» la guardó.
+- La Armada no entrega el legajo de Zubiría de 1945: alguien consulta por teléfono y la consulta no existe.
+- Olaciregui, padrino de Malena, elogia la nota de la nena, dice «marcianos» y sabe lo que Pedro no le dijo; quiere comprar el silencio de la casa con la cuota.
+- Un hombre de la Armada (lo llama «capitán») buscó de noche lo que estuvo arriba del ropero de los abuelos; no encontró nada.
+- La cifra de Lucía salió en la televisión como «la física de los marcianos», dos días después de que Olaciregui dijera «marcianos».
+- Lo que el lector **no** vio: quién es el hombre de la escalera, quién mandó, quién filtró, qué es «el chico», qué quiere decir «*Nicht ansehen*».
 
 ## Curva de tensión
 
@@ -63,123 +64,130 @@ Foto del estado del libro **después de cap-03** («El tercer plato», Parte Uno
 | cap-01 | 5 | la tercera corrida y el sobre (escenas 3 y 4) | baja a propósito después del prólogo; sube por escalones; cierra en revelación por objeto |
 | cap-02 | 5 | el papel en las manos (escena 3) y la astilla (escena 4) | presión doméstica con fecha (el 30); sube con el recibo, baja a la reacción, cierra en pregunta |
 | cap-03 | 5 | la cena (escena 3, la cuchara en el aire y la comisión) y el cuarto pozo (escena 4) | empieza en reacción, respira con Gastón, sube en la cena por pelea doméstica, cierra en peligro frío |
+| cap-04 | 7 | la escalera (escena 4): la caída, la cara desde abajo, «Disculpe, capitán.», la angina | sube por escalones (el *deck*, la Base, el té); pico físico; baja a la pérdida en voz pasiva («Se vendió la casa.»); cierra en decisión |
 
 ## Voces
 
-Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-02 siguen en sus fotos.
+Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-03 siguen en sus fotos.
 
-- **Lucía** (cap-03): «Te pregunté qué hice mal.» / «Es tuyo, el error, con moño.» / «Qué bien. Somos patrimonio.» / «Fue un experimento. Dio negativo. Los resultados negativos también se publican.» / «Es el comensal más prolijo de Bariloche» / «Mayo tiene treinta y un días.» Coincide: el humor de órdenes de magnitud y cruel cuando tiene miedo, que en cap-01 faltaba, ya se oye; exacta y cruel frente a la estufa, y pide perdón con un dato que sirve (el gasista de la calle Onelli). «a ver», en boca de ella con su madre («¿De qué me acuerdo, a ver?»).
-- **Kreimer** (cap-03): «Medilo en otro laboratorio.» / «un iridio les va a parecer una fiesta de cumpleaños» / «No lo encuentro, querida. Lo busqué mientras hablabas.» / «Sí —dijo Kreimer—. Por eso te las di.» / «Para que lo cierres vos —dijo él—. Bien.» Coincide (didáctico, afectuoso, falsa erudición). *Querida* una vez; no se toca los anteojos. La cita de Ruysbroeck tiene en página otra letra que `personajes.md`: ver AJUSTA A-7.
-- **Gastón** (cap-03): «Es tendencia.» / «La Anomalía se muda al oeste, veinte kilómetros por año, como media Buenos Aires en enero.» / «Tenés cara de lote.» / «¿Material de Huemul? Avisale a la tele.» / «Tiene una vejiga de doctorado.» Coincide (humor en broma, cifras de la Anomalía); la broma de origen (*como los porteños en enero*) cambió de letra: AJUSTA A-12. La estación va en el baúl, no el magnetómetro en la guantera de `personajes.md` (ver A-13).
-- **Susana** (cap-03): «Sentate, que se enfría.» / «Porque alguien tiene que acordarse de que se sentaba ahí.» / «Vos te acordás de otra cosa.» / «Tu padre también empezó con unas muestras viejas.» / «No estaba borracho las primeras noches» / «El gasista viene en mayo.» / «Andá despacio por la Bustillo.» Coincide (comida como respuesta, «tu padre» y nunca «Raúl»). El rasgo de terminar las frases de los demás no aparece: es Lucía la que termina la de ella («Desde 1999. Ya sé.»). Sin alerta; anotarlo si sigue sin aparecer en cap-05.
-- **El colega de cristalografía** (cap-03): «¿Viste? Salimos en los diarios. Bueno, en los diarios de ahora.»
+- **Pedro** (cap-04): «—¿No está, o no está disponible?» / «—Negativo.» / «—*Carallo*.» / «—Gallego.» / «Me voy unos días a Bahía Blanca» (con el Tito, la cadera, Neuquén, Humberto Primo al cuatrocientos: datos de más al mentir) / «—En el auto.» / interior: «Se vendió la casa.» / por escrito: «Se firmó el boleto de la casa. El abuelo se queda. Llamame cuando puedas.» Coincide (el «negativo» en serio, el *carallo* cuando se le cae algo, «papá» a su padre, «el abuelo» delante de su hija, el parte impersonal).
+- **Javier** (cap-04): «—*Nicht ansehen*.» / «—Eso es mío.» / en el cuaderno: «El chico guardó la astilla.» Coincide (alemán que no aprendió, pocas palabras y exactas). Sin gallego en su boca esta vez: la risa por la nariz ante el *carallo* lo pone.
+- **Rosa** (cap-04): «—Yo anoto, mi hijo. Entender, entiende el traductor.» / «—*Ndeee*.» / «Más bajito, mi hijo, que acá el que no oye nada oye justo lo que no tiene que oír.» / «—¿Eso es guaraní, mi hijo?» / «Él dice cuando dice.» / «Acá no la quería.» Coincide (cálida y práctica, «mi hijo», guaraní para retar).
+- **Olaciregui** (cap-04): «—Para tu viejito.» / «Los viejos hablan de lo que se acuerdan, y se acuerdan de lo que quieren.» / «Todo lo que no se conoce se tiene por magnífico, decía uno.» / «—Uno.» / «—Mar del Plata es un pueblo con puerto.» / «Lo de Los Tilos lo arreglamos entre marinos.» / «—Cuidate ese corazón.» / «Saludalo igual. Y manejá de día.» Coincide (diminutivos, cita de los clásicos sin autor, tuteo, nunca levanta la voz). Todavía sin «Pedrito» ni «la Patria».
+- **El hombre de la escalera** (Ibarra, sin nombre): «—Disculpe, capitán.» Única línea; sin «se procede» todavía.
+- **El suboficial de la biblioteca**: «—No está disponible, capitán.» / «—Lo que le dije, señor.» / «—No se numera, señor. No hay material que entregar.»
+- **El comprador**: «—Ese papel no tiene fecha. Usted sí. Setenta.» / «—Sesenta y dos —dijo.»
+- **El escribano**: «—El señor Freire padre, ¿está en condiciones?»
+- **El cardiólogo**: «—Ni se le ocurra manejar mil quinientos kilómetros, Freire. Mire que no le estoy dando un consejo.»
 
 ## Motivos
 
 | motivo | dónde apareció | estado |
 |---|---|---|
-| testigo | Ruysbroeck: «no hay declaración más limpia que la del que habla en una sala vacía»; «un número que no salió de tus manos, que es el único que un jurado sabe leer»; Susana como testigo de que Raúl estaba sobrio («Te lo digo yo, que le olía hasta el aliento») | se carga (la frase de Ruysbroeck es para relectura: la sala vacía es la de las 03.12) |
-| grabación | el registro de sesiones del equipo, que guarda la sesión de otro con el nombre de ella; la lista copiada al pendrive | se carga (primera vez como prueba en contra) |
-| memoria | el tercer plato: «alguien tiene que acordarse»; «Vos te acordás de otra cosa.»; la cama hecha desde 1999 | se carga |
-| silencio | Lucía calla el sobre, el lote, la comisión; Susana se calla otra vez; Gastón no pregunta más; el sobre bajo llave | se carga |
-| guardia | — | sin usar |
-| relojes | el reloj de la pared que adelanta «con convicción» (22.20); Raúl preguntando qué hora era; Lucía mide la pausa de su madre («tres segundos, cuatro»); el cronómetro solo en el bolsillo, contra el pendrive (no se usa como reloj: no hay hora de cronómetro en el capítulo) | se carga; una vez por capítulo |
-| manos | las manos de maestra de Susana; Lucía se mira las manos sobre las perillas del microscopio: quietas; la llave empujada con un dedo; las migas juntadas con el canto de la mano; el plato lleno llevado con las dos manos | se carga. El mirarse las manos de Lucía ya está dos veces (cap-01 y cap-03): rotar |
+| testigo | La astilla, «ochenta años de servicio en ese pañuelo, en la oscuridad de una lata, sin rendir un solo parte»; Pedro le ve la cara al hombre a la luz de su teléfono; el escribano pregunta «para que conste que preguntaron»; Pedro firma por su padre | se carga (la astilla como testigo, dicho en clave de parte) |
+| grabación | El cuaderno de Rosa (en verde, con día y hora; la foto de la hoja); la «Solicitud de consulta» que no se numera y va a un cajón; el numerador de bronce ocioso; el recibo impreso que nadie firma | se carga (el registro que desaparece contra el registro de Rosa) |
+| memoria | La foto de Amparo, «Eso es mío.»; la escalera que Pedro subía a oscuras de chico (el cuarto escalón, el noveno); el *carallo* de la abuela; los retratos «mirando la pared» | se carga |
+| silencio | Javier no contesta; el «Motivo» en blanco; el suboficial mira la ventana; Olaciregui no pregunta a qué fue Pedro a la biblioteca; Pedro no llama al 911 ni a la guardia; Malena no contesta | se carga |
+| guardia | El cabo de guardia de la Base; «La guardia de la Base era peor» | apenas; la guardia de cuatro no aparece |
+| relojes | Once minutos de teléfono; «27/4, 22.35»; «sin saber cuánto tiempo» en el piso (sin reloj ni pulso, por regla); «Faltaban cinco meses para octubre» | se carga poco; ningún reloj que marque otra hora (bien: el de cap-02 y cap-03 no se repite) |
+| manos | La mano abierta de Javier sobre el algodón; la izquierda que saca la foto sin mirar; las manos del hombre «más oscuras que la cara» (los guantes); el guante que Olaciregui se saca y se vuelve a poner; la mano de Pedro en el caño y sobre el esternón; la palma en la mesa | se carga fuerte (los guantes: P-079, P-141) |
 
 **Lugares, detalles ya usados (rotar).**
-- Oficina de Lucía (CAB): la puerta desde donde habla Kreimer, la pila de separatas con el trabajo de óxidos de 2019, el protector de pantalla con el diagrama de fases del hierro (2017), el tubo fluorescente de cien hertz, el cajón de abajo con llave, el pasillo donde alguien baja la voz. La máquina de café del hall.
-- Laboratorio de preparación: la sierra de baja velocidad con disco diamantado de cuatro décimas, el brazo con contrapeso, el micrómetro de cinco micrones, la lupa, los guantes de látex; el nitrógeno para secar; el desecador de la sala del TOF-SIMS (la sílica azul del fondo).
-- Mesa de Entradas: la bolsa de lona con precinto numerado, la de las cinco; el tubo con tapa a rosca y algodón. El matafuegos del pasillo; la heladera del piso compartida con cristalografía.
-- El banco frente al pabellón de Gastón: el termómetro de la entrada (once grados), los charcos del estacionamiento, el comedor, la escalera con la baranda fría. El baúl del auto de Gastón: la estación amarilla, el trípode, la batería con un pulpo.
-- La casa de Susana: la cocina con la estufa de tiro balanceado en la pared del fondo (la cocina huele a pastel de papas, no a gas: el monóxido no huele), la mesada, la vajilla de casamiento de guarda azul, servilletas de tela con aros de madera, el aparador (panera de mimbre, teléfono fijo, factura de gas de marzo, foto de jardín de infantes, cenicero de vidrio tallado), el reloj de pared que adelanta, la ventana al patio y al garaje (a diez metros de la mesada), el cajón de los cubiertos. Pastel de papas con nuez moscada; el táper.
-- Sala del TOF-SIMS: el silbido de las turbomoleculares sobre el golpeteo de las bombas de apoyo, diecinueve grados y medio (cap-01 decía la calefacción en dieciocho: NOTA, no se contradice si es otra mañana), la ventana con lluvia y aguanieve, la computadora del equipo con el registro, la planilla de reservas en la red del grupo, el microscopio óptico de la mesada de la ventana, el objetivo de cincuenta, la retícula del ocular, la perilla fina, el cajón de los pendrives del grupo.
-- La Bustillo de noche con los mojones blancos entre dos pasadas del limpiaparabrisas.
-- Clima: lunes sin dato; miércoles 22, lluvia hasta las once y sol bajo, once grados a la sombra, viento de los cerros; jueves 23, lluvia de costado y viento desde la tarde; viernes 24 a las 07:40, de noche, lluvia con algo blanco; Susana anuncia «el sábado hiela. Menos dos».
+- Los Tilos: el *deck* (tarima de pino, seis sillas de plástico, baranda a la rodilla, toldo enrollado, cantero de malvones), el radiador del comedor, la silla de Javier hacia el este, la manta escocesa, la residente de pelo violeta que teje, el ropero de melamina que no cierra del todo, los pañales y la frazada con naftalina, el té con leche, el cuaderno en el bolsillo del ambo. El carrito con una rueda que chilla (por teléfono).
+- La Base: el puesto de guardia, la credencial de 2016, los carteles de lona del centenario cada diez metros, la biblioteca (estanterías de chapa gris, mostrador de fórmica con el canto despegado, la birome atada con hilo, el suboficial de pulóver gastado en el codo, la puerta de vidrio esmerilado, la bandeja de alambre, el numerador de bronce con tinta violeta), el patio con el mástil sin bandera y la driza suelta, el submarino amarrado entre dos galpones con gaviotas.
+- El departamento de Pedro: la mesa del living, la luz de arriba, el salero, los lobos marinos de la escollera.
+- El Centro Naval (Puerto Deportivo): los ventanales a las amarras, veleros con fundas azules y drizas atadas lejos del palo, la escollera con un pescador, la luz de las cinco, el mozo que sabe el apellido.
+- La casa del Puerto: la puerta de la calle hinchada que roza, la tecla de la luz, el pasillo con corriente de patio, la cocina con la olla boca abajo, la puerta de atrás entornada, el tablero con la térmica al lado de la puerta de atrás, la escalera (catorce escalones de madera pegados a la medianera, baranda de caño del otro lado puesta en los setenta, el cuarto que cruje y el noveno más alto), la persiana suelta del dormitorio, el ropero vacío, las bolsas de consorcio de la entrada. Siguen los dos colchones, el almanaque de 1987, la máquina de coser sin correa, el sifón azul. El olor a gasoil y cajones de pescado.
+- La escribanía de la San Martín: sillones de cuerina, *dispenser* sin vasos, ficus, revista de 2019, televisor sin volumen, la máquina de contar billetes.
+- La Juan B. Justo con el semáforo en amarillo.
+- Clima: domingo 26, sol del mediodía; lunes 27, noroeste; martes 28, tarde de otoño; miércoles 29 a las tres, ocho grados, viento sur; viernes 1 antes del alba, viento rolado al oeste, feriado.
 
 ## Relaciones
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-05 Lucía y Kreimer | Más cerca: él sabía y se lo dice con ternura; ella le esconde el sobre | 0 |
-| R-04 Lucía y Susana | Empieza con escena entera: la pelea por el plato, «Es la misma.», las primeras noches, la comisión cortada, la estufa, la llave rechazada; Susana le cierra el broche como en la primaria. Herida abierta | 0 |
-| R-11 Lucía y Gastón | Empieza: mate, broma, el lago; ella le calla, él se da cuenta y no insiste. Amigos con un secreto | 0 |
-| R-07 Lucía y Raúl | A través de la madre y del plato: «No estaba borracho las primeras noches» | 0 |
-| R-02 Pedro y Malena | cap-02 | 1 |
-| R-03 Pedro y Javier | cap-02 | 1 |
-| R-16 Javier y Rosa (y Pedro) | cap-02 | 1 |
-| R-06 Pedro y Olaciregui | Antes del beat (cap-02, el nombre en el teléfono) | — (empieza en cap-04) |
-| R-18 Malena y Olaciregui | Fuera de página | — |
-| R-10 Tomás y Olaciregui | cap-00, fuera de página | 3 |
-| Javier y Brandt, Tomás y Brandt, Tomás y Anselmo (sin ID) | cap-00 | 3 |
+| R-06 Pedro y Olaciregui | Empieza en página: el té, la oferta, «Negativo.», «Cuidate ese corazón.»; el jueves, la primera mentira con datos de más. Mentor, ya mentido | 0 |
+| R-03 Pedro y Javier | «Nicht ansehen»; «Eso es mío.»; el grito («¡Mirame cuando te hablo!») y la risa por el *carallo*. Un hijo que pregunta y no recibe | 0 |
+| R-16 Javier y Rosa (y Pedro) | Rosa anota en el *deck*, llama a las 22:40 con la frase, «A cualquier hora» | 0 |
+| R-02 Pedro y Malena | Ausencia: el mensaje leído sin respuesta; «lo de la nena» en boca de Olaciregui | 0 (beat por ausencia) |
+| R-18 Malena y Olaciregui | En página: «en 1992 había sido el padrino de Malena»; «Y salió lindo lo de la nena.» | 0 (beat por mención) |
+| R-05 Lucía y Kreimer, R-04 Lucía y Susana, R-11 Lucía y Gastón, R-07 Lucía y Raúl | cap-03 | 1 |
+| R-10 Tomás y Olaciregui | cap-00, fuera de página | 4 |
+| Javier y Brandt, Tomás y Brandt, Tomás y Anselmo (sin ID) | cap-00 | 4 |
 | R-01, R-08, R-09, R-12 a R-15, R-17, R-19 | No empezaron | — |
 
 ## Agencia
 
-Lucía empuja en tres de las cuatro escenas: le exige a Kreimer el error, corta y despacha la muestra, saca el plato y lo pelea, le pone a su madre un gasista con número, rechaza la llave, copia la lista de sesiones. En la escena 2 solo esquiva (reacción elegida). En la escena 4 descubre y guarda la prueba sin denunciar: decisión, no reacción. Sin alerta (cap-01 también fue de empuje).
+Pedro empuja en las cinco escenas: pone la astilla y el recibo delante de su padre, pide el legajo, rechaza la cuota, va a la casa de madrugada y sube la escalera, decide no llamar a nadie, vende, escribe al Centro, miente y arranca. La caída es lo único que le pasa; la escena termina en decisión. Sin alerta.
 
 ## Tema: hablar o callar
 
-- Lucía: calla el sobre a Kreimer para que la medición sea limpia; calla el lote a Gastón; calla la comisión cortando a su madre dos veces; habla una sola verdad, «Es la misma.», y le cuesta la cena y el silencio de Susana. No denuncia la sesión: la sesión queda a su nombre.
-- Kreimer: dice que sabía; calla para qué quiere que lo cierre ella.
-- Susana: habla por primera vez de las primeras noches; quiere hablar de la comisión y la callan; calla otra vez y da la llave en lugar de las palabras.
-- Gastón: pregunta una vez y elige no insistir.
+- Pedro: habla con su padre a los gritos y no obtiene nada; calla el «Motivo» en la Base y no pide por escrito (callar para no dejar su nombre al lado del de Zubiría); calla ante Olaciregui a qué fue a la biblioteca y le dice «Poco» de su padre; calla la caída a la policía y a la Base (protege a la casa); habla al escribano con una mentira, «Sí»; habla a una desconocida del Centro con una verdad en una línea; miente a Olaciregui. Costo: la casa, el corazón, el mentor.
+- Javier: no contesta; dice lo que no sabe que dice.
+- Rosa: anota y no interpreta: «Él dice cuando dice.»
+- Olaciregui: habla de todo menos del legajo; calla quién le dijo de la casa.
+- El hombre de la escalera: una disculpa y nada más.
 
 ## Última aparición
 
 | quién / qué | última aparición |
 |---|---|
-| Lucía | cap-03, escena 4 (sala del TOF-SIMS) |
-| Kreimer | cap-03, escena 1 (la puerta de la oficina de Lucía) |
-| Gastón | cap-03, escena 2 (el banco frente a su pabellón) |
-| Susana | cap-03, escena 3 (su cocina) |
-| Raúl | cap-03 (en la boca de Susana y en el plato) |
-| el estudiante (usuario «nlarrea») | cap-03 (en el registro y en la planilla; en la boca de Gastón, «el pibe de kelvin»); en persona, cap-01 |
-| el cronómetro de Raúl | cap-03 (bolsillo del pantalón de Lucía, contra el pendrive) |
-| el pendrive con la lista de sesiones | cap-03 (bolsillo del pantalón de Lucía) |
-| la lámina de S-114 (la cara, los cuatro pozos) | cap-03 (en su caja de plástico, en el segundo estante del desecador, cara arriba: «La lámina y lo que sobraba volvieron al desecador de la sala.»; el viernes la lleva al microscopio de la mesada de la ventana y la página no la devuelve) |
-| S-114-B | cap-03 (en la bolsa de las cinco, rumbo a Constituyentes, lunes 20) |
-| el resto del fragmento de S-114 | cap-03 (desecador de la sala) |
-| el sobre de Raúl, la carpeta gris | cap-03 (cajón de abajo del escritorio de Lucía, con llave) |
-| la llave del garaje | cap-03 (bolsillo derecho de la campera de Lucía, con broche; ella no lo sabe) |
-| los cuadernos de Raúl | cap-03 (dichos: el garaje de Susana, cajas de la mudanza de arriba, rotulados) |
-| la estufa de Susana | cap-03 (llama amarilla; el número del instalador en la factura de marzo) |
-| la nota de *La Sonda* | cap-03 (teléfono del colega; el grupo de las jubiladas) |
-| Pedro, Malena, Javier, Rosa, el recibo, la astilla, la lata | cap-02 |
-| H-41 | cap-01 (sale en el carrito); en cap-03 solo el apellido del lacre |
+| Pedro | cap-04, escena 5 (la Juan B. Justo, el viernes 1 antes del alba, rumbo al oeste) |
+| Javier | cap-04, escena 1 (el *deck* de Los Tilos); en el cuaderno, lunes 27, 22.35 |
+| Rosa | cap-04, escena 2 (por teléfono, el lunes 27) |
+| Olaciregui | cap-04 (por teléfono, jueves 30 a las diez); en persona, escena 3 |
+| Malena | cap-04 (ausencia: el mensaje leído); en persona, cap-02 |
+| el hombre de la escalera (Ibarra) | cap-04, escena 4 (sale por la puerta de atrás de la casa del Puerto) |
+| el suboficial de la biblioteca | cap-04, escena 2 |
+| la administradora de Los Tilos | cap-04 (jueves 30 a la tarde, sin escena) |
+| el cardiólogo | cap-04 (por teléfono, jueves 30) |
+| la astilla | cap-04 (en el pañuelo, nudo llano, bolsillo de la campera de Pedro, en el auto, rumbo al oeste) |
+| el recibo de San Antonio Este | cap-04 (con la astilla, en el bolsillo derecho de la campera) |
+| la lata, el atado, el manual | cap-04 (arriba del ropero de Javier en Los Tilos) |
+| la foto de Amparo | cap-04 (boca arriba sobre el atado, dentro de la lata) |
+| el cuaderno de Rosa | cap-04 (la foto de la hoja del 27/4, en el teléfono de Pedro) |
+| la casa del Puerto | cap-04 (escena 4; con boleto, llave en poder de Pedro hasta la escritura) |
+| la olla del caldo | cap-04 (boca abajo en la mesada de la casa del Puerto) |
+| las pastillas de Pedro | cap-04 (tres en el tubo, bolsillo de la camisa) |
+| la caja de alfajores de Olaciregui | cap-04 (empujada sobre el mantel; la página no dice si Pedro se la llevó) |
+| el *Nimitz* | cap-04 (en la boca de Olaciregui y en la tele de la escribanía) |
+| el submarino amarrado de la Base | cap-04, escena 2 |
+| Lucía, Kreimer, Susana, Gastón, S-114, el pendrive, el cronómetro, la llave del garaje | cap-03 (Lucía, solo en una foto de credencial en cap-04) |
+| H-41 | cap-01; el apellido, cap-03 |
 | Tomás, Zubiría (en persona), la caleta, la galería | cap-00 |
 
-Capítulos desde el último respiro: 0 (el mate con Gastón: el lago, «Nueve.», los resultados negativos).
+Capítulos desde el último respiro: 0 (el *carallo*, «Entonces no lo anoto.» y la risa de Javier).
 
 ## Apertura y cierre
 
-- **Apertura:** en diálogo: «—Medilo en otro laboratorio.»
-- **Cierre:** peligro, por hallazgo, en imagen de pantalla: «La sesión había durado una hora y veintiocho minutos.»
+- **Apertura:** en acción: Pedro desata el pañuelo sobre la tapa de la lata.
+- **Cierre:** decisión, en acto: «En la esquina de la Juan B. Justo esperó a que el semáforo, que titilaba en amarillo para nadie, le diera algo que obedecer; puso primera y dobló hacia el oeste.»
 
 ## AJUSTA (para las fichas futuras)
 
-- **A-1. ICP, no TIMS.** Kreimer: «Que Química analítica lo disuelva y lo pase por el ICP.»; «Si se lo pedís con cariño, una semana.» El informe de cap-05 (P-001: TIMS, «QA-2026-0417») es del texto archivado: cap-05 lo da por ICP-MS o dice en una línea que el laboratorio eligió otro método, y el número de informe no puede leerse como 17/4, anterior al envío del lunes 20.
-- **A-2. El pendrive va en el bolsillo del pantalón**, «contra el cronómetro». Las notas de cap-05 y cap-10 en P-002 (bolsillo de adentro de la campera, con las dos llaves) son archivadas: lo sacan del pantalón o muestran cuándo cambia de lugar.
-- **A-3. La llave del garaje está en el bolsillo derecho de la campera, con broche, y Lucía no lo sabe.** La página no muestra entrar la llave: Susana junta las migas del lado del tercer plato, y en la puerta le cierra el broche «con un golpecito seco». Cap-12 encaja si es la misma campera del jueves 23. Si la ficha de cap-12 necesita que el lector esté seguro, ahí se dice. La llave lleva «un cartoncito atado con hilo de bordar» que dice «Garaje», con «su letra de maestra»; no es «de latón» en página.
-- **A-4. La cena es un jueves y el rito no tiene día.** `personajes.md` (Susana, Manías: *Los viernes pone la mesa para tres*) choca: el arquitecto lo corrige («cuando Lucía va a cenar» o «cada noche»); cap-29 (pago de P-142) no se apoya en los viernes. Raúl murió hace «veintidós años» (2004) y el plato es desde entonces.
-- **A-5. El estudiante tiene usuario «nlarrea».** El lector puede deducir el apellido Larrea. Si cap-05 le da nombre, empieza por N y es Larrea, o se cambia el usuario acá. Gastón le dice «el pibe de kelvin»: conoce la anécdota de cap-01.
-- **A-6. Lucía ya oyó «Freire».** El viernes 17 al mediodía la llamó «Freire, de *La Sonda*». Cap-07 (Pedro Freire en el porche) y cap-14 deciden si Lucía une el apellido (P-147).
-- **A-7. La cita de Ruysbroeck tiene texto canónico de página**: «Un tal Ruysbroeck, en un tratado de 1702 sobre la fe de los testigos, dejó escrito que no hay declaración más limpia que la del que habla en una sala vacía. Nunca supe si lo decía como elogio.» `personajes.md` y la ficha tienen otra letra. Si vuelve (cap-05, cap-25, la nota del autor), se copia esta. Para la tabla de textos que se repiten de `hoja-de-estilo.md`.
-- **A-8. Cuatro pozos del mismo tamaño, sin zanja.** Tres de Lucía adentro del grano (dos del martes, uno del miércoles) y el cuarto a la derecha, «dos divisiones y media», «más hondo que los suyos» visto con el foco («una división más del tambor de la perilla fina, y otro poco»; el *cuarto de vuelta* de v6 es archivado), no medido. Cap-05 y cap-25 no dan una profundidad medida salvo que alguien pase el perfilómetro en página, y no cuentan zanja de galio ni cuadrados de 20 µm (P-104).
-- **A-9. El gasista viene «en mayo».** Lucía anota el número de un instalador matriculado de la calle Onelli en el margen de la factura de marzo. El pago de cap-12 («Vino el gasista. Está azul.») funciona si cap-12 es en mayo o después.
-- **A-10. El formato de la sesión es una fila**: «22/04/2026 · 03.12 · 04.40 · letchart · S114_perfil_04». Cap-05 y cap-25 citan la fila o la dicen en prosa; *Inicio, 03.12. Fin, 04.40.* es archivado. La hoja de estilo fija el formato de la lista (fecha con barras, horas con punto, separador «·»). Los archivos siguen la numeración de Lucía (perfil 03 es el de la noche del cronómetro).
-- **A-11. La carpeta gris salió del pabellón**: está en el cajón de abajo del escritorio de Lucía, con llave por primera vez en once años (P-146). Cap-05 (la gerencia abre el cajón), cap-10 (allanamiento) y el catálogo del 29 de mayo tienen que saberlo. Kreimer sabe la cifra desde el lunes 20 a las 08:30; el sobre, no.
-- **A-12. La broma de Gastón tiene otra letra**: «La Anomalía se muda al oeste, veinte kilómetros por año, como media Buenos Aires en enero.»; Lucía: «Media Buenos Aires en enero se va a la costa. Al este.» `personajes.md` (Gastón, Voz), `lugares.md` y P-034 tenían *se corre al oeste como los porteños en enero*; ya no está en ningún capítulo. Las cifras en página: «Veinticinco mil doscientos y pico» (corregido en v12; cabe en R8, Bariloche 2026, 25.220-25.280; *trescientos* es de v6, archivado), «a cinco mil del piso», «En el Chaco ya anda a dos mil». *Faltan noventa años* es archivado. Los «veinte kilómetros por año» coinciden con ESA 2020 (`investigacion/anomalia-atlantico-sur.md`; el cálculo propio da 18): si un capítulo posterior da la cifra exacta, usa una de las dos sin contradecir la de Gastón.
-- **A-13. La estación magnética va en el baúl del auto de Gastón** («desde marzo por si acaso»), con trípode y batería; `personajes.md` le da *un magnetómetro de mano en la guantera*. Las fichas que la usen (cap-05, cap-10) la sacan del baúl o muestran el otro aparato.
-- **A-14. P-112 ya no se paga en cap-03 con un corte de galio.** No hay «treinta micrones» en página: Lucía descarta en diálogo el litio, la resina, el haz, la orientación y el detector, y ve bajo la lupa que el grano (no la mancha) «bajaba hacia adentro, una hebra opaca de casi un milímetro y medio». Si cap-05 cita *las capas que bajaban parejas hasta treinta micrones de hondo* (texto archivado), necesita una medición en página que todavía no existe: o se mide en cap-05, o se cambia por la hebra de milímetro y medio.
-- **A-15. Raúl perdía la hora sobrio**: «Yo me levantaba a hacerle un té y él no sabía qué hora era. Me preguntaba qué hora era.» Es el costo del objeto dicho de lejos (R2) y coincide con la historia de Lucía en `personajes.md` (1997). Queda en P-013 como pista de visibilidad baja; cap-19 y cap-22 pueden apoyarse en esta frase.
+Los quince AJUSTA de `borradores/parte-1/cap-04-v3-continuidad.md`, con lo que resolvió `decisiones.md` (sección «cap-04 (rediseño)») y lo que el texto cerrado (v10) cambió:
 
-- **A-16. Cambios de v12 que las fichas tienen que conocer** (corrección sin juez sobre v6; `decisiones.md`, N-1 a N-5, N-7 y R13 de cap-03). Es el grano el que baja, no la mancha: hay «primera mitad del grano» en la lámina e iridio en S-114-B. La cocina de Susana no huele a gas. El viernes llueve «más espesa que el jueves» (el martes no llovió). Lucía dice «un lugar vacío» antes de «No está vacío. Le serví.». Corta con guantes de látex. Las fotos posteriores no se reescriben.
-- **A-17. Usuarios del registro en el glosario**: `letchart` (Lucía) y `nlarrea` (el estudiante), minúsculas, sin punto; también la fila del 15/04 («S114_perfil_03», de 20.18 a 23.04) y las dos del estudiante. La lista que Lucía ve el viernes empieza en su semana: no muestra las corridas del martes 14, y cap-05 no puede decir que las vio ahí.
-- **A-18. La hoja de las tres cifras se va con Kreimer.** Kreimer recoge el vaso y se va; la hoja que ella le dio no tiene destino en página: la última vez estaba en su mano. Si cap-05 o cap-25 la usan, parten de ahí.
+- **A-1. La lata está arriba del ropero de melamina de la pieza de Javier** (planta baja), desde el domingo 26, con la foto boca arriba sobre el atado; la tapa se cayó y la página no dice si volvió a ponerse. Resuelto: `lugares.md` §7.3 y §7.4 y la ficha de cap-24 ajustados; P-063 limpio.
+- **A-2. La «Solicitud de consulta»**: Pedro entra a la Base a las nueve; la hoja, sin número ni firma, va doblada a un cajón debajo del mostrador. Resuelto en la ficha de cap-18: la hoja sale del cajón, tilde "27/4 9.20". El bloque va a la tabla de textos que se repiten (pedido al corrector).
+- **A-3. El correo sale el jueves 30 a la noche por la casilla de contacto de la página del CAB**, cuatro líneas, sin asunto ni teléfono. Cap-05 (beat 8) ya lo recibe así; P-118 limpio.
+- **A-4. La mentira es del jueves 30 a las diez, por teléfono, y llama Olaciregui.** Sale el viernes 1 antes del alba; vuelve «el jueves 7». El cardiólogo sabe la verdad («El lunes estoy en Bariloche.»). Cap-07 (beat 5) pone la llamada del Tito el martes a la noche; P-121 limpio.
+- **A-5. Javier no vuelve a ver la astilla en mayo.** Pedro se la lleva el viernes 1. Pedro no está en Mar del Plata el domingo 3; cap-07 no lo pone en Los Tilos. P-008, P-041, P-056 y P-114 limpios. La causa de la agitación en página es «esa piedra».
+- **A-6. Pista nueva con fila: P-148**, «La gente lee Huemul y piensa en marcianos.», pagada con «Hice ruido.» en cap-14. «¿Y tu viejito? ¿Sigue hablando?» va como indicio en P-107.
+- **A-7. Resuelto en el capítulo:** «Olaciregui lo tuteaba desde que Pedro era guardiamarina, y en 1992 había sido el padrino de Malena.» P-084, cap-11, cap-20 y cap-30 ya pueden darlo por sabido.
+- **A-8. Siembras que el ledger le daba a cap-04 y que el texto nuevo no tiene**: el ruido con chasquidos (P-133, PF-13: siembra cap-11), las grafías de Rosa (P-043: siembra cap-11), «para su destrucción» leído (P-109: cap-04 sale de la lista). Corregido en cada fila y en la tabla de pistas falsas del ledger.
+- **A-9. La casa del Puerto y la cuota.** Boleto por sesenta y dos mil dólares, seña de seis mil doscientos, escritura y posesión a sesenta días (fines de junio): Pedro tiene la llave. La cláusula octava autoriza el cartel desde la firma (cap-11). La puerta de atrás quedó entornada (la página no muestra que Pedro la cierre); el ropero vacío, cerrado; la tapa del tablero, abierta. Las dos cuotas atrasadas de Los Tilos se pagaron el 30 (menos la parte de la tarjeta): no queda resto para el lunes 4 (P-081); lo que viene es la cuota de mayo.
+- **A-10. El corazón**: tres pastillas en el tubo; turno con el cardiólogo el lunes 4, al que no va. El cardiólogo sabe de la caída. Registrado en P-040 y P-134.
+- **A-11. «Astilla» en boca de Javier.** Pedro nunca dijo la palabra en voz alta. Resuelto en la ficha de cap-13 (beat 11): la pregunta de Zubiría a Montiel dice "astilla" y Pedro registra que la palabra era de Zubiría; ninguna ficha la paga como lectura de pensamiento.
+- **A-12. Olaciregui miente sobre los de la guerra** («los de la guerra eran retratos»): anotado en las Pistas de cap-18 y cap-30; ninguna página le hace decir que no conoció a nadie de la época de Zubiría.
+- **A-13. No hay llamada de Olaciregui el lunes.** La invitación al té está fuera de página. Lo que el lector une es el té del martes (sabe de la casa; no pregunta por la biblioteca).
+- **A-14. Rasgos fijados.** El hombre de la escalera: «unos sesenta años, el pelo gris cortado al ras y una cara ancha, de suboficial», guantes de cuero, manos «más oscuras que la cara». Lucía en la foto de credencial: «una mujer de pelo corto». Cap-09 y cap-10 usan estos rasgos; cap-05 la tiene con pelo corto. Fijados en `personajes.md`; el glosario todavía no los tiene.
+- **A-15. Textos que se repiten** (para la tabla de `hoja-de-estilo.md`, que no es de continuidad): «—*Nicht ansehen*.» con primera aparición en cap-04 (no cap-00); la entrada de Rosa con su segunda línea; el bloque de la «Solicitud de consulta»; el correo de cuatro líneas.
+- **A-16. Notas N-1 a N-8 del informe de v3: corregidas en el texto cerrado.** «frente a Mar del Plata»; «el ropero de su padre»; «el borde de la lata»; «arriba del ropero» (la pieza está en planta baja); «El abuelo se queda.»; «las bolsas de consorcio de la entrada» (las once bolsas de cap-02); «del setenta al noventa»; «cuatrocientos cincuenta kilómetros». Las pasadas mecánicas cambiaron además réplicas que ya estaban en esta foto: «—Lo que le dije, señor.» y «—Ese papel no tiene fecha. Usted sí. Setenta.».
+- **A-17. `sistema.md` §3**: corregido (Pedro levanta la astilla en cap-02).
 
 ## Para el próximo capítulo
 
-- Cap-04 (Pedro, Mar del Plata): cambio de punto de vista y de ciudad. Nadie de Mar del Plata sabe nada de cap-03. Pedro no sabe que Lucía existe; Malena llamó a «Freire, de *La Sonda*» al Centro el viernes 17 y le cortaron, y eso puede saberlo ella, no él.
-- Para Pedro sigue todo lo de la foto de cap-02: el recibo en el bolsillo de la camisa, la lata en el auto, la olla en la mesada, el compromiso de venta, la tasación del lunes 20, Malena enojada y con la fuente guardada.
-- No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-03.md`. Lo tibio sigue en dos en 2026; el reloj que marca otra hora ya está dos veces (la cocina de Amparo en cap-02, el reloj de pared que adelanta en cap-03): si cap-04 vuelve al reloj de la cocina, no como hallazgo nuevo.
-- Para cap-05 (Lucía): la semana de Constituyentes vence hacia el lunes 27; el pendrive en el pantalón; la carpeta gris en el cajón; la llave en la campera; «Avisale a la tele» y la compartida de los miércoles; Susana sin terminar lo de la comisión; el sábado 25, la helada.
+- Cap-05 (Lucía, Bariloche, lunes 27 a sábado 2): la filtración del jueves 30 desde el lado de Lucía, con el zócalo que Pedro vio a las once menos diez (la ficha la pone a las diez: la página de cap-04 no dice a qué hora empezó a pasar). El correo de «P. Freire, capitán de navío (R)» llega por la casilla de contacto del Centro el jueves 30 a la noche, reenviado: cuatro líneas, sin asunto, sin teléfono. Lucía es «una mujer de pelo corto».
+- Nadie de Bariloche sabe nada de cap-04. Para Lucía sigue todo lo de la foto de cap-03 (el pendrive en el pantalón, la carpeta gris con llave, la llave del garaje en la campera sin saberlo, S-114-B en Constituyentes).
+- Para Pedro (cap-07): sale el viernes 1 antes del alba con la astilla y el recibo en la campera, tres pastillas, la tarjeta en el límite, el cardiólogo en contra, Malena sin contestar (leyó «El abuelo se queda.»), la mentira de Bahía Blanca que vence el jueves 7. No vuelve a Los Tilos el domingo 3. Olaciregui ya es, en página, el padrino de Malena.
+- No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-04.md`. La cara iluminada desde abajo y los guantes son de cap-04: cap-09 y cap-10 los recuerdan, no los describen de nuevo con la misma imagen.

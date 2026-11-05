@@ -93,7 +93,7 @@ Ninguna (la playa de caps. 32 a 34 es la EG-5; acá solo se ve de lejos).
 - **P-062** (el bote de goma cortado a cuchillo en la caleta): el bote que faltaba del U-530 quedó en la caleta, según la declaración de un tripulante de 1945; el lector lo vio en cap-00.
 
 ## Pistas
-- **RV-10:** se revela (por amenaza, no por confesión; la confesión es de cap-36).
+- **RV-10:** se revela (por amenaza, no por confesión; la confesión es de cap-36). Si Olaciregui habla de Zubiría o de los de 1945, lo hace como quien los conoció: en cap-04 dijo «Cuando entré yo, Pedro, los de la guerra eran retratos.», y Pedro puede devolverle la frase (deriva de cap-04 v3, A-12).
 - **PF-10** (faltaban dieciséis; el bote de Mar del Sur): se desarma en la nota de Malena.
 - **PF-11** (Pedro se sacrifica): se sostiene en su punto más alto: 1984 es la deuda de Pedro, dicha por otro, con precio si va a la playa; la guardia en la ventana; el minuto que pierde mirando (vis. 3).
 - Sacrificio de Tomás (no es revelación): Tomás le pone la mano en el hombro cuando Pedro vuelve (no lo despierta: R4), y él mira la ladera sin prismáticos (vis. 1).
