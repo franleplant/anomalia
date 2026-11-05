@@ -2,15 +2,31 @@
 
 Generado por `herramientas/libro.py siembras`. Una siembra perdida es bloqueante: el escritor la restaura como corrección.
 
-- Promesas: 156 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 1 · sin texto todavía: 53
+- Promesas: 156 · siembras perdidas: 17 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 114
 
 ## Perdidas
 
-Ninguna.
+- P-003: «San Antonio Este, 7 de julio de 1945.» no está en cap-00
+- P-003: «Recibí del suboficial navegante del submarino alemán, cuyo número no consta, un » no está en cap-00
+- P-008: «Nicht ansehen» no está en cap-00
+- P-008: «apoyó encima la mano abierta, con los dedos separados» no está en cap-00
+- P-011: «Adentro había una astilla gris oscura, mate, del largo de un dedo» no está en cap-00
+- P-011: «Estaba tibia, en una cocina de doce grados» no está en cap-00
+- P-011: «Envolvió la astilla con las puntas del pañuelo, sin volver a tocarla» no está en cap-00
+- P-012: «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO» no está en cap-00
+- P-012: «A. Zubiría, C.C.» no está en cap-00
+- P-012: «Ese es mi Zubiría.» no está en cap-00
+- P-012: «Tenía siete u ocho años la vez que su padre, en esa casa, le sacó de las manos u» no está en cap-00
+- P-020: «Casas históricas. Inalco.» no está en epígrafe cap-01
+- P-020: «Ahí dicen que vivió Hitler, mire usted.» no está en epígrafe cap-01
+- P-047: «le giró la perilla de atrás hasta las seis y cinco, que era la hora que tenía en» no está en cap-00
+- P-047: «Atrasaban más que el año pasado.» no está en cap-00
+- P-063: «con el lomo de un manual asomando entre las hojas» no está en cap-00
+- P-063: «la acomodó adentro de la lata, de cara hacia arriba, sobre el atado de papeles» no está en cap-00
 
 ## Sin ancla
 
-P-152
+Ninguna.
 
 ## Densidad
 
@@ -18,9 +34,9 @@ P-152
 |---|---|---|
 | cap-00 | 24 | 1 |
 | cap-01 | 18 | 1 |
-| cap-02 | 23 | 0 |
+| cap-02 | 27 | 1 |
 | cap-03 | 18 | 5 |
-| cap-04 | 15 | 1 |
+| cap-04 | 10 | 0 |
 | cap-05 | 10 | 5 |
 | cap-06 | 9 | 0 |
 | cap-07 | 7 | 4 |
@@ -104,7 +120,7 @@ P-152
 - P-059: de cap-05 a cap-26 (21 capítulos sin tocarla)
 - P-061: de cap-02 a cap-18 (16 capítulos sin tocarla)
 - P-062: de cap-00 a cap-30 (30 capítulos sin tocarla)
-- P-063: de cap-04 a cap-24 (20 capítulos sin tocarla)
+- P-063: de cap-02 a cap-24 (22 capítulos sin tocarla)
 - P-064: de cap-00 a cap-24 (24 capítulos sin tocarla)
 - P-065: de cap-00 a cap-16 (16 capítulos sin tocarla)
 - P-075: de cap-01 a cap-15 (14 capítulos sin tocarla)
@@ -153,4 +169,4 @@ P-152
 - P-144: de cap-11 a cap-36 (25 capítulos sin tocarla)
 - P-149: de cap-05 a cap-25 (20 capítulos sin tocarla)
 - P-151: de cap-03 a cap-20 (17 capítulos sin tocarla)
-- P-152: de cap-04 a cap-18 (14 capítulos sin tocarla)
+- P-152: de cap-02 a cap-18 (16 capítulos sin tocarla)
