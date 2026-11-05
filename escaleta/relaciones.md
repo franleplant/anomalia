@@ -349,7 +349,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 |---|---|---|
 | 03 | El mate; "media Buenos Aires en enero"; la semana de enero; "Avisale a la tele". Ella no le cuenta. | amigos con un secreto |
 | 05 | Ella lo acusa delante del grupo con un hecho verdadero y con su chiste; «Sos igual que los que lo hundieron a tu viejo.»; esa noche ella sabe que fue Kreimer y lo calla. | rotos |
-| 10 | Las servilletas; «¿Vas a decir que no fui yo?»; ella calla; se ofende en serio y se va. | ofendido |
+| 10 | Las servilletas; «¿Vas a decir que no fui yo?»; ella calla; él se va callado (la ofensa en serio fue la de cap-05). | ofendido |
 | 15 | Ella se esconde en el ahumadero; él no habla de mayo; "vos, que en enero saliste corriendo del lago". | reconciliados a medias |
 | 22 | El mensaje de la estación: una caída a la hora en que ella tocó, y Hermanus también; "puede ser la tormenta". | socios |
 | 25 | (De fondo.) "Le eché la culpa a Gastón", dicho en la cámara de frío con él del otro lado de la puerta; él la ve salir. | — |

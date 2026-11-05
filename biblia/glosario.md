@@ -97,7 +97,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | bolas de fraile | bolas de fraile | facturas | cap-01 | minúscula |
 | legajo | el legajo | | — | |
 | la figura 3 | la figura 3 | figura del borrador de Lucía que se filtra | — | «figura» en minúscula y cifra |
-| la faja | la faja | precinto de papel engomado | — | minúscula |
+| la faja | la faja | precinto de papel engomado | cap-05 | minúscula; la de S-114: «faja N.º 0031», firmada por el de la gerencia cruzando el borde |
 | la compartida | la compartida; la computadora compartida | la de la sala del TOF-SIMS | cap-01 | |
 | planilla de reservas | la planilla de reservas | de la sala del TOF-SIMS | cap-01 | |
 | desecador | el desecador | el de la sala del TOF-SIMS | cap-03 | «la sílica del fondo estaba azul» |
@@ -163,13 +163,13 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Garaje | «Garaje» | lo que dice el cartoncito de la llave del garaje de Susana | cap-03 | texto que se repite idéntico; «un cartoncito atado con hilo de bordar», con «su letra de maestra»; la llave no es «de latón» en página |
 | el concurso | el concurso | al que Lucía se presentó; jurado en junio | cap-01 | |
 | Constituyentes | Constituyentes | Centro Atómico Constituyentes (CNEA) | cap-03 | en cap-03 solo «Constituyentes»; el laboratorio es «Química analítica» |
-| TIMS | TIMS | | — | sigla sin puntos |
-| ICP-MS | ICP-MS | | — | con guion; en cap-03, Kreimer dice «el ICP» (sin -MS) |
+| TIMS | TIMS | | cap-05 | sigla sin puntos; en el informe, «por TIMS en modo negativo» |
+| ICP-MS | ICP-MS | | cap-05 | con guion; en cap-03, Kreimer dice «el ICP» (sin -MS) |
 | Oklo | Oklo | | — | en cap-03 Kreimer cuenta el caso sin nombrarlo («En mayo del 72 […] en una planta francesa»): el nombre no está todavía en página |
 | magnetómetro | el magnetómetro | | — | |
 | pronóstico geomagnético | el pronóstico geomagnético | | — | |
 | la Anomalía | la Anomalía | la Anomalía Magnética del Atlántico Sur | cap-03 | mayúscula; en cap-03, «La Anomalía se muda al oeste» (Gastón) y «Bariloche estaba adentro de la Anomalía» |
-| Hermanus | Hermanus | estación geomagnética de Sudáfrica | — | |
+| Hermanus | Hermanus | estación geomagnética de Sudáfrica | cap-05 | en boca de Gastón: «bajar datos de Hermanus» |
 | Ernesto Olaciregui | Olaciregui (Ernesto) | jefe de la Custodia; mentor de Pedro y padrino de Malena | cap-02 | «Pedrito» |
 | carallo | *carallo* | palabrota gallega | — | en cursiva |
 | Meu fillo | *Meu fillo* | «mi hijo» en gallego; Javier a Pedro | cap-02 | en cursiva |
@@ -190,17 +190,17 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | *Nimitz* | el *Nimitz* | el portaaviones frente a Mar del Plata | — | en cursiva |
 | Prensa del Centro | «De Prensa del Centro» | lo que Malena dice que es su fuente | cap-02 | |
 | Ibarra | Ibarra | custodio, el de los guantes | — | sin nombre en página en la escalera: «Disculpe, capitán.» |
-| Facundo | Facundo (Tello) | dueño del ahumadero de Colonia Suiza | — | |
-| ahumadero de Colonia Suiza | el ahumadero (de Facundo) | | — | |
+| Facundo | Facundo (Tello) | dueño del ahumadero de Colonia Suiza; marido de Gastón | cap-05 | en cap-05 solo «Facundo», sin apellido; tiene una hermana en Córdoba, sin nombre |
+| ahumadero de Colonia Suiza | el ahumadero (de Facundo) | | cap-05 | en cap-05 solo «el ahumadero» |
 | Colonia Suiza | Colonia Suiza | | — | |
-| Dina Huapi | Dina Huapi | la casa de Kreimer | — | |
-| revisión interna | la revisión (interna) | la de la CNEA | — | |
-| LA FÍSICA DE LOS MARCIANOS | «LA FÍSICA DE LOS MARCIANOS» | el zócalo de la tele | — | en mayúsculas, texto que se repite idéntico |
+| Dina Huapi | Dina Huapi | la casa de Kreimer | cap-05 | |
+| revisión interna | la revisión (interna) | la de la CNEA | cap-05 | «una revisión interna»; «la revisión tenía veinte días» |
+| LA FÍSICA DE LOS MARCIANOS | «LA FÍSICA DE LOS MARCIANOS» | el zócalo de la tele | cap-05 | en mayúsculas, texto que se repite idéntico |
 | la hija del borracho del 97 | «¿Etchart? ¿La hija del borracho del 97?» | el comentario anónimo | — | texto que se repite idéntico; «97» en cifras |
 | Ismael Cejas | Ismael (Cejas) | fundador de la Comunidad del Umbral | — | |
 | la nave | «la nave» | lo que el Umbral llama a lo de Huemul | — | minúscula |
-| Capilla del Monte | Capilla del Monte | | — | |
-| Jacobacci | Jacobacci | | — | |
+| Capilla del Monte | Capilla del Monte | | — | en cap-05 solo «Capilla», en boca de Facundo |
+| Jacobacci | Jacobacci | | cap-05 | «entre Jacobacci y Maquinchao», en un correo |
 | don Tomás | don Tomás | cómo lo llaman en el pueblo | — | «don» en minúscula |
 | la Chola | la Chola | la gata vieja de Tomás | — | con artículo y mayúscula |
 | El Cruce | El Cruce | el centro comercial de Villa La Angostura sobre la ruta | — | «El» en mayúscula |
@@ -274,3 +274,18 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la calle Onelli | la calle Onelli | Bariloche; la del instalador matriculado | cap-03 | |
 | la comisión | la comisión | la que llamó a Raúl (2003) | cap-03 | minúscula; en cap-03 solo en boca de Susana, sin decir cuál |
 | el tercer plato | el tercer plato | el de Raúl en la mesa de Susana, de la vajilla de casamiento de guarda azul | cap-03 | |
+| QA-2026-112 | «Informe de análisis N.º QA-2026-112. Hoja 1 de 2.» | el informe de Química analítica sobre S-114-B | cap-05 | texto que se repite idéntico; «N.º» con punto volado |
+| tubo de Carius | tubo de Carius | | cap-05 | «Carius» con mayúscula; «agua regia» en minúscula |
+| agua regia | agua regia | | cap-05 | minúscula |
+| acta de resguardo | el acta (de resguardo) | la de la faja N.º 0031, 30 de abril de 2026, 11.40 | cap-05 | texto que se repite idéntico; no tiene renglón de observaciones |
+| el de la gerencia | el de la gerencia | hombre joven de camisa planchada que precinta S-114 | cap-05 | sin nombre |
+| el jefe del grupo | el jefe del grupo | el de Lucía en el Centro | cap-05 | sin nombre; minúscula |
+| Compras | Compras | sector del Centro | cap-05 | mayúscula; «el de Compras», sin nombre |
+| la sala de las ventanas | la sala de las ventanas | donde se reúne el grupo | cap-05 | minúscula |
+| el termómetro infrarrojo | el termómetro infrarrojo | el de Lucía, comprado el lunes 27/4 en la ferretería de la Onelli para la estufa de Susana | cap-05 | queda en Melipal; cap-07 lo trae a la sala |
+| Wendelin Hollerung | Wendelin Hollerung | *Privatdozent* de Gotinga en 1911, en la anécdota de Kreimer | cap-05 | INVENCIÓN (apócrifa a propósito; la nota del autor lo declara: `decisiones.md`, A-13 de cap-05) |
+| *Die Wetterfahne* | *Die Wetterfahne* | semanario satírico de Hannover en la anécdota de Kreimer, «cuarenta y un números» | cap-05 | INVENCIÓN; en cursiva |
+| *Privatdozent* | *Privatdozent* | | cap-05 | en cursiva |
+| Gotinga | Gotinga | | cap-05 | en castellano (no *Göttingen*); también Hannover, Berlín, Stettin |
+| *Annalen der Physik* | las *Annalen der Physik* | en la biblioteca de Kreimer, «encuadernadas […] hasta 1933» | cap-05 | en cursiva, femenino plural |
+| «15.20 Gastón» | «15.20 Gastón» | lo que Lucía anota en el margen del cuaderno | cap-05 | texto que se repite idéntico; hora con punto |
