@@ -2,11 +2,24 @@
 
 Generado por `herramientas/libro.py siembras`. Una siembra perdida es bloqueante: el escritor la restaura como corrección.
 
-- Promesas: 163 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 52
+- Promesas: 163 · siembras perdidas: 14 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 121
 
 ## Perdidas
 
-Ninguna.
+- P-003: «un (1) cuaderno de navegación en idioma alemán, para su destrucción» no está en cap-00
+- P-003: «Alguien que no era su padre había tenido que aclarar debajo quién era su padre.» no está en cap-00
+- P-008: «Nicht ansehen» no está en cap-00
+- P-008: «como quien aguanta una puerta del otro lado» no está en cap-00
+- P-011: «Era una astilla del largo de un dedo, gris oscura, mate» no está en cap-00
+- P-011: «Estaba tibia, en una cocina donde se le veía el aliento» no está en cap-00
+- P-012: «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO» no está en cap-00
+- P-012: «Ese es mi Zubiría.» no está en cap-00
+- P-020: «Busco casas históricas. Inalco.» no está en epígrafe cap-01
+- P-020: «¿La de Hitler? Por tierra no llega, señor, es por el lago.» no está en epígrafe cap-01
+- P-047: «Estaba once minutos atrás. Nunca tanto.» no está en cap-00
+- P-047: «le corrió las agujas hacia atrás con la uña, hasta donde le decía el cuerpo, sin» no está en cap-00
+- P-063: «el lomo de un manual» no está en cap-00
+- P-063: «sobre el atado que nadie había desatado» no está en cap-00
 
 ## Sin ancla
 

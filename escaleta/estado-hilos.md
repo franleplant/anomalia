@@ -29,7 +29,7 @@ Foto del estado del libro **después del prólogo** (cap-00, «Testigos»), sobr
 |---|---|---|---|
 | La Custodia | 1945: Zubiría pone a los centinelas de espaldas, recibe el paquete sin abrirlo, hace firmar a Javier, ordena calzar el cajón, le habla al oído a Montiel, «Usted no vio nada, marinero.». 1952: el de civil y tres hombres matan a Vogel, dejan a Brandt vivo, cierran la boca, citan a Anselmo y al chico. El lector no conoce ninguna organización | Coincide con HS-07, HS-09, HS-12. Fuera de página ya pasaron 1953 (la muerte de Anselmo, el primer visitante de mayo) y todo hasta abril de 2026; en cap-01 H-41 sale del Centro | — |
 | Wade Meridian | Nada | Memo de Pfister (1951); revisión interna en 2026; entra en cap-06 | — |
-| Comunidad del Umbral | Nada | Existe desde 1991; entra en cap-05 | — |
+| Comunidad del Umbral | Nada | Existe desde 1991; entra en cap-08 (el video de Ismael que muestra Facundo; tercera reescritura del 2026-11-05: antes, cap-05) | — |
 | Iriarte y la televisión | Nada | Parte Dos | — |
 | Instituciones | El Gobierno anuncia por radio las «reacciones termonucleares» (24/3/1951); la Armada recibe en secreto | — | — |
 
@@ -148,6 +148,7 @@ Capítulos desde el último respiro: 0 (el cigarrillo de Brandt; la cuenta de lo
 - **A-8. Fecha de 1952 sin día en página**: «En noviembre de 1952». El sábado 15 queda en la cronología, de diseño. Tomás tiene «dieciséis años».
 - **A-9. H-12 no abre en cap-00** (la ausencia de Javier salió con el rediseño). `escaleta/hilos.md` lo da en cap-00. Las notas viejas del ledger que daban progreso de cap-00 en P-005, P-007, P-009, P-010, P-028 y P-043 se corrigieron en este cierre.
 - **A-10. La escena 1 no nombra San Antonio Este, el golfo San Matías ni el U-530**: «la caleta», «el golfo», «el submarino». Los nombres le llegan al lector después.
+- **A-11. Tercera reescritura de la Parte Uno (2026-11-05).** Revisada esta foto contra «Pedro sano»: no menciona el corazón de Pedro ni ningún costo de su cuerpo (Pedro no aparece en cap-00). Lo que cambia para las fichas que siguen: el Umbral entra en cap-08, no en cap-05; las anclas del ledger de cap-01 a cap-07 se quitaron (el texto se archivó en `.thrash/parte-uno-v3/`) y las de cap-00 siguen todas en página; P-003, P-008, P-011, P-012 y P-063 conservan solo sus anclas de cap-00 hasta que cap-01 y cap-02 cierren.
 
 ## Para el próximo capítulo
 

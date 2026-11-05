@@ -2,6 +2,8 @@
 
 Registro que solo crece: una fila por cada dato importante que un personaje aprende. Lo escribe solo `continuidad`, en su modo cierre.
 
+- **2026-11-05, tercera reescritura de la Parte Uno:** el texto cerrado de cap-01 a cap-07 se archivó en `.thrash/parte-uno-v3/`. Sus filas no se borran: pasan a la tabla «Archivado» del final, que `libro.py sabe` no lee (lee solo la primera tabla). Lo que las fichas nuevas prevén está en la tabla «Previsto», también fuera de la lectura de la herramienta. La primera tabla tiene solo cap-00 hasta que cierre cap-01.
+
 - La columna **lo aprende en** lleva exactamente un ID de capítulo (`cap-07`, `cap-17b`): nunca "Prólogo", un rango ni una nota. Lo que el personaje ya sospechaba antes va en la columna **cómo**.
 - Nadie lee este archivo entero para saber qué sabe un personaje en un punto del libro: `python3 herramientas/libro.py sabe ID [personaje]` filtra por esa columna, en el orden de `escaleta/orden.md`, y devuelve lo que sabe **antes** del capítulo ID. `libro.py contexto ID` ya incluye esa salida.
 
@@ -24,6 +26,33 @@ Registro que solo crece: una fila por cada dato importante que un personaje apre
 | Tomás Yáñez | Le falta un pedazo de la noche: tropezó contra el cajón y despertó al alba en la playa, con la boca cerrada | cap-00 | el reloj del padre marca las cinco y media; no se acuerda de ningún estruendo |
 | Tomás Yáñez | El de civil los cita a él y al padre el lunes en el muelle de la isla | cap-00 | lo oye dicho al padre, sin que lo miren |
 | Anselmo Yáñez | El cajón de Huemul quedó enterrado en la galería frente a su casa y la boca se cerró | cap-00 | estuvo arriba, en el malacate; al alba tiene las manos negras de tierra y una raspadura (qué más sabe, fuera de página) |
+
+## Previsto por las fichas de la tercera reescritura de la Parte Uno (todavía no ocurrió)
+
+Tercera reescritura del 2026-11-05 (`decisiones.md`; `informes/respuesta-notas-fran-2026-11-05.md` §5.2). Nada de esta tabla está en página: cap-01 a cap-08 no tienen texto cerrado. `libro.py sabe` lee solo la primera tabla de este archivo, así que estas filas no cuentan como saber. Al cerrar cada capítulo, continuidad pasa a la primera tabla las que el texto cumpla, con lo que el texto diga, y tacha aquí las que el texto cambie.
+
+| personaje | dato | lo aprendería en | cómo (según la ficha) |
+|---|---|---|---|
+| Pedro Freire | El hombre de la escalera entró con llave: la cerradura de la puerta del patio estaba sana (P-159) | cap-02 | al volver de perseguirlo, en la madrugada del lunes 20/4; arriba, el ropero vacío |
+| Pedro Freire | Tenían llave de la casa del Puerto él, Malena (de los veranos) y su padre, cuya llave guarda la administración de Los Tilos con los papeles de los residentes | cap-04 | cambia el cilindro el lunes 20/4 al amanecer y cuenta las tres llaves viejas; no termina la cuenta |
+| Pedro Freire | El hombre de la escalera es de Informaciones | cap-04 | Basualdo, en el café de los suboficiales frente al puerto, el lunes 20/4: «Ese no toma café con nosotros, capitán. Esos son de Informaciones.» (P-160) |
+| la Custodia (Olaciregui, Valeria Medina) | Pedro preguntó en el café del puerto por personal de Informaciones; Valeria sigue su teléfono desde ese día | cap-04 | fuera de página, el lunes 20/4 (la ficha «Freire, P. — pregunta en el café del puerto por personal de Informaciones. 20/4. Comunicado.», que Pedro ve en cap-18); antes, desde el martes 28 |
+| Lucía Etchart | Un suboficial de guantes entró de noche a la casa de Pedro, buscó en el ropero y le dijo «Disculpe, capitán.» | cap-05 | Pedro se lo cuenta en las condiciones de la cocina, la noche del porche, jueves 23/4 (antes, el lunes 11 de mayo) |
+| Pedro Freire | La caja de plomo H-41 tenía el sello de Zubiría | cap-05 | Lucía se lo dice en las condiciones de la cocina, jueves 23/4 a la noche (antes, en cap-07) |
+| Lucía Etchart | Un portal pegó a Hitler con su cifra: «¿La caja de Hitler en el Nahuel Huapi?», con la Casa Inalco (PF-01, P-020) | cap-05 | lo ve en la filtración del jueves 30/4 |
+| Osvaldo Kreimer | (no lo sabe) La sesión de las 03:12 con el usuario de Lucía: ella no se la cuenta | cap-05 | Lucía la calla en Dina Huapi, jueves 30/4, junto con la pregunta de quién la protege (antes se la contaba el miércoles 29 en el pasillo) |
+| Osvaldo Kreimer | Que existe Pedro, el hombre que está con Lucía | cap-07 | el lunes 4/5 a la mañana, cuando descubren la faja rota; lo ve; «Dejámelo a mí.» (cómo se entera exactamente, lo fija el texto) |
+| Ibarra (el hombre de la escalera) | Pedro está con Lucía en el Centro | cap-07 | desde la cabina del camión de la Armada que se va vacío, en la barrera, el lunes 4/5; mira la campera de Pedro, el bolsillo de la astilla (P-162) |
+| Lucía Etchart | El hombre de la escalera de Pedro iba en el camión de la Armada que vino por el lote | cap-08 | Pedro se lo dice en la cocina el miércoles 6/5; ella lo había visto y no lo había mirado |
+| Lucía Etchart | El video de Ismael con la piedra de Huemul y «LA CIENCIA POR FIN NOS DA LA RACIÓN» | cap-08 | Facundo se lo muestra el martes 5/5 (antes, el sábado 2, cap-05) |
+| Osvaldo Kreimer | (no lo sabe) Adónde se fue Lucía | cap-08 | ella no se lo dice, desde el jueves 7/5 |
+
+## Archivado: texto de cap-01 a cap-07 de la segunda reescritura (`.thrash/parte-uno-v3/`)
+
+Estas filas describen el texto archivado el 2026-11-05 y no son saber de nadie hasta que el capítulo reescrito lo repita (`libro.py sabe` no lee esta tabla). Fechas y hechos que ya no valen: la biblioteca de la Base y la «Solicitud de consulta» (P-117, retirada), el correo de Pedro (P-118, retirada), el cardiólogo y el corazón de Pedro (Pedro sano), la parábola del maestro, «Tu usuario no te lo toca nadie», el té del martes 28 (ahora lunes 20), la mentira del jueves 30 (ahora martes 21), el porche del sábado 2 (ahora jueves 23), «29/4, 22.35» (ahora «20/4, 22.35»), la entrega del lunes 11 (ahora lunes 4) y la medición del jueves 7 (ahora domingo 3).
+
+| personaje | dato | lo aprende en | cómo |
+|---|---|---|---|
 | Lucía Etchart | Hay en el lote una caja de plomo, H-41, con el lacre «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO», que da fondo normal en las seis caras y frotis limpio | cap-01 | la fotografió y la midió con un contador calibrado; no sabe qué es S.I.N. ni quién es Zubiría («un capitán de corbeta») |
 | Lucía Etchart | H-41 salió del pabellón sin abrir por una orden de retiro con el sello de la gerencia («material de la Armada; no es catálogo; disposición final»), con Kreimer como custodia; ella firmó al lado y sus mediciones no constan | cap-01 | estuvo; buscó la casilla de las mediciones y no la hay; no sabe quién firmó por la gerencia |
 | Lucía Etchart | El directorio quiere el lote catalogado y en disposición final antes del 29 de mayo, y la gerencia lo quiere cerrado antes del jurado del concurso; uno de Buenos Aires en el jurado se acuerda de su doctorado | cap-01 | se lo dice Kreimer («Cerrás esto limpio y el concurso es tuyo.») |

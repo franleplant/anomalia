@@ -6,6 +6,8 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 
 > **Limpieza del 2026-11-05.** El texto cerrado de cap-01 a cap-07 se archivó en `.thrash/parte-uno-v2/` y la Parte Uno se reescribe desde las fichas de la entrada «Reescritura de las fichas de la Parte Uno desde la evaluación» de `decisiones.md`. Lo de cap-00 se conserva. La primera aparición de cap-01 a cap-07 vuelve a «—», se quitaron las notas que describían ese texto y los términos que solo existían por él (Marchetti, Recepción, «Separadas en 1997», «S.I.N.: ?», «Depósito transitorio», la posición «bandeja B, posición 14», «Piedra. Laboratorio 2. Ver inventario», el perfilómetro, Campo del Cielo, Aldosivi, la cama turca, «compártelo conmigo», *Meu fillo*, *Ndeee*, «Valor esperado: s/d.», la bolsa de las cinco, cristalografía, la de Arteaga, QA-2026-112, Compras, la sala de las ventanas, *Die Wetterfahne*, *Privatdozent*, Gotinga, las *Annalen der Physik*, Jacobacci, la sesión del 7/5, «Para la marciana», la inmobiliaria de la Independencia, la guardia de alba, la escollera Sur, la playa de los pescadores, la carpeta de los papeles de su padre, el saldo impago de la carta de Los Tilos). Lo que queda viene de la biblia, de las fichas o de cap-00.
 
+> **Tercera reescritura, 2026-11-05** (`decisiones.md`, «Pedro sano», «La cerradura sana se queda», «Tercera reescritura de las fichas de la Parte Uno», «Fuera la biblioteca y el correo», «Nombres: Basualdo»; `informes/respuesta-notas-fran-2026-11-05.md` §5.4). El texto cerrado de cap-01 a cap-07 se archivó en `.thrash/parte-uno-v3/`. Solo cap-00 está cerrado: **toda «primera aparición» de cap-01 a cap-07 de esta tabla es la prevista por la ficha nueva, no un hecho de página**, y las notas que dicen «en cap-0N» o citan cómo aparece un término describen el texto archivado; continuidad las confirma o corrige al cerrar cada capítulo. La grafía canónica vale. Salen: los *stents* y el cardiólogo (Pedro sano: sin cardiopatía, sin angina ni nitroglicerina), la «Solicitud de consulta» de la biblioteca de la Base (P-117, retirada), Brüninghaus y Leiden (la parábola del maestro sale de cap-03), Hollerung (la anécdota sale de cap-05), y los términos que solo existían por el texto archivado de cap-03 (el de Metalurgia, Pilcaniyeu, la de Allende, la señorita Lombardi, El Bolsón, Esquel, Viedma, el taco). Entran Basualdo, el café de los suboficiales y la escollera.
+
 | término | grafía canónica | qué es | primera aparición | notas (variantes prohibidas, tratamiento, cursiva) |
 |---|---|---|---|---|
 | Javier Freire | Javier Freire | marinero voluntario de la Armada en 1945; padre de Pedro; n. 2/3/1927 | cap-00 | aclaración del recibo: «Mro. Javier Freire» (abreviatura de marinero); en cap-00, «Javier Freire, marinero voluntario, dieciocho años cumplidos en marzo»; «Freire» en boca de Zubiría |
@@ -59,7 +61,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la Marina / la Armada | la Marina, la Armada |  | cap-00 |  |
 | la gerencia | la gerencia | la del Centro | cap-01 | minúscula (`hoja-de-estilo.md`); las fichas escriben «Gerencia»: manda la hoja |
 | el pabellón viejo | el pabellón viejo | donde está el lote Huemul | cap-01 | minúscula |
-| el gendarme | el gendarme | el de la guardia del Centro (Gendarmería custodia los centros de la CNEA) | cap-01 | sin nombre; la garita; nunca «vigilador» ni «guardia privada». Desde la reescritura del 2026-11-05 el gendarme de la barrera que anota a Pedro el jueves 7 es el que hace la ronda (ficha de cap-07, beats 6 y 11) |
+| el gendarme | el gendarme | el de la guardia del Centro (Gendarmería custodia los centros de la CNEA) | cap-01 | sin nombre; la garita; nunca «vigilador» ni «guardia privada». Desde la reescritura del 2026-11-05 el gendarme de la barrera que anota a Pedro el domingo 3 de mayo es el que hace la ronda y entra a la sala (ficha de cap-07, beats 4, 5 y 10; tercera reescritura, antes jueves 7) |
 | inventario de 1953 | el inventario de 1953 | «Inventario de remanentes», escrito a máquina por un escribiente de la Dirección Nacional de la Energía Atómica | cap-01 | asientos con número y cantidades en letra y cifra: «Una (1)»; tres asientos en página, 87 a 89 |
 | Dirección Nacional de la Energía Atómica | Dirección Nacional de la Energía Atómica | | cap-01 | mayúsculas iniciales |
 | tibia al tacto | «Una (1) piedra de procedencia mendocina según el rótulo y patagónica según el sentido común, tibia al tacto, circunstancia que el suscripto atribuye a la estufa.» | asiento 88 del inventario de 1953 | cap-01 | texto que se repite idéntico (ficha de cap-01, beat 3) |
@@ -81,8 +83,8 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | proyecto Huemul | proyecto Huemul | | — | «proyecto» en minúscula |
 | H-41 | H-41 | la caja de plomo del sello de Zubiría | cap-01 | con guion |
 | S.I.N. C.C. A. Zubiría | «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO» | sello lacrado de H-41 | cap-01 | texto que se repite idéntico; siglas con puntos por ser texto de época |
-| disposición final | disposición final | el destino final del lote que fija la gerencia; en 1997, el estarcido de las tres cajas que nunca se dispusieron; en 2026 resulta ser la **entrega del lote a la Armada** el lunes 11 de mayo (cap-05), que no se hace (cap-10: depósito judicial) | cap-01 | en minúscula y sin comillas en la narración; desde cap-05, «la entrega» o «la entrega a la Armada» (ALTA-6 de `informes/respuesta-estructura-parte-1.md`); nunca «destrucción» |
-| H-9 | H-9 | hasta 1997, la piedra del asiento 88 del inventario de 1953 («tibia al tacto»), con una astilla negra del choque incrustada en el borde; desde 1997, cuando Raúl parte la piedra y la astilla se le suelta en los dedos, la astilla sola, en una caja de plomo con el rótulo «H-9 — 1997» (cap-18, cap-36); lo que quedó de la piedra es S-114 (`decisiones.md`, G-1 de P-145, 2026-11-05; P-098, P-145, P-156) | cap-01 | con guion; en página: el asiento 88 y el rótulo del sobre (cap-01), la línea de Lucía «En el cincuenta y tres esta piedra se llamaba H-9 y estaba tibia. Ahora no.» (cap-08) |
+| disposición final | disposición final | el destino final del lote que fija la gerencia; en 1997, el estarcido de las tres cajas que nunca se dispusieron; en 2026 resulta ser la **entrega del lote a la Armada** el lunes 4 de mayo (cap-05; antes, el lunes 11), que la faja rota frena esa misma mañana (cap-07: el camión se va vacío) y cap-10 cierra con el depósito judicial | cap-01 | en minúscula y sin comillas en la narración; desde cap-05, «la entrega» o «la entrega a la Armada» (ALTA-6 de `informes/respuesta-estructura-parte-1.md`); nunca «destrucción» |
+| H-9 | H-9 | hasta 1997, la piedra del asiento 88 del inventario de 1953 («tibia al tacto»), con una astilla negra del choque incrustada en el borde; desde 1997, cuando Raúl parte la piedra y la astilla se le suelta en los dedos, la astilla sola, en una caja de plomo con el rótulo «H-9 — 1997» (cap-18, cap-36); lo que quedó de la piedra es S-114 (`decisiones.md`, G-1 de P-145, 2026-11-05; P-098, P-145, P-156) | cap-01 | con guion; en página: el asiento 88 y el rótulo del sobre (cap-01), la línea de Lucía «En el cincuenta y tres esta piedra se llamaba H-9 y estaba tibia. Ahora no.» (cap-07 desde la tercera reescritura; antes cap-08) |
 | S-114 | S-114 | roca clara de once milímetros por siete, con una inclusión gris oscura cerca de un borde y un grano opaco de unos diez micrones; lo que quedó de la piedra H-9 después de que Raúl la partió en 1997 (el grano, en el borde de la fractura; ya sin la astilla, por eso no está tibia) | cap-01 | con guion; su sobre lleva también «H-9» (cap-01) |
 | S-114-B | S-114-B | el tercio de abajo del grano de S-114, en un bloque de alrededor de un milímetro, enviado a Constituyentes | cap-03 | con dos guiones (`sistema.md`) |
 | TOF-SIMS | TOF-SIMS | espectrómetro del grupo | cap-01 | con guion; desde Pedro, «la sala» y «el equipo»: Pedro no dice TOF-SIMS (`decisiones.md`, N-10 de cap-07) |
@@ -102,7 +104,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | capitán de corbeta | capitán de corbeta | grado de Zubiría | cap-01 | minúscula; «C.C.» como abreviatura |
 | Rosa | Rosa (Benítez) | enfermera de Los Tilos; anota lo que dice Javier | — | |
 | cuaderno de Rosa | el cuaderno (de tapa azul) | cuaderno escolar | — | entradas en birome verde |
-| entradas del cuaderno de Rosa | esquema: fecha, hora con punto, «Dijo:» | | — | ver `decisiones.md`; la del 28/3, texto que se repite idéntico: «28/3, 03.40. Hizo un ruido con la lengua, como para llamar a un caballo. Lo repitió tres veces. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo.» (fichas de cap-11, cap-99); la del 29/4, texto que se repite idéntico, como está en cap-04 (el punto final, fuera de las comillas, sin punto después de «astilla»): «29/4, 22.35. Dijo: El chico guardó la astilla» (cap-04; cap-13, cap-24 y cap-36 la copian así) |
+| entradas del cuaderno de Rosa | esquema: fecha, hora con punto, «Dijo:» | | — | ver `decisiones.md`; la del 28/3, texto que se repite idéntico: «28/3, 03.40. Hizo un ruido con la lengua, como para llamar a un caballo. Lo repitió tres veces. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo.» (fichas de cap-11, cap-99); la de «El chico guardó la astilla» es desde la tercera reescritura (2026-11-05) la del **20/4**: la ficha de cap-04 da «20/4, 22.35. Dijo: El chico guardó la astilla.»; la puntuación final la fija el texto de cap-04 al cerrarse (la versión archivada, «29/4, 22.35. Dijo: El chico guardó la astilla», sin punto, ya no vale); cap-13, cap-24 y cap-36 la copian como quede |
 | es shraib mit | «es shraib mit» | como escribe Rosa lo que oye (*Es schreibt mit*) | — | |
 | escribe junto | «escribe junto» | lo que da el traductor | — | |
 | el nueve de febrero | «El nueve de febrero» | | — | en letras |
@@ -159,17 +161,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Mesa de Entradas | Mesa de Entradas | del Centro | cap-01 | mayúsculas |
 | la carpeta gris | la carpeta gris | la de los sobres de la caja 1997-3, con el sobre de S-114; en el cajón de abajo del escritorio de Lucía, con llave (P-146) | cap-03 | |
 | Oklo | Oklo | | — | no está en las fichas de la Parte Uno reescrita |
-| Ruysbroeck | Ruysbroeck | autor apócrifo citado por Kreimer en el texto archivado de cap-03 | — | INVENCIÓN. **Retirado de cap-03** por la reescritura del 2026-11-05 (lo reemplaza el maestro que hizo desaparecer la libreta de un discípulo «para protegerlo», de nombre inventado, P-155); `personajes.md` y la ficha de cap-25 todavía lo citan: pedido al arquitecto |
-| Brüninghaus | Brüninghaus | físico de Leiden de la anécdota de Kreimer: escondió en la biblioteca del instituto, con una signatura equivocada, entre los tratados de hidráulica, la libreta de su mejor discípulo «Para protegerlo.» (P-155) | cap-03 | INVENCIÓN NUESTRA (apócrifo de Kreimer; reemplaza a Ruysbroeck, `decisiones.md`, deriva de cap-03, A-3); con diéresis; la nota del autor lo declara inventado |
-| Leiden | Leiden | ciudad de los Países Bajos, la del sótano de Brüninghaus | cap-03 | |
-| Pilcaniyeu | Pilcaniyeu | localidad de Río Negro; la anécdota que Kreimer empieza («un ingeniero, allá en Pilcaniyeu») y Lucía corta | cap-03 | sin tilde |
-| el de Metalurgia | el de Metalurgia | colega de Lucía del sector Metalurgia del CAB, sin nombre; le muestra la nota de *La Sonda* | cap-03 | «Metalurgia» con mayúscula; uñas negras de pasta de pulir |
-| el taco | el taco (de S-114) | el bloque de resina propio en que Lucía separa S-114 del bloque de las doce antes de cortar | cap-03 | las otras once piedras de la bandeja 2 siguen en el bloque de resina (cap-01) |
-| la de Allende | la de Allende | conocida de Susana que la llama para decirle que Lucía salió en el diario | cap-03 | sin nombre de pila; color de Susana |
-| la señorita Lombardi | «la señorita Lombardi, de cuarto grado» | Susana, como la saludó por la radio una alumna del 89, hoy jueza de paz en El Bolsón | cap-03 | es el apellido de soltera de Susana (no es otra persona) |
-| El Bolsón | El Bolsón | localidad de Río Negro | cap-03 | |
-| Esquel | Esquel | localidad de Chubut; «un señor de Esquel» con un pedazo del reactor de Richter en la vitrina | cap-03 | |
-| Viedma | Viedma | capital de Río Negro; «una radio de Viedma» | cap-03 | |
+| Ruysbroeck | Ruysbroeck | autor apócrifo citado por Kreimer en el texto archivado de cap-03 | — | INVENCIÓN. **Retirado de cap-03** por la reescritura del 2026-11-05; su reemplazo (Brüninghaus) también salió con la tercera reescritura: Kreimer no tiene parábola en cap-03 y P-155 es «para protegerte», en cap-05; su único apócrifo queda en cap-15 |
 | magnetómetro | el magnetómetro | | — | |
 | pronóstico geomagnético | el pronóstico geomagnético | | — | |
 | la Anomalía | la Anomalía | la Anomalía Magnética del Atlántico Sur | cap-03 | mayúscula |
@@ -178,14 +170,12 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | carallo | *carallo* | palabrota gallega | — | en cursiva |
 | mi hijo | «Mi hijo» | cómo le dice Rosa a Pedro | — | |
 | Afirmativo | «Afirmativo.» | Pedro, en broma | — | |
-| *stents* | los *stents* | del corazón de Pedro | — | en cursiva |
-| Richter | Richter | Ronald Richter | cap-03 | en cap-03, solo en «el reactor de Richter» (el señor de Esquel, color) |
+| Richter | Richter | Ronald Richter | — | en cap-00 es «el doctor», sin nombre; la mención de cap-03 («el reactor de Richter», el señor de Esquel) era del texto archivado |
 | atado de papeles de servicio | el atado (de papeles de servicio) | en la caja de lata, con un manual entre ellos | — | |
 | la astilla | la astilla | lo que hay en el pañuelo de Javier | — | |
 | el pañuelo | el pañuelo (de Javier) |  | cap-00 | en cap-00, «su propio pañuelo», sin la palabra astilla |
-| Solicitud de consulta | «Solicitud de consulta» | la hoja de pedido de la biblioteca de la Base | — | texto que se repite idéntico (cap-18 la vuelve a mostrar); en «Documentación solicitada»: «Zubiría, A., Informaciones Navales, 1945» (ficha de cap-04) |
-| No está disponible | «No está disponible» | | — | texto que se repite idéntico |
-| archivo general | el archivo general (de la Armada) | en San Telmo, Buenos Aires | — | minúscula |
+| No está disponible | «No está disponible» | | — | texto que se repite idéntico; era la respuesta de la biblioteca de la Base (P-117, retirada el 2026-11-05): si ninguna ficha la usa, sale |
+| archivo general | el archivo general (de la Armada) | en San Telmo, Buenos Aires | — | minúscula; venía de la escena de la biblioteca (retirada): si ninguna ficha lo usa, sale |
 | San Telmo | San Telmo | | — | |
 | Centro Naval | el Centro Naval | el club de oficiales; su confitería en el Puerto Deportivo de Mar del Plata | — | mayúsculas |
 | *Nimitz* | el *Nimitz* | el portaaviones frente a Mar del Plata | — | en cursiva |
@@ -201,14 +191,13 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Ismael Cejas | Ismael (Cejas) | fundador de la Comunidad del Umbral | — | |
 | la nave | «la nave» | lo que el Umbral llama a lo de Huemul | — | minúscula |
 | Capilla del Monte | Capilla del Monte | | — | |
-| Wendelin Hollerung | Hollerung | físico apócrifo de la anécdota de Kreimer en Dina Huapi | — | INVENCIÓN (apócrifa a propósito; la nota del autor lo declara: `decisiones.md`, A-13 de cap-05; ficha de cap-05, MEDIA-6) |
 | «15.20 Gastón» | «15.20 Gastón» | lo que Lucía anota | — | texto que se repite idéntico; hora con punto |
 | acta de resguardo | el acta (de resguardo) | la de la faja de S-114 | — | |
 | el de la gerencia | el de la gerencia | hombre joven que precinta S-114 | — | sin nombre |
 | el jefe del grupo | el jefe del grupo | el de Lucía en el Centro | — | sin nombre; minúscula |
-| el termómetro infrarrojo | el termómetro infrarrojo | el de Lucía, comprado el lunes 27/4 para la estufa de su madre | — | de la ferretería de la Onelli (`lugares.md`); queda en Melipal; cap-07 lo trae a la sala |
+| el termómetro infrarrojo | el termómetro infrarrojo | el de Lucía, comprado el miércoles 22/4 para la estufa de su madre (antes, lunes 27/4) | — | de la ferretería de la Onelli (`lugares.md`); lo estrena en el porche el jueves 23 (cap-04); cap-07 lo trae a la sala |
 | la calle Onelli | la calle Onelli; la Onelli | Bariloche | — | (`lugares.md`) |
-| «M. Freire, *La Sonda*» | «M. Freire, *La Sonda*» | cómo figura Malena en la casilla de Lucía (el segundo pedido de entrevista, cap-05) y en sus llamadas perdidas (cap-10) | — | texto que se repite idéntico; la llamada del viernes 17 fue «Freire, de *La Sonda*» |
+| «M. Freire, *La Sonda*» | «M. Freire, *La Sonda*» | cómo figura Malena en las llamadas perdidas de Lucía (cap-10); el pedido de entrevista por correo de cap-05 salió con la tercera reescritura (P-147) | — | texto que se repite idéntico; la llamada del viernes 17 fue «Freire, de *La Sonda*» |
 | Freire, de *La Sonda* | «Freire, de *La Sonda*» | cómo se presentó Malena por teléfono a Lucía el viernes 17 | — | |
 | un señor Freire | «Un señor Freire, por el lote.» | cómo anuncia la central la llamada de Pedro a Lucía, el martes 21 (P-154) | — | |
 | la estación magnética | la estación (magnética) | la de Gastón, en el baúl de su auto | cap-03 | distinta del magnetómetro de mano |
@@ -261,7 +250,9 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la libreta | la libreta (de tapas negras) | de Pedro | — | las dos patentes |
 | el sedán blanco | el sedán (blanco) | el auto de la Custodia que sigue a Pedro | — | se lo reconoce por la patente, sin antena subrayada (`decisiones.md`, 2026-11-05); **no estaciona de culata**: espera con el motor en marcha (MEDIA-4). De culata es solo Hollis |
 | la regla | la regla (de plástico) | de Malena, para fotografiar documentos | — | |
-| el cardiólogo | el cardiólogo | médico de Pedro en Mar del Plata | — | sin nombre |
+| Basualdo | Basualdo | suboficial retirado, archivero viejo de la Base Naval Mar del Plata; en el café de los suboficiales le dice a Pedro que el hombre de la escalera es de Informaciones (P-160); vuelve en cap-18, con la llave del pabellón: «Ya sé para qué es.» | — | prevista: cap-04 (ficha, beat 2); sin nombre de pila; `libro.py nombres` lo empareja con Brandt y con lugares en B: excepción registrada en `decisiones.md` («Nombres: Basualdo», 2026-11-05) |
+| el café de los suboficiales | el café (de los suboficiales retirados) | el café frente al puerto de Mar del Plata donde paran los suboficiales retirados | — | prevista: cap-04; minúscula; nombre propio del café: pendiente del dossier de cap-04 |
+| la escollera | la escollera | donde nada Pedro todas las mañanas del año desde que se retiró, en 2016 (P-040) | — | prevista: cap-02 (beat 1); minúscula; qué escollera de Mar del Plata, pendiente del dossier de cap-02 (la «escollera Sur» del texto de la segunda reescritura salió en la limpieza anterior) |
 | la calle Mitre | la Mitre; la calle Mitre | Bariloche | — | |
 | Hotel Ñirihuau | el Hotel Ñirihuau | hotel inventado de Bariloche (`biblia/lugares.md`) | — | con eñe y tilde en la u; pendiente del modo riesgos |
 | el cabo primero | el cabo primero (de Gendarmería) | | — | (ficha de cap-08) |
