@@ -226,7 +226,7 @@ La pista falsa más ruidosa del libro (PF-01) y la tesis de la Parte Cuatro: la 
 ### H-10. Pedro y la Armada
 - **cap-02.** La guardia de cuatro frente al puerto; Informaciones Navales en la nota de su hija; le saca el recibo de las manos a Malena como su padre le sacó un papel a él; «Disculpe, capitán.»: es de la casa, y no llama a la guardia de la Base.
 - **cap-04.** La biblioteca de la Base: el legajo "no está disponible"; «Negativo.» a la cuota de su mentor; desobedece por primera vez: le miente y viaja contra el cardiólogo.
-- **cap-07.** «Yo ya estuve acá. De uniforme.» (P-018).
+- **cap-07.** «—Yo ya estuve acá —dijo Pedro—. De uniforme.» (P-018).
 - **cap-11.** "Cumplió." en boca de Olaciregui.
 - **cap-16.** "Usted es el muchacho del auto": en 1996 fue parte del rito (P-017).
 - **epígrafes de la Parte Tres.** Las notas de servicio, en el orden de la edición de Malena: 1996, 1997, 1984 sin decir qué puerta, 1990, 2016, 2019, 2021, 12 de julio de 2026 (RV-07, RV-05, RV-10, PF-11).

@@ -86,6 +86,7 @@ El lector aprende el precio con número y que la astilla muestra a quien la toc�
 
 ## Recordatorios
 - **La casa del Puerto** (cap-04): en una frase de Pedro.
+- **Lo que Pedro supone desde cap-07** (deriva de cap-07, A-13): que su padre tuvo la astilla en la mano en 1945 y quedó como Lucía, «con los ojos abiertos sobre una cosa que no estaba ahí». Es una suposición, no un saber, y no la ata a su minuto de cap-02 (PF-07 sigue). Ver a su padre a los dieciocho (escena 2) sale de esa idea; no se dice en voz alta.
 - **Kreimer** (cap-08): por teléfono.
 
 ## Exposición
