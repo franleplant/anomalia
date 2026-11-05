@@ -8,7 +8,7 @@ Tomás entiende que el té de cada primer domingo de mayo cubría la inspección
 ## POV
 Tomás Yáñez, 90 años, 2026.
 
-Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): por el cuerpo, el agua y la madera; sin relojes contados ni minutos medidos, salvo donde corregir un reloj es trama y lo dice la ficha.
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): por el cuerpo, el agua y la madera; sin relojes contados ni minutos medidos, salvo donde corregir un reloj es trama y lo dice la ficha. Sin ironía institucional: su humor es cortés y dicho en voz alta, nunca un aparte del narrador sobre oficinas o reparticiones (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
 
 ## Ubicación y fecha
 Hospital de Villa La Angostura, una habitación de dos camas con la otra vacía; jueves 9 de julio (feriado) y viernes 10 de julio de 2026. Tomás está internado desde el sábado 4 por la neumonía que le dejó la noche de la galería (frío y agua del 30 de junio al 1 de julio); el médico le anuncia el alta para el lunes 13, a la casa del vecino del bote, donde está la Chola.
@@ -63,7 +63,7 @@ Hospital de Villa La Angostura, una habitación de dos camas con la otra vacía;
 - **Beat 10:** inquietud doble: el lector cree que Pedro está midiendo su propio sacrificio (PF-11); Tomás oye la cifra. El lector no tiene que leer qué hace Tomás con ella. Carga: la cifra de cap-26, las horas que perdió cada hombre que tocó el cajón y las horas de deriva que Pedro mismo cerró con la estima: es lo que la pregunta lleva en la cabeza, y por eso no cae del cielo.
 - **Medios** (`estilo.md` 3.6): la acción desplazada (la mano que busca la gata); el objeto cargado (el vaso de plástico, el reloj que no se atrasa); la omisión (Tomás no piensa en voz alta la cuenta; mira el vaso).
 - **Subtexto:** Olaciregui viene a despedirse sin decirlo; Tomás lo despide sin decirlo. Lucía y Pedro se hablan por la planilla porque no pueden hablarse.
-- **Pérdida de control** (evaluación de la parte-1, mejora 1; la única de Tomás en la Parte): el viernes, cuando graba que su padre no se ahogó, hasta que termina de decirlo. La prosa lo acompaña con frases largas, desordenadas y sin ironía, sin dato técnico de escape ni cambio de tema; vuelve a la frase corta recién en la decisión de la escena, que no cambia.
+- **Pérdida de control** (evaluación de la parte-1, mejora 1; la única de Tomás en la Parte): el viernes, cuando graba que su padre no se ahogó, hasta que termina de decirlo. **Forma: la fórmula que no sale.** Tomás empieza tres veces con la frase del pueblo («Mi padre se ahogó en el 53. Un día de lago quieto.», cap-16) y las tres se le corta en un lugar distinto; la cuarta es la verdad, en una línea. Es una grabación: la página es lo que se oye, con las pausas y el ruido del pasillo, sin la cabeza de él. (Segunda evaluación de la parte-1, mejora 1: la oración-torrente es una sola en el libro, la de cap-02; cada pérdida de control tiene su forma, `plan-general.md` §11.1.)
 - **Página de testigo** (evaluación de la parte-1, mejora 2; la única de la Parte): en el hospital, antes de Olaciregui: Tomás piensa que adentro del casco sigue un chico de dieciséis que retrocede, para siempre, y que el testigo no perdona ni condena: repite. En el registro culto de Tomás; ninguna regla nueva.
 
 ## Respiro

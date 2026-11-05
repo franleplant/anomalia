@@ -8,7 +8,7 @@ La Custodia empieza a abrir la ladera y Tomás, que pasó setenta y tres años s
 ## POV
 Tomás Yáñez, 90 años. Junio de 2026.
 
-Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): por el cuerpo, el agua y la madera; sin relojes contados ni minutos medidos, salvo donde corregir un reloj es trama y lo dice la ficha.
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): por el cuerpo, el agua y la madera; sin relojes contados ni minutos medidos, salvo donde corregir un reloj es trama y lo dice la ficha. Sin ironía institucional: su humor es cortés y dicho en voz alta, nunca un aparte del narrador sobre oficinas o reparticiones (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
 
 ## Ubicación y fecha
 - **Lunes 29 de junio.** La casa de alerce en el puesto de la vieja estancia Dörr, sobre el Brazo: la ventana de la cocina con la ladera enfrente, a unos dos kilómetros por agua; los relojes; la estufa a leña; la Chola; el muelle de tablas con su lancha a motor. En la ladera, la obra recién empezada de la Custodia: carteles de "estudio geotécnico", un generador, un compresor, hombres con casco, tierra que no es del lugar. A la tarde, Lucía llega por la huella.
@@ -68,7 +68,7 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): por el cuerp
 - **Beat 8:** el lector sabe algo que Tomás no sabe y sospecha lo que Lucía leyó; lo carga cap-19 (Julián se fue con la piedra). Medio: omisión; Tomás no pregunta, el narrador no nombra el mensaje.
 - **Beat 12:** el viejo que retrocedió en 1952 entra de espaldas. Lo carga el prólogo (Brandt, "No viste nada"). Medio: el gesto; entra mirando hacia afuera.
 - **Subtexto:** Tomás no dice que tiene miedo, ni que la visita de mayo también le hacía compañía, ni que el reflector miró su lancha; Lucía no dice que lo que quiere ver es a su padre, ni que Pedro le pidió que esperara, ni por qué tardó cinco días, ni qué calcula en la mesa de la cocina; ninguno nombra a Pedro más que como "el caballero".
-- **Pérdida de control** (evaluación de la parte-1, mejora 1; la única de Tomás en la Parte): de noche, cuando Lucía agrega que uno estaba sentado contra algo grande y él entiende que Brandt sigue ahí como lo dejó, hasta «Esta noche. Remo yo.» La prosa lo acompaña con frases largas, desordenadas y sin ironía, sin dato técnico de escape ni cambio de tema; vuelve a la frase corta recién en la decisión de la escena, que no cambia.
+- **Pérdida de control** (evaluación de la parte-1, mejora 1; la única de Tomás en la Parte): de noche, cuando Lucía agrega que uno estaba sentado contra algo grande y él entiende que Brandt sigue ahí como lo dejó, hasta «Esta noche. Remo yo.» **Forma: dicho en voz alta, roto.** Tomás le dice a Lucía, a oscuras, lo que no dijo en setenta y tres años, en réplicas sueltas e incompletas que nadie le completa (ella no le retoma la frase); la página no entra en su cabeza. Termina en «Esta noche. Remo yo.» (Segunda evaluación de la parte-1, mejora 1: la oración-torrente es una sola en el libro, la de cap-02; cada pérdida de control tiene su forma, `plan-general.md` §11.1.)
 
 ## Respiro
 Tomás le explica a la Chola, de usted, por qué se queda con el vecino esta noche (beat 9). Es de Tomás, y es lo último que el lector ve de la casa y de su vida de antes.

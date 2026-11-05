@@ -8,7 +8,7 @@ La noche del 22 converge en la playa de la galería. El plan de Lucía funciona 
 ## POV
 Pedro Freire, 64 años (cumple 65 en septiembre), capitán de navío retirado, dos stents. Miércoles 22 de julio de 2026.
 
-Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas («Dos salidas, y las dos a su espalda»); ni temperaturas, ni escalones, ni pastillas contadas en número. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha.
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas («Dos salidas, y las dos a su espalda»); ni temperaturas, ni escalones, ni pastillas contadas en número. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha. Sin apartes irónicos del narrador sobre instituciones ni objetos personificados: el humor de Pedro es de cámara de oficiales, dicho en diálogo y por lo bajo («Un marino.»), nunca una generalización (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
 
 ## Ubicación y fecha
 Miércoles 22 de julio de 2026, de las 19:15 a las 22:12. El Brazo Última Esperanza: primero el agua frente a la playa de la galería, en el bote del vecino; después la playa.

@@ -8,7 +8,7 @@ Pedro y Malena se vuelven socios: ella encuentra que el informante de los memos 
 ## POV
 Pedro Freire, 64 años (nació el 11 de septiembre de 1961). Junio de 2026.
 
-Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas («Dos salidas, y las dos a su espalda»); ni temperaturas, ni escalones, ni pastillas contadas en número. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha.
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas («Dos salidas, y las dos a su espalda»); ni temperaturas, ni escalones, ni pastillas contadas en número. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha. Sin apartes irónicos del narrador sobre instituciones ni objetos personificados: el humor de Pedro es de cámara de oficiales, dicho en diálogo y por lo bajo («Un marino.»), nunca una generalización (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
 
 ## Ubicación y fecha
 - **Jueves 25 de junio.** Buenos Aires: el monoambiente de Malena en Almagro (o la mesa de la redacción de *La Sonda*), la regla para la escala de las fotos, el teléfono que graba.

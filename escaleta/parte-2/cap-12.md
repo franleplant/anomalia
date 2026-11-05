@@ -8,7 +8,7 @@ Lucía prueba en la costa lo que su padre escribió, y la cifra le da la razón 
 ## POV
 Lucía Etchart; 2026.
 
-Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada.
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada. La ironía sobre instituciones es de ella y de los documentos, como mucho un aparte por capítulo, y la dice o la piensa ella, no el narrador (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
 
 ## Ubicación y fecha
 - **Escena 1.** El departamento de Pedro frente al puerto; jueves 21 de mayo. El péndulo colgado de la campana del extractor; las lanchas amarillas en la ventana.

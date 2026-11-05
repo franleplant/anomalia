@@ -8,7 +8,7 @@ Con Pedro sosteniendo el casco en el agua, Lucía rechaza las tres salidas que l
 ## POV
 Lucía Etchart, 45 años. Del miércoles 22 de julio a las 22:12 al jueves 23 a las 02:10, con un salto adentro: su propia ausencia de 22:34 a 00:14.
 
-Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada.
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada. La ironía sobre instituciones es de ella y de los documentos, como mucho un aparte por capítulo, y la dice o la piensa ella, no el narrador (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
 
 ## Ubicación y fecha
 La playa de la galería sobre el Brazo Última Esperanza; miércoles 22 de julio, 22:12, a jueves 23, 02:10. Nevada; la luna se pone hacia la medianoche y después no hay luna ni estrellas; agua a cinco grados (`lugares.md` §4 y §5).

@@ -8,7 +8,7 @@ Escondida en el ahumadero de sus amigos, Lucía recibe todo lo que necesita y no
 ## POV
 Lucía Etchart; 2026.
 
-Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada.
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada. La ironía sobre instituciones es de ella y de los documentos, como mucho un aparte por capítulo, y la dice o la piensa ella, no el narrador (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
 
 ## Ubicación y fecha
 - **Escena 1.** El ahumadero de Facundo y Gastón en Colonia Suiza: el galpón con portón, la cocina, la mesa larga, la cámara de frío, el humo de leña de ciprés; miércoles 3 de junio. **Qué hace el lugar:** de refugio con trabajo: nadie pregunta, todos pelan.
@@ -52,7 +52,7 @@ Clima: invierno, nieve en Colonia Suiza, -3 a 4 °C.
 2. **«Vos, pelá.»** Facundo, sin saludarla, le pone un cuchillo y una bolsa de papas: «Vos, pelá.» (respiro).
 3. **La manta.** Gastón llega a la noche y no habla de mayo. Le tira una manta: «Vos, que en enero saliste corriendo del lago.» (P-089, progreso). La vianda de Susana, que trajo Facundo sin explicar cómo la encontró. Lucía abre la boca para decirle quién fue y la cierra.
 4. **El mirador.** Jueves, un correo de Kreimer desde una cuenta que no es la suya; el mirador, su auto, las facturas que no come, el traje que le queda grande. La primera vez que se ven desde Dina Huapi: ninguno nombra la filtración.
-5. **«Como la otra vez.»** Le ofrece la cabaña; le aconseja rendirse "como la otra vez" (P-042, vis. 2: 2003); habla de "los de la Marina" como quien habla del tiempo (P-015, vis. 2); «acordate de lo que te enseñé». **[Borges: Kreimer en ese registro]**, una sola cita apócrifa, sobre el arte de retirarse a tiempo.
+5. **«Como la otra vez.»** Le ofrece la cabaña; le aconseja rendirse "como la otra vez" (P-042, vis. 2: es pista de 2003, de ella, no del topo); habla de "los de la Marina" como quien habla del tiempo (P-015, vis. 2): es la única señal del topo del capítulo (segunda evaluación de la parte-1, mejora 3; `plan-general.md` §11.3), y la que la decisión de la escena no pregunta. Fuera «acordate de lo que te enseñé». **[Borges: Kreimer en ese registro]**, una sola cita apócrifa, sobre el arte de retirarse a tiempo: es su argumento para que se rinda, no un guiño.
 6. **La llave.** Ella no pregunta cómo sabe. «Tengo dónde.» Él no pregunta dónde; limpia los anteojos (la única vez en el capítulo). Al despedirse, la llave de su casa con una cinta verde, «por las plantas», «por si me pasa algo» (P-069). Ella la conoce: es la de la puerta de atrás.
 7. **Huemul.** Viernes. Con el teléfono del ahumadero arma el viaje a Huemul: no hay excursiones en junio; el lanchero amigo de Facundo dice que no, con este viento y con Prefectura, y menos a la de la tele.
 8. **La carta.** Gastón trae un sobre que le dio en mano la empleada de mesa de entradas del grupo: «A la física del Centro Atómico, la de la televisión.» Adentro, fechada el 3 de mayo, con pluma: «Sé dónde está lo que usted busca.», la posdata de los relojes, y en otra tinta, «Venga sola.» (P-076). Lucía la deja sobre la mesa larga, lejos de la planilla (PF-08: cree que lo que importa está en Huemul y en el lote).
@@ -90,7 +90,7 @@ Ninguna.
 - **P-089** (de cap-03), progreso: el agua fría, en la boca de Gastón.
 
 ## Pistas
-- **RV-05** (vis. 2): "los de la Marina"; "como la otra vez".
+- **RV-05** (vis. 2): "los de la Marina", la única señal del topo del capítulo ("como la otra vez" es pista de 2003, RV-08).
 - **RV-08** (vis. 2): "como la otra vez".
 - **PF-08** (lo importante está en Huemul): sostenida.
 - **PF-01** (Hitler): el clip; ironía.

@@ -8,7 +8,7 @@ La primera semana después de la playa. Lucía cierra dos relaciones sin las pal
 ## POV
 Lucía Etchart, 45 años. Del viernes 24 al viernes 31 de julio de 2026.
 
-Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada.
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada. La ironía sobre instituciones es de ella y de los documentos, como mucho un aparte por capítulo, y la dice o la piensa ella, no el narrador (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
 
 ## Ubicación y fecha
 - **Hospital Zonal de Bariloche** (viernes 24 y miércoles 29). Detalles de `lugares.md` §2: la guardia nueva; cardiología; el estacionamiento donde descargan las ambulancias de Villa La Angostura. Hace de **refugio con reloj**: Pedro está vivo y dañado, y dos pisos más abajo Kreimer se está muriendo bajo custodia.

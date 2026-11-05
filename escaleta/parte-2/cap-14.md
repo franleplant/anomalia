@@ -8,7 +8,7 @@ El visitante de mayo viene cuatro semanas tarde, con un hombre de guantes, y le 
 ## POV
 Tomás Yáñez, 90 años (cumplió el 9 de mayo); 2026.
 
-Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): por el cuerpo, el agua y la madera; sin relojes contados ni minutos medidos, salvo donde corregir un reloj es trama y lo dice la ficha.
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): por el cuerpo, el agua y la madera; sin relojes contados ni minutos medidos, salvo donde corregir un reloj es trama y lo dice la ficha. Sin ironía institucional: su humor es cortés y dicho en voz alta, nunca un aparte del narrador sobre oficinas o reparticiones (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
 
 ## Ubicación y fecha
 La casa de Tomás en el puesto de la vieja estancia Dörr, sobre el Brazo Última Esperanza; sábado 30 de mayo a martes 2 de junio. La cocina con la ventana a la ladera de enfrente; la cómoda con el cajón de los pañuelos y el reloj de Anselmo; la tele chica del comedor que casi no prende; el guardaganado al pie de la huella. La ruta 231, de noche, el martes. Clima: comienzo del invierno, nieve en las cumbres, lago gris. **Qué hace el lugar:** de casa que vigila y es vigilada.
@@ -62,7 +62,7 @@ La casa de Tomás en el puesto de la vieja estancia Dörr, sobre el Brazo Últim
 - **Escena 2:** suspenso doméstico (la carta a un palmo); valor chico (la cucharada). Lo carga cap-06 (la carta escrita y no mandada). **Subtexto:** «¿Y quién va a venir?» es una mentira y una pregunta verdadera.
 - **Escena 3:** inquietud; por percepción alterada (el sol que se corrió).
 - **Escena 4:** alivio y pudor; humor.
-- **Pérdida de control** (evaluación de la parte-1, mejora 1; la única de Tomás en la Parte): escena 3, los buzos: cuando entiende para qué miden la costa debajo de la ladera, hasta que agrega las dos palabras a la carta. La prosa lo acompaña con frases largas, desordenadas y sin ironía, sin dato técnico de escape ni cambio de tema; vuelve a la frase corta recién en la decisión de la escena, que no cambia.
+- **Pérdida de control** (evaluación de la parte-1, mejora 1; la única de Tomás en la Parte): escena 3, los buzos: cuando entiende para qué miden la costa debajo de la ladera, hasta que agrega las dos palabras a la carta. **Forma: un acto fuera de carácter.** Tomás, que no apura nada, baja al muelle sin campera, empieza a desamarrar la lancha sin saber para qué y la vuelve a amarrar con un nudo que no es el suyo; la página cuenta lo que hacen las manos, no lo que piensa. Termina en las dos palabras de la carta. (Segunda evaluación de la parte-1, mejora 1: la oración-torrente es una sola en el libro, la de cap-02; cada pérdida de control tiene su forma, `plan-general.md` §11.1.)
 - **Página de testigo** (evaluación de la parte-1, mejora 2; la única de la Parte): al final de la enumeración de los mayos (beat 2), una página de pensamiento en el registro culto de Tomás: lo que está debajo de la ladera no olvidó ninguno de esos mayos ni ninguna mano, y las visitas existen para que el que olvide sea él. El objeto como testigo que no olvida y que, sin decir nada, juzga; ninguna regla nueva, ningún dato. Reemplaza cualquier otra reflexión borgeana del capítulo.
 
 ## Respiro

@@ -8,7 +8,7 @@ La víspera. Lucía deja de esconderse y convoca: convence a Ismael de traer a u
 ## POV
 Lucía Etchart, 45 años. Martes 21 de julio de 2026.
 
-Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada.
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada. La ironía sobre instituciones es de ella y de los documentos, como mucho un aparte por capítulo, y la dice o la piensa ella, no el narrador (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
 
 ## Ubicación y fecha
 Martes 21 de julio de 2026, de las ocho de la mañana a la medianoche. Cuatro lugares, en orden:

@@ -8,7 +8,7 @@ Pedro encuentra al que escribió la carta que Lucía no contestó y descubre que
 ## POV
 Pedro Freire, 64 años (nació el 11 de septiembre de 1961), capitán de navío retirado. Junio de 2026.
 
-Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas («Dos salidas, y las dos a su espalda»); ni temperaturas, ni escalones, ni pastillas contadas en número. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha.
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas («Dos salidas, y las dos a su espalda»); ni temperaturas, ni escalones, ni pastillas contadas en número. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha. Sin apartes irónicos del narrador sobre instituciones ni objetos personificados: el humor de Pedro es de cámara de oficiales, dicho en diálogo y por lo bajo («Un marino.»), nunca una generalización (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
 
 ## Ubicación y fecha
 - **Domingo 7 de junio.** Llega a Villa La Angostura por la ruta del lago, en un auto alquilado en Bariloche (el suyo sigue raspado en el galpón del ahumadero de Colonia Suiza, cap-15, y Hollis lo conoce: no lo va a buscar). Hotel chico de El Cruce, cerrado a medias (temporada baja). Desde el hotel llama a Rosa para decirle que este domingo no va: el primero que falta desde que Javier entró a Los Tilos.

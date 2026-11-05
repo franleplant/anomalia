@@ -8,7 +8,7 @@ Lucía entra al mundo del Umbral con su cronómetro y aprende dos reglas mirando
 ## POV
 Lucía Etchart, 45 años, física del CAB suspendida. Junio de 2026.
 
-Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada.
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada. La ironía sobre instituciones es de ella y de los documentos, como mucho un aparte por capítulo, y la dice o la piensa ella, no el narrador (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
 
 ## Ubicación y fecha
 - **Capilla del Monte**, jueves 18 de junio de 2026. Mañana y tarde: la calle Techada, los aliens de los bancos, la casa comunitaria del Umbral en las afueras (sillas de plástico en círculo, la vitrina donde la piedra se guarda en una cajita de madera). Media tarde: una pieza de hostal con una cama y una mesa de fórmica, donde Lucía hace la planilla. Noche: la piedra suelta bajo el cerro, fuera del complejo, a la que se sube por la excursión nocturna guiada registrada en la confitería del pie; helada, frontales apagados, el pueblo abajo.

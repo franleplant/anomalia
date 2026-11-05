@@ -343,17 +343,17 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 
 **Empieza** en cap-03 (el mate y la broma de la Anomalía). **Termina** en cap-37, con la nota técnica de la caída de las 2:14. Amigos desde el Balseiro; él es el marido de Facundo, y el ahumadero es la casa de los dos.
 
-**Lo que se ocultan.** Lucía a Gastón: que desde la noche del 30 de abril sabe que no fue él (cap-05) y lo deja con la culpa para callar a Kreimer. Gastón no oculta nada; se ofende en serio una sola vez en el libro.
+**Lo que se ocultan.** Lucía a Gastón: que desde la noche del 30 de abril sabe que no fue él (cap-05) y lo deja con la culpa para callar a Kreimer. Gastón no oculta nada; cuando lo acusan contesta con un dato y se va, y la ofensa se le ve en lo que deja de hacer.
 
 **Beats.**
 | cap | beat | estado |
 |---|---|---|
 | 03 | El mate; "media Buenos Aires en enero"; la semana de enero; "Avisale a la tele". Ella no le cuenta. | amigos con un secreto |
-| 05 | Ella lo acusa delante del grupo con un hecho verdadero y con su chiste; «Sos igual que los que lo hundieron a tu viejo.»; esa noche ella sabe que fue Kreimer y lo calla. | rotos |
-| 10 | Las servilletas; «¿Vas a decir que no fui yo?»; ella calla; él se va callado (la ofensa en serio fue la de cap-05). | ofendido |
+| 05 | Ella lo acusa delante del grupo con una fila del registro de la compartida (su usuario, el borrador, 15.20) y con su chiste; él: «Leé la otra columna.», y se va; esa noche ella sabe que fue Kreimer y lo calla. (Desde la alfa; segunda evaluación de la parte-1, mejora 3.) | rotos |
+| 10 | Las servilletas; «¿Vas a decir que no fui yo?»; ella calla; él se va callado (la herida es la de cap-05). | ofendido |
 | 15 | Ella se esconde en el ahumadero; él no habla de mayo; "vos, que en enero saliste corriendo del lago". | reconciliados a medias |
 | 22 | El mensaje de la estación: una caída a la hora en que ella tocó, y Hermanus también; "puede ser la tormenta". | socios |
-| 25 | (De fondo.) "Le eché la culpa a Gastón", dicho en la cámara de frío con él del otro lado de la puerta; él la ve salir. | — |
+| 25 | (De fondo.) "Le eché la culpa a Gastón" y "Me dijo que leyera la otra columna. No la leí.", dichos en la cámara de frío con él del otro lado de la puerta; él la ve salir. | — |
 | 26 | Al alba: "Sabía que no eras vos." Él le ceba un mate y no contesta. | la verdad dicha |
 | 31 | Atornilla la estación en el patio del vecino. | socios |
 | 33 | Ella le deja la planilla y el cronómetro de su padre para entrar al agua; la planilla tiene huecos con la letra de él. | el que lleva la cuenta |
