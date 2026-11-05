@@ -3,7 +3,7 @@
 **Rediseño del 2026-11-04** (`informes/evaluacion-parte-1.md`; `decisiones.md`). Reemplaza la ficha anterior; el capítulo se escribe de cero. Cambios: el protocolo va en pocas líneas (Pedro no entiende la física y no la narra); el péndulo sale de lo que Lucía vio (cap-08), sin decirlo dos veces; la ausencia de Pedro muestra a su padre a los dieciocho en el puerto de Mar del Plata, no en la caleta (el lector ya vio la caleta: la visión trae algo nuevo); la llamada de Kreimer convierte el reloj de la disposición en una denuncia.
 
 ## Objetivo
-Lucía mide el costo y Pedro le pone el cuerpo. Aprenden el precio con número (un kilo quieto un minuto, veinticinco minutos de ausencia), Pedro ve a su padre joven, y al tercer día alguien entra a la cabaña a buscar la astilla y deja todo como estaba para que sepan. La disposición del lote no se hace: hay una denuncia.
+Lucía mide el costo y Pedro le pone el cuerpo. Aprenden el precio con número (un kilo quieto un minuto, veinticinco minutos de ausencia), Pedro ve a su padre joven, y al tercer día alguien entra a la cabaña a buscar la astilla y deja todo como estaba para que sepan. La entrega del lote a la Armada no se hace: hay una denuncia.
 
 ## POV
 Pedro Freire; 2026. Percepción (`personajes.md`): ve el protocolo como un parte, la cabaña como un fondeadero, la planilla como un libro de guardia.
@@ -31,7 +31,7 @@ La cabaña de Villa Los Coihues (troncos, estufa a leña, una mesa larga, un dec
 
 ### Escena 3 — Las dos vueltas de llave (lunes 11). Escena de reacción (a la llamada de Kreimer).
 - **Objetivo de Pedro:** que nadie sepa que están acá.
-- **Conflicto:** Kreimer llama: no hay disposición; hay una denuncia. Al volver de la farmacia, un sedán sale de la huella; la llave da dos vueltas; adentro, todo está más ordenado.
+- **Conflicto:** Kreimer llama: no hay entrega a la Armada; hay una denuncia. Al volver de la farmacia, un sedán sale de la huella; la llave da dos vueltas; adentro, todo está más ordenado.
 - **Resultado:** no, y además. Saben que están ahí; y además lo dejaron saber a propósito.
 - **Decisión:** quedarse («Acá conozco las puertas») y darle a ella la astilla: «Usted la mide. Yo miro las puertas.» Costo: él pierde el objeto de su padre de su bolsillo. Pregunta moral: la guardia por la persona, no por el secreto (primera vez, sin que él lo sepa).
 
@@ -44,7 +44,7 @@ La cabaña de Villa Los Coihues (troncos, estufa a leña, una mesa larga, un dec
 6. **El puerto.** Él apoya la palma sobre la astilla en el pañuelo y piensa en su padre a los dieciocho. Suelta. **La ausencia** (un instante adentro, no más de 200 palabras, una sola vez en el libro): la dársena de Mar del Plata antes del alba, un bote de pesca con el motor en marcha, la voz de un viejo que dice «carallo» cuando se le escapa un cabo (el abuelo); unas manos jóvenes que hacen cueva contra el viento para prender un fósforo, y Pedro reconoce el gesto, porque su padre prendía así los cigarrillos en el muelle toda la vida; una tos corta que es la de Javier sin los años. No la caleta: Pedro pidió a su padre, no la noche (R3, R20).
 7. **La vuelta.** Vuelve con el corazón como saliendo de una apnea; la luz cambió; la estufa se apagó; le duele el brazo izquierdo. Lucía: «Una hora diez.» Lo sacudió, le gritó, lo pellizcó; él no se movió y ella no vio nada (R4; P-031: tocar al ausente no te mete).
 8. **El minuto de abril.** Él le cuenta el puerto en dos frases, y después el minuto perdido en la casa del Puerto, que le achacó al corazón (PF-07 empieza a moverse para ella, no para él).
-9. **La llamada.** Lunes, temprano: Kreimer llama a Lucía. Pedro ve la cara de ella mientras escucha. Cuando corta: no hay disposición el lunes; la Gerencia hizo una denuncia por la faja y el uso del instrumento; «no pude pararla» (P-139, P-143; el lector sabe en cap-26 quién la empujó).
+9. **La llamada.** Lunes, temprano: Kreimer llama a Lucía. Pedro ve la cara de ella mientras escucha. Cuando corta: el lote no se entrega a la Armada el lunes; la Gerencia hizo una denuncia por la faja y el uso del instrumento; «no pude pararla» (P-139, P-143; el lector sabe en cap-26 quién la empujó).
 10. **El sedán.** La farmacia (las pastillas, sin contarlas en voz alta), la casa de Melipal (Lucía busca ropa). Al volver, en la huella de ripio, un sedán blanco con la antena de látigo sale despacio; Pedro busca la patente en su libreta: la de la ruta y la del hotel (P-002).
 11. **Dos vueltas.** La llave da dos vueltas: él había dado una. Adentro, la planilla escuadrada con el borde de la mesa; nada falta. Pedro se toca el bolsillo de la campera: la astilla está ahí. «No es descuido. Quieren que sepamos.» Ahí, y no antes, le cuenta la escalera de la casa del Puerto en una línea de parte: un suboficial de sesenta años, pelo al ras, guantes de cuero, «Disculpe, capitán» (P-141, progreso: es lo que deja a Lucía reconocerlo en cap-10). Lucía quiere irse; él: «Si nos mudamos, nos siguen a la otra. Acá conozco las puertas.»
 12. **La astilla.** Se la da en el pañuelo: «Usted la mide. Yo miro las puertas.» Gancho, peligro: alguien vino a buscarla, y estaba en su bolsillo.
@@ -71,7 +71,7 @@ Ninguna.
 - **P-002** (progreso) El sedán; la cabaña revisada.
 
 ## Promesas que paga
-- **P-139** (de cap-01), progreso: no hay disposición; hay denuncia (pago en cap-10).
+- **P-139** (de cap-01), progreso: no hay entrega a la Armada; hay denuncia (pago en cap-10).
 - **P-115** (de cap-02), progreso: el minuto de abril contado.
 
 ## Pistas

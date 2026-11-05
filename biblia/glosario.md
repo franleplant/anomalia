@@ -8,7 +8,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 |---|---|---|---|---|
 | Javier Freire | Javier Freire | marinero voluntario de la Armada en 1945; padre de Pedro; n. 2/3/1927 | cap-00 | aclaración del recibo: «Mro. Javier Freire» (abreviatura de marinero); en cap-00, «Javier Freire, marinero voluntario, dieciocho años cumplidos en marzo»; «Freire» en boca de Zubiría |
 | Zubiría | Zubiría | capitán de corbeta de la Armada (1945), Servicio de Informaciones Navales; «el de civil» en 1952 | cap-00 | firma «A. Zubiría, C.C.»; en cap-00, «el capitán Zubiría» una vez y «Zubiría» en la escena 1; en la escena 3 no se lo nombra («el de civil») |
-| Vogel | Vogel | SS-Sturmbannführer Ewald Vogel, oficial de seguridad del Prüfgruppe Z (HS-04) | — (en cap-00 sin nombre: «el de civil» en la escena 1; «el alemán viejo», «el viejo» en la escena 3) | Zubiría lo trata de «señor Vogel» |
+| Vogel | Vogel | SS-Sturmbannführer Ewald Vogel, oficial de seguridad del Prüfgruppe Z (HS-04) | epígrafe de cap-04 («E. Vogel»; en cap-00 sin nombre: «el de civil» en la escena 1; «el alemán viejo», «el viejo» en la escena 3) | Zubiría lo trata de «señor Vogel». En los memos, «E. Vogel» (la inicial es la de Ewald) |
 | Brandt | Brandt | Werner Brandt, marinero alemán del U-530, diecinueve años en 1945 (HS-06) | — (en cap-00 sin nombre: «el más flaco», «el muchacho del cigarrillo»; en 1952, «el alemán joven», «el joven», «el muchacho») |  |
 | Dalldorf | Dalldorf | el suboficial navegante del U-530 que entrega el cuaderno | — (en cap-00 sin nombre: «el de la barba», «el de la proa») | en el recibo: «el suboficial navegante del submarino alemán» |
 | Montiel | Montiel | marinero conscripto correntino, de Goya, clase 24, compañero de Javier en la caleta | cap-00 | sin nombre de pila |
@@ -87,7 +87,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | proyecto Huemul | proyecto Huemul | | — | «proyecto» en minúscula |
 | H-41 | H-41 | la caja de plomo del sello de Zubiría | cap-01 | con guion |
 | S.I.N. C.C. A. Zubiría | «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO» | sello lacrado de H-41 | cap-01 | texto que se repite idéntico; siglas con puntos por ser texto de época |
-| disposición final | disposición final | | cap-01 | |
+| disposición final | disposición final | el destino final del lote que fija la Gerencia; en 1997, el estarcido de las tres cajas que nunca se dispusieron; en 2026 (cap-05, desde la beta) resulta ser la **entrega del lote a la Armada** el lunes 11 de mayo, que no se hace (cap-10: depósito judicial) | cap-01 | en minúscula y sin comillas en la narración; desde cap-05, «la entrega» o «la entrega a la Armada» (ALTA-6 de `informes/respuesta-estructura-parte-1.md`); nunca «destrucción» |
 | S-114 | S-114 | roca clara de grano fino, de once milímetros por siete, con una mancha gris oscura cerca de un borde (la inclusión) y un grano opaco de unos diez micrones | cap-01 | con guion |
 | TOF-SIMS | TOF-SIMS | espectrómetro del grupo | cap-01 | con guion; en cap-07, desde Pedro, «La sala» y «el equipo»: Pedro no dice TOF-SIMS, bombas de apoyo ni platina (`decisiones.md`, N-10 de cap-07) |
 | Lo que no se mide dos veces no existe | «Lo que no se mide dos veces no existe» | la frase de Kreimer | cap-01 | en cap-01, en boca de Kreimer y atribuida a ella: «Lo que no se mide dos veces no existe, ¿no es lo que decís vos?» |
@@ -234,7 +234,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Piedra del Águila | Piedra del Águila | localidad de Neuquén sobre la ruta a Bariloche; su estación de servicio | cap-07 | |
 | la ruta 40 | la ruta 40 | | — | |
 | la libreta | la libreta (de tapas negras) | de Pedro | cap-07 | va en el bolsillo del pantalón; las dos patentes iguales |
-| el sedán blanco | el sedán (blanco) | el auto de la Custodia que sigue a Pedro | cap-07 | cuatro puertas, «una antena de látigo, anacrónica, atornillada sobre el baúl», el vidrio de atrás oscurecido; se distingue de la pick-up gris plomo de Hollis por color y tipo, no por estacionar de culata (A-14 de cap-07) |
+| el sedán blanco | el sedán (blanco) | el auto de la Custodia que sigue a Pedro | cap-07 | cuatro puertas, «una antena de látigo, anacrónica, atornillada sobre el baúl», el vidrio de atrás oscurecido; se distingue de la pick-up gris plomo de Hollis por color y tipo; **no estaciona de culata**: espera con el motor en marcha (MEDIA-4 de `informes/respuesta-estructura-parte-1.md`, que deja sin efecto la A-14 de cap-07; el texto cerrado de cap-07 lo cambia en la beta). De culata es solo Hollis |
 | la regla | la regla (de veinte centímetros) | de Pedro | cap-02 | en cap-02 la regla es de Malena: «una regla de plástico transparente» |
 | el cardiólogo | el cardiólogo | médico de Pedro en Mar del Plata | cap-02 | sin nombre |
 | la calle Mitre | la Mitre; la calle Mitre | Bariloche | — | |
@@ -301,3 +301,12 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Duquesa | Duquesa | la ovejera del comandante de Gendarmería en el curso de Pedro de los noventa | cap-07 | dato de Pedro, quizá inventado (P-018) |
 | «Para la marciana» | «Para la marciana» | la tarjeta de los bombones que le dejan a Lucía en el escritorio | cap-07 | texto que se repite idéntico |
 | *papers* | *papers* | | cap-07 | en cursiva, en boca de Lucía («el alemán de los *papers*») |
+| MARINO | MARINO | nombre clave del informante del agregado legal (Zubiría, HS-09) | epígrafe de cap-01 | siempre en mayúsculas, sin comillas ni cursiva, también en la narración |
+| R. J. Teague | R. J. Teague | agregado legal ficticio de la embajada de EE. UU. en Buenos Aires (Legal Attaché), firmante de los memos del File BA-412 | epígrafe de cap-01 | firma completa en el primer y el último memo («R. J. Teague, Legal Attaché.»); en los demás, «R. J. T.» |
+| File BA-412 | File BA-412 | expediente de los memos de MARINO, seriales 1 a 41 (final), 1945-1953 | epígrafe de cap-01 | en los memos, en inglés; en la narración, «el expediente BA-412» |
+| U-977 | U-977 | submarino alemán rendido en Mar del Plata el 17/8/1945 (HECHO) | epígrafe de cap-02 | con guion, en redonda |
+| U-530 | U-530 | submarino del cajón; rendido en Mar del Plata el 10/7/1945 (HECHO) | epígrafe de cap-03 | con guion, en redonda; cap-00 no da el número |
+| Mar del Sud / Mar del Sur | «Mar del Sud» en documentos de época; «Mar del Sur» en la narración | balneario al sur de Mar del Plata | epígrafe de cap-02 | el memo de cap-02 usa la grafía de época (`investigacion/u-boats.md`, pregunta 5) |
+| Lüderitzbucht | Lüderitzbucht | el pueblo de la infancia de Vogel, en la costa de Namibia | epígrafe de cap-04 | con diéresis; «Lüderitz» para el lugar de hoy (cap-99) |
+| Inalco (memos) | «known locally as Inalco» | la casa sobre el lago que MARINO señala | epígrafe de cap-01 | los memos dicen «Lake Nahuel Huapi», nunca «Bariloche» |
+| «M. Freire, *La Sonda*» | «M. Freire, *La Sonda*» | cómo figura Malena en la casilla de Lucía (el segundo pedido de entrevista, cap-05) y en sus llamadas perdidas (cap-10) | cap-05 (beta) | texto que se repite idéntico; en cap-03 la llamada fue «Freire, de *La Sonda*» |

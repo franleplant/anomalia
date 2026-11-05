@@ -114,7 +114,7 @@ Ninguna en uso. R13 de lejos: la inclusión es un fragmento del mismo material (
 **En acción** (`final.md` §0): Lucía, con guantes de látex, fotografía un sello antes de tocarlo. Hace eco del epígrafe de cap-01 (un memo del FBI que busca a un hombre): el capítulo busca una caja.
 
 ## Gancho final
-**Revelación:** el sobre con la letra de su padre, «11/97. Ir: 0,62? no cierra. R. E.». La última línea es la letra, o una línea de Lucía sobre la letra; no un gesto de guardar ni una cifra anotada por ella.
+**Revelación:** el sobre con la letra de su padre, «11/97. Ir: 0,62? no cierra. R. E.». La última línea es la letra misma, transcripta; el reconocimiento («Lucía conocía esa letra mejor que la suya…») va antes, como lo vive ella: reconoce la mano y después lee (MEDIA-1 de `informes/estructura-parte-1.md`). No un gesto de guardar ni una cifra anotada por ella.
 
 ## Necesidades de investigación
 1. Cómo se archivaban los sobres de identificación de muestras en una caja de la CNEA de 1997 (carpeta aparte, sobre por posición de bandeja): verosimilitud.

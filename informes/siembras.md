@@ -2,7 +2,7 @@
 
 Generado por `herramientas/libro.py siembras`. Una siembra perdida es bloqueante: el escritor la restaura como corrección.
 
-- Promesas: 155 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 53
+- Promesas: 156 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 1 · sin texto todavía: 53
 
 ## Perdidas
 
@@ -10,7 +10,7 @@ Ninguna.
 
 ## Sin ancla
 
-Ninguna.
+P-152
 
 ## Densidad
 
@@ -20,13 +20,13 @@ Ninguna.
 | cap-01 | 18 | 1 |
 | cap-02 | 23 | 0 |
 | cap-03 | 18 | 5 |
-| cap-04 | 14 | 1 |
+| cap-04 | 15 | 1 |
 | cap-05 | 10 | 5 |
 | cap-06 | 9 | 0 |
-| cap-07 | 6 | 4 |
+| cap-07 | 7 | 4 |
 | cap-08 | 3 | 6 |
 | cap-09 | 2 | 1 |
-| cap-10 | 8 | 5 |
+| cap-10 | 9 | 5 |
 | cap-11 | 7 | 4 |
 | cap-12 | 4 | 1 |
 | cap-13 | 5 | 2 |
@@ -34,7 +34,7 @@ Ninguna.
 | cap-15 | 4 | 0 |
 | cap-16 | 2 | 1 |
 | cap-17 | 5 | 1 |
-| cap-18 | 4 | 8 |
+| cap-18 | 4 | 9 |
 | cap-19 | 3 | 8 |
 | cap-20 | 1 | 4 |
 | cap-21 | 3 | 1 |
@@ -46,7 +46,7 @@ Ninguna.
 | cap-27 | 3 | 5 |
 | cap-28 | 1 | 1 |
 | cap-29 | 4 | 3 |
-| cap-30 | 5 | 11 |
+| cap-30 | 5 | 12 |
 | cap-31 | 3 | 4 |
 | cap-32 | 0 | 12 |
 | cap-33 | 1 | 15 |
@@ -58,7 +58,7 @@ Ninguna.
 | cap-99 | 0 | 14 |
 
 - Capítulos sin siembras: cap-25, cap-26, cap-32, cap-36, cap-37, cap-99
-- Capítulos con más de seis siembras: cap-00, cap-01, cap-02, cap-03, cap-04, cap-05, cap-06, cap-10, cap-11
+- Capítulos con más de seis siembras: cap-00, cap-01, cap-02, cap-03, cap-04, cap-05, cap-06, cap-07, cap-10, cap-11
 
 ## Huecos de más de 12 capítulos entre toques de una promesa
 
@@ -153,3 +153,4 @@ Ninguna.
 - P-144: de cap-11 a cap-36 (25 capítulos sin tocarla)
 - P-149: de cap-05 a cap-25 (20 capítulos sin tocarla)
 - P-151: de cap-03 a cap-20 (17 capítulos sin tocarla)
+- P-152: de cap-04 a cap-18 (14 capítulos sin tocarla)

@@ -92,6 +92,7 @@ Ninguna.
 - **P-061** El parte del periscopio: el parte de vigía del 18 de julio de 1945 con la letra de Zubiría y la firma de Javier (paga cap-00; vuelve en cap-26).
 - **P-017** releído: "Freire, P. Candidato." explica el auto de 1996 desde el lado de la Custodia.
 - **P-114** (progreso) «El chico guardó la astilla» (cap-00, cap-04, cap-07): la línea «Rev. 9/70. […] Se deja.» debajo de "Confiable" dice que la Custodia sabía de la astilla y eligió dejarla (beat 5).
+- **P-152** (progreso) «Por qué ahora y no en ochenta años» (cap-04): la misma línea contesta la mitad, que la conocían desde 1970 y la dejaron; la otra mitad (por qué este año) queda para cap-30. Pedro no la une en voz alta.
 - **P-081** La cuota atrasada de Los Tilos: la de mayo, paga en efectivo "por un señor muy amable" (beat 12; eco del deck por donde Pedro esquivaba a la recepcionista en cap-02). Pedro no pregunta quién: el lector lo sabe.
 
 ## Pistas

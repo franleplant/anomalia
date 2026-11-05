@@ -46,7 +46,7 @@ Clima: otoño atlántico, viento del sur, 10 a 15 °C.
 - **Decisión:** no nombrarle a su madre su llamada del jueves (la culpa, callada). Costo: lo sabe y no lo dice.
 
 ## Beats
-1. **El extractor.** El péndulo balanceándose colgado de la campana del extractor; la astilla contra la pesa; Pedro con el cronómetro, contando la vereda (la ventana, "cumplió"); ella le pide que se calle y apoya la mano desnuda. En el margen, la cuenta que hizo antes con los números de Gastón y su 25: "MdP: 18,8".
+1. **El extractor.** Apertura en diálogo: la primera línea es la de Lucía pidiéndole a Pedro que se calle (corta, de usted); después, el péndulo balanceándose colgado de la campana del extractor; la astilla contra la pesa; Pedro con el cronómetro, que estaba contando la vereda (la ventana, "cumplió"); ella apoya la mano desnuda. En el margen, la cuenta que hizo antes con los números de Gastón y su 25: "MdP: 18,8".
 2. **La cifra.** Sesenta segundos; suelta; 17 min 20 s. Vuelve con las lanchas amarillas en otro lugar de la ventana. Escribe: «más hondo: confirma. Y algo más: ¿el mar?» (PF-04).
 3. **La llave.** Con el teléfono de Pedro llama a Susana: los cuadernos, el garaje, "la mitad". Mientras espera que atienda, mete la mano en el bolsillo derecho de la campera, el del broche, la misma campera de la cena del jueves 23 de abril, y encuentra una llave que no es suya: la del garaje, con el cartoncito atado con hilo de bordar que dice «Garaje» con la letra de su madre (P-058). Ella se acuerda del golpecito seco del broche en la puerta, en una línea, sin explicar (deriva de cap-03, A-3 y N-8: la página de cap-03 no muestra entrar la llave y esta línea la confirma para el lector apurado). Susana tarda, pregunta si come, dice "tu padre" y no termina; los cuadernos, donde siempre. Al pasar, sin que Lucía pregunte: «Vino el gasista. Está azul.» (P-113 pago).
 4. **El Geiger.** Viernes. El Geiger del grupo y su fuente de verificación: conteo de fondo, conteo con la fuente. Lucía apoya la mano en la astilla junto a la fuente y piensa en esa radiación: el Geiger cae a cero (R6). Vuelve a los 11 minutos.
@@ -109,7 +109,7 @@ El lector aprende que el objeto congela, no anula; y que el campo importa. Ningu
 R5 (congela, no empuja), R6 (blindaje del cesio), R8 (más hondo, menos costo). R3: Lucía elige el efecto con lo que piensa.
 
 ## Apertura
-**En acción:** el péndulo que se balancea colgado del extractor. Distinta de cap-11 (imagen quieta).
+**En diálogo:** Lucía le pide a Pedro que se calle; enseguida, el péndulo que se balancea colgado del extractor. Distinta de cap-11 (imagen quieta) y de cap-13 (documento). Cambia de acción a diálogo para que la Parte Dos no pase el 50 % de aperturas en narración (BAJA-6 de `informes/estructura-parte-1.md`).
 
 ## Gancho final
 **Dato:** se llevaron los cuadernos de Raúl; ella sabe por qué y no lo dice. Distinto de cap-11 (peligro).
