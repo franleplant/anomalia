@@ -1,5 +1,7 @@
 # Alternativas: la revelación de mitad
 
+> **Nota del 2026-11-05** (`informes/respuesta-notas-fran-2026-11-05.md`): desde las notas de Fran, Pedro ya no tiene cardiopatía. Este archivo es historia de una decisión ya tomada: donde dice corazón, *stents*, pastillas o infarto, la biblia vigente dice el cuerpo y el agua fría (Pedro nada todo el año y aguanta; la pista falsa de su sacrificio sale de esa fuerza) y la mano derecha dañada por el agua a cinco grados (`biblia/personajes.md`, `biblia/final.md`, `escaleta/plan-general.md` §12). No se reescribe el resto.
+
 Decisión grande de la Fase 1 (`workflow.md`, Alternativas). Tres maneras genuinamente distintas de hacer llegar al lector la revelación que pide `biblia/layout.md` para la Parte Tres: **la nave no está muerta, y viene grabando a todos los que la tocaron, nazis incluidos**. El juez elige una; la elegida se aplica en la capa 5 (`biblia/revelaciones.md`) y en el plan.
 
 **Lo que las tres respetan.**

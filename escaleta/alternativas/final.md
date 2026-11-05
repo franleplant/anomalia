@@ -1,5 +1,7 @@
 # Alternativas: el final
 
+> **Nota del 2026-11-05** (`informes/respuesta-notas-fran-2026-11-05.md`): desde las notas de Fran, Pedro ya no tiene cardiopatía. Este archivo es historia de una decisión ya tomada: donde dice corazón, *stents*, pastillas o infarto, la biblia vigente dice el cuerpo y el agua fría (Pedro nada todo el año y aguanta; la pista falsa de su sacrificio sale de esa fuerza) y la mano derecha dañada por el agua a cinco grados (`biblia/personajes.md`, `biblia/final.md`, `escaleta/plan-general.md` §12). No se reescribe el resto.
+
 Decisión grande de la capa 5 (`workflow.md`, Fase 1: "el final, el sacrificio, la revelación de mitad, el vuelco de la Parte Cuatro y el giro del epílogo"). Tres finales para el clímax (caps. 32 a 34) y la elección de Lucía, con su efecto sobre la caída (caps. 35 a 38). Los dos jueces eligen; la elegida pasa a `decisiones.md` y reescribe `biblia/final.md`.
 
 **Qué se decide acá y qué no.** Acá: dónde se resuelve el clímax, qué elige Lucía (liberar o enterrar, y cómo), qué reglas combina, qué le pasa al objeto, dónde queda Pedro frente a la Armada y cómo cambia la caída. El nombre de quien se sacrifica se decide en `escaleta/alternativas/sacrificio.md`. Cada alternativa indica qué sacrificio le queda natural, sin cerrarlo.

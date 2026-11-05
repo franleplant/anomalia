@@ -1,5 +1,7 @@
 # Alternativas: el sacrificio
 
+> **Nota del 2026-11-05** (`informes/respuesta-notas-fran-2026-11-05.md`): desde las notas de Fran, Pedro ya no tiene cardiopatía. Este archivo es historia de una decisión ya tomada: donde dice corazón, *stents*, pastillas o infarto, la biblia vigente dice el cuerpo y el agua fría (Pedro nada todo el año y aguanta; la pista falsa de su sacrificio sale de esa fuerza) y la mano derecha dañada por el agua a cinco grados (`biblia/personajes.md`, `biblia/final.md`, `escaleta/plan-general.md` §12). No se reescribe el resto.
+
 Decisión grande de `workflow.md`, Fase 1 ("Alternativas"). Requisito 3 de `biblia/layout.md`: alguien querido por el lector paga el precio más alto, por decisión propia y coherente con su arco; duele, se siente inevitable mirado hacia atrás, está sembrado desde la Parte Uno; nada de muerte por shock ni de muerte que se revierte.
 
 Las tres respetan lo ya fijado: Lucía elige liberar (cap-33) con la cadena de manos; Ibarra, fuera de la cadena, aplica la orden permanente de clausura (P-026, P-027); nada de reglas nuevas en el clímax (`biblia/sistema.md`). Cambian **quién** paga, **qué** paga y **con qué regla**: la 1 es el cuerpo que sostiene (quietud, R5 y R11), la 2 es el precio del testimonio mismo (el foco de la liberación, R10 y R11), la 3 se paga en la moneda del objeto, el tiempo, y no es una muerte (cadena de dos, R9 y R10). Nombres según los renombres de capa 4 (`decisiones.md`, 2026-11-02).
