@@ -44,10 +44,10 @@ Escena 1: 600. Escena 2: 1.000. Escena 3: 1.200.
 
 ### Escena 3 — Los relojes, la lancha y la carta (noche)
 - **Meta:** poner los relojes en hora y acostarse.
-- **Obstáculo:** contra la señal horaria de la radio, atrasan otra vez, y el de la cocina mucho más (la única cifra del capítulo, y es trama). Antes de cerrar la cortina, frente a la ladera, una lancha con las luces apagadas.
+- **Obstáculo:** contra la señal horaria de la radio, el de la cocina, el que él tocó a la tarde, está doce minutos atrás (la única cifra del capítulo, y es trama); el de pared, que no tocó, está en hora (`sistema.md` §9). Antes de cerrar la cortina, frente a la ladera, una lancha con las luces apagadas.
 - **Giro:** no es la visita: alguien busca la ladera sin pasar por él.
 - **Resultado:** no, y además. No se acuesta; y además entiende que si buscan sin preguntarle, lo que él calla ya no protege a nadie.
-- **Decisión:** cerrar la cortina sin apagar la luz y escribirle a la física, de espaldas a la ventana; quemar dos borradores; guardar el tercero en el cajón, debajo del reloj de su padre, y no mandarlo. Costo: nada todavía; es la decisión que no termina de tomar. Pregunta moral: "el que ve, calla, o lo callan".
+- **Decisión:** cerrar la cortina sin apagar la luz y escribirle a la física, de espaldas a la ventana; quemar dos borradores; guardar el tercero en el cajón de arriba de la cómoda, entre los pañuelos, debajo del reloj de su padre, y no mandarlo. Costo: nada todavía; es la decisión que no termina de tomar. Pregunta moral: "el que ve, calla, o lo callan".
 - **Pausa (la única del capítulo):** la página de testigo de la Parte (`plan-general.md` §9.3), con el reloj de pared abierto y la yema del dedo en la aguja: en el idioma de Tomás (el usted, el agua, la madera, un refrán, *acaso* una vez), lo que la ladera le cobra no se lo lleva para gastarlo, se lo lleva para guardarlo, por cuotas, como una deuda que no prescribe; la tierra que se cerró no olvidó nada de esa noche, ni a su padre con las manos negras, ni al hombre que pedía ayuda, ni al chico que retrocedió; no habla, no acusa, no perdona: se acuerda. Sin reglas, sin datos, sin nombrar la cueva ni el casco. Una página, no más.
 
 ## Beats
@@ -57,11 +57,11 @@ Escena 1: 600. Escena 2: 1.000. Escena 3: 1.200.
 4. **El té.** Las dos sillas, las masas en el plato, la Chola en la falda, el té que se enfría en la mano.
 5. **La ventana.** De pie en la ventana; "va a pasar algo"; la vista que se le va a la ladera (P-060); otra luz sobre la mesa, las piernas duras.
 6. **La gata.** La Chola en la taza del visitante; el reto; el usted que vuelve; la masa despreciada (respiro). El reloj de la cocina, atrasado a la hora del cuerpo (P-047).
-7. **El chofer de 1996.** Dos frases: un mayo, un muchacho de uniforme que no bajó del auto y lo miró por el parabrisas mientras el visitante tomaba el té (P-017). Y la pregunta de siempre del visitante, «¿Se acuerda de algo, don Tomás?», sin respuesta (P-048).
+7. **El chofer de 1996.** Dos frases: un mayo, un muchacho de uniforme que no bajó del auto y lo miró por el parabrisas mientras el visitante tomaba el té (P-017). Y la pregunta de siempre del visitante, al irse, «¿Se acuerda de algo, don Tomás?»; Tomás contesta con otra pregunta (si no quiere llevarse unas masas para el viaje), sin gastar el pago de P-048.
 8. **La mesa servida.** A la caída de la tarde tapa las masas con un repasador.
-9. **Los relojes.** De noche, con la radio, pone los relojes en hora uno por uno; atrasan más que nunca. La página de testigo.
+9. **Los relojes.** De noche, con la radio, pone los relojes en hora: el de la cocina, doce minutos atrás; el de pared, en hora. La página de testigo (PF-07 sostenida: «Creía que era la muerte»).
 10. **La lancha.** Antes de cerrar la cortina: frente a la ladera, sin luces, una lancha que no es la visita (P-120). Cierra la cortina; la luz queda prendida.
-11. **La carta.** De espaldas a la ventana, entre las dos tazas frías, con pluma: dos borradores a la estufa; el tercero: «Sé dónde está lo que usted busca.» y «P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.», la fecha, sin firma (P-076). Al cajón, debajo del reloj de Anselmo. Gancho: el cajón que se cierra.
+11. **La carta.** De espaldas a la ventana, entre las dos tazas frías, con pluma: dos borradores a la estufa; el tercero: «Sé dónde está lo que usted busca.» y «P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.», la fecha, sin firma (P-076). Al cajón de arriba de la cómoda, entre los pañuelos, debajo del reloj de Anselmo. Gancho: el cajón que se cierra.
 
 ## Emoción
 - **Pregunta que tira el capítulo:** por qué no vino el visitante, y quién anda de noche frente a la ladera.
@@ -87,7 +87,7 @@ Ninguna.
 - **P-047** Los relojes atrasados; la posdata.
 - **P-048** «¿Se acuerda de algo, don Tomás?»
 - **P-060** Los minutos que pierde Tomás mirando la ladera.
-- **P-076** La carta del 3 de mayo, en el cajón, debajo del reloj de Anselmo.
+- **P-076** La carta del 3 de mayo, en el cajón de arriba de la cómoda, debajo del reloj de Anselmo.
 - **P-120** La lancha sin luces frente a la ladera.
 - **P-020** (progreso) Inalco, por el extranjero y por la tele.
 

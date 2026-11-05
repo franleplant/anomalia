@@ -74,7 +74,7 @@ La playa de la galería sobre el Brazo Última Esperanza; miércoles 22 de julio
 - **Alivio físico y miedo** en los beats 4 a 6: el lector reconoce la taza de cap-29 y la gota de cap-22 convertidas en un plan; la piedra blanca carga la piedra que Lucía marcó con la linterna en la cámara. Medio: el ritmo (la cuenta en frases cortas, con unidades).
 - **Desamparo** en los beats 7 y 8: Lucía vuelve sin la hora y lee su propia noche en la letra de otro. Medio: el objeto cargado (el cronómetro de Raúl en la mano de Gastón).
 - **Justicia fría** en los beats 9 y 10: los que vinieron a llevárselo o a entrar quedan quietos en ella; los que podían golpear no golpean, cada uno por cálculo propio. Kreimer en el agua carga cap-01 (las facturas), cap-25 y cap-26 (el cronómetro sobre el escritorio). Subtexto: Lucía no lo perdona y lo deja trabajar.
-- **Conmoción** en el beat 11: "Me acuerdo de todo", dicho a un hombre que no lo oye, paga cap-14 ("¿Se acuerda de algo, don Tomás?") y cap-27 (el último té en vaso de plástico). Medio: la omisión (nadie le contesta).
+- **Conmoción** en el beat 11: "Me acuerdo de todo", dicho a un hombre que no lo oye, paga cap-06 («Le preguntaban, y él no se acordaba de nada, y el año pasaba.»: su versión oficial, que esta línea desmiente) y cap-14 ("¿Se acuerda de algo, don Tomás?") y cap-27 (el último té en vaso de plástico). Medio: la omisión (nadie le contesta).
 
 ## Respiro
 La peregrina de Cosquín, setenta años, que reparte mate entre turnos a gente cuyo nombre no sabe y les pregunta a todos si es dulce o amargo. Y la letra de Gastón en los huecos de la planilla: anota las horas con la precisión de un geofísico y, al lado de una, "Kp 0. Noche de sobra quieta.", que Lucía lee al volver.
