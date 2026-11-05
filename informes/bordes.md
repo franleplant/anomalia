@@ -10,7 +10,7 @@ Generado por `herramientas/libro.py bordes`: título, primer y último párrafo 
 - cap-03: El tercer plato
 - cap-04: Disculpe, capitán
 - cap-05: La física de los marcianos
-- cap-06: El primer domingo de mayo
+- cap-06: La loza buena
 - cap-07: La faja
 
 ## cap-00: Testigos
@@ -27,31 +27,33 @@ Tomás no contestó. Miró la ladera. Tenía el reloj de su padre en la mano, fr
 
 ## cap-01: El lote
 
-Apertura: narración · cierre: narración
+Apertura: narración · cierre: narración+corta
 
 **Primer párrafo**
 
-Lucía fotografió el sello antes de tocarlo. Apoyó los codos en la caja vecina para que el teléfono no se le moviera, sacó una foto de frente y otra con la linterna rasante, que hacía saltar en el lacre el relieve de cada letra, y recién entonces leyó lo que decía:
+Lucía fotografió el sello antes de tocarlo. Sacó tres fotos con el teléfono, de frente, de perfil y desde arriba, con los guantes de látex puestos y el codo clavado en la rodilla para que la mano no le moviera el foco. El lacre había sido rojo y ya era marrón, del diámetro de una moneda grande, y las letras en relieve se leían sin lupa: «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO». Después fotografió la caja entera. Era de plomo, de ese gris sin brillo que el plomo toma cuando pasa años sin que nadie lo agarre, con las aristas abolladas por golpes ajenos. Sobre la tapa, alguien había pintado a pincel un trébol de tres aspas, y una de las aspas le había salido más gorda que las otras dos. De una manija colgaba, atada con alambre, una etiqueta de cartón: H-41.
 
 **Último párrafo**
 
-Lucía conocía esa letra mejor que la suya. La había leído en los boletines del colegio, en las listas de los sábados que quedaban pegadas en la heladera, en la tarjeta de sus quince años, en los márgenes de un libro de óptica que su padre nunca devolvió a la biblioteca del Balseiro y en el reverso de una foto de los dos en la playa del lago, donde había anotado la fecha, la hora y la temperatura del agua. Era apretada e inclinada hacia adelante, con las cifras más chicas que las letras y la R cerrada de un solo movimiento. El signo de pregunta estaba repasado dos veces. El resto lo había escrito de un solo trazo, y en ninguna de las cifras el lápiz se había movido de más.
+A lápiz, con la letra de su padre: «11/97. Ir: 0,62? no cierra. R. E.».
 
 ## cap-02: La casa del Puerto
 
-Apertura: documento · cierre: diálogo
+Apertura: documento · cierre: narración
 
 **Primer párrafo**
 
-> Residencia Los Tilos. Mar del Plata, 15 de abril de 2026.
+> Residencia Los Tilos. Administración.
+>
+> SEGUNDO AVISO
 
 **Último párrafo**
 
-—De Prensa del Centro —dijo Malena, y cortó.
+La leyó desde el título, sentado en el piso del pasillo con la espalda contra la pared, entera, despacio, hasta llegar al nombre de la física que no había querido hacer declaraciones.
 
 ## cap-03: El tercer plato
 
-Apertura: diálogo · cierre: narración
+Apertura: diálogo · cierre: documento
 
 **Primer párrafo**
 
@@ -59,7 +61,7 @@ Apertura: diálogo · cierre: narración
 
 **Último párrafo**
 
-En la pantalla seguía la tercera línea, con su usuario y su contraseña, que no sabía nadie, y su manera de numerar los archivos. La sesión había durado una hora y veintiocho minutos.
+> 22/04/2026 · 03.12 · 04.40 · letchart · S114_perfil_04
 
 ## cap-04: Disculpe, capitán
 
@@ -67,11 +69,11 @@ Apertura: narración · cierre: narración
 
 **Primer párrafo**
 
-Pedro desató el pañuelo sobre la tapa de la lata, que había dado vuelta en la mesa de plástico para que sirviera de bandeja, y abrió el algodón hacia los cuatro costados. La astilla quedó en el medio, al sol del mediodía. Antes del almuerzo Rosa había hecho lugar arriba del ropero de su padre, corriendo un paquete de pañales y una frazada que olía a naftalina, y le había dicho que la lata, antes de subir, podía tomar un poco de aire afuera, que le iba a hacer bien.
+Pedro escribió «Zubiría» con letra de imprenta y la cadera le cobró el gesto. El mostrador de la biblioteca de la Base estaba hecho para hombres más bajos o más jóvenes, y para llenar la hoja había que inclinarse sobre él con el peso en una pierna; la que le tocó fue la del golpe. Se enderezó, esperó a que el tirón le bajara hasta la rodilla y se fuera, y siguió. En el renglón de «Documentación solicitada» quedó escrito: «Zubiría, A., Informaciones Navales, 1945». Más abajo, con más espacio que ningún otro renglón, estaba «Motivo». Lo dejó en blanco.
 
 **Último párrafo**
 
-El viernes, antes del alba, Pedro bajó con el bolso y el pañuelo en el bolsillo de la campera. La ciudad estaba vacía de feriado y el viento había rolado al oeste. En la esquina de la Juan B. Justo esperó a que el semáforo, que titilaba en amarillo para nadie, le diera algo que obedecer; puso primera y dobló hacia el oeste.
+Salió el viernes antes del alba, con la ciudad cerrada por el feriado y los semáforos en amarillo intermitente. El pañuelo de su padre, anudado todavía, lo sacó de la campera en el estacionamiento y lo puso en el asiento del acompañante, agarrándolo por la tela. El corazón le debía un minuto desde la cocina del Puerto, uno que se había llevado sin pedirle permiso ni avisar, y Pedro, que le había reclamado haberes atrasados a la Armada durante años con resultado parejo, no tenía muchas esperanzas de cobrarlo. Tomó la 226 hacia el oeste. Antes de la primera rotonda frenó en la banquina, se estiró por encima de la palanca de cambios, sacó el cinturón del acompañante, se lo pasó por encima al pañuelo y lo trabó en el enganche y lo ajustó.
 
 ## cap-05: La física de los marcianos
 
@@ -80,26 +82,30 @@ Apertura: documento · cierre: diálogo
 **Primer párrafo**
 
 > Comisión Nacional de Energía Atómica. Centro Atómico Constituyentes. Laboratorio de Química analítica.
+>
+> Informe de análisis N.º QA-2026-0388. Hoja 1 de 2.
+>
+> Solicitante: Dra. L. Etchart (Centro Atómico Bariloche). Muestra: S-114-B. Fragmento de roca incluido en resina epoxi, aprox. 1 mm, con inclusión opaca visible. Recibida el 21/4/2026. Antecedentes: no se informan.
 
 **Último párrafo**
 
-—Una piedra no tiene de dónde sacar calor —dijo, en voz alta, más para ella que para él—. Se pone a la temperatura de lo que tiene alrededor, siempre, sin excepciones, en diez minutos si es así de chica. Esta lleva diez minutos en una baranda a dos grados y no se enfrió nada. Y usted me dice que estuvo ochenta años en una caja. —Levantó la vista hacia él por primera vez desde que había salido con el termómetro—. Entonces hace ochenta años que esto está prendido.
+—Una piedra no tiene de dónde sacar calor, señor Freire. Se pone a la temperatura de lo que tiene alrededor y se queda ahí. Esta lleva diez minutos en una baranda mojada, a dos grados, y sigue tres grados y medio arriba de la madera. Si estuvo así ochenta años en una caja, hace ochenta años que saca calor de algún lado, y no hay ningún lado.
 
-## cap-06: El primer domingo de mayo
+## cap-06: La loza buena
 
 Apertura: narración · cierre: narración
 
 **Primer párrafo**
 
-Las dos tazas estaban sobre la mesa de la cocina desde antes de las nueve, boca arriba en sus platos, vacías, y en el vidrio de la ventana, encima de ellas, estaba la ladera de enfrente, con la niebla de la mañana todavía enganchada en los árboles de arriba. Tomás las había bajado del aparador a oscuras, junto con la azucarera de tapa y los platitos de postre, y las había lavado con el agua de la pava aunque estaban limpias, porque un año entero en el estante le dejaba a la loza un polvo que no se veía y que se sentía en la boca. Era la loza buena, la de la guarda de espigas, que su madre había traído de Puerto Montt en un cajón lleno de viruta y que desde 1953 no salía del aparador más que un domingo por año.
+Las dos tazas estaban sobre la mesa de la cocina, boca arriba y vacías, cada una en su platito, con la guarda de espigas hacia afuera; detrás de ellas, en el vidrio de la ventana, estaba la ladera de enfrente, negra todavía en la parte de abajo, donde la escarcha no se había ido, y tocada arriba, entre los coihues, por la primera luz. Tomás las había bajado del aparador antes de que aclarara y las había lavado con agua de la pava aunque estaban limpias, porque en un año el aparador juntaba un polvo que se sentía en el primer trago. Eran de su madre. Las había traído de Puerto Montt en la falda, por los tres lagos del cruce, y en Puerto Montt habían sido la loza de todos los días, un ascenso que les había costado una muerte y que las tazas llevaban sin ninguna vanidad; en esa casa bajaban del aparador una tarde por año. Las secó con el repasador de hilo, levantó la azucarera para ver si tenía, y la dejó entre las dos.
 
 **Último párrafo**
 
-Sin la luz de adentro, el vidrio dejó de devolverle la cara y apareció el Brazo entero, negro, con la ladera más negra encima. El motor se calló, volvió a andar en el mismo lugar, y el brillo apareció una vez más sobre el agua, quieto, y se apagó.
+No la firmó. Esperó a que secara, la dobló y fue con ella al dormitorio. En el cajón de arriba de la cómoda, entre los pañuelos, estaba el reloj de bolsillo de su padre, el de tapa de níquel, con su tiento. Tomás lo levantó por el tiento, puso la carta en el fondo del cajón y el reloj encima, y empujó el cajón con las dos manos hasta que la madera, hinchada con la humedad de mayo, lo dejó entrar.
 
 ## cap-07: La faja
 
-Apertura: diálogo · cierre: narración
+Apertura: diálogo · cierre: narración+corta
 
 **Primer párrafo**
 
@@ -107,5 +113,5 @@ Apertura: diálogo · cierre: narración
 
 **Último párrafo**
 
-Por debajo de la puerta entró una raya de luz amarilla. Se movía. Venía del lado de la escalera, crecía sobre las baldosas y temblaba con el paso de alguien que caminaba con una linterna en la mano. Pedro oyó los pasos: suela de goma, lentos, con el compás de alguien que hacía esa ronda todas las noches. La raya se alargó hasta tocarle la punta de los zapatos. Los pasos se callaron del otro lado de la puerta.
+Contó las salidas. Había una, y estaba al lado de la mano. Entonces hizo la cuenta, que era lo único que sabía hacer en ese momento, en el orden de la Escuela: situación, misión, lo que tiene el otro. En la garita, sobre una tabla de madera, había una planilla con dos nombres, el suyo y el de ella, y en la columna del egreso un blanco. La ronda ya había pasado una vez por el pasillo de arriba, con la linterna en el piso. Iba a volver.
 

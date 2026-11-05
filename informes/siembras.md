@@ -2,7 +2,7 @@
 
 Generado por `herramientas/libro.py siembras`. Una siembra perdida es bloqueante: el escritor la restaura como corrección.
 
-- Promesas: 160 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 118
+- Promesas: 162 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 52
 
 ## Perdidas
 
@@ -17,16 +17,16 @@ Ninguna.
 | ID | siembras | pagos |
 |---|---|---|
 | cap-00 | 24 | 1 |
-| cap-01 | 19 | 1 |
+| cap-01 | 20 | 1 |
 | cap-02 | 28 | 1 |
 | cap-03 | 20 | 5 |
-| cap-04 | 10 | 1 |
-| cap-05 | 10 | 7 |
+| cap-04 | 12 | 2 |
+| cap-05 | 11 | 7 |
 | cap-06 | 9 | 0 |
-| cap-07 | 7 | 5 |
+| cap-07 | 8 | 5 |
 | cap-08 | 4 | 6 |
 | cap-09 | 2 | 1 |
-| cap-10 | 9 | 5 |
+| cap-10 | 9 | 6 |
 | cap-11 | 7 | 4 |
 | cap-12 | 4 | 1 |
 | cap-13 | 5 | 2 |
@@ -34,8 +34,8 @@ Ninguna.
 | cap-15 | 4 | 0 |
 | cap-16 | 2 | 1 |
 | cap-17 | 5 | 1 |
-| cap-18 | 4 | 9 |
-| cap-19 | 3 | 8 |
+| cap-18 | 4 | 10 |
+| cap-19 | 4 | 8 |
 | cap-20 | 1 | 4 |
 | cap-21 | 3 | 1 |
 | cap-22 | 3 | 17 |
@@ -46,7 +46,7 @@ Ninguna.
 | cap-27 | 3 | 5 |
 | cap-28 | 1 | 1 |
 | cap-29 | 4 | 3 |
-| cap-30 | 5 | 12 |
+| cap-30 | 5 | 13 |
 | cap-31 | 3 | 4 |
 | cap-32 | 0 | 12 |
 | cap-33 | 1 | 15 |
@@ -79,6 +79,7 @@ Ninguna.
 - P-021: de cap-11 a cap-26 (15 capítulos sin tocarla)
 - P-022: de cap-01 a cap-20 (19 capítulos sin tocarla)
 - P-023: de cap-12 a cap-30 (18 capítulos sin tocarla)
+- P-024: de cap-06 a cap-22 (16 capítulos sin tocarla)
 - P-025: de cap-06 a cap-22 (16 capítulos sin tocarla)
 - P-026: de cap-00 a cap-18 (18 capítulos sin tocarla)
 - P-027: de cap-14 a cap-34 (20 capítulos sin tocarla)
@@ -130,7 +131,7 @@ Ninguna.
 - P-109: de cap-00 a cap-24 (24 capítulos sin tocarla)
 - P-110: de cap-00 a cap-27 (27 capítulos sin tocarla)
 - P-111: de cap-00 a cap-18 (18 capítulos sin tocarla)
-- P-115: de cap-02 a cap-19 (17 capítulos sin tocarla)
+- P-115: de cap-04 a cap-19 (15 capítulos sin tocarla)
 - P-119: de cap-05 a cap-37 (32 capítulos sin tocarla)
 - P-122: de cap-05 a cap-26 (21 capítulos sin tocarla)
 - P-123: de cap-07 a cap-26 (19 capítulos sin tocarla)
@@ -156,3 +157,4 @@ Ninguna.
 - P-151: de cap-03 a cap-20 (17 capítulos sin tocarla)
 - P-152: de cap-02 a cap-18 (16 capítulos sin tocarla)
 - P-155: de cap-05 a cap-25 (20 capítulos sin tocarla)
+- P-157: de cap-04 a cap-18 (14 capítulos sin tocarla)

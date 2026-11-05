@@ -11,9 +11,9 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 | cap-04 | 4488 | 0.94 | 18.3 | 0.81 | 34.2 | 1.07 | 0.31 | 0.67 | 0.45 | 0.45 | 0.0 | 5 | 567 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:lexico_1k↓, ref:cautelas_1k↑, ref:mente_1k↓ |
 | cap-05 | 6403 | 1.07 | 18.1 | 0.8 | 34.2 | 1.17 | 0.36 | 0.0 | 0.31 | 0.31 | 0.31 | 4 | 854 | documento | diálogo | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-06 | 2937 | 0.98 | 22.2 | 0.99 | 57.5 | 1.13 | 0.08 | 0.0 | 0.0 | 0.68 | 0.0 | 3 | 955 | narración | narración | oracion_media↑, parrafo_media↑, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:cautelas_1k↑, ref:mente_1k↓ |
-| cap-07 | 4775 | 0.87 | 16.9 | 0.95 | 30.8 | 1.19 | 0.25 | 0.0 | 0.42 | 0.21 | 0.21 | 3 | 824 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
-| **media** | | | 18.82 | 0.99 | 38.11 | 1.14 | 0.24 | 0.28 | 0.35 | 0.41 | 0.07 | | | | | |
-| **σ** | | | 1.6 | 0.26 | 9.36 | 0.11 | 0.12 | 0.27 | 0.18 | 0.2 | 0.12 | | | | | |
+| cap-07 | 4777 | 0.87 | 17.3 | 0.93 | 31.0 | 1.18 | 0.25 | 0.0 | 0.42 | 0.21 | 0.21 | 3 | 825 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| **media** | | | 18.88 | 0.98 | 38.14 | 1.14 | 0.24 | 0.28 | 0.35 | 0.41 | 0.07 | | | | | |
+| **σ** | | | 1.53 | 0.26 | 9.34 | 0.11 | 0.12 | 0.27 | 0.18 | 0.2 | 0.12 | | | | | |
 | **referencia humana** | | | 24.8 | 0.64 | 98.2 | 0.34 | 0.0 | 0.85 | 1.7 | 0.0 | 2.54 | | | | | |
 
 ## Léxico del §1.2 en el libro (más de 8 usos en total es demasiado)
