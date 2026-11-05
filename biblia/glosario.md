@@ -50,11 +50,11 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Lucía Etchart | Lucía (Etchart) | física del Centro Atómico Bariloche; protagonista de 2026 | cap-01 | |
 | Kreimer | Kreimer (Osvaldo) | maestro de Lucía; asesor del directorio para el lote Huemul | cap-01 | en documentos «O. Kreimer» |
 | el técnico | el técnico (de Protección Radiológica) | | cap-01 | sin nombre |
-| el estudiante del Balseiro | el estudiante (del Balseiro) | hace horas en la sala del TOF-SIMS; trabaja con silicio | cap-01 | sin nombre en página; si se lo nombra, es N. Larrea, usuario «nlarrea» (`decisiones.md`, A-5 de cap-03) |
+| el estudiante del Balseiro | el estudiante (del Balseiro) | hace horas en la sala del TOF-SIMS; trabaja con silicio | cap-01 | sin nombre en página; si se lo nombra, es N. Larrea, usuario «nlarrea» (`decisiones.md`, A-5 de cap-03); veintitrés años (cap-03, en boca de Gastón: «Tiene veintitrés años y ya escribe como un expediente.») |
 | el Centro | el Centro | Centro Atómico Bariloche | cap-01 | mayúscula |
 | Centro Atómico Bariloche | Centro Atómico Bariloche | | — | en la narración, «el Centro» |
 | el Balseiro | el Balseiro | Instituto Balseiro; en 1997 llamaban de ahí preguntando por Raúl | cap-01 | |
-| la Bustillo | la Bustillo | avenida Bustillo | — | |
+| la Bustillo | la Bustillo | avenida Bustillo | cap-03 | |
 | Protección Radiológica | Protección Radiológica | sector del Centro | cap-01 | mayúsculas iniciales |
 | la Marina / la Armada | la Marina, la Armada |  | cap-00 |  |
 | la gerencia | la gerencia | la del Centro | cap-01 | minúscula (`hoja-de-estilo.md`); las fichas escriben «Gerencia»: manda la hoja |
@@ -84,7 +84,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | disposición final | disposición final | el destino final del lote que fija la gerencia; en 1997, el estarcido de las tres cajas que nunca se dispusieron; en 2026 resulta ser la **entrega del lote a la Armada** el lunes 11 de mayo (cap-05), que no se hace (cap-10: depósito judicial) | cap-01 | en minúscula y sin comillas en la narración; desde cap-05, «la entrega» o «la entrega a la Armada» (ALTA-6 de `informes/respuesta-estructura-parte-1.md`); nunca «destrucción» |
 | H-9 | H-9 | hasta 1997, la piedra del asiento 88 del inventario de 1953 («tibia al tacto»), con una astilla negra del choque incrustada en el borde; desde 1997, cuando Raúl parte la piedra y la astilla se le suelta en los dedos, la astilla sola, en una caja de plomo con el rótulo «H-9 — 1997» (cap-18, cap-36); lo que quedó de la piedra es S-114 (`decisiones.md`, G-1 de P-145, 2026-11-05; P-098, P-145, P-156) | cap-01 | con guion; en página: el asiento 88 y el rótulo del sobre (cap-01), la línea de Lucía «En el cincuenta y tres esta piedra se llamaba H-9 y estaba tibia. Ahora no.» (cap-08) |
 | S-114 | S-114 | roca clara de once milímetros por siete, con una inclusión gris oscura cerca de un borde y un grano opaco de unos diez micrones; lo que quedó de la piedra H-9 después de que Raúl la partió en 1997 (el grano, en el borde de la fractura; ya sin la astilla, por eso no está tibia) | cap-01 | con guion; su sobre lleva también «H-9» (cap-01) |
-| S-114-B | S-114-B | el tercio de abajo del grano de S-114, en un bloque de alrededor de un milímetro, enviado a Constituyentes | — | con dos guiones (`sistema.md`) |
+| S-114-B | S-114-B | el tercio de abajo del grano de S-114, en un bloque de alrededor de un milímetro, enviado a Constituyentes | cap-03 | con dos guiones (`sistema.md`) |
 | TOF-SIMS | TOF-SIMS | espectrómetro del grupo | cap-01 | con guion; desde Pedro, «la sala» y «el equipo»: Pedro no dice TOF-SIMS (`decisiones.md`, N-10 de cap-07) |
 | Lo que no se mide dos veces no existe | «Lo que no se mide dos veces no existe» | la frase de Kreimer | cap-01 | en cap-01, en boca de Kreimer y atribuida a ella: «Lo que no se mide dos veces no existe, ¿no es lo que decís vos?» (ficha) |
 | frotis | frotis | | cap-01 | |
@@ -95,7 +95,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la faja | la faja | precinto de papel engomado con sello | — | minúscula; la de S-114: «faja N.º 0031» |
 | la compartida | la compartida; la computadora compartida | la de la sala del TOF-SIMS | — | |
 | planilla de reservas | la planilla de reservas | de la sala del TOF-SIMS | cap-01 | |
-| desecador | el desecador | el de la sala del TOF-SIMS | — | desde Pedro, «un frasco de vidrio grueso con tapa, del tamaño de una olla» (ficha de cap-07): «frasco» es de Pedro; los capítulos de Lucía dicen desecador |
+| desecador | el desecador | el de la sala del TOF-SIMS | cap-03 | desde Pedro, «un frasco de vidrio grueso con tapa, del tamaño de una olla» (ficha de cap-07): «frasco» es de Pedro; los capítulos de Lucía dicen desecador |
 | el cronómetro | el cronómetro (de su padre) | de Raúl, de Lucía | cap-01 | lo lleva en el bolsillo del pantalón |
 | Pedro Freire | Pedro (Freire) | hijo de Javier, capitán de navío retirado de la Armada | — | |
 | capitán de navío (R) | «capitán de navío (R)» | | — | |
@@ -124,7 +124,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | *deck* | el *deck* (de Los Tilos) | | — | en cursiva |
 | DNU 88/2026 | DNU 88/2026 | decreto de la disolución de la obra social militar | — | sigla sin puntos |
 | haber | el haber | lo que cobra Pedro como retirado | — | nunca «jubilación» |
-| *La Sonda* | *La Sonda* | medio digital donde publica Malena | — | cursiva, con el artículo dentro |
+| *La Sonda* | *La Sonda* | medio digital donde publica Malena | cap-03 | cursiva, con el artículo dentro |
 | cadena de custodia | cadena de custodia | | — | minúscula |
 | A. Zubiría, C.C. | «A. Zubiría, C.C.» | firma del remito de 1953 y del recibo de San Antonio Este | — | texto que se repite idéntico |
 | Servicio de Informaciones Navales | Servicio de Informaciones Navales | | — | mayúsculas iniciales |
@@ -142,34 +142,44 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | caldo | caldo (gallego) | | — | |
 | el submarino | el submarino (amarrado en la Base) | | — | |
 | lanchas amarillas | las lanchas amarillas | flota costera del puerto | — | (`lugares.md`) |
-| Gastón | Gastón (Quiroga) | geofísico del Centro, amigo de Lucía | — | amigo desde el Balseiro |
-| Susana | Susana (Lombardi de Etchart) | la madre de Lucía | — | Lucía le dice «mamá»; ella dice «tu padre», nunca «Raúl» |
+| Gastón | Gastón (Quiroga) | geofísico del Centro, amigo de Lucía | cap-03 | amigo desde el Balseiro |
+| Susana | Susana (Lombardi de Etchart) | la madre de Lucía | cap-03 | Lucía le dice «mamá»; ella dice «tu padre», nunca «Raúl» |
 | Raúl Etchart | Raúl Etchart | padre de Lucía, muerto en 2004 | — | firma «R. E.» |
 | Melipal | Melipal | barrio de Bariloche donde vive Lucía; en 1997, el de la casa de los Etchart (la heladera de Melipal) | cap-01 | |
-| estufa de tiro balanceado | estufa de tiro balanceado | la de Susana | — | llama amarilla (P-113) |
-| Garaje | «Garaje» | lo que dice el cartoncito de la llave del garaje de Susana | — | texto que se repite idéntico; cartoncito atado con hilo de bordar, con su letra de maestra (ficha de cap-03) |
+| estufa de tiro balanceado | estufa de tiro balanceado | la de Susana | cap-03 | llama amarilla (P-113) |
+| Garaje | «Garaje» | lo que dice el cartoncito de la llave del garaje de Susana | cap-03 | texto que se repite idéntico; cartoncito atado con hilo de bordar, con su letra de maestra (ficha de cap-03) |
 | el concurso | el concurso | al que Lucía se presentó; jurado en junio | cap-01 | |
-| Constituyentes | Constituyentes | Centro Atómico Constituyentes (CNEA) | — | el laboratorio es «Química analítica» |
+| Constituyentes | Constituyentes | Centro Atómico Constituyentes (CNEA) | cap-03 | el laboratorio es «Química analítica» |
 | TIMS | TIMS | | — | sigla sin puntos |
 | ICP-MS | ICP-MS | | — | con guion; Kreimer puede decir «el ICP» |
-| Química analítica | Química analítica | el laboratorio de Constituyentes que mide S-114-B | — | «Química» con mayúscula, «analítica» en minúscula |
+| Química analítica | Química analítica | el laboratorio de Constituyentes que mide S-114-B | cap-03 | «Química» con mayúscula, «analítica» en minúscula |
 | tubo de Carius | tubo de Carius | | — | «Carius» con mayúscula (`sistema.md`) |
 | agua regia | agua regia | | — | minúscula (`sistema.md`) |
 | CNEA | la CNEA | Comisión Nacional de Energía Atómica | — | |
 | Mesa de Entradas | Mesa de Entradas | del Centro | cap-01 | mayúsculas |
-| la carpeta gris | la carpeta gris | la de los sobres de la caja 1997-3, con el sobre de S-114; en el cajón de abajo del escritorio de Lucía, con llave (P-146) | — | |
+| la carpeta gris | la carpeta gris | la de los sobres de la caja 1997-3, con el sobre de S-114; en el cajón de abajo del escritorio de Lucía, con llave (P-146) | cap-03 | |
 | Oklo | Oklo | | — | no está en las fichas de la Parte Uno reescrita |
 | Ruysbroeck | Ruysbroeck | autor apócrifo citado por Kreimer en el texto archivado de cap-03 | — | INVENCIÓN. **Retirado de cap-03** por la reescritura del 2026-11-05 (lo reemplaza el maestro que hizo desaparecer la libreta de un discípulo «para protegerlo», de nombre inventado, P-155); `personajes.md` y la ficha de cap-25 todavía lo citan: pedido al arquitecto |
+| Brüninghaus | Brüninghaus | físico de Leiden de la anécdota de Kreimer: escondió en la biblioteca del instituto, con una signatura equivocada, entre los tratados de hidráulica, la libreta de su mejor discípulo «Para protegerlo.» (P-155) | cap-03 | INVENCIÓN NUESTRA (apócrifo de Kreimer; reemplaza a Ruysbroeck, `decisiones.md`, deriva de cap-03, A-3); con diéresis; la nota del autor lo declara inventado |
+| Leiden | Leiden | ciudad de los Países Bajos, la del sótano de Brüninghaus | cap-03 | |
+| Pilcaniyeu | Pilcaniyeu | localidad de Río Negro; la anécdota que Kreimer empieza («un ingeniero, allá en Pilcaniyeu») y Lucía corta | cap-03 | sin tilde |
+| el de Metalurgia | el de Metalurgia | colega de Lucía del sector Metalurgia del CAB, sin nombre; le muestra la nota de *La Sonda* | cap-03 | «Metalurgia» con mayúscula; uñas negras de pasta de pulir |
+| el taco | el taco (de S-114) | el bloque de resina propio en que Lucía separa S-114 del bloque de las doce antes de cortar | cap-03 | las otras once piedras de la bandeja 2 siguen en el bloque de resina (cap-01) |
+| la de Allende | la de Allende | conocida de Susana que la llama para decirle que Lucía salió en el diario | cap-03 | sin nombre de pila; color de Susana |
+| la señorita Lombardi | «la señorita Lombardi, de cuarto grado» | Susana, como la saludó por la radio una alumna del 89, hoy jueza de paz en El Bolsón | cap-03 | es el apellido de soltera de Susana (no es otra persona) |
+| El Bolsón | El Bolsón | localidad de Río Negro | cap-03 | |
+| Esquel | Esquel | localidad de Chubut; «un señor de Esquel» con un pedazo del reactor de Richter en la vitrina | cap-03 | |
+| Viedma | Viedma | capital de Río Negro; «una radio de Viedma» | cap-03 | |
 | magnetómetro | el magnetómetro | | — | |
 | pronóstico geomagnético | el pronóstico geomagnético | | — | |
-| la Anomalía | la Anomalía | la Anomalía Magnética del Atlántico Sur | — | mayúscula |
+| la Anomalía | la Anomalía | la Anomalía Magnética del Atlántico Sur | cap-03 | mayúscula |
 | Hermanus | Hermanus | estación geomagnética de Sudáfrica | — | |
 | Ernesto Olaciregui | Olaciregui (Ernesto) | jefe de la Custodia; mentor de Pedro y padrino de Malena | — | «Pedrito»; «el padrino» en boca de Malena |
 | carallo | *carallo* | palabrota gallega | — | en cursiva |
 | mi hijo | «Mi hijo» | cómo le dice Rosa a Pedro | — | |
 | Afirmativo | «Afirmativo.» | Pedro, en broma | — | |
 | *stents* | los *stents* | del corazón de Pedro | — | en cursiva |
-| Richter | Richter | Ronald Richter | — | |
+| Richter | Richter | Ronald Richter | cap-03 | en cap-03, solo en «el reactor de Richter» (el señor de Esquel, color) |
 | atado de papeles de servicio | el atado (de papeles de servicio) | en la caja de lata, con un manual entre ellos | — | |
 | la astilla | la astilla | lo que hay en el pañuelo de Javier | — | |
 | el pañuelo | el pañuelo (de Javier) |  | cap-00 | en cap-00, «su propio pañuelo», sin la palabra astilla |
@@ -201,19 +211,19 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | «M. Freire, *La Sonda*» | «M. Freire, *La Sonda*» | cómo figura Malena en la casilla de Lucía (el segundo pedido de entrevista, cap-05) y en sus llamadas perdidas (cap-10) | — | texto que se repite idéntico; la llamada del viernes 17 fue «Freire, de *La Sonda*» |
 | Freire, de *La Sonda* | «Freire, de *La Sonda*» | cómo se presentó Malena por teléfono a Lucía el viernes 17 | — | |
 | un señor Freire | «Un señor Freire, por el lote.» | cómo anuncia la central la llamada de Pedro a Lucía, el martes 21 (P-154) | — | |
-| la estación magnética | la estación (magnética) | la de Gastón, en el baúl de su auto | — | distinta del magnetómetro de mano |
-| nanoteslas | nanoteslas | | — | en boca de Gastón, en letras: «Veinticinco mil doscientos y pico» (ficha de cap-03) |
-| el pibe de kelvin | «el pibe de kelvin» | el estudiante del Balseiro, en boca de Gastón | — | minúscula |
+| la estación magnética | la estación (magnética) | la de Gastón, en el baúl de su auto | cap-03 | distinta del magnetómetro de mano |
+| nanoteslas | nanoteslas | | cap-03 | en boca de Gastón, en letras: «Veinticinco mil doscientos y pico» (ficha de cap-03) |
+| el pibe de kelvin | «el pibe de kelvin» | el estudiante del Balseiro, en boca de Gastón | cap-03 | minúscula |
 | el Catedral | el Catedral | el cerro Catedral | — | |
-| el Otto | el Otto | el cerro Otto | — | (ficha de cap-03) |
-| el Chaco | el Chaco | | — | |
+| el Otto | el Otto | el cerro Otto | — | (ficha de cap-03); **no está en la página de cap-03**: la corrección N-1 de la deriva cambió «bajaba del Otto» por «bajaba de la cordillera» (el Otto queda al este del Centro, `lugares.md` §1) |
+| el Chaco | el Chaco | | cap-03 | |
 | el Llao Llao | el Llao Llao | | — | sin guion (`lugares.md`) |
-| la comisión | la comisión | la que llamó a Raúl (2003) | — | minúscula; solo en boca de Susana, sin decir cuál |
-| el tercer plato | el tercer plato | el de Raúl en la mesa de Susana | — | |
+| la comisión | la comisión | la que llamó a Raúl (2003) | cap-03 | minúscula; solo en boca de Susana, sin decir cuál |
+| el tercer plato | el tercer plato | el de Raúl en la mesa de Susana | cap-03 | |
 | letchart | letchart | usuario de Lucía en el TOF-SIMS | cap-01 | minúscula, sin punto; texto que se repite idéntico en la fila del registro |
 | nlarrea | nlarrea | usuario del estudiante del Balseiro en el TOF-SIMS | — | minúscula, sin punto (`decisiones.md`, A-5 de cap-03) |
-| S114_perfil_04 | «S114_perfil_04» | el archivo de la sesión del miércoles 22 de 03.12 a 04.40 | — | sin guion, con guiones bajos |
-| registro de sesiones | el registro de sesiones | del TOF-SIMS; fila: «22/04/2026 · 03.12 · 04.40 · letchart · S114_perfil_04» | — | fecha con barras, horas con punto, separador «·» (ficha de cap-03, beat 9) |
+| S114_perfil_04 | «S114_perfil_04» | el archivo de la sesión del miércoles 22 de 03.12 a 04.40 | cap-03 | sin guion, con guiones bajos |
+| registro de sesiones | el registro de sesiones | del TOF-SIMS; fila: «22/04/2026 · 03.12 · 04.40 · letchart · S114_perfil_04» | cap-03 | fecha con barras, horas con punto, separador «·» (ficha de cap-03, beat 9) |
 | don Tomás | don Tomás | cómo lo llaman en el pueblo | — | «don» en minúscula |
 | la Chola | la Chola | la gata vieja de Tomás | — | con artículo y mayúscula |
 | El Cruce | El Cruce | el centro comercial de Villa La Angostura sobre la ruta | — | «El» en mayúscula |
