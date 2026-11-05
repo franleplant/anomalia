@@ -82,6 +82,7 @@ Ninguna.
 ## Promesas que paga
 - **P-147** (de cap-03): Lucía une el apellido: la periodista que la llamó el viernes 17 de abril es la hija de Pedro (cap-05, beat 8, ya lo deja sospechar).
 - **P-140** (de cap-02): el cartel y el ropero vacío.
+- **P-158** (de cap-04), progreso: «hasta la escritura (fines de junio)», dicho en el beat 7 sin comentario; el lector que recuerda «El señor, ¿está en condiciones?» / «Sí.» sabe que la escritura pide algo que Pedro no tiene.
 - **P-081** (de cap-02), progreso: la cuota de mayo, pagada por otro (se sabe en cap-18).
 
 ## Pistas

@@ -83,6 +83,7 @@ Ninguna.
 ## Promesas que siembra
 - **P-049** (siembra temprana) La oferta de Olaciregui: la cuota "entre marinos" y deshacer el boleto.
 - **P-114** «El chico guardó la astilla.» (29/4, 22.35).
+- **P-158** (2026-11-05, §1.19 de `informes/estructura-parte-1.md`; ya en página, sin cambio de prosa) «El señor, ¿está en condiciones?» / «Sí.»: la mentira de Pedro al escribano; el poder se extingue con la incapacidad del poderdante, y el comprador ya avisó («Siempre aparece un sobrino.»). Progreso: cap-11 (la llave «hasta la escritura»). Pago: cap-24 (la escritura no se hizo: el escribano pide el certificado o al señor en persona).
 - **P-117** La «Solicitud de consulta» sin número (martes 28).
 - **P-118** El correo de «P. Freire, capitán de navío (R)».
 - **P-121** La mentira a Olaciregui (Bahía Blanca, el Tito Garmendia, Punta Alta).

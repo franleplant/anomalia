@@ -442,7 +442,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | cap | beat | estado |
 |---|---|---|
 | 05 | El video: "la ciencia por fin nos da la razón". | él la usa |
-| 10 | En la tele del hall: "la física que nos dio la razón"; la defiende y la hunde. | — |
+| 10 | En el video de Ismael, en un teléfono del pasillo: "la física que nos dio la razón"; la defiende y la hunde. | — |
 | 17 | La acepta porque quiere que la ciencia bendiga su fe; ella le pide la noche del solsticio: "Lo vemos con los Hermanos." | — |
 | 19 | La deja ser foco; predica la nave; le pregunta por "la otra" y ella miente; no denuncia; predica que Julián ascendió. | enemigos |
 | 31 | En el retén, ella lo convence con la verdad: un testigo, gente que mire; él dice "testigos" dos veces. | aliados de necesidad |

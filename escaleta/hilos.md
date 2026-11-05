@@ -179,7 +179,7 @@ Hollis visible desde la Parte Uno; Caroline y Dekker en persona desde cap-19.
 
 ### H-07. El Umbral
 - **cap-05.** Video viral de Ismael con su "piedra de Huemul": "la ciencia por fin nos da la razón"; "la nave" (P-044, RV-02 vis. 3).
-- **cap-10.** En la tele del hall del Centro, Ismael defiende a "la física que nos dio la razón".
+- **cap-10.** En el video de Ismael, en el teléfono de uno de Administración (no en la tele del hall, 2026-11-05), Ismael defiende a "la física que nos dio la razón".
 - **cap-15.** Ismael anuncia la vigilia del solsticio con un miembro que "cruzó el Umbral"; correo de Nadia por su hermano (P-055).
 - **cap-17.** La historia de la piedra (el abuelo albañil, 1950); la primera noche: Ismael foco; la madre de Julián; Funes con un arma en la mochila (P-036, P-044, P-054).
 - **cap-19.** La ronda del solsticio con Lucía de foco; Julián se va con la piedra; el cerro cerrado; Ismael y Funes no denuncian; Nadia sí; Caroline quiere comprarla y Funes la echa (RV-02, P-030).
