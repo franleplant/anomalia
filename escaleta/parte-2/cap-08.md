@@ -1,116 +1,117 @@
 # cap-08 — Lo que vio
 
-**Rediseño del 2026-11-04** (`informes/evaluacion-parte-1.md`; `decisiones.md`). Reemplaza la ficha anterior (el café de la calle Mitre, "un marino", la noche del viernes); el capítulo se escribe de cero. La primera ausencia de Lucía empieza al cierre de cap-07 (visto por Pedro, desde afuera) y este capítulo la abre desde adentro: **la visión se cuenta una sola vez en el libro, acá, en enumeración a la manera del Aleph**, y no repite el prólogo (Lucía ve lo que el prólogo se guardó: lo grabado, no la playa). Ella no se la vuelve a contar a nadie: le dice a Pedro una sola línea.
+**Rediseño del 2026-11-05** (`informes/respuesta-notas-fran-2026-11-05.md`; `informes/notas-de-fran.md`). Reemplaza la ficha del 2026-11-04. La vuelta de Lucía, «No la pude despertar», «Ana Levín, Breslau», la faja descubierta y «Dejámelo a mí» pasaron a cap-07, que cierra la Parte Uno. Este capítulo abre la Parte Dos con lo que Lucía vio, **escrito por ella en su cuaderno a la mañana siguiente, como un registro de laboratorio con la columna de unidades vacía**: es la única vez que el libro da la visión, y ya no va en enumeración a la manera del Aleph (Fran, 2026-11-05: Borges es economía, no catálogo). Después, la semana que la saca del Centro y la decisión de medir sobre sí misma, que era el cierre del capítulo anterior y se conserva.
 
 ## Objetivo
-Lucía vuelve de dos horas y cuarenta y siete minutos fuera de sí con algo que no puede haber visto; Pedro le pone nombre a una parte con una frase de su padre. A la mañana la faja cortada se descubre y Kreimer promete arreglarlo. Lucía decide medir sobre sí misma, fuera del Centro, sin avisarle a nadie: deja de catalogar y empieza a atestiguar sin saberlo.
+Lucía escribe lo que vio y descubre que no tiene unidad para nada de eso. La sacan del Centro "hasta que se aclare", el hombre de la escalera está en Bariloche y Pedro le alquila un lugar fuera del mapa. Decide medir sobre sí misma, con la astilla y con él de testigo: deja de catalogar y empieza a atestiguar sin saberlo.
 
 ## POV
-Lucía Etchart; 2026. Percepción (`personajes.md`): adentro de la ausencia no hay cifras; la falta de unidades es lo que la asusta.
-
-Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada. La ironía sobre instituciones es de ella y de los documentos, como mucho un aparte por capítulo, y la dice o la piensa ella, no el narrador (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
+Lucía Etchart; 2026. Números: la única del elenco que mide así; adentro de lo que vio no había cifras, y eso es lo que la asusta. La ironía sobre instituciones es suya, una vez como mucho.
 
 ## Ubicación y fecha
-- **Escena 1.** La sala del TOF-SIMS, de 23:50 del jueves 7 a 03:00 del viernes 8 de mayo (adentro de la ausencia, sin lugar; al volver, la sala con la luz de la pantalla y la del pasillo prendida).
-- **Escena 2.** El Centro Atómico, viernes 8, de 08:40 a 10:00: la sala, el pasillo, el estacionamiento. Cae la primera nevada del año sobre la ciudad (`dossiers/cap-08.md`). **Qué hace el lugar:** de escena del crimen administrativa.
-- **Escena 3.** La avenida Bustillo hacia el oeste y una cabaña en Villa Los Coihues que Pedro alquila; sábado 9, mañana. Paleta: restos de la nevada del viernes en la sombra de los coihues, la helada de la noche en el pasto, el lago gris, la cabaña de troncos con estufa a leña y una mesa larga.
+- **Escena 1.** Su casa de Melipal, lunes 4 de mayo, mediodía, sin haber dormido; la mesa de la cocina con el cuaderno.
+- **Escena 2.** La misma casa, martes 5 a jueves 7: Facundo en el porche; Pedro en la cocina.
+- **Escena 3.** La Bustillo hacia el oeste y una cabaña en Villa Los Coihues que Pedro alquila; viernes 8, con la primera nevada del año sobre la ciudad (`dossiers/cap-08.md`), y sábado 9 a la mañana. La cabaña de troncos, estufa a leña, una mesa larga, dos puertas. **Qué hace el lugar:** de laboratorio sin paredes.
 
-**Extensión objetivo**: 5.000 palabras
+## Extensión objetivo
+**Extensión objetivo**: 4.200 palabras
 
-- Escena 1: 2.000 (la enumeración, no más de 450). Escena 2: 1.700. Escena 3: 1.300.
+Escena 1: 1.300 (el registro, no más de 350). Escena 2: 1.500. Escena 3: 1.400.
 
 ## Escenas
 
-### Escena 1 — Adentro y de vuelta (jueves 7 a viernes 8, madrugada). Escena de reacción al volver.
-- **Objetivo de Lucía:** (adentro, ninguno: no hay objetivo en la ausencia); al volver, saber cuánto tiempo pasó y qué hizo mientras.
-- **Conflicto:** el tiempo que falta; el gendarme de la barrera, el que los anotó en la planilla y hace la ronda (cap-07), sentado en un banquito tomando café del termo de Pedro, que oye a Pedro mentir; lo que vio no se puede medir.
-- **Resultado:** sí, pero. Sabe cuánto (2 h 47 min) y Pedro sostuvo la mentira; pero lo que vio no tiene unidad, y Pedro tiene un nombre para una parte.
-- **Decisión:** no contarle a Pedro lo que vio, salvo una línea. Costo: queda sola con eso. Pregunta moral: el silencio como rigor (lo que no se mide no se dice).
+### Escena 1 — El registro (lunes 4). Escena de reacción (a la ausencia y a la mañana de la faja).
+- **Meta:** anotar lo que vio como anotaría cualquier medición, para que deje de ser suyo.
+- **Obstáculo:** nada de lo que vio tiene unidad, ni hora, ni lugar; y a las doce la Gerencia la llama para decirle que no vuelva al Centro hasta que la revisión "se aclare".
+- **Giro:** el último renglón del registro no es una observación de algo: es lo que le hicieron a ella. «Me estaban leyendo.»
+- **Resultado:** no, y además. No lo puede medir; y además la sacan del instrumento.
+- **Decisión:** no contárselo a nadie, ni a Pedro, salvo la línea que ya le dijo. Costo: queda sola con eso. Pregunta moral: el silencio como rigor (lo que no se mide no se dice).
+- **Pausa (la única del capítulo):** el registro mismo. Un renglón por cosa, con la columna de unidades vacía, en su letra: un péndulo detenido en la mitad del arco en un cuarto donde el aliento se hace vapor; un número cosido sobre una tela gris; una muchacha rapada, de perfil, que mueve los labios: nombres, y entre los nombres, números; una voz de mujer que dice algo corto en alemán, escrito como lo oyó, «Es schreibt mit», sin traducir; unas manos de muchacho en agua negra, sosteniendo algo que no se puede sostener; un fósforo en una mano hecha cueva; y el último: «Me estaban leyendo.» Nada de "Silesia", ni fechas, ni "nazi", ni la isla de las dunas (es de Javier, cap-11), ni la ventana con nieve (es de cap-10). Después, una línea de Lucía mirando la columna vacía. Nada más se detiene en el capítulo.
 
-### Escena 2 — La faja (viernes 8)
-- **Objetivo de Lucía:** volver a poner las cosas como estaban antes de que vengan a buscar el lote el lunes.
-- **Conflicto:** el técnico de la Gerencia, que vino a preparar la entrega del lote a la Armada del lunes, encuentra la faja cortada; Kreimer llega y lo ve; ve también a Pedro en el pasillo.
-- **Resultado:** no, y además. No puede deshacerlo; y además su maestro le dice «Dejámelo a mí», y ella le cree.
-- **Decisión:** no explicar la faja ni a quién trajo de noche. Costo: la revisión tiene un hecho; ella confía en que Kreimer lo maneja (la denuncia de cap-10 se lo cobra).
+### Escena 2 — La ración (martes 5 a jueves 7)
+- **Meta:** desaparecer unos días.
+- **Obstáculo:** Facundo en el porche con un táper y el video que le mandó su hermana: un hombre de túnica con una piedra tocada con dos dedos, "la piedra de Huemul", "la nave"; y Pedro, que el miércoles llega con lo que vio en la barrera.
+- **Giro:** Pedro le dice quién iba en el camión: el hombre de la escalera. Está en Bariloche, y la vio a ella.
+- **Resultado:** no, y además. No desaparece; y además ya no puede quedarse en su casa.
+- **Decisión:** irse de Melipal sin avisarle a nadie del Centro, ni a Kreimer, a donde diga Pedro. Costo: el único que la defiende adentro deja de saber dónde está. Pregunta moral: callarle algo, por primera vez, a su maestro.
+- **Pausa:** ninguna.
 
-### Escena 3 — La cabaña (sábado 9)
-- **Objetivo de Lucía:** medir lo que le pasó, con protocolo, donde nadie la vea.
-- **Conflicto:** el protocolo pide una segunda persona del Centro, y no la puede pedir; la única segunda persona es un capitán retirado con el corazón operado que no entiende un perfil en profundidad.
+### Escena 3 — La cabaña (viernes 8 y sábado 9)
+- **Meta:** medir lo que le pasó, con protocolo, donde nadie la vea.
+- **Obstáculo:** el protocolo pide una segunda persona del Centro y no la puede pedir; la única segunda persona es un capitán retirado que no entiende un perfil en profundidad. En la Bustillo, bajo la primera nevada, una pick-up gris plomo de culata frente a la entrada del Centro.
+- **Giro:** Pedro pregunta por qué un péndulo. «Porque es lo que vi.»
 - **Resultado:** sí, pero. Tienen un lugar y un plan; pero el que la va a cronometrar es él.
 - **Decisión:** medir sobre ella misma con la astilla, fuera del Centro, con Pedro de testigo. Costo: horas de su vida y la regla de toda su carrera. Pregunta moral: hacerse cargo de lo que vio en lugar de entregarlo.
+- **Pausa:** ninguna.
 
 ## Beats
-1. **[Borges: visión en enumeración a lo Aleph] Lo que vio.** Apertura, continuación directa de cap-07: adentro de la ausencia, sin hora. Una sola enumeración, en el pasado de Lucía, heterogénea, sin rótulos, con el último elemento como el que importa (no más de 450 palabras; `estilo.md` 2.2). Lo que entra (y nada más; ninguna imagen del prólogo salvo una, la de las manos): un péndulo detenido en la mitad de su arco en un cuarto donde el aliento se hace vapor; un número cosido sobre una tela gris; una muchacha rapada, de perfil, que mueve los labios; nombres, muchos, en lenguas que Lucía no conoce, y entre los nombres, números; una voz de mujer, baja, que dice algo corto en alemán (en página, tal como Lucía no lo entiende, entre comillas latinas y en redonda, sin cursiva ni traducción, como fija la hoja de estilo para el alemán citado en la narración: «Es schreibt mit»; al volver, la frase se le queda sin pensar: Lucía no la traduce ni la repite; el lector lo reconoce del cuaderno de Rosa, cap-02); unas manos de muchacho en agua negra, sosteniendo algo que no se puede sostener; un fósforo prendido en una mano hecha cueva contra el viento; una cuchara contra un plato, con la misma minucia que todo lo demás (`estilo.md` 2.6); y, el último, algo sin ojos que la estaba leyendo a ella: «Y a ella la estaban leyendo.» (P-037). Ni "Silesia", ni fechas, ni "nazi", ni nombres propios, ni la isla de las dunas (es de Javier, cap-11), ni la ventana con nieve (es de cap-10).
-2. **La vuelta.** 02:37. La sala; la luz del pasillo prendida (la prendió el gendarme: Pedro había apagado el pasillo, el techo y la lámpara de la mesa, cap-07); la boca seca. Lo que Lucía encuentra es lo que dejó cap-07 (deriva de cap-07, A-6): la caja abierta, la faja cortada al lado del bisturí con el número para arriba, la lámina en el portamuestras, el fragmento chico en su cápsula, la astilla en el pañuelo abierto a veinte centímetros de su mano, el guante derecho sacado y el izquierdo puesto, la mano derecha desnuda en la falda (cap-07: le bajó sola), su teléfono sobre la mesa con la foto del asiento 88, la pantalla con las dos cifras. En un banquito, el gendarme de la ronda, el mismo de la barrera que los anotó en la planilla (cap-07, reescritura 2026-11-05; un suboficial subalterno que escucha a un capitán de navío y se va cuando el capitán da la exposición por terminada) toma café en la tapa del termo de Pedro y escucha a Pedro contar cómo se amarra un buque en el puerto de Mar del Plata con viento sur. Pedro, al gendarme, sin mirarla: «Ya terminó la exposición. Era de larga duración; si se movía, se perdía la corrida.» Lucía oye la mentira entera y la sostiene: «Se perdía la corrida.» El guardia se va; en la puerta le dice a Pedro que al salir pase por la garita a firmar el egreso (la planilla del gancho de cap-07 se cierra con la hora; nadie la vuelve a nombrar). (Respiro; la salvación tiene autor, O-03: Pedro le abrió la puerta antes de que la abriera él).
-3. **La hora.** El cronómetro de su padre: 2 h 47 min desde que levantó la mano (la única hora del capítulo; R2). Pedro: «No la pude despertar.» (R4). Ella le pregunta qué hizo mientras; él: «Nada. Respiraba despacio.» Ella anota la hora en el margen, debajo de las dos cifras iguales, y debajo de la hora lo que midió la mano: «al tacto: tibia», con las palabras del asiento 88 de 1953 (P-145, pago: el escribiente no se equivocó con la mano; se equivocó con la estufa; `informes/estructura-parte-1.md`, ALTA-1). Al lado, los dos números del termómetro que dijo en voz alta antes de la faja (cap-07): la astilla, por encima de la sala; lo que queda de S-114, a la temperatura de la sala. Lucía, una línea, para sí y Pedro la oye: «En el cincuenta y tres esta piedra se llamaba H-9 y estaba tibia. Ahora no.» (el número está en el asiento 88 y en el rótulo del sobre, cap-01). No sigue el pensamiento (P-156, siembra; 2026-11-05, G-1 de P-145: el lector que se acordó del asiento ve que el libro también se acordó; el pago es de cap-22).
-4. **El nombre.** Lucía le dice una sola línea de lo que vio, la que no puede no decir: «Había una chica pelada. Decía nombres.» Pedro tarda. «Ana Levín, Breslau.» Lucía no entiende; él le cuenta en dos frases el cuaderno de Rosa (P-007, progreso). Para el lector es nuevo: la frase de Javier tiene un cuerpo. Lucía no pregunta más esa noche.
-5. **La faja.** Viernes, 08:40, sin dormir. El técnico de la Gerencia viene a preparar la entrega del lunes (el lote a la Armada, cap-05) y encuentra la faja cortada sobre la caja de S-114 (P-143). Pregunta; ella no explica.
-6. **«Dejámelo a mí.»** Kreimer llega a los diez minutos, con la nieve en los hombros del saco. Mira la faja, mira a Lucía, mira por la puerta abierta a Pedro de pie en el pasillo con el termo. «¿Y el señor?» «Un amigo.» Kreimer al técnico, con autoridad de asesor, y después a ella, bajo: «Dejámelo a mí.» Ella le cree (P-015, vis. 2; el lector sabe desde cap-05 que Kreimer miente cuando protege, y no sabe cuánto).
-7. **La nieve.** En el estacionamiento, la primera nevada del año. Una pick-up gris plomo, grande y nueva, estacionada de culata frente a la barrera, con un hombre de pelo corto que mastica algo y no baja (Hollis, vis. 1; nadie lo nombra). Pedro la mira sin decir nada; Lucía ve la pick-up y no la registra (el lector sí).
-8. **«Yo ya estuve acá.»** Sábado, la Bustillo hacia el oeste en el auto de Pedro, con restos de nieve en la sombra de los coihues. Pasan frente a la entrada del Centro; la frase y sus datos ya se dijeron en cap-07 (los noventa, un curso, un instructor, una perra ovejera, la nevada de ese invierno; sin años ni cifras: Pedro no percibe en números) y no se repiten: Lucía, desde su punto de vista, piensa en preguntarle el año y no lo hace (P-018, progreso, vis. 1; deriva de cap-07, A-4). Él le cuenta que alquiló una cabaña con su nombre, pagada en efectivo, en Villa Los Coihues.
-9. **El plan.** En la cabaña, en la mesa larga, Lucía dibuja una planilla con columnas a lápiz. Pedro pregunta por qué un péndulo. «Porque es lo que vi.» (una línea; la visión no se vuelve a contar). Decide medir sobre ella misma, con un patrón fijo y él con el cronómetro (R2, R3 como protocolo). Gancho: la decisión dicha en voz alta, con la condición de él: «Si no vuelve, ¿qué hago?» «Anotar la hora.»
+1. **El registro.** Apertura en documento: el cuaderno de Lucía, la fecha, «3/5, 23.50 a 4/5, 02.37: ausencia, 2 h 47 min (cronómetro)», y debajo los renglones con la columna de unidades vacía (la pausa del capítulo). El último: «Me estaban leyendo.» (P-037). «Es schreibt mit», sin traducir (P-005, progreso; el lector lo reconoce del cuaderno de Rosa).
+2. **La columna vacía.** Lucía mira la columna de unidades. Una línea: es la primera página de su vida sin un número.
+3. **La Gerencia.** Mediodía, el teléfono: no vuelva hasta que la revisión se aclare; conserva usuario y entrada, por ahora. Ella dice que sí. Kreimer no llama.
+4. **La ración.** Martes, Facundo en el porche, sin saludar: «Comé. Después pedile perdón.» (a Gastón; ella no puede decirle por qué no). El video de Ismael, sin nombre en página: la túnica clara, la piedra tocada con dos dedos, "la piedra de Huemul", "la nave", «la ciencia por fin nos da la razón» (P-044). Lo miran tres veces; la tercera, Facundo: «La ración.», y se ríen los dos (respiro). Se va sin que ella le diga nada de Gastón.
+5. **El camión.** Miércoles, Pedro en la cocina, de parado: el hombre de la escalera iba en el camión que vino a buscar el lote. Ella lo vio y no lo miró (P-162, progreso). «Ya sabe dónde vive usted. Ya sabe que la tengo yo.» Ella le pregunta qué propone. Él ya alquiló una cabaña, a su nombre, en efectivo, en Villa Los Coihues.
+6. **Kreimer.** Jueves, un mensaje de Kreimer: «Todo bien con la revisión. Quedate tranquila.» Lucía no le contesta adónde va (R-05: primera cosa que le calla).
+7. **La nieve.** Viernes, la Bustillo hacia el oeste en el auto de Pedro, con la primera nevada sobre la ciudad. Frente a la entrada del Centro, una pick-up gris plomo, grande y nueva, de culata, con un hombre de pelo corto que mastica algo y no baja (Hollis, vis. 1; el lector la vio en El Cruce, cap-06). Pedro la mira por el espejo; Lucía no la registra.
+8. **El plan.** En la cabaña, en la mesa larga, Lucía dibuja una planilla con columnas a lápiz (fecha, hora, lugar, masa, pedido, sostenido, ausencia, "cortó por", notas). Pedro pregunta por qué un péndulo. «Porque es lo que vi.» (una línea; el registro no se vuelve a contar). Decide medir sobre ella misma, con un patrón fijo y él con el cronómetro (R2, R3 como protocolo).
+9. **«Anotar la hora.»** La condición de él: «Si no vuelve, ¿qué hago?» «Anotar la hora.» Gancho.
 
 ## Emoción
-- **Escena 1:** extrañeza y miedo, por ritmo: la enumeración en una sola respiración larga y después frases cortas al volver. Lo cargan cap-07 (Pedro solo en la puerta) y cap-02 (el cuaderno de Rosa, que el lector reconoce en «Es schreibt mit»). **Subtexto:** ella no le dice lo que vio; él no le dice que tuvo miedo.
-- **Escena 2:** culpa y alivio mal puesto. Lo carga cap-05 (Kreimer filtró "para protegerla"). **Subtexto:** el lector, que ya desconfía de cómo protege Kreimer, oye «Dejámelo a mí» dos veces (O-13).
+- **Pregunta que tira el capítulo:** qué vio, y qué cuesta verlo.
+- **Escena 1:** extrañeza y miedo, por la forma: una física frente a una columna de unidades vacía. Lo cargan cap-07 (Pedro solo en la puerta) y cap-02 (el cuaderno de Rosa, que el lector reconoce en «Es schreibt mit»).
+- **Escena 2:** respiro y amenaza: la risa con Facundo y, al día siguiente, el hombre de los guantes en la ciudad. **Subtexto:** con Facundo calla lo que sabe de Gastón; con Pedro, lo que vio.
 - **Escena 3:** la decisión de una científica que se pone ella misma bajo el instrumento; calidez seca entre los dos.
 
 ## Respiro
-De Pedro, el gendarme y la mentira de la "larga exposición", sostenida por Lucía (escena 1). En la escena 3, «Si no vuelve, ¿qué hago?» «Anotar la hora.»
+Facundo y el video de Ismael: «La ración.» (escena 2). «Si no vuelve, ¿qué hago?» «Anotar la hora.»
 
 ## Relaciones
-- **R-01 Lucía y Pedro:** él le cuidó la puerta y mintió por ella; ella le da una línea de lo que vio y él le devuelve un nombre. Estado: socios a prueba.
-- **R-05 Lucía y Kreimer:** «Dejámelo a mí.»; ella le cree. Estado: protector.
+- **R-01 Lucía y Pedro:** él le trae el peligro y un lugar; ella le pide que la cronometre. Estado: socios a prueba.
+- **R-05 Lucía y Kreimer:** no le dice adónde va. Estado: protector, sin saberlo engañado.
+- **R-11 Lucía y Gastón:** por Facundo: «Después pedile perdón.» Estado: rotos.
+- **R-15 Lucía e Ismael:** empieza: el video. Estado: él la usa.
 
 ## Escena grande
 Ninguna.
 
 ## Promesas que siembra
-- **P-037** El objeto graba a quien lo toca: «Y a ella la estaban leyendo.»
-- **P-018** (progreso, vis. 1) "De uniforme".
-- **P-015** (progreso) «Dejámelo a mí.»; Kreimer ve a Pedro.
-- **P-031** (siembra temprana) Al ausente no se lo despierta: «No la pude despertar.»
-- **P-156** (nueva, 2026-11-05) «En el cincuenta y tres esta piedra se llamaba H-9 y estaba tibia. Ahora no.»: en 1953 la piedra tenía algo más. Pedro oye la sigla (la reconoce a medias en cap-18). Pago: cap-22, Raúl parte la piedra en 1997 y la astilla le queda en los dedos.
+- **P-037** El objeto graba a quien lo toca: «Me estaban leyendo.» (antes, «Y a ella la estaban leyendo.», en la enumeración).
+- **P-044** La piedra de Ismael viene de Huemul ("la piedra de Huemul", "la nave") (antes, cap-05).
+- **P-005** (progreso) «Es schreibt mit», escrito por Lucía sin traducir.
 
 ## Promesas que paga
-- **P-001** (de cap-01): la cosa es real (la astilla y la muestra son lo mismo, y le hace algo al que la toca).
-- **P-011** (de cap-00 y cap-02): la astilla, entera.
-- **P-143** (de cap-07), progreso: la faja descubierta.
-- **P-145** (de cap-01): «al tacto: tibia», anotado por Lucía con las palabras del asiento 88 de 1953 (beat 3).
-- **P-005** (de cap-02), progreso: «Es schreibt mit», oído por Lucía sin entenderlo.
-- **P-007** (de cap-02), progreso: «Ana Levín, Breslau», con cuerpo.
+- **P-162** (de cap-07), progreso: el hombre de la escalera está en Bariloche.
 
 ## Pistas
-- **RV-01** (revelación): la cosa es real.
-- **RV-02** (vis. 2): «Y a ella la estaban leyendo.»; la voz que dice «Es schreibt mit».
+- **RV-01** (revelación, desde adentro): lo que vio, en su registro.
+- **RV-02** (vis. 2): «Me estaban leyendo.»; la voz que dice «Es schreibt mit».
 - **RV-06** (vis. 2): la muchacha rapada que dice nombres y números; el número cosido.
 - **RV-04** (vis. 1): las manos del muchacho en el agua.
-- **RV-05** (vis. 2): «Dejámelo a mí»; Kreimer ve a Pedro.
-- **Hollis** (vis. 1): la pick-up gris plomo de culata (cap-06, vista por Tomás en El Cruce).
+- **RV-02** (vis. 3): "la nave", en el video de Ismael.
+- **Hollis** (vis. 1): la pick-up gris plomo de culata.
 
 ## Revelación
-**RV-01.** El lector aprende que la astilla y la muestra son el mismo material y que tocarlo cuesta horas y muestra algo que la que lo toca no pudo ver nunca. Piezas que el escritor lee, solo para la enumeración: **HS-04** (el péndulo, los números, Hanna recitando, sin nombres) y **HS-07** (las manos en el agua, el fósforo). Nada más de la historia secreta.
+**RV-01**, desde adentro: lo que la astilla le mostró a Lucía, que no pudo haberlo visto nunca. Piezas que el escritor lee, solo para el registro: **HS-04** (el péndulo, los números, Hanna recitando, sin nombres) y **HS-07** (las manos en el agua, el fósforo).
 
 ## Recordatorios
-- **Rosa y el cuaderno** (cap-02): en la boca de Pedro, en dos frases.
-- **Kreimer** (cap-05): en persona.
+- **Facundo**: primera aparición en persona (Gastón y él son pareja; una línea lo deja claro sin explicarlo).
+- **Kreimer** (cap-07): un mensaje.
 
 ## Exposición
-1. **NECESARIO:** el costo es tiempo: 2 h 47 min, y no se la puede despertar. Vía: hallazgo (el cronómetro) y la frase de Pedro.
-2. **NECESARIO:** lo que ve no viene de ella. Vía: la enumeración y el nombre de Pedro.
-3. **NECESARIO:** el lote se dispone el lunes y la faja cortada ya es un hecho. Vía: conflicto (el técnico).
-- TEXTURA: la nevada; el gendarme de la ronda; la cabaña.
+1. **NECESARIO:** lo que ve no viene de ella y no tiene unidad. Vía: documento (el registro).
+2. **NECESARIO:** el hombre de la escalera está en Bariloche y sabe dónde vive ella. Vía: conflicto (Pedro en la cocina).
+3. **NECESARIO:** van a medir el costo sobre ella, con un patrón. Vía: objeto (la planilla) y decisión.
+- TEXTURA: la nevada; la revisión; la cabaña. La vuelta de cap-07 no se recuenta.
 
 ## Reglas del objeto en juego
-R2 (la ausencia empieza al soltar, 2 h 47), R4 (no se la despierta), R7 y R20 (ve fragmentos de lo grabado, lejos de donde ocurrió), R13 (la sensación de ser leída). Ninguna resuelve nada.
+R7 y R20 (vio fragmentos de lo grabado, lejos de donde ocurrió), R13 (la sensación de ser leída), en el registro. Ninguna resuelve nada.
 
 ## Apertura
-**Continuación directa** de cap-07, desde adentro de la ausencia: la enumeración. Contrapuntea el epígrafe de la Parte Dos (una nota de laboratorio que cree haber visto una fusión): ella vio otra cosa y no sabe qué.
+**En documento:** el cuaderno de Lucía con la columna de unidades vacía. Distinta de cap-07 (diálogo). Contrapuntea el epígrafe de la Parte Dos (una nota de laboratorio que cree haber visto una fusión): ella vio otra cosa y no sabe qué.
 
 ## Gancho final
-**Decisión:** medir sobre sí misma, con la línea «Anotar la hora.» Distinta de cap-07 (peligro).
+**Decisión:** medir sobre sí misma, con «Anotar la hora.» Distinta de cap-07 (peligro).
 
 ## Necesidades de investigación
-1. La primera nevada del año en Bariloche en 2026: el viernes 8 de mayo, según `dossiers/cap-08.md`; confirmar la hora.
-2. Villa Los Coihues en mayo: cabañas en alquiler fuera de temporada, pago en efectivo, distancia del Centro.
-3. Cómo se escribe *Es schreibt mit* en la página para que Lucía no lo entienda y el lector lo reconozca sin que se lo subrayen.
+1. La primera nevada del año en Bariloche en 2026: el viernes 8 de mayo, según `dossiers/cap-08.md`.
+2. Villa Los Coihues en mayo: cabañas en alquiler fuera de temporada, pago en efectivo.
+3. Cómo pone en página un laboratorio un registro de observación sin unidades (formato de cuaderno de laboratorio: fecha, hora, columna de observación y de unidad), para que el registro se lea como de ella.
