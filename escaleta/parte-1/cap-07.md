@@ -1,125 +1,137 @@
 # cap-07 — La faja
 
-**Reescritura del 2026-11-05** (`informes/evaluacion-parte-1.md`, mejoras 1, 3 y 5; `decisiones.md`, misma fecha). Reemplaza la ficha del 2026-11-04; el capítulo se escribe de cero. Cambios: de cinco días a dos (el domingo 3 y el jueves 7): lo que antes era una semana en estampas (el sedán, «De uniforme», el Tito, «Bahía Blanca») se aprieta en el jueves, el día de la medición, como presión que sube hasta la noche; la cocina del domingo es una discusión abierta, con condiciones que se interrumpen; el sedán no se marca con una antena anacrónica, se lo reconoce por la patente; Pedro piensa y siente en la página en la espera y frente a Lucía ausente, sin cifras; **el gancho no es una luz que se acerca**: sigue en peligro, con la planilla de la barrera y la ronda que vuelve. Nada de recapitulación: ni quién era Lucía en la tele, ni lo que Malena hizo con el recibo, ni dónde estuvo la astilla.
+**Tercera reescritura, 2026-11-05** (`informes/notas-de-fran.md`; `informes/evaluacion-parte-1.md`, mejoras 1, 3 y 5; `informes/respuesta-notas-fran-2026-11-05.md`). Reemplaza la ficha de la segunda reescritura. La Parte Uno termina más adelante: este capítulo absorbe la vuelta de Lucía y la mañana de la faja, que eran de cap-08, y cierra con el hombre de la escalera en la barrera del Centro, en el camión de la Armada que viene a llevarse el lote. Las condiciones de la cocina pasaron a cap-05. Fuera el repaso de cómo encontraron a Pedro, el repaso "situación, misión" y el rezo largo: en la ausencia de Lucía, Pedro piensa tres o cuatro frases concretas, y es la única pausa del capítulo. Pedro sano: la noche en vela y el frío del laboratorio los aguanta; lo que no aguanta es no poder hacer nada.
 
 ## Objetivo
-Pedro y Lucía se ponen condiciones, se miden, se mienten un poco y deciden medir la astilla contra la muestra precintada la última noche antes de que se lleven el lote. Lucía rompe la faja, pone la mano desnuda sobre la astilla y no vuelve. Pedro se queda solo en un laboratorio de noche, con una mujer que no parpadea, un precinto roto y su nombre en la planilla de la guardia.
+Pedro le cuida la puerta a Lucía mientras rompe la faja y mide la astilla contra la muestra de su padre: es el mismo material. Ella pone la mano desnuda y se va; él la ve no volver, le miente a la guardia por ella, y cuando ella vuelve le dice lo que vio y él le devuelve un nombre del cuaderno de su padre. A la mañana, la faja rota frena la entrega del lote a la Armada, y el que vino a buscarlo es el hombre que lo tiró por la escalera.
 
 ## POV
-Pedro Freire; 2026. Percepción: mando y riesgo (las salidas del laboratorio, la ronda de la guardia, los rumbos, quién anotó a quién en qué planilla); la física la entiende por la cara de ella, no por la pantalla; sin cifras: los números de la pantalla los dice Lucía en voz alta (`plan-general.md` §9.1).
+Pedro Freire; 2026. Mando y riesgo: las salidas del laboratorio, la ronda de la guardia, quién anotó a quién en qué planilla; la física la entiende por la cara de ella. Sin cifras: los números de la pantalla y del cronómetro los dice Lucía en voz alta.
 
 ## Ubicación y fecha
-- **Escena 1.** La cocina de Lucía en Melipal; domingo 3 de mayo, a la mañana. La ventana al lago, que Pedro orienta sin que nadie le pregunte.
-- **Escena 2.** Bariloche, jueves 7 de mayo, de la mañana a la caída de la tarde: el hotel de Pedro en el centro (el Hotel Ñirihuau, desde el sábado 2; la noche del viernes 1 durmió en un hotel de ruta en Neuquén), la avenida Bustillo, la barrera del Centro Atómico. Paleta (`lugares.md`): los cerros blancos arriba, del otro lado del lago (poca nieve todavía), las bolas de fraile en la Bustillo, un sedán blanco estacionado con el motor en marcha (nunca de culata: eso es de Hollis; MEDIA-4).
-- **Escena 3.** El Centro Atómico de noche: la barrera de Gendarmería (garita, planilla de visitas; `dossiers/cap-07.md`), el pasillo del edificio del grupo, la sala del TOF-SIMS (la mesa de la bomba de apoyo que vibra sorda; el zumbido de las turbomoleculares; un frasco de vidrio grueso con tapa, del tamaño de una olla, que Lucía llama desecador, con la caja de S-114 y su faja; una sola salida, al pasillo; la ventana alta, cerrada); jueves 7, de la barrera a pasada la medianoche. **Qué hace el lugar:** de trampa con reglamento: todo está escrito (la planilla de la barrera, el registro de sesiones, la faja) y ellos lo rompen de a uno. Clima: la primera nevada del año en la ciudad, el viernes 8 (`dossiers/cap-08.md`); el jueves a la noche, helando, aguanieve de madrugada (la prosa de Pedro no da cifras).
+- **Escena 1.** Bariloche, domingo 3 de mayo, de la mañana a la tarde: el Hotel Ñirihuau, en el centro (desde el jueves 23), y la vereda de enfrente. Un sedán blanco con el motor en marcha (nunca de culata: eso es de Hollis).
+- **Escena 2.** El Centro Atómico de noche: la barrera de Gendarmería (garita, planilla de visitas), el pasillo del grupo, la sala del TOF-SIMS (la mesa de la bomba que vibra sorda; el desecador con la caja de S-114 y su faja; una sola salida, al pasillo); domingo 3, de las nueve a las tres de la madrugada del lunes. **Qué hace el lugar:** de trampa con reglamento: todo está escrito (la planilla, el registro, la faja) y ellos lo rompen de a uno.
+- **Escena 3.** El Centro, lunes 4, de las ocho y media a las diez: la sala, el pasillo, el estacionamiento y la barrera, con un camión de la Armada esperando. **Qué hace el lugar:** de aduana: la institución viene a llevarse lo suyo.
 
 ## Extensión objetivo
-**Extensión objetivo**: 5.500 palabras
+**Extensión objetivo**: 4.200 palabras
 
-- Escena 1: 1.700. Escena 2: 1.000. Escena 3: 2.800. Diálogo: la mitad de la escena 1 y un tercio de la 3.
+Escena 1: 700. Escena 2: 2.300. Escena 3: 1.200. Diálogo: un tercio.
 
 ## Escenas
 
-### Escena 1 — Las condiciones (domingo 3)
-- **Objetivo de Pedro:** que ella mida la astilla y le diga qué es, sin perder la astilla de vista.
-- **Conflicto:** ella pone condiciones y quiere ver el papel; cuando lo lee, le dice algo que él no sabía (la caja que se llevaron tenía el mismo nombre).
-- **Resultado:** sí, pero. Ella va a medir; pero recién el jueves a la noche (la bomba turbomolecular está en mantenimiento) y con la muestra que se llevan el lunes.
-- **Decisión:** dejarle leer el recibo, que le sacó a su hija de las manos. Costo: lo que su hija no pudo, lo hace una desconocida. Pregunta moral: muestra lo que su padre calló a la persona equivocada para la Armada.
-- **Discusión abierta, la escena larga de los dos:** ella pone condiciones y él las corrige; ella vuelve sobre la llamada del martes 21 y él le contesta otra cosa; los dos hablan de más cuando tienen miedo (ella de los portales, él de la ruta); se interrumpen. Ninguna réplica en eco.
-- **Por dentro:** mientras ella lee el recibo, Pedro piensa en la página en Malena y la regla de plástico, y siente que le está dando a una desconocida lo que le negó a su hija. Una o dos oraciones; no lo dice.
+### Escena 1 — El Tito (domingo 3)
+- **Meta:** llegar a la noche sin que nadie sepa dónde está.
+- **Obstáculo:** Olaciregui llama al desayuno y pregunta solo por la cadera del Tito Garmendia; Malena escribe «dónde estás»; frente al hotel, el sedán blanco de la patente de Piedra del Águila.
+- **Giro:** Pedro cruza la calle y golpea el vidrio del sedán; el que maneja, un muchacho de civil, no baja el vidrio y arranca.
+- **Resultado:** no, y además. Lo encontraron, no sabe cómo; y además le miente a su hija.
+- **Decisión:** contestarle a Malena «Bahía Blanca.» y dejar el teléfono prendido (lo piensa y lo descarta: para seguir un teléfono hace falta un juez, y Los Tilos y Rosa tienen ese número). Costo: la segunda mentira, a la persona que más quiere; y un error de fe en el procedimiento (cap-20 se lo cobra). Pregunta moral: el silencio como protección de los suyos, aplicado a ella.
+- **Pausa:** ninguna. La vergüenza de mentirle a Malena va en una línea, sin desviarla a un rumbo.
 
-### Escena 2 — El jueves (de la mañana a la caída de la tarde)
-- **Objetivo de Pedro:** llegar a la noche sin que los vean, y saber quién lo sigue.
-- **Conflicto:** un sedán blanco que vio en la ruta está frente al hotel con el motor en marcha; Olaciregui llama al mediodía y pregunta por la cadera del Tito Garmendia; Malena le escribe «dónde estás»; a la tarde, llevando a Lucía al Centro, se le escapa que ya estuvo ahí.
-- **Resultado:** no, y además. No sabe cómo lo encontraron; y además le miente a su hija.
-- **Decisión:** contestarle a Malena «Bahía Blanca.» Costo: la segunda mentira de la semana, esta vez a ella. Pregunta moral: el silencio como protección de los suyos, aplicado a la persona que más quiere.
-- **Por dentro:** después de mandar «Bahía Blanca.», la página dice la vergüenza y el miedo de Pedro sin desviarlos a un rumbo: miente como le enseñaron a mentir, y a la que le miente es a ella.
+### Escena 2 — La noche (domingo 3 a lunes 4)
+- **Meta:** cuidarle la puerta mientras ella mide.
+- **Obstáculo:** para medir las dos en la misma corrida ella tiene que romper la faja; la ronda la hace el mismo gendarme que los anotó en la barrera.
+- **Giro:** la misma cifra en la astilla y en la muestra; ella se saca un guante, pone la palma y no vuelve.
+- **Resultado:** no, y además. No la puede cuidar de lo que le pasa adentro; y además la guardia entra y la ve.
+- **Decisión:** no llamar a nadie, no sacarla de la silla, y mentirle al gendarme como un oficial a un subalterno: «Ya terminó la exposición. Era de larga duración; si se movía, se perdía la corrida.» Costo: si ella se muere, él no sabe de qué; y su nombre queda en la planilla. Pregunta moral: guarda el secreto de ella como si fuera de la Armada.
+- **Pausa (la única del capítulo):** frente a Lucía ausente, tres o cuatro frases concretas de Pedro: su padre en una playa a los dieciocho, y que no sabe si alguien se quedó al lado de ese muchacho. Sin parte, sin repaso. Después vuelve el mando: una sola salida, y la ronda.
 
-### Escena 3 — La noche del jueves
-- **Objetivo de Pedro:** cuidarle la puerta mientras ella mide.
-- **Conflicto:** para medir las dos en la misma corrida ella tiene que romper la faja; después de medir pone la mano desnuda sobre la astilla y no vuelve; la ronda de la guardia va a volver a pasar, y el que la hace es el que anotó su nombre en la barrera.
-- **Resultado:** no, y además. No la puede cuidar de lo que pasa adentro de ella; y además alguien va a venir.
-- **Decisión:** no llamar a nadie, no sacarla de la silla, apagar las luces y quedarse en la puerta (lo que hace queda para cap-08, visto por ella). Costo: si ella se muere, él no sabe de qué. Pregunta moral: guardar el secreto de ella como si fuera de la Armada.
-- **Por dentro:** frente a Lucía ausente, Pedro piensa y siente en la página, largo y sin parte: la madrugada de 1945 que su padre nunca contó, el miedo de que ella no vuelva, que no sabe ni cuánto tiempo pasó; recupera el mando contando las salidas (una sola) y pensando en la planilla.
+### Escena 3 — La entrega (lunes 4, mañana)
+- **Meta:** sacar a Lucía y la astilla del Centro antes de que llegue nadie.
+- **Obstáculo:** el técnico de la Gerencia llega temprano a preparar la entrega del lote y encuentra la faja cortada; Kreimer llega y ve a Pedro en el pasillo.
+- **Giro:** con la faja rota, la Gerencia no entrega nada; el camión de la Armada se va vacío, y en la cabina va el hombre de la escalera.
+- **Resultado:** sí, pero. El lote no se va; pero el hombre que entró a la casa de su padre lo vio en Bariloche, con la astilla en el bolsillo.
+- **Decisión:** no esconderse: salir por la barrera a la vista, con Lucía del brazo y la astilla en la campera. Costo: que lo vean. Pregunta moral: la guardia por la persona, no por el secreto, sin saber todavía que la está haciendo.
+- **Pausa:** ninguna.
 
 ## Beats
-1. **«Nada de manos.»** Domingo, la cocina de Lucía. Antes de las condiciones, ella vuelve a la llamada del martes 21 y a la pregunta del porche («La busqué.»), y él contesta corto, porque es verdad: el sábado a la tarde preguntó en la estación de servicio de la Bustillo por «la de la tele» y el playero le dijo Melipal, la casa de ciprés; la reconoció por la pila de leña más alta que la baranda. A ella le da más miedo eso que la astilla: si un playero lo sabe, lo sabe cualquiera (P-002, sin subrayar). Condiciones de ella: guantes, nada de manos, ella mide y él mira; condición de él: la astilla no se queda nunca sin él. Ella le pide el papel. Pedro le da el recibo (no se transcribe: Pedro la mira leer y ve dónde se le detienen los ojos; escena 1, por dentro). «Zubiría.» Lucía: la caja de plomo que se llevaron sin abrir tenía ese nombre en el sello (P-012; para Pedro es nuevo, y el lector lo sabe desde cap-01: la escena se escribe para lo que él no sabe). «El martes usted me dijo Zubiría por teléfono.» «Y usted me cortó.»
-2. **«*Nicht ansehen*.»** Pedro le cuenta lo que dijo su padre con la mano encima: es la respuesta a la pregunta que quedó abierta en el porche de cap-05 («¿Y usted por qué no la toca?» «Me lo pidieron.»), y el que se lo pidió es Javier, con la mano y esas dos palabras (cap-02); Rosa le pidió que la llevara lejos, no que no la tocara (cap-04). Nadie nuevo (deriva de cap-05 de la reescritura, A-6). Lucía sabe poco alemán y lo traduce como puede: «No mirarla. Más o menos.» Se ríe: «¿Y cómo la mido sin mirarla?» Pedro le dice, sin que nadie le pregunte, hacia dónde da la ventana: «Esa da al nornoreste.» Ella: «Un marino.» (respiro). La medición, el jueves a la noche: la bomba turbomolecular vuelve de mantenimiento esa semana y hay que bajar el vacío otra vez; la muestra contra la que tiene que medir se entrega el lunes 11 con el lote a la Armada (P-139; ALTA-6). La quiere en la misma corrida y delante de alguien: si no, no vale (es lo que Kreimer le enseñó en Dina Huapi, cap-05: sin testigo, la cadena de custodia está rota).
-3. **El sedán.** Jueves a la mañana, frente al hotel: un sedán blanco estacionado con el motor en marcha; Pedro saca su libreta de tapas negras y compara la patente con la que anotó el sábado en la estación de servicio de Piedra del Águila: es la misma (P-002). No sabe cómo lo encontraron: el hotel, la ruta, la casilla del Centro, o Malena, a medias. Y el teléfono, al final de la cuenta (ALTA-3 de `informes/estructura-parte-1.md`, 2026-11-05; reemplaza «no piensa en el teléfono»): lo saca, lo mira y lo descarta con lo que el Servicio le enseñó: para seguir un teléfono hace falta un juez, y para un juez hace falta una causa, y él no tiene ninguna; y aunque la tuviera, lo deja prendido, porque Los Tilos y Rosa tienen ese número y su padre está agitado desde el domingo. Una o dos líneas, sin explicar a la Custodia. Es una decisión con costo (elige estar ubicable por su padre) y un error de fe en el procedimiento, que cap-20 le cobra («era el teléfono, sin juez»); el lector de thriller queda por delante de él, y esa ironía carga cap-11 y cap-12 (Lucía llama a Susana desde ese teléfono). P-107 sigue.
-4. **El Tito.** Jueves, mediodía, Olaciregui llama: «¿Y el Tito? ¿Cómo anda de la cadera?» Ni una palabra más, cordial. Pedro entiende que lo saben, y cree saber por dónde: la mentira la armó con el Tito que el propio Olaciregui le nombró en el té (cap-04: operado en Bahía, con el andador y la enfermera; él dijo «Está solo»), y se caía con una llamada. Lo que no sabe es cómo lo encontraron acá, y el sedán de la mañana dice que sí lo saben (el teléfono ya lo descartó a la mañana; deriva de cap-04 v3 de la reescritura, A-1; ALTA-3 de `informes/estructura-parte-1.md`). «Cuidate.» Malena escribe: «dónde estás» (minúscula, sin signos). Él contesta: «Bahía Blanca.» (R-02; escena 2, por dentro) (P-121).
-5. **«De uniforme.»** Jueves, a la caída de la tarde, llevando a Lucía al Centro, al llegar a la barrera, sin pensarlo: «Yo ya estuve acá. De uniforme.» Ella pregunta cuándo; él dice "en los noventa" con datos de más, sin años (un curso, un instructor, una perra ovejera, la nevada de ese invierno); ella no le cree y no insiste (P-018, vis. 1: el lector no sabe nada del sobre; registra una mentira).
-6. **La barrera.** El gendarme de la barrera anota a Pedro como visita en la planilla, con documento y anfitriona, y le deja la columna del egreso en blanco; Pedro le lee el grado en la manga de una mirada. Esperan a oscuras en la oficina de Lucía a que se vayan los últimos y pase la ronda; Pedro la ve pasar desde la puerta entornada, con la linterna baja, y reconoce al gendarme de la planilla (es su manía contar las salidas, y es la única vez en el capítulo).
-7. **La faja.** La sala del TOF-SIMS. La caja de S-114 en el desecador, con la faja de la Gerencia. Lucía saca tres fotos, lee en voz alta el número de la faja y la fecha, para que alguien más lo haya oído, y la corta con el bisturí. Pedro la ve dudar con el bisturí en el aire y no dice nada (P-143). Bajo la faja, en la misma caja, la lámina y el resto del grano. La lámina mide en el único lugar libre del grano (cap-03: «daba para un pozo más, con suerte»), entre los cuatro pozos: no hay lugar para un segundo perfil (deriva de cap-03, A-5). La astilla, con pinza y guantes, en un portamuestras al lado de la lámina de S-114. Media línea, sin comentario: Lucía apunta el termómetro infrarrojo de cap-05 a las dos y dice los números en voz alta (Pedro los oye, no los piensa).
-8. **La cifra.** El haz; la pantalla; Pedro no entiende los gráficos y entiende la cara de ella cuando aparece un número dos veces: Lucía dice «setecientos treinta y uno» en la astilla y en la muestra de la caja de su padre. Ella dice, en voz baja, algo con "capas". Corta el haz.
-9. **La mano.** Lucía apoya la lapicera en el cuaderno y la lapicera tiembla con la mesa. **El motivo, en una o dos líneas que Pedro ve y no entiende del todo (ALTA-1):** el inventario de 1953 en el asiento 88 (la foto en el teléfono), «tibia al tacto»; el único dato térmico de 1953 se tomó con una mano. «En el cincuenta y tres la midieron con la mano.» y nada más. Saca la astilla del portamuestras con la pinza, la pone en el pañuelo sobre la mesa, y se saca un guante. «¿Qué hace?» «La mido.» La palma desnuda sobre la astilla. La vibración de la mesa se corta: la lapicera se queda quieta en el renglón; en la tapa del termo de Pedro, el café deja de temblar (P-085, P-032). Ella levanta la mano. No contesta.
-10. **La ausencia, desde afuera.** Ojos abiertos; no parpadea; respira corto, muy despacio. Pedro le habla, la llama por el nombre, la sacude de los hombros: nada (R4). Escena 3, por dentro: lo que piensa y siente, sin parte. Pedro no sabe si llamar a una ambulancia; mira la faja cortada sobre la mesa, la astilla en el pañuelo, la pantalla con las dos cifras. Apaga el pasillo, el techo y la lámpara, y se pone de espaldas a la pared, con la mano en el picaporte.
-11. **La planilla.** A oscuras, con la única salida a su lado, Pedro hace la cuenta de mando que lo devuelve a sí mismo: en la garita hay una planilla con dos nombres y la columna del egreso en blanco; el gendarme que la llenó es el que hace la ronda; la ronda ya pasó una vez y va a volver, y cuando vuelva va a encontrar dos que entraron y no salieron. Gancho.
+1. **«¿Y el Tito?»** Apertura en diálogo: Olaciregui por teléfono, al desayuno: «¿Y el Tito? ¿Cómo anda de la cadera?» Nada más, cordial. «Cuidate.» Pedro entiende que lo saben (P-121, pago).
+2. **«Bahía Blanca.»** Malena: «dónde estás» (minúscula, sin signos). Pedro: «Bahía Blanca.» (R-02).
+3. **El vidrio.** Frente al hotel, el sedán blanco con el motor en marcha; la patente es la de su libreta (P-002). Pedro cruza y golpea el vidrio con los nudillos; el muchacho de civil mira adelante y arranca. Pedro se queda en la calle con la mano levantada. El teléfono: lo piensa y lo descarta, en una línea (P-107).
+4. **La barrera.** Al anochecer, con Lucía en el auto de ella. El gendarme lo anota como visita, con documento y anfitriona, y deja el egreso en blanco; Pedro le lee el grado en la manga. Al pasar la barrera, sin pensarlo: «Yo ya estuve acá. De uniforme.» Ella pregunta cuándo; él dice "en los noventa" con datos de más (un curso, una perra ovejera, la nevada de ese invierno). Ella no le cree y no insiste (P-018, vis. 1). Ella, una línea: «Usted también me siguió a mí.» (P-161, pago).
+5. **La ronda.** Esperan a oscuras en la oficina de Lucía; Pedro ve pasar la ronda desde la puerta entornada: es el gendarme de la planilla. Cuenta las salidas de la sala: una.
+6. **La faja.** Lucía saca tres fotos, lee en voz alta el número de la faja y la fecha, para que alguien más lo oiga, y la corta con el bisturí. Pedro la ve dudar con el bisturí en el aire y no dice nada (P-143). La astilla, con pinza y guantes, en el portamuestras al lado de la lámina de S-114. Lucía apunta el termómetro a las dos y dice dos números: la astilla, por encima de la sala; la muestra, a la temperatura de la sala.
+7. **La cifra.** Pedro no entiende los gráficos y entiende la cara de ella cuando aparece un número dos veces: «Setecientos treinta y uno.» En la astilla y en la muestra de la caja de su padre (P-001; PF-06 cae del todo).
+8. **La mano.** La lapicera tiembla con la mesa. Lucía mira en el teléfono la foto del asiento 88: «En el cincuenta y tres la midieron con la mano.» Saca la astilla con la pinza, la pone en el pañuelo, se saca un guante. «¿Qué hace?» «La mido.» La palma desnuda sobre la astilla. La vibración se corta: la lapicera queda quieta en el renglón; en la tapa del termo de Pedro, el café deja de temblar (P-085, P-032). Ella levanta la mano. No contesta (P-150).
+9. **La ausencia.** Ojos abiertos; no parpadea; respira corto. Pedro la llama, la sacude de los hombros: nada (R4). La pausa del capítulo. Apaga el techo y la lámpara y se pone de espaldas a la pared, con la mano en el picaporte.
+10. **La guardia.** La puerta se abre: el gendarme de la ronda, con la linterna. Pedro, con voz de oficial que da una orden y no una explicación: «Ya terminó la exposición. Era de larga duración; si se movía, se perdía la corrida.» Le sirve café del termo; le cuenta cómo se amarra un buque en el puerto de Mar del Plata con viento sur. El gendarme toma el café sentado en un banquito, mirando a la mujer que no se mueve, y se va cuando el capitán da la exposición por terminada: al salir, que pase por la garita a firmar el egreso (respiro, con miedo debajo).
+11. **La vuelta.** Lucía parpadea. Mira el cronómetro de su padre y dice la hora en voz alta: dos horas y cuarenta y siete minutos. Pedro: «No la pude despertar.» (P-031). Ella escribe en el margen la hora y, debajo, «al tacto: tibia», con las palabras de 1953 (P-145, pago), y dice una línea que Pedro oye sin entenderla: «En el cincuenta y tres esta piedra se llamaba H-9 y estaba tibia. Ahora no.» (P-156).
+12. **El nombre.** Una sola línea de lo que vio, la que no puede no decir: «Había una chica pelada. Decía nombres.» Pedro tarda. «Ana Levín, Breslau.» Le cuenta en dos frases el cuaderno de Rosa (P-007, progreso). Ella no pregunta más esa noche.
+13. **La faja descubierta.** Lunes, ocho y media, sin dormir. El técnico de la Gerencia viene a preparar la entrega a la Armada y encuentra la faja cortada sobre la caja (P-143). Pregunta; ella no explica. Kreimer llega a los diez minutos, mira la faja, mira a Lucía, mira a Pedro en el pasillo con el termo: «¿Y el señor?» «Un amigo.» Al técnico, con autoridad de asesor; a ella, bajo: «Dejámelo a mí.» (P-015, la única señal de Kreimer del capítulo). Con la faja rota no se entrega nada hasta que se labre el acta: la Gerencia llama a la barrera.
+14. **La barrera.** Salen a la vista, Lucía del brazo de Pedro. En la barrera, un camión de la Armada que da la vuelta vacío. En la cabina, del lado del acompañante, un hombre de pelo gris al ras y guantes de cuero, con un remito en la falda. Mira a Pedro; después le mira la campera, el bolsillo donde va la astilla. No se cuadra esta vez. El camión sale a la Bustillo (P-141, P-139, P-162). Gancho.
 
 ## Emoción
-- **Pregunta que tira el capítulo:** qué es la astilla, y qué le pasa a quien la toca.
-- **Escena 1:** desconfianza que se vuelve curiosidad, con la fricción de la llamada; humor de los dos ("Un marino"). **Subtexto:** él le da a ella lo que le sacó a su hija; ella no le dice que la muestra es la de su padre.
-- **Escena 2:** inquietud que sube con el día; la mentira a Malena dicha y sentida en la página. Lo carga cap-02 (la pelea, el papel).
-- **Escena 3:** tensión de reloj (la faja, la ronda) y, en los beats 9 a 11, miedo: el lector ve por primera vez a alguien ausente, desde afuera, y no sabe cuánto va a durar. Lo cargan el prólogo (el mar que se fue, "Ese ya no está") y cap-02 (el minuto de Pedro). **Subtexto:** Pedro no le dice que tiene miedo de perderla; ella no le dijo de quién era la muestra.
+- **Pregunta que tira el capítulo:** qué le pasa a quien la toca, y quién viene a buscarla.
+- **Escena 1:** inquietud que sube; la mentira a Malena dicha en una línea. **Subtexto:** él le golpea el vidrio a un muchacho porque no le puede golpear la puerta a su mentor.
+- **Escena 2:** tensión de reloj (la faja, la ronda) y, desde el beat 9, miedo: el lector ve por primera vez a alguien ausente, desde afuera, y no sabe cuánto va a durar. Lo cargan el prólogo (el mar que se fue) y cap-02 (el minuto). En el beat 12, el golpe: la frase de Javier tiene un cuerpo. **Subtexto:** Pedro no dice que tuvo miedo de perderla; ella no dice qué más vio.
+- **Escena 3:** alivio que dura una línea, y el golpe del hombre de los guantes: el lote y la escalera son la misma casa.
 
 ## Respiro
-«Esa da al nornoreste.» «Un marino.» (escena 1); «¿Y cómo la mido sin mirarla?»
+El gendarme con el café del termo y el buque que se amarra con viento sur (beat 10).
 
 ## Relaciones
-- **R-01 Lucía y Pedro:** del corte del teléfono a dos que rompen algo juntos: el recibo leído, la faja cortada, la puerta cuidada. Estado: alianza a prueba.
+- **R-01 Lucía y Pedro:** dos que rompen algo juntos: la faja, la mentira a la guardia, la puerta cuidada; ella le da una línea de lo que vio y él le devuelve un nombre. Estado: socios a prueba.
 - **R-02 Pedro y Malena:** «Bahía Blanca.» Estado: él le miente.
 - **R-06 Pedro y Olaciregui:** «¿Y el Tito?» Estado: mentira descubierta, sin nombrarse.
+- **R-05 Lucía y Kreimer:** «Dejámelo a mí.»; ella le cree. Estado: protector.
+- **R-17 Pedro e Ibarra:** el de la escalera lo ve en Bariloche. Estado: se conocen las caras.
 
 ## Escena grande
-Ninguna de las seis del plan. La escena 3 se escribe con la geografía clara (una sola salida; la mesa; el desecador; dónde está cada uno): Lucía sentada frente a la mesa de la bomba, Pedro de pie entre la mesa y la puerta, el termo en la esquina de la mesa.
+No es una de las seis del plan; la escena 2 se escribe con la geografía clara. Lucía sentada frente a la mesa de la bomba; Pedro de pie entre la mesa y la puerta; el termo en la esquina de la mesa; el desecador a la izquierda de ella; una sola salida. Escaladas: la faja cortada; la misma cifra; la mano desnuda. Vuelco: la ronda abre la puerta con ella ausente. Regla: R1, R3, R5 (la mesa se calla), R2, R4. Imagen: la lapicera quieta en el renglón y el café quieto en la tapa del termo.
 
 ## Promesas que siembra
-- **P-002** (progreso) El sedán blanco, por la patente; Olaciregui sabe.
+- **P-002** (progreso) El sedán, por la patente; el vidrio golpeado.
 - **P-018** (vis. 1) «Yo ya estuve acá. De uniforme.»
-- **P-143** La faja de S-114 cortada con el bisturí, fotografiada antes.
-- **P-150** La primera ausencia de Lucía, vista desde afuera (R2, R4: se pagan en cap-08 con la hora).
+- **P-031** «No la pude despertar.»
+- **P-107** (progreso) Pedro descarta el teléfono.
+- **P-150** La primera ausencia de Lucía, vista desde afuera, con la hora dicha por ella (pago en el mismo capítulo, beat 11).
+- **P-156** «En el cincuenta y tres esta piedra se llamaba H-9 y estaba tibia. Ahora no.» (antes, cap-08). Pago: cap-22.
+- **P-162** (nueva, 2026-11-05) El hombre de la escalera en la cabina del camión de la Armada que venía a recibir el lote. Pago: cap-10 (Lucía lo reconoce en el estacionamiento; Pedro ya se lo había señalado) y cap-14 (de pie, con guantes, en el té de Tomás).
 
 ## Promesas que paga
-- **P-085** (de cap-01): la lapicera que temblaba se queda quieta en el renglón.
-- **P-032** (de cap-00), progreso: la quietud, en una mesa y en el café del termo.
-- **P-001** (de cap-01), progreso: la astilla da la misma cifra que S-114.
-- **P-139** (de cap-01), progreso: la última noche antes de la entrega del lote a la Armada.
-- **P-145** (de cap-01), progreso: «tibia al tacto», el asiento 88 de 1953, es el motivo de la mano desnuda (ALTA-1); el resultado lo anota Lucía en cap-08 (pago).
-- **P-121** (de cap-04): la mentira a Olaciregui, descubierta sin nombrarse.
-- **P-154** (de cap-03), eco: «Y usted me cortó.»
+- **P-001** (de cap-01): la astilla y la muestra son lo mismo.
+- **P-085** (de cap-01): la lapicera que temblaba se queda quieta.
+- **P-032** (de cap-00), progreso: la quietud, en la mesa y en el café.
+- **P-121** (de cap-04): la mentira descubierta sin nombrarse.
+- **P-145** (de cap-01): «al tacto: tibia», con las palabras del asiento 88 (antes, cap-08).
+- **P-161** (de cap-04): «Usted también me siguió a mí.»
+- **P-143** (de cap-05), progreso: la faja cortada y descubierta.
+- **P-139** (de cap-01), progreso: la entrega no se hace; el camión se va vacío (pago en cap-10: depósito judicial).
+- **P-007** (de cap-02), progreso: «Ana Levín, Breslau», con cuerpo.
 
 ## Pistas
-- **RV-01** (vis. 3): la misma cifra en la astilla y en la muestra; la mesa que se calla.
-- **RV-05** (vis. 1): «Yo ya estuve acá. De uniforme.» (el sobre de 1997).
-- **P-107** (Valeria lee el teléfono de Pedro): Olaciregui sabe dónde está; Pedro lo atribuye al sedán, al hotel o a la casilla, y descarta el teléfono porque sin juez no hay seguimiento (beat 3); lo deja prendido por Los Tilos.
-- **PF-06** (contaminación): cae del todo; la astilla no estuvo nunca en el lote.
+- **RV-01** (revelación, desde afuera; la parte de adentro, en el cuaderno de Lucía de cap-08): la misma cifra; la mesa que se calla; dos horas y cuarenta y siete minutos.
+- **RV-05** (vis. 1): «Yo ya estuve acá. De uniforme.»; (vis. 2) «Dejámelo a mí.»
+- **RV-06** (vis. 2): la chica pelada que dice nombres, y el nombre del cuaderno de Rosa.
+- **RV-10** (vis. 2): el lote "de la Armada" lo viene a buscar el hombre de la escalera.
+- **P-107** (Valeria lee el teléfono de Pedro): Pedro lo descarta porque sin juez no hay seguimiento.
+- **PF-06** (contaminación): cae del todo.
 
 ## Revelación
-El lector aprende que la astilla de Javier es el mismo material que la muestra de Huemul, y ve por primera vez lo que el objeto le hace a quien lo toca: lo deja fuera. Ninguna pieza nueva de la historia secreta.
+La astilla de Javier es el mismo material que la muestra de Huemul, y a quien la toca lo deja fuera y le muestra algo que no vio nunca: lo que dice Javier tiene un cuerpo. El lote "de la Armada" lo viene a buscar la gente que entró a la casa de Pedro. Pieza de `biblia/historia-secreta.md` que el escritor lee: **HS-04**, solo para que la línea de Lucía sea exacta (la muchacha rapada que recita nombres; nada más).
 
 ## Recordatorios
-- **Javier** (cap-02): en la boca de Pedro, «*Nicht ansehen*».
+- **Javier** (cap-02, cap-04): en la boca de Pedro, «Ana Levín, Breslau».
 - **Malena** (cap-02): el mensaje.
-- **H-41** (cap-01): en la boca de Lucía.
-- **La revisión** (cap-05): empezó el lunes 4 y la maneja Kreimer («La revisión la manejo yo.», «El lunes. Te llamo antes.»); Lucía conserva usuario y entrada al Centro («Tu usuario no te lo toca nadie.»). Si se nombra, en media línea; no hay escena de la revisión (deriva de cap-05 de la reescritura, A-4).
-- **La astilla vista en el porche** (cap-05): diez minutos de mirada a menos de un metro, en Melipal, no la despiertan de forma apreciable (R16: sube con uso semanal; R15 pide el núcleo); en cap-07 y cap-08 se la trata como dormida (deriva de cap-05 de la reescritura, N-1).
+- **El hombre de la escalera** (cap-02): reaparece en persona.
 
 ## Exposición
-1. **NECESARIO:** la caja H-41 tenía el sello de Zubiría: el recibo y el lote son la misma historia. Vía: conflicto (Lucía lee el recibo).
-2. **NECESARIO:** la astilla y S-114 son el mismo material. Vía: hallazgo (la pantalla, por la cara de ella y su voz).
-3. **NECESARIO:** quien la toca con la mano desnuda y quiere algo queda fuera y no se lo puede despertar. Vía: acción.
-- TEXTURA: la primera nevada del año en el pronóstico; la barrera de Gendarmería; el registro de sesiones.
+1. **NECESARIO:** la astilla y S-114 son el mismo material. Vía: hallazgo (la pantalla, por la cara y la voz de ella).
+2. **NECESARIO:** quien la toca con la mano desnuda y quiere algo queda fuera, horas, y no se lo puede despertar. Vía: acción y la hora dicha por ella.
+3. **NECESARIO:** el lote iba a manos de los mismos que entraron a la casa de Pedro. Vía: imagen (el hombre en el camión).
+- TEXTURA: la barrera de Gendarmería; el registro de sesiones; la revisión de Kreimer (media línea, si entra). Nada de recapitulación de cómo lo encontraron.
 
 ## Reglas del objeto en juego
-R1, R3 y R5 (la mano desnuda; Lucía quiere el número quieto y saber qué es: la mesa se calla, R3 elige el efecto), R2 (ausencia al soltar) y R4 (no se la despierta). Nada se resuelve con ellas.
+R1, R3 y R5 (la mano desnuda; Lucía quiere el número quieto y saber qué es: la mesa se calla), R2 (ausencia al soltar, con la hora), R4 (no se la despierta). Nada se resuelve con ellas.
 
 ## Apertura
-**En diálogo:** «Nada de manos.» Distinta de cap-06 (imagen quieta).
+**En diálogo:** «¿Y el Tito? ¿Cómo anda de la cadera?» Distinta de cap-06 (imagen quieta).
 
 ## Gancho final
-**Peligro**, borde de la Parte Uno (`final.md` §0, con la corrección de la alfa): Lucía ausente, la faja cortada sobre la mesa, y la planilla de la barrera con los dos nombres y el egreso en blanco en la mano del gendarme que hace la ronda, que va a volver. Ninguna luz que se acerca ni pasos que se detienen; ninguna hora en la página de Pedro: la ronda que vuelve es el reloj. Cap-08 abre adentro de la ausencia de Lucía y el gendarme ya está en la sala a las 02:37.
+**Peligro**, borde de la Parte Uno (`final.md` §0, cambiado el 2026-11-05): el camión vacío que sale de la barrera con el hombre de la escalera en la cabina, que mira el bolsillo donde Pedro lleva la astilla. Sin luz que se acerca ni pasos.
 
 ## Necesidades de investigación
-1. El mantenimiento de una bomba turbomolecular del TOF-SIMS (cuánto tarda; si deja el instrumento fuera de servicio una semana).
-2. La guardia nocturna del Centro Atómico Bariloche: planilla de visitas en la barrera con columna de egreso, y si el mismo gendarme de la barrera hace la ronda por los edificios (`dossiers/cap-07.md`).
-3. Si una física puede medir en la misma corrida dos muestras distintas en portamuestras vecinos del TOF-SIMS (sí, con dos posiciones del portamuestras; confirmar con `fisica.md`).
-4. Ley 25.520 de Inteligencia Nacional (y su reforma): si la intervención o el seguimiento de un teléfono por un organismo de inteligencia exige orden judicial, para que el razonamiento de Pedro en el beat 3 («sin juez no hay seguimiento») sea lo que un oficial de Informaciones Navales creería (ALTA-3, 2026-11-05).
+1. La guardia nocturna del Centro Atómico Bariloche: planilla de visitas con columna de egreso, y si el mismo gendarme de la barrera hace la ronda (`dossiers/cap-07.md`).
+2. Si una física puede medir en la misma corrida dos muestras en portamuestras vecinos del TOF-SIMS.
+3. Cómo retira la Armada material depositado en la CNEA: vehículo, remito, quién firma la recepción (para el camión y el suboficial del beat 14).
+4. Ley 25.520 de Inteligencia Nacional: si el seguimiento de un teléfono exige orden judicial, para que el razonamiento del beat 3 sea el que un oficial de Informaciones creería.
