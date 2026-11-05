@@ -103,6 +103,7 @@ El lector aprende que Javier vio un lugar que no es Huemul ni la Patagonia (aunq
 - **Los domingos** (cap-04: «Era el primer domingo que iba a faltar a Los Tilos.»): hasta el 26 de abril Pedro no faltó nunca; faltó el 26/4, el 3/5 y el 10/5. Si alguien los cuenta, son esos tres (A-7).
 - **Olaciregui** (cap-07, por teléfono): en persona, con la mano que da con las dos.
 - **La casa del Puerto** (cap-04): el cartel.
+- **La planilla leída** (cap-09; deriva de cap-09 v3, A-2): Olaciregui sabe por Ibarra el patrón, el «Reservado» y el renglón del 19/4. En la vereda no dice nada de lo que averiguó (beat 10), y la página no le hace saber más de lo que eso da: puede preguntar por Javier y escuchar sabiendo que Pedro tocó la astilla; nunca nombra la planilla.
 
 ## Exposición
 1. **NECESARIO:** Javier describe un lugar con dunas, niebla y cadenas. Vía: diálogo (el viejo) y la nota de Lucía.

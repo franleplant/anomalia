@@ -12,9 +12,10 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 | cap-05 | 3012 | 0.7 | 13.1 | 0.6 | 18.4 | 1.02 | 0.35 | 0.33 | 0.0 | 0.0 | 0.0 | 4 | 374 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-06 | 2053 | 0.73 | 14.2 | 0.61 | 34.2 | 0.69 | 0.06 | 0.0 | 0.49 | 0.49 | 0.0 | 3 | 513 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, parrafo_cv↓, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-07 | 3106 | 0.74 | 11.5 | 0.65 | 18.2 | 1.03 | 0.25 | 0.0 | 0.32 | 0.0 | 0.0 | 3 | 458 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
-| cap-08 | 2900 | 0.69 | 12.5 | 0.55 | 14.9 | 1.07 | 0.35 | 0.35 | 0.0 | 0.35 | 0.0 | 3 | 658 | documento | diálogo+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
-| **media** | | | 13.08 | 0.64 | 23.96 | 0.99 | 0.25 | 0.27 | 0.18 | 0.36 | 0.04 | | | | | |
-| **σ** | | | 2.23 | 0.05 | 9.93 | 0.13 | 0.13 | 0.16 | 0.22 | 0.31 | 0.13 | | | | | |
+| cap-08 | 2892 | 0.69 | 11.9 | 0.62 | 14.9 | 1.07 | 0.35 | 0.35 | 0.0 | 0.35 | 0.0 | 3 | 664 | documento | diálogo+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
+| cap-09 | 3517 | 0.73 | 12.0 | 0.63 | 19.0 | 1.11 | 0.27 | 0.28 | 0.0 | 0.0 | 0.0 | 3 | 1016 | narración | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| **media** | | | 12.91 | 0.64 | 23.46 | 1.0 | 0.25 | 0.28 | 0.16 | 0.32 | 0.04 | | | | | |
+| **σ** | | | 2.16 | 0.04 | 9.49 | 0.13 | 0.13 | 0.15 | 0.21 | 0.31 | 0.13 | | | | | |
 | **referencia humana** | | | 24.8 | 0.58 | 122.5 | 0.53 | 0.0 | 1.17 | 1.17 | 0.0 | 3.5 | | | | | |
 
 ## Léxico del §1.2 en el libro (más de 8 usos en total es demasiado)
