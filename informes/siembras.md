@@ -2,7 +2,7 @@
 
 Generado por `herramientas/libro.py siembras`. Una siembra perdida es bloqueante: el escritor la restaura como corrección.
 
-- Promesas: 159 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 117
+- Promesas: 160 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 118
 
 ## Perdidas
 
@@ -17,14 +17,14 @@ Ninguna.
 | ID | siembras | pagos |
 |---|---|---|
 | cap-00 | 24 | 1 |
-| cap-01 | 18 | 1 |
+| cap-01 | 19 | 1 |
 | cap-02 | 28 | 1 |
 | cap-03 | 20 | 5 |
 | cap-04 | 10 | 1 |
 | cap-05 | 10 | 7 |
 | cap-06 | 9 | 0 |
 | cap-07 | 7 | 5 |
-| cap-08 | 3 | 6 |
+| cap-08 | 4 | 6 |
 | cap-09 | 2 | 1 |
 | cap-10 | 9 | 5 |
 | cap-11 | 7 | 4 |
@@ -38,7 +38,7 @@ Ninguna.
 | cap-19 | 3 | 8 |
 | cap-20 | 1 | 4 |
 | cap-21 | 3 | 1 |
-| cap-22 | 3 | 15 |
+| cap-22 | 3 | 17 |
 | cap-23 | 5 | 1 |
 | cap-24 | 1 | 7 |
 | cap-25 | 0 | 5 |
@@ -151,6 +151,7 @@ Ninguna.
 - P-141: de cap-10 a cap-30 (20 capítulos sin tocarla)
 - P-142: de cap-03 a cap-29 (26 capítulos sin tocarla)
 - P-144: de cap-11 a cap-36 (25 capítulos sin tocarla)
+- P-145: de cap-08 a cap-22 (14 capítulos sin tocarla)
 - P-149: de cap-05 a cap-25 (20 capítulos sin tocarla)
 - P-151: de cap-03 a cap-20 (17 capítulos sin tocarla)
 - P-152: de cap-02 a cap-18 (16 capítulos sin tocarla)

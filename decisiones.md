@@ -1460,11 +1460,11 @@ Paso serializado del arquitecto: los pedidos 1 y 2 de la entrada anterior, la al
 | 2026-11-05 | **Ruysbroeck sale del libro** (pedido de continuidad). Era color (la evaluación lo marca); su función la tiene ahora el apócrifo de cap-03, el maestro que hizo desaparecer la libreta de un discípulo «para protegerlo» (P-155), que vuelve en Dina Huapi y en la cuenta de cap-25. `personajes.md` (Kreimer) ya no lo cita; cap-25 dice que no vuelve y que lo que vuelve es P-155 (sumada a «Promesas que paga» como eco). El glosario lo deja retirado, como está. Marchetti, igual: fuera desde cap-01. | Darle función a Ruysbroeck en las fichas nuevas (dos apócrifos de protección en la boca de Kreimer se pisan). | biblia/personajes.md; escaleta/parte-4/cap-25.md |
 
 **Pedidos a continuidad** (`ledger.md`, `quien-sabe-que.md`, `biblia/glosario.md`; esta tarea no los toca):
-1. Fila nueva **P-156**: «En el cincuenta y tres esta piedra se llamaba H-9 y estaba tibia. Ahora no.» Siembra cap-08 (anclas previas en cap-01: «H-9» en el asiento 88 y en el rótulo del sobre); progreso cap-18 (Pedro reconoce la sigla); pago cap-22 (Raúl parte la piedra en 1997 y la astilla le queda en los dedos).
-2. **P-145**: el texto deja de decir «la ficha que la pague decide si la piedra de 1953 era más grande»: en 1953 la piedra tenía incrustada la astilla H-9 (decisión de arriba).
-3. **P-098**: «Lucía le nombró H-9 en cap-12» → «en cap-08».
-4. **P-010 y P-043**: la siembra es cap-11 (ya lo dice el ledger); `revelaciones.md` y `final.md` quedaron alineados.
-5. **Glosario**: H-9 (la piedra de 1953 con la astilla incrustada; desde 1997, la astilla sola, en caja de plomo) y S-114 (lo que quedó de la piedra). Ruysbroeck sigue retirado.
+1. **[RESUELTO 2026-11-05, continuidad]** Fila nueva **P-156**: «En el cincuenta y tres esta piedra se llamaba H-9 y estaba tibia. Ahora no.» Siembra cap-08 (anclas previas en cap-01: «H-9» en el asiento 88 y en el rótulo del sobre); progreso cap-18 (Pedro reconoce la sigla); pago cap-22 (Raúl parte la piedra en 1997 y la astilla le queda en los dedos).
+2. **[RESUELTO 2026-11-05, continuidad]** **P-145**: el texto deja de decir «la ficha que la pague decide si la piedra de 1953 era más grande»: en 1953 la piedra tenía incrustada la astilla H-9 (decisión de arriba).
+3. **[RESUELTO 2026-11-05, continuidad]** **P-098**: «Lucía le nombró H-9 en cap-12» → «en cap-08».
+4. **[RESUELTO 2026-11-05, continuidad: verificado; marcado en el bloque de pagos previstos del ledger]** **P-010 y P-043**: la siembra es cap-11 (ya lo dice el ledger); `revelaciones.md` y `final.md` quedaron alineados.
+5. **[RESUELTO 2026-11-05, continuidad; también en `cronologia.md`]** **Glosario**: H-9 (la piedra de 1953 con la astilla incrustada; desde 1997, la astilla sola, en caja de plomo) y S-114 (lo que quedó de la piedra). Ruysbroeck sigue retirado.
 6. **Quién sabe qué**: Pedro oye «H-9» en cap-08; Malena supo de la casa por Pedro el sábado 18 y se lo contó al padrino (P-153); Malena no sabe de la escalera.
-7. Del bloque «Pagos previstos que la ficha no tiene» del ledger, esta tarea resolvió solo el de cap-08 (P-145); los demás siguen abiertos para el arquitecto.
+7. **[RESUELTO 2026-11-05, continuidad: la línea de cap-08 marcada en el ledger]** Del bloque «Pagos previstos que la ficha no tiene» del ledger, esta tarea resolvió solo el de cap-08 (P-145); los demás siguen abiertos para el arquitecto.
 
