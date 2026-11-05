@@ -109,7 +109,8 @@ El lector aprende que la persecución tiene un juez detrás, que el hombre de la
 ## Recordatorios
 - **Las 03:12** (cap-03): en el acta, en boca del comisario.
 - **H-41** (cap-01): una ausencia en una lista.
-- **El hombre de la escalera** (cap-02, cap-07): reconocido.
+- **El hombre de la escalera** (cap-02, cap-07): reconocido. Se lo describe como en cap-02 y cap-04, pelo gris al ras y cara ancha, nunca «rapado» (la muchacha rapada es Hanna).
+- **La planilla de la barrera** (cap-07; foto del de los guantes en cap-08): si el acta prueba la noche del 3/5, la prueba es esa planilla: el apellido de ella en la columna de la anfitriona, «Freire. Capitán de navío, retirado.», entrada el domingo con la última luz, egreso el lunes con otro gendarme. Textura opcional; no agrega escena.
 - **El cronómetro de Raúl:** el estuche y la nota (la manía hace algo en la escena).
 
 ## Exposición

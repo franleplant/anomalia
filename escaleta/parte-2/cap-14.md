@@ -97,7 +97,7 @@ Ninguna.
 El lector aprende que la Custodia sabe de Pedro y de Lucía y que busca algo en la costa del Brazo. Ninguna pieza de la historia secreta.
 
 ## Recordatorios
-- **Ibarra** (cap-10): los guantes, sin nombre.
+- **Ibarra** (cap-10): los guantes, sin nombre; pelo gris al ras, nunca «rapado».
 - **El reloj de bolsillo de Anselmo** (cap-06): en el cajón. Anselmo tiene dos relojes en página: el de pared, el del péndulo, en el comedor, y el de bolsillo, de tapa de níquel con su tiento; cuando la ficha dice "el reloj de Anselmo" es el de bolsillo.
 
 ## Exposición

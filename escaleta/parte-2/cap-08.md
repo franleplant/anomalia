@@ -30,8 +30,8 @@ Escena 1: 1.300 (el registro, no más de 350). Escena 2: 1.500. Escena 3: 1.400.
 
 ### Escena 2 — La ración (martes 5 a jueves 7)
 - **Meta:** desaparecer unos días.
-- **Obstáculo:** Facundo en el porche con un táper y el video que le mandó su hermana: un hombre de túnica con una piedra tocada con dos dedos, "la piedra de Huemul", "la nave"; y Pedro, que el miércoles llega con lo que vio en la barrera.
-- **Giro:** Pedro le dice quién iba en el camión: el hombre de la escalera. Está en Bariloche, y la vio a ella.
+- **Obstáculo:** Facundo en el porche con un táper y el video que le mandó su hermana: un hombre de túnica con una piedra tocada con dos dedos, "la piedra de Huemul", "la nave"; y Pedro, que el miércoles llega en el auto de ella, que fue a buscar al Centro, con lo que le contó el gendarme.
+- **Giro:** quién iba en el camión ya lo saben los dos (cap-07, la barrera). Lo nuevo es lo que se llevó: antes de irse, el de los guantes le pidió al gendarme la planilla del domingo y le sacó una foto. Ahí están el apellido de ella, de anfitriona, y el de Pedro, entero. Ya no es una cara en una cabina: tiene sus nombres.
 - **Resultado:** no, y además. No desaparece; y además ya no puede quedarse en su casa.
 - **Decisión:** irse de Melipal sin avisarle a nadie del Centro, ni a Kreimer, a donde diga Pedro. Costo: el único que la defiende adentro deja de saber dónde está. Pregunta moral: callarle algo, por primera vez, a su maestro.
 - **Pausa:** ninguna.
@@ -49,7 +49,7 @@ Escena 1: 1.300 (el registro, no más de 350). Escena 2: 1.500. Escena 3: 1.400.
 2. **La columna vacía.** Lucía mira la columna de unidades. Una línea: es la primera página de su vida sin un número.
 3. **La Gerencia.** Mediodía, el teléfono: no vuelva hasta que la revisión se aclare; conserva usuario y entrada, por ahora. Ella dice que sí. Kreimer no llama.
 4. **La ración.** Martes, Facundo en el porche, sin saludar: «Comé. Después pedile perdón.» (a Gastón; ella no puede decirle por qué no). El video de Ismael, sin nombre en página: la túnica clara, la piedra tocada con dos dedos, "la piedra de Huemul", "la nave", «la ciencia por fin nos da la razón» (P-044). Lo miran tres veces; la tercera, Facundo: «La ración.», y se ríen los dos (respiro). De Gastón dice una sola cosa: «La armó y la desarmó dos veces.» (la estación, en el galpón). Se va sin que ella le diga nada.
-5. **El camión.** Miércoles, Pedro en la cocina, de parado: el hombre de la escalera iba en el camión que vino a buscar el lote. Ella lo vio y no lo miró (P-162, progreso). «Ya sabe dónde vive usted. Ya sabe que la tengo yo.» Ella le pregunta qué propone. Él ya alquiló una cabaña, a su nombre, en efectivo, en Villa Los Coihues.
+5. **La planilla.** Miércoles, Pedro llega en el auto de Lucía: lo fue a buscar esa mañana al estacionamiento del Centro con las llaves que ella le dio el lunes (el lunes salieron a pie por la garita, cap-07; la vuelta, fuera de página). En la cocina, de parado: el gendarme de la garita le contó que el lunes, con el camión detenido frente a la barrera, el del acompañante bajó, pidió la planilla del domingo y le sacó una foto (P-162, progreso). Lucía ya le vio la cara en la cabina; no se vuelve a contar quién es. «Ya sabe dónde vive usted. Ya sabe que la tengo yo.» Ella le pregunta qué propone. Él ya alquiló una cabaña, a su nombre, en efectivo, en Villa Los Coihues.
 6. **Kreimer.** Jueves, un mensaje de Kreimer: «Todo bien con la revisión. Quedate tranquila.» Lucía no le contesta adónde va (R-05: primera cosa que le calla).
 7. **La nieve.** Viernes, la Bustillo hacia el oeste en el auto de Pedro, con la primera nevada sobre la ciudad. Frente a la entrada del Centro, una pick-up gris plomo, grande y nueva, de culata, con un hombre de pelo corto que mastica algo y no baja (Hollis, vis. 1; el lector la vio en El Cruce, cap-06). Pedro la mira por el espejo; Lucía no la registra.
 8. **El plan.** En la cabaña, en la mesa larga, Lucía dibuja una planilla con columnas a lápiz (fecha, hora, lugar, masa, pedido, sostenido, ausencia, "cortó por", notas). Pedro pregunta por qué un péndulo. «Porque es lo que vi.» (una línea; el registro no se vuelve a contar). Decide medir sobre ella misma, con un patrón fijo y él con el cronómetro (R2, R3 como protocolo).
@@ -58,7 +58,7 @@ Escena 1: 1.300 (el registro, no más de 350). Escena 2: 1.500. Escena 3: 1.400.
 ## Emoción
 - **Pregunta que tira el capítulo:** qué vio, y qué cuesta verlo.
 - **Escena 1:** extrañeza y miedo, por la forma: una física frente a una columna de unidades vacía. Lo cargan cap-07 (Pedro solo en la puerta) y cap-02 (el cuaderno de Rosa, que el lector reconoce en «Es schreibt mit»).
-- **Escena 2:** respiro y amenaza: la risa con Facundo y, al día siguiente, el hombre de los guantes en la ciudad. **Subtexto:** con Facundo calla lo que sabe de Gastón; con Pedro, lo que vio.
+- **Escena 2:** respiro y amenaza: la risa con Facundo y, al día siguiente, el hombre de los guantes con los nombres de los dos. **Subtexto:** con Facundo calla lo que sabe de Gastón; con Pedro, lo que vio.
 - **Escena 3:** la decisión de una científica que se pone ella misma bajo el instrumento; calidez seca entre los dos.
 
 ## Respiro
@@ -79,7 +79,7 @@ Ninguna.
 - **P-005** (progreso) «Es schreibt mit», escrito por Lucía sin traducir.
 
 ## Promesas que paga
-- **P-162** (de cap-07), progreso: el hombre de la escalera está en Bariloche.
+- **P-162** (de cap-07), progreso: el hombre de la escalera está en Bariloche y se llevó, en una foto, la planilla de la barrera con los dos nombres.
 
 ## Pistas
 - **RV-01** (revelación, desde adentro): lo que vio, en su registro.
@@ -95,10 +95,11 @@ Ninguna.
 ## Recordatorios
 - **Facundo**: primera aparición en persona. El lector ya sabe que Gastón está casado (cap-05: «—Gastón tiene marido y tiene amigos.»): Facundo entra como ese marido, sin explicarlo de nuevo (deriva de cap-05, tercera reescritura, A-6).
 - **Kreimer** (cap-07): un mensaje.
+- **De la barrera de cap-07** (deriva de cap-07, tercera reescritura): Lucía ya vio al de los guantes en la cabina («Lucía miró la cabina.»); el auto de ella quedó en el estacionamiento del Centro y vuelve el miércoles con Pedro; el de la planilla del domingo es el gendarme de la ronda, el de la mañana era otro; Pedro firmó el egreso con el apellido entero.
 
 ## Exposición
 1. **NECESARIO:** lo que ve no viene de ella y no tiene unidad. Vía: documento (el registro).
-2. **NECESARIO:** el hombre de la escalera está en Bariloche y sabe dónde vive ella. Vía: conflicto (Pedro en la cocina).
+2. **NECESARIO:** el hombre de la escalera tiene los nombres de los dos y puede saber dónde vive ella. Vía: conflicto (Pedro en la cocina, con lo que le contó el gendarme).
 3. **NECESARIO:** van a medir el costo sobre ella, con un patrón. Vía: objeto (la planilla) y decisión.
 - TEXTURA: la nevada; la revisión; la cabaña. La vuelta de cap-07 no se recuenta.
 
