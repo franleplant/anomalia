@@ -97,7 +97,7 @@ Ninguna nueva. Progreso:
 - **P-006** ("El nueve de febrero"): "9.2.45" en números, fuera de orden, en la entrada del Doktor (la fuente a bordo de Javier, beat 8), y la fecha del fusilamiento de Hanna en el protocolo (gancho).
 - **P-008** ("Nicht ansehen"): explicado por la bitácora y discutido entre Dekker y Lucía.
 - **P-012** (Zubiría): MARINO era Zubiría (se completa en cap-30, cuando Malena lo publica).
-- **P-015** (Kreimer es el topo): H-41 en su escritorio; la llamada a "Ernesto". Paga también el intermediario de cap-05 («A alguien que sabe hacer que una cosa salga en veinte lugares a la vez.»; fila PISTA de RV-05 que continuidad abre en el ledger; deriva de cap-05, A-14).
+- **P-015** (Kreimer es el topo): H-41 en su escritorio (eco, sin subrayar, de «Así por lo menos sabemos dónde está.», cap-01: la frase no se repite en boca de nadie; la caja está donde él sabía; deriva de cap-01 v1, A-6); la llamada a "Ernesto". Paga también el intermediario de cap-05 («A alguien que sabe hacer que una cosa salga en veinte lugares a la vez.»; fila PISTA de RV-05 que continuidad abre en el ledger; deriva de cap-05, A-14).
 - **P-016** (quién filtró; pista falsa Gastón): "Sabía que no eras vos."
 - **P-096** (la figura 3 con el pie corregido): "Sabía que no eras vos" es la figura dicha a Gastón: la versión que salió es la que solo tuvo Kreimer (la cuenta se hizo en cap-25).
 - **P-018** (el sobre de 1997): la constancia "P. Freire, capitán de corbeta" en la carpeta de 1997, salvada del fuego y dejada debajo de la hoja, al lado de la taza de Pedro.
