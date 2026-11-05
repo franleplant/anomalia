@@ -56,7 +56,7 @@ Centro Atómico Bariloche: el pabellón viejo donde se apilan las cajas del lote
 6. **El litio.** Martes a la noche, la primera corrida de S-114 (una roca clara con una inclusión gris oscura cerca del borde, sacada de una bandeja de la caja 1997-3): litio imposible. Lucía casi sonríe: un reactivo de los que mienten en la etiqueta (PF-06). Al estudiante del Balseiro que le pregunta a cuántos grados tiene la platina le contesta «kelvin» en voz baja sin levantar la vista, y él lo anota (respiro).
 7. **La lapicera.** Rompe vacío, limpia, monta, mide el blanco antes y después; el litio no está. Apoya la lapicera en el cuaderno y la lapicera tiembla. Lucía cree que es su mano, y el miedo entra con nombre (escena 3, por dentro). No es la mano: es la mesa, la vibración sorda de las bombas de apoyo. La deja temblar (P-085).
 8. **Las capas.** El perfil en profundidad: un isótopo de iridio, el otro, el primero, con un período que no cambia. El iridio de la Tierra tiene una sola proporción entre sus dos isótopos, en cualquier roca: 0,593. Esto son capas de uno y capas del otro (P-001; lo dice ella, en su cabeza, en las palabras de alguien que se lo explicaría a un alumno). Repite en otro punto de la inclusión: igual.
-9. **La tercera.** Miércoles, 22:41 en el cronómetro de su padre (la única hora del capítulo): la cifra por tercera vez, 0,731, idéntica. Escribe en el margen «tres corridas; 15/4, 22:41» (P-096: el pie de la figura 3 del borrador sale de acá).
+9. **La tercera.** Miércoles, 22.41 en el cronómetro de su padre (la única hora del capítulo): la cifra por tercera vez, 0,731, idéntica. Escribe en el margen «tres corridas; 15/4, 22.41» (P-096: el pie de la figura 3 del borrador sale de acá).
 10. **El sobre.** Para cerrar la ficha, busca la procedencia: la bandeja vino de la caja 1997-3. Vuelve al pabellón con la luz de un tubo de cada dos. La carpeta de sobres de identificación de esa caja; el sobre de la piedra, con la posición en la bandeja. Reconoce la letra antes de leerla (escena 4, por dentro). Debajo del rótulo de 1953 (a máquina, «H-9», el número del asiento 88; Lucía no lo une todavía: la muestra es S-114 en su catálogo), a lápiz, la letra apretada: «11/97. Ir: 0,62? no cierra. R. E.» (P-138). Gancho.
 
 ## Emoción
@@ -84,7 +84,7 @@ Ninguna.
 - **P-075** El manuscrito alemán, fotografiado hoja por hoja.
 - **P-085** La lapicera que tiembla sobre el cuaderno por la mesa, y la mano de Lucía que no.
 - **P-086** El pabellón viejo.
-- **P-096** «tres corridas; 15/4, 22:41» en el margen.
+- **P-096** «tres corridas; 15/4, 22.41» en el margen.
 - **P-112** (PF-06) El litio y la contaminación.
 - **P-119** El concurso de junio: «Cerrás esto limpio y el concurso es tuyo.»
 - **P-138** El sobre de S-114 con la letra de Raúl: «11/97. Ir: 0,62? no cierra. R. E.»

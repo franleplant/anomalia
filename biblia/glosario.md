@@ -47,59 +47,59 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | entibado | entibado |  | cap-00 |  |
 | querosén | querosén |  | cap-00 | forma única del libro; nunca «kerosén» ni «kerosene» |
 | coihue | coihue, coihues | árbol | cap-00 | sin tilde, con h |
-| Lucía Etchart | Lucía (Etchart) | física del Centro Atómico Bariloche; protagonista de 2026 | — | |
-| Kreimer | Kreimer (Osvaldo) | maestro de Lucía; asesor del directorio para el lote Huemul | — | en documentos «O. Kreimer» |
-| el técnico | el técnico (de Protección Radiológica) | | — | sin nombre |
-| el estudiante del Balseiro | el estudiante (del Balseiro) | hace horas en la sala del TOF-SIMS | — | sin nombre en página; si se lo nombra, es N. Larrea, usuario «nlarrea» (`decisiones.md`, A-5 de cap-03) |
-| el Centro | el Centro | Centro Atómico Bariloche | — | mayúscula |
+| Lucía Etchart | Lucía (Etchart) | física del Centro Atómico Bariloche; protagonista de 2026 | cap-01 | |
+| Kreimer | Kreimer (Osvaldo) | maestro de Lucía; asesor del directorio para el lote Huemul | cap-01 | en documentos «O. Kreimer» |
+| el técnico | el técnico (de Protección Radiológica) | | cap-01 | sin nombre |
+| el estudiante del Balseiro | el estudiante (del Balseiro) | hace horas en la sala del TOF-SIMS; trabaja con silicio | cap-01 | sin nombre en página; si se lo nombra, es N. Larrea, usuario «nlarrea» (`decisiones.md`, A-5 de cap-03) |
+| el Centro | el Centro | Centro Atómico Bariloche | cap-01 | mayúscula |
 | Centro Atómico Bariloche | Centro Atómico Bariloche | | — | en la narración, «el Centro» |
-| el Balseiro | el Balseiro | Instituto Balseiro | — | |
+| el Balseiro | el Balseiro | Instituto Balseiro; en 1997 llamaban de ahí preguntando por Raúl | cap-01 | |
 | la Bustillo | la Bustillo | avenida Bustillo | — | |
-| Protección Radiológica | Protección Radiológica | sector del Centro | — | mayúsculas iniciales |
+| Protección Radiológica | Protección Radiológica | sector del Centro | cap-01 | mayúsculas iniciales |
 | la Marina / la Armada | la Marina, la Armada |  | cap-00 |  |
-| la gerencia | la gerencia | la del Centro | — | minúscula (`hoja-de-estilo.md`); las fichas escriben «Gerencia»: manda la hoja |
-| el pabellón viejo | el pabellón viejo | donde está el lote Huemul | — | minúscula |
-| el gendarme | el gendarme | el de la guardia del Centro (Gendarmería custodia los centros de la CNEA) | — | sin nombre; la garita; nunca «vigilador» ni «guardia privada». Desde la reescritura del 2026-11-05 el gendarme de la barrera que anota a Pedro el jueves 7 es el que hace la ronda (ficha de cap-07, beats 6 y 11) |
-| inventario de 1953 | el inventario de 1953 | «Inventario de remanentes», escrito a máquina por un escribiente de la Dirección Nacional de la Energía Atómica | — | asientos con número y cantidades en letra y cifra: «Una (1)»; tres asientos en página (ficha de cap-01) |
-| Dirección Nacional de la Energía Atómica | Dirección Nacional de la Energía Atómica | | — | mayúsculas iniciales |
-| tibia al tacto | «Una (1) piedra de procedencia mendocina según el rótulo y patagónica según el sentido común, tibia al tacto, circunstancia que el suscripto atribuye a la estufa.» | asiento 88 del inventario de 1953 | — | texto que se repite idéntico (ficha de cap-01, beat 3) |
-| 1997-1, 1997-2, 1997-3 | 1997-1, 1997-2, 1997-3; la caja 1997-3 | las tres cajas de 1997 | — | estarcido «DISPOSICIÓN FINAL» en mayúsculas |
-| Manuscrito, alemán, sin traducir | «Manuscrito, alemán, sin traducir» | descripción del manuscrito en la planilla | — | texto que se repite idéntico |
-| formulario de retiro | el formulario (de Protección Radiológica); la orden de retiro | la orden de retiro de H-41, firmada por la gerencia | — | «material de la Armada; no es catálogo; disposición final» (ficha de cap-01); casillas para el peso, el destino y tres firmas; renglón de «custodia: asesor responsable del lote»; ninguna casilla para mediciones previas |
-| la carpeta de sobres | la carpeta (de los sobres) | carpeta de sobres de identificación de la caja 1997-3, un sobre por posición de bandeja | — | |
-| la nota de Raúl en el sobre | «11/97. Ir: 0,62? no cierra. R. E.» | | — | texto que se repite idéntico; a lápiz |
-| tres corridas | «tres corridas; 15/4, 22.41» | lo que Lucía escribe en el margen del cuaderno | — | texto que se repite idéntico; la hora con punto (las fichas escriben «22:41»: manda la hoja de estilo) |
-| turbomoleculares | las turbomoleculares | bombas del TOF-SIMS | — | |
-| bombas de apoyo | las bombas de apoyo | | — | |
-| precámara | precámara | | — | sin guion (`lugares.md`) |
-| perfil en profundidad | el perfil (en profundidad) | | — | |
+| la gerencia | la gerencia | la del Centro | cap-01 | minúscula (`hoja-de-estilo.md`); las fichas escriben «Gerencia»: manda la hoja |
+| el pabellón viejo | el pabellón viejo | donde está el lote Huemul | cap-01 | minúscula |
+| el gendarme | el gendarme | el de la guardia del Centro (Gendarmería custodia los centros de la CNEA) | cap-01 | sin nombre; la garita; nunca «vigilador» ni «guardia privada». Desde la reescritura del 2026-11-05 el gendarme de la barrera que anota a Pedro el jueves 7 es el que hace la ronda (ficha de cap-07, beats 6 y 11) |
+| inventario de 1953 | el inventario de 1953 | «Inventario de remanentes», escrito a máquina por un escribiente de la Dirección Nacional de la Energía Atómica | cap-01 | asientos con número y cantidades en letra y cifra: «Una (1)»; tres asientos en página, 87 a 89 |
+| Dirección Nacional de la Energía Atómica | Dirección Nacional de la Energía Atómica | | cap-01 | mayúsculas iniciales |
+| tibia al tacto | «Una (1) piedra de procedencia mendocina según el rótulo y patagónica según el sentido común, tibia al tacto, circunstancia que el suscripto atribuye a la estufa.» | asiento 88 del inventario de 1953 | cap-01 | texto que se repite idéntico (ficha de cap-01, beat 3) |
+| 1997-1, 1997-2, 1997-3 | 1997-1, 1997-2, 1997-3; la caja 1997-3 | las tres cajas de 1997 | cap-01 | estarcido «DISPOSICIÓN FINAL» en mayúsculas |
+| Manuscrito, alemán, sin traducir | «Manuscrito, alemán, sin traducir» | descripción del manuscrito en la planilla | cap-01 | texto que se repite idéntico |
+| formulario de retiro | el formulario (de Protección Radiológica); la orden de retiro | la orden de retiro de H-41, firmada por la gerencia | cap-01 | «material de la Armada; no es catálogo; disposición final» (ficha de cap-01); casillas para el peso, el destino y tres firmas; renglón de «custodia: asesor responsable del lote»; ninguna casilla para mediciones previas |
+| la carpeta de sobres | la carpeta (de los sobres) | carpeta de sobres de identificación de la caja 1997-3, un sobre por posición de bandeja | cap-01 | |
+| la nota de Raúl en el sobre | «11/97. Ir: 0,62? no cierra. R. E.» | | cap-01 | texto que se repite idéntico; a lápiz |
+| tres corridas | «tres corridas; 15/4, 22.41» | lo que Lucía escribe en el margen del cuaderno | cap-01 | texto que se repite idéntico; la hora con punto |
+| turbomoleculares | las turbomoleculares | bombas del TOF-SIMS | cap-01 | |
+| bombas de apoyo | las bombas de apoyo | | cap-01 | |
+| precámara | precámara | | cap-01 | sin guion (`lugares.md`) |
+| perfil en profundidad | el perfil (en profundidad) | | cap-01 | |
 | haz de galio | el haz de galio | | — | |
-| portamuestras | portamuestras | | — | invariable |
-| microsievert | microsievert por hora | | — | en letras en la narración (`hoja-de-estilo.md`) |
-| el contador | el contador (de Protección Radiológica) | | — | la ficha de cap-01 dice «Geiger con etiqueta de calibración» |
-| lote Huemul | lote Huemul | las cajas llegadas del depósito de Buenos Aires | — | «lote» en minúscula |
+| portamuestras | portamuestras | | cap-01 | invariable |
+| microsievert | microsievert por hora | | cap-01 | en letras en la narración (`hoja-de-estilo.md`) |
+| el contador | el contador (de Protección Radiológica) | | cap-01 | con la etiqueta de calibración al día; la página no dice «Geiger» |
+| lote Huemul | lote Huemul | las cajas llegadas del depósito de Buenos Aires | cap-01 | «lote» en minúscula |
 | proyecto Huemul | proyecto Huemul | | — | «proyecto» en minúscula |
-| H-41 | H-41 | la caja de plomo del sello de Zubiría | — | con guion |
-| S.I.N. C.C. A. Zubiría | «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO» | sello lacrado de H-41 | — | texto que se repite idéntico; siglas con puntos por ser texto de época |
-| disposición final | disposición final | el destino final del lote que fija la gerencia; en 1997, el estarcido de las tres cajas que nunca se dispusieron; en 2026 resulta ser la **entrega del lote a la Armada** el lunes 11 de mayo (cap-05), que no se hace (cap-10: depósito judicial) | — | en minúscula y sin comillas en la narración; desde cap-05, «la entrega» o «la entrega a la Armada» (ALTA-6 de `informes/respuesta-estructura-parte-1.md`); nunca «destrucción» |
-| H-9 | H-9 | hasta 1997, la piedra del asiento 88 del inventario de 1953 («tibia al tacto»), con una astilla negra del choque incrustada en el borde; desde 1997, cuando Raúl parte la piedra y la astilla se le suelta en los dedos, la astilla sola, en una caja de plomo con el rótulo «H-9 — 1997» (cap-18, cap-36); lo que quedó de la piedra es S-114 (`decisiones.md`, G-1 de P-145, 2026-11-05; P-098, P-145, P-156) | — | con guion; en página: el asiento 88 y el rótulo del sobre (cap-01), la línea de Lucía «En el cincuenta y tres esta piedra se llamaba H-9 y estaba tibia. Ahora no.» (cap-08) |
-| S-114 | S-114 | roca clara de once milímetros por siete, con una inclusión gris oscura cerca de un borde y un grano opaco de unos diez micrones; lo que quedó de la piedra H-9 después de que Raúl la partió en 1997 (el grano, en el borde de la fractura; ya sin la astilla, por eso no está tibia) | — | con guion; su sobre lleva también «H-9» (cap-01) |
+| H-41 | H-41 | la caja de plomo del sello de Zubiría | cap-01 | con guion |
+| S.I.N. C.C. A. Zubiría | «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO» | sello lacrado de H-41 | cap-01 | texto que se repite idéntico; siglas con puntos por ser texto de época |
+| disposición final | disposición final | el destino final del lote que fija la gerencia; en 1997, el estarcido de las tres cajas que nunca se dispusieron; en 2026 resulta ser la **entrega del lote a la Armada** el lunes 11 de mayo (cap-05), que no se hace (cap-10: depósito judicial) | cap-01 | en minúscula y sin comillas en la narración; desde cap-05, «la entrega» o «la entrega a la Armada» (ALTA-6 de `informes/respuesta-estructura-parte-1.md`); nunca «destrucción» |
+| H-9 | H-9 | hasta 1997, la piedra del asiento 88 del inventario de 1953 («tibia al tacto»), con una astilla negra del choque incrustada en el borde; desde 1997, cuando Raúl parte la piedra y la astilla se le suelta en los dedos, la astilla sola, en una caja de plomo con el rótulo «H-9 — 1997» (cap-18, cap-36); lo que quedó de la piedra es S-114 (`decisiones.md`, G-1 de P-145, 2026-11-05; P-098, P-145, P-156) | cap-01 | con guion; en página: el asiento 88 y el rótulo del sobre (cap-01), la línea de Lucía «En el cincuenta y tres esta piedra se llamaba H-9 y estaba tibia. Ahora no.» (cap-08) |
+| S-114 | S-114 | roca clara de once milímetros por siete, con una inclusión gris oscura cerca de un borde y un grano opaco de unos diez micrones; lo que quedó de la piedra H-9 después de que Raúl la partió en 1997 (el grano, en el borde de la fractura; ya sin la astilla, por eso no está tibia) | cap-01 | con guion; su sobre lleva también «H-9» (cap-01) |
 | S-114-B | S-114-B | el tercio de abajo del grano de S-114, en un bloque de alrededor de un milímetro, enviado a Constituyentes | — | con dos guiones (`sistema.md`) |
-| TOF-SIMS | TOF-SIMS | espectrómetro del grupo | — | con guion; desde Pedro, «la sala» y «el equipo»: Pedro no dice TOF-SIMS (`decisiones.md`, N-10 de cap-07) |
-| Lo que no se mide dos veces no existe | «Lo que no se mide dos veces no existe» | la frase de Kreimer | — | en cap-01, en boca de Kreimer y atribuida a ella: «Lo que no se mide dos veces no existe, ¿no es lo que decís vos?» (ficha) |
-| frotis | frotis | | — | |
-| kelvin | kelvin | unidad de temperatura | — | minúscula, sin «grados» |
-| bolas de fraile | bolas de fraile | facturas | — | minúscula |
+| TOF-SIMS | TOF-SIMS | espectrómetro del grupo | cap-01 | con guion; desde Pedro, «la sala» y «el equipo»: Pedro no dice TOF-SIMS (`decisiones.md`, N-10 de cap-07) |
+| Lo que no se mide dos veces no existe | «Lo que no se mide dos veces no existe» | la frase de Kreimer | cap-01 | en cap-01, en boca de Kreimer y atribuida a ella: «Lo que no se mide dos veces no existe, ¿no es lo que decís vos?» (ficha) |
+| frotis | frotis | | cap-01 | |
+| kelvin | kelvin | unidad de temperatura | cap-01 | minúscula, sin «grados» |
+| bolas de fraile | bolas de fraile | facturas | cap-01 | minúscula |
 | legajo | el legajo | | — | |
 | la figura 3 | la figura 3 | figura del borrador de Lucía que se filtra | — | «figura» en minúscula y cifra |
 | la faja | la faja | precinto de papel engomado con sello | — | minúscula; la de S-114: «faja N.º 0031» |
 | la compartida | la compartida; la computadora compartida | la de la sala del TOF-SIMS | — | |
-| planilla de reservas | la planilla de reservas | de la sala del TOF-SIMS | — | |
+| planilla de reservas | la planilla de reservas | de la sala del TOF-SIMS | cap-01 | |
 | desecador | el desecador | el de la sala del TOF-SIMS | — | desde Pedro, «un frasco de vidrio grueso con tapa, del tamaño de una olla» (ficha de cap-07): «frasco» es de Pedro; los capítulos de Lucía dicen desecador |
-| el cronómetro | el cronómetro (de su padre) | de Raúl, de Lucía | — | lo lleva en el bolsillo del pantalón |
+| el cronómetro | el cronómetro (de su padre) | de Raúl, de Lucía | cap-01 | lo lleva en el bolsillo del pantalón |
 | Pedro Freire | Pedro (Freire) | hijo de Javier, capitán de navío retirado de la Armada | — | |
 | capitán de navío (R) | «capitán de navío (R)» | | — | |
-| capitán de corbeta | capitán de corbeta | grado de Zubiría | — | minúscula; «C.C.» como abreviatura |
+| capitán de corbeta | capitán de corbeta | grado de Zubiría | cap-01 | minúscula; «C.C.» como abreviatura |
 | Rosa | Rosa (Benítez) | enfermera de Los Tilos; anota lo que dice Javier | — | |
 | cuaderno de Rosa | el cuaderno (de tapa azul) | cuaderno escolar | — | entradas en birome verde |
 | entradas del cuaderno de Rosa | esquema: fecha, hora con punto, «Dijo:» | | — | ver `decisiones.md`; la del 28/3, texto que se repite idéntico: «28/3, 03.40. Hizo un ruido con la lengua, como para llamar a un caballo. Lo repitió tres veces. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo.» (fichas de cap-11, cap-99); la del 29/4: «29/4, 22.35. Dijo: El chico guardó la astilla.» (ficha de cap-04) |
@@ -145,10 +145,10 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Gastón | Gastón (Quiroga) | geofísico del Centro, amigo de Lucía | — | amigo desde el Balseiro |
 | Susana | Susana (Lombardi de Etchart) | la madre de Lucía | — | Lucía le dice «mamá»; ella dice «tu padre», nunca «Raúl» |
 | Raúl Etchart | Raúl Etchart | padre de Lucía, muerto en 2004 | — | firma «R. E.» |
-| Melipal | Melipal | barrio de Bariloche donde vive Lucía | — | |
+| Melipal | Melipal | barrio de Bariloche donde vive Lucía; en 1997, el de la casa de los Etchart (la heladera de Melipal) | cap-01 | |
 | estufa de tiro balanceado | estufa de tiro balanceado | la de Susana | — | llama amarilla (P-113) |
 | Garaje | «Garaje» | lo que dice el cartoncito de la llave del garaje de Susana | — | texto que se repite idéntico; cartoncito atado con hilo de bordar, con su letra de maestra (ficha de cap-03) |
-| el concurso | el concurso | al que Lucía se presentó; jurado en junio | — | |
+| el concurso | el concurso | al que Lucía se presentó; jurado en junio | cap-01 | |
 | Constituyentes | Constituyentes | Centro Atómico Constituyentes (CNEA) | — | el laboratorio es «Química analítica» |
 | TIMS | TIMS | | — | sigla sin puntos |
 | ICP-MS | ICP-MS | | — | con guion; Kreimer puede decir «el ICP» |
@@ -156,7 +156,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | tubo de Carius | tubo de Carius | | — | «Carius» con mayúscula (`sistema.md`) |
 | agua regia | agua regia | | — | minúscula (`sistema.md`) |
 | CNEA | la CNEA | Comisión Nacional de Energía Atómica | — | |
-| Mesa de Entradas | Mesa de Entradas | del Centro | — | mayúsculas |
+| Mesa de Entradas | Mesa de Entradas | del Centro | cap-01 | mayúsculas |
 | la carpeta gris | la carpeta gris | la de los sobres de la caja 1997-3, con el sobre de S-114; en el cajón de abajo del escritorio de Lucía, con llave (P-146) | — | |
 | Oklo | Oklo | | — | no está en las fichas de la Parte Uno reescrita |
 | Ruysbroeck | Ruysbroeck | autor apócrifo citado por Kreimer en el texto archivado de cap-03 | — | INVENCIÓN. **Retirado de cap-03** por la reescritura del 2026-11-05 (lo reemplaza el maestro que hizo desaparecer la libreta de un discípulo «para protegerlo», de nombre inventado, P-155); `personajes.md` y la ficha de cap-25 todavía lo citan: pedido al arquitecto |
@@ -210,7 +210,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el Llao Llao | el Llao Llao | | — | sin guion (`lugares.md`) |
 | la comisión | la comisión | la que llamó a Raúl (2003) | — | minúscula; solo en boca de Susana, sin decir cuál |
 | el tercer plato | el tercer plato | el de Raúl en la mesa de Susana | — | |
-| letchart | letchart | usuario de Lucía en el TOF-SIMS | — | minúscula, sin punto; texto que se repite idéntico en la fila del registro |
+| letchart | letchart | usuario de Lucía en el TOF-SIMS | cap-01 | minúscula, sin punto; texto que se repite idéntico en la fila del registro |
 | nlarrea | nlarrea | usuario del estudiante del Balseiro en el TOF-SIMS | — | minúscula, sin punto (`decisiones.md`, A-5 de cap-03) |
 | S114_perfil_04 | «S114_perfil_04» | el archivo de la sesión del miércoles 22 de 03.12 a 04.40 | — | sin guion, con guiones bajos |
 | registro de sesiones | el registro de sesiones | del TOF-SIMS; fila: «22/04/2026 · 03.12 · 04.40 · letchart · S114_perfil_04» | — | fecha con barras, horas con punto, separador «·» (ficha de cap-03, beat 9) |
