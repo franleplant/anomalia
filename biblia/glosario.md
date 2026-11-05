@@ -224,29 +224,29 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | nlarrea | nlarrea | usuario del estudiante del Balseiro en el TOF-SIMS | — | minúscula, sin punto (`decisiones.md`, A-5 de cap-03) |
 | S114_perfil_04 | «S114_perfil_04» | el archivo de la sesión del miércoles 22 de 03.12 a 04.40 | cap-03 | sin guion, con guiones bajos |
 | registro de sesiones | el registro de sesiones | del TOF-SIMS; fila: «22/04/2026 · 03.12 · 04.40 · letchart · S114_perfil_04» | cap-03 | fecha con barras, horas con punto, separador «·» (ficha de cap-03, beat 9) |
-| don Tomás | don Tomás | cómo lo llaman en el pueblo | — | «don» en minúscula |
-| la Chola | la Chola | la gata vieja de Tomás | — | con artículo y mayúscula |
-| El Cruce | El Cruce | el centro comercial de Villa La Angostura sobre la ruta | — | «El» en mayúscula |
-| Inalco | Inalco | la casa de la leyenda de Hitler | — | |
-| Glenn Hollis | Hollis (Glenn) | jefe de seguridad de Wade Meridian | — | «el caballero» para Tomás; sin nombre en cap-06; la pick-up de culata |
-| la panadera | la panadera | la de la panadería de El Cruce | — | sin nombre |
-| el vecino | el vecino | vecino de Tomás con camioneta y bote | — | es el mismo «vecino del bote» de cap-14, cap-21, cap-23 y cap-30 (`lugares.md`) |
-| el visitante | el visitante | el oficial que toma el té con Tomás cada primer domingo de mayo | — | |
-| la loza buena | la loza buena | la loza de Puerto Montt, de la guarda de espigas | — | |
-| la guarda de espigas | la guarda de espigas | el dibujo de la loza buena | — | (`lugares.md`) |
-| Puerto Montt | Puerto Montt | de donde la madre de Tomás trajo la loza buena | — | |
-| el guardaganado | el guardaganado | | — | en una palabra (`lugares.md`) |
+| don Tomás | don Tomás | cómo lo llaman en el pueblo | cap-06 | «don» en minúscula |
+| la Chola | la Chola | la gata vieja de Tomás | cap-06 | con artículo y mayúscula |
+| El Cruce | El Cruce | el centro comercial de Villa La Angostura sobre la ruta | cap-06 | «El» en mayúscula |
+| Inalco | Inalco | la casa de la leyenda de Hitler | epígrafe de cap-01 (memos); en prosa, cap-06 | |
+| Glenn Hollis | Hollis (Glenn) | jefe de seguridad de Wade Meridian | cap-06 | «el caballero» para Tomás; sin nombre en cap-06; la pick-up de culata |
+| la panadera | la panadera | la de la panadería de El Cruce | cap-06 | sin nombre |
+| el vecino | el vecino | vecino de Tomás con camioneta y bote | cap-06 | es el mismo «vecino del bote» de cap-14, cap-21, cap-23 y cap-30 (`lugares.md`) |
+| el visitante | el visitante | el oficial que toma el té con Tomás cada primer domingo de mayo | cap-06 | |
+| la loza buena | la loza buena | la loza de Puerto Montt, de la guarda de espigas | cap-06 | |
+| la guarda de espigas | la guarda de espigas | el dibujo de la loza buena | cap-06 | (`lugares.md`) |
+| Puerto Montt | Puerto Montt | de donde la madre de Tomás trajo la loza buena | cap-06 | |
+| el guardaganado | el guardaganado | | cap-06 | en una palabra (`lugares.md`) |
 | la huella | la huella | | — | |
-| el camino de la costa | el camino de la costa | | — | |
+| el camino de la costa | el camino de la costa | | cap-06 | |
 | el ueste | el ueste | el viento del oeste, en el punto de vista de Tomás | — | grafía a propósito; no corregir (`personajes.md`, `estilo.md`) |
 | el muelle de tablas | el muelle de tablas | el muelle de la casa de Tomás | cap-00 | en cap-00, «por el muelle de tablas» |
-| la pick-up gris plomo | la pick-up gris plomo | la camioneta de Hollis | — | la estaciona de culata; «pick-up» con guion |
-| el reloj de pared | el reloj de pared; el del péndulo | reloj de la casa de Tomás que fue de Anselmo | — | con péndulo y puertita de vidrio; no confundir con el de bolsillo |
-| el reloj de la cocina (Tomás) | el reloj de la cocina | colgado de un clavo al lado de la alacena | — | el que Tomás atrasa al volver de una pérdida |
-| la AM de Bariloche | una AM de Bariloche | la radio de Tomás | — | |
+| la pick-up gris plomo | la pick-up gris plomo | la camioneta de Hollis | cap-06 | la estaciona de culata; «pick-up» con guion |
+| el reloj de pared | el reloj de pared; el del péndulo | reloj de la casa de Tomás que fue de Anselmo | cap-06 | con péndulo y puertita de vidrio; no confundir con el de bolsillo |
+| el reloj de la cocina (Tomás) | el reloj de la cocina | colgado de un clavo al lado de la alacena | cap-06 | el que Tomás atrasa al volver de una pérdida |
+| la AM de Bariloche | una AM de Bariloche | la radio de Tomás | cap-06 | en cap-06, «La radio de Bariloche» |
 | el reloj de Anselmo | el reloj de su padre, el de bolsillo |  | cap-00 | el único reloj de la casa que Tomás no pone en hora hasta cap-21; en cap-00, «el reloj de bolsillo de Anselmo, el de tapa de níquel, con un tiento por cadena»; Anselmo tiene además el reloj de pared: decir siempre «el de bolsillo» |
-| P. D. | P. D. | posdata de la carta de Tomás | — | con espacio entre las letras; «P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.», texto que se repite idéntico (ficha de cap-06) |
-| Sé dónde está lo que usted busca. | «Sé dónde está lo que usted busca.» | la línea de la carta de Tomás del 3 de mayo | — | texto que se repite idéntico |
+| P. D. | P. D. | posdata de la carta de Tomás | cap-06 | con espacio entre las letras; «P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.», texto que se repite idéntico (ficha de cap-06) |
+| Sé dónde está lo que usted busca. | «Sé dónde está lo que usted busca.» | la línea de la carta de Tomás del 3 de mayo | cap-06 | texto que se repite idéntico |
 | Garmendia | Garmendia; «el Tito Garmendia»; «el Tito» | compañero de promoción de Pedro, en Punta Alta, operado de la cadera | — | pendiente del modo riesgos |
 | Humberto Primo | la Humberto Primo | calle de Punta Alta en la mentira de Pedro, «a dos cuadras de la plaza» (ficha de cap-04) | — | sin número: la reescritura saca «al cuatrocientos» (pedido 3 de la entrada de `decisiones.md`); pendiente del modo riesgos |
 | Punta Alta | Punta Alta | | — | |
