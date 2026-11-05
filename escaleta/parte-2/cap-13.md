@@ -118,6 +118,7 @@ El lector aprende de dónde salen dos frases de Javier y cómo volvió el recibo
 
 ## Recordatorios
 - **Kreimer** (cap-10): en la foto.
+- **Hollis** (cap-08, cap-12): cuando baja a mirar el auto, Lucía le reconoce el pelo corto y la mandíbula que mastica: el del volante frente al Centro bajo la nevada del viernes 8 y el de la vereda de Iriarte (P-165). Lo reconoce, no lo nombra (deriva de cap-08 v5, A-4).
 - **El recibo** (cap-07): en la guantera (sin transcribir).
 - **Rosa y el cuaderno** (cap-11): en la boca de Pedro.
 
