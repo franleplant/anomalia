@@ -102,7 +102,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | capitán de corbeta | capitán de corbeta | grado de Zubiría | cap-01 | minúscula; «C.C.» como abreviatura |
 | Rosa | Rosa (Benítez) | enfermera de Los Tilos; anota lo que dice Javier | — | |
 | cuaderno de Rosa | el cuaderno (de tapa azul) | cuaderno escolar | — | entradas en birome verde |
-| entradas del cuaderno de Rosa | esquema: fecha, hora con punto, «Dijo:» | | — | ver `decisiones.md`; la del 28/3, texto que se repite idéntico: «28/3, 03.40. Hizo un ruido con la lengua, como para llamar a un caballo. Lo repitió tres veces. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo.» (fichas de cap-11, cap-99); la del 29/4: «29/4, 22.35. Dijo: El chico guardó la astilla.» (ficha de cap-04) |
+| entradas del cuaderno de Rosa | esquema: fecha, hora con punto, «Dijo:» | | — | ver `decisiones.md`; la del 28/3, texto que se repite idéntico: «28/3, 03.40. Hizo un ruido con la lengua, como para llamar a un caballo. Lo repitió tres veces. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo.» (fichas de cap-11, cap-99); la del 29/4, texto que se repite idéntico, como está en cap-04 (el punto final, fuera de las comillas, sin punto después de «astilla»): «29/4, 22.35. Dijo: El chico guardó la astilla» (cap-04; cap-13, cap-24 y cap-36 la copian así) |
 | es shraib mit | «es shraib mit» | como escribe Rosa lo que oye (*Es schreibt mit*) | — | |
 | escribe junto | «escribe junto» | lo que da el traductor | — | |
 | el nueve de febrero | «El nueve de febrero» | | — | en letras |
