@@ -8,6 +8,8 @@ Lucía mide el costo y Pedro le pone el cuerpo. Aprenden el precio con número (
 ## POV
 Pedro Freire; 2026. Percepción (`personajes.md`): ve el protocolo como un parte, la cabaña como un fondeadero, la planilla como un libro de guardia.
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas («Dos salidas, y las dos a su espalda»); ni temperaturas, ni escalones, ni pastillas contadas en número. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha.
+
 ## Ubicación y fecha
 La cabaña de Villa Los Coihues (troncos, estufa a leña, una mesa larga, un deck sobre la huella de ripio, dos puertas: la de adelante y la de la cocina), sábado 9 a lunes 11 de mayo; la farmacia y la casa de Lucía en Melipal, el lunes. Clima: nieve vieja en las sombras, sol bajo, 0 a 8 °C. **Qué hace el lugar:** de laboratorio sin paredes: una cabaña con dos puertas que Pedro cuenta y que no alcanzan.
 
@@ -36,7 +38,7 @@ La cabaña de Villa Los Coihues (troncos, estufa a leña, una mesa larga, un dec
 - **Decisión:** quedarse («Acá conozco las puertas») y darle a ella la astilla: «Usted la mide. Yo miro las puertas.» Costo: él pierde el objeto de su padre de su bolsillo. Pregunta moral: la guardia por la persona, no por el secreto (primera vez, sin que él lo sepa).
 
 ## Beats
-1. **La planilla.** Apertura en documento: la planilla de Lucía vista por Pedro, columnas a lápiz (fecha, hora, lugar, masa, pedido, sostenido, ausencia, "cortó por", notas). Una prueba por vez.
+1. **La planilla.** Apertura en documento: la planilla de Lucía vista por Pedro, columnas a lápiz (fecha, hora, lugar, masa, pedido, sostenido, ausencia, "cortó por", notas). Una prueba por vez. Antes de la primera prueba, desde el deck, Pedro ve en la nieve vieja de la huella las marcas de un auto que llegó hasta la tranquera, maniobró y se fue, más nuevas que las del auto de él; no lo dice. Es la presión del capítulo en su primer tercio (evaluación de la parte-1, mejora 4): la paga el sedán del beat 10, y Pedro, que ya lo sabía, busca la patente sin sorpresa. Sin cifras: lo que ve es una maniobra, no una medida.
 2. **Guantes y pinza.** Con guantes, la astilla contra la pesa de un péndulo de un kilo: nada; con pinza: nada (R1). Lucía anota "nada" dos veces, con la misma letra. Pedro pregunta por qué un péndulo; ella no contesta (la línea ya la dijo en cap-08).
 3. **La mano.** Mano desnuda, "lo que aguante": el péndulo se queda fijo en la mitad del arco, quieto respecto de la mesa; a 1 min 38 s un tic del cronómetro la distrae y el péndulo sigue su arco desde donde estaba. Ella suelta y se va. Pedro cronometra desde que suelta hasta que parpadea, con el cronómetro de ella y porque ella se lo pidió en cap-08 («Anotar la hora.»): 41 min. (Excepción de `estilo.md` §3.1, el tic usado como dato: lo hace por encargo y la página lo deja ver torpe, el pulgar que no encuentra el botón; no vuelve a cronometrar por su cuenta.)
 4. **El patrón.** A la tarde, sesenta segundos exactos: 25 min 40 s. Ella le pide que anote veinticinco. Él anota 25 min 40 s. «En un parte no se redondea.» Gana él.

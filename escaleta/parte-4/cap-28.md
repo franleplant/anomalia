@@ -8,6 +8,8 @@ Pedro gana a Valeria, que deserta con el plan de extracción (el método, sin fe
 ## POV
 Pedro Freire, 64 años (cumple 65 el 11 de septiembre), 2026.
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas («Dos salidas, y las dos a su espalda»); ni temperaturas, ni escalones, ni pastillas contadas en número. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha.
+
 ## Ubicación y fecha
 - **Escena 1.** Mar del Plata: la banquina de los lobos marinos del puerto, frente a la Base Naval; sábado 11 de julio, de las 09:00 a las 11:30. Coda: el departamento, a la tarde. **Qué hace el lugar:** de espejo y de amenaza: la Base a la vista, cien años, embalada, con el galpón de buzos que Pedro no mira. Paleta (`lugares.md` §7.1 y §7.2): los lobos marinos en la banquina; el olor a harina de pescado con viento del sur; el muro y la guardia de la entrada de la Base, de lejos.
 - **Escena 2.** Residencia Los Tilos; domingo 12 de julio, de las 11:00 a las 16:00. Coda: el departamento de Pedro, domingo a la noche, la ventana sobre el puerto. Paleta (`lugares.md` §7.3; distinta de cap-24): la sala común con la tele prendida sin volumen (una sola vez en el capítulo); el deck con las sillas de plástico; el olor a caldo del domingo.
@@ -61,6 +63,7 @@ Pedro Freire, 64 años (cumple 65 el 11 de septiembre), 2026.
 - **Beat 13:** firmeza triste: la firma derecha contra la firma torcida de 1945, y al lado la suya de 1997. Carga: el recibo (cap-00, cap-04); la constancia que Lucía le dejó sin palabras (cap-26).
 - **Medios** (`estilo.md` 3.6): el objeto cargado (el teléfono boca arriba, la lapicera); el ritmo (la frase de Javier en tres oraciones cortas); la omisión (Pedro no mira el galpón de buzos desde la banquina y la escena no lo nombra más que una vez).
 - **Subtexto:** Valeria es Pedro a los treinta y tres; él lo sabe y no se lo dice. "Ya sé, papá" quiere decir "yo no miré", y no lo dice.
+- **Pérdida de control** (evaluación de la parte-1, mejora 1; la única de Pedro en la Parte): Los Tilos, el domingo: desde que su padre dice «Yo estaba de guardia. El alemán me dijo que no mirara. Miré.» hasta que Valeria le habla. 1984 queda por debajo, sin nombrarse. La prosa lo acompaña con frases largas, desordenadas y sin ironía, sin dato técnico de escape ni cambio de tema; vuelve a la frase corta recién en la decisión de la escena, que no cambia.
 
 ## Respiro
 Javier saluda a Valeria llevándose la mano a la gorra que no tiene, y Valeria, de civil, le devuelve el saludo sin pensarlo. Es de Javier.

@@ -8,6 +8,8 @@ Lucía toca el núcleo en la cámara donde quedaron Vogel y Brandt, pide a su pa
 ## POV
 Lucía Etchart, 45 años. Noche del martes 30 de junio al miércoles 1 de julio de 2026.
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada.
+
 ## Ubicación y fecha
 - **La boca de agua, el túnel natural y la cámara** de la galería del Brazo Última Esperanza, de las 22:30 del martes 30 a las 06:30 del miércoles 1 (de noche cerrada: el sol sale hacia las nueve). Agua negra a las rodillas en el túnel natural, a 5-7 °C, que se pasa caminando; la visera de roca; la cámara de pocos metros por lado, con el piso del lado del túnel inundado y, al fondo, un banco de roca seco, medio metro más alto, donde está el casco sobre el cajón deshecho, más tibio que el aire; lo que queda de Brandt al pie del casco, sobre el banco, recostado; lo que queda de Vogel, al pie del banco, del lado del agua, frente al medio del cajón, donde cayó (cap-00), en el agua baja; la boca del túnel de 1952, del otro lado del piso inundado; la lona podrida, un fleje, el rótulo "Muestras de mineral. Yacimiento Huemul (Mendoza)"; el polvo quieto en la luz; el techo que gotea. Del otro lado de la visera, la costa a pique y el bote amarrado, donde Tomás monta guardia. Más arriba, el túnel de 1952, entibado, con la boca de tierra que la Custodia está abriendo.
 - **El Brazo antes del alba**: el bote del vecino, la costa, y a dos kilómetros la casa de Tomás.
@@ -68,6 +70,8 @@ Lucía Etchart, 45 años. Noche del martes 30 de junio al miércoles 1 de julio 
 - **Beat 11:** el lector siente que Lucía le da a Tomás lo que nadie le dio a ella, y que no sabe si tenía derecho. Medio: omisión; Tomás rema.
 - **Beat 12:** pérdida; lo cargan cap-21 (la casa entera, la loza, los relojes) y cap-06. Medio: imagen.
 - **Subtexto:** Lucía no dice lo de 2003 ni que el alivio de no ver a Kreimer miente; Tomás no dice qué sintió al entrar dos veces, ni qué oyó desde la visera durante cuatro horas, ni que tiene frío. Lucía no dice que no esperó a Pedro.
+- **Pérdida de control** (evaluación de la parte-1, mejora 1; la única de Lucía en la Parte): bajo la visera, el mensaje de Nadia sobre Julián (su pregunta lo mató), hasta que lee entero el aviso de Pedro y decide no esperar; la cuenta en la planilla viene después, como respuesta. La prosa la acompaña con frases largas, desordenadas y sin ironía, sin dato técnico de escape ni cambio de tema; vuelve a la frase corta recién en la decisión de la escena, que no cambia.
+- **Página de testigo** (evaluación de la parte-1, mejora 2; la única de la Parte): después de la cascada y antes de su padre, una página de pensamiento en el idioma de Lucía (no el registro culto de Tomás): un instrumento sin cero que no borra ninguna lectura; si todo queda grabado entero, nadie terminó de morir ni de matar en esa cámara, y ella ya es una lectura más. Vértigo, no explicación; ninguna regla nueva.
 
 ## Respiro
 Ninguno: el capítulo es el golpe de la Parte, y lo rodean dos capítulos con calidez (cap-21, la Chola; cap-23, la Chola y Malena).

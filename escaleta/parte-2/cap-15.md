@@ -8,6 +8,8 @@ Escondida en el ahumadero de sus amigos, Lucía recibe todo lo que necesita y no
 ## POV
 Lucía Etchart; 2026.
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada.
+
 ## Ubicación y fecha
 - **Escena 1.** El ahumadero de Facundo y Gastón en Colonia Suiza: el galpón con portón, la cocina, la mesa larga, la cámara de frío, el humo de leña de ciprés; miércoles 3 de junio. **Qué hace el lugar:** de refugio con trabajo: nadie pregunta, todos pelan.
 - **Escena 2.** El mirador de la ruta, frente al lago, el auto de Kreimer; jueves 4.

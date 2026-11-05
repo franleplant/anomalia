@@ -8,6 +8,8 @@ En Mar del Plata, Lucía conoce a la fuente de las frases y a su registro; Javie
 ## POV
 Pedro Freire; 2026.
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas («Dos salidas, y las dos a su espalda»); ni temperaturas, ni escalones, ni pastillas contadas en número. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha.
+
 ## Ubicación y fecha
 - **Escena 1.** Residencia Los Tilos, la sala común; domingo 17 de mayo, mediodía. La mesa con el cuaderno de Rosa, la planilla de Lucía y, entre los dos, la astilla en el pañuelo. La silla de Javier vuelta hacia la ventana, del lado del mar.
 - **Escena 2.** La casa del Puerto (de afuera) y el departamento de Pedro frente al puerto; lunes 18. El cartel del desarrollador en la fachada, "DEMOLICIÓN"; la cocina de Pedro con la mesa llena de fotocopias.
@@ -15,7 +17,7 @@ Pedro Freire; 2026.
 
 **Extensión objetivo**: 5.000 palabras
 
-- Escena 1: 2.100. Escena 2: 1.700. Escena 3: 1.200.
+- Escena 1: 1.700. Escena 2: 1.700. Escena 3: 1.600. (Evaluación de la parte-1, mejora 4: lo doméstico de Los Tilos se comprime y la presión entra el lunes, no el miércoles a la noche.)
 
 ## Escenas
 
@@ -44,10 +46,10 @@ Pedro Freire; 2026.
 4. **«Wer einen Mann sucht.»** Javier, en alemán, claro: «Wer einen Mann sucht, sucht keine Kiste.» Pedro no sabe alemán y no puede escribirlo de oído; le da el teléfono a Lucía, que con su poco alemán lo escribe como lo oyó, y el traductor devuelve lo que devuelve de verdad (`dossiers/cap-11.md`, prueba reproducible): «Si buscas un hombre, no buscas una caja.» Rosa: «Hitler.» Nadie la corrige (P-021; PF-01 como ironía para el lector, que en el prólogo oyó «Mann» y «Kiste» en la boca de Vogel).
 5. **Las fotocopias.** Rosa, en lugar de llamar a la médica, saca las fotocopias del cuaderno que ya tenía hechas "por si el doctor las pedía" y se las da a Lucía (P-056). Javier saluda a Lucía con la mano en una gorra que no tiene (respiro).
 6. **El mensaje.** Domingo a la noche, Malena le escribe que viene el lunes con los memos y la cámara. Pedro, para proteger a Lucía, contesta: «Sin cámara. Se queda unos días alguien en casa: Lucía, la del Centro.» El mensaje que escribe para cuidarla es el que la expone (P-107; la página no lo subraya).
-7. **El cartel.** Lunes temprano, Pedro lleva a Lucía por la calle de la casa del Puerto: en la fachada, el cartel del desarrollador, con el render del edificio y «DEMOLICIÓN», colgado por la cláusula del boleto (cap-04): la casa todavía es de Javier hasta la escritura y Pedro todavía tiene la llave; no hay obra. Pedro tiene la llave hasta la escritura (fines de junio): entran, suben los catorce escalones con la mano en el caño (el cuarto cruje), y él abre la puerta del ropero de los abuelos, que había cerrado la madrugada del 29 de abril: vacío (P-140 pago). Él le dice dónde estaba la caja. No le dice lo que costó ni dónde se cayó (deriva de cap-04 v3, A-9).
+7. **El cartel.** Lunes temprano, Pedro lleva a Lucía por la calle de la casa del Puerto: en la fachada, el cartel del desarrollador, con el render del edificio y «DEMOLICIÓN», colgado por la cláusula del boleto (cap-04): la casa todavía es de Javier hasta la escritura y Pedro todavía tiene la llave; no hay obra. Pedro tiene la llave hasta la escritura (fines de junio): entran, suben la escalera con la mano en el caño (el cuarto cruje; sin contar escalones: Pedro no percibe en números), y él abre la puerta del ropero de los abuelos, que había cerrado la madrugada del 29 de abril: vacío (P-140 pago). Él le dice dónde estaba la caja. No le dice lo que costó ni dónde se cayó (deriva de cap-04 v3, A-9). Al salir, enfrente, un auto estacionado con el motor apagado y alguien adentro; Pedro le mira la posición (la trompa hacia la casa, la calle libre detrás) y lleva a Lucía por la vereda de enfrente sin decirle por qué. El mismo auto, u otro igual, está el martes frente a su edificio (paleta de la escena 3): la presión entra en el primer tercio y llega a la vereda del miércoles ya cargada (evaluación de la parte-1, mejora 4).
 8. **Malena.** En la cocina, Malena con la regla al costado de cada fotocopia: los avisos de un informante del FBI, Bariloche, Inalco, "high personage". Lucía no quiere estar; Malena no promete nada. Lucía la reconoce por la voz antes que por la cara: «Usted me llamó en abril. Le corté.» Malena: «Y la semana pasada. Tampoco me atendió.» (la segunda vez la siembran cap-05, el correo de «M. Freire», y cap-10, las llamadas perdidas; MEDIA-5). Pedro, que no sabía, no dice nada (P-147; deriva de cap-03, A-6: el punto de vista de Pedro solo ve el diálogo). Malena le pide a su padre, delante de Lucía, la foto del recibo: «¿Ahora sí?» «No.» (P-144). «¿Quién te pasó lo de Zubiría?» «Una fuente.» (P-084, progreso). Antes de irse, a él, bajo: «pa». Pedro no lo comenta.
 9. **La llamada.** Martes: Pedro llama a Olaciregui y le pide que dejen tranquila "a una investigadora del Centro". Da demasiados datos (el juez, la faja, el concurso), no dice dónde está ella; dice «mi viejo cumplió». Olaciregui va a "averiguar". Esa semana paga la cuota de mayo de Los Tilos sin decirlo (fuera de página; P-081, se sabe en cap-18).
-10. **La vereda.** Miércoles a la noche, en la vereda del edificio: Olaciregui, el sobretodo, las manos vacías (sin alfajores: Olaciregui ya trajo en cap-04; BAJA-5 de `informes/estructura-parte-1.md`), el guante que se saca para darle la mano y se vuelve a poner. Charla del centenario de la Base. Nada de lo que averiguó.
+10. **La vereda.** Miércoles a la noche, en la vereda del edificio: Olaciregui, el sobretodo, las manos vacías (sin alfajores: Olaciregui ya trajo en cap-04; BAJA-5 de `informes/estructura-parte-1.md`), la mano que da con las dos, la izquierda encima, apretando (sin guantes: los guantes son de Ibarra; evaluación de la parte-1, mejora 3). Cordial de verdad: pregunta por Javier y escucha la respuesta. Charla del centenario de la Base. Nada de lo que averiguó.
 11. **«Cumplió.»** Al irse, con los ojos en la ventana iluminada del tercer piso: «Saludala a Lucía, que no se olvide de comer.» Y: «Tu viejo fue un buen marinero, Pedro. Cumplió.»
 12. **La ventana.** Pedro mira la ventana de su departamento, con la luz prendida y ella adentro, desde la vereda: se la ve. Mira los autos estacionados enfrente. No pregunta. Gancho.
 
@@ -94,7 +96,7 @@ El lector aprende que Javier vio un lugar que no es Huemul ni la Patagonia (aunq
 
 ## Recordatorios
 - **Rosa** (cap-04): reactivada por un acto (las fotocopias).
-- **Olaciregui** (cap-07, por teléfono): en persona, con el guante y el regalo.
+- **Olaciregui** (cap-07, por teléfono): en persona, con la mano que da con las dos.
 - **La casa del Puerto** (cap-04): el cartel.
 
 ## Exposición

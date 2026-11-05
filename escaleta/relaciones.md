@@ -487,7 +487,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | 10 | La muñeca; la ausencia compartida; "¿Quién es la femenina?"; él huye; ella anota la regla en un ticket y guarda el guante. | terror de él |
 | 22 | (Fuera de escena.) El reflector desde la ladera; antes del alba, la casa de Tomás arde. | — |
 | 30 | (POV Pedro, a distancia.) Al timón de la lancha, con guantes de cuero, mirando la ladera; Pedro reconoce el cuero del guante que ella levantó del asfalto. | — |
-| 33 | 02:07, el guante; 02:10, ella ve su linterna subir por la ladera. | — |
+| 33 | 02:07, el guante; 02:10, ella ve su lugar vacío y sus huellas hacia la ladera, sin luz: sube a oscuras. | — |
 | 34 | La clausura; Gendarmería lo baja de la ladera con los guantes puestos. | cerrada |
 
 **Silencios declarados:** cap-11 a cap-21 y cap-23 a cap-29: Ibarra trabaja para la Custodia fuera de la vista de Lucía (el té de cap-14 y el candado de cap-23, en POV de otros, lo mantienen a la vista del lector).

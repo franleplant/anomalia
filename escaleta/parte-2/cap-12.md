@@ -8,6 +8,8 @@ Lucía prueba en la costa lo que su padre escribió, y la cifra le da la razón 
 ## POV
 Lucía Etchart; 2026.
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada.
+
 ## Ubicación y fecha
 - **Escena 1.** El departamento de Pedro frente al puerto; jueves 21 de mayo. El péndulo colgado de la campana del extractor; las lanchas amarillas en la ventana.
 - **Escena 2.** El mismo departamento, viernes 22: el Geiger portátil del grupo y su fuente de verificación de cesio, sobre la mesa de la cocina.

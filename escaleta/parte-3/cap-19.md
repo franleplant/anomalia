@@ -8,6 +8,8 @@ La revelación de mitad: Lucía, foco de la ronda del solsticio, pregunta "quié
 ## POV
 Lucía Etchart, 45 años. Junio de 2026.
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada.
+
 ## Ubicación y fecha
 - **Sábado 20 de junio, mañana.** El patio de tierra del hostal de Capilla del Monte, a pleno sol de invierno: una mesa de chapa, el tendedero, un espinillo; la planilla del tercer día, con Nadia cronometrando.
 - **Noche del sábado 20 al domingo 21** (solsticio). La piedra suelta bajo el Uritorco, fuera del complejo, a tres bajo cero; frontales apagados; el pueblo abajo; luna creciente joven que se pone temprano: después de la medianoche, oscuro.

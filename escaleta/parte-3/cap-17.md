@@ -8,6 +8,8 @@ Lucía entra al mundo del Umbral con su cronómetro y aprende dos reglas mirando
 ## POV
 Lucía Etchart, 45 años, física del CAB suspendida. Junio de 2026.
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada.
+
 ## Ubicación y fecha
 - **Capilla del Monte**, jueves 18 de junio de 2026. Mañana y tarde: la calle Techada, los aliens de los bancos, la casa comunitaria del Umbral en las afueras (sillas de plástico en círculo, la vitrina donde la piedra se guarda en una cajita de madera). Media tarde: una pieza de hostal con una cama y una mesa de fórmica, donde Lucía hace la planilla. Noche: la piedra suelta bajo el cerro, fuera del complejo, a la que se sube por la excursión nocturna guiada registrada en la confitería del pie; helada, frontales apagados, el pueblo abajo.
 - **Qué hace el lugar.** Laboratorio y espejo: es el lugar más hondo de la Anomalía del libro y a la vez el más ajeno al método de Lucía. Las mantas térmicas plateadas, los mantras para "pedir permiso", alguien que nombra luces del cielo como si respondieran: todo lo que ella desprecia le da los números más limpios que tuvo. Junio seco, humo de incendios en el valle (siembra del cierre del cerro en cap-19).

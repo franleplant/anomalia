@@ -8,6 +8,8 @@ Las tres facciones llegan al mismo pueblo y se ven las caras: la Custodia cierra
 ## POV
 Pedro Freire, 64 años (nació el 11 de septiembre de 1961). Julio de 2026.
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas («Dos salidas, y las dos a su espalda»); ni temperaturas, ni escalones, ni pastillas contadas en número. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha.
+
 ## Ubicación y fecha
 - **Miércoles 1 de julio, media mañana.** La casa de Tomás quemada: ceniza, la chapa retorcida, la máquina y el péndulo del reloj de pared de Anselmo, sin la caja de madera, los palos negros del muelle y el casco negro de la lancha; las huellas de la autobomba de los bomberos voluntarios, que vinieron a las seis y media llamados por el vecino y ya se fueron; un patrullero de la policía de Neuquén con un agente que toma nota; Tomás sentado en una piedra frente a la ceniza, con la Chola. La casa del vecino del bote.
 - **Jueves 2.** La huella al lote Dörr y el portón nuevo de la obra ("estudio geotécnico"), seguridad contratada; la seccional de guardaparques; la ruta 231; un hotel de El Cruce con una pick-up estacionada de culata; una cabaña alquilada en La Villa, adonde Pedro lleva el miércoles a la noche a Lucía, a Tomás y a la Chola (el sábado, cuando internan a Tomás, la gata vuelve a lo del vecino: cap-27).

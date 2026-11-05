@@ -8,6 +8,8 @@ Lucía cierra la regla de la vigilia (no es el lugar, es el uso), prueba con cro
 ## POV
 Lucía Etchart, 45 años, 2026.
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada.
+
 ## Ubicación y fecha
 - **Escenas 1 y 2.** La casa de Lucía en Melipal, Bariloche: la cocina y la mesa; martes 14 y jueves 16 de julio, la semana del temporal. **Qué hace el lugar:** de laboratorio y de confesionario. La casa de madera que cruje con el frío es el único lugar donde ella mide sin permiso de nadie. Paleta (`lugares.md` §2): la madera que cruje con el frío; la estufa; el lago en la ventana, gris y con espuma. Clima (HECHO): lluvia fuerte, ráfagas de hasta 69 km/h, nieve intermitente el 14, nieve y lluvia el 15 y el 16, mínimas de 0 y −1 °C.
 - **Escena 3.** El garaje de la casa de Susana, Bariloche; jueves 16 a la noche. **Qué hace el lugar:** de archivo familiar: donde estaban los cuadernos y de donde los robaron (cap-12). Paleta: el garaje con las cajas de Raúl, la lamparita, la olla que Susana trae sin que nadie la pida.

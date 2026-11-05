@@ -8,6 +8,8 @@ La víspera. Lucía deja de esconderse y convoca: convence a Ismael de traer a u
 ## POV
 Lucía Etchart, 45 años. Martes 21 de julio de 2026.
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada.
+
 ## Ubicación y fecha
 Martes 21 de julio de 2026, de las ocho de la mañana a la medianoche. Cuatro lugares, en orden:
 - **El ahumadero de Facundo en Colonia Suiza** (mañana). Detalles de `lugares.md` §2: el desvío de ripio, el humo del ahumadero que se mete en la ropa y no sale, el cerro López encima con nieve. Hace de **refugio que se vuelve cuartel**: el piso de la sala lleno de mantas plateadas, bidones, la mochila de suero.

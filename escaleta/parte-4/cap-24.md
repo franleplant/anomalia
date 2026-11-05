@@ -8,6 +8,8 @@ Pedro encuentra la bitácora del U-530 cosida entre las tapas del manual de señ
 ## POV
 Pedro Freire, 64 años (cumple 65 el 11 de septiembre), 2026.
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas («Dos salidas, y las dos a su espalda»); ni temperaturas, ni escalones, ni pastillas contadas en número. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha.
+
 ## Ubicación y fecha
 Residencia Los Tilos, Mar del Plata; domingo 5 de julio de 2026, de las 11:00 a las 19:00. Coda: el viaje de esa noche hacia Bariloche (medio de transporte según el dossier: ver Necesidades).
 - **Qué hace el lugar:** de archivo y de espejo. Es el último puesto de guardia de Javier y el lugar donde alguien anota con la hora lo que nadie toma en serio; ese domingo devuelve el documento que el libro dio por quemado.

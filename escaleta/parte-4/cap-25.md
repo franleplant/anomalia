@@ -8,6 +8,8 @@ Pedro le cuenta a Lucía el sobre de 1997 y dice el apellido Kreimer; Lucía dej
 ## POV
 Lucía Etchart, 45 años, 2026.
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada.
+
 ## Ubicación y fecha
 Ahumadero de Facundo, Colonia Suiza (Bariloche); lunes 6 de julio de 2026, de las 08:00 a las 13:30. Coda: la ruta de la costa del lago hacia Dina Huapi.
 - **Qué hace el lugar:** de escondite que se vuelve encierro. El único cuarto con puerta es la cámara de frío: ahí se dice lo que no se puede decir delante de Facundo y de Gastón, a dos grados, entre truchas colgadas.
@@ -57,6 +59,7 @@ Ahumadero de Facundo, Colonia Suiza (Bariloche); lunes 6 de julio de 2026, de la
 - **Medios** (`estilo.md` 3.6): el ritmo (la cuenta en frases de dictado, cada vez más cortas); el objeto cargado (el repasador de Rosa, que nadie toca; la llave con la cinta); la percepción alterada (el zumbido del ventilador, las truchas que giran apenas).
 - **Subtexto:** Pedro no pide perdón porque pedirlo sería pedirle algo. Lucía no lo acusa porque acusarlo sería olvidarse de que ella también calló. Ninguno dice "vos también"; los dos lo saben.
 - **Para el escritor (el dueño del silencio, MEDIA-2):** desde que sale de la cámara, Lucía no le habla a Pedro porque él la oyó decir "Lo sabía en mayo", y hablarle es hablar de mayo y de lo que viene detrás (2003). Es vergüenza de ella, no reproche a él: Pedro hizo lo que la pregunta moral premia (unió el apellido el domingo y lo dijo el lunes, antes de dar el cuaderno). Las fichas de cap-26 y cap-27 mantienen ese dueño; el silencio se rompe en cap-29 cuando ella confiesa, no cuando él se disculpa.
+- **Pérdida de control** (evaluación de la parte-1, mejora 1; la única de Lucía en la Parte): «Lo sabía en mayo. Lo vi en mayo. Le eché la culpa a Gastón.»: desde la cuarta línea de la cuenta hasta que se va con el auto de Facundo. La cuenta en voz alta es lo último ordenado que dice. La prosa la acompaña con frases largas, desordenadas y sin ironía, sin dato técnico de escape ni cambio de tema; vuelve a la frase corta recién en la decisión de la escena, que no cambia.
 
 ## Respiro
 Ninguno: la ruptura lo pide. Cap-24 tuvo el caldo de Rosa y cap-26 tiene a Facundo con el pan y a Gastón con el mate. (Facundo pregunta "¿Y este?" por Dekker, pero no se escribe como respiro.)

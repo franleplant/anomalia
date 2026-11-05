@@ -154,7 +154,7 @@ De la persecución administrada (Partes Uno y Dos) al plan con fecha (Parte Cuat
 - **cap-30.** Lámparas en la boca de tierra; la barcaza amarra en la playa; el parlamento en el muelle quemado; "El miércoles a la noche lo hundimos. Si no se puede, lo cerramos con lo que haya adentro." (P-026, P-074).
 - **cap-31.** Valeria despliega el plan y el croquis en la mesa; Lucía raya la franja bajo la ladera (P-503).
 - **cap-32.** La bajada por la ladera; los contratados con la cara vuelta; Ibarra entra al túnel con tres cajones; Olaciregui ordena seguir izando delante de trescientos (P-008, P-026).
-- **cap-33.** "Soltalo, Pedrito."; las ofertas; los custodios viejos bajan a Valeria del túnel; 02:05, Olaciregui entra a propósito en la ausencia de Ismael; 02:10, la linterna de Ibarra (P-077, P-503).
+- **cap-33.** "Soltalo, Pedrito."; las ofertas; los custodios viejos bajan a Valeria del túnel; 02:05, Olaciregui entra a propósito en la ausencia de Ismael; 02:10, Ibarra sube a oscuras (P-077, P-503).
 - **cap-34.** 02:13, Ibarra aplica la clausura; Olaciregui vuelve a las 02:40 y no da ninguna orden; Gendarmería baja a Ibarra (P-026, P-027).
 - **cap-36.** Valeria entrega el archivo con H-9 en su caja de plomo; Olaciregui custodiado calla ante la jueza (cierre).
 

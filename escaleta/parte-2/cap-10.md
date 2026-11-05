@@ -8,6 +8,8 @@ La Custodia actúa por la ley y por el cuerpo. Un juez federal le saca a Lucía 
 ## POV
 Lucía Etchart; 2026.
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada.
+
 ## Ubicación y fecha
 - **Escena 1.** El laboratorio y la sala del TOF-SIMS; miércoles 13 de mayo, 09:00. El comisario, el perito con un Geiger, dos agentes, la orden.
 - **Escena 2.** Su casa de Melipal y el banco de Gastón; jueves 14 y viernes 15.
@@ -62,6 +64,7 @@ Lucía Etchart; 2026.
 - **Escena 2:** la culpa en la cara de un amigo; por omisión (ella no contesta). Lo carga cap-05 («Sos igual que los que lo hundieron a tu viejo»). La nota del padre: ternura que no se nombra, por objeto cargado (el cronómetro).
 - **Escena 3:** miedo físico; después, la intimidad horrible de ver lo mismo que un enemigo. Lo carga cap-04 (la escalera de Pedro: el lector reconoce al hombre antes que ella).
 - **Escena 4:** la primera decisión que toma con alivio.
+- **Pérdida de control** (evaluación de la parte-1, mejora 1; la única de Lucía en la Parte): beat 9, desde que el hombre de guantes le agarra la muñeca hasta que los dedos se le abren adentro del bolsillo: el miedo del cuerpo (`personajes.md`), sin cronómetro ni cuenta. La prosa la acompaña con frases largas, desordenadas y sin ironía, sin dato técnico de escape ni cambio de tema; vuelve a la frase corta recién en la decisión de la escena, que no cambia.
 
 ## Respiro
 Las servilletas de Gastón, antes de la pregunta: él explicando con las manos, ella que le corrige una cifra y él que la corrige a ella con otra. «Afirmativo.» al final.

@@ -8,6 +8,8 @@ Pedro y Malena se vuelven socios: ella encuentra que el informante de los memos 
 ## POV
 Pedro Freire, 64 años (nació el 11 de septiembre de 1961). Junio de 2026.
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas («Dos salidas, y las dos a su espalda»); ni temperaturas, ni escalones, ni pastillas contadas en número. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha.
+
 ## Ubicación y fecha
 - **Jueves 25 de junio.** Buenos Aires: el monoambiente de Malena en Almagro (o la mesa de la redacción de *La Sonda*), la regla para la escala de las fotos, el teléfono que graba.
 - **Viernes 26.** El bar de un hotel céntrico (mármol, ruido); Malena en una mesa del fondo con el teléfono; Olaciregui y Caroline en otra.
@@ -32,7 +34,7 @@ Pedro Freire, 64 años (nació el 11 de septiembre de 1961). Junio de 2026.
 
 ### Escena 2 — La foto (viernes 26)
 - **Objetivo de Pedro:** acompañar a Malena a ver con quién se reúne su padrino, sin ser visto. (Malena lo sabe por él mismo: Olaciregui le suspendió el almuerzo del viernes por una reunión en ese hotel; beat 2.)
-- **Conflicto:** Olaciregui y Caroline en el bar de un hotel; Pedro sabe desde el domingo 21 que lo siguen ("¿Y La Angostura?") y deja su teléfono apagado en el monoambiente de Malena antes de salir; Malena fotografía; Pedro reconoce los gestos de su mentor (el guante que se saca para dar la mano y se vuelve a poner, el té). Después, Malena le cuenta de dónde vino el dato del lote.
+- **Conflicto:** Olaciregui y Caroline en el bar de un hotel; Pedro sabe desde el domingo 21 que lo siguen ("¿Y La Angostura?") y deja su teléfono apagado en el monoambiente de Malena antes de salir; Malena fotografía; Pedro reconoce los gestos de su mentor (la mano que da con las dos, el té). Después, Malena le cuenta de dónde vino el dato del lote.
 - **Resultado:** no, y además: su mentor pacta con la nieta de un nazi, y le pasó a su ahijada el dato que destapó todo "por si te sirve para lo de la Base".
 - **La decisión:** no llamar a Olaciregui para pedirle explicaciones, como hubiera hecho hace un mes. Costo: el último hilo de confianza con el hombre que lo sacó de la celda. Pregunta moral: callarle a su mentor lo que sabe, por primera vez, es lealtad a su hija.
 
@@ -51,7 +53,7 @@ Pedro Freire, 64 años (nació el 11 de septiembre de 1961). Junio de 2026.
 ## Beats
 1. **Apertura en diálogo:** «Te estoy grabando, eh.» Malena, con la regla al costado de una fotocopia de un memo del FBI, le muestra a su padre el dato: MARINO, "Argentine naval officer, Naval Intelligence", sin nombre (P-022; PF-01 empieza a desarmarse).
 2. Malena pregunta por el viejo del Brazo: no encontró nada; "nadie lo visita en los papeles". Pregunta otra vez qué hacía él en el 96. Pedro le pone el teléfono sobre la mesa con las fotos del archivo abiertas; ella pasa una por una con la regla mental; llega a "Freire, P. Candidato." y no dice nada. Él: «Manejé. Esperé en el auto.» (la verdad corta; le falta un pedazo, la pregunta de la vuelta, que no dice). Ella deja de grabar (sin decirlo). Le pide copia; él se la da y le pide que no publique. Al guardar la regla, Malena le cuenta que el padrino le suspendió el almuerzo del viernes con un mensaje: «Tengo una reunión en el [hotel]. Otro día, querida.» Va a ir a ver con quién: él la usa, ella lo usa. Pedro dice que la acompaña.
-3. **El viernes**, antes de salir, Pedro apaga su teléfono y lo deja en la mesa de Malena, al lado de la regla: «Me siguen.» Malena no pregunta quién. El bar del hotel: Pedro de espaldas en la barra, con un café que no toma, viendo en el espejo a Olaciregui sacarse el guante para darle la mano a Caroline; Olaciregui pide té. Malena, en una mesa del fondo, fotografía con el teléfono apoyado en el azucarero.
+3. **El viernes**, antes de salir, Pedro apaga su teléfono y lo deja en la mesa de Malena, al lado de la regla: «Me siguen.» Malena no pregunta quién. El bar del hotel: Pedro de espaldas en la barra, con un café que no toma, viendo en el espejo a Olaciregui darle la mano a Caroline con las dos, la izquierda encima, y a ella, con su guante de cuero fino, retirarla primero; Olaciregui pide té. Malena, en una mesa del fondo, fotografía con el teléfono apoyado en el azucarero.
 4. Afuera, en la vereda, Malena le dice de dónde vino el dato del lote Huemul: se lo pasó su padrino en abril, "por si te sirve para lo de la Base" (R-18). Pedro no contesta; mira la puerta giratoria del hotel como miraría una salida.
 5. **Respiro:** padre e hija comen de parados en un bar de Constitución, un sándwich de miga y un café con leche, discutiendo cuántas fotos son "demasiadas" para una nota (Malena y su regla); ella le dice "pa" dos veces sin darse cuenta.
 6. **El sábado**, Caroline: inglés corporativo y castellano de escuela, agua sin gas a temperatura ambiente, guantes de cuero fino que no se saca. La oferta con cifra: una clínica en Boston para Javier, traslado médico, la deuda de Los Tilos cancelada; a cambio, lo que su padre guardó y "su colaboración con nuestro estudio batimétrico del lago". Dice "my grandfather" sin nombre.

@@ -8,6 +8,8 @@ Septiembre. La CNEA le ofrece volver si se retracta y no pide la sesión; la jue
 ## POV
 Lucía Etchart, 45 años. Septiembre de 2026, hasta la noche del sábado 19; el final del capítulo transcurre adentro de su ausencia, en el instante que dura por dentro (R2).
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada.
+
 ## Ubicación y fecha
 - **La entrada del personal del Centro Atómico Bariloche, lunes 7 de septiembre** (la oferta). Detalles de `lugares.md` §1: pasillos de linóleo, termos de agua caliente en cada oficina. Hace de **tentación**: la institución que le ofrece volver.
 - **El ahumadero de Colonia Suiza, del jueves 10 al martes 15**: el olor que se queda en la ropa; la tele de la cocina; la resolución de la jueza, impresa, sobre la mesa larga. Hace de **sala de guardia**.
@@ -69,6 +71,8 @@ Clima: primavera temprana en Bariloche, noches todavía de helada, días más la
 - **Ternura y miedo** en el beat 6: "Raúl", dicho por primera vez por Susana, carga cap-03, cap-29 y todos los "tu padre". Medio: la omisión (Lucía no comenta que su madre dijo el nombre).
 - **Suspenso y asombro** en los beats 8 a 10: el lector sabe que el oficial va a abrir (cap-34, cap-35); el riesgo está en el tercer prefecto que no se corre y en la radio; después, la espera con el cronómetro, que es lo que el lector no sabe cuánto va a durar. Pedro en la puerta mirando hacia adentro carga 1984 (cap-30, cap-36). Medio: el ritmo (la espera con el cronómetro).
 - **Duelo, justicia y vértigo** en los beats 11 y 12: 2003 visto desde afuera carga cap-29; Raúl sobrio, cap-19 y cap-22; los nombres, cap-02 ("cuenta en un idioma raro"), cap-19, cap-26. El último fragmento abre una puerta que el lector no sabía que había. Medio: la percepción alterada (todo a la vez, nítido, sin tiempo).
+- **Pérdida de control** (evaluación de la parte-1, mejora 1; la única de Lucía en la Parte): la tumba de Raúl, el sábado 19 a la mañana, desde «Yo también estaba. Ponete a mi lado.» hasta que se van. La prosa la acompaña con frases largas, desordenadas y sin ironía, sin dato técnico de escape ni cambio de tema; vuelve a la frase corta recién en la decisión de la escena, que no cambia.
+- **Página de testigo** (evaluación de la parte-1, mejora 2; la única de la Parte): adentro, después de los nombres de Hanna: Lucía entiende que los nombres vuelven porque el testigo no olvidó a nadie, y que a ella también la va a guardar entera, con 2003. En su idioma; la cifra no va en la prosa.
 
 ## Respiro
 Facundo en la vereda de la Bustillo, cocinando para doscientos en una olla de campaña delante de las cámaras, ordenándole a un periodista "vos, pelá" y dándole un cuchillo; y Gastón explicándole a la prensa la nota técnica con una servilleta.

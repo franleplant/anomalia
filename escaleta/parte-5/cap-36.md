@@ -8,6 +8,8 @@ Agosto. Pedro cierra tres cuentas sin uniforme: con la Armada (declaró ante la 
 ## POV
 Pedro Freire, 64 años (cumple 65 en septiembre), retirado, dos semanas después de la angioplastia. Agosto de 2026.
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas («Dos salidas, y las dos a su espalda»); ni temperaturas, ni escalones, ni pastillas contadas en número. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha.
+
 ## Ubicación y fecha
 - **El departamento de Pedro frente al puerto, Mar del Plata, viernes 7 de agosto**: la mesa de la cocina, el sobre con membrete. La comisión del Congreso (Buenos Aires, martes 4) solo en recuerdo. Detalles de §7.1 distintos de cap-38 (que usa la ventana de la guardia de cuatro): la mesa, el placard con el uniforme. Hace de **obstáculo**: el lenguaje de la resolución.
 - **Residencia Los Tilos, Mar del Plata, domingo 9 de agosto**. Detalles de `lugares.md` §7.3: el radiador que golpetea; la tele prendida sin volumen; la silla de Javier vuelta hacia la ventana, del lado del mar. Hace de **archivo y de reloj** (el cuaderno de Rosa).

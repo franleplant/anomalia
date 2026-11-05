@@ -8,6 +8,8 @@ La caída se despide. Al alba del 20 de septiembre Pedro, de guardia en la puert
 ## POV
 Pedro Freire, 65 años. Del domingo 20 de septiembre al lunes 12 de octubre de 2026.
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas («Dos salidas, y las dos a su espalda»); ni temperaturas, ni escalones, ni pastillas contadas en número. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha.
+
 ## Ubicación y fecha
 - **La puerta del pabellón del lote Huemul, Centro Atómico Bariloche, domingo 20 de septiembre, de las 05:00 a las 09:00.** Detalles de `lugares.md` §1 distintos de cap-37: la luz que entra por la puerta abierta; la olla vacía de Facundo en la vereda; el sello del juzgado roto en el piso. Hace de **tribunal**.
 - **El Hospital Zonal de Bariloche, del 20 al 30 de septiembre.** Detalles de §2 distintos de cap-35: el ascensor; una silla de acompañante junto a la ventana. Hace de **puesto de guardia**.

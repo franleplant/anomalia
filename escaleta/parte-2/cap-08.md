@@ -8,6 +8,8 @@ Lucía vuelve de dos horas y cuarenta y siete minutos fuera de sí con algo que 
 ## POV
 Lucía Etchart; 2026. Percepción (`personajes.md`): adentro de la ausencia no hay cifras; la falta de unidades es lo que la asusta.
 
+Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada.
+
 ## Ubicación y fecha
 - **Escena 1.** La sala del TOF-SIMS, de 23:50 del jueves 7 a 03:00 del viernes 8 de mayo (adentro de la ausencia, sin lugar; al volver, la sala con la luz de la pantalla y la del pasillo prendida).
 - **Escena 2.** El Centro Atómico, viernes 8, de 08:40 a 10:00: la sala, el pasillo, el estacionamiento. Cae la primera nevada del año sobre la ciudad (`dossiers/cap-08.md`). **Qué hace el lugar:** de escena del crimen administrativa.
