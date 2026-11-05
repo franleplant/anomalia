@@ -2,19 +2,19 @@
 
 Generado por `herramientas/libro.py tablero`. ⚠ = menos del 70 % de la extensión objetivo; ✂ = más del 120 % o más de 7.000 palabras (al editor estructural, para cortes). «Deriva» = medidas a más de 2σ de la media del libro o de la referencia humana (ver `informes/metricas.md`): informan, no bloquean.
 
-**Palabras totales:** 38712
+**Palabras totales:** 24759
 
 | ID | parte | ficha | dossier | versiones | mejor | cerrado | palabras | objetivo | % | extensión | deriva | pendientes | puntajes de la mejor versión |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| cap-00 | Prólogo | ✓ | ✓ | 6 | v6 | ✓ | 5055 | 4800 | 105% |  | ref:oracion_media↓, ref:parrafo_media↓, parrafo_cv↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:cautelas_1k↑, ref:mente_1k↓ | ⛔ cerrado con pendientes |  |
-| cap-01 | Parte Uno | ✓ | ✓ | 8 | v8 | ✓ | 4993 | 5000 | 100% |  | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:cautelas_1k↑, ref:mente_1k↓ | ⛔ cerrado con pendientes |  |
-| cap-02 | Parte Uno | ✓ | ✓ | 12 | v12 | ✓ | 5533 | 5600 | 99% |  | ref:oracion_media↓, ref:oracion_cv↑, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ | ⛔ cerrado con pendientes |  |
-| cap-03 | Parte Uno | ✓ | ✓ | 12 | v12 | ✓ | 4526 | 5200 | 87% |  | ref:oracion_media↓, ref:oracion_cv↑, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ | ⛔ cerrado con pendientes |  |
-| cap-04 | Parte Uno | ✓ | ✓ | 8 | v8 | ✓ | 4488 | 4800 | 94% |  | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:lexico_1k↓, ref:cautelas_1k↑, ref:mente_1k↓ | ⛔ cerrado con pendientes |  |
-| cap-05 | Parte Uno | ✓ | ✓ | 12 | v12 | ✓ | 6403 | 6000 | 107% |  | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ | ⛔ cerrado con pendientes |  |
-| cap-06 | Parte Uno | ✓ | ✓ | 10 | v10 | ✓ | 2937 | 3000 | 98% |  | oracion_media↑, parrafo_media↑, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:cautelas_1k↑, ref:mente_1k↓ |  |  |
-| cap-07 | Parte Uno | ✓ | ✓ | 12 | v12 | ✓ | 4777 | 5500 | 87% |  | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ | ⛔ cerrado con pendientes |  |
-| cap-08 | Parte Dos | ✓ | ✓ | 0 |  |  |  | 5000 |  |  |  |  |  |
+| cap-00 | Prólogo | ✓ | ✓ | 6 | v6 | ✓ | 5055 | 4800 | 105% |  | oracion_media↑, ref:oracion_media↓, oracion_cv↑, ref:oracion_cv↑, parrafo_media↑, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ | ⛔ cerrado con pendientes |  |
+| cap-01 | Parte Uno | ✓ | ✓ | 10 | v10 | ✓ | 3082 | 4000 | 77% |  | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ | ⛔ cerrado con pendientes |  |
+| cap-02 | Parte Uno | ✓ | ✓ | 6 | v6 | ✓ | 2991 | 4200 | 71% |  | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:cautelas_1k↑, ref:mente_1k↓ | ⛔ cerrado con pendientes |  |
+| cap-03 | Parte Uno | ✓ | ✓ | 6 | v6 | ✓ | 2485 | 3800 | 65% | ⚠ <70% | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:cautelas_1k↑, mente_1k↑, ref:mente_1k↓, extensión<70% | ⛔ cerrado con pendientes |  |
+| cap-04 | Parte Uno | ✓ | ✓ | 10 | v10 | ✓ | 2975 | 4200 | 71% |  | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |  |  |
+| cap-05 | Parte Uno | ✓ | ✓ | 8 | v8 | ✓ | 3012 | 4300 | 70% |  | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ | ⛔ cerrado con pendientes |  |
+| cap-06 | Parte Uno | ✓ | ✓ | 6 | v6 | ✓ | 2053 | 2800 | 73% |  | ref:oracion_media↓, ref:parrafo_media↓, parrafo_cv↓, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ | ⛔ cerrado con pendientes |  |
+| cap-07 | Parte Uno | ✓ | ✓ | 10 | v10 | ✓ | 3106 | 4200 | 74% |  | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ | ⛔ cerrado con pendientes |  |
+| cap-08 | Parte Dos | ✓ | ✓ | 0 |  |  |  | 4200 |  |  |  |  |  |
 | cap-09 | Parte Dos | ✓ | ✓ | 0 |  |  |  | 4800 |  |  |  |  |  |
 | cap-10 | Parte Dos | ✓ | ✓ | 0 |  |  |  | 5000 |  |  |  |  |  |
 | cap-11 | Parte Dos | ✓ | ✓ | 0 |  |  |  | 5000 |  |  |  |  |  |
