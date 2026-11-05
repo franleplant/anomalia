@@ -56,7 +56,7 @@ Prohibido el arcaísmo de cartón piedra: *empero*, *mas* (por "pero"), *otrosí
 - Calcos del inglés: *tomar lugar*, *hacer sentido*, *a nivel de*, *es por eso que*, *en base a*, *jugar un rol*, *aplicar para*, *asumir* (por "suponer"), *eventualmente* (por "finalmente"), *realizar* (por "darse cuenta").
 - Gerundio de posterioridad: *cayó al suelo, rompiéndose la pierna* → *cayó al suelo y se rompió la pierna*.
 - Pasiva con *ser* cuando hay agente natural: *la muestra fue analizada por Lucía* → *Lucía analizó la muestra*.
-- Otros calcos de sintaxis: *estar siendo* + participio; *comenzó a* + infinitivo como muletilla; *su* repetido donde el artículo basta; cadenas de *el cual*; el adjetivo descriptivo antepuesto a la inglesa por reflejo (*la pequeña mujer*, *el oscuro pasillo*); *simplemente*, *literalmente*; *lucir* por "verse"; *a la luz de*, *en términos de*, *dar sentido*. El epíteto antepuesto que valora o sorprende es del español culto y de Borges (*memorables ojos*, *el populoso mar*, B1 y B3) y no es calco: ver 2.1.
+- Otros calcos de sintaxis: *estar siendo* + participio; *comenzó a* + infinitivo como muletilla; *su* repetido donde el artículo basta; cadenas de *el cual*; el adjetivo descriptivo antepuesto a la inglesa por reflejo (*la pequeña mujer*, *el oscuro pasillo*); *simplemente*, *literalmente*; *lucir* por "verse"; *a la luz de* en sentido figurado (*a la luz de los hechos*; la luz de la luna o de una lámpara no es calco), *en términos de*, *dar sentido*. El epíteto antepuesto que valora o sorprende es del español culto y de Borges (*memorables ojos*, *el populoso mar*, B1 y B3) y no es calco: ver 2.1.
 
 ---
 
@@ -74,7 +74,7 @@ Bien: *el edificio, que nadie había tenido la cortesía de demoler*.
 
 El adjetivo que mide (un color exacto, un estado: *cuarteado*) sigue siendo el de la acción y el del oficio. El inesperado va en los momentos quietos, en las ventanas (2.9) y en la primera mirada a un lugar o a una persona; nunca dos en la misma oración, y nunca el mismo molde dos veces en el capítulo. Dosis en 2.12.
 
-**Variar la clase.** En la Parte Uno el adjetivo inesperado se volvió un solo mecanismo, un sustantivo abstracto con un adjetivo moral o institucional pegado a un objeto (*tacañería municipal*, *lozanía administrativa*, *cordialidad reglamentaria*, *frío viudo*, *persiana insomne*), y aparecía en cada página. Un capítulo usa al menos dos clases distintas (la hipálage, que pasa a la cosa la cualidad de quien la usa; el epíteto antepuesto que valora; el juicio sin justificar; el verbo o el adverbio que juzgan, como *con avaricia*), y el adjetivo moral pegado a un objeto va como mucho tres veces por capítulo. Ningún adjetivo inesperado se repite en la Parte (*insomne* dos veces ya es fórmula), ni la forma *un/una + sustantivo abstracto + adjetivo institucional* («de una X reglamentaria», «con una Y administrativa») más de una vez por capítulo.
+**Variar la clase.** En la Parte Uno el adjetivo inesperado se volvió un solo mecanismo, un sustantivo abstracto con un adjetivo moral o institucional pegado a un objeto (*tacañería municipal*, *lozanía administrativa*, *cordialidad reglamentaria*, *frío viudo*, *persiana insomne*), y aparecía en cada página. Un capítulo usa al menos dos clases distintas (la hipálage, que pasa a la cosa la cualidad de quien la usa; el epíteto antepuesto que valora; el juicio sin justificar; el verbo o el adverbio que juzgan, como *con avaricia*), y el adjetivo moral pegado a un objeto va como mucho tres veces por capítulo. Ningún adjetivo inesperado se repite en la Parte (*insomne* dos veces ya es fórmula). La forma *de un/una + sustantivo abstracto + adjetivo institucional* («de una sobriedad diocesana», «de una tacañería municipal», «de una lozanía administrativa») está gastada en el libro: la Parte Uno la usó en cap-01, cap-02 y cap-04, y desde la Parte Dos no vuelve. Antes de escribir un adjetivo inesperado se busca su forma en los capítulos cerrados y, si está, se rota a otra clase: la hipálage pegada al sustantivo («un cantero de malvones obedientes»), el adjetivo de oficio suelto entre comas («un numerador de palanca, de bronce, ocioso»), el adjetivo en posición de predicado, o el hecho que hace el trabajo del adjetivo («un sobretodo azul abotonado hasta el último ojal»). Así, la clase cambia también de un capítulo a otro.
 
 ### 2.2 Enumeración heterogénea
 Base: B1 (*un rostro, una palabra, una brújula, un aviso de cigarrillos*) y B3. Listas que mezclan lo trivial, lo íntimo, lo histórico y lo atroz, en un orden que parece casual y no lo es. El elemento que hiere va al final o cerca del final, y se dice con la misma voz que los otros.
@@ -90,7 +90,7 @@ Base: B2 (*las nubes australes del amanecer del 30 de abril de 1882*). Fechas, n
 
 La precisión es un rasgo de la voz, no una licencia para volcar el dossier ni para enumerar sin jerarquía: un inventario elige (3.2, 3.7).
 
-Límite duro (ver `CLAUDE.md`): la precisión nunca convierte especulación en hecho. El narrador solo afirma lo que el dossier marca como HECHO o lo que es INVENCIÓN NUESTRA dentro de la ficción. Lo que es LEYENDA se atribuye a alguien: *según el FBI*, *dicen en Bariloche*, *Richter escribió*.
+Límite duro (ver `CLAUDE.md`): la precisión nunca convierte especulación en hecho. El narrador solo afirma lo que el dossier marca como HECHO o lo que es INVENCIÓN NUESTRA dentro de la ficción. Lo que es LEYENDA se atribuye a alguien: *según el FBI*, *dicen en Bariloche*, *Richter escribió*. Lo que el dossier marca NO VERIFICADO (el medio, la hora, la presencia de una persona real en un hecho público) el narrador no lo fija, ni en una ventana: el personaje ve u oye lo que tiene delante y el dato queda dentro de su escena. «El sábado 24, a la hora del almuerzo, la radio de la cocina estaba prendida.» reemplaza a «el país entero iba a aprender el nombre de la isla por la radio», con la transmisión radial sin verificar.
 
 ### 2.4 Cautela erudita y litote
 Base: B1 (*si bien pertenecía*, *no permití que me ablandaran*). La duda elegante es de los documentos, de los epígrafes, de las ventanas del narrador (2.9) y del pensamiento del personaje en estilo indirecto libre. Herramientas: *acaso*, *quizá*, *no es imposible que*, *no sin*, *no ignoraba*, *si bien*, la conjetura atribuida (*según Dörr*, *dicen que*).
@@ -100,7 +100,7 @@ Base: B1 (*si bien pertenecía*, *no permití que me ablandaran*). La duda elega
 > Acaso el capitán creyó que quemar el cuaderno bastaba, error en el que la Armada iba a perseverar con una constancia digna de mejores causas. Firmó el acta de destrucción a las once y diez.
 
 Dosis, una sola para toda la guía. Hay dos clases de cautela y se cuentan aparte:
-- **Erudita** (*acaso*, *quizá*, *no es imposible que*, *no sin*, *si bien*, *no ignoraba*, la conjetura atribuida): de una a tres por capítulo en la narración, puestas donde el narrador sabe que no sabe, y repartidas entre herramientas distintas. *Acaso* y *no es imposible que* (también *no era imposible que*) van, cada una, **como mucho una vez cada dos capítulos** de la Parte: en la Parte Uno *acaso* estaba en todos los capítulos menos el prólogo y *no era imposible que* en cinco, y la cautela se oía como tic. Esto manda sobre el tope de 1.2 para esas dos.
+- **Erudita** (*acaso*, *quizá*, *no es imposible que*, *no sin*, *si bien*, *no ignoraba*, la conjetura atribuida; la locución *por si acaso* es de todos los días y no cuenta como *acaso*, ni aquí ni en 1.2): de una a tres por capítulo en la narración, puestas donde el narrador sabe que no sabe, y repartidas entre herramientas distintas. *Acaso* y *no es imposible que* (también *no era imposible que*) van, cada una, **como mucho una vez cada dos capítulos** de la Parte: en la Parte Uno *acaso* estaba en todos los capítulos menos el prólogo y *no era imposible que* en cinco, y la cautela se oía como tic. Esto manda sobre el tope de 1.2 para esas dos.
 - **De todos los días** (*tal vez*, *parecía*, *casi*, *de algún modo*, *algo así como*): no más de cuatro por capítulo. Si cada frase duda, el narrador parece inseguro y no erudito.
 
 Nunca dos marcas de cautela en el mismo párrafo. El narrador nunca dice *creo*. `libro.py metricas` cuenta todas juntas (*acaso*, *quizá*, *tal vez*, *parecía*, *casi*, *creo*); el total de un capítulo no pasa de ocho.
@@ -164,6 +164,8 @@ Una ventana puede ser:
 > Lucía firmó, cosa que en la CNEA, como en toda institución que sobrevivió a sus fundadores, servía sobre todo para saber después a quién culpar, y le devolvió la birome al técnico.
 
 Reglas: **de tres a seis ventanas por capítulo**, al menos una en las primeras mil palabras (el lector aprende pronto que esa voz existe); nunca en medio de una acción (3.3); nunca dos en el mismo párrafo; nunca como última oración de una escena. Cada ventana se apoya en lo que el personaje está mirando en ese momento: la voz se asoma sobre su hombro, no se va a otra parte. La ventana sigue siendo del narrador aunque el personaje sea culto: Kreimer o Tomás pueden pensar con esa manera (2.11), y entonces no cuenta como ventana.
+
+**Cada ventana toma su forma de un dato de la escena, y ningún molde se repite en el capítulo.** La ironía sobre una institución se arma con una cifra, una fecha, una lista o un formulario que solo existen ahí, no con una sentencia que serviría para cualquier oficina. Los moldes que la Parte Uno gastó van **una vez cada uno por capítulo**: la hipérbole de catálogo (*con un/una X que ninguna Y…*, *cosa que nadie… desde…*, la relativa en *que nadie…*); la generalización en *los que…*; el condicional de guiño (*le habría servido para…*); y el aforismo institucional, la relativa que juzga a una institución entera (*una Armada que en esos años numeraba hasta los baldes*, *los escribanos, que no son jueces y firman igual*), que en la Parte Uno fue catorce veces en ocho capítulos y les dio a Lucía, Pedro y Tomás el mismo narrador. Las demás ventanas toman otra forma de esta lista, y el aforismo que queda lo piensa el punto de vista con su oficio. Donde el molde cuenta un cuidado o una costumbre, el acto lo muestra: «Guardó la estación en el baúl y le acomodó el pulpo dos veces.», y no «con un cuidado que no le dedicaba a nada más en el mundo». La hipérbole de catálogo es además donde el narrador afirma sin mirar el dossier: lo que dice *nunca* o *ninguno* se comprueba (2.3).
 
 ### 2.10 Documentos y falsa erudición dentro del capítulo
 Base: «Tlön, Uqbar, Orbis Tertius» (referencias humanas, lista de Borges, 3): el documento que contamina la realidad, la nota al pie que sabe más que el texto, la enciclopedia que se contradice. Los epígrafes ya lo hacen (sección 5); los capítulos también.
@@ -260,7 +262,9 @@ Los máximos importan tanto como los mínimos: un capítulo con veinte adjetivos
 
 **El guante que se saca.** Ibarra y Caroline no se sacan los guantes para dar la mano ni por costumbre (Olaciregui no usa guantes): en ellos el guante puesto es el rasgo, y la piel es regla del objeto (R1). Por eso, cuando uno se saca un guante, no es un tic sino un acontecimiento, y se escribe como tal: en la acción (3.3), una acción por frase, con lo que la mano hace en seguida (agarrar, tocar) y sin ventana ni comentario del narrador; el lector ve esa mano desnuda por primera vez, y el costo queda a la vista después. Pasa estas veces y ninguna más: **Ibarra**, una sola en el libro (cap-10: se lo saca con los dientes para agarrarle la muñeca a Lucía, y el guante queda en el asfalto; P-027, P-079); desde entonces, en página, el guante se acomoda y no se saca (cap-33, 02:07). **Caroline**, la primera en cap-33, para tocar el núcleo (P-053, R3, R14), y una segunda en cap-37, ante el Senado, ya sin nada que tocar: el gesto que en cap-33 era para tomar, repetido cuando no le queda nada que tomar.
 
-Lo que no es de nadie (contar objetos, anotar algo, mirar por la ventana) no se convierte en tic de todos: si en un capítulo tres personajes cuentan cosas, dos dejan de contar.
+Lo que no es de nadie (contar objetos, anotar algo, mirar por la ventana) no se convierte en tic de todos: si en un capítulo tres personajes cuentan cosas, dos dejan de contar. Lo mismo con la escrupulosidad: leer dos veces o leer entero es de Lucía y de Pedro (él, por lo que falta); el suboficial, la administradora o el escribano leen de otra manera, o la página no dice cómo leen.
+
+**El rasgo prestado.** Un rasgo que esta tabla o el contexto previo dan como de otro personaje no lo hace el punto de vista. Si la escena necesita esa percepción, le llega por su oficio y su historia, y mirando a otro, no a sí mismo: el olor o el dato van sin el gesto prestado. Tomás ve que el de la pick-up quiere poder irse rápido, y lo lee con la lancha de su padre y no contando salidas como Pedro: «Así atracaba su padre cuando sabía que iba a tener que salir rápido: con la popa al muelle y la proa al agua abierta.» Lo contrario: Tomás que se mira las manos (de nadie, una vez por Parte), Pedro que anota la hora junto a una patente (de Lucía).
 
 ### 3.2 Descripción visual concreta
 Base: S1 (*Caía ceniza del cielo.*: el mundo raro dicho como un dato de clima, y en tres oraciones el lector sabe dónde está, quién manda y qué hora es).
@@ -412,7 +416,7 @@ En boca de un personaje, estas construcciones se toleran de vez en cuando, porqu
 - **Nombrar la emoción** en la narración en lugar de mostrarla: *sintió miedo*, *una oleada de tristeza la invadió* (3.6).
 - **Gestos de manual del modelo** (*ladeó la cabeza*, *apretó la mandíbula*, *dejó escapar una risa*, *sus labios se curvaron*, *se le cortó la respiración*, *su mente corría*, *una pequeña sonrisa*, *arqueó una ceja*, *entrecerró los ojos*, *tragó saliva*, *soltó el aire*): uno en todo el capítulo como mucho. Entre dos parlamentos, si hace falta algo, que sea un acto con lo que el personaje tiene en las manos; si no hay acto, nada. «—El lunes es pronto. —Kreimer partió la medialuna en dos y le ofreció la mitad, que no agarró—.»
 - **Preguntas retóricas del narrador**. Los personajes pueden preguntarse cosas en estilo indirecto libre.
-- **Marcas de segundo orden** (las que la evaluación de la Parte Uno encontró, y que un editor entrenado huele): la temperatura uniforme y la prolijidad que no se despeina ni cuando el personaje se cae (3.8); la planificación visible, cuando cada siembra vuelve simétrica y a horario, como tachando una lista (una siembra puede volver torcida, tarde o en otra boca), y el andamio a la vista (3.7); la recapitulación para el lector (3.7); la misma fórmula borgeana en cada capítulo (2.1, 2.4, 2.5); el detalle sin jerarquía (3.2); la sintaxis pareja (2.7); todos los personajes percibiendo igual (3.1).
+- **Marcas de segundo orden** (las que la evaluación de la Parte Uno encontró, y que un editor entrenado huele): la temperatura uniforme y la prolijidad que no se despeina ni cuando el personaje se cae (3.8); la planificación visible, cuando cada siembra vuelve simétrica y a horario, como tachando una lista (una siembra puede volver torcida, tarde o en otra boca; con las mismas palabras, una vez como mucho, y solo si es un fragmento de Javier o un documento), y el andamio a la vista (3.7); la recapitulación para el lector (3.7); la misma fórmula borgeana en cada capítulo (2.1, 2.4, 2.5); el detalle sin jerarquía (3.2); la sintaxis pareja (2.7); todos los personajes percibiendo igual (3.1).
 
 ### 6.3 Frases y palabras vetadas
 Se buscan y se reemplazan siempre:
@@ -432,11 +436,9 @@ Lo que se cuenta antes de cerrar un capítulo. Los mínimos de la voz están en 
 
 | qué | máximo por capítulo |
 |---|---|
-| comparación de molde (*como quien…*, *como se* + verbo, *con la cara de quien…*) | 1, y ningún símil cierra un párrafo |
-| símiles (*como si*, *como un*, *como una*) | `libro.py metricas`: muy por encima del promedio del libro, se revisa |
+| comparación de molde (*como quien…*, *como se* + verbo, *con la cara de quien…*, y *como* + verbo conjugado que remite el acto a una costumbre o a otra escena: *como le habían enseñado*, *como los vaciaba a bordo*) | 1, y ningún símil cierra un párrafo |
+| símiles (*como si*, *como un*, *como una*) | `libro.py metricas`: muy por encima del promedio del libro, se revisa; los de diccionario se cambian siempre y los que quedan salen del oficio del punto de vista (3.1, 3.2) |
 | marcas de cautela | 2.4 (erudita 1 a 3; de todos los días 4; total 8) |
-| adjetivo moral o institucional pegado a un objeto | 3 (2.1) |
-| enumeración heterogénea fuera de las visiones y de la página de testigo | 1 (2.2) |
 | cada palabra de 1.2 | 1 (y 8 en el libro) |
 | fragmentos sin verbo para efecto | 1 |
 | párrafos de una sola línea para dramatismo | 1 por escena, el que marca el giro; los demás se pegan al vecino |
@@ -447,7 +449,7 @@ Lo que se cuenta antes de cerrar un capítulo. Los mínimos de la voz están en 
 | negación de un acto como remate | 1 (3.9) |
 | colas en *sin* (*sin mirar*, *sin frenar*) al final de oración | 3, y solo donde lo que no pasa es el dato |
 | cada manía o rasgo de la ficha | 1 o 2, contados juntos (3.5) |
-| ventanas del narrador, adjetivos inesperados, enumeraciones | 2.12 |
+| ventanas del narrador (cada molde, una vez: 2.9), adjetivos inesperados (el moral pegado a un objeto, 3), enumeración heterogénea fuera de las visiones y de la página de testigo (1) | 2.12 |
 
 | qué | máximo por Parte |
 |---|---|
@@ -475,8 +477,5 @@ Antes de dar por terminado un capítulo, el editor y el lector crítico se pregu
 Estas cosas ya no son prohibiciones; se gastan rápido y se usan donde hacen trabajo:
 - La simetría de dos miembros y la antítesis (*se oía y no se veía*): una por capítulo, en una ventana o en un momento quieto, nunca como cierre.
 - Sonreír, reírse, asentir o encogerse de hombros entre parlamentos, cuando hacen algo en la escena.
-- El párrafo de una sola línea y el fragmento sin verbo (6.4).
-- La hora al arranque de una escena: no en todas.
-- El símil: los mejores son los que salen del oficio del punto de vista (3.1); los de diccionario se cambian.
-- El personaje que se pregunta cosas en indirecto libre.
-- La pista que vuelve: una vez dicha con las mismas palabras (un fragmento de Javier, un documento); las demás, con otras palabras o torcida (6.2, planificación visible).
+
+El párrafo de una sola línea, el fragmento sin verbo y el símil tienen su cuenta en 6.4; la hora al arranque de una escena, en 6.5, punto 2; la pregunta en indirecto libre, en 6.2; la pista que vuelve, en 6.2, planificación visible.
