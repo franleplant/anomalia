@@ -34,7 +34,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | recibo de San Antonio Este | «San Antonio Este, 7 de julio de 1945.» / «Recibí del suboficial navegante del submarino alemán, cuyo número no consta, un (1) cuaderno de navegación en idioma alemán, para su destrucción.» | | — | texto que se repite idéntico; se transcribe una sola vez (cap-02); firmado el 6, fechado el 7 |
 | Mro. Javier Freire | «Mro. Javier Freire» | aclaración de la firma del testigo, con letra de Zubiría | cap-02 | texto que se repite idéntico |
 | Lesen. Jemand soll lesen. | «Lesen. Jemand soll lesen.» | lo que Dalldorf le dice a Javier | cap-00 | sin traducción en página; en cap-00 partida por la acotación y en cursiva: «—*Lesen* —le dijo, bajo—. *Jemand soll lesen*.» |
-| Nicht ansehen | «Nicht ansehen» | | — | en el prólogo queda el acto, no las palabras (rediseño, punto 1) |
+| Nicht ansehen | «Nicht ansehen» | lo que dijo Javier con la mano sobre la astilla | cap-04 | en el prólogo queda el acto, no las palabras (rediseño, punto 1); en página, en cursiva: «*Nicht ansehen*»; en cap-07 Lucía lo traduce como puede: «*Ansehen* es mirar algo. Mirarlo bien, considerarlo.» y «No mirarla. Más o menos.»; nadie lo entiende antes de cap-26 |
 | Mann / Kiste | «Mann», «Kiste» | palabras que Javier pesca de la frase de Vogel | cap-00 |  |
 | Hilfe | *Hilfe* | lo que Brandt le pide a Tomás en la cámara (1952) | cap-00 | criterio de cursiva del alemán: hoja de estilo |
 | Es schreibt mit | «Es schreibt mit» | | — | |
@@ -89,7 +89,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | S.I.N. C.C. A. Zubiría | «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO» | sello lacrado de H-41 | cap-01 | texto que se repite idéntico; siglas con puntos por ser texto de época |
 | disposición final | disposición final | | cap-01 | |
 | S-114 | S-114 | roca clara de grano fino, de once milímetros por siete, con una mancha gris oscura cerca de un borde (la inclusión) y un grano opaco de unos diez micrones | cap-01 | con guion |
-| TOF-SIMS | TOF-SIMS | espectrómetro del grupo | cap-01 | con guion |
+| TOF-SIMS | TOF-SIMS | espectrómetro del grupo | cap-01 | con guion; en cap-07, desde Pedro, «La sala» y «el equipo»: Pedro no dice TOF-SIMS, bombas de apoyo ni platina (`decisiones.md`, N-10 de cap-07) |
 | Lo que no se mide dos veces no existe | «Lo que no se mide dos veces no existe» | la frase de Kreimer | cap-01 | en cap-01, en boca de Kreimer y atribuida a ella: «Lo que no se mide dos veces no existe, ¿no es lo que decís vos?» |
 | frotis | frotis | | cap-01 | |
 | precámara | precámara | | cap-01 | sin guion |
@@ -97,10 +97,10 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | bolas de fraile | bolas de fraile | facturas | cap-01 | minúscula |
 | legajo | el legajo | | — | |
 | la figura 3 | la figura 3 | figura del borrador de Lucía que se filtra | — | «figura» en minúscula y cifra |
-| la faja | la faja | precinto de papel engomado | cap-05 | minúscula; la de S-114: «faja N.º 0031», firmada por el de la gerencia cruzando el borde |
+| la faja | la faja | precinto de papel engomado | cap-05 | minúscula; la de S-114: «faja N.º 0031», firmada por el de la gerencia cruzando el borde; en cap-07, dicha en voz alta: «Faja número cero cero treinta y uno. 30 de abril de 2026.» (texto que se repite idéntico) |
 | la compartida | la compartida; la computadora compartida | la de la sala del TOF-SIMS | cap-01 | |
 | planilla de reservas | la planilla de reservas | de la sala del TOF-SIMS | cap-01 | |
-| desecador | el desecador | el de la sala del TOF-SIMS | cap-03 | «la sílica del fondo estaba azul» |
+| desecador | el desecador | el de la sala del TOF-SIMS | cap-03 | «la sílica del fondo estaba azul»; en cap-07, desde Pedro, «un frasco de vidrio grueso con tapa, del tamaño de una olla»: «frasco» es de Pedro; los capítulos de Lucía dicen desecador (A-4 de `cap-07-v7-continuidad.md`) |
 | el cronómetro | el cronómetro (de su padre) | de Raúl, de Lucía | cap-01 | «el cronómetro de bolsillo de su padre, el de tapa de acero con una abolladura vieja en el borde»; lo lleva en el bolsillo del pantalón |
 | Pedro Freire | Pedro (Freire) | hijo de Javier, capitán de navío retirado de la Armada | cap-02 | |
 | capitán de navío (R) | «capitán de navío (R)» | | — | |
@@ -223,7 +223,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la AM de Bariloche | una AM de Bariloche | la radio de Tomás | cap-06 | el locutor de la noche: «son las veintidós horas» |
 | el reloj de Anselmo | el reloj de su padre, el de bolsillo |  | cap-00 | el único reloj de la casa que Tomás no pone en hora hasta cap-21; en cap-00, «el reloj de bolsillo de Anselmo, el de tapa de níquel, con un tiento por cadena». En cap-06, «el reloj de su padre, el de la tapa de níquel, con su tiento por cadena»; Anselmo tiene además el reloj de pared: decir siempre «el de bolsillo». |
 | P. D. | P. D. | posdata de la carta de Tomás | cap-06 | con espacio entre las letras. En cap-06, «P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.», texto que se repite idéntico. |
-| Garmendia | Garmendia; «el Tito Garmendia» | compañero de promoción de Pedro, en Punta Alta | — | pendiente del modo riesgos |
+| Garmendia | Garmendia; «el Tito Garmendia»; «el Tito» | compañero de promoción de Pedro, en Punta Alta | cap-04 | pendiente del modo riesgos; en cap-07, «¿Y el Tito?» en boca de Olaciregui; los datos de la mentira (el andador, la kinesióloga de Punta Alta) en `escaleta/estado-hilos/cap-07.md`, A-11 |
 | Humberto Primo | «Humberto Primo al cuatrocientos» | | — | pendiente del modo riesgos |
 | Punta Alta | Punta Alta | | — | |
 | Bahía Blanca | Bahía Blanca | | cap-02 | |
@@ -231,14 +231,14 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el Alto Valle | el Alto Valle | | — | mayúsculas |
 | El Chocón | El Chocón | | — | |
 | RN 237 | RN 237 | la ruta de Neuquén a Bariloche | — | |
-| Piedra del Águila | Piedra del Águila | | — | |
+| Piedra del Águila | Piedra del Águila | localidad de Neuquén sobre la ruta a Bariloche; su estación de servicio | cap-07 | |
 | la ruta 40 | la ruta 40 | | — | |
-| la libreta | la libreta (de tapas negras) | de Pedro | — | |
-| el sedán blanco | el sedán (blanco) | el auto de la Custodia que sigue a Pedro | — | |
+| la libreta | la libreta (de tapas negras) | de Pedro | cap-07 | va en el bolsillo del pantalón; las dos patentes iguales |
+| el sedán blanco | el sedán (blanco) | el auto de la Custodia que sigue a Pedro | cap-07 | cuatro puertas, «una antena de látigo, anacrónica, atornillada sobre el baúl», el vidrio de atrás oscurecido; se distingue de la pick-up gris plomo de Hollis por color y tipo, no por estacionar de culata (A-14 de cap-07) |
 | la regla | la regla (de veinte centímetros) | de Pedro | cap-02 | en cap-02 la regla es de Malena: «una regla de plástico transparente» |
 | el cardiólogo | el cardiólogo | médico de Pedro en Mar del Plata | cap-02 | sin nombre |
 | la calle Mitre | la Mitre; la calle Mitre | Bariloche | — | |
-| Hotel Ñirihuau | el Hotel Ñirihuau | hotel inventado de Bariloche (`biblia/lugares.md`) | — | con eñe y tilde en la u; pendiente del modo riesgos |
+| Hotel Ñirihuau | el Hotel Ñirihuau | hotel inventado de Bariloche (`biblia/lugares.md`) | — (en cap-07 sin nombre: «el hotel», el nombre de «un río de la estepa que corría antes de Dina Huapi», con «una tilde devota en la u») | con eñe y tilde en la u; pendiente del modo riesgos; «lobi» (no *lobby*), como en la página |
 | Goya | Goya | pueblo de Corrientes de donde es Montiel | cap-00 | |
 | el cabo | el cabo | cabo del puesto, a caballo, en la caleta | cap-00 | sin nombre |
 | Mogotes | el faro de Mogotes | faro de Mar del Plata | cap-00 | |
@@ -295,3 +295,9 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Gotinga | Gotinga | | cap-05 | en castellano (no *Göttingen*); también Hannover, Berlín, Stettin |
 | *Annalen der Physik* | las *Annalen der Physik* | en la biblioteca de Kreimer, «encuadernadas […] hasta 1933» | cap-05 | en cursiva, femenino plural |
 | «15.20 Gastón» | «15.20 Gastón» | lo que Lucía anota en el margen del cuaderno | cap-05 | texto que se repite idéntico; hora con punto |
+| el cabo primero | el cabo primero (de Gendarmería) | el gendarme de la barrera del Centro el jueves 7 | cap-07 | sin nombre; joven, colorado de frío; no es el de la ronda de cap-08 (un cabo joven: `decisiones.md`, A-3 de cap-07); dónde lleva el grado, NO VERIFICADO: la página dice «en el uniforme» |
+| la planilla de la barrera | la planilla (de Gendarmería) | registro de visitas en la garita del Centro | cap-07 | texto que se repite idéntico: «07/05/26. Ingreso: 19.32. Apellido y nombre: FREIRE, Pedro. Motivo: visita. Anfitrión: ETCHART, L. Obs.: a pie (vehículo en banquina, no ingresa). Egreso:»; horas con punto y dos cifras («09.15») |
+| la sesión del 7/5 | «07/05/2026 · 22.42 · letchart» | fila del registro de sesiones del TOF-SIMS que abre Lucía el jueves 7 | cap-07 | texto que se repite idéntico; fila abierta, sin fin ni archivo en página (formato de «registro de sesiones») |
+| Duquesa | Duquesa | la ovejera del comandante de Gendarmería en el curso de Pedro de los noventa | cap-07 | dato de Pedro, quizá inventado (P-018) |
+| «Para la marciana» | «Para la marciana» | la tarjeta de los bombones que le dejan a Lucía en el escritorio | cap-07 | texto que se repite idéntico |
+| *papers* | *papers* | | cap-07 | en cursiva, en boca de Lucía («el alemán de los *papers*») |

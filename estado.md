@@ -1,24 +1,24 @@
 # Estado
 
-Generado por `herramientas/libro.py estado` el 2026-11-05 00:15. No se edita a mano: sale de los archivos.
+Generado por `herramientas/libro.py estado` el 2026-11-05 01:26. No se edita a mano: sale de los archivos.
 
 - **Última fase terminada:** piloto
 - **Fases terminadas:** investigacion, diseno, piloto
 - **Fase siguiente:** borrador-parte-1
-- **Capítulos cerrados:** 7 de 40 · **palabras:** 32118
-- **Último cerrado en orden de lectura:** cap-06 · **primer abierto:** cap-07
-- **Cerrados con pendientes:** cap-00, cap-01, cap-02, cap-03, cap-05, cap-06 (ver `informes/pendientes.md`)
+- **Capítulos cerrados:** 8 de 40 · **palabras:** 37404
+- **Último cerrado en orden de lectura:** cap-07 · **primer abierto:** cap-08
+- **Cerrados con pendientes:** cap-00, cap-01, cap-02, cap-03, cap-05, cap-06, cap-07 (ver `informes/pendientes.md`)
 - **Preguntas para Fran:** 1162 (ver `informes/preguntas-para-fran.md`)
 
 ## Últimas líneas de la bitácora
 
-- 2026-11-04 23:20 · cap-05: cerrado con v12 (5760 palabras)
-- 2026-11-04 23:30 · cap-05: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
-- 2026-11-04 23:30 · cap-05: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
-- 2026-11-04 23:30 · cap-05: pasos de cierre hechos (Borrador)
-- 2026-11-04 23:51 · cap-06: cerrado con v6 (2881 palabras)
 - 2026-11-05 00:09 · cap-06: cerrado con v10 (2872 palabras)
 - 2026-11-05 00:15 · cap-06: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
 - 2026-11-05 00:15 · cap-06: pasos de cierre hechos (Borrador)
+- 2026-11-05 00:48 · cap-07: cerrado con v6 (5326 palabras)
+- 2026-11-05 01:13 · cap-07: cerrado con v12 (5286 palabras)
+- 2026-11-05 01:26 · cap-07: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
+- 2026-11-05 01:26 · cap-07: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
+- 2026-11-05 01:26 · cap-07: pasos de cierre hechos (Borrador)
 
 Cómo lanzar y reanudar una fase: ver `CLAUDE.md`. El detalle de cada paso: `workflow.md`.

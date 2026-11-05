@@ -101,7 +101,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 |---|---|---|
 | 02 | La casa del Puerto: pelean la venta, se ríen, vacían; ella lee "Zubiría" en el recibo, el nombre de su nota; quiere fotografiarlo; él se lo saca de las manos; «Pedro.»; la llamada: «De prensa del Centro.» | distancia con herida |
 | 04 | Él le escribe y ella no contesta. | — |
-| 07 | «¿Dónde estás?» «Bahía Blanca.» | él le miente |
+| 07 | «dónde estás» (en minúscula y sin signos, como escribe ella) «Bahía Blanca.» | él le miente |
 | 11 | Los memos del FBI con la regla; «¿Ahora sí?» «No.» (el recibo); «Una fuente.»; antes de irse, "pa". | tregua |
 | 12 | (POV Lucía.) En Necochea desarma a Iriarte con números de expediente; padre e hija se ríen de lo mismo sin mirarse. | tregua |
 | 16 | Él le pide que busque quién visitaba a un viejo del Brazo; "¿Y vos cómo sabés qué día venía?" "¿Qué hacías vos en el 96?"; él contesta con demasiados datos y ella se lo nombra («Cuando mentís me das la temperatura.»); él no contesta. | ella sospecha de nuevo |
