@@ -30,11 +30,11 @@ Palabras que se vuelven tic en cuanto se repiten. Cada una, con sus conjugacione
 - Sustantivos: *zaguán*, *umbral*, *alféizar*, *aljibe*, *herrumbre*, *crepúsculo*, *menester*, *pesquisa*, *ardid*, *desvelo*, *pormenor*, *escarmiento*, *ultraje*.
 - Adjetivos: *vasto*, *ínfimo*, *pródigo*, *exiguo*, *aciago*, *baldío*, *indescifrable*, *minucioso*, *infame*, *pertinaz*, *lóbrego*, *insomne*, *venerable*.
 
-Ninguna frase de ejemplo de esta guía, de `lecciones.md`, de `voz-ancla.md`, de `referencias-humanas.md` ni de las líneas de voz de `personajes.md` se copia, ni en su molde.
+Ninguna frase de ejemplo de esta guía, de `lecciones.md`, de `voz-ancla.md`, de `referencias-humanas.md` ni de las líneas de voz de `personajes.md` se copia, ni en su molde. Cuando el libro llega a la escena de un ejemplo (la escalera de la voz ancla, una casa a oscuras), cambian el sujeto, el orden y los actos: queda lo que fija el sistema, y en lugar de los gestos del ancla o del género entra el oficio del punto de vista (para Pedro, las salidas y quién tiene a la espalda).
 
 ### 1.3 Diálogo
 - Los argentinos vosean siempre y bien (*vos sabés*, *mirá*, *¿viste?*); *ustedes* y nunca *vosotros*; sin leísmo. Quien tutea, tutea siempre. El padre de Pedro y Tomás tratan de usted. Los alemanes hablan un español traducido y formal, sin acento escrito.
-- Cada personaje se reconoce sin acotación: por el léxico de su oficio, por la velocidad, por cuánto habla y por lo que no oye (`biblia/personajes.md`).
+- Cada personaje se reconoce sin acotación: por el léxico de su oficio, por la velocidad, por cuánto habla y por lo que no oye (`biblia/personajes.md`). La réplica-firma de un personaje (en `personajes.md` o en un capítulo cerrado) no la dice otro: si la frase ya es de alguien, la réplica termina antes.
 - **Subtexto.** En las escenas cargadas los personajes hablan de otra cosa. La herida, la mentira y la necesidad de la ficha se ven en lo que evitan y en lo que hacen con las manos, nunca en la narración.
 - **Resistencia.** En cada conversación importante alguien no quiere decir, no quiere creer o quiere otra cosa. Nadie acepta lo extraordinario a la primera; *tenés razón*, *de acuerdo* y *entiendo* son raros. El diálogo sube y baja: alguien interrumpe, se equivoca, habla de más.
 - **Atribución.** La réplica sin acotación es del último que habló o del último nombrado; si hay duda, va el nombre. *Dijo* y *preguntó* por defecto, y muchas veces nada. La acotación es corta y de acto.
@@ -62,6 +62,7 @@ Los protagonistas hacen más de lo que reciben: buscan, preguntan, mienten, sigu
 
 ### 2.3 La descripción se gana su lugar
 - **Un detalle por momento**, elegido entre cien porque sirve a lo que pasa: la tabla floja que suena. Fuera los inventarios: bolsillos, objetos de una sala, cifras de ambiente (la temperatura, cuántos escalones) que la trama no usa.
+- **El personaje que entra** llega con nombre, lazo y oficio en una línea, antes de que la escena dependa de él y nunca en plena acción, y con un solo rasgo: el que el punto de vista usa. Nada de inventario de aspecto ni de ficha (edad, cargo, ropa) que la escena no usa.
 - **El lugar entra en la acción**, de a pedazos, por lo que el personaje necesita ver para hacer lo que hace. Nunca dos párrafos seguidos de lugar.
 - El detalle es de este libro y de este personaje, no de cualquier novela (la lluvia de fondo, la ruta como túnel).
 - Uno o dos sentidos por vez; luz, clima y sonido según el dossier, en media línea.
@@ -78,7 +79,7 @@ Los tramos donde el personaje mira, recuerda o piensa sin actuar son la excepci�
 - El antagonista entra cordial y se lo descubre por lo que hace.
 
 ### 2.7 Exposición
-El dossier es para no equivocarse, no para usarlo. Entran los datos NECESARIOS de la ficha y uno de TEXTURA por capítulo. Ningún párrafo de exposición pasa de unas 100 palabras sin una acción o una reacción que lo corte. La información llega con una persona y un acto, no con un aparato prendido.
+El dossier es para no equivocarse, no para usarlo. Entran los datos NECESARIOS de la ficha y uno de TEXTURA por capítulo. Ningún párrafo de exposición pasa de unas 100 palabras sin una acción o una reacción que lo corte. La información llega con una persona y un acto, no con un aparato prendido, y cada noticia por un solo canal.
 
 ### 2.8 Extensión
 - **Capítulo**: de 2.500 a 5.000 palabras; promedio buscado, unas 3.800. La extensión de la ficha es un techo, no una meta: mejor corto y que avance.
@@ -105,7 +106,7 @@ El libro es una conspiración. Cada Parte se lee como un policial: una pregunta,
 Cuando el libro toca su idea (el objeto que graba y no olvida, el tiempo que cobra, el testigo que juzga), la piensa hasta su última consecuencia en pocas líneas, con el vocabulario del punto de vista, y sigue. Lo metafísico se trata como un trámite: el tono de quien cataloga o cobra, no de quien se maravilla. La página entera sobre esa idea (la página de testigo) va una vez por Parte como mucho, si la ficha la pide, en unas 300 palabras y sin moraleja.
 
 ### 3.4 Falsa erudición y documentos
-- Un documento dentro del capítulo (un parte, un registro, un correo) entra cuando mueve la historia: trae una fecha, una pista o una contradicción. Es corto (de 30 a 200 palabras), con el formato de `hoja-de-estilo.md`, la pedantería de su género y la reacción de quien lo lee. No hay cuota: el que solo decora se corta.
+- Un documento dentro del capítulo (un parte, un registro, un correo) entra cuando mueve la historia: trae una fecha, una pista o una contradicción. Es corto (de 30 a 200 palabras), con el formato de `hoja-de-estilo.md`, la pedantería de su género y la reacción de quien lo lee. No hay cuota: el que solo decora se corta. Se lee una vez, y la narración no lo adelanta: antes de transcribirlo va solo lo que el papel no dice, y la cifra o la hora se leen por primera vez en el papel.
 - El apócrifo en boca de un personaje (el físico muerto, el caso de 1702) sirve a la trama o abre una idea del objeto, y termina antes de su moraleja. Nadie le explica el recurso al lector.
 - **Límite duro.** El narrador afirma solo lo que el dossier marca HECHO o lo que es INVENCIÓN NUESTRA dentro de la ficción. La LEYENDA se atribuye (*según el FBI*, *dicen en Bariloche*). Lo NO VERIFICADO no lo fija nadie: el personaje ve lo que tiene delante. Nunca se le atribuye a una persona, un archivo o una obra real un texto que no escribió.
 
@@ -166,6 +167,7 @@ Cada capítulo hace al menos una promesa o paga una, y deja al lector sabiendo a
 
 ### 5.2 Punto de vista y percepción
 - Tercera persona limitada, en pasado. Un punto de vista por escena; al cambiar, `* * *`. El narrador no sabe más que el personaje dentro de la escena (salvo la ventana de 3.6): lo que el otro siente o lo que no se ve desde ahí no se afirma.
+- La narración nombra las cosas y la gente con las palabras del punto de vista. Lo que no sabe nombrar lo describe por lo que ve, sin cambiar el hecho; el término de otro oficio no entra en su cabeza aunque el glosario lo fije (queda para quien lo diría), y a quien no oyó nombrar lo llama por lo que ve. Si nombra una institución, lo hace con la forma del glosario.
 - Cada punto de vista percibe distinto: qué mira primero, con qué compara, cómo mide el tiempo. La manera se muestra en el acto y nadie la nombra.
   - **Lucía** (física): ve primero lo que no cuadra y lo nombra con unidades. Es la única que percibe con cifras, dentro del tope de 3.1. Sus escenas no abren con la temperatura, y el cronómetro de su padre sale en dos escenas por Parte como mucho. Esquiva la emoción con un dato técnico. Tiene humor e ironía propios.
   - **Pedro** (marino, ex oficial de inteligencia, sesenta y pico, sano y activo): lee el espacio como una carta náutica y un puesto de guardia (rumbos, salidas, quién está a espaldas de quién), lee los documentos por lo que no consta y mide el tiempo en guardias. Actúa con el cuerpo: sube, persigue, pelea. Puede tener achaques (una rodilla, la espalda), y el dolor llega después; no lo paraliza. Sin cifras, salvo los rumbos. Esquiva con el mando: da una orden, se ocupa de lo que hay que hacer. Cuando miente, da datos de más.
@@ -194,6 +196,7 @@ En la narración la emoción se muestra: un acto desplazado, la percepción que 
 - La primera línea del capítulo ya tiene el conflicto (una acción, una réplica, un documento); el lugar y la hora llegan adentro. Las aperturas no son siempre del mismo tipo.
 - El cierre es de uno de estos tipos: en mitad de una acción, una línea de diálogo, una decisión, un peligro, un dato nuevo, una pregunta precisa, un documento, una imagen (nunca la postal del paisaje) o una consecuencia que deja respirar. Dos capítulos seguidos no cierran con el mismo tipo. Ninguno abre ni cierra con una luz que se mueve en la oscuridad. El cierre callado sobre un objeto (guardarlo, tenerlo en la mano, dejarlo en la mesa, mirarlo) o en anotar una cifra va una vez por Parte. De dos capítulos seguidos, uno como mucho termina callado o en un no decir, y al menos dos por Parte cierran con una línea de diálogo que abre algo o con una acción a medias. Cuando hay gancho, es la última línea.
 - Los finales de escena de un capítulo no rematan todos igual. La negación como remate (*Lucía no lo dijo.*) y el no decir como cierre de escena (la pregunta que alguien tiene y no hace, la que el otro no contesta), uno entre los dos por capítulo.
+- Cuando el punto de vista se queda solo al final de una escena, sigue con su próximo acto; si hace falta, antes va una oración con lo único nuevo que notó. Nada del repaso de lo que el lector acaba de ver o leyó en capítulos anteriores, ni la oración redonda que lo interpreta, ni el objeto cargado que no saca. Si no hay acto suyo, el del otro.
 
 ---
 
@@ -215,16 +218,17 @@ La de 4.3. Se corrige siempre.
 
 ### 6.2 Construcciones
 En la narración se corrigen; en el diálogo se toleran de vez en cuando, porque la gente habla así.
-- **Contraste negado y frase armada para el oído** (*No era X, era Y*; *No X. Y.*; la hendida que retiene el dato, *Lo que salió fue iridio*): se dice el hecho de una vez. La litote (*no ignoraba*) no es contraste negado.
+- **Contraste negado y frase armada para el oído** (*No era X, era Y*; *No X. Y.*; la hendida que retiene el dato, *Lo que salió fue iridio*): se dice el hecho de una vez. La litote (*no ignoraba*) no es contraste negado. La relativa que define por lo que no es (*una hora que no era la de nadie*), una por capítulo, donde la diferencia es el dato.
 - **Tríadas reflejas y negación en serie** (*No pidió pan. No lo sacó. No contestó.*): lo que no pasa se dice una vez, si es el dato.
-- **Cierres sentenciosos.** Terminar en el hecho: fuera la moraleja, el aforismo sobre el personaje, el paraprosdokian y la oración que interpreta lo que la escena ya mostró o nombra la emoción. Prueba: tapar la última oración; si se entiende igual, se va.
-- **La relativa que define por lo que no es** (*una hora que no era la de nadie*): una por capítulo, donde la diferencia es el dato.
-- **El acto con su explicación** (*para tener algo que hacer con las manos*, *se oyó contestar*): el acto entra solo.
-- **Gestos de manual** (*ladeó la cabeza*, *apretó la mandíbula*, *tragó saliva*, *arqueó una ceja*, *entrecerró los ojos*, *soltó el aire*, *una pequeña sonrisa*): uno por capítulo. Entre dos réplicas, un acto con lo que el personaje tiene en las manos, o nada.
+- **Cierres sentenciosos.** Terminar en el hecho: fuera la moraleja, el aforismo sobre el personaje, el paraprosdokian y la oración que interpreta lo que la escena ya mostró o nombra la emoción. La frase que remata termina el párrafo: si una réplica seca o un refrán ya dijo la cosa, la oración que la explica, la razona o la vuelve moraleja se corta. Prueba: tapar la última oración; si se entiende igual, se va.
+- **El acto con su explicación** (*para tener algo que hacer con las manos*) o con la fórmula que lo vuelve involuntario (*se oyó contestar*, *habló sin pensarlo*, *se dio cuenta*): el acto entra solo. Al lado puede ir la costumbre que rompe.
+- **Gestos de manual** (*ladeó la cabeza*, *apretó la mandíbula*, *tragó saliva*, *arqueó una ceja*, *entrecerró los ojos*, *soltó el aire*, *una pequeña sonrisa*): uno por capítulo. Entre dos réplicas, un acto con lo que el personaje tiene en las manos, o nada. Reírse, sonreír, levantar la vista o decir que sí con la cabeza, una o dos veces por capítulo y con dueño; la risa negada (*Nadie se rio.*) no remata una réplica.
 - **Comparación de molde** (*como quien…*, *con la cara de quien…*, *como le habían enseñado*): una por capítulo. El símil de diccionario (*liso como un vidrio*), nunca; el que queda sale del oficio de quien mira, y ningún símil cierra un párrafo.
 - **Preguntas retóricas del narrador.** El personaje puede preguntarse cosas en indirecto libre.
 
 ### 6.3 Frases y palabras vetadas
+Cada una con sus vecinas (*una combinación de*, *dejó escapar el aire*): cambiar la palabra no cambia el tic.
+
 - *un tapiz de*, *una danza de*, *una sinfonía de*, *un testimonio de*, *un recordatorio de*
 - *el aire estaba cargado de*, *el silencio era ensordecedor*, *como si el tiempo se hubiera detenido*
 - *soltó un aire que no sabía que estaba conteniendo*, *no pudo evitar*, *sin poder evitarlo*
@@ -233,7 +237,6 @@ En la narración se corrigen; en el diálogo se toleran de vez en cuando, porque
 - *crucial*, *intrincado*, *fascinante*, *vibrante*, *resonar* y *eco* figurados, *susurrar* para cosas que no susurran
 - *navegar* figurado, *desentrañar*, *profundizar en*, *sumergirse en*
 - La luz contra la sombra como metáfora del bien y el mal.
-- Sus vecinas también: *una combinación de*, *dejó escapar el aire*. Cambiar la palabra no cambia el tic.
 
 ### 6.4 Cuentas
 Solo máximos. Ninguna fila es una meta.
@@ -241,21 +244,16 @@ Solo máximos. Ninguna fila es una meta.
 | qué | máximo por capítulo |
 |---|---|
 | adjetivo raro o inesperado | 1 por página (unas 300 palabras) |
-| adjetivo que personifica un objeto | 1 |
-| lista heterogénea de tres cosas o más | 1 |
-| aparte irónico sobre una institución (solo Lucía o un documento) | 1 |
 | ventana del narrador | 2 |
 | cautela erudita (*acaso*, *quizá*, *es verosímil*, *no sin*, la conjetura atribuida) | 3; *acaso* y *no es imposible que*, una vez cada dos capítulos |
 | cautela de todos los días (*tal vez*, *parecía*, *casi*, *de algún modo*) | 4 |
 | oración de más de 40 palabras | 3, fuera de la acción |
 | tramo de mirar o pensar sin actuar | los que pida la ficha, de unas 150 palabras cada uno |
 | cada palabra de 1.2 | 1 (y 8 en el libro) |
-| comparación de molde; gesto de manual; eco; relativa en *que no era* | 1 cada uno |
+| adjetivo que personifica un objeto; lista heterogénea de tres cosas o más; aparte irónico sobre una institución (solo Lucía o un documento); comparación de molde; gesto de manual; eco; relativa en *que no era*; fragmento sin verbo para efecto; cada muletilla de calma | 1 cada uno |
 | negación de remate o no decir como cierre de escena | 1 entre los dos |
 | cifra exacta en el presente fuera de la cifra del capítulo; la misma cifra | 1 por escena; 2 |
-| fragmento sin verbo para efecto | 1 |
 | párrafo de una sola línea | 1 por escena |
-| cada muletilla de calma | 1 |
 | colas en *sin* al final de la oración (*sin mirar*) | 3 |
 
 | qué | máximo por Parte |
