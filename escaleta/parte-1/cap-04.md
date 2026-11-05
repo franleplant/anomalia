@@ -94,7 +94,7 @@ Ninguna.
 - **P-158** «¿Está en condiciones?» «Sí.»: la mentira al escribano.
 - **P-159** (progreso) El cilindro cambiado y las tres llaves.
 - **P-160** (nueva, 2026-11-05) Basualdo, el archivero viejo del café del puerto: «Esos son de Informaciones.» «Usted no me preguntó nada.» Pago: cap-18 (Pedro vuelve a buscarlo para la llave del pabellón; Basualdo ya sabe para qué).
-- **P-161** (nueva, 2026-11-05) Pedro sigue a Lucía desde la barrera hasta su casa. Pago: cap-07 (el sedán que lo sigue a él; Lucía se lo cobra con una línea: «Usted también me siguió.»).
+- **P-161** (nueva, 2026-11-05) Pedro sigue a Lucía desde la barrera hasta su casa. Pago: cap-07 (el sedán que lo sigue a él; Lucía se lo cobra con una línea: «Usted también me siguió a mí.»).
 - **P-002** (progreso) Alguien está mirando: la patente del sedán en Piedra del Águila.
 
 ## Promesas que paga

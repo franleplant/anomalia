@@ -115,7 +115,7 @@ No es una de las seis del plan; es el peligro físico de la Parte y manda el anc
 - **P-144** Malena quiso fotografiar el recibo y su padre se lo sacó de las manos.
 - **P-152** Ochenta años en paz, y justo la semana de la venta.
 - **P-153** Malena le contó al padrino que su padre vaciaba la casa.
-- **P-159** (nueva, 2026-11-05) La cerradura sana: el hombre de la escalera tenía llave. Progreso: cap-04 (Pedro cambia el cilindro y cuenta las llaves: la suya, la de Malena y la de su padre, que la administración de Los Tilos guarda con los papeles de los residentes). Pago: cap-18 (Rosa: el «señor muy amable» que pagó la cuota de mayo es el mismo que en abril pidió las llaves de don Javier para traerle el abrigo de la casa).
+- **P-159** (nueva, 2026-11-05) La cerradura sana: el hombre de la escalera tenía llave. Progreso: cap-04 (Pedro cambia el cilindro y cuenta las llaves: la suya, la de Malena y la de su padre, que la administración de Los Tilos guarda con los papeles de los residentes). Pago: cap-18 (la administradora: el «señor muy amable» que pagó la cuota de mayo es el mismo que en abril pidió las llaves de don Javier para traerle el abrigo de la casa).
 
 ## Promesas que paga
 - **P-003** (de cap-00): el papel que Javier firmó sin leer.
