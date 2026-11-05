@@ -62,7 +62,7 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única de
 ## Emoción
 - **Escena 1:** humillación pública, y un acto: la mentira. Lo carga cap-07 (la faja cortada).
 - **Escena 2:** la culpa en la cara de un amigo; por omisión (ella no contesta). Lo carga cap-05 («Sos igual que los que lo hundieron a tu viejo»). La nota del padre: ternura que no se nombra, por objeto cargado (el cronómetro).
-- **Escena 3:** miedo físico; después, la intimidad horrible de ver lo mismo que un enemigo. Lo carga cap-04 (la escalera de Pedro: el lector reconoce al hombre antes que ella).
+- **Escena 3:** miedo físico; después, la intimidad horrible de ver lo mismo que un enemigo. Lo carga cap-02 (la escalera de Pedro: el lector reconoce al hombre antes que ella).
 - **Escena 4:** la primera decisión que toma con alivio.
 - **Pérdida de control** (evaluación de la parte-1, mejora 1; la única de Lucía en la Parte): beat 9, desde que el hombre de guantes le agarra la muñeca hasta que los dedos se le abren adentro del bolsillo: el miedo del cuerpo (`personajes.md`), sin cronómetro ni cuenta. La prosa la acompaña con frases largas, desordenadas y sin ironía, sin dato técnico de escape ni cambio de tema; vuelve a la frase corta recién en la decisión de la escena, que no cambia.
 
@@ -93,7 +93,7 @@ Ninguna de las seis del plan. La escena 3 con la geografía clara: el auto de Lu
 - **P-139** (de cap-01): el lote no se entrega a la Armada; va a depósito judicial.
 - **P-143** (de cap-07): la faja trae la denuncia.
 - **P-135** (de cap-01): el conteo del perito.
-- **P-141** (de cap-04), progreso: el hombre de la escalera, reconocido por los guantes.
+- **P-141** (de cap-02), progreso: el hombre de la escalera, reconocido por los guantes.
 - **P-034** (de cap-03), progreso: la Anomalía con números.
 - **P-146** (de cap-03): la carpeta gris sale del cajón de la oficina con Lucía, fuera del acta (deriva de cap-03, A-11).
 
@@ -109,7 +109,7 @@ El lector aprende que la persecución tiene un juez detrás, que el hombre de la
 ## Recordatorios
 - **Las 03:12** (cap-03): en el acta, en boca del comisario.
 - **H-41** (cap-01): una ausencia en una lista.
-- **El hombre de la escalera** (cap-04): reconocido.
+- **El hombre de la escalera** (cap-02): reconocido.
 - **El cronómetro de Raúl:** el estuche y la nota (la manía hace algo en la escena).
 
 ## Exposición

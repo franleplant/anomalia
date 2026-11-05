@@ -1,6 +1,6 @@
 # cap-15 — Vos, pelá
 
-**Rediseño del 2026-11-04** (`informes/evaluacion-parte-1.md`; `decisiones.md`). Reemplaza la ficha anterior; el capítulo se escribe de cero. Conserva la secuencia (el ahumadero, Kreimer en el mirador y la llave, la carta de Tomás que Lucía no contesta, el clip de Iriarte, el correo de Nadia). Cambios: Gastón vuelve sabiendo que ella no lo defendió y sin saber que ella sabe quién fue; Kreimer y Lucía se ven por primera vez desde Dina Huapi (cap-05) y los dos callan lo mismo; la llave "por las plantas" es la de la casa que ella ya conoce por dentro.
+**Rediseño del 2026-11-04** (`informes/evaluacion-parte-1.md`; `decisiones.md`). Reemplaza la ficha anterior; el capítulo se escribe de cero. Conserva la secuencia (el ahumadero, Kreimer en el mirador y la llave, la carta de Tomás que Lucía no contesta, el clip de Iriarte, el correo de Nadia). Cambios: Gastón vuelve sabiendo que ella no lo defendió y sin saber que ella sabe quién fue; Kreimer y Lucía se ven a solas por primera vez desde Dina Huapi (cap-05, la noche del jueves 30) y los dos callan lo mismo; la llave "por las plantas" es la de la casa que ella ya conoce por dentro.
 
 ## Objetivo
 Escondida en el ahumadero de sus amigos, Lucía recibe todo lo que necesita y no usa nada: la cabaña de su maestro, la carta de un viejo que sabe dónde está lo que busca, un clip de televisión que apunta a otro lado. Lo que la mueve es un video: un chico que "cruzó el Umbral" con los síntomas exactos de su planilla. Hace la pregunta de una física.

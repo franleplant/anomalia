@@ -46,6 +46,7 @@ El sacrificio de Tomás y la elección de Lucía no son revelaciones: son hechos
 | Constituyentes confirma | cap-05 | se tapa con la filtración y con Kreimer | 2 | Lucía tiene razón y la van a destruir igual |
 | tres grados y medio sobre el aire | cap-05, gancho | dato de termómetro doméstico, en un porche | 3 | no es una piedra |
 | "Zubiría" en el recibo y en el sello de H-41 | cap-07 | Lucía lo dice en la cocina; Pedro no sabía lo del sello | 3 | los dos lotes son uno |
+| el asiento 88 del inventario de 1953: la piedra «tibia al tacto», que el escribiente atribuye a la estufa; en cap-07 el termómetro da la astilla tibia y lo que queda de S-114 a la temperatura de la sala; en cap-08 Lucía lo anota: en 1953 la piedra se llamaba H-9 y estaba tibia, y ahora no (2026-11-05, G-1 de P-145) | cap-01, cap-07, cap-08 | documento de falsa erudición que hace reír; dos números dichos en voz alta en medio del miedo | 1-2 | en 1953 la piedra tenía algo más; se paga en cap-22 (Raúl la partió en 1997 y la astilla le quedó en los dedos: H-9) |
 
 **Pistas falsas que se desarman acá:** PF-06 (contaminación).
 
@@ -117,8 +118,8 @@ Lo que cree el lector al empezar cap-19: el objeto proyecta recuerdos de quien l
 | la aguja de velero y el hilo encerado de Javier; Zubiría se mete el cuaderno en el capote | cap-00 | la aguja es un objeto de oficio entre otros; el cuaderno en el capote sostiene PF-03 (rediseño 2026-11-04: sin la coda de la estufa) | 1 | el cuaderno lo tiene Zubiría |
 | el recibo "para su destrucción", guardado ochenta años (transcripto por única vez) | cap-02 | Pedro lo lee como prueba de obediencia; Malena lo quiere fotografiar | 3 | Javier obedeció y guardó el papel por miedo |
 | "un manual", entre los papeles de servicio atados con piolín | cap-02 | sin ningún rasgo; Pedro no desata el atado | 1 | un recuerdo de servicio |
-| "Eso es mío": Javier aprieta la foto de Amparo; la caja, con el atado sin tocar, queda en su ropero de Los Tilos | cap-04 | todos miran la astilla tapada y oyen "Nicht ansehen" | 1 | un viejo y la foto de su mujer |
-| "El chico guardó la astilla" (la pregunta de Zubiría a Montiel al alba de 1945, dicha sin el signo; el prólogo no la deja oír) | cap-04; su dueño, en cap-13 (Lucía la oye en la caleta) | se lee como que habla de la astilla | 2 | Zubiría le hizo creer a Javier que la guardó él |
+| "Eso es mío": Javier aprieta la foto de Amparo; la caja, con el atado sin tocar, queda en su ropero de Los Tilos | cap-02 (el *deck*, domingo 19) | todos miran la astilla tapada y oyen "Nicht ansehen" | 1 | un viejo y la foto de su mujer |
+| "El chico guardó la astilla" (la pregunta de Zubiría a Montiel al alba de 1945, dicha sin el signo; el prólogo no la deja oír) | cap-04 (29/4, 22.35, leída por Rosa el jueves 30); su dueño, en cap-13 (Lucía la oye en la caleta) | se lee como que habla de la astilla | 2 | Zubiría le hizo creer a Javier que la guardó él |
 | la ficha "J. Freire. Testigo. Confiable.", con la línea de la revisión de 1970 debajo («Caja personal: recibo; pañuelo con piedra negra. Se deja.») | cap-18 | Pedro la lee como una humillación a su padre; la línea de 1970 no nombra el manual | 2 | la Custodia lo tenía controlado y le dejó la astilla a propósito |
 | "Lesen. Jemand soll lesen." (lo que Dalldorf le dijo a Javier en la playa; la primera entrada es del miércoles 1/7, 15.10, cuando le dan el cancionero del taller; no 16:20, que es la hora de P-095) | cap-24, apertura | Rosa la anota con la hora, entre otros fragmentos ("Dijo: la caja.") | 2 | otro delirio; un lector atento recuerda la playa |
 
@@ -188,10 +189,10 @@ Lo que cree el lector al empezar cap-24: la bitácora la tiene la Custodia, o es
 | "El nueve de febrero" | cap-02 | fecha suelta en el cuaderno de Rosa | 2 | un cumpleaños |
 | "Ana Levín, Breslau" | cap-00 | uno entre los nombres que recita la muchacha rapada en la ausencia de Javier, «y el siguiente ya era otro» | 1 | una víctima entre muchas |
 | "Ana Levín, Breslau" | cap-02 | Rosa castellaniza el nombre; el lector lo reconoce del prólogo | 2 | Javier repite lo que vio en 1945; Pedro: una novia de juventud |
-| Javier cuenta "en un idioma raro"; Rosa escribe al lado cómo suena | cap-04, cap-11 | números, en el castellano de Rosa | 1 | delirio |
+| Javier cuenta "en un idioma raro"; Rosa escribe al lado cómo suena | cap-11 (entradas de marzo) | números, en el castellano de Rosa | 1 | delirio |
 | "H. L." | epígrafes de la Parte Dos | iniciales que Richter "cree oír" | 2 | nada |
 | la muchacha rapada que recita | cap-00, cap-08, cap-17, cap-19 | fragmento de las ausencias | 3 | una víctima sin nombre |
-| "Nicht ansehen"; en cap-07, Javier tapa la astilla con el pañuelo y apoya la mano sobre la tela | cap-00, cap-07 | orden rara de un alemán; el gesto de un viejo | 3 | superstición |
+| "Nicht ansehen"; en cap-02, en el *deck*, Javier tapa la astilla con la punta del pañuelo y apoya la mano abierta sobre la tela | cap-00, cap-02 | orden rara de un alemán; el gesto de un viejo | 3 | superstición |
 | un memo de 1946 que resume interrogatorios de tripulantes del U-530 que hablan de horas perdidas en el Atlántico Sur, archivado como color | epígrafe de cap-03 | dato de color en un memo | 1 | — |
 | la "caja del tamaño de un ataúd" que MARINO llama "los muebles del Führer" | epígrafes de la Parte Uno | burla del agente del FBI | 2 | leyenda de Hitler |
 | "Wer einen Mann sucht, sucht keine Kiste" | cap-11 | Javier lo dice con la astilla en la mesa; todos piensan en Hitler | 2 | Hitler llegó |
@@ -269,6 +270,7 @@ Lo que cree el lector al empezar cap-24: la bitácora la tiene la Custodia, o es
 |---|---|---|---|---|
 | nota de servicio: "28.6.84. Guardia en puerta. Orden: vista al frente. Sin novedad." | epígrafes de la Parte Tres | entre otras notas, sin decir de qué puerta | 2 | una guardia más |
 | Malena escribe sobre los juicios por la Base y nunca le preguntó a su padre | caps. 02, 11 | herida de familia | 2 | ella sospecha de él en general |
+| el té del martes 28: «Me dijo la nena que vendés lo del Puerto», el mismo día del pedido en la Base, con la noche de la escalera detrás; «Cuando entré yo, Pedro, los de la guerra eran retratos.»; Pedro no termina la cuenta (2026-11-05) | cap-02 (P-153), cap-04 | cariño de mentor; la fuente es inocente (Malena) | 2 | Olaciregui sabe más de lo que dice y miente sobre lo que conoció |
 | Pedro cruza la Base de noche hacia el archivo sin mirar el galpón de buzos | cap-18 | la escena está en el archivo | 1 | — |
 | el parte verdadero al alba | cap-34 | es el clímax | 3 | Pedro dejó de callar |
 | Pedro de guardia en la puerta del depósito del Centro Atómico, mirando para adentro | cap-37 | la escena es de Lucía | 2 | la guardia de 1984 al revés |
@@ -289,7 +291,7 @@ Lo que cree el lector al empezar cap-24: la bitácora la tiene la Custodia, o es
 | pista | capítulo | cómo se esconde | vis. | qué cree el lector |
 |---|---|---|---|---|
 | "26°38′S 15°09′E. 1906. Un nombre." | epígrafe del prólogo | un dato sin sujeto: no habla de contactos, de duración ni de recuerdos (no gasta RV-02, ALTA-8) | 1 | un registro raro |
-| la palabra con chasquidos, que Javier dice con la entonación con que llama a Rosa cuando tiene miedo de noche: entrada del 28/3, 03.40, que la describe sin escribirla ("como para llamar a un caballo", "No es guaraní"); Javier la repite bien delante de Pedro | cap-04 | Rosa no la sabe escribir; la imita mal | 2 | ruido de viejo (PF-13) |
+| la palabra con chasquidos, que Javier dice con la entonación con que llama a Rosa cuando tiene miedo de noche: entrada del 28/3, 03.40, que la describe sin escribirla ("como para llamar a un caballo", "No es guaraní") | cap-11 (Rosa se la muestra a Lucía con las de marzo) | Rosa no la sabe escribir; la describe | 2 | ruido de viejo (PF-13) |
 | "E. Vogel, born Lüderitzbucht, SW Africa" | epígrafe de cap-04 (Parte Uno) | perfil de un fugado que MARINO empuja como rastro falso | 2 | un nazi fugado más |
 | la isla de piedra, la niebla, las dunas, las cadenas, "una galería de madera" y "una señora que canta" | cap-11 | todos piensan en Huemul; Lucía anota que dunas y niebla no cuadran | 3 | Huemul (PF-09) |
 | Vogel reconoce la bahía de la ausencia de un marinero: Lüderitzbucht; Lucía pone al lado "la isla de las dunas" de las fotocopias de Rosa | cap-26 | dentro de la bitácora, que el lector lee por Hanna | 2 | la isla era la infancia de Vogel: pista pagada |
@@ -332,7 +334,7 @@ Cada una con su ciclo: qué creencia sostiene, qué la sostiene y dónde, dónde
 | PF-10 | faltaban dieciséis del U-977; el bote de Mar del Sur | epígrafes de la Parte Uno; Iriarte (cap-12) | cap-30 (Malena publica que MARINO los empujó como señuelo; HECHO: desembarcaron en Noruega) | el bote cortado a cuchillo en la caleta (cap-00; P-023 revisada) |
 | PF-11 | Pedro es el que se va a sacrificar | notas de servicio de la Parte Tres (la guardia, el corazón); la guardia de cuatro (cap-02, cap-25); el corazón (caps. 13, 18, 23, 28); la línea de Rosa (cap-24: el doctor no lo deja viajar); la pregunta de Pedro en el hospital, cuánto aguanta un hombre de sesenta y cuatro con dos stents (cap-27); la nota de servicio y la constancia (cap-28); el pecho apretado (cap-29); 1984 dicho por Olaciregui (cap-30: la deuda de Pedro); "alguien tiene que quedarse de guardia" y la promesa a Malena (cap-31); Pedro en el agua a cinco grados (cap-32) | cap-34 ("Usted tiene a quién ir a ver los domingos. Llévese a la chica.") | Tomás se queda; Pedro vivo para la caída (P-039, P-041) |
 | PF-12 | algo respondió del otro lado del océano | los dos lóbulos (cap-10); la caída de Hermanus a la hora de la cascada (cap-22) | cap-37 (Gastón: el 30 de junio fue la tormenta, Kp 4+; el 23 de julio Hermanus no registró nada; la caída de las 2:14 fue local y sin explicación natural) | no hay otro testigo; lo que agranda el mundo en cap-99 es una memoria, no un objeto (P-035) |
-| PF-13 | la palabra con chasquidos es un ruido | cap-04 (Rosa: "como para llamar a un caballo"; "No es guaraní"); cap-36 (Javier la repite; Rosa: "Ya está con eso.") | empieza a desarmarse en cap-37 (Lucía oye un nombre); cap-99 (es el nombre de una mujer, y la familia lo confirma) | la mujer de la bahía (P-010) |
+| PF-13 | la palabra con chasquidos es un ruido | cap-11 (Rosa: "como para llamar a un caballo"; "No es guaraní"); cap-36 (Javier la repite; Rosa: "Ya está con eso.") | empieza a desarmarse en cap-37 (Lucía oye un nombre); cap-99 (es el nombre de una mujer, y la familia lo confirma) | la mujer de la bahía (P-010) |
 | PF-14 | hubo una flotilla; el periscopio de San Antonio Este la confirma | "llegarían dentro de una semana" en boca de Iriarte (cap-12) | cap-18 (Pedro encuentra en el archivo el parte del periscopio con la firma de su padre, escrito por Zubiría) | la primera cortina de 1945 (P-061 propuesta) |
 | PF-15 | lo que muestra el objeto lo pone quien lo toca, o el lugar | Pedro ve a su padre (cap-09); la caleta de 1945 por los ojos de Javier (cap-13); la madre de Julián en la ronda (cap-17) | cap-19 (la piedra de Capilla le muestra a Lucía su laboratorio de Bariloche y la mano de Pedro en la caleta) | un solo testigo que graba todo (R13, P-037) |
 
@@ -376,7 +378,7 @@ IDs que nacieron en esta capa (P-061 a P-074) y los que las fichas agregaron y t
 |---|---|---|---|
 | P-061 (propuesta) | el periscopio de San Antonio Este: el parte que Javier firma sin haber visto nada | cap-00 | cap-18 (el parte en el archivo), cap-26 |
 | P-062 (propuesta) | el bote de goma cortado a cuchillo en la caleta | cap-00 | cap-30 (revisión de P-023) |
-| P-063 | el manual de señales de 1943, con el cuaderno cosido adentro | cap-00 (la aguja de velero y el hilo encerado de Javier), cap-04 ("un manual" en el atado de papeles de servicio, sin rasgos; Pedro no lo desata), cap-07 (la caja, con el atado sin tocar, queda en el ropero de Javier por la foto de Amparo) | cap-24 (Javier pone la mano sobre el manual; Pedro nota el grosor y lo descose) |
+| P-063 | el manual de señales de 1943, con el cuaderno cosido adentro | cap-00 (la aguja de velero y el hilo encerado de Javier), cap-02 ("un manual" en el atado de papeles de servicio, sin rasgos; Pedro no lo desata; esa tarde la caja, con el atado sin tocar, queda en el ropero de Javier por la foto de Amparo) | cap-24 (Javier pone la mano sobre el manual; Pedro nota el grosor y lo descose) |
 | P-064 | "Lesen. Jemand soll lesen." | cap-00 (Dalldorf se lo dice a Javier en la playa, sin traducir), cap-24 (apertura, cuaderno de Rosa, desde el miércoles 1/7: memoria de lo que oyó despierto) | cap-24 (Pedro lo traduce y busca), epígrafe de cap-30 (la última entrada de Dalldorf, "que alguien lo lea") |
 | P-065 | la costa del Brazo cae a pique junto a la playa de la galería | cap-16 (la sonda de la Custodia), cap-21 (Tomás), cap-22 (desde la visera) | cap-32 |
 | P-066 | el relevo: la segunda mano pide antes de que suelte la primera | cap-13 (el auto no se mueve en el cambio; Lucía lo anota sin entenderlo), cap-29 (la taza, con cronómetro) | cap-33, cap-34 |

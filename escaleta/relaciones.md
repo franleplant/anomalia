@@ -20,12 +20,12 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 
 | ID | relación | empieza | termina | de → a | lo que se ocultan |
 |---|---|---|---|---|---|
-| R-01 | Lucía y Pedro | cap-05 (el correo y el porche) | cap-99 | un desconocido → dos que se eligieron | ella: la cuenta de Kreimer, que leyó el aviso y fue sola, 2003; él: la visita a Tomás y 1996, el sobre, la doble dosis, 1984 |
+| R-01 | Lucía y Pedro | cap-03 (la llamada que ella corta) | cap-99 | un desconocido → dos que se eligieron | ella: la cuenta de Kreimer, que leyó el aviso y fue sola, 2003; él: la visita a Tomás y 1996, el sobre, la doble dosis, 1984 |
 | R-02 | Pedro y Malena | cap-02 (la nota) | cap-99 | distancia → padre e hija | él: 1996, 1984; ella: que el dato del lote se lo dio el padrino, que nunca le preguntó por miedo |
 | R-03 | Pedro y Javier | cap-02 (y cap-00 para el lector) | cap-99 | un hijo que cumple → un hijo que le cree y le cuenta | Javier: que se dio vuelta y no quemó; Pedro: que él no se dio vuelta en 1984 |
 | R-04 | Lucía y Susana | cap-03 | cap-37 (eco en cap-38) | distancia educada → madre e hija en la tumba y en la cadena | Lucía: 2003 dicho a medias, que su llamada trajo el robo, los cuadernos recuperados; Susana: que leyó los cuadernos en 2003 y entendió |
 | R-05 | Lucía y Kreimer | cap-01 | cap-35 | maestro → cerrada sin perdón en palabras | él: todo 1995-2004, H-41, las 3:12, la filtración, el cáncer; ella: que lo sabe desde mayo |
-| R-06 | Pedro y Olaciregui | cap-04 (fuera: 1984) | cap-36 | mentor → enemigos → acusado y testigo | Olaciregui: 1984 desde su lado, la ficha "no apto", el sobre, la cuota, el dato a Malena; Pedro: el viaje, la astilla, Lucía |
+| R-06 | Pedro y Olaciregui | cap-02 (el nombre en el teléfono; fuera: 1984) | cap-36 | mentor → enemigos → acusado y testigo | Olaciregui: 1984 desde su lado, la ficha "no apto", el sobre, la cuota, el dato a Malena; Pedro: el viaje, la astilla, Lucía |
 | R-07 | Lucía y Raúl | cap-01 (Raúl muerto) | cap-37 | lo usa sin pensarlo → le devuelve el nombre | él, en los cuadernos: lo que vio; ella: lo que hizo en 2003 |
 | R-08 | Lucía y Tomás | cap-06 (la carta) | cap-35 | una carta sin mandar → cerrada sin despedida | él: dónde está la galería, el miedo; ella: que no le creyó la carta |
 | R-09 | Pedro y Tomás | cap-06 (el chofer de 1996) | cap-34 (el reloj) | el muchacho del auto → el que se lleva a la chica | Tomás: 1952 entero; Pedro: que fue el chofer y no preguntó |
@@ -44,7 +44,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 
 ## R-01. Lucía y Pedro
 
-**Empieza** en cap-05 (el correo de "P. Freire") y se encuentran en el porche de Lucía al cierre de cap-05 (rediseño 2026-11-04). **Termina** en cap-99, con la astilla en el bolsillo de Lucía, en la mesa del cumpleaños de Javier. Dos personas a las que la misma institución les pidió no mirar: a él lo hizo obedecer, a ella le enseñó a desconfiar de su padre.
+**Empieza** en cap-03 (reescritura 2026-11-05): el martes 21 Pedro llama al Centro, la central anuncia «un señor Freire», él dice Zubiría y «Y otra cosa. Por teléfono, no.», y ella le corta («Entonces, no.»). Se encuentran en el porche de Lucía al cierre de cap-05, el sábado 2 de mayo, después del correo de "P. Freire". **Termina** en cap-99, con la astilla en el bolsillo de Lucía, en la mesa del cumpleaños de Javier. Dos personas a las que la misma institución les pidió no mirar: a él lo hizo obedecer, a ella le enseñó a desconfiar de su padre.
 
 **Lo que se ocultan.**
 - **Lucía a Pedro:** que sabe lo de Kreimer desde mayo (lo dice delante de él en cap-25); que leyó su aviso y fue sola (lo deja a la vista en cap-23, con el teléfono sobre la mesa); 2003 (cap-29).
@@ -53,8 +53,9 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 **Beats.**
 | cap | beat | estado |
 |---|---|---|
-| 05 | El correo, entre los de los locos; el sábado, él en el porche con la astilla sobre la baranda; ella la mide con el termómetro de la estufa de su madre: tres grados y medio. | un desconocido con algo imposible |
-| 07 | «Nada de manos.»; ella lee el recibo y le dice lo del sello de H-41; «Un marino.»; él le cuida la puerta mientras ella corta la faja; ella no vuelve. | alianza a prueba |
+| 03 | La llamada: «Un señor Freire, por el lote.»; Zubiría; «¿Es pariente de la periodista?» «No llamo por ella.»; «Y otra cosa. Por teléfono, no.» «Entonces, no.» Ella corta y se queda con la mano en el teléfono. | un desconocido que ella cortó |
+| 05 | El correo, entre los de los locos; el sábado, él en el porche: «Le escribí.» «Y me llamó. Le corté.» «Ya sé.»; la astilla sobre la baranda, «La otra cosa.» (P-154); ella la mide con el termómetro de la estufa de su madre: tres grados y medio. | un desconocido con algo imposible |
+| 07 | «Nada de manos.»; ella vuelve a la llamada y él contesta otra cosa; ella lee el recibo y le dice lo del sello de H-41 («Y usted me cortó.»); «Un marino.»; él le cuida la puerta mientras ella corta la faja; ella no vuelve. | alianza a prueba |
 | 08 | Al volver, ella oye la mentira de él al guardia y la sostiene; le da una línea de lo que vio y él le devuelve «Ana Levín, Breslau»; la cabaña. | socios a prueba |
 | 09 | La planilla: él no redondea; "Yo tengo tiempo de sobra"; ella se ríe de algo que dice él; le cronometra la ausencia; él le cuenta la escalera y le da la astilla: "Usted la mide. Yo miro las puertas." | socios |
 | 10 | En la cabaña, al alba, ella le da la cifra antes que el miedo; decide Mar del Plata y él maneja. | socios |
@@ -94,13 +95,13 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 
 **Lo que se ocultan.**
 - **Pedro a Malena:** 1996 (se lo dice en cap-20: "Manejé."); 1984 (Olaciregui se lo nombra en cap-30; él se lo confiesa en cap-36).
-- **Malena a Pedro:** que el dato del lote se lo pasó su padrino "por si te sirve para lo de la Base" ("De prensa del Centro", cap-04; "Una fuente", cap-11; lo dice en cap-20); que nunca le preguntó qué hizo en esos años porque tenía miedo de la respuesta.
+- **Malena a Pedro:** que el dato del lote se lo pasó su padrino "por si te sirve para lo de la Base" ("De prensa del Centro", cap-02; "Una fuente", cap-11; lo dice en cap-20); que el sábado 18 le contó al padrino que él vendía y vaciaba la casa (cap-02, P-153: él lo sabe por Olaciregui en cap-04; ella no sabe lo que costó); que nunca le preguntó qué hizo en esos años porque tenía miedo de la respuesta.
 
 **Beats.**
 | cap | beat | estado |
 |---|---|---|
-| 02 | La casa del Puerto: pelean la venta, se ríen, vacían; ella lee "Zubiría" en el recibo, el nombre de su nota; quiere fotografiarlo; él se lo saca de las manos; «Pedro.»; la llamada: «De prensa del Centro.» | distancia con herida |
-| 04 | Él le escribe y ella no contesta. | — |
+| 02 | La casa del Puerto: pelean la venta, se ríen, vacían; «Lo llamé al padrino.» «Es mi padrino, Pedro.»; ella lee "Zubiría" en el recibo, el nombre de su nota; quiere fotografiarlo; él se lo saca de las manos; «Pedro.»; a la noche, la llamada: «De prensa del Centro.» | distancia con herida |
+| 04 | En el té, «Me dijo la nena»: Pedro sabe por quién lo supo el padrino y no termina la cuenta; le escribe y ella no contesta. | — |
 | 07 | «dónde estás» (en minúscula y sin signos, como escribe ella) «Bahía Blanca.» | él le miente |
 | 11 | Los memos del FBI con la regla; «¿Ahora sí?» «No.» (el recibo); «Una fuente.»; antes de irse, "pa". | tregua |
 | 12 | (POV Lucía.) En Necochea desarma a Iriarte con números de expediente; padre e hija se ríen de lo mismo sin mirarse. | tregua |
@@ -124,7 +125,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 
 ## R-03. Pedro y Javier
 
-**Empieza** en cap-02, con el domingo en Los Tilos (y, para el lector, en cap-00, la noche de 1945). **Termina** en cap-99, con los cien años. La pregunta de la relación es la del libro: el padre se dio vuelta y calló; el hijo no se dio vuelta y calló.
+**Empieza** en cap-02, con el *deck* del domingo 19 en Los Tilos (y, para el lector, en cap-00, la noche de 1945). **Termina** en cap-99, con los cien años. La pregunta de la relación es la del libro: el padre se dio vuelta y calló; el hijo no se dio vuelta y calló.
 
 **Lo que se ocultan.**
 - **Javier a Pedro:** todo y nada: la demencia lo deja decir sin saber qué dice. En sus ratos lúcidos, que no quemó el cuaderno (cap-24: "Este no lo quemé.") y que se dio vuelta (cap-28: "Miré.").
@@ -134,9 +135,8 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | cap | beat | estado |
 |---|---|---|
 | 00 | (Javier joven.) Detiene el cajón, firma el recibo, oye "Usted estaba de guardia" y guarda el recibo devuelto. | — |
-| 02 | La visita es el sábado 18, adelantada por la administración (no es una falta: el domingo 19 vacía la casa); sin caldo esa semana; Javier dice cosas en un alemán que no habla; Pedro no le cree. | un hijo que cumple |
-| 04 | La caja de lata, el recibo, la astilla; el domingo, Pedro pide él el cuaderno y hace la pregunta a medias, sin el papel; el viejo se calla y se agita. | el hijo empieza a buscar |
-| 07 | Javier tapa la astilla con el pañuelo y apoya la mano: "Nicht ansehen"; "El chico guardó la astilla", mirándolo; "Eso es mío", con la foto de Amparo. | — |
+| 02 | (Reescritura 2026-11-05.) El sábado 18 va a Los Tilos por la administración y no entra a verlo («Mañana vengo.»); el domingo 19, a la merienda, en el *deck*: «Papá, vendo la casa del Puerto.»; Javier tapa la astilla con la punta del pañuelo y apoya la mano abierta: «*Nicht ansehen*.»; «Eso es mío.», con la foto de Amparo; la caja queda en su ropero; Pedro se lleva el recibo y la astilla. | un hijo que pregunta |
+| 04 | Paga el corte: no le dan el alta; Rosa le lee «29/4, 22.35. Dijo: El chico guardó la astilla.»: su padre dijo la palabra que Pedro usaba para adentro. | el hijo empieza a buscar |
 | 09 | En su ausencia, Pedro ve las manos de su padre a los dieciocho haciendo cueva para el fósforo. | lo ve |
 | 11 | El padre habla con la astilla delante (la isla, "Wer einen Mann sucht…"); el hijo lo usa. | — |
 | 13 | Por los ojos de Lucía, la noche entera; por los suyos, su padre mirándolo: "Mi padre, a los dieciocho, me miraba." | le cree |
@@ -193,7 +193,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | cap | beat | estado |
 |---|---|---|
 | 01 | Le da el catálogo como un regalo (el concurso, el plazo, las cajas de 1997); llega a protestar por ella cuando se llevan H-41 y firma la custodia; "lo que no se mide dos veces no existe", dicho como si fuera de ella. | maestro |
-| 03 | "Medilo en otro laboratorio."; sabía de quién eran las cajas: "para que lo cierres vos, bien". | maestro, más cerca |
+| 03 | "Medilo en otro laboratorio."; sabía de quién eran las cajas: "Sí. Por eso te las di."; la historia del maestro que hizo desaparecer la libreta de un discípulo «para protegerlo», contada como elogio (P-155). | maestro, más cerca |
 | 05 | «Tu usuario no te lo toca nadie.»; la filtración; el pie de la figura; Dina Huapi: «Fui yo.», "para protegerte"; ella lo calla. | los dos callan lo mismo |
 | 08 | La faja cortada: «Dejámelo a mí.»; ve a Pedro. | protector |
 | 09 | (A distancia.) «No pude pararla.» | — |
@@ -213,7 +213,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 
 ## R-06. Pedro y Olaciregui
 
-**Empieza** para el lector en cap-04 (la llamada "para saludar"); para ellos, en 1984, cuando Olaciregui lo puso de guardia en la puerta del galpón de buzos. **Termina** en cap-36: Olaciregui custodiado calla ante la jueza y Pedro declara. El mentor que lo eligió porque miraba para adelante y lo descartó en 1996 por escrúpulo; padrino de Malena.
+**Empieza** para el lector en cap-02 (el nombre de Olaciregui en el teléfono, que Pedro no llama, y "el padrino" en boca de Malena) y en persona en cap-04 (el té del martes 28); para ellos, en 1984, cuando Olaciregui lo puso de guardia en la puerta del galpón de buzos. **Termina** en cap-36: Olaciregui custodiado calla ante la jueza y Pedro declara. El mentor que lo eligió porque miraba para adelante y lo descartó en 1996 por escrúpulo; padrino de Malena.
 
 **Lo que se ocultan.**
 - **Olaciregui a Pedro:** 1984 visto desde su lado; la ficha "no apto por exceso de escrúpulo"; que el sobre de 1997 destruyó a Raúl; que pagó la cuota de Los Tilos; que el dato del lote se lo pasó a Malena; que lo hace seguir.
@@ -222,8 +222,9 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 **Beats.**
 | cap | beat | estado |
 |---|---|---|
-| 04 | El té en el Centro Naval: la nena, el centenario, "tu viejo guardaba todo"; la cuota "entre marinos"; «Negativo.»; el jueves, la mentira con el nombre del compañero, la calle y la hora. | primera mentira |
-| 07 | «¿Y el Tito? ¿Cómo anda de la cadera?»; «Cuidate.» | mentira descubierta |
+| 02 | (A distancia.) El nombre en el teléfono, con el «lo que necesites» de las fiestas; Pedro no lo llama. "El padrino" en boca de Malena. | mentor, a distancia |
+| 04 | El pedido en la Base a las nueve; la llamada al mediodía; el té de las cinco en el Centro Naval: la mano con las dos, la nena, el centenario, «Me dijo la nena que vendés lo del Puerto. Tu viejo guardaba todo, ¿no?» (P-153), «Cuando entré yo, Pedro, los de la guerra eran retratos.»; la cuota "entre marinos" y deshacer el boleto; «Negativo.»; Pedro no termina la cuenta de la escalera; el jueves a la noche, la mentira con el nombre del compañero y la calle. | primera mentira |
+| 07 | Jueves 7, mediodía: «¿Y el Tito? ¿Cómo anda de la cadera?»; «Cuidate.» | mentira descubierta |
 | 11 | Pedro le pide algo por primera vez y paga con su padre ("mi viejo cumplió"); Olaciregui en la vereda: "Saludala a Lucía, que no se olvide de comer." "Tu viejo fue un buen marinero, Pedro. Cumplió." | advertencia con cariño |
 | 16 | (A distancia.) Pedro entiende que en 1996 fue parte del rito de su mentor: "El que lo trajo." | — |
 | 18 | Lo libera de la celda con galletitas para Javier; firma el acta de Valeria sin cambiar una palabra; "¿Y La Angostura? Linda en junio."; la cuota paga "por un señor muy amable". | protector y carcelero |
@@ -461,11 +462,10 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 **Beats.**
 | cap | beat | estado |
 |---|---|---|
-| 02 | Rosa ríe en guaraní, saca el cuaderno y le lee a Pedro la última entrada: "Usted estaba de guardia." "Anote, nomás, Rosa." | la enfermera que anota |
-| 04 | Pedro le pide las entradas de marzo; Rosa imita mal el ruido del caballo; a la noche llama: "El chico guardó la astilla", con la hora y la causa. | — |
-| 07 | Rosa anota las dos frases con la hora; vuelve a poner la foto de Amparo en la caja y la caja en el ropero. | — |
+| 02 | El sábado, Rosa lo para en el pasillo con el cuaderno: «es shraib mit», «El nueve de febrero», «Ana Levín, Breslau», «Usted estaba de guardia.» «Anote, nomás, Rosa.»; el domingo, en el *deck*, anota «*Nicht ansehen*» en verde y le hace lugar a la caja arriba del ropero de Javier. | la enfermera que anota |
+| 04 | El jueves 30, en el pasillo: Javier agitado desde el domingo de «esa piedra»; «29/4, 22.35. Dijo: El chico guardó la astilla.» | — |
 | 11 | En vez de llamar a la médica, les da las fotocopias que ya tenía hechas; desde acá el registro sale de la residencia. | — |
-| 16 | Pedro falta un domingo; Rosa: Javier preguntó por "el cabo"; le guarda el caldo. (El 19 de abril de cap-02 no cuenta como falta: fue visita adelantada al sábado 18.) | — |
+| 16 | Pedro falta un domingo; Rosa: Javier preguntó por "el cabo"; le guarda el caldo. (Abril no tiene falta: el sábado 18 fue por la administración y el domingo 19 fue su visita, la del *deck*.) | — |
 | 18 | Rosa le sirve el caldo del domingo; Javier: "Sin novedad, señor." | — |
 | 24 | El cuaderno de Rosa pone a Pedro a buscar ("Lesen"); el traductor del teléfono de Rosa; Rosa anota "Este no lo quemé"; le da el repasador; "El doctor no lo deja viajar, mi hijo." | — |
 | 28 | Rosa en la mesa cuando Javier dice "Miré"; lo anota en verde. | — |
@@ -501,8 +501,8 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 **Beats.**
 | cap | beat | estado |
 |---|---|---|
-| 02 | (Fuera.) La nota de ella sale con la firma de Zubiría. | padrino |
-| 04 | (A distancia.) Él la nombra al saludar ("la nena"); ella miente sobre de dónde salió el dato. | — |
+| 02 | (Fuera.) El sábado 18 ella lo llama y le cuenta que su padre vende y vacía la casa (P-153); el domingo la nota sale con la firma de Zubiría; a la noche miente a su padre sobre de dónde salió el dato. | padrino |
+| 04 | (A distancia.) Él la nombra en el té: «Me dijo la nena», «Salió lindo lo de la nena.» | — |
 | 11 | (A distancia.) "Mi ahijada escribe muy bien"; ella: "Una fuente." | — |
 | 20 | Lo fotografía con Caroline en el bar de un hotel y le cuenta a su padre que el dato salió de él. | ella lo investiga |
 | 30 | Ella publica MARINO; él no la nombra en el muelle, pero la amenaza la incluye. | — |

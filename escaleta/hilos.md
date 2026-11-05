@@ -45,10 +45,10 @@ Formato: capítulo, qué cambia en página, y entre paréntesis la promesa (P), 
 Pregunta que se contesta en tres tiempos: es real (cap-08), es un testigo despierto (caps. 19 y 22), se puede sostener entre muchos (caps. 29 a 34). Ninguna regla resuelve antes de mostrarse (`sistema.md` §8).
 - **cap-00.** Javier detiene el cajón en la rompiente y pierde 4 h 11 min; al soltar, el cajón cae medio palmo contra los tablones (fuera de su vista); la bola de acero quieta y los Geiger mudos por la ventana; Brandt, despierto con la mano en el casco; Tomás pierde tres horas, y su padre le separa la mano por encima de la lana (R1, R2, R4, R5, R6, R9, R17).
 - **cap-01.** S-114 da litio imposible y capas; Lucía lo explica como contaminación (PF-06, P-001); la mesa de la bomba de vacío vibra bajo la lapicera.
+- **cap-02.** Pedro levanta la astilla en la cocina de la casa del Puerto y pierde un minuto que le echa al corazón; en el *deck*, Javier la tapa con la punta del pañuelo y apoya la mano abierta sobre la tela: "Nicht ansehen" (P-008, P-115; R16 sin sentido todavía).
 - **cap-03.** Mide dónde cortar y manda un tercio a Constituyentes; se queda con el resto.
-- **cap-04.** Pedro tiene la astilla en la mano en la casa del Puerto y pierde un minuto que le echa al corazón.
-- **cap-05.** Constituyentes confirma: fuera de todo lo natural.
-- **cap-07.** Javier tapa la astilla con la punta del pañuelo y apoya la mano abierta sobre la tela: "Nicht ansehen" (P-008; R16 sin sentido todavía).
+- **cap-05.** Constituyentes confirma: fuera de todo lo natural; el sábado, en el porche, la astilla da tres grados y medio sobre el aire.
+- **cap-07.** La faja cortada; la misma cifra en la astilla y en S-114, y el termómetro: la astilla tibia, S-114 a la temperatura de la sala; Lucía apoya la palma desnuda («En el cincuenta y tres la midieron con la mano.») y no vuelve (P-143, P-145, P-150).
 - **cap-08.** RV-01. La estructura en capas por cuarta vez; la contaminación se cae (PF-06). Primera ausencia de Lucía (2 h 47 min): la mesa de la bomba de vacío deja de vibrar; la playa de 1945 que no podía conocer (R1, R2, R3, R5).
 - **cap-09.** La planilla: guantes y pinza, nada; el péndulo de un kilo quieto en mitad del arco; el patrón de sesenta segundos, 25 min 40 s ("En un parte no se redondea"); Pedro ve las manos de su padre a los dieciocho y pierde 1 h 10 min; al ausente no se lo despierta (R2, R3, R4). La astilla pasa a Lucía, prestada.
 - **cap-10.** Ibarra le agarra la muñeca desnuda a Lucía y los dos pierden 24 minutos viendo lo mismo; ella lo anota en un ticket (R9, P-028).
@@ -72,10 +72,9 @@ Pregunta que se contesta en tres tiempos: es real (cap-08), es un testigo despie
 - **cap-99.** La astilla tibia en el bolsillo de Lucía, a través del pañuelo (la última línea).
 
 ### H-02. La bitácora
-El lector cree que la quemaron, que la tiene la Armada o que está en H-41 (PF-03); estuvo siempre en la caja de lata que se abre en cap-04 (RV-04).
+El lector cree que la quemaron, que la tiene la Armada o que está en H-41 (PF-03); estuvo siempre en la caja de lata que se abre en cap-02 (RV-04).
 - **cap-00.** Dalldorf le entrega el cuaderno a Zubiría y le dice a Javier "Lesen. Jemand soll lesen." sin traducir; el recibo "para su destrucción"; Zubiría lo guarda en el capote. El 18, la estufa: Zubiría pone el cuaderno sobre la pila, ve prender el hule y lo llaman de la radio; Javier, con el atizador en la mano (lo que hace después queda fuera de página); la aguja y el hilo encerado en el bolsillo de la blusa (P-003, P-063, P-064).
-- **cap-04.** La caja de lata: el recibo doblado en cuatro y, entre los papeles atados con piolín que Pedro no desata, un manual (P-063, vis. 1).
-- **cap-07.** "Eso es mío": Javier aprieta la foto de Amparo; la caja, con el atado sin tocar, queda en su ropero de Los Tilos (P-063, vis. 1).
+- **cap-02.** La caja de lata: el recibo doblado en cuatro y, entre los papeles atados con piolín que Pedro no desata, un manual (P-063, vis. 1); en el *deck*, "Eso es mío": Javier aprieta la foto de Amparo y la caja, con el atado sin tocar, queda en su ropero de Los Tilos (P-063, vis. 2).
 - **cap-11.** Rosa les da copia de su cuaderno: desde acá Lucía tiene las frases de Javier con fecha y hora (P-056).
 - **cap-13.** En la visión de la caleta, Zubiría se guarda el cuaderno en el capote sin abrirlo (PF-03).
 - **cap-18.** En el archivo, el parte del periscopio firmado por Javier con la letra de Zubiría en el cuerpo, y la ficha "J. Freire. Testigo. Confiable." (P-061).
@@ -89,8 +88,8 @@ El lector cree que la quemaron, que la tiene la Armada o que está en H-41 (PF-0
 ### H-03. El topo
 No es una sorpresa: es una cuenta que Lucía tiene en cap-05 y elige no hacer (RV-05). El lector va adelante de ella.
 - **cap-01.** Lucía mide H-41 por fuera (fondo en las seis caras, frotis limpio) y pide una segunda persona para abrirla; el martes a media mañana Protección Radiológica viene con el retiro ya firmado por la gerencia; Kreimer llega detrás a protestar por ella, firma la custodia como asesor y le pide que firme; ella firma al lado de él, sin casillero para lo que midió (el formulario no tiene fecha ni margen: nada de "retirada por" ni de hora); «Lo que no se mide dos veces no existe, ¿no es lo que decís vos?», dicho por él y atribuido a ella (P-004, P-014; deriva de cap-01 v3, 2026-11-04).
-- **cap-03.** "Medilo en otro laboratorio."; gancho: la sesión con el usuario de Lucía a las 3:12 (P-002).
-- **cap-05.** El PDF "enviado a: O. Kreimer"; los cinco datos uno al lado del otro; acusa a Gastón (P-015, P-016, PF-02).
+- **cap-03.** "Medilo en otro laboratorio."; el maestro que protegía al discípulo, contado como elogio (P-155); gancho: la sesión con el usuario de Lucía a las 3:12, descubierta el miércoles 22 a las 07:40 (P-002, P-104).
+- **cap-05.** Jueves 30: la filtración; acusa a Gastón (PF-02); a la noche, el pie de la figura 3 solo estaba en el PDF que le mandó a Kreimer; Dina Huapi: «Fui yo.», "para protegerte"; ella lo calla y no pregunta lo otro (P-015, P-016, P-096, P-155).
 - **cap-08.** Kreimer los ve juntos desde un auto y sonríe; ella lo saluda y no lo llama (vis. 1).
 - **cap-10.** En el acta, H-41 no figura y Lucía da vuelta la hoja; Kreimer la "defiende" y nombra los fondos de la Fundación Pfister (vis. 1).
 - **cap-13.** En la foto de la visita de Caroline al Centro, Kreimer al lado de ella (vis. 1).
@@ -131,10 +130,10 @@ El lugar y el testigo vivo son el mismo hilo: Tomás es el único que sabe dónd
 ### H-05. La Custodia y la extracción
 De la persecución administrada (Partes Uno y Dos) al plan con fecha (Parte Cuatro) y a la clausura (Cinco). La Custodia actúa en página o por su efecto en cada Parte; más de tres capítulos sin señal suya es alerta (`facciones.md` §6).
 - **cap-00.** Zubiría recibe el cajón, a Vogel y a Brandt; "Usted estaba de guardia"; 1952 y la cita del lunes en el muelle.
-- **cap-02.** La nota de Malena con la firma "A. Zubiría" en la cadena de custodia (el dato vino de Olaciregui, fuera) (P-012).
-- **cap-04.** El legajo de Zubiría "no está disponible"; esa noche Olaciregui llama "para saludar".
+- **cap-02.** La nota de Malena con la firma "A. Zubiría" en la cadena de custodia (el dato vino de Olaciregui, fuera) (P-012); Malena le contó al padrino la venta (P-153); esa madrugada, el hombre de guantes en la escalera de la casa vaciada: «Disculpe, capitán.» (P-079, P-141, P-152).
+- **cap-04.** Martes 28: el legajo de Zubiría "no está disponible" y el suboficial telefonea; al mediodía Olaciregui llama y a las cinco, el té: «Me dijo la nena» (P-117, P-153, P-049); el jueves a la noche llama "para saludar" y Pedro le miente (P-121).
 - **cap-06.** Una lancha con las luces apagadas en el Brazo.
-- **cap-07.** Un sedán blanco sigue a Pedro desde Piedra del Águila (sábado 2) y está frente al hotel el lunes 4; Pedro compara las dos patentes en la libreta; Olaciregui llama el martes 5 a las 22:15 (P-002).
+- **cap-07.** El jueves 7 a la mañana, frente al hotel, el sedán blanco con la patente que Pedro anotó en Piedra del Águila el sábado 2; al mediodía Olaciregui llama y pregunta por la cadera del Tito (P-002, P-121).
 - **cap-09.** El mismo sedán sale de la huella; la cabaña cerrada con dos vueltas y la planilla escuadrada; la astilla estaba en el bolsillo de Pedro (P-002).
 - **cap-10.** Allanamiento; suspensión; el hombre de guantes y la muñeca de Lucía; su terror (P-027).
 - **cap-11.** Olaciregui en la vereda: "Saludala a Lucía, que no se olvide de comer." "Tu viejo fue un buen marinero, Pedro. Cumplió."
@@ -225,9 +224,9 @@ La pista falsa más ruidosa del libro (PF-01) y la tesis de la Parte Cuatro: la 
 - **cap-37.** Rechaza la credencial con retractación; la tumba con Susana ("Raúl"); en la sesión, 2003 primero y después las noches de su padre (P-042, P-058; cierre).
 
 ### H-10. Pedro y la Armada
-- **cap-02.** La guardia de cuatro frente al puerto; Informaciones Navales en la nota de su hija; el papel doblado en cuatro que su padre le sacó de la mano.
-- **cap-04.** La biblioteca de la Base: el legajo "no está disponible".
-- **cap-07.** Desobedece por primera vez: le miente a su mentor y viaja contra el cardiólogo.
+- **cap-02.** La guardia de cuatro frente al puerto; Informaciones Navales en la nota de su hija; le saca el recibo de las manos a Malena como su padre le sacó un papel a él; «Disculpe, capitán.»: es de la casa, y no llama a la guardia de la Base.
+- **cap-04.** La biblioteca de la Base: el legajo "no está disponible"; «Negativo.» a la cuota de su mentor; desobedece por primera vez: le miente y viaja contra el cardiólogo.
+- **cap-07.** «Yo ya estuve acá. De uniforme.» (P-018).
 - **cap-11.** "Cumplió." en boca de Olaciregui.
 - **cap-16.** "Usted es el muchacho del auto": en 1996 fue parte del rito (P-017).
 - **epígrafes de la Parte Tres.** Las notas de servicio, en el orden de la edición de Malena: 1996, 1997, 1984 sin decir qué puerta, 1990, 2016, 2019, 2021, 12 de julio de 2026 (RV-07, RV-05, RV-10, PF-11).
@@ -258,10 +257,10 @@ El reloj físico del "por qué ahora" (`nucleo.md` §5).
 ### H-12. Hanna y los nombres
 - **cap-00.** En la ausencia de Javier, una muchacha rapada que dice nombres, y "Es schreibt mit".
 - **cap-02.** "Es shraib mit", «escribe junto»; el nueve de febrero; Ana Levín, Breslau (P-005, P-006, P-007).
-- **cap-04.** "¿Qué más dijo en marzo?": Javier cuenta con los dedos en un idioma raro; Rosa lo anota como suena (P-043).
 - **epígrafes de la Parte Dos.** Richter: "una muchacha que dice nombres"; "H. L." (P-007).
 - **cap-08.** En la primera ausencia de Lucía, la muchacha rapada al fondo de la playa (vis. 1).
 - **cap-10.** En la ausencia compartida, la muchacha de frente, en un cuarto con nieve sucia en la ventana; "¿Quién es la femenina?"
+- **cap-11.** Las entradas de marzo: Javier cuenta con los dedos en un idioma raro, «suai», «drai», «jérshel» (P-043).
 - **cap-19.** En la ronda, la muchacha que recita y el SS que la toca con desgano; Nadia cuenta que Julián, solo con la piedra en mayo, vio a una muchacha rapada que decía nombres.
 - **cap-22.** En la cascada, Hanna recitando, y por dentro de Raúl lo que él vio en 1997.
 - **cap-23.** El mensaje a Dekker: "una operadora número 17" (P-073).
@@ -291,9 +290,8 @@ El Estado no es cómplice ni salvador: llega cuando puede (`facciones.md` §4.3)
 Hilo escondido (RV-11): casi todo en visibilidad 1 y 2. El lector no sabe que es un hilo hasta el último instante de cap-37.
 - **epígrafe del prólogo.** "26°38′S 15°09′E. 1906. Un nombre." (P-046).
 - **cap-00.** En la ausencia de Javier, un instante más viejo: una bahía con niebla, una isla de piedra con gente con cadenas, una mujer que canta en una galería de madera y un chico que la llama con una palabra que chasquea.
-- **cap-04.** La entrada del 28 de marzo, 03.40: el ruido para llamar a un caballo, "No es guaraní", "como cuando me llama a mí de noche si tiene miedo"; Javier lo repite bien, una vez, mirando a Rosa (P-010, PF-13).
 - **epígrafe de cap-04.** "E. Vogel, born Lüderitzbucht, SW Africa" (P-045).
-- **cap-11.** La isla de piedra, la niebla, las dunas, las cadenas, "una galería de madera", "una señora que canta"; Lucía anota "dunas y niebla: no cuadra" (P-009, PF-09).
+- **cap-11.** Rosa le muestra a Lucía la entrada del 28 de marzo, 03.40: el ruido «como para llamar a un caballo», «No es guaraní», «Lo dice como cuando me llama a mí de noche si tiene miedo.» (P-010, PF-13). La isla de piedra, la niebla, las dunas, las cadenas, "una galería de madera", "una señora que canta"; Lucía anota "dunas y niebla: no cuadra" (P-009, PF-09).
 - **cap-26.** Vogel reconoce la bahía en la bitácora; Lucía pone al lado la isla de las dunas de las fotocopias de Rosa (PF-09 se desarma).
 - **epígrafe de cap-27.** Un marinero tararea dormido "una canción de negros".
 - **cap-33.** Una peregrina joven del Umbral vio "una señora que cantaba, en una casa con galería", de espaldas; no oyó ningún nombre (P-070).
@@ -304,9 +302,8 @@ Hilo escondido (RV-11): casi todo en visibilidad 1 y 2. El lector no sabe que es
 
 ### H-15. La guardia
 Sostiene la pista falsa del sacrificio de Pedro (PF-11, por un canal por capítulo) y paga por Tomás.
-- **cap-02.** La guardia de cuatro; las pastillas contadas en voz baja; la cuota; "Usted estaba de guardia" en el cuaderno de Rosa (P-039, P-040).
-- **cap-04.** El minuto perdido con la astilla; las pastillas contadas en la palma; el pecho que afloja (sin pulso: es de Nadia).
-- **cap-07.** "Negativo, doctor": viaja contra el cardiólogo.
+- **cap-02.** La guardia de cuatro; la cuota; "Usted estaba de guardia" en el cuaderno de Rosa; el minuto perdido con la astilla, que le echa al corazón; en la escalera, la caída y la pastilla debajo de la lengua, sin contarlas (P-039, P-040, P-115).
+- **cap-04.** El cardiólogo le prohíbe el viaje por teléfono; sale igual el viernes antes del alba (duerme en Neuquén por el corazón).
 - **cap-09.** Le cuenta a Lucía el minuto de abril, que le echó al corazón.
 - **cap-13.** Cinco horas en el frío; arritmia; "amnesia global transitoria" (P-040, PF-07).
 - **cap-18.** Noche en la celda con dolor en el brazo izquierdo; el comunicado (P-040).
@@ -367,12 +364,12 @@ POV, lugar y fecha según las fichas. "Avanzan" lista los hilos que cambian de e
 |---|---|---|---|---|
 | 00 | Javier / Tomás | caleta, jul 1945; Huemul, mar 1951; el Brazo, nov 1952 | H-01, H-02, H-04, H-05, H-12, H-14, H-16 | R-03, R-10 |
 | 01 | Lucía | Centro Atómico, 13-15/4 | H-01, H-03, H-09 | R-05, R-07 |
-| 02 | Pedro | Mar del Plata y Los Tilos, 18-19/4 | H-05, H-10, H-12, H-15 | R-02, R-03, R-16, R-18 |
-| 03 | Lucía | Centro Atómico y casa de Susana, 20-24/4 | H-01, H-03, H-09, H-11 | R-04, R-05, R-07, R-11 |
-| 04 | Pedro | casa del Puerto, Los Tilos y Base, 25-27/4 | H-01, H-02, H-05, H-10, H-12, H-14, H-15 | R-02, R-03, R-06, R-16, R-18 |
-| 05 | Lucía | Centro Atómico y Colonia Suiza, 28/4-2/5 | H-01, H-03, H-07, H-09 | R-01, R-04, R-05, R-11, R-15 |
+| 02 | Pedro | Mar del Plata, casa del Puerto y Los Tilos, 18-20/4 | H-01, H-02, H-05, H-10, H-12, H-15 | R-02, R-03, R-06, R-16, R-18 |
+| 03 | Lucía | Centro Atómico y casa de Susana, 20-22/4 | H-01, H-03, H-09, H-11 | R-01, R-04, R-05, R-07, R-11 |
+| 04 | Pedro | Base, escribanía, Centro Naval y Los Tilos, 28/4-1/5 | H-05, H-10, H-12, H-15 | R-02, R-03, R-06, R-16, R-18 |
+| 05 | Lucía | Centro Atómico, Dina Huapi y Melipal, 29/4-2/5 | H-01, H-03, H-07, H-09 | R-01, R-04, R-05, R-11, R-15 |
 | 06 | Tomás | Villa La Angostura, 3/5 | H-04, H-05, H-06, H-08 | R-08, R-09, R-10 |
-| 07 | Pedro | Los Tilos a Bariloche, 3-7/5 | H-01, H-02, H-05, H-10, H-15 | R-01, R-02, R-03, R-06, R-16 |
+| 07 | Pedro | Melipal y Centro Atómico, 3 y 7/5 | H-01, H-05, H-10, H-15 | R-01, R-02, R-06 |
 | 08 | Lucía | Bariloche, 7-8/5 | H-01, H-03, H-06, H-09, H-12 | R-01, R-05, R-07 |
 | 09 | Pedro | Villa Los Coihues, 9-11/5 | H-01, H-05, H-15 | R-01, R-03 |
 | 10 | Lucía | Centro Atómico y Melipal, 13-15/5 | H-01, H-03, H-05, H-06, H-07, H-09, H-11, H-12, H-13 | R-01, R-04, R-05, R-07, R-11, R-15, R-17 |
@@ -419,5 +416,5 @@ Registradas en `decisiones.md` (2026-11-02, capa 6). Todas son de reparto: ningu
 1. **Cada beat sale de su ficha.** Donde la versión anterior y la ficha no coincidían (el viaje sola de Lucía, que elige ella en cap-22 con el aviso de Pedro en el teléfono; la astilla prestada a Lucía desde cap-09; Julián muere fuera de página y se sabe en cap-22; Tomás internado en cap-27 y en la casa del vecino desde el 13; la ruta de la Custodia por el túnel y la ladera), manda la ficha.
 2. **H-15:** la guardia de cuatro después de la ruptura pasa de cap-25 a cap-26 (Pedro en la ventana del ahumadero hacia las cuatro); la última nota de servicio es del 12 de julio, se escribe en cap-28 y va en el epígrafe de cap-23.
 3. **H-07, H-10, H-12, H-13:** el alba del 20 de septiembre es de cap-38 (la Lista, la disolución, la imputación, "La abrió él"); cap-37 termina adentro de la ausencia. "Eran muertos. No eran ángeles." pasa a cap-34.
-4. **H-14:** la palabra con chasquidos se siembra en cap-04 (entrada del 28 de marzo), no en cap-02; la canción, en el epígrafe de cap-27, no en la escena de cap-26.
+4. **H-14:** la palabra con chasquidos se siembra en cap-11 (entrada del 28 de marzo; desde el rediseño del 2026-11-04 la Parte Uno no la tiene), no en cap-02; la canción, en el epígrafe de cap-27, no en la escena de cap-26.
 5. **Dormancias** recalculadas sobre las fichas (sección 3): se suman H-02 (entre la lectura y la entrega), H-04 antes de cap-06 y tres tramos de H-11; H-08 ya no necesita tramo (cap-36 lo cierra dentro del tope); H-12 y H-13 duermen la Parte Dos entera.
