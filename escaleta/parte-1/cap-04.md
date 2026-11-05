@@ -64,7 +64,7 @@ Apertura: 250. Escena 1: 900 (con la escribanía en un párrafo). Escena 2: 1.30
 8. **La mentira.** Martes a la noche, Olaciregui llama "para saludar". Pedro: se va unos días a Bahía Blanca, a lo del Tito Garmendia, de su promoción, operado de la cadera, en Punta Alta, la mujer en lo de la hija en Neuquén (P-121). «Saludalo. Y manejá de día.» Malena no contesta su mensaje.
 9. **La ruta.** Miércoles antes del alba: la astilla en el pañuelo en el asiento del acompañante, con el cinturón puesto, como a un pasajero (respiro). Duerme en Neuquén. Jueves, en la estación de Piedra del Águila, anota en su libreta la patente de un sedán blanco que vio en el espejo desde Neuquén (P-002). Una línea cada cosa.
 10. **La barrera.** Jueves al anochecer, la Bustillo frente a la barrera del Centro: Pedro espera en el auto, como en una guardia, hasta que sale el auto de la mujer de la foto de la nota; la sigue a distancia hasta Melipal (P-161).
-11. **El porche.** Golpea. Ella no abre del todo. «Usted me llamó.» «Y usted me cortó.» «Y ahora me siguió.» Él no pide pasar. Desata el pañuelo sobre la baranda: una astilla gris, mate, del largo de un dedo. «La otra cosa.» (P-154). «No la toque.» «No pensaba.» Ella entra y sale con el termómetro infrarrojo nuevo, el de la estufa de su madre.
+11. **El porche.** Golpea. Ella no abre del todo. «Usted me llamó.» «Y usted me cortó.» (ella sabe su nombre y apellido desde el martes 21: «Le habla Pedro Freire.», cap-03; no lo trata de desconocido sin nombre, y si lo nombra, es «Freire»; deriva de cap-03, A-1) «Y ahora me siguió.» Él no pide pasar. Desata el pañuelo sobre la baranda: una astilla gris, mate, del largo de un dedo. «La otra cosa.» (P-154). «No la toque.» «No pensaba.» Ella entra y sale con el termómetro infrarrojo nuevo, el de la estufa de su madre.
 12. **Tres grados y medio.** Apunta a la baranda; después a la astilla, a un palmo, sin la mano. Dice el número en voz alta, y la cuenta de una física: una piedra que no tiene de dónde sacar calor no puede estar más caliente que lo que la rodea. Gancho: la frase de ella.
 
 ## Emoción
@@ -80,7 +80,7 @@ La anécdota de cadetes de Olaciregui; el cinturón de seguridad sobre la astill
 ## Relaciones
 - **R-06 Pedro y Olaciregui:** el té en persona, «me dijo la nena», la oferta, «Negativo», la cuenta que no termina; la mentira del martes. Estado: mentor, ya mentido.
 - **R-03 Pedro y Javier:** paga la cama de su padre con la casa de su padre; «El chico guardó la astilla». Estado: un hijo que pregunta.
-- **R-01 Lucía y Pedro:** del corte del teléfono al porche: «La otra cosa», tres grados y medio. Estado: un desconocido que trae algo imposible.
+- **R-01 Lucía y Pedro:** del corte del teléfono al porche: «La otra cosa», tres grados y medio. Estado: un hombre con nombre y apellido, al que ella no conoce, que trae algo imposible.
 - **R-02 Pedro y Malena:** no contesta. Estado: —.
 
 ## Escena grande
