@@ -74,7 +74,7 @@ El gendarme con el café del termo y el buque que se amarra con viento sur (beat
 - **R-02 Pedro y Malena:** «Bahía Blanca.» Estado: él le miente.
 - **R-06 Pedro y Olaciregui:** «¿Y el Tito?» Estado: mentira descubierta, sin nombrarse.
 - **R-05 Lucía y Kreimer:** «Dejámelo a mí.»; ella le cree. Estado: protector.
-- **R-17 Pedro e Ibarra:** el de la escalera lo ve en Bariloche. Estado: se conocen las caras.
+- **Pedro e Ibarra** (sin ID en `relaciones.md`; R-17 es Lucía e Ibarra, desde cap-10): el de la escalera lo ve en Bariloche y le mira el bolsillo. Estado: se conocen las caras.
 
 ## Escena grande
 No es una de las seis del plan; la escena 2 se escribe con la geografía clara. Lucía sentada frente a la mesa de la bomba; Pedro de pie entre la mesa y la puerta; el termo en la esquina de la mesa; el desecador a la izquierda de ella; una sola salida. Escaladas: la faja cortada; la misma cifra; la mano desnuda. Vuelco: la ronda abre la puerta con ella ausente. Regla: R1, R3, R5 (la mesa se calla), R2, R4. Imagen: la lapicera quieta en el renglón y el café quieto en la tapa del termo.

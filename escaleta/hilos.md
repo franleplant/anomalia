@@ -1,5 +1,7 @@
 # Hilos — Anomalía
 
+> **Tercera reescritura de la Parte Uno (2026-11-05,** `escaleta/plan-general.md` §12**).** Las entradas de cap-01 a cap-08 siguen las fichas nuevas: encuentro en el porche al cierre de cap-04, la primera ausencia y la vuelta en cap-07, el registro de lo que vio en cap-08, Pedro sano. Donde una entrada vieja de otra Parte cite cap-04 a cap-08 por un hecho que se movió, manda la ficha.
+
 Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/relaciones.md`. Reparte por capítulo las líneas de trama que el libro sostiene a la vez: dónde empieza cada una, qué la hace avanzar en cada capítulo, dónde termina y cuánto puede dormir. Respeta `biblia/nucleo.md`, `biblia/historia-secreta.md` (piezas HS), `biblia/sistema.md` (R1-R21; orden de aprendizaje en §8), `biblia/facciones.md` (cronología entre bambalinas, §6), `biblia/final.md` y `biblia/revelaciones.md` (RV, PF, promesas). Los nombres son los de `biblia/personajes.md` §0.
 
 **Versión.** Rehecha sobre la del 2026-11-02 y alineada con las fichas (`escaleta/<carpeta>/ID.md`), con los pedidos que las fichas hicieron a este archivo (`decisiones/parte-2.md` 15, `decisiones/parte-3.md` y su fila de H-15, `decisiones/parte-4.md` 9, `decisiones/parte-5.md` 8) y con `final.md` y `revelaciones.md` alineados (capa 5). Ningún cambio de historia secreta ni de reglas: los hechos son los de las fichas; este archivo dice en qué capítulo avanza cada línea. Si una ficha y este archivo no coinciden en un hecho, manda la ficha y se corrige este archivo.
@@ -22,7 +24,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/relaciones.md`. 
 | H-04 | La galería y Tomás | ¿dónde está lo que se enterró en 1952, y qué hará el viejo que lo vio? | cap-00 | cap-38 | Tomás | 4 |
 | H-05 | La Custodia y la extracción | ¿quién los persigue, qué quiere y cuándo lo hace? | cap-00 | cap-36 | Olaciregui, Ibarra, Valeria | 3 |
 | H-06 | Wade Meridian | ¿qué quieren los herederos de Pfister y hasta dónde llegan? | cap-06 | cap-37 | Caroline, Hollis, Dekker | 4 |
-| H-07 | El Umbral | ¿qué hará un grupo de creyentes con una piedra que funciona? | cap-05 | cap-38 | Ismael, Funes, Nadia | 5 |
+| H-07 | El Umbral | ¿qué hará un grupo de creyentes con una piedra que funciona? | cap-08 | cap-38 | Ismael, Funes, Nadia | 5 |
 | H-08 | La cortina de Hitler | ¿llegó Hitler a la Patagonia? (y después: ¿quién quiso que lo creyéramos?) | epígrafe de cap-01 | cap-36 | Malena, Iriarte | 5 |
 | H-09 | Raúl y 2003 | ¿tenía razón el padre de Lucía, y qué hizo ella? | cap-01 | cap-37 | Lucía, Susana | 4 |
 | H-10 | Pedro y la Armada | ¿qué le debe Pedro a la institución, y qué le esconde ella a él? | cap-02 | cap-38 | Pedro | 4 |
@@ -30,7 +32,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/relaciones.md`. 
 | H-12 | Hanna y los nombres | ¿quién es la muchacha que dice nombres? | cap-00 | cap-38 | Javier (sin saberlo), Lucía, Dekker | 6 |
 | H-13 | La ley | ¿quién llega, cuándo, y de qué lado se pone el Estado? | cap-10 | cap-99 | la jueza (casi siempre fuera de página), Valeria, Pedro | 4 |
 | H-14 | La mujer de la bahía | (el lector no sabe que hay una pregunta hasta cap-37) | epígrafe del prólogo | cap-99 | Javier, Abigail | declarada |
-| H-15 | La guardia | ¿quién se va a quedar de guardia, y cuánto aguanta el corazón de Pedro? | cap-02 | cap-38 | Pedro, Tomás | 4 |
+| H-15 | La guardia | ¿quién se va a quedar de guardia, y cuánto aguanta Pedro en el agua fría? | cap-02 | cap-38 | Pedro, Tomás | 4 |
 | H-16 | Los epígrafes | la segunda trama: siete documentos que juntos cuentan otra historia | epígrafe del prólogo | epígrafe de cap-99 | el epigrafista | (uno por capítulo) |
 
 **Hilos de trama exterior** (lo que pasa): H-01, H-02, H-04, H-05, H-06, H-07, H-08, H-13. **Hilos de pasado** (lo que pasó y vuelve): H-09, H-10, H-12, H-14. **Hilos de cuerpo y tiempo** (lo que cuesta): H-11, H-15. H-03 es las dos cosas: un misterio de trama y una ceguera elegida de la protagonista (RV-05).
@@ -45,11 +47,11 @@ Formato: capítulo, qué cambia en página, y entre paréntesis la promesa (P), 
 Pregunta que se contesta en tres tiempos: es real (cap-08), es un testigo despierto (caps. 19 y 22), se puede sostener entre muchos (caps. 29 a 34). Ninguna regla resuelve antes de mostrarse (`sistema.md` §8).
 - **cap-00.** Javier detiene el cajón en la rompiente y pierde 4 h 11 min; al soltar, el cajón cae medio palmo contra los tablones (fuera de su vista); la bola de acero quieta y los Geiger mudos por la ventana; Brandt, despierto con la mano en el casco; Tomás pierde tres horas, y su padre le separa la mano por encima de la lana (R1, R2, R4, R5, R6, R9, R17).
 - **cap-01.** S-114 da litio imposible y capas; Lucía lo explica como contaminación (PF-06, P-001); la mesa de la bomba de vacío vibra bajo la lapicera.
-- **cap-02.** Pedro levanta la astilla en la cocina de la casa del Puerto y pierde un minuto que le echa al corazón; en el *deck*, Javier la tapa con la punta del pañuelo y apoya la mano abierta sobre la tela: "Nicht ansehen" (P-008, P-115; R16 sin sentido todavía).
+- **cap-02.** Pedro levanta la astilla en la cocina de la casa del Puerto y pierde un minuto que se achaca al sueño de pie; en el *deck*, Javier la tapa con la punta del pañuelo y apoya la mano abierta sobre la tela: "Nicht ansehen" (P-008, P-115; R16 sin sentido todavía).
 - **cap-03.** Mide dónde cortar y manda un tercio a Constituyentes; se queda con el resto.
-- **cap-05.** Constituyentes confirma: fuera de todo lo natural; el sábado, en el porche, la astilla da tres grados y medio sobre el aire.
-- **cap-07.** La faja cortada; la misma cifra en la astilla y en S-114, y el termómetro: la astilla tibia, S-114 a la temperatura de la sala; Lucía apoya la palma desnuda («En el cincuenta y tres la midieron con la mano.») y no vuelve (P-143, P-145, P-150).
-- **cap-08.** RV-01. La estructura en capas por cuarta vez; la contaminación se cae (PF-06). Primera ausencia de Lucía (2 h 47 min): la mesa de la bomba de vacío deja de vibrar; la playa de 1945 que no podía conocer (R1, R2, R3, R5).
+- **cap-04.** Gancho: en el porche de Melipal, la astilla da tres grados y medio sobre el aire. **cap-05.** Diez minutos después, lo mismo; Constituyentes confirma: fuera de todo lo natural.
+- **cap-07.** RV-01, desde afuera. La faja cortada; la misma cifra en la astilla y en S-114 (PF-06 cae); el termómetro: la astilla tibia, S-114 a la temperatura de la sala; Lucía apoya la palma desnuda («En el cincuenta y tres la midieron con la mano.»), la mesa se calla y no vuelve; vuelve a las 2 h 47 min: «al tacto: tibia», «Había una chica pelada. Decía nombres.» (P-143, P-145, P-150, P-156; R1, R2, R3, R4, R5).
+- **cap-08.** RV-01, desde adentro: el registro de lo que vio, con la columna de unidades vacía; el último renglón, «Me estaban leyendo.» (P-037; R7, R13, R20).
 - **cap-09.** La planilla: guantes y pinza, nada; el péndulo de un kilo quieto en mitad del arco; el patrón de sesenta segundos, 25 min 40 s ("En un parte no se redondea"); Pedro ve las manos de su padre a los dieciocho y pierde 1 h 10 min; al ausente no se lo despierta (R2, R3, R4). La astilla pasa a Lucía, prestada.
 - **cap-10.** Ibarra le agarra la muñeca desnuda a Lucía y los dos pierden 24 minutos viendo lo mismo; ella lo anota en un ticket (R9, P-028).
 - **cap-12.** En Mar del Plata, 17 min 20 s: la profundidad explica casi todo y sobra un resto ("¿el mar?", PF-04). El Geiger cae a cero junto a la fuente; "No la anula, la congela" (R5, R6, PF-05 para ella). Filma y decide no publicar.
@@ -87,10 +89,10 @@ El lector cree que la quemaron, que la tiene la Armada o que está en H-41 (PF-0
 
 ### H-03. El topo
 No es una sorpresa: es una cuenta que Lucía tiene en cap-05 y elige no hacer (RV-05). El lector va adelante de ella.
-- **cap-01.** Lucía mide H-41 por fuera (fondo en las seis caras, frotis limpio) y pide una segunda persona para abrirla; el martes a media mañana Protección Radiológica viene con el retiro ya firmado por la gerencia; Kreimer llega detrás a protestar por ella, firma la custodia como asesor y le pide que firme; ella firma al lado de él, sin casillero para lo que midió (el formulario no tiene fecha ni margen: nada de "retirada por" ni de hora); «Lo que no se mide dos veces no existe, ¿no es lo que decís vos?», dicho por él y atribuido a ella (P-004, P-014; deriva de cap-01 v3, 2026-11-04).
-- **cap-03.** "Medilo en otro laboratorio."; el maestro que protegía al discípulo, contado como elogio (P-155); gancho: la sesión con el usuario de Lucía a las 3:12, descubierta el miércoles 22 a las 07:40 (P-002, P-104).
-- **cap-05.** Jueves 30: la filtración; acusa a Gastón (PF-02); a la noche, el pie de la figura 3 solo estaba en el PDF que le mandó a Kreimer; Dina Huapi: «Fui yo.», "para protegerte"; ella lo calla y no pregunta lo otro (P-015, P-016, P-096, P-155).
-- **cap-08.** Kreimer los ve juntos desde un auto y sonríe; ella lo saluda y no lo llama (vis. 1).
+- **cap-01.** Lucía mide H-41 por fuera y pide una segunda persona para abrirla; esa misma mañana Protección Radiológica viene con el retiro firmado por la gerencia; Kreimer llega detrás a protestar por ella y firma la custodia como asesor; ella firma al lado, sin casillero para lo que midió; «Lo que no se mide dos veces no existe, ¿no es lo que decís vos?», dicho por él y atribuido a ella (P-004, P-014).
+- **cap-03.** "Medilo en otro laboratorio."; «Sí. Por eso te las di.» (la única señal; sin parábola); gancho: la sesión con el usuario de Lucía a las 3:12, descubierta el miércoles 22 a las 07:40 (P-002, P-104).
+- **cap-05.** Jueves 30: la filtración; acusa a Gastón con la fila del registro (PF-02); a la noche, el pie de la figura 3 solo estaba en el PDF que le mandó a Kreimer; Dina Huapi: «Fui yo.», "para protegerte"; ella lo calla y no pregunta por las 03:12 (P-015, P-016, P-096, P-155). **cap-07.** Lunes 4: la faja descubierta; «Dejámelo a mí.»
+- **cap-08.** Kreimer le escribe que la revisión va bien; ella no le dice adónde se va (vis. 1).
 - **cap-10.** En el acta, H-41 no figura y Lucía da vuelta la hoja; Kreimer la "defiende" y nombra los fondos de la Fundación Pfister (vis. 1).
 - **cap-13.** En la foto de la visita de Caroline al Centro, Kreimer al lado de ella (vis. 1).
 - **cap-15.** La cita en el mirador: la cabaña, rendirse "como la otra vez", "los de la Marina"; la llave de su casa con la cinta verde, "por las plantas"; ella no pregunta cómo sabe (P-069, vis. 1).
@@ -130,10 +132,10 @@ El lugar y el testigo vivo son el mismo hilo: Tomás es el único que sabe dónd
 ### H-05. La Custodia y la extracción
 De la persecución administrada (Partes Uno y Dos) al plan con fecha (Parte Cuatro) y a la clausura (Cinco). La Custodia actúa en página o por su efecto en cada Parte; más de tres capítulos sin señal suya es alerta (`facciones.md` §6).
 - **cap-00.** Zubiría recibe el cajón, a Vogel y a Brandt; "Usted estaba de guardia"; 1952 y la cita del lunes en el muelle.
-- **cap-02.** La nota de Malena con la firma "A. Zubiría" en la cadena de custodia (el dato vino de Olaciregui, fuera) (P-012); Malena le contó al padrino la venta (P-153); esa madrugada, el hombre de guantes en la escalera de la casa vaciada: «Disculpe, capitán.» (P-079, P-141, P-152).
-- **cap-04.** Martes 28: el legajo de Zubiría "no está disponible" y el suboficial telefonea; al mediodía Olaciregui llama y a las cinco, el té: «Me dijo la nena» (P-117, P-153, P-049); el jueves a la noche llama "para saludar" y Pedro le miente (P-121).
+- **cap-02.** La nota de Malena con la firma "A. Zubiría" en la cadena de custodia (el dato vino de Olaciregui, fuera) (P-012); Malena le contó al padrino la venta (P-153); esa madrugada, el hombre de guantes, con llave, en la escalera de la casa vaciada: «Disculpe, capitán.» (P-079, P-141, P-152, P-159).
+- **cap-04.** Lunes 20: Pedro pregunta por el hombre en el café del puerto (Basualdo: «Esos son de Informaciones.»); al mediodía Olaciregui llama y a las cinco, el té: «Me dijo la nena» (P-160, P-153, P-049); el martes a la noche llama "para saludar" y Pedro le miente (P-121); en la ruta, la patente de un sedán blanco (P-002).
 - **cap-06.** Una lancha con las luces apagadas en el Brazo.
-- **cap-07.** El jueves 7 a la mañana, frente al hotel, el sedán blanco con la patente que Pedro anotó en Piedra del Águila el sábado 2; al mediodía Olaciregui llama y pregunta por la cadera del Tito (P-002, P-121).
+- **cap-07.** El domingo 3 al desayuno Olaciregui pregunta por la cadera del Tito; frente al hotel, el sedán de la patente de Piedra del Águila: Pedro le golpea el vidrio y se va (P-002, P-121). El lunes 4, el hombre de la escalera en la cabina del camión de la Armada que viene por el lote y se va vacío (P-162).
 - **cap-09.** El mismo sedán sale de la huella; la cabaña cerrada con dos vueltas y la planilla escuadrada; la astilla estaba en el bolsillo de Pedro (P-002).
 - **cap-10.** Allanamiento; suspensión; el hombre de guantes y la muñeca de Lucía; su terror (P-027).
 - **cap-11.** Olaciregui en la vereda: "Saludala a Lucía, que no se olvide de comer." "Tu viejo fue un buen marinero, Pedro. Cumplió."
@@ -160,7 +162,7 @@ De la persecución administrada (Partes Uno y Dos) al plan con fecha (Parte Cuat
 ### H-06. Wade Meridian
 Hollis visible desde la Parte Uno; Caroline y Dekker en persona desde cap-19.
 - **cap-06.** Un extranjero alto (Hollis) pregunta por "casas históricas, Inalco"; la pick-up de culata en la calle vacía.
-- **cap-08.** Una pick-up estacionada de culata frente al café de la calle Mitre (vis. 1).
+- **cap-08.** Bajo la primera nevada, una pick-up gris plomo de culata frente a la entrada del Centro (vis. 1).
 - **cap-10.** La Fundación Pfister ofrece fondos al Centro, por boca de Kreimer.
 - **cap-12.** La frase de la página de la Fundación ("pionero en la anulación de la inercia"); la pick-up de culata en la vereda del museo de Iriarte: Lucía anota la patente.
 - **cap-13.** La foto de la visita de Caroline al Centro, con Kreimer y un hombre de cuaderno de tapa dura; Hollis les cierra el paso en la barranca: "What are you carrying?"; ve dos personas inmóviles con los ojos abiertos (PF-05, P-052, P-053).
@@ -178,7 +180,7 @@ Hollis visible desde la Parte Uno; Caroline y Dekker en persona desde cap-19.
 - **cap-37.** Caroline ante el Senado: se saca un guante y lee una declaración de abogados (cierre).
 
 ### H-07. El Umbral
-- **cap-05.** Video viral de Ismael con su "piedra de Huemul": "la ciencia por fin nos da la razón"; "la nave" (P-044, RV-02 vis. 3).
+- **cap-08.** Video viral de Ismael con su "piedra de Huemul", en el teléfono de Facundo: "la ciencia por fin nos da la razón"; "la nave" (P-044, RV-02 vis. 3).
 - **cap-10.** En el video de Ismael, en el teléfono de uno de Administración (no en la tele del hall, 2026-11-05), Ismael defiende a "la física que nos dio la razón".
 - **cap-15.** Ismael anuncia la vigilia del solsticio con un miembro que "cruzó el Umbral"; correo de Nadia por su hermano (P-055).
 - **cap-17.** La historia de la piedra (el abuelo albañil, 1950); la primera noche: Ismael foco; la madre de Julián; Funes con un arma en la mochila (P-036, P-044, P-054).
@@ -196,6 +198,7 @@ Hollis visible desde la Parte Uno; Caroline y Dekker en persona desde cap-19.
 
 ### H-08. La cortina de Hitler
 La pista falsa más ruidosa del libro (PF-01) y la tesis de la Parte Cuatro: la cortina funcionó ochenta años.
+- **cap-05.** La filtración trae a Hitler pegado a la cifra: «¿La caja de Hitler en el Nahuel Huapi?», con una foto de la Casa Inalco (PF-01 entra en la Parte Uno por la prensa; P-020).
 - **epígrafes de la Parte Uno.** Los memos del FBI: MARINO, el "high personage", Inalco, los dieciséis del U-977, "los muebles del Führer", "We were looking for a man." (P-020, P-021, P-022, P-023, P-059).
 - **cap-06.** Hollis pregunta por Inalco; la panadera se ríe.
 - **cap-11.** Javier, con la astilla en la mesa: "Wer einen Mann sucht, sucht keine Kiste."; Rosa: "Hitler."; Malena trae los memos (P-021).
@@ -224,13 +227,13 @@ La pista falsa más ruidosa del libro (PF-01) y la tesis de la Parte Cuatro: la 
 - **cap-37.** Rechaza la credencial con retractación; la tumba con Susana ("Raúl"); en la sesión, 2003 primero y después las noches de su padre (P-042, P-058; cierre).
 
 ### H-10. Pedro y la Armada
-- **cap-02.** La guardia de cuatro frente al puerto; Informaciones Navales en la nota de su hija; le saca el recibo de las manos a Malena como su padre le sacó un papel a él; «Disculpe, capitán.»: es de la casa, y no llama a la guardia de la Base.
-- **cap-04.** La biblioteca de la Base: el legajo "no está disponible"; «Negativo.» a la cuota de su mentor; desobedece por primera vez: le miente y viaja contra el cardiólogo.
-- **cap-07.** «—Yo ya estuve acá —dijo Pedro—. De uniforme.» (P-018).
+- **cap-02.** Nada en la escollera; Informaciones Navales en la nota de su hija; le saca el recibo de las manos a Malena como su padre le sacó un papel a él; pelea en la escalera; «Disculpe, capitán.»: es de la casa, y no llama a la guardia de la Base.
+- **cap-04.** Busca él al intruso entre los suboficiales; «Negativo.» a la cuota de su mentor; desobedece por primera vez: le miente y viaja.
+- **cap-07.** «—Yo ya estuve acá —dijo Pedro—. De uniforme.» (P-018). Ve en el camión de la Armada al hombre que entró a la casa de su padre.
 - **cap-11.** "Cumplió." en boca de Olaciregui.
 - **cap-16.** "Usted es el muchacho del auto": en 1996 fue parte del rito (P-017).
 - **epígrafes de la Parte Tres.** Las notas de servicio, en el orden de la edición de Malena: 1996, 1997, 1984 sin decir qué puerta, 1990, 2016, 2019, 2021, 12 de julio de 2026 (RV-07, RV-05, RV-10, PF-11).
-- **cap-18.** El archivo: el parte del periscopio; "Freire, P. Candidato. No apto por exceso de escrúpulo."; la celda; el comunicado "antecedentes cardíacos y emocionales"; la cuota de Los Tilos paga por "un señor muy amable"; Javier: "Sin novedad, señor." (P-017, P-081).
+- **cap-18.** El archivo: el parte del periscopio; "Freire, P. Candidato. No apto por exceso de escrúpulo."; la celda; el comunicado "episodios de desorientación"; la cuota de Los Tilos paga por "un señor muy amable"; Javier: "Sin novedad, señor." (P-017, P-081).
 - **cap-20.** Le muestra a Malena las fotos y le dice el 96: "Manejé."; rechaza la oferta de Caroline; empieza a ganar a Valeria.
 - **cap-23.** Desmiente en la seccional, con su grado y su nombre, el acta del incendio que el miércoles dejó pasar (P-087).
 - **cap-25.** El sobre dicho en voz alta: su complicidad, firmada (P-018).
@@ -302,25 +305,25 @@ Hilo escondido (RV-11): casi todo en visibilidad 1 y 2. El lector no sabe que es
 
 ### H-15. La guardia
 Sostiene la pista falsa del sacrificio de Pedro (PF-11, por un canal por capítulo) y paga por Tomás.
-- **cap-02.** La guardia de cuatro; la cuota; "Usted estaba de guardia" en el cuaderno de Rosa; el minuto perdido con la astilla, que le echa al corazón; en la escalera, la caída y la pastilla debajo de la lengua, sin contarlas (P-039, P-040, P-115).
-- **cap-04.** El cardiólogo le prohíbe el viaje por teléfono; sale igual el viernes antes del alba (duerme en Neuquén por el corazón).
-- **cap-09.** Le cuenta a Lucía el minuto de abril, que le echó al corazón.
-- **cap-13.** Cinco horas en el frío; arritmia; "amnesia global transitoria" (P-040, PF-07).
-- **cap-18.** Noche en la celda con dolor en el brazo izquierdo; el comunicado (P-040).
-- **epígrafes de la Parte Tres.** 2016, la primera guardia de cuatro; 2019, dos stents; la nota del 12 de julio de 2026, en cap-23, sobre quién se queda de guardia (PF-11).
-- **cap-23.** Pedro toma doble dosis; Malena lo ve y no dice nada (P-040).
-- **cap-24.** "El doctor no lo deja viajar, mi hijo." Sale esa noche igual.
+- **cap-02.** La escollera de todas las mañanas (P-040, redefinida: el cuerpo de Pedro y el agua fría); la cuota; "Usted estaba de guardia" en el cuaderno de Rosa; el minuto perdido con la astilla, que se achaca al sueño; la pelea en la escalera (P-039, P-115).
+- **cap-04.** Cambia la cerradura con sus manos; maneja dos días hasta Bariloche y duerme en Neuquén.
+- **cap-09.** Le cuenta a Lucía el minuto de abril, que se achacó al sueño; vuelve de una hora diez entumecido.
+- **cap-13.** Cinco horas quieto en el frío; hipotermia leve; "amnesia global transitoria" (P-040, PF-07).
+- **cap-18.** Noche en la celda, en el frío del cemento; la rodilla; el comunicado, "episodios de desorientación" (P-040).
+- **epígrafes de la Parte Tres.** 2016, la primera guardia de cuatro y la primera mañana en el agua de la escollera; la nota del 12 de julio de 2026, en cap-23, sobre quién se queda de guardia (PF-11).
+- **cap-23.** Al alba, Pedro nada en el lago helado; Malena lo ve salir y no dice nada (P-040).
+- **cap-24.** "Con ese frío no se viaja, mi hijo." Sale esa noche igual.
 - **cap-26.** Hacia las cuatro, Pedro se queda de guardia en la ventana de la cocina del ahumadero, con la luz apagada; Facundo: "Siempre a esta hora." (P-039).
-- **cap-27.** "¿Cuánto aguanta un hombre de sesenta y cuatro con dos stents?"; Tomás oye la respuesta (PF-11; R11).
+- **cap-27.** "¿Cuánto aguanta un hombre de sesenta y cuatro en el agua a cinco grados, quieto?"; Tomás oye la respuesta (PF-11; R11).
 - **cap-28.** Escribe a mano su última nota de servicio, fechada el 12 de julio (la del epígrafe de cap-23).
-- **cap-29.** Llega con el pecho apretado.
+- **cap-29.** Llega empapado, con la rodilla rígida del viaje.
 - **cap-30.** 1984: la guardia que no contó, dicha por otro (PF-11).
 - **cap-31.** "Te lo prometo", a Malena, al segundo intento; "Alguien tiene que quedarse de guardia." (P-039, P-072).
 - **cap-32.** Pedro en el agua a cinco grados (PF-11 en su punto más alto; P-072 rota).
-- **cap-34.** Doble dosis a las 00:44; "Todavía no."; "Usted tiene a quién ir a ver los domingos."; cae en la nieve con el pecho; el que se queda es Tomás (PF-11 se desarma; P-039, P-040, P-041).
-- **cap-35.** El segundo infarto, confirmado; la angioplastia; los miligramos.
+- **cap-34.** Hipotérmico a las 00:44, la mano derecha que no cierra; "Todavía no."; "Usted tiene a quién ir a ver los domingos."; cae en la nieve; el que se queda es Tomás (PF-11 se desarma; P-039, P-040, P-041).
+- **cap-35.** La hipotermia grave y la mano derecha, con daño permanente; los grados.
 - **cap-36.** Pregunta abierta: si va a estar despierto para cuidarla.
-- **cap-37.** De guardia en la puerta del depósito, afuera de la cadena por el corazón.
+- **cap-37.** De guardia en la puerta del depósito, afuera de la cadena por la mano.
 - **cap-38.** Once días sin guardia a hora fija; esa noche duerme de corrido y nadie hace la guardia de cuatro (cierre).
 
 ### H-16. Los epígrafes
@@ -366,11 +369,11 @@ POV, lugar y fecha según las fichas. "Avanzan" lista los hilos que cambian de e
 | 01 | Lucía | Centro Atómico, 13-15/4 | H-01, H-03, H-09 | R-05, R-07 |
 | 02 | Pedro | Mar del Plata, casa del Puerto y Los Tilos, 18-20/4 | H-01, H-02, H-05, H-10, H-12, H-15 | R-02, R-03, R-06, R-16, R-18 |
 | 03 | Lucía | Centro Atómico y casa de Susana, 20-22/4 | H-01, H-03, H-09, H-11 | R-01, R-04, R-05, R-07, R-11 |
-| 04 | Pedro | Base, escribanía, Centro Naval y Los Tilos, 28/4-1/5 | H-05, H-10, H-12, H-15 | R-02, R-03, R-06, R-16, R-18 |
-| 05 | Lucía | Centro Atómico, Dina Huapi y Melipal, 29/4-2/5 | H-01, H-03, H-07, H-09 | R-01, R-04, R-05, R-11, R-15 |
+| 04 | Pedro | casa del Puerto, café del puerto, Centro Naval, Los Tilos, la ruta y el porche de Melipal, 20-23/4 | H-05, H-10, H-12, H-15 | R-02, R-03, R-06, R-16, R-18 |
+| 05 | Lucía | Melipal, Centro Atómico y Dina Huapi, 23-30/4 | H-01, H-03, H-08, H-09 | R-01, R-04, R-05, R-11, R-15 |
 | 06 | Tomás | Villa La Angostura, 3/5 | H-04, H-05, H-06, H-08 | R-08, R-09, R-10 |
-| 07 | Pedro | Melipal y Centro Atómico, 3 y 7/5 | H-01, H-05, H-10, H-15 | R-01, R-02, R-06 |
-| 08 | Lucía | Bariloche, 7-8/5 | H-01, H-03, H-06, H-09, H-12 | R-01, R-05, R-07 |
+| 07 | Pedro | Hotel, Centro Atómico y la barrera, 3-4/5 | H-01, H-05, H-10, H-15 | R-01, R-02, R-06 |
+| 08 | Lucía | Melipal, la Bustillo y Villa Los Coihues, 4-9/5 | H-01, H-03, H-06, H-09, H-12 | R-01, R-05, R-07 |
 | 09 | Pedro | Villa Los Coihues, 9-11/5 | H-01, H-05, H-15 | R-01, R-03 |
 | 10 | Lucía | Centro Atómico y Melipal, 13-15/5 | H-01, H-03, H-05, H-06, H-07, H-09, H-11, H-12, H-13 | R-01, R-04, R-05, R-07, R-11, R-15, R-17 |
 | 11 | Pedro | Los Tilos y Mar del Plata, 17-20/5 | H-02, H-05, H-08, H-10, H-14 | R-01, R-02, R-03, R-06, R-16, R-18 |

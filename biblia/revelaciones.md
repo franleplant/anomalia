@@ -119,7 +119,7 @@ Lo que cree el lector al empezar cap-19: el objeto proyecta recuerdos de quien l
 | el recibo "para su destrucción", guardado ochenta años (transcripto por única vez) | cap-02 | Pedro lo lee como prueba de obediencia; Malena lo quiere fotografiar | 3 | Javier obedeció y guardó el papel por miedo |
 | "un manual", entre los papeles de servicio atados con piolín | cap-02 | sin ningún rasgo; Pedro no desata el atado | 1 | un recuerdo de servicio |
 | "Eso es mío": Javier aprieta la foto de Amparo; la caja, con el atado sin tocar, queda en su ropero de Los Tilos | cap-02 (el *deck*, domingo 19) | todos miran la astilla tapada y oyen "Nicht ansehen" | 1 | un viejo y la foto de su mujer |
-| "El chico guardó la astilla" (la pregunta de Zubiría a Montiel al alba de 1945, dicha sin el signo; el prólogo no la deja oír) | cap-04 (29/4, 22.35, leída por Rosa el jueves 30); su dueño, en cap-13 (Lucía la oye en la caleta) | se lee como que habla de la astilla | 2 | Zubiría le hizo creer a Javier que la guardó él |
+| "El chico guardó la astilla" (la pregunta de Zubiría a Montiel al alba de 1945, dicha sin el signo; el prólogo no la deja oír) | cap-04 (20/4, 22.35, leída por Rosa el martes 21); su dueño, en cap-13 (Lucía la oye en la caleta) | se lee como que habla de la astilla | 2 | Zubiría le hizo creer a Javier que la guardó él |
 | la ficha "J. Freire. Testigo. Confiable.", con la línea de la revisión de 1970 debajo («Caja personal: recibo; pañuelo con piedra negra. Se deja.») | cap-18 | Pedro la lee como una humillación a su padre; la línea de 1970 no nombra el manual | 2 | la Custodia lo tenía controlado y le dejó la astilla a propósito |
 | "Lesen. Jemand soll lesen." (lo que Dalldorf le dijo a Javier en la playa; la primera entrada es del miércoles 1/7, 15.10, cuando le dan el cancionero del taller; no 16:20, que es la hora de P-095) | cap-24, apertura | Rosa la anota con la hora, entre otros fragmentos ("Dijo: la caja.") | 2 | otro delirio; un lector atento recuerda la playa |
 
@@ -153,7 +153,7 @@ Lo que cree el lector al empezar cap-24: la bitácora la tiene la Custodia, o es
 | pista | capítulo | cómo se esconde | vis. | qué cree el lector |
 |---|---|---|---|---|
 | H-41 se va con Protección Radiológica; Kreimer, que llegó a protestar por ella, firma la custodia como asesor | cap-01 | lo trae otro; él parece defenderla | 1 | burocracia |
-| Kreimer le asignó las cajas de 1997 sabiendo que eran las de Raúl: «Sí. Por eso te las di.» (es la única señal de cap-03 además de la historia de Brüninghaus; «Para que lo cierres vos» sale en la alfa: segunda evaluación de la parte-1, mejora 3) | cap-01, cap-03 | lo dice con ternura | 2 | un maestro que la quiere |
+| Kreimer le asignó las cajas de 1997 sabiendo que eran las de Raúl: «Sí. Por eso te las di.» (es la única señal de cap-03; la historia de Brüninghaus salió del libro en la tercera reescritura, 2026-11-05; «Para que lo cierres vos» sale en la alfa: segunda evaluación de la parte-1, mejora 3) | cap-01, cap-03 | lo dice con ternura | 2 | un maestro que la quiere |
 | "Lo que no se mide dos veces no existe": Kreimer se la dice a ella y se la atribuye a ella | cap-01, cap-03 | cariño de maestro | 2 | es la frase de Lucía |
 | la sesión con el usuario de Lucía a las 3:12 | cap-03, gancho | se sospecha de cualquiera | 2 | alguien la vigila; Gastón (PF-02) |
 | "Tu usuario no te lo toca nadie" | cap-05 | dicho como un favor | 2 | — |
