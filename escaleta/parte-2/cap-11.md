@@ -96,7 +96,8 @@ Ninguna.
 El lector aprende que Javier vio un lugar que no es Huemul ni la Patagonia (aunque nadie lo sabe todavía) y que la Custodia sabe dónde duerme Lucía. Ninguna pieza de la historia secreta.
 
 ## Recordatorios
-- **Rosa** (cap-04): reactivada por un acto (las fotocopias).
+- **Rosa** (cap-04): reactivada por un acto (las fotocopias). En cap-04 Pedro le prometió no traer más la piedra («—No la traigo más.»): poner la astilla en la mesa rompe esa promesa, y la escena lo sabe; Rosa lo cobra con una mirada o media línea antes de la mesa, y la decisión de la escena 1 incluye esa promesa rota (deriva de cap-04 v3, A-8).
+- **Los domingos** (cap-04: «Era el primer domingo que iba a faltar a Los Tilos.»): hasta el 26 de abril Pedro no faltó nunca; faltó el 26/4, el 3/5 y el 10/5. Si alguien los cuenta, son esos tres (A-7).
 - **Olaciregui** (cap-07, por teléfono): en persona, con la mano que da con las dos.
 - **La casa del Puerto** (cap-04): el cartel.
 

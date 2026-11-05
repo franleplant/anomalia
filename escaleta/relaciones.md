@@ -215,7 +215,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 
 ## R-06. Pedro y Olaciregui
 
-**Empieza** para el lector en cap-02 (el nombre de Olaciregui en el teléfono, que Pedro no llama, y "el padrino" en boca de Malena) y en persona en cap-04 (el té del martes 28); para ellos, en 1984, cuando Olaciregui lo puso de guardia en la puerta del galpón de buzos. **Termina** en cap-36: Olaciregui custodiado calla ante la jueza y Pedro declara. El mentor que lo eligió porque miraba para adelante y lo descartó en 1996 por escrúpulo; padrino de Malena.
+**Empieza** para el lector en cap-02 (el nombre de Olaciregui en el teléfono, que Pedro no llama, y "el padrino" en boca de Malena) y en persona en cap-04 (el té del lunes 20); para ellos, en 1984, cuando Olaciregui lo puso de guardia en la puerta del galpón de buzos. **Termina** en cap-36: Olaciregui custodiado calla ante la jueza y Pedro declara. El mentor que lo eligió porque miraba para adelante y lo descartó en 1996 por escrúpulo; padrino de Malena.
 
 **Lo que se ocultan.**
 - **Olaciregui a Pedro:** 1984 visto desde su lado; la ficha "no apto por exceso de escrúpulo"; que el sobre de 1997 destruyó a Raúl; que pagó la cuota de Los Tilos; que el dato del lote se lo pasó a Malena; que lo hace seguir.
@@ -504,7 +504,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | cap | beat | estado |
 |---|---|---|
 | 02 | (Fuera.) El sábado 18 ella lo llama y le cuenta que su padre vende y vacía la casa (P-153); el domingo la nota sale con la firma de Zubiría; a la noche miente a su padre sobre de dónde salió el dato. | padrino |
-| 04 | (A distancia.) Él la nombra en el té: «Me dijo la nena», «Salió lindo lo de la nena.» | — |
+| 04 | (A distancia.) Él la nombra en el té: «Me dijo la nena», «Salió lindo lo de la nena.», «Me lo mandó ella.»: Malena le manda lo que publica (beat fuera de página; deriva de cap-04 v3, A-5). | — |
 | 11 | (A distancia.) "Mi ahijada escribe muy bien"; ella: "Una fuente." | — |
 | 20 | Lo fotografía con Caroline en el bar de un hotel y le cuenta a su padre que el dato salió de él. | ella lo investiga |
 | 30 | Ella publica MARINO; él no la nombra en el muelle, pero la amenaza la incluye. | — |

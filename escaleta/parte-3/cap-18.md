@@ -118,7 +118,9 @@ Ninguna.
 Piezas de la historia secreta: HS-07 (el parte del 18 de julio, por el documento); HS-13, parcial (la revisión de la caja de Javier en 1970 y la astilla que se deja, por la línea debajo de la ficha; la lista de custodios, el procedimiento de 1953, la ficha de 1996; no qué es un bautismo ni dónde está la galería).
 
 ## Recordatorios
-- **Javier y Rosa** (última escena en persona en cap-11): un acto cada uno (el parte, el caldo guardado).
+- **Javier y Rosa** (última escena en persona en cap-11): un acto cada uno (el parte, el caldo guardado). Si la página cuenta los domingos que Pedro faltó, cuenta desde el 26 de abril, el primero (cap-04; deriva de cap-04 v3, A-7).
+- **El cuaderno de Rosa, del lado de la Custodia** (cap-04): desde el lunes 20 Olaciregui sabe que existe y que Javier habla «Cosas del servicio. Algunas en alemán.» («Guardá ese cuaderno»); nada en Los Tilos lo trata como un secreto que la Custodia ignora (A-4).
+- **Basualdo** (cap-04): se conocen de los noventa, cuando le subía carpetas a la oficina de Pedro; lo trata como al oficial al que le llevaba papeles, sin presentarse y sin confianza de más (A-12). La ficha del legajo («pregunta en el café del puerto…») puede llevar también lo que Pedro dijo en voz alta en la mesa: que hasta el domingo estaba en la casa de su padre (A-6).
 - **La cuota** (cap-02, cap-11): lo que Pedro prometió en cap-02 fue «a principios de mayo», «El lunes cuatro, seguro.», y no llegó (cap-11: Olaciregui paga el atraso el martes 19). Si administración nombra una fecha, es esa.
 - **Olaciregui** (cap-14, POV Tomás): reactivado con su manía (la mano con las dos, el regalo chico).
 - **El recibo y la astilla:** la astilla está con Lucía en Capilla; Pedro se toca el bolsillo vacío en la celda (un gesto, no una frase).

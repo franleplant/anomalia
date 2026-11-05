@@ -104,6 +104,7 @@ El lector aprende que la bitácora del U-530 existe, que estuvo ochenta años co
 - **Javier** (último en escena en cap-18, "Sin novedad, señor"): la mano a la gorra que no tiene, la silla vuelta hacia la ventana del lado del mar, "cabo".
 - **Valeria** (cap-20): no aparece; entra como la razón por la que Pedro no fotografía (le sigue el teléfono).
 - **La cuota de Los Tilos** (cap-18, alguien la pagó): la recepcionista.
+- **El cuaderno de Rosa** (cap-04): la Custodia sabe que existe desde el 20 de abril («Guardá ese cuaderno»); si la escena lo roza, Pedro lo sabe (deriva de cap-04 v3, A-4). La promesa de cap-04 a Rosa («No la traigo más.») no pesa acá: la astilla no está en el capítulo.
 - ***Nicht ansehen*** (cap-08; deriva de cap-08 v3, A-3): Pedro no sabe alemán, pero desde cap-08 sabe lo que dicen las dos palabras («No mirarla. Más o menos.», se lo dijo Lucía). En el gancho las reconoce y sabe qué dicen; lo que no sabe es por qué su padre las escribió subrayadas. Eso es lo que explica cap-26.
 
 ## Exposición
