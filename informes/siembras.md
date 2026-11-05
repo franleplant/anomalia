@@ -2,7 +2,7 @@
 
 Generado por `herramientas/libro.py siembras`. Una siembra perdida es bloqueante: el escritor la restaura como corrección.
 
-- Promesas: 167 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 125
+- Promesas: 167 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 88
 
 ## Perdidas
 
