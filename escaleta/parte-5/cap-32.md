@@ -45,7 +45,7 @@ Miércoles 22 de julio de 2026, de las 19:15 a las 22:12. El Brazo Última Esper
 
 ## Beats
 1. **Apertura, en acción.** Por los prismáticos, en la ladera iluminada, un contratado de casco amarillo que tira de una soga con la cara vuelta hacia el bosque tropieza, cae de rodillas y no se levanta: queda quieto, con los ojos abiertos, mientras los otros le pasan por al lado sin mirarlo. Pedro baja los prismáticos. En el bote del vecino, apagado, a trescientos metros de la playa, Tomás al timón, Lucía con la planilla bajo la campera.
-2. Lo que se ve desde el agua: los reflectores, el generador, el camino de tablones y rodillos que baja de la boca de tierra a la playa, el malacate en la barcaza amarrada con la rampa baja. Los contratados cargan "como los alemanes", piensa Pedro, y se acuerda de la mano abierta de su padre sobre la caja en Los Tilos (cap-07), no de 1945.
+2. Lo que se ve desde el agua: los reflectores, el generador, el camino de tablones y rodillos que baja de la boca de tierra a la playa, el malacate en la barcaza amarrada con la rampa baja. Los contratados cargan "como los alemanes", piensa Pedro, y se acuerda de la mano abierta de su padre sobre la astilla tapada, encima de la lata, en el *deck* de Los Tilos (cap-02), no de 1945.
 3. Pedro cuenta hombres, armas y cajones con los prismáticos, y cada vez que el casco le entra en el campo baja el ocular a los hombres: lo del domingo (cap-30) ya está aplicado, no se vuelve a aprender. Lo que no sabe es cuánto le falta al casco; no lo mira para saberlo. Tomás, sin mirar: "Ahora está en la rampa. El malacate cambió de ruido." Pedro no levanta los prismáticos para comprobarlo: se lo cree.
 4. Ibarra, con guantes de cuero, entra al túnel cargando tres cajones uno por uno. Tomás, sin levantar la vista del agua: "Tres." (P-026; eco de los tres cajones que contó en 1952.)
 5. Hacia las 21:00, arriba, en la huella, unos faros que bajaban se detienen y quedan cruzados; un bocinazo largo; después nada. Pedro: "Funes." Lucía anota la hora en la planilla: la huella quedó cortada por una camioneta atravesada.
@@ -115,7 +115,7 @@ El lector aprende que el ataque de Wade es un plan y no un error: cortar el cabl
 - **Caroline** (cap-20; el helicóptero de cap-30 fue de lejos): los guantes de cuero fino, vistos desde lejos en la segunda lancha.
 - **Ibarra** (cap-30): los guantes de cuero, y que cuenta dos veces.
 - **Hollis** (cap-30): estaciona de culata también las lanchas; mastica chicle de nicotina (lo ve Pedro con los prismáticos).
-- **La mano abierta de Javier sobre la caja** (cap-07): el recuerdo que Pedro tiene al ver a los contratados.
+- **La mano abierta de Javier sobre la astilla tapada, encima de la lata** (cap-02): el recuerdo que Pedro tiene al ver a los contratados.
 
 ## Exposición
 - **NECESARIO 1.** Por qué esa noche y por qué la Custodia sigue: la jueza llega a las diez con buzos; hundido, nadie prueba qué era; con la jueza frente a dos muertos y un casco, se prueba todo. Vía: **conflicto** (Olaciregui ordena "Seguí." sin explicarlo; Pedro lee la razón en una línea de pensamiento, con lo que Olaciregui le dijo en cap-30, y le contesta que con la rampa ocupada no se zarpa).
