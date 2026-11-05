@@ -103,7 +103,7 @@ El marcador de fin es también el informe de la fase: qué se hizo, decisiones, 
 Además, el escritor lee la ficha, el dossier, la última escena del capítulo anterior y, solo si la ficha dice **Revelación**, esa pieza de `biblia/historia-secreta.md`.
 
 ### Medir sin bloquear
-`libro.py metricas` y el tablero muestran por capítulo: largo medio y coeficiente de variación de las oraciones, largo medio de los párrafos, proporción de diálogo, símiles, palabras de la sección 1.2 de la guía (con conjugaciones, por capítulo y en el libro), marcas de cautela, adverbios en *-mente*, palabras contra el objetivo de la ficha, tipos de apertura y de cierre. Cada capítulo se compara con la media del libro y con la referencia humana; más de 2σ se le avisa al editor editorial y al editor de estilo, nunca bloquea. `libro.py repeticiones` agrega ecos de cinco palabras o más entre dos capítulos, familias de imágenes y manías de personaje. Un capítulo por encima del 130 % de su objetivo se le avisa al editor estructural para cortes.
+`libro.py metricas` y el tablero muestran por capítulo: largo medio y coeficiente de variación de las oraciones, largo medio de los párrafos, proporción de diálogo, símiles, palabras de la sección 1.2 de la guía (con conjugaciones, por capítulo y en el libro), marcas de cautela, adverbios en *-mente*, palabras contra el objetivo de la ficha, tipos de apertura y de cierre. Cada capítulo se compara con la media del libro y con la referencia humana; más de 2σ se le avisa al editor editorial y al editor de estilo, nunca bloquea. `libro.py repeticiones` agrega ecos de cinco palabras o más entre dos capítulos, familias de imágenes y manías de personaje. Un capítulo por encima del 120 % de su objetivo se le avisa al editor estructural para cortes.
 
 ### Archivos compartidos
 - El ledger lo escribe solo continuidad; las lecciones, solo el editor de estilo; la hoja de estilo, solo el corrector en modo hoja. Esos pasos corren de a uno.
@@ -235,7 +235,7 @@ Capítulo por capítulo en orden de lectura: la prosa necesita la continuidad de
 **Por capítulo**
 1. **Dossier** (investigador), con su auditoría de fuentes en otra llamada → `informes/auditoria-fuentes-ID.md`. Los dossiers van dos o tres capítulos adelantados, en paralelo.
 2. **Primera versión**: `libro.py contexto ID`; escritor modo 1 → `ID-plan.md` y `ID-v1.md`. Si escribe `ID-problemas.md`, el arquitecto corrige la ficha y se repite. Si no existe `v1`, el paso falla.
-3. **Extensión**: si `v1` tiene menos del 80 % del objetivo, el escritor completa sobre una versión nueva.
+3. **Extensión**: si `v1` tiene menos del 70 % del objetivo, el escritor completa sobre una versión nueva.
 4. **Revisión**, en paralelo sobre la última versión, que nadie edita mientras tanto:
    - continuidad (modo revisión) → `ID-vX-continuidad.md`;
    - investigador (verificación de hechos) → `ID-vX-hechos.md`;

@@ -669,7 +669,7 @@ async function capituloBorrador(id, o = {}) {
       const st = await C(`informes ${r.map(q).join(' ')}`)
       if (st[r[0]].existe && r.slice(1).some(x => st[x].existe)) v = v - 1
     }
-    if (info.versiones.length === 1 && info.objetivo && info.palabras < 0.8 * info.objetivo) {
+    if (info.versiones.length === 1 && info.objetivo && info.palabras < 0.7 * info.objetivo) {
       const vE = await nuevaVersion(id, v)
       await rol('escritor', `Modo 1, extensión: \`${bor(id, vE)}\` (copia de v${v}) tiene ${info.palabras} palabras y la ficha pide ${info.objetivo}. Completá con Edit sobre esa copia, dramatizando las escenas que quedaron cortas o resumidas según \`borradores/${info.carpeta}/${id}-plan.md\`; no infles.`, { label: `extensión ${id} v${vE}` })
       v = vE
@@ -725,7 +725,7 @@ async function capituloBeta(id, completo, t, marca) {
       c = await C(`cambio ${id} ${mejor} ${vN}`)
       if (c.cambiado > 0.35 && !c.justificada) aviso(`${id} v${vN}: la edición mínima también cambió el ${Math.round(c.cambiado * 100)} %; decide el juez`)
     }
-    if (info0.objetivo && c.palabras_despues < 0.8 * info0.objetivo) aviso(`${id} v${vN}: ${c.palabras_despues} palabras, menos del 80 % del objetivo (${info0.objetivo})`)
+    if (info0.objetivo && c.palabras_despues < 0.7 * info0.objetivo) aviso(`${id} v${vN}: ${c.palabras_despues} palabras, menos del 70 % del objetivo (${info0.objetivo})`)
     const ver = await juzgar(id, mejor, vN, true)
     regresiones = ver.dir
     if (ver.ganador === mejor) {

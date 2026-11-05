@@ -662,10 +662,10 @@ def cmd_tablero():
         obj = objetivo(i) if c else None
         alertas = []
         if obj and n:
-            if n < 0.8 * obj:
-                alertas.append("⚠ <80%")
-            if n > 1.3 * obj:
-                alertas.append("✂ >130%")
+            if n < 0.7 * obj:
+                alertas.append("⚠ <70%")
+            if n > 1.2 * obj:
+                alertas.append("✂ >120%")
         if n > 7000:
             alertas.append("✂ >7000")
         deriva = med["capitulos"].get(i, {}).get("alertas", [])
@@ -682,8 +682,8 @@ def cmd_tablero():
             f"| {obj or ''} | {f'{n / obj:.0%}' if obj and n else ''} | {' '.join(alertas)} "
             f"| {', '.join(deriva)} | {pend} | {'; '.join(pts)} |")
     escribir(RAIZ / "informes" / "tablero.md",
-             "# Tablero\n\nGenerado por `herramientas/libro.py tablero`. ⚠ = menos del 80 % de la extensión objetivo; "
-             "✂ = más del 130 % o más de 7.000 palabras (al editor estructural, para cortes). «Deriva» = medidas a más "
+             "# Tablero\n\nGenerado por `herramientas/libro.py tablero`. ⚠ = menos del 70 % de la extensión objetivo; "
+             "✂ = más del 120 % o más de 7.000 palabras (al editor estructural, para cortes). «Deriva» = medidas a más "
              "de 2σ de la media del libro o de la referencia humana (ver `informes/metricas.md`): informan, no bloquean.\n\n"
              f"**Palabras totales:** {total}\n\n"
              "| ID | parte | ficha | dossier | versiones | mejor | cerrado | palabras | objetivo | % | extensión "
@@ -1411,10 +1411,10 @@ def medir_libro(ids=None):
                     al.append(f"{k}{'↑' if m[k] > medias[k] else '↓'}")
                 if ref and desvios[k] and abs(m[k] - ref[k]) > 2 * desvios[k]:
                     al.append(f"ref:{k}{'↑' if m[k] > ref[k] else '↓'}")
-        if m["vs_objetivo"] and m["vs_objetivo"] < 0.8:
-            al.append("extensión<80%")
-        if m["vs_objetivo"] and m["vs_objetivo"] > 1.3:
-            al.append("extensión>130%")
+        if m["vs_objetivo"] and m["vs_objetivo"] < 0.7:
+            al.append("extensión<70%")
+        if m["vs_objetivo"] and m["vs_objetivo"] > 1.2:
+            al.append("extensión>120%")
         al += [f"léxico:{w}×{x}" for w, x in m["_lexico"].items() if x > 1]
         m["alertas"] = al
     lex_libro = Counter()

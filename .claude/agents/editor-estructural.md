@@ -26,7 +26,7 @@ Nadie puede leer el libro entero de una vez. Cuando la tarea es el libro complet
 9. **Repeticiones entre capítulos**: imágenes y familias de imágenes (no solo frases iguales), gestos, manías, estructuras de escena.
 10. **Epígrafes**: si cuentan su segunda historia.
 11. **Comienzo y final** de la Parte o del libro, y la última línea.
-12. **Extensión**: capítulos por encima del 130 % de su objetivo (el tablero los marca) y tramos que se pueden cortar; proponé cortes con una cifra de palabras.
+12. **Extensión**: capítulos por encima del 120 % de su objetivo (el tablero los marca) y tramos que se pueden cortar; proponé cortes con una cifra de palabras.
 
 ## Lógica (buscar dónde se cae)
 13. **Agujeros**: cosas que no pueden pasar como están; cronologías imposibles; información que alguien no podría tener.

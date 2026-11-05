@@ -38,7 +38,7 @@ Leé esto, en este orden, y nada más:
 2. **Prosa**: escribí el capítulo completo en `borradores/<carpeta>/ID-v1.md`, con el título en la primera línea (`# Título`, con mayúscula solo inicial). Solo prosa.
    - Las escenas se dramatizan, no se resumen. Nada de "durante las horas siguientes discutieron…" en lugar de la discusión.
    - Si la ficha pide más de 6.000 palabras, escribí en dos tandas: primero las escenas hasta la mitad con Write, después el resto agregándolo al final con Edit.
-3. **Extensión**: el capítulo tiene que tener al menos el 80 % de la extensión de la ficha y no pasar del 130 %. Si no llega, agregá lo que falta dramatizando, no inflando. Si el brief te pide completar una versión ya escrita, hacelo con Edit sobre la copia que te indican.
+3. **Extensión**: el capítulo tiene que tener al menos el 70 % de la extensión de la ficha y no pasar del 120 %; la extensión de la ficha es un techo orientativo, no una meta: mejor corto y que avance que largo y descriptivo. Si no llega, agregá lo que falta dramatizando, no inflando. Si el brief te pide completar una versión ya escrita, hacelo con Edit sobre la copia que te indican.
 4. Releé buscando lo de la sección 6 de la guía y lo de `lecciones.md`, y corregilo.
 
 ## Modo 2: revisión dirigida (creativa, va al juez)
