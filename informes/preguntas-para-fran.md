@@ -2,20 +2,23 @@
 
 Generado por `herramientas/libro.py preguntas`: todo lo marcado NO VERIFICADO, cada DUDA del corrector sin resolver, cada bloqueante pendiente y cada PROPUESTA. Una línea resuelta se marca RESUELTO en su archivo y desaparece de acá.
 
-## BLOQUEANTE PENDIENTE (10)
+## BLOQUEANTE PENDIENTE (13)
 
 - `informes/pendientes.md:18`: - cap-00: CORREGIR sin resolver (12, ver borradores/prologo/cap-00-v6-mecanico.md) · cerrado-con-pendientes
-- `informes/pendientes.md:19`: - cap-01: CORREGIR sin resolver (2, ver borradores/parte-1/cap-01-v6-mecanico.md) · cerrado-con-pendientes
-- `informes/pendientes.md:20`: - cap-02: CORREGIR sin resolver (6, ver borradores/parte-1/cap-02-v6-mecanico.md) · cerrado-con-pendientes
-- `informes/pendientes.md:21`: - cap-03: CORREGIR sin resolver (3, ver borradores/parte-1/cap-03-v6-mecanico.md) · cerrado-con-pendientes
-- `informes/pendientes.md:22`: - cap-03: siembra perdida: P-034 · cerrado-con-pendientes
-- `informes/pendientes.md:23`: - cap-05: CORREGIR sin resolver (7, ver borradores/parte-1/cap-05-v6-mecanico.md) · cerrado-con-pendientes
-- `informes/pendientes.md:24`: - cap-05: CORREGIR sin resolver (4, ver borradores/parte-1/cap-05-v12-mecanico.md) · cerrado-con-pendientes
-- `informes/pendientes.md:25`: - cap-06: CORREGIR sin resolver (1, ver borradores/parte-1/cap-06-v6-mecanico.md) · cerrado-con-pendientes
-- `informes/pendientes.md:26`: - cap-07: CORREGIR sin resolver (2, ver borradores/parte-1/cap-07-v6-mecanico.md) · cerrado-con-pendientes
-- `informes/pendientes.md:27`: - cap-07: CORREGIR sin resolver (3, ver borradores/parte-1/cap-07-v12-mecanico.md) · cerrado-con-pendientes
+- `informes/pendientes.md:28`: - cap-01: CORREGIR sin resolver (2, ver borradores/parte-1/cap-01-v6-mecanico.md) · cerrado-con-pendientes
+- `informes/pendientes.md:29`: - cap-02: CORREGIR sin resolver (2, ver borradores/parte-1/cap-02-v6-mecanico.md) · cerrado-con-pendientes
+- `informes/pendientes.md:30`: - cap-02: CORREGIR sin resolver (1, ver borradores/parte-1/cap-02-v12-mecanico.md) · cerrado-con-pendientes
+- `informes/pendientes.md:31`: - cap-03: CORREGIR sin resolver (1, ver borradores/parte-1/cap-03-v6-mecanico.md) · cerrado-con-pendientes
+- `informes/pendientes.md:32`: - cap-03: CORREGIR sin resolver (2, ver borradores/parte-1/cap-03-v12-mecanico.md) · cerrado-con-pendientes
+- `informes/pendientes.md:33`: - cap-03: siembra perdida: P-142 · cerrado-con-pendientes
+- `informes/pendientes.md:34`: - cap-04: CORREGIR sin resolver (3, ver borradores/parte-1/cap-04-v6-mecanico.md) · cerrado-con-pendientes
+- `informes/pendientes.md:35`: - cap-05: CORREGIR sin resolver (5, ver borradores/parte-1/cap-05-v6-mecanico.md) · cerrado-con-pendientes
+- `informes/pendientes.md:36`: - cap-05: CORREGIR sin resolver (6, ver borradores/parte-1/cap-05-v12-mecanico.md) · cerrado-con-pendientes
+- `informes/pendientes.md:37`: - cap-07: BLOQUEANTE continuidad (1, ver borradores/parte-1/cap-07-v5-continuidad.md) · cerrado-con-pendientes
+- `informes/pendientes.md:38`: - cap-07: CORREGIR sin resolver (4, ver borradores/parte-1/cap-07-v6-mecanico.md) · cerrado-con-pendientes
+- `informes/pendientes.md:39`: - cap-07: CORREGIR sin resolver (8, ver borradores/parte-1/cap-07-v12-mecanico.md) · cerrado-con-pendientes
 
-## NO VERIFICADO (1243)
+## NO VERIFICADO (1244)
 
 - `dossiers/cap-00.md:6`: Convención: **HECHO** lleva fuente. **CÁLCULO PROPIO** dice con qué se calculó y qué margen tiene. **NO VERIFICADO** = lo busqué y no lo encontré con fuente; no se usa como hecho. **PROPUESTA** = invención nueva que tiene que aprobar el arquitecto o Fran.
 - `dossiers/cap-00.md:28`: - **Dentro de la caleta:** "extensas playas limosas y cangrejales", con chorlos y playeros; dunas y acantilados con colonias de loro barranquero, con la mayor concentración **de octubre a marzo**; un apostadero de lobos marinos de un pelo unos 4 km al oeste de Punta Mejillón (gobierno de Río Negro, 
@@ -825,11 +828,10 @@ Generado por `herramientas/libro.py preguntas`: todo lo marcado NO VERIFICADO, c
 - `escaleta/alternativas/titulo.md:37`: - *The Missing Hours* (Arrow, ISBN 9781784752644) aparece en una librería española solo con el título en inglés; no encontré una traducción titulada *Las horas que faltan* (NO VERIFICADO). https://www.pasajeslibros.com/libros/the-missing-hours/9781784752644/ (4)
 - `escaleta/alternativas/titulo.md:61`: - *Los testigos*, Felipe Foncea (Letrame, 2022, 158 páginas; el autor la fecha en 2020), según los resultados de búsqueda; la ficha de Amazon no abrió (NO VERIFICADO).
 - `escaleta/epilogo/cap-99.md:155`: 1. **Shark Island y Lüderitzbucht, 1905-1907:** si la administración del campo cedía prisioneras a casas particulares de oficiales o colonos (NO VERIFICADO en la biblia). Si hubo sobrevivientes nama de la isla liberados o trasladados (1907-1908) que pudieran contar lo que pasó adentro (la hermana de
-- `escaleta/estado-hilos/cap-07.md:193`: - **NOTAS que el texto cerrado conserva** (N-4, N-6, N-8, decididas): la cara de Pedro sostiene el reproche de S.I.N.; la ironía del trébol es de Pedro; «dos horas en la vereda» es exageración de Lucía. «Lucía sacó…» lleva sujeto (N-2); «una lata de galletitas» (N-7); la patente «debajo del kilometr
-- `escaleta/estado-hilos.md:193`: - **NOTAS que el texto cerrado conserva** (N-4, N-6, N-8, decididas): la cara de Pedro sostiene el reproche de S.I.N.; la ironía del trébol es de Pedro; «dos horas en la vereda» es exageración de Lucía. «Lucía sacó…» lleva sujeto (N-2); «una lata de galletitas» (N-7); la patente «debajo del kilometr
+- `escaleta/estado-hilos/cap-05.md:203`: - **A-12. Gastón.** La campera roja; los datos de Hermanus «de la noche del lunes» (27/4), cuarenta nanoteslas (NO VERIFICADO contra la actividad real; cap-22 usa la tormenta real como duda); desde el viernes 1 en el galpón, arma y desarma la estación. Facundo es su marido. «Veinticinco años» de ami
 - `escaleta/parte-5/cap-35.md:16`: - **El cementerio de Villa La Angostura** (NO VERIFICADO: dossier) **y la orilla del Brazo frente a la casa quemada** (lunes 27). Detalles de §5: la ceniza, la chapa retorcida, el reloj de pared derretido; el Brazo de día, quieto. Hace de **espejo**: Tomás tiene una tumba con nombre, que su padre no
 - `escaleta/parte-5/cap-36.md:140`: 1. **Sanción administrativa a un capitán de navío retirado** por declaraciones públicas: qué mecanismo le quita honores y el derecho a vestir el uniforme, cómo se notifica y en cuántos días (`personajes.md`, Pedro: NO VERIFICADO; lo fija este dossier).
-- `escaleta/plan-general.md:39`: | 1905-1907 | Lüderitzbucht y Shark Island | Una prisionera nama de la isla cría en la casa de un oficial de la Schutztruppe a su hijo, Ewald Vogel; le canta; vuelve a la isla a morir y en esa casa nadie la nombra más | el campo de Shark Island es HECHO; la cesión a casas particulares, NO VERIFICADO
+- `escaleta/plan-general.md:41`: | 1905-1907 | Lüderitzbucht y Shark Island | Una prisionera nama de la isla cría en la casa de un oficial de la Schutztruppe a su hijo, Ewald Vogel; le canta; vuelve a la isla a morir y en esa casa nadie la nombra más | el campo de Shark Island es HECHO; la cesión a casas particulares, NO VERIFICADO
 - `informes/auditoria-fuentes-anomalia-atlantico-sur.md:7`: Nota de método: a mitad de la auditoría se agotó el cupo de búsquedas web de la sesión. Lo que quedó sin fuente alternativa bajó a NO VERIFICADO en el archivo y puede reabrirse en otra llamada.
 - `informes/auditoria-fuentes-anomalia-atlantico-sur.md:19`: | 7 | Orcadas modernizado con el BGS y el Instituto Real Meteorológico de Bélgica (citado a Gianibelli 2013) | PDF | el artículo no lo menciona | NO DICE ESO, bajado a NO VERIFICADO |
 - `informes/auditoria-fuentes-anomalia-atlantico-sur.md:20`: | 8 | Pilar con "magnetogramas fotográficos" (citado a Gianibelli 2013) | PDF | dice "registros analógicos", no "fotográficos" | NO DICE ESO, bajado a NO VERIFICADO |
@@ -1251,6 +1253,7 @@ Generado por `herramientas/libro.py preguntas`: todo lo marcado NO VERIFICADO, c
 - `informes/auditoria-fuentes-uritorco.md:78`: | 54 | La Huella fue un montaje | Wikipedia "Capilla del Monte" | "this event is believed to have been staged" | VERIFICADO (sin fuente en Wikipedia; ya NO VERIFICADO) |
 - `informes/auditoria-fuentes-uritorco.md:83`: Billiken ("Nunca pudo comprobarse"), WeatherAPI, el diario cuyano del "bastón de piedra" de 1934, la nota del año 2000 y el ex bombero sobre el montaje, MinutoUno sobre Madonna, Inquirer sobre el cierre del 20 al 22, el sitio turístico de 1.970 m y el libro de la UNC sobre Terrera. El archivo ya las
 - `informes/auditoria-fuentes-uritorco.md:86`: - Revisados: 56 datos. VERIFICADO: 36. UNA SOLA FUENTE o NO DICE ESO sobre personas reales: 20, de los cuales 4 ya estaban marcados NO VERIFICADO (filas 3, 11, 14 y 26) y 15 bajaron ahora a NO VERIFICADO en `investigacion/uritorco.md` (filas 1, 4, 6, 7, 8, 10, 17, 18, 19, 20, 21, 23, 24, 25 y 27). L
+- `informes/critica-continuidad-parte-1.md:45`: ### 3.5 NOTA: hechos para verificar (NO VERIFICADO)
 - `informes/riesgos-personas-reales.md:70`: - **Hanna Lewin.** El riesgo con una víctima no es la difamación sino la ofensa: que un descendiente encuentre a su abuela en un libro con un pasado inventado. El nombre no coincide con ninguna víctima documentada de Breslau nacida en 1925 que haya aparecido en las búsquedas, pero no consulté a fond
 - `informes/riesgos-personas-reales.md:75`: NO VERIFICADO: 1 (homónimos de Hanna Lewin en Yad Vashem).
 - `decisiones.md:68`: | 2026-11-02 | **Sacrificio: alternativa 1 de `sacrificio.md` (ELEGIDA), Tomás, puesto en la playa del final 3.** A las 2:14 para su reloj, dice "Me acuerdo de todo" y sostiene con el núcleo la ladera que cae y el casco, 41 minutos, mientras sacan a los ausentes; "Usted tiene a quién ir a ver los do
@@ -1259,35 +1262,48 @@ Generado por `herramientas/libro.py preguntas`: todo lo marcado NO VERIFICADO, c
 - `decisiones.md:1339`: | 2026-11-05 | **N-3, la oficina de turismo: se corrige el capítulo, como corrección sin juez.** El dossier y `cap-06-v1-hechos.md` (Dudosos, 3) dan la oficina cerca de la terminal, no adentro: «Pregunte en turismo, en la terminal, que tienen el mapa.» → «Pregunte en turismo, por la terminal, que ti
 - `decisiones.md:1355`: | 2026-11-05 | **N-1, N-2, N-3, N-5, N-7, N-9, N-10 y N-12: se corrigen en el capítulo, como corrección sin juez.** N-1: Pedro apaga también la lámpara (cap-08 abre en esa sala). N-2: «Lucía sacó…» (el cronómetro es de ella). N-3: el gancho termina en los pasos, no en una luz que «deja de temblar» s
 - `decisiones.md:1418`: | 2026-11-05 | **§2.3, lo NO VERIFICADO no lo fija el narrador** (O-20): el personaje ve u oye lo que tiene delante. **Afectados:** cap-00, cap-01 y cap-05 ya corregidos; la beta lo mira en las ventanas de toda la Parte. | Dejarlo en Oficio (es una regla del narrador, no de la ficha). | biblia/estil
+- `decisiones.md:1541`: | 2026-11-05 | **A-1, Gastón (campera roja, el galpón, Hermanus del lunes 27): a la biblia; no se toca el capítulo.** La tormenta de cap-22 es la del 30/6 al 1/7, no la del 27/4: no chocan. Los «cuarenta nanoteslas» los dice un personaje y quedan NO VERIFICADO. **Pedido a continuidad:** glosario (ca
 - `borradores/prologo/cap-00-v6-mecanico.md:52`: - L137: «reacciones termonucleares bajo condiciones de control en escala técnica». Cita atribuida al comunicado oficial sobre la isla Huemul (marzo de 1951). Estado: NO VERIFICADO. El investigador debe confirmar si es texto de un comunicado real y, si lo es, registrarla en `informes/citas-y-permisos
 
-## DUDA (19)
+## DUDA (31)
 
-- `escaleta/estado-hilos/cap-06.md:184`: - **NOTAS que el texto cerrado conserva**: «el General» con mayúscula en la narración (DUDA del corrector; glosario); «Atrasaban más que el año pasado.» en plural cuando de verdad atrasa uno; la madre muerta en 1942 trajo la loza de Puerto Montt (coincide con `personajes.md`); el pésame por Anselmo 
+- `escaleta/estado-hilos/cap-03.md:184`: - **NOTA (para la beta).** El corrector de v12 deja dos CORREGIR sin aplicar en `informes/pendientes.md` («Ella se rio» y «Gastón se rio», gestos repetidos) y una DUDA sobre «La hora era cierta.»; si salen, no tocan ninguna ancla del ledger.
 - `epigrafes/parte-1-notas-editorial.md:22`: ### DUDA (no cuentan para la densidad)
 - `epigrafes/parte-1-notas-editorial.md:38`: - *lake road*: 2; *at night*: 2, más *on the night of* 2; *trucks*: 3, más *truck* 1. Siembra del patrón de los camiones; ver la DUDA sobre la oración de cap-07.
 - `epigrafes/parte-1-notas-editorial.md:39`: - Remate de Teague antes de la firma: 5 de 8 (ver DUDA de ritmo).
 - `decisiones.md:1145`: | 2026-11-04 | **N-1, N-5 y N-9: se corrige el capítulo, en una revisión dirigida de tres sustituciones.** N-1 (contradice cap-00: la tierra se cerró en la boca, unas decenas de metros arriba, entre los árboles; "al pie" acerca la mirada a la boca de agua antes de lo que permite `revelaciones.md` §4
 - `borradores/prologo/cap-00-v6-mecanico.md:26`: DUDA
-- `borradores/parte-1/cap-01-v8-mecanico.md:13`: ## DUDA
-- `borradores/parte-1/cap-01-v8-mecanico.md:27`: Ninguna nueva. Los conflictos de los puntos 2 y 3 de DUDA son de la hoja de estilo frente al glosario y deben resolverse antes de fijar la forma.
-- `borradores/parte-1/cap-02-v10-mecanico.md:28`: ## DUDA
-- `borradores/parte-1/cap-03-v12-mecanico.md:9`: - DUDA, línea 225 (narración) y líneas 229 y 231 (diálogo): «despacio» tres veces. En narración hay una; en diálogo, la de 231 («Ya despacio no se puede») responde a la de 229. El máximo de muletilla de calma es 1 por capítulo (6.4); la del diálogo se tolera, así que el caso es de criterio.
-- `borradores/parte-1/cap-03-v12-mecanico.md:10`: - DUDA, línea 75: «por si acaso» dos veces en la misma oración («…por si acaso, sin que nadie hubiera averiguado nunca por si acaso qué»). *Acaso* está en la lista de 1.2 (una vez por capítulo). Puede ser juego deliberado; si no lo es, sobra una.
-- `borradores/parte-1/cap-03-v12-mecanico.md:11`: - DUDA, línea 19: «el ICP». El glosario fija el término como ICP-MS. Decidir si la forma corta es de Kreimer (y se deja) o si se usa la canónica.
-- `borradores/parte-1/cap-03-v12-mecanico.md:12`: - DUDA para continuidad, línea 67: «Freire, de *La Sonda*». El glosario ubica a Malena (Freire) como periodista de *La Sonda*; aquí la que llama a Lucía es una mujer Freire de ese diario. Confirmar si es Malena o una persona distinta, porque el apellido coincide.
-- `borradores/parte-1/cap-04-v10-mecanico.md:21`: - Ni gesto de manual repetido ni gesto firma por encima del tope en la lectura de este capítulo. Ver DUDA 2.
-- `borradores/parte-1/cap-04-v10-mecanico.md:23`: ### DUDA
-- `borradores/parte-1/cap-05-v12-mecanico.md:13`: - Nombres propios con la grafía del glosario (Lucía, Etchart, Kreimer, Melipal, Dina Huapi, Mesa de Entradas, Protección Radiológica, Recepción, Hermanus, TOF-SIMS, ICP-MS, S-114-B, Constituyentes, La Sonda, Facundo, Gastón): sin variantes salvo la de la lista de DUDA.
-- `borradores/parte-1/cap-06-v10-mecanico.md:13`: DUDA:
-- `borradores/parte-1/cap-06-v10-mecanico.md:14`: - Línea 63: «la noticia de que el General volvía». En narración (no en diálogo ni documento), con mayúscula. Ya marcada como DUDA en `cap-06-v6-mecanico.md`; la hoja de estilo solo admite *el General* en diálogo y documentos de 1945–1955. Lo decide el arquitecto o Fran.
-- `borradores/parte-1/cap-07-v12-mecanico.md:15`: - DUDA · verbo de pausa «se quedó» (6.5, punto 2: se cambia por lo que el personaje hace). Cinco usos: «se quedó a la distancia de un buque de escolta» (escena 2), «él se quedó de pie al lado de la ventana» (escena 3), «se quedó de pie entre la mesa y la puerta» (escena 3), «El bisturí se quedó en e
+- `borradores/parte-1/cap-01-v8-mecanico.md:11`: ## Listado sin corregir (DUDA)
+- `borradores/parte-1/cap-02-v12-mecanico.md:25`: ### DUDA
+- `borradores/parte-1/cap-03-v12-mecanico.md:30`: ## DUDA
+- `borradores/parte-1/cap-04-v8-mecanico.md:30`: ## Hallazgos (DUDA; ninguno CORREGIR)
+- `borradores/parte-1/cap-04-v8-mecanico.md:32`: - **DUDA** línea 121: «Me lo dijiste en el noventa y ocho.» Año en letras en el diálogo. La hoja pide cifras para años, pero es habla coloquial. Sugerencia: dejarla si se considera habla; si no, la forma de la hoja sería «en 1998», que suena artificial en boca de Olaciregui.
+- `borradores/parte-1/cap-04-v8-mecanico.md:33`: - **DUDA** líneas 9, 181 y 259: símiles con «como si» (tres en el capítulo). 6.4 pide revisarlos si el capítulo está por encima del promedio del libro (`libro.py metricas`, que no corrí). Sugerencia: revisar la de la línea 259 («como si fuera una cosa que se le había ocurrido») o la de la línea 9 («
+- `borradores/parte-1/cap-04-v8-mecanico.md:34`: - **DUDA** líneas 135, 155, 181 (tres veces) y 197: reír, sonreír y asentir en la narración o entre parlamentos (cinco o seis gestos del tipo). 6.6 los admite con moderación, cuando hacen algo en la escena. Sugerencia: dejar los que cambian algo en la escena y quitar el resto.
+- `borradores/parte-1/cap-04-v8-mecanico.md:35`: - **DUDA** línea 167: «No terminó la cuenta.» Párrafo de una sola línea para dramatismo y negación de un acto como remate (6.4: uno por capítulo o por escena; 3.9). Sugerencia: pegarla al párrafo anterior o reemplazarla por un acto.
+- `borradores/parte-1/cap-04-v8-mecanico.md:36`: - **DUDA** línea 233: «*meu fillo*». En gallego es «fillo»; en portugués, «filho». Verificar la lengua de la abuela en su ficha antes de dejarla como está.
+- `borradores/parte-1/cap-05-v12-mecanico.md:20`: - DUDA · línea 232 · «Despacio. Despacio y para siempre» (en diálogo de Kreimer) · Muletilla de calma (6.4: máximo 1 por capítulo) repetida dentro de la misma réplica. Es repetición deliberada en diálogo, que 6.0 tolera; se deja a criterio del editor.
+- `borradores/parte-1/cap-05-v12-mecanico.md:21`: - DUDA · línea 194 · «sin haberlo oído decir que no» · Cola en *sin* al final de oración (6.4: máximo 3). Con las colas de las líneas 308 («sin saludo»), 320 («sin contestar a ninguno») y 354 («sin tocar lo que había adentro»), son cuatro en la narración.
+- `borradores/parte-1/cap-05-v12-mecanico.md:22`: - DUDA · línea 54 · «empezó a vibrar» y línea 62 · «se quedó en la puerta» · Verbo de comienzo y verbo de pausa, que 6.5 (punto 1) pide cambiar por lo que el personaje hace. Una vez cada uno; se deja a criterio del editor.
+- `borradores/parte-1/cap-06-v10-mecanico.md:13`: - DUDA, líneas 91 y 93 (documento inserto): la carta se cita en la narración con « » («Estimada señora del Centro Atómico:», «Señora:», «Yo tenía 16 años…»), mientras que desde la línea 97 se cita en bloque (`>`). La hoja (Documentos insertos) pide bloque citado para las cartas. Decidir si las dos p
+- `borradores/parte-1/cap-06-v10-mecanico.md:14`: - DUDA, líneas 55 y 57: dos párrafos seguidos empiezan igual («La vista se le fue…», «La luz no estaba más…»). Mismo ritmo de artículo, sustantivo y verbo. Lo deja decidir al escritor (6.5, punto 2). Sigue abierta desde v8.
+- `borradores/parte-1/cap-06-v10-mecanico.md:15`: - DUDA, línea 61: «la voz se le cortó». Variante de «se le cortó la respiración» (6.2, gesto de manual). Es el único gesto de ese tipo en el capítulo, dentro del tope de 1.
+- `borradores/parte-1/cap-06-v10-mecanico.md:16`: - DUDA, línea 75: «el General» con mayúscula. El glosario lo deja pendiente (decisión del arquitecto o de Fran); no lo cambio.
+- `borradores/parte-1/cap-06-v10-mecanico.md:17`: - DUDA, línea 83: «ni de su padre con las manos negras, ni del hombre que pedía ayuda, ni del chico que dio un paso para atrás». Es una serie de negaciones con «ni» (6.2, negación en serie). Puede ser deliberada, porque es la imagen central del párrafo; la decisión es de escritor o editor.
+- `borradores/parte-1/cap-06-v10-mecanico.md:18`: - DUDA, línea 83, cierre del párrafo: «…y siempre de este lado del agua». Es una frase de cierre que resume la posición del personaje (6.2, cierres en el hecho). Si se la quita, el párrafo no pierde ningún hecho. Lo decide el escritor.
+- `borradores/parte-1/cap-06-v10-mecanico.md:23`: - 2 (frases vetadas, contraste negado, frases de efecto, tríadas reflejas, emoción nombrada): sin hallazgos fuera de los DUDA de las líneas 83. No hay «No era X. Era Y.» ni vetadas de 6.3.
+- `borradores/parte-1/cap-06-v10-mecanico.md:25`: - 4 (gestos de manual): un caso (línea 61), ver DUDA.
+- `borradores/parte-1/cap-06-v10-mecanico.md:33`: - 12 (párrafos seguidos que empiezan igual): ver DUDA de las líneas 55 y 57.
+- `borradores/parte-1/cap-06-v10-mecanico.md:44`: Ninguna decisión nueva. Las cartas en narración (DUDA de las líneas 91 y 93) se resuelven aplicando la hoja, sin regla nueva.
+- `borradores/parte-1/cap-06-plan.md:11`: - «el General» con mayúscula en la enumeración (glosario: DUDA abierta; sigo la ficha).
+- `borradores/parte-1/cap-07-v12-mecanico.md:20`: ## Hallazgos DUDA (listados, no tocados; van a `informes/preguntas-para-fran.md` si no se resuelven)
+- `borradores/parte-1/cap-07-v12-mecanico.md:25`: - Línea 59 («en ese momento») y línea 313 («en ese momento»): nexo común de 6.0 usado dos veces (regla 11: DUDA).
 
 ## PENDIENTE FRAN (0)
 
 Ninguna.
 
-## PROPUESTA (98)
+## PROPUESTA (100)
 
 - `dossiers/cap-00.md:15`: 2. **Las cargas de profundidad no se oyen desde San Antonio Este (beat 7).** (ya no aplica a la ficha rediseñada: la coda del 18 de julio salió del prólogo; el dato sirve si cap-13 o cap-18 vuelven al periscopio) La persecución del 18 de julio fue "cerca de El Fuerte" [UB, "La Armada Argentina en la
 - `dossiers/cap-00.md:130`: - **Consecuencia:** "pleamar hacia la medianoche y bajamar al alba" no se da esa noche. La versión que respeta la lógica de la ficha es la PROPUESTA P-a (problema 1, arriba): pleamar al desembarco (21:00–22:00), descarga con el agua bajando (la prisa es real: a las 00:30 ya bajó cerca de la mitad), 
@@ -1387,3 +1403,5 @@ Ninguna.
 - `informes/auditoria-fuentes-cap-07.md:54`: | N5 | Lista de nombres de hoteles reales; búsqueda "Hotel Ñirihuau" | Evitar coincidencias | Repetida en esta llamada: sin hotel "Ñirihuau" en Bariloche; aparecen Hostería El Ñire, Posada del Ñireco, Bosque del Nahuel, Nevada, Edelweiss, Huemul, Nahuel Huapi, ya en la lista del dossier. La PROPUEST
 - `informes/auditoria-fuentes-cap-10.md:40`: | H14 | Secuestro: inventario y "bajo custodia segura" (art. 156) | CPPF (1) | "serán inventariados y puestos bajo segura custodia, a disposición del MINISTERIO PÚBLICO FISCAL" | NO DICE ESO (la cita textual); el contenido, VERIFICADO | Cita corregida en las cuatro apariciones; agregado "a disposici
 - `informes/auditoria-fuentes-cap-10.md:63`: 1. Art. 156 del CPPF: cita corregida ("bajo segura custodia, a disposición del MINISTERIO PÚBLICO FISCAL") en las cuatro apariciones; nota en la PROPUESTA 1: la custodia la dispone la fiscalía, no el juez.
+- `borradores/parte-1/cap-06-plan.md:6`: - La noche de la lancha: cubierta, sin luna a la vista y todavía calma, el frente del lunes por entrar (PROPUESTA del dossier, opción a). La lancha se adivina por un motor chico que va y viene (Tomás abre la ventana y apaga la radio para oírlo) y por un brillo suelto en el agua que no es de nada. La
+- `borradores/parte-1/cap-06-plan.md:10`: - La carta: lapicera fuente de pistón y tinta azul (PROPUESTA del dossier), papel de carta rayado de block, letra inclinada. Fecha «3 de mayo de 2026.», sin firma ni encabezamiento. Los dos borradores quemados tenían encabezamiento.
