@@ -24,9 +24,9 @@
 >
 > September 6, 1945. To: Headquarters, Washington. Subject: HIGH PERSONAGE. File BA-412, serial 4.
 >
-> MARINO advises that 16 men of the crew of U-977, which surrendered at Mar del Plata on August 17, are missing from the list given to the Argentine Navy, and that they came ashore earlier with the personage's party. Source also reports a German rubber boat found on the beach at Mar del Sud, south of Mar del Plata, in July, and urges a watch on that coast for further landings.
+> MARINO advises that 16 men of the crew of U-977, which surrendered at Mar del Plata on August 17, are missing from the list given to the Argentine Navy, and that they came ashore earlier with the personage’s party. Source also reports a German rubber boat found on the beach at Mar del Sud, south of Mar del Plata, in July, and urges a watch on that coast for further landings.
 >
-> Source describes the boat and its equipment in some detail. The report of the provincial police does not mention any equipment.
+> Source describes the boat and its equipment in some detail. The report of the provincial police does not mention any equipment. This office prefers the source’s account.
 >
 > The Navy has been informed. Our naval attaché observes that he has now been asked to watch the whole coast of Argentina.
 >
@@ -40,7 +40,7 @@
 >
 > Summary of the statements of 9 members of the crew, taken by the Argentine Navy at Mar del Plata in July 1945. Copy obtained through [TACHADO]. Pages 1 to 14; page 6 not included in the copy furnished.
 >
-> No statement supports a landing. Several men state that after crossing the equator, off southern Brazil, they «lost hours»: a watch ended and they had no memory of standing it. One man was found on his feet in the after torpedo room and could not be woken until morning. Two state that their wristwatches ran slow, although all had been set together. The interrogating officer attributes this to fatigue and bad air.
+> No statement supports a landing. Several men state that after crossing the equator, off southern Brazil, they «lost hours»: a watch ended and they had no memory of standing it. One man was found on his feet in the after torpedo room and could not be woken until morning. Two state that their wristwatches ran slow, although all had been set together. The interrogating officer attributes this to fatigue and bad air. MARINO, consulted, concurs with the interrogating officer and advises that the matter not be pursued.
 >
 > Of no intelligence value. Filed for color.
 >
@@ -52,7 +52,7 @@
 >
 > June 3, 1947. To: Headquarters, Washington. Subject: HIGH PERSONAGE. File BA-412, serial 17.
 >
-> MARINO furnishes the profile of a member of the personage's party, believed to have come ashore with him in 1945:
+> MARINO furnishes the profile of a member of the personage’s party, believed to have come ashore with him in 1945:
 >
 > E. Vogel, born Lüderitzbucht, SW Africa. German national. Age about 45. Thin, wears spectacles. Rank and service unknown. Traveled in Argentina under another name, which source does not have.
 >
@@ -72,7 +72,7 @@
 >
 > I asked the source whether the Führer travels inside, with his furniture. Source did not answer, and did not seem to find the question amusing.
 >
-> Army trucks have been on the lake road at night this month. Source does not mention them.
+> Army trucks have been on the lake road at night this month.
 >
 > R. J. T.
 
