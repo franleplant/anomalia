@@ -104,6 +104,7 @@ El lector aprende que la piedra de Ismael hace lo mismo que la astilla. Ninguna 
 - **El manuscrito alemán** (cap-01): las fotos que no se leen.
 - **Iriarte** (cap-12): el clip.
 - **Ismael** (cap-10): el video.
+- **El auto de Lucía** (cap-10; deriva de cap-10 v3, A-3): sigue en la cabaña de Villa Los Coihues desde el sábado 16 de mayo; Lucía no va a buscarlo (la Custodia conoce el lugar). Si hace falta, media línea.
 
 ## Exposición
 - **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): ninguna nueva: el capítulo gira en una pregunta de tiempo sin número («¿Cuánto tiempo exactamente?»). Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.

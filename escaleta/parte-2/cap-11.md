@@ -104,6 +104,7 @@ El lector aprende que Javier vio un lugar que no es Huemul ni la Patagonia (aunq
 - **Olaciregui** (cap-07, por teléfono): en persona, con la mano que da con las dos.
 - **La casa del Puerto** (cap-04): el cartel.
 - **La planilla leída** (cap-09; deriva de cap-09 v3, A-2): Olaciregui sabe por Ibarra el patrón, el «Reservado» y el renglón del 19/4. En la vereda no dice nada de lo que averiguó (beat 10), y la página no le hace saber más de lo que eso da: puede preguntar por Javier y escuchar sabiendo que Pedro tocó la astilla; nunca nombra la planilla.
+- **Qué queda dónde después de cap-10** (deriva de cap-10 v3, A-3, A-5 y A-6): llegan a Mar del Plata en el auto de Pedro y manejó él; el auto de Lucía quedó en la cabaña de Villa Los Coihues, que la Custodia conoce, y nadie vuelve a buscarlo. Lucía lleva en la billetera la nota de Raúl («en Constituyentes, la mitad», ya copiada en la planilla) y la servilleta de la costa; en el bolso, el guante derecho de Ibarra en la bolsa del pan (P-079), la planilla, el cuaderno y la carpeta gris con el sobre de su padre (P-146). Las otras tres servilletas se las llevó Gastón. Ibarra sabe que, si la agarra cuando suelta, entra con ella; Lucía no sabe su nombre. El lote está en depósito judicial fuera del Centro. Nada de esto se repasa en página: se usa si la escena lo toca.
 
 ## Exposición
 1. **NECESARIO:** Javier describe un lugar con dunas, niebla y cadenas. Vía: diálogo (el viejo) y la nota de Lucía.
