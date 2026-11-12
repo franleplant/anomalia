@@ -119,6 +119,7 @@ Ninguna revelación para el lector: lo de 1984 ya lo dijo Olaciregui en cap-30 (
 - **Iriarte** (última vez en cap-15, Parte Dos): el puntero láser y "le digo más". Se reactiva con el rasgo, sin resumen.
 - **Valeria** (cap-33): dos teléfonos, uno boca abajo; aquí, una caja de plomo en las manos.
 - **Las notas de servicio**: el lector las leyó como epígrafes de la Parte Tres sin saber de dónde salían; acá se sabe (P-050).
+- **Malena y el cuaderno de Rosa** (cap-11): en mayo su padre le dijo que el abuelo «No habla.». Ninguna ficha anterior le muestra el cuaderno; cuando Pedro le pide a Rosa que no salga «ni para Malena» (escena 2), es porque Malena todavía no sabe que existe (deriva de cap-11 v2, A-5).
 
 ## Exposición
 - **NECESARIO 1.** Pedro declaró ante la comisión (el sobre de 1997) y la Armada lo sanciona: sin honores ni uniforme. Vía: **documento en fragmentos** (la resolución en la mesa), con la reacción de Pedro y dos líneas de recuerdo.

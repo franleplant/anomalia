@@ -1,62 +1,60 @@
-# Estado de los hilos después de cap-10
+# Estado de los hilos después de cap-11
 
-Foto del estado del libro **después de cap-10** («Se procede»), sobre el texto cerrado en `capitulos/cap-10.md` (v12: la v6 corregida por la deriva de `cap-10-v3-continuidad.md`, `decisiones.md` 2026-11-05, A-2, A-6 y O-1/O-3/O-4, y por las pasadas mecánicas; `cap-10-v11-continuidad.md`: BLOQUEANTES 0, AJUSTA 3; `cap-10-v12-mecanico.md`: CORREGIR 0). Rehecha en el cierre de la v12. Ficha del rediseño del 2026-11-04 con el ajuste del 2026-11-05. Punto de vista de Lucía. Solo lo que está en página; lo que todavía no se reveló no entra. Cap-10 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-11** («Cumplió»), sobre el texto cerrado en `capitulos/cap-11.md` (v11: v7 corregido por la deriva de `cap-11-v2-continuidad.md`, BLOQUEANTES 0, AJUSTA 7, con sus decisiones en `decisiones.md`; `cap-11-v11-mecanico.md`, CORREGIR 0; la línea de cap-11 en `informes/pendientes.md` es de v7). Ficha del rediseño del 2026-11-04. Punto de vista de Pedro. Domingo 17 a miércoles 20/5/2026, Mar del Plata. Solo lo que está en página; lo que todavía no se reveló no entra. Cap-11 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | Un uso, en el estacionamiento. R1 y R3: con la astilla entre los dedos, en el bolsillo, Lucía pide «que esa mano dejara de tirar» (nunca "que la suelte"). R5: «La mano se trabó.»: quieta y agarrada, él no puede tirar ni abrirla. R17: «Ella aflojó primero. Los dedos se le abrieron adentro del bolsillo.» R9 y R10, primera vez en página: la mano desnuda de él en la muñeca de ella al soltar; entran los dos, ven lo mismo, vuelven a la vez: «Veinticuatro minutos yo y veinticuatro él.» R7 y R20: sin pedido de ver, la muchacha rapada que dice nombres y números. Costo: veinticuatro minutos, la sed «como las otras veces», el anillo de ardor en la muñeca. R8 en papel: la nota de Raúl («en Constituyentes, la mitad») y las servilletas de Gastón; Lucía: «Si es el campo lo que cobra, en Mar del Plata cobra menos.» Nada dice que esté viva ni que grabe. Escenas 1, 2 y 4 sin uso: la astilla envuelta en el pañuelo, en el bolsillo de adentro; el contador del perito pasa a un metro y sigue dando fondo | 0 |
-| H-02 La bitácora | Sin mover | 2 |
-| H-03 El topo | Kreimer en el allanamiento: «un problema de procedimiento interno», la Fundación Pfister, «Yo solamente pido que conste que el asesor estuvo presente.»; aparte: «La revisión la manejaba yo, querida, y te la podía cuidar» (sin plazo). Lucía: «Gracias por venir.» y la hoja sin H-41. Nada en página dice quién empujó la denuncia | 0 |
-| H-04 La galería y Tomás | Sin mover (dormancia declarada, cap-07 a cap-13) | 4 |
-| H-05 La Custodia y la extracción | Por la ley: la orden, el lote a depósito judicial. Por el cuerpo: Ibarra, «Se procede a recuperar el elemento.», le agarra la muñeca, entra con ella en la ausencia, pierde el guante y huye sin la astilla. «¿Quién es la femenina?» Pedro: «Un suboficial que pregunta no tiene la orden entera». Cómo la encontró en el supermercado no está en página (P-107) | 0 |
-| H-06 Wade Meridian | Tenue: «la Fundación Pfister nos ofrece fondos para la custodia del material» (P-053, vis. 1), en boca de Kreimer; «¿Qué fundación?» | 0 (tenue) |
-| H-07 El Umbral | Tenue: el video en el teléfono de uno de Administración, «la física que nos dio la razón» | 0 (tenue) |
-| H-08 La cortina de Hitler | Sin mover | 4 |
-| H-09 Raúl y 2003 | La carpeta gris con el sobre de Raúl sale del Centro en el bolso de Lucía (P-146); la nota del estuche (P-171): mediciones de 1997 con hora de entrada y de salida, «Bche» y «Const.»; Lucía la copia en la planilla al lado de su letra. «Su padre no anotó qué tocaba.» / «Yo sé qué tocaba.» | 0 |
-| H-10 Pedro y la Armada | Tenue: «Eso es un parte.»; «Un suboficial que pregunta no tiene la orden entera»; se sienta de cara a la puerta | 0 (tenue) |
-| H-11 La Anomalía | Nombrada y con números, después de la dormancia: las servilletas de Gastón (la línea de 32.000 nT, la deriva al oeste, los dos lóbulos, la costa con cinco cifras); Pedro: «La Anomalía del Atlántico Sur es un problema de los satélites»; «Hay que ir a medirlo.» | 0 |
-| H-12 Hanna y los nombres | La muchacha rapada, «de frente esta vez», dice nombres y números en una lengua que Lucía no conoce; la ve también Ibarra | 0 |
-| H-13 La ley | La orden de un juez federal sobre la denuncia de la CNEA; las dos sesiones nocturnas con su usuario; «Era de un particular. Se la devolví.», firmado en el acta (P-101); trescientas tres cajas a depósito judicial; suspensión preventiva, concurso en suspenso, domicilio procesal. Nada le prohíbe salir | 0 |
-| H-14 La mujer de la bahía | Sin mover (silencio declarado en `hilos.md`) | 10 |
-| H-15 La guardia | Tenue: «¿La tiene encima?»; Pedro se sienta de cara a la puerta y mira la puerta y la ventana; «¿Fue sola a un supermercado, de noche, con eso encima?» | 0 (tenue) |
-| H-16 Los epígrafes | Sin mover: `epigrafes/parte-2.md` todavía no existe | 3 |
+| H-01 El objeto y sus reglas | Sin uso. La astilla en el pañuelo abierto sobre la mesa de Los Tilos, delante de Javier, que la mira y habla; con «*Kiste*» se agita y quiere levantarse; esa noche no duerme («llamando al cabo»). Nadie la toca con la mano desnuda; Lucía la tapa con una punta del pañuelo y suelta cuando Pedro dice «Déjela». Después vuelve al pañuelo y el pañuelo a la campera de Lucía. R16 de fondo, sin nombrarse (la atención la despierta; nadie lo sabe). Nada dice que esté viva ni que grabe | 1 |
+| H-02 La bitácora | Tenue: Malena pide «La foto del recibo. ¿Ahora sí?»; «No.»; Pedro dice que lo tiene y no dónde | 0 (tenue) |
+| H-03 El topo | Sin mover (Kreimer no aparece ni se nombra) | 1 |
+| H-04 La galería y Tomás | Sin mover (dormancia declarada, cap-07 a cap-13) | 5 |
+| H-05 La Custodia y la extracción | Por la vigilancia: un auto frente a la casa del Puerto el lunes 18 y otro, o el mismo, frente al edificio el martes 19; patente nueva, fuera de la libreta. Por el mentor: Pedro le pide a Olaciregui que dejen tranquila a Lucía; «Voy a averiguar. No te prometo nada.»; el miércoles en la vereda, «En la vereda no, Pedro.» y «Saludala a Lucía, que no se olvide de comer.» con los ojos en la ventana; «Pedro no le había dicho dónde estaba.» Cómo lo sabe no está en página (P-107) | 0 |
+| H-06 Wade Meridian | Sin mover | 1 |
+| H-07 El Umbral | Sin mover | 1 |
+| H-08 La cortina de Hitler | Vuelve fuerte: Rosa, «Hitler», ante la traducción de la frase alemana; los memos de Malena: avisos de un informante a un agregado, copiados a Washington, «un alto personaje» en una casa sobre el Nahuel Huapi, «Inalco»; «Buscaban a Hitler en el sur, Pedro. El FBI.»; nadie contesta desde Washington. Sin archivo, número ni fecha en página (P-020) | 0 |
+| H-09 Raúl y 2003 | Sin mover (la hipótesis de Mar del Plata no se mide ni se nombra) | 1 |
+| H-10 Pedro y la Armada | El domingo fue el Día de la Armada y Pedro no lo pensó; Olaciregui: «Te esperaba.»; el centenario de la Base, la comisión del libro; «Mi viejo cumplió.» / «Tu viejo fue un buen marinero, Pedro» … «Cumplió.»; el *Salta* amarrado en la dársena | 0 |
+| H-11 La Anomalía | Sin mover (la hipótesis «Hay que ir a medirlo» no aparece) | 1 |
+| H-12 Hanna y los nombres | La cuenta de marzo en el cuaderno de Rosa, la segunda entrada del 9/3 (la de las 02.15; la de «Ana Levín, Breslau» la leyó Pedro en cap-02): «suai, drai, jérshel», contando con los dedos; Pedro, que nunca había pasado las hojas por su cuenta, la oye como cajones contados en el puerto (P-043, vis. 1) | 0 |
+| H-13 La ley | Solo de oídas: Pedro le cuenta a Olaciregui el allanamiento, la suspensión y el concurso; Lucía, a Malena, «Trescientas tres» | 0 (tenue) |
+| H-14 La mujer de la bahía | Primer toque (silencio declarado en `hilos.md`, sin pregunta para el lector): la isla de piedra con niebla, médanos, cadenas, la galería de madera, «Una señora canta» (P-009); el ruido con la lengua del 28/3, «como para llamar a un caballo» (P-010); todos piensan en Huemul (PF-09, P-172) | 0 |
+| H-15 La guardia | Fuerte: Pedro de cara a la puerta del pasillo, la del *deck* en el reflejo del vidrio; la posición del auto («para mirar y para irse rápido»); cruzar a la vereda de enfrente; pasar detrás del auto al paso de un jubilado; ponerse entre la mesa y la silla con la campera; la ventana vista desde la vereda; «—Apague la luz.» | 0 |
+| H-16 Los epígrafes | Sin mover: `epigrafes/parte-2.md` todavía no existe | 4 |
 
 ## Facciones
 
 | facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
 |---|---|---|---|
-| La Custodia | El allanamiento llega por la denuncia de la CNEA; el viernes 15, Ibarra en el supermercado con la orden de recuperar la astilla; la pierde y pierde un guante | Coincide con `facciones.md` (13-16/5). Que Kreimer impulsó la denuncia no está en página. Ibarra ahora sabe que, si la agarra al soltar, entra con ella | — |
-| Kreimer (para la Custodia) | La defiende delante del comisario, nombra los fondos de Pfister, pide que conste que estuvo | Coincide | — |
-| Wade Meridian | Solo nombrada: los fondos de la Fundación Pfister | Coincide (la oferta de fondos, 13-16/5). Hollis, sin aparecer desde cap-08 (dos capítulos) | — |
-| Comunidad del Umbral | El video circula en el Centro | Tenue | — |
-| Iriarte y la televisión | Nada (Gastón: «Salió en todos lados, con un patrullero en la barrera, que no había ningún patrullero, la foto era de archivo») | Parte Dos | — |
-| Instituciones | Juzgado federal y fiscalía: la orden, el secuestro, el depósito judicial, el domicilio procesal. CNEA: la denuncia, la suspensión preventiva, el concurso en suspenso | Coincide | — |
-| Prensa | Malena llama a Lucía dos veces el día del allanamiento; los medios sacan el allanamiento con una foto de archivo | Prepara cap-11 | — |
+| La Custodia | Vigila la casa del Puerto el lunes 18 y el edificio de Pedro el martes 19; Olaciregui, después del pedido de Pedro, se presenta el miércoles 20 en la vereda, no dice lo que averiguó, sabe lo de la silla del lado del mar y nombra a Lucía | Coincide con `facciones.md` (lun 18 - mar 19/5: la vigilancia, por el teléfono de Pedro, sin marca ni color en página; mié 20/5: Olaciregui espera a Pedro en su edificio; antes paga la cuota de Los Tilos, fuera de página) | — |
+| Kreimer (para la Custodia) | Nada | Nada previsto entre el 17 y el 20 | — (1 capítulo) |
+| Wade Meridian | Nada | ~25/5, Caroline visita el CAB (cap-13). Hollis sin aparecer desde cap-08 (tres capítulos); la facción actuó en cap-10 por boca de Kreimer | — |
+| Comunidad del Umbral | Nada | Tenue hasta cap-15 | — |
+| Iriarte y la televisión | «la que la tele había pasado toda la semana con la foto de Lucía al lado»; Rosa: «¿La de la tele?» | Prepara cap-12 | — |
+| Instituciones | Nada nuevo | — | — |
+| Prensa | Malena trae los memos del informante, mide las fotocopias, pide la foto del recibo, ofrece a Lucía dar su versión («Lo tiene dos veces.»); habla con la redacción de un expediente que no aparece en Comodoro Py | Coincide | — |
 
 ## Arcos
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Lucía Etchart | Miente ante la ley por primera vez para guardar la astilla; le saca a la ley la carpeta gris; calla delante de Gastón; pierde el control del cuerpo una vez (la muñeca) y decide igual; da la cifra antes que el miedo; decide ir a medir donde el campo es más hondo. Sigue el «usted» con Pedro | En su lugar (la primera decisión que toma con alivio) |
-| Pedro Freire | Desde la cabaña, «¿La tiene encima?»; pide la verdad entera y acepta el número primero; ofrece su departamento frente al puerto; calienta el motor | En su lugar |
-| Osvaldo Kreimer | Protector en público, con la Fundación Pfister en la boca; «Gracias por venir.» | En su lugar |
-| Gastón Quiroga | Le da lo que pide, habla de más y no remata; dice lo que le costó, sin chiste; «¿Vas a decir que no fui yo?»; se va callado. La herida de cap-05, confirmada | En su lugar |
-| Ibarra (sin nombre) | «Se procede a recuperar el elemento.»; se saca el guante una vez (P-027); ve lo que ve Lucía; «¿Quién es la femenina?»; huye | En su lugar |
-| Susana | Fuera de escena: la olla tibia, «Fuego bajo. No hervir»; no llama | — |
-| Malena | Dos llamadas perdidas, «M. Freire, *La Sonda*» | Prepara cap-11 |
-| el comisario, el perito, el de la gerencia, el de Mantenimiento | Sin nombre | — |
+| Pedro Freire | Usa a su padre como fuente (deja la astilla en la mesa contra la promesa a Rosa; costo: la noche sin dormir); le dice «No.» a su hija otra vez y le miente («No habla»); le pide algo a su mentor por primera vez y paga con su padre («Mi viejo cumplió.»); entiende que Olaciregui sabe dónde está Lucía y da una orden. Confiesa a Lucía, sin explicarlo, por qué no quiso leer marzo («él me decía señor») | En su lugar |
+| Lucía Etchart | Visto desde afuera: anota con hora, no pregunta, escribe «no cuadra» y no lo dice; no da las gracias por las fotocopias; reconoce a Malena por la voz; «Yo no estoy.», y después se queda y corrige la cifra; «Mide bien su hija». Sigue el «usted» | En su lugar (la ficha la quiere confiada en Pedro; obedece «Póngase el cinturón») |
+| Javier Freire | Habla de un lugar donde no estuvo; la frase alemana «con una voz que Pedro no conocía»; «*Meu fillo*»; «Sin novedad, señora.»; la noche llamando al cabo | En su lugar |
+| Rosa Benítez | Cobra la promesa rota; cuando Javier se agita sale hacia el office y no llama a la médica: «Volvió enseguida, sin la médica», con las fotocopias, y entrega el registro a Lucía; dice «Hitler»; le sostiene la mirada a Pedro y se da vuelta primero; algo en guaraní, de espaldas, «No era para Javier» | En su lugar (R-16: entrega el registro) |
+| Malena Freire | Con Lucía, preguntas encadenadas y abiertas; con su padre, cerradas («¿Ahora sí?»); «Una fuente.»; «Chau, pa», bajo | En su lugar (tregua) |
+| Ernesto Olaciregui | Cordial de verdad (pregunta, escucha, el suegro marinero, la natación); no promete; el botón ya abotonado; sabe dónde está Lucía; «Cumplió.» | En su lugar (advertencia con cariño) |
 
 ## Lo que el lector ya vio de la historia secreta
 
-- Todo lo de las fotos de cap-00 a cap-09.
-- Que la persecución tiene un juez detrás (por la denuncia de la CNEA) y que el hombre de la escalera y del camión tiene orden de recuperar la astilla.
-- Que la visión se comparte por la piel al soltar: el que agarra entra, ve lo mismo y pierde lo mismo.
-- La muchacha rapada, de frente, que dice nombres y números, ahora vista por dos.
-- Que en 1997 Raúl midió en Bariloche y en Constituyentes y anotó que allá costaba la mitad.
-- Que Kreimer nombra fondos de la Fundación Pfister para la custodia del material.
-- Lo que el lector **no** vio: quién empujó la denuncia; cómo la encontró Ibarra en el supermercado; quién es la muchacha; qué tocaba Raúl en 1997 (Lucía dice que lo sabe: el lector lo infiere por el sobre de cap-01); si la astilla graba.
+- Todo lo de las fotos de cap-00 a cap-10.
+- Que Javier, ante la astilla, describe un lugar de piedra, niebla, médanos y cadenas, con una galería de madera y una señora que canta, que no se sabe dónde queda; los personajes creen que es Huemul y Lucía anota que no cuadra.
+- Que Javier, de noche, contó en una lengua rara («suai, drai, jérshel») y hizo un ruido con la lengua con la entonación con que llama a Rosa cuando tiene miedo.
+- Que Javier dice, en alemán, que quien busca un hombre no busca una caja (el lector del prólogo oyó «Mann» y «Kiste» en la playa).
+- Que unos avisos de un informante del FBI pusieron a «un alto personaje» en Inalco, y que nadie, en lo que Malena tiene, ordenó buscarlo.
+- Que alguien vigila a Pedro en Mar del Plata y que Olaciregui sabe que Lucía está en su departamento sin que Pedro se lo haya dicho.
+- Lo que el lector **no** vio: dónde queda la isla; qué son las palabras de marzo; cómo sabe Olaciregui dónde está Lucía; de dónde sacó Malena a Zubiría (el lector de cap-04 tiene al padrino y la nota en la misma mesa); quién pagó la cuota de mayo.
 
 ## Curva de tensión
 
@@ -73,148 +71,138 @@ Foto del estado del libro **después de cap-10** («Se procede»), sobre el text
 | cap-08 | 5 | «Me estaban leyendo.» (escena 1); la planilla en la cocina (escena 2) | baja después del pico de la Parte Uno; cierra en decisión |
 | cap-09 | 6 | la ausencia de Pedro y la vuelta (escena 2); las dos vueltas de llave (escena 3) | amenaza quieta al principio, discusión con humor, valle en la risa, golpe íntimo, amenaza ordenada al final; cierra en peligro |
 | cap-10 | 8 | «¿Y la muestra?» (escena 1); la muñeca y la ausencia compartida (escena 3) | pico institucional, valle con herida (las servilletas), pico físico, descarga en la cabaña; cierra en decisión |
+| cap-11 | 6 | «*Kiste*» y la astilla que se queda (escena 1); «Saludala a Lucía» y la ventana (escena 3) | valle después de cap-10; inquietud doméstica que se carga con los autos desde el lunes; la presión entra en el primer tercio, como pedía la ficha; cierra en peligro |
 
 ## Voces
 
-Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-09 siguen en sus fotos.
+Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-10 siguen en sus fotos.
 
-- **Lucía** (cap-10): «—Por una piedra prestada no se firma recibo.» / «—Porque anoche tenía un número. Ahora tengo tres.» / «—Fui a comprar yerba. La compré.» Coincide: el dato antes que el miedo, frases cortas, humor seco; mide incluso al corregir al perito («—Por hora»). La ironía institucional («Era lo más rápido que había visto andar a la gerencia.») es suya, una por capítulo.
-- **Pedro** (cap-10): «—Eso es un parte.» / «—Un suboficial que pregunta no tiene la orden entera» / «—Tengo un departamento frente al puerto». Coincide. Sin «Afirmativo» (el de la Parte Dos ya se usó en cap-09).
-- **Kreimer** (cap-10): «—La revisión la manejaba yo, querida, y te la podía cuidar; esto otro tiene un juez y no me pregunta nada.» Coincide (protector, un «querida»). La presentación al comisario es una sola oración larga de autoridad; no se aleja de la voz de origen.
-- **Gastón** (cap-10): «—Esta línea la dibujamos nosotros.» / «—¿Vas a decir que no fui yo?» Coincide: encadena, no remata («una comisión, que es peor, porque en una comisión nadie…»). La línea sin chiste («Me sacaron el usuario el 30 a la noche») ya lleva su sujeto («dijo Gastón»; O-1 corregido).
-- **Ibarra** (cap-10): «—Se procede a recuperar el elemento.» / «—¿Quién es la femenina?» Coincide (`personajes.md`: el "se procede" es suyo). El «se procede» queda solo de él: el comisario dicta «que no correspondía la requisa personal» (O-3 corregido).
-- **El comisario** (cap-10): «—Usted firma por todo, doctora. Está acá.»
+- **Pedro** (cap-11): «—En marzo yo venía todos los domingos —dijo—, y él me decía señor.» / «—Ernesto —dijo—. Mi viejo cumplió.» / «—Apague la luz.» Coincide: frases de mando, cortas; la ironía de cámara no aparece (no hace falta). Da datos de más por teléfono, como pide la ficha.
+- **Lucía** (cap-11): «—La de la foto de la credencial —dijo Lucía—. En persona salgo peor.» / «—Trescientas tres —dijo Lucía.» / «—Mide bien su hija». Coincide: corrige la cifra, humor de sí misma primero. El «Enterada» a Javier es nuevo y funciona como respiro.
+- **Rosa** (cap-11): «—Y me dijo que no la traía más, mi hijo.» / «—La fecha, la hora y lo que dijo. Si no, no le sirve a nadie.» / «—No las pidió nadie». Coincide: «mi hijo», práctica; el guaraní cuando se enoja, de espaldas.
+- **Javier** (cap-11): «—*Meu fillo*» / «—Es de piedra —dijo—. La isla. Pelada.» / «—Sin novedad, señora.» Coincide: frases sueltas, el parte de servicio de memoria (la variante «señora» en lugar de «señor»). La frase alemana entera, «con una voz que Pedro no conocía», es deliberadamente ajena a su voz.
+- **Malena** (cap-11): «¿Sabe leer un sello? ¿Sabe si un papel de los cuarenta es de los cuarenta? Porque yo sé lo que dicen, pero no sé si…» / «—Esta fotocopiadora agranda. La medí.» / «—Chau, pa —dijo Malena, bajo.» Coincide: con Lucía encadena y deja abierto; con su padre cierra («¿Ahora sí?», «Una fuente.»); «pa» cuando no está enojada.
+- **Olaciregui** (cap-11): «—¿Sabés lo que me pedís? Que llame a gente que no conozco, por una mujer que no conozco» / «—En la vereda no, Pedro.» / «—Tu viejo fue un buen marinero, Pedro —dijo Olaciregui—. Cumplió.» Coincide: «tu viejo», paciente, cariño no fingido; sin diminutivo (lo guarda para la amenaza abierta).
 
 ## Motivos
 
 | motivo | dónde apareció | estado |
 |---|---|---|
-| testigo | los dos testigos del Centro en el allanamiento; «Conste»; Ibarra testigo de la ausencia de Lucía, desde adentro | se carga (el enemigo como testigo) |
-| grabación | el acta (lo de ella «con las palabras de un acta»); la fila del registro con su tipografía; la nota de Raúl copiada en la planilla; el dorso del ticket con las dos horas y «Él, igual» | se carga |
-| memoria | la nota en el forro desde 2004; las servilletas que Gastón se lleva; la mano de la muchacha que mira a quien la mira | se carga |
-| silencio | la sesión de las tres y doce que deja pasar; «El dueño.»; no contestarle a Gastón; no llamar a Susana; no contestarle a Malena; no responder «¿Quién es la femenina?» | se carga fuerte |
-| guardia | Pedro de cara a la puerta; «¿La tiene encima?» | en segundo plano, como pedía la foto de cap-09 |
-| relojes | el reloj de la entrada del supermercado, tres veces; el cronómetro de Raúl para dar cuerda y para contar; «lo que se tarda en enfriar un mate» | **se gasta otra vez**: la foto de cap-09 pedía un capítulo sin cronómetro en primer plano; el cronómetro trae la nota y cuenta los 24 minutos. Cap-11 sin relojes de imagen |
-| manos | la mano del comisario a la altura de la astilla; el guante con los dientes, la mano blanca de uñas cortas; la mano que se traba; la mano libre que tiembla; el anillo en la muñeca; el guante en la bolsa del pan | **gastado**: el beat lo pedía la ficha (P-027, P-028), pero se suma a cap-08 y cap-09. Cap-11 sin manos de imagen |
+| testigo | Rosa, testigo de la mesa y del registro; Javier que da el parte, «Sin novedad, señora.»; Lucía que oye «Chau, pa» a dos pasos | se carga |
+| grabación | el cuaderno de Rosa y sus fotocopias; la planilla de Lucía con las horas y «no cuadra»; los memos copiados mes por mes; Malena fotografía cada copia con la regla; la patente anotada en la panadería | se carga fuerte (el capítulo es de registros) |
+| memoria | la casa del Puerto con el cartel; el ropero vacío y el olor a cedro; marzo, cuando Javier le decía «señor»; los avisos que nadie contestó | se carga |
+| silencio | Lucía no dice «no cuadra» en voz alta y no da las gracias; Pedro calla a Malena el recibo y miente sobre el abuelo; Olaciregui no dice lo que averiguó; nadie corrige «Hitler» | se carga fuerte |
+| guardia | Pedro de cara a la puerta y el *deck* en el reflejo; la posición del auto; la vereda de enfrente; la ventana iluminada; «Apague la luz.» | **en primer plano**, como pedía la ficha (escena 3, la casa que se vuelve vidriera) |
+| relojes | ninguno de imagen (las horas de Rosa son documento; Lucía escribe la hora en la planilla, sin cronómetro) | descansa, como pedía la foto de cap-10 |
+| manos | la mano de Olaciregui con las dos, la izquierda encima, apretando (pedida por la ficha); el brazo de Rosa que no toca la punta del pañuelo; el pulgar sobre el teclado | moderado; la mano de Olaciregui es la del libro, no gastarla otra vez en la Parte Dos |
 
 **Lugares, detalles ya usados (rotar).**
-- El laboratorio y la sala del TOF-SIMS: la mesada, el desecador, los estantes; la faja cortada con trincheta; la bolsa con precinto.
-- El pabellón viejo: las pilas de abril con la faja para la Armada; la mesa del pabellón; el camión de la fuerza en la puerta; las fajas blancas del juzgado.
-- El pasillo del Centro (el teléfono en vertical) y la oficina de Lucía (el cajón de abajo con llave).
-- Melipal: el escalón de la puerta, la calle de ripio «vacía hasta la esquina», la mesa de la cocina; la olla con el repasador.
-- El galpón de Gastón: el portón, el banco de trabajo, la estación desarmada, la batería en el piso, el termo, el mate; la campera roja.
-- El supermercado de la avenida: la playa llena cerca de la entrada, el extremo contra el paredón, la columna de luz blanca, la góndola de la yerba, las garrafas, la calefacción al máximo, el reloj de la entrada, el chico de chaleco con los carritos, la escarcha de la camioneta, el cordón del fondo (Lucía trae el carrito y carga las bolsas).
-- La cabaña: la mesa con la planilla, la silla dada vuelta de cara a la puerta, el clavo de la entrada con las llaves, la tranquera, el auto de Pedro dado vuelta hacia la huella. Más lo de cap-08 y cap-09.
+- Los Tilos, la sala común: la mesa arrimada a la ventana, la medianera del estacionamiento, el pedazo de cielo con nubes; la mesada del fondo con el caldo; el office (teléfono, médica de guardia, planilla de incidentes); la manta en las rodillas; el estacionamiento con el viento rotando al sur. Más lo de cap-02 y cap-04 (el *deck*, el pasillo).
+- La casa del Puerto: el cartel con alambre en las rejas de la cocina, la lavandina, el caño de la baranda, la medianera raspada a la altura del pecho, el ropero de cedro vacío, la tabla que cruje; vista desde la vereda de enfrente. Más lo de cap-02 y cap-04.
+- El departamento de Pedro: la cocina con la mesa, el vidrio empañado limpiado con la manga, la vista a la avenida, el puerto y la dársena con el *Salta*; el cuarto de atrás con la luz por debajo de la puerta; el ascensor; la puerta del edificio; el alero; el portero; la única ventana prendida de ese lado.
+- La avenida del puerto: autos estacionados contra el cordón, la panadería (mostrador y vidriera), las grúas, la vereda mojada, el taxi en la esquina.
 
 ## Relaciones
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-01 Lucía y Pedro | Socios: ella le da el número primero y él lo acepta; ella decide, él pone el departamento y el auto | 0 |
-| R-05 Lucía y Kreimer | La defensa delante del comisario; «Gracias por venir.»; la hoja sin H-41 dada vuelta | 0 |
-| R-07 Lucía y Raúl | La nota desdoblada; su letra al lado de la de él; «Yo sé qué tocaba.» | 0 |
-| R-11 Lucía y Gastón | «¿Vas a decir que no fui yo?»; silencio; se va callado. Ofendido | 0 |
-| R-17 Lucía e Ibarra | La muñeca desnuda; ven lo mismo. El enemigo que vio | 0 |
-| R-04 Lucía y Susana | La olla en el umbral; Lucía no la llama (alerta de cap-09 resuelta) | 0 |
-| R-15 Lucía e Ismael | Tenue: el video en el pasillo | 0 (tenue) |
-| Pedro e Ibarra (sin ID) | Por lo que le cuenta Lucía: «Eso es un parte.» | 0 (tenue) |
-| R-02 Pedro y Malena | Sin beat (Malena llama a Lucía, no a él) | 1 |
-| R-03 Pedro y Javier | Sin beat | 1 |
-| R-06 Pedro y Olaciregui | Sin beat | 3 |
-| R-08 Lucía y Tomás, R-09 Pedro y Tomás, R-10 Tomás y Olaciregui | Sin beat | 4 |
-| R-16 Javier y Rosa | Sin beat | **6 (alerta)**: cap-11 (Los Tilos, Rosa) tiene que darle un beat |
-| R-18 Malena y Olaciregui | Sin beat | **6 (alerta)** |
+| R-01 Lucía y Pedro | Confianza: él le confía a su padre y el cuaderno, la casa vacía, su departamento; ella anota con cuidado, obedece el cinturón, le pregunta «¿A quién llamó?» y acepta «Un amigo» con ironía | 0 |
+| R-02 Pedro y Malena | Tregua: «Sin cámara.»; «No.» al recibo; «No habla» (mentira); «Una fuente.»; «Chau, pa» | 0 (alerta de cap-10 resuelta) |
+| R-03 Pedro y Javier | «*Meu fillo*»; Pedro usa a su padre como fuente y lo agita; «él me decía señor» | 0 |
+| R-06 Pedro y Olaciregui | Advertencia con cariño: el primer pedido, «Mi viejo cumplió.»; la vereda, «Saludala a Lucía»; «Cumplió.» | 0 (alerta de cap-10 resuelta) |
+| R-16 Javier y Rosa | Rosa entrega el registro (las fotocopias) en lugar de llamar a la médica; le habla a Javier cerca de la oreja; «Rosa se rio, corto, para adentro.» | 0 (alerta de cap-10 resuelta) |
+| Lucía y Malena (sin ID) | Se cruzan: «Usted me llamó en abril. Le corté.»; «Trescientas tres»; «Lo tiene dos veces.»; «Mide bien su hija» | 0 |
+| Lucía y Rosa (sin ID) | Rosa le da el cuaderno a ella, no a Pedro; las fotocopias; Lucía no da las gracias | 0 |
+| R-05 Lucía y Kreimer, R-07 Lucía y Raúl, R-11 Lucía y Gastón, R-17 Lucía e Ibarra, R-04 Lucía y Susana | Sin beat | 1 |
+| R-15 Lucía e Ismael | Sin beat | 1 |
+| R-08 Lucía y Tomás, R-09 Pedro y Tomás, R-10 Tomás y Olaciregui | Sin beat | 5 (**alerta**, dentro de la dormancia declarada de H-04 hasta cap-13) |
+| R-18 Malena y Olaciregui | Sin beat en página (Olaciregui no nombra a Malena; Pedro le habla de «la investigadora de la nota de Malena») | **7 (alerta)** |
 | R-12 a R-14, R-19 | No empezaron | — |
-| Tomás y Anselmo, Tomás y Brandt (sin ID) | Sin beat | 4 |
-| Javier y Brandt (sin ID) | Sin beat | 10 (alerta, ya registrada en la auditoría parte-1 del ledger) |
+| Tomás y Anselmo, Tomás y Brandt (sin ID) | Sin beat | 5 |
+| Javier y Brandt (sin ID) | Sin beat | 11 (alerta, ya registrada en la auditoría parte-1 del ledger) |
 
 ## Agencia
 
-Lucía empuja en las cuatro escenas: miente para guardar la astilla y saca la carpeta (escena 1), pide los números y calla (escena 2), elige el pedido que traba la mano (escena 3), decide ir a Mar del Plata (escena 4). Pedro reacciona y pone los medios. Sin alerta.
+Pedro empuja en las tres escenas: lleva la astilla y la deja en la mesa contra Rosa (escena 1), elige el mensaje a Malena, el paseo por la casa y la vereda de enfrente, y dice «No.» (escena 2), llama a Olaciregui, pasa por detrás del auto y anota la patente, y da la orden final (escena 3). Lucía empuja en la escena 1 (anota, escribe la frase en el traductor) y se queda en la cocina por decisión propia. Sin alerta.
 
 ## Tema: hablar o callar
 
-- Lucía: miente ante la ley («Era de un particular.»; costo: la primera mentira firmada ante un juez, P-101); calla la sesión de las tres y doce; calla delante de Gastón (costo: lo pierde otra vez, y la pista falsa queda en pie por ella); no le contesta a Ibarra; habla con Pedro, el número primero.
-- Gastón: dice lo que le costó, sin chiste; pregunta una vez y se va.
-- Kreimer: habla en público para protegerla y nombra los fondos; no contesta «¿Qué fundación?».
-- Ibarra: habla como un parte y pregunta lo que no sabe.
+- Pedro: habla a Olaciregui con datos de más y paga con «Mi viejo cumplió.» (costo: le entrega a su mentor la palabra de callar, y Olaciregui se la devuelve en la vereda); calla a Malena el recibo y le miente sobre el abuelo (costo: la hija que se va, con «pa»); no le dice a Lucía por qué cruzan a la vereda de enfrente ni a quién llamó.
+- Lucía: calla el «no cuadra» y lo escribe; habla para corregir la cifra («Trescientas tres»), a costa de darle a una periodista un dato del secuestro.
+- Rosa: habla con el registro (el cuaderno a Lucía, las fotocopias que nadie pidió) y no llama a la médica: elige el registro antes que la médica, a costa de la noche sin dormir de Javier, que ella le avisa a Pedro el lunes («No es para que venga.»); calla en guaraní.
+- Olaciregui: no dice lo que averiguó; dice el nombre de Lucía.
+- Malena: no dice de dónde sacó los memos ni a Zubiría.
 
 ## Última aparición
 
 | quién / qué | última aparición |
 |---|---|
-| Lucía Etchart | cap-10, escena 4 (la tranquera de la cabaña, sábado 16, al alba) |
-| Pedro Freire | cap-10, escena 4 (al volante, con el motor en marcha, hacia Mar del Plata) |
-| Osvaldo Kreimer | cap-10, escena 1 (el pabellón viejo, miércoles 13) |
-| Gastón Quiroga | cap-10, escena 2 (su galpón, viernes 15; se va con tres servilletas en la campera roja) |
-| Facundo Tello | nombrado en cap-10; en escena, cap-08 |
-| Susana | cap-10, escena 2 (fuera de escena: la olla con su letra); en escena, cap-03 |
-| Ismael (sin nombre) | cap-10 (el video en el pasillo) |
-| el de la gerencia | cap-10, escena 1 (los dos papeles) |
-| el comisario, el perito, los agentes | cap-10, escena 1 |
-| el hombre de la escalera (Ibarra) | cap-10, escena 3 (el estacionamiento, viernes 15; sin el guante derecho) |
+| Pedro Freire | cap-11, escena 3 (la vereda del edificio, miércoles 20 a la noche, bajando del cordón con el teléfono) |
+| Lucía Etchart | cap-11, escena 3 (en la cocina de Pedro, en la ventana iluminada, atiende al primer tono) |
+| Javier Freire | cap-11, escena 1 (Los Tilos, domingo 17; la noche siguiente sin dormir, por teléfono) |
+| Rosa Benítez | cap-11, escena 1 (Los Tilos, domingo 17); por teléfono el lunes 18 a las siete |
+| Malena Freire | cap-11, escena 2 (la cocina de Pedro, lunes 18; se va en el ascensor) |
+| Ernesto Olaciregui | cap-11, escena 3 (la vereda, miércoles 20; se va en taxi hacia el centro) |
+| Osvaldo Kreimer | cap-10, escena 1 |
+| Gastón Quiroga | cap-10, escena 2 |
+| Ibarra (el hombre de la escalera) | cap-10, escena 3 |
+| Susana | cap-10 (la olla); en escena, cap-03 |
 | el sedán blanco | cap-09, escena 3 |
+| los autos de vigilancia de Mar del Plata (sin marca ni color en página) | cap-11: el del lunes 18 frente a la casa del Puerto; el del martes 19 frente al edificio (patente anotada); el miércoles, la fila de autos oscuros del lado del puerto |
 | la pick-up gris plomo (Hollis) | cap-08, escena 3 |
-| Malena | cap-10, escena 2 (dos llamadas perdidas) |
-| Javier | cap-09 (joven, en la ausencia de Pedro); en escena, cap-04 |
-| Olaciregui | cap-07 |
-| la muchacha rapada | cap-10, escena 3 (vista por Lucía e Ibarra) |
-| la astilla | cap-10, escena 4 (en el pañuelo, en el bolsillo de adentro de la campera de Lucía) |
-| el lote (303 cajas) | cap-10, escena 1 (sale del pabellón a depósito judicial) |
-| H-41 | cap-10, escena 1 (una ausencia en el acta) |
-| S-114 (lámina) y su caja | cap-10, escena 1 (en bolsa precintada, con la faja 0031 cortada adentro, a depósito judicial) |
-| la carpeta gris y el sobre de Raúl | cap-10, escena 1 (en el bolso de Lucía, debajo del termo); va a Mar del Plata |
-| la nota de Raúl | cap-10, escena 4 (en la billetera; copiada en la planilla) |
-| la servilleta de la costa | cap-10, escena 4 (en la billetera); las otras tres, en la campera de Gastón |
-| el guante de Ibarra | cap-10, escena 4 (en la bolsa del pan, en el bolso de Lucía) |
-| el cronómetro de Raúl | cap-10, escena 3 (en la mano de Lucía, en el estacionamiento) |
-| el cuaderno de Lucía y la planilla | cap-10, escena 4 (en el bolso, hacia Mar del Plata) |
-| la libreta de tapas negras | cap-09, escena 3 |
-| el auto de Lucía | cap-10, escena 4 (queda en la cabaña de Villa Los Coihues; `decisiones.md`, A-3: nadie vuelve a buscarlo en la Parte Dos) |
-| el auto de Pedro | cap-10, escena 4 (en la tranquera, con el motor en marcha) |
-| la cabaña de Villa Los Coihues | cap-10 (la dejan) |
-| la casa de Melipal | cap-10, escena 4 (Lucía sale a las siete) |
-| el Centro Atómico | cap-10, escena 1 |
-| el galpón de Gastón | cap-10, escena 2 |
-| el supermercado de la avenida | cap-10, escena 3 |
-| el departamento de Pedro frente al puerto | nombrado en cap-10 |
+| la astilla | cap-11, escena 1 (en el pañuelo de Javier, en la campera de Lucía, al salir de Los Tilos); después no se nombra |
+| el pañuelo de Javier | cap-11, escena 1 |
+| el cuaderno de Rosa (original) | cap-11, escena 1 (en Los Tilos, con la entrada del 17/5 en verde) |
+| las fotocopias del cuaderno | cap-11, escena 3 (en pilas en la mesa de la cocina de Pedro, el miércoles) |
+| la planilla de Lucía | cap-11, escena 3 (en la mesa de la cocina, con el lápiz en la boca de Lucía) |
+| los memos de Malena | cap-11, escena 2 (se van en la carpeta de Malena) |
+| el recibo de 1945 | cap-11, escena 2 (nombrado: Pedro lo tiene, no dice dónde) |
+| la libreta de tapas negras | cap-11, escena 3 (tres patentes desde el martes 19: la de la ruta, la del hotel y la del auto frente al edificio) |
+| la carpeta gris y el sobre de Raúl, la nota de Raúl, la servilleta de la costa, el guante de Ibarra | cap-10, escena 4 (no se nombran en cap-11) |
+| el cronómetro de Raúl | cap-10, escena 3 |
+| el lote (303 cajas) | cap-11, escena 2 (nombrado: «Trescientas tres») |
+| la casa del Puerto | cap-11, escena 2 (el cartel, el ropero abierto y vacío) |
+| Los Tilos | cap-11, escena 1 |
+| el departamento de Pedro | cap-11, escena 3 |
+| el *Salta* | cap-11, escena 3 (amarrado en la dársena de la Base) |
+| el auto de Pedro | cap-11, escenas 1 y 2 |
+| el auto de Lucía | cap-10 (en la cabaña de Villa Los Coihues) |
+| el Centro Atómico, Melipal, la cabaña, el galpón | cap-10 |
 | Tomás y todo lo de cap-06 | como en la foto de cap-06 |
 
-Capítulos desde el último respiro: 0 (las servilletas de Gastón antes de la pregunta; el motor en marcha).
+Capítulos desde el último respiro: 0 («—Sin novedad, señora.» / «—Enterada»; «Rosa se rio, corto, para adentro.»; «Mide bien su hija»).
 
 ## Apertura y cierre
 
-- **Apertura:** en diálogo: la voz del comisario que lee la denuncia. Distinta de cap-09 (acción).
-- **Cierre:** decisión de ella, en acción a medias: «Lucía se agachó hasta la ventanilla.» / «—Usted maneja.» con el motor en marcha; última oración: «Lucía abrió la puerta de atrás y tiró el bolso sobre el asiento.» Distinto de cap-09 (peligro).
+- **Apertura:** en imagen quieta: la mesa arrimada a la ventana con la astilla en el pañuelo abierto y la silla de Javier de cara al vidrio. Distinta de cap-10 (diálogo).
+- **Cierre:** peligro, en una orden dicha por teléfono: la ventana iluminada vista desde la vereda, los autos que no se ven por dentro, Pedro que baja a la calle; última oración: «—Apague la luz.» Distinto de cap-10 (decisión). Cumple `plan-general.md` §14.5 (cap-10 en acción a medias, cap-11 en diálogo).
 
 ## AJUSTA (para las fichas futuras)
 
-Sobre v12. Manda la página. Las seis AJUSTA de `cap-10-v3-continuidad.md` quedaron resueltas en `decisiones.md` (2026-11-05, deriva de cap-10); las de `cap-10-v11-continuidad.md` (A-1 a A-3) se cierran aquí.
+Sobre v11. Las siete AJUSTA de `cap-11-v2-continuidad.md` tienen entrada en `decisiones.md` («cap-11 (texto cerrado), deriva de `borradores/parte-2/cap-11-v2-continuidad.md`»): A-1 y la N-2 se corrigieron en el capítulo; en A-2 a A-7 manda la página y la biblia y las fichas ya se ajustaron. Lo que queda para las fichas futuras:
 
-- **A-1. La faja nueva del lunes 4 la pegó el de la gerencia.** Resuelto: ficha de cap-10 y entrada A-1 de la deriva de cap-08 corregidas (`decisiones.md`, A-1). Ninguna ficha posterior se la da a Lucía.
-- **A-2. La revisión no tiene plazo en página.** Resuelto en el texto: «La revisión la manejaba yo, querida». Ancla y nota de P-015 en el ledger cambiadas en este cierre; la columna de progreso ya no prevé para cap-10 la línea de Kreimer sobre la denuncia que no pudo parar; la frase que cita cap-25 sigue siendo «No pude pararla» (cap-09). La fila de `quien-sabe-que.md` de Kreimer (cap-10) también se corrigió.
-- **A-3. El auto de Lucía queda en la cabaña** de Villa Los Coihues, que la Custodia conoce; se van en el de Pedro. Registrado (`decisiones.md`, A-3; recordatorios en cap-11 y cap-15).
-- **A-4. El lote sale del Centro** a depósito judicial, en un camión de la fuerza, con faja del juzgado, y no vuelve. Registrado (`decisiones.md`, A-4; `facciones.md` 13-16/5): lo de «el depósito del Centro» del núcleo es el pabellón vacío del lote Huemul.
-- **A-5. Qué queda dónde:** en la billetera de Lucía, la nota de Raúl (copiada en la planilla) y la servilleta de la costa; en el bolso, el guante en la bolsa del pan (P-079), la planilla, el cuaderno y la carpeta gris con el sobre (P-146); Gastón tiene las otras tres servilletas; Ibarra perdió el guante derecho y sabe lo del contacto al soltar. Lucía no sabe su nombre: lo reconoce por los guantes («Lucía había visto esos guantes una vez»), no por la cara. Registrado (`decisiones.md`, A-5).
-- **A-6. Maneja Pedro, en su auto; la decisión es de ella.** Resuelto en el texto: «Lucía se agachó hasta la ventanilla.» antes de «—Usted maneja.».
-- **A-7. Ibarra sabe de la cadena.** Desde el viernes 15 sabe que agarrar la piel de quien suelta lo mete en la ausencia y le cuesta lo mismo. Las fichas de cap-14, cap-30, cap-33 y cap-34 (P-027: no vuelve a sacarse los guantes) cuentan con eso: es la razón en página de los guantes.
-- **A-8. «¿Quién es la femenina?»:** la Custodia ahora tiene una muchacha que dice nombres, vista por uno de los suyos. Ninguna ficha lo recoge; si Olaciregui lo sabe en cap-11 o cap-14, una ficha tiene que decirlo (o queda en Ibarra).
-- **A-9. La etiqueta de calibración del contador del perito** («otro logo, otra fecha», no de Protección Radiológica): detalle de página sin ID ni plan. Si es pista, el arquitecto le da ID y pago; si es textura del dossier, queda así.
-- **A-10. Extensión:** 3.468 palabras contra 5.000 de objetivo. Para el plan general de la Parte Dos.
-- **A-11. Pedro sabe del allanamiento** («¿La tiene encima?» el jueves; «Lo sabían desde el miércoles.»), pero la página no muestra cómo se enteró. Nadie lo nota en una lectura.
-- **NOTA.** O-1 (sujeto de «Me sacaron el usuario»), O-3 («se procedía» del comisario) y O-4 (el pan en el carrito) corregidos en el texto.
-- **NOTA. Nueva promesa P-171** (la nota de Raúl en el estuche), con anclas, para cap-12 y cap-22. Su descripción en el ledger ya no cita como una sola frase la réplica cortada por «—dijo—».
-- **NOTA. Cronología y glosario** (no son de este paso): `biblia/cronologia.md` no tiene nada del miércoles 13 al sábado 16/5 (el allanamiento, la olla, el galpón, la nota, el estacionamiento de 19:40 a 20:04, la salida a Mar del Plata); el glosario no tiene «depósito judicial», «Fundación Pfister», «femenina» como palabra de Ibarra ni el supermercado. Siguen pendientes las NOTAS de las fotos de cap-08 y cap-09.
-- **NOTA (fuera de este ID).** `libro.py siembras` marcaba dos anclas perdidas anteriores a este cierre: P-150 («3/5, 23.50 a 4/5, 02.37…») y P-162 («Le sacó una foto y se la devolvió.»), las dos de cap-08 en filas con siembra solo en cap-07: falta `cap-08` en su columna de siembra.
+- **A-1. Pedro y las entradas de marzo (resuelto en página).** «Nunca había pasado las hojas por su cuenta.»: en cap-02 Pedro leyó lo que Rosa le abrió, entre eso el 9/3 de «Ana Levín, Breslau»; el 9/3 tiene dos entradas, y la de las 02.15 y la del 28/3 son nuevas para él. La cronología tiene las dos del 9/3. «Esto su hijo no lo quiso leer» y «¿Por qué no quiso leer las de marzo?» siguen valiendo.
+- **A-2. Olaciregui sabe lo de la silla de cara al mar** («Le preguntó si al viejo le seguían dando vuelta la silla para el lado del mar»); Pedro no se lo dijo en página. P-159 sube un poco (vis. 1) sin que Pedro lo registre; cap-18, Recordatorios, lo deja para que el lector lo una con «el señor muy amable». Ninguna ficha anterior a cap-18 hace que Pedro lo note.
+- **A-3. Dos comisiones del centenario:** la del acto de octubre (cap-04) y la del libro, «Cien años de la Base, con fotos»; Olaciregui no posa en ninguna foto (`personajes.md`; ficha de cap-20).
+- **A-4. La libreta tiene tres patentes desde el martes 19** (la de la ruta, la del hotel y la del auto frente al edificio; la del lunes, frente a la casa del Puerto, no se anota). `facciones.md` tiene la vigilancia del lunes 18 y el martes 19. En página los autos no tienen marca ni color: ninguna ficha dice que era el sedán blanco, y ninguna compara patentes de la libreta.
+- **A-5. Pedro le dijo a Malena que Javier «No habla».** Malena no sabe del cuaderno de Rosa ni de las fotocopias; las fichas de cap-20 y cap-36 parten de eso.
+- **A-6. Las fotocopias de Lucía llegan «Hasta el viernes» (15/5).** Tienen marzo y el 28/3 (cap-38 abre la copia ahí); no tienen la entrada del 17/5 (la frase alemana, en verde, solo en el original). La traducción está en la planilla. Recordatorio en la ficha de cap-38.
+- **A-7. Los memos de Malena:** sin archivo, número ni fecha («De un archivo.», «Uno donde hay papeles de un agregado.», los encabezados tapados con papel blanco); no dicen «Bariloche». Para el epigrafista y la nota del autor: no darles fecha después. «Avisos de un informante» encaja con MARINO sin nombrarlo.
+- **A-8. Rosa no llama a la médica** («Volvió enseguida, sin la médica, con un sobre de papel madera, gordo.»; N-2, corregida en página; R-16): la médica de guardia no ve a Javier el domingo 17. Ninguna ficha posterior puede dar una consulta médica por esa agitación; la noche sin dormir la cuenta Rosa por teléfono.
+- **A-9. Malena tiene una cifra del secuestro dicha por Lucía:** «Trescientas tres». Si algo de Malena la publica, la fuente es Lucía, y Lucía lo sabe (ficha de cap-20, Recordatorios).
+- **A-10. Lucía sabe que Pedro llamó a alguien** el martes («Un amigo») y que «El amigo» vino el miércoles; no sabe quién. Cap-12 parte de ahí.
+- **A-11. El gesto de la gorra no está** (ficha, beat 5 y Respiro): el respiro es «Sin novedad, señora.» / «Enterada». La manía vuelve en cap-18, cap-36 y cap-38 (`decisiones.md`, N-1).
+- **A-12. Extensión:** unas 3.500 palabras contra 5.000 de objetivo (como A-10 de cap-10). La Parte Dos sigue por debajo; el plan general no cambia ahora (`decisiones.md`, N-9).
+- **NOTA. Ledger.** P-172 (PF-09, la isla es Huemul) nueva, con anclas, desarme en cap-26. Pagadas: **P-140** (el cartel y el ropero vacío) y **P-147** (pago en cap-07, eco aquí). Anclas de cap-11, cotejadas con v11: P-009, P-010, P-021, P-043, P-056 (dos nuevas: «Volvió enseguida, sin la médica, con un sobre de papel madera, gordo.» y «Hasta el viernes. Lo de hoy no está.»), P-107, P-133, P-158, P-172. Progresos sin ancla: P-002, P-003, P-012, P-020, P-041, P-050, P-084, P-121, P-144, P-159 (la silla, A-2), P-163. P-005, P-006 y P-081 nombran cap-11 sin texto propio en página (anotado en cada fila). Citas del cierre de v7 corregidas a v11 en P-021 («con una voz que Pedro no conocía»), P-056 y P-144.
+- **NOTA. Cronología y glosario,** hechos en este cierre: las dos entradas de marzo, el viernes 15/5 de las fotocopias, el Día de la Armada, del domingo 17 al miércoles 20 y la escritura de fines de junio; en el glosario, «la libreta» (tres patentes), «la comisión del libro», el centenario, el Día de la Armada, *meu fillo*, la frase alemana, las fotocopias de Rosa, los memos de Malena, «un alto personaje», el cartel y Comodoro Py.
+- **NOTA (fuera de este ID).** `libro.py siembras` sigue marcando las dos anclas perdidas anteriores (P-150 y P-162, de cap-08 en filas con siembra solo en cap-07) y P-164 sin ancla. El pedido de cap-08 sobre «el termómetro de pistola» en el glosario no es de este ID.
 
 ## Para el próximo capítulo
 
-- Cap-11 arranca con Lucía y Pedro en el auto de él, hacia Mar del Plata, sábado 16 desde el alba. Pedro maneja. La astilla, en el bolsillo de adentro de la campera de Lucía, en el pañuelo de Javier.
-- Lucía está suspendida, con causa abierta, domicilio procesal por fijar y obligada a presentarse cuando la citen; nada le prohíbe salir. El lote y S-114 están en depósito judicial.
-- La hipótesis: si es el campo lo que cobra, en Mar del Plata cobra menos; Raúl anotó «la mitad» en Constituyentes. «Hay que ir a medirlo.»
-- Malena llamó a Lucía dos veces el miércoles («M. Freire, *La Sonda*»); Lucía no contestó. Prepara «Usted me llamó».
-- Ibarra sabe del contacto al soltar y perdió un guante; la Custodia sabe que Lucía tiene la astilla.
-- R-16 y R-18 llegan a 6 sin beat: alerta. R-04 resuelta.
-- Manos y relojes, gastados: cap-11 sin manos ni relojes de imagen.
-- No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-10.md`.
-- Anclas de cap-10 en el ledger, cotejadas letra por letra con el texto cerrado v12 (P-015 cambiada a «La revisión la manejaba yo, querida, y te la podía cuidar» en este cierre): P-015, P-027, P-028, P-035, P-053, P-079, P-101, P-107 y P-171 (nueva). Pagadas: P-135, P-139, P-143, P-146. Progresos sin ancla: P-002, P-004, P-007, P-013, P-016, P-034, P-086, P-104, P-119, P-141, P-147, P-162.
+- Cap-12 parte del miércoles 20 a la noche: Lucía en el departamento de Pedro, con la luz que Pedro le pidió apagar; Pedro en la vereda. Olaciregui sabe que ella está ahí; Pedro cree que vigilan el edificio (los autos), no el teléfono.
+- La astilla, en el pañuelo de Javier, con Lucía. En la mesa de la cocina: la planilla (con las horas de marzo, la isla, «dunas y niebla: no cuadra» y la traducción) y las fotocopias de Rosa hasta el 15/5.
+- Javier, agitado desde el domingo; Rosa llamó el lunes. Pedro rompió la promesa de no llevar la astilla.
+- Malena tiene a Lucía localizada, la cifra de cajas y la mentira de «No habla»; Pedro no le dio la foto del recibo.
+- R-18 (Malena y Olaciregui) llega a 7 sin beat: alerta. R-08, R-09, R-10, dentro de la dormancia de H-04, en 5.
+- Guardia y grabación, cargadas; relojes descansaron; manos moderadas. Si cap-12 es de Lucía, su percepción vuelve a las cifras.
+- No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-11.md`.

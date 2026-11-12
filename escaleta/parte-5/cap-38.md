@@ -116,7 +116,7 @@ La Lista es verosímil y es el único registro que existe de esas doscientas onc
 - **Gastón** (cap-37): el magnetómetro de mano en la guantera, "por si acaso".
 - **La carta náutica vieja de Pedro con la declinación de 1945** (`lugares.md` §9; cap-13).
 - **El pañuelo de Javier** (cap-00, cap-04, cap-08): la astilla vuelve en él.
-- **La copia del cuaderno de Rosa** que Rosa les dio en cap-11.
+- **La copia del cuaderno de Rosa** que Rosa les dio en cap-11: llega hasta el viernes 15 de mayo («Hasta el viernes. Lo de hoy no está.»). Tiene marzo y el 28/3; no tiene la entrada del domingo 17 («Wer einen Mann…»), que está solo en el cuaderno original; la traducción está en la planilla de Lucía (deriva de cap-11 v2, A-6).
 
 ## Exposición
 - **NECESARIO 1.** La Lista: los que despiertan dictan los nombres; la jueza la incorpora a la causa e imputa a Lucía. Vía: **hallazgo** en escena (la mujer que pide agua y dice un nombre; el cuaderno de Nadia) y **conflicto** breve (la jueza en la puerta).

@@ -123,6 +123,7 @@ Piezas de la historia secreta: HS-07 (el parte del 18 de julio, por el documento
 - **Basualdo** (cap-04): se conocen de los noventa, cuando le subía carpetas a la oficina de Pedro; lo trata como al oficial al que le llevaba papeles, sin presentarse y sin confianza de más (A-12). La ficha del legajo («pregunta en el café del puerto…») puede llevar también lo que Pedro dijo en voz alta en la mesa: que hasta el domingo estaba en la casa de su padre (A-6).
 - **La cuota** (cap-02, cap-11): lo que Pedro prometió en cap-02 fue «a principios de mayo», «El lunes cuatro, seguro.», y no llegó (cap-11: Olaciregui paga el atraso el martes 19). Si administración nombra una fecha, es esa.
 - **Olaciregui** (cap-14, POV Tomás): reactivado con su manía (la mano con las dos, el regalo chico).
+- **La silla** (cap-11): en la vereda, Olaciregui preguntó «si al viejo le seguían dando vuelta la silla para el lado del mar», un detalle de Los Tilos que Pedro no le dio, y Pedro no lo registró. Con «el señor muy amable» (beat 12) el lector puede unirlo (vis. 1). Ninguna ficha anterior a esta hace que Pedro lo note; acá tampoco hace falta decirlo: alcanza con la silla en página (deriva de cap-11 v2, A-2).
 - **El recibo y la astilla:** la astilla está con Lucía en Capilla; Pedro se toca el bolsillo vacío en la celda (un gesto, no una frase).
 - **Zubiría**: su letra en el parte del periscopio.
 - **H-9** (cap-12, nombrada por Lucía): la caja de plomo embalada, sin abrir.
