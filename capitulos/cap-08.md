@@ -272,7 +272,7 @@ El viernes a la tarde empezó a nevar sobre la ciudad. Pedro manejaba por la Bus
 
 El auto de ella había quedado en la puerta de la casa, para que la casa pareciera ocupada. La idea había sido de Pedro.
 
-A la altura del Centro, Lucía buscó la garita. Adentro había un gendarme que no era el del domingo. Del otro lado de la Bustillo, frente a la entrada, había una pick-up gris plomo estacionada de culata, grande y nueva. El hombre del volante tenía el pelo corto y masticaba algo. No bajó. Pedro corrió el espejo con dos dedos, hasta dejar la entrada a popa, y no lo tocó más.
+A la altura del Centro, Lucía buscó la garita. Adentro había un gendarme que no era el del domingo. Del otro lado de la Bustillo, frente a la entrada, había una pick-up gris plomo estacionada de culata, grande y nueva. El hombre del volante tenía el pelo corto y masticaba algo. No bajó. Pedro miró el espejo, y lo volvió a mirar en la curva siguiente.
 
 —¿Qué le dijo al dueño? —preguntó ella.
 
@@ -316,7 +316,7 @@ Pedro miró el plomo desde la estufa, y la planilla, al revés, por encima de la
 
 —Yo no sé qué es un perfil en profundidad.
 
-—No le hace falta. Usted larga el plomo. Cuando yo la toque, mire si el plomo se para. Cuando la suelte, arranca el tiempo. Cuando yo vuelva, lo pare y anote.
+—No le hace falta. Usted larga el plomo. Cuando yo la toque, mire si el plomo se para. Cuando la suelte, arranca el tiempo. Cuando yo vuelva, lo para y anote.
 
 —¿La toca usted otra vez?
 
