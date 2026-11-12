@@ -126,6 +126,7 @@ RV-02, la revelación de mitad: la piedra de los creyentes, la astilla de Javier
 - **Pedro** (fuera de escena desde cap-13 en los capítulos de Lucía): su mano en la barranca, dentro del testigo.
 - **Caroline y Dekker** (cap-13, en la foto): en persona, con un rasgo cada uno (el agua sin gas y la cifra, sin tocar nada; el cuaderno de tapa dura y la pregunta). Los guantes de Caroline quedan para cap-20, en POV de Pedro.
 - **La carta de Tomás** (cap-15): abre el capítulo.
+- **El video de Julián** (cap-15; deriva de cap-15 v6, A-6): en el video dijo «Les pedí permiso a los Hermanos y me lo dieron.». Lo que Nadia cuenta en el beat 9 (tocó la piedra solo, de noche, en mayo) desmiente eso sin que nadie cite el video: el permiso se lo dio Ismael después, para el canal.
 
 ## Exposición
 - **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): once minutos, en el patio (de 13 a 11 en el mismo lugar: el uso). La tabla entera entra como documento (la planilla), no en la prosa; las dos horas y media, dichas una vez. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.

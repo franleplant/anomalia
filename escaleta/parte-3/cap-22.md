@@ -119,7 +119,7 @@ Ninguno: el capítulo es el golpe de la Parte, y lo rodean dos capítulos con ca
 - **P-083** (pago parcial) La mano que queda encima sigue pagando (R17): Brandt apoyado en el casco hasta el final; Tomás le separa la mano a Lucía a la hora (eco de la mano que separó la de Tomás en 1952, que el lector vio en el prólogo por lo que Tomás entiende al despertar, y que en la cascada aparece sin cara; y de "Suelte, marinero"; y, para el lector, del gesto de Pedro en la cabaña, cap-09: «Pedro se los separó de la red.», que nadie explicó. Lo de Tomás es eco, no novedad: la escena no lo subraya). Se paga entero en cap-34.
 
 ## Pistas
-- **RV-03** se revela (ver Revelación). **PF-07** se desarma (R15 medido). **PF-08** se desarma (el objeto no está bajo el hormigón de Huemul: salió en 1952).
+- **RV-03** se revela (ver Revelación). **PF-07** se desarma (R15 medido). **PF-08** se desarma (el objeto no está bajo el hormigón de Huemul: salió en 1952). **Límite (deriva de cap-15 v6, A-5):** en cap-15 PF-08 se sostiene solo por el intento de ir a Huemul, la línea «Huemul: Laboratorio 2, galería, muestras in situ» tachada con una raya fina y la carta apartada lejos de la planilla; el desarme puede hacer eco de esa raya, pero no cita «Ella buscaba en la isla y en el lote del juez.» (cortada en v6).
 - **RV-10** (1984): un oficial joven toca el casco en 1984 (vis. 2; sin cara ni gesto reconocible: solo una voz; el lector puede adivinar el nombre, no por un rasgo que cap-30 presente como nuevo).
 - **RV-07** (las visitas): uniformes de distintas épocas que tocan un minuto y se van (vis. 1; sin "mayo" ni "bautismo" en la página: el lector no los une al té).
 - **RV-06** (Hanna): la muchacha con el "17" (vis. 2).

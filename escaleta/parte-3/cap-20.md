@@ -121,6 +121,7 @@ Ninguna pieza de la historia secreta se revela entera; HS-08 y HS-09 asoman por 
 - **Lo que Malena sabe de Necochea** (cap-12; deriva de cap-12 v5, A-6): grabó el museo de Iriarte con Lucía y su padre adentro; desarmó los dieciséis con Holsenöy, sin MARINO (eso es de cap-30); su padre le dijo «Turismo», con el tic de los datos de más, y ella no le creyó del todo. Lucía le negó a Iriarte ser «la de la piedra».
 - **El video que Malena no tiene** (cap-12; deriva de cap-12 v5, A-3): Pedro le ofreció a Lucía pasarle a Malena el video del cesio; Lucía dijo que no y lo guardó en la memoria. Malena no sabe que existe; Pedro sí sabe que estuvo dispuesto a dárselo. Si MARINO lo obliga a pagar con lo suyo (escena 1), el video no entra: no es suyo.
 - **«Anulación de la inercia»** (cap-12; deriva de cap-12 v5, A-1): si Caroline lo dice, Pedro vio el lápiz y el péndulo; para él no es un arma, y no la corrige.
+- **El fijo del ahumadero** (cap-15; deriva de cap-15 v6, A-1): la llamada del viernes 5 entró al teléfono de Pedro desde el inalámbrico del ahumadero, y las fotos, desde el teléfono de Lucía. Cuando Pedro entiende por dónde (beat 9), entiende también que saben dónde estuvo ella; no hace falta decirlo, y Lucía ya está en Capilla. Ninguna ficha da por hecho que la Custodia no conoce el ahumadero.
 
 ## Exposición
 - NECESARIO: MARINO era un oficial naval argentino. Entra por documento en fragmentos (el memo con la regla) y conflicto (Malena le pregunta qué sabe él).

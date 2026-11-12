@@ -107,7 +107,7 @@ Ninguna. Es la víspera de EG-5 (caps. 32 a 34); prepara su geografía (el croqu
 
 ## Pistas
 - **PF-11** (Pedro es el que se va a sacrificar), en su punto más alto antes del agua: la promesa conseguida en dos intentos; "Alguien tiene que quedarse de guardia"; Lucía que no contesta. Visibilidad 3.
-- **PF-08** (lo importante está bajo el hormigón de Huemul) termina de cerrarse: Richter vio el objeto y la comisión dijo la verdad sobre el arco.
+- **PF-08** (lo importante está bajo el hormigón de Huemul) termina de cerrarse: Richter vio el objeto y la comisión dijo la verdad sobre el arco. Límite (deriva de cap-15 v6, A-5): ningún eco de «Ella buscaba en la isla y en el lote del juez.» (cortada de cap-15); si hace falta, la raya sobre «Huemul: Laboratorio 2, galería, muestras in situ».
 - **PF-05** (es un arma) se cae para Dekker: nunca empujó, nunca respondió a un aparato; "anulación de la inercia" era palabra de Pfister. Para Wade se sostiene hasta cap-33.
 - **RV-09** se revela (ver Revelación).
 

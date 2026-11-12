@@ -200,7 +200,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 08 | Le escribe que la revisión va bien; ella no le dice adónde se va. | protector, engañado |
 | 09 | (A distancia.) «No pude pararla.» | — |
 | 10 | La "defiende" en el allanamiento y nombra los fondos de la Fundación Pfister; ella le agradece y da vuelta la hoja del acta, donde H-41 no figura. | protector |
-| 15 | La cita en el mirador: la cabaña, rendirse "como la otra vez", "los de la Marina"; la llave de su casa con la cinta verde, "por las plantas". Ella no pregunta cómo sabe y, por primera vez, le dice que no. | los dos callan lo mismo |
+| 15 | La cita en el mirador: la cabaña, rendirse "como la otra vez", "los de la Marina"; la llave de su casa con la cinta verde, "por las plantas". Ella no pregunta cómo sabe y, por primera vez, le dice que no; él: «Es la primera vez que me decís que no a algo que no sea un resultado. Lo voy a anotar.» (de ese punto parten cap-25 y cap-26; deriva de cap-15 v6, A-3). | los dos callan lo mismo |
 | 22 | (A distancia.) En la cascada busca la mano de él entre las que tocaron y no está: Raúl tocaba solo. Por un momento eso la alivia. | el alivio que miente |
 | 23 | (A distancia.) "Kreimer se la llevó." | — |
 | 25 | (A distancia.) Hace en voz alta, delante de Pedro, la cuenta que no hizo en mayo; lo que la quiebra es "Lo sabía". Sale hacia Dina Huapi con la llave de la cinta verde. | — |

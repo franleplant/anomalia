@@ -188,7 +188,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | revisión interna | la revisión (interna) | la de la CNEA | cap-05 | «la revisión interna» en boca del de la gerencia; después «la revisión» |
 | LA FÍSICA DE LOS MARCIANOS | «LA FÍSICA DE LOS MARCIANOS» | el título del primer portal que publica la figura 3 (cap-05); el zócalo de la tele, si una ficha lo usa | cap-05 | en mayúsculas, texto que se repite idéntico |
 | la hija del borracho del 97 | «¿La hija del borracho del 97?» | lo que dice un hombre sin nombre delante de la ventanilla de Mesa de Entradas | cap-05 | texto que se repite idéntico; «97» en cifras |
-| Ismael Cejas | Ismael (Cejas) | fundador de la Comunidad del Umbral | — | |
+| Ismael Cejas | Ismael (Cejas) | fundador de la Comunidad del Umbral | cap-15 (con nombre, debajo del video; sin nombre en cap-08) | túnica clara, barba corta, mantel de crochet |
 | la nave | «la nave» | lo que el Umbral llama a lo de Huemul | — | minúscula |
 | Capilla del Monte | Capilla del Monte | | — | |
 | «15.20 Gastón» | «15.20 Gastón» | lo que Lucía anota en el margen del registro de accesos | cap-05 | texto que se repite idéntico; hora con punto |
@@ -347,3 +347,23 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la silla de la cabecera | la silla de la cabecera | la que no usa nadie, armada por Tomás y Anselmo con cuñas de ciprés; deja cuatro marcas claras en el piso | cap-14 | |
 | el muelle de tablas | el muelle de tablas | el de Tomás, al pie del camino de piedras, con una bita | cap-14 | el del vecino está «del otro lado de la punta» |
 | nudo de turista | nudo de turista | dos medios nudos, uno encima del otro | cap-14 | |
+| Comunidad del Umbral | la Comunidad del Umbral | el grupo de Ismael; su canal de videos | cap-15 | «el Umbral» a secas; «cruzar el Umbral» con mayúscula |
+| Hermanos Mayores | los Hermanos Mayores | a quienes el Umbral dice obedecer | cap-15 | mayúsculas; Julián dice «los Hermanos» |
+| la vigilia del solsticio | la vigilia del solsticio | la del Umbral, «arriba, en el cerro», el domingo 21/6 a las cinco y veinticuatro | cap-15 | la página no nombra el Uritorco; la hora en letras |
+| Julián Acosta | Julián (Acosta) | el chico del video del Umbral, de Rosario, unos veinte años; hermano de Nadia | cap-15 | en el video, «Soy Julián, de Rosario.»; el apellido, solo por la hermana |
+| Nadia Acosta | Nadia Acosta | enfermera de Rosario, hermana de Julián; le escribe a Lucía | cap-15 | le dice «Doctora» a Lucía |
+| Sävström | Sävström | inspector de minas sueco, 1761, que cita Kreimer en el mirador | cap-15 | INVENCIÓN NUESTRA (apócrifo de Kreimer, su único en página); con diéresis en la a; ninguna ficha puede citar la traducción alemana cortada en v6 |
+| el mirador del circuito | el mirador (del circuito) | sobre el lago Moreno, en el Circuito Chico; explanada al costado del camino | cap-15 | Kreimer: «el de arriba del Moreno»; Raúl los llevaba los domingos |
+| la cabaña de Kreimer | la cabaña | la que Kreimer le ofrece a Lucía; vacía hasta noviembre, con leña y garrafa, nunca puesta a su nombre | cap-15 | sin lugar en página; no confundir con la de Villa Los Coihues (cap-09) |
+| la llave de las plantas | la llave (de las plantas) | la de la puerta de atrás de vidrio de Dina Huapi, atada con una cinta verde de regalo con un moño mal hecho | cap-15 | «Por las plantas»; P-069 |
+| Ramón | Ramón | el de la lancha, amigo de Facundo | cap-15 | solo por teléfono; trata de usted a Lucía («señora») |
+| Prefectura | Prefectura | la que cierra el puerto con viento | cap-15 | mayúscula, sin artículo en boca de Ramón |
+| *Victoria* | la *Victoria* | la excursión con almuerzo que ofrece la agencia de la costanera | cap-15 | cursiva (nombre de barco) |
+| el inalámbrico | el inalámbrico | el teléfono fijo de la cocina del ahumadero | cap-15 | |
+| la camioneta de reparto | la camioneta de reparto (de Facundo) | blanca, sin nada pintado | cap-15 | |
+| usuario de invitado | un usuario de invitado | el que le dieron a Gastón, «que lee y no escribe» | cap-15 | |
+| la de la tele | «la de la tele» | cómo llaman a Lucía (Ramón, la caja de Mesa de Entradas) | cap-15 | en la caja, entre paréntesis: «Etchart», «(la de la tele)»; Ramón: «la de la tele, la de la piedra» |
+| Los Coihues | Los Coihues | Villa Los Coihues, la cabaña de cap-09 | cap-09 | en cap-15, «el sábado de Los Coihues» (el sábado 9/5) |
+| táper | táper | recipiente de plástico | cap-08 | única forma: «tupper» prohibido (cap-15 v11 lo corrigió, `decisiones.md` deriva de cap-15, notas N-3 y N-4); en cap-15, el de las lentejas de Susana: «—De un táper.» |
+| Ingeniero Jacobacci | Ingeniero Jacobacci (Jacobacci) | pueblo de la Línea Sur, en Río Negro; la hostería donde Lucía para del 28/5 al 3/6 (INVENCIÓN NUESTRA, fuera de página) | — | `decisiones.md`, deriva de cap-15, A-2; si una ficha lo nombra, «los días de Jacobacci» |
+| el López | el López | el cerro López | cap-15 | en boca de Gastón |

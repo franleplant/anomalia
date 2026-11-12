@@ -133,6 +133,7 @@ Piezas de `biblia/historia-secreta.md` que el escritor lee: **HS-04** (Hanna, "N
 - **Susana** (cap-19, por teléfono): los cuadernos robados de su garaje (cap-12) están en la caja; Lucía piensa en devolvérselos y no lo hace (el silencio de R-04 hasta cap-29).
 - **Malena** (cap-23): sus memos del FBI, ordenados por fecha en la mesa al lado de MARINO.
 - **Rosa** (cap-24): las fotocopias con la birome verde, que Gastón ordena.
+- **El mirador** (cap-15; deriva de cap-15 v6, A-3): R-05 llega a Dina Huapi desde «Lo voy a anotar.»; si él anotó algo, puede estar en la pila para quemar, sin subrayar (opcional). Kreimer no repite a Sävström (su único apócrifo en página; la «traducción alemana» se cortó y nadie la cita) ni nombra la cabaña ni la cuenta del sobrino.
 - **Olaciregui** (cap-18 en escena): como "Ernesto", del otro lado del teléfono de Kreimer.
 - ***Nicht ansehen*** (cap-08; deriva de cap-08 v3, A-3): Lucía y Pedro saben el sentido literal desde cap-08 («No mirarla. Más o menos.»). La bitácora no les trae la traducción sino la regla (mirarlo lo despertaba, R16): nadie dice "quiere decir no mirarla" como si fuera nuevo.
 

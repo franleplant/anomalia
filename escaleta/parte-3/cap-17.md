@@ -105,6 +105,8 @@ Que en la piedra del Umbral el que pide paga más y los demás menos, y que vein
 - **Los días fuera de página de Lucía** (del sábado 6 al jueves 18 de junio; `plan-general.md` §13.1): una frase, como hecho, con un acto suyo y su costo: le contestó a Nadia pidiendo ver una ronda con sus condiciones de física (planilla, cronómetro, termómetro) y viajó sola con la astilla. Sin repaso de cap-15 ni del viaje.
 - **El cronómetro de Raúl**: en la mano de Lucía en la ronda (manía con función: es el reloj de la planilla).
 - **La astilla y el pañuelo de Javier**: en el bolsillo de Lucía, que la tiene prestada para la planilla desde la Parte Dos.
+- **El anuncio del video** (cap-15; deriva de cap-15 v6, A-6): Ismael anunció una sola vigilia, «arriba, en el cerro», el domingo 21 a las cinco y veinticuatro. Esa es la del sábado 20 al domingo 21 (cap-19). Las noches del 18 y del 19 son rondas de los miembros que el canal no anuncia; Lucía entra porque Ismael la quiere de testigo. Si hace falta, media línea (Nadia o Julián), sin contradecir el anuncio.
+- **«Les pedí permiso a los Hermanos y me lo dieron.»** (cap-15; deriva de cap-15 v6, A-6): es la versión del video, la oficial del grupo. Lo cierto (`personajes.md`) es que Julián tocó la piedra solo, de noche, en mayo; en cap-17 nadie lo corrige y Julián no lo repite. Lo desarma Nadia en cap-19 (beat 9).
 
 ## Exposición
 - **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): unas diecinueve horas entre todos (R10). Los 13 del hostal quedan en la planilla, con su duda; las 3 h de Ismael, dichas una vez si hacen falta. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.
