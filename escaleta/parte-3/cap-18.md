@@ -127,6 +127,7 @@ Piezas de la historia secreta: HS-07 (el parte del 18 de julio, por el documento
 - **El recibo y la astilla:** la astilla está con Lucía en Capilla; Pedro se toca el bolsillo vacío en la celda (un gesto, no una frase).
 - **Zubiría**: su letra en el parte del periscopio.
 - **H-9** (cap-12, nombrada por Lucía): la caja de plomo embalada, sin abrir.
+- **Lo que Lucía sabe de Olaciregui** (cap-12; deriva de cap-12 v5, A-7): Pedro le contó el nombre, que fue su jefe y que la nombró a ella; no que es jefe de la Custodia. Si Pedro piensa en avisarle o le escribe, parte de eso: para ella Olaciregui no es un desconocido.
 
 ## Exposición
 - NECESARIO: el periscopio de 1945 fue un papel fabricado y su padre lo firmó como "testigo confiable" (y en 1970 le revisaron la caja y le dejaron la astilla). Entra por documento en fragmentos, leído con linterna, con la reacción de Pedro.

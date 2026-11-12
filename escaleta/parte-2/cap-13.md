@@ -56,7 +56,7 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de 
 
 ## Beats
 1. **La foto.** Apertura en documento: en la estación de servicio, en el teléfono de Lucía, una foto de una nota del Centro: Caroline Pfister Wade, Kreimer a su lado, un hombre con un cuaderno de tapa dura (Dekker, vis. 1; P-052, P-053). Lucía la agranda: «¿Quién es ese?»
-2. **El espejo.** La ruta 3 hacia el oeste; la pick-up en el espejo, a distancia fija. Lucía le lee la patente de la planilla: la de Necochea. Quiere salir de la ruta. Pedro no sale: «A la vista no hacen nada.»
+2. **El espejo.** La ruta 3 hacia el oeste; la pick-up en el espejo, a distancia fija. Lucía le lee la patente de la planilla: la de Necochea. Quiere salir de la ruta. Pedro no sale: «A la vista no hacen nada.» **Del recibo a la caleta** (deriva de cap-12 v5, A-2: Lucía pidió «San Antonio Este», donde está fechado el recibo): esa noche, en el hotel de San Antonio Oeste, Pedro abre la carta náutica sobre la cama. En su clave, sin cifras: los papeles se fechan donde está la oficina; un submarino no descarga a la vista de un puesto ni en una bahía que se vacía con la bajante; busca fondo cerca de la costa, fuera de la vista, y un médano que tape. Pone el dedo en la caleta, en el desvío que pasaron a la tarde. Lucía no discute: lo que vio en la hoja 31 era agua negra y mar abierto. Una transición de media página, no una escena.
 3. **La caleta.** La planilla en la playa: la cuenta dice 21,5; da 19 min 10 s. «El campo lo explica. Y sobra más que allá. Mar abierto.» Anota «¿más mar, más resto?». La carta náutica de Pedro y la declinación de 1945.
 4. **La bajante.** El médano alto del este; la pick-up arriba, de culata. Pedro, con la carta y la tabla de mareas: la bajante es ahora o mañana. Baja.
 5. **EG-2, primera y segunda escalada.** La pick-up baja detrás por la huella; en la curva se les cruza adelante; Hollis baja a mirar el auto: «What are you carrying?»
@@ -121,6 +121,9 @@ El lector aprende de dónde salen dos frases de Javier y cómo volvió el recibo
 - **Hollis** (cap-08, cap-12): cuando baja a mirar el auto, Lucía le reconoce el pelo corto y la mandíbula que mastica: el del volante frente al Centro bajo la nevada del viernes 8 y el de la vereda de Iriarte (P-165). Lo reconoce, no lo nombra (deriva de cap-08 v5, A-4).
 - **El recibo** (cap-07): en la guantera (sin transcribir).
 - **Rosa y el cuaderno** (cap-11): en la boca de Pedro.
+- **El teléfono de Pedro** (cap-12; deriva de cap-12 v5, A-4): desde el domingo 24 Lucía une el robo del garaje con lo que dijo por ese teléfono, y no se lo dice. Pedro cree que vigilan el edificio. En la página de Pedro se ve de afuera: ella no lo usa, lo que importa lo dice en el auto. Pedro no lo registra como desconfianza.
+- **PF-05** (cap-12; deriva de cap-12 v5, A-1): Lucía ya corrigió «anula la inercia» por «la congela». Si alguien lo dice cerca de ella, ella no lo cree; Pedro tampoco (vio el lápiz).
+- **La valija del contador y el disco de cesio** (cap-12; deriva de cap-12 v5, A-8): quedaron en la cocina de Pedro, en Mar del Plata; no viajan. Ninguna ficha la devuelve ni la usa como cargo.
 
 ## Exposición
 1. **NECESARIO:** en la caleta cuesta menos y sobra algo (el mar). Vía: hallazgo (la planilla).
