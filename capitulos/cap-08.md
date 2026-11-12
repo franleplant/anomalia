@@ -64,7 +64,7 @@ Del otro lado taparon el teléfono con algo. Al rato volvió la voz.
 
 —Lo tiene ahí, con el documento.
 
-Las suspensiones llevaban número y firma.
+Las suspensiones llevaban resolución, número y firma.
 
 —Está bien —dijo Lucía.
 
@@ -92,7 +92,7 @@ Desde la tesis fotografiaba cada hoja del cuaderno y la subía a la compartida a
 
 * * *
 
-El martes, a media mañana, Facundo estaba sentado en el banco del porche con un táper en la falda. No había tocado el timbre. Era el marido de Gastón y cocinaba en un ahumadero de Colonia Suiza, y traía el olor del humo en la campera aunque viniera de su casa.
+El martes Facundo estaba sentado en el banco del porche con un táper en la falda. No había tocado el timbre. Era el marido de Gastón y cocinaba en un ahumadero de Colonia Suiza, y traía el olor del humo en la campera aunque viniera de su casa.
 
 Cuando ella abrió, se levantó y le puso el táper en las manos.
 
@@ -146,7 +146,7 @@ Facundo lo puso por tercera vez sin que nadie se lo pidiera. Esperó a que el ho
 
 —La ración.
 
-Lucía se rió. Facundo se tapó la boca con el puño, y el teléfono se le resbaló al banco. Ella se dobló sobre el táper hasta que le dolió la panza.
+Lucía se rió primero. Facundo se rió después, más fuerte, y el teléfono se le resbaló al banco. Ella se dobló sobre el táper hasta que le dolió la panza.
 
 Facundo juntó el teléfono y se lo guardó. Bajó el primer escalón y se dio vuelta.
 
@@ -214,15 +214,17 @@ Ella abrió la canilla y la cerró sin llenar nada.
 
 —Me voy. Con la piedra.
 
-Lucía la había medido de todas las maneras que tenía, la última con la mano, y todavía no sabía qué era. Si la piedra se iba a una cabaña, lo que ella tenía que medir se iba con la piedra.
+Lucía la había medido de todas las maneras que tenía, la última con la mano, y todavía no sabía qué era.
 
-Ella fue hasta la ventana. Afuera estaba su auto, pegado al cordón, y más allá la calle de ripio por donde se había ido Facundo. Pensó en las copias de la llave del porche que había repartido en esos años, y no supo contarlas.
+Fue hasta la ventana. Afuera estaba su auto, pegado al cordón, y más allá la calle de ripio por donde se había ido Facundo. Pensó en las copias de la llave del porche que había repartido en esos años, y no supo contarlas.
 
 —El doctor de anteojos —dijo Pedro, a su espalda—. El del lunes, el del paraguas. ¿Quién es?
 
 —El asesor del lote.
 
-—Eso ya lo oí. El asesor del lote la tutea.
+—Eso ya lo oí.
+
+—El asesor del lote la tutea —dijo Pedro.
 
 —Me tutea medio Centro.
 
@@ -248,7 +250,7 @@ Pedro agarró las llaves de la mesa para devolvérselas y se quedó mirando el c
 
 —No.
 
-Él asintió una vez y le puso las llaves en la mano.
+Le puso las llaves en la mano.
 
 El jueves a la tarde le escribió a Pedro.
 
@@ -262,7 +264,7 @@ A la noche llegó un mensaje de Kreimer.
 
 > Todo bien con la revisión. Quedate tranquila.
 
-Lo leyó sentada en la cama, con el bolso abierto. Adentro iban el cuaderno y el termómetro infrarrojo, debajo de la ropa. Escribió «Gracias» y lo mandó. Debajo empezó otra línea, la de dónde iba a estar los próximos días, y la borró letra por letra hasta que el cursor quedó solo.
+Lo leyó sentada en la cama, con el bolso abierto. Adentro iban el cuaderno y el termómetro de pistola, debajo de la ropa. Escribió «Gracias» y lo mandó. Debajo empezó otra línea, la de dónde iba a estar los próximos días, y la borró letra por letra hasta que el cursor quedó solo.
 
 * * *
 
@@ -270,7 +272,7 @@ El viernes a la tarde empezó a nevar sobre la ciudad. Pedro manejaba por la Bus
 
 El auto de ella había quedado en la puerta de la casa, para que la casa pareciera ocupada. La idea había sido de Pedro.
 
-A la altura del Centro, Lucía buscó la garita. Adentro había un gendarme que no era el del domingo. Del otro lado de la Bustillo, frente a la entrada, había una pick-up gris plomo estacionada de culata, grande y nueva. El hombre del volante tenía el pelo corto y masticaba algo. No bajó. Pedro miró el espejo, y lo volvió a mirar en la curva siguiente.
+A la altura del Centro, Lucía buscó la garita. Adentro había un gendarme que no era el del domingo. Del otro lado de la Bustillo, frente a la entrada, había una pick-up gris plomo estacionada de culata, grande y nueva. El hombre del volante tenía el pelo corto y masticaba algo. No bajó. Pedro corrió el espejo con dos dedos, hasta dejar la entrada a popa, y no lo tocó más.
 
 —¿Qué le dijo al dueño? —preguntó ella.
 
@@ -296,9 +298,9 @@ Antes de abrir, Pedro dio la vuelta a la cabaña por afuera, en la nieve, y volv
 
 Prendió la estufa con papel de diario y no la dejó acercarse hasta que tiró. Lucía recorrió la cabaña buscando lo que en el Centro daba por sentado: una mesa que no temblara y una pared sin ventana. La mesa larga era de un solo tablón y no se movía cuando Pedro caminaba. Las paredes tenían ventanas de los cuatro lados, y afuera no había nadie que mirara. Esa noche Lucía durmió de corrido.
 
-A la mañana el frío subía del piso. La nieve había quedado solo en la sombra, debajo de los árboles, y el parabrisas del auto tenía escarcha. Lucía se sentó en la punta de la mesa larga con una hoja suelta y un lápiz. La planilla iba a lápiz. Lo que pasara iba en el cuaderno, en lapicera. Trazó las columnas con el canto del cuaderno y escribió arriba:
+A la mañana el frío subía del piso. La nieve había quedado solo en la sombra, debajo de los árboles, y el parabrisas del auto tenía escarcha. Lucía se sentó en la punta de la mesa larga con una hoja suelta y un lápiz, y dejó el cuaderno cerrado al lado, con la lapicera encima. Trazó las columnas con el canto del cuaderno y escribió arriba:
 
-«Fecha. Hora. Lugar. Masa. Pedido. Sostenido. Ausencia. Cortó por. Notas».
+> Fecha. Hora. Lugar. Masa. Pedido. Sostenido. Ausencia. Cortó por. Notas.
 
 Pedro había traído la tanza y el plomo de una ferretería de la Bustillo. Lucía ató el plomo a la tanza, se subió a una silla y colgó la tanza de un clavo de la viga, encima del centro de la mesa. Bajó. Le dio al plomo un empujón chico, y el plomo empezó a ir y venir a un dedo de la madera.
 
@@ -314,7 +316,7 @@ Pedro miró el plomo desde la estufa, y la planilla, al revés, por encima de la
 
 —Yo no sé qué es un perfil en profundidad.
 
-—No le hace falta. Usted larga el plomo. Cuando yo la toque, mire si el plomo se para. Cuando la suelte, arranca el tiempo. Cuando yo vuelva, lo para y anote.
+—No le hace falta. Usted larga el plomo. Cuando yo la toque, mire si el plomo se para. Cuando la suelte, arranca el tiempo. Cuando yo vuelva, lo pare y anote.
 
 —¿La toca usted otra vez?
 
@@ -322,7 +324,7 @@ Pedro miró el plomo desde la estufa, y la planilla, al revés, por encima de la
 
 —El domingo la sacudí y no volvió.
 
-—El domingo el tiempo lo largué yo y lo paré yo. El que se mide no puede ser el que mide.
+—El domingo el tiempo lo largué yo y lo paré yo. Ahora lo toma otro.
 
 —¿Y qué quiere saber?
 

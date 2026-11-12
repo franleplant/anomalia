@@ -14,9 +14,10 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 | cap-07 | 3106 | 0.74 | 11.5 | 0.65 | 18.2 | 1.03 | 0.25 | 0.0 | 0.32 | 0.0 | 0.0 | 3 | 458 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-08 | 2892 | 0.69 | 11.9 | 0.62 | 14.9 | 1.07 | 0.35 | 0.35 | 0.0 | 0.35 | 0.0 | 3 | 664 | documento | diálogo+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
 | cap-09 | 3503 | 0.73 | 12.0 | 0.63 | 20.3 | 1.08 | 0.3 | 0.29 | 0.0 | 0.0 | 0.0 | 3 | 995 | narración | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
-| cap-10 | 3461 | 0.69 | 11.9 | 0.58 | 24.0 | 0.87 | 0.32 | 0.0 | 0.0 | 0.0 | 0.29 | 4 | 557 | diálogo | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
-| **media** | | | 12.82 | 0.64 | 23.63 | 0.98 | 0.26 | 0.25 | 0.15 | 0.29 | 0.06 | | | | | |
-| **σ** | | | 2.07 | 0.04 | 8.95 | 0.12 | 0.12 | 0.16 | 0.21 | 0.31 | 0.14 | | | | | |
+| cap-10 | 3468 | 0.69 | 12.1 | 0.56 | 24.1 | 0.86 | 0.32 | 0.0 | 0.0 | 0.0 | 0.29 | 4 | 563 | diálogo | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
+| cap-11 | 3679 | 0.74 | 10.7 | 0.61 | 17.1 | 1.03 | 0.35 | 0.54 | 0.0 | 0.0 | 0.0 | 3 | 1085 | narración | diálogo+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| **media** | | | 12.66 | 0.63 | 23.09 | 0.99 | 0.27 | 0.28 | 0.13 | 0.27 | 0.06 | | | | | |
+| **σ** | | | 2.06 | 0.05 | 8.74 | 0.12 | 0.12 | 0.18 | 0.2 | 0.31 | 0.14 | | | | | |
 | **referencia humana** | | | 24.8 | 0.58 | 122.5 | 0.53 | 0.0 | 1.17 | 1.17 | 0.0 | 3.5 | | | | | |
 
 ## Léxico del §1.2 en el libro (más de 8 usos en total es demasiado)
