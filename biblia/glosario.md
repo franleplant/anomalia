@@ -315,3 +315,25 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la memoria (del video) | la memoria | la memoria donde Lucía pasa el video del cesio; la guarda entre dos hojas de la planilla (P-080) | cap-12 | la página dice «una memoria», sacada del bolso; no dice si es el pendrive de la lista de sesiones (cap-03, cap-05): ninguna ficha los confunda sin escena |
 | MdP; MdS | «MdP»; «MdS» | abreviaturas de la planilla de Lucía para Mar del Plata y Mar del Sur | cap-12 | textos que se repiten idénticos: «MdP: 18,8»; «MdS: médanos sí, niebla sí, isla no» |
 | comandante | «comandante» | como Iriarte llama a Pedro, aunque Pedro lo corrige («Capitán de navío. Retirado.») | cap-12 | minúscula |
+| Caroline Pfister Wade | Caroline Pfister Wade | presidenta ejecutiva de Wade Meridian Systems y de la Fundación Pfister para la Ciencia (`personajes.md`) | cap-13 | en cap-13 solo en el epígrafe de una foto, texto que se repite idéntico: «La presidenta de la Fundación Pfister para la Ciencia, Caroline Pfister Wade, recorrió los laboratorios del Centro Atómico Bariloche»; tapado claro, guantes de cuero fino |
+| Fundación Pfister para la Ciencia | la Fundación Pfister para la Ciencia | la fundación de Caroline; ofrece fondos al Centro | cap-10 | en cap-10, «la Fundación Pfister», en boca de Kreimer; nombre completo en cap-13 |
+| Owen Dekker | Dekker (Owen) | físico de Wade Meridian (`personajes.md`) | cap-13 | en cap-13, sin nombre y solo en una foto: «un hombre joven y flaco» con «un cuaderno de tapas duras»; Pedro: «Un escribiente» |
+| el escribiente | «Un escribiente» | como Pedro llama al del cuaderno de la foto | cap-13 | «Los almirantes llevan uno.» |
+| Viedma | Viedma | capital de Río Negro; la estación de servicio de la salida, de donde salen por la ruta 3 hacia el oeste | cap-13 | el hospital con tomógrafo de la zona (`dossiers/cap-13.md`) |
+| la ruta 3 | la ruta (3) | de Viedma a San Antonio Oeste | cap-13 | la página dice «la ruta», «esta ruta», no el número |
+| San Antonio Oeste | San Antonio Oeste | ciudad sobre la bahía de San Antonio; el hotel, la estación de servicio de la salida, el hospital | cap-13 | sin abreviar; distinto de San Antonio Este (el puesto, el recibo) |
+| el hospital de San Antonio Oeste | el hospital de San Antonio Oeste; la guardia | donde llevan a Pedro | cap-13 | sin nombre en página (el real: Hospital «Dr. Aníbal Serra», `dossiers/cap-13.md`); sin tomógrafo |
+| la caleta | la caleta | la del desvío de ripio, con el médano alto del este; donde descargó el submarino en 1945 | cap-00 | en página nunca «Caleta de los Loros»; en cap-13 se llega por «un desvío de ripio con un cartel verde que nombraba la costa» |
+| la barranca | la barranca | la costa alta del otro lado de la boca, pasando el caserío; una huella de ripio sobre tosca corre por el borde, con un talud de tosca gris del lado de tierra; la cara en sombra, llena de agujeros redondos de loros, vacíos | cap-13 | abajo, la restinga y «una playa de afuera» (la playa exterior) |
+| el caserío | el caserío (cerrado) | el de la boca de la caleta, al pie de la barranca | cap-13 | sin nombre en página (el real: Punta Mejillón, `dossiers/cap-13.md`) |
+| la restinga | la restinga | el piso de tosca que deja la bajamar al pie de la barranca | cap-13 | |
+| la carta vieja del golfo | la carta (náutica) | la carta vieja del golfo San Matías de Pedro, traída de Mar del Plata, blanda en los dobleces, con la tabla de mareas doblada adentro | cap-13 | la rosa impresa corrida «casi una cuarta» de la brújula de mano (la declinación de otro tiempo, `lugares.md`) |
+| la brújula de mano | la brújula (de mano) | de Pedro | cap-13 | |
+| la tabla de mareas | la tabla de mareas | la que Pedro lleva doblada dentro de la carta | cap-13 | |
+| cuarta | cuarta (de rumbo) | la treintaidosava parte del círculo de la rosa, en boca de Pedro | cap-13 | «casi una cuarta»; «Dos cuartas a babor» |
+| babor; estribor; popa | babor, estribor, popa | lados del auto en la percepción de Pedro | cap-13 | minúscula |
+| amnesia global transitoria | «amnesia global transitoria» | el diagnóstico del médico de guardia (PF-07) | cap-13 | en minúscula; «Es un nombre largo para algo que suele pasar solo.» |
+| la 23 | la 23 | la ruta de San Antonio Oeste a Bariloche por la que Lucía se lleva el auto | cap-13 | «Por la 23», sin «ruta» |
+| What are you carrying? | «*What are you carrying?*» | lo que pregunta Hollis en la barranca | cap-13 | en cursiva, sin traducir; texto que se repite idéntico |
+| Leave it | «*Leave it*» | lo que dice Hollis hacia la pick-up al irse | cap-13 | en cursiva, sin traducir |
+| el correntino | el correntino | Montiel, visto por Lucía en la ausencia; sin nombre en página | cap-13 | «Hablaba como los de Corrientes, con la ese que se le iba.» |

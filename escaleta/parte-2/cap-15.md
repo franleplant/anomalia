@@ -104,6 +104,9 @@ El lector aprende que la piedra de Ismael hace lo mismo que la astilla. Ninguna 
 - **El manuscrito alemán** (cap-01): las fotos que no se leen.
 - **Iriarte** (cap-12): el clip.
 - **Ismael** (cap-10): el video.
+- **El auto de Pedro y la guantera** (deriva de cap-13 v5, A-4): Lucía maneja el de Pedro por la 23; en la guantera queda la carta náutica, no el recibo: Pedro lo sacó a la mañana del jueves 28 (fuera de página). Si abre la guantera, media línea, sin comentario.
+- **La astilla** (deriva de cap-13 v5, A-5): la tiene Lucía, en el pañuelo, en el bolsillo del pantalón.
+- **Lo que vio en la caleta** (deriva de cap-13 v5, A-7): Lucía no sabe la pregunta del alba; solo que el oficial le habló al correntino al oído.
 - **El auto de Lucía** (cap-10; deriva de cap-10 v3, A-3): sigue en la cabaña de Villa Los Coihues desde el sábado 16 de mayo; Lucía no va a buscarlo (la Custodia conoce el lugar). Si hace falta, media línea.
 
 ## Exposición

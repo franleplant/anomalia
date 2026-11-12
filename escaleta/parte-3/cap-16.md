@@ -92,8 +92,8 @@ Pedro descubre que en 1996 manejó el auto del visitante de mayo a esa casa: fue
 
 ## Recordatorios
 - **Javier y Rosa** (última escena en cap-11; cap-13 por los ojos de Lucía): reactivados por la llamada del beat 1 (Rosa, el caldo guardado, "el cabo").
-- **Malena** (última en cap-12): la llamada del beat 9, con su "Pedro" de enojo.
-- **El recibo** (cap-04, cap-07): Pedro lo cita de memoria en la puerta.
+- **Malena** (última en persona en cap-12; en cap-13, por teléfono: el jueves 28 fue a buscarlo a la guardia de San Antonio Oeste, fuera de página, y no hizo preguntas; deriva de cap-13 v5, A-3): la llamada del beat 9, con su "Pedro" de enojo.
+- **El recibo** (cap-04, cap-07): Pedro lo cita de memoria en la puerta. Lo tiene él: lo sacó de la guantera la mañana del jueves 28, antes de darle las llaves a Lucía (fuera de página; deriva de cap-13 v5, A-4).
 
 ## Exposición
 - NECESARIO: Pedro estuvo en esa puerta en 1996, como chofer del visitante. Entra por hallazgo (la curva de la huella, la ventana) y por conflicto (el portazo).
