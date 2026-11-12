@@ -337,3 +337,13 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | What are you carrying? | «*What are you carrying?*» | lo que pregunta Hollis en la barranca | cap-13 | en cursiva, sin traducir; texto que se repite idéntico |
 | Leave it | «*Leave it*» | lo que dice Hollis hacia la pick-up al irse | cap-13 | en cursiva, sin traducir |
 | el correntino | el correntino | Montiel, visto por Lucía en la ausencia; sin nombre en página | cap-13 | «Hablaba como los de Corrientes, con la ese que se le iba.» |
+| el caballero de mayo | «el caballero de mayo» | Olaciregui, en el recado del vecino; para Tomás, «el visitante» | cap-14 | no confundir con «el caballero» de cap-06, que es Hollis en la panadería |
+| el hombre de los guantes | el hombre de los guantes | Ibarra, visto por Tomás en el té; sin nombre en página | cap-14 | Tomás no sabe su nombre |
+| el internacional | el internacional | el colectivo internacional que va a Osorno por la ruta y pasa antes del alba | cap-14 | con minúscula, sin «colectivo» en boca de Tomás; el chofer, sin nombre, lo conoce («¡Don Tomás!») |
+| Osorno | Osorno | ciudad de Chile, destino del internacional | cap-14 | |
+| la terminal (de Bariloche) | la terminal | la terminal de ómnibus de Bariloche, con buzón | cap-14 | femenino |
+| el azucarero | el azucarero | el de la mesa de Tomás, encima de la carta | cap-14 | masculino; nunca «la azucarera» (`lugares.md` §5, `decisiones.md` deriva de cap-14, N-4) |
+| té en hebras | té en hebras | el regalo de Olaciregui por los noventa, sin abrir en la alacena | cap-14 | |
+| la silla de la cabecera | la silla de la cabecera | la que no usa nadie, armada por Tomás y Anselmo con cuñas de ciprés; deja cuatro marcas claras en el piso | cap-14 | |
+| el muelle de tablas | el muelle de tablas | el de Tomás, al pie del camino de piedras, con una bita | cap-14 | el del vecino está «del otro lado de la punta» |
+| nudo de turista | nudo de turista | dos medios nudos, uno encima del otro | cap-14 | |

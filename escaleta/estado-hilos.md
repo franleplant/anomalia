@@ -1,63 +1,59 @@
-# Estado de los hilos después de cap-13
+# Estado de los hilos después de cap-14
 
-Foto del estado del libro **después de cap-13** («La barranca»), sobre el texto cerrado en `capitulos/cap-13.md` (v12, **cerrado con pendientes**: CORREGIR 5 en `cap-13-v12-mecanico.md`; ver `informes/pendientes.md`). Rehecha sobre v12 después de la deriva de v5 (`decisiones.md` 2026-11-12: B-1, B-2 y A-1 a A-12 resueltas; N-1 y N-3 a N-6 corregidas en v7) y las correcciones mecánicas de v9 y v11; `cap-13-v7-continuidad.md`: BLOQUEANTES 0, AJUSTA 1. Ficha del rediseño del 2026-11-04. Punto de vista de Pedro. Martes 26 a jueves 28/5/2026: Viedma, la ruta 3, San Antonio Oeste, la caleta, la barranca, la guardia del hospital. Solo lo que está en página; lo que todavía no se reveló no entra. Cap-13 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-14** («El caballero de mayo»), sobre el texto cerrado en `capitulos/cap-14.md` (v8, cerrado el 2026-11-12 después de la deriva; `cap-14-v5-continuidad.md`, `cap-14-v8-mecanico.md`). Rehecha sobre la v8: la deriva (`decisiones.md`, «cap-14 (texto cerrado)») corrigió M-1 a M-4 (la voz «desde muy lejos», no «desde muy abajo»; el auto baja la huella y después cruza el guardaganado; el plomo sin «hasta dónde venía mojado»; Tomás desata solo el cabo de proa) y la v7 sacó «no había lago» de la apertura. Ninguna ancla del ledger cambió; P-024 cita la voz corregida. Ficha del rediseño del 2026-11-04. Punto de vista de Tomás. Sábado 30/5 a martes 2/6/2026 (la página no da fechas: «Domingo», «cuatro domingos después», «El lunes», «El martes»): la casa del puesto Dörr sobre el Brazo, el muelle de tablas, la ruta. Solo lo que está en página; lo que todavía no se reveló no entra. Cap-14 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | Fuerte: el pico de la Parte. Miércoles 27, en la caleta, Lucía para el kilo un minuto: «19,10» contra «21,5» (R8, R2, R5). En la barranca, «Si se nos cruzan, lo paro» / «Un auto no es una pesa.» / «Va a costar más.»; con la astilla en la palma desnuda para el auto que se desliza (R5, R18); Pedro pone la palma al lado y pide «Lo mismo. Que no se mueva.»; ella deja de pedir y el auto no se mueve (R14, sin explicar, una vez); ella pide 1945 y se va (R7, R20); Pedro sostiene solo, despierto, y se va cuando afloja. Costos: ella unas 4 h 30, él unas 5 h, hipotermia leve. En la planilla: «cambio de manos: el auto no se movió» con signo de pregunta. Nada dice que esté viva ni que grabe (R13 sin nombrar; de qué memoria salen los ojos de la playa lo fija `decisiones.md` 2026-11-12 B-1, fuera de página) | 0 |
-| H-02 La bitácora | Por el recibo, no por el cuaderno: «Guárdelo usted. Para que se acuerde de lo que firmó»; el recibo, en la guantera, «doblado como siempre»; Pedro no lo saca. No viaja a Bariloche: Pedro lo saca el jueves 28 a la mañana, fuera de página (`decisiones.md` 2026-11-12 A-4). La bitácora no se nombra (PF-03 sin tocar) | 0 (tenue) |
-| H-03 El topo | Kreimer en la foto con Caroline, sin nombre: «el doctor de anteojos de la sala», sonriendo, medio paso atrás; Lucía apaga el teléfono «antes de que quedara entero» | 0 (tenue) |
-| H-04 La galería y Tomás | Sin mover. Termina la dormancia declarada (cap-07 a cap-13); cap-14 es de Tomás | 7 |
-| H-05 La Custodia y la extracción | Sin cara. Pedro lee el robo del garaje como vigilancia («Le estudiaron la casa antes, como a mí el edificio.»); Lucía no usa el teléfono de Pedro («No lo tocó.»); Pedro llama a Malena desde ese teléfono en la guardia: la Custodia sabe dónde está | 0 (tenue) |
-| H-06 Wade Meridian | Fuerte: la foto de Caroline en el Centro con el del cuaderno (Dekker, vis. 1); la pick-up los sigue desde Viedma, se instala en el médano, les cierra el paso en la barranca; Hollis, sin nombre, «*What are you carrying?*», mira la consola, estira el brazo, no llega, «*Leave it*» | 0 |
-| H-07 El Umbral | Sin mover | 3 |
-| H-08 La cortina de Hitler | Sin mover | 1 |
-| H-09 Raúl y 2003 | Tenue: el cronómetro de su padre en la mano de Pedro y de Lucía; la servilleta de Gastón para la cuenta | 0 (tenue) |
-| H-10 Pedro y la Armada | Fuerte, en la percepción: «Un escribiente» / «Los almirantes llevan uno.»; «Un papel se fecha donde está la oficina»; babor, estribor, popa; el fondeo; «En un parte no se redondea.»; «Dos cuartas a babor»; la guardia a la hora de siempre | 0 |
-| H-11 La Anomalía | Medida en la caleta: «El campo lo explica. Y sobra más que allá.»; «¿más mar, más resto?» (PF-04, P-174); la rosa de la carta corrida casi una cuarta de la brújula (la declinación) | 0 |
-| H-12 Hanna y los nombres | Sin mover | 2 |
-| H-13 La ley | «El juzgado me tiene que encontrar en algún lado»: Lucía vuelve a Bariloche por la causa | 0 (tenue) |
-| H-14 La mujer de la bahía | Sin mover (la caleta tiene mar abierto, no isla) | 1 |
-| H-15 La guardia | Fuerte: «Usted estaba de guardia» tiene dueño en la visión de Lucía; Pedro fondea y sostiene despierto; Lucía vuelve primero y lo tapa sin tocarlo; la guardia del hospital; Pedro despierta a la hora de siempre y Lucía sigue despierta en la silla | 0 |
-| H-16 Los epígrafes | Sin mover: `epigrafes/parte-2.md` todavía no existe | 6 |
+| H-01 El objeto y sus reglas | Un solo uso, R15, sin contacto: el lunes, mirando a los buzos, Tomás pierde un rato («Cuando volvió a sentir las piernas, le dolían de estar parado.»; el sol corrido sobre el lago). Los relojes: el de la cocina «se había atrasado más que nunca»; el de pared, en hora; el de bolsillo, sin tocar. La página de testigo: «Lo que estaba debajo de la ladera de enfrente no se gastaba. Acaso no olvidaba nada»; «A la piedra nadie le servía té.» Sospecha de viejo, sin regla nueva. Nada dice que esté vivo ni que grabe | 0 (tenue) |
+| H-02 La bitácora | Sin mover | 1 |
+| H-03 El topo | Sin mover | 1 |
+| H-04 La galería y Tomás | Vuelve después de siete capítulos: la voz del alemán joven, *Hilfe*, de memoria; la lancha gris anclada «frente al pie de la ladera», dos buzos y un plomo que se acerca a la ladera; «Yo no sé nada desde el cincuenta y dos, señor.» | 0 |
+| H-05 La Custodia y la extracción | Fuerte, por primera vez con cara para Tomás: el visitante pregunta por «un tal Freire» y la física, sabe del cumpleaños y de los domingos en la panadería; «Hice ruido.»; el hombre de los guantes; al día siguiente, los buzos (la página no dice de quién son) | 0 |
+| H-06 Wade Meridian | Tenue: Tomás piensa en «el extranjero alto de la panadería, el de la camioneta gris» y lo calla | 0 (tenue) |
+| H-07 El Umbral | Sin mover | 4 |
+| H-08 La cortina de Hitler | Tenue: «la casa de Inalco detrás. Un circo.»; «Por Inalco preguntan los turistas.» | 0 (tenue) |
+| H-09 Raúl y 2003 | Sin mover | 1 |
+| H-10 Pedro y la Armada | Por boca de otro: «Un marino retirado, un tal Freire.»; el muchacho de uniforme del noventa y seis | 0 (tenue) |
+| H-11 La Anomalía | Sin mover (R15 cerca del núcleo, sin medición) | 1 |
+| H-12 Hanna y los nombres | Sin mover | 3 |
+| H-13 La ley | Sin mover | 1 |
+| H-14 La mujer de la bahía | Sin mover | 2 |
+| H-15 La guardia | Descansa, como pedía la foto anterior: el visitante viene a cuidar («Para eso vengo.») que Tomás no sepa; el hombre de los guantes de pie junto a la pared | 0 (tenue) |
+| H-16 Los epígrafes | Sin mover | 7 |
 
 ## Facciones
 
 | facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
 |---|---|---|---|
-| La Custodia | Nada en página; Pedro llama a Malena desde su teléfono (P-107) | Kreimer evalúa los cuadernos (M-7, fuera de página); dom 31/5, Olaciregui con Tomás (cap-14). Coincide | — |
-| Kreimer (para la Custodia y Wade) | En la foto con Caroline, sonriendo para la cámara | ~25/5, reunión por los fondos: «la chica tiene algo propio» (fuera de página). Coincide | — |
-| Wade Meridian | Caroline en el Centro (la nota); Hollis y dos hombres siguen el auto desde Viedma y les cierran el paso en la barranca; Hollis se va sin tocar nada | `facciones.md` ~25/5 y mié 27/5. Coincide. El auto de la barranca es el de Pedro: `facciones.md` corregido (`decisiones.md` 2026-11-12 A-10). Caroline lo reta por escrito: fuera de página | — |
-| Comunidad del Umbral | Nada | Tenue hasta cap-15 | — (3 capítulos sin actuar; vuelve en cap-15) |
-| Iriarte y la televisión | Nada | Prepara el clip de cap-15 | — |
-| Instituciones | La guardia del hospital de San Antonio Oeste: el médico, la amnesia global transitoria, el formulario firmado | — | — |
-| Prensa | Malena, por teléfono, viene a buscar a su padre | — | — |
+| La Custodia | Olaciregui, sin nombre («el visitante»), toma el té el domingo con Ibarra de guantes; pregunta por Freire y la física, pide que Tomás no sepa nada de la ladera, «Hice ruido.»; el lunes, una lancha gris con dos buzos y un sondeo frente a la ladera (la página no la atribuye) | `facciones.md`: dom 31/5, el té y los buzos. Coincide salvo el día de los buzos: **lunes 1/6** en página (A-1) | — |
+| Kreimer | Nada | Evalúa los cuadernos (M-7); 3-6/6 cita a Lucía (cap-15) | — (vuelve en cap-15) |
+| Wade Meridian | Nada en página (el extranjero de la panadería, recordado) | Caroline reta a Hollis (fuera); en junio, Capilla | — |
+| Comunidad del Umbral | Nada | Tenue hasta cap-15 | **4 capítulos sin actuar (alerta)**: vuelve en cap-15 |
+| Iriarte y la televisión | El visitante: «Hace un mes salió esa física.» y «Un circo.» | Prepara el clip de cap-15 | — |
+| Instituciones | El colectivo internacional y el buzón de la terminal de Bariloche (correo sin pasar por el pueblo) | — | — |
+| Prensa | Solo en boca del visitante | — | — |
 
 ## Arcos
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Pedro Freire | Elige y manda: no sale de la ruta, lleva el recibo a la caleta, le niega a Lucía la noche con testigos, elige la playa de afuera, fondea, pone la mano. Su pérdida de control de la Parte, en silencio: mientras Lucía cuenta, no pregunta, no traduce a rumbo; los dedos no encuentran el cierre de la campera. No cuenta lo suyo («Después.»). Le cree a su padre: «Mi padre, a los dieciocho, me miraba.» Le presta el auto a Lucía y se queda con Malena | En su lugar (R-03: «le cree») |
-| Lucía Etchart | Vista desde afuera: desconfía del teléfono de Pedro sin decirlo; mide; pide la noche y acepta la barranca; para el auto; prueba el relevo una variable por vez; cuenta lo que vio, temblando, una sola vez; miente al médico por omisión; «Le debo esas horas.»; vuelve a Bariloche por la causa. Sigue el «usted» | En su lugar (deuda mutua, separados por decisión de los dos) |
-| Malena Freire | Por teléfono, sin preguntas | En su lugar |
-| Glenn Hollis | Sin nombre en página. Masticando, sin apuro; mira las ruedas, la consola y la mano cerrada de Lucía; ve el fondeo y la mujer sin parpadear; estira el brazo y lo retira por decisión suya (A-8); «*Leave it*». La página no dice si los cree muertos (A-6) | En su lugar (un choque de persecución, no un ataque) |
-| Caroline Pfister Wade | En una foto: tapado claro, guantes de cuero fino | En su lugar (vis. 1) |
-| Owen Dekker | En una foto, sin nombre: escribe, no mira a nadie | En su lugar (R-13 empieza de lejos) |
-| Javier Freire | En la visión de Lucía, sin nombre: el muchacho tirado con los ojos abiertos; la firma con la mano izquierda en el bolsillo; en boca de Pedro, «Eso lo dice mi viejo» | — |
-| Zubiría, Montiel | Sin nombres: «Una voz de oficial», «uno de capote, un oficial», «El correntino» | — |
+| Tomás Yáñez | Del rito al acto: prepara el té como siempre pero pone la carta a la vista; miente para proteger a gente que no conoce («¿Y quién va a venir, fíjese, a ver a un viejo?»); su pérdida de control de la Parte, un acto fuera de carácter (desamarra la lancha en camisa y la amarra con un nudo de turista); agrega «Venga sola» y pone su nombre y su dirección en el sobre; la manda. Ya no la puede quemar | En su lugar (R-10: «miedo, y una mentira»; R-08: «la carta va») |
+| Ernesto Olaciregui | Sin nombre en página («el visitante», «el caballero de mayo»). Cordial de verdad (el té en hebras por los noventa, la Chola por el nombre, «Me va a malcriar»); por primera vez pregunta con nombres y dice para qué viene; «Hice ruido.» Ningún gesto de villano, salvo la amenaza dicha («usted no sabe nada»: A-2) | En su lugar |
+| Ibarra | Sin nombre: «el hombre de los guantes». Corre la silla, de pie de espaldas a la ventana, la taza con guantes, «Correcto.», devuelve la silla exacta | En su lugar |
+| Pedro Freire | Fuera de escena: «un tal Freire», marino retirado; y, sin nombre, el muchacho de uniforme del noventa y seis | — |
+| Lucía Etchart | Fuera de escena: «una señora de la tele»; la carta va hacia ella | — |
+| el vecino, el chofer del internacional | Personajes de servicio con nombre de oficio; el chofer lo conoce («¡Don Tomás!») | — |
 
 ## Lo que el lector ya vio de la historia secreta
 
-- Todo lo de las fotos de cap-00 a cap-12.
-- Que lo de 1945 pasó en la caleta del desvío y no en San Antonio Este, donde se fechó el papel.
-- Que en lo que Lucía vio en la hoja 31 había mar abierto atrás de las manos, y que en la caleta el campo explica casi todo el costo y sobra más que en Mar del Plata, junto al mar abierto.
-- Que dos manos pueden pedir lo mismo sobre la astilla, y que el auto no se movió en el cambio (una vez).
-- Que la noche de 1945, mientras el muchacho estaba ido, el correntino le abrió el puño con el pañuelo por orden de un oficial, envolvió lo que había sin tocarlo y se lo guardó en el bolsillo; que antes del día un oficial de capote le habló al oído y el correntino dijo «Sí, señor»; que fueron unas cuatro horas.
-- Que de día, en una pieza con estufa, el mismo oficial le hizo firmar al muchacho un papel ya escrito, «Usted estaba de guardia», mientras el muchacho apretaba algo en el bolsillo; y que le dio un papel doblado: «Guárdelo usted. Para que se acuerde de lo que firmó»
-- Que Wade Meridian (la fundación de Caroline) está en el Centro con Kreimer, y que el hombre de la pick-up quiere saber qué llevan.
-- Lo que el lector **no** vio: los nombres de los de la playa y de la pieza; qué le preguntó el oficial al correntino; qué papel era el de la pieza; qué vio Pedro, salvo que su padre lo miraba; quién es el del cuaderno; qué decidió Hollis al irse.
+- Todo lo de las fotos de cap-00 a cap-13.
+- Que el visitante de mayo y su acompañante de guantes saben de Pedro («un tal Freire») y de la física, y que el visitante viene a que Tomás no sepa nada de la ladera desde «el cincuenta y dos».
+- Que el visitante dice que la física de la tele, con Huemul y los marcianos, fue ruido suyo: «Hice ruido.» (el lector puede unirlo con ‹La gente lee Huemul y piensa en marcianos.›, cap-04).
+- Que el hombre de los guantes de la escalera y del camión anda con el visitante de Tomás.
+- Que alguien bucea y sondea el fondo al pie de la ladera, cada vez más cerca.
+- Lo que el lector **no** vio: el nombre del visitante ni del de los guantes; de quién es la lancha de los buzos; qué buscan; qué hay debajo de la ladera más allá de lo de cap-00.
 
 ## Curva de tensión
 
@@ -72,157 +68,128 @@ Foto del estado del libro **después de cap-13** («La barranca»), sobre el tex
 | cap-06 | 4 | el reto a la gata (escena 2); el motor sin luces (escena 3) | intermezzo de amenaza quieta; cierra en decisión a medias |
 | cap-07 | 8 | la palma y la ausencia; la ronda que abre la puerta (escena 2); el camión (escena 3) | sube de la inquietud al miedo en escalera; valle en el café del gendarme; cierra en peligro |
 | cap-08 | 5 | «Me estaban leyendo.» (escena 1); la planilla en la cocina (escena 2) | baja después del pico de la Parte Uno; cierra en decisión |
-| cap-09 | 6 | la ausencia de Pedro y la vuelta (escena 2); las dos vueltas de llave (escena 3) | amenaza quieta al principio, discusión con humor, valle en la risa, golpe íntimo, amenaza ordenada al final; cierra en peligro |
-| cap-10 | 8 | «¿Y la muestra?» (escena 1); la muñeca y la ausencia compartida (escena 3) | pico institucional, valle con herida (las servilletas), pico físico, descarga en la cabaña; cierra en decisión |
-| cap-11 | 6 | «*Kiste*» y la astilla que se queda (escena 1); «Saludala a Lucía» y la ventana (escena 3) | valle después de cap-10; inquietud doméstica que se carga con los autos desde el lunes; cierra en peligro |
-| cap-12 | 6 | el contador mudo y el video (escena 2); el robo (escena 4) | sube por el experimento y la discusión, valle de comedia en el museo, golpe corto al final; cierra en dato |
-| cap-13 | 9 | el auto colgado sobre el borde y el brazo de Hollis (escena 3); el relato de Lucía (escena 4) | amenaza quieta en la ruta, frustración en la caleta, pico físico de la Parte en la barranca, descarga en el frío con dos respiros (el termómetro, los rumbos), golpe emocional al final; cierra en revelación |
+| cap-09 | 6 | la ausencia de Pedro y la vuelta (escena 2); las dos vueltas de llave (escena 3) | amenaza quieta, discusión con humor, golpe íntimo, amenaza ordenada; cierra en peligro |
+| cap-10 | 8 | «¿Y la muestra?» (escena 1); la muñeca y la ausencia compartida (escena 3) | pico institucional, valle con herida, pico físico, descarga; cierra en decisión |
+| cap-11 | 6 | «*Kiste*» y la astilla que se queda (escena 1); «Saludala a Lucía» y la ventana (escena 3) | valle después de cap-10; inquietud doméstica; cierra en peligro |
+| cap-12 | 6 | el contador mudo y el video (escena 2); el robo (escena 4) | experimento y discusión, valle de comedia, golpe corto al final; cierra en dato |
+| cap-13 | 9 | el auto colgado sobre el borde y el brazo de Hollis (escena 3); el relato de Lucía (escena 4) | pico físico de la Parte; descarga en el frío; golpe emocional al final; cierra en revelación |
+| cap-14 | 6 | la mano del visitante hacia el azucarero (escena 2); los buzos y el nudo de turista (escena 3) | baja después de cap-13: suspenso doméstico, amenaza cordial, inquietud a distancia, alivio con humor al final; cierra en decisión |
 
 ## Voces
 
-Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-12 siguen en sus fotos.
+Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-13 siguen en sus fotos.
 
-- **Pedro** (cap-13): «—En un camino de tierra eligen ellos. —Pedro no tocó el acelerador—. A la vista no hacen nada.» / «—«Usted estaba de guardia» —dijo—. Eso lo dice mi viejo. Está en el cuaderno de Rosa.» / «—Una señora y un retirado —dijo—. Y la tarde libre.» / «—En un parte no se redondea.» / «—Me debe un cierre de campera.» / «—Mi padre, a los dieciocho, me miraba.» Coincide: frases cortas, mando, humor de cámara de oficiales en diálogo.
-- **Lucía** (cap-13): «—Lo que vi era agua negra, de noche, y atrás de las manos, mar abierto —dijo—. Mañana temprano.» / «—19,10 —dijo—. La cuenta daba 21,5.» / «—Voy a dejar de pedir yo —dijo Lucía—. No saque la mano.» / «—Una vez es una vez —dijo, sin levantar la cabeza—. El auto lo sostuvo usted. Cinco horas.» / «—Yo me fui. […] Le debo esas horas.» Coincide: cifra, método, una variable por vez. El relato largo de la noche se aparta de su economía a propósito (temblando, y una sola vez en el libro, como pide la ficha): no es deriva de voz.
-- **Hollis** (cap-13, primera vez que habla en página): «—*What are you carrying?*» / «—*Leave it* —dijo, hacia la pick-up.» Solo inglés, dos frases: coincide con la amenaza seca de `personajes.md`.
-- **El médico de guardia** (sin nombre): «—Lo más probable es una amnesia global transitoria —dijo el médico—. Es un nombre largo para algo que suele pasar solo.» / «—A la mañana vemos —repitió el médico».
-- **Zubiría, en la visión, sin nombre**: «Usted estaba de guardia» / «Guárdelo usted. Para que se acuerde de lo que firmó». **Montiel, sin nombre**: «Sí, señor».
+- **Tomás** (cap-14): «—Yo también pensé harto cosas este año.» / «—Mañana viene gente —le dijo a la Chola—. Usted se porta.» / «—¿Y quién va a venir, fíjese, a ver a un viejo?» / «—Yo no sé nada desde el cincuenta y dos, señor.» / «—Fíjese que algo así.» Coincide: usted a la gata, «harto», «fíjese», contesta con otra pregunta cuando tiene miedo («¿Y usted se acuerda del frío que hizo la primera vez que vino?»), humor seco y cortés; sin ironía sobre oficinas.
+- **Olaciregui** (cap-14, primera vez que habla a Tomás en escena; sin nombre): «—Le debo un domingo, don Tomás.» / «—Me va a malcriar, don Tomás.» / «—Uno se entera de lo que quiere enterarse.» / «—Usted sabe que se lo pregunto por usted.» / «—Hice ruido —dijo el visitante.» Coincide en lo elegante y paciente, con la voz baja para lo que importa («El visitante bajó la voz»). A Tomás le habla de usted (el tuteo es con Pedro). Sin cita de clásicos ni Patria con mayúscula: NOTA, no alerta.
+- **Ibarra** (cap-14, sin nombre): «—Correcto.» Coincide («correcto» por sí).
+- **El vecino** (sin nombre): «—Me llamaron por teléfono, don Tomás. Para que le avise. Mañana viene el caballero de mayo.»
+- **El chofer del internacional** (sin nombre): «—¿Se nos va a Chile, a esta hora?» / «—La estampilla se la pongo yo, don Tomás. Usted me paga en masas.» / «—¿Es de amor, don Tomás?»
 
 ## Motivos
 
 | motivo | dónde apareció | estado |
 |---|---|---|
-| testigo | Hollis mira cada gesto del fondeo; el escribiente que escribe y no mira a nadie; Lucía testigo de 1945 por los ojos del muchacho; Lucía que deja afuera la barranca ante el médico y Pedro que no la corrige | se carga |
-| grabación | la foto de la nota; la planilla («21,5», «¿más mar, más resto?», «cambio de manos: el auto no se movió» con signo de pregunta); el cuaderno de tapas duras; el formulario firmado; el papel ya escrito de 1945 | se carga; **se gastó la planilla con anotación de una línea** (tres capítulos seguidos: cap-12, cap-13): que cap-14 a cap-16 no cierren escena en una anotación |
-| memoria | «De la tarde no me acuerdo»; «Para que se acuerde de lo que firmó»; la carta vieja con la declinación de otro tiempo; Pedro se equivoca en el día | se carga |
-| silencio | Lucía no usa el teléfono de Pedro y no dice por qué; Pedro no cuenta lo suyo («Después.»); la omisión ante el médico; «No oí qué.»; Malena «no había hecho ninguna pregunta» | se carga fuerte |
-| guardia | «Usted estaba de guardia»; la guardia del hospital; Pedro despierta a la hora de siempre; Lucía despierta en la silla; Pedro sostiene despierto; Lucía lo tapa | **cargado al máximo**; descansa en cap-14 (Tomás) |
-| relojes | el cronómetro de su padre en la mano de Pedro y en el puño de Lucía; «19,10»; el mar como reloj («Lo medí con el mar porque no había otra cosa.»); la tabla de mareas | cargado (el mar-reloj es nuevo; no repetirlo) |
-| manos | la mano al lado de la mano (la única con peso, como pedía la foto anterior); los dedos que no cierran y el cierre de campera; el puño abierto con un pañuelo; la mano izquierda en el bolsillo al firmar; el brazo de Hollis que no llega; las manos de muchacho en el agua (pensadas) | **gastado** en cap-13: cap-14 y cap-15 sin gesto de manos con peso |
+| testigo | la página de testigo: lo de debajo de la ladera no olvida, «A la piedra nadie le servía té.»; Tomás testigo de los buzos; Ibarra de pie junto a la pared | se carga (la única página de testigo de la Parte: gastada para la Parte Dos) |
+| grabación | la carta, con una línea agregada en otra tinta; el sobre con remitente; las marcas claras de la silla en el piso | se carga, sin planilla (como pedía la foto anterior) |
+| memoria | «¿Se acuerda de algo, don Tomás?» en la mesa; la memoria como escalera de madera; el mayo del brazo enyesado; el bigote helado que nadie tuvo | se carga fuerte |
+| silencio | Tomás calla al extranjero de la panadería, la carta, el cumpleaños («nadie más lo sabía»); «usted no sabe nada»; «Yo no sé nada desde el cincuenta y dos» | **cargado al máximo** en Tomás |
+| guardia | descansa: el de los guantes de pie, de espaldas a la ventana | descansó |
+| relojes | los tres relojes de la casa; el de bolsillo encima de la carta | se carga (trama) |
+| manos | el apretón con las dos manos, la izquierda encima; la mano del visitante hacia el azucarero y la de Tomás que llega antes; los guantes con la taza; las manos rojas en la estufa; la mano a contrapelo | **se usó con peso una vez (el azucarero)**, contra lo que pedía la foto de cap-13: cap-15 sin gesto de manos con peso |
 
 **Lugares, detalles ya usados (rotar).**
-- Viedma: la estación de servicio de la salida, los surtidores en fila, la mesa de cara a la puerta.
-- La ruta 3: viento del norte de costado, la nube de tierra de los campos arados, el camión de fardos con la lona que se infla, el desvío de ripio con cartel verde, la rotonda de San Antonio Oeste, la estación de servicio de la salida.
-- El hotel de San Antonio Oeste: la cama con la carta desplegada.
-- La caleta: el médano alto y pelado con jarilla en el lomo, la playa de canto rodado y tosca en lajas, el ruido corto del mar en las piedras, charcos y franja de limo oscuro, el baúl como reparo, la huella que termina.
-- La barranca: el caserío cerrado; la huella que sube a la meseta y baja al borde; el ripio suelto sobre tosca; el talud de tosca gris a la altura del techo; la cara en sombra con agujeros de loros vacíos; la restinga descubierta; la curva; la piedra que cae sola; de noche, el agua rompiendo al pie.
-- El auto de Pedro: la consola, la guantera con la carta y el recibo, el freno de mano, la luneta, la rueda de adelante clavada en la tosca.
-- La guardia del hospital de San Antonio Oeste: la camilla, los cables en el pecho, las dos mantas y la bolsa tibia, la silla, la cortina con la raya de luz, la mesa de luz, el pasillo.
-- 1945 (en la visión): la arena arriba de donde llegaba el agua, el fusil en las rodillas, la camioneta sin luces, la pieza con la estufa, la lapicera de tinta y el tintero.
+- La casa de Tomás: el cajón de la cómoda con pañuelos, el reloj de bolsillo y el papel; el banco de la ventana de la Chola; la niebla sentada en el agua; el aparador con los dos pedazos del platito; la pava; el clavo del reloj de la cocina; la mesada; la alacena con la yerba (y el té en hebras sin abrir); la silla de la cabecera con cuñas de ciprés y sus cuatro marcas; el comedor con la tele chica y la carpetita de crochet; la estufa con brasa y dos leños; el cajón del aparador con birome y sobres.
+- Afuera: la huella, el guardaganado (los caños, «una por cada eje»), el camino de piedras al muelle de tablas, la bita, la lancha de Tomás; el muelle del vecino «del otro lado de la punta».
+- El Brazo: la ladera de enfrente con la lancha gris delante; el reflejo del sol que se corre; la sombra sobre el agua.
+- La ruta 231 de noche: los caños blancos que resbalan, la banquina, el internacional con todas las luces, el olor a café de termo, la luz del tablero.
 
 ## Relaciones
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-01 Lucía y Pedro | De confianza a deuda mutua y separados por decisión de los dos: la mano al lado de la mano; «Le debo esas horas.» / «Me debe un cierre de campera.»; ella le cuenta lo que vio y él calla lo suyo; le presta el auto; ella no le dice lo del teléfono | 0 |
-| R-03 Pedro y Javier | Le cree: por los ojos de Lucía, las horas que faltaban y la firma; por los suyos, «Mi padre, a los dieciocho, me miraba.» | 0 |
-| R-13 Lucía y Dekker | Empieza de lejos: «¿Quién es ese?» en una foto | 0 |
-| R-05 Lucía y Kreimer | En la foto: Lucía apaga el teléfono «antes de que quedara entero» | 0 (tenue) |
-| R-02 Pedro y Malena | La llamada desde el pasillo; «Malena no había hecho ninguna pregunta.»; viene a buscarlo | 0 (tenue) |
-| R-04 Lucía y Susana | Desde afuera: «Desde el domingo ella no llamaba a nadie, y Pedro pensó que era por la madre.» | 0 (tenue) |
-| R-07 Lucía y Raúl | Solo el cronómetro de su padre | 1 (tenue) |
-| R-06 Pedro y Olaciregui | Sin beat | 2 |
-| R-16 Javier y Rosa; Lucía y Rosa (sin ID) | Rosa nombrada («Está en el cuaderno de Rosa») | 2 |
-| Lucía y Malena (sin ID) | Sin beat | 1 |
-| R-11 Lucía y Gastón | Solo la servilleta | 3 (tenue) |
-| R-17 Lucía e Ibarra, R-15 Lucía e Ismael | Sin beat | 3 |
-| R-08 Lucía y Tomás, R-09 Pedro y Tomás, R-10 Tomás y Olaciregui | Sin beat | 7 (**alerta**; termina la dormancia declarada de H-04: cap-14 tiene el beat de R-10) |
-| R-18 Malena y Olaciregui | Sin beat | **9 (alerta)** |
-| Tomás y Anselmo, Tomás y Brandt (sin ID) | Sin beat | 7 (cap-14 los retoma) |
-| Javier y Brandt (sin ID) | Sin beat | 13 (alerta, ya registrada en la auditoría parte-1 del ledger) |
-| R-12, R-14, R-19 | No empezaron | — |
+| R-10 Tomás y Olaciregui | Miedo, y una mentira: la cucharada encima de la carta; «Usted sabe que se lo pregunto por usted.» / «Y yo le contesto por mí.»; «Para eso vengo.»; «Hice ruido.» | 0 |
+| R-08 Lucía y Tomás (a distancia) | La carta va: «Venga sola», con su nombre atrás | 0 |
+| R-09 Pedro y Tomás | El apellido Freire en boca del visitante; el muchacho de uniforme del noventa y seis (Tomás no los une) | 0 (tenue) |
+| R-06 Pedro y Olaciregui | Tenue: Olaciregui pregunta por «un tal Freire», con distancia | 0 (tenue) |
+| Tomás y Anselmo (sin ID) | La silla armada con su padre; el plomo con que su padre medía las caletas; el nudo que su padre deshacía rezongando; el reloj de bolsillo | 0 |
+| Tomás y Brandt (sin ID) | La voz de memoria: *Hilfe* | 0 |
+| R-01 Lucía y Pedro, R-03 Pedro y Javier, R-13 Lucía y Dekker, R-05 Lucía y Kreimer, R-02 Pedro y Malena, R-04 Lucía y Susana | Sin beat | 1 |
+| R-07 Lucía y Raúl | Sin beat | 2 |
+| R-16 Javier y Rosa | Sin beat | 3 |
+| Lucía y Malena (sin ID) | Sin beat | 2 |
+| R-11 Lucía y Gastón | Sin beat | 4 |
+| R-17 Lucía e Ibarra, R-15 Lucía e Ismael | Sin beat (Ibarra en escena sin Lucía) | 4 |
+| R-18 Malena y Olaciregui | Sin beat | **10 (alerta)** |
+| Javier y Brandt (sin ID) | Sin beat | 14 (alerta, ya registrada en la auditoría parte-1 del ledger) |
+| R-12, R-14, R-19 | No empezaron (R-14 empieza en cap-15) | — |
 
 ## Agencia
 
-Pedro empuja en las cinco escenas: no sale de la ruta, lleva el dedo de la carta a la caleta, niega la noche con testigos y elige la bajamar, fondea el auto y pone la mano, guía la salida por rumbos, rechaza la tomografía, presta el auto. Lucía empuja en la caleta (mide, pide), en la barranca (para el auto, prueba el relevo, pide 1945) y al final (vuelve a Bariloche). Hollis empuja (se cruza) y decide irse. Sin alerta.
+Tomás empuja en tres de las cuatro escenas: pone la carta a la vista, tapa el azucarero con la cucharada y miente, agrega «Venga sola» y escribe el sobre, la manda por el chofer. Los buzos lo hacen reaccionar (escena de reacción, como pide la ficha) y la reacción termina en acto. El visitante empuja (pregunta, estira la mano). Sin alerta.
 
 ## Tema: hablar o callar
 
-- Pedro: calla lo que vio («Después.»; costo: queda solo con su padre); calla ante el médico lo de la tarde, siguiendo a Lucía; habla al final, una sola línea.
-- Lucía: calla por qué no usa el teléfono de Pedro (costo: la sospecha, sola); habla una sola vez de lo que vio, temblando; calla la barranca al médico.
-- Javier, en la visión: firma lo que le dicen («No preguntaba.»), con la mano en el bolsillo; le dan el papel «Para que se acuerde de lo que firmó».
-- El correntino: «Sí, señor».
-- Malena: no pregunta.
+- Tomás: calla la carta, el extranjero de la panadería, la panadería misma («Lo dijo y lo quiso de vuelta»), y miente («¿Y quién va a venir, fíjese, a ver a un viejo?»); costo: setenta y tres años de silencio comprados con miedo, en una cucharada. Después habla por escrito, a una desconocida, con dos palabras y su nombre en el sobre; costo: ya no puede quemarla.
+- Olaciregui: pide silencio en voz alta por primera vez («usted no sabe nada») y dice una verdad que Tomás no entiende («Hice ruido.»).
+- Ibarra: no habla, salvo «Correcto.».
+- El chofer: pregunta si es de amor y no pregunta más.
 
 ## Última aparición
 
 | quién / qué | última aparición |
 |---|---|
-| Pedro Freire | cap-13, escena 5 (sentado en la camilla de la guardia, de noche cerrada) |
-| Lucía Etchart | cap-13, escena 5 (despierta en la silla de la guardia) |
-| Malena Freire | cap-13, escena 5 (por teléfono; viene el jueves 28); en escena, cap-12 |
-| Glenn Hollis | cap-13, escena 3 (se va en la pick-up cuesta arriba, hacia la meseta) |
-| la pick-up gris plomo | cap-13, escena 3 |
-| Caroline Pfister Wade | cap-13, escena 1 (en la foto) |
-| Owen Dekker | cap-13, escena 1 (en la foto, sin nombre) |
-| Osvaldo Kreimer | cap-13, escena 1 (en la foto, sin nombre); en escena, cap-10 |
-| Javier Freire | cap-13, escena 4 (en la visión de Lucía, sin nombre); en escena, cap-11 |
-| Zubiría, Montiel | cap-13, escena 4 (en la visión, sin nombres); en escena, cap-00 |
-| Rosa Benítez | cap-11 (nombrada en cap-13) |
-| Susana | cap-12 (por teléfono); en escena, cap-03 |
-| Hugo Iriarte | cap-12, escena 3 |
-| Ernesto Olaciregui | cap-11, escena 3 (contado en cap-12) |
-| Gastón Quiroga | cap-10 (la servilleta, en cap-13) |
-| Ibarra | cap-10, escena 3 |
-| el médico de guardia | cap-13, escena 5 |
-| la astilla | cap-13, escena 4 (en el pañuelo, en el bolsillo del pantalón de Lucía) |
-| el pañuelo de Javier | cap-13, escena 4 |
-| el cronómetro de Raúl | cap-13, escena 3 (en el puño de Lucía) |
-| la planilla de Lucía | cap-13, escena 5 (cerrada sobre las rodillas de Lucía, con «cambio de manos: el auto no se movió»); la memoria del video, sin nombrar |
-| el kilo y la tanza | cap-13, escena 2 (en el baúl del auto de Pedro) |
-| la servilleta de Gastón | cap-13, escena 2 (en la billetera de Lucía) |
-| el termómetro infrarrojo | cap-13, escena 4 (Lucía lo guarda) |
-| la carta vieja del golfo y la tabla de mareas | cap-13, escena 2 (en la guantera); la brújula de mano, escena 2 |
-| el recibo de 1945 | cap-13, escena 4 (en la guantera del auto de Pedro, debajo de la carta); Pedro lo saca el jueves 28 a la mañana, fuera de página, y se queda con él (`decisiones.md` A-4) |
-| el auto de Pedro | cap-13, escena 4 (lo sacan de la barranca); las llaves, escena 5, en el bolsillo del broche de Lucía |
-| la llave «Garaje» | cap-12, escena 4 (el bolsillo del broche: en cap-13 ahí van las llaves del auto) |
-| el teléfono de Pedro | cap-13, escenas 1 (lo empuja por la mesa; Lucía no lo toca) y 5 (Pedro llama a Malena) |
-| el teléfono de Lucía | cap-13, escenas 1 (la foto) y 4 (la linterna; Pedro lo sostiene) |
-| la libreta de tapas negras de Pedro | cap-11, escena 3 |
-| las fotocopias del cuaderno de Rosa | cap-11, escena 3 |
-| la valija del contador y el disco de verificación | cap-12, escena 2 (cocina de Pedro; no viajan) |
-| los cuadernos de Raúl | cap-13, escena 1 (nombrados por Pedro: robados) |
-| la caleta | cap-13, escena 2; la barranca, escena 4; San Antonio Oeste, escena 5 |
-| el departamento de Pedro | cap-12, escena 2 |
-| Tomás y todo lo de cap-06 | como en la foto de cap-06 |
+| Tomás Yáñez | cap-14, escena 4 (en la ruta 231, antes del alba del martes 2/6, en el escalón del internacional) |
+| la Chola | cap-14, escena 2 (en su banco) |
+| el vecino del bote | cap-14, escena 1 (en escena); escena 2 (su bote, oído) |
+| el chofer del internacional | cap-14, escena 4 |
+| Ernesto Olaciregui | cap-14, escena 2 (sin nombre; se va en auto, el domingo 31) |
+| Ibarra | cap-14, escena 2 (sin nombre; sale último) |
+| la lancha gris y los buzos | cap-14, escena 3 (lunes 1/6, frente al pie de la ladera) |
+| la lancha de Tomás | cap-14, escena 3 (amarrada con un nudo de turista, dos medios nudos) |
+| la carta del 3 de mayo | cap-14, escena 4 (en el sobre, en manos del chofer, rumbo a Osorno y de vuelta al buzón de la terminal de Bariloche) |
+| el reloj de bolsillo de Anselmo | cap-14, escena 1 (en el cajón de la cómoda) |
+| el reloj de la cocina, el de pared | cap-14, escena 1 |
+| el platito partido | cap-14, escena 1 (en el aparador) |
+| el té en hebras | cap-14, escena 2 (en la alacena, sin abrir) |
+| la tele chica | cap-14, escena 2 (apagada, con la carpetita) |
+| Pedro Freire | cap-13, escena 5 (nombrado en cap-14) |
+| Lucía Etchart | cap-13, escena 5 (aludida en cap-14) |
+| Malena Freire | cap-13, escena 5 |
+| Glenn Hollis | cap-13, escena 3 (recordado por Tomás en cap-14, de cap-06) |
+| Caroline, Dekker, Kreimer | cap-13, escena 1 (en la foto) |
+| la astilla | cap-13, escena 4 (con Lucía) |
+| el recibo de 1945 | cap-13 (con Pedro desde el jueves 28, fuera de página) |
+| el auto de Pedro | cap-13 (con Lucía, rumbo a Bariloche) |
+| la planilla de Lucía | cap-13, escena 5 |
+| el resto | como en la foto de cap-13 |
 
-Capítulos desde el último respiro: 0 (el termómetro y «En un parte no se redondea»; «Dos cuartas a babor»; «Me debe un cierre de campera»).
+Capítulos desde el último respiro: 0 («¿Es de amor, don Tomás?» / «Fíjese que algo así.»; la Chola, de usted; el bigote helado).
 
 ## Apertura y cierre
 
-- **Apertura:** en documento: el epígrafe de la foto, «La presidenta de la Fundación Pfister para la Ciencia, Caroline Pfister Wade, recorrió los laboratorios del Centro Atómico Bariloche». Distinta de cap-12 (diálogo).
-- **Cierre:** revelación; última oración: «—Mi padre, a los dieciocho, me miraba.» Distinto de cap-12 (dato).
+- **Apertura:** en imagen quieta: «El cajón de la cómoda había quedado entreabierto.», el reloj sobre el papel, la gata dormida. Distinta de cap-13 (documento).
+- **Cierre:** decisión; última oración: «Tomás le dio el sobre.» Distinto de cap-13 (revelación).
 
 ## AJUSTA (para las fichas futuras)
 
-Las A-1 a A-12 y B-1, B-2 de `cap-13-v5-continuidad.md` quedaron resueltas en `decisiones.md` 2026-11-12 (manda la página; biblia y fichas ajustadas). En corto, lo que las fichas futuras tienen que dar por hecho:
+De `cap-14-v3-continuidad.md` (A-1 a A-7) y del cierre:
 
-- **A-1.** Pedro sabe del robo y lo lee como vigilancia (fila en `quien-sabe-que.md`); Lucía lo une al teléfono de Pedro y no se lo dice.
-- **A-2.** La guardia de cuatro asoma en escena («se despertó a la hora de siempre, de noche cerrada»), sin hora ni café; cap-26 es la primera vez que se ve como hábito.
-- **A-3.** Malena va a San Antonio Oeste el jueves 28; Pedro la llamó desde su teléfono (P-107).
-- **A-4.** **El recibo no viaja a Bariloche:** Pedro lo saca de la guantera el jueves 28 a la mañana, antes de darle las llaves a Lucía (fuera de página); en la guantera queda la carta. Lucía lleva las llaves en el bolsillo del broche, el de la llave «Garaje».
-- **A-5.** La astilla queda con Lucía, en el pañuelo, en el bolsillo del pantalón.
-- **A-6.** La página no dice si Hollis los cree muertos, y así queda (`sistema.md` §6 corregido).
-- **A-7.** Lucía y Pedro **no** saben la pregunta del alba; saben que el oficial le habló al correntino al oído. Nadie nombra a Zubiría ni a Montiel.
-- **A-8.** El brazo de Hollis se detiene por decisión suya, no por el objeto.
-- **A-9.** A Dekker se lo vio solo en una foto.
-- **A-10.** El auto de la barranca es el de Pedro (`facciones.md` corregido).
-- **A-11.** Extensión: 3.840 palabras contra 6.000 (64 %, bajo el piso del 70 %); queda anotada. La Parte Dos sigue corta.
-- **A-12.** P-114 se paga en cap-22, por la memoria de Zubiría (ledger corregido: columna de pago y nota de la auditoría sobre cap-24, resuelta).
-- **A-13 (de este cierre, sigue abierta). P-100: Pedro no describió la cara.** La ficha de cap-22 (`decisiones/parte-2.md`, pedido 37) quiere que Lucía reconozca la cara «que Pedro le describió en la guardia»; en página Pedro dice solo «Mi padre, a los dieciocho, me miraba.», sin farol, tos ni rasgos. O una ficha entre cap-14 y cap-22 le hace describirla, o cap-22 cambia el reconocimiento. Pedido al arquitecto.
-- **A-14 (sigue). El clima de la tarde y la noche:** en página, viento del norte de la meseta a la mañana y a la tarde; de noche, «Había rolado durante la tarde», viento húmedo del mar. Ninguna ficha posterior da el sur a la tarde del 27.
-- **A-15 (sigue). Las horas de Lucía no están en página:** solo «Volví antes que usted. Media hora, más o menos.» y las cinco horas de Pedro. «El auto lo sostuvo usted. Cinco horas.» es su ausencia, no el tiempo que el auto estuvo quieto por su pedido (N-2, que queda: `sistema.md` §6 dice un minuto y medio).
-- **A-16 (sigue). Dos oficiales o uno en la playa:** «Una voz de oficial, de pie» manda abrir el puño de noche; «uno de capote, un oficial» llega antes del día. La página no dice si es el mismo.
-- **A-17 (sigue). La pieza de la estufa sin fecha:** la página no da fecha ni dice que el papel sea un parte. Cap-18 une las dos cosas (P-061, P-095).
-- **A-18 (nueva, A-1 de `cap-13-v7-continuidad.md`). Lucía le dice a Pedro que en la hoja 31 había mar abierto:** «—Lo que vi era agua negra, de noche, y atrás de las manos, mar abierto —dijo—.» La hoja 31 escrita (cap-08) no lo tiene. Pedro ya lo sabe (fila nueva en `quien-sabe-que.md`); cap-19, que desarma PF-04, puede apoyarse en esta línea; ninguna ficha hace que Pedro lo oiga como nuevo.
-- **NOTA. Texto de v12 contra v6.** N-1 (Pedro repite «Usted estaba de guardia» antes de «Eso»), N-3 (el mar abierto, en boca de Lucía), N-4 (la rueda clavada en la tosca se ve de noche, con la linterna), N-5 («dijo Lucía») y N-6 («la marea bajando») corregidas en v7; las cifras de instrumento van en número («21,5», «19,10», «34,3») desde v9; en v9 y v11 salieron gestos (*Movió los labios*, *se tapó la boca con la manga*) y miradas que no cambian datos. «Vamos» reemplaza *Mañana no*: la misma decisión de ir ahora.
-- **NOTA. Ledger.** Siembras con ancla: **P-038**, **P-052**, **P-053**, **P-066** (dos), **P-100**, **P-170**; todas siguen en v12, letra por letra. Pagada: **P-165**. Pagos parciales y progresos sin ancla: P-095 (pago parcial; cita de Pedro actualizada a v12), P-003 (el recibo, con A-4), P-111, P-114 (sin pago: cap-22), P-174 (suma el mar abierto de la víspera), P-115, P-040, P-134, P-039, P-031, P-032, P-034, P-170, P-107, P-002, P-167, P-061, P-011. Las citas de cifras pasaron a «21,5», «19,10», «34,3». `libro.py siembras` no marca ninguna de cap-13; las perdidas que marca (P-056, P-150, P-162) son anteriores.
-- **NOTA. Cronología y glosario**, corregidos sobre v12: la noche de 1945 con la marea bajando; las cifras; la rueda clavada vista de noche; Pedro repite la frase del cuaderno de Rosa; el jueves 28, el recibo sale de la guantera (A-4).
+- **A-1. Los buzos son del lunes 1/6**, no del domingo; tres hombres: dos buzos y uno con el plomo en la proa. Resuelto: `facciones.md` parte la fila (dom 31/5, el té; lun 1/6, la lancha) y `cronologia.md` tiene el lunes.
+- **A-2. El rito cambió:** la pregunta llegó en la mesa y no en la puerta; el visitante nombró la ladera y pidió silencio («usted no sabe nada»), Tomás nombró el año («desde el cincuenta y dos»), y el visitante dijo para qué viene. Cap-27 y cap-33 parten de esto, no del rito intacto.
+- **A-3. El remitente no está copiado:** «su nombre entero y la dirección de la casa, en letra de imprenta». Nota de P-076 corregida en el ledger. Cap-15 y cap-20 lo usan con el nombre entero, en imprenta.
+- **A-4. El recorrido de la carta:** el internacional va a Osorno; el chofer la deja a la vuelta, de noche, en el buzón de la terminal de Bariloche, con estampilla suya. Martes 2/6, «antes de que aclarara», sin hora: cap-21 no puede fijar «las 08:40» sin chocar con el alba (clarea a las 08:31). Resuelto: cap-21 y el plan general dicen «el primero de cada mañana, que pasa antes de que aclare».
+- **A-5. El sobre dice «Bariloche»:** cap-15 copia el frente entero: «A la física del Centro Atómico, la de la televisión. Bariloche», con el remitente atrás (decisión del arquitecto).
+- **A-6. De la lista de mayos queda solo el del brazo enyesado.** El sombrero, el que lloró, 1982 y el volcán **no** están en página. Inventos que valen: el té en hebras por los noventa (Olaciregui sabe el cumpleaños del 9); la silla de la cabecera, armada por Tomás y Anselmo, y sus cuatro marcas; la taza sin platito de Ibarra, con leche; Tomás baja a la panadería los domingos con el vecino; el vecino recibe recados por teléfono para Tomás y tiene su muelle del otro lado de la punta; Tomás tiene lancha propia en el muelle de tablas, amarrada desde el lunes con un nudo de turista; en la casa no se festeja un cumpleaños desde la muerte de la madre; el chofer del internacional conoce a Tomás.
+- **A-7. PF-07 sin frase propia en cap-14:** cap-21 (beat 2) se apoya en cap-06 («Creía que era la muerte») y, si hace falta, Tomás la dice ahí antes de desarmarla; cap-19 no cambia. Nota en P-115.
+- **A-8 (del cierre). Cronología y glosario:** hechos en este cierre. `cronologia.md`: el aviso del sábado 30, la voz y la carta bajo el azucarero esa noche, el té del domingo 31, los buzos y el rato perdido del lunes 1/6 (sin cifra), la carta en el internacional el martes 2/6 antes del alba y en el buzón de la terminal esa noche (anunciado). `glosario.md`: «el caballero de mayo» (Olaciregui; no confundir con «el caballero» de cap-06, que es Hollis), «el hombre de los guantes», «el internacional», Osorno, la terminal, «el azucarero» (N-4), té en hebras, la silla de la cabecera, el muelle de tablas, nudo de turista.
+- **Siguen de cap-13:** A-13 (Pedro no describió la cara), A-14 (el clima del 27), A-15 (las horas de Lucía), A-16 (uno o dos oficiales en la playa), A-17 (la pieza sin fecha), A-18 (el mar abierto, en boca de Lucía).
+- **NOTA. Ledger.** Siembra con ancla: **P-102** («—Hice ruido —dijo el visitante.» y la línea del circo); anclas nuevas en **P-048** («Esa pregunta llegaba siempre en la puerta, al irse, con el abrigo puesto.») y **P-076** (cap-14 pasa a la columna de siembra: «Venga sola» y el frente del sobre). Pagadas: **P-148**, **P-162**. Progresos sin ancla: P-002, P-017, P-019, P-024, P-025, P-027, P-047, P-060, P-120; P-115 sin progreso (A-7). `libro.py siembras` no marca ninguna de cap-14; las perdidas que marca (P-056, P-150, P-162 en cap-07) son anteriores.
+- **NOTA. Extensión:** unas 2.590 palabras contra 4.000 (65 %, bajo el piso del 70 %). La Parte Dos sigue corta.
 
 ## Para el próximo capítulo
 
-- Cap-14 es de Tomás (sábado 30/5 a martes 2/6, el Brazo): ninguno de cap-13 está en escena. Olaciregui pregunta por «un marino retirado y la física»: la Custodia sabe por el teléfono de Pedro que estuvo en la guardia de San Antonio Oeste el 27 (A-3); Olaciregui no sabe lo de la barranca salvo por lo que diga Wade.
-- Termina la dormancia de H-04: R-08, R-09 y R-10 están en 7 sin beat, Tomás y Brandt en 7. Cap-14 tiene el beat de R-10.
-- Guardia y manos, gastadas: que cap-14 no use una vigilia nocturna con peso ni un gesto de manos con peso; relojes, cargados (los de Tomás son trama en cap-14, sin minutos contados).
-- Después de cap-14: Lucía va a Bariloche en el auto de Pedro, con la astilla y la planilla (A-5), la carta en la guantera; el recibo lo tiene Pedro (A-4), que vuelve con Malena. Lucía debe horas (R-01); Pedro no contó lo que vio (P-100, A-13).
-- No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-13.md`.
+- Cap-15 vuelve a Lucía en Bariloche (3 a 6/6): tiene la astilla, la planilla y el auto de Pedro (la carta vieja del golfo en la guantera); Pedro, el recibo, en Mar del Plata con Malena. La carta de Tomás llega por mesa de entradas con la fecha «3 de mayo de 2026», la línea agregada «Venga sola» en otra tinta y el remitente en imprenta (A-3, A-5); llega como ‹una carta de un desconocido› (ficha de cap-15) (la firma no está; el nombre, solo en el sobre).
+- Kreimer y el Umbral vuelven (el Umbral lleva 4 capítulos sin actuar). R-14 empieza.
+- Manos: el azucarero gastó el gesto con peso; cap-15 sin gesto de manos con peso. La página de testigo de la Parte ya se usó.
+- Lucía no sabe nada de cap-14: ni el té, ni los buzos, ni que el visitante preguntó por ella.
+- No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-14.md`.

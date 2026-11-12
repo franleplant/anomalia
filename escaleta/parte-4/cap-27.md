@@ -106,6 +106,7 @@ El lector aprende que el té del primer domingo de mayo, durante setenta y tres 
 
 ## Recordatorios
 - **Olaciregui** (en escena con diálogo por última vez en cap-18; visto de lejos por Pedro en el bar de cap-20; con Tomás, en cap-14): puntual, el regalo chico, la mano que da con las dos, el té y nunca café, la voz que baja.
+- **El té de cap-14 ya no fue el rito intacto:** el visitante nombró la ladera y el año («Yo no sé nada desde el cincuenta y dos, señor.» / «Para eso vengo.»). El último té parte de ese té roto, no de setenta y tres mayos iguales. De los mayos viejos, en página solo está el del brazo enyesado (cap-14): el sombrero, el que lloró, el de la guerra y 2012 no están vistos; si se usan, son nuevos.
 - **La Chola** (cap-23): está con el vecino del bote; Tomás pregunta por ella a Malena antes de empezar a grabar.
 - **El reloj de bolsillo de Anselmo** (cap-00, cap-06, cap-22): lo pone en hora a la noche. Anselmo tenía dos relojes; el de pared se quemó (cap-23).
 

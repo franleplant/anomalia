@@ -17,17 +17,19 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 | cap-10 | 3468 | 0.69 | 12.1 | 0.56 | 24.1 | 0.86 | 0.32 | 0.0 | 0.0 | 0.0 | 0.29 | 4 | 563 | diálogo | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
 | cap-11 | 3494 | 0.7 | 10.8 | 0.59 | 16.2 | 0.99 | 0.35 | 0.57 | 0.0 | 0.0 | 0.0 | 3 | 997 | narración | diálogo+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-12 | 3780 | 0.71 | 11.2 | 0.67 | 19.3 | 0.99 | 0.31 | 0.26 | 0.0 | 0.26 | 0.0 | 5 | 212 | diálogo | diálogo+pregunta+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
-| cap-13 | 3921 | 0.65 | 11.8 | 0.62 | 25.0 | 0.96 | 0.26 | 0.0 | 0.0 | 0.26 | 0.0 | 5 | 535 | narración | diálogo+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
-| **media** | | | 12.56 | 0.63 | 22.88 | 0.98 | 0.27 | 0.26 | 0.12 | 0.27 | 0.05 | | | | | |
-| **σ** | | | 1.93 | 0.05 | 8.19 | 0.11 | 0.11 | 0.18 | 0.19 | 0.28 | 0.13 | | | | | |
+| cap-13 | 3840 | 0.64 | 11.9 | 0.61 | 25.1 | 0.97 | 0.26 | 0.0 | 0.0 | 0.26 | 0.0 | 5 | 537 | narración | diálogo+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
+| cap-14 | 2583 | 0.65 | 13.8 | 0.57 | 23.9 | 0.93 | 0.22 | 0.39 | 0.78 | 0.39 | 0.0 | 4 | 220 | narración | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, lexico_1k↑, ref:mente_1k↓, extensión<70% |
+| **media** | | | 12.65 | 0.62 | 22.95 | 0.98 | 0.27 | 0.27 | 0.16 | 0.28 | 0.05 | | | | | |
+| **σ** | | | 1.88 | 0.05 | 7.9 | 0.11 | 0.11 | 0.18 | 0.25 | 0.28 | 0.12 | | | | | |
 | **referencia humana** | | | 24.8 | 0.58 | 122.5 | 0.53 | 0.0 | 1.17 | 1.17 | 0.0 | 3.5 | | | | | |
 
 ## Léxico del §1.2 en el libro (más de 8 usos en total es demasiado)
 
-- acaso: 2
+- acaso: 3
 - quizá: 1
 - aguardar: 1
 - umbral: 1
+- harto: 1
 
 ## Léxico y cautelas por capítulo
 
@@ -40,3 +42,4 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 - cap-08: léxico - · cautelas casi×1
 - cap-12: léxico - · cautelas casi×1
 - cap-13: léxico - · cautelas casi×1
+- cap-14: léxico acaso×1, harto×1 · cautelas acaso×1
