@@ -197,3 +197,4 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-11-12 20:51 · cap-15: cerrado con v11 (3271 palabras)
 - 2026-11-12 20:56 · cap-15: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
 - 2026-11-12 20:56 · cap-15: pasos de cierre hechos (Borrador)
+- 2026-11-12 22:07 · fin borrador parte-2 · 121 agentes
