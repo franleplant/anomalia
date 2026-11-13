@@ -302,15 +302,20 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Día de la Armada | el Día de la Armada | 17 de mayo (HECHO, `dossiers/cap-11.md`) | — | mayúsculas iniciales |
 | el cartel (de la casa del Puerto) | el cartel; «DEMOLICIÓN» | el del desarrollador en la fachada de la casa del Puerto: un edificio de vidrio dibujado en computadora y «DEMOLICIÓN» en letras rojas (P-140) | cap-11 | «DEMOLICIÓN» en mayúsculas y entre comillas latinas |
 | *meu fillo* | *meu fillo* | «mi hijo» en gallego; como Javier llama a Pedro | cap-11 | en cursiva; Rosa dice «mi hijo», en castellano |
-| Hugo Iriarte | Iriarte (Hugo) | dueño del museo casero de Necochea y figura de un programa de cable; personaje ficticio (`personajes.md`) | — | llama «comandante» a Pedro (ficha de cap-12) |
-| el cajón (del museo) | el cajón (del museo) | cajón de pino de un metro cuarenta, que no es el de la caleta (más de dos metros) (ficha de cap-12) | — | |
-| el bote (del museo) | el bote (del museo); «Mar del Sud, 1945» | bote de goma con 1982 en relieve bajo la pintura (P-023; ficha de cap-12) | — | la etiqueta con la grafía de época; la narración, «Mar del Sur» |
-| Holsenöy | Holsenöy | isla cerca de Bergen, Noruega, donde el U-977 desembarcó dieciséis hombres el 10/5/1945 (HECHO) | — | con diéresis; solo en boca de Malena |
-| Bergen | Bergen | ciudad de Noruega | — | |
-| Necochea | Necochea | ciudad de la costa atlántica bonaerense, al sur de Mar del Plata; el museo de Iriarte y el hotel | — | |
-| la memoria (del video) | la memoria | donde Lucía guarda el video del cesio, entre dos hojas de la planilla (P-080; ficha de cap-12) | — | no confundir con el pendrive de la lista de sesiones (cap-03, cap-05) sin escena |
-| MdP; MdS | «MdP»; «MdS» | abreviaturas de la planilla de Lucía para Mar del Plata y Mar del Sur | — | «MdP: 18,8» se conserva (`informes/respuesta-evaluacion-parte-2.md` §3) |
-| comandante | «comandante» | como Iriarte llama a Pedro | — | minúscula |
+| Hugo Iriarte | Iriarte (Hugo) | dueño del museo casero de Necochea y figura de un programa de cable; personaje ficticio (`personajes.md`) | cap-12 | Malena le dice «Hugo» y lo tutea; él trata de usted a Lucía y a Malena («señorita») y llama «comandante» a Pedro; el puntero láser; «Le digo más»; la entrada «a voluntad, con un mínimo» |
+| el cajón (del museo) | el cajón (del museo) | cajón de pino de un metro cuarenta, sobre dos caballetes, con un sello en tinta azul de un corralón de Quequén; no es el de la caleta (más de dos metros) | cap-12 | en internet, «Original del desembarco. Medidas reservadas»; en la planilla, texto que se repite idéntico: «no es: 1,40 contra ~2 m; pino; sello de corralón» |
+| el bote (del museo) | el bote (del museo); «Bote de goma alemán. Mar del Sud, 1945» | bote de goma gris, desinflado sobre una tarima; en el piso, bajo la pintura, 1982 en relieve (P-023) | cap-12 | la etiqueta, texto que se repite idéntico, con la grafía de época; la narración, «Mar del Sur» |
+| Holsenöy | Holsenöy | isla cerca de Bergen, Noruega, donde el U-977 desembarcó dieciséis hombres el 10/5/1945 (HECHO) | cap-12 | con diéresis; solo en boca de Malena (e Iriarte la repite: «¡Holsenöy!») |
+| Bergen | Bergen | ciudad de Noruega | cap-12 | |
+| Necochea | Necochea | ciudad de la costa atlántica bonaerense, al sur de Mar del Plata; el museo de Iriarte y el hotel | cap-12 | |
+| la memoria (del video) | la memoria | donde Lucía copia el video del cesio y lo guarda entre dos hojas de la planilla (P-080) | cap-12 | «una memoria»; no confundir con el pendrive de la lista de sesiones (cap-03, cap-05) sin escena |
+| MdP | «MdP» | abreviatura de la planilla de Lucía para Mar del Plata | cap-12 | texto que se repite idéntico: «MdP: 18,8»; *MdS* no está en página (texto archivado) |
+| comandante | «comandante» | como Iriarte llama a Pedro | cap-12 | minúscula; Pedro se presenta «Capitán de navío, retirado.» |
+| la valija del contador | la valija del contador (del grupo) | maletín del contador del grupo de Lucía, «que nadie en el Centro le había reclamado»: el aparato con dial y aguja, la sonda, el audio de clics | cap-12 | la página no dice en qué baúl llegó a Mar del Plata: *traída de Bariloche en el de Pedro* (fila archivada) queda fuera de página (`decisiones.md` 2026-11-13, A-3); sin «Geiger» |
+| el disco de verificación | el disco de verificación | fuente sellada de cesio, «con el trébol para arriba»; «Lo venden por correo.» | cap-12 | sin cifras de actividad en página |
+| Quequén | Quequén | la localidad frente a Necochea | cap-12 | solo en el sello del corralón del cajón |
+| Miramar; la 88 | Miramar; la 88 | el camino de Mar del Sur a Necochea | cap-12 | «la 88», sin «ruta» |
+| la de la piedra | «la de la piedra» | como Iriarte nombra a Lucía (la de la tele) | cap-12 | en minúscula; ella contesta «Soy agrimensora.» |
 | Caroline Pfister Wade | Caroline Pfister Wade | presidenta ejecutiva de Wade Meridian Systems y de la Fundación Pfister para la Ciencia (`personajes.md`) | — | en cap-13, en la foto de una nota (ficha) |
 | Fundación Pfister para la Ciencia | la Fundación Pfister para la Ciencia | la fundación de Caroline; ofrece fondos al Centro | — | en cap-10, «la Fundación Pfister», en boca de Kreimer (ficha) |
 | Owen Dekker | Dekker (Owen) | físico de Wade Meridian (`personajes.md`) | — | en cap-13, sin nombre, en la foto (ficha) |

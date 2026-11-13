@@ -133,7 +133,7 @@ RV-03. Lucía está dentro de su padre en 1997: sobrio, solo, con H-9, viendo un
 ## Recordatorios
 - **Nadia y Julián** (cap-19): el mensaje (sin resumen: el texto en el teléfono, el papel del bolsillo).
 - **Gastón** (sin escena propia desde cap-15): el mensaje de la estación; la servilleta de cap-10 como eco implícito (dos lóbulos).
-- **Raúl**: la letra de su nota de cap-10 en el cuaderno que ve escribir.
+- **Raúl**: la letra de su nota de cap-10 en el cuaderno que ve escribir. En cap-12 Susana dijo de él: «Tu padre también comparaba. Abría dos cuadernos sobre la mesa de la cocina y no me dejaba poner ni la pava.» (la casa de Melipal, antes de 2004). Si Lucía, dentro de él, ve la mesa donde anota, puede ser esa y con dos cuadernos abiertos; nada lo contradice (deriva de cap-12 v3 de la reescritura, A-13).
 - **Ibarra** (cap-14): su acto, fuera de cuadro, es el reflector y el fuego; nadie lo ve.
 - **Zubiría** (cap-13, por los ojos de Javier): la misma cara, siete años mayor, ahora por los de Brandt.
 - **Las dos hipótesis del tiempo** (cap-08; deriva de cap-08 v5, A-5): la página de testigo parte de que Lucía las pensó en cap-08 y no anotó ninguna; si la cascada (lo que el núcleo da entero) le decide una, lo dice con un acto o una cifra, no con la explicación de las dos.

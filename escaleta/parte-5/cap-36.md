@@ -120,7 +120,8 @@ Ninguna revelación para el lector: lo de 1984 ya lo dijo Olaciregui en cap-30 (
 - **Valeria** (cap-33): dos teléfonos, uno boca abajo; aquí, una caja de plomo en las manos.
 - **Las notas de servicio**: el lector las leyó como epígrafes de la Parte Tres sin saber de dónde salían; acá se sabe (P-050).
 - **Malena y el cuaderno de Rosa** (cap-11): en mayo nadie le habló del abuelo ni del cuaderno (la cocina del lunes 18 fue de los memos y de la figura). Ninguna ficha anterior le muestra el cuaderno; cuando Pedro le pide a Rosa que no salga «ni para Malena» (escena 2), es porque Malena todavía no sabe que existe (deriva de cap-11 v2, A-5).
-- **El video del cesio** (cap-12; deriva de cap-12 v5, A-3): en mayo Pedro quiso pasárselo a Malena y Lucía no lo dejó («¡Esto no es una prueba!»). Malena nunca supo del video; ninguna escena de este capítulo lo nombra delante de ella. Pedro lo sabe, y es una de las cosas que no le confiesa.
+- **El video del cesio** (cap-12; deriva de cap-12 v3 de la reescritura): en mayo Pedro le dijo a Lucía «Con esto le devuelven el concurso» y la vio guardarlo; nunca se habló de pasárselo a Malena (la oferta y «¡Esto no es una prueba!» eran del texto archivado). Malena nunca supo del video; ninguna escena de este capítulo lo nombra delante de ella. Pedro lo sabe, y es una de las cosas que no le confiesa.
+- **Iriarte y «la de la piedra»** (cap-12; A-6): en Necochea reconoció a Lucía delante de la cámara de Malena, la quiso en el programa y la vio con un capitán de navío retirado; ella lo negó («Soy agrimensora.»). Si en la tele del bar habla de algo más que del puntero, puede decir que la tuvo en el museo; Pedro no corrige nada.
 
 ## Exposición
 - **NECESARIO 1.** Pedro declaró ante la comisión (el sobre de 1997) y la Armada lo sanciona: sin honores ni uniforme. Vía: **documento en fragmentos** (la resolución en la mesa), con la reacción de Pedro y dos líneas de recuerdo.

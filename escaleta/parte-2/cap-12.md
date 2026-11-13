@@ -52,9 +52,9 @@ Escena 1: 800. Escena 2: 900. Escena 3: 900. Escena 4: 400.
 
 ## Beats
 1. **El extractor.** Apertura en diálogo: Lucía le pide a Pedro que se calle, de usted, corto; el péndulo ya se balancea colgado de la campana del extractor. La medición entra por el número (§15.4): en el margen, la cuenta que hizo antes con los números de Gastón, «MdP: 18,8»; sesenta segundos; 17 min 20 s. Vuelve con las lanchas amarillas en otro lugar de la ventana. Escribe: «más hondo: confirma. Y algo más: ¿el mar?» (PF-04). Fuera la coreografía (la pesa, la tanza, el botón, la sed), que el lector ya vio en cap-09.
-2. **La llave.** Con el teléfono de Pedro llama a Susana por los cuadernos. Mientras espera, encuentra en el bolsillo derecho de la campera, el del broche, una llave que no es suya: la del garaje, con el cartoncito «Garaje» en la letra de su madre (P-058); se acuerda del golpecito del broche, en una línea, sin explicarlo. Susana tarda, dice "tu padre" y no termina; los cuadernos, donde siempre. Pregunta, una vez, si está comiendo (la única de la Parte en boca de Susana). Al pasar: «Vino el gasista. Está azul.» (P-113 pago).
+2. **La llave.** Con el teléfono de Pedro llama a Susana por los cuadernos. Mientras espera, encuentra en el bolsillo derecho de la campera, el del broche, una llave que no es suya: la del garaje, con el cartoncito «Garaje» en la letra de su madre (P-058); sin recuerdo del golpecito (la página no lo tiene; deriva de cap-12 v3 de la reescritura, A-10). Susana tarda, dice "tu padre" y no termina; los cuadernos, donde siempre. Pregunta, una vez, si está comiendo (la única de la Parte en boca de Susana). Al pasar: «Vino el gasista. Está azul.» (P-113 pago).
 3. **El cesio.** Viernes, el Geiger del grupo y su fuente de verificación, sin anuncio: conteo de fondo, conteo con la fuente; ella apoya la mano en la astilla junto a la fuente y piensa en esa radiación: el contador se calla del todo, también el fondo (R6). Vuelve a los once minutos. Ningún renglón explica lo que el lector ya tiene.
-4. **«Como un barco fondeado.»** Ella va a tomar la astilla otra vez; Pedro ya tiene la mano encima: «Yo tengo tiempo de sobra.» (la segunda vez es una broma entre los dos). Él sostiene el péndulo treinta segundos; ella lo sopla, lo empuja con un lápiz: no se va. «No la anula —dijo Lucía, para el teléfono—. La congela.» Pedro, al volver: «Como un barco fondeado.» (el único símil naval del capítulo; PF-05 desarmada; R5).
+4. **«Como un barco fondeado.»** Ella va a tomar la astilla otra vez; Pedro ya tiene la mano encima: «Ahora entro yo de guardia.» (en página no se repite *tiempo de sobra*; A-11). Él sostiene el péndulo treinta segundos; ella lo sopla, lo empuja con un lápiz: no se va. «—No anula la inercia —dijo Lucía, para el teléfono—. La congela.» (A-12). Al soltar, la pesa baja desde la punta del arco (R5). Pedro, al volver: «Como un barco fondeado.» (el único símil naval del capítulo; PF-05 desarmada; R5).
 5. **«Lo contaba.»** Miran el video: un contador en cero, que cualquiera llamaría truco; ella inmóvil once minutos, que cualquiera llamaría brote. Dice en voz alta lo que pasa si lo publica (la causa, la astilla secuestrada). Pedro: qué haría su padre. «Lo contaba.» Pasa el video a una memoria, borra la copia del teléfono y la mete entre las hojas de la planilla, delante de Pedro (P-080).
 6. **La caja.** Esa noche, con «Si buscas un hombre, no buscas una caja» en la cabeza (la tecleó ella en el traductor del teléfono de Pedro; no la copió en la planilla: (deriva de cap-11 v1 de la reescritura, A-4)), busca ella misma en el teléfono quién en la costa dice tener una caja de 1945, y encuentra el museo de Iriarte en Necochea; quiere medir el cajón (MEDIA-2). Una frase: el sábado bajan por la costa, pasan Mar del Sur entre médanos y viento con arena, y llegan a Necochea.
 7. **El museo, a la mitad.** Los carteles plastificados en fragmentos, mientras Iriarte habla con el puntero láser («le digo más», «comandante» a Pedro): uno solo de falsa erudición, con la hora de un desembarco que no ocurrió, que Lucía lee como lee un acta: «Una hora estimada al minuto.» Con el puntero en un recorte amarillo, a Pedro, en la misma charla y sin sumar palabras: «Está en los papeles de los americanos: “Llegarán dentro de una semana”. ¿Quiénes llegaban, comandante? Usted sabe quiénes.» Pedro no contesta. Iriarte lo pone en la vitrina del U-977; la frase es de Wermuth, del U-530 (`dossiers/cap-12.md`, problema 4): error de personaje, el narrador no lo corrige y Malena tampoco (su único desarme es Holsenöy) (P-173, PF-14). El bote en un rincón, con su etiqueta «Bote de goma alemán. Mar del Sud, 1945»; en el piso, bajo la pintura, una fecha en relieve: «Pasó el dedo por encima. 1982.» No lo dice (P-023, PF-10).
@@ -62,7 +62,7 @@ Escena 1: 800. Escena 2: 900. Escena 3: 900. Escena 4: 400.
 9. **«La de la piedra.»** Iriarte la reconoce: «Usted es la de la piedra.», con Malena grabando al lado. Lucía dice que no, con el nombre de otra cosa, y se va del garaje. A la noche, en el hotel: si lo que vio no está en un museo, va a buscarlo donde lo vio. Decide la caleta.
 10. **El garaje.** Domingo, 08:00, Susana llama. Entraron al garaje; se llevaron los cuadernos de Raúl, las cajas rotuladas con su letra, abiertas en el piso (P-058). Lucía se acuerda de su llamada del jueves, desde un teléfono que no era el suyo.
 11. **La frase que se corta.** Lucía pierde la frase (§16.2; no es su pérdida de control formal, que es la de cap-10; es el golpe que suena distinto): empieza a decirle a su madre que el jueves ella llamó desde… y no la termina; la empieza de nuevo por la hora del robo, como si eso la ordenara, y tampoco. Susana oye el corte. La denuncia, el patrullero, la cerradura, en dos réplicas cortas de Susana, sin comida. «Lucía. ¿Qué tenían esos cuadernos?»
-12. **El broche.** Cierre en acto: Lucía apoya la palma sobre el bolsillo del broche, donde está la llave, por afuera, y no contesta. La pregunta queda dicha; la última línea es la mano.
+12. **La pregunta.** La cerradura, rota; el policía dijo que la cambie hoy. Cierre en diálogo: «Lucía. ¿Qué tenían esos cuadernos?» Sin palma en el broche: la llave queda en el bolsillo desde el jueves y la escena 4 no la nombra (deriva de cap-12 v3 de la reescritura, A-10).
 
 ## Emoción
 - **Escena 1:** la emoción de tener razón con su padre, sin decirlo; la llave: la madre que la conoce mejor que ella (objeto cargado, de cap-03).
@@ -75,7 +75,7 @@ Iriarte, el puntero, "comandante", la entrada que cobra y no acepta; padre e hij
 
 ## Relaciones
 - **R-04 Lucía y Susana:** dos llamadas: la de ella, por primera vez por los cuadernos; la del robo, con la frase cortada. Estado: culpa compartida.
-- **R-01 Lucía y Pedro:** "tiempo de sobra" como broma; la pregunta por su padre. Estado: confianza.
+- **R-01 Lucía y Pedro:** «Ahora entro yo de guardia.»; la pregunta por su padre; el domicilio fijado, dicho en el hotel. Estado: confianza.
 - **R-02 Pedro y Malena** (POV Lucía): se ríen de lo mismo. Estado: tregua.
 
 ## Escena grande
@@ -121,7 +121,7 @@ R5 (congela, no empuja), R6 (blindaje del cesio), R8 (más hondo, menos costo). 
 **En diálogo:** Lucía le pide a Pedro que se calle; enseguida, el péndulo. Distinta de cap-11 (imagen quieta).
 
 ## Gancho final
-**Dato**, en acto: se llevaron los cuadernos de Raúl; la pregunta de Susana queda dicha y la última línea es la palma sobre el bolsillo del broche. Distinto de cap-11 (peligro).
+**Dato**, en diálogo: se llevaron los cuadernos de Raúl; la última línea es la pregunta de Susana, sin respuesta (A-10). Distinto de cap-11 (peligro).
 
 ## Necesidades de investigación
 1. Fuente de verificación de cesio-137 de un Geiger portátil de laboratorio: actividad y conteo típico.

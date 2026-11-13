@@ -115,6 +115,7 @@ Ninguna. Es la víspera de EG-5 (caps. 32 a 34); prepara su geografía (el croqu
 **RV-09.** Lo que Richter midió en 1951 (los contadores callados, la bola quieta, las horas que faltan) era el objeto aquietando bajo su atención; el anuncio de la fusión fue un error con un testigo adentro, y la comisión de 1952 dijo la verdad sobre el arco voltaico. Piezas: **HS-10** (lo que vio Richter en el Laboratorio 2) y **HS-11** (el objeto bajo el muelle durante la comisión), solo en lo que cabe en dos líneas: el escritor no lee más que eso. La revelación llega en dos líneas traducidas (la bola que vuelve a moverse; la soga en el muelle) y dos líneas manuscritas en el margen de la planilla, no en un discurso.
 
 ## Recordatorios
+- **PF-05 en palabras de Lucía** (cap-12; deriva de cap-12 v3 de la reescritura, A-12): «No anula la inercia. La congela.», dicho para el teléfono con el péndulo quieto bajo el soplo y el lápiz. Si Lucía se lo devuelve a Dekker, es esa forma; nadie cita *Si le hubiera sacado la inercia…* ni *La pesa siguió su arco* (texto archivado).
 - **Nadia** (última escena en cap-19; nombrada en cap-22): se reactiva con su manía, el pulso que toma sin pensar, y con la manta térmica de su mochila.
 - **Ismael** (cap-23): la campera de jean sobre la túnica; habla en plural.
 - **Funes** (cap-23 y fuera en cap-30): la mochila que no suelta; cuenta a la gente con el dedo.

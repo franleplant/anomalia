@@ -104,7 +104,7 @@ Ninguna.
 - **RV-10** (1984): el epígrafe sin decir qué puerta (vis. 2); Pedro cruza el patio sin mirar el galpón de buzos (vis. 1); "Sin novedad, señor" en boca de Javier hace eco del epígrafe (vis. 1).
 - **RV-05** (el sobre): "sobre CAB: entregado; constancia en poder del destinatario" (vis. 2).
 - **RV-07** (las visitas de mayo): las fechas de bautismo, todas en mayo (vis. 1; nadie las cruza con el té hasta cap-27).
-- **PF-14** se desarma: el periscopio lo escribió Zubiría.
+- **PF-14** se desarma: el periscopio lo escribió Zubiría. En página, en cap-12, Pedro leyó agachado el recorte de Iriarte («Llegarán dentro de una semana», puesto en la vitrina del U-977) y nadie corrigió la atribución: ni Malena ni el narrador. El desarme no se apoya en ninguna corrección de Malena ni nombra al U-530 como fuente de la frase (deriva de cap-12 v3 de la reescritura, A-5).
 - **PF-11** (el sacrificio de Pedro): la celda y el dolor en el pecho la alimentan.
 - **R-06 / la Custodia avisada desde abril:** la ficha «Freire, P. — pregunta en el café del puerto por personal de Informaciones. 20/4. Comunicado.» (vis. 1; el lector une la llamada del mediodía y el té de esa tarde, donde Olaciregui no pregunta qué hacía Pedro a la mañana en el café; Pedro no).
 - **RV-10 / la mentira de cap-04:** en el té, Olaciregui dijo «Cuando entré yo, Pedro, los de la guerra eran retratos.»; el legajo puede desmentirlo en silencio (una firma suya de 1980 al lado de la del segundo de Zubiría en las visitas de mayo, vis. 1). Ninguna página le hace decir después que no conoció a nadie de la época de Zubiría.
