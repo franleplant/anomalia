@@ -121,14 +121,14 @@ Susana por teléfono: «¿Comiste?» (de Susana). El capítulo no tiene otro; el
 RV-02, la revelación de mitad: la piedra de los creyentes, la astilla de Javier y lo que estaba en el cajón de 1950 son un solo testigo; graba entero a todo el que toca cualquier pieza, nazis incluidos, y sigue escribiendo ahora (la mano de Pedro, hace tres semanas). La nave de Ismael existe y no es lo que él cree. Piezas de la historia secreta que el escritor lee: **HS-01** (el testigo), **HS-04** (en fragmentos: la muchacha que recita y el SS que la toca; ni nombres ni Silesia), **HS-15** (la piedra del Umbral), **HS-17** (el despertar: que el costo baje con el uso).
 
 ## Recordatorios
-- **Susana** (última en cap-15, por la comida que manda con Facundo): la llamada del beat 11.
+- **Susana** (última en cap-12, el teléfono del domingo 24; cap-15 no la nombra; deriva de cap-15 v3, A-8): la llamada del beat 11.
 - **Raúl**: en la ronda, sobrio, con el cronómetro (sin resumen: el cronómetro en la mano de Lucía es el mismo).
 - **Pedro** (fuera de escena desde cap-13 en los capítulos de Lucía): su mano en la barranca, dentro del testigo.
 - **Caroline y Dekker** (cap-13, en la foto): en persona, con un rasgo cada uno (el agua sin gas y la cifra, sin tocar nada; el cuaderno de tapa dura y la pregunta). Los guantes de Caroline quedan para cap-20, en POV de Pedro.
 - **La carta de Tomás** (cap-15): abre el capítulo.
 - **El registro de cap-08** (deriva de cap-08 v5, A-3, A-5): Lucía ya escribió que miró «desde unos ojos más altos que los suyos» y cerró con «Me estaban leyendo.»; y ya pensó, sin anotarlas, las dos hipótesis del tiempo («una parte chica de lo que había pasado» o que adentro y afuera no se miden «con la misma regla»). R13 no le llega como idea nueva: le llega como la conclusión que en cap-08 no sacó, por la ronda (ve su laboratorio y la mano de Pedro desde otros ojos). R10 le da la primera mitad de la cuenta; si escribe una hipótesis, es la primera vez que la anota, y lo hace en la planilla.
 - **La ausencia de Pedro en la cabaña** (cap-09; deriva de cap-09 v3, A-3): Lucía oyó a Pedro decir que vio «Lo que él tenía delante» y que Javier prendía los fósforos con la mano hecha cueva, el gesto de su hoja 31. R13 le llega como la conclusión de lo que ya tenía (cap-08 y cap-09), no como idea nueva.
-- **El video de Julián** (cap-15; deriva de cap-15 v6, A-6): en el video dijo «Les pedí permiso a los Hermanos y me lo dieron.». Lo que Nadia cuenta en el beat 9 (tocó la piedra solo, de noche, en mayo) desmiente eso sin que nadie cite el video: el permiso se lo dio Ismael después, para el canal.
+- **El video de Julián** (cap-15; deriva de cap-15 v3, A-7): en el video dijo «Pedí permiso a los Hermanos, toqué la piedra y me fui». Lo que Nadia cuenta en el beat 9 (tocó la piedra solo, de noche, en mayo, sin pedir nada) desmiente el permiso sin que nadie cite el video: el permiso se lo dio Ismael después, para el canal.
 
 ## Exposición
 - **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): once minutos, en el patio (de 13 a 11 en el mismo lugar: el uso). La tabla entera entra como documento (la planilla), no en la prosa; las dos horas y media, dichas una vez. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.
