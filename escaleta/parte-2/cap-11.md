@@ -11,12 +11,13 @@ Pedro Freire; 2026. Percepción en clave de mando y de riesgo, sin cifras; humor
 ## Ubicación y fecha
 - **Escena 1.** Residencia Los Tilos, la sala común; domingo 17 de mayo, mediodía. La mesa con el cuaderno de Rosa, la planilla de Lucía y, entre los dos, la astilla en el pañuelo. La silla de Javier vuelta hacia la ventana, del lado del mar.
 - **Escena 2.** La casa del Puerto (en resumen) y la cocina del departamento de Pedro frente al puerto; lunes 18.
-- **Escena 3.** La vereda del edificio; miércoles 20, de noche. Paleta: el viento del sur, las luces del puerto, el submarino amarrado, la única ventana prendida del tercer piso. **Qué hace el lugar:** de casa que se vuelve vidriera.
+- **Escena 3.** La cocina y el balcón del departamento; martes 19, a la mañana (ALTA-4 de `informes/estructura-parte-2.md`, reescritura).
+- **Escena 4.** La vereda del edificio; miércoles 20, de noche. Paleta: el viento del sur, las luces del puerto, el submarino amarrado, la única ventana prendida del tercer piso. **Qué hace el lugar:** de casa que se vuelve vidriera.
 
 ## Extensión objetivo
 **Extensión objetivo**: 2.800 palabras
 
-Escena 1: 1.100. Escena 2: 1.000. Escena 3: 700.
+Escena 1: 1.000. Escena 2: 800. Escena 3: 300. Escena 4: 700.
 
 ## Escenas
 
@@ -34,7 +35,14 @@ Escena 1: 1.100. Escena 2: 1.000. Escena 3: 700.
 - **Decisión:** «No.» al recibo, otra vez. Costo: la hija que se va, pero esta vez con "pa". Pregunta moral: sigue callando lo de su padre ante su hija.
 - **Pausa:** ninguna.
 
-### Escena 3 — La vereda (miércoles 20)
+### Escena 3 — La muñeca (martes 19)
+- **Objetivo de Pedro:** que a ella no la vuelvan a tocar.
+- **Conflicto:** la única palanca que tiene es su mentor, y pedirle algo rompe su propia regla (a la Armada no le cuenta nada desde abril: Bahía Blanca, el Tito); pedir es decirle que hay algo y de qué lado está él.
+- **Resultado:** sí, pero. Consigue la cita; pero la pide él, sabiendo lo que dice al pedirla.
+- **Decisión:** llamar. Costo: la regla de no decir nada; lo que la vereda cobra al día siguiente. Pregunta moral: rompe un silencio que lo protegía para proteger a otra, y lo rompe ante el que manda callar.
+- **Pausa:** ninguna. Un acto y una línea; el narrador no explica por qué.
+
+### Escena 4 — La vereda (miércoles 20)
 - **Objetivo de Pedro:** que su mentor deje tranquila a Lucía.
 - **Conflicto:** pedirle algo a Olaciregui es decirle que hay algo; Pedro da demasiados datos.
 - **Resultado:** no, y además. Olaciregui no promete nada; y además nombra a Lucía mirando la ventana.
@@ -50,15 +58,16 @@ Escena 1: 1.100. Escena 2: 1.000. Escena 3: 700.
 6. **El ropero.** Lunes temprano, un párrafo de resumen: el cartel del desarrollador con el render y «DEMOLICIÓN» en la fachada, la llave que todavía tiene hasta la escritura (fines de junio; P-158), la escalera con la mano en el caño. En escena, solo esto: él abre la puerta del ropero de los abuelos y está vacío (P-140 pago); le dice dónde estaba la caja; no le dice lo que costó ni dónde se cayó.
 7. **Malena.** En la cocina, con la regla al costado de cada fotocopia. Lucía la reconoce por la voz: «Usted me llamó en abril. Le corté.» Malena: «Y la semana pasada. Tampoco me atendió.» (P-147); Pedro no sabía y no dice nada. Con Lucía, Malena pregunta de a una y espera, y corrige con el dato exacto («Cuatro por ciento.», contra la regla; respiro); lee en voz alta, entre comillas, lo que dice el papel. Los memos, a la mitad: un informante, un agregado que copia a Washington, «a high personage» en una casa sobre el lago, y ninguna orden que baje; la leyenda no se discute. Lucía la mira con respeto profesional desde ahí.
 8. **«¿Ahora sí?»** Con su padre, por el recibo, las cerradas le salen una detrás de otra: «¿Ahora sí?» «No.» «¿Lo tenés?» «Sí.» «¿Acá?» (P-144). «¿Quién te pasó lo de Zubiría?» «Una fuente.» (P-084, progreso). Antes de irse, a él, bajo: «Chau, pa.» Lucía, con la pava: «Mide bien su hija.»
-9. **La vereda.** Una frase: el martes Pedro lo llamó y le pidió verlo, nada más por teléfono. Miércoles a la noche, en la vereda: Olaciregui, el sobretodo, las manos vacías, la mano que da con las dos, la izquierda encima. Cordial de verdad: pregunta por Javier y escucha la respuesta; el centenario de la Base (RV-10). Pedro pide: que dejen tranquila "a una investigadora del Centro", con demasiados datos (el juez, la faja, el concurso), sin decir dónde está; y «mi viejo cumplió». Olaciregui va a "averiguar". Al pasar, lo único personal que dice: que a fin de mes se va al sur, «a un té que debo», sin nombre ni lugar (BAJA-2).
-10. **«Cumplió.»** Al irse, con los ojos en la ventana iluminada del tercer piso: «Saludala a Lucía, que no se olvide de comer.» Pedro no le había dicho dónde estaba. Y: «Tu viejo fue un buen marinero, Pedro. Cumplió.» El taxi dobla en la esquina.
-11. **La ventana.** Pedro mira desde la vereda la única ventana prendida: Lucía inclinada sobre la mesa, entera. La llama; ella atiende al primer tono y levanta la cabeza. «Apague la luz.»
-12. **Lo único que se ve.** Cierre en imagen: la ventana se apaga, y en la cuadra lo único que queda a la luz es él, parado en la vereda bajo el farol, con el teléfono todavía en la oreja. Sin glosa.
+9. **La muñeca y la llamada** (escena 3; ALTA-4 de `informes/estructura-parte-2.md`, reescritura; unas 300 palabras que reemplazan «El martes Pedro lo llamó y le pidió verlo. Por teléfono no le dijo nada más.»). Martes a la mañana, en la cocina: Lucía al teléfono con la defensora, escribiendo en el dorso de la resolución de la CNEA (la suspensión, el concurso en suspenso, el número de la causa). Se estira por la pava y la manga se le sube: en la muñeca, los dedos de Ibarra, cuatro marcas que ya amarillean (cap-10: la mano quieta y agarrada veinticuatro minutos). Ella se baja la manga sin mirarlo y sigue anotando; ninguno lo nombra. Pedro sale al balcón con el teléfono, busca un número que no marca desde abril y lo marca. Dos réplicas suyas, nada más: «Necesito verlo.» y, cuando Olaciregui pregunta para qué, «Por teléfono, no.» (eco, sin subrayar, de lo que él le dijo a Lucía en cap-03). Olaciregui dice que el miércoles a la noche. Pedro vuelve a entrar; ella no pregunta con quién habló. Sin pensamiento del narrador: el lector une la muñeca y la llamada.
+10. **La vereda.** Miércoles a la noche, en la vereda: Olaciregui, el sobretodo, las manos vacías, la mano que da con las dos, la izquierda encima. Cordial de verdad: pregunta por Javier y escucha la respuesta; el centenario de la Base (RV-10). Pedro pide: que dejen tranquila "a una investigadora del Centro", con demasiados datos (el juez, la faja, el concurso), sin decir dónde está; y «mi viejo cumplió». Olaciregui va a "averiguar". Al pasar, lo único personal que dice: que a fin de mes se va al sur, «a un té que debo», sin nombre ni lugar (BAJA-2).
+11. **«Cumplió.»** Al irse, con los ojos en la ventana iluminada del tercer piso: «Saludala a Lucía, que no se olvide de comer.» Pedro no le había dicho dónde estaba. Y: «Tu viejo fue un buen marinero, Pedro. Cumplió.» El taxi dobla en la esquina.
+12. **La ventana.** Pedro mira desde la vereda la única ventana prendida: Lucía inclinada sobre la mesa, entera. La llama; ella atiende al primer tono y levanta la cabeza. «Apague la luz.» **Lo único que se ve.** Cierre en imagen: la ventana se apaga, y en la cuadra lo único que queda a la luz es él, parado en la vereda bajo el farol, con el teléfono todavía en la oreja. Sin glosa.
 
 ## Emoción
 - **Escena 1:** asombro y ternura (Javier saluda a Lucía); inquietud por la isla. **Subtexto:** Pedro usa a su padre; Rosa lo sabe y lo deja.
 - **Escena 2:** la pérdida de la casa, en una imagen (el ropero vacío). Malena y Lucía: dos mujeres que desconfían de lo mismo por razones distintas.
-- **Escena 3:** la amenaza dentro del cariño, más cerca. Lo cargan cap-04 (el té) y cap-02 ("Cumplió", la palabra que Pedro le dijo a Malena del abuelo). El cierre da vuelta el blanco: ahora el que se ve es él.
+- **Escena 3 (el martes):** la decisión de Pedro de la Parte, vista por fuera: la manga que se sube y se baja, el número que no marcaba. **Subtexto:** ella no le muestra la muñeca y él no le dice a quién llama.
+- **Escena 4:** la amenaza dentro del cariño, más cerca. Lo cargan cap-04 (el té) y cap-02 ("Cumplió", la palabra que Pedro le dijo a Malena del abuelo). El cierre da vuelta el blanco: ahora el que se ve es él.
 
 ## Respiro
 Javier saluda a Lucía con la mano en la gorra que no tiene; Malena y su regla («Cuatro por ciento.»), que Lucía mira con respeto profesional.

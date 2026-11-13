@@ -371,12 +371,12 @@ Primera Ley: ninguna regla resuelve un conflicto antes de mostrarse. Cada regla 
 | R15 atención sin contacto cerca del núcleo | cap-06 (Tomás, sin entender) | cap-16, cap-19 (sospecha), cap-21, cap-22 (medido: doce minutos), cap-30 (Pedro y los prismáticos) | cap-32 (los que cargan sin mirar), cap-33 |
 | R16 vigilia | cap-00 (los alemanes no miran) y cap-02 ("Nicht ansehen", sin sentido) | cap-19 (el costo baja con el uso), cap-22, cap-26, cap-29 (no es el lugar, es el uso) | cap-33, cap-37 |
 | R17 la mano encima sigue pagando | cap-00 ("Suelte, marinero") | cap-17 (el soltar de la liturgia), cap-22 (Julián con la piedra en el puño; Brandt; Tomás le separa la mano) | cap-34, cap-37 (Nadia frena a la policía) |
-| R18 tamaño de la pieza; alcance del núcleo | cap-13 (la astilla para un auto: cara) | cap-22 (la gota; seis pasos), cap-29 (la taza) | caps. 33-34 |
+| R18 tamaño de la pieza; alcance del núcleo | cap-13 (la astilla para un auto: cara; la cuenta en la guardia, con la masa de cap-12; §18.2) | cap-22 (la gota; seis pasos), cap-29 (la taza) | caps. 33-34 |
 | R19 solo personas; solo lo percibido | cap-09 (la pinza; opcional) | cap-31 (Dekker y las notas de Richter: nunca empujó, nunca respondió a un aparato; PF-05) | caps. 32-34 (las eslingas no lo sostienen; "Todavía no.") |
 | R20 acceso: astilla, piedra y núcleo | cap-08, cap-09, cap-13 | cap-19, cap-22 (el índice) | cap-37 |
 | R21 eco y firma | cap-22 (la caída con la duda de la tormenta) | cap-34 (las 02:14), cap-36 (la hora de Rosa) | cap-37 (la nota de Gastón) |
 
-**La planilla del péndulo** (prueba patrón, `sistema.md` §6): Bariloche 25 min 40 s (cap-09); Mar del Plata 17 min 20 s, esperado ~19 (cap-12); la caleta 19 min 10 s, esperado ~21 (cap-13); Capilla ~13 en el hostal (cap-17) y ~11 en el patio (cap-19); Bariloche a mediados de julio ~16 (cap-29). El blindaje del cesio, once minutos (cap-12). Con esos puntos Lucía separa el lugar (cap-19) de la vigilia (cap-29). La columna de cuánto aguanta una mano entra en la tabla en cap-19 y en cap-29 Lucía la pasa en limpio (P-090): es la siembra del relevo.
+**La planilla del péndulo** (prueba patrón, `sistema.md` §6): Bariloche 25 min 40 s (cap-09); Mar del Plata 17 min 20 s, esperado ~19 (cap-12), y en la misma cocina **la masa**: Pedro, ocho kilos medio minuto, unos 17 («×8 masa: ×2»; §18.2); la caleta 19 min 10 s, esperado ~21 (cap-13); Capilla ~13 en el hostal (cap-17) y ~11 en el patio (cap-19); Bariloche a mediados de julio ~16 (cap-29). El blindaje del cesio, once minutos (cap-12). Con esos puntos Lucía separa el lugar (cap-19) de la vigilia (cap-29). La columna de cuánto aguanta una mano entra en la tabla en cap-19 y en cap-29 Lucía la pasa en limpio (P-090): es la siembra del relevo.
 
 **Siembras del clímax** (las de `revelaciones.md` §6, con ID desde la crítica de fichas): el agua del lago en el cuerpo (los diez segundos y los pies violetas de enero, cap-03, y Gastón, cap-15; «En enero, a doce, no aguanté diez segundos», cap-29; la cuenta clínica de Nadia, cap-31: P-089); la cuenta del reparto en voz alta (cap-19 y cap-29); Nadia tomando el pulso (cap-17) y con suero en la mochila desde Capilla (cap-19); el único teléfono de la costa (P-092).
 
@@ -706,3 +706,19 @@ Dos escenas del libro van escritas a otra temperatura, más rápido y más corto
 **17.6 Cierres.** Dos en réplica como mucho: cap-13 («Mi padre, a los dieciocho, me miraba.») y, si el texto lo deja así, cap-14. Los demás: cap-08, acto (el nudo); cap-09, documento («leída»); cap-10, acto (el bolso); cap-11, imagen (la ventana que se apaga y Pedro a la luz); cap-12, acto (la palma en el broche); cap-15, pregunta escrita. Aperturas: documento, acción, diálogo, imagen quieta, diálogo, documento, imagen quieta, diálogo.
 
 **17.7 Extensiones.** cap-08 2.800; cap-09 3.000; cap-10 3.200; cap-11 2.800; cap-12 3.000; cap-13 3.800; cap-14 2.600; cap-15 3.000. Total, unas 24.200.
+
+---
+
+## 18. Desde la estructura de la reescritura de la Parte Dos (2026-11-13)
+
+`informes/estructura-parte-2.md` (texto de la reescritura, cap-08 a cap-15; 4 ALTA, 2 MEDIA, 8 BAJA). Respuesta punto por punto en `informes/respuesta-estructura-parte-2.md`; decisiones en `decisiones.md`, sección del mismo título. La prosa de la Parte va a la beta (`informes/plan-revision.md`, `## Desde la estructura de la reescritura de la parte-2`); lo que toca a las Partes que vienen ya está en las fichas. Manda sobre §17 donde choquen.
+
+**18.1 Un personaje que sabe algo y actúa contra ello: la página dice qué pensó.** Regla de fichas (lección de oficio 6 del informe). Aplicada: Lucía manda las fotos de la carta al teléfono que ella sabe leído (cap-15, beat 10: su razón, en su cabeza); Pedro llama a su mentor contra su propia regla (cap-11, beat 9: lo que ve, la muñeca, y el acto). Para las Partes que vienen, cada ficha que pida una decisión así nombra la razón y la vía (pensamiento de una o dos frases del POV, o un acto que la muestre).
+
+**18.2 La masa, en una mesa antes del borde.** La regla de bolsillo de la masa (`sistema.md` §3) se muestra en cap-12: Pedro sostiene medio minuto ocho kilos (ocho paquetes de yerba) y paga lo que el kilo un minuto de Lucía, unos 17 minutos; Lucía anota «×8 masa: ×2. ¿∛?». En la guardia de cap-13 hace la cuenta del auto (unos 1.200 kg estimados, ∛ ≈ 10,6, el patrón de la caleta) y las horas de Pedro le dan el minuto y medio que él no contó. La barranca deja de ser victoria barata. Cap-17, cap-19 y cap-29 la encuentran sabida; la columna «cuánto aguantó la mano» de cap-19 suma el renglón de cap-12.
+
+**18.3 Una pérdida que llega por teléfono tiene un acto después** (lección de oficio 7). El domingo 24 existe: de Necochea a Bahía Blanca; Pedro le ofrece la terminal y el micro a Bariloche; Lucía no lo toma, llama a su madre desde el mostrador del hotel por el cerrajero y no le contesta lo de los cuadernos; el martes, la llave del garaje en el puño (cap-13, beat 1, en resumen desde la estación de Viedma). R-04 tiene su beat de la Parte por omisión de Lucía.
+
+**18.4 El silencio de Lucía con el teléfono de Pedro** (R-01). Desde el 24 de mayo une el robo con su llamada desde ese teléfono; en cap-13 no lo usa (el mostrador de Bahía Blanca); en cap-15 le manda las fotos de la carta a sabiendas, con su razón. No lo dice nunca: en cap-23 las dos fotos quedan en la conversación, arriba del aviso de Pedro, sobre la mesa entre los dos, y él carga solo lo de su teléfono.
+
+**18.5 Extensiones.** cap-11 sube de hecho, no de ficha (2.800; escena nueva del martes, unas 300 palabras); cap-13 pasa a 3.950 (el domingo, 150 palabras). Total de la Parte, unas 24.350.
