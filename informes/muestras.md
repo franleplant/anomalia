@@ -432,3 +432,240 @@ Fue hasta la puerta de atrás, que era de vidrio y daba al jardín. Afuera estab
 
 Tenía la mano en el bolsillo del pantalón, sobre el cronómetro de su padre. Detrás de ella, Kreimer volvió a subir la radio.
 
+## Parte 2
+
+**Cómo avanzó la historia.** Lucía pasa en limpio lo que vio en las dos horas cuarenta y siete (un péndulo detenido, una muchacha rapada que dice nombres y números, unas manos de muchacho que sostienen una caja contra una ola, un fósforo en una mano hecha cueva, «Me estaban leyendo»); la gerencia le pide que no vuelva al Centro, en Córdoba circula el video de un hombre de túnica que toca «la piedra de Huemul», y cuando un gendarme le cuenta a Pedro que el del sedán fotografió la planilla de la barrera, se esconden en una cabaña de Los Coihues con un protocolo de péndulo (cap-08). En la cabaña miden el costo: un kilo frenado un minuto le cuesta a Lucía veinticinco minutos cuarenta; Pedro pide ver a su padre de muchacho, ve el fósforo del muelle y pierde una hora diez; al volver de Melipal encuentran la planilla alineada sobre la mesa y oliendo a cuero (cap-09). Llega el allanamiento federal por la denuncia de la CNEA: secuestran 303 cajas (de la H-40 se pasa a la H-42), la suspenden y el concurso queda en suspenso; bajo el forro del cronómetro aparece un papel de su padre de 1997 («en Constituyentes, la mitad»), Gastón le dibuja en servilletas que Mar del Plata está más adentro de la Anomalía, y en el estacionamiento de un supermercado el hombre de los guantes le agarra la muñeca piel contra piel: los dos pierden veinticuatro minutos, ven a la misma muchacha y él huye preguntando «¿Quién es la femenina?»; Lucía y Pedro salen para Mar del Plata (cap-10). En Los Tilos, el cuaderno de Rosa y Javier frente a la astilla dan una isla con dunas y niebla, gente con cadenas y una frase en alemán, «Si buscas un hombre, no buscas una caja»; Malena trae once avisos de un informante sobre un «alto personaje» en una casa de un lago del sur que Washington nunca contestó, y Pedro le pide a Olaciregui que dejen tranquila a Lucía, a lo que el otro contesta que a fin de mes va al sur «a un té que debo» (cap-11). En Mar del Plata la ausencia es más corta de lo que da la cuenta del campo («¿el mar?»), la astilla congela la lectura de un contador y deja un péndulo clavado en lo alto del arco, Lucía esconde el video para que no le saquen la piedra, el museo de Necochea resulta un cajón de corralón que Malena desarma en cámara, y esa noche le roban a la madre los cuadernos del padre, después de una llamada desde el teléfono de Pedro (cap-12). Camino de San Antonio, una pick-up de americanos los sigue; en la playa la ausencia vuelve a sobrar respecto de la cuenta, y en la huella de la barranca los encierran: el auto se va de culata sobre el vacío, Lucía lo frena, Pedro toma el pedido para que ella vaya a ver la noche de 1945, el americano se lleva el teléfono con las fotos de la planilla, Pedro pasa más de cinco horas sosteniendo el auto y Lucía vuelve con la escena del chico muerto en la arena, Javier que le saca la piedra con un pañuelo y el oficial que le hace firmar «Usted estaba de guardia» (cap-13). En el Brazo, el visitante de mayo llega con un mes de atraso, acompañado por el hombre de los guantes, y pregunta por un marino Freire y por una física; Tomás tapa su carta con el azucarero, al día siguiente ve buzos sondeando al pie de la ladera, agrega «Venga sola» y la manda con el chofer del internacional (cap-14). Lucía se refugia con Gastón y Facundo; Kreimer la cita en el mirador, le ofrece una cabaña sin registro y le aconseja retractarse; Gastón descubre que el recuadro de la figura filtrada salió del PDF que Lucía le mandó solo a Osvaldo, y ella confiesa que lo sabe desde el 30; llega la carta de Tomás, que ella toma por una trampa, y el video nuevo de la Comunidad del Umbral muestra a un chico de Rosario que tocó «la piedra» y volvió sintiendo que lo leían (cap-15).
+
+### El mejor (cap-09)
+
+*Contexto: en la cabaña de Los Coihues, el domingo después de las pruebas con el paquete de yerba, Pedro pide tocar él la astilla.*
+
+El domingo, después de almorzar, Pedro dejó el mate sobre la planilla y pidió probar él. Lucía corrió el mate antes de contestar.
+
+—No.
+
+—Usted ya sabe cuánto cuesta.
+
+—Sé cuánto me cuesta a mí. No hay médico ni nadie a quien llamar, y eso lo decidimos para mí, no para usted. Nadie sabe qué le hacen a un cuerpo de su edad tres horas sentado en una cabaña que se enfría.
+
+—Yo tengo tiempo de sobra.
+
+Lucía se rió. Fue una risa corta, de sorpresa, que le hizo bajar la bombilla. Se le pasó enseguida.
+
+—Eso no es un argumento.
+
+—Es lo único que me sobra.
+
+—Entonces un minuto con el paquete, como yo, y lo mido.
+
+—No quiero parar nada.
+
+—Si se va, yo no lo levanto. No lo muevo de la silla ni con la ayuda de la mujer de las botas.
+
+—No hace falta moverme.
+
+—¿Y qué le va a pedir?
+
+—Ver a mi padre. De muchacho.
+
+Ella esperó el porqué. Pedro desató el pañuelo y lo dejó abierto en el medio de la mesa. Era domingo; en Mar del Plata, a esa hora, habría estado entrando a Los Tilos con el caldo que hacía los sábados.
+
+—¿Y si no vuelve? —preguntó Lucía.
+
+—Anote la hora.
+
+Ella anotó la hora en un renglón nuevo y, en la columna del pedido, lo que él había dicho, con sus palabras. Después se sentó enfrente.
+
+Pedro apoyó la palma sobre la astilla. Estaba tibia. Pensó en su padre a los dieciocho, en un muchacho que él no había conocido, y levantó la mano.
+
+Es de noche todavía y el agua de la dársena está negra, con olor a gasoil. Un motor chico se ahoga y agarra en un bote atracado de costado. Alguien larga un cabo antes de tiempo y una voz de viejo dice *carallo*, sin enojo, mientras lo recoge. Sopla del mar. Unas manos jóvenes se cierran en cueva delante de los ojos; adentro raspa un fósforo, que prende al segundo intento, y la llama les alumbra los nudillos. Alguien tose, corto, con el fósforo todavía prendido.
+
+Volvió con la luz cambiada. La ventana estaba en sombra y la estufa, apagada; la ceniza ya ni humeaba. Quiso pararse y las piernas no le contestaron: se le habían dormido de la cadera para abajo, y tuvo que esperar apoyado en la mesa a que se le pasara. Tenía la cara fría y mojada. Se la secó con la manga antes de levantarla. Caminó el largo de la cabaña, ida y vuelta, sin sentir las tablas bajo los pies, y recién entonces buscó a Lucía.
+
+—Una hora diez —dijo ella.
+
+Tenía la voz ronca. En el antebrazo de Pedro, donde se le había subido la manga, había tres marcas rojas de uñas, una al lado de la otra. La punta del lápiz estaba rota sobre la planilla. En el margen del renglón había una fila de horas escritas una debajo de otra, y al lado de cada una la misma palabra: «igual».
+
+—Me sacudió.
+
+—Y le grité. Toda la hora. Usted no se movió, y yo no vi nada.
+
+—Usted me dijo que eso no servía.
+
+—No sirve.
+
+Pedro se sentó frente a ella y se bajó la manga.
+
+—Era mi padre —dijo—. En el puerto, de noche, antes de salir a pescar con mi abuelo. —Juntó las manos en cueva, vacías, contra un viento que no había—. Prendía los fósforos así. Toda la vida, en el muelle.
+
+—¿Le vio la cara?
+
+—No. Lo que él tenía delante. Y la tos.
+
+—En abril la agarré con la mano —siguió Pedro—. En la cocina de la casa del Puerto, sin guantes, sin pedirle nada. Cuando la solté, el minutero del reloj estaba una raya más adelante. Creí que me había dormido parado.
+
+Ella volvió al principio de la hoja y, con lo que le quedaba de punta al lápiz, escribió arriba de todo, por encima del renglón tachado del plomo:
+
+«19/4. Casa del Puerto, cocina. Mano desnuda, sin pedido. Ausencia: una raya del minutero».
+
+—¿No pone lo del sueño?
+
+—Dormirse parado es una explicación. Acá van las cosas que pasaron.
+
+Pedro fue a prender la estufa. Los fósforos estaban sobre la repisa, y prendió el primero de espaldas a ella.
+
+### Representativo del nivel promedio (cap-11)
+
+*Contexto: en el departamento de Pedro en Mar del Plata, el lunes después de la visita a Los Tilos; Malena llega con las fotocopias que consiguió para su nota sobre Zubiría.*
+
+El lunes temprano fueron a la casa del Puerto. El cartel del desarrollador ya tapaba la ventana de la sala: un edificio de vidrio dibujado en computadora y, abajo, «DEMOLICIÓN» en letras rojas.
+
+—¿Cuándo la tiran? —preguntó Lucía.
+
+—Cuando firme.
+
+La llave seguía siendo de Pedro hasta la escritura, a fines de junio. Lucía había pedido ver dónde había estado la caja. Subieron por la escalera angosta, él adelante, con la mano en el caño.
+
+En el cuarto de los abuelos, Pedro abrió el ropero de cedro. Adentro olía a cedro.
+
+—Arriba —dijo—. Atrás de una valija de cartón. Una lata de galletitas. Mi viejo la bajaba una vez por año y no sé para qué.
+
+—¿Acá se cayó? —preguntó Lucía, con la vista en la puerta que daba a la escalera.
+
+—Bajemos, que acá no hay calefacción.
+
+Cerró el ropero. La puerta del medio nunca había encajado. La levantó un poco desde abajo, como hacía su madre, y encajó.
+
+Malena tenía que llegar a media mañana, y a esa hora Lucía iba a estar caminando por la escollera; lo habían arreglado en el auto. El portero sonó antes.
+
+—Es ella —dijo Pedro—. Si quiere, baje por la escalera mientras sube.
+
+—Tengo el agua en el fuego —dijo Lucía, y no se movió de la mesada.
+
+Malena entró con una carpeta de cartón y la regla de plástico asomada por el borde. Le dio un beso a su padre.
+
+—¿Cómo estaba Bahía Blanca?
+
+—Fría. El Tito ya camina con andador, y la mujer le cocina sin sal.
+
+—Buen día —dijo Malena, que ya estaba mirando a Lucía.
+
+—Usted me llamó en abril —dijo Lucía—. Le corté.
+
+—Y la semana pasada. Tampoco me atendió.
+
+Pedro no sabía lo de la semana pasada. Sacó otra taza del escurridor y la puso en la mesa.
+
+Malena abrió la carpeta. Eran fotocopias de hojas escritas a máquina, con un papel blanco pegado arriba de cada una, donde habría estado el encabezado. Las puso en fila y le apoyó a cada una la regla al costado antes de sacar el teléfono.
+
+—¿Le molesta que grabe? —le preguntó a Lucía.
+
+—Sí.
+
+Malena guardó el teléfono en el bolsillo. Esperó a que Lucía se sentara.
+
+—La figura del portal, la del círculo rojo, ¿es suya?
+
+—La figura sí. El círculo, no.
+
+—¿Sabe quién la pasó?
+
+—Sí. Y no se lo voy a decir.
+
+—¿Para qué la regla? —dijo Lucía cuando Malena le acercó la primera hoja—. Es una fotocopia.
+
+—La fotocopiadora del archivo achica. —Malena corrió la regla contra el margen de la primera hoja—. Cuatro por ciento.
+
+Lucía se inclinó sobre la regla y acercó la silla. Malena leyó en voz alta:
+
+> Informant states that a high personage is residing in a house on the shore of a lake, in the south. Informant has seen the house from the water.
+
+—Son avisos de un informante —dijo—. Los recibía un agregado de la embajada y los copiaba a Washington, al FBI.
+
+—¿De qué año? —preguntó Lucía.
+
+—Está tapado. Es de un archivo.
+
+—¿Quién es el alto personaje?
+
+—El papel no lo dice. —Malena pasó a la última hoja.
+
+> Informant repeats his previous statement. No action is indicated at this time.
+
+—Once avisos —dijo—. Busqué la respuesta de Washington. No hay ninguna.
+
+—¿Y nadie fue a ver la casa? —preguntó Lucía.
+
+—Eso es lo que busco.
+
+Pedro leyó las hojas como leía los partes, por lo que faltaba. Malena alineó las fotocopias contra la regla y le preguntó a Lucía:
+
+—¿La puedo llamar otra vez?
+
+—Llame. Atiendo cuando puedo.
+
+—¿Ahora sí? —le dijo a su padre.
+
+—No.
+
+—¿Lo tenés?
+
+—Sí.
+
+—¿Acá?
+
+Pedro levantó las tazas y las llevó a la pileta. Habló de espaldas:
+
+—¿Quién te pasó lo de Zubiría?
+
+—Una fuente.
+
+Malena cerró la carpeta con la regla adentro. En la puerta le habló bajo, solo a él:
+
+—Chau, pa.
+
+La puerta se cerró. Lucía puso la pava en el fuego.
+
+—Mide bien su hija.
+
+### El más flojo (cap-15)
+
+*Contexto: Lucía, escondida en la casa de Gastón y Facundo, recibe un correo de Kreimer desde una cuenta anónima y lo encuentra en el mirador del Moreno; es la primera vez que se ven desde el allanamiento.*
+
+El jueves a la mañana le entró un correo desde una cuenta hecha de números.
+
+> hoy a las cuatro en el mirador de arriba del moreno. el de los domingos de tu viejo. O.
+
+Facundo la llevó en la camioneta de reparto y la dejó en la curva de abajo. —Una hora —dijo—. Después se pasa.
+
+Lucía subió por la banquina con la capucha puesta. La explanada estaba vacía y el *deck* de madera brillaba de agua. Había un solo auto, con el motor en marcha y los vidrios empañados por dentro. Kreimer se estiró y le abrió la puerta del acompañante.
+
+Tenía puesto un traje gris. Al cuello de la camisa le sobraba un dedo, y a los hombros del saco, más. Desde el allanamiento no se habían visto.
+
+—Tu viejo nos traía acá los domingos —dijo Kreimer—, porque era el único de nosotros que tenía auto, uno que en invierno había que empujar hasta la bajada, y nos hacía mirar el Moreno media hora aunque fuera el mismo lago del domingo anterior, y lo curioso es que él siempre encontraba algo que había cambiado, y lo anotaba.
+
+—¿Para qué me escribiste desde una cuenta que no es tuya?
+
+—Porque la mía la lee más gente de la que yo quisiera, y vos tendrías que pensar quién lee la tuya. —Bajó la calefacción un punto—. Tengo una cabaña que nunca puse a mi nombre, por una desidia que con los años resultó previsora. Está vacía hasta noviembre, tiene leña cortada y una garrafa llena, y no va nadie, porque nadie sabe que es mía.
+
+—A ver. ¿Quién me busca?
+
+Kreimer esperó a que el limpiaparabrisas pasara una vez. —Lo que importa este invierno es que no figura en ningún registro —dijo—. Y te busca todo el mundo, querida: el juzgado, que quiere un domicilio, la gerencia, que quiere un nombre para el informe, y los de la Marina, que este año andan más que otros inviernos.
+
+Lucía pasó la manga por el vidrio de su lado. Abajo, el Moreno tenía cresta blanca hasta la península.
+
+—Lo que te aconsejo es que hagas como la otra vez —siguió Kreimer—. Decís lo que hay que decir, que la muestra estaba contaminada y que la faja la cortaste por exceso de celo, firmás donde te pongan el dedo, y en marzo sos la que mejor mide de este lado de la cordillera y nadie se acuerda de por qué estuviste un invierno sin entrar.
+
+—Medí el blanco antes y después. La muestra estaba limpia.
+
+—Hay una carta de Erik Lagerström, inspector de minas en Falun, escrita en el invierno de 1688, al año siguiente del derrumbe grande, en la que le explica a su hijo que una galería siempre avisa, con un crujido o con el agua que cambia de color, y que de una galería que avisó se sale caminando o se sale después en angarillas. Lo que te pido es que salgas caminando.
+
+—Tengo dónde.
+
+Kreimer se sacó los anteojos y los limpió con la punta de la corbata, primero un vidrio y después el otro. Se los puso.
+
+—Entonces no te demoro más —dijo—, que con esta lluvia la banquina se pone fea para subir y bajar a pie.
+
+Antes de que ella abriera la puerta, sacó del bolsillo del saco una llave atada con una cinta verde de regalo, con el moño mal hecho. —Por las plantas. Las del jardín se arreglan solas, pero las de adentro no, y vos sabés cuánto toma cada una, que me lo dejaste anotado en litros el verano de Trieste. —Se la dio—. Y por si me pasa algo.
+
+Era la de la puerta de atrás, la de vidrio. Lucía la guardó en el bolsillo de la campera y bajó caminando hasta la curva. Facundo tenía la radio puesta y la calefacción al máximo. Puso primera antes de que ella cerrara la puerta.
