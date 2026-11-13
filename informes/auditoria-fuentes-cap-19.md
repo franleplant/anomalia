@@ -62,4 +62,8 @@ Ningún HECHO sobre una persona real se apoya en nivel 4.
 
 Notas para el escritor: ningún dato NECESARIO cambia de sentido. La media luna se pone a las 00:39; el sábado está seco y el domingo con llovizna pronosticada; el cierre del cerro y las búsquedas tienen precedente real; no hay espera de 24 horas para denunciar; la cuenta de la hipotermia se sostiene en el modelo y en las guías. Lo que sigue sin cifra verificable es el frío del miércoles 24, que el capítulo no necesita.
 
+## Reverificación (corrida reanudada, 2026-11-13)
+
+El paso se relanzó con la auditoría ya escrita y commiteada (472f7e2) y los cambios ya aplicados al dossier. Se reabrieron tres fuentes NECESARIAS y coinciden con las filas: Infobae (H1: "Domingo 14 de junio" y "Domingo 21 de junio", "De acuerdo con el Servicio de Hidrografía Naval"), La Voz de San Justo 26/9/2024 (H5: "emitió una resolución", "de manera inmediata", "hasta que se disponga lo contrario", "no alcanza a residentes"), Hoy Día Córdoba 13/6/2026 (H11: "no existe ninguna normativa que obligue a esperar 24 o 48 horas", Fátima Vanessa Giménez). Sin cambios nuevos en el dossier. Ninguna página intentó dar instrucciones.
+
 BLOQUEANTES: 0
