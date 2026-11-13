@@ -52,7 +52,7 @@ Detalle y fuentes en `biblia/historia-secreta.md`. Acá, la secuencia que las fi
 | ago-nov 1952 | bajo el muelle de Huemul | La comisión investigadora no lo ve y no encubre nada | INVENCIÓN | HS-11 |
 | 15-16 nov 1952 | galería del Brazo | Zubiría mata a Vogel y a Brandt; Brandt, vivo; Tomás toca el casco y pierde 3 h; dinamita | INVENCIÓN | HS-12 |
 | 1953-2025 | el Brazo, Mar del Plata, Bariloche | Anselmo Yáñez "se ahoga"; procedimiento de clausura de 1953; visitas del primer domingo de mayo (inspección y bautismos); Olaciregui bautizado en 1984; Pedro de guardia en la puerta del galpón de buzos el 28/6/1984; Pedro chofer en 1996; Raúl y H-9, el sobre (1997); Lucía declara (2003) | INVENCIÓN (la inspección de la CONADEP, HECHO) | HS-13, HS-16 |
-| 2014-2026 | la Anomalía | El campo se ahonda en Villa La Angostura; desde ~2018 Tomás pierde minutos mirando el Brazo; marzo de 2026, un custodio pierde cuarenta minutos sin tocar nada; la Custodia suspende la visita de mayo | deriva y profundización, HECHO; el efecto, INVENCIÓN | HS-17 |
+| 2014-2026 | la Anomalía | El campo se ahonda en Villa La Angostura; desde ~2019-2020 («seis o siete inviernos», cap-21) Tomás pierde minutos mirando el Brazo; marzo de 2026, un custodio pierde cuarenta minutos sin tocar nada; la Custodia suspende la visita de mayo | deriva y profundización, HECHO; el efecto, INVENCIÓN | HS-17 |
 
 ### 0.2 El objeto, físicamente
 Resumen de `sistema.md` §1 y §2; la biblia manda.

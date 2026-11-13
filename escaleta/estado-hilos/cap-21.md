@@ -1,0 +1,211 @@
+# Estado de los hilos después de cap-21
+
+Foto del estado del libro **después de cap-21** («La boca de agua»), sobre el texto cerrado en `capitulos/cap-21.md` (**v6**, idéntica a `borradores/parte-3/cap-21-v6.md`; `cap-21-v5-continuidad.md`: BLOQUEANTES 0, AJUSTA 11; cerrado con pendientes: CORREGIR 12 de `cap-21-v6-mecanico.md`, anotado en `informes/pendientes.md`). Cierre del 2026-11-13. Sexto capítulo de la Parte Tres. Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-3.md` todavía no existe: el epígrafe de 2016 (el retiro, la primera mañana en el agua de la escollera) no se cuenta como leído. Cap-21 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
+
+## Hilos
+
+| hilo | dónde está | capítulos sin moverse |
+|---|---|---|
+| H-01 El objeto y sus reglas | **Fuerte, sin nombrarlo.** R15 en otro y en Tomás: el contratado «de pie, quieto, con la pala arriba, a medio golpe», caído después; Tomás en la ventana, «el té estaba frío», «el reloj marcaba once minutos menos», de día, a unos dos kilómetros. 1952 dicho por primera vez: «Yo ya lo toqué una vez. No lo toco más.», «Tres horas.» (paga P-137). Lucía en Capilla, en pasado: «toqué una piedra», «En Córdoba, menos de lo que esperaba.» El péndulo, «en hora porque nadie lo tocaba» (guarda P-182). La noche y el bote: ningún uso. Nada se resuelve con el objeto | 0 |
+| H-02 La bitácora | Sin mover | 3 |
+| H-03 El topo | Sin mover | 4 |
+| H-04 La galería y Tomás | **Fuerte**: la boca de agua en página (la visera de roca negra, la franja de piedras sueltas del lago bajo, el agua que golpea adentro, hueco; la costa que cae a pique); Tomás cuenta 1952 en réplicas sueltas; el recostado; los dos entran (Tomás de espaldas) | 0 |
+| H-05 La Custodia y la extracción | **Fuerte**: la obra de la ladera (generador, compresor, «estudio geotécnico», hombres de casco); trabaja de noche con reflector; el reflector se clava sobre el muelle y la lancha de Tomás (lunes) y busca por la costa (martes); los binoculares; el compresor no para el martes | 0 |
+| H-06 Wade Meridian | Sin mover | 1 |
+| H-07 El Umbral | Tenue y fuera de página: lo que Lucía lee en El Cruce y la deja quieta (la página no lo nombra; la ficha: el mensaje de Nadia, después del entierro) | 0 (tenue) |
+| H-08 La cortina de Hitler | Sin mover | 1 |
+| H-09 Raúl y 2003 | Tenue: el cronómetro en la bolsa de nailon; la planilla | 0 (tenue) |
+| H-10 Pedro y la Armada | Tenue: «un caballero de la Armada. Retirado, dijo.»; Tomás calla lo de 1996 | 0 (tenue) |
+| H-11 La Anomalía | Tenue: once minutos a dos kilómetros, de día; la cuenta de Lucía en la planilla («¿Eran de reloj o de radio?»), con una cifra en un círculo que la página no lee | 0 (tenue) |
+| H-12 Hanna y los nombres | Sin mover | 2 |
+| H-13 La ley | Sin mover | 1 |
+| H-14 La mujer de la bahía | Sin mover | 2 |
+| H-15 La guardia | Tenue y en clave de Tomás: cierra la cortina, deja de vigilar lo único que vigilaba; ahoga la estufa; deja la casa sola | 0 (tenue) |
+| H-16 Los epígrafes | `epigrafes/parte-3.md` no está escrito | 6 (**alerta**) |
+
+## Facciones
+
+| facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
+|---|---|---|---|
+| La Custodia | La reapertura por tierra: la obra instalada «desde hacía unos días» (A-7), el compresor desde el lunes 29 al clarear, un contratado que se congela y cae (R15); de noche, el reflector sobre la lancha de Tomás y unos binoculares al pie de la ladera; el martes, el reflector busca por la costa a la ida | Coincide con `facciones.md` (29-30/6: reapertura; los contratados pierden minutos y uno se lastima). Siguiente: la cascada, la entrada por tierra al alba del 1/7 e Ibarra incendia la casa de Tomás para quemar la lancha (cap-22). La página no dice cómo sabían qué noche mirar (`facciones.md`: el teléfono de Pedro) | 0 |
+| Wade Meridian | Nada en página | El estudio batimétrico; Hollis se instala en Villa La Angostura (1-3/7, cap-23) | 1 |
+| Comunidad del Umbral | Fuera de página (el mensaje que Lucía lee, sin nombre) | Julián encontrado el 24; Funes con la piedra; la caravana (2/7, cap-23) | 2 |
+| CNEA (Gerencia) | Nada en página («Del Centro Atómico», solo como presentación de Lucía) | La causa con «indagatoria fijada» (P-509) | 4 (**alerta**) |
+| Iriarte y la televisión | Tomás reconoce a Lucía de «la televisión de la panadería, la de los marcianos» (eco de cap-06) | cap-36 | — |
+| Prensa | Nada | — | 1 |
+
+## Arcos
+
+| personaje | dónde está | dónde debería estar |
+|---|---|---|
+| Tomás Yáñez | Del que mira y calla al que lleva: deja de creer que es la muerte («a los treinta años nadie se muere de a poco»); cierra la cortina de día; da cuerda al reloj de su padre y lo lleva encima; miente («No sé dónde es eso.») y calla lo de 1996; pierde el control en voz alta, a oscuras (el muchacho, el alemán, «Yo me fui para atrás.», «ese estaba vivo»); decide («Esta noche. Remo yo.»); deja la casa sola; entra de espaldas | En su lugar (ficha: la pérdida de control de la Parte Tres, «dicho en voz alta, roto»; rompe setenta y tres años de no volver) |
+| Lucía Etchart | Llega sola, mide (la taza, los relojes, el péndulo), pregunta «dónde» y no dice para qué; ata que Pedro vino antes; cuenta la cámara y el recostado; desde El Cruce vuelve cambiada y hace una cuenta; pide que la esperen afuera y entra | En su lugar (ficha: R-08 de la carta a la confianza; prepara la culpa por Julián que cap-22 vuelve cuenta) |
+| Pedro Freire | Fuera de página: «un caballero de la Armada. Retirado, dijo.», «Un lunes. El segundo del mes.» | — (cap-23) |
+| el vecino | Recibe a la Chola; presta el bote sin preguntar: «Uno tiene la pala rajada, pero rema igual.» | En su lugar (`lugares.md` §5) |
+
+## Lo que el lector ya vio de la historia secreta
+
+- Todo lo de las fotos de cap-00 a cap-20.
+- **Tomás tocó el objeto en 1952 y perdió tres horas** (el prólogo cortaba cuando tropezó; ahora lo dice él: paga P-137).
+- **Uno de los dos de la cámara estaba vivo cuando se fueron**: un muchacho de un pueblo donde el mar se iba lejos, que pidió ayuda en alemán; lo dejaron «con la mano encima» de eso, y la tierra; hoy está sentado contra algo grande, recostado. Tomás lo une; nadie dice Brandt.
+- **La boca de agua**: bajo una visera de roca negra, en la costa a pique del Brazo, abierta por el lago bajo; a remo desde la casa de Tomás.
+- **La Custodia reabre la ladera** con una obra de «estudio geotécnico» y vigila la lancha de Tomás.
+- Lo que el lector **no** vio: qué hay en la cámara hoy; cómo supo la Custodia qué noche mirar; qué leyó Lucía en El Cruce; qué cifra encerró en el círculo.
+
+## Curva de tensión
+
+| cap | tensión (1-10) | pico | nota |
+|---|---|---|---|
+| cap-00 a cap-19 | — | — | ver `escaleta/estado-hilos/cap-19.md` y anteriores |
+| cap-20 | 7 | ‹*Seventeen minutes, in your kitchen.*› y ‹Saben que el viejo le escribió.› | ver `escaleta/estado-hilos/cap-20.md` |
+| cap-21 | 8 | la noche del sillón («Estaba vivo. Cuando nos fuimos, ese estaba vivo.») y el reflector que busca el bote | sube en la ventana (el contratado), baja en el té (preguntas contra preguntas), sube con el reflector y la noche rota, respira con la Chola y el vecino, sube en el bote y cierra en decisión, a las puertas de EG-4 |
+
+## Voces
+
+Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-20 siguen en sus fotos.
+
+- **Tomás** (cap-21): «—¿Y quién sabe que usted vino?» / «—¿Y usted qué quiere ver ahí?» / «—Lo dejaron con la mano encima, señora. Encima de eso. Y la tierra.» / «—Esta noche. Remo yo.» / «—Los de la luz, señora. Anoche la estuvieron mirando harto.» / «—Esta noche duerme acá —le dijo en la puerta—. Usted ya está grande para estos paseos.» Coincide: usted a la gata, «harto», pregunta con pregunta cuando tiene miedo, «el caballero» por el que no conoce, «señora» (A-9). En la noche del sillón, frases rotas en voz alta: es la forma de su pérdida de control fijada en la ficha, no una deriva. Sin «fíjese» ni «¿cierto?» en este capítulo.
+- **Lucía** (cap-21): «—Usted me lo pidió.» / «—La encomienda.» / «—Perdone —dijo—. Es una costumbre nueva.» / «—Depende del lugar. En Córdoba, menos de lo que esperaba.» / «—Hoy hay luna llena —dijo ella—. A dos kilómetros, un bote en el agua se ve.» / «—Espéreme afuera —dijo.» Coincide: el dato antes que la frase, preguntas de física («¿Eran de reloj o de radio?»). **Se aleja** del humor de origen: ninguna ironía en todo el capítulo, solo respuestas cortas y una mentira. Es la culpa por Julián que la ficha pide; marcarlo por si cap-22 sigue sin humor.
+- **El vecino** (cap-21, sin nombre): «—Los remos están en el galpón —dijo—. Uno tiene la pala rajada, pero rema igual.»
+
+## Motivos
+
+| motivo | dónde apareció | estado |
+|---|---|---|
+| testigo | Tomás deja de mirar (la cortina) y después lleva a alguien a ver; «Mi padre dijo que yo no había visto nada.»; entra de espaldas a la cueva, mirando el agua | **se carga** (pico de Tomás) |
+| grabación | Ninguna | descansa |
+| memoria | «Lo último que Tomás tenía de ese hombre era verlo de pie»; 1952 contado; «En su pueblo el mar se iba lejos» | se carga |
+| silencio | Tomás calla lo de 1996, miente «No sé dónde es eso.», no dice qué es la luz; Lucía calla qué leyó, qué calcula, para qué quiere ver; el vecino «nunca preguntaba» | fuerte |
+| guardia | la cortina cerrada de día; el último pronóstico «que su padre escuchaba con la oreja pegada a la radio» | tenue |
+| relojes | **fuerte (trama)**: once minutos; los tres relojes corregidos uno por uno; el péndulo tocado y dejado donde estaba; el de bolsillo con cuerda, en hora, en el chaleco; «¿Eran de reloj o de radio?» | se carga; después de este capítulo conviene que descanse fuera de la página de Tomás |
+| manos | «las manos heladas»; la Chola acariciada «contra el pelo»; «Se agarró del borde de la cama con las dos manos»; «Lo dejaron con la mano encima»; los puños mojados en cada palada | fuerte |
+
+**Lugares, detalles ya usados (rotar).**
+- La casa de Tomás: la ventana de la cocina con la ladera; la cortina corrida y la cocina «del color de la tela» (**gastada**); el reloj del clavo al lado de la alacena; el de la mesa de luz; el péndulo del comedor; la cómoda con los pañuelos; la radio de Bariloche y sus pitidos; la loza de todos los días contra la buena; la silla de la ventana; el sillón del comedor con la manta; la estufa ahogada con la pala de la ceniza; el pasillo con la valija.
+- El muelle de tablas: el verdín seco muy por arriba del agua; la bita con el nudo de turista; el galpón y su pasador.
+- La huella: el poste del alambrado; el guardaganado; el ripio que no deja andar las rueditas.
+- La ladera: el generador, el compresor que corta y vuelve, el cartel blanco, el cajón donde sientan al contratado, la tierra más clara, el reflector.
+- El Cruce: la puerta del almacén donde vuelve la señal; la heladera de los lácteos.
+- El Brazo de noche: la luna llena tras las nubes; la aguanieve que pica; el remo que no toca fondo; la visera, la raíz donde se amarra.
+
+## Relaciones
+
+| relación | punto | capítulos sin beat |
+|---|---|---|
+| R-08 Lucía y Tomás | De la carta a la confianza: «Usted vino sola.» / «Usted me lo pidió.»; él le miente una vez («No sé dónde es eso.»), le cuenta 1952 a oscuras y la lleva; él no le cree «La encomienda.» y no se lo dice | 0 |
+| R-09 Pedro y Tomás | A distancia: Tomás lo llama «un caballero de la Armada» y calla lo de 1996 | 0 (a distancia; cierra la alerta de cap-20) |
+| R-01 Lucía y Pedro | A distancia: Lucía ata que él estuvo antes con el viejo; la lapicera quieta, el teléfono guardado | 0 (a distancia) |
+| R-10 Tomás y Olaciregui | Tenue: «como se sentaba cuando venía el visitante» (silencio declarado de cap-15 a cap-21) | 5 (declarado) |
+| R-11 Lucía y Gastón | Fuera de página: la línea que ella manda desde El Cruce (la página no dice a quién; silencio declarado de cap-16 a cap-21) | 6 (declarado; cap-22 lo mueve) |
+| R-05 Lucía y Kreimer | Sin beat (silencio declarado de cap-16 a cap-21) | 6 (declarado) |
+| R-14 Lucía y Nadia (y Julián) | Fuera de página (lo que lee en El Cruce, sin nombre) | 2 |
+| R-07 Lucía y Raúl | Tenue: el cronómetro en la bolsa | 0 (tenue) |
+| R-02 Pedro y Malena | Sin beat | 1 |
+| R-06 Pedro y Olaciregui | Sin beat | 1 |
+| R-18 Malena y Olaciregui | Sin beat | 1 |
+| R-12 Pedro y Valeria | Sin beat | 1 |
+| R-03 Pedro y Javier | Sin beat | 1 |
+| R-16 Javier y Rosa (y Pedro) | Sin beat | 1 |
+| R-15 Lucía e Ismael | Sin beat | 2 |
+| R-04 Lucía y Susana | Sin beat | 2 |
+| R-13 Lucía y Dekker | Sin beat | 2 |
+| Lucía y Funes (sin ID) | Sin beat | 2 |
+| Tomás y el vecino (sin ID) | El bote prestado sin preguntar; la Chola | 0 |
+| Tomás y su padre (sin ID) | El reloj de bolsillo en el chaleco, «donde lo llevaba su padre»; «Mi padre dijo que yo no había visto nada.» | 0 |
+| R-17 Lucía e Ibarra | Sin beat | 11 (**alerta**) |
+| R-19 | No empezó | — |
+| Javier y Brandt (sin ID) | Sin beat (Brandt, sin nombre, en boca de Tomás) | 21 (alerta, ya registrada) |
+
+## Agencia
+
+Tomás empuja el capítulo: cierra la cortina, da cuerda al reloj, interroga a la física, miente, decide llevarla, deja a la Chola, pide el bote, ahoga la estufa, rema y entra. Escena 3 es de reacción declarada y cierra en decisión. Cap-20 (Pedro) también empujó. Sin alerta.
+
+## Tema: hablar o callar
+
+- Tomás: calla lo de 1996 para no meterse entre ellos (costo: Lucía queda con una sola mitad); miente sobre dónde es (costo: la confianza de ella, que él recupera llevándola); habla por primera vez en setenta y tres años, a oscuras, de 1952 (costo: volver al minuto en que retrocedió); no le dice a ella que la luz miró su lancha hasta que tiene que explicar por qué el bote.
+- Lucía: calla por qué tardó («La encomienda.»), qué quiere ver, qué leyó en El Cruce y qué calcula; habla de la cámara y del recostado sin que se lo pidan.
+- El vecino: no pregunta.
+
+## Última aparición
+
+| quién / qué | última aparición |
+|---|---|
+| Tomás Yáñez | cap-21, escena 4 (entra de espaldas a la cueva, martes 30 de noche) |
+| Lucía Etchart | cap-21, escena 4 (pasa debajo de la visera) |
+| el vecino | cap-21, escena 4 (su puerta, martes 30 antes de que oscurezca) |
+| la Chola | cap-21, escena 4 (con el vecino, «con las uñas clavadas en el pulóver») |
+| el chofer del internacional | cap-21, escena 1 (la hoja de Lucía, un jueves) |
+| el contratado de la pala (sin nombre) | cap-21, escena 1 (sentado en un cajón al lado del compresor) |
+| Pedro Freire | cap-20, escena 4 (en cap-21: «un caballero de la Armada») |
+| Malena, Olaciregui, Caroline, Valeria, Gastón | cap-20 (Gastón en escena: cap-15) |
+| Javier Freire, Rosa | cap-18 |
+| Hollis, Dekker, Nadia, Julián, Ismael, Funes, Susana | cap-19 |
+| Kreimer | cap-15 |
+| Ibarra | cap-14 |
+| la astilla y el pañuelo de Javier | cap-19 (con Lucía; en cap-21 no sale en página) |
+| la piedra del Umbral | cap-19 |
+| el cronómetro de Raúl; la planilla | cap-21, escena 4 (en la bolsa de nailon; la planilla, en la visera) |
+| el termómetro de contacto de Lucía | cap-21, escena 2 |
+| la carta de Tomás (el sobre) | cap-21, escena 2 (en el bolsillo de la campera de Lucía) |
+| «Voy. Sola. L. E.» | cap-21, escena 1 |
+| el reloj de bolsillo de Anselmo | cap-21, escena 4 (contra el pecho de Tomás, al entrar) |
+| los relojes de la casa (cocina, mesa de luz, péndulo) | cap-21, escena 4 (andando, con la casa sola) |
+| la lancha de Tomás (con el nudo de turista) | cap-21, escena 3 y 4 (atada a la bita; mirada por el vecino) |
+| el bote de remos del vecino | cap-21, escena 4 (amarrado a una raíz en la visera) |
+| las linternas (la de Tomás, del clavo; la de Lucía) | cap-21, escena 4 |
+| la obra de la ladera (compresor, reflector) | cap-21, escena 4 (andando a las diez de la noche) |
+| la casa de Tomás | cap-21, escena 4 (a oscuras, con la estufa tapada) |
+| la boca de agua | cap-21, escena 4 |
+| El Cruce (el almacén) | cap-21, escena 4 |
+| la casa del vecino; su muelle | cap-21, escena 4 |
+
+Capítulos desde el último respiro: 0 (la Chola llevada al vecino: «Usted ya está grande para estos paseos.»).
+
+## Apertura y cierre
+
+- **Apertura:** salto de tiempo: «Veintisiete mañanas subió la huella a oscuras para ver pasar el colectivo de Chile.» Distinta de cap-20 (diálogo). En la Parte Tres: salto de tiempo 1 de 6.
+- **Cierre:** decisión: «Entró detrás de ella de espaldas a la cueva, mirando el agua.» Distinto de cap-20 (pregunta).
+
+## AJUSTA (para las fichas futuras)
+
+De `cap-21-v3-continuidad.md` y `cap-21-v5-continuidad.md` (siguen en v6, «No atendido»). Pendientes de decisión del arquitecto:
+
+- **A-1. La luna llena tras las nubes**, no noche sin luna: «Hoy hay luna llena —dijo ella—.» y «A mitad de camino las nubes se abrieron.» Cap-22 (la vuelta, el reflector) parte de ahí.
+- **A-2. El reflector busca en el agua a la ida** («de ahí vino por la costa, buscando.»). Cap-22 sube el escalón: esa vez los encuentra.
+- **A-3. El cierre deja a los dos adentro.** Cap-22 abre del otro lado de la visera, con Tomás de espaldas; su "primera entrada" del beat 4 pasa a ser darse vuelta.
+- **A-4. Linterna, no frontal** («se puso la linterna entre los dientes»). Cap-22 usa ‹la luz del frontal›: o cap-22 pasa a linterna, o se decide.
+- **A-5. Lucía sabe de 1952 antes de la cámara** (el muchacho, el alemán, «Yo me fui para atrás.», «ese estaba vivo»): cap-22 parte de que ya lo sabe; lo nuevo es verlo. Filas en `quien-sabe-que.md`.
+- **A-6. Al pueblo en el internacional** («Volvieron en el de la tarde, el que iba para Chile.»), no en urbano.
+- **A-7. La obra empezó antes del lunes** («había desde hacía unos días un generador»); el compresor, desde el lunes al clarear. Para la cronología y `facciones.md`.
+- **A-8. Los relojes atrasan desde hace «seis o siete inviernos», dos o tres por día**, no ‹desde ~2018› de `sistema.md` §6; Lucía lo anotó.
+- **A-9. «Señora»**, no ‹señorita›: cap-22 (‹Doce minutos, señorita.›) pasa a «señora».
+- **A-10. Lucía sabe que la Custodia vigila la lancha** («Anoche la estuvieron mirando harto.»): ‹Ya saben quién.› de cap-22 es confirmación; en cap-22 y cap-23, cuando arde la casa con la lancha, ella ya tiene el dato. Fila en `quien-sabe-que.md`.
+- **A-11. Las medias secas no están en la bolsa** («la linterna, el cronómetro y la planilla»). Cap-22 (beat 10) las saca de otro lado o las suelta.
+
+Notas de este cierre:
+
+- **N-1 (NOTA). «Un lunes. El segundo del mes.»** Pedro vino el lunes 8 (cap-16): «el segundo» se lee como el segundo lunes; ninguna ficha fija la visita el 2.
+- **N-2 (NOTA). «Se sentó ahí donde está usted»**: en cap-16 Pedro eligió la silla que daba a la puerta; Lucía está en la de la ventana. Para la alfa.
+- **N-3 (NOTA). «el colectivo de Chile»** en la narración de Tomás; el glosario dice ‹el internacional›, ‹sin «colectivo» en boca de Tomás›. El glosario se ajusta o la alfa corrige.
+- **N-4 (NOTA). «Lo del noventa y seis, […] era del caballero.»**: en boca de Tomás «el caballero» de mayo es el visitante; aquí es Pedro. Ninguna ficha lo lee como Olaciregui.
+- **N-5 (NOTA). «Lo había escrito en una carta.»**: la posdata de cap-06 no habla de la muerte; Lucía tiene la carta. Para la alfa.
+- **N-6 (NOTA). «Me lo contaba en el galpón»**: en cap-00 lo del mar va en la lancha. Admitido; para la alfa.
+- **N-7 (NOTA). «a pala y con un compresor sacado de la isla»** (el túnel de 1952): invención nueva; la cronología la anota.
+- **N-8 (NOTA). «Correntoso»**: va al glosario (hipérbole de lanchero, unos diez kilómetros, dossier).
+- **N-9 (NOTA). El péndulo**: «le empujó el minutero igual […] hasta dejarlo donde estaba» y «Ese no lo toco.»: reflejo de Tomás, no rompe P-182.
+- **N-10. CORREGIR 12** de `cap-21-v6-mecanico.md` sin resolver (años con palabras, símiles, la cuenta de Parte de «cuidado con una prenda» y «coreografía de la medición»): en `informes/pendientes.md`.
+
+Siguen del cierre anterior (sin cambio): A-1 a A-8 de la foto de cap-20 y A-1 a A-16 de la de cap-19.
+
+## Para el próximo capítulo
+
+- Cap-22 es de Lucía (EG-4), la noche del martes 30 al miércoles 1: abre del otro lado de la visera, con Tomás de espaldas en la entrada (A-3). Ella entró con la linterna (no frontal, A-4), el cronómetro y la planilla; sin medias secas (A-11). Tomás lleva su linterna del clavo y el reloj de bolsillo puesto en hora.
+- Lo que Lucía ya sabe al entrar: 1952 de boca de Tomás (A-5); que Pedro vino antes; que la Custodia mira la lancha (A-10); que Tomás tocó una vez y perdió tres horas y no va a tocar más; los once minutos de radio de esa mañana; la cifra en el círculo (la línea de la planilla la lee el lector en cap-22, por sus ojos).
+- Lo que Lucía no dijo en página: qué leyó en El Cruce ni a quién escribió (ficha: a Gastón, que mire su estación esa noche; el de Nadia, después del entierro). Cap-22 lo puede decir por sus ojos.
+- La Custodia: el compresor y la luz siguen a las diez del martes (la cuenta de días de Tomás está mal: la obra trabaja de noche); el reflector buscó por la costa a la ida; la lancha de Tomás quedó en su muelle, con el nudo de turista; la casa, a oscuras, con la estufa ahogada (siembra para P-087, cap-23) y los relojes andando; la Chola con el vecino.
+- El bote del vecino lleva dos personas y nada más («En este no entra ni un cajón de manzanas.»), amarrado a una raíz bajo la visera. Luna llena tras las nubes (A-1); aguanieve fina.
+- Tomás le dice a Lucía «señora» (A-9).
+- Pedro: vuela el martes 30; La Angostura el miércoles 1 a la mañana (cap-23).
+- Alertas: R-17 Ibarra (11); Javier y Brandt (21); la CNEA, cuatro capítulos sin actuar; H-16 los epígrafes de la Parte Tres (6). Cerrada: R-09.
+- Apertura de cap-21: salto de tiempo; cierre: decisión. Cap-22 no repite el cierre en decisión.
+- No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-21.md` (la cocina «del color de la tela» y la silla hacia el mar de Los Tilos, gastadas).
