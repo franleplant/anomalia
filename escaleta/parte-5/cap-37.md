@@ -29,7 +29,7 @@ Clima: primavera temprana en Bariloche, noches todavía de helada, días más la
 
 ### Escena 1 — La credencial
 - **Objetivo de Lucía:** oír la oferta de la CNEA sin que la oferta la cambie.
-- **Conflicto:** un gerente del Centro, que la conoce desde el Balseiro, le ofrece volver el lunes siguiente, con el concurso intacto, si firma una retractación de lo que declaró a la prensa y retira el pedido de sesión. Es lo que Kreimer le enseñó a llamar prudencia. Es, también, lo que ella le hizo a su padre en 2003.
+- **Conflicto:** un gerente del Centro, que la conoce desde el Balseiro, le ofrece volver el lunes siguiente, con el concurso intacto y la CNEA fuera de la causa de mayo (la Gerencia, que la movió en junio para postergar el concurso, retira la denuncia: P-509; la indagatoria del 4 de agosto ya se hizo, fuera de página, y en la oferta entra en media línea), si firma una retractación de lo que declaró a la prensa y retira el pedido de sesión. Es lo que Kreimer le enseñó a llamar prudencia. Es, también, lo que ella le hizo a su padre en 2003.
 - **Resultado:** no. Rechaza; deja la credencial sobre el mostrador de la entrada del personal. Es la última vez que entra por esa puerta.
 - **La decisión:** devolver la credencial. Costo: la carrera, el concurso, el Centro que fue su armadura. Pregunta moral: la pertenencia a la institución contra lo que vio.
 
@@ -116,6 +116,7 @@ Facundo en la vereda de la Bustillo, cocinando para doscientos en una olla de ca
 - **P-501** El oficial del parte: de guardia la noche que Lucía eligió por él, abre la puerta sin que se lo pidan.
 - **P-502** La credencial: la devuelve en la entrada del personal; esa noche entra de frente.
 - **P-119** El concurso de junio (cap-05, «Junio, dicen.»; en suspenso desde cap-10): el gerente lo ofrece «intacto», todavía sin sustanciar en septiembre; ella lo pierde al devolver la credencial.
+- **P-509** La causa de mayo que la Gerencia movió (cap-15, alfa: la cédula de indagatoria en el sobre de Mesa de Entradas; progreso en cap-17 y cap-35): el gerente ofrece retirar la denuncia; ella rechaza y la causa sigue (cap-99, «imputada en la causa»). Eco de la siembra: la palabra «indagatoria» y la mano de la Gerencia, no la de Kreimer.
 - **P-086** El pabellón viejo del lote Huemul (cap-01): la sesión, en el mismo pabellón donde empezó el catálogo.
 - **P-504** La estación de Gastón frente al Brazo: la caída local de las 2:14, sin explicación natural, en la nota técnica (PF-12 se desarma; la nota que le llega a Abigail es consecuencia de cap-99).
 - **P-505** El pedido de sesión: la resolución del jueves 10 lo niega, cita la planilla y Malena la publica.
@@ -171,3 +172,4 @@ Ecos (no son pagos: ya se pagaron antes): **P-005** "Es schreibt mit", en boca d
 5. **Senado de Estados Unidos**: qué tipo de audiencia citaría a la presidenta de un contratista de defensa por un incidente en el extranjero; sin nombres de senadores reales.
 6. **Nota técnica de un observatorio**: cómo se escribe y por dónde circula una nota sobre una caída local del campo total entre servicios geológicos del Atlántico Sur (`final.md` §14, punto 11).
 7. **Colchonetas y suero para ciento ochenta personas inmóviles seis a diez horas**: qué haría falta (voluntarios, posición, vejiga, frío del piso de cemento).
+8. **La denuncia de un organismo público en una causa federal** (P-509): si la CNEA, como denunciante (o querellante), puede retirarse o desistir en septiembre y qué efecto tiene sobre una causa de acción pública con indagatoria ya tomada; si el fiscal sigue igual (lo esperable: la causa sigue). NO VERIFICADO.

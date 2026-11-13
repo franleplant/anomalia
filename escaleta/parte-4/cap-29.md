@@ -52,7 +52,7 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única de
 7. Lucía apoya dos dedos en la misma astilla, junto a los de él, sin cortar el contacto con la taza, y pide la misma quietud (R14: dos focos, aunque los dedos se rocen). "Soltá." Pedro levanta la mano. La taza no cae (R14, el relevo). Pedro queda ausente, de pie, los ojos abiertos, la mano en el aire a un palmo de la astilla. Lucía mira que no la tenga encima (R17).
 8. Lucía sostiene sola en la cocina, con lo que acaba de decir. Le habla a Pedro ausente: le dice que tiene la campera mal abrochada, que el café era el último del paquete, que el rumbo de la ventana es noroeste aunque él diga otra cosa. (Respiro.) A los dos minutos suelta; la taza cae sobre el repasador y el café se lo come la tela.
 9. Lucía vuelve unos veinte minutos después: Pedro ya volvió, levantó la taza, la lavó y está haciendo otro café con la yerba de ella porque no hay más. No hablan de 2003. Ella anota los dos tiempos en la planilla: él, quince; ella, veinte; la taza, cero centímetros.
-10. Esa noche, el garaje de Susana: Lucía deja sobre la mesa de trabajo de Raúl los cuadernos que trajo de Dina Huapi. Susana trae una olla. Lucía: "Los tuve diez días." Susana: "Los leí en 2003. Enteros." (Rediseño 2026-11-04, P-142: antes de irse, Lucía pone en la mesa de trabajo tres platos para la olla; ninguna de las dos lo comenta.) Que entendió que Raúl había visto algo, y que no se lo dijo para no partirla. Lucía dice una frase sobre 2003 (la que el escritor elija; no un discurso). Susana le sirve. Se queda a comer.
+10. Esa noche, el garaje de Susana. Susana no cruza el patio sola de noche desde el 24 de mayo (P-510): espera en la puerta de la cocina a que Lucía prenda la lamparita del garaje, y la cerradura nueva tiene dos vueltas que ella da sin mirar; cuando Lucía apoya la caja, Susana se toca la muñeca derecha, donde la agarró el hombre de los guantes, y no dice nada (una línea; ninguna de las dos lo nombra; evaluación de la reescritura de la parte-2, mejora 1, `plan-general.md` §19.1). Lucía deja sobre la mesa de trabajo de Raúl los cuadernos que trajo de Dina Huapi. Susana trae una olla. Lucía: "Los tuve diez días." Susana: "Los leí en 2003. Enteros." (Rediseño 2026-11-04, P-142: antes de irse, Lucía pone en la mesa de trabajo tres platos para la olla; ninguna de las dos lo comenta.) Que entendió que Raúl había visto algo, y que no se lo dijo para no partirla. Lucía dice una frase sobre 2003 (la que el escritor elija; no un discurso). Susana le sirve. Se queda a comer.
 11. Viernes 17, cerca de la medianoche: suena el teléfono. Tomás, desde el teléfono fijo de la casa del vecino (en la costa del Brazo no hay señal de celular; P-092), en voz baja, tratándola de usted. Es la primera noche sin nubes después del temporal; las anteriores, desde la ventana, la ladera no se veía.
 12. **Gancho (dato).** "Hay luces en el Brazo, señora. Arriba, en la ladera. No hay ruido de máquina." La Custodia está subiendo el núcleo por el túnel, a mano.
 
@@ -93,6 +93,7 @@ Progreso y siembras sin ID:
 
 ## Promesas que paga
 - **P-058** (los cuadernos robados de Raúl), en su destino: vuelven a la mesa de Raúl en el garaje.
+- **P-510** (de cap-12, alfa) Susana estaba en la casa cuando Ibarra entró al garaje y la apartó de la puerta por la muñeca: se paga en el patio (no lo cruza sola de noche), en la cerradura de dos vueltas y en la mano en la muñeca, sin una palabra. Eco de la siembra: la muñeca, que en cap-12 dijo por teléfono («Me agarró de acá.»).
 
 ## Pistas
 - **RV-08:** se revela.
@@ -104,7 +105,7 @@ Progreso y siembras sin ID:
 El lector aprende que en 2003, alumna de licenciatura y con Kreimer como director de tesis, Lucía declaró ante una comisión interna de la CNEA que los cuadernos de su padre mostraban confusión y que lo había visto beber de noche, y que su declaración cerró el caso; y que Susana leyó esos cuadernos en 2003 y entendió. Pieza de `biblia/historia-secreta.md` que el escritor lee: **HS-16**, solo el párrafo "2003-2004".
 
 ## Recordatorios
-- **Susana** (en escena por última vez en cap-03; después, por teléfono): termina las frases de los demás, "tu padre", la olla.
+- **Susana** (en escena por última vez en cap-03; después, por teléfono): termina las frases de los demás, "tu padre", la olla. Desde la alfa de cap-12 estaba en la casa cuando entraron al garaje (P-510): la muñeca y el patio de noche, sin relato.
 - **La astilla de Javier en su pañuelo** (en uso por última vez en la planilla de Capilla, cap-19): sobre la mesa de la cocina.
 - **El cronómetro de Raúl:** una sola vez por escena, cuando mide.
 - **El garaje de Susana** (cap-03, en página): al fondo del patio, a diez metros de la puerta de la cocina, visible desde la ventana del living; la persiana se traba («Hay que levantarla un poco antes de girar»); cajas de vino de cartón que se ablandan de abajo con la humedad; la llave de latón con el cartoncito «Garaje» (letra de Susana), que Lucía lleva desde abril en el bolsillo de adentro de la campera.
