@@ -114,7 +114,7 @@ El lector aprende que el ataque de Wade es un plan y no un error: cortar el cabl
 - **Kreimer** (última escena en cap-26): se reactiva con un gesto, limpiar los anteojos, y con un objeto, el portafolios. Pedro le vio la cara en la foto del diario de Bariloche (cap-13).
 - **Caroline** (cap-20; el helicóptero de cap-30 fue de lejos): los guantes de cuero fino, vistos desde lejos en la segunda lancha.
 - **Ibarra** (cap-30): los guantes de cuero, y que cuenta dos veces.
-- **Hollis** (cap-30): estaciona de culata también las lanchas; mastica chicle de nicotina (lo ve Pedro con los prismáticos).
+- **Hollis** (cap-30): estaciona de culata también las lanchas; mastica chicle de nicotina (lo ve Pedro con los prismáticos). Pedro lee la puntería (beat 11) porque ya le vio la cuenta a ese hombre en la barranca (cap-13: el brazo que se retiró solo y «Leave it.»): sin glosa, el lector une los dos cálculos (ALTA-2 de `informes/estructura-parte-2.md`).
 - **La mano abierta de Javier sobre la astilla tapada, encima de la lata** (cap-02): el recuerdo que Pedro tiene al ver a los contratados.
 
 ## Exposición

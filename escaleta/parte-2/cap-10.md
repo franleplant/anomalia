@@ -108,6 +108,8 @@ Ninguna de las seis del plan. La escena 3 con la geografía clara: el auto de Lu
 El lector aprende que la persecución tiene un juez detrás, que el hombre de la escalera y del camión trabaja para los mismos que la denuncia, y que la visión se comparte por la piel al soltar. Ninguna pieza de la historia secreta.
 
 ## Recordatorios
+- **Por qué está sola en Melipal** (ALTA-1 de `informes/estructura-parte-2.md`): la separación es de ella, con su motivo y con la oposición de él, en dos o tres frases, antes de la olla. El martes, con la denuncia, en la cabaña: una imputada que no está en su domicilio se fugó («Si me voy de mi casa, la revisión dice que me escapé», cap-08, ahora vale doble), y se lleva la astilla porque es ella la que la mide. Pedro no quiere; la lleva hasta la puerta de Melipal y se vuelve a la cabaña, porque el sedán lo sigue a él. Así el «¿La tiene encima?» es su queja, y «¿Fue sola a un supermercado, de noche, con eso encima?» cobra una discusión que el lector vio.
+- **La causa y quién la defiende** (MEDIA-1; `facciones.md`, 13-16/5): al fijar domicilio le toca la defensoría oficial; la defensora le dice, en una línea, que la causa va a dormir mientras la CNEA no la mueva. Nadie pregunta por el particular de la planilla de la barrera: no hace falta que la causa avance para que la tenga suspendida. El lector une eso con Kreimer; la página no.
 - **Las 03:12** (cap-03): en el acta, en boca del comisario.
 - **H-41** (cap-01): una ausencia en una lista.
 - **El hombre de la escalera** (cap-02, cap-07): reconocido. Se lo describe como en cap-02 y cap-04, pelo gris al ras y cara ancha, nunca «rapado» (la muchacha rapada es Hanna).

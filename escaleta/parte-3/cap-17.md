@@ -86,7 +86,7 @@ Ninguna (la escena grande de la ronda es cap-19, EG-3; esta es su ensayo y tiene
 - Progreso de **P-028** (la cadena: todos ven lo mismo), **P-034** (trece minutos con signo de pregunta), **P-044** (el abuelo albañil), **P-002** (Hollis en el pueblo).
 
 ## Promesas que paga
-- **P-119** (de cap-01), progreso: el concurso de junio. A la mañana, antes de la casa comunitaria, media línea en el teléfono: un correo de Personal del CAB, del martes 16, el día en que el jurado tenía que sesionar: la sustanciación del cargo queda «postergada sin fecha» por la causa. Lucía lo archiva sin contestar y saca el termómetro. Sin glosa: el lector se acuerda de «Cerrás esto limpio y el concurso es tuyo.» (cap-01). Prepara cap-37 («intacto, todavía sin sustanciar») (MEDIA-5 de `informes/estructura-parte-1.md`, tercera reescritura).
+- **P-119** (de cap-01), progreso: el concurso de junio. A la mañana, antes de la casa comunitaria, media línea en el teléfono: un correo de Personal del CAB, del martes 16, el día en que el jurado tenía que sesionar (la fecha que le puso la nota de cap-15; MEDIA-5 de `informes/estructura-parte-2.md`): la sustanciación del cargo queda «postergada sin fecha» por la causa. Lucía lo archiva sin contestar y saca el termómetro. Sin glosa: el lector se acuerda de «Cerrás esto limpio y el concurso es tuyo.» (cap-01). Prepara cap-37 («intacto, todavía sin sustanciar») (MEDIA-5 de `informes/estructura-parte-1.md`, tercera reescritura).
 - **P-044** La piedra de Ismael viene de Huemul: el abuelo albañil, el cajón de descarte, "porque estaba tibia" (eco del video de cap-05 y del epígrafe de cap-14). Pago completo en cap-19, con el albañil visto desde adentro.
 
 ## Pistas

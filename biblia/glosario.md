@@ -367,3 +367,11 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | táper | táper | recipiente de plástico | cap-08 | única forma: «tupper» prohibido (cap-15 v11 lo corrigió, `decisiones.md` deriva de cap-15, notas N-3 y N-4); en cap-15, el de las lentejas de Susana: «—De un táper.» |
 | Ingeniero Jacobacci | Ingeniero Jacobacci (Jacobacci) | pueblo de la Línea Sur, en Río Negro; la hostería donde Lucía para del 28/5 al 3/6 (INVENCIÓN NUESTRA, fuera de página) | — | `decisiones.md`, deriva de cap-15, A-2; si una ficha lo nombra, «los días de Jacobacci» |
 | el López | el López | el cerro López | cap-15 | en boca de Gastón |
+| material Z | material Z; Z | el objeto en las notas de Richter (HS-10) | epígrafe de cap-08 | «material Z» en minúscula, Z sola en mayúscula y sin comillas; el nombre es del técnico («El técnico lo llama Z»); Richter lo presenta como «Catalizador recuperado de un submarino.» |
+| el técnico (notas de Richter) | el técnico | Vogel con su identidad argentina (HS-10) | epígrafe de cap-08 | nunca se nombra en los epígrafes; «el técnico que manda la Aeronáutica» |
+| el ayudante joven | el ayudante joven | Brandt en las notas de Richter | epígrafe de cap-08 | sin nombre; «no dice una palabra» |
+| el de la Marina | el de la Marina | Zubiría en las notas de Richter | epígrafe de cap-10 | nunca «capitán» (HS-10, Límite); una sola vez «Z.», en la nota del 20.10.51 (epígrafe de cap-14) |
+| H. L. | H. L. | las iniciales que Richter cree oír a la muchacha (Hanna Lewin) | epígrafe de cap-13 | con punto y espacio; «la muchacha» en las notas |
+| la 41 | la 41 | la caja de plomo de Z. en las notas de Richter; en 2026, H-41 | epígrafe de cap-14 | número en cifra, sin la H en 1951 |
+| el pozo | el pozo | el pozo de roca de Huemul rellenado con hormigón en marzo de 1951 (HECHO; PF-08) | epígrafe de cap-15 | minúscula |
+| notas de Richter | las notas de Richter; el manuscrito | las once hojas en letra alemana antigua del lote (P-075); en castellano, los epígrafes de la Parte Dos | epígrafe de cap-08 | sin firma: la página nunca dice «Richter»; fechas a la alemana con dos cifras de año («17.11.49.»), horas con punto, números en cifras |

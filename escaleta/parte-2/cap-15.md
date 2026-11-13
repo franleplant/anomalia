@@ -27,19 +27,21 @@ Clima (texto cerrado; manda la página y el dossier, deriva de cap-15 v6, A-4): 
 - **Objetivo de Lucía:** esconder el auto raspado de Pedro y esconderse.
 - **Conflicto:** la casa es de Gastón, a quien dejó con la culpa.
 - **Resultado:** sí, pero. La reciben; pero Gastón no habla de mayo, y eso pesa más que si hablara.
-- **Decisión:** no decirle tampoco esta vez. Costo: la manta que él le tira es un perdón que ella no merece y sabe que no merece.
+- **Decisión:** recibir sin decir. Costo: la manta que él le tira es un perdón que ella no merece y sabe que no merece. (El silencio ante Gastón como acto va al final de la escena 2, el jueves a la noche: ALTA-3 de `informes/estructura-parte-2.md`.)
 
 ### Escena 2 — El mirador (jueves 4)
 - **Objetivo de Lucía:** que Kreimer no sepa dónde está.
 - **Conflicto:** él le ofrece la cabaña, le aconseja rendirse "como la otra vez", habla de "los de la Marina" como del tiempo, y le da la llave de su casa "por las plantas".
 - **Resultado:** no, y además. No acepta la cabaña; y además se queda con la llave.
 - **Decisión:** decirle que no por primera vez («Tengo dónde.») y no preguntarle cómo sabe lo de la Marina. Costo: la pregunta que no hace. Pregunta moral: los dos callan lo mismo.
+- **Cola de la escena (jueves a la noche, el ahumadero):** con la llave de la cinta verde en el bolsillo de la campera, Lucía abre la boca para decirle a Gastón quién fue; él está de espaldas, con la mano en la llave de la luz; ella le agradece la manta. **Decisión:** callar otra vez, ahora por un motivo nuevo y suyo: ya no la protege a ella (está suspendida, fuera del Centro), lo protege a él, que le acaba de dar la llave «por si me pasa algo». Lo elige ella, no la luz. Cobran cap-25 y cap-26.
 
 ### Escena 3 — La carta (viernes 5)
 - **Objetivo de Lucía:** ir a Huemul, donde cree que está lo que importa.
 - **Conflicto:** no hay lancha en junio; llega una carta de un desconocido: «Sé dónde está lo que usted busca. Venga sola.»
 - **Resultado:** no, y además. No va a Huemul; y además no le cree a la carta.
-- **Decisión:** no contestarla; a Pedro: «otra de un loco», y le manda la foto con el remitente. Costo: Tomás espera veintisiete días. Pregunta moral: el rigor como sordera (PF-08).
+- **Decisión:** no contestarla, porque «Venga sola» huele a la Custodia (dos emboscadas en tres semanas); a Pedro, de tapa: «otra de un loco», y le manda la foto con el remitente. Costo: Tomás espera veintisiete días. Pregunta moral: el rigor que se defiende y se equivoca (PF-08; MEDIA-6 de `informes/estructura-parte-2.md`). El chiste de Gastón («lo que dan en el noticiero antes de que encuentren a alguien en un pozo») es el que ella toma en serio; el aceite que espesa puede quedar como dato, pero «Siempre es el aceite» no cierra el asunto: el descarte no es torpeza.
+- **Lo que aprieta** (MEDIA-5): en el mismo sobre de Mesa de Entradas, una nota de Personal: el jurado del concurso sesiona el martes 16; su postulación, «en suspenso» mientras dure la causa. Una fecha que corre, en media línea; cap-17 la cierra («postergada sin fecha», P-119).
 
 ### Escena 4 — El video (sábado 6, madrugada)
 - **Objetivo de Lucía:** dormir.
@@ -50,15 +52,15 @@ Clima (texto cerrado; manda la página y el dossier, deriva de cap-15 v6, A-4): 
 ## Beats
 1. **El galpón.** Apertura en acción: Lucía mete marcha atrás el auto raspado de Pedro en el galpón del ahumadero, con Facundo que le hace señas con un repasador; cierran el portón.
 2. **«Vos, pelá.»** Facundo, sin saludarla, le pone un cuchillo y una bolsa de papas: «Vos, pelá.» (respiro).
-3. **La manta.** Gastón llega a la noche y no habla de mayo. Le tira una manta: «Vos, que en enero saliste corriendo del lago.» (P-089, progreso). La vianda de Susana, que trajo Facundo sin explicar cómo la encontró. Lucía abre la boca para decirle quién fue y la cierra.
-4. **El mirador.** Jueves, un correo de Kreimer desde una cuenta que no es la suya; el mirador, su auto, las facturas que no come, el traje que le queda grande. La primera vez que se ven desde Dina Huapi: ninguno nombra la filtración.
+3. **La manta.** Gastón llega a la noche y no habla de mayo. Le tira una manta: «Vos, que en enero saliste corriendo del lago.» (P-089, progreso). La vianda de Susana, que trajo Facundo sin explicar cómo la encontró. Lucía no habla de mayo (la frase pendiente va a la noche del jueves, beat 6).
+4. **El mirador.** Jueves, un correo de Kreimer desde una cuenta que no es la suya; el mirador, su auto, la bolsa de medialunas que él trae y ella no abre (Kreimer no pregunta si come ni dónde duerme: la comida es el idioma de la familia, no de los mentores; ALTA-4, `plan-general.md` §15.2), el traje que le queda grande. La primera vez que se ven desde Dina Huapi: ninguno nombra la filtración.
 5. **«Como la otra vez.»** Le ofrece la cabaña; le aconseja rendirse "como la otra vez" (P-042, vis. 2: es pista de 2003, de ella, no del topo); habla de "los de la Marina" como quien habla del tiempo (P-015, vis. 2): es la única señal del topo del capítulo (segunda evaluación de la parte-1, mejora 3; `plan-general.md` §11.3), y la que la decisión de la escena no pregunta. Fuera «acordate de lo que te enseñé». **[Borges: Kreimer en ese registro]**, una sola cita apócrifa, sobre el arte de retirarse a tiempo: es su argumento para que se rinda, no un guiño.
-6. **La llave.** Ella no pregunta cómo sabe. «Tengo dónde.» Él no pregunta dónde; limpia los anteojos (la única vez en el capítulo). Al despedirse, la llave de su casa con una cinta verde, «por las plantas», «por si me pasa algo» (P-069). Ella la conoce: es la de la puerta de atrás.
+6. **La llave.** Ella no pregunta cómo sabe. «Tengo dónde.» Él no pregunta dónde; limpia los anteojos (la única vez en el capítulo). Al despedirse, la llave de su casa con una cinta verde, «por las plantas», «por si me pasa algo» (P-069). Ella la conoce: es la de la puerta de atrás. Sin glosa del narrador al cierre («Lucía no le había contado lo de la Marina.» sale: el gesto lo dice; ALTA-4). Esa noche, en el ahumadero, la llave en la campera y la frase que no le dice a Gastón (cola de la escena 2, arriba).
 7. **Huemul.** Viernes. Con el teléfono del ahumadero arma el viaje a Huemul: no hay excursiones en junio; el lanchero amigo de Facundo dice que no, con este viento y con Prefectura, y menos a la de la tele.
 8. **La carta.** Gastón trae un sobre que le dio en mano la empleada de mesa de entradas del grupo: «A la física del Centro Atómico, la de la televisión. Bariloche» (el frente entero, como lo escribió Tomás en cap-14); atrás, el remitente: su nombre entero y la dirección de la casa, en imprenta grande, de chico de escuela. Adentro, fechada el 3 de mayo, con pluma: «Sé dónde está lo que usted busca.», la posdata de los relojes, y en otra tinta, «Venga sola.» (P-076). Lucía la deja sobre la mesa larga, lejos de la planilla (PF-08: cree que lo que importa está en Huemul y en el lote).
-9. **«Otra de un loco.»** (Texto cerrado: la llamada va por el inalámbrico del ahumadero y las fotos salen del teléfono de Lucía; deriva de cap-15 v6, A-1.) Desde el teléfono del ahumadero, a Pedro: «otra de un loco». Él le pide una foto; ella le manda la carta y el sobre, con el remitente, para que no insista. Sabe que ese teléfono no es seguro (cap-12, el robo del garaje) y la manda igual: para ella es la carta de un loco y no vale nada (PF-08). Media línea, sin subrayar: es el error que cobra cap-20 («Saben que el viejo le escribió»; deriva de cap-12 v5, A-4). Las fotos del manuscrito alemán, una línea: la letra no se deja leer (P-075).
+9. **«Otra de un loco.»** (Texto cerrado: la llamada va por el inalámbrico del ahumadero y las fotos salen del teléfono de Lucía; deriva de cap-15 v6, A-1.) Desde el teléfono del ahumadero, a Pedro: «otra de un loco». Él le pide una foto; ella le manda la carta y el sobre, con el remitente, para que no insista. Sabe que ese teléfono no es seguro (cap-12, el robo del garaje) y la manda igual; lo piensa ella, con su razón, no el narrador (BAJA-3): si es una trampa de ellos, que vean que no la contesta. Media línea, sin subrayar: es el error que cobra cap-20 («Saben que el viejo le escribió»; deriva de cap-12 v5, A-4). Las fotos del manuscrito alemán, una línea: la letra no se deja leer (P-075).
 10. **El clip.** Facundo le pone el teléfono adelante, entre las papas, para hacerla reír: el clip del programa de cable, Iriarte con casco cavando cerca de Inalco («mirá a tu amigo de Necochea»). Lucía no se ríe: toda la cámara apunta a una casa (PF-01). En el clip ella no aparece ni la nombran: lo que Malena grabó en el museo no salió (en el museo Lucía le negó a Iriarte ser «la de la piedra»; deriva de cap-12 v5, A-6). Facundo le saca el teléfono y se lo guarda en el delantal.
-11. **El video.** Dos de la mañana: lo nuevo de Ismael. Anuncia la vigilia del solsticio en el Uritorco; Julián cuenta que "cruzó el Umbral": las horas que no estuvo, la boca seca, el frío en las manos, la sensación de que alguien lo leía (P-055). Lucía pone el video al lado de su planilla y cuenta los síntomas, uno por uno: son los suyos. «La piedra de Huemul.»
+11. **El video.** Dos de la mañana: lo nuevo de Ismael. Anuncia la vigilia del solsticio en el Uritorco; Julián cuenta que "cruzó el Umbral": las horas que no estuvo, la boca seca, el frío en las manos, la sensación de que alguien lo leía (P-055). Lucía pone el video al lado de su planilla y cuenta los síntomas, uno por uno: son los suyos. Un renglón: la mano va hacia el sobre de la otra punta de la mesa larga y vuelve a la planilla (MEDIA-6: el lector la ve pasar al lado de la posdata sin volver). «La piedra de Huemul.»
 12. **«¿Quién lo vio volver?»** Busca quién lo vio volver y lo encuentra en sus correos sin abrir: uno del miércoles, de Rosario, Nadia Acosta, tres líneas y el mismo video: "mi hermano". A las tres le contesta: «¿Cuánto tiempo exactamente? ¿Quién lo vio volver?» Gancho.
 
 ## Emoción
@@ -88,6 +90,7 @@ Ninguna.
 ## Promesas que paga
 - **P-076** (de cap-06 y cap-14), progreso: la carta llega.
 - **P-089** (de cap-03), progreso: el agua fría, en la boca de Gastón.
+- **P-119** (de cap-01), progreso: la nota de Personal con la fecha del jurado, martes 16 (MEDIA-5); cap-17 la cierra.
 
 ## Pistas
 - **RV-05** (vis. 2): "los de la Marina", la única señal del topo del capítulo ("como la otra vez" es pista de 2003, RV-08).
