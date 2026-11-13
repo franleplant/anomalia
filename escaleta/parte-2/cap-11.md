@@ -104,7 +104,8 @@ El lector aprende que Javier vio un lugar que no es Huemul ni la Patagonia (aunq
 - **Rosa** (cap-04): la promesa rota, en media línea.
 - **Los domingos** (cap-04): faltó el 26/4, el 3/5 y el 10/5. Si alguien los cuenta, son esos tres.
 - **Olaciregui** (cap-07, por teléfono): en persona, con la mano que da con las dos; sin guantes y sin regalo.
-- **La planilla leída** (cap-09), para el escritor: Olaciregui sabe por Ibarra el patrón y el renglón del 19/4; en la vereda no dice nada de lo que averiguó y nunca nombra la planilla.
+- **La planilla leída** (cap-09), para el escritor: Olaciregui sabe por Ibarra el patrón, el renglón del 19/4 y que Pedro pidió ver a su padre de muchacho y le costó una hora y diez (deriva de cap-09 v3, A-1); en la vereda no dice nada de lo que averiguó y nunca nombra la planilla.
+- **Lo que Pedro sabe** (deriva de cap-09 v3, A-3, A-5): no sabe el apellido Kreimer; vio en cap-09 lo que su padre tenía delante, y Lucía lo oyó: nadie lo trata como nuevo.
 - **Qué queda dónde después de cap-10**, para el escritor: llegaron en el auto de Pedro; el de Lucía quedó en la cabaña; en el bolso de ella, el guante de Ibarra en la bolsa del pan, la planilla, el cuaderno y la carpeta gris. Nada de esto se repasa en página.
 
 ## Exposición

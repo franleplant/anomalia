@@ -11,10 +11,11 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 | cap-04 | 2975 | 0.71 | 12.0 | 0.63 | 19.8 | 1.12 | 0.37 | 0.34 | 0.0 | 0.0 | 0.0 | 4 | 410 | narración | diálogo | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-05 | 3012 | 0.7 | 13.1 | 0.6 | 18.4 | 1.02 | 0.35 | 0.33 | 0.0 | 0.0 | 0.0 | 4 | 374 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-06 | 2053 | 0.73 | 14.2 | 0.61 | 34.2 | 0.69 | 0.06 | 0.0 | 0.49 | 0.49 | 0.0 | 3 | 513 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, parrafo_cv↓, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
-| cap-07 | 3106 | 0.74 | 11.5 | 0.65 | 18.2 | 1.03 | 0.25 | 0.0 | 0.32 | 0.0 | 0.0 | 3 | 458 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
-| cap-08 | 2213 | 0.79 | 11.5 | 0.58 | 18.9 | 0.97 | 0.26 | 0.45 | 0.0 | 0.45 | 0.0 | 3 | 650 | documento | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
-| **media** | | | 12.97 | 0.64 | 24.4 | 0.98 | 0.24 | 0.29 | 0.18 | 0.37 | 0.04 | | | | | |
-| **σ** | | | 2.29 | 0.05 | 9.56 | 0.13 | 0.13 | 0.17 | 0.22 | 0.31 | 0.13 | | | | | |
+| cap-07 | 3106 | 0.74 | 11.5 | 0.65 | 18.2 | 1.03 | 0.25 | 0.0 | 0.32 | 0.0 | 0.0 | 3 | 458 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| cap-08 | 1995 | 0.71 | 10.9 | 0.61 | 17.2 | 0.94 | 0.29 | 0.0 | 0.0 | 0.5 | 0.0 | 3 | 567 | documento | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| cap-09 | 2134 | 0.71 | 13.3 | 0.6 | 21.7 | 1.1 | 0.28 | 0.0 | 0.0 | 0.0 | 0.0 | 3 | 600 | narración | documento+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| **media** | | | 12.94 | 0.64 | 23.96 | 0.98 | 0.25 | 0.21 | 0.16 | 0.34 | 0.04 | | | | | |
+| **σ** | | | 2.21 | 0.04 | 9.18 | 0.13 | 0.12 | 0.18 | 0.21 | 0.32 | 0.13 | | | | | |
 | **referencia humana** | | | 24.8 | 0.58 | 122.5 | 0.53 | 0.0 | 1.17 | 1.17 | 0.0 | 3.5 | | | | | |
 
 ## Léxico del §1.2 en el libro (más de 8 usos en total es demasiado)

@@ -123,6 +123,7 @@ El lector aprende de dónde sale «Usted estaba de guardia» y cómo volvió el 
 
 ## Recordatorios
 - **Kreimer** (cap-10): en la foto.
+- **Lo de cap-09** (deriva de cap-09 v3, A-3, A-4, A-7): Pedro ya no cree que en abril se durmió parado (lo dijo en pretérito y Lucía lo anotó como cosa que pasó); la «amnesia global transitoria» es de la médica, no de él, y él no la adopta. Lucía ya oyó el fósforo en la mano hecha cueva y que Pedro vio lo que su padre tenía delante: la caleta y «Mi padre, a los dieciocho, me miraba.» no presentan ninguna de las dos cosas como nueva. Nadie vio a Ibarra en la cabaña ni en el sedán.
 - **Hollis** (cap-08, una línea): Lucía lo reconoce por el pelo corto y la mandíbula que mastica; no lo nombra ni le dice a Pedro de dónde (fuera «Es el del Centro. El de la nevada.»).
 - **El recibo** (cap-07): en la guantera (sin transcribir).
 - **Rosa y el cuaderno** (cap-11): en la interrupción de Pedro.

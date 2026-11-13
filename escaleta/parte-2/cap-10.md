@@ -115,7 +115,8 @@ El lector aprende que la persecución tiene un juez detrás, que el hombre de la
 - **H-41** (cap-01): una ausencia en una lista.
 - **La planilla de la barrera** (cap-07, cap-08), para el escritor: si el acta la cita, cita el original con la firma del egreso; nadie compara con la foto de Ibarra.
 - **El cuaderno de Lucía**, para el escritor: la orden secuestra los cuadernos del estante del Centro; el de este año quedó en la cabaña con la planilla, y la compartida tiene la copia hasta la hoja 30. El nombre de Pedro solo entra por la planilla de la barrera.
-- **Lo que Ibarra sabe** (cap-09): leyó el patrón; la orden de recuperar la astilla sale sabiendo que la física la mide. No se dice.
+- **Lo que Ibarra sabe** (cap-09): leyó el patrón, la prueba sin tope, el pedido de Pedro con sus palabras («Ver a mi padre. De muchacho.», una hora y diez) y el minuto del 19/4 como dato; la orden de recuperar la astilla sale sabiendo que la física la mide. No se dice. Nadie lo vio en el sedán: Pedro y Lucía lo saben por el olor a cuero (deriva de cap-09 v3, A-1, A-4).
+- **Lo que cada uno sabe al empezar** (deriva de cap-09 v3, A-3, A-5): Pedro no sabe el apellido Kreimer («el doctor»); Lucía no sabe que el sábado vino un auto; Lucía ya oyó que Javier prendía los fósforos con la mano hecha cueva y que Pedro vio lo que su padre tenía delante: ni el cruce con su hoja 31 ni *por los ojos de otro* son nuevos; la cabaña está a nombre de Pedro, en efectivo, sin documento.
 - **Susana** (cap-03): no aparece en este capítulo; vuelve en cap-12 por teléfono.
 
 ## Exposición

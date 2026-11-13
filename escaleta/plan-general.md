@@ -370,7 +370,7 @@ Primera Ley: ninguna regla resuelve un conflicto antes de mostrarse. Cada regla 
 | R14 dos focos; el relevo | cap-13 (el auto no se mueve en el cambio) | cap-29 (la taza) | caps. 33-34 |
 | R15 atención sin contacto cerca del núcleo | cap-06 (Tomás, sin entender) | cap-16, cap-19 (sospecha), cap-21, cap-22 (medido: doce minutos), cap-30 (Pedro y los prismáticos) | cap-32 (los que cargan sin mirar), cap-33 |
 | R16 vigilia | cap-00 (los alemanes no miran) y cap-02 ("Nicht ansehen", sin sentido) | cap-19 (el costo baja con el uso), cap-22, cap-26, cap-29 (no es el lugar, es el uso) | cap-33, cap-37 |
-| R17 la mano encima sigue pagando | cap-00 ("Suelte, marinero") | cap-09 (Pedro le separa a Lucía los dedos de la red, por reflejo), cap-17 (el soltar de la liturgia), cap-22 (Julián con la piedra en el puño; Brandt; Tomás le separa la mano) | cap-34, cap-37 (Nadia frena a la policía) |
+| R17 la mano encima sigue pagando | cap-00 ("Suelte, marinero") | cap-17 (el soltar de la liturgia), cap-22 (Julián con la piedra en el puño; Brandt; Tomás le separa la mano) | cap-34, cap-37 (Nadia frena a la policía) |
 | R18 tamaño de la pieza; alcance del núcleo | cap-13 (la astilla para un auto: cara) | cap-22 (la gota; seis pasos), cap-29 (la taza) | caps. 33-34 |
 | R19 solo personas; solo lo percibido | cap-09 (la pinza; opcional) | cap-31 (Dekker y las notas de Richter: nunca empujó, nunca respondió a un aparato; PF-05) | caps. 32-34 (las eslingas no lo sostienen; "Todavía no.") |
 | R20 acceso: astilla, piedra y núcleo | cap-08, cap-09, cap-13 | cap-19, cap-22 (el índice) | cap-37 |
