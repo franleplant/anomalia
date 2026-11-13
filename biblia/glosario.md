@@ -8,6 +8,8 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 
 > **Tercera reescritura, 2026-11-05** (`decisiones.md`, «Pedro sano», «La cerradura sana se queda», «Tercera reescritura de las fichas de la Parte Uno», «Fuera la biblioteca y el correo», «Nombres: Basualdo»; `informes/respuesta-notas-fran-2026-11-05.md` §5.4). El texto cerrado de cap-01 a cap-07 se archivó en `.thrash/parte-uno-v3/`. Solo cap-00 está cerrado: **toda «primera aparición» de cap-01 a cap-07 de esta tabla es la prevista por la ficha nueva, no un hecho de página**, y las notas que dicen «en cap-0N» o citan cómo aparece un término describen el texto archivado; continuidad las confirma o corrige al cerrar cada capítulo. La grafía canónica vale. Salen: los *stents* y el cardiólogo (Pedro sano: sin cardiopatía, sin angina ni nitroglicerina), la «Solicitud de consulta» de la biblioteca de la Base (P-117, retirada), Brüninghaus y Leiden (la parábola del maestro sale de cap-03), Hollerung (la anécdota sale de cap-05), y los términos que solo existían por el texto archivado de cap-03 (el de Metalurgia, Pilcaniyeu, la de Allende, la señorita Lombardi, El Bolsón, Esquel, Viedma, el taco). Entran Basualdo, el café de los suboficiales y la escollera.
 
+> **Reescritura de la Parte Dos, 2026-11-12** (`decisiones.md`, «Reescritura de la Parte Dos desde `informes/evaluacion-parte-2.md`»; `informes/respuesta-evaluacion-parte-2.md`). El texto cerrado de cap-08 a cap-15 se archivó en `.thrash/parte-dos-v1/`. La primera aparición vale para cap-00 a cap-07 (cerrados) y los epígrafes; los términos que la Parte Dos había agregado y que vienen de la biblia o de las fichas rehechas siguen en esta tabla con la primera aparición en «—»; los que solo existían en el texto archivado pasan, tal cual, a la tabla «Archivado» del final, que `libro.py` no lee. Continuidad fija la primera aparición al cerrar cada capítulo reescrito.
+
 | término | grafía canónica | qué es | primera aparición | notas (variantes prohibidas, tratamiento, cursiva) |
 |---|---|---|---|---|
 | Javier Freire | Javier Freire | marinero voluntario de la Armada en 1945; padre de Pedro; n. 2/3/1927 | cap-00 | aclaración del recibo: «Mro. Javier Freire» (abreviatura de marinero); en cap-00, «Javier Freire, marinero voluntario, dieciocho años cumplidos en marzo»; «Freire» en boca de Zubiría |
@@ -188,7 +190,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | revisión interna | la revisión (interna) | la de la CNEA | cap-05 | «la revisión interna» en boca del de la gerencia; después «la revisión» |
 | LA FÍSICA DE LOS MARCIANOS | «LA FÍSICA DE LOS MARCIANOS» | el título del primer portal que publica la figura 3 (cap-05); el zócalo de la tele, si una ficha lo usa | cap-05 | en mayúsculas, texto que se repite idéntico |
 | la hija del borracho del 97 | «¿La hija del borracho del 97?» | lo que dice un hombre sin nombre delante de la ventanilla de Mesa de Entradas | cap-05 | texto que se repite idéntico; «97» en cifras |
-| Ismael Cejas | Ismael (Cejas) | fundador de la Comunidad del Umbral | cap-15 (con nombre, debajo del video; sin nombre en cap-08) | túnica clara, barba corta, mantel de crochet |
+| Ismael Cejas | Ismael (Cejas) | fundador de la Comunidad del Umbral | — | sin nombre en cap-08, con nombre en cap-15 (fichas); túnica clara (ficha de cap-08); «barba corta, mantel de crochet» es del texto archivado |
 | la nave | «la nave» | lo que el Umbral llama a lo de Huemul | — | minúscula |
 | Capilla del Monte | Capilla del Monte | | — | |
 | «15.20 Gastón» | «15.20 Gastón» | lo que Lucía anota en el margen del registro de accesos | cap-05 | texto que se repite idéntico; hora con punto |
@@ -254,7 +256,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la ruta 226 | la ruta 226 | la de Mar del Plata hacia el oeste | — | (ficha de cap-04) |
 | Piedra del Águila | Piedra del Águila | localidad de Neuquén sobre la ruta a Bariloche; su estación de servicio | — | |
 | la ruta 40 | la ruta 40 | | — | |
-| la libreta | la libreta (de tapas negras) | de Pedro | — | las patentes: dos hasta cap-10 (la del sedán blanco en Piedra del Águila, cap-04, y la del sedán frente al hotel, cap-07); **tres desde el martes 19/5** (cap-11): la del auto frente al edificio de Pedro, del lado del puerto, anotada en la panadería («La patente no era ninguna de las de la libreta.»). La del lunes 18 frente a la casa del Puerto no se anotó (`decisiones.md`, deriva de cap-11 v2, A-4) |
+| la libreta | la libreta (de tapas negras) | de Pedro | — | la patente del sedán blanco, anotada en Piedra del Águila (cap-04) y reconocida frente al hotel (cap-07: «Era la misma patente.»). La tercera patente del texto archivado de cap-11 sale: las fichas rehechas sacan los autos de cap-11 (`decisiones.md` 2026-11-12, «Vigilantes: tres escenas y una línea») |
 | el sedán blanco | el sedán (blanco) | el auto de la Custodia que sigue a Pedro | — | se lo reconoce por la patente, sin antena subrayada (`decisiones.md`, 2026-11-05); **no estaciona de culata**: espera con el motor en marcha (MEDIA-4). De culata es solo Hollis |
 | la regla | la regla (de plástico) | de Malena, para fotografiar documentos | — | |
 | Basualdo | Basualdo | suboficial retirado, archivero viejo de la Base Naval Mar del Plata; en el café de los suboficiales le dice a Pedro que el hombre de la escalera es de Informaciones (P-160); vuelve en cap-18, con la llave del pabellón: «Ya sé para qué es.» | — | prevista: cap-04 (ficha, beat 2); sin nombre de pila; `libro.py nombres` lo empareja con Brandt y con lugares en B: excepción registrada en `decisiones.md` («Nombres: Basualdo», 2026-11-05) |
@@ -290,6 +292,81 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Mar del Sud / Mar del Sur | «Mar del Sud» en documentos de época; «Mar del Sur» en la narración | balneario al sur de Mar del Plata | epígrafe de cap-02 | el memo de cap-02 usa la grafía de época (`investigacion/u-boats.md`, pregunta 5) |
 | Lüderitzbucht | Lüderitzbucht | el pueblo de la infancia de Vogel, en la costa de Namibia | epígrafe de cap-04 | con diéresis; «Lüderitz» para el lugar de hoy (cap-99) |
 | Inalco (memos) | «known locally as Inalco» | la casa sobre el lago que MARINO señala | epígrafe de cap-01 | los memos dicen «Lake Nahuel Huapi», nunca «Bariloche» |
+| *Wer einen Mann sucht, sucht keine Kiste* | «*Wer einen Mann sucht, sucht keine Kiste*.» | la frase de Vogel que Javier dice en alemán en Los Tilos (P-021; ficha de cap-11); el memo final del epígrafe de cap-07 la da en inglés («We were looking for a man.») | — | texto que se repite idéntico, en cursiva; la traducción la fija el texto de cap-11 al cerrarse |
+| las fotocopias (de Rosa) | las fotocopias (del cuaderno) | copia del cuaderno de Rosa que ella le da a Lucía (P-056; ficha de cap-11) | — | |
+| los memos (de Malena) | los memos | fotocopias de avisos de un informante a un agregado de la embajada que Malena trae a la cocina de Pedro (ficha de cap-11; PF-01) | — | nunca «Bariloche» (A-3 de `epigrafes/parte-1-continuidad.md`) |
+| un alto personaje | «un alto personaje»; en los memos, «a high personage» | como los memos llaman a Hitler, sin nombrarlo | epígrafe de cap-01 | en inglés, en redonda dentro de la cita en bloque |
+| el centenario (de la Base) | el centenario | cien años de la Base Naval Mar del Plata; el acto, en octubre de 2026 | cap-04 | minúscula; los oficiales reales del acto no se nombran (`dossiers/cap-11.md`) |
+| la caleta | la caleta | la del desvío de ripio, con el médano alto del este; donde descargó el submarino en 1945 | cap-00 | en página nunca «Caleta de los Loros» (la ficha de cap-13 la nombra así para el escritor) |
+| la comisión del libro | la comisión del libro | comisión del centenario de la Base que prepara un libro con fotos; Olaciregui está en ella (P-163) | — | minúscula; Olaciregui no sale en ninguna foto (`personajes.md`) |
+| Día de la Armada | el Día de la Armada | 17 de mayo (HECHO, `dossiers/cap-11.md`) | — | mayúsculas iniciales |
+| el cartel (de la casa del Puerto) | el cartel | el del desarrollador en la fachada de la casa del Puerto (P-140; ficha de cap-11) | — | |
+| Hugo Iriarte | Iriarte (Hugo) | dueño del museo casero de Necochea y figura de un programa de cable; personaje ficticio (`personajes.md`) | — | llama «comandante» a Pedro (ficha de cap-12) |
+| el cajón (del museo) | el cajón (del museo) | cajón de pino de un metro cuarenta, que no es el de la caleta (más de dos metros) (ficha de cap-12) | — | |
+| el bote (del museo) | el bote (del museo); «Mar del Sud, 1945» | bote de goma con 1982 en relieve bajo la pintura (P-023; ficha de cap-12) | — | la etiqueta con la grafía de época; la narración, «Mar del Sur» |
+| Holsenöy | Holsenöy | isla cerca de Bergen, Noruega, donde el U-977 desembarcó dieciséis hombres el 10/5/1945 (HECHO) | — | con diéresis; solo en boca de Malena |
+| Bergen | Bergen | ciudad de Noruega | — | |
+| Necochea | Necochea | ciudad de la costa atlántica bonaerense, al sur de Mar del Plata; el museo de Iriarte y el hotel | — | |
+| la memoria (del video) | la memoria | donde Lucía guarda el video del cesio, entre dos hojas de la planilla (P-080; ficha de cap-12) | — | no confundir con el pendrive de la lista de sesiones (cap-03, cap-05) sin escena |
+| MdP; MdS | «MdP»; «MdS» | abreviaturas de la planilla de Lucía para Mar del Plata y Mar del Sur | — | «MdP: 18,8» se conserva (`informes/respuesta-evaluacion-parte-2.md` §3) |
+| comandante | «comandante» | como Iriarte llama a Pedro | — | minúscula |
+| Caroline Pfister Wade | Caroline Pfister Wade | presidenta ejecutiva de Wade Meridian Systems y de la Fundación Pfister para la Ciencia (`personajes.md`) | — | en cap-13, en la foto de una nota (ficha) |
+| Fundación Pfister para la Ciencia | la Fundación Pfister para la Ciencia | la fundación de Caroline; ofrece fondos al Centro | — | en cap-10, «la Fundación Pfister», en boca de Kreimer (ficha) |
+| Owen Dekker | Dekker (Owen) | físico de Wade Meridian (`personajes.md`) | — | en cap-13, sin nombre, en la foto (ficha) |
+| Viedma | Viedma | capital de Río Negro | — | |
+| la ruta 3 | la ruta (3) | de Viedma a San Antonio Oeste | — | |
+| San Antonio Oeste | San Antonio Oeste | ciudad sobre la bahía de San Antonio; el hotel y el hospital | — | sin abreviar; distinto de San Antonio Este (el puesto, el recibo) |
+| el hospital de San Antonio Oeste | el hospital de San Antonio Oeste; la guardia | donde llevan a Pedro | — | sin nombre en página (el real: Hospital «Dr. Aníbal Serra», `dossiers/cap-13.md`) |
+| la barranca | la barranca | la costa alta del otro lado de la boca de la caleta; huella de ripio sobre tosca por el borde | — | `dossiers/cap-13.md`; ficha de cap-13 |
+| el caserío | el caserío | el de la boca de la caleta, al pie de la barranca | — | sin nombre en página (el real: Punta Mejillón, `dossiers/cap-13.md`) |
+| la restinga | la restinga | el piso de tosca que deja la bajamar al pie de la barranca | — | |
+| la carta vieja del golfo | la carta (náutica) | la carta del golfo San Matías de Pedro | — | `decisiones.md` 2026-11-12 (deriva de cap-15, A-2: queda en la guantera) |
+| la tabla de mareas | la tabla de mareas | la que Pedro lleva doblada dentro de la carta | — | ficha de cap-13 |
+| cuarta | cuarta (de rumbo) | la treintaidosava parte del círculo de la rosa, en boca de Pedro | — | «Dos cuartas a babor» (ficha de cap-13); un símil naval por capítulo como mucho |
+| amnesia global transitoria | «amnesia global transitoria» | el diagnóstico de la guardia (PF-07), que sale de un parte de Pedro que no termina | — | en minúscula |
+| la 23 | la 23 | la ruta de San Antonio Oeste a Bariloche | — | «Por la 23», sin «ruta» |
+| What are you carrying? | «*What are you carrying?*» | lo que pregunta Hollis en la barranca | — | en cursiva, sin traducir |
+| Leave it | «*Leave it*» | lo que dice Hollis al irse | — | en cursiva, sin traducir |
+| el correntino | el correntino | Montiel, visto por Lucía en la ausencia; sin nombre en página | — | ficha de cap-13 |
+| el caballero de mayo | «el caballero de mayo» | Olaciregui, en el recado del vecino; para Tomás, «el visitante» | — | ficha de cap-14; no confundir con «el caballero» de cap-06, que es Hollis en la panadería |
+| el hombre de los guantes | el hombre de los guantes | Ibarra, visto por Tomás; sin nombre en página | — | Tomás no sabe su nombre |
+| el internacional | el internacional | el colectivo internacional que va a Osorno por la ruta y pasa antes del alba | — | ficha de cap-14; minúscula |
+| Osorno | Osorno | ciudad de Chile, destino del internacional | — | |
+| la terminal (de Bariloche) | la terminal | la terminal de ómnibus de Bariloche, con buzón | — | femenino |
+| el azucarero | el azucarero | el de la mesa de Tomás, encima de la carta | — | masculino; nunca «la azucarera» (`lugares.md` §5) |
+| té en hebras | té en hebras | el regalo de Olaciregui por los noventa de Tomás | — | |
+| la silla de la cabecera | la silla de la cabecera | la que no usa nadie en la mesa de Tomás | — | |
+| el muelle de tablas | el muelle de tablas | el de Tomás, al pie del camino de piedras | — | el del vecino está del otro lado de la punta |
+| nudo de turista | nudo de turista | dos medios nudos, uno encima del otro | — | ficha de cap-14 |
+| Comunidad del Umbral | la Comunidad del Umbral | el grupo de Ismael; su canal de videos | — | «el Umbral» a secas; «cruzar el Umbral» con mayúscula |
+| Hermanos Mayores | los Hermanos Mayores | a quienes el Umbral dice obedecer | — | mayúsculas |
+| la vigilia del solsticio | la vigilia del solsticio | la del Umbral, «arriba, en el cerro», el domingo 21/6 a las cinco y veinticuatro | — | la página no nombra el Uritorco |
+| Julián Acosta | Julián (Acosta) | el chico del video del Umbral, de Rosario; hermano de Nadia | — | |
+| Nadia Acosta | Nadia Acosta | enfermera de Rosario, hermana de Julián; le escribe a Lucía | — | |
+| el mirador del circuito | el mirador (del circuito) | sobre el lago Moreno, en el Circuito Chico | — | ficha de cap-15 |
+| la llave de las plantas | la llave (de las plantas) | la de la puerta de atrás de vidrio de Dina Huapi, con una cinta verde | — | «por las plantas»; P-069 |
+| el inalámbrico | el inalámbrico | el teléfono fijo de la cocina del ahumadero | — | |
+| la de la tele | «la de la tele» | cómo llaman a Lucía | — | fichas de cap-14 y cap-15 |
+| Los Coihues | Villa Los Coihues; Los Coihues | donde está la cabaña que alquila Pedro | — | fichas de cap-08 a cap-10 |
+| táper | táper | recipiente de plástico | — | única forma: «tupper» prohibido |
+| Ingeniero Jacobacci | Ingeniero Jacobacci (Jacobacci) | pueblo de la Línea Sur, en Río Negro; la hostería donde Lucía para del 28/5 al 3/6 (INVENCIÓN NUESTRA, fuera de página) | — | `decisiones.md`, deriva de cap-15, A-2; si una ficha lo nombra, «los días de Jacobacci» |
+| el López | el López | el cerro López | — | |
+| la figura 3 (de la heladera) | la figura 3 | la figura 3 de los portales, impresa, en la heladera de Gastón con el imán de una pizzería (P-508) | — | fichas de cap-10 y cap-15 (que escriben «la figura tres»); grafía como «la figura 3» de cap-05: minúscula y cifra |
+| material Z | material Z; Z | el objeto en las notas de Richter (HS-10) | epígrafe de cap-08 | «material Z» en minúscula, Z sola en mayúscula y sin comillas; el nombre es del técnico («El técnico lo llama Z»); Richter lo presenta como «Catalizador recuperado de un submarino.» |
+| el técnico (notas de Richter) | el técnico | Vogel con su identidad argentina (HS-10) | epígrafe de cap-08 | nunca se nombra en los epígrafes; «el técnico que manda la Aeronáutica» |
+| el ayudante joven | el ayudante joven | Brandt en las notas de Richter | epígrafe de cap-08 | sin nombre; «no dice una palabra» |
+| el de la Marina | el de la Marina | Zubiría en las notas de Richter | epígrafe de cap-10 | nunca «capitán» (HS-10, Límite); una sola vez «Z.», en la nota del 20.10.51 (epígrafe de cap-14) |
+| H. L. | H. L. | las iniciales que Richter cree oír a la muchacha (Hanna Lewin) | epígrafe de cap-13 | con punto y espacio; «la muchacha» en las notas |
+| la 41 | la 41 | la caja de plomo de Z. en las notas de Richter; en 2026, H-41 | epígrafe de cap-14 | número en cifra, sin la H en 1951 |
+| el pozo | el pozo | el pozo de roca de Huemul rellenado con hormigón en marzo de 1951 (HECHO; PF-08) | epígrafe de cap-15 | minúscula |
+| notas de Richter | las notas de Richter; el manuscrito | las once hojas en letra alemana antigua del lote (P-075); en castellano, los epígrafes de la Parte Dos | epígrafe de cap-08 | sin firma: la página nunca dice «Richter»; fechas a la alemana con dos cifras de año («17.11.49.»), horas con punto, números en cifras |
+
+## Archivado: términos del texto de cap-08 a cap-15 de la primera escritura de la Parte Dos (`.thrash/parte-dos-v1/`)
+
+> **Reescritura de la Parte Dos, 2026-11-12** (`decisiones.md`, «Reescritura de la Parte Dos desde `informes/evaluacion-parte-2.md`»). El texto cerrado de cap-08 a cap-15 se archivó. Las filas que siguen son las que se agregaron al cerrar ese texto, tal cual: describen la página archivada y no son canon. Los términos que vienen de la biblia o de las fichas rehechas (personajes, lugares, frases que se repiten, los términos de los epígrafes de la Parte Dos) se copiaron a la tabla principal, con la primera aparición en «—» hasta que el capítulo reescrito la fije. Quedan solo aquí, porque existían solo en el texto archivado: *meu fillo*, Comodoro Py, el nombre «Museo de los Submarinos» y sus carteles, Quequén, Miramar y la 88, la valija del contador y el disco de verificación (la ficha de cap-12 dice «el Geiger portátil del grupo y su fuente de verificación de cesio»), el escribiente, la brújula de mano, babor y estribor como lados del auto, Sävström, la cabaña de Kreimer, Ramón, Prefectura, la *Victoria*, la camioneta de reparto, el usuario de invitado.
+
+| término | grafía canónica | qué es | primera aparición | notas (variantes prohibidas, tratamiento, cursiva) |
+|---|---|---|---|---|
 | *meu fillo* | *meu fillo* | «mi hijo» en gallego; como Javier llama a Pedro | cap-11 | en cursiva; Rosa dice «mi hijo», en castellano |
 | *Wer einen Mann sucht, sucht keine Kiste* | «*Wer einen Mann sucht, sucht keine Kiste*.» | la frase de Vogel que Javier dice en alemán en Los Tilos (P-021) | cap-11 | texto que se repite idéntico, en cursiva; la traducción del teléfono, sin cursiva: «Si buscas un hombre, no buscas una caja» (cap-11) |
 | las fotocopias (de Rosa) | las fotocopias (del cuaderno) | copia del cuaderno de Rosa que ella tenía hecha «por si el doctor las pedía» y le da a Lucía en un sobre de papel madera | cap-11 | llegan «Hasta el viernes» (15/5/2026): tienen marzo y el 28/3; no tienen la entrada del 17/5 (la frase alemana), que está solo en el original (`decisiones.md`, deriva de cap-11 v2, A-6) |
@@ -367,11 +444,3 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | táper | táper | recipiente de plástico | cap-08 | única forma: «tupper» prohibido (cap-15 v11 lo corrigió, `decisiones.md` deriva de cap-15, notas N-3 y N-4); en cap-15, el de las lentejas de Susana: «—De un táper.» |
 | Ingeniero Jacobacci | Ingeniero Jacobacci (Jacobacci) | pueblo de la Línea Sur, en Río Negro; la hostería donde Lucía para del 28/5 al 3/6 (INVENCIÓN NUESTRA, fuera de página) | — | `decisiones.md`, deriva de cap-15, A-2; si una ficha lo nombra, «los días de Jacobacci» |
 | el López | el López | el cerro López | cap-15 | en boca de Gastón |
-| material Z | material Z; Z | el objeto en las notas de Richter (HS-10) | epígrafe de cap-08 | «material Z» en minúscula, Z sola en mayúscula y sin comillas; el nombre es del técnico («El técnico lo llama Z»); Richter lo presenta como «Catalizador recuperado de un submarino.» |
-| el técnico (notas de Richter) | el técnico | Vogel con su identidad argentina (HS-10) | epígrafe de cap-08 | nunca se nombra en los epígrafes; «el técnico que manda la Aeronáutica» |
-| el ayudante joven | el ayudante joven | Brandt en las notas de Richter | epígrafe de cap-08 | sin nombre; «no dice una palabra» |
-| el de la Marina | el de la Marina | Zubiría en las notas de Richter | epígrafe de cap-10 | nunca «capitán» (HS-10, Límite); una sola vez «Z.», en la nota del 20.10.51 (epígrafe de cap-14) |
-| H. L. | H. L. | las iniciales que Richter cree oír a la muchacha (Hanna Lewin) | epígrafe de cap-13 | con punto y espacio; «la muchacha» en las notas |
-| la 41 | la 41 | la caja de plomo de Z. en las notas de Richter; en 2026, H-41 | epígrafe de cap-14 | número en cifra, sin la H en 1951 |
-| el pozo | el pozo | el pozo de roca de Huemul rellenado con hormigón en marzo de 1951 (HECHO; PF-08) | epígrafe de cap-15 | minúscula |
-| notas de Richter | las notas de Richter; el manuscrito | las once hojas en letra alemana antigua del lote (P-075); en castellano, los epígrafes de la Parte Dos | epígrafe de cap-08 | sin firma: la página nunca dice «Richter»; fechas a la alemana con dos cifras de año («17.11.49.»), horas con punto, números en cifras |

@@ -44,14 +44,14 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-05: CORREGIR sin resolver (1, ver borradores/parte-1/cap-05-v6-mecanico.md) · cerrado-con-pendientes
 - cap-06: CORREGIR sin resolver (3, ver borradores/parte-1/cap-06-v6-mecanico.md) · cerrado-con-pendientes
 - cap-07: CORREGIR sin resolver (4, ver borradores/parte-1/cap-07-v6-mecanico.md) · cerrado-con-pendientes
-- cap-08: CORREGIR sin resolver (6, ver borradores/parte-2/cap-08-v12-mecanico.md) · cerrado-con-pendientes
-- cap-09: CORREGIR sin resolver (6, ver borradores/parte-2/cap-09-v6-mecanico.md) · cerrado-con-pendientes
-- cap-10: siembra perdida: P-015 · cerrado-con-pendientes
-- cap-08: CORREGIR sin resolver (4, ver borradores/parte-2/cap-08-v16-mecanico.md) · cerrado-con-pendientes
-- cap-11: CORREGIR sin resolver (2, ver borradores/parte-2/cap-11-v7-mecanico.md) · cerrado-con-pendientes
-- cap-12: CORREGIR sin resolver (3, ver borradores/parte-2/cap-12-v6-mecanico.md) · cerrado-con-pendientes
-- cap-13: BLOQUEANTE continuidad (2, ver borradores/parte-2/cap-13-v5-continuidad.md) · cerrado-con-pendientes
-- cap-13: CORREGIR sin resolver (8, ver borradores/parte-2/cap-13-v6-mecanico.md) · cerrado-con-pendientes
-- cap-13: CORREGIR sin resolver (5, ver borradores/parte-2/cap-13-v12-mecanico.md) · cerrado-con-pendientes
-- cap-08: BLOQUEANTE continuidad (1, ver borradores/parte-2/cap-08-v17-continuidad.md) · cerrado-con-pendientes
-- cap-15: CORREGIR sin resolver (2, ver borradores/parte-2/cap-15-v9-mecanico.md) · cerrado-con-pendientes
+- cap-08: CORREGIR sin resolver (6, ver borradores/parte-2/cap-08-v12-mecanico.md) · cerrado-con-pendientes · RESUELTO (Parte Dos archivada en .thrash/parte-dos-v1, 2026-11-12)
+- cap-09: CORREGIR sin resolver (6, ver borradores/parte-2/cap-09-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO (Parte Dos archivada en .thrash/parte-dos-v1, 2026-11-12)
+- cap-10: siembra perdida: P-015 · cerrado-con-pendientes · RESUELTO (Parte Dos archivada en .thrash/parte-dos-v1, 2026-11-12)
+- cap-08: CORREGIR sin resolver (4, ver borradores/parte-2/cap-08-v16-mecanico.md) · cerrado-con-pendientes · RESUELTO (Parte Dos archivada en .thrash/parte-dos-v1, 2026-11-12)
+- cap-11: CORREGIR sin resolver (2, ver borradores/parte-2/cap-11-v7-mecanico.md) · cerrado-con-pendientes · RESUELTO (Parte Dos archivada en .thrash/parte-dos-v1, 2026-11-12)
+- cap-12: CORREGIR sin resolver (3, ver borradores/parte-2/cap-12-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO (Parte Dos archivada en .thrash/parte-dos-v1, 2026-11-12)
+- cap-13: BLOQUEANTE continuidad (2, ver borradores/parte-2/cap-13-v5-continuidad.md) · cerrado-con-pendientes · RESUELTO (Parte Dos archivada en .thrash/parte-dos-v1, 2026-11-12)
+- cap-13: CORREGIR sin resolver (8, ver borradores/parte-2/cap-13-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO (Parte Dos archivada en .thrash/parte-dos-v1, 2026-11-12)
+- cap-13: CORREGIR sin resolver (5, ver borradores/parte-2/cap-13-v12-mecanico.md) · cerrado-con-pendientes · RESUELTO (Parte Dos archivada en .thrash/parte-dos-v1, 2026-11-12)
+- cap-08: BLOQUEANTE continuidad (1, ver borradores/parte-2/cap-08-v17-continuidad.md) · cerrado-con-pendientes · RESUELTO (Parte Dos archivada en .thrash/parte-dos-v1, 2026-11-12)
+- cap-15: CORREGIR sin resolver (2, ver borradores/parte-2/cap-15-v9-mecanico.md) · cerrado-con-pendientes · RESUELTO (Parte Dos archivada en .thrash/parte-dos-v1, 2026-11-12)
