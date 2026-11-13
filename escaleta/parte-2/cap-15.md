@@ -105,7 +105,8 @@ El lector aprende que la piedra de Ismael hace lo mismo que la astilla. Ninguna 
 ## Recordatorios
 - **Facundo** (cap-05): las papas.
 - **El manuscrito alemán** (cap-01): las fotos que no se leen.
-- **Iriarte** (cap-12): el clip.
+- **Iriarte**: el clip sale (evaluación de la parte-2, mejora 4: la leyenda de Hitler ya tuvo su escena en cap-12; `plan-general.md` §16.4). Iriarte vuelve recién en cap-36.
+- **El teléfono de Lucía** (cap-13, P-507; evaluación de la parte-2, mejora 1): es uno nuevo, con el número de siempre; la compra y el chip no entran en página. Está vacío: la planilla vuelve a ser solo papel. Que Wade tenga las fotos de sus hojas es una razón más para leer «Venga sola» como trampa (escena 3), en la cabeza de Lucía, sin explicarlo.
 - **Ismael** (cap-10): el video.
 - **El auto de Pedro y la guantera** (deriva de cap-13 v5, A-4): Lucía maneja el de Pedro por la 23; en la guantera queda la carta náutica, no el recibo: Pedro lo sacó a la mañana del jueves 28 (fuera de página). Si abre la guantera, media línea, sin comentario.
 - **La astilla** (deriva de cap-13 v5, A-5): la tiene Lucía, en el pañuelo, en el bolsillo del pantalón.

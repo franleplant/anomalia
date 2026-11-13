@@ -37,9 +37,9 @@ Ninguna frase de ejemplo de esta guía, de `lecciones.md`, de `voz-ancla.md`, de
 - Cada personaje se reconoce sin acotación: por el léxico de su oficio, por la velocidad, por cuánto habla y por lo que no oye (`biblia/personajes.md`). La réplica-firma de un personaje (en `personajes.md` o en un capítulo cerrado) no la dice otro: si la frase ya es de alguien, la réplica termina antes.
 - **Subtexto.** En las escenas cargadas los personajes hablan de otra cosa. La herida, la mentira y la necesidad de la ficha se ven en lo que evitan y en lo que hacen con las manos, nunca en la narración.
 - **Resistencia.** En cada conversación importante alguien no quiere decir, no quiere creer o quiere otra cosa. Nadie acepta lo extraordinario a la primera; *tenés razón*, *de acuerdo* y *entiendo* son raros. El diálogo sube y baja: alguien interrumpe, se equivoca, habla de más.
-- **Atribución.** La réplica sin acotación es del último que habló o del último nombrado; si hay duda, va el nombre. *Dijo* y *preguntó* por defecto, y muchas veces nada. La acotación es corta y de acto.
+- **Atribución.** La réplica sin acotación es del último que habló o del último nombrado; si hay duda, va el nombre. *Dijo* y *preguntó* por defecto, y muchas veces nada. La acotación es corta y de acto. Un párrafo nuevo de diálogo es otra voz: dos réplicas seguidas del mismo personaje van en un solo párrafo, con un acto en el medio si hace falta, y más que nunca en la acción.
 - Nadie explica lo que el otro ya sabe. Los antagonistas no cuentan su plan ni su filosofía: actúan, amenazan con poco y mienten.
-- **Más de una temperatura.** La réplica de una o dos palabras que cierra el intercambio es un recurso, no el modo del libro. En cada conversación larga alguien habla de más, deja una frase sin remate, contesta otra cosa o pregunta dos veces. Los registros que no son el de los protagonistas (`personajes.md`: Gastón habla de más y sin remate; Kreimer, en frases largas de profesor; Malena, con preguntas que deja abiertas) no se recortan a la réplica seca.
+- **Más de una temperatura.** La réplica con remate (la de una o dos palabras que cierra el intercambio con ingenio: *—Usted anota todo. —Lo que se puede.*) es un recurso, no el modo del libro: una por escena como mucho, entre todos los que hablan. Es sobre todo de Lucía y de Pedro; un secundario la usa una vez por capítulo como mucho, porque si todos contestan con la misma economía ingeniosa el libro tiene una sola voz. En cada conversación larga alguien habla de más, deja una frase sin remate, contesta otra cosa o pregunta dos veces. Los registros que no son el de los protagonistas no se recortan a la réplica seca, y no comparten marca (`personajes.md`): la oración larga que se corta en «…» o que le corta otro es solo de Gastón; Kreimer habla en frases largas de profesor que siempre terminan y, si lo interrumpen, retoma; Malena se marca por el dato exacto y el papel leído entre comillas, y pregunta de a una y espera (con su padre, las preguntas cerradas seguidas).
 - **El eco** (la réplica que retoma la palabra del otro para darla vuelta), uno por capítulo como mucho, y nunca en boca de Kreimer, Gastón ni Malena. *Por eso* como réplica entera o como remate, una vez por Parte. La réplica con gracia de molde reconocible (*Eso no es una respuesta. Es un…*), una vez en el libro. Retomar la frase cortada con *—…que…* es de Kreimer.
 - Fuera el español de doblaje: *¿Qué sucede?*, *Maldición*, *Bien hecho*, y *¿Estás bien?* o *Lo siento* de reflejo.
 - Lunfardo y malas palabras con mesura, en boca de quien las diría.
@@ -69,6 +69,9 @@ Los protagonistas hacen más de lo que reciben: buscan, preguntan, mienten, sigu
 
 ### 2.4 El tiempo se resume
 Las transiciones se cuentan en una frase: «Dos días después…», «El jueves volvió a Bariloche». Viajes, esperas, trámites y días sin novedad no se dramatizan. Pagar, firmar, comprar, vender, alquilar o cambiar una cerradura van en una frase con su resultado, salvo que sean el conflicto de la escena; el procedimiento de manos que no deja pista (cómo sale un cilindro) no entra. Borges resume años en una frase («Emma, desde 1916, guardaba el secreto»); el libro también: un pasado entero cabe en una oración con una fecha y un acto. Se dramatiza solo lo que cambia algo.
+- **Autos, llaves y rutas.** Quién maneja qué auto, dónde queda estacionado, de quién son las llaves, por qué ruta se va, qué agencia no alquila: una frase, salvo que sea el conflicto de la escena. El lector no acompaña el traslado: llega con el personaje.
+- **La prueba que se repite.** De una serie (tres experimentos, tres agencias, tres llamadas), la primera va en escena; las demás, en una frase de resumen y el único renglón que cambia algo.
+- **Gestos de oficio en cadena** (se saca los guantes, anota, dobla, guarda en el bolsillo de adentro): uno por momento, el que hace algo; la cadena de gestos traba la escena aunque cada frase fluya.
 
 ### 2.5 Mirar y pensar: poco, corto y pedido
 Los tramos donde el personaje mira, recuerda o piensa sin actuar son la excepción. Los pide la ficha, van donde la escena respira (nunca en la acción) y duran un párrafo, unas 150 palabras como mucho. El razonamiento se da una vez, cuando el personaje lo necesita, y termina en lo que decide. No se narra como una cuenta que sigue sola, se para o da el mismo resultado: la conclusión se ve en lo que el personaje hace, y elegir no saber también es un acto. Un bloque de procedimiento técnico (cortar una muestra, esperar en un hall) no pasa de unas 200 palabras sin una presión que lo empuje; sin presión, queda en lo que deja la pista.
@@ -76,6 +79,7 @@ Los tramos donde el personaje mira, recuerda o piensa sin actuar son la excepci�
 ### 2.6 Sin recapitulaciones ni andamio
 - Nadie repasa lo que el lector ya tiene: las pruebas, quién sabía qué, cómo pudo pasar algo, un documento ya leído. Un personaje que reaparece vuelve con un acto, no con un resumen. El capítulo no abre repitiendo la medición, el dato o la réplica con que cerró el anterior: arranca después.
 - El narrador no señala la siembra, no subraya la coincidencia, no ata lo que la escena ya puso junto y no le resuelve al lector un misterio antes que al personaje. Una siembra vuelve torcida, tarde o en otra boca.
+- La escena no se anuncia: nada de la oración que dice lo que el personaje busca antes de buscarlo (*Quería una prueba que cualquiera pudiera ver.*) ni de la que explica después un dato que el lector ya tiene. Ningún personaje le recuerda al lector sus hilos enumerando apariciones (*El de la nevada. El de Necochea.*), y la comparación punto por punto con algo ya leído (síntoma por síntoma, hasta *cuatro de cuatro*) no se escribe: el personaje ve la coincidencia, actúa, y el lector la arma.
 - El antagonista entra cordial y se lo descubre por lo que hace.
 
 ### 2.7 Exposición
@@ -131,6 +135,8 @@ El tiro, el golpe y la muerte se cuentan con el acto y el lugar del cuerpo, en l
 ### 3.9 Las visiones del objeto
 Cuando el objeto le muestra a alguien lo que grabó (`biblia/sistema.md`), la visión es corta y concreta: de 40 a 120 palabras, de dos a cinco imágenes que se pueden tocar, cada una de alguien, la que hiere al final. Se corta en seco con el costo. La única visión larga (hasta unas 300 palabras) es la de cap-08. Ninguna resuelve nada sola, y sus pistas respetan `biblia/revelaciones.md`.
 
+La visión se escribe en escena, desde adentro de quien la ve: fragmentos sensoriales en el orden en que llegan, como si pasaran ahora, sin *después cambió* ni *y me fui de ahí*. Si quien la vio la cuenta después a otro (porque el punto de vista es del que escucha), va en su voz y en réplicas cortas que se cortan, con el que escucha actuando o interrumpiendo al menos una vez; nunca párrafos seguidos de relato en estilo indirecto. Lo que el lector ya vio se resume en una frase.
+
 ---
 
 ## 4. Fluidez
@@ -174,7 +180,7 @@ Cada capítulo hace al menos una promesa o paga una, y deja al lector sabiendo a
   - **Tomás** (lanchero chilote, noventa años): el agua, la madera, la luz en la ladera; mide el tiempo por la luz y por el cuerpo; trata de usted hasta a la gata y vuelve trámite lo sobrenatural. Esquiva con cortesía.
   - **Javier** (1945, diecisiete años): hijo de pescador, frases simples; obedece antes de pensar.
   - **Abigail** (epílogo): piensa por capas de traducción y mide con instrumentos.
-- **Tics con dueño** (prohibidos en los demás): anotar la hora y pedir otra medición, Lucía; mirar la puerta, sentarse de cara a la salida, la guardia de las cuatro y «Afirmativo» (una vez por Parte), Pedro; retomar la frase cortada y limpiarse los anteojos para ganar tiempo, Kreimer; corregir los relojes, la loza buena y la gata en la falda, Tomás; contar con los dedos, Javier; la birome verde y el cuaderno azul, Rosa; tomar el pulso, Nadia; dar la mano con las dos, Olaciregui; acomodarse el guante dedo por dedo, Ibarra; los guantes y el agua sin gas, Caroline; el teléfono boca abajo, Valeria; contar gente con el dedo, Funes; fotografiar con una regla al costado, Malena; tocar la piedra con dos dedos, el Umbral. Llevarse la mano a una gorra que no tiene es de Javier, una vez en el libro (cap-02). Sin dueño, una vez por Parte: doblar un papel por sus dobleces, el papel *doblado en cuatro*, *a un palmo*, la mano en el hombro de otro, mirarse las manos, reírse por la nariz, el objeto en el bolsillo contra otro objeto. Cada manía, una o dos veces por capítulo, y solo donde hace algo.
+- **Tics con dueño** (prohibidos en los demás): anotar la hora y pedir otra medición, Lucía; mirar la puerta, sentarse de cara a la salida, la guardia de las cuatro y «Afirmativo» (una vez por Parte), Pedro; retomar la frase cortada y limpiarse los anteojos para ganar tiempo, Kreimer; la oración larga que se corta en «…», Gastón; corregir los relojes, la loza buena y la gata en la falda, Tomás; contar con los dedos, Javier; la birome verde y el cuaderno azul, Rosa; tomar el pulso, Nadia; dar la mano con las dos, Olaciregui; acomodarse el guante dedo por dedo, Ibarra; los guantes y el agua sin gas, Caroline; el teléfono boca abajo, Valeria; contar gente con el dedo, Funes; fotografiar con una regla al costado, Malena; tocar la piedra con dos dedos, el Umbral. Llevarse la mano a una gorra que no tiene es de Javier, una vez en el libro (cap-02). Sin dueño, una vez por Parte: doblar un papel por sus dobleces, el papel *doblado en cuatro*, *a un palmo*, la mano en el hombro de otro, mirarse las manos, reírse por la nariz, el objeto en el bolsillo contra otro objeto. Cada manía, una o dos veces por capítulo, y solo donde hace algo.
 - El guante que se saca es un acontecimiento, escrito en la acción y sin comentario: Ibarra, una vez en el libro (cap-10); Caroline, en cap-33 y en cap-37.
 
 ### 5.3 Acción legible
@@ -187,16 +193,25 @@ El lector sabe siempre dónde está cada uno y qué tiene en las manos. Una acci
 - El objeto nunca resuelve con una regla que el lector no vio (Primera Ley, `biblia/layout.md`) ni rompe `biblia/sistema.md`.
 
 ### 5.5 Temperatura
-El libro no tiene una sola temperatura. Cada capítulo tiene al menos una escena con conflicto abierto (alguien levanta la voz, se va, rompe algo, habla de más), y nunca van tres escenas seguidas en el mismo registro. La subida no se baja en la línea siguiente: el que dijo lo que siente no lo corrige con un chiste, un dato o un gesto que lo desmiente. Las muletillas de la calma (*sin apuro*, *de a uno*, *despacio*, *lo dejó ahí*) van una vez cada una por capítulo.
+El libro no tiene una sola temperatura. Cada capítulo tiene al menos una escena con conflicto abierto (alguien levanta la voz, se va, rompe algo, habla de más), y nunca van tres escenas seguidas en el mismo registro. La subida no se baja en la línea siguiente: el que dijo lo que siente no lo corrige con un chiste, un dato o un gesto que lo desmiente. Los golpes de una Parte (un ataque, una pérdida, una mala noticia) no suenan igual: después de un golpe, el que lo recibe no contesta con una réplica con remate, y en cada Parte, después de al menos uno, pierde la frase en la página (5.6). Las muletillas de la calma (*sin apuro*, *de a uno*, *despacio*, *lo dejó ahí*) van una vez cada una por capítulo.
 
 ### 5.6 La emoción no se nombra
-En la narración la emoción se muestra: un acto desplazado, la percepción que cambia, un estallido sin explicación, lo que no se dice, el ritmo que se quiebra, un objeto que una escena anterior cargó, el indirecto libre con las palabras del personaje. En el diálogo, alguien puede decir *tengo miedo*.
+En la narración la emoción se muestra: un acto desplazado, la percepción que cambia, un estallido sin explicación, lo que no se dice, el ritmo que se quiebra, un objeto que una escena anterior cargó, el indirecto libre con las palabras del personaje. En el diálogo, alguien puede decir *tengo miedo*. El sentimiento dicho por un objeto interpuesto (el táper, el cierre de la campera, la llave con cinta) va una vez por capítulo como mucho: las otras veces se ve en un acto o se le escapa en una frase.
 
 ### 5.7 Aperturas y cierres
 - La primera línea del capítulo ya tiene el conflicto (una acción, una réplica, un documento); el lugar y la hora llegan adentro. Las aperturas no son siempre del mismo tipo.
-- El cierre es de uno de estos tipos: en mitad de una acción, una línea de diálogo, una decisión, un peligro, un dato nuevo, una pregunta precisa, un documento, una imagen (nunca la postal del paisaje) o una consecuencia que deja respirar. Dos capítulos seguidos no cierran con el mismo tipo. Ninguno abre ni cierra con una luz que se mueve en la oscuridad. El cierre callado sobre un objeto (guardarlo, tenerlo en la mano, dejarlo en la mesa, mirarlo) o en anotar una cifra va una vez por Parte. De dos capítulos seguidos, uno como mucho termina callado o en un no decir, y al menos dos por Parte cierran con una línea de diálogo que abre algo o con una acción a medias. Cuando hay gancho, es la última línea.
+- El cierre es de uno de estos tipos: en mitad de una acción, una línea de diálogo, una decisión, un peligro, un dato nuevo, una pregunta precisa, un documento, una imagen (nunca la postal del paisaje) o una consecuencia que deja respirar. Dos capítulos seguidos no cierran con el mismo tipo. Ninguno abre ni cierra con una luz que se mueve en la oscuridad. El cierre callado sobre un objeto (guardarlo, tenerlo en la mano, dejarlo en la mesa, mirarlo) o en anotar una cifra va una vez por Parte. De dos capítulos seguidos, uno como mucho termina callado o en un no decir, y al menos dos por Parte cierran con una línea de diálogo que abre algo o con una acción a medias. La forma cuenta aparte del tipo: la mitad de los capítulos de una Parte como mucho termina en una réplica en el último renglón, nunca tres seguidos, y la frase aforística de cierre (*Ahora sabían dónde no estaba.*) es la misma forma con otra ropa. Cuando hay gancho, es la última línea.
 - Los finales de escena de un capítulo no rematan todos igual. La negación como remate (*Lucía no lo dijo.*) y el no decir como cierre de escena (la pregunta que alguien tiene y no hace, la que el otro no contesta), uno entre los dos por capítulo.
 - Cuando el punto de vista se queda solo al final de una escena, sigue con su próximo acto; si hace falta, antes va una oración con lo único nuevo que notó. Nada del repaso de lo que el lector acaba de ver o leyó en capítulos anteriores, ni la oración redonda que lo interpreta, ni el objeto cargado que no saca. Si no hay acto suyo, el del otro.
+
+### 5.8 Los recursos se gastan entre capítulos
+Un motivo cuenta en la Parte, no en el capítulo: lo que funciona una vez es tic a la tercera. Antes de repetir un recurso de otro capítulo, se cuenta en la Parte; si ya está, la vuelta llega cambiada o no llega.
+- **La pregunta por la comida** (*¿Estás comiendo?*, el táper, la olla), una vez por Parte, en boca de la familia.
+- **El costo del objeto en el cuerpo** se repite en cada uso, porque es la regla, pero no con las mismas palabras: cada fórmula del regreso (la boca seca, la sed, los vasos de agua, las manos que contestan tarde) va una vez por Parte. Pesa más lo que el personaje ya no puede hacer que el síntoma.
+- **La coreografía de la medición** (el cronómetro, la aguja, anotar, la planilla leída desde el otro lado de la mesa): cada gesto con su frase, una vez por Parte; la segunda medición entra por el número.
+- **Pedro.** Mirar la puerta, sentarse de cara a la salida o contar salidas, una vez por capítulo como mucho y nunca para cerrar un párrafo. El símil naval, uno por capítulo: su oficio se ve más en qué mira que en con qué compara.
+- **El amago** (ir a decir algo y no decirlo, la frase armada que no sale) es el mismo pulso cada vez: una vez por hilo, y la vez siguiente el hilo se mueve.
+- **La acción repetida.** *Dos veces* (*lo leyó dos veces*, *lo dijo dos veces*), una por capítulo como mucho; releer se muestra por lo que el personaje encuentra la segunda vez.
 
 ---
 
@@ -250,10 +265,10 @@ Solo máximos. Ninguna fila es una meta.
 | oración de más de 40 palabras | 3, fuera de la acción |
 | tramo de mirar o pensar sin actuar | los que pida la ficha, de unas 150 palabras cada uno |
 | cada palabra de 1.2 | 1 (y 8 en el libro) |
-| adjetivo que personifica un objeto; lista heterogénea de tres cosas o más; aparte irónico sobre una institución (solo Lucía o un documento); comparación de molde; gesto de manual; eco; relativa en *que no era*; fragmento sin verbo para efecto; cada muletilla de calma | 1 cada uno |
+| adjetivo que personifica un objeto; lista heterogénea de tres cosas o más; aparte irónico sobre una institución (solo Lucía o un documento); comparación de molde; gesto de manual; eco; relativa en *que no era*; fragmento sin verbo para efecto; cada muletilla de calma; sentimiento por objeto interpuesto (5.6); réplica con remate de un secundario; *dos veces*; gesto de guardia de Pedro; símil naval (5.8) | 1 cada uno |
 | negación de remate o no decir como cierre de escena | 1 entre los dos |
 | cifra exacta en el presente fuera de la cifra del capítulo; la misma cifra | 1 por escena; 2 |
-| párrafo de una sola línea | 1 por escena |
+| párrafo de una sola línea; réplica con remate (1.3) | 1 por escena cada uno |
 | colas en *sin* al final de la oración (*sin mirar*) | 3 |
 
 | qué | máximo por Parte |
@@ -263,7 +278,8 @@ Solo máximos. Ninguna fila es una meta.
 | cierre callado sobre un objeto o en anotar una cifra; cierre en una mirada (5.7) | 1 cada uno |
 | apertura o cierre con una luz que se mueve en la oscuridad | 0 |
 | *con (la) voz de* + oficio (*con voz de dar novedades*) | 1 |
-| un mismo gesto firma o frase-marca (5.2, sin dueño); *Por eso* como réplica o remate | 1 cada uno |
+| un mismo gesto firma o frase-marca (5.2, sin dueño); *Por eso* como réplica o remate; la pregunta por la comida; cada fórmula del costo del objeto; cada gesto de la medición (5.8) | 1 cada uno |
+| capítulos que terminan en una réplica en el último renglón (5.7) | la mitad, nunca 3 seguidos |
 | «Afirmativo» o «Negativo» | 1 |
 | apertura de escena de Lucía con la temperatura; escenas con el cronómetro | 1; 2 |
 | *el Estado* como sujeto de una ironía | 1 |
