@@ -108,6 +108,7 @@ El lector aprende que Javier, en 1945, desobedeció la orden de no mirar (dicho 
 - **Ismael y la caravana** (cap-23): la caravana en el teléfono de Valeria, con velas.
 - **Silvia** (recuerdo): la ventana del departamento, la foto, al escribir la nota (un renglón).
 - **Tomás** (cap-27): su voz grabada.
+- **El acta del 20 de junio** (cap-18; deriva de cap-18 v3, A-3, A-5, A-11): la labró Valeria («Lugar: pabellón portón de carga», «Causante: Freire, Pedro. CN (R)», hora de ingreso 21.08, «Sin elementos», la observación de Pedro «Que pedí los legajos por nota.»), firmada por Pedro, «V. Medina, TN» y Olaciregui, que vio la hora de ingreso y la llamó «Bien labrada». El cabo anotó el nombre de Pedro a la entrada. Valeria sabe que Pedro leyó su propio renglón en la hoja de bautismos y que el legajo de Zubiría viajó el lunes 22 desordenado, fuera de la caja 31. La declaración del 13/7 parte de esa acta: «Sin elementos» es lo que Pedro tiene que desmentir con las fotos.
 
 ## Exposición
 1. **NECESARIO:** la Custodia planea sacar el núcleo con una barcaza que tiene rampa, eslingas y malacate, por la huella y no por la playa de abajo (angosta, cae a pique, la rampa apoya mal, se ve desde enfrente), para hundirlo en lo hondo del lago; el plan no tiene fecha: espera el túnel entibado de nuevo, para fin de mes. Vía: documento (el plan de Valeria, en papel cuadriculado), en conflicto (la deserción).

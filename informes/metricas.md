@@ -21,9 +21,10 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 | cap-14 | 1933 | 0.74 | 13.2 | 0.61 | 26.1 | 1.0 | 0.18 | 0.52 | 0.52 | 0.52 | 0.0 | 4 | 164 | narración | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, lexico_1k↑, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-15 | 2223 | 0.74 | 12.4 | 0.66 | 26.1 | 0.93 | 0.36 | 0.0 | 0.0 | 0.0 | 0.45 | 4 | 367 | diálogo | documento+pregunta+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, mente_1k↑, ref:mente_1k↓ |
 | cap-16 | 2999 | 0.6 | 12.3 | 0.59 | 18.7 | 1.05 | 0.43 | 0.0 | 0.0 | 1.0 | 0.0 | 3 | 644 | diálogo | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, cautelas_1k↑, ref:cautelas_1k↑, ref:mente_1k↓, extensión<70% |
-| cap-17 | 3539 | 0.71 | 13.4 | 0.56 | 19.4 | 1.06 | 0.22 | 0.57 | 0.0 | 0.0 | 0.0 | 4 | 560 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:lexico_1k↓, ref:mente_1k↓ |
-| **media** | | | 12.63 | 0.63 | 22.8 | 0.99 | 0.28 | 0.28 | 0.12 | 0.31 | 0.09 | | | | | |
-| **σ** | | | 1.79 | 0.05 | 7.31 | 0.11 | 0.12 | 0.34 | 0.2 | 0.33 | 0.17 | | | | | |
+| cap-17 | 3531 | 0.71 | 13.5 | 0.56 | 19.4 | 1.06 | 0.22 | 0.57 | 0.0 | 0.0 | 0.0 | 4 | 562 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:lexico_1k↓, ref:mente_1k↓ |
+| cap-18 | 4008 | 0.73 | 12.6 | 0.66 | 28.4 | 0.87 | 0.15 | 0.0 | 0.0 | 0.25 | 0.25 | 5 | 506 | documento | diálogo+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| **media** | | | 12.64 | 0.63 | 23.09 | 0.98 | 0.27 | 0.26 | 0.11 | 0.31 | 0.1 | | | | | |
+| **σ** | | | 1.74 | 0.05 | 7.22 | 0.11 | 0.12 | 0.33 | 0.2 | 0.32 | 0.17 | | | | | |
 | **referencia humana** | | | 24.8 | 0.58 | 122.5 | 0.53 | 0.0 | 1.17 | 1.17 | 0.0 | 3.5 | | | | | |
 
 ## Léxico del §1.2 en el libro (más de 8 usos en total es demasiado)
@@ -46,3 +47,4 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 - cap-13: léxico - · cautelas casi×1
 - cap-14: léxico quizá×1 · cautelas quizá×1
 - cap-16: léxico - · cautelas casi×3
+- cap-18: léxico - · cautelas parecía×1

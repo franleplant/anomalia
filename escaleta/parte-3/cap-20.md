@@ -15,7 +15,7 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de 
 - **Viernes 26.** El bar de un hotel céntrico (mármol, ruido); Malena en una mesa del fondo con el teléfono; Olaciregui y Caroline en otra.
 - **Sábado 27.** El mismo hotel, otra mesa: Caroline cita a Pedro.
 - **Domingo 28.** Estación Constitución: un bar de parados; el andén del tren a Mar del Plata; el tren.
-- **Qué hace el lugar.** Buenos Aires es el poder lejano: se decide todo sin que nadie vea el lago. Para Pedro, una ciudad de oficinas donde su apellido ya salió en un comunicado. Constitución, el tren a Mar del Plata, devuelve a Pedro a su domingo.
+- **Qué hace el lugar.** Buenos Aires es el poder lejano: se decide todo sin que nadie vea el lago. Para Pedro, una ciudad de oficinas donde ya salió un comunicado sobre él (sin su nombre: «un oficial superior en situación de retiro»; cualquiera de la casa sabe quién es). Constitución, el tren a Mar del Plata, devuelve a Pedro a su domingo.
 
 ## Extensión objetivo
 **Extensión objetivo**: 5.000 palabras
@@ -123,6 +123,7 @@ Ninguna pieza de la historia secreta se revela entera; HS-08 y HS-09 asoman por 
 - **El video que Malena no tiene** (cap-12): Pedro vio a Lucía guardar la memoria entre las hojas de la planilla y le dijo «Con esto le devuelven el concurso»; nadie habló de pasárselo a Malena (la oferta era del texto archivado; deriva de cap-12 v3 de la reescritura). Malena no sabe que existe. Si MARINO lo obliga a pagar con lo suyo (escena 1), el video no entra: no es suyo.
 - **«Anulación de la inercia»** (cap-12; deriva de cap-12 v5, A-1): si Caroline lo dice, Pedro vio el lápiz y el péndulo, y oyó a Lucía decirlo para el teléfono («No anula la inercia. La congela.»); para él no es un arma, y no la corrige.
 - **El fijo del ahumadero** (cap-15; deriva de cap-15 v6, A-1): la llamada del viernes 5 entró al teléfono de Pedro desde el inalámbrico del ahumadero, y las fotos, desde el teléfono de Lucía. Cuando Pedro entiende por dónde (beat 9), entiende también que saben dónde estuvo ella; no hace falta decirlo, y Lucía ya está en Capilla. Ninguna ficha da por hecho que la Custodia no conoce el ahumadero.
+- **Lo que dejó cap-18** (deriva de cap-18 v3, A-4, A-5, A-11): Pedro cree que lo siguieron hasta la casa de Tomás («Lo habían seguido hasta la puerta de Tomás.»), no que fue Malena; si aquí sospecha de ella por La Angostura, parte de que en el auto no lo pensó. Valeria leyó la hoja de bautismos entera, hasta el renglón «5/96. Freire, P. […] No apto por exceso de escrúpulo», y dejó el legajo de Zubiría fuera de la caja, con la cinta cortada; en su acta no consta. Su pregunta del andén («estaba dentro del procedimiento») sale de ahí: sabe qué leyó él. Olaciregui vio la hora de ingreso del acta y firmó igual. El comunicado del martes 23 no da el nombre de Pedro; un portal agrega San Antonio Oeste.
 
 ## Exposición
 - NECESARIO: MARINO era un oficial naval argentino. Entra por documento en fragmentos (el memo con la regla) y conflicto (Malena le pregunta qué sabe él).
