@@ -2323,3 +2323,33 @@ Lecciones de oficio del informe (§3): 1 (la regla se enseña antes en una prueb
 
 ## 2026-11-13 · Orquestador: extensión del libro
 La Parte Dos reescrita sacó NOTA 7 con 17.700 palabras (promedio 2.200 por capítulo, debajo del piso de 2.500 de `biblia/estilo.md` §2.8). Se acepta: la compresión es lo que pidió Fran (avanzar, economía) y lo que subió la nota. El libro proyecta ~90.000-110.000 palabras en lugar de 200.000. No se rellena para llegar; si la alfa encuentra escenas que faltan, se agregan por trama, no por cuenta.
+
+### cap-16 (Parte Tres), deriva de `borradores/parte-3/cap-16-v5-continuidad.md` (canónico = `capitulos/cap-16.md`; 0 BLOQUEANTES, 9 AJUSTA, ninguna ROMPE)
+
+Manda la página en los 9 AJUSTA: las fichas futuras ya parten de lo que está en página (verificado) y se suman dos recordatorios. Se corrige el capítulo en un punto de hecho (NOTA-1: en cap-00 no hay nadie de uniforme en el muelle de 1952), corrección sin juez, dos palabras, sin tocar anclas del ledger. **Costo:** no agrega escenas, personajes ni promesas; suma dos líneas de recordatorio en dos fichas.
+
+| fecha | decisión | alternativas descartadas | archivos afectados |
+|---|---|---|---|
+| 2026-11-13 | **A-1, lo que Tomás sabe de Pedro: manda la página.** Cap-21 (beats 5 y 6: «un caballero de la Armada», «la dejó creer que la carta era de un loco») y cap-27 (beat 3: «El chofer del 96 era su padre de usted») ya parten de ahí (verificado). | — | — |
+| 2026-11-13 | **A-2, lo que Pedro sabe de 1952 y del visitante: manda la página.** No sabe adónde fueron ni qué había en el cajón; cap-18 (beat 6: la ladera del croquis que «se parece» a la del martes 9, sin probarlo) y cap-20 no le dan más (verificado). | — | — |
+| 2026-11-13 | **A-3, 1996 en página: manda la página.** La pregunta «¿Quién es el viejo, señor?» entra por primera vez en cap-18 (beat 7), en la ruta, de noche, con el paquete de papel de diario ya abierto; cap-20 («Manejé. Esperé en el auto.») sigue. | Ponerla en cap-16 (edición creativa sobre un capítulo cerrado; la ficha la quería tapada por los datos de más, y la página la tapa). | escaleta/parte-3/cap-18.md (Recordatorios) |
+| 2026-11-13 | **A-4, Malena tiene una pista y graba: manda la página.** Cap-20 parte de ahí (beat 1 abre en «Te estoy grabando, eh.», su muletilla; beat 2: no encontró nada y vuelve a preguntar por el 96). | — | — |
+| 2026-11-13 | **A-5, Lucía solo sabe «Estoy en La Angostura.» / «Después le cuento.»: manda la página.** Cap-21 (beat 5) y cap-23 ya parten de ahí. | — | — |
+| 2026-11-13 | **A-6, Tomás y el vecino palearon juntos la ceniza en 2011.** Se suma como recordatorio en cap-30 (la casa del vecino con Tomás, hasta cap-32), sin volver a contar el volcán. | — | escaleta/parte-4/cap-30.md (Recordatorios) |
+| 2026-11-13 | **A-7, objetos nuevos de Pedro (prismáticos chicos, el ticket con la nota, el recibo en un folio, el auto alquilado): manda la página.** Los prismáticos de cap-30 y cap-32 pueden ser estos; ninguna ficha los contradice (verificado). | — | — |
+| 2026-11-13 | **A-8, «—Le aviso.» incumplido; «A usted lo conocen.»; «—El que lo trajo.»: manda la página.** Pedro le prometió a Tomás avisarle a Lucía y no lo hace hasta cap-20 (la mitad); Tomás le dice a Lucía en cap-21 que él le dijo que viniera ella. Coherente (verificado). | — | — |
+| 2026-11-13 | **A-9, la playa del martes es otra:** la de canto rodado del lado de la ruta, a un kilómetro de la casa; no la de la galería ni la del costado (cap-22, cap-32, cap-33). Ninguna ficha las confunde (verificado). | — | — |
+| 2026-11-13 | **NOTA-1, «que mandaba a los de uniforme» → «que mandaba a los otros»: se corrige el capítulo** (hecho: en cap-00 el de civil sube con *tres hombres de pocas palabras y zapatos de ciudad*, sin uniforme). **Pedido a continuidad:** la misma media línea en `quien-sabe-que.md` (fila de Pedro) y fuera la NOTA de `escaleta/estado-hilos.md`. | Leerlo como «la Marina en general» (Tomás estaba en la lancha y los vio; un testigo así no se equivoca de ropa). | capitulos/cap-16.md (vía corrección) |
+| 2026-11-13 | **NOTA-3, el 505 gris: manda la página.** El cap-06 canónico no da color al auto (L79: «un chofer, un muchacho de uniforme que no se bajó del auto»); si cap-18 o cap-27 lo nombran, es gris. **Pedido a continuidad:** el ancla de P-017 en el ledger cita un cap-06 anterior (*auto oscuro*, *el motor en marcha*): que cite la línea canónica. | — | escaleta/parte-3/cap-18.md (Recordatorios) |
+| 2026-11-13 | **Notas que quedan:** NOTA-2 («Me mandó una foto»: Pedro habla suelto) y NOTA-4 («de noche»: Pedro generaliza). Tolerables, sin acción. | — | — |
+
+### cap-16 (Parte Tres), deriva de `borradores/parte-3/cap-16-v6-continuidad.md` (canónico = `capitulos/cap-16.md`, cerrado con v11; 0 BLOQUEANTES, 9 AJUSTA, ninguna ROMPE)
+
+La v6 es idéntica a la v5 y los nueve AJUSTA son los mismos: valen las decisiones de la deriva de v5 (arriba). Verificado contra el canónico (v11, linaje v6 → v9 → v10 → v11): todas las citas de A-1 a A-9 siguen en página; los cortes de v10 (marcas de IA) no tocan ninguna. La corrección de NOTA-1 se había hecho en v7, pero el canónico se cerró desde v9 (copia de v6) y la perdió: se repite. **Costo:** cero escenas, personajes o promesas; media línea en el capítulo.
+
+| fecha | decisión | alternativas descartadas | archivos afectados |
+|---|---|---|---|
+| 2026-11-13 | **A-1 a A-9: manda la página; sin cambios nuevos en fichas.** Los recordatorios ya están en cap-18 (A-3, NOTA-3) y cap-30 (A-6); cap-20, cap-21, cap-22, cap-23, cap-27, cap-32 y cap-33 parten de lo que está en página (verificado en la deriva de v5). | Reabrir las fichas (no hay nada nuevo que agregar). | — |
+| 2026-11-13 | **NOTA-1, otra vez: «que mandaba a los de uniforme» → «que mandaba a los otros»: se corrige el capítulo** (corrección sin juez; la de v7 no llegó al canónico). | Dejarlo como «la Marina en general» (Tomás estaba en la lancha; no se equivoca de ropa). | capitulos/cap-16.md (vía corrección) |
+| 2026-11-13 | **NOTA-5, la edad de Tomás en la lancha: manda la página** («a los catorce, a los quince» dice desde cuándo era ayudante). Las fichas que le ponen edad en 1952 ya dicen dieciséis (cap-22, cap-27, cap-35; verificado); toda ficha nueva, igual. | — | — |
+| 2026-11-13 | **NOTA-2, NOTA-3, NOTA-4:** como en la deriva de v5 (NOTA-3: el auto, si se nombra, es gris; el recordatorio ya está en cap-18; sigue el pedido a continuidad de que el ancla de P-017 cite la línea canónica de cap-06). | — | — |

@@ -128,6 +128,7 @@ Piezas de la historia secreta: HS-07 (el parte del 18 de julio, por el documento
 - **Zubiría**: su letra en el parte del periscopio.
 - **H-9** (cap-12, nombrada por Lucía): la caja de plomo embalada, sin abrir.
 - **Lo que Lucía sabe de Olaciregui** (cap-12; deriva de cap-12 v5, A-7): Pedro le contó el nombre, que fue su jefe y que la nombró a ella; no que es jefe de la Custodia. Si Pedro piensa en avisarle o le escribe, parte de eso: para ella Olaciregui no es un desconocido.
+- **1996 en página** (cap-16; deriva de cap-16 v5, A-3 y NOTA-3): Olaciregui bajó con un paquete chico en papel de confitería («Esperame acá»), golpeó una vez y entró; salió con la luz baja con otro paquete, de papel de diario, y lo abrió en la ruta, de noche, con los faros sobre el lago. El auto, un 505 gris de la flota (cap-06 no da color). La pregunta «¿Quién es el viejo, señor?» no está en cap-16: entra acá por primera vez, como recuerdo de esa vuelta en la ruta, de noche, con el paquete ya abierto. Si el auto se nombra, es gris; nada de *oscuro* ni de otro modelo.
 
 ## Exposición
 - NECESARIO: el periscopio de 1945 fue un papel fabricado y su padre lo firmó como "testigo confiable" (y en 1970 le revisaron la caja y le dejaron la astilla). Entra por documento en fragmentos, leído con linterna, con la reacción de Pedro.
