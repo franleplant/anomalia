@@ -431,3 +431,143 @@ Lucía agarró el teléfono de la mesa y se lo guardó en el bolsillo de la camp
 Fue hasta la puerta de atrás, que era de vidrio y daba al jardín. Afuera estaba oscuro, y el vidrio le devolvía la cocina con la cara de ella encima y, abajo, apenas, las plantas. Un verano del doctorado, con él en un congreso en Trieste, se las había regado con una lista pegada en la heladera que decía cuántos litros tomaba cada una. No le preguntó de quién la protegía. La otra pregunta, la de su usuario, la empezó por el desecador: quién sabía que ella dejaba la lámina siempre en el mismo hueco. No pasó de ahí.
 
 Tenía la mano en el bolsillo del pantalón, sobre el cronómetro de su padre. Detrás de ella, Kreimer volvió a subir la radio.
+
+## Parte 2
+
+**Cómo avanzó la historia.** La Parte pasa de la sospecha a la medición y de la medición a la persecución. Suspendida de hecho por teléfono (cap-08), Lucía pasa en limpio la visión de la hoja 31 (el péndulo, la muchacha rapada que dice nombres y números, el fósforo tapado contra el viento, «Me estaban leyendo») y acepta la cabaña que Pedro alquila en Villa Los Coihues cuando sabe que el hombre de la cabina fotografió la planilla de la garita. Ahí arma el protocolo (cap-09): un kilo de yerba colgado de una tanza, un minuto sostenido, veinticinco minutos y cuarenta segundos de ausencia que Pedro se niega a redondear; Pedro toca la astilla, ve a su padre de muchacho prendiendo un fósforo en la dársena y vuelve frío al cabo de una hora diez; alguien entra a la cabaña con llave y la deja ordenada. El allanamiento (cap-10) se lleva las trescientas tres cajas, deja a Lucía suspendida y sin concurso, y Kreimer nombra ante el comisario a la Fundación Pfister; Gastón le dibuja la Anomalía en servilletas, la nota de su padre dice «en Constituyentes, la mitad», y en la playa de un supermercado el hombre de los guantes la agarra con la mano desnuda: ella le traba la mano con la astilla, los dos se van veinticuatro minutos, ven a la misma muchacha, y él pregunta «¿Quién es la femenina?». En Mar del Plata (cap-11) Javier, delante de la astilla, habla de una isla con médanos y gente encadenada y dice en alemán «Si buscas un hombre, no buscas una caja»; Rosa entrega las fotocopias de su cuaderno, Malena trae los avisos del FBI sobre Inalco, y Olaciregui, a quien Pedro pidió protección para Lucía, demuestra en la vereda que sabe que ella está arriba. La medición en Mar del Plata confirma la regla del campo y deja un resto sin explicar («¿el mar?»); la astilla calla un contador frente a una fuente de cesio («No la anula, la congela») y Lucía guarda el video en vez de publicarlo; el museo de Iriarte en Necochea se desarma con una cinta de costura y con Malena, y esa noche roban del garaje de Susana los cuadernos de 1997 que Lucía había pedido por el teléfono de Pedro (cap-12). En San Antonio Este (cap-13), sobre una barranca, la pick-up de los americanos los cierra, el auto queda colgando de la cola y lo sostienen con la astilla, primero ella y después Pedro, que se va casi cinco horas; Lucía vuelve con la escena de origen: un muchacho muerto en la arena, un correntino que le envuelve el puño con el pañuelo, un oficial que hace firmar a Javier «Usted estaba de guardia». Tomás (cap-14) recibe tarde la visita de mayo, ahora con un hombre de guantes y preguntas sobre Freire y la física, ve buzos registrando el pie de la ladera y agrega «Venga sola» a la carta antes de mandarla con el chofer del internacional. La Parte cierra en Bariloche (cap-15): Lucía escondida en el ahumadero de Facundo, Kreimer que le ofrece una cabaña y le da la llave de Dina Huapi, la carta de Tomás que llega por la Mesa de Entradas de la CNEA, y el video de la Comunidad del Umbral donde un chico de Rosario describe, síntoma por síntoma, lo que ella anotó en su planilla; Lucía le escribe a su hermana para preguntarle cuánto tiempo estuvo ido.
+
+### El mejor (cap-14)
+
+*Contexto: el día después de la visita de mayo, Tomás ve desde su ventana una lancha sin nombre y buzos frente al pie de la ladera; la carta para la física espera desde la noche anterior debajo del azucarero.*
+
+El lunes la niebla se levantó a media mañana, de una vez, y la ladera de enfrente apareció entera con una lancha delante. Era gris, sin bandera ni nombre, y estaba anclada frente al pie de la ladera. Tomás la vio desde la ventana de la cocina, con la pava en la mano. Había dos hombres de negro en la borda, con capucha. Uno se dejó caer de espaldas al agua, y enseguida el otro. En la proa, un tercero bajaba un cabo con un plomo en la punta, lo subía y lo volvía a bajar un poco más allá.
+
+Con un plomo así su padre medía el fondo de las caletas antes de entrar con la lancha cargada. El agua de junio no la aguantaba nadie más de un rato, y esos dos se la aguantaban.
+
+Dejó la pava en la hornalla apagada y se quedó en la ventana. Las burbujas no se veían desde tan lejos. Los hombres de negro salían, se agarraban de la borda y volvían a bajar.
+
+Cuando volvió a sentir las piernas, le dolían de estar parado. El reflejo del sol, que al principio le daba en el agua delante de la lancha, se había corrido un buen trecho sobre el lago, y la lancha estaba ahora en lo oscuro.
+
+Tenía la proa hacia la casa. Así había dejado el auto, un mayo del noventa y seis, el muchacho de uniforme que trajo al visitante y no se bajó: la trompa hacia la casa y el motor en marcha toda la tarde.
+
+El de la proa recogió el cabo y lo volvió a tirar, más cerca de la ladera.
+
+Tomás salió en camisa. Bajó el camino de piedras hasta el muelle de tablas más rápido de lo que lo bajaba desde hacía años, y se agachó junto a su lancha. Desató el cabo de proa de la bita. La lancha se apartó de las tablas con el agua, y él la retuvo con el cabo tirante.
+
+La arrimó otra vez. Pasó el cabo por la bita, le hizo dos medios nudos, uno encima del otro, y los apretó hasta que le dolieron los dedos. Era un nudo de turista, de los que su padre deshacía de un tirón y rezongando. Lo dejó como estaba. Subió.
+
+En la cocina tenía las manos rojas y no las sentía. Abrió la puerta de la estufa para calentárselas. Adentro había brasa y dos leños a medio quemar, y la carta, doblada, cabía entera entre los dos. Tomás cerró la puerta. Sacó la carta de debajo del azucarero y la abrió sobre la mesa. Arriba, a la derecha, la fecha: «3 de mayo de 2026». Más abajo, la línea: «Sé dónde está lo que usted busca». Abajo de todo, la posdata de los relojes. La leyó dos veces y no le cambió una letra.
+
+Entre la línea y la posdata había un renglón libre. Buscó una birome en el cajón del aparador, la probó en el borde de un diario y escribió ahí, apretando:
+
+«Venga sola».
+
+No la firmó. La volvió a doblar en tres y sacó un sobre del mismo cajón. Adelante escribió: «A la física del Centro Atómico, la de la televisión. Bariloche». Lo dio vuelta. Atrás puso su nombre entero y la dirección de la casa, en letra de imprenta. Las letras le salieron grandes, de chico de escuela.
+
+Pasó la lengua por la goma y cerró el sobre.
+
+### Representativo del nivel promedio (cap-15)
+
+*Contexto: escondida en la cocina de Facundo, sin dormir por la cámara de frío del galpón, Lucía encuentra un video nuevo de la Comunidad del Umbral.*
+
+A las dos de la mañana arrancó la cámara de frío del galpón. Lucía ya conocía el ciclo: arrancaba, zumbaba un rato largo y paraba con un golpe seco en la chapa. Entre un arranque y el otro no había conseguido dormir.
+
+La estufa estaba baja y había helado: el vidrio de la ventana tenía escarcha en las esquinas. Lucía buscó el teléfono debajo del almohadón y se tapó la cabeza con la manta.
+
+El video nuevo lo encontró sin buscarlo: la aplicación lo tenía arriba de todo, porque en mayo ella había buscado el otro. El canal era el de la Comunidad del Umbral, y el hombre era el mismo, con la túnica clara, la barba corta y el mantel de crochet. Debajo, por primera vez, un nombre: Ismael Cejas.
+
+—Los invitamos —decía, con el mentón bajo— a la vigilia del solsticio. El domingo veintiuno, a las cinco y veinticuatro, el Sol se detiene, y nosotros vamos a estar arriba, en el cerro, para recibirlo. Los Hermanos Mayores nos piden que subamos juntos.
+
+La cámara se corría y entraba un chico. Flaco, con el pelo húmedo, de unos veinte años.
+
+—Soy Julián, de Rosario. Yo crucé el Umbral. —Se reía un poco, nervioso—. Les pedí permiso a los Hermanos y me lo dieron. Estuve unas horas que no estuve, ¿me entienden? Volví con la boca seca, una sed que no se me iba, y las manos heladas, que no las sentía. Y todo el tiempo como que alguien me leía. Pero bien, eh. Como si me estuvieran leyendo para conocerme.
+
+Lucía se sentó. La manta se le cayó de los hombros. Prendió la luz chica de la mesada, trajo la planilla a la mesa larga, la abrió en las hojas de mayo y apoyó el teléfono al lado, con el video en pausa en la cara del chico.
+
+Lo pasó otra vez, frase por frase, y buscó cada cosa en la planilla. Horas que no estuvo: todas las ausencias de la planilla, una por renglón. La boca seca: «sed», escrito de su mano el sábado de Los Coihues. Las manos heladas: «frío en las manos», el mismo renglón. Que alguien lo leía: la última línea de la hoja treinta y uno del cuaderno, en lapicera, sin tachar. «Me estaban leyendo».
+
+Cuatro de cuatro.
+
+En el video, Ismael volvía a entrar al cuadro y ponía dos dedos sobre una piedra oscura que había en el mantel. «La piedra de Huemul», decía, con la misma voz suave del otro video. En el porche, con Facundo, Lucía la había oído como un cartel de feria. Ahora sacó la birome, y en la planilla, debajo de los cuatro síntomas, escribió «la piedra de Huemul».
+
+Le faltaba un testigo: alguien que lo hubiera visto irse y volver. Buscó «Umbral» en el correo.
+
+Salieron cuarenta y tantos, casi todos de periodistas. Entre ellos, sin abrir, uno del miércoles, desde Rosario, de una tal Nadia Acosta. Tres líneas y el mismo video.
+
+> Doctora, perdone que le escriba. El del video es mi hermano.
+
+> Volvió hipotérmico, deshidratado, con el pulso lento. Y contento.
+
+> Ellos dicen que ascendió. Soy enfermera y no sé qué anotar.
+
+Lucía lo leyó dos veces. La hermana tenía el pulso y la temperatura; la hora no la había tomado nadie.
+
+Se quedó con los dedos sobre la pantalla hasta que la cámara de frío arrancó de nuevo. A las tres le contestó, sin saludo.
+
+> ¿Cuánto tiempo exactamente? ¿Quién lo vio volver?
+
+### El más flojo (cap-10)
+
+*Contexto: después del allanamiento, Lucía va al galpón de Gastón, que perdió el usuario por la filtración que ella le atribuyó, a pedirle los números de la Anomalía.*
+
+El viernes a las tres Gastón le abrió el portón del galpón sin decir hola. En el banco de trabajo estaba la estación magnética, desarmada.
+
+—Necesito la Anomalía —dijo ella—. Con números.
+
+—Los números están en una computadora que ya no me abre. —Gastón corrió la batería con el pie para que ella pudiera pasar—. ¿Para qué?
+
+—Para un cálculo.
+
+—Me enteré de lo del miércoles. Salió en todos lados, con un patrullero en la barrera, que no había ningún patrullero, la foto era de archivo, pero Facundo dice que igual…
+
+—Los números, Gastón.
+
+Gastón sacó una servilleta de un paquete y la estiró sobre el banco con las dos manos. Probó la birome en el borde. La birome rompió el papel en la primera curva y él siguió más despacio.
+
+—Para empezar, no es un agujero, es un lugar donde el campo es más flojo, y lo de flojo depende de dónde ponés la vara, que es lo que te quería decir. —Trazó una curva larga que bajaba por la costa y cerraba sobre el mar, y escribió encima «32.000»—. Esta línea la dibujamos nosotros. 32.000 nanoteslas. Un número redondo que alguien eligió para un artículo y después copiamos todos, como el metro, que también lo eligió uno, o una comisión, que es peor, porque en una comisión nadie…
+
+No terminó. Sacó otra servilleta y dibujó la mancha otra vez, con una flecha hacia la izquierda.
+
+—Camina al oeste. Y mientras camina se ahonda, cada año un poco más floja en el medio. Desde el cuarenta y cinco el mínimo se corrió unos dieciocho kilómetros por año.
+
+—En abril dijiste veinte.
+
+—Veinte dice la ESA, que mide desde arriba. —Le señaló la flecha con la birome—. Las dos cosas son verdad, por eso me gustan. Y desde hace unos años no es una, son dos.
+
+Dibujó en la tercera servilleta un óvalo a la izquierda y otro a la derecha, separados por una cintura.
+
+—Esta es la nuestra. Esta otra está al sur de África. En Hermanus están chochos, imaginate, una anomalía propia, es como cuando a un pueblo le ponen el semáforo y…
+
+—Gastón.
+
+—Ya sé. Números. El colega de Hermanus me manda lo suyo los lunes, yo lo cruzo con lo mío los martes, y desde que no tengo la compartida lo cruzo en la mesa de la cocina, con la estación desarmada en el galpón porque ¿para qué la voy a armar si no tengo dónde cargar lo que mide?
+
+Agarró la cuarta servilleta y dibujó la costa argentina de memoria, de Ushuaia para arriba, con un punto en cada ciudad. Al lado de cada punto escribió un número: «Ushuaia 31.150», «Bche 25.280», «Madryn 24.860», «MdP 23.050», «Constituyentes 22.530».
+
+—Cuanto más bajo, más adentro estás —dijo—. Ushuaia casi afuera. Acá, bastante adentro. Mar del Plata, más adentro que acá. Y lo más hondo de esta servilleta es Buenos Aires, que no es una metáfora aunque te den ganas.
+
+—¿Y en el noventa y siete?
+
+—¿Acá? Más campo. La mancha estaba más lejos. Lo que vos ves en la servilleta es una foto de este año, que el año que viene ya no sirve, como las fotos de los cumpleaños. —Le pasó la birome—. ¿Por qué el noventa y siete?
+
+—Por nada.
+
+Lucía puso el dedo sobre Mar del Plata y lo dejó ahí. Gastón cebó y le pasó el mate. Ella lo tomó.
+
+—Me sacaron el usuario el 30 a la noche —dijo Gastón—. Lo de Hermanus lo cargo a mano en casa, a la madrugada, y Facundo no duerme porque yo no duermo.
+
+Lo dijo mirando la batería del piso.
+
+Lucía le devolvió el mate. Gastón lo llenó y lo dejó sobre el banco, sin tomarlo.
+
+—¿Vas a decir que no fui yo?
+
+Ella miró la servilleta de los dos óvalos. Gastón esperó lo que se tarda en enfriar un mate. Después juntó las servilletas de a una, las dobló por la mitad y se las guardó en el bolsillo de la campera roja. Salió del galpón para el lado de la casa y dejó el portón abierto.
+
+La de la costa había quedado debajo del termo. Lucía la dobló y se la llevó.
+
+En Melipal ya era de noche cuando sacó el estuche del cronómetro para darle cuerda. Se lo había traído de la cabaña el martes, con la astilla. En el forro, contra la tapa, había un papel doblado. Estaba ahí desde 2004.
+
+Lo desdobló sobre la mesa de la cocina. Era la letra de su padre, apretada, con el siete cruzado. Fechas de 1997 en una columna, y al lado de cada fecha dos horas, una de entrada y una de salida, como las de su planilla. En algunos renglones decía «Bche» y en otros «Const.». Abajo, en lápiz y más grande que lo demás: «en Constituyentes, la mitad».
+
+Le dio cuerda al cronómetro hasta el tope. Guardó la nota en la billetera, con la servilleta de Gastón, y anotó en el dorso de un ticket lo que hacía falta para la cabaña: pan, yerba, una garrafa chica.
