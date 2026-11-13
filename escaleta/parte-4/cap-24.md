@@ -102,6 +102,7 @@ El lector aprende que la bitácora del U-530 existe, que estuvo ochenta años co
 ## Recordatorios
 - **Rosa** (última en escena en cap-18, el caldo del domingo; por teléfono en cap-16): se reactiva por la birome verde, la hora dicha sin mirar el reloj, "mi hijo".
 - **Javier** (último en escena en cap-18, "Sin novedad, señor"): la mano a la gorra que no tiene, la silla vuelta hacia la ventana del lado del mar, "cabo".
+- **El cabo** (cap-20; deriva de cap-20 v5, A-7): el domingo 28 Pedro mandó decir a Los Tilos «que el cabo vuelve de guardia el lunes»; el lunes 29 fue temprano (fuera de página). Si Javier o Rosa nombran al cabo, parten de ahí: para Javier el cabo volvió y se fue de nuevo; no se cuenta la visita del 29.
 - **Valeria** (cap-20): no aparece; entra como la razón por la que Pedro no fotografía (le sigue el teléfono).
 - **La cuota de Los Tilos** (cap-18, alguien la pagó): la recepcionista.
 - **El cuaderno de Rosa** (cap-04): la Custodia sabe que existe desde el 20 de abril («Guardá ese cuaderno»); si la escena lo roza, Pedro lo sabe (deriva de cap-04 v3, A-4). La promesa de cap-04 a Rosa («No la traigo más.») no pesa acá: la astilla no está en el capítulo.

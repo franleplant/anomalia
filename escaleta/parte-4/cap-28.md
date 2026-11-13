@@ -105,6 +105,7 @@ El lector aprende que Javier, en 1945, desobedeció la orden de no mirar (dicho 
 
 ## Recordatorios
 - **Valeria** (en escena por última vez en cap-20): dos teléfonos, uno boca abajo; papel cuadriculado "porque el papel no se hackea"; pregunta por el procedimiento cuando duda.
+- **Valeria y Pedro después del andén** (cap-20; deriva de cap-20 v5, A-3 y A-6): desde «Usted no me conoce de ningún lado» lo trata de usted (en el pabellón lo tuteaba); sabe por él de la lancha sin nombre con buzos frente a la ladera y no lo reportó. Le dijo «Saben que el viejo le escribió.» y «Desde que usted fue al Brazo, aceleraron.»: no repite esas frases como novedad.
 - **Ismael y la caravana** (cap-23): la caravana en el teléfono de Valeria, con velas.
 - **Silvia** (recuerdo): la ventana del departamento, la foto, al escribir la nota (un renglón).
 - **Tomás** (cap-27): su voz grabada.

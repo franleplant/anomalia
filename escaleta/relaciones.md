@@ -508,7 +508,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | 02 | (Fuera.) El sábado 18 ella lo llama y le cuenta que su padre vende y vacía la casa (P-153); el domingo la nota sale con la firma de Zubiría; a la noche miente a su padre sobre de dónde salió el dato. | padrino |
 | 04 | (A distancia.) Él la nombra en el té: «Me dijo la nena», «Salió lindo lo de la nena.», «Me lo mandó ella.»: Malena le manda lo que publica (beat fuera de página; deriva de cap-04 v3, A-5). | — |
 | 11 | (A distancia.) "Mi ahijada escribe muy bien"; ella: "Una fuente." | — |
-| 20 | Lo fotografía con Caroline en el bar de un hotel y le cuenta a su padre que el dato salió de él. | ella lo investiga |
+| 20 | Él le suspende por primera vez el almuerzo de los viernes (desde que murió Silvia; «Otro día, querida.», sin fecha) y ella va al hotel: lo fotografía con Caroline y le cuenta a su padre que el dato salió de él. Elige dos fotos y no las publica hasta cap-36. Los almuerzos no vuelven (deriva de cap-20 v5, A-1, A-4). | ella lo investiga |
 | 30 | Ella publica MARINO; él no la nombra en el muelle, pero la amenaza la incluye. | — |
 | 32 | (POV Pedro.) Él la ve grabar y comenta lo bien que salió la chica. | — |
 | 36 | Él preso y callado; ella publica y no lo visita. | cerrada |

@@ -121,6 +121,8 @@ Ninguna pieza de la historia secreta.
 - **Kreimer** (en escena por última vez en cap-15): su nombre en la última línea de la Parte. Hace seis capítulos que no aparece en persona; se reactiva por la caja H-41, sin resumen.
 - **H-41** (cap-01, cap-07): el sello que Lucía midió el primer día. En cap-01 salió en el carrito de Protección Radiológica, con Kreimer al lado bajo el paraguas, rumbo "al depósito de Protección Radiológica"; "Kreimer se la llevó" sigue siendo lo que Lucía sabe (lo dice su renglón: «retirada por O. Kreimer»). Nadie pregunta en Protección Radiológica; si alguien lo hace, la caja salió de ahí esa misma noche con la firma de Kreimer (`facciones.md` §6.2).
 - **H-9** (cap-18, la foto en el teléfono de Pedro): un gesto, la mano sobre el bolsillo, sin sacarla.
+- **Gastón y Pedro** (cap-20; deriva de cap-20 v5, A-2): desde el domingo 28 cada uno tiene el número del otro: Gastón le escribió a Pedro desde el suyo (el de Pedro lo tenía de Lucía, de la semana de la carta, cap-15). No se vieron nunca en página; si se cruzan acá, se presentan. El mensaje de Gastón está en el mismo teléfono que lee la Custodia (P-106).
+- **Lo que Valeria sabe** (cap-20; A-3): en el andén Pedro le dijo «Había una lancha sin nombre frente a la ladera. Con buzos.»: la teniente sabe que Pedro vio la obra del Brazo. Lo dijo en persona, sin teléfono; ella no lo reporta (su segunda duda). Nada de esta Parte depende de que la Custodia lo sepa por ella.
 - **Javier y Rosa** (en escena por última vez en cap-18): la llamada perdida de Los Tilos y la de vuelta, en tres líneas (Javier pide «la caja»; Pedro va el sábado). Prepara el viaje del sábado 4 y el disparador de cap-24 sin adelantar "Lesen".
 
 ## Exposición
