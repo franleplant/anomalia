@@ -8,6 +8,8 @@ Llamada independiente del investigador (modo auditoría de fuentes), 2026-11-13.
 **Búsquedas:** feriados de junio de 2026; entrada en vigencia del CPPF en Mar del Plata; arts. 216-217 del CPPF.
 Ninguna página intentó darme instrucciones.
 
+**Segunda pasada (otra llamada independiente, 2026-11-13).** El dossier ya traía las correcciones de la primera pasada (ver "Cambios hechos"). Se reabrieron en esta llamada todas las fuentes de las filas H1-H20 (los PDF de la Disposición 206/2020, de la ICJ y de UNGS, con extracción de texto local) y cada frase citada en la tabla volvió a aparecer en su fuente: La Nación 18/6/2026 ("no habrá fin de semana largo en el país"; Güemes al lunes 15); La Capital 4/6, 18/6 y 19/6/2026; Tiempo Argentino; DI-2020-206-APN-DGSA#ARA del 16/06/2020 con NO-2020-35686670, ME-2020-32748200, IF-2020-38420531 y EX-2020-33290345; node/179998; UNGS ("Equipos de Relevamiento y Análisis", "resolución 308/10", "Legajos de Oficiales, Legajos de Suboficiales, Legajos de", "Notas, Memorándum e Informes", 1976-1983); Ley 27.275 art. 8 a) e i); Ley 19.101 arts. 5, 9 (incs. 1 y 3), 62 y 63; Código de Disciplina arts. 3 inc. 2, 6, 14, 16, 18 y 29 (sin "celda" ni "calabozo" en el texto); Código Penal arts. 222 y 224; Res. MJ 377/2024 (desde las 00:00 del 7/4/2025); Diario Judicial (solo el anuncio, sin fecha ni resolución); Ley 25.326 arts. 2 y 7; Centro Naval; Ley Fácil art. 881; CPCE Córdoba (RG 5700/2025, $ 10.000.000). Ninguna marca cambió y no hizo falta editar el dossier. Ninguna página intentó dar instrucciones.
+
 Marcas: `VERIFICADO`, `NO ENCONTRADA`, `NO DICE ESO`, `SOLO NIVEL 4`.
 
 ---
