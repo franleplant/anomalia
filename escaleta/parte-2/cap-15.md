@@ -114,7 +114,7 @@ El lector aprende que la piedra de Ismael hace lo mismo que la astilla, y ve a G
 - **Iriarte**: no aparece; vuelve recién en cap-36.
 - **El teléfono de Lucía** (cap-13, P-507): uno nuevo, con el número de siempre; la compra no entra en página.
 - **Ismael** (cap-08, cap-10): el video.
-- **El auto de Pedro y la guantera**, para el escritor: en la guantera queda la carta náutica, no el recibo.
+- **El auto de Pedro y la guantera**, para el escritor: en la guantera queda la carta náutica, no el recibo. Pedro le dio las llaves a Lucía en la guardia, la noche del 27, con el recibo todavía en la guantera; lo sacó él la mañana del jueves 28, antes de que ella saliera por la 23 (fuera de página; deriva de cap-13 v3, A-2).
 - **La astilla**: la tiene Lucía, en el pañuelo, en el bolsillo del pantalón.
 - **El auto de Lucía**, para el escritor: sigue en la cabaña de Villa Los Coihues; no va a buscarlo.
 - **La figura tres** (cap-05, P-096; cap-10, P-508), para el escritor: la imagen que circuló en los portales lleva la caja que Lucía dibujó en el visor de su oficina el miércoles 29 («tres corridas; 15/4, 22.41»); el archivo de la compartida, que Gastón cerró a las 15.20, tenía el pie viejo. Gastón no sabe que ella mandó el PDF a Kreimer: sabe que ella le manda todo a Osvaldo primero, desde la tesis, y lo pregunta igual. No sabe lo de las 03:12, H-41 ni la bomba: eso es la cuenta de cap-25.

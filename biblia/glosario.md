@@ -29,7 +29,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Base Naval Mar del Plata | Base Naval Mar del Plata; la Base | | — | «la Base» con mayúscula |
 | San Antonio Este | San Antonio Este | puesto del destacamento; lugar del recibo | — | |
 | golfo San Matías | el golfo San Matías | | — | |
-| la playa exterior | la playa exterior | playa al pie del médano, fuera de la caleta | — | minúscula |
+| la playa exterior | la playa exterior | playa al pie del médano, fuera de la caleta | — | minúscula; en cap-13, «La playa de afuera», de canto rodado y tosca |
 | isla Huemul | isla Huemul |  | cap-00 | «isla» en minúscula; en cap-00, «La isla Huemul» y «la isla» |
 | Laboratorio 2 | Laboratorio 2 | pabellón de Huemul | cap-00 | número en cifra |
 | estancia Dörr | estancia Dörr |  | cap-00 | con diéresis; «las casas de la estancia» (no «el casco», reservado al objeto); en cap-00, «el puesto de la estancia Dörr» |
@@ -197,7 +197,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | acta de resguardo | el acta (de resguardo) | la de la faja de S-114 | cap-05 | en página, «el acta»; texto que se repite idéntico: «Se coloca faja N.º 0031 sobre caja con muestra S-114 (lámina con cuatro (4) pozos de análisis), que queda en el desecador de la sala. Presentes:» |
 | el de la gerencia | el de la gerencia | hombre joven que precinta S-114 | cap-05 | sin nombre |
 | el jefe del grupo | el jefe del grupo | el de Lucía en el Centro | cap-05 | sin nombre; minúscula |
-| el termómetro infrarrojo | el termómetro infrarrojo | el de Lucía, comprado el miércoles 22/4 para la estufa de su madre (antes, lunes 27/4) | — | de la ferretería de la Onelli (`lugares.md`); lo estrena en el porche el jueves 23 (cap-04); cap-07 lo trae a la sala |
+| el termómetro infrarrojo | el termómetro infrarrojo | el de Lucía, comprado el miércoles 22/4 para la estufa de su madre (antes, lunes 27/4) | — | de la ferretería de la Onelli (`lugares.md`); lo estrena en el porche el jueves 23 (cap-04); cap-07 lo trae a la sala; en cap-13, «el termómetro de pistola» (variante de narración admitida) |
 | la calle Onelli | la calle Onelli; la Onelli | Bariloche | — | (`lugares.md`) |
 | «M. Freire, *La Sonda*» | «M. Freire, *La Sonda*» | cómo figura Malena en las llamadas perdidas de Lucía (cap-10); el pedido de entrevista por correo de cap-05 salió con la tercera reescritura (P-147) | — | texto que se repite idéntico; la llamada del viernes 17 fue «Freire, de *La Sonda*» |
 | Freire, de *La Sonda* | «Freire, de *La Sonda*» | cómo se presentó Malena por teléfono a Lucía el viernes 17 | — | |
@@ -226,7 +226,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la Chola | la Chola | la gata vieja de Tomás | cap-06 | con artículo y mayúscula |
 | El Cruce | El Cruce | el centro comercial de Villa La Angostura sobre la ruta | cap-06 | «El» en mayúscula |
 | Inalco | Inalco | la casa de la leyenda de Hitler | epígrafe de cap-01 (memos); en prosa, cap-05 | en cap-05, en el epígrafe de la foto del segundo portal, «en la orilla de enfrente»; cap-06 ya no la presenta (`decisiones.md`, deriva de cap-05, A-4) |
-| Glenn Hollis | Hollis (Glenn) | jefe de seguridad de Wade Meridian | cap-06 | «el caballero» para Tomás; sin nombre en cap-06; la pick-up de culata |
+| Glenn Hollis | Hollis (Glenn) | jefe de seguridad de Wade Meridian | cap-06 | «el caballero» para Tomás; sin nombre en cap-06; la pick-up de culata; en cap-13, sin nombre, «el americano» (Pedro y la narración) |
 | la panadera | la panadera | la de la panadería de El Cruce | cap-06 | sin nombre |
 | el vecino | el vecino | vecino de Tomás con camioneta y bote | cap-06 | es el mismo «vecino del bote» de cap-14, cap-21, cap-23 y cap-30 (`lugares.md`) |
 | el visitante | el visitante | el oficial que toma el té con Tomás cada primer domingo de mayo | cap-06 | |
@@ -234,7 +234,9 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la guarda de espigas | la guarda de espigas | el dibujo de la loza buena | cap-06 | (`lugares.md`) |
 | Puerto Montt | Puerto Montt | de donde la madre de Tomás trajo la loza buena | cap-06 | |
 | el guardaganado | el guardaganado | | cap-06 | en una palabra (`lugares.md`) |
-| la huella | la huella | | — | |
+| la huella | la huella | camino de ripio; en cap-13, la que baja por la cara de la barranca | cap-13 | |
+| el control | el control | puesto policial en la ruta a la salida de Viedma | cap-13 | sin «policial» en página |
+| el talud | el talud | la pared de la barranca del lado de adentro de la huella | cap-13 | |
 | el camino de la costa | el camino de la costa | | cap-06 | |
 | el ueste | el ueste | el viento del oeste, en el punto de vista de Tomás | — | grafía a propósito; no corregir (`personajes.md`, `estilo.md`) |
 | el muelle de tablas | el muelle de tablas | el muelle de la casa de Tomás | cap-00 | en cap-00, «por el muelle de tablas» |
@@ -316,24 +318,24 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Quequén | Quequén | la localidad frente a Necochea | cap-12 | solo en el sello del corralón del cajón |
 | Miramar; la 88 | Miramar; la 88 | el camino de Mar del Sur a Necochea | cap-12 | «la 88», sin «ruta» |
 | la de la piedra | «la de la piedra» | como Iriarte nombra a Lucía (la de la tele) | cap-12 | en minúscula; ella contesta «Soy agrimensora.» |
-| Caroline Pfister Wade | Caroline Pfister Wade | presidenta ejecutiva de Wade Meridian Systems y de la Fundación Pfister para la Ciencia (`personajes.md`) | — | en cap-13, en la foto de una nota (ficha) |
+| Caroline Pfister Wade | Caroline Pfister Wade | presidenta ejecutiva de Wade Meridian Systems y de la Fundación Pfister para la Ciencia (`personajes.md`) | cap-13 | en cap-13 solo en el epígrafe de una foto, texto que se repite idéntico: «Caroline Pfister Wade, presidenta de la fundación que lleva el nombre de su abuelo, recorrió los laboratorios del Centro Atómico Bariloche»; rubia, guantes de cuero |
 | Fundación Pfister para la Ciencia | la Fundación Pfister para la Ciencia | la fundación de Caroline; ofrece fondos al Centro | — | en cap-10, «la Fundación Pfister», en boca de Kreimer (ficha) |
-| Owen Dekker | Dekker (Owen) | físico de Wade Meridian (`personajes.md`) | — | en cap-13, sin nombre, en la foto (ficha) |
-| Viedma | Viedma | capital de Río Negro | — | |
-| la ruta 3 | la ruta (3) | de Viedma a San Antonio Oeste | — | |
-| San Antonio Oeste | San Antonio Oeste | ciudad sobre la bahía de San Antonio; el hotel y el hospital | — | sin abreviar; distinto de San Antonio Este (el puesto, el recibo) |
-| el hospital de San Antonio Oeste | el hospital de San Antonio Oeste; la guardia | donde llevan a Pedro | — | sin nombre en página (el real: Hospital «Dr. Aníbal Serra», `dossiers/cap-13.md`) |
-| la barranca | la barranca | la costa alta del otro lado de la boca de la caleta; huella de ripio sobre tosca por el borde | — | `dossiers/cap-13.md`; ficha de cap-13 |
-| el caserío | el caserío | el de la boca de la caleta, al pie de la barranca | — | sin nombre en página (el real: Punta Mejillón, `dossiers/cap-13.md`) |
-| la restinga | la restinga | el piso de tosca que deja la bajamar al pie de la barranca | — | |
-| la carta vieja del golfo | la carta (náutica) | la carta del golfo San Matías de Pedro | — | `decisiones.md` 2026-11-12 (deriva de cap-15, A-2: queda en la guantera) |
-| la tabla de mareas | la tabla de mareas | la que Pedro lleva doblada dentro de la carta | — | ficha de cap-13 |
-| cuarta | cuarta (de rumbo) | la treintaidosava parte del círculo de la rosa, en boca de Pedro | — | «Dos cuartas a babor» (ficha de cap-13); un símil naval por capítulo como mucho |
-| amnesia global transitoria | «amnesia global transitoria» | el diagnóstico de la guardia (PF-07), que sale de un parte de Pedro que no termina | — | en minúscula |
-| la 23 | la 23 | la ruta de San Antonio Oeste a Bariloche | — | «Por la 23», sin «ruta» |
+| Owen Dekker | Dekker (Owen) | físico de Wade Meridian (`personajes.md`) | — | en cap-13, sin nombre, en la foto: «uno más joven con un cuaderno de tapa dura apretado contra el pecho»; «Uno que anota» |
+| Viedma | Viedma | capital de Río Negro | cap-13 | |
+| la ruta 3 | la ruta (3) | de Viedma a San Antonio Oeste | cap-13 | la página dice «la ruta», no el número |
+| San Antonio Oeste | San Antonio Oeste | ciudad sobre la bahía de San Antonio; el hotel y el hospital | cap-13 | sin abreviar; distinto de San Antonio Este (el puesto, el recibo) |
+| el hospital de San Antonio Oeste | el hospital de San Antonio Oeste; la guardia | donde llevan a Pedro | cap-13 | sin nombre en página: «la guardia del hospital» (el real: Hospital «Dr. Aníbal Serra», `dossiers/cap-13.md`); sin tomógrafo («El más cercano está en Viedma.») |
+| la barranca | la barranca | la costa alta del otro lado de la boca de la caleta, pasando el caserío; huella de ripio en diagonal por su cara, con el talud de un lado y el borde del otro | cap-13 | los agujeros de los loros, vacíos; la caleta no se nombra |
+| el caserío | el caserío | el de la boca de la caleta, al pie de la barranca | cap-13 | sin nombre en página (el real: Punta Mejillón, `dossiers/cap-13.md`); la proveeduría, el camping |
+| la restinga | la restinga | el piso de tosca que deja la bajamar al pie de la barranca | cap-13 | |
+| la carta vieja del golfo | la carta (náutica) | la carta del golfo San Matías de Pedro | cap-13 | `decisiones.md` 2026-11-12 (deriva de cap-15, A-2: queda en la guantera) |
+| la tabla de mareas | la tabla de mareas | la que le fotocopiaron a Pedro en el hotel de San Antonio Oeste | cap-13 | |
+| cuarta | cuarta (de rumbo) | la treintaidosava parte del círculo de la rosa, en boca de Pedro | cap-13 | «Dos cuartas a babor»; Lucía: «¿Qué?» / «A la izquierda. Poco.»; un símil naval por capítulo como mucho |
+| amnesia global transitoria | «amnesia global transitoria» | el diagnóstico de la guardia (PF-07), que sale de un parte de Pedro que no termina y de lo que Lucía le dice a la médica | cap-13 | en minúscula |
+| la 23 | la 23 | la ruta de San Antonio Oeste a Bariloche | cap-13 | «Por la 23», sin «ruta» |
 | What are you carrying? | «*What are you carrying?*» | lo que pregunta Hollis en la barranca | — | en cursiva, sin traducir |
 | Leave it | «*Leave it*» | lo que dice Hollis al irse | — | en cursiva, sin traducir |
-| el correntino | el correntino | Montiel, visto por Lucía en la ausencia; sin nombre en página | — | ficha de cap-13 |
+| el correntino | el correntino | Montiel, visto por Lucía en la ausencia; sin nombre en página | — | en cap-13 la palabra no está: «otro», «el chico del pañuelo», «con tonada de Corrientes» |
 | el caballero de mayo | «el caballero de mayo» | Olaciregui, en el recado del vecino; para Tomás, «el visitante» | — | ficha de cap-14; no confundir con «el caballero» de cap-06, que es Hollis en la panadería |
 | el hombre de los guantes | el hombre de los guantes | Ibarra, visto por Tomás; sin nombre en página | — | Tomás no sabe su nombre |
 | el internacional | el internacional | el colectivo internacional que va a Osorno por la ruta y pasa antes del alba | — | ficha de cap-14; minúscula |
