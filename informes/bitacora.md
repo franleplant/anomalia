@@ -198,3 +198,7 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-11-12 20:56 · cap-15: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
 - 2026-11-12 20:56 · cap-15: pasos de cierre hechos (Borrador)
 - 2026-11-12 22:07 · fin borrador parte-2 · 121 agentes
+- 2026-11-12 22:46 · inicio borrador parte-2 · estimación ~355 agentes
+- 2026-11-12 23:12 · cap-08: cerrado con v6 (1995 palabras)
+- 2026-11-12 23:24 · cap-08: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
+- 2026-11-12 23:24 · cap-08: pasos de cierre hechos (Borrador)

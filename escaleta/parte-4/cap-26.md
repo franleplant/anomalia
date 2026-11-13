@@ -133,9 +133,10 @@ Piezas de `biblia/historia-secreta.md` que el escritor lee: **HS-04** (Hanna, "N
 - **Susana** (cap-19, por teléfono): los cuadernos robados de su garaje (cap-12) están en la caja; Lucía piensa en devolvérselos y no lo hace (el silencio de R-04 hasta cap-29).
 - **Malena** (cap-23): sus memos del FBI, ordenados por fecha en la mesa al lado de MARINO.
 - **Rosa** (cap-24): las fotocopias con la birome verde, que Gastón ordena.
+- **El registro de cap-08** (deriva de cap-08 v5, A-2): si el protocolo o Dekker tocan la instalación con nieve o los numerados, los detalles son los que Lucía escribió en la hoja 31: el péndulo «de bronce», «detenido en la mitad del arco, inclinado», en un cuarto donde el aliento hace vapor; el número «cosido con hilo blanco sobre tela gris, a la altura del pecho». Ella los reconoce sin citarlos enteros.
 - **El mirador** (cap-15; deriva de cap-15 v6, A-3): R-05 llega a Dina Huapi desde «Lo voy a anotar.»; si él anotó algo, puede estar en la pila para quemar, sin subrayar (opcional). Kreimer no repite a Sävström (su único apócrifo en página; la «traducción alemana» se cortó y nadie la cita) ni nombra la cabaña ni la cuenta del sobrino.
 - **Olaciregui** (cap-18 en escena): como "Ernesto", del otro lado del teléfono de Kreimer.
-- ***Nicht ansehen*** (cap-08; deriva de cap-08 v3, A-3): Lucía y Pedro saben el sentido literal desde cap-08 («No mirarla. Más o menos.»). La bitácora no les trae la traducción sino la regla (mirarlo lo despertaba, R16): nadie dice "quiere decir no mirarla" como si fuera nuevo.
+- ***Nicht ansehen*** (cap-05; antes decía cap-08, que era el texto archivado; deriva de cap-08 v5): Lucía y Pedro saben el sentido literal desde cap-05 («No mirarla —dijo—. Más o menos.»). La bitácora no les trae la traducción sino la regla (mirarlo lo despertaba, R16): nadie dice "quiere decir no mirarla" como si fuera nuevo.
 
 ## Exposición
 - **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): 17: «Nr. 17». La cuenta de estima de las horas del U-530 es de Pedro, una vez, y no se repite en la prosa de ella. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.

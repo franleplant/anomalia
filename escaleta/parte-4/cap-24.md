@@ -106,7 +106,7 @@ El lector aprende que la bitácora del U-530 existe, que estuvo ochenta años co
 - **La cuota de Los Tilos** (cap-18, alguien la pagó): la recepcionista.
 - **El cuaderno de Rosa** (cap-04): la Custodia sabe que existe desde el 20 de abril («Guardá ese cuaderno»); si la escena lo roza, Pedro lo sabe (deriva de cap-04 v3, A-4). La promesa de cap-04 a Rosa («No la traigo más.») no pesa acá: la astilla no está en el capítulo.
 - **El doctor del pasillo** (cap-07; deriva de cap-07, tercera reescritura, A-6): Pedro vio a Kreimer de cerca el lunes 4 de mayo, en la puerta de la sala de la faja: hombre mayor, de anteojos, el paraguas que goteaba, «Dejámelo a mí.»; el de la gerencia le dijo «doctor». No oyó el apellido ni lo reconoció de 1997. Cuando el apellido le cae en la mano que firmó, puede caerle también esa cara; sin presentación y sin flashback.
-- ***Nicht ansehen*** (cap-08; deriva de cap-08 v3, A-3): Pedro no sabe alemán, pero desde cap-08 sabe lo que dicen las dos palabras («No mirarla. Más o menos.», se lo dijo Lucía). En el gancho las reconoce y sabe qué dicen; lo que no sabe es por qué su padre las escribió subrayadas. Eso es lo que explica cap-26.
+- ***Nicht ansehen*** (cap-05; antes decía cap-08, que era el texto archivado; deriva de cap-08 v5): Pedro no sabe alemán, pero desde cap-05 sabe lo que dicen las dos palabras («No mirarla —dijo—. Más o menos.», se lo dijo Lucía). En el gancho las reconoce y sabe qué dicen; lo que no sabe es por qué su padre las escribió subrayadas. Eso es lo que explica cap-26.
 
 ## Exposición
 1. **NECESARIO:** lo que Rosa anotó como sonaba ("lésen. iémant sol lésen") es "Lesen. Jemand soll lesen.": "Leer. Alguien tiene que leer." Vía: objeto (el traductor por voz del teléfono de Rosa, al lado del recibo).

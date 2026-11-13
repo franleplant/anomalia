@@ -136,6 +136,7 @@ RV-03. Lucía está dentro de su padre en 1997: sobrio, solo, con H-9, viendo un
 - **Raúl**: la letra de su nota de cap-10 en el cuaderno que ve escribir.
 - **Ibarra** (cap-14): su acto, fuera de cuadro, es el reflector y el fuego; nadie lo ve.
 - **Zubiría** (cap-13, por los ojos de Javier): la misma cara, siete años mayor, ahora por los de Brandt.
+- **Las dos hipótesis del tiempo** (cap-08; deriva de cap-08 v5, A-5): la página de testigo parte de que Lucía las pensó en cap-08 y no anotó ninguna; si la cascada (lo que el núcleo da entero) le decide una, lo dice con un acto o una cifra, no con la explicación de las dos.
 
 ## Exposición
 - **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): seis pasos (el alcance del núcleo, R18; lo cobra cap-33). «1 h / 5 h» va escrito en la planilla, como documento; los doce minutos sin tocar se dicen una vez. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.
