@@ -119,27 +119,27 @@ Lucía miró la cabina. El hombre miraba a Pedro. El camión arrancó hacia la B
 
 ## cap-08: Lo que vio
 
-Apertura: documento · cierre: diálogo+corta
+Apertura: documento · cierre: narración
 
 **Primer párrafo**
 
-> 4/5/2026. Hoja 31.
+> 31. Lunes 4/5/2026.
 
 **Último párrafo**
 
-—Anotar la hora.
+Lucía desató el nudo sin ponerse los guantes.
 
 ## cap-09: En un parte no se redondea
 
-Apertura: narración · cierre: narración+corta
+Apertura: narración · cierre: documento+corta
 
 **Primer párrafo**
 
-Las marcas nuevas pisaban las de su auto. Pedro las vio desde el *deck*, con el primer tronco en los brazos, y lo devolvió a la pila.
+Pedro salió a buscar leña y encontró en la huella las marcas de otro auto. Las cubiertas pisaban las de él en la nieve que la sombra de los coihues no había dejado derretir, así que eran de después. El auto había llegado hasta la tranquera, había frenado y había girado en tres tiempos, como se gira una lancha en una dársena chica, para salir de punta. Nadie había bajado: alrededor de las cubiertas la nieve estaba lisa. Por la ventana de la cocina se veía a Lucía con los guantes puestos, inclinada sobre la mesa. Pedro borró las marcas con la suela hasta la curva, cargó los troncos y entró.
 
 **Último párrafo**
 
-Habían revisado la cabaña entera y la habían dejado en orden. Ahora sabían dónde no estaba.
+> 11/5 | 12.40 | cabaña, mesa | — | — | — | — | — | leída
 
 ## cap-10: Se procede
 
@@ -147,23 +147,23 @@ Apertura: diálogo · cierre: narración
 
 **Primer párrafo**
 
-—«…por presunta violación de precinto, uso no autorizado de instrumental, manipulación de datos y material sensible». —El comisario levantó la vista de la hoja—. ¿La doctora Etchart?
+—…por violación de precinto, uso no autorizado de instrumental y sustracción de material sujeto a custodia —leyó el comisario desde la puerta—. ¿La doctora Etchart?
 
 **Último párrafo**
 
-Lucía abrió la puerta de atrás y tiró el bolso sobre el asiento.
+Tiró el bolso al asiento de atrás, con el guante en la bolsa del pan.
 
 ## cap-11: Cumplió
 
-Apertura: narración · cierre: diálogo+corta
+Apertura: narración · cierre: narración
 
 **Primer párrafo**
 
-El domingo, Rosa había arrimado la mesa a la ventana. En el medio, sobre el pañuelo de su padre desatado por las cuatro puntas, estaba la astilla. La silla de Javier estaba de cara al vidrio, del lado del mar, aunque desde Los Tilos se veía la medianera del estacionamiento y, arriba, un pedazo de cielo con nubes.
+Lucía puso la astilla sobre la mesa de la sala común, envuelta en el pañuelo, porque Pedro se lo había pedido en el estacionamiento. Pedro corrió el pañuelo hasta el borde, cerca de su padre. Javier estaba de cara a la ventana, del lado del mar, que desde Los Tilos no se veía.
 
 **Último párrafo**
 
-—Apague la luz.
+La ventana se apagó. Pedro quedó debajo del farol, con el teléfono en la oreja.
 
 ## cap-12: No la anula, la congela
 
@@ -171,11 +171,11 @@ Apertura: diálogo · cierre: diálogo+pregunta+corta
 
 **Primer párrafo**
 
-—Pedro, cállese un minuto.
+—Cállese.
 
 **Último párrafo**
 
-—Lucía —dijo Susana—. ¿Qué tenían esos cuadernos?
+—Rota. El policía dijo que la cambie hoy. Lucía. ¿Qué tenían esos cuadernos?
 
 ## cap-13: La barranca
 
@@ -183,7 +183,7 @@ Apertura: narración · cierre: diálogo+corta
 
 **Primer párrafo**
 
-La foto ocupaba media pantalla. Abajo, en letra chica, decía: «La presidenta de la Fundación Pfister para la Ciencia, Caroline Pfister Wade, recorrió los laboratorios del Centro Atómico Bariloche».
+La foto ocupaba la pantalla entera. Una mujer rubia, con guantes de cuero, en un pasillo de azulejos; a su lado, un hombre mayor de anteojos que le mostraba una puerta abierta; atrás, cortado por el borde, uno más joven con un cuaderno de tapa dura apretado contra el pecho. Abajo decía: «Caroline Pfister Wade, presidenta de la fundación que lleva el nombre de su abuelo, recorrió los laboratorios del Centro Atómico Bariloche».
 
 **Último párrafo**
 
@@ -195,19 +195,19 @@ Apertura: narración · cierre: narración+corta
 
 **Primer párrafo**
 
-El cajón de la cómoda había quedado entreabierto. Entre los pañuelos asomaba la tapa de níquel del reloj de bolsillo de Anselmo, y debajo del reloj, un papel doblado en tres. La Chola dormía en el banco de la ventana, hecha un ovillo contra el vidrio. Del otro lado, la niebla había bajado a la noche y se había sentado en el agua.
+El cajón de los pañuelos había quedado entreabierto. Entre la lana blanca asomaba el reloj de bolsillo de Anselmo, con la tapa de níquel cerrada y el tiento enrollado encima, y debajo del reloj, un papel doblado en tres. En el banco de la ventana dormía la Chola, contra el vidrio empañado.
 
 **Último párrafo**
 
-Tomás le dio el sobre.
+Tomás se lo dio.
 
 ## cap-15: Vos, pelá
 
-Apertura: narración · cierre: documento+pregunta+corta
+Apertura: diálogo · cierre: documento+pregunta+corta
 
 **Primer párrafo**
 
-Lucía metió marcha atrás y el auto de Pedro entró de cola en el galpón, con el paragolpes raspado adelante y la lluvia corriendo por la luneta. Facundo le hacía señas desde adentro con un repasador. Cuando el repasador bajó, ella frenó con la trompa todavía afuera.
+—Vos, pelá.
 
 **Último párrafo**
 

@@ -2,7 +2,7 @@
 
 Generado por `herramientas/libro.py siembras`. Una siembra perdida es bloqueante: el escritor la restaura como corrección.
 
-- Promesas: 195 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 65
+- Promesas: 195 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 33
 
 ## Perdidas
 
@@ -113,7 +113,6 @@ Ninguna.
 - P-080: de cap-12 a cap-35 (23 capítulos sin tocarla)
 - P-081: de cap-18 a cap-99 (21 capítulos sin tocarla)
 - P-082: de cap-00 a cap-27 (27 capítulos sin tocarla)
-- P-083: de cap-00 a cap-19 (19 capítulos sin tocarla)
 - P-084: de cap-07 a cap-20 (13 capítulos sin tocarla)
 - P-086: de cap-10 a cap-35 (25 capítulos sin tocarla)
 - P-089: de cap-03 a cap-29 (26 capítulos sin tocarla)
