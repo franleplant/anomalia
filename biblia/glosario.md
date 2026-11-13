@@ -457,3 +457,25 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | táper | táper | recipiente de plástico | cap-08 | única forma: «tupper» prohibido (cap-15 v11 lo corrigió, `decisiones.md` deriva de cap-15, notas N-3 y N-4); en cap-15, el de las lentejas de Susana: «—De un táper.» |
 | Ingeniero Jacobacci | Ingeniero Jacobacci (Jacobacci) | pueblo de la Línea Sur, en Río Negro; la hostería donde Lucía para del 28/5 al 3/6 (INVENCIÓN NUESTRA, fuera de página) | — | `decisiones.md`, deriva de cap-15, A-2; si una ficha lo nombra, «los días de Jacobacci» |
 | el López | el López | el cerro López | cap-15 | en boca de Gastón |
+| Sergio Funes | Funes (Sergio) | el de la guardia de Ismael en la Comunidad del Umbral | cap-17 | Nadia lo presenta «Funes, el de la guardia»; Ismael lo llama «Sergio»; él le dice «Maestro» a Ismael; la mochila colgada de los dos hombros (adentro lleva un arma, P-054) |
+| el termómetro de contacto | el termómetro (con sonda); la sonda | de Lucía, comprado en Córdoba al bajar del micro el jueves 18/6, porque la pistola infrarroja, contra un vidrio, medía el vidrio | cap-17 | `decisiones.md`, deriva de cap-17 v5, A-6; la pistola infrarroja sigue siendo suya; Lucía: «un termómetro que compré en Córdoba» |
+| la casa del Umbral | la casa del Umbral | la casa comunitaria de la Comunidad en Capilla del Monte, sobre una calle de tierra: la vitrina con la cajita de madera, el círculo de sillas, la estufa a garrafa, la cocina | cap-17 | minúscula «casa»; la piedra de Ismael está en la cajita, sobre un paño de terciopelo azul |
+| el recogimiento | el recogimiento | en el Umbral, lo que hace Ismael cuando suelta la piedra: se queda un rato quieto, ojos abiertos | cap-17 | minúscula; lo define Julián («cuando la toca»), lo corrige Nadia: «Cuando la suelta, Juli» |
+| subir | subir | en el Umbral, irse (la ausencia) | cap-17 | sin comillas en la narración; Ismael: «—Subimos.» |
+| pedir permiso | pedir permiso | en el Umbral, el mantra de antes de subir | cap-17 | minúscula; «sin eso no se subía» |
+| los Hermanos | los Hermanos | los Hermanos Mayores, entre los miembros | cap-17 | mayúscula; ver «Hermanos Mayores» |
+| la ronda | la ronda | la cadena del Umbral: de pie, de la mano, sin guantes, alrededor del foco | cap-17 | veinticuatro; «las rondas de adentro» son las noches del 18 y del 19, que el canal no anuncia; la del domingo es «la vigilia» |
+| el foco | el foco | el que sostiene la piedra en la ronda y la suelta (R10: paga más) | cap-17 | minúscula; «El foco es de la casa» (Funes) |
+| el maestro | el maestro; «Maestro» | Ismael, para los suyos | cap-17 | minúscula en la narración; vocativo con mayúscula («Maestro.») |
+| la física | la física | Lucía, para Ismael y Julián | cap-17 | «La física anota todo, igual.»; «La física estuvo toda la noche con su reloj.»; Nadia le dice «doctora», en minúscula dentro del diálogo |
+| el cajón de descarte | el cajón de descarte | el de las piedras que los alemanes tiraban, al lado del Laboratorio 2, en 1950, según Ismael | cap-17 | de ahí se llevó la piedra el abuelo albañil de Ismael «porque estaba tibia» (P-044) |
+| el guía | el guía | guía habilitado del cerro, amigo de Ismael y no miembro (`facciones.md` §3.3) | cap-17 | sin nombre; fuma en el sendero; «A las cuatro yo bajo, con él o sin él.» |
+| el libro de la confitería | el libro de la confitería | el registro de la excursión nocturna, firmado al pie del cerro, del otro lado del puente colgante | cap-17 | veinticuatro nombres a cargo del guía y el de Lucía abajo, en otra letra; es la pista que encuentra Malena |
+| la calle Techada | la calle Techada | calle peatonal techada del centro de Capilla del Monte, con marcianos de fibra de vidrio | cap-17 | mayúscula en «Techada»; ahí estaba la pick-up de Hollis la mañana del jueves 18 |
+| el hostal | el hostal | donde para Lucía en Capilla del Monte: la pieza del caloventor, la percha, el vaso del baño, la mesa de fórmica | cap-17 | la dueña, sin nombre |
+| Personal | Personal | la oficina de personal del Centro Atómico Bariloche, que le escribe a Lucía | cap-17 | con mayúscula; «un correo de Personal del martes 16» |
+| la mujer del gorro rojo | la mujer del gorro rojo; «gorro rojo» | miembro de la ronda, sostiene desde abajo la muñeca de Ismael | cap-17 | sin nombre; en la planilla, «gorro rojo» |
+| el hombre de polar | el hombre de polar | el primero en volver de la ronda del jueves 18 | cap-17 | sin nombre |
+| el frontal | el frontal (en rojo) | la linterna de cabeza de Lucía, en luz roja | cap-17 | «el haz rojo» |
+| la manta plateada | la manta plateada; la manta térmica | mantas de emergencia: la de Nadia, «doblada en un cuadrado chico»; las de la mochila de Funes | cap-17 | |
+| el americano | el americano | Hollis, en la narración de Lucía | cap-17 | sin nombre en cap-17; «el hombre de la puerta», «un turista» (Funes a Ismael) |
