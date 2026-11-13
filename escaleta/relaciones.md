@@ -69,7 +69,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 20 | (A distancia.) Ella no atiende; él escribe el aviso que en cap-16 borró ("No vaya sola. Espéreme.") y esta vez lo manda; figura como leído; ella no contesta. | ella se va sola |
 | 21 | (A distancia.) Tomás le dice que un caballero de la Armada vino antes; ella mira el aviso y guarda el teléfono. | — |
 | 22 | (A distancia.) Bajo la visera relee el aviso y elige no esperarlo; guarda el teléfono. | — |
-| 23 | Ella cuenta lo que vio, también a Raúl sobrio, y no 2003. "Un caballero de la Armada." "Fui." Ella deja el aviso abierto sobre la mesa entre los dos; ninguno reprocha; él dice una vez por qué no llegó antes. Él le oculta que al alba se metió a nadar en el lago helado. | juntos otra vez, con dos secretos |
+| 23 | Ella cuenta lo que vio, también a Raúl sobrio, y no 2003. "Un caballero de la Armada." "Fui." Ella deja el aviso abierto sobre la mesa entre los dos; ninguno reprocha; él dice una vez por qué no llegó antes. Él le oculta que el viernes, con la última luz, se metió a nadar en el lago helado. | juntos otra vez, con dos secretos |
 | 24 | (A distancia.) Con las hojas en la mano, él decide contarle el sobre antes de darle el cuaderno. | la decisión de él |
 | 25 | La cámara de frío: el sobre, dicho como un parte; "Kreimer"; no pide perdón; ella hace en voz alta la cuenta de mayo y la cuarta línea, "Lo sabía"; sale ella, con el repasador sobre la mesa. | ruptura |
 | 26 | La traducción en la misma mesa sin hablarse; él corrige hacia la mesa la cifra de la deriva; al alba ella le deja la hoja del muchacho argentino y, debajo, su constancia de 1997. No es perdón. | ruptura con un gesto |
@@ -109,7 +109,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 16 | Él le pide que busque quién visitaba a un viejo del Brazo; "¿Y vos cómo sabés qué día venía?" "¿Qué hacías vos en el 96?"; él contesta con demasiados datos y ella se lo nombra («Cuando mentís me das la temperatura.»); él no contesta. | ella sospecha de nuevo |
 | 18 | El comunicado de la Armada; ella lo llama esa noche y le dice "pa". | ella elige el lado de él |
 | 20 | MARINO; él le da las fotos del archivo y el 96 ("Manejé."); ella le dice de dónde vino el dato (y con Valeria en el andén él entiende que el que lo delató en mayo fue su teléfono, no ella); comen de parados y ella le dice "pa" dos veces. | socios |
-| 23 | Lo ve salir del lago helado al alba, azul, y no dice nada. | — |
+| 23 | Lo ve salir del lago helado con la última luz del viernes (fuera de página: los leños en el escalón) y no dice nada. | — |
 | 27 | (POV Tomás.) Graba el testimonio; él la mira trabajar desde la puerta. | — |
 | 28 | Ella publica el testimonio; la Armada niega; la nota "explotó"; él no le pide que espere. | — |
 | 30 | Ella publica MARINO; el mismo día Olaciregui le dice a Pedro lo de 1984 y lo amenaza con que lo lea ella; Pedro no se lo cuenta. | él calla lo peor |

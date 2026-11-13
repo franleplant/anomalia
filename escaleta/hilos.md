@@ -311,7 +311,7 @@ Sostiene la pista falsa del sacrificio de Pedro (PF-11, por un canal por capítu
 - **cap-13.** Cinco horas quieto en el frío; hipotermia leve; "amnesia global transitoria" (P-040, PF-07).
 - **cap-18.** Noche en la celda, en el frío del cemento; la rodilla; el comunicado, "episodios de desorientación" (P-040).
 - **epígrafes de la Parte Tres.** 2016, la primera guardia de cuatro y la primera mañana en el agua de la escollera; la nota del 12 de julio de 2026, en cap-23, sobre quién se queda de guardia (PF-11).
-- **cap-23.** Al alba, Pedro nada en el lago helado; Malena lo ve salir y no dice nada (P-040).
+- **cap-23.** El viernes con la última luz, Pedro nada en el lago helado frente a la cabaña de La Villa; Malena lo ve salir (los leños en el escalón) y no dice nada (P-040).
 - **cap-24.** "Con ese frío no se viaja, mi hijo." Sale esa noche igual.
 - **cap-26.** Hacia las cuatro, Pedro se queda de guardia en la ventana de la cocina del ahumadero, con la luz apagada; Facundo: "Siempre a esta hora." (P-039).
 - **cap-27.** "¿Cuánto aguanta un hombre de sesenta y cuatro en el agua a cinco grados, quieto?"; Tomás oye la respuesta (PF-11; R11).
