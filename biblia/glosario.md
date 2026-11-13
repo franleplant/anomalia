@@ -52,7 +52,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | querosén | querosén |  | cap-00 | forma única del libro; nunca «kerosén» ni «kerosene» |
 | coihue | coihue, coihues | árbol | cap-00 | sin tilde, con h |
 | Lucía Etchart | Lucía (Etchart) | física del Centro Atómico Bariloche; protagonista de 2026 | cap-01 | |
-| Kreimer | Kreimer (Osvaldo) | maestro de Lucía; asesor del directorio para el lote Huemul | cap-01 | en documentos «O. Kreimer» |
+| Kreimer | Kreimer (Osvaldo) | maestro de Lucía; asesor del directorio para el lote Huemul | cap-01 | en documentos «O. Kreimer»; rasgo: firma con birome roja («con la birome roja entre los dedos», cap-22; la sostiene cap-05; la lapicera de cap-01 es para un formulario; `decisiones.md`, deriva de cap-22, A-5) |
 | el técnico | el técnico (de Protección Radiológica) | | cap-01 | sin nombre |
 | el estudiante del Balseiro | el estudiante (del Balseiro) | hace horas en la sala del TOF-SIMS; trabaja con silicio | cap-01 | sin nombre en página; si se lo nombra, es N. Larrea, usuario «nlarrea» (`decisiones.md`, A-5 de cap-03); veintitrés años (cap-03, en boca de Gastón: «Tiene veintitrés años y ya escribe como un expediente.») |
 | el Centro | el Centro | Centro Atómico Bariloche | cap-01 | mayúscula |
@@ -148,7 +148,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | lanchas amarillas | las lanchas amarillas | flota costera del puerto | — | (`lugares.md`) |
 | Gastón | Gastón (Quiroga) | geofísico del Centro, amigo de Lucía | cap-03 | amigo desde el Balseiro |
 | Susana | Susana (Lombardi de Etchart) | la madre de Lucía | cap-03 | Lucía le dice «mamá»; ella dice «tu padre», nunca «Raúl» |
-| Raúl Etchart | Raúl Etchart | padre de Lucía, muerto en 2004 | — | firma «R. E.»; letra chica, apretada, inclinada hacia la izquierda, con el siete cruzado por una raya en la mitad (cap-01) |
+| Raúl Etchart | Raúl Etchart | padre de Lucía, muerto en 2004 | — | firma «R. E.»; letra chica, apretada, inclinada hacia la izquierda, con el siete cruzado por una raya en la mitad (cap-01); rasgo: «una quemadura vieja en el nudillo del índice» (cap-22; `personajes.md`, deriva de cap-22, A-5) |
 | Melipal | Melipal | barrio de Bariloche donde vive Lucía; en 1997, el de la casa de los Etchart (la heladera de Melipal) | cap-01 | |
 | estufa de tiro balanceado | estufa de tiro balanceado | la de Susana | cap-03 | llama amarilla (P-113) |
 | Garaje | «Garaje» | lo que dice el cartoncito de la llave del garaje de Susana | cap-03 | texto que se repite idéntico; cartoncito atado con hilo de bordar, con su letra de maestra (ficha de cap-03) |
@@ -167,7 +167,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | magnetómetro | el magnetómetro | | — | |
 | pronóstico geomagnético | el pronóstico geomagnético | | — | |
 | la Anomalía | la Anomalía | la Anomalía Magnética del Atlántico Sur | cap-03 | mayúscula |
-| Hermanus | Hermanus | estación geomagnética de Sudáfrica | — | |
+| Hermanus | Hermanus | estación geomagnética de Sudáfrica | cap-22 | en el chat de Gastón, en minúscula: «el de mi amigo de hermanus»; «04.06 de allá» = 23.06 de Bariloche |
 | Ernesto Olaciregui | Olaciregui (Ernesto) | jefe de la Custodia; mentor de Pedro y padrino de Malena | — | «Pedrito»; «el padrino» en boca de Malena |
 | carallo | *carallo* | palabrota gallega | — | en cursiva |
 | mi hijo | «Mi hijo» | cómo le dice Rosa a Pedro | — | |
@@ -526,3 +526,8 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el aviso a Lucía (cap-20) | «Van a mover algo en el Brazo, frente a lo de Yáñez. No vaya sola. Espéreme: llego el miércoles. P.» (escrito) / «No vaya sola. Espéreme: llego el miércoles. P.» (mandado) | | cap-20 | textos que se repiten idénticos; cita en bloque |
 | el mensaje de Gastón (cap-20) | «Mañana temprano se va a La Angostura. Dice que el viejo la espera a ella sola. No me dijo más.» | | cap-20 | texto que se repite idéntico |
 | «el cabo» | «el cabo» | como pregunta Javier por Pedro, en boca de Rosa y de las enfermeras | cap-16 | «Él pregunta por el cabo, don Pedro.» (cap-20); Pedro sigue la ficción: «el cabo vuelve de guardia el lunes» |
+| la visera | la visera | la roca que tapa la boca de agua de la galería, en la ladera del Brazo; debajo, las piedras sueltas de la boca y el bote amarrado a una raíz | cap-21 | minúscula; «debajo de la visera» |
+| la cámara | la cámara | la cámara de piedra de la galería de 1952: piso inundado del lado del túnel, banco de roca seco medio metro más alto, el casco contra la pared | cap-22 | minúscula; el túnel de entrada desde la visera es natural, con agua a las rodillas; «el túnel viejo» es el de 1952, cerrado con tierra y puntales rotos |
+| el recostado | el recostado | Brandt, muerto sentado contra la madera al pie del casco | cap-22 | minúscula; sin nombre en página; el otro cuerpo, en el agua baja, es Vogel, sin nombre («el viejo» en la memoria del recostado) |
+| la piedra de la veta blanca | la piedra de la veta blanca | la referencia de Lucía en el borde del banco, a seis pasos del casco (P-071) | cap-22 | «una piedra con una veta blanca» la primera vez |
+| Kp | Kp | índice de actividad geomagnética | cap-22 | en el chat de Gastón: «anoche hubo Kp 4»; sin explicar en página |

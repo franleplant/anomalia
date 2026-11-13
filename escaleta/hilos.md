@@ -116,7 +116,7 @@ El lugar y el testigo vivo son el mismo hilo: Tomás es el único que sabe dónd
 - **cap-16.** Pedro, con la foto de la carta: "Usted es el muchacho del auto"; portazo; Tomás cuenta 1952 a medias, sin decir dónde; "Mi padre se ahogó en el 53. Un día de lago quieto."; que la física venga sola; la sonda de la Custodia contra la ladera, donde la costa cae a pique (P-017, P-065, P-082).
 - **cap-19.** En la ronda, una cámara de piedra con dos cuerpos; Lucía subraya la posdata y contesta: «Voy. Sola. L. E.» (RV-02, P-076).
 - **cap-21.** Lucía llega sola; Tomás miente ("No sé dónde es eso"); ella le dice que uno estaba sentado, como si hubiera esperado; él decide llevarla; "Yo ya lo toqué una vez. No lo toco más."; entra detrás de ella, de espaldas (P-024, P-048).
-- **cap-22.** RV-03. Tomás entra dos veces sin mirar el casco, la segunda le separa la mano, la abriga y espera en el bote; "Lo vi. Usted tenía dieciséis. No fue su culpa."; antes del alba arde la casa con la lancha (P-024, P-025).
+- **cap-22.** RV-03. Tomás entra dos veces sin mirar el casco, la segunda le separa la mano, la abriga y espera en el bote; "Lo vi. Usted tenía dieciséis."; antes del alba arde la casa con la lancha (P-024, P-025).
 - **cap-23.** Tomás frente a la ceniza con la Chola; "La señorita…"; la Custodia cierra el lote como obra privada.
 - **cap-27.** RV-07. Internado: el testimonio grabado; las fechas de bautismo en primeros domingos de mayo; la silla de frente a la ladera; el té en vaso de plástico; "Su padre conocía el lago mejor que nadie"; "La próxima vez no me voy."; su padre no se ahogó (P-019, P-048, P-082).
 - **cap-29.** Gancho: Tomás llama desde el fijo del vecino: luces en la ladera.

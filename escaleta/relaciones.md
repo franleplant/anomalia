@@ -285,7 +285,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | 15 | La carta llega; ella la lee como "otra de un loco", aparta la posdata y no la contesta. | ella no le cree |
 | 19 | Subraya "Al principio pensé que eran los relojes." y le contesta: «Voy. Sola. L. E.» | ella le cree |
 | 21 | "Usted vino sola." "Usted me lo pidió."; él le miente una vez; ella le cuenta al que estaba sentado; él decide llevarla; "Yo ya lo toqué una vez. No lo toco más."; entra detrás de ella, de espaldas. | confianza |
-| 22 | Él entra dos veces sin mirar el casco, la segunda le separa la mano y la abriga; espera en el bote; ella: "Lo vi. Usted tenía dieciséis. No fue su culpa." Él no contesta; rema. Ven arder su casa. | ella le rompió el silencio |
+| 22 | Él entra dos veces sin mirar el casco, la segunda le separa la mano y la abriga; espera en el bote; ella: "Lo vi. Usted tenía dieciséis." Él no contesta; rema. Ven arder su casa. | ella le rompió el silencio |
 | 27 | En el hospital, ella contesta con la planilla la pregunta de Pedro; él la oye y no pregunta nada. | — |
 | 31 | Él decide llevarlos en el bote; ella intenta disuadirlo; "¿Y quién le va a decir dónde cae a pique la costa, usted?"; ella cede. | confianza |
 | 34 | (POV Pedro.) "Todavía no.": ella lo deja sostener hasta que sale el último; a las 02:55 pide el casco antes de que él suelte; él saca la mano. | el relevo |

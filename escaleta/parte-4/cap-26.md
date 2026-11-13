@@ -111,6 +111,7 @@ Ninguna nueva. Progreso:
 - **P-061** (el periscopio de San Antonio Este): el parte del 18 de julio en la cronología de la cortina.
 - **P-069** (la llave de las plantas): abre la puerta de atrás.
 - **P-002** (alguien está mirando): Kreimer, desde abril, con su usuario y desde un auto.
+- **P-185** (Vogel quiere sacar el objeto de donde lo miran; deriva de cap-22 v1, A-6: cap-22 no lo paga): en la bitácora, una línea de Brandt sobre el viejo, que quiere llevarlo lejos porque cree que sin ojos encima duerme; va en una entrada que la escena ya lee, sin entrada nueva.
 - **P-168** (de cap-08, las hojas del cuaderno en la compartida): las impresiones de las hojas 1 a 30 en la pila para quemar; la 31 no está (deriva de cap-08 v5, A-5).
 
 ## Pistas

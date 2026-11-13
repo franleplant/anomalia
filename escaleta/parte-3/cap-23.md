@@ -112,6 +112,7 @@ El resto es cierre de Parte en pregunta; los pagos de la convergencia van a la P
 Ninguna pieza de la historia secreta.
 
 ## Recordatorios
+- **Lo que Tomás no sabe** (cap-22; deriva de cap-22 v1, A-2): a su pregunta Lucía contestó solo «Lo que pasó acá.»; Tomás cree que entró por 1952, no sabe que pidió a su padre. Si Lucía le cuenta a Pedro lo de Raúl, Tomás no está o no lo oye.
 - **Malena** (cap-20): en persona, con un rasgo (la cámara, la regla) y un acto (busca el mate y ve el blíster).
 - **Ibarra** (cap-14 en persona): los guantes de cuero y la doble revisión del candado; lo reconoce el lector, no Pedro.
 - **Hollis** (cap-19): la pick-up de culata, el chicle, el café pago.
