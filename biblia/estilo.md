@@ -159,7 +159,7 @@ La frase se lee de corrido en voz alta, sin volver atrás y sin tomar aire en el
 - Largo variado. En la narración rara vez pasa de unas 120 palabras.
 - **Sin párrafo-torrente** (una sola oración larga, *y… y…*, que desborda en el pico emocional): no va en el libro. Las pérdidas de control se escriben de otra manera: frases cortas, el cuerpo que va rápido, el silencio, un acto fuera de carácter, dos réplicas rotas.
 - Dos párrafos seguidos no empiezan igual, y tres oraciones seguidas no tienen el mismo molde.
-- El párrafo de una sola línea marca el giro de la escena: uno por escena.
+- El párrafo de una sola línea marca el giro de la escena: uno por escena. El párrafo de narración de una sola oración cuenta como de una línea; los demás se pegan al acto de al lado, y la oración corta suelta no es la manera por defecto de marcar una pausa.
 
 ### 4.3 Puntuación
 Punto, coma y dos puntos; el punto y coma, con moderación. La raya, solo en el diálogo; en la narración, los incisos van con comas o en otra frase. Puntos suspensivos casi nunca en la narración, y siempre el carácter …. Sin exclamaciones en la narración. Comillas « », y “ ” adentro.
@@ -186,7 +186,7 @@ Cada capítulo hace al menos una promesa o paga una, y deja al lector sabiendo a
 - El guante que se saca es un acontecimiento, escrito en la acción y sin comentario: Ibarra, una vez en el libro (cap-10); Caroline, en cap-33 y en cap-37.
 
 ### 5.3 Acción legible
-El lector sabe siempre dónde está cada uno y qué tiene en las manos. Una acción importante por frase; la causa antes que el efecto. Las consecuencias físicas duran: el cansancio, el golpe, el tiempo perdido. En la acción no hay adjetivo raro, ironía ni ventana. El razonamiento largo va antes o después, donde hay tiempo; en la acción, una línea.
+El lector sabe siempre dónde está cada uno y qué tiene en las manos. Una referencia de tiempo se cuenta desde el día de la escena: dicho un jueves, *el martes* es el de esa semana y, si es de antes, *de la semana anterior*; los lapsos se cuentan bien y la cuenta se rehace el día en que se dice. Una acción importante por frase; la causa antes que el efecto. Las consecuencias físicas duran: el cansancio, el golpe, el tiempo perdido. En la acción no hay adjetivo raro, ironía ni ventana. El razonamiento largo va antes o después, donde hay tiempo; en la acción, una línea.
 
 ### 5.4 El objeto se aprende con urgencia
 - Cada uso tiene un personaje que quiere algo concreto ya y algo que lo apura. Nadie aprende una regla mirando ni da clases: el que explica tiene motivos y el que escucha no le cree.
@@ -222,7 +222,7 @@ Un motivo cuenta en la Parte, no en el capítulo: lo que funciona una vez es tic
 
 ## 6. Lo que se corrige
 
-Lo de 6.1 a 6.3 se corrige siempre; lo de 6.0 está bien y no se toca; las cuentas están en 6.4. Una corrección se cose con lo que la rodea: se relee el párrafo, lo que la oración cortada sostenía no queda colgando y, si cambia la última oración, el cierre nuevo se prueba con 6.2.
+Lo de 6.1 a 6.3 se corrige siempre; lo de 6.0 está bien y no se toca; las cuentas están en 6.4. Una corrección se cose con lo que la rodea y se mide como prosa nueva: antes de aplicarla se cuentan sus máximos (6.4, 5.8) y se relee el párrafo; lo que la oración cortada sostenía no queda colgando y, si cambia la última oración, el cierre nuevo se prueba con 6.2. Si dos informes piden cosas que chocan (la objeción que tiene que costar y los ecos que sobran), queda la versión que cumple los dos: la objeción se contesta con un dato, una mentira o un acto, no con la palabra del otro dada vuelta.
 
 ### 6.0 Lo que está bien
 - *Dijo* y *preguntó*, o nada.
@@ -242,7 +242,7 @@ En la narración se corrigen; en el diálogo se toleran de vez en cuando, porque
 - **Tríadas reflejas y negación en serie** (*No pidió pan. No lo sacó. No contestó.*): lo que no pasa se dice una vez, si es el dato.
 - **Cierres sentenciosos.** Terminar en el hecho: fuera la moraleja, el aforismo sobre el personaje, el paraprosdokian y la oración que interpreta lo que la escena ya mostró o nombra la emoción. La frase que remata termina el párrafo: si una réplica seca o un refrán ya dijo la cosa, la oración que la explica, la razona o la vuelve moraleja se corta. Prueba: tapar la última oración; si se entiende igual, se va.
 - **El acto con su explicación** (*para tener algo que hacer con las manos*) o con la fórmula que lo vuelve involuntario (*se oyó contestar*, *habló sin pensarlo*, *se dio cuenta*): el acto entra solo. Al lado puede ir la costumbre que rompe.
-- **Gestos de manual** (*ladeó la cabeza*, *apretó la mandíbula*, *tragó saliva*, *arqueó una ceja*, *entrecerró los ojos*, *soltó el aire*, *una pequeña sonrisa*): uno por capítulo. Entre dos réplicas, un acto con lo que el personaje tiene en las manos, o nada: la postura no es la pausa por defecto (*miró*, *con los ojos en*, *se dio vuelta*, *levantó la cabeza*, *se paró*, las manos en los bolsillos), y *miró* queda donde lo mirado es el dato. *Se quedó* tampoco es la manera por defecto de dejar quieto al punto de vista: una vez por capítulo, donde quedarse es lo que la escena cobra. Al corregir una de estas pausas no entra su vecina (*miró* por *con los ojos en*, *aflojó los hombros* por otra cosa que se afloja): entra el acto o nada. Reírse, sonreír, levantar la vista o decir que sí con la cabeza, una o dos veces por capítulo y con dueño; la risa negada (*Nadie se rio.*) no remata una réplica.
+- **Gestos de manual** (*ladeó la cabeza*, *apretó la mandíbula*, *tragó saliva*, *arqueó una ceja*, *entrecerró los ojos*, *soltó el aire*, *una pequeña sonrisa*): uno por capítulo. Entre dos réplicas, un acto con lo que el personaje tiene en las manos, o nada: la postura no es la pausa por defecto (*miró*, *con los ojos en*, *se dio vuelta*, *levantó la cabeza*, *se paró*, las manos en los bolsillos), y *miró* queda donde lo mirado es el dato. *Se quedó* tampoco es la manera por defecto de dejar quieto al punto de vista: una vez por capítulo, donde quedarse es lo que la escena cobra. Al corregir una de estas pausas no entra su vecina (*miró* por *con los ojos en*, *aflojó los hombros* por otra cosa que se afloja): entra el acto o nada. *La mano*, *las manos* o *los dedos* se nombran donde la mano es el dato (la que se retira, la que queda encima de algo); si no, el acto va con el verbo y la cosa, y el dedo que señala un renglón no es la manera por defecto de leer un papel. Reírse, sonreír, levantar la vista o decir que sí con la cabeza, una o dos veces por capítulo y con dueño; la risa negada (*Nadie se rio.*) no remata una réplica.
 - **Comparación de molde** (*como quien…*, *con la cara de quien…*, *como le habían enseñado*): una por capítulo. El símil de diccionario (*liso como un vidrio*), nunca; el que queda sale del oficio de quien mira, y ningún símil cierra un párrafo.
 - **Preguntas retóricas del narrador.** El personaje puede preguntarse cosas en indirecto libre.
 
@@ -273,15 +273,14 @@ Solo máximos. Ninguna fila es una meta.
 | *esperó*; *el bolsillo de adentro*; adjetivo que personifica un objeto; lista heterogénea de tres cosas o más; aparte irónico sobre una institución (solo Lucía o un documento); comparación de molde; gesto de manual; eco; relativa en *que no era*; fragmento sin verbo para efecto; cada muletilla de calma; sentimiento por objeto interpuesto (5.6); réplica con remate de un secundario; *dos veces*; gesto de guardia de Pedro; símil naval (5.8) | 1 cada uno |
 | negación de remate o no decir como cierre de escena; cierre de escena en gesto chico y mudo (5.7) | 1 entre los dos; la mitad de las escenas |
 | cifra exacta en el presente fuera de la cifra del capítulo; la misma cifra | 1 por escena; 2 |
-| párrafo de una sola línea; réplica con remate (1.3) | 1 por escena cada uno |
+| párrafo de una sola línea u oración suelta de narración (4.2); réplica con remate (1.3) | 1 por escena cada uno |
 | colas en *sin* al final de la oración (*sin mirar*); oración de la narración que abre en *No* + verbo (5.8) | 3; 2 |
 
 | qué | máximo por Parte |
 |---|---|
-| párrafo-torrente | 0 |
+| párrafo-torrente; apertura o cierre con una luz que se mueve en la oscuridad | 0 cada uno |
 | página de testigo | 1, si la ficha la pide |
 | cierre callado sobre un objeto o en anotar una cifra; cierre en una mirada (5.7) | 1 cada uno |
-| apertura o cierre con una luz que se mueve en la oscuridad | 0 |
 | *con (la) voz de* + oficio (*con voz de dar novedades*); un mismo gesto firma o frase-marca (5.2, sin dueño); *Por eso* como réplica o remate; «Afirmativo» o «Negativo»; *el Estado* como sujeto de una ironía; la pregunta por la comida; cada fórmula del costo del objeto; cada gesto de la medición; la fórmula *Volvió con…* del regreso; el cuidado con una prenda; *un rato largo* (5.8) | 1 cada uno |
 | capítulos que terminan en una réplica en el último renglón (5.7) | la mitad, nunca 3 seguidos |
 | apertura de escena de Lucía con la temperatura; escenas con el cronómetro; «A ver» de Lucía; *tibia* dicho de la astilla (5.8) | 1; 2; 2; 2 |
