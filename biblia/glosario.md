@@ -498,3 +498,14 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Consumidor final | «Consumidor final» | lo que dice el recibo de la cuota de mayo donde va el nombre del que paga | cap-18 | |
 | Ñandejára | «Ay, Ñandejára» | exclamación guaraní de Rosa («Dios mío») | cap-18 | sin cursiva, entre « » en diálogo |
 | el comunicado | el comunicado (de la Armada) | el del martes 23 en el sitio de la Armada: «un oficial superior en situación de retiro», «episodios de desorientación de público conocimiento» | cap-18 | fragmentos con […] |
+| la mujer de campera violeta | la mujer de campera violeta | miembro de la ronda del sábado 20 | cap-19 | sin nombre; «—¿Esa era usted? —le preguntó—. ¿Ese era su papá?» |
+| el joven flaco del cuaderno | el joven flaco (del cuaderno) | Dekker, en la narración de Lucía | cap-19 | sin nombre en cap-19; *A pendulum*, en cursiva |
+| la ladera de afuera | la ladera de afuera (del complejo) | la subida al pie del cerro sin pasar por la confitería ni firmar el libro | cap-19 | el guía: «como suben los que no firman» |
+| la explanada | la explanada | pastizal amarillo con espinillos al pie del cerro, donde se hace la ronda del sábado 20 | cap-19 | minúscula |
+| la portada | la portada (del complejo) | la entrada del complejo al pie del sendero, con la Virgen | cap-19 | minúscula; la Virgen «con ceniza en el manto» |
+| el cuartel | el cuartel de bomberos voluntarios | el de Capilla del Monte | cap-19 | «el voluntario», sin nombre: «—Cuando lo controlemos.» |
+| ETAC | el ETAC | Equipo Técnico de Acción ante Catástrofes de la provincia de Córdoba, en boca del voluntario | cap-19 | siglas sin puntos, sin desarrollar en página |
+| La Falda | La Falda | localidad del valle de Punilla, Córdoba | cap-19 | con mayúscula en el artículo |
+| Cruz del Eje | Cruz del Eje | ciudad del noroeste de Córdoba; sus bomberos están en el foco y su fiscal recibe la causa de Julián | cap-19 | «el fiscal de Cruz del Eje» |
+| el comisario | el comisario (de Capilla del Monte) | el de la comisaría del pueblo | cap-19 | sin nombre; «La de los marcianos.»; escribe «Según la declarante, horas, no días» (texto que se repite idéntico si se cita) |
+| la tapa de la cajita | la tapa (de la cajita) | la de la cajita de madera de la piedra del Umbral, que Nadia tira el domingo 21 | cap-19 | Lucía la lleva a la comisaría y la devuelve el martes 23 |

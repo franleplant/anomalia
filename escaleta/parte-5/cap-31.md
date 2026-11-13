@@ -117,7 +117,7 @@ Ninguna. Es la víspera de EG-5 (caps. 32 a 34); prepara su geografía (el croqu
 ## Recordatorios
 - **PF-05 en palabras de Lucía** (cap-12; deriva de cap-12 v3 de la reescritura, A-12): «No anula la inercia. La congela.», dicho para el teléfono con el péndulo quieto bajo el soplo y el lápiz. Si Lucía se lo devuelve a Dekker, es esa forma; nadie cita *Si le hubiera sacado la inercia…* ni *La pesa siguió su arco* (texto archivado).
 - **Nadia** (última escena en cap-19; nombrada en cap-22): se reactiva con su manía, el pulso que toma sin pensar, y con la manta térmica de su mochila.
-- **Ismael** (cap-23): la campera de jean sobre la túnica; habla en plural.
+- **Ismael** (cap-23): la campera de jean sobre la túnica; habla en plural. Desde cap-19 puede saber que Lucía tiene una pieza: el sábado 20 le dijo «La tiene él.» y el martes 23, delante de él, «me cobra once minutos quieta»; y tiene la tarjeta de Wade y la cifra (doscientos mil dólares). En el retén puede usarlo contra ella (la mentira del sábado) o callarlo; ninguna ficha supone que no lo sabe (deriva de cap-19 v3, A-1, A-6).
 - **Funes** (cap-23 y fuera en cap-30): la mochila que no suelta; cuenta a la gente con el dedo.
 - **Dekker** (cap-26): traduce palabra por palabra antes de decir la frase entera; se disculpa.
 - **Facundo** (cap-26): "comé".

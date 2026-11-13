@@ -115,7 +115,7 @@ Ninguna pieza de la historia secreta.
 - **Malena** (cap-20): en persona, con un rasgo (la cámara, la regla) y un acto (busca el mate y ve el blíster).
 - **Ibarra** (cap-14 en persona): los guantes de cuero y la doble revisión del candado; lo reconoce el lector, no Pedro.
 - **Hollis** (cap-19): la pick-up de culata, el chicle, el café pago.
-- **Ismael** (cap-19): el video.
+- **Ismael** (cap-19): el video. El Umbral ya vio a Wade con cara, tarjeta y cifra: Funes reconoció a Hollis delante de Ismael («Usted ya vino. Afuera. Los tres.») y Caroline le ofreció a Ismael doscientos mil dólares por la piedra; Ismael guardó la tarjeta en la campera de jean. Si el video o Hollis rozan a Wade, parten de ahí (deriva de cap-19 v3, A-2, A-6).
 - **Funes** (cap-19): en el cuadro del video de Ismael, con un arma larga. Nadia no aparece (silencio declarado de R-14).
 - **Dekker** (cap-19): el correo.
 - **Kreimer** (en escena por última vez en cap-15): su nombre en la última línea de la Parte. Hace seis capítulos que no aparece en persona; se reactiva por la caja H-41, sin resumen.
