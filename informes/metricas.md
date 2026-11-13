@@ -14,9 +14,10 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 | cap-07 | 3106 | 0.74 | 11.5 | 0.65 | 18.2 | 1.03 | 0.25 | 0.0 | 0.32 | 0.0 | 0.0 | 3 | 458 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-08 | 1995 | 0.71 | 10.9 | 0.61 | 17.2 | 0.94 | 0.29 | 0.0 | 0.0 | 0.5 | 0.0 | 3 | 567 | documento | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-09 | 2127 | 0.71 | 13.3 | 0.6 | 21.4 | 1.11 | 0.28 | 0.0 | 0.0 | 0.0 | 0.0 | 3 | 599 | narración | documento+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
-| cap-10 | 2482 | 0.78 | 11.9 | 0.6 | 22.3 | 0.97 | 0.29 | 0.4 | 0.0 | 0.4 | 0.4 | 4 | 308 | diálogo | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, mente_1k↑, ref:mente_1k↓ |
-| **media** | | | 12.85 | 0.63 | 23.78 | 0.98 | 0.25 | 0.23 | 0.15 | 0.34 | 0.07 | | | | | |
-| **σ** | | | 2.12 | 0.04 | 8.73 | 0.12 | 0.12 | 0.18 | 0.21 | 0.3 | 0.16 | | | | | |
+| cap-10 | 2509 | 0.78 | 12.0 | 0.59 | 22.6 | 0.97 | 0.28 | 0.4 | 0.0 | 0.4 | 0.4 | 4 | 333 | diálogo | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, mente_1k↑, ref:mente_1k↓ |
+| cap-11 | 1822 | 0.65 | 10.0 | 0.58 | 14.7 | 0.84 | 0.43 | 0.0 | 0.0 | 0.0 | 0.0 | 3 | 408 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
+| **media** | | | 12.62 | 0.63 | 23.05 | 0.97 | 0.27 | 0.21 | 0.13 | 0.32 | 0.07 | | | | | |
+| **σ** | | | 2.18 | 0.05 | 8.72 | 0.12 | 0.12 | 0.19 | 0.2 | 0.3 | 0.16 | | | | | |
 | **referencia humana** | | | 24.8 | 0.58 | 122.5 | 0.53 | 0.0 | 1.17 | 1.17 | 0.0 | 3.5 | | | | | |
 
 ## Léxico del §1.2 en el libro (más de 8 usos en total es demasiado)

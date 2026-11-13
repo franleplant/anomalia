@@ -108,6 +108,7 @@ El lector aprende que la piedra de Ismael hace lo mismo que la astilla, y ve a G
 
 ## Recordatorios
 - **Facundo** (cap-08): las papas; el repasador en la puerta de la cámara.
+- **Lo que ya oyeron Pedro y Malena** (cap-11, lunes 18): que Lucía sabe quién pasó la figura y no lo dice. Lo nuevo de cap-15 es Gastón, no el silencio; si Lucía le pide a Gastón que calle, Pedro no figura como alguien que no sabe que hay algo que callar (deriva de cap-11 v1 de la reescritura, A-5).
 - **El manuscrito alemán** (cap-01): las fotos que no se leen.
 - **Iriarte**: no aparece; vuelve recién en cap-36.
 - **El teléfono de Lucía** (cap-13, P-507): uno nuevo, con el número de siempre; la compra no entra en página.
