@@ -32,7 +32,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la playa exterior | la playa exterior | playa al pie del médano, fuera de la caleta | — | minúscula; en cap-13, «La playa de afuera», de canto rodado y tosca |
 | isla Huemul | isla Huemul |  | cap-00 | «isla» en minúscula; en cap-00, «La isla Huemul» y «la isla» |
 | Laboratorio 2 | Laboratorio 2 | pabellón de Huemul | cap-00 | número en cifra |
-| estancia Dörr | estancia Dörr |  | cap-00 | con diéresis; «las casas de la estancia» (no «el casco», reservado al objeto); en cap-00, «el puesto de la estancia Dörr» |
+| estancia Dörr | estancia Dörr |  | cap-00 | con diéresis; «las casas de la estancia» (no «el casco», reservado al objeto); en cap-00, «el puesto de la estancia Dörr»; en el remitente de cap-14, en imprenta: «TOMÁS YÁÑEZ. PUESTO DE LA ESTANCIA DÖRR. BRAZO ÚLTIMA ESPERANZA. VILLA LA ANGOSTURA» (texto que se repite idéntico) |
 | el Brazo | el Brazo | Brazo Última Esperanza del Nahuel Huapi | cap-00 |  |
 | *Mendoza* | *Mendoza* | buque de la Escuadra (1945) | — | cursiva, el artículo en redonda («el *Mendoza*») |
 | Yacimiento Huemul (Mendoza) | «Muestras de mineral. Yacimiento Huemul (Mendoza)» | rótulo del cajón de 1952 (HS-11) | cap-00 | texto que se repite idéntico |
@@ -336,16 +336,21 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | What are you carrying? | «*What are you carrying?*» | lo que pregunta Hollis en la barranca | — | en cursiva, sin traducir |
 | Leave it | «*Leave it*» | lo que dice Hollis al irse | — | en cursiva, sin traducir |
 | el correntino | el correntino | Montiel, visto por Lucía en la ausencia; sin nombre en página | — | en cap-13 la palabra no está: «otro», «el chico del pañuelo», «con tonada de Corrientes» |
-| el caballero de mayo | «el caballero de mayo» | Olaciregui, en el recado del vecino; para Tomás, «el visitante» | — | ficha de cap-14; no confundir con «el caballero» de cap-06, que es Hollis en la panadería |
-| el hombre de los guantes | el hombre de los guantes | Ibarra, visto por Tomás; sin nombre en página | — | Tomás no sabe su nombre |
-| el internacional | el internacional | el colectivo internacional que va a Osorno por la ruta y pasa antes del alba | — | ficha de cap-14; minúscula |
-| Osorno | Osorno | ciudad de Chile, destino del internacional | — | |
-| la terminal (de Bariloche) | la terminal | la terminal de ómnibus de Bariloche, con buzón | — | femenino |
-| el azucarero | el azucarero | el de la mesa de Tomás, encima de la carta | — | masculino; nunca «la azucarera» (`lugares.md` §5) |
-| té en hebras | té en hebras | el regalo de Olaciregui por los noventa de Tomás | — | |
-| la silla de la cabecera | la silla de la cabecera | la que no usa nadie en la mesa de Tomás | — | |
-| el muelle de tablas | el muelle de tablas | el de Tomás, al pie del camino de piedras | — | el del vecino está del otro lado de la punta |
-| nudo de turista | nudo de turista | dos medios nudos, uno encima del otro | — | ficha de cap-14 |
+| el caballero de mayo | «el caballero de mayo» | Olaciregui, en el recado del vecino; para Tomás, «el visitante» | cap-14 | solo en el recado: «Que mañana viene el caballero de mayo.»; no confundir con «el caballero» de cap-06, que es Hollis en la panadería; Tomás dice «el caballero» de Ibarra («¿Le sirvo al caballero?») |
+| el de los guantes | el de los guantes; el hombre de los guantes | Ibarra, visto por Tomás; sin nombre en página | cap-14 | la página dice «otro hombre, ancho, de pelo gris cortado al ras, con guantes de cuero», después «El hombre de los guantes» y «El de los guantes»; Tomás no sabe su nombre; mudo en cap-14 |
+| el internacional | el internacional | el colectivo internacional que va a Osorno por la ruta y pasa antes del alba | cap-14 | minúscula; la página no dice «colectivo»; el chofer, sin nombre, conoce a Tomás («¡Don Tomás!») |
+| Osorno | Osorno | ciudad de Chile, destino del internacional | cap-14 | |
+| el correo de Bariloche | el correo (de allá) | donde el chofer del internacional deja la carta de Tomás a la vuelta de Osorno, el miércoles 3/6 (fuera de página) | cap-14 | la página dice «el correo de allá»; sin terminal ni buzón (`decisiones.md` 2026-11-13, A-2: la terminal con buzón es texto archivado); no es «el correo del pueblo» de Villa La Angostura, que Tomás evita |
+| el azucarero | el azucarero | el de la mesa de Tomás, encima de la carta | cap-14 | masculino; nunca «la azucarera» (`lugares.md` §5) |
+| té en hebras | té en hebras | el regalo de Olaciregui por los noventa de Tomás, sin abrir en la alacena | cap-14 | `decisiones.md` 2026-11-13, A-9 |
+| la silla de la cabecera | la silla de la cabecera | la que no usa nadie en la mesa de Tomás, armada por Tomás y su padre con cuñas de ciprés; deja en el piso cuatro marcas más claras | cap-14 | «cada pata sobre su marca clara» (P-162) |
+| el muelle de tablas | el muelle de tablas | el de Tomás, al pie del camino de piedras, con una bita | cap-14 | el del vecino está del otro lado de la punta |
+| el camino de piedras | el camino de piedras | el que sube del muelle de tablas a la casa de Tomás | cap-14 | por ahí sube el vecino cuando llega en bote; no es «la huella», que va de la casa al guardaganado y a la ruta |
+| la bita | la bita | el poste del muelle de tablas donde Tomás amarra su lancha | cap-14 | femenino |
+| la sondaleza | la sondaleza; el cabo con un plomo en la punta | con lo que el tercer hombre de la lancha de la Custodia mide el fondo el lunes 1/6 | cap-14 | «El de la sondaleza»; palabra de lanchero, en la narración de Tomás |
+| el platito de diario | un platito de los de diario, blanco | el que Tomás le pone a la taza del visitante porque el de la loza está partido en dos en el aparador | cap-14 | «que no hacía juego» (`decisiones.md` 2026-11-13, A-8) |
+| la birome | la birome | con la que Tomás escribe «Venga sola.» y el sobre | cap-14 | nunca «bolígrafo» ni «lapicera» (la lapicera es la de pistón de cap-06); sale «del cajón de la alacena» (AJUSTA A-2 de `cap-14-v7-continuidad.md`: `lugares.md` §5 no le da cajón a la alacena) |
+| nudo de turista | nudo de turista | dos medios nudos, uno encima del otro | cap-14 | la página copia la definición letra por letra; el padre de Tomás lo hacía deshacer |
 | Comunidad del Umbral | la Comunidad del Umbral | el grupo de Ismael; su canal de videos | — | «el Umbral» a secas; «cruzar el Umbral» con mayúscula |
 | Hermanos Mayores | los Hermanos Mayores | a quienes el Umbral dice obedecer | — | mayúsculas |
 | la vigilia del solsticio | la vigilia del solsticio | la del Umbral, «arriba, en el cerro», el domingo 21/6 a las cinco y veinticuatro | — | la página no nombra el Uritorco |

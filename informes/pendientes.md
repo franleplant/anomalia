@@ -60,3 +60,4 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-13: CORREGIR sin resolver (1, ver borradores/parte-2/cap-13-v6-mecanico.md) · cerrado-con-pendientes
 - cap-13: CORREGIR sin resolver (3, ver borradores/parte-2/cap-13-v12-mecanico.md) · cerrado-con-pendientes
 - cap-13: siembra perdida: P-053 · cerrado-con-pendientes
+- cap-14: CORREGIR sin resolver (3, ver borradores/parte-2/cap-14-v6-mecanico.md) · cerrado-con-pendientes
