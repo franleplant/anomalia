@@ -57,7 +57,7 @@ Escena 1: 800. Escena 2: 900. Escena 3: 900. Escena 4: 400.
 4. **«Como un barco fondeado.»** Ella va a tomar la astilla otra vez; Pedro ya tiene la mano encima: «Yo tengo tiempo de sobra.» (la segunda vez es una broma entre los dos). Él sostiene el péndulo treinta segundos; ella lo sopla, lo empuja con un lápiz: no se va. «No la anula —dijo Lucía, para el teléfono—. La congela.» Pedro, al volver: «Como un barco fondeado.» (el único símil naval del capítulo; PF-05 desarmada; R5).
 5. **«Lo contaba.»** Miran el video: un contador en cero, que cualquiera llamaría truco; ella inmóvil once minutos, que cualquiera llamaría brote. Dice en voz alta lo que pasa si lo publica (la causa, la astilla secuestrada). Pedro: qué haría su padre. «Lo contaba.» Pasa el video a una memoria, borra la copia del teléfono y la mete entre las hojas de la planilla, delante de Pedro (P-080).
 6. **La caja.** Esa noche, con «Si buscas un hombre, no buscas una caja» en la planilla, busca ella misma en el teléfono quién en la costa dice tener una caja de 1945, y encuentra el museo de Iriarte en Necochea; quiere medir el cajón (MEDIA-2). Una frase: el sábado bajan por la costa, pasan Mar del Sur entre médanos y viento con arena, y llegan a Necochea.
-7. **El museo, a la mitad.** Los carteles plastificados en fragmentos, mientras Iriarte habla con el puntero láser («le digo más», «comandante» a Pedro): uno solo de falsa erudición, con la hora de un desembarco que no ocurrió, que Lucía lee como lee un acta: «Una hora estimada al minuto.» El bote en un rincón, con su etiqueta «Bote de goma alemán. Mar del Sud, 1945»; en el piso, bajo la pintura, una fecha en relieve: «Pasó el dedo por encima. 1982.» No lo dice (P-023, PF-10).
+7. **El museo, a la mitad.** Los carteles plastificados en fragmentos, mientras Iriarte habla con el puntero láser («le digo más», «comandante» a Pedro): uno solo de falsa erudición, con la hora de un desembarco que no ocurrió, que Lucía lee como lee un acta: «Una hora estimada al minuto.» Con el puntero en un recorte amarillo, a Pedro, en la misma charla y sin sumar palabras: «Está en los papeles de los americanos: “Llegarán dentro de una semana”. ¿Quiénes llegaban, comandante? Usted sabe quiénes.» Pedro no contesta. Iriarte lo pone en la vitrina del U-977; la frase es de Wermuth, del U-530 (`dossiers/cap-12.md`, problema 4): error de personaje, el narrador no lo corrige y Malena tampoco (su único desarme es Holsenöy) (P-173, PF-14). El bote en un rincón, con su etiqueta «Bote de goma alemán. Mar del Sud, 1945»; en el piso, bajo la pintura, una fecha en relieve: «Pasó el dedo por encima. 1982.» No lo dice (P-023, PF-10).
 8. **El cajón.** El cajón "de 1945": Lucía lo mide con la cinta; no es el que vio. En la planilla: «no es: 1,40 contra ~2 m; pino; sello de corralón». Malena llega (cubre el museo para una nota) y desarma una sola cosa, los dieciséis del U-977, con el interrogatorio de Holsenöy, leído en voz alta del teléfono, con la fecha (cap-30 lo necesita). Iriarte no se ofende y le pide que lo repita «para el programa». Cobra la entrada y después no la acepta (respiro). Padre e hija se ríen de lo mismo sin mirarse.
 9. **«La de la piedra.»** Iriarte la reconoce: «Usted es la de la piedra.», con Malena grabando al lado. Lucía dice que no, con el nombre de otra cosa, y se va del garaje. A la noche, en el hotel: si lo que vio no está en un museo, va a buscarlo donde lo vio. Decide la caleta.
 10. **El garaje.** Domingo, 08:00, Susana llama. Entraron al garaje; se llevaron los cuadernos de Raúl, las cajas rotuladas con su letra, abiertas en el piso (P-058). Lucía se acuerda de su llamada del jueves, desde un teléfono que no era el suyo.
@@ -83,6 +83,7 @@ Ninguna.
 
 ## Promesas que siembra
 - **P-023** (PF-10) Los dieciséis del U-977 y el bote de Mar del Sud, en el museo (el vecino de Mar del Sur sale).
+- **P-173** (PF-14) Hubo una flotilla: «Llegarán dentro de una semana», en el puntero de Iriarte. Desarme: cap-18 (el parte del periscopio, escrito por Zubiría).
 - **P-080** La memoria con el video del cesio.
 
 ## Promesas que paga
@@ -94,6 +95,7 @@ Ninguna.
 - **PF-04** (el mar lo despierta): empieza.
 - **PF-05** (anula la inercia): desarmada para Lucía.
 - **PF-10** (los dieciséis): sostenida por Iriarte; desarmada en parte por Malena.
+- **PF-14** (la flotilla), vis. 1: se siembra en boca de Iriarte y nadie la desarma (desarme en cap-18).
 - **PF-01** (Hitler): ironía; la segunda y última escena de la leyenda en la Parte.
 
 ## Revelación

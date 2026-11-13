@@ -72,7 +72,7 @@ Ninguna.
 - **P-031** (progreso) Al ausente no se lo despierta; tocarlo no te mete.
 - **P-090** (progreso) La columna «Sostenido», en lápiz, y la prueba que se corta pasado el minuto.
 - **P-100** (vis. 1) La cara del muchacho de dieciocho: en esta ausencia Pedro ve las manos y oye la tos, no la cara (la cara, en cap-13).
-- **P-002** (progreso) El sedán; la cabaña revisada y la planilla leída.
+- **P-002** (progreso) El sedán; la cabaña revisada (las dos vueltas de llave) y la planilla leída. Las dos vueltas no son promesa aparte: se cobran en la misma escena («Quieren que sepamos.», la planilla escuadrada); P-169 queda RETIRADA (`decisiones.md`, 2026-11-12).
 
 ## Promesas que paga
 - **P-115** (de cap-02), progreso: el minuto de abril contado.

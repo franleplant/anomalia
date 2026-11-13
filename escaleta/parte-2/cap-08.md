@@ -46,7 +46,7 @@ Escena 1: 900 (el registro, no más de 300). Escena 2: 1.000. Escena 3: 900.
 
 ## Beats
 1. **El registro.** Apertura en documento: el cuaderno de Lucía, la fecha, «3/5, 23.50 a 4/5, 02.37: ausencia, 2 h 47 min (cronómetro)», y debajo los renglones con la columna de unidades vacía (la pausa del capítulo). El último: «Me estaban leyendo.» (P-037). «Es schreibt mit», sin traducir (P-005, progreso).
-2. **La columna vacía y la Gerencia.** Una línea: la primera página de su vida sin un número. Al mediodía, el teléfono: no vuelva hasta que la revisión se aclare; conserva usuario y entrada, por ahora. Ella dice que sí. Kreimer no llama.
+2. **La columna vacía y la Gerencia.** Una línea: la primera página de su vida sin un número. Al mediodía, el teléfono: no vuelva hasta que la revisión se aclare; conserva usuario y entrada, por ahora. Ella dice que sí. Kreimer no llama. Una línea, sin comentario: desde la tesis fotografía cada hoja del cuaderno y la sube a la compartida antes de dormir; cierra el cuaderno con la hoja treinta y uno sin fotografiar (P-168; dentro de las 900 palabras de la escena, sin sumar).
 3. **La ración.** Martes, Facundo en el porche, sin saludar, con el táper: «Comé. Después pedile perdón.» (a Gastón). Ella no contesta y no tiene una frase lista: la página no la lleva hasta el borde de decirlo (el silencio ante Gastón es uno en la Parte, cap-10). El video de Ismael, sin nombre en página: la túnica clara, la piedra tocada con dos dedos, "la piedra de Huemul", "la nave", «la ciencia por fin nos da la razón» (P-044). Lo miran tres veces; la tercera, Facundo: «La ración.», y se ríen los dos (respiro). De Gastón dice una sola cosa: «La armó y la desarmó dos veces.» (la estación, en el galpón).
 4. **La planilla de la barrera.** Miércoles. Una frase: Pedro llega en el auto de ella, que fue a buscar al Centro con las llaves que le dio el lunes. En la cocina, de parado: el del acompañante del camión pidió la planilla del domingo y le sacó una foto (P-162, progreso). «Ya sabe dónde vive usted. Ya sabe que la tengo yo.» Ella le pregunta qué propone. Él ya alquiló una cabaña en Villa Los Coihues, a su nombre, en efectivo: una línea.
 5. **Kreimer.** Jueves, un mensaje: «Todo bien con la revisión. Quedate tranquila.» Lucía no le contesta adónde va (R-05: primera cosa que le calla).
@@ -79,6 +79,7 @@ Ninguna.
 - **P-044** La piedra de Ismael viene de Huemul ("la piedra de Huemul", "la nave").
 - **P-005** (progreso) «Es schreibt mit», escrito por Lucía sin traducir.
 - **P-165** (progreso) La pick-up gris plomo de culata frente al Centro, una línea.
+- **P-168** La hoja treinta y uno, la del registro, es la primera que no sube a la compartida: «Cerró el cuaderno con la hoja treinta y uno sin fotografiar.» Pago: cap-26 (las impresiones de la 1 a la 30, sin la 31).
 
 ## Promesas que paga
 - **P-162** (de cap-07), progreso: el hombre de la escalera se llevó, en una foto, la planilla de la barrera con los dos nombres.
