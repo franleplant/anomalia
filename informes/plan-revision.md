@@ -115,6 +115,8 @@ Cambios en capítulos ya cerrados de la Parte Dos que dependen de una mejora de 
 
 ## Desde la estructura de la parte-2
 
+**ABSORBIDA (2026-11-12).** La Parte Dos se archiva y se reescribe entera desde las fichas; todo lo de esta sección que sigue en pie ya está en `escaleta/parte-2/cap-08.md` a `cap-15.md` (ver `informes/respuesta-evaluacion-parte-2.md` y `plan-general.md` §17). Donde la sección y las fichas no coinciden (el tercer silencio ante Gastón, la olla y la vianda de Susana, la pick-up de Necochea), mandan las fichas. Queda como historia.
+
 Prosa de la Parte Dos (texto cerrado, cap-08 a cap-15) que `informes/estructura-parte-2.md` pide y `informes/respuesta-estructura-parte-2.md` aceptó, para la beta. Lo que es de diseño ya está en las fichas (cap-10: Recordatorios; cap-13: beat 9; cap-15: escenas 1 a 3 y beats 3, 4, 6, 9, 11), en la biblia (`facciones.md` 13-16/5 y 27/5; `personajes.md`, Hollis; `revelaciones.md`, por qué no fue con Tomás) y en `plan-general.md` §15; acá va lo que el texto tiene que hacer. Agrega unas 330 palabras y saca unas 290. Donde choque con las secciones de arriba, manda esta. Un ítem por capítulo.
 
 - **cap-09** (BAJA, prosa): el lunes, cuando Pedro encuentra la cabaña abierta con dos vueltas, una línea suya para sí que una las marcas que borró el sábado («el sábado ya habían venido»), y sigue sin decírselo a ella; el silencio le cobra cuando ella propone irse y él contesta «Acá conozco las puertas» (BAJA-4).
@@ -126,6 +128,8 @@ Prosa de la Parte Dos (texto cerrado, cap-08 a cap-15) que `informes/estructura-
 - **Toda la Parte** (pedido al editor-estilo): el cronómetro con ⚠ en cinco capítulos, «se paró en la mitad del arco» (08, 09, 13), «siguió su arco desde donde» (09, 12, 13) y «astilla contra el costado» (cuatro veces), una vez cada una como mucho fuera de cap-09 (MEDIA-3). Las frases de `biblia/lecciones.md` que `informes/repeticiones.md` encuentra copiadas en la Parte (más de sesenta) se reescriben con otras palabras (ALTA-4).
 
 ## Desde la evaluación de la parte-2
+
+**ABSORBIDA (2026-11-12).** La Parte Dos se archiva y se reescribe entera desde las fichas; todo lo de esta sección que sigue en pie ya está en `escaleta/parte-2/cap-08.md` a `cap-15.md` (ver `informes/respuesta-evaluacion-parte-2.md` y `plan-general.md` §17). Donde la sección y las fichas no coinciden (el tercer silencio ante Gastón, la olla y la vianda de Susana, la pick-up de Necochea), mandan las fichas. Queda como historia.
 
 Las cinco mejoras de `informes/evaluacion-parte-2.md` §5 (evaluación fría del texto cerrado de cap-08 a cap-15, NOTA 6), para la alfa. Lo que es de diseño ya está en las fichas (cap-11: beats 7 a 9; cap-13: beats 8 a 10, EG-2, P-507; cap-15: Recordatorios), en la biblia (`personajes.md`: Malena, Kreimer, Gastón, Pedro; `facciones.md`: Wade, 27/5) y en `escaleta/plan-general.md` §16; acá va lo que el texto tiene que hacer. Se suma a la sección `## Desde la estructura de la parte-2`; donde choquen, manda esta. **Meta de la Parte:** entre 2.700 y 4.000 palabras menos (el 10 a 15 % que pide el informe), casi todo de traslados, réplicas con remate y recapitulación; ningún capítulo baja de 2.500 (cap-08 y cap-14 ya están cerca: en cap-08 lo que se corta se compensa con la escena, no con relleno). Las frases (la réplica con remate a la mitad, «dos veces», el costo del objeto con otras palabras, los cierres) son del editor-estilo y van en el último ítem. Un ítem por capítulo.
 

@@ -30,7 +30,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | R-08 | Lucía y Tomás | cap-06 (la carta) | cap-35 | una carta sin mandar → cerrada sin despedida | él: dónde está la galería, el miedo; ella: que no le creyó la carta |
 | R-09 | Pedro y Tomás | cap-06 (el chofer de 1996) | cap-34 (el reloj) | el muchacho del auto → el que se lleva a la chica | Tomás: 1952 entero; Pedro: que fue el chofer y no preguntó |
 | R-10 | Tomás y Olaciregui | cap-00 (fuera: 1953) | cap-33 | el testigo y su visitante → "Me acuerdo de todo" | Tomás: lo que se acuerda, a quién escribió; Olaciregui: la inspección, Anselmo, que sabe de 1952 |
-| R-11 | Lucía y Gastón | cap-03 | cap-37 | amigos → el que lleva la cuenta | ella: que sabía que no había sido él |
+| R-11 | Lucía y Gastón | cap-03 | cap-37 | amigos → el que lleva la cuenta | ella: que sabía que no había sido él (hasta cap-15, cuando él lo descubre); desde ahí, los dos: lo que ella le pidió callar |
 | R-12 | Pedro y Valeria | cap-18 | cap-36 | adversarios → dos que desobedecieron | ella: que le sigue el teléfono desde abril, que no se lo revisó a propósito; él: lo que fotografió |
 | R-13 | Lucía y Dekker | cap-13 (de lejos) | cap-37 | bandos opuestos → dos que leyeron lo mismo y lo vieron | él: el protocolo; ella: que lo busca para usarlo |
 | R-14 | Lucía y Nadia (y Julián) | cap-15 (el correo) | cap-38 | una creyente asustada y una física → la enfermera de su ausencia | Nadia: lo que Julián vio solo; Lucía: que la pregunta fue suya |
@@ -57,12 +57,12 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 04 | (POV Pedro.) Él espera frente a la barrera y la sigue hasta Melipal; el porche: «Usted me llamó.» «Y usted me cortó.» «Y ahora me siguió.»; la astilla sobre la baranda, «La otra cosa.» (P-154); ella la mide con el termómetro de la estufa de su madre: tres grados y medio. | un desconocido que trae algo imposible |
 | 05 | Esa misma noche, en la cocina: «Nada de manos.»; él le cuenta la escalera en una línea; ella lee el recibo y le dice lo del sello de H-41 («Y usted me cortó.»); «No mirarla. Más o menos.»; «Un marino.»; quedan para el domingo 3. | alianza a prueba |
 | 07 | Él le cuida la puerta mientras ella corta la faja; ella no vuelve; él le miente a la guardia por ella («Ya terminó la exposición.») y ella, al volver, la sostiene; le da una línea de lo que vio y él le devuelve «Ana Levín, Breslau»; «Usted también me siguió a mí.»; a oscuras, ella nombra a Malena y él contesta con su propia mentira («Mi hija cree que estoy en Bahía Blanca.»); ella le calla a Kreimer; salen juntos a la vista por la barrera. | socios a prueba |
-| 08 | Él le trae al de la escalera en el camión y una cabaña pagada en efectivo; ella le pide que la cronometre: «Anotar la hora.» | socios a prueba |
+| 08 | Él le trae al de la escalera en el camión y una cabaña pagada en efectivo; ella le pide que la cronometre: «Anotar la hora.», y le deja delante el cronómetro de su padre. | socios a prueba |
 | 09 | La planilla: él no redondea; "Yo tengo tiempo de sobra"; ella se ríe de algo que dice él; le cronometra la ausencia; él le cuenta la escalera y le da la astilla: "Usted la mide. Yo miro las puertas." | socios |
 | 10 | El martes, con la denuncia, ella decide volver a Melipal (una imputada fuera de su domicilio se fugó) y se lleva la astilla; él se opone y la lleva hasta la puerta (ALTA-1 de `informes/estructura-parte-2.md`); «¿La tiene encima?» es su queja. En la cabaña, al alba, ella le da la cifra antes que el miedo; decide Mar del Plata y él maneja. | socios |
 | 11 | Él la ve anotar con el cuidado de Rosa y se la confía a su padre; la ventana de su departamento, con ella adentro, se vuelve un blanco. | confianza |
 | 12 | Humor frente a Iriarte ("comandante"); ella le explica el cesio y él le corrige un rumbo; él le pregunta qué haría su padre y ella no contesta; cuando llama Susana, él no pregunta. | confianza |
-| 13 | La caleta: él pone la mano junto a la de ella; ella vuelve primero y lo cuida; le mide la fiebre del frío con el termómetro y él le dice que en un parte no se redondea. En la guardia se separan por decisión de los dos: él con su hija, ella con su causa; él le deja el auto. A las cuatro: "Mi padre, a los dieciocho, me miraba." | deuda mutua, separados |
+| 13 | La caleta: él pone la mano junto a la de ella y, cuando Hollis se lleva el teléfono de ella, no suelta el auto (reescritura de la Parte Dos, 2026-11-12); ella vuelve primero y lo cuida; le mide la fiebre del frío con el termómetro y él le dice que en un parte no se redondea. En la guardia se separan por decisión de los dos: él con su hija, ella con su causa; él le deja el auto. A las cuatro: "Mi padre, a los dieciocho, me miraba." | deuda mutua, separados |
 | 15 | Ella le lee por teléfono la carta de Tomás como "otra de un loco"; él le pide una foto; ella le manda la carta y el sobre. | separados |
 | 16 | (A distancia.) Pedro va a la casa del remitente; escribe un mensaje largo a Lucía, lo borra y manda tres líneas: calla la visita y 1996. | él calla |
 | 19 | Dentro del testigo, la mano de Pedro sobre la astilla en la barranca; no se lo cuenta. Ve en la tele el comunicado de la Armada, saca el teléfono y no llama. | ella calla |
@@ -105,7 +105,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 04 | En el té, «Me dijo la nena»: Pedro sabe por quién lo supo el padrino y no termina la cuenta; le escribe y ella no contesta. | — |
 | 07 | «dónde estás» (en minúscula y sin signos, como escribe ella) «Bahía Blanca.»; a la noche, la misma mentira dicha delante de Lucía. | él le miente |
 | 11 | Los memos del FBI con la regla; «¿Ahora sí?» «No.» (el recibo); «Una fuente.»; antes de irse, "pa". | tregua |
-| 12 | (POV Lucía.) En Necochea desarma a Iriarte con números de expediente; padre e hija se ríen de lo mismo sin mirarse. | tregua |
+| 12 | (POV Lucía.) En Necochea desarma a Iriarte con un interrogatorio y una fecha (Holsenöy); padre e hija se ríen de lo mismo sin mirarse. | tregua |
 | 16 | Él le pide que busque quién visitaba a un viejo del Brazo; "¿Y vos cómo sabés qué día venía?" "¿Qué hacías vos en el 96?"; él contesta con demasiados datos y ella se lo nombra («Cuando mentís me das la temperatura.»); él no contesta. | ella sospecha de nuevo |
 | 18 | El comunicado de la Armada; ella lo llama esa noche y le dice "pa". | ella elige el lado de él |
 | 20 | MARINO; él le da las fotos del archivo y el 96 ("Manejé."); ella le dice de dónde vino el dato (y con Valeria en el andén él entiende que el que lo delató en mayo fue su teléfono, no ella); comen de parados y ella le dice "pa" dos veces. | socios |
@@ -168,9 +168,9 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 |---|---|---|
 | 03 | El tercer plato: Lucía lo saca, Susana lo vuelve a poner; «Es la misma.»; "no estaba borracho las primeras noches"; la estufa; la llave que la madre le mete en el bolsillo. | herida abierta |
 | 05 | (Fuera de página: la madre llama después de la filtración y Lucía no atiende.) | distancia |
-| 10 | La olla en el umbral, tibia; Lucía no la llama. | — |
+| 10 | (Sale en la reescritura de la Parte Dos, 2026-11-12: la olla era la cuarta comida de la Parte.) | — |
 | 12 | Dos llamadas: la de Lucía, que pregunta por primera vez por los cuadernos de Raúl, y la del robo; culpa compartida, sin que ninguna lo diga. | culpa compartida |
-| 15 | Lucía no le dice dónde está; Susana le manda comida con Facundo, que no explica cómo la encontró. | — |
+| 15 | Lucía no le dice dónde está. (La vianda que Susana mandaba con Facundo sale en la reescritura de la Parte Dos, 2026-11-12: la comida de la Parte ya tuvo sus tres.) | — |
 | 19 | Después de "Era mi papá. Estaba sobrio.", Lucía la llama y no puede decir nada; Susana: "¿Comiste?" | — |
 | 23 | (POV Pedro, a distancia.) Lucía, contando lo que vio en la galería: "Mi mamá tenía razón." | — |
 | 29 | El garaje: Lucía devuelve los cuadernos ("Los tuve diez días."); "Los leí en 2003. Enteros." | reconciliación |
@@ -345,7 +345,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 
 **Empieza** en cap-03 (el mate y la broma de la Anomalía). **Termina** en cap-37, con la nota técnica de la caída de las 2:14. Amigos desde el Balseiro; él es el marido de Facundo, y el ahumadero es la casa de los dos.
 
-**Lo que se ocultan.** Lucía a Gastón: que desde la noche del 30 de abril sabe que no fue él (cap-05) y lo deja con la culpa para callar a Kreimer. Gastón no oculta nada; cuando lo acusan contesta con un dato y se va, y la ofensa se le ve en lo que deja de hacer.
+**Lo que se ocultan.** Lucía a Gastón: que desde la noche del 30 de abril sabe que no fue él (cap-05) y lo deja con la culpa para callar a Kreimer, hasta que él lo descubre solo, con la figura tres de la heladera, y ella se lo confirma (cap-15; reescritura de la Parte Dos, 2026-11-12). Desde ahí callan los dos, porque ella se lo pide, hasta cap-26. Gastón no oculta nada; cuando lo acusan contesta con un dato y se va, y la ofensa se le ve en lo que deja de hacer.
 
 **Beats.**
 | cap | beat | estado |
@@ -353,11 +353,11 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | 03 | El mate; "media Buenos Aires en enero"; la semana de enero; "Avisale a la tele". Ella no le cuenta. | amigos con un secreto |
 | 05 | Ella lo acusa delante del grupo con una fila del registro de la compartida (su usuario, el borrador, 15.20) y con su chiste; él: «Leé la otra columna.», y se va; esa noche ella sabe que fue Kreimer y lo calla. (Desde la alfa; segunda evaluación de la parte-1, mejora 3.) Tercera evaluación, mejora 3 (alfa): acusa con la sesión de las 03:12 en la cabeza, por rabia; esa noche la Gerencia le suspende a él el usuario y Kreimer no lo levanta. | rotos |
 | 07 | (A distancia, alfa.) El lunes, el técnico no lo deja entrar a la sala de la compartida; Lucía mira la faja; Pedro lo ve sin saber quién es. | — |
-| 10 | Las servilletas, porque no tiene usuario; una línea de lo que le costó, dicha sin chiste; «¿Vas a decir que no fui yo?»; ella calla; él se va callado (la herida es la de cap-05). | ofendido |
-| 15 | Ella se esconde en el ahumadero; él no habla de mayo; "vos, que en enero saliste corriendo del lago". El jueves a la noche, con la llave de Kreimer en la campera, ella tiene la frase y elige no decirla: ya no se protege a ella, lo protege a él (ALTA-3 de `informes/estructura-parte-2.md`). | reconciliados a medias |
+| 10 | Las servilletas, porque no tiene usuario; la figura tres que Facundo le pegó en la heladera, en una oración que se le corta (P-508); una línea de lo que le costó, dicha sin chiste; «¿Vas a decir que no fui yo?»; ella calla; él se va callado (la herida es la de cap-05). Es el único silencio de ella con la pregunta hecha. | ofendido |
+| 15 | Ella se esconde en el ahumadero; él no habla de mayo; "vos, que en enero saliste corriendo del lago". El jueves a la noche Gastón baja la figura de la heladera, lee la caja del pie corregido y pregunta «¿A quién se lo mandaste?»; ella: «A Osvaldo.», y que lo sabía desde el treinta; con la llave de Kreimer en la campera, le pide que no lo diga todavía; él dobla la figura y la vuelve a poner en la heladera (reescritura de la Parte Dos, 2026-11-12; reemplaza el tercer silencio de ALTA-3). | él sabe; callan los dos |
 | 22 | El mensaje de la estación: una caída a la hora en que ella tocó, y Hermanus también; "puede ser la tormenta". | socios |
-| 25 | (De fondo.) "Le eché la culpa a Gastón" y "Me dijo que leyera la otra columna. No la leí.", dichos en la cámara de frío con él del otro lado de la puerta; él la ve salir. | — |
-| 26 | Al alba: "Sabía que no eras vos." Él le ceba un mate y no contesta. | la verdad dicha |
+| 25 | (De fondo.) "Le eché la culpa a Gastón" y "Me dijo que leyera la otra columna. No la leí.", dichos en la cámara de frío con él del otro lado de la puerta (no lo oye; ya lo sabe); él la ve salir. | — |
+| 26 | Al alba: "Ya podés decirlo." Él le ceba un mate y no contesta. | sin deuda de silencio |
 | 31 | Atornilla la estación en el patio del vecino. | socios |
 | 33 | Ella le deja la planilla y el cronómetro de su padre para entrar al agua; la planilla tiene huecos con la letra de él. | el que lleva la cuenta |
 | 37 | La nota técnica: "La tormenta de junio me hizo quedar como un tonto; la de julio no fue tormenta."; la planilla en la sesión. | cerrada |
