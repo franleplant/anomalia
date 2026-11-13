@@ -12,6 +12,14 @@ Generado por `herramientas/libro.py bordes`: título, primer y último párrafo 
 - cap-05: La física de los marcianos
 - cap-06: La loza buena
 - cap-07: La faja
+- cap-08: Lo que vio
+- cap-09: En un parte no se redondea
+- cap-10: Se procede
+- cap-11: Cumplió
+- cap-12: No la anula, la congela
+- cap-13: La barranca
+- cap-14: El caballero de mayo
+- cap-15: Vos, pelá
 
 ## cap-00: Testigos
 
@@ -108,4 +116,100 @@ Apertura: diálogo · cierre: narración+corta
 **Último párrafo**
 
 Lucía miró la cabina. El hombre miraba a Pedro. El camión arrancó hacia la Bustillo. Antes de que la cabina pasara la garita, el hombre bajó la vista a la campera de Pedro, al bolsillo donde iba la astilla, y la dejó ahí. Esta vez no se cuadró.
+
+## cap-08: Lo que vio
+
+Apertura: documento · cierre: diálogo+corta
+
+**Primer párrafo**
+
+> 4/5/2026. Hoja 31.
+
+**Último párrafo**
+
+—Anotar la hora.
+
+## cap-09: En un parte no se redondea
+
+Apertura: narración · cierre: narración+corta
+
+**Primer párrafo**
+
+Las marcas nuevas pisaban las de su auto. Pedro las vio desde el *deck*, con el primer tronco en los brazos, y lo devolvió a la pila.
+
+**Último párrafo**
+
+Habían revisado la cabaña entera y la habían dejado en orden. Ahora sabían dónde no estaba.
+
+## cap-10: Se procede
+
+Apertura: diálogo · cierre: narración
+
+**Primer párrafo**
+
+—«…por presunta violación de precinto, uso no autorizado de instrumental, manipulación de datos y material sensible». —El comisario levantó la vista de la hoja—. ¿La doctora Etchart?
+
+**Último párrafo**
+
+Lucía abrió la puerta de atrás y tiró el bolso sobre el asiento.
+
+## cap-11: Cumplió
+
+Apertura: narración · cierre: diálogo+corta
+
+**Primer párrafo**
+
+El domingo, Rosa había arrimado la mesa a la ventana. En el medio, sobre el pañuelo de su padre desatado por las cuatro puntas, estaba la astilla. La silla de Javier estaba de cara al vidrio, del lado del mar, aunque desde Los Tilos se veía la medianera del estacionamiento y, arriba, un pedazo de cielo con nubes.
+
+**Último párrafo**
+
+—Apague la luz.
+
+## cap-12: No la anula, la congela
+
+Apertura: diálogo · cierre: diálogo+pregunta+corta
+
+**Primer párrafo**
+
+—Pedro, cállese un minuto.
+
+**Último párrafo**
+
+—Lucía —dijo Susana—. ¿Qué tenían esos cuadernos?
+
+## cap-13: La barranca
+
+Apertura: narración · cierre: diálogo+corta
+
+**Primer párrafo**
+
+La foto ocupaba media pantalla. Abajo, en letra chica, decía: «La presidenta de la Fundación Pfister para la Ciencia, Caroline Pfister Wade, recorrió los laboratorios del Centro Atómico Bariloche».
+
+**Último párrafo**
+
+—Mi padre, a los dieciocho, me miraba.
+
+## cap-14: El caballero de mayo
+
+Apertura: narración · cierre: narración+corta
+
+**Primer párrafo**
+
+El cajón de la cómoda había quedado entreabierto. Entre los pañuelos asomaba la tapa de níquel del reloj de bolsillo de Anselmo, y debajo del reloj, un papel doblado en tres. La Chola dormía en el banco de la ventana, hecha un ovillo contra el vidrio. Del otro lado, la niebla había bajado a la noche y se había sentado en el agua.
+
+**Último párrafo**
+
+Tomás le dio el sobre.
+
+## cap-15: Vos, pelá
+
+Apertura: narración · cierre: documento+pregunta+corta
+
+**Primer párrafo**
+
+Lucía metió marcha atrás y el auto de Pedro entró de cola en el galpón, con el paragolpes raspado adelante y la lluvia corriendo por la luneta. Facundo le hacía señas desde adentro con un repasador. Cuando el repasador bajó, ella frenó con la trompa todavía afuera.
+
+**Último párrafo**
+
+> ¿Cuánto tiempo exactamente? ¿Quién lo vio volver?
 
