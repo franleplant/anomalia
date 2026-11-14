@@ -669,3 +669,169 @@ Kreimer se sacó los anteojos y los limpió con la punta de la corbata, primero 
 Antes de que ella abriera la puerta, sacó del bolsillo del saco una llave atada con una cinta verde de regalo, con el moño mal hecho. —Por las plantas. Las del jardín se arreglan solas, pero las de adentro no, y vos sabés cuánto toma cada una, que me lo dejaste anotado en litros el verano de Trieste. —Se la dio—. Y por si me pasa algo.
 
 Era la de la puerta de atrás, la de vidrio. Lucía la guardó en el bolsillo de la campera y bajó caminando hasta la curva. Facundo tenía la radio puesta y la calefacción al máximo. Puso primera antes de que ella cerrara la puerta.
+
+## Parte 3
+
+**Cómo avanzó la historia.** Pedro va solo al Brazo Última Esperanza y golpea la puerta de Tomás Yáñez, que lo reconoce como «el muchacho del auto» de 1996; tomando té, el viejo cuenta a medias el cajón que su padre llevó en lancha desde Huemul en 1952, con dos alemanes y los de la Marina («A uno lo dejamos vivo»), se ausenta unos segundos en mitad de una frase, y pide que venga la física sola; Pedro llama a Malena para que busque al visitante, le escribe a Lucía un aviso que termina borrando hasta dejar «Estoy en La Angostura. Después le cuento», y al día siguiente ve buzos bajando por una línea al pie de la ladera de enfrente (cap-16). Lucía llega a Capilla del Monte para medir a la Comunidad del Umbral: la piedra de Ismael está tres grados más tibia que el aire, el americano de la barranca aparece preguntando por ella y Funes lo saca, en el hostal la astilla le cuesta trece minutos (menos de lo que da la cuenta, y lejos del mar), y en la ronda al pie del Uritorco veintidós personas vuelven habiendo visto a la misma mujer tapada en una cocina, la madre de Julián; Lucía pide ser el foco el sábado y ve una pistola en la mochila de Funes (cap-17). En Mar del Plata le niegan a Pedro los legajos; con el viejo archivero Basualdo entra de noche al pabellón donde esperan la mudanza las cajas del Archivo Especial 45 y encuentra el parte de periscopio escrito por Zubiría y firmado por su padre, el parte de las 4 h 11 min, el acta de quema del cuaderno, la ficha «Testigo. Confiable», el croquis de clausura de 1953 con «Tres (3) cargas», una ficha que registra su propia pregunta en el café del puerto, la hoja de «Bautismo» con su renglón («No apto por exceso de escrúpulo») y una caja de plomo «H-9 — 1997»; la teniente Medina lo encuentra, labra un acta que dice «Sin elementos» y le deja el teléfono, pasa la noche del solsticio en una celda, Olaciregui lo saca con galletitas para su padre y le hace saber que lo siguieron a La Angostura, en Los Tilos descubre que Olaciregui pagó la cuota y se llevó en abril las llaves de la casa de Javier, y la Armada publica que un retirado con «episodios de desorientación» entró sin permiso a la Base (cap-18). En Capilla Lucía mide que la astilla cobra cada vez menos («¿se despierta con el uso?»), es el foco de la ronda del solsticio con la pregunta «Quién te tocó» y ve desfilar a los que tocaron el material, hasta su padre sobrio en el laboratorio y una cámara de piedra con dos cuerpos; esa madrugada Julián se lleva la piedra y sube solo al cerro, el incendio tiene a todos los bomberos en el foco, Lucía deja asentado en la comisaría «horas, no días», Caroline Pfister Wade ofrece doscientos mil dólares por la piedra y el joven que la acompaña anota lo del péndulo, Ismael echa a Lucía, y ella, que no se anima a decirle a su madre que su padre estaba sobrio, le escribe a Tomás «Voy. Sola. L. E.» (cap-19). En Buenos Aires Malena le muestra a Pedro un aviso del FBI firmado por un informante «MARINO», oficial de Inteligencia Naval, ve en las fotos del archivo el renglón de Pedro en la hoja de «Bautismo», y juntos espían a Olaciregui almorzando con Caroline, de quien Malena supo que el dato del lote se lo había pasado el padrino; Caroline le ofrece a Pedro una clínica en Boston para Javier a cambio de la astilla y de su ayuda con un «estudio batimétrico» del lago, sabe que la astilla está en el bolsillo de Lucía y cuánto costó en la cocina, Pedro dice «Negativo», y en el andén Medina le avisa que «van a mover lo de Última Esperanza» y que saben de la carta; Pedro le manda a Lucía «No vaya sola. Espéreme: llego el miércoles» por un teléfono que sabe leído (cap-20). Tomás ve detenerse a un obrero de la obra «geotécnica» con la pala en el aire y entiende que los atrasos de sus relojes no eran la muerte; recibe a Lucía, que le mide los relojes y le pregunta por la cámara, le cuenta de noche al muchacho alemán que le pidió ayuda y que dejaron vivo con la mano encima, calcula que la obra llega en días, y la noche siguiente la lleva remando en un bote prestado, bajo un reflector, hasta una boca bajo una visera de roca que el lago bajo dejó al descubierto (cap-21). En la boca, Lucía lee que Julián murió en la cumbre con la piedra en el puño y en el bolsillo su pregunta, «Quién te tocó. Todo»; arma un protocolo con Tomás (una hora y la manga), pierde doce minutos solo por tener la mano cerca del casco, lo toca pidiendo «Mi padre, entero. Y lo que pasó acá», ve la fila de oficiales que lo tocaron durante décadas, a la operadora rapada con el cartón «17», a un oficial joven de los ochenta que dice «Ya está», a su padre partiendo la H-9 en 1997 contento y midiendo, y por los ojos del recostado la noche de 1952: el de civil (Zubiría) mata al alemán viejo, deja vivo con la mano en el casco al joven, y lo entierran; vuelve a las cinco horas, oye a los obreros a punto de abrir el túnel, y en el bote, mientras Gastón le avisa de una caída del campo registrada a la misma hora en Hermanus, ven arder la casa, el muelle y la lancha de Tomás (cap-22). Pedro llega a la ceniza; el policía escribe «estufa a leña», Lucía le cuenta la cámara y que su padre estaba contento, le pone delante las fotos de la carta que ella le había mandado y él confiesa la visita; Tomás le dice a Pedro que la estufa la apagó él, Pedro declara ante un guardaparque contra el acta policial y firma con el grado, el americano le paga un café en El Cruce, el video nuevo de Ismael llama a todos a bajar «al lugar donde la nave espera» con tres hombres armados detrás, Lucía le escribe al físico de la fundación «Su protocolo tiene una operadora número 17. Yo la vi», un fiscal federal llega al portón de la obra, Malena baja al sur, Tomás tiene fiebre, y sobre el croquis de las tres cargas aparece que el cuaderno de los alemanes estaba en la caja H-41, que se llevó Kreimer (cap-23).
+
+### El mejor (cap-22)
+
+*Contexto: en la cámara bajo la ladera del Brazo, Lucía tiene la palma sobre el casco desde hace rato; ya vio a los oficiales que lo tocaron y a su padre en el laboratorio en 1997, y ahora le llega la noche de 1952 por los ojos del muchacho alemán sentado contra el cajón.*
+
+Lo que pasó acá le llegó por los ojos del recostado, y ahí supo quién era: el muchacho del pueblo donde el mar se iba lejos, el que habían dejado con la mano encima.
+
+Antes de la cámara le llega un pedazo de algo que él recuerda. Hay viento y el agua está negra. Unas manos jóvenes hacen cueva contra el viento para prenderle un fósforo, y arriba de la llama está la cara de un muchacho de dieciocho, que lo mira de frente. Alguien tose, corto.
+
+Después, la lancha, de noche. El cajón sube por las piedras con un aparejo y entra a la cámara entre faroles. Cuando lo asientan en el banco, el viejo se sacude la tierra del sobretodo con la mano y le pide al de civil, en su castellano de diccionario, el pasaje y un papel que lo diga. El de civil tiene la cara del oficial del capote con siete años más. Dice, sin apuro, en un castellano que el recostado entiende entero:
+
+—El General quiere que esto no haya existido nunca.
+
+Los hombres de él disparan. El viejo cae contra la pared del banco y resbala hasta el agua, al pie. El de civil se le acerca y le tira una vez más.
+
+A él le dan en el costado. El piso está mojado y frío contra la cara. Contra la pared hay un muchacho con un farol que le tiembla en la mano, y él lo conoce: es el de la lancha, al que le había contado lo del mar.
+
+—*Hilfe*.
+
+El muchacho da un paso para atrás. Él se arrastra los dos metros hasta el casco, a propósito, se agarra del borde de la tabla y apoya la palma. Un arma se levanta hacia él. La cara del de civil se acerca, alumbrada de abajo por un farol, y lo mira a los ojos. La mano del de civil se apoya en el caño y lo baja.
+
+—Déjelo. Ese ya no está.
+
+Está. Oye todo y lo ve todo, con la mano encima, sin poder mover nada más que los párpados. Ve al muchacho del farol retroceder hasta que no hay más pared, tropezar con la punta del cajón y apoyar la mano en el casco. Alguien que está fuera de la luz baja, se la separa y se lo lleva.
+
+Los faroles se van. Queda la oscuridad, entera, con el olor de la pólvora todavía en el aire. Él está despierto, con la palma en el metal tibio y la herida que late, y arriba, en la boca de tierra, alguien trabaja. Palas. Pasan horas. Él cuenta las paladas y pierde la cuenta. Tiene sed y la voz no le sale. Después el trabajo de arriba para y empieza otra cosa.
+
+Llega un golpe, y desde ese golpe no oye nada más. La ausencia lo toma ahí, con la mano encima, y lo que queda es el cuerpo. El frío le sube desde la roca. El corazón va más lento, y después más lento. La boca se le seca y no le importa. En algún momento está en el barro de su pueblo, con el mar lejos, y el mar vuelve, cada día un poco más tarde. La palma sigue contra el casco, y es lo único tibio que tiene.
+
+Lucía estuvo en ese frío. Era de otro, y lo sentía de adentro para afuera. Estuvo en la sed que ya no pedía nada y en el corazón que se demoraba entre un golpe y el otro, cada vez más, hasta que el que esperaba no vino. La mano no se movió nunca. Nadie bajó a separársela.
+
+Pudo volver a su padre. Estaba ahí, en otro renglón, con la lapicera en la mano. Siguió en el recostado hasta el final.
+
+### Representativo (cap-18)
+
+*Contexto: la noche del sábado del solsticio, después de que la teniente Medina lo encuentra en el pabellón del Archivo Especial 45 y le labra un acta que dice «Sin elementos», Pedro pasa la noche en una celda de la Base.*
+
+La celda tenía un banco de cemento contra la pared y una luz en el techo, detrás de una rejilla, que no se apagaba. La puerta era de chapa, con una mirilla que se abría de afuera. El frío subía del piso por las suelas.
+
+La firma de su padre estaba abajo. Arriba había escrito otro. Se sentó en el banco y el cemento le pasó el frío por el pantalón. Arriba estaba la letra de Zubiría, pareja, inclinada. Abajo, su padre había puesto el nombre torcido.
+
+Apoyó las palmas contra la pared y empezó con las flexiones, como en la escollera antes de entrar al agua, hasta que le calentaron los brazos. Se tocó el bolsillo de la campera donde había llevado la astilla hasta Bariloche. Estaba vacío desde hacía semanas.
+
+El periscopio lo había escrito otro, y su padre había firmado. Al pie de un acta, su padre había firmado que el cuaderno se había quemado. Su padre había firmado. Había una lapicera y un papel ya escrito, y un chico de dieciocho años firmaba en una mesa porque le decían que había estado de guardia. Le volvía el renglón de la hoja oficio: «No apto por exceso de escrúpulo». El frío le entraba en el pecho con cada respiración y le salía blanco por la boca. Volvió a las flexiones.
+
+Era la noche más larga del año, y la luz de la rejilla no le dejaba saber cuánto faltaba. Su padre había firmado abajo. Él había manejado un auto hasta una casa y había esperado afuera. En la hoja oficio, el renglón de su padre y el suyo los había escrito otro.
+
+A la madrugada, al levantarse del banco, la rodilla izquierda le avisó. Se quedó un momento con la mano en la pared, cargando el peso en la otra pierna, hasta que la rodilla aguantó. El teléfono seguía en el bolsillo del pantalón. Nadie había abierto la mirilla en toda la noche.
+
+A media mañana se abrió la puerta. Detrás del cabo estaba Olaciregui, de sobretodo, con un paquete de galletitas en la mano.
+
+—Pedro. —Le dio la mano con las dos, la izquierda encima, y apretó—. Para tu viejo. Son las de agua, las que le gustan.
+
+Pedro agarró el paquete y lo siguió por el pasillo hasta la guardia. Ahí estaba la teniente Medina, con los dos teléfonos sobre la mesa, uno boca abajo. Se paró al ver entrar a Olaciregui.
+
+—Señor.
+
+—Teniente. Sentate, por favor, que es domingo.
+
+Ella no se sentó. Olaciregui le pidió al oficial de servicio el acta de la noche y la leyó entera, de pie, renglón por renglón. Pedro lo vio detenerse en la hora de ingreso y seguir. Firmó abajo, en el espacio en blanco, sin cambiar una palabra, y se la devolvió al oficial.
+
+—Bien labrada —le dijo a Medina.
+
+—Es lo que corresponde, señor.
+
+Olaciregui le sonrió y salió con Pedro. Afuera, en la puerta de la Base, esperaba el auto de Olaciregui con el motor apagado. Olaciregui le abrió la puerta del acompañante.
+
+—Te llevo.
+
+Pedro sabía lo que correspondía. Una noche entera sin aviso a un fiscal solo se sostenía como arresto, y un arresto pedía un parte escrito y un superior que lo firmara. Podía pedir ese parte. Podía pedir un abogado y quedarse en la guardia hasta que llegara.
+
+Se subió al auto. Olaciregui manejó por la costanera, despacio, con las dos manos en el volante.
+
+—¿Cómo lo ves a tu viejo?
+
+—Igual.
+
+—Igual es bueno, a los noventa y nueve. —Esperó a que pasara un colectivo—. La nena me mandó la última nota. Escribe cada vez mejor, ¿no te parece? Más corto. Antes ponía todo.
+
+Pedro no la había leído.
+
+—¿Y La Angostura? —dijo Olaciregui—. Linda en junio.
+
+Pedro no le había dicho La Angostura a nadie de la Base. Lo habían seguido hasta la puerta de Tomás. Un semáforo después, con el mismo tono, Olaciregui agregó que la cerradura del pabellón la cambiaban el lunes, por fin, y que al suboficial Basualdo le iban a retirar el pase de la Base.
+
+—Una pena —dijo—. Era un buen archivero.
+
+Pedro tenía el paquete de galletitas en la falda. Nadie le había preguntado con qué llave había entrado.
+
+Olaciregui frenó frente al edificio de Pedro. Dejó el motor en marcha.
+
+—Volvé a casa. Cuidá a tu viejo.
+
+—Sí, señor.
+
+### El más flojo (cap-23)
+
+*Contexto: Malena acaba de llegar a la cabaña de La Villa donde Pedro alojó a Tomás y a Lucía después del incendio; es el cierre del capítulo y de la Parte.*
+
+En la cabaña, Tomás estaba en el sillón con una manta encima. Tosió al verla entrar, una tos honda que le movió los hombros, y se paró igual para darle la mano.
+
+—Tomás Yáñez, señorita. Para servirle.
+
+—Malena. La hija.
+
+La Chola bajó del sillón, la olió por las botas y le saltó a la falda apenas Malena se sentó. Se le acomodó ahí, de cara a la estufa.
+
+—Las mujeres le gustan más, fíjese —dijo Tomás.
+
+Pedro, desde la mesada, llenó la pava. Malena acariciaba a la gata con una mano y con la otra ya tenía el teléfono afuera.
+
+—Mañana quisiera filmar la costa, don Tomás. Donde estaba su casa.
+
+—La casa no, señorita.
+
+—Para que se vea lo que hicieron.
+
+—Lo que hicieron lo vi yo. Filme la obra. Esa todavía está.
+
+Tomás volvió a toser, más largo. Lucía le tocó la frente con el dorso de la mano y la sacó enseguida.
+
+—Tiene fiebre.
+
+—No es nada, señora. Un resfrío.
+
+—Cuatro veces el agua a las rodillas —dijo Lucía— y cuatro horas en un bote. A los noventa.
+
+Tomás se tapó con la manta hasta el cuello y cerró los ojos. Con la última luz, Pedro bajó a la orilla. La cabaña tenía un sendero de tierra hasta el lago y una franja de piedras con escarcha en las sombras. Se desvistió sobre una piedra seca y entró sin parar, hasta que el agua le llegó al pecho.
+
+El frío le cerró la piel de una vez. En la escollera, el mar de invierno le pegaba de costado; esta agua estaba quieta y apretaba por igual de todos lados. Aguantó con los brazos abiertos debajo de la superficie hasta que dejó de sentir las manos. Entonces salió.
+
+En la orilla le empezó el temblor, de abajo para arriba. Tenía la piel roja, a manchas, y las uñas moradas. Se frotó con la toalla de espaldas a la cabaña, fuerte, hasta que los dedos le obedecieron lo suficiente para atarse los zapatos.
+
+Cuando subió, la puerta de la cabaña estaba abierta y en el escalón había dos leños en el piso, al lado de la pila. Adentro, Malena abría y cerraba las puertas de la alacena.
+
+—¿Dónde está el mate?
+
+—En el bolso azul.
+
+Ella fue hasta el bolso, sacó el mate y la yerba y los dejó en la mesada, al lado de la pava fría. Pedro fue a buscar los leños del escalón.
+
+A la noche, con Tomás dormido en la pieza, se sentaron los tres a la mesa. Pedro puso el teléfono en el medio, con la foto del croquis de 1953 de la carpeta del archivo. Tenía el túnel y la cámara a la altura del lago. Malena pasó a la foto de la última hoja y leyó en voz alta.
+
+—«Tres (3) cargas: boca de tierra, túnel, cámara. Con lo que haya adentro».
+
+—Lo que había adentro está ahí todavía —dijo Lucía—. Los dos. Y el casco.
+
+—Falta una cosa —dijo Pedro—. El cuaderno del recibo. El de los alemanes. Lo recibió Zubiría.
+
+—¿Y dónde está? —preguntó Malena.
+
+—En el archivo no estaba —dijo Pedro—. Leí su legajo entero.
+
+—S.I.N. —dijo Lucía, y agrandó el croquis con dos dedos sobre la cámara—. C.C. A. Zubiría. El primer día, en el pabellón, lo fotografié en un lacre. Una caja de plomo con un trébol pintado a mano. «NO ABRIR». Nadie la había abierto.
+
+—¿Qué caja? —dijo Malena.
+
+—H-41 —contestó, y le devolvió el teléfono a Pedro por encima de la mesa.
+
+—¿Y dónde está?
+
+—Kreimer se la llevó.
