@@ -40,7 +40,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | recibo de San Antonio Este | «San Antonio Este, 7 de julio de 1945.» / «Recibí del suboficial navegante del submarino alemán, cuyo número no consta, un (1) cuaderno de navegación en idioma alemán, para su destrucción.» | | — | texto que se repite idéntico (ficha de cap-02, beat 5; `dossiers/cap-00.md`, Respuesta 10); se transcribe una sola vez (cap-02); firmado el 6, fechado el 7 |
 | Mro. Javier Freire | «Mro. Javier Freire» | aclaración de la firma del testigo, con letra de Zubiría | — | texto que se repite idéntico |
 | Lesen. Jemand soll lesen. | «Lesen. Jemand soll lesen.» | lo que Dalldorf le dice a Javier | cap-00 | sin traducción en página; en cap-00 partida por la acotación y en cursiva: «—*Lesen* —le dijo, bajo—. *Jemand soll lesen*.» |
-| Nicht ansehen | «Nicht ansehen» | lo que dice Javier con la mano abierta sobre la astilla tapada | — | en el prólogo queda el acto, no las palabras (rediseño, punto 1); desde la reescritura del 2026-11-05 se oye en cap-02, en el *deck* (antes, cap-04); en cursiva: «*Nicht ansehen*»; en cap-05, Pedro se lo repite a Lucía en la cocina y ella lo traduce como puede: «No mirarla —dijo—. Más o menos.» y «No mirarla, o no mirar»; nadie lo entiende antes de cap-26 |
+| Nicht ansehen | «Nicht ansehen» | lo que dice Javier con la mano abierta sobre la astilla tapada | — | en el prólogo queda el acto, no las palabras (rediseño, punto 1); desde la reescritura del 2026-11-05 se oye en cap-02, en el *deck* (antes, cap-04); en cursiva: «*Nicht ansehen*»; en cap-05, Pedro se lo repite a Lucía en la cocina y ella lo traduce como puede: «No mirarla —dijo—. Más o menos.» y «No mirarla, o no mirar»; nadie lo entiende antes de cap-26; escrito en la bitácora (cap-24), en mayúsculas de imprenta y sin cursiva: «NICHT ANSEHEN» (variante deliberada: es el rótulo como está en el papel) |
 | Mann / Kiste | «Mann», «Kiste» | palabras que Javier pesca de la frase de Vogel | cap-00 |  |
 | Hilfe | *Hilfe* | lo que Brandt le pide a Tomás en la cámara (1952) | cap-00 | criterio de cursiva del alemán: hoja de estilo |
 | Es schreibt mit | «Es schreibt mit» | | — | |
@@ -126,6 +126,18 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | poder general amplio | poder general amplio de administración y disposición | el poder de 2021 de Javier a Pedro | — | «el poder» |
 | la pieza de Javier | la pieza de Javier | en Los Tilos | — | |
 | *deck* | el *deck* (de Los Tilos) | | — | en cursiva |
+| la señora Elvira | la señora Elvira; «la señora del perro» | residente de Los Tilos; pide el perro todos los días, «y el perro se le murió en el ochenta»; Rosa le habla en guaraní | cap-24 | sin apellido; minúscula en «señora» (`decisiones.md`, deriva de cap-24 v1, A-7) |
+| la pieza doce | la pieza doce; «el de la pieza doce» | residente de Los Tilos que en marzo pasó una noche sin la médica y «no caminó más» | cap-24 | número en letras; sin nombre |
+| la médica de guardia | la médica de guardia; «la doctora» (Rosa) | médica de Los Tilos, joven, con el estetoscopio colgado del cuello | cap-24 | sin nombre; minúscula |
+| la recepcionista de Los Tilos | la recepcionista; «la chica» | la de la recepción, frente a la pantalla; «Lo de junio, don Pedro.» | cap-24 | sin nombre; minúscula |
+| el taller de música | el taller de música; el cancionero (del taller) | taller de Los Tilos; el cancionero tiene tapas de cartulina | cap-24 | minúscula |
+| el manual de señales | el manual de señales (de 1943); en la tapa, «Manual de señales» | el de Javier, de tapas de tela gris, en la lata; adentro, cosida, la bitácora; desde cap-24, vacío y con la contratapa suelta | cap-02 (vis.); cap-24 (descosido) | minúscula en la narración; con mayúscula solo como rótulo de la tapa |
+| hilo de velas | hilo de velas | hilo grueso y encerado con que Javier cosió la bitácora en el manual | cap-24 | |
+| «Juni» | «Juni» | la palabra alemana que Pedro reconoce arriba de una columna de la bitácora | cap-24 | entre « », sin cursiva (rótulo copiado del papel) |
+| la Escuela Naval | la Escuela Naval | donde Pedro fue cadete | cap-24 | sin «Militar» |
+| Retiro | Retiro | la terminal de micros de Buenos Aires | cap-24 | |
+| Aeroparque | Aeroparque | el aeropuerto de la ciudad de Buenos Aires | cap-24 | |
+| la ruta 2 | la ruta 2 | Mar del Plata–Buenos Aires | cap-24 | en cifras (como «la ruta 226») |
 | DNU 88/2026 | DNU 88/2026 | decreto de la disolución de la obra social militar | — | sigla sin puntos |
 | haber | el haber | lo que cobra Pedro como retirado | — | nunca «jubilación» |
 | *La Sonda* | *La Sonda* | medio digital donde publica Malena | cap-03 | cursiva, con el artículo dentro |
