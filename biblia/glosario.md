@@ -138,6 +138,11 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Retiro | Retiro | la terminal de micros de Buenos Aires | cap-24 | |
 | Aeroparque | Aeroparque | el aeropuerto de la ciudad de Buenos Aires | cap-24 | |
 | la ruta 2 | la ruta 2 | Mar del Plata–Buenos Aires | cap-24 | en cifras (como «la ruta 226») |
+| la cámara de frío | la cámara de frío | la del ahumadero de Facundo: puerta de chapa del fondo de la cocina, palanca de liberación por dentro, lámpara estanca, truchas colgadas por la cabeza, mesa de acero, ventilador del evaporador | cap-25 | minúscula; Gastón la llama «una heladera» |
+| el auto de Facundo | el auto de Facundo | el que Lucía se lleva a Dina Huapi; huele a humo de leña de manzano | cap-25 | distinto de la camioneta de reparto blanca de cap-15 (A-1 de `cap-25-v5-continuidad.md`: o Facundo tiene los dos, o la beta lo cambia) |
+| el auto alquilado | el auto alquilado | el de Dekker, en el patio de ripio del ahumadero | cap-25 | sin marca ni patente en página |
+| *embedded* | *embedded* | la tarjeta integrada del teléfono de la empresa de Dekker | cap-25 | en cursiva (palabra inglesa, en boca de Dekker) |
+| el remisero | un remisero | el del aeropuerto de Bariloche que le presta el teléfono a Pedro | cap-25 | sin nombre; Pedro llega «en un remís con el cartel de la agencia en el vidrio de atrás» |
 | DNU 88/2026 | DNU 88/2026 | decreto de la disolución de la obra social militar | — | sigla sin puntos |
 | haber | el haber | lo que cobra Pedro como retirado | — | nunca «jubilación» |
 | *La Sonda* | *La Sonda* | medio digital donde publica Malena | cap-03 | cursiva, con el artículo dentro |

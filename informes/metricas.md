@@ -28,9 +28,10 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 | cap-21 | 3012 | 0.7 | 15.0 | 0.55 | 24.3 | 1.09 | 0.19 | 1.0 | 0.33 | 0.0 | 0.0 | 4 | 550 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, similes_1k↑, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-22 | 3958 | 0.64 | 12.8 | 0.62 | 36.0 | 0.83 | 0.09 | 0.0 | 0.25 | 0.0 | 0.0 | 3 | 801 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
 | cap-23 | 3758 | 0.63 | 13.2 | 0.57 | 20.1 | 1.03 | 0.29 | 0.0 | 0.0 | 0.0 | 0.0 | 4 | 651 | diálogo | diálogo+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
-| cap-24 | 3380 | 0.61 | 13.7 | 0.62 | 24.8 | 1.08 | 0.21 | 0.0 | 0.0 | 0.3 | 0.0 | 3 | 1035 | documento | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
-| **media** | | | 12.88 | 0.62 | 23.6 | 0.99 | 0.26 | 0.27 | 0.11 | 0.26 | 0.07 | | | | | |
-| **σ** | | | 1.63 | 0.04 | 6.83 | 0.1 | 0.11 | 0.34 | 0.18 | 0.3 | 0.15 | | | | | |
+| cap-24 | 3363 | 0.61 | 13.6 | 0.62 | 24.7 | 1.09 | 0.21 | 0.0 | 0.0 | 0.3 | 0.0 | 3 | 1030 | documento | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
+| cap-25 | 2635 | 0.59 | 14.8 | 0.62 | 19.6 | 1.14 | 0.47 | 0.0 | 0.0 | 0.0 | 0.0 | 3 | 388 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
+| **media** | | | 12.95 | 0.62 | 23.44 | 0.99 | 0.27 | 0.26 | 0.1 | 0.25 | 0.07 | | | | | |
+| **σ** | | | 1.64 | 0.04 | 6.74 | 0.11 | 0.12 | 0.34 | 0.18 | 0.3 | 0.15 | | | | | |
 | **referencia humana** | | | 24.8 | 0.58 | 122.5 | 0.53 | 0.0 | 1.17 | 1.17 | 0.0 | 3.5 | | | | | |
 
 ## Léxico del §1.2 en el libro (más de 8 usos en total es demasiado)

@@ -1,208 +1,204 @@
-# Estado de los hilos después de cap-24
+# Estado de los hilos después de cap-25
 
-Foto del estado del libro **después de cap-24** («El manual», vuelco), sobre el texto cerrado en `capitulos/cap-24.md` (**v12**, idéntica a `borradores/parte-4/cap-24-v12.md`; rehecha después de la deriva de v1: `decisiones.md`, sección ‹cap-24 (Parte Cuatro), deriva de `borradores/parte-4/cap-24-v1-continuidad.md`›, que corrige N-5 y alinea las fichas con la página). Cerrado **con pendientes** (`informes/pendientes.md`: CORREGIR 18 de `cap-24-v6-mecanico.md` y CORREGIR 6 de `cap-24-v12-mecanico.md`). Primer capítulo de la Parte Cuatro. Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-3.md` ya está escrito; `epigrafes/parte-4.md` todavía no: cap-24 se cierra sin su epígrafe (el de Dalldorf, *zur Vernichtung*, según la ficha). Cap-24 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-25** («La cámara de frío», vuelco), sobre el texto cerrado en `capitulos/cap-25.md` (**v12**, idéntica a `borradores/parte-4/cap-25-v12.md`; rehecha después de la deriva de `decisiones.md` 2026-11-13, «cap-25 (Parte Cuatro)»). Cerrado **con pendientes** en v6; los dos CORREGIR de `cap-25-v6-mecanico.md` quedaron resueltos en v9 y `cap-25-v12-mecanico.md` da `CORREGIR: 0` (ver «Pendientes del texto cerrado»). Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-4.md` todavía no está escrito. Cap-25 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | Ningún uso: la astilla está con Lucía en Bariloche y no se nombra. «NICHT ANSEHEN» aparece solo escrito, sin explicación (R16 sigue sin sentido para el lector) | 1 |
-| H-02 La bitácora | **Se revela (RV-04)**: hojas cuadriculadas sin tapas, cosidas por el doblez dentro del manual de señales de 1943, con hilo de velas encerado; a lápiz, «una letra de puntas que él no sabía leer»; columnas de horas y posiciones; «Juni»; el canto de la primera y de la última hoja, chamuscado. «—Este no lo quemé.» PF-03 se desarma. Viaja sin copia, en un repasador, contra la piel de Pedro | 0 |
-| H-03 El topo | **Se mueve (RV-05 por dentro)**: el nombre a máquina sobre la raya de la constancia de 1997, «Kreimer», con la cara del pasillo de mayo; «el sobre lo había mandado Olaciregui: contar el sobre era contar de quién» | 0 |
-| H-04 La galería y Tomás | Sin mover | 1 |
-| H-05 La Custodia y la extracción | Tenue, por el teléfono: Pedro no lo usa («Desde junio sabía que se lo leían»; «lo leía la teniente Medina antes que Lucía») y lo apaga en la vereda; su nombre queda en la lista de pasajeros del micro; el «señor amable que trae algo para las enfermeras» | 0 (tenue) |
-| H-06 Wade Meridian | Sin mover | 1 |
-| H-07 El Umbral | Sin mover | 1 |
-| H-08 La cortina de Hitler | Sin mover | 4 |
-| H-09 Raúl y 2003 | Sin mover | 1 |
-| H-10 Pedro y la Armada | Se mueve: el manual de cadete de la Escuela Naval; Basualdo sin el pase; 1997 como el oficial que llevó el sobre y firmó; «Dormí en camarotes peores, y con mar de proa.» | 0 |
-| H-11 La Anomalía | Sin mover | 2 |
-| H-12 Hanna y los nombres | Sin mover | 1 |
-| H-13 La ley | Sin mover (la escritura que no se hizo es trámite privado) | 1 |
-| H-14 La mujer de la bahía | Sin mover | 5 (**alerta**) |
-| H-15 La guardia | «que el cabo volvía de guardia» (Pedro a Javier dormido); «—cabo.»; la pieza «pegada a la puerta de emergencia» | 0 |
-| H-16 Los epígrafes | `epigrafes/parte-3.md` escrito (se cierra la alerta de cap-23); `epigrafes/parte-4.md` sin escribir; cap-24 sin epígrafe | 1 |
+| H-01 El objeto y sus reglas | Ningún uso: la astilla y el cronómetro no aparecen ni se nombran | 2 |
+| H-02 La bitácora | Las hojas, en el repasador, quedan sobre la mesa de acero de la cámara de frío, sin abrir; Lucía ve solo «Juni» por un doblez; Pedro: «Lo guardó mi padre. Es de otro. Está en alemán.» Nadie la lee | 0 |
+| H-03 El topo | **RV-05 dicha**: Pedro dice «Kreimer»; Lucía hace la cuenta entera en voz alta. Olaciregui, callado por Pedro («mi jefe de entonces») y no nombrado por Lucía («Acepté no saber el nombre.») | 0 |
+| H-04 La galería y Tomás | Sin mover | 2 |
+| H-05 La Custodia y la extracción | Sin mover en página (el teléfono de Pedro sigue apagado; llamó desde el de un remisero) | 1 |
+| H-06 Wade Meridian | **Se mueve**: Dekker desertó con el protocolo; el teléfono de la empresa prendido toda la noche en el patio (P-195); su tarjeta en pasaje y auto; «Hoy me escribe un abogado» | 0 |
+| H-07 El Umbral | Sin mover | 2 |
+| H-08 La cortina de Hitler | Sin mover | 5 (**alerta**) |
+| H-09 Raúl y 2003 | Tenue: «Mi papá midió la piedra en noviembre»; «el borracho del noventa y siete»; RV-08 en vis. 2 («Lo sabía en mayo») | 0 (tenue) |
+| H-10 Pedro y la Armada | Se mueve: el sobre de 1997 contado a Lucía; busca la palanca de liberación de la cámara antes de cerrar | 0 |
+| H-11 La Anomalía | Sin mover | 3 |
+| H-12 Hanna y los nombres | Tenue: Dekker «Sé quién es.»; el nombre está en el protocolo y no se lee | 0 (tenue) |
+| H-13 La ley | Sin mover | 2 |
+| H-14 La mujer de la bahía | Sin mover | 6 (**alerta**) |
+| H-15 La guardia | Sin mover (la palanca de la cámara, gesto de oficial, no guardia) | 1 |
+| H-16 Los epígrafes | `epigrafes/parte-4.md` sin escribir; cap-24 y cap-25 sin epígrafe | 2 |
 
 ## Facciones
 
 | facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
 |---|---|---|---|
-| La Custodia | Nada en escena. Pedro la da por presente en su teléfono (Medina) y se protege: traduce con el de Rosa, no fotografía, apaga el suyo | Por la llamada de Rosa del jueves sabe que Pedro iba a Los Tilos el sábado; no se interesa por la caja de un viejo (A-5 de cap-23). El teléfono apagado desde la vereda y el nombre en la lista del micro: cap-25 en adelante deciden si lo siguen | 0 (tenue) |
-| Wade Meridian | Nada | Hollis en Villa La Angostura; Dekker con el correo de Lucía (cap-25) | 1 |
-| Comunidad del Umbral | Nada | la caravana anunciada (cap-23) | 1 |
-| CNEA (Gerencia) | Nada en escena; Kreimer, en el recuerdo de Pedro (1997 y mayo) | La causa con indagatoria (P-509) | 7 (**alerta**) |
-| La justicia (federal, Parques, policía) | Nada | el juzgado federal con la declaración de Pedro (cap-28) | 1 |
-| Prensa | Nada (Malena en La Villa) | cap-28 | 1 |
+| La Custodia | Nada en escena | Pedro en la lista de pasajeros del micro y del vuelo con su documento (A-5 de cap-24); su teléfono, apagado | 1 |
+| Wade Meridian | Por Dekker: una llamada perdida en el teléfono de la empresa; según él, el primer día escribe un abogado y seguridad pregunta por el teléfono | Hollis sigue el teléfono y la tarjeta de Dekker hasta el ahumadero (cap-26, P-195) | 0 (tenue) |
+| Comunidad del Umbral | Nada | la caravana (cap-23) | 2 |
+| CNEA (Gerencia) | Nada en escena; Kreimer, en la cuenta de Lucía (H-41, la sesión, la bomba, el despacho) | La causa con indagatoria (P-509) | 8 (**alerta**) |
+| La justicia (federal, Parques, policía) | Nada | cap-28 | 2 |
+| Prensa | *La Sonda*, nombrada en la cuenta | cap-28 | 2 |
 
 ## Arcos
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Pedro Freire | **Vuelco**: de un hijo que cumple a saber que el padre desobedeció; pierde el avión por oír a su padre antes de que lo duerman; descose lo que el padre cosió, con su permiso sin palabras; guarda sin copia, para dar; conecta el sobre con Kreimer y decide contarlo antes de dar el cuaderno, sabiendo que contarlo es nombrar a Olaciregui. No pide el certificado (P-158) | En su lugar (la confesión, en cap-25; PF-11 por un solo canal: «Con este frío no se viaja.») |
-| Javier Freire | Desde el miércoles pide la caja y que alguien lea; pone la mano abierta sobre el manual y la saca cuando Pedro pone la suya; «—Este no lo quemé.»; se duerme solo; aprieta el manual vacío contra la camisa | En su lugar (R-03; el hijo le cree en voz alta en cap-28) |
-| Rosa Benítez | Defiende al viejo contra la espera y contra el hijo; da la hora y no la cumple; presta el teléfono; anota «Este no lo quemé» (la página no muestra el texto de la entrada); no llama a la médica | En su lugar (R-16, testigo y registro) |
-| Lucía Etchart | Fuera de escena: lo espera el domingo a la noche y no recibe aviso | cap-25 |
+| Lucía Etchart | **Vuelco**: rompe en voz alta, delante de Pedro, el silencio de mayo; la cuenta en dictado es lo último ordenado que dice; deja las hojas en el acero, no llama a Kreimer, separa la llave y sale sola a Dina Huapi. Vergüenza, no reproche: no le habla a Pedro desde la cámara | En su lugar (cap-26: la casa de Kreimer; el silencio con Pedro hasta cap-29) |
+| Pedro Freire | Dice el sobre antes de dar las hojas, sin pedir perdón y sin nombrar a Olaciregui; «Yo tampoco pregunté.»; se queda en la cámara con las hojas | En su lugar (el silencio es de ella; él no se disculpa) |
+| Owen Dekker | Desertó; espera en el auto con el protocolo, el termo de Facundo y el teléfono personal sin tarjeta; sabe quién es la 17 y no lo dice; «Quédese.» | En su lugar (cap-26) |
+| Gastón Quiroga | En la cocina, con el mate; advierte que el horno no es hermético y se corta; no oye la cuenta | En su lugar (cap-26: «Ya podés decirlo.») |
+| Facundo Tello | Trucha y pinza; café para el desconocido («En mi patio no se congela nadie»); da las llaves sin preguntar; dejó una cama hecha en el galpón para Pedro, sin usar | En su lugar |
 
 ## Lo que el lector ya vio de la historia secreta
 
-- Todo lo de las fotos de cap-00 a cap-23.
-- Cap-24 agrega: **la bitácora existe** y estuvo cosida ochenta años en el manual de señales de la lata de Javier; Javier no la quemó («Este no lo quemé.»); el canto chamuscado de la primera y la última hoja (eco de la estufa de cap-00, sin flashback); en la primera hoja, «NICHT ANSEHEN» en mayúsculas de imprenta, en otra letra que la del cuaderno, subrayado dos veces; el doctor del sobre de 1997 era Kreimer (el lector lo esperaba desde el epígrafe de cap-17; ahora lo sabe Pedro), y el sobre lo mandó Olaciregui.
-- Lo que el lector **no** vio: qué dice el cuaderno; por qué NICHT ANSEHEN está en la primera hoja ni de quién es esa letra; la noche de la estufa; qué había en el sobre de 1997; por qué la Custodia nunca se llevó la lata.
+- Todo lo de las fotos de cap-00 a cap-24.
+- Cap-25 agrega: Lucía **sabe** que Pedro llevó el sobre a Kreimer a principios de diciembre de 1997 y lo dice delante de él junto a todo lo que sabía de Kreimer desde mayo; Lucía da por el mismo despacho el de 1997 y el de su tesis; Dekker desertó de Wade con el protocolo de Pfister y sabe quién es la operadora 17.
+- Lo que el lector **no** vio: qué había en el sobre; quién era el jefe de Pedro para Lucía (el lector sí lo sabe desde cap-24); el nombre de la 17; qué dice el cuaderno; 2003.
 
 ## Curva de tensión
 
 | cap | tensión (1-10) | pico | nota |
 |---|---|---|---|
-| cap-00 a cap-22 | — | — | ver `escaleta/estado-hilos/cap-22.md` y anteriores |
-| cap-23 | 6 | el portón y la seccional; el apellido Kreimer al cierre | ver `escaleta/estado-hilos/cap-23.md` |
-| cap-24 | 6 | la costura cortada y «Este no lo quemé.»; el apellido sobre la raya | tensión doméstica (la hora de Rosa contra la médica), sube en la navaja, baja en la sala común con la culpa, respiro con Rosa (el caldo, el cuello de la campera), sube en el dato final. Sin peligro físico: la amenaza es el teléfono |
+| cap-00 a cap-23 | — | — | ver `escaleta/estado-hilos/cap-23.md` y anteriores |
+| cap-24 | 6 | la costura cortada; el apellido sobre la raya | ver `escaleta/estado-hilos/cap-24.md` |
+| cap-25 | 8 | la cuenta en voz alta en la cámara de frío; «Yo tampoco pregunté.» | sube en el patio (desertor o anzuelo; el teléfono prendido), baja en la cocina (el horno, el termo), sube en la cámara hasta la quiebra, corta en blanco y queda alta en la ruta. Sin respiro (la ficha lo pide) |
 
 ## Voces
 
-Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-23 siguen en sus fotos.
+Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-24 siguen en sus fotos.
 
-- **Pedro** (cap-24): «—Deme una hora antes de llamarla.» / «—Si se pierden, se perdieron.» / «—Nada —dijo Pedro—. Eso dice.» / «—Y frazada —dijo Pedro—. Dormí en camarotes peores, y con mar de proa.» Coincide: frases cortas, de mando; el humor de cámara, una vez, en diálogo.
-- **Javier** (cap-24): «—cabo.» (v12 lo pone en minúscula después de la raya: ver Pendientes) / «—Baja la marea, cabo —dijo su padre, a la ventana—. Hay que entrar el bote.» / «—*Meu fillo*.» / «—Este no lo quemé.» Coincide (la guardia, el gallego, el tono de los partes). El saludo a la gorra que no tiene no está en página, y la ficha ya no lo pide (`decisiones.md`, A-8: la regla de la gorra queda en manos del editor-estilo).
-- **Rosa** (cap-24): «—Por papeles un viejo no se levanta descalzo de noche, don Pedro.» / «—Una hora —dijo—. Después la llamo, esté usted o no esté.» / «—Yo anoto lo que dice él. No lo que preguntan los demás.» / «—Se lo guardo para cuando vuelva, mi hijo.» Coincide («mi hijo», usted, el cuaderno); en escena no dice la hora (la biblia manda sobre la ficha).
-- **La recepcionista**: «—Lo de junio, don Pedro.» **El mozo** (indirecto): Basualdo no viene desde que le sacaron el pase.
+- **Lucía** (cap-25): «—Saben dónde estuvo un teléfono —dijo Lucía.» / «—Voy a necesitar el protocolo.» / «Le eché la culpa a Gastón.» / «Acepté no saber el nombre.» Coincide: frases de dictado, el dato y la pausa; la ironía, una vez («—Se fue el domingo con el protocolo de la familia. Ya sospechan.»).
+- **Pedro** (cap-25): «—Necesito un lugar con puerta —dijo.» / «—Yo tampoco pregunté —dijo Pedro.» / «—Por teléfono no.» Coincide: frases cortas, de parte; usted con Lucía.
+- **Owen Dekker** (cap-25, primera vez con voz larga): «—Perdón —dijo—. Es muy temprano. Perdón. Buenos días.» / «—Sabe que no estoy allá» / «No se lo voy a leer en un estacionamiento.» Coincide con `personajes.md` (las disculpas de más, el cuaderno, la lapicera); castellano cuidado, buscando la palabra; un término en inglés («*Embedded*»).
+- **Gastón** (cap-25): «Si es de los nuevos, el horno no te garantiza nada» (la frase larga que se corta sola) / «—Lugar a solas en esta casa hay uno solo, y es una heladera» Coincide (la digresión técnica, Hermanus, el mate).
+- **Facundo** (cap-25): «—Que espere con algo caliente.» / «En mi patio no se congela nadie, y menos uno que no conozco.» Coincide.
 
 ## Motivos
 
 | motivo | dónde apareció | estado |
 |---|---|---|
-| testigo | Rosa en la puerta, testigo de la costura y de «Este no lo quemé»; el recibo, firmado por un testigo que no destruyó; la constancia que firmó Pedro | **se carga**: dos firmas, dos testigos que no supieron lo que firmaban |
-| grabación | el cuaderno de Rosa (registro con hora); el traductor por voz; Pedro no fotografía («Si se pierden, se perdieron.»); Rosa le hizo fotocopias a su cuaderno | se carga, invertido: el registro a mano contra la copia |
-| memoria | 1997 vuelve por el papel, no por flashback; Javier, «se fue adonde se iba» | se carga |
-| silencio | el padre calló ochenta años y guardó; Pedro no usa el teléfono, no llama a Lucía; decide romper su propio silencio (el sobre) | **fuerte**, y el capítulo cierra en la decisión de hablar |
-| guardia | «que el cabo volvía de guardia»; la pieza entre dos salidas | tenue |
-| relojes | ninguno: las horas son del cuaderno de Rosa | descansa (bien, después de cap-23) |
-| manos | la mano abierta de Javier sobre la tapa; las dos manos sobre el mismo cartón; la mano que busca un borde; Rosa y el cuello de la campera (v12 corta ‹como hacía con los viejos antes de una visita› y los dos ‹como había tenido el cancionero›: el gesto queda, sin comparación) | **fuerte**: es el gesto del capítulo; conviene que descanse en cap-25 |
+| testigo | Pedro, testigo de la cuenta (delante de él); Gastón del otro lado de la chapa, sin oír; Dekker desde el auto | **se carga**: Lucía se hace cargo ante un testigo |
+| grabación | el cuaderno de Dekker (escribe una línea al oír de la 17); el registro de la sesión dicho de memoria; el teléfono que registra posición | se carga |
+| memoria | la cuenta de memoria, en el orden en que la ignoró; el despacho de la tesis | fuerte |
+| silencio | Pedro calla a Olaciregui; Lucía rompe el de mayo; después no le habla a Pedro; no llama a Kreimer | **fuerte**: cambia de dueño (ahora es de Lucía hacia Pedro) |
+| guardia | ninguna | descansa |
+| relojes | las tres y doce (cifra del capítulo); las ocho, las nueve y pico, el mediodía | una cifra, bien |
+| manos | Dekker con el termo en las dos manos; Pedro con las manos lejos del repasador; las palmas de Lucía sobre el acero; la uña en la argolla | **se gasta**: la foto de cap-24 pedía que descansaran; cap-26 debería darles respiro |
 
 **Lugares, detalles ya usados (rotar).**
-- Los Tilos: el office con el mostrador; la pieza del fondo en planta baja, pegada a la puerta de emergencia; el radiador que golpetea; la silla vuelta del lado del mar; el ropero con el estante de arriba; la sala común con la tele y el sillón del rincón; la merienda taza por taza; la recepción con la pantalla; la ventana vista desde la esquina.
-- La terminal de Mar del Plata: la ventanilla, el teléfono público. El micro: la ruta 2, la luz de lectura, el vecino dormido contra el vidrio.
-- El café de los retirados del puerto (solo nombrado).
+- Ahumadero de Facundo: la ventana de la cocina con la luz de la mesada; el patio de ripio con escarcha; el horno; la cámara de frío (lámpara estanca, truchas colgadas por la cabeza en dos hileras, mesa de acero, ventilador del evaporador, puerta de chapa con palanca de liberación por dentro, la radio de la cocina del otro lado); el clavo de las llaves al lado de la heladera con la figura impresa y el imán de la pizzería; el galpón (cama sin usar). Quedan para cap-26: la mesa larga y el olor en la ropa (ficha).
+- El auto de Facundo: olor a humo de leña de manzano. La Bustillo, el semáforo del centro, la costanera, la 40, la recta de la estepa.
+- El despacho de Kreimer en el Centro (recordado): la ventana al lago, la silla de visitas más baja, la birome roja.
 
 ## Relaciones
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-03 Pedro y Javier | **Beat (vuelco)**: el hijo le pide la mano para que la saque; «—*Meu fillo*.»; rompe lo que el padre cosió; «que el cabo volvía de guardia» al oído | 0 |
-| R-16 Javier y Rosa (y Pedro) | **Beat**: el cuaderno pone a Pedro a buscar; la hora; el teléfono de flores; Rosa testigo y registro; el caldo | 0 |
-| R-01 Lucía y Pedro | Beat fuera de escena para ella: no la avisa («desde su teléfono no podía avisarle sin avisarles también a los otros»); decide contarle el sobre antes de darle las hojas, aunque le cueste «lo quería a él sentado a esa mesa» | 0 |
-| R-06 Pedro y Olaciregui | Beat implícito: «el sobre lo había mandado Olaciregui» | 0 (tenue) |
-| R-12 Pedro y Valeria | Nombrada: «la teniente Medina»; la razón de no fotografiar | 0 (tenue) |
-| R-05 Lucía y Kreimer | Sin beat (Kreimer, por Pedro) | 1 |
-| R-02 Pedro y Malena | Sin beat | 1 |
-| R-08 Lucía y Tomás | Sin beat | 1 |
-| R-09 Pedro y Tomás | Sin beat | 1 |
-| R-07 Lucía y Raúl | Sin beat | 1 |
-| R-04 Lucía y Susana | Sin beat | 1 |
-| R-13 Lucía y Dekker | Sin beat | 1 |
-| R-11 Lucía y Gastón | Sin beat | 1 |
-| R-15 Lucía e Ismael | Sin beat | 1 |
+| R-01 Lucía y Pedro | **Ruptura**: él dice el sobre; ella dice delante de él que sabía; «Yo tampoco pregunté.»; ella se va sin mirarlo. El silencio es de ella (vergüenza) | 0 |
+| R-05 Lucía y Kreimer | **Beat (vuelco)**: la cuenta de mayo hecha en voz alta; no lo llama; la llave de las plantas separada; va a entrar sin avisar | 0 |
+| R-13 Lucía y Dekker | **Beat**: ella lo usa y lo hace esperar; él espera, se disculpa, no dice el nombre; «Me va a necesitar.» / «Voy a necesitar el protocolo.» | 0 |
+| R-11 Lucía y Gastón | Beat de fondo: «Le eché la culpa a Gastón.» con él del otro lado de la puerta; la ve pasar con el mate quieto | 0 |
+| Lucía y Facundo (sin ID) | El termo para Dekker; las llaves sin preguntar | 0 |
+| R-06 Pedro y Olaciregui | Tenue: «mi jefe de entonces» | 0 (tenue) |
+| R-07 Lucía y Raúl | Tenue: la medición de noviembre; «el borracho del noventa y siete»; «Ni si a mi papá también» | 0 (tenue) |
+| R-03 Pedro y Javier | «Traigo una cosa de mi padre»; «Lo guardó mi padre» | 0 (tenue) |
+| R-16 Javier y Rosa (y Pedro) | El repasador de Rosa, sin nombrarla | 1 |
+| R-12 Pedro y Valeria | Sin beat | 1 |
+| R-02 Pedro y Malena | Sin beat | 2 |
+| R-08 Lucía y Tomás | Sin beat | 2 |
+| R-09 Pedro y Tomás | Sin beat | 2 |
+| R-04 Lucía y Susana | Sin beat | 2 |
+| R-15 Lucía e Ismael | Sin beat | 2 |
 | R-14 Lucía y Nadia (y Julián) | Silencio declarado hasta cap-30 | — (declarado) |
-| R-10 Tomás y Olaciregui | Sin beat | 2 |
-| R-17 Lucía e Ibarra | Sin beat | 2 |
-| R-18 Malena y Olaciregui | Sin beat | 4 (cerca de la alerta) |
+| R-10 Tomás y Olaciregui | Sin beat | 3 |
+| R-17 Lucía e Ibarra | Sin beat | 3 |
+| R-18 Malena y Olaciregui | Sin beat | 5 (**alerta**) |
 | R-19 | No empezó | — |
-| Pedro y Hollis (sin ID) | Sin beat | 1 |
-| Pedro y Basualdo (sin ID) | El café sin él; no deja recado | 0 |
+| Pedro y Hollis (sin ID) | Sin beat | 2 |
+| Pedro y Basualdo (sin ID) | Sin beat | 1 |
 
 ## Agencia
 
-Pedro empuja todo el capítulo: pide la hora y deja ir el avión, baja la lata, traduce, descose, decide no fotografiar, decide contar el sobre, apaga el teléfono. Sin alerta.
+Lucía empuja: apaga los teléfonos y deja a Dekker afuera, decide oír a Pedro primero, hace la cuenta en voz alta, se va con el auto, no llama, separa la llave. Pedro empuja la escena 2 (pide la puerta, habla sin que le pregunten). Sin alerta.
 
 ## Tema: hablar o callar
 
-- Javier: calló ochenta años y guardó; habla ahora a medias («Este no lo quemé.») y no contesta quién se lo dio.
-- Pedro: calla al teléfono a propósito (costo: Lucía lo espera sin aviso); no deja recado a Basualdo; no le dice a Rosa qué quemó («—Nada —dijo Pedro—. Eso dice.»); decide hablar del sobre antes de dar las hojas (costo previsto: las hojas, la mesa y la amistad; nombrar a Olaciregui).
-- Rosa: elige anotar «lo que dice él. No lo que preguntan los demás»; no llama a la médica.
+- Lucía: habla lo que calló desde mayo, delante de un testigo (costo: Pedro, las hojas, la imagen de sí misma como alguien que mide antes de creer); calla ante Dekker que lo necesita; calla la llamada a Kreimer (no le da la oportunidad de mentir).
+- Pedro: habla primero, sin que se lo pregunten, y sin pedir perdón; calla a Olaciregui a sabiendas.
+- Dekker: habló al desertar; calla el nombre de la 17 en el patio.
+- Gastón: empieza a hablar del rastreo y se corta solo bajo la mirada de Lucía.
 
 ## Última aparición
 
 | quién / qué | última aparición |
 |---|---|
-| Pedro Freire | cap-24, coda (el micro a Retiro, domingo 5 a la noche) |
-| Javier Freire | cap-24, escena 3 (dormido de costado en su pieza) |
-| Rosa Benítez | cap-24, escena 3 (el pasillo de Los Tilos) |
-| la recepcionista de Los Tilos | cap-24, escena 3 |
-| la señora Elvira (la del perro) | cap-24 (nombrada; en la merienda, la risa) |
-| la médica de guardia | cap-24, escena 2 (pasa por el pasillo; no la llaman) |
-| Basualdo | cap-24 (el mozo dice que no viene); en escena: cap-18 |
-| Lucía Etchart | cap-23, escena 4 (en cap-24, solo pensada) |
-| Malena Freire | cap-23, escena 4 |
-| Tomás Yáñez | cap-23, escena 4 |
-| la Chola | cap-23, escena 4 |
-| el vecino | cap-23, escena 2 |
-| Gastón | cap-23 (mensaje); en escena: cap-15 |
-| Hollis (sin nombre) | cap-23, escena 3 |
-| Ismael, Funes (sin nombre) | cap-23 (el video); en escena: cap-19 |
-| Dekker | cap-23 (el correo); en escena: cap-19 |
-| Caroline | cap-23; en escena: cap-20 |
-| Kreimer | cap-24 (recuerdo de Pedro: 1997 y el pasillo de mayo); en escena: cap-15 |
-| Olaciregui | cap-24 (nombrado: el sobre); en escena: cap-20 |
-| Valeria Medina | cap-24 (nombrada: «la teniente Medina»); en escena: cap-20 |
-| Ibarra (sin nombre) | cap-23, escena 3 |
-| Nadia | cap-22 (mensaje) |
-| el guardaparque; el agente | cap-23 |
-| el casco (el núcleo) | cap-22 |
-| la astilla y el pañuelo de Javier | cap-19 (con Lucía; no aparece en cap-24) |
-| la caja de lata de Javier | cap-24, escena 2 (otra vez en el estante de arriba del ropero, con los papeles de servicio atados) |
-| el manual de señales de 1943 | cap-24, escena 2 (vacío, la contratapa suelta, en manos de Javier) |
-| la bitácora (las hojas) | cap-24, coda (en el repasador, contra la piel de Pedro, en el micro) |
-| el recibo de 1945 | cap-24, escena 3 (doblado, en la campera de Pedro) |
-| el cuaderno de Rosa | cap-24 (apertura y escena 3; «5/7, 16.40. Duerme solo») |
-| el teléfono de Rosa (funda de flores) | cap-24, escena 2 |
-| la navaja de Pedro | cap-24, escena 2 (en el bolsillo del pantalón) |
-| el teléfono de Pedro | cap-24, escena 3 (apagado desde la vereda de Los Tilos) |
-| la olla de caldo | cap-24 (con Rosa: «Se lo guardo para cuando vuelva») |
-| la caja H-41 | cap-23 (nombrada); en escena: cap-01 |
-| H-9 (la foto de 1997) | cap-23 |
-| la obra de la ladera; la boca de agua | cap-23 |
-| la planilla; el cronómetro | cap-23 |
-| el reloj de bolsillo de Anselmo | cap-23 |
+| Lucía Etchart | cap-25, coda (la 40, la recta de la estepa, hacia Dina Huapi) |
+| Pedro Freire | cap-25, escena 2 (sale de la cámara detrás de ella) |
+| Owen Dekker | cap-25, escena 3 (en el auto alquilado, en el patio) |
+| Gastón Quiroga | cap-25, escena 3 (la cocina, el mate quieto) |
+| Facundo Tello | cap-25, escena 3 (le da las llaves) |
+| el remisero | cap-25 (su teléfono; el remís) |
+| Kreimer | cap-25 (en la cuenta y en el despacho recordado); en escena: cap-15 |
+| Caroline | cap-25 (nombrada por Dekker); en escena: cap-20 |
+| Olaciregui | cap-25 («mi jefe de entonces», sin nombre); nombrado: cap-24 |
+| Raúl Etchart | cap-25 (nombrado: la medición de noviembre) |
+| Javier, Rosa | cap-24 |
+| Malena, Tomás, la Chola | cap-23 |
+| Hollis | cap-23 |
+| la astilla y el pañuelo de Javier | cap-19 |
+| el cronómetro de Raúl | cap-23 (no aparece en cap-25) |
+| la bitácora (las hojas, en el repasador) | cap-25, escena 2-3 (sobre la mesa de acero de la cámara de frío) |
+| el recibo de 1945 | cap-24 (en la campera de Pedro; no aparece en cap-25) |
+| el protocolo de Pfister (carpeta) | cap-25 (con Dekker, en el auto, apoyado en el volante) |
+| el cuaderno de tapa dura y la lapicera de Dekker | cap-25 |
+| el teléfono de la empresa de Dekker | cap-25 (apagado, en el horno apagado de la cocina) |
+| el teléfono personal de Dekker y su tarjeta | cap-25 (con Dekker; la tarjeta, aparte) |
+| el teléfono de Lucía | cap-25 (apagado, en la consola del auto de Facundo) |
+| el teléfono de Pedro | cap-24 (apagado) |
+| el teléfono de Gastón | cap-25 |
+| la llave de las plantas (cinta verde) | cap-25 (suelta en el asiento del acompañante del auto de Facundo) |
+| el llavero de Lucía | cap-25 |
+| la figura impresa con el imán de la pizzería | cap-25 (heladera del ahumadero) |
+| el auto de Facundo | cap-25 (Lucía, en la 40) |
+| el auto alquilado | cap-25 (en el patio de ripio) |
+| la caja H-41 | cap-25 (en la cuenta); en escena: cap-01 |
+| la lámina de S-114 | cap-25 (el pozo, de memoria); en depósito judicial |
 
-Capítulos desde el último respiro: 0 (cap-24 lo trae: Rosa, el caldo, el cuello de la campera).
+Capítulos desde el último respiro: 1 (cap-24 fue el último; cap-26 trae a Facundo con el pan y a Gastón con el mate).
 
 ## Apertura y cierre
 
-- **Apertura:** documento: el cuaderno de Rosa («1/7, 15.10. Dijo: lésen. iémant sol lésen.»). Distinta de cap-23 (diálogo).
-- **Cierre:** dato: «NICHT ANSEHEN». Distinto de cap-23 (pregunta). Cap-25 cierra en decisión (ficha).
+- **Apertura:** imagen quieta (el auto con escarcha, el hombre con el cuaderno). Distinta de cap-24 (documento).
+- **Cierre:** decisión, sin línea de giro: la llave en el asiento a mitad de párrafo; última oración del cuerpo («Puso quinta en la recta de la estepa y apretó el acelerador hasta que el auto de Facundo empezó a vibrar en el piso, debajo de los pies.»). Distinto de cap-24 (dato). Cap-26 cierra en revelación (ficha).
 
 ## AJUSTA (para las fichas futuras)
 
-De `borradores/parte-4/cap-24-v1-continuidad.md` (8 AJUSTA, ninguna ROMPE), comprobadas contra v12. `decisiones.md` (2026-11-13, deriva de cap-24 v1) decidió en todas que manda la página y alineó las fichas de cap-24, cap-25, cap-26 y cap-28; lo que sigue es el estado en página que esas fichas ya cargan.
+De `borradores/parte-4/cap-25-v5-continuidad.md` (6 AJUSTA, ninguna ROMPE), comprobadas contra v12. El arquitecto ya decidió la deriva de `cap-25-v1-continuidad.md` (`decisiones.md` 2026-11-13, «cap-25 (Parte Cuatro)»): manda la página en los 8 AJUSTA, las fichas de cap-25 y cap-26 se alinearon, y el capítulo cambió en una frase (N-5). Lo que sigue queda anotado con esa decisión al lado.
 
-- **A-1. La constancia de 1997**: el nombre del que recibía iba **a máquina, arriba de la raya** donde firmó Pedro; la entrega fue en un **despacho del Centro**, desde Mar del Plata, en mano; el doctor le ofreció café y Pedro no lo tomó «porque quería hacer la ruta antes de que oscureciera»; firmó «donde le indicaron». Kreimer tenía entonces el pelo oscuro. Cap-25 deja ‹en la puerta de su oficina› por el despacho; cap-26 y cap-28 describen el mismo papel (decidido).
-- **A-2. Olaciregui en la confesión**: en página, Pedro sabe que «el sobre lo había mandado Olaciregui». **Decidido:** en cap-25 lo calla a sabiendas (‹una orden de mi jefe de entonces›); el nombre le llega a Lucía en cap-26 por la llamada de Kreimer a ‹Ernesto› (`biblia/revelaciones.md` actualizado). Cap-28 no nombra a Olaciregui por el sobre.
-- **A-3. El cuaderno en página**: hojas cuadriculadas sin tapas, dobladas al medio, cosidas por el doblez; a lápiz, letra de puntas; horas a la izquierda, posiciones con grados y minutos; lápiz gastado en los dobleces; canto chamuscado en la primera y la última. «Juni» arriba de una columna, con los días en números y en orden. «NICHT ANSEHEN» en el medio de la **primera** hoja, en mayúsculas de imprenta, otra letra, subrayado dos veces. **Decidido:** cap-26 sostiene la letra corrida en Kurrent con cabeceras de mes y fechas en letra latina y números; «NICHT ANSEHEN» es la mano de Dalldorf en imprenta, copiando la orden de Pfister.
-- **A-4. Dónde queda cada cosa**: las hojas, en un repasador a cuadros de Los Tilos, dentro de la camisa, sujetas por el cinturón, **sin fotos ni copias**; el manual vacío con la contratapa suelta, con Javier; la lata otra vez arriba del ropero; el recibo en la campera; el teléfono apagado (hasta cap-28); la olla, con Rosa.
-- **A-5. El viaje**: perdió el avión de la tarde; micro de la noche por la ruta 2 a Retiro, Aeroparque, primer vuelo del lunes a Bariloche. **Su nombre queda en la lista de pasajeros.** Lucía lo esperaba **el domingo a la noche** sin aviso (una frase en cap-25); no usó el teléfono público. **La navaja** (N-4): quedó en el control de Aeroparque, fuera de página; ninguna ficha la usa después.
-- **A-6. Rosa sabe** (filas en `quien-sabe-que.md`): la traducción; el recibo («Algo que firmó él.»); la costura, las hojas y que Pedro se las llevó; oyó «Este no lo quemé.» y escribió en verde (el texto de la entrada no está en página y ninguna ficha posterior lo cita: N-6, queda así; P-056 lo anota). Sus **fotocopias** son las de cap-11. Pedro le pidió callar ante «un señor amable que trae algo para las enfermeras». «La señora Elvira» y «la pieza doce», ya en el glosario.
-- **A-7. Pendientes de Pedro en Mar del Plata**: la escritura de la casa del Puerto no se hizo (P-158, pagada); la cuota de junio sigue impaga («Lo de junio, don Pedro.» / «Esta semana.»): **P-194**, nueva; si la recepcionista aparece en cap-28, Pedro la paga en una línea; la Custodia no vuelve a pagar. No dejó recado a Basualdo.
-- **A-8. Voces**: ver arriba. La gorra: pedido al editor-estilo en `decisiones.md` (una vez en el libro, o una por Parte); mientras tanto, en página manda la guía.
-- **A-9. Las entradas del cuaderno en página**: «1/7, 15.10» (la ficha decía 16:20; manda la página), «2/7, 03.20», «2/7, 17.05», «3/7, 04.10», «5/7, 03.40» y «5/7, 16.40. Duerme solo». En escena Rosa no dice la hora (la ficha ya lo dice). Rosa habla guaraní con la señora Elvira.
-- **A-10. Lo que Pedro sabe de NICHT ANSEHEN**: lo que dicen las palabras desde cap-05 (No mirarla, más o menos); no por qué están en la primera hoja. Las leyó «con la voz de su padre en el *deck*».
-- **A-11 (nueva en este recierre). Rosa, «Con este frío no se viaja.»**: la ficha ya lo tiene (Pedro sano, sin doctor); es el único canal de PF-11 en el capítulo (P-134).
-- **A-12 (nueva). N-5 corregido**: la frase es ahora «Lucía no sabía que él había llevado un sobre.»; no choca con el sobre H-9 de Raúl que Lucía nombra en cap-23. Lo que Lucía no sabe es que **Pedro** llevó un sobre.
+- **A-1. El auto de Facundo**: la página dice «el auto de Facundo» (olor a humo de leña de manzano); en cap-15 su vehículo es la camioneta de reparto blanca. El glosario suma ahora «el auto de Facundo» (cierre de cap-25) con la nota de la diferencia. Cap-26 en adelante: Lucía llega a Dina Huapi en «el auto de Facundo». Sin decisión registrada: o Facundo tiene los dos, o la beta lo cambia a la camioneta.
+- **A-2. La contraseña**: «la que él me gestionó cuando me dieron la sala, y que yo nunca cambié»: dato nuevo, de memoria de Lucía; Pedro lo oye. Va a la cronología como antecedente sin fecha.
+- **A-3. La bomba**: «por un ruido que yo no oí»; la siembra de cap-05 sigue sin «rodamiento» ni cuándo. P-164 queda PAGADA en página con la siembra completa pendiente para la beta.
+- **A-4. De dónde viene Dekker: decidido** (A-2 de la deriva): desde Buenos Aires, la suite que Wade usa de oficina en el hotel de Caroline; el último vuelo de Aeroparque el domingo; la noche en el auto. La página sigue sin ciudad ni vuelo («El domingo no fui a la oficina.»; «Desde la noche.»): cap-26 y cap-29 lo heredan de `facciones.md` §6.2. En la cronología.
+- **A-5. Sin «enviado a: O. Kreimer»: decidido** (A-6 de la deriva): sale del libro; la ficha de cap-25 y RV-05 ya no lo nombran. Ninguna ficha posterior lo da por dicho delante de Pedro.
+- **A-6. Estado que hereda cap-26** (ya en los Recordatorios de la ficha de cap-26, A-1, A-2 y A-6 a A-8 de la deriva): el teléfono de la empresa, apagado en el horno apagado; el personal sin tarjeta, con Dekker; Dekker en el auto con el termo («Quédese.»); las hojas en el repasador sobre el acero; Pedro sale de la cámara cuando ella se va; la cama del galpón sin usar; el teléfono de Lucía apagado en la consola; la llave suelta en el asiento.
+- **A-7 (nueva en el cierre). La hora de Pedro**: la ficha y la cronología (fila del lunes 6) decían que Pedro llega a las ocho; la página: a media mañana llama desde el aeropuerto con el teléfono de un remisero y llega **pasado el mediodía** en remís. Manda la página (A-3 de la deriva): la fila de la cronología quedó corregida en este cierre, con las del lunes 6 detrás.
+- **A-8 (nueva). Lo que Lucía ve del cuaderno**: «Juni» por un doblez, nada más; no ve «NICHT ANSEHEN» ni sabe del recibo. No toca las hojas.
+- **A-9 (nueva). La llave**: estaba en el llavero (en cap-15 quedó suelta en el bolsillo; N-6 de v5, que la deriva deja como estado); ahora suelta en el asiento. Es la del mirador (cap-15, P-069), «por las plantas, y por si le pasaba algo» (A-4 de la deriva).
+- **A-11 (de la deriva). La ruta**: la Bustillo hacia el este, la costanera y la 40, con el lago a la izquierda (A-5 de la deriva); toda ficha que repita el viaje usa la izquierda.
+- **A-12 (de la deriva). Los teléfonos de Dekker**: el personal venía apagado y queda sin tarjeta, con Dekker (la tarjeta, en su mano); el de la empresa, *embedded*, apagado, en el horno apagado, en poder de Lucía (A-1 de la deriva). Si alguien lo prende, o prende el horno, es una señal nueva para Hollis.
+- **A-10 (nueva). El despacho**: Lucía da por el mismo el despacho de 1997 y el de su tesis («la ventana al lago y la silla de las visitas más baja que la de él»); cap-26 y cap-28 no lo contradicen.
 
-## Pendientes del texto cerrado (para la alfa o el modo corrección)
+Notas de v5: N-1 («Lo sabía en mayo») y N-2 («con el sello de Zubiría») quedan por decisión (la deducción de Lucía depende de la palabra: «Ese sello lo habíamos leído los que estábamos en el pabellón.»); N-3 («en Hermanus tuvimos»: dato nuevo de Gastón); N-4 (Pedro saluda a Gastón y a Facundo sin presentación; cap-26 no los presenta ni da por hecha una broma de siempre). **N-5, corregida en página** (corrección sin juez): «Protestó delante del técnico, firmó él y me pidió que firmara yo.», alineada con cap-01 (Kreimer ya estaba en el pabellón); el ancla de P-015 («Firmé para que no la firme otro») sigue.
 
-- **CORREGIR 18 de `cap-24-v6-mecanico.md`** y **CORREGIR 6 de `cap-24-v12-mecanico.md`**, anotados en `informes/pendientes.md`. El 6.º de v12 propone cortar «contar el sobre era contar de quién»: si se corta, el ancla de P-149 («Y el sobre lo había mandado Olaciregui») no se toca; la idea del callar de cap-25 queda en el hecho.
-- **«—cabo.»** (L55): desde v10 la réplica de Javier empieza con minúscula después de la raya; en v6 era ‹—Cabo.›. Errata de forma (hoja de estilo), no de continuidad: para la próxima corrección; el ledger no la usa como ancla.
-- Pantallas del traductor («Lesen. Jemand soll lesen» / «Leer. Alguien tiene que leer»): v12 pone el punto afuera de las comillas; DUDA del mecánico sobre bloque citado. Las anclas del ledger están sin el punto y valen en las dos formas.
-- Notas de v1 resueltas en página: N-1, N-2, N-5 (ver A-12); N-3 (el café no tomado tiene una sola razón: la ruta con luz); N-4 y N-6, decididas sin tocar el texto.
+## Pendientes del texto cerrado
 
-Siguen del cierre anterior (sin cambio): las AJUSTA A-1 a A-17 y los pendientes de la foto de cap-23, y lo que esa foto arrastra.
+- **Los CORREGIR 2 de `cap-25-v6-mecanico.md` están resueltos en página** (v9): «debajo de los pies» y sin «Por el espejo vio…». La línea de cap-25 en `informes/pendientes.md` sigue sin la marca `RESUELTO` (la pone el script). El resumen ya lleva la última oración nueva.
+- **Para el corrector (no bloquea la memoria):** la unión de párrafos de v9 (ítem 7 de `cap-25-v9-cambios.md`) dejó narración dentro de la réplica de Lucía sin raya de cierre: «por un ruido que yo no oí. Pedro seguía quieto del otro lado del acero. El aliento de los dos subía blanco hacia la lámpara. —Y me dijo que la midiera en otro laboratorio.» Falta la raya antes de «Pedro seguía» (o volver a separar el párrafo). `cap-25-v12-mecanico.md` no lo marcó.
+- Siguen de los cierres anteriores las AJUSTA y los pendientes de las fotos de cap-23 y cap-24.
 
 ## Para el próximo capítulo
 
-- Cap-25: POV Lucía, lunes 6 de julio, ahumadero de Facundo (Colonia Suiza). Pedro llega en el primer vuelo de la mañana desde Aeroparque, sin haber avisado: Lucía lo esperó el domingo a la noche sin noticias. Su teléfono sigue apagado.
-- Pedro trae contra la piel las hojas, sin copia, en el repasador de Rosa, y en la campera el recibo; decidió contar primero el sobre de 1997 (Kreimer, el despacho, el café no tomado, la firma) y después, si ella las quiere «de su mano», las hojas. Sabe que el sobre lo mandó Olaciregui y lo calla a sabiendas (‹una orden de mi jefe de entonces›; A-2).
-- Lucía no sabe que Pedro llevó un sobre (sí sabe del sobre H-9 de Raúl) ni que encontró el cuaderno; sabe que H-41 se la llevó Kreimer y le escribió a Dekker el jueves 2.
-- Malena, Tomás (con fiebre; su internación del sábado 4 se cuenta en cap-27) y la Chola no aparecen en cap-24; al cierre de cap-23 estaban en la cabaña de La Villa.
-- Alertas: CNEA 7 sin actuar; H-14 en 5; R-18 en 4.
-- Motivos: manos fuertes (que descansen); relojes descansaron; silencio cierra en decisión de hablar.
-- Apertura de cap-24: documento; cierre: dato. Cap-25 cierra en decisión (ficha).
-- No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-24.md`.
+- Cap-26: POV Lucía, lunes 6 de julio a la tarde, casa de Kreimer en Dina Huapi. Llega en el auto de Facundo (A-1), sola y sin plan, con la llave de la cinta verde (la de la puerta de vidrio de atrás) suelta en el asiento y su teléfono apagado en la consola. No avisó.
+- Lucía sabe: el sobre de 1997 que Pedro llevó a Kreimer; que las hojas son de otro, en alemán, guardadas por el padre de Pedro («Juni»); que Dekker sabe quién es la 17. No sabe: Olaciregui (lo oye en cap-26 por «Ernesto»), NICHT ANSEHEN, el recibo.
+- En el ahumadero quedan Pedro (con las hojas en la cámara), Gastón, Facundo y Dekker en el auto; el teléfono de la empresa en el horno, después de una noche prendido: el rastro de Hollis (P-195).
+- Lucía no le habla a Pedro desde la cámara: el silencio es de ella hasta cap-29.
+- Alertas: CNEA 8 sin actuar; H-14 en 6; H-08 en 5; R-18 en 5.
+- Motivos: manos gastadas (que descansen); el silencio cambia de dueño.
+- Apertura de cap-25: imagen quieta; cierre: decisión. Cap-26 cierra en revelación (ficha).
+- La ruta de Lucía: la Bustillo hacia el este, la costanera y la 40, con el lago a la izquierda. Dekker vino desde Buenos Aires (`facciones.md` §6.2); la página de cap-26 no tiene por qué decirlo.
+- No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-25.md`.
