@@ -20,6 +20,14 @@ Generado por `herramientas/libro.py bordes`: título, primer y último párrafo 
 - cap-13: La barranca
 - cap-14: El caballero de mayo
 - cap-15: Vos, pelá
+- cap-16: El muchacho del auto
+- cap-17: La primera noche
+- cap-18: Archivo Especial 45
+- cap-19: La ronda del solsticio
+- cap-20: Marino
+- cap-21: La boca de agua
+- cap-22: La galería
+- cap-23: El acta
 
 ## cap-00: Testigos
 
@@ -212,4 +220,100 @@ Apertura: diálogo · cierre: documento+pregunta+corta
 **Último párrafo**
 
 > ¿Cuánto tiempo exactamente? ¿Quién lo vio volver?
+
+## cap-16: El muchacho del auto
+
+Apertura: diálogo · cierre: narración
+
+**Primer párrafo**
+
+—Usted es el muchacho del auto.
+
+**Último párrafo**
+
+Cuando levantó la vista del papel, el agua junto a la piedra estaba lisa.
+
+## cap-17: La primera noche
+
+Apertura: narración · cierre: narración
+
+**Primer párrafo**
+
+Lucía apoyó el dorso de la mano en el vidrio de la vitrina, lo sintió frío y corrió la puerta antes de que nadie le dijera que podía. Puso la sonda del termómetro sobre la tapa de la cajita de madera. El número empezó a subir de a décimas.
+
+**Último párrafo**
+
+Funes vio adónde apuntaba la luz y subió el cierre.
+
+## cap-18: Archivo Especial 45
+
+Apertura: documento · cierre: diálogo+corta
+
+**Primer párrafo**
+
+> Se informa al Sr. Capitán de Navío (R) D. Pedro Freire que la documentación solicitada no se encuentra disponible para su consulta en razón de hallarse el archivo en proceso de reorganización. […] Oportunamente se comunicará […]
+
+**Último párrafo**
+
+—Pa —dijo Malena.
+
+## cap-19: La ronda del solsticio
+
+Apertura: narración · cierre: narración+corta
+
+**Primer párrafo**
+
+El péndulo colgaba de la soga del tendedero, en el medio del patio, y la pesa de un kilo apuntaba a la tierra sin un temblor. En la mesa de chapa, debajo, Lucía tenía desplegada la carta de Tomás Yáñez, sujeta con una piedra del patio, al lado de la planilla. El pañuelo de Javier estaba abierto junto al cronómetro.
+
+**Último párrafo**
+
+«Voy. Sola. L. E.»
+
+## cap-20: Marino
+
+Apertura: diálogo · cierre: narración+corta
+
+**Primer párrafo**
+
+—Te estoy grabando, eh.
+
+**Último párrafo**
+
+A los pocos minutos el mensaje figuró como leído. Pedro tuvo el teléfono en la mano mientras la pampa se oscurecía en la ventanilla, hasta que en el vidrio quedó el vagón iluminado y él adentro. Debajo de su mensaje no apareció nada.
+
+## cap-21: La boca de agua
+
+Apertura: narración · cierre: narración
+
+**Primer párrafo**
+
+Veintisiete mañanas subió la huella a oscuras para ver pasar el colectivo de Chile. Era el primero del día y tomaba la curva de arriba antes de que aclarara, con las luces de adentro prendidas y la gente dormida contra los vidrios. Tomás llevaba la cuenta en las piernas, que cada semana le pedían un descanso más en la subida, siempre contra el mismo poste del alambrado. En veintisiete mañanas el colectivo frenó una vez, un jueves. El mismo chofer que se había llevado la carta abrió la ventanilla y le alcanzó una hoja de cuaderno doblada al medio, cuadriculada, que decía «Voy. Sola. L. E.» en letra de imprenta. Nadie se bajó en la huella.
+
+**Último párrafo**
+
+Tomás bajó a las piedras con la linterna de mano y el reloj de su padre contra el pecho. Entró detrás de ella de espaldas a la cueva, mirando el agua.
+
+## cap-22: La galería
+
+Apertura: narración · cierre: narración
+
+**Primer párrafo**
+
+Debajo de la visera el agua golpeaba hueco contra la roca, y Lucía tenía en la mano un teléfono sin señal con el mensaje de Nadia abierto. Lo había leído esa tarde en el almacén de El Cruce, al lado de la heladera. Lo leyó otra vez agachada en las piedras sueltas de la boca, con la pantalla tapada con la otra mano para que la luz no saliera al lago. Tomás estaba en el umbral, de espaldas a la cueva, mirando el bote amarrado a la raíz.
+
+**Último párrafo**
+
+Tomás dejó de remar. Del lado de su costa, abajo del cerro, la casa ardía entera arriba del camino de piedras, y en el agua ardían el muelle y la lancha.
+
+## cap-23: El acta
+
+Apertura: diálogo · cierre: diálogo+corta
+
+**Primer párrafo**
+
+—Desde que amaneció está ahí.
+
+**Último párrafo**
+
+—Kreimer se la llevó.
 
