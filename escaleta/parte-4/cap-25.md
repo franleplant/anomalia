@@ -56,6 +56,7 @@ Ahumadero de Facundo, Colonia Suiza (Bariloche); lunes 6 de julio de 2026, de la
 ## Emoción
 - **Beats 6 a 8:** vergüenza más que traición. El lector sabe lo del sobre desde cap-17 y que ella sabía lo de Kreimer desde cap-05; lo que no sabía es cómo suena dicho. Carga: la escena de cap-05 en que Lucía mira la cuenta y acusa a Gastón; "como la otra vez" de cap-15 («Lo que te aconsejo es que hagas como la otra vez»). En el mirador no hubo comida: nada de facturas en este capítulo (deriva de cap-15 v3, A-8).
 - **Beat 10:** decisión fría, que el lector siente como herida. Carga: la llave de las plantas que Kreimer le recordó en cap-15.
+- **Beat 6, de fondo** (evaluación de la parte-3, mejora 1; `plan-general.md` §21.1): es la primera cosa que Pedro le dice a Lucía sin que se la pregunten, y la dice después de la cocina de cap-23, donde ella le cobró en una réplica la visita a Tomás que él se había guardado. La página no lo nombra ni lo compara: el lector lo une.
 - **Medios** (`estilo.md` 3.6): el ritmo (la cuenta en frases de dictado, cada vez más cortas); el objeto cargado (el repasador de Rosa, que nadie toca; la llave con la cinta); la percepción alterada (el zumbido del ventilador, las truchas que giran apenas).
 - **Subtexto:** Pedro no pide perdón porque pedirlo sería pedirle algo. Lucía no lo acusa porque acusarlo sería olvidarse de que ella también calló. Ninguno dice "vos también"; los dos lo saben.
 - **Para el escritor (el dueño del silencio, MEDIA-2):** desde que sale de la cámara, Lucía no le habla a Pedro porque él la oyó decir "Lo sabía en mayo", y hablarle es hablar de mayo y de lo que viene detrás (2003). Es vergüenza de ella, no reproche a él: Pedro hizo lo que la pregunta moral premia (unió el apellido el domingo y lo dijo el lunes, antes de dar el cuaderno). Las fichas de cap-26 y cap-27 mantienen ese dueño; el silencio se rompe en cap-29 cuando ella confiesa, no cuando él se disculpa.
@@ -124,7 +125,7 @@ Ninguna. El objeto no está en escena: el cuaderno no es el objeto y nadie lo to
 **En imagen quieta:** un auto con el motor apagado en el patio de ripio, escarcha en el parabrisas, un hombre inmóvil con un cuaderno de tapa dura sobre una carpeta. **Hace eco del epígrafe:** el epígrafe es un hombre que no aguantó lo que vio y se tiró al agua; la apertura es un hombre que leyó lo que su empresa guardaba y no se tiró a ningún lado: se sentó a esperar a que alguien lo escuche.
 
 ## Gancho final
-**Decisión:** la llave de las plantas separada del llavero en el asiento del acompañante, en la ruta a Dina Huapi. (Cap-24 cerró en dato; cap-26 cierra en revelación.)
+**Decisión:** la llave de las plantas separada del llavero en el asiento del acompañante, en la ruta a Dina Huapi. (Cap-24 cerró en dato; cap-26 cierra en revelación.) **Sin línea de giro** (evaluación de la parte-3, mejora 4; `plan-general.md` §21.4): es uno de los dos cierres bajos de la Parte (con cap-27). El capítulo corta con el auto andando, en la mitad del acto: la llave queda en el asiento en la mitad de un párrafo y la última oración es de la ruta o del cuerpo de Lucía, no un remate sobre la llave.
 
 ## Necesidades de investigación
 1. **Cámara de frío de un ahumadero artesanal** (plan §8, punto 4): tamaño, puerta (con manija interior), temperatura, si las truchas cuelgan o van en bandejas, ruido del equipo.

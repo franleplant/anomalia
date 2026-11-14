@@ -133,7 +133,7 @@ Ninguna para el lector: que lejos de la Anomalía el núcleo se duerme ya lo dij
 **En diálogo**: Pedro le corrige a la enfermera el rumbo de la ventana. Contrapunto con el epígrafe (Tomás, 16 años, 1952: pedido, ninguno; 3 h): el chico que no pidió nada y se fue, en la cabeza del capítulo en que lo entierran por haberse quedado.
 
 ## Gancho final
-**Pregunta**: Lucía manda el escrito pidiendo una sesión y pone la credencial al lado del teléfono; qué va a hacer cuando le digan que no (que le van a decir que no lo sabe ella y lo sabe el lector). No repite el tipo de cap-34 (imagen).
+**Pregunta**: Lucía manda el escrito pidiendo una sesión y pone la credencial al lado del teléfono; qué va a hacer cuando le digan que no (que le van a decir que no lo sabe ella y lo sabe el lector). No repite el tipo de cap-34 (imagen). **Nota baja** (evaluación de la parte-3, mejora 4; `plan-general.md` §21.4): Lucía manda el escrito y deja la credencial al lado del teléfono; la pregunta queda en el lector, no en una línea, y la última oración es un gesto que no remata. Es uno de los dos cierres bajos de la Parte (con cap-38).
 
 ## Necesidades de investigación
 1. **Hospital Zonal de Bariloche**: internación por hipotermia grave y lesión por inmersión en frío de una mano; si un paciente bajo custodia judicial puede estar internado en el mismo hospital; cómo declara un imputado desde la cama (`final.md` §14).

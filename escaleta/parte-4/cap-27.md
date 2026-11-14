@@ -128,7 +128,7 @@ El lector aprende que el té del primer domingo de mayo, durante setenta y tres 
 **En diálogo:** "Del lado bueno, si no le molesta." **Contrapuntea el epígrafe:** el epígrafe es un hombre que tararea dormido una canción que no sabe de dónde le viene; la apertura es un hombre despierto que va a decir, con su nombre, de dónde le viene lo que sabe.
 
 ## Gancho final
-**Imagen:** el vaso de plástico con el té frío hasta la mitad y el saquito adentro, en la mesa de luz, el 10 de julio, ochenta y un años después de la rendición del U-530. (Cap-26 cerró en revelación; cap-28 cierra en decisión.)
+**Imagen:** el vaso de plástico con el té frío hasta la mitad y el saquito adentro, en la mesa de luz, el 10 de julio, ochenta y un años después de la rendición del U-530. (Cap-26 cerró en revelación; cap-28 cierra en decisión.) **Nota baja** (evaluación de la parte-3, mejora 4; `plan-general.md` §21.4): el vaso se mira y no se comenta; ninguna réplica ni frase de giro después de la imagen ni encima de ella. Es uno de los dos cierres bajos de la Parte (con cap-25).
 
 ## Necesidades de investigación
 1. **Hospital de Villa La Angostura** (plan §8, punto 3): si interna a un hombre de noventa años con neumonía o lo deriva a Bariloche; habitaciones; horarios de visita; teléfono para internados.
