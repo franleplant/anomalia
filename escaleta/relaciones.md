@@ -109,8 +109,8 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 16 | Él le pide que busque quién visitaba a un viejo del Brazo; "¿Y vos cómo sabés qué día venía?" "¿Qué hacías vos en el 96?"; él contesta con demasiados datos y ella se lo nombra («Cuando mentís me das la temperatura.»); él no contesta. | ella sospecha de nuevo |
 | 18 | El comunicado de la Armada; ella lo llama esa noche y le dice "pa". | ella elige el lado de él |
 | 20 | MARINO; él le da las fotos del archivo y el 96 ("Manejé."); ella le dice de dónde vino el dato (y con Valeria en el andén él entiende que el que lo delató en mayo fue su teléfono, no ella); comen de parados y ella le dice "pa" dos veces. | socios |
-| 23 | Lo ve salir del lago helado con la última luz del viernes (fuera de página: los leños en el escalón) y no dice nada. | — |
-| 27 | (POV Tomás.) Graba el testimonio; él la mira trabajar desde la puerta. | — |
+| 23 | Lo ve salir del lago helado con la última luz del viernes (fuera de página: los leños en el escalón) y no dice nada. A la noche, en la mesa, dice lo obvio (dos muertos son una denuncia) y cede ante él y Lucía con una condición: que lo diga el que estuvo, con su nombre (respuesta a `informes/estructura-parte-3.md`, ALTA-1). | ella espera, por primera vez |
+| 27 | (POV Tomás.) Graba el testimonio (la condición del 3 de julio, cumplida); él la mira trabajar desde la puerta. | — |
 | 28 | Ella publica el testimonio; la Armada niega; la nota "explotó"; él no le pide que espere. | — |
 | 30 | Ella publica MARINO; el mismo día Olaciregui le dice a Pedro lo de 1984 y lo amenaza con que lo lea ella; Pedro no se lo cuenta. | él calla lo peor |
 | 31 | (POV Lucía.) "Prometeme que no lo vas a tocar." "Afirmativo." "En serio, Pedro." "Te lo prometo." | la promesa |

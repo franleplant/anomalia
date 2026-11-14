@@ -1,0 +1,48 @@
+# Crítica de continuidad: fichas cambiadas por la respuesta a la estructura de la Parte Tres (2026-11-13)
+
+Modo diseño. Fichas revisadas: cap-18, cap-19, cap-22, cap-23 (Parte Tres), cap-24, cap-27, cap-28, cap-29 (Parte Cuatro), cap-35, cap-38 (Parte Cinco), con la entrada de `decisiones.md` «Respuesta a `informes/estructura-parte-3.md`», `plan-general.md` §20, `biblia/sistema.md` (§3 y §6), el ledger, la cronología, el glosario, `quien-sabe-que.md` y el texto cerrado de cap-17, cap-18, cap-19, cap-22 y cap-23 donde las fichas lo citan.
+
+## 1. Usos del objeto planeados en estas fichas
+
+- **cap-22, la cascada** (sin cambio de uso): `sistema.md` §6 agrega la causa del error de cálculo («Lucía calculó 2: dividió por la vigilia de la piedra de Capilla»). Ver GRAVE 1.
+- **cap-23, beat 4** (nuevo renglón de planilla, «¿÷10? ¿menos despierto?»): no es un uso; es la cuenta. Ver GRAVE 1.
+- **cap-29, beat 2** (péndulo, unos dieciséis minutos en Bariloche, «no es el lugar, es el uso»): coincide con la tabla de `sistema.md` §6 (comienzos de julio, 6.750, ~16 min) y con R16. El cierre agregado del renglón de la galería choca con la regla de bolsillo. Ver GRAVE 1.
+- **cap-18, cap-19, cap-24, cap-27, cap-28, cap-35, cap-38**: los cambios no agregan ni quitan usos del objeto. «La tiene él.» (cap-19) no toca la astilla: confirmado en la página (cap-19, «—La tiene él.»; la astilla sigue en el bolsillo).
+
+## 2. GRAVES
+
+### GRAVE 1. P-515: el término que cap-29 tacha es el de la pieza (R18), no el de la vigilia, y la explicación contradice la escala de vigilia de `sistema.md` §3
+- **Lo que dicen las fichas:** cap-29, beat 2: «el ÷10 era el de la piedra de Capilla, usada cada semana desde 1991; al núcleo lo miraban […], no lo usaban. Tacha ÷10 y pone ÷4; la cuenta da cinco horas.» `sistema.md` §6, cascada: «Lucía calculó 2: dividió por la vigilia de la piedra de Capilla, usada cada semana; el núcleo solo era mirado».
+- **Lo que dice la página** (cap-22, cerrado): «Núcleo despierto: 11 min a 2 km (Tomás). × 1,4 (campo). ÷ 10». Con la regla de bolsillo de `sistema.md` §3, «**pieza:** con el núcleo, la décima parte que con una astilla (R18)», ese ÷10 se lee como el factor de pieza, que es correcto. Si Lucía lo tacha en cap-29, tacha una regla que el libro mantiene (R18 vuelve en cap-33 con «una tonelada con el núcleo despierto cuesta unos diez minutos»).
+- **Lo que dice la escala:** `sistema.md` §3, «**vigilia:** […] 1 dormida; 1,5 con uso semanal; 2,5 el núcleo despierto de julio de 2026». Con esa escala la piedra de uso semanal está **menos** despierta que el núcleo; dividir por su vigilia habría dado más horas, no menos. La explicación de cap-29 da el resultado al revés. Además ÷4 no está en la escala, y la fila de las Vigilias del Umbral dice «piedra, muy despierta», que no coincide con el «1,5 con uso semanal».
+- **Por qué es grave:** P-515 existe para que el lector-físico vea que la cuenta cierra; tal como está, se paga con una cuenta que el propio sistema desmiente (Primera Ley: el error tiene que ser real según las reglas que el libro ya dio).
+- **Sugerencia (para el arquitecto, con decisión):** el error de Lucía es el término de vigilia, no el ÷10. La cuenta de la página ya lleva «Núcleo despierto»: tomó la vigilia del núcleo como alta (lo que vio en Capilla y en su astilla) cuando al núcleo, el 30 de junio, solo lo habían mirado. Con los números de §3, 2 h × 2,5 = 5 h: el núcleo que ella dio por despierto (2,5) estaba, antes de la cascada, cerca de dormido (~1), y la cascada misma lo despierta (R20), así que el «2,5 el núcleo despierto de julio» de §3 vale **después** del 30/6 (Pedro el 22/7). Cambios propuestos: cap-23, el renglón «¿despierto? ¿÷2,5?» (o «¿menos despierto?» sin cifra) en lugar de «¿÷10?»; cap-29, «no es el lugar, es el uso»: al núcleo lo miraban y no lo usaban; tacha «despierto» y escribe «mirado»; la cuenta da cinco; `sistema.md` §6, la fila de la cascada pasa a "núcleo, despertando (solo mirado); la cascada lo despierta (R20)" y la causa del error se corrige; §3 aclara que el 2,5 es después de la cascada, y la fila del Umbral se alinea con el 1,5 o se le da su cifra propia. La ancla de siembra («2 h / 5 h») no cambia. Hasta que eso se decida, la fila P-515 del ledger lleva la advertencia.
+
+No hay otro grave: el resto de los cambios cierra contra la biblia y la página (abajo).
+
+## 3. Verificado sin problema
+
+- **ALTA-1 (los muertos no se denuncian).** Fechas: Lucía los ve la noche del mar 30/6 (cronología, «hasta las 23.06»); la mesa es el vie 3/7; Tomás graba el jue 9 y el vie 10 (ficha de cap-27, «jueves 9 de julio (feriado) y viernes 10»): «más de una semana» (cap-35) se sostiene. La jueza fija el reconocimiento el lun 13 (cap-28): la obra cava del 4 al 12, nueve días: se sostiene. Los dos muertos son Brandt y Vogel (ledger P-513): «los dos alemanes» de cap-27 y cap-28 es correcto. Malena oye «Los dos. Y el casco.» en la página (cap-23, «—Lo que había adentro está ahí todavía —dijo Lucía—. Los dos. Y el casco.»). Lucía conoce el acta de la estufa (`quien-sabe-que.md`, cap-23) y Malena sabe que leen el teléfono («¿Esto me lo decís a mí o a los que te escuchan?»): las razones de la mesa están dentro de lo que cada uno sabe. Tomás está en la cabaña el 3 y se interna el sábado 4: la condición («el que estuvo») es cumplible.
+- **ALTA-2 (el cierre legible).** La «última hoja» es la que ya lee Malena en voz alta en cap-23 («Malena pasó a la foto de la última hoja y leyó en voz alta»): el sello y la firma van en la misma hoja que «Tres (3) cargas». Las grafías coinciden con las fijas: «S.I.N.» (glosario, cap-18) y «A. Zubiría, C.C.» (glosario; recibo, remito, parte del 7 de julio). El lacre de H-41 es cap-01.
+- **ALTA-3 (la defensora).** El portal de Córdoba es del dom 21/6 a las 23:00 (cronología); Lucía está en Capilla hasta la noche del mar 23 y en Bariloche del mié 24 al lun 29; el jueves 25 cabe. Bariloche (Río Negro) → La Angostura (Neuquén) es salir de la provincia. La indagatoria sigue el 4 de agosto (P-509).
+- **MEDIA-1 («La tiene él.»).** «Funes […] dos lugares más allá de ella» (cap-19) y la culata en la mochila la noche del jue 18 (cap-17, «apareció la culata de un arma, negra») están en página.
+- **MEDIA-2 (la piedra).** P-078 progreso de cap-33 (bolsillo de Funes) y cap-34 (mochila de Nadia) siguen valiendo; ninguna ficha de la Cuatro o la Cinco usa la devolución por la policía ni el reclamo de Ismael con las fotos.
+- **BAJA-6 (Basualdo).** cap-18 en página: «al suboficial Basualdo le iban a retirar el pase de la Base»; cap-24 (sáb 4 o dom 5 en Mar del Plata) puede decir que se lo sacaron.
+- **cap-27, cap-28, cap-35, cap-38:** los recordatorios nuevos no contradicen sus fichas ni la cronología.
+
+## 4. AJUSTA y NOTAS (no graves)
+
+1. **AJUSTA, `plan-general.md` §20.2:** dice que la Cuatro deja quieta la causa con una línea de la defensora («hasta el 4 no pasa nada si no da más motivos»), pero ninguna ficha de la Parte Cuatro la tiene. O se le da un lugar (cap-26 o cap-29, en Bariloche, una línea de teléfono) o se saca de §20.2. Sin eso, el lector no sabe por qué Lucía, imputada y con pedido de no salir, vuelve a Neuquén en cap-30 a cap-34 sin consecuencia hasta cap-35.
+2. **NOTA, cap-19, beat 11:** «dos llamadas perdidas de la defensora desde el domingo, el día del portal»: el portal salió el domingo a las 23:00. Que la primera llamada sea esa noche es posible pero raro; «desde el lunes» es más limpio. cap-22 dice lo mismo («la había llamado dos veces desde el domingo»): si se cambia, en los dos.
+3. **NOTA, cap-22, beat 1:** la defensora le pide no hablar «como física del Centro» hasta el 4 de agosto. En cap-23 (página) Lucía le escribe a Dekker a la dirección de sus artículos («Su protocolo tiene una operadora número 17. Yo la vi.»). No contradice (es un correo privado), pero el escritor de la beta puede hacerle notar a Lucía que lo rompe, o no; que no quede como descuido.
+4. **NOTA, `decisiones.md` ALTA-2, alternativa descartada:** «la vio una vez, en un lacre» no es exacto: Lucía leyó la firma «A. Zubiría, C.C.» en el recibo (Parte Uno) y en el remito del lote. La decisión no cambia (el sello sigue siendo lo más legible), pero la razón escrita sí.
+5. **NOTA, `relaciones.md` R-02, cap-27:** la grabación es «la condición del 3 de julio, cumplida»; la ficha de cap-27 dice «Malena no le cuenta que Lucía los vio, ni él pregunta». Tomás entró a la cámara esa noche (cap-22: la sacude y le separa la mano): ya sabe que Lucía los vio. La frase de la ficha sobra; no es error.
+
+## 5. Lo que pasé a mis archivos (pedidos de `decisiones.md`)
+
+- **Ledger:** P-515 nueva (siembra cap-22, ancla «2 h / 5 h», que ya está en la página; progreso previsto cap-23; pago previsto cap-29; con la advertencia del GRAVE 1). P-078: el progreso de cap-22 pasa a «Funes se la saca del puño; no está en el acta», con nota de que el texto cerrado todavía dice la versión vieja. P-509: progresos previstos en cap-19 y cap-22, y lo de cap-35.
+- **Cronología:** mié 24/6 (Funes y la piedra); mar 30/6 (la piedra no pasó por la fiscalía); jue 25/6 (la defensora) y lun 29/6 (sale sin avisar); vie 3/7 (la decisión de la mesa). Todas marcadas «previsto» hasta la beta. Las demás filas de cap-23 (mié 1 a vie 3/7) siguen faltando, como ya anotó la auditoría parte-3: son del cierre.
+- **Glosario:** «S.I.N.», también en la última hoja de la «Clausura», con la firma (previsto).
+- **`quien-sabe-que.md`:** Malena y la decisión del 3/7 (cap-23, previsto); Lucía y la defensora (cap-22, previsto); la fila vieja de la piedra (cap-22) lleva la nota de MEDIA-2.
+
+GRAVES: 1

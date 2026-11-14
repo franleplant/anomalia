@@ -100,7 +100,7 @@ Ninguna.
 - **P-050** Malena y Pedro: "pa" (cierre).
 - **P-067** La jueza: incorpora la Lista e imputa a Lucía.
 - **P-501** El oficial del parte: Pedro dice quién abrió y que sabían que estaba él; el oficial asiente, entrega el arma y queda sumariado (consecuencia del pago de cap-37; eco de la libreta de cap-34).
-- **P-078** La piedra del Umbral: Nadia se la entrega a la jueza con la Lista (`facciones.md` §3: "la entrega a la justicia en septiembre").
+- **P-078** La piedra del Umbral: Nadia se la entrega a la jueza con la Lista (`facciones.md` §3: "la entrega a la justicia en septiembre"). Es la piedra que nunca entró al acta de Cruz del Eje: Funes se la sacó del puño a Julián antes de que llegara la policía (cap-22; respuesta a `informes/estructura-parte-3.md`, MEDIA-2); entregarla es darle a la justicia lo que el Umbral le escondió.
 
 ## Pistas
 - **RV-11**: la astilla pasa a Lucía (vis. 2); Lucía abre la copia del cuaderno de Rosa en la entrada del 28 de marzo, 03.40, y la cierra sin decir nada (vis. 2: el lector que recuerda la palabra con chasquidos y el último instante de cap-37 sospecha qué busca; Pedro no). Ningún nombre, ninguna Namibia, ningún Vogel.
