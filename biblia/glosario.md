@@ -155,6 +155,13 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el pontón | el pontón | el de Prefectura, con los buzos, para el reconocimiento del jueves 23 | cap-28 | minúscula |
 | «Para el relevo» | «Para el relevo» | encabezado de la última nota de servicio de Pedro, a mano y sin firmar (dom 12/7) | cap-28 | en el epígrafe de la Parte Tres (`epigrafes/parte-3.md`), «Para el relevo.» como primera oración de la nota; en cap-28 la nota se nombra sin citar el resto |
 | «Puesto sin novedad» / «Descanse» | «Puesto sin novedad» | lo que dice Javier al ver a la teniente; ella contesta «Descanse» y junta los talones | cap-28 | |
+| la cerradura nueva (del garaje) | la cerradura nueva; la llave nueva | la del garaje de Susana, cambiada en mayo: llave de doble paleta, dos vueltas; la llave la tiene Susana | cap-29 | «La cambiaron en mayo»; «Era nueva, de doble paleta. La cerradura pedía dos vueltas.» |
+| el péndulo (de Lucía) | el péndulo; la pesa | un kilo de plomo en un hilo de pescar, atado a un clavo que Lucía puso en mayo en el marco de la puerta de la cocina de Melipal | cap-29 | no confundir con el reloj de pared de Tomás («el del péndulo») |
+| la biblioteca del Centro Cívico | la biblioteca del Centro Cívico | donde Dekker lee el correo personal en una computadora pública | cap-29 | «Centro Cívico» con mayúsculas; sin el nombre de la biblioteca (`decisiones.md` 2026-11-21, deriva de cap-29 v5, A-3) |
+| la comisión interna de la CNEA | «una comisión interna de la CNEA» | la que revisó en 2003 la apelación de Raúl; ver «la comisión» | cap-29 | sin nombre de órgano real; en boca de Lucía: «Había una comisión interna de la CNEA.» |
+| la planilla (de Lucía), textos de cap-29 | «costo ∝ 1/uso»; «Cuánto aguanta una mano»; «J 23, 10.00»; «P. F.: 15. L. E.: 20. Taza: 0 cm»; «¿boyas?»; «P. F.» | anotaciones de la planilla de Lucía | cap-29 | textos que se repiten idénticos; «Cuánto aguanta una mano» es el título de la columna de la derecha (P-090), con birome encima del lápiz |
+| la última carbónica de MARINO | «El personaje ha fallecido. No habrá nada que enterrar» | la de diciembre de 1952, la última de la pila sacada de lo de Kreimer | cap-29 | texto que se repite idéntico; en la página, sin punto final dentro de las comillas |
+| el fijo del vecino | «un número fijo de Villa La Angostura» | el teléfono de la casa del vecino del bote; en la costa del Brazo no hay señal de celular (P-092) | cap-29 | «Le hablo de lo del vecino.» |
 | DNU 88/2026 | DNU 88/2026 | decreto de la disolución de la obra social militar | — | sigla sin puntos |
 | haber | el haber | lo que cobra Pedro como retirado | — | nunca «jubilación» |
 | *La Sonda* | *La Sonda* | medio digital donde publica Malena | cap-03 | cursiva, con el artículo dentro |
@@ -180,7 +187,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Raúl Etchart | Raúl Etchart | padre de Lucía, muerto en 2004 | — | firma «R. E.»; letra chica, apretada, inclinada hacia la izquierda, con el siete cruzado por una raya en la mitad (cap-01); rasgo: «una quemadura vieja en el nudillo del índice» (cap-22; `personajes.md`, deriva de cap-22, A-5) |
 | Melipal | Melipal | barrio de Bariloche donde vive Lucía; en 1997, el de la casa de los Etchart (la heladera de Melipal) | cap-01 | |
 | estufa de tiro balanceado | estufa de tiro balanceado | la de Susana | cap-03 | llama amarilla (P-113) |
-| Garaje | «Garaje» | lo que dice el cartoncito de la llave del garaje de Susana | cap-03 | texto que se repite idéntico; cartoncito atado con hilo de bordar, con su letra de maestra (ficha de cap-03) |
+| Garaje | «Garaje» | lo que dice el cartoncito de la llave del garaje de Susana | cap-03 | texto que se repite idéntico; cartoncito atado con hilo de bordar, con su letra de maestra (ficha de cap-03); desde cap-29 esa llave de latón ya no abre: la cerradura se cambió en mayo (`decisiones.md` 2026-11-21, deriva de cap-29 v5, A-5) |
 | el concurso | el concurso | al que Lucía se presentó; jurado en junio | cap-01 | |
 | Constituyentes | Constituyentes | Centro Atómico Constituyentes (CNEA) | cap-03 | el laboratorio es «Química analítica» |
 | TIMS | TIMS | | cap-05 | sigla sin puntos |

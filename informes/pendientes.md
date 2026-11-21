@@ -73,3 +73,5 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-26: CORREGIR sin resolver (2, ver borradores/parte-4/cap-26-v7-mecanico.md) · cerrado-con-pendientes
 - cap-27: CORREGIR sin resolver (10, ver borradores/parte-4/cap-27-v6-mecanico.md) · cerrado-con-pendientes
 - cap-28: CORREGIR sin resolver (1, ver borradores/parte-4/cap-28-v6-mecanico.md) · cerrado-con-pendientes
+- cap-29: CORREGIR sin resolver (4, ver borradores/parte-4/cap-29-v6-mecanico.md) · cerrado-con-pendientes
+- cap-29: CORREGIR sin resolver (2, ver borradores/parte-4/cap-29-v12-mecanico.md) · cerrado-con-pendientes

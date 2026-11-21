@@ -135,6 +135,7 @@ Ecos (no son pagos: ya se pagaron antes): **P-005** "Es schreibt mit", en boca d
 - La verdad sobre Raúl (sobrio, anotando la hora) dicha ante ciento ochenta: el lector la conocía desde cap-22; lo nuevo es que es pública.
 
 ## Recordatorios
+- **Susana y 2003** (cap-29; deriva de cap-29 v5, A-4 y A-5): sabía de antemano que Lucía iba a declarar («Te planché la blusa») y leyó los cuadernos en 2003, uno por noche, en la cocina de Melipal; en el garaje sirvió dos platos y dejó el tercero vacío (P-142). La cerradura del garaje es nueva, de mayo, y la llave la tiene Susana: la de latón «Garaje» de Lucía ya no abre. «Yo también estaba.» en la tumba se apoya en eso.
 - **Susana** (cap-35): flores de supermercado; termina frases; aquí, una frase que no termina nadie.
 - **Caroline** (cap-33): los guantes, en la tele.
 - **Ismael** (cap-34, "Eran muertos"): en la cadena, con la campera de jean y la túnica debajo (se la saca en cap-38).

@@ -99,7 +99,7 @@ Ninguno: es el primer tiempo del clímax, y lo rodean cap-31 (Nadia y Facundo co
 - **P-055** La caravana del Umbral: las velas por la senda, sentadas en la franja.
 - **P-067** La jueza y el reconocimiento del jueves a las diez: por qué esa noche, leído por Pedro detrás de un "Seguí." sin razones.
 - **P-088** El cable de Wade: Hollis tira al malacate para que el núcleo caiga junto a la playa, donde su sonda pasó el domingo (cap-30).
-- **P-089** El agua a cinco grados: Pedro hasta la cintura.
+- **P-089** El agua a cinco grados: Pedro hasta la cintura. Siembra en dos tiempos: la pregunta de Pedro en cap-27 (*¿Cuánto aguanta un hombre de sesenta y cuatro en el agua a cinco grados, quieto?*) y «¿A cuánto está?» / «Cinco grados.» / «En enero, a catorce, no aguanté diez segundos.» en cap-29 (deriva de cap-29 v5, A-1 y A-10); el pago puede hacer eco de cualquiera de las dos.
 - **P-105** La orden de la jueza sobre la barcaza: la Custodia carga contra una orden verificada y notificada en mano el lunes 20, y Olaciregui lo sabe (beat 8). La consecuencia penal no se usa en la caída: P-105 se paga aquí.
 
 ## Pistas

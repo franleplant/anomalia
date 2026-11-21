@@ -117,7 +117,7 @@ La peregrina de Cosquín, al alba, que no sabe el nombre de nadie y se lo pregun
 - **P-074** "Si estás en esa playa, o si esto lo lee mi ahijada, hablo yo": Pedro estuvo en la playa y habla él primero, delante de Olaciregui.
 - **P-051** Valeria: maneja el bote bajo las piedras.
 - **P-083** La mano que queda encima sigue pagando: lo primero, separarle a Malena la mano del casco.
-- **P-089** El agua a cinco grados: los cuarenta y un minutos de Tomás.
+- **P-089** El agua a cinco grados: los cuarenta y un minutos de Tomás. Siembra en dos tiempos: la pregunta de Pedro en cap-27 (*¿Cuánto aguanta un hombre de sesenta y cuatro en el agua a cinco grados, quieto?*) y «¿A cuánto está?» / «Cinco grados.» / «En enero, a catorce, no aguanté diez segundos.» en cap-29 (deriva de cap-29 v5, A-1 y A-10); el pago puede hacer eco de cualquiera de las dos.
 - **P-091** "La próxima vez no me voy": Tomás no se va.
 - **P-038** Dos focos, cada uno paga lo suyo: Lucía pide el casco antes de que Tomás suelte.
 - **P-092** El único teléfono de la costa: la llamada de las 22:35, que no trajo a nadie de noche.
@@ -132,6 +132,7 @@ La peregrina de Cosquín, al alba, que no sabe el nombre de nadie y se lo pregun
 **Quién se sacrifica**: Tomás (`revelaciones.md` §4, protegido hasta este capítulo). No es una pieza de `biblia/historia-secreta.md`; la galería se cierra sobre Vogel y Brandt como en HS-12, y eso el lector ya lo sabe. Lo que Tomás vio en su última ausencia no se dice (`final.md` §5): el lector lo infiere del reloj y, en cap-37, del registro.
 
 ## Recordatorios
+- **La consigna del portón** (cap-29; deriva de cap-29 v5, A-6): la camioneta de Gendarmería en el portón, abajo, con las balizas, que de noche se ve siempre desde lo del vecino; es la que oye los tiros y pide refuerzos.
 - **El croquis de memoria** (cap-28; deriva de cap-28 v5, A-6): Pedro lo vio agrandado en su teléfono y en la fotocopia: «tres cruces, de la boca de tierra a la cámara», la ladera encima de la cámara y de la playa, y «la playa con sus cotas escritas a mano». Lo que sabe de memoria es eso, sin cifras nuevas.
 - **Lo que Tomás sabe de Pedro** (cap-27; deriva de cap-27 v3, A-3 y A-5): leyó entero el último renglón de la lista («5/96. Freire, P. Candidato. Hijo de J. Freire. No apto por exceso de escrúpulo»), sabe que el chofer de 1996 era el padre de Malena y oyó la cuenta de Lucía en el hospital. No lo cita ni lo explica; si pesa, pesa en la orden («Llévese a la chica»). En su boca, Pedro es «el marino» y Lucía «la señora».
 - **El reloj de bolsillo de Anselmo** (cap-00, cap-06, cap-22): tapa de níquel, un tiento por cadena. Tomás lo abre y lo para (el gesto, del dossier).
