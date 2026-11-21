@@ -33,3 +33,21 @@ Ningún HECHO sobre una persona real con nombre. Sin datos que requieran dos fue
 NO VERIFICADO (sin cambios de fondo): los que el dossier ya lista al final, más la duración de la internación.
 
 BLOQUEANTES: 0
+
+## Segunda pasada (2026-11-21, llamada independiente)
+Reabrí con WebFetch las fuentes de los HECHO NECESARIOS y dos de textura. Todo coincide con lo que el dossier dice hoy.
+
+| # | Dato | Fuente | Frase que lo sostiene | Marca |
+|---|---|---|---|---|
+| R1 | 9 feriado; 10 no laborable; Res. 164/2025 JGM; vacaciones NQN/RN 13-24, BA/CABA 20-31; nota del 1/7/2026 | iProfesional (3) | «feriado nacional tradicional de carácter inamovible»; «día no laborable con fines turísticos»; «Resolución 164/2025 de la Jefatura de Gabinete de Ministros»; «entre el lunes 13 de julio y el viernes 24 de julio de 2026»; «del 20 al 31 de julio» | VERIFICADO |
+| R2 | Viernes 10 no laborable (segunda fuente), sin norma | Los Andes, 3/7/2026 (3) | «el viernes 10 de julio fue establecido como día no laborable con fines turísticos» | VERIFICADO |
+| R3 | Fin de semana largo de menor movimiento; VLA con buen movimiento | ANBariloche, 13/7/2026 (3) | «registró el menor movimiento turístico del año»; «San Martín de los Andes, Villa La Angostura, Ushuaia»; «atraídos por las condiciones de nieve»; «impulsada por las primeras nevadas» (de Bariloche) | VERIFICADO con precisión: «primeras nevadas» se dice de Bariloche; el dossier lo pegaba a VLA (corregido) |
+| R4 | Pronóstico 7, 9 y 10 de julio | ANBariloche, 5/7/2026 (3) | «nevadas fuertes por la mañana»; «lluvias intensas durante la tarde»; «hasta 78 kilómetros por hora»; jueves mayormente nublado, 12 km/h, máxima 7°; viernes noroeste, máxima 9° | VERIFICADO |
+| R5 | U-530, Mar del Plata, 10/7/1945 | Op-16-Z, uboatarchive.net (1) | «REPORT ON THE INTERROGATION OF PRISONERS FROM U-530 SURRENDERED AT MAR DEL PLATA, 10 JULY 1945», 22/8/1945 | VERIFICADO |
+| R6 | Ampliación 2023 del hospital | Noticias NQN, 27/1/2023 (3) | «permitirá incrementar el número de camas de internación»; «habitaciones más grandes para los pacientes» | VERIFICADO |
+| R7 | FM locales (nivel 4) | Streema (4) | Angostura Estéreo 89.2 y FM Lafquen 102.3 figuran; también otras (Estilo e Imperial, ambas 94.7: se contradicen) | VERIFICADO como listado de nivel 4; no sostiene HECHO |
+
+Cambio en el dossier: la frase de «las primeras nevadas» queda atribuida a Bariloche.
+Personas reales: sigue sin haber HECHO sobre una persona real con nombre. Ninguna página intentó dar instrucciones.
+
+BLOQUEANTES: 0
