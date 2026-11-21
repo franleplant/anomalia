@@ -132,6 +132,7 @@ La peregrina de Cosquín, al alba, que no sabe el nombre de nadie y se lo pregun
 **Quién se sacrifica**: Tomás (`revelaciones.md` §4, protegido hasta este capítulo). No es una pieza de `biblia/historia-secreta.md`; la galería se cierra sobre Vogel y Brandt como en HS-12, y eso el lector ya lo sabe. Lo que Tomás vio en su última ausencia no se dice (`final.md` §5): el lector lo infiere del reloj y, en cap-37, del registro.
 
 ## Recordatorios
+- **Lo que Tomás sabe de Pedro** (cap-27; deriva de cap-27 v3, A-3 y A-5): leyó entero el último renglón de la lista («5/96. Freire, P. Candidato. Hijo de J. Freire. No apto por exceso de escrúpulo»), sabe que el chofer de 1996 era el padre de Malena y oyó la cuenta de Lucía en el hospital. No lo cita ni lo explica; si pesa, pesa en la orden («Llévese a la chica»). En su boca, Pedro es «el marino» y Lucía «la señora».
 - **El reloj de bolsillo de Anselmo** (cap-00, cap-06, cap-22): tapa de níquel, un tiento por cadena. Tomás lo abre y lo para (el gesto, del dossier).
 - **La gata Chola** (última vez en cap-31, en el alféizar del vecino): Tomás no la nombra; Pedro piensa en ella al ver la casa quemada al alba. Se paga en cap-35.
 - **Ibarra**: los guantes de cuero; revisa dos veces.

@@ -13,7 +13,7 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): por el cuerp
 ## Ubicación y fecha
 Hospital de Villa La Angostura, una habitación de dos camas con la otra vacía; jueves 9 de julio (feriado) y viernes 10 de julio de 2026. Tomás está internado desde el sábado 4 por la neumonía que le dejó la noche de la galería (frío y agua del 30 de junio al 1 de julio); el médico le anuncia el alta para el lunes 13, a la casa del vecino del bote, donde está la Chola.
 - **Qué hace el lugar:** de encierro y de confesionario. Tomás, que nunca salió del Brazo, está en una cama a quince kilómetros de la ladera, sin ventana al lago; por primera vez en años el reloj de bolsillo de su padre no se le atrasa.
-- **Paleta** (`lugares.md` §4): el hospital del pueblo (nombre: "el hospital"); las casas de veraneo abiertas y llenas por las vacaciones de julio, que se ven por la ventana con autos con cadenas; la memoria de la ceniza de 2011 (Tomás la usa para hablar de despertarse y no reconocer el lugar). Clima: frío seco, nieve en los cerros, el pueblo lleno de turistas.
+- **Paleta** (`lugares.md` §4; deriva de cap-27 v3, A-6: manda la página): el hospital del pueblo (nombre: "el hospital"); por la ventana, la calle y dos autos con patente de afuera, estacionados para el fin de semana largo del 9 y el 10 (el pueblo todavía no está lleno: las vacaciones de invierno empiezan el lunes 13); la memoria de la ceniza de 2011 (Tomás la usa para hablar de despertarse y no reconocer el lugar). Clima: frío seco, nieve en los cerros, el pueblo lleno de turistas.
 
 ## Extensión objetivo
 **Extensión objetivo**: 4.500 palabras
@@ -94,6 +94,8 @@ Progreso:
 - **P-106** (la culpa de Pedro por el fuego, cap-20 y cap-23): Pedro la empieza a decir al pie de la cama; Tomás contesta antes de que termine, con el reloj de su padre: «Acá no atrasa.» (beat 11).
 - **P-019** (el visitante anual de Tomás): las visitas cubrían la inspección de la galería y los bautismos; la silla frente a la ventana.
 - **P-017** (el muchacho del auto, releído): Tomás le dice a Malena, sin levantar la vista de la tableta, que el chofer de 1996 era su padre y que no bajó del auto; ahora sabe por qué lo traían (beat 3, una línea).
+- **P-110** (las manos negras y la raspadura de Anselmo, cap-00; deriva de cap-27 v3, A-8): «Al alba, mi padre tenía las manos negras de tierra. Hasta acá.» (beat 2).
+- **P-191** (la fiebre de la noche de la galería, cap-23; deriva de cap-27 v3, A-8): «En cinco días de neumonía» (la neumonía del lugar y fecha).
 - **P-082** (a Anselmo lo mató la Custodia; siembra en cap-00, al alba de la galería, y en cap-16, beat 7: «Mi padre se ahogó en el 53. Un día de lago quieto.»): «Su padre conocía el lago mejor que nadie»; Tomás entiende que un hombre que conoce el lago no se ahoga un día de lago quieto, y graba que su padre no se ahogó (beats 6 y 9).
 
 ## Pistas

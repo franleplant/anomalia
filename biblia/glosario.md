@@ -143,6 +143,11 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el auto alquilado | el auto alquilado | el de Dekker, en el patio de ripio del ahumadero | cap-25 | sin marca ni patente en página |
 | *embedded* | *embedded* | la tarjeta integrada del teléfono de la empresa de Dekker | cap-25 | en cursiva (palabra inglesa, en boca de Dekker) |
 | el remisero | un remisero | el del aeropuerto de Bariloche que le presta el teléfono a Pedro | cap-25 | sin nombre; Pedro llega «en un remís con el cartel de la agencia en el vidrio de atrás» |
+| el hospital (de Villa La Angostura) | el hospital | donde está internado Tomás del sábado 4 al lunes 13/7/2026; habitación de dos camas, la otra vacía; sin vista al lago | cap-27 | sin nombre de institución en página |
+| Romina (la enfermera de Zapala) | Romina | enfermera de la guardia del feriado en el hospital; le dice «abuelo» a Tomás; el visitante le pregunta el nombre y le pide el termo | cap-27 | una sola enfermera (`decisiones.md` 2026-11-21, A-7): en la narración de Tomás, «una muchacha de Zapala» y «la de Zapala», sin nombre; «Romina», solo en boca del visitante. Si vuelve, con ese nombre |
+| la casa de atrás de la escuela | la casa (atrás de la escuela) | la que ofrece el visitante a Tomás: a dos cuadras del hospital, con calefacción, sin escalones; la llave «el lunes, en mano» | cap-27 | P-049; la oferta rechazada |
+| la señora; el marino | la señora; el marino | Lucía y Pedro en la narración desde Tomás | cap-27 | en cap-21, Lucía era «la física»; desde cap-27, «la señora» (A-5 de `cap-27-v3-continuidad.md`) |
+| el visitante de mayo | «el visitante de mayo» | Olaciregui, en la grabación de Tomás | cap-27 | Tomás nunca dice su nombre |
 | DNU 88/2026 | DNU 88/2026 | decreto de la disolución de la obra social militar | — | sigla sin puntos |
 | haber | el haber | lo que cobra Pedro como retirado | — | nunca «jubilación» |
 | *La Sonda* | *La Sonda* | medio digital donde publica Malena | cap-03 | cursiva, con el artículo dentro |

@@ -1,0 +1,5 @@
+# cap-27: problemas (v1)
+
+1. **P-130, el año de los memos.** La ficha (y `decisiones.md`, 2026-11-21, A-6) le da a Malena «Acá dice que se fue en barco en el cuarenta y siete.», pero el glosario y cap-26 dicen que sus once avisos tienen el año tapado («Malena tiene once avisos de estos con el año tapado»). La v1 respeta la réplica de la ficha. Si continuidad lo marca, la salida más chica es que Malena diga el año como deducción suya («Acá dice que se fue en barco. En marzo del cuarenta y siete, por las fechas de los otros.») o que la carpeta sea la de las carbónicas con año que vio la mesa de cap-26; decide el arquitecto.
+2. **La cuenta de Lucía y `estilo.md` 5.4.** La guía pide que toda cuenta del objeto vaya con una oración del punto de vista que diga qué multiplicó y por qué; la ficha pide que nadie la explique y que Tomás no la piense (omisión). Cumplí la ficha: Tomás no la entiende ni la traduce; la hoja le queda al revés. Lo anoto por O-25.
+3. **Extensión.** La v1 tiene unas 3.390 palabras (75 % de la ficha). Lo que falta no se puso: las tres escenas cumplen sus beats y estirarlas era describir.
