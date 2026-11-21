@@ -114,6 +114,8 @@ Ninguna.
 Ninguna revelación para el lector: lo de 1984 ya lo dijo Olaciregui en cap-30 (RV-10); aquí es confesión. Lo nuevo es la hora de Rosa: a las 2:14 del 23 de julio Javier dijo "Ya lo están mirando todos. Que no tengan miedo." (R21, el único eco del libro). No revela piezas de `biblia/historia-secreta.md`.
 
 ## Recordatorios
+- **Una visita sola en la pieza** (cap-28; deriva de cap-28 v5, A-7): «En la pieza, una visita sola, mi hijo. Lo dice la médica.» (Rosa). Lo que junta a más de una visita con Javier pasa en el deck o en la sala común; en la pieza entra uno solo, o alguien rompe la regla en página y Rosa lo ve.
+- **«Cabo»** (cap-28; deriva de cap-28 v5, A-6): en cap-28 Javier dijo «—Cabo. Esa puerta.» y la que obedeció fue la teniente. El apodo es de Pedro (P-039; *Si pregunta por el cabo*): cuando Javier vuelve a decir «cabo», es a Pedro, sin duda en la página. La mano a la gorra no se usó en cap-28 (quedó en «—Puesto sin novedad» / «—Descanse», con los talones juntos): está libre aquí, una vez.
 - **Rosa y el cuaderno de tapa azul** (última escena en cap-28): birome verde, fecha, hora y "dijo". Rosa está de turno ese domingo; el cuaderno sale de su cartera, en el perchero del office (cap-02). Las entradas en página van como en cap-02: fecha, hora con punto, paréntesis si lo hay y «Dijo:».
 - **Javier** (cap-28): la mano a la gorra que no tiene; la silla vuelta hacia la ventana del lado del mar.
 - **Iriarte** (última vez en cap-12, Parte Dos; su clip de cap-15 sale en la alfa): el puntero láser y "le digo más". Se reactiva con el rasgo, sin resumen.

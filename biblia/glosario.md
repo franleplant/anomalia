@@ -114,7 +114,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Amparo | Amparo | madre de Pedro, mujer de Javier | — | |
 | Silvia | Silvia | mujer de Pedro, muerta | — | |
 | Malena | Malena (Freire) | hija de Pedro, periodista de *La Sonda* | — | |
-| Residencia Los Tilos | Residencia Los Tilos; Los Tilos | residencia geriátrica de Javier en Mar del Plata | — | |
+| Residencia Los Tilos | Residencia Los Tilos; Los Tilos | residencia geriátrica de Javier en Mar del Plata | — | regla del lugar desde cap-28 (`decisiones.md` 2026-11-21, A-7): en la pieza de Javier, «una visita sola» («Lo dice la médica»); los demás, en el deck o la sala común |
 | office | el office (de enfermería) | de Los Tilos | — | sin cursiva (`lugares.md`) |
 | la sala común | la sala común | de Los Tilos | — | minúscula |
 | la administradora | la administradora (de Los Tilos) | dirige la administración de Los Tilos; trata a Pedro de «don Pedro» | — | sin nombre; minúscula |
@@ -148,6 +148,13 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la casa de atrás de la escuela | la casa (atrás de la escuela) | la que ofrece el visitante a Tomás: a dos cuadras del hospital, con calefacción, sin escalones; la llave «el lunes, en mano» | cap-27 | P-049; la oferta rechazada |
 | la señora; el marino | la señora; el marino | Lucía y Pedro en la narración desde Tomás | cap-27 | en cap-21, Lucía era «la física»; desde cap-27, «la señora» (A-5 de `cap-27-v3-continuidad.md`) |
 | el visitante de mayo | «el visitante de mayo» | Olaciregui, en la grabación de Tomás | cap-27 | Tomás nunca dice su nombre |
+| la jueza (federal) | la jueza; «la doctora» (en boca de la secretaria y la teniente) | jueza federal con jurisdicción en Villa La Angostura (P-067); la de la camioneta que fue al portón | cap-28 | sin nombre; minúscula; trato de usted; «doctora» |
+| la secretaria (del juzgado) | la secretaria | secretaria joven del juzgado federal; tipea, imprime, llama a Gendarmería y Prefectura | cap-28 | sin nombre |
+| Poder Judicial de la Nación | «Poder Judicial de la Nación» | la placa de bronce del edificio del juzgado | cap-28 | sede sin nombrar |
+| Cutral Co | Cutral Co | localidad de Neuquén sobre la ruta de la meseta hacia el oeste | cap-28 | sin guion |
+| el pontón | el pontón | el de Prefectura, con los buzos, para el reconocimiento del jueves 23 | cap-28 | minúscula |
+| «Para el relevo» | «Para el relevo» | encabezado de la última nota de servicio de Pedro, a mano y sin firmar (dom 12/7) | cap-28 | en el epígrafe de la Parte Tres (`epigrafes/parte-3.md`), «Para el relevo.» como primera oración de la nota; en cap-28 la nota se nombra sin citar el resto |
+| «Puesto sin novedad» / «Descanse» | «Puesto sin novedad» | lo que dice Javier al ver a la teniente; ella contesta «Descanse» y junta los talones | cap-28 | |
 | DNU 88/2026 | DNU 88/2026 | decreto de la disolución de la obra social militar | — | sigla sin puntos |
 | haber | el haber | lo que cobra Pedro como retirado | — | nunca «jubilación» |
 | *La Sonda* | *La Sonda* | medio digital donde publica Malena | cap-03 | cursiva, con el artículo dentro |
