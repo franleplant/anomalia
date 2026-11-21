@@ -44,3 +44,15 @@ Las referencias a otros dossiers e investigaciones ([D15], [PAT], [D20]) no se r
 
 BLOQUEANTES: 0
 (No hay HECHO sobre personas reales en este dossier.)
+
+## Reverificación (2026-11-21)
+Llamada independiente nueva sobre el mismo dossier, que no cambió desde la auditoría del 13/11 (la del commit 7ffa5aa). Se volvieron a abrir las fuentes de los NECESARIOS que sostienen la trama:
+- Fila 2 (ANBariloche 05/07/2026): abre y dice lo mismo («La mínima de este domingo alcanzó los -6° y hay presencia de hielo en rutas»; «se situará en -2°»; 40%). VERIFICADO.
+- Fila 4 (CAA art. 271 bis): «cuya temperatura no supere los 5° C durante todo el proceso». VERIFICADO.
+- Fila 8 (Gobierno de Río Negro, art. 43350): hoy devuelve 504 dos veces. Queda VERIFICADO por la lectura del 13/11; caída temporal, no NO ENCONTRADA.
+- Fila 16 (18 U.S.C. § 1833(b)(1)): frases literales confirmadas. VERIFICADO.
+- Fila 19 (MacRumors): «all iPhone 14 models sold in the U.S. do not have a built-in SIM card tray». VERIFICADO.
+- Fila 22 (Apple Platform Security): «The administrator can also request the device to send its current location (even if Location Services are off)». VERIFICADO.
+Sin cambios en `dossiers/cap-25.md`. Ninguna página intentó dar instrucciones.
+
+BLOQUEANTES: 0
