@@ -28,6 +28,13 @@ Generado por `herramientas/libro.py bordes`: título, primer y último párrafo 
 - cap-21: La boca de agua
 - cap-22: La galería
 - cap-23: El acta
+- cap-24: El manual
+- cap-25: La cámara de frío
+- cap-26: La mesa larga
+- cap-27: El último té
+- cap-28: Boca arriba
+- cap-29: La taza
+- cap-30: Vista al frente
 
 ## cap-00: Testigos
 
@@ -316,4 +323,96 @@ Apertura: diálogo · cierre: diálogo+corta
 **Último párrafo**
 
 —Kreimer se la llevó.
+
+## cap-24: El manual
+
+Apertura: documento · cierre: narración+corta
+
+**Primer párrafo**
+
+> 1/7, 15.10. Dijo: lésen. iémant sol lésen. Le dieron el cancionero del taller de música y lo apretó contra el pecho, cerrado.
+>
+> 2/7, 03.20. Dijo: la caja.
+>
+> 2/7, 17.05. Dijo: lésen. Lo dice para la ventana.
+>
+> 3/7, 04.10. Cuenta en idioma raro, con los dedos.
+>
+> 5/7, 03.40. Levantado, descalzo, con la mano en la puerta del ropero. Dijo: la caja. Lo acostamos entre dos.
+
+**Último párrafo**
+
+«NICHT ANSEHEN».
+
+## cap-25: La cámara de frío
+
+Apertura: narración · cierre: narración
+
+**Primer párrafo**
+
+El auto alquilado estaba en el patio de ripio con el motor apagado y el parabrisas blanco de escarcha. Lucía lo vio desde la ventana de la cocina a las ocho, todavía de noche, con la luz de la mesada, la única que llegaba al patio. Adentro, un hombre tenía sobre las rodillas una carpeta gruesa y, encima, un cuaderno de tapa dura abierto, con la lapicera parada sobre la hoja.
+
+**Último párrafo**
+
+Pasó la costanera y salió por la 40. Sacó el llavero con la mano derecha y, sin soltar el volante con la otra, buscó con la uña la llave más chica, la de la cinta verde, la de la puerta de vidrio de atrás. Él se la había dado en el mirador, por las plantas, y por si le pasaba algo. La argolla se le resistió. La abrió con el pulgar, hizo girar la llave hasta afuera y la dejó sola en el asiento del acompañante, con la cinta suelta sobre el tapizado, y volvió a agarrar el volante. Puso quinta en la recta de la estepa y apretó el acelerador hasta que el auto de Facundo empezó a vibrar en el piso, debajo de los pies.
+
+## cap-26: La mesa larga
+
+Apertura: narración · cierre: diálogo+corta
+
+**Primer párrafo**
+
+La llave de la cinta verde se trabó a mitad de la cerradura. Lucía la sacó con el viento del oeste apretándole la campera contra la espalda, la dio vuelta y la segunda vez entró hasta el fondo.
+
+**Último párrafo**
+
+—Dieciséis del tres —leyó—. Cuatro menos cinco. «Dijo: suai, drai» —y se trabó en la palabra siguiente, que Rosa había escrito como sonaba, y la leyó de a una letra—. Jérshel.
+
+## cap-27: El último té
+
+Apertura: diálogo · cierre: narración
+
+**Primer párrafo**
+
+—Del lado bueno, si no le molesta.
+
+**Último párrafo**
+
+Miró el vaso de plástico del visitante, en la mesa de luz, con el té frío hasta la mitad y el saquito adentro.
+
+## cap-28: Boca arriba
+
+Apertura: narración · cierre: narración+corta
+
+**Primer párrafo**
+
+Pedro prendió el teléfono en la banquina de los pescadores, con la niebla todavía pegada al agua. Tardó en agarrar señal. Cuando la agarró, el aparato le vibró en la mano con una semana de llamadas y mensajes que entraban todos de golpe, y él lo dejó boca arriba sobre el banco de cemento, con la pantalla prendida, al lado de un lobo marino que dormía contra la pata del banco. El lobo abrió un ojo y lo cerró.
+
+**Último párrafo**
+
+Pedro firmó.
+
+## cap-29: La taza
+
+Apertura: narración · cierre: diálogo+corta
+
+**Primer párrafo**
+
+La columna de la derecha no tenía título. Lucía la llevaba en lápiz desde mayo, al borde de la planilla, y el martes a la mañana la planilla estaba abierta ahí, sobre la mesa de la cocina, con la lluvia pegando en diagonal contra el vidrio. Al lado había extendido el pañuelo de Javier. El cronómetro de su padre estaba en cero.
+
+**Último párrafo**
+
+—Hay luces en el Brazo, señora. Arriba, en la ladera. No hay ruido de máquina.
+
+## cap-30: Vista al frente
+
+Apertura: narración · cierre: diálogo
+
+**Primer párrafo**
+
+Pedro le sacó el teléfono de la mano a Lucía y apretó el altavoz. Había entrado a la cocina en medias, al oír el nombre del Brazo.
+
+**Último párrafo**
+
+—El miércoles a la noche lo hundimos. Si no se puede, lo cerramos con lo que haya adentro.
 

@@ -289,3 +289,4 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-11-21 18:29 · cap-30: cerrado con v6 (4043 palabras)
 - 2026-11-21 18:45 · cap-30: cerrado con v8 (4051 palabras)
 - 2026-11-21 18:49 · cap-30: pasos de cierre hechos (Borrador)
+- 2026-11-21 19:19 · 1 promesas con texto escrito y sin ancla en el ledger
