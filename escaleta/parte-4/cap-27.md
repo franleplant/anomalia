@@ -90,6 +90,7 @@ Progreso:
 - **P-048** ("¿Se acuerda de algo, don Tomás?"): "La próxima vez no me voy" (el pago, "Me acuerdo de todo", es de cap-33).
 
 ## Promesas que paga
+- **P-130** (pista falsa: Vogel salió por mar en 1947; epígrafe de cap-04; deriva de cap-26 v6, A-6: cap-26 no la desarma): se desarma en el beat 2, con una réplica. Cuando Tomás dice que el alemán viejo, el del castellano de diccionario, estaba en la galería en noviembre del 52, Malena, que tiene los memos de mayo, levanta la vista: «¿En el cincuenta y dos? Acá dice que se fue en barco en el cuarenta y siete.» Tomás: «Estaba ahí.» Nadie dice su apellido ni lo explica; la grabación sigue. Eco de la siembra: el año y el barco.
 - **P-106** (la culpa de Pedro por el fuego, cap-20 y cap-23): Pedro la empieza a decir al pie de la cama; Tomás contesta antes de que termine, con el reloj de su padre: «Acá no atrasa.» (beat 11).
 - **P-019** (el visitante anual de Tomás): las visitas cubrían la inspección de la galería y los bautismos; la silla frente a la ventana.
 - **P-017** (el muchacho del auto, releído): Tomás le dice a Malena, sin levantar la vista de la tableta, que el chofer de 1996 era su padre y que no bajó del auto; ahora sabe por qué lo traían (beat 3, una línea).

@@ -136,6 +136,7 @@ La peregrina de Cosquín, setenta años, que reparte mate entre turnos a gente c
 El lector aprende que Olaciregui prefiere que el núcleo termine en manos de Wade antes que ante una jueza ("En un depósito de Alabama no lo mira nadie"), y que lo que Caroline quiere es sacarlo de la Anomalía, donde se duerme. Aprende también, en los ausentes que vuelven, que lo que el testigo tiene en primer plano para casi todos es la muchacha rapada que dice nombres. No revela ninguna pieza nueva de `biblia/historia-secreta.md`.
 
 ## Recordatorios
+- **Las impresiones del cuaderno de Lucía** (cap-26; deriva de cap-26 v6, A-3): las hojas 1 a 30 quedaron en lo de Kreimer; ella no se las llevó. Si Kreimer o Olaciregui las nombran en la playa, son esas; Lucía no las recupera.
 - **Tomás y Olaciregui** (cap-14, cap-27): el 31 de mayo Olaciregui le preguntó si había venido alguien «que preguntara por el Brazo», Tomás contestó «Yo no sé nada desde el cincuenta y dos, señor.» y Olaciregui cerró «Ya sé. Usted es el único al que le creo.» (deriva de cap-14 v1, A-4; «Para eso vengo.» no está en página). «Me acuerdo de todo» desdice esa frase, no el rito mudo.
 - **Ismael**: tocaba la piedra con dos dedos en las vigilias (cap-17, cap-19); aquí entra con la palma entera porque Lucía lo pide.
 - **Hollis**: el chicle de nicotina; quieto por primera vez, sin tocar nada (R15: lo mira para cuidar a Caroline).

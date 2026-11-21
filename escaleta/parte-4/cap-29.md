@@ -92,6 +92,7 @@ Progreso y siembras sin ID:
 - **P-066** (el relevo), progreso: la taza no cae en el cambio de manos (pago en caps. 33-34).
 
 ## Promesas que paga
+- **P-132** (el último aviso de MARINO; epígrafe de cap-07; pago parcial en cap-22; deriva de cap-26 v6, A-6: cap-26 no lo lee): en la mesa de la cocina, con la planilla, Lucía tiene las carbónicas que se llevó de H-41 (cap-26). Lee la última, la de diciembre del 52, la única que en el ahumadero nadie leyó: MARINO avisa que el personaje murió y que no va a haber nada que enterrar. Ella vio en la galería a Vogel muerto al pie del banco y a Brandt sentado contra la madera (cap-22). La deja arriba de la pila, sin anotarla. Una línea, sin explicación (beat 2 o 3). Eco de la siembra: «nada que enterrar».
 - **P-515** (de cap-22 y cap-23) El error de la galería: el renglón «¿÷10? ¿menos despierto?» se cierra con «no es el lugar, es el uso»: ÷4, cinco horas (beat 2). Eco de la siembra: «2 h / 5 h», en la misma planilla.
 - **P-058** (los cuadernos robados de Raúl), en su destino: vuelven a la mesa de Raúl en el garaje.
 - **P-510** (de cap-12, alfa) Susana estaba en la casa cuando Ibarra entró al garaje y la apartó de la puerta por la muñeca: se paga en el patio (no lo cruza sola de noche), en la cerradura de dos vueltas y en la mano en la muñeca, sin una palabra. Eco de la siembra: la muñeca, que en cap-12 dijo por teléfono («Me agarró de acá.»).
@@ -106,6 +107,7 @@ Progreso y siembras sin ID:
 El lector aprende que en 2003, alumna de licenciatura y con Kreimer como director de tesis, Lucía declaró ante una comisión interna de la CNEA que los cuadernos de su padre mostraban confusión y que lo había visto beber de noche, y que su declaración cerró el caso; y que Susana leyó esos cuadernos en 2003 y entendió. Pieza de `biblia/historia-secreta.md` que el escritor lee: **HS-16**, solo el párrafo "2003-2004".
 
 ## Recordatorios
+- **Lo que Lucía se llevó de lo de Kreimer** (cap-26; deriva de cap-26 v6, A-4): los cuadernos de Raúl, la carpeta de 1997, la hoja de la declaración de Dalldorf y las carbónicas de MARINO. La constancia de Pedro ya no está en la carpeta: se la dejó a él. La llave de la cinta verde quedó puesta en la puerta de vidrio de Kreimer: Lucía no la tiene.
 - **Susana** (en escena por última vez en cap-03; después, por teléfono): termina las frases de los demás, "tu padre", la olla. Desde la alfa de cap-12 estaba en la casa cuando entraron al garaje (P-510): la muñeca y el patio de noche, sin relato.
 - **La astilla de Javier en su pañuelo** (en uso por última vez en la planilla de Capilla, cap-19): sobre la mesa de la cocina. Si se cita la planilla de Capilla, se cita lo escrito (la tabla, «¿se despierta con el uso?», la columna en lápiz, las vueltas en la letra de Nadia); «Lo que tocaba una pieza quedaba en todas.» no es renglón (deriva de cap-19 v3, A-7).
 - **El cronómetro de Raúl:** una sola vez por escena, cuando mide.
