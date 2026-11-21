@@ -48,7 +48,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 
 **Lo que se ocultan.**
 - **Lucía a Pedro:** que sabe lo de Kreimer desde mayo (lo dice delante de él en cap-25); que leyó su aviso y fue sola (lo deja a la vista en cap-23, con el teléfono sobre la mesa); 2003 (cap-29); que desde el domingo 24 de mayo une el robo del garaje con su llamada del jueves desde el teléfono de él, y que el 5 de junio le mandó a ese teléfono, a sabiendas, las fotos de la carta de Tomás (cap-12, cap-13, cap-15; respuesta a `informes/estructura-parte-2.md` de la reescritura, ALTA-1). No lo dice nunca: en cap-23 las dos fotos quedan en la conversación, arriba del aviso, sobre la mesa; Pedro carga solo lo de su teléfono.
-- **Pedro a Lucía:** que fue a ver a Tomás y que en 1996 fue el chofer del visitante (cap-16; "Fui." en cap-23); el sobre de 1997, que une con el apellido en cap-24 y dice en cap-25; el nado en el lago helado (cap-23); 1984 no se lo cuenta nunca: lo sabe por las notas que Malena publica después de cap-36.
+- **Pedro a Lucía:** que fue a ver a Tomás y que en 1996 fue el chofer del visitante (cap-16; "Fui." en cap-23); el sobre de 1997, que une con el apellido en cap-24 y dice en cap-25, salvo quién se lo mandó, que anuncia en cap-29 («Lo de la cámara de frío»; ella: «Después») y dice en cap-31; el nado en el lago helado (cap-23); 1984 no se lo cuenta nunca: lo sabe por las notas que Malena publica después de cap-36.
 
 **Beats.**
 | cap | beat | estado |
@@ -76,7 +76,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 27 | En el hospital, en lados opuestos de la cama: él pregunta cuánto aguanta quieto en el agua a cinco grados un hombre de sesenta y cuatro; ella contesta con la planilla. | se hablan por la planilla |
 | 29 | El ensayo de la taza: "Antes de tocar te tengo que decir una cosa", la frase de él, devuelta; 2003 mientras él sostiene; ella apoya los dedos y pide; él suelta; la taza no cae. Al volver, él hace café. No hablan de 2003. | reconciliación |
 | 30 | Él le dicta por teléfono lo que ve; en el muelle quemado dice que no al trato que le devolvía a ella a su padre, sin consultarla. | él elige por los dos |
-| 31 | Ella le explica el plan de la rampa con el croquis; él: "Alguien tiene que quedarse de guardia." Ella no contesta. | aliados con plan |
+| 31 | Ella le explica el plan de la rampa con el croquis; él termina lo de la cámara de frío: «El sobre me lo dio Olaciregui.»; ella: «¿Se llama Ernesto?» «Sí.» (respuesta a `informes/estructura-parte-4.md`, BAJA-4; P-517). Después, él: "Alguien tiene que quedarse de guardia." Ella no contesta. | aliados con plan, sin el secreto del sobre |
 | 32 | En la orilla, frente a Olaciregui, él sostiene la línea del plan de ella; después se mete en el agua. | — |
 | 33 | Ella lo releva primera; él queda ausente dos horas veinte y ella anota su tiempo. | relevo |
 | 34 | Ella coordina el rescate con el cronómetro y le dice "Todavía no."; él la ve decidir; cae en la nieve; está despierto cuando ella vuelve y le da la hora. | los dos de guardia |

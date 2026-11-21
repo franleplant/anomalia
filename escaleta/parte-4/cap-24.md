@@ -51,7 +51,7 @@ Residencia Los Tilos, Mar del Plata; domingo 5 de julio de 2026, de las 11:00 a 
 6. Javier mira las hojas en las manos de su hijo y dice, claro, con voz de parte: "Este no lo quemé." Nada más. Vuelve a irse. Rosa, desde la puerta, la anota en verde, de pie; el texto de la entrada no está en página (deriva de cap-24 v1, N-6).
 7. Pedro no fotografía nada. Dobla las hojas en un repasador limpio que le pide a Rosa y se las mete adentro de la camisa, contra la piel. Rosa pregunta si va a comer.
 8. Reacción: en la sala común, con la tele sin volumen, Pedro desdobla el recibo de 1945 y lo lee por primera vez como lo que es (la página no lo vuelve a transcribir: el texto entero está una sola vez en el libro, en cap-02; acá basta "para su destrucción"): un marinero firmó la destrucción de esto, y no lo destruyó. Piensa en su propia firma: 1997, un sobre cerrado, el café que no tomó, un doctor del Centro. El apellido que Lucía dijo el viernes. Se queda quieto el tiempo que tarda Rosa en servir la merienda. Rosa, de paso, anota en verde con la hora: "Duerme solo." No llama a la médica (cierra la apuesta de la escena 1).
-9. Decisión: le va a contar el sobre antes de darle el cuaderno. Rosa: "Con este frío no se viaja." (Pedro sano: sin doctor; deriva de cap-24 v1). Pedro le deja la olla. Rosa le guarda el caldo "para cuando vuelva, mi hijo" (respiro).
+9. Decisión: le va a contar el sobre antes de darle el cuaderno. Rosa: "Con este frío no se viaja." (Pedro sano: sin doctor; deriva de cap-24 v1). Pedro le deja la olla. Rosa le guarda el caldo "para cuando vuelva, mi hijo" (respiro). **Para la beta (respuesta a `informes/estructura-parte-4.md`, ALTA-1):** en el pasillo, cuando Pedro le pide a Rosa que calle ante «un señor amable que trae algo para las enfermeras», Rosa le pone nombre: «¿Don Ernesto? ¿El de los alfajores?» (los alfajores de cap-04, «Para tu viejo»). Pedro asiente o dice «Ese.», y no lo repite. Es la siembra de P-517: la única vez que el nombre de pila de Olaciregui está en página antes de «Ernesto. Vino Lucía.» (cap-26), de pasada (vis. 2), en boca de alguien que lo trata con confianza. Lucía no lo oye. Media línea.
 10. En la vereda, ya de noche. Pedro apaga su teléfono y no lo vuelve a prender (hasta cap-28). Antes de subir al transporte vuelve a mirar la ventana de su padre: la silla vuelta hacia la ventana del lado del mar.
 11. **Gancho (dato).** En el viaje, con la luz de lectura, saca una sola vez la primera hoja, sin desdoblarla del todo: entre las columnas de horas, dos palabras en mayúsculas de imprenta, subrayadas dos veces. No sabe alemán. Las reconoce de la boca de su padre: NICHT ANSEHEN.
 
@@ -75,7 +75,8 @@ Rosa le presta su teléfono con la funda de flores ("a ver, mi hijo, en el mío"
 Ninguna (las seis del libro están en `plan-general.md` §3).
 
 ## Promesas que siembra
-Ninguna promesa nueva. Progreso:
+Una nueva, P-517 (para la beta). Progreso:
+- **P-517** (el nombre de pila de Olaciregui; respuesta a `informes/estructura-parte-4.md`, ALTA-1): siembra: Rosa, en el pasillo, «¿Don Ernesto? ¿El de los alfajores?». Paga en cap-26 («Ernesto. Vino Lucía. Tiene la caja abierta.», para el lector) y en cap-31 (Lucía: «¿Se llama Ernesto?», para ella).
 - **P-040** (el cuerpo de Pedro): viaja de noche con las hojas contra el pecho; Rosa le dice que con ese frío no se viaja.
 - **P-018** (el sobre de 1997): Pedro conecta "un doctor del Centro" con el apellido Kreimer, por el recibo de su padre al lado de su propia firma.
 - **P-008** ("Nicht ansehen"): las dos palabras subrayadas en la primera hoja (gancho); se explican en cap-26.

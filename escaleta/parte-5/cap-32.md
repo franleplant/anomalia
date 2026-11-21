@@ -112,6 +112,8 @@ Ninguno: es el primer tiempo del clímax, y lo rodean cap-31 (Nadia y Facundo co
 El lector aprende que el ataque de Wade es un plan y no un error: cortar el cable para que el núcleo caiga junto a la playa, donde la batimetría que pagó Caroline da un fondo que sus vehículos alcanzan, en lugar de dejar que la Custodia lo hunda lejos (`facciones.md` §2.4). Pedro lo deduce como marino en una línea, por dónde tiran (al malacate, no a la gente) y por quién viene en la segunda lancha. No revela ninguna pieza de `biblia/historia-secreta.md`.
 
 ## Recordatorios
+- **Lo que Olaciregui dijo en el muelle** (respuesta a `informes/estructura-parte-4.md`, ALTA-2, ALTA-4 y ALTA-5): la amenaza de 1984 es «Cuando del otro lado de la persiana empezó a hablar aquel hombre, no te diste vuelta.» (ya no «el muchacho»); los papeles que se llevó Lucía «la Armada los niega en tres líneas»; dijo «*Since no one has asked*». La razón que Pedro lee en el beat 8 (hundido, nadie prueba qué era) es la misma lógica: papel negable, casco hundido. Si el beat la nombra, con esas palabras y sin explicar más. «Lo de tu física en la tele» ya no está en cap-30.
+- **El teléfono de Malena** (cap-27, MEDIA-4): lo leen desde junio y ella lo sabe desde el 10 de julio. El «sin señal» de la playa es el del Brazo, no un descuido de ella.
 - **Kreimer** (última escena en cap-26): se reactiva con un gesto, limpiar los anteojos, y con un objeto, el portafolios. Pedro le vio la cara en la foto del diario de Bariloche (cap-13).
 - **Caroline** (cap-20; el helicóptero de cap-30 fue de lejos): los guantes de cuero fino, vistos desde lejos en la segunda lancha.
 - **Ibarra** (cap-30): los guantes de cuero, y que cuenta dos veces.

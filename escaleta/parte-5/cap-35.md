@@ -109,6 +109,8 @@ Ninguna.
 Ninguna para el lector: que lejos de la Anomalía el núcleo se duerme ya lo dijo Lucía en la playa (cap-33). Lo nuevo es que lo diga ante la ley y a qué precio (la astilla confesada). Ninguna pieza de `biblia/historia-secreta.md`.
 
 ## Recordatorios
+- **Lo que Pedro calló el 13 de julio** (respuesta a `informes/estructura-parte-4.md`, ALTA-3): en el acta de Pedro, ante «¿Qué quieren sacar antes de tapar?», no hay respuesta suya; la teniente dijo «Una carga. El plan no dice qué es.». Pedro calló porque eso lo tenía que decir la que estuvo adentro. La jueza tiene esa acta. Cuando Lucía dice lo que vio en la cámara (los dos muertos, la mano en el casco), la jueza puede mirar el acta y no comentarlo. Una línea como mucho.
+- **Kreimer y lo que Lucía se llevó** (respuesta a `informes/estructura-parte-4.md`, MEDIA-6): Kreimer no la denunció, porque lo que ella se llevó de Dina Huapi lo nombra a él (cap-29). La causa de mayo es la de la CNEA y sigue sola.
 - **Susana** (última escena en cap-29): con un táper, terminándole a alguien una frase.
 - **Hollis** (cap-33): en la nota de Estados Unidos, detenido en Samoré (no hay tele en este capítulo).
 - **La Chola** (cap-31, en el alféizar del vecino): no se deja agarrar; elige.
