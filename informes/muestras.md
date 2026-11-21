@@ -835,3 +835,187 @@ A la noche, con Tomás dormido en la pieza, se sentaron los tres a la mesa. Pedr
 —¿Y dónde está?
 
 —Kreimer se la llevó.
+
+## Parte 4
+
+**Cómo avanzó la historia.** En Los Tilos, Javier pide «la caja» desde hace días y Rosa quiere que lo duerma la médica; con el traductor del teléfono de ella, Pedro descifra «Lesen. Jemand soll lesen», pierde el avión, corta con la navaja la costura de hilo de velas de la contratapa del manual de señales de 1943 y encuentra cosidas las hojas del cuaderno de navegación alemán, con los cantos quemados («Este no lo quemé», dice el padre); en el sillón de la sala común reconoce sobre la raya de su constancia de 1997 el apellido Kreimer, decide contarle a Lucía lo del sobre antes de darle las hojas y, en el micro nocturno, encuentra entre las columnas «NICHT ANSEHEN» (cap-24). En el ahumadero aparece Owen Dekker, el físico de Caroline, con el protocolo de Pfister en alemán; Lucía le mete el teléfono de la empresa en el horno, y en la cámara de frío Pedro le confiesa el sobre que llevó a Kreimer; ella le contesta con todo lo que ya sabía y había callado (la H-41, la sesión de las tres y doce con su usuario, el pie de la figura que solo le mandó a él, «Lo hice para protegerte», la culpa que le echó a Gastón), se lleva el auto de Facundo y saca del llavero la llave de la cinta verde (cap-25). En lo de Kreimer encuentra la H-41 abierta, con el lacre cortado, el interrogatorio de julio de 1945 sobre un bote que quedó en la costa sur, las carbónicas firmadas MARINO, los cuadernos robados de su padre, el borrador del informe de 1997 corregido en rojo y una fotocopia con su propia firma de los veintidós años; Kreimer llega con medialunas y llama a «Ernesto», y ella se lleva todo menos la fotocopia, que deja boca arriba en la caja. De noche, en la mesa larga, Dekker traduce el cuaderno de Dalldorf: el «personal» del protocolo eran *Häftlinge*, los «desmayos» eran ausencias, un marinero vio a la operadora rapada con el número cosido con hilo blanco, Pedro saca de dos posiciones cuatro horas y media de barco parado, las carbónicas caen cuando se mueve la caja y Pedro pone a la cabeza de la fila el periscopio de su padre; una pickup se detiene en la tranquera a las cuatro, Lucía ordena levantar la mesa, al alba le deja a Pedro la traducción de la entrada del muchacho argentino con la constancia debajo, Dekker lee la ficha de la número 17, Lewin, H., Breslau, «muerta al intentar huir», y los doce nombres que ella recitaba, y Gastón encuentra en el cuaderno de Rosa que Javier dijo «Jérshel» (cap-26). Tomás, internado con neumonía, le graba a Malena la noche del 52 con su nombre, reconoce en la lista de la Marina los primeros domingos de mayo del visitante y le dice que el chofer del 96 era su padre; Olaciregui llega con té de saquito y le ofrece una casa, le dice «Usted siempre supo cuándo irse, don Tomás. En el 52 también», Tomás le contesta «La próxima vez no me voy» y a la mañana graba que su padre no se ahogó: «Lo mataron los que mandan al visitante»; Lucía y Pedro llegan sin hablarse y él no alcanza a pedirle perdón (cap-27). En la banquina de Mar del Plata la teniente Medina oye el audio y le da su copia a mano del plan (barcaza, «Destino: lo hondo del lago», sesenta metros de entibado, «Playa de abajo: NO»); en Los Tilos Pedro le lee a su padre la entrada traducida y el viejo dice «El alemán me dijo que no mirara. Miré»; la televisión pasa el testigo con nombre y la desmentida de la Armada, la columna de Córdoba sale al sur, Pedro deja escrita una nota «Para el relevo», y en Neuquén Medina declara con su nombre, la jueza federal para la obra, pone Gendarmería en el portón, manda identificar la barcaza y fija el reconocimiento con buzos para el jueves 23, y Pedro declara la llave vieja y el sobre de 1997 y firma (cap-28). Lucía mide que la astilla le cobra dieciséis minutos donde en mayo cobraba veinticinco («costo ∝ 1/uso»), lee la última carbónica («El personaje ha fallecido. No habrá nada que enterrar»), sabe por Dekker que Caroline pregunta por las boyas de la Custodia, y prueba con Pedro el relevo de a dos con una taza al borde de la mesa: mientras la sostiene, le confiesa que en 2003 declaró contra su padre ante la comisión de la CNEA («P. F.: 15. L. E.: 20. Taza: 0 cm»); le devuelve los cuadernos a su madre, que los había leído enteros en 2003 y le dice «Te planché la blusa», y a medianoche Tomás llama: «Hay luces en el Brazo, señora» (cap-29). Pedro va solo; en Muelle de Piedra Gendarmería retiene la columna con armas en tres autos; desde la casa del vecino ve lámparas de cabeza en la boca de tierra y llama al juzgado, los gendarmes encuentran una chapa con candado y avisan que no tienen gente de noche, las lanchas del americano sondean la orilla de la playa y no las boyas, Pedro pierde un minuto mirando la ladera con los prismáticos hasta que Tomás le pone la mano en el hombro, entiende que van a cargar en la playa que el plan descartaba, la barcaza amarra con la rampa baja, Malena publica «Considerable baggage» y el papel de MARINO, y en el muelle quemado Olaciregui le ofrece la rehabilitación de Raúl Etchart y Los Tilos de por vida, Pedro dice que no, y Olaciregui se va con «El miércoles a la noche lo hundimos. Si no se puede, lo cerramos con lo que haya adentro» (cap-30).
+
+### El mejor (cap-27)
+
+*Contexto: Tomás, internado en el hospital de La Angostura con neumonía, acaba de grabarle a Malena lo de 1952 con su nombre; es la hora de visita y el que llega es el visitante de todos los mayos.*
+
+Por el pasillo vinieron unos zapatos de suela a la hora en que abrían las visitas, ni antes ni después. Tomás los conocía del ruido que hacían en el ripio de la huella.
+
+El visitante entró con un paquete chico, envuelto en el papel de una casa de té de Bariloche y atado con una cinta dorada, y lo puso en la mesa de luz, al lado del termómetro. Traía el abrigo en el brazo.
+
+—Don Tomás.
+
+Se acercó a la cama y le dio la mano con las dos, la izquierda encima, cuidándose de la vía del suero. Apretó.
+
+—Me enteré tarde —dijo—. Si no, venía antes.
+
+—¿Y quién le avisó?
+
+—En un pueblo se sabe todo. Usted me lo enseñó.
+
+Salió al pasillo y volvió con la enfermera, a la que ya le había preguntado el nombre. Ella traía un termo de agua caliente y dos vasos de plástico del carrito. El visitante le dio las gracias llamándola Romina, sacó del bolsillo del saco dos saquitos de té, los puso en los vasos y sirvió él. Dejó un vaso en la mesa de luz, al alcance de Tomás, y se sentó con el otro en la silla de la ventana. Desde esa silla no se veía el lago. Se veía la calle y dos autos con patente de afuera, estacionados para el fin de semana largo.
+
+—¿Y la Chola?
+
+—Con el vecino.
+
+—Los gatos viejos no se mudan bien —dijo el visitante—. Nosotros tampoco, pero nadie nos pregunta.
+
+Sopló el té. Tomás tomó un sorbo del suyo. Estaba flojo, de saquito, y quemaba el plástico.
+
+—Le traje de este —dijo el visitante—. El de hebras se le quemó, me imagino.
+
+—Se quemó cerrado.
+
+—Una lástima. Era bueno.
+
+—Hay una casa en el pueblo, don Tomás. Atrás de la escuela, a dos cuadras de acá. Tiene calefacción, sin escalones, cerca del hospital. Para usted y para la gata.
+
+—¿Y quién la paga?
+
+—Eso no es asunto suyo.
+
+—¿Y qué hay que firmar?
+
+—Nada. No hay nada que firmar ni nada que decir. Esa es la ventaja.
+
+Tomó un sorbo y dejó el vaso sobre la rodilla, derecho.
+
+—Usted le hizo un servicio a la Patria, don Tomás. Setenta años sin abrir la boca. Hay generales que no pueden decir lo mismo. La llave se la traigo yo el lunes, en mano. El vecino es buena gente, pero tiene la casa llena de redes y una sola estufa.
+
+—¿Y usted cómo sabe cuántas estufas tiene el vecino?
+
+—Porque pregunto, don Tomás. Es lo único que hago.
+
+Tomás miró el paquete con la cinta dorada. Le tocaba preguntar qué tenía la casa de malo, o dar las gracias y decir que lo iba a pensar. Tomás no hizo ninguna de las dos cosas.
+
+—La de allá la levantó mi padre —dijo—. Con alerce. Sin un plano.
+
+El visitante asintió, con el vaso en las dos manos.
+
+—Su padre conocía el lago mejor que nadie.
+
+Tomás tenía el vaso a mitad de camino. Un hombre que conoce el lago no se ahoga un día de lago quieto. Lo pensó con las palabras del pueblo, las mismas que él había dicho toda la vida en el almacén y en la panadería para que nadie preguntara, y esta vez le llegaron dadas vuelta. La mano izquierda se le fue a la falda, al hueco de la frazada donde tendría que haber estado la gata, y encontró la rodilla.
+
+Dejó el vaso en la mesa de luz.
+
+—¿Le digo al vecino que el lunes lo pasamos a buscar? —dijo el visitante.
+
+—No.
+
+El visitante se dio vuelta en la silla hasta tenerlo de frente. Bajó la voz.
+
+—Usted siempre supo cuándo irse, don Tomás. En el 52 también.
+
+Eso no se lo había contado a nadie, ni a su padre. La señora lo había visto en la cueva, setenta y tres años tarde, y en el bote no le había dicho más que eso. El visitante tenía el vaso en las dos manos y ahora lo miraba a él, no a la calle, y le sonreía sin mostrar los dientes.
+
+—La próxima vez no me voy —dijo Tomás.
+
+El visitante dejó el vaso en la mesa de luz, a medio tomar, al lado del suyo. Se levantó y se puso el abrigo. Desde la puerta dijo que la casa iba a estar lista de todos modos, por si cambiaba de idea. Se fue sin darle la mano.
+
+### Representativo (cap-30)
+
+*Contexto: Pedro vigila desde la casa del vecino de Tomás la ladera donde de noche trabajan con lámparas; el domingo a la tarde salen los dos en el bote del vecino a ver la costa del Brazo.*
+
+A la tarde salieron en el bote del vecino. Pedro remaba y Tomás iba a popa con la caña bajo el brazo, mirando el agua. Fueron por su costa, pegados a las piedras, hasta la punta. Desde ahí se abría una caleta del mismo lado que la ladera, y en la caleta había dos lanchas grandes, blancas, botadas con la proa a la playa.
+
+Pedro levantó los remos y los prismáticos. En la lancha más cercana, un hombre alto de pelo muy corto miraba la ladera con binoculares, y masticaba. Pedro lo había visto mover esa mandíbula en una barranca de la costa atlántica, con el brazo estirado hacia la consola de un auto. El americano bajó los binoculares, encontró el bote y lo tuvo un rato en la mira. Después levantó la mano abierta, un saludo, y volvió a la ladera.
+
+La otra lancha andaba al paso, pegada a la playa de la galería. Llevaba un caño atado a la borda, con la punta hundida, y arriba un mástil corto con una antena. Un hombre sentado a popa miraba una tableta sobre las rodillas. La lancha recorría la orilla hasta el final de la playa, viraba y volvía por una línea apenas más afuera, siempre cerca de las piedras.
+
+Más afuera, sobre lo hondo, estaban las boyas naranjas del estudio de la Custodia. La lancha de la sonda no se les acercaba. Pedro siguió con los ojos la línea de la lancha y la de las boyas, una contra otra, y no le encontró la razón. El que quisiera saber dónde iba a parar lo de la cámara medía donde estaban las boyas. El americano medía la orilla.
+
+—Acá es hondo enseguida —dijo Tomás, mirando por la borda.
+
+Pedro quiso arrimarse para ver cómo caía la costa al pie de la playa. Tomás metió la caña a una banda y el bote empezó a girar solo.
+
+—Hasta acá, caballero.
+
+—Un poco más. Quiero ver dónde apoya una rampa.
+
+—Más allá la ladera se mira sola. —Tomás no le soltó la caña—. Yo me fui en una ventana, a pleno día, con el té servido. Cuando volví, estaba frío. A esta distancia a uno se le va el rato y ni se entera.
+
+Pedro retomó los remos y dejó que Tomás los llevara de vuelta por su costa. En el plan que le había dado la teniente la playa de abajo estaba descartada en dos renglones: angosta, con la costa a pique, la rampa no apoya. Un renglón más decía que desde enfrente se veía. Enfrente estaban ellos, en un bote, a la luz del día. Con la huella cerrada por la jueza, lo de la cámara no tenía otra bajada que esa ladera, y la ladera terminaba en esa playa. Iban a cargar donde su propio papel decía que no. De noche, porque de día se veía. El helicóptero era del americano y de los suyos, y miraba lo mismo.
+
+De vuelta en la ventana, Pedro buscó con los prismáticos la línea por donde iban a bajarlo. De la boca de tierra a la playa la ladera tenía una franja clara, de tierra suelta y raíces cortadas al ras, que bajaba derecho entre los coihues. Por ahí, con eslingas y un malacate arriba. Pedro siguió la franja hacia abajo con el casco en la cabeza, el casco contra la pared de la cámara, como se lo había contado Lucía, y buscó dónde iba a frenar si se les soltaba.
+
+Tenía la mano de Tomás en el hombro.
+
+Tomás estaba de pie a su lado, y en la otra mano tenía abierto el reloj de su padre. La luz sobre la ladera era casi la misma. El reloj decía que había pasado más de un minuto, y Pedro no tenía ese minuto en ninguna parte.
+
+—No lo mire así, caballero.
+
+Tomás le dejó la mano en el hombro hasta que Pedro bajó los prismáticos. Pedro los puso sobre la mesa, con las lentes para abajo. Nadaba en la escollera todo el invierno, con el agua de agosto. Desde una silla, con todo el Brazo de por medio, aquello le había sacado un minuto.
+
+### El más flojo (cap-25)
+
+*Contexto: Pedro llegó al ahumadero con las hojas alemanas envueltas en un repasador y pidió hablar a solas con Lucía antes de dárselas; Facundo les señaló la cámara de frío.*
+
+Pedro entró atrás. Antes de cerrar buscó la palanca de liberación del lado de adentro, la movió hasta oír el pestillo, la soltó y cerró.
+
+Se desabrochó dos botones de la camisa y sacó un repasador doblado, con algo chato adentro que tenía esquinas. Lo puso sobre el acero, entre los dos. No lo abrió.
+
+—Antes de esto le tengo que decir una cosa.
+
+Lucía miró el repasador. Por un doblez asomaba el borde de un papel cuadriculado, amarillento, escrito a lápiz, y arriba de una columna de números se leía una sola palabra en letra latina: «Juni».
+
+—¿Es lo de su padre?
+
+—Lo guardó mi padre. Es de otro. Está en alemán.
+
+—Afuera tengo uno que lee alemán.
+
+—Ya sé. Lo vi. —Pedro dejó las dos manos a los costados, lejos del repasador—. Antes, esto.
+
+—Si es por anoche, ya entendí que no podía avisar.
+
+—Es de antes que anoche.
+
+—Entonces dígalo afuera. —Lucía puso la mano en la palanca de la puerta—. Acá no se puede estar.
+
+—Afuera está Gastón.
+
+Lucía dejó la mano en la palanca. Del otro lado de la chapa se oía la radio de la cocina y, más bajo, la voz de Gastón contándole algo a Facundo. Soltó la palanca.
+
+Quería las hojas sobre el acero, con una lupa.
+
+—Dígalo, entonces —dijo Lucía.
+
+—En el noventa y siete, a principios de diciembre, mi jefe de entonces me dio una orden verbal —dijo Pedro—. Llevar un sobre cerrado de Mar del Plata al Centro Atómico, en mano. Lo llevé. Me recibió un doctor en su despacho, del otro lado del escritorio. Me ofreció café. No lo tomé, porque quería hacer la ruta con luz. Firmé una constancia de entrega donde me indicaron. No pregunté qué había adentro.
+
+Lucía conocía ese despacho: la ventana al lago y la silla de las visitas más baja que la de él. Ahí le había corregido la tesis en birome roja, hoja por hoja. En un bolsillo, contra los nudillos, tenía el llavero.
+
+—Diciembre —dijo Lucía—. Mi papá midió la piedra en noviembre. Está anotado en el sobre de la muestra, con su letra.
+
+—Qué había adentro del mío no lo sé —siguió él—. Sé lo que usted me contó en La Angostura: que su padre estaba en el laboratorio esa noche, solo, y contento.
+
+—Y después todo el mundo dijo que era el borracho del noventa y siete —dijo Lucía.
+
+—Las fechas coinciden.
+
+—Ya sé que coinciden.
+
+—El nombre del que recibía iba a máquina, arriba de la raya donde firmé. Kreimer.
+
+—Ya sé —dijo Lucía.
+
+—¿Desde cuándo?
+
+—Desde el viernes. Desde la caja.
+
+—La caja no es de este viernes. ¿Desde cuándo?
+
+Le contestó como dictaba los valores en la sala cuando había otro anotando: el dato, una pausa para que el otro lo escribiera, el dato siguiente.
+
+—H-41. Se fue sin abrir, con la firma de la gerencia ya puesta y la de él en el renglón de custodia. Protestó delante del técnico, firmó él y me pidió que firmara yo. «Firmé para que no la firme otro», me dijo. —Una de las truchas de la hilera de adelante giró en su gancho hasta mostrar el lomo, y volvió—. Una sesión a las tres y doce de la mañana, en el espectrómetro, con mi usuario. Con mi contraseña: la que él me gestionó cuando me dieron la sala, y que yo nunca cambié. Y el pozo en la inclusión: quería verla por dentro, él. Y la bomba a mantenimiento esa misma mañana, por un ruido que yo no oí. Pedro seguía quieto del otro lado del acero. El aliento de los dos subía blanco hacia la lámpara. —Y me dijo que la midiera en otro laboratorio. No podía decirme otra cosa: lo que no se mide dos veces no existe. Me la enseñó él. La nota de *La Sonda* —Pedro bajó un segundo la vista al repasador—, con el sello de Zubiría. Ese sello lo habíamos leído los que estábamos en el pabellón. Y la figura. La que salió en los portales tenía en el pie la caja que yo agregué a mano. El archivo de la sala tenía el pie viejo. El pie lo corregí en el PDF que le mandé a él. Solo a él. Lo sabía en mayo. Me lo dijo él en su cocina: «Lo hice para protegerte». Le creí la mitad que me convenía. No le pregunté de quién. Ni si a mi papá también. Le eché la culpa a Gastón. —Del otro lado de la chapa, Gastón cebaba—. Gastón me dijo que leyera la otra columna. No la leí. Lo acusé por un usuario en un registro. Con el mío usado por otro a las tres y doce. Había alguien atrás de él. Alguien que sabe hacer que una cosa salga en veinte lugares a la vez. Acepté no saber el nombre.
+
+Las truchas pararon, todas a la vez, colgadas, mirando la pared.
+
+—Yo tampoco pregunté —dijo Pedro.
+
+Lucía apoyó las dos manos en el acero, al lado del repasador, sin tocarlo. El acero estaba a la misma temperatura que el aire y le sacaba el calor de las palmas mucho más rápido.
