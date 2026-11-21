@@ -189,7 +189,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 
 **Lo que se ocultan.**
 - **Kreimer a Lucía:** todo lo de 1995-2004; que en 1997 expuso a Raúl; que tiene H-41 en su estudio; que la sesión de las 3:12 fue suya; que filtró el borrador; el cáncer. Y lo que no se dice ni a sí mismo: que quiere que ella lo encuentre (HS-17).
-- **Lucía a Kreimer:** que lo sabe desde mayo. Nunca se lo dice: se lo hace saber con el cronómetro en cap-26.
+- **Lucía a Kreimer:** que lo sabe desde mayo. Nunca se lo dice: se lo hace saber con el cronómetro en cap-26. Le hace una sola pregunta en todo el libro, en cap-26 (alfa; evaluación de la parte-4, mejora 5): «¿A mi papá también?» (P-519, sembrada en cap-25: «Ni si a mi papá también»).
 
 **Beats.**
 | cap | beat | estado |
@@ -205,7 +205,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 22 | (A distancia.) En la cascada busca la mano de él entre las que tocaron y no está: Raúl tocaba solo. Por un momento eso la alivia. | el alivio que miente |
 | 23 | (A distancia.) "Kreimer se la llevó." | — |
 | 25 | (A distancia.) Hace en voz alta, delante de Pedro, la cuenta que no hizo en mayo; lo que la quiebra es "Lo sabía". Sale hacia Dina Huapi con la llave de la cinta verde. | — |
-| 26 | Dina Huapi: H-41 abierta y la pila para quemar; "Querida."; él limpia los anteojos; ella pone el cronómetro de Raúl sobre el escritorio y lo hace andar: "Tenés lo que tarde en irme."; "Ernesto. Vino Lucía."; ella se lleva lo de su padre y deja la copia de 2003 en la caja. | ruptura |
+| 26 | Dina Huapi: H-41 abierta y la pila para quemar; "Querida."; él limpia los anteojos; ella pone el cronómetro de Raúl sobre el escritorio y lo hace andar: "Tenés lo que tarde en irme."; "Ernesto. Vino Lucía."; con el cronómetro andando, «¿A mi papá también?»; él empieza una anécdota, ve el cronómetro y dice «Sí.» (alfa; evaluación de la parte-4); ella se lleva lo de su padre y deja la copia de 2003 en la caja. Él no le ofrece nada. | ruptura |
 | 32 | (Lateral, POV Pedro.) Kreimer en la orilla, con Olaciregui, limpiando los anteojos; Pedro lo reconoce por la mano del sobre. | — |
 | 33 | 01:10: él deja la lapicera de la retractación sobre la piedra blanca y toma un turno en el agua; ella anota la hora y no le dice nada. | sin palabras |
 | 35 | La visita del 29: él limpia los anteojos y no se explica; pregunta cuánto le cobró el turno ("Una hora quince"); ella le deja facturas y no le dice que lo perdona. Muere el 30. | cerrada sin perdón en palabras |
