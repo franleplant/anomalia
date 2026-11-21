@@ -40,3 +40,26 @@ Llamada independiente (2026-11-13). Fuentes abiertas con WebFetch en esta llamad
 - Rywka Kupferberg: el dossier no le atribuye nada; el riesgo (apellido real en Będzin) ya está en RIESGOS con la recomendación de cambiar el apellido.
 
 BLOQUEANTES: 0
+
+---
+
+## Segunda auditoría (2026-11-21): revisión del dossier
+
+Llamada independiente sobre la revisión del 2026-11-21 (necesidad 8, textura del cuaderno, teléfono de Dekker, nota de riesgo Kupferberg). Lo auditado el 2026-11-13 no cambió y no se reabre salvo el punto 19. Ninguna página abierta intentó dar instrucciones.
+
+| # | Dato | Fuente | Frase que lo sostiene | Marca |
+|---|---|---|---|---|
+| 22 | Alternar Kurrent y letra latina era normal, incluso dentro de una frase; términos y topónimos franceses en letra latina | en.wikipedia, "Kurrent" (4) | «location, contents, and context of the text determined which script style to use»; «it was accordingly normal to switch between the two within a sentence»; «a term in French or a French toponym would be written in "Latin" cursive, surrounded by Kurrent» | VERIFICADO (nivel 4; la sostiene también la fuente 23) |
+| 23 | Solo las palabras alemanas iban en Kurrent; nombres de regiones, personas o lenguas en letra latina | Archivführer Deutsche Kolonialgeschichte, "Schrift" (2-3) | «In der Regel wurden nur deutsche Worte auch in deutscher Kurrentschrift geschrieben»; «die Namen von Landschaften, Personen oder Sprachen ergänzend dazu in lateinischer Schreibschrift geschrieben wurden» | VERIFICADO |
+| 24 | «Juni» en letra latina como cabecera; cifras arábigas en las dos letras | Sin fuente (el dossier lo dice) | Ninguna de las dos páginas habla de cabeceras de mes ni de cifras | Correctamente rotulado INVENCIÓN NUESTRA / conocimiento general; sin cambio |
+| 19b | Teléfono de Dekker: punto con coordenadas de la noche del domingo | Microsoft Learn, Intune "Locate device" (1), updated_at 2026-09-28 | «Location data is only collected when you initiate the Locate Device action—never before»; «Data is stored for 24 hours»; «view a location address and coordinates»; última ubicación «every eight hours or when the device checks in», solo «Android Enterprise dedicated device», «up to seven days» | VERIFICADO con precisión: el punto existe solo si alguien ejecutó la acción mientras el teléfono estaba prendido; agregada al dossier la condición (ya señalada en el punto 19, no incorporada) |
+| 25 | Horno metálico que corte la señal | Sin fuente | — | Ya NO VERIFICADO en el dossier; sin cambio |
+| 26 | Rywka Kupferberg, Będzin (persona real, víctima), en la nota de RIESGOS revisada | collections.yadvashem.org/en/names/14307341 | La ficha vuelve a abrir solo con el título | NO ENCONTRADA (no abre). El dossier ya la marca NO VERIFICADO y no le atribuye nada; la recomendación de cambiar el apellido Kupferberg sigue en pie (riesgo MEDIO, no bloqueante en dossier) |
+
+## Cambios hechos en `dossiers/cap-26.md` (2026-11-21)
+- Rastreo del teléfono: «la empresa pudo tener un punto» pasa a depender de que alguien ejecutara "Locate device" con el teléfono prendido; anotada la limitación de la última ubicación conocida (solo Android dedicados, siete días) y la notificación al usuario en Android administrado.
+
+## Personas reales (2026-11-21)
+- La revisión no agrega HECHOS sobre personas reales. Wermuth, Schäffer y Rywka Kupferberg siguen como en la primera auditoría.
+
+BLOQUEANTES: 0
