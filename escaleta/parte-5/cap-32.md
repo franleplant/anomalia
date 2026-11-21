@@ -100,6 +100,7 @@ Ninguno: es el primer tiempo del clímax, y lo rodean cap-31 (Nadia y Facundo co
 - **P-067** La jueza y el reconocimiento del jueves a las diez: por qué esa noche, leído por Pedro detrás de un "Seguí." sin razones.
 - **P-088** El cable de Wade: Hollis tira al malacate para que el núcleo caiga junto a la playa, donde su sonda pasó el domingo (cap-30).
 - **P-089** El agua a cinco grados: Pedro hasta la cintura. Siembra en dos tiempos: la pregunta de Pedro en cap-27 (*¿Cuánto aguanta un hombre de sesenta y cuatro en el agua a cinco grados, quieto?*) y «¿A cuánto está?» / «Cinco grados.» / «En enero, a catorce, no aguanté diez segundos.» en cap-29 (deriva de cap-29 v5, A-1 y A-10); el pago puede hacer eco de cualquiera de las dos.
+- **P-516** La barcaza mal amarrada (cap-30): de noche rola el viento al oeste y la popa, colgada del ancla, trabaja; cuando el cable se corta con el casco a medio subir, la popa se va y la rampa salta de la piedra. Pedro lo ve con las palabras de Tomás, sin citarlo entero. Es la mecánica de "la rampa cede" (beat del corte; escena grande, escalada 3); el viento no cambia el plan de Wade, lo agrava.
 - **P-105** La orden de la jueza sobre la barcaza: la Custodia carga contra una orden verificada y notificada en mano el lunes 20, y Olaciregui lo sabe (beat 8). La consecuencia penal no se usa en la caída: P-105 se paga aquí.
 
 ## Pistas
@@ -115,6 +116,8 @@ El lector aprende que el ataque de Wade es un plan y no un error: cortar el cabl
 - **Caroline** (cap-20; el helicóptero de cap-30 fue de lejos): los guantes de cuero fino, vistos desde lejos en la segunda lancha.
 - **Ibarra** (cap-30): los guantes de cuero, y que cuenta dos veces.
 - **Hollis** (cap-30): mastica chicle de nicotina (la pick-up y las lanchas «de culata» no vuelven: la Parte Tres gastó la seña; evaluación de la parte-3, mejora 4) (lo ve Pedro con los prismáticos). Pedro lee la puntería (beat 11) porque ya le vio la cuenta a ese hombre en la barranca (cap-13: el brazo que se retiró solo y «Leave it.»): sin glosa, el lector une los dos cálculos (ALTA-2 de `informes/estructura-parte-2.md`).
+- **Hollis ya vio a Pedro** (cap-30): el domingo 19 lo vio en el bote del vecino con Tomás, frente a la caleta, y lo saludó con la mano abierta. Wade sabe que Pedro está en la costa de enfrente; su presencia en la playa no lo sorprende (deriva de cap-30 v3, A-3).
+- **La requisa del retén** (cap-30): tres rodados de la caravana con armas y sus ocupantes quedaron a disposición de la fiscalía; lo que arma a Funes en la huella es lo que la requisa no encontró (deriva de cap-30 v3, A-7).
 - **La mano abierta de Javier sobre la astilla tapada, encima de la lata** (cap-02): el recuerdo que Pedro tiene al ver a los contratados.
 
 ## Exposición

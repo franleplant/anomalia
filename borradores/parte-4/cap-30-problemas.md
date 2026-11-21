@@ -1,0 +1,10 @@
+# cap-30: problemas (v1)
+
+Ninguno de trama. Puntos para continuidad y el arquitecto, sin solución improvisada:
+
+1. **Pedro en Melipal el viernes a la medianoche.** La ficha (beat 1) lo pone en la cocina de Lucía, sacándole el teléfono. La foto de hilos después de cap-29 («Para el próximo capítulo») dice «él no estaba en la casa de Lucía el viernes», pero la página de cap-29 no lo dice: la coda no lo nombra. Seguí la ficha con lo mínimo («Había entrado a la cocina en medias»), sin decir dónde dormía. Si continuidad fija lo contrario, la apertura cambia.
+2. **«Que no abra con una llamada»** (foto de cap-29) contra la apertura en continuación directa de la ficha. Abre con un acto de Pedro sobre una llamada ya en curso, sin el timbre; la línea de cierre de cap-29 no se repite.
+3. **El fijo del vecino contra cap-23.** En cap-23 el vecino «Subí a la ruta. Acá el teléfono no agarra.» para llamar a los bomberos. Si en la pared había un fijo de disco, la página de cap-23 (o una línea futura) necesita la razón (la línea cortada esa noche, por ejemplo). No lo resolví en cap-30.
+4. **Prefectura de noche** (dossier, PROPUESTA 2). La página no dice que Prefectura no navega de noche: dice que verifica de día y vuelve a su puerto, y que Gendarmería no tiene gente para la noche. Vale para `final.md` §2 y cap-32 si se adopta la propuesta.
+5. **Detalles nuevos para registrar o vetar:** Olaciregui tomó el té en la cocina de Tomás «todos los mayos desde que vos eras cadete» (acompañante desde 1980); «Yo les limpiaba el marco» (devuelve «los de la guerra eran retratos», cap-04; RV-10); Malena: «El padrino no me contestó. Siempre me contesta.» (R-18; no dice el almuerzo); «Ochenta años tuvo tu viejo esa lata en un ropero, y nadie se la pidió» (P-152; compatible con la revisión de 1970, que miró y no pidió); el americano saluda al bote con la mano abierta; Lucía tiene el número del fijo por la llamada de Tomás; Ismael quiere hablar con Lucía «mañana» (martes 21).
+6. **Extensión:** unas 4.050 palabras, 74 % de la ficha; elegido corto (estilo 2.8).
