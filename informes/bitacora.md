@@ -301,3 +301,6 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-11-22 10:39 · cap-32: cerrado con v5 (3835 palabras)
 - 2026-11-22 11:00 · cap-32: cerrado con v11 (3813 palabras)
 - 2026-11-22 11:06 · cap-32: pasos de cierre hechos (Borrador)
+- 2026-11-22 11:39 · FALLA borradores/parte-5/cap-33-v4-mecanico.md: falta la línea final CORREGIR (después de rehacerlo)
+- 2026-11-22 11:44 · cap-31: cerrado con v17 (2886 palabras)
+- 2026-11-22 11:45 · cap-31: pasos de cierre hechos (Borrador)
