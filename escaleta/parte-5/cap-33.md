@@ -147,6 +147,8 @@ El lector aprende que Olaciregui prefiere que el núcleo termine en manos de Wad
 - **El cronómetro de Raúl**: pasa a la mano de Gastón a las 22:24 y vuelve a la de Lucía a las 00:14, con la planilla (una sola mención cada vez: la manía aparece cuando hace algo).
 - **El agua lisa como un vidrio** (cap-00, cap-32): no vuelve en este capítulo con esas palabras; el palmo es "quieto".
 - **Los guantes de Ibarra** (cap-10, P-079): la única vez que se le vio la mano fue en cap-10; a las 02:07 se acomoda el guante, no se lo saca.
+- **El bote del vecino es la lancha** (cap-31; deriva de cap-31 v5, A-1): la lancha de fibra con fuera de borda; «el bote» de esta ficha es esa lancha, no el bote de remos del muelle.
+- **Gastón llegó por la senda** (deriva de cap-31 v5, A-3): lo bajó el vecino en la camioneta; la estación registra sola en el patio del vecino toda la noche (P-504).
 
 ## Exposición
 - **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): diez minutos por mano. Las horas de la planilla (la letra de Gastón) entran como documento, no como prosa de Lucía. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.

@@ -291,3 +291,8 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-11-21 18:49 · cap-30: pasos de cierre hechos (Borrador)
 - 2026-11-21 19:19 · 1 promesas con texto escrito y sin ancla en el ledger
 - 2026-11-21 20:10 · fin borrador parte-4 · 364 agentes
+- 2026-11-21 20:11 · inicio borrador parte-5 · estimación ~395 agentes
+- 2026-11-21 20:56 · cap-31: cerrado con v6 (3145 palabras)
+- 2026-11-21 21:24 · cap-31: cerrado con v12 (3131 palabras)
+- 2026-11-21 21:29 · cap-31: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
+- 2026-11-21 21:29 · cap-31: pasos de cierre hechos (Borrador)

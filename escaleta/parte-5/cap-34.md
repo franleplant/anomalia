@@ -140,6 +140,8 @@ La peregrina de Cosquín, al alba, que no sabe el nombre de nadie y se lo pregun
 - **Ibarra**: los guantes de cuero; revisa dos veces.
 - **Ismael**: "Eran muertos. No eran ángeles." (el beat de R-15 que en `relaciones.md` era de cap-33 cae acá, al volver; ver decisiones).
 - **"Sin novedad, señor"**: la frase de Javier (cap-00, cap-02) y de la nota de 1984 (epígrafe de cap-18).
+- **El bote del vecino es la lancha** (cap-31; deriva de cap-31 v5, A-1): todos los viajes de esta ficha los hace la lancha de fibra con fuera de borda; el bote de remos quedó en el muelle del vecino.
+- **La condición del retén** (cap-31; deriva de cap-31 v5, A-2): «Los colectivos pasan con los choferes descansados, hasta el estacionamiento de la senda del Parque, y de ahí caminando.» y, si aparece un fierro en la senda, vuelven todos. Los fierros llegaron por la huella, de noche, y nadie pudo volver: se cobra en la línea de Facundo sobre Gendarmería, como un eco de media frase («vuelven todos»), sin explicar.
 
 ## Exposición
 - **NECESARIO 1.** La clausura: Ibarra aplica la orden de 1953 sin tocar nada; las cargas tiran la ladera sobre la playa. Vía: **hallazgo** (el lugar vacío, la piedra suelta en la ladera a oscuras, el estallido, Pedro que sabe el croquis de memoria).
