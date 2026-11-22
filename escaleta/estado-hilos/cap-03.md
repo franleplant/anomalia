@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-03
 
-Foto del estado del libro **después de cap-03** («El tercer plato»), sobre el texto cerrado en `capitulos/cap-03.md` (v6, ficha de la tercera reescritura del 2026-11-05). Solo lo que está en página; lo que todavía no se reveló no entra.
+Foto del estado del libro **después de cap-03** («El tercer plato»), sobre el texto cerrado en `capitulos/cap-03.md` (v6, ficha de la tercera reescritura del 2026-11-05; recerrado el 2026-11-22 en la alfa con las correcciones de v10: ver «Recierre» al final). Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
 
@@ -14,7 +14,7 @@ Foto del estado del libro **después de cap-03** («El tercer plato»), sobre el
 | H-06 Wade Meridian | No empezó | — |
 | H-07 El Umbral | No empezó | — |
 | H-08 La cortina de Hitler | Epígrafe de cap-03 (memo serial 9: las declaraciones del U-530, las horas perdidas, *Filed for color.*); la página no la toca | 0 |
-| H-09 Raúl y 2003 | Se mueve: Kreimer sobre Raúl joven (la llave de la sala, la hora en cada renglón, «Medía mejor que todos nosotros»); Susana: «No estaba borracho las primeras noches», «Sobrio, Lucía.»; la pausa de 1997 (el teléfono del Balseiro, «descompuesto», cortada); «la comisión», nombrada por Susana y esquivada dos veces por Lucía. Qué hizo Lucía en 2003 no está en página | 0 |
+| H-09 Raúl y 2003 | Se mueve: Kreimer sobre Raúl joven (la llave de la sala, la hora en cada renglón, «Medía mejor que todos nosotros»); Susana: «No estaba borracho las primeras noches», «Sobrio, Lucía.»; la pausa de 1997 (el teléfono del Balseiro: «decía que su papá estaba descompuesto, que no podía atender.»); «la comisión», nombrada por Susana y esquivada dos veces por Lucía. Qué hizo Lucía en 2003 no está en página | 0 |
 | H-10 Pedro y la Armada | Sin mover (Pedro solo llama) | 1 |
 | H-11 La Anomalía | Nombrada por primera vez, en broma: se muda al oeste, «un día se va a pasar la cordillera» | 0 |
 | H-12 Hanna y los nombres | Sin mover | 1 |
@@ -67,7 +67,7 @@ Foto del estado del libro **después de cap-03** («El tercer plato»), sobre el
 
 Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-02 siguen en sus fotos.
 
-- **Lucía** (cap-03): «No te pedí un consejo —dijo ella—. Te pedí el error.» / «Fue un experimento. Dio negativo.» / «Calienta y te puede matar. Las dos cosas a la vez, mamá. ¡Las dos!» Coincide (frases cortas, cifras, la estufa dicha con datos); la exclamación es la pérdida de control prevista. Sin cronómetro en el capítulo (la manía es una vez por capítulo: NOTA, no alerta).
+- **Lucía** (cap-03): «No te pedí un consejo —dijo ella—. Te pedí el error.» / «Fue un experimento. Dio negativo.» / «Peor.» / «Calienta y te puede matar. Las dos cosas a la vez, mamá. ¡Las dos!» Coincide (frases cortas, cifras, la estufa dicha con datos); la exclamación es la pérdida de control prevista. Sin cronómetro en el capítulo (la manía es una vez por capítulo: NOTA, no alerta).
 - **Kreimer** (cap-03): «Medilo en otro laboratorio.» / «Sí. Por eso te las di.» / «Nosotros les medimos gratis durante veinte años; nos deben.» Coincide: «nosotros» por el Centro, «querida» una sola vez en la escena, sin apócrifos, habla de Raúl joven.
 - **Gastón** (cap-03): «La Anomalía se muda al oeste, veinte kilómetros por año, como media Buenos Aires en enero.» / «Detalle de porteño.» / «Justamente. Me quejo con vos.» Coincide: humor conspirativo, la mano que arrastra el mapa, la campera roja, la estación en el baúl desde marzo.
 - **Susana** (cap-03): «Ya sé contar, Lucía. Fui maestra treinta y un años.» / «Sobrio, Lucía.» / «Abrigate. Está feo.» Coincide: termina la frase de Lucía («…antes de fin del mes que viene, ya sé»), ofrece comida («Comé pan»), dice *tu padre* y nunca *Raúl*.
@@ -151,7 +151,7 @@ Lucía empuja y calla a la vez: corta la muestra y la manda a otra mano, guarda 
 | la sala del TOF-SIMS | cap-03, escena 5 |
 | todo lo de cap-00 | cap-00 |
 
-Capítulos desde el último respiro: 0 (el mate: «Media Buenos Aires en enero se va a la costa», «saliste a los diez segundos», «Tengo cara de lunes.»).
+Capítulos desde el último respiro: 0 (el mate: «Media Buenos Aires en enero se va a la costa», «saliste a los diez segundos», «Tengo cara de lunes.» / «Es martes.» / «Peor.»).
 
 ## Apertura y cierre
 
@@ -184,3 +184,14 @@ Sobre v6. Retoma los AJUSTA de `borradores/parte-1/cap-03-v1-continuidad.md`, co
 - Constituyentes devuelve S-114-B el martes 28.
 - No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-03.md`.
 - Anclas de cap-03 en el ledger, cotejadas con v6 (`libro.py siembras`: 0 perdidas, 0 sin ancla): P-002, P-013, P-014 (progreso), P-015 (vis. 2), P-016, P-034, P-042, P-058, P-089, P-104, P-113, P-142, P-146, P-147, P-154. Progresos sin ancla nueva: P-112, P-138.
+
+## Recierre (alfa, 2026-11-22)
+
+El texto cerrado cambió en cinco correcciones de forma; ninguna mueve un hilo, una fila de `quien-sabe-que.md` ni una siembra. Anclas de cap-03 cotejadas de nuevo: ninguna cita del ledger se perdió.
+
+- **R-1.** La escena de Kreimer pierde «Lucía esperó una pregunta sobre la carpeta.»; queda «Él miró la carpeta y no preguntó.» (A-2 sigue igual: Kreimer vio la carpeta, no el sobre).
+- **R-2. La pausa de 1997 ya no se corta:** «decía que su papá estaba descompuesto, que no podía atender.» Corregidos el progreso de P-013 en el ledger, H-09 y el resumen. AJUSTA: cap-12 y cap-29 pueden contar con que Lucía, a los dieciséis, mentía al Balseiro por su padre, dicho en página; las fotos posteriores no se reescriben.
+- **R-3.** En el mate, «Es martes.» / «Peor.» (antes «Por eso.», que repetía la palabra de Kreimer). Imágenes del resumen corregidas.
+- **R-4.** Los pozos de Lucía son «tres cuadrados de 20 micrones» (cifra, por la hoja de estilo); ledger P-104 alineado.
+- **R-5.** «Se levantó.» en lugar de «Ella se levantó.»: sin efecto de continuidad.
+- **Cronología (filas de cap-03, corregidas en este recierre):** lunes 20 a las 08:30 y el corte a las tres (están en página); la vuelta a Melipal «pasadas las once»; el pendrive al bolsillo del pantalón (A-9 cumplido); la llave del garaje sin bolsillo fijado en cap-03 (A-10 cumplido).

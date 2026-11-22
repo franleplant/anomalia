@@ -44,7 +44,7 @@ Lo dijo con la voz que usaba para los cumpleaños.
 
 —Por eso. —Se miró los anteojos contra la luz de la ventana—. Tu viejo, cuando yo entré, ya tenía la llave de la sala y no se la prestaba a nadie. Anotaba la hora en cada renglón. La hora en que prendía la bomba, la hora en que iba a buscar un café. Yo le decía que un día iba a anotar la hora en que se moría. —Se puso los anteojos—. Medía mejor que todos nosotros, querida. Mejor que yo, seguro.
 
-Lucía esperó una pregunta sobre la carpeta. Él miró la carpeta y no preguntó.
+Él miró la carpeta y no preguntó.
 
 —Mandámelo hoy —dijo Kreimer, ya de pie—. A la tarde llamo.
 
@@ -90,7 +90,7 @@ Gastón se rio y cebó de nuevo. Después habló de la estación que llevaba en 
 
 —Es martes.
 
-—Por eso.
+—Peor.
 
 —Leí la nota. —Le sacó el mate de la mano antes de que terminara—. «No quiso hacer declaraciones». A mí me podés hacer declaraciones. Yo no tengo diario.
 
@@ -98,7 +98,7 @@ Gastón se rio y cebó de nuevo. Después habló de la estación que llevaba en 
 
 —¿Material de Huemul? —Bajó la voz—. Avisale a la tele.
 
-Le devolvió el mate lleno. Lucía lo tomó entero, hasta que la bombilla sonó, y se lo dio vacío. Ella se levantó.
+Le devolvió el mate lleno. Lucía lo tomó entero, hasta que la bombilla sonó, y se lo dio vacío. Se levantó.
 
 —Y decile al pibe de kelvin que los martes la compartida es mía —dijo Gastón, a la espalda de ella—. Me dejó tres sesiones abiertas con sus silicios y tuve que cargar lo de Sudáfrica a mano.
 
@@ -196,7 +196,7 @@ Lucía buscó el número que cerraba la discusión y encontró el de la piedra.
 
 —Sobrio, Lucía.
 
-En el 97 Lucía tenía dieciséis años y dormía mal. En la casa de Melipal la cocina daba al pasillo, y desde la cama oía la llave en la puerta, el perchero que se movía cuando él colgaba el sobretodo, la pregunta en voz baja: «¿Qué hora es?». A la mañana sonaba el teléfono, y era del Balseiro. Ella levantaba el tubo antes que su madre y decía que su papá estaba descompuesto, que
+En el 97 Lucía tenía dieciséis años y dormía mal. En la casa de Melipal la cocina daba al pasillo, y desde la cama oía la llave en la puerta, el perchero que se movía cuando él colgaba el sobretodo, la pregunta en voz baja: «¿Qué hora es?». A la mañana sonaba el teléfono, y era del Balseiro. Ella levantaba el tubo antes que su madre y decía que su papá estaba descompuesto, que no podía atender.
 
 —Cuando lo llamaron de la comisión —dijo Susana—, yo…
 
@@ -250,7 +250,7 @@ El miércoles llegó a la sala del TOF-SIMS a las siete y cuarenta, todavía de 
 
 Sacó la lámina del desecador. Estaba en su hueco, con la cara pulida hacia arriba, como la dejaba ella. La sílica estaba azul. Montó la muestra en el microscopio, buscó la inclusión con el objetivo chico y cambió al grande.
 
-El grano ocupaba el centro de la pantalla, oscuro sobre la roca clara. Ahí estaban sus pozos, tres cuadrados de veinte micrones, donde los había dejado. Junto al tercero había un cuarto.
+El grano ocupaba el centro de la pantalla, oscuro sobre la roca clara. Ahí estaban sus pozos, tres cuadrados de 20 micrones, donde los había dejado. Junto al tercero había un cuarto.
 
 Lucía lo miró sin tocar nada. Contra la escala, a ojo, tenía el mismo lado que los suyos. Giró el foco para traer el fondo de sus pozos y lo tuvo nítido. Para traer el del cuarto tuvo que seguir girando. No lo midió.
 
