@@ -62,7 +62,7 @@ def marcas_ia(t):
 def campos(t):
     d = {}
     for k in ('BLOQUEANTES', 'CORREGIR', 'GRAVES', 'AJUSTA'):
-        m = re.findall(r'^\W*' + k + r'\W*:\s*(\d+)', t, re.M)
+        m = re.findall(r'^\W*(?:total\W*:?\s*)?' + k + r'\W*:\s*(\d+)', t, re.M | re.I)
         if m:
             d[k.lower()] = int(m[-1])
     m = re.findall(r'^\W*ANCLAS\W*:\s*5\s*=\s*(\d+)', t, re.M | re.I)
