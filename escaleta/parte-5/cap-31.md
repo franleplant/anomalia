@@ -97,7 +97,7 @@ Ninguna. Es la víspera de EG-5 (caps. 32 a 34); prepara su geografía (el croqu
 - **Progreso de P-067** La jueza y el reconocimiento de las diez como plazo del plan.
 - **Progreso de P-068** La rampa y las eslingas, en el plan de Valeria sobre la mesa.
 - **Progreso de P-026** El croquis de las tres cargas, leído por Lucía.
-- **P-504** (bloque de la Parte Cinco) **La estación magnética de Gastón frente al Brazo**: Gastón atornilla el trípode en el patio del vecino, frente a la ceniza, y dice que el pronóstico está "quieto como un domingo" (progreso: cap-33, "Kp 0"; pago: cap-37, la caída local de las 2:14, sin explicación natural, que desarma PF-12; consecuencia: cap-99, la nota le llega a Abigail). Es distinta de P-035 (los lóbulos).
+- **P-504** (bloque de la Parte Cinco) **La estación magnética de Gastón frente al Brazo**: Gastón atornilla el trípode en el patio del vecino, frente a la ceniza, y dice que el pronóstico está "quieto como un domingo" (progreso: cap-33, "Kp 2. Noche de sobra quieta"; pago: cap-37, la caída local de las 2:14, sin explicación natural, que desarma PF-12; consecuencia: cap-99, la nota le llega a Abigail). Es distinta de P-035 (los lóbulos).
 - **Progreso de P-092** (el único teléfono de la costa): el vecino se queda junto al fijo con la señal de las tres linternas (pago: cap-33 y cap-34).
 
 ## Promesas que paga

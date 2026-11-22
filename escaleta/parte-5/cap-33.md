@@ -78,7 +78,7 @@ La playa de la galería sobre el Brazo Última Esperanza; miércoles 22 de julio
 - **Conmoción** en el beat 11: "Me acuerdo de todo", dicho a un hombre que no lo oye, paga cap-06 («Le preguntaban, y él no se acordaba de nada, y el año pasaba.»: su versión oficial, que esta línea desmiente) y cap-14 ("¿Se acuerda de algo, don Tomás?") y cap-27 (el último té en vaso de plástico). Medio: la omisión (nadie le contesta).
 
 ## Respiro
-La peregrina de Cosquín, setenta años, que reparte mate entre turnos a gente cuyo nombre no sabe y les pregunta a todos si es dulce o amargo. Y la letra de Gastón en los huecos de la planilla: anota las horas con la precisión de un geofísico y, al lado de una, "Kp 0. Noche de sobra quieta.", que Lucía lee al volver.
+La peregrina de Cosquín, setenta años, que reparte mate entre turnos a gente cuyo nombre no sabe y les pregunta a todos si es dulce o amargo. Y la letra de Gastón en los huecos de la planilla: anota las horas con la precisión de un geofísico y, al lado de una, "Kp 2. Noche de sobra quieta", que Lucía lee al volver (deriva de cap-33 v3, A-1: manda la página y el dossier, GFZ).
 
 ## Relaciones
 - **R-01 Lucía y Pedro:** ella lo releva primera; él queda ausente dos horas veinte y ella anota su tiempo. Estado: relevo.
@@ -106,7 +106,7 @@ La peregrina de Cosquín, setenta años, que reparte mate entre turnos a gente c
 ## Promesas que siembra
 - **P-070** Los testimonios de la playa: casi todos vuelven contando a la muchacha que dice nombres; una peregrina joven del Umbral, "una señora que cantaba, en una casa con galería" (pago: cap-36, cap-99).
 - **Progreso de P-078** (la piedra del Umbral, en el bolsillo de Funes cuando agarra a Nadia; pago: cap-38).
-- **Progreso de P-504** (la estación de Gastón): "Kp 0. Noche de sobra quieta.", en la letra de Gastón.
+- **Progreso de P-504** (la estación de Gastón): "Kp 2. Noche de sobra quieta", en la letra de Gastón.
 - **Progreso de P-007 y P-043** (Hanna y los nombres en primer plano para casi todos, sin nombres enteros), **P-028 y P-029** (la cadena al soltar, el reparto), **P-026** (Ibarra sube a las cargas a oscuras).
 
 ## Promesas que paga
@@ -144,7 +144,7 @@ El lector aprende que Olaciregui prefiere que el núcleo termine en manos de Wad
 - **Hollis**: el chicle de nicotina; quieto por primera vez, sin tocar nada (R15: lo mira para cuidar a Caroline).
 - **Caroline**: los guantes de cuero fino, que se saca.
 - **La piedra marcada con la linterna en la cámara** (cap-22): Lucía cuenta seis pasos como entonces.
-- **El cronómetro de Raúl**: pasa a la mano de Gastón a las 22:24 y vuelve a la de Lucía a las 00:14, con la planilla (una sola mención cada vez: la manía aparece cuando hace algo).
+- **El cronómetro de Raúl**: pasa a la mano de Gastón a las 22:24 y en página no vuelve a la de Lucía (deriva de cap-33 v3, A-2: a las 00:14 vuelve solo la planilla; cap-34 se lo devuelve en el gesto).
 - **El agua lisa como un vidrio** (cap-00, cap-32): no vuelve en este capítulo con esas palabras; el palmo es "quieto".
 - **Los guantes de Ibarra** (cap-10, P-079): la única vez que se le vio la mano fue en cap-10; a las 02:07 se acomoda el guante, no se lo saca.
 - **El bote del vecino es la lancha** (cap-31; deriva de cap-31 v5, A-1): la lancha de fibra con fuera de borda; «el bote» de esta ficha es esa lancha, no el bote de remos del muelle.
@@ -159,7 +159,7 @@ El lector aprende que Olaciregui prefiere que el núcleo termine en manos de Wad
 - **NECESARIO 1.** Por qué no se lo puede atar ni sacar de noche: liso, sobre el labio, cualquier tirón de costado lo vuelca; malacate sin cable, rampa rota; solo desde abajo, con luz y buzos. Vía: **conflicto** (Ibarra grita eslingas; Pedro, desde el agua, le contesta; la eslinga que resbala).
 - **NECESARIO 2.** Dejar que se hunda es dárselo a Wade, que lo saca de la Anomalía y lo duerme. Vía: **discusión** (las ofertas de Olaciregui y Caroline, y la respuesta de Lucía).
 - **NECESARIO 3.** El relevo y el radio: diez minutos por mano; la palma; pedir antes de que el otro suelte; los ausentes y los fogones hasta la piedra blanca; la franja bajo la ladera vacía; el que trabaja no mira. Vía: **la cuenta en voz alta**, con la planilla y el croquis en la mano, interrumpida por Valeria subiendo al túnel. La planilla vive en la mano de Lucía, no en la prosa: ninguna tabla en el texto (`final.md` §12).
-- TEXTURA: la nota de Gastón "Kp 0"; la barcaza escorada; el suero colgado de un remo.
+- TEXTURA: la nota de Gastón "Kp 2"; la barcaza escorada; el suero colgado de un remo.
 
 ## Reglas del objeto en juego
 - **R14 y su corolario, el relevo** (mostrado en cap-13, probado en cap-29): resuelve. **R2** y la regla de bolsillo: Lucía sabe el costo antes de entrar (cap-09 a cap-29, cap-27).
