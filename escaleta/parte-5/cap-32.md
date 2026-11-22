@@ -14,7 +14,7 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de 
 Miércoles 22 de julio de 2026, de las 19:15 a las 22:12. El Brazo Última Esperanza: primero el agua frente a la playa de la galería, en el bote del vecino; después la playa.
 - Detalles de `lugares.md` §3 y §5 (no repetir en cap-33 ni cap-34): **el lago de noche sin luces, sin horizonte**; **la ladera con la tierra suelta que no es del lugar y las raíces cortadas**, a la luz de los reflectores de la obra; **el generador** que tapa todo ruido; **la rampa de la barcaza** bajada sobre el canto rodado; las velas que aparecen en el borde del bosque.
 - Qué hace el lugar: **amenaza y trampa**. La playa es una franja angosta entre el agua y una ladera minada; a pocos metros de la orilla la costa cae a pique (P-065). Desde el agua, a oscuras, se ve todo lo iluminado y nadie los ve a ellos: el lago es el puesto de guardia de Pedro hasta que baja a tierra.
-- Clima: nieva fino desde el anochecer; la luna, cerca del cuarto creciente, todavía arriba entre las nubes (se pone hacia la medianoche); agua a cinco grados; el sol se puso a las 18:43.
+- Clima: nevó de madrugada y a la mañana (HECHO, `dossiers/cap-32.md`); la tarde y el anochecer, secos; vuelve a nevar en página a las 22:12, al final del capítulo (deriva de cap-32 v4, A-2); la luna, cerca del cuarto creciente, todavía arriba entre las nubes (se pone hacia la medianoche); agua a cinco grados; el sol se puso a las 18:43.
 
 ## Extensión objetivo
 **Extensión objetivo**: 6.000 palabras
@@ -82,7 +82,7 @@ Ninguno: es el primer tiempo del clímax, y lo rodean cap-31 (Nadia y Facundo co
 - **Secuencia y escaladas.** (1) La bajada: los contratados con la cara vuelta, uno que cae ausente; Ibarra con los tres cajones. (2) La rampa ocupada: las velas bajan a la franja; Olaciregui ordena seguir izando delante de trescientos. (3) El corte del cable: Hollis tira al malacate a propósito; el casco se desliza por la línea vacía y entra al agua hasta el labio.
 - **Vuelco.** Pedro en el agua: el gesto de su padre, con la promesa rota.
 - **Regla del objeto en juego y su costo.** R15 (mirar cobra: el contratado; Pedro que no mira el casco y lo deja al oído de Tomás); R5 y R19 (la quietud; la eslinga no lo sostiene, hace falta una mano que lo vea); costo de Pedro: 12 minutos sostenidos, 2 h 20 de ausencia al soltar (se paga en cap-33).
-- **Imagen que se lleva el lector.** La mano desnuda de un hombre de sesenta y cuatro años en el borde de un casco gris oscuro, el agua a la cintura, y alrededor de la mano un palmo de agua lisa como un vidrio mientras la nieve cae en el resto del lago.
+- **Imagen que se lleva el lector.** La mano desnuda de un hombre de sesenta y cuatro años en el borde de un casco gris oscuro, el agua a la cintura, y alrededor de la mano un palmo de agua quieta como la dársena del puerto (eco de cap-00; «lisa como un vidrio» lo prohíbe `biblia/estilo.md`: deriva de cap-32 v4, N-10) mientras vuelve a nevar sobre el resto del lago.
 
 ## Promesas que siembra
 - Ninguna nueva. Todo el capítulo es progreso y pago.
@@ -125,7 +125,7 @@ El lector aprende que el ataque de Wade es un plan y no un error: cortar el cabl
 - **El bote del vecino es la lancha** (cap-31; deriva de cap-31 v5, A-1): la lancha de fibra del vecino, con fuera de borda, que pasó el invierno en el galpón; el bote de remos queda amarrado en el muelle. «Chalecos tengo tres.»: en la lancha van Tomás al timón, Lucía y Pedro («Usted, él y yo»), con un chaleco cada uno.
 - **Cómo llega Gastón a la playa** (cap-31; deriva de cap-31 v5, A-3): el martes se quedó en el Brazo con la estación y sin auto (Lucía volvió al ahumadero en el suyo). El miércoles deja la estación registrando sola con la batería de auto y el vecino lo baja en la camioneta hasta el estacionamiento de la senda, antes de volver a su casa a esperar las linternas (cap-34: llama del fijo a las 22:35); de ahí camina con los peregrinos. Fuera de página; si la página lo ubica, media cláusula.
 - **El teléfono de Malena graba** (cap-27, cap-31; deriva de cap-31 v5, A-7): en la mesa del ahumadero el plan (la hora, las velas, la lancha) se dijo después de que ella cortó. Esta noche nadie trata su presencia en la playa como secreto ni le pide que apague el teléfono.
-- **La nevada** (deriva de cap-31 v5, N-5): ningún capítulo la anunció. Empieza en página al final de este capítulo, con los primeros copos sobre el agua y sin pronóstico; si alguien la ve venir, es Tomás, en una línea y sin explicar.
+- **La nevada** (deriva de cap-31 v5, N-5; deriva de cap-32 v4, A-2): ningún capítulo la anunció. Nevó de madrugada (HECHO); en página **vuelve** al final de este capítulo, con los primeros copos sobre el agua («Volvió a nevar.»); si alguien la ve venir, es Tomás, en una línea y sin explicar.
 
 ## Exposición
 - **NECESARIO 1.** Por qué esa noche y por qué la Custodia sigue: la jueza llega a las diez con buzos; hundido, nadie prueba qué era; con la jueza frente a dos muertos y un casco, se prueba todo. Vía: **conflicto** (Olaciregui ordena "Seguí." sin explicarlo; Pedro lee la razón en una línea de pensamiento, con lo que Olaciregui le dijo en cap-30, y le contesta que con la rampa ocupada no se zarpa).
