@@ -194,6 +194,19 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Huntsville | Huntsville | adonde Caroline dice que se lleva el casco si se va al fondo | cap-33 | — |
 | Alabama | «un depósito de Alabama» | adonde, según Olaciregui, se lo llevan «los yanquis» | cap-33 | — |
 | el peregrino de barba; el peregrino flaco | el peregrino de barba; un peregrino flaco | el que sostiene cuando toca Caroline; el que parte la leña para Facundo | cap-33 | sin nombres |
+| Male | «Male» | Malena, en boca de Pedro | cap-34 | primera vez en el libro: «—Ya salimos, Male —le dijo.»; sin tilde |
+| la tierra caída; la loma | la tierra caída; «una loma de tierra con raíces para arriba» | la masa de la ladera caída sobre la franja, entre el radio y la playa del costado; al pie, una franja de agua por la cintura que se vadea | cap-34 | «Por la franja ya no se pasaba» |
+| el oficial (de Prefectura) | el oficial; «uno joven, de anteojos, con una libreta de tapa dura y un lápiz» | el que escribe el parte de Pedro en la playa (P-501) | cap-34 | sin nombre; «el oficial» en la narración; trata a Pedro de «señor» |
+| el de más grado | el de más grado | el prefecto que quiere llevarse a Pedro en la primera lancha y llama al oficial | cap-34 | sin nombre ni grado en página |
+| la grúa (del pontón) | el pontón con la grúa | la que saca el casco del agua con dos eslingas, a la mañana | cap-34 | ver «el pontón» (cap-28) |
+| los buzos | «los buzos de traje negro» | los de Prefectura, para el reconocimiento | cap-34 | — |
+| la camilla de troncos | «una camilla hecha con dos troncos blanqueados y una manta atada» | donde llevan a Pedro desde la madrugada; Prefectura trae después «una camilla de verdad» | cap-34 | — |
+| contraalmirante (R) | «contraalmirante retirado» (dicho); «contraalmirante (R)» (escrito) | el grado de Olaciregui en el parte de Pedro | cap-34 | primera vez en página; el oficial lo escribe «con letra de imprenta» |
+| voladura | «Voladura. Ponga voladura.» | lo que Pedro hace escribir en lugar de «Derrumbe» | cap-34 | — |
+| «Al tiro» | «Al tiro, caballero.» | Tomás a Pedro, al mandarlo con Malena | cap-34 | giro chilote de su voz |
+| la enfermera (Nadia) | «la enfermera» | Nadia, en boca de la teniente («La enfermera dijo los que tiemblan, de este lado.») y de Pedro («La enfermera es testigo.») | cap-34 | en cap-34, «la doctora» es Lucía, nunca Nadia (deriva de cap-34 v3, P-3) |
+| la doctora Etchart | «la doctora Etchart» | Lucía, en boca de Pedro ante el oficial de Prefectura (las horas, «en una planilla») | cap-34 | — |
+| los del portón | «Los del portón» | la consigna de Gendarmería del portón (cap-29), en boca de Facundo: «pidieron gente por radio» | cap-34 | que oyó los tiros no consta en página (deriva de cap-34 v3, A-6) |
 | tu física; mi ahijada | «tu física»; «mi ahijada» | Lucía y Malena, en boca de Olaciregui a Pedro | cap-30 | a Javier, «tu viejo» |
 | la persiana del galpón de buzos | «la persiana» (de chapa, del frente del galpón de buzos) | INVENCIÓN nuestra, del edificio y no del testimonio: baja en cap-28 (desde la banquina; Pedro no la mira); en cap-30 Olaciregui: «Cuando del otro lado de la persiana empezó a hablar aquel hombre, no te diste vuelta.»; en cap-36, a la espalda de Pedro | cap-28 y cap-30 (beta) | reemplaza a «el muchacho de la persiana» (`decisiones.md` 2026-11-21, ALTA-2): el testigo real de 1984 no recibe ningún rasgo, ni la edad; «aquel hombre». Hasta la beta, el texto de cap-30 dice todavía «el muchacho de la persiana». NO VERIFICADO que la persiana no figure en el testimonio ni en las fotos de la CONADEP (pedido al investigador, cap-28 y cap-30, Necesidades) |
 | Considerable baggage | «Considerable baggage» | el título de la nota de Malena sobre MARINO, del memo del 14/8/1945 (P-122) | cap-30 | en la página, sin cursiva, entre comillas; Malena lo traduce: «El equipaje considerable.» |

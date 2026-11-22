@@ -119,6 +119,7 @@ La Lista es verosímil y es el único registro que existe de esas doscientas onc
 - **La carta náutica vieja de Pedro con la declinación de 1945** (`lugares.md` §9; cap-13).
 - **El pañuelo de Javier** (cap-00, cap-04, cap-08): la astilla vuelve en él.
 - **La copia del cuaderno de Rosa** que Rosa les dio en cap-11: llega hasta el viernes 15 de mayo («Hasta el viernes. Lo de hoy no está.»). Tiene marzo y el 28/3; no tiene la entrada del domingo 17 («Wer einen Mann…»), que está solo en el cuaderno original, copiada de la pantalla letra por letra: el alemán bien escrito, la única entrada en alemán con la grafía correcta; la traducción quedó en el traductor del teléfono de Pedro, no en la planilla. La isla del 17 tampoco está en la copia: está en la planilla de Lucía (deriva de cap-11 v1 de la reescritura, A-4).
+- **La libreta del oficial** (cap-34; deriva de cap-34 v3, A-3; lista completa en los Recordatorios de cap-35): lo que el oficial escribió a lápiz en la playa, incluido «Yáñez» deletreado y «Voladura» sobre «Derrumbe». El eco de beat 3 no cita nada que no esté en esa lista.
 
 ## Exposición
 - **NECESARIO 1.** La Lista: los que despiertan dictan los nombres; la jueza la incorpora a la causa e imputa a Lucía. Vía: **hallazgo** en escena (la mujer que pide agua y dice un nombre; el cuaderno de Nadia) y **conflicto** breve (la jueza en la puerta).

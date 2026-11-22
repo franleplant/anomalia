@@ -282,7 +282,7 @@ El Estado no es cómplice ni salvador: llega cuando puede (`facciones.md` §4.3)
 - **cap-30.** El retén de Gendarmería por las armas de Funes; el acta de la consigna (candado, nadie); la barcaza tiene permiso: la ley falla en página contestando lo que Pedro denuncia.
 - **cap-32.** Por qué esa noche: la consigna mira la huella, no la playa; "sin señal".
 - **cap-33.** "22:40 Facundo sale a pie a la ruta."
-- **cap-34.** Gendarmería a pie con Facundo a las siete; Prefectura, el pontón, los buzos y la grúa; el parte de Pedro a un oficial joven.
+- **cap-34.** Gendarmería a pie con Facundo con la primera claridad, antes que la lancha; Prefectura, el pontón, los buzos y la grúa; el parte de Pedro a un oficial joven.
 - **cap-35.** Lucía declara la astilla ante la jueza; "elemento secuestrado en la causa"; "Usted es testigo, doctora. No es perito."; el traslado al pabellón del Centro con el destacamento de la playa; las declaraciones del 28.
 - **cap-36.** La comisión del Congreso (en recuerdo); Pedro amplía su declaración; Valeria entrega el archivo; Olaciregui calla.
 - **cap-37.** La jueza niega la sesión; el oficial del parte abre la puerta sin que nadie se lo pida; Nadia frena a la policía hasta el alba.

@@ -1,237 +1,223 @@
-# Estado de los hilos después de cap-33
+# Estado de los hilos después de cap-34
 
-Foto del estado del libro **después de cap-33** («La guardia», Lucía, miércoles 22 de julio de 2026 a las 22:12 a jueves 23 hacia las 02:10; la página fija solo las horas de la planilla, de 22.30 a 02.05), sobre el texto cerrado en `capitulos/cap-33.md` (**v12**, igual a `borradores/parte-5/cap-33-v12.md` y a la v11). **Recierre (2026-11-22)**: el primer cierre fue sobre la v6; de v7 a v12 hubo solo correcciones sin juez (B-1 de `cap-33-v7-continuidad.md`: Dekker vuelve **después** de Lucía; N-1: «A ella le faltan ocho minutos.»; B-1 de `cap-33-v9-continuidad.md`: a las 00.14 la columna de la derecha solo tiene el tiempo de Lucía; uniones de párrafos de `cap-33-v10-mecanico.md`). Última revisión de continuidad: `borradores/parte-5/cap-33-v11-continuidad.md` (BLOQUEANTES 0, AJUSTA 1: la memoria del libro citaba frases que ya no están; corregidas en este recierre en el ledger, la cronología y `quien-sabe-que.md`). Antes, `cap-33-v3-continuidad.md` (BLOQUEANTES 0, AJUSTA 8) y las correcciones de v4 a v6 (`cap-33-v5-cambios.md`). Esas correcciones cortaron frases que el informe de v3 todavía citaba, y esta foto sigue la v6: no están el párrafo de `tres grupos armados` (con R2 y el frío de los viejos), `¡Al bote!` (ahora «¡A la lancha!»), `Nadie solo.`, `*my grandfather’s work*`, `La orden de las cargas la daba el jefe en el lugar` ni el renglón `00.30` de la planilla. Solo entra lo que está en página; lo que todavía no se reveló, no. `epigrafes/parte-5.md` todavía no está escrito. Cap-33 es el último capítulo cerrado en orden de lectura, así que esta foto se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-34** («El alba», Pedro, jueves 23 de julio de 2026, desde el minuto en que cierra cap-33 hasta la mañana en que la grúa saca el casco; con un párrafo de memoria desde «pasada la medianoche»), sobre el texto cerrado en `capitulos/cap-34.md` (**v10**, igual a `borradores/parte-5/cap-34-v10.md`), **recerrado tras la deriva de v3** (`decisiones.md` 2026-11-22, cap-34: P-1 a P-7 y una nota corregidas en el capítulo; A-1 y A-3 a A-6 resueltas en las fichas). Última revisión de continuidad: `borradores/parte-5/cap-34-v7-continuidad.md`; de v7 a v10, solo correcciones mecánicas sin juez (`cap-34-v9-cambios.md`: listas de tres, «se quedó», oraciones sueltas, fragmentos, cierres en negación), que no tocan datos ni anclas. La página no da ninguna hora de reloj salvo «las dos y catorce» (el reloj de Tomás y el parte), «Las cuatro menos diez» (teléfono de Gastón) y «Tres y cincuenta»: las 02:10, 02:13, 02:40, 02:55, 03:05 y 09:40 son de la ficha; Gendarmería llega «Con la primera claridad» y Prefectura «con la luz», sin hora. Solo entra lo que está en página; lo que todavía no se reveló, no. `epigrafes/parte-5.md` todavía no está escrito. Cap-34 es el último capítulo cerrado en orden de lectura, así que esta foto se copia a `escaleta/estado-hilos.md`.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | **Se mueve fuerte, sin reglas nuevas.** R14 y el relevo: «El que entra apoya la palma entera al lado de la del otro y pide lo mismo.» R18: el radio hasta la piedra blanca. R15: Malena pierde cuatro minutos; los peregrinos de las puntas, quietos; Hollis, quieto; Lucía pierde minutos sueltos sentada de espaldas al casco. R16, después de que se va Wade: «El que salía volvía antes que el anterior.» (a las 00.14 la planilla tiene solo el tiempo de Lucía: «En los renglones de abajo, la columna seguía en blanco.»). R9 y R10: Funes entra con Nadia y Olaciregui con Ismael. R3 y R14: Caroline toca y no se lo da. R7 y R20: la muchacha rapada sin nombres enteros. R19: la eslinga no agarra. Costo en página: Pedro, «2 h 20. Mano der. no cierra»; Lucía, de 22.34 a 00.14; Dekker, que entró diez minutos después que ella, «Había vuelto un rato después que ella.» (sin hora). Las demás cifras (Caroline, Funes y Nadia, Kreimer, Olaciregui e Ismael) no están en página | 0 |
-| H-02 La bitácora | Sin mover (dormancia declarada de cap-29 a cap-35) | 5 (declarada) |
-| H-03 El topo | **Se mueve**: Olaciregui le ofrece a Lucía la firma de Kreimer («Osvaldo firma acá mismo»); Kreimer tapa la lapicera cuando ella dice que no; a la 01.10, por orden de Olaciregui («La lapicera.»), la deja sobre la piedra blanca y entra al agua con el traje. No habla en todo el capítulo | 0 |
-| H-04 La galería y Tomás | **Se mueve fuerte**: le tira la campera de Pedro a Dekker; a las 00.02 amarra la lancha adentro de la piedra blanca y baja; a las dos y algo entra al agua junto a Olaciregui: «Me acuerdo de todo»; el reloj de su padre abierto, vuelto hacia la ladera. Con el agua **a las rodillas**, no a la cintura (A-7) | 0 |
-| H-05 La Custodia y la extracción | **Se mueve fuerte**: la oferta de Olaciregui; «Basta»; se calla el generador; los tres viejos armados bajan a la teniente sin un tiro; Olaciregui entra a propósito por la muñeca de Ismael; Ibarra se acomoda el guante y sube a oscuras hacia la boca (las huellas, «Arriba no había ninguna luz.»). Las cargas, solas en el túnel hasta que sube él. Nadie dice *con lo que haya adentro* | 0 |
-| H-06 Wade Meridian | **Se mueve y sale de escena**: Caroline ofrece laboratorio, clínica y Huntsville; toca («*I’m taking it*») y queda ausente; Hollis, quieto, deja de mascar; vuelven y se van en la lancha hacia la boca del Brazo. El plan de Wade (el accidente de obra) **no está en página** en ningún capítulo (A-8). La segunda lancha no tiene destino en página (N-3) | 0 |
-| H-07 El Umbral | **Se mueve fuerte**: Ismael pide el Descenso y Lucía dice que no; los peregrinos miran desde el bosque («¡Que no se duerma!») y entran a los turnos; la de Cosquín ceba mate; Ismael entra con la palma entera; Funes y seis armados en el borde del bosque desde las 23.40, sin hacer nada; Funes entra por la muñeca de Nadia con la piedra de Julián y el arma sin tocar | 0 |
-| H-08 La cortina de Hitler | Sin mover | 3 |
-| H-09 Raúl y 2003 | **Se mueve**: la rehabilitación ofrecida y rechazada («Lo de mi papá no se firma de noche en una playa, para que no lo lea nadie»); «Desde 2003 quería el nombre de su padre limpio, sin escándalo.»; el cronómetro de Raúl en la mano de Gastón | 0 |
-| H-10 Pedro y la Armada | Tenue: «Soltalo, Pedrito»; Pedro habla «para toda la playa» con voz de cubierta; «¿Quién tiene la guardia?» | 0 (tenue) |
-| H-11 La Anomalía | **Se mueve**: «Se lo lleva fuera de la Anomalía, y allá se duerme» (Lucía); «Kp 2. Noche de sobra quieta» y «Que conste que el cielo no tiene nada que ver con esto.» (Gastón) | 0 |
-| H-12 Hanna y los nombres | **Se mueve**: la muchacha rapada con el cartón para Lucía y casi todos los que vuelven; Dekker: «Era la del protocolo». Ningún nombre entero | 0 |
-| H-13 La ley | Tenue: «de día y con buzos» (Pedro); «Tampoco una jueza.» (Olaciregui) | 0 (tenue) |
-| H-14 La mujer de la bahía | **Se mueve (vis. 1)**: «Había una señora que cantaba […] En una casa con galería. De espaldas.»; Lucía no la anota | 0 |
-| H-15 La guardia | **Punto más alto**: la guardia de cuatro hecha relevo de muchos, con planilla; «¿Quién tiene la guardia?» / «Nadia» | 0 |
-| H-16 Los epígrafes | `parte-5.md` sin escribir (cap-31 a cap-33 sin epígrafe) | 3 (parte-5) |
+| H-01 El objeto y sus reglas | **Punto más alto, sin reglas nuevas.** R5 y R18 en escala: «Las piedras se pararon.» dentro; «Más allá de la piedra blanca, la ladera se vino abajo.» R19: «—Las que ve él, las ve él —dijo—. Si saca la mano, caen. Ahí.» R2: la piedra le corta la atención a Malena; Tomás habla sosteniendo. R14: Lucía releva a Tomás pidiendo «Un puñado» (contado por Gastón). R17: Pedro le separa la mano a Malena; Lucía saca al peregrino que quiere tocar. R4: a los ausentes se los carga. R11: Tomás muere del cuerpo («Ya no tiene con qué.»). Costo en página: Tomás, muerto sin volver; Malena vuelve antes de las tres y cincuenta; Lucía, «un rato después» de esa hora. Pedro no toca: la condición de Nadia lo deja afuera | 0 |
+| H-02 La bitácora | Sin mover (dormancia declarada de cap-29 a cap-35) | 6 (declarada) |
+| H-03 El topo | Tenue: a Kreimer lo cruzan ausente en la lancha («con el traje mojado y la cabeza colgando»). No habla | 0 (tenue) |
+| H-04 La galería y Tomás | **Cerrado**: Tomás apoya la palma y abre el reloj de su padre; sostiene «Hasta que salió el último»; muere a las tres y cincuenta; el reloj, parado en las dos y catorce, pasa a Pedro. La galería queda otra vez bajo la tierra (la página no nombra a Vogel ni a Brandt). Lo que vio en su última ausencia no se dice. Enfrente, la casa: «una mancha negra y una chapa doblada»; la gata, en lo del vecino | 0 |
+| H-05 La Custodia y la extracción | **Se mueve fuerte**: las tres cargas; la ladera sobre la franja; los tres viejos vadean y se van a la otra playa; Gendarmería les saca las armas; al de los guantes lo bajan «con los guantes de cuero puestos»; Olaciregui, sin armas que sacarle, con un gendarme al lado; en el parte, «Por orden del contraalmirante retirado Ernesto Olaciregui». El casco sale en la grúa del Estado | 0 |
+| H-06 Wade Meridian | Sin mover (se fue en cap-33) | 1 |
+| H-07 El Umbral | **Se mueve**: Ismael vuelve: «—Eran muertos —dijo, a nadie—. No eran ángeles.»; Funes lleva en brazos a una peregrina al fuego y lo desarman; le da a Nadia la piedra de Julián; los peregrinos relevan hasta el día; la de Cosquín, última mano; «sin velas, mirando el agua» | 0 |
+| H-08 La cortina de Hitler | Sin mover | 4 |
+| H-09 Raúl y 2003 | Tenue: «Gastón le había devuelto a Lucía el cronómetro, y ella lo llevaba en el puño.»; al final, «Lucía levantó el cronómetro de su padre» | 0 (tenue) |
+| H-10 Pedro y la Armada | **Se mueve fuerte**: el parte verdadero: «Su padre, en ese lugar, había dicho «sin novedad, señor». Pedro empezó por la hora.»; «Freire, Pedro. Capitán de navío, retirado.»; la orden con nombre y grado delante de Olaciregui. 1984 no se nombra | 0 |
+| H-11 La Anomalía | Sin mover en página (la estación de Gastón no se nombra) | 1 |
+| H-12 Hanna y los nombres | Sin mover (nadie cuenta la chica de los nombres; Ismael: «Eran muertos») | 1 |
+| H-13 La ley | **Se mueve fuerte**: Gendarmería al alba; Prefectura, el pontón, la grúa, los buzos del reconocimiento, los guardaparques; el parte en una libreta con lápiz; la negativa de Pedro «con la hora»; la jueza no aparece | 0 |
+| H-14 La mujer de la bahía | Sin mover | 1 |
+| H-15 La guardia | **Pagado en su forma alta**: Tomás toma la guardia («—Yo miro la ladera —le dijo—. Usted mire a los suyos.»); el relevo hasta el día; el parte. PF-11 se desarma: el que se queda es Tomás. Pedro, con hipotermia, dolor en el pecho y la mano derecha que no cierra | 0 |
+| H-16 Los epígrafes | `parte-5.md` sin escribir (cap-31 a cap-34 sin epígrafe) | 4 (parte-5) |
 
 ## Facciones
 
 | facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
 |---|---|---|---|
-| La Custodia | Oferta de Olaciregui (Raúl rehabilitado, Alabama); los viejos bajan a la teniente; Olaciregui entra en la ausencia de Ismael a propósito; Ibarra mira a su jefe, se acomoda el guante y sube a oscuras | 02:13, las tres cargas; la ladera sobre la franja (cap-34); Ibarra preso | 0 |
-| Wade Meridian | Caroline ofrece y amenaza con sacarlo del fondo en semanas; toca y queda ausente; Hollis, quieto; se van en la lancha | fuera del Brazo antes de la ladera; vuelve por la prensa o la causa (cap-35 a cap-37) | 0 |
-| Comunidad del Umbral | Miran y relevan; Ismael con la palma entera; Funes y seis armados en el bosque, sin actuar; Funes entra con Nadia | cap-34: Ismael cuenta lo que vio; Gendarmería desarma a Funes | 0 |
-| CNEA (Gerencia) | Kreimer no firma; deja la lapicera y toma un turno | cap-35: Kreimer internado | 0 |
-| La justicia (federal) y Gendarmería | Solo nombrada («Tampoco una jueza.»); ninguna fuerza en la playa; si el vecino llamó, no se sabe | cap-34: Gendarmería a pie al alba con Facundo; el pontón y la jueza a las diez | 0 (no actúa en página desde cap-30; anunciada) |
-| Prensa | Malena filma de costado y después entra al agua; el teléfono queda adentro del buzo | cap-36 | 0 |
-| La Armada | Olaciregui en el agua, ausente; la teniente al motor de la lancha | — | 0 |
+| La Custodia | Ibarra tira la ladera (fuera de cuadro); los viejos se retiran vadeando; desarmados al alba; Ibarra bajado de la ladera; Olaciregui vuelve, cruza solo y se sienta, sin dar órdenes | detenciones; la causa; Olaciregui ante la jueza (cap-36) | 0 |
+| Wade Meridian | No aparece | fuera del Brazo; vuelve por la prensa o la causa (cap-35 a cap-37) | 1 |
+| Comunidad del Umbral | Relevan hasta el día; Ismael, «No eran ángeles»; Funes desarmado; la piedra a Nadia | cap-35 en adelante: el Umbral sin el Descenso | 0 |
+| CNEA (Gerencia) | Kreimer cruzado ausente | cap-35: Kreimer internado | 0 |
+| La justicia (federal), Gendarmería y Prefectura | Gendarmería a pie con la primera claridad; Prefectura con la luz, el pontón y la grúa; el oficial toma el parte | cap-35: el núcleo secuestrado, el galpón, la jueza | 0 |
+| Prensa | Malena no filma (el teléfono, adentro del buzo; vuelve de la ausencia) | cap-36 | 0 |
+| La Armada | Olaciregui, nombrado en el parte; la teniente al motor toda la noche | — | 0 |
 
 ## Arcos
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Lucía Etchart | Rechaza la rehabilitación de su padre; arma el relevo y el radio; entra primera; vuelve y retoma la planilla; no le habla a Kreimer; ordena la lancha; deja a Tomás en el agua | En su lugar (cap-34: coordina el rescate, segundo turno; cap-35: confiesa) |
-| Pedro Freire | Sostiene, explica por qué no se ata, suelta; 2 h 20 ausente; la mano derecha no cierra; carga ausentes con el brazo doblado; Lucía lo frena cuando va hacia Malena | En su lugar (cap-34: la ladera, Tomás, el parte) |
-| Tomás Yáñez | Se queda; entra al agua; «Me acuerdo de todo» | En su lugar (cap-34: sostiene y muere) |
-| Malena Freire | Pierde cuatro minutos; filma de costado; a las 02.05 entra al agua y releva a Ismael | En su lugar (cap-34: la primera piedra; cap-36) |
-| Olaciregui | Ofrece; «Tampoco una jueza.»; entra a propósito y queda ausente, de pie, con la mano cerrada | En su lugar (cap-34: vuelve; cap-36) |
-| Kreimer | Calla; tapa la lapicera; la deja en la piedra; toma un turno | En su lugar (cap-35) |
-| Ismael Cejas | Pide el Descenso; entra con la palma entera, callado un turno | En su lugar (cap-34: cuenta lo que vio) |
-| Sergio Funes | En el bosque con seis armados; entra con Nadia para ver a Julián y ve a la chica de los nombres; vuelve al bosque | En su lugar (cap-34: desarmado) |
-| Caroline Pfister Wade | Ofrece; toca; se va | En su lugar (cap-37) |
-| Nadia, Gastón, Dekker, Facundo, Valeria | Nadia, condiciones y suero; Gastón, la planilla; Dekker, el relevo y la carga; Facundo, los fuegos y a pie a la ruta; Valeria, subida y bajada, al motor | En su lugar (cap-34) |
-| Ibarra | Grita eslingas; mira a su jefe; se acomoda el guante; sube a oscuras | En su lugar (cap-34: las cargas) |
+| Pedro Freire | Obedece a Lucía y a Tomás; carga a Malena; cae en la nieve; se niega a irse y da el parte entero; el reloj de Tomás en la mano izquierda | En su lugar (cap-35: el daño confirmado; cap-36: 1984 y 1997 ante la jueza) |
+| Lucía Etchart | «Todavía no.»; coordina la carga con la planilla; releva a Tomás rompiendo la condición de Nadia; vuelve y pregunta la hora; sigue el relevo hasta la grúa | En su lugar (cap-35) |
+| Tomás Yáñez | Sostiene y muere: arco cerrado (de 1952, cuando retrocedió, a *La próxima vez no me voy*, cap-27) | Cerrado |
+| Malena Freire | Ausente por la piedra; la saca su padre; vuelve y se sienta a su lado; «Treinta y cuatro» | En su lugar (cap-36) |
+| Olaciregui | Vuelve; cruza solo; oye el parte sin hablar | En su lugar (cap-36) |
+| Kreimer | Cruzado ausente | En su lugar (cap-35) |
+| Ismael Cejas | «—Eran muertos —dijo, a nadie—. No eran ángeles.» | En su lugar |
+| Sergio Funes | Lleva una peregrina al fuego; desarmado; entrega la piedra | En su lugar |
+| Nadia, Gastón, Dekker, Facundo, Valeria | Nadia, mantas, suero, la muerte de Tomás, la piedra; Gastón, el cronómetro y el relato; Dekker, carga y queda sosteniendo; Facundo, a pie hasta la ruta y vuelta con Gendarmería; Valeria, al motor bajo las piedras | En su lugar |
+| Ibarra | Tira la ladera; bajado con los guantes puestos | Cerrado en escena (preso) |
 
 ## Lo que el lector ya vio de la historia secreta
 
-- Todo lo de las fotos de cap-00 a cap-32.
-- Cap-33 no revela ninguna pieza nueva de la historia secreta. Lo que agrega en escena: la voz de Olaciregui es la del oficial joven que en 1984 dijo «Ya está» con la palma sobre el casco (P-077; Lucía lo reconoce, el nombre lo pone el lector). Olaciregui prefiere que el casco termine en un depósito de Alabama antes que ante una jueza. Caroline quiere sacarlo de la Anomalía, y Lucía dice que allá «se duerme». El primer plano del testigo para casi todos es la muchacha rapada que dice nombres, que para Dekker es «la del protocolo». Una peregrina oyó «una señora que cantaba».
-- Lo que el lector **no** vio: lo que vio Olaciregui en la cadena; si el vecino llamó; adónde fue Ibarra; el plan de Wade dicho en voz alta (A-8); por qué entra Olaciregui (la página no lo glosa).
+- Todo lo de las fotos de cap-00 a cap-33.
+- Cap-34 no revela ninguna pieza nueva de la historia secreta. Revela **quién se sacrifica**: Tomás. La galería vuelve a quedar bajo la tierra, como en 1952 (ya sabido). La orden de clausura de 1953 se aplica y Pedro la pone en un parte con el nombre de Olaciregui.
+- Lo que el lector **no** vio: lo que vio Tomás en su última ausencia; por qué el reloj sigue parado; qué escribió Lucía en la planilla al final.
 
 ## Curva de tensión
 
 | cap | tensión (1-10) | pico | nota |
 |---|---|---|---|
-| cap-00 a cap-31 | — | — | ver `escaleta/estado-hilos/cap-31.md` y anteriores |
-| cap-32 | 9 | los tiros; el casco en el borde del bajo; la mano en el casco | primer tiempo del clímax (EG-5) |
-| cap-33 | 8 → 9 | las ofertas; «¡A la lancha!»; el lugar vacío de Ibarra | segundo tiempo (EG-5): abre alto, baja a la meseta tensa de los turnos (respiro: la de Cosquín, la planilla) y sube en escalones (Caroline, Funes, Kreimer, Olaciregui) hasta el gancho de peligro |
+| cap-00 a cap-32 | — | — | ver `escaleta/estado-hilos/cap-32.md` y anteriores |
+| cap-33 | 8 → 9 | las ofertas; «¡A la lancha!»; el lugar vacío de Ibarra | segundo tiempo (EG-5) |
+| cap-34 | 10 → 5 | la ladera y las piedras en el aire; «Llévese a la chica»; la muerte de Tomás | tercer tiempo (EG-5) y fin del clímax: la escena sucia arriba de todo; baja con la manta y el parte; respiro: la de Cosquín y «Yáñez, ¿cómo se escribe?» |
 
 ## Voces
 
-Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-32 siguen en sus fotos.
+Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-33 siguen en sus fotos.
 
-- **Lucía** (cap-33): «—Lo sostenemos entre todos hasta que sea de día —dijo Lucía—. Diez minutos por mano.» / «—Nadie toca solo.» Coincide: unidades, órdenes repetidas. «Lo de mi papá» (no *mi padre*): primera vez en la playa, tolerable.
-- **Pedro** (cap-33): «—Nada de eslingas —dijo Pedro, sin darse vuelta.» / «—¿Quién tiene la guardia?» Coincide: voz de cubierta, sin cifras.
-- **Olaciregui** (cap-33): «—Soltalo, Pedrito.» / «—Dormido no lo mira nadie, doctora —dijo Olaciregui—. Tampoco una jueza.» Coincide: el diminutivo para herir que `personajes.md` le guarda a cap-33; voz baja.
-- **Caroline** (cap-33): «—*Captain, let it go. We have a lab ready, and a clinic for you.*» / «—*I’m taking it* —dijo.» Coincide: la oferta, el *we*; dice «*my people*» en vez de *we* una vez.
-- **Ismael** (cap-33): «—Hermanos, no lo dejemos solo en el agua, no nos quedemos mirando de lejos como si esto fuera de otros.» Coincide: plural, largo, «hermana».
-- **Nadia** (cap-33): «—El que tiembla no entra —dijo Nadia—. Y el que volvió no entra dos veces.» / «—Suero tibio a cada uno». Coincide: clínica con miedo.
-- **Gastón** (cap-33): «—La ventana de enfrente se apagó y se volvió a prender —dijo Gastón—, que yo digo que fue a la cocina […] porque a esa hora uno…» / «Que conste que el cielo no tiene nada que ver con esto.» Coincide: la oración larga que se corta es suya.
-- **Dekker** (cap-33): «—¿Cómo se pide lo mismo? —preguntó Dekker.» / «—Era la del protocolo —le dijo—. La del cartón.» Coincide: pregunta antes de afirmar; sin `Perdón`.
-- **Tomás** (cap-33): «—Me acuerdo de todo —le dijo.» Una línea; coincide.
-- **Funes** (cap-33): «—Lo que vio el pibe lo veo yo —dijo Funes.» / «—¿Lo viste?» Coincide (corto, de fuerza).
-- **La teniente Medina** (cap-33): «—Tres efectivos con armas largas, sin disparo, sin lesiones —dijo—. Arriba, la boca abierta y nadie. ¿Vuelvo a subir?» Coincide: neutra, de parte.
-- **Facundo** (cap-33): «Vos, partime eso al medio. Lo de adentro está seco.» Coincide (`vos, pelá`).
-- **Malena** (cap-33): «—Me faltan cuatro minutos —dijo Malena, con el teléfono bajo y la vista en la pantalla.» / «—Ya —dijo Malena.» Coincide: el dato exacto.
-- **Ibarra** (cap-33): «—¡Eslingas! —gritaba el de los guantes—. ¡Pasen eslingas por el casco, que se va al fondo!» Grita, por ficha; sin `se procede`.
-- **La de Cosquín** (cap-33, nueva): «—¿Dulce o amargo, corazón?» / «Yo soy de Cosquín. Allá también nieva, pero de día, y una lo mira desde la cocina.»
-- **Kreimer** (cap-33): no habla. La única voz de la playa que calla, a propósito.
-- **Hollis** (cap-33): no habla.
+- **Pedro** (cap-34): «—Primero el parte. Después me llevan.» / «—Voladura. Ponga voladura.» Coincide: voz de parte, sin adjetivos; «—Recibido —dijo Pedro.» y «—Mi hija.» Le dice «Male» a Malena por primera vez.
+- **Tomás** (cap-34): «—Yo miro la ladera —le dijo—. Usted mire a los suyos.» / «—Al tiro, caballero.» Coincide: «Marino.» como vocativo; usted.
+- **Lucía** (cap-34): «—Todavía no.» / «—¡Dos por viaje! —gritó Lucía—. ¡Dos y uno que sostenga!» Coincide: cifras y órdenes. «—¿A qué hora? —preguntó.»: la hora se la da otro.
+- **Nadia** (cap-34): «—No tiembla —dijo—. Ya no tiene con qué.» / «—El que volvió, que entre —dijo—. Ya no tengo otro.» Coincide: clínica, corta.
+- **Gastón** (cap-34): «—Antes de meterse anduvo con la linterna por la orilla buscando dónde pararse, un lugar sin nada encima, que es lo que haría cualquiera que sepa cómo cae una cosa […]» (se corta) / «—Pidió las de arriba nuestro —dijo—. Un puñado.» Coincide: la oración larga que se corta.
+- **La teniente Medina** (cap-34): «—No, capitán.» / «Usted tiembla.» Trata a Pedro de usted (desde cap-31). «La enfermera dijo los que tiemblan, de este lado.»: la condición es de Nadia (en el capítulo, «la doctora» es Lucía; corregido en v7, P-3).
+- **Ismael** (cap-34): «—Eran muertos —dijo, a nadie—. No eran ángeles.» **Se aleja** de su voz de origen (plural, largo, *hermanos*): corto, sin vocativo. Es el cambio de creencia por ficha; marcarlo para que cap-35 en adelante no vuelva al tono de prédica sin motivo.
+- **Funes** (cap-34): «—Maestro —dijo Funes desde el bosque—. Sentate, que te vas a morir.» Coincide.
+- **Facundo** (cap-34): «—Comé. Es de ayer, pero es pan.» Coincide.
+- **Malena** (cap-34): «—Treinta y cuatro.» Coincide: el dato exacto.
+- **La de Cosquín** (cap-34): «—¿Y usted, corazón?» / «Ahora me toca a mí allá.» Coincide.
+- **El oficial de Prefectura** (cap-34, nuevo): «—Yáñez, ¿cómo se escribe?» / «—¿Derrumbe, pongo?»
+- **El de más grado** (cap-34, nuevo): «—Que conste que se niega —dijo—. Y que yo no estoy de acuerdo.»
+- **Olaciregui, Kreimer, Dekker, Ibarra**: no hablan.
 
 ## Motivos
 
 | motivo | dónde apareció | estado |
 |---|---|---|
-| testigo | los del bosque miran para que no se duerma; Malena filma de costado; «Algo que no tiene ojos le toma nota a ella» | **se carga** |
-| grabación | el teléfono de Malena, de costado, y después adentro del buzo | se carga |
-| memoria | «Me acuerdo de todo»; la voz de 1984 | **se gasta** (P-048 pagada) |
-| silencio | Kreimer no habla; Lucía no le habla; Ismael callado un turno entero; Hollis | **fuerte** |
-| guardia | el relevo; «¿Quién tiene la guardia?»; «El que trabaja, de espaldas.» | **punto más alto** |
-| relojes | el cronómetro de Raúl, una sola vez (lo aprieta y se lo deja a Gastón; no vuelve en página: A-2); el reloj del padre de Tomás, abierto; las horas de la planilla | se carga (cap-34: el reloj de Tomás) |
-| manos | la palma entera; la mano que no cierra; las muñecas mojadas; el guante de Ibarra; la mano cerrada de Olaciregui | noveno capítulo seguido; obligadas por R17 y el relevo. Cap-34 las tiene por ficha (la palma de Tomás); a partir de cap-35, descanso |
-| teléfonos | «¿Llamó?»; el fijo del vecino por la lancha | se carga (cap-34) |
-| frío | el agua que cierra la garganta; «a los cinco dejó de doler y empezó a quemar»; el temblor; la nieve que no se derrite | **en su punto más alto** |
-| fuego (nuevo en el Brazo) | los tres fuegos; la piedra del anillo que revienta | nuevo |
+| testigo | «La enfermera es testigo.»; los de las velas «mirando el agua»; el oficial que escribe | **se carga** (hacia el registro y la causa) |
+| grabación | ninguna: el teléfono de Malena no graba; la libreta del oficial reemplaza a la cámara | descansa |
+| memoria | el párrafo de la vuelta; «Pedro había visto esa cara por primera vez en 1996, por un parabrisas.» | se gasta |
+| silencio | Olaciregui «siguió mirando el agua»; Lucía «Ni me contestó»; Pedro se guarda el dolor del pecho | fuerte |
+| guardia | «Yo miro la ladera»; el relevo hasta el día; el parte | **pagado** |
+| relojes | el reloj de Anselmo parado en las dos y catorce, y en el puño de Pedro en la última imagen; el cronómetro de Raúl en el puño de Lucía; «Las cuatro menos diez» | **punto final**; a partir de cap-35, solo el reloj en el bolsillo de Pedro |
+| manos | la palma de Tomás; la mano de Malena separada; la mano que no cierra; el puño abierto dedo por dedo; la última mano en el casco | **décimo capítulo seguido**; a partir de cap-35, descanso (ficha) |
+| frío | la nieve que no se derrite en la frente de Tomás; los labios morados; el temblor | se gasta (último capítulo en el agua) |
+| fuego | los fogones; el fuego nuevo de la playa del costado; las rodillas de Gastón que humean | se gasta |
+| teléfonos | «Llamó del fijo»; la hora en el teléfono de Gastón | pagado |
 
 **Lugares, detalles ya usados (rotar).**
-- La playa de noche, después del generador: velas, linternas de cabeza, tres fuegos con leña blanqueada de la orilla; la piedra del anillo que revienta; el humo blanco aplastado por la nevada; las mantas plateadas que crujen; el cartón bajo los que vuelven; el suero en la pala de un remo; la piedra blanca de cuarzo, del tamaño de una cabeza, con nieve en la curva; la lapicera acostada en la nieve; la lancha del vecino atada a un tronco adentro de la piedra; la ventana de enfrente que se apaga y se prende.
-- El agua: el palmo quieto donde los copos no hacen círculos; el agua que cierra la garganta. **No se usó** (ficha): `el agua tan clara que se ve el fondo junto a la orilla y negra dos metros más allá`; tampoco la ladera caída, las piedras quietas en el aire ni la grúa del pontón (son de cap-34).
+- La playa del costado: el fuego nuevo contra los primeros árboles, la leña blanqueada, la nieve bajo los ausentes en hilera, el borde del bosque con Funes; la camilla de troncos; la rama clavada en la nieve con el suero.
+- La tierra caída: «una pared de barro y troncos partidos», ramas de coihue con hojas verdes flotando, la raíz que raspa la borda; de día, «de raíces y de tierra nueva sobre la nieve».
+- El radio: las piedras quietas en el aire a la luz de las linternas; «el cartón vacío y las mantas pisadas»; el muchacho de gorro «parado debajo de una piedra, con la cara para arriba».
+- El Brazo de día: la luz «gris, sin sombras»; enfrente, la mancha negra y la chapa doblada; el pontón con la grúa; el casco que sale nivelado, «gris oscuro, chorreando». **No se usó** (ficha de cap-33): `el agua tan clara que se ve el fondo junto a la orilla y negra dos metros más allá`.
 
 ## Relaciones
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-01 Lucía y Pedro | **Relevo**: «Suelte, Pedro.»; ella anota su tiempo; lo frena: «Usted carga.» | 0 |
-| R-02 Pedro y Malena | Él va hacia ella en el agua y lo frenan; no se hablan | 0 (tenue) |
-| R-03 Pedro y Javier | Sin beat | 1 |
-| R-05 Lucía y Kreimer | **(Sin palabras)**: «Soltá» a Gastón; «01.10 O. Kreimer» | 0 |
-| R-05 Pedro y Kreimer (lateral) | Sin beat | 1 |
-| R-06 Pedro y Olaciregui | «Soltalo, Pedrito»; enemigos | 0 |
-| R-07 Lucía y Raúl | La rehabilitación rechazada; el cronómetro | 0 |
-| R-08 Lucía y Tomás | «Déjelo.»: lo deja quedarse | 0 (tenue) |
-| R-09 Pedro y Tomás | La campera de Pedro, tirada desde la lancha | 0 (tenue) |
-| R-10 Tomás y Olaciregui | **Cerrada**: «Me acuerdo de todo» | 0 |
-| R-11 Lucía y Gastón | **El que lleva la cuenta**: la planilla y el cronómetro; «Te fuiste lo que dijiste.» | 0 |
-| R-12 Pedro y Valeria | Sin intercambio entre ellos (ella al motor, él carga) | 5 (**alerta**; cap-34 la tiene por ficha) |
-| R-13 Lucía y Dekker | Colegas: él la releva y le dice «Era la del protocolo» | 0 |
-| R-14 Lucía y Nadia | Aliadas: «Nadie toca solo.»; las condiciones; «Nadia» tiene la guardia | 0 |
-| R-15 Lucía e Ismael | «Pregúntele a la hermana qué pidió Julián.»; «La palma entera» | 0 |
-| R-17 Lucía e Ibarra | Ella lo ve mirar a su jefe y acomodarse el guante; después, el lugar vacío | 0 |
-| R-18 Malena y Olaciregui | Él entra mientras ella entra; sin cruce | 1 |
-| Lucía y Olaciregui (lateral) | La voz de 1984; «No» | 0 |
-| Lucía y Caroline (sin ID) | «soltarlo es dárselo a ella»; Lucía manda a sacarla | 0 |
-| R-04 Lucía y Susana | Sin beat | 4 |
-| R-16 Javier y Rosa (y Pedro) | Sin beat | 5 (**alerta**) |
-| Tomás y Malena (sin ID) | «Pasó al lado de Malena sin mirarla» (un no-beat) | 6 (**alerta**) |
-| Pedro y Hollis (sin ID) | Sin beat | 1 |
-| R-19 | No empezó | — |
+| R-01 Lucía y Pedro | «—Lo relevo.» / «—Todavía no.»; «¿A qué hora?» / «Tres y cincuenta»: los dos de guardia | 0 |
+| R-02 Pedro y Malena | **Él la saca**: le separa la mano, la carga; «Ya salimos, Male»; ella vuelve y se sienta a su lado sin hablar; «Malena Freire. Mi hija.» | 0 |
+| R-03 Pedro y Javier | Por Tomás («a quién ir a ver los domingos») y el parte («sin novedad, señor»): el hijo vuelve | 0 |
+| R-05 Lucía y Kreimer | Sin beat (Kreimer cruzado ausente, visto por Pedro) | 1 |
+| R-05 Pedro y Kreimer (lateral) | Sin beat | 2 |
+| R-06 Pedro y Olaciregui | **Acusado y testigo**: el nombre y el grado en el parte; Olaciregui no contesta | 0 |
+| R-07 Lucía y Raúl | Tenue: el cronómetro | 0 (tenue) |
+| R-08 Lucía y Tomás | **Cerrada**: «Todavía no.»; el relevo | 0 |
+| R-09 Pedro y Tomás | **Cerrada**: «Llévese a la chica»; el reloj | 0 |
+| R-10 Tomás y Olaciregui | Cerrada en cap-33; sin cruce | — |
+| R-11 Lucía y Gastón | Le devuelve el cronómetro; él cuenta el relevo de ella | 0 |
+| R-12 Pedro y Valeria | «—Lléveme de vuelta.» / «—No, capitán.» (alerta de cap-33 resuelta) | 0 |
+| R-13 Lucía y Dekker | Tenue: él queda sosteniendo después de ella | 0 (tenue) |
+| R-14 Lucía y Nadia | Tenue: Nadia le da gente para el relevo | 0 (tenue) |
+| R-15 Lucía e Ismael | Sin beat | 1 |
+| R-17 Lucía e Ibarra | **Cerrada**: bajado con los guantes puestos | 0 |
+| R-18 Malena y Olaciregui | Sin beat | 2 |
+| R-19 El oficial del parte | **Empieza**: escribe con lápiz; «Yáñez, ¿cómo se escribe?» | 0 |
+| Lucía y Olaciregui (lateral) | Sin beat | 1 |
+| Lucía y Caroline (sin ID) | Sin beat | 1 |
+| R-04 Lucía y Susana | Sin beat | 5 (**alerta**) |
+| R-16 Javier y Rosa (y Pedro) | Sin beat (Javier solo por la memoria de Pedro) | 6 (**alerta**) |
+| Tomás y Malena (sin ID) | Cerrada: «Llévese a la chica» | 0 |
+| Pedro y Hollis (sin ID) | Sin beat | 2 |
 
 ## Agencia
 
-Lucía empuja todo el capítulo: rechaza, decide el radio y la franja, entra primera, da los turnos, ordena la lancha, deja a Tomás. Mientras está ausente, la página sigue la planilla, no la reacción. Pedro (no es punto de vista) empuja al principio (explica, sostiene) y después obedece. Sin alerta.
+Pedro (punto de vista) obedece en las escenas 1 y 2 (carga; «Todavía no.»; «Llévese a la chica»), pero carga a Malena él; en la escena 3 cae y solo reacciona; en la 4 **empuja**: se niega a irse y da el parte con el nombre de Olaciregui. Lucía y Tomás empujan fuera de cuadro. No son dos capítulos de punto de vista seguidos solo reaccionando. Sin alerta.
 
 ## Tema: hablar o callar
 
-- Lucía: dice que no en voz alta y explica qué es soltarlo (costo: el nombre de su padre limpio sin escándalo, lo que quería desde 2003); **calla** con Kreimer (costo: no lo perdona ni lo condena; lo deja trabajar); oye «una señora que cantaba» y no la anota.
-- Kreimer: calla toda la noche; tapa la lapicera, la deja y entra al agua.
-- Tomás: **habla**: «Me acuerdo de todo», a un hombre que no lo oye (costo: nadie le contesta).
-- Olaciregui: ofrece en voz baja; después entra a la ausencia y deja de dar órdenes.
-- Ismael: habla de más en la oferta y calla un turno entero en el agua.
-- Caroline: lo que vio no lo cuenta.
+- Pedro: **habla**: el parte entero, con el nombre y el grado del que dio la orden (costo: la hora en la camilla con el pecho que duele, a cuenta del daño de cap-35; queda dicho ante el Estado); **calla** el dolor («Se lo guardó.») y no nombra 1984.
+- Tomás: habla para mandar a Pedro; lo que vio, lo calla y se muere con eso.
+- Lucía: no le contesta a Gastón y entra (costo: su segunda ausencia, rompiendo la condición).
+- Olaciregui: calla; oye su nombre en el parte y sigue mirando el agua.
+- Ismael: dice lo que vio en una línea, «a nadie».
+- Nadia: «Usted lo conocía»: dice por qué le da el reloj a Pedro.
 
 ## Última aparición
 
 | quién / qué | última aparición |
 |---|---|
-| Lucía Etchart | cap-33 (en la orilla, mirando el lugar vacío de Ibarra) |
-| Pedro Freire | cap-33 (cargando ausentes con el brazo doblado; la mano derecha no cierra) |
-| Tomás Yáñez | cap-33 (en el agua a las rodillas, junto a Olaciregui, con el reloj abierto) |
-| Malena Freire | cap-33 (en el agua, con la palma en el casco; el teléfono adentro del buzo) |
-| Gastón Quiroga | cap-33 (después de su turno; la planilla volvió a Lucía) |
-| Nadia Acosta | cap-33 (el suero; volvió de la ausencia con Funes) |
-| Owen Dekker | cap-33 (cargando ausentes en la lancha, mojado hasta el pecho) |
-| Facundo Tello | cap-33 (salió a pie a la ruta a las 22.40; no volvió) |
-| Valeria Medina | cap-33 (al motor de la lancha del vecino) |
-| Ismael Cejas | cap-33 (sacado en andas, ausente) |
-| Sergio Funes | cap-33 (de vuelta en el borde del bosque) |
-| Ernesto Olaciregui | cap-33 (ausente, de pie en el agua, con la mano cerrada) |
-| Osvaldo Kreimer | cap-33 (acostado junto al segundo fuego, después de su turno) |
-| Ibarra («el de los guantes») | cap-33 (huellas hacia la ladera, a oscuras) |
-| los tres viejos armados | cap-33 (en la orilla, fusiles bajos) |
-| Glenn Hollis («el americano») | cap-33 (se va en la lancha) |
-| Caroline («Caroline», `la mujer de los guantes`) | cap-33 (se va en la lancha) |
-| los contratados y los del malacate | cap-33 (en la playa del costado) |
-| la de Cosquín | cap-33 (con las bolsas de suero contra la panza) |
-| el vecino del bote | cap-33 (la ventana de enfrente; fuera de página) |
-| Raúl Etchart | cap-33 (nombrado por Olaciregui) |
-| Javier Freire | cap-30 (aludido); en escena: cap-28 |
+| Pedro Freire | cap-34 (en la camilla de troncos, en la orilla, con el reloj de Tomás en el puño; la lancha de Prefectura lo espera) |
+| Lucía Etchart | cap-34 (en una piedra de la otra playa, con la planilla y el cronómetro) |
+| Tomás Yáñez | cap-34 (muerto, bajo la manta, junto al fuego de la playa del costado) |
+| Malena Freire | cap-34 (sentada en un tronco junto a la camilla, la manta sobre la cabeza) |
+| Gastón Quiroga | cap-34 (junto al fuego, sin campera) |
+| Nadia Acosta | cap-34 (con los ausentes; la piedra de Julián en la mochila) |
+| Owen Dekker | cap-34 (del otro lado, de pie en el agua, después de Lucía) |
+| Facundo Tello | cap-34 (junto a la camilla, con un gorro prestado) |
+| Valeria Medina | cap-34 (al motor de la lancha; trae a Lucía en brazos) |
+| Ismael Cejas | cap-34 (descalzo en el agua, mirando lo que cayó) |
+| Sergio Funes | cap-34 (desarmado en el borde del bosque) |
+| Ernesto Olaciregui | cap-34 (sentado en el canto rodado, con un gendarme) |
+| Osvaldo Kreimer | cap-34 (cruzado ausente en la lancha) |
+| Ibarra («el de los guantes») | cap-34 (bajado de la ladera por dos gendarmes) |
+| los tres viejos armados | cap-34 (desarmados en la otra punta de la playa) |
+| la de Cosquín | cap-34 (saca la mano del casco cuando la grúa lo levanta; ausente desde ahí, A-5) |
+| el oficial de Prefectura | cap-34 (todavía escribiendo el parte) |
+| Glenn Hollis, Caroline | cap-33 |
+| el vecino del bote | cap-34 (nombrado: «Llamó del fijo»; tiene a la gata) |
+| la Chola | cap-34 (aludida: «La gata estaba en lo del vecino.»; sin nombre) |
+| Raúl Etchart | cap-34 (el cronómetro «de su padre») |
+| Javier Freire | cap-34 (en la memoria de Pedro, «sin novedad, señor»); en escena: cap-28 |
 | Rosa, Basualdo | cap-28 |
 | Susana | cap-29 |
-| la jueza federal | cap-33 (nombrada: «Tampoco una jueza.») |
-| el casco | cap-33 (en el borde del bajo, sostenido por Malena) |
-| las cargas | cap-33 (solas en el túnel hasta que sube Ibarra) |
-| la barcaza | cap-32 (en cap-33 no se nombra) |
-| la lapicera de Kreimer | cap-33 (sobre la piedra blanca) |
-| la piedra de Julián | cap-33 (en el bolsillo de Funes) |
-| la planilla y el croquis | cap-33 (la planilla, en las rodillas de Lucía; el croquis, al contar los pasos) |
-| el cronómetro de Raúl | cap-33 (en la mano de Gastón; no vuelve a Lucía en página: A-2) |
-| el reloj del padre de Tomás | cap-33 (abierto en la mano de Tomás) |
-| la lancha del vecino | cap-33 (segundo viaje) |
-| la estación de Gastón | cap-33 («Kp 2»); registra sola |
+| la jueza federal | cap-33 (nombrada); no aparece en cap-34 |
+| el casco | cap-34 (en el gancho de la grúa, fuera del agua) |
+| el reloj de Anselmo | cap-34 (en la mano izquierda de Pedro, parado en las dos y catorce, envuelto en el tiento) |
+| el cronómetro de Raúl | cap-34 (en la mano de Lucía) |
+| la planilla | cap-34 (Lucía escribe algo al final) |
+| la piedra de Julián | cap-34 (en la mochila de Nadia, entre las bolsas vacías) |
+| la lapicera de Kreimer | cap-33 (sobre la piedra blanca; cap-34 no la nombra) |
+| la lancha del vecino | cap-34 |
+| la casa de Tomás | cap-34 (vista de enfrente: mancha negra y chapa doblada) |
+| la estación de Gastón | cap-33 |
 | la astilla de Javier | cap-29 |
 | la bitácora de Dalldorf | cap-28 |
 
-Capítulos desde el último respiro: 0 (la de Cosquín y la planilla de Gastón, por ficha).
+Capítulos desde el último respiro: 0 (la de Cosquín; «Yáñez, ¿cómo se escribe?»).
 
 ## Apertura y cierre
 
-- **Apertura:** continuación directa, con un grito («—¡Eslingas! —gritaba el de los guantes—.»). Distinta de cap-32 (acción vista por prismáticos).
-- **Cierre:** peligro: el lugar vacío y las huellas hacia la ladera; «Arriba no había ninguna luz.» Distinto de cap-32 (imagen) y sin luz en la oscuridad.
+- **Apertura:** en acción («Pedro tenía a un ausente agarrado por debajo de los brazos»), con el párrafo de memoria adentro. Distinta de cap-33 (continuación con un grito).
+- **Cierre:** imagen: la grúa saca el casco, la última mano es la de la de Cosquín, «Nada se cayó.»; «Pedro tenía en el puño el reloj de Tomás.» (`final.md` §0, vuelve en v7 por P-1); el oficial todavía escribe; última oración: «La lancha de Prefectura lo esperaba con el motor en marcha.» Distinto de cap-33 (peligro).
 
 ## AJUSTA (para las fichas futuras)
 
-De `borradores/parte-5/cap-33-v3-continuidad.md` (8 AJUSTA, ninguna ROMPE), al día con la v12:
+De `borradores/parte-5/cap-34-v3-continuidad.md` (5 AJUSTA, ninguna ROMPE), resueltas en las fichas por `decisiones.md` 2026-11-22 (manda la página); siguen valiendo para la v10:
 
-- **A-1. «Kp 2», no `Kp 0`.** La fila P-504 del ledger y el glosario ya lo corrigen. Siguen diciendo `Kp 0` la ficha de cap-33, `decisiones/parte-5.md` y, si lo citan, cap-37 y `biblia/final.md` (problema 1 de `cap-33-problemas.md`, para el arquitecto).
-- **A-2. El cronómetro de Raúl queda con Gastón.** A las 00.14 vuelve solo la planilla. Cap-34 (beat 6, `con el cronómetro en la mano`) tiene que devolvérselo en escena o darlo por devuelto.
-- **A-3. Sin generador ni reflectores desde el principio del capítulo.** La playa tiene velas, linternas de cabeza y tres fuegos; la boca de tierra, a oscuras.
-- **A-4. «En enero te metiste hasta los tobillos y saliste corriendo»** (Gastón). Cap-34 no puede contradecirlo.
-- **A-5. Las horas 02:06, 02:07 y 02:10 no están en página**, y tampoco las 00:30, 00:50 y 01:30. La cronología las marca como de ficha. La planilla tiene 22.30, 22.34.20, 22.40, 23.40, 00.02, 00.44, 01.10 y 02.05.
-- **A-6. Las condiciones de Nadia** («El que tiembla no entra […] Y el que volvió no entra dos veces.»). En cap-34 Lucía entra por segunda vez: la página tiene que mostrar que rompe la condición o que Nadia la levanta. Pedro ya quedó afuera por ella («Usted carga.»).
-- **A-7. Tomás y Olaciregui con el agua a las rodillas**, un paso atrás del casco. En cap-34, Tomás tiene que dar un paso hacia lo hondo antes de apoyar la palma.
-- **A-8. Lo que la página no dice** (más en v6 que en v3): el plan de Wade (el accidente de obra), el motivo de Olaciregui para entrar (la jueza a las diez, volver a ver 1984), la razón de los viejos para no tirar (el frío) y la frase de R2 sobre golpear al que sostiene. Ningún capítulo posterior puede darlos por leídos.
+- **A-1. Gendarmería «Con la primera claridad»**, no a las siete (noche cerrada, dossier); la lancha de Prefectura «con la luz», después. `final.md` §4, `plan-general.md`, `hilos.md` y la ficha ya dicen eso; cap-35 sale de ese orden.
+- **A-3. Lo que consta en la libreta del oficial** (recordatorio de cap-35; punteros en cap-36 y cap-38): nombre y grado de Pedro; el documento en la campera que tiene Dekker; la playa notificada y el patrón que lo gritó; quién cortó el cable y quién mandó seguir izando; la orden de clausura de 1953 con croquis y tres cargas; «Voladura» (borra «Derrumbe»); la ladera tirada por «un custodio de guantes de cuero» «Por orden del contraalmirante retirado Ernesto Olaciregui», escrito «contraalmirante (R)»; la caída «a las dos y catorce, por un reloj»; quién sostuvo, «Hasta que salió el último»; «Tomás Yáñez. Murió a las tres y cincuenta.»; Malena Freire, treinta y cuatro; las horas, en la planilla de la doctora Etchart; la negativa de Pedro con la hora y la enfermera de testigo, y la disconformidad del de más grado. El parte no termina en página; 1984 y 1997 no están.
+- **A-4. Estado de Pedro para cap-35**: suero en el brazo izquierdo; dolor «en el medio del pecho», desde la caída; la mano derecha que no cierra; el reloj de Tomás en la mano izquierda, en el puño; en una camilla de troncos, en la orilla de la playa del costado; la lancha de Prefectura lo espera. Kreimer cruzó ausente.
+- **A-5. La de Cosquín** saca la mano cuando un buzo le toca el brazo; su ausencia empieza ahí, fuera de página, y no se cobra en escena; si aparece después, ya volvió.
+- **A-6. Lo que Facundo dijo y lo que no**: en página, «Caminé hasta la ruta», «Los del portón pidieron gente por radio. Esperaron la luz, igual que Prefectura.»; no constan que la consigna oyó los tiros, que Gendarmería no entra de noche con una columna armada ni que la camioneta atravesada era de la Custodia. Ningún capítulo posterior los da por dichos (P-054 queda abierta por eso).
 - **Nuevas en esta foto (cierre):**
-  - **A-9. «¡A la lancha!», no `¡Al bote!`**: la ficha de cap-34 y la fila P-503 hablan del *bote*; en página es «la lancha» del vecino (la de fibra, cap-31). Ya corregido en P-503.
-  - **A-10. Wade se va antes de la ladera**, en la lancha de Caroline; el americano también. La segunda lancha (la de Hollis a las 22:12) no tiene destino en página (N-3).
-  - **A-11. Malena tiene el teléfono adentro del buzo** desde las 02.05; no graba lo que sigue mientras esté en el agua. Lo que publique en cap-36 de la ladera tiene que salir de otro lado o de antes.
-  - **A-12. Los que vuelven cuentan a «una chica sin pelo que decía nombres»**: cap-34 a cap-36 no pueden darle a los peregrinos otra visión común. La de la señora que cantaba es de una sola chica (P-070).
-  - **A-13. Facundo no vuelve en cap-33**; cap-34 lo trae con Gendarmería (ficha).
-- **Nuevas en el recierre (v12):**
-  - **A-14. Orden de las vueltas.** Lucía vuelve a las 00.14 y es la primera; Dekker vuelve «un rato después que ella» (hacia las 00.20-00.25 con la cuenta de `sistema.md` §6); Pedro, a las 00.44. Ningún capítulo posterior puede decir que Dekker volvió antes que ella.
-  - **A-15. La planilla a las 00.14** tiene en la columna de la derecha solo el tiempo de Lucía; «Kp 2» está «al lado de la entrada de Dekker». La baja del costo turno a turno (R16) se ve después de la 01.30, no en la lectura de las 00.14.
-  - **A-16. Malena, «A ella le faltan ocho minutos.»** hacia las 02.07: entró a las 02.05 y la interrumpen a las 02.14 (`sistema.md` §6). Cap-34 parte de esa cuenta.
-- **Notas que siguen:** N-1 resuelta en v7 (ver A-16); N-2 cubierta (Lucía sabe desde cap-22 que la piedra la tiene Funes); N-3, la segunda lancha; N-5, «La lancha de Tomás quedó guardada» es la lancha del vecino que pilotea Tomás (la suya ardió en cap-23); N-6, «Desde Capilla, Lucía no lo había visto nunca quieto.» (lo vio antes en la barranca, cap-13; no miente).
-- **Ledger:** pagadas en cap-33 P-048, P-049, P-055, P-077 y P-090. Pagos parciales (siguen ABIERTAS): P-030, P-038, P-039, P-053, P-054, P-066, P-071, P-092, P-099 y P-503. Siembra: P-070 (con anclas). Progresos: P-007, P-009, P-026, P-027, P-028, P-029, P-031, P-040, P-043, P-047, P-050, P-051, P-067, P-078, P-091, P-134 (PF-11), P-186 y P-504 (Kp 2). Ecos: P-015 (la lapicera), P-079 (el guante), P-089 (los tobillos) y P-175 (PF-05, para Caroline). **Sin pago en página:** P-170 (el patrón del kilo; queda para el arquitecto) y P-196 (la carga de R-18 no está explícita).
+  - **A-7. Lucía vuelve a cruzar** «antes de que hubiera luz» y sigue el relevo hasta la grúa; al final, en su piedra, «escribió algo en la planilla» (qué, no se dice).
+  - **A-8. Dekker** queda sosteniendo después de Lucía; desde ahí el relevo es de diez minutos por mano y «Nada se cayó.»: nadie sostiene piedras hasta la grúa.
+  - **A-9. Olaciregui** no está detenido en página: no le sacan nada y le dejan un gendarme al lado. Ibarra y los viejos, desarmados.
+  - **A-10. El reloj**: abierto por atrás, parado en las dos y catorce, envuelto en el tiento; por qué sigue parado no se dice (problema 7 de `cap-34-problemas.md`).
+  - **A-11. «Male»** entra en el libro (glosario); también «la enfermera» (Nadia), «la doctora Etchart» (Lucía) y «los del portón».
+- **Corregido en el capítulo (v7, deriva de v3):** P-1, la última imagen con el reloj en el puño; P-2, sin la firma de Javier; P-3, «La enfermera dijo»; P-4, el teléfono en la campera que humea junto al fuego; P-5, «desde que oscureció»; P-6, «esa cara»; P-7, «le había devuelto»; la nota, «Desde la orilla». **Notas que quedan sin corregir** (para la alfa): «Esperaron la luz» con la consigna de sujeto, «Lo pasó por la borda.», la cara de Malena contra la rodilla, los zapatos de Tomás «en el agua» pasada la medianoche, el beat 6 cortado, P-089 sin eco.
+- **Ledger:** pagadas en cap-34 P-024, P-026, P-027, P-030, P-031, P-032, P-038, P-047, P-066, P-071, P-083, P-089, P-091, P-092, P-099, P-503 y P-134 (PF-11, desarmada). Pagos parciales (siguen ABIERTAS): P-039, P-040, P-041, P-051, P-067 y P-074. Siembras con anclas: P-057 (el reloj) y P-501 (el oficial). Progresos: P-050, P-078 y P-518. Ecos: P-079. Consecuencia en parte: P-054.
 
 ## Para el próximo capítulo
 
-- Cap-34 (Pedro) abre a la hora del gancho de cap-33: la lancha del vecino volvió del primer viaje y están subiendo al primero del segundo; la teniente está al motor. El lugar de Ibarra está vacío (nieve barrida y huellas hacia la ladera), arriba no hay ninguna luz y nieva.
-- En el agua: Malena con la palma en el casco desde las 02.05, el teléfono adentro del buzo; Olaciregui ausente, de pie, el agua a las rodillas, la mano cerrada; Tomás a su lado, también a las rodillas, con el reloj de su padre abierto en la mano izquierda, vuelto hacia la ladera.
-- En la franja dentro del radio: tres fuegos; ausentes en mantas plateadas sobre cartón (Ismael entre ellos, sacado en andas); Kreimer acostado junto al segundo fuego; Nadia con el suero; la de Cosquín con las bolsas contra la panza; Lucía con la planilla. El cronómetro de Raúl no volvió a sus manos en página (A-2).
-- Pedro: volvió a las 00.44 tras 2 h 20; tiene la mano derecha que no cierra; carga ausentes con el brazo doblado y está mojado en las medias. Lucía lo frenó cuando iba hacia Malena: «A ella le faltan ocho minutos.»
-- En la orilla: los tres viejos armados, con los fusiles bajos. En el bosque: Funes y seis armados; los peregrinos con velas. En la playa del costado: los contratados, los dos del malacate y los primeros ausentes que cruzó la lancha.
-- Ya no están: Caroline y Hollis (se fueron en la lancha hacia la boca del Brazo) ni Facundo (salió a pie a las 22.40). Si el vecino llamó tras las tres linternas, no se sabe.
-- La lapicera de Kreimer sigue sobre la piedra blanca. La barcaza no se nombró en cap-33.
-- Lo que cada uno sabe: Lucía, que la voz de 1984 es la de Olaciregui y que el seguro se fue; Pedro, que Nadia tenía la guardia y que Malena está en el agua; Funes, que por la cadena no se ve a Julián. Olaciregui no oyó a Tomás.
-- Alertas: R-12 en 5; R-16 en 5; Tomás y Malena en 6; manos, nueve capítulos seguidos; H-08 en 3.
-- Apertura de cap-33: continuación con un grito. Cierre: peligro. Cap-34 abre desde la memoria de las 00:44 dentro del minuto de las 02:10 (ficha), no con otro grito.
-- No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-33.md` (en cap-33: los copos que no hacen círculos, la faja que resbala, la piedra blanca, la lapicera en la nieve, el suero en el remo, la nieve barrida).
+- Cap-35 (Lucía) empieza el viernes 24: entre la grúa y el viernes no hay página. Lo que dejó cap-34: Tomás muerto a las tres y cincuenta en la playa del costado; el casco fuera del agua, en la grúa de Prefectura; Pedro en camilla, con la lancha esperándolo, el reloj de Tomás en la mano izquierda y el parte a medio escribir.
+- Lo que Lucía vio y no vio: no estaba cuando murió Tomás (volvió después y preguntó la hora); sabe la hora por Pedro. Hizo el relevo de Tomás y entró por segunda vez. No vio el parte de Pedro (estaba en la otra playa) ni oyó la orden con el nombre de Olaciregui.
+- La confirmación de la hipotermia y la mano pasa a cap-35 (ficha); en página, en cap-34, solo hay suero, mantas, el dolor de pecho y la mano que no cierra.
+- Kreimer cruzó ausente; la de Cosquín quedó ausente al soltar (A-5); la piedra de Julián la tiene Nadia; la gata, el vecino.
+- Alertas: R-04 en 5; R-16 en 6; manos, diez capítulos seguidos (descanso desde cap-35); H-08 en 4; Wade sin actuar desde cap-33.
+- Apertura de cap-34: acción. Cierre: imagen. Cap-35 no repite ninguno de los dos seguidos.
+- No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-34.md` (en cap-34: las piedras quietas con polvo, los coihues que se acuestan, el pulgar en el reloj, el suero tibio en una rama, la nieve en la frente de Tomás, la camilla de troncos, la mancha negra y la chapa doblada enfrente).

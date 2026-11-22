@@ -735,6 +735,27 @@ Registro que solo crece: una fila por cada dato importante que un personaje apre
 | Pedro Freire | Malena está en el agua con la palma en el casco; Lucía le prohíbe ir: «Usted carga. A ella le faltan ocho minutos.» | cap-33 | la ve al cargar ausentes; vuelve a la lancha |
 | Lucía Etchart | Tomás le dice «Me acuerdo de todo» a Olaciregui ausente, y se queda a su lado con el agua a las rodillas y el reloj de su padre abierto, vuelto hacia la ladera | cap-33 | lo ve desde la orilla; a Dekker, que lo quiere sacar: «Déjelo.» |
 | Lucía Etchart | El de los guantes ya no está en la orilla: una piedra con la nieve barrida y huellas hacia la ladera; arriba ninguna luz | cap-33 | lo ve al mirar la orilla mientras suben al primero del segundo viaje de la lancha |
+| Pedro Freire | Tomás se queda mirando la ladera mientras los demás cuidan a los suyos | cap-34 | al volver de la ausencia le lleva una manta a la orilla; Tomás, sin darse vuelta: «—Yo miro la ladera —le dijo—. Usted mire a los suyos.» |
+| Pedro Freire | Malena entró al agua sola, a su turno, con el teléfono adentro del buzo | cap-34 | la ve meterse desde el fuego antes de llegar a la orilla; no la frena |
+| Pedro Freire | La ladera cayó con tres cargas, como en el croquis («con lo que haya adentro»); las piedras que entran cerca del casco se quedan quietas en el aire y la masa cae sobre la franja vacía, más allá de la piedra blanca | cap-34 | siente los tres golpes de abajo y lo ve, con el croquis de memoria |
+| Pedro Freire | Tomás sostiene las piedras con la palma en el casco y el reloj de su padre abierto; nadie puede relevarlo: «Las que ve él, las ve él», y si saca la mano caen sobre los que cargan | cap-34 | corre a relevarlo; Lucía: «—Todavía no.» y se lo explica |
+| Pedro Freire | Tomás le ordena irse con su hija: «Usted tiene a quién ir a ver los domingos. Llévese a la chica.» | cap-34 | se lo dice Tomás sosteniendo; Pedro obedece |
+| Lucía Etchart | Tomás manda a Pedro con Malena y se queda sosteniendo solo | cap-34 | lo oye en la orilla, con el cronómetro en la mano |
+| Pedro Freire | La teniente no lo lleva de vuelta: la condición de Nadia («La enfermera dijo los que tiemblan, de este lado.») y él tiembla | cap-34 | se lo dice la teniente desde la lancha: «Usted tiembla.» |
+| Pedro Freire | Con nevada nadie cruza hasta la luz; Nadia no lo deja pararse más | cap-34 | Nadia, al levantarlo de la nieve y ponerle suero: «Con nevada no cruza nadie hasta la luz.» |
+| Ismael Cejas | Lo que vio en el agua eran muertos, no ángeles | cap-34 | al volver de su ausencia, en la playa del costado: «Eran muertos —dijo, a nadie—. No eran ángeles.» |
+| Pedro Freire | Lucía relevó a Tomás: buscó con la linterna un lugar sin piedras encima, entró aunque «el que volvió no entra dos veces», pidió solo las de arriba de ellos, «Un puñado», y Tomás sacó la mano; lo demás cayó sobre los fuegos | cap-34 | se lo cuenta Gastón junto al fuego, mojado hasta el pecho |
+| Pedro Freire | Tomás está muerto; murió a las tres y cincuenta, con el reloj parado en las dos y catorce | cap-34 | Nadia le tapa la cara, le abre el puño y le pone el reloj en la mano izquierda («Usted lo conocía»); la hora se la da Gastón del teléfono («Las cuatro menos diez.») |
+| Lucía Etchart | Tomás murió a las tres y cincuenta | cap-34 | al volver ve la manta tapada, pregunta «¿A qué hora?»; Pedro le contesta |
+| Gastón Quiroga | Tomás murió | cap-34 | junto al fuego; Pedro le pide la hora y él la da del teléfono |
+| Malena Freire | Tomás murió; su padre está tirado con suero junto al fuego | cap-34 | vuelve de la ausencia, lo ve y se sienta a su lado; la manta tapada está al lado |
+| Pedro Freire | Facundo caminó hasta la ruta; los del portón pidieron gente por radio y esperaron la luz, igual que Prefectura; el vecino llamó del fijo y Prefectura le dijo que con nevada salía con la luz | cap-34 | se lo cuenta Facundo con la primera claridad, junto a la camilla («Los del portón pidieron gente por radio. Esperaron la luz, igual que Prefectura.»); nada de los tiros ni de la camioneta (deriva de cap-34 v3, A-6) |
+| Facundo Tello | Tomás murió | cap-34 | ve la manta tapada y los zapatos de Tomás; Pedro le muestra el reloj |
+| Nadia Acosta | La piedra de Julián la tenía Funes | cap-34 | se la pide al alba, desarmado, y él se la da; la guarda en la mochila |
+| Pedro Freire | La piedra de Julián pasa de Funes a la mochila de Nadia | cap-34 | lo ve desde la camilla |
+| Ernesto Olaciregui | Pedro da su nombre y su grado como el de la orden de tirar la ladera, delante de un oficial de Prefectura que lo escribe | cap-34 | lo oye sentado en las piedras, con su gendarme; sigue mirando el agua |
+| el oficial de Prefectura (P-501) | El parte de Pedro: la playa notificada, la orden de clausura de 1953 con croquis y tres cargas, la voladura por un custodio de guantes por orden del contraalmirante (R) Olaciregui, la hora (dos y catorce, por un reloj), quién sostuvo y hasta cuándo, Tomás Yáñez muerto a las tres y cincuenta, Malena Freire, treinta y cuatro; las horas, en la planilla de la doctora Etchart | cap-34 | se lo dicta Pedro en la camilla y lo escribe con lápiz en la libreta |
+| la de Cosquín | Pedro se llama Pedro | cap-34 | le pregunta el nombre al darle el mate |
 
 ## Previsto por las fichas rehechas de la Parte Dos (todavía no ocurrió)
 
