@@ -126,7 +126,7 @@ El sábado bajaron por la costa con neblina, pasaron Mar del Sur entre médanos,
 
 —Pase, comandante.
 
-Adentro había vitrinas de aluminio, maquetas de submarinos colgadas del techo con tanza y carteles plastificados escritos en letra de cuaderno. Iriarte hablaba con el punto rojo sobre la maqueta más grande y citaba a un filósofo que había dicho en un podcast que nada de esto era casualidad. Lucía leyó el cartel de abajo: «El 29 de julio de 1945, a las 04.17, en una playa del partido que este Museo prefiere no nombrar, desembarcó el pasajero principal. Hora estimada por el Museo.»
+Adentro había vitrinas de aluminio, maquetas de submarinos colgadas del techo con tanza y carteles plastificados escritos en letra de cuaderno. Iriarte hablaba con el punto rojo sobre la maqueta más grande y citaba a un filósofo que había dicho en un podcast que nada de esto era casualidad. Lucía leyó el cartel de abajo: «El 29 de julio de 1945, a las 04.17, en una playa del partido que este Museo prefiere no nombrar, desembarcó el pasajero principal. Hora estimada por el Museo».
 
 —Una hora estimada al minuto —dijo Lucía.
 
@@ -136,7 +136,7 @@ El punto rojo saltó a un recorte amarillo, en la vitrina del U-977, al lado de 
 
 —Está en los papeles de los americanos: «Llegarán dentro de una semana». ¿Quiénes llegaban, comandante? Usted sabe quiénes.
 
-Pedro se agachó a leer el recorte. Iriarte ya iba hacia el rincón, donde había un bote de goma gris, desinflado sobre una tarima, con su etiqueta: «Bote de goma alemán. Mar del Sud, 1945». Lo iluminó al pasar y siguió hacia el fondo. Lucía se agachó junto a la tarima. En el piso del bote, debajo de la pintura, había números en relieve. Pasó el dedo por encima y leyó 1982.
+Pedro se acercó a leer el recorte. Iriarte ya iba hacia el rincón, donde había un bote de goma gris, desinflado sobre una tarima, con su etiqueta: «Bote de goma alemán. Mar del Sud, 1945». Lo iluminó al pasar y siguió hacia el fondo. Lucía se quedó junto a la tarima. En el piso del bote, debajo de la pintura, había números en relieve. Pasó el dedo por encima y leyó 1982.
 
 —El del desembarco —dijo Iriarte, al fondo, junto a un cajón sobre dos caballetes—. Le digo más: lo bajaron entre seis.
 
@@ -148,7 +148,7 @@ Lo midió de punta a punta con la cinta de Pedro y otra vez por el ancho. En la 
 
 —¿Y? —preguntó Iriarte—. ¿Cuánto da?
 
-Lucía le señaló el sello con el lápiz. Iriarte se agachó a mirarlo.
+Lucía le señaló el sello con el lápiz. Iriarte le apuntó el láser.
 
 —El sello se lo pusieron después, para despistar.
 
@@ -232,7 +232,7 @@ Lucía se sentó en el borde de la cama. Su madre siguió:
 
 —Mamá, el jueves. El jueves yo te llamé desde el teléfono de. ¿A qué hora entraron?
 
-—No sé —dijo Susana, después de un silencio—. Anoche. A las seis salí con la linterna y vi el portón.
+—Anoche —dijo Susana, después de un silencio—. Oí el portón y salí al patio. Uno de guantes me sacó de la puerta del garaje, sin una palabra. Me agarró de acá.
 
 Lucía fue hasta la ventana. En la niebla no se veía el auto de Pedro.
 
