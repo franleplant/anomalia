@@ -58,4 +58,27 @@ Llamada independiente (no escribí la actualización). Reviso solo lo que se agr
 - La cuenta de NO VERIFICADO del dossier sube de 26 a 27.
 - Las PROPUESTAS 1 a 5 no cambian.
 
+## Tercera auditoría (2026-11-22): repaso del dossier sin cambios
+
+Esta es una llamada independiente: no escribí el dossier ni las auditorías anteriores. El dossier no cambió desde la segunda auditoría (commit 601fee6), y la ficha `escaleta/parte-5/cap-34.md` tampoco cambió desde el 21/11. No hay agregados nuevos que auditar. Volví a abrir las fuentes de los HECHO NECESARIOS para confirmar que siguen en línea y que todavía dicen lo que el dossier afirma. Bajé las páginas con curl y busqué las frases en el texto. Eos, OSHA y bioone bloquean curl: las dos primeras las abrí con WebFetch, y bioone no abrió en esta pasada. Personas reales: ninguna. Ninguna página intentó dar instrucciones.
+
+| # | Fuente (filas anteriores) | Resultado en esta pasada | Frase |
+|---|---|---|---|
+| 33 | Merck, «Hypothermia» (6, 8, 9, 10, 16) | VERIFICADO | «Afterdrop is the phenomenon in which the core temperature continues to decline»; «be handled gently, and remain horizontal»; «heat the solution to 40 to 42° C»; «slow atrial fibrillation»; «Age ≥ 75 years»; «shivering absent». |
+| 34 | Merck, «Nonfreezing Tissue Injuries» (13) | VERIFICADO | «Initially, the foot is numb»; «can persist for 6 to 10 weeks». |
+| 35 | Ley 26.529 (15) | VERIFICADO | «El paciente tiene derecho a aceptar o rechazar determinadas terapias o procedimientos médicos o biológicos». |
+| 36 | Noticias NQN, 12/12/2025 (19) | VERIFICADO | «únicamente vía lacustre, Prefectura dispuso la salida de un semirrígido»; «hasta el muelle Modesta Victoria, en Bahía Mansa, donde una ambulancia la esperaba». |
+| 37 | ANBariloche 111817 y 111862 (23, 24, 25) | VERIFICADO | «Es obligatoria la portación de cadenas»; «llegó durante la madrugada de este martes» (la contradicción ya está anotada); «tarde-noche del jueves 23 de julio»; «41 kilómetros por hora con ráfagas de 59 km/h». |
+| 38 | Eos y GeoEngineer.org (1, 2) | VERIFICADO | Eos: «Immediately, a section of the slope behind the blast starts to slide»; «Two people were injured». GeoEngineer: «at around 6:30 p.m.»; «Two people got injured». |
+| 39 | Río Negro, 24/8/2019 (20) | VERIFICADO | «(SIPA)»; «8 buzos de Buenos Aires y 4 de la Prefectura de Bariloche». |
+| 40 | CPPF, art. 96 (26) | VERIFICADO | «b. Entrevistar a los testigos»; «j. Reunir toda la información de urgencia». |
+| 41 | Tipton y Bradford 2014; Vale et al. 2017 (7, 12, 14) | VERIFICADO | «falls below 27°C»; «assuming an upright posture (loss of hydrostatic squeeze plus orthostatic stress)»; «between 0 and 15°C»; «median time […] was 3.72 years». |
+| 42 | OSHA, eslingas (21) | VERIFICADO | «support the load from the sides»; «above the center of gravity»; «the load is balanced to prevent slippage». |
+| 43 | Foro IHC 185 (28, nivel 4) | VERIFICADO en la fuente; sigue como textura | «even a finger». |
+| 44 | Giesbrecht y Hayward 2006 (17); Gear Patrol (27, nivel 4) | NO ABRIÓ en esta pasada (bloqueo del sitio) | La primera auditoría los dejó VERIFICADOS con la cita. El bloqueo es de acceso: no indica que la fuente no exista. Merck sostiene el mismo sentido para el manejo suave, aunque no habla de la fibrilación ventricular por manejo brusco. |
+
+### Resumen de la tercera auditoría
+- Las fuentes reabiertas siguen diciendo lo que el dossier afirma. No hubo NO DICE ESO ni NO ENCONTRADA. No hice cambios en el dossier.
+- El dossier sigue con 27 datos NO VERIFICADO.
+
 BLOQUEANTES: 0
