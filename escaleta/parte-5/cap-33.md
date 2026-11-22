@@ -149,6 +149,7 @@ El lector aprende que Olaciregui prefiere que el núcleo termine en manos de Wad
 - **Los guantes de Ibarra** (cap-10, P-079): la única vez que se le vio la mano fue en cap-10; a las 02:07 se acomoda el guante, no se lo saca.
 - **El bote del vecino es la lancha** (cap-31; deriva de cap-31 v5, A-1): la lancha de fibra con fuera de borda; «el bote» de esta ficha es esa lancha, no el bote de remos del muelle.
 - **Gastón llegó por la senda** (deriva de cap-31 v5, A-3): lo bajó el vecino en la camioneta; la estación registra sola en el patio del vecino toda la noche (P-504).
+- **«Testigos» es palabra de Ismael** (deriva de cap-31 v16, A-1): en cap-31 la dijo él («Testigos. Sentados, con las velas encendidas, sin tocar.»); Lucía solo dijo «Lo que hay en esa cueva no se lleva a nadie.» y nunca llamó «testigo» al objeto delante de Ismael. Si la palabra vuelve en la playa, vuelve en boca de Ismael o como eco de la suya.
 
 ## Exposición
 - **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): diez minutos por mano. Las horas de la planilla (la letra de Gastón) entran como documento, no como prosa de Lucía. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.

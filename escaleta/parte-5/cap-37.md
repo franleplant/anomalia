@@ -142,6 +142,7 @@ Ecos (no son pagos: ya se pagaron antes): **P-005** "Es schreibt mit", en boca d
 - **Dekker** (cap-34): el cuaderno de tapa dura; en la cadena, sin él.
 - **El último cuaderno de Raúl** (cap-26, cap-29): las columnas con la hora antes y después.
 - **El oficial del parte** (cap-34, cap-35).
+- **El temblor de la tarde del 21** (deriva de cap-31 v16, A-2): en cap-31 la pantalla de Gastón mostró «un temblor fino, de pocos nanoteslas», sin marca. En la nota técnica (P-504) es ruido de fondo, la línea base contra la que se mide; la única firma del núcleo es la caída de las 2:14 (R21: aparece solo cuando el núcleo actúa fuerte). Nadie lo lee como el núcleo despierto la víspera.
 
 ## Exposición
 - **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): ciento ochenta testigos. La cifra de la Lista no va en la prosa (ya en la ficha); la cuenta contra Nadia se dice una vez. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.
