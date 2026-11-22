@@ -324,7 +324,7 @@ Sostiene la pista falsa del sacrificio de Pedro (PF-11, por un canal por capítu
 - **cap-35.** La hipotermia grave y la mano derecha, con daño permanente; los grados.
 - **cap-36.** Pregunta abierta: si va a estar despierto para cuidarla.
 - **cap-37.** De guardia en la puerta del depósito, afuera de la cadena por la mano.
-- **cap-38.** Once días sin guardia a hora fija; esa noche duerme de corrido y nadie hace la guardia de cuatro (cierre).
+- **cap-38.** Once días sin guardia a hora fija; en el hotel de San Antonio Oeste se despierta a su hora y vela el dictado de Lucía sin decírselo; en la caleta le entrega la astilla que guardaba (cierre, sin moño: la guardia cambia de objeto; «durmió de corrido» sale en la alfa, `plan-general.md` §25.3).
 
 ### H-16. Los epígrafes
 La segunda trama (`layout.md`). Uno por capítulo. El texto de cada capa está en `escaleta/plan-general.md` §4 con los ajustes de `revelaciones.md` §5 y de los pedidos de las fichas (`decisiones/parte-4.md` 8; `decisiones/parte-5.md` 11: Raúl en cap-34 y Tomás de 1952 en cap-35); acá, solo cómo se cruza con los otros hilos.

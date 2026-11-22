@@ -117,7 +117,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 32 | Él rompe la promesa en el agua, con ella grabando. | la promesa rota |
 | 34 | Ella queda ausente con la mano en el casco; él le separa la mano y la saca cargada hasta el bote; al volver, ella se sienta a su lado sin hablar. | él la saca |
 | 36 | Frente al alambrado, 1984, de espaldas al galpón; se da vuelta y lo señala; le pide que siga grabando y ella apaga el teléfono; ella pide permiso para publicar; él le da sus notas de servicio. | la verdad dicha |
-| 38 | El domingo en Los Tilos: "Tomá, pa." | padre e hija |
+| 38 | — (la mesa de Los Tilos y «Tomá, pa.» salen en la alfa, `plan-general.md` §25.3: la relación cierra en la Base, cap-36) | — |
 | 99 | Trajo a Abigail con el sí de él; traduce y deja de traducir cuando importa; sabía lo de Vogel y lo guardó; da vuelta el teléfono. | — |
 
 **Silencios declarados:** ninguno pasa de cinco capítulos.
@@ -148,7 +148,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 32 | Pedro repite el gesto de su padre: la mano en el borde del casco, el agua lisa como un vidrio. | el gesto heredado |
 | 34 | Tomás: "Usted tiene a quién ir a ver los domingos." Pedro sale vivo por su padre. | el hijo vuelve |
 | 36 | El domingo 9 le cuenta la playa; la entrada de Rosa de las 2:14 y el reloj de Tomás; "¿Y el señor que se quedó?" "Se quedó, papá." | el hijo que le cuenta |
-| 38 | El último domingo del libro, con caldo, Lucía, Malena y Rosa; Javier le hace la venia a Lucía. | — |
+| 38 | — (el domingo 11 sale de página en la alfa, `plan-general.md` §25.2; la venia de Javier a Lucía llega solo por el renglón de Rosa en cap-99) | — |
 | 99 | Los cien años: Javier dice la palabra mirando a Abigail, y Pedro lo ve decir, por última vez, algo que nadie le creía y que era verdad. | cerrada |
 
 **Silencios declarados:** ninguno pasa de cinco capítulos.
@@ -474,7 +474,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | 24 | El cuaderno de Rosa pone a Pedro a buscar ("Lesen"); el traductor del teléfono de Rosa; Rosa anota "Este no lo quemé"; le da el repasador; "El doctor no lo deja viajar, mi hijo." | — |
 | 28 | Rosa en la mesa cuando Javier dice "Miré"; lo anota en verde. | — |
 | 36 | La entrada del 23 de julio, 2:14: "Ya lo están mirando todos. Que no tengan miedo."; Pedro le pide que el cuaderno no salga de Los Tilos: "Esto es de él." | el registro guardado |
-| 38 | El último domingo: Rosa anota algo y no dice qué. | — |
+| 38 | — (sale con el domingo 11, alfa; el renglón del 11/10 se lee en cap-99) | — |
 | 99 | No quiere una desconocida que lo ponga de guardia el día de su torta; Javier dice la palabra con la entonación con que la llama a ella de noche; Rosa le presta la birome verde a Abigail: "Eso." | cerrada |
 
 **Silencios declarados:** cap-19 a cap-23 (Pedro lejos de Los Tilos; la llamada de cap-16 y el caldo guardado la sostienen) y cap-29 a cap-35 (Javier y Rosa quedan en Mar del Plata mientras todo pasa en el Brazo; la entrada de las 2:14, que se lee en cap-36, se escribe en ese tramo).
