@@ -1,227 +1,213 @@
-# Estado de los hilos después de cap-35
+# Estado de los hilos después de cap-36
 
-Foto del estado del libro **después de cap-35** («Elemento secuestrado», Lucía, del viernes 24 al viernes 31 de julio de 2026), sobre el texto cerrado en `capitulos/cap-35.md` (**v8**, igual a `borradores/parte-5/cap-35-v8.md`). Última revisión de continuidad: `borradores/parte-5/cap-35-v7-continuidad.md` (BLOQUEANTES: 0, AJUSTA: 0); los diez AJUSTA de v5 siguen abajo. v7 corrige la deriva de v5 (`decisiones.md`, «cap-35 (Parte Cinco), deriva de cap-35-v5-continuidad.md»): «media guardia» pasa a «media hora» (R15, `sistema.md` §4), «La reconoció desde la puerta.» pasa a «La miró desde la puerta.» y «que lo había visto llegar» pasa a «que había visto llegar al defensor»; v8 es la pasada mecánica (`cap-35-v8-mecanico.md`). La página no da ninguna hora de reloj; las fechas salen de los días de la semana («el viernes», «Mañana», «el lunes», «El martes», «El miércoles», «El jueves», «El viernes»). Solo entra lo que está en página; lo que todavía no se reveló, no. `epigrafes/parte-5.md` todavía no está escrito. Cap-35 es el último capítulo cerrado en orden de lectura, así que esta foto se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-36** («Sin novedad», Pedro, agosto de 2026), sobre el texto cerrado en `capitulos/cap-36.md` (**v12**, igual a `borradores/parte-5/cap-36-v12.md`; **recerrado tras la deriva de v3**, `decisiones.md` 2026-11-22, A-1 a A-7 y C-1). Última revisión de continuidad: `borradores/parte-5/cap-36-v3-continuidad.md` (BLOQUEANTES: 0, AJUSTA: 7). De v6 a v12 solo hubo correcciones sin juez: la costura de Rosa («Rosa había vuelto a la puerta.», C-1), «en el hotel de junio» (A-4), «¿Promete decir verdad, capitán?» (A-2), «—No.» al mozo (en lugar de «Negativo.», ya usado en la Parte), «el marinero se asomó de la garita» (el CORREGIR que estaba pendiente en `informes/pendientes.md`: resuelto en v9), «Sin gorra, se llevó a la frente la mano de la férula» y «lo comparó con la cara». Fechas en página: «El martes» (la comisión), «el viernes 14» (vence el descargo), «El domingo» (Los Tilos; el 9 por la ficha), «El jueves» (el juzgado; la nota es «la nota del 13»), «el sábado 29», «Ayer fue viernes», «el miércoles» (el pedido de Olaciregui por el defensor). La página no da ninguna hora de reloj del presente; la única hora es la de Rosa, «02.14». Solo entra lo que está en página; lo que todavía no se reveló, no. `epigrafes/parte-5.md` todavía no está escrito. Cap-36 es el último capítulo cerrado en orden de lectura, así que esta foto se copia a `escaleta/estado-hilos.md`.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | **En custodia, sin contacto.** R15: «En el galpón había cuatro prefectos, uno en cada esquina de la lona, y los cuatro estaban de espaldas a lo que custodiaban.»; «Dos se quedaron mirándolo y perdieron media hora sin enterarse.» Lucía «apartó la cara antes de fijar la vista». R8, ante la ley: «Lejos de acá, se duerme.» R16 solo implícita (nadie lo mira); Lucía no anota en página que tardará en despertar. El video del cesio se ve en el juzgado. Nadie toca el núcleo ni la astilla | 0 |
-| H-02 La bitácora | Sin mover (dormancia declarada de cap-29 a cap-35; cap-35 no tiene a Brandt: P-202 pasa a cap-37) | 7 (declarada; termina aquí) |
-| H-03 El topo | **Cerrado**: Kreimer internado bajo custodia, declara desde la cama con un defensor, cáncer de páncreas («No se lo había contado a nadie.»); la visita: «¿Cuánto me cobró el turno?» / «Una hora quince.»; «Gracias, querida.»; el jueves, la cama con el colchón desnudo. La muerte no se dice (A-2) | 0 |
-| H-04 La galería y Tomás | **Cerrado con tumba**: entierro en el cementerio del pueblo, cruz de ciprés; la ceremonia en la orilla frente a la ceniza; la Chola pasa a Lucía. Sin reloj de pared en la ceniza (A-8): «asomaban puntas de caño» | 0 |
-| H-05 La Custodia y la extracción | Sin mover en página: ni Olaciregui ni Ibarra ni los viejos; sus detenciones no se cuentan (A-11). El reloj de Tomás no aparece | 1 |
-| H-06 Wade Meridian | **Se mueve**: Hollis, detenido el viernes 24 por Gendarmería en Samoré «con una camioneta llena de equipos»; Caroline «cruzó el jueves»; Estados Unidos pide el elemento «para análisis» y la libertad de Hollis en el mismo oficio | 0 |
-| H-07 El Umbral | Tenue: «algunos peregrinos que se habían quedado en el pueblo» en el entierro; dos peregrinos jóvenes bajan el cajón; Nadia. Ni Ismael ni Funes | 0 (tenue) |
-| H-08 La cortina de Hitler | Sin mover | 5 |
-| H-09 Raúl y 2003 | Sin mover (ni el cronómetro) | 1 |
-| H-10 Pedro y la Armada | Tenue: «—A la orden, señora»; declara ante la jueza el martes 28, fuera de página (qué dijo, no se sabe) | 0 (tenue) |
-| H-11 La Anomalía | Tenue: «Lejos de acá, se duerme.» (sin la estación de Gastón; PF-12 quieta) | 0 (tenue) |
-| H-12 Hanna y los nombres | Sin mover | 2 |
-| H-13 La ley | **Se mueve fuerte**: la causa con «elemento»; la audiencia en el galpón; Lucía, testigo y sospechosa; el acta de mayo desmentida; copia a la fiscalía de Bariloche; el pasaporte; el núcleo «no sale del país. Por ahora.»; el lunes, orden del juzgado en la barrera del Centro y faja con su sello en el pabellón viejo; el martes, declaraciones de Pedro y Kreimer; el escrito de Lucía pidiendo una sesión | 0 |
-| H-14 La mujer de la bahía | Sin mover (dormido a propósito, ficha) | 2 |
-| H-15 La guardia | El costo en el cuerpo: hipotermia grave; la mano derecha no cierra del todo, no navega, no nada en invierno; la pelota roja, «los dedos no llegaban a tocarse alrededor de la goma». Lucía deja la guardia junto a la cama para declarar | 0 |
-| H-16 Los epígrafes | `parte-5.md` sin escribir (cap-31 a cap-35 sin epígrafe; el de cap-35 debe ser el registro de Tomás, 16 años, 1952) | 5 (parte-5) |
+| H-01 El objeto y sus reglas | **Sin contacto.** R21, el único eco del libro, cumplido en Mar del Plata: la entrada «23/7, 02.14. Dijo: Ya lo están mirando todos. Que no tengan miedo» y el reloj de Tomás, «Las agujas marcaban las dos y catorce.»; nadie lo explica. H-9 pasa cerrada en su caja de plomo. La astilla, en el pañuelo sin abrir, consta en la causa como de Javier, en poder de la familia («Sin otra medida.»). El núcleo sigue en el pabellón viejo, sin verse | 0 |
+| H-02 La bitácora | **Entra a la causa**: las hojas de Dalldorf, «en idioma extranjero, envueltas en un paño de cocina», remitidas por oficio y reservadas en Secretaría, con el manual descosido al lado; nadie las lee. Brandt no aparece (P-202 en cap-37) | 0 |
+| H-03 El topo | Cerrado. Kreimer no se nombra (A-2 de cap-35 sigue: su muerte no está dicha en página) | 1 |
+| H-04 La galería y Tomás | El reloj de Tomás, en el bolsillo de Pedro, envuelto en el tiento de Nadia, con la tapa de atrás abierta («la dejó como estaba»); «Un señor se quedó en el agua sosteniendo»; «¿Y el señor que se quedó?» «Se quedó, papá.» | 0 |
+| H-05 La Custodia y la extracción | **Se cierra en página**: la teniente entrega al juzgado las cajas precintadas del archivo y la de plomo, «Con acta y dos testigos»; Olaciregui, custodiado por dos federales, sin esposas, «No declaró», «Pidió un té.». Dónde está detenido y por qué causa, no se dice. Ibarra, Funes y los viejos no aparecen | 0 |
+| H-06 Wade Meridian | Tenue: la nota de Malena publica «la cara de Caroline en el hotel de junio» (la foto del salón, cap-20) | 0 (tenue) |
+| H-07 El Umbral | Tenue: «Una chica del Umbral» en la nota | 0 (tenue) |
+| H-08 La cortina de Hitler | **Cerrado con humor**: Iriarte en la tele del bar, el puntero sobre la Patagonia que cae en el mar, «yo siempre supe que había algo»; sin la palabra Hitler | 0 |
+| H-09 Raúl y 2003 | Sin mover en página (H-41 entre las cajas, fuera de página; P-042 sin toque) | 2 |
+| H-10 Pedro y la Armada | **Se mueve fuerte**: la resolución (sin uniforme ni distintivos en actos, sin el centenario, actuaciones por falta gravísima; conserva el grado); Pedro deja vencer el descargo; la venia de los tres oficiales jóvenes, contestada con la mano de la férula; 1984 dicho a Malena; las notas de servicio entregadas | 0 |
+| H-11 La Anomalía | Tenue: el eco de las 2:14 en Mar del Plata (dentro de la Anomalía); el láser de Iriarte que cae en el mar | 0 (tenue) |
+| H-12 Hanna y los nombres | Sin mover | 3 |
+| H-13 La ley | **Se mueve fuerte**: la comisión del Congreso (en recuerdo); la ampliación de Pedro por videoconferencia: el nombre de 1997, la llave callada, las hojas reservadas, la constancia de la astilla; Olaciregui ante la justicia, callado; la audiencia de septiembre para el pedido de Lucía | 0 |
+| H-14 La mujer de la bahía | Vis. 1 en dos escenas separadas: la palabra con chasquidos de Javier («Ya está con eso.», PF-13 sostenida) y la señora que cantaba en la nota de Malena | 0 |
+| H-15 La guardia | 1984: la guardia de espaldas, «Sin novedad», dicha por Pedro; se da vuelta y señala. La pregunta de si va a estar despierto para cuidar a Lucía, abierta | 0 |
+| H-16 Los epígrafes | `parte-5.md` sin escribir (cap-31 a cap-36 sin epígrafe; el de cap-36 debe ser el registro de un oficial de 1984, el bautismo de Olaciregui). Las notas de servicio, origen de los epígrafes de la Parte Tres, pasan a Malena | 6 (parte-5) |
 
 ## Facciones
 
 | facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
 |---|---|---|---|
-| La Custodia | Nada en página. Kreimer (su topo) muere bajo custodia, sin hablar de ella delante de Lucía | detenciones del 23-24 (`facciones.md`, *cap-35 (contado)*: **no está contado**, A-11); Olaciregui ante la jueza en cap-36 | 1 |
-| Wade Meridian | Hollis detenido en Samoré; Caroline cruzó a Chile; la embajada pide el elemento y a Hollis | lo mismo (coincide con la cronología: vie 24/7) | 0 |
-| Comunidad del Umbral | Unos peregrinos en el entierro | cap-36 a cap-38: el Umbral sin el Descenso | 0 (tenue) |
-| CNEA (Gerencia) | No aparece; la barrera la cierra el juzgado, no la CNEA (A-1) | la causa de mayo; la indagatoria del 4/8; cap-37 | 1 |
-| La justicia (federal), Gendarmería y Prefectura | La jueza en el galpón; el núcleo secuestrado y llevado al pabellón viejo; declaraciones de Pedro y Kreimer; Gendarmería en Samoré y en la barrera; el policía federal de Kreimer | cap-36: Pedro ante la jueza (1984, 1997); cap-37: la resolución que niega la sesión | 0 |
-| Prensa | Malena no publica; cuenta el daño de su padre y lo de Kreimer | cap-36 | 1 |
-| La Armada | No aparece | honores a cambio de declarar estrés (agosto) | 1 |
+| La Custodia | El archivo entregado por la teniente; Olaciregui custodiado, callado ante la jueza; le pidió a Malena, por el defensor, que lo visitara | detenidos; sin acción propia hasta el final | 0 |
+| Wade Meridian | Nada en acto; la cara de Caroline, publicada | Hollis detenido; la embajada pide el elemento (cap-35) | 1 |
+| Comunidad del Umbral | Solo en la nota («Una chica del Umbral») | cap-37: los ciento ochenta testigos de la playa | 1 (tenue) |
+| CNEA (Gerencia) | No aparece | cap-37: la oferta del lunes 7 de septiembre (volver si se retracta) | 2 |
+| La justicia (federal) | Videoconferencia; constancias; las cajas del archivo recibidas; audiencia de septiembre para Lucía | cap-37: la resolución del jueves 10 que niega la sesión | 0 |
+| Prensa | Malena publica los testimonios (el 13) y va a publicar las notas de servicio de su padre; Iriarte en la tele | cap-37: la resolución publicada esa tarde | 0 |
+| La Armada | **Actúa**: la resolución; la Base del centenario; los oficiales jóvenes que saludan «hacia la Base sin darse vuelta» | las actuaciones siguen en trámite fuera de página; la destitución no se resuelve en el libro (`decisiones.md` 2026-11-22, A-1; «capitán» sigue siendo correcto) | 0 |
 
 ## Arcos
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Lucía Etchart | **Habla ante la ley y lo paga**: confiesa la astilla, la cámara y el acta; queda sospechosa, sin pasaporte ni credencial; devuelve la astilla a Pedro; entierra a Tomás sin hablar; ve a Kreimer sin perdonarlo en voz alta; pide una sesión | En su lugar (cap-36: *Te van a decir que no.*; cap-37: la resolución y la noche del pabellón) |
-| Pedro Freire | Vivo y dañado, en la sala de clínica; le ordena a Lucía ir a declarar; recibe la astilla de su padre «Declarala vos»; declara el martes fuera de página; la pelota roja | En su lugar (cap-36: 1984 y 1997 ante la jueza) |
-| Malena Freire | Acusa a Lucía por el plan; cuenta el daño; lleva y trae las noticias (el defensor, el cáncer) | En su lugar (cap-36) |
-| Osvaldo Kreimer | Muere (implícito) sin explicarse: arco cerrado | Cerrado |
-| Tomás Yáñez | Enterrado con nombre y cruz | Cerrado |
-| Susana | Dos táperes; «como si yo fuera un perchero»; «Este es para el capitán.» | En su lugar (cap-37) |
-| la jueza federal | Retiene el núcleo, lee el acta, advierte a Lucía, la deja testigo y no perito | En su lugar (cap-36, cap-37, cap-38) |
-| Gastón, Facundo, Nadia, el vecino | En el entierro; Facundo suelta la soga de rodillas; Gastón: «Decí algo vos, Lu»; el vecino, la cruz, el perito y la gata | En su lugar |
-| Olaciregui, Ibarra, Ismael, Funes, Dekker, Valeria | No aparecen | Olaciregui en cap-36 |
+| Pedro Freire | **Habla contra sí mismo y lo paga**: sin uniforme en actos, con el grado y con actuaciones en curso; dice el nombre de 1997 y guarda la llave; le cuenta la playa al padre; guarda la hora de Rosa fuera de la causa (callar para cuidar); confiesa 1984 a Malena y se da vuelta; le da sus notas | En su lugar (cap-38: la guardia de cuatro, la caleta, la astilla a Lucía) |
+| Malena Freire | Publica los testimonios; no visita a Olaciregui; oye 1984 de su padre; apaga el teléfono; recibe las notas | En su lugar (cap-38) |
+| Javier Freire | Oye la playa; «¿Y el señor que se quedó?»; la palabra con chasquidos; *meu fillo* | En su lugar (cap-38, cap-99) |
+| Rosa Benítez | La entrada de las 02.14; guarda el cuaderno en la cartera; no le miente a un juez | En su lugar (cap-99) |
+| Ernesto Olaciregui | Custodiado; calla ante la jueza; «¿Cómo anda tu viejo?»; pide visita a Malena | Cerrado (salvo lo que la alfa decida) |
+| Valeria Medina | Entrega el archivo con H-9; «Buenas tardes, capitán.» | Cerrado |
+| la jueza federal | Repite la pregunta de 1997 y no insiste con la llave; la astilla, sin medida | En su lugar (cap-37: la audiencia y la resolución) |
+| Lucía Etchart | Solo por teléfono: audiencia en septiembre; «Ya sé.»; con nombre y apellido en la nota | En su lugar (cap-37) |
+| Iriarte | En la tele, «yo siempre supe que había algo» | Cerrado |
 
 ## Lo que el lector ya vio de la historia secreta
 
-- Todo lo de las fotos de cap-00 a cap-34.
-- Cap-35 no revela ninguna pieza nueva de la historia secreta. Lo nuevo es legal: lo que el lector sabía desde mayo (la astilla, el acta falsa, el video del cesio, los muertos de la cámara) ahora consta ante la jueza.
-- Lo que el lector **no** vio: qué declararon Pedro y Kreimer el martes 28; cómo y cuándo murió Kreimer; cuándo se trasladó el núcleo al pabellón; qué contesta la jueza al escrito.
+- Todo lo de las fotos de cap-00 a cap-35.
+- Cap-36 no revela piezas nuevas de la historia secreta. RV-10 (1984) ya la había dicho Olaciregui en cap-30; aquí es confesión de Pedro, con detalles nuevos solo de su lado: guardiamarina recién destinado, puesto por Olaciregui, sabía qué era el galpón, firmó «Sin novedad».
+- Lo nuevo es el eco (R21): Javier, a las 02.14 del 23/7, en Mar del Plata, dijo lo que Tomás pedía. Nadie lo explica.
+- Lo que el lector **no** vio: dónde está detenido Olaciregui y en qué causa; qué decide la Armada sobre la falta gravísima (en trámite); el contenido de las hojas para la causa; qué hace Malena con las notas.
 
 ## Curva de tensión
 
 | cap | tensión (1-10) | pico | nota |
 |---|---|---|---|
-| cap-00 a cap-33 | — | — | ver `escaleta/estado-hilos/cap-33.md` y anteriores |
-| cap-34 | 10 → 5 | la ladera; la muerte de Tomás | fin del clímax |
-| cap-35 | 4 → 5 → 3 | la confesión ante la jueza («No la devolví.»); la barrera que no abre | capítulo de reacción y duelo; respiro al principio (el hospital); cierre bajo (uno de los dos de la Parte, con cap-38) |
+| cap-00 a cap-34 | — | — | ver fotos anteriores |
+| cap-35 | 4 → 5 → 3 | la confesión ante la jueza; la barrera | reacción y duelo |
+| cap-36 | 3 → 6 → 4 → 6 | la hora de Rosa con el reloj; el nombre ante la jueza; la confesión frente a la Base | cuentas cerradas sin uniforme; respiro en el bar (Iriarte y el mozo); cierre en decisión cumplida |
 
 ## Voces
 
-Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-34 siguen en sus fotos.
+Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-35 siguen en sus fotos.
 
-- **Lucía** (cap-35): «—Porque lo medí antes —dijo—. Con una astilla del mismo material, sin permiso de nadie, desde mayo.» / «—Treinta y seis con dos.» Coincide: cifras, frases cortas, la confesión sin justificarse. «—Ya llegamos —le dijo a la caja—. Aguante un poco.»: le habla de usted a la gata, como Tomás.
-- **Pedro** (cap-35): «—Esa ventana no da al norte —dijo Pedro—. Da al nornordeste. Media cuarta.» / «—Andá a declarar lo que vimos —dijo Pedro desde la cama.» Coincide: rumbos y órdenes; humor seco («Me la pusieron en alto para que no se caiga de la cama.»). «—A la orden, señora» (no *afirmativo*, como decía la ficha).
-- **Malena** (cap-35): «—El plan era tuyo. Vos contaste los pasos hasta la piedra blanca, vos pusiste diez minutos por mano. A mí me había prometido que no lo iba a tocar.» Coincide: el dato exacto, el reproche. «—Hipotermia grave —le decía a Susana—. En la historia clínica dice grave, con esa palabra.»
-- **Susana** (cap-35): «—Ni a nadar en invierno —dijo Susana—. Se lo dijo el médico a otro médico en el ascensor, delante de mí, como si yo fuera un perchero.» / «—Este es para el capitán.» Coincide (termina la frase de otra).
-- **Kreimer** (cap-35): «—Las de esa panadería las rellenan con dulce de leche de repostería, que es más firme y no se corre con el calor de la bolsa —dijo—, y por eso aguantan hasta el otro día […]» / «—¿Cuánto me cobró el turno?» / «—Gracias, querida.» Coincide: la oración larga y el «querida»; esta vez la interrupción («—Osvaldo.») lo deja sin retomar.
-- **La jueza** (cap-35): «—Los tengo así desde la primera noche —dijo la jueza—. Dos se quedaron mirándolo y perdieron media hora sin enterarse. Siéntese, doctora.» / «—El elemento no sale del país. Por ahora.» Coincide con cap-28: seca, procesal, usted.
-- **El vecino** (cap-35): «—Era buen vecino —dijo—. Me arregló el bote dos veces y no me cobró ninguna.» / «—Ella también, desde el miércoles.»
-- **Gastón** (cap-35): «—Decí algo vos, Lu —dijo Gastón—, que vos…» (se corta, como siempre). «Lu» es nuevo (N-6 de v3, para la alfa).
-- **Facundo** (cap-35): «—Dejala —dijo Facundo.» Coincide.
-- **El gendarme de la barrera** (cap-35): «—Tengo orden, doctora —dijo—. Del juzgado, de esta mañana.»
-- **La enfermera** (cap-35, nueva): «—Para mí es la ventana del estacionamiento —dijo—. ¿Cómo pasó la noche, Freire?»
-- **El policía federal** (cap-35, nuevo): «—Diez minutos, señora —dijo.»
-- **El oficial del parte, Nadia**: no hablan.
+- **Pedro** (cap-36): «—Ernesto Olaciregui —dijo—. Era mi jefe.» / «—Repasador —dijo Pedro.» / «—Todas. Publicalas.» / «—Ese —dijo—. Yo miraba para acá.» Coincide: partes, órdenes, humor seco por lo bajo. La confesión en frases de parte, sin adjetivos.
+- **Javier** (cap-36): «—¿Había mar de fondo? —preguntó.» / «—Con agua quieta se ve todo lo que hay abajo.» / «—¿Y el señor que se quedó? —preguntó Javier.» Coincide: el marinero de los días buenos, una frase; *meu fillo*.
+- **Rosa** (cap-36): «—Cortito, mi hijo —dijo—. Anoche se levantó a buscar la ventana y la médica no quiere que lo agiten.» / «—Vaya a saber, mi hijo. La dice desde marzo. Yo no la sé escribir. Pongo que hizo el ruido.» / «—Mire que yo a un juez no le miento, mi hijo» Coincide (mi hijo, la médica, lo práctico).
+- **Malena** (cap-36): «—Lo sé mejor que vos, Pedro —dijo Malena, sin bajar el teléfono—. El 28 de junio entró la CONADEP con un testigo.» / «—¿Lo puedo publicar, pa?» Coincide: el dato exacto, el reproche; «Pedro» cuando se enoja, «pa» al pedir. «Te estoy grabando, eh» (eco de cap-02).
+- **Olaciregui** (cap-36): «—¿Cómo anda tu viejo?» Coincide: la cortesía; ninguna amenaza.
+- **La jueza** (cap-36): «—¿Promete decir verdad, capitán?» / «—Deje —dijo la jueza desde la pantalla». Coincide: seca, procesal, usted. El juramento es el de cap-28; el paso de *señor Freire* a *capitán* es a propósito (`decisiones.md` 2026-11-22, A-2).
+- **Valeria** (cap-36): «—No declaró —dijo—. Ni el nombre. Pidió un té.» / «Buenas tardes, capitán.» Coincide (usted, dos teléfonos).
+- **Lucía** (cap-36): «Pedí la sesión con un testigo de cada parte y un cronómetro que no sea el mío.» / «—Ya sé.» Coincide.
+- **Iriarte** (cap-36): «—A la de la piedra yo la tuve en el museo, en mayo, antes que nadie —decía Iriarte—. Le digo más: yo siempre supe que había algo.» Coincide («Le digo más»).
+- **El secretario** (cap-36, nuevo): «—Hojas cuadriculadas manuscritas, en lápiz, en idioma extranjero, envueltas en un paño de cocina»
+- **El mozo** (cap-36, nuevo): «—Usted es el que salió en la tele, ¿no? —le preguntó el mozo al dejarle el café—. El de la playa.» Pedro: «—No.»
+- **El oficial joven** (cap-36, nuevo): «—Capitán»
 
 ## Motivos
 
 | motivo | dónde apareció | estado |
 |---|---|---|
-| testigo | Lucía, testigo ante la ley («Usted es testigo, doctora. No es perito.»); el Estado custodia el testigo de espaldas; el oficial que la mira | **se carga** (hacia la sesión y cap-37) |
-| grabación | el video del cesio en la pantalla del juzgado | se carga (sale del bolso a la causa) |
-| memoria | Kreimer: «Tu padre, los domingos, nos llevaba al mirador del Moreno»; cortado por «—Osvaldo.» | se gasta |
-| silencio | Lucía no habla en la orilla; Kreimer no se explica; ella no lo perdona en voz alta; Pedro no abre el pañuelo | fuerte |
-| guardia | Lucía deja la guardia junto a la cama para declarar; los prefectos de espaldas «Miraban la puerta» | se transforma (la guardia del Estado) |
-| relojes | ninguno en página (ni el reloj de Tomás ni el de pared en la ceniza: A-8); «para medir, con testigos y por reloj» en el escrito | descanso; el reloj de Anselmo sin aparecer desde cap-34 |
-| manos | la mano vendada de Pedro, la pelota roja; la mano del video que se afloja; «uno con la mano encima» | **undécimo capítulo seguido**, contra el descanso que pedía la ficha (aquí es daño, no gesto); cap-36 debería descansar |
-| frío | nieve nueva en el cementerio, cadenas, la nieve en el lomo de la gata | se gasta |
-| comida | los táperes de Susana; las bolas de fraile; el desayuno con el film | se carga (cap-01) |
-| credencial y documentos | la credencial que no abre, el pasaporte, el escrito con número de documento | se carga (cap-37) |
+| testigo | Pedro testigo ante la jueza; las cajas «Con acta y dos testigos»; Lucía pide «un testigo de cada parte»; el cuaderno de Rosa como testigo guardado | se carga (cap-37) |
+| grabación | Malena graba la confesión y apaga el teléfono; la nota con las voces; el acta dictada | **se paga** (la promesa rota, sin nombrarla) |
+| memoria | Javier va y vuelve de la ventana; el cuaderno «Esto es de él» | se carga (cap-99) |
+| silencio | Olaciregui «No declaró»; Pedro calla la llave; el cuaderno que no sale de Los Tilos; Malena con la mano en el bolsillo | fuerte, y elegido |
+| guardia | 1984, la puerta y la persiana; «Sin novedad»; «Yo miraba para acá» | **se paga** |
+| relojes | el reloj de Tomás parado a las dos y catorce, tapa abierta | se paga (R21); el reloj sigue con Pedro |
+| manos | la mano izquierda sobre el reloj; la mano de la férula en la venia y ante el padre; Malena agarra el sobre «con las dos» | **duodécimo capítulo seguido**; aquí es consecuencia (la férula) y gesto final. Cap-37 debería descansar |
+| uniforme y gorra | el uniforme en la funda del sastre, la gorra en el estante; la venia sin gorra | nuevo; se gasta |
+| papeles | la resolución, el acuse de recibo, el acta, el sobre de papel madera | se gasta |
 
 **Lugares, detalles ya usados (rotar).**
-- El Hospital Zonal: la ventana al estacionamiento («nornordeste»); la ambulancia de Villa La Angostura con balizas; el policía en la silla de plástico; la tarjeta «O. Kreimer»; la sala de clínica con la tele apagada y el cajón de la mesa de luz; la niebla del miércoles; la radio del vecino de cama con los partes de la ruta; el colchón desnudo. **No se usó**: la guardia nueva por dentro.
-- El galpón de Prefectura: la lona verde que no llega al suelo de un lado; los tacos de madera; el piso de cemento; la mesa plegable; el gorro de lana de la jueza; la silla del testigo de espaldas a la lona.
-- El cementerio: la cruz de tabla de ciprés, la tierra removida con nieve nueva, la soga contra una raíz.
-- La orilla del Brazo frente a la casa: el agua quieta con nieve encima, la ceniza bajo la nieve, «puntas de caño», el tronco. **No se usó**: el reloj de pared derretido, la chapa retorcida (A-8).
-- El Centro Atómico: la barrera del personal con el lector y la luz roja; la garita; la parada del colectivo; la faja del juzgado en la puerta del pabellón viejo. **No se usó**: los ciclistas de la Bustillo.
-- Melipal: la cocina, la Chola en la silla de enfrente, la pava. **No se usó**: la madera que cruje, la estufa, el lago en la ventana.
+- El departamento de Pedro (§7.1): la mesa de la cocina, el placard del dormitorio, el uniforme en la funda, la gorra en el estante de arriba. **No se usó**: la ventana de la guardia de cuatro (queda para cap-38).
+- Los Tilos (§7.3): la puerta de la pieza, el radiador que golpetea, la silla vuelta a la ventana del lado del mar, la colcha, el office, la cartera de Rosa. **No se usó**: la tele sin volumen, el deck.
+- El Juzgado Federal de Mar del Plata: el banco del pasillo, la mesa de entradas, la sala del fondo, la sala chica con pantalla y cámara.
+- El puerto (§7.1): el viento del sur con olor a harina de pescado, los lobos entre las lanchitas amarillas, el muelle, el bar de la escollera con la tele arriba de la caja.
+- La Base, desde afuera (§7.2): el muro, la lona del centenario, la garita del marinero, el galpón de buzos lejos, detrás de otros techos. El galpón no se vio por dentro.
 
 ## Relaciones
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-01 Lucía y Pedro | **Amigos**: el humor de hospital; «Andá a declarar lo que vimos» y ella obedece; la astilla de vuelta, «Declarala vos»; «¿Pasaste por abajo?» «Sí.» y él le hace lugar del lado de la mano buena | 0 |
-| R-02 Pedro y Malena | Malena lo defiende contra Lucía y cuenta el daño; sin escena juntos en página | 0 (indirecto) |
-| R-03 Pedro y Javier | Por la astilla («Es de tu papá»), en el cajón sin abrir | 0 (tenue) |
-| R-04 Lucía y Susana | **Alerta resuelta**: el táper y «un beso apurado sobre la oreja»; Susana le termina la frase a Malena | 0 |
-| R-05 Lucía y Kreimer | **Cerrada sin perdón en palabras**: las bolas de fraile, «Una hora quince.», «Gracias, querida.»; la cama vacía | 0 (cerrada) |
-| R-06 Pedro y Olaciregui | Sin beat | 1 |
-| R-07 Lucía y Raúl | Sin beat (Kreimer lo nombra: «Tu padre, los domingos…»; tenue) | 0 (tenue) |
-| R-08 Lucía y Tomás | **Cerrada sin despedida**: no dice nada en la orilla; se queda con la Chola | 0 (cerrada) |
-| R-09 Pedro y Tomás | Cerrada en cap-34; sin el reloj en cap-35 | 1 |
-| R-11 Lucía y Gastón | «Decí algo vos, Lu»; Facundo lo frena | 0 |
-| R-12 Pedro y Valeria | Sin beat | 1 |
-| R-13 Lucía y Dekker | Sin beat | 1 |
-| R-14 Lucía y Nadia | Tenue: Nadia en el entierro | 0 (tenue) |
-| R-15 Lucía e Ismael | Sin beat | 2 |
-| R-16 Javier y Rosa (y Pedro) | Sin beat (Javier solo por la astilla) | 7 (**alerta**) |
-| R-17 Lucía e Ibarra | Cerrada en cap-34 | — |
-| R-18 Malena y Olaciregui | Sin beat | 3 |
-| R-19 El oficial del parte | **El que mira**: el único prefecto que la saluda en el galpón; en la puerta del pabellón | 0 |
-| Lucía y la jueza (sin ID) | **Empieza**: testigo, sospechosa; «Alguien lo tiene que medir.» / «Para eso hay peritos.»; el escrito | 0 |
-| Lucía y Caroline (sin ID) | Sin beat (nombrada por Lucía: «La señora era Caroline.») | 0 (tenue) |
-| Pedro y Hollis (sin ID) | Sin beat | 3 |
+| R-01 Lucía y Pedro | Por teléfono: «Te van a decir que no.» «Ya sé.»; la mano «saludaba» | 0 (tenue) |
+| R-02 Pedro y Malena | **La verdad dicha**: 1984 frente a la Base; ella apaga el teléfono; las notas de servicio | 0 |
+| R-03 Pedro y Javier | **El hijo que le cuenta**: la playa entera; «¿Y el señor que se quedó?»; *meu fillo* | 0 |
+| R-04 Lucía y Susana | Sin beat | 1 |
+| R-05 Lucía y Kreimer | Cerrada | — |
+| R-06 Pedro y Olaciregui | **Cerrada**: el pasillo; Pedro no se pone de pie; «¿Cómo anda tu viejo?»; el nombre ante la jueza; Olaciregui calla | 0 (cerrada) |
+| R-07 Lucía y Raúl | Sin beat | 1 |
+| R-09 Pedro y Tomás | El reloj y «Un señor se quedó» | 0 |
+| R-11 Lucía y Gastón | Sin beat | 1 |
+| R-12 Pedro y Valeria | **Cerrada**: la caja alzada; «Buenas tardes, capitán.» | 0 (cerrada) |
+| R-13 Lucía y Dekker | Sin beat | 2 |
+| R-14 Lucía y Nadia | Sin beat (el tiento de Nadia en el reloj) | 1 |
+| R-15 Lucía e Ismael | Sin beat | 3 |
+| R-16 Javier y Rosa (y Pedro) | **Vuelve** tras el silencio declarado (cap-29 a cap-35): la entrada de las 02.14; «Acá estoy, don Javier.»; el cuaderno guardado | 0 |
+| R-18 Malena y Olaciregui | **Cerrada**: él pide verla por el defensor; ella contesta con el enlace y no va el viernes | 0 (cerrada) |
+| R-19 El oficial del parte | Sin beat | 1 |
+| Lucía y la jueza (sin ID) | La audiencia fijada para septiembre | 0 (tenue) |
+| Pedro y Hollis (sin ID) | Sin beat | 4 |
 
 ## Agencia
 
-Lucía (punto de vista) **empuja**: elige confesar ante la jueza lo que podía callar y con eso consigue que el núcleo se quede; devuelve la astilla; se lleva a la gata; va a ver a Kreimer; manda el escrito. Reacciona en la orilla y en la barrera. Pedro empujó en cap-34 (el parte). Sin alerta.
+Pedro (punto de vista) **empuja** en cada escena: deja vencer el descargo, le cuenta la playa al padre, le ordena a Rosa guardar el cuaderno, dice el nombre ante la jueza y calla la llave, declara la astilla, lleva a Malena a la Base y le da las notas. Sin alerta.
 
 ## Tema: hablar o callar
 
-- Lucía: **habla** ante la ley: la astilla desde mayo, el acta falsa, los dos muertos de la cámara que no denunció (costo: sospechosa en su causa, sin pasaporte, sin entrada al Centro); **calla** en la orilla de Tomás y ante Kreimer (no lo perdona en voz alta); le da la cifra y nada más.
-- Kreimer: calla hasta el final; pregunta solo por el número.
-- Pedro: ordena hablar («Andá a declarar lo que vimos»); su declaración del martes queda fuera de página.
-- Malena: dice lo que su padre calla (el daño) y lo que Lucía no quiere oír (el plan).
-- La jueza: dice la advertencia («no está obligada a declarar sobre hechos que la puedan comprometer») y lee el acta sin cambiar el tono.
+- Pedro: **habla** ante la comisión (1997), ante la jueza (el nombre) y ante Malena (1984), y lo paga con el uniforme y con la cara de su hija; **calla** la llave (lealtad) y la hora de Rosa (para cuidar al padre: «Esto es de él.»), a sabiendas.
+- Olaciregui: calla ante la jueza; habla solo para preguntar por Javier.
+- Rosa: no le miente a un juez, pero el cuaderno queda en su cartera.
+- Malena: publica las voces; apaga el teléfono para oír a su padre; pide permiso antes de publicar.
+- La jueza: no publica la constancia de la astilla.
 
 ## Última aparición
 
 | quién / qué | última aparición |
 |---|---|
-| Lucía Etchart | cap-35 (en la cocina de Melipal, el viernes 31, yendo a llenar la pava) |
-| Pedro Freire | cap-35 (sentado en la cama de la sala de clínica, sin suero, con la pelota roja; el jueves 30) |
-| Malena Freire | cap-35 (en el entierro, el lunes 27; el martes 28, por boca de Lucía) |
-| Susana | cap-35 (en la sala de clínica, el viernes 24, destapándole las lentejas a Pedro) |
-| Osvaldo Kreimer | cap-35 (en la cama del hospital, el miércoles 29; el jueves, la cama vacía) |
-| la jueza federal | cap-35 (en el galpón, el sábado 25; el martes, en la sala de clínica, contado) |
-| el oficial de Prefectura | cap-35 (en la puerta del pabellón viejo, el lunes 27) |
-| Gastón Quiroga | cap-35 (en la orilla, el lunes 27) |
-| Facundo Tello | cap-35 (en la orilla, el lunes 27) |
-| Nadia Acosta | cap-35 (en el entierro, el lunes 27) |
-| el vecino del bote | cap-35 (en la orilla; le da la gata en una caja) |
-| la Chola | cap-35 (en la silla de enfrente, en la cocina de Lucía) |
-| Tomás Yáñez | cap-35 (enterrado en el cementerio del pueblo) |
-| Glenn Hollis | cap-35 (nombrado: detenido en Samoré); en escena: cap-33 |
-| Caroline | cap-35 (nombrada: cruzó el jueves); en escena: cap-33 |
-| Ernesto Olaciregui | cap-34 |
-| Ibarra, los tres viejos | cap-34 |
-| Ismael Cejas, Sergio Funes | cap-34 |
-| Owen Dekker, Valeria Medina | cap-34 |
-| la de Cosquín | cap-34 |
-| Raúl Etchart | cap-35 (nombrado por Kreimer, «Tu padre») |
-| Javier Freire | cap-35 (nombrado: «Es de Javier Freire»); en escena: cap-28 |
-| Rosa, Basualdo | cap-28 |
-| el casco (el elemento) | cap-35 (en el galpón bajo la lona, el sábado 25; desde el lunes, en el pabellón viejo, sin verse) |
-| la astilla de Javier | cap-35 (en el pañuelo, en el cajón de la mesa de luz de Pedro) |
-| la planilla | cap-35 (en la mesa de la jueza) |
-| la memoria del cesio | cap-35 (en manos del secretario de la jueza) |
-| el pasaporte de Lucía | cap-35 (en la mesa de la jueza, sin que lo toque) |
-| la credencial de Lucía | cap-35 (al lado del teléfono, en la cocina de Melipal) |
-| el reloj de Anselmo | cap-34 (en el puño de Pedro) |
-| el cronómetro de Raúl | cap-34 |
-| la piedra de Julián | cap-34 (en la mochila de Nadia) |
-| la lapicera de Kreimer | cap-33 |
-| la casa de Tomás | cap-35 (la ceniza bajo la nieve) |
-| el pabellón viejo | cap-35 (con faja y dos prefectos) |
-| la estación de Gastón | cap-33 |
-| la bitácora de Dalldorf | cap-28 |
+| Pedro Freire | cap-36 (frente al muro de la Base, el sábado 29) |
+| Malena Freire | cap-36 (frente al muro de la Base, con el sobre de las notas en las dos manos) |
+| Javier Freire | cap-36 (en la silla, vuelto a la ventana, el domingo 9: *meu fillo*) |
+| Rosa Benítez | cap-36 (en la pieza de Javier, con el cuaderno contra el ambo) |
+| la médica de Los Tilos | cap-36 (nombrada: lee el cuaderno los lunes) |
+| Ernesto Olaciregui | cap-36 (entra a la sala del fondo del juzgado, custodiado, el jueves 13) |
+| Valeria Medina | cap-36 (en la vereda del juzgado, el jueves 13) |
+| la jueza federal | cap-36 (en la pantalla, el jueves 13) |
+| Lucía Etchart | cap-36 (por teléfono, el sábado 29); en escena: cap-35 |
+| Iriarte | cap-36 (en la tele del bar de la escollera) |
+| Caroline | cap-36 (la foto de su cara en la nota de Malena) |
+| Susana, Gastón, Facundo, Nadia, el vecino, la Chola | cap-35 |
+| Osvaldo Kreimer | cap-35 |
+| Glenn Hollis | cap-35 (nombrado) |
+| Ibarra, los tres viejos, Ismael, Funes, Dekker | cap-34 |
+| Basualdo | cap-28 (la llave, callada en cap-36 sin nombre) |
+| el reloj de Tomás | cap-36 (en el bolsillo de Pedro, en el tiento, con la tapa abierta) |
+| el cuaderno de Rosa | cap-36 (en la cartera de Rosa, con la birome verde de señalador) |
+| la astilla de Javier | cap-36 (en el pañuelo, en el bolsillo de Pedro; constancia en la causa) |
+| las hojas de Dalldorf | cap-36 (en el juzgado, reservadas en Secretaría) |
+| el manual de señales | cap-36 (sobre la mesa del juzgado; qué pasa con él después, no se dice) |
+| el repasador de Rosa | cap-36 (con las hojas, «paño de cocina» en el acta) |
+| H-9 | cap-36 (en su caja de plomo, entregada al juzgado) |
+| las notas de servicio de Pedro | cap-36 (en manos de Malena) |
+| la resolución de la Armada | cap-36 (en el estante del placard, al lado de la gorra) |
+| el uniforme de Pedro | cap-36 (en la funda del sastre) |
+| el casco (el elemento) | cap-35 (pabellón viejo) |
+| la credencial y el pasaporte de Lucía | cap-35 |
+| el cronómetro de Raúl, la piedra de Julián | cap-34 |
+| la planilla, la memoria del cesio | cap-35 |
+| el galpón de buzos | cap-36 (de lejos, desde afuera) |
 
-Capítulos desde el último respiro: 0 (el hospital: la ventana, la temperatura, el táper «para el capitán»).
+Capítulos desde el último respiro: 0 (el bar de la escollera: Iriarte y el mozo, «—No.»).
 
 ## Apertura y cierre
 
-- **Apertura:** en diálogo («—Esa ventana no da al norte —dijo Pedro—. Da al nornordeste. Media cuarta.»). Distinta de cap-34 (acción).
-- **Cierre:** gesto, nota baja, la pregunta en el lector: el escrito mandado y la credencial al lado del teléfono; última oración: «Sacó de la billetera la credencial que no había abierto la barrera, la dejó al lado del teléfono y fue a llenar la pava.» Distinto de cap-34 (imagen).
+- **Apertura:** en documento (la resolución en fragmentos: «habiendo el causante formulado declaraciones públicas»). Distinta de cap-35 (diálogo).
+- **Cierre:** decisión cumplida, en gesto: «Malena sacó la mano del bolsillo y lo agarró con las dos.» Distinto en nota del cierre bajo de cap-35; los dos cierran en gesto, así que cap-37 no cierra en gesto.
 
 ## AJUSTA (para las fichas futuras)
 
-De `borradores/parte-5/cap-35-v5-continuidad.md` (10 AJUSTA, ninguna ROMPE; manda la página):
+De `borradores/parte-5/cap-36-v3-continuidad.md` (7 AJUSTA, ninguna ROMPE). Todas registradas en `decisiones.md` 2026-11-22 («cap-36 (Parte Cinco), deriva…»): manda la página, y la biblia y las fichas ya se alinearon.
 
-- **A-1. La credencial** funcionaba hasta el lunes 27 a la mañana («Hasta el viernes me dejaban entrar a la biblioteca.» / «Hasta hoy a la mañana.»), y la orden es **del juzgado**, no de la CNEA. `lugares.md` §1 y cap-37 (P-502) parten de eso.
-- **A-2. La muerte de Kreimer no se dice**: la silla vacía, la cama deshecha, el colchón desnudo. Cap-36 en adelante la confirman en acto si la nombran.
-- **A-3. El pasaporte**: «Le van a pedir el pasaporte.» (la fiscalía de Bariloche); Lucía lo deja ella en la mesa y la jueza lo hace constar sin tocarlo. Ninguna ficha cita *no sale del país mientras dure la causa* (P-506 corregida en el ledger).
-- **A-4. Kreimer declaró «desde la cama, con un defensor al lado»**, sin decir ante quién. Cap-36 no lo pone ante la jueza.
-- **A-5. La astilla** está en el pañuelo de Javier, en el cajón de la mesa de luz de Pedro, en la sala de clínica; la jueza no la secuestró.
-- **A-6. La defensora** («hasta el 4 no hablara como física del Centro») entra en página aquí; si la beta la agrega en cap-22, que coincida.
-- **A-7. P-518 sin el gesto de la jueza**: Lucía dice los muertos de la cámara, pero la jueza no mira el acta de Pedro; cap-36 no puede citar ese gesto.
-- **A-8. Sin reloj de pared en la ceniza**; `lugares.md` §5 tiene que sacarlo de los detalles de la casa quemada. El reloj de Anselmo no aparece en cap-35.
-- **A-9. El cáncer de Kreimer lo sabe Lucía por Malena** (martes 28); cómo lo supo Malena no está en página.
-- **A-10. El entierro, más chico que en la ficha**: el vecino, Facundo, dos peregrinos jóvenes, Malena, Nadia, Gastón, «los del ahumadero», algunos peregrinos; sin guardaparques.
+- **A-1. La resolución de la Armada** es la PROPUESTA 1 (a) del dossier: no autorizado al uso del uniforme, grado, insignias ni distintivos en actos de la Fuerza; sin invitación al centenario; actuaciones por presunta falta gravísima. **Pedro conserva el grado**; deja vencer el descargo el viernes 14 (plazo INVENCIÓN NUESTRA, su cómputo NO VERIFICADO); la destitución sigue en trámite fuera de página y no se resuelve en el libro. «Capitán» sigue siendo correcto en cap-37, cap-38 y cap-99. La palabra *sanción* no está en página. `biblia/final.md` §10 ya está alineado.
+- **A-2. P-518 cuelga de la beta de cap-28**: `capitulos/cap-28.md` todavía no tiene la pregunta de 1997 ni «se niega a responder»; la beta los escribe con las palabras del acta que lee cap-36 («Preguntado por quién le impartió en 1997 la orden de entregar el sobre, se niega a responder»). Anotado en el ítem de cap-28 de `informes/plan-revision.md`; si la beta no lo escribe, el pago es bloqueante. El juramento ya coincide con cap-28 («¿Promete decir verdad, capitán?»); el paso de *señor Freire* a *capitán* es a propósito.
+- **A-3. El pedido de Lucía**: audiencia «En septiembre» (fuera de página: el jueves 10 a la mañana, por videoconferencia, con la defensora); la resolución impresa que llega al ahumadero esa tarde sale de ella y su «no ha lugar» contesta también el testigo de cada parte y el cronómetro ajeno.
+- **A-4. La nota de Malena del 13**: los testimonios, Lucía con nombre y apellido, una sola foto, la cara de Caroline «en el hotel de junio» (la del salón, a la hora del almuerzo, cap-20; el «bar» de v6 se corrigió). Desde el 13, el testimonio de Lucía y la cara de Caroline son públicos. Olaciregui le pidió verla por el defensor el miércoles 26; ella le contestó con el enlace y el viernes 28 no fue.
+- **A-5. Lo que Malena y Silvia sabían de 1984**: Pedro le había dicho a Malena «embarcado», con el nombre del destructor y del comandante; Silvia no lo supo nunca. Ninguna ficha futura puede ponerlas sabiendo antes de cap-36.
+- **A-6. Olaciregui en el juzgado**: custodiado por dos federales, sin esposas, entra a «la sala del fondo»; «No declaró» … «Ni el nombre. Pidió un té.» Ante quién y dónde está detenido no se dice, y ninguna ficha lo dice después (si hace falta, entra nuevo y en acto). Dijo «¿Cómo anda tu viejo?» y no amenazó; `final.md` §10 ya no dice *nadie habla*.
+- **A-7. La médica de Los Tilos lee el cuaderno de Rosa** los lunes, en el office: cap-38 y cap-99 parten de que la entrada del 23/7 la conoce también la médica; Pedro pidió «Ni para un juzgado ni para mi hija.». La copia de Lucía (cap-11) no tiene esa entrada. En cap-99 el cuaderno de 2026 sale del cajón con el sí de Pedro, que levanta este pedido.
 - **Nuevas en esta foto (cierre):**
-  - **A-11. Las detenciones del 23-24** (Olaciregui, Ibarra, Funes, los contratados; `facciones.md`, *cap-35 (contado)*) **no se cuentan** en cap-35: en página, Olaciregui sigue sin detención desde cap-34 (A-9 de esa foto). Cap-36 tiene que ponerlo en acto si hace falta.
-  - **A-12. Pedro declaró ante la jueza el martes 28 en la sala de clínica**, fuera de página: cap-36 (la jueza le lee *se niega a responder*) puede ser esa misma declaración o una posterior; la ficha debe decir cuál.
-  - **A-13. «A la orden, señora»** (no *afirmativo*) es la respuesta de Pedro a Susana.
-  - **A-14. Lo que la jueza tiene** después del sábado 25: la planilla (la leyó entera), la memoria del cesio (en manos del secretario), el pasaporte (constancia), el parte de Prefectura en la carpeta, el oficio de Cancillería. Lucía no dijo en página que salió de la provincia sin avisar (P-509).
-  - **A-15. La Chola vive con Lucía** en Melipal desde el lunes 27; Lucía le habla de usted.
-  - **A-16. Hollis** está detenido desde el viernes 24 (Gendarmería, Samoré); su suerte después depende de la jueza (el pedido de Cancillería: «prudencia»).
-- **Notas que quedan sin corregir** (para la alfa; de N-1 a N-11 de v3/v5, menos las resueltas en v7: «media guardia», «La reconoció desde la puerta.» y el «lo» sin antecedente): «el que había escrito el parte de Pedro con un lápiz» sin que Lucía lo viera; «El gendarme salió de la garita.»; «Gastón sin campera, los del ahumadero»; «Lu»; «La jueza dejó de escribir.»; el perro del vecino; los dos parlamentos seguidos de Kreimer; la bolsa de supermercado que cambia de mano.
-- **Ledger:** pagadas en cap-35 P-040, P-080, P-087, P-101 y P-176. Pagos parciales (siguen ABIERTAS): P-067 y P-086 (cap-37). Siembras con anclas: P-502, P-505 y P-506. Progresos: P-011, P-050, P-501, P-509 y P-518 (tenue). Ecos: P-014 y P-015. P-202 pasa a cap-37.
+  - **A-8. El reloj de Tomás** quedó con la tapa de atrás abierta, envuelto en el tiento, en el bolsillo de Pedro. El cuaderno de Rosa, en su cartera, con la birome verde de señalador.
+  - **A-9. La astilla** vuelve al bolsillo de Pedro en el pañuelo, sin abrir; consta como bien de Javier, en poder de la familia, sin publicidad.
+  - **A-10. Las notas de servicio** son todas («Todas. Publicalas.»), desde la de la guardia de 1984 hasta la del domingo de julio que empieza «Para el relevo», incluida la de 1997, en un sobre de papel madera; Malena tiene permiso para publicarlas. Que las publique o no, todavía no está en página.
+  - **A-11. Sin la mano a la gorra de Javier** (`estilo.md` 5.2: una vez en el libro, cap-02); Javier no dice *cabo*. La venia de Pedro es con la mano de la férula, sin gorra.
+  - **A-12. Kreimer sigue sin muerte dicha** en página (A-2 de cap-35).
+  - **A-13. «Afirmativo/Negativo»**: Pedro no lo dice en cap-36 (al mozo, «—No.»); la réplica de la Parte Cinco ya se usó en cap-31.
+- **Sin pendientes de cierre** de cap-36: el CORREGIR de `cap-36-v6-mecanico.md` quedó resuelto en v9 (la línea de `informes/pendientes.md` se marca RESUELTO; ese archivo es del script).
+- **Ledger:** pagadas en cap-36 P-051, P-057, P-072, P-074, P-098, P-144, P-189, P-190, P-192, P-204 (ancla del pago en la nota: «Hojas cuadriculadas manuscritas, en lápiz, en idioma extranjero, envueltas en un paño de cocina») y P-518 (con la siembra de cap-28 pendiente de la beta). Pagos parciales (siguen ABIERTAS): P-041 y P-050 (cap-38), P-056 (cap-99), P-070 (cap-99). Progresos: P-010, P-011, P-133 (PF-13 sostenida), P-505 (audiencia del jueves 10 de septiembre), P-039, P-009. Ecos: P-003, P-018, P-040, P-063. Sin toque: P-042 (cap-37), P-124, P-178 y P-203 (por decidir en la auditoría de la Parte Cinco). Ninguna siembra nueva.
 
 ## Para el próximo capítulo
 
-- Cap-36 sale del viernes 31 de julio: Lucía mandó el escrito; la credencial al lado del teléfono; vive con la Chola en Melipal; sin pasaporte; indagatoria el martes 4 de agosto.
-- Pedro, en la sala de clínica (sin alta en página al jueves 30), sin suero, con la pelota roja; la mano derecha no cierra; la astilla en el cajón de la mesa de luz, en el pañuelo, sin abrir. Ya declaró una vez el martes 28 (qué dijo, no consta). El reloj de Tomás no apareció desde cap-34: dónde está, lo fija cap-36 si lo usa.
-- Kreimer está muerto, pero no se dijo: si cap-36 lo nombra, lo dice en acto (A-2).
-- El núcleo está en el pabellón viejo del Centro, con faja del juzgado y prefectos (el oficial del parte, entre ellos); nadie lo mira.
-- Hollis, detenido; Caroline, en Chile.
-- Alertas: R-16 en 7; manos, once capítulos seguidos (cap-36 debería descansar); H-08 en 5; la Armada y la Custodia sin actuar en página desde cap-34.
-- Apertura de cap-35: diálogo. Cierre: gesto (nota baja). Cap-36 no repite ninguno de los dos seguidos.
-- No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-35.md` (en cap-35: «Media cuarta», la mano en alto, el perchero, los prefectos de espaldas, el pasaporte que no se toca, el pañuelo en el cajón, la soga trabada, las puntas de caño, la gata con nieve en el lomo, la luz roja del lector, el colchón desnudo).
+- Cap-37 (Lucía, septiembre) sale del sábado 29 de agosto: la audiencia de su pedido, fijada para septiembre (el jueves 10 a la mañana, por videoconferencia, fuera de página; la resolución de esa tarde sale de ella); ella pidió un testigo de cada parte y un cronómetro ajeno; Pedro le dijo «Te van a decir que no.» y ella «Ya sé.».
+- Desde el 13 de agosto el testimonio de Lucía, con nombre y apellido, y los de la playa (la señora que cantaba) son públicos, con la cara de Caroline.
+- Olaciregui, custodiado, calló ante la jueza; las cajas del archivo de la Custodia (con H-9 y, fuera de página, H-41) están en el juzgado de Mar del Plata, con acta y dos testigos.
+- Pedro está en Mar del Plata, con la férula, sin uniforme en actos de la Fuerza pero con el grado («capitán» sigue siendo correcto); la astilla está con él, en el pañuelo, no con Lucía (se la da en cap-38). Las hojas de Dalldorf, reservadas en el juzgado.
+- La palabra con chasquidos sigue siendo un ruido (PF-13): Lucía no la oyó en este capítulo; cap-37 empieza a desarmarla sin apoyarse en la escena de Los Tilos (Lucía no estuvo y Pedro pidió que el cuaderno no salga).
+- Alertas: manos, doce capítulos seguidos (cap-37 debería descansar, salvo el contacto de la sesión); CNEA sin actuar desde cap-34; H-12 (Hanna) en 3, se paga en cap-37; R-15 (Ismael) en 3.
+- Apertura de cap-36: documento. Cierre: gesto (decisión cumplida). Cap-35 y cap-36 cerraron en gesto: cap-37 no.
+- No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-36.md` (en cap-36: la resolución junto a la gorra, el radiador como cañería de buque, «Con agua quieta se ve todo lo que hay abajo», la birome de señalador, el rótulo alzado, «paño de cocina», la voz atrás de la boca, la venia con la férula, el láser en el mar, el brazo señalando hasta que duele, la pantalla negra).

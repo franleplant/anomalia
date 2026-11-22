@@ -240,7 +240,7 @@ La pista falsa más ruidosa del libro (PF-01) y la tesis de la Parte Cuatro: la 
 - **cap-28.** Gana a Valeria con la ficha de su padre; firma ante la jueza una declaración que lo incrimina y deja la constancia de 1997 sobre los expedientes (P-018).
 - **cap-30.** "Vos sos de los nuestros." Pedro dice que no; "Te elegí en el 84 porque sabías mirar para adelante… Si estás en esa playa, o si esto lo lee mi ahijada, hablo yo." (RV-10, P-074).
 - **cap-34.** El parte verdadero, con horas y nombres, en lugar de "Sin novedad, señor" (P-039).
-- **cap-36.** La resolución que le quita los honores y el uniforme; no apela; la venia de los oficiales jóvenes; 1984 a Malena frente al alambrado; le da las notas de servicio (P-074).
+- **cap-36.** La resolución que le niega el uniforme en actos, le quita el centenario y abre actuaciones por falta gravísima; no presenta descargo; conserva el grado; la venia de los oficiales jóvenes; 1984 a Malena frente al alambrado; le da las notas de servicio (P-074).
 - **cap-38.** En la puerta del depósito, a la jueza: "La abrió él. Nadie se lo pidió." (P-501; cierre: el parte verdadero aunque entregue a otro).
 
 ### H-11. La Anomalía
