@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-05
 
-Foto del estado del libro **después de cap-05** («La física de los marcianos»), sobre el texto cerrado en `capitulos/cap-05.md` (v8: v6 con las correcciones C-1, C-2 y N-1 a N-3 de la deriva de cap-05 en `decisiones.md`; ficha de la tercera reescritura del 2026-11-05). Solo lo que está en página; lo que todavía no se reveló no entra.
+Foto del estado del libro **después de cap-05** («La física de los marcianos»), sobre el texto cerrado en `capitulos/cap-05.md` (v12: v8 con las correcciones C-1, C-2 y N-1 a N-3 de la deriva de cap-05 en `decisiones.md` y las nueve correcciones mecánicas de `borradores/parte-1/cap-05-v11-cambios.md`; ficha de la tercera reescritura del 2026-11-05). Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
 
@@ -8,7 +8,7 @@ Foto del estado del libro **después de cap-05** («La física de los marcianos�
 |---|---|---|
 | H-01 El objeto y sus reglas | Sin uso y sin tiempo perdido en página. A los diez minutos, otra vez 6,2 y 9,7: «No había perdido una décima.»; «Estuvo ochenta años en una caja» Nadie la toca con la piel: «Nada de manos: ni la suya ni la mía.»; Pedro la abre «apenas, con las puntas» y la guarda en el bolsillo de adentro de la campera. «*Nicht ansehen*»: «No mirarla —dijo—. Más o menos.», «¿Y cómo la mido sin mirarla?»: dicho y sin explicar (R16 sin sentido). La medición contra S-114 queda para el domingo 3 a la noche | 0 |
 | H-02 La bitácora | Sin mover | 3 |
-| H-03 El topo | Se mueve: «El asesor del lote era Kreimer.»; «Lo pidió el asesor del lote.» (la muestra queda en la sala); «Fui yo.», «Lo hice para protegerte.», «La revisión la manejo yo.», el intermediario sin nombre. Para Lucía y el lector, el secreto de Kreimer es la filtración (RV-05: la confesión chica tapa la grande). Lucía calla su usuario y el desecador («No pasó de ahí.») | 0 |
+| H-03 El topo | Se mueve: «El asesor del lote era Kreimer.»; «Lo pidió el asesor del lote.» (la muestra queda en la sala); «Fui yo.», «Lo hice para protegerte.», «La revisión la manejo yo.», el intermediario sin nombre. Para Lucía y el lector, el secreto de Kreimer es la filtración (RV-05: la confesión chica tapa la grande). Lucía calla su usuario y el desecador («Ahí se trabó.») | 0 |
 | H-04 La galería y Tomás | Sin mover | 5 |
 | H-05 La Custodia y la extracción | Se mueve sin nombre: el borrador sale por Kreimer a «alguien que sabe hacer que una cosa salga en veinte lugares a la vez»; los dos portales («LA FÍSICA DE LOS MARCIANOS», «¿La caja de Hitler en el Nahuel Huapi?»); la gerencia adelanta la entrega del lote a la Armada al lunes 4, «Para cerrar el tema.» Pedro cuenta el intruso a Lucía en una línea. Nadie en página dice quién mandó nada | 0 |
 | H-06 Wade Meridian | No empezó (entra en cap-06) | — |
@@ -20,7 +20,7 @@ Foto del estado del libro **después de cap-05** («La física de los marcianos�
 | H-12 Hanna y los nombres | Tenue: «*Nicht ansehen*», repetido por Pedro y traducido a medias | 0 |
 | H-13 La ley | No empezó | — |
 | H-14 La mujer de la bahía | Sin mover | 5 |
-| H-15 La guardia | Tenue: Pedro orienta la ventana sin que nadie pregunte («Esa da al nornoreste»), se sienta del lado de la pared; la condición de él es una guardia: «La piedra no se queda nunca sin mí. Ni una noche» | 0 |
+| H-15 La guardia | Tenue: Pedro señala la ventana sin que nadie pregunte y la orienta («Esa da al nornoreste»), se sienta del lado de la pared; la condición de él es una guardia: «La piedra no se queda nunca sin mí. Ni una noche» | 0 |
 | H-16 Los epígrafes | Epígrafe de cap-05 (memo serial 26, 22/11/1949) | 0 |
 
 ## Facciones
@@ -40,7 +40,7 @@ Foto del estado del libro **después de cap-05** («La física de los marcianos�
 |---|---|---|
 | Lucía Etchart | Empuja en cada escena: mide dos veces y pone condiciones; lee el recibo; escribe la cifra y la firma con la frase de otro laboratorio; se la manda a su maestro; pide el registro, acusa con una fila sin leer la columna de al lado; deduce por la caja y maneja de noche a Dina Huapi; acepta callar. Gastón queda con la culpa y ella lo sabe | En su lugar (la ceguera elegida; `los dos callan lo mismo` con Kreimer) |
 | Osvaldo Kreimer | Pantuflas, la radio, el té; confiesa sin que se lo arranquen («Fui yo.»); motivo verdadero a medias; argumento técnico exacto; pide silencio con cariño («Ya sé, querida.», una vez). El lector todavía lo quiere | En su lugar (vis. 2 de P-015) |
-| Pedro Freire | Visto por Lucía: entra a la cocina, pone su condición, cuenta el intruso en una línea sin corregir «Y usted se cayó.», da el recibo y la frase de su padre, orienta la ventana; acepta la cita del domingo 3 | En su lugar (aliado a prueba) |
+| Pedro Freire | Visto por Lucía: entra a la cocina, pone su condición, cuenta el intruso en una línea sin corregir «Y usted se cayó.», da el recibo y la frase de su padre, señala la ventana y la orienta; acepta la cita del domingo 3 | En su lugar (aliado a prueba) |
 | Gastón Quiroga | Acusado; no hace escena: «Leé la otra columna.», y se va; deja la hoja «del lado de ella» | En su lugar (la ofensa se ve en lo que deja de hacer, hasta cap-15) |
 | El jefe del grupo, el de la gerencia, el técnico | Institución sin cara: enlaces sin una palabra, acta, faja, «Para cerrar el tema.» | — |
 | Olaciregui, Javier, Rosa, Malena, Susana, Basualdo | No aparecen | — |
@@ -172,7 +172,7 @@ Capítulos desde el último respiro: 0 («Esa da al nornoreste» / «Un marino.�
 
 ## AJUSTA (para las fichas futuras)
 
-Sobre v8. Los AJUSTA de `borradores/parte-1/cap-05-v3-continuidad.md` ya tienen decisión en `decisiones.md` (deriva de cap-05, tercera reescritura); acá queda cómo se resolvió cada uno y los del cierre.
+Sobre v8, revisado sobre v12 (A-15, A-16, A-17). Los AJUSTA de `borradores/parte-1/cap-05-v3-continuidad.md` ya tienen decisión en `decisiones.md` (deriva de cap-05, tercera reescritura); acá queda cómo se resolvió cada uno y los del cierre.
 
 - **A-1. Cuentas personales en el registro de accesos: resuelto** (`decisiones.md`, A-1; R-21 revisada). El registro es el de la carpeta del grupo en el servidor, que se monta con el usuario de cada uno: por eso «letchart» y «29/04/2026 · 15.20.07 · gquiroga · borrador_S114.docx», con «otras columnas» a la derecha. Qué dice la otra columna lo fija la decisión; en página nadie la leyó. Cap-10 (filas con el usuario de ella) y caps. 25-26 parten de ahí. La hoja, doblada como estaba, queda en la carpeta de Lucía.
 - **A-2. El acta dice cuatro pozos.** «lámina con cuatro (4) pozos de análisis», con el técnico que miró («Cuatro. Para mí son cráteres.») y Lucía en «Presentes». El ledger (P-104, del texto archivado) decía que los pozos no estaban en el acta y que cap-25 los decía de memoria: ahora hay prueba escrita de cuatro pozos y un testigo que vio. Cap-07, cap-10 y cap-25 parten de ahí; el texto del acta se repite idéntico (hoja de estilo).
@@ -189,9 +189,14 @@ Sobre v8. Los AJUSTA de `borradores/parte-1/cap-05-v3-continuidad.md` ya tienen 
 - **A-13. P-135 sale de cap-05** (A-5 de v3): ya aplicado en el ledger.
 - **A-14. Correcciones de v8 sin efecto en las fichas.** C-1: el sobre dice solo «no cierra» (el signo va detrás de la cifra, como en cap-01); ledger P-138 actualizado. N-1: «Déjemela hasta que la mida» (ya no «hasta el domingo» antes de que el domingo tenga número); `quien-sabe-que.md` actualizado. N-2 y N-3 (la mano «apoyada en el hule»; «Lucía se puso un par de guantes») no cambian ningún dato.
 
+- **A-15. Correcciones de v12 (revisión alfa, sin juez) sin efecto en las fichas.** Nueve cambios de forma (`cap-05-v11-cambios.md`): «siguió en el porche»; se cortan `y miraba la calle`, `Él la miraba leer.` y el párrafo `Lucía se dio vuelta.` (la réplica pasa a «—La misma —dijo Lucía, en voz alta,»: contesta sin girarse); «Miró el pañuelo»; Pedro ya no mira la ventana: «Señaló la ventana de la cocina» (la orientación es un acto suyo, más guardia, H-15); «Lucía, de pie, puso la hoja doblada»; «Tocó el timbre, volvió a tocar»; `No pasó de ahí.` → «Ahí se trabó.». Ningún dato, hora, saber ni diálogo cambia; las fotos de cap-06 en adelante no dependen de ninguna de estas frases. Ledger actualizado en las citas de progreso de P-042 y P-104; `quien-sabe-que.md`, cronología y glosario sin cambios. NOTA: ninguna ficha posterior puede recordar que Lucía `se dio vuelta` en Mesa de Entradas.
+
+- **A-16. P-164, siembra parcial** (A-1 de `cap-05-v9-continuidad.md`): la página dice «El equipo está sin la bomba turbomolecular —dijo Lucía—. La mandaron a mantenimiento y vuelve el sábado 2.», sin cuándo ni por qué. Cap-25 paga con `esa misma mañana` y `un ruido`; `decisiones.md` (2026-11-13) deja la siembra completa para la alfa o la beta. Mientras tanto, ninguna ficha puede dar por dicho en cap-05 el miércoles a la mañana ni el rodamiento.
+- **A-17. La suspensión de Gastón no está en cap-05** (A-2 de `cap-05-v9-continuidad.md`): Lucía la sabe en cap-10, no acá; P-016 y `quien-sabe-que.md` lo registran en cap-10. Si una versión futura de cap-05 mete la nota de la Gerencia del jueves 30, cap-10 pasa a recordatorio.
+
 ## Para el próximo capítulo
 
 - Cap-06 (Tomás y Hollis; otra línea): nada de cap-05 llega a Tomás en página salvo por la tele o la radio si la ficha lo pide; la filtración salió el jueves 30 en portales de Buenos Aires con Hitler e Inalco: la tele de la panadería puede tenerla (P-020).
 - Cap-07 (domingo 3): la bomba volvió el sábado 2; el vacío está el domingo 3 a la noche; S-114 está bajo la faja N.º 0031 en el desecador de la sala, con acta de cuatro pozos; la entrega a la Armada es el lunes 4; Lucía se llevó la hoja del registro doblada; Pedro tiene la astilla en el bolsillo de adentro de la campera y la cita de noche, con él de testigo; Lucía no le dio número en página. Lucía calla a Kreimer y a Gastón; Kreimer maneja la revisión.
 - No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-05.md`; las manos vuelven a estar altas: rotar.
-- Anclas de cap-05 en el ledger, cotejadas con v8 (todas siguen en el texto): P-015, P-016, P-042, P-104, P-139, P-143, P-149, P-155 (siembras). Pagada: P-096. Progresos y ecos sin ancla nueva: P-001, P-004, P-008, P-011, P-012, P-020, P-069 (antecedente), P-112, P-119, P-138, P-141, P-146, P-154 (eco).
+- Anclas de cap-05 en el ledger, cotejadas con v12 (todas siguen en el texto; `libro.py siembras`: 0 perdidas): P-015, P-016, P-042, P-104, P-139, P-143, P-149, P-155 (siembras). Pagada: P-096. Progresos y ecos sin ancla nueva: P-001, P-004, P-008, P-011, P-012, P-020, P-069 (antecedente), P-112, P-119, P-138, P-141, P-146, P-154 (eco).

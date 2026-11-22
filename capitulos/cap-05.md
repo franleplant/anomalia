@@ -2,9 +2,9 @@
 
 Lucía le dio diez minutos a la piedra para enfriarse.
 
-Él ya había contestado lo del auto y lo del bolsillo, y la astilla seguía sobre el pañuelo, en la baranda, a un palmo de la lluvia. Miró la hora en el teléfono y se quedó en el porche, en medias, con el termómetro en la mano derecha y la izquierda en el bolsillo de la campera.
+Él ya había contestado lo del auto y lo del bolsillo, y la astilla seguía sobre el pañuelo, en la baranda, a un palmo de la lluvia. Miró la hora en el teléfono y siguió en el porche, en medias, con el termómetro en la mano derecha y la izquierda en el bolsillo de la campera.
 
-Él tenía los hombros de alguien que todavía nadaba, y miraba la calle. A los cinco minutos ya no sentía los dedos de la mano del termómetro. Si entraba a buscar guantes, él iba a creer que la conversación tenía para más.
+Él tenía los hombros de alguien que todavía nadaba. A los cinco minutos ya no sentía los dedos de la mano del termómetro. Si entraba a buscar guantes, él iba a creer que la conversación tenía para más.
 
 A los diez apuntó a la baranda.
 
@@ -60,7 +60,7 @@ Lucía le miró la mano derecha, apoyada en el hule, con la palma en carne viva.
 
 —Eso decía mi padre de su ropero.
 
-Lucía se puso un par de guantes y desplegó el papel sobre la mesa. Era una hoja de libreta, amarillenta en los dobleces, escrita a lápiz. La leyó entera una vez. Él la miraba leer.
+Lucía se puso un par de guantes y desplegó el papel sobre la mesa. Era una hoja de libreta, amarillenta en los dobleces, escrita a lápiz. La leyó entera una vez.
 
 Los ojos se le quedaron en la firma. Era el apellido del lacre de H-41. Las mismas dos letras, C.C., con los mismos puntos.
 
@@ -88,9 +88,9 @@ Lucía buscó en el poco alemán que tenía, el de los manuales viejos.
 
 —¿Más o menos?
 
-—No mirarla, o no mirar. Mi alemán no da para el matiz. —Se quedó mirando el pañuelo, cerrado sobre la mesa—. ¿Y cómo la mido sin mirarla?
+—No mirarla, o no mirar. Mi alemán no da para el matiz. —Miró el pañuelo, cerrado sobre la mesa—. ¿Y cómo la mido sin mirarla?
 
-Él no contestó. Miraba la ventana de la cocina, negra, con el lago del otro lado.
+Él no contestó. Señaló la ventana de la cocina, negra, con el lago del otro lado.
 
 —Esa da al nornoreste —dijo.
 
@@ -214,9 +214,7 @@ A las diez y cuarto, con el primer enlace todavía abierto, Lucía le había ped
 
 —¿La hija del borracho del 97? —le dijo al otro.
 
-Lucía se dio vuelta.
-
-—La misma —dijo, en voz alta, para que la oyera la ventanilla entera—. Él tomaba de noche. Usted habla de día.
+—La misma —dijo Lucía, en voz alta, para que la oyera la ventanilla entera—. Él tomaba de noche. Usted habla de día.
 
 El hombre guardó el teléfono.
 
@@ -226,7 +224,7 @@ Eran tres hojas de columnas angostas, con la hora hasta los segundos y una cuent
 
 A la derecha seguían otras columnas. Lucía sacó la lapicera y escribió en el margen, al lado de la fila: «15.20 Gastón». Después dobló la hoja a lo largo, justo después del nombre del archivo, y la marcó con la uña.
 
-A la una, en la sala de reuniones, estaban el jefe del grupo, dos de los nuevos y Gastón, con la campera roja colgada del respaldo. El jefe empezó a decir que la gerencia había abierto una revisión. Lucía se quedó de pie y puso la hoja doblada delante de Gastón.
+A la una, en la sala de reuniones, estaban el jefe del grupo, dos de los nuevos y Gastón, con la campera roja colgada del respaldo. El jefe empezó a decir que la gerencia había abierto una revisión. Lucía, de pie, puso la hoja doblada delante de Gastón.
 
 —Miércoles, tres y veinte. Tu usuario y mi borrador. Los martes la compartida es tuya, lo dijiste vos. Parece que los miércoles también.
 
@@ -262,7 +260,7 @@ Abrió en el correo el PDF del miércoles, para tener la segunda medición. Ahí
 
 Agarró las llaves.
 
-Cruzó la ciudad hacia el este y salió a la ruta. Pasado el último semáforo, el viento del oeste le empujaba el auto desde atrás y no paraba. Llegó a Dina Huapi pasadas las once. La casa de Kreimer era de una planta, con los álamos del fondo doblados hacia el mismo lado. Tocó el timbre dos veces y el viento se llevó el segundo.
+Cruzó la ciudad hacia el este y salió a la ruta. Pasado el último semáforo, el viento del oeste le empujaba el auto desde atrás y no paraba. Llegó a Dina Huapi pasadas las once. La casa de Kreimer era de una planta, con los álamos del fondo doblados hacia el mismo lado. Tocó el timbre, volvió a tocar y el viento se llevó el segundo.
 
 Kreimer abrió en pantuflas, con los anteojos puestos. En la cocina había una radio prendida.
 
@@ -328,6 +326,6 @@ Kreimer le puso una taza adelante y se sentó.
 
 Lucía agarró el teléfono de la mesa y se lo guardó en el bolsillo de la campera. En el mismo bolsillo estaba el pendrive con la lista de las sesiones.
 
-Fue hasta la puerta de atrás, que era de vidrio y daba al jardín. Afuera estaba oscuro, y el vidrio le devolvía la cocina con la cara de ella encima y, abajo, apenas, las plantas. Un verano del doctorado, con él en un congreso en Trieste, se las había regado con una lista pegada en la heladera que decía cuántos litros tomaba cada una. No le preguntó de quién la protegía. La otra pregunta, la de su usuario, la empezó por el desecador: quién sabía que ella dejaba la lámina siempre en el mismo hueco. No pasó de ahí.
+Fue hasta la puerta de atrás, que era de vidrio y daba al jardín. Afuera estaba oscuro, y el vidrio le devolvía la cocina con la cara de ella encima y, abajo, apenas, las plantas. Un verano del doctorado, con él en un congreso en Trieste, se las había regado con una lista pegada en la heladera que decía cuántos litros tomaba cada una. No le preguntó de quién la protegía. La otra pregunta, la de su usuario, la empezó por el desecador: quién sabía que ella dejaba la lámina siempre en el mismo hueco. Ahí se trabó.
 
 Tenía la mano en el bolsillo del pantalón, sobre el cronómetro de su padre. Detrás de ella, Kreimer volvió a subir la radio.
