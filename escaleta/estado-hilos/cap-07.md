@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-07
 
-Foto del estado del libro **después de cap-07** («La faja»), sobre el texto cerrado en `capitulos/cap-07.md` (v10: v6 con la corrección A-9 de la deriva en v7, «el pelo gris cortado al ras», y tres gestos corregidos en v9; `cap-07-v10-mecanico.md`: CORREGIR 0). Rehecha después de la deriva de cap-07 en `decisiones.md` (tercera reescritura, desde `cap-07-v5-continuidad.md`). Ficha de la tercera reescritura del 2026-11-05. Solo lo que está en página; lo que todavía no se reveló no entra. Cap-07 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-07** («La faja»), sobre el texto cerrado en `capitulos/cap-07.md` (v14: v10 con las correcciones sin juez de v11, un gesto de manual, y de v13, B-1 de `cap-07-v11-continuidad.md` y los CORREGIR de `cap-07-v12-mecanico.md`; `cap-07-v14-mecanico.md`: CORREGIR 0; `cap-07-v13-continuidad.md`: BLOQUEANTES 0, AJUSTA 1). Recerrada el 2026-11-22; antes, rehecha después de la deriva de cap-07 en `decisiones.md` (tercera reescritura, desde `cap-07-v5-continuidad.md`). Ficha de la tercera reescritura del 2026-11-05. Solo lo que está en página; lo que todavía no se reveló no entra. Cap-07 no es el último capítulo cerrado en orden de lectura: esta foto no se copia a `escaleta/estado-hilos.md`, y las fotos de cap-08 en adelante no se reescriben (lo que cambia va como AJUSTA abajo).
 
 ## Hilos
 
@@ -95,7 +95,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-06 s
 | silencio | la mentira a Malena; Olaciregui que no nombra; «Ella cerró el cuaderno.» ante «¿Por qué?» | se carga |
 | guardia | pieza central: la puerta, la ronda, «lo que dura un relevo», «una guardia entera», el picaporte | se carga fuerte (cap-08 rota) |
 | relojes | una vez: el cronómetro del padre de Lucía, la hora dicha en voz alta | tenue (como pedía la foto de cap-06) |
-| manos | la palma cerrada de Pedro; la mano desnuda sobre la astilla; «la mano de su padre» como grasa a limpiar; la mano en el picaporte; los guantes de cuero | vuelve fuerte después de bajar en cap-06; cap-08 y cap-09 no deberían apoyarse en manos |
+| manos | la palma cerrada de Pedro; la mano desnuda sobre la astilla; «la mano de su padre» como grasa a limpiar; la mano en el picaporte; la mano derecha de Lucía abierta sobre el cuaderno, que aparta al oír el nombre; los guantes de cuero | vuelve fuerte después de bajar en cap-06; cap-08 y cap-09 no deberían apoyarse en manos |
 
 **Lugares, detalles ya usados (rotar).**
 - Hotel Ñirihuau: la mesa del fondo del comedor (pared atrás, puerta adelante), el conserje con el diario, la vereda de enfrente con el cordón, el humo del caño hacia el lago, la lluvia que se hace hielo en los parabrisas.
@@ -148,10 +148,10 @@ Pedro empuja en las tres escenas (el vidrio, la mentira a Malena, la puerta, la 
 | el sedán blanco y su muchacho de civil | cap-07, escena 1 (dobla hacia el oeste) |
 | el gendarme de la planilla y la ronda | cap-07, escena 2 |
 | el de la gerencia | cap-07, escena 3 (llama a la garita) |
-| la astilla | cap-07, escena 3 (envuelta en el pañuelo, bolsillo de adentro de la campera de Pedro) |
+| la astilla | cap-07, escena 3 (envuelta en el pañuelo, en el bolsillo de la campera de Pedro: «Pedro la guardó en el bolsillo.») |
 | S-114 (lámina) y su caja | cap-07, escena 3 (en la sala, el frasco abierto, la faja en dos pedazos; no sale hasta el acta) |
 | la faja 31 | cap-07, escena 3 (cortada al lado del sello) |
-| el cuaderno de Lucía | cap-07, escena 3 (cerrado; el margen con la hora, «al tacto: tibia», «Ana Levín, Breslau») |
+| el cuaderno de Lucía | cap-07, escena 3 (cerrado ante el de la gerencia y apretado contra el pecho; el margen con la hora, «al tacto: tibia», «Ana Levín, Breslau») |
 | el cronómetro del padre de Lucía | cap-07, escena 2 |
 | el termo de Pedro | cap-07, escena 3 (vacío) |
 | la libreta de tapas negras | cap-07, escena 1 |
@@ -170,7 +170,7 @@ Capítulos desde el último respiro: 0 (el café del termo y el buque con viento
 
 ## AJUSTA (para las fichas futuras)
 
-Sobre v10. Los nueve AJUSTA de `borradores/parte-1/cap-07-v5-continuidad.md` quedaron resueltos en `decisiones.md` (deriva de cap-07, tercera reescritura): manda la página en todos salvo A-9, que se corrigió en el capítulo (v7). Cada línea dice lo que las fichas futuras ya tienen.
+Sobre v14 (A-1 a A-9, de v10, siguen valiendo). Los nueve AJUSTA de `borradores/parte-1/cap-07-v5-continuidad.md` quedaron resueltos en `decisiones.md` (deriva de cap-07, tercera reescritura): manda la página en todos salvo A-9, que se corrigió en el capítulo (v7). Cada línea dice lo que las fichas futuras ya tienen.
 
 - **A-1. Pedro le señala a Ibarra el lunes 4 en la barrera** («—El del acompañante —le dijo a Lucía, bajo—. Es el de los guantes. El que me dijo capitán.» / «Lucía miró la cabina.»). Decisión A-1: manda la página; cap-08 (beat 5, «La planilla») ya no cuenta quién iba, sino lo que se llevó: el gendarme le dice a Pedro que el del acompañante bajó, pidió la planilla del domingo y le sacó una foto (los dos nombres). La nota de progreso de P-162 en el ledger ya lo dice. `quien-sabe-que.md`: la fila de Lucía pasó a cap-07 y la prevista de cap-08 quedó tachada. R-17 (Lucía e Ibarra) empieza aquí, de lejos; la muñeca sigue en cap-10.
 - **A-2. El auto de Lucía queda adentro del Centro:** salen a pie hasta la garita. Decisión A-2: Pedro lo va a buscar el miércoles con las llaves de ella (cap-08, beat 5). Cap-08 dice cómo se van o que vuelven por el auto.
@@ -182,13 +182,15 @@ Sobre v10. Los nueve AJUSTA de `borradores/parte-1/cap-07-v5-continuidad.md` que
 - **A-8. Las cifras del termómetro quedan dichas:** 19,6 y 16,1. El registro de cap-08 y la cronología usan estas dos.
 - **A-9. El hombre del camión: corregido en el capítulo** (v7, corrección sin juez). La página dice ahora «Tenía el pelo gris cortado al ras, y un papel doblado en la falda.», como cap-02, cap-10 y cap-14; ya no hay rima con la chica pelada ni con la muchacha rapada de Hanna. Sin cambio para las fichas; ledger (P-162), cronología y resumen citan la frase nueva.
 - **NOTA.** «Faja 31.» en cifras (el acta de cap-05 dice N.º 0031): la misma faja. «0,731» en cifras (la ficha decía setecientos treinta y uno en letras): la cronología ya toma la forma de la página (A-8), y también 19,6 y 16,1. La página no da la hora de reloj de la ausencia (23:50 a 02:37 queda en la cronología y en el registro de cap-08). El apellido Kreimer no está en el capítulo.
+- **A-10 (v14). Los beats de ALTA-1 no están en página** (AJUSTA A-1 de `cap-07-v13-continuidad.md`, sigue sin decisión): ni los diez días de Pedro mirando la barrera, ni Rosa por teléfono el segundo domingo que falta (P-041), ni la conversación a oscuras sobre la periodista (P-147): en la oficina, «En la oscuridad, Lucía habló una sola vez.», y solo «—¿Y la mano?». El ledger ya lo dice en las notas de cierre de cap-07 de P-041 y P-147 (P-147 sigue PAGADA, con el pago en página en cap-04: «Es mi hija. No vengo por ella.»). Las fotos y fichas de cap-08, cap-11 y cap-25 no pueden dar por dicha la conversación a oscuras ni la llamada de Rosa. Hace falta decidir: escribir los beats en una edición creativa (con juez) o bajar la ficha a la página.
+- **NOTA (v14). El bolsillo.** «Pedro sacó el pañuelo del bolsillo de la campera» y «Pedro la guardó en el bolsillo» ya no dicen «de adentro»; queda «El bolsillo de adentro iba vacío» durante la ausencia y el cierre, «al bolsillo donde iba la astilla». Cap-08 y cap-09 (la astilla en el bolsillo de adentro) no contradicen: lo precisan. «Ella apartó la mano del cuaderno.» reemplaza el gesto de levantar la cabeza (v10): el cuaderno sigue abierto para el margen, y «Ella cerró el cuaderno.» queda una sola vez, ante el de la gerencia.
 - **NOTA (fuera de este ID).** La fila de Kreimer de cap-05 en `quien-sabe-que.md` dice que el lote se entrega «el lunes 11»; la página de cap-05 («Se le entrega el lunes 4.») y la de cap-07 dicen lunes 4. Corregir en la próxima revisión de cap-05.
 
 ## Para el próximo capítulo
 
 - Cap-08 (Lucía): parte del lunes 4 sin dormir, con el cuerpo que se le va de costado; ya sabe quién iba en el camión (A-1): el giro del miércoles es la foto de la planilla con los dos nombres; el auto quedó en el Centro y Pedro lo trae el miércoles con las llaves de ella (A-2). El registro de lo que vio usa 19,6, 16,1, 0,731 y la hora de la ausencia; «al tacto: tibia» y «Ana Levín, Breslau» ya están en el margen.
-- Pedro tiene la astilla en el bolsillo de adentro, envuelta en el pañuelo; el teléfono sigue prendido; Malena cree que está en Bahía Blanca; Olaciregui sabe que no.
+- Pedro tiene la astilla en un bolsillo de la campera, envuelta en el pañuelo (la página ya no dice «de adentro» al guardarla); el teléfono sigue prendido; Malena cree que está en Bahía Blanca; Olaciregui sabe que no.
 - La faja está cortada y el lote no sale hasta el acta: la denuncia (cap-10) parte de la planilla, el usuario de Lucía y las fotos.
 - Guardia y manos se cargaron fuerte: rotar. Relojes, tenue.
 - No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-07.md`.
-- Anclas de cap-07 en el ledger, cotejadas con el texto cerrado (`libro.py siembras`: 0 perdidas, 0 sin ancla): P-002, P-015, P-018, P-031, P-145, P-150, P-156, P-162 (siembras). Pagadas en cap-07: P-085, P-161. Progresos y pagos parciales sin ancla nueva: P-001, P-007, P-032, P-107, P-121, P-139, P-141, P-143. PF-06 desarmada en cap-07.
+- Anclas de cap-07 en el ledger, cotejadas con el texto cerrado v14 (`libro.py siembras`, 2026-11-22: 0 perdidas; las 5 sin ancla no son de cap-07); ninguna frase cambiada en v11 o v13 era ancla: P-002, P-015, P-018, P-031, P-145, P-150, P-156, P-162 (siembras). Pagadas en cap-07: P-085, P-161. Progresos y pagos parciales sin ancla nueva: P-001, P-007, P-032, P-107, P-121, P-139, P-141, P-143. PF-06 desarmada en cap-07.
