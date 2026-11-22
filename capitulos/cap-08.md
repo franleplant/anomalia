@@ -22,17 +22,17 @@ Lo había empezado en la sala y lo había terminado en la mesa de la cocina, con
 
 A la derecha de cada renglón corría la columna angosta de las unidades. La trazaba con regla en cada hoja nueva. Cualquier guía de laboratorio decía lo mismo: unidades siempre, y el espacio que queda en blanco se tacha con una raya, para que nadie escriba ahí después.
 
-Empezó a poner una temperatura al lado del péndulo. Si el aliento hacía vapor, el aire estaba por debajo de unos diez grados. Levantó la lapicera antes del número. El frío no lo había sentido ella. El aliento era de otro. Ella había mirado desde unos ojos más altos que los suyos.
+Empezó a poner una temperatura al lado del péndulo. Si el aliento hacía vapor, el aire estaba por debajo de unos diez grados. Levantó la lapicera antes del número. El aliento era de otro. Ella había mirado desde unos ojos más altos que los suyos.
 
 Buscó en la hoja un solo renglón que pudiera llevar a un instrumento. Ninguno tenía hora ni lugar.
 
-Probó con la duración. Si cada cosa le había llevado lo que tarda en verse, el péndulo era un momento y el fósforo menos que eso. Las sumó de memoria, con margen, y no llegaban a nada parecido a casi tres horas. El cronómetro decía otra cosa. O lo que había visto era una parte chica de lo que había pasado, o el tiempo de adentro y el de afuera no se medían con la misma regla. Las dos opciones le parecieron igual de malas, y no anotó ninguna.
+Probó con la duración. Si cada cosa le había llevado lo que tarda en verse, el péndulo era un momento y el fósforo menos que eso. Las sumó de memoria, con margen, y no llegaban a tres horas. El cronómetro decía otra cosa. O lo que había visto era una parte chica de lo que había pasado, o el tiempo de adentro y el de afuera no se medían con la misma regla. Las dos opciones le parecieron igual de malas, y no anotó ninguna.
 
-Volvió al último renglón. No tachó las casillas.
+Volvió al último renglón. Dejó las casillas sin tachar.
 
 A las doce sonó el teléfono. Era el de la gerencia, el de la faja.
 
-—Doctora, le pedimos que no venga al Centro hasta que se aclare la revisión. Conserva el usuario y la entrada. Por ahora.
+—Doctora, le pedimos que no venga al Centro hasta que se aclare la revisión. Conserve el usuario y la entrada. Por ahora.
 
 —¿Me lo manda por escrito?
 
@@ -68,9 +68,9 @@ El martes, Facundo, el marido de Gastón, estaba en el porche cuando ella abrió
 
 —Comé —dijo, y se lo puso contra el pecho—. Después pedile perdón.
 
-Lucía agarró el táper. Todavía quemaba a través del plástico. No contestó. Abrió la puerta del todo y él pasó primero, derecho a la cocina.
+Lucía agarró el táper. Todavía quemaba a través del plástico. Abrió la puerta del todo y él pasó primero, derecho a la cocina.
 
-Lucía dejó el táper encima del cuaderno. Facundo lo corrió a un costado, puso el cuaderno en la silla y sacó una cuchara del cajón sin preguntar en cuál estaban.
+Ella dejó el táper encima del cuaderno. Facundo lo corrió a un costado, puso el cuaderno en la silla y sacó una cuchara del cajón sin preguntar en cuál estaban.
 
 —Lentejas —dijo, y le destapó el táper—. No dormiste.
 
@@ -106,7 +106,7 @@ Lucía se rio con la boca llena, y él también, por primera vez desde que habí
 
 Lucía raspó el fondo del táper con la cuchara. Facundo se guardó el teléfono y se fue. El táper quedó en la mesa.
 
-El miércoles a la tarde Pedro llegó en el auto de ella. No se sacó la campera ni se sentó.
+El miércoles a la tarde Pedro llegó en el auto de ella. Se quedó de pie, con la campera puesta.
 
 —El gendarme de la ronda me paró en la barrera —dijo—. Se lo contó el de la mañana. El lunes, a la media hora, el del acompañante volvió a pie desde la Bustillo. Le pidió la planilla del domingo y le sacó una foto.
 
@@ -124,13 +124,11 @@ Lucía pensó en la foto en el teléfono de ese hombre. Ella, de anfitriona del 
 
 —A ver —dijo—. Tengo una revisión abierta y un concurso en junio. No me voy de mi casa porque un hombre sacó una foto.
 
-—Sacó la foto porque el lunes no se llevó nada.
+—Porque el lunes no se llevó nada.
 
 —Entonces el que se tiene que ir es usted. Lo que él busca lo tiene usted.
 
 —Me voy. Pero en la foto hay dos nombres, y el de usted está arriba.
-
-Lucía no contestó enseguida.
 
 —¿Y qué propone?
 
@@ -150,7 +148,7 @@ Ella fue hasta la mesada y volvió.
 
 —Me dirigió la tesis.
 
-Ella abrió la canilla y llenó la pava. Pedro asintió una vez.
+Ella abrió la canilla y llenó la pava.
 
 —El viernes —dijo ella—. Y no le aviso a nadie del Centro.
 
@@ -166,7 +164,7 @@ Lucía lo leyó con una media en la otra mano. Guardó el teléfono en el bolsil
 
 El viernes nevó por primera vez en el año. Manejaba Pedro, en su auto; el de ella había quedado en la entrada de su casa, a la vista de la calle. Frente al Centro, del otro lado de la Bustillo, había una pick-up gris plomo estacionada de culata, grande y nueva. El del volante tenía el pelo corto y mascaba algo. No bajó. Ninguno de los dos habló hasta el desvío.
 
-La cabaña era de troncos, con una estufa a leña y una mesa larga. Una mujer de botas de goma les dio la llave en el porche y contó los billetes mojándose el pulgar. No le pidió a nadie un documento. Pedro prendió la estufa. Lucía se sentó a la mesa con un lápiz y una hoja suelta.
+La cabaña era de troncos, con una estufa a leña y una mesa larga. Una mujer de botas de goma les dio la llave en el porche, contó los billetes mojándose el pulgar y no le pidió un documento a nadie. Pedro prendió la estufa. Lucía se sentó a la mesa con un lápiz y una hoja suelta.
 
 Trazó las columnas con el borde del cuaderno.
 
@@ -232,6 +230,6 @@ Pedro le devolvió el cronómetro y se secó la mano en el pantalón.
 
 Pedro sacó el pañuelo del bolsillo de adentro de la campera y lo puso en la mesa, entre los dos, con el nudo arriba. Le dejó la mano encima.
 
-Lucía le dio cuerda al cronómetro de su padre hasta el tope. Cuando lo dejó sobre la planilla, con el botón para arriba, Pedro retiró la mano.
+Ella le dio cuerda al cronómetro de su padre hasta el tope. Cuando lo dejó sobre la planilla, con el botón para arriba, Pedro retiró la mano.
 
 Lucía desató el nudo sin ponerse los guantes.

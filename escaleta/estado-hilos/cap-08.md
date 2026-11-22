@@ -1,12 +1,12 @@
 # Estado de los hilos después de cap-08
 
-Foto del estado del libro **después de cap-08** («Lo que vio»), sobre el texto cerrado en `capitulos/cap-08.md` (v6 de la reescritura de la Parte Dos, 2026-11-12; `cap-08-v5-continuidad.md`: BLOQUEANTES 0, AJUSTA 5). Ficha rehecha del 2026-11-12. Solo lo que está en página; lo que todavía no se reveló no entra. La foto archivada de la primera escritura de la Parte Dos no vale. Cap-08 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-08** («Lo que vio»), sobre el texto cerrado en `capitulos/cap-08.md` (v12, recierre de la alfa, 2026-11-22; antes v6 de la reescritura de la Parte Dos, 2026-11-12, con `cap-08-v5-continuidad.md`: BLOQUEANTES 0, AJUSTA 5, y `cap-08-v7-continuidad.md` en la alfa). Ficha rehecha del 2026-11-12. Solo lo que está en página; lo que todavía no se reveló no entra. La foto archivada de la primera escritura de la Parte Dos no vale. Cap-08 ya no es el último capítulo cerrado en orden de lectura (el libro está cerrado hasta cap-99): esta foto **no** se copia a `escaleta/estado-hilos.md`.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | La ausencia de cap-07 contada desde adentro: fragmentos lejos de donde ocurrieron (R7, R20), sin unidad ni hora; «Me estaban leyendo.» (R13 como sensación); Lucía ve desde «unos ojos más altos que los suyos»; lo visto no suma las casi tres horas (dos hipótesis, ninguna anotada). El protocolo de la cabaña: blanco, pedido, efecto, costo; el blanco del plomo (4 min 10 s). Ningún uso en escena: corta en el nudo desatado | 0 |
+| H-01 El objeto y sus reglas | La ausencia de cap-07 contada desde adentro: fragmentos lejos de donde ocurrieron (R7, R20), sin unidad ni hora; «Me estaban leyendo.» (R13 como sensación); Lucía ve desde «unos ojos más altos que los suyos»; lo visto «no llegaban a tres horas» (dos hipótesis, ninguna anotada); deja las casillas sin tachar. El protocolo de la cabaña: blanco, pedido, efecto, costo; el blanco del plomo (4 min 10 s). Ningún uso en escena: corta en el nudo desatado | 0 |
 | H-02 La bitácora | Sin mover | 6 |
 | H-03 El topo | Kreimer manda un mensaje («todo bien con la revisión. quedate tranquila. O.») y deja de saber dónde está Lucía; el acta se labra «con el asesor»; Pedro sabe que el doctor dirigió la tesis de ella | 0 |
 | H-04 La galería y Tomás | Sin mover | 2 |
@@ -76,7 +76,7 @@ Foto del estado del libro **después de cap-08** («Lo que vio»), sobre el text
 Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-07 siguen en sus fotos.
 
 - **Lucía** (cap-08): «En la planilla no está mi dirección.» / «Tengo una revisión abierta y un concurso en junio. No me voy de mi casa porque un hombre sacó una foto.» / «Anoto que no se paró.» / «A nadie. Para eso está usted.» Coincide: frases cortas, el dato para el registro, el protocolo como defensa. Las unidades vuelven en la planilla («plomo 85 g, nailon 1,1 m», «4 min 10 s»): la NOTA de cap-07 quedó atendida.
-- **Pedro** (cap-08): «Ya sabe que la tengo yo.» / «Yo la encontré a usted siguiéndola desde la barrera, y yo solo tengo un auto. Él tiene más gente que yo.» / «Si no vuelve, ¿qué hago?» / «Mi abuelo pescaba con estos» Coincide: parte, sin adornos; usted sostenido.
+- **Pedro** (cap-08): «Ya sabe que la tengo yo.» / «Porque el lunes no se llevó nada.» / «Yo la encontré a usted siguiéndola desde la barrera, y yo solo tengo un auto. Él tiene más gente que yo.» / «Si no vuelve, ¿qué hago?» / «Mi abuelo pescaba con estos» Coincide: parte, sin adornos; usted sostenido.
 - **Facundo** (cap-08, primera vez): «Después pedile perdón.» / «Se te nota en la boca. Sentate.» / «La ración.» Coincide con la voz de origen: pocas palabras, órdenes de cocina, el humor de la casa.
 - **Ismael** (cap-08, en video, sin nombre): «Lo que trajeron los submarinos y el Gobierno escondió en una isla. La nave. Nos dijeron durante setenta años que estábamos locos. Y ahora la ciencia por fin nos da la razón.» Habla «en plural, despacio».
 - **Kreimer** (cap-08, mensaje): «todo bien con la revisión. quedate tranquila. O.» En minúsculas y firmado con la inicial, como el de cap-01.
@@ -89,7 +89,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-07 s
 | testigo | «Testigo:» en blanco arriba de la planilla; Pedro como única segunda persona; el cronómetro que aprieta otro | se carga (el testigo pasa a ser oficio) |
 | grabación | «Me estaban leyendo.»; la foto de la planilla; la hoja 31 sin fotografiar; el video editado en el cuadro de los dedos | se carga fuerte (cap-09 debería rotar) |
 | memoria | lo que vio, sin hora ni lugar; el abuelo pescador | se carga |
-| silencio | Lucía calla todo menos la línea de la chica; no contesta a Facundo ni a Kreimer; Pedro no atiende a Malena; la pick-up que nadie comenta | se carga |
+| silencio | Lucía calla todo menos la línea de la chica; no le contesta a Facundo lo del perdón ni a Kreimer; Pedro no atiende a Malena; la pick-up que nadie comenta | se carga |
 | guardia | rota a protocolo: «Anotar la hora.»; «Para eso está usted.» | baja (como pedía la foto de cap-07) |
 | relojes | el cronómetro del padre: el registro, el blanco, la cuerda hasta el tope | vuelve fuerte después de estar tenue |
 | manos | el registro (manos en el agua, mano hecha cueva), las de Pedro negras de hollín, la mano sobre el pañuelo, el nudo desatado sin guantes | **sigue fuerte** contra lo que pedía la foto de cap-07 (N-6 de la revisión): cap-09 no debería apoyarse en manos fuera del uso medido |
@@ -180,6 +180,7 @@ Sobre v6. Los cinco AJUSTA de `cap-08-v5-continuidad.md` siguen en el texto cerr
 - **A-6 (cierre). La foto de la planilla, sobre la página:** a la media hora de irse el camión, el del acompañante volvió a pie desde la Bustillo; se lo contó a Pedro el gendarme de la ronda, que lo supo por el de la mañana; en la planilla, el apellido de ella como anfitriona «y el de él más abajo, entero». La página no dice *número de documento* ni si la foto es anterior al egreso. Ledger: P-162 (la nota del texto archivado, *el gendarme del domingo en la garita*, no vale).
 - **A-7 (cierre). La faja y el acta:** la página solo dice «El acta se labra con el asesor, doctora. Usted no hace falta.» La faja nueva, el desecador y las dos fajas de la caja son texto archivado: la ficha de cap-10 (el perito) no puede darlos por vistos; si los necesita, los pone ella. Ledger: P-143, P-139.
 - **NOTA.** El video circula en «el pueblo» de la hermana de Facundo; `personajes.md` dice *Capilla*; la página no nombra el pueblo (sin contradicción). Los subtítulos dicen «sub marinos»; sin *güemul* ni la foto de credencial de Lucía en el video (eso era texto archivado): cap-15 no puede decir que el video de cap-08 mostraba a Lucía.
+- **NOTA (recierre de la alfa, v12).** Cambios de forma sobre v6, sin cambio de hechos: sale *El frío no lo había sentido ella.* (queda «El aliento era de otro. Ella había mirado desde unos ojos más altos que los suyos.»); lo visto «no llegaban a tres horas» (antes *nada parecido a casi tres horas*; la nota de P-150 en el ledger se corrigió); «Dejó las casillas sin tachar.»; «Conserve el usuario y la entrada.»; Pedro «Se quedó de pie, con la campera puesta.»; «—Porque el lunes no se llevó nada.»; salen *Lucía no contestó enseguida.*, *Pedro asintió una vez.* y el *No contestó.* ante Facundo (ella sigue sin responder a lo del perdón: agarra el táper y lo deja pasar). Las fotos de cap-09 en adelante no dependen de ninguna de esas frases: nada que ajustar.
 - **NOTA.** El auto de Lucía queda en la entrada de su casa, «a la vista de la calle»; viajan en el de Pedro. La agenda del TOF-SIMS dice «reasignado» (el glosario fija *la planilla de reservas* de la sala: N-4 de la revisión, para el corrector).
 
 ## Para el próximo capítulo
@@ -191,4 +192,4 @@ Sobre v6. Los cinco AJUSTA de `cap-08-v5-continuidad.md` siguen en el texto cerr
 - Manos y grabación se cargaron fuerte: rotar. Relojes, fuerte otra vez: cuidar.
 - R-04 (Lucía y Susana): cinco capítulos sin beat, alerta.
 - No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-08.md`.
-- Anclas de cap-08 en el ledger, cotejadas con el texto cerrado (`libro.py siembras`: 0 perdidas, 0 sin ancla): P-032, P-037, P-044, P-162 (progreso), P-165, P-166, P-167, P-168. Pagada en cap-08: P-150 (desde adentro). Progresos sin ancla nueva: P-002, P-005, P-007, P-011, P-016, P-052, P-090, P-100, P-107, P-119, P-139, P-143, P-170.
+- Anclas de cap-08 en el ledger, cotejadas de nuevo con el texto v12 en el recierre de la alfa (todas siguen en página; la cita de progreso de P-150 se rehízo): P-032, P-037, P-044, P-162 (progreso), P-165, P-166, P-167, P-168. Pagada en cap-08: P-150 (desde adentro). Progresos sin ancla nueva: P-002, P-005, P-007, P-011, P-016, P-052, P-090, P-100, P-107, P-119, P-139, P-143, P-170.
