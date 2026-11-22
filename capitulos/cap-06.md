@@ -12,7 +12,7 @@ El caballero entró sin mirar la fila y fue derecho al mostrador. Era alto, de p
 
 —Buenos días. Busco casas históricas. Inalco.
 
-Hablaba un castellano de sílabas enteras, sin comerse ninguna. La panadera se rio y le señaló la puerta con la pinza de las facturas.
+Hablaba un castellano de sílabas enteras, sin comerse ninguna. La panadera le señaló la puerta con la pinza de las facturas.
 
 —¿La de Hitler? Esa es la casa de los folletos. Pregunte en turismo, que le dan uno con foto y todo. Se mira desde el lago, porque es privada.
 
@@ -22,7 +22,7 @@ No compró nada. En la puerta se dio vuelta, y por un segundo miró a Tomás, qu
 
 —Mire, don Tomás, justo —dijo la panadera, y subió el volumen con el control.
 
-En la tele estaba la foto de una mujer de pelo corto, una foto de carnet, seria. Una voz de Buenos Aires decía «la física del Centro Atómico», decía «Huemul» y decía «marcianos». Después, en la misma nota, apareció una casa grande sobre el agua, en blanco y negro, y era la de Inalco.
+En la tele estaba la foto de una mujer de pelo corto, una foto de carnet, seria. Una voz de Buenos Aires decía «la física del Centro Atómico», «Huemul» y «marcianos». Después, en la misma nota, apareció una casa grande sobre el agua, en blanco y negro, y era la de Inalco.
 
 —La de las piedras de Bariloche —dijo la panadera—. Ahora resulta que también es de Hitler.
 
@@ -76,7 +76,7 @@ Se levantó en dos tiempos. El reloj de la cocina, colgado de su clavo al lado d
 
 Secó el mantel con el repasador. Enderezó la silla del visitante, que nadie había tocado.
 
-Un mayo del noventa y seis, el visitante había venido con un chofer, un muchacho de uniforme que no se bajó del auto y lo estuvo mirando por el parabrisas todo lo que duró el té. Esa vez, como todas, al irse le había preguntado lo mismo, «¿Se acuerda de algo, don Tomás?», y Tomás le había preguntado a su vez si no quería llevarse unas masas para el viaje.
+Un mayo de 1996, el visitante había venido con un chofer, un muchacho de uniforme que no se bajó del auto y lo estuvo mirando por el parabrisas todo lo que duró el té. Esa vez, como todas, al irse le había preguntado lo mismo, «¿Se acuerda de algo, don Tomás?», y Tomás le había preguntado a su vez si no quería llevarse unas masas para el viaje.
 
 Mientras el visitante viniera, Tomás sabía en qué estaban. Le preguntaban, y él no se acordaba de nada, y el año pasaba.
 
@@ -96,7 +96,7 @@ La tierra que se cerró tenía esa noche entera: a su padre negro de tierra al a
 
 —Usted no tiene la culpa —le dijo al reloj, y cerró la puertita.
 
-Apagó la radio. En la casa quedó el péndulo y, afuera, nada: el ueste no había llegado todavía, y la noche estaba cubierta, sin una estrella, con un claro sucio detrás de las nubes por donde tenía que estar la luna.
+Apagó la radio. En la casa quedó el péndulo y afuera no había nada: el ueste no había llegado todavía, y la noche estaba cubierta, sin una estrella, con un claro sucio detrás de las nubes por donde tenía que estar la luna.
 
 Fue a cerrar la cortina. Tenía la tela agarrada cuando oyó un motor.
 
@@ -112,7 +112,7 @@ Cerró la cortina. La luz de la cocina la dejó prendida.
 
 Se sentó de espaldas a la ventana, entre las dos tazas frías. Del aparador sacó papel de carta, el frasco de tinta azul y la lapicera, la de pistón, y la cargó. La Chola salió de abajo de la estufa y se le subió a la falda.
 
-La primera hoja empezó por su padre, y en el segundo renglón ya estaba en la lancha. La hizo un bollo y la tiró a la estufa. La segunda empezó con «Señora» y ahí se quedó, porque no sabía cómo se llamaba la física de la tele ni cómo se le escribe a una física. También fue a la estufa.
+La primera hoja empezó por su padre, y en el segundo renglón ya estaba en la lancha. La hizo un bollo y la tiró a la estufa. La segunda empezó con «Señora» y no pasó de ahí, porque no sabía cómo se llamaba la física de la tele ni cómo se le escribe a una física. También fue a la estufa.
 
 En la tercera puso arriba la fecha, con la letra inclinada que le habían enseñado en la escuela del pueblo. Abajo escribió:
 
@@ -120,6 +120,6 @@ En la tercera puso arriba la fecha, con la letra inclinada que le habían enseñ
 
 > P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.
 
-La dejó sin firma. Mandarla era otra cosa: había que bajar al pueblo con un sobre en la mano, y en el pueblo todos sabían su domingo. Esperó a que se secara la tinta, la dobló en tres y la tuvo un rato sobre la mesa, al lado de la taza del visitante.
+No la firmó. Mandarla era otra cosa: había que bajar al pueblo con un sobre en la mano, y en el pueblo todos sabían su domingo. Cuando se secó la tinta, la dobló en tres y la dejó sobre la mesa, al lado de la taza del visitante.
 
 Fue al dormitorio. En el cajón de arriba de la cómoda, al fondo, entre los pañuelos, estaba el reloj de bolsillo de su padre, el de tapa de níquel. Puso la carta debajo y cerró el cajón.

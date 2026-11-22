@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-06
 
-Foto del estado del libro **después de cap-06** («La loza buena»), sobre el texto cerrado en `capitulos/cap-06.md` (v6; cerrado-con-pendientes, 3 CORREGIR de estilo en `borradores/parte-1/cap-06-v6-mecanico.md` que no cambian ningún dato). Ficha de la tercera reescritura del 2026-11-05. Solo lo que está en página; lo que todavía no se reveló no entra.
+Foto del estado del libro **después de cap-06** («La loza buena»), sobre el texto cerrado en `capitulos/cap-06.md` (v12, cierre de la alfa del 2026-11-22: `borradores/parte-1/cap-06-v12-mecanico.md`, CORREGIR: 0; los 3 CORREGIR de estilo que dejó v6 están resueltos y ninguno cambia un dato). Ficha de la tercera reescritura del 2026-11-05. Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
 
@@ -15,7 +15,7 @@ Foto del estado del libro **después de cap-06** («La loza buena»), sobre el t
 | H-07 El Umbral | No empezó (entra en cap-08) | — |
 | H-08 La cortina de Hitler | Se mueve: «¿La de Hitler? Esa es la casa de los folletos.»; Inalco en la tele, en la misma nota que la física; «Ahora resulta que también es de Hitler.»; el epígrafe de cap-06 (serial 38) pide vigilar la casa de Inalco desde el lago | 0 |
 | H-09 Raúl y 2003 | Sin mover | 1 |
-| H-10 Pedro y la Armada | Tenue y sin que el lector lo pueda atar: el chofer de uniforme de un mayo del noventa y seis (P-017) | 0 |
+| H-10 Pedro y la Armada | Tenue y sin que el lector lo pueda atar: el chofer de uniforme de un mayo de 1996 (P-017) | 0 |
 | H-11 La Anomalía | Sin nombrar; R15 se ve (H-01) | 3 |
 | H-12 Hanna y los nombres | Sin mover («al hombre que pedía ayuda en una lengua que el chico no sabía» es Brandt) | 1 |
 | H-13 La ley | No empezó | — |
@@ -46,7 +46,7 @@ Foto del estado del libro **después de cap-06** («La loza buena»), sobre el t
 
 - Todo lo de las fotos de cap-00 a cap-05.
 - El chico de cap-00 vive, con ochenta y nueve años, frente a la ladera de noviembre de 1952; un oficial lo visitó setenta y tres primeros domingos de mayo, siempre con la misma pregunta, «¿Se acuerda de algo, don Tomás?»; este año no vino ni avisó.
-- Un mayo del noventa y seis el visitante trajo un chofer de uniforme que no se bajó del auto.
+- Un mayo de 1996 el visitante trajo un chofer de uniforme que no se bajó del auto.
 - Tomás pierde ratos mirando la ladera; el reloj de la cocina queda doce minutos atrás; él cree que es la muerte.
 - La tierra que se cerró guarda esa noche: el padre, el que pedía ayuda, el chico que retrocedió.
 - Un extranjero de pick-up gris plomo busca Inalco en Villa La Angostura el día después de que la tele pegó la física con Hitler.
@@ -81,7 +81,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-05 s
 |---|---|---|
 | testigo | Tomás es el único que mira al extranjero; la tierra que se cerró «tenía esa noche entera»; la página de testigo de la Parte | se carga (pieza central) |
 | grabación | «anotado en alguna parte como en la libreta del almacén donde su padre fiaba la yerba»; lo que la muerte cobra «se lo guardaba» | se siembra sin decirlo (RV-02, vis. 1) |
-| memoria | «¿Se acuerda de algo, don Tomás?»; «él no se acordaba de nada, y el año pasaba»; el chofer del noventa y seis | se carga |
+| memoria | «¿Se acuerda de algo, don Tomás?»; «él no se acordaba de nada, y el año pasaba»; el chofer de 1996 | se carga |
 | silencio | «Huemul era una palabra que en la casa de Tomás no se decía.»; la contrapregunta de las masas; la carta sin firma, sin mandar | se carga (pieza central) |
 | guardia | la linterna apagada arriba de la barranca; la luz que queda prendida | tenue |
 | relojes | el de la cocina atrasado a mano; los pitidos; doce minutos; el de pared en hora; el de bolsillo en el cajón | se carga fuerte (es trama aquí; cap-07 no debería apoyarse en relojes) |
@@ -140,7 +140,7 @@ Tomás reacciona todo el capítulo (la visita que no viene, el motor), pero cier
 | la ladera de enfrente | cap-06, escenas 2 y 3 |
 | Inalco (en la tele) | cap-06, escena 1 |
 | Lucía Etchart | cap-05, escena 4 (en página); en la tele, cap-06, sin nombre |
-| Pedro Freire | cap-05, escena 1 (el chofer del noventa y seis, recordado, sin nombre) |
+| Pedro Freire | cap-05, escena 1 (el chofer de 1996, recordado, sin nombre) |
 | Osvaldo Kreimer, Gastón Quiroga | cap-05 |
 | Olaciregui | cap-04 (el visitante de mayo es él, fuera de página) |
 | la astilla | cap-05, escena 1 (bolsillo de adentro de la campera de Pedro) |
@@ -156,18 +156,20 @@ Capítulos desde el último respiro: 0 (la masa que la Chola desprecia: «Tiene 
 
 ## AJUSTA (para las fichas futuras)
 
-Sobre v6. Los cuatro AJUSTA de `borradores/parte-1/cap-06-v5-continuidad.md` siguen abiertos (ninguna decisión todavía en `decisiones.md`).
+Sobre v12 (revisado en la alfa; A-1 a A-9 siguen valiendo sobre este texto). Los cuatro AJUSTA de `borradores/parte-1/cap-06-v5-continuidad.md` siguen abiertos (ninguna decisión todavía en `decisiones.md`).
 
 - **A-1. Los relojes de la noche.** Doce minutos (no once), sin hora del reloj; el de pared «Estaba en hora.» y Tomás no lo corrige; no hay despertador. `biblia/lugares.md` §5 todavía fija once minutos, el minuto de siempre corregido con la yema y el despertador: pedido al arquitecto. `biblia/cronologia.md` (dom 3/5, noche) no da cifra: compatible. Cap-14, cap-16 y cap-21 parten de doce y del de pared sin tocar. P-047 y P-127 actualizados.
 - **A-2. La radio da la hora con pitidos** («unos pitidos cortos y uno largo»), no con el locutor de `lugares.md` §5. Ninguna ficha depende del detalle; si una lo repite, pitidos.
-- **A-3. El año del chofer y la respuesta de siempre están en página:** «Un mayo del noventa y seis» y, al irse, la pregunta del visitante contestada con «si no quería llevarse unas masas para el viaje». Cap-14 (la mentira del beat 6 también es una pregunta), cap-16 y cap-33 parten de ahí. P-017 y P-048 actualizados.
+- **A-3. El año del chofer y la respuesta de siempre están en página:** «Un mayo de 1996» (en cifras desde v10, por la hoja de estilo; hasta v6 decía «del noventa y seis») y, al irse, la pregunta del visitante contestada con «si no quería llevarse unas masas para el viaje». Cap-14 (la mentira del beat 6 también es una pregunta), cap-16 y cap-33 parten de ahí. P-017 y P-048 actualizados.
 - **A-4. Los setenta y tres «por la huella».** «un oficial había bajado por la huella a tomar el té en esa mesa»: la página no deja lugar a visitas por el agua; `lugares.md` §4 y §5 dicen que en 1952 se llegaba por agua o a caballo. Cap-14 no trae al visitante en lancha sin decisión. P-019 actualizado.
 - **A-5. Lo de enfrente no es «lancha» en página.** Un motor grave y parejo que viene de enfrente y un destello a ras del agua; P-120 actualizado. Cap-14 y cap-16 pueden decir «la lancha sin luces»: es lo que Tomás, lanchero, infiere, y no contradice ninguna frase.
 - **A-6. El frente del ueste no lo anuncia la radio en página** («el ueste no había llegado todavía»); `cronologia.md` (lunes 4/5) puede seguir con el frente de madrugada.
 - **A-7. Hollis no se lleva folleto** (la panadera lo manda a turismo) y se va «para el lado del lago». Lo de `personajes.md` (campera de muchos bolsillos, «grande», doble cabina) no está en página: las fichas futuras no citan esos detalles como vistos en cap-06.
 - **A-8. La carta:** primer borrador «por su padre» y «en la lancha»; segundo, «Señora» solo (ya no «Yo tenía 16 años»); el tercero con la fecha arriba (la página no la copia), sin saludo, sin lugar, sin firma, doblada en tres, debajo del reloj de bolsillo. Cap-14 (beat 10: «3 de mayo de 2026.» arriba a la derecha) puede fijar el texto de la fecha sin contradecir nada.
 - **A-9. Las masas «de ayer».** Tomás le dice a la gata «Son de ayer.» de masas compradas esa mañana: cortesía con la gata; ningún dato cambia.
-- **NOTA.** «Su padre había cruzado ese Brazo sin luces una noche, con él en la proa.»: cap-00 no lo pone en la proa; no rompe. La tríada de la tele, el fragmento «afuera, nada» y «La dejó sin firma.» son los 3 CORREGIR pendientes del corrector (`informes/pendientes.md`); si se corrigen, ninguna ancla del ledger está en esas frases.
+- **A-10. El año del chofer, en cifras.** Cap-06 dice ahora «Un mayo de 1996»; los ecos posteriores (cap-14, «Tomás se acordó del chofer del noventa y seis»; cap-28, «en el noventa y seis»; y los de cap-20, cap-21 y cap-27 que lo nombran) siguen en letras. Ningún dato cambia; en diálogo o en la voz pensada de Tomás la forma oral se sostiene, pero en narración el corrector de esos capítulos aplica la misma norma de la hoja. Las fotos de esos capítulos no se rehacen por esto.
+- **A-11. Detalles que salieron en la revisión:** la panadera ya no se ríe al señalar la puerta (se ríe solo «una de las señoras», después de «también es de Hitler»); la carta no queda «un rato» sobre la mesa: «Cuando se secó la tinta, la dobló en tres y la dejó sobre la mesa, al lado de la taza del visitante», y después va al cajón. Ninguna ficha ni foto posterior depende de esas frases.
+- **NOTA.** «Su padre había cruzado ese Brazo sin luces una noche, con él en la proa.»: cap-00 no lo pone en la proa; no rompe. Los 3 CORREGIR que v6 dejó pendientes (la tríada de la tele, «afuera, nada», «La dejó sin firma.») están corregidos en v12; ninguna ancla del ledger estaba en esas frases. La línea de `informes/pendientes.md` que los anota puede marcarse RESUELTO (la marca la pone el script).
 
 ## Para el próximo capítulo
 
@@ -175,4 +177,4 @@ Sobre v6. Los cuatro AJUSTA de `borradores/parte-1/cap-06-v5-continuidad.md` sig
 - La tele del domingo 3 ya pegó la física con Hitler e Inalco en un noticiero de Buenos Aires: si cap-07 la necesita, ya salió.
 - Relojes: cap-06 los cargó; cap-07 los usa solo si la ficha lo pide (el cronómetro que dice Lucía en voz alta).
 - No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-06.md`.
-- Anclas de cap-06 en el ledger, cotejadas con v6 (`libro.py siembras`: 0 perdidas): P-017, P-019, P-020, P-047, P-048, P-060, P-076, P-120 (siembras). Progresos sin ancla: P-002, P-024, P-025, P-115, P-127.
+- Anclas de cap-06 en el ledger, cotejadas carácter por carácter con v12 (todas presentes): P-017, P-019, P-020, P-047, P-048, P-060, P-076, P-120, P-165 (siembras). La nota de cierre de cap-06 en P-017 cita ahora «Un mayo de 1996». Progresos sin ancla: P-002, P-024, P-025, P-115, P-127.
