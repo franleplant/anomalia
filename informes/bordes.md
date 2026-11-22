@@ -35,6 +35,15 @@ Generado por `herramientas/libro.py bordes`: título, primer y último párrafo 
 - cap-28: Boca arriba
 - cap-29: La taza
 - cap-30: Vista al frente
+- cap-31: Las mantas
+- cap-32: La rompiente
+- cap-33: La guardia
+- cap-34: El alba
+- cap-35: Elemento secuestrado
+- cap-36: Sin novedad
+- cap-37: La puerta del pabellón
+- cap-38: La guardia de cuatro
+- cap-99: Cien años
 
 ## cap-00: Testigos
 
@@ -415,4 +424,112 @@ Pedro le sacó el teléfono de la mano a Lucía y apretó el altavoz. Había ent
 **Último párrafo**
 
 —El miércoles a la noche lo hundimos. Si no se puede, lo cerramos con lo que haya adentro.
+
+## cap-31: Las mantas
+
+Apertura: narración · cierre: narración
+
+**Primer párrafo**
+
+Las mantas estaban en el piso de la sala grande, dobladas en cuadrados del tamaño de un paquete de pañuelos, en filas de doce. Lucía las contaba en voz baja, de pie entre las filas, con el cronómetro de su padre en la mano izquierda y el pulgar lejos del botón. Todas juntas pesaban menos que una bolsa de leña. Doscientas sesenta y cuatro.
+
+**Último párrafo**
+
+Lucía estiró el brazo y apagó la luz de la mesa.
+
+## cap-32: La rompiente
+
+Apertura: narración · cierre: narración+corta
+
+**Primer párrafo**
+
+Por los prismáticos, el hombre del casco amarillo tiraba de una soga con la cara vuelta hacia el bosque. Pisó mal un tablón y cayó de rodillas, y al caer la cara se le fue hacia lo que estaban bajando. Quedó así. Tenía los ojos abiertos y la soga floja en las manos. Los otros tiraron sin él y pasaron por su lado de perfil, y ninguno lo miró.
+
+**Último párrafo**
+
+El agua estaba a cinco grados.
+
+## cap-33: La guardia
+
+Apertura: diálogo · cierre: narración+corta
+
+**Primer párrafo**
+
+—¡Eslingas! —gritaba el de los guantes—. ¡Pasen eslingas por el casco, que se va al fondo!
+
+**Último párrafo**
+
+La lancha volvió vacía, y la teniente la arrimó de costado. Estaban subiendo al primero del segundo viaje cuando Lucía miró la orilla. Tomás seguía junto a Olaciregui, con el reloj abierto. Donde había estado el de los guantes quedaba una piedra con la nieve barrida, del ancho de alguien que se había sentado ahí, y unas huellas que salían de la piedra hacia la ladera. Arriba no había ninguna luz.
+
+## cap-34: El alba
+
+Apertura: narración · cierre: narración
+
+**Primer párrafo**
+
+Pedro tenía a un ausente agarrado por debajo de los brazos, con el brazo bueno, y la borda de la lancha contra la cadera. La piedra donde se había sentado el de los guantes estaba vacía. Arriba, en la ladera, una piedra suelta rodó un trecho y se paró. Al rato rodó otra, más arriba. El paso que las movía no se apuraba.
+
+**Último párrafo**
+
+Pedro tenía en el puño el reloj de Tomás. El oficial todavía estaba escribiendo el parte. La lancha de Prefectura lo esperaba con el motor en marcha.
+
+## cap-35: Elemento secuestrado
+
+Apertura: diálogo · cierre: narración
+
+**Primer párrafo**
+
+—Esa ventana no da al norte —dijo Pedro—. Da al nornordeste. Media cuarta.
+
+**Último párrafo**
+
+Lo mandó. Sacó de la billetera la credencial que no había abierto la barrera, la dejó al lado del teléfono y fue a llenar la pava.
+
+## cap-36: Sin novedad
+
+Apertura: documento · cierre: narración
+
+**Primer párrafo**
+
+> …habiendo el causante formulado declaraciones públicas ante la Comisión de Defensa Nacional de la Honorable Cámara de Diputados de la Nación, relacionadas con el servicio y sin autorización de la Superioridad…
+
+**Último párrafo**
+
+Malena sacó la mano del bolsillo y lo agarró con las dos.
+
+## cap-37: La puerta del pabellón
+
+Apertura: diálogo · cierre: narración
+
+**Primer párrafo**
+
+—Firmás y el lunes tenés la credencial.
+
+**Último párrafo**
+
+La mujer no se dio vuelta. Detrás de ella, en la niebla, había una isla de piedra.
+
+## cap-38: La guardia de cuatro
+
+Apertura: narración · cierre: narración+corta
+
+**Primer párrafo**
+
+Una mujer de la playa abrió los ojos, pidió un vaso de agua y, antes de tomarlo, dijo un nombre y un pueblo.
+
+**Último párrafo**
+
+Se despertó con luz de día. Era lunes, feriado, y el reloj de la mesa de luz marcaba las ocho. Estuvo un rato acostado, oyendo los colectivos de la costanera, y tardó en entender qué era lo raro. Había dormido de corrido.
+
+## cap-99: Cien años
+
+Apertura: documento · cierre: narración
+
+**Primer párrafo**
+
+> A young pilgrim who spent the night of 22 July on the beach described a bay in fog and, inside it, an island of stone where people in chains were carrying loads.
+
+**Último párrafo**
+
+Lucía tenía la mano en el bolsillo, sobre la astilla, y la astilla estaba tibia.
 
