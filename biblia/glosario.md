@@ -253,7 +253,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | magnetómetro | el magnetómetro | | — | |
 | pronóstico geomagnético | el pronóstico geomagnético | | — | |
 | la Anomalía | la Anomalía | la Anomalía Magnética del Atlántico Sur | cap-03 | mayúscula |
-| Hermanus | Hermanus | estación geomagnética de Sudáfrica | cap-22 | en el chat de Gastón, en minúscula: «el de mi amigo de hermanus»; «04.06 de allá» = 23.06 de Bariloche |
+| Hermanus | Hermanus | estación geomagnética de Sudáfrica | cap-10 | primera vez en cap-10, en boca de Gastón: «Lo de Hermanus me lo sigue mandando mi amigo de allá por correo» (N-5 de `cap-10-v7-continuidad.md`); en el chat de Gastón de cap-22, en minúscula: «el de mi amigo de hermanus»; «04.06 de allá» = 23.06 de Bariloche |
 | Ernesto Olaciregui | Olaciregui (Ernesto) | jefe de la Custodia; mentor de Pedro y padrino de Malena | — | «Pedrito»; «el padrino» en boca de Malena |
 | carallo | *carallo* | palabrota gallega | — | en cursiva |
 | mi hijo | «Mi hijo» | cómo le dice Rosa a Pedro | — | |
