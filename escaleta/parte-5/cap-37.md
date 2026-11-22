@@ -136,7 +136,9 @@ Ecos (no son pagos: ya se pagaron antes): **P-005** "Es schreibt mit", en boca d
 
 ## Recordatorios
 - **Susana y 2003** (cap-29; deriva de cap-29 v5, A-4 y A-5): sabía de antemano que Lucía iba a declarar («Te planché la blusa») y leyó los cuadernos en 2003, uno por noche, en la cocina de Melipal; en el garaje sirvió dos platos y dejó el tercero vacío (P-142). La cerradura del garaje es nueva, de mayo, y la llave la tiene Susana: la de latón «Garaje» de Lucía ya no abre. «Yo también estaba.» en la tumba se apoya en eso.
-- **Susana** (cap-35): flores de supermercado; termina frases; aquí, una frase que no termina nadie.
+- **Susana** (cap-35): los táperes de lentejas, «Este es para el capitán.», el médico que habló «como si yo fuera un perchero»; termina frases; aquí, una frase que no termina nadie.
+- **La credencial** (cap-35; deriva de cap-35 v5, A-1): no la desactivó la CNEA sino la orden del juzgado del lunes 27 (la lista del pabellón viejo vino con el núcleo; «Ahora la tarjeta no la reconoce el sistema»); hasta el viernes 24 entraba a la biblioteca. Está en la billetera desde la barrera y el viernes 31 la dejó al lado del teléfono. El gerente ofrece reactivarla para la entrada del personal, no para el pabellón, que sigue siendo del juzgado.
+- **Kreimer** (cap-35; A-2): murió el jueves 30 y la página no lo nombró; si la escena 1 lo nombra, la muerte entra como dato confirmado en acto, en media línea.
 - **Caroline** (cap-33): los guantes, en la tele.
 - **La planilla de la noche** (cap-33; deriva de cap-33 v3, A-1 y A-8): la nota de Gastón dice «Kp 2. Noche de sobra quieta», no `Kp 0`; si Gastón la cita en la nota técnica, con esas palabras. Cap-33 no puso en página el plan de Wade (el accidente de obra) ni el motivo de Olaciregui para entrar (la jueza a las diez, 1984): si la resolución o la discusión los necesitan, entran como dato nuevo, no como algo que el lector ya leyó.
 - **Ismael** (cap-34, "Eran muertos"): en la cadena, con la campera de jean y la túnica debajo (se la saca en cap-38).

@@ -459,6 +459,23 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la 41 | la 41 | la caja de plomo de Z. en las notas de Richter; en 2026, H-41 | epígrafe de cap-14 | número en cifra, sin la H en 1951 |
 | el pozo | el pozo | el pozo de roca de Huemul rellenado con hormigón en marzo de 1951 (HECHO; PF-08) | epígrafe de cap-15 | minúscula |
 | notas de Richter | las notas de Richter; el manuscrito | las once hojas en letra alemana antigua del lote (P-075); en castellano, los epígrafes de la Parte Dos | epígrafe de cap-08 | sin firma: la página nunca dice «Richter»; fechas a la alemana con dos cifras de año («17.11.49.»), horas con punto, números en cifras |
+| el Hospital Zonal (de Bariloche) | el hospital; la sala de clínica; la guardia | donde internan a Pedro (sala de clínica) y, dos pisos abajo, a Kreimer bajo custodia | cap-35 | la página no da el nombre del hospital (el real: Hospital Zonal «Dr. Ramón Carrillo», `investigacion/patagonia-hoy.md`); «dos pisos más abajo» |
+| el elemento (secuestrado) | «elemento»; «el elemento secuestrado» | el casco, en la causa de la jueza federal | cap-35 | en boca de la secretaria, de la jueza y en el escrito de Lucía; para el gendarme, «la cosa» |
+| el galpón de Prefectura | el galpón | donde Prefectura guarda el casco, en el puerto de La Villa, sobre tacos de madera, bajo una lona verde | cap-35 | piso de cemento; la mesa plegable de la jueza junto a la puerta |
+| La Villa | el puerto de La Villa | el puerto de Villa La Angostura | cap-35 | «La Villa», con mayúscula en el artículo |
+| Samoré | Samoré | el paso Cardenal Samoré, a Chile, donde Gendarmería detiene a Hollis el viernes 24 | cap-35 | sin «Cardenal» en página |
+| Cancillería | Cancillería | el oficio con la nota de la embajada de Estados Unidos abrochada atrás | cap-35 | mayúscula |
+| el secretario (de la jueza) | el secretario | el que escribe en una computadora en el galpón y recibe la memoria | cap-35 | sin nombre; distinto de «la secretaria (del juzgado)» (cap-28), que cita a Lucía por teléfono |
+| la fiscalía de Bariloche | la fiscalía de Bariloche | adonde la jueza manda copia de la declaración de Lucía; la que le va a pedir el pasaporte | cap-35 | minúscula |
+| el policía federal | el policía; «un policía federal» | el que custodia la puerta de Kreimer en una silla de plástico y anota documento y hora de las visitas | cap-35 | sin nombre; «Diez minutos, señora» |
+| la enfermera (del hospital) | la enfermera | la de la sala de clínica que le cambia el suero a Pedro | cap-35 | sin nombre; le dice «Freire»; no confundir con «la enfermera» (Nadia) de cap-34 |
+| el cementerio (del pueblo) | el cementerio del pueblo | donde entierran a Tomás, «arriba de El Cruce» | cap-35 | el real: Cementerio Municipal de Villa La Angostura (`dossiers/cap-35.md`; ubicación NO VERIFICADO) |
+| el perito (del juzgado) | «un perito del juzgado» | el que saca fotos de la casa quemada el jueves 23, según el vecino | cap-35 | sin nombre |
+| el perro del vecino | el perro | el del vecino del bote, al que la Chola araña | cap-35 | solo en «Me araña al perro.» |
+| la pelota de goma roja | una pelota de goma roja | la que le dan a Pedro para la mano derecha | cap-35 | — |
+| la defensora (de Lucía) | la defensora | la defensora oficial de Lucía en la causa de mayo («le tocaba la defensoría oficial») | cap-10 | en cap-35: «La defensora le había dicho que hasta el 4 no hablara como física del Centro.» (dato nuevo en página: A-6 de `cap-35-v3-continuidad.md`) |
+| V. S. | V. S. | «Vuestra Señoría», en el escrito de Lucía a la jueza | cap-35 | con puntos y espacio; texto que se repite idéntico: «Solicito una sesión con el elemento secuestrado, bajo la custodia que V. S. disponga, para medir, con testigos y por reloj, el tiempo que cuesta cada contacto.» |
+| Lu | «Lu» | Lucía, en boca de Gastón | cap-35 | primera vez: «—Decí algo vos, Lu» |
 
 ## Archivado: términos del texto de cap-08 a cap-15 de la primera escritura de la Parte Dos (`.thrash/parte-dos-v1/`)
 
