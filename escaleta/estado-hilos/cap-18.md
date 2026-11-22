@@ -1,6 +1,8 @@
 # Estado de los hilos después de cap-18
 
-Foto del estado del libro **después de cap-18** («Archivo Especial 45»), sobre el texto cerrado en `capitulos/cap-18.md` (**v6**, idéntica a `borradores/parte-3/cap-18-v6.md`: la v4 con las dos correcciones sin juez de `cap-18-v5-cambios.md`, «la llave del departamento» y «el pase de la Base», y la de `cap-18-v6-mecanico.md`, «¿esto es con vos?»; `cap-18-v3-continuidad.md`: BLOQUEANTES 0, AJUSTA 11; `cap-18-v5-continuidad.md`: BLOQUEANTES 0, AJUSTA 0). Rehecha sobre v6: la del cierre de v4 decía la credencial del Centro Naval y la llave del auto. Tercer capítulo de la Parte Tres. Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-3.md` todavía no existe: el epígrafe que fija la ficha («28.6.84. Guardia en puerta. Orden: vista al frente. Sin novedad.») no se cuenta como leído. Cap-18 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-18** («Archivo Especial 45»). **Recierre de la alfa (2026-11-22):** el texto cerrado en `capitulos/cap-18.md` es ahora la **v12** (idéntica a `borradores/parte-3/cap-18-v12.md`): la v6 con tres correcciones sin juez, el sello «S.I.N.» y la firma «A. Zubiría, C.C.» en la última hoja de la «Clausura» (B-1 de `cap-18-v7-continuidad.md`, en v9) y dos colas cortadas por el corrector (v9 y v11; ver A-22 y A-23). `cap-18-v9-continuidad.md`: BLOQUEANTES 0, AJUSTA 0. Esta foto se rehízo solo en lo que esas tres correcciones tocan; las fotos de cap-19 en adelante no se reescriben. `epigrafes/parte-3.md` ya existe: el epígrafe de cap-18 («28.6.84. Guardia en puerta. Orden: vista al frente. Sin novedad.») se cuenta como leído. Cap-18 ya no es el último capítulo cerrado en orden de lectura: esta foto **no** se copia a `escaleta/estado-hilos.md`.
+
+Cierre anterior: sobre el texto cerrado en `capitulos/cap-18.md` (**v6**, idéntica a `borradores/parte-3/cap-18-v6.md`: la v4 con las dos correcciones sin juez de `cap-18-v5-cambios.md`, «la llave del departamento» y «el pase de la Base», y la de `cap-18-v6-mecanico.md`, «¿esto es con vos?»; `cap-18-v3-continuidad.md`: BLOQUEANTES 0, AJUSTA 11; `cap-18-v5-continuidad.md`: BLOQUEANTES 0, AJUSTA 0). Rehecha sobre v6: la del cierre de v4 decía la credencial del Centro Naval y la llave del auto. Tercer capítulo de la Parte Tres. Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
 
@@ -9,7 +11,7 @@ Foto del estado del libro **después de cap-18** («Archivo Especial 45»), sobr
 | H-01 El objeto y sus reglas | Sin uso en página. Por documento: la línea de 1970, «Caja personal: recibo; pañuelo con piedra negra. Se deja»; la caja de plomo «H-9 — 1997», fotografiada sin tocarla; en la celda, Pedro se toca el bolsillo vacío donde llevó la astilla hasta Bariloche (la astilla está con Lucía). Ninguna regla nueva; nada revela que el objeto esté vivo o grabe | 0 (tenue) |
 | H-02 La bitácora | El acta del 18 de julio de 1945: «Se incineraron los papeles del puesto, incluido un (1) cuaderno en idioma alemán; testigo, Mro. J. Freire» (P-108; sostiene PF-03, P-109) | 0 |
 | H-03 El topo | Sin mover | 1 |
-| H-04 La galería y Tomás | La carpeta «Clausura»: el croquis de 1953 sin lugar («boca de tierra», «cámara», «nivel del lago», cotas desde la playa) y «Tres (3) cargas: boca de tierra, túnel, cámara. Con lo que haya adentro»; Pedro lo cree parecido a la ladera del martes 9 y no puede probarlo. Tomás, solo nombrado («Lo habían seguido hasta la puerta de Tomás.») | 0 |
+| H-04 La galería y Tomás | La carpeta «Clausura»: el croquis de 1953 sin lugar («boca de tierra», «cámara», «nivel del lago», cotas desde la playa) y «Tres (3) cargas: boca de tierra, túnel, cámara. Con lo que haya adentro», a mano en la última hoja, «encima del sello violeta «S.I.N.» y de la firma «A. Zubiría, C.C.»» (la orden es de Zubiría); Pedro lo cree parecido a la ladera del martes 9 y no puede probarlo. Tomás, solo nombrado («Lo habían seguido hasta la puerta de Tomás.») | 0 |
 | H-05 La Custodia y la extracción | Fuerte: el legajo de Zubiría (el parte fabricado, «Testigo. Confiable», la revisión de 1970, la hoja «Bautismo», la ficha del 20/4, «Comunicado»), Valeria, la celda, Olaciregui, la cuota, el comunicado; el archivo sale en dos camiones el lunes 22. La extracción no aparece | 0 |
 | H-06 Wade Meridian | Sin mover | 1 |
 | H-07 El Umbral | Sin mover (es la noche de la ronda del solsticio, fuera de este capítulo) | 1 |
@@ -21,7 +23,7 @@ Foto del estado del libro **después de cap-18** («Archivo Especial 45»), sobr
 | H-13 La ley | El acta de la guardia («Causante: Freire, Pedro. CN (R)», «21.08», «Sin elementos»); una noche sin aviso a un fiscal que «solo se sostenía como arresto»; Pedro no pide parte ni abogado; el comunicado («ingresó sin autorización») | 0 |
 | H-14 La mujer de la bahía | Sin mover | 3 |
 | H-15 La guardia | Fuerte: el cigarrillo de Basualdo de vigía («Para una guardia, alcanzan»); la guardia de feriado de la Base; Pedro cruza el patio con el galpón de buzos a la izquierda y mira al frente (RV-10, vis. 1); Javier lo mira «como se mira a uno que llega a relevar» y le da el parte: «—Sin novedad, señor.» | 0 |
-| H-16 Los epígrafes | `epigrafes/parte-3.md` no está escrito | 3 |
+| H-16 Los epígrafes | El de cap-18, nota de servicio de Pedro: «28.6.84. Guardia en puerta. Orden: vista al frente. Sin novedad.» (RV-10); la página lo devuelve en el galpón de buzos a la izquierda y en el «—Sin novedad, señor.» de Javier. El de cap-17 («2.12.97. Orden verbal. Llevé un sobre cerrado al Centro Atómico Bariloche.») queda a la vista del índice de 1997 («sobre CAB: entregado; constancia en poder del destinatario»); Pedro no lo une | 0 |
 
 ## Facciones
 
@@ -53,7 +55,7 @@ Foto del estado del libro **después de cap-18** («Archivo Especial 45»), sobr
 - El parte de Zubiría del 7 de julio: Javier «permaneció 4 h 11 min sin responder a estímulos», de las 01.31 («soltar la carga») a las 05.42, por lo que Zubiría vio; no dice dónde estuvo Zubiría entretanto.
 - El 18 de julio un acta dice que se quemó un cuaderno en alemán, con Javier de testigo.
 - La Armada clasificó a Javier como «Testigo. Confiable»; en septiembre de 1970 revisó su caja personal, vio el recibo y el «pañuelo con piedra negra» y lo dejó («Se deja»).
-- Existe un procedimiento de clausura de 1953, de tres cargas, «Con lo que haya adentro», para una galería bajo una ladera junto a un lago, sin lugar en el papel.
+- Existe un procedimiento de clausura de 1953, de tres cargas, «Con lo que haya adentro», para una galería bajo una ladera junto a un lago, sin lugar en el papel; la última hoja lleva el sello «S.I.N.» y la firma «A. Zubiría, C.C.» (el mismo sello y la misma firma del lacre de H-41 en cap-01, que el lector puede unir; Pedro no lo une).
 - Existe una lista «Bautismo», con fechas todas de mayo durante muchos años y apellidos de oficiales respetados; en 1996 Pedro fue candidato y lo descartaron por «exceso de escrúpulo» (para Pedro, por la pregunta «¿Quién es el viejo, señor?»).
 - La Custodia supo desde el 20/4 que Pedro preguntó en el café del puerto por Informaciones.
 - En 1997 «sobre CAB: entregado; constancia en poder del destinatario»; una caja de plomo «H-9 — 1997» está en el archivo de la Armada y sale el lunes 22.
@@ -91,7 +93,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-17 s
 | grabación | las fotos del teléfono, hoja por hoja; el acta; los índices; el comunicado y el portal | fuerte |
 | memoria | 1996 en la ruta, de noche; la caleta, contada por Lucía; la lata que su padre bajaba una vez por año | medio |
 | silencio | recuperado por la institución, como pedía la foto anterior: «no disponible», «Sin elementos», Olaciregui que no pregunta con qué llave; Pedro no pregunta quién pagó ni contesta al Tito; Basualdo se va sin una palabra | fuerte |
-| guardia | el cigarrillo de vigía; la guardia de feriado; el galpón de buzos a la izquierda; «Sin novedad, señor»; el que «llega a relevar» | fuerte (se carga hacia RV-10) |
+| guardia | el epígrafe de 1984 («Guardia en puerta. Orden: vista al frente.»); el cigarrillo de vigía; la guardia de feriado; el galpón de buzos a la izquierda; «Sin novedad, señor»; el que «llega a relevar» | fuerte (se carga hacia RV-10) |
 | relojes | «21.08»; 01.31 a 05.42; el cigarrillo como reloj; «la noche más larga del año» sin poder saber cuánto falta | medio |
 | manos | la firma torcida bajo la letra de otro, «con la misma mano»; las palmas contra la pared; la mano con las dos de Olaciregui; Pedro firma al lado en el legajo de Los Tilos | fuerte |
 
@@ -217,6 +219,12 @@ Nuevas del cierre:
 - **A-19. Malena**: «Pedro la había dejado sonar muchas veces desde abril.» (no atendía sus llamadas; en cap-16 la llamó él). Cap-20 parte de que esta es la primera llamada de ella que atiende.
 - **A-20. Ledger**: las horas de P-111 se corrigieron a 01.31 y 05.42 (N-5 de `cap-18-v3-continuidad.md`); P-189 nueva (PISTA de RV-10: el galpón de buzos a la izquierda y «Sin novedad, señor.»); P-061, P-081, P-095, P-121, P-159, P-160 y P-173 (desarme de PF-14) quedaron PAGADAS.
 - **A-21. Textura de la ficha que no entró**: el certificado de Neptuno del U-977 en el museo. La Base «en venta» entra solo en boca de Basualdo («Ahora dicen que la Base no se vende, y por las dudas se mudan.»).
+
+Del recierre de la alfa (2026-11-22, texto v12):
+
+- **A-22. La «Clausura» tiene autor.** La última hoja dice, a mano, «Tres (3) cargas: boca de tierra, túnel, cámara. Con lo que haya adentro», «al pie de un cuadro de tres renglones, encima del sello violeta «S.I.N.» y de la firma «A. Zubiría, C.C.»». Siembra lo que cap-23 ya cobra («—S.I.N. —dijo Lucía, y agrandó el croquis con dos dedos sobre la cámara—. C.C. A. Zubiría. El primer día, en el pabellón, lo fotografié en un lacre.»): el pago ya no queda sin siembra. Cap-28, cap-29, cap-31 y cap-34 hablan de la orden sin nombrar al firmante; no se contradicen. Ledger: notas de recierre en P-012 y P-026, ancla nueva en P-026; glosario («S.I.N.», «Clausura») y cronología (1953) al día; fila de `quien-sabe-que.md` de la «Clausura» con el sello y la firma.
+- **A-23. Dos colas cortadas.** «La había escrito muchas veces.» (sin «sin pensar en lo que le daba al otro», v9) y «Lo habían descartado por esa pregunta.» (sin «la única que había hecho», v11). Las fichas o capítulos que citen esas oraciones las citan así; «Pedro le había preguntado una sola cosa» sigue en página. Nota de P-017 del ledger corregida.
+- **Las fotos de cap-19 en adelante no se reescriben**; ninguna daba por hecho que la «Clausura» no tuviera firma.
 
 ## Para el próximo capítulo
 

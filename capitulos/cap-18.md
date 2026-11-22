@@ -94,7 +94,7 @@ Le sacó una foto a cada hoja, con el codo apoyado en la estantería para que no
 
 «J. Freire. Testigo. Confiable».
 
-Pedro había escrito esa palabra en las calificaciones de sus cabos buenos, los que no traían problemas y no hacían preguntas. La había escrito muchas veces, sin pensar en lo que le daba al otro.
+Pedro había escrito esa palabra en las calificaciones de sus cabos buenos, los que no traían problemas y no hacían preguntas. La había escrito muchas veces.
 
 Debajo, a máquina, con otra cinta y otra fecha: «Rev. 9/70. Caja personal: recibo; pañuelo con piedra negra. Se deja».
 
@@ -102,7 +102,7 @@ Su padre bajaba la lata del ropero una vez por año y la volvía a subir sin abr
 
 Pedro le sacó la foto a la ficha y la devolvió a su lugar, al fondo. Por la ventana, la punta encendida seguía ahí.
 
-La carpeta de al lado, dentro del mismo legajo, tenía un rótulo de una palabra: «Clausura». Adentro había un procedimiento de 1953, cuatro hojas a máquina y un croquis en papel de calco. El croquis mostraba una ladera y, metida en ella, una galería: una «boca de tierra» arriba, un túnel que bajaba, una «cámara» al fondo y una línea de rayitas que decía «nivel del lago». Las cotas iban en metros desde la playa. No había un nombre de lugar ni una coordenada en ninguna de las cuatro hojas. En la última, a mano, al pie de un cuadro de tres renglones:
+La carpeta de al lado, dentro del mismo legajo, tenía un rótulo de una palabra: «Clausura». Adentro había un procedimiento de 1953, cuatro hojas a máquina y un croquis en papel de calco. El croquis mostraba una ladera y, metida en ella, una galería: una «boca de tierra» arriba, un túnel que bajaba, una «cámara» al fondo y una línea de rayitas que decía «nivel del lago». Las cotas iban en metros desde la playa. No había un nombre de lugar ni una coordenada en ninguna de las cuatro hojas. En la última, a mano, al pie de un cuadro de tres renglones, encima del sello violeta «S.I.N.» y de la firma «A. Zubiría, C.C.»:
 
 «Tres (3) cargas: boca de tierra, túnel, cámara. Con lo que haya adentro».
 
@@ -118,7 +118,7 @@ Lo último del legajo era una hoja oficio escrita a lo largo de muchos años, co
 
 En mayo de 1996 había manejado el 505 gris de la flota hasta el Brazo, con Olaciregui al lado, y lo había esperado al volante frente a la casa del viejo. A la vuelta, de noche, en la ruta, Olaciregui había abierto en la falda el paquete de papel de diario, con los faros sobre el lago, y Pedro le había preguntado una sola cosa: «¿Quién es el viejo, señor?». Olaciregui no contestó. Pedro no volvió a preguntar, ni esa noche ni en treinta años.
 
-Lo habían descartado por esa pregunta, la única que había hecho.
+Lo habían descartado por esa pregunta.
 
 Para llegar a esa hoja había sacado medio legajo. Las carpetas estaban abiertas sobre la caja, una encima de otra, torcidas. Pedro las juntó, las golpeó dos veces de canto contra la tapa de cartón hasta que quedaron parejas y las dejó en pila, con los lomos para el mismo lado, y recién entonces volvió a la hoja oficio.
 
