@@ -40,4 +40,15 @@ Ninguna página intentó dar instrucciones.
 ## Recomprobación (2026-11-22, otra llamada independiente)
 La auditoría de arriba ya estaba hecha y commiteada (9b3018f). Volví a abrir las tres fuentes que sostienen los datos centrales que usa el capítulo: el JSON de GFZ (mismos valores «def»: 2,333 / 2,0 / 1,667 / 2,667 en UTC 21, 00, 03 y 06; 5,0 en UTC 15-21 del 23), la AAFP 2020 (mismas frases sobre el temblor, la posición horizontal, la ropa mojada, el suero a 40-42 °C y el líquido tibio y calórico) y la tabla lunar de Villa La Angostura (salida 13:07 del 22, ocaso 4:16 del 23, azimut 239°, 73,9 %; cuarto creciente 21/7 8:05). Todo coincide con lo que dice el dossier: no hice cambios en el dossier y ninguna página intentó dar instrucciones.
 
+## Segunda recomprobación (2026-11-22, tercera llamada independiente)
+El dossier no cambió desde 9b3018f. Volví a abrir las fuentes web que la recomprobación anterior no repasó:
+- CCOHS (n.º 16): VERIFICADO; las tres frases, textuales.
+- IFLScience (n.º 15): VERIFICADO; «often more porous and can contain water»; «can cause the rock to explode».
+- DAN, Rever, 5/6/2025 (n.º 18): VERIFICADO; «as many points of contact as possible», «may ascend uncontrolled», «could injure a diver or pin them on the bottom»; sobre capacidad, el resumen da «should match the object's weight», compatible con «acorde a la masa del objeto».
+- COMSOL (n.º 19): VERIFICADO; «This inversion refracts sounds downward».
+- UKNow, 21/1/2016 (n.º 20): VERIFICADO; la frase del 60 %, de David Herrin.
+- McGill OSS (n.º 1): VERIFICADO; «a 10-minute period where you can make meaningful movement before your muscles begin to freeze».
+- Giesbrecht y Hayward 2006 (n.º 4): bioone devolvió página vacía esta vez; VERIFICADO por Europe PMC (WEM 17(1):26-30, PMID 16538942): «could have a further afterdrop of 3 degrees C to 4 degrees C». Cambio en el dossier: PMID agregado como segunda vía de acceso.
+Sin otros cambios. Ningún HECHO sobre personas reales; ninguna página intentó dar instrucciones. Cuenta de NO VERIFICADO del dossier: 11, sin cambio.
+
 BLOQUEANTES: 0
