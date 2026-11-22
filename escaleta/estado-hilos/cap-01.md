@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-01
 
-Foto del estado del libro **después de cap-01** («El lote»), sobre el texto cerrado en `capitulos/cap-01.md` (v10, ficha de la tercera reescritura del 2026-11-05; rehecha después de la corrección por la deriva: «el lote Huemul» sin «el resto», la pinza, el tercer punto de la inclusión y la nota de Raúl sin signo de apertura). Solo lo que está en página; lo que todavía no se reveló no entra.
+Foto del estado del libro **después de cap-01** («El lote»), sobre el texto cerrado en `capitulos/cap-01.md` (v16, cierre de la alfa del 2026-11-22, cerrado con pendientes: CORREGIR 2 de `borradores/parte-1/cap-01-v16-mecanico.md`). Ficha de la tercera reescritura del 2026-11-05; la v16 solo recorta y aprieta frases de v10 (ver A-14): los hechos, las cifras, las horas y las anclas no cambian. Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
 
@@ -62,8 +62,8 @@ Foto del estado del libro **después de cap-01** («El lote»), sobre el texto c
 
 Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 siguen en la foto de cap-00.
 
-- **Lucía** (cap-01): «Trescientas cuatro.» / «Vos firmaste un plazo, Osvaldo.» / «Setenta y tres años en un depósito —dijo Lucía—, y la Armada se acuerda hoy.» / «Firmaste rápido para no saber.» / «Kelvin.» Coincide con la de origen (frases cortas, unidades, corrige en voz baja). No usa `a ver`. La ironía sobre instituciones va una vez (la Armada), dicha por ella, como pide `plan-general.md` §11.2.
-- **Kreimer** (cap-01): «Bolas de fraile —dijo—. Y medialunas, para la gente seria.» / «Cerrás esto limpio y el concurso es tuyo.» / «No me mires así. Yo tampoco sabía.» / «Firmé para que no la firme otro.» / «¿Ves? Ya avanzaste una.» Coincide: «nosotros» por el Centro dos veces («Nosotros le prometimos a la gerencia», «Nosotros también tenemos proyecto»); sin `querida`, sin apócrifos.
+- **Lucía** (cap-01): «Trescientas cuatro.» / «Eso pienso hacer.» / «Vos firmaste un plazo, Osvaldo.» / «Setenta y tres años en un depósito —dijo Lucía—, y la Armada se acuerda hoy.» / «Firmaste rápido para no saber.» / «Kelvin.» Coincide con la de origen (frases cortas, unidades, corrige en voz baja). No usa `a ver`. La ironía sobre instituciones va una vez (la Armada), dicha por ella, como pide `plan-general.md` §11.2.
+- **Kreimer** (cap-01): «Bolas de fraile —dijo—. Y medialunas, para la gente seria.» / «Cerrás esto limpio y el concurso es tuyo.» / «No me mires así. Yo tampoco sabía.» / «Firmé para que no la firme otro.» / «Te quedan trescientas tres. ¿Ves? Ya avanzaste una.» Coincide: «nosotros» por el Centro dos veces («Nosotros le prometimos a la gerencia», «Nosotros también tenemos proyecto»); sin `querida`, sin apócrifos.
 - **El técnico de Protección Radiológica** (sin nombre): «Yo no abro bultos ajenos, doctora. Los muevo.» / «La orden es de ahora.»
 - **El estudiante del Balseiro** (sin nombre): «¿A cuántos grados está la platina?» / «Tengo que entregar el viernes.»
 - **El gendarme de la ronda** (sin nombre): «¿Adónde va, doctora?» / «Lo tengo que anotar.»
@@ -135,7 +135,7 @@ Capítulos desde el último respiro: 0 (las bolas de fraile; el asiento 88 leíd
 
 ## AJUSTA (para las fichas futuras)
 
-Rehecha sobre v10 (corrección por la deriva de `cap-01-v1-continuidad.md` y B-1 de `cap-01-v7-continuidad.md`; decisiones A-1 a A-6 y NOTA de §1 en `decisiones.md`, 2026-11-05). Lo que el arquitecto ya resolvió queda anotado como resuelto.
+Rehecha sobre v10 y revisada sobre v16 (corrección por la deriva de `cap-01-v1-continuidad.md` y B-1 de `cap-01-v7-continuidad.md`; decisiones A-1 a A-6 y NOTA de §1 en `decisiones.md`, 2026-11-05). Lo que el arquitecto ya resolvió queda anotado como resuelto.
 
 - **A-1. La línea de Raúl va sin signo de apertura** (D-1; corregida en v9): «11/97. Ir: 0,62? no cierra. R. E.». Ledger (P-138, ancla), glosario y cronología ya la tienen así. Las fichas que la citen (cap-03, cap-22, cap-37) la copian letra por letra. La hoja de estilo (última tabla) la rehace el corrector (modo hoja), con las demás filas de cap-01 (decisión A-1).
 - **A-2. El sobre y el rótulo:** «1997-3 / B2 / 14» (pastilla catorce de la segunda bandeja, cada pastilla en resina con su número en el canto). «S-114» está a máquina en el sobre, así que el número viene de 1997; el rótulo «H-9», «con una caligrafía de oficina». `historia-secreta.md` (las astillas) dice todavía que Lucía «numera» S-114 en 2026: que el número venga de 1997 (A-1 de `cap-01-v9-continuidad.md`, para el arquitecto). La ficha de cap-03 y la cronología del lunes 20/4 (`la sexta de la fila`) vienen del texto archivado.
@@ -144,16 +144,17 @@ Rehecha sobre v10 (corrección por la deriva de `cap-01-v1-continuidad.md` y B-1
 - **A-5. La cuenta de las cajas (resuelto, A-4 de la decisión):** las trescientas cuatro incluyen a H-41 y a las tres de 1997 («Detrás estaba el lote Huemul»); «Te quedan trescientas tres.» El acta de cap-10 encabeza con «trescientas tres cajas» como eco. «Yo tengo que entregar trescientas cuatro cajas.», al estudiante, sigue en página (NOTA, sin efecto).
 - **A-6. El gendarme anota a Lucía** con el apellido entero el miércoles 15, pasadas las once, con llave propia del pabellón viejo. Es el mismo gendarme de la ronda de cap-07 y no es canal hacia Olaciregui (resuelto, A-5 de la decisión). La llave propia queda disponible para cap-35 y cap-37.
 - **A-7. Frases de Kreimer para el pago del topo** (P-015, caps. 25-26; A-6 de la decisión): «No me mires así. Yo tampoco sabía.» (mentira según `facciones.md` §6), «Firmé para que no la firme otro.», «Así por lo menos sabemos dónde está.». Las tres son anclas de P-015.
-- **A-8. P-014 no se dice desde la puerta** sino en mitad de la escena 1, antes del retiro; Lucía la reconoce como suya («Le gustó oírselo devuelto.»).
+- **A-8. P-014 no se dice desde la puerta** sino en mitad de la escena 1, antes del retiro; Lucía la reconoce como suya: era lo que les decía a los alumnos de primer año cada marzo, y «dijo que sí, que lo decía». Desde v16 la página no dice que le gustó oírla (A-14).
 - **A-9. Sin risa en el asiento 88:** Lucía lo lee en voz alta y le saca una foto «para mandársela a alguien, y no supo a quién». Un solo asiento en página, el 88 (glosario corregido).
 - **A-10. Kreimer: setenta y un años**, director de las dos tesis de Lucía, oficina y firma de asesor del directorio. Lucía: nueve años presentándose a concursos en el Centro; el temblor de su padre lo guarda «desde los dieciséis años» (1997).
 - **A-11. La letra de Raúl** tiene rasgos en página: «chica, apretada, inclinada hacia la izquierda, con el siete cruzado por una raya en la mitad». Glosario al día; `personajes.md` (Raúl) dice solo «Letra apretada» (para el arquitecto). Cap-10, los cuadernos, cap-22 y cap-37 los respetan.
 - **A-12. La Armada aparece por su nombre** en la orden de retiro. Las fichas de Pedro no pueden contar con que Lucía sepa más que eso: «material de la Armada».
 - **A-13. S-114 se toma con la pinza** antes de la precámara (R13, `sistema.md` §1): nadie la toca con la piel en cap-01, y la platina está a la temperatura de la sala («Está en 294»).
+- **A-14. Revisión de la alfa (v16, 2026-11-22).** Solo forma; ningún hecho, cifra, hora ni ancla cambia. Fuera de página: *Le gustó oírselo devuelto.* (P-014 queda sin la reacción de Lucía; el ledger lo anota), *Lucía casi sonrió.* ante el litio, *No tocó la cifra.* (ahora «La cifra quedó igual.») y el eco *—Trescientas tres.* de Lucía: Kreimer dice de corrido «Te quedan trescientas tres. ¿Ves? Ya avanzaste una.», sin réplica de ella. Lucía contesta «Eso pienso hacer.» a «Medí todo lo que quieras.»; Kreimer, «Si ninguna piedra te sale rara.». El estudiante «Se quedó parado junto a la mesa hasta que ella levantó la cabeza.» y se va «sin saludar». Las fotos de capítulos posteriores no citan ninguna de las frases que salieron. Quedan para la próxima corrección dos CORREGIR del corrector (`informes/pendientes.md`): «se quedó» dos veces (l. 191 y l. 235) y «como si el dedo alcanzara» como segunda comparación; si se corta esta última, la imagen sale también de `resumenes/cap-01.md`.
 
 ## Para el próximo capítulo
 
 - Cap-02 (Pedro, Mar del Plata, sábado 18 y domingo 19/4): nadie del lado de Pedro sabe nada de cap-01. La nota de Malena del domingo 19 nombra el lote y el remito de Zubiría; el lector ya vio el lacre: es confirmación, no información nueva.
 - Lucía queda sentada en el piso del pabellón, de noche, con la carpeta en las rodillas. Su reacción abre cap-03 (lunes 20/4), no cap-02.
 - No repetir las imágenes de `resumenes/cap-00.md` ni de `resumenes/cap-01.md`.
-- Anclas de cap-01 en el ledger, cotejadas con v10 (`libro.py siembras`: 0 perdidas): P-001, P-004, P-012 (además de la de cap-00), P-014, P-015 (cuatro frases de Kreimer), P-075, P-085, P-086, P-096, P-112, P-119, P-135, P-138 (sin signo de apertura), P-139, P-145, P-156 (las dos piezas de 1953 y del sobre; su siembra es cap-07).
+- Anclas de cap-01 en el ledger, cotejadas con v16 (0 perdidas): P-001, P-004, P-012 (además de la de cap-00), P-014, P-015 (cuatro frases de Kreimer), P-075, P-085, P-086, P-096, P-112, P-119, P-135, P-138 (sin signo de apertura), P-139, P-145, P-156 (las dos piezas de 1953 y del sobre; su siembra es cap-07).

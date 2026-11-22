@@ -40,11 +40,11 @@ Lucía no contestó enseguida. Hacía nueve años que se presentaba a cosas en e
 
 —Medí todo lo que quieras.
 
-—Pienso medir todo.
+—Eso pienso hacer.
 
 —Ya sé. Lo que no se mide dos veces no existe, ¿no es lo que decís vos?
 
-Era lo que ella les decía a los alumnos de primer año cada marzo, cuando alguien le traía una sola corrida y una conclusión. Le gustó oírselo devuelto. Se sacó un guante, agarró una bola de fraile y dijo que sí, que lo decía.
+Era lo que ella les decía a los alumnos de primer año cada marzo, cuando alguien le traía una sola corrida y una conclusión. Se sacó un guante, agarró una bola de fraile y dijo que sí, que lo decía.
 
 —¿Cómo lo vas a hacer? —preguntó Kreimer.
 
@@ -58,7 +58,7 @@ Era lo que ella les decía a los alumnos de primer año cada marzo, cuando algui
 
 —Vos firmaste un plazo, Osvaldo. —Se limpió el azúcar de los dedos contra el pantalón—. Una bandeja por noche me da justo.
 
-—Te da justo si ninguna piedra te sale rara.
+—Si ninguna piedra te sale rara.
 
 —Son piedras de Mendoza que alguien trajo a Bariloche para mostrarle algo a Perón.
 
@@ -124,17 +124,13 @@ La birome del técnico no largó tinta en el primer trazo. Lucía lo repasó, m�
 
 H-41 se fue con el lacre entero.
 
-Lucía se quedó con la copia rosa en la mano. Kreimer juntó el papel de la panadería, que tenía manchas de grasa, y lo dobló en dos.
+Lucía tenía la copia rosa en la mano. Kreimer juntó el papel de la panadería, que tenía manchas de grasa, y lo dobló en dos.
 
 —No me mires así. Yo tampoco sabía.
 
 —Firmaste rápido para no saber.
 
-—Firmé para que no la firme otro. —Le puso la mano en el hombro un segundo—. Es una caja, Lucía. Te quedan trescientas tres.
-
-—Trescientas tres.
-
-—¿Ves? Ya avanzaste una.
+—Firmé para que no la firme otro. —Le puso la mano en el hombro un segundo—. Es una caja, Lucía. Te quedan trescientas tres. ¿Ves? Ya avanzaste una.
 
 Kreimer fue hacia la puerta. Ya afuera se dio vuelta, con una mano en el marco, y con la otra señaló tres cajas de cartón contra la pared, más nuevas que el resto. Tenían un estarcido negro, «DISPOSICIÓN FINAL», y debajo una fecha de 1997.
 
@@ -156,11 +152,11 @@ De día, el TOF-SIMS era de los grupos con proyecto. De noche era de quien se an
 
 Empezó por las bandejas de la caja 1997-3 porque eran las más rápidas. Alguien había montado esas piedras en resina y las había pulido, y después nadie las había medido, o nadie lo había anotado. Cada pastilla tenía un número escrito con marcador en el canto. Eligió para empezar la catorce de la segunda bandeja, S-114, porque era la única que tenía algo que mirar: una roca clara de once milímetros por siete, con una inclusión gris oscura cerca del borde, de unos ochenta micrones.
 
-La tomó con la pinza, la metió en la precámara, esperó el vacío y la pasó a la cámara. Sobre la mesa de la sala, la vibración sorda de las bombas de apoyo le llegaba a los codos. En la otra punta, el estudiante del Balseiro llevaba horas con sus obleas de silicio y no había dicho una palabra.
+La tomó con la pinza, la metió en la precámara, dejó bajar el vacío y la pasó a la cámara. Sobre la mesa de la sala, la vibración sorda de las bombas de apoyo le llegaba a los codos. En la otra punta, el estudiante del Balseiro llevaba horas con sus obleas de silicio y no había dicho una palabra.
 
 Hizo primero un espectro de la superficie de la inclusión, para saber qué tenía delante. Había litio. Mucho, para una roca, y con la proporción equivocada: el litio siete y el litio seis daban 49 y no 12, que era lo que daba cualquier litio de la naturaleza.
 
-Lucía casi sonrió. Conocía ese número. Había reactivos de litio que salían de fábrica empobrecidos en litio seis y la etiqueta no lo decía; alguien, en 1997 o después, había limpiado esa pastilla con uno. Un reactivo mentiroso era el mejor problema que podía tener un catálogo: se nombraba, se anotaba y se seguía. Para estar segura corrió el haz al costado, sobre la resina, donde no había piedra. Ahí también había litio, y también daba 49. Lo que fuera había entrado con el pulido, por encima de todo. Escribió en el cuaderno: «Li superficial, 7/6 ≈ 49. Reactivo empobrecido, etiqueta no lo dice. Contaminación. Limpiar».
+Lucía conocía ese número. Había reactivos de litio que salían de fábrica empobrecidos en litio seis y la etiqueta no lo decía; alguien, en 1997 o después, había limpiado esa pastilla con uno. Un reactivo mentiroso era el mejor problema que podía tener un catálogo: se nombraba, se anotaba y se seguía. Para estar segura corrió el haz al costado, sobre la resina, donde no había piedra. Ahí también había litio, y también daba 49. Lo que fuera había entrado con el pulido, por encima de todo. Escribió en el cuaderno: «Li superficial, 7/6 ≈ 49. Reactivo empobrecido, etiqueta no lo dice. Contaminación. Limpiar».
 
 —¿A cuántos grados está la platina? —preguntó el estudiante desde su punta.
 
@@ -184,7 +180,7 @@ A un alumno se lo habría dicho en dos frases. El iridio de cualquier roca de la
 
 Dividió el espesor de las capas de 191 por el de las de 193. Le dio 0,731. El iridio natural, mezclado, daba 0,593. Escribió las dos cifras una al lado de la otra: «0,731 / nat. 0,593».
 
-Podía poner en la ficha «material terrestre, sin interés» y pasar a la pastilla siguiente. La regla era una bandeja por noche, y esa noche llevaba una pastilla. Cerró la sesión. El registro guardó la corrida con su usuario, letchart, y con la hora. No tocó la cifra.
+Podía poner en la ficha «material terrestre, sin interés» y pasar a la pastilla siguiente. La regla era una bandeja por noche, y esa noche llevaba una pastilla. Cerró la sesión. El registro guardó la corrida con su usuario, letchart, y con la hora. La cifra quedó igual.
 
 Durmió cuatro horas. El miércoles llegó a la sala antes que el estudiante, con una idea simple: si la máquina mentía, tenía que mentir también con algo cuya respuesta Lucía supiera de memoria. En el cajón de los patrones del grupo había un trozo de alambre de iridio, comprado por catálogo años atrás para calibrar otra cosa. Lo montó en el mismo portamuestras, al lado de S-114, y le hizo el mismo perfil. Las dos masas bajaron juntas, paralelas, sin una sola capa. La relación entre ellas dio 0,592.
 
@@ -192,7 +188,7 @@ Una milésima del valor de tabla. La máquina sabía medir iridio.
 
 Entonces cambió lo que podía cambiar sin tocar la piedra. Abrió un cráter nuevo del otro lado de la inclusión y anotó en el registro «cambio de emisor, cañón de Bi». Rehízo la calibración desde cero. La segunda corrida dio 0,729. Dos milésimas: lo que se movía cualquier medición entre un cráter y otro.
 
-El estudiante había llegado en algún momento. Esperó a que ella levantara la cabeza.
+El estudiante había llegado en algún momento. Se quedó parado junto a la mesa hasta que ella levantó la cabeza.
 
 —¿La vas a usar toda la noche?
 
@@ -202,7 +198,7 @@ El estudiante había llegado en algún momento. Esperó a que ella levantara la 
 
 —Yo tengo que entregar trescientas cuatro cajas.
 
-Él miró la planilla de reservas pegada en la puerta, donde el usuario de ella ocupaba dos noches seguidas, y no discutió. Juntó sus obleas en una caja de plástico y se fue. No saludó.
+Él miró la planilla de reservas pegada en la puerta, donde el usuario de ella ocupaba dos noches seguidas, y no discutió. Juntó sus obleas en una caja de plástico y se fue sin saludar.
 
 Una bandeja por noche. Llevaba dos noches y una pastilla, y la pastilla no se iba.
 
