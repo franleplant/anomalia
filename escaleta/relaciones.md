@@ -519,7 +519,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 
 ## R-19. El oficial del parte (con Pedro y Lucía)
 
-Nueva en esta versión (`decisiones/parte-5.md`, pedido 16; P-501). **Empieza** en cap-34: un oficial joven de Prefectura escribe con lápiz el parte de Pedro y le pregunta cómo se escribe "Yáñez". **Termina** en cap-38: Pedro le dice a la jueza que la puerta la abrió él, y el oficial asiente y entrega el arma. Es la institución hecha persona, como Valeria del otro lado: el que mira y anota cuando le dan un parte verdadero.
+Nueva en esta versión (`decisiones/parte-5.md`, pedido 16; P-501). **Empieza** en cap-34: un oficial joven de Prefectura escribe con lápiz el parte de Pedro y le pregunta cómo se escribe "Yáñez". **Termina** en cap-38: Pedro le dice a la jueza que la puerta la abrió él, y el oficial, sin asentir, entrega el arma y la credencial y va solo a la camioneta (deriva de cap-38 v3, A-1). Es la institución hecha persona, como Valeria del otro lado: el que mira y anota cuando le dan un parte verdadero.
 
 **Beats.**
 | cap | beat | estado |
@@ -527,7 +527,7 @@ Nueva en esta versión (`decisiones/parte-5.md`, pedido 16; P-501). **Empieza** 
 | 34 | Pedro, en la camilla, le da el parte de toda la noche, con horas y nombres; él lo escribe despacio. | el que anota |
 | 35 | (POV Lucía.) En el galpón le hace a Lucía un gesto corto con la cabeza; vino con el elemento al pabellón del Centro y está en la puerta. | — |
 | 37 | (POV Lucía.) Lucía no le pide nada; él saca la llave y abre. | el que abrió |
-| 38 | (POV Pedro.) "¿Quién abrió la puerta?" "La abrió él. Nadie se lo pidió." El oficial asiente y entrega el arma. | cerrada |
+| 38 | (POV Pedro.) "¿Quién abrió la puerta?" "La abrió él. Nadie se lo pidió." El oficial entrega el arma y la credencial, sin asentir; «El muchacho fue solo.» | cerrada |
 
 ---
 

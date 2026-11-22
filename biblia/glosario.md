@@ -525,6 +525,21 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | *huszonhat*, *dwadzieścia trzy*, *piętnaście* | en cursiva | edades en la lengua de cada nombre (26, en húngaro; 23 y 15, en polaco) | cap-37 | en cursiva, minúscula |
 | la galería de madera | «una galería de madera, alta, con las tablas grises de sal» | la del último fragmento de la ausencia de Lucía, con la mujer de espaldas, la bahía con niebla y «una isla de piedra» | cap-37 | sin nombre de lugar (RV-11; nada de su nombre hasta cap-99); ver «una galería de madera» (cap-11) |
 | el chico rubio | «su propio pelo, muy rubio» | el chico desde cuya altura se ve la galería; llama a la mujer por un nombre con chasquidos | cap-37 | sin nombre; nada dice quién es |
+| la Lista (el cuaderno de Nadia) | el cuaderno; «un cuaderno de hojas rayadas» | los nombres que dictan los de la cadena al despertar, en tres columnas trazadas con birome: la hora, el nombre, quién lo dijo; cruz al costado de los dichos por dos o más | cap-38 | en la narración de cap-38 no se dice «la Lista» (es nombre de las fichas y del correo: «las actas de la Lista»); Nadia: «Doscientos once […] Sin repetir.»; Lucía: «Doscientas once»; Rachela, con la columna del pueblo vacía |
+| el prefecto de más grado | el prefecto de más grado | el que llega con la jueza y le pide al oficial «El arma, oficial. Y la credencial.» | cap-38 | sin nombre |
+| el muchacho (el oficial de anteojos) | «el de anteojos»; «el oficial»; «el muchacho» | el oficial del parte, en la página de Pedro | cap-38 | ver «el oficial (de Prefectura)», cap-34, y «los tres prefectos», cap-37; la palabra *sumario* no está en página |
+| estupor | «estupor» | lo que escribe el médico de guardia del primer día | cap-38 | entre comillas; Nadia: «Estupor no es» |
+| el médico joven; la médica de planta; el médico de guardia | el médico joven; la médica de planta; el médico de guardia (del primer día) | los médicos de Lucía en el hospital de Bariloche | cap-38 | sin nombres; la sala, en el tercer piso |
+| la oficial de la fiscalía | la oficial de la fiscalía | la que trae el sobre para el director pidiendo informe médico | cap-38 | sin nombre |
+| la historiadora (del museo de Gross-Rosen) | «una historiadora del museo de Gross-Rosen, en Polonia» | la que contesta el correo de Malena sobre las actas de la Lista | cap-38 | sin nombre; su texto, en cita en bloque, es INVENCIÓN NUESTRA; texto que se repite idéntico: «Los pueblos, las edades y los períodos de los transportes son compatibles con lo documentado para los subcampos de mujeres. De ese subcampo no se conserva ninguna lista nominal. Lo más probable es que se perdiera en la evacuación de febrero de 1945.» |
+| Gross-Rosen | Gross-Rosen | el museo (el campo y sus subcampos), en Polonia | cap-38 | con guion y mayúsculas; en página, «el museo de Gross-Rosen», museo en minúscula |
+| Comallo; Los Menucos | Comallo; Los Menucos | pueblos de la Línea Sur, en la 23, entre Bariloche y Jacobacci y después de Jacobacci | cap-38 | en Los Menucos, la estación de servicio con señal y el playero |
+| el auto de Gastón | el auto (que les prestó Gastón) | el que maneja Lucía de Bariloche a Mar del Plata, con el magnetómetro de mano y los papeles del alta en la guantera | cap-38 | Gastón: «Por si acaso […] No lo prendas. O prendelo, total.» |
+| el magnetómetro de mano | el magnetómetro (de mano) | el de Gastón, en la guantera del auto | cap-38 | distinto de la estación magnética (cap-03); no se prende en página |
+| el cartel de área protegida | «un cartel de área protegida, con la pintura comida por la sal» | arriba de la barranca de la caleta, donde termina la huella | cap-38 | la caleta sigue sin nombre en página |
+| la residente de los noventa y cuatro | la residente; «La residente de los noventa y cuatro» | la de la mesa de al lado en el deck de Los Tilos, que reparte alfajores de una caja de cartón y pregunta «¿Usted es la novia del capitán?» | cap-38 | sin nombre; Pedro: «Es la que maneja» |
+| pa | «pa» | Malena a Pedro, una vez: «—Tomá, pa.» | cap-38 | minúscula, sin comillas en el diálogo |
+| el feriado del 12 de octubre | «Era lunes, feriado» | el lunes 12 de octubre de 2026 | cap-38 | la página no nombra el feriado |
 
 ## Archivado: términos del texto de cap-08 a cap-15 de la primera escritura de la Parte Dos (`.thrash/parte-dos-v1/`)
 
