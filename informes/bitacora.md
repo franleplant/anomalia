@@ -331,3 +331,7 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-11-22 17:22 · cap-99: pasos de cierre hechos (Borrador)
 - 2026-11-22 17:48 · 3 promesas con texto escrito y sin ancla en el ledger
 - 2026-11-22 18:31 · fin borrador parte-5 · 473 agentes
+- 2026-11-22 18:32 · inicio alfa · estimación ~96 agentes
+- 2026-11-22 18:45 · cap-00: cerrado con v12 (5018 palabras)
+- 2026-11-22 18:49 · cap-00: cerrado-con-pendientes después de dos vueltas de corrección (2 en informes/pendientes.md)
+- 2026-11-22 18:49 · cap-00: los pendientes no se resolvieron con una corrección; pasan al plan

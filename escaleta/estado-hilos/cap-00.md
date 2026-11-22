@@ -1,12 +1,12 @@
 # Estado de los hilos después de cap-00
 
-Foto del estado del libro **después del prólogo** (cap-00, «Testigos»), sobre el texto cerrado en `capitulos/cap-00.md` (v6, ficha rediseñada del 2026-11-04). Solo lo que está en página; lo que todavía no se reveló no entra.
+Foto del estado del libro **después del prólogo** (cap-00, «Testigos»), sobre el texto cerrado en `capitulos/cap-00.md` (v12 de la alfa, 2026-11-22; antes v6, ficha rediseñada del 2026-11-04). Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | Visto dos veces, sin nombre ni explicación. 1945: Javier toca por la rajadura algo «tibio», «liso, sin brillo», sin borde, quiere que no caiga y el cajón se para en la rompiente; el agua alrededor de su muñeca se alisa (R1, R5). 1951: la bola de acero quieta en el aire mientras el doctor tiene la mano adentro, los contadores en cero; cae cuando él levanta la mano (R5, R6). El costo (R2) solo por omisión: Javier despierta con la bajamar y otra luz en el cielo; Tomás, con el cielo claro. Nadie dice que se pierde tiempo | 0 |
+| H-01 El objeto y sus reglas | Visto dos veces, sin nombre ni explicación. 1945: Javier empuja «con la mano abierta contra el costado roto», los dedos se le van por la rajadura y dan con algo tibio, «liso, sin brillo», sin borde; «Apretó la palma contra aquello y no lo dejó seguir cayendo», y el cajón se para en la rompiente; el agua alrededor de su muñeca se alisa (R1, R5). 1951: la bola de acero quieta en el aire mientras el doctor tiene la mano adentro, los contadores en cero; cuando suena la sirena el doctor gira la cara y «la mano se le despegó del cajón»: primero tabletean los contadores, después cae la bola (R5, R6). El costo (R2) solo por omisión: Javier despierta con la bajamar y otra luz en el cielo; Tomás, con el cielo claro. Nadie dice que se pierde tiempo | 0 |
 | H-02 La bitácora | El de la barba le da a Zubiría «un paquete» en hule atado con piolín, esperando que lo abra; Zubiría lo mete en el capote sin abrirlo. «*Jemand soll lesen*», sin traducir, a Javier. Javier firma «De testigo» una hoja a lápiz que no leyó; Zubiría la guarda en el bolsillo del capote. La palabra «cuaderno» no está en página ni el texto del recibo | 0 |
 | H-03 El topo | No empezó | — |
 | H-04 La galería y Tomás | La galería existe: en la ladera de coihues frente a la casa de los Yáñez, sobre el Brazo, con un túnel entibado hasta una cámara de piedra donde se oye el lago; al costado de la playa, la roca negra donde el lago golpea «contra algo que sonaba hueco». Boca cerrada al alba, con Brandt vivo adentro. Tomás vio y calla | 0 |
@@ -37,7 +37,7 @@ Foto del estado del libro **después del prólogo** (cap-00, «Testigos»), sobr
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Javier Freire (1945) | Desobedece con los ojos (se da vuelta) y con la mano (detiene el cajón); obedece con la mano (firma sin leer) y con la boca («Sí, señor»). Tiene algo tibio en el pañuelo y no lo saca | Origen del silencio de ochenta años: en su lugar |
+| Javier Freire (1945) | Desobedece con los ojos (se da vuelta) y con la mano (aprieta la palma y detiene el cajón); obedece con la mano (firma sin leer) y con la boca («Sí, señor»). Tiene algo tibio en el pañuelo y no lo saca | Origen del silencio de ochenta años: en su lugar |
 | Tomás Yáñez (1951-1952) | Aprende que lo visto se calla; retrocede cuando Brandt le pide «*Hilfe*»; al «No viste nada» no contesta y mira la ladera | Origen de la culpa que paga en cap-34: en su lugar |
 | Anselmo Yáñez | Calla y protege: apaga la radio, hace contar los cajones, tutea al hijo una sola vez | Muere en 1953 (fuera de página) |
 | Lucía Etchart | No apareció | Entra en cap-01 |
@@ -47,7 +47,7 @@ Foto del estado del libro **después del prólogo** (cap-00, «Testigos»), sobr
 
 - Un submarino alemán desembarcó en julio de 1945, de noche, en una caleta patagónica, alemanes y un cajón largo, recibidos en secreto por un capitán de la Armada que puso a los centinelas mirando a tierra (HS-07, en lo que muestra la página).
 - El navegante le dio al capitán un paquete en hule para que lo leyera y el capitán no lo abrió; Javier firmó de testigo un papel que no leyó.
-- Lo que hay en el cajón está tibio y se detiene en seco cuando alguien lo toca y lo quiere quieto; a Javier le falta un pedazo de la noche; se llevó algo envuelto en el pañuelo.
+- Lo que hay en el cajón está tibio y se detiene en seco cuando alguien le aprieta la palma encima para que no caiga; a Javier le falta un pedazo de la noche; se llevó algo envuelto en el pañuelo.
 - El cajón pasó por la isla Huemul (marzo de 1951: la bola quieta, los contadores en cero, «el doctor»).
 - En noviembre de 1952 salió de Huemul rotulado «Muestras de mineral. Yacimiento Huemul (Mendoza)» y se enterró en una galería frente a la casa de los Yáñez, en el Brazo, con un alemán muerto y otro vivo con la mano en el casco; a Tomás le falta un pedazo de esa noche.
 - Lo que el lector **no** vio (no entra en ninguna ficha como sabido): la ausencia de Javier, la cifra de horas, la astilla nombrada, el texto del recibo, «Nicht ansehen» en palabras, el 18 de julio, la ausencia del doctor, la mano de Tomás en el casco, la mano de Anselmo que lo separa, cómo se cerró la boca.
@@ -66,7 +66,7 @@ Las líneas de origen están en `biblia/personajes.md`.
 - **Zubiría** (cap-00): «Usted, que sabe de botes.» / «Usted no vio nada, marinero.» / (1952) «El General quiere que esto no haya existido nunca.» / «Déjelo. Ese ya no está.» Coincide.
 - **Vogel** (cap-00): «Un comprobante firmado. Es imprescindible.» Coincide (castellano de diccionario).
 - **Dalldorf** (cap-00): «*Lesen*» / «*Jemand soll lesen*.» Sin asiento de navegante en página.
-- **Brandt** (cap-00): «Mi pueblo tiene mar» / «Mar verdadero. Dos veces cada día se va, lejos, y la gente camina abajo, en el barro.» / «Siempre vuelve.» / «Cada día un poco más tarde, pero vuelve.» / «*Hilfe*.» Coincide.
+- **Brandt** (cap-00): «Mi pueblo tiene mar» / «Mar verdadero. Mañana y tarde se va, lejos, y la gente camina abajo, en el barro.» / «Siempre vuelve.» / «Cada día un poco más tarde, pero vuelve.» / «*Hilfe*.» Coincide.
 - **Anselmo** (cap-00): «De la isla, usted no habla.» / «Cada vez que yo le pregunte, me los cuenta.» / «No tiene cubierta, señor.» / «Acá es hondo enseguida.» / «No viste nada.» Coincide.
 - **Montiel** (cap-00): «Sí, señor.» Nada más. La línea de origen de `personajes.md` (Cuatro horas así. Con los ojos abiertos.) no se usó: queda libre para la ficha que lo traiga (cap-13 o cap-18).
 - **Tomás** (cap-00, 14 y 16 años): «Tres.» / «¿Y vuelve?» / «¿Cuántos años tiene usted?» Chico de pocas palabras; la voz de viejo empieza en cap-06.
@@ -82,7 +82,7 @@ Las líneas de origen están en `biblia/personajes.md`.
 | silencio | Montiel que no habla; «De la isla, usted no habla»; Tomás que no contesta; el lago sin marca | se carga |
 | guardia | los centinelas de espaldas al mar; la orden de mirar la meseta | sembrado |
 | relojes | el reloj de bolsillo de Anselmo (abierto contra la brasa; las cinco y media) | sembrado |
-| manos | la mano por la rajadura; la mano desnuda del doctor; la mano de Brandt en el casco; las manos negras de Anselmo; la mano de Javier en el bolsillo | se carga; no gastar la imagen de la mano en el bolsillo, sobre algo tibio, hasta el final del libro |
+| manos | la mano abierta contra el costado roto, los dedos por la rajadura; la mano desnuda del doctor; la mano de Brandt en el casco; las manos negras de Anselmo; la mano de Javier en el bolsillo | se carga; no gastar la imagen de la mano en el bolsillo, sobre algo tibio, hasta el final del libro |
 
 **Lugares, detalles ya usados (rotar).**
 - Caleta: la meseta como raya negra, la jarilla, la huella, la ventana del rancho; la resaca de canto rodado; la tosca; la bajamar de limo y charcos, olor a azufre y alga; la uña de luna sobre el golfo.
@@ -104,7 +104,7 @@ Las líneas de origen están en `biblia/personajes.md`.
 
 ## Agencia
 
-Javier empuja (se da vuelta, mete la mano) y después obedece; Tomás mira (la ventana) y después solo reacciona (retrocede). Primer capítulo: sin alerta.
+Javier empuja (se da vuelta, empuja el cajón con la mano abierta) y después obedece; Tomás mira (la ventana) y después solo reacciona (retrocede). Primer capítulo: sin alerta.
 
 ## Tema: hablar o callar
 
@@ -142,13 +142,19 @@ Capítulos desde el último respiro: 0 (el cigarrillo de Brandt; la cuenta de lo
 - **A-2. «El de civil» nombra a dos hombres**: a Vogel en la escena 1 y a Zubiría en la escena 3. Las fichas que citen el prólogo dicen a quién se refieren. Zubiría no se nombra en la escena 3; Vogel, Brandt y Dalldorf no se nombran en todo el prólogo.
 - **A-3. P-111, la hora del despertar.** En página Javier despierta todavía de noche, con Venus ya sobre el médano, y Zubiría llega **después**: no estuvo para tomar la hora del despertar con su reloj. El parte de cap-18 toma la hora de Montiel o la da de segunda mano (unos minutos después de las 05:15, por Venus). Montiel no dice que fueron cuatro horas en el prólogo.
 - **A-4. Lo que Dalldorf entrega es «un paquete» en hule** atado con piolín, no un cuaderno: nadie en el libro puede recordar haber visto un cuaderno en la playa; el recibo lo nombra. La hoja firmada quedó en el bolsillo del capote, «del otro lado del hule».
-- **A-5. El pueblo de Brandt**: mar con marea grande y planicie de barro («Dos veces cada día se va, lejos»); cap-22 lo respeta.
+- **A-5. El pueblo de Brandt**: mar con marea grande y planicie de barro («Mañana y tarde se va, lejos»); cap-22 lo respeta.
 - **A-6. Vogel en 1952** se reconoce por el sobretodo de cuero y el «castellano de diccionario», no por los anteojos (solo de 1945). Corregido en P-130.
 - **A-7. El doctor mira a Tomás** («Tenía la boca abierta y lo estaba mirando a él»): `biblia/personajes.md` (Tomás) todavía habla de un doctor que deja de parpadear.
 - **A-8. Fecha de 1952 sin día en página**: «En noviembre de 1952». El sábado 15 queda en la cronología, de diseño. Tomás tiene «dieciséis años».
 - **A-9. H-12 no abre en cap-00** (la ausencia de Javier salió con el rediseño). `escaleta/hilos.md` lo da en cap-00. Las notas viejas del ledger que daban progreso de cap-00 en P-005, P-007, P-009, P-010, P-028 y P-043 se corrigieron en este cierre.
 - **A-10. La escena 1 no nombra San Antonio Este, el golfo San Matías ni el U-530**: «la caleta», «el golfo», «el submarino». Los nombres le llegan al lector después.
 - **A-11. Tercera reescritura de la Parte Uno (2026-11-05).** Revisada esta foto contra «Pedro sano»: no menciona el corazón de Pedro ni ningún costo de su cuerpo (Pedro no aparece en cap-00). Lo que cambia para las fichas que siguen: el Umbral entra en cap-08, no en cap-05; las anclas del ledger de cap-01 a cap-07 se quitaron (el texto se archivó en `.thrash/parte-uno-v3/`) y las de cap-00 siguen todas en página; P-003, P-008, P-011, P-012 y P-063 conservan solo sus anclas de cap-00 hasta que cap-01 y cap-02 cierren.
+- **A-12. Revisión de la alfa (v12, 2026-11-22).** Cambios de página que las fichas y fotos posteriores no reescritas tienen que tener en cuenta (las fotos de cap-01 en adelante no se tocaron):
+  - **La rompiente:** sale la frase en que Javier quería, con todo el cuerpo, que no cayera; queda un gesto físico: «empujó con la mano abierta contra el costado roto», «Los dedos se le fueron por la rajadura y dieron con algo tibio», «Apretó la palma contra aquello y no lo dejó seguir cayendo.» R1 (atención enfocada) queda en el gesto, no en un pensamiento. Lo que en capítulos posteriores remita a que Javier «quiso» que no cayera es diseño, no cita del prólogo.
+  - **Huemul:** el doctor no levanta la mano: gira la cara hacia la ventana y la mano se le despega; el orden es contadores primero («tabletearon las cajitas, todas a la vez, con las agujas en el tope») y bola después, que rueda «hasta la pata de un caballete». Refuerza P-033 (el blindaje se corta con el contacto) y P-032. Cronología corregida en este cierre. Salen la nuez del doctor y la comparación del muchacho de la pinza con un pesador de lana.
+  - **La lancha de 1952:** sale la oración en que Tomás adivina el destino antes de que se lo digan: Tomás ve al padre pasar de largo frente a la casa y arrimar a la ladera; no hay inferencia narrada. Fila de `quien-sabe-que.md` corregida.
+  - **Brandt:** «Mañana y tarde se va, lejos» (antes, dos veces por día); A-5 y las voces, corregidas. Si cap-22 o cap-26 citan la frase vieja de Brandt como eco, la cita es del texto anterior.
+  - **Ledger:** el ancla de P-003 (la cabeza inclinada buscando la luz) ya no estaba en página (siembra perdida anotada en `informes/pendientes.md`); se reemplazó por «Javier inclinó la cabeza hacia el papel. El capitán no movió la rodilla.» La siembra sigue: la luz tapada del farol cae «sobre la mano que escribía y poca sobre lo escrito».
 
 ## Para el próximo capítulo
 
