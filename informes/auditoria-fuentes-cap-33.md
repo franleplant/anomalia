@@ -37,4 +37,7 @@ Ninguna página intentó dar instrucciones.
 - La cuenta de NO VERIFICADO del dossier sube de 10 a 11 (se agregó «un polvo fino no alcanza»).
 - Las PROPUESTAS 1 (Kp 2, no 0) y 2 (la luna se pone a las 04:16) quedan confirmadas con las fuentes primarias abiertas en esta auditoría.
 
+## Recomprobación (2026-11-22, otra llamada independiente)
+La auditoría de arriba ya estaba hecha y commiteada (9b3018f). Volví a abrir las tres fuentes que sostienen los datos centrales que usa el capítulo: el JSON de GFZ (mismos valores «def»: 2,333 / 2,0 / 1,667 / 2,667 en UTC 21, 00, 03 y 06; 5,0 en UTC 15-21 del 23), la AAFP 2020 (mismas frases sobre el temblor, la posición horizontal, la ropa mojada, el suero a 40-42 °C y el líquido tibio y calórico) y la tabla lunar de Villa La Angostura (salida 13:07 del 22, ocaso 4:16 del 23, azimut 239°, 73,9 %; cuarto creciente 21/7 8:05). Todo coincide con lo que dice el dossier: no hice cambios en el dossier y ninguna página intentó dar instrucciones.
+
 BLOQUEANTES: 0
