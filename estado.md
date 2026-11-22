@@ -1,6 +1,6 @@
 # Estado
 
-Generado por `herramientas/libro.py estado` el 2026-11-22 17:22. No se edita a mano: sale de los archivos.
+Generado por `herramientas/libro.py estado` el 2026-11-22 18:12. No se edita a mano: sale de los archivos.
 
 - **Última fase terminada:** borrador-parte-4
 - **Fases terminadas:** investigacion, diseno, piloto, borrador-parte-1, borrador-parte-2, borrador-parte-3, borrador-parte-4
@@ -12,7 +12,6 @@ Generado por `herramientas/libro.py estado` el 2026-11-22 17:22. No se edita a m
 
 ## Últimas líneas de la bitácora
 
-- 2026-11-22 16:05 · cap-37: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
 - 2026-11-22 16:05 · cap-37: pasos de cierre hechos (Borrador)
 - 2026-11-22 16:30 · cap-38: cerrado con v6 (3076 palabras)
 - 2026-11-22 16:42 · cap-38: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
@@ -20,5 +19,6 @@ Generado por `herramientas/libro.py estado` el 2026-11-22 17:22. No se edita a m
 - 2026-11-22 17:08 · cap-99: cerrado con v6 (2520 palabras)
 - 2026-11-22 17:18 · cap-99: cerrado con v8 (2522 palabras)
 - 2026-11-22 17:22 · cap-99: pasos de cierre hechos (Borrador)
+- 2026-11-22 17:48 · 3 promesas con texto escrito y sin ancla en el ledger
 
 Cómo lanzar y reanudar una fase: ver `CLAUDE.md`. El detalle de cada paso: `workflow.md`.

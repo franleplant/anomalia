@@ -63,6 +63,14 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de 
 11. Esa noche, en el departamento frente al puerto, Pedro se acuesta sin poner el despertador.
 12. **Cierre, consecuencia sin gancho.** Se despierta con luz de día, a las ocho. Por primera vez desde 2016 durmió de corrido. La ventana de la guardia de cuatro, con el puerto atrás y la taza limpia en la mesada, quedó sin nadie.
 
+**Para la beta (respuesta a `informes/estructura-parte-5.md`, 2026-11-22).**
+- **BAJA-2.** Abre con la réplica «—Mirla Grünspan. Zawiercie.»; la mujer que pide el vaso de agua viene después. Apertura en diálogo.
+- **BAJA-6.** «La doctora Etchart va a quedar imputada.» pasa a que lo de la doctora va a la fiscalía (`plan-general.md` §22.7).
+- **MEDIA-8.** En la radio del auto, junto a la crecida del 1 de octubre, media línea: la audiencia por el pedido de Estados Unidos, suspendida mientras dure la causa. Quién se queda con el núcleo sigue abierto (cap-99).
+- **BAJA-3.** En la caleta, «Tibia» una sola vez.
+- **MEDIA-5.** Sale la residente de los noventa y cuatro con su caja de alfajores y su siesta (corrige la paleta de Ubicación, «la caja de alfajores de otra residente»). La pregunta «¿Usted es la novia del capitán?» la hace Rosa, en serio, y nadie la contesta. El coro de residentes es de cap-99. Unas 90 palabras menos.
+- **MEDIA-2.** En la cocina, cortando el repollo, Malena le pasa el cuchillo a Pedro y le dice que a ese no lo va a tocar (eco de «Prometeme que no lo vas a tocar.», cap-31, grabado sobre el croquis). Va antes de «Me refiero a lo otro.» o en su lugar. Pedro no contesta. Sin reproche dicho.
+
 ## Emoción
 - **Asombro y orgullo dolido** en los beats 1 a 4: la Lista, dictada por gente que se despierta con frío y pide agua, carga cap-02 ("cuenta en un idioma raro") y cap-37 (los nombres en la ausencia de Lucía). "De guardia, señora" carga 1984 al revés (cap-36, cap-37). "La abrió él. Nadie se lo pidió." carga el parte de cap-34 y la libreta donde ese mismo oficial escribió "Yáñez". Subtexto: Pedro entrega al hombre que les abrió porque es lo que ese hombre haría, y el oficial no le agradece nada: le da el arma al de más grado y va solo a la camioneta.
 - **Ternura contenida** en los beats 5 y 6: el parte antes del abrazo carga "Tres y cincuenta" de cap-34, la hora que él le dio cuando ella no estuvo. Medio: la omisión (no hay abrazo en página).

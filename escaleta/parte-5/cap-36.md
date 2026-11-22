@@ -65,6 +65,11 @@ Clima: invierno húmedo de Mar del Plata, niebla al alba; sol de 07:50 a 18:10 a
 11. Se da vuelta y lo señala. Le pide que siga grabando. Ella apaga el teléfono igual. Silencio largo; después ella le pide permiso para publicar.
 12. **Gancho.** Pedro saca del bolsillo de la campera un sobre con sus notas de servicio (las de 1984, 1990, 1996, 1997, 2016, 2019, 2021 y la del 12 de julio) y se lo da: "Publicalas." Ella lo agarra con las dos manos.
 
+**Para la beta (respuesta a `informes/estructura-parte-5.md`, 2026-11-22).**
+- **ALTA-2 (diseño, RV-11).** La nota de Malena dice que la chica habló más: «Una chica del Umbral contaba que en el agua había visto una bahía con niebla, una isla de piedra y, en una casa con galería, una señora que cantaba.». Media línea. Es la fuente de lo que cita Windhoek en cap-99.
+- **MEDIA-4.** En la videoconferencia sale el secretario que dicta en voz alta para el acta («dictó el secretario para el acta») y sale «Que conste». El único roce con el acta es «Repasador» contra «paño de cocina». Unas 60 palabras menos.
+- **BAJA-8.** En la tele del bar, de Iriarte queda una frase («yo siempre supe que había algo») y el mozo.
+
 ## Emoción
 - **Indignación fría** en los beats 1 y 2: la resolución carga el parte del periscopio (cap-00) y "Usted estaba de guardia" (cap-02, cap-18). Medio: el objeto cargado (el uniforme en el placard) y la mano sobre el reloj de Tomás.
 - **Escalofrío y consuelo** en los beats 4 y 5: la hora de Rosa y el reloj parado. Lo cargan cap-34 (Nadia le da el reloj) y cap-02 (Rosa anota con fecha y hora). Subtexto: Javier sabía algo esa noche y no sabe que lo sabía; Pedro tampoco sabe qué hacer con eso, y no lo dice. "¿Y el señor que se quedó?" es una pregunta de guardia: un viejo marinero pregunta por el relevo.

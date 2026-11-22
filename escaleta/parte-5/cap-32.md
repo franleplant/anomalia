@@ -57,6 +57,10 @@ Miércoles 22 de julio de 2026, de las 19:15 a las 22:12. El Brazo Última Esper
 11. 22:10. Dos lanchas entran desde la caleta; en la segunda, una mujer de guantes. Tiros: al aire, al malacate. Los contratados y los peregrinos se tiran al suelo. Pedro lee la orden en la puntería: un muerto en un Parque Nacional extranjero, con una cámara filmando, es otra causa y otro país; un cable cortado es un accidente de obra. Y entiende, tarde, la lancha que el domingo pasaba sonda pegada a esta playa y no sobre las boyas (cap-30): Caroline quiere que caiga acá, donde su batimetría llega. El cable se corta con un chasquido que Pedro conoce de cubierta. La rampa cede. El casco se desliza por la línea vacía, cruza el canto rodado y entra al agua hasta el labio del bajo, ladeado, resbalando hacia lo hondo.
 12. **Gancho.** 22:12. Pedro se mete en el lago hasta la cintura y pone la mano desnuda en el borde del casco. Se detiene. El agua alrededor de su mano se queda lisa como un vidrio (la segunda y última vez de esa imagen en el libro, después de cap-00). Sesenta y cuatro años, el agua a cinco grados, quieto.
 
+**Para la beta (respuesta a `informes/estructura-parte-5.md`, 2026-11-22).**
+- BAJA-7, al corrector: las dos réplicas seguidas de Pedro separadas por «Pedro bajó la voz.» llevan atribución o una réplica en el medio.
+- BAJA-3: el «Estaba tibio, más que el aire.» del casco queda (es uno de los tres que quedan en la Parte).
+
 ## Emoción
 - **Inquietud y pavor físico** en los beats 1 a 4: el contratado que cae y queda ausente carga lo que el lector sabe desde cap-06 y cap-22 (mirar cobra). El "Tres." de Tomás carga los tres cajones del prólogo. Medio: la percepción alterada (por los prismáticos, todo nítido y sin sonido).
 - **Asombro** en el beat 6: las velas. Lo carga cap-31 (la convocatoria, las mantas contadas). Medio: el ritmo (la cifra que deja de poder contarse).

@@ -64,6 +64,11 @@ Clima: después de la nevada del 22, frío seco; el paso Samoré cerrado por nev
 9. Ella no le dice que lo perdona. Se va. El jueves 30 la cama está deshecha y el policía ya no está.
 10. **Gancho.** El viernes 31, en la cocina de Melipal, con la Chola en la silla de enfrente, Lucía escribe a la jueza pidiendo una sesión con el núcleo, con su nombre y su número de documento. Lo manda. Después saca de la billetera la credencial que no abrió la barrera y la pone al lado del teléfono. ¿Qué va a hacer cuando le digan que no?
 
+**Para la beta (respuesta a `informes/estructura-parte-5.md`, 2026-11-22).**
+- **MEDIA-7.** Después de «La declara su hijo.», la jueza deja la astilla donde está, a cargo de quien la tiene, en su registro seco: «Que la declare el hijo. Hasta entonces responde usted por ella.». Sigue «El elemento no sale del país. Por ahora.». Cap-36 lo cobra con «queda en poder de la familia».
+- **MEDIA-4.** «Que conste» y su familia salen de este capítulo (quedan en cap-34 y cap-38); el pasaporte lo anota el secretario sin la fórmula.
+- **BAJA-2.** El capítulo cierra en el pedido citado a la jueza («Solicito una sesión…»). Credencial y pava pasan antes de la cita, o salen. Corta la serie de cierres con mano y objeto (cap-34, cap-35, cap-36).
+
 ## Emoción
 - **Alivio y miedo** en los beats 1 y 2: el humor de hospital carga cap-08 (Pedro le corrige al mozo el rumbo de la ventana) y cap-13 (el termómetro en la frente y «En un parte no se redondea»). Subtexto: los dos hablan de rumbos y grados para no hablar de Tomás, que murió a dos metros de los dos.
 - **Indignación contenida y miedo** en los beats 3 y 4: un Estado que guarda el testigo sin mirarlo, como la Custodia; la diferencia es el expediente. Y la confesión: el lector sabe desde mayo lo que Lucía hizo y la ve entregarlo. Medio: la percepción alterada (Lucía ve que todos los prefectos están de espaldas menos uno, que la saluda) y la omisión (la jueza deja de escribir).

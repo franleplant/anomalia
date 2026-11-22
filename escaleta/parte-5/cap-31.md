@@ -65,6 +65,10 @@ Clima: frío seco de la semana posterior al temporal; nieve en los cerros; el so
 10. Lucía le explica a Pedro el plan de la rampa con el croquis en la mano, de pie, cuando los demás se fueron a dormir: dónde se sientan, por dónde llegan, a qué hora las velas. **La confesión pendiente** (respuesta a `informes/estructura-parte-4.md`, BAJA-4; paga P-517 para Lucía): con el croquis en la mano, Pedro termina lo que empezó en cap-25 y en cap-29: «Lo de la cámara de frío. El sobre me lo dio Olaciregui.» Lucía, que desde el lunes sabe que él es la Custodia: «¿Se llama Ernesto?» Pedro: «Sí.» Ella une la llamada de Kreimer (cap-26) con el hombre del muelle, y no dice nada más. Dos líneas. No es perdón ni reproche: es el último secreto de él que le quedaba, salvo 1984. **Sin anuncio** (evaluación de la parte-4, mejora 4; `plan-general.md` §23.5): Pedro no dice «le tengo que decir una cosa» ni nada que lo prepare; la primera palabra ya es la confesión.
 11. **Gancho.** Pedro mira el croquis un rato largo y dice, sin levantar la vista: "Alguien tiene que quedarse de guardia." Lucía no le contesta. Apaga la luz de la mesa. (respuesta a `informes/estructura-parte-4.md`, BAJA-5: cap-29 y cap-30 cierran con voz ajena; este cierre termina en narración, con la luz que ella apaga, no en la réplica de él.)
 
+**Para la beta (respuesta a `informes/estructura-parte-5.md`, 2026-11-22).**
+- BAJA-4: en la traducción de Richter salen «Un perro también mira.» y su respuesta (Pfister y los perros de Silesia); «Z hat nie etwas gestoßen» ya lo dijo. Unas 20 palabras menos.
+- Diagnóstico 1.9: sale el «Comé.» de Facundo de este capítulo; el de cap-34 queda.
+
 ## Emoción
 - **Inquietud contenida** en los beats 1 y 2: el lector sabe por el cerro de Julián (cap-19, cap-22) lo que es una noche de frío sin cuidado; las mantas contadas cargan esa muerte sin nombrarla. Medio: la acción desplazada (Lucía cuenta mantas cuando lo que cuenta es gente).
 - **Tensión moral** en el beat 4: Ismael probándose la palabra "testigos" carga su fe de treinta años (cap-05, cap-17, cap-19). Subtexto: Lucía lo necesita y él la culpa por Julián; ninguno lo dice.
