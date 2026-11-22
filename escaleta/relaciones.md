@@ -83,7 +83,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 35 | Hospital: él le corrige a la enfermera el rumbo de la ventana, ella a él los miligramos; "Andá a declarar lo que vimos." y ella obedece por primera vez. | amigos |
 | 36 | (A distancia.) Por teléfono: "Te van a decir que no." "Ya sé." Ninguno pregunta qué va a hacer el otro. | — |
 | 37 | Él, de guardia en la puerta del depósito, mirando hacia adentro, mientras ella entra en once días. | la guardia es por ella |
-| 38 | Once días de guardia; el parte al despertar ("Diez días y doce horas"); la ruta; en San Antonio Oeste la oye dictar el registro de Tomás y no le dice que la oyó; en la caleta le da la astilla de su padre: "Es tuya." | la herencia |
+| 38 | Once días de guardia; el parte al despertar ("Diez días y once horas"); la ruta; en San Antonio Oeste la oye dictar el registro de Tomás y no le dice que la oyó; en la caleta le da la astilla de su padre: "Es tuya." | la herencia |
 | 99 | Él está en la mesa y la oye confesar lo de octubre; no interviene. Ella aprieta en el bolsillo la astilla en el pañuelo. | se eligieron |
 
 **Silencios declarados:** ninguno pasa de cinco capítulos. De cap-16 a cap-22 la relación avanza a distancia, por mensajes leídos y no contestados: es el silencio de los dos, y cada beat es una decisión de callar.

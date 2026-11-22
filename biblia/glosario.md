@@ -233,7 +233,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el submarino | el submarino (amarrado en la Base) | | — | |
 | lanchas amarillas | las lanchas amarillas | flota costera del puerto | — | (`lugares.md`) |
 | Gastón | Gastón (Quiroga) | geofísico del Centro, amigo de Lucía | cap-03 | amigo desde el Balseiro |
-| Susana | Susana (Lombardi de Etchart) | la madre de Lucía | cap-03 | Lucía le dice «mamá»; ella dice «tu padre», nunca «Raúl» |
+| Susana | Susana (Lombardi de Etchart) | la madre de Lucía | cap-03 | Lucía le dice «mamá»; ella dice «tu padre»; «Raúl», una sola vez, mirando la lápida (cap-37) |
 | Raúl Etchart | Raúl Etchart | padre de Lucía, muerto en 2004 | — | firma «R. E.»; letra chica, apretada, inclinada hacia la izquierda, con el siete cruzado por una raya en la mitad (cap-01); rasgo: «una quemadura vieja en el nudillo del índice» (cap-22; `personajes.md`, deriva de cap-22, A-5) |
 | Melipal | Melipal | barrio de Bariloche donde vive Lucía; en 1997, el de la casa de los Etchart (la heladera de Melipal) | cap-01 | |
 | estufa de tiro balanceado | estufa de tiro balanceado | la de Susana | cap-03 | llama amarilla (P-113) |
@@ -492,6 +492,39 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el destructor (de Malena) | «el nombre del destructor y el del comandante» | lo que Pedro le dijo a Malena cuando ella le preguntó dónde estaba en el ochenta y cuatro | cap-36 | sin nombre en página; no se nombra (`decisiones.md` 2026-11-22, A-5) |
 | la nota del 13 | «la nota del 13» | la nota de Malena con los testimonios de la playa (P-070), Lucía con nombre y apellido y la foto de la cara de Caroline en el hotel de junio | cap-36 | — |
 | la chica del Umbral | «Una chica del Umbral» | la que cuenta en la nota del 13 que en el agua vio a una señora que cantaba | cap-36 | sin nombre; la de cap-33 («una chica envuelta en una manta», «Había una señora que cantaba») es peregrina por contexto; que sean la misma, la página no lo dice |
+| el gerente (del Centro) | el gerente | el que le ofrece a Lucía volver si firma; fue su profesor de termodinámica en el Balseiro y le dice «Etchart», como en las listas; con un termo | cap-37 | sin nombre; nombra a Kreimer como «Osvaldo» |
+| el gerente de área | el gerente de área | la segunda firma de la hoja de la Comisión | cap-37 | sin nombre; no aparece |
+| la Comisión (CNEA) | «la Comisión» | la Comisión Nacional de Energía Atómica, en boca del gerente («la Comisión se retira»; «¿Quién firma por la Comisión?») | cap-37 | con mayúscula: no es «la comisión» de 2003 (minúscula, cap-03) ni la del Congreso (cap-36); DUDA del corrector en `cap-37-v6-mecanico.md` |
+| la gerencia (en cap-37) | «la gerencia» | la que movió la causa de mayo (P-509): «la gerencia levanta la presentación de mayo» | cap-37 | en minúscula, como fija la hoja (ver arriba, cap-01) |
+| la presentación de mayo | «la presentación de mayo» | la denuncia de la gerencia en la causa de mayo, que ofrece levantar | cap-37 | «La causa es del fiscal.» |
+| la entrada del personal | la entrada del personal; el mostrador; la barrera; el molinete | la puerta del Centro sobre la Bustillo con el mostrador de Personal, donde Lucía deja la credencial | cap-37 | la barrera, desde cap-35; el pasillo de linóleo baja a la sala del espectrómetro |
+| la hoja (de la Comisión) | la hoja; «dos párrafos» | la retractación que Lucía no firma: desiste del pedido de sesión y dice que las declaraciones del 13 de agosto «obedecieron a un estado de agotamiento y confusión, del que la firmante se encuentra recuperada» | cap-37 | texto que se repite idéntico si vuelve; la palabra «retractación» no está en página |
+| la resolución (de la jueza) | la resolución; «No ha lugar» / «el no ha lugar» | la que niega la sesión el jueves 10; cita «Conforme lo consignado por la propia presentante en la planilla acompañada, «fuera de la Anomalía, se duerme».» | cap-37 | distinta de «la resolución (de la Armada)», cap-36; la cita, texto que se repite idéntico |
+| la audiencia del Senado | «una audiencia del Senado de Estados Unidos» | donde Caroline jura y lee una declaración (la empresa, los contratos, la cooperación plena) | cap-37 | sin nombres de senadores; en la tele, grabada |
+| la nota técnica (de Gastón) | la nota técnica | tres hojas abrochadas: Hermanus, nada el 23 de julio; junio, la tormenta; la caída de las dos y catorce, local, frente al Brazo; el lóbulo de África | cap-37 | «La figura era una línea plana con un pozo angosto en el medio.» |
+| el cuaderno de turnos (de Malena) | «el cuaderno de los turnos» | la guardia del pabellón anotada desde la Bustillo, por día y hora; los sábados a la noche, una letra con un dibujo de anteojos | cap-37 | — |
+| el portón de servicio | «el portón de servicio del alambre» | el del cerco, frente a la puerta del pabellón viejo, con cadena y candado; el que usa Prefectura para el cambio de guardia | cap-37 | — |
+| los tres prefectos | «Los tres prefectos»; «el de anteojos»; «el tercero» | la guardia del pabellón el sábado 19: el oficial del parte, uno que se corre y uno que se planta y llama por radio | cap-37 | sin nombres; ver «el oficial (de Prefectura)», cap-34; la radio: «Puesto pabellón a Bariloche. El oficial de guardia abrió el portón y la puerta. Hay civiles ingresando. Solicito instrucciones» |
+| el policía joven | el policía joven; «el policía mayor» (su compañero) | el que mira por encima del hombro de Pedro y se queda ausente | cap-37 | sin nombres; «el primer móvil» |
+| el cementerio de Bariloche | el cementerio; «el sector de las fosas en tierra» | donde está enterrado Raúl; la lápida dice «Raúl Etchart» y los dos años | cap-37 | el nombre del cementerio no está en página; distinto del de Villa La Angostura (cap-35) |
+| Hanna Lewin | Hanna Lewin | la muchacha Nr. 17, de Breslau; «la diecisiete», «la chica de los nombres» | cap-26 («Nr. 17, Lewin, H., Breslau», en el protocolo); entero, en su boca, cap-37 | «Hanna Lewin, Breslau» (cap-37); ver «Ana Levín, Breslau» y «H. L.» |
+| *Tsvey. Dray.* | *Tsvey. Dray.* | «dos, tres» en ídish, antes del primer nombre; lo que Javier oye «suai, drai» (cap-11) | cap-37 | en cursiva, con mayúscula y punto cada uno |
+| Herschel Kupferberg | Herschel Kupferberg | de los nombres de Hanna; Bendin | cap-26 («Kupferberg, Herschel», en la lista de Pfister) | orden de pila y apellido en cap-37; riesgo MEDIO del apellido (`dossiers/cap-37.md`): si cambia, cambia también en cap-26 |
+| Dwojra Halpern | Dwojra Halpern | de los nombres de Hanna; Bendin | cap-26 («Halpern, Dwojra. Veinte. Bendin.», en la lista de Pfister) | orden de pila y apellido en cap-37 |
+| Weisz Margit | Weisz Margit | de los nombres de Hanna; *huszonhat* (26); Debrecen | cap-26 («Weisz, Margit. Veintiséis. Debrecen.») | orden húngaro, apellido primero |
+| Klein Sándor | Klein Sándor | de los nombres de Hanna; Ungvár | cap-26 («Klein, Sándor. Treinta y cinco. Ungvár.») | orden húngaro, apellido primero |
+| Mirla Grünspan | Mirla Grünspan | de los nombres de Hanna; *dwadzieścia trzy* (23); Zawiercie | cap-26 («Grünspan, Mirla. Veintitrés. Zawiercie.») | en cap-37, pila y apellido |
+| Szmul Kornblit | Szmul Kornblit | de los nombres de Hanna; *piętnaście* (15); Olkusz | cap-37 | — |
+| Jakob Mandel | Jakob Mandel | de los nombres de Hanna; Breslau | cap-26 («Mandel, Jakob. Sesenta y uno. Breslau.») | en cap-37, pila y apellido |
+| Rachela | Rachela | de los nombres de Hanna, solo nombre de pila y sin pueblo | cap-37 | «A Rachela no le seguía ningún pueblo.» |
+| Bendin | Bendin | pueblo (Będzin en polaco) | cap-26 | Dekker dice «Będzin» en cap-26; Hanna, «Bendin» |
+| Ungvár | Ungvár | pueblo, en húngaro | cap-26 | — |
+| Debrecen | Debrecen | ciudad, en húngaro | cap-26 | — |
+| Zawiercie | Zawiercie | pueblo, en polaco | cap-26 | — |
+| Olkusz | Olkusz | pueblo, en polaco | cap-26 (el de Blumenfeld) | en cap-37, el de Szmul Kornblit |
+| *huszonhat*, *dwadzieścia trzy*, *piętnaście* | en cursiva | edades en la lengua de cada nombre (26, en húngaro; 23 y 15, en polaco) | cap-37 | en cursiva, minúscula |
+| la galería de madera | «una galería de madera, alta, con las tablas grises de sal» | la del último fragmento de la ausencia de Lucía, con la mujer de espaldas, la bahía con niebla y «una isla de piedra» | cap-37 | sin nombre de lugar (RV-11; nada de su nombre hasta cap-99); ver «una galería de madera» (cap-11) |
+| el chico rubio | «su propio pelo, muy rubio» | el chico desde cuya altura se ve la galería; llama a la mujer por un nombre con chasquidos | cap-37 | sin nombre; nada dice quién es |
 
 ## Archivado: términos del texto de cap-08 a cap-15 de la primera escritura de la Parte Dos (`.thrash/parte-dos-v1/`)
 

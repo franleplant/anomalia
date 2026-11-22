@@ -70,7 +70,7 @@ Pregunta que se contesta en tres tiempos: es real (cap-08), es un testigo despie
 - **cap-34.** Tomás sostiene las piedras y el casco 41 minutos; "Todavía no."; los ausentes salen; a las 02:55 Lucía pide el casco antes de que él suelte (R4, R14, R17, R18, R19, P-031, P-503).
 - **cap-35.** Lucía le confiesa a la jueza la astilla, con fechas y lugares; fuera de la Anomalía se duerme; el núcleo, al pabellón del Centro Atómico (R8).
 - **cap-37.** La sesión: los ciento ochenta lo despiertan mirándolo y pierden minutos de a muchos; la cadena elegida; el pedido entero; suelta (R9, R10, R15, R16, R20).
-- **cap-38.** Diez días y doce horas. Pedro le da la astilla, envuelta en el pañuelo de su padre (P-011).
+- **cap-38.** Diez días y once horas. Pedro le da la astilla, envuelta en el pañuelo de su padre (P-011).
 - **cap-99.** La astilla tibia en el bolsillo de Lucía, a través del pañuelo (la última línea).
 
 ### H-02. La bitácora
