@@ -48,6 +48,7 @@ if (typeof args === 'string') throw new Error('args tiene que ser un objeto, no 
 const A = args && typeof args === 'object' ? args : {}
 const PIE = 'Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
 const PARTES = ['parte-1', 'parte-2', 'parte-3', 'parte-4', 'parte-5']
+const TRAMOS_RELEVO = [['parte-1', 'parte-2'], ['parte-3'], ['parte-4'], ['parte-5']]
 const CARPETAS = ['prologo', 'parte-1', 'parte-2', 'parte-3', 'parte-4', 'parte-5', 'epilogo']
 const TEMAS = ['u-boats', 'mar-del-plata-1945', 'huemul', 'fisica', 'anomalia-atlantico-sur', 'nazis-en-argentina',
   'uritorco', 'leyendas', 'patagonia-hoy', 'jorjani']
@@ -758,15 +759,18 @@ async function capituloBeta(id, completo, t, marca) {
 
 async function relevo(nombre, tarea, notas, sintesis, o = {}) {
   let faltan = await C(`relevo ${q(notas)} ${PARTES.join(' ')}`)
-  for (const p of PARTES) {
-    if (!faltan[p].length) continue
+  // Tramos de lectura: la Parte Uno y la Dos juntas (entran en la ventana del agente); el resto, de a una.
+  for (const tramo of TRAMOS_RELEVO) {
+    const pend = () => tramo.flatMap(p => faltan[p])
+    if (!pend().length) continue
+    const nombreTramo = tramo.join(' y ')
     let pedido = ''
-    for (let k = 0; k < 2 && faltan[p].length; k++) {
-      await rol(nombre, `Lectura en relevo, tramo ${p} (${faltan[p].length} capítulos por leer completos${p === 'parte-1' ? ', con el prólogo' : ''}${p === 'parte-5' ? ', con el epílogo' : ''}). Tarea: ${tarea} Leé primero las notas de los relevos anteriores en \`${notas}\` y después agregá tu sección al final de ese archivo (sin tocar las anteriores), terminada en \`LEIDOS: <archivos que leíste completos>\`.${pedido}`, { label: `${nombre} relevo ${p}` })
-      faltan = { ...faltan, ...(await C(`relevo ${q(notas)} ${p}`)) }
-      if (faltan[p].length) pedido = ` Tu sección anterior no cubrió ${faltan[p].join(', ')}: leelos completos y agregá una sección nueva con su línea LEIDOS.`
+    for (let k = 0; k < 2 && pend().length; k++) {
+      await rol(nombre, `Lectura en relevo, tramo ${nombreTramo} (${pend().length} capítulos por leer completos, en orden${tramo.includes('parte-1') ? ', con el prólogo' : ''}${tramo.includes('parte-5') ? ', con el epílogo' : ''}). Tarea: ${tarea} Leé primero las notas de los relevos anteriores en \`${notas}\` y después agregá tu sección al final de ese archivo (sin tocar las anteriores), terminada en \`LEIDOS: <archivos que leíste completos>\`.${pedido}`, { label: `${nombre} relevo ${nombreTramo}` })
+      faltan = { ...faltan, ...(await C(`relevo ${q(notas)} ${tramo.join(' ')}`)) }
+      if (pend().length) pedido = ` Tu sección anterior no cubrió ${pend().join(', ')}: leelos completos y agregá una sección nueva con su línea LEIDOS.`
     }
-    if (faltan[p].length) throw await falla(`relevo ${notas}, ${p}: siguen sin leer ${faltan[p].join(', ')}`)
+    if (pend().length) throw await falla(`relevo ${notas}, ${nombreTramo}: siguen sin leer ${pend().join(', ')}`)
   }
   let r = null
   if (sintesis) {

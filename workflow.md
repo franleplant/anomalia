@@ -272,7 +272,7 @@ Con el libro entero en borrador.
 **Corrida 1**: `{fase: 'alfa'}`
 1. Editor de estilo, modo notas de Fran. Pendientes: cada línea de `informes/pendientes.md` se resuelve con una corrección (escritor modo 3) o pasa al plan.
 2. `libro.py compilar --borrador`, `siembras`, `repeticiones`, `metricas`, `bordes`, `tablero`.
-3. **Relevos**, en paralelo entre sí; cada uno, un agente por Parte en orden más una síntesis:
+3. **Relevos**, en paralelo entre sí; cada uno, un agente por tramo en orden (Partes Uno y Dos juntas, después Tres, Cuatro y Cinco) más una síntesis:
    - editor-estructural → notas `informes/relevo-estructura-libro.md`, síntesis `informes/estructura-libro.md`;
    - lector-thriller de corrido → `informes/relevo-thriller-alfa.md`, síntesis `informes/lectura-thriller-alfa.md` (dónde lo dejaría, qué adivinó y cuándo, reglas tal como las entiende, pistas que recuerda);
    - continuidad → `informes/relevo-continuidad-alfa.md`, síntesis `informes/continuidad-libro.md`, y la auditoría final del ledger;
