@@ -38,6 +38,7 @@ Niveles: (1) documento oficial o primario; (2) académico o manual médico de re
 ### Gendarmería (necesidad 5)
 - **NECESARIO. Distancias.** La senda al Brazo tiene 2,5 km y una hora a pie en verano, desde la RN 231 ([PAT], Parque Nacional) (1). Con nieve y de noche, más. CÁLCULO PROPIO: una columna a pie, desde la camioneta atravesada en la huella hasta la playa, entre cuarenta minutos y una hora y media, según dónde quedó la camioneta.
 - **NECESARIO. La hora no cierra con «espera la luz».** El 23 de julio, en Villa La Angostura (CÁLCULO PROPIO, abajo): crepúsculo astronómico desde las 07:25, náutico desde las 07:58, civil desde las 08:32, sol a las 09:01. **A las 07:00 es noche cerrada.** Si Gendarmería «espera la luz» y camina una hora, llega pasadas las 08:30. Ver PROPUESTA 3.
+- **NECESARIO (ficha, condición del retén). El estacionamiento de la senda.** Por la RN 40 unos 10 km hasta el cruce, 4 km por la RN 231 hacia el paso; la senda sale a la izquierda y el estacionamiento queda enfrente, a la derecha; sin transporte público ([PAT], Parque Nacional, auditado) (1). Que el estacionamiento sea de ripio: NO VERIFICADO (la página del Parque solo dice «a mano derecha hay lugar donde estacionar el vehículo»; el ripio sale de la Textura de [PAT], sin fuente). [Auditoría 2026-11-22: «(de ripio)» pasó de HECHO a NO VERIFICADO.] Hasta ahí llegan los colectivos del retén; de ahí, 2,5 km a pie. La huella por donde entró la camioneta de la Custodia es otro acceso, la huella de ripio de la estancia hasta la RN 231 (`lugares.md`, casa de Tomás; INVENCIÓN NUESTRA): los fierros no pasaron por el estacionamiento.
 - **TEXTURA. Cadenas obligatorias.** Portación de cadenas obligatoria en las rutas de la zona por la nevada del 22 de julio (ANBariloche, 22/7/2026, https://www.anbariloche.com.ar/amp/noticias/2026/07/22/111817-llego-la-nieve-a-la-region-y-piden-extremar-precauciones-en-las-rutas) (3).
 
 ### Luz y tiempo del jueves 23 (necesidad 6)
@@ -82,7 +83,7 @@ De la biblia (`final.md` §0, §4, §5; `sistema.md` R2, R4, R5, R11, R14, R17, 
 ## Textura
 - **De noche:** nieve fina que se ve solo dentro del cono de las linternas; el canto rodado blanco de nieve fuera de los fogones; el agua negra; el aliento de cada uno en la luz.
 - **La ladera al caer:** primero un golpe sordo, de abajo; piedras sueltas que rebotan y ruedan delante (la clasificación lo describe así: caída, rebote, rodar); después la masa, que se mueve como un líquido espeso, con los coihues de pie un momento antes de acostarse. Polvo y olor a tierra recién abierta y a madera rota; el ruido dura segundos y se siente en el pecho.
-- **El bote:** motor fuera de borda, el agua quieta del Brazo, menos de un minuto bordeando la masa.
+- **El bote (la lancha del vecino):** lancha de trabajo de fibra, de 4 a 5 m, con un fuera de borda chico en el espejo de popa, tanque aparte y arranque a tirón ([D31], textura sin fuente); el bote de remos quedó en el muelle del vecino. El agua quieta del Brazo, menos de un minuto de motor bordeando la masa. Cargada con ausentes acostados, va despacio y baja: lleva unos cuatro adultos con el agua calma (NO VERIFICADO, [D31]); con Valeria al motor, dos ausentes y uno que los sostiene por viaje es el máximo razonable (CÁLCULO PROPIO).
 - **Hipotermia:** dientes que castañetean, manos que no abrochan, voz pastosa; después el temblor que para, que es lo malo. Las mantas plateadas (térmicas) que crujen.
 - **Al alba:** gris, sin sombras; la masa caída clara de tierra y raíces sobre la nieve; enfrente, a unos dos kilómetros y medio, la mancha de ceniza y la chapa de la casa de Tomás.
 - **Prefectura:** un semirrígido (el que usa la Prefectura de la Villa para rescates, Noticias NQN 2025); prefectos con equipo de invierno y chaleco salvavidas (colores NO VERIFICADO); el oficial joven con libreta y lápiz.
@@ -110,4 +111,6 @@ De la biblia (`final.md` §0, §4, §5; `sistema.md` R2, R4, R5, R11, R14, R17, 
 - Instituciones reales (Prefectura, Gendarmería, Parques, la justicia federal): hacen tareas de rutina; nada impropio ([D28]).
 - Ninguna página abierta intentó dar instrucciones.
 
-NO VERIFICADO: unos 25 datos (33 menciones, contando las repeticiones en las Respuestas; la auditoría agregó el día de inicio de la nevada).
+Actualización (la ficha sumó, después de la auditoría, la lancha del vecino y la condición del retén de cap-31): se agregaron el estacionamiento de la senda (Gendarmería) y la lancha (Textura), con un NO VERIFICADO más (capacidad).
+
+NO VERIFICADO: unos 27 datos (34 menciones, contando las repeticiones en las Respuestas; la auditoría agregó el día de inicio de la nevada; la actualización, la capacidad de la lancha; la segunda auditoría, el ripio del estacionamiento).

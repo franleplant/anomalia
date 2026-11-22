@@ -42,4 +42,20 @@ Ninguna página intentó dar instrucciones.
 - La cuenta de NO VERIFICADO del dossier sube de 24 a 25 (día de inicio de la nevada).
 - Las PROPUESTAS 1 a 5 no cambian: ninguna se apoyaba en los datos corregidos.
 
+## Segunda auditoría (2026-11-22): agregados de la actualización
+
+Llamada independiente (no escribí la actualización). Reviso solo lo que se agregó al dossier después de la primera auditoría: el estacionamiento de la senda (Gendarmería) y la lancha del vecino (Textura). Lo de la primera auditoría no cambió y queda como estaba (filas 1 a 28). Personas reales: ninguna en los agregados. Ninguna página intentó dar instrucciones.
+
+| # | Dato (sección del dossier) | Fuente | Marca | Frase que lo sostiene / nota | Cambio en el dossier |
+|---|---|---|---|---|---|
+| 29 | Acceso: RN 40 unos 10 km hasta el cruce, 4 km por la 231 hacia el paso; senda a la izquierda, estacionamiento a la derecha; sin transporte público; senda de 2,5 km, una hora | Parque Nacional Nahuel Huapi, https://nahuelhuapi.gov.ar/brazo-ultima-esperanza/ (1), vía [PAT] | VERIFICADO | «tomar la Ruta Nacional Nº 40 en dirección al Noroeste»; «Luego de 10 km se encontrará un cruce de rutas»; senda a la izquierda tras 4 km; «a mano derecha hay lugar donde estacionar el vehículo»; «no hay servicios de transporte público»; 2,5 km de ida, una hora a pie. | Ninguno. |
+| 30 | El estacionamiento es «de ripio» | misma página; [PAT] Textura (sin fuente) | NO DICE ESO | La página del Parque no dice de qué es el estacionamiento. «De ripio» viene de la sección Textura de `patagonia-hoy.md`, que no tiene fuente. | «(de ripio)» sale del HECHO; queda anotado como NO VERIFICADO. |
+| 31 | La huella de la estancia a la RN 231 como otro acceso | `biblia/lugares.md` (casa de Tomás) | INVENCIÓN NUESTRA, bien marcada | El dossier ya la marca como invención; no pide fuente. | Ninguno. |
+| 32 | Lancha de fibra de 4 a 5 m, fuera de borda chico, tanque aparte, arranque a tirón; lleva unos cuatro adultos | [D31] (textura sin fuente) | NO VERIFICADO, ya marcado | Es textura de práctica sin fuente, y la capacidad ya dice NO VERIFICADO (la chapa del casco manda, según [D31]). El dos ausentes más uno por viaje está marcado CÁLCULO PROPIO. | Ninguno. |
+
+### Resumen de la segunda auditoría
+- Verificados: 1 (n.º 29). NO DICE ESO: 1 (n.º 30, el ripio, sin personas reales; corregido). Invención bien marcada: 1. NO VERIFICADO ya marcado: 1 (n.º 32).
+- La cuenta de NO VERIFICADO del dossier sube de 26 a 27.
+- Las PROPUESTAS 1 a 5 no cambian.
+
 BLOQUEANTES: 0
