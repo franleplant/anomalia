@@ -1019,3 +1019,193 @@ Las truchas pararon, todas a la vez, colgadas, mirando la pared.
 —Yo tampoco pregunté —dijo Pedro.
 
 Lucía apoyó las dos manos en el acero, al lado del repasador, sin tocarlo. El acero estaba a la misma temperatura que el aire y le sacaba el calor de las palmas mucho más rápido.
+
+## Parte 5
+
+**Cómo avanzó la historia.** En el ahumadero Lucía cuenta doscientas sesenta y cuatro mantas y Nadia, recién llegada de Córdoba, se queda con una condición («Y nadie toca»); en el retén de Muelle de Piedra Lucía le pide a Ismael a los peregrinos sentados a los costados de la rampa hasta que llegue la jueza y le dice que lo de la cueva no se lleva a nadie, Ismael acepta «Testigos» y Funes se va con las camionetas por una huella; Gastón planta la estación magnética en lo del vecino y Tomás, dado de alta hace ocho días, se impone para llevarlos en la lancha; de noche Dekker traduce las hojas de Richter («Z nunca empujó nada»), Lucía raya en el croquis la franja de playa que queda bajo las cargas («Él es el seguro»), Pedro le promete a Malena que no lo va a tocar y le dice a Lucía que el sobre de 1997 se lo dio Olaciregui (cap-31). Desde la lancha apagada Pedro cuenta hombres sin mirar el casco mientras Tomás lo sigue de oído; Funes atraviesa sus faros en la huella; llegan las velas y los peregrinos se sientan dejando una línea vacía, Olaciregui ordena «Seguí», Kreimer está en la playa con la lapicera, el americano corta a tiros el cable del malacate, el casco baja por la línea vacía y Pedro entra al lago y lo para con la mano (cap-32). Lucía rechaza las tres ofertas (Olaciregui con Raúl rehabilitado, en cuya voz reconoce el «Ya está» de 1984; Caroline con Huntsville; Ismael con el Descenso), arma el relevo de diez minutos por mano con los fuegos detrás de la piedra blanca y entra primera; Gastón lleva la planilla; Caroline toca y queda ausente, Funes entra agarrado a la muñeca de Nadia con la piedra de Julián en el bolsillo, Kreimer deja la lapicera y toma un turno; a las 02.05 Olaciregui le agarra la muñeca a Ismael y queda ido en el agua, se pierde el seguro y el de los guantes sube a la ladera (cap-33). Estallan las cargas; Tomás pone la palma en el casco y el pulgar en el reloj de su padre, las piedras quedan en el aire y la ladera cae sobre la franja vacía; Pedro saca a Malena cargada, Lucía releva a Tomás, que muere en la playa del costado a las tres y cincuenta con el reloj parado en las dos y catorce; al alba Pedro, con hipotermia, se niega a irse hasta dar el parte («Voladura. Ponga voladura»), nombra a Olaciregui, y la grúa saca el casco con la mano de la mujer de Cosquín encima (cap-34). En la clínica, Pedro con la mano que no vuelve a cerrar y Malena culpando a Lucía; ante la jueza, en el galpón de Prefectura, Lucía confiesa la astilla desde mayo, los muertos de la cámara y la mentira del acta, deja el pasaporte y le da la astilla a Pedro para que la declare él; entierran a Tomás, Lucía se lleva a la Chola, la credencial ya no abre la barrera; visita a Kreimer, con cáncer de páncreas («¿Cuánto me cobró el turno?»), al otro día encuentra la cama deshecha, y le pide a la jueza una sesión con el elemento (cap-35). La Armada le prohíbe a Pedro el uniforme en actos y él deja vencer el descargo; en Los Tilos, Rosa le muestra que Javier dijo a las 02.14 del 23 de julio «Ya lo están mirando todos»; por videoconferencia nombra a Olaciregui como el que le dio la orden del sobre y declara la astilla como de su padre; frente a la Base le cuenta a Malena, que graba, la guardia de 1984 de espaldas al galpón de buzos, y le da todas sus notas para publicar (cap-36). Lucía no firma «agotamiento y confusión» a cambio de la credencial; la jueza le niega la sesión citando su planilla; con Nadia hace la cuenta de una cadena de ciento ochenta; llora contra la lápida de Raúl con Susana al lado; el sábado a la noche el prefecto de anteojos abre el pabellón sin que nadie se lo pida, Pedro hace guardia en la puerta mirando hacia adentro, y Lucía, de la mano de su madre a la cabeza de la cadena, pide lo que dijo en 2003, las noches de su padre y la diecisiete: ve a Hanna Lewin dictar los nombres y, al final, una mujer en una galería frente a una isla de piedra (cap-37). Al alba los de la cadena dictan doscientos once nombres; ante la jueza Pedro dice que el oficial abrió sin que nadie se lo pidiera y que sabían que estaba él; Lucía queda imputada y pasa diez días y once horas ausente en el hospital; al despertar busca en las fotocopias de Rosa el «28/3, 03.40»; en la caleta de su padre Pedro le da la astilla («Es tuya»), y en Mar del Plata, después del caldo en Los Tilos, duerme de corrido (cap-38). En Keetmanshoop la abuela de Abigail le pasa el nombre de la mujer de la galería y le prohíbe mandarlo; en los cien años de Javier, Abigail llama a su abuela con altavoz y Javier dice la palabra con chasquidos; Abigail la escribe en el cuaderno de Rosa, Lucía confiesa que sabe desde octubre que el chico era Vogel, y la pregunta de Abigail por la cara queda sin respuesta: el núcleo está bajo sello, en Lüderitz no se dormiría, y Lucía no puede salir del país (cap-99).
+
+### El mejor (cap-37)
+
+*Contexto: noche del sábado 19 de septiembre en el pabellón viejo, que el prefecto de anteojos abrió sin que nadie se lo pidiera; Pedro está en la puerta, los ciento ochenta de la playa llevan horas ausentes mirando el casco y Lucía anota sus regresos en el último cuaderno de su padre.*
+
+Lucía volvió a su colchoneta. Pasada la medianoche, en el cuaderno, las columnas se acortaron. Cuando dos seguidos de la misma fila volvieron en menos de un minuto, Lucía escribió el renglón con su letra, al lado del último de su padre, y cerró el cuaderno.
+
+—Ahora —dijo.
+
+Las colchonetas formaron cuatro filas que salían de un punto junto al casco. La gente se sentó de a uno, mano con mano, sin guantes, de espaldas al centro para no mirarlo. Ismael encabezó una fila. Dekker, sin su cuaderno, se sentó al principio de otra. Nadia y los voluntarios quedaron afuera, de pie, con las mantas térmicas abiertas, listos para acostar a cada uno de costado cuando soltara. Malena filmaba desde la pared, de costado, con el teléfono a la altura del pecho.
+
+Susana entró del brazo de un voluntario, se sentó en la colchoneta de la izquierda del casco y estiró la mano.
+
+Lucía le dio el cronómetro de su padre a Gastón.
+
+—Un cronómetro que no sea el mío —dijo.
+
+Gastón lo abrió y lo puso sobre la planilla, con la tapa para arriba. Lucía se sacó la campera y se la dio a Nadia. Se sentó entre el casco y Susana. Le tomó la mano a su madre, que estaba fría y apretaba. Con los ojos bajos, apoyó la palma desnuda en el casco.
+
+Estaba tibio.
+
+—Lo que yo dije en 2003, ante la comisión —dijo en voz alta, para que la oyeran las cuatro filas—. Las noches de mi padre, las primeras. Y la diecisiete. La chica de los nombres. Entera.
+
+En la puerta, Pedro la estaba mirando a ella.
+
+Soltó. La sala de la comisión tenía una mesa larga y una ventana al lago. Le picaba el cuello de la blusa, recién planchada. Un hombre de bigote escribía lo que ella decía. Decía, con una voz de veintidós años que no reconoció enseguida, que los cuadernos de su padre mostraban confusión y que lo había visto tomar de noche. Lo decía bien. Lo decía sin que le temblara nada.
+
+Una mano escribía una hora en el margen de un cuaderno: «02.40». Tenía una quemadura vieja en el nudillo del índice. Al lado del cuaderno había un vaso de agua, lleno hasta la mitad. La mano no temblaba. Escribía la hora en cada renglón, antes de cada cosa, y la luz de la cocina de Melipal era la de la madrugada.
+
+Frío en la cabeza rapada. Un cartón colgado del cuello que le raspaba el pecho al respirar. Le salía de la garganta una voz baja de muchacha, en un idioma y en otro. Antes del primer nombre dijo uno que era el suyo: Hanna Lewin, Breslau. Los dedos se iban cerrando de a uno.
+
+—*Tsvey. Dray.* Herschel Kupferberg, Bendin. Dwojra Halpern, Bendin. Weisz Margit, *huszonhat*, Debrecen. Klein Sándor, Ungvár. Mirla Grünspan, *dwadzieścia trzy*, Zawiercie. Szmul Kornblit, *piętnaście*, Olkusz. Jakob Mandel, Breslau. Rachela.
+
+A Rachela no le seguía ningún pueblo. La muchacha dejó el hueco por si llegaba y pasó a la otra. Entre dos nombres giró la cabeza hacia la de al lado, otra rapada con otro número, y le dijo en voz baja, para ella sola: «Es schreibt mit». Volvió a los nombres.
+
+El testigo guardaba el renglón que no cerraba, sin promediar ni limpiar. Guardaba la voz de la muchacha con la misma resolución que el vaso de agua de su padre y que el cuello de la blusa. A ella también la tenía entera. La tenía en la mesa larga, diciendo confusión, y la iba a tener esta noche, con la palma apoyada y la letra en las columnas de él.
+
+Los nombres seguían. Los pueblos cambiaban de lengua a mitad de una frase. Alguien, muy lejos, le apretaba la mano izquierda. La presión se fue. Ya no había manos.
+
+Había una galería de madera, alta, con las tablas grises de sal. La veía desde abajo, desde la altura de un chico. Contra la baranda, de espaldas, había una mujer a contraluz. Tenía las manos en la madera y cantaba bajo, en una lengua de golpes y de aire. Más allá estaba la bahía, con niebla baja sobre el agua.
+
+El viento le tiraba al chico sobre los ojos su propio pelo, muy rubio. La llamó. Dijo un nombre que tenía chasquidos, como agua que se corta, y Lucía lo oyó entero, con todos sus golpes. No sabía de quién era.
+
+La mujer no se dio vuelta. Detrás de ella, en la niebla, había una isla de piedra.
+
+### Representativo (cap-38)
+
+*Contexto: Lucía salió del hospital después de diez días y once horas ausente; imputada y sin pasaporte, maneja con Pedro, que no puede cerrar la mano sobre el volante, hasta la caleta de la costa de Río Negro donde Javier, de centinela, levantó la astilla.*
+
+Manejó Lucía, porque Pedro no podía cerrar la mano sobre el volante, en el auto que les prestó Gastón. Los papeles del alta iban en la guantera, junto al magnetómetro de mano.
+
+—Por si acaso —había dicho Gastón al darle las llaves—. No lo prendas. O prendelo, total.
+
+Salieron de Bariloche el sábado 3 a la mañana, con viento. Lucía manejaba con las dos manos, más abajo de la velocidad que Pedro le conocía. En las rodillas, Pedro llevaba la carta vieja del golfo, que ella había sacado de la guantera de su propio auto. En la meseta no servía de nada, y la había desplegado igual sobre las piernas.
+
+—Vas al estesudeste —le dijo, pasado Comallo.
+
+—Voy por la ruta.
+
+—La ruta va al estesudeste.
+
+—Entonces voy bien.
+
+Más adelante él le marcó una curva que no venía. Ella no contestó. Pasado Jacobacci, sin que él preguntara, le dijo que el viernes la había llamado la defensora: la fiscalía la había notificado de la imputación, y la audiencia iba a ser cuando ella pudiera estar sentada dos horas en una silla.
+
+—¿Y el pasaporte? —preguntó Pedro.
+
+—Lo tiene la fiscalía. Para ir a la costa de Río Negro no me lo pidió nadie.
+
+—Es el mismo país.
+
+—Eso me dijo la defensora. Con otra cara.
+
+En la radio dijeron que la crecida había tapado la boca del Brazo y que no se iba a excavar, por ahora.
+
+Lucía bajó el volumen.
+
+—Lo mismo dijo la jueza en julio, del casco —dijo—. Ya van dos.
+
+Pedro dobló la carta por un pliegue y la volvió a abrir.
+
+Cargaron nafta en Los Menucos, a media tarde. En el playón había señal. A Pedro le entró un correo de Malena, reenviado, con una línea de ella arriba: «Te lo traduje. Leelo vos». Abajo venía la respuesta de una historiadora del museo de Gross-Rosen, en Polonia, a la que Malena le había mandado las actas de la Lista. Pedro lo leyó en voz alta, de pie al lado del surtidor, mientras Lucía limpiaba el parabrisas.
+
+> Los pueblos, las edades y los períodos de los transportes son compatibles con lo documentado para los subcampos de mujeres. De ese subcampo no se conserva ninguna lista nominal. Lo más probable es que se perdiera en la evacuación de febrero de 1945.
+
+Lucía le pidió el teléfono, lo leyó y se lo devolvió.
+
+—Doscientas once —dijo.
+
+Fue al baño de la estación. Pedro volvió al auto con el teléfono, y el playero le preguntó si le cobraba a él.
+
+Llegaron a San Antonio Oeste de noche. El hotel daba a la bahía. Les tocó una pieza con dos camas, porque no quedaba otra, y Lucía dijo que le daba lo mismo, que a ella la habían dado vuelta cada dos horas durante once días.
+
+Pedro se despertó a la hora de siempre, de noche cerrada. Afuera, el agua de la bahía subía; la oía contra el muro. En la otra cama, de espaldas a él, Lucía hablaba bajo, con el teléfono cerca de la boca. Pedro tardó en entender que no hablaba con nadie. Dictaba.
+
+—Tomás Yáñez, 2026. Pedido: sostener. Duración del pedido: cuarenta y un minutos. Costo: excede.
+
+Calló. Se oyó el ruido del teléfono sobre la mesa de luz, y la respiración de ella, que tardó mucho en volverse la de alguien dormido. Pedro siguió con los ojos abiertos hasta que la ventana se puso gris. A la mañana no le dijo que la había oído.
+
+A la caleta llegaron por el desvío de ripio, a media mañana del domingo. Lucía estacionó arriba de la barranca, donde terminaba la huella. Había un cartel de área protegida, con la pintura comida por la sal, y nadie. En el acantilado, los agujeros de los loros estaban llenos. Entraban y salían en bandadas cortas, a los gritos.
+
+Bajaron por el ripio. Lucía se agarraba de él en los tramos sueltos; él le daba el brazo izquierdo. Abajo, la marea se iba rápido y dejaba la restinga al aire.
+
+Pedro buscó con la vista el lugar. Marca no había, pero él sabía mirar una costa por la carta y por el médano del este, y sabía dónde había estado parado un centinela de dieciocho años con un farol en la mano, de espaldas al mar, la noche en que se dio vuelta.
+
+—¿Por qué acá? —preguntó Lucía.
+
+—Porque acá la levantó él.
+
+Sacó del bolsillo de la campera el pañuelo de su padre, anudado, con la astilla adentro. Lucía no lo agarró.
+
+—Está declarada —dijo—. A nombre de tu papá.
+
+—En poder de la familia.
+
+—Entonces es de la familia.
+
+En el juzgado constaba así. Desde ese momento iba a constar mal, y Pedro lo sabía cuando se lo puso a ella en la mano.
+
+—Es tuya.
+
+Lucía no deshizo el nudo. Cerró la mano sobre la tela. Los loros pasaron otra vez por encima de los dos.
+
+—Tibia —dijo.
+
+—Tibia.
+
+### El más flojo (cap-99)
+
+*Contexto: cumpleaños de cien años de Javier en Los Tilos; Abigail, geofísica namibia, acaba de llamar con altavoz a su abuela junto a la silla, Javier dijo la palabra con chasquidos y la abuela niega habérsela dicho.*
+
+—Tráigalo, Rosa.
+
+Rosa fue a la guardia y volvió con un cuaderno de tapa azul igual al otro, ya lleno, con las hojas abombadas de tanta birome. Era el del año pasado. Lo abrió sobre la mesa y fue para atrás, buscando marzo. En octubre se detuvo un segundo y siguió. Lucía, que estaba al lado, alcanzó a leer el renglón de costado, en verde:
+
+«11/10, 13.30. Vino la doctora. Le hizo la venia. Comió todo».
+
+Rosa llegó a marzo y dejó el cuaderno abierto entre la torta y los dátiles. Puso el dedo en el renglón:
+
+«28/3, 03.40. Hizo un ruido con la lengua, como para llamar a un caballo. Lo repitió tres veces. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo».
+
+Malena lo tradujo al inglés tal como estaba, con la fecha y la hora. Abigail le habló al teléfono, que seguía abierto. En la mesa de al lado una residente pidió más torta y nadie se la dio. La abuela contestó algo largo, y Abigail lo escuchó entero antes de traducirlo.
+
+—Dice que lo escriba yo. No ustedes.
+
+Le pidió una birome a Rosa. Rosa sacó la verde del bolsillo y no se la dio enseguida. Miró a Javier, que había vuelto a la torta, y se la dio.
+
+Abigail se agachó sobre el cuaderno y escribió en el renglón de abajo, al lado de la descripción. Escribió dos palabras. Al principio de cada una había un signo que Lucía no había visto nunca adentro de una palabra: en la primera, algo como un signo de admiración sin el punto; en la segunda, dos rayas paralelas. Parecía puntuación metida donde no iba. Rosa se acercó a los signos, que no sabía leer.
+
+—Eso —dijo—. Eso es lo que dice.
+
+En el teléfono, la abuela cortó primero. Rosa recuperó la birome y, debajo de los signos, anotó la fecha y la hora.
+
+«2/3, 17.20».
+
+Rosa cerró el cuaderno. Lucía tenía esa palabra desde septiembre y no había buscado a nadie. En octubre había escrito en su registro lo único que tenía: «26°38′S 15°09′E. 1906. Un nombre». Después había encontrado al chico en las fotocopias de los memos de Malena, en un renglón: «E. Vogel, born Lüderitzbucht». El grado lo había puesto ella: el que trajo la piedra de Silesia era el del uniforme que había visto adentro.
+
+—La oí yo —dijo Lucía—. En septiembre. Al final, cuando ya no había nadie.
+
+Malena tradujo. Abigail no se movió: eso ya lo tenía.
+
+—No le vi la cara. Estaba de espaldas. La casa daba a la bahía de Lüderitzbucht. El chico que la llamaba se llamaba Vogel. Después fue oficial de las SS.
+
+Malena lo pasó al inglés sin buscar ninguna palabra. Las tenía preparadas.
+
+—Lo sé desde octubre —dijo Lucía.
+
+Malena tradujo eso también. Abigail no preguntó nada sobre Vogel. Repitió el apellido una vez, en voz baja, con la efe de los alemanes, y lo guardó.
+
+—¿Alguien le puede ver la cara?
+
+Malena empezó a traducir y se calló a la mitad. Lucía había entendido.
+
+Lucía miró a Javier. El único vivo que la había visto de frente tenía cien años y miraba la puerta. Pedro la miraba a ella, como en la cabaña antes de cada sesión.
+
+La cuenta era corta. Para verla había que estar ausente, y en esa sala la única que tenía con qué era ella. Con la astilla, fragmentos, si los daba. La cara entera, solo con la mano en el núcleo, y el núcleo estaba bajo sello.
+
+Abigail estaba de pie al lado de la silla vacía. El radiador, apagado desde diciembre, golpeó una vez en la pared.
+
+—Entonces allá —dijo Abigail, en el mismo inglés de antes—. En doce años Lüderitz va a estar más hondo que su Brazo hoy. Si el núcleo estuviera allá, no se dormiría. Y en Namibia ya hay quien pregunta por qué un testigo de nuestro genocidio está en la Argentina.
+
+Malena tradujo la última oración tal como era y no la suavizó. En la caleta, la única vez que lo vio, lo grabado se había mostrado entero en el lugar donde había pasado; aquella noche se había vivido y grabado en el mismo lugar. La galería se había vivido en Lüderitz y se había grabado en Silesia, en la mano de Vogel, años después. Cuál de los dos lugares contaba, no lo sabía. Si contaba el de la bahía, allá se vería entera. Era una cuenta que no podía hacer sin ir, y no podía salir del país.
+
+Javier, en su silla, miraba la puerta. Lucía buscó el pañuelo en el bolsillo. El nudo era el de la caleta, duro, y para llegar a la piedra le faltaba desatarlo.
+
+Lucía tenía la mano en el bolsillo, sobre la astilla, y la astilla estaba tibia.
