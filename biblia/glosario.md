@@ -540,6 +540,16 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la residente de los noventa y cuatro | la residente; «La residente de los noventa y cuatro» | la de la mesa de al lado en el deck de Los Tilos, que reparte alfajores de una caja de cartón y pregunta «¿Usted es la novia del capitán?» | cap-38 | sin nombre; Pedro: «Es la que maneja» |
 | pa | «pa» | Malena a Pedro, una vez: «—Tomá, pa.» | cap-38 | minúscula, sin comillas en el diálogo |
 | el feriado del 12 de octubre | «Era lunes, feriado» | el lunes 12 de octubre de 2026 | cap-38 | la página no nombra el feriado |
+| Abigail | Abigail | geofísica del Servicio Geológico de Namibia, de Keetmanshoop; vive en Windhoek desde los diecinueve; guarda el nombre de la mujer de la galería | cap-99 | sin apellido en página (Abigail Boois en `personajes.md`; el apellido no se usa en página: riesgo del dossier); habla inglés «de los informes», afrikáans con la abuela y la lengua de los chasquidos |
+| la abuela de Abigail | la abuela | la que guardaba el nombre; su abuela era la hermana chica que salió viva de la isla | cap-99 | sin nombre; minúscula |
+| Keetmanshoop | Keetmanshoop | el pueblo de Abigail y de su abuela, en Namibia; «el observatorio de Keetmanshoop» | cap-99 | — |
+| Windhoek | Windhoek | la capital de Namibia; el diario que levanta la nota; donde vive Abigail | cap-99 | — |
+| el Servicio Geológico de Namibia | el Servicio Geológico de Namibia | donde trabaja Abigail | cap-99 | mayúsculas como institución |
+| Lüderitz | Lüderitz | la ciudad de hoy en la bahía de Lüderitzbucht | cap-99 | «Lüderitzbucht» para 1906 y la infancia de Vogel; en boca de Abigail, «Lüderitz» (N-6 de v5: en la cabeza de Lucía, «se había vivido en Lüderitz», queda así en el texto cerrado) |
+| la lengua de los chasquidos | la lengua de los chasquidos | la lengua de la familia de Abigail | cap-99 | la página no la nombra (nama, en la biblia); el nombre de la mujer nunca se transcribe: «un signo de admiración sin el punto», «dos rayas paralelas» |
+| la peregrina | la peregrina; «a young pilgrim», «the pilgrim» | la peregrina joven del Umbral (cap-33), en la nota del diario de Windhoek | cap-99 | el testimonio, en inglés y en cursiva de bloque; la línea en castellano entre paréntesis |
+| los dátiles | «Son dátiles de mi pueblo» | el regalo de Abigail, en una caja de cartón con etiqueta de aduana | cap-99 | — |
+| la asociación | la asociación | la que dice que el testimonio es «de cuatro familias» | cap-99 | minúscula; sin nombre |
 
 ## Archivado: términos del texto de cap-08 a cap-15 de la primera escritura de la Parte Dos (`.thrash/parte-dos-v1/`)
 
