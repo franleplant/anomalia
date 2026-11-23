@@ -144,7 +144,7 @@ Se llevó la olla a la cocina. Cuando volvió, la teniente ya iba adelante por e
 
 —Usted dice eso y después entran todos.
 
-Su padre estaba en la pieza, en la silla vuelta hacia la ventana del lado del mar, aunque de ese lado había un paredón y un pedazo de cielo blanco. El viejo la vio y se enderezó contra el respaldo.
+Su padre estaba en la pieza, en la silla vuelta hacia la ventana del lado del mar, aunque de ese lado había un paredón y un pedazo de cielo blanco. El viejo la vio.
 
 —Puesto sin novedad —dijo.
 

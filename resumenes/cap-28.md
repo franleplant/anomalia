@@ -1,6 +1,6 @@
 # cap-28 — Boca arriba
 
-**POV:** Pedro. Sábado 11/7/2026 (banquina del puerto de Mar del Plata), domingo 12 (Los Tilos; el departamento) y lunes 13 (juzgado federal de la cordillera). Texto: v10.
+**POV:** Pedro. Sábado 11/7/2026 (banquina del puerto de Mar del Plata), domingo 12 (Los Tilos; el departamento) y lunes 13 (juzgado federal de la cordillera). Texto: v12 (v11 corta «y se enderezó contra el respaldo» del viejo en Los Tilos; v12, mecánico sin cambios).
 
 ## Qué pasa
 1. **La banquina.** Pedro prende el teléfono, apagado desde el domingo 5, y lo deja boca arriba en el banco. Oye a Tomás: «Lo mataron los que mandan al visitante». Una hora después llega la teniente Medina, de civil. Pedro le da la ficha «J. Freire. Testigo. Confiable» y el audio. Ella leyó la orden de clausura: tres cargas, «Con lo que haya adentro». El croquis: la ladera cae sobre la cámara y la playa. Ella le pasa el plan (papel y pendrive: barcaza, rampa, eslingas, malacate; sin fecha; entibado «Fin de mes») y una copia autenticada de este año del procedimiento de 1953. Condición: el lunes, ante la jueza, juntos. Pedro se guarda el teléfono prendido.
