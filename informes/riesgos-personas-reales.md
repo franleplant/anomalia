@@ -1,77 +1,205 @@
-# Riesgos: personas reales (modo riesgos, solo nombres)
+# Riesgos: personas reales (síntesis del relevo alfa)
 
-Investigador, 2026-11-02. Alcance de esta corrida: **solo los nombres inventados** de `biblia/personajes.md`, `biblia/facciones.md` y `biblia/lugares.md` ligados a un delito o a un encubrimiento (como autor, encubridor, cómplice o víctima con nombre). No se leyeron capítulos ni epígrafes (todavía no existen para esta fase); las secciones sobre personas reales en escena, documentos ficticios y citas quedan para el modo riesgos por Parte.
+Investigador, 2026-11-23. Síntesis de `informes/relevo-riesgos-alfa.md` (cuatro tramos: Partes Uno y Dos, Tres, Cuatro, Cinco con el epílogo; capítulos y epígrafes leídos completos por cada relevo), cotejada con `resumenes/`, `ledger.md` y `escaleta/plan-general.md`. La verificación de nombres inventados de la fase de diseño (2026-11-02) sigue abajo, en el Anexo, con las filas nuevas que agregaron los relevos.
 
-**Método.** Una búsqueda web por nombre, con el contexto que pide `personajes.md` §7 (lugar, institución, época). En los casos con más riesgo (la Armada en Mar del Plata, el U-530, la residencia) se abrió además la fuente primaria o de prensa con WebFetch. Criterio: si un nombre coincide con una persona o entidad real **del mismo lugar y la misma época**, el riesgo es **ALTO** (bloqueante). Una coincidencia parcial (mismo apellido raro en la misma institución, o un apellido casi igual al de un criminal real del mismo contexto) es **MEDIO**: no bloquea, pero se recomienda una decisión del arquitecto. Lo que no aparece en las búsquedas es **BAJO**.
+**Criterio.** ALTO: un nombre inventado coincide con una persona o entidad real del mismo lugar y época, o la novela le atribuye a una persona real un hecho grave falso sin que el texto ni la nota del autor lo desarmen. ALTO es bloqueante. MEDIO: no bloquea, pide una decisión o una línea en página y, siempre, la nota del autor. BAJO: registrado.
 
-**Límite.** Que una búsqueda no encuentre a nadie no prueba que no exista nadie con ese nombre: prueba que no hay una persona pública visible con ese nombre en ese contexto. En los apellidos muy comunes (Ibarra, Medina, Funes, Acosta, Brandt, Adler, Vogel) el control se hizo contra el contexto específico, no contra el apellido solo.
-
-**Fuentes.** "(abierta)" = página abierta con WebFetch en esta corrida. "(búsqueda)" = la URL apareció entre los resultados del buscador y se cita para mostrar qué devolvió; no se abrió entera.
+**Fuentes.** Las URL vienen de los relevos y de la corrida de diseño: "(abierta)" fue abierta con WebFetch; "(búsqueda)" apareció en resultados del buscador. Esta síntesis no hizo búsquedas nuevas. Ninguna página visitada en todo el relevo intentó dar instrucciones.
 
 ---
 
 ## Riesgos ALTOS
 
-Ninguno. Ningún nombre inventado coincide con una persona o entidad real del lugar y la época.
+Ninguno.
+
+**Condición:** M-B (Perón) pasa a ALTO si la beta no pone en página la línea que lo desarma (ver M-B).
 
 ---
 
-## Riesgos MEDIOS (no bloquean; recomiendo que el arquitecto decida)
+## Riesgos MEDIOS, por prioridad
 
-### M-1. Osvaldo Kreimer (topo de la Custodia en el CAB; expone a Raúl, filtra a Lucía)
-- **Hallazgo.** Hay un **Andrés Kreimer** real en la CNEA: subgerente de Tecnología y Aplicaciones de Aceleradores, premio Hatanaka 2024, ligado al programa de aceleradores del Centro Atómico Constituyentes (búsqueda: https://defonline.com.ar/ciencia-tecnologia/otorgan-una-prestigiosa-distincion-a-un-investigador-de-la-cnea/ (3)). No apareció ningún "Osvaldo Kreimer" físico en Bariloche (búsqueda "Osvaldo Kreimer" físico Bariloche, sin resultados).
-- **Por qué importa.** Kreimer es un apellido poco común y el personaje es físico de la CNEA que comete delitos en la CNEA (espía para una oficina clandestina, sabotea a un colega, impulsa una denuncia falsa). Además, el libro usa el Centro Atómico Constituyentes ("Constituyentes confirma"). Nombre de pila distinto y otro centro, así que no es una coincidencia; pero un lector de la comunidad nuclear argentina puede asociarlos.
-- **Mitigación.** Recomiendo renombrar a Osvaldo Kreimer con un apellido sin homónimos en la CNEA (verificarlo antes en la búsqueda). Si se mantiene, la nota del autor debe aclarar que no tiene relación con nadie real de la CNEA. Costo hoy: un reemplazo de texto.
+### M-B. Perón y "el General quiere que esto no haya existido nunca" (cap-00, cap-22)
+- **Qué hace la novela.** En noviembre de 1952 el hombre de civil (identificable en cap-22 como Zubiría, «la cara del oficial del capote con siete años más») dice «El General quiere que esto no haya existido nunca» antes de los fusilamientos de Vogel y del entierro en vida de Brandt. En cap-22 la frase llega por el objeto, que dentro de la novela no miente.
+- **Clasificación.** INVENCIÓN NUESTRA. Por la decisión del 2026-11-01/02, Perón nunca supo y "el General" es palabra de Zubiría. **Esa decisión no está en ninguna página del libro**: ni las Partes Tres a Cinco ni el epílogo la pagan (búsqueda de "General" y "Perón" en cap-31 a cap-99: cero; tampoco hay promesa en `ledger.md` ni en `escaleta/plan-general.md`).
+- **Riesgo.** Atribución falsa de una orden de asesinato a una persona real (fallecida, sin hijos; sensibilidad política más que legal). Es el único riesgo del libro que el texto no desarma.
+- **Mitigación (beta).** Una línea en página: en cap-22 o en la H-41 (o un papel del legajo de cap-18), que deje ver que Zubiría dice "el General" sabiendo que el General no sabe nada. Además, la nota del autor. **Si la beta no agrega la línea, esto es ALTO y bloquea.**
 
-### M-2. Konrad Pfister (físico de las SS que usa prisioneros numerados)
-- **Hallazgo.** No hay un físico ni un SS llamado Konrad Pfister. Sí existe un **Konrad (Kurt) Pfister (1895-1951)**, funcionario bávaro, escritor y compositor, con legado en el Stadtarchiv de Múnich (búsqueda: https://stadtarchiv.muenchen.de/scopeQuery/detail.aspx?ID=264021 (1)): otra fecha de nacimiento, otra profesión, sin vínculo con las SS. Y existe **Hermann Pister (1885-1948)**, SS-Oberführer y comandante de Buchenwald, criminal de guerra (búsqueda: https://en.wikipedia.org/wiki/Pister (3)).
-- **Por qué importa.** "Pfister" y "Pister" difieren en una letra, y los dos son SS a cargo de prisioneros. Un lector informado puede leer al personaje como un disfraz de Pister. No es difamación (Pister fue condenado), pero sí ruido: parece una alusión que la novela no quiere hacer, y el homónimo bávaro murió en 1951, cuando el personaje escribe el memo.
-- **Mitigación.** Opcional: elegir un apellido sin cercanía con comandantes de campos (verificar contra la lista de comandantes y de oficiales de las SS). Si se mantiene, nada en el libro debe asociarlo con Buchenwald. Como afecta también a la Fundación Pfister y a Caroline Pfister Wade, conviene decidirlo ahora.
+### M-1. Osvaldo Kreimer (homónimo de Andrés Kreimer, CNEA)
+- **Qué hace la novela.** Físico de la CNEA, traidor central: recibe en 1997 el sobre de la Armada (constancia con su nombre), corrige en rojo el informe que desacredita a Raúl, empuja a una alumna a una comisión interna en 2003, guarda la H-41 y los cuadernos robados, filtra a Lucía (cap-24 a cap-30); queda imputado en una causa federal, con cáncer de páncreas, y muere bajo custodia (cap-32 a cap-37).
+- **Hallazgo.** Andrés Kreimer, subgerente de Tecnología y Aplicaciones de Aceleradores de la CNEA, Centro Atómico Constituyentes, premio Hatanaka 2024 (búsqueda: https://defonline.com.ar/ciencia-tecnologia/otorgan-una-prestigiosa-distincion-a-un-investigador-de-la-cnea/ (3)). Apellido poco común, misma institución, y el libro usa Constituyentes.
+- **Riesgo.** MEDIO alto: un lector de la comunidad nuclear asocia el apellido con un delito sostenido durante treinta años.
+- **Mitigación.** **Renombrar antes de la beta** (reemplazo de texto en capítulos, epígrafes, biblia, ledger y resúmenes), con búsqueda previa del apellido nuevo ("<apellido> CNEA", "<apellido> físico Bariloche"). Si se mantiene, la nota del autor aclara que no tiene relación con nadie de la CNEA.
+
+### M-2. Konrad Pfister (a una letra de Hermann Pister, comandante de Buchenwald)
+- **Qué hace la novela.** Físico SS cuyo protocolo usa *Häftlinge* como «personal de operación» (cap-26), con la ficha de la Nr. 17 y la norma *Nicht ansehen*; «Pionero en la anulación de la inercia» en la página de la fundación (cap-19); su nieta Caroline dirige Wade Meridian y la Fundación Pfister (cap-10 a cap-37).
+- **Hallazgo.** Hermann Pister (1885-1948), SS-Oberführer, comandante de Buchenwald, condenado (búsqueda: https://en.wikipedia.org/wiki/Pister (3)). Fundaciones Pfister reales en Suiza con otros fines (búsqueda: https://www.fundraiso.com/en/organisations/margrit-pfister-und-armin-meyer-stiftung (4)).
+- **Riesgo.** Alusión no buscada a un criminal real y confusión con fundaciones reales. Ningún campo real se liga a Pfister en todo el libro (Silesia, sin subcampo; Buchenwald nunca aparece): bien.
+- **Mitigación.** Decidir el apellido antes de la beta (recomiendo renombrar; cuesta más que en diseño, sigue siendo un reemplazo de texto). Si se mantiene: «Fundación Pfister para la Ciencia» (Huntsville) al menos una vez, y nada que lo asocie con Buchenwald.
+
+### M-F. Nombres de víctimas (cap-26, cap-37, cap-38; Lista de 211 en cap-99)
+- **Qué hace la novela.** Doce víctimas con nombre, edad y pueblo en el protocolo de Pfister (cap-26: Grünspan, Mirla, 23, Zawiercie; Fekete, Imre, 31, Munkács; Kupferberg, Herschel, 52, Będzin; Rosenzweig, Estera, 16, Chrzanów; Weisz, Margit, 26, Debrecen; Blumenfeld, Abram, 44, Olkusz; Halpern, Dwojra, 20, Będzin; Klein, Sándor, 35, Ungvár; Szpiro, Chaja, 18, Dąbrowa; Mandel, Jakob, 61, Breslau; Gelbart, Lejb, 47, Czeladź; Roth, Ilona, 22, Szatmár), más **Szmul Kornblit, 15, Olkusz** y Rachela (cap-37), y Hanna Lewin, Breslau, n. 1925, «Nr. 17 … 9.2.45. a.d.F.e.».
+- **Clasificación.** INVENCIÓN NUESTRA sobre HECHO de fondo (deportaciones de Zagłębie y de Hungría; *auf der Flucht erschossen* es eufemismo real de época, no cita). El subcampo de Gross-Rosen no se nombra nunca: bien.
+- **Riesgo.** Ofensa a víctimas y descendientes si nombre + edad + pueblo coinciden con una víctima registrada. Búsquedas sin coincidencia exacta (Estera Rosenzweig de Yad Vashem es de Cracovia, n. 1864: https://collections.yadvashem.org/en/names/10583958 (1), búsqueda; Margit Weisz deportada de Újpest: https://centropa.org/de/print/pdf/node/78783 (3), búsqueda; Kornblit no figura en el estudio de Kocjan sobre Olkusz: https://olkuscyzydzi.pl/wp-content/uploads/2025/03/Kocjan-Krzysztof-Jewish-Olkusz-Buchowieckiego.pdf (2-3), búsqueda; Kupferberg en Będzin tiene una homónima parcial, Rywka). La base de nombres de Yad Vashem no se puede consultar desde acá (JavaScript): **NO VERIFICADO**.
+- **Mitigación (antes de la beta).** Buscar a mano en Yad Vashem y Arolsen las trece combinaciones y Lewin + Breslau + 1925; si alguna coincide en nombre y pueblo, cambiar el nombre de pila. La nota del autor declara que los nombres (y los 211) son inventados en homenaje; nunca en boca de un personaje (decisión 2026-11-02).
+
+### M-E. El comandante y la tripulación reales del U-530 (epígrafes de la Parte Cuatro; cap-26, cap-27, cap-30)
+- **Qué hace la novela.** La bitácora inventada de Dalldorf dice que el comandante dejó de llevar el diario, que viajaban dos pasajeros y un cajón y que se desembarcó carga y un tripulante la noche del 6/7/1945 («De Horten salimos 56 … En el puerto vamos a ser 54»). Una declaración inventada de la Armada («fs. 6») hace decir a un tripulante que hubo carga desembarcada; Malena la publica (cap-30).
+- **Clasificación.** HECHO de fondo (rendición del 10/7/1945, 54 hombres, interrogatorios: `investigacion/u-boats.md`); el desembarco es LEYENDA convertida en INVENCIÓN NUESTRA. Dalldorf, Adler, Brandt y el Doktor son inventados (ver Anexo).
+- **Riesgo.** El comandante no tiene nombre ni habla, pero es identificable: Otto Wermuth. La novela le atribuye, por implicación, mentir a la Armada Argentina y encubrir un desembarco; igual, en grupo, a una tripulación con nombres públicos. Familia de Wermuth: **NO VERIFICADO**.
+- **Mitigación.** Ningún capítulo nombra a Wermuth ni a un tripulante real (cumplido en todo el libro: mantenerlo). La nota del autor: no existe bitácora de un navegante, la declaración «fs. 6» es inventada, las declaraciones reales no hablan de pasajeros ni de carga, los tripulantes con nombre son ficticios.
+
+### M-A. Ronald Richter: notas de laboratorio ficticias (epígrafes de la Parte Dos; cap-31; cap-36)
+- **Qué hace la novela.** Notas en primera persona, 1949-1952: el material Z, la bola suspendida, la muchacha que dice «H. L.», Z oculto en el comunicado del 24/3/1951, el pozo llenado por él y «Me piden que escriba que fue un error mío. Fue un error mío, el del arco» (8.9.52). En cap-31 Dekker traduce once hojas más; en cap-36 Pedro entrega hojas manuscritas a la jueza.
+- **Clasificación.** INVENCIÓN NUESTRA colgada de HECHOS (anuncio del 24/3/1951; comisión del 5 al 8/9/1952; pozo rellenado en marzo de 1951: `investigacion/huemul.md`).
+- **Bien resuelto.** La comisión «lo midió bien» y Lucía: «La comisión tenía razón. Richter también vio algo» (cap-31): no se acusa a Balseiro, Báncora, Beninson, Gamba ni Bussolini. Ni González ni Iraolagoitía aparecen. No hay frases reales de Richter en las notas.
+- **Riesgo.** Le atribuye a una persona real fallecida (con posibles descendientes, **NO VERIFICADO**) una admisión de error que nunca hizo, en un formato verosímil.
+- **Mitigación.** Nota del autor: no existe ningún cuaderno de Richter con ese contenido, Richter nunca admitió error, la comisión de 1952 dijo la verdad. Opcional: que el sujeto de «Me piden» no pueda leerse como la comisión.
+
+### M-C. Casa Inalco y los memos inventados del FBI (Parte Uno; cap-05, cap-06, cap-20, cap-26, cap-29)
+- **Qué hace la novela.** Memos del File BA-412 firmados por R. J. Teague ponen a «a high personage» en «the house known locally as Inalco», un cajón «los muebles del Führer» en 1949 y, en cap-20, «a man answering the description of HITLER … on the pier» de la casa. El portal de cap-05 y la panadera de cap-06 repiten la leyenda pública.
+- **Clasificación.** Hitler en Inalco es LEYENDA (Basti, *Grey Wolf*, *Hunting Hitler*). Los memos son INVENCIÓN NUESTRA: los documentos reales del FBI no nombran Bariloche ni Inalco (`investigacion/nazis-en-argentina.md`; `escaleta/plan-general.md` l. 272 lo pide declarar). Dentro de la novela, cap-26 y cap-30 desarman la leyenda: MARINO era el señuelo de Zubiría.
+- **Riesgo.** La casa existe y tuvo dueños reales con descendientes (NO VERIFICADO quiénes, más allá de García Merou y Jorge Antonio). Ningún dueño se nombra en todo el libro: bien.
+- **Mitigación.** Nota del autor: memos y firmante inventados, los archivos reales del FBI no mencionan Inalco ni Bariloche, ninguna prueba sobre la casa ni sus dueños. Ningún capítulo nombra a un dueño.
+
+### M-D. Instituciones reales que encubren delitos: Armada Argentina, CNEA y otras
+- **Armada.** La Custodia (oficina clandestina inventada), el S.I.N. como sigla real, el legajo de Zubiría con la orden de 1953 de volar la galería «Con lo que haya adentro» (cap-18), vigilancia sin orden judicial, el suboficial que golpea y asalta (cap-02 a cap-12), el comunicado ficticio en «el sitio de la Armada» sobre la «desorientación» de Pedro (cap-18 a cap-20), la resolución que le prohíbe el uniforme (cap-36). Ningún marino real con nombre; las causas de lesa humanidad de la Base solo como «tres juicios» que cubrió Malena.
+- **CNEA / CAB.** Retiro de la H-41, denuncia y suspensión de Lucía, colaboración de 1997 con la oficina naval, la retractación que ofrece un gerente sin nombre (cap-37). Personas inventadas; se lee con M-1.
+- **Otras.** Cancillería con nota de la embajada de EE. UU. (cap-35, cap-37), Prefectura (un oficial sin nombre rompe una faja; la fuerza lo sumaria), Policía del Neuquén (acta «estufa a leña», cap-23). Contrapesos institucionales en página: la teniente Medina, la jueza, Parques Nacionales, Gendarmería.
+- **Riesgo.** Institucional, no individual. MEDIO por la combinación Armada + inteligencia naval + Mar del Plata.
+- **Mitigación.** Nota del autor: la Custodia, Olaciregui, el suboficial, los funcionarios del Centro y todos los documentos oficiales del libro son inventados; la novela no describe a ninguna persona real de la Armada ni de la CNEA.
+
+### M-G. Museo Gross-Rosen: una historiadora inventada confirma la Lista (cap-38)
+- **Qué hace la novela.** «Una historiadora del museo de Gross-Rosen» escribe que pueblos, edades y transportes «son compatibles con lo documentado para los subcampos de mujeres» y que «de ese subcampo no se conserva ninguna lista nominal».
+- **Clasificación.** Museo real (gross-rosen.eu, `dossiers/cap-38.md`, nivel 1); historiadora y correo, INVENCIÓN NUESTRA. El patrón es cierto (USHMM, `dossiers/cap-37.md`); la pérdida general de registros es NO VERIFICADO y de algunos subcampos sí quedan listas (Parschnitz): la frase se sostiene solo porque el subcampo no tiene nombre.
+- **Riesgo.** Un museo real aparece avalando un documento ficticio. MEDIO-BAJO.
+- **Mitigación.** El subcampo no se nombra nunca, tampoco en la nota del autor; la nota declara que la historiadora y su correo son inventados y que el museo no examinó ninguna lista.
 
 ---
 
-## Riesgos BAJOS (sin coincidencia en el lugar y la época)
+## Riesgos BAJOS (resumen; el detalle por capítulo está en el relevo)
 
-| nombre (papel en el delito o el encubrimiento) | búsqueda y contexto | resultado | riesgo |
+| quién o qué | dónde | clasificación | nota |
 |---|---|---|---|
-| **Ernesto Olaciregui** (jefe de la Custodia; contraalmirante (R); inteligencia en la Base Naval Mar del Plata 1977-1980; preso) | "Olaciregui Armada Argentina contraalmirante"; "Olaciregui lesa humanidad Mar del Plata Base Naval"; "Olaciregui apellido Argentina militar marino" | Ningún oficial naval con ese apellido. Revisé las listas de imputados y condenados de las causas Base Naval: no aparece ni Olaciregui ni ninguno de los apellidos del elenco naval (Ibarra, Medina, Freire, Zubiría). Imputados: Arrillaga, Lombardo, Marino, Guiñazú, Lodigiani, Ortiz, Falcke, Robelo, Rioja, Bujedo, Forbice, Mosqueda, Silva, Pertusio (R. y L.), Racedo, Máspero (abierta: https://www.lacapitalmdp.com/condenan-a-12-represores-por-la-causa-base-naval/ (3); abierta: https://www.andaragencia.org/?p=12901 (3)) | BAJO |
-| **Néstor Ibarra** (suboficial mayor (R), artificiero; incendia una casa; aplica la clausura) | "Néstor Ibarra" suboficial Armada | Sin coincidencias en la Armada Argentina; ausente de las causas Base Naval (ver arriba) | BAJO |
-| **Valeria Medina** (teniente de navío; rastrea teléfonos para la Custodia) | "Valeria Medina" teniente de navío Armada Argentina | Sin coincidencias | BAJO |
-| **Pedro Freire** (guardia en la puerta del galpón de buzos, 1984; encubrimiento por omisión) | "Pedro Freire" capitán de navío Armada Argentina Mar del Plata | Sin coincidencias; ausente de las causas Base Naval | BAJO |
-| **Javier Freire** (firma un parte falso en 1945) | cubierto por las búsquedas de Freire y de la Base | Sin coincidencias | BAJO |
-| **Aurelio Zubiría** (capitán de corbeta de Informaciones Navales 1944-1945; asesinatos de 1952 y 1953; funda la Custodia) | "Aurelio Zubiría" Armada; "Zubiría capitán de corbeta Armada 1945 Informaciones Navales" | Ningún marino argentino con ese nombre. Hay Zubirías reales en otros países y épocas: Alberto Fermín Zubiría, político uruguayo; Luis María de Ybarra y Zubiría, español (búsqueda: https://en.wikipedia.org/wiki/Alberto_Ferm%C3%ADn_Zubir%C3%ADa (3)). Ninguno es naval ni argentino de 1945 | BAJO |
-| **Archivo Especial 45 / la Custodia** (oficina clandestina) | "Archivo Especial 45" | Sin coincidencias | BAJO |
-| **Ewald Vogel** (SS-Sturmbannführer n. 1901 en Lüderitzbucht; manda fusilamientos) | "Ewald Vogel" SS | Solo un **Friedrich Ewald Vogel**, n. 18/11/1919 en Annaburg, condecorado con la Nahkampfspange en Oro (búsqueda: https://www.tracesofwar.com/persons/9207/Vogel-Ewald.htm (4); la página devolvió 403 al abrirla). Otra fecha y otro lugar de nacimiento, otro rango y ningún vínculo con campos | BAJO |
-| **Prüfgruppe Z** (unidad que usa prisioneros) | "Prüfgruppe Z" | Sin coincidencias (solo "Prüfgruppe" como término administrativo moderno) | BAJO |
-| **Ulrich Dalldorf** (navegante del U-530; entrega el cuaderno: testigo, no autor) | Ya verificado como apellido en `decisiones.md` (2026-11-01). Ahora, contra la tripulación conocida del U-530 | El informe de interrogatorio del U-530 nombra solo a Wermuth, Lange, Schafer, Koch y Krempl (abierta: https://uboatarchive.net/U-530A/U-530INT.htm (1)). La tripulación nombrada en otras fuentes incluye a Gäng, Rieder y Schäfer (búsqueda: https://www.tracesofwar.com/persons/14487/Gäng-Alfred-U-530.htm (4)) | BAJO |
-| **Werner Brandt; Emil Adler** (tripulantes del U-530; Brandt, custodio forzado y víctima) | "Werner Brandt" OR "Emil Adler" U-530 | Ninguno aparece en la tripulación conocida del U-530 (fuentes de la fila anterior). Ojo: la tripulación (54 hombres) no está publicada entera; la nota del autor debe decir que los tripulantes con nombre son ficticios | BAJO |
-| **Hanna Lewin** (víctima: judía de Breslau, "operadora Nr. 17", fusilada el 9/2/1945) | "Hanna Lewin" Breslau Holocaust | Existe una **Hanna Lewin, de soltera Steinberg**, n. 1883 en Berlín, deportada en 1944 a Theresienstadt y asesinada en Auschwitz (Stolperstein, búsqueda: https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/stolpersteine/artikel.362032.php (1)), y una sobreviviente entrevistada por el USHMM en 1991. Ninguna es de Breslau ni nació en 1925, y ninguna murió en Gross-Rosen. Es un nombre judío alemán común: puede haber víctimas homónimas en las bases de Yad Vashem | BAJO; ver nota |
-| **Caroline Pfister Wade** (presidenta de un contratista; soborno, ataque, encubrimiento) | "Caroline Wade" Huntsville defense contractor CEO | Sin coincidencias. Existe **Mitchell Wade**, contratista de defensa condenado en el caso Cunningham (MZM Inc., Washington), sin vínculo con Huntsville (búsqueda: https://en.wikipedia.org/wiki/Mitchell_Wade (3)). Solo comparte el apellido, que es común | BAJO |
-| **Wade Meridian Systems** (contratista de Huntsville) | "Wade Meridian" Huntsville | Ninguna empresa con ese nombre. Hay homónimos geográficos: Huntsville Meridian (hito de agrimensura), Wade Mountain, Meridianville | BAJO |
-| **Fundación Pfister para la Ciencia** | "Pfister Foundation" OR "Fundación Pfister" science | Ninguna fundación científica con ese nombre. Existen fundaciones suizas y estadounidenses de apellido Pfister con otros fines (cultura, social, arte): Margrit Pfister und Armin Meyer Stiftung, F.G. Pfister Kultur- und Sozialstiftung, M & I Pfister Foundation (búsqueda: https://www.fundraiso.com/en/organisations/margrit-pfister-und-armin-meyer-stiftung (4)). La más cercana financia "investigación y ciencia" en Suiza. Fuera del contexto (Paperclip, defensa, Huntsville) | BAJO; ver nota |
-| **Glenn Hollis** (seguridad privada; embiste un auto, ataca) | "Glenn Hollis" security contractor Army | Solo Glenn Hollis Lundell (1926-2021), recursos humanos en Alaska | BAJO |
-| **Owen Dekker** (físico de Wade; desertor, testigo) | "Owen Dekker" physicist | Sin coincidencias (hay físicos neerlandeses de apellido Dekker: Cees, Nynke, Hans) | BAJO |
-| **Ismael Cejas** (líder del Umbral; no denuncia una desaparición) | "Ismael Cejas" Capilla del Monte OR Uritorco OR Cosquín | Sin coincidencias | BAJO |
-| **Comunidad del Umbral** (grupo que se radicaliza y se arma) | "Comunidad del Umbral" Capilla del Monte | Sin coincidencias. En Capilla del Monte existe una "Comunidad-Luz de la Hermandad" (búsqueda: https://mensajerosdivinos.org/es/printpdf/9473 (4)): otro nombre, sin parecido | BAJO |
-| **Sergio Funes** (ex gendarme exonerado; jefe armado del Umbral) | "Sergio Funes" gendarme | Sin coincidencias en Gendarmería | BAJO |
-| **Gottlieb Dörr** (estanciero informante; mantiene a fugitivos SS; lote pantalla) | "Gottlieb Dörr" OR "Gottlieb Dorr" Argentina estancia Nahuel Huapi | Sin coincidencias | BAJO |
-| **Hugo Iriarte** (cava sin permiso cerca de Inalco) | "Hugo Iriarte" Necochea museo submarino | Sin coincidencias. En Necochea, lo real es el hallazgo de 2022-2024 del grupo Eslabón Perdido (búsqueda: https://en.mercopress.com/2024/04/18/expedition-confirms-wreck-in-argentine-waters-is-a-submarine (3)); el museo de Iriarte no debe parecerse a ese grupo | BAJO |
-| **Tomás y Anselmo Yáñez** (testigos; Anselmo, víctima) | "Yáñez" lanchero Villa La Angostura Nahuel Huapi | Sin coincidencias con lancheros ni familias públicas del pueblo | BAJO |
-| **Lucía, Raúl y Susana Etchart** (Lucía declara contra su padre; Raúl, víctima de descrédito) | "Etchart" Centro Atómico Bariloche CNEA físico | Sin coincidencias en el CAB, la CNEA ni el Balseiro | BAJO |
-| **Gastón Quiroga** (sospechoso falso) | "Gastón Quiroga" geofísico OR Bariloche OR magnetismo | Sin coincidencias (hay un D. Quiroga en paleomagnetismo de Tierra del Fuego, sin nombre de pila confirmado y en otra región) | BAJO |
-| **Residencia Los Tilos** (no comete delito; se controla por pedido de `lugares.md` §7.3) | "Residencia Los Tilos" Mar del Plata geriátrico | Ninguna residencia con ese nombre en Mar del Plata (hay una en Barcelona). El caso de maltrato real de julio de 2026 en Mar del Plata es el geriátrico "David", entre Deán Funes y Rivadavia (abierta: https://www.canal26.com/policiales/2026/07/31/maltrato-en-un-geriatrico-de-mar-del-plata-clausuraron-la-residencia-en-la-que-un-cuidador-agredio-a-dos-ancianas/ (3)): sin relación | BAJO |
-
-Sin búsqueda propia, por no estar ligados a un delito ni a un encubrimiento: Rosa Benítez, Montiel, Silvia Ortúzar, Amparo Nogueira, Facundo Tello, Malena Freire, Nadia y Julián Acosta (víctimas sin crimen atribuido a terceros con nombre), Abigail Boois y *La Sonda*. Si el modo riesgos por Parte los usa en un contexto delictivo, se buscan entonces.
+| **R. J. Teague**, agregado legal ficticio | epígrafes Parte Uno | INVENCIÓN NUESTRA | Sin coincidencias; el agregado real del período era Francis Crosby (búsqueda: https://www.fbi.gov/news/stories/special-intelligence-service-in-argentina-during-wwii (1); 403 al abrirla). Nota del autor. |
+| **MARINO** (clave) | epígrafes Parte Uno; cap-20, cap-26, cap-30 | INVENCIÓN NUESTRA | Homónimo con un imputado de las causas Base Naval, sin contexto común (1945 contra 1976-83). |
+| **Tripulación del U-530 interrogada** (sin nombres) | epígrafe cap-03 | INVENCIÓN sobre HECHO | Ver M-E. |
+| **U-977, «16 men missing»** | epígrafe cap-02; cap-12; cap-30 | LEYENDA corregida en página con el HECHO (Holsenöy) | Bien resuelto. |
+| **Perón, 24/3/1951** | cap-00; epígrafe cap-12 | HECHO (fecha, lugar, frase) | Perón no habla. «con mis palabras» es invención (M-A). |
+| **Hitler / «el personaje»** | memos; cap-05, cap-12 | LEYENDA atribuida | El narrador nunca la afirma. |
+| **Hanna Lewin, H. L., la muchacha 17** | cap-02 a cap-38 | INVENCIÓN NUESTRA | Trato sobrio; ver M-F por homónimas. |
+| **Shark Island, Lüderitz 1906; familia nama de Keetmanshoop (Abigail, la abuela, la tía abuela)** | epígrafe cap-00; cap-11, cap-26, cap-33, cap-37, cap-99 | HECHO de fondo (campo 1905-1907; nama en la isla desde septiembre de 1906); grabación, familia y cesión de presas a casas de oficiales, INVENCIÓN | Trato respetuoso; el nombre de la víctima no se transcribe; el apellido de la familia no aparece (que siga así). La cesión de 1906 es NO VERIFICADO como práctica: la nota del autor la marca invención y nombra el genocidio herero y nama con fuente. |
+| **«una canción de negros»** | epígrafe cap-27 | INVENCIÓN | Insulto en boca del SS; el texto lo juzga. |
+| **Galpón de Buzos Tácticos, 28/6/1984** | cap-36; epígrafe cap-36 | HECHO de fondo (la CONADEP fotografió el galpón, reconocido por un testigo: `dossiers/cap-36.md`, nivel 1); la guardia de Pedro, la orden y el parte, INVENCIÓN | El testigo real no se nombra ni se cita: bien. Que fuera «un hombre» es NO VERIFICADO (las fuentes dicen «un testigo»): conviene «un testigo» o confirmarlo. Condenados de 2016 ausentes: bien. Nota del autor. |
+| **«el muchacho de la persiana», 1984** | cap-30 | INVENCIÓN | No copia un caso real con nombre. |
+| **Erik Lagerström, carta de 1688 (Falun)** | cap-15 | INVENCIÓN presumible; el derrumbe de 1687 es real | Sin coincidencias. Origen de la carta NO VERIFICADO: si es inventada, la nota del autor no la cita como fuente. |
+| **Hugo Iriarte y su museo de Necochea** | cap-12, cap-36 | INVENCIÓN | No se parece al grupo Eslabón Perdido (búsqueda: https://en.mercopress.com/2022/10/18/german-wwii-sunken-submarine-found-off-necochea (3)). El filósofo del podcast queda sin nombre (Jorjani): bien. |
+| **Julián Acosta muerto en el Uritorco** | cap-17, cap-19, cap-22, cap-38; epígrafe cap-33 | INVENCIÓN en lugar real | No coincide con casos reales (hombres de 59 y 62 años en el sendero: https://www.lanacion.com.ar/seguridad/cordoba-un-turista-porteno-murio-mientras-subia-el-cerro-uritorco-nid29112022 (3), búsqueda). Trato sobrio. |
+| **Comunidad del Umbral armada; Sergio Funes; Ismael** | cap-17 a cap-30 | INVENCIÓN | Sin coincidencias; que ningún rasgo copie a un grupo real de Capilla del Monte. |
+| **Bomberos, ETAC, comisaría de Capilla del Monte, fiscal de Cruz del Eje** | cap-19 | institucional, sin nombres | Conducta no delictiva. |
+| **Sociedad pantalla de la obra del Brazo Última Esperanza** | cap-16, cap-21 a cap-23 | INVENCIÓN, sin nombre | Si recibe nombre, buscarlo. |
+| **Jueza federal (Zapala), secretaria, fiscalía de Bariloche, defensora** | cap-28 a cap-38 | INVENCIÓN en instituciones reales | Sin nombre ni rasgos personales: mantenerlo (la jueza real es identificable por cargo). |
+| **Hospitales (San Antonio Oeste, Villa La Angostura, Bariloche), Los Tilos** | cap-18, cap-24, cap-27, cap-28, cap-38 | INVENCIÓN en lugares reales | Sin nombre propio; la filtración clínica de cap-18 no se atribuye al hospital (que se lea como obra de la Custodia). |
+| **Senado de EE. UU.; Comisión de Defensa Nacional de Diputados** | cap-36, cap-37 | INVENCIÓN en instituciones reales | Sin legisladores con nombre. |
+| **Servicio Geológico de Namibia; observatorio de Keetmanshoop; Hermanus; «un diario de Windhoek»; «la asociación»** | cap-37, cap-99 | instituciones reales con datos inventados; medio y asociación sin nombre | No usar *The Namibian* ni la Nama Traditional Leaders Association. |
+| **Obra social militar disuelta (DNU 88/2026)**; **centenario y rumor de venta de la Base** | cap-02; cap-18 | HECHO (`investigacion/patagonia-hoy.md`, auditado) | Sin funcionarios nombrados. |
+| **«Yacimiento Huemul (Mendoza)»**; Instituto Balseiro; Puyehue | cap-16, cap-22 | HECHO de fondo | Sin personas. |
+| **Elenco inventado restante** (Zubiría, Olaciregui, «el de los guantes», Ibarra, Medina, Basualdo, Montiel, Garmendia, Rosa, Quiroga, Facundo, Tomás y Anselmo Yáñez, Etchart, Dekker, Hollis, Caroline Pfister Wade, Wade Meridian, La Sonda, Dörr, Vogel, Dalldorf, Brandt, Adler) | todo el libro | INVENCIÓN NUESTRA | Verificados sin coincidencia (Anexo). «El de los guantes» sin nombre: mantenerlo. |
 
 ---
 
-## Notas
+## Documentos ficticios atribuidos a personas u organismos reales
 
-- **Hanna Lewin.** El riesgo con una víctima no es la difamación sino la ofensa: que un descendiente encuentre a su abuela en un libro con un pasado inventado. El nombre no coincide con ninguna víctima documentada de Breslau nacida en 1925 que haya aparecido en las búsquedas, pero no consulté a fondo la base de nombres de Yad Vashem (NO VERIFICADO). Antes de la nota del autor, conviene buscar "Lewin" + "Breslau" + 1925 en Yad Vashem y en el Arolsen Archives, y la nota debe declarar que Hanna Lewin y los 211 nombres recitados son inventados.
-- **Fundación Pfister.** Si se mantiene el apellido, que el libro diga siempre "Fundación Pfister para la Ciencia" con sede en Huntsville, para que no se confunda con las fundaciones suizas reales.
-- **Kreimer y Pfister** (M-1 y M-2) son las dos decisiones que recomiendo tomar antes de cerrar el diseño: renombrar ahora cuesta un reemplazo de texto (`personajes.md` §0).
-- Ninguna página visitada intentó dar instrucciones.
+Todos inventados; la nota del autor debe declararlos uno por uno, para que ninguno se confunda con un documento real.
 
-NO VERIFICADO: 1 (homónimos de Hanna Lewin en Yad Vashem).
+| documento | dónde | atribuido a | riesgo |
+|---|---|---|---|
+| Notas de laboratorio de Richter; once hojas; hojas entregadas a la jueza | epígrafes Parte Dos; cap-31; cap-36 | Ronald Richter (persona real) | M-A |
+| Memos del File BA-412 y carbónicas de MARINO; hoja de cap-20; fotocopias de cap-11 | epígrafes Parte Uno; cap-11, cap-20, cap-26, cap-29 | FBI / Legal Attaché, embajada de EE. UU. (firmante inventado) | M-C |
+| Bitácora de Dalldorf | epígrafes Parte Cuatro; cap-26 | navegante inventado de un submarino real | M-E |
+| Declaración «fs. 6» de un tripulante, julio de 1945 | cap-26, cap-30 | Armada Argentina | M-E |
+| Legajo «ZUBIRÍA, A.», Archivo Especial 45 (partes de 1945, acta de incineración, carpeta «Clausura» de 1953, hoja «Bautismo», índice de 1997) | cap-18 | S.I.N. (sigla real), firmantes inventados | M-D |
+| Comunicado de la Armada sobre Pedro | cap-18 a cap-20 | Armada Argentina | M-D |
+| Resolución de la Armada contra Pedro | cap-36 | Armada Argentina | M-D |
+| Oficio de Cancillería con nota de la embajada de EE. UU. | cap-35, cap-37 | Cancillería; embajada de EE. UU. | M-D |
+| Correo de la historiadora del Museo Gross-Rosen | cap-38 | museo real | M-G |
+| Protocolo de Pfister (tabla de *Häftlinge*, *Nicht ansehen*, ficha Nr. 17, lista de doce) | cap-26 | persona inventada | M-2, M-F |
+| Inventario de la DNEA de 1953, asiento 88 | cap-01 | organismo real, sin firmante | BAJO |
+| Informe de Química analítica de Constituyentes; actas de faja | cap-05, cap-10 | CNEA, sin personas | BAJO |
+| Borrador de informe de 1997 y constancia de entrega con «Kreimer» | cap-24 a cap-28 | CNEA / Armada | M-1 |
+| Retractación de la CNEA; resolución de no ha lugar; actas de Prefectura, del juzgado, del guardaparque y de la policía | cap-23, cap-34 a cap-38 | instituciones reales, sin firmantes | BAJO |
+| Recibo de San Antonio Este, 7/7/1945; notas de servicio de Pedro; plan de la barcaza; procedimiento de 1953 | cap-02; epígrafes Parte Tres; cap-28, cap-29 | personas inventadas | BAJO |
+| Fichas del testigo | epígrafes Parte Cinco | el objeto | BAJO |
+| Nota del diario de Windhoek | epígrafe de cap-99 | medio sin nombre | BAJO |
+
+---
+
+## Lo que la nota del autor tiene que decir
+
+**Como inventado:** las notas de Richter (y que Richter nunca admitió error y la comisión de 1952 dijo la verdad); los memos de Teague y su firmante (los archivos reales del FBI no nombran Inalco ni Bariloche; ninguna prueba sobre la casa ni sus dueños); la bitácora de Dalldorf, la declaración «fs. 6» y los tripulantes con nombre; el legajo de Zubiría, la Custodia y el Archivo Especial 45; el comunicado y la resolución de la Armada; el oficio de la embajada; el correo de Gross-Rosen; los nombres de la lista y los 211 (en homenaje, sin correspondencia con personas reales); Hanna Lewin; la familia nama y la cesión de 1906; la guardia de Pedro en 1984; que Perón no supo nada (M-B); que Kreimer, si se mantiene, no tiene relación con nadie de la CNEA; que Pfister es inventado.
+
+**Como hecho, con fuente:** Shark Island y el genocidio herero y nama; la inspección de la CONADEP en la Base el 28/6/1984 (sin nombrar al testigo); la rendición del U-530 y del U-977 y los interrogatorios; el anuncio del 24/3/1951 y la comisión de 1952; el relleno del pozo en 1951; las deportaciones de Zagłębie y de Hungría y los subcampos de mujeres de Gross-Rosen (sin nombrar el subcampo).
+
+**Como leyenda, atribuida:** Hitler en Bariloche e Inalco; los dieciséis del U-977; el desembarco del U-530.
+
+---
+
+## Acciones antes de la beta
+
+1. **M-B:** agregar la línea en página que muestra que "el General" es excusa de Zubiría. Sin ella, ALTO.
+2. **M-1:** renombrar a Kreimer (búsqueda previa del apellido nuevo).
+3. **M-2:** decidir el apellido Pfister.
+4. **M-F:** búsqueda manual en Yad Vashem y Arolsen de las trece combinaciones y de Lewin, Breslau, 1925.
+5. Galpón de 1984: «un testigo» en lugar de «un hombre», o confirmar el dato.
+6. Carta de Lagerström: confirmar si es invención.
+
+---
+
+## NO VERIFICADO
+
+1. Coincidencia de los trece nombres de víctimas (doce de cap-26 y Kornblit) y de Hanna Lewin con víctimas registradas (Yad Vashem, Arolsen).
+2. Muerte y descendientes de Otto Wermuth.
+3. Descendientes de Ronald Richter.
+4. Origen de la carta de Erik Lagerström (1688).
+5. Que el testigo de la CONADEP en el galpón (28/6/1984) fuera un hombre.
+6. Fecha de creación del S.I.N. (pendiente en `investigacion/mar-del-plata-1945.md`).
+
+---
+
+## Anexo: verificación de nombres inventados (diseño, 2026-11-02, y relevos)
+
+**Método.** Una búsqueda web por nombre con el contexto de `biblia/personajes.md` §7 (lugar, institución, época); en los casos con más riesgo se abrió la fuente con WebFetch. Que una búsqueda no encuentre a nadie prueba que no hay una persona pública visible con ese nombre en ese contexto, no que no exista. En apellidos comunes (Ibarra, Medina, Funes, Acosta, Brandt, Adler, Vogel) el control se hizo contra el contexto.
+
+| nombre (papel) | búsqueda y contexto | resultado | riesgo |
+|---|---|---|---|
+| **Osvaldo Kreimer** | "Osvaldo Kreimer" físico Bariloche | Andrés Kreimer, CNEA (ver M-1) | MEDIO (M-1) |
+| **Konrad Pfister** | "Konrad Pfister" SS físico | Konrad (Kurt) Pfister (1895-1951), funcionario bávaro sin vínculo SS (búsqueda: https://stadtarchiv.muenchen.de/scopeQuery/detail.aspx?ID=264021 (1)); Hermann Pister (ver M-2) | MEDIO (M-2) |
+| **Ernesto Olaciregui** | "Olaciregui Armada Argentina contraalmirante"; causas Base Naval | Ningún oficial con ese apellido. Imputados de las causas Base Naval: Arrillaga, Lombardo, Marino, Guiñazú, Lodigiani, Ortiz, Falcke, Robelo, Rioja, Bujedo, Forbice, Mosqueda, Silva, Pertusio (R. y L.), Racedo, Máspero (abierta: https://www.lacapitalmdp.com/condenan-a-12-represores-por-la-causa-base-naval/ (3); abierta: https://www.andaragencia.org/?p=12901 (3)); ninguno del elenco naval | BAJO |
+| **Néstor Ibarra** | "Néstor Ibarra" suboficial Armada | Sin coincidencias | BAJO |
+| **Valeria Medina** | "Valeria Medina" teniente de navío | Sin coincidencias | BAJO |
+| **Pedro y Javier Freire** | "Pedro Freire" capitán de navío Mar del Plata | Sin coincidencias | BAJO |
+| **Aurelio Zubiría** | "Aurelio Zubiría" Armada; Informaciones Navales 1945 | Ningún marino argentino; Zubirías reales en otros países y épocas (búsqueda: https://en.wikipedia.org/wiki/Alberto_Ferm%C3%ADn_Zubir%C3%ADa (3)) | BAJO |
+| **Archivo Especial 45 / la Custodia** | "Archivo Especial 45" | Sin coincidencias | BAJO |
+| **Ewald Vogel** | "Ewald Vogel" SS | Friedrich Ewald Vogel, n. 1919 en Annaburg (búsqueda: https://www.tracesofwar.com/persons/9207/Vogel-Ewald.htm (4)): otra fecha, otro lugar | BAJO |
+| **Prüfgruppe Z** | "Prüfgruppe Z" | Sin coincidencias | BAJO |
+| **Ulrich Dalldorf; Werner Brandt; Emil Adler** | contra la tripulación conocida del U-530 | El informe de interrogatorio nombra a Wermuth, Lange, Schafer, Koch y Krempl (abierta: https://uboatarchive.net/U-530A/U-530INT.htm (1)); otras fuentes, Gäng, Rieder, Schäfer (búsqueda: https://www.tracesofwar.com/persons/14487/Gäng-Alfred-U-530.htm (4)). La tripulación completa no está publicada | BAJO |
+| **Hanna Lewin** | "Hanna Lewin" Breslau Holocaust | Hanna Lewin (Steinberg), n. 1883 en Berlín, asesinada en Auschwitz (búsqueda: https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/stolpersteine/artikel.362032.php (1)); ninguna de Breslau n. 1925 | BAJO; ver M-F |
+| **Caroline Pfister Wade; Wade Meridian Systems** | "Caroline Wade" Huntsville; "Wade Meridian" Huntsville | Sin coincidencias (Mitchell Wade, caso Cunningham, sin vínculo: https://en.wikipedia.org/wiki/Mitchell_Wade (3), búsqueda) | BAJO |
+| **Fundación Pfister para la Ciencia** | "Pfister Foundation" OR "Fundación Pfister" | Fundaciones suizas con otros fines (ver M-2) | BAJO; ver M-2 |
+| **Glenn Hollis** | "Glenn Hollis" security contractor | Solo Glenn Hollis Lundell (1926-2021), Alaska | BAJO |
+| **Owen Dekker** | "Owen Dekker" physicist | Sin coincidencias | BAJO |
+| **Ismael Cejas; Comunidad del Umbral** | Capilla del Monte, Uritorco | Sin coincidencias (existe una "Comunidad-Luz de la Hermandad": https://mensajerosdivinos.org/es/printpdf/9473 (4), búsqueda) | BAJO |
+| **Sergio Funes** | "Sergio Funes" gendarme; Capilla del Monte | Sin coincidencias | BAJO |
+| **Gottlieb Dörr** | "Gottlieb Dörr" estancia Nahuel Huapi | Sin coincidencias | BAJO |
+| **Hugo Iriarte** | "Hugo Iriarte" Necochea museo | Sin coincidencias | BAJO |
+| **Tomás y Anselmo Yáñez** | lanchero Villa La Angostura | Sin coincidencias | BAJO |
+| **Lucía, Raúl y Susana Etchart** | Etchart CAB CNEA | Sin coincidencias | BAJO |
+| **Gastón Quiroga** | geofísico Bariloche | Sin coincidencias | BAJO |
+| **Residencia Los Tilos** | Mar del Plata geriátrico | Ninguna; el caso real de julio de 2026 es el geriátrico "David" (abierta: https://www.canal26.com/policiales/2026/07/31/maltrato-en-un-geriatrico-de-mar-del-plata-clausuraron-la-residencia-en-la-que-un-cuidador-agredio-a-dos-ancianas/ (3)) | BAJO |
+| **R. J. Teague** | "R. J. Teague" FBI Argentina (relevo, Partes Uno y Dos) | Sin coincidencias | BAJO |
+| **La Sonda** | portal noticias Argentina (relevo) | Sin coincidencias | BAJO |
+| **Erik Lagerström** | Falun (relevo) | Solo homónimos modernos | BAJO |
+| **Szmul Kornblit** | Olkusz (relevo, Parte Cinco) | Ver M-F | NO VERIFICADO |
+
+NO VERIFICADO: 6.
 
 BLOQUEANTES: 0
