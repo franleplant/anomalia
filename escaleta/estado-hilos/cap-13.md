@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-13
 
-Foto del estado del libro **después de cap-13** («La barranca»), sobre el texto cerrado en `capitulos/cap-13.md` (reescritura de la Parte Dos; cierre del 2026-11-13 rehecho sobre **v12**, después de la deriva de `cap-13-v3-continuidad.md` y sus correcciones en `decisiones.md` 2026-11-13: P-1, P-2, P-4, N-1, N-3). Ficha rehecha del 2026-11-12. Solo lo que está en página; lo que todavía no se reveló no entra. La foto archivada de la primera escritura de la Parte Dos no vale, y tampoco las notas *Cierre de cap-13 (2026-11-12)* del ledger ni las filas de cap-13 de la tabla archivada de `quien-sabe-que.md`, que describen el texto archivado (*¿Qué pido?*, *Lo mismo. Que no se mueva.*, la pieza con la estufa, «Después.», la llamada a Malena desde el teléfono de Pedro). Cap-13 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-13** («La barranca»), sobre el texto cerrado en `capitulos/cap-13.md` (reescritura de la Parte Dos; cierre del 2026-11-13 rehecho sobre **v12**, después de la deriva de `cap-13-v3-continuidad.md` y sus correcciones en `decisiones.md` 2026-11-13: P-1, P-2, P-4, N-1, N-3; recierre del 2026-11-22 sobre **v18**, alfa: correcciones de forma v13 a v18, sin cambio de hechos). Ficha rehecha del 2026-11-12. Solo lo que está en página; lo que todavía no se reveló no entra. La foto archivada de la primera escritura de la Parte Dos no vale, y tampoco las notas *Cierre de cap-13 (2026-11-12)* del ledger ni las filas de cap-13 de la tabla archivada de `quien-sabe-que.md`, que describen el texto archivado (*¿Qué pido?*, *Lo mismo. Que no se mueva.*, la pieza con la estufa, «Después.», la llamada a Malena desde el teléfono de Pedro). Cap-13 ya no es el último capítulo cerrado en orden de lectura (el libro está cerrado hasta cap-99): esta foto no se copia a `escaleta/estado-hilos.md`.
 
 ## Hilos
 
@@ -42,7 +42,7 @@ Foto del estado del libro **después de cap-13** («La barranca»), sobre el tex
 | Pedro Freire | Elige no salir de la ruta (costo: la barranca); miente al americano; fondea el auto con las manos; elige el auto antes que el teléfono; no cuenta lo suyo; el parte no le sale; deja ir a Lucía con su auto; dice que su padre lo miraba | En su lugar (pérdida de control de la Parte: el parte que no termina) |
 | Hollis | Primer acto en página desde cap-08: la cuenta de un contratado, sin nombre | En su lugar |
 | Malena Freire | Fuera de página: la llaman desde el mostrador; viene al día siguiente | En su lugar |
-| Javier, Rosa, Olaciregui, Kreimer (en la foto, sin nombre), Gastón, Ibarra, Facundo, Ismael, Tomás, Susana, Iriarte | Fuera de página; Javier, por «Eso lo dice mi viejo.» y «Mi padre, a los dieciocho, me miraba.» | — |
+| Javier, Rosa, Olaciregui, Kreimer (en la foto, sin nombre), Gastón, Ibarra, Facundo, Ismael, Tomás, Susana, Iriarte | Fuera de página; Javier, por «Eso lo dice mi viejo» y «Mi padre, a los dieciocho, me miraba.» | — |
 
 ## Lo que el lector ya vio de la historia secreta
 
@@ -96,7 +96,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-12 s
 | relación | punto | capítulos sin beat |
 |---|---|---|
 | R-01 Lucía y Pedro | Deuda mutua y ruptura: la mano al lado de la mano; él elige el auto antes que el teléfono de ella («¿Y lo dejó?»); ella lo cubre ante la médica; separados por decisión de los dos, con las llaves | 0 |
-| R-03 Pedro y Javier | «Eso lo dice mi viejo.»; «Mi padre, a los dieciocho, me miraba.» Le cree | 0 |
+| R-03 Pedro y Javier | «Eso lo dice mi viejo»; «Mi padre, a los dieciocho, me miraba.» Le cree | 0 |
 | R-13 Lucía y Dekker | Empieza, de lejos: «¿Quién es ese?» | 0 |
 | R-02 Pedro y Malena | Tenue: le dicta el número de memoria; «Mañana viene Malena» | 0 |
 | R-05 Lucía y Kreimer | Tenue: en la foto, el pulgar pasa por encima «sin detenerse» | 0 |
@@ -119,7 +119,7 @@ Pedro empuja: elige no salir de la ruta, elige la caleta y la huella, miente, da
 
 ## Tema: hablar o callar
 
-- Pedro: miente al americano (costo: el «*Out.*» y la marcha atrás); calla lo que vio («Hay que sacar el auto.»; costo: queda solo con su padre); habla una sola vez mientras ella cuenta («Eso lo dice mi viejo.»); el parte no le sale (costo: el diagnóstico); al final lo dice, a la noche, a Lucía.
+- Pedro: miente al americano (costo: el «*Out.*» y la marcha atrás); calla lo que vio («Hay que sacar el auto.»; costo: queda solo con su padre); habla una sola vez mientras ella cuenta («Eso lo dice mi viejo»); el parte no le sale (costo: el diagnóstico); al final lo dice, a la noche, a Lucía.
 - Lucía: dice entero lo que vio (costo: el frío, la voz que se le va); miente a la médica (costo: el diagnóstico queda en el papel); anota la pregunta y se la muestra solo a él.
 - Hollis: no dice qué busca; «*Leave it*».
 
@@ -184,6 +184,7 @@ Capítulos desde el último respiro: 0 («En un parte no se redondea.» / «Trei
 - **A-8. Malena se entera por la enfermera,** desde el mostrador, con el número que Pedro dicta de memoria: no por el teléfono de Pedro. La Custodia no sabe del hospital por P-107 en página.
 - **A-9. Pedro, «Más de cinco horas»;** la cifra de Lucía no está («Yo volví antes.»). La cronología no puede poner *unas 4 h 30 min* como dato de página. Temperatura: 34,2.
 - **NOTA (v12).** El hospital ya no tiene nombre en página («en la guardia del hospital»), como dice `biblia/glosario.md`. Viento del norte: empuja el auto «hacia la otra mano» (por la 3 hacia el oeste). La rueda queda trabada «contra la tosca del talud», del lado de adentro.
+- **NOTA (recierre, v18, 2026-11-22).** Las versiones v13 a v18 son correcciones de forma (`cap-13-v13-cambios.md`, `-v15-cambios.md`, `-v17-cambios.md`): «en 1945» (antes en letras), «Miércoles 27.», «frenó la pesa con dos dedos», «charcos que brillaban y se apagaban», «Siguieron cayendo piedras, cada vez menos», el americano «volvió a la ventanilla de Pedro», «En la cabina de la pick-up seguían los dos de adentro», Lucía «giró el cuerpo en el asiento». Ningún hecho, dato, saber ni ancla cambia; las fotos de cap-14 en adelante siguen valiendo sin AJUSTA. El gesto nuevo de los dedos sobre la pesa suma poco al motivo manos (sigue **fuerte**).
 - **NOTA (biblia, para el arquitecto).** `personajes.md` (Hollis, Arco) y la ficha dicen que el teléfono filmaba *sobre la consola*; la página lo apoya «contra el parabrisas» y Hollis lo levanta «del tablero». `facciones.md` §2 ya dice *apoyado en el tablero*. No cambia nada para las fichas futuras.
 - **NOTA.** La caleta no se nombra; «la playa de afuera», «la caleta» en boca de Pedro (narración), «el caserío», «la boca». El cartel de área protegida de la ficha no está.
 
@@ -196,4 +197,4 @@ Capítulos desde el último respiro: 0 («En un parte no se redondea.» / «Trei
 - Cap-14 es de Tomás (sábado 30 a martes 2): R-08, R-09 y R-10 vuelven. Umbral en alerta (4), R-15 en alerta (5), R-18 (9).
 - Guardia y manos, fuertes en este capítulo: bajarlos. Grabación: bajó.
 - No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-13.md`.
-- Anclas de cap-13 en el ledger, cotejadas con el texto cerrado (v12) con `libro.py siembras` (0 perdidas): P-038, P-052, P-053 (ancla rehecha con el epígrafe nuevo), P-066, P-100, P-507. Pago: P-165 (PAGADA). Pago parcial: P-095. Progresos sin ancla: P-002, P-003, P-011, P-031, P-032, P-034, P-039, P-040, P-061, P-080, P-114, P-115, P-134, P-168, P-170, P-174. Sin progreso: P-107 (AJUSTA A-8), P-111 (sin cifra), P-167.
+- Anclas de cap-13 en el ledger, cotejadas con el texto cerrado (v12; recotejadas sobre v18 el 2026-11-22: `informes/siembras.md`, 0 perdidas): P-038, P-052, P-053 (ancla rehecha con el epígrafe nuevo), P-066, P-100, P-507. Pago: P-165 (PAGADA). Pago parcial: P-095. Progresos sin ancla: P-002, P-003, P-011, P-031, P-032, P-034, P-039, P-040, P-061, P-080, P-114, P-115, P-134, P-168, P-170, P-174. Sin progreso: P-107 (AJUSTA A-8), P-111 (sin cifra), P-167.

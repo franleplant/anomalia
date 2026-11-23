@@ -30,9 +30,9 @@ Lucía se sentó en la otra cama, con la planilla cerrada sobre las rodillas, y 
 
 El miércoles a media mañana el mar ya se iba. La playa de afuera era de canto rodado y tosca, al pie de un médano alto, y no había nadie. Arriba del médano, contra el cielo, estaba la pick-up, de culata, con la trompa hacia la meseta.
 
-Lucía colgó el péndulo de la puerta trasera levantada y esperó a que la pesa dejara de girar. Pedro se puso entre ella y el médano. Ella se sacó el guante, apoyó la astilla en la palma desnuda, la arrimó al hilo y contó para adentro, moviendo los labios. Cuando apartó la mano ya no estaba: tenía los ojos en el agua y no parpadeaba. Pedro la sentó en el paragolpes.
+Lucía colgó el péndulo de la puerta trasera levantada y frenó la pesa con dos dedos. Pedro se puso entre ella y el médano. Ella se sacó el guante, apoyó la astilla en la palma desnuda, la arrimó al hilo y contó para adentro, moviendo los labios. Cuando apartó la mano ya no estaba: tenía los ojos en el agua y no parpadeaba. Pedro la sentó en el paragolpes.
 
-El mar se retiraba sobre la tosca y dejaba charcos que brillaban un momento y se apagaban. Si su padre había estado en una playa en el cuarenta y cinco, había sido en una así, de noche, con el agua yéndose y nadie que lo contara después. Pedro buscó dónde se habría parado un centinela. Servía cualquier lado. Arriba, la pick-up no se movió en todo el rato.
+El mar se retiraba sobre la tosca y dejaba charcos que brillaban y se apagaban. Si su padre había estado en una playa en 1945, había sido en una así, de noche, con el agua yéndose y nadie que lo contara después. Pedro buscó dónde se habría parado un centinela. Servía cualquier lado. Arriba, la pick-up no se movió en todo el rato.
 
 Lucía volvió con un parpadeo largo. Antes de hablar buscó el teléfono, que había dejado sobre el techo del auto. —Diecinueve diez —dijo—. La cuenta daba veintiuno y medio.
 
@@ -64,7 +64,7 @@ En la huella no había dónde dar la vuelta, y para atrás estaba la pick-up. Pe
 
 La pick-up adelante, el talud a babor, el borde a estribor. Quedaba la popa, donde la huella subía en curva con el ripio suelto del lado de afuera.
 
-El que manejaba bajó. Era grande, de pelo corto, y masticaba con toda la mandíbula. En la cabina quedaron dos. Dio una vuelta alrededor del auto, se agachó a mirar la rueda del lado del borde y se paró junto a la ventanilla de Pedro. Sobre la consola, la mano de Lucía se endureció.
+El que manejaba bajó. Era grande, de pelo corto, y masticaba con toda la mandíbula. En la cabina quedaron dos. Dio una vuelta alrededor del auto, se agachó a mirar la rueda del lado del borde y volvió a la ventanilla de Pedro. Sobre la consola, la mano de Lucía se endureció.
 
 El hombre golpeó el vidrio con un nudillo. Pedro lo bajó hasta la mitad.
 
@@ -84,7 +84,7 @@ El americano apoyó la mano abierta en el techo del auto. —*Out.*
 
 Pedro metió marcha atrás y soltó el embrague. El auto retrocedió un cuerpo y la rueda de atrás del lado de Lucía se fue al ripio suelto. Pedro lo sintió en el asiento antes que en el volante: la cola cedió hacia afuera, el auto se ladeó hacia ella y empezó a irse de culata con un ruido de piedras que caían por debajo. El cielo se le metió en el parabrisas. Lucía apretó el cronómetro, y el auto se paró en seco.
 
-Siguieron cayendo piedras un rato, cada vez menos. El auto había quedado inclinado hacia el lado de ella, con la cola sobre el vacío y una sola rueda de atrás en la huella. Pedro tiró del freno de mano hasta arriba, puso primera, cortó el contacto y giró el volante a fondo hacia el talud, hasta que la rueda de adelante tocó la pared. Del otro lado del parabrisas, el americano lo miraba hacer, con la mano levantada en el aire donde había estado el techo. La puerta de Pedro daba al talud y se podía abrir. Se quedó.
+Siguieron cayendo piedras, cada vez menos. El auto había quedado inclinado hacia el lado de ella, con la cola sobre el vacío y una sola rueda de atrás en la huella. Pedro tiró del freno de mano hasta arriba, puso primera, cortó el contacto y giró el volante a fondo hacia el talud, hasta que la rueda de adelante tocó la pared. Del otro lado del parabrisas, el americano lo miraba hacer, con la mano levantada en el aire donde había estado el techo. La puerta de Pedro daba al talud y se podía abrir. Se quedó.
 
 Lucía tenía los dedos blancos sobre la astilla y la frente mojada. Pedro apoyó la palma encima, al lado de los dedos de ella, y pidió lo mismo que pedía ella. La piedra estaba tibia; el dedo chico de Lucía, helado.
 
@@ -104,7 +104,7 @@ Pedro sintió en la espalda el asiento inclinado y en la palma la piedra, igual 
 
 Sacó la mano. Los ojos le quedaron abiertos sobre el parabrisas.
 
-Pedro quedó solo con el auto. El viento entraba por el vidrio bajado y le enfriaba la mitad de la cara. En la cabina de la pick-up, los dos de adentro miraban por el parabrisas sin moverse, y el americano estaba junto al capó.
+Pedro quedó solo con el auto. El viento entraba por el vidrio bajado y le enfriaba la mitad de la cara. En la cabina de la pick-up seguían los dos de adentro, y el americano estaba junto al capó.
 
 El americano dio la vuelta por delante y abrió la puerta de ella. De ese lado no había dónde pararse: puso un pie en la huella, apoyó la bota del otro en el borde y se inclinó hacia adentro, por encima de las rodillas de Lucía, con el brazo estirado hacia la consola. Pedro lo miró a la cara y dejó la mano donde estaba. Un pedazo de tosca se desarmó bajo la suela y cayó. Tardó en oírse abajo, contra la restinga.
 
@@ -132,7 +132,7 @@ Lucía estaba despierta, con el pañuelo anudado en el puño. —Más de cinco h
 
 —Sí.
 
-—¿Y lo dejó? —Lucía se dio vuelta en el asiento, y el auto crujió del lado del borde—. ¡Estaba todo ahí!
+—¿Y lo dejó? —Lucía giró el cuerpo en el asiento, y el auto crujió del lado del borde—. ¡Estaba todo ahí!
 
 —Si soltaba, nos íbamos los dos.
 
@@ -192,7 +192,7 @@ Pasada la medianoche, en la guardia del hospital, le pusieron dos mantas encima 
 
 —¿Qué día es hoy?
 
-—Miércoles veintisiete. —Pedro lo pensó—. Jueves, ya.
+—Miércoles 27. —Pedro lo pensó—. Jueves, ya.
 
 —¿Dónde está?
 
@@ -226,7 +226,9 @@ Una enfermera le pidió el teléfono de algún familiar. Pedro le dictó el de M
 
 —Yo vuelvo a Bariloche. El domicilio lo tengo allá.
 
-—Vaya por la 23. De día. —Sacó las llaves del auto de abajo de la manta y se las dio.
+—Vaya por la 23. De día.
+
+Sacó las llaves del auto de abajo de la manta y se las dio.
 
 Se durmió enseguida. A la hora de siempre, de noche cerrada, abrió los ojos. La guardia estaba en silencio y había una sola luz prendida, en el mostrador. Lucía seguía en la silla, con la planilla cerrada en la falda, despierta. Pedro se sentó en la camilla.
 
