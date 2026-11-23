@@ -1,16 +1,16 @@
 # Estado de los hilos después de cap-24
 
-Foto del estado del libro **después de cap-24** («El manual», vuelco), sobre el texto cerrado en `capitulos/cap-24.md` (**v12**, idéntica a `borradores/parte-4/cap-24-v12.md`; rehecha después de la deriva de v1: `decisiones.md`, sección ‹cap-24 (Parte Cuatro), deriva de `borradores/parte-4/cap-24-v1-continuidad.md`›, que corrige N-5 y alinea las fichas con la página). Cerrado **con pendientes** (`informes/pendientes.md`: CORREGIR 18 de `cap-24-v6-mecanico.md` y CORREGIR 6 de `cap-24-v12-mecanico.md`). Primer capítulo de la Parte Cuatro. Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-3.md` ya está escrito; `epigrafes/parte-4.md` todavía no: cap-24 se cierra sin su epígrafe (el de Dalldorf, *zur Vernichtung*, según la ficha). Cap-24 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-24** («El manual», vuelco), sobre el texto cerrado en `capitulos/cap-24.md` (**v23**, idéntica a `borradores/parte-4/cap-24-v23.md`; recierre de la alfa después de las correcciones sin juez v14, v18, v20 y v22 sobre v12, el texto del cierre anterior; la deriva de v1 sigue decidida en `decisiones.md`, sección ‹cap-24 (Parte Cuatro), deriva de `borradores/parte-4/cap-24-v1-continuidad.md`›). Los CORREGIR de `cap-24-v6-mecanico.md` y `cap-24-v12-mecanico.md` anotados en `informes/pendientes.md` se atendieron en v14 y v18 (`cap-24-v18-cambios.md`: no queda nada sin corregir). Primer capítulo de la Parte Cuatro; su epígrafe (Dalldorf, 11 de junio, *zur Vernichtung*) está en `epigrafes/parte-4.md`. Solo lo que está en página; lo que todavía no se reveló no entra. Cap-24 **no** es el último capítulo cerrado en orden de lectura (están cerrados hasta cap-38 y cap-99): esta foto no se copia a `escaleta/estado-hilos.md`, y las fotos de cap-25 en adelante no se reescriben; lo que este recierre cambia va como AJUSTA (A-13 a A-15).
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
 | H-01 El objeto y sus reglas | Ningún uso: la astilla está con Lucía en Bariloche y no se nombra. «NICHT ANSEHEN» aparece solo escrito, sin explicación (R16 sigue sin sentido para el lector) | 1 |
-| H-02 La bitácora | **Se revela (RV-04)**: hojas cuadriculadas sin tapas, cosidas por el doblez dentro del manual de señales de 1943, con hilo de velas encerado; a lápiz, «una letra de puntas que él no sabía leer»; columnas de horas y posiciones; «Juni»; el canto de la primera y de la última hoja, chamuscado. «—Este no lo quemé.» PF-03 se desarma. Viaja sin copia, en un repasador, contra la piel de Pedro | 0 |
-| H-03 El topo | **Se mueve (RV-05 por dentro)**: el nombre a máquina sobre la raya de la constancia de 1997, «Kreimer», con la cara del pasillo de mayo; «el sobre lo había mandado Olaciregui: contar el sobre era contar de quién» | 0 |
+| H-02 La bitácora | **Se revela (RV-04)**: hojas cuadriculadas sin tapas, cosidas por el doblez dentro del manual de señales de 1943, con hilo de velas encerado; a lápiz, «una letra de puntas que él no sabía leer»; columnas de horas y posiciones; «Juni»; el canto de la primera y de la última hoja, chamuscado. «—Este no lo quemé» PF-03 se desarma. Viaja sin copia, en un repasador, contra la piel de Pedro | 0 |
+| H-03 El topo | **Se mueve (RV-05 por dentro)**: el nombre a máquina sobre la raya de la constancia de 1997, «Kreimer», con la cara del pasillo de mayo; «Y el sobre lo había mandado Olaciregui.» | 0 |
 | H-04 La galería y Tomás | Sin mover | 1 |
-| H-05 La Custodia y la extracción | Tenue, por el teléfono: Pedro no lo usa («Desde junio sabía que se lo leían»; «lo leía la teniente Medina antes que Lucía») y lo apaga en la vereda; su nombre queda en la lista de pasajeros del micro; el «señor amable que trae algo para las enfermeras» | 0 (tenue) |
+| H-05 La Custodia y la extracción | Tenue, por el teléfono: Pedro no lo usa («Desde junio sabía que se lo leían»; «desde su teléfono no podía avisarle sin avisarles también a los otros») y lo apaga en la vereda; su nombre queda en la lista de pasajeros del micro; el «señor amable que trae algo para las enfermeras» | 0 (tenue) |
 | H-06 Wade Meridian | Sin mover | 1 |
 | H-07 El Umbral | Sin mover | 1 |
 | H-08 La cortina de Hitler | Sin mover | 4 |
@@ -21,13 +21,13 @@ Foto del estado del libro **después de cap-24** («El manual», vuelco), sobre 
 | H-13 La ley | Sin mover (la escritura que no se hizo es trámite privado) | 1 |
 | H-14 La mujer de la bahía | Sin mover | 5 (**alerta**) |
 | H-15 La guardia | «que el cabo volvía de guardia» (Pedro a Javier dormido); «—cabo.»; la pieza «pegada a la puerta de emergencia» | 0 |
-| H-16 Los epígrafes | `epigrafes/parte-3.md` escrito (se cierra la alerta de cap-23); `epigrafes/parte-4.md` sin escribir; cap-24 sin epígrafe | 1 |
+| H-16 Los epígrafes | `epigrafes/parte-4.md` escrito: cap-24 abre con el diario de Dalldorf del 11 de junio (el pasajero exige el cuaderno *zur Vernichtung*, contra recibo) | 0 |
 
 ## Facciones
 
 | facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
 |---|---|---|---|
-| La Custodia | Nada en escena. Pedro la da por presente en su teléfono (Medina) y se protege: traduce con el de Rosa, no fotografía, apaga el suyo | Por la llamada de Rosa del jueves sabe que Pedro iba a Los Tilos el sábado; no se interesa por la caja de un viejo (A-5 de cap-23). El teléfono apagado desde la vereda y el nombre en la lista del micro: cap-25 en adelante deciden si lo siguen | 0 (tenue) |
+| La Custodia | Nada en escena. Pedro la da por presente en su teléfono (sin nombre: «los otros») y se protege: traduce con el de Rosa, no fotografía, apaga el suyo | Por la llamada de Rosa del jueves sabe que Pedro iba a Los Tilos el sábado; no se interesa por la caja de un viejo (A-5 de cap-23). El teléfono apagado desde la vereda y el nombre en la lista del micro: cap-25 en adelante deciden si lo siguen | 0 (tenue) |
 | Wade Meridian | Nada | Hollis en Villa La Angostura; Dekker con el correo de Lucía (cap-25) | 1 |
 | Comunidad del Umbral | Nada | la caravana anunciada (cap-23) | 1 |
 | CNEA (Gerencia) | Nada en escena; Kreimer, en el recuerdo de Pedro (1997 y mayo) | La causa con indagatoria (P-509) | 7 (**alerta**) |
@@ -38,15 +38,15 @@ Foto del estado del libro **después de cap-24** («El manual», vuelco), sobre 
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Pedro Freire | **Vuelco**: de un hijo que cumple a saber que el padre desobedeció; pierde el avión por oír a su padre antes de que lo duerman; descose lo que el padre cosió, con su permiso sin palabras; guarda sin copia, para dar; conecta el sobre con Kreimer y decide contarlo antes de dar el cuaderno, sabiendo que contarlo es nombrar a Olaciregui. No pide el certificado (P-158) | En su lugar (la confesión, en cap-25; PF-11 por un solo canal: «Con este frío no se viaja.») |
-| Javier Freire | Desde el miércoles pide la caja y que alguien lea; pone la mano abierta sobre el manual y la saca cuando Pedro pone la suya; «—Este no lo quemé.»; se duerme solo; aprieta el manual vacío contra la camisa | En su lugar (R-03; el hijo le cree en voz alta en cap-28) |
+| Pedro Freire | **Vuelco**: de un hijo que cumple a saber que el padre desobedeció; pierde el avión por oír a su padre antes de que lo duerman; descose lo que el padre cosió, con su permiso sin palabras; guarda sin copia, para dar; conecta el sobre con Kreimer y decide contarlo antes de dar el cuaderno, sabiendo que «el sobre lo había mandado Olaciregui». No pide el certificado (P-158) | En su lugar (la confesión, en cap-25; PF-11 por un solo canal: «Con este frío no se viaja.») |
+| Javier Freire | Desde el miércoles pide la caja y que alguien lea; pone la mano abierta sobre el manual y la saca cuando Pedro pone la suya; «—Este no lo quemé»; se duerme solo; aprieta el manual vacío contra la camisa | En su lugar (R-03; el hijo le cree en voz alta en cap-28) |
 | Rosa Benítez | Defiende al viejo contra la espera y contra el hijo; da la hora y no la cumple; presta el teléfono; anota «Este no lo quemé» (la página no muestra el texto de la entrada); no llama a la médica | En su lugar (R-16, testigo y registro) |
 | Lucía Etchart | Fuera de escena: lo espera el domingo a la noche y no recibe aviso | cap-25 |
 
 ## Lo que el lector ya vio de la historia secreta
 
 - Todo lo de las fotos de cap-00 a cap-23.
-- Cap-24 agrega: **la bitácora existe** y estuvo cosida ochenta años en el manual de señales de la lata de Javier; Javier no la quemó («Este no lo quemé.»); el canto chamuscado de la primera y la última hoja (eco de la estufa de cap-00, sin flashback); en la primera hoja, «NICHT ANSEHEN» en mayúsculas de imprenta, en otra letra que la del cuaderno, subrayado dos veces; el doctor del sobre de 1997 era Kreimer (el lector lo esperaba desde el epígrafe de cap-17; ahora lo sabe Pedro), y el sobre lo mandó Olaciregui.
+- Cap-24 agrega: **la bitácora existe** y estuvo cosida ochenta años en el manual de señales de la lata de Javier; Javier no la quemó («Este no lo quemé»); el canto chamuscado de la primera y la última hoja (eco de la estufa de cap-00, sin flashback); en la primera hoja, «NICHT ANSEHEN» en mayúsculas de imprenta, en otra letra que la del cuaderno, subrayado dos veces; el doctor del sobre de 1997 era Kreimer (el lector lo esperaba desde el epígrafe de cap-17; ahora lo sabe Pedro), y el sobre lo mandó Olaciregui.
 - Lo que el lector **no** vio: qué dice el cuaderno; por qué NICHT ANSEHEN está en la primera hoja ni de quién es esa letra; la noche de la estufa; qué había en el sobre de 1997; por qué la Custodia nunca se llevó la lata.
 
 ## Curva de tensión
@@ -55,16 +55,16 @@ Foto del estado del libro **después de cap-24** («El manual», vuelco), sobre 
 |---|---|---|---|
 | cap-00 a cap-22 | — | — | ver `escaleta/estado-hilos/cap-22.md` y anteriores |
 | cap-23 | 6 | el portón y la seccional; el apellido Kreimer al cierre | ver `escaleta/estado-hilos/cap-23.md` |
-| cap-24 | 6 | la costura cortada y «Este no lo quemé.»; el apellido sobre la raya | tensión doméstica (la hora de Rosa contra la médica), sube en la navaja, baja en la sala común con la culpa, respiro con Rosa (el caldo, el cuello de la campera), sube en el dato final. Sin peligro físico: la amenaza es el teléfono |
+| cap-24 | 6 | la costura cortada y «Este no lo quemé»; el apellido sobre la raya | tensión doméstica (la hora de Rosa contra la médica), sube en la navaja, baja en la sala común con la culpa, respiro con Rosa (el caldo, el cuello de la campera), sube en el dato final. Sin peligro físico: la amenaza es el teléfono |
 
 ## Voces
 
 Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-23 siguen en sus fotos.
 
 - **Pedro** (cap-24): «—Deme una hora antes de llamarla.» / «—Si se pierden, se perdieron.» / «—Nada —dijo Pedro—. Eso dice.» / «—Y frazada —dijo Pedro—. Dormí en camarotes peores, y con mar de proa.» Coincide: frases cortas, de mando; el humor de cámara, una vez, en diálogo.
-- **Javier** (cap-24): «—cabo.» (v12 lo pone en minúscula después de la raya: ver Pendientes) / «—Baja la marea, cabo —dijo su padre, a la ventana—. Hay que entrar el bote.» / «—*Meu fillo*.» / «—Este no lo quemé.» Coincide (la guardia, el gallego, el tono de los partes). El saludo a la gorra que no tiene no está en página, y la ficha ya no lo pide (`decisiones.md`, A-8: la regla de la gorra queda en manos del editor-estilo).
-- **Rosa** (cap-24): «—Por papeles un viejo no se levanta descalzo de noche, don Pedro.» / «—Una hora —dijo—. Después la llamo, esté usted o no esté.» / «—Yo anoto lo que dice él. No lo que preguntan los demás.» / «—Se lo guardo para cuando vuelva, mi hijo.» Coincide («mi hijo», usted, el cuaderno); en escena no dice la hora (la biblia manda sobre la ficha).
-- **La recepcionista**: «—Lo de junio, don Pedro.» **El mozo** (indirecto): Basualdo no viene desde que le sacaron el pase.
+- **Javier** (cap-24): «—cabo.» (minúscula después de la raya desde v10: ver Pendientes) / «—Baja la marea, cabo —dijo su padre, a la ventana—. Hay que entrar el bote.» / «—*Meu fillo*.» / «—Este no lo quemé —lo dijo claro, en el tono de los partes.» Coincide (la guardia, el gallego, el tono de los partes). El saludo a la gorra que no tiene no está en página, y la ficha ya no lo pide (`decisiones.md`, A-8: la regla de la gorra queda en manos del editor-estilo).
+- **Rosa** (cap-24): «—Por papeles un viejo no se levanta descalzo de noche, don Pedro.» / «—Bueno —dijo—. Después la llamo, esté usted o no esté.» / «—Que atienda a otro.» / «—Yo anoto lo que dice él. No lo que preguntan los demás.» / «—Se lo guardo para cuando vuelva, mi hijo.» Coincide («mi hijo», usted, el cuaderno); en escena no dice la hora (la biblia manda sobre la ficha).
+- **La recepcionista**: «—Lo de junio, don Pedro —le dijo la chica de la recepción.» **El mozo** (indirecto): Basualdo no viene desde que le sacaron el pase.
 
 ## Motivos
 
@@ -79,7 +79,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-23 s
 | manos | la mano abierta de Javier sobre la tapa; las dos manos sobre el mismo cartón; la mano que busca un borde; Rosa y el cuello de la campera (v12 corta ‹como hacía con los viejos antes de una visita› y los dos ‹como había tenido el cancionero›: el gesto queda, sin comparación) | **fuerte**: es el gesto del capítulo; conviene que descanse en cap-25 |
 
 **Lugares, detalles ya usados (rotar).**
-- Los Tilos: el office con el mostrador; la pieza del fondo en planta baja, pegada a la puerta de emergencia; el radiador que golpetea; la silla vuelta del lado del mar; el ropero con el estante de arriba; la sala común con la tele y el sillón del rincón; la merienda taza por taza; la recepción con la pantalla; la ventana vista desde la esquina.
+- Los Tilos: el office con el mostrador; la pieza del fondo en planta baja, pegada a la puerta de emergencia; el radiador que golpetea; la silla vuelta del lado del mar; el ropero con el estante de arriba; la sala común con el sillón del rincón; la merienda taza por taza; la recepción; la ventana vista desde la esquina.
 - La terminal de Mar del Plata: la ventanilla, el teléfono público. El micro: la ruta 2, la luz de lectura, el vecino dormido contra el vidrio.
 - El café de los retirados del puerto (solo nombrado).
 
@@ -91,7 +91,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-23 s
 | R-16 Javier y Rosa (y Pedro) | **Beat**: el cuaderno pone a Pedro a buscar; la hora; el teléfono de flores; Rosa testigo y registro; el caldo | 0 |
 | R-01 Lucía y Pedro | Beat fuera de escena para ella: no la avisa («desde su teléfono no podía avisarle sin avisarles también a los otros»); decide contarle el sobre antes de darle las hojas, aunque le cueste «lo quería a él sentado a esa mesa» | 0 |
 | R-06 Pedro y Olaciregui | Beat implícito: «el sobre lo había mandado Olaciregui» | 0 (tenue) |
-| R-12 Pedro y Valeria | Nombrada: «la teniente Medina»; la razón de no fotografiar | 0 (tenue) |
+| R-12 Pedro y Valeria | Sin beat: desde v14 no se la nombra; el teléfono vigilado queda sin nombre («Desde junio sabía que se lo leían») | 4 (cerca de la alerta) |
 | R-05 Lucía y Kreimer | Sin beat (Kreimer, por Pedro) | 1 |
 | R-02 Pedro y Malena | Sin beat | 1 |
 | R-08 Lucía y Tomás | Sin beat | 1 |
@@ -115,7 +115,7 @@ Pedro empuja todo el capítulo: pide la hora y deja ir el avión, baja la lata, 
 
 ## Tema: hablar o callar
 
-- Javier: calló ochenta años y guardó; habla ahora a medias («Este no lo quemé.») y no contesta quién se lo dio.
+- Javier: calló ochenta años y guardó; habla ahora a medias («Este no lo quemé») y no contesta quién se lo dio.
 - Pedro: calla al teléfono a propósito (costo: Lucía lo espera sin aviso); no deja recado a Basualdo; no le dice a Rosa qué quemó («—Nada —dijo Pedro—. Eso dice.»); decide hablar del sobre antes de dar las hojas (costo previsto: las hojas, la mesa y la amistad; nombrar a Olaciregui).
 - Rosa: elige anotar «lo que dice él. No lo que preguntan los demás»; no llama a la médica.
 
@@ -142,7 +142,7 @@ Pedro empuja todo el capítulo: pide la hora y deja ir el avión, baja la lata, 
 | Caroline | cap-23; en escena: cap-20 |
 | Kreimer | cap-24 (recuerdo de Pedro: 1997 y el pasillo de mayo); en escena: cap-15 |
 | Olaciregui | cap-24 (nombrado: el sobre); en escena: cap-20 |
-| Valeria Medina | cap-24 (nombrada: «la teniente Medina»); en escena: cap-20 |
+| Valeria Medina | cap-20 (no se la nombra en cap-23 ni en cap-24) |
 | Ibarra (sin nombre) | cap-23, escena 3 |
 | Nadia | cap-22 (mensaje) |
 | el guardaparque; el agente | cap-23 |
@@ -172,27 +172,31 @@ Capítulos desde el último respiro: 0 (cap-24 lo trae: Rosa, el caldo, el cuell
 
 ## AJUSTA (para las fichas futuras)
 
-De `borradores/parte-4/cap-24-v1-continuidad.md` (8 AJUSTA, ninguna ROMPE), comprobadas contra v12. `decisiones.md` (2026-11-13, deriva de cap-24 v1) decidió en todas que manda la página y alineó las fichas de cap-24, cap-25, cap-26 y cap-28; lo que sigue es el estado en página que esas fichas ya cargan.
+De `borradores/parte-4/cap-24-v1-continuidad.md` (8 AJUSTA, ninguna ROMPE), comprobadas contra v12 y de nuevo contra v23. `decisiones.md` (2026-11-13, deriva de cap-24 v1) decidió en todas que manda la página y alineó las fichas de cap-24, cap-25, cap-26 y cap-28; lo que sigue es el estado en página que esas fichas ya cargan.
 
 - **A-1. La constancia de 1997**: el nombre del que recibía iba **a máquina, arriba de la raya** donde firmó Pedro; la entrega fue en un **despacho del Centro**, desde Mar del Plata, en mano; el doctor le ofreció café y Pedro no lo tomó «porque quería hacer la ruta antes de que oscureciera»; firmó «donde le indicaron». Kreimer tenía entonces el pelo oscuro. Cap-25 deja ‹en la puerta de su oficina› por el despacho; cap-26 y cap-28 describen el mismo papel (decidido).
 - **A-2. Olaciregui en la confesión**: en página, Pedro sabe que «el sobre lo había mandado Olaciregui». **Decidido:** en cap-25 lo calla a sabiendas (‹una orden de mi jefe de entonces›); el nombre le llega a Lucía en cap-26 por la llamada de Kreimer a ‹Ernesto› (`biblia/revelaciones.md` actualizado). Cap-28 no nombra a Olaciregui por el sobre.
 - **A-3. El cuaderno en página**: hojas cuadriculadas sin tapas, dobladas al medio, cosidas por el doblez; a lápiz, letra de puntas; horas a la izquierda, posiciones con grados y minutos; lápiz gastado en los dobleces; canto chamuscado en la primera y la última. «Juni» arriba de una columna, con los días en números y en orden. «NICHT ANSEHEN» en el medio de la **primera** hoja, en mayúsculas de imprenta, otra letra, subrayado dos veces. **Decidido:** cap-26 sostiene la letra corrida en Kurrent con cabeceras de mes y fechas en letra latina y números; «NICHT ANSEHEN» es la mano de Dalldorf en imprenta, copiando la orden de Pfister.
 - **A-4. Dónde queda cada cosa**: las hojas, en un repasador a cuadros de Los Tilos, dentro de la camisa, sujetas por el cinturón, **sin fotos ni copias**; el manual vacío con la contratapa suelta, con Javier; la lata otra vez arriba del ropero; el recibo en la campera; el teléfono apagado (hasta cap-28); la olla, con Rosa.
 - **A-5. El viaje**: perdió el avión de la tarde; micro de la noche por la ruta 2 a Retiro, Aeroparque, primer vuelo del lunes a Bariloche. **Su nombre queda en la lista de pasajeros.** Lucía lo esperaba **el domingo a la noche** sin aviso (una frase en cap-25); no usó el teléfono público. **La navaja** (N-4): quedó en el control de Aeroparque, fuera de página; ninguna ficha la usa después.
-- **A-6. Rosa sabe** (filas en `quien-sabe-que.md`): la traducción; el recibo («Algo que firmó él.»); la costura, las hojas y que Pedro se las llevó; oyó «Este no lo quemé.» y escribió en verde (el texto de la entrada no está en página y ninguna ficha posterior lo cita: N-6, queda así; P-056 lo anota). Sus **fotocopias** son las de cap-11. Pedro le pidió callar ante «un señor amable que trae algo para las enfermeras». «La señora Elvira» y «la pieza doce», ya en el glosario.
-- **A-7. Pendientes de Pedro en Mar del Plata**: la escritura de la casa del Puerto no se hizo (P-158, pagada); la cuota de junio sigue impaga («Lo de junio, don Pedro.» / «Esta semana.»): **P-194**, nueva; si la recepcionista aparece en cap-28, Pedro la paga en una línea; la Custodia no vuelve a pagar. No dejó recado a Basualdo.
+- **A-6. Rosa sabe** (filas en `quien-sabe-que.md`): la traducción; el recibo («Algo que firmó él.»); la costura, las hojas y que Pedro se las llevó; oyó «Este no lo quemé» y escribió en verde (el texto de la entrada no está en página y ninguna ficha posterior lo cita: N-6, queda así; P-056 lo anota). Sus **fotocopias** son las de cap-11. Pedro le pidió callar ante «un señor amable que trae algo para las enfermeras». «La señora Elvira» y «la pieza doce», ya en el glosario.
+- **A-7. Pendientes de Pedro en Mar del Plata**: la escritura de la casa del Puerto no se hizo (P-158, pagada); la cuota de junio sigue impaga («Lo de junio, don Pedro» / «Esta semana.»): **P-194**, nueva; si la recepcionista aparece en cap-28, Pedro la paga en una línea; la Custodia no vuelve a pagar. No dejó recado a Basualdo.
 - **A-8. Voces**: ver arriba. La gorra: pedido al editor-estilo en `decisiones.md` (una vez en el libro, o una por Parte); mientras tanto, en página manda la guía.
 - **A-9. Las entradas del cuaderno en página**: «1/7, 15.10» (la ficha decía 16:20; manda la página), «2/7, 03.20», «2/7, 17.05», «3/7, 04.10», «5/7, 03.40» y «5/7, 16.40. Duerme solo». En escena Rosa no dice la hora (la ficha ya lo dice). Rosa habla guaraní con la señora Elvira.
 - **A-10. Lo que Pedro sabe de NICHT ANSEHEN**: lo que dicen las palabras desde cap-05 (No mirarla, más o menos); no por qué están en la primera hoja. Las leyó «con la voz de su padre en el *deck*».
 - **A-11 (nueva en este recierre). Rosa, «Con este frío no se viaja.»**: la ficha ya lo tiene (Pedro sano, sin doctor); es el único canal de PF-11 en el capítulo (P-134).
 - **A-12 (nueva). N-5 corregido**: la frase es ahora «Lucía no sabía que él había llevado un sobre.»; no choca con el sobre H-9 de Raúl que Lucía nombra en cap-23. Lo que Lucía no sabe es que **Pedro** llevó un sobre.
 
+- **A-13 (recierre v23). Ya no está ‹contar el sobre era contar de quién›** (cortada en v14): queda el hecho, «Y el sobre lo había mandado Olaciregui.», y la oración del costo («Las hojas iban a tapar el sobre, y él iba a saber qué tapaban cada vez que ella las tocara.»). `escaleta/parte-4/cap-25.md` (L50) todavía la cita como pensada en cap-24: el arquitecto la cambia por el hecho; el callar a sabiendas de cap-25 (A-2) no cambia.
+- **A-14 (recierre v23). Medina ya no se nombra en cap-24** (v14 cortó ‹lo que pasaba por ahí lo leía la teniente Medina antes que Lucía› y ‹lo que tenía que decirle a Lucía no iba por teléfono, ni por uno ajeno›). En página quedan «Desde junio sabía que se lo leían», «desde su teléfono no podía avisarle sin avisarles también a los otros», «Pedro no sacó el teléfono.» y «Lo miró y siguió de largo.» Ninguna ficha ni foto posterior puede dar por dicho en cap-24 que Pedro le pone el nombre de Medina a la vigilancia; R-12 suma un capítulo sin beat.
+- **A-15 (recierre v23). Réplicas retocadas, sin cambio de hechos ni de anclas**: «—Este no lo quemé —lo dijo claro, en el tono de los partes.» (sale ‹a nadie›, v20); Rosa contesta «—Bueno —dijo—. Después la llamo, esté usted o no esté.» y la hora la dice al irse de la pieza («—Una hora —dijo, y se fue por el pasillo.»); «—Duerme, que es lo que le hace falta.»; en el pasillo Rosa ya no le mira la cara; la recepcionista ya no levanta la vista de la pantalla; «Estaba frío. Después ya no.»; la mano en el hombro «se la dejó ahí». `quien-sabe-que.md`, `biblia/cronologia.md` y `ledger.md` citan ahora «—Este no lo quemé» sin punto, como en página.
+
 ## Pendientes del texto cerrado (para la alfa o el modo corrección)
 
-- **CORREGIR 18 de `cap-24-v6-mecanico.md`** y **CORREGIR 6 de `cap-24-v12-mecanico.md`**, anotados en `informes/pendientes.md`. El 6.º de v12 propone cortar «contar el sobre era contar de quién»: si se corta, el ancla de P-149 («Y el sobre lo había mandado Olaciregui») no se toca; la idea del callar de cap-25 queda en el hecho.
-- **«—cabo.»** (L55): desde v10 la réplica de Javier empieza con minúscula después de la raya; en v6 era ‹—Cabo.›. Errata de forma (hoja de estilo), no de continuidad: para la próxima corrección; el ledger no la usa como ancla.
-- Pantallas del traductor («Lesen. Jemand soll lesen» / «Leer. Alguien tiene que leer»): v12 pone el punto afuera de las comillas; DUDA del mecánico sobre bloque citado. Las anclas del ledger están sin el punto y valen en las dos formas.
-- Notas de v1 resueltas en página: N-1, N-2, N-5 (ver A-12); N-3 (el café no tomado tiene una sola razón: la ruta con luz); N-4 y N-6, decididas sin tocar el texto.
+- Los CORREGIR 18 de `cap-24-v6-mecanico.md` y 6 de `cap-24-v12-mecanico.md` quedaron resueltos en v14 y v18; sus líneas de `informes/pendientes.md` las marca el script.
+- **«—cabo.»** (L55): la réplica de Javier sigue con minúscula después de la raya (desde v10; en v6 era ‹—Cabo.›). Errata de forma (hoja de estilo), no de continuidad; el ledger no la usa como ancla.
+- Pantallas del traductor: «Lesen. Jemand soll lesen» en su párrafo y, desde v18, «Leer. Alguien tiene que leer» en el mismo párrafo que «Y debajo:». Las anclas del ledger están sin el punto y valen.
+- Notas de v1 resueltas en página: N-1, N-2, N-5 (ver A-12); N-3; N-4 y N-6, decididas sin tocar el texto.
 
 Siguen del cierre anterior (sin cambio): las AJUSTA A-1 a A-17 y los pendientes de la foto de cap-23, y lo que esa foto arrastra.
 
@@ -202,7 +206,7 @@ Siguen del cierre anterior (sin cambio): las AJUSTA A-1 a A-17 y los pendientes 
 - Pedro trae contra la piel las hojas, sin copia, en el repasador de Rosa, y en la campera el recibo; decidió contar primero el sobre de 1997 (Kreimer, el despacho, el café no tomado, la firma) y después, si ella las quiere «de su mano», las hojas. Sabe que el sobre lo mandó Olaciregui y lo calla a sabiendas (‹una orden de mi jefe de entonces›; A-2).
 - Lucía no sabe que Pedro llevó un sobre (sí sabe del sobre H-9 de Raúl) ni que encontró el cuaderno; sabe que H-41 se la llevó Kreimer y le escribió a Dekker el jueves 2.
 - Malena, Tomás (con fiebre; su internación del sábado 4 se cuenta en cap-27) y la Chola no aparecen en cap-24; al cierre de cap-23 estaban en la cabaña de La Villa.
-- Alertas: CNEA 7 sin actuar; H-14 en 5; R-18 en 4.
+- Alertas: CNEA 7 sin actuar; H-14 en 5; R-18 y R-12 en 4.
 - Motivos: manos fuertes (que descansen); relojes descansaron; silencio cierra en decisión de hablar.
 - Apertura de cap-24: documento; cierre: dato. Cap-25 cierra en decisión (ficha).
 - No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-24.md`.

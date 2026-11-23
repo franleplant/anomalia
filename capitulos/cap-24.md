@@ -28,7 +28,7 @@ Pedro dejó la olla sobre el mostrador. En abril él había leído así otras co
 
 —Si lo duermen hoy —dijo—, mañana no dice nada.
 
-—Mañana duerme, que es lo que le hace falta.
+—Duerme, que es lo que le hace falta.
 
 —Le hace falta la caja. La pide desde el miércoles.
 
@@ -44,7 +44,7 @@ Pedro dejó la olla sobre el mostrador. En abril él había leído así otras co
 
 —Una hora, Rosa.
 
-—Una hora —dijo—. Después la llamo, esté usted o no esté.
+—Bueno —dijo—. Después la llamo, esté usted o no esté.
 
 Pedro hizo la cuenta mientras caminaba por el pasillo del fondo. Con esa hora encima, el avión de la tarde se iba sin él. Lucía lo iba a esperar esa noche, y desde su teléfono no podía avisarle sin avisarles también a los otros. Dejó ir el avión.
 
@@ -74,9 +74,7 @@ La primera vez la pantalla entendió una suela de zapato, y Rosa se tapó la boc
 
 «Lesen. Jemand soll lesen».
 
-Y debajo:
-
-«Leer. Alguien tiene que leer».
+Y debajo: «Leer. Alguien tiene que leer».
 
 Pedro sacó el recibo del bolsillo de adentro de la campera. Lo llevaba ahí desde abril, doblado en cuatro y gastado en los dobleces. Lo abrió sobre la colcha, al lado del teléfono de Rosa, con la firma torcida para arriba. Rosa se inclinó a leer la pantalla.
 
@@ -150,13 +148,13 @@ El lápiz se había gastado en el doblez de cada hoja y se leía entero en el me
 
 Su padre miraba las hojas. Tenía la boca entreabierta y respiraba por ella, corto.
 
-—Este no lo quemé —lo dijo claro, en el tono de los partes, a nadie.
+—Este no lo quemé —lo dijo claro, en el tono de los partes.
 
 —¿Quién te lo dio, papá?
 
 —Papá. ¿Qué es esto?
 
-—Hay que entrar el bote —dijo su padre, y se fue adonde se iba. Las manos le quedaron sobre las rodillas, quietas. Pedro le apoyó la suya en el hombro, sobre la franela, y se la dejó un momento.
+—Hay que entrar el bote —dijo su padre, y se fue adonde se iba. Las manos le quedaron sobre las rodillas, quietas. Pedro le apoyó la suya en el hombro, sobre la franela, y se la dejó ahí.
 
 En la puerta, Rosa había guardado el teléfono. Tenía el cuaderno abierto contra el marco y escribía en verde, de pie, con la letra apurada de las entradas de noche.
 
@@ -170,7 +168,7 @@ Separó las hojas del manual, guardó el recibo y devolvió la lata al estante. 
 
 —Si se pierden, se perdieron. —Pedro cerró la navaja—. ¿Me trae un repasador limpio?
 
-Ella fue y volvió con uno a cuadros, planchado. Pedro puso las hojas en el medio del repasador, lo dobló al ancho justo y se lo metió adentro de la camisa, contra la piel, sujeto por el cinturón. Estaba frío. Al rato ya no.
+Ella fue y volvió con uno a cuadros, planchado. Pedro puso las hojas en el medio del repasador, lo dobló al ancho justo y se lo metió adentro de la camisa, contra la piel, sujeto por el cinturón. Estaba frío. Después ya no.
 
 —¿Usted va a comer algo?
 
@@ -224,7 +222,7 @@ Rosa lo alcanzó en el pasillo, cuando salía. Él ya tenía la campera cerrada 
 
 —Si viene alguien a preguntar por lo que dijo él, un señor amable que trae algo para las enfermeras, usted no sabe nada.
 
-—Yo anoto lo que dice él. No lo que preguntan los demás. —Le miró la cara—. Con este frío no se viaja.
+—Yo anoto lo que dice él. No lo que preguntan los demás. Con este frío no se viaja.
 
 —Voy en micro. Tiene calefacción.
 
@@ -236,9 +234,7 @@ Rosa lo alcanzó en el pasillo, cuando salía. Él ya tenía la campera cerrada 
 
 —Se lo guardo para cuando vuelva, mi hijo.
 
-En la recepción, la chica levantó la vista de la pantalla.
-
-—Lo de junio, don Pedro.
+—Lo de junio, don Pedro —le dijo la chica de la recepción.
 
 —Esta semana.
 
