@@ -6,7 +6,7 @@ Debajo de la visera el agua golpeaba hueco contra la roca, y Lucía tenía en la
 >
 > en el bolsillo de la campera tenía un papel con su letra: Quién te tocó. Todo.
 >
-> la piedra se la devolvieron a la comunidad porque ismael la reclamó con las fotos de la vitrina. yo no la quise. la tiene funes.
+> la piedra no está en el acta. funes subió con los bomberos. yo no la quise. la tiene funes.
 >
 > hoy lo enterramos.
 
@@ -70,7 +70,7 @@ El cajón se había abierto en tablas sueltas. Encima tenía una lona podrida y 
 
 Al pie del casco, sobre el banco, había un hombre sentado contra la madera. Quedaban las botas, el cuero de un cinturón, una tela oscura sobre las rodillas y la cabeza caída hacia un hombro. Era el recostado. El otro estaba abajo, al pie del banco, en el agua baja, frente al medio del cajón. Lo que el sobretodo de cuero no le tapaba tenía el gris de una cera vieja, y por una manga le salían los huesos de una mano.
 
-Le temblaban las rodillas. Salió del agua por el lado opuesto al recostado y subió al banco. Se escurrió el pantalón con las dos manos, lo que pudo, y vació las botas. Del techo caía agua en varios lugares. Una gotera daba en el borde del banco, al lado de una piedra con una veta blanca, y la alumbró un momento para tenerla de referencia.
+Le temblaban las rodillas. Salió del agua por el lado opuesto al recostado y subió al banco. Se escurrió el pantalón con las dos manos, lo que pudo, y vació las botas. Del techo caía agua en varios lugares. Una gotera daba en el borde del banco, al lado de una piedra con una veta blanca, y la alumbró para tenerla de referencia.
 
 Sacó el termómetro, estiró el brazo y apoyó la sonda en el metal. Con la otra mano apretó el cronómetro. El casco estaba más tibio que el aire. Leyó la cifra en voz alta, hacia el túnel, para que la oyera Tomás, como leía el número de un precinto.
 
@@ -100,9 +100,9 @@ Apoyó la palma desnuda en el casco. Estaba tibio y liso, sin poro.
 
 Una gota le cayó en la nuca y le corrió por el cuello, helada. Quiso que parara. En la luz, a unos pasos, otra gota estaba quieta en el aire, a media caída. Más allá de la piedra de la veta blanca, la gotera siguió cayendo y sonó en el agua.
 
-Llegan de a uno. Un hombre de uniforme apoya la palma, la deja un minuto y la levanta, y detrás viene otro, con otra gorra y otra lámpara en la mano libre. Son muchos, más rápido de lo que ella puede contar. El corte de las chaquetas cambia de uno a otro, y cambia la luz que traen, de una llama que humea a una lámpara de pilas. Uno, antes de tocar, mide el largo del cajón con una cinta y anota algo en una libreta. Todos tienen los ojos en el casco. Ninguno mira a los del piso.
+Llegan de a uno. Un hombre de uniforme apoya la palma, la deja un minuto y la levanta, y detrás viene otro, con otra gorra y otra lámpara en la mano libre. Son muchos, más rápido de lo que ella puede contar. El corte de las chaquetas cambia de uno a otro, y cambia la luz que traen, de una llama que humea a una lámpara de pilas. Uno, antes de tocar, mide el largo del cajón con una cinta y anota algo en una libreta. Todos miran el casco. Ninguno mira a los del piso.
 
-Una de esas manos se queda un momento más que las otras, y de adentro de ella sale algo que Lucía no pidió. Una playa de noche, con el mar lejos. El motor de una camioneta que se apaga. Una boca que desde adentro es la suya habla bajo, al oído de un muchacho sentado con un fusil en las rodillas:
+Una de esas manos se queda más que las otras, y de adentro de ella sale algo que Lucía no pidió. Una playa de noche, con el mar lejos. El motor de una camioneta que se apaga. Una boca que desde adentro es la suya habla bajo, al oído de un muchacho sentado con un fusil en las rodillas:
 
 —¿El chico guardó la astilla?
 
@@ -168,7 +168,7 @@ Tomás había entrado a la hora. El casco estaba a un metro, a su izquierda, en 
 
 Sacó la planilla. Los dedos no le cerraban sobre el lápiz y lo agarró con el puño. Miró el cronómetro y escribió debajo de la cuenta: «2 h / 5 h». La mano le temblaba tanto que la barra le salió torcida. Quiso decir el número en voz alta y la voz no salió. A un metro, el recostado seguía sentado contra la madera.
 
-Quiso pararse y no pudo a la primera: las piernas le llegaron tarde. Se dio vuelta de costado, apoyó la mano en la roca y se paró agarrada de la pared. Contó los pasos desde el casco hasta donde la gota se había quedado quieta en el aire: tres. Hasta la piedra de la veta blanca, seis. Del otro lado de la piedra la gotera seguía cayendo, y sonaba.
+Quiso pararse y no pudo a la primera: las piernas le llegaron tarde. Apoyó la mano en la roca y se paró agarrada de la pared. Contó los pasos desde el casco hasta donde la gota se había quedado quieta en el aire: tres. Hasta la piedra de la veta blanca, seis. Del otro lado de la piedra la gotera seguía cayendo, y sonaba.
 
 Del otro lado del piso inundado, detrás de la tierra y los puntales rotos del túnel viejo, una pala pegó contra una madera. Hubo voces, dos o tres, de hombres que trabajan de noche.
 

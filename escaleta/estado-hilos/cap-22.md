@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-22
 
-Foto del estado del libro **después de cap-22** («La galería», EG-4), sobre el texto cerrado en `capitulos/cap-22.md` (**v12**, idéntica a `borradores/parte-3/cap-22-v12.md`; la v7 aplica la deriva de cap-22 (A-1 y N-5 de v1: la noche de 1952 alineada con cap-00 y el sobre sin subrayado); v9 y v11, correcciones mecánicas; `cap-22-v7-continuidad.md`: BLOQUEANTES 0, AJUSTA 0; `cap-22-v12-mecanico.md`: CORREGIR 0). Cierre del 2026-11-13, rehecho después de la deriva. Séptimo capítulo de la Parte Tres. Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-3.md` todavía no existe: el epígrafe de 2021 (Silvia; Malena no vino al responso) no se cuenta como leído. Cap-22 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-22** («La galería», EG-4), sobre el texto cerrado en `capitulos/cap-22.md` (**v18**, idéntica a `borradores/parte-3/cap-22-v18.md`; la v7 aplica la deriva de cap-22 (A-1 y N-5 de v1: la noche de 1952 alineada con cap-00 y el sobre sin subrayado); v9 y v11, correcciones mecánicas; v13, v15 y v17, correcciones sin juez: dos de forma (L103 «Todos miran el casco.», L171 la postura de pie), el mensaje de Nadia alineado con MEDIA-2 (B-1 de `cap-22-v13-continuidad.md`) y tres recortes de forma; `cap-22-v15-continuidad.md`: BLOQUEANTES 0, AJUSTA 1; `cap-22-v18-mecanico.md`: CORREGIR 1). Primer cierre del 2026-11-13; **recierre del 2026-11-22** sobre v18 (alfa). Séptimo capítulo de la Parte Tres. Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-3.md` ya existe: el epígrafe de cap-22 (el registro de Pedro, 9.10.21, el velorio de Silvia) se cuenta como leído, igual que los de cap-16 a cap-21. Cap-22 **no** es el último capítulo cerrado en orden de lectura (lo es cap-99): esta foto no se copia a `escaleta/estado-hilos.md`.
 
 ## Hilos
 
@@ -12,7 +12,7 @@ Foto del estado del libro **después de cap-22** («La galería», EG-4), sobre 
 | H-04 La galería y Tomás | **Pagado en parte**: la cámara en página (el casco, el cajón deshecho, el rótulo de Huemul, el recostado sobre el banco, el otro en el agua baja); Tomás entra dos veces sin mirar; la Custodia cava del otro lado del túnel viejo; la casa de Tomás arde con el muelle y la lancha | 0 |
 | H-05 La Custodia y la extracción | **Fuerte**: cavan de noche detrás de la tierra («Dale, que a las siete quiere ver hueco»); el reflector los encuentra en el bote («Ya saben quién»); antes del alba, la casa, el muelle y la lancha de Tomás arden. Nadie ve quién | 0 |
 | H-06 Wade Meridian | Sin mover | 2 |
-| H-07 El Umbral | **Se mueve**: el mensaje de Nadia en página: Julián muerto el 24 con la piedra en el puño y «Quién te tocó. Todo.»; la piedra, a la comunidad por reclamo de Ismael, la tiene Funes; «hoy lo enterramos.» | 0 |
+| H-07 El Umbral | **Se mueve**: el mensaje de Nadia en página: Julián muerto el 24 con la piedra en el puño y «Quién te tocó. Todo.»; «la piedra no está en el acta. funes subió con los bomberos. yo no la quise. la tiene funes.»; «hoy lo enterramos.» | 0 |
 | H-08 La cortina de Hitler | Sin mover | 2 |
 | H-09 Raúl y 2003 | **Fuerte**: Lucía dentro de Raúl en 1997 (sobrio, solo, H-9, la medición, «no cierra»); recuerda 2003 sin decir qué declaró: «A los dieciséis había atendido el teléfono cuando llamaban del Balseiro» y «A los veintidós había dicho otra cosa.» (RV-08, vis. 3) | 0 |
 | H-10 Pedro y la Armada | Tenue: el aviso de Pedro releído; «el que le pedía que lo esperara había estado en la cocina de Tomás antes que ella» y «se lo había guardado» | 0 (tenue) |
@@ -21,7 +21,7 @@ Foto del estado del libro **después de cap-22** («La galería», EG-4), sobre 
 | H-13 La ley | Sin mover | 2 |
 | H-14 La mujer de la bahía | Sin mover | 3 |
 | H-15 La guardia | En clave de cuerpo: Tomás monta guardia en la visera y en el bote, entra a la hora, espera hasta las cuatro y diez | 0 |
-| H-16 Los epígrafes | `epigrafes/parte-3.md` no está escrito | 7 (**alerta**) |
+| H-16 Los epígrafes | **Se mueve**: el registro de Pedro del 9.10.21, el velorio de Silvia: «Olaciregui me dio la mano con las dos y me dijo»; «Malena llegó a las 19.40, cuando el capellán ya se había ido.»; «Yo estuve en la puerta, recibiendo.» (`epigrafes/parte-3.md`, escrito después del primer cierre) | 0 (se cierra la alerta) |
 
 ## Facciones
 
@@ -29,7 +29,7 @@ Foto del estado del libro **después de cap-22** («La galería», EG-4), sobre 
 |---|---|---|---|
 | La Custodia | Cava de noche el túnel de 1952 hasta casi la cámara (voces, una pala contra madera, luz blanca por una rendija; «a las siete quiere ver hueco»: alguien manda); el reflector de la ladera encuentra el bote a unos doscientos metros de la visera; antes del alba arden la casa, el muelle y la lancha de Tomás | Coincide con `facciones.md` (30/6-1/7: entra por tierra al alba; Ibarra incendia la casa creyéndola vacía, para quemar la lancha). La página no nombra a Ibarra ni dice si la casa ardió por la lancha o por ellos. Las siete contra ‹al alba› (09:11): AJUSTA de v1, sigue (ver abajo) | 0 |
 | Wade Meridian | Nada en página | Hollis en La Angostura / El Cruce (1-3/7, cap-23) | 2 |
-| Comunidad del Umbral | El mensaje de Nadia: entierro, la piedra con Funes por reclamo de Ismael | La caravana anunciada y Funes armado (cap-23) | 0 |
+| Comunidad del Umbral | El mensaje de Nadia: entierro; la piedra fuera del acta, con Funes, que subió con los bomberos | Coincide (MEDIA-2: Funes se la sacó del puño antes de la policía; la página no lo dice). La caravana anunciada y Funes armado (cap-23) | 0 |
 | CNEA (Gerencia) | Nada (Kreimer, solo como mano ausente) | La causa con ‹indagatoria fijada› (P-509) | 5 (**alerta**) |
 | Iriarte y la televisión | Nada | cap-36 | — |
 | Prensa | El titular «Encuentran sin vida a un joven en el Uritorco» (el 24, que Lucía no abrió) | — | 0 |
@@ -51,6 +51,7 @@ Foto del estado del libro **después de cap-22** («La galería», EG-4), sobre 
 - **El objeto guarda todo lo que lo tocó**: hombres de uniforme de distintas épocas que tocan un minuto y se van (sin fechas ni ‹mayo›); la muchacha rapada con el «17»; un oficial joven con uniforme de los ochenta, sin cara: «Ya está.»; un oficial que en una playa de noche preguntó «¿El chico guardó la astilla?», con la voz del de «Usted estaba de guardia».
 - **Raúl en 1997**: partió la piedra; la astilla le quedó tibia; el sobre «H-9»; la tocó sobrio, solo, midió con el mismo cronómetro, anotó «¿cambia con el campo?» y «no cierra». La mano de Kreimer no está entre las del casco.
 - **La noche de 1952 por los ojos de Brandt** (sin nombre): el fósforo y la cara de un muchacho de dieciocho; el cajón entra a la cámara; el de civil (la cara del oficial del capote, siete años mayor): «El General quiere que esto no haya existido nunca.»; matan al viejo, que cae contra la pared del banco y resbala al agua (como en cap-00); Brandt herido apoya la palma; «Déjelo. Ese ya no está.»; el muchacho del farol retrocede, tropieza y toca, y alguien se la separa; palas, un golpe, la agonía despierto con la mano encima. Paga el corte del prólogo (P-137).
+- **El registro de Pedro** (epígrafes de cap-16 a cap-22): Olaciregui y el anciano de La Angostura (5.5.96); el sobre cerrado al Centro Atómico (2.12.97); la guardia del 28.6.84, «Sin novedad.»; la lata que desaparece de la mesa (7.7.90); el retiro y la escollera (agosto de 2016); el velorio de Silvia (9.10.21). Nada dice qué había en los paquetes ni en el sobre.
 - **El núcleo está despierto** y cobra sin tocarlo, más de lo calculado; el alcance, unos seis pasos.
 - **La Custodia** cava hacia la cámara, vio salir el bote y quema la casa de Tomás.
 - Lo que el lector **no** vio: quién quemó la casa; el nombre de nadie de la cascada; qué declaró Lucía en 2003; qué es la bitácora.
@@ -70,7 +71,8 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-21 s
 - **Lucía** (cap-22): «—Voy a apoyar la mano y no la voy a levantar —dijo ella—. Si a la hora no salí, entra y me la separa. No mira el casco: me mira a mí. Me agarra de la manga, no de la piel.» / «—No lo va a tocar. Va a tocar la manga de una campera.» / «—Mi padre, entero —dijo en voz alta, con la linterna en la mano libre—. Y lo que pasó acá.» / «—Lo vi —dijo—. Usted tenía dieciséis.» / «guardalo crudo. todo. no lo limpies». Coincide: instrucciones de protocolo, el número antes que la frase, el termómetro leído «como leía el número de un precinto». Sigue **sin humor**, segundo capítulo seguido (marca de cap-21): justificado por la ficha (culpa, el golpe de la Parte); si cap-24 y cap-25 siguen igual, es deriva de voz.
 - **Tomás** (cap-22): «—De noche no leo sin los anteojos, señora. Dígamela corta.» / «—¿Y a mí quién me suelta?» / «—Doce minutos, señora. Desde que usted dijo el número. Yo miré el reloj.» / «—No pare —dijo Tomás—. El que para es el que se esconde.» / «—Ya saben quién —dijo él.» / «—Dos —dijo él, y apoyó la pala contra la roca—. La primera no me la pidió usted.» Coincide: «señora», usted, pregunta con pregunta, saber de lanchero, frases cortas. Sin ‹harto› en este capítulo.
 - **Gastón** (cap-22, por mensaje): «puede ser la tormenta: anoche hubo Kp 4. no te digo que no.» / «llamame cuando salgas de donde estés». Coincide (minúsculas de chat, la cautela).
-- **Nadia** (cap-22, por mensaje): «yo no la quise. la tiene funes.» / «hoy lo enterramos.» Seca; nueva en duelo.
+- **Nadia** (cap-22, por mensaje): «la piedra no está en el acta. funes subió con los bomberos. yo no la quise. la tiene funes.» / «hoy lo enterramos.» Seca; nueva en duelo.
+- **Pedro** (cap-22, epígrafe, registro de 2021): «Yo estuve en la puerta, recibiendo.» Coincide con el registro de parte de servicio de los epígrafes anteriores.
 - **El oficial de la playa** (cap-22, en la cascada): «—¿El chico guardó la astilla?». **El oficial joven de los ochenta**: «—Ya está.» **El de civil**: «—El General quiere que esto no haya existido nunca.» / «—Déjelo. Ese ya no está.» **Brandt**: «—*Hilfe*.» **Un hombre de la obra**: «—Dale, que a las siete quiere ver hueco».
 
 ## Motivos
@@ -81,7 +83,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-21 s
 | grabación | **pico**: la página de testigo, «Este no tenía cero y guardaba la primera lectura con la misma resolución que la última, sin descartar ninguna.»; las manos que llegan de a uno | gastado en la forma del instrumento sin cero: no repetir |
 | memoria | Raúl por dentro; el fósforo; el pueblo donde el mar volvía | se carga |
 | silencio | Lucía borra «Ya estoy»; no dice que no esperó a Pedro; Tomás no dice cuánto le costó ni que tiene frío («No es nada, señora.»); rema sin contestar «Usted tenía dieciséis.» | fuerte |
-| guardia | Tomás en el umbral y en el bote; el muchacho con el fusil en la playa; «Usted estaba de guardia» | se carga |
+| guardia | Tomás en el umbral y en el bote; el muchacho con el fusil en la playa; «Usted estaba de guardia»; en el epígrafe, Pedro en la puerta del velorio | se carga |
 | relojes | el reloj de Anselmo puesto en hora con el cronómetro; «Doce minutos»; «Las cuatro y diez»; el cronómetro de Raúl en 1997, «con la tapa todavía sin rayar» | fuerte; el de Anselmo es lo que Tomás lleva encima cuando arde la casa |
 | manos | la palma en el casco; la mano de Tomás en el hombro; la manga; la mano de Raúl («tiene una quemadura vieja en el nudillo del índice»); las manos de uniforme; la de Osvaldo que no está; la de Brandt que nadie separa | **pico**; descansar |
 
@@ -104,13 +106,13 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-21 s
 | R-14 Lucía y Nadia (y Julián) | El mensaje; Lucía no contesta. Silencio declarado hasta cap-30 | 0 (declarado desde acá) |
 | R-17 Lucía e Ibarra | Fuera de escena: el reflector y el fuego (sin nombre) | 0 (cierra la alerta) |
 | R-09 Pedro y Tomás | Sin beat | 1 |
-| R-02 Pedro y Malena | Sin beat | 2 |
-| R-06 Pedro y Olaciregui | Sin beat | 2 |
+| R-02 Pedro y Malena | Epígrafe (2021): «Malena llegó a las 19.40, cuando el capellán ya se había ido.»; ella se queda al lado del cajón y él en la puerta | 0 |
+| R-06 Pedro y Olaciregui | Epígrafe (2021): «Olaciregui me dio la mano con las dos y me dijo» ‹lo que necesites› | 0 |
 | R-18 Malena y Olaciregui | Sin beat | 2 |
 | R-12 Pedro y Valeria | Sin beat | 2 |
 | R-03 Pedro y Javier | Sin beat | 2 |
 | R-16 Javier y Rosa (y Pedro) | Sin beat | 2 |
-| R-15 Lucía e Ismael | A distancia: Ismael reclamó la piedra (en el mensaje) | 0 (tenue) |
+| R-15 Lucía e Ismael | Sin beat: desde v15 el mensaje de Nadia no nombra a Ismael | 3 |
 | R-04 Lucía y Susana | Tenue: la mesa de la cocina con los dos cuadernos, sin Susana | 3 |
 | R-13 Lucía y Dekker | Sin beat | 3 |
 | Lucía y Funes (sin ID) | A distancia: «la tiene funes.» | 0 (tenue) |
@@ -139,17 +141,19 @@ Lucía empuja: decide no esperar, hace la cuenta, da la instrucción, pide enter
 | Brandt (sin nombre; el recostado) | cap-22 (cuerpo en la cámara; en la cascada, 1952) |
 | Vogel (sin nombre; el otro, en el agua) | cap-22 |
 | Gastón | cap-22 (mensaje); en escena: cap-15 |
-| Nadia, Julián (muerto), Ismael, Funes | cap-22 (por el mensaje); en escena: cap-19 |
-| Pedro Freire | cap-22 (el aviso releído); en escena: cap-20 |
+| Nadia, Julián (muerto), Funes | cap-22 (por el mensaje); en escena: cap-19 |
+| Ismael | cap-19 (el mensaje de cap-22 ya no lo nombra) |
+| Pedro Freire | cap-22 (el aviso releído; el epígrafe, 2021); en escena: cap-20 |
 | Kreimer | cap-22 (mano ausente); en escena: cap-15 |
 | Ibarra | cap-14 (en cap-22, el reflector y el fuego, sin nombre) |
-| Malena, Olaciregui, Caroline, Valeria | cap-20 (Olaciregui, sin cara, en la cascada: cap-22) |
+| Malena, Olaciregui, Caroline, Valeria | cap-20 (Olaciregui, sin cara, en la cascada: cap-22; Malena y Olaciregui, en el epígrafe de 2021: cap-22) |
+| Silvia | epígrafe de cap-22 (el velorio, 9.10.21) |
 | Javier, Rosa | cap-18 (Javier a los dieciocho, en la memoria de Brandt: cap-22) |
 | Hollis, Dekker, Susana | cap-19 |
 | el vecino, la Chola | cap-21 |
 | el casco (el núcleo) | cap-22, la cámara |
 | la astilla y el pañuelo de Javier | cap-19 (en 1997, en la cascada: cap-22) |
-| la piedra del Umbral | cap-22 (con Funes, por el mensaje) |
+| la piedra del Umbral | cap-22 (fuera del acta, con Funes, por el mensaje) |
 | el cronómetro de Raúl; la planilla | cap-22, escena 4 (en la bolsa; «2 h / 5 h»; la planilla mojada en los bordes) |
 | el termómetro de contacto | cap-22, escena 2 (en el bolsillo de Lucía) |
 | el teléfono de Lucía | cap-22, escena 4 (prendido en el bote) |
@@ -193,8 +197,16 @@ Notas de este cierre:
 - **N-2.** «la pared del banco» nombra dos lugares (la del fondo, donde está el casco, y el frente del escalón por donde el viejo resbala al agua): N-1 de `cap-22-v7-continuidad.md`, para la alfa.
 - **N-3.** «el de la lancha, al que le había contado lo del mar» coincide con cap-00; cap-21 dijo ‹galpón› (N-6 de cap-21).
 - **N-4.** «Estaba acostada en el banco, lejos del casco» y «El casco estaba a un metro» (N-5 de v5).
-- **N-5.** Los CORREGIR 3 de `cap-22-v6-mecanico.md` quedaron resueltos en v9 y v11 (`cap-22-v12-mecanico.md`: CORREGIR 0); la línea de cap-22 en `informes/pendientes.md` se puede marcar RESUELTO.
+- **N-5.** Los CORREGIR 3 de `cap-22-v6-mecanico.md` quedaron resueltos en v9 y v11. En el recierre queda abierto el CORREGIR 1 de `cap-22-v18-mecanico.md` (L129, «porque no le da igual»: acto con su explicación); es la línea de cap-22 en `informes/pendientes.md`.
 - **N-6.** `biblia/sistema.md`, tabla de usos, fila "La cascada", todavía dice ‹quién lo tocó (y quietud del agua)›; la página dice «Mi padre, entero» y «Y lo que pasó acá.» (N-3 de v7, para el arquitecto).
+
+**Recierre del 2026-11-22 (v18).**
+
+- **A-13. La piedra no pasó por la policía** (B-1 de `cap-22-v13-continuidad.md`, resuelto en v15; `decisiones.md` 2026-11-13, MEDIA-2). La página dice «la piedra no está en el acta. funes subió con los bomberos.» Sale el reclamo de Ismael con las fotos de la vitrina. Cap-33, cap-34 y el pago de P-078 en cap-38 (‹Esta no entró nunca en un acta›) quedan apoyados. Que Funes se la sacó del puño no está en página: ninguna ficha lo da por dicho por Nadia. Ledger (P-078), cronología (24/6 y 30/6) y `quien-sabe-que.md` actualizados.
+- **A-14. Los días de Bariloche y la defensora siguen sin página** (A-1 de `cap-22-v15-continuidad.md`; ALTA-3). P-509 queda con el progreso de cap-22 previsto y sin texto; cap-35 lo recupera como pasado. Ninguna ficha da por dicha la salida sin aviso del lunes 29.
+- **A-15. Fotos posteriores que esta revisión deja viejas** (no se reescriben): la de cap-23 todavía dice que `epigrafes/parte-3.md` no está escrito (H-16 en alerta, 8) y cuenta R-15 en 0 por el video; con este recierre, R-15 llega a cap-23 desde 3 sin beat, y los epígrafes de la Parte Tres ya están.
+- **N-7.** Los cambios de forma de v13 a v17 («Todos miran el casco.», «la alumbró para tenerla de referencia», «Una de esas manos se queda más que las otras», «Apoyó la mano en la roca y se paró agarrada de la pared.») no tocan ninguna ancla: `libro.py siembras` da 0 perdidas.
+- **N-8.** La DUDA de `cap-22-v18-mecanico.md` sobre «la lapicera» (L129, L131, L161) no es de continuidad: las tres son de Raúl, no de Kreimer; la birome roja de Osvaldo está solo en L119. No hay contradicción con el glosario.
 
 Siguen del cierre anterior (sin cambio): A-6 a A-8 y N-1 a N-9 de la foto de cap-21; A-1 a A-8 de la de cap-20 y A-1 a A-16 de la de cap-19. Las A-1 a A-5, A-9 a A-11 de cap-21 quedaron resueltas en página.
 
@@ -205,8 +217,8 @@ Siguen del cierre anterior (sin cambio): A-6 a A-8 y N-1 a N-9 de la foto de cap
 - Lo que Tomás sabe: que ella lo vio a los dieciséis; que pidió «Lo que pasó acá» (no a su padre); que la Custodia los vio y que la casa ardió con la lancha. Lleva encima el reloj de Anselmo, lo único que sacó de la casa. Está helado (boca morada, el pantalón duro de helada): la fiebre de cap-23 parte de ahí. La Chola está con el vecino.
 - Lucía: botas mojadas sobre las medias de Tomás, la manta al hombro, la planilla mojada en los bordes, el cronómetro y el termómetro; el teléfono prendido (en la costa no hay señal).
 - La Custodia: iba a entrar por tierra «a las siete»; los vio salir; quemó la casa, el muelle y la lancha. Nadie vio quién (Ibarra, sin nombre).
-- Nadia: silencio declarado hasta cap-30; Lucía no le contestó.
-- Alertas: H-16 los epígrafes de la Parte Tres (7); la CNEA (5 sin actuar). Cerradas: R-17 Ibarra, Javier y Brandt, R-10.
+- Nadia: silencio declarado hasta cap-30; Lucía no le contestó. Lucía sabe que la piedra no está en el acta y que la tiene Funes; no sabe cómo la consiguió.
+- Alertas: la CNEA (5 sin actuar). Cerradas: H-16 (los epígrafes de la Parte Tres ya están), R-17 Ibarra, Javier y Brandt, R-10.
 - Apertura de cap-22: continuación directa; cierre: imagen. Cap-23 no repite el cierre en imagen de fuego.
 - Voz de Lucía: dos capítulos seguidos sin humor; cap-23 (Pedro la ve) puede devolverle una ironía, una.
 - Motivos gastados: el instrumento sin cero, la gota quieta, manos y testigo en pico: que descansen.

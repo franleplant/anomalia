@@ -1,11 +1,11 @@
 # cap-22 — La galería
 
-**POV:** Lucía. Noche del 30 de junio al 1 de julio de 2026. Texto: v12.
+**POV:** Lucía. Noche del 30 de junio al 1 de julio de 2026. Texto: v18.
 
 ## Qué pasa
-1. **La visera.** Mensaje de Nadia: Julián, muerto el 24 en la cumbre con la piedra en el puño y «Quién te tocó. Todo.» en el bolsillo; la piedra, con Funes. Relee a Pedro, escribe «Ya estoy» y lo borra. Planilla: «2 h». Instrucción a Tomás: una hora, la manga.
-2. **La cámara.** El casco sin junta, el rótulo de Huemul, los dos muertos. Con la mano a un palmo pierde doce minutos; Tomás entra a buscarla.
-3. **La cascada.** Palma apoyada: «Mi padre, entero» y «Y lo que pasó acá.» Una gota queda quieta. Uniformes; «¿El chico guardó la astilla?»; el «17»; un oficial de los ochenta: «Ya está.». La mano de Osvaldo no está. El instrumento sin cero. Raúl en 1997, sobrio: la astilla tibia, «¿cambia con el campo?», «no cierra», feliz, pensando en ella. Brandt: el fósforo, «El General quiere que esto no haya existido nunca.», «Déjelo. Ese ya no está.», el muchacho que toca, un golpe, la agonía. Lucía se queda hasta el final.
+1. **La visera.** Mensaje de Nadia: Julián, muerto el 24 en la cumbre con la piedra en el puño y «Quién te tocó. Todo.» en el bolsillo; la piedra, fuera del acta, con Funes. A Pedro: «Ya estoy», escrito y borrado. Planilla: «2 h». Instrucción a Tomás: una hora, la manga.
+2. **La cámara.** El casco sin junta, el rótulo de Huemul, los dos muertos. A un palmo pierde doce minutos; Tomás entra.
+3. **La cascada.** Palma apoyada: «Mi padre, entero» y «Y lo que pasó acá.» Gota quieta. Uniformes; «¿El chico guardó la astilla?»; el «17»; un oficial de los ochenta: «Ya está.». La mano de Osvaldo no está. El instrumento sin cero. Raúl en 1997, sobrio: la astilla tibia, «¿cambia con el campo?», «no cierra», feliz, pensando en ella. Brandt: el fósforo, «El General quiere que esto no haya existido nunca.», «Déjelo. Ese ya no está.», el muchacho que toca, el golpe, la agonía. Lucía se queda hasta el final.
 4. **La vuelta.** Despierta abrigada. «2 h / 5 h». Tres pasos, seis. Tomás entró dos veces y está helado. El reflector los encuentra. «Usted tenía dieciséis.» Gastón: caída a las 23.06, también en Hermanus. «guardalo crudo». Arde la casa de Tomás.
 
 ## Qué aprende cada uno
