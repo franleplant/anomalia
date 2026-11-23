@@ -150,7 +150,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el visitante de mayo | «el visitante de mayo» | Olaciregui, en la grabación de Tomás | cap-27 | Tomás nunca dice su nombre |
 | la jueza (federal) | la jueza; «la doctora» (en boca de la secretaria y la teniente) | jueza federal con jurisdicción en Villa La Angostura (P-067); la de la camioneta que fue al portón | cap-28 | sin nombre; minúscula; trato de usted; «doctora» |
 | la secretaria (del juzgado) | la secretaria | secretaria joven del juzgado federal; tipea, imprime, llama a Gendarmería y Prefectura | cap-28 | sin nombre |
-| Poder Judicial de la Nación | «Poder Judicial de la Nación» | la placa de bronce del edificio del juzgado | cap-28 | sede sin nombrar |
+| Poder Judicial de la Nación | «Poder Judicial de la Nación» | en cap-23, la oblea con el escudo en la puerta de la camioneta que va al portón; en cap-28, la placa de bronce del edificio del juzgado | cap-23 | sede sin nombrar; entre comillas en la narración |
 | Cutral Co | Cutral Co | localidad de Neuquén sobre la ruta de la meseta hacia el oeste | cap-28 | sin guion |
 | el pontón | el pontón | el de Prefectura, con los buzos, para el reconocimiento del jueves 23 | cap-28 | minúscula |
 | «Para el relevo» | «Para el relevo» | encabezado de la última nota de servicio de Pedro, a mano y sin firmar (dom 12/7) | cap-28 | en el epígrafe de la Parte Tres (`epigrafes/parte-3.md`), «Para el relevo.» como primera oración de la nota; en cap-28 la nota se nombra sin citar el resto |
@@ -170,7 +170,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la boca de tierra | la boca de tierra | la entrada del túnel en la ladera, arriba de la playa de la galería (la del croquis de 1953) | cap-18 | de noche, lámparas de cabeza; de día, «una chapa con candado» (cap-30) |
 | la franja clara | la franja clara | el corte de tierra suelta y raíces al ras que baja derecho de la boca de tierra a la playa, entre los coihues | cap-30 | por ahí van a bajar lo de la cámara, «con eslingas y un malacate arriba» |
 | la barcaza | la barcaza | la del «estudio batimétrico»: de aluminio, chata, rampa en la proa, grúa chica de malacate plegada; fondeada en una caleta del fondo del Brazo hasta el lunes 20 | cap-28 | amarra en la playa de la galería con un cabo a una piedra y un ancla a popa (cap-30); «el patrón», sin nombre |
-| Parques Nacionales | Parques Nacionales | el permiso que la contratista acompañó para el estudio batimétrico | cap-30 | en boca de la secretaria |
+| Parques Nacionales | Parques Nacionales; «Parques» | el permiso que la contratista acompañó para el estudio batimétrico (cap-30); la camioneta verde de la seccional (cap-23) | cap-23 | en cap-23, abreviado: «una camioneta verde de Parques»; completo en boca de la secretaria (cap-30) |
 | la lancha de la sonda | la lancha de la sonda; las dos lanchas | dos lanchas grandes, blancas, de Wade, en una caleta del Brazo; la de la sonda lleva un caño atado a la borda con la punta hundida, un mástil corto con antena y un hombre con una tableta | cap-30 | Hollis, «el americano de la barranca», en la otra |
 | las boyas (de la Custodia) | las boyas naranjas | las del estudio de la Custodia, sobre lo hondo del Brazo | cap-30 | en cap-29, «¿boyas?» en la planilla |
 | la lancha gris | la lancha gris | la de la Custodia, sin nombre en el casco, con Ibarra al timón | cap-30 | Ibarra sin nombre en página: «el de los guantes» |
@@ -462,7 +462,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el Hospital Zonal (de Bariloche) | el hospital; la sala de clínica; la guardia | donde internan a Pedro (sala de clínica) y, dos pisos abajo, a Kreimer bajo custodia | cap-35 | la página no da el nombre del hospital (el real: Hospital Zonal «Dr. Ramón Carrillo», `investigacion/patagonia-hoy.md`); «dos pisos más abajo» |
 | el elemento (secuestrado) | «elemento»; «el elemento secuestrado» | el casco, en la causa de la jueza federal | cap-35 | en boca de la secretaria, de la jueza y en el escrito de Lucía; para el gendarme, «la cosa» |
 | el galpón de Prefectura | el galpón | donde Prefectura guarda el casco, en el puerto de La Villa, sobre tacos de madera, bajo una lona verde | cap-35 | piso de cemento; la mesa plegable de la jueza junto a la puerta |
-| La Villa | el puerto de La Villa | el puerto de Villa La Angostura | cap-35 | «La Villa», con mayúscula en el artículo |
+| La Villa | La Villa; el puerto de La Villa | Villa La Angostura, el pueblo (cap-23: la cabaña «en La Villa»); el puerto (cap-35) | cap-23 | «La Villa», con mayúscula en el artículo |
 | Samoré | Samoré | el paso Cardenal Samoré, a Chile, donde Gendarmería detiene a Hollis el viernes 24 | cap-35 | sin «Cardenal» en página |
 | Cancillería | Cancillería | el oficio con la nota de la embajada de Estados Unidos abrochada atrás | cap-35 | mayúscula |
 | el secretario (de la jueza) | el secretario | el que escribe en una computadora en el galpón y recibe la memoria | cap-35 | sin nombre; distinto de «la secretaria (del juzgado)» (cap-28), que cita a Lucía por teléfono |
@@ -550,6 +550,19 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la peregrina | la peregrina; «a young pilgrim», «the pilgrim» | la peregrina joven del Umbral (cap-33), en la nota del diario de Windhoek | cap-99 | el testimonio, en inglés y en cursiva de bloque; la línea en castellano entre paréntesis |
 | los dátiles | «Son dátiles de mi pueblo» | el regalo de Abigail, en una caja de cartón con etiqueta de aduana | cap-99 | — |
 | la asociación | la asociación | la que dice que el testimonio es «de cuatro familias» | cap-99 | minúscula; sin nombre |
+| la Policía del Neuquén | la Policía del Neuquén; «la policía» | la del agente joven que escribe el acta del incendio | cap-23 | con artículo y mayúscula: «la Policía del Neuquén» |
+| el agente | el agente | el de la Policía del Neuquén, joven, con tabla con clip y birome; trata a Tomás de «don» | cap-23 | sin nombre; minúscula |
+| el acta (de la policía) | el acta; «el acta de la policía» | la del incendio de la casa de Tomás: «estufa a leña» (P-087) | cap-23 | minúscula |
+| Junín | Junín | de donde viene el perito anunciado por el agente | cap-23 | en página, solo «Junín» (Junín de los Andes, por la geografía; la página no lo dice) |
+| la seccional (de guardaparques) | la seccional | casa de madera con chimenea, una bandera y una camioneta verde de Parques; la radio baja en la mesa | cap-23 | minúscula; sin nombre de lugar en página |
+| el guardaparque | el guardaparque | el de la seccional: unos cuarenta años, campera verde, birome atada con hilo a la carpeta; escribe la declaración de Pedro y la eleva | cap-23 | sin nombre; minúscula; distinto de los de cap-34 |
+| la intendencia | la intendencia | la del Parque, adonde el guardaparque eleva la declaración | cap-23 | minúscula |
+| la federal | «la federal» | la justicia federal, en boca del guardaparque: «Con esto va a ir a la federal.» | cap-23 | minúscula; ver «la jueza (federal)» (cap-28) |
+| «Declaración del Sr. Freire, que contradice el acta policial» | «Declaración del Sr. Freire, que contradice el acta policial» | la línea que el guardaparque escribe al pie | cap-23 | texto que se repite idéntico si se cita (ancla de P-087); «Sr.» abreviado |
+| el de seguridad | el de seguridad | el guardia privado del portón de la obra, con uniforme de empresa y radio en el cinturón | cap-23 | sin nombre; minúscula |
+| la cabaña (de La Villa) | la cabaña | la que Pedro consigue en La Villa con una llamada para Tomás, Lucía y la Chola; sillón, estufa, mesada, sendero de tierra hasta el lago | cap-23 | distinta de la de Villa Los Coihues (cap-09) y de la de Kreimer (cap-15) |
+| la huella de la obra | la huella de la obra | sale de la 231 entre dos coihues; portón de caño galvanizado con candado de cadena; casilla de chapa | cap-23 | ver «la obra (de la ladera)» (cap-21) |
+| pavón | «con el pavón nuevo» | el acabado de las armas largas del video del Umbral | cap-23 | minúscula |
 
 ## Archivado: términos del texto de cap-08 a cap-15 de la primera escritura de la Parte Dos (`.thrash/parte-dos-v1/`)
 

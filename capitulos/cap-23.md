@@ -4,13 +4,13 @@
 
 El hombre lo dijo agachado a la ventanilla, antes de que Pedro apagara el motor. Tenía una gorra de lana y los puños de la campera tiznados. Era el de la punta, el vecino; lo dijo él mismo, con el mentón para el lado de su casa, y no dio el nombre.
 
-Desde la huella se veía la costa entera. Donde había estado la casa de Tomás quedaba un humo bajo, pegado al suelo, y la chapa del techo retorcida sobre un montón negro. En el agua, contra los palos del muelle, flotaba el casco quemado de la lancha. Arriba del camino de piedras había un patrullero con la puerta abierta. Tomás estaba sentado en una piedra frente a la ceniza, de espaldas a la huella, con la gata en la falda.
+Donde había estado la casa de Tomás quedaba un humo bajo, pegado al suelo, y la chapa del techo retorcida sobre un montón negro. En el agua, contra los palos del muelle, flotaba el casco quemado de la lancha. Arriba del camino de piedras había un patrullero con la puerta abierta. Tomás estaba sentado en una piedra frente a la ceniza, de espaldas a la huella, con la gata en la falda.
 
 —Los bomberos vinieron a las seis y media —dijo el vecino, más bajo—. Ya no había qué.
 
 —¿Quién los llamó?
 
-—Yo. Subí a la ruta. Acá el teléfono no agarra.
+—Yo. El fijo estaba muerto, con el viento. Subí a la ruta.
 
 —¿Y la mujer que vino el lunes?
 
@@ -26,7 +26,7 @@ El agente de la Policía del Neuquén era joven y llevaba una tabla con clip apo
 
 —La estufa a leña, ¿no, don? —dijo—. Se le quedó prendida.
 
-Tomás acariciaba a la gata entre las orejas, con dos dedos, siempre en el mismo lugar. El agente dejó pasar un momento y escribió. Después se volvió hacia Pedro.
+Tomás acariciaba a la gata entre las orejas, con dos dedos, siempre en el mismo lugar. El agente escribió. Después se volvió hacia Pedro.
 
 —¿Usted es familiar?
 
@@ -78,7 +78,7 @@ Pedro apoyó la mano sobre el bolsillo de la campera, donde tenía el teléfono.
 
 —¿Lo vio a él?
 
-—Vi lo que él veía. Las manos, la letra. La cara no: uno no se ve la cara. —Levantó un hombro—. Está bien. Ya la tenía de las fotos.
+—Vi lo que él veía. Las manos, la letra. La cara no: uno no se ve la cara. Está bien. Ya la tenía de las fotos.
 
 —Estaba solo —siguió—. Estaba contento.
 
@@ -92,9 +92,7 @@ Lo miró.
 
 —Fui.
 
-Lucía sacó el teléfono del bolsillo del pulóver, lo desbloqueó, buscó y lo dejó sobre la mesa, entre los dos, con la pantalla para arriba. Era la conversación con él. Abajo, el aviso del domingo: «No vaya sola. Espéreme: llego el miércoles. P.». Arriba, más viejas, las dos fotos que ella le había mandado un viernes de junio: la carta de Tomás y el sobre con el remitente.
-
-Pedro las vio. Ella también. Dejó el teléfono ahí.
+Lucía sacó el teléfono del bolsillo del pulóver, lo desbloqueó, buscó y lo dejó sobre la mesa, entre los dos, con la pantalla para arriba. Era la conversación con él. Abajo, el aviso del domingo: «No vaya sola. Espéreme: llego el miércoles. P.». Arriba, más viejas, las dos fotos que ella le había mandado un viernes de junio: la carta de Tomás y el sobre con el remitente. Pedro las vio. Ella también. Dejó el teléfono ahí.
 
 —El vuelo aterrizó a las once —dijo Pedro—. La ruta estaba cerrada en el Correntoso hasta las ocho. La llamé desde el aeropuerto.
 
@@ -128,7 +126,7 @@ Pedro dejó la campera a medio poner.
 
 Tomás cerró la tapa del reloj. Pedro terminó de ponerse la campera y salió.
 
-La huella de la obra salía de la 231 entre dos coihues y subía en curva. A la mitad habían puesto un portón de caño galvanizado, nuevo, con candado de cadena. Un cartel blanco decía «Estudio geotécnico», y abajo, en letra chica, el nombre de una sociedad. Más arriba, entre los árboles, trabajaba un compresor.
+La huella de la obra salía de la 231 entre dos coihues y subía en curva. A la mitad habían puesto un portón de caño galvanizado, nuevo, con candado de cadena. Un cartel blanco decía «estudio geotécnico», y abajo, en letra chica, el nombre de una sociedad. Más arriba, entre los árboles, trabajaba un compresor.
 
 El de seguridad salió de una casilla de chapa con el uniforme de una empresa privada y una radio en el cinturón. Se paró del lado de adentro.
 
@@ -158,7 +156,7 @@ Volvió a la ruta y siguió hacia el paso hasta una curva que se abría sobre el
 
 La seccional era una casa de madera con chimenea, una bandera y una camioneta verde de Parques en la entrada. Adentro había una radio en la mesa, con el volumen bajo. El guardaparque tendría cuarenta años, campera verde y una birome atada con hilo a la carpeta. Le ofreció mate y Pedro dijo que no.
 
-—Pedro Freire. Capitán de navío, retirado.
+—Pedro Freire, capitán de navío, retirado.
 
 —Usted salió en las noticias —dijo el guardaparque, con la birome parada en el apellido.
 
@@ -168,7 +166,7 @@ La seccional era una casa de madera con chimenea, una bandera y una camioneta ve
 
 —En archivos ajenos —dijo Pedro—. Escriba igual.
 
-El otro siguió escribiendo. Lo hizo hablar despacio. Pedro le dio lo que había visto: en un lote rodeado de Parque se estaba moviendo tierra con un compresor, y debajo de esa ladera, a la altura del lago, había una cueva. En junio, desde la costa de enfrente, había visto una lancha sin nombre fondeada al pie de la piedra y dos buzos bajando por una línea con plomo. Esa mañana había un hombre en un bote amarrado frente a la cueva.
+El otro escribía. Lo hizo hablar despacio. Pedro le dio lo que había visto: en un lote rodeado de Parque se estaba moviendo tierra con un compresor, y debajo de esa ladera, a la altura del lago, había una cueva. En junio, desde la costa de enfrente, había visto una lancha sin nombre fondeada al pie de la piedra y dos buzos bajando por una línea con plomo. Esa mañana había un hombre en un bote amarrado frente a la cueva.
 
 —¿Los buzos, cuándo?
 
@@ -208,11 +206,11 @@ El guardaparque bajó la vista y escribió todo, hasta el reflector, y al final 
 
 —Esto lo elevo a la intendencia —dijo—. Con esto va a ir a la federal.
 
-Le dio vuelta la carpeta y le señaló dónde firmar. Ese papel lo iba a leer más gente que el guardaparque, y alguno lo iba a leer antes que la intendencia. Pedro firmó con el grado entero.
+Le dio vuelta la carpeta y le señaló dónde firmar. Pedro firmó con el grado entero.
 
 En El Cruce, frente a un hotel de dos pisos, había una pick-up doble cabina gris plomo, estacionada de culata contra el cordón, derecha, de una sola maniobra. Pedro estacionó detrás. Entró a pedir un café en la barra.
 
-El americano estaba en una mesa del fondo, de cara a la puerta, con una taza y un diario sin abrir. Masticaba chicle. Pedro lo conocía de la barranca de la caleta: el brazo estirado por encima de las rodillas de Lucía, la cara que no cambiaba. El americano también lo conocía, y siguió sentado.
+El americano estaba en una mesa del fondo, de cara a la puerta, con una taza y un diario sin abrir. Masticaba chicle. Pedro lo conocía de la barranca de la caleta: el brazo estirado por encima de las rodillas de Lucía, la cara que no cambiaba. El americano también lo conocía, y no se levantó.
 
 Pedro tomó el café de pie. Cuando sacó la billetera, la mujer de la barra le dijo que ya estaba pago. El americano levantó la taza desde la mesa.
 
@@ -220,7 +218,7 @@ Pedro tomó el café de pie. Cuando sacó la billetera, la mujer de la barra le 
 
 Pedro dejó el billete sobre la barra igual y salió. En la vereda, el teléfono tenía una llamada perdida de Los Tilos, de la mañana. La devolvió desde el auto.
 
-—Mi hijo está agitado desde el miércoles —dijo Rosa—. Pide la caja. No sé qué caja. Le digo que usted viene y se calma un rato.
+—Mi hijo está agitado desde el miércoles —dijo Rosa—. Pide la caja. No sé qué caja. Le digo que usted viene y se calma.
 
 —Voy el sábado.
 
@@ -248,7 +246,7 @@ A la noche, en la cabaña, Lucía le preguntó dónde había estado. Pedro se lo
 
 —Ahora saben que usted sabe.
 
-Pedro siguió cortando el pan.
+Pedro cortó otra rebanada.
 
 Al rato le entró un mensaje de Gastón. Traía un video.
 
@@ -294,15 +292,15 @@ El aeropuerto quedaba para el otro lado, pero el viernes a la mañana Pedro tom�
 
 En el portón había una camioneta blanca que no era de la obra. En la puerta tenía una oblea con el escudo y «Poder Judicial de la Nación». El guardaparque de la seccional estaba ahí, con su carpeta, al lado de dos hombres de ciudad: uno de saco y campera inflable, el otro con una cámara de fotos colgada y una cinta métrica en el bolsillo. El de seguridad les mostraba una carpeta de plástico, hoja por hoja. El de saco leía y daba vuelta la hoja sin detenerse en ninguna: los papeles estaban en regla.
 
-Cuando terminó de leer, el de saco devolvió la carpeta y siguió parado en el portón, mirando hacia arriba, de donde venía el ruido, hasta que el de la cámara le dijo algo. Recién entonces el de seguridad abrió el candado.
+Cuando terminó de leer, el de saco devolvió la carpeta y miró hacia arriba, de donde venía el ruido, hasta que el de la cámara le dijo algo. Recién entonces el de seguridad abrió el candado.
 
 El guardaparque lo vio en la huella y levantó la carpeta a la altura del pecho, un segundo, antes de volverse hacia los otros. Había dicho la federal. Había tardado un día. Pedro dio la vuelta en la huella y bajó a la ruta. Malena llegaba a la tarde.
 
-La vio salir por la puerta de arribos con la mochila de la cámara en un hombro y un bolso chico en la mano. Tenía puesta una campera que él no conocía. Le dio un beso rápido y le miró la cara un momento de más, de cerca.
+La vio salir por la puerta de arribos con la mochila de la cámara en un hombro y un bolso chico en la mano. Tenía puesta una campera que él no conocía. Le dio un beso rápido y le miró la cara de cerca.
 
 —Estás quemado del sol —dijo ella.
 
-—Del frío.
+—Es el viento del lago.
 
 —Es lo mismo en la cara, pa. ¿Y Lucía?
 
@@ -310,13 +308,13 @@ La vio salir por la puerta de arribos con la mochila de la cámara en un hombro 
 
 —¿Vos dormiste?
 
-—Lo necesario.
+—Anoche, algo.
 
 —Hoy dormís.
 
 En la ruta, ella preguntó de a una cosa y esperó cada respuesta, empezando por el dueño del lote. Él le dio lo que tenía, y del café de El Cruce no dijo nada.
 
-En la cabaña, Tomás estaba en el sillón con una manta encima. Tosió al verla entrar, una tos honda que le movió los hombros, y se paró igual para darle la mano.
+Tomás estaba en el sillón de la cabaña con una manta encima. Tosió al verla entrar, una tos honda que le movió los hombros, y se paró igual para darle la mano.
 
 —Tomás Yáñez, señorita. Para servirle.
 

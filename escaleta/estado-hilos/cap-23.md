@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-23
 
-Foto del estado del libro **después de cap-23** («El acta», convergencia), sobre el texto cerrado en `capitulos/cap-23.md` (**v12**, idéntica a `borradores/parte-3/cap-23-v12.md`). Rehecha el 2026-11-13 sobre v12, después de la deriva de `cap-23-v5-continuidad.md` registrada en `decisiones.md` (7 AJUSTA, manda la página) y de las correcciones sin juez de v7, v9 y v11. Cerrado **con pendientes** (`informes/pendientes.md`): los BLOQUEANTES de v5 están RESUELTOS (B-1 en v6, B-2 en v7); quedan CORREGIR 2 de `cap-23-v12-mecanico.md` (ver abajo). Octavo y último capítulo de la Parte Tres. Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-3.md` todavía no existe. Cap-23 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-23** («El acta», convergencia), sobre el texto cerrado en `capitulos/cap-23.md` (**v16**, idéntica a `borradores/parte-3/cap-23-v16.md`). **Recierre del 2026-11-22 sobre v16** (alfa: correcciones sin juez de v13 y v15, CORREGIR de `cap-23-v12-mecanico.md` y `cap-23-v14-mecanico.md`, B-1 de `cap-23-v13-continuidad.md`; ver la sección Recierre sobre v16, abajo). Rehecha antes el 2026-11-13 sobre v12, después de la deriva de `cap-23-v5-continuidad.md` registrada en `decisiones.md` (7 AJUSTA, manda la página) y de las correcciones sin juez de v7, v9 y v11. Cerrado **con pendientes** (`informes/pendientes.md`): los BLOQUEANTES de v5 están RESUELTOS (B-1 en v6, B-2 en v7); los CORREGIR de `cap-23-v6-mecanico.md` y `cap-23-v12-mecanico.md` quedaron aplicados o verificados en v13 (ver abajo). Octavo y último capítulo de la Parte Tres. Solo lo que está en página; lo que todavía no se reveló no entra. Cap-23 ya no es el último capítulo cerrado en orden de lectura (el libro está cerrado hasta cap-38 y cap-99): esta foto **no** se copia a `escaleta/estado-hilos.md`, y las fotos posteriores no se reescriben.
 
 ## Hilos
 
@@ -10,12 +10,12 @@ Foto del estado del libro **después de cap-23** («El acta», convergencia), so
 | H-02 La bitácora | **Se mueve**: la pregunta de dónde está. «El cuaderno del recibo. El de los alemanes. Lo recibió Zubiría.»; «En el archivo no estaba»; H-41; «Kreimer se la llevó.» (PF-03 en su punto más alto). Sin el capote (A-7) | 0 |
 | H-03 El topo | «Kreimer se la llevó.» se lee como dato y como acusación; Pedro toca el bolsillo con la foto de H-9 y no la saca | 0 |
 | H-04 La galería y Tomás | La ceniza: casa, muelle y lancha; la máquina del reloj sin caja; Tomás en la piedra, después en una cabaña de La Villa, con fiebre. En la cámara siguen «Los dos. Y el casco.» | 0 |
-| H-05 La Custodia y la extracción | **Fuerte**: portón nuevo con candado, «Estudio geotécnico», seguridad privada con radio, compresor; un hombre de gorro y guantes cierra un contenedor; un hombre de capucha en un bote frente a la visera, de guardia. Nadie dice quién quemó la casa | 0 |
+| H-05 La Custodia y la extracción | **Fuerte**: portón nuevo con candado, «estudio geotécnico», seguridad privada con radio, compresor; un hombre de gorro y guantes cierra un contenedor; un hombre de capucha en un bote frente a la visera, de guardia. Nadie dice quién quemó la casa | 0 |
 | H-06 Wade Meridian | **Se mueve**: la pick-up de culata en El Cruce; el americano de la barranca le paga el café a Pedro: «*For the road, captain.*»; la página de la fundación («Pionero en la anulación de la inercia»); el flaco del cuaderno, con nombre en la foto del equipo | 0 |
 | H-07 El Umbral | **Se mueve**: el video del descenso «al lugar donde la nave espera», sin decir dónde; tres hombres con armas largas nuevas | 0 |
 | H-08 La cortina de Hitler | Sin mover | 3 |
 | H-09 Raúl y 2003 | Raúl en 1997, contado a Pedro: «Estaba solo —siguió—. Estaba contento.»; «Mi mamá tenía razón.». 2003, callado | 0 |
-| H-10 Pedro y la Armada | Se mueve: «Pedro Freire. Capitán de navío, retirado.»; firma «con el grado entero» una declaración contra un acta policial; la foto de H-9 y la hoja de 1996, en el bolsillo | 0 |
+| H-10 Pedro y la Armada | Se mueve: «—Pedro Freire, capitán de navío, retirado.»; firma «con el grado entero» una declaración contra un acta policial; la foto de H-9 y la hoja de 1996, en el bolsillo | 0 |
 | H-11 La Anomalía | Sin mover | 1 |
 | H-12 Hanna y los nombres | Tenue: el «diecisiete»; «A los presos los numeraban» (Lucía no contesta; la réplica ‹A los que usaban, también.› salió en v9) | 0 (tenue) |
 | H-13 La ley | **Se mueve**: el acta de la policía de Neuquén («La estufa a leña»), la declaración en la seccional, la camioneta del Poder Judicial de la Nación en el portón | 0 |
@@ -62,7 +62,7 @@ Foto del estado del libro **después de cap-23** («El acta», convergencia), so
 
 Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-22 siguen en sus fotos.
 
-- **Pedro** (cap-23): «—Un conocido.» / «—Una semana, hasta que esto se aclare.» / «—En archivos ajenos —dijo Pedro—. Escriba igual.» / «—Ayer no era mío para decirlo. Era la casa de otro, y el otro estaba sentado ahí.» / «—Tengo la que la desmiente. La firmé yo.» / «—Fui.» Coincide: frases cortas, de mando, el humor de cámara por lo bajo, una vez.
+- **Pedro** (cap-23): «—Un conocido.» / «—Es el viento del lago.» / «—Anoche, algo.» / «—Una semana, hasta que esto se aclare.» / «—En archivos ajenos —dijo Pedro—. Escriba igual.» / «—Ayer no era mío para decirlo. Era la casa de otro, y el otro estaba sentado ahí.» / «—Tengo la que la desmiente. La firmé yo.» / «—Fui.» Coincide: frases cortas, de mando, el humor de cámara por lo bajo, una vez.
 - **Lucía** (cap-23): «—Cinco horas. Había calculado dos. —Levantó el jarro y no tomó—. Si un alumno me trae un error así, lo mando a medir de nuevo.» / «—Ahora saben que usted sabe.» / «Su protocolo tiene una operadora número 17. Yo la vi.» / «—Kreimer se la llevó.» Vuelve **una** ironía, después de dos capítulos sin humor (la marca de cap-21 y cap-22 se cierra); el número antes que la frase.
 - **Tomás** (cap-23): «—La señora está en lo del vecino. Duerme.» / «—La estufa la apagué yo —dijo, sin mirarlo—. Antes de salir.» / «—Tomás Yáñez, señorita. Para servirle.» / «—Lo que hicieron lo vi yo. Filme la obra. Esa todavía está.» / «—Las mujeres le gustan más, fíjese» Coincide: «señora», «señorita», usted, frases cortas; ante el agente, silencio.
 - **Malena** (cap-23): «¿Esto me lo decís a mí o a los que te escuchan?» / «—Es lo mismo en la cara, pa. ¿Y Lucía?» / «—Hoy dormís.» Coincide («pa», preguntas de periodista, una por vez).
@@ -173,7 +173,7 @@ Capítulos desde el último respiro: 0 (cap-23 lo trae: la Chola, «Las mujeres 
 ## Apertura y cierre
 
 - **Apertura:** diálogo: «—Desde que amaneció está ahí.» Distinta de cap-22 (continuación directa).
-- **Cierre:** pregunta: «—Kreimer se la llevó.» Distinto de cap-22 (imagen). Cap-24 abre en documento (ficha).
+- **Cierre:** diálogo, una respuesta que hace de gancho (la pregunta queda en el lector): «—Kreimer se la llevó.» Distinto de cap-22 (imagen). Cap-24 abre en documento.
 
 ## AJUSTA (para las fichas futuras)
 
@@ -200,9 +200,21 @@ Las siete AJUSTA de `cap-23-v5-continuidad.md` tienen decisión en `decisiones.m
 ## Pendientes del texto cerrado (para la alfa o el modo corrección)
 
 - B-1 y B-2 de v5: **resueltos** (v6 y v7; «—dijo Lucía, más despacio—»). CORREGIR de v6, v8 y v10: aplicados en v7, v9 y v11 (réplicas con remate cortadas, «a la altura del lago», «Pedro se sentó enfrente.»).
-- **CORREGIR 2 de `cap-23-v12-mecanico.md`** sigue en página: los párrafos seguidos «En la ruta, ella preguntó de a una cosa y esperó cada respuesta» / «En la cabaña, Tomás estaba en el sillón con una manta encima», y dos gestos de manual («—Levantó un hombro—» y «Tomás se tapó con la manta hasta el cuello y cerró los ojos.»). Anotado en `informes/pendientes.md`.
+- **CORREGIR 2 de `cap-23-v12-mecanico.md`**: aplicado en v13 (sale el gesto de Lucía ‹—Levantó un hombro—›; el segundo párrafo abre «Tomás estaba en el sillón de la cabaña con una manta encima.»). Los 6 CORREGIR de `cap-23-v6-mecanico.md`, verificados ya resueltos en v13 (`cap-23-v13-cambios.md`). Los 6 de `cap-23-v14-mecanico.md`, aplicados en v15; `cap-23-v16-mecanico.md`: CORREGIR 0. Las líneas de `informes/pendientes.md` las marca el script.
 - Notas de v5 corregidas en v7: N-1 («La anterior era la hoja oficio»), N-2 (sin marca de leído), N-3 (sin la tranquera de junio), N-5 («pasó a la foto de la última hoja»), N-6 (caja de cartón), N-7 («se acercó a mirar»), N-10 (el alemán del banco). Siguen a criterio del editor N-9 («—Mi mamá tenía razón.») y N-13 («Pedro las vio. Ella también.»); N-11 (mayúscula de «Pionero en la anulación de la inercia») es del corrector. Notas de v7: N-1 («la última de la serie del archivo»: en cap-18 la última es el índice de la caja) y N-2 (dos parlamentos seguidos de Pedro en la seccional).
-- Glosario y cronología sin entradas de cap-23 (Junín, el Correntoso, La Villa, Policía del Neuquén, Parques; miércoles 1 a viernes 3 de julio): fuera de este recierre.
+- Glosario y cronología: **completados en el recierre del 2026-11-22** (N-5 de `cap-23-v13-continuidad.md`): la Policía del Neuquén, el agente, el acta, Junín, la seccional, el guardaparque, la intendencia, «la federal», la línea de la declaración, el de seguridad, la cabaña de La Villa, la huella de la obra, el pavón; primera aparición de «Poder Judicial de la Nación», «Parques» y «La Villa» movida a cap-23. Cronología: filas del martes 30/6 (el vuelo) al viernes 3/7.
+
+## Recierre sobre v16 (2026-11-22)
+
+Qué cambió de v12 a v16 (correcciones sin juez, `cap-23-v13-cambios.md` y `cap-23-v15-cambios.md`) y qué toca de esta foto. Ningún ancla del ledger cambió (`libro.py siembras`: 0 perdidas); ningún dato de lo que sabe cada personaje cambió, salvo el teléfono del vecino.
+
+- **AJUSTA R-1. El fijo del vecino** (B-1 de `cap-23-v13-continuidad.md`, corregido en v15): el vecino ya no dice ‹Acá el teléfono no agarra.›; dice «—Yo. El fijo estaba muerto, con el viento. Subí a la ruta.». La casa del vecino tiene fijo (cap-30, cap-31: el único teléfono de la costa, P-092); la mañana del 1/7 la línea estaba muerta por el viento. Las fotos de cap-30 y cap-31, y la nota de P-092 que dejaba el arreglo para la alfa, ya daban el fijo por hecho: ahora coinciden. Actualizados P-092 en el ledger y la fila de Pedro en `quien-sabe-que.md`.
+- **Citas de esta foto y de otros archivos que cambiaron de letra** (sin cambio de dato): «y no se levantó» (antes ‹y siguió sentado›, P-002); «—Pedro Freire, capitán de navío, retirado.»; «estudio geotécnico» en minúscula, como en cap-21 y el glosario; «Pedro cortó otra rebanada.»; «—Es el viento del lago.» (antes ‹Del frío.›); «—Anoche, algo.» (antes ‹Lo necesario.›); «se calma.» (antes ‹se calma un rato.›). Sale la oración del narrador sobre el papel que iba a leer más gente que el guardaparque, y ‹Desde la huella se veía la costa entera.›. Las fotos posteriores que citen las versiones viejas se leen con esta equivalencia; no se reescriben.
+- **AJUSTA abiertas de `cap-23-v13-continuidad.md` y `cap-23-v15-continuidad.md`** (no estaban en las listas de corrección; quedan para la revisión creativa de `informes/plan-revision.md` §7):
+  - **A-1 (ALTA-1, MEDIA-1, MEDIA-3).** Lo que la ficha pide desde la respuesta a la estructura no está en página: entre «Los dos. Y el casco.» y «—Falta una cosa —dijo Pedro—.» Malena no reacciona a los muertos ni pone la condición de que lo diga Tomás (la fila de Malena en `quien-sabe-que.md` y la de la cronología del viernes a la noche siguen como previstas); no hay mirada de Lucía a Pedro ante las armas; no hay Córdoba ni Julián después de «Mi mamá tenía razón.» (cap-29 hace decir a Pedro ‹En Córdoba era una ronda› sin fila previa). Cap-27, cap-28, cap-29 y cap-35 se apoyan en esas piezas.
+  - **A-2 (P-515).** El renglón ‹¿÷10? ¿menos despierto?› que cap-29 cita textual no está escrito en ningún capítulo; cap-23 solo tiene «Anotó en un renglón libre, debajo de lo escrito en el bote, los doce minutos y los pasos.».
+  - **A-3 (ALTA-2).** Lucía «agrandó el croquis con dos dedos sobre la cámara» y recita el lacre; el sello «S.I.N.» y la firma están en la última hoja (cap-18), y la pantalla ya había pasado a «la foto de la última hoja». Se lee como de memoria.
+  - **N-3 y N-4 (siguen).** «¿Y si no existe?» sin respuesta (cap-25 y cap-26 cobran el correo igual); «la última de la serie del archivo»: en cap-18, después de H-9, Pedro fotografía todavía el índice.
 
 Siguen del cierre anterior (sin cambio): A-1 a A-12 y N-1 a N-6 de la foto de cap-22 (N-5 de cap-22 ya resuelto), y lo que esas fotos arrastran de cap-19 a cap-21.
 
@@ -213,7 +225,7 @@ Siguen del cierre anterior (sin cambio): A-1 a A-12 y N-1 a N-6 de la foto de ca
 - Quedan en La Villa: Lucía, Malena, Tomás con fiebre (la internación es el sábado 4, cap-27, contada desde el punto de vista que toque) y la Chola.
 - Lucía calla 2003 y el fósforo; el correo a Dekker salió el jueves 2 a la noche, sin respuesta en página.
 - Alertas: H-16 los epígrafes de la Parte Tres (8); la CNEA (6 sin actuar). R-06, R-12, R-18 en 3 sin beat.
-- Apertura de cap-23: diálogo; cierre: pregunta. Cap-24 abre en documento (ficha).
+- Apertura de cap-23: diálogo; cierre: diálogo (respuesta-gancho). Cap-24 abre en documento.
 - Voz de Lucía: volvió una ironía; ya no es alerta.
 - Motivos: silencio fuerte y roto una vez; relojes fuertes; grabación y manos descansaron. Testigo y guardia se cargan para el epígrafe que falta.
 - No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-23.md`.
