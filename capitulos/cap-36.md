@@ -112,7 +112,7 @@ Olaciregui lo vio en el banco y aflojó la marcha.
 
 —¿Cómo anda tu viejo?
 
-Pedro esperó lo otro. Olaciregui lo miró un momento más, con la cortesía con que preguntaba por la gente, y dejó que el federal le abriera la puerta de la sala del fondo.
+Pedro esperó lo otro. Olaciregui no agregó nada, con la cortesía con que preguntaba por la gente, y dejó que el federal le abriera la puerta de la sala del fondo.
 
 A Pedro lo llamaron a la otra. Era una sala chica, con una pantalla en la pared y una cámara encima. El secretario le pidió el documento, lo comparó con la cara y anotó el número. En la pantalla apareció la jueza, en su despacho de la cordillera, con la voz un poco atrás de la boca.
 
@@ -154,7 +154,7 @@ El secretario se levantó a medias. Tenía en la mano una bolsa de plástico y u
 
 Pedro volvió a guardar el pañuelo. En el pasillo, el banco estaba vacío y la puerta de la sala del fondo, cerrada.
 
-En la vereda soplaba viento del sur, y traía del puerto el olor de la harina de pescado. La teniente apareció más tarde, con un teléfono en cada mano, y se paró a su lado. Guardó uno.
+En la vereda soplaba viento del sur, y traía del puerto el olor de la harina de pescado. La teniente apareció más tarde, con un teléfono en cada mano. Guardó uno.
 
 —No declaró —dijo—. Ni el nombre. Pidió un té.
 
@@ -202,9 +202,9 @@ Lucía le preguntó por la mano, y Pedro le dijo que saludaba. A la tarde lo pas
 
 —Ya me mandó a pedir. Por el defensor, el miércoles. Le contesté con el enlace de la nota del 13. —arrancó con el verde—. La leyó. Siempre lee lo que le mando.
 
-Estacionó frente al muro, del lado de la calle, cerca del puesto de guardia. En el muro habían colgado una lona con el escudo de la Base y la palabra centenario en letras azules. Un marinero de guardia los miró bajar y siguió en su garita.
+Estacionó frente al muro, del lado de la calle, cerca del puesto de guardia. En el muro habían colgado una lona con el escudo de la Base y la palabra centenario en letras azules. Un marinero de guardia seguía en su garita.
 
-Pedro se paró con la calle adelante y el muro a la espalda, de cara a ella. Detrás, lejos, del lado del agua, quedaba el galpón de buzos. El viento venía del norte, suave, el primero del invierno que no cortaba la cara.
+Pedro bajó y quedó con la calle adelante y el muro a la espalda, de cara a ella. Detrás, lejos, del lado del agua, quedaba el galpón de buzos. El viento venía del norte, suave, el primero del invierno que no cortaba la cara.
 
 —Te estoy grabando, eh —dijo Malena, con el teléfono en alto.
 
