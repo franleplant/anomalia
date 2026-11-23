@@ -1,6 +1,6 @@
 # Repeticiones en el libro
 
-Generado por `herramientas/libro.py repeticiones`. Textos: 41. Palabras: 128385. Cuentan, no juzgan: los lee el editor de estilo y el editor estructural.
+Generado por `herramientas/libro.py repeticiones`. Textos: 41. Palabras: 128005. Cuentan, no juzgan: los lee el editor de estilo y el editor estructural.
 
 ## Ecos de cinco o más palabras entre textos
 
@@ -8,7 +8,6 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 
 - «el bolsillo de la campera el»: cap-04, cap-05, cap-10, cap-15, cap-17, cap-18, cap-19, cap-20, cap-21, cap-22, cap-23, cap-34, cap-38, epígrafes
 - «el bolsillo de la campera donde»: cap-04, cap-05, cap-10, cap-15, cap-17, cap-18, cap-19, cap-20, cap-21, cap-22, cap-23, cap-34, epígrafes
-- «el bolsillo de la campera y»: cap-04, cap-05, cap-10, cap-15, cap-17, cap-18, cap-19, cap-20, cap-21, cap-22, cap-23, cap-34, epígrafes
 - «en la silla vuelta hacia la ventana del lado del mar aunque»: cap-02, cap-04, cap-11, cap-20, cap-24, cap-28, cap-35, cap-36, cap-99, epígrafes
 - «lo guardó en el bolsillo del pantalón»: cap-00, cap-03, cap-05, cap-13, cap-18, cap-21, cap-24, cap-26, cap-36, cap-37
 - «sobre la mesa al lado de la planilla»: cap-06, cap-09, cap-10, cap-19, cap-20, cap-31, cap-35, cap-36, cap-99
@@ -31,6 +30,7 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «sobre la mesa al lado de la taza»: cap-06, cap-10, cap-20, cap-26, cap-31, cap-36, cap-99
 - «se lo pasó por encima de la mesa»: cap-02, cap-12, cap-23, cap-25, cap-26, cap-30, cap-34
 - «en el piso al lado de la silla»: cap-19, cap-20, cap-23, cap-28, cap-36, cap-38, cap-99
+- «del bolsillo de la campera y»: cap-01, cap-03, cap-07, cap-15, cap-21, cap-23, cap-38
 - «y apagó la luz de la cocina»: cap-06, cap-15, cap-26, cap-28, cap-29, cap-31, cap-37
 - «lo dejó en la mesa de luz y»: cap-04, cap-16, cap-20, cap-24, cap-27, cap-35, cap-38
 - «tres 3 cargas boca de tierra túnel cámara con lo que haya adentro»: cap-18, cap-23, cap-28, cap-29, cap-30, cap-34
@@ -42,13 +42,12 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «siguió parado al lado de la puerta»: cap-04, cap-07, cap-09, cap-26, cap-29, cap-37
 - «pedro se guardó el teléfono en el»: cap-11, cap-13, cap-18, cap-20, cap-24, cap-28
 - «la campera con las dos manos y»: cap-00, cap-01, cap-02, cap-24, cap-32, cap-37
+- «del bolsillo de la campera un»: cap-01, cap-03, cap-07, cap-21, cap-38, epígrafes
+- «del bolsillo de la campera el»: cap-01, cap-03, cap-04, cap-07, cap-21, cap-38
 - «un sobre de papel madera con»: cap-10, cap-11, cap-28, cap-29, cap-36, cap-38
-- «de adentro de la campera y»: cap-05, cap-07, cap-08, cap-09, cap-16, cap-24
-- «de adentro de la campera»: cap-05, cap-07, cap-08, cap-09, cap-16, cap-24
 - «le dio la mano con las»: cap-04, cap-14, cap-18, cap-20, cap-27, epígrafes
 - «al pie de la ladera»: cap-00, cap-06, cap-16, cap-21, cap-23, cap-30
 - «con las dos la izquierda encima y apretó»: cap-04, cap-11, cap-14, cap-18, cap-27
-- «tenía la mano abierta sobre la rodilla y»: cap-13, cap-17, cap-24, cap-26, cap-34
 - «con la campera cerrada hasta el cuello»: cap-07, cap-19, cap-22, cap-24, cap-25
 - «con la silla vuelta hacia la ventana»: cap-02, cap-04, cap-28, cap-36, epígrafes
 - «la palma desnuda sobre la astilla y»: cap-07, cap-12, cap-13, cap-22, epígrafes
@@ -59,12 +58,11 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «y apoyó la mano abierta sobre la»: cap-02, cap-13, cap-24, cap-26, cap-34
 - «algo duro del largo de un dedo»: cap-00, cap-02, cap-04, cap-19, cap-36
 - «gris mate del largo de un dedo»: cap-00, cap-02, cap-04, cap-19, cap-36
-- «tenía la mano abierta sobre la»: cap-13, cap-17, cap-24, cap-26, cap-34
-- «del bolsillo de la campera un»: cap-01, cap-03, cap-21, cap-38, epígrafes
-- «del bolsillo de la campera el»: cap-01, cap-03, cap-04, cap-21, cap-38
 - «la ventana del lado del mar»: cap-11, cap-20, cap-28, cap-36, cap-99
 - «se lo pasó por encima de la»: cap-02, cap-12, cap-25, cap-30, cap-34
 - «se paró al lado de la silla»: cap-07, cap-28, cap-36, cap-37, cap-99
+- «la dejó sobre la mesa entre»: cap-06, cap-14, cap-23, cap-29, cap-35
+- «del bolsillo de la campera»: cap-01, cap-03, cap-07, cap-21, cap-38
 - «con los ojos abiertos y no»: cap-09, cap-16, cap-17, cap-38, epígrafes
 - «mate del largo de un dedo»: cap-00, cap-02, cap-04, cap-19, cap-36
 - «sobre la mesa al lado del»: cap-06, cap-10, cap-31, cap-36, cap-99
@@ -72,6 +70,7 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «apagó la luz de la mesada»: cap-15, cap-25, cap-26, cap-28, cap-31
 - «tomás metió la mano en el»: cap-12, cap-22, cap-23, cap-28, cap-37
 - «el domingo a la noche la»: cap-04, cap-05, cap-22, cap-25, cap-30
+- «de adentro de la campera»: cap-05, cap-08, cap-09, cap-16, cap-24
 - «en el piso al lado de la»: cap-19, cap-20, cap-23, cap-28, cap-38
 - «en la mesa de luz y la»: cap-04, cap-24, cap-27, cap-35, cap-38
 - «a la altura del pecho»: cap-00, cap-08, cap-23, cap-33, cap-37
@@ -88,6 +87,7 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «que usted busca venga sola p d los relojes de esta casa se»: cap-06, cap-14, cap-15, cap-19
 - «por año y la volvía a subir sin abrirla delante de nadie»: cap-02, cap-18, cap-24, cap-28
 - «hace unos años al principio pensé que eran los relojes»: cap-06, cap-14, cap-15, cap-19
+- «tenía la mano abierta sobre la rodilla y»: cap-13, cap-24, cap-26, cap-34
 - «con la campera de jean sobre la túnica»: cap-19, cap-31, cap-33, cap-37
 - «al rato le entró un mensaje de gastón»: cap-20, cap-22, cap-23, cap-36
 - «con la cara vuelta hacia la ventana»: cap-00, cap-32, cap-33, cap-35
@@ -101,6 +101,7 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «p d los relojes de esta casa se»: cap-06, cap-14, cap-15, cap-19
 - «con las dos manos en el volante»: cap-07, cap-13, cap-18, cap-25
 - «un cajón del largo de un hombre»: cap-00, cap-19, cap-26, epígrafes
+- «tenía la mano abierta sobre la»: cap-13, cap-24, cap-26, cap-34
 - «cuchara en la mano izquierda y»: cap-05, cap-31, cap-35, cap-38
 - «dejó el teléfono en la mesada»: cap-02, cap-03, cap-18, cap-25
 - «en el asiento del acompañante»: cap-04, cap-16, cap-25, cap-26
@@ -112,9 +113,7 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «tenía los ojos abiertos y no»: cap-09, cap-16, cap-32, epígrafes
 - «tenía los ojos abiertos y la»: cap-09, cap-16, cap-32, cap-38
 - «en la silla vuelta hacia el»: cap-02, cap-24, cap-28, cap-36
-- «la dejó sobre la mesa entre»: cap-14, cap-23, cap-29, cap-35
 - «le puso la mano en el caño»: cap-00, cap-01, cap-11, cap-34
-- «del bolsillo de la campera»: cap-01, cap-03, cap-21, cap-38
 - «la puerta de la cocina con»: cap-21, cap-26, cap-29, cap-31
 - «con los ojos abiertos y la»: cap-17, cap-32, cap-38, epígrafes
 - «de pie al lado de la silla»: cap-05, cap-28, cap-36, cap-99
@@ -128,12 +127,11 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «se enderezó en la silla»: cap-11, cap-18, cap-24, cap-38
 - «en la mano izquierda y»: cap-05, cap-31, cap-35, cap-38
 - «al lado de la planilla»: cap-09, cap-19, cap-31, cap-35
-- «en el cuarenta y cinco»: cap-12, cap-13, cap-20, cap-28
-- «levantó la vista de la»: cap-16, cap-24, cap-27, cap-30
 - «con la campera de jean»: cap-19, cap-31, cap-33, cap-37
 - «la puerta de la cocina»: cap-21, cap-26, cap-29, cap-31
 - «la puerta de la sala y»: cap-07, cap-24, cap-36, cap-38
 - «el agua a la cintura y»: cap-19, cap-31, cap-33, cap-34
+- «la dejó sobre la mesa»: cap-06, cap-14, cap-29, cap-35
 - «en el cincuenta y dos»: cap-16, cap-21, cap-27, cap-32
 - «lo dejó en la mesa de»: cap-16, cap-20, cap-27, cap-35
 - «la puerta de la sala»: cap-07, cap-24, cap-36, cap-38
@@ -147,7 +145,7 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «no vaya sola espéreme llego el miércoles p lo leyó»: cap-20, cap-22, cap-23
 - «12 10 avistado periscopio frente al puerto rumbo»: cap-18, cap-20, cap-26
 - «apoyó la palma desnuda en el casco estaba tibio»: cap-22, cap-33, cap-37
-- «una pick-up gris plomo estacionada de culata»: cap-08, cap-17, cap-23
+- «dijo lucía en voz alta para que la oyeran»: cap-05, cap-19, cap-37
 - «y le puso el teléfono delante de la cara»: cap-02, cap-03, cap-20
 - «con un paquete chico envuelto en papel»: cap-14, cap-16, cap-27
 - «la birome verde enganchada en la tapa»: cap-02, cap-36, cap-99
@@ -155,7 +153,7 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «a la hora de siempre de noche cerrada»: cap-00, cap-13, cap-38
 - «caja de plomo chica envuelta en film»: cap-18, cap-23, cap-36
 - «llevaba con las dos manos contra la»: cap-00, cap-06, cap-36
-- «dijo en voz alta para que la oyeran»: cap-05, cap-19, cap-37
+- «dijo lucía en voz alta para que la»: cap-05, cap-19, cap-37
 - «pedro sacó el pañuelo del bolsillo»: cap-07, cap-08, cap-09
 - «un paquete chico envuelto en papel»: cap-14, cap-16, cap-27
 - «le abrió la puerta del acompañante»: cap-15, cap-18, cap-19
@@ -169,7 +167,6 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «lucía dio vuelta la hoja de la»: cap-10, cap-17, cap-21
 - «la astilla en la palma desnuda»: cap-12, cap-13, cap-29
 - «del otro lado del brazo al pie»: cap-16, cap-21, cap-23
-- «en voz alta para que la oyeran»: cap-05, cap-19, cap-37
 - «al rato le entró un mensaje de»: cap-20, cap-23, cap-36
 - «de culata contra el cordón de»: cap-06, cap-19, cap-23
 - «el cierre de la campera hasta»: cap-13, cap-21, cap-30
@@ -177,9 +174,7 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «empezó a contar con los dedos»: cap-24, cap-28, cap-36
 - «iba el nombre del que recibía»: cap-18, cap-24, cap-25
 - «pedro se sentó de golpe en el»: cap-28, cap-33, cap-34
-- «dijo en voz alta para que la»: cap-05, cap-19, cap-37
 - «se agachó a la ventanilla de»: cap-07, cap-10, cap-26
-- «se secó la cara con la manga»: cap-13, cap-17, cap-34
 - «levantó la tapa de la cajita»: cap-01, cap-17, cap-19
 - «hacia la ladera de enfrente»: cap-00, cap-16, cap-31
 - «con la pantalla para arriba»: cap-02, cap-18, cap-23
@@ -195,37 +190,42 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «margen al lado de la fila»: cap-05, cap-26, cap-33
 - «y no levantó la vista del»: cap-08, cap-31, cap-36
 - «con los números de gastón»: cap-10, cap-12, cap-19
-- «el almacén de el cruce al»: cap-21, cap-22, cap-27
 - «el teléfono de la empresa»: cap-25, cap-26, cap-29
 - «y lo primero que hizo fue»: cap-00, cap-37, cap-99
 - «el de tapa de níquel con»: cap-00, cap-06, cap-27
 - «dunas y niebla no cuadra»: cap-11, cap-15, cap-26
-- «la columna de la derecha»: cap-17, cap-29, cap-33
 - «y dejó el teléfono en la»: cap-18, cap-25, cap-28
 - «con la mochila del suero»: cap-19, cap-31, cap-34
 - «otro lado de la punta la»: cap-16, cap-21, cap-31
 - «la volvió a poner en la»: cap-02, cap-03, cap-15
 - «le dio en la cara desde»: cap-02, cap-18, cap-32
+- «se sentó en la silla de»: cap-03, cap-21, cap-35
+- «una mujer de pelo corto»: cap-04, cap-06, cap-21
+- «el miércoles a la tarde»: cap-05, cap-08, cap-15
+- «el teléfono en la oreja»: cap-11, cap-28, cap-37
+- «se sentó en el borde de»: cap-12, cap-27, cap-36
+- «el cierre de la campera»: cap-13, cap-21, cap-30
+- «del otro lado del brazo»: cap-16, cap-21, cap-23
 
 ## Frases cortas repetidas (3 y 4 palabras, en 2+ textos y 3+ veces)
 
 - «las dos manos»: 32 veces (cap-00×2, cap-01, cap-02×3, cap-04, cap-06, cap-07, cap-08, cap-12, cap-13, cap-16×2, cap-18, cap-21, cap-22, cap-23, cap-24, cap-25×3, cap-27×2, cap-28, cap-30, cap-32×2, cap-33, cap-36, cap-37, cap-38)
 - «en voz alta»: 29 veces (cap-01×2, cap-04×2, cap-05×3, cap-07, cap-11, cap-19, cap-20×3, cap-22×7, cap-23×2, cap-26, cap-28, cap-33, cap-35, cap-37×2, cap-38)
-- «se dio vuelta»: 27 veces (cap-00, cap-01, cap-02, cap-04, cap-05, cap-06, cap-07×2, cap-10, cap-13, cap-16×2, cap-17, cap-18, cap-22, cap-23×3, cap-27, cap-32, cap-34×2, cap-36, cap-37, cap-38×2, cap-99)
+- «se dio vuelta»: 23 veces (cap-00, cap-01, cap-02, cap-04, cap-06, cap-07×2, cap-10, cap-16×2, cap-17, cap-18, cap-23×3, cap-32, cap-34×2, cap-36, cap-37, cap-38×2, cap-99)
+- «bolsillo de la campera»: 22 veces (cap-01, cap-03, cap-04, cap-05×2, cap-07, cap-10, cap-13, cap-15, cap-17, cap-18, cap-19, cap-20, cap-21×2, cap-22×2, cap-23×2, cap-34, cap-38, epígrafes)
 - «con las dos manos»: 22 veces (cap-00×2, cap-01, cap-02×3, cap-06, cap-07, cap-08, cap-16, cap-18, cap-21, cap-22, cap-23, cap-24, cap-25, cap-32×2, cap-33, cap-36, cap-37, cap-38)
-- «bolsillo de la campera»: 21 veces (cap-01, cap-03, cap-04, cap-05×2, cap-10, cap-13, cap-15, cap-17, cap-18, cap-19, cap-20, cap-21×2, cap-22×2, cap-23×2, cap-34, cap-38, epígrafes)
-- «levantó la vista»: 20 veces (cap-02, cap-07×2, cap-08, cap-13, cap-16×2, cap-18, cap-23, cap-24, cap-26×2, cap-27, cap-28, cap-30×2, cap-31, cap-35, cap-36×2)
 - «la mesa de luz»: 20 veces (cap-04, cap-21×2, cap-24, cap-27×8, cap-35×6, cap-38×2)
 - «los ojos abiertos»: 19 veces (cap-00, cap-07×2, cap-09, cap-12, cap-13×2, cap-16, cap-17, cap-18, cap-19, cap-32, cap-34×2, cap-35, cap-37, cap-38×2, epígrafes)
+- «levantó la vista»: 19 veces (cap-02, cap-07×2, cap-08, cap-13, cap-16×2, cap-18, cap-23, cap-26×2, cap-27, cap-28, cap-30×2, cap-31, cap-35, cap-36×2)
 - «la mano derecha»: 18 veces (cap-00, cap-05×2, cap-07×2, cap-10, cap-24, cap-25, cap-29×2, cap-33×2, cap-34×3, cap-35×2, cap-37)
 - «a media mañana»: 16 veces (cap-04×2, cap-06, cap-09, cap-11, cap-13, cap-14, cap-18×2, cap-20, cap-23, cap-25, cap-27, cap-30, cap-38×2)
-- «dio vuelta la»: 16 veces (cap-05, cap-06, cap-10, cap-12, cap-17×2, cap-18, cap-21, cap-23, cap-26, cap-28, cap-29, cap-34, cap-35, cap-37×2)
 - «bolsillo del pantalón»: 15 veces (cap-00, cap-01, cap-03, cap-05, cap-07, cap-13, cap-18×2, cap-24×3, cap-26, cap-36, cap-37, cap-99)
 - «la mano izquierda»: 15 veces (cap-04, cap-05×2, cap-17, cap-27, cap-31, cap-33, cap-34, cap-35×2, cap-36, cap-37, cap-38, cap-99, epígrafes)
+- «dio vuelta la»: 15 veces (cap-06, cap-10, cap-12, cap-17×2, cap-18, cap-21, cap-23, cap-26, cap-28, cap-29, cap-34, cap-35, cap-37×2)
 - «con los ojos abiertos»: 14 veces (cap-00, cap-07, cap-12, cap-13×2, cap-17, cap-18, cap-19, cap-34, cap-35, cap-37, cap-38×2, epígrafes)
 - «abrió la puerta»: 14 veces (cap-07, cap-08, cap-11, cap-13, cap-14×2, cap-15, cap-18×2, cap-19, cap-21, cap-25, cap-35, cap-36)
 - «guardó en el bolsillo»: 13 veces (cap-00, cap-03, cap-05×2, cap-07, cap-10, cap-11, cap-15, cap-17, cap-21, cap-26, cap-36×2)
-- «la mano abierta»: 13 veces (cap-02×2, cap-13×2, cap-16, cap-17, cap-19, cap-24×2, cap-26×2, cap-30, cap-34)
+- «la mano abierta»: 13 veces (cap-00, cap-02×2, cap-13×2, cap-16, cap-19, cap-24×2, cap-26×2, cap-30, cap-34)
 - «la mano encima»: 13 veces (cap-00, cap-04, cap-05, cap-08, cap-12, cap-13, cap-20, cap-21, cap-22×3, cap-35, cap-37)
 - «apoyó la palma»: 13 veces (cap-01, cap-09×2, cap-12, cap-13, cap-22, cap-33×5, cap-34, cap-37)
 - «el bolsillo del pantalón»: 12 veces (cap-00, cap-03, cap-05, cap-13, cap-18×2, cap-24×3, cap-36, cap-37, cap-99)
@@ -238,26 +238,24 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «sacó el teléfono»: 11 veces (cap-04, cap-07, cap-11, cap-20, cap-21, cap-22, cap-23, cap-24×2, cap-30, cap-99)
 - «de arriba abajo»: 11 veces (cap-00, cap-01, cap-12, cap-18, cap-19, cap-24, cap-27, cap-31, cap-32, cap-38, cap-99)
 - «cincuenta y dos»: 11 veces (cap-14×2, cap-16, cap-21×2, cap-26×2, cap-27×3, cap-32)
-- «con dos dedos»: 11 veces (cap-00×2, cap-02, cap-09, cap-17, cap-23×2, cap-26, cap-28, cap-31, cap-38)
+- «con dos dedos»: 11 veces (cap-00×2, cap-02, cap-09, cap-13, cap-17, cap-23×2, cap-26, cap-28, cap-31)
 - «toda la noche»: 11 veces (cap-01, cap-17×2, cap-18, cap-19, cap-21, cap-26, cap-31×3, cap-32)
 - «la ladera de enfrente»: 10 veces (cap-00, cap-06×2, cap-14, cap-16×2, cap-21, cap-27, cap-30, cap-31)
 - «sobre de papel madera»: 10 veces (cap-10, cap-11, cap-28×5, cap-29, cap-36, cap-38)
 - «encima del hombro de»: 10 veces (cap-02×2, cap-13, cap-16, cap-17, cap-20, cap-22, cap-32, cap-37×2)
 - «el motor en marcha»: 10 veces (cap-07, cap-09, cap-15, cap-16, cap-18, cap-26, cap-32, cap-33, cap-34, epígrafes)
 - «leyó en voz alta»: 10 veces (cap-01, cap-05, cap-07, cap-11, cap-20, cap-23×2, cap-26, cap-35, cap-38)
-- «levantó la mano»: 10 veces (cap-00, cap-06, cap-07, cap-09×2, cap-24, cap-28, cap-29, cap-30, cap-31)
 - «la birome verde»: 10 veces (cap-02, cap-04, cap-11, cap-24, cap-26, cap-28, cap-36×2, cap-38, cap-99)
 - «la mesa larga»: 10 veces (cap-04, cap-15×2, cap-26×3, cap-31, cap-37×3)
 - «dio vuelta el»: 10 veces (cap-08, cap-16×3, cap-18, cap-19, cap-24, cap-30, cap-32, cap-36)
 - «pedro le dio»: 10 veces (cap-12, cap-18×4, cap-20, cap-23, cap-29, cap-34, cap-38)
 - «ventana de la cocina»: 9 veces (cap-03, cap-05, cap-09, cap-16×2, cap-25, cap-31, cap-38, epígrafes)
 - «guardó el teléfono»: 9 veces (cap-05, cap-08, cap-10, cap-11, cap-13, cap-18, cap-20, cap-24, cap-28)
-- «se sacó la campera»: 9 veces (cap-07×2, cap-08, cap-09, cap-21, cap-33, cap-34, cap-37, cap-38)
 - «cerró el cuaderno»: 9 veces (cap-02, cap-07, cap-24, cap-28, cap-36, cap-37×2, cap-38, cap-99)
 - «pie de la ladera»: 9 veces (cap-00×2, cap-06×2, cap-16, cap-21, cap-23×2, cap-30)
 - «sonó el teléfono»: 9 veces (cap-03, cap-04×2, cap-08, cap-18, cap-25, cap-29, cap-30×2)
 - «sin darse vuelta»: 9 veces (cap-20, cap-22, cap-23, cap-26, cap-28, cap-33, cap-34, cap-36, cap-38)
-- «la mano desnuda»: 9 veces (cap-02, cap-07, cap-09, cap-10, cap-22, cap-32, cap-33×2, epígrafes)
+- «levantó la mano»: 9 veces (cap-06, cap-07, cap-09×2, cap-24, cap-28, cap-29, cap-30, cap-31)
 - «la primera hoja»: 9 veces (cap-06, cap-11×2, cap-18, cap-24×2, cap-26, cap-36, cap-37)
 - «campera de jean»: 9 veces (cap-15, cap-17, cap-19×2, cap-30, cap-31, cap-33, cap-37, cap-38)
 - «lucía se sentó»: 9 veces (cap-07, cap-08, cap-12, cap-13, cap-17, cap-26, cap-29, cap-35, cap-37)
@@ -267,18 +265,19 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «lado del mar»: 9 veces (cap-02, cap-04, cap-11, cap-20, cap-24, cap-28, cap-36, cap-38, cap-99)
 - «bajó la voz»: 9 veces (cap-03, cap-04, cap-10, cap-17, cap-27, cap-30, cap-32, cap-34, cap-36)
 - «del lado de adentro»: 8 veces (cap-19, cap-23, cap-25, cap-29, cap-33×2, cap-37×2)
+- «se sacó la campera»: 8 veces (cap-07×2, cap-09, cap-21, cap-33, cap-34, cap-37, cap-38)
 - «a mitad de camino»: 8 veces (cap-01, cap-02, cap-20, cap-21, cap-22, cap-25, cap-27, cap-37)
+- «la campera puesta»: 8 veces (cap-02, cap-05, cap-08×2, cap-12, cap-15, cap-24, cap-29)
 - «la puerta abierta»: 8 veces (cap-04×2, cap-17, cap-23, cap-35, cap-37×3)
 - «letra de imprenta»: 8 veces (cap-09, cap-14, cap-18×2, cap-19×2, cap-21, cap-34)
 - «del lado del mar»: 8 veces (cap-04, cap-11, cap-20, cap-24, cap-28, cap-36, cap-38, cap-99)
 - «sacó la planilla»: 8 veces (cap-09, cap-19×3, cap-21×2, cap-22, cap-35)
 - «la silla vuelta»: 8 veces (cap-02×2, cap-04, cap-24×2, cap-28, cap-36, epígrafes)
+- «la mano desnuda»: 8 veces (cap-02, cap-09, cap-10, cap-22, cap-32, cap-33×2, epígrafes)
 - «pie de la rampa»: 8 veces (cap-31, cap-32×6, cap-33)
 - «volvió a poner»: 8 veces (cap-02×2, cap-03, cap-05, cap-15, cap-21, cap-34, cap-38)
-- «pedro se quedó»: 8 veces (cap-04, cap-07×4, cap-08, cap-24, cap-32)
 - «la última hoja»: 8 veces (cap-11, cap-18, cap-23, cap-26, cap-29, cap-35, cap-38, epígrafes)
 - «apoyar la mano»: 8 veces (cap-22×4, cap-34×2, epígrafes×2)
-- «metió la mano»: 8 veces (cap-00, cap-10, cap-12, cap-22, cap-23, cap-28, cap-34, cap-37)
 - «toda la tarde»: 8 veces (cap-00, cap-02, cap-04×2, cap-06, cap-11, cap-14, cap-16)
 - «pedro sacó el»: 8 veces (cap-04, cap-07, cap-08, cap-09, cap-11, cap-20×2, cap-24)
 - «pedro dejó el»: 8 veces (cap-09, cap-18, cap-20×2, cap-23×2, cap-37×2)
@@ -294,7 +293,6 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «la izquierda encima»: 7 veces (cap-04, cap-11, cap-14, cap-18, cap-20×2, cap-27)
 - «con la mano encima»: 7 veces (cap-04, cap-13, cap-21, cap-22×3, cap-35)
 - «en el mismo lugar»: 7 veces (cap-01, cap-05, cap-19, cap-23, cap-35, cap-99, epígrafes)
-- «la campera puesta»: 7 veces (cap-02, cap-05, cap-08, cap-12, cap-15, cap-24, cap-29)
 - «el primer domingo»: 7 veces (cap-04, cap-06, cap-14, cap-16, cap-20, cap-27×2)
 - «agua a la cintura»: 7 veces (cap-19, cap-31, cap-33×2, cap-34×3)
 - «un papel doblado»: 7 veces (cap-01, cap-05, cap-07, cap-10, cap-13, cap-14, cap-30)
@@ -308,33 +306,51 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «la cara vuelta»: 7 veces (cap-00×2, cap-21, cap-32×2, cap-33, cap-35)
 - «estiró la mano»: 7 veces (cap-02, cap-15, cap-20, cap-23, cap-33, cap-37, cap-38)
 - «le dio la mano»: 7 veces (cap-04, cap-11, cap-14, cap-18, cap-20×2, cap-27)
-- «noventa y seis»: 7 veces (cap-06, cap-14, cap-20×2, cap-21, cap-27, cap-28)
+- «vuelta la hoja»: 7 veces (cap-10, cap-12, cap-17, cap-21, cap-23, cap-26, cap-37)
+- «sacó una foto»: 7 veces (cap-01, cap-08×2, cap-15, cap-18×3)
+- «a media tarde»: 7 veces (cap-03, cap-04×2, cap-13×2, cap-17, cap-38)
 
 ## Copias de la biblia (lecciones, guía de estilo, referencias humanas)
 
+- «y leyó en voz alta el número de» (biblia/lecciones.md): cap-05, cap-20, cap-23, cap-26, cap-35
 - «en el cincuenta y dos» (biblia/lecciones.md): cap-16, cap-21, cap-27, cap-32
+- «en el cuarenta y cinco» (biblia/lecciones.md): cap-12, cap-20, cap-28
 - «cuánto anduvo el barco sin gobierno» (biblia/lecciones.md): cap-26, epígrafes
+- «le puso la mano encima» (biblia/lecciones.md): cap-05, cap-20
+- «la cara con la manga» (biblia/lecciones.md): cap-13, cap-34
+- «se paró junto a la» (biblia/lecciones.md): cap-12, cap-33
 - «que nadie se acerque al cajón» (biblia/lecciones.md): cap-00
 - «anduvo el barco sin gobierno» (biblia/lecciones.md): epígrafes
+- «cero sin pasar por el medio» (biblia/lecciones.md): cap-12
+- «se quedó junto a la tarima» (biblia/lecciones.md): cap-12
 - «cuánto anduvo el barco sin» (biblia/lecciones.md): cap-26
-- «la jueza dejó de escribir» (biblia/lecciones.md): cap-35
 - «el cajón de los pañuelos» (biblia/lecciones.md): cap-14
+- «la noche contra el pecho» (biblia/lecciones.md): cap-21
 - «la navaja en el bolsillo» (biblia/lecciones.md): cap-24
-- «pedro siguió en el marco» (biblia/lecciones.md): cap-38
+- «en la sala de reuniones» (biblia/lecciones.md): cap-05
+- «siguió en el porche en» (biblia/lecciones.md): cap-05
+- «el cajón de la alacena» (biblia/lecciones.md): cap-14
 - «un paso hacia lo hondo» (biblia/lecciones.md): cap-34
+- «el segundo del mes se» (biblia/lecciones.md): cap-21
+- «lo del noventa y seis» (biblia/lecciones.md): cap-21
+- «no se sacó la campera» (biblia/lecciones.md): cap-21
+- «su padre lo miró a él» (biblia/lecciones.md): cap-24
+- «la cara gris de tomás» (biblia/lecciones.md): cap-34
 - «la noche de la cueva» (biblia/lecciones.md): cap-27
 - «la mano a la gorra» (biblia/lecciones.md): cap-38
 - «le puso la mano en el hombro» (biblia/estilo.md): cap-00, cap-01, cap-30, cap-34
 - «el cierre de la campera hasta» (biblia/estilo.md): cap-13, cap-21, cap-30
 - «el cierre de la campera» (biblia/estilo.md): cap-13, cap-21, cap-30
 - «otro lado de la mesa» (biblia/estilo.md): cap-06, cap-12, cap-26
+- «siempre en el mismo lugar el» (biblia/estilo.md): cap-23, cap-35
 - «le tengo que decir una cosa» (biblia/estilo.md): cap-25, cap-29
-- «las manos en los bolsillos» (biblia/estilo.md): cap-04, cap-26
 - «la mano a una gorra que» (biblia/estilo.md): cap-02, cap-04
 - «la leyó en voz alta» (biblia/estilo.md): cap-07, cap-23
 - «los del rancho que apagaran» (biblia/estilo.md): cap-00
 - «el papel doblado en cuatro» (biblia/estilo.md): cap-02
+- «las manos en los bolsillos» (biblia/estilo.md): cap-04
 - «con voz de dar novedades» (biblia/estilo.md): cap-00
+- «con las dos manos lo que» (biblia/estilo.md): cap-22
 - «y le grité toda la hora» (biblia/estilo.md): cap-09
 - «la ventana a la mesa» (biblia/estilo.md): cap-11
 - «y no lo abrió nadie» (biblia/estilo.md): cap-18
@@ -378,15 +394,15 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 
 ## Cautelas y símiles por capítulo (por 1.000 palabras)
 
-- cap-00: cautelas 3 (0.59) [quizá×1, casi×2] · símiles 2 (0.4) · -mente 0
-- cap-01: cautelas 1 (0.32) [casi×1] · símiles 1 (0.32) · -mente 0
+- cap-00: cautelas 3 (0.6) [quizá×1, casi×2] · símiles 2 (0.4) · -mente 0
+- cap-01: cautelas 0 (0.0) [-] · símiles 1 (0.33) · -mente 0
 - cap-02: cautelas 2 (0.67) [casi×2] · símiles 1 (0.33) · -mente 0
 - cap-03: cautelas 2 (0.81) [acaso×1, casi×1] · símiles 1 (0.4) · -mente 1
 - cap-04: cautelas 0 (0.0) [-] · símiles 1 (0.34) · -mente 0
 - cap-05: cautelas 0 (0.0) [-] · símiles 1 (0.33) · -mente 0
 - cap-06: cautelas 1 (0.49) [acaso×1] · símiles 0 (0.0) · -mente 0
 - cap-07: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
-- cap-08: cautelas 1 (0.5) [casi×1] · símiles 0 (0.0) · -mente 0
+- cap-08: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
 - cap-09: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
 - cap-10: cautelas 1 (0.4) [casi×1] · símiles 1 (0.4) · -mente 1
 - cap-11: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
@@ -395,7 +411,7 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - cap-14: cautelas 1 (0.52) [quizá×1] · símiles 1 (0.52) · -mente 0
 - cap-15: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 1
 - cap-16: cautelas 3 (1.0) [casi×3] · símiles 0 (0.0) · -mente 0
-- cap-17: cautelas 0 (0.0) [-] · símiles 2 (0.57) · -mente 0
+- cap-17: cautelas 0 (0.0) [-] · símiles 1 (0.29) · -mente 0
 - cap-18: cautelas 1 (0.25) [parecía×1] · símiles 0 (0.0) · -mente 1
 - cap-19: cautelas 1 (0.23) [casi×1] · símiles 2 (0.47) · -mente 0
 - cap-20: cautelas 0 (0.0) [-] · símiles 1 (0.31) · -mente 0
@@ -404,8 +420,8 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - cap-23: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
 - cap-24: cautelas 1 (0.32) [casi×1] · símiles 0 (0.0) · -mente 0
 - cap-25: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
-- cap-26: cautelas 1 (0.23) [casi×1] · símiles 1 (0.23) · -mente 1
-- cap-27: cautelas 0 (0.0) [-] · símiles 1 (0.3) · -mente 0
+- cap-26: cautelas 1 (0.24) [casi×1] · símiles 1 (0.24) · -mente 1
+- cap-27: cautelas 0 (0.0) [-] · símiles 1 (0.31) · -mente 0
 - cap-28: cautelas 1 (0.3) [casi×1] · símiles 0 (0.0) · -mente 0
 - cap-29: cautelas 0 (0.0) [-] · símiles 2 (0.65) · -mente 0
 - cap-30: cautelas 1 (0.25) [casi×1] · símiles 0 (0.0) · -mente 0
@@ -422,19 +438,19 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 
 ## Familias de imágenes (por 10.000 palabras; capítulos con más usos)
 
-- luz y sombra: 211 (16.4) · cap-00×16, cap-22×16, cap-21×15
+- luz y sombra: 209 (16.3) · cap-22×16, cap-00×15, cap-21×15
 - aliento y respiración: 13 (1.0) · cap-08×3, cap-00×1, cap-02×1
 - peso: 24 (1.9) · cap-00×5, cap-01×3, cap-09×3
 - metal: 21 (1.6) · cap-25×7, cap-00×2, cap-07×2
 - silencio y quietud: 7 (0.5) · cap-00×1, cap-12×1, cap-13×1
 - hilos y tejido: 49 (3.8) · cap-24×10, cap-00×5, cap-17×5
 - eco y vibración: 14 (1.1) · cap-17×4, cap-01×2, cap-00×1
-- frío: 117 (9.1) · cap-17×9, cap-22×8, cap-19×7
-- ceniza y polvo: 23 (1.8) · cap-23×5, cap-19×2, cap-21×2
+- frío: 115 (9.0) · cap-17×9, cap-22×8, cap-19×7
+- ceniza y polvo: 24 (1.9) · cap-23×5, cap-19×2, cap-21×2
 
 ## Marcas de personaje (más de 2 en un capítulo se nota)
 
-- Lucía: cronómetro: 73 · cap-01×1, cap-05×1, cap-07×1, cap-08×7 ⚠, cap-09×5 ⚠, cap-10×2, cap-13×4 ⚠, cap-17×3 ⚠, cap-19×11 ⚠, cap-21×1, cap-22×7 ⚠, cap-26×4 ⚠, cap-29×8 ⚠, cap-31×2, cap-33×2, cap-34×3 ⚠, cap-36×1, cap-37×6 ⚠, cap-38×1, epígrafes×3 ⚠
+- Lucía: cronómetro: 72 · cap-01×1, cap-05×1, cap-07×1, cap-08×7 ⚠, cap-09×5 ⚠, cap-10×2, cap-13×4 ⚠, cap-17×2, cap-19×11 ⚠, cap-21×1, cap-22×7 ⚠, cap-26×4 ⚠, cap-29×8 ⚠, cap-31×2, cap-33×2, cap-34×3 ⚠, cap-36×1, cap-37×6 ⚠, cap-38×1, epígrafes×3 ⚠
 - Pedro: guardia de cuatro: 1 · cap-38×1
 - Pedro: caldo gallego: 19 · cap-02×1, cap-09×1, cap-11×1, cap-12×1, cap-16×1, cap-18×1, cap-24×4 ⚠, cap-28×2, cap-36×3 ⚠, cap-38×3 ⚠, epígrafes×1
 - Tomás: relojes: 93 · cap-00×5 ⚠, cap-02×3 ⚠, cap-03×1, cap-06×6 ⚠, cap-09×1, cap-10×5 ⚠, cap-14×7 ⚠, cap-15×2, cap-16×1, cap-17×3 ⚠, cap-18×1, cap-19×5 ⚠, cap-21×14 ⚠, cap-22×5 ⚠, cap-23×4 ⚠, cap-26×1, cap-27×5 ⚠, cap-30×5 ⚠, cap-31×1, cap-33×2, cap-34×7 ⚠, cap-35×1, cap-36×4 ⚠, cap-38×1, epígrafes×3 ⚠
@@ -442,9 +458,9 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 
 ## Gestos y frases de manual en el libro (por 10.000 palabras)
 
-- asintió: 5 (0.4)
-- sonrió: 5 (0.4)
+- asintió: 3 (0.2)
+- sonrió: 4 (0.3)
 - se encogió de hombros: 1 (0.1)
-- parpadeó: 9 (0.7)
-- carraspeó: 2 (0.2)
+- parpadeó: 8 (0.6)
+- carraspeó: 1 (0.1)
 - no es imposible: 1 (0.1)

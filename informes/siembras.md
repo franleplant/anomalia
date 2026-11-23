@@ -2,7 +2,7 @@
 
 Generado por `herramientas/libro.py siembras`. Una siembra perdida es bloqueante: el escritor la restaura como corrección.
 
-- Promesas: 229 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 5 · sin texto todavía: 2
+- Promesas: 229 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 4 · sin texto todavía: 2
 
 ## Perdidas
 
@@ -10,7 +10,7 @@ Ninguna.
 
 ## Sin ancla
 
-P-510, P-517, P-518, P-520, P-521
+P-517, P-518, P-520, P-521
 
 ## Densidad
 
@@ -28,7 +28,7 @@ P-510, P-517, P-518, P-520, P-521
 | cap-09 | 7 | 2 |
 | cap-10 | 13 | 6 |
 | cap-11 | 12 | 4 |
-| cap-12 | 10 | 5 |
+| cap-12 | 10 | 4 |
 | cap-13 | 8 | 5 |
 | cap-14 | 6 | 2 |
 | cap-15 | 9 | 3 |
@@ -72,7 +72,7 @@ P-510, P-517, P-518, P-520, P-521
 - P-009: de cap-11 a cap-26 (15 capítulos sin tocarla)
 - P-010: de cap-11 a cap-99 (28 capítulos sin tocarla)
 - P-011: de cap-08 a cap-26 (18 capítulos sin tocarla)
-- P-012: de cap-03 a cap-26 (23 capítulos sin tocarla)
+- P-012: de cap-03 a cap-18 (15 capítulos sin tocarla)
 - P-013: de cap-05 a cap-19 (14 capítulos sin tocarla)
 - P-014: de cap-03 a cap-25 (22 capítulos sin tocarla)
 - P-021: de cap-11 a cap-26 (15 capítulos sin tocarla)
