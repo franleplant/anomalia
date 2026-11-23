@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-26
 
-Foto del estado del libro **después de cap-26** («La mesa larga», vuelco y revelación), sobre el texto cerrado en `capitulos/cap-26.md` (**v7**, idéntica a `borradores/parte-4/cap-26-v7.md`; `cap-26-v6-continuidad.md`: BLOQUEANTES 0, AJUSTA 10). Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-4.md` todavía no está escrito. Cap-26 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-26** («La mesa larga», vuelco y revelación), sobre el texto cerrado en `capitulos/cap-26.md` (**v9**, idéntica a `borradores/parte-4/cap-26-v9.md`; recierre de la alfa, 2026-11-22; `cap-26-v8-continuidad.md`: BLOQUEANTES 0, AJUSTA 1). V9 difiere de v7 en dos cortes de corrector (v8): «Kreimer dio un paso hacia el escritorio. —Lucía.» (sin «y se paró») y «Pedro siguió parado al lado de la fila. Gastón dejó el vaso.» (sin las manos en los bolsillos); nada más cambia, y ninguna ancla del ledger se pierde. Solo lo que está en página; lo que todavía no se reveló no entra. Cap-26 ya no es el último capítulo cerrado en orden de lectura: esta foto no se copia a `escaleta/estado-hilos.md`, y las fotos de cap-27 en adelante no se reescriben.
 
 ## Hilos
 
@@ -176,7 +176,7 @@ Capítulos desde el último respiro: 0 (Facundo y el pan, «Vos, cortá», el ma
 
 ## AJUSTA (para las fichas futuras)
 
-De `borradores/parte-4/cap-26-v6-continuidad.md` (10 AJUSTA, ninguna ROMPE), comprobadas contra v7. Sin decisión del arquitecto registrada todavía para cap-26.
+De `borradores/parte-4/cap-26-v6-continuidad.md` (10 AJUSTA, ninguna ROMPE), comprobadas contra v7 y de nuevo contra v9 (siguen iguales); `decisiones.md` (2026-11-21, «Notas N-1 a N-10») ya las resolvió. Más una de `cap-26-v8-continuidad.md` (A-14) y una del recierre (A-15).
 
 - **A-1. La cifra: 4 h 30 min** («Cuatro horas y media parado»). La heredan la cronología y cap-31.
 - **A-2. La bitácora fechada en página**: 25/6 03.10 (marinero T., Lüderitzbucht); 27/6 22.50 (marinero R.); el Doktor, el aparejo y Adler después; en julio, la noche de la costa, con tres entradas (*Wer einen Mann sucht*, «En la torre, mirando la costa.»; el muchacho argentino, escrita en el bote antes de bajar; la última, marcada). Ninguna entrada es del 7 de julio ni de vuelta a bordo.
@@ -191,8 +191,10 @@ De `borradores/parte-4/cap-26-v6-continuidad.md` (10 AJUSTA, ninguna ROMPE), com
 - **A-11 (nueva en el cierre). Lo que Lucía sabe de la Custodia**: solo «Ernesto», de pila, marcado de memoria; no oye apellido. Ninguna ficha posterior le pone "Olaciregui" en la boca sin una escena que se lo dé.
 - **A-12 (nueva). Pedro no oyó «Ernesto»**: estaba en el ahumadero. Lo que sabe de dónde salieron las carbónicas y la constancia lo ve en la mesa; la página no dice que Lucía le cuente la casa de Kreimer.
 - **A-13 (nueva). El cronómetro**: Lucía lo paró en la 40, con el lago a la derecha (vuelta hacia el oeste); lo tiene en el bolsillo. La cifra de lo que duró no se dice. Es su uso de cap-26 (una vez por capítulo).
+- **A-14 (recierre v9). P-519 no se paga en página.** El ledger prevé el pago en cap-26 («¿A mi papá también?», después de «Ernesto. Vino Lucía.», con el cronómetro andando; `decisiones.md` 2026-11-21, «Mejora 5»), pero v9 no tiene la pregunta y Kreimer sigue ofreciendo «Te lo contesto todo.». Queda ABIERTA con la marca: o la reescritura de la alfa (`informes/plan-revision.md`, Parte Cuatro, ítem 3) la escribe en cap-26, o el arquitecto la mueve con una entrada en `decisiones.md`. Cap-33 y cap-35 no la repiten. Las fotos posteriores no la dan por pagada; si se paga en cap-26, R-05 y el arco de Lucía cambian desde acá.
+- **A-15 (recierre v9). Los dos cortes de v8 no cambian nada de lo que las fotos posteriores dan por hecho**: Kreimer sigue de pie en el estudio y Lucía pasa «a su lado»; Pedro, en la mesa, queda sin gesto hasta la taza de la escena siguiente. En la lista de manos (Motivos) no figuraban; el motivo se gasta un poco menos.
 
-Notas de v6 (N-1 a N-10) quedan para el corrector y la alfa: el pasaje de las carbónicas a Dekker sin verse; «Las primeras y las últimas tenían el canto chamuscado.» contra «la última hoja, la del canto quemado»; «traducción de la empresa» / «para la fundación»; el sujeto de «A las once fue a prender el horno grande» (Facundo, por la escena, pero el sujeto anterior es Dekker); *la torre*.
+Notas de v6 (N-1 a N-10) quedan para el corrector y la alfa (v8 no las tocó; siguen N-5 y N-8 en v9): el pasaje de las carbónicas a Dekker sin verse; «Las primeras y las últimas tenían el canto chamuscado.» contra «la última hoja, la del canto quemado»; «traducción de la empresa» / «para la fundación»; el sujeto de «A las once fue a prender el horno grande» (Facundo, por la escena, pero el sujeto anterior es Dekker); *la torre*.
 
 ## Para el próximo capítulo
 

@@ -1,6 +1,6 @@
 # cap-26 — La mesa larga
 
-**POV:** Lucía. Lunes 6 de julio de 2026 a la tarde, casa de Kreimer en Dina Huapi; noche del 6 al martes 7, la mesa larga del ahumadero de Colonia Suiza, hasta el alba. Texto: v7.
+**POV:** Lucía. Lunes 6 de julio de 2026 a la tarde, casa de Kreimer en Dina Huapi; noche del 6 al martes 7, la mesa larga del ahumadero de Colonia Suiza, hasta el alba. Texto: v9 (recierre de la alfa).
 
 ## Qué pasa
 1. **La caja.** Entra con la llave de la cinta verde; Kreimer salió. En el escritorio, H-41 abierta a cuchillo: la declaración de Dalldorf (julio de 1945, carga en la costa sur, un bote en tierra) y carbónicas de MARINO. En una silla, junto a la estufa armada: los cuadernos robados de Raúl, la carpeta de 1997 (el informe «no son confiables», la constancia «P. Freire»), sus hojas 1 a 30 impresas y su declaración de 2003, que da vuelta sin leer.
@@ -15,7 +15,7 @@
 - **Gastón, Dekker, Facundo:** la bitácora y la lista.
 
 ## Qué cambia
-Rompe con Kreimer; tregua muda con Pedro; RV-05 y RV-06 dichas; PF-01 desarmada.
+Rompe con Kreimer; tregua muda con Pedro; RV-05 y RV-06 dichas; PF-01 desarmada. Lucía no le pregunta a Kreimer «¿A mi papá también?»: P-519 sigue sin pagarse.
 
 **Apertura:** acción (la llave que se traba). **Cierre:** revelación. Última oración: «—Dieciséis del tres —leyó—. Cuatro menos cinco. «Dijo: suai, drai» —y se trabó en la palabra siguiente, que Rosa había escrito como sonaba, y la leyó de a una letra—. Jérshel.»
 

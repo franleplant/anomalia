@@ -68,7 +68,7 @@ Tendría que llevárselos a su madre, que había vuelto a la comisaría por esos
 
 Quedaba la fotocopia boca abajo. Si la dejaba en la silla, la iba a quemar él, por ella, como había hecho todo lo demás. La sacó de la pila, la dio vuelta y la puso dentro de H-41, boca arriba, con su firma a la vista.
 
-Kreimer dio un paso hacia el escritorio y se paró. —Lucía. Eso no le sirve a nadie.
+Kreimer dio un paso hacia el escritorio. —Lucía. Eso no le sirve a nadie.
 
 Ella recogió el cronómetro y se lo guardó en el bolsillo, andando. Pasó a su lado. En la cocina, las dos tazas estaban boca abajo sobre el repasador. La llave de la cinta verde quedó puesta en la puerta de vidrio. Cargó todo en el asiento del acompañante del auto de Facundo y arrancó.
 
@@ -210,7 +210,7 @@ Volvió a su punta, agarró otra servilleta y escribió. Lucía le vio la mano i
 
 Lucía copió la servilleta en la planilla, arriba de todo, antes que la primera fecha de MARINO, y al margen puso «J. F.».
 
-Pedro siguió parado al lado de la fila, con las manos en los bolsillos. Gastón dejó el vaso.
+Pedro siguió parado al lado de la fila. Gastón dejó el vaso.
 
 —Perdón —dijo Dekker—. En junio salteé una porque no entendía una palabra. Ahora la entiendo. Es un nombre.
 
