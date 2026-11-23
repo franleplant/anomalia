@@ -1,6 +1,6 @@
 # cap-14 — El caballero de mayo
 
-**POV:** Tomás. Sáb 30/5 a mar 2/6/2026, la casa del Brazo. Texto: v8.
+**POV:** Tomás. Sáb 30/5 a mar 2/6/2026, la casa del Brazo. Texto: v10.
 
 ## Qué pasa
 
@@ -24,7 +24,7 @@ Tomás miente por primera vez en setenta y tres años; la carta sale y ya no la 
 - El platito de diario que no hace juego.
 - El brazo enyesado.
 - La silla, «cada pata sobre su marca clara».
-- La taza sostenida con el cuero puesto.
+- La taza llena, con el cuero puesto.
 - El azucarero encima del papel; la cucharada.
 - La gata a contrapelo.
 - El brillo que pasa de la lancha a las piedras.

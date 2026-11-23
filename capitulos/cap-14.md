@@ -20,7 +20,7 @@ La Chola se acomodó contra el vidrio.
 
 A la noche puso los relojes en hora con los pitidos de la radio. El de pared, el de su padre, estaba en hora. El de la cocina, el que él había corrido a la tarde hasta donde le decía el cuerpo, se había atrasado más que nunca. Con ese reloj descolgado se acordó de un mayo, uno solo: el del visitante que bajó por la huella con el brazo enyesado hasta el hombro. Tomás le había partido las masas en pedacitos, en el platito de esa taza, y el hombre se las comió de a una, con la izquierda, y le dio las gracias. Todos habían llegado por tierra, a caballo los primeros y después en auto. Ninguno había venido por el agua, que era por donde Tomás miraba.
 
-Lo de abajo de la ladera se acordaba de ese mayo, quizá mejor que él. Se acordaba de todos: del brazo enyesado y de la mano que partió las masas, y de las otras manos, las del cincuenta y dos, cada una con su dueño. Setenta y tres años alguien había bajado a ver si el viejo se iba olvidando. Era una compañía indigna, y la había extrañado el mes entero.
+Lo de abajo de la ladera se acordaba de ese mayo, quizá mejor que él. Se acordaba de todos: del brazo enyesado y de la mano que partió las masas, y de las otras manos, las del cincuenta y dos, cada una con su dueño. Setenta y tres años alguien había bajado a ver si el viejo se iba olvidando.
 
 Se acostó. En el borde del sueño oyó la voz del muchacho alemán, la de la cámara, que le pedía en su idioma lo mismo que aquella noche: *Hilfe*. Era la voz sola.
 
@@ -34,7 +34,7 @@ El domingo golpearon a la hora del té, ni antes ni después. El visitante traí
 
 —Mayo todavía es, fíjese. Hasta esta noche.
 
-El visitante le dio el paquete: té en hebras, por los noventa. Tomás no sabía que él sabía la fecha. Lo guardó en la alacena sin abrirlo.
+El visitante le dio el paquete: té en hebras, por los noventa. Tomás no sabía que él sabía la fecha. Lo guardó cerrado en la alacena.
 
 Detrás entró otro hombre, ancho, de pelo gris cortado al ras, con guantes de cuero. No dijo su nombre y nadie se lo pidió. Corrió hacia la pared la silla de la cabecera, la que no usaba nadie, y esperó en el hueco, de espaldas a la ventana. Esa silla la habían armado Tomás y su padre con cuñas de ciprés, y en setenta años las patas habían dejado en el piso cuatro marcas más claras que el resto de la madera.
 
@@ -42,7 +42,7 @@ Detrás entró otro hombre, ancho, de pelo gris cortado al ras, con guantes de c
 
 —No se moleste —dijo el visitante.
 
-Tomás le sirvió igual. El hombre de los guantes agarró la taza por el asa, con el cuero puesto, y la sostuvo sin tomar.
+Tomás le sirvió igual. El hombre de los guantes agarró la taza por el asa, con el cuero puesto, y la sostuvo llena.
 
 El visitante se sentó en su silla de siempre y Tomás en la suya. La Chola bajó del banco y se le subió a la falda.
 
@@ -66,7 +66,7 @@ Lo había preguntado sentado, con la tarde por delante. En setenta y tres mayos 
 
 —Ya sé. Usted es el único al que le creo.
 
-Lo dijo con cariño. Tomás le conocía ese cariño desde hacía cuarenta años.
+Hacía cuarenta años que se lo decía.
 
 —Puede que venga un marino retirado —siguió el visitante—. Un tal Freire. Alto, de sesenta y pico, que camina como si estuviera en cubierta. Puede que venga con una señora del Centro Atómico. Una física. Usted la habrá visto en la televisión.
 
