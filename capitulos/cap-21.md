@@ -22,9 +22,7 @@ La cortina de la cocina estaba corrida a un costado. De día no la había cerrad
 
 * * *
 
-A la tarde, con algo de sol, sonó el guardaganado y después unos pasos en el ripio. Tomás abrió antes de que golpearan.
-
-Era una mujer de pelo corto, sola, con una valija chica que traía levantada de la manija, porque en el ripio las rueditas no servían.
+A la tarde, con algo de sol, sonó el guardaganado y después unos pasos en el ripio. Tomás abrió antes de que golpearan. Era una mujer de pelo corto, sola, con una valija chica que traía levantada de la manija, porque en el ripio las rueditas no servían.
 
 —Etchart —dijo—. Del Centro Atómico.
 
@@ -50,11 +48,9 @@ Antes de tomar, ella sacó del bolsillo de la campera un aparato del tamaño de 
 
 —Ya sé —dijo, y guardó el aparato.
 
-Tomás se sentó enfrente, de cara a la cortina.
-
 —¿Dónde está? —dijo ella.
 
-—¿Usted comió algo en el viaje?
+—¿Usted comió algo en el viaje? —dijo Tomás, y se sentó enfrente, de cara a la cortina.
 
 —Dos medialunas en la terminal. ¿Dónde está, don Tomás?
 
@@ -64,9 +60,7 @@ Tomás se sentó enfrente, de cara a la cortina.
 
 —Le escribí también lo de los relojes.
 
-Ella abrió sobre la mesa una planilla de hojas cuadriculadas, con muchas filas escritas en una letra chica y apretada, y sacó una lapicera.
-
-—Entonces empecemos por ahí. ¿Cuánto le atrasa cada uno? ¿Y desde qué año?
+—Entonces empecemos por ahí. —Ella abrió sobre la mesa una planilla de hojas cuadriculadas, con muchas filas escritas en una letra chica y apretada, y sacó una lapicera—. ¿Cuánto le atrasa cada uno? ¿Y desde qué año?
 
 —El de la cocina, el que más. Empezó hace seis o siete inviernos, con dos o tres por día, y este otoño ya no me alcanzaban los dedos. El de la mesa de luz, la mitad que ese. El del comedor no atrasa nada.
 
@@ -116,9 +110,7 @@ La Chola dormía en la silla de al lado. Tomás la levantó y se la puso en la f
 
 —No sé dónde es eso.
 
-Le pasó la mano por el lomo, contra el pelo, que a la gata no le gustaba.
-
-—¿Y usted qué quiere ver ahí?
+Le pasó la mano por el lomo, contra el pelo, que a la gata no le gustaba. —¿Y usted qué quiere ver ahí?
 
 La física cerró la planilla con la lapicera adentro y la tuvo debajo de la mano.
 
@@ -140,21 +132,13 @@ Ya tarde, cuando él la creía dormida, ella habló desde el sillón.
 
 —Uno de los dos no estaba tirado. Estaba sentado contra algo grande. Recostado, como si hubiera esperado.
 
-Tomás se sentó en la cama.
-
-—Era un muchacho —dijo.
-
-El sillón crujió.
+Tomás se sentó en la cama. —Era un muchacho —dijo. El sillón crujió.
 
 —En su pueblo el mar se iba lejos. Me lo contaba en el galpón, mientras.
 
-Se agarró del borde de la cama con las dos manos.
+Se agarró del borde de la cama con las dos manos. —Me pidió ayuda en alemán. Yo me fui para atrás.
 
-—Me pidió ayuda en alemán. Yo me fui para atrás.
-
-En la ladera el compresor cortó y volvió a arrancar.
-
-—Mi padre dijo que yo no había visto nada.
+En la ladera el compresor cortó y volvió a arrancar. —Mi padre dijo que yo no había visto nada.
 
 —Lo dejaron con la mano encima, señora. Encima de eso. Y la tierra.
 
@@ -166,7 +150,7 @@ El compresor siguió hasta la hora del último pronóstico, el que su padre escu
 
 Hizo la cuenta como hacía la de un viaje, con lo que sabía. En el cincuenta y dos, los de la obra habían tardado la primavera entera en bajar con el túnel hasta la cueva, a pala y con un compresor sacado de la isla. Ahora tenían que sacar lo que se había caído en la boca, y atrás estaba el túnel viejo, entibado. Con dos máquinas y hombres pagados por día, la cuenta le dio días.
 
-Se levantó antes del alba, a oscuras, y corrigió los relojes con la radio. El de bolsillo, que había andado toda la noche contra su pecho, estaba bien. Cuando la física se sentó en el sillón, con la manta sobre los hombros, Tomás le habló desde la puerta de la cocina.
+Se levantó antes del alba, a oscuras, y corrigió los relojes con la radio. El de bolsillo, que había andado toda la noche contra el pecho, estaba bien. Cuando la física se sentó en el sillón, con la manta sobre los hombros, Tomás le habló desde la puerta de la cocina.
 
 —Esta noche. Remo yo.
 
@@ -184,7 +168,7 @@ El martes, pasado el mediodía, subieron a la huella para el colectivo de Chile,
 
 Ella se subió el cierre de la campera hasta el mentón. El colectivo apareció en la curva, y Tomás lo paró con el brazo, como lo paraban los de la costa.
 
-En la puerta del almacén de El Cruce al teléfono de la física le volvió la señal de golpe, y vibró varias veces seguidas en su mano. Mientras Tomás pedía las pilas, ella escribió una línea con los dos pulgares, rápido, y la mandó. Lo que leyó enseguida, algo que había entrado antes, la tuvo quieta al lado de la heladera de los lácteos hasta que el almacenero le preguntó si iba a llevar algo. Apagó el teléfono. Tomás pagó y le dio a ella la bolsa del pan.
+En la puerta del almacén de El Cruce al teléfono de la física le volvió la señal de golpe, y vibró varias veces seguidas en la mano. Mientras Tomás pedía las pilas, ella escribió una línea con los dos pulgares, rápido, y la mandó. Lo que leyó enseguida, algo que había entrado antes, la tuvo quieta al lado de la heladera de los lácteos hasta que el almacenero le preguntó si iba a llevar algo. Apagó el teléfono. Tomás pagó y le dio a ella la bolsa del pan.
 
 Volvieron en el de la tarde, el que iba para Chile. Ella miró la ventanilla empañada todo el camino, y en la huella bajó primero. En la casa dejó el pan en la mesada sin cortarlo y no se sacó la campera.
 
@@ -204,9 +188,7 @@ El vecino la agarró contra el pecho. Hacía años que le llevaba y le traía re
 
 —¿Me presta el bote? —dijo Tomás—. El de remos.
 
-El vecino miró hacia la punta, para el lado del muelle de Tomás, donde estaba la lancha con su motor.
-
-—Los remos están en el galpón —dijo—. Uno tiene la pala rajada, pero rema igual.
+El vecino miró hacia la punta, para el lado del muelle de Tomás, donde estaba la lancha con su motor. —Los remos están en el galpón —dijo—. Uno tiene la pala rajada, pero rema igual.
 
 A la vuelta, la física estaba en la puerta con la bolsa del pan vacía en la mano.
 
@@ -218,9 +200,7 @@ A la vuelta, la física estaba en la puerta con la bolsa del pan vacía en la ma
 
 —Los de la luz, señora. Anoche la estuvieron mirando harto.
 
-—Hoy hay luna llena —dijo ella—. A dos kilómetros, un bote en el agua se ve.
-
-Fue a buscar las mantas.
+—Hoy hay luna llena —dijo ella—. A dos kilómetros, un bote en el agua se ve. —Fue a buscar las mantas.
 
 Cuando estuvieron listos, Tomás abrió la puerta de la estufa, sacó las brasas con la pala de la ceniza y tapó lo que quedaba con ceniza hasta que no hubo nada rojo. Una casa de alerce no se deja sola con fuego. La física lo miró hacer desde el pasillo, con las mantas en los brazos. En una bolsa de nailon llevaba la linterna, el cronómetro y la planilla.
 
@@ -240,9 +220,7 @@ La visera apareció como una mancha más oscura en el gris, a ras del agua. Era 
 
 Tomás arrimó el bote de costado y lo amarró a una raíz que salía de la piedra. Miró el nudo.
 
-La física pasó un pie a las piedras, con la bolsa de nailon en la mano.
-
-—Espéreme afuera —dijo.
+La física pasó un pie a las piedras, con la bolsa de nailon en la mano. —Espéreme afuera —dijo.
 
 —Yo ya lo toqué una vez. No lo toco más.
 

@@ -1,6 +1,6 @@
 # cap-21 — La boca de agua
 
-**POV:** Tomás. Lunes 29 y martes 30 de junio de 2026: la casa del Brazo, El Cruce, el Brazo de noche. Texto: v6.
+**POV:** Tomás. Lunes 29 y martes 30 de junio de 2026: la casa del Brazo, El Cruce, el Brazo de noche. Texto: v10.
 
 ## Qué pasa
 1. **Veintisiete mañanas** sube a ver el internacional; una vez el chofer le da «Voy. Sola. L. E.».
@@ -25,4 +25,4 @@ Tomás deja de mirar, habla y vuelve.
 - La cocina «del color de la tela».
 - El vidrio de binoculares; el compresor que corta y vuelve.
 - La estufa ahogada; «ni un cajón de manzanas»; el remo hasta la muñeca.
-- Entrar de espaldas.
+- Entrar de espaldas; el reloj del padre «contra el pecho».

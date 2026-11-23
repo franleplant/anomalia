@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-21
 
-Foto del estado del libro **después de cap-21** («La boca de agua»), sobre el texto cerrado en `capitulos/cap-21.md` (**v6**, idéntica a `borradores/parte-3/cap-21-v6.md`; `cap-21-v5-continuidad.md`: BLOQUEANTES 0, AJUSTA 11; cerrado con pendientes: CORREGIR 12 de `cap-21-v6-mecanico.md`, anotado en `informes/pendientes.md`). Cierre del 2026-11-13. Sexto capítulo de la Parte Tres. Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-3.md` todavía no existe: el epígrafe de 2016 (el retiro, la primera mañana en el agua de la escollera) no se cuenta como leído. Cap-21 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-21** («La boca de agua»), sobre el texto cerrado en `capitulos/cap-21.md` (**v10**, idéntica a `borradores/parte-3/cap-21-v10.md`; `cap-21-v9-continuidad.md`: BLOQUEANTES 0, AJUSTA 11; `cap-21-v10-mecanico.md`: CORREGIR 0). Primer cierre del 2026-11-13 sobre v6; **cierre rehecho el 2026-11-22** tras la revisión de la alfa (v7 a v10: las 12 CORREGIR de `cap-21-v6-mecanico.md` resueltas uniendo párrafos y pegando narración a réplicas; ninguna palabra de contenido cambia salvo «contra su pecho» → «contra el pecho» y «en su mano» → «en la mano»). Sexto capítulo de la Parte Tres. Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-3.md` todavía no existía en el primer cierre: el epígrafe de 2016 (el retiro, la primera mañana en el agua de la escollera) no se cuenta como leído en esta foto. Cap-21 **no** es el último capítulo cerrado en orden de lectura (cap-22 a cap-38 y cap-99 ya están cerrados): esta foto no se copia a `escaleta/estado-hilos.md`, y las fotos posteriores no se reescriben.
 
 ## Hilos
 
@@ -168,7 +168,7 @@ Capítulos desde el último respiro: 0 (la Chola llevada al vecino: «Usted ya e
 
 ## AJUSTA (para las fichas futuras)
 
-De `cap-21-v3-continuidad.md` y `cap-21-v5-continuidad.md` (siguen en v6, «No atendido»). Pendientes de decisión del arquitecto:
+De `cap-21-v3-continuidad.md` y `cap-21-v5-continuidad.md` (siguen en v10, «No atendido»). Pendientes de decisión del arquitecto:
 
 - **A-1. La luna llena tras las nubes**, no noche sin luna: «Hoy hay luna llena —dijo ella—.» y «A mitad de camino las nubes se abrieron.» Cap-22 (la vuelta, el reflector) parte de ahí.
 - **A-2. El reflector busca en el agua a la ida** («de ahí vino por la costa, buscando.»). Cap-22 sube el escalón: esa vez los encuentra.
@@ -178,13 +178,13 @@ De `cap-21-v3-continuidad.md` y `cap-21-v5-continuidad.md` (siguen en v6, «No a
 - **A-6. Al pueblo en el internacional** («Volvieron en el de la tarde, el que iba para Chile.»), no en urbano.
 - **A-7. La obra empezó antes del lunes** («había desde hacía unos días un generador»); el compresor, desde el lunes al clarear. Para la cronología y `facciones.md`.
 - **A-8. Los relojes atrasan desde hace «seis o siete inviernos», dos o tres por día**, no ‹desde ~2018› de `sistema.md` §6; Lucía lo anotó.
-- **A-9. «Señora»**, no ‹señorita›: cap-22 (‹Doce minutos, señorita.›) pasa a «señora».
+- **A-9. «señora»**, no ‹señorita›: cap-22 (‹Doce minutos, señorita.›) pasa a «señora».
 - **A-10. Lucía sabe que la Custodia vigila la lancha** («Anoche la estuvieron mirando harto.»): ‹Ya saben quién.› de cap-22 es confirmación; en cap-22 y cap-23, cuando arde la casa con la lancha, ella ya tiene el dato. Fila en `quien-sabe-que.md`.
 - **A-11. Las medias secas no están en la bolsa** («la linterna, el cronómetro y la planilla»). Cap-22 (beat 10) las saca de otro lado o las suelta.
 
 Notas de este cierre:
 
-- **N-1 (NOTA). «Un lunes. El segundo del mes.»** Pedro vino el lunes 8 (cap-16): «el segundo» se lee como el segundo lunes; ninguna ficha fija la visita el 2.
+- **N-1 (NOTA). «Un lunes. El segundo del mes.»** Pedro vino el lunes 8 (cap-16): «El segundo» se lee como el segundo lunes; ninguna ficha fija la visita el 2.
 - **N-2 (NOTA). «Se sentó ahí donde está usted»**: en cap-16 Pedro eligió la silla que daba a la puerta; Lucía está en la de la ventana. Para la alfa.
 - **N-3 (NOTA). «el colectivo de Chile»** en la narración de Tomás; el glosario dice ‹el internacional›, ‹sin «colectivo» en boca de Tomás›. El glosario se ajusta o la alfa corrige.
 - **N-4 (NOTA). «Lo del noventa y seis, […] era del caballero.»**: en boca de Tomás «el caballero» de mayo es el visitante; aquí es Pedro. Ninguna ficha lo lee como Olaciregui.
@@ -193,7 +193,14 @@ Notas de este cierre:
 - **N-7 (NOTA). «a pala y con un compresor sacado de la isla»** (el túnel de 1952): invención nueva; la cronología la anota.
 - **N-8 (NOTA). «Correntoso»**: va al glosario (hipérbole de lanchero, unos diez kilómetros, dossier).
 - **N-9 (NOTA). El péndulo**: «le empujó el minutero igual […] hasta dejarlo donde estaba» y «Ese no lo toco.»: reflejo de Tomás, no rompe P-182.
-- **N-10. CORREGIR 12** de `cap-21-v6-mecanico.md` sin resolver (años con palabras, símiles, la cuenta de Parte de «cuidado con una prenda» y «coreografía de la medición»): en `informes/pendientes.md`.
+- **N-10. CORREGIR 12** de `cap-21-v6-mecanico.md`: **resuelto** en v7 (uniones de párrafo; `cap-21-v7-cambios.md`); `cap-21-v10-mecanico.md` da CORREGIR 0. La línea de cap-21 en `informes/pendientes.md` puede marcarse RESUELTO. Las DUDA de v10 (*miró*, *seguía*, *un momento*, comparaciones, la oración de cinco comas de la línea 17) son del editor-estilo, no de continuidad.
+
+Notas del cierre rehecho (2026-11-22, texto v10):
+
+- **N-11 (NOTA). Atribución en la escena de la noche** (N-14 de `cap-21-v7-continuidad.md` y `cap-21-v9-continuidad.md`): «Tomás se sentó en la cama. —Era un muchacho —dijo. El sillón crujió.» y enseguida «—En su pueblo el mar se iba lejos. Me lo contaba en el galpón, mientras.»: el último sujeto es el sillón de ella; lo desarma el contenido (el galpón, que Lucía no conoce). Todas las réplicas de esa escena, salvo la primera, son de Tomás. Ningún dato cambia.
+- **N-12 (NOTA). «contra el pecho» cuatro veces** (N-18 de `cap-21-v9-continuidad.md`): el reloj de bolsillo al alba, «El vecino la agarró contra el pecho.», «con la bolsa contra el pecho.» y «el reloj de su padre contra el pecho.» en la última oración. Para el editor; para la rotación de imágenes, gastada en este capítulo.
+- **N-13 (NOTA). «—Fue a buscar las mantas.»** queda pegada como inciso a la réplica de Lucía («A dos kilómetros, un bote en el agua se ve. —Fue a buscar las mantas.»); el sujeto es ella. Forma, no dato.
+- Ningún cambio de v7 a v10 toca algo que las fotos de cap-22 en adelante dieran por hecho: sin AJUSTA nuevo. Las anclas de cap-21 en el ledger (P-048, P-065) se agregaron en este cierre; `libro.py siembras`: 0 perdidas.
 
 Siguen del cierre anterior (sin cambio): A-1 a A-8 de la foto de cap-20 y A-1 a A-16 de la de cap-19.
 
@@ -203,7 +210,7 @@ Siguen del cierre anterior (sin cambio): A-1 a A-8 de la foto de cap-20 y A-1 a 
 - Lo que Lucía ya sabe al entrar: 1952 de boca de Tomás (A-5); que Pedro vino antes; que la Custodia mira la lancha (A-10); que Tomás tocó una vez y perdió tres horas y no va a tocar más; los once minutos de radio de esa mañana; la cifra en el círculo (la línea de la planilla la lee el lector en cap-22, por sus ojos).
 - Lo que Lucía no dijo en página: qué leyó en El Cruce ni a quién escribió (ficha: a Gastón, que mire su estación esa noche; el de Nadia, después del entierro). Cap-22 lo puede decir por sus ojos.
 - La Custodia: el compresor y la luz siguen a las diez del martes (la cuenta de días de Tomás está mal: la obra trabaja de noche); el reflector buscó por la costa a la ida; la lancha de Tomás quedó en su muelle, con el nudo de turista; la casa, a oscuras, con la estufa ahogada (siembra para P-087, cap-23) y los relojes andando; la Chola con el vecino.
-- El bote del vecino lleva dos personas y nada más («En este no entra ni un cajón de manzanas.»), amarrado a una raíz bajo la visera. Luna llena tras las nubes (A-1); aguanieve fina.
+- El bote del vecino lleva dos personas y nada más («En este no entra ni un cajón de manzanas»), amarrado a una raíz bajo la visera. Luna llena tras las nubes (A-1); aguanieve fina.
 - Tomás le dice a Lucía «señora» (A-9).
 - Pedro: vuela el martes 30; La Angostura el miércoles 1 a la mañana (cap-23).
 - Alertas: R-17 Ibarra (11); Javier y Brandt (21); la CNEA, cuatro capítulos sin actuar; H-16 los epígrafes de la Parte Tres (6). Cerrada: R-09.
