@@ -70,6 +70,8 @@ Clima: invierno húmedo de Mar del Plata, niebla al alba; sol de 07:50 a 18:10 a
 - **MEDIA-4.** En la videoconferencia sale el secretario que dicta en voz alta para el acta («dictó el secretario para el acta») y sale «Que conste». El único roce con el acta es «Repasador» contra «paño de cocina». Unas 60 palabras menos.
 - **BAJA-8.** En la tele del bar, de Iriarte queda una frase («yo siempre supe que había algo») y el mozo.
 
+**Para la alfa (`informes/plan-revision.md`, ítem 37; `decisiones.md` 2026-11-23):** la jueza dice, dentro del dictado del acta, por qué no secuestra la astilla: el objeto de la causa es lo secuestrado en el lugar del hecho; lo de la familia no estuvo allí ni se usó en el hecho, y queda en su poder a disposición de la fiscalía. En el recuerdo del Congreso, «sin el nombre». «Del otro lado alguien hablaba» (no «un hombre»: NO VERIFICADO).
+
 ## Emoción
 - **Indignación fría** en los beats 1 y 2: la resolución carga el parte del periscopio (cap-00) y "Usted estaba de guardia" (cap-02, cap-18). Medio: el objeto cargado (el uniforme en el placard) y la mano sobre el reloj de Tomás.
 - **Escalofrío y consuelo** en los beats 4 y 5: la hora de Rosa y el reloj parado. Lo cargan cap-34 (Nadia le da el reloj) y cap-02 (Rosa anota con fecha y hora). Subtexto: Javier sabía algo esa noche y no sabe que lo sabía; Pedro tampoco sabe qué hacer con eso, y no lo dice. "¿Y el señor que se quedó?" es una pregunta de guardia: un viejo marinero pregunta por el relevo.
@@ -145,7 +147,7 @@ Ninguna revelación para el lector: lo de 1984 ya lo dijo Olaciregui en cap-30 (
 - Ninguna regla se usa con contacto en el capítulo.
 
 ## Apertura
-**En documento**: la resolución de la Armada, "…habiendo formulado declaraciones públicas…", en fragmentos. Contrapunto con el epígrafe (un oficial, 1984: pedido, saber; lo que vio): el registro del bautismo de Olaciregui, el hombre que vio a Zubiría matar y decidió llamarlo Patria, antes de una resolución que castiga a Pedro por llamar por su nombre lo que vio.
+**En documento**: la resolución de la Armada, "…habiendo formulado declaraciones públicas…", en fragmentos. Contrapunto con el epígrafe (un oficial, 1984: pedido, saber; lo que quedó grabado en la cámara, no lo que vio él: A-2 de `epigrafes/parte-5-continuidad.md`): el registro del bautismo de Olaciregui, el hombre que vio a Zubiría matar y decidió llamarlo Patria, antes de una resolución que castiga a Pedro por llamar por su nombre lo que vio.
 
 ## Gancho final
 **Decisión**: Pedro le da a Malena sus notas de servicio para publicar (P-050), el origen de los epígrafes de la Parte Tres. Pregunta abierta del capítulo (no es el gancho): qué va a hacer Lucía con el no de la jueza, y si él va a estar despierto para cuidarla. No repite el tipo de cap-35 (pregunta).

@@ -56,6 +56,8 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única de
 11. Viernes 17, cerca de la medianoche: suena el teléfono. Tomás, desde el teléfono fijo de la casa del vecino (en la costa del Brazo no hay señal de celular; P-092), en voz baja, tratándola de usted. Es la primera noche sin nubes después del temporal; las anteriores, desde la ventana, la ladera no se veía.
 12. **Gancho (dato).** "Hay luces en el Brazo, señora. Arriba, en la ladera. No hay ruido de máquina." La Custodia está subiendo el núcleo por el túnel, a mano.
 
+**Para la alfa (`informes/plan-revision.md`, ítem 30; `decisiones.md` 2026-11-23):** el teléfono de Lucía es el nuevo de cap-15, que solo tienen Pedro, Susana y Gastón, y nadie lo lee (media línea). **Intocables:** la pesa de la mañana; «Que el segundo pida antes de que el primero suelte, y que el primero se vaya.»; «P. F.: 15. L. E.: 20. Taza: 0 cm».
+
 ## Emoción
 - **Beats 5 a 8:** suspenso físico (la taza) y vergüenza contra reloj; la frase del beat 6 es la de Pedro devuelta, y el lector tiene que oírla como eco; después, ternura absurda (ella le habla a un ausente de la campera mal abrochada). Carga: "Antes de esto te tengo que decir una cosa" (cap-25); el auto en la barranca de cap-13 (el cambio de manos que ella anotó sin entender); "Era mi papá. Estaba sobrio." de cap-19; la copia de 2003 dada vuelta en cap-26.
 - **Beat 10:** alivio que duele: lo que las separó lo sabían las dos. Carga: "¿Comiste?" (cap-19), "tu padre" y nunca "Raúl" (cap-03), el robo (cap-12).

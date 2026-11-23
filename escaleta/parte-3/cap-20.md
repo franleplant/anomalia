@@ -64,6 +64,8 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de 
 11. Pedro escribe el aviso, como en cap-16, con todo lo de la semana sumado: Valeria, y una americana que sabe en qué bolsillo está la astilla. Lo que queda en la pantalla es «Van a mover algo en el Brazo, frente a lo de Yáñez. No vaya sola. Espéreme: llego el miércoles. P.». Mira el teléfono que tiene en la mano como miraría un micrófono, borra la primera oración, la de Valeria, y manda el resto (decisión). Es lo que hizo con la coma en cap-16, ahora con una oración entera, y esta vez manda.
 12. **Gancho:** el mensaje figura como leído a los pocos minutos. Ella no contesta. Pedro mira por la ventanilla la pampa que se oscurece; el tren sigue hacia Mar del Plata (pregunta: ¿va a esperar?).
 
+**Para la alfa (`informes/plan-revision.md`, ítem 21; `decisiones.md` 2026-11-23):** **el hotel lo saca Malena** (cambia el beat 2): el mensaje del padrino dice solo «Tengo una reunión. Otro día, querida.»; Malena encuentra el lugar con su método y lo dice en una réplica. Olaciregui no se descuida.
+
 ## Emoción
 - **Beat 2:** el lector siente el alivio y el miedo de Pedro al decir la verdad corta después de las mentiras largas; lo carga cap-16 (la llamada con demasiados datos). Medio: ritmo; tres palabras donde antes hubo un párrafo.
 - **Beat 4:** traición en dos direcciones (el mentor usó a la ahijada); lo carga cap-18 ("Volvé a casa. Cuidá a tu viejo."). Medio: percepción alterada; Pedro mira la puerta giratoria.

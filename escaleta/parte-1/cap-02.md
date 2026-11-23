@@ -14,7 +14,7 @@ Pedro Freire, 64 años (cumple 65 el 11 de septiembre); 2026. Percibe en clave d
 - **Escena 4.** La misma casa, noche del domingo a madrugada del lunes 20, a oscuras: la cocina, la puerta del patio, la escalera angosta pegada a la medianera, el ropero vacío arriba. **Qué hace el lugar:** de trampa: Pedro la conoce de memoria por los ruidos, y el otro la estudió de día.
 
 ## Extensión objetivo
-**Extensión objetivo**: 4.200 palabras
+**Extensión objetivo**: 3.200 palabras
 
 Escena 1: 900. Escena 2: 1.300. Escena 3: 900. Escena 4: 1.100 (la escalera del ancla, unas 650, más la llamada a Malena y la entrada a la casa). Diálogo: un tercio; la escena 2, casi toda diálogo; la 4, casi nada.
 
@@ -66,6 +66,8 @@ Escena 1: 900. Escena 2: 1.300. Escena 3: 900. Escena 4: 1.100 (la escalera del 
 10. **La escalera.** Como en el ancla: lo despierta la tabla floja del cuarto de los abuelos; la puerta del patio, entornada; se saca los zapatos; «—El que esté arriba, que baje.»; la otra luz se apaga; el hombre baja a la carrera, lo aplasta contra la medianera con el antebrazo; Pedro lo agarra de la campera y caen los dos; en el piso, la patada a la rodilla; a la luz del teléfono caído, un hombre de su edad, pelo gris al ras, cara ancha, guantes de cuero, que se cuadra: «Disculpe, capitán.» (P-141, P-079). Pedro lo persigue descalzo hasta la medianera; un motor en la cortada.
 11. **La cerradura.** Vuelve con la palma raspada y un hombro que le late. La cerradura del patio está sana: el hombre tenía llave (P-159). Arriba, el ropero vacío: lo que buscaba está en Los Tilos. La pausa del capítulo: el grado, el suboficial que no entra por su cuenta, ochenta años de paz y justo esta semana (P-152), y quién sabía que la casa se vaciaba: la administradora, la inmobiliaria, Malena. Deja la cuenta en el último nombre.
 12. **La nota.** No llama a la guardia de la Base. Sentado en el último escalón, lee entera la nota de su hija hasta el nombre de la física que no quiso hacer declaraciones. Gancho.
+
+**Para la alfa (`informes/plan-revision.md`, ítem 3; `decisiones.md` 2026-11-23):** texto de unas 3.000 a unas 2.600 palabras (la administradora en un párrafo, la escalera que corta en «Malena.», fuera el párrafo final que explica la escalera); extensión objetivo 3.200.
 
 ## Emoción
 - **Pregunta que tira el capítulo:** qué firmó su padre en 1945 y quién vino a buscarlo esa misma noche, sabiendo quién era Pedro.

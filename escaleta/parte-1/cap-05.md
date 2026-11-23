@@ -15,7 +15,7 @@ Lucía Etchart; 2026. Números; su esquive es hacia el dato, y en la acusación 
 - **Escena 4.** La sala del TOF-SIMS, jueves 30 a la noche; la ruta hacia el este; la casa de Kreimer en Dina Huapi, pasadas las once: el viento del oeste que no para, la estufa a leña armada y sin prender, la puerta de atrás de vidrio que da al jardín de plantas que ella le regó un verano de doctorado (la geografía de cap-26). **Qué hace el lugar:** de casa del padre que eligió.
 
 ## Extensión objetivo
-**Extensión objetivo**: 4.300 palabras
+**Extensión objetivo**: 3.600 palabras
 
 Escena 1: 1.300. Escena 2: 500. Escena 3: 1.200. Escena 4: 1.300. Diálogo: la mitad como mínimo.
 
@@ -67,6 +67,8 @@ Escena 1: 1.300. Escena 2: 500. Escena 3: 1.200. Escena 4: 1.300. Diálogo: la m
 11. **La figura.** Jueves a la noche, sola en la sala, abre la figura del portal al lado de la compartida: la del portal tiene la caja; la de la compartida, no. La caja la agregó en el PDF que le mandó a él. Agarra las llaves.
 12. **«Fui yo.»** Pasadas las once, Dina Huapi. Él abre en pantuflas, con la radio prendida; ofrece té. Ella le pone el teléfono con el pie de la figura sobre la mesa. «Fui yo.» Por qué: una revista con referato la iba a hundir despacio y para siempre; el ridículo pasa en un mes, y a los que ya nadie cree no se los toca; «para protegerte» (P-155, redefinida). Cuando ella nombra Constituyentes, él le da la razón técnica: el informe mide lo que llegó en el tubo, no de dónde salió; la muestra la cortó y la rotuló ella, sola, sin testigo; él solo hizo la llamada para que la devolvieran rápido (cap-03: «Te lo devuelven en una semana si llamo yo.»; deriva de cap-03, A-3: Lucía no tramita el envío sola y nadie lo cuenta como si lo hubiera hecho) (por eso quiere la astilla y la muestra en la misma corrida, delante de alguien). «¿A quién se lo diste?» «A alguien que sabe hacer que una cosa salga en veinte lugares a la vez. El nombre no te sirve.» (P-149). Kreimer no nombra la carpeta gris: la vio el lunes 20 en el escritorio de ella y no preguntó (cap-03; deriva de cap-03, A-2). Ella le pide que limpie a Gastón: «Si digo que fui yo, te quedás sin el único que te defiende adentro. La revisión la manejo yo.»
 13. **El vidrio.** Lucía acepta. La pausa del capítulo, en el vidrio de la puerta de atrás. Gancho: la imagen, su cara sobre las plantas, y la mano que no saca el cronómetro.
+
+**Para la alfa (`informes/plan-revision.md`, ítem 6; `decisiones.md` 2026-11-23):** el termómetro en el aire y el minuto de Pedro (R1, R2, R3, R5, R18; `sistema.md` §6, fila de cap-05); la acusación a Gastón sabiendo lo de las 03:12, por rabia; la nota de la Gerencia que suspende a Gastón (P-016); Kreimer no lo limpia; la última línea es la invitación de Kreimer a quedarse (gancho: pregunta). Extensión objetivo 3.600.
 
 ## Emoción
 - **Pregunta que tira el capítulo:** quién filtró, y qué va a hacer ella cuando lo sepa.

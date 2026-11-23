@@ -312,7 +312,7 @@ Las organizaciones, sus objetivos, métodos y la cronología fuera de página es
 - **Voz.** Pocas palabras, en usted también con su hijo; "no viste nada" es la única vez que lo tutea.
 
 ### 5.1 Otros de 1945 y 1952
-- **El Doktor.** Técnico civil del Prüfgruppe, sin nombre en el libro; tiene una ausencia larga cerca del ecuador, ve lo que hizo y se tira al agua (HS-06).
+- **El Doktor.** Técnico civil del Prüfgruppe, sin nombre en el libro; tiene una ausencia larga pasado el ecuador, frente al sur de Brasil, ve lo que hizo y se tira al agua (HS-06).
 - **Marinero Montiel**: conscripto correntino de veintiún años, clase 1924, el único centinela que se queda con Javier en la playa al alba ("Cuatro horas así. Con los ojos abiertos.").
 - **Los hombres de Zubiría.** Seis marineros, un cabo y un cabo radiotelegrafista en 1945; tres hombres de civil en 1952. Sin nombre.
 

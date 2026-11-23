@@ -69,6 +69,8 @@ Clima: frío seco de la semana posterior al temporal; nieve en los cerros; el so
 - BAJA-4: en la traducción de Richter salen «Un perro también mira.» y su respuesta (Pfister y los perros de Silesia); «Z hat nie etwas gestoßen» ya lo dijo. Unas 20 palabras menos.
 - Diagnóstico 1.9: sale el «Comé.» de Facundo de este capítulo; el de cap-34 queda.
 
+**Para la alfa (`informes/plan-revision.md`, ítem 32; `decisiones.md` 2026-11-23):** Dekker une la mano sobre la Z con el protocolo de Silesia (paga P-178); P-181 se da por cumplida sin línea nueva; la traducción de Richter, en escena y por pedazos; cierra en «—Alguien tiene que quedarse de guardia —dijo Pedro.». **Intocables:** «La orden de la contingencia la da el jefe en el lugar»; «Él es el seguro.»; «Aquieta lo que alguien ve»; «En tres meses no había mandado a traducir once hojas para no ser la que rehabilitaba a un fraude.», atada a un acto.
+
 ## Emoción
 - **Inquietud contenida** en los beats 1 y 2: el lector sabe por el cerro de Julián (cap-19, cap-22) lo que es una noche de frío sin cuidado; las mantas contadas cargan esa muerte sin nombrarla. Medio: la acción desplazada (Lucía cuenta mantas cuando lo que cuenta es gente).
 - **Tensión moral** en el beat 4: Ismael probándose la palabra "testigos" carga su fe de treinta años (cap-05, cap-17, cap-19). Subtexto: Lucía lo necesita y él la culpa por Julián; ninguno lo dice.

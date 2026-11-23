@@ -370,3 +370,4 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-11-22 23:31 · cap-36: cerrado con v14 (2658 palabras)
 - 2026-11-22 23:40 · cap-37: cerrado con v14 (4001 palabras)
 - 2026-11-22 23:52 · cap-38: cerrado con v10 (3070 palabras)
+- 2026-11-23 00:52 · alfa: plan con 40 cambios (36 trama, 4 prosa); agentes estimados por cambio: prosa ~30, trama ~22, nuevo ~55, corte ~2; tandas: {desde: 1, hasta: 30} (~692), {desde: 31, hasta: 40} (~220)

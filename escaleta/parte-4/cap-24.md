@@ -55,6 +55,8 @@ Residencia Los Tilos, Mar del Plata; domingo 5 de julio de 2026, de las 11:00 a 
 10. En la vereda, ya de noche. Pedro apaga su teléfono y no lo vuelve a prender (hasta cap-28). Antes de subir al transporte vuelve a mirar la ventana de su padre: la silla vuelta hacia la ventana del lado del mar.
 11. **Gancho (dato).** En el viaje, con la luz de lectura, saca una sola vez la primera hoja, sin desdoblarla del todo: entre las columnas de horas, dos palabras en mayúsculas de imprenta, subrayadas dos veces. No sabe alemán. Las reconoce de la boca de su padre: NICHT ANSEHEN.
 
+**Para la alfa (`informes/plan-revision.md`, ítem 25; `decisiones.md` 2026-11-23):** la siembra de P-517 va primero: «¿Don Ernesto? ¿El de los alfajores?».
+
 ## Emoción
 - **Beats 4 y 5:** suspenso físico y vergüenza anticipada: el lector vio el manual en la caja y la mano abierta de Javier sobre la astilla tapada (cap-02), con la caja y el atado sin tocar; sabe que el cuaderno no se quemó del todo en la estufa de cap-00 y teme que Pedro no lo encuentre; cuando lo encuentra, teme que lo rompa en vano. El escritor escribe los beats 4 y 5 como hallazgo, no como confirmación. Carga: la mano abierta de Javier sobre la astilla tapada, encima de la lata, en cap-02 y la estufa de cap-00.
 - **Beat 6:** alivio y dolor juntos: "Este no lo quemé." Es la frase de un hombre que guardó ochenta años sin poder decirlo. Carga: el recibo de cap-02, "Usted estaba de guardia" de cap-02 y cap-13.

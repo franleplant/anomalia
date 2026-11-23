@@ -16,7 +16,7 @@ Lucía Etchart; 2026. Números; su esquive es hacia el dato técnico, y en la ce
 - **Escena 5.** La sala del TOF-SIMS; miércoles 22, 07:40. **Qué hace el lugar:** de escena de un hecho: todo donde ella lo dejó, y no.
 
 ## Extensión objetivo
-**Extensión objetivo**: 3.800 palabras
+**Extensión objetivo**: 3.000 palabras
 
 Escena 1: 900. Escena 2: 500. Escena 3: 400. Escena 4: 1.400. Escena 5: 600. Diálogo: cerca de la mitad.
 
@@ -74,6 +74,8 @@ Escena 1: 900. Escena 2: 500. Escena 3: 400. Escena 4: 1.400. Escena 5: 600. Di�
 8. **La llave.** Al despedirse, Susana le ofrece la llave del garaje: «Los cuadernos están donde siempre.» Lucía dice que no. En la puerta, Susana le cierra el broche del bolsillo de la campera con un golpecito seco; la llave entra sin que la página lo diga (P-058; se encuentra en cap-12).
 9. **El pozo.** Miércoles, 07:40. Bajo el microscopio, los tres pozos de sus mediciones y un cuarto, más hondo, que ella no hizo (P-104). Lo ve con el foco; no lo mide.
 10. **03:12.** El registro del espectrómetro: «22/04/2026 · 03.12 · 04.40 · letchart · S114_perfil_04» (P-002). A esa hora ella dormía en Melipal. Copia la lista entera a un pendrive y se lo guarda contra el cronómetro, en media línea. Gancho: la fila.
+
+**Para la alfa (`informes/plan-revision.md`, ítem 4; `decisiones.md` 2026-11-23):** Gastón habla de más y sin remate; Kreimer: «Sí. Por eso te las di.» y calla; la cifra es 03:12; extensión objetivo 3.000.
 
 ## Emoción
 - **Pregunta que tira el capítulo:** quién más está mirando la muestra de su padre, y qué tenía el hombre que llamó.

@@ -247,7 +247,7 @@ La deuda es de especulación, no de trama (`nucleo.md`, anclas; PU, sección 5; 
 
 Registrados en `decisiones.md` (2026-11-02, capa 2). Los archivos afectados se alinean en su capa; mientras tanto, manda este archivo.
 
-1. **Pasajeros del U-530**: dos, no cuatro: Vogel y "el Doktor" del Prüfgruppe, que se tira al mar cerca del ecuador. Zarpan 56 tripulantes; mueren Adler y el Doktor; bajan Vogel y Brandt; se rinden 54. → `escaleta/plan-general.md` §0.1; cierra el pendiente de `cap-00` sobre los otros tres pasajeros.
+1. **Pasajeros del U-530**: dos, no cuatro: Vogel y "el Doktor" del Prüfgruppe, que se tira al mar pasado el ecuador, frente al sur de Brasil. Zarpan 56 tripulantes; mueren Adler y el Doktor; bajan Vogel y Brandt; se rinden 54. → `escaleta/plan-general.md` §0.1; cierra el pendiente de `cap-00` sobre los otros tres pasajeros.
 2. **Carga en Horten**, en los dos días previos al 3 de marzo de 1945. → plan §0.1.
 3. **Cómo entra a Huemul**: por Vogel, como técnico alemán con papeles que le hizo Zubiría; la Armada no entra; el Ejército no sabe. → plan §0.1; `personajes.md` 4 (Zubiría "entrega el objeto a Huemul").
 4. **Bajo el muelle**: de fines de agosto a noviembre de 1952 el objeto está en el agua junto al muelle de la isla; la comisión no lo ve y no encubre nada. Cajón nuevo rotulado "Yacimiento Huemul (Mendoza)". → plan §0.1; `cap-00.md` escena 3 es compatible (carga en el muelle de Huemul, cajón nuevo con flejes).

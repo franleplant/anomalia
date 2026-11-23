@@ -64,6 +64,8 @@ Escena 1: 500. Escena 2: 800. Escena 3: 800. Escena 4: 900.
 11. **El video.** Dos de la mañana: lo nuevo de Ismael. Anuncia la vigilia del solsticio; Julián cuenta que "cruzó el Umbral": las horas que no estuvo, la boca seca, el frío en las manos, la sensación de que alguien lo leía (P-055). Lucía pone el video al lado de la planilla; una línea: son los suyos. Un renglón: la mano va hacia el sobre de la otra punta de la mesa y vuelve a la planilla. «La piedra de Huemul.»
 12. **«¿Quién lo vio volver?»** Busca quién lo vio volver y lo encuentra en sus correos sin abrir: uno del miércoles, de Rosario, Nadia Acosta, tres líneas y el mismo video: "mi hermano". A las tres le contesta: «¿Cuánto tiempo exactamente? ¿Quién lo vio volver?» Gancho.
 
+**Para la alfa (`informes/plan-revision.md`, ítem 16; `decisiones.md` 2026-11-23):** **una sola vía al Umbral**: el video de Ismael llega en el correo de Nadia, que Lucía abre después de apartar la carta de Tomás (cambian los beats 11 y 12: sale el video encontrado por otra vía); «¿Huemul?» queda en la planilla (PF-09). Las fotos de las once hojas salen de su propio correo, donde se las había mandado en abril y nunca las abrió. **Intocables:** Gastón que explota y la citación (rompen la meseta de cap-14 a cap-16); «Todavía no. A nadie.».
+
 ## Emoción
 - **Escena 1:** calidez que duele; por objeto cargado (la manta, la frase del lago de cap-03). La figura en la heladera es una bomba que el lector ve y ella también.
 - **Escena 2:** ternura y sospecha que no se dicen. Lo carga cap-05 (Dina Huapi). **Subtexto:** los dos saben lo de mayo y lo callan; el lector siente que él sabe demasiado de la Marina.

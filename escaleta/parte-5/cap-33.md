@@ -76,6 +76,8 @@ La playa de la galería sobre el Brazo Última Esperanza; miércoles 22 de julio
 - **BAJA-1.** «Me faltan cuatro minutos» pasa a «Perdí cuatro minutos»; «A ella le faltan ocho minutos.» queda como el único «faltan», el del turno.
 - **BAJA-7, al corrector:** después de «El seguro estaba ido.», el sujeto de «gritó» se nombra (no puede leerse Olaciregui).
 
+**Para la alfa (`informes/plan-revision.md`, ítem 34; `decisiones.md` 2026-11-23):** una línea de Lucía con el patrón en la cuenta del relevo (paga P-170); la segunda nota de Malena queda fuera de página (P-196, cerrada por decisión); la oferta de la playa es la primera de la rehabilitación y no incluye la cuota de Los Tilos; Caroline atada a Pfister y a Wade la primera vez que se nombra la lancha.
+
 ## Emoción
 - **Temperaturas** (evaluación de la parte-4, §4; `plan-general.md` §23.4): en esta playa nadie habla con el corte seco de Pedro salvo Pedro. Ibarra grita; Ismael habla largo y de más, con frases que no se cortan; Caroline, rápido y en inglés; la peregrina de Cosquín charla con todos; Nadia, en cifras; Lucía da las órdenes en voz alta y las repite hasta que se cumplen. Nadie remata a otro con una réplica. Dekker no dice «Perdón» (en la Cinco, una vez como mucho, y no en la playa).
 - **Pavor y bronca** en los beats 1 a 3: cada oferta es una manera de callar que el libro ya mostró (Raúl en 1997, Hanna en el protocolo, Julián en el cerro). Subtexto: Olaciregui ofrece a Lucía exactamente lo que ella hizo en 2003, silencio a cambio de un nombre (cap-29 lo carga).

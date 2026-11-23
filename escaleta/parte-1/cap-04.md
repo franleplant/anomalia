@@ -15,7 +15,7 @@ Pedro Freire; 2026. Mando y riesgo: salidas, jerarquías, quién telefonea a qui
 - **Escena 4.** La ruta, miércoles 22; Bariloche, jueves 23: la barrera del Centro Atómico al anochecer, la Bustillo, la casa de ciprés de Lucía en Melipal con la pila de leña más alta que la baranda. **Qué hace el lugar:** el porche, de frontera: ella no lo deja pasar.
 
 ## Extensión objetivo
-**Extensión objetivo**: 4.200 palabras
+**Extensión objetivo**: 3.200 palabras
 
 Apertura: 250. Escena 1: 900 (con la escribanía en un párrafo). Escena 2: 1.300. Escena 3: 700. Escena 4: 1.050. Diálogo: cerca de la mitad; la escena 2, casi entera.
 
@@ -66,6 +66,8 @@ Apertura: 250. Escena 1: 900 (con la escribanía en un párrafo). Escena 2: 1.30
 10. **La barrera.** Jueves al anochecer, la Bustillo frente a la barrera del Centro: Pedro espera en el auto, como en una guardia, hasta que sale el auto de la mujer de la foto de la nota; la sigue a distancia hasta Melipal (P-161).
 11. **El porche.** Golpea. Ella no abre del todo. «Usted me llamó.» «Y usted me cortó.» (ella sabe su nombre y apellido desde el martes 21: «Le habla Pedro Freire.», cap-03; no lo trata de desconocido sin nombre, y si lo nombra, es «Freire»; deriva de cap-03, A-1) «Y ahora me siguió.» Él no pide pasar. Desata el pañuelo sobre la baranda: una astilla gris, mate, del largo de un dedo. «La otra cosa.» (P-154). «No la toque.» «No pensaba.» Ella entra y sale con el termómetro infrarrojo nuevo, el de la estufa de su madre.
 12. **Tres grados y medio.** Apunta a la baranda; después a la astilla, a un palmo, sin la mano. Dice el número en voz alta, y la cuenta de una física: una piedra que no tiene de dónde sacar calor no puede estar más caliente que lo que la rodea. Gancho: la frase de ella.
+
+**Para la alfa (`informes/plan-revision.md`, ítem 5; `decisiones.md` 2026-11-23):** el cilindro y la escribanía, una frase cada uno; abre en el café de los suboficiales; **la cuenta del té no sale**: queda cortada por el acto («no siguió la cuenta») y la mentira «Guardaba diarios», porque es la siembra de la cuenta que Pedro termina en el muelle (cap-30). La oferta de Olaciregui suena a la casa y sigue siendo pagar Los Tilos antes de que Pedro nombre la deuda. Cierra en una línea de Lucía con los tres grados y medio. Extensión objetivo 3.200.
 
 ## Emoción
 - **Pregunta que tira el capítulo:** quién mandó al hombre de la escalera, y qué es la piedra.
