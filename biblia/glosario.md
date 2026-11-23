@@ -538,7 +538,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el magnetómetro de mano | el magnetómetro (de mano) | el de Gastón, en la guantera del auto | cap-38 | distinto de la estación magnética (cap-03); no se prende en página |
 | el cartel de área protegida | «un cartel de área protegida, con la pintura comida por la sal» | arriba de la barranca de la caleta, donde termina la huella | cap-38 | la caleta sigue sin nombre en página |
 | la residente de los noventa y cuatro | la residente; «La residente de los noventa y cuatro» | la de la mesa de al lado en el deck de Los Tilos, que reparte alfajores de una caja de cartón y pregunta «¿Usted es la novia del capitán?» | cap-38 | sin nombre; Pedro: «Es la que maneja» |
-| pa | «pa» | Malena a Pedro, una vez: «—Tomá, pa.» | cap-38 | minúscula, sin comillas en el diálogo |
+| pa | «pa» | Malena a Pedro, una vez: «—Tomá, pa —le dijo» | cap-38 | minúscula, sin comillas en el diálogo |
 | el feriado del 12 de octubre | «Era lunes, feriado» | el lunes 12 de octubre de 2026 | cap-38 | la página no nombra el feriado |
 | Abigail | Abigail | geofísica del Servicio Geológico de Namibia, de Keetmanshoop; vive en Windhoek desde los diecinueve; guarda el nombre de la mujer de la galería | cap-99 | sin apellido en página (Abigail Boois en `personajes.md`; el apellido no se usa en página: riesgo del dossier); habla inglés «de los informes», afrikáans con la abuela y la lengua de los chasquidos |
 | la abuela de Abigail | la abuela | la que guardaba el nombre; su abuela era la hermana chica que salió viva de la isla | cap-99 | sin nombre; minúscula |

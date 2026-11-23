@@ -52,13 +52,11 @@ El secretario escribió. La jueza esperó, por si había más.
 
 —Sabíamos que esta noche estaba él.
 
-Malena cerró los ojos. La jueza se dio vuelta hacia la pared.
+La jueza se dio vuelta hacia la pared.
 
 —¿Usted tenía los turnos?
 
-Malena bajó el teléfono.
-
-—Sí.
+—Sí —dijo Malena, y bajó el teléfono.
 
 —Que conste —le dijo la jueza al secretario.
 
@@ -122,13 +120,13 @@ Pedro miró la hora en el teléfono antes de levantarse.
 
 —Treinta de septiembre —dijo—. Once y diez. Diez días y once horas.
 
-Ella tardó en mover la boca. La sonda le molestaba. Se tocó la cinta de la mejilla con dos dedos.
+Ella tardó en mover la boca. La sonda le molestaba, y la cinta que la sujetaba a la mejilla.
 
 —Nadia —dijo, con una voz que raspaba—. La mochila.
 
 Nadia, que ese día había cambiado el turno con Susana, estaba en el pasillo. Entró con la mochila de Lucía, la abrió sobre la cama y Lucía señaló adentro. Nadia sacó el sobre de papel madera con las fotocopias del cuaderno de Rosa, las de mayo. Lucía las fue pasando sobre la sábana hasta marzo. Se detuvo en una. Desde la silla, Pedro alcanzó a leer la fecha y la hora en la letra redonda de Rosa: «28/3, 03.40».
 
-Lucía la miró un rato, volvió a meter las hojas en el sobre y se lo devolvió a Nadia.
+Lucía la miró, volvió a meter las hojas en el sobre y se lo devolvió a Nadia.
 
 Pedro no le preguntó qué buscaba. Fue a llamar al médico.
 
@@ -158,9 +156,7 @@ Más adelante él le marcó una curva que no venía. Ella no contestó. Pasado J
 
 —Eso me dijo la defensora. Con otra cara.
 
-En la radio dijeron que la crecida había tapado la boca del Brazo y que no se iba a excavar, por ahora.
-
-Lucía bajó el volumen.
+En la radio dijeron que la crecida había tapado la boca del Brazo y que no se iba a excavar, por ahora. Lucía bajó el volumen.
 
 —Lo mismo dijo la jueza en julio, del casco —dijo—. Ya van dos.
 
@@ -210,13 +206,11 @@ Lucía no deshizo el nudo. Cerró la mano sobre la tela. Los loros pasaron otra 
 
 —Tibia —dijo.
 
-—Tibia.
-
 * * *
 
 El martes 6 habían llegado a Mar del Plata. El domingo 11 Pedro llegó a Los Tilos con la olla grande de su madre envuelta en una toalla, en el asiento de atrás del auto de Malena. El caldo lo había hecho el sábado, como siempre, con Malena cortando el repollo porque él no podía sostener el cuchillo.
 
-—Me citó la fiscalía —le había dicho ella, sin levantar la vista de la tabla—. Testigo. En noviembre.
+—Me citó la fiscalía —le había dicho ella, sin soltar el cuchillo—. Testigo. En noviembre.
 
 —¿A mí?
 
@@ -224,9 +218,7 @@ El martes 6 habían llegado a Mar del Plata. El domingo 11 Pedro llegó a Los Ti
 
 —Que evalúe.
 
-Malena dejó el cuchillo.
-
-—Yo podía decir que los turnos los había anotado sola.
+—Yo podía decir —Malena dejó el cuchillo— que los turnos los había anotado sola.
 
 —Los anotaste sola.
 
@@ -234,9 +226,9 @@ Malena dejó el cuchillo.
 
 Él había echado el repollo en la olla y le había pedido la sal.
 
-Rosa estaba de turno. Les armó una mesa en el deck, con las sillas de plástico, porque en la pieza entraba uno solo y ellos eran cinco. Sacó a Javier en la silla de ruedas, con una manta sobre las piernas, y lo puso de cara a la baranda, del lado del mar. Lucía llegó después, a pie, desde el hotel de la costa donde paraba desde el martes.
+Rosa estaba de turno. Les armó una mesa en el *deck*, con las sillas de plástico, porque en la pieza entraba uno solo y ellos eran cinco. Sacó a Javier en la silla de ruedas, con una manta sobre las piernas, y lo puso de cara a la baranda, del lado del mar. Lucía llegó después, a pie, desde el hotel de la costa donde paraba desde el martes.
 
-Javier la vio acercarse por el deck. Se enderezó en la silla. Se llevó la mano a la gorra que no tenía.
+Javier la vio acercarse por el *deck*. Se enderezó en la silla. Se llevó la mano a la gorra que no tenía.
 
 —Cabo —le dijo a Pedro—. Que se siente la señora.
 
@@ -270,9 +262,7 @@ Después del caldo Javier dijo algo bajo, en gallego, que Pedro no alcanzó a o�
 
 Pedro le hizo caso. La residente de los noventa y cuatro se había dormido en su silla con la caja vacía en la falda. El viento traía olor a puerto. Malena cortó el pan sobre la tabla y le pasó el primer pedazo sin mirarlo.
 
-—Tomá, pa.
-
-Pedro lo agarró.
+—Tomá, pa —le dijo, y Pedro lo agarró.
 
 A la noche, en el departamento, lavó la olla de su madre y la guardó. Desde la ventana de la cocina se veía el puerto, con las luces de la Base al fondo y el submarino amarrado en la dársena. La cafetera estaba vacía sobre la hornalla.
 
