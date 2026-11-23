@@ -1,6 +1,6 @@
 # cap-29 — La taza
 
-**POV:** Lucía. Martes 14, jueves 16 y viernes 17/7/2026 (Melipal; garaje de Susana). Texto: v12.
+**POV:** Lucía. Martes 14, jueves 16 y viernes 17/7/2026 (Melipal; garaje de Susana). Texto: v14.
 
 ## Qué pasa
 1. **La planilla.** El péndulo: dieciséis minutos; en mayo, veinticinco. «costo ∝ 1/uso». Galería: tacha el diez, pone un cuatro: cinco horas. Columna: «Cuánto aguanta una mano». La última carbónica de MARINO («No habrá nada que enterrar»). Dekker, por teléfono: Caroline le ofrece volver a cambio de las boyas de la Custodia; no contestó; su teléfono de la empresa sigue apagado en el horno. «Me lo contó.»

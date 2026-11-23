@@ -4,9 +4,7 @@ La columna de la derecha no tenía título. Lucía la llevaba en lápiz desde ma
 
 Antes de empezar trabó la puerta de calle y apagó la hornalla. Si algo se caía mientras ella no estaba, iba a quedar en el piso hasta que volviera. El péndulo colgaba del marco de la puerta de la cocina: un kilo de plomo en un hilo de pescar, atado a un clavo que ella había puesto en mayo. Lo llevó con la mano hasta la punta del arco y lo largó. En la tercera ida, cuando la pesa llegó al borde y se frenó antes de volver, Lucía apoyó contra el plomo la astilla, en la palma desnuda, y con la otra mano apretó el cronómetro.
 
-La pesa siguió arriba, inclinada hacia la heladera, con el hilo tirante para un costado y la mano de ella abierta detrás, acompañándola apenas.
-
-Al minuto exacto retiró la mano y dejó caer la astilla sobre el pañuelo.
+La pesa siguió arriba, inclinada hacia la heladera, con el hilo tirante para un costado y la mano de ella abierta detrás, acompañándola apenas. Al minuto exacto retiró la mano y dejó caer la astilla sobre el pañuelo.
 
 Volvió por los tobillos, que tenía helados. La estufa había bajado a brasas y la luz de la ventana estaba más blanca. El cronómetro marcaba diecisiete minutos y unos segundos; menos el minuto de la pesa, dieciséis.
 
@@ -86,9 +84,7 @@ Pedro abrió el sobre, seco por dentro. Era una fotocopia abrochada, con el sell
 
 —El croquis —dijo Lucía.
 
-Pedro buscó la última hoja y se la dio. Lo que en el teléfono había sido una mancha tenía ahora letras y cotas. Lo leyó como leía un espectro: primero la línea de base, después lo que sobresalía. Boca de tierra, túnel, cámara, nivel del lago. Tres cruces, de la boca de tierra a la cámara. Abajo, la playa con sus cotas escritas a mano, y desde la ladera, unas flechas que caían sobre la playa. Alguien había pagado el sello de una copia autenticada para tirar abajo un cerro según el procedimiento.
-
-Le devolvió la hoja.
+Pedro buscó la última hoja y se la dio. Lo que en el teléfono había sido una mancha tenía ahora letras y cotas. Lo leyó como leía un espectro: primero la línea de base, después lo que sobresalía. Boca de tierra, túnel, cámara, nivel del lago. Tres cruces, de la boca de tierra a la cámara. Abajo, la playa con sus cotas escritas a mano, y desde la ladera, unas flechas que caían sobre la playa. Alguien había pagado el sello de una copia autenticada para tirar abajo un cerro según el procedimiento. Le devolvió la hoja.
 
 —¿A cuánto está?
 
@@ -254,15 +250,13 @@ Lucía se sentó en un cajón dado vuelta y comió el plato entero. Cuando termi
 
 El viernes, cerca de la medianoche, sonó el teléfono. Era un número fijo de Villa La Angostura.
 
-—Señora —Tomás hablaba bajo, y carraspeó antes de seguir—. Le hablo de lo del vecino. En la costa el celular no agarra.
+—Señora —Tomás hablaba bajo—. Le hablo de lo del vecino. En la costa el celular no agarra.
 
 —¿Le pasó algo, Tomás?
 
 —A mí no, señora. La Chola no quería dormir, y me levanté a ver qué miraba. —La línea crujió—. Es la primera noche sin nubes. Las otras, desde la ventana, la ladera no se veía.
 
-Lucía acercó la planilla y anotó la hora en el margen, debajo de «J 23, 10.00».
-
-—¿Y hoy qué se ve?
+—¿Y hoy qué se ve? —Lucía acercó la planilla y anotó la hora en el margen, debajo de «J 23, 10.00».
 
 —Espere, que el vecino tiene la ventana empañada. —Se oyó un trapo contra un vidrio—. Gendarmería tiene la camioneta en el portón, abajo, con las balizas. Eso se ve siempre desde acá.
 
