@@ -93,6 +93,11 @@ Workflow({scriptPath: '.claude/workflows/anomalia.js', args: {fase: 'gamma'}})
 
 Opcionales: `temas: [...]` en la investigación, `ids: [...]` para limitar una corrida a ciertos capítulos (no cierra la Parte).
 
+**Lecturas del libro entero** (las corre el orquestador, no el script: duran más que un paso de shell). `herramientas/lectura-completa.sh <agente> <informe> "<tarea>"` abre una sesión aparte de 1M de contexto y lee el libro compilado de una vez, en varios turnos. Se corren tres, en paralelo, después de los relevos de la alfa, después de su verificación, después de la postbeta y antes de compilar en la gamma:
+- `editor-estructural` → `informes/lectura-completa-estructura-<momento>.md` (estructura vista de punta a punta, `GRAVES: N`);
+- `lector-thriller` → `informes/lectura-completa-thriller-<momento>.md` (dónde lo dejaría, qué adivinó, si lo recomienda);
+- `lector-literario` → `informes/lectura-completa-fluidez-<momento>.md`: **que el libro se mueva, se lea de corrido y no sea denso sin función** (mapa por capítulo, `FLUIDEZ: N`, `AVANCE: N`). Si FLUIDEZ o AVANCE dan menos de 7, el arquitecto agrega los cortes y compresiones al plan vigente antes de seguir.
+
 Cada corrida verifica con `libro.py fase-lista` que la anterior terminó y, si no, falla sin tocar nada. Al terminar, leé `estado.md` y `informes/bitacora.md` y lanzá la siguiente sin preguntar.
 
 **Si una corrida se corta** (un agente falló dos veces, el tope de agentes, la sesión se cerró):
