@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-25
 
-Foto del estado del libro **después de cap-25** («La cámara de frío», vuelco), sobre el texto cerrado en `capitulos/cap-25.md` (**v12**, idéntica a `borradores/parte-4/cap-25-v12.md`; rehecha después de la deriva de `decisiones.md` 2026-11-13, «cap-25 (Parte Cuatro)»). Cerrado **con pendientes** en v6; los dos CORREGIR de `cap-25-v6-mecanico.md` quedaron resueltos en v9 y `cap-25-v12-mecanico.md` da `CORREGIR: 0` (ver «Pendientes del texto cerrado»). Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-4.md` todavía no está escrito. Cap-25 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-25** («La cámara de frío», vuelco), sobre el texto cerrado en `capitulos/cap-25.md` (**v12**, idéntica a `borradores/parte-4/cap-25-v12.md`, a v13 y a v14: el recierre del 2026-11-22, en la alfa, no cambió la página; rehecha después de la deriva de `decisiones.md` 2026-11-13, «cap-25 (Parte Cuatro)»). Cerrado **con pendientes** en v6; los dos CORREGIR de `cap-25-v6-mecanico.md` quedaron resueltos en v9 y `cap-25-v12-mecanico.md` da `CORREGIR: 0` (ver «Pendientes del texto cerrado»). Solo lo que está en página; lo que todavía no se reveló no entra. El epígrafe de cap-25 ya está en `epigrafes/parte-4.md` y entra en esta foto. Cap-25 **no** es el último capítulo cerrado en orden de lectura (lo es cap-99): esta foto no se copia a `escaleta/estado-hilos.md`, y las fotos de cap-26 en adelante no se reescriben.
 
 ## Hilos
 
@@ -17,11 +17,11 @@ Foto del estado del libro **después de cap-25** («La cámara de frío», vuelc
 | H-09 Raúl y 2003 | Tenue: «Mi papá midió la piedra en noviembre»; «el borracho del noventa y siete»; RV-08 en vis. 2 («Lo sabía en mayo») | 0 (tenue) |
 | H-10 Pedro y la Armada | Se mueve: el sobre de 1997 contado a Lucía; busca la palanca de liberación de la cámara antes de cerrar | 0 |
 | H-11 La Anomalía | Sin mover | 3 |
-| H-12 Hanna y los nombres | Tenue: Dekker «Sé quién es.»; el nombre está en el protocolo y no se lee | 0 (tenue) |
+| H-12 Hanna y los nombres | Tenue: Dekker «Sé quién es.»; el nombre está en el protocolo y no se lee; en el epígrafe, la fecha «9.2.45» en boca del Doktor | 0 (tenue) |
 | H-13 La ley | Sin mover | 2 |
 | H-14 La mujer de la bahía | Sin mover | 6 (**alerta**) |
 | H-15 La guardia | Sin mover (la palanca de la cámara, gesto de oficial, no guardia) | 1 |
-| H-16 Los epígrafes | `epigrafes/parte-4.md` sin escribir; cap-24 y cap-25 sin epígrafe | 2 |
+| H-16 Los epígrafes | Se mueve: el epígrafe de cap-25 (28 de junio, 03.40, 26°14′S): el Doktor vuelve a la 01.30, dice en la escala «9.2.45» y que ese día él solo anotaba los tiempos, y se tira al agua por babor; Dalldorf le había dado paso (P-199, P-200; P-006 en el epígrafe) | 0 |
 
 ## Facciones
 
@@ -48,7 +48,8 @@ Foto del estado del libro **después de cap-25** («La cámara de frío», vuelc
 
 - Todo lo de las fotos de cap-00 a cap-24.
 - Cap-25 agrega: Lucía **sabe** que Pedro llevó el sobre a Kreimer a principios de diciembre de 1997 y lo dice delante de él junto a todo lo que sabía de Kreimer desde mayo; Lucía da por el mismo despacho el de 1997 y el de su tesis; Dekker desertó de Wade con el protocolo de Pfister y sabe quién es la operadora 17.
-- Lo que el lector **no** vio: qué había en el sobre; quién era el jefe de Pedro para Lucía (el lector sí lo sabe desde cap-24); el nombre de la 17; qué dice el cuaderno; 2003.
+- El epígrafe de cap-25 agrega: el Doktor, segundo pasajero, se tira al mar el 28 de junio de 1945 a la madrugada, pasado el ecuador (26°14′S, 45°27′O), después de decir «9.2.45» y que ese día él solo anotaba los tiempos; Dalldorf anota que le había dado paso en la escala. El lector todavía no sabe qué fue el 9 de febrero.
+- Lo que el lector **no** vio: qué había en el sobre; qué pasó el 9.2.45; quién era el jefe de Pedro para Lucía (el lector sí lo sabe desde cap-24); el nombre de la 17; qué dice el cuaderno; 2003.
 
 ## Curva de tensión
 
@@ -66,6 +67,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-24 s
 - **Pedro** (cap-25): «—Necesito un lugar con puerta —dijo.» / «—Yo tampoco pregunté —dijo Pedro.» / «—Por teléfono no.» Coincide: frases cortas, de parte; usted con Lucía.
 - **Owen Dekker** (cap-25, primera vez con voz larga): «—Perdón —dijo—. Es muy temprano. Perdón. Buenos días.» / «—Sabe que no estoy allá» / «No se lo voy a leer en un estacionamiento.» Coincide con `personajes.md` (las disculpas de más, el cuaderno, la lapicera); castellano cuidado, buscando la palabra; un término en inglés («*Embedded*»).
 - **Gastón** (cap-25): «Si es de los nuevos, el horno no te garantiza nada» (la frase larga que se corta sola) / «—Lugar a solas en esta casa hay uno solo, y es una heladera» Coincide (la digresión técnica, Hermanus, el mate).
+- **Dalldorf** (epígrafe de cap-25): ‹Lo repitió como quien da una posición.› / ‹Yo le había dado paso en la escala.› Coincide con la voz del cuaderno (hora, posición, viento; la culpa dicha como dato).
 - **Facundo** (cap-25): «—Que espere con algo caliente.» / «En mi patio no se congela nadie, y menos uno que no conozco.» Coincide.
 
 ## Motivos
@@ -77,7 +79,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-24 s
 | memoria | la cuenta de memoria, en el orden en que la ignoró; el despacho de la tesis | fuerte |
 | silencio | Pedro calla a Olaciregui; Lucía rompe el de mayo; después no le habla a Pedro; no llama a Kreimer | **fuerte**: cambia de dueño (ahora es de Lucía hacia Pedro) |
 | guardia | ninguna | descansa |
-| relojes | las tres y doce (cifra del capítulo); las ocho, las nueve y pico, el mediodía | una cifra, bien |
+| relojes | las tres y doce (cifra del capítulo); las ocho, las nueve y pico, el mediodía; en el epígrafe, 01.30, 03.00, 03.40 y «solo anotaba los tiempos» | una cifra en la página; el epígrafe carga el tiempo anotado (P-200, rima con cap-30) |
 | manos | Dekker con el termo en las dos manos; Pedro con las manos lejos del repasador; las palmas de Lucía sobre el acero; la uña en la argolla | **se gasta**: la foto de cap-24 pedía que descansaran; cap-26 debería darles respiro |
 
 **Lugares, detalles ya usados (rotar).**
@@ -137,6 +139,8 @@ Lucía empuja: apaga los teléfonos y deja a Dekker afuera, decide oír a Pedro 
 | Caroline | cap-25 (nombrada por Dekker); en escena: cap-20 |
 | Olaciregui | cap-25 («mi jefe de entonces», sin nombre); nombrado: cap-24 |
 | Raúl Etchart | cap-25 (nombrado: la medición de noviembre) |
+| el Doktor | epígrafe de cap-25 (se tira al agua el 28/6/1945) |
+| Dalldorf (voz del cuaderno) | epígrafe de cap-25 |
 | Javier, Rosa | cap-24 |
 | Malena, Tomás, la Chola | cap-23 |
 | Hollis | cap-23 |
@@ -185,10 +189,16 @@ De `borradores/parte-4/cap-25-v5-continuidad.md` (6 AJUSTA, ninguna ROMPE), comp
 
 Notas de v5: N-1 («Lo sabía en mayo») y N-2 («con el sello de Zubiría») quedan por decisión (la deducción de Lucía depende de la palabra: «Ese sello lo habíamos leído los que estábamos en el pabellón.»); N-3 («en Hermanus tuvimos»: dato nuevo de Gastón); N-4 (Pedro saluda a Gastón y a Facundo sin presentación; cap-26 no los presenta ni da por hecha una broma de siempre). **N-5, corregida en página** (corrección sin juez): «Protestó delante del técnico, firmó él y me pidió que firmara yo.», alineada con cap-01 (Kreimer ya estaba en el pabellón); el ancla de P-015 («Firmé para que no la firme otro») sigue.
 
+- **A-13 (recierre del 2026-11-22). Mejora 1 de `decisiones.md` (2026-11-21), todavía no en página:** la cuenta de la cámara de frío sigue en una sola réplica con narración adentro; la alfa la parte en tres réplicas con un corte de Pedro. Tienen que quedar enteras la contraseña, el PDF «Solo a él», «Lo hice para protegerte» con el ancla de P-519 («No le pregunté de quién. Ni si a mi papá también.»), «Lo sabía en mayo» y «Acepté no saber el nombre.». Es edición creativa: va por el juez. Las fotos posteriores no cambian si esas frases quedan.
+- **A-14 (recierre). P-519 sembrada aquí** (`decisiones.md` 2026-11-21, Mejora 5): «Ni si a mi papá también» es la siembra de «¿A mi papá también?» en cap-26; ABIERTA en el ledger.
+- **A-15 (recierre). El Doktor y el ecuador:** el epígrafe lo pone pasado el ecuador, frente al sur de Brasil (26°14′S); `personajes.md`, `historia-secreta.md` y `decisiones.md` (2026-11-02) dicen «cerca del ecuador». Sigue abierta A-1 de `epigrafes/parte-4-continuidad.md`; manda la página hasta que el arquitecto decida.
+- **A-16 (recierre). §2.7 de `estilo.md` (L-92):** la única llamada del capítulo (Pedro) entra por el teléfono que suena; cumple, y cap-26 a cap-30 no pueden repetir la entrada.
+- **A-1, sigue:** el auto de Facundo sin entrada en `decisiones.md` (A-1 de `cap-25-v13-continuidad.md`); las fichas que le dan vehículo a Facundo (cap-33, cap-34) cuentan con los dos.
+
 ## Pendientes del texto cerrado
 
-- **Los CORREGIR 2 de `cap-25-v6-mecanico.md` están resueltos en página** (v9): «debajo de los pies» y sin «Por el espejo vio…». La línea de cap-25 en `informes/pendientes.md` sigue sin la marca `RESUELTO` (la pone el script). El resumen ya lleva la última oración nueva.
-- **Para el corrector (no bloquea la memoria):** la unión de párrafos de v9 (ítem 7 de `cap-25-v9-cambios.md`) dejó narración dentro de la réplica de Lucía sin raya de cierre: «por un ruido que yo no oí. Pedro seguía quieto del otro lado del acero. El aliento de los dos subía blanco hacia la lámpara. —Y me dijo que la midiera en otro laboratorio.» Falta la raya antes de «Pedro seguía» (o volver a separar el párrafo). `cap-25-v12-mecanico.md` no lo marcó.
+- **Los CORREGIR 2 de `cap-25-v6-mecanico.md` están resueltos en página** (v9): «debajo de los pies» y sin «Por el espejo vio…». `cap-25-v13-cambios.md` lo confirma sobre v13 (idéntica a v12). La línea de cap-25 en `informes/pendientes.md` sigue sin la marca `RESUELTO` (la pone el script). El resumen ya lleva la última oración nueva.
+- **Para el corrector (no bloquea la memoria):** la unión de párrafos de v9 (ítem 7 de `cap-25-v9-cambios.md`) dejó narración dentro de la réplica de Lucía sin raya de cierre: «por un ruido que yo no oí. Pedro seguía quieto del otro lado del acero. El aliento de los dos subía blanco hacia la lámpara. —Y me dijo que la midiera en otro laboratorio.» Falta la raya antes de «Pedro seguía» (o volver a separar el párrafo). `cap-25-v12-mecanico.md` no lo marcó; sigue igual en v14, y la Mejora 1 (A-13) lo resuelve al partir la réplica.
 - Siguen de los cierres anteriores las AJUSTA y los pendientes de las fotos de cap-23 y cap-24.
 
 ## Para el próximo capítulo
@@ -198,6 +208,7 @@ Notas de v5: N-1 («Lo sabía en mayo») y N-2 («con el sello de Zubiría») qu
 - En el ahumadero quedan Pedro (con las hojas en la cámara), Gastón, Facundo y Dekker en el auto; el teléfono de la empresa en el horno, después de una noche prendido: el rastro de Hollis (P-195).
 - Lucía no le habla a Pedro desde la cámara: el silencio es de ella hasta cap-29.
 - Alertas: CNEA 8 sin actuar; H-14 en 6; H-08 en 5; R-18 en 5.
+- El epígrafe de cap-26 sigue la noche del 28 al 29 de junio (el aparejo, Adler): el Doktor ya no está a bordo.
 - Motivos: manos gastadas (que descansen); el silencio cambia de dueño.
 - Apertura de cap-25: imagen quieta; cierre: decisión. Cap-26 cierra en revelación (ficha).
 - La ruta de Lucía: la Bustillo hacia el este, la costanera y la 40, con el lago a la izquierda. Dekker vino desde Buenos Aires (`facciones.md` §6.2); la página de cap-26 no tiene por qué decirlo.
