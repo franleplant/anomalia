@@ -34,7 +34,7 @@ Tosió contra el puño hasta que se le pasó. Malena le alcanzó el vaso de agua
 
 —Me lo pide ahora, y no grabamos.
 
-La puerta estaba entornada, y por el hueco se veía un pedazo de pasillo con el carro de la ropa. Tomás pensó en el almacén de El Cruce, en la panadera, en el chofer del internacional que le decía don Tomás desde la ventanilla. En todos esos años ninguno le había preguntado nada, y él había vivido de eso.
+La puerta estaba entornada, y por el hueco se veía un pedazo de pasillo con el carro de la ropa. Tomás pensó en el chofer del internacional que le decía don Tomás desde la ventanilla. En todos esos años nadie le había preguntado nada, y él había vivido de eso.
 
 —No le voy a pedir nada —dijo—. Siga.
 
@@ -42,7 +42,7 @@ La puerta estaba entornada, y por el hueco se veía un pedazo de pasillo con el 
 
 —Jueves nueve de julio. Día de la Independencia, que no es mala fecha para empezar. —Se acomodó contra la almohada—. Me llamo Tomás Yáñez. Nací acá, en Villa La Angostura, el nueve de mayo de mil novecientos treinta y seis. Mi padre se llamaba Anselmo Yáñez. Era lanchero del lago, y yo lo ayudaba. Lo que voy a contar lo vi yo, a los dieciséis años, y no me lo contó nadie.
 
-Contó la noche de noviembre del cincuenta y dos en orden, sin adornos: la salida de la isla con las luces apagadas, el cajón atravesado en la proa, los dos alemanes, la boca de la cueva debajo de la ladera, los tiros. Malena no lo interrumpió. Tenía en las rodillas una carpeta con fotocopias y no la abrió.
+Contó la noche de noviembre del cincuenta y dos en orden, sin adornos, hasta la boca de la cueva debajo de la ladera. Malena no lo interrumpió. Tenía en las rodillas una carpeta con fotocopias y no la abrió.
 
 —Al viejo lo mataron adentro —dijo Tomás—. El del sobretodo. El del castellano de diccionario.
 
@@ -96,7 +96,7 @@ A la derecha estaban las fechas, con día, mes y año. Eran todas de mayo. Tomá
 
 —Búsquele el día a una. La que quiera.
 
-Malena se inclinó sobre la tableta, eligió una con el dedo y la buscó en el calendario de su teléfono sin desenchufarlo.
+Malena se inclinó sobre la tableta, eligió una con el dedo y la buscó en el calendario del teléfono, con el cable puesto.
 
 —Domingo.
 
@@ -126,7 +126,7 @@ Lo dijo despacio. Malena tocó la pantalla del teléfono para ver si seguía gra
 
 La sopa llegó a las doce y se la llevaron fría. Tomás no durmió la siesta.
 
-En el bote, la señora le había dicho que lo había visto, que él tenía dieciséis. Él había seguido remando y no le había contestado. Ahora, sin remos en las manos, la frase le volvía entera, y detrás de la frase una cuenta de lanchero: si ella lo había visto, el muchacho seguía allá abajo. Seguía con el farol en la mano y el pie para atrás, y daba ese paso siempre igual, sin aprender. Tomás había tenido setenta y tres años para hacerse viejo, para arreglar lanchas ajenas y para callarse en el almacén. El muchacho no había tenido ni un día. Iba a seguir así cuando a él lo enterraran en el cementerio del pueblo, y el alemán joven iba a seguir pidiendo lo mismo, en su idioma, delante de cualquiera que quisiera mirar. En el año de la ceniza, el pueblo se había despertado gris y cada cosa había quedado con su forma: la bicicleta contra el alambrado, el balde boca abajo, sin decir de quién era la culpa de nada. Lo de la cueva hacía eso. Un juez perdona o condena, y después se cansa, o se muere. Lo de la cueva no se cansaba.
+En el bote, la señora le había dicho que lo había visto, que él tenía dieciséis. Él había seguido remando y no le había contestado. Ahora, sin remos en las manos, la frase le volvía entera, y detrás de la frase una cuenta de lanchero: si ella lo había visto, el muchacho seguía allá abajo. Seguía con el farol en la mano y el pie para atrás, y daba ese paso siempre igual. Tomás había tenido setenta y tres años para hacerse viejo y callarse en el almacén. El muchacho no había tenido ni un día. Iba a seguir así cuando a él lo enterraran en el cementerio del pueblo, y el alemán joven iba a seguir pidiendo lo mismo, en su idioma, delante de cualquiera que quisiera mirar. En el año de la ceniza, el pueblo se había despertado gris y cada cosa había quedado con su forma: la bicicleta contra el alambrado, el balde boca abajo. La ceniza no decía de quién era la culpa de nada. Lo de la cueva hacía eso. Un juez perdona o condena, y después se cansa, o se muere. Lo de la cueva no se cansaba.
 
 Por el pasillo vinieron unos zapatos de suela a la hora en que abrían las visitas, ni antes ni después. Tomás los conocía del ruido que hacían en el ripio de la huella.
 
@@ -176,7 +176,7 @@ Tomó un sorbo y dejó el vaso sobre la rodilla, derecho.
 
 —Porque pregunto, don Tomás. Es lo único que hago.
 
-Tomás miró el paquete con la cinta dorada. Le tocaba preguntar qué tenía la casa de malo, o dar las gracias y decir que lo iba a pensar. Tomás no hizo ninguna de las dos cosas.
+Le tocaba preguntar qué tenía la casa de malo, o dar las gracias y decir que lo iba a pensar. Tomás no hizo ninguna de las dos cosas.
 
 —La de allá la levantó mi padre —dijo—. Con alerce. Sin un plano.
 
@@ -192,11 +192,11 @@ Dejó el vaso en la mesa de luz.
 
 —No.
 
-El visitante se dio vuelta en la silla hasta tenerlo de frente. Bajó la voz.
+El visitante bajó la voz.
 
 —Usted siempre supo cuándo irse, don Tomás. En el 52 también.
 
-Eso no se lo había contado a nadie, ni a su padre. La señora lo había visto en la cueva, setenta y tres años tarde, y en el bote no le había dicho más que eso. El visitante tenía el vaso en las dos manos y ahora lo miraba a él, no a la calle, y le sonreía sin mostrar los dientes.
+Eso no se lo había contado a nadie, ni a su padre. La señora lo había visto en la cueva, setenta y tres años tarde, y en el bote no le había dicho más que eso. El visitante tenía el vaso en las dos manos y ahora, en vez de la calle, lo miraba a él.
 
 —La próxima vez no me voy —dijo Tomás.
 
@@ -284,6 +284,6 @@ Tomás sacó de abajo de la almohada el reloj de su padre. Lo abrió, miró las 
 
 Lo cerró y lo guardó debajo de la almohada. El marino tenía la boca abierta para lo que seguía, y no lo dijo. Se acomodó el bolso, le dijo que lo iba a llamar por Malena y salió detrás de la señora. Malena lo vio irse por el pasillo y volvió a escribir.
 
-En la radio de la enfermería terminó una canción y entraron unos violines. Un locutor del pueblo dijo que un día como hoy, hace ochenta y un años, un submarino alemán se había rendido en Mar del Plata, y después anunció la temperatura y otra canción. Tomás no le prestó atención.
+En la radio de la enfermería terminó una canción y entraron unos violines. Un locutor del pueblo dijo que un día como hoy, hace ochenta y un años, un submarino alemán se había rendido en Mar del Plata, y después anunció la temperatura y otra canción.
 
 Miró el vaso de plástico del visitante, en la mesa de luz, con el té frío hasta la mitad y el saquito adentro.
