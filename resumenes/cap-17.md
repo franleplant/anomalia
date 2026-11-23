@@ -1,6 +1,6 @@
 # cap-17 — La primera noche
 
-**POV:** Lucía. Jueves 18/6/2026 a madrugada del viernes 19, Capilla del Monte. Texto: v10.
+**POV:** Lucía. Jueves 18/6/2026 a madrugada del viernes 19, Capilla del Monte. Texto: v16.
 
 ## Qué pasa
 1. **La casa del Umbral.** Lucía mide la cajita con un termómetro de sonda; Funes la cuenta con el dedo. Antes, un correo de Personal: «con indagatoria fijada»; lo archiva. Ismael muestra la piedra con dos dedos: el abuelo albañil de Huemul, «porque estaba tibia». Tres grados sobre el aire. Nadia: «Volvió bradicárdico. Eso no lo dice el video.» Hollis pregunta por la piedra; Lucía: «—Ese hombre es peligroso.»; Funes lo saca y a Ismael le dice que era un turista.

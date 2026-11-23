@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-17
 
-Foto del estado del libro **después de cap-17** («La primera noche»), sobre el texto cerrado en `capitulos/cap-17.md` (**v10**, idéntica a `borradores/parte-3/cap-17-v10.md`: la v6 con las correcciones sin juez C-1 y C-2 de la deriva de v5 en `decisiones.md`, más las de `cap-17-v8-mecanico.md` y `cap-17-v10-mecanico.md`; `cap-17-v7-continuidad.md`: BLOQUEANTES 0, AJUSTA 1). Recerrada tras la deriva: cambian las citas de Nadia y de la astilla, la fila de Wade y la sección AJUSTA. Segundo capítulo de la Parte Tres. Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-3.md` todavía no existe: el epígrafe de 1997 que fija la ficha («Llevé un sobre cerrado al Centro Atómico Bariloche…») no se cuenta como leído. Cap-17 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-17** («La primera noche»), sobre el texto cerrado en `capitulos/cap-17.md` (**v16**, la v10 con las correcciones sin juez de v11 a v16: `cap-17-v11-cambios.md`, `cap-17-v13-cambios.md`, `cap-17-v15-cambios.md`, sobre `cap-17-v6-mecanico.md`, `cap-17-v12-mecanico.md` y `cap-17-v14-mecanico.md`; `cap-17-v11-continuidad.md` y `cap-17-v13-continuidad.md`). Recerrada tras la deriva de v5 y revisada sobre v16 (2026-11-22): solo cambian el encabezado, la nota de revisión al final de AJUSTA y dos matices de Ismael ante la cifra; hilos, facciones, curva y para el próximo capítulo siguen. Segundo capítulo de la Parte Tres. Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-3.md` todavía no existe: el epígrafe de 1997 que fija la ficha («Llevé un sobre cerrado al Centro Atómico Bariloche…») no se cuenta como leído. Cap-17 ya no es el último capítulo cerrado en orden de lectura (están cerrados cap-18 a cap-38 y cap-99): esta foto no se copia a `escaleta/estado-hilos.md`.
 
 ## Hilos
 
@@ -38,7 +38,7 @@ Foto del estado del libro **después de cap-17** («La primera noche»), sobre e
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Lucía Etchart | Entra al mundo que desprecia con planilla y reloj; sus números más limpios salen de ahí; convierte el dolor de veinticuatro en datos y da una cifra en público que Ismael usa; no se da a sí misma la segunda medición ni la cuenta (el rigor como manera de no mirar); calla la astilla y para qué quiere el foco (su padre, 1997) | En su lugar (ficha; la omisión que critica en la Custodia) |
+| Lucía Etchart | Entra al mundo que desprecia con planilla y reloj; sus números más limpios salen de ahí; convierte el dolor de veinticuatro en datos y da en público la cifra que Ismael le pide («Dígales lo que midió.»); no se da a sí misma la segunda medición ni la cuenta (el rigor como manera de no mirar); calla la astilla y para qué quiere el foco (su padre, 1997) | En su lugar (ficha; la omisión que critica en la Custodia) |
 | Ismael Cejas | Quiere la firma de la ciencia («Usted nos dio la razón», «Pregúntenle a ella»); se apropia de la madre de Julián («Te la mandaron»); a Lucía le dice «Lo vemos con los Hermanos» | En su lugar |
 | Julián Acosta | Entusiasta, serio, «Nadi»; vuelve último y nombra a su madre; «Ahora está en un papel.»; no dice que tocó la piedra solo | En su lugar (cap-19 lo desarma Nadia) |
 | Nadia Acosta | Cuida a todos, también a Lucía; dice lo que el video no dice (bradicárdico); llora y no declara; «Yo también estaba» | En su lugar |
@@ -100,7 +100,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-16 s
 | relación | punto | capítulos sin beat |
 |---|---|---|
 | R-14 Lucía y Nadia (y Julián) | Empieza en persona: Nadia le cuenta lo que el video no dice, le toma el pulso sin pensarlo («Está bien, doctora.»), le deja su manta; Julián le explica el vocabulario y le pregunta si la vio | 0 |
-| R-15 Lucía e Ismael | Empieza: él la quiere de testigo y usa su cifra; ella le corrige la física, le da «veintidós» y le pide el foco callando para qué | 0 |
+| R-15 Lucía e Ismael | Empieza: él la quiere de testigo y le pide la cifra delante de todos; ella le corrige la física, le da «veintidós» y le pide el foco callando para qué | 0 |
 | R-07 Lucía y Raúl | El cronómetro; la noche de 1997 desde la puerta de la cocina; lo que quiere pedir | 0 |
 | R-13 Lucía y Dekker | Sin Dekker: Hollis en el pueblo (anuncia a Wade) | 0 (tenue) |
 | R-01 Lucía y Pedro | Sin beat (Pedro, solo la cola del auto en la memoria de la barranca) | 1 |
@@ -126,7 +126,7 @@ Lucía empuja casi todo: mide sin permiso, impone sus condiciones de testigo, av
 
 ## Tema: hablar o callar
 
-- Lucía: habla a medias con Funes («Ese hombre es peligroso.», sin por qué; costo: alimenta su guardia y su arma); habla en público con una cifra («veintidós»; costo: Ismael la usa como aval); calla la astilla, la medición del hostal y para qué quiere el foco (su padre; costo: la misma omisión que le critica a la Custodia, y Funes en la mira); se calla la cuenta que ya podía hacer.
+- Lucía: habla a medias con Funes («Ese hombre es peligroso.», sin por qué; costo: alimenta su guardia y su arma); habla en público con una cifra («veintidós»; costo: Ismael se la pidió delante de todos y le sirve de aval); calla la astilla, la medición del hostal y para qué quiere el foco (su padre; costo: la misma omisión que le critica a la Custodia, y Funes en la mira); se calla la cuenta que ya podía hacer.
 - Funes: no pregunta por qué; le miente a Ismael («Un turista»); calla el arma hasta que se ve.
 - Nadia: dice lo que el video no dice (bradicárdico); calla qué vio («—Después.»), y después lo dice a medias («Yo también estaba»).
 - Julián: dice «Es mi mamá»; calla que tocó la piedra solo en mayo.
@@ -194,6 +194,7 @@ Las doce AJUSTA de la revisión de v5 quedaron decididas en `decisiones.md` (der
 - **A-14. Lo que Lucía no hizo**: la segunda medición del hostal y la cuenta con los números de Gastón; el viernes 19 (Lucía cronometra la segunda ronda, `facciones.md`) no está en página.
 - **A-15. Nadia vio a la madre** («Yo también estaba») y lloró; no dijo qué sintió. Lucía tiene su manta.
 - **A-16. El termómetro de contacto existe desde el 18/6** (`cap-17-v7-continuidad.md`, A-1): la fila *Pedro y el termómetro* de `biblia/sistema.md` pone en cap-05 (mayo) «el termómetro de contacto»; en mayo Lucía tiene la pistola. Si la alfa escribe ese uso, va sin «de contacto» (arquitecto).
+- **Revisión sobre v16 (2026-11-22).** Las correcciones de v11 a v16 son de forma y no cambian hechos: sale *—Mejor.* de Funes, el temblor de la mandíbula del muchacho de barba rala, el parpadeo de Ismael a las tres horas, *Ismael cerró los ojos y asintió, como si la cifra la hubiera puesto él* y *Lucía no sacó el cronómetro*; la escena 2 cierra ahora en «La segunda medición le iba a costar otro tanto, y a las nueve la pasaban a buscar.»; el ancla de P-054 («Funes vio adónde apuntaba la luz y subió el cierre.») volvió en v13. Nada de lo que las fotos de cap-18 en adelante dan por hecho cambia. Dos citas del ledger y de la cronología se actualizaron a la página: «Marcaba tres grados sobre el aire de la sala.» (P-044, cronología) y «una pick-up gris plomo esperaba de culata, derecha, sin una maniobra de más» (P-002). Sin el gesto de Ismael ante la cifra, que la use como aval queda en «Pregúntenle a ella» y «Dígales lo que midió.»: cap-19 y cap-23 no pueden citar que asintió.
 - **Correcciones de la deriva (cerradas).** C-1: Nadia dice ahora «Volvió bradicárdico. Eso no lo dice el video.» (las manos heladas las dice el video de cap-15). C-2: «Lucía le apoyó la astilla contra la pesa con la palma desnuda.» (R18, como en cap-09; cap-19 la reusa «como en el hostal»). Ninguna ancla del ledger citaba esas líneas. NOTA-6 sigue: «Les pedimos ángeles y nos mandaron una madre.» antes de que Julián hable es interpretación de Ismael.
 
 ## Para el próximo capítulo
