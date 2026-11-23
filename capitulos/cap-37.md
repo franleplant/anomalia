@@ -18,7 +18,7 @@ El primero desistía del pedido de sesión. El segundo decía que las declaracio
 
 —Etchart. —Dejó el termo en el mostrador, entre los dos—. Osvaldo, que en paz descanse, te habría dicho lo mismo que yo. Prudencia. Esto se va a olvidar en un año, y vos vas a seguir siendo la mejor usuaria del espectrómetro que tiene el país.
 
-Detrás de él, el pasillo de linóleo seguía hasta la escalera que bajaba a la sala del espectrómetro. Una mujer de Personal pasó con otro termo y la saludó con la cabeza.
+Detrás de él, el pasillo de linóleo seguía hasta la escalera que bajaba a la sala del espectrómetro. Una mujer de Personal pasó con otro termo y la saludó.
 
 —¿Quién firma por la Comisión?
 
@@ -56,7 +56,7 @@ Nadia giró la hoja y le apoyó la uña al lado de la única línea entre comill
 
 Malena, en la otra punta de la mesa, ya estaba escribiendo. A las seis lo publicó, con el no ha lugar en el título y la planilla citada en el segundo párrafo.
 
-En la tele de la cocina pasaban, grabada, una audiencia del Senado de Estados Unidos. Caroline juraba con la mano levantada, en un saco oscuro, delante de un micrófono con su nombre en una placa. Atrás, un hombre de anteojos le hablaba al oído. Antes de leer se sacó el guante derecho y lo dejó sobre la carpeta. Leyó del papel: la empresa, los contratos, la cooperación plena con las autoridades. Lucía esperó las dos palabras que le había oído en Capilla, el abuelo dicho en inglés. La declaración terminó sin ellas. Facundo se secó las manos en el delantal, fue hasta la tele y la apagó sin preguntarle a nadie.
+En la tele de la cocina pasaban, grabada, una audiencia del Senado de Estados Unidos. Caroline juraba con la mano levantada, en un saco oscuro, delante de un micrófono con su nombre en una placa. Atrás, un hombre de anteojos le hablaba al oído. Antes de leer se sacó el guante derecho y lo dejó sobre la carpeta. Leyó del papel: la empresa, los contratos, la cooperación plena con las autoridades. Lucía esperó las dos palabras que le había oído en Capilla, el abuelo dicho en inglés. La declaración terminó sin ellas. Facundo se secó las manos en el delantal, fue hasta la tele y la apagó.
 
 El martes Gastón llegó con la nota técnica impresa, tres hojas abrochadas, la campera roja todavía puesta.
 
@@ -102,7 +102,7 @@ Nadia leyó las dos cuentas, la de arriba y la del dorso. Sacó de la mochila un
 
 Malena abrió un cuaderno y lo dio vuelta sobre la mesa. Desde principios de septiembre filmaba la guardia del pabellón desde la Bustillo, para la nota, y tenía los turnos anotados por día y por hora: tres prefectos por turno, que cambiaban a las ocho por el portón de servicio del alambre. Los sábados a la noche, una sola letra repetida, con un dibujo de anteojos al lado.
 
-El teléfono de Malena estaba en el medio de la mesa larga, en altavoz. Pedro había oído todo desde Mar del Plata sin decir nada.
+El teléfono de Malena estaba en el medio de la mesa larga, en altavoz. Pedro había oído todo desde Mar del Plata.
 
 —Ese sábado está él —dijo Lucía.
 
@@ -122,15 +122,11 @@ El teléfono de Malena estaba en el medio de la mesa larga, en altavoz. Pedro ha
 
 —Por lo que hizo él. Tu video no lo agrega.
 
-Malena cerró el cuaderno de los turnos.
-
-—De espaldas, entonces —dijo—. Al teléfono.
+—De espaldas, entonces —dijo Malena, y cerró el cuaderno de los turnos—. Al teléfono.
 
 —Usted no entra en la cadena, capitán —dijo Nadia al teléfono—. En julio tuvo una hipotermia grave. Una noche entera sentado en un piso de cemento, sin temblar, no.
 
-En el altavoz sonó una sirena del puerto, y después la voz de Pedro.
-
-—Voy igual. Voy a estar en la puerta.
+—Voy igual —dijo Pedro en el altavoz, después de una sirena del puerto—. Voy a estar en la puerta.
 
 * * *
 
@@ -142,11 +138,9 @@ La lápida decía «Raúl Etchart» y los dos años. Susana sacó las flores vie
 
 —Mamá.
 
-—Ya sé lo de esta noche. Me lo dijiste el jueves. —Susana acomodó el frasco contra la piedra—. Vas a pedir lo de él. Lo de las noches.
+—Ya sé lo de esta noche. Me lo dijiste el jueves. —Susana acomodó el frasco contra la piedra y se enderezó—. Vas a pedir lo de él. Lo de las noches.
 
 —Primero lo mío.
-
-Susana se enderezó.
 
 —Lo primero que voy a pedir es la comisión —dijo Lucía—. Lo que dije yo. Para que nadie diga que elegí qué mostrar. Delante de ciento ochenta personas, mamá. Delante de vos, que me planchaste la…
 
@@ -160,9 +154,7 @@ Lucía se dobló. Bajó en cuclillas contra la lápida, con la espalda en la pie
 
 En algún momento Lucía metió la mano en el bolsillo y sacó el cronómetro. Lo abrió con el pulgar, sin mirarlo, por costumbre, para la hora.
 
-Susana se agachó con un crujido de rodillas, le cerró la tapa del cronómetro con la palma y le dejó la mano encima, apretada, hasta que la tapa hizo clic.
-
-Miró la lápida.
+Susana se agachó con un crujido de rodillas, le cerró la tapa del cronómetro con la palma y le dejó la mano encima, apretada, hasta que la tapa hizo clic. Miró la lápida.
 
 —Raúl —dijo.
 
@@ -194,9 +186,7 @@ Un muchacho de Cosquín se había acercado al alambre y tenía los dedos enganch
 
 —Nadie toca el alambre —le dijo—. Nadie entra antes de que él decida.
 
-El muchacho sacó los dedos y se limpió la mano en el pantalón.
-
-El pabellón viejo estaba pegado al cerco. Su puerta quedaba a unos pasos del portón de servicio del alambre, el que usaba Prefectura para el cambio de guardia, con una cadena y un candado. En la puerta del pabellón, de lado a lado, seguía la faja del juzgado. Los tres prefectos estaban del lado de adentro del alambre, entre el portón y la puerta. El de anteojos tenía una libreta de tapa dura asomada en el bolsillo del pecho.
+El muchacho sacó los dedos y se limpió la mano en el pantalón. El pabellón viejo estaba pegado al cerco. Su puerta quedaba a unos pasos del portón de servicio del alambre, el que usaba Prefectura para el cambio de guardia, con una cadena y un candado. En la puerta del pabellón, de lado a lado, seguía la faja del juzgado. Los tres prefectos estaban del lado de adentro del alambre, entre el portón y la puerta. El de anteojos tenía una libreta de tapa dura asomada en el bolsillo del pecho.
 
 Lucía cruzó la vereda hasta quedar delante del portón, sin credencial, con la mochila del cuaderno colgada de un hombro. Atrás de ella, alguien le pidió a otro que apagara el cigarrillo.
 
@@ -204,7 +194,7 @@ El oficial la miró por encima de los anteojos. Miró a la gente de las mantas, 
 
 Sacó un llavero del cinturón. Abrió el candado, desenrolló la cadena y la dejó colgando del alambre. Empujó el portón hacia adentro. Caminó los pasos hasta la puerta del pabellón, metió la llave y abrió. La faja se partió por el medio, sobre el sello, con un ruido de papel seco.
 
-Uno de los otros dos se corrió contra el alambre y miró el piso. El tercero no se movió. Se plantó al lado de la puerta, se llevó la radio a la boca y habló sin sacarle los ojos de encima al oficial: «Puesto pabellón a Bariloche. El oficial de guardia abrió el portón y la puerta. Hay civiles ingresando. Solicito instrucciones».
+Uno de los otros dos se corrió contra el alambre. El tercero no se movió. Se plantó al lado de la puerta, se llevó la radio a la boca y habló sin sacarle los ojos de encima al oficial: «Puesto pabellón a Bariloche. El oficial de guardia abrió el portón y la puerta. Hay civiles ingresando. Solicito instrucciones».
 
 El oficial le sostuvo la mirada de cerca, con los brazos al costado del cuerpo.
 
@@ -262,11 +252,9 @@ Las colchonetas formaron cuatro filas que salían de un punto junto al casco. La
 
 Susana entró del brazo de un voluntario, se sentó en la colchoneta de la izquierda del casco y estiró la mano.
 
-Lucía le dio el cronómetro de su padre a Gastón.
+—Un cronómetro que no sea el mío —dijo Lucía, y le dio el cronómetro de su padre a Gastón.
 
-—Un cronómetro que no sea el mío —dijo.
-
-Gastón lo abrió y lo puso sobre la planilla, con la tapa para arriba. Lucía se sacó la campera y se la dio a Nadia. Se sentó entre el casco y Susana. Le tomó la mano a su madre, que estaba fría y apretaba. Con los ojos bajos, apoyó la palma desnuda en el casco.
+Gastón lo abrió y lo puso sobre la planilla, con la tapa para arriba. Lucía se sacó la campera y se la dio a Nadia. Se sentó entre el casco y Susana. Le tomó la mano a su madre, que estaba fría y apretaba. Apoyó la palma desnuda en el casco.
 
 Estaba tibio.
 
@@ -274,11 +262,11 @@ Estaba tibio.
 
 En la puerta, Pedro la estaba mirando a ella.
 
-Soltó. La sala de la comisión tenía una mesa larga y una ventana al lago. Le picaba el cuello de la blusa, recién planchada. Un hombre de bigote escribía lo que ella decía. Decía, con una voz de veintidós años que no reconoció enseguida, que los cuadernos de su padre mostraban confusión y que lo había visto tomar de noche. Lo decía bien. Lo decía sin que le temblara nada.
+Soltó. La sala de la comisión tenía una mesa larga y una ventana al lago. Le picaba el cuello de la blusa, recién planchada. Un hombre de bigote escribía lo que ella decía. Decía, con una voz de veintidós años que no reconoció enseguida, que los cuadernos de su padre mostraban confusión y que lo había visto tomar de noche. Lo decía bien.
 
 Una mano escribía una hora en el margen de un cuaderno: «02.40». Tenía una quemadura vieja en el nudillo del índice. Al lado del cuaderno había un vaso de agua, lleno hasta la mitad. La mano no temblaba. Escribía la hora en cada renglón, antes de cada cosa, y la luz de la cocina de Melipal era la de la madrugada.
 
-Frío en la cabeza rapada. Un cartón colgado del cuello que le raspaba el pecho al respirar. Le salía de la garganta una voz baja de muchacha, en un idioma y en otro. Antes del primer nombre dijo uno que era el suyo: Hanna Lewin, Breslau. Los dedos se iban cerrando de a uno.
+Tenía frío en la cabeza rapada y un cartón colgado del cuello que le raspaba el pecho al respirar. Le salía de la garganta una voz baja de muchacha, en un idioma y en otro. Antes del primer nombre dijo uno que era el suyo: Hanna Lewin, Breslau. Los dedos se iban cerrando de a uno.
 
 —*Tsvey. Dray.* Herschel Kupferberg, Bendin. Dwojra Halpern, Bendin. Weisz Margit, *huszonhat*, Debrecen. Klein Sándor, Ungvár. Mirla Grünspan, *dwadzieścia trzy*, Zawiercie. Szmul Kornblit, *piętnaście*, Olkusz. Jakob Mandel, Breslau. Rachela.
 
