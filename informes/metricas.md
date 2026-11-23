@@ -33,7 +33,7 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 | cap-26 | 4252 | 0.63 | 12.5 | 0.63 | 27.2 | 0.86 | 0.26 | 0.24 | 0.24 | 0.24 | 0.24 | 3 | 588 | narración | diálogo+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
 | cap-27 | 3247 | 0.72 | 14.3 | 0.62 | 22.8 | 1.15 | 0.33 | 0.31 | 0.0 | 0.0 | 0.0 | 3 | 928 | diálogo | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-28 | 3321 | 0.6 | 14.6 | 0.64 | 20.1 | 1.04 | 0.34 | 0.0 | 0.3 | 0.3 | 0.0 | 3 | 915 | narración | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
-| cap-29 | 3089 | 0.62 | 12.4 | 0.6 | 23.4 | 1.01 | 0.4 | 0.65 | 0.0 | 0.0 | 0.0 | 4 | 158 | narración | diálogo+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
+| cap-29 | 3084 | 0.62 | 12.4 | 0.6 | 23.9 | 1.0 | 0.41 | 0.65 | 0.0 | 0.0 | 0.0 | 4 | 153 | narración | diálogo+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
 | cap-30 | 4051 | 0.74 | 13.2 | 0.52 | 23.7 | 1.08 | 0.37 | 0.0 | 0.49 | 0.25 | 0.0 | 3 | 1169 | narración | diálogo | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, lexico_1k↑, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-31 | 2886 | 0.64 | 13.8 | 0.55 | 20.6 | 1.02 | 0.43 | 0.35 | 0.0 | 0.35 | 0.0 | 4 | 515 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
 | cap-32 | 3813 | 0.64 | 13.1 | 0.58 | 31.5 | 0.93 | 0.18 | 0.0 | 0.0 | 0.0 | 0.0 | 3 | 798 | narración | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
@@ -44,7 +44,7 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 | cap-37 | 4025 | 0.73 | 13.7 | 0.58 | 27.9 | 0.87 | 0.26 | 0.5 | 0.25 | 0.0 | 0.0 | 4 | 415 | diálogo | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-38 | 3076 | 0.68 | 12.5 | 0.6 | 22.4 | 0.95 | 0.18 | 0.33 | 0.33 | 0.0 | 0.0 | 4 | 641 | narración | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
 | cap-99 | 2522 | 0.68 | 12.4 | 0.66 | 27.4 | 0.83 | 0.2 | 0.79 | 0.0 | 0.4 | 0.0 | 2 | 837 | documento | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:lexico_1k↓, ref:mente_1k↓, extensión<70% |
-| **media** | | | 12.97 | 0.61 | 23.77 | 0.99 | 0.28 | 0.26 | 0.11 | 0.18 | 0.05 | | | | | |
+| **media** | | | 12.97 | 0.61 | 23.78 | 0.99 | 0.28 | 0.26 | 0.11 | 0.18 | 0.05 | | | | | |
 | **σ** | | | 1.39 | 0.04 | 5.76 | 0.15 | 0.11 | 0.31 | 0.18 | 0.26 | 0.13 | | | | | |
 | **referencia humana** | | | 24.8 | 0.58 | 122.5 | 0.53 | 0.0 | 1.17 | 1.17 | 0.0 | 3.5 | | | | | |
 

@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-31
 
-Foto del estado del libro **después de cap-31** («Las mantas», Lucía, martes 21 de julio de 2026, de las siete de la mañana a pasada la medianoche; abre la Parte Cinco), sobre el texto cerrado en `capitulos/cap-31.md` (**v12**, recerrado tras la deriva de v5: `decisiones.md` 2026-11-21, cap-31; la v12 es la v6 con las notas N-1 a N-4 corregidas y cinco ajustes de forma, sin cambio de trama ni de anclas). Última revisión de continuidad: `cap-31-v5-continuidad.md` (BLOQUEANTES 0, AJUSTA 9). Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-5.md` todavía no está escrito (el de cap-31 es fijo: Hanna Lewin, Nr. 17). Cap-31 es el último capítulo cerrado en orden de lectura: esta foto se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-31** («Las mantas», Lucía, martes 21 de julio de 2026, de las siete de la mañana a pasada la medianoche; abre la Parte Cinco), sobre el texto cerrado en `capitulos/cap-31.md` (**v19**, recerrado el 2026-11-22 en la alfa; antes, v12, recerrada tras la deriva de v5: `decisiones.md` 2026-11-21, cap-31. De la v12 a la v19 hubo solo revisiones de forma y de frase, sin cambio de trama, de quién sabe qué ni de anclas; la v18 y la v19 son correcciones sin juez). Última revisión de continuidad: `cap-31-v18-continuidad.md` (BLOQUEANTES 0, AJUSTA 2); antes, `cap-31-v5-continuidad.md` (BLOQUEANTES 0, AJUSTA 9). Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-5.md` todavía no está escrito (el de cap-31 es fijo: Hanna Lewin, Nr. 17). Cap-31 ya no es el último capítulo cerrado en orden de lectura (lo es cap-99): esta foto no se copia a `escaleta/estado-hilos.md`, y las fotos de cap-32 en adelante no se reescriben (lo que cambia va en la sección AJUSTA).
 
 ## Hilos
 
@@ -16,7 +16,7 @@ Foto del estado del libro **después de cap-31** («Las mantas», Lucía, martes
 | H-08 La cortina de Hitler | Sin mover | 1 |
 | H-09 Raúl y 2003 | Tenue: el cronómetro de Raúl en la mano de Lucía, sin echarlo a andar | 1 |
 | H-10 Pedro y la Armada | **Se mueve**: «Lo de la cámara de frío. El sobre me lo dio Olaciregui.»: el sobre de 1997, para Lucía; su último secreto con ella, salvo 1984 | 0 |
-| H-11 La Anomalía | **Se mueve**: la estación de Gastón en el patio del vecino; el pronóstico «quieto como un domingo»; la línea con un temblor «que no era de domingo» | 0 |
+| H-11 La Anomalía | **Se mueve**: la estación de Gastón en el patio del vecino; el pronóstico «quieto como un domingo»; la línea con «un temblor fino, de pocos nanoteslas», sin explicación (la v19 ya no dice que «no era de domingo»: A-2 de `cap-31-v18-continuidad.md`) | 0 |
 | H-12 Hanna y los nombres | Sin mover (el epígrafe de cap-31 es de Hanna, sin escribir) | 5 |
 | H-13 La ley | **Se mueve**: el jefe del retén pone la condición de la senda; «Gendarmería baja al alba» (la llamada de Pedro); la jueza de las diez del jueves, como plazo del plan | 0 |
 | H-14 La mujer de la bahía | Sin mover | 5 |
@@ -39,15 +39,15 @@ Foto del estado del libro **después de cap-31** («Las mantas», Lucía, martes
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Lucía Etchart | **Deja de esconderse y convoca**: decide que los peregrinos vengan a mirar, no a tocar, y que cada uno sepa a qué viene («Yo.»); dice la verdad a Ismael y al colectivo; acepta que Tomás los lleve; escribe y no publica lo de Richter, venciendo el orgullo de su institución; dice la apuesta delante de todos; no le contesta a Pedro | En su lugar (cap-32: la playa; cap-33, *¡Al bote!*) |
+| Lucía Etchart | **Deja de esconderse y convoca**: decide que los peregrinos vengan a mirar, no a tocar («Quiero que miren.»); dice la verdad a Ismael y al colectivo, «con las mismas palabras»; acepta que Tomás los lleve; escribe y no publica lo de Richter, venciendo el orgullo de su institución; dice la apuesta delante de todos; no le contesta a Pedro | En su lugar (cap-32: la playa; cap-33, ‹¡A la lancha!›) |
 | Pedro Freire | Llama al juzgado con el día; promete en dos intentos; confiesa lo del sobre sin anuncio; «Alguien tiene que quedarse de guardia» | En su lugar (cap-32: rompe la promesa) |
 | Tomás Yáñez | Más flaco; decide llevarlos («El lago lo conozco yo») | En su lugar (cap-33, cap-34) |
 | Malena Freire | Llega en el vuelo de la tarde; graba la promesa sabiendo que la escuchan | En su lugar (cap-32, cap-36) |
 | Nadia Acosta | Vuelve con las mantas y el suero; se queda con la condición de que nadie toque | En su lugar (cap-33: los ausentes) |
-| Ismael Cejas | Acepta «Testigos» y no le gusta; treinta años esperando el Descenso | En su lugar (cap-32, cap-33) |
+| Ismael Cejas | Pone él la palabra, «Testigos», después de oír que la nave no se lleva a nadie; treinta años esperando el Descenso | En su lugar (cap-32, cap-33) |
 | Sergio Funes | Se separa con su columna | En su lugar (cap-32: la huella) |
 | Owen Dekker | Traduce a Richter; ante «Es palabra de Pfister» no contesta y escribe una línea en el cuaderno | En su lugar (PF-05 cae para él) |
-| Gastón Quiroga | Mide «con público»; se queda en el Brazo sin auto (el miércoles lo baja el vecino en la camioneta hasta la senda, fuera de página: A-3) | En su lugar (cap-33: *Kp 0*) |
+| Gastón Quiroga | Mide «con público»; se queda en el Brazo sin auto (el miércoles lo baja el vecino en la camioneta hasta la senda, fuera de página: A-3) | En su lugar (cap-33: ‹Kp 2. Noche de sobra quieta›) |
 | Valeria Medina | Despliega el plan y el croquis; «Por procedimiento» | En su lugar |
 
 ## Lo que el lector ya vio de la historia secreta
@@ -69,15 +69,15 @@ Foto del estado del libro **después de cap-31** («Las mantas», Lucía, martes
 Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-30 siguen en sus fotos.
 
 - **Lucía** (cap-31): «—Sentados. Sentarse no es tocar.» / «—Aquieta lo que alguien ve —dijo Lucía—. Nada más.» / «—Entonces no hay seguro.» Coincide: la frase exacta, la corrección («Es palabra de Pfister.»); la ironía sobre su institución, pensada, una vez.
-- **Pedro** (cap-31): «—Afirmativo.» / «—Te lo prometo.» / «—Alguien tiene que quedarse de guardia —dijo.» Coincide: *afirmativo* en broma, después en serio; frase de parte.
-- **Nadia** (cap-31): «Al que está ido no le tiembla nada, ni traga. Se enfría callado.» / «—Y nadie toca.» Coincide (clínica cuando tiene miedo; el pulso), salvo una cifra en minutos («diez minutos»; la voz de origen deja las horas a Lucía: se acepta, es un dato clínico). Trato: le dice «usted» a Lucía y Lucía la tutea y la ustedea en el mismo capítulo (N-2 de `cap-31-v5-continuidad.md`, para el corrector).
+- **Pedro** (cap-31): «—Afirmativo.» / «—Te lo prometo.» / «—Alguien tiene que quedarse de guardia —dijo Pedro.» Coincide: *afirmativo* en broma, después en serio; frase de parte.
+- **Nadia** (cap-31): «Al que está ido no le tiembla nada, ni traga. Se enfría callado.» / «—Y nadie toca.» Coincide (clínica cuando tiene miedo; el pulso), salvo una cifra en minutos («diez minutos»; la voz de origen deja las horas a Lucía: se acepta, es un dato clínico). Trato: se ustedean las dos («Usted quiere sentar a toda esa gente…» / «Se lo digo ahora.»; la N-2 de `cap-31-v5-continuidad.md`, el tuteo mezclado, ya no está en la v19).
 - **Facundo** (cap-31): «—No alcanzan —dijo Facundo» / «—Comé.» / «—Comé y trabajá.» Coincide.
-- **Ismael** (cap-31): «—Vino, hermana —dijo Ismael—. Le pedimos que viniera y vino.» / «—Treinta años, hermana —lo dijo sin dulzura—.» Coincide: plural, «hermana».
+- **Ismael** (cap-31): «—Vino, hermana —dijo Ismael—. Le pedimos que viniera y vino.» / «—Testigos —dijo—. Sentados, con las velas encendidas, sin tocar. Hace treinta años que miramos. Testigos.» Coincide: plural, «hermana»; la palabra del Umbral para lo que Lucía le pide.
 - **Funes** (cap-31): «Nos quiere de colchón, maestro.» / «La columna pasa de noche, y pasa como tiene que pasar.» Coincide: «maestro», «la columna».
 - **Gastón** (cap-31): «—Primera vez en veinte años que mido algo con público —dijo Gastón, por la gata—.» / «—Entonces medí un domingo.» Coincide: habla de más, la frase cortada por el motor.
 - **Tomás** (cap-31): «—Mañana los llevo yo, señora» / «—¿Y quién le va a decir dónde cae a pique la costa, usted?» / «—Al tiro». Coincide (usted, la pregunta como respuesta); sin *caballero* (la N-3 de cap-30 no se agrava).
 - **El vecino** (cap-31): «Tengo el único teléfono de la costa y una gata que no es mía. Chalecos tengo tres.» / «—Entonces que no se caiga nadie.»
-- **Dekker** (cap-31): «—*Die Kugel* —leyó—. La bola.» / «—Un perro también mira.» Coincide: palabra por palabra antes de la frase; no pide perdón (como pedía la ficha).
+- **Dekker** (cap-31): «—La bola queda en el aire mientras tengo la mano sobre Z —leyó Dekker.» / «—Un perro también mira.» Coincide: lee entera la línea y da el alemán solo en tres términos; no pide perdón (como pedía la ficha).
 - **Valeria** (cap-31): «—Ahora tiene fecha —dijo.» / «—La orden de la contingencia la da el jefe en el lugar —dijo la teniente—. Por procedimiento.» Coincide: lenguaje de parte.
 - **Malena** (cap-31): «—Prometeme que no lo vas a tocar.» / «—En serio, Pedro.» Coincide: «Pedro» cuando es en serio.
 - **El jefe del retén** (cap-31): «—Los rodados que se fueron no son asunto mío hasta que vuelvan.»
@@ -86,15 +86,15 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-30 s
 
 | motivo | dónde apareció | estado |
 |---|---|---|
-| testigo | «Lo que hay en esa cueva no se lleva a nadie. Es un testigo.»; «Testigos» de Ismael; «Quiero que miren.»; los turistas que fotografían a los que rezan; Gastón «con público» | **se carga** (pasa de Pedro a la convocatoria) |
+| testigo | «Lo que hay en esa cueva no se lleva a nadie.»; «Testigos», de Ismael (la palabra es suya, no de Lucía: A-1 de `cap-31-v18-continuidad.md`); «Quiero que miren.»; los turistas que fotografían a los que rezan; Gastón «con público» | **se carga** (pasa de Pedro a la convocatoria) |
 | grabación | Malena graba la promesa; la estación guarda «Cada segundo, toda la noche, con la hora.»; Richter anota; la nota del margen, no publicada | se carga |
-| memoria | las notas de Richter, setenta y cinco años; Tomás y el muelle de 1952 (pensamiento); el lago de enero | se carga |
+| memoria | las notas de Richter, setenta y cinco años; Tomás y el muelle de 1952 (pensamiento) | se carga |
 | silencio | Lucía no contesta; no publica lo de Richter; no le pregunta a Pedro; Dekker no contesta; nadie pregunta por qué no antes | **fuerte** |
 | guardia | el gancho; la sala de guardia en la mesa larga | **fuerte** |
 | relojes | el cronómetro de Raúl sin echarlo a andar; los dos relojes de Richter «de acuerdo»; la estación «con la hora» | se carga (una vez por escena) |
 | manos | el pulso de Nadia; «¿Y con dos dedos?»; el dedo de la teniente; el silbido; Funes que cuenta con el dedo dos veces (N-7, N-8) | **séptimo capítulo seguido**: no descansaron; cap-32 tiene la mano en el casco (pago de P-072), que no se toca; lo demás, que descanse |
 | teléfonos | el fijo del vecino (la señal, sin llamada); Malena graba con el suyo; Lucía pasa el teléfono con las fotos; ninguna llamada trae el dato (Pedro trae lo del juzgado en persona) | descansa como pedía cap-30 |
-| frío | las mantas, el agua a cinco grados, «Se enfría callado», el frío de la ruta en Pedro | **se carga** (prepara cap-32 a cap-34) |
+| frío | las mantas, el agua a cinco grados, «Se enfría callado», la calefacción prendida en el auto de Gastón | **se carga** (prepara cap-32 a cap-34) |
 
 **Lugares, detalles ya usados (rotar).**
 - El ahumadero: la sala grande con las mantas en filas de doce; la puerta de la cocina; la puerta del patio; el plato de trucha ahumada; la mesa larga cubierta de papeles; el frasco de lápices; la luz de la mesa. **No se usaron** (ficha): el humo en la ropa, el cerro López, el desvío de ripio.
@@ -136,10 +136,10 @@ Lucía empuja todo el capítulo: abre la convocatoria, pone la condición de Nad
 
 ## Tema: hablar o callar
 
-- Lucía: habla para volver testigos a los peregrinos («Cada uno va a saber a qué viene»; costo: Funes suelto, dos que se bajan, la fe de Ismael vaciada); calla lo de Richter (no lo publica; costo: el fraude sigue siendo fraude para su institución); dice la apuesta delante de todos (costo: si el seguro falla, la responsable es ella); calla ante la frase de Pedro (costo: los deja solos a los dos).
+- Lucía: habla para volver testigos a los peregrinos («Quiero que miren.»; lo dice en el colectivo «una vez, con las mismas palabras»; costo: Funes suelto, dos que se bajan, la fe de Ismael vaciada); calla lo de Richter (no lo publica; costo: el fraude sigue siendo fraude para su institución); dice la apuesta delante de todos (costo: si el seguro falla, la responsable es ella); calla ante la frase de Pedro (costo: los deja solos a los dos).
 - Pedro: habla (el sobre, Olaciregui, Ernesto); promete grabado; dice la guardia y no explica.
 - Malena: hace hablar a su padre delante de un teléfono que escuchan.
-- Ismael: calla la mitad que se va a volver («Si les digo eso, la mitad se vuelve a Córdoba.» «Que se vuelva la mitad.»).
+- Ismael: calla la mitad que se va a volver («—Si les digo eso —dijo Ismael—, la mitad se vuelve a Córdoba.» / «—Que se vuelva la mitad.»).
 - Dekker: no contesta y escribe.
 
 ## Última aparición
@@ -195,7 +195,7 @@ Capítulos desde el último respiro: 0 (Facundo y Nadia con las mantas y el plat
 ## Apertura y cierre
 
 - **Apertura:** imagen quieta («Las mantas estaban en el piso de la sala grande, dobladas en cuadrados del tamaño de un paquete de pañuelos, en filas de doce.»). Distinta de cap-30 (acción).
-- **Cierre:** pregunta, terminada en narración: «Lucía no le contestó. Estiró el brazo y apagó la luz de la mesa.» Distinto de cap-30 (peligro) y sin voz ajena al final (BAJA-5).
+- **Cierre:** pregunta sin respuesta, terminada en narración; el silencio de Lucía queda en la omisión: «Lucía estiró el brazo y apagó la luz de la mesa.» Distinto de cap-30 (peligro) y sin voz ajena al final (BAJA-5).
 
 ## AJUSTA (para las fichas futuras)
 
@@ -213,15 +213,23 @@ De `borradores/parte-5/cap-31-v5-continuidad.md` (9 AJUSTA, ninguna ROMPE; la p�
 - **Estado de los nueve** (`decisiones.md` 2026-11-21, deriva de cap-31 v5): A-1, A-3 y A-7 ya están en los Recordatorios de cap-32 (A-1 y A-3 también en cap-33); A-1 y A-2 en los de cap-34 (A-2 se cobra en cap-34, con el eco de «vuelven todos» en la línea de Facundo; cap-35 no la retoma); A-8 en la fila R19 de `biblia/sistema.md`; A-4, A-5, A-6, A-7, A-8 y A-9, en la cronología y en `quien-sabe-que.md` con sus IDs.
 - **Nuevo en el cierre: el reparto de la noche del 22.** En la lancha, Tomás, Lucía y Pedro («Usted, él y yo»); los demás por la senda con los peregrinos; las velas a las diez menos cuarto en el borde del bosque, señal para la lancha; el vecino, en el fijo; Gastón, en la playa (lo baja el vecino; la estación registra sola en el patio).
 - **Nuevo en el cierre: Malena llega el martes 21 en el vuelo de la tarde** y duerme en el ahumadero.
-- **Notas** (de `cap-31-v5-continuidad.md`): N-1 a N-4 **corregidas en la v12** (Nadia: «Miró la piedra toda la noche.»; Lucía a Nadia: «Se lo digo ahora.»; el croquis: «la ladera bajaba hasta la playa, que tenía sus cotas escritas a mano»; la lancha «pasaba el invierno bajo techo»). **N-5, resuelta en la ficha de cap-32**: la nevada empieza en página al final de cap-32, con los primeros copos sobre el agua y sin pronóstico (Gastón solo dio el geomagnético); si alguien la ve venir, es Tomás, en una línea. Quedan para la alfa: N-6, Funes da por armados a los de la ladera antes de que Lucía lo diga; N-7 y N-8, manos; N-9, «dos años en un laboratorio» (fueron casi tres), se acepta en boca de Dekker (`decisiones.md`).
-- **NOTA de forma (para el corrector, no cambia la foto):** en la v12, l. 267, la unión de v9 dejó la narración dentro de la réplica de Pedro sin la raya de cierre: «Gendarmería baja al alba. Nadie le preguntó por qué no antes. Malena prendió el teléfono». Leída así, «Nadie le preguntó por qué no antes» suena a voz de Pedro; el `cap-31-v9-cambios.md` dice que iba tras raya.
+- **Notas** (de `cap-31-v5-continuidad.md`): N-1 a N-4 **corregidas en la v12** (Nadia: «Miró la piedra toda la noche.»; Lucía a Nadia: «Se lo digo ahora.»; el croquis: ‹la ladera bajaba hasta la playa, que tenía sus cotas escritas a mano›; la lancha «pasaba el invierno bajo techo»). **N-5, resuelta en la ficha de cap-32**: la nevada empieza en página al final de cap-32, con los primeros copos sobre el agua y sin pronóstico (Gastón solo dio el geomagnético); si alguien la ve venir, es Tomás, en una línea. Quedan para la alfa: N-6, Funes da por armados a los de la ladera antes de que Lucía lo diga; N-7 y N-8, manos; N-9, «dos años en un laboratorio» (fueron casi tres), se acepta en boca de Dekker (`decisiones.md`).
+- **NOTA de forma (resuelta en la v19):** en la v12, l. 267, la unión de v9 dejó la narración dentro de la réplica de Pedro sin la raya de cierre: ‹Gendarmería baja al alba. Nadie le preguntó por qué no antes. Malena prendió el teléfono›. Leída así, «Nadie le preguntó por qué no antes» suena a voz de Pedro; el `cap-31-v9-cambios.md` dice que iba tras raya. En la v19 la narración va en párrafo propio, después de la réplica.
+- **Recierre sobre v19 (2026-11-22, `cap-31-v18-continuidad.md`: BLOQUEANTES 0, AJUSTA 2; v19 sin cambios de contenido sobre la v18).** Lo que cambió respecto de la foto de la v12, para las fotos y fichas de cap-32 en adelante, que **no se reescriben**:
+  - **A-1 (v18). «Testigos» es palabra de Ismael, no de Lucía.** La página no tiene ‹Es un testigo.›: Lucía dice «Lo que hay en esa cueva no se lleva a nadie.» e Ismael contesta «Testigos —dijo—. Sentados, con las velas encendidas, sin tocar. Hace treinta años que miramos. Testigos.». Si una foto o ficha posterior atribuye a Lucía «Es un testigo» en cap-31, o dice que a Ismael «no le gustó», es AJUSTA: vale la página. Corregidos en este cierre la nota de P-055 en el ledger, la fila de Ismael en `quien-sabe-que.md` y el resumen.
+  - **A-2 (v18). El temblor de la tarde del 21** («un temblor fino, de pocos nanoteslas») va sin juicio en página (ya no ‹que no era de domingo›); cap-37 lo trata como línea de base y ruido, no como el núcleo despierto (R21). Corregida la nota de P-504.
+  - **Las notas de Richter**: la página da en castellano lo que la foto de la v12 citaba en alemán; quedan en alemán solo *Aufhebung der Trägheit*, *Z hat nie etwas gestoßen* y *Seit dem Achtundzwanzigsten*. Corregidas las notas de P-033, P-094, P-179 y P-184 y la fila del glosario.
+  - **Salieron de la página** (no se citan como de cap-31): el recuerdo de Melipal en enero, hasta los tobillos (nota de P-089); el péndulo de bronce ‹detenido en la mitad del arco› (nota de P-032); ‹la ladera bajaba hasta la playa, que tenía sus cotas escritas a mano› (nota de P-026; la corrección N-3 de v5, citada arriba, ya no está en página); el ‹Yo.› de Lucía y ‹Cada uno va a saber a qué viene›; ‹Lucía no le contestó› (N-3 de v18: el silencio queda en la omisión); el bigote gris del jefe del retén (N-2 de v18: glosario y `quien-sabe-que.md` corregidos).
+  - **Glosario** (N-2 de v18): entran Silesia y la playa del Brazo; La Villa ya estaba (cap-23).
+  - **N-4 (v18), para el arquitecto:** la fila R19 de `biblia/sistema.md` atribuye «Pfister probó con perros en Silesia, y tampoco.» a Dekker; en página lo dice Lucía.
+  - **N-6 (v18):** la ficha anota para la beta dos cortes posibles (el «Comé.» de Facundo; «—Un perro también mira.» / «Pfister probó con perros en Silesia»); siguen en la v19.
 - **Ledger:** pagadas en cap-31 P-517 (para Lucía), P-075, P-033, P-094, P-179, P-182, P-184, P-188, P-175 (PF-05, para Dekker) y P-177 (PF-08, para Dekker). Siembras con ancla: P-072, P-503, P-504. Progresos: P-026, P-030, P-032, P-039, P-050, P-054, P-055, P-067, P-068, P-089, P-092, P-134 (PF-11). **Sin pago**: P-178 (el origen de «Z») y P-181 (el hombre de la Marina) no están en página; P-203 no se toca (queda cap-36 o cap-99): el arquitecto las corre.
 
 ## Para el próximo capítulo
 
 - Cap-32 (la noche del miércoles 22): Lucía, Pedro y Tomás llegan por agua en la lancha del vecino (Tomás al motor; tres chalecos); la caravana llega a pie por la senda desde el estacionamiento, sin camionetas, y se sienta a los dos costados del pie de la rampa, nunca en la franja rayada ni en la línea de bajada; las velas a las diez menos cuarto, en el borde del bosque, son la señal para la lancha; Nadia con las mantas (una abajo y una arriba), el cartón de las cajas de trucha y la mochila del suero, «Y nadie toca»; el vecino en el fijo (tres linternas: comisaría y Prefectura); Gastón llega a la playa por la senda (lo baja el vecino en la camioneta, fuera de página); la estación registra sola en el patio, con la batería de auto (P-504).
 - Lo que cada uno sabe: Ismael y Funes, el plan y que la nave no se lleva a nadie; Funes va con su columna por la huella de ripio a la 231 (la emboscada de cap-32); dos peregrinos se volvieron; «trescientos» sigue siendo la cifra de Lucía.
-- Pedro prometió a Malena no tocarlo («Afirmativo.» primero): cap-32 la rompe. Lucía no le contestó «Alguien tiene que quedarse de guardia»; ninguno nombró su cuerpo ni el agua fría.
+- Pedro prometió a Malena no tocarlo («Afirmativo.» primero): cap-32 la rompe. Lucía no contestó «Alguien tiene que quedarse de guardia»: apagó la luz; ninguno nombró su cuerpo ni el agua fría.
 - La apuesta está dicha: Olaciregui de pie en la orilla es el seguro; la teniente: la contingencia la ordena el jefe en el lugar. Nadie dijo *con lo que haya adentro* (vuelve en cap-34, una vez).
 - Gendarmería baja al alba (no de noche); la jueza, el jueves a las diez; la barcaza, notificada, mal amarrada (P-516: viento del oeste).
 - Malena está en Bariloche desde el martes; su teléfono escucha; el plan no pasó por él.

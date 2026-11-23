@@ -108,7 +108,9 @@ En el segundo colectivo, una mujer había pegado un cartón contra el vidrio, co
 
 —Y el que subió fue Julián.
 
-Ismael tardó en contestar. Un colectivo de línea pasó por el carril de enfrente y le levantó la túnica por debajo de la campera. —Testigos —dijo—. Sentados, con las velas encendidas, sin tocar. Hace treinta años que miramos. Testigos.
+Ismael tardó en contestar. Un colectivo de línea pasó por el carril de enfrente y le levantó la túnica por debajo de la campera.
+
+—Testigos —dijo—. Sentados, con las velas encendidas, sin tocar. Hace treinta años que miramos. Testigos.
 
 —Maestro —dijo Funes.
 
@@ -152,7 +154,7 @@ Lucía se agachó junto a la consola. La línea de la pantalla tenía un temblor
 
 —Entonces medí un domingo.
 
-Al pie del galpón, la lancha del vecino estaba fuera del agua, sobre dos tablones. El fuera de borda colgaba de un tacho de agua y largaba humo azul. Tomás estaba en cuclillas al lado, más flaco que en el hospital, con la perita del tanque en la mano. El vecino soltó la cuerda de arranque y se frotó el hombro.
+Al pie del galpón, la lancha del vecino estaba fuera del agua, sobre dos tablones. El fuera de borda colgaba de un tacho de agua y largaba humo azul. Tomás estaba en cuclillas al lado, más flaco que en el hospital, con la perita del tanque en la mano. El vecino soltó la cuerda de arranque.
 
 —Mañana los llevo yo, señora —dijo Tomás.
 
@@ -178,7 +180,9 @@ La silla de Tomás estaba junto a la ventana, vuelta hacia la ladera de enfrente
 
 —Pedro sabe manejar una lancha.
 
-Tomás miró la bujía contra la luz, le sopló la punta y la volvió a enroscar. —¿Y quién le va a decir dónde cae a pique la costa, usted?
+Tomás miró la bujía contra la luz, le sopló la punta y la volvió a enroscar.
+
+—¿Y quién le va a decir dónde cae a pique la costa, usted?
 
 Lucía le dio la espalda a la ladera. Del muelle a la playa de la galería había dos kilómetros y medio, y mañana iban a ser de noche, con el núcleo despierto del otro lado.
 
@@ -220,7 +224,7 @@ Dekker no contestó. Destapó la lapicera y escribió una línea larga en el cua
 
 —Es de la semana de la comisión. Septiembre de 1952. —Se acercó la pantalla—. *Seit dem Achtundzwanzigsten*. Desde el 28 la bola ya no se queda quieta y los contadores volvieron a contar. Y abajo, con otra tinta: de noche, en el muelle, dos hombres con el aparejo. Bajaron algo al agua con una soga.
 
-En noviembre de ese año Tomás había cargado el cajón en el muelle de la isla, de noche, con su padre; se lo había contado él. Lucía tomó el lápiz y escribió en el margen de la planilla, al lado de la columna del péndulo: «La comisión tenía razón. Richter también vio algo». Puso encima el croquis, sin sacarle foto: en esa mesa ningún teléfono era seguro.
+En noviembre de ese año Tomás había cargado el cajón en el muelle de la isla, de noche, con su padre; se lo había contado él. Lucía tomó el lápiz y escribió en el margen de la planilla, al lado de la columna del péndulo: «La comisión tenía razón. Richter también vio algo». Puso encima el croquis. No le sacó foto: en esa mesa ningún teléfono era seguro.
 
 La teniente Medina desplegó al lado el plan impreso: la barcaza con la rampa, el malacate, las eslingas. Tenía los dos teléfonos sobre la mesa, uno boca abajo.
 
@@ -262,7 +266,9 @@ Nadie le preguntó por qué no antes. Malena sabía desde el hospital que le esc
 
 —En serio, Pedro.
 
-Pedro miró el teléfono. —Te lo prometo.
+Pedro miró el teléfono.
+
+—Te lo prometo.
 
 Malena cortó la grabación y se fue a dormir. Detrás de ella se fueron los demás, de a uno.
 
@@ -278,7 +284,7 @@ Lucía le explicó el plan a Pedro con el croquis: la rampa, la senda y la hora 
 
 —Sí.
 
-En Dina Huapi, Kreimer había marcado ese número sin buscarlo en ninguna parte: «Ernesto. Vino Lucía». Lucía dejó el croquis sobre la mesa, al lado de la planilla.
+En Dina Huapi, Kreimer había marcado ese número de memoria: «Ernesto. Vino Lucía». Lucía dejó el croquis sobre la mesa, al lado de la planilla.
 
 Pedro se inclinó sobre el papel. Ella juntó los lápices en el frasco y apiló las fotocopias de la teniente. Él seguía inclinado, con la franja rayada debajo de la cara.
 
