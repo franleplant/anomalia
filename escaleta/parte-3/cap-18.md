@@ -1,5 +1,7 @@
 # cap-18 — Archivo Especial 45
 
+> **Beta, 2026-11-24 (lecturas completas de la verificación de la alfa; `decisiones.md`).** El grupo tiene nombre desde acá: en la réplica de Basualdo, «lo que la casa no quería a la vista» pasa a nombrar a la Custodia (así le dicen arriba). Desde este capítulo el lector tiene una sola etiqueta; Lucía la oye por primera vez en cap-29 y su «¿La Custodia?» sigue valiendo porque ella no estuvo acá.
+
 Base: `escaleta/plan-general.md` (§1 Parte Tres, §2 cap-18), `biblia/facciones.md` §1 (la Custodia; la Base en venta, §1.6), `biblia/lugares.md` §7.2 y §7.3, `biblia/personajes.md` (Pedro, Valeria, Olaciregui, Javier), `biblia/revelaciones.md` (PF-14, RV-05, RV-10), `escaleta/relaciones.md` (R-02, R-03, R-06, R-12), `escaleta/hilos.md` (H-05, H-10). Decisiones: `decisiones/parte-3.md`. Epígrafe (fijo): «28.6.84. Guardia en puerta. Orden: vista al frente. Sin novedad.», sin decir qué puerta; va en `epigrafes/parte-3.md`.
 
 ## Objetivo

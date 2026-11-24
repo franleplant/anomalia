@@ -1,5 +1,7 @@
 # cap-37 — La puerta del pabellón
 
+> **Beta, 2026-11-24 (lecturas completas de la verificación de la alfa; `decisiones.md`).** (1) Apertura en acción (MEDIA 8): abre con Lucía que deja la credencial en el mostrador; después «—Firmás y el lunes tenés la credencial.». (2) El prefecto de anteojos se reconoce en el ahumadero (MEDIA 4): «Ese sábado está él» lo nombra como el de la libreta de la playa, el que escribió «voladura»; es todo su motivo. Supera, en eso, la A-2 de la deriva de cap-35 v9 («los anteojos y la libreta de cap-34 lo identifican a dos capítulos de distancia»): dos lecturas completas no lo reconocieron. Instrucción exacta en `informes/pendientes.md`.
+
 Base: `escaleta/plan-general.md` §2 (cap-37) y §3 (EG-6), `biblia/final.md` §6 (las grabaciones, contra la ley), §8 (segunda cascada), §9, §10 (cap-37) y §12, `biblia/sistema.md` R2, R7, R9, R10, R12, R13, R15, R16, R20, R21 y §6 (fila de la liberación de septiembre), `biblia/revelaciones.md` RV-11, PF-12, PF-13 y §4, `biblia/historia-secreta.md` HS-04 (los nombres) y HS-02 (solo el sonido del nombre), `biblia/lugares.md` §1 (el depósito, en septiembre), `escaleta/hilos.md` y `escaleta/relaciones.md`. Decisiones de esta ficha: `decisiones/parte-5.md` (la Lista, la jueza al alba y la disolución del Umbral pasan a cap-38; extensión 5.500). Epígrafe fijo (va en `epigrafes/parte-5.md`): registro de Tomás Yáñez, 2026: "Pedido: sostener. Duración del pedido: 41 min. Costo: excede."
 
 ## Objetivo

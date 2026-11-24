@@ -1,5 +1,7 @@
 # cap-26
 
+> **Beta, 2026-11-24 (lecturas completas de la verificación de la alfa; `decisiones.md`).** (1) MEDIA 7: después de tachar «¿Huemul?», Lucía anota al margen, en su taquigrafía, que las dunas no eran del lugar del casco sino de Vogel: el objeto guarda lo que trae el que lo toca, no solo lo que pasó a su lado. Es la frase que el epílogo necesita citable. (2) Sale la objeción de Gastón a la fila de carbónicas y la respuesta de Pedro; la fila se aprieta. (3) Kreimer no limpia los anteojos en este capítulo (MEDIA 11). Instrucción exacta en `informes/pendientes.md`.
+
 Parte Cuatro, Vuelco. Base: `escaleta/plan-general.md` (§2, cap-26; §4, Parte Cuatro), `biblia/revelaciones.md` (RV-05, RV-06, RV-08, RV-11, §3, §4), `biblia/historia-secreta.md` (HS-04 a HS-07, HS-09, HS-10, HS-16, HS-17), `biblia/sistema.md` (R5, R11, R15, R16, R19; §7), `escaleta/relaciones.md` (R-01, R-05, R-06, R-07, R-11, R-13), `escaleta/hilos.md` (H-01 a H-03, H-05, H-06, H-08, H-09, H-12, H-14). Decisiones de esta ficha: `decisiones/parte-4.md`. Epígrafe (fijo, antes de la traducción: frente al sur de Brasil, el intento de sacar el cajón por la escotilla con el aparejo de torpedos; Adler lo sostiene solo y no vuelve): en `epigrafes/parte-4.md`.
 
 ## Objetivo

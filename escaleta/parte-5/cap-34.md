@@ -1,5 +1,7 @@
 # cap-34 — El alba
 
+> **Beta, 2026-11-24 (lecturas completas de la verificación de la alfa; `decisiones.md`).** (1) La vuelta atrás del principio se cierra con la hora de lo que el lector ya vio (02.05, Malena entra; Lucía lo manda a cargar). (2) R11/R15: antes de que Tomás pare el reloj, una oración dice que mira a la gente debajo de la ladera; lo que pide sostener es a ellos. El reloj marca la hora, no la causa: «por un reloj que tenía en la mano» pasa a que la hora la sabe por el reloj. Instrucción exacta en `informes/pendientes.md`.
+
 Base: `escaleta/plan-general.md` §2 (cap-34) y §3 (EG-5, tercer tiempo), `biblia/final.md` §0 (última imagen del clímax), §4 (cap-34), §5 (el sacrificio) y §12, `biblia/sistema.md` R2, R4, R5, R11, R14, R17, R18, R19, R21 y §6 (filas de Malena, Tomás, Olaciregui e Ismael, Lucía segundo turno), `biblia/revelaciones.md` PF-11 y RV-10, `biblia/facciones.md` §1.7 y §4.3, `escaleta/hilos.md` y `escaleta/relaciones.md`. Decisiones de esta ficha: `decisiones/parte-5.md`. Epígrafe (va en `epigrafes/parte-5.md`; cambiado con el de cap-35, ver `decisiones/parte-5.md`): registro de Raúl Etchart, 1997: pedido, saber qué es; la hora anotada.
 
 ## Objetivo

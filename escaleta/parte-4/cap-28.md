@@ -1,5 +1,7 @@
 # cap-28
 
+> **Beta, 2026-11-24 (lecturas completas de la verificación de la alfa; `decisiones.md`).** (1) MEDIA 5: después de «Se observa y no se toca», Medina une el procedimiento con la astilla: desde que uno de ellos le agarró la muñeca a Lucía en el estacionamiento y volvió media hora después preguntando por una mujer, la de Javier tiene la misma anotación: se observa. Contesta por qué la Custodia no volvió por ella. (2) El juzgado se aprieta (−200): fuera las fórmulas de trámite; la advertencia queda en su núcleo. «¿Qué había en el sobre?» / «No lo abrí.» queda: lo cobra la carbónica del capítulo de agosto. Instrucción exacta en `informes/pendientes.md`.
+
 Parte Cuatro, Vuelco. Base: `escaleta/plan-general.md` (§2, cap-28; §1, Parte Cuatro), `biblia/final.md` §2 ("Por qué esa noche"), `biblia/facciones.md` §6.2 (11 a 13 de julio), `biblia/historia-secreta.md` (HS-07, HS-12), `biblia/personajes.md` (Pedro, Valeria, Javier, Rosa), `escaleta/relaciones.md` (R-02, R-03, R-12, R-16), `escaleta/hilos.md` (H-02, H-05, H-07, H-10, H-13, H-15). Decisiones de esta ficha: `decisiones/parte-4.md`. Epígrafe (Dalldorf: Brandt, diecinueve años, se ofrece para bajar con la carga; "le tiene más miedo al barco"): en `epigrafes/parte-4.md`.
 
 ## Objetivo
