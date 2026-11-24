@@ -150,10 +150,10 @@ RV-02, la revelación de mitad: la piedra de los creyentes, la astilla de Javier
 - El objeto no resuelve nada: muestra. Ninguna regla nueva.
 
 ## Apertura
-En imagen quieta: el péndulo quieto colgado de la soga del tendedero en el patio, la carta de Tomás sujeta con una piedra junto a la planilla. Hace contrapunto con el epígrafe (1990: Javier le pide a su hijo la radio en vez de contestarle): un viejo que no contesta, una carta que ella no contestó. No repite el tipo de apertura de cap-18 (documento) ni su gancho (dato).
+En imagen quieta: el péndulo quieto colgado de la soga del tendedero en el patio, la carta de Tomás sujeta con una piedra junto a la planilla. Hace contrapunto con el epígrafe (1990: Javier le pide a su hijo la radio en vez de contestarle): un viejo que no contesta, una carta que ella no contestó. No repite el tipo de apertura de cap-18 (documento) ni su gancho (imagen: el acto quieto de Pedro con las fotos; deriva de cap-18 v13, A-1).
 
 ## Gancho final
-Decisión: «Voy. Sola. L. E.», por encomienda con el chofer del colectivo; deja el lote y va al lugar. No repite el tipo del gancho de cap-18 (dato).
+Decisión: «Voy. Sola. L. E.», por encomienda con el chofer del colectivo; deja el lote y va al lugar. No repite el tipo del gancho de cap-18 (imagen: el acto quieto de Pedro con las fotos; deriva de cap-18 v13, A-1).
 
 ## Necesidades de investigación
 1. **Capilla del Monte el 20 y 21 de junio de 2026**: hora del solsticio, salida y puesta del sol, puesta de la luna, temperatura mínima.

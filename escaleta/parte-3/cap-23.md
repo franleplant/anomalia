@@ -127,6 +127,7 @@ Ninguna pieza de la historia secreta.
 - **H-9** (cap-18, la foto en el teléfono de Pedro): un gesto, la mano sobre el bolsillo, sin sacarla.
 - **Gastón y Pedro** (cap-20; deriva de cap-20 v5, A-2): desde el domingo 28 cada uno tiene el número del otro: Gastón le escribió a Pedro desde el suyo (el de Pedro lo tenía de Lucía, de la semana de la carta, cap-15). No se vieron nunca en página; si se cruzan acá, se presentan. El mensaje de Gastón está en el mismo teléfono que lee la Custodia (P-106).
 - **Lo que Valeria sabe** (cap-20; A-3): en el andén Pedro le dijo «Había una lancha sin nombre frente a la ladera. Con buzos.»: la teniente sabe que Pedro vio la obra del Brazo. Lo dijo en persona, sin teléfono; ella no lo reporta (su segunda duda). Nada de esta Parte depende de que la Custodia lo sepa por ella.
+- **«El General»** (cap-18; deriva de cap-18 v13, A-2): Pedro ya oyó a Basualdo («Zubiría firmaba todo por orden del General. En todos mis años de archivo no vi una orden del General.») y sabe que el legajo de Zubiría es la carpeta madre de lo que la casa no quería a la vista. Si en el resumen de Lucía entra «El General quiere que esto no haya existido nunca», Pedro no pide que se lo expliquen ni la página lo explica; sin nombrar a Perón (RP M-B).
 - **Javier y Rosa** (en escena por última vez en cap-18): la llamada perdida de Los Tilos y la de vuelta, en tres líneas (Javier pide «la caja»; Pedro va el sábado). Prepara el viaje del sábado 4 y el disparador de cap-24 sin adelantar "Lesen".
 
 ## Exposición
