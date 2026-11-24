@@ -1,0 +1,40 @@
+# cap-20 v11: continuidad (modo revisión)
+
+Leído: `borradores/parte-3/cap-20-v11.md`, con `cap-20-v11-cambios.md` y el diff contra v10 (el canónico de `capitulos/cap-20.md`); `escaleta/parte-3/cap-20.md`; `dossiers/cap-20.md`; `.trabajo/contexto-previo-cap-20.md`; `biblia/cronologia.md` (filas del 25 al 28/6 y las de abril); `biblia/glosario.md`; `ledger.md` (todas las anclas que el canónico tenía, comprobadas una por una contra v11); `biblia/sistema.md`; `biblia/hoja-de-estilo.md`; y, para los pagos futuros, `capitulos/cap-16.md`, `cap-18.md`, `cap-22.md`, `cap-23.md`, el texto de cap-36 en `manuscrito/anomalia.md` y el ítem 36 de `informes/plan-revision.md`. Fuera de lo que cambió, el texto es el de v10, ya revisado (`cap-20-v7-continuidad.md`); aquí solo se mira lo que tocó la v11 y lo que eso arrastra. No es una versión ensamblada: no hay costuras.
+
+## 3. Reglas del objeto
+
+**Ningún uso.** La ficha dice "Ninguna en escena" y la página lo cumple. La astilla aparece solo de oídas: «*Your friend the physicist keeps it in her pocket. I know. Seventeen minutes, in your kitchen.*», con la fuente de P-507 a la vista («Pedro vio el teléfono que filmaba sobre el tablero, en la barranca, y la mano que se lo guardaba.»). Con la v11 sale del aviso escrito y borrado la línea de *una americana que sabía en qué bolsillo estaba la astilla*: el objeto ya no se nombra en la escena del tren. Nada se revela antes de tiempo.
+
+## Problemas
+
+### B-1. La foto «de la mano» desaparece y cap-35 la paga: ROMPE (bloqueante)
+- Cita: «—Usá la de la carpeta.» / «—La de la carpeta no prueba nada, pa. Dos personas miran un papel.» / «—La de la carpeta es para vos, pa.»
+- Qué contradice: P-190 tiene de ancla la réplica de v10 (*La de la mano es para vos, pa.*), que ya no está en el texto: es la única ancla perdida (las otras cinco que el canónico tenía, de P-050, P-084, P-106 y P-190, siguen letra por letra). Y el pago de P-190 la nombra: el texto de cap-36 (hoy en `manuscrito/anomalia.md`, y según el ítem 36 de `informes/plan-revision.md` pasa a cap-35 «con el mismo texto») dice que en la nota de Malena hay una sola foto, la cara de Caroline, y que *La de la mano no estaba. Esa la tenía él.* Las fichas de cap-37 y cap-38 lo repiten (la de la mano la tiene Pedro). Con la v11 no hay ninguna foto de una mano: Olaciregui y Caroline no se saludan. El lector de la Parte Cinco va a buscar una foto que nunca vio. El informe de cambios dice que ninguna de las citas cambiadas es ancla: P-190 sí lo es.
+- Sugerencia (cualquiera de las dos): (a) que el arquitecto corrija el pago antes de reescribir cap-35 (*La de la carpeta no estaba. Esa la tenía él.*), las fichas de cap-35, cap-37 y cap-38, y la fila de P-190 (descripción y ancla: «La de la carpeta es para vos, pa.»), con una entrada en `decisiones.md`; o (b) que la página vuelva a llamarla con un nombre que cap-35 ya use. La (a) es la más barata: cap-35 todavía se reescribe en la alfa.
+
+## Deriva (punto 5)
+
+Ninguna otra ROMPE.
+
+- **AJUSTA A-1. Olaciregui y Caroline no se dan la mano.** «Ni al llegar ni al irse se dieron la mano.» La ficha (beats 3 y P-163) contaba con el saludo con las dos; `biblia/personajes.md` (Olaciregui, Manías) dice que la única vez que no la ofrece es en el muelle quemado (cap-30). La página no dice quién no la dio, y es coherente con Caroline, que el sábado tampoco se la ofrece a Pedro («sin ofrecerle la mano»). No rompe, pero la biblia tiene que decir si la excepción es de él o de ella. P-163 se sigue pagando con «Al fondo, chico pero nítido, Olaciregui hojeaba la carpeta de la mujer.» / «—Salió de fondo —dijo Pedro.»: hay que cambiar la nota de pago del ledger, que cita el apretón.
+- **AJUSTA A-2. Pedro ya no escribe y borra el aviso.** «Le escribió lo que podía leer cualquiera, y lo mandó.» La ficha (decisión de la escena 4, beat 11 y R-12: *él la protege sacando su oración*) y P-107 tenían el gesto de borrar la primera oración. La decisión y el costo no cambian, pero salen el eco de la coma de cap-16 y la frase de la teniente escrita en pantalla. Cap-22 (*el que había leído la noche que lo prendió para Gastón*) y cap-23 (P-106: *Los dos mensajes del domingo habían viajado por el mismo teléfono*) siguen funcionando: el aviso y el mensaje de Gastón pasan por el mismo aparato. Las notas del ledger en P-106 y P-107 que citan *Tenía en la mano un micrófono abierto* o el borrado quedan sin texto.
+- **AJUSTA A-3. Pedro compra el pasaje del martes desde el teléfono que leen.** «Pedro buscó en la página de la aerolínea el vuelo del martes. El último del día tenía un lugar, uno solo, y aterrizaba de noche en Bariloche.» Pedro sabe que lo leen y lo hace igual; queda en página que la Custodia puede saber cuándo llega. No contradice cap-23 (*El vuelo aterrizó a las once*). Las fichas de cap-21 a cap-23 no pueden dar por hecho que la Custodia no sabía su llegada.
+- **AJUSTA A-4. Canon nuevo en boca de Malena.** (1) La frase de Olaciregui en abril: «Por si te sirve para lo de la Base. Mejor que lo escribas vos, que sos seria, y no alguno de esos de los nazis». Coincide con `facciones.md` (prefiere una nota aburrida a una sensacionalista); conviene agregar la cita en `personajes.md` y en P-084. (2) El método del hotel: «Cuando viene al centro almuerza en dos hoteles. Ayer llamé a los dos de parte de su secretaria.» Olaciregui tiene secretaria y dos hoteles de costumbre en el centro, y Malena se hizo pasar por su secretaria el miércoles 24: si alguna ficha posterior hace que Olaciregui sepa cómo lo encontraron, parte de ahí.
+- **AJUSTA A-5. La memoria del cierre describe v10.** Al recerrar hay que corregir lo de este ID (las frases que siguen son de esos archivos, no del borrador): `biblia/cronologia.md`, vie 26/6 (*le da la mano con las dos*), vie 26/6 a la tarde (*la de la mano y la de la cara*; la boletería) y dom 28/6 a la noche (*Llegaba a Mar del Plata de noche*, que ya no está; en su lugar, el pasaje del martes buscado en el tren); el ledger, notas de P-084, P-106, P-107, P-163 y P-190; el cierre del capítulo ya no es una pregunta sobre la pampa sino un acto: «Sacó la billetera, apoyó la tarjeta en la rodilla y empezó a copiar el número.».
+
+## Notas
+
+- **N-1. «Eso me dijo él.»** (no cambió en v11). En cap-16 Tomás dice que el visitante viene una vez por año, sin el día; el primer domingo de mayo lo pone Pedro en la llamada a Malena. Se lee como evasiva de Pedro antes de las fotos, y así se sostiene. Para el editor.
+- **N-2. Malena nombra a Caroline sin fuente en página.** Con la v11 sale del bar la página de la fundación; «Caroline Pfister Wade» lo dice Malena en la vereda, diez minutos después de la foto. Cabe (la Fundación Pfister es pública desde cap-10). Para el editor.
+- **N-3. «tenía un lugar, uno solo».** El dossier dice que el 30 de junio no es temporada alta. La página ya no dice "temporada alta" y no contradice nada; que quede un solo lugar es verosímil para un último vuelo.
+
+## Lo que se comprobó y está bien
+
+- **Fechas.** Jueves 25 a domingo 28; «el martes» (comunicado del 23); «del martes 9»; «desde el viernes 5»; Yáñez, «nueve de mayo del treinta y seis» (`personajes.md`); Javier, «dieciocho años» en el 45.
+- **Lo que sabe cada uno.** «el nombre del viejo lo había dicho él, en voz alta, por ese mismo aparato» coincide con cap-16 (la llamada a Malena). El último mensaje a Lucía, «Después le cuento», es de cap-16. Lo de la cuota (Malena, cap-02; «entre marinos», cap-04) y la foto de Caroline que Pedro vio por encima del hombro de Lucía (cap-13) tienen fuente. Pedro duerme en el sillón y el teléfono sigue apagado en Almagro el viernes.
+- **Textos que se repiten.** «No vaya sola. Espéreme: llego el miércoles. P.» coincide letra por letra con cap-22 y cap-23. «5/96» y «Freire, P. Candidato» con cap-18. «Te estoy grabando, eh.», «Saben que el viejo le escribió.» y «Desde que usted fue al Brazo, aceleraron.» siguen.
+- **Promesas.** Pagan P-507, P-107 («Me siguen.»), P-084 y P-163 (con A-1); progresan P-022, P-051, P-053, P-050, P-019, P-018, P-106 y P-041. La única ancla perdida es la de P-190 (B-1).
+
+BLOQUEANTES: 1
+AJUSTA: 5
