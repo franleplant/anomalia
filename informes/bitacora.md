@@ -445,3 +445,4 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-11-24 18:38 · cap-99: cerrado con v14 (2247 palabras)
 - 2026-11-24 18:48 · cap-99: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
 - 2026-11-24 19:16 · verificación de la alfa: 6 problemas ALTA (informes/estructura-verificacion.md)
+- 2026-11-24 19:17 · fin alfa desde 31 hasta 40 · 436 agentes
