@@ -43,7 +43,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Nicht ansehen | «Nicht ansehen» | lo que dice Javier con la mano abierta sobre la astilla tapada | — | en el prólogo queda el acto, no las palabras (rediseño, punto 1); desde la reescritura del 2026-11-05 se oye en cap-02, en el *deck* (antes, cap-04); en cursiva: «*Nicht ansehen*»; en cap-05, Pedro se lo repite a Lucía en la cocina y ella lo traduce como puede: «No mirarla —dijo—. Más o menos.» y «No mirarla, o no mirar»; nadie lo entiende antes de cap-26; escrito en la bitácora (cap-24), en mayúsculas de imprenta y sin cursiva: «NICHT ANSEHEN» (variante deliberada: es el rótulo como está en el papel) |
 | Mann / Kiste | «Mann», «Kiste» | palabras que Javier pesca de la frase de Vogel | cap-00 |  |
 | Hilfe | *Hilfe* | lo que Brandt le pide a Tomás en la cámara (1952) | cap-00 | criterio de cursiva del alemán: hoja de estilo |
-| Es schreibt mit | «Es schreibt mit» | | — | |
+| Es schreibt mit | «Es schreibt mit» | | cap-08 | en la hoja 31 del cuaderno de Lucía, renglón «Voz de mujer, en alemán, corta:», con la frase entre comillas; sin traducción en página |
 | Ana Levín, Breslau | Ana Levín, Breslau | como lo oye Javier (Hanna Lewin, de Breslau) | — | grafía castellanizada; no es el nombre canónico |
 | Breslau | Breslau | | — | |
 | tosca | tosca |  | cap-00 |  |
@@ -278,8 +278,8 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | *Nimitz* | el *Nimitz* | el portaaviones frente a Mar del Plata | — | en cursiva |
 | Prensa del Centro | «De prensa del Centro» | lo que Malena dice que es su fuente | — | la ficha de cap-02 escribe «prensa» en minúscula; el texto archivado decía «Prensa»: la decide el corrector al cerrar cap-02 |
 | Ibarra | Ibarra | custodio, el de los guantes | — | sin nombre en página en la escalera de cap-02: «Disculpe, capitán.» |
-| Facundo | Facundo (Tello) | dueño del ahumadero de Colonia Suiza; marido de Gastón | — | tiene una hermana en Córdoba, sin nombre |
-| ahumadero de Colonia Suiza | el ahumadero (de Facundo) | | — | |
+| Facundo | Facundo (Tello) | dueño del ahumadero de Colonia Suiza; marido de Gastón | cap-08 | tiene una hermana en Córdoba, sin nombre; en cap-08, «Facundo, el marido de Gastón», sin apellido |
+| ahumadero de Colonia Suiza | el ahumadero (de Facundo) | | cap-08 | en cap-08 solo el olor: «Olía a humo de leña, el del ahumadero» |
 | Colonia Suiza | Colonia Suiza | | — | |
 | Dina Huapi | Dina Huapi | la casa de Kreimer, de una planta, al este de Bariloche por la ruta | cap-05 | la estufa a leña está en el estudio (`lugares.md`; cap-05); «el cuarto del fondo», con una cama hecha (cap-05, alfa): no hay piso alto ni «cama de arriba» |
 | revisión interna | la revisión (interna) | la de la CNEA | cap-05 | «la revisión interna» en boca del de la gerencia; después «la revisión» |
@@ -457,8 +457,8 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la llave de las plantas | la llave (de las plantas) | la de la puerta de atrás de vidrio de Dina Huapi, atada con una cinta verde de regalo, con el moño mal hecho | cap-15 | «Por las plantas.»; «la llave de la cinta verde»; P-069 |
 | el inalámbrico | el inalámbrico | el teléfono fijo de la cocina del ahumadero | cap-15 | |
 | la de la tele | «la de la tele» | cómo llaman a Lucía | — | fichas de cap-14 y cap-15 |
-| Los Coihues | Villa Los Coihues; Los Coihues | donde está la cabaña que alquila Pedro | — | fichas de cap-08 a cap-10 |
-| táper | táper | recipiente de plástico | — | única forma: «tupper» prohibido |
+| Los Coihues | Villa Los Coihues; Los Coihues | donde está la cabaña que alquila Pedro | cap-08 | en cap-08, «una cabaña en Los Coihues»; fichas de cap-08 a cap-10 |
+| táper | táper | recipiente de plástico | cap-08 | única forma: «tupper» prohibido |
 | Ingeniero Jacobacci | Ingeniero Jacobacci (Jacobacci) | pueblo de la Línea Sur, en Río Negro; la hostería donde Lucía para del 28/5 al 3/6 (INVENCIÓN NUESTRA, fuera de página) | — | `decisiones.md`, deriva de cap-15, A-2; si una ficha lo nombra, «los días de Jacobacci» |
 | el López | el López | el cerro López | cap-15 | en boca de Gastón: «el López está blanco desde la mitad para arriba», «El López se tapó entero» |
 | Erik Lagerström | Erik Lagerström | inspector de minas en Falun que, según Kreimer, le escribió a su hijo en 1688 que una galería siempre avisa antes de venirse abajo | cap-15 | INVENCIÓN NUESTRA (apócrifo de Kreimer, su único en página; el derrumbe de Falun de 1687 es HECHO); con diéresis en la o; reemplaza a Sävström (`decisiones.md` 2026-11-13, A-4) |

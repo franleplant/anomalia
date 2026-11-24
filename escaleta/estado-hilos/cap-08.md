@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-08
 
-Foto del estado del libro **después de cap-08** («Lo que vio»), sobre el texto cerrado en `capitulos/cap-08.md` (v16, segundo recierre de la alfa, 2026-11-24; antes v12, 2026-11-22; antes v6 de la reescritura de la Parte Dos, 2026-11-12, con `cap-08-v5-continuidad.md`: BLOQUEANTES 0, AJUSTA 5, y `cap-08-v7-continuidad.md` en la alfa). Ficha rehecha del 2026-11-12. Solo lo que está en página; lo que todavía no se reveló no entra. La foto archivada de la primera escritura de la Parte Dos no vale. Cap-08 ya no es el último capítulo cerrado en orden de lectura (el libro está cerrado hasta cap-99): esta foto **no** se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-08** («Lo que vio»), sobre el texto cerrado en `capitulos/cap-08.md` (v18, recierre de la beta, 2026-11-24: idéntico letra por letra a v16, porque los tres CORREGIR pendientes ya no estaban en el texto, `cap-08-v17-cambios.md`; nada de esta foto cambia; v16, segundo recierre de la alfa, 2026-11-24; antes v12, 2026-11-22; antes v6 de la reescritura de la Parte Dos, 2026-11-12, con `cap-08-v5-continuidad.md`: BLOQUEANTES 0, AJUSTA 5, y `cap-08-v7-continuidad.md` en la alfa). Ficha rehecha del 2026-11-12. Solo lo que está en página; lo que todavía no se reveló no entra. La foto archivada de la primera escritura de la Parte Dos no vale. Cap-08 ya no es el último capítulo cerrado en orden de lectura (el libro está cerrado hasta cap-99): esta foto **no** se copia a `escaleta/estado-hilos.md`.
 
 ## Hilos
 
