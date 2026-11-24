@@ -2,15 +2,15 @@
 
 Veintisiete mañanas subió la huella a oscuras para ver pasar el colectivo de Chile. Era el primero del día y tomaba la curva de arriba antes de que aclarara, con las luces de adentro prendidas y la gente dormida contra los vidrios. Tomás llevaba la cuenta en las piernas, que cada semana le pedían un descanso más en la subida, siempre contra el mismo poste del alambrado. En veintisiete mañanas el colectivo frenó una vez, un jueves. El mismo chofer que se había llevado la carta abrió la ventanilla y le alcanzó una hoja de cuaderno doblada al medio, cuadriculada, que decía «Voy. Sola. L. E.» en letra de imprenta. Nadie se bajó en la huella.
 
-El lunes volvió con las manos heladas y la cocina todavía a oscuras. Puso la pava, prendió la radio de Bariloche y corrió la silla para quedar de espaldas a la ventana, como se sentaba cuando venía el visitante. Del otro lado del Brazo, en la parte de abajo de la ladera, había desde hacía unos días un generador, unos hombres de casco y un cartel blanco que desde la cocina no se leía. El vecino decía que el cartel decía «estudio geotécnico». Su padre, en el cincuenta y dos, había dicho un cateo.
+El lunes volvió con las manos heladas y la cocina todavía a oscuras. Puso la pava, prendió la radio de Bariloche y corrió la silla para quedar de espaldas a la ventana, como se sentaba cuando venía el visitante. Del otro lado del Brazo, en la parte de abajo de la ladera, había desde hacía unos días un generador, unos hombres de casco y un cartel blanco que desde la cocina no se leía. El vecino decía que el cartel decía «estudio geotécnico». Su padre, en 1952, había dicho un cateo.
 
 El compresor arrancó cuando empezaba a clarear. Llegaba por el agua quieta como un zumbido parejo que se cortaba cuando paraban los martillos y volvía. Tomás tomó el té de espaldas, oyendo los cortes. Al tercero se levantó con la taza y fue a la ventana.
 
-Tomás estaba de pie en la ventana, con la taza en la mano, y el té estaba frío. Descolgó el reloj de la cocina, el del clavo al lado de la alacena, y le corrió la aguja hasta donde le decía el cuerpo. La radio dio la hora con sus pitidos: el reloj marcaba once minutos menos.
+El té estaba frío, y en la ladera ya era de día. Descolgó el reloj de la cocina, el del clavo al lado de la alacena, y le corrió la aguja hasta donde le decía el cuerpo. La radio dio la hora con sus pitidos: el reloj marcaba once minutos menos.
 
 Al pie del compresor corrían hombres. Se juntaban alrededor de algo amarillo caído en una tierra más clara que la del lugar. A esa distancia tenía que ser un casco, y la raya de al lado, la pala. Lo último que Tomás tenía de ese hombre era verlo de pie, quieto, con la pala arriba, a medio golpe. Después nada, y el hombre en el suelo con los otros corriendo hacia él.
 
-Lo levantaron entre dos y lo sentaron en un cajón al lado del compresor. El hombre movió un brazo. Uno le dio de tomar de una botella, y otro le sacó el casco y se lo volvió a poner. Al rato el compresor arrancó otra vez, y el de la pala seguía sentado en el cajón, mirando para el agua.
+Lo levantaron entre dos y lo sentaron en un cajón al lado del compresor. El hombre movió un brazo. Uno le dio de tomar de una botella, y otro le sacó el casco y se lo volvió a poner. El compresor arrancó otra vez, y el de la pala seguía sentado en el cajón, mirando para el agua.
 
 Había creído que era la muerte. Desde que empezaron los relojes pensaba que a un hombre de su edad la muerte se lo iba llevando de a poco, una tarde acá y una mañana allá, para que no se notara, y que los relojes nomás lo anotaban. Lo había escrito en una carta. Ahora un muchacho de casco se había quedado con la pala en el aire al pie de la misma ladera, y a los treinta años nadie se muere de a poco.
 
@@ -18,7 +18,7 @@ Dejó la taza en la mesada. Corrigió el reloj de la cocina con la uña, contra 
 
 En la cómoda, entre los pañuelos, guardaba el reloj de bolsillo de su padre. Era el único de la casa que no ponía en hora, y hacía años que no le daba cuerda. Le dio cuerda con la corona hasta que se puso dura, lo puso en hora con el de la cocina y se lo guardó en el bolsillo del chaleco, donde lo llevaba su padre.
 
-La cortina de la cocina estaba corrida a un costado. De día no la había cerrado nunca, desde el cincuenta y tres. Tomás la tironeó hasta el otro lado, y la cocina se puso del color de la tela.
+La cortina de la cocina estaba corrida a un costado. De día no la había cerrado nunca, desde 1953. Tomás la tironeó hasta el otro lado, y la cocina se puso del color de la tela.
 
 * * *
 
@@ -36,7 +36,7 @@ Tomás la conoció de la televisión de la panadería, la de los marcianos. En p
 
 —La encomienda.
 
-La miró un momento a la cara. Le sacó la valija de la mano y la dejó en el pasillo, contra la pared.
+La hoja del chofer estaba desde el jueves en la mesa de la cocina, debajo del azucarero. Tomás la miró a la cara. Le sacó la valija de la mano y la dejó en el pasillo, contra la pared.
 
 Puso la pava otra vez. Sacó dos tazas de las de todos los días: la loza buena era para los que venían una vez. La física se sentó en la silla de la ventana, delante de la cortina cerrada con el sol afuera.
 
@@ -92,11 +92,11 @@ Ella anotó una fila nueva. Tomás le dejó tomar el té.
 
 —A principios de mes vino un caballero de la Armada. Retirado, dijo. Se sentó ahí donde está usted, y yo le dije que viniera usted. Sola.
 
-La lapicera se quedó quieta arriba de la planilla. La física sacó el teléfono, lo despertó con el pulgar y subió por la pantalla hasta algo que leyó, y siguió subiendo hasta otra cosa. Guardó el teléfono en el bolsillo de la campera. Del mismo bolsillo asomaba la punta de un sobre, y Tomás conoció la letra del sobre, porque era la suya.
+La lapicera quedó arriba de la planilla. La física sacó el teléfono, lo despertó con el pulgar y subió por la pantalla hasta algo que leyó, y siguió subiendo hasta otra cosa. Guardó el teléfono en el bolsillo de la campera. Del mismo bolsillo asomaba la punta de un sobre, y Tomás conoció la letra del sobre, porque era la suya.
 
 —¿Qué día? —dijo.
 
-—Un lunes. El segundo del mes.
+—El segundo lunes del mes.
 
 —¿Se quedó mucho?
 
@@ -132,23 +132,19 @@ Ya tarde, cuando él la creía dormida, ella habló desde el sillón.
 
 —Uno de los dos no estaba tirado. Estaba sentado contra algo grande. Recostado, como si hubiera esperado.
 
-Tomás se sentó en la cama. —Era un muchacho —dijo. El sillón crujió.
+—Era un muchacho —dijo él, sentado en la cama.
 
-—En su pueblo el mar se iba lejos. Me lo contaba en el galpón, mientras.
+—En su pueblo el mar se iba lejos —dijo Tomás—. Me lo contaba en el galpón, mientras.
 
-Se agarró del borde de la cama con las dos manos. —Me pidió ayuda en alemán. Yo me fui para atrás.
+—Me pidió ayuda en alemán —dijo, agarrado con las dos manos al borde de la cama—. Yo me fui para atrás.
 
-En la ladera el compresor cortó y volvió a arrancar. —Mi padre dijo que yo no había visto nada.
+—Mi padre dijo que yo no había visto nada. —Tomás soltó la cama—. Lo dejaron con la mano encima, señora. Encima de eso. Y la tierra.
 
-—Lo dejaron con la mano encima, señora. Encima de eso. Y la tierra.
+—Estaba vivo —dijo él—. Cuando nos fuimos, ese estaba vivo.
 
-La respiración de ella, en el comedor, era la de alguien despierto.
+La respiración de ella, en el comedor, era la de alguien despierto. El compresor siguió hasta la hora del último pronóstico, el que su padre escuchaba con la oreja pegada a la radio. Cuando paró, Tomás oyó el agua en los pilotes del muelle.
 
-—Estaba vivo. Cuando nos fuimos, ese estaba vivo.
-
-El compresor siguió hasta la hora del último pronóstico, el que su padre escuchaba con la oreja pegada a la radio. Cuando paró, Tomás oyó el agua en los pilotes del muelle.
-
-Hizo la cuenta como hacía la de un viaje, con lo que sabía. En el cincuenta y dos, los de la obra habían tardado la primavera entera en bajar con el túnel hasta la cueva, a pala y con un compresor sacado de la isla. Ahora tenían que sacar lo que se había caído en la boca, y atrás estaba el túnel viejo, entibado. Con dos máquinas y hombres pagados por día, la cuenta le dio días.
+Hizo la cuenta como hacía la de un viaje, con lo que sabía. En 1952, los de la obra habían tardado la primavera entera en bajar con el túnel hasta la cueva, a pala y con un compresor sacado de la isla. Ahora tenían que sacar lo que se había caído en la boca, y atrás estaba el túnel viejo, entibado. Con dos máquinas y hombres pagados por día, la cuenta le dio días.
 
 Se levantó antes del alba, a oscuras, y corrigió los relojes con la radio. El de bolsillo, que había andado toda la noche contra el pecho, estaba bien. Cuando la física se sentó en el sillón, con la manta sobre los hombros, Tomás le habló desde la puerta de la cocina.
 
@@ -156,9 +152,15 @@ Se levantó antes del alba, a oscuras, y corrigió los relojes con la radio. El 
 
 * * *
 
-El martes, pasado el mediodía, subieron a la huella para el colectivo de Chile, con la primera aguanieve en la cara. Iban al pueblo por pilas para la linterna y por pan.
+El martes amaneció con la primera aguanieve. La física se sentó a la mesa de la cocina sin sacarse la campera, abrió la planilla y escribió una línea larga con la letra apretada de las cuentas. Tomás la veía desde la mesada. Sin los anteojos no podía leerla, y los anteojos estaban en el aparador, donde los dejó.
 
-—¿Cuánto se tarda remando? —dijo ella.
+—Los minutos de ayer —dijo ella sin levantar la cabeza—. ¿Eran de reloj o de radio?
+
+—De radio.
+
+Ella subrayó algo. Al pie de la hoja escribió un número y lo encerró en un círculo.
+
+—¿Cuánto se tarda remando? —dijo.
 
 —Depende del viento.
 
@@ -166,19 +168,7 @@ El martes, pasado el mediodía, subieron a la huella para el colectivo de Chile,
 
 —¿Usted le tiene miedo al agua, señora?
 
-Ella se subió el cierre de la campera hasta el mentón. El colectivo apareció en la curva, y Tomás lo paró con el brazo, como lo paraban los de la costa.
-
-En la puerta del almacén de El Cruce al teléfono de la física le volvió la señal de golpe, y vibró varias veces seguidas en la mano. Mientras Tomás pedía las pilas, ella escribió una línea con los dos pulgares, rápido, y la mandó. Lo que leyó enseguida, algo que había entrado antes, la tuvo quieta al lado de la heladera de los lácteos hasta que el almacenero le preguntó si iba a llevar algo. Apagó el teléfono. Tomás pagó y le dio a ella la bolsa del pan.
-
-Volvieron en el de la tarde, el que iba para Chile. Ella miró la ventanilla empañada todo el camino, y en la huella bajó primero. En la casa dejó el pan en la mesada sin cortarlo y no se sacó la campera.
-
-En la mesa de la cocina sacó la planilla y escribió una línea larga con la letra apretada de las cuentas. Tomás la veía desde la mesada. Sin los anteojos no podía leerla, y los anteojos estaban en el aparador, donde los dejó.
-
-—Los minutos de ayer —dijo ella sin levantar la cabeza—. ¿Eran de reloj o de radio?
-
-—De radio.
-
-Ella subrayó algo. Al pie de la hoja escribió un número y lo encerró en un círculo. Tomás le llenó la taza. No le preguntó qué número era.
+Ella se subió el cierre de la campera hasta el mentón y volvió a la planilla. Tomás le llenó la taza. No le preguntó qué número era.
 
 Antes de que oscureciera llevó a la Chola en brazos por la costa hasta lo del vecino, del otro lado de la punta. La gata iba con las uñas clavadas en el pulóver.
 
@@ -190,7 +180,7 @@ El vecino la agarró contra el pecho. Hacía años que le llevaba y le traía re
 
 El vecino miró hacia la punta, para el lado del muelle de Tomás, donde estaba la lancha con su motor. —Los remos están en el galpón —dijo—. Uno tiene la pala rajada, pero rema igual.
 
-A la vuelta, la física estaba en la puerta con la bolsa del pan vacía en la mano.
+A la vuelta, la física estaba en la puerta con la planilla doblada en la mano.
 
 —¿Por qué no la suya? —dijo.
 
@@ -208,7 +198,7 @@ La casa quedó a oscuras arriba del camino de piedras, con la estufa tapada y lo
 
 —En este no entra ni un cajón de manzanas —dijo Tomás, mientras ella acomodaba las mantas en el fondo del bote.
 
-Remó pegado a la costa, al reparo de la ladera, despacio. El agua le mojaba los puños en cada palada y al rato dejó de sentirlos. Los hombros le dolieron y dejaron de dolerle, que era peor. La física iba sentada en la popa, de cara a él, con la bolsa contra el pecho.
+Remó pegado a la costa, al reparo de la ladera, despacio. El agua le mojaba los puños en cada palada y dejó de sentirlos. Los hombros le dolieron y dejaron de dolerle, que era peor. La física iba sentada en la popa, de cara a él, con la bolsa contra el pecho.
 
 A mitad de camino las nubes se abrieron. La luna salió entera y el Brazo se puso claro hasta la otra orilla, con el bote en el medio de lo claro. Tomás lo pegó a la piedra y levantó los remos. Arriba, la luz de la obra dejó la ladera, bajó al agua y fue para el lado de su muelle, y de ahí vino por la costa, buscando. La física se tapó con la manta hasta la cabeza. La luz pasó por la piedra, un poco más arriba de ellos, y siguió. Las nubes volvieron a cerrar.
 
