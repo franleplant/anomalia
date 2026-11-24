@@ -50,7 +50,7 @@ Era lo que ella les decía a los alumnos de primer año cada marzo, cuando algui
 
 —Los papeles, de día, acá. Foto, número, una línea en la planilla. Las piedras las llevo al TOF-SIMS de noche, una bandeja por noche.
 
-—¿De noche?
+—De noche ese equipo lo usan los estudiantes que no consiguieron turno, y vos hace rato que dejaste de ser estudiante.
 
 —De día lo tienen los que tienen proyecto.
 
@@ -102,13 +102,13 @@ Lucía se sacó el guante que le quedaba y lo dejó sobre la tapa de H-41.
 
 —La orden dice que no es catálogo. No dice que no se puede mirar.
 
-El técnico le mostró la línea con el dedo, sin leerla, como si el dedo alcanzara. Kreimer no dijo nada. Miraba el lacre.
+El técnico le mostró la línea con el dedo, sin leerla. Kreimer no dijo nada. Miraba el lacre.
 
 El técnico corrió el guante de la tapa, dobló las rodillas, levantó la caja con las dos manos y la subió al carrito. Le costó; Lucía calculó quince kilos, por lo menos, y algo adentro que no sonaba. Pasó una correa por encima y la ajustó dos agujeros.
 
 Kreimer leyó el formulario entero, que tenía una carilla. En el renglón de la custodia decía «asesor responsable del lote». Lo miró un rato, sacó una lapicera del saco y firmó con la misma O y la misma K que Lucía tenía al pie de sus dos tesis.
 
-—Que quede a mi nombre —dijo—. Así por lo menos sabemos dónde está.
+—Que quede a mi nombre —dijo—. Una caja que sale de un depósito con una orden de la gerencia no vuelve a aparecer en ninguna planilla, porque la orden se archiva en un edificio y el bulto viaja a otro, y a los diez años nadie sabe quién la tiene. Así por lo menos sabemos dónde está.
 
 Faltaba la firma de quien entregaba. Lucía recorrió el formulario de arriba abajo y después de abajo arriba: peso, destino, custodia, entrega. Buscó dónde iban el 0,11 y el frotis.
 
@@ -150,13 +150,11 @@ En la misma caja, envuelto en un diario de 1952, había un sobre con once hojas 
 
 De día, el TOF-SIMS era de los grupos con proyecto. De noche era de quien se anotara en la planilla de reservas, y Lucía se anotó el martes y el miércoles, en el turno que nadie quería.
 
-Empezó por las bandejas de la caja 1997-3 porque eran las más rápidas. Alguien había montado esas piedras en resina y las había pulido, y después nadie las había medido, o nadie lo había anotado. Cada pastilla tenía un número escrito con marcador en el canto. Eligió para empezar la catorce de la segunda bandeja, S-114, porque era la única que tenía algo que mirar: una roca clara de once milímetros por siete, con una inclusión gris oscura cerca del borde, de unos ochenta micrones.
+Empezó por las bandejas de la caja 1997-3 porque eran las más rápidas. Alguien había montado esas piedras en resina y las había pulido, y después nadie las había medido, o nadie lo había anotado. Cada pastilla tenía un número escrito con marcador en el canto. Eligió para empezar la 14 de la segunda bandeja, S-114, porque era la única que tenía algo que mirar: una roca clara de once milímetros por siete, con una inclusión gris oscura cerca del borde, de unos ochenta micrones.
 
 La tomó con la pinza, la metió en la precámara, dejó bajar el vacío y la pasó a la cámara. Sobre la mesa de la sala, la vibración sorda de las bombas de apoyo le llegaba a los codos. En la otra punta, el estudiante del Balseiro llevaba horas con sus obleas de silicio y no había dicho una palabra.
 
-Hizo primero un espectro de la superficie de la inclusión, para saber qué tenía delante. Había litio. Mucho, para una roca, y con la proporción equivocada: el litio siete y el litio seis daban 49 y no 12, que era lo que daba cualquier litio de la naturaleza.
-
-Lucía conocía ese número. Había reactivos de litio que salían de fábrica empobrecidos en litio seis y la etiqueta no lo decía; alguien, en 1997 o después, había limpiado esa pastilla con uno. Un reactivo mentiroso era el mejor problema que podía tener un catálogo: se nombraba, se anotaba y se seguía. Para estar segura corrió el haz al costado, sobre la resina, donde no había piedra. Ahí también había litio, y también daba 49. Lo que fuera había entrado con el pulido, por encima de todo. Escribió en el cuaderno: «Li superficial, 7/6 ≈ 49. Reactivo empobrecido, etiqueta no lo dice. Contaminación. Limpiar».
+Hizo primero un espectro de la superficie de la inclusión. Había litio, mucho para una roca y en una proporción que la naturaleza no daba, y el mismo litio en la resina de al lado, donde no había piedra. Lo había dejado el pulido: un reactivo empobrecido en litio seis, de los que salían de fábrica sin decirlo en la etiqueta. Un reactivo mentiroso era el mejor problema que podía tener un catálogo: se nombraba, se anotaba y se seguía. En el cuaderno quedó «Li superficial, 7/6 ≈ 49. Reactivo empobrecido, etiqueta no lo dice. Contaminación. Limpiar».
 
 —¿A cuántos grados está la platina? —preguntó el estudiante desde su punta.
 
@@ -166,7 +164,7 @@ Lucía conocía ese número. Había reactivos de litio que salían de fábrica e
 
 —Kelvin.
 
-El estudiante volvió a su silicio. Lucía barrió la inclusión con el cesio hasta comerse los primeros nanómetros, lo que hubiera puesto encima cualquier mano. Midió el blanco antes, volvió a la inclusión y midió el blanco después. El litio no estaba. Debajo de la contaminación quedaba la piedra, y la piedra tenía iridio.
+El estudiante volvió a su silicio. Lucía barrió la inclusión con el cesio hasta comerse lo que había dejado el pulido, y midió el blanco antes y después. El litio no estaba. Debajo de la contaminación quedaba la piedra, y la piedra tenía iridio.
 
 Lanzó un perfil en profundidad, que iba a tardar, y apoyó la lapicera en el cuaderno abierto para anotar el cráter. La lapicera tembló sobre el papel.
 
@@ -174,35 +172,17 @@ Por un segundo creyó que era su mano. Su padre había empezado así, con una la
 
 Apoyó la palma en la mesa y sintió debajo la bomba de apoyo, pareja. La lapicera seguía temblando. La dejó temblar.
 
-En la pantalla, el perfil empezó a bajar por la inclusión. Lucía había puesto en la ventana las dos masas del iridio, la ciento noventa y uno y la ciento noventa y tres, y esperaba dos líneas paralelas. Cuando una subía, la otra bajaba. Después al revés. Unas cuarenta veces en el primer micrón, cada par de capas de unos veinticuatro nanómetros, tan parejas que lo primero que buscó fue una falla del equipo. Revisó la corriente del haz y el vacío. Estaban bien. Una inestabilidad del haz hacía oscilar las señales, pero las dos juntas, para arriba y para abajo al mismo tiempo. Estas se turnaban.
+En la pantalla, el perfil empezó a bajar por la inclusión. Lucía había puesto en la ventana las dos masas del iridio, la ciento noventa y uno y la ciento noventa y tres, y esperaba dos líneas paralelas. Se turnaban: cuando una subía, la otra bajaba, unas cuarenta veces en el primer micrón, tan parejas que lo primero que revisó fue el haz. El haz estaba bien.
 
 A un alumno se lo habría dicho en dos frases. El iridio de cualquier roca de la Tierra traía sus dos isótopos mezclados en la misma proporción, la misma en un basalto que en un meteorito. Este venía en capas, una de cada uno, y nada que Lucía conociera en la naturaleza separaba isótopos en capas.
 
-Dividió el espesor de las capas de 191 por el de las de 193. Le dio 0,731. El iridio natural, mezclado, daba 0,593. Escribió las dos cifras una al lado de la otra: «0,731 / nat. 0,593».
+Dividió el espesor de las capas de 191 por el de las de 193. Le dio 0,731. Lo anotó al lado del iridio natural: «0,731 / nat. 0,593».
 
-Podía poner en la ficha «material terrestre, sin interés» y pasar a la pastilla siguiente. La regla era una bandeja por noche, y esa noche llevaba una pastilla. Cerró la sesión. El registro guardó la corrida con su usuario, letchart, y con la hora. La cifra quedó igual.
+Podía poner en la ficha «material terrestre, sin interés» y pasar a la pastilla siguiente. Cerró la sesión. El registro guardó la corrida con su usuario, letchart, y con la hora.
 
-Durmió cuatro horas. El miércoles llegó a la sala antes que el estudiante, con una idea simple: si la máquina mentía, tenía que mentir también con algo cuya respuesta Lucía supiera de memoria. En el cajón de los patrones del grupo había un trozo de alambre de iridio, comprado por catálogo años atrás para calibrar otra cosa. Lo montó en el mismo portamuestras, al lado de S-114, y le hizo el mismo perfil. Las dos masas bajaron juntas, paralelas, sin una sola capa. La relación entre ellas dio 0,592.
+Durmió cuatro horas. El miércoles montó al lado de S-114 un alambre de iridio del cajón de los patrones, y la máquina le dio 0,592, a una milésima del valor de tabla, sin una sola capa. Cambió el cañón, rehízo la calibración desde cero y abrió un cráter del otro lado de la inclusión: 0,729.
 
-Una milésima del valor de tabla. La máquina sabía medir iridio.
-
-Entonces cambió lo que podía cambiar sin tocar la piedra. Abrió un cráter nuevo del otro lado de la inclusión y anotó en el registro «cambio de emisor, cañón de Bi». Rehízo la calibración desde cero. La segunda corrida dio 0,729. Dos milésimas: lo que se movía cualquier medición entre un cráter y otro.
-
-El estudiante había llegado en algún momento. Se quedó parado junto a la mesa hasta que ella levantó la cabeza.
-
-—¿La vas a usar toda la noche?
-
-—Toda.
-
-—Tengo que entregar el viernes.
-
-—Yo tengo que entregar trescientas cuatro cajas.
-
-Él miró la planilla de reservas pegada en la puerta, donde el usuario de ella ocupaba dos noches seguidas, y no discutió. Juntó sus obleas en una caja de plástico y se fue sin saludar.
-
-Una bandeja por noche. Llevaba dos noches y una pastilla, y la pastilla no se iba.
-
-La tercera la lanzó con la sala vacía, en un tercer punto de la inclusión. Las bombas sonaban más fuerte sin nadie que hablara encima. Lucía no miró el perfil mientras bajaba. Miró el cuaderno, con las dos cifras anteriores, y cuando la pantalla dejó de moverse sacó del bolsillo del pantalón el cronómetro de su padre. Eran las diez y cuarenta y uno.
+Llevaba dos noches y una pastilla. La tercera corrida la lanzó con la sala vacía, en otro punto de la inclusión, y no miró el perfil mientras bajaba. Cuando la pantalla dejó de moverse, sacó del bolsillo del pantalón el cronómetro de su padre. Eran las diez y cuarenta y uno.
 
 0,731.
 

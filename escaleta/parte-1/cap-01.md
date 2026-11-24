@@ -93,7 +93,7 @@ Ninguna.
 
 ## Pistas
 - **RV-01** (vis. 2): la cifra idéntica tres veces; (vis. 1) la piedra «tibia al tacto» de 1953.
-- **RV-05** (vis. 1): Kreimer agrega las cajas de 1997 "ya que estás" y firma la custodia de H-41. Es la única señal de Kreimer del capítulo; nadie la subraya.
+- **RV-05** (vis. 1): Kreimer agrega las cajas de 1997 "ya que estás" y firma la custodia de H-41. Es la única señal de Kreimer del capítulo; nadie la subraya. En página (v17, alfa) la custodia la explica él: «Una caja que sale de un depósito con una orden de la gerencia no vuelve a aparecer en ninguna planilla […] y a los diez años nadie sabe quién la tiene.»; se cobra en cap-26 (H-41 en su escritorio).
 - **RV-03 / RV-08** (vis. 2): Raúl midió esta piedra y escribió "no cierra".
 - **RV-09** (vis. 1): el manuscrito alemán.
 - **PF-06** (contaminación): se sostiene media escena y cae para Lucía en la misma escena.
