@@ -139,7 +139,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Aeroparque | Aeroparque | el aeropuerto de la ciudad de Buenos Aires | cap-24 | |
 | la ruta 2 | la ruta 2 | Mar del Plata–Buenos Aires | cap-24 | en cifras (como «la ruta 226») |
 | la cámara de frío | la cámara de frío | la del ahumadero de Facundo: puerta de chapa del fondo de la cocina, palanca de liberación por dentro, lámpara estanca, truchas colgadas por la cabeza, mesa de acero, ventilador del evaporador | cap-25 | minúscula; Gastón la llama «una heladera» |
-| el auto de Facundo | el auto de Facundo | el que Lucía se lleva a Dina Huapi; huele a humo de leña de manzano | cap-25 | distinto de la camioneta de reparto blanca de cap-15 (A-1 de `cap-25-v5-continuidad.md`: o Facundo tiene los dos, o la beta lo cambia) |
+| el auto de Facundo | el auto de Facundo | el suyo, el de todos los días; el que Lucía se lleva a Dina Huapi; huele a humo de leña de manzano | cap-25 | Facundo tiene los dos vehículos (`decisiones.md` 2026-11-24, A-4 de la deriva de cap-25): este y la camioneta de reparto del ahumadero (cap-15, sin color en página). Las fichas que lo hagan manejar eligen uno, con su nombre |
 | el auto alquilado | el auto alquilado | el de Dekker, en el patio de ripio del ahumadero | cap-25 | sin marca ni patente en página |
 | *embedded* | *embedded* | la tarjeta integrada del teléfono de la empresa de Dekker | cap-25 | en cursiva (palabra inglesa, en boca de Dekker) |
 | el remisero | un remisero | el del aeropuerto de Bariloche que le presta el teléfono a Pedro | cap-25 | sin nombre; Pedro llega «en un remís con el cartel de la agencia en el vidrio de atrás» |
@@ -462,7 +462,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Erik Lagerström | Erik Lagerström | inspector de minas en Falun que, según Kreimer, le escribió a su hijo en 1688 que una galería siempre avisa antes de venirse abajo | cap-15 | INVENCIÓN NUESTRA (apócrifo de Kreimer, su único en página; el derrumbe de Falun de 1687 es HECHO); con diéresis en la o; reemplaza a Sävström (`decisiones.md` 2026-11-13, A-4) |
 | Falun | Falun | la mina de cobre de Suecia | cap-15 | sin tilde; solo en boca de Kreimer |
 | la cédula | la cédula (del juzgado) | la citación de Lucía a declaración indagatoria para el martes 4 de agosto, en el sobre de Mesa de Entradas | cap-15 | «una cédula del juzgado con su nombre a máquina»; P-509 |
-| la camioneta de reparto | la camioneta de reparto (de Facundo) | la que lleva a Lucía al mirador | cap-15 | en cap-15 no se dice el color (el «blanca» es del texto archivado); distinta del auto de Facundo de cap-25 |
+| la camioneta de reparto | la camioneta de reparto (de Facundo) | la del ahumadero; la que lleva a Lucía al mirador | cap-15 | en cap-15 no se dice el color (el «blanca» es del texto archivado); distinta del auto de Facundo de cap-25: Facundo tiene los dos (`decisiones.md` 2026-11-24, A-4) |
 | la figura 3 (de la heladera) | la figura 3 | la figura 3 de los portales, impresa, en la heladera de Gastón con el imán de una pizzería (P-508) | — | fichas de cap-10 y cap-15 (que escriben «la figura tres»); grafía como «la figura 3» de cap-05: minúscula y cifra |
 | material Z | material Z; Z | el objeto en las notas de Richter (HS-10) | epígrafe de cap-08 | «material Z» en minúscula, Z sola en mayúscula y sin comillas; el nombre es del técnico («El técnico lo llama Z»); Richter lo presenta como «Catalizador recuperado de un submarino.» |
 | el técnico (notas de Richter) | el técnico | Vogel con su identidad argentina (HS-10) | epígrafe de cap-08 | nunca se nombra en los epígrafes; «el técnico que manda la Aeronáutica» |
@@ -672,7 +672,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Prefectura | Prefectura | la que cierra el puerto con viento | cap-15 | mayúscula, sin artículo en boca de Ramón |
 | *Victoria* | la *Victoria* | la excursión con almuerzo que ofrece la agencia de la costanera | cap-15 | cursiva (nombre de barco) |
 | el inalámbrico | el inalámbrico | el teléfono fijo de la cocina del ahumadero | cap-15 | |
-| la camioneta de reparto | la camioneta de reparto (de Facundo) | blanca, sin nada pintado | cap-15 | |
+| la camioneta de reparto | la camioneta de reparto (de Facundo) | la del ahumadero | cap-15 | duplicada de la fila de arriba; el color no está en página (el «blanca, sin nada pintado» era del texto archivado); distinta del auto de Facundo de cap-25 (`decisiones.md` 2026-11-24, A-4) |
 | usuario de invitado | un usuario de invitado | el que le dieron a Gastón, «que lee y no escribe» | cap-15 | |
 | la de la tele | «la de la tele» | cómo llaman a Lucía (Ramón, la caja de Mesa de Entradas) | cap-15 | en la caja, entre paréntesis: «Etchart», «(la de la tele)»; Ramón: «la de la tele, la de la piedra» |
 | Los Coihues | Los Coihues | Villa Los Coihues, la cabaña de cap-09 | cap-09 | en cap-15, «el sábado de Los Coihues» (el sábado 9/5) |
