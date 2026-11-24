@@ -1,26 +1,26 @@
 # Estado de los hilos después de cap-04
 
-Foto del estado del libro **después de cap-04** («Disculpe, capitán»), sobre el texto cerrado en `capitulos/cap-04.md` (v10, ficha de la tercera reescritura del 2026-11-05; rehecha después de la deriva de cap-04 en `decisiones.md`, que corrigió el capítulo en M-1 a M-5, N-1 y N-2). Solo lo que está en página; lo que todavía no se reveló no entra.
+Foto del estado del libro **después de cap-04** («Disculpe, capitán»), sobre el texto cerrado en `capitulos/cap-04.md` (v10, ficha de la tercera reescritura del 2026-11-05; rehecha después de la deriva de cap-04 en `decisiones.md`, que corrigió el capítulo en M-1 a M-5, N-1 y N-2). **Recierre de la alfa (2026-11-23), sobre v16:** ítem 5 de `informes/plan-revision.md` (apertura en el café, la cuenta del té cortada, fuera el repaso de la vereda, cierre en la línea de Lucía) y correcciones de forma (v13, v15); los cambios están en las filas de abajo y en A-21 a A-25. Las fotos de cap-05 en adelante no se reescriben. Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | Sin uso y sin tiempo perdido en página. La astilla viaja con el cinturón puesto; en el porche Pedro dice «Está tibia.» y la cifra la mide Lucía: 9,7 contra 6,2 de la baranda: «Tres grados y medio»; «Una piedra no tiene de dónde sacar calor.» Nadie la toca. Javier «la busca con la mano» desde que la vio (Rosa) | 0 |
+| H-01 El objeto y sus reglas | Sin uso y sin tiempo perdido en página. La astilla viaja con el cinturón puesto; en el porche Pedro dice «Está tibia.» y la cifra la mide Lucía: 9,7 contra 6,2 de la baranda: «Una piedra no tiene de dónde sacar calor»; «Y está tres grados y medio arriba.» Pedro, a «¿Y qué es?»: «—No sé.» Nadie la toca. Javier «la busca con la mano» desde que la vio (Rosa) | 0 |
 | H-02 La bitácora | Sin mover | 2 |
 | H-03 El topo | Sin mover en página (Kreimer no aparece). Constituyentes devuelve el martes 28 | 1 |
 | H-04 La galería y Tomás | Sin mover | 4 |
-| H-05 La Custodia y la extracción | Se mueve: el hombre de la escalera abrió con llave; Basualdo: «Esos son de Informaciones.»; Olaciregui llama al mediodía, sabe de la casa por Malena, ofrece pagar Los Tilos y deshacer el boleto, «Guardá ese cuaderno»; un sedán blanco sigue a Pedro desde Neuquén. Nadie en página dice quién mandó a nadie | 0 |
+| H-05 La Custodia y la extracción | Se mueve: el hombre de la escalera abrió con llave (dicho en una oración al abrir); Basualdo: «Esos son de Informaciones.»; Olaciregui llama al mediodía, sabe de la casa por Malena, ofrece pagar Los Tilos y deshacer el boleto, «Guardá ese cuaderno»; un sedán blanco sigue a Pedro desde Neuquén. Nadie en página dice quién mandó a nadie | 0 |
 | H-06 Wade Meridian | No empezó | — |
 | H-07 El Umbral | No empezó | — |
 | H-08 La cortina de Hitler | Epígrafe de cap-04 (memo serial 17: el perfil de Vogel, Lüderitzbucht, el otro nombre, «farther south than anyone looks»); la página no la toca | 0 |
 | H-09 Raúl y 2003 | Sin mover | 1 |
-| H-10 Pedro y la Armada | Se mueve: el café de los retirados (la mesa se cierra; «Lo de Freire se vende, dicen.»), Basualdo, Informaciones como «la casa que Pedro había servido en los noventa»; no va a la guardia de la Base; el Centro Naval; la oferta «entre marinos» rechazada; la primera mentira a su mentor | 0 |
+| H-10 Pedro y la Armada | Se mueve: el café de los retirados (la mesa se cierra; «Lo de Freire se vende, dicen.»), la Base al norte con «el galpón de los buzos» y Pedro de cara a la banquina, Basualdo, Informaciones como «la casa que Pedro había servido en los noventa»; no va a la guardia de la Base; el Centro Naval; la oferta «entre marinos» rechazada; la primera mentira a su mentor | 0 |
 | H-11 La Anomalía | Sin mover (no se nombra) | 1 |
 | H-12 Hanna y los nombres | Tenue: Javier habla de noche «Cosas del servicio. Algunas en alemán.» (dicho a Olaciregui) | 0 |
 | H-13 La ley | No empezó | — |
 | H-14 La mujer de la bahía | Sin mover | 4 |
-| H-15 La guardia | Tenue: Javier saluda a Rosa con la mano a una gorra «Como si yo fuera de la guardia»; en el casamiento de Pedro se quedó parado al lado de la ventana del salón, la del lado del mar: «desde ahí se veía el agua» | 0 |
+| H-15 La guardia | Tenue: Javier le hace la venia a Rosa, «Como si yo fuera de la guardia»; en el casamiento de Pedro estuvo parado al lado de la ventana del salón, la del lado del mar: «desde ahí se veía el agua» | 0 |
 | H-16 Los epígrafes | Epígrafe de cap-04 en página | 0 |
 
 ## Facciones
@@ -38,7 +38,7 @@ Foto del estado del libro **después de cap-04** («Disculpe, capitán»), sobre
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Pedro Freire | Actúa en cada escena: cambia el cilindro, busca al hombre a cara descubierta (y hace ruido), vende la casa del abuelo, miente al escribano («Sí»), rechaza la plata de su mentor («No.»), le calla la escalera, le miente con datos de más, falta por primera vez al domingo, viaja con la astilla, sigue a una desconocida hasta su casa. Sigue la cuenta del padrino un paso y la deja | En su lugar (mentor ya mentido; hijo que pregunta) |
+| Pedro Freire | Actúa en cada escena: cambió el cilindro (fuera de escena, a las ocho), busca al hombre a cara descubierta (y hace ruido), vende la casa del abuelo, miente al escribano («Sí»), rechaza la plata de su mentor («No.»), le calla la escalera, le miente con datos de más, falta por primera vez al domingo, viaja con la astilla, sigue a una desconocida hasta su casa. Sigue la cuenta hasta «Malena se lo había contado al padrino» y la deja | En su lugar (mentor ya mentido; hijo que pregunta) |
 | Ernesto Olaciregui | Cariño de verdad y presión sin marca: los alfajores, el casamiento, la nena, las dos manos encima, la oferta que no vence; contesta Zubiría con una anécdota; fuera de las fotos del centenario | En su lugar (vis. 2 de RV-10) |
 | Lucía Etchart | Desde afuera y de noche: la cadena, no lo deja pasar; él dice que está tibia y ella sospecha una calefacción y mide sin tocar; dice la cifra y la cuenta; pregunta por el papel de Zubiría | En su lugar; cap-05 sigue la misma noche |
 | Javier Freire | Dormido; la foto de Amparo boca abajo en la falda; la frase del lunes a las 22.35 | En su lugar |
@@ -50,9 +50,9 @@ Foto del estado del libro **después de cap-04** («Disculpe, capitán»), sobre
 ## Lo que el lector ya vio de la historia secreta
 
 - Todo lo de las fotos de cap-00 a cap-03.
-- El hombre de la escalera abrió la puerta del patio con llave; tenían una Pedro, Malena y Javier, cuya llave guarda la administración de Los Tilos.
+- El hombre de la escalera abrió la puerta del patio con llave; tenían una Pedro, Malena y la administración de Los Tilos, que guarda la de Javier.
 - Según Basualdo, el hombre es de Informaciones, la casa en la que Pedro sirvió en los noventa.
-- Olaciregui sabía por Malena que la casa se vendía, y por lo tanto que el domingo a la noche quedaba vacía; llamó a Pedro el mismo mediodía del café sin preguntarle por el café; ofrece pagar Los Tilos «sin que nadie firme nada» y deshacer la venta; le pide que guarde el cuaderno de Rosa; sobre Zubiría contesta que «los de la guerra eran retratos».
+- Olaciregui sabía por Malena que la casa se vendía (que por eso sabía que el domingo a la noche quedaba vacía, la página ya no lo dice: lo deduce el lector); llamó a Pedro el mismo mediodía del café y en el té no le preguntó por el café (Pedro no lo registra); ofrece pagar Los Tilos «sin que nadie firme nada» y deshacer la venta; le pide que guarde el cuaderno de Rosa; sobre Zubiría contesta que «los de la guerra eran retratos».
 - Javier dijo «El chico guardó la astilla» con la palabra que Pedro no le había dicho a nadie.
 - Un sedán blanco sigue a Pedro en la ruta.
 - La astilla está tibia (Pedro) y tres grados y medio más caliente que el aire (Lucía).
@@ -72,11 +72,11 @@ Foto del estado del libro **después de cap-04** («Disculpe, capitán»), sobre
 
 Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-03 siguen en sus fotos.
 
-- **Pedro** (cap-04): «Este tiene cara de legajo.» / «Le hago caso a todo. Ese es el problema.» / «En el auto. Primero esto. Está tibia.» / «A lo del Tito Garmendia, el de mi promoción. Lo operaron de la cadera y está solo en Punta Alta, en la Humberto Primo, a dos cuadras de la plaza.» Coincide: el dato al final, la ironía por lo bajo, los datos de más cuando miente; se para con la puerta a la vista y se sienta contra la pared. Sin «Negativo» (cortado en v5: ya hay un «Afirmativo» en cap-02; racionado). Sin «carallo».
+- **Pedro** (cap-04): «Este tiene cara de legajo.» / «Le hago caso a todo. Ese es el problema.» / «En el auto. Primero esto. Está tibia.» / «A lo del Tito Garmendia, el de mi promoción. Lo operaron de la cadera y está solo en Punta Alta, en la Humberto Primo, a dos cuadras de la plaza.» Coincide: el dato al final, la ironía por lo bajo, los datos de más cuando miente; se para con la puerta a la vista y se sienta contra la pared. Sin «Negativo» (cortado en v5: ya hay un «Afirmativo» en cap-02; racionado). Sin «carallo». Alfa: a «¿Y qué es?», «—No sé.» (antes «Por eso vine»): el dato seco, en su registro.
 - **Olaciregui** (cap-04): «Tu viejo, en tu casamiento, no se quiso sentar en la mesa de los oficiales» / «Esas cosas se deshacen.» / «Guardá ese cuaderno, Pedro. Lo que dice un viejo de noche no es para que lo lea cualquiera.» Coincide: «tu viejo», «la nena», tutea, baja la voz («Olaciregui bajó la voz.»), las dos manos, sin diminutivos. No cita a los clásicos ni nombra la Patria (NOTA, no alerta).
 - **Basualdo** (cap-04): «Los papeles, capitán. Las caras no se archivan.» / «Usted no me preguntó nada.» Coincide con su voz de origen (que ya cita esta línea).
 - **Rosa** (cap-04): «Mi hijo, su papá está agitado desde que usted le mostró esa piedra.» / «Yo pongo lo que dicen, mi hijo. No le cambio nada.» Coincide: «mi hijo», la birome verde, la hora solo dentro de la entrada del cuaderno. Sin guaraní (NOTA).
-- **Lucía** (cap-04, vista por Pedro): «Qué tranquilidad. Tengo la estufa prendida y la puerta abierta. Dígame rápido qué es lo otro.» / «Una piedra no tiene de dónde sacar calor.» Coincide: unidades, cifras dichas dos veces, humor mordaz con miedo («Qué tranquilidad»); sin cronómetro (no es su punto de vista).
+- **Lucía** (cap-04, vista por Pedro): «Qué tranquilidad. Tengo la estufa prendida y la puerta abierta. Dígame rápido qué es lo otro.» / «Y está tres grados y medio arriba.» Coincide: unidades, cifras dichas dos veces, humor mordaz con miedo («Qué tranquilidad»); sin cronómetro (no es su punto de vista).
 - **El de la punta** (sin nombre): «Acá capitán le dice cualquiera, capitán».
 - **La administradora**: «Con esto queda al día, don Pedro.»
 
@@ -85,18 +85,18 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-03 s
 | motivo | dónde apareció | estado |
 |---|---|---|
 | testigo | Javier de pie toda la fiesta junto a la ventana del lado del mar, «desde ahí se veía el agua»; Olaciregui pide no salir en las fotos del centenario, «uno sale en las fotos de los otros, de fondo»; la mesa del café que oye todo y lo pasa | se carga |
-| grabación | el cuaderno de Rosa («Yo pongo lo que dicen»); la libreta con la patente; el escribano lee el boleto en voz alta; «Las caras no se archivan.» / «Entonces estará en algún legajo.» | se carga |
+| grabación | el cuaderno de Rosa («Yo pongo lo que dicen»); la libreta con la patente; el escribano lee la cláusula de arrepentimiento; «Las caras no se archivan.» / «Entonces estará en algún legajo.» | se carga |
 | memoria | «Decile que pregunté por él. Aunque no sepa quién soy.» / «No sabe quién soy yo.»; la palabra astilla que vuelve en boca del padre | se carga |
-| silencio | la mesa se calla; «Usted no me preguntó nada.»; Pedro no le cuenta la escalera a Olaciregui y no termina la cuenta; Malena no contesta; Olaciregui no pregunta por el café | se carga (pieza central) |
-| guardia | Javier saluda a Rosa como a la guardia; Pedro espera frente a la barrera con el motor apagado; la guardia de la Base, descartada | se carga (tenue) |
+| silencio | la mesa se calla; «Usted no me preguntó nada.»; Pedro no le cuenta la escalera a Olaciregui y no termina la cuenta; Malena no contesta; Olaciregui no pregunta por el café (la página no lo subraya) | se carga (pieza central) |
+| guardia | Javier le hace la venia a Rosa como a la guardia; Pedro espera frente a la barrera con el motor apagado; la guardia de la Base, descartada; el galpón de los buzos, al que Pedro no mira | se carga (tenue) |
 | relojes | solo la hora del cuaderno («20/4, 22.35») y «a la hora justa» de Olaciregui; sin relojes en escena | quieto (bien: rota después de cap-03) |
-| manos | la palma despellejada y la mano izquierda; las dos manos de Olaciregui, el anillo flojo; Rosa se toca la muñeca; la mano de Javier sobre la foto y la que busca la astilla; la mano a la gorra; Lucía mide «sin la mano», las manos en los bolsillos | se carga mucho: rotar en cap-05 |
+| manos | la palma despellejada y el nudo desatado con la izquierda; las dos manos de Olaciregui, el anillo flojo; Rosa se toca la muñeca; la mano de Javier sobre la foto y la que busca la astilla; la venia; Lucía mide «sin la mano» | se carga (menos que en v10): rotar en cap-05 |
 
 **Lugares, detalles ya usados (rotar).**
-- Casa del Puerto: la puerta del patio, el canto a la altura de la cerradura, las baldosas, el cajón de los cubiertos. Ferretería de la esquina.
-- Café de los suboficiales (frente al puerto, entre la banquina de los pescadores y la Base): olor a gasoil y fritura, la tele con un partido sin sonido, la mesa larga del fondo, el café en vaso; la vereda con el viento del mar y la Base al norte sobre la escollera; las lanchas amarillas.
-- Escribanía: el poder, las copias selladas (sin descripción del lugar).
-- Confitería del Centro Naval: ventanales a las amarras del Puerto Deportivo, la mesa del fondo contra la pared, la azucarera, el té con leche, el mozo, pago con billetes.
+- Casa del Puerto: solo nombrada (el cilindro nuevo de la puerta del patio). Desde la alfa no hay escena en la casa: el destornillador, las baldosas, el cajón de los cubiertos y la ferretería quedan libres.
+- Café de los suboficiales (frente al puerto, entre la banquina de los pescadores y la Base): olor a gasoil y fritura, la tele con un partido sin sonido, la mesa larga del fondo, el café en vaso; la vereda con el viento del mar y la Base al norte sobre la escollera, con el galpón de los buzos.
+- Escribanía: la cláusula leída (sin descripción del lugar).
+- Confitería del Centro Naval: ventanales a las amarras del Puerto Deportivo, la mesa del fondo contra la pared, el té, el mozo, pago con billetes (la azucarera y la leche salieron en v13).
 - Los Tilos: la pantalla y el sello de la administradora; el pasillo; la pieza con la silla vuelta hacia la ventana «del lado donde estaría el mar»; la mesa de luz; el estacionamiento.
 - Departamento de Pedro: el bolso armado al lado de la puerta.
 - La ruta: un hotel de la ruta en Neuquén con el auto bajo la ventana; la estación de Piedra del Águila, el surtidor de enfrente.
@@ -121,7 +121,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-03 s
 
 ## Agencia
 
-Pedro empuja de punta a punta: cambia la cerradura, va a buscar al hombre, vende, rechaza, miente, viaja y golpea una puerta. Reacciona a Rosa y a Olaciregui, pero cada escena termina en un acto suyo. Lucía, en el porche, decide medir. Sin alerta (cap-03 también empujó).
+Pedro empuja de punta a punta: ya cambió la cerradura cuando abre el capítulo, va a buscar al hombre, vende, rechaza, miente, viaja y golpea una puerta. Reacciona a Rosa y a Olaciregui, pero cada escena termina en un acto suyo. Lucía, en el porche, decide medir. Sin alerta (cap-03 también empujó).
 
 ## Tema: hablar o callar
 
@@ -147,7 +147,7 @@ Pedro empuja de punta a punta: cambia la cerradura, va a buscar al hombre, vende
 | Susana Lombardi de Etchart | cap-03, escena 4 (en cap-04, solo «la estufa de mi madre») |
 | la astilla | cap-04, escena 4 (sobre el pañuelo, en la baranda del porche) |
 | el recibo de 1945 («el papel» de Zubiría) | cap-04, escena 4 (en el auto de Pedro; no entra en página) |
-| el cilindro viejo y su llave | cap-04, apertura (cajón de los cubiertos de la casa del Puerto) |
+| el cilindro nuevo de la puerta del patio | cap-04, apertura (nombrado; el viejo ya no está en página) |
 | la llave nueva de la casa del Puerto | cap-04, apertura (con Pedro; el comprador se la deja hasta la escritura) |
 | el boleto y la seña | cap-04, escena 1 y escena 3 (recibo sellado de Los Tilos) |
 | el cuaderno azul de Rosa y la birome verde | cap-04, escena 3 |
@@ -159,7 +159,7 @@ Pedro empuja de punta a punta: cambia la cerradura, va a buscar al hombre, vende
 | S-114 (lámina con cuatro pozos), S-114-B, el pendrive, la carpeta gris | cap-03 |
 | la lata con el atado y el manual | cap-02 (ropero de Javier) |
 | el cronómetro de Raúl, H-41 | cap-01 |
-| la casa del Puerto | cap-04, apertura |
+| la casa del Puerto | cap-04, apertura (nombrada); en escena, cap-02 |
 | el café de los suboficiales | cap-04, escena 1 |
 | la confitería del Centro Naval | cap-04, escena 2 |
 | Los Tilos | cap-04, escena 3 |
@@ -170,12 +170,12 @@ Capítulos desde el último respiro: 0 (la anécdota del busto del almirante; el
 
 ## Apertura y cierre
 
-- **Apertura:** en acción: el cilindro con el destornillador del abuelo.
-- **Cierre:** revelación: la cifra y la cuenta de Lucía, «Una piedra no tiene de dónde sacar calor.»; última oración: «Volvió a apuntar y leyó el mismo número.» (acción de ella dentro de su parlamento; la ficha pedía que la última línea fuera de Lucía: lo es, con la acción al final).
+- **Apertura:** en acción: Pedro entra al café de los suboficiales (la cerradura cambiada, en la misma oración).
+- **Cierre:** revelación: la cuenta y la cifra de Lucía, dichas una sola vez; última oración: «Y está tres grados y medio arriba.» (parlamento de ella, sin narración después, como pedía la ficha).
 
 ## AJUSTA (para las fichas futuras)
 
-Sobre v10. Retoma los AJUSTA de `borradores/parte-1/cap-04-v3-continuidad.md`. A-1 a A-14 ya tienen decisión en `decisiones.md` (entrada de la deriva de la tercera reescritura de cap-04); abajo, cada uno con lo decidido. v7 a v10 aplicaron las correcciones M-1 a M-5, N-1 y N-2 (la cuenta de cap-02 es «Esa madrugada, al pie de la escalera»; «describir a uno de ellos»; Javier junto a la ventana del lado del mar; la cláusula del lado del vendedor; sale el sin una marca de v6; «—No la toqué.»; «Primero esto. Está tibia.»), más forma (el mensaje a Malena en línea, «Centro» sin «Atómico»).
+Sobre v10. Retoma los AJUSTA de `borradores/parte-1/cap-04-v3-continuidad.md`. A-1 a A-14 ya tienen decisión en `decisiones.md` (entrada de la deriva de la tercera reescritura de cap-04); abajo, cada uno con lo decidido. v7 a v10 aplicaron las correcciones M-1 a M-5, N-1 y N-2 (la cuenta de cap-02 es «Esa madrugada, al pie de la escalera»; «describir a uno de ellos»; Javier junto a la ventana del lado del mar; la cláusula del lado del vendedor; sale el sin una marca de v6; «—No la toqué.»; «Primero esto. Está tibia.»), más forma («Centro» sin «Atómico»; el mensaje a Malena, en línea en v10, va desde la alfa en bloque citado, como pide la hoja de estilo).
 
 - **A-1. La foto de Lucía en la nota de Malena:** «Era la cara de la foto de la nota de Malena.» Decidido: `personajes.md` (Lucía, Aspecto) ya dice que el pelo corto sale de esa foto.
 - **A-2. «Me caí.»** Lucía le vio la palma derecha en carne viva. Decidido: cap-05 lo cobra (cuando Pedro dice en una línea de parte que alguien entró, ella le mira la mano derecha y no dice nada, o media línea; Pedro no la corrige).
@@ -186,8 +186,8 @@ Sobre v10. Retoma los AJUSTA de `borradores/parte-1/cap-04-v3-continuidad.md`. A
 - **A-7. El primer domingo que falta:** el 26/4. Antes no faltó nunca. Cap-11 y cap-18 cuentan los domingos desde ahí.
 - **A-8. La promesa a Rosa:** «—No la traigo más.» y «Tampoco se la lleve lejos, entonces. Él la busca con la mano.» Toda ficha que vuelva a poner la astilla delante de Javier rompe la promesa y lo tiene que saber.
 - **A-9. Lucía piensa en calor antes de medir** («Si es una piedra que viene de una calefacción»). Resuelto en el capítulo (M-2): Pedro dice antes «Primero esto. Está tibia.» La tibieza la dice él, el imposible lo mide ella. Cap-05 no tiene que unirla con el asiento 88; esa unión sigue siendo de cap-07.
-- **A-10. Una llave, no tres.** «Pedro se quedó con la llave vieja en la palma y contó quién más tenía una.» El progreso de P-159 es una llave y una cuenta de personas.
-- **A-11. Lo que Pedro registra del té.** En la vereda, solo que Olaciregui no le preguntó por el café y lo llamó al mediodía. Que el padrino sabía que la casa quedaba vacía el domingo a la noche está solo en la pausa, sin terminar. Que Olaciregui ofreció «Lo atrasado» sin que Pedro nombrara la deuda, Pedro no lo nota. Cap-30 no puede dar ninguna de las dos cosas por pensada en cap-04.
+- **A-10. Una llave, no tres.** (Alfa: ya no hay llave vieja en la palma.) «Llave tenían él, Malena desde los veranos, y la administración de Los Tilos, que guardaba la de su padre en un sobre con los papeles de los residentes.» El progreso de P-159 es una cuenta de personas.
+- **A-11. Lo que Pedro registra del té.** (Reemplazado por A-21.) Ni el repaso de la vereda ni que el padrino sabía que la casa quedaba vacía están ya en página. Que Olaciregui ofreció «Lo atrasado» sin que Pedro nombrara la deuda, Pedro no lo nota. Cap-30 no puede dar ninguna de las dos cosas por pensada en cap-04.
 - **A-12. Pedro y Basualdo se conocen de los noventa** («le había subido carpetas a la oficina más de una vez»). En cap-18 Basualdo lo trata como al oficial al que le llevaba papeles.
 - **A-13. Pedro sirvió en «la casa» y no reconoció al hombre.** Decidido: nunca coincidieron (Pedro dejó el Servicio a fines de los noventa; Ibarra entró a Informaciones en 2001). Ninguna ficha los pone juntos en Informaciones.
 - **A-14. Olaciregui, en la comisión del centenario y fuera de las fotos** («había pedido, por escrito, que no lo sacaran en ninguna foto»). Nueva fila P-163 en el ledger, con pago sin fijar (candidato: la foto de Malena con Caroline, Parte Tres). Ninguna ficha lo muestra posando en fotos institucionales del acto de octubre.
@@ -196,7 +196,12 @@ Sobre v10. Retoma los AJUSTA de `borradores/parte-1/cap-04-v3-continuidad.md`. A
 - **A-17 (nueva). Olaciregui dice «La oferta no vence».** La oferta de P-049 queda abierta en página; cap-18 (la cuota de mayo pagada por «un señor muy amable») la cobra sin que nadie la renueve.
 - **A-18 (nueva). Lucía y Pedro ya se vieron la cara; ella sale en medias, con la campera de la calle, la estufa prendida, la puerta abierta; el papel de Zubiría quedó en el auto, media cuadra más allá; llueve.** Cap-05, escena 1, continúa sin corte desde ahí.
 - **A-19 (nueva, v10). «Esa madrugada, al pie de la escalera» fija dónde y cuándo hizo Pedro la primera cuenta (madrugada del lunes 20, cap-02).** Cap-30, si termina la cuenta, parte de ahí y del té, no de un domingo sentado en el escalón.
-- **A-20 (nueva, v10). La cláusula de arrepentimiento es del lado del vendedor** («si el vendedor se echaba atrás, devolvía la seña doblada»): deshacer la venta le cuesta a Pedro la seña doblada, que ya gastó en Los Tilos. P-140, P-158 y cap-11 cuentan con eso.
+- **A-20 (nueva, v10; alfa).** La cláusula queda en «la seña doblada para el que se echara atrás»; la página sigue cobrándosela a Pedro en el té: «Deshacerlo era devolver la seña doblada», la seña que ya gastó en Los Tilos. P-140, P-158 y cap-11 cuentan con eso.
+- **A-21 (nueva, alfa). Lo que Pedro registra del té y del día.** La cuenta se corta en «Malena se lo había contado al padrino.» / «Pedro las miró y no siguió la cuenta.»; salen *El padrino sabía que el domingo a la noche la casa quedaba vacía* y el repaso de la vereda (que Olaciregui no le preguntó por el café y lo llamó al mediodía). La llamada del mediodía y la ausencia de la pregunta quedan en página sin comentario, del lado del lector (RV-10, P-107, P-153). Cap-18 y cap-30 no pueden dar por pensado en cap-04 nada de eso; `quien-sabe-que.md` (filas de cap-04) ya está alineado.
+- **A-22 (nueva, alfa). Cap-30 dice *Esa tarde, en la vereda, Pedro había dejado una cuenta por la mitad.*** La cuenta se deja en la mesa del Centro Naval, no en la vereda (la escena del té ya no tiene vereda). No rompe el pago; en la próxima pasada de cap-30, *Esa tarde, en el Centro Naval* o equivalente (A-1 de `borradores/parte-1/cap-04-v15-continuidad.md`).
+- **A-23 (nueva, alfa). El cilindro.** La apertura es el café: el cilindro nuevo está puesto «desde las ocho»; salen el destornillador del abuelo, la ferretería de la esquina, la llave vieja en la palma y el cilindro viejo en el cajón de los cubiertos. Ninguna ficha posterior puede recuperar esos objetos como vistos; la cronología del lunes 20 ya está corregida.
+- **A-24 (nueva, alfa). El galpón de los buzos, en cap-04.** «Al norte, sobre la escollera, se veía la Base, y en la Base el galpón de los buzos. Pedro se puso de cara a la banquina.» Progreso tenue de RV-10 / P-189 antes de cap-18: el galpón ya está nombrado; cap-18 (*El galpón de buzos quedaba a la izquierda*) ya no es la primera vez y el gesto de no mirarlo se repite (eco buscado, no deriva).
+- **A-25 (nueva, alfa). «—No sé.»** A «¿Y qué es?», Pedro dice que no sabe qué es la astilla. Cap-05 parte de ahí: él no le ofrece explicación.
 
 ## Para el próximo capítulo
 
@@ -205,4 +210,4 @@ Sobre v10. Retoma los AJUSTA de `borradores/parte-1/cap-04-v3-continuidad.md`. A
 - Pedro le dijo a Olaciregui que está en Bahía Blanca / Punta Alta; se fue el miércoles 22 y faltará el domingo 26 a Los Tilos; Malena no contestó. El sedán blanco no apareció en Bariloche.
 - El hombro de Pedro ya no se nombra en cap-05 (ficha de cap-04, beat 1).
 - No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-04.md`; las manos se cargaron mucho en cap-04: rotar.
-- Anclas de cap-04 en el ledger, cotejadas con v10 (todas presentes; la cita de v6 (sin una marca) de la nota de progreso de P-159 se corrigió): P-049, P-114, P-121, P-140 (progreso), P-148, P-157, P-158, P-160, P-161, P-163 (nueva). Pagadas: P-153, P-154. Progresos sin ancla nueva: P-002, P-011, P-012, P-041, P-056, P-079, P-081, P-107, P-141, P-145, P-159. P-115 sale de cap-04.
+- Anclas de cap-04 en el ledger, cotejadas con v16 (`libro.py siembras`: 0 perdidas): P-049, P-114, P-121, P-140 (progreso), P-148, P-157, P-158 (ancla alineada: «Después preguntó si el señor Javier Freire estaba en condiciones.»), P-160, P-161, P-163. Pagadas: P-153, P-154. Progresos sin ancla nueva: P-002, P-011, P-012, P-041, P-056, P-079, P-081, P-107, P-141, P-145, P-159, P-189 (nuevo en la alfa). P-115 sale de cap-04.
