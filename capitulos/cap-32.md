@@ -34,7 +34,7 @@ Lucía giró en el banco hacia popa. Tomás tenía la mano en la caña del fuera
 
 —¿Y para qué lo voy a mirar, si lo oigo? Mientras ande por los rodillos, el malacate tira parejo. Cuando pise la chapa va a cambiar de ruido, señora.
 
-Pedro siguió con los hombres. Toda la vida había tomado él las marcaciones, en el puente y en una lancha de goma. Esa noche el rumbo lo daba Tomás, de oído.
+Toda la vida había tomado Pedro las marcaciones, en el puente y en una lancha de goma. Esa noche el rumbo lo daba Tomás, de oído.
 
 Pasó la primera hora. El de casco amarillo que había caído estaba todavía de rodillas en la ladera, con la soga. Uno de los viejos subió por el borde de los tablones, le dijo algo a dos de los suyos, y los dos lo levantaron de las axilas y lo sentaron contra un coihue, a un costado del camino. Le sacaron la soga de las manos.
 
@@ -46,7 +46,7 @@ Pasó la primera hora. El de casco amarillo que había caído estaba todavía de
 
 —Ahora está en la rampa —dijo Tomás—. El malacate cambió de ruido.
 
-Pedro oyó que el malacate tiraba más grave y con pausas. Se lo creyó a Tomás y siguió con los hombres.
+Pedro oyó que el malacate tiraba más grave y con pausas. Se lo creyó a Tomás.
 
 —Si lo eslingan y levantan la rampa antes de las velas, se van —dijo Lucía.
 
@@ -60,7 +60,7 @@ Pedro oyó que el malacate tiraba más grave y con pausas. Se lo creyó a Tomás
 
 —Tres personas en una rampa las saca cualquiera de esos viejos —dijo Pedro—. Con las velas son trescientas. Esperamos las velas.
 
-Ella apretó la planilla contra la rodilla y no insistió. Pedro corrió los prismáticos hacia la boca del Brazo, donde estaba la caleta del americano. No había una luz. Las dos lanchas blancas eran dos manchas más claras contra la costa, botadas con la proa a la piedra, y nadie se movía en ellas. Pedro las contó también. Tomás corrió la caña un poco, para que la lancha no se fuera de costado con la corriente.
+Lucía apretó la planilla contra la rodilla y no insistió. Pedro corrió los prismáticos hacia la boca del Brazo, donde estaba la caleta del americano. No había una luz. Las dos lanchas blancas eran dos manchas más claras contra la costa, botadas con la proa a la piedra, y nadie se movía en ellas. Pedro las contó también. Tomás corrió la caña un poco, para que la lancha no se fuera de costado con la corriente.
 
 De la barcaza bajó un hombre ancho, de pelo gris al ras, con un cajón de madera contra el pecho. Pedro le vio los guantes antes que la cara. El de los guantes cruzó la playa, pasó entre los tres viejos sin que nadie le dijera nada y subió con el cajón hasta la boca de tierra. Entró en el túnel. Volvió con las manos vacías. Bajó a la barcaza, salió con otro cajón igual y lo subió del mismo modo, con los dos brazos, al mismo paso, por el borde de los tablones donde no tiraba nadie.
 
@@ -80,7 +80,7 @@ Hacia la mitad de la espera, arriba, donde la huella bajaba entre los coihues ha
 
 —¿Contra quién? —preguntó Lucía, después de escribir la hora en el margen.
 
-—Contra el que bajaba. —Pedro siguió los faros quietos un momento más—. Por ahí no baja nadie esta noche.
+—Contra el que bajaba. Por ahí no baja nadie esta noche.
 
 —Si en la senda aparece un fierro, vuelven todos —dijo Lucía—. Lo firmó Ismael en el retén.
 
@@ -92,7 +92,7 @@ En la lancha apagada no había nada que hacer con el frío. Pedro movió los ded
 
 —Entonces que se apuren con las velas.
 
-Lucía tuvo el lápiz parado sobre la hoja un rato y lo bajó sin escribir.
+Lucía tuvo el lápiz parado sobre la hoja y lo bajó sin escribir.
 
 —¿Malena llegó a la senda? —preguntó Lucía.
 
@@ -124,7 +124,7 @@ La lancha se apartó de la orilla y se apagó a un largo de las piedras. Desde t
 
 —Voy detrás de usted. Primero miro dónde apoya la rampa, cuántos quedaron en la orilla y si el de los guantes bajó del túnel, y voy.
 
-Lucía lo miró un segundo y subió hacia las velas. Pedro la siguió con la vista hasta el borde del bosque. Allí la teniente Medina, con una linterna roja, separaba a la gente en dos filas. Bajaron por la franja de canto rodado que corría bajo la ladera, los frascos en las manos, despacio, mirando dónde pisaban. Iban de a dos o de a tres. Algunos rezaban en voz baja. Mientras cruzaban, Pedro vigiló la boca de tierra; arriba, en la luz del reflector, no se movía nadie. Al llegar al pie de la rampa se abrían a los costados, como les marcaba la teniente con la linterna, y se sentaban en las piedras con la vela entre las rodillas. Nadia iba entre ellos con un fardo de mantas plateadas, tirando una abajo y otra arriba de cada uno.
+Lucía lo miró un segundo y subió hacia las velas. Pedro la vio llegar al borde del bosque. Allí la teniente Medina, con una linterna roja, separaba a la gente en dos filas. Bajaron por la franja de canto rodado que corría bajo la ladera, los frascos en las manos, despacio, mirando dónde pisaban. Iban de a dos o de a tres. Algunos rezaban en voz baja. Mientras cruzaban, Pedro vigiló la boca de tierra; arriba, en la luz del reflector, no se movía nadie. Al llegar al pie de la rampa se abrían a los costados, como les marcaba la teniente con la linterna, y se sentaban en las piedras con la vela entre las rodillas. Nadia iba entre ellos con un fardo de mantas plateadas, tirando una abajo y otra arriba de cada uno.
 
 —La vela —les decía—. Miren la vela, no la chapa. Y nadie toca.
 
@@ -140,7 +140,7 @@ En el borde del bosque, a diez pasos de las últimas velas, Malena tenía el tel
 
 Lo levantó con las dos manos, de costado, y empezó a grabar. Gastón se corrió para no taparla.
 
-Pedro caminó por la orilla hasta el pie de la rampa. Las piedras se le clavaban en la planta del pie a través de la lana, y el agua que bordeaba la costa le mojó un tobillo. A la derecha tenía la barcaza; a la izquierda, la gente sentada; detrás, el lago y una sola salida, la lancha apagada de Tomás. Pasó junto a la línea vacía sin mirar lo que estaba arriba de ella. Lo tenía a la espalda, sobre la rampa, y le llegaba el roce de la chapa cada vez que el malacate tiraba.
+Pedro caminó por la orilla hasta el pie de la rampa. Las piedras se le clavaban en la planta del pie a través de la lana, y el agua que bordeaba la costa le mojó un tobillo. A la derecha tenía la barcaza; detrás, una sola salida, la lancha apagada de Tomás. Pasó junto a la línea vacía sin mirar lo que estaba arriba de ella. Lo tenía a la espalda, sobre la rampa, y le llegaba el roce de la chapa cada vez que el malacate tiraba.
 
 Olaciregui lo vio venir y no se movió. El de los guantes llegó antes, a paso largo por los tablones, y se plantó delante de su jefe, de espaldas a Pedro.
 
@@ -164,9 +164,7 @@ El patrón miró a los del malacate y después a los tres viejos de la orilla. S
 
 —Con la rampa ocupada no se zarpa —dijo Pedro, al lado de Olaciregui, de cara al bosque.
 
-Pedro bajó la voz.
-
-—Está notificada desde el lunes. No puede cargar ni salir del Brazo. El patrón firmó apoyado en la borda.
+—Está notificada desde el lunes —siguió, más bajo—. No puede cargar ni salir del Brazo. El patrón firmó apoyado en la borda.
 
 Olaciregui no contestó. El papel lo había firmado el patrón a la luz del día, delante de dos prefectos que después se volvieron al pueblo.
 
@@ -188,11 +186,11 @@ Kreimer se puso los anteojos y lo vio. Ninguno de los dos dijo nada. Kreimer lev
 
 Kreimer se calló. Pedro vio que buscaba a Lucía entre las mantas y que la encontraba.
 
-Pedro midió la orilla. Malena estaba a diez pasos, de frente a ellos dos, con el teléfono. Él tenía a Olaciregui delante, con la boca a la altura de su oreja, y el casco a la espalda. En 1984 lo que tenía a la espalda era una persiana de chapa. En el muelle, Olaciregui había bajado el volumen para decírselo. No necesitaba decirlo esa noche, en esa playa, delante del teléfono. Almorzaba con su ahijada los viernes. Pedro se quedó donde estaba.
+Pedro midió la orilla. Malena estaba a diez pasos, de frente a ellos dos, con el teléfono. Él tenía a Olaciregui delante, con la boca a la altura de la oreja, y el casco a la espalda. En 1984 lo que tenía a la espalda era una persiana de chapa. En el muelle, Olaciregui había bajado el volumen para decírselo. No necesitaba decirlo esa noche, en esa playa, delante del teléfono. Almorzaba con su ahijada los viernes. Pedro se quedó donde estaba.
 
 —¡Pedro!
 
-Era Lucía, desde el pie de la rampa, de pie entre las mantas. Le hizo con el brazo el gesto de volver a la línea. Pedro negó con la cabeza. Ella bajó el brazo y se agachó a acomodarle la manta a una mujer que temblaba.
+Era Lucía, desde el pie de la rampa, de pie entre las mantas. Le hizo con el brazo el gesto de volver a la línea. Pedro negó con la cabeza. Lucía bajó el brazo y se agachó a acomodarle la manta a una mujer que temblaba.
 
 El malacate tiraba y paraba. Detrás de Pedro la chapa raspaba la piedra, y por el raspado sabía que el casco subía de a poco por la rampa, con la gente sentada a los dos lados del labio. Cada vez que paraba, alguien en la barcaza gritaba algo de las eslingas. Las velas no se movían. Ismael decía lo suyo, y ahora lo decían también los de atrás.
 
@@ -230,7 +228,7 @@ Era cierto, y Pedro lo vio en la puntería. Las balas iban al malacate y al aire
 
 Olaciregui no se había tirado al suelo. Estaba de pie detrás de Pedro, mirando la segunda lancha. Kreimer estaba en cuclillas a su lado, con el portafolios contra el pecho.
 
-El americano tiró una tercera ráfaga, más larga, contra el tambor. El cable se cortó con un chasquido seco, el que Pedro conocía de cubierta, el de un cabo que falta en una maniobra. El chicote saltó hacia la grúa, pegó contra el brazo de acero y quedó colgando. La popa de la barcaza, suelta del tiro, se fue con el viento. La rampa saltó de la piedra. La lancha del americano viró hacia afuera y se quedó sobre lo hondo, con el motor en marcha.
+El americano tiró una tercera ráfaga, más larga, contra el tambor. El cable se cortó con un chasquido seco, el que Pedro conocía de cubierta, el de un cabo que falta en una maniobra. El chicote saltó hacia la grúa, pegó contra el brazo de acero y quedó colgando. La popa de la barcaza, suelta del tiro, se fue con el viento. La rampa saltó de la piedra. La lancha del americano viró hacia afuera y quedó sobre lo hondo, con el motor en marcha.
 
 En el pie de la rampa un muchacho de buzo se levantó de entre las mantas para correr hacia el bosque, y quedó parado en la línea vacía, sin saber para qué lado. Pedro le gritó que se tirara. Lucía llegó antes: lo agarró de la manta y lo arrastró hacia los suyos, a las piedras.
 
@@ -240,7 +238,7 @@ Pedro lo miró de frente. Era la primera vez en toda la noche. Gris oscuro, más
 
 Malena se había levantado del suelo con el teléfono alzado. Pedro entró al lago.
 
-El agua le quemó los tobillos y le subió a las rodillas, y al llegar a la ingle le sacó el aire de golpe. El jadeo le llegó a medias. Lo dejó pasar con la boca cerrada y siguió hasta que el agua le dio en la cintura. En la escollera el agua dolía así los primeros segundos y después lo dejaba nadar. Aquí no había brazada que lo calentara. Los pies ya no le decían dónde estaba la piedra, y el fondo bajaba bajo los talones. El casco se le corría de costado, hacia lo negro. Pedro dio otro paso, el último que había, y el canto rodado se le movió debajo. Estiró el brazo derecho y apoyó la mano desnuda en el borde del casco. Estaba tibio, más que el aire.
+El agua le quemó los tobillos y le subió a las rodillas, y al llegar a la ingle le sacó el aire de golpe. El jadeo le llegó a medias. Lo dejó pasar con la boca cerrada y avanzó hasta que el agua le dio en la cintura. En la escollera el agua dolía así los primeros segundos y después lo dejaba nadar. Aquí no había brazada que lo calentara. Los pies ya no le decían dónde estaba la piedra, y el fondo bajaba bajo los talones. El casco se le corría de costado, hacia lo negro. Pedro dio otro paso, el último que había, y el canto rodado se le movió debajo. Estiró el brazo derecho y apoyó la mano desnuda en el borde del casco. Estaba tibio, más que el aire.
 
 El casco se detuvo. Alrededor de la muñeca, un palmo de agua se alisó. Quedó quieta como la dársena del puerto a la hora en que salían las lanchas de su abuelo, y un poco más allá el lago seguía picado por el viento del oeste. Volvió a nevar. Los primeros copos bajaban a la luz del reflector y se deshacían sobre el agua revuelta.
 

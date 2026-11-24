@@ -1,6 +1,6 @@
 # cap-32 — La rompiente
 
-**POV:** Pedro. Miércoles 22/7/2026, noche (la página no fija horas; la ficha: 19:15 a 22:12). Texto: v11.
+**POV:** Pedro. Miércoles 22/7/2026, noche (la página no fija horas; la ficha: 19:15 a 22:12). Texto: v17 (recierre de la alfa, 2026-11-24; v12 a v17 solo cambian la forma).
 
 ## Qué pasa
 1. **La lancha.** Apagada frente a la playa de la galería, Tomás al timón, Lucía con la planilla. Un hombre de casco amarillo vuelve la cara hacia lo que bajan y queda ido: «Uno menos». Pedro cuenta hombres y cajones y no mira el casco: «Lo lleva Tomás», que lo sigue por el ruido del malacate. «Son tres, caballero. En el cincuenta y dos también eran tres.» Faros cruzados en la huella: «Funes». Pedro: «Esperamos las velas». Llegan cien, más; se saca la campera y los zapatos.
