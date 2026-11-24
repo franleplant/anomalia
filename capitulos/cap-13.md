@@ -2,7 +2,7 @@
 
 La foto ocupaba la pantalla entera. Una mujer rubia, con guantes de cuero, en un pasillo de azulejos; a su lado, un hombre mayor de anteojos que le mostraba una puerta abierta; atrás, cortado por el borde, uno más joven con un cuaderno de tapa dura apretado contra el pecho. Abajo decía: «Caroline Pfister Wade, presidenta de la fundación que lleva el nombre de su abuelo, recorrió los laboratorios del Centro Atómico Bariloche».
 
-Pedro la vio por encima del hombro de Lucía, con la manguera del surtidor todavía en la mano. Era martes, temprano, en una estación de servicio a la salida de Viedma; el lunes, que era feriado, se les había ido entero en la ruta desde Necochea. Lucía pasó el pulgar por encima del hombre de anteojos sin detenerse y agrandó al del cuaderno hasta que la cara se le deshizo en cuadros.
+Pedro la vio por encima del hombro de Lucía, con la manguera del surtidor todavía en la mano. Era martes, temprano, en una estación de servicio a la salida de Viedma. Lucía pasó el pulgar por encima del hombre de anteojos sin detenerse y agrandó al del cuaderno hasta que la cara se le deshizo en cuadros.
 
 —¿Quién es ese?
 
@@ -10,7 +10,19 @@ Pedro leyó el epígrafe. Constaban la mujer y su abuelo; de los dos hombres no 
 
 —Uno que anota —dijo.
 
-Lucía apagó la pantalla y se guardó el teléfono en la campera. Salieron por la ruta hacia el oeste. En el control, un policía les hizo seña de seguir sin levantar la vista del mate, y Pedro lo tuvo en el espejo hasta que lo tapó una pick-up gris plomo, grande y nueva. Se acomodó atrás, a una distancia que no cambió en toda la recta, ni cuando él aflojó el acelerador para dejarla pasar.
+Lucía apagó la pantalla y pagó con la izquierda. La derecha la traía cerrada desde el domingo, y para agarrar el vuelto la abrió: una llave, con un cartoncito escrito a mano que decía «Garaje».
+
+El domingo, en Necochea, Pedro ya había cargado nafta y pagado la cuenta cuando ella bajó. Salieron al mediodía. Al anochecer, en Bahía Blanca, él paró frente a la terminal sin que ella se lo pidiera: esa noche salía un micro a Bariloche, y su madre estaba sola. Lucía miró los andenes.
+
+—Tiene vecina. La caleta no tiene a nadie.
+
+En el hotel él le ofreció su teléfono, y ella llamó a la madre desde el del mostrador. Pedro oyó un solo lado: un cerrajero, dentro de una hora, «Sí, mamá». De los cuadernos que le había pedido el jueves, ni una palabra. Al colgar, Lucía se dio vuelta.
+
+—Mi mamá. Nada.
+
+Pedro lo dejó ahí. El lunes, feriado, hicieron la ruta hasta Viedma.
+
+Desde la estación salieron hacia el oeste. En el control, un policía les hizo seña de seguir sin levantar la vista del mate, y Pedro lo tuvo en el espejo hasta que lo tapó una pick-up gris. Se acomodó atrás, a una distancia que no cambió en toda la recta, ni cuando él aflojó el acelerador para dejarla pasar. Pedro abrió la libreta contra el volante: la patente estaba, anotada el sábado en la vereda de Iriarte. Los seguían desde Necochea. Al sur había una sola ruta, y no hacía falta dejarse ver.
 
 Lucía la buscó en el espejo de su lado. —Salgamos de la ruta. Un camino de tierra cualquiera, y vemos si dobla.
 
@@ -28,7 +40,7 @@ Lucía se sentó en la otra cama, con la planilla cerrada sobre las rodillas, y 
 
 * * *
 
-El miércoles a media mañana el mar ya se iba. La playa de afuera era de canto rodado y tosca, al pie de un médano alto, y no había nadie. Arriba del médano, contra el cielo, estaba la pick-up, de culata, con la trompa hacia la meseta.
+El miércoles a media mañana el mar ya se iba. La playa de afuera era de canto rodado y tosca, al pie de un médano alto, y no había nadie. Arriba del médano, contra el cielo, estaba la pick-up gris, con la trompa hacia la meseta.
 
 Lucía colgó el péndulo de la puerta trasera levantada y frenó la pesa con dos dedos. Pedro se puso entre ella y el médano. Ella se sacó el guante, apoyó la astilla en la palma desnuda, la arrimó al hilo y contó para adentro, moviendo los labios. Cuando apartó la mano ya no estaba: tenía los ojos en el agua y no parpadeaba. Pedro la sentó en el paragolpes.
 
@@ -82,7 +94,7 @@ Lucía tenía las rodillas contra la tapa. Pedro dejó las dos manos en el volan
 
 El americano apoyó la mano abierta en el techo del auto. —*Out.*
 
-Pedro metió marcha atrás y soltó el embrague. El auto retrocedió un cuerpo y la rueda de atrás del lado de Lucía se fue al ripio suelto. Pedro lo sintió en el asiento antes que en el volante: la cola cedió hacia afuera, el auto se ladeó hacia ella y empezó a irse de culata con un ruido de piedras que caían por debajo. El cielo se le metió en el parabrisas. Lucía apretó el cronómetro, y el auto se paró en seco.
+Pedro metió marcha atrás y soltó el embrague. El auto retrocedió un cuerpo y la rueda de atrás del lado de Lucía se fue al ripio suelto. Pedro lo sintió en el asiento antes que en el volante: la cola cedió hacia afuera, el auto se ladeó hacia ella y empezó a irse de culata con un ruido de piedras que caían por debajo. El cielo se le metió en el parabrisas. Lucía aplastó la mano contra la consola y el auto se paró en seco. Recién entonces apretó el cronómetro.
 
 Siguieron cayendo piedras, cada vez menos. El auto había quedado inclinado hacia el lado de ella, con la cola sobre el vacío y una sola rueda de atrás en la huella. Pedro tiró del freno de mano hasta arriba, puso primera, cortó el contacto y giró el volante a fondo hacia el talud, hasta que la rueda de adelante tocó la pared. Del otro lado del parabrisas, el americano lo miraba hacer, con la mano levantada en el aire donde había estado el techo. La puerta de Pedro daba al talud y se podía abrir. Se quedó.
 
@@ -108,7 +120,7 @@ Pedro quedó solo con el auto. El viento entraba por el vidrio bajado y le enfri
 
 El americano dio la vuelta por delante y abrió la puerta de ella. De ese lado no había dónde pararse: puso un pie en la huella, apoyó la bota del otro en el borde y se inclinó hacia adentro, por encima de las rodillas de Lucía, con el brazo estirado hacia la consola. Pedro lo miró a la cara y dejó la mano donde estaba. Un pedazo de tosca se desarmó bajo la suela y cayó. Tardó en oírse abajo, contra la restinga.
 
-Miró la cola del auto, colgada sobre nada, y después a Pedro. Retiró el brazo. Al retirarlo levantó del tablero el teléfono que filmaba y miró la pantalla: el cronómetro corriendo, la cara de Lucía con los ojos abiertos. Cortó la grabación y se lo guardó en un bolsillo de la campera.
+Miró la cola del auto, colgada sobre nada, después su bota, y después a Pedro. Retiró el brazo. Al retirarlo levantó del tablero el teléfono que filmaba y miró la pantalla: el cronómetro corriendo, la cara de Lucía con los ojos abiertos. Cortó la grabación y se lo guardó en un bolsillo de la campera.
 
 Pedro lo vio y no soltó el auto.
 
@@ -118,9 +130,11 @@ Subieron. La pick-up siguió huella abajo, sin prender las luces, y Pedro oyó e
 
 * * *
 
-Volvió de noche, con el cuerpo sacudiéndose solo y la campera de Lucía encima. El viento venía ahora del mar. Al pie de la barranca se oía el agua: la restinga por la que iban a caminar ya estaba tapada. El auto había cedido hacia afuera lo justo para que la rueda de adelante quedara trabada contra la tosca del talud, con el volante a fondo, como él lo había dejado. La mano le colgaba entre los asientos y no la sentía.
+—Más de cinco horas, usted —estaba diciendo Lucía, con el pañuelo anudado en el puño—. Yo volví antes. Tenía la mano en la consola y no parpadeaba. La piedra se la saqué de abajo con el pañuelo, y le puse la campera. Pedimos los dos, y a cada uno le cobró lo suyo.
 
-Lucía estaba despierta, con el pañuelo anudado en el puño. —Más de cinco horas, usted —dijo—. Yo volví antes. Tenía la mano en la consola y no parpadeaba. La piedra se la saqué de abajo con el pañuelo, y le puse la campera. —Se miró el puño—. El teléfono no está.
+Era de noche y el cuerpo se le sacudía solo. El auto había cedido hacia afuera lo justo para que la rueda de adelante quedara trabada contra la tosca, con el volante a fondo, como él lo había dejado. Abajo, el agua ya tapaba la restinga.
+
+Lucía se miró el puño. —El teléfono no está.
 
 —Se lo llevó el americano.
 
@@ -136,19 +150,19 @@ Lucía estaba despierta, con el pañuelo anudado en el puño. —Más de cinco h
 
 —Si soltaba, nos íbamos los dos.
 
-—Las fotos de las hojas. Todas. No subí ninguna. —Abrió la planilla sobre las rodillas y pasó las hojas con el pulgar hasta que tocó la memoria, entre dos, donde la había dejado—. De todas.
+—Los videos de la cabaña. El del péndulo, el del jueves. Las fotos de las hojas. Todas. No subí ninguna. —Abrió la planilla sobre las rodillas y pasó las hojas con el pulgar hasta que tocó la memoria, entre dos, donde la había dejado.
 
-Sacó del bolso el termómetro de pistola y se lo apuntó a la frente. —Treinta y cuatro.
+Sacó del bolso el termómetro de pistola y se lo apuntó a la frente. —34.
 
 —En un parte no se redondea.
 
-Lucía apretó el gatillo de nuevo. —Treinta y cuatro con dos.
+Lucía apretó el gatillo de nuevo. —34,2.
 
-Pedro se sacó de encima la campera de ella y se la puso a ella sobre los hombros. A Lucía le castañeteaban los dientes, y habló entre ellos.
+A Lucía le castañeteaban los dientes, y habló entre ellos.
 
 —Hay un chico en la arena. Tirado, con los ojos abiertos. El agua le llega hasta las piernas y se va. No se mueve.
 
-La campera se le caía de un hombro. Pedro se la acomodó.
+Pedro subió el vidrio de su lado, que había quedado a la mitad desde la tarde.
 
 —Viene otro. Se arrodilla al lado. Le abre el puño con un pañuelo, sin tocar lo que tiene, y se lo mete en el bolsillo del pantalón.
 
@@ -156,7 +170,7 @@ Se le fue la voz. Pedro esperó.
 
 —Una camioneta. Baja sin luces. Un oficial va derecho al chico del pañuelo y le habla al oído. No se oye. El chico dice «Sí, señor», con tonada de Corrientes.
 
-Pedro quiso subirle el cierre de la campera. El tirador se le resbaló de los dedos.
+Pedro quiso agarrarle las manos. Los dedos no le cerraron.
 
 —Una mesa. Es de día, hay sol en la mesa. Un papel ya escrito y una lapicera. El oficial dice: «Usted estaba de guardia».
 
@@ -218,7 +232,13 @@ Lucía apretó la planilla contra el pecho.
 
 —Entonces se queda en observación hasta que le suba la temperatura, y me firma que no quiso ir.
 
-Pedro firmó. Lucía tenía la planilla abierta sobre las rodillas. Escribió un renglón y lo dejó vuelto hacia él: «¿cambio de manos? el auto no se movió».
+Pedro firmó. Lucía tenía la planilla abierta sobre las rodillas. Escribió un renglón y lo dejó vuelto hacia él: «¿cambio de manos? el auto no se movió». Debajo hizo una cuenta.
+
+—¿Un minuto y medio?
+
+—No lo conté.
+
+Ella puso una tilde. Pedro no leyó los números: vio la tilde y, al lado de la cifra más larga, P. F.
 
 Una enfermera le pidió el teléfono de algún familiar. Pedro le dictó el de Malena de memoria, y la enfermera llamó desde el mostrador.
 

@@ -239,7 +239,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Raúl Etchart | Raúl Etchart | padre de Lucía, muerto en 2004 | — | firma «R. E.»; letra chica, apretada, inclinada hacia la izquierda, con el siete cruzado por una raya en la mitad (cap-01); rasgo: «una quemadura vieja en el nudillo del índice» (cap-22; `personajes.md`, deriva de cap-22, A-5) |
 | Melipal | Melipal | barrio de Bariloche donde vive Lucía; en 1997, el de la casa de los Etchart (la heladera de Melipal) | cap-01 | |
 | estufa de tiro balanceado | estufa de tiro balanceado | la de Susana | cap-03 | llama amarilla (P-113) |
-| Garaje | «Garaje» | lo que dice el cartoncito de la llave del garaje de Susana | cap-03 | texto que se repite idéntico; cartoncito atado con hilo de bordar, con su letra de maestra (ficha de cap-03); desde cap-29 esa llave de latón ya no abre: la cerradura se cambió en mayo (`decisiones.md` 2026-11-21, deriva de cap-29 v5, A-5) |
+| Garaje | «Garaje» | lo que dice el cartoncito de la llave del garaje de Susana | cap-03 | texto que se repite idéntico; cartoncito atado con hilo de bordar, con su letra de maestra (ficha de cap-03); desde cap-29 esa llave de latón ya no abre: la cerradura se cambió en mayo (`decisiones.md` 2026-11-21, deriva de cap-29 v5, A-5); en cap-13, la llave con el «cartoncito escrito a mano», en la mano derecha de Lucía desde el domingo 24 |
 | el concurso | el concurso | al que Lucía se presentó; jurado en junio | cap-01 | |
 | Constituyentes | Constituyentes | Centro Atómico Constituyentes (CNEA) | cap-03 | el laboratorio es «Química analítica» |
 | TIMS | TIMS | | cap-05 | sigla sin puntos |
@@ -341,7 +341,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Garmendia | Garmendia; «el Tito Garmendia»; «el Tito» | compañero de promoción de Pedro, en Punta Alta, operado de la cadera | — | pendiente del modo riesgos |
 | Humberto Primo | la Humberto Primo | calle de Punta Alta en la mentira de Pedro, «a dos cuadras de la plaza» (ficha de cap-04) | — | sin número: la reescritura saca «al cuatrocientos» (pedido 3 de la entrada de `decisiones.md`); pendiente del modo riesgos |
 | Punta Alta | Punta Alta | | — | |
-| Bahía Blanca | Bahía Blanca | | — | |
+| Bahía Blanca | Bahía Blanca | | — | en cap-13, de paso el domingo 24: la terminal (micro a Bariloche esa noche) y un hotel con teléfono en el mostrador |
 | Neuquén | Neuquén | | — | |
 | el Alto Valle | el Alto Valle | | — | mayúsculas |
 | El Chocón | El Chocón | | — | |
@@ -349,7 +349,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la ruta 226 | la ruta 226 | la de Mar del Plata hacia el oeste | — | (ficha de cap-04) |
 | Piedra del Águila | Piedra del Águila | localidad de Neuquén sobre la ruta a Bariloche; su estación de servicio | — | |
 | la ruta 40 | la ruta 40 | | — | |
-| la libreta | la libreta (de tapas negras) | de Pedro | — | la patente del sedán blanco, anotada en Piedra del Águila (cap-04) y reconocida frente al hotel (cap-07: «Era la misma patente.»). La tercera patente del texto archivado de cap-11 sale: las fichas rehechas sacan los autos de cap-11 (`decisiones.md` 2026-11-12, «Vigilantes: tres escenas y una línea») |
+| la libreta | la libreta (de tapas negras) | de Pedro | — | la patente del sedán blanco, anotada en Piedra del Águila (cap-04) y reconocida frente al hotel (cap-07: «Era la misma patente.»). La tercera patente del texto archivado de cap-11 sale: las fichas rehechas sacan los autos de cap-11 (`decisiones.md` 2026-11-12, «Vigilantes: tres escenas y una línea»); en cap-13, la patente de la pick-up gris, «anotada el sábado en la vereda de Iriarte» (la anotación no está en página en cap-12) |
 | el sedán blanco | el sedán (blanco) | el auto de la Custodia que sigue a Pedro | — | se lo reconoce por la patente, sin antena subrayada (`decisiones.md`, 2026-11-05); **no estaciona de culata**: espera con el motor en marcha (MEDIA-4). De culata es solo Hollis |
 | la regla | la regla (de plástico) | de Malena, para fotografiar documentos | — | |
 | Basualdo | Basualdo | suboficial retirado, archivero viejo de la Base Naval Mar del Plata; en el café de los suboficiales le dice a Pedro que el hombre de la escalera es de Informaciones (P-160); vuelve en cap-18, con la llave del pabellón: «Ya sé para qué es.»; archivero de la Base «Hasta el noventa y ocho»; «capitán», nunca «Pedro»; en cap-18 Olaciregui lo llama «el suboficial Basualdo» y le retiran «el pase de la Base» | — | prevista: cap-04 (ficha, beat 2); sin nombre de pila; `libro.py nombres` lo empareja con Brandt y con lugares en B: excepción registrada en `decisiones.md` («Nombres: Basualdo», 2026-11-05) |
