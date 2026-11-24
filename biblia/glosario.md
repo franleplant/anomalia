@@ -290,11 +290,11 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Freire, de *La Sonda* | «Freire, de *La Sonda*» | cómo se presentó Malena por teléfono a Lucía el viernes 17 | — | |
 | un señor Freire | «Un señor Freire, por el lote.» | cómo anuncia la central la llamada de Pedro a Lucía, el martes 21 (P-154) | — | |
 | la estación magnética | la estación (magnética) | la de Gastón, en el baúl de su auto | cap-03 | distinta del magnetómetro de mano |
-| nanoteslas | nanoteslas | | cap-03 | en boca de Gastón, en letras: «Veinticinco mil doscientos y pico» (ficha de cap-03) |
+| nanoteslas | nanoteslas | | cap-10 | en página por primera vez en cap-10 («Esta es la de 32.000 nanoteslas.»); cap-03 no da cifras del campo |
 | el pibe de kelvin | «el pibe de kelvin» | el estudiante del Balseiro, en boca de Gastón | cap-03 | minúscula |
 | el Catedral | el Catedral | el cerro Catedral | — | |
 | el Otto | el Otto | el cerro Otto | — | (ficha de cap-03); **no está en la página de cap-03**: la corrección N-1 de la deriva cambió «bajaba del Otto» por «bajaba de la cordillera» (el Otto queda al este del Centro, `lugares.md` §1) |
-| el Chaco | el Chaco | | cap-03 | |
+| el Chaco | el Chaco | | — | era de la ficha de cap-03; no está en la página de cap-03 |
 | el Llao Llao | el Llao Llao | | — | sin guion (`lugares.md`) |
 | la comisión | la comisión | la que llamó a Raúl (2003) | cap-03 | minúscula; solo en boca de Susana, sin decir cuál |
 | el tercer plato | el tercer plato | el de Raúl en la mesa de Susana | cap-03 | |

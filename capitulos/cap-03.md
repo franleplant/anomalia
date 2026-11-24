@@ -42,25 +42,19 @@ Lo dijo con la voz que usaba para los cumpleaños.
 
 —¿Por eso qué?
 
-—Por eso. —Se miró los anteojos contra la luz de la ventana—. Tu viejo, cuando yo entré, ya tenía la llave de la sala y no se la prestaba a nadie. Anotaba la hora en cada renglón. La hora en que prendía la bomba, la hora en que iba a buscar un café. Yo le decía que un día iba a anotar la hora en que se moría. —Se puso los anteojos—. Medía mejor que todos nosotros, querida. Mejor que yo, seguro.
+—Por eso. Tu viejo, cuando yo entré, ya tenía la llave de la sala y no se la prestaba a nadie. Anotaba la hora en cada renglón. La hora en que prendía la bomba, la hora en que iba a buscar un café. Yo le decía que un día iba a anotar la hora en que se moría. Medía mejor que todos nosotros, querida. Mejor que yo, seguro.
 
-Él miró la carpeta y no preguntó.
+Él miró la carpeta y no preguntó. —Mandámelo hoy —dijo, ya de pie—. A la tarde llamo.
 
-—Mandámelo hoy —dijo Kreimer, ya de pie—. A la tarde llamo.
+A las tres puso S-114 en la sierra de baja velocidad. El disco se llevaba más que el grano entero, así que cortó paralelo a la cara pulida. Arriba quedaba la lámina con los tres pozos. Abajo, el tercio que iba a viajar. Movió el micrómetro de la sierra, lo volvió a mirar y cortó. En la cara recién cortada del bloque había un punto negro. Lo rotuló S-114-B, lo metió en un tubo con tapa a rosca y escribió la nota técnica para Química analítica. Pedía la relación entre los dos isótopos del iridio y nada más. Si la cifra volvía igual, iba a volver limpia, medida por gente que no conocía la letra de nadie. A las cinco Kreimer la llamó desde el auto: el martes 28, como mucho. La carpeta gris fue al cajón de abajo del escritorio, y el cajón, con llave. En el pasillo la paró uno de microscopía.
 
-A las tres puso S-114 en la sierra de baja velocidad. El disco se llevaba más que el grano entero, así que cortó paralelo a la cara pulida. Arriba quedaba la lámina con los tres pozos. Abajo, el tercio que iba a viajar. Movió el micrómetro de la sierra, lo volvió a mirar y cortó. En la cara recién cortada del bloque había un punto negro. Lo rotuló S-114-B, lo metió en un tubo con tapa a rosca y escribió la nota técnica para Química analítica. Pedía la relación entre los dos isótopos del iridio y nada más. No decía capas. Si la cifra volvía igual, iba a volver limpia, medida por gente que no conocía la letra de nadie. A las cinco Kreimer la llamó desde el auto: el martes 28, como mucho. La carpeta gris fue al cajón de abajo del escritorio, y el cajón, con llave.
+—Saliste en *La Sonda*, en la nota del domingo sobre el lote. Que no quisiste hacer declaraciones.
 
-En el pasillo, uno de microscopía le puso el teléfono delante de la cara.
-
-—Saliste en *La Sonda*.
-
-Era la nota del domingo sobre el lote Huemul. Lucía leyó su nombre y, al lado, que no había querido hacer declaraciones.
-
-—No quise —dijo—. Está bien escrito.
+—No quise —dijo Lucía—. Está bien escrito.
 
 * * *
 
-Gastón cebaba en el banco de enfrente de su pabellón, el que en verano tenía sol hasta las tres. Ese martes estaba nublado y la campera roja se le inflaba con cada ráfaga. Le pasó el mate sin mirarla.
+Gastón cebaba en el banco de enfrente de su pabellón, con la campera roja inflada por el viento. Le pasó el mate sin mirarla.
 
 —La Anomalía se muda al oeste, veinte kilómetros por año, como media Buenos Aires en enero.
 
@@ -98,13 +92,9 @@ Gastón se rio y cebó de nuevo. Después habló de la estación que llevaba en 
 
 —¿Material de Huemul? —Bajó la voz—. Avisale a la tele.
 
-Le devolvió el mate lleno. Lucía lo tomó entero, hasta que la bombilla sonó, y se lo dio vacío. Se levantó.
+Gastón cebó y se lo pasó. Lucía tomó el mate hasta que sonó la bombilla, se lo devolvió vacío y se levantó.
 
 —Y decile al pibe de kelvin que los martes la compartida es mía —dijo Gastón, a la espalda de ella—. Me dejó tres sesiones abiertas con sus silicios y tuve que cargar lo de Sudáfrica a mano.
-
-—Decíselo vos. Es tu computadora tanto como la mía.
-
-—Justamente. Me quejo con vos.
 
 * * *
 
@@ -118,9 +108,7 @@ Freire era el apellido de la periodista del viernes. Lucía tenía la respuesta 
 
 —Buenas tardes. Le habla Pedro Freire.
 
-Era una voz de hombre mayor, sin apuro, que ponía el dato al final de cada frase.
-
-—El Centro no da entrevistas sobre el lote —dijo Lucía—. Prensa tiene un correo, se lo puedo…
+Era una voz de hombre mayor, sin apuro, que ponía el dato al final de cada frase. —El Centro no da entrevistas sobre el lote —dijo Lucía—. Prensa tiene un correo, se lo puedo pasar.
 
 —No soy de la prensa. Llamo por un nombre que figura en la nota del domingo. Zubiría.
 
@@ -140,13 +128,13 @@ Lucía esperó. Del otro lado esperaron también. Se oyó un motor que pasaba, l
 
 —Entonces, no —dijo Lucía, y colgó.
 
-Cerró la foto y volvió a la planilla. Anotaba todo, hasta la hora en que llegaba un remito. Esa llamada no la anotó.
+Cerró la foto y volvió a la planilla. Anotaba todo, hasta la hora en que llegaba un remito. Esa llamada se la guardó.
 
 * * *
 
 Susana vivía en el barrio del Centro, en una casa más chica que la de Melipal, con una estufa de tiro balanceado en la pared del comedor y la mesa a dos pasos de la estufa. Cuando Lucía llegó, la mesa tenía mantel y tres platos.
 
-Su madre estaba en la cocina, con la olla. Lucía levantó el plato de la cabecera, el de enfrente de la ventana, y lo llevó al aparador. Lo puso arriba de la pila, sin ruido.
+Su madre estaba en la cocina, con la olla. Lucía levantó el plato de la cabecera, el de enfrente de la ventana, y lo llevó al aparador. Lo puso arriba de la pila.
 
 Susana salió con la olla agarrada con dos repasadores. La apoyó sobre el posafuentes, fue al aparador, sacó el plato de arriba de la pila y lo volvió a poner en la cabecera. Le acomodó el cubierto. Después sirvió lentejas en los tres, empezando por ese.
 
@@ -162,9 +150,9 @@ Comieron. El plato de la cabecera echaba vapor y después dejó de echarlo. Luc�
 
 —¿Y el concurso? —preguntó Susana.
 
-—En junio. Antes tengo que terminar el catálogo, y el catálogo tiene que estar antes de…
+—En junio. Antes tengo que terminar el catálogo, y el catálogo tiene que estar antes de fin del mes que viene.
 
-—…antes de fin del mes que viene, ya sé, me lo dijiste. Comé pan, que no comés nada.
+—Ya sé, me lo dijiste. Comé pan, que no comés nada.
 
 Susana habló de un alumno de hacía treinta años que ahora era intendente de algún lado y la había saludado por la tele. Lucía contestaba con monosílabos y con cifras: cuántos grados había hecho en el Centro, cuántas cajas le quedaban.
 
@@ -186,13 +174,11 @@ Una lenteja cayó del cucharón al mantel. Susana la miró, dejó el cucharón e
 
 —Volvía a las cuatro y me preguntaba qué hora era. Con el reloj puesto. Lo miraba, después me preguntaba a mí, y lo anotaba.
 
-—Una sola persona que dice que vio algo no es una…
+—Una sola persona que dice que vio algo no es una prueba.
 
 —Yo no digo que vi algo. Digo que le olí el aliento. Todas esas primeras noches.
 
-Lucía buscó el número que cerraba la discusión y encontró el de la piedra.
-
-—La relación da… —empezó, y no siguió.
+Lucía buscó el número que cerraba la discusión y encontró el de la piedra. Se lo tragó.
 
 —Sobrio, Lucía.
 
@@ -202,7 +188,7 @@ En el 97 Lucía tenía dieciséis años y dormía mal. En la casa de Melipal la 
 
 —¿Esto tiene comino?
 
-—Lo de siempre. Cuando lo llamaron de la comisión, yo me senté a…
+—Lo de siempre. Cuando lo llamaron de la comisión, yo me senté.
 
 —¿Te llegó la factura del gas?
 
@@ -258,9 +244,7 @@ Se levantó y fue a la computadora del espectrómetro. Abrió el registro de ses
 
 La leyó tres veces.
 
-A las tres y doce de esa madrugada ella dormía en Melipal. Había vuelto de lo de su madre pasadas las once y no se había levantado hasta las seis. La sílica seguía azul.
-
-La sala estaba a veintiún grados y ella tenía los dedos fríos.
+A las tres y doce de esa madrugada ella dormía en Melipal. Había vuelto de lo de su madre pasadas las once y no se había levantado hasta las seis. La sílica seguía azul. La sala estaba a veintiún grados y ella tenía los dedos fríos.
 
 En la puerta, la planilla de reservas tenía la letra del estudiante el martes a la tarde y nada después. Nadie había reservado la noche.
 

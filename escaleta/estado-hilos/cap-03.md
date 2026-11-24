@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-03
 
-Foto del estado del libro **después de cap-03** («El tercer plato»), sobre el texto cerrado en `capitulos/cap-03.md` (v6, ficha de la tercera reescritura del 2026-11-05; recerrado el 2026-11-22 en la alfa con las correcciones de v10: ver «Recierre» al final). Solo lo que está en página; lo que todavía no se reveló no entra.
+Foto del estado del libro **después de cap-03** («El tercer plato»), sobre el texto cerrado en `capitulos/cap-03.md` (v6, ficha de la tercera reescritura del 2026-11-05; recerrado el 2026-11-22 en la alfa con las correcciones de v10 y el 2026-11-23 con v17, cambio 4 de la alfa: ver las dos secciones de recierre al final). Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
 
@@ -38,7 +38,7 @@ Foto del estado del libro **después de cap-03** («El tercer plato»), sobre el
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Lucía Etchart | Calla en serie y cada silencio tiene precio: no le muestra el sobre a Kreimer, no le cuenta a Gastón, le corta a Pedro y no anota la llamada, esquiva la comisión con su madre, no denuncia la sesión. Pierde el control en la cena («¡Las dos!», «Perdoname»), el único de la Parte Uno. Actúa sobre la muestra (la corta, la manda a otra mano) y sobre la estufa | En su lugar (§11.1 cumplido) |
+| Lucía Etchart | Calla en serie y cada silencio tiene precio: no le muestra el sobre a Kreimer, no le cuenta a Gastón, le corta a Pedro y se guarda la llamada, se traga la cifra ante su madre, esquiva la comisión con su madre, no denuncia la sesión. Pierde el control en la cena («¡Las dos!», «Perdoname»), el único de la Parte Uno. Actúa sobre la muestra (la corta, la manda a otra mano) y sobre la estufa | En su lugar (§11.1 cumplido) |
 | Osvaldo Kreimer | Maestro tierno: no le da el error, le da el camino y llama él; admite que le dio las cajas a propósito; mira la carpeta y no pregunta | En su lugar (vis. 2; querible) |
 | Susana | Distancia educada que empuja: el plato, «Sobrio, Lucía.», la comisión, la llave; se calla cuando Lucía la desvía | En su lugar |
 | Gastón Quiroga | El amigo que habla de más para que ella hable; la broma de la tele; la queja de la compartida | En su lugar (la carga llega en cap-05) |
@@ -69,17 +69,17 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-02 s
 
 - **Lucía** (cap-03): «No te pedí un consejo —dijo ella—. Te pedí el error.» / «Fue un experimento. Dio negativo.» / «Peor.» / «Calienta y te puede matar. Las dos cosas a la vez, mamá. ¡Las dos!» Coincide (frases cortas, cifras, la estufa dicha con datos); la exclamación es la pérdida de control prevista. Sin cronómetro en el capítulo (la manía es una vez por capítulo: NOTA, no alerta).
 - **Kreimer** (cap-03): «Medilo en otro laboratorio.» / «Sí. Por eso te las di.» / «Nosotros les medimos gratis durante veinte años; nos deben.» Coincide: «nosotros» por el Centro, «querida» una sola vez en la escena, sin apócrifos, habla de Raúl joven.
-- **Gastón** (cap-03): «La Anomalía se muda al oeste, veinte kilómetros por año, como media Buenos Aires en enero.» / «Detalle de porteño.» / «Justamente. Me quejo con vos.» Coincide: humor conspirativo, la mano que arrastra el mapa, la campera roja, la estación en el baúl desde marzo.
-- **Susana** (cap-03): «Ya sé contar, Lucía. Fui maestra treinta y un años.» / «Sobrio, Lucía.» / «Abrigate. Está feo.» Coincide: termina la frase de Lucía («…antes de fin del mes que viene, ya sé»), ofrece comida («Comé pan»), dice *tu padre* y nunca *Raúl*.
+- **Gastón** (cap-03): «La Anomalía se muda al oeste, veinte kilómetros por año, como media Buenos Aires en enero.» / «Detalle de porteño.» / «¿Material de Huemul? —Bajó la voz—. Avisale a la tele.» Coincide: humor conspirativo, la mano que arrastra el mapa, la campera roja, la estación en el baúl desde marzo.
+- **Susana** (cap-03): «Ya sé contar, Lucía. Fui maestra treinta y un años.» / «Sobrio, Lucía.» / «Abrigate. Está feo.» Coincide: no la deja terminar el tema del catálogo («Ya sé, me lo dijiste.»), ofrece comida («Comé pan»), dice *tu padre* y nunca *Raúl*.
 - **Pedro** (cap-03, por teléfono): «No soy de la prensa. Llamo por un nombre que figura en la nota del domingo. Zubiría.» / «Y otra cosa —dijo el hombre—. Por teléfono, no.» Coincide: el dato al final de la frase, sin explicar.
-- **El colega de microscopía** (sin nombre): «Saliste en *La Sonda*.»
+- **El colega de microscopía** (sin nombre): «Saliste en *La Sonda*, en la nota del domingo sobre el lote. Que no quisiste hacer declaraciones.»
 
 ## Motivos
 
 | motivo | dónde apareció | estado |
 |---|---|---|
 | testigo | Susana como testigo del cuerpo («Yo no digo que vi algo. Digo que le olí el aliento.»); Kreimer como testigo de Raúl joven | se carga |
-| grabación | el registro de sesiones guarda lo que nadie reservó; la planilla de la puerta; Lucía no anota la llamada («Esa llamada no la anotó.») | se carga |
+| grabación | el registro de sesiones guarda lo que nadie reservó; la planilla de la puerta; Lucía no anota la llamada («Esa llamada se la guardó.») | se carga |
 | memoria | el tercer plato; la pausa de 1997; los cuadernos «donde siempre» | se carga |
 | silencio | cinco silencios de Lucía (sobre, Gastón, Pedro, comisión, Seguridad); Kreimer no pregunta por la carpeta; «Susana se calló.» | se carga (pieza central del capítulo) |
 | guardia | no aparece | sembrado (cap-02) |
@@ -87,8 +87,8 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-02 s
 | manos | Kreimer limpia los anteojos con el pulóver; Susana se limpia los dedos uno por uno; cierra la mano con la llave; el golpecito en el broche; los dedos fríos | se carga |
 
 **Lugares, detalles ya usados (rotar).**
-- Oficina de Lucía (CAB): la silla de las visitas, el cuaderno vuelto hacia la puerta, la ventana, la carpeta gris, el cajón de abajo con llave, el teléfono de línea que casi nunca suena, la planilla del lote con la foto 0412. Preparación: la sierra de baja velocidad, el micrómetro, el tubo con tapa a rosca. Pasillo: el teléfono del colega.
-- Banco frente al pabellón de Gastón: sol hasta las tres en verano, nublado y ráfagas; el mate, la bombilla que suena.
+- Oficina de Lucía (CAB): la silla de las visitas, el cuaderno vuelto hacia la puerta, la ventana, la carpeta gris, el cajón de abajo con llave, el teléfono de línea que casi nunca suena, la planilla del lote con la foto 0412. Preparación: la sierra de baja velocidad, el micrómetro, el tubo con tapa a rosca. Pasillo: el colega de microscopía que la para.
+- Banco frente al pabellón de Gastón: el viento que infla la campera roja; el mate, la bombilla que suena.
 - Casa de Susana (barrio del Centro, más chica que la de Melipal): la estufa de tiro balanceado en la pared del comedor, a dos pasos de la mesa; el mantel; el aparador con la pila de platos y el cajón de las facturas; el posafuentes, los dos repasadores, la panera; la olla de lentejas con panceta; la ventana de la cocina; el mueble de la entrada con la llave del garaje.
 - Melipal, 1997 (recuerdo): la cocina que da al pasillo, la llave en la puerta, el perchero, el teléfono a la mañana.
 - Sala del TOF-SIMS: la lluvia de la Bustillo en el parabrisas, todavía de noche; las turbomoleculares; el desecador y la sílica azul; el microscopio con objetivo chico y grande; la computadora del espectrómetro y el registro de sesiones; la planilla de reservas en la puerta; el cajón de la mesada con los pendrives; veintiún grados.
@@ -142,7 +142,7 @@ Lucía empuja y calla a la vez: corta la muestra y la manda a otra mano, guarda 
 | la llave del garaje («Garaje») | cap-03, escena 4 (en la mano de Susana; el broche del bolsillo de la campera de Lucía, cerrado) |
 | la estufa de Susana y la factura del gas con el número | cap-03, escena 4 |
 | el termómetro infrarrojo | cap-03, escena 4 (decidido para «mañana»; no comprado en página) |
-| la nota de *La Sonda* | cap-03, escena 1 (el teléfono del colega) |
+| la nota de *La Sonda* | cap-03, escena 1 (la nombra el colega de microscopía en el pasillo) |
 | el cronómetro de Raúl | cap-01 |
 | H-41 | cap-01 |
 | el recibo de 1945 y la astilla | cap-02 (campera de Pedro) |
@@ -172,7 +172,7 @@ Sobre v6. Retoma los AJUSTA de `borradores/parte-1/cap-03-v1-continuidad.md`, co
 - **A-8. El termómetro infrarrojo:** «Mañana iba a comprar un termómetro infrarrojo»: la compra queda para el miércoles 22. El texto archivado de cap-05 lo hacía comprar otro día; la ficha de cap-05 no lo contradice (puede no haberlo comprado todavía, pero no comprarlo antes del 22).
 - **A-9. El pendrive va al bolsillo del pantalón**, no contra el cronómetro: el cronómetro no aparece en cap-03. La fila de la cronología del mié 22, 07:40 dice lo de la ficha: corregir.
 - **A-10. La llave del garaje:** la página no dice que quedó en el bolsillo ni de qué lado: «Susana cerró la mano con la llave adentro.» y el broche cerrado con un golpecito. La cronología (mar 21, cena) dice *bolsillo derecho*; cap-12, al encontrarla, fija el bolsillo y no puede contradecir que Lucía no la vio entrar.
-- **A-11. La llamada de Pedro, sin miedo en Lucía:** ni tubo húmedo ni pedido del número a la central ni *Todos tienen un papel* (texto archivado). Lucía tenía «la respuesta lista» y corta; no anota la llamada. Zubiría, en esa voz, «sonaba a alguien que daba órdenes». El porche de cap-04 parte de un corte frío, no de un miedo.
+- **A-11. La llamada de Pedro, sin miedo en Lucía:** ni tubo húmedo ni pedido del número a la central ni *Todos tienen un papel* (texto archivado). Lucía tenía «la respuesta lista» y corta; no anota la llamada («Esa llamada se la guardó.»). Zubiría, en esa voz, «sonaba a alguien que daba órdenes». El porche de cap-04 parte de un corte frío, no de un miedo.
 - **A-12. La casa de Melipal:** en 1997 los Etchart vivían en Melipal y Lucía duerme hoy en Melipal. La página no dice si es la misma casa (la pausa: «En la casa de Melipal la cocina daba al pasillo»). `lugares.md` describe la casa de Lucía sin decirlo; cap-04 (el porche) y cap-29 no deben afirmarlo de pasada sin decisión.
 - **A-13. Lucía sabe desde cap-03** que su padre estaba sobrio las primeras noches y que Susana tiene algo que contar de la comisión. Cap-12 y cap-29 parten de una Lucía que ya lo oyó y lo cortó.
 
@@ -195,3 +195,17 @@ El texto cerrado cambió en cinco correcciones de forma; ninguna mueve un hilo, 
 - **R-4.** Los pozos de Lucía son «tres cuadrados de 20 micrones» (cifra, por la hoja de estilo); ledger P-104 alineado.
 - **R-5.** «Se levantó.» en lugar de «Ella se levantó.»: sin efecto de continuidad.
 - **Cronología (filas de cap-03, corregidas en este recierre):** lunes 20 a las 08:30 y el corte a las tres (están en página); la vuelta a Melipal «pasadas las once»; el pendrive al bolsillo del pantalón (A-9 cumplido); la llave del garaje sin bolsillo fijado en cap-03 (A-10 cumplido).
+
+## Recierre (alfa, cambio 4, 2026-11-23)
+
+El texto cerrado es v17 (2412 palabras), una pasada de prosa del plan de la alfa: ecos fuera, diálogo de Kreimer y de Susana sin cortes en «…». Ningún hilo, facción, arco, relación ni siembra se mueve. `libro.py siembras`: 0 anclas perdidas; las de cap-03 siguen todas en el texto.
+
+- **R-6.** Kreimer ya no se mira ni se pone los anteojos dentro del parlamento; «Él miró la carpeta y no preguntó.» va en el mismo párrafo que «Mandámelo hoy». A-2 sigue igual.
+- **R-7.** Sale *No decía capas.*: la nota técnica pide «la relación entre los dos isótopos del iridio y nada más». Corregidos el resumen y la cronología (lun 20, 15:00).
+- **R-8.** La nota de *La Sonda* ya no se ve en un teléfono: uno de microscopía la para en el pasillo y se la dice. Corregidas la fila de `quien-sabe-que.md`, la cronología y *Última aparición*.
+- **R-9.** En el banco, sale *sol hasta las tres* y el remate *Decíselo vos.* / *Justamente. Me quejo con vos.*: Gastón queda con la queja de la compartida dicha a la espalda de Lucía, sin respuesta. A-6 sigue igual (la queja, el estudiante y «lo de Sudáfrica» quedan). Voz de Gastón corregida.
+- **R-10.** *Esa llamada no la anotó.* pasa a «Esa llamada se la guardó.»: sigue sin ir a la planilla; además se la calla. Ledger P-154, `quien-sabe-que.md`, cronología, motivos y A-11 alineados.
+- **R-11.** En la cena, sin frases cortadas: Lucía termina «antes de fin del mes que viene.» y Susana contesta «Ya sé, me lo dijiste.»; «no es una prueba.»; Susana dice entero «Cuando lo llamaron de la comisión, yo me senté.» (el primer intento sigue cortado: «yo…»); la cifra de la piedra no se dice: «Se lo tragó.» Lucía sigue esquivando la comisión dos veces (P-042 sin cambio). Corregidas la fila de `quien-sabe-que.md` y la voz de Susana.
+- **R-12.** «Lo puso arriba de la pila.» sin *sin ruido*: ledger P-142 alineado.
+- **Glosario:** *nanoteslas* y *el Chaco* figuraban con primera aparición en cap-03 y no están en su página: nanoteslas pasa a cap-10; el Chaco, sin aparición.
+- **AJUSTA:** ninguno nuevo. Las fotos posteriores que citen *Esa llamada no la anotó.* o el *Me quejo con vos.* de Gastón no se reescriben; quien las use, cite el texto de v17.
