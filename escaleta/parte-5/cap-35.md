@@ -115,7 +115,7 @@ Ninguna.
 - **RV-11** no se toca en este capítulo (H-14 dormido a propósito).
 
 ## Revelación
-Ninguna para el lector: que lejos de la Anomalía el núcleo se duerme ya lo dijo Lucía en la playa (cap-33). Lo nuevo es que lo diga ante la ley y a qué precio (la astilla confesada). Ninguna pieza de `biblia/historia-secreta.md`.
+Ninguna para el lector: que lejos de la Anomalía el núcleo se duerme lo leyó en cap-33, en la cabeza de Lucía («dormido en Alabama») y en la oferta de Olaciregui («En un depósito de Alabama no lo mira nadie»); en la playa Lucía no lo dijo en voz alta (deriva de cap-33 v15, A-1). Lo nuevo es que lo diga, por primera vez en voz alta, ante la ley y a qué precio (la astilla confesada); nadie le contesta «ya lo dijo en la playa». Ninguna pieza de `biblia/historia-secreta.md`.
 
 ## Recordatorios
 - **Raúl y el cronómetro, según Kreimer** (cap-26; deriva de cap-26 v10, A-7): «Ese lo llevaba tu padre al mirador. Medía la sombra del cerro. Nos reíamos de él.» y «Cuando yo entré al Centro, tu padre ya tenía la llave de la sala», con los sábados de calibración; en cap-26 Lucía le dio vuelta el cronómetro y «Sí.» llegó a los doce minutos. Si se nombra a Raúl o el cronómetro, no se contradice (los domingos en el mirador son de cap-15).
