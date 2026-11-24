@@ -50,7 +50,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 
 **Lo que se ocultan.**
 - **Lucía a Pedro:** que sabe lo de Kreimer desde mayo (lo dice delante de él en cap-25); que leyó su aviso y fue sola (lo deja a la vista en cap-23, con el teléfono sobre la mesa); 2003 (cap-29); que desde el domingo 24 de mayo une el robo del garaje con su llamada del jueves desde el teléfono de él, y que el 5 de junio le mandó a ese teléfono, a sabiendas, las fotos de la carta de Tomás (cap-12, cap-13, cap-15; respuesta a `informes/estructura-parte-2.md` de la reescritura, ALTA-1). No lo dice nunca: en cap-23 las dos fotos quedan en la conversación, arriba del aviso, sobre la mesa; Pedro carga solo lo de su teléfono.
-- **Pedro a Lucía:** que fue a ver a Tomás y que en 1996 fue el chofer del visitante (cap-16; "Fui." en cap-23); el sobre de 1997, que une con el apellido en cap-24 y dice en cap-25, salvo quién se lo mandó, que anuncia en cap-29 («Lo de la cámara de frío»; ella: «Después») y dice en cap-31; el nado en el lago helado (cap-23); 1984 no se lo cuenta nunca: lo sabe por las notas que Malena publica después de cap-36.
+- **Pedro a Lucía:** que fue a ver a Tomás y que en 1996 fue el chofer del visitante (cap-16; "Fui." en cap-23, donde ella le cobra la visita una vez, «Usted fue tres días después de que le mandé esto. Y yo me enteré por Tomás.», y él contesta con el vuelo y la ruta, no con 1996: deriva de cap-23 v17, A-1); el sobre de 1997, que une con el apellido en cap-24 y dice en cap-25, salvo quién se lo mandó, que anuncia en cap-29 («Lo de la cámara de frío»; ella: «Después») y dice en cap-31; el nado en el lago helado (cap-23); 1984 no se lo cuenta nunca: lo sabe por las notas que Malena publica después de cap-36.
 
 **Beats.**
 | cap | beat | estado |
@@ -547,7 +547,7 @@ Las fichas nombran también estas, de uno o dos capítulos: no llevan foto de es
 ## Decisiones de esta capa
 
 Registradas en `decisiones.md` (2026-11-02, capa 6) junto con las de `escaleta/hilos.md` §5. Las de la primera versión siguen (Malena en caps. 12, 16 y 18; Susana en caps. 10, 15 y 19; "Sabía que no eras vos" en cap-26; la llave de las plantas en cap-15 y la cascada sin Kreimer; Pedro junto a Tomás frente a la ceniza; Lucía no sabe 1984 por Pedro). Las de esta alineación:
-1. **R-01, el viaje sola** es de Lucía: cap-16 (Pedro calla), cap-19 (ella calla), cap-20 (el aviso leído), cap-21 y cap-22 (relee y elige no esperar), cap-23 (el teléfono sobre la mesa y "Fui."). Se borra el silencio declarado de cap-16 a cap-18: la relación avanza a distancia cada capítulo. Cap-13 los separa en página; cap-35 suma "Andá a declarar lo que vimos"; cap-36 y cap-38 suman beats.
+1. **R-01, el viaje sola** es de Lucía: cap-16 (Pedro calla), cap-19 (ella calla), cap-20 (el aviso leído), cap-21 y cap-22 (relee y elige no esperar), cap-23 (el teléfono sobre la mesa, "Fui." y la cuenta de ella por la visita, que él contesta con el vuelo). Se borra el silencio declarado de cap-16 a cap-18: la relación avanza a distancia cada capítulo. Cap-13 los separa en página; cap-35 suma "Andá a declarar lo que vimos"; cap-36 y cap-38 suman beats.
 2. **R-14 y R-15** cierran en cap-38 (el alba del 20); "Eran muertos. No eran ángeles." es de cap-34.
 3. **R-08** suma cap-14 (a distancia), cap-31 (Tomás decide llevarlos; Lucía cede) y "Todavía no." en cap-34.
 4. **R-19, el oficial del parte**, nueva (cap-34 a cap-38).
