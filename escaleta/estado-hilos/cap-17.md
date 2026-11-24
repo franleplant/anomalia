@@ -1,26 +1,26 @@
 # Estado de los hilos después de cap-17
 
-Foto del estado del libro **después de cap-17** («La primera noche»), sobre el texto cerrado en `capitulos/cap-17.md` (**v16**, la v10 con las correcciones sin juez de v11 a v16: `cap-17-v11-cambios.md`, `cap-17-v13-cambios.md`, `cap-17-v15-cambios.md`, sobre `cap-17-v6-mecanico.md`, `cap-17-v12-mecanico.md` y `cap-17-v14-mecanico.md`; `cap-17-v11-continuidad.md` y `cap-17-v13-continuidad.md`). Recerrada tras la deriva de v5 y revisada sobre v16 (2026-11-22): solo cambian el encabezado, la nota de revisión al final de AJUSTA y dos matices de Ismael ante la cifra; hilos, facciones, curva y para el próximo capítulo siguen. Segundo capítulo de la Parte Tres. Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-3.md` todavía no existe: el epígrafe de 1997 que fija la ficha («Llevé un sobre cerrado al Centro Atómico Bariloche…») no se cuenta como leído. Cap-17 ya no es el último capítulo cerrado en orden de lectura (están cerrados cap-18 a cap-38 y cap-99): esta foto no se copia a `escaleta/estado-hilos.md`.
+Foto del estado del libro **después de cap-17** («La primera noche»), sobre el texto cerrado en `capitulos/cap-17.md` (**v22**, recierre de la alfa, 2026-11-24: ítem 18 de `informes/plan-revision.md`, tipo trama, en v17, `cap-17-v17-cambios.md`; correcciones sin juez en v19 y v21, `cap-17-v19-cambios.md` y `cap-17-v21-cambios.md`, sobre `cap-17-v18-mecanico.md` y `cap-17-v20-mecanico.md`; `cap-17-v17-continuidad.md` y `cap-17-v21-continuidad.md`). La alfa corta un 17 % (3.514 → unas 2.915 palabras): la clase de vocabulario, la descripción de la pick-up de culata, la subida, el recuerdo de los dieciséis años y la mitad de los regresos de la ronda; la ronda, el gancho y todas las anclas del ledger quedan. Lo que cambia respecto de la foto anterior está en AJUSTA, al final. Segundo capítulo de la Parte Tres. Solo lo que está en página; lo que todavía no se reveló no entra. El epígrafe de la Parte Tres (1997, «Llevé un sobre cerrado al Centro Atómico Bariloche…») no se cuenta como leído aquí. Cap-17 no es el último capítulo cerrado en orden de lectura (están cerrados cap-18 a cap-38 y cap-99): esta foto no se copia a `escaleta/estado-hilos.md`.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | Fuerte. Tres usos: (1) Ismael muestra la piedra con dos dedos y al retirarlos queda segundos quieto (R2, el «recogimiento»); (2) Lucía, en el hostal, la astilla contra la pesa con la palma desnuda un minuto («Lucía le apoyó la astilla contra la pesa con la palma desnuda.»), la suelta sobre el pañuelo, y el video da 13 min 12 s (R8 con duda, R17, R18 sin nombre, como en cap-09); (3) la ronda de veinticuatro sin guantes, Ismael foco, suelta la piedra en la cajita: ven todos lo mismo (R9), el foco paga tres horas de unas diecinueve y los vecinos del foco más que los de enfrente (R10), piden ángeles y vuelven con la madre de Julián (R12: «no inventa: lo que ve el que tiene más fuerte»). La piedra, tres grados sobre el aire. El costo se ve: la dueña del hostal que golpea, la raya de sol corrida, los dedos fríos; en la ronda, la escarcha y las bocas grises. Nada revela que el objeto está vivo ni que graba («La piedra está viva, hermanos» es fe de Ismael y Lucía la corrige) | 0 |
+| H-01 El objeto y sus reglas | Fuerte. Tres usos: (1) Ismael muestra la piedra con dos dedos y al retirarlos queda segundos quieto, con la mano a medio camino del termo (R2, sin nombre en página: «I. retira los dedos: queda quieto, ojos abiertos. Segundos»); (2) Lucía, en el hostal, la astilla contra la pesa con la palma desnuda un minuto («Lucía le apoyó la astilla contra la pesa con la palma desnuda.»), la suelta sobre el pañuelo, y el video da 13 min 12 s (R8 con duda, R17, R18 sin nombre, como en cap-09); (3) la ronda de veinticuatro sin guantes, Ismael foco, suelta la piedra en la cajita: ven todos lo mismo (R9), el foco paga tres horas de unas diecinueve, «entre la sexta y la séptima parte», y los vecinos del foco más que los de enfrente (R10), piden ángeles y vuelven con la madre de Julián (R12: «no inventa: lo que ve el que tiene más fuerte»). La piedra, tres grados sobre el aire. El costo se ve: la dueña del hostal que golpea, la raya de sol corrida, «Le dolían los dedos de la mano que había abierto.»; en la ronda, la escarcha y las bocas grises. Nada revela que el objeto está vivo ni que graba («La piedra está viva, hermanos» es fe de Ismael y Lucía la corrige) | 0 |
 | H-02 La bitácora | Sin mover | 2 |
 | H-03 El topo | Tenue: el correo de Personal, «con indagatoria fijada» (la causa de mayo se mueve; P-509). Nadie nombrado | 0 (tenue) |
 | H-04 La galería y Tomás | Sin mover (Lucía no piensa en la carta) | 1 |
 | H-05 La Custodia y la extracción | Sin mover | 1 |
-| H-06 Wade Meridian | Hollis en Capilla, el jueves 18 a media tarde, en la puerta de la casa del Umbral: «Pregunto por la piedra.»; la pick-up gris plomo de culata, también a la mañana en la calle Techada. Funes lo saca. Sin nombre en página («El americano») | 0 |
-| H-07 El Umbral | Fuerte: la casa comunitaria, la vitrina, la piedra del abuelo albañil; el vocabulario (subir, pedir permiso, los Hermanos, recogimiento); las rondas de adentro del jueves y el viernes; la primera ronda; Ismael predica a la madre como respuesta; Lucía le da una cifra en público; pide el foco del sábado; Funes armado | 0 |
+| H-06 Wade Meridian | Hollis en Capilla, el jueves 18 a media tarde, en la puerta de la casa del Umbral: «Pregunto por la piedra.»; la pick-up gris plomo en la calle de tierra (sin *de culata*), y una igual a la mañana en la calle Techada. Funes lo saca. Sin nombre en página («El americano») | 0 |
+| H-07 El Umbral | Fuerte: la casa comunitaria, la vitrina, la piedra del abuelo albañil; el vocabulario dicho en escena por Julián (el foco es el maestro, «El que pide»; de la mano; «Se cruza sin guantes») y Nadia («Y se vuelve con frío»); el mantra para pedir permiso; «Subimos»; los Hermanos Mayores; la primera ronda; Ismael predica a la madre como respuesta; Lucía le da una cifra en público; pide el foco del sábado; Funes armado | 0 |
 | H-08 La cortina de Hitler | Sin mover | 5 |
-| H-09 Raúl y 2003 | El cronómetro de Raúl en la ronda; a los dieciséis lo vio volver del Centro sin saber qué hora era y escribirlo todo en un cuaderno; Lucía quiere pedir en la ronda «una noche de noviembre de 1997: su padre entrando al Centro» | 0 |
+| H-09 Raúl y 2003 | El cronómetro de Raúl en la ronda; Lucía quiere pedir en la ronda «una noche de noviembre de 1997: su padre entrando al Centro» | 0 |
 | H-10 Pedro y la Armada | Sin mover (Pedro, solo en la memoria de la barranca: «la cola del auto de Pedro sobre el vacío») | 1 |
 | H-11 La Anomalía | Sin la palabra; Capilla «lo más hondo» de la lista de Gastón; 13 lejos del mar | 0 |
 | H-12 Hanna y los nombres | Sin mover | 4 |
-| H-13 La ley | La causa: «postergada sin fecha», «con indagatoria fijada»; Lucía con «el domicilio fijado en Bariloche» y fuera de Río Negro | 0 |
+| H-13 La ley | La causa: «postergada sin fecha», «con indagatoria fijada» (sin el domicilio fijado desde v17) | 0 |
 | H-14 La mujer de la bahía | Sin mover | 2 |
-| H-15 La guardia | Funes, «el de la guardia»: cuenta gente, toma «el perímetro», se queda a un paso de Ismael de espaldas a él mirando el sendero | 0 |
+| H-15 La guardia | Funes, «el de la guardia»: cuenta gente, toma el perímetro («Esta noche el perímetro lo hago yo.»), se queda a un paso de Ismael de espaldas a él mirando el sendero | 0 |
 | H-16 Los epígrafes | `epigrafes/parte-3.md` no está escrito | 2 |
 
 ## Facciones
@@ -38,10 +38,10 @@ Foto del estado del libro **después de cap-17** («La primera noche»), sobre e
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Lucía Etchart | Entra al mundo que desprecia con planilla y reloj; sus números más limpios salen de ahí; convierte el dolor de veinticuatro en datos y da en público la cifra que Ismael le pide («Dígales lo que midió.»); no se da a sí misma la segunda medición ni la cuenta (el rigor como manera de no mirar); calla la astilla y para qué quiere el foco (su padre, 1997) | En su lugar (ficha; la omisión que critica en la Custodia) |
-| Ismael Cejas | Quiere la firma de la ciencia («Usted nos dio la razón», «Pregúntenle a ella»); se apropia de la madre de Julián («Te la mandaron»); a Lucía le dice «Lo vemos con los Hermanos» | En su lugar |
+| Lucía Etchart | Entra al mundo que desprecia con planilla y reloj; sus números más limpios salen de ahí; convierte el dolor de veinticuatro en datos y da en público la cifra que Ismael le pide («Lucía, dígales lo que midió.»); no se da a sí misma la segunda medición ni la cuenta (el rigor como manera de no mirar); calla la astilla y para qué quiere el foco (su padre, 1997) | En su lugar (ficha; la omisión que critica en la Custodia) |
+| Ismael Cejas | Quiere la firma de la ciencia («Usted nos dio la razón.», «Que después lo cuente ella, que sabe medir»); se apropia de la madre de Julián («Te la mandaron»); a Lucía le dice «Lo vemos con los Hermanos» | En su lugar |
 | Julián Acosta | Entusiasta, serio, «Nadi»; vuelve último y nombra a su madre; «Ahora está en un papel.»; no dice que tocó la piedra solo | En su lugar (cap-19 lo desarma Nadia) |
-| Nadia Acosta | Cuida a todos, también a Lucía; dice lo que el video no dice (bradicárdico); llora y no declara; «Yo también estaba» | En su lugar |
+| Nadia Acosta | Cuida a todos, también a Lucía; dice lo que el video no dice (bradicárdico); llora y no declara; después, «—Yo también la vi —dijo Nadia.» | En su lugar |
 | Sergio Funes | Cuenta, vigila, saca a Hollis sin preguntar; miente a Ismael; marca a Lucía («Si se mete en la ronda, la saco yo»; le mira el bolsillo); armado | En su lugar (P-054) |
 | Glenn Hollis | En Capilla, por la piedra | En su lugar |
 | Pedro, Malena, Tomás, Kreimer, Gastón, Olaciregui, Ibarra | Fuera de página (Pedro y Gastón, nombrados) | — |
@@ -50,10 +50,10 @@ Foto del estado del libro **después de cap-17** («La primera noche»), sobre e
 
 - Todo lo de las fotos de cap-00 a cap-16.
 - La piedra del Umbral, según Ismael, la sacó su abuelo, albañil de la obra de Huemul, en el cincuenta, del cajón de descarte de al lado del Laboratorio 2, «porque estaba tibia». Está tres grados sobre el aire.
-- En la ronda sin guantes todos ven lo mismo; el foco paga más (unas tres horas de diecinueve) y los que están a su lado más que los de enfrente.
+- En la ronda sin guantes todos ven lo mismo; el foco paga más (unas tres horas de diecinueve, «entre la sexta y la séptima parte») y los que están a su lado más que los de enfrente.
 - Pedir no elige lo que se ve: piden ángeles y ven a una mujer que Julián reconoce como su madre muerta.
 - En Capilla, el uso con la astilla cuesta menos que en todos los lugares medidos (13 contra 17, 19 y 25), lejos del mar.
-- Lucía, a los dieciséis, vio a su padre volver del Centro sin saber qué hora era y escribirlo en un cuaderno (noviembre de 1997, por lo que ella quiere pedir).
+- Lucía quiere pedir «una noche de noviembre de 1997: su padre entrando al Centro» (desde v17, sin el recuerdo de los dieciséis años).
 - Lo que el lector **no** vio: que la piedra está viva o graba; por qué la madre de Julián; qué vio Julián solo en mayo; quién es la mujer (no se dice que esté muerta en página: «Es mi mamá», «Te la mandaron»; Julián: «Tenía frío»).
 
 ## Curva de tensión
@@ -68,40 +68,41 @@ Foto del estado del libro **después de cap-17** («La primera noche»), sobre e
 
 Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-16 siguen en sus fotos.
 
-- **Lucía** (cap-17): «—Para una nave, tres grados es poco —dijo.» / «—Lo dice un termómetro que compré en Córdoba, en una sola medición —dijo Lucía—. Sin blanco y sin repetir.» / «—Soy la que mide.» / «—Que veintidós personas vieron lo mismo.» Coincide: cifras, unidades, segunda medición; la ironía la dice ella.
-- **Ismael** (cap-17): «—La estábamos esperando —dijo él—. Usted nos dio la razón.» / «—La piedra está viva, hermanos. Lo dice la física.» / «—Les pedimos ángeles y nos mandaron una madre. Ellos saben lo que necesitamos mejor que nosotros.» / «—Lo vemos con los Hermanos.» Coincide: «hermanos», la ciencia como bendición, dulce cuando niega.
-- **Julián** (cap-17): «—Lo de recién es el recogimiento» / «—Eso, Nadi. Es lo que dije.» / «—Es mi mamá.» / «—Es lo mismo —dijo Julián—. Ahora está en un papel.» Coincide: serio de alumno, «Nadi».
-- **Nadia** (cap-17): «—Cuando la suelta, Juli —dijo Nadia.» / «Volvió bradicárdico. Eso no lo dice el video.» / «—Yo le tomo el pulso a todo el mundo, doctora.» / «—Está bien, doctora.» / «—Ya sé —dijo Nadia—. Yo también estaba.» Coincide: clínica, sin horas («Eso me lo preguntó usted a mí»), «doctora», tierna con el hermano, cortante con Funes (no hay intercambio directo con él en este capítulo).
-- **Funes** (cap-17): «—Eso no se toca —dijo, sin moverse de la estufa.» / «—Maestro. La ronda es de la gente de la casa.» / «—Esta noche el perímetro lo hago yo. Ustedes, la columna de atrás.» / «—Usted, afuera. Si se mete en la ronda, la saco yo.» Coincide: «Maestro», vocabulario de guardia, frases cortas.
+- **Lucía** (cap-17): «—Para una nave, tres grados es poco —dijo.» / «—Lo dice un termómetro que compré en Córdoba, en una sola medición —dijo Lucía—. Sin blanco y sin repetir.» / «—Yo escribí un borrador. Alguien lo filtró.» / «—Soy la que mide.» / «—Que veintidós personas vieron lo mismo.» Coincide: cifras, segunda medición; la ironía la dice ella.
+- **Ismael** (cap-17): «La estábamos esperando. Usted nos dio la razón.» / «—Y salió con su firma —dijo Ismael—. Acá lo leímos todos.» / «—Hermanos Mayores —dijo Ismael—. Venimos con las manos abiertas. Que veamos a sus ángeles.» / «—Les pedimos ángeles y nos mandaron una madre. Ellos saben lo que necesitamos mejor que nosotros.» / «—Lo vemos con los Hermanos —dijo Ismael, más dulce que a nadie en toda la noche, y le sonrió.» Coincide: «hermanos», la ciencia como bendición, dulce cuando niega.
+- **Julián** (cap-17): «Los demás vamos de la mano y cruzamos con él» / «—Eso, Nadi. Es lo que dije.» / «—Es mi mamá.» / «—Es lo mismo —dijo Julián—. Ahora está en un papel.» Coincide: serio de alumno, «Nadi».
+- **Nadia** (cap-17): «—Y se vuelve con frío, Juli —dijo Nadia.» / «Volvió bradicárdico. Eso no lo dice el video.» / «—Yo le tomo el pulso a todo el mundo, doctora.» / «—Está bien, doctora.» / «—Yo también la vi —dijo Nadia.» Coincide: clínica, sin horas («Eso me lo preguntó usted a mí»), «doctora», tierna con el hermano; sin intercambio directo con Funes en este capítulo.
+- **Funes** (cap-17): «—Eso no se toca —dijo, sin moverse de la estufa.» / «La ronda es de la gente de la casa.» / «Esta noche el perímetro lo hago yo. Ustedes, la columna de atrás.» / «—Usted, afuera —le dijo Funes antes de que se sentara—. Si se mete en la ronda, la saco yo.» Coincide: «Maestro», vocabulario de guardia, frases cortas.
 - **Hollis** (cap-17): «—Buenas tardes —dijo, con cada sílaba entera—. Pregunto por la piedra.» Coincide (castellano de manual).
-- **El guía** (cap-17, sin nombre): «—El de la túnica a veces tarda» / «—Eso lo dice usted.»
+- **El guía** (cap-17, sin nombre): «—El de la túnica a veces tarda —dijo el guía—. A las cuatro yo bajo, con él o sin él.» / «—Usted cuéntelos también, entonces —dijo el guía». Habla de más y en otro registro que Pedro (lo pide `informes/plan-revision.md` §8 de la Parte Tres).
+- **El hombre de polar** (cap-17, sin nombre): «—Frío —dijo él—. No me siento las manos.»
 
 ## Motivos
 
 | motivo | dónde apareció | estado |
 |---|---|---|
-| testigo | **fuerte**: «Ella viene de testigo, Sergio.» / «Testigo de qué.» / «De lo que pase»; Lucía toma declaración a cada uno antes de que hablen entre ellos; «Ahora está en un papel.» | se carga |
+| testigo | **fuerte**: «Ella viene de testigo, Sergio.» / «Testigo de qué.» / «De la ronda entera. Que después lo cuente ella, que sabe medir»; Lucía toma declaración a cada uno antes de que hablen entre ellos; «Ahora está en un papel.» | se carga |
 | grabación | el teléfono contra el vaso del baño filma a Lucía; la planilla de veinticuatro filas; el libro de la confitería | fuerte |
-| memoria | Lucía a los dieciséis en la puerta de la cocina; la madre de Julián en la cocina de azulejos verdes | fuerte |
-| silencio | baja de forma, como pedía la foto anterior: Lucía no dice lo de la astilla ni para qué quiere el foco; Funes miente a Ismael; Nadia «—Después.» | medio (cambió de forma: el método) |
+| memoria | la madre de Julián en la cocina de azulejos verdes; la noche de noviembre de 1997 que Lucía quiere pedir | fuerte |
+| silencio | baja de forma, como pedía la foto anterior: Lucía no dice lo de la astilla ni para qué quiere el foco; Funes miente a Ismael; Nadia «Después» | medio (cambió de forma: el método) |
 | guardia | Funes, «el de la guardia», el perímetro, a un paso de Ismael de espaldas | fuerte |
 | relojes | el cronómetro de Raúl en la ronda; trece minutos doce en el video; el guía que baja «A las cuatro»; «I.: 3 h de ~19» | fuerte |
 | manos | el dorso en el vidrio; dos dedos en la piedra; la astilla contra la pesa con la palma desnuda; la mano en la axila; la mano de Ismael en el aire; dos dedos de Nadia en las muñecas y el cuello; la mano en el codo de Hollis; la mano cerrada sobre el pañuelo | fuerte |
 
 **Lugares, detalles ya usados (rotar).**
 - Capilla del Monte: la calle Techada, los bancos con marcianos de fibra de vidrio, la calle de tierra de la casa del Umbral.
-- La casa del Umbral: la vitrina de vidrio corredizo, la cajita de madera con terciopelo azul, la estufa a garrafa, las sillas en círculo, la cocina con el agua, las camperas puestas adentro.
-- El hostal: la pieza con el caloventor que huele a polvo quemado, la mesa de fórmica arrimada a la puerta, la percha, el vaso del baño, la raya de sol en el piso, la dueña con la frazada («Esta noche hiela fuerte, dicen»), el desayuno.
-- La noche: el libro de la confitería al pie, el puente colgante, más de una hora detrás de la linterna del guía, el pasto amarillo duro de helada, la piedra suelta del tamaño de un auto, antes del refugio; el frontal en rojo; las mantas plateadas.
+- La casa del Umbral: la vitrina de vidrio corredizo, la cajita de madera con terciopelo azul, la estufa, las sillas en círculo, la cocina con el agua, las camperas puestas adentro.
+- El hostal: la pieza con el caloventor que huele a polvo quemado, la mesa de fórmica arrimada a la puerta, la percha, el vaso del baño, la raya de sol en el piso, la dueña con otra frazada, el desayuno.
+- La noche: el libro de la confitería al pie, más de una hora detrás de la linterna del guía, el frío por las suelas, la piedra suelta del tamaño de un auto, antes del refugio; el frontal en rojo; la escarcha en la túnica; las mantas plateadas. (El puente colgante y el pasto amarillo salieron en v17: quedan libres para cap-19.)
 - Para cap-19 (la ficha lo pide): la ronda de cerca, la subida y la mochila de Funes en detalle no repiten estos detalles; la medición del tercer día es en el patio, con Nadia.
 
 ## Relaciones
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-14 Lucía y Nadia (y Julián) | Empieza en persona: Nadia le cuenta lo que el video no dice, le toma el pulso sin pensarlo («Está bien, doctora.»), le deja su manta; Julián le explica el vocabulario y le pregunta si la vio | 0 |
+| R-14 Lucía y Nadia (y Julián) | Empieza en persona: Nadia le cuenta lo que el video no dice, le toma el pulso sin pensarlo («Está bien, doctora.»), le deja su manta; Julián le dice cómo se cruza y le pregunta si la vio; Nadia le confiesa «Yo también la vi» | 0 |
 | R-15 Lucía e Ismael | Empieza: él la quiere de testigo y le pide la cifra delante de todos; ella le corrige la física, le da «veintidós» y le pide el foco callando para qué | 0 |
-| R-07 Lucía y Raúl | El cronómetro; la noche de 1997 desde la puerta de la cocina; lo que quiere pedir | 0 |
+| R-07 Lucía y Raúl | El cronómetro; lo que quiere pedir (la noche de noviembre de 1997) | 0 |
 | R-13 Lucía y Dekker | Sin Dekker: Hollis en el pueblo (anuncia a Wade) | 0 (tenue) |
 | R-01 Lucía y Pedro | Sin beat (Pedro, solo la cola del auto en la memoria de la barranca) | 1 |
 | R-02 Pedro y Malena | Sin beat | 1 |
@@ -128,7 +129,7 @@ Lucía empuja casi todo: mide sin permiso, impone sus condiciones de testigo, av
 
 - Lucía: habla a medias con Funes («Ese hombre es peligroso.», sin por qué; costo: alimenta su guardia y su arma); habla en público con una cifra («veintidós»; costo: Ismael se la pidió delante de todos y le sirve de aval); calla la astilla, la medición del hostal y para qué quiere el foco (su padre; costo: la misma omisión que le critica a la Custodia, y Funes en la mira); se calla la cuenta que ya podía hacer.
 - Funes: no pregunta por qué; le miente a Ismael («Un turista»); calla el arma hasta que se ve.
-- Nadia: dice lo que el video no dice (bradicárdico); calla qué vio («—Después.»), y después lo dice a medias («Yo también estaba»).
+- Nadia: dice lo que el video no dice (bradicárdico); calla qué vio («Después»), y después lo dice a medias («Yo también la vi»).
 - Julián: dice «Es mi mamá»; calla que tocó la piedra solo en mayo.
 - Ismael: habla por todos («Nos contestaron»); calla qué quiere de Lucía.
 
@@ -142,7 +143,7 @@ Lucía empuja casi todo: mide sin permiso, impone sus condiciones de testigo, av
 | Nadia Acosta | cap-17, escena 4 (tomándole el pulso a un viejo) |
 | Sergio Funes | cap-17, escena 4 (sube el cierre de la mochila) |
 | Glenn Hollis | cap-17, escena 1 (se va en la pick-up, jueves 18 a media tarde) |
-| el guía de la excursión (sin nombre) | cap-17, escena 3 (fumando en el sendero) |
+| el guía de la excursión (sin nombre) | cap-17, escena 3 (vuelve al sendero) |
 | la dueña del hostal (sin nombre) | cap-17, escena 2 |
 | Pedro Freire | cap-16, escena 3 (en cap-17, en la memoria de la barranca) |
 | Tomás Yáñez | cap-16, escena 2 |
@@ -159,7 +160,7 @@ Lucía empuja casi todo: mide sin permiso, impone sus condiciones de testigo, av
 | la pick-up gris plomo | cap-17, escena 1 (en Capilla) |
 | el arma de Funes | cap-17, escena 4 (en la mochila, bajo las mantas) |
 | el cronómetro de Raúl | cap-17, escena 3 |
-| el termómetro de contacto (sonda) | cap-17, escena 1 |
+| el termómetro con sonda | cap-17, escena 1 |
 | el péndulo de un kilo (hilo de nailon) | cap-17, escena 2 (bajado de la percha) |
 | la planilla de Lucía | cap-17, escena 4 (con «señora» en cada fila y la suma) |
 | la carta de Tomás | cap-15, escena 4 (sin mención en cap-16 ni cap-17 por Lucía) |
@@ -167,7 +168,7 @@ Lucía empuja casi todo: mide sin permiso, impone sus condiciones de testigo, av
 | la casa de Tomás; el Brazo | cap-16 |
 | Capilla del Monte | cap-17 |
 
-Capítulos desde el último respiro: 0 (Julián y el vocabulario, «Eso, Nadi»; «doctora»).
+Capítulos desde el último respiro: 0 (Julián y Nadia, «Eso, Nadi»; «doctora»).
 
 ## Apertura y cierre
 
@@ -176,6 +177,19 @@ Capítulos desde el último respiro: 0 (Julián y el vocabulario, «Eso, Nadi»;
 
 ## AJUSTA (para las fichas futuras)
 
+**Recierre de la alfa sobre v22 (2026-11-24).** Lo que la alfa cambió y las fotos de cap-18 en adelante pueden dar por hecho sin que esté en página (no se reescriben: se anota aquí):
+
+- **A-17. Sin vocabulario explicado.** Salen *recogimiento* (ningún capítulo lo usa), *las rondas de adentro* del jueves y el viernes y *la vigilia* del domingo; la ficha de cap-17 los sigue nombrando (arquitecto). En página quedan, dichos por quien los usa: el foco es el maestro, «El que pide»; «Los demás vamos de la mano y cruzamos con él»; «Se cruza sin guantes»; «Y se vuelve con frío, Juli»; el mantra para pedir permiso; «Subimos». Las fichas de cap-22, cap-26 y cap-29 que dicen *vigilia* la presentan si la usan; cap-19 y cap-22 no pueden dar por leída la explicación.
+- **A-18. La fracción.** «I.: 3 h de ~19. ¿1/6? ¿1/7?» y «Tres de unas diecinueve daban entre la sexta y la séptima parte, según cómo redondeara la suma». La A-10 de abajo queda cerrada: cap-19 dice la regla («la séptima parte») sin contradecir la página. Ancla de P-029 actualizada.
+- **A-19. La pick-up sin *de culata*.** En cap-17 solo «Desde la ventana, Lucía vio una pick-up gris plomo estacionada en la calle de tierra.»; la descripción del estacionamiento en la Parte Tres queda en cap-23 (`plan-revision.md` §8). P-002 actualizado. Ya no está *A ella no la había mirado.*: la página dice solo «El hombre de la puerta miraba la vitrina por encima del hombro de Ismael.»
+- **A-20. Sin el recuerdo de los dieciséis años** (Raúl volviendo del Centro sin saber la hora, el cuaderno): queda el pedido, «una noche de noviembre de 1997: su padre entrando al Centro». Ningún capítulo posterior cita ese recuerdo de cap-17 (cap-22 tiene otro, el teléfono del Balseiro).
+- **A-21. Sin el domicilio fijado en Bariloche ni el micro** en página («Viajó sola, con la astilla en el bolsillo de la campera»); el termómetro queda como «un termómetro que compré en Córdoba», sin el porqué de la pistola. La decisión A-6 de la deriva de v5 sigue valiendo fuera de página.
+- **A-22. Cortes de la ronda.** Fuera el puente colgante, el pasto amarillo, el abrazo al guía, la brasa de su cigarrillo (el guía ya no fuma en página), la chica de las zapatillas de lona, *No pienso tocar a nadie.* y la segunda llamada de Ismael. El guía tiene una réplica nueva: «—Usted cuéntelos también, entonces —dijo el guía». Los regresos de la mujer de enfrente y del muchacho de barba rala, en dos o tres oraciones; el de Nadia, en una («Después»).
+- **A-23. Cambios de réplica.** Nadia ya no dice *Yo también estaba* sino «—Yo también la vi —dijo Nadia.»; Ismael: «Y salió con su firma» y «Que después lo cuente ella, que sabe medir» (antes, *De lo que pase*); «Lo vemos con los Hermanos» va en la misma réplica que la sonrisa; la manta que cruje ya no está. «Lo archivó.» (antes, *Lo archivó sin contestar.*). «Capilla: ¿13?» (antes, *Capilla: 13?*): cap-19 tiene la tabla pasada en limpio («Capilla, jue. 18: 13,2»), sin conflicto.
+- **A-24. Anclas.** Todas las de cap-17 siguen en el texto (P-029, P-036, P-044, P-054, P-099, P-509, P-511); P-099 («Yo le tomo el pulso a todo el mundo, doctora.») y P-511 («Era tu mamá, hijo. Te la mandaron.») se restauraron en v21 después de perderse en v19.
+
+Las de la revisión anterior siguen, salvo lo que corrigen las de arriba:
+
 Las doce AJUSTA de la revisión de v5 quedaron decididas en `decisiones.md` (deriva de cap-17 v5): «manda la página» en todas. Lo que queda para las fichas:
 
 - **A-1. Hollis en Capilla el jueves 18**, en la puerta y en la calle Techada («Pregunto por la piedra.»): fila en `facciones.md` §6 y en `biblia/cronologia.md` (hecha en este recierre). Funes sabe que es peligroso; Ismael cree que era «Un turista». La página no dice si Hollis vio a Lucía. Cap-19: Funes lo reconoce el martes 23; Ismael no lo une con el jueves (recordatorio en la ficha).
@@ -183,18 +197,18 @@ Las doce AJUSTA de la revisión de v5 quedaron decididas en `decisiones.md` (der
 - **A-3. Lucía dio una cifra en público** («Que veintidós personas vieron lo mismo.»): la cuenta en voz alta de cap-19 es la segunda; cap-23 y la caravana (P-055) pueden cobrarla sin repetirla.
 - **A-4. «Esta vez la vimos todos»** contra lo que Julián vio solo en mayo (`personajes.md`): cap-19 (beats 7 y 9) lo compatibiliza.
 - **A-5. El pedido del foco** es para el sábado («El sábado quiero ser el foco»), con motivo a medias («Para medirlo desde adentro.»), delante de Funes; sin respuesta («—Lo vemos con los Hermanos.»).
-- **A-6. El termómetro de contacto con sonda**, comprado en Córdoba al bajar del micro: entrada nueva en el glosario (hecha en este recierre); la pistola infrarroja sigue siendo suya. Cap-21 y cap-22 ya lo usan.
-- **A-7. El libro de la confitería y el guía**: veinticuatro nombres a cargo del guía, el de Lucía abajo, en otra letra; el guía es amigo de Ismael y **no miembro** (`facciones.md` §3.3): fuma en el sendero, cuenta cabezas, baja «A las cuatro». El registro sigue siendo la pista de Malena.
+- **A-6. El termómetro de contacto con sonda**, comprado en Córdoba (el micro ya no está en página, A-21): entrada nueva en el glosario (hecha en este recierre); la pistola infrarroja sigue siendo suya. Cap-21 y cap-22 ya lo usan.
+- **A-7. El libro de la confitería y el guía**: veinticuatro nombres a cargo del guía, el de Lucía abajo, en otra letra; el guía es amigo de Ismael y **no miembro** (`facciones.md` §3.3): cuenta cabezas, baja «A las cuatro» (ya no fuma en página, A-22). El registro sigue siendo la pista de Malena.
 - **A-8. «doctora»**, dos veces en boca de Nadia; el pedido de Lucía de cap-19 (beat 9) llega tarde a propósito.
-- **A-9. Ismael**: campera de jean gastada en los codos, «la misma barba corta» del video, túnica clara para la ronda; más bajo que en el video.
-- **A-10. La cifra del foco es 1/6 en página** («I.: 3 h de ~19. 1/6»), no la séptima parte de la ficha y de `sistema.md` §6: cap-19 usa la de la página o la rehace con su propia planilla (P-029).
+- **A-9. Ismael**: campera de jean gastada en los codos, túnica clara para la ronda; más bajo que en el video (la barba corta salió en v17).
+- **A-10. (Cerrada en v17, A-18.)** La cifra del foco ya no es 1/6 fijo: «I.: 3 h de ~19. ¿1/6? ¿1/7?».
 - **A-11. Gastón le dio el valor de Capilla** («con Capilla subrayado porque era lo más hondo de su lista»); Lucía no hizo la cuenta: cap-19 (beat 2) la hace sin pedirlo otra vez.
 - **A-12. La indagatoria** aparece por primera vez aquí («con indagatoria fijada»); cap-15 cerrado no tiene la cédula (alfa). P-509 en el ledger. P-510 (Susana en la casa el 24/5) sigue sin fila en el ledger: pedido de `decisiones.md` 2026-11-13 pendiente.
-- **A-13. Lucía y 1997**: quiere pedir «una noche de noviembre de 1997: su padre entrando al Centro», sola o en la ronda; a los dieciséis lo vio volver y escribir en un cuaderno. Cap-19 parte de ese pedido.
+- **A-13. Lucía y 1997**: quiere pedir «una noche de noviembre de 1997: su padre entrando al Centro», sola o en la ronda. Cap-19 parte de ese pedido (el recuerdo de los dieciséis años salió en v17, A-20).
 - **A-14. Lo que Lucía no hizo**: la segunda medición del hostal y la cuenta con los números de Gastón; el viernes 19 (Lucía cronometra la segunda ronda, `facciones.md`) no está en página.
-- **A-15. Nadia vio a la madre** («Yo también estaba») y lloró; no dijo qué sintió. Lucía tiene su manta.
+- **A-15. Nadia vio a la madre** («Yo también la vi») y lloró; no dijo qué sintió. Lucía tiene su manta.
 - **A-16. El termómetro de contacto existe desde el 18/6** (`cap-17-v7-continuidad.md`, A-1): la fila *Pedro y el termómetro* de `biblia/sistema.md` pone en cap-05 (mayo) «el termómetro de contacto»; en mayo Lucía tiene la pistola. Si la alfa escribe ese uso, va sin «de contacto» (arquitecto).
-- **Revisión sobre v16 (2026-11-22).** Las correcciones de v11 a v16 son de forma y no cambian hechos: sale *—Mejor.* de Funes, el temblor de la mandíbula del muchacho de barba rala, el parpadeo de Ismael a las tres horas, *Ismael cerró los ojos y asintió, como si la cifra la hubiera puesto él* y *Lucía no sacó el cronómetro*; la escena 2 cierra ahora en «La segunda medición le iba a costar otro tanto, y a las nueve la pasaban a buscar.»; el ancla de P-054 («Funes vio adónde apuntaba la luz y subió el cierre.») volvió en v13. Nada de lo que las fotos de cap-18 en adelante dan por hecho cambia. Dos citas del ledger y de la cronología se actualizaron a la página: «Marcaba tres grados sobre el aire de la sala.» (P-044, cronología) y «una pick-up gris plomo esperaba de culata, derecha, sin una maniobra de más» (P-002). Sin el gesto de Ismael ante la cifra, que la use como aval queda en «Pregúntenle a ella» y «Dígales lo que midió.»: cap-19 y cap-23 no pueden citar que asintió.
+- **Revisión sobre v16 (2026-11-22).** Las correcciones de v11 a v16 son de forma y no cambian hechos: sale *—Mejor.* de Funes, el temblor de la mandíbula del muchacho de barba rala, el parpadeo de Ismael a las tres horas, *Ismael cerró los ojos y asintió, como si la cifra la hubiera puesto él* y *Lucía no sacó el cronómetro*; la escena 2 cierra ahora en «La segunda medición le iba a costar otro tanto, y a las nueve la pasaban a buscar.»; el ancla de P-054 («Funes vio adónde apuntaba la luz y subió el cierre.») volvió en v13. Nada de lo que las fotos de cap-18 en adelante dan por hecho cambia. Dos citas del ledger y de la cronología se actualizaron entonces a la página (la de P-002 cambió otra vez en v22, A-19). Sin el gesto de Ismael ante la cifra, que la use como aval queda en «Lucía, dígales lo que midió.»: cap-19 y cap-23 no pueden citar que asintió.
 - **Correcciones de la deriva (cerradas).** C-1: Nadia dice ahora «Volvió bradicárdico. Eso no lo dice el video.» (las manos heladas las dice el video de cap-15). C-2: «Lucía le apoyó la astilla contra la pesa con la palma desnuda.» (R18, como en cap-09; cap-19 la reusa «como en el hostal»). Ninguna ancla del ledger citaba esas líneas. NOTA-6 sigue: «Les pedimos ángeles y nos mandaron una madre.» antes de que Julián hable es interpretación de Ismael.
 
 ## Para el próximo capítulo

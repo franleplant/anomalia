@@ -81,7 +81,7 @@ Ninguna (la escena grande de la ronda es cap-19, EG-3; esta es su ensayo y tiene
 
 ## Promesas que siembra
 - **P-036** El objeto no inventa: Ismael pide ángeles y todos vuelven contando a la madre de Julián; "no inventa" en el margen de la planilla.
-- **P-029** El reparto, el foco paga más: Ismael tres horas, los otros entre 35 y 50 minutos; la suma en la planilla.
+- **P-029** El reparto, el foco paga más: Ismael tres horas, los otros entre 35 minutos y una hora (los de al lado del foco, los últimos); la suma en la planilla.
 - **P-054** Funes se arma: la culata entre las mantas plateadas.
 - **P-099** Nadia, la que cuida a los ausentes: el pulso a los que siguen ausentes y a Lucía («Está bien, doctora.»); la manta térmica doblada en su mochila (alta de continuidad; progreso en cap-19, el suero; pago en cap-33 y cap-34).
 - Progreso de **P-028** (la cadena: todos ven lo mismo), **P-034** (trece minutos con signo de pregunta), **P-044** (el abuelo albañil), **P-002** (Hollis en el pueblo).
