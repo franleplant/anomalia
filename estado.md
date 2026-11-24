@@ -1,6 +1,6 @@
 # Estado
 
-Generado por `herramientas/libro.py estado` el 2026-11-24 18:48. No se edita a mano: sale de los archivos.
+Generado por `herramientas/libro.py estado` el 2026-11-24 19:16. No se edita a mano: sale de los archivos.
 
 - **Última fase terminada:** borrador-parte-5
 - **Fases terminadas:** investigacion, diseno, piloto, borrador-parte-1, borrador-parte-2, borrador-parte-3, borrador-parte-4, borrador-parte-5
@@ -12,7 +12,6 @@ Generado por `herramientas/libro.py estado` el 2026-11-24 18:48. No se edita a m
 
 ## Últimas líneas de la bitácora
 
-- 2026-11-24 16:16 · cap-35: cerrado con v14 (4345 palabras)
 - 2026-11-24 16:22 · siembras perdidas restauradas: P-521
 - 2026-11-24 17:33 · cap-37: cerrado con v20 (3125 palabras)
 - 2026-11-24 17:46 · cap-37: cerrado con v22 (3122 palabras)
@@ -20,5 +19,6 @@ Generado por `herramientas/libro.py estado` el 2026-11-24 18:48. No se edita a m
 - 2026-11-24 18:20 · cap-38: cerrado con v18 (2234 palabras)
 - 2026-11-24 18:38 · cap-99: cerrado con v14 (2247 palabras)
 - 2026-11-24 18:48 · cap-99: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
+- 2026-11-24 19:16 · verificación de la alfa: 6 problemas ALTA (informes/estructura-verificacion.md)
 
 Cómo lanzar y reanudar una fase: ver `CLAUDE.md`. El detalle de cada paso: `workflow.md`.

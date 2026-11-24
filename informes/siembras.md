@@ -54,7 +54,7 @@ Ninguna.
 | cap-35 | 7 | 32 |
 | cap-37 | 2 | 28 |
 | cap-38 | 4 | 10 |
-| cap-99 | 2 | 20 |
+| cap-99 | 2 | 22 |
 
 - Capítulos sin siembras: ninguno
 - Capítulos con más de seis siembras: cap-00, cap-01, cap-02, cap-03, cap-04, cap-05, cap-06, cap-07, cap-08, cap-09, cap-10, cap-11, cap-12, cap-13, cap-15, cap-17, cap-19, cap-23, cap-24, cap-28, cap-30, cap-35
