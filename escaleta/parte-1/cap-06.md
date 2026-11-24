@@ -19,7 +19,8 @@ Villa La Angostura; domingo 3 de mayo de 2026, primer domingo de mayo.
 **Restricción** (`revelaciones.md` §4): la página no nombra la boca de agua ni la cueva, ni dice qué hay adentro de la ladera: "la ladera de enfrente", "la tierra que se cerró".
 
 ## Extensión objetivo
-**Extensión objetivo**: 2.800 palabras
+**Extensión objetivo**: 2.000 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 7; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 
 Escena 1: 600. Escena 2: 1.000. Escena 3: 1.200.
 

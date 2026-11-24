@@ -16,7 +16,8 @@ Lucía Etchart; 2026. Mide con números; la ironía sobre instituciones, una vez
 Clima: otoño atlántico, viento del sur, 10 a 15 °C.
 
 ## Extensión objetivo
-**Extensión objetivo**: 3.000 palabras
+**Extensión objetivo**: 1.800 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 13; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 
 Escena 1: 800. Escena 2: 900. Escena 3: 900. Escena 4: 400.
 

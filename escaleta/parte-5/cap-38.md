@@ -17,7 +17,8 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de 
 - **Residencia Los Tilos y el departamento de Pedro frente al puerto, Mar del Plata, domingo 11 y lunes 12 de octubre.** Detalles de §7.3 y §7.1 distintos de cap-36: el deck con las sillas de plástico; la caja de alfajores de otra residente (sin torta: la torta es de los cien años, cap-99); el olor a caldo del domingo; la ventana de la guardia de cuatro; el faro de Punta Mogotes al sur. Hace de **casa**.
 
 ## Extensión objetivo
-**Extensión objetivo**: 4.500 palabras
+**Extensión objetivo**: 2.400 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 39; el capítulo termina en «Había dormido de corrido.»; el reparto de abajo baja en la misma proporción y no se rellena.)
 - Escena 1, el alba en la puerta (20 de septiembre): 900.
 - Escena 2, once días (20 al 30 de septiembre): 900.
 - Escena 3, la caleta (3 al 6 de octubre): 1.500.

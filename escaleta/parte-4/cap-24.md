@@ -17,7 +17,8 @@ Residencia Los Tilos, Mar del Plata; domingo 5 de julio de 2026, de las 11:00 a 
 - Antecedente fuera de página: Rosa llamó el jueves 2 (Javier agitado desde el miércoles, pide "la caja", repite una frase en alemán); Pedro voló desde Bariloche el sábado 4 porque su padre pedía la caja; la caja de lata está desde la tarde del domingo 19 de abril en el estante de arriba del ropero de la pieza de Javier, en Los Tilos («Déjela en el ropero de él, mi hijo», Rosa; cap-02, el *deck*; P-063), con el atado adentro, todavía con su piolín, y sin la foto de Amparo, que se quedó Javier (deriva de cap-02 v3, A-3). Su padre la bajaba una vez por año y la volvía a subir sin abrirla delante de nadie (cap-02; A-6): Pedro puede recordarlo al bajarla, no contradecirlo.
 
 ## Extensión objetivo
-**Extensión objetivo**: 5.500 palabras
+**Extensión objetivo**: 2.800 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 25; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 - Escena 1 (el cuaderno de Rosa y la médica): 1.600.
 - Escena 2 (el manual): 2.400.
 - Escena 3 (reacción: el recibo y la constancia; la salida; el viaje): 1.500.

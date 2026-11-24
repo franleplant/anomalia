@@ -17,7 +17,8 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de 
 - **Qué hace el lugar.** Encierro y multitud que empieza: un pueblo de invierno, todavía vacío, que en tres días junta a la Custodia, a Wade, a una jueza y a una caravana anunciada. El Brazo, desde la orilla quemada, es la tumba que todos miran.
 
 ## Extensión objetivo
-**Extensión objetivo**: 6.000 palabras
+**Extensión objetivo**: 2.500 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 24; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 - Escena 1, la ceniza: 1.300.
 - Escena 2, lo que vio: 1.300.
 - Escena 3, el portón: 2.000.

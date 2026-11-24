@@ -15,7 +15,8 @@ Pedro Freire; 2026. Mando y riesgo: salidas, jerarquías, quién telefonea a qui
 - **Escena 4.** La ruta, miércoles 22; Bariloche, jueves 23: la barrera del Centro Atómico al anochecer, la Bustillo, la casa de ciprés de Lucía en Melipal con la pila de leña más alta que la baranda. **Qué hace el lugar:** el porche, de frontera: ella no lo deja pasar.
 
 ## Extensión objetivo
-**Extensión objetivo**: 3.200 palabras
+**Extensión objetivo**: 2.600 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 5; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 
 Apertura: 250. Escena 1: 900 (con la escribanía en un párrafo). Escena 2: 1.300. Escena 3: 700. Escena 4: 1.050. Diálogo: cerca de la mitad; la escena 2, casi entera.
 

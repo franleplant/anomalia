@@ -14,7 +14,8 @@ Lucía Etchart; 2026. Números: la única del elenco que mide así; adentro de l
 - **Escena 3.** Una cabaña en Villa Los Coihues que Pedro alquila; viernes 8, con la primera nevada del año sobre la ciudad (`dossiers/cap-08.md`), y sábado 9 a la mañana. Troncos, estufa a leña, una mesa larga, dos puertas. **Qué hace el lugar:** de laboratorio sin paredes.
 
 ## Extensión objetivo
-**Extensión objetivo**: 2.800 palabras
+**Extensión objetivo**: 1.600 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 9; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 
 Escena 1: 900 (el registro, no más de 300). Escena 2: 1.000. Escena 3: 900.
 

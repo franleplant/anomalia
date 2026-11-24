@@ -15,7 +15,8 @@ Lucía Etchart; 2026. Mide con números; nadie más le presta esa mirada. La iro
 - **Escena 4.** La cabaña de Villa Los Coihues; sábado 16, al alba.
 
 ## Extensión objetivo
-**Extensión objetivo**: 3.200 palabras
+**Extensión objetivo**: 2.100 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 11; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 
 Escena 1: 900. Escena 2: 800. Escena 3: 1.000. Escena 4: 500.
 

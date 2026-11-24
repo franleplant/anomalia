@@ -21,7 +21,8 @@ Un solo punto de vista por escena; corte con `* * *`.
 - **Por qué Abigail busca a Lucía:** la peregrina la vio de espaldas y no oyó ningún nombre; en la Lista no hay ninguno con chasquidos. La única que oyó el nombre es Lucía, y Abigail lo sabe por la línea de Malena. Un nombre que nadie escribió solo se puede oír: por eso viaja. No espera que Lucía lo diga bien (es castellanohablante y lo oyó una vez, adentro de una ausencia): espera que lo diga, aunque sea mal, y la que va a reconocerlo o no es la abuela, por el teléfono, que lo conoce dicho mal por los suyos (escena 1, beat 4).
 
 ## Extensión objetivo
-**Extensión objetivo**: 3.700 palabras
+**Extensión objetivo**: 2.150 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 40; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 - Escena 1 (Abigail, Keetmanshoop): 1.300 palabras.
 - Escena 2 (Lucía, Los Tilos): 2.400 palabras, de las que unas 500 son del beat 8 (el cuaderno), el golpe del capítulo, y unas 250 del silencio de los beats 10 y 11.
 

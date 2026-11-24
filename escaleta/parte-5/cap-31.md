@@ -20,7 +20,8 @@ Martes 21 de julio de 2026, de las ocho de la mañana a la medianoche. Cuatro lu
 Clima: frío seco de la semana posterior al temporal; nieve en los cerros; el sol se pone a las 18:43 (`lugares.md` §4). Para la noche siguiente el pronóstico anuncia nevada.
 
 ## Extensión objetivo
-**Extensión objetivo**: 4.500 palabras
+**Extensión objetivo**: 2.800 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 32, con la escena nueva de Lucía y Nadia (unas 400) adentro; el resto del reparto de abajo baja en la misma proporción y no se rellena.)
 - Escena 1, las mantas (ahumadero, mañana): 1.000.
 - Escena 2, el retén (Ismael y Funes): 1.200.
 - Escena 3, el bote del vecino (Gastón y Tomás): 700.

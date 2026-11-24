@@ -12,7 +12,8 @@ Pedro Freire; 2026. Percepción (`personajes.md`): en clave de mando y de riesgo
 La cabaña de Villa Los Coihues (troncos, estufa a leña, una mesa larga, un deck sobre la huella de ripio, dos puertas), sábado 9 a lunes 11 de mayo. Clima: nieve vieja en las sombras, sol bajo, 0 a 8 °C. **Qué hace el lugar:** de laboratorio sin paredes: una cabaña con dos puertas que no alcanzan.
 
 ## Extensión objetivo
-**Extensión objetivo**: 3.000 palabras
+**Extensión objetivo**: 1.900 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 10; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 
 Escena 1: 1.100. Escena 2: 1.100. Escena 3: 800.
 

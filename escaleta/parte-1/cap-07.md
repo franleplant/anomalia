@@ -14,7 +14,8 @@ Pedro Freire; 2026. Mando y riesgo: las salidas del laboratorio, la ronda de la 
 - **Escena 3.** El Centro, lunes 4, de las ocho y media a las diez: la sala, el pasillo, el estacionamiento y la barrera, con un camión de la Armada esperando. **Qué hace el lugar:** de aduana: la institución viene a llevarse lo suyo.
 
 ## Extensión objetivo
-**Extensión objetivo**: 4.200 palabras
+**Extensión objetivo**: 3.200 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 8; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 
 Escena 1: 700. Escena 2: 2.300. Escena 3: 1.200. Diálogo: un tercio.
 

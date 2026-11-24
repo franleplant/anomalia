@@ -17,7 +17,8 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de 
 - **Qué hace el lugar.** Espejo: Pedro reconoce la curva de la huella antes que la casa; el cuerpo se acuerda de haber esperado ahí. La ventana de la cocina, con la ladera a la vista, es el lugar desde donde Tomás lo miró en 1996 (el epígrafe). El Brazo hace de amenaza callada: la lancha de la Custodia está trabajando en la costa de enfrente y nadie del pueblo la mira. Detalles de `lugares.md`: coihues y ñires, la casa de alerce, relojes que atrasan, la loza buena, la Chola, el banco junto a la ventana, el colectivo internacional que pasa por la ruta.
 
 ## Extensión objetivo
-**Extensión objetivo**: 5.000 palabras
+**Extensión objetivo**: 2.700 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 17; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 - Escena 1, la puerta: 1.800.
 - Escena 2, el té: 1.700.
 - Escena 3, la llamada y la sonda: 1.500.

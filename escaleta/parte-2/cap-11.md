@@ -15,7 +15,8 @@ Pedro Freire; 2026. Percepción en clave de mando y de riesgo, sin cifras; humor
 - **Escena 4.** La vereda del edificio; miércoles 20, de noche. Paleta: el viento del sur, las luces del puerto, el submarino amarrado, la única ventana prendida del tercer piso. **Qué hace el lugar:** de casa que se vuelve vidriera.
 
 ## Extensión objetivo
-**Extensión objetivo**: 2.800 palabras
+**Extensión objetivo**: 1.900 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 12; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 
 Escena 1: 1.000. Escena 2: 800. Escena 3: 300. Escena 4: 700.
 

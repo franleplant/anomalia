@@ -1,5 +1,7 @@
 # Hilos — Anomalía
 
+> **Alfa, lecturas completas (2026-11-23; `decisiones.md`).** cap-36 se funde en cap-35 y sale del orden: todo beat de un hilo en cap-36 pasa a cap-35 (sección de Pedro). H-41 cierra en cap-35 (vuelve con la fotocopia de 2003); la casa del Puerto cierra en cap-35 (la escritura en agosto). El hilo de Lucía y la muerte de Julián tiene un beat nuevo en cap-31 (se lo dice a Nadia).
+
 > **Tercera reescritura de la Parte Uno (2026-11-05,** `escaleta/plan-general.md` §12**).** Las entradas de cap-01 a cap-08 siguen las fichas nuevas: encuentro en el porche al cierre de cap-04, la primera ausencia y la vuelta en cap-07, el registro de lo que vio en cap-08, Pedro sano. Donde una entrada vieja de otra Parte cite cap-04 a cap-08 por un hecho que se movió, manda la ficha.
 
 Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/relaciones.md`. Reparte por capítulo las líneas de trama que el libro sostiene a la vez: dónde empieza cada una, qué la hace avanzar en cada capítulo, dónde termina y cuánto puede dormir. Respeta `biblia/nucleo.md`, `biblia/historia-secreta.md` (piezas HS), `biblia/sistema.md` (R1-R21; orden de aprendizaje en §8), `biblia/facciones.md` (cronología entre bambalinas, §6), `biblia/final.md` y `biblia/revelaciones.md` (RV, PF, promesas). Los nombres son los de `biblia/personajes.md` §0.

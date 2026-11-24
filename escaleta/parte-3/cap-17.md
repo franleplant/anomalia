@@ -15,7 +15,8 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única de
 - **Qué hace el lugar.** Laboratorio y espejo: es el lugar más hondo de la Anomalía del libro y a la vez el más ajeno al método de Lucía. Las mantas térmicas plateadas, los mantras para "pedir permiso", alguien que nombra luces del cielo como si respondieran: todo lo que ella desprecia le da los números más limpios que tuvo. Junio seco, humo de incendios en el valle (siembra del cierre del cerro en cap-19).
 
 ## Extensión objetivo
-**Extensión objetivo**: 5.000 palabras
+**Extensión objetivo**: 2.600 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 18; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 - Escena 1, la casa del Umbral: 1.600.
 - Escena 2, la planilla del hostal: 900.
 - Escena 3, la ronda: 1.500 (contada desde afuera y en elipsis: la subida y la formación en tres líneas; el peso en los que vuelven y en la planilla. La subida, la ronda de cerca y la mochila de Funes en detalle se leen una sola vez, en cap-19).

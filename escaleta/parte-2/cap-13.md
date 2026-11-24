@@ -17,7 +17,8 @@ Pedro Freire; 2026. Percepción en clave de mando y de riesgo, sin cifras; mira 
 - **Qué hace el lugar:** de origen y de amenaza (`lugares.md` §9). Para Pedro es el lugar donde su padre fue alguien antes de ser obediente. La barranca es el obstáculo; el mar que se va y vuelve rápido es el reloj. Paleta: la barranca de ripio, los agujeros de los loros, la huella, un cartel de área protegida, nadie, la carta náutica vieja de Pedro.
 
 ## Extensión objetivo
-**Extensión objetivo**: 3.950 palabras
+**Extensión objetivo**: 2.800 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 14; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 
 Escena 1: 550 (los 150 del domingo, ALTA-2 de `informes/estructura-parte-2.md`, reescritura). Escena 2: 500. Escena 3 (EG-2): 1.400. Escena 4 (reacción): 1.000. Escena 5: 500.
 

@@ -16,7 +16,8 @@ Hospital de Villa La Angostura, una habitación de dos camas con la otra vacía;
 - **Paleta** (`lugares.md` §4; deriva de cap-27 v3, A-6: manda la página): el hospital del pueblo (nombre: "el hospital"); por la ventana, la calle y dos autos con patente de afuera, estacionados para el fin de semana largo del 9 y el 10 (el pueblo todavía no está lleno: las vacaciones de invierno empiezan el lunes 13); la memoria de la ceniza de 2011 (Tomás la usa para hablar de despertarse y no reconocer el lugar). Clima: frío seco, nieve en los cerros, el pueblo lleno de turistas.
 
 ## Extensión objetivo
-**Extensión objetivo**: 4.500 palabras
+**Extensión objetivo**: 3.100 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 28; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 - Escena 1 (Malena graba; la lista; la silla): 1.700.
 - Escena 2 (el último té): 1.400.
 - Escena 3 (reacción: el agregado; la visita de Lucía y Pedro; la radio): 1.400.

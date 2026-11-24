@@ -19,7 +19,8 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única de
 Clima: primavera temprana en Bariloche, noches todavía de helada, días más largos; el lago empieza a crecer (la crecida es del 1 de octubre, HECHO: no se adelanta).
 
 ## Extensión objetivo
-**Extensión objetivo**: 5.500 palabras
+**Extensión objetivo**: 3.000 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 38: la fila de la cadena va en un párrafo y la escena es la de adentro de Lucía; el reparto de abajo se ajusta a eso y no se rellena.)
 - Escena 1, la credencial (lunes 7): 700.
 - Escena 2, la resolución y la cuenta (ahumadero, 10 a 15): 1.200.
 - Escena 3, la tumba (sábado 19, mañana): 800.

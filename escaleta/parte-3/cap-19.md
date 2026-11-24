@@ -19,7 +19,8 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única de
 - **Qué hace el lugar.** Laboratorio y amenaza: el lugar más hondo de la Anomalía cierra la tabla de Lucía (R8) y la cumbre mata a Julián. El humo del valle, que en cap-17 era textura, ahora cierra el cerro.
 
 ## Extensión objetivo
-**Extensión objetivo**: 6.500 palabras
+**Extensión objetivo**: 3.200 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 20; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 - Escena 1, la tabla: 900.
 - Escena 2, la ronda: 2.600.
 - Escena 3, la búsqueda: 1.600.

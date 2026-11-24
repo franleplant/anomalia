@@ -12,7 +12,8 @@ Lucía Etchart, 45 años; 2026. Percibe con números (unidades, horas, la segund
 Centro Atómico Bariloche, lunes 13 a miércoles 15 de abril de 2026. El pabellón viejo donde se apilan las cajas del lote (un detalle por escena, de `lugares.md` §2: el tubo fluorescente que prende uno de cada dos, o el frío que sube del piso, no los dos) y la sala del TOF-SIMS (la mesa que vibra sorda con las bombas de apoyo). **Qué hace el lugar:** de archivo que guarda lo que nadie mira. Otoño, primeras heladas: la prosa no abre ninguna escena con la temperatura.
 
 ## Extensión objetivo
-**Extensión objetivo**: 4.000 palabras
+**Extensión objetivo**: 2.700 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 2; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 
 Escena 1: 1.500. Escena 2: 1.600. Escena 3: 900. Diálogo: un tercio como mínimo, casi todo en la escena 1.
 

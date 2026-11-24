@@ -16,7 +16,8 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): por el cuerp
 - **Qué hace el lugar.** Amenaza y tumba: la ladera que Tomás mira desde 1953 se abre con máquinas; la boca de agua es el lugar al que vuelve después de setenta y tres años. La casa, en su último día, es todo lo que tiene: el lector la ve entera antes de cap-22.
 
 ## Extensión objetivo
-**Extensión objetivo**: 4.300 palabras
+**Extensión objetivo**: 2.500 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 22; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 - Escena 1, la ladera: 900.
 - Escena 2, la física: 1.200.
 - Escena 3, el compresor: 400.

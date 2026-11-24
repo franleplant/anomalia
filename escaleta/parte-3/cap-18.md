@@ -19,7 +19,8 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de 
 - **Qué hace el lugar.** Amenaza y espejo: la casa que le dio el apellido a los Freire, hoy un inmueble que los diarios ponen en venta, lo encierra. El galpón de buzos, visto de afuera y sin mirarlo, es una omisión que el lector todavía no sabe leer. Viento del sur con olor a harina de pescado.
 
 ## Extensión objetivo
-**Extensión objetivo**: 5.500 palabras
+**Extensión objetivo**: 3.100 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 19; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 - Escena 1, "no disponible": 1.200.
 - Escena 2, el archivo: 2.000.
 - Escena 3, Valeria y la celda: 1.400.

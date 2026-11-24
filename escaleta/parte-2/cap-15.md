@@ -16,7 +16,8 @@ Lucía Etchart; 2026. Mide con números; la ironía sobre instituciones, una vez
 Clima: lluvia fina del miércoles al viernes, el López blanco «desde la mitad para arriba», viento el viernes, escarcha la madrugada del sábado; sin nieve abajo.
 
 ## Extensión objetivo
-**Extensión objetivo**: 3.000 palabras
+**Extensión objetivo**: 2.200 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 16; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 
 Escena 1: 500. Escena 2: 800. Escena 3: 800. Escena 4: 900.
 

@@ -16,7 +16,8 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única de
 - **Qué hace el lugar.** Tumba, altar y amenaza: el lugar donde Lucía va a ver a su padre sobrio; el núcleo cobra solo por mirarlo; el frío del agua en el túnel es el del clímax (siembra sin ID, el agua del lago en el cuerpo). Noche de actividad geomagnética real (Kp 4+): de eso depende la duda de la firma.
 
 ## Extensión objetivo
-**Extensión objetivo**: 6.200 palabras
+**Extensión objetivo**: 3.700 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 23; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 - Escena 1, el bote y la boca: 700 (la cuenta escrita pasó a cap-21, beat 8: trescientas palabras menos acá, trescientas más allá).
 - Escena 2, la duda: 1.300.
 - Escena 3, la cascada: 2.400.

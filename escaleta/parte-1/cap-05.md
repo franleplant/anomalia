@@ -15,7 +15,8 @@ Lucía Etchart; 2026. Números; su esquive es hacia el dato, y en la acusación 
 - **Escena 4.** La sala del TOF-SIMS, jueves 30 a la noche; la ruta hacia el este; la casa de Kreimer en Dina Huapi, pasadas las once: el viento del oeste que no para, la estufa a leña armada y sin prender, la puerta de atrás de vidrio que da al jardín de plantas que ella le regó un verano de doctorado (la geografía de cap-26). **Qué hace el lugar:** de casa del padre que eligió.
 
 ## Extensión objetivo
-**Extensión objetivo**: 3.600 palabras
+**Extensión objetivo**: 3.300 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 6; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 
 Escena 1: 1.300. Escena 2: 500. Escena 3: 1.200. Escena 4: 1.300. Diálogo: la mitad como mínimo.
 

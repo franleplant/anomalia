@@ -18,7 +18,8 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de 
 - **Qué hace el lugar.** Buenos Aires es el poder lejano: se decide todo sin que nadie vea el lago. Para Pedro, una ciudad de oficinas donde ya salió un comunicado sobre él (sin su nombre: «un oficial superior en situación de retiro»; cualquiera de la casa sabe quién es). Constitución, el tren a Mar del Plata, devuelve a Pedro a su domingo.
 
 ## Extensión objetivo
-**Extensión objetivo**: 5.000 palabras
+**Extensión objetivo**: 2.700 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 21; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 - Escena 1, MARINO: 1.500.
 - Escena 2, la foto: 1.200.
 - Escena 3, la oferta: 1.200.

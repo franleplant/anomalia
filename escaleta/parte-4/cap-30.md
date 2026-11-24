@@ -16,7 +16,8 @@ Villa La Angostura, la ruta 231 y la costa del Brazo Última Esperanza; de la me
 - **Paleta** (`lugares.md` §4 y §5; no repetir los de cap-27): cadenas en las ruedas y las máquinas que despejan nieve; la casa de Tomás diecinueve días después del 1 de julio, con lo que cap-23 no tenía (nieve sin pisar sobre la ceniza, hielo fino en el agua quieta entre los pilotes; de cap-23 queda un solo detalle, el reloj de pared derretido, por P-047); el Brazo de noche sin luces salvo las de la obra; la ladera con tierra suelta y raíces cortadas. Clima: después del temporal, frío seco y nieve en los cerros; agua a cinco grados.
 
 ## Extensión objetivo
-**Extensión objetivo**: 5.500 palabras
+**Extensión objetivo**: 3.200 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 31; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 - Escena 1 (la ruta, los retenes, la ladera de noche, la llamada al juzgado): 1.800.
 - Escena 2 (el domingo: la camioneta de la consigna que sube y baja, el helicóptero, las lanchas y la sonda; el minuto que pierde Pedro; la llamada de la secretaria a la noche): 1.450.
 - Escena 3 (el lunes: la barcaza, la llamada al juzgado, la nota de Malena, la lancha de Prefectura, el parlamento): 2.250.

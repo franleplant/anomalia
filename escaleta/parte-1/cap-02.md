@@ -14,7 +14,8 @@ Pedro Freire, 64 años (cumple 65 el 11 de septiembre); 2026. Percibe en clave d
 - **Escena 4.** La misma casa, noche del domingo a madrugada del lunes 20, a oscuras: la cocina, la puerta del patio, la escalera angosta pegada a la medianera, el ropero vacío arriba. **Qué hace el lugar:** de trampa: Pedro la conoce de memoria por los ruidos, y el otro la estudió de día.
 
 ## Extensión objetivo
-**Extensión objetivo**: 3.200 palabras
+**Extensión objetivo**: 2.600 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 3; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 
 Escena 1: 900. Escena 2: 1.300. Escena 3: 900. Escena 4: 1.100 (la escalera del ancla, unas 650, más la llamada a Malena y la entrada a la casa). Diálogo: un tercio; la escena 2, casi toda diálogo; la 4, casi nada.
 

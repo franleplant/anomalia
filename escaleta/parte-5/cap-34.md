@@ -16,7 +16,8 @@ La playa de la galería sobre el Brazo Última Esperanza; jueves 23 de julio de 
 - Qué hace el lugar: **amenaza y después tribunal**. De noche la playa es la trampa del croquis de 1953; al alba se vuelve el lugar donde el Estado, que ya venía, encuentra un hecho a la vista de trescientos.
 
 ## Extensión objetivo
-**Extensión objetivo**: 6.000 palabras
+**Extensión objetivo**: 3.800 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 35, con el acto de Lucía (unas 450) adentro; el resto del reparto de abajo baja en la misma proporción y no se rellena.)
 - Escena 1, la ladera a oscuras (02:10 a 02:13, con la memoria de las 00:44 en unas 250 palabras): 400.
 - Escena 2, la ladera (02:13 a 02:55): 2.300.
 - Escena 3, la manta (02:55 a 04:15): 1.900.

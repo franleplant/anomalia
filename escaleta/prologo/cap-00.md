@@ -17,7 +17,8 @@ Un solo punto de vista por escena; cortes con `* * *`. Dentro de las escenas 1 y
 - **Escena 2.** Isla Huemul, una tarde de mediados de marzo de 1951, días antes del anuncio del 24; cierre en la cocina de la casa de los Yáñez, en el puesto de la estancia Dörr sobre el Brazo, sábado 24 de marzo, la radio. **Qué hace el lugar:** de espejo deformante: una isla de guardias, ladrillo y hormigón donde lo único verdadero se ve por una ventana (`lugares.md` §6).
 - **Escena 3.** Del muelle de Huemul a la playa de la galería sobre el Brazo, por agua; zarpan a las 20:45 del sábado 15 de noviembre de 1952; llegan hacia la 01:30; tiros hacia las 02:30; Tomás vuelve en sí hacia las 05:30, con el cielo claro arriba y la playa en la sombra de la ladera (sin luna). **Qué hace el lugar:** de tumba y de testigo indiferente: la ladera de coihues y cipreses que Tomás veía desde la cocina (la obra de septiembre a noviembre, «un cateo», dijo el padre); la playa de canto rodado, angosta; el lago crecido de primavera que tapa la cueva de los temporales; la boca de tierra unas decenas de metros arriba, con un malacate y tablones; al alba, el lago sin una marca.
 
-**Extensión objetivo**: 4.800 palabras
+**Extensión objetivo**: 4.500 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 1; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 
 - Escena 1 (Javier): 2.500 (beats 1 a 6).
 - Escena 2 (Tomás, Huemul): 900 (beats 7 y 8).

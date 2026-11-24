@@ -16,7 +16,8 @@ Ahumadero de Facundo, Colonia Suiza (Bariloche); lunes 6 de julio de 2026, de la
 - **Paleta** (`lugares.md` §2): el desvío de ripio y el humo del ahumadero visto desde la ventana; la cámara de frío; las truchas colgadas. (La mesa larga y el olor en la ropa quedan para cap-26.) Clima: mañana de helada, cielo limpio, sol bajo; el cerro López con nieve.
 
 ## Extensión objetivo
-**Extensión objetivo**: 4.500 palabras
+**Extensión objetivo**: 1.900 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 26; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 - Escena 1 (Dekker en el auto): 1.200.
 - Escena 2 (la cámara de frío): 2.800.
 - Escena 3 (reacción: la ruta): 500.

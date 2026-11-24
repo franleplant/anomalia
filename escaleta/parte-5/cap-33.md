@@ -16,7 +16,8 @@ La playa de la galería sobre el Brazo Última Esperanza; miércoles 22 de julio
 - Qué hace el lugar: **altar y reloj**. La franja es angosta y tiene dos mitades: la que está dentro de los seis pasos del casco, donde se vive, y la que queda bajo la ladera, que Lucía vacía. El frío decide cuánto dura cada turno, no el objeto.
 
 ## Extensión objetivo
-**Extensión objetivo**: 6.500 palabras
+**Extensión objetivo**: 3.500 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 34; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 - Escena 1, por qué no lo atan y las ofertas (22:12 a 22:20): 1.600.
 - Escena 2, la cuenta (22:20 a 22:34): 1.500.
 - Escena 3, adentro (la ausencia, 22:34 a 00:14): 400.

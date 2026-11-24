@@ -17,7 +17,8 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de 
 - Clima: Mar del Plata, invierno húmedo, niebla al alba; el lunes, en la cordillera, empieza el temporal (`lugares.md` §2).
 
 ## Extensión objetivo
-**Extensión objetivo**: 5.500 palabras
+**Extensión objetivo**: 2.800 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 29; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 - Escena 1 (la banquina; Valeria deserta): 2.000.
 - Escena 2 (Los Tilos; "Miré"; la noche de la nota): 1.800.
 - Escena 3 (el juzgado; la firma): 1.700.

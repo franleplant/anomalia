@@ -17,7 +17,8 @@ Miércoles 22 de julio de 2026, de las 19:15 a las 22:12. El Brazo Última Esper
 - Clima: nevó de madrugada y a la mañana (HECHO, `dossiers/cap-32.md`); la tarde y el anochecer, secos; vuelve a nevar en página a las 22:12, al final del capítulo (deriva de cap-32 v4, A-2); la luna, cerca del cuarto creciente, todavía arriba entre las nubes (se pone hacia la medianoche); agua a cinco grados; el sol se puso a las 18:43.
 
 ## Extensión objetivo
-**Extensión objetivo**: 6.000 palabras
+**Extensión objetivo**: 3.800 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 33, la del texto cerrado; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 - Escena 1, el bote (19:15 a 21:50): 2.200.
 - Escena 2, la orilla (21:50 a 22:10): 2.300 (las cien palabras de los cuatro minutos que salieron de la escena 1; ALTA-1 de `informes/estructura-plan-2.md`).
 - Escena 3, el cable (22:10 a 22:12): 1.500.

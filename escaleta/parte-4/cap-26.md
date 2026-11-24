@@ -15,7 +15,8 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única de
 - **Escenas 2 y 3.** Ahumadero de Colonia Suiza, la mesa larga; noche del lunes 6 al martes 7, de las 20:00 a las 08:30 (alba hacia las 08:30). **Qué hace el lugar:** de mesa de trabajo y de tregua armada. Paleta: la mesa larga; el olor a humo que se queda en la ropa; la ventana de la cocina que da al desvío de ripio. (La cámara de frío y las truchas fueron de cap-25.) Clima: helada fuerte, noche despejada.
 
 ## Extensión objetivo
-**Extensión objetivo**: 6.700 palabras
+**Extensión objetivo**: 3.100 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 27; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 - Escena 1 (Dina Huapi): 2.900.
 - Escena 2 (la mesa, de las 20:00 a las 06:00): 3.000.
 - Escena 3 (al alba): 800.

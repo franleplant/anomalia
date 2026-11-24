@@ -16,7 +16,8 @@ Lucía Etchart; 2026. Números; su esquive es hacia el dato técnico, y en la ce
 - **Escena 5.** La sala del TOF-SIMS; miércoles 22, 07:40. **Qué hace el lugar:** de escena de un hecho: todo donde ella lo dejó, y no.
 
 ## Extensión objetivo
-**Extensión objetivo**: 3.000 palabras
+**Extensión objetivo**: 2.200 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 4; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 
 Escena 1: 900. Escena 2: 500. Escena 3: 400. Escena 4: 1.400. Escena 5: 600. Diálogo: cerca de la mitad.
 

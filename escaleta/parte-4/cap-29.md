@@ -16,7 +16,8 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única de
 - **Coda.** La casa de Melipal; viernes 17, cerca de la medianoche.
 
 ## Extensión objetivo
-**Extensión objetivo**: 5.000 palabras
+**Extensión objetivo**: 3.000 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 30; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 - Escena 1 (la planilla; Pedro llega con el croquis): 1.400.
 - Escena 2 (el ensayo; 2003): 2.200.
 - Escena 3 (el garaje de Susana): 1.100.

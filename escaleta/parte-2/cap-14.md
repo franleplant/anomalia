@@ -13,7 +13,8 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): por el cuerp
 ## Ubicación y fecha
 La casa de Tomás en el puesto de la vieja estancia Dörr, sobre el Brazo Última Esperanza; sábado 30 de mayo a martes 2 de junio. La cocina con la ventana a la ladera de enfrente; la cómoda con el cajón de los pañuelos y el reloj de Anselmo; la tele chica del comedor que casi no prende; el guardaganado al pie de la huella. La ruta 231, de noche, el martes. Clima: comienzo del invierno, nieve en las cumbres, lago gris. **Qué hace el lugar:** de casa que vigila y es vigilada.
 
-**Extensión objetivo**: 2.600 palabras
+**Extensión objetivo**: 1.800 palabras
+(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 15; el reparto por escena de abajo baja en la misma proporción y no se rellena.)
 
 - Escena 1: 500. Escena 2: 1.100. Escena 3: 650. Escena 4: 350.
 

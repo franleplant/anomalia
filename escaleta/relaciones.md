@@ -1,5 +1,7 @@
 # Relaciones — Anomalía
 
+> **Alfa, lecturas completas (2026-11-23; `decisiones.md`).** cap-36 se funde en cap-35: los beats de cap-36 (Pedro–Malena, Pedro–Javier, Pedro–Olaciregui) pasan a cap-35, sección de Pedro. Beats nuevos: **Lucía–Nadia**, cap-31: Lucía le dice que la pregunta de Julián era suya; Nadia no la absuelve y se queda por el suero (lo que se ocultaban deja de estar oculto). **Lucía–Pedro**, cap-34: el primer «vos» de ella, en página. **Lucía–Gastón**, cap-35: Lucía lo deja limpio ante la jueza (pago público de «¿Vas a decir que no fui yo?»). **Lucía–Kreimer**, cap-35: un renglón suyo sobre 1997, sin perdón. **Pedro–Lucía**, cap-38: la relación cierra en la caleta («Es tuya.»), y el capítulo, en el sueño de Pedro.
+
 Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para cada relación importante: dónde empieza y dónde termina, qué se ocultan los dos y sus beats capítulo por capítulo. Sale de las líneas **Qué oculta**, **Arco** y **Decisiones por Parte** de `biblia/personajes.md`, y respeta `biblia/final.md` (caída: cada capítulo cierra una relación con nombre), `biblia/revelaciones.md` (RV, PF) y `biblia/facciones.md` §6.
 
 **Rediseño del 2026-11-04** (`decisiones.md`): los beats de cap-00 a cap-15 de R-01, R-02, R-04, R-05, R-06 y R-11 siguen las fichas nuevas del prólogo y las Partes Uno y Dos; donde una tabla de abajo y una de esas fichas no coinciden, manda la ficha.

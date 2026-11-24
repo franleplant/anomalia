@@ -1,12 +1,17 @@
-# cap-35 — Elemento secuestrado
+# cap-35 — Sin novedad
+
+> **Alfa, 2026-11-23 (lecturas completas; `decisiones.md`, «Desde las lecturas completas de la alfa»).** Este capítulo funde cap-35 («Elemento secuestrado») y cap-36 («Sin novedad»), que sale del orden como corte. Manda el ítem 36 de `informes/plan-revision.md`: dice qué queda de cada uno, en qué orden y qué entra nuevo. Lo de abajo vale para la sección de Lucía salvo lo que el ítem cambia; la sección de Pedro sale de la ficha de cap-36, archivada en `.thrash/corte-cap-36/escaleta-cap-36.md`, y de su canónico, `.thrash/corte-cap-36/capitulos-cap-36.md`. El epígrafe sigue siendo el de cap-35 (Tomás y Brandt, 1952); el de cap-36 sale con el corte. Título: «Sin novedad».
 
 Base: `escaleta/plan-general.md` §2 (cap-35), `biblia/final.md` §5, §9, §10 (cap-35) y §12, `biblia/sistema.md` R8, R15, R16 y §4 (en custodia), `biblia/facciones.md` §4.3 y §6.3, `biblia/lugares.md` §1, §2, §4 y §5, `escaleta/hilos.md` y `escaleta/relaciones.md` (R-05, R-08, R-01, R-04). Decisiones de esta ficha: `decisiones/parte-5.md`. Epígrafe (va en `epigrafes/parte-5.md`; cambiado con el de cap-34, ver `decisiones/parte-5.md`): registro de Tomás Yáñez, 16 años, 1952: pedido, ninguno; 3 h.
 
 ## Objetivo
 La primera semana después de la playa. Lucía cierra dos relaciones sin las palabras que el lector espera: entierra a Tomás, de quien no se pudo despedir porque estaba ausente cuando murió, y visita una sola vez a Kreimer, que se muere sin explicarse y sin que ella lo perdone en voz alta. Entre una cosa y otra le dice a la jueza la verdad que la compromete (que usó la astilla sin permiso desde mayo) y, con su planilla, consigue que el núcleo se quede en la Argentina; pero queda como sospechosa en su propia causa, y el Estado guarda el núcleo en el pabellón de su propio Centro, donde ella ya no puede entrar.
 
+**Alfa (fusión):** y Pedro cierra, en agosto, las tres cuentas de cap-36 (la Armada, su padre y la hora de Rosa, Malena y 1984), y termina dándole a Malena sus notas de servicio: «Todas. Publicalas.».
+
 ## POV
 Lucía Etchart, 45 años. Del viernes 24 al viernes 31 de julio de 2026.
+**Alfa (fusión):** dos secciones separadas por `* * *`, como cap-99: Lucía (24 a 31 de julio) y Pedro (agosto, de la resolución de la Armada al sábado 29 frente a la Base).
 
 Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada. La ironía sobre instituciones es de ella y de los documentos, como mucho un aparte por capítulo, y la dice o la piensa ella, no el narrador (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
 
@@ -20,11 +25,10 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única de
 Clima: después de la nevada del 22, frío seco; el paso Samoré cerrado por nevada el viernes 24 y el domingo 26 (HECHO, `patagonia-hoy.md`); clima medio de julio cerca de 0 °C (la prosa no da cifras).
 
 ## Extensión objetivo
-**Extensión objetivo**: 4.400 palabras
-- Escena 1, la sala de clínica (viernes 24): 1.200.
-- Escena 2, el galpón (sábado 25): 800.
-- Escena 3, la orilla y la barrera (lunes 27): 1.400.
-- Escena 4, las facturas y el escrito (miércoles 29 a viernes 31): 1.000.
+**Extensión objetivo**: 3.900 palabras
+(Alfa, 2026-11-23, fusión con cap-36; ítem 36 del plan. Reemplaza el reparto anterior, 4.400 solo para Lucía.)
+- Lucía, unas 2.000: la sala y el galpón, 900 (Malena acusa en el pasillo; la jueza); la orilla con la Chola y la barrera en una línea, 450; Kreimer y la silla vacía, 500; el escrito, 150.
+- Pedro, unas 1.900: la resolución en fragmentos y la escritura de la casa, 200; Los Tilos y la hora de Rosa, 500; el juzgado del jueves 13, 450; la Base con Malena, 750.
 
 ## Escenas
 
