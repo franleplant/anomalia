@@ -12,13 +12,13 @@ Generado por `herramientas/libro.py estado` el 2026-11-24 07:27. No se edita a m
 
 ## Últimas líneas de la bitácora
 
-- 2026-11-24 04:42 · cap-18: cerrado con v14 (3415 palabras)
-- 2026-11-24 05:19 · cap-19: cerrado con v14 (3857 palabras)
 - 2026-11-24 05:36 · cap-19: cerrado con v18 (3854 palabras)
 - 2026-11-24 05:54 · cap-20: cerrado con v14 (2874 palabras)
 - 2026-11-24 06:07 · cap-20: cerrado con v16 (2874 palabras)
 - 2026-11-24 06:24 · cap-21: cerrado con v16 (2836 palabras)
 - 2026-11-24 06:48 · cap-22: cerrado con v22 (3781 palabras)
 - 2026-11-24 07:15 · cap-23: cerrado con v20 (2704 palabras)
+- 2026-11-24 07:27 · corrida parcial: se cortó en un punto seguro para no pasar el tope de agentes (781 usados). Relanzar con los mismos args.
+- 2026-11-24 07:27 · corrida parcial alfa desde 1 hasta 30 · 781 agentes · relanzar con los mismos args
 
 Cómo lanzar y reanudar una fase: ver `CLAUDE.md`. El detalle de cada paso: `workflow.md`.
