@@ -22,9 +22,9 @@ No compró nada. En la puerta se dio vuelta, y por un segundo miró a Tomás, qu
 
 —Mire, don Tomás, justo —dijo la panadera, y subió el volumen con el control.
 
-En la tele estaba la foto de una mujer de pelo corto, una foto de carnet, seria. Una voz de Buenos Aires decía «la física del Centro Atómico», «Huemul» y «marcianos». Después, en la misma nota, apareció una casa grande sobre el agua, en blanco y negro, y era la de Inalco.
+En la tele estaba la foto de una mujer de pelo corto, una foto de carnet, seria. De lo que decía una voz de Buenos Aires, a Tomás le llegó una sola palabra: «Huemul».
 
-—La de las piedras de Bariloche —dijo la panadera—. Ahora resulta que también es de Hitler.
+—La física de las piedras de Bariloche —dijo la panadera—. Ahora resulta que eso también es cosa de Hitler.
 
 Una de las señoras se rio. Huemul era una palabra que en la casa de Tomás no se decía. Él miró la bolsa de papel que la panadera ya le estaba llenando con las masas de siempre, y no la tele.
 
@@ -90,7 +90,7 @@ Doce minutos era lo que la tarde le había sacado en la ventana. Él no los ten�
 
 Después fue al de pared. Había sido de su padre; tenía péndulo y una puertita de vidrio que se abría con una llave chica. Estaba en hora. Abrió la puertita y apoyó la yema del dedo en la aguja larga, y no la movió.
 
-Creía que era la muerte, que a los viejos del pueblo les llegaba por cuotas: primero el oído, después las piernas, después esos ratos en blanco frente a una ventana. Solo que no se llevaba las cosas para gastarlas, como él había supuesto, y esto, acaso, no se gastaba. Lo que la muerte le cobraba se lo guardaba. Un rato un martes, otro un domingo, anotado en alguna parte como en la libreta del almacén donde su padre fiaba la yerba. Quien paga lo que debe no debe nada, decía su padre en el mostrador.
+Creía que era la muerte, que a los viejos del pueblo les llegaba por cuotas: primero el oído, después las piernas, después esos ratos en blanco frente a una ventana. Solo que no se llevaba las cosas para gastarlas, como él había supuesto, y esto capaz que no se gastaba. Lo que la muerte le cobraba se lo guardaba. Un rato un martes, otro un domingo, anotado en alguna parte como en la libreta del almacén donde su padre fiaba la yerba. Quien paga lo que debe no debe nada, decía su padre en el mostrador.
 
 La tierra que se cerró tenía esa noche entera: a su padre negro de tierra al alba, al hombre que pedía ayuda en una lengua que el chico no sabía, y al chico, que había dado un paso para atrás. Encima habían pasado los inviernos, había crecido el monte, había caído la ceniza del volcán y el lago había subido y bajado. Abajo, eso estaba igual.
 

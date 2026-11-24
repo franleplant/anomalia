@@ -28,7 +28,7 @@ Escena 1: 600. Escena 2: 1.000. Escena 3: 1.200.
 
 ### Escena 1 — El caballero de la panadería (mañana)
 - **Meta:** comprar las masas de siempre para el té de siempre, sin hablar con nadie.
-- **Obstáculo:** un extranjero alto, de pelo corto, pregunta en un castellano de manual por "casas históricas, Inalco"; la panadera se ríe y lo manda a la casa de los folletos de Hitler; en la tele de la panadería, la física del Centro Atómico, "Huemul", "marcianos", y la misma casa de Inalco en una foto vieja.
+- **Obstáculo:** un extranjero alto, de pelo corto, pregunta en un castellano de manual por "casas históricas, Inalco"; la panadera se ríe y lo manda a la casa de los folletos de Hitler; en la tele de la panadería, la foto de carnet de la física y, de la voz de Buenos Aires, una sola palabra que le llega: "Huemul"; la panadera la pega a Hitler («Ahora resulta que eso también es cosa de Hitler.»). Ni Inalco ni "Centro Atómico" ni "marcianos" en la tele: Tomás los oye recién en cap-14, por el visitante (deriva de cap-06 v13, A-1 y A-2).
 - **Giro:** la panadera: «¿Viene la visita hoy, don Tomás?» Todo el pueblo sabe su domingo.
 - **Resultado:** no, y además. No sale sin hablar; y además vio dos cosas que no tienen que ver y le dan el mismo miedo.
 - **Decisión:** «Si Dios quiere», y compra las masas igual. Costo: ninguno visible. Pregunta moral: el silencio como supervivencia, cumplido a la perfección en público.
@@ -49,12 +49,12 @@ Escena 1: 600. Escena 2: 1.000. Escena 3: 1.200.
 - **Giro:** no es la visita: alguien busca la ladera sin pasar por él.
 - **Resultado:** no, y además. No se acuesta; y además entiende que si buscan sin preguntarle, lo que él calla ya no protege a nadie.
 - **Decisión:** cerrar la cortina sin apagar la luz y escribirle a la física, de espaldas a la ventana; quemar dos borradores; guardar el tercero en el cajón de arriba de la cómoda, entre los pañuelos, debajo del reloj de su padre, y no mandarlo. Costo: nada todavía; es la decisión que no termina de tomar. Pregunta moral: "el que ve, calla, o lo callan".
-- **Pausa (la única del capítulo):** la página de testigo de la Parte (`plan-general.md` §9.3), con el reloj de pared abierto y la yema del dedo en la aguja: en el idioma de Tomás (el usted, el agua, la madera, un refrán, *acaso* una vez), lo que la ladera le cobra no se lo lleva para gastarlo, se lo lleva para guardarlo, por cuotas, como una deuda que no prescribe; la tierra que se cerró no olvidó nada de esa noche, ni a su padre con las manos negras, ni al hombre que pedía ayuda, ni al chico que retrocedió; no habla, no acusa, no perdona: se acuerda. Sin reglas, sin datos, sin nombrar la cueva ni el casco. Una página, no más.
+- **Pausa (la única del capítulo):** la página de testigo de la Parte (`plan-general.md` §9.3), con el reloj de pared abierto y la yema del dedo en la aguja: en el idioma de Tomás (el usted, el agua, la madera, un refrán, «capaz que» una vez, nunca *acaso*: ítem 7 de `informes/plan-revision.md`, LC-F), lo que la ladera le cobra no se lo lleva para gastarlo, se lo lleva para guardarlo, por cuotas, como una deuda que no prescribe; la tierra que se cerró no olvidó nada de esa noche, ni a su padre con las manos negras, ni al hombre que pedía ayuda, ni al chico que retrocedió; no habla, no acusa, no perdona: se acuerda. Sin reglas, sin datos, sin nombrar la cueva ni el casco. Una página, no más.
 
 ## Beats
 1. **La loza buena.** A la mañana Tomás baja la loza buena del aparador, la lava aunque está limpia y pone dos tazas en la mesa (P-019).
 2. **El caballero.** En la panadería de El Cruce, el extranjero alto pregunta por Inalco (P-020, PF-01); la panadera lo manda a la casa de los folletos; la pick-up de culata en la calle vacía.
-3. **La tele.** La física del Centro, "Huemul", la casa de Inalco en la misma nota. Tomás conoce Huemul por una ventana, y la página no lo cuenta. «¿Viene la visita hoy, don Tomás?» «Si Dios quiere.»
+3. **La tele.** La foto de carnet de la física y "Huemul", sin Inalco en pantalla; la panadera: «La física de las piedras de Bariloche» y «Ahora resulta que eso también es cosa de Hitler.». Tomás conoce Huemul por una ventana, y la página no lo cuenta. «¿Viene la visita hoy, don Tomás?» «Si Dios quiere.»
 4. **El té.** Las dos sillas, las masas en el plato, la Chola en la falda, el té que se enfría en la mano.
 5. **La ventana.** De pie en la ventana; "va a pasar algo"; la vista que se le va a la ladera (P-060); otra luz sobre la mesa, las piernas duras.
 6. **La gata.** La Chola en la taza del visitante; el reto; el usted que vuelve; la masa despreciada (respiro). El reloj de la cocina, atrasado a la hora del cuerpo (P-047).
@@ -90,7 +90,7 @@ Ninguna.
 - **P-060** Los minutos que pierde Tomás mirando la ladera.
 - **P-076** La carta del 3 de mayo, en el cajón de arriba de la cómoda, debajo del reloj de Anselmo.
 - **P-120** La lancha sin luces frente a la ladera.
-- **P-020** (progreso) Inalco, por el extranjero y por la tele.
+- **P-020** (progreso) Inalco, por el extranjero y la panadera («¿La de Hitler? Esa es la casa de los folletos.»); la tele no muestra Inalco.
 
 ## Promesas que paga
 Ninguna. Progreso: P-002 (alguien mira), P-024 y P-025 (la ladera, sin decir qué ni dónde).
@@ -99,7 +99,7 @@ Ninguna. Progreso: P-002 (alguien mira), P-024 y P-025 (la ladera, sin decir qu�
 - **RV-02**: los relojes y los minutos (vis. 1: manía de viejo).
 - **RV-07**: la loza buena para un visitante que no viene (vis. 3: el lector cree que lo vigilan a él).
 - **RV-03**: la lancha sin luces frente a una ladera del Brazo (vis. 2).
-- **PF-01**: el extranjero y la tele mandan a todos a Inalco.
+- **PF-01**: el extranjero y la panadera mandan a todos a Inalco y a Hitler (la panadera pega a Hitler la nota de la tele).
 - **PF-07**: "la muerte que se acerca", la explicación de Tomás para sus minutos.
 
 ## Revelación
