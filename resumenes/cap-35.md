@@ -1,32 +1,30 @@
-# cap-35 — Elemento secuestrado
+# cap-35 — Sin novedad
 
-**POV:** Lucía. Del viernes 24 al viernes 31/7/2026. Texto: v8 (recerrado tras la deriva de v5).
+**POV:** Lucía (24-31/7/2026) y Pedro (agosto). Texto v14; funde cap-35 y cap-36.
 
 ## Qué pasa
-1. **La sala de clínica (viernes 24).** Pedro, con suero y la mano derecha vendada, le corrige a la enfermera el rumbo de la ventana; Lucía le corrige la temperatura. Dos pisos abajo, un policía en la puerta de «O. Kreimer». Malena, en el pasillo: «A mí me había prometido que no lo iba a tocar.» Con Susana y sus táperes, el daño: hipotermia grave; la mano no vuelve a cerrar del todo, ni navegar ni nadar en invierno. La jueza cita a Lucía; Pedro: «Andá a declarar lo que vimos».
-2. **El galpón (sábado 25).** Prefectos de espaldas al casco; solo el oficial del parte la saluda. Estados Unidos pide el elemento y a Hollis, detenido en Samoré. Lucía confiesa la astilla «desde mayo» y los muertos de la cámara, entrega la memoria; la jueza lee el acta de mayo: «No la devolví.» El elemento no sale «Por ahora»; Lucía deja el pasaporte. Esa noche le da a Pedro la astilla en el pañuelo: «Declarala vos.»
-3. **El entierro y la barrera (lunes 27).** Entierro chico; la soga trabada, Facundo de rodillas. Frente a la ceniza, Lucía no habla; el acta ya no dice estufa a leña; se lleva a la Chola. La credencial no abre: orden del juzgado; el pabellón viejo, con faja y prefectos.
-4. **Kreimer (martes 28 a viernes 31).** Declaran Pedro y Kreimer; Malena: cáncer de páncreas. El miércoles, bolas de fraile; él no se explica: «¿Cuánto me cobró el turno?» «Una hora quince.» El jueves, la cama deshecha. El viernes, Lucía pide a la jueza una sesión.
+1. **Sala de clínica (vie 24).** Pedro corrige el rumbo de la ventana. Malena acusa a Lucía: «El plan era tuyo»; la mano no vuelve a cerrar. La jueza la cita; Pedro: «Andá a declarar lo que vimos».
+2. **Galpón (sáb 25).** Estados Unidos pide el elemento. Lucía confiesa la astilla «desde mayo», la cámara y el acta falsa; la jueza no secuestra la astilla («Que la declare el hijo»). Lucía limpia a Gastón para el acta. «Sé lo que hace y cuánto cobra.» Deja el pasaporte. A Pedro, el pañuelo: «Declarala vos.»
+3. **Lun-vie.** Entierro; la Chola. La credencial no abre. Kreimer, con cáncer, cuenta 1997: la piedra a Raúl, el Centro elegido, el informe corregido en rojo; «Una hora quince.» Jueves, la cama vacía. Viernes, el escrito.
+4. **Pedro, agosto.** La resolución de la Armada; la escritura; la cuota, suya desde septiembre, y la de mayo, «que había pagado otro», devuelta. Los Tilos: la entrada de las 02.14 y el reloj de Tomás; «Esto es de él.» Juzgado (jue 13): H-9; Olaciregui; «Ernesto Olaciregui. Era mi jefe.»; en H-41, la fotocopia de 2003. Sábado 29, frente a la Base: 1984 a Malena; las notas de servicio.
 
 ## Qué aprende cada uno
-- **Lucía:** el daño de Pedro; Hollis detenido; el cáncer de Kreimer; que no entra al Centro.
-- **La jueza:** la astilla, la mentira del acta, la cámara, el video.
-- **Pedro:** que la astilla la declara él.
+- **Lucía:** el daño de Pedro; el cáncer y 1997 de Kreimer.
+- **La jueza:** la astilla, el acta, la cámara, Gastón limpio, el nombre de 1997.
+- **Pedro:** la hora de Rosa; la fotocopia de Lucía.
+- **Malena:** 1984.
 
 ## Qué cambia
-El núcleo, secuestrado en el pabellón viejo; Lucía, sospechosa, sin pasaporte ni credencial. Tomás enterrado; Kreimer muerto (implícito); la Chola, con Lucía.
+Núcleo en el pabellón; Lucía sin pasaporte ni credencial; Kreimer muerto (implícito); Pedro sin uniforme en actos; las notas, con Malena.
 
-**Apertura:** diálogo. **Cierre:** gesto (nota baja). Última oración: «Sacó de la billetera la credencial que no había abierto la barrera, la dejó al lado del teléfono y fue a llenar la pava.»
+**Apertura:** diálogo. **Cierre:** diálogo (decisión). Última oración: «—Todas. Publicalas.»
 
 ## Imágenes ya usadas: no repetir
-- «Da al nornordeste. Media cuarta.»
-- La mano en alto «para que no se caiga de la cama»; la pelota roja.
-- «como si yo fuera un perchero».
-- Los prefectos de espaldas; la franja gris bajo la lona.
-- El pasaporte que la jueza no toca.
-- El pañuelo en el cajón sin abrir.
-- La soga trabada; el cajón inclinado.
-- «puntas de caño» bajo la nieve.
-- La gata con nieve en el lomo; la caja agujereada.
-- La luz roja del lector.
-- El desayuno con el film; el colchón desnudo.
+- «Media cuarta»; los prefectos de espaldas; la birome de la jueza «por encima del hombro».
+- «Sé lo que hace y cuánto cobra.»
+- El pañuelo sin abrir; «puntas de caño»; nieve en el lomo de la gata.
+- La luz roja; la silla fría; el colchón desnudo; la pelota roja.
+- «en rojo»; «Una hora quince.»
+- La resolución junto a la gorra; «Con agua quieta se ve todo lo que hay abajo».
+- El rótulo alzado; «Repasador»; la voz atrás de la boca.
+- El brazo señalando; la pantalla negra.

@@ -210,7 +210,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 26 | Dina Huapi: H-41 abierta y la pila para quemar; "Querida."; él limpia los anteojos; ella pone el cronómetro de Raúl sobre el escritorio y lo hace andar: "Tenés lo que tarde en irme."; "Ernesto. Vino Lucía."; con el cronómetro andando, «¿A mi papá también?»; él empieza una anécdota, ve el cronómetro y dice «Sí.» (alfa; evaluación de la parte-4); ella se lleva lo de su padre y deja la copia de 2003 en la caja. Él no le ofrece nada. | ruptura |
 | 32 | (Lateral, POV Pedro.) Kreimer en la orilla, con Olaciregui, limpiando los anteojos; Pedro lo reconoce por la mano del sobre. | — |
 | 33 | 01:10: él deja la lapicera de la retractación sobre la piedra blanca y toma un turno en el agua; ella anota la hora y no le dice nada. | sin palabras |
-| 35 | La visita del 29: él limpia los anteojos y no se explica; pregunta cuánto le cobró el turno ("Una hora quince"); ella le deja facturas y no le dice que lo perdona. Muere el 30. | cerrada sin perdón en palabras |
+| 35 | La visita del 29: él limpia los anteojos y, sin pedir perdón, le dice lo de 1997: la piedra que le dio a Raúl y el informe que corrigió en rojo (deriva de cap-35 v9, A-3); pregunta cuánto le cobró el turno ("Una hora quince"); ella le deja facturas y no le dice que lo perdona. Muere el 30. | cerrada sin perdón en palabras |
 
 **Silencios declarados:** cap-16 a cap-21 (el lector lleva la cuenta solo: el epígrafe de cap-17, "a un doctor del Centro", y el índice de 1997 en cap-18) y cap-27 a cap-31 (Kreimer custodiado fuera de escena después de Dina Huapi).
 
@@ -527,7 +527,7 @@ Nueva en esta versión (`decisiones/parte-5.md`, pedido 16; P-501). **Empieza** 
 | cap | beat | estado |
 |---|---|---|
 | 34 | Pedro, en la camilla, le da el parte de toda la noche, con horas y nombres; él lo escribe despacio. | el que anota |
-| 35 | (POV Lucía.) En el galpón le hace a Lucía un gesto corto con la cabeza; vino con el elemento al pabellón del Centro y está en la puerta. | — |
+| 35 | Sin beat: el gesto en el galpón y los prefectos en la puerta del pabellón salieron con el ítem 36 (deriva de cap-35 v9, A-2). | — |
 | 37 | (POV Lucía.) Lucía no le pide nada; él saca la llave y abre. | el que abrió |
 | 38 | (POV Pedro.) "¿Quién abrió la puerta?" "La abrió él. Nadie se lo pidió." El oficial entrega el arma y la credencial, sin asentir; «El muchacho fue solo.» | cerrada |
 
