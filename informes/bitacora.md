@@ -423,3 +423,7 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-11-24 11:50 · cap-28: cerrado con v20 (2783 palabras)
 - 2026-11-24 12:26 · cap-29: cerrado con v23 (3300 palabras)
 - 2026-11-24 12:34 · alfa: tanda aplicada; faltan los cambios 31, 32, 33, 34, 35, 36, 37, 38, 39, 40
+- 2026-11-24 12:35 · inicio alfa desde 31 hasta 40 · estimación ~220 agentes
+- 2026-11-24 13:04 · cap-30: cerrado con v14 (3420 palabras)
+- 2026-11-24 13:15 · cap-30: cerrado con v16 (3422 palabras)
+- 2026-11-24 13:20 · cap-30: cerrado-con-pendientes después de dos vueltas de corrección (2 en informes/pendientes.md)
