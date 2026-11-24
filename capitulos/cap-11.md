@@ -36,7 +36,7 @@ En marzo Pedro venía los domingos, dejaba el caldo en el office y no leía nada
 
 El viejo seguía de cara a la ventana. Pedro se levantó, le soltó el freno a la silla y la giró de la ventana a la mesa.
 
-Su padre vio la astilla. La miró un rato largo, con la boca un poco abierta, y empezó a hablar despacio.
+Su padre vio la astilla. La miró un rato largo y empezó a hablar despacio.
 
 —Una isla. De piedra. En la bahía, adentro. Hay niebla, mucha. Atrás la arena es alta. Se mueve.
 
@@ -56,19 +56,19 @@ Lucía terminó el renglón, escribió algo en el margen y le acercó la planill
 
 —*Wer einen Mann sucht, sucht keine Kiste*.
 
-Lo dijo entero, con voz de mando, sin ninguna de las pausas de lo anterior. Pedro sacó el teléfono y se quedó con el pulgar sobre la pantalla: no sabía por dónde se empezaba a escribir eso. Lucía se lo sacó, tecleó un momento y se lo devolvió. El traductor decía «Si buscas un hombre, no buscas una caja».
+Lo dijo entero, con voz de mando, sin ninguna de las pausas de lo anterior. Pedro sacó el teléfono y se quedó con el pulgar sobre la pantalla: no sabía por dónde se empezaba a escribir eso. Lucía se lo sacó, tecleó y se lo devolvió. El traductor decía «Si buscas un hombre, no buscas una caja».
 
 —Cosas en alemán, sí —dijo Rosa, inclinada sobre la pantalla—. Esto no. —Destapó la birome verde y lo copió en el cuaderno, letra por letra—. Ya está, mi hijo. Tápela.
 
 Pedro dobló las puntas del pañuelo sobre la astilla y se la pasó a Lucía, que la guardó en el bolsillo de adentro. Su padre siguió el pañuelo con los ojos hasta la campera de ella.
 
-—Son fotocopias del cuaderno —dijo Rosa, de vuelta del office con un sobre de papel madera—. Las tenía hechas por si el doctor las pedía. Hasta el viernes. —Le dio el sobre a Lucía, pero miraba a Pedro.
+—Son fotocopias del cuaderno —dijo Rosa, de vuelta del office con un sobre de papel madera—. Las tenía hechas por si el doctor las pedía. Hasta el viernes.
 
-Pedro dijo que sí con la cabeza. Lucía guardó el sobre y se paró para irse. Javier se enderezó en la silla, con la espalda separada del respaldo.
+Le dio el sobre a Lucía, pero miraba a Pedro. Pedro dijo que sí con la cabeza. Lucía guardó el sobre y se paró para irse. Javier se enderezó en la silla, con la espalda separada del respaldo.
 
 —Novedad ninguna, señora.
 
-—Recibido —dijo Lucía, y Rosa se tapó la boca para reírse.
+—Recibido —dijo Lucía, y Rosa se rio.
 
 A la noche, Rosa le escribió que su padre no se dormía y que había pedido la silla contra la ventana. Pedro leyó el mensaje en la cocina del departamento. Abajo tenía uno de Malena de la tarde, sin contestar:
 
@@ -80,15 +80,9 @@ Pedro contestó ese.
 
 * * *
 
-El lunes temprano fueron a la casa del Puerto. El cartel del desarrollador ya tapaba la ventana de la sala: un edificio de vidrio dibujado en computadora y, abajo, «DEMOLICIÓN» en letras rojas.
+El lunes temprano fueron a la casa del Puerto. El cartel del desarrollador ya tapaba la ventana de la sala: un edificio de vidrio dibujado en computadora y, abajo, «DEMOLICIÓN» en letras rojas. La llave seguía siendo de Pedro hasta la escritura, a fines de junio. Lucía había pedido ver dónde había estado la caja. Subieron por la escalera angosta, él adelante, con la mano en el caño.
 
-—¿Cuándo la tiran? —preguntó Lucía.
-
-—Cuando firme.
-
-La llave seguía siendo de Pedro hasta la escritura, a fines de junio. Lucía había pedido ver dónde había estado la caja. Subieron por la escalera angosta, él adelante, con la mano en el caño.
-
-En el cuarto de los abuelos, Pedro abrió el ropero de cedro. Adentro olía a cedro.
+En el cuarto de los abuelos, Pedro abrió el ropero de cedro.
 
 —Arriba —dijo—. Atrás de una valija de cartón. Una lata de galletitas. Mi viejo la bajaba una vez por año y no sé para qué.
 
@@ -118,7 +112,7 @@ Malena entró con una carpeta de cartón y la regla de plástico asomada por el 
 
 Pedro no sabía lo de la semana pasada. Sacó otra taza del escurridor y la puso en la mesa.
 
-Malena abrió la carpeta. Eran fotocopias de hojas escritas a máquina, con un papel blanco pegado arriba de cada una, donde habría estado el encabezado. Las puso en fila y le apoyó a cada una la regla al costado antes de sacar el teléfono.
+Malena abrió la carpeta. Eran fotocopias de hojas a máquina, con un papel blanco pegado donde habría estado el encabezado. Las puso en fila y sacó el teléfono.
 
 —¿Le molesta que grabe? —le preguntó a Lucía.
 
@@ -134,27 +128,17 @@ Malena guardó el teléfono en el bolsillo. Esperó a que Lucía se sentara.
 
 —Sí. Y no se lo voy a decir.
 
-—¿Para qué la regla? —dijo Lucía cuando Malena le acercó la primera hoja—. Es una fotocopia.
+Malena le apoyó la regla al costado de la primera hoja.
 
-—La fotocopiadora del archivo achica. —Malena corrió la regla contra el margen de la primera hoja—. Cuatro por ciento.
+—¿Para qué la regla? —dijo Lucía—. Es una fotocopia.
 
-Lucía se inclinó sobre la regla y acercó la silla. Malena leyó en voz alta:
+—La fotocopiadora del archivo achica. Cuatro por ciento.
 
-> Informant states that a high personage is residing in a house on the shore of a lake, in the south. Informant has seen the house from the water.
+Lucía acercó la silla. Malena leyó en voz alta:
 
-—Son avisos de un informante —dijo—. Los recibía un agregado de la embajada y los copiaba a Washington, al FBI.
+> …a high personage… Source places him now in a house on Lake Nahuel Huapi, reached by water…
 
-—¿De qué año? —preguntó Lucía.
-
-—Está tapado. Es de un archivo.
-
-—¿Quién es el alto personaje?
-
-—El papel no lo dice. —Malena pasó a la última hoja.
-
-> Informant repeats his previous statement. No action is indicated at this time.
-
-—Once avisos —dijo—. Busqué la respuesta de Washington. No hay ninguna.
+—Avisos de un informante —dijo—. Un agregado de la embajada los copiaba a Washington. Once avisos. Busqué la respuesta y no hay ninguna.
 
 —¿Y nadie fue a ver la casa? —preguntó Lucía.
 
@@ -166,7 +150,7 @@ Pedro leyó las hojas como leía los partes, por lo que faltaba. Malena alineó 
 
 —Llame. Atiendo cuando puedo.
 
-—¿Ahora sí? —le dijo a su padre.
+—¿Y el recibo, ahora sí? —le dijo a su padre.
 
 —No.
 
@@ -192,11 +176,31 @@ La puerta se cerró. Lucía puso la pava en el fuego.
 
 * * *
 
-El martes Pedro lo llamó y le pidió verlo. Por teléfono no le dijo nada más.
+El martes a la mañana Lucía habló con la defensora desde la cocina. Tenía sobre la mesada el dorso de la resolución de la CNEA, con los números de Gastón arriba, y anotaba abajo lo que le dictaban: el número de la causa, la suspensión, el concurso «en suspenso».
+
+—¿Y si la CNEA lo mueve? —preguntó, y escuchó la respuesta con la birome quieta—. Sí, doctora. Atiendo.
+
+Se estiró hacia la pava sin soltar el teléfono. La manga del buzo se le subió hasta el codo. En la muñeca tenía cuatro marcas en fila, del ancho de unos dedos, ya amarillas en los bordes.
+
+Pedro estaba en la mesa, con la taza. Ella se bajó la manga sin mirarlo, apretó el teléfono contra el hombro y siguió escribiendo.
+
+Pedro salió al balcón. Buscó en el teléfono un número que no marcaba desde abril y lo marcó. Olaciregui atendió al segundo tono.
+
+—Necesito verte.
+
+—¿Pasó algo con tu viejo?
+
+—Por teléfono, no.
+
+—El miércoles a la noche. Paso por tu casa.
+
+Pedro volvió a entrar. Lucía había cortado. No le preguntó con quién había hablado. Tenía la manga bajada hasta los nudillos.
 
 El miércoles, después de cenar, bajó a esperarlo a la vereda para que no subiera. Había llovido toda la tarde. El viento venía del mar, del lado del puerto, y traía el olor de las harineras.
 
-Olaciregui llegó puntual. Bajó de un taxi con el sobretodo abrochado hasta arriba y las manos vacías. Le pidió al taxista que lo esperara. Le dio la mano a Pedro con las dos, la izquierda encima, y se la tuvo así un momento.
+Olaciregui llegó puntual. Bajó de un taxi con el sobretodo abrochado hasta arriba y las manos vacías. Le pidió al taxista que lo esperara.
+
+—Pedro —dijo, y le palmeó el brazo.
 
 —¿Cómo está tu viejo?
 
@@ -228,9 +232,7 @@ Olaciregui llegó puntual. Bajó de un taxi con el sobretodo abrochado hasta arr
 
 —¿Quiénes, Pedro? ¿Cómo se llama la investigadora?
 
-—Averigualo.
-
-—Mi viejo cumplió —dijo.
+—Averigualo. Mi viejo cumplió.
 
 Olaciregui tardó en hablar. El viento le levantaba el faldón del sobretodo.
 
@@ -238,13 +240,17 @@ Olaciregui tardó en hablar. El viento le levantaba el faldón del sobretodo.
 
 —No te pedí que averigües.
 
-—Ya sé lo que me pediste. —Miró hacia el taxi—. A fin de mes me voy al sur. A un té que debo.
+—Ya sé lo que me pediste. A fin de mes me voy al sur. A un té que debo.
 
 —¿Con quién?
 
 Olaciregui ya iba hacia el taxi. Abrió la puerta de atrás y, antes de subir, miró la única ventana prendida del tercer piso.
 
-—Saludala a Lucía, que no se olvide de comer. Tu viejo cumplió.
+—Saludala a Lucía, que no se olvide de comer.
+
+Pedro no le había dicho dónde estaba.
+
+—Tu viejo fue un buen marinero —dijo Olaciregui, con un pie adentro del taxi—. Cumplió.
 
 El taxi dobló en la esquina. Pedro buscó la ventana. Lucía estaba inclinada sobre la mesa, con papeles abiertos, entera bajo la lámpara. La llamó. Ella atendió al primer tono.
 

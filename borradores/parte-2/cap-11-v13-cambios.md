@@ -1,0 +1,19 @@
+# cap-11 v13: cambios (modo 2, ítem 12 de `informes/plan-revision.md`)
+
+Base: v12 (canónico), 1.820 palabras. Resultado: 1.903 (LC: 1.900). Sin reescritura de escena: edición pasaje por pasaje; lo no nombrado queda idéntico.
+
+## Cambios
+1. **LC-T, el apretón (vereda).** Sale «Le dio la mano a Pedro con las dos, la izquierda encima, y se la tuvo así un momento.» Entra un saludo de una palabra y otro gesto: «—Pedro —dijo, y le palmeó el brazo.». La fórmula queda libre para cap-14.
+2. **E2 (a), la escena del martes (beat 9).** Reemplaza «El martes Pedro lo llamó y le pidió verlo. Por teléfono no le dijo nada más.» (unas 190 palabras): Lucía con la defensora, anotando en el dorso de la resolución (la causa, la suspensión, el concurso «en suspenso»); la manga que se sube al estirarse hacia la pava; cuatro marcas ya amarillas; ella se la baja sin mirarlo y sigue escribiendo; Pedro marca desde el balcón un número que no marcaba desde abril; «Necesito verte.» / «¿Pasó algo con tu viejo?» / «Por teléfono, no.» / «El miércoles a la noche. Paso por tu casa.»; vuelve a entrar y ella no le pregunta con quién habló. Sin glosa del narrador. Olaciregui se nombra al atender, para que el lector sepa a quién llama (estilo 1.3, subtexto no es opacidad).
+3. **LC-F y E-L MEDIA-10 / LT (c), los memos a la mitad.** Sale el segundo memo («Informant repeats his previous statement…», el doble aviso de la leyenda), «¿De qué año? / Está tapado», «¿Quién es el alto personaje? / El papel no lo dice» y la regla contra cada hoja. Queda un solo fragmento, con las palabras del epígrafe de cap-01 (serial 1): «…a high personage… Source places him now in a house on Lake Nahuel Huapi, reached by water.» (nunca «Bariloche», no nombra a MARINO: glosario). Lo demás, en la réplica de Malena: avisos de un informante, un agregado que los copiaba a Washington, «Once avisos», sin respuesta. Regla y «Cuatro por ciento.» en dos réplicas. Cierre de escena intacto: «—Mide bien su hija.»
+4. **V2 (b), la casa del Puerto en un párrafo.** El cartel, la llave hasta la escritura (P-158, sin comentario), la caja y la escalera, juntos; sale «¿Cuándo la tiran? / Cuando firme.» y «Adentro olía a cedro.» Quedan en escena el ropero vacío, dónde estaba la lata y «¿Acá se cayó?» sin respuesta.
+5. **V2 (b), la primera pregunta de Malena lleva sustantivo:** «—¿Y el recibo, ahora sí? —le dijo a su padre.»
+6. **V2 (b), «—Averigualo.» y «—Mi viejo cumplió —dijo.» unidos** en una réplica de Pedro: «—Averigualo. Mi viejo cumplió.»
+7. **Intocable restaurado: «Pedro no le había dicho dónde estaba.»** Faltaba en el canónico (se perdió después de v3); el ítem lo da como intocable y la ficha lo pide (beat 11, R-13 de `decisiones.md`). Va después de «Saludala a Lucía…», en párrafo propio.
+8. **«Cumplió», como lo pide la ficha (beat 11):** «Tu viejo cumplió.» pasa a «—Tu viejo fue un buen marinero —dijo Olaciregui, con un pie adentro del taxi—. Cumplió.» La acotación nombra al que habla después de la glosa de Pedro.
+9. **Cuenta de 6.4:** «tecleó un momento» → «tecleó» (con «un rato largo» de la escena 1, *un momento / un rato* pasaba del máximo).
+
+## Notas no atendidas o desvíos
+- **«Necesito verlo.» de la ficha pasa a «Necesito verte.»** Pedro tutea a Olaciregui en todo el capítulo («¿Y vos en qué foto salís?», «Averigualo») y Olaciregui lo tutea desde 1984 (`personajes.md`); «verlo» rompería el voseo. Para el arquitecto: corregir la ficha.
+- **V2 (b), la llegada a Mar del Plata en un párrafo:** el canónico ya abre en Los Tilos sin llegada; nada que comprimir. **El desvío de Iriarte** no está en el canónico.
+- **Lucía y el lago:** el memo dice Nahuel Huapi y ella vive en Melipal; no agregué reacción suya para no sumar texto ni abrir la leyenda (la ficha: «la leyenda no se discute»). Si el lector o continuidad lo marca, cabe media línea de Lucía.

@@ -99,6 +99,7 @@ El lector aprende que la Custodia sabe de Pedro y de Lucía y que busca algo en 
 
 ## Recordatorios
 - **Ibarra** (cap-10): los guantes, sin nombre; pelo gris al ras, nunca «rapado».
+- **Lo que la Custodia sabe desde el miércoles 20** (cap-11; deriva de cap-11 v13, A-3): por Pedro, en la vereda, «Centro Atómico Bariloche», la faja, el juez, el concurso suspendido, «la nota de la nena» y Zubiría; el nombre de Lucía y que está en Mar del Plata, por P-107. Las preguntas del beat 6 («un tal Freire, con la física del Centro») salen de ahí; Olaciregui no muestra más de lo que esto le da.
 - **El reloj de bolsillo de Anselmo** (cap-06): en el cajón. Anselmo tiene dos relojes en página: el de pared, el del péndulo, en el comedor, y el de bolsillo, de tapa de níquel con su tiento; cuando la ficha dice "el reloj de Anselmo" es el de bolsillo.
 
 ## Exposición
