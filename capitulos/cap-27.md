@@ -46,9 +46,7 @@ Contó la noche de noviembre de 1952 en orden, sin adornos, hasta la boca de la 
 
 —Al viejo lo mataron adentro —dijo Tomás—. El del sobretodo. El del castellano de diccionario.
 
-Malena levantó la vista de la carpeta.
-
-—¿En el cincuenta y dos? Acá dice que se fue en barco en el cuarenta y siete.
+—¿En el cincuenta y dos? —Malena levantó la vista de la carpeta—. Acá dice que se fue en barco en el cuarenta y siete.
 
 —Estaba ahí. Más al sur de lo que mira nadie. Acá abajo.
 
@@ -70,9 +68,7 @@ Entró la enfermera de la guardia del feriado, una muchacha de Zapala que le dec
 
 —Declare con el termómetro puesto, entonces.
 
-Se lo calzó debajo del brazo, le tocó la bolsa del suero con un dedo para ver cuánto quedaba y se fue diciendo que a las doce pasaba la sopa, que no se la dejara como ayer.
-
-Con el termómetro apretado, Tomás no podía levantar el brazo.
+Se lo calzó debajo del brazo, le tocó la bolsa del suero con un dedo para ver cuánto quedaba y se fue diciendo que a las doce pasaba la sopa, que no se la dejara como ayer. Con el termómetro apretado, Tomás no podía levantar el brazo.
 
 —Al alba, mi padre tenía las manos negras de tierra. Hasta acá. —Se marcó la muñeca con la otra mano, y después la frente, arriba de la ceja—. Y una raspadura acá, fresca, con la sangre todavía brillando. Nunca le pregunté de qué.
 
@@ -80,9 +76,7 @@ Se calló. Malena tampoco dijo nada. Por el pasillo pasó alguien arrastrando un
 
 —La cueva está debajo de la ladera de enfrente de mi casa —dijo Tomás—, a la altura del agua. Se entra por abajo de una piedra grande, cuando el lago está bajo. Los dos alemanes siguen adentro. Eso es lo que usted vino a buscar, y ya está dicho.
 
-Malena sacó del bolso una tableta, la prendió y se la puso sobre la frazada, encima de las rodillas.
-
-—Esto lo fotografió mi papá en un archivo de la Marina —dijo—. Son apellidos y fechas. ¿Le dice algo algún apellido?
+Malena sacó del bolso una tableta, la prendió y se la puso sobre la frazada, encima de las rodillas. —Esto lo fotografió mi papá en un archivo de la Marina —dijo—. Son apellidos y fechas. ¿Le dice algo algún apellido?
 
 Era una hoja larga, escrita a máquina en tiempos distintos: se notaba en la tinta, más negra en unos renglones que en otros. A la izquierda, apellidos. Tomás los leyó con los anteojos que ella le alcanzó, de arriba abajo, y ninguno le dijo nada. Eran apellidos de oficiales, de los que se escriben con una zeta o con dos erres.
 
@@ -98,9 +92,7 @@ A la derecha estaban las fechas, con día, mes y año. Eran todas de mayo. Tomá
 
 —Búsquele el día a una. La que quiera.
 
-Malena se inclinó sobre la tableta, eligió una con el dedo y la buscó en el calendario del teléfono, con el cable puesto.
-
-—Domingo.
+Malena se inclinó sobre la tableta, eligió una con el dedo y la buscó en el calendario del teléfono, con el cable puesto. —Domingo.
 
 —Busque otra.
 
@@ -128,7 +120,7 @@ Lo dijo despacio. Malena tocó la pantalla del teléfono para ver si seguía gra
 
 La sopa llegó a las doce y se la llevaron fría. Tomás no durmió la siesta.
 
-En el bote, la señora le había dicho que lo había visto, que él tenía dieciséis. Él había seguido remando y no le había contestado. Ahora, sin remos en las manos, la frase le volvía entera, y detrás de la frase una cuenta de lanchero: si ella lo había visto, el muchacho seguía allá abajo. Seguía con el farol en la mano y el pie para atrás, y daba ese paso siempre igual. Tomás había tenido setenta y tres años para hacerse viejo y callarse en el almacén. El muchacho no había tenido ni un día. Iba a seguir así cuando a él lo enterraran en el cementerio del pueblo, y el alemán joven iba a seguir pidiendo lo mismo, en su idioma, delante de cualquiera que quisiera mirar. En el año de la ceniza, el pueblo se había despertado gris y cada cosa había quedado con su forma: la bicicleta contra el alambrado, el balde boca abajo. Lo de la cueva guardaba igual, y de cada uno guardaba también la culpa. Un juez perdona o condena, y después se cansa, o se muere. Lo de la cueva no se cansaba.
+En el bote, la señora le había dicho que lo había visto, que él tenía dieciséis. Él había seguido remando y no le había contestado. Ahora, sin remos en las manos, la frase le volvía entera, y detrás de la frase una cuenta de lanchero: si ella lo había visto, el muchacho seguía allá abajo. Seguía con el farol en la mano y el pie para atrás, y daba ese paso siempre igual. Tomás había tenido setenta y tres años para hacerse viejo y callarse en el almacén. El muchacho no había tenido ni un día. Iba a seguir así cuando a él lo enterraran en el cementerio del pueblo, y el alemán joven iba a seguir pidiendo lo mismo, en su idioma, delante de cualquiera que quisiera mirar. En el año de la ceniza, el pueblo se había despertado gris y cada cosa había quedado con su forma: la bicicleta contra el alambrado, el balde boca abajo. Lo de la cueva guardaba igual, y de cada uno guardaba también la culpa. Un juez perdona o condena, y después se cansa, o se muere.
 
 Por el pasillo vinieron unos zapatos de suela a la hora en que abrían las visitas, ni antes ni después. Tomás los conocía del ruido que hacían en el ripio de la huella.
 
@@ -144,7 +136,7 @@ Se acercó a la cama y le dio la mano con las dos, la izquierda encima, cuidánd
 
 —En un pueblo se sabe todo. Usted me lo enseñó.
 
-Salió al pasillo y volvió con la enfermera, a la que ya le había preguntado el nombre. Ella traía un termo de agua caliente y dos vasos de plástico del carrito. El visitante le dio las gracias llamándola Romina, sacó del bolsillo del saco dos saquitos de té, los puso en los vasos y sirvió él. Dejó un vaso en la mesa de luz, al alcance de Tomás, y se sentó con el otro en la silla de la ventana. Desde esa silla no se veía el lago. Se veía la calle y dos autos con patente de afuera, estacionados para el fin de semana largo.
+Salió al pasillo y volvió con la enfermera, a la que ya le había preguntado el nombre. Ella traía un termo de agua caliente y dos vasos de plástico del carrito. El visitante le dio las gracias llamándola Romina, sacó del bolsillo del saco dos saquitos de té, los puso en los vasos y sirvió él. Dejó un vaso en la mesa de luz, al alcance de Tomás, y se sentó con el otro en la silla de la ventana. Desde esa silla se veía la calle y dos autos con patente de afuera, estacionados para el fin de semana largo.
 
 —¿Y la Chola?
 
@@ -170,9 +162,7 @@ Sopló el té. Tomás tomó un sorbo del suyo. Estaba flojo, de saquito, y quema
 
 —Nada. No hay nada que firmar ni nada que decir. Esa es la ventaja.
 
-Tomó un sorbo y dejó el vaso sobre la rodilla, derecho.
-
-—Usted le hizo un servicio a la Patria, don Tomás. Setenta años sin abrir la boca. Hay generales que no pueden decir lo mismo. La llave se la traigo yo el lunes, en mano. El vecino es buena gente, pero tiene la casa llena de redes y una sola estufa.
+Tomó un sorbo y dejó el vaso sobre la rodilla, derecho. —Usted le hizo un servicio a la Patria, don Tomás. Setenta años sin abrir la boca. Hay generales que no pueden decir lo mismo. La llave se la traigo yo el lunes, en mano. El vecino es buena gente, pero tiene la casa llena de redes y una sola estufa.
 
 —¿Y usted cómo sabe cuántas estufas tiene el vecino?
 
@@ -182,9 +172,7 @@ Le tocaba preguntar qué tenía la casa de malo, o dar las gracias y decir que l
 
 —La de allá la levantó mi padre —dijo—. Con alerce. Sin un plano.
 
-El vaso del visitante ya no humeaba.
-
-—Su padre conocía el lago mejor que nadie.
+El vaso del visitante ya no humeaba. —Su padre conocía el lago mejor que nadie.
 
 Tomás tenía el vaso a mitad de camino. Un hombre que conoce el lago no se ahoga un día de lago quieto. Lo pensó con las palabras del pueblo, las mismas que él había dicho toda la vida en el almacén y en la panadería para que nadie preguntara, y esta vez le llegaron dadas vuelta. La mano izquierda se le fue a la falda, al hueco de la frazada donde tendría que haber estado la gata, y encontró la rodilla.
 
@@ -194,9 +182,7 @@ Dejó el vaso en la mesa de luz.
 
 —No.
 
-El visitante bajó la voz.
-
-—Usted siempre supo cuándo irse, don Tomás. En el 52 también.
+El visitante bajó la voz. —Usted siempre supo cuándo irse, don Tomás. En el 52 también.
 
 Eso no se lo había contado a nadie antes de esa mañana, ni a su padre. La señora lo había visto en la cueva, setenta y tres años tarde, y en el bote no le había dicho más que eso. El visitante tenía el vaso en las dos manos y ahora, en vez de la calle, lo miraba a él.
 
@@ -212,7 +198,7 @@ No hizo falta. Las agujas del de su padre iban con las de la pared, minuto por m
 
 Se quedó mirándolo con la tapa abierta hasta que entró la enfermera de la noche a cambiarle la bolsa del suero. Pasó la noche despierto.
 
-Lo de la mañana estaba grabado con su nombre y el de su padre, y al padre lo había dejado en la playa, al alba, con las manos negras y la frente raspada. Ahí lo había dejado también el pueblo, y él con el pueblo. Faltaba el resto, y el resto se lo había dicho el visitante mirando la calle. Cuando la ventana se puso gris ya sabía qué iba a pedir y a quién.
+Lo de la mañana estaba grabado con su nombre y el de su padre, y al padre lo había dejado en la playa, al alba, con las manos negras y la frente raspada. Ahí lo había dejado también el pueblo. Faltaba el resto, y el resto se lo había dicho el visitante mirando la calle. Cuando la ventana se puso gris ya sabía qué iba a pedir y a quién.
 
 A la mañana, la de Zapala vino a juntar las cosas de la mesa de luz. Se llevó el vaso de él e iba a llevarse también el otro, el que tenía el saquito adentro.
 
@@ -226,23 +212,15 @@ Lo dejó y le trajo, a cambio, el teléfono de la enfermería, porque él lo hab
 
 —Lo del cincuenta y dos lo dije una sola vez, ayer, en su teléfono, y a la tarde el visitante lo sabía —dijo—. Grabe una cosa más.
 
-Del otro lado, Malena dijo que le diera un segundo. Después dijo:
-
-—Ya.
+Del otro lado, Malena dijo que le diera un segundo. —Ya —dijo.
 
 —Mi padre se ahogó.
 
-Por el pasillo pasó el carro del desayuno, con las tazas que golpeaban unas contra otras en la bandeja de abajo.
+Por el pasillo pasó el carro del desayuno, con las tazas que golpeaban unas contra otras en la bandeja de abajo. —Mi padre se ahogó en el 53. Un día.
 
-—Mi padre se ahogó en el 53. Un día.
+Una tos larga, contra el tubo, y la respiración que volvía de a poco, con un silbido. —Mi padre se ahogó en el 53. Un día de lago.
 
-Una tos larga, contra el tubo, y la respiración que volvía de a poco, con un silbido.
-
-—Mi padre se ahogó en el 53. Un día de lago.
-
-Del lado de Malena, una puerta que se cerraba. Ella no dijo nada.
-
-—Mi padre no se ahogó. Conocía el lago mejor que nadie: me lo dijo ayer el visitante de mayo, sentado en la silla de la ventana. Lo mataron los que mandan al visitante.
+Del lado de Malena se cerró una puerta. —Mi padre no se ahogó. Conocía el lago mejor que nadie: me lo dijo ayer el visitante de mayo, sentado en la silla de la ventana. Lo mataron los que mandan al visitante.
 
 —Está grabado —dijo Malena del otro lado.
 
@@ -254,13 +232,9 @@ Del lado de Malena, una puerta que se cerraba. Ella no dijo nada.
 
 El médico pasó a media mañana, le escuchó la espalda con el aparato frío y le dijo que el lunes se iba, a lo del vecino del bote, que ya había llamado para saber a qué hora. Tomás le preguntó si la gata podía dormir en la cama. El médico dijo que eso no era cosa del hospital.
 
-Llegaron pasado el mediodía. Habían hecho juntos el camino desde Bariloche en el auto de la señora, y por cómo entraron, sin cederse la puerta, no se habían dicho una palabra en todo el camino. El marino traía un bolso de viaje colgado del hombro. Malena estaba desde temprano en la silla de la ventana, con la computadora en las rodillas y el teléfono enchufado en la cabecera, pasando en limpio lo de la mañana. Siguió escribiendo. El marino la miró trabajar desde la puerta antes de entrar.
+Llegaron pasado el mediodía. Habían hecho juntos el camino desde Bariloche en el auto de la señora, y por cómo entraron, sin cederse la puerta, no se habían dicho una palabra en todo el camino. El marino traía un bolso de viaje colgado del hombro. Malena estaba desde temprano en la silla de la ventana, con la computadora en las rodillas y el teléfono enchufado en la cabecera, pasando en limpio lo de la mañana. Siguió escribiendo. El marino la miró trabajar desde la puerta antes de entrar. Ninguno se sentó: la señora quedó del lado del suero, y el marino del lado de la cama vacía.
 
-La señora quedó del lado del suero, y el marino del lado de la cama vacía. Ninguno se sentó.
-
-—Le dije que no —dijo Tomás, al techo.
-
-Nadie le preguntó a quién.
+—Le dije que no —dijo Tomás, al techo. Nadie le preguntó a quién.
 
 —¿Quedó grabado? —le dijo la señora a Malena.
 
@@ -268,9 +242,7 @@ Nadie le preguntó a quién.
 
 —¿Cuánto aguanta un hombre de sesenta y cuatro en el agua a cinco grados, quieto? —dijo el marino.
 
-La señora sacó del bolsillo una hoja cuadriculada, doblada, llena de números chicos escritos a mano, y la abrió sobre la frazada, a la altura de las rodillas de Tomás. Al marino no lo miró.
-
-—Un kilo, un minuto, con la astilla: veinticinco minutos, en mayo. Haga la cuenta.
+Sin mirar al marino, la señora sacó del bolsillo una hoja cuadriculada doblada, llena de números chicos escritos a mano, y la abrió sobre la frazada a la altura de las rodillas de Tomás. —Un kilo, un minuto, con la astilla: veinticinco minutos, en mayo. Haga la cuenta.
 
 —Ya la hice —dijo el marino.
 
@@ -280,9 +252,7 @@ La señora lo dijo alto, y la de Zapala se asomó desde el pasillo. Tomás los o
 
 Volvió a doblar la hoja y se la guardó. Le apretó a Tomás el pie por encima de la frazada, una vez, y salió. Dijo desde el pasillo que esperaba en el auto.
 
-El marino siguió al pie de la cama, con el bolso en el hombro.
-
-—Don Tomás —dijo—. Lo de su casa. Yo fui al Brazo en junio, a su cocina, y por mi teléfono supieron lo de la carta.
+El marino siguió al pie de la cama, con el bolso en el hombro. —Don Tomás —dijo—. Lo de su casa. Yo fui al Brazo en junio, a su cocina, y por mi teléfono supieron lo de la carta.
 
 Tomás sacó de abajo de la almohada el reloj de su padre. Lo abrió, miró las agujas y miró el reloj de arriba de la puerta.
 
