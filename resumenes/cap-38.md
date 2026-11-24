@@ -1,36 +1,33 @@
-# cap-38 — La guardia de cuatro
+# cap-38 — La herencia
 
-**POV:** Pedro. 20 de septiembre a 12 de octubre de 2026. Texto v10 (recierre de la alfa: correcciones de forma sobre v6, sin cambios de trama).
+**POV:** Pedro. 20 de septiembre a 12 de octubre de 2026. Texto v18 (recierre de la alfa: v11, ítem 39 del plan de revisión, más las correcciones sin juez de v12 a v18; la v15 corrige la deriva del aviso).
 
 ## Qué pasa
-1. **El alba.** Una mujer pide agua y dice «Mirla Grünspan. Zawiercie.». Los de la cadena despiertan y dictan; Nadia anota en tres columnas. Pedro espera la palabra de su padre: nadie la dice. Ismael dobla la túnica: «La Comunidad se terminó». Llega la jueza. «De guardia, señora.»; «La abrió él» … «Nadie se lo pidió.» y, sin pregunta, «Sabíamos que esta noche estaba él.»; Malena admite los turnos: «—Sí —dijo Malena, y bajó el teléfono.» El oficial entrega arma y credencial. Nadia da «Doscientos once» y la piedra de Julián. La jueza incorpora ambos, cita a los ciento ochenta: «La doctora Etchart va a quedar imputada.»
-2. **Once días.** Hospital: «estupor», sonda. Pedro en la silla, turnos con Susana y Nadia. El miércoles 30, el parte: «Diez días y once horas.» Lucía busca en las fotocopias «28/3, 03.40» y las guarda. Pedro no pregunta.
-3. **La caleta.** Maneja Lucía. Imputada, sin pasaporte. La crecida tapó la boca del Brazo, «por ahora». El correo de Gross-Rosen: compatible, ninguna lista nominal. En San Antonio Oeste Pedro la oye dictar el registro de Tomás y calla. En la caleta le da la astilla en el pañuelo: «Es tuya.» Lucía cierra la mano sobre la tela sin deshacer el nudo: «—Tibia —dijo.» Pedro no lo repite.
-4. **El domingo.** Los Tilos: caldo, «Cabo» … «Que se siente la señora.», Rosa que anota y tapa el renglón; Malena le pasa el primer pedazo de pan: «—Tomá, pa —le dijo, y Pedro lo agarró.» Esa noche no carga la cafetera. Pedro duerme hasta las ocho.
+1. **El alba.** Abre en diálogo: «—Mirla Grünspan. Zawiercie.», dicho por una mujer de la playa que acaba de parpadear. La cadena despierta y dicta; Nadia anota en tres columnas. Pedro espera la palabra de su padre, y nadie la dice. Ismael dobla la túnica: «La Comunidad se terminó». Ante la jueza, Pedro: «De guardia, señora.»; «La abrió él» … «Nadie se lo pidió.» y, sin pregunta, «Sabíamos que esta noche estaba él.». Malena admite los turnos. El oficial entrega el arma y la credencial. Nadia da «Doscientos once» y la piedra de Julián. La jueza cita a los ciento ochenta y dice «Lo de la doctora Etchart lo mando a la fiscalía».
+2. **Once días.** Hospital: «estupor», sonda. Pedro duerme en la silla; la llave de Susana queda en el marco de la ventana. El miércoles 30 da el parte: «Diez días y once horas.» Lucía busca «28/3, 03.40» en las fotocopias y las guarda, y Pedro no pregunta.
+3. **La caleta.** Maneja Lucía, imputada y sin pasaporte. La radio dice que la audiencia por el pedido de Estados Unidos quedó suspendida y que la crecida tapó la boca de agua, «por ahora». Llega el correo de Gross-Rosen: los datos son compatibles y no hay lista nominal. En San Antonio Oeste, Pedro la oye dictar el registro de Tomás. Sabe de dónde salió el aviso de la Custodia (lo que ella le dijo a Gastón y Gastón le escribió a él) y calla las dos cosas. En la caleta le da la astilla en el pañuelo: «Es tuya.» Ella cierra la mano sobre la tela sin deshacer el nudo.
+4. **El domingo.** Almuerzo en Los Tilos con Javier, Malena y Lucía. Rosa escribe un renglón y lo tapa con la mano. El lunes, feriado, Pedro duerme hasta las ocho.
 
 ## Qué aprende cada uno
-- **Pedro:** la Lista no trae la palabra de su padre; Gross-Rosen; que Lucía transcribe los registros.
-- **La jueza:** quién abrió y que lo sabían; los turnos; la piedra.
-- **Lucía:** la imputación; algo del 28/3 que no cuenta.
+- **Pedro:** que la Lista no trae la palabra de su padre, lo de Gross-Rosen, que Lucía transcribe los registros y que la audiencia de Estados Unidos quedó suspendida.
+- **La jueza:** quién abrió y que ellos lo sabían, los turnos de Malena y la piedra.
+- **Lucía:** que está imputada; qué buscó en el 28/3 no lo cuenta.
 
 ## Qué cambia
-El Umbral se disuelve; el oficial, desarmado; Lucía, imputada; la astilla, suya; Pedro deja la guardia.
+El Umbral se disuelve, el oficial queda desarmado, Lucía queda imputada, la astilla pasa a ser de ella y Pedro deja la guardia.
 
-**Apertura:** salto de tiempo. **Cierre:** consecuencia sin gancho. Última oración: «Había dormido de corrido.»
+**Apertura:** diálogo. **Cierre:** consecuencia sin gancho. Última oración: «Había dormido de corrido.»
 
 ## Imágenes ya usadas: no repetir
-- El vaso de agua antes del nombre; la cruz al costado.
+- El nombre antes del vaso de agua; la cruz al costado.
 - «La jueza se dio vuelta hacia la pared.»; el teléfono que baja con el «Sí».
 - La túnica doblada; la faja con el sello en dos mitades.
 - El arma con la culata para adelante; «El muchacho fue solo.»
 - La piedra en la bolsa sobre el cuaderno.
-- La pomada en los ojos; las uñas pinchadas; la sonda y la cinta en la mejilla.
+- La pomada en los ojos; la sonda y la cinta en la mejilla.
 - La llave en el marco de la ventana.
 - El parte al despertar.
 - La carta desplegada en la meseta; «Ya van dos.»
-- «Dictaba.»
-- «—Tibia —dijo.» (una sola vez, sin eco de Pedro)
-- La venia a la gorra; «Es la que maneja».
-- La cafetera sin cargar.
-- El cuchillo y el repollo; «Yo podía decir —Malena dejó el cuchillo—».
-- El primer pedazo de pan, sin mirarlo; «Tomá, pa».
+- «Pedro tardó en entender que dictaba.»; «Eso tampoco se lo iba a decir.»
+- El nudo sin deshacer; los loros por encima de los dos.
+- El renglón tapado con la mano.

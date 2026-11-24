@@ -85,7 +85,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 35 | Hospital: él le corrige a la enfermera el rumbo de la ventana, ella a él los miligramos; "Andá a declarar lo que vimos." (él la tutea por primera vez) y ella obedece por primera vez. | amigos |
 | 36 | (A distancia.) Por teléfono: "Te van a decir que no." "Ya sé." Ninguno pregunta qué va a hacer el otro. | — |
 | 37 | Él, de guardia en la puerta del depósito, mirando hacia adentro, mientras ella entra en once días. | la guardia es por ella |
-| 38 | Once días de guardia; el parte al despertar ("Diez días y once horas"); la ruta; en San Antonio Oeste la oye dictar el registro de Tomás y no le dice que la oyó; en la caleta le da la astilla de su padre: "Es tuya." | la herencia |
+| 38 | Once días de guardia; el parte al despertar ("Diez días y once horas"); la ruta; en San Antonio Oeste la oye dictar el registro de Tomás y no le dice que la oyó, ni que el aviso que llevó a la Custodia a la casa de Tomás salió de lo que ella le dijo a Gastón y Gastón le escribió a él, al teléfono que leían ellos; en la caleta le da la astilla de su padre: "Es tuya." | la herencia |
 | 99 | Él está en la mesa y la oye confesar lo de octubre; no interviene. Ella aprieta en el bolsillo la astilla en el pañuelo. | se eligieron |
 
 **Silencios declarados:** ninguno pasa de cinco capítulos. De cap-16 a cap-22 la relación avanza a distancia, por mensajes leídos y no contestados: es el silencio de los dos, y cada beat es una decisión de callar.
@@ -119,7 +119,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 32 | Él rompe la promesa en el agua, con ella grabando. | la promesa rota |
 | 34 | Ella queda ausente con la mano en el casco; él le separa la mano y la saca cargada hasta el bote; al volver, ella se sienta a su lado sin hablar. | él la saca |
 | 36 | Frente al alambrado, 1984, de espaldas al galpón; se da vuelta y lo señala; le pide que siga grabando y ella apaga el teléfono; ella pide permiso para publicar; él le da sus notas de servicio. | la verdad dicha |
-| 38 | — (la mesa de Los Tilos y «Tomá, pa.» salen en la alfa, `plan-general.md` §25.3: la relación cierra en la Base, cap-36) | — |
+| 38 | (POV Pedro.) «—Pedro —dijo Malena desde la pared.»; su «Sí» a los turnos la pone en la causa; reenvía el correo de Gross-Rosen; está en el almuerzo del 11, sin réplica. Sin «Tomá, pa.» (la relación cierra en la Base, cap-35; «pa» vuelve en cap-99). | — |
 | 99 | Trajo a Abigail con el sí de él; traduce y deja de traducir cuando importa; sabía lo de Vogel y lo guardó; da vuelta el teléfono. | — |
 
 **Silencios declarados:** ninguno pasa de cinco capítulos.
@@ -150,7 +150,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 32 | Pedro repite el gesto de su padre: la mano en el borde del casco, el agua lisa como un vidrio. | el gesto heredado |
 | 34 | Tomás: "Usted tiene a quién ir a ver los domingos." Pedro sale vivo por su padre. | el hijo vuelve |
 | 36 | El domingo 9 le cuenta la playa; la entrada de Rosa de las 2:14 y el reloj de Tomás; "¿Y el señor que se quedó?" "Se quedó, papá." | el hijo que le cuenta |
-| 38 | — (el domingo 11 sale de página en la alfa, `plan-general.md` §25.2; la venia de Javier a Lucía llega solo por el renglón de Rosa en cap-99) | — |
+| 38 | (POV Pedro.) El almuerzo del domingo 11 en Los Tilos, en una oración (v13, siembra de P-097): Javier está, sin réplica ni gesto en página. La venia a Lucía llega solo por el renglón de Rosa en cap-99. | — |
 | 99 | Los cien años: Javier dice la palabra mirando a Abigail, y Pedro lo ve decir, por última vez, algo que nadie le creía y que era verdad. | cerrada |
 
 **Silencios declarados:** ninguno pasa de cinco capítulos.
@@ -476,7 +476,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | 24 | El cuaderno de Rosa pone a Pedro a buscar ("Lesen"); el traductor del teléfono de Rosa; Rosa anota "Este no lo quemé"; le da el repasador; "El doctor no lo deja viajar, mi hijo." | — |
 | 28 | Rosa en la mesa cuando Javier dice "Miré"; lo anota en verde. | — |
 | 36 | La entrada del 23 de julio, 2:14: "Ya lo están mirando todos. Que no tengan miedo."; Pedro le pide que el cuaderno no salga de Los Tilos: "Esto es de él." | el registro guardado |
-| 38 | — (sale con el domingo 11, alfa; el renglón del 11/10 se lee en cap-99) | — |
+| 38 | (POV Pedro.) En el almuerzo del 11, Rosa saca el cuaderno de tapa azul y la birome verde, escribe un renglón y lo tapa con la mano (P-097); el renglón se lee en cap-99. | — |
 | 99 | No quiere una desconocida que lo ponga de guardia el día de su torta; Javier dice la palabra con la entonación con que la llama a ella de noche; Rosa le presta la birome verde a Abigail: "Eso." | cerrada |
 
 **Silencios declarados:** cap-19 a cap-23 (Pedro lejos de Los Tilos; la llamada de cap-16 y el caldo guardado la sostienen) y cap-29 a cap-35 (Javier y Rosa quedan en Mar del Plata mientras todo pasa en el Brazo; la entrada de las 2:14, que se lee en cap-36, se escribe en ese tramo).
