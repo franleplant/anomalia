@@ -63,7 +63,7 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-14: CORREGIR sin resolver (3, ver borradores/parte-2/cap-14-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-17: CORREGIR sin resolver (8, ver borradores/parte-3/cap-17-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-21: CORREGIR sin resolver (12, ver borradores/parte-3/cap-21-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO
-- cap-22: CORREGIR sin resolver (3, ver borradores/parte-3/cap-22-v6-mecanico.md) · cerrado-con-pendientes
+- cap-22: CORREGIR sin resolver (3, ver borradores/parte-3/cap-22-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-23: BLOQUEANTE continuidad (2, ver borradores/parte-3/cap-23-v5-continuidad.md) · cerrado-con-pendientes · RESUELTO (B-1 en v6, B-2 en v7)
 - cap-23: CORREGIR sin resolver (6, ver borradores/parte-3/cap-23-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-23: CORREGIR sin resolver (2, ver borradores/parte-3/cap-23-v12-mecanico.md) · cerrado-con-pendientes · RESUELTO
@@ -86,7 +86,7 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-01: CORREGIR sin resolver (2, ver borradores/parte-1/cap-01-v16-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-08: CORREGIR sin resolver (2, ver borradores/parte-2/cap-08-v12-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-17: CORREGIR sin resolver (4, ver borradores/parte-3/cap-17-v16-mecanico.md) · cerrado-con-pendientes · RESUELTO
-- cap-22: CORREGIR sin resolver (1, ver borradores/parte-3/cap-22-v18-mecanico.md) · cerrado-con-pendientes
+- cap-22: CORREGIR sin resolver (1, ver borradores/parte-3/cap-22-v18-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-27: CORREGIR sin resolver (2, ver borradores/parte-4/cap-27-v14-mecanico.md) · cerrado-con-pendientes
 - cap-04: BLOQUEANTE continuidad (1, ver borradores/parte-1/cap-04-v15-continuidad.md) · cerrado-con-pendientes
 - cap-04: siembra perdida: P-158 · cerrado-con-pendientes
