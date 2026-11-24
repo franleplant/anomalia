@@ -1,56 +1,16 @@
 # La física de los marcianos
 
-Lucía le dio diez minutos a la piedra para enfriarse.
+—Las condiciones son estas —dijo Lucía—. Guantes, siempre. Yo mido y usted mira. Si quiere opinar, opina después.
 
-Él ya había contestado lo del auto y lo del bolsillo, y la astilla seguía sobre el pañuelo, en la baranda, a un palmo de la lluvia. Miró la hora en el teléfono y siguió en el porche, en medias, con el termómetro en la mano derecha y la izquierda en el bolsillo de la campera.
+Puso la caja de guantes de nitrilo en el medio de la mesa de la cocina, entre los dos. En el porche le había dado diez minutos a la piedra para enfriarse, con el cronómetro de su padre corriendo en el bolsillo, hasta dejar de sentir los dedos de la mano del termómetro. La piedra no perdió una décima. El hombre, que tenía los hombros de alguien que todavía nadaba, dijo que había estado ochenta años en una caja, y ella lo hizo pasar con las manos a la vista.
 
-Él tenía los hombros de alguien que todavía nadaba. A los cinco minutos ya no sentía los dedos de la mano del termómetro. Si entraba a buscar guantes, él iba a creer que la conversación tenía para más.
-
-A los diez apuntó a la baranda.
-
-—6,2.
-
-Después, a la astilla.
-
-—9,7.
-
-Repitió las dos, porque una sola no era una medición, y le dieron lo mismo. Si algo la había calentado antes de llegar al porche, una mano o el bolsillo de un pantalón, en un cuarto de hora tenía que estar como el aire, y a los diez minutos tendría que haber perdido la mitad de la diferencia. No había perdido una décima.
-
-—Estuvo ochenta años en una caja —dijo él.
-
-—¿Y eso qué quiere decir?
-
-—Que no la calentó el auto.
-
-—Pase —dijo Lucía, y bajó el termómetro—. Las manos donde las vea.
-
-Antes de entrar, él fue hasta el auto con el pañuelo cerrado en la mano izquierda y volvió con un papel doblado en cuatro. En la cocina, Lucía sacó de un cajón la caja de guantes de nitrilo y la puso en el medio de la mesa, entre los dos.
-
-—Las condiciones son estas. Guantes, siempre. Nada de manos: ni la suya ni la mía. Yo mido y usted mira. Si quiere opinar, opina después.
-
-—Una mía.
+—Una mía —dijo él.
 
 —A ver.
 
 —La piedra no se queda nunca sin mí. Ni una noche, ni el rato de ir al baño.
 
-—¿Y por qué no me la mandó por correo? Un sobre acolchado y una nota. Es lo que hace la gente con una piedra.
-
-—Porque el domingo a la noche alguien entró a buscarla. Un suboficial, guantes de cuero. Me dijo «Disculpe, capitán» y salió por el patio.
-
-Lucía le miró la mano derecha, apoyada en el hule, con la palma en carne viva.
-
-—Y usted se cayó.
-
-—¿Qué cree que es? —dijo él.
-
-—Creo que está a 9,7 grados.
-
-—Eso ya lo sé.
-
-—Hace veinte minutos no lo sabía.
-
-Él se sentó del lado de la pared y dejó el pañuelo cerrado delante de él, del lado de la mano izquierda.
+Se sentó del lado de la pared y dejó el pañuelo cerrado delante de él, del lado de la mano izquierda.
 
 —Déjemela hasta que la mida —dijo Lucía—. En el Centro tengo un desecador, con llave y con registro.
 
@@ -60,7 +20,7 @@ Lucía le miró la mano derecha, apoyada en el hule, con la palma en carne viva.
 
 —Eso decía mi padre de su ropero.
 
-Lucía se puso un par de guantes y desplegó el papel sobre la mesa. Era una hoja de libreta, amarillenta en los dobleces, escrita a lápiz. La leyó entera una vez.
+Del bolsillo de la campera sacó un papel que había ido a buscar al auto antes de entrar. Lucía se puso un par de guantes y lo desplegó sobre la mesa. Era una hoja de libreta, amarillenta en los dobleces, escrita a lápiz. La leyó entera una vez.
 
 Los ojos se le quedaron en la firma. Era el apellido del lacre de H-41. Las mismas dos letras, C.C., con los mismos puntos.
 
@@ -80,6 +40,48 @@ Los ojos se le quedaron en la firma. Era el apellido del lacre de H-41. Las mism
 
 Él esperó a que dijera de dónde. Ella dobló el papel y se lo devolvió.
 
+—Ahora la piedra, bajo la luz.
+
+Sacó del cajón de los cubiertos el termómetro de pinche, el de la carne, que daba la décima por contacto. La pistola leía lo que irradiaba una superficie, y una piedra oscura podía engañarla. Este la tocaba.
+
+Él desató el pañuelo debajo de la lámpara y se pasó la astilla a la palma de la mano izquierda, para que ella la viera entera. Lucía acercó la punta del termómetro. Los dedos le contestaban tarde todavía, y el mango se le resbaló en el guante. El termómetro pegó en el borde de la mesa y siguió hacia el piso. Él estiró hacia el termómetro la mano izquierda, la de la astilla.
+
+El termómetro quedó quieto en el aire, con la punta para abajo, a media altura entre la mesa y las baldosas.
+
+—¡Eh! —gritó Lucía.
+
+Cayó y rebotó contra la pata de la silla. Él tenía la mano estirada y los ojos abiertos sobre el lugar vacío, y no parpadeaba.
+
+—Freire.
+
+Lucía sacó del bolsillo el cronómetro, que corría desde el porche, y anotó la lectura en la tapa de la caja de guantes con la lapicera de la mesada. Levantó el termómetro del piso y se lo guardó en el pantalón. Le dijo el nombre otra vez, más cerca, y le pasó el guante delante de los ojos. Cuando él parpadeó y cerró la mano sobre la astilla, escribió la segunda lectura debajo de la primera y restó.
+
+—Se le cayó —dijo él, y buscó el termómetro en la mesa.
+
+—Estuvo un minuto y seis segundos sin contestarme.
+
+Él abrió la mano. La astilla estaba en la palma, donde la había puesto.
+
+—El domingo también.
+
+Lucía empujó la caja de guantes hasta el borde de la mesa, del lado de él.
+
+—Nada de manos. Ni la suya ni la mía. ¿Y por qué no me la mandó por correo? Un sobre acolchado y una nota. Es lo que hace la gente con una piedra.
+
+—Porque el domingo a la noche alguien entró a buscarla —dijo él, y anudó el pañuelo sobre la astilla—. Un suboficial, guantes de cuero. Me dijo «Disculpe, capitán» y salió por el patio.
+
+Lucía le miró la mano derecha, apoyada en el hule, con la palma en carne viva.
+
+—Y usted se cayó.
+
+—¿Qué cree que es? —dijo él.
+
+—Creo que no se enfría.
+
+—Eso ya lo sé.
+
+—Hace veinte minutos no lo sabía.
+
 —Hay otra cosa —dijo él—. Cuando mi padre la vio, la tapó con el pañuelo y le puso la mano encima, abierta. Dijo dos palabras en alemán. Se las repito como las oí —las dijo despacio, separadas—. *Nicht ansehen*.
 
 Lucía buscó en el poco alemán que tenía, el de los manuales viejos.
@@ -98,7 +100,7 @@ Lucía buscó en el poco alemán que tenía, el de los manuales viejos.
 
 —Retirado.
 
-—El equipo está sin la bomba turbomolecular —dijo Lucía—. La mandaron a mantenimiento y vuelve el sábado 2. Después hay que hornear la cámara un día entero, para sacarle el gas de las paredes. El vacío está el domingo 3 a la noche.
+—El equipo está sin la bomba turbomolecular —dijo Lucía—. La pidieron el miércoles a la mañana, por un ruido en el rodamiento. La mandaron a mantenimiento y vuelve el sábado 2. Después hay que hornear la cámara un día entero, para sacarle el gas de las paredes. El vacío está el domingo 3 a la noche.
 
 —¿Y hasta el domingo?
 
@@ -168,8 +170,6 @@ El teléfono vibró tres veces mientras lo leía, con números que no tenía age
 
 —A ningún lado. Está en la compartida y lo tengo yo.
 
-A Kreimer no lo contaba como un lado.
-
 A las once bajaron a la sala el de la gerencia y el técnico de Protección Radiológica. El de la gerencia era joven y traía una carpeta de tapa transparente y un rollo de faja de papel engomado. El técnico traía el contador colgado del hombro, por el rótulo del lote, y no lo prendió.
 
 —Se resguarda la muestra mientras dura la revisión interna —dijo el de la gerencia—. La custodia es la sala. Lo pidió el asesor del lote.
@@ -222,7 +222,7 @@ Eran tres hojas de columnas angostas, con la hora hasta los segundos y una cuent
 
 «29/04/2026 · 15.20.07 · gquiroga · borrador_S114.docx»
 
-A la derecha seguían otras columnas. Lucía sacó la lapicera y escribió en el margen, al lado de la fila: «15.20 Gastón». Después dobló la hoja a lo largo, justo después del nombre del archivo, y la marcó con la uña.
+A la derecha seguían otras columnas. En el pendrive tenía una sesión de las tres y doce de la madrugada con su propio usuario, y esa noche ella no había estado en la sala: un usuario no decía quién estaba sentado. Sacó la lapicera igual y escribió en el margen, al lado de la fila: «15.20 Gastón». Después dobló la hoja a lo largo, justo después del nombre del archivo, y la marcó con la uña.
 
 A la una, en la sala de reuniones, estaban el jefe del grupo, dos de los nuevos y Gastón, con la campera roja colgada del respaldo. El jefe empezó a decir que la gerencia había abierto una revisión. Lucía, de pie, puso la hoja doblada delante de Gastón.
 
@@ -234,7 +234,7 @@ Gastón miró la hoja. No la tocó.
 
 —Lucía —dijo el jefe.
 
-—No. Que conteste. —Le salió más fuerte de lo que quería, y no lo bajó—. Me pusieron al lado de Hitler, Gastón. Con la foto de la credencial.
+—No. Que conteste. —Lo dijo para la mesa entera, y no lo bajó—. Me pusieron al lado de Hitler, Gastón. Con la foto de la credencial. En el pasillo de Mesa de Entradas ya soy la hija del borracho.
 
 Gastón levantó la hoja por una punta, miró el doblez y la volvió a dejar sobre la mesa, del lado de ella.
 
@@ -250,7 +250,11 @@ Lucía guardó la hoja en la carpeta, doblada como estaba.
 
 * * *
 
-A las diez de la noche estaba sola en la sala. Las bombas de apoyo andaban, y la turbomolecular era un hueco con dos bridas tapadas. En la compartida abrió la figura 3 del borrador, y al lado, ampliada, la del portal.
+A las diez de la noche estaba sola en la sala. Las bombas de apoyo andaban, y la turbomolecular era un hueco con dos bridas tapadas. En el teléfono tenía un correo de la gerencia de las ocho y cuarto, dirigido al jefe del grupo, con copia a ella.
+
+> Se suspende el usuario gquiroga en el servidor compartido del grupo y se lo excluye de las tareas del lote Huemul mientras dure la revisión interna. Se solicita acuse de recibo.
+
+Contestó «Recibido». En la compartida abrió la figura 3 del borrador, y al lado, ampliada, la del portal.
 
 En el teléfono, a la mañana, la figura había sido una mancha con un círculo rojo. En la pantalla grande se leía el pie entero. Debajo del pie, en otra letra, estaba la caja: «tres corridas; 15/4, 22.41».
 
@@ -266,7 +270,7 @@ Kreimer abrió en pantuflas, con los anteojos puestos. En la cocina había una r
 
 —Pasá, que se vuela todo. Te hago un té.
 
-En el estudio, la estufa a leña estaba armada, con los troncos cruzados y el papel abajo, y sin prender. Adentro hacía unos doce grados. Lucía se dejó la campera puesta. Fue hasta la mesa de la cocina y dejó el teléfono encima, con la figura ampliada en la pantalla y la caja en el medio.
+En el estudio, la estufa a leña estaba armada, con los troncos cruzados y el papel abajo, y sin prender. Lucía se dejó la campera puesta. Fue hasta la mesa de la cocina y dejó el teléfono encima, con la figura ampliada en la pantalla y la caja en el medio.
 
 Kreimer llenó la pava. Después se acercó y leyó el pie con el teléfono sobre la mesa.
 
@@ -276,11 +280,11 @@ Lucía había hecho la ruta con la otra respuesta en la cabeza, la de él dicien
 
 —Te lo mandé a vos.
 
-—Ya sé.
+—A mí y a nadie más, que es la razón por la que esa caja está en el pie y la razón por la que no te voy a decir otra cosa.
 
 —¿Cuándo?
 
-—El miércoles a la noche. Lo leí dos veces y lo mandé.
+—El miércoles a la noche, después de leerlo dos veces, la segunda con la birome roja en la mano, que no encontró nada que corregir.
 
 —¿Por qué?
 
@@ -298,9 +302,9 @@ Kreimer bajó la radio hasta que fue un ruido.
 
 —La vuelvo a cortar. Delante de quien quieras.
 
-—¿Qué vas a cortar? Te queda una lámina, y desde hoy tiene una faja.
+—Lo que te queda para cortar es una lámina, y esa lámina tiene desde esta mañana una faja que pidió el asesor del lote, de modo que antes de cortarla vas a tener que pedírmelo a mí.
 
-La pava empezó a sonar. Kreimer la apagó y sirvió dos tazas. Lucía ya había hecho esa cuenta. Le había dado el mismo resultado.
+La pava empezó a sonar. Kreimer la apagó y sirvió dos tazas.
 
 —¿A quién se lo diste?
 
@@ -308,7 +312,7 @@ La pava empezó a sonar. Kreimer la apagó y sirvió dos tazas. Lucía ya había
 
 —Acusé a Gastón. Delante del grupo, con una hoja.
 
-—Me enteré.
+—Me lo contó el jefe del grupo a la tarde, por teléfono, con más detalle del que yo le pedí.
 
 —Tenés que decir que fuiste vos. Mañana, al grupo y a la gerencia.
 
@@ -320,12 +324,18 @@ Kreimer le puso una taza adelante y se sentó.
 
 —Gastón tiene marido y tiene amigos. A la semana lo sabe el Centro, y a las dos, la gerencia.
 
+—Le suspendieron el usuario y lo sacaron del lote. Vos sos el asesor. Levantáselo.
+
+—Si mañana el asesor levanta la suspensión del único nombre que aparece en el registro, alguien en la gerencia va a preguntar por qué, y esa pregunta termina en vos o en mí. Va a tener el usuario de vuelta cuando se cierre la revisión, en unas semanas.
+
 —Gastón no hizo nada.
 
-—Ya sé, querida.
+—Lo sé mejor que vos, querida, porque yo sé lo que hice, y por eso te pido que me dejes arreglarlo a mi manera y a mi tiempo.
 
 Lucía agarró el teléfono de la mesa y se lo guardó en el bolsillo de la campera. En el mismo bolsillo estaba el pendrive con la lista de las sesiones.
 
-Fue hasta la puerta de atrás, que era de vidrio y daba al jardín. Afuera estaba oscuro, y el vidrio le devolvía la cocina con la cara de ella encima y, abajo, apenas, las plantas. Un verano del doctorado, con él en un congreso en Trieste, se las había regado con una lista pegada en la heladera que decía cuántos litros tomaba cada una. No le preguntó de quién la protegía. La otra pregunta, la de su usuario, la empezó por el desecador: quién sabía que ella dejaba la lámina siempre en el mismo hueco. Ahí se trabó.
+Fue hasta la puerta de atrás, que era de vidrio y daba al jardín. Afuera estaba oscuro, y el vidrio le devolvía la cocina con la cara de ella encima y, abajo, apenas, las plantas. Un verano del doctorado, con él en un congreso en Trieste, se las había regado con una lista pegada en la heladera que decía cuántos litros tomaba cada una. No le preguntó de quién la protegía. La otra pregunta, la de su usuario, la empezó por el desecador. Se subió el cierre de la campera hasta arriba, sobre el bolsillo del pendrive.
 
-Tenía la mano en el bolsillo del pantalón, sobre el cronómetro de su padre. Detrás de ella, Kreimer volvió a subir la radio.
+Detrás de ella, Kreimer volvió a subir la radio.
+
+—La ruta, a esta hora, es de los camiones y del viento, y en el cuarto del fondo hay una cama hecha que nadie usa desde el invierno. ¿Por qué no te quedás a dormir, y lo terminamos de hablar mañana, en el desayuno?

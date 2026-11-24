@@ -1,24 +1,22 @@
 # cap-05 — La física de los marcianos
 
-Sobre el texto cerrado en `capitulos/cap-05.md` (v12: v8 con las nueve correcciones mecánicas de `borradores/parte-1/cap-05-v11-cambios.md`; ningún dato ni diálogo cambia).
+Sobre el texto cerrado en `capitulos/cap-05.md` (recierre de la alfa, 2026-11-23: v16, ítem 6 de `informes/plan-revision.md`).
 
-**Qué pasa.** Jueves 23/4, noche, porche de Melipal, sin corte desde cap-04. A los diez minutos, otra vez 6,2 y 9,7: «No había perdido una décima.» «Estuvo ochenta años en una caja», dice él. «Pase» … «Las manos donde las vea.» En la cocina, los guantes de nitrilo y las condiciones: ella mide, él mira; la de él, «La piedra no se queda nunca sin mí.» Por qué no por correo: el suboficial, «Disculpe, capitán»; ella, la palma: «Y usted se cayó.» A «Déjemela hasta que la mida», «No.» El recibo a lápiz: «Zubiría», el apellido del lacre de H-41, «En una caja que ya no está.» «*Nicht ansehen*»: «No mirarla —dijo—. Más o menos.» Él señala la ventana negra: «Esa da al nornoreste»; «Un marino.» La bomba vuelve el sábado 2; el vacío, el domingo 3 a la noche, con una muestra del lote y él de testigo.
+**Qué pasa.** Jueves 23/4, noche, Melipal. Abre en la cocina con las condiciones: «Guantes, siempre. Yo mido y usted mira.» El porche va en una línea: diez minutos y «La piedra no perdió una décima.» La de él: «La piedra no se queda nunca sin mí.» A «Déjemela hasta que la mida», «No.» Ella lee el recibo con guantes: «Zubiría», el apellido del lacre de H-41, «En una caja que ya no está.» Bajo la lámpara, Pedro se pasa la astilla a la palma izquierda; el termómetro de pinche se le resbala a Lucía y «quedó quieto en el aire»; ella grita y cae. Pedro, ausente, vuelve con «Se le cayó». «Estuvo un minuto y seis segundos sin contestarme.» «El domingo también.» Recién ahí, «Nada de manos.» El suboficial, «Disculpe, capitán»; «Y usted se cayó.» «*Nicht ansehen*»: «No mirarla —dijo—. Más o menos.» «Esa da al nornoreste.» La bomba, pedida el miércoles por el rodamiento, vuelve el sábado 2; el vacío, el domingo 3, con él de testigo.
 
-Martes 28, once y diez: Constituyentes, 1,370 ± 0,003, «No se conoce material terrestre ni meteorítico con esta composición.» Se ríe sola. «En el sobre de su padre decía «no cierra».» El borrador en la compartida; el miércoles a la tarde, en el PDF, la caja «tres corridas; 15/4, 22.41»; se lo manda a Kreimer.
+Martes 28: Constituyentes, 1,370 ± 0,003, «No se conoce material terrestre ni meteorítico con esta composición.» El borrador; la caja «tres corridas; 15/4, 22.41» solo en el PDF; se lo manda a Kreimer.
 
-Jueves 30: «LA FÍSICA DE LOS MARCIANOS» con su foto de credencial; «¿La caja de Hitler en el Nahuel Huapi?» con Inalco. La faja N.º 0031: «Uno. Dos. Tres. Cuatro.», el acta con cuatro pozos; el lote se entrega a la Armada el lunes 4, «Para cerrar el tema.» «¿La hija del borracho del 97?» El registro: «15.20 Gastón»; lo acusa; «Leé la otra columna.», y se va.
+Jueves 30: los dos portales; la faja N.º 0031 y los cuatro pozos contados; la entrega a la Armada el lunes 4. «¿La hija del borracho del 97?» Sabiendo que un usuario no dice quién estaba sentado, anota «15.20 Gastón» y lo acusa; «Leé la otra columna.» A las ocho y cuarto, la suspensión de Gastón: «Recibido». La caja delata la fuente. En Dina Huapi: «Fui yo.», «Lo hice para protegerte.»; Kreimer no lo limpia ni le levanta la suspensión.
 
-Noche: la figura del portal tiene la caja; la de la compartida no. Dina Huapi, la estufa del estudio sin prender: «Fui yo.»; «Lo hice para protegerte.»; la cadena de custodia; «A alguien que sabe hacer que una cosa salga en veinte lugares a la vez.»; «Si digo que fui yo, te quedás sin el único que te defiende adentro.» Lucía calla; la pregunta de su usuario se le traba en el desecador.
+**Qué aprende cada uno.** Lucía: la astilla no se enfría; el termómetro en el aire y el minuto de Pedro (lo calla); el intruso; Zubiría; que es marino; Constituyentes; la suspensión; quién filtró; Gastón no fue. Pedro: estuvo un minuto ausente; Zubiría en un lacre; la cita del domingo 3. Kreimer: que ella sabe.
 
-**Qué aprende cada uno.** Lucía: la astilla no se enfría; el intruso; Zubiría en los dos papeles; Pedro es marino; Constituyentes confirma; quién filtró y por qué; Gastón no fue. Pedro: Zubiría en un lacre de una caja ida; la traducción; la cita del domingo 3. Kreimer: que ella sabe.
-
-**Apertura:** continuación directa. **Cierre:** imagen. Última oración: «Detrás de ella, Kreimer volvió a subir la radio.»
+**Apertura:** diálogo (las condiciones), con el porche en pluscuamperfecto. **Cierre:** pregunta. Última oración: «¿Por qué no te quedás a dormir, y lo terminamos de hablar mañana, en el desayuno?»
 
 **Imágenes ya usadas: no repetir**
-- Los dedos que no se sienten en el termómetro; la mano apoyada en el hule; la caja de guantes de nitrilo en el medio de la mesa.
+- La caja de guantes de nitrilo en el medio de la mesa; los dedos que contestan tarde; el termómetro de pinche quieto en el aire, «con la punta para abajo»; la lectura anotada en la tapa de la caja de guantes; el guante delante de los ojos.
 - «Eso decía mi padre de su ropero.»; la ventana negra «al nornoreste».
 - Se ríe una vez, sola; la turbomolecular como «un hueco con dos bridas tapadas».
-- El círculo rojo de la redacción; «le faltaba un *Führer*»; la faja leída en voz alta, «Cero cero treinta y uno».
-- La hoja doblada a lo largo, marcada con la uña; la campera roja.
-- El viento que se lleva el segundo timbre; los álamos doblados; pantuflas; la radio que baja y sube.
-- La estufa del estudio armada y sin prender; el vidrio de la puerta de atrás con su cara sobre las plantas; la lista de litros en la heladera; la pregunta que empieza por el desecador: «Ahí se trabó.»
+- El círculo rojo; «le faltaba un *Führer*»; «Cero cero treinta y uno».
+- La hoja doblada a lo largo, marcada con la uña; la campera roja; «Recibido».
+- El segundo timbre que se lleva el viento; los álamos doblados; pantuflas; la radio que baja y sube; la birome roja que no encontró nada que corregir.
+- La estufa armada y sin prender; el vidrio de la puerta de atrás; la lista de litros; el cierre de la campera subido sobre el pendrive; la cama hecha del cuarto del fondo.

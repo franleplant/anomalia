@@ -100,7 +100,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la compartida | la compartida; la computadora compartida | la de la sala del TOF-SIMS | — | |
 | planilla de reservas | la planilla de reservas | de la sala del TOF-SIMS | cap-01 | |
 | desecador | el desecador | el de la sala del TOF-SIMS | cap-03 | desde Pedro, «un frasco de vidrio grueso con tapa, del tamaño de una olla» (ficha de cap-07): «frasco» es de Pedro; los capítulos de Lucía dicen desecador |
-| el cronómetro | el cronómetro (de su padre) | de Raúl, de Lucía | cap-01 | lo lleva en el bolsillo del pantalón |
+| el cronómetro | el cronómetro (de su padre) | de Raúl, de Lucía | cap-01 | lo lleva en el bolsillo del pantalón; en cap-05 (alfa) corre desde el porche y mide la ausencia de Pedro en la cocina: «un minuto y seis segundos» |
 | Pedro Freire | Pedro (Freire) | hijo de Javier, capitán de navío retirado de la Armada | — | |
 | capitán de navío (R) | «capitán de navío (R)» | | — | |
 | capitán de corbeta | capitán de corbeta | grado de Zubiría | cap-01 | minúscula; «C.C.» como abreviatura |
@@ -274,7 +274,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Facundo | Facundo (Tello) | dueño del ahumadero de Colonia Suiza; marido de Gastón | — | tiene una hermana en Córdoba, sin nombre |
 | ahumadero de Colonia Suiza | el ahumadero (de Facundo) | | — | |
 | Colonia Suiza | Colonia Suiza | | — | |
-| Dina Huapi | Dina Huapi | la casa de Kreimer, de una planta, al este de Bariloche por la ruta | cap-05 | la estufa a leña está en el estudio (`lugares.md`; cap-05) |
+| Dina Huapi | Dina Huapi | la casa de Kreimer, de una planta, al este de Bariloche por la ruta | cap-05 | la estufa a leña está en el estudio (`lugares.md`; cap-05); «el cuarto del fondo», con una cama hecha (cap-05, alfa): no hay piso alto ni «cama de arriba» |
 | revisión interna | la revisión (interna) | la de la CNEA | cap-05 | «la revisión interna» en boca del de la gerencia; después «la revisión» |
 | LA FÍSICA DE LOS MARCIANOS | «LA FÍSICA DE LOS MARCIANOS» | el título del primer portal que publica la figura 3 (cap-05); el zócalo de la tele, si una ficha lo usa | cap-05 | en mayúsculas, texto que se repite idéntico |
 | la hija del borracho del 97 | «¿La hija del borracho del 97?» | lo que dice un hombre sin nombre delante de la ventanilla de Mesa de Entradas | cap-05 | texto que se repite idéntico; «97» en cifras |
@@ -309,6 +309,8 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | ¿La caja de Hitler en el Nahuel Huapi? | «¿La caja de Hitler en el Nahuel Huapi?» | el título del segundo portal | cap-05 | texto que se repite idéntico |
 | el informe de Constituyentes | el informe (de Constituyentes) | dos hojas con el logo de la CNEA, «1 de 2» | cap-05 | textos que se repiten idénticos: «Muestra: S-114-B. Fragmento de roca con inclusión opaca visible. Recibida el 21/4/2026.»; «¹⁹³Ir/¹⁹¹Ir = 1,370 ± 0,003 (natural: 1,686).»; «No se conoce material terrestre ni meteorítico con esta composición.» |
 | guantes de nitrilo | los guantes de nitrilo | la caja del cajón de la cocina de Lucía | cap-05 | |
+| termómetro de pinche | el termómetro de pinche | el de la carne, del cajón de los cubiertos de la cocina de Lucía en Melipal; da la décima por contacto | cap-05 | distinto del termómetro infrarrojo («la pistola», cap-04) y del termómetro de contacto con sonda comprado en Córdoba (cap-17); el que queda quieto en el aire en la cocina; al final de la escena, en el bolsillo del pantalón de Lucía |
+| el correo de la suspensión | el correo (de la gerencia) | el que suspende a Gastón, de las ocho y cuarto del jueves 30/4, al jefe del grupo con copia a Lucía | cap-05 | cita sangrada; texto que se repite idéntico: «Se suspende el usuario gquiroga en el servidor compartido del grupo y se lo excluye de las tareas del lote Huemul mientras dure la revisión interna. Se solicita acuse de recibo.»; Lucía contesta «Recibido» |
 | Trieste | Trieste | donde Kreimer estaba en un congreso un verano del doctorado de Lucía | cap-05 | |
 | don Tomás | don Tomás | cómo lo llaman en el pueblo | cap-06 | «don» en minúscula |
 | la Chola | la Chola | la gata vieja de Tomás | cap-06 | con artículo y mayúscula |
