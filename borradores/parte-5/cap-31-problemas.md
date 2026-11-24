@@ -11,3 +11,7 @@ Avisos de continuidad (no son problemas):
 - Dos muchachos de la caravana se vuelven a hacer dedo hacia Bariloche cuando Lucía les dice la verdad en el colectivo: la caravana que llega a la playa es algo menor (sigue siendo «trescientos» en boca de Lucía).
 - Malena llegó a Bariloche en el vuelo de la tarde del martes 21; Gastón se queda la noche en lo del vecino con la estación; Lucía vuelve al ahumadero en el auto de Gastón.
 - Las dos últimas líneas de Richter van fechadas en la semana de la comisión («Desde el 28», septiembre de 1952), en alemán con la traducción de Dekker; ninguna repite un epígrafe de la Parte Dos.
+
+## v20 (alfa, ítem 32)
+
+4. **«Vogel y Brandt.» (plan-revision, ítem 32, LC (4)).** Lucía no conoce esos nombres antes de cap-31: en cap-22 vio al viejo y al muchacho recostado sin nombre, Brandt es para ella un marinero de la bitácora (cap-26) y a Vogel no lo oyó nombrar nunca. En la v20 contesta «El viejo y el muchacho.», que paga P-184 con lo que vio en la cámara sin darle un dato que no tiene. Si el arquitecto quiere los nombres, hace falta una siembra antes (y la fila de `quien-sabe-que.md`).

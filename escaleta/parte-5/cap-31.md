@@ -97,7 +97,7 @@ Ninguna. Es la víspera de EG-5 (caps. 32 a 34); prepara su geografía (el croqu
 ## Promesas que siembra
 - **P-072** La promesa de Pedro a Malena de no volver a tocarlo: "Afirmativo." / "En serio, Pedro." / "Te lo prometo." (pago: cap-32, la rompe; cap-36).
 - **Progreso de P-089** (el agua a cinco grados, sembrada en cap-29): dicha en el cuerpo, en boca de Nadia, contra el recuerdo de Lucía en enero, los tobillos y los diez segundos (sin repetir la cifra).
-- **P-503** (bloque de la Parte Cinco) **La franja y el seguro**: la franja bajo la ladera rayada a lápiz en el croquis, "Ahí no se sienta nadie", y la apuesta dicha: "Él es el seguro" (progreso: cap-32, Pedro ve a Olaciregui de pie en la orilla; pago: cap-33, el radio y el seguro inmóvil a las 02:05; cap-34, la masa cae sobre la franja vacía).
+- **P-503** (bloque de la Parte Cinco) **La franja y el seguro**: la franja bajo la ladera rayada a lápiz en el croquis, "Ahí no se sienta nadie", y la apuesta dicha: "Él es el seguro", con la pregunta de Nadia y su respuesta, "¿Y si no?" / "Entonces no hay seguro." (quedan: deriva de v22, A-3) (progreso: cap-32, Pedro ve a Olaciregui de pie en la orilla; pago: cap-33, el radio y el seguro inmóvil a las 02:05; cap-34, la masa cae sobre la franja vacía).
 - **Progreso de P-039** "Alguien tiene que quedarse de guardia" (gancho).
 - **Progreso de P-055** La caravana, convertida en testigos con un plan.
 - **Progreso de P-054** Funes se va con su columna armada.
