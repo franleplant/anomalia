@@ -1,0 +1,33 @@
+# cap-12 v13: cambios (modo 2, ítem 13 de `informes/plan-revision.md`)
+
+Base: v12 (copia del canónico). Edición pasaje por pasaje, sin reescritura de escena entera. `libro.py diff cap-12 v12 v13`: 22 % de palabras cambiadas, de 2.250 a unas 1.990 (objetivo LC 1.800; ver al final).
+
+## Cambios, por impacto
+
+1. **El museo, a la mitad** (ítem 13 b; LC-F; V2 §5 a). Desde «Esa noche volvió a la frase de Javier» hasta el hotel, de unas 1.000 palabras a unas 640, con las dos réplicas nuevas del hotel incluidas. Quedan el bote de 1982, el sello del corralón (en la planilla, tal como estaba), Holsenöy con la fecha y la fuente, «Soy agrimensora», «Pa. ¿Bahía Blanca queda para este lado?», el cartel de la hora y «Una hora estimada al minuto.», y «Llegarán dentro de una semana» con la pregunta a Pedro (P-173 siembra; Pedro no contesta). Salen el puntero láser (Iriarte golpea el vidrio), el filósofo del podcast (LC-T: «Iriarte y el podcast, fuera»), la discusión de la entrada (cobrar y devolver), el «Le digo más» de la tabla de mareas, el «lo bajaron entre seis», el «el sello se lo pusieron después», el «¿Y usted qué midió?» y la foto de la hoja con la regla, el «¿Su hija lo va a usar?», la Miramar y la 88 y la neblina del viaje.
+2. **El desvío es de ella y con su método** (ítem 13 c; LC-T). Después de la frase de Javier, ella busca en el teléfono quién tiene una caja de 1945 y pide la cinta; en el museo, lo que se lleva es la medida y, de Malena, Holsenöy. Se cortó la imagen de las manos de muchacho contra la ola (el lector ya la tiene, y lo que la mueve lo dice la búsqueda).
+3. **La prensa anunciada** (ítem 13 b; V2 §5 b; E2 BAJA-1). En la vereda, Iriarte: «Lo anuncié toda la semana en el programa: el sábado viene la prensa, una chica de Buenos Aires, de *La Sonda*.» La escena es el sábado, así que la frase va como lo que él anunció en el programa, con «Eligieron el día.» antes, para que la cita del ítem quede tal cual y no se lea como el sábado siguiente. Pedro lo oye y no comenta: «Pedro miró hacia la esquina y entró.» (su gesto de guardia, el único del capítulo).
+4. **Los ocho kilos de Pedro** (ítem 13 a; E2 cap-12 a; ficha beat 4). En lugar del kilo colgado de la campana, ocho paquetes de yerba de un kilo, cerrados, en la bolsa de red de las verduras, colgados del gancho de la lámpara, que Pedro prueba antes con el peso del brazo (una frase y media para colgarla). El soplo y el lápiz, igual. Al volver, su renglón con número y sin redondear: «P. F., 8 kg, 30 s: 16 min 50 s. ×8 masa: ×2. ¿∛?». Ninguna réplica lo explica. Va una oración del punto de vista que traduce la cuenta (ocho veces la masa, la mitad del tiempo; si sumara derecho, más de una hora; tardó casi lo que ella con un kilo): lo pide `biblia/estilo.md` 5.4 («la planilla con signos… no se deja sola: la oración la traduce»), que manda sobre el «sin explicación» de la ficha; es narración, no réplica, como pide el ítem.
+5. **La regla, sin «para el teléfono»** (ítem 13 d; V2 §9; `estilo.md` 5.4): «—No anula la inercia —dijo Lucía—. La congela.»
+6. **El título cambia** (ítem 13 d): «No la anula, la congela» pasa a «Ocho kilos», que no repite la regla ni es una frase del texto (en el texto la masa va como «ocho paquetes de yerba de un kilo» y «8 kg» en el renglón). Ningún otro capítulo cerrado lleva ese título.
+7. **El domicilio fijado** (ítem 13 a; E2 BAJA-8; ficha, Recordatorios). A «Si la paran en Río Negro, el juez la detiene.», Lucía: «—La defensora dice que no. Que me llaman, y que la causa duerme mientras la CNEA no la mueva.» Sin eco de la palabra de Pedro. Pedro cede con «—Un día de ruta, hasta allá.» y no se discute más.
+8. **El cierre del hotel** (V2 §9, cierres en gesto mudo): sale «Pedro se agachó y empezó a desatarse los zapatos.», que estaba dentro del tramo a cortar; la escena corta en diálogo, con la decisión de ella: «—Entonces salimos temprano.» La réplica de Pedro sobre el puerto se comprime en una (la carta y el «Usted sabe leer una carta» salen).
+9. **Compresión de la sesión del viernes** (LC-F: el Geiger y el péndulo con Pedro en una sola sesión; ya estaban en la misma). Sale el par «¿Eso es peligroso?» / «Es un disco para ver si el aparato anda…»; Pedro entra en la primera oración («delante de Pedro»), para que esté en la escena antes de hablar (L-99), en lugar de la taza corrida.
+10. Arreglos de cosido: «Lucía lo midió con la cinta» lleva el nombre (el sujeto de la oración anterior era el cajón; L-111); «Lucía salió del garaje antes que Pedro» en lugar de «sin esperar a Pedro» (cuatro colas en *sin*; quedan tres).
+
+## Lo que no toqué y por qué
+
+- **(e) P-510 y el cierre.** «Me agarró de acá.» está en página (CL A-2) y no se toca. El ítem dice que el cierre sigue siendo lo que Lucía hace con la pregunta de Susana «(la palma en el broche)»; la ficha (beat 12, deriva A-10) dice «sin palma en el broche» y que la escena 4 no nombra la llave, y el canónico cierra en la pregunta de Susana. El ítem dice «sigue siendo», y lo que está en página no se rehace: la escena 4 queda idéntica. Si el arquitecto quiere la palma, es un cambio de la escena 4 que la ficha hoy prohíbe.
+- **Intocables:** «Me agarró de acá.», la memoria entre las hojas de la planilla (P-080) y la ausencia de la pick-up en la vereda quedan como estaban.
+- **Escenas 1 y 4**, sin cambios: el ítem no las nombra.
+
+## Avisos para continuidad y el ledger
+
+- **P-175 (ancla):** la cita del ledger trae «—dijo Lucía, para el teléfono—». La página dice ahora «—dijo Lucía—». Por O-16, se corrige el ledger, no se restaura la frase.
+- **P-170 / la regla de la masa:** el renglón de Pedro con «8 kg, 30 s: 16 min 50 s» y «×8 masa: ×2. ¿∛?» entra en página; cap-13 (la barranca) puede contar con él.
+- **Glosario:** Iriarte ya no usa el puntero láser en página ni cobra la entrada; las entradas de `biblia/glosario.md` que lo dicen («el puntero láser», «la entrada "a voluntad, con un mínimo"») y la de «Museo de los Submarinos. Abierto» (el cartel pintado no está en página) describen texto que no está. Tampoco el «Le digo más» de Iriarte.
+- **Título:** `escaleta/orden.md` y los índices que nombren «No la anula, la congela» pasan a «Ocho kilos».
+
+## Extensión
+
+Unas 1.990 palabras contra 1.800 de la LC (110 %; el techo es 120 %). Cada escena queda por debajo del reparto de la ficha. El museo baja unas 360 palabras y no las 700 del ítem. Para bajar más habría que sacar algo que el ítem o la ficha conservan: el cartel de la hora, «Llegarán dentro de una semana» (P-173) o la desmentida de Holsenöy con su fecha (cap-30). Los ocho kilos, la explicación de la cuenta y la réplica de la defensora suman unas 120 palabras que el ítem pide.

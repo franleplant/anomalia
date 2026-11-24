@@ -1,4 +1,4 @@
-# No la anula, la congela
+# Ocho kilos
 
 —Cállese.
 
@@ -68,13 +68,9 @@ Lucía le devolvió el teléfono a Pedro. La llave volvió al bolsillo del broch
 
 * * *
 
-El viernes Lucía abrió sobre la mesa la valija del contador del grupo, que nadie en el Centro le había reclamado. El sol entraba de frente y le pegaba en el vidrio del dial. Prendió el audio. Con la sonda al aire, el aparato daba un clic suelto, después otro, sin apuro. Apoyó el disco de verificación sobre la rejilla, con el trébol para arriba, y los clics se juntaron en un traqueteo parejo. La aguja se fue al fondo de la escala.
+El viernes, delante de Pedro, Lucía abrió sobre la mesa la valija del contador del grupo, que nadie en el Centro le había reclamado. El sol entraba de frente y le pegaba en el vidrio del dial. Prendió el audio. Con la sonda al aire, el aparato daba un clic suelto, después otro, sin apuro. Apoyó el disco de verificación sobre la rejilla, con el trébol para arriba, y los clics se juntaron en un traqueteo parejo. La aguja se fue al fondo de la escala.
 
-—¿Eso es peligroso? —preguntó Pedro.
-
-—Es un disco para ver si el aparato anda. Lo venden por correo.
-
-Puso la astilla al lado del disco, sobre el pañuelo abierto. El teléfono filmaba desde la tapa de la valija. Del otro lado de la mesa, Pedro había corrido su taza para hacer lugar.
+Puso la astilla al lado del disco, sobre el pañuelo abierto. El teléfono filmaba desde la tapa de la valija.
 
 Lucía apoyó la palma desnuda sobre la astilla y pensó en lo que salía del disco, en eso solo. El traqueteo se cortó. Buscó con el oído el clic del fondo, el que la sonda daba sola contra el aire de la cocina.
 
@@ -92,17 +88,23 @@ Fue a agarrar la astilla. Pedro ya tenía la mano encima.
 
 —Ahora entro yo de guardia.
 
-—Medio minuto —dijo Lucía—. Con el péndulo.
+—Medio minuto —dijo Lucía—. Con otro peso.
 
-Lucía lo empujó desde la campana. Pedro se paró junto a la hornalla con la astilla en la palma, y el péndulo quedó arriba, en la punta del arco, torcido hacia la ventana. Lucía lo sopló. Lo empujó con el lápiz, primero de costado y después con la punta contra el plomo. No se fue ni un milímetro.
+En la mesada estaban los ocho paquetes de yerba de un kilo que Pedro había subido del almacén a la mañana. Lucía los metió cerrados en la bolsa de red de las verduras y la colgó del gancho de la lámpara, que Pedro probó antes con todo el peso del brazo. Empujó la bolsa. Pedro se paró junto a la mesa con la astilla en la palma, y la bolsa quedó arriba, en la punta del arco, torcida hacia la ventana. Lucía la sopló. La empujó con el lápiz, primero de costado y después con la punta contra los paquetes. No se fue ni un milímetro.
 
 —No anula la inercia —dijo Lucía, para el teléfono—. La congela.
 
-A la media, le dijo «ya» y Pedro abrió la mano. La pesa bajó desde la punta del arco, como si la hubieran soltado recién. Lucía le arrimó una silla por detrás de las rodillas, sin tocarlo, y esperó. Cuando él volvió, miró primero el péndulo, que colgaba quieto sobre la hornalla.
+A la media, le dijo «ya» y Pedro abrió la mano. La pesa bajó desde la punta del arco, como si la hubieran soltado recién. Lucía le arrimó una silla por detrás de las rodillas, sin tocarlo, y esperó. Cuando él volvió, miró primero la bolsa, que colgaba quieta bajo la lámpara.
 
 —Como un barco fondeado —dijo.
 
-Vieron el video de pie, inclinados sobre el teléfono. Lucía lo pasó cuadro por cuadro: en uno la aguja estaba arriba, en el siguiente estaba en cero, sin pasar por el medio. Un rato después el traqueteo volvía, y al lado del aparato una mujer pasaba once minutos con los ojos abiertos, sin parpadear.
+Lucía lo midió en el video, como había medido el suyo, y lo anotó debajo:
+
+«P. F., 8 kg, 30 s: 16 min 50 s. ×8 masa: ×2. ¿∛?»
+
+Ocho veces la masa y la mitad del tiempo. Si la masa sumara derecho, Pedro tendría que haber tardado más de una hora, y había tardado casi lo mismo que ella con un kilo.
+
+Vieron el video de pie, inclinados sobre el teléfono. Lucía lo pasó cuadro por cuadro: la aguja saltaba de arriba a cero de una imagen a la siguiente, sin nada entre las dos. Después el traqueteo volvía, y al lado del aparato una mujer pasaba once minutos con los ojos abiertos, sin parpadear.
 
 —Con esto le devuelven el concurso —dijo Pedro.
 
@@ -116,101 +118,67 @@ Copió el video a una memoria, lo borró del teléfono y de la papelera, y guard
 
 * * *
 
-Esa noche volvió a la frase de Javier: «Si buscas un hombre, no buscas una caja». Ella no buscaba un hombre. La caja que había visto era larga, y unas manos de muchacho la sostenían contra una ola. Buscó en su teléfono quién en la costa decía tener una caja de 1945, y lo encontró en el segundo intento: un garaje de Necochea con fotos de vitrinas y un dueño que salía en un programa de cable. Debajo de la foto de un cajón decía «Original del desembarco. Medidas reservadas». Le pidió a Pedro la cinta métrica de la caja de herramientas.
+Esa noche volvió a la frase de Javier: «Si buscas un hombre, no buscas una caja». Ella no buscaba un hombre. Buscó en el teléfono quién en la costa decía tener una caja de 1945 y lo encontró en el segundo intento: un garaje de Necochea, un dueño que salía en un programa de cable y, debajo de la foto de un cajón, «Original del desembarco. Medidas reservadas». Le pidió a Pedro la cinta métrica.
 
-El sábado bajaron por la costa con neblina, pasaron Mar del Sur entre médanos, con un viento de tierra que se llevaba la arena hacia el agua, y por Miramar y la 88 llegaron a Necochea al mediodía. El museo era un garaje con el portón levantado, en una calle de casas bajas. Hugo Iriarte, el dueño, los esperaba en la vereda con un puntero láser colgado del cuello. Miró a Pedro de arriba abajo.
+El sábado bajaron por la costa, pasaron Mar del Sur entre médanos y llegaron a Necochea al mediodía. Hugo Iriarte los esperaba en la vereda de su garaje, con el portón levantado, y miró a Pedro de arriba abajo.
 
 —Usted es marino.
 
 —Capitán de navío, retirado.
 
-—Pase, comandante.
+—Pase, comandante. Eligieron el día. Lo anuncié toda la semana en el programa: el sábado viene la prensa, una chica de Buenos Aires, de *La Sonda*.
 
-Adentro había vitrinas de aluminio, maquetas de submarinos colgadas del techo con tanza y carteles plastificados escritos en letra de cuaderno. Iriarte hablaba con el punto rojo sobre la maqueta más grande y citaba a un filósofo que había dicho en un podcast que nada de esto era casualidad. Lucía leyó el cartel de abajo: «El 29 de julio de 1945, a las 04.17, en una playa del partido que este Museo prefiere no nombrar, desembarcó el pasajero principal. Hora estimada por el Museo».
+Pedro miró hacia la esquina y entró.
+
+Adentro, debajo de las maquetas de submarinos colgadas con tanza, había carteles plastificados en letra de cuaderno. Lucía leyó el primero: «El 29 de julio de 1945, a las 04.17, en una playa del partido que este Museo prefiere no nombrar, desembarcó el pasajero principal. Hora estimada por el Museo».
 
 —Una hora estimada al minuto —dijo Lucía.
 
-—Le digo más —dijo Iriarte, que la había oído—: la estimamos con la tabla de mareas. Y en el programa decimos el nombre con todas las letras. Acá, por respeto a las familias del barrio, ponemos pasajero.
-
-El punto rojo saltó a un recorte amarillo, en la vitrina del U-977, al lado de una maqueta gris. Iriarte se volvió hacia Pedro.
+Iriarte ya llevaba a Pedro hacia la vitrina del U-977 y golpeaba el vidrio sobre un recorte amarillo.
 
 —Está en los papeles de los americanos: «Llegarán dentro de una semana». ¿Quiénes llegaban, comandante? Usted sabe quiénes.
 
-Pedro se acercó a leer el recorte. Iriarte ya iba hacia el rincón, donde había un bote de goma gris, desinflado sobre una tarima, con su etiqueta: «Bote de goma alemán. Mar del Sud, 1945». Lo iluminó al pasar y siguió hacia el fondo. Lucía se quedó junto a la tarima. En el piso del bote, debajo de la pintura, había números en relieve. Pasó el dedo por encima y leyó 1982.
+En un rincón había un bote de goma gris, desinflado sobre una tarima, con su etiqueta: «Bote de goma alemán. Mar del Sud, 1945». Lucía fue hasta la tarima. En el piso del bote, debajo de la pintura, había números en relieve. Pasó el dedo por encima y leyó 1982.
 
-—El del desembarco —dijo Iriarte, al fondo, junto a un cajón sobre dos caballetes—. Le digo más: lo bajaron entre seis.
+El cajón del desembarco estaba al fondo, sobre dos caballetes. Lucía lo midió con la cinta de Pedro, de punta a punta. En la tabla de abajo tenía un sello en tinta azul, medio borrado, de un corralón de Quequén. Abrió la planilla sobre la tapa y anotó: «no es: 1,40 contra ~2 m; pino; sello de corralón».
 
-—¿Lo puedo medir?
-
-—Mida, mida.
-
-Lo midió de punta a punta con la cinta de Pedro y otra vez por el ancho. En la tabla de abajo tenía un sello en tinta azul, medio borrado, de un corralón de Quequén. Lucía abrió la planilla sobre la tapa y anotó: «no es: 1,40 contra ~2 m; pino; sello de corralón».
-
-—¿Y? —preguntó Iriarte—. ¿Cuánto da?
-
-Lucía le señaló el sello con el lápiz. Iriarte le apuntó el láser.
-
-—El sello se lo pusieron después, para despistar.
-
-Malena entraba por el portón con el teléfono en alto. Venía grabando.
+Malena entraba por el portón con el teléfono en alto.
 
 —Hugo, te grabo para la nota, eh. —Vio a Pedro—. Pa. ¿Bahía Blanca queda para este lado?
 
-Malena ya apuntaba el teléfono a Iriarte, que se plantó delante del U-977 con el láser.
+Iriarte se plantó delante del U-977.
 
 —Dieciséis hombres, señorita. Se rindió en Mar del Plata con dieciséis menos. ¿Dónde los bajó? En esta costa.
 
-—19 de septiembre de 1945 —leyó Malena en la pantalla, sin dejar de grabar—. Interrogatorio de los prisioneros del U-977, Marina de los Estados Unidos. Traduzco: «El 10 de mayo, entre las 02.30 y las 03.30, en la isla de Holsenöy, cerca de Bergen, tres marineros y trece suboficiales tomaron tres de los botes grandes». Noruega, Hugo. Los agarraron los ingleses.
+—19 de septiembre de 1945 —leyó Malena en la pantalla—. Interrogatorio de los prisioneros del U-977, Marina de los Estados Unidos. Traduzco: «El 10 de mayo, entre las 02.30 y las 03.30, en la isla de Holsenöy, cerca de Bergen, tres marineros y trece suboficiales tomaron tres de los botes grandes». Noruega, Hugo. Los agarraron los ingleses.
 
-—¡Holsenöy! —Iriarte apuntó el láser al techo, encantado—. ¿Me lo repite para el programa? Con la fecha.
+—¡Holsenöy! ¿Me lo repite para el programa? Con la fecha.
 
-Pedro se rio, y Malena también, cada uno mirando una vitrina distinta.
-
-—¿Y usted qué midió? —Malena giró el teléfono hacia la planilla abierta sobre el cajón.
-
-—Un cajón.
-
-—¿Me deja fotografiar la hoja? Con la regla, para la escala.
-
-Lucía cerró la planilla y se la puso bajo el brazo. Al salir, Iriarte les cobró la entrada, a voluntad, con un mínimo. Pedro le dio los billetes y Iriarte se los devolvió doblados: a la Armada no le cobraba. Con los billetes todavía en la mano, Iriarte miró a Lucía y dejó de sonreír.
+Pedro se rio, y Malena también, cada uno mirando una vitrina distinta. Iriarte miró a Lucía y se puso serio.
 
 —Usted es la de la piedra. La quiero en el programa.
 
 —No —dijo Lucía, con el teléfono de Malena encendido al lado—. Soy agrimensora.
 
-Malena bajó el teléfono, un segundo tarde. Lucía salió del garaje sin esperar a Pedro, y Pedro salió al rato.
+Malena bajó el teléfono, un segundo tarde. Lucía salió del garaje antes que Pedro.
 
-—¿Su hija lo va a usar? —preguntó Lucía.
-
-—No sé. A mí no me cuenta lo que usa.
-
-A la noche, en el hotel, Lucía tenía la planilla sobre la cama, en la hoja del cajón. Pedro estaba sentado en la otra, con los zapatos puestos.
+A la noche, en el hotel, tenía la planilla abierta sobre la cama, en la hoja del cajón. Pedro estaba sentado en la otra.
 
 —Agrimensora —dijo.
 
-—Algo que mida —dijo Lucía—. Fue lo primero que me salió. —Dio vuelta la hoja—. Lo que vi estaba en una playa. Quiero ir a esa playa.
+—Algo que mida. —Dio vuelta la hoja—. Lo que vi estaba en una playa. Quiero ir a esa playa.
 
 —La de mi padre.
 
 —La del recibo.
 
-—El recibo dice San Antonio Este. Es un puerto.
+—El recibo dice San Antonio Este. Es un puerto, y en el cuarenta y cinco nadie bajaba una caja en el muelle: la bajaba al norte o al sur, donde nadie mirara. Y usted tiene el domicilio fijado en Bariloche. Si la paran en Río Negro, el juez la detiene.
 
-—Usted sabe leer una carta.
+—La defensora dice que no. Que me llaman, y que la causa duerme mientras la CNEA no la mueva.
 
-—Por eso. Un puerto es lo que se ve desde el agua. Si alguien bajó una caja en el cuarenta y cinco, no la bajó en el muelle: la bajó al norte o al sur, donde nadie mirara, con la marea a favor. Eso no lo marca ninguna carta. Y usted tiene el domicilio fijado en Bariloche.
-
-—Ya sé.
-
-—Si la paran en Río Negro, el juez la detiene.
-
-—¿Cuánto hay hasta allá?
-
-—Un día de ruta.
+—Un día de ruta, hasta allá.
 
 —Entonces salimos temprano.
-
-Pedro se agachó y empezó a desatarse los zapatos.
 
 * * *
 
@@ -224,7 +192,7 @@ Lucía se sentó en el borde de la cama. Su madre siguió:
 
 —No toques nada.
 
-—Eso me dijo el policía. —Susana tomó aire—. Tampoco tenía ganas.
+—Eso me dijo el policía —dijo Susana—. Tampoco tenía ganas.
 
 —¿Estás sola?
 

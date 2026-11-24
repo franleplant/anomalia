@@ -1,4 +1,4 @@
-# cap-12 — No la anula, la congela
+# cap-12 — Ocho kilos
 
 **Reescritura del 2026-11-12** (`informes/evaluacion-parte-2.md`; `informes/respuesta-evaluacion-parte-2.md`; `plan-general.md` §16 y §17). Se conservan el péndulo del extractor con su cuenta («MdP: 18,8»; da 17 min 20 s; «¿el mar?»), «No la anula. La congela.», el video que no publica y «Lo contaba.», la ironía del bote («Pasó el dedo por encima. 1982.»), «Una hora estimada al minuto.» y el cajón de 1,40. Cambios: **sin recapitulación** al abrir (el lector leyó la vereda; nadie la resume); **sin andamio** antes del cesio (la escena no anuncia que busca «una prueba que cualquiera pueda ver», ni explica el dato que el lector ya tiene); la medición entra por el número, en tres o cuatro líneas; el viaje a Necochea lo busca ella y se cuenta en una frase; **el museo a la mitad**; **sale la pick-up de la vereda** (la persecución empieza en cap-13, en la ruta); de las preguntas de Susana por la comida queda una; **con la noticia del garaje, Lucía pierde la frase**; el cierre es lo que ella hace con la pregunta de su madre. Las reglas de toda la Parte, en la cabecera de cap-08.
 

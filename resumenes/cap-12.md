@@ -1,30 +1,30 @@
-# cap-12 — No la anula, la congela
+# cap-12 — Ocho kilos
 
-**POV:** Lucía. Jue 21 a dom 24/5/2026, Mar del Plata y Necochea. Texto: v12 (alfa).
+**POV:** Lucía. Jue 21 a dom 24/5/2026, Mar del Plata y Necochea. Texto v16, alfa.
 
 ## Qué pasa
 
-1. **El extractor (jueves 21).** «—Cállese.» Péndulo bajo la campana; «MdP: 18,8». 17 min 20 s, menos que la cuenta: «más hondo: confirma. Y algo más: ¿el mar?». Desde el teléfono de Pedro pide a Susana los cuadernos; en el bolsillo, la llave «Garaje».
-2. **El cesio (viernes 22).** Palma sobre la astilla: «La aguja estaba en cero.»; la mano se afloja sola; once minutos. Pedro («Ahora entro yo de guardia.») congela el péndulo; al soltar, la pesa baja desde la punta del arco. No publica; «Lo contaba.»; la memoria va a la planilla.
-3. **Iriarte (sábado 23).** Museo de Necochea: «Llegarán dentro de una semana», sin corrección; el bote con 1982; el cajón no es. Malena, grabando, desarma Holsenöy. «Usted es la de la piedra.» «Soy agrimensora.» En el hotel, Lucía decide ir a la playa del recibo.
-4. **El garaje (domingo 24, 08:00).** Susana: se llevaron los cuadernos. «El jueves yo te llamé desde el teléfono de.» queda sin terminar. Susana estaba en la casa: «Uno de guantes me sacó de la puerta del garaje, sin una palabra. Me agarró de acá.» Lucía va a la ventana.
+1. **El extractor (jueves 21).** «—Cállese.» Péndulo bajo la campana; 17 min 20 s contra «MdP: 18,8»: «más hondo: confirma. Y algo más: ¿el mar?». Con el teléfono de Pedro pide a Susana los cuadernos; en el bolsillo, la llave «Garaje».
+2. **El cesio y los ocho kilos (viernes 22).** «La aguja estaba en cero.»; la mano se afloja sola; once minutos. Pedro («Ahora entro yo de guardia.») congela medio minuto una bolsa con ocho kilos de yerba; la pesa sigue desde la punta del arco. «P. F., 8 kg, 30 s: 16 min 50 s. ×8 masa: ×2. ¿∛?». No publica; «Lo contaba.»
+3. **Iriarte (sábado 23).** Lucía busca la caja y da con Necochea. Iriarte anunció a «una chica […] de *La Sonda*»; el bote con 1982; el cajón no es. Malena desarma Holsenöy. «Soy agrimensora.» En el hotel, la playa del recibo; contra el juez, la defensora.
+4. **El garaje (domingo 24, 08:00).** Se llevaron los cuadernos. Lucía corta la frase del teléfono prestado. «Me agarró de acá.» Va a la ventana.
 
 ## Qué aprende cada uno
-- **Lucía:** más hondo, menos costo, y sobra algo; congela, y la pesa sigue desde donde quedó; el cajón no es; el robo, y que a su madre la agarraron.
-- **Pedro:** el cesio, el péndulo; que ella quiere esa playa.
-- **Susana:** un teléfono prestado, los cuadernos, «un marino que cocina»; el robo, en el cuerpo.
+- **Lucía:** más hondo, menos costo, y sobra algo; congela; ocho veces la masa, el doble de costo; el cajón no es; el robo, la mano sobre su madre.
+- **Pedro:** el cesio, la congelación; que viene su hija; la playa; la defensora.
+- **Susana:** un teléfono prestado, «un marino que cocina»; el robo, en el cuerpo.
 - **Malena, Iriarte:** Lucía, en Necochea con Pedro.
 
 ## Qué cambia
-La llamada rompe el silencio con la madre y trae el robo; lo que Lucía calló le cae a Susana en el cuerpo (P-510).
+Lo que Lucía calló le cae a Susana en el cuerpo (P-510). La masa queda en la planilla, sin explicar (P-522).
 
 **Apertura:** diálogo. **Cierre:** diálogo, dato. Última oración: «Lucía. ¿Qué tenían esos cuadernos?»
 
 ## Imágenes ya usadas: no repetir
 - Las lanchas «del tamaño de una uña contra el vidrio».
 - La llave con hilo de bordar en el bolsillo del broche.
-- La aguja a cero «sin pasar por el medio».
-- El péndulo «torcido hacia la ventana»; «Como un barco fondeado».
-- «Pasó el dedo por encima y leyó 1982.»; el sello del corralón; el láser sobre el sello.
-- «Soy agrimensora.»; Pedro desatándose los zapatos.
+- La aguja que salta a cero «sin nada entre las dos».
+- La bolsa de yerba en el gancho de la lámpara, «torcida hacia la ventana»; «Como un barco fondeado».
+- «Pasó el dedo por encima y leyó 1982.»; el sello del corralón.
+- «Soy agrimensora.»; Malena baja el teléfono «un segundo tarde».
 - «Uno de guantes»; «Me agarró de acá.»; el té de la vecina.
