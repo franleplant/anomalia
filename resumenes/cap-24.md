@@ -1,6 +1,6 @@
 # cap-24 — El manual
 
-**POV:** Pedro. Domingo 5 de julio de 2026, Los Tilos; de noche, el micro a Retiro. Texto: v27. Abre la Parte Cuatro.
+**POV:** Pedro. Domingo 5 de julio de 2026, Los Tilos; de noche, el micro a Retiro. Texto: v29 (idéntico a v27). Abre la Parte Cuatro.
 
 ## Qué pasa
 1. **El cuaderno de Rosa.** Desde el miércoles Javier dice «lésen. iémant sol lésen» y pide «la caja». La escritura no se hizo (el certificado). Rosa quiere llamar a la médica; Pedro pide una hora y deja ir el avión.
