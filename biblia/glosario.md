@@ -30,7 +30,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | San Antonio Este | San Antonio Este | puesto del destacamento; lugar del recibo | — | |
 | golfo San Matías | el golfo San Matías | | — | |
 | la playa exterior | la playa exterior | playa al pie del médano, fuera de la caleta | — | minúscula; en cap-13, «La playa de afuera», de canto rodado y tosca |
-| isla Huemul | isla Huemul |  | cap-00 | «isla» en minúscula; en cap-00, «La isla Huemul» y «la isla» |
+| isla Huemul | isla Huemul |  | cap-00 | «isla» en minúscula; en cap-00, «la isla Huemul» y «la isla» |
 | Laboratorio 2 | Laboratorio 2 | pabellón de Huemul | cap-00 | número en cifra |
 | estancia Dörr | estancia Dörr |  | cap-00 | con diéresis; «las casas de la estancia» (no «el casco», reservado al objeto); en cap-00, «el puesto de la estancia Dörr»; en el remitente de cap-14, en imprenta: «TOMÁS YÁÑEZ. PUESTO DE LA ESTANCIA DÖRR. BRAZO ÚLTIMA ESPERANZA. VILLA LA ANGOSTURA» (texto que se repite idéntico) |
 | el Brazo | el Brazo | Brazo Última Esperanza del Nahuel Huapi | cap-00 |  |
