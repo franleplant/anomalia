@@ -725,6 +725,16 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el aviso a Lucía (cap-20) | «Van a mover algo en el Brazo, frente a lo de Yáñez. No vaya sola. Espéreme: llego el miércoles. P.» (escrito) / «No vaya sola. Espéreme: llego el miércoles. P.» (mandado) | | cap-20 | textos que se repiten idénticos; cita en bloque |
 | el mensaje de Gastón (cap-20) | «Mañana temprano se va a La Angostura. Dice que el viejo la espera a ella sola. No me dijo más.» | | cap-20 | texto que se repite idéntico |
 | «el cabo» | «el cabo» | como pregunta Javier por Pedro, en boca de Rosa y de las enfermeras | cap-16 | «Él pregunta por el cabo, don Pedro.» (cap-20); Pedro sigue la ficción: «el cabo vuelve de guardia el lunes» |
+| «el muchacho del auto» | «el muchacho del auto» | como Tomás llama a Pedro (el chofer del visitante en 1996) | cap-16 | primera línea del capítulo: «—Usted es el muchacho del auto.» |
+| el 505 gris (de la flota) | «Un 505 gris de la flota» | el auto que Pedro manejó en mayo de 1996 | cap-16 | la marca no se dice en página; en cap-06, «un auto oscuro» (gris oscuro si vuelve) |
+| el playero | el playero | el de la estación de servicio de El Cruce | cap-16 | sin nombre |
+| el hotel de El Cruce | un hotel (de El Cruce) | donde duerme Pedro del 7 al 9/6, con la mitad de las persianas bajas hasta julio | cap-16 | sin nombre |
+| el auto alquilado | el auto alquilado | el de Pedro en La Angostura (el suyo quedó en el galpón del ahumadero) | cap-16 | — |
+| los prismáticos (de Pedro) | «unos prismáticos chicos» | | cap-16 | — |
+| el tique | el tique (de la cena del domingo) | papel donde Pedro anota la lancha con la birome del hotel; texto: «Mar. 9. Lancha sin nombre, al 300 desde la playa, contra la ladera. Mucho cabo. Cae a pique. 2 buzos. 11.40» | cap-16 | «tique», no «ticket»; la nota, texto que se repite idéntico |
+| la playa de canto rodado (del martes) | una playa de canto rodado | la del Brazo desde donde Pedro ve la lancha; se baja por una senda de pescadores desde un ensanche, más cerca de la ruta que de la casa de Tomás | cap-16 | distinta de la de la galería y la de la senda del Parque |
+| la lancha sin nombre | «Lancha sin nombre»; una lancha de trabajo | la de los buzos, fondeada al pie de la ladera, sin nombre, bandera ni matrícula | cap-16 | la Custodia; ver «la lancha gris» (cap-30) |
+| el volcán | «el volcán» | la erupción del Puyehue-Cordón Caulle de 2011, en boca de Tomás | cap-16 | sin año ni nombre en página; la ceniza «como sal gruesa» |
 | la visera | la visera | la roca que tapa la boca de agua de la galería, en la ladera del Brazo; debajo, las piedras sueltas de la boca y el bote amarrado a una raíz | cap-21 | minúscula; «debajo de la visera» |
 | Correntoso | Correntoso | lugar de la costa (hipérbole de lanchero, a unos diez kilómetros: «El motor se oye hasta Correntoso.») | cap-21 | sin artículo; real (dossier) |
 | el colectivo de Chile | «el colectivo de Chile» | el internacional, en la narración de Tomás en cap-21 («el colectivo de Chile», «el de la tarde, el que iba para Chile») | cap-21 | variante admitida en la narración de cap-21 (N-3 de la foto de cap-21); en boca de Tomás, «el internacional» sigue siendo la canónica |

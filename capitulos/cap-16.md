@@ -18,11 +18,11 @@ El domingo, cargando nafta en El Cruce, había preguntado por el puesto de la es
 
 Pedro cortó y siguió con el teléfono en la mano, de pie contra el vidrio.
 
-El lunes a la mañana había dejado la ruta 231 en el auto alquilado y había entrado en la huella. El ripio estaba mojado y los coihues goteaban sobre el techo. En la segunda curva, entre unos ñires pelados, levantó el pie del acelerador. Pasó los caños del guardaganado, los sintió en el volante y frenó donde la huella se abría al pie de la loma, frente a la casa.
+El lunes a la mañana había dejado la ruta 231 en el auto alquilado y había entrado en la huella. Los coihues goteaban sobre el techo. En la segunda curva, entre unos ñires pelados, levantó el pie del acelerador. Pasó los caños del guardaganado, los sintió en el volante y frenó donde la huella se abría al pie de la loma, frente a la casa.
 
 Ahora, desde el escalón, Pedro se dio vuelta. El auto estaba donde él lo había dejado, con la trompa hacia la casa. La loma a la izquierda, el guardaganado a la espalda y, de frente, la ventana de la cocina, a la altura de los ojos de un hombre sentado al volante. Detrás de ese vidrio, una tarde de mayo de los noventa, había estado el viejo. Pedro lo había mirado por el parabrisas todo lo que duró el té, con el motor en marcha y el uniforme puesto. Cuando el viejo se asomó, Pedro le sostuvo la mirada.
 
-Olaciregui había bajado del auto con un paquete chico, envuelto en papel de confitería. «Esperame acá». Había golpeado una vez y había entrado por esta puerta, la misma. Salió con la luz baja y otro paquete, de papel de diario. Lo abrió en la ruta, de noche, con los faros sobre el lago.
+Olaciregui había bajado del auto con un paquete chico, envuelto en papel de confitería. «Esperame acá». Había golpeado una vez y había entrado por esta puerta, la misma.
 
 Podía volver a la ruta. Tenía para darle lo que su padre había guardado ochenta años en una lata, y eso lo había contado una sola vez, a Lucía, en la cocina de Melipal. Golpeó con la palma abierta.
 
@@ -42,7 +42,7 @@ Llovía fino. Del otro lado se oyó el pasador, y el viejo abrió lo justo para 
 
 —Zubiría. En el recibo firma A. Zubiría, capitán de corbeta.
 
-El viejo miró por encima del hombro de Pedro, hacia el auto y más allá, hasta donde la huella doblaba entre los ñires.
+El viejo miró por encima del hombro de Pedro, hacia la huella.
 
 —¿Vino solo?
 
@@ -58,7 +58,7 @@ El viejo tardó en seguir. Tenía la gata contra el pecho.
 
 * * *
 
-Tomás bajó la loza buena del aparador de a una pieza, con las dos manos. Eran tazas finas, con una guarda de espigas, y una tetera de la misma loza con la tapa atada al asa con un hilo. Pedro se ofreció a ayudar y Tomás le dio un repasador.
+Tomás bajó la loza buena del aparador de a una pieza, con las dos manos. La tetera tenía la tapa atada al asa con un hilo. Pedro se ofreció a ayudar y Tomás le dio un repasador.
 
 —Esto es para las visitas —dijo Pedro.
 
@@ -154,23 +154,19 @@ Tomás le devolvió el folio empujándolo con la punta de los dedos. La gata qui
 
 —¿Qué había adentro?
 
-—¿Y su padre sabía qué decía el cuaderno? Uno carga lo que le dan.
+—Uno carga lo que le dan.
 
 —¿Quién los mandó?
 
-—Los de la Marina. Uno de civil, que mandaba a los otros. Y venían dos alemanes. Uno viejo, flaco, que hablaba un castellano de diccionario. Y uno joven, que hablaba poco.
-
-—Es de noche —dijo Tomás—. La lancha va sin luces. Mi padre al timón y yo en la proa, y el lago todo negro, y el cajón atado con cabos por si se corría. —Se detuvo y corrigió—: Iba. La lancha iba sin luces.
+—Los de la Marina. Uno de civil, que mandaba a los otros. Y venían dos alemanes. Uno viejo, flaco, que hablaba un castellano de diccionario. Y uno joven, que hablaba poco. —Puso la taza en el plato—. Es de noche. La lancha va sin luces. Mi padre al timón y yo en la proa, y el lago todo negro, y el cajón atado con cabos por si se corría. —Se detuvo y corrigió—: Iba. La lancha iba sin luces.
 
 —¿Adónde lo llevaron?
 
 Tomás le sirvió a Pedro un chorrito en la taza llena, y el té se derramó en el plato.
 
-—A mí me dieron un farol —dijo Tomás—. El de civil me lo puso en la mano. Para que alumbrara.
+—A mí me dieron un farol —dijo Tomás—. El de civil me lo puso en la mano. Para que alumbrara. —Apoyó la mano abierta en el mantel—. A uno lo dejamos vivo.
 
-—A uno lo dejamos vivo.
-
-Lo dijo igual que lo del farol, con la mano sobre el mantel.
+Pedro secó el plato con el repasador.
 
 —El joven me dijo una cosa en alemán —dijo Tomás—. Yo no sé alemán. Pero se entendía. ¿El suyo qué vio?
 
@@ -184,17 +180,17 @@ Pedro pensó en la astilla, que a esa hora estaba en un bolsillo de Lucía, y en
 
 —Mi padre se ahogó en el 53. Un día de lago quieto. —Tomó un trago—. Este invierno va a ser de nieve, ¿cierto?, porque las bandurrias se fueron temprano.
 
-Iba a seguir y la frase quedó ahí. Tomás miraba por la ventana, hacia la ladera de enfrente, con la taza a medio camino de la boca. Tenía los ojos abiertos y no parpadeaba. Pedro se inclinó un poco.
+Iba a seguir y la frase quedó ahí. Tomás tenía la taza a medio camino de la boca y no la movía.
 
 —Señor Yáñez.
 
-El viejo no se dio vuelta. El té de la taza de Pedro dejó de humear.
+El viejo no contestó. El té de la taza de Pedro dejó de humear.
 
 Pedro había visto eso en Los Tilos, en su padre, en mitad de un parte de servicio que nadie le pedía, y lo había puesto en la cuenta de la edad.
 
 —Y las garzas también —dijo Tomás, y terminó de llevarse la taza a la boca.
 
-El té estaba frío. Tomás hizo una mueca y lo tomó igual.
+El té estaba frío. Tomás lo tomó igual.
 
 —¿Dónde está? —preguntó Pedro.
 
@@ -230,7 +226,7 @@ Pedro caminó hasta el auto con el cordón suelto, sintiendo el ripio por la sue
 
 * * *
 
-El martes volvió al Brazo por la ruta, con lluvia fina. En una curva sobre el agua el teléfono vibró en el asiento del acompañante: había agarrado una raya. Abajo, en la costa, no había señal. Pedro paró en la banquina y prendió las balizas. Pensó en llamar primero a Lucía. Llamó a Malena, que sabía buscar a un hombre en un archivo.
+El martes, con lluvia fina, paró en la banquina de una curva de la 231 sobre el Brazo. Ahí el teléfono agarraba una raya; abajo, en la costa, no había señal. Prendió las balizas. Pensó en llamar primero a Lucía. Llamó a Malena, que sabía buscar a un hombre en un archivo.
 
 —Hola, pa.
 
@@ -242,11 +238,7 @@ El martes volvió al Brazo por la ruta, con lluvia fina. En una curva sobre el a
 
 Del otro lado se oyó un teclado, y paró.
 
-—Te estoy grabando, eh —dijo Malena—. Yáñez con zeta. Dörr con diéresis, supongo. ¿Estás en La Angostura?
-
-—Apagalo.
-
-—No. ¿Estás en La Angostura?
+—Yáñez con zeta —dijo Malena—. Dörr con diéresis, supongo. ¿Estás en La Angostura?
 
 —Sí.
 
@@ -296,11 +288,9 @@ Cortó sin despedirse. Abrió la conversación con Lucía y escribió con el pul
 
 > Yo ya había estado en esa casa. En el 96 manejé el auto del que lo visita.
 
-Lo releyó y le sacó la coma que había puesto antes de «y está lúcido».
+Lo releyó y le sacó la coma que había puesto antes de «y está lúcido». La última línea la borró primero, entera.
 
-La última línea la borró primero, entera.
-
-Lo demás le costó más. Tenía la frase del viejo copiada letra por letra, y con esa frase la carta dejaba de ser de un loco. Si Lucía la leía, venía sola, como le pedían, a una casa donde a él lo conocían. Si a él lo habían seguido hasta la huella, la física sentada en esa cocina era un blanco, y el que la había mandado era él. Al viejo le había dicho que le avisaba. Le iba a avisar después, cuando supiera si alguien había venido detrás de él por la 231. Fue borrando de atrás para adelante hasta el nombre del viejo, y el nombre también.
+Lo demás le costó más. Tenía la frase del viejo copiada letra por letra. Ese teléfono lo podía estar leyendo cualquiera. Lo que el viejo le había contado, a Lucía se lo iba a decir en persona. Fue borrando de atrás para adelante hasta el nombre del viejo, que acababa de decir en voz alta por el mismo aparato, y el nombre también.
 
 Antes de escribir lo otro miró por el espejo. La ruta estaba vacía hasta la curva de atrás, negra de agua.
 
@@ -308,13 +298,11 @@ Antes de escribir lo otro miró por el espejo. La ruta estaba vacía hasta la cu
 
 > Después le cuento.
 
-Lo mandó. La raya aguantó lo justo y se fue.
-
-Dejó el auto en un ensanche, más cerca de la ruta que de la casa del viejo, y bajó por una senda de pescadores hasta una playa de canto rodado. Las piedras sonaban huecas bajo los zapatos. En la punta había un hombre con una caña, mirando su boya.
+Lo mandó. Dejó el auto en un ensanche, más cerca de la ruta que de la casa del viejo, y bajó por una senda de pescadores hasta una playa de canto rodado. En la punta había un hombre con una caña, mirando su boya.
 
 Enfrente, del otro lado del Brazo, al pie de la ladera, casi contra la piedra, había una lancha. Arriba, en la ruta, pasó un auto.
 
-Pedro sacó del bolsillo unos prismáticos chicos, de los que se compran en el puerto. Era una lancha de trabajo. Prefectura pintaba el nombre grande en el casco, y Parques también; esta no tenía nombre, ni bandera, ni matrícula.
+Pedro sacó del bolsillo unos prismáticos chicos. Era una lancha de trabajo. Prefectura pintaba el nombre grande en el casco, y Parques también; esta no tenía nombre, ni bandera, ni matrícula.
 
 Estaba fondeada a menos de un largo de la piedra. El cabo de la proa entraba al agua casi derecho, y en cubierta quedaba un rollo grande. Sobre un fondo que subiera hacia la costa, el cabo habría quedado tendido. Este bajaba a pique: el ancla estaba muy abajo, al pie mismo de la ladera.
 
