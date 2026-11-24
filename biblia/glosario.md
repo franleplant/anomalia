@@ -551,7 +551,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | *abwesend* | *abwesend*; «ausente» | lo que Dalldorf escribe de los que miraban el cajón; la traducción de la empresa puso «desmayo» | cap-26 | en cursiva; en castellano, «ausente» (no «desmayado») |
 | *mit weißem Faden* | *Mit weißem Faden*; «con hilo blanco» | el número cosido en el pecho de los hombres que vio el marinero R. | cap-26 | en cursiva |
 | a.d.F.e. | *a.d.F.e.*; *Auf der Flucht erschossen* | «muerta al intentar huir», agregado a mano en el renglón 17 del protocolo, junto a *9.2.45* | cap-26 | en cursiva, con puntos |
-| Kurrent | Kurrent | la letra alemana de Dalldorf (los números, en letra latina) | cap-26 | con mayúscula, en redonda |
+| Kurrent | Kurrent | la letra alemana de Dalldorf (los números, en letra latina); término de trabajo: ningún capítulo cerrado lo dice (salió de cap-26 en v16; cap-31 dice «la letra alemana de antes») | — | con mayúscula, en redonda, si vuelve a página |
 | fs. 6 | «fs. 6» | la foja de la declaración de julio de 1945 en H-41, escrita a lápiz en la esquina | cap-26 | — |
 | la constancia (de entrega, 1997) | la constancia (de entrega) | la de la carpeta de 1997: «Kreimer» a máquina sobre la raya, firma y «P. Freire, capitán de corbeta» | cap-26 | minúscula |
 | *huszonhat*, *dwadzieścia trzy*, *piętnaście* | en cursiva | edades en la lengua de cada nombre (26, en húngaro; 23 y 15, en polaco) | cap-37 | en cursiva, minúscula |

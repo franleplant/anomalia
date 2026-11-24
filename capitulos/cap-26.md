@@ -8,7 +8,7 @@ Fue derecho al estudio. La estufa estaba armada y fría, y al lado, en una silla
 
 Sobre el escritorio estaba H-41. La tapa de plomo estaba levantada contra la pared, con el trébol pintado a mano hacia el techo. El lacre de Zubiría tenía un corte limpio, de cuchillo, de un lado al otro. En abril la caja había salido del pabellón con el lacre entero y la firma de Kreimer en el formulario de custodia, y ella se había quedado con la copia rosa.
 
-Adentro había papeles. El de arriba era una hoja escrita a máquina, en castellano, amarilla en los dobleces, con un sello redondo que ya no se leía y «fs. 6» a lápiz en la esquina. Lucía buscó el teléfono para fotografiar el corte del lacre; lo había dejado apagado en la consola del auto. Levantó la hoja con dos dedos, por el borde.
+Adentro había papeles. El de arriba era una hoja escrita a máquina, en castellano, amarilla en los dobleces, con un sello redondo que ya no se leía y «fs. 6» a lápiz en la esquina. Lucía levantó la hoja con dos dedos, por el borde.
 
 > Preguntado si la unidad desembarcó carga antes de su arribo a este puerto, dijo que sí, que hubo carga desembarcada en la costa sur, de noche, y que un bote quedó en tierra. Preguntado qué carga, dijo que no sabe.
 
@@ -30,9 +30,9 @@ La puerta de calle se abrió con la llave. Kreimer apareció en la puerta del es
 
 —Querida —dijo.
 
-Dejó la bolsa sobre la mesa de al lado de la estufa. Él no comía facturas, y por la boca abierta se veían medialunas y una bola de fraile.
+Dejó la bolsa sobre la mesa de al lado de la estufa. Por la boca abierta se veían medialunas y una bola de fraile. Él no comía facturas.
 
-—Lo que está en el escritorio es de la Marina, que me lo dejó para tramitar porque en el Centro no había quién lo recibiera sin hacer preguntas que nadie iba a saber contestar, y lo de la carpeta son borradores míos de hace treinta años, que pensaba tirar esta tarde, porque a mi edad uno empieza a ordenar lo que deja.
+—Lo que está en el escritorio es de la Marina, que me lo dejó para tramitar. Lo de la carpeta son borradores míos de hace treinta años, que pensaba tirar esta tarde, porque a mi edad uno empieza a ordenar lo que deja.
 
 Lucía dejó los cuadernos sobre la pila. Sacó del bolsillo del pantalón el cronómetro de su padre, lo apoyó sobre el escritorio, entre los dos, al lado de la caja abierta, y apretó la corona. El segundero arrancó.
 
@@ -64,9 +64,11 @@ Kreimer se sacó los anteojos y los limpió con el borde del pulóver, una lente
 
 Lucía giró el cronómetro sobre el escritorio hasta dejarle la esfera de frente. Iba por los doce minutos.
 
+Kreimer miró la esfera.
+
 —Sí.
 
-Ella recogió el cronómetro y se lo guardó en el bolsillo, andando. Pasó a su lado. La llave de la cinta verde quedó puesta en la puerta de vidrio. Cargó todo en el asiento del acompañante del auto de Facundo y arrancó.
+Lucía recogió el cronómetro y se lo guardó en el bolsillo, andando. Pasó a su lado. La llave de la cinta verde quedó puesta en la puerta de vidrio. Cargó todo en el asiento del acompañante del auto de Facundo y arrancó.
 
 En la 40, con el lago a la derecha, paró el cronómetro.
 
@@ -88,7 +90,7 @@ Facundo había puesto pan en dos tablas. En el medio de la mesa larga, sobre un 
 
 —En alemán primero —le dijo—. Después en castellano. La palabra que no sepa, la deja en alemán.
 
-Dekker pasó un dedo enguantado a un centímetro del papel. —La misma mano, otra letra. Los números en letra latina, el resto en Kurrent. Arriba hay un nombre. Dalldorf. Ostrm., *Obersteuermann*. Es el navegante.
+Dekker se inclinó sobre la primera hoja. —La misma mano, otra letra. Arriba hay un nombre. Dalldorf. Ostrm., *Obersteuermann*. Es el navegante.
 
 Lucía lo escribió arriba de la planilla. Antes de la primera entrada, Dekker abrió el protocolo en una de las tiras, en una tabla a máquina.
 
@@ -140,7 +142,7 @@ Lucía apoyó la birome sobre la hora del marinero. —Yo lo medí, en la galer�
 
 Las dos entradas siguientes las leyeron sin que nadie dijera nada: el Doktor, el aparejo de torpedos. En la del Doktor, entre fechas de junio, había una fecha en números que no seguía el orden de las demás. Lucía la copió en la planilla como estaba, «9.2.45», y siguió.
 
-Después venía una entrada de horas sueltas. —*Adler, 30. Juni* —leyó Dekker—. Adler, el treinta de junio. Lo entregaron al mar. —Bajó el dedo—. Abajo. Al lado de cada nombre, lo que había perdido ese hombre en la noche del aparejo.
+Después venía una entrada de horas sueltas. —*Adler, 30. Juni* —leyó Dekker—. Adler, el treinta de junio. Lo entregaron al mar. Abajo. Al lado de cada nombre, lo que había perdido ese hombre en la noche del aparejo.
 
 Lucía sumó la columna. —Acá dice lo que perdió cada uno. Lo que me falta es cuánto anduvo el barco sin nadie que lo gobernara.
 
@@ -168,13 +170,13 @@ Llegaron a julio pasada la medianoche. En la entrada de la noche de la costa, De
 
 —*Wer einen Mann sucht, sucht keine Kiste*. —Levantó la vista—. Lo dice el pasajero. En la torre, mirando la costa.
 
-Pedro se levantó, fue hasta el medio de la mesa y le pidió a Dekker las carbónicas con la mano abierta. Las fue poniendo en fila sobre el hule, por fecha, de izquierda a derecha. Iban de agosto de 1945 a diciembre de 1952, casi una por mes. Agosto de 1945, noviembre de 1949 y noviembre de 1952 tenían varias, a veces dos del mismo día. La última de noviembre decía URGENTE arriba, a máquina. Lucía levantó una de 1949 y leyó en voz alta el renglón del medio:
+Pedro se levantó, fue hasta el medio de la mesa y le pidió a Dekker las carbónicas con la mano abierta. Las fue poniendo en fila sobre el hule, por fecha, de izquierda a derecha. Iban de agosto de 1945 a diciembre de 1952, casi una por mes. Agosto de 1945, noviembre de 1949 y noviembre de 1952 tenían varias, a veces dos del mismo día. La última de noviembre decía «URGENTE» arriba, a máquina. Lucía levantó una de 1949 y leyó en voz alta el renglón del medio:
 
 —«Un cajón del largo de un ataúd, o algo más, cruzó el lago de noche en lancha, sin luces, y seis hombres lo subieron a la casa de Inalco. Son los muebles del Führer».
 
-Gastón, que para todo lo del Führer tenía un chiste, se sirvió agua, se la tomó entera y señaló la fila con el vaso. —Pará. Que los avisos caigan cuando se mueve la caja puede querer decir que el que avisaba sabía cuándo se movía la caja, nada más, y eso no dice que el otro no viniera, porque en Bariloche te venden los folletos de Inalco en cada kiosco.
+Gastón, que para todo lo del *Führer* tenía un chiste, se sirvió agua, se la tomó entera y señaló la fila con el vaso. —Pará. Que los avisos caigan cuando se mueve la caja puede querer decir que el que avisaba sabía cuándo se movía la caja, nada más, y eso no dice que el otro no viniera, porque en Bariloche te venden los folletos de Inalco en cada kiosco.
 
-—Malena tiene once avisos de estos con el año tapado —dijo Pedro, a la mesa—. Estos tienen el año.
+—Malena tiene once avisos de estos con el año tapado —dijo Pedro—. Estos tienen el año.
 
 Volvió a su punta y escribió en otra servilleta, despacio, sin tachar. La trajo al medio y la puso a la cabeza de la fila, a la izquierda de la carbónica de agosto.
 
@@ -184,13 +186,13 @@ Volvió a su punta y escribió en otra servilleta, despacio, sin tachar. La traj
 
 > Vigía: Marinero Javier Freire
 
-Lucía copió la servilleta en la planilla, arriba de todo, antes que la primera fecha de MARINO, y al margen puso «J. F.». Gastón dejó el vaso.
+Lucía copió la servilleta en la planilla, arriba de todo, antes de la primera fecha de MARINO, y al margen puso «J. F.». Gastón dejó el vaso.
 
 —En junio salteé una porque no entendía una palabra —dijo Dekker—. Ahora la entiendo. Es un nombre.
 
 > 25 de junio. 03.10. 22°30′S, 41°10′O. Viento E, fuerza 3. Marinero T., de la guardia de popa, ausente desde las 01.40. Al volver habla de una bahía con dunas altas que se mueven, mucha niebla, una isla de piedra adentro y gente con cadenas que carga. El pasajero lo oye desde su litera. Dice: Lüderitzbucht. Ahí nací. En toda la guardia no vuelve a hablar.
 
-—*Lüderitzbucht* —repitió Dekker, con el dedo sobre la palabra—. Es en Namibia. Entonces era África del Sudoeste alemana.
+—Lüderitzbucht —repitió Dekker, con el dedo sobre la palabra—. Es en Namibia. Entonces era África del Sudoeste alemana.
 
 Lucía buscó en la planilla de mayo la hoja del domingo 17, la de Los Tilos. Al lado del renglón de la isla estaban su «dunas y niebla: no cuadra» y el «¿Huemul?» de junio. Tachó el «¿Huemul?» con una raya.
 
@@ -236,7 +238,7 @@ Dekker abrió el protocolo en la tira de papel que tenía puesta desde el doming
 
 —*Nr. 17, Lewin, H., Breslau*. —Pasó el dedo a la columna siguiente, donde alguien había agregado algo a mano—. Una fecha. *9.2.45*. Y unas letras. *a.d.F.e.* *Auf der Flucht erschossen*. —Tardó en encontrar el castellano—. Muerta al intentar huir. Así lo anotaban.
 
-Facundo apagó la plancha. Dekker bajó el dedo por la página.
+Facundo apagó la plancha.
 
 —Abajo hay una lista. Es del día que Pfister le prohibió recitar. Anotó lo que ella decía. Apellido primero, como lo decía ella. Edad y pueblo.
 
