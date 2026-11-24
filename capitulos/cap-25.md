@@ -1,48 +1,24 @@
 # La cámara de frío
 
-El auto alquilado estaba en el patio de ripio con el motor apagado y el parabrisas blanco de escarcha. Lucía lo vio desde la ventana de la cocina a las ocho, todavía de noche, con la luz de la mesada, la única que llegaba al patio. Adentro, un hombre tenía sobre las rodillas una carpeta gruesa y, encima, un cuaderno de tapa dura abierto, con la lapicera parada sobre la hoja.
+—Perdón —dijo—. Es muy temprano.
 
-La ventanilla del conductor estaba empañada por dentro hasta la mitad, a la altura de una boca.
+Había bajado del auto alquilado, que tenía el parabrisas blanco de escarcha, y se apoyaba en el techo para enderezarse, entumecido, con una carpeta gruesa contra el pecho. Lucía lo había visto desde la ventana de la cocina a las ocho, todavía de noche: un hombre quieto en el patio de ripio, con el motor apagado y un cuaderno de tapa dura abierto sobre la carpeta.
 
 Era Owen Dekker, el físico de la empresa de Caroline Pfister, el flaco del cuaderno que en Capilla había dejado de escribir cuando ella dijo péndulo. El domingo a la noche, desde el teléfono de Gastón, Lucía le había mandado la dirección del ahumadero con una sola condición: los dos teléfonos apagados desde que tocara Bariloche.
-
-Salió. El ripio estaba duro y crujía bajo las botas. Dekker abrió la puerta antes de que ella llegara y bajó con la carpeta contra el pecho, entumecido, apoyándose en el techo del auto para enderezarse.
-
-—Perdón —dijo—. Es muy temprano. Perdón. Buenos días.
 
 —¿Desde cuándo está acá?
 
 —Desde la noche. No quise golpear con la casa dormida.
 
-Hablaba un castellano cuidado, y antes de cada frase se le veía buscar la palabra. Tenía la nariz roja y los labios partidos.
+Tenía la nariz roja y los labios partidos, y antes de cada frase se le veía buscar la palabra.
 
-—Lo traje entero —dijo él, y le mostró el lomo de la carpeta—. El protocolo. En alemán, como está. El domingo no fui a la oficina. Salí con esto y no avisé a nadie.
-
-—¿Lo sabe alguien?
-
-—Ahora sí, seguro. En mi país esto tiene nombre. Dos nombres. Uno es para un juez civil y el otro no. Había una manera de hacerlo bien, con un abogado, con un funcionario. Usted no es un funcionario.
-
-—No.
-
-—Por eso tengo miedo. Perdón. No es su problema.
+—Lo traje entero —dijo él, y le mostró el lomo de la carpeta—. El protocolo, en alemán, como está. El domingo no fui a la oficina. Salí con esto y no avisé a nadie. En mi país esto tiene dos nombres. Uno es para un juez civil y el otro no.
 
 —¿Quién le pagó el pasaje?
 
-—Yo. Con mi tarjeta.
-
-—¿Y el auto?
-
-—También. —Bajó la vista a la carpeta—. Era la única que tenía.
+—Yo. Con mi tarjeta. El auto también.
 
 Lucía sumó: una tarjeta a su nombre en dos mostradores, una lista de pasajeros, un contrato de alquiler con la patente. Eso se encontraba en un día, sin orden de nadie. Por la cara, Dekker acababa de hacer la misma suma.
-
-—¿Quién más leyó eso entero? —dijo Lucía, por la carpeta.
-
-—Entero, yo. Ella leyó lo que yo le traduje —se corrigió—: lo que elegí traducirle.
-
-—¿Y ella sabe que usted está acá?
-
-—Sabe que no estoy allá —dijo, y se tocó el bolsillo derecho.
 
 —Le escribí por la diecisiete.
 
@@ -52,69 +28,45 @@ Lucía sumó: una tarjeta a su nombre en dos mostradores, una lista de pasajeros
 
 Dekker abrió el cuaderno sobre la carpeta, escribió una línea corta con la lapicera y lo cerró.
 
-—Yo había leído el protocolo muchas veces. El número, muchas veces. Nunca la había visto a ella. Cuando leí su correo, la vi. Sé quién es.
+—Cuando leí su correo, la vi. Sé quién es.
 
 —¿Cómo se llama?
 
-—Está acá. —Puso la mano plana sobre la tapa—. No se lo voy a leer en un estacionamiento. ¿Usted lee alemán?
-
-—De manual.
-
-—Esto no es de manual —lo dijo bajo, con cara de pedir perdón otra vez—. Me va a necesitar.
+—Está acá. —Puso la mano plana sobre la tapa—. No se lo voy a leer en un estacionamiento. Usted me va a necesitar.
 
 —Voy a necesitar el protocolo. —Lucía extendió la mano—. Deme los teléfonos.
 
-Sacó uno de cada bolsillo. El de la izquierda estaba apagado. El de la derecha tenía la pantalla encendida, con una notificación en inglés arriba de la hora: una llamada perdida, de un número sin nombre.
+Sacó uno de cada bolsillo. El de la izquierda estaba apagado. El de la derecha tenía la pantalla encendida, con una llamada perdida de un número sin nombre.
 
-—Es el de la empresa —lo dijo mirando el teléfono—. Si me llaman y no contesto, ellos sospechan. Lo dejé prendido para que no sospechen.
+—Es el de la empresa. Si me llaman y no contesto, ellos sospechan. Lo dejé prendido para que no sospechen.
 
 —Se fue el domingo con el protocolo de la familia. Ya sospechan.
 
-—Sí. Hoy me escribe un abogado. Alguien de seguridad pide dónde está el teléfono de la empresa. Así se hace allá, el primer día.
+Lucía lo apagó. Con la punta de un clip de la carpeta abrió la bandeja del personal y le puso la tarjeta a Dekker en la palma. El de la empresa tenía el costado liso.
 
-—¿Y dónde está?
+—*Embedded* —dijo Dekker—. Ese no tiene para sacar.
 
-—Perdón —dijo.
+Le devolvió el suyo y se guardó el otro en el bolsillo.
 
-Lucía apagó el de la empresa. Le sacó un clip a la carpeta y con la punta abrió la bandeja del otro, el personal. Le puso la tarjeta a Dekker en la palma. El de la empresa tenía el costado liso.
+—Espere en el auto.
 
-—*Embedded* —dijo Dekker—. Adentro. Ese no tiene para sacar.
+Desde la ventana de la cocina lo vio subir y cerrar la puerta despacio. Si era un anzuelo, el teléfono prendido era lo de menos: a un anzuelo lo mandaban para que ella lo hiciera pasar, y eso ya se lo había negado.
 
-Le devolvió el suyo, sin la tarjeta, y se guardó el de la empresa en el bolsillo.
+Facundo le sacaba las espinas a una trucha con una pinza, y Gastón cebaba el primer mate. Lucía abrió el horno apagado, metió el teléfono en la bandeja del medio y cerró.
 
-—Espere acá.
-
-—¿En el auto?
-
-—En el auto. Si prende el motor, deje la ventanilla abierta un dedo.
-
-—Gracias —dijo él.
-
-Volvió adentro. Desde la ventana lo vio subir al auto y cerrar la puerta despacio. Si era un anzuelo, el teléfono prendido era lo de menos: a un anzuelo lo mandaban para que ella lo hiciera pasar, y eso ya se lo había negado.
-
-Facundo estaba en la mesada sacándole las espinas a una trucha con una pinza, y Gastón, al lado de la cocina, cebaba el primer mate. Lucía abrió el horno, que estaba apagado, metió el teléfono en la bandeja del medio y cerró.
-
-—Si es de los nuevos, el horno no te garantiza nada —dijo Gastón—, no es hermético, en Hermanus tuvimos uno que mandaba la posición desde adentro de una caja de herramientas, una de chapa, y el que lo había metido ahí estaba seguro de que…
+—Si es de los nuevos, el horno no te garantiza nada —dijo Gastón—, en Hermanus tuvimos uno que mandaba la posición desde adentro de una caja de herramientas, y el que lo había metido ahí estaba seguro de que…
 
 Gastón se cortó solo. Lucía lo estaba mirando.
-
-—Por las dudas —dijo ella.
 
 —¿Y este? —dijo Facundo, y señaló la ventana con la pinza.
 
 —Que espere.
 
-Facundo volvió a la trucha. A las nueve y pico, con el gris apenas levantado sobre el cerro, llenó un termo de café.
+A las nueve y pico Facundo llenó un termo de café y se puso la campera encima del delantal.
 
-—¿Adónde vas? —dijo Lucía.
+—En mi patio no se congela nadie —dijo—, y menos uno que no conozco.
 
-—Al patio.
-
-—Le dije que espere.
-
-—Que espere con algo caliente. —Se puso la campera encima del delantal—. En mi patio no se congela nadie, y menos uno que no conozco.
-
-Lucía lo vio cruzar el ripio, golpear el vidrio con los nudillos y pasarle el termo por la ventanilla a medio bajar. Dekker lo agarró con las dos manos.
+Lucía lo vio pasarle el termo por la ventanilla a medio bajar.
 
 A Pedro lo habían esperado el domingo hasta la madrugada, con la ruta helada y sin un aviso de ningún teléfono; Facundo había dejado una cama hecha en el galpón y a la mañana la encontró igual.
 
@@ -139,8 +91,6 @@ Cortó. Lucía le devolvió el teléfono a Gastón.
 —Al mediodía. Quiere hablar a solas —dijo Lucía.
 
 —Lugar a solas en esta casa hay uno solo, y es una heladera —dijo Gastón, y le pasó el mate. Lucía lo tomó.
-
-Afuera, Dekker había apoyado el protocolo contra el volante y escribía en el cuaderno con la lapicera, el termo entre las piernas.
 
 * * *
 
@@ -186,41 +136,23 @@ Lucía miró el repasador. Por un doblez asomaba el borde de un papel cuadricula
 
 —¿Es lo de su padre?
 
-—Lo guardó mi padre. Es de otro. Está en alemán.
-
-—Afuera tengo uno que lee alemán.
-
-—Ya sé. Lo vi. —Pedro dejó las dos manos a los costados, lejos del repasador—. Antes, esto.
-
-—Si es por anoche, ya entendí que no podía avisar.
-
-—Es de antes que anoche.
+—Lo guardó mi padre. Es de otro. Está en alemán. —Pedro dejó las dos manos a los costados, lejos del repasador—. Antes, esto.
 
 —Entonces dígalo afuera. —Lucía puso la mano en la palanca de la puerta—. Acá no se puede estar.
 
 —Afuera está Gastón.
 
-Lucía dejó la mano en la palanca. Del otro lado de la chapa se oía la radio de la cocina y, más bajo, la voz de Gastón contándole algo a Facundo. Soltó la palanca.
+Del otro lado de la chapa se oía la radio de la cocina y, más bajo, la voz de Gastón contándole algo a Facundo. Lucía soltó la palanca.
 
-Quería las hojas sobre el acero, con una lupa.
-
-—Dígalo, entonces —dijo Lucía.
-
-—En el noventa y siete, a principios de diciembre, mi jefe de entonces me dio una orden verbal —dijo Pedro—. Llevar un sobre cerrado de Mar del Plata al Centro Atómico, en mano. Lo llevé. Me recibió un doctor en su despacho, del otro lado del escritorio. Me ofreció café. No lo tomé, porque quería hacer la ruta con luz. Firmé una constancia de entrega donde me indicaron. No pregunté qué había adentro.
+—En el noventa y siete, a principios de diciembre, mi jefe de entonces me dio una orden verbal —dijo Pedro—. Llevar un sobre cerrado de Mar del Plata al Centro Atómico, en mano. Me recibió un doctor en su despacho. Me ofreció café y no lo tomé, porque quería hacer la ruta con luz. Firmé una constancia de entrega. No pregunté qué había adentro.
 
 Lucía conocía ese despacho: la ventana al lago y la silla de las visitas más baja que la de él. Ahí le había corregido la tesis en birome roja, hoja por hoja. En un bolsillo, contra los nudillos, tenía el llavero.
 
-—Diciembre —dijo Lucía—. Mi papá midió la piedra en noviembre. Está anotado en el sobre de la muestra, con su letra.
-
-—Qué había adentro del mío no lo sé —siguió él—. Sé lo que usted me contó en La Angostura: que su padre estaba en el laboratorio esa noche, solo, y contento.
+—Qué había en el sobre no lo sé —siguió él—. Sé lo que usted me contó en La Angostura: que su padre estaba en el laboratorio esa noche, solo, y contento.
 
 —Y después todo el mundo dijo que era el borracho del noventa y siete —dijo Lucía.
 
-—Las fechas coinciden.
-
-—Ya sé que coinciden.
-
-—El nombre del que recibía iba a máquina, arriba de la raya donde firmé. Kreimer.
+—Las fechas coinciden. El nombre del que recibía iba a máquina, arriba de la raya donde firmé. Kreimer.
 
 —Ya sé —dijo Lucía.
 
@@ -232,9 +164,15 @@ Lucía conocía ese despacho: la ventana al lago y la silla de las visitas más 
 
 Le contestó como dictaba los valores en la sala cuando había otro anotando: el dato, una pausa para que el otro lo escribiera, el dato siguiente.
 
-—H-41. Se fue sin abrir, con la firma de la gerencia ya puesta y la de él en el renglón de custodia. Protestó delante del técnico, firmó él y me pidió que firmara yo. «Firmé para que no la firme otro», me dijo. —Una de las truchas de la hilera de adelante giró en su gancho hasta mostrar el lomo, y volvió—. Una sesión a las tres y doce de la mañana, en el espectrómetro, con mi usuario. Con mi contraseña: la que él me gestionó cuando me dieron la sala, y que yo nunca cambié. Y el pozo en la inclusión: quería verla por dentro, él. Y la bomba a mantenimiento esa misma mañana, por un ruido que yo no oí. Pedro seguía quieto del otro lado del acero. El aliento de los dos subía blanco hacia la lámpara. —Y me dijo que la midiera en otro laboratorio. No podía decirme otra cosa: lo que no se mide dos veces no existe. Me la enseñó él. La nota de *La Sonda* —Pedro bajó un segundo la vista al repasador—, con el sello de Zubiría. Ese sello lo habíamos leído los que estábamos en el pabellón. Y la figura. La que salió en los portales tenía en el pie la caja que yo agregué a mano. El archivo de la sala tenía el pie viejo. El pie lo corregí en el PDF que le mandé a él. Solo a él. Lo sabía en mayo. Me lo dijo él en su cocina: «Lo hice para protegerte». Le creí la mitad que me convenía. No le pregunté de quién. Ni si a mi papá también. Le eché la culpa a Gastón. —Del otro lado de la chapa, Gastón cebaba—. Gastón me dijo que leyera la otra columna. No la leí. Lo acusé por un usuario en un registro. Con el mío usado por otro a las tres y doce. Había alguien atrás de él. Alguien que sabe hacer que una cosa salga en veinte lugares a la vez. Acepté no saber el nombre.
+—En abril alguien entró de noche al espectrómetro con mi usuario. La contraseña me la gestionó él cuando me dieron la sala. Nunca la cambié.
 
-Las truchas pararon, todas a la vez, colgadas, mirando la pared.
+Una de las truchas de la hilera de adelante giró en su gancho hasta mostrar el lomo, y volvió. El aliento de los dos subía blanco hacia la lámpara.
+
+—Lo de los portales también. «Lo hice para protegerte», me dijo en su cocina, en Dina Huapi. No le pregunté de quién. Ni si a mi papá también.
+
+—¿Y le creyó?
+
+—Lo sabía en mayo.
 
 —Yo tampoco pregunté —dijo Pedro.
 
