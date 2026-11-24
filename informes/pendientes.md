@@ -94,3 +94,4 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-30: CORREGIR sin resolver (5, ver borradores/parte-4/cap-30-v14-mecanico.md) · cerrado-con-pendientes
 - cap-30: siembra perdida: P-049 · cerrado-con-pendientes
 - cap-33: CORREGIR sin resolver (10, ver borradores/parte-5/cap-33-v18-mecanico.md) · cerrado-con-pendientes
+- cap-34: CORREGIR sin resolver (2, ver borradores/parte-5/cap-34-v16-mecanico.md) · cerrado-con-pendientes

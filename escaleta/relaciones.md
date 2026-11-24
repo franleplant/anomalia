@@ -81,8 +81,8 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 31 | Ella le explica el plan de la rampa con el croquis; él termina lo de la cámara de frío: «El sobre me lo dio Olaciregui.»; ella: «¿Se llama Ernesto?» «Sí.» (respuesta a `informes/estructura-parte-4.md`, BAJA-4; P-517). Después, él: "Alguien tiene que quedarse de guardia." Ella no contesta. | aliados con plan, sin el secreto del sobre |
 | 32 | En la orilla, frente a Olaciregui, él sostiene la línea del plan de ella; después se mete en el agua. | — |
 | 33 | Ella lo releva primera; él queda ausente dos horas veinte y ella anota su tiempo. | relevo |
-| 34 | Ella coordina el rescate con el cronómetro y le dice "Todavía no."; él la ve decidir; cae en la nieve; está despierto cuando ella vuelve y le da la hora. | los dos de guardia |
-| 35 | Hospital: él le corrige a la enfermera el rumbo de la ventana, ella a él los miligramos; "Andá a declarar lo que vimos." y ella obedece por primera vez. | amigos |
+| 34 | Ella coordina el rescate con el cronómetro y le dice "Todavía no."; él la ve decidir; cae en la nieve; no sabe qué pidió ella en el relevo; está despierto cuando ella vuelve y le da la hora; ella lo tutea por primera vez («¿Estabas con él? ¿A qué hora?»; deriva de cap-34 v11, A-1). | los dos de guardia |
+| 35 | Hospital: él le corrige a la enfermera el rumbo de la ventana, ella a él los miligramos; "Andá a declarar lo que vimos." (él la tutea por primera vez) y ella obedece por primera vez. | amigos |
 | 36 | (A distancia.) Por teléfono: "Te van a decir que no." "Ya sé." Ninguno pregunta qué va a hacer el otro. | — |
 | 37 | Él, de guardia en la puerta del depósito, mirando hacia adentro, mientras ella entra en once días. | la guardia es por ella |
 | 38 | Once días de guardia; el parte al despertar ("Diez días y once horas"); la ruta; en San Antonio Oeste la oye dictar el registro de Tomás y no le dice que la oyó; en la caleta le da la astilla de su padre: "Es tuya." | la herencia |
@@ -290,7 +290,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | 22 | Él entra dos veces sin mirar el casco, la segunda le separa la mano y la abriga; espera en el bote; ella: "Lo vi. Usted tenía dieciséis." Él no contesta; rema. Ven arder su casa. | ella le rompió el silencio |
 | 27 | En el hospital, ella contesta con la planilla la pregunta de Pedro; él la oye y no pregunta nada. | — |
 | 31 | Él decide llevarlos en el bote; ella intenta disuadirlo; "¿Y quién le va a decir dónde cae a pique la costa, usted?"; ella cede. | confianza |
-| 34 | (POV Pedro.) "Todavía no.": ella lo deja sostener hasta que sale el último; a las 02:55 pide el casco antes de que él suelte; él saca la mano. | el relevo |
+| 34 | (POV Pedro; el relevo, POV Lucía.) "Todavía no.": ella lo deja sostener hasta que sale el último; a las 02:55, parada donde no tiene nada encima, pide el casco y las piedras que ve antes de que él suelte; él saca la mano. Pedro no sabe qué pidió (deriva de cap-34 v11, A-2). | el relevo |
 | 35 | El entierro; la ceremonia frente a la ceniza; no dice nada; la Chola se le sube a la falda: "A usted la eligió." | cerrada sin despedida |
 
 **Silencios declarados:** cap-07 a cap-13 (todavía no se conocen; Tomás vuelve en cap-14).

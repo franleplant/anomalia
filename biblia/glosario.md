@@ -51,7 +51,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | entibado | entibado |  | cap-00 |  |
 | querosén | querosén |  | cap-00 | forma única del libro; nunca «kerosén» ni «kerosene» |
 | coihue | coihue, coihues | árbol | cap-00 | sin tilde, con h |
-| Lucía Etchart | Lucía (Etchart) | física del Centro Atómico Bariloche; protagonista de 2026 | cap-01 | |
+| Lucía Etchart | Lucía (Etchart) | física del Centro Atómico Bariloche; protagonista de 2026 | cap-01 || trato con Pedro: de usted hasta cap-33; desde cap-34 lo tutea («—¿Estabas con él? —le preguntó a Pedro—. ¿A qué hora?»; A-1 de `cap-34-v11-continuidad.md`); cómo le habla Pedro a ella desde ahí lo fija cap-35 |
 | Kreimer | Kreimer (Osvaldo) | maestro de Lucía; asesor del directorio para el lote Huemul | cap-01 | en documentos «O. Kreimer»; rasgo: firma con birome roja («con la birome roja entre los dedos», cap-22; la sostiene cap-05; la lapicera de cap-01 es para un formulario; `decisiones.md`, deriva de cap-22, A-5) |
 | el técnico | el técnico (de Protección Radiológica) | | cap-01 | sin nombre |
 | el estudiante del Balseiro | el estudiante (del Balseiro) | hace horas en la sala del TOF-SIMS; trabaja con silicio | cap-01 | sin nombre en página; si se lo nombra, es N. Larrea, usuario «nlarrea» (`decisiones.md`, A-5 de cap-03); veintitrés años (cap-03, en boca de Gastón: «Tiene veintitrés años y ya escribe como un expediente.») |
@@ -201,6 +201,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la nieta de Pfister; la lancha de Wade Meridian | «la nieta de Pfister»; «La segunda lancha, la de Wade Meridian» | Caroline, nombrada por su abuelo en la narración de Lucía cuando aparece en la proa; la lancha en que llega y se va | cap-33 | la única vez en la Parte Cinco que la narración la presenta por el abuelo; Lucía lo sabe por la foto de cap-13 y por Dekker (cap-31); «Wade Meridian», sin *Systems* |
 | Male | «Male» | Malena, en boca de Pedro | cap-34 | primera vez en el libro: «—Ya salimos, Male —le dijo.»; sin tilde |
 | la tierra caída; la loma | la tierra caída; «una loma de tierra con raíces para arriba» | la masa de la ladera caída sobre la franja, entre el radio y la playa del costado; al pie, una franja de agua por la cintura que se vadea | cap-34 | «Por la franja ya no se pasaba» |
+| la franja de agua | «la franja de agua entre él y la lancha» | la del radio, entre Tomás y la lancha, por donde lo sacan; la que Lucía pide sostener | cap-34 | no confundir con «la franja» de tierra bajo la ladera, ya tapada; en la sección de Lucía, «entraron por la franja» es la de agua |
 | el oficial (de Prefectura) | el oficial; «uno joven, de anteojos, con una libreta de tapa dura y un lápiz» | el que escribe el parte de Pedro en la playa (P-501) | cap-34 | sin nombre; «el oficial» en la narración; trata a Pedro de «señor» |
 | el de más grado | el de más grado | el prefecto que quiere llevarse a Pedro en la primera lancha y llama al oficial | cap-34 | sin nombre ni grado en página |
 | la grúa (del pontón) | el pontón con la grúa | la que saca el casco del agua con dos eslingas, a la mañana | cap-34 | ver «el pontón» (cap-28) |
