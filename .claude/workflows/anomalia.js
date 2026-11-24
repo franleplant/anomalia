@@ -1467,6 +1467,8 @@ async function faseBeta() {
   const { ids, info } = await parte(p)
   await anunciar(ids.filter(i => !hecho(`beta-${i}`)).length * COSTO.betaCompleto + 25)
   await notasDeFran(ini.notas_fran)
+  // La Parte Uno resuelve primero los pendientes abiertos (los ALTA de la verificación de la alfa entran por ahí).
+  if (p === 'parte-1') { await resolverPendientes('beta'); if (parcial) return corridaParcial() }
   // Clave: prólogo, capítulo 1, revelación de mitad, vuelco de la Parte Cuatro, clímax y epílogo.
   const claves = new Set(ids.filter(i => info[i].carpeta === 'prologo' || info[i].carpeta === 'epilogo'))
   if (p === 'parte-1') { const c1 = ids.find(i => info[i].carpeta === 'parte-1'); if (c1) claves.add(c1) }
