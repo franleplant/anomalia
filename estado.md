@@ -1,6 +1,6 @@
 # Estado
 
-Generado por `herramientas/libro.py estado` el 2026-11-24 11:32. No se edita a mano: sale de los archivos.
+Generado por `herramientas/libro.py estado` el 2026-11-24 11:38. No se edita a mano: sale de los archivos.
 
 - **Última fase terminada:** borrador-parte-5
 - **Fases terminadas:** investigacion, diseno, piloto, borrador-parte-1, borrador-parte-2, borrador-parte-3, borrador-parte-4, borrador-parte-5
@@ -12,7 +12,6 @@ Generado por `herramientas/libro.py estado` el 2026-11-24 11:32. No se edita a m
 
 ## Últimas líneas de la bitácora
 
-- 2026-11-24 09:23 · cap-27: cerrado con v24 (3290 palabras)
 - 2026-11-24 09:41 · cap-28: cerrado con v16 (3157 palabras)
 - 2026-11-24 10:10 · cap-29: cerrado con v18 (3300 palabras)
 - 2026-11-24 10:40 · FALLA cierre cap-29: falló dos veces
@@ -20,5 +19,6 @@ Generado por `herramientas/libro.py estado` el 2026-11-24 11:32. No se edita a m
 - 2026-11-24 11:00 · cap-25: cerrado con v18 (1921 palabras)
 - 2026-11-24 11:16 · cap-26: cerrado con v19 (3636 palabras)
 - 2026-11-24 11:26 · cap-26: cerrado con v23 (3628 palabras)
+- 2026-11-24 11:35 · cap-27: cerrado con v26 (3290 palabras)
 
 Cómo lanzar y reanudar una fase: ver `CLAUDE.md`. El detalle de cada paso: `workflow.md`.
