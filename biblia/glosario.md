@@ -73,12 +73,12 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la carpeta de sobres | la carpeta (de los sobres) | carpeta de sobres de identificación de la caja 1997-3, un sobre por posición de bandeja | cap-01 | |
 | la nota de Raúl en el sobre | «11/97. Ir: 0,62? no cierra. R. E.» | | cap-01 | texto que se repite idéntico; a lápiz |
 | tres corridas | «tres corridas; 15/4, 22.41» | lo que Lucía escribe en el margen del cuaderno | cap-01 | texto que se repite idéntico; la hora con punto |
-| turbomoleculares | las turbomoleculares | bombas del TOF-SIMS | cap-01 | |
+| turbomoleculares | las turbomoleculares | bombas del TOF-SIMS | cap-03 | cap-01 no las nombra (solo «las bombas de apoyo»; recierre de cap-01, beta, 2026-11-24) |
 | bombas de apoyo | las bombas de apoyo | | cap-01 | |
 | precámara | precámara | | cap-01 | sin guion (`lugares.md`) |
 | perfil en profundidad | el perfil (en profundidad) | | cap-01 | |
 | haz de galio | el haz de galio | | — | |
-| portamuestras | portamuestras | | cap-01 | invariable |
+| portamuestras | portamuestras | | — | invariable; ningún capítulo cerrado lo usa (venía del texto archivado de cap-01; recierre de cap-01, beta, 2026-11-24) |
 | microsievert | microsievert por hora | | cap-01 | en letras en la narración (`hoja-de-estilo.md`) |
 | el contador | el contador (de Protección Radiológica) | | cap-01 | con la etiqueta de calibración al día; la página no dice «Geiger» |
 | lote Huemul | lote Huemul | las cajas llegadas del depósito de Buenos Aires | cap-01 | «lote» en minúscula |

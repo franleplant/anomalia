@@ -39,7 +39,7 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-07: CORREGIR sin resolver (8, ver borradores/parte-1/cap-07-v12-mecanico.md) · cerrado-con-pendientes · RESUELTO (capítulo archivado en .thrash/parte-uno-v3 para la tercera reescritura)
 - notas de Fran (Pedro sano, 2026-11-05), para el arquitecto: la ficha de cap-18 conserva un síntoma cardíaco («el dolor que le baja por el brazo» en la pérdida de control; «la celda y el dolor en el pecho» en PF-11). Pasarlo al frío de la celda, según `decisiones.md` 2026-11-05 «Pedro sano». · RESUELTO
 - notas de Fran (prosa que fluye, 2026-11-05), para el arquitecto: las fichas de cap-10, cap-13, cap-14, cap-18, cap-21, cap-22, cap-25, cap-27 y cap-28 dicen «la oración-torrente es una sola en el libro, la de cap-02»; ya no hay ninguna (ficha de cap-02 y `biblia/estilo.md` §4.2). Ajustar la coletilla. · RESUELTO
-- cap-01: CORREGIR sin resolver (1, ver borradores/parte-1/cap-01-v6-mecanico.md) · cerrado-con-pendientes
+- cap-01: CORREGIR sin resolver (1, ver borradores/parte-1/cap-01-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-03: CORREGIR sin resolver (1, ver borradores/parte-1/cap-03-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-05: CORREGIR sin resolver (1, ver borradores/parte-1/cap-05-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-06: CORREGIR sin resolver (3, ver borradores/parte-1/cap-06-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO
@@ -83,7 +83,7 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-38: CORREGIR sin resolver (4, ver borradores/parte-5/cap-38-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-00: CORREGIR sin resolver (9, ver borradores/prologo/cap-00-v12-mecanico.md) · cerrado-con-pendientes
 - cap-00: siembra perdida: P-003 · cerrado-con-pendientes
-- cap-01: CORREGIR sin resolver (2, ver borradores/parte-1/cap-01-v16-mecanico.md) · cerrado-con-pendientes
+- cap-01: CORREGIR sin resolver (2, ver borradores/parte-1/cap-01-v16-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-08: CORREGIR sin resolver (2, ver borradores/parte-2/cap-08-v12-mecanico.md) · cerrado-con-pendientes
 - cap-17: CORREGIR sin resolver (4, ver borradores/parte-3/cap-17-v16-mecanico.md) · cerrado-con-pendientes
 - cap-22: CORREGIR sin resolver (1, ver borradores/parte-3/cap-22-v18-mecanico.md) · cerrado-con-pendientes

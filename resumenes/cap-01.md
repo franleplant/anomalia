@@ -2,9 +2,9 @@
 
 **Qué pasa.** Lunes 13/4/2026, pabellón viejo del Centro. Lucía fotografía el lacre de H-41, caja de plomo: «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO». Contó trescientas cuatro cajas. Kreimer trae bolas de fraile, el plazo (antes del 29 de mayo), el concurso y la frase de ella, «Lo que no se mide dos veces no existe». Protección Radiológica mide fondo y frotis limpio y se la lleva sin abrir, por orden de la gerencia («material de la Armada»). Kreimer firma la custodia («Así por lo menos sabemos dónde está.») y dice «Yo tampoco sabía.». Lucía pregunta dos veces dónde pone lo medido; nadie contesta; firma. Desde la puerta, Kreimer le suma las tres cajas de 1997. A la tarde, el asiento 88 de 1953 (H-9, «tibia al tacto») y once hojas en alemán sin traducir.
 
-Martes de noche, TOF-SIMS, S-114: litio de reactivo; debajo, iridio en capas que se turnan: 0,731 contra 0,593. La lapicera tiembla por la bomba, no por su mano. El miércoles, un patrón da 0,592; con otro cañón y otro cráter, 0,729; la tercera corrida, a las 22.41 del cronómetro de su padre, 0,731. El gendarme la anota. En el pabellón, el sobre de S-114 lleva un rótulo viejo, «H-9», y, a lápiz, la letra de su padre.
+Martes de noche, TOF-SIMS, S-114: litio de reactivo; debajo, iridio en capas que se turnan: 0,731 contra 0,593. La lapicera tiembla; ella cree un segundo que es su mano, como la de su padre, pero la mano está quieta y bajo la palma siente la bomba de apoyo; la deja temblar. El miércoles, un patrón da 0,592; con otro cañón y otro cráter, 0,729; la tercera corrida, a las 22.41 del cronómetro de su padre, 0,731. El gendarme la anota. En el pabellón, el sobre de S-114 lleva un rótulo viejo, «H-9», y, a lápiz, la letra de su padre.
 
-**Qué aprende.** Lucía: que S-114 no tiene explicación natural conocida, que H-41 se fue sin constancia de lo medido y que su padre midió esa piedra en 1997. Kreimer: que ella va a medir todo, de noche.
+**Qué aprende.** Lucía: que S-114 no tiene explicación natural conocida, que H-41 se fue sin constancia de lo medido y que su padre midió esa piedra en 1997 (el rótulo «H-9» está en el sobre; ella no lo une con el asiento 88). Kreimer: que ella va a medir todo, de noche. El gendarme: que Lucía entró sola al pabellón el miércoles pasadas las once.
 
 **Qué cambia.** El catálogo deja de ser un trámite y el padre entra en el lote.
 
