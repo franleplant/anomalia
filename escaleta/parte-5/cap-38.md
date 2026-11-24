@@ -66,7 +66,7 @@ Dos párrafos cortos, resumen: «El martes 6 habían llegado a Mar del Plata.»;
 **Para la beta (respuesta a `informes/estructura-parte-5.md`, 2026-11-22; histórico: BAJA-2, BAJA-6 y MEDIA-8 están en página; BAJA-3, MEDIA-5 y MEDIA-2 quedaron sin objeto al salir la mesa y «Tibia» en la alfa).**
 - **BAJA-2.** Abre con la réplica «—Mirla Grünspan. Zawiercie.»; la mujer que pide el vaso de agua viene después. Apertura en diálogo.
 - **BAJA-6.** «La doctora Etchart va a quedar imputada.» pasa a que lo de la doctora va a la fiscalía (`plan-general.md` §22.7).
-- **MEDIA-8.** En la radio del auto, junto a la crecida del 1 de octubre, media línea: la audiencia por el pedido de Estados Unidos, suspendida mientras dure la causa. Quién se queda con el núcleo sigue abierto (cap-99).
+- **MEDIA-8.** En la radio del auto, junto a la crecida del 1 de octubre, media línea: la audiencia por el pedido de Estados Unidos, suspendida mientras dure la causa. Quién se queda con el núcleo sigue abierto (el epílogo no lo retoma: deriva de cap-99 v9, A-1).
 - **BAJA-3.** En la caleta, «Tibia» una sola vez.
 - **MEDIA-5.** Sale la residente de los noventa y cuatro con su caja de alfajores y su siesta (corrige la paleta de Ubicación, «la caja de alfajores de otra residente»). La pregunta «¿Usted es la novia del capitán?» la hace Rosa, en serio, y nadie la contesta. El coro de residentes es de cap-99. Unas 90 palabras menos.
 - **MEDIA-2.** En la cocina, cortando el repollo, Malena le pasa el cuchillo a Pedro y le dice que a ese no lo va a tocar (eco de «Prometeme que no lo vas a tocar.», cap-31, grabado sobre el croquis). Va antes de «Me refiero a lo otro.» o en su lugar. Pedro no contesta. Sin reproche dicho.

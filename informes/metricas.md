@@ -41,7 +41,7 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 | cap-34 | 4244 | 1.12 | 11.6 | 0.59 | 22.8 | 0.97 | 0.17 | 0.0 | 0.0 | 0.24 | 0.0 | 5 | 315 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-35 | 4345 | 1.11 | 13.3 | 0.57 | 22.0 | 0.86 | 0.39 | 0.0 | 0.0 | 0.0 | 0.0 | 2 | 2026 | diálogo | diálogo+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-37 | 3122 | 1.04 | 13.6 | 0.6 | 30.0 | 0.84 | 0.21 | 0.0 | 0.32 | 0.0 | 0.0 | 4 | 260 | diálogo | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
-| cap-38 | 2234 | 0.93 | 12.7 | 0.59 | 22.8 | 0.91 | 0.18 | 0.0 | 0.45 | 0.0 | 0.0 | 4 | 88 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| cap-38 | 2234 | 0.93 | 12.8 | 0.59 | 22.8 | 0.91 | 0.18 | 0.0 | 0.45 | 0.0 | 0.0 | 4 | 87 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-99 | 2522 | 1.17 | 12.4 | 0.66 | 27.4 | 0.83 | 0.2 | 0.79 | 0.0 | 0.4 | 0.0 | 2 | 837 | documento | narración | ref:oracion_media↓, ref:oracion_cv↑, ref:parrafo_media↓, ref:parrafo_cv↑, ref:lexico_1k↓, ref:mente_1k↓ |
 | **media** | | | 13.01 | 0.62 | 23.83 | 0.96 | 0.28 | 0.22 | 0.1 | 0.18 | 0.03 | | | | | |
 | **σ** | | | 1.53 | 0.04 | 5.59 | 0.1 | 0.11 | 0.36 | 0.18 | 0.27 | 0.1 | | | | | |

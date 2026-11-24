@@ -1,10 +1,10 @@
 # Cien años
 
-> A young pilgrim who spent the night of 22 July on the beach described a bay in fog and, inside it, an island of stone where people in chains were carrying loads.
+> A young pilgrim who spent the night of 22 July on the beach described a bay in fog and an island of stone.
 
 El teléfono avisó que se estaba recalentando y oscureció la pantalla. Abigail lo dejó en el piso de cemento, a la sombra de la silla, hasta que volvió. En la galería de atrás de la casa de su abuela la sombra de la chapa no llegaba al escalón, y la tierra del patio, roja, devolvía la luz blanca de las tres de la tarde. La chapa crujía con el calor.
 
-> Behind the bay stood a wooden house with a long veranda. On the veranda a woman was singing to a fair-haired boy, in a language «with clicks in it, like drops on a tin roof». The pilgrim, who saw her from behind, did not see her face and heard no name. («una señora que cantaba, en una casa con galería»)
+> In a house with a veranda a woman was singing to a fair-haired boy, in a language the pilgrim did not know, «with little clicks of the tongue, like drops on a tin roof». The pilgrim saw her from behind and did not see her face. («una señora que cantaba, en una casa con galería»)
 
 La nota la había levantado un diario de Windhoek de los testimonios que había publicado una periodista argentina. Abigail la había leído en inglés, salvo la línea en castellano. Se la pasaba al afrikáans a su abuela, que sacaba piedritas de un plato de porotos en el banco de la cocina.
 
@@ -16,7 +16,7 @@ La nota la había levantado un diario de Windhoek de los testimonios que había 
 
 —Lo del canto.
 
-Abigail lo leyó, las gotas en la chapa. La abuela dejó el plato en el banco y se limpió los dedos en el delantal. Miró a la nieta de arriba abajo.
+Abigail lo leyó, las gotas en la chapa. La abuela dejó el plato en el banco y se limpió los dedos en el delantal.
 
 —Ahora es tuyo —dijo.
 
@@ -40,11 +40,7 @@ Abigail ya estaba escribiendo en el teléfono. Había encontrado el nombre de la
 
 —Le mando el nombre a la argentina. Si alguno de los que estuvieron en la playa lo oyó…
 
-—No.
-
-—Abuela…
-
-—No se escribe y no se manda —dijo la abuela, sin levantar la vista del plato—. Y allá no lo decís vos. Ni yo, si me llamás. —Sacó una piedrita y la tiró al patio—. Si la vieron, van a saber cómo se llamaba. Lo tienen que decir ellos.
+—No. No se escribe y no se manda —dijo la abuela, sin levantar la vista del plato—. Y allá no lo decís vos. Ni yo, si me llamás. —Sacó una piedrita y la tiró al patio—. Si la vieron, van a saber cómo se llamaba. Lo tienen que decir ellos.
 
 Abigail tardó un segundo en ver lo que le estaba pidiendo. Era un control, de los que ella hacía con los perfiles.
 
@@ -58,7 +54,7 @@ Abigail tardó un segundo en ver lo que le estaba pidiendo. Era un control, de l
 
 Abigail levantó el teléfono, que ya se había enfriado, y escribió en inglés, en el inglés de los informes. Que era geofísica del Servicio Geológico de Namibia. Que había leído el testimonio de la peregrina y la nota técnica de un tal Gastón Quiroga, que le había llegado por la lista de geofísicos del Atlántico Sur, con una caída del campo a las dos y catorce del 23 de julio, sin correlato regional.
 
-Había leído también, en otra nota, la resolución de una jueza que citaba la planilla de una física: fuera de la Anomalía, el objeto se duerme. Abigail sabía hacia dónde se ahondaba la Anomalía. Lo veía todos los meses en los datos del observatorio de Keetmanshoop, a diez minutos de esa galería. Escribió que su familia podía tener relación con la mujer de la casa y que quería hablar con la física que había sostenido la sesión.
+Había leído también, en otra nota, la resolución de una jueza que citaba la planilla de una física: fuera de la Anomalía, el objeto se duerme. Escribió que su familia podía tener relación con la mujer de la casa y que quería hablar con la física que había sostenido la sesión.
 
 La abuela tiró otra piedrita al patio. Abigail apretó «enviar» con el nombre en la boca, contra el paladar, donde su abuela le había dicho que se hacía el chasquido.
 
@@ -94,19 +90,19 @@ Rosa se rio y dijo algo en guaraní que hizo reír a la auxiliar. Pedro sopló l
 
 —Dale, pa, que se derrite.
 
-Rosa cortó la primera porción y se la puso a Javier en el plato, con la cuchara al lado. Lucía la vio mirar el plato y después a Javier. Quería que comiera. Hacía una semana que comía poco: Pedro se lo había escrito el domingo.
+Rosa cortó la primera porción y se la puso a Javier en el plato, con la cuchara al lado. Quería que comiera. Hacía una semana que comía poco: Pedro se lo había escrito el domingo.
 
 Abigail llegó a las cinco menos cuarto, y Malena fue a buscarla a la puerta. Era una mujer de la edad de Lucía, con una blusa de manga larga a pesar del calor, y traía en los brazos una caja de cartón con una etiqueta de aduana todavía pegada. Saludó en inglés, despacio, y esperó la traducción de Malena aunque Lucía ya la había entendido.
 
 —Son dátiles de mi pueblo —dijo, y Malena lo repitió en castellano—. Son blandos.
 
-Dejó la caja sobre la mesa, al lado de la torta. Rosa la miró sin sonreír y le habló a Pedro bajando apenas la voz.
+Dejó la caja sobre la mesa, al lado de la torta. Rosa no tocó la caja y le habló a Pedro bajando apenas la voz.
 
 —Hoy no, mi hijo.
 
 Javier había visto entrar a Abigail y no había pasado nada. Miraba la puerta detrás de ella. Cuando entró un enfermero con la bandeja de los remedios, Javier dejó la cuchara y lo siguió con la cabeza hasta la otra puerta, y recién entonces volvió a la torta.
 
-Abigail no se sentó. Miraba a Lucía sin decir a qué venía, y Lucía no le preguntó. Tenía en el bolso, el que le había dado a Malena en la puerta, el sobre con las fotocopias del cuaderno de Rosa. Si lo sacaba, la pregunta siguiente era la otra. Y el nombre lo diría mal. Lo había oído una vez, adentro, en septiembre, y no sabía hacer esos sonidos con la boca.
+Abigail no se sentó. Esperaba a Lucía sin decir a qué venía, y Lucía no le preguntó. Tenía en el bolso, el que le había dado a Malena en la puerta, el sobre con las fotocopias del cuaderno de Rosa. Si lo sacaba, la pregunta siguiente era la otra. Y el nombre lo diría mal. Lo había oído una vez, adentro, en septiembre, y no sabía hacer esos sonidos con la boca.
 
 Al rato Abigail sacó el teléfono y fue hacia la puerta del *deck*, para llamar lejos de la fiesta. Lucía la vio buscar un número en la lista.
 
@@ -118,7 +114,7 @@ Entonces Abigail volvió. Se paró al lado de la silla, junto a Javier, sin sent
 
 Del otro lado contestó una voz de mujer vieja, lenta, con el ruido de una casa de noche atrás. Para Lucía eran clics secos y separados, cada uno con su silencio, como un contador con poca cuenta. Entendió una sola palabra en el medio, porque era un nombre que conocía: Abigail.
 
-Javier giró la cabeza hacia el teléfono. Miró a Abigail desde abajo, con la cuchara quieta en el plato, y dijo la palabra, con la voz finita de un chico que llama a quien lo cuida.
+Javier miró a Abigail desde abajo, con la cuchara quieta en el plato, y dijo la palabra, con la voz finita de un chico que llama a quien lo cuida.
 
 —Acá estoy, mi hijo —dijo Rosa, que fue la primera en darse vuelta, y se agachó hacia él.
 
@@ -128,7 +124,7 @@ Abigail no preguntó qué había dicho el señor. Lucía le vio en la cara que l
 
 —Le pregunté si lo había dicho ella —dijo Abigail en inglés—. Dice que no.
 
-Preguntó despacio, para que Malena lo pasara: si alguien le había dicho esa palabra al señor, si la había podido leer en algún lado. Nadie le contestó. Rosa miró a Pedro antes de moverse.
+Preguntó despacio, para que Malena lo pasara: si alguien le había dicho esa palabra al señor, si la había podido leer en algún lado. Nadie le contestó. Rosa no se movió.
 
 —Tráigalo, Rosa.
 
@@ -144,7 +140,7 @@ Malena lo tradujo al inglés tal como estaba, con la fecha y la hora. Abigail le
 
 —Dice que lo escriba yo. No ustedes.
 
-Le pidió una birome a Rosa. Rosa sacó la verde del bolsillo y no se la dio enseguida. Miró a Javier, que había vuelto a la torta, y se la dio.
+Le pidió una birome a Rosa. Rosa sacó la verde del bolsillo y no se la dio enseguida. Javier había vuelto a la torta. Se la dio.
 
 Abigail se agachó sobre el cuaderno y escribió en el renglón de abajo, al lado de la descripción. Escribió dos palabras. Al principio de cada una había un signo que Lucía no había visto nunca adentro de una palabra: en la primera, algo como un signo de admiración sin el punto; en la segunda, dos rayas paralelas. Parecía puntuación metida donde no iba. Rosa se acercó a los signos, que no sabía leer.
 
@@ -154,7 +150,7 @@ En el teléfono, la abuela cortó primero. Rosa recuperó la birome y, debajo de
 
 «2/3, 17.20».
 
-Rosa cerró el cuaderno. Lucía tenía esa palabra desde septiembre y no había buscado a nadie. En octubre había escrito en su registro lo único que tenía: «26°38′S 15°09′E. 1906. Un nombre». Después había encontrado al chico en las fotocopias de los memos de Malena, en un renglón: «E. Vogel, born Lüderitzbucht». El grado lo había puesto ella: el que trajo la piedra de Silesia era el del uniforme que había visto adentro.
+Rosa cerró el cuaderno. Lucía tenía esa palabra desde septiembre y no había buscado a nadie. En octubre había encontrado en las fotocopias de Malena el renglón «E. Vogel, born Lüderitzbucht», con una edad que ponía al chico de la galería en 1906. Esa noche escribió en su registro lo único que tenía: «26°38′S 15°09′E. 1906. Un nombre».
 
 —La oí yo —dijo Lucía—. En septiembre. Al final, cuando ya no había nadie.
 
@@ -172,16 +168,12 @@ Malena tradujo eso también. Abigail no preguntó nada sobre Vogel. Repitió el 
 
 Malena empezó a traducir y se calló a la mitad. Lucía había entendido.
 
-Lucía miró a Javier. El único vivo que la había visto de frente tenía cien años y miraba la puerta. Pedro la miraba a ella, como en la cabaña antes de cada sesión.
+El único vivo que la había visto de frente tenía cien años y miraba la puerta. Pedro miraba a Lucía, como en la cabaña antes de cada sesión.
 
-La cuenta era corta. Para verla había que estar ausente, y en esa sala la única que tenía con qué era ella. Con la astilla, fragmentos, si los daba. La cara entera, solo con la mano en el núcleo, y el núcleo estaba bajo sello.
+En esa sala la única que tenía con qué era ella.
 
 Abigail estaba de pie al lado de la silla vacía. El radiador, apagado desde diciembre, golpeó una vez en la pared.
 
-—Entonces allá —dijo Abigail, en el mismo inglés de antes—. En doce años Lüderitz va a estar más hondo que su Brazo hoy. Si el núcleo estuviera allá, no se dormiría. Y en Namibia ya hay quien pregunta por qué un testigo de nuestro genocidio está en la Argentina.
-
-Malena tradujo la última oración tal como era y no la suavizó. En la caleta, la única vez que lo vio, lo grabado se había mostrado entero en el lugar donde había pasado; aquella noche se había vivido y grabado en el mismo lugar. La galería se había vivido en Lüderitz y se había grabado en Silesia, en la mano de Vogel, años después. Cuál de los dos lugares contaba, no lo sabía. Si contaba el de la bahía, allá se vería entera. Era una cuenta que no podía hacer sin ir, y no podía salir del país.
-
-Javier, en su silla, miraba la puerta. Lucía buscó el pañuelo en el bolsillo. El nudo era el de la caleta, duro, y para llegar a la piedra le faltaba desatarlo.
+El pañuelo de Javier seguía en el bolsillo de Lucía, anudado. El nudo era el de la caleta, duro, y para llegar a la piedra le faltaba desatarlo.
 
 Lucía tenía la mano en el bolsillo, sobre la astilla, y la astilla estaba tibia.
