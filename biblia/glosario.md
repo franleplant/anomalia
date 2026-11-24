@@ -220,6 +220,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Servicio de Informaciones Navales | Servicio de Informaciones Navales | | — | mayúsculas iniciales |
 | caja de lata | la caja de lata (de galletitas) | caja de Javier con papeles | — | |
 | casa del Puerto | la casa del Puerto | casa de la familia Freire en Mar del Plata | — | «Puerto» con mayúscula |
+| Batán | Batán | localidad del partido de General Pueyrredon, junto a Mar del Plata; de donde Pedro dice que es la familia que compra la casa del Puerto (mentira: A-5 de `escaleta/estado-hilos/cap-02.md`) | cap-02 | con tilde; «La compra una familia de Batán» |
 | barrio del Puerto | el barrio del Puerto | Mar del Plata | — | «Puerto» con mayúscula |
 | la banquina | la banquina (de los pescadores) | del puerto de Mar del Plata | — | |
 | *Salta* | el *Salta* | el submarino amarrado en la dársena de la Base | — | en cursiva (`lugares.md`) |

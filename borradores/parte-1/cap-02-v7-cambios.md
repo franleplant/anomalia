@@ -1,0 +1,21 @@
+# cap-02 v7: cambios (modo 2, alfa, `informes/plan-revision.md` ítem 3)
+
+Base: copia del canónico (v6, 3.003 palabras). Resultado: unas 2.810 palabras (108 % de la ficha, 2.600). Ediciones pasaje por pasaje; el resto, idéntico. Sin reescritura de escena.
+
+## Cambios, por impacto
+
+1. **La administradora, en un párrafo** (ítem 3; V1 y E1 cap-02, mejora 2). Las réplicas del trámite (unas 325 palabras) quedan en una sola réplica con el «don Pedro» y un párrafo de resumen (unas 175). El trámite entero, con el aviso y el agua, baja a unas 270. Se quedan: la obra social disuelta (una línea), el retiro que se cobra el 30, la casa como garantía con los datos de más (el abuelo, Galicia, la cocina al norte) y la administradora que anota solo la dirección, el poder en la guantera, «Garantía» con el número mal puesto (P-140, P-081). Salen «Alta… Como si se hubiera curado», el codeudor y el recibo de sueldo de Malena. Nueva: «dobló la copia», que sostiene la copia que Pedro lleva en la mano con Rosa.
+2. **La escalera** (ítem 3; MEDIA-2 de E1; mejora 5 de V1). Sale el razonamiento que explica la escalera, de «Capitán. Un ladrón le habría dicho señor» a «había una lata»: el grado y el cuadrarse ya están en escena, y el lector arma solo que es de la Armada. Queda «Ochenta años… cambiara de dueño» (P-152) y la cuenta, que termina en «Malena.» y corta el párrafo. Sale «Ahí paró la cuenta.». En el párrafo de antes, «el papel doblado en cuatro» pasa a «el recibo» (el *doblado en cuatro* queda una vez, en la lata) y el doble *seguía* pasa a un solo estado.
+3. **El cierre**: igual que antes, el acto de leer y el nombre de la física como última línea, que es lo que pide la ficha. No se tocó la frase para no acercarla al molde de `voz-ancla.md`.
+4. **Fuera «—Por eso.»** (ítem 3; mejora 1). La réplica de Rosa «Mañana es domingo. Viene siempre el domingo.» queda (P-041) y Pedro contesta yéndose por el pasillo.
+5. **Malena en su registro.** Se sigue `biblia/personajes.md`, que manda y reemplaza explícitamente el registro «expansivo» que cita el ítem (evaluación de la parte-2, mejora 2; estilo 1.3: Malena se marca por el dato exacto, sin eco ni remate seco, y con su padre las preguntas cerradas seguidas). Cambios: «—Dos, entonces.» (un remate seco) pasa a «—¿Marzo lo pagaste?», y Pedro contesta con la radio; antes de «¿Qué hizo el abuelo?» entran dos preguntas cerradas seguidas («¿Vos sabías que esto estaba acá? ¿Lo leíste alguna vez?»), el acorralamiento por el recibo que pide la biblia. «Malena no lo apagó.» pasa a un acto («dejó el teléfono donde estaba»): baja la cuenta de párrafos que cierran en negación.
+6. **Ecos y repeticiones del diálogo.** Fuera «—Y es mi casa.», el eco de Pedro a «Es mi padrino» (queda un solo eco en el capítulo, el «Yo tampoco» de Rosa): en su lugar, Pedro tira la bolsa al montón. «—Después, Malena. Tengo la casa entera.» pasa a «—Tengo la casa entera, Malena.»: Pedro no se repite en su réplica siguiente (1.3).
+
+## Intocables, verificados
+«el padrino» (dos veces) y «Es mi padrino, Pedro.» (P-153); el recibo, transcripto una vez, en sus dos bloques; «Se llevó la mano a una gorra que no tenía»; «Afirmativo»; «Carallo»; «*Nicht ansehen*»; «Eso es mío.»; «De prensa del Centro.»; «Disculpe, capitán.»; los guantes de cuero; la cerradura sana; «antes de que aclarara» (P-039, tenue); el cuaderno de Rosa con sus tres entradas y la del 12/4.
+
+## Lo que no se atendió, y por qué
+- **La extensión** queda en 108 % (unas 2.810 contra 2.600). El ítem suponía unas 800 palabras de trámite; el canónico ya tenía unas 420 con el aviso. Llegar a 2.600 pediría cortar escenas que la ficha dramatiza, y el plan lo prohíbe («nunca resumiendo una escena que la ficha dramatiza»). Queda dentro del 120 %.
+- **Malena «expansiva, con preguntas que se encadenan y deja abiertas»**: no se aplica. Choca con `biblia/personajes.md` y `biblia/estilo.md` 1.3, que mandan (ver 5).
+- **El grado y «el suboficial que no entra por su cuenta»** de la pausa de la ficha (beat 11) salen con el párrafo que el ítem manda cortar; la ficha debería ajustarse a esta versión (arquitecto).
+- Otras marcas de 6.4 fuera del ítem (párrafos que cierran en negación en la escena 2 y en la cocina): no se tocaron, salvo la de Malena, para no cambiar lo que funciona.

@@ -90,7 +90,7 @@ Malena llegó antes que él. Estaba sentada en el escalón de la vereda, con el 
 
 —Pa. Es sobre la Base.
 
-—Después, Malena. Tengo la casa entera.
+—Tengo la casa entera, Malena.
 
 La puerta de calle rozaba el piso desde que la madera se había hinchado. Pedro tuvo que empujarla con el hombro. Adentro olía a encierro y a sal, y el reloj de la cocina, el eléctrico de su madre, arrancó con un zumbido cuando él bajó la llave de la luz.
 

@@ -374,3 +374,4 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-11-23 21:44 · inicio alfa desde 1 hasta 30 · estimación ~704 agentes
 - 2026-11-23 21:55 · cap-00: cerrado con v16 (4887 palabras)
 - 2026-11-23 22:09 · cap-01: cerrado con v18 (2799 palabras)
+- 2026-11-23 22:24 · cap-02: cerrado con v9 (2990 palabras)

@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-02
 
-Foto del estado del libro **después de cap-02** («La casa del Puerto»), sobre el texto cerrado en `capitulos/cap-02.md` (v6, ficha de la tercera reescritura del 2026-11-05; escena de la escalera según `informes/ancla-escalera.md`). Solo lo que está en página; lo que todavía no se reveló no entra.
+Foto del estado del libro **después de cap-02** («La casa del Puerto»), sobre el texto cerrado en `capitulos/cap-02.md` (v6, ficha de la tercera reescritura del 2026-11-05; escena de la escalera según `informes/ancla-escalera.md`). **Recerrada sobre v9 (alfa, 2026-11-23):** la v9 es la v6 con un solo pasaje del juez (H03, en la vereda): «—Después, Malena. Tengo la casa entera.» pasa a «—Tengo la casa entera, Malena.». Nada más cambia en página; los hilos, facciones, arcos, la curva y los motivos de abajo siguen valiendo tal cual. Lo de la v7 que el juez rechazó (la administradora en un párrafo, «¿Marzo lo pagaste?», sin el razonamiento de «Capitán. Un ladrón…», sin «Ahí paró la cuenta.») no está en página. Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
 
@@ -66,7 +66,7 @@ Foto del estado del libro **después de cap-02** («La casa del Puerto»), sobre
 
 Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 y cap-01 siguen en sus fotos.
 
-- **Pedro** (cap-02): «Alta —dijo Pedro, y dejó el papel sobre el escritorio—. Como si se hubiera curado.» / «Afirmativo.» / «Cumplió.» / «—El que esté arriba, que baje.» Coincide: ironía por lo bajo y en diálogo, «afirmativo» una vez (racionado: no vuelve en la Parte Uno), «papá» en castellano, «*Carallo*» cuando se le cae algo, datos de más cuando miente (la casa a la administradora; la familia de Batán). Una cifra en su percepción: «Para él habían sido dos segundos.» (NOTA de la v3; `personajes.md`: sin cifras). Vigilar.
+- **Pedro** (cap-02): «Alta —dijo Pedro, y dejó el papel sobre el escritorio—. Como si se hubiera curado.» / «Afirmativo.» / «Cumplió.» / «—El que esté arriba, que baje.» / (v9) «—Tengo la casa entera, Malena.»: no se repite en la réplica siguiente; el nombre entero, no «Male», cuando la frena Coincide: ironía por lo bajo y en diálogo, «afirmativo» una vez (racionado: no vuelve en la Parte Uno), «papá» en castellano, «*Carallo*» cuando se le cae algo, datos de más cuando miente (la casa a la administradora; la familia de Batán). Una cifra en su percepción: «Para él habían sido dos segundos.» (NOTA de la v3; `personajes.md`: sin cifras). Vigilar.
 - **Malena** (cap-02): «Pa. Es sobre la Base.» / «Te estoy grabando, eh. Para que después no digas que no te pregunté.» / «Eso dicen todos los de la Base.» / «Pedro.» Coincide: «Pedro» enojada, «pa» cuando no; pregunta cerrada («¿Debés más de una cuota?»).
 - **Rosa** (cap-02): «Alguien se tiene que acordar por él, y yo no doy abasto.» / «Yo tampoco, y la anoto igual. La nombra de noche.» / «Déjelo, mi hijo —dijo Rosa—. Así no.» Coincide: «mi hijo», guaraní dicho bajo; no dice horas en escena.
 - **Javier** (cap-02): «—*Nicht ansehen*.» / «Eso es mío.» / «*Carallo*.» Coincide (frases sueltas; el gallego de su madre). Sin «meu fillo» todavía.
@@ -165,6 +165,8 @@ Sobre v6. Retoma los AJUSTA de `borradores/parte-1/cap-02-v3-continuidad.md`, qu
 - **A-14. La lata contiene, después de cap-02,** solo el atado con el manual; la foto la tiene Javier; recibo y astilla, Pedro. La valija de cartón y lo demás del ropero de los abuelos quedaron en bolsas o en la casa.
 - **A-15. Malena llegó antes que Pedro** y lo esperaba en el escalón de la vereda; no hay micro de la noche en página. La cronología del domingo 19 sirve.
 - **A-16. Pedro trabó la puerta de calle con una silla y cerró con llave la del patio**, guardándose la llave: el intruso tenía otra. Cap-04 (cambio del cilindro) parte de ahí.
+- **A-17 (recierre sobre v9, 2026-11-23). Sale *Después, Malena.*** En la vereda, Pedro dice «—Después.» una vez y, a «Pa. Es sobre la Base.», «—Tengo la casa entera, Malena.». La nota de P-050 en `ledger.md` ya cita la frase nueva (no es ancla). Ninguna ficha ni foto posterior cita *Después, Malena* (la coincidencia en `escaleta/parte-3/cap-20.md` es narración de la ficha). Las fotos de cap-03 en adelante no se tocan: nada de lo que dan por hecho cambia.
+- **Cronología y glosario, al recierre:** las filas de cap-02 en `biblia/cronologia.md` ya llevan A-1 (la fila de diciembre de 2025 queda como NO ESTÁ EN PÁGINA), A-2, A-4, A-5, A-9, A-11, A-15 y A-16, con «cap-02» en la columna capítulo. Batán entra al glosario.
 
 ## Para el próximo capítulo
 
@@ -172,4 +174,4 @@ Sobre v6. Retoma los AJUSTA de `borradores/parte-1/cap-02-v3-continuidad.md`, qu
 - Pedro queda sentado en el último escalón de la casa del Puerto, de madrugada, con el hombro y la palma lastimados, el recibo y la astilla en la campera. Cap-04 lo retoma el lunes 20 al amanecer.
 - La lata está en el ropero de Javier en Los Tilos; la Custodia no lo sabe.
 - No repetir las imágenes de `resumenes/cap-00.md`, `resumenes/cap-01.md` ni `resumenes/cap-02.md`.
-- Anclas de cap-02 en el ledger, cotejadas con v6 (`libro.py siembras`: 0 perdidas, 0 sin ancla): P-003, P-005, P-006, P-007, P-008, P-011, P-012, P-039, P-040, P-041, P-050, P-056, P-061, P-063, P-079, P-081, P-084, P-095, P-115, P-116 (PAGADA), P-134, P-140, P-141, P-144, P-152, P-153, P-159. Progreso previo de P-049 (el velorio) anotado.
+- Anclas de cap-02 en el ledger, cotejadas con v6 y de nuevo con v9 el 2026-11-23 (`libro.py siembras`: 0 perdidas; las 4 sin ancla del libro, P-517, P-518, P-520 y P-521, no son de cap-02): P-003, P-005, P-006, P-007, P-008, P-011, P-012, P-039, P-040, P-041, P-050, P-056, P-061, P-063, P-079, P-081, P-084, P-095, P-115, P-116 (PAGADA), P-134, P-140, P-141, P-144, P-152, P-153, P-159. Progreso previo de P-049 (el velorio) anotado.

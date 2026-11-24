@@ -1,8 +1,10 @@
 # cap-02 — La casa del Puerto
 
+*Recerrado sobre v9 (alfa, 2026-11-23).*
+
 **Qué pasa.** Sábado 18/4/2026, Los Tilos. Pedro, con el pelo mojado de la escollera, lee el «SEGUNDO AVISO»: alta administrativa de Javier si no paga antes del 30 de abril. La obra social militar se disolvió en febrero. Sin garantía no hay plazo; Pedro ofrece la casa del Puerto (la levantó su abuelo gallego con dos hermanos) y firma por poder el compromiso. En el pasillo, Rosa le pone el cuaderno verde: «es shraib mit», «El nueve de febrero», «Ana Levín, Breslau» y «12/4, 16.20. Dijo: Usted estaba de guardia». No entra a ver a su padre: «Mañana vengo.» No llama a Olaciregui; llama a la inmobiliaria.
 
-Domingo 19. Malena lo espera con el termo y su nota: el lote Huemul, el remito de «A. Zubiría, C.C.», la investigadora que no declaró. Pelean llenando bolsas; «Afirmativo» a la radio de la abuela y la risa de ella; «Lo llamé al padrino.»; ella lo graba. Arriba del ropero, la caja de lata: el atado con un manual (no lo desata), la foto de Amparo, un pañuelo anudado y el recibo de 1945, firmado por Zubiría y, como testigo, por Javier. «Ese es mi Zubiría.» Pedro levanta el papel antes de la foto. «¿Qué hizo el abuelo?» «Cumplió.» Ella se va: «Pedro.»
+Domingo 19. Malena lo espera en el escalón de la vereda con el termo y su nota; él la deja para después («Tengo la casa entera, Malena.») y ella se la lee igual: el lote Huemul, el remito de «A. Zubiría, C.C.», la investigadora que no declaró. Pelean llenando bolsas; «Afirmativo» a la radio de la abuela y la risa de ella; «Lo llamé al padrino.»; ella lo graba. Arriba del ropero, la caja de lata: el atado con un manual (no lo desata), la foto de Amparo, un pañuelo anudado y el recibo de 1945, firmado por Zubiría y, como testigo, por Javier. «Ese es mi Zubiría.» Pedro levanta el papel antes de la foto. «¿Qué hizo el abuelo?» «Cumplió.» Ella se va: «Pedro.»
 
 En la cocina, la astilla tibia; la levanta con la mano desnuda y el reloj de Amparo avanza una raya: se lo achaca al sueño de pie. En el *deck*, «Papá. Vendo la casa del Puerto.»; la mentira de Batán; Javier tapa la astilla con el pañuelo y la mano: «*Nicht ansehen*.»; saca la foto: «Eso es mío.»; «*Carallo*», dos veces. La lata queda en el ropero de Javier; Pedro se lleva recibo y astilla.
 
