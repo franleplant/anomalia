@@ -223,7 +223,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | casa del Puerto | la casa del Puerto | casa de la familia Freire en Mar del Plata | — | «Puerto» con mayúscula |
 | Batán | Batán | localidad del partido de General Pueyrredon, junto a Mar del Plata; de donde Pedro dice que es la familia que compra la casa del Puerto (mentira: A-5 de `escaleta/estado-hilos/cap-02.md`) | cap-02 | con tilde; «La compra una familia de Batán» |
 | barrio del Puerto | el barrio del Puerto | Mar del Plata | — | «Puerto» con mayúscula |
-| la banquina | la banquina (de los pescadores) | del puerto de Mar del Plata | — | |
+| la banquina | la banquina (de los pescadores) | del puerto de Mar del Plata | — | en minúscula también es el costado de una ruta: «la banquina de enfrente» de la barrera del Centro, sobre la Bustillo (cap-07); el contexto distingue |
 | *Salta* | el *Salta* | el submarino amarrado en la dársena de la Base | — | en cursiva (`lugares.md`) |
 | el cuarto chico | el cuarto chico (del fondo) | de la casa del Puerto; de Malena en los veranos | — | |
 | el cuarto de los abuelos | el cuarto de los abuelos | arriba, en la casa del Puerto, con el ropero de cedro | — | |

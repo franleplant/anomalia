@@ -28,7 +28,9 @@ Pedro estaba en el medio de la calle con la mano levantada. Un auto le tocó boc
 
 En el hotel había dado el documento y nada más. Lo habían encontrado igual. Quedaba el teléfono. Lo sacó para apagarlo y lo tuvo un momento en la palma, bajo la lluvia. Para seguir un teléfono hacía falta un juez, un pedido por escrito y una firma; eso lo sabía cualquiera que hubiera servido en Informaciones. Y ese número lo tenían Los Tilos y Rosa. Lo dejó prendido.
 
-Volvió a entrar. En el mostrador, el conserje levantó la vista del diario.
+Volvió a entrar. Desde el viernes 24 había salido cada tarde por la Bustillo a mirar la barrera del Centro desde la banquina de enfrente. El domingo pasado aprendió que los domingos un solo gendarme hacía la barrera y la ronda. Ese domingo faltó a Los Tilos.
+
+En el mostrador, el conserje levantó la vista del diario.
 
 —¿Alguien preguntó por mí? —dijo Pedro.
 
@@ -38,7 +40,13 @@ Volvió a entrar. En el mostrador, el conserje levantó la vista del diario.
 
 Subió a la pieza con la campera mojada y no se la sacó.
 
-A la tarde, con ese mismo teléfono, llamó a Lucía. Atendió antes de que terminara el primer tono.
+A la hora de la merienda llamó a Los Tilos y pidió por Rosa.
+
+—Es el segundo domingo, mi hijo. Y él sigue buscando la piedra con la mano.
+
+Pedro la tenía en el bolsillo. Cortó.
+
+Con ese mismo teléfono llamó a Lucía. Atendió antes de que terminara el primer tono.
 
 —A las siete, en la esquina del hotel —dijo ella—. Traiga abrigo. La sala es fría.
 
@@ -88,17 +96,23 @@ Lucía abrió la puerta del auto.
 
 La oficina de ella estaba en el mismo pasillo que la sala. Esperaron a oscuras, porque Lucía no quería una luz encendida en el pasillo antes de la ronda. Pedro corrió la silla de las visitas hasta la pared y dejó la puerta entornada un dedo.
 
-En la oscuridad, Lucía habló una sola vez.
-
-—¿Y la mano?
+—¿Y la mano? —dijo Lucía.
 
 Pedro abrió la derecha sobre la rodilla. La palma había cerrado, con una piel nueva y tirante.
 
 —Cerró.
 
-—Se cayó bien, entonces.
+—Se cayó bien, entonces. La de *La Sonda* es su hija.
 
-La ronda pasó tarde, con linterna. La luz rebotó en el vidrio de una puerta y le alumbró la cara al que la llevaba: era el de la planilla. Hacía la barrera y hacía la ronda: un domingo a la noche, el Centro tenía un solo gendarme despierto, y ese ya tenía el nombre de Pedro en una tabla. Los pasos se fueron hasta el fondo, volvieron, y se cerró la puerta del pabellón.
+—Sí.
+
+—¿Lo de los portales del jueves lo sacó ella?
+
+Pedro cerró la mano.
+
+—Mi hija cree que estoy en Bahía Blanca.
+
+La ronda pasó tarde, con linterna. La luz rebotó en el vidrio de una puerta y le alumbró la cara al que la llevaba: era el de la planilla, como Pedro esperaba. El único gendarme despierto del Centro ya tenía su nombre en una tabla. Los pasos se fueron hasta el fondo, volvieron, y se cerró la puerta del pabellón.
 
 —Ahora —dijo Lucía.
 
@@ -160,9 +174,13 @@ Abrió el equipo y sacó la placa. Con la pinza levantó la astilla y la dejó s
 
 —La mido.
 
-Pedro dio medio paso. En la cocina de Melipal habían quedado así: ella medía y él miraba. Se quedó donde estaba.
+—Usted dijo ni la suya ni la mía.
 
-Lucía puso la palma desnuda sobre la astilla. La mesa se calló. La lapicera quedó quieta en el renglón, con la punta sobre la última letra. En la tapa del termo, el café dejó de temblar y la luz de la lámpara se le quedó fija encima, redonda.
+—Y que usted mira. —Anotó la hora en el margen.
+
+Pedro dio medio paso. A él, en la cocina de Melipal, le había costado un minuto. Se quedó donde estaba.
+
+Lucía puso la palma desnuda sobre la astilla. La mesa se calló. La lapicera quedó quieta en el renglón, con la punta sobre la última letra. En la tapa del termo, el café dejó de temblar y la luz de la lámpara estaba fija encima, redonda.
 
 Ella levantó la mano.
 
@@ -218,7 +236,7 @@ Pedro le sacó la tapa vacía de la mano.
 
 Pedro cerró la puerta detrás de él y volvió a la pared. Al rato, Lucía parpadeó.
 
-Sacó del bolsillo del pantalón el cronómetro de su padre, lo miró, miró lo que había anotado en el margen antes de sacarse el guante, y dijo:
+Sacó del bolsillo del pantalón el cronómetro de su padre, lo miró, miró la hora que había anotado en el margen antes de tocar la astilla, y dijo:
 
 —Dos horas y cuarenta y siete minutos.
 
@@ -288,11 +306,17 @@ Ella cerró el cuaderno.
 
 —Ya sé. La firmé.
 
-El de la gerencia sacó el teléfono, lo miró y no marcó. Miró a Pedro.
+El de la gerencia levantó el teléfono de la pared y pidió por el asesor del lote.
 
-—¿Y el señor es…?
+—Doctor, la faja de la S-114 está cortada. La doctora está acá. —Colgó—. ¿El señor viene con usted?
 
-Pedro no alcanzó a contestar. Un hombre mayor, de anteojos, venía por el pasillo, del lado de la escalera, con un paraguas cerrado que goteaba. Se paró al lado de Pedro. Desde la puerta miró la faja y después a Lucía. A Pedro lo miró último: el termo, la campera cerrada hasta el cuello.
+Pedro no alcanzó a contestar. Por el pasillo venía un hombre de campera roja, derecho a la sala. El de la gerencia salió a la puerta antes de que llegara.
+
+—Vos no podés entrar. Ya sabés.
+
+El de la campera roja buscó a Lucía con los ojos. Ella miraba la faja, y él se fue por donde había venido.
+
+Diez minutos después llegó un hombre mayor, de anteojos, del lado de la escalera, con un paraguas cerrado que goteaba. Se paró al lado de Pedro. Desde la puerta miró la faja y después a Lucía. A Pedro lo miró último: el termo, la campera cerrada hasta el cuello.
 
 —¿Y el señor?
 
@@ -318,13 +342,7 @@ Lucía apretó el cuaderno contra el pecho. Detrás de ellos, el de la gerencia 
 
 —Vamos —dijo Pedro.
 
-Ella se levantó. Al primer paso se le fue el cuerpo para un costado, y Pedro le ofreció el brazo.
-
-—Puedo sola.
-
-—Ya sé.
-
-Lo tomó. Pasaron al lado del doctor, que no les dijo nada, y salieron por el pasillo.
+Ella se levantó. Al primer paso se le fue el cuerpo para un costado. Pedro le ofreció el brazo, y ella lo tomó. Pasaron al lado del doctor, que no les dijo nada, y salieron por el pasillo.
 
 Pedro eligió la puerta del frente. Salieron del pabellón, cruzaron el estacionamiento bajo la lluvia, a la vista de todas las ventanas, y fueron caminando hasta la garita. El gendarme de la mañana era otro. Le alcanzó la planilla de la noche y le señaló el renglón.
 
