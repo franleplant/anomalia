@@ -124,7 +124,7 @@
 >
 > Centro Atómico Bariloche, de noche, 3/5. La mesa de la bomba de vacío.
 >
-> Contacto: la palma desnuda sobre la astilla de H-9.
+> Contacto: la palma desnuda sobre la astilla de J. Freire.
 >
 > Pedido: medirla.
 >

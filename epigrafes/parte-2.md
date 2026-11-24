@@ -88,4 +88,4 @@
 >
 > Todos los que cruzan a la isla piden ver el pozo. Se paran en el borde del hormigón y miran para abajo.
 >
-> Lo llené yo, en marzo del 51. Para qué, no lo escribo ni aquí.
+> Lo llené yo, en marzo del 51.
