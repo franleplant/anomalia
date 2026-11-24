@@ -1,8 +1,8 @@
 # El caballero de mayo
 
-El cajón de los pañuelos había quedado entreabierto. Entre la lana blanca asomaba el reloj de bolsillo de Anselmo, con la tapa de níquel cerrada y el tiento enrollado encima, y debajo del reloj, un papel doblado en tres. En el banco de la ventana dormía la Chola, contra el vidrio empañado.
+El cajón de los pañuelos había quedado entreabierto. Adentro asomaba el reloj de bolsillo de Anselmo, el de tapa de níquel, y debajo, un papel doblado en tres. En el banco de la ventana dormía la Chola, contra el vidrio empañado.
 
-Tomás oyó pasos en el camino de piedras y cerró el cajón con la cadera. Era el vecino del bote. Subía con la gorra mojada de niebla y no quiso pasar.
+Tomás oyó pasos en el camino de piedras y cerró el cajón con la cadera. Era el vecino del bote, con la gorra mojada de niebla. No quiso pasar.
 
 —Me pararon en el pueblo —dijo desde la puerta—. Que mañana viene el caballero de mayo. A la tarde.
 
@@ -10,25 +10,25 @@ Tomás oyó pasos en el camino de piedras y cerró el cajón con la cadera. Era 
 
 —Eso dijeron. Que le avisara, nomás.
 
-Tomás le ofreció un mate. El vecino tenía el bote atado de una sola amarra y se fue por donde había venido.
+Tomás le ofreció un mate, pero el vecino tenía el bote atado de una sola amarra.
 
-El primer domingo del mes la loza había quedado en la mesa hasta la noche, y después varios días más, con las masas tapadas, hasta que Tomás la guardó. Ahora la bajó otra vez del aparador, pieza por pieza, y la lavó en el agua caliente de la pava. A la taza del visitante le faltaba el platito. El de esa taza estaba partido en dos, y los pedazos seguían en el aparador, uno encima del otro. Le puso uno de los de diario, blanco, que no hacía juego.
+Bajó otra vez la loza del aparador y la lavó con el agua de la pava. El platito de la taza del visitante seguía en dos pedazos, al fondo del estante. Le puso uno de diario, blanco, que no hacía juego.
 
 —Usted mañana se porta —le dijo a la Chola—. Nada de subirse a la mesa, ¿cierto? Viene gente.
 
 La Chola se acomodó contra el vidrio.
 
-A la noche puso los relojes en hora con los pitidos de la radio. El de pared, el de su padre, estaba en hora. El de la cocina, el que él había corrido a la tarde hasta donde le decía el cuerpo, se había atrasado más que nunca. Con ese reloj descolgado se acordó de un mayo, uno solo: el del visitante que bajó por la huella con el brazo enyesado hasta el hombro. Tomás le había partido las masas en pedacitos, en el platito de esa taza, y el hombre se las comió de a una, con la izquierda, y le dio las gracias. Todos habían llegado por tierra, a caballo los primeros y después en auto. Ninguno había venido por el agua, que era por donde Tomás miraba.
+A la noche descolgó el reloj de la cocina para esperar los pitidos de la radio. Se había atrasado más que nunca. Con el reloj en la mano se acordó de un mayo, uno solo: el del visitante que bajó por la huella con el brazo enyesado hasta el hombro. Tomás le había partido las masas en pedacitos, en el platito de esa taza, y el hombre se las comió de a una, con la izquierda. Todos habían llegado por tierra. Ninguno había venido por el agua, que era por donde Tomás miraba.
 
 Lo de abajo de la ladera se acordaba de ese mayo, quizá mejor que él. Se acordaba de todos: del brazo enyesado y de la mano que partió las masas, y de las otras manos, las del cincuenta y dos, cada una con su dueño. Setenta y tres años alguien había bajado a ver si el viejo se iba olvidando.
 
 Se acostó. En el borde del sueño oyó la voz del muchacho alemán, la de la cámara, que le pedía en su idioma lo mismo que aquella noche: *Hilfe*. Era la voz sola.
 
-Tomás se levantó a oscuras. Abrió el cajón de los pañuelos, levantó el reloj de su padre y sacó la carta. En la cocina la dejó sobre la mesa y le puso el azucarero encima. Una punta del papel quedó afuera, del lado de la silla del visitante. No la entró.
+Tomás se levantó a oscuras y sacó la carta de debajo del reloj de su padre. En la cocina la dejó sobre la mesa y le puso el azucarero encima. Una punta del papel quedó afuera, del lado de la silla del visitante. No la entró.
 
 * * *
 
-El domingo golpearon a la hora del té, ni antes ni después. El visitante traía un paquete chico envuelto en papel madera. Le dio la mano con las dos, la izquierda encima, y apretó.
+El domingo golpearon a la hora del té, ni antes ni después. El visitante traía un paquete chico envuelto en papel madera. Le tomó la mano y se la tapó con la otra, tibia, y no se la soltó enseguida. Así le tienen la mano a uno en los velorios.
 
 —Le debo mayo, don Tomás.
 
@@ -74,7 +74,7 @@ Hacía cuarenta años que se lo decía.
 
 —Una mujer joven, que mide todo lo que toca. Si viene, usted la va a reconocer.
 
-Tomás acarició a la gata por el lomo, a favor del pelo. Afuera la niebla había tapado la ladera de enfrente.
+Tomás arrimó la tetera a su lado de la mesa. Afuera la niebla había tapado la ladera de enfrente.
 
 El visitante estiró el brazo hacia el azucarero.
 
@@ -96,9 +96,7 @@ La visita duró hasta que la luz empezó a bajar en la ventana. Hablaron del inv
 
 —Cuando quiere.
 
-—Ahí salió la física, ¿no? Con los marcianos. —Se abrochó el sobretodo—. La gente oyó Huemul y pensó en marcianos. Un circo.
-
-—Hice ruido —dijo el visitante, hacia la pantalla.
+—Ahí salió la física, ¿no? Con los marcianos. —Se abrochó el sobretodo—. La gente oyó Huemul y pensó en marcianos. Un circo. —Miró el vidrio apagado, como si el noticiero siguiera ahí—. Hice ruido —dijo el visitante, hacia la pantalla.
 
 Tomás le abrió la puerta.
 
@@ -116,7 +114,7 @@ Salió sin campera. Bajó el camino de piedras hasta el muelle de tablas, se arr
 
 La volvió a atar. Pasó el cabo alrededor de la bita y lo cerró con un nudo de turista, de dos medios nudos, uno encima del otro. Su padre, cuando veía uno en un muelle, se lo hacía deshacer. No lo deshizo.
 
-Subió a la casa con las manos rojas. Levantó el azucarero, sacó la carta y la desdobló sobre la mesa. Lo que había escrito el 3 lo leyó dos veces, y no lo tocó. Entre la línea y la posdata había quedado un renglón libre. Buscó la birome en el cajón de la alacena y escribió ahí, despacio, con la letra que le quedaba. La carta quedó así:
+Subió a la casa con las manos rojas. Levantó el azucarero, sacó la carta y la desdobló sobre la mesa. Lo que había escrito el 3 lo leyó dos veces, y no lo tocó. Entre la línea y la posdata había quedado un renglón libre. Buscó la birome en el cajón del aparador y escribió ahí, despacio, con la letra que le quedaba. La carta quedó así:
 
 > 3 de mayo de 2026.
 
