@@ -255,7 +255,8 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | magnetómetro | el magnetómetro | | — | |
 | pronóstico geomagnético | el pronóstico geomagnético | | — | |
 | la Anomalía | la Anomalía | la Anomalía Magnética del Atlántico Sur | cap-03 | mayúscula |
-| Hermanus | Hermanus | estación geomagnética de Sudáfrica | cap-10 | primera vez en cap-10, en boca de Gastón: «Lo de Hermanus me lo sigue mandando mi amigo de allá por correo» (N-5 de `cap-10-v7-continuidad.md`); en el chat de Gastón de cap-22, en minúscula: «el de mi amigo de hermanus»; «04.06 de allá» = 23.06 de Bariloche |
+| Hermanus | Hermanus | estación geomagnética de Sudáfrica | cap-15 | primera vez en cap-15, en boca de Gastón: «cargando lo de Hermanus a mano en la máquina de la biblioteca» (recierre de cap-10, 2026-11-24: la frase de cap-10 salió en v9); en el chat de Gastón de cap-22, en minúscula: «el de mi amigo de hermanus»; «04.06 de allá» = 23.06 de Bariloche |
+| los dos lóbulos | los dos lóbulos; lóbulo | las dos manchas de la Anomalía, la de acá y la del sudoeste de África | cap-10 | en cap-10 solo en la narración, por Lucía: «de lo que Gastón había dicho de los dos lóbulos» (Gastón dice «son dos»); en cap-37, «el lóbulo de allá»; minúscula |
 | Ernesto Olaciregui | Olaciregui (Ernesto) | jefe de la Custodia; mentor de Pedro y padrino de Malena | — | «Pedrito»; «el padrino» en boca de Malena |
 | carallo | *carallo* | palabrota gallega | — | en cursiva |
 | mi hijo | «Mi hijo» | cómo le dice Rosa a Pedro | — | |
@@ -291,7 +292,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Freire, de *La Sonda* | «Freire, de *La Sonda*» | cómo se presentó Malena por teléfono a Lucía el viernes 17 | — | |
 | un señor Freire | «Un señor Freire, por el lote.» | cómo anuncia la central la llamada de Pedro a Lucía, el martes 21 (P-154) | — | |
 | la estación magnética | la estación (magnética) | la de Gastón, en el baúl de su auto | cap-03 | distinta del magnetómetro de mano |
-| nanoteslas | nanoteslas | | cap-10 | en página por primera vez en cap-10 («Esta es la de 32.000 nanoteslas.»); cap-03 no da cifras del campo |
+| nanoteslas | nanoteslas | | cap-22 | en página por primera vez en cap-22, en el chat de Gastón («unos nanoteslas»); cap-03 y cap-10 no dan cifras del campo (recierre de cap-10, 2026-11-24: la línea de 32.000 salió) |
 | el pibe de kelvin | «el pibe de kelvin» | el estudiante del Balseiro, en boca de Gastón | cap-03 | minúscula |
 | el Catedral | el Catedral | el cerro Catedral | — | |
 | el Otto | el Otto | el cerro Otto | — | (ficha de cap-03); **no está en la página de cap-03**: la corrección N-1 de la deriva cambió «bajaba del Otto» por «bajaba de la cordillera» (el Otto queda al este del Centro, `lugares.md` §1) |
@@ -403,7 +404,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la memoria (del video) | la memoria | donde Lucía copia el video del cesio y lo guarda entre dos hojas de la planilla (P-080) | cap-12 | «una memoria»; no confundir con el pendrive de la lista de sesiones (cap-03, cap-05) sin escena |
 | MdP | «MdP» | abreviatura de la planilla de Lucía para Mar del Plata | cap-12 | texto que se repite idéntico: «MdP: 18,8»; *MdS* no está en página (texto archivado) |
 | comandante | «comandante» | como Iriarte llama a Pedro | cap-12 | minúscula; Pedro se presenta «Capitán de navío, retirado.» |
-| la valija del contador | la valija del contador (del grupo) | maletín del contador del grupo de Lucía, «que nadie en el Centro le había reclamado»: el aparato con dial y aguja, la sonda, el audio de clics | cap-12 | la página no dice en qué baúl llegó a Mar del Plata: *traída de Bariloche en el de Pedro* (fila archivada) queda fuera de página (`decisiones.md` 2026-11-13, A-3); sin «Geiger» |
+| la valija del contador | la valija del contador (del grupo) | maletín del contador del grupo de Lucía, «que nadie en el Centro le había reclamado»: el aparato con dial y aguja, la sonda, el audio de clics | cap-10 | en cap-10 sale del Centro con Lucía y la carpeta gris: «la valija del contador del grupo, que nadie le reclamó» (recierre 2026-11-24); se abre en cap-12; la página no dice en qué baúl llegó a Mar del Plata: *traída de Bariloche en el de Pedro* (fila archivada) queda fuera de página (`decisiones.md` 2026-11-13, A-3); sin «Geiger» |
 | el disco de verificación | el disco de verificación | fuente sellada de cesio, «con el trébol para arriba»; «Lo venden por correo.» | cap-12 | sin cifras de actividad en página |
 | Quequén | Quequén | la localidad frente a Necochea | cap-12 | solo en el sello del corralón del cajón |
 | Miramar; la 88 | Miramar; la 88 | el camino de Mar del Sur a Necochea | cap-12 | «la 88», sin «ruta» |
@@ -477,7 +478,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el perito (del juzgado) | «un perito del juzgado» | el que saca fotos de la casa quemada el jueves 23, según el vecino | cap-35 | sin nombre |
 | el perro del vecino | el perro | el del vecino del bote, al que la Chola araña | cap-35 | solo en «Me araña al perro.» |
 | la pelota de goma roja | una pelota de goma roja | la que le dan a Pedro para la mano derecha | cap-35 | — |
-| la defensora (de Lucía) | la defensora | la defensora oficial de Lucía en la causa de mayo («le tocaba la defensoría oficial») | cap-10 | en cap-35: «La defensora le había dicho que hasta el 4 no hablara como física del Centro.» (dato nuevo en página: A-6 de `cap-35-v3-continuidad.md`) |
+| la defensora (de Lucía) | la defensora | la defensora oficial de Lucía en la causa de mayo («Lucía llamó a la defensoría oficial desde la escalera») | cap-10 | en cap-35: «La defensora le había dicho que hasta el 4 no hablara como física del Centro.» (dato nuevo en página: A-6 de `cap-35-v3-continuidad.md`) |
 | V. S. | V. S. | «Vuestra Señoría», en el escrito de Lucía a la jueza | cap-35 | con puntos y espacio; texto que se repite idéntico: «Solicito una sesión con el elemento secuestrado, bajo la custodia que V. S. disponga, para medir, con testigos y por reloj, el tiempo que cuesta cada contacto.» |
 | Lu | «Lu» | Lucía, en boca de Gastón | cap-35 | primera vez: «—Decí algo vos, Lu» |
 | la Comisión de Defensa Nacional | «la Comisión de Defensa Nacional de la Honorable Cámara de Diputados de la Nación» (en la resolución); «la comisión» (narración) | la comisión del Congreso ante la que Pedro cuenta el sobre de 1997, el martes 4/8 | cap-36 | minúscula en la narración; no confundir con «la comisión» de 2003 (cap-03) ni con «la comisión del libro» (cap-11) |

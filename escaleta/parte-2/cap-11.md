@@ -116,7 +116,7 @@ El lector aprende que Javier vio un lugar que no es Huemul ni la Patagonia (aunq
 - **Olaciregui** (cap-07, por teléfono): en persona, con la mano que da con las dos; sin guantes y sin regalo.
 - **La planilla leída** (cap-09), para el escritor: Olaciregui sabe por Ibarra el patrón, los renglones del 19/4 y del 23/4 (este, sin el termómetro; deriva de cap-09 v13, A-3) y que Pedro pidió ver a su padre de muchacho y le costó una hora y diez (deriva de cap-09 v3, A-1); en la vereda no dice nada de lo que averiguó y nunca nombra la planilla.
 - **Lo que Pedro sabe** (deriva de cap-09 v3, A-3, A-5): no sabe el apellido Kreimer; vio en cap-09 lo que su padre tenía delante, y Lucía lo oyó: nadie lo trata como nuevo.
-- **Qué queda dónde después de cap-10**, para el escritor: llegaron en el auto de Pedro; el de Lucía quedó en la cabaña; en el bolso de ella, el guante de Ibarra en la bolsa del pan, la planilla, el cuaderno y la carpeta gris. Nada de esto se repasa en página.
+- **Qué queda dónde después de cap-10**, para el escritor: llegaron en el auto de Pedro; el de Lucía quedó en la cabaña; en el bolso de ella, el guante de Ibarra en la bolsa del pan, la planilla y los dos papeles (la nota del padre y el dorso de la resolución); la carpeta gris y la valija del contador del grupo llegan a Mar del Plata fuera de página y no van en el bolso (deriva de cap-10 v11, A-5). Nada de esto se repasa en página.
 
 ## Exposición
 1. **NECESARIO:** Javier describe un lugar con dunas, niebla y cadenas. Vía: diálogo (el viejo) y la nota de Lucía.
