@@ -10,7 +10,7 @@
 >
 > 5/7, 03.40. Levantado, descalzo, con la mano en la puerta del ropero. Dijo: la caja. Lo acostamos entre dos.
 
-Había volado el sábado desde Bariloche porque su padre pedía la caja. El avión de vuelta salía esa tarde, y Lucía esperaba lo que él pudiera traer, sin saber qué. Del aeropuerto había ido derecho al café de los retirados del puerto. El mozo le dijo que Basualdo no venía desde que le sacaron el pase, y Pedro pagó el café y no dejó recado. A la noche cortó el repollo y puso el caldo. La cuota de junio de Los Tilos iba a salir de la escritura, que no se hizo: el escribano pedía un certificado de que el señor estaba en condiciones.
+La cuota de junio de Los Tilos iba a salir de la escritura, que no se hizo: el escribano pedía un certificado de que el señor estaba en condiciones.
 
 Rosa le dio vuelta el cuaderno sobre el mostrador del office para que Pedro lo leyera derecho. Él tenía todavía en la mano la olla del caldo.
 
@@ -50,17 +50,15 @@ Pedro hizo la cuenta mientras caminaba por el pasillo del fondo. Con esa hora en
 
 La pieza de su padre era la última del pasillo, en planta baja, pegada a la puerta de emergencia: una salida a cada lado, y la cama entre las dos. El radiador golpeteaba debajo de la ventana. Su padre estaba sentado en la silla, vuelta hacia el vidrio, del lado donde quedaba el mar aunque desde ahí no se veía. Tenía puesta la camisa de franela abrochada hasta el cuello y las manos sobre las rodillas. Al oír la puerta se enderezó en la silla.
 
-—cabo.
-
-—Papá.
+—Cabo.
 
 Pedro no pidió el certificado.
 
-—¿Qué hay que leer, papá?
+—Papá. ¿Qué hay que leer?
 
 Su padre levantó la mano derecha y empezó a contar con los dedos, despacio, moviendo los labios sin voz. En la mesa de luz estaba el cancionero del taller, con las tapas de cartulina dobladas. Pedro se lo puso en la mano. Su padre lo apretó contra la camisa, dejó de contar y lo tuvo cerrado, quieto.
 
-Pedro se lo sacó con cuidado y fue al ropero y lo abrió. La caja de lata estaba donde él la había dejado en abril, en el estante de arriba, y tuvo que estirar los brazos para alcanzarla. El viejo la bajaba una vez por año en la casa del Puerto, la tenía un rato delante, cerrada, y la volvía a subir. Pedro la puso sobre la cama, al alcance de la silla. Su padre miraba arriba, al estante vacío.
+Pedro se lo sacó con cuidado, bajó la caja de lata del ropero y la puso sobre la cama, al alcance de la silla. Su padre miraba arriba, al estante vacío.
 
 Rosa había venido detrás y estaba en la puerta, con el cuaderno contra el delantal. Pedro tocó el teléfono en el bolsillo del pantalón y lo dejó ahí. Desde junio sabía que se lo leían.
 
@@ -76,7 +74,7 @@ La primera vez la pantalla entendió una suela de zapato, y Rosa se tapó la boc
 
 Y debajo: «Leer. Alguien tiene que leer».
 
-Pedro sacó el recibo del bolsillo de adentro de la campera. Lo llevaba ahí desde abril, doblado en cuatro y gastado en los dobleces. Lo abrió sobre la colcha, al lado del teléfono de Rosa, con la firma torcida para arriba. Rosa se inclinó a leer la pantalla.
+Pedro sacó el recibo del bolsillo de adentro de la campera, doblado en cuatro y gastado en los dobleces. Lo abrió sobre la colcha, al lado del teléfono de Rosa, con la firma torcida para arriba. Rosa se inclinó a leer la pantalla.
 
 —Alguien tiene que leer —dijo—. ¿Leer qué? Si el diario ya no lo quiere. Los domingos se lo leo yo, los títulos, y me dice que me calle.
 
@@ -108,13 +106,13 @@ La mano no se movió. Pedro esperó a que el viejo volviera la cara y, cuando vo
 
 Levantó el manual de abajo de la mano. Su padre no lo soltó: la mano vino con el libro, apoyada en el borde, y siguió ahí cuando Pedro se lo puso sobre las rodillas.
 
-Pesaba demás. En la Escuela Naval, Pedro había llevado el suyo en el bolsillo todos los años de cadete. Este tenía el doble de lomo. Abrió la tapa. Las primeras hojas eran las tablas de banderas: los colores planos, el gallardete, la letra de cada una al costado. Pasó hacia el medio y el libro no se abrió. Las hojas venían de a bloque, apretadas, y el lomo no cedía. Fue a la contratapa. Las últimas hojas también eran tablas de banderas.
+Pesaba demás. En la Escuela Naval, Pedro había llevado el suyo en el bolsillo todos los años de cadete. Este tenía el doble de lomo. Abrió la tapa. Las primeras hojas eran las tablas de banderas. Pasó hacia el medio y el libro no se abrió. Las hojas venían de a bloque, apretadas, y el lomo no cedía. Fue a la contratapa. Las últimas hojas también eran tablas de banderas.
 
 Y en la contratapa había una costura.
 
 Una imprenta cose por el lomo, de adentro, y la costura no se ve. Esta pasaba por el cartón de la contratapa, de afuera, a puntadas parejas y apretadas, con un hilo grueso y oscuro que brillaba de cera. Iba de arriba abajo a un dedo del lomo. La había hecho una mano, con tiempo.
 
-Pedro tenía la navaja en el bolsillo del pantalón, la de siempre, la que usaba para el pan y para los cabos. La sacó y la abrió con el pulgar.
+Pedro sacó la navaja, la que usaba para el pan y para los cabos, y la abrió con el pulgar.
 
 —Ya pasó la hora, don Pedro.
 
@@ -134,29 +132,27 @@ Rosa estaba en la puerta con el teléfono de las flores en la mano. Miró la nav
 
 Rosa no marcó. Se apoyó en el marco con el teléfono contra el delantal, a mirar.
 
-Si adentro no había nada, iba a romper delante de su padre el libro que el viejo bajaba una vez por año, y no iba a haber manera de coserlo de nuevo. Pedro apoyó la mano sobre la tapa, al lado de la de su padre, abierta también. Su padre lo miró a él.
+Si adentro no había nada, iba a romper delante de su padre un libro que nadie iba a poder coser de nuevo. Pedro apoyó la mano sobre la tapa, al lado de la de su padre, abierta también. Su padre lo miró a él.
 
 —*Meu fillo*. —Sacó la mano y la puso sobre la rodilla.
 
-Pedro metió la punta de la navaja debajo del primer punto. El hilo no cedía: era más duro que el cartón, y el cartón se abrió un poco alrededor de la hoja antes de que el hilo saltara. Su padre movió la mano sobre la rodilla. Pedro sacó la navaja, la puso más chata, casi acostada contra la tapa, y cortó el segundo. Iba punto por punto, sin tirar del hilo para no rajar el cartón, y a cada punto el hilo cortado se encogía un poco, duro. Era hilo de velas. Lo conocía de la banquina: su abuelo remendaba con ese, encerado a mano con un pan de cera que llevaba en el bolsillo, y a los chicos que lo tocaban les pegaba en los dedos.
+Pedro metió la punta de la navaja debajo del primer punto. El hilo no cedía: era más duro que el cartón, y el cartón se abrió un poco alrededor de la hoja antes de que el hilo saltara. Su padre movió la mano sobre la rodilla. Pedro retiró la navaja, la puso más chata, casi acostada contra la tapa, y cortó el segundo. Iba punto por punto, sin tirar del hilo para no rajar el cartón. Era hilo de velas, el de los remiendos de su abuelo en la banquina.
 
-El último punto cedió. Pedro levantó la contratapa y la tabla de banderas que venía pegada a ella, y debajo no había más tablas.
+El último punto cedió. Pedro levantó la contratapa y la tabla de banderas que venía pegada a ella.
 
 Había hojas cuadriculadas, sin tapas, dobladas al medio, cosidas por el doblez al cuerpo del manual con el mismo hilo. Eran muchas. Estaban escritas a lápiz, de borde a borde, con una letra de puntas que él no sabía leer. A la izquierda había horas; al lado, posiciones, con sus grados y sus minutos, una debajo de la otra. Eran las columnas de un cuaderno de navegación.
 
-El lápiz se había gastado en el doblez de cada hoja y se leía entero en el medio de cada mitad. Arriba de una columna, entre letras que no entendía, había una palabra que sí: «Juni». Debajo venían los días, en números, en orden. El recibo de su padre era de julio. El canto de la primera hoja estaba chamuscado, marrón y quebradizo, y un pedacito se le quedó en la yema del dedo. Pedro buscó la última. El canto de la última también.
+Arriba de una columna, entre letras que no entendía, había una palabra que sí: «Juni». Debajo venían los días, en números, en orden. El recibo de su padre era de julio. El canto de la primera hoja estaba chamuscado, marrón y quebradizo, y un pedacito se le quedó en la yema del dedo. Pedro buscó la última. El canto de la última también.
 
 Su padre miraba las hojas. Tenía la boca entreabierta y respiraba por ella, corto.
 
 —Este no lo quemé —lo dijo claro, en el tono de los partes.
 
-—¿Quién te lo dio, papá?
-
-—Papá. ¿Qué es esto?
+—¿Quién te lo dio, papá? —Pedro le acercó la primera hoja—. ¿Qué es esto?
 
 —Hay que entrar el bote —dijo su padre, y se fue adonde se iba. Las manos le quedaron sobre las rodillas, quietas. Pedro le apoyó la suya en el hombro, sobre la franela, y se la dejó ahí.
 
-En la puerta, Rosa había guardado el teléfono. Tenía el cuaderno abierto contra el marco y escribía en verde, de pie, con la letra apurada de las entradas de noche.
+En la puerta, Rosa escribía en verde, de pie, con el cuaderno abierto contra el marco.
 
 —¿Qué quemó? —preguntó, con la birome en el papel.
 
@@ -178,15 +174,15 @@ Ella fue y volvió con uno a cuadros, planchado. Pedro puso las hojas en el medi
 
 * * *
 
-Pedro se sentó en el sillón del rincón de la sala común, con la campera puesta encima de la camisa abrochada hasta arriba, y sacó el recibo. Lo desdobló sobre la rodilla. El cuaderno estaba ahora debajo de su camisa, y el repasador se le corría un poco cada vez que respiraba hondo.
+Pedro se sentó en el sillón del rincón de la sala común y desdobló el recibo sobre la rodilla. Debajo de la camisa, el repasador se le corría cada vez que respiraba hondo.
 
-En 1997, él había llevado en mano un sobre cerrado desde Mar del Plata hasta un despacho del Centro Atómico Bariloche. No preguntó qué había adentro. El doctor le ofreció café. Pedro no lo tomó, porque quería hacer la ruta antes de que oscureciera, y firmó la constancia de entrega donde le indicaron.
+En 1997, él había llevado en mano un sobre cerrado desde Mar del Plata hasta un despacho del Centro Atómico Bariloche. No preguntó qué había adentro. El doctor le ofreció café. Pedro no lo tomó y firmó la constancia de entrega donde le indicaron.
 
 Arriba de la raya donde él firmó iba el nombre del que recibía. Lo había leído para firmar y lo había dejado en la ruta, con el resto del viaje. El viernes, en la mesa de la cabaña, Lucía dijo un apellido, y él lo oyó como el del hombre que le había dirigido la tesis a ella, nada más. Ahora el apellido volvió a su lugar sobre la raya, escrito a máquina: Kreimer.
 
 Con el apellido vino la cara. Era el hombre de anteojos que en mayo, en el pasillo del Centro, estaba con el paraguas goteando en la puerta de la sala y había dicho que lo dejaran a él. En 1997 tenía el pelo oscuro y estaba del otro lado de un escritorio, con un café para Pedro.
 
-Se quedó quieto en el sillón el tiempo que Rosa tardó en servir la merienda de la fila de adelante, taza por taza, con una palabra para cada uno. A la señora del perro le dijo algo en guaraní, y la señora se rio con la taza en el aire. Rosa, al terminar, vino con el cuaderno abierto y se lo mostró de pie, al pasar, con la birome verde todavía destapada.
+Se quedó quieto en el sillón el tiempo que Rosa tardó en servir la merienda de la fila de adelante, taza por taza, con una palabra para cada uno. Rosa, al terminar, vino con el cuaderno abierto y se lo mostró de pie, al pasar, con la birome verde todavía destapada.
 
 «5/7, 16.40. Duerme solo».
 
@@ -222,7 +218,11 @@ Rosa lo alcanzó en el pasillo, cuando salía. Él ya tenía la campera cerrada 
 
 —Si viene alguien a preguntar por lo que dijo él, un señor amable que trae algo para las enfermeras, usted no sabe nada.
 
-—Yo anoto lo que dice él. No lo que preguntan los demás. Con este frío no se viaja.
+—¿Don Ernesto? ¿El de los alfajores?
+
+—Ese.
+
+—Pero si es el único que pregunta cómo duerme. —Rosa levantó la voz, y la chica de la recepción se dio vuelta—. Usted me pide que le mienta a ese señor, y se va con lo de él debajo de la camisa. Yo anoto lo que dice él. No lo que preguntan los demás. Con este frío no se viaja.
 
 —Voy en micro. Tiene calefacción.
 
@@ -230,19 +230,21 @@ Rosa lo alcanzó en el pasillo, cuando salía. Él ya tenía la campera cerrada 
 
 —Y frazada —dijo Pedro—. Dormí en camarotes peores, y con mar de proa.
 
-—El caldo se lo dejo —dijo Pedro, mientras Rosa le acomodaba el cuello de la campera con las dos manos—. Para él.
+—En los camarotes usted tenía veinte años. —Rosa le acomodó el cuello de la campera con las dos manos.
+
+—El caldo se lo dejo —dijo Pedro—. Para él.
 
 —Se lo guardo para cuando vuelva, mi hijo.
 
-—Lo de junio, don Pedro —le dijo la chica de la recepción.
+—Lo de junio, don Pedro —le dijo la chica de la recepción, con la carpeta de las cuotas abierta.
 
 —Esta semana.
 
 Afuera ya era de noche. En la vereda sacó el teléfono, lo apagó y lo guardó apagado en el bolsillo del pantalón. Para el que lo seguía, el teléfono se terminaba en la puerta de Los Tilos. Desde la esquina, por el costado del edificio, se veía la ventana de la pieza del fondo con la luz del pasillo detrás, y contra el vidrio el respaldo de la silla, vuelta del lado del mar.
 
-En la terminal sacó pasaje para el micro de la noche a Retiro, y en la ventanilla le pidieron el documento. La chica copió el número. El nombre quedaba en la lista de pasajeros; el teléfono, no. De Retiro iba a ir a Aeroparque, y de ahí, en el primer avión de la mañana, a Bariloche. Había un teléfono público al lado de la ventanilla. Lo miró y siguió de largo.
+En la terminal sacó pasaje para el micro de la noche a Retiro; de ahí, el primer avión de la mañana a Bariloche. La chica de la ventanilla copió el número del documento. El nombre quedaba en la lista de pasajeros, y el teléfono no. Al lado había un teléfono público, y Pedro siguió de largo.
 
-El micro tomó la ruta 2 de noche cerrada. Pedro armó la primera frase que le iba a decir a Lucía y le fue sacando datos hasta que quedó corta. Cuando apagaron las luces del pasillo y el hombre del asiento de al lado se durmió contra el vidrio, Pedro prendió la luz de lectura. Se desabrochó un botón y tiró del repasador hasta tener una punta afuera. Abrió un doblez. Tomó la primera hoja por el borde sano y la sacó a medias, sin desdoblarla del todo.
+El micro tomó la ruta 2 de noche cerrada. Pedro armó la primera frase que le iba a decir a Lucía y le fue sacando datos hasta que quedó corta. Cuando apagaron las luces del pasillo, Pedro prendió la luz de lectura. Se desabrochó un botón y tiró del repasador hasta tener una punta afuera. Abrió un doblez. Tomó la primera hoja por el borde sano y la sacó a medias, sin desdoblarla del todo.
 
 La letra de puntas seguía siendo de otro. Las columnas de horas bajaban por el margen. Entre dos de ellas, en el medio de la hoja, había dos palabras que no eran de esa letra. Mayúsculas de imprenta, apretadas contra el papel hasta marcarlo, y subrayadas dos veces.
 

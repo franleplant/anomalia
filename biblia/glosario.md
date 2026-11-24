@@ -126,7 +126,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | poder general amplio | poder general amplio de administración y disposición | el poder de 2021 de Javier a Pedro | — | «el poder» |
 | la pieza de Javier | la pieza de Javier | en Los Tilos | — | |
 | *deck* | el *deck* (de Los Tilos) | | — | en cursiva |
-| la señora Elvira | la señora Elvira; «la señora del perro» | residente de Los Tilos; pide el perro todos los días, «y el perro se le murió en el ochenta»; Rosa le habla en guaraní | cap-24 | sin apellido; minúscula en «señora» (`decisiones.md`, deriva de cap-24 v1, A-7) |
+| la señora Elvira | la señora Elvira; «la señora del perro» | residente de Los Tilos; pide el perro todos los días, «y el perro se le murió en el ochenta» | cap-24 | sin apellido; minúscula en «señora» (`decisiones.md`, deriva de cap-24 v1, A-7) |
 | la pieza doce | la pieza doce; «el de la pieza doce» | residente de Los Tilos que en marzo pasó una noche sin la médica y «no caminó más» | cap-24 | número en letras; sin nombre |
 | la médica de guardia | la médica de guardia; «la doctora» (Rosa) | médica de Los Tilos, joven, con el estetoscopio colgado del cuello | cap-24 | sin nombre; minúscula |
 | la recepcionista de Los Tilos | la recepcionista; «la chica» | la de la recepción, frente a la pantalla; «Lo de junio, don Pedro.» | cap-24 | sin nombre; minúscula |
@@ -257,7 +257,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la Anomalía | la Anomalía | la Anomalía Magnética del Atlántico Sur | cap-03 | mayúscula |
 | Hermanus | Hermanus | estación geomagnética de Sudáfrica | cap-15 | primera vez en cap-15, en boca de Gastón: «cargando lo de Hermanus a mano en la máquina de la biblioteca» (recierre de cap-10, 2026-11-24: la frase de cap-10 salió en v9); en el chat de Gastón de cap-22, en minúscula: «el de mi amigo de hermanus»; «04.06 de allá» = 23.06 de Bariloche |
 | los dos lóbulos | los dos lóbulos; lóbulo | las dos manchas de la Anomalía, la de acá y la del sudoeste de África | cap-10 | en cap-10 solo en la narración, por Lucía: «de lo que Gastón había dicho de los dos lóbulos» (Gastón dice «son dos»); en cap-37, «el lóbulo de allá»; minúscula |
-| Ernesto Olaciregui | Olaciregui (Ernesto) | jefe de la Custodia; mentor de Pedro y padrino de Malena | — | «Pedrito»; «el padrino» en boca de Malena |
+| Ernesto Olaciregui | Olaciregui (Ernesto); «Don Ernesto» (Rosa) | jefe de la Custodia; mentor de Pedro y padrino de Malena; en Los Tilos, «el de los alfajores» | — | «Pedrito»; «el padrino» en boca de Malena; «¿Don Ernesto? ¿El de los alfajores?» (Rosa, cap-24: primera vez que «Ernesto» está en página, P-517), con «Don» en mayúscula al abrir pregunta |
 | carallo | *carallo* | palabrota gallega | — | en cursiva |
 | mi hijo | «Mi hijo» | cómo le dice Rosa a Pedro | — | |
 | Afirmativo | «Afirmativo.» | Pedro, en broma | — | |

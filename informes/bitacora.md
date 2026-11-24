@@ -405,3 +405,5 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-11-24 07:15 · cap-23: cerrado con v20 (2704 palabras)
 - 2026-11-24 07:27 · corrida parcial: se cortó en un punto seguro para no pasar el tope de agentes (781 usados). Relanzar con los mismos args.
 - 2026-11-24 07:27 · corrida parcial alfa desde 1 hasta 30 · 781 agentes · relanzar con los mismos args
+- 2026-11-24 07:28 · inicio alfa desde 1 hasta 30 · estimación ~152 agentes
+- 2026-11-24 07:40 · cap-24: cerrado con v27 (2870 palabras)
