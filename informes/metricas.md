@@ -10,7 +10,7 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 | cap-03 | 2412 | 1.1 | 11.6 | 0.66 | 19.9 | 1.07 | 0.4 | 0.42 | 0.42 | 0.83 | 0.0 | 5 | 210 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, cautelas_1k↑, ref:cautelas_1k↑, ref:mente_1k↓ |
 | cap-04 | 2610 | 1.0 | 11.9 | 0.64 | 17.6 | 1.12 | 0.4 | 0.38 | 0.0 | 0.0 | 0.0 | 4 | 388 | narración | diálogo+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-05 | 3436 | 1.04 | 13.6 | 0.57 | 20.5 | 1.0 | 0.38 | 0.0 | 0.0 | 0.0 | 0.0 | 4 | 374 | diálogo | diálogo+pregunta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
-| cap-06 | 2030 | 1.01 | 14.1 | 0.61 | 33.8 | 0.7 | 0.07 | 0.0 | 0.0 | 0.0 | 0.0 | 3 | 493 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, parrafo_cv↓, dialogo↓, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| cap-06 | 2030 | 1.01 | 14.1 | 0.61 | 33.8 | 0.7 | 0.07 | 0.0 | 0.0 | 0.0 | 0.0 | 3 | 493 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, parrafo_cv↓, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-07 | 3245 | 1.01 | 11.4 | 0.64 | 18.0 | 1.0 | 0.27 | 0.0 | 0.31 | 0.0 | 0.0 | 3 | 533 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-08 | 1827 | 1.14 | 11.4 | 0.57 | 16.6 | 0.98 | 0.31 | 0.0 | 0.0 | 0.0 | 0.0 | 3 | 453 | documento | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-09 | 2114 | 1.11 | 13.4 | 0.63 | 21.3 | 1.12 | 0.27 | 0.47 | 0.0 | 0.0 | 0.0 | 3 | 621 | narración | documento+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:lexico_1k↓, ref:mente_1k↓ |
@@ -38,13 +38,13 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 | cap-31 | 3128 | 1.12 | 13.2 | 0.57 | 19.8 | 1.0 | 0.51 | 0.32 | 0.0 | 0.32 | 0.0 | 4 | 511 | narración | diálogo | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, dialogo↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-32 | 3779 | 0.99 | 13.1 | 0.57 | 31.5 | 0.92 | 0.18 | 0.0 | 0.0 | 0.0 | 0.0 | 3 | 797 | narración | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-33 | 3900 | 1.11 | 12.8 | 0.59 | 28.0 | 0.91 | 0.29 | 0.51 | 0.0 | 0.0 | 0.0 | 3 | 701 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:lexico_1k↓, ref:mente_1k↓ |
-| cap-34 | 4008 | 1.05 | 11.6 | 0.58 | 20.0 | 1.02 | 0.19 | 0.0 | 0.0 | 0.0 | 0.0 | 4 | 321 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| cap-34 | 4244 | 1.12 | 11.6 | 0.59 | 22.8 | 0.97 | 0.17 | 0.0 | 0.0 | 0.24 | 0.0 | 5 | 315 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-35 | 2902 | 0.74 | 12.8 | 0.53 | 22.5 | 0.81 | 0.33 | 0.34 | 0.0 | 0.0 | 0.0 | 4 | 605 | diálogo | narración | ref:oracion_media↓, oracion_cv↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-37 | 4001 | 1.33 | 13.8 | 0.58 | 29.0 | 0.84 | 0.27 | 0.5 | 0.25 | 0.0 | 0.0 | 4 | 412 | diálogo | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:lexico_1k↓, ref:mente_1k↓, extensión>120% |
 | cap-38 | 3070 | 1.28 | 12.8 | 0.59 | 23.2 | 0.91 | 0.18 | 0.33 | 0.33 | 0.0 | 0.0 | 4 | 638 | narración | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓, extensión>120% |
 | cap-99 | 2522 | 1.17 | 12.4 | 0.66 | 27.4 | 0.83 | 0.2 | 0.79 | 0.0 | 0.4 | 0.0 | 2 | 837 | documento | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:lexico_1k↓, ref:mente_1k↓ |
-| **media** | | | 13.0 | 0.61 | 23.76 | 0.96 | 0.28 | 0.25 | 0.1 | 0.17 | 0.03 | | | | | |
-| **σ** | | | 1.53 | 0.04 | 5.6 | 0.1 | 0.11 | 0.36 | 0.17 | 0.27 | 0.1 | | | | | |
+| **media** | | | 13.0 | 0.61 | 23.84 | 0.96 | 0.28 | 0.25 | 0.1 | 0.18 | 0.03 | | | | | |
+| **σ** | | | 1.53 | 0.04 | 5.56 | 0.1 | 0.11 | 0.36 | 0.17 | 0.27 | 0.1 | | | | | |
 | **referencia humana** | | | 24.8 | 0.58 | 122.5 | 0.53 | 0.0 | 1.17 | 1.17 | 0.0 | 3.5 | | | | | |
 
 ## Léxico del §1.2 en el libro (más de 8 usos en total es demasiado)
@@ -76,6 +76,7 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 - cap-28: léxico - · cautelas casi×1
 - cap-30: léxico harto×1, consignar×1 · cautelas -
 - cap-31: léxico - · cautelas casi×1
+- cap-34: léxico - · cautelas casi×1
 - cap-37: léxico consignar×1 · cautelas -
 - cap-38: léxico acaso×1 · cautelas -
 - cap-99: léxico - · cautelas parecía×1

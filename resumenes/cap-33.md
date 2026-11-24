@@ -1,6 +1,6 @@
 # cap-33 — La guardia
 
-**POV:** Lucía. Miércoles 22/7/2026, 22:12, a jueves 23, hacia las 02:10 (en página, solo las horas de la planilla: 22.30 a 02.05). Texto: v18 (recierre de la alfa, ítem 34; antes v12 y v6).
+**POV:** Lucía. Miércoles 22/7/2026, 22:12, a jueves 23, hacia las 02:10 (en página, solo las horas de la planilla: 22.30 a 02.05). Texto: v22 (alfa, ítem 34; antes v18, v12 y v6).
 
 ## Qué pasa
 1. **Las ofertas.** Ibarra grita eslingas; Pedro, desde el agua: «Esto se saca desde abajo, de día y con buzos.» La faja resbala; se apaga el generador. Malena: «Perdí cuatro minutos»; filma de costado. Tres voces encimadas: Olaciregui (Alabama, «Ni una jueza.», Raúl rehabilitado, Kreimer firma), Caroline, «la nieta de Pfister», desde la lancha de Wade (Huntsville), Ismael (el Descenso). Lucía reconoce en Olaciregui la voz del «Ya está» de 1984 y lee la oferta para sí. «—No —le dijo a Olaciregui.»

@@ -16,7 +16,7 @@ Malena estaba en el borde del bosque, con el teléfono alzado hacia su padre, ig
 
 —Fijate la hora en el teléfono.
 
-—Perdí cuatro minutos —dijo Malena, con el teléfono bajo y la vista en la pantalla.
+—Perdí cuatro minutos —dijo Malena, con el teléfono bajo.
 
 —Filmalo de costado. Y no lo mirés a él: mirá la pantalla.
 
@@ -70,7 +70,7 @@ Nadia, Gastón, Dekker y Facundo habían llegado a la orilla con las mantas. La 
 
 —Se quiere que no se mueva. Nada más.
 
-Lucía sacó el croquis de abajo de la campera. Caminó desde la orilla hacia la playa contando los pasos en voz baja, con los ojos en el papel, como en la cámara. Donde se le terminó la cuenta había una piedra blanca de cuarzo, del tamaño de una cabeza, con nieve en la curva de arriba.
+Lucía sacó el croquis de abajo de la campera. Caminó desde la orilla hacia la playa contando los pasos en voz baja, como en la cámara. Donde se le terminó la cuenta había una piedra blanca de cuarzo, del tamaño de una cabeza, con nieve en la curva de arriba.
 
 —Hasta la piedra blanca —dijo—. Los fuegos y los que vuelvan, de acá para adentro. Facundo: tres fuegos.
 
@@ -130,7 +130,7 @@ La teniente subía por los tablones con los dos peregrinos detrás. Olaciregui d
 
 Gastón escribió apoyado en la rodilla. Ya había otro fuego prendido, y Facundo estaba en el tercero.
 
-Dekker entró al agua con la cara torcida por el frío. Se le cortó el aire y lo recuperó. Apoyó la palma al lado de la de ella y cerró los ojos.
+Dekker entró al agua con la cara torcida por el frío. Se le cortó el aire y lo recuperó. Apoyó la palma al lado de la de ella.
 
 —Ya —dijo.
 
@@ -196,7 +196,7 @@ Del otro lado del fuego, una chica envuelta en una manta le hablaba a Nadia, que
 
 Los demás que habían vuelto contaban otra cosa, todos la misma: una chica sin pelo que decía nombres. Dekker, envuelto hasta las orejas junto al segundo fuego, también: «La del protocolo. La del cartón». Lucía le pidió el lápiz a Gastón. Al pie de su propia salida escribió, con la letra torcida por el temblor: «Muchacho con farol, rompiente».
 
-Se paró con la manta sobre los hombros. Las rodillas tardaron en sostenerla. Se sentó en una piedra dentro del radio, de espaldas al casco, con la planilla sobre las piernas, y desde ahí volvió a dar los turnos en voz alta, uno por uno, hasta que cada uno le contestó. Escribió la hora de un cambio y se le fue lo que venía después. Cuando volvió a la hoja, la de Cosquín le estaba diciendo algo desde el fuego, y por cómo lo decía no era la primera vez.
+Se echó la manta sobre los hombros. Las rodillas tardaron en sostenerla. Se sentó en una piedra dentro del radio, de espaldas al casco, con la planilla sobre las piernas, y desde ahí volvió a dar los turnos en voz alta, uno por uno, hasta que cada uno le contestó. Escribió la hora de un cambio y se le fue lo que venía después. Cuando volvió a la hoja, la de Cosquín le estaba diciendo algo desde el fuego, y por cómo lo decía no era la primera vez.
 
 La lancha de Caroline había varado de proa en el canto rodado, fuera de la piedra blanca. Caroline bajó y cruzó la franja hasta el agua, con el americano detrás. En la orilla se sacó el guante de la mano derecha. Entró al lago hasta la cintura con el abrigo puesto y apoyó la palma desnuda en el casco, del otro lado del peregrino de barba que tenía el turno.
 
@@ -214,7 +214,7 @@ Pedro estiró la mano derecha hacia el mate que le ofrecía la de Cosquín y no 
 
 «00.44 P. F. vuelve. 2 h 20. Mano der. no cierra».
 
-Funes bajó del borde del bosque con la mochila a la espalda y el arma colgada, y se metió en el lago con las botas puestas. Se paró detrás de Nadia, que terminaba su turno.
+Funes bajó del borde del bosque con la mochila a la espalda y el arma colgada, y se metió en el lago con las botas puestas. Llegó por detrás de Nadia, que terminaba su turno.
 
 —Funes —dijo Lucía.
 
@@ -224,7 +224,7 @@ El peregrino que entraba apoyó la palma y pidió. Nadia soltó, y en ese instan
 
 —Osvaldo —dijo Olaciregui, sin levantar la voz, cuando Kreimer se levantó de su lado con el portafolios cerrado—. La lapicera.
 
-Kreimer cruzó la franja, se paró junto a la piedra blanca y dejó la lapicera encima, acostada en la nieve. Se sacó los anteojos y los guardó en el saco. Entró al agua con el traje puesto, agarrándose de las piedras con una mano, y apoyó la palma al lado de la de Gastón, que tenía el turno. Lucía bajó la vista a la planilla antes de que él la buscara.
+Kreimer cruzó la franja y dejó la lapicera sobre la piedra blanca, acostada en la nieve. Se sacó los anteojos y los guardó en el saco. Entró al agua con el traje puesto, agarrándose de las piedras con una mano, y apoyó la palma al lado de la de Gastón, que tenía el turno. Lucía bajó la vista a la planilla antes de que él la buscara.
 
 —Soltá —le dijo ella.
 
@@ -232,13 +232,13 @@ Kreimer cruzó la franja, se paró junto a la piedra blanca y dejó la lapicera 
 
 Caroline volvió poco después, de golpe, con un temblor que le sacudía los hombros. Tenía el guante en la mano y lo miró como si fuera de otro. No se lo puso. Vio al americano a su lado, quieto, mirando el casco, y esperó sentada en el canto rodado a que volviera. Cuando terminó el turno de Kreimer, lo sacaron con el saco chorreando y lo acostaron junto al segundo fuego.
 
-Funes y Nadia volvieron a la par. Funes se tocó el bolsillo, oyó a Nadia decir «la chica de los nombres» y volvió solo al borde del bosque. Al rato el americano empezó a masticar otra vez. Caroline se paró, y los dos fueron hasta la lancha. El motor arrancó y se fue apagando hacia la boca del Brazo.
+Funes y Nadia volvieron a la par. Funes se tocó el bolsillo, oyó a Nadia decir «la chica de los nombres» y volvió solo al borde del bosque. Al rato el americano empezó a masticar otra vez. Él y Caroline fueron hasta la lancha. El motor arrancó y se fue apagando hacia la boca del Brazo.
 
 * * *
 
 Después de la lancha de Wade, la noche se volvió turnos. Cada uno que salía volvía antes que el anterior, y cada vez costaba más encontrar quién entrara. Lucía tenía que pedir cada turno con nombre y apellido, y repetirlo.
 
-Ismael entró a su turno con la campera de jean sobre la túnica. Se paró al lado del peregrino que sostenía, con el agua a la cintura, y le acercó al casco dos dedos.
+Ismael entró a su turno con la campera de jean sobre la túnica. Avanzó hasta el peregrino que sostenía, con el agua a la cintura, y le acercó al casco dos dedos.
 
 —La palma entera —le dijo Lucía desde su piedra.
 
@@ -260,17 +260,17 @@ Buscó a la teniente entre los fuegos.
 
 —¡Medina, el motor!
 
-La teniente ya corría hacia la lancha del vecino, amarrada en la orilla del lado de adentro de la piedra blanca. Dekker y dos peregrinos levantaron al primer ausente de la punta y lo pasaron por la borda. Pedro se paró junto al fuego y agarró a otro de los tobillos con el brazo derecho doblado, porque la mano no le cerraba. Malena no sacó la palma del casco. Pedro la vio. Soltó los tobillos del ausente y fue hacia el agua.
+La teniente ya corría hacia la lancha del vecino, amarrada en la orilla del lado de adentro de la piedra blanca. Dekker y dos peregrinos levantaron al primer ausente de la punta y lo pasaron por la borda. Pedro dejó el fuego y agarró a otro de los tobillos con el brazo derecho doblado, porque la mano no le cerraba. Malena no sacó la palma del casco. Pedro la vio. Soltó los tobillos del ausente y fue hacia el agua.
 
 —¡Pedro! —le gritó Lucía—. Usted carga. A ella le faltan ocho minutos.
 
-Pedro se paró con el agua en las medias. Volvió a la lancha y agarró al ausente con el otro brazo.
+Pedro frenó con el agua en las medias. Volvió a la lancha y agarró al ausente con el otro brazo.
 
-Tomás no se había movido de la orilla. Se metió al agua con los zapatos puestos. Pasó al lado de Malena sin mirarla y se paró junto a Olaciregui, con el agua a las rodillas.
+Tomás no se había movido de la orilla. Se metió al agua con los zapatos puestos. Pasó al lado de Malena sin mirarla y llegó hasta Olaciregui, con el agua a las rodillas.
 
 —Me acuerdo de todo —le dijo.
 
-Olaciregui tenía los ojos en el casco. Tomás sacó del bolsillo del saco el reloj de su padre, lo abrió y lo tuvo en la mano izquierda, vuelto hacia la ladera.
+Tomás sacó del bolsillo del saco el reloj de su padre, lo abrió y lo tuvo en la mano izquierda, vuelto hacia la ladera.
 
 —Lo saco —dijo Dekker, que volvía de la lancha empapado hasta el pecho.
 
