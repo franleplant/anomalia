@@ -279,7 +279,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | revisión interna | la revisión (interna) | la de la CNEA | cap-05 | «la revisión interna» en boca del de la gerencia; después «la revisión» |
 | LA FÍSICA DE LOS MARCIANOS | «LA FÍSICA DE LOS MARCIANOS» | el título del primer portal que publica la figura 3 (cap-05); el zócalo de la tele, si una ficha lo usa | cap-05 | en mayúsculas, texto que se repite idéntico |
 | la hija del borracho del 97 | «¿La hija del borracho del 97?» | lo que dice un hombre sin nombre delante de la ventanilla de Mesa de Entradas | cap-05 | texto que se repite idéntico; «97» en cifras |
-| Ismael Cejas | Ismael (Cejas) | fundador de la Comunidad del Umbral | — | sin nombre en cap-08, con nombre en cap-15 (fichas); túnica clara (ficha de cap-08); «barba corta, mantel de crochet» es del texto archivado |
+| Ismael Cejas | Ismael (Cejas) | fundador de la Comunidad del Umbral | cap-15 | sin nombre en cap-08, con túnica clara, «detrás de un mantel de crochet»; en cap-15, «el hombre del mantel de crochet» y «Ismael», sin apellido, de campera de jean, habla en plural (el mantel es de página, no del texto archivado: A-11 de `cap-15-v7-continuidad.md`) |
 | la nave | «la nave» | lo que el Umbral llama a lo de Huemul | — | minúscula |
 | Capilla del Monte | Capilla del Monte | | — | «Capilla» a secas en la planilla de Lucía («Capilla, jue. 18: 13,2», cap-19), en la narración de cap-17, cap-22, cap-23 y cap-25, y en el registro (epígrafe de cap-38: «la ronda de Capilla») |
 | «15.20 Gastón» | «15.20 Gastón» | lo que Lucía anota en el margen del registro de accesos | cap-05 | texto que se repite idéntico; hora con punto |
@@ -442,19 +442,23 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el platito de diario | un platito de los de diario, blanco | el que Tomás le pone a la taza del visitante porque el de la loza está partido en dos en el aparador | cap-14 | «que no hacía juego» (`decisiones.md` 2026-11-13, A-8) |
 | la birome | la birome | con la que Tomás escribe «Venga sola.» y el sobre | cap-14 | nunca «bolígrafo» ni «lapicera» (la lapicera es la de pistón de cap-06); sale «del cajón de la alacena» (AJUSTA A-2 de `cap-14-v7-continuidad.md`: `lugares.md` §5 no le da cajón a la alacena) |
 | nudo de turista | nudo de turista | dos medios nudos, uno encima del otro | cap-14 | la página copia la definición letra por letra; el padre de Tomás lo hacía deshacer |
-| Comunidad del Umbral | la Comunidad del Umbral | el grupo de Ismael; su canal de videos | — | «el Umbral» a secas; «cruzar el Umbral» con mayúscula |
-| Hermanos Mayores | los Hermanos Mayores | a quienes el Umbral dice obedecer | — | mayúsculas |
-| la vigilia del solsticio | la vigilia del solsticio | la del Umbral, «arriba, en el cerro», el domingo 21/6 a las cinco y veinticuatro | — | la página no nombra el Uritorco |
-| Julián Acosta | Julián (Acosta) | el chico del video del Umbral, de Rosario; hermano de Nadia | — | |
-| Nadia Acosta | Nadia Acosta | enfermera de Rosario, hermana de Julián; le escribe a Lucía | — | |
-| el mirador del circuito | el mirador (del circuito) | sobre el lago Moreno, en el Circuito Chico | — | ficha de cap-15 |
-| la llave de las plantas | la llave (de las plantas) | la de la puerta de atrás de vidrio de Dina Huapi, con una cinta verde | — | «por las plantas»; P-069 |
-| el inalámbrico | el inalámbrico | el teléfono fijo de la cocina del ahumadero | — | |
+| Comunidad del Umbral | la Comunidad del Umbral | el grupo de Ismael; su canal de videos | cap-15 | «el Umbral» a secas; «cruzar el Umbral» con mayúscula; en cap-15, «El canal se llamaba Comunidad del Umbral» |
+| Hermanos Mayores | los Hermanos Mayores | a quienes el Umbral dice obedecer | cap-15 | mayúsculas; en cap-15 solo «los Hermanos», en boca de Julián («Pedí permiso a los Hermanos») |
+| la vigilia del solsticio | la vigilia del solsticio | la del Umbral, «arriba, en el cerro», la noche del sábado 20 al domingo 21/6, cinco y veinticuatro | cap-15 | la página no nombra el Uritorco ni dice «vigilia» en cap-15 (Ismael: «ellos iban a estar despiertos para recibirlo»); la hora en letras |
+| Julián Acosta | Julián (Acosta) | el chico del video del Umbral, de Rosario, unos veinte años, buzo de club; hermano de Nadia | cap-15 | en el video, «Soy Julián, de Rosario.»; el apellido no está en cap-15 |
+| Nadia Acosta | Nadia Acosta | enfermera de Rosario, hermana de Julián; le escribe a Lucía | cap-15 | «una Nadia Acosta, desde Rosario»; le dice «Doctora» a Lucía |
+| el mirador del circuito | el mirador (del circuito) | sobre el lago Moreno, en el Circuito Chico: explanada, *deck* de madera, curva de abajo | cap-15 | en página, «el mirador de arriba del Moreno» (el correo, en minúscula salvo Moreno); Raúl llevaba ahí al grupo los domingos; «del circuito» es de la ficha, no de la página |
+| la llave de las plantas | la llave (de las plantas) | la de la puerta de atrás de vidrio de Dina Huapi, atada con una cinta verde de regalo, con el moño mal hecho | cap-15 | «Por las plantas.»; «la llave de la cinta verde»; P-069 |
+| el inalámbrico | el inalámbrico | el teléfono fijo de la cocina del ahumadero | cap-15 | |
 | la de la tele | «la de la tele» | cómo llaman a Lucía | — | fichas de cap-14 y cap-15 |
 | Los Coihues | Villa Los Coihues; Los Coihues | donde está la cabaña que alquila Pedro | — | fichas de cap-08 a cap-10 |
 | táper | táper | recipiente de plástico | — | única forma: «tupper» prohibido |
 | Ingeniero Jacobacci | Ingeniero Jacobacci (Jacobacci) | pueblo de la Línea Sur, en Río Negro; la hostería donde Lucía para del 28/5 al 3/6 (INVENCIÓN NUESTRA, fuera de página) | — | `decisiones.md`, deriva de cap-15, A-2; si una ficha lo nombra, «los días de Jacobacci» |
-| el López | el López | el cerro López | — | |
+| el López | el López | el cerro López | cap-15 | en boca de Gastón: «el López está blanco desde la mitad para arriba», «El López se tapó entero» |
+| Erik Lagerström | Erik Lagerström | inspector de minas en Falun que, según Kreimer, le escribió a su hijo en 1688 que una galería siempre avisa antes de venirse abajo | cap-15 | INVENCIÓN NUESTRA (apócrifo de Kreimer, su único en página; el derrumbe de Falun de 1687 es HECHO); con diéresis en la o; reemplaza a Sävström (`decisiones.md` 2026-11-13, A-4) |
+| Falun | Falun | la mina de cobre de Suecia | cap-15 | sin tilde; solo en boca de Kreimer |
+| la cédula | la cédula (del juzgado) | la citación de Lucía a declaración indagatoria para el martes 4 de agosto, en el sobre de Mesa de Entradas | cap-15 | «una cédula del juzgado con su nombre a máquina»; P-509 |
+| la camioneta de reparto | la camioneta de reparto (de Facundo) | la que lleva a Lucía al mirador | cap-15 | en cap-15 no se dice el color (el «blanca» es del texto archivado); distinta del auto de Facundo de cap-25 |
 | la figura 3 (de la heladera) | la figura 3 | la figura 3 de los portales, impresa, en la heladera de Gastón con el imán de una pizzería (P-508) | — | fichas de cap-10 y cap-15 (que escriben «la figura tres»); grafía como «la figura 3» de cap-05: minúscula y cifra |
 | material Z | material Z; Z | el objeto en las notas de Richter (HS-10) | epígrafe de cap-08 | «material Z» en minúscula, Z sola en mayúscula y sin comillas; el nombre es del técnico («El técnico lo llama Z»); Richter lo presenta como «Catalizador recuperado de un submarino.» |
 | el técnico (notas de Richter) | el técnico | Vogel con su identidad argentina (HS-10) | epígrafe de cap-08 | nunca se nombra en los epígrafes; «el técnico que manda la Aeronáutica» |
