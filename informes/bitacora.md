@@ -446,3 +446,7 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-11-24 18:48 · cap-99: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
 - 2026-11-24 19:16 · verificación de la alfa: 6 problemas ALTA (informes/estructura-verificacion.md)
 - 2026-11-24 19:17 · fin alfa desde 31 hasta 40 · 436 agentes
+- 2026-11-24 19:37 · inicio beta parte-1 · estimación ~665 agentes
+- 2026-11-24 19:50 · cap-00: cerrado con v22 (4836 palabras)
+- 2026-11-24 19:55 · cap-00: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
+- 2026-11-24 19:55 · cap-00: los pendientes no se resolvieron con una corrección; pasan al plan

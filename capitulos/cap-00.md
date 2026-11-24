@@ -4,13 +4,13 @@ A los centinelas los habían puesto de espaldas al mar.
 
 Eran cuatro, a unos treinta pasos uno de otro sobre el lomo del médano alto que cerraba la caleta por el este, y a los cuatro les tocaba la misma meseta: una raya más negra que el cielo, la jarilla que bajaba de ella hasta el pie de la arena y, entre la jarilla, la huella por donde el camión había bajado a la tarde con los faros apagados. Era la tierra más indiferente que la Armada había mandado vigilar; en cuatro siglos había visto pasar menos gente de la que cabía en un vagón de segunda, y no tenía nada que ofrecerle a un centinela salvo su tamaño. Javier Freire, marinero voluntario, dieciocho años cumplidos en marzo, la miraba porque se lo habían ordenado, con la manta terciada, el elástico de invierno debajo de la blusa y el Mauser con la bayoneta calada.
 
-Del lado izquierdo, hacia el oeste, a varios kilómetros, sobre la barranca, había una ventana encendida, chica y amarilla. Un puestero que no se acostaba, pensó Javier, o una mujer con un chico enfermo. Al rato el cabo ensilló y salió al trote por la huella en esa dirección; Javier lo siguió de oído mientras pudo, y después siguió mirando la ventana, que duró todavía un poco y de golpe no estuvo. El cabo volvió al paso, desmontó junto a la camioneta y anunció con voz de dar novedades que les había pedido a los del rancho que apagaran, porque había maniobras. En aquel territorio la palabra «maniobras» alcanzaba para casi todo lo que la gente de uniforme hacía de noche, y en el puesto la recibieron con la misma fe que el parte del tiempo. El cabo fue a desensillar.
+Del lado izquierdo, hacia el oeste, a varios kilómetros, sobre la barranca, había una ventana encendida, chica y amarilla. Un puestero que no se acostaba, pensó Javier, o una mujer con un chico enfermo. Al rato el cabo ensilló y salió al trote por la huella en esa dirección; Javier lo siguió de oído mientras pudo. La ventana duró todavía un poco y de golpe no estuvo. El cabo volvió al paso, desmontó junto a la camioneta y anunció con voz de dar novedades que les había pedido a los del rancho que apagaran, porque había maniobras. En aquel territorio la palabra «maniobras» alcanzaba para casi todo lo que la gente de uniforme hacía de noche, y en el puesto la recibieron con la misma fe que el parte del tiempo. El cabo fue a desensillar.
 
 Arriba de la meseta, alto hacia el noroeste, había una luz que no parpadeaba y brillaba más que cualquier estrella. Javier no sabía cómo se llamaba. Los viejos del puerto les tenían nombre a todas las luces de la costa, desde el faro de Mogotes hasta el farolito de la punta de la escollera, y a ninguna del cielo; él había salido a ellos.
 
 A la derecha, el bulto más cercano era Montiel, un conscripto correntino de la clase 24 que había pasado la tarde explicando que en Goya el invierno mojaba y que este frío de acá, seco, no tenía de dónde agarrarse. Desde que oscureció no había vuelto a hablar. Javier tenía las orejas duras y le dolían las rodillas. Se tocó la blusa a la altura del pecho, donde un bulto chato le confirmó que la aguja de velero y el hilo encerado seguían ahí: su padre no bajaba al muelle sin ellos, y decía que el que cose en tierra cose dos veces.
 
-El viento venía de la meseta, de frente, y no traía olor a nada, ni humo de cocina ni bosta ni yuyo. El mar estaba atrás. Lo oía romper corto, con poca gana, y lo oía subir: a la tarde, cuando llegaron, la orilla quedaba lejos del pie del médano, y ahora la resaca arrastraba canto rodado al pie mismo de la arena, con un ruido de cajón de bulones que alguien sacude.
+El viento venía de la meseta, de frente, y no traía olor a nada, ni siquiera a humo de cocina. El mar estaba atrás. Lo oía romper corto, con poca gana, y lo oía subir: a la tarde, cuando llegaron, la orilla quedaba lejos del pie del médano, y ahora la resaca arrastraba canto rodado al pie mismo de la arena, con un ruido de cajón de bulones que alguien sacude.
 
 Le llegó por la espalda un motor. Era un diésel pesado, de barco de altura, de los que hacían temblar los vidrios de la cantina del puerto cuando entraban a la dársena, y sonó un rato sobre el agua, parejo, hasta que alguien lo cortó en seco en mitad de una vuelta. En la orilla, la lámpara del capitán Zubiría guiñó tres veces hacia el mar y se tapó.
 
@@ -26,13 +26,13 @@ La voz venía de la orilla y no era fuerte. Javier bajó la cuesta hundiéndose 
 
 El bote llegó remando, uno solo, de goma, bajo y gris, con cuatro remos que entraban al agua cada uno a su tiempo. Javier se metió hasta las rodillas, encendió el farol al abrigo del cuerpo y agarró el cabo de la borda cuando la resaca quiso llevárselo de costado. Eran cinco. Tres marineros de su edad, o poco más, con la piel del color del sebo frío y los brazos flojos de no haber tirado de nada en meses; un hombre mayor, de barba, en la proa; y atrás, sentado junto a una caja con manivela y un carrete de alambre que venían atados a la popa, uno de civil. Olían a gasoil, a sentina y a pan con moho. Javier los midió como medía su padre a la gente del muelle, por si servirían en un bote, y de los cinco se habría quedado con uno: el de la proa, que había esperado a que pasara la ola antes de mandar remar.
 
-Uno de los marineros, el más flaco, saltó al agua, se le aflojaron las piernas, se agarró del hombro de Javier para no caer y, ya derecho, se llevó dos dedos a los labios. Javier sacó el atado de negros, le dio uno y gastó dos fósforos antes de encenderlo con las manos hechas cueva contra el viento. El muchacho chupó con los ojos cerrados, largó el humo por la nariz y dijo algo en su idioma que tenía la forma de un gracias.
+Uno de los marineros, el más flaco, saltó al agua, se le aflojaron las piernas, se agarró del hombro de Javier para no caer y, ya derecho, se llevó dos dedos a los labios. Javier sacó el atado de negros, le dio uno y gastó dos fósforos antes de encenderlo con las manos hechas cueva contra el viento. El muchacho chupó del cigarrillo, largó el humo por la nariz y dijo algo en su idioma que tenía la forma de un gracias.
 
 El de civil bajó último y no se mojó más que los zapatos. Llevaba un sobretodo de cuero de una holgura ajena, hecho para un hombre más ancho, y unos anteojos empañados que no se limpió. Tenía la cara gris de los otros, de semanas sin sol, y lo primero que hizo al pisar tierra fue buscar con la vista al de más rango y reclamarle, en un castellano de diccionario, un comprobante.
 
 —Por la carga —dijo—. Un comprobante firmado. Es imprescindible.
 
-No pidió pan ni un fuego. Hay miedos que se calman comiendo y otros que solo se calman con un papel, y quien pasó por una oficina aprende a distinguirlos de lejos; el capitán, que no lo miró, quizá también los distinguía. Le contestó en alemán, cinco o seis palabras, y el de civil se calló.
+No pidió pan ni un fuego. Quería un papel, y quien pasó por una oficina aprende a reconocer ese miedo de lejos; el capitán, que no lo miró, quizá también lo reconocía. Le contestó en alemán, cinco o seis palabras, y el de civil se calló.
 
 El de la barba se acercó con un paquete contra el pecho, envuelto en hule y atado con piolín. Se lo tendió a Zubiría con las dos manos, y mientras se lo daba no le sacó los ojos de la cara, ni soltó el paquete enseguida, como si esperara que lo abriera ahí mismo, a la luz del farol. Zubiría no lo abrió. Se desabrochó dos botones del capote, metió el paquete adentro, contra el pecho, y se los volvió a abrochar.
 
@@ -62,9 +62,9 @@ La ola que vino entonces era más larga que las otras. Levantó la popa. El caj�
 
 Javier soltó el tablón y empujó con la mano abierta contra el costado roto. Los dedos se le fueron por la rajadura y dieron con algo liso, sin brillo, que guardaba el sol como las piedras del muelle al final de la tarde. Era julio, de noche, y tenía el agua a los muslos. La mano no encontró ningún lugar que fuera un borde. Javier no pensó nada que se pudiera decir. Apretó la palma contra aquello y no lo dejó seguir cayendo.
 
-El cajón se paró. Quedó inclinado sobre la tosca, en un ángulo en que nada se sostiene solo. La ola siguiente le pegó de costado y no lo movió. Alrededor de la muñeca de Javier un palmo de agua se había alisado, quieta como la dársena a las cinco de la mañana, antes de que salga la primera lancha, y un poco más allá todo seguía revuelto, espuma, arena, el farol que se le bamboleaba en el brazo.
+El cajón se paró. Quedó inclinado sobre la tosca, en un ángulo en que nada se sostiene solo. La ola siguiente le pegó de costado y no lo movió. Alrededor de la muñeca de Javier un palmo de agua se había alisado, quieta como la dársena a las cinco de la mañana, antes de que salga la primera lancha, y un poco más allá el agua seguía revuelta y el farol se le bamboleaba en el brazo.
 
-El muchacho del cigarrillo salió por debajo en cuatro patas, por la tosca, resbalando. En la arena seca, el de civil gritaba una frase en alemán, la misma, una y otra vez. Zubiría tenía los ojos en el cajón.
+El muchacho del cigarrillo salió por debajo en cuatro patas, por la tosca, resbalando. En la arena seca, el de civil gritaba una frase en alemán, la misma, una y otra vez. Zubiría no le contestó.
 
 —Montiel. Ustedes dos. Los tablones.
 
@@ -80,9 +80,9 @@ Javier sacó la mano de la rajadura, y el agua alrededor de la muñeca volvió a
 
 Estaba acostado en arena seca, arriba de la línea de la marea, debajo de una manta que no era la suya. Era de noche todavía. Sin saber por qué, buscó primero la luz de la meseta; el cielo del noroeste tenía estrellas comunes y nada más. Del otro lado, por encima del lomo del médano, donde a la tarde no había nada, había una luz blanca, fija, más fuerte que la otra, a la que tampoco sabía ponerle nombre.
 
-Lo segundo fue el silencio: el mar ya no se oía. Javier se apoyó en un codo. Donde había estado parado con el agua a los muslos había una planicie de limo, canto rodado y charcos que seguía hacia el sur cientos de metros, hasta una franja blanca y finita que era la rompiente. Le llegaba en la cara el olor de la bajamar, a azufre y a alga podrida. Por el limo, desde la tosca hasta el pie de la huella, corría un surco ancho y parejo de algo pesado que habían arrastrado de una punta, y al lado del surco, las ruedas del camión. No estaban el camión, ni el cajón, ni la lancha, ni el de civil con su sobretodo, ni la gorra del capitán sobre el farol, ni el muchacho que había pedido fuego con dos dedos. El bote de goma estaba en la arena, aplastado, con los flancos abiertos a cuchillo en tres tajos largos, y en la popa colgaban las ataduras cortadas de lo que había sido la caja de la manivela.
+Lo segundo fue el silencio: el mar ya no se oía. Javier se apoyó en un codo. Donde había estado parado con el agua a los muslos había una planicie de limo y charcos que se extendía hacia el sur cientos de metros, hasta una franja blanca y finita que era la rompiente. Le llegaba en la cara el olor de la bajamar, a azufre y a alga podrida. Por el limo, desde la tosca hasta el pie de la huella, corría un surco ancho y parejo de algo pesado que habían arrastrado de una punta, y al lado del surco, las ruedas del camión. No estaban el camión, ni el cajón, ni la lancha, ni el de civil con su sobretodo, ni la gorra del capitán sobre el farol, ni el muchacho que había pedido fuego con dos dedos. El bote de goma estaba en la arena, aplastado, con los flancos abiertos a cuchillo en tres tajos largos, y en la popa colgaban las ataduras cortadas de lo que había sido la caja de la manivela.
 
-Montiel estaba sentado a su lado, solo, con el fusil sobre las rodillas. Lo miraba fijo y no pestañeaba. Javier había visto esa cara en el puerto, en los hombres del muelle, cuando sacaban a alguien del agua y todavía no se sabía si respiraba. Montiel no dijo nada. Desenroscó la caramañola y se la alcanzó. Era mate cocido, frío y dulce de más. Javier tomó dos tragos y se la devolvió.
+Montiel estaba sentado a su lado, solo, con el fusil sobre las rodillas. Lo miraba fijo. Javier había visto esa cara en el puerto, en los hombres del muelle, cuando sacaban a alguien del agua y todavía no se sabía si respiraba. Montiel no dijo nada. Desenroscó la caramañola y se la alcanzó. Era mate cocido, frío y dulce de más. Javier tomó dos tragos y se la devolvió.
 
 Sintió un peso en el bolsillo del pantalón. Puso la mano encima, por afuera: algo duro, del largo de un dedo, envuelto en un trapo. Por la orilla deshilachada que asomaba del bolsillo conoció su propio pañuelo, aunque no se acordaba de haberlo guardado. No lo sacó. Dejó la mano donde estaba, sobre la tela mojada, y lo que había adentro le calentaba la palma.
 
@@ -120,7 +120,7 @@ A un palmo de la tapa corrida, en el aire, había una bola de acero del tamaño 
 
 Abajo, en el muelle, sonó la sirena de la lancha: dos toques largos, los de su padre, los de venga.
 
-El hombre giró la cara hacia la ventana, y la mano se le despegó del cajón. Primero tabletearon las cajitas, todas a la vez, con las agujas en el tope; después sonó la bola contra la madera, un golpe de martillo chico, y Tomás la vio rodar por el piso hasta la pata de un caballete. El hombre seguía con la cara vuelta hacia la ventana. Tenía la boca abierta y lo estaba mirando a él.
+El hombre giró la cara hacia la ventana, y la mano se le despegó del cajón. Primero tabletearon las cajitas, todas a la vez, con las agujas en el tope; después sonó la bola contra la madera, un golpe de martillo chico, y Tomás la vio rodar por el piso hasta la pata de un caballete. El hombre seguía con la cara vuelta hacia la ventana. Lo estaba mirando a él.
 
 Tomás saltó de la lata y corrió. En la esquina del pabellón se le cruzó un guardia de la ronda, con el fusil en bandolera, que lo agarró de la oreja con dos dedos que olían a tabaco y lo miró de cerca.
 
@@ -158,7 +158,7 @@ Subieron los dos alemanes de la isla. El viejo, más flaco que en invierno, con 
 
 —No tiene cubierta, señor —dijo Anselmo.
 
-El otro era joven. Se sentó junto al cajón largo con una mano sobre los flejes, cuidándolo como a un hermano enfermo. Después subió el de civil, sombrero y sobretodo gris, que le dio las buenas tardes al padre por el apellido y no le dijo nada a Tomás, y detrás de él tres hombres de pocas palabras y zapatos de ciudad, de una limpieza ofensiva para ese muelle. La lancha, que estaba hecha para leña y corderos, llevó esa noche un cajón largo con flejes, dos alemanes y un chico de dieciséis años que contaba.
+El otro era joven. Se sentó junto al cajón largo con una mano sobre los flejes, cuidándolo como a un hermano enfermo. Después subió el de civil, sombrero y sobretodo gris, que le dio las buenas tardes al padre por el apellido y no le dijo nada a Tomás, y detrás de él tres hombres de pocas palabras y zapatos de ciudad, de una limpieza ofensiva para ese muelle. La lancha, que estaba hecha para leña y corderos, llevó esa noche un cajón largo con flejes y un chico de dieciséis años que contaba.
 
 Zarparon con el sol recién ido detrás de la cordillera. Al salir del abrigo de la isla el viento del oeste les dio de frente, una ola corta que levantaba la proa y la dejaba caer, y el spray venía helado por encima de la borda. El alemán viejo vomitó sobre el agua y se limpió la boca con un pañuelo planchado.
 
@@ -184,7 +184,7 @@ Anselmo abrió el reloj de bolsillo contra la brasa de un cigarrillo, lo cerró 
 
 —Acá es hondo enseguida.
 
-A la derecha, donde la roca negra bajaba al agua, el lago crecido de primavera golpeaba contra algo que sonaba hueco. El padre tenía los ojos en la proa; Tomás, en las manos del padre.
+A la derecha, donde la roca negra bajaba al agua, el lago crecido de primavera golpeaba contra algo que sonaba hueco.
 
 Arriba, entre los coihues, estaba la boca que había visto desde la cocina, ahora de cerca: un malacate de troncos, tablones, rodillos de palo. Subieron el cajón con el aparejo y lo bajaron por un túnel entibado con puntales de coihue verde, cortados a hacha y no a sierra, que todavía lloraban resina. El padre no bajó: lo necesitaban arriba, en el malacate. Abajo había una cámara de piedra, más ancha que la cocina de la casa, y en algún lado, detrás de la piedra, se oía el lago.
 
@@ -194,7 +194,7 @@ Los tres hombres ya tenían el arma en la mano cuando el de civil le dio a Tomá
 
 El alemán viejo quería ver la carga antes de firmar la entrega. Le hizo levantar la tapa al joven con una barreta, y los dos lo hicieron con la cara vuelta hacia la pared, a ciegas, haciendo palanca de memoria. Tomás miró porque tenía el farol. Adentro había algo curvo, gris oscuro, mate, más grande que un hombre, con la forma de un casco de lancha dado vuelta y ninguna costura de las que Tomás conocía.
 
-El viejo se sacudió la tierra del sobretodo con la mano y se dirigió al de civil. Quería su pasaje. Quería un comprobante.
+Con la mano, el viejo se sacudió la tierra del sobretodo y se dirigió al de civil. Quería su pasaje. Quería un comprobante.
 
 —El General quiere que esto no haya existido nunca —dijo el de civil.
 
@@ -216,7 +216,7 @@ Tomás retrocedió de esos ojos que parpadeaban, un paso, otro, hasta que no hub
 
 El cielo estaba claro arriba, de un gris que ya era celeste, y la playa seguía en la sombra de la ladera. Tomás estaba sentado sobre las piedras, con su padre al lado. Tenía en la mano el reloj de bolsillo de Anselmo, el de tapa de níquel, con un tiento por cadena; alguien se lo había puesto ahí, abierto. Marcaba las cinco y media.
 
-La ladera tenía una herida nueva, de tierra suelta y piedras recién movidas, que bajaba desde los coihues hasta pocos metros de la playa. Donde había estado la boca no había boca. Tomás no se acordaba de ningún estruendo. Miró a su padre. Anselmo tenía las manos negras de tierra hasta las muñecas, y en la frente una raspadura fresca, todavía con la sangre brillando.
+La ladera tenía una herida nueva, de tierra suelta y piedras recién movidas, que bajaba desde los coihues hasta pocos metros de la playa. La boca ya no estaba. Tomás no se acordaba de ningún estruendo. Miró a su padre. Anselmo tenía las manos negras de tierra hasta las muñecas, y en la frente una raspadura fresca, todavía con la sangre brillando.
 
 Al pie de la ladera, el de civil tenía el farol apagado en la mano. Le habló a Anselmo sin bajar la voz y sin mirar al chico.
 

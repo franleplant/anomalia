@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-00
 
-Foto del estado del libro **después del prólogo** (cap-00, «Testigos»), sobre el texto cerrado en `capitulos/cap-00.md` (v16 de la alfa, 2026-11-23; antes v12, 2026-11-22, y v6, ficha rediseñada del 2026-11-04). Solo lo que está en página; lo que todavía no se reveló no entra.
+Foto del estado del libro **después del prólogo** (cap-00, «Testigos»), sobre el texto cerrado en `capitulos/cap-00.md` (v22, correcciones mecánicas sin juez de v17 a v22, 2026-11-24; antes v16 de la alfa, 2026-11-23, v12, 2026-11-22, y v6, ficha rediseñada del 2026-11-04). Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
 
@@ -144,7 +144,7 @@ Capítulos desde el último respiro: 0 (el cigarrillo de Brandt; la cuenta de lo
 - **A-4. Lo que Dalldorf entrega es «un paquete» en hule** atado con piolín, no un cuaderno: nadie en el libro puede recordar haber visto un cuaderno en la playa; el recibo lo nombra. La hoja firmada quedó en el bolsillo del capote, «del otro lado del hule».
 - **A-5. El pueblo de Brandt**: mar con marea grande y planicie de barro («Mañana y tarde se va, lejos»); cap-22 lo respeta.
 - **A-6. Vogel en 1952** se reconoce por el sobretodo de cuero y el «castellano de diccionario», no por los anteojos (solo de 1945). Corregido en P-130.
-- **A-7. El doctor mira a Tomás** («Tenía la boca abierta y lo estaba mirando a él»): `biblia/personajes.md` (Tomás) todavía habla de un doctor que deja de parpadear.
+- **A-7. El doctor mira a Tomás** («Lo estaba mirando a él»; desde v22 sin la boca abierta): `biblia/personajes.md` (Tomás) todavía habla de un doctor que deja de parpadear.
 - **A-8. Fecha de 1952 sin día en página**: «En noviembre de 1952». El sábado 15 queda en la cronología, de diseño. Tomás tiene «dieciséis años».
 - **A-9. H-12 no abre en cap-00** (la ausencia de Javier salió con el rediseño). `escaleta/hilos.md` lo da en cap-00. Las notas viejas del ledger que daban progreso de cap-00 en P-005, P-007, P-009, P-010, P-028 y P-043 se corrigieron en este cierre.
 - **A-10. La escena 1 no nombra San Antonio Este, el golfo San Matías ni el U-530**: «la caleta», «el golfo», «el submarino». Los nombres le llegan al lector después.
@@ -160,8 +160,22 @@ Capítulos desde el último respiro: 0 (el cigarrillo de Brandt; la cuenta de lo
   - **El pañuelo:** «conoció su propio pañuelo, aunque no se acordaba de haberlo guardado» (una sola oración) y «lo que había adentro le calentaba la palma»; en la camioneta sigue «lo que había adentro seguía tibio». El ancla de P-011 del pañuelo se ajustó al texto nuevo; las demás anclas de cap-00 siguen todas en página (`libro.py siembras`: 0 perdidas).
   - **Huemul en 1951:** sale el párrafo de la obra a medio terminar (ladrillos, portland bajo lonas, la zanja con el tablón, los galpones, los muros de hormigón) y la anticipación del narrador («Poco más de una semana después el país entero iba a aprender el nombre de la isla por la radio»). Queda solo el zumbido de la usina. Los detalles de obra de Huemul quedan libres para otros capítulos; el anuncio del 24 llega sin aviso previo del narrador.
   - **La radio:** el locutor ya no lee «con voz de acto escolar».
-  - **La lancha de 1952:** sale el inventario largo (tres cajones chicos, el de civil con tres que no hablaban, el termo de Anselmo, la barreta envuelta en arpillera): la lancha lleva «un cajón largo con flejes, dos alemanes y un chico de dieciséis años que contaba». Los tres cajones chicos siguen en página antes (P-026 intacta). La barreta aparece por primera vez en la cámara: «con una barreta». Vogel vomita una sola vez.
+  - **La lancha de 1952:** sale el inventario largo (tres cajones chicos, el de civil con tres que no hablaban, el termo de Anselmo, la barreta envuelta en arpillera): la lancha lleva un cajón largo con flejes, dos alemanes y un chico que contaba (en v22 la oración queda en «un cajón largo con flejes y un chico de dieciséis años que contaba»: ver A-14). Los tres cajones chicos siguen en página antes (P-026 intacta). La barreta aparece por primera vez en la cámara: «con una barreta». Vogel vomita una sola vez.
   - **Brandt en 1952 ya no pide fuego con dos dedos.** Sale «el alemán joven se llevó dos dedos a los labios mirando al padre»; Anselmo le pasa la petaca sin que lo pida. El gesto de los dos dedos queda solo en 1945 («se llevó dos dedos a los labios», «el muchacho que había pedido fuego con dos dedos»). El prólogo ya no rima en el gesto al muchacho del cigarrillo de 1945 con el alemán joven de 1952: el lector los une por «muchacho», el cigarrillo y, después, el registro de Dalldorf (P-207, P-202). Si un capítulo posterior (cap-22, cap-26) cita el gesto de 1952 como eco, la cita es del texto anterior. AJUSTA.
+- **A-14. Correcciones mecánicas de v17 a v22 (2026-11-24, sin juez).** Solo forma; ningún hecho, ancla ni dato de `quien-sabe-que.md`, la cronología o el glosario cambia. Lo que un capítulo posterior no puede citar ya como texto del prólogo:
+  - La ventana del rancho: «Javier lo siguió de oído mientras pudo. La ventana duró todavía un poco y de golpe no estuvo.» (sale la frase en que Javier sigue mirando la ventana).
+  - El viento: «no traía olor a nada, ni siquiera a humo de cocina» (salen la bosta y el yuyo).
+  - El cigarrillo de 1945: «El muchacho chupó del cigarrillo» (salen los ojos cerrados).
+  - Vogel y el comprobante: sale el aforismo de los dos miedos; queda «Quería un papel, y quien pasó por una oficina aprende a reconocer ese miedo de lejos».
+  - La rompiente: «el agua seguía revuelta y el farol se le bamboleaba en el brazo»; Zubiría, durante el grito de Vogel, «no le contestó» (antes miraba el cajón).
+  - La bajamar: «una planicie de limo y charcos que se extendía hacia el sur» (sale el canto rodado de la planicie; sigue en la resaca de la noche).
+  - Montiel al despertar: «Lo miraba fijo.» (sale que no pestañeaba).
+  - Huemul: el doctor «Lo estaba mirando a él.» (sale la boca abierta; ver A-7).
+  - La lancha de 1952: «un cajón largo con flejes y un chico de dieciséis años que contaba»; los dos alemanes ya están en escena antes.
+  - La playa de piedras: sale la oración de los ojos del padre en la proa y los de Tomás en las manos del padre
+  - La cámara: «Con la mano, el viejo se sacudió la tierra del sobretodo».
+  - El alba de 1952: «La boca ya no estaba.» (sale la anadiplosis de la boca que no había).
+  - Ledger: las anclas de cap-00 (P-003, P-008, P-011, P-012, P-024, P-025, P-026, P-032, P-033, P-047, P-062, P-063, P-064, P-065, P-082, P-083, P-093, P-094, P-103, P-109, P-110, P-111, P-137, P-523) siguen todas en página letra por letra; ninguna se tocó.
 
 ## Para el próximo capítulo
 
