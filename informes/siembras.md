@@ -2,7 +2,7 @@
 
 Generado por `herramientas/libro.py siembras`. Una siembra perdida es bloqueante: el escritor la restaura como corrección.
 
-- Promesas: 231 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 4 · sin texto todavía: 2
+- Promesas: 231 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 2 · sin texto todavía: 2
 
 ## Perdidas
 
@@ -10,7 +10,7 @@ Ninguna.
 
 ## Sin ancla
 
-P-517, P-518, P-520, P-521
+P-520, P-521
 
 ## Densidad
 
@@ -19,7 +19,7 @@ P-517, P-518, P-520, P-521
 | cap-00 | 25 | 2 |
 | cap-01 | 20 | 1 |
 | cap-02 | 29 | 1 |
-| cap-03 | 20 | 3 |
+| cap-03 | 20 | 2 |
 | cap-04 | 13 | 2 |
 | cap-05 | 11 | 3 |
 | cap-06 | 10 | 0 |
@@ -39,13 +39,13 @@ P-517, P-518, P-520, P-521
 | cap-20 | 4 | 6 |
 | cap-21 | 4 | 1 |
 | cap-22 | 6 | 26 |
-| cap-23 | 8 | 1 |
+| cap-23 | 9 | 1 |
 | cap-24 | 17 | 10 |
-| cap-25 | 5 | 9 |
+| cap-25 | 5 | 7 |
 | cap-26 | 3 | 44 |
 | cap-27 | 6 | 8 |
-| cap-28 | 6 | 3 |
-| cap-29 | 5 | 6 |
+| cap-28 | 7 | 2 |
+| cap-29 | 5 | 7 |
 | cap-30 | 12 | 24 |
 | cap-31 | 6 | 13 |
 | cap-32 | 4 | 15 |
@@ -57,7 +57,7 @@ P-517, P-518, P-520, P-521
 | cap-99 | 2 | 22 |
 
 - Capítulos sin siembras: ninguno
-- Capítulos con más de seis siembras: cap-00, cap-01, cap-02, cap-03, cap-04, cap-05, cap-06, cap-07, cap-08, cap-09, cap-10, cap-11, cap-12, cap-13, cap-15, cap-17, cap-19, cap-23, cap-24, cap-30
+- Capítulos con más de seis siembras: cap-00, cap-01, cap-02, cap-03, cap-04, cap-05, cap-06, cap-07, cap-08, cap-09, cap-10, cap-11, cap-12, cap-13, cap-15, cap-17, cap-19, cap-23, cap-24, cap-28, cap-30
 
 ## Huecos de más de 12 capítulos entre toques de una promesa
 
@@ -71,7 +71,6 @@ P-517, P-518, P-520, P-521
 - P-010: de cap-11 a cap-99 (27 capítulos sin tocarla)
 - P-012: de cap-03 a cap-18 (15 capítulos sin tocarla)
 - P-013: de cap-05 a cap-19 (14 capítulos sin tocarla)
-- P-014: de cap-03 a cap-25 (22 capítulos sin tocarla)
 - P-021: de cap-11 a cap-26 (15 capítulos sin tocarla)
 - P-022: de cap-01 a cap-20 (19 capítulos sin tocarla)
 - P-023: de cap-12 a cap-30 (18 capítulos sin tocarla)
@@ -84,7 +83,7 @@ P-517, P-518, P-520, P-521
 - P-032: de cap-09 a cap-32 (23 capítulos sin tocarla)
 - P-033: de cap-12 a cap-31 (19 capítulos sin tocarla)
 - P-034: de cap-22 a cap-37 (14 capítulos sin tocarla)
-- P-035: de cap-21 a cap-37 (15 capítulos sin tocarla)
+- P-035: de cap-22 a cap-37 (14 capítulos sin tocarla)
 - P-036: de cap-19 a cap-37 (17 capítulos sin tocarla)
 - P-038: de cap-13 a cap-29 (16 capítulos sin tocarla)
 - P-040: de cap-02 a cap-21 (19 capítulos sin tocarla)
@@ -152,7 +151,6 @@ P-517, P-518, P-520, P-521
 - P-159: de cap-02 a cap-18 (16 capítulos sin tocarla)
 - P-160: de cap-04 a cap-18 (14 capítulos sin tocarla)
 - P-163: de cap-04 a cap-20 (16 capítulos sin tocarla)
-- P-164: de cap-05 a cap-25 (20 capítulos sin tocarla)
 - P-167: de cap-08 a cap-24 (16 capítulos sin tocarla)
 - P-168: de cap-08 a cap-26 (18 capítulos sin tocarla)
 - P-170: de cap-13 a cap-33 (20 capítulos sin tocarla)
