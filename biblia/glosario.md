@@ -532,6 +532,24 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Debrecen | Debrecen | ciudad, en húngaro | cap-26 | — |
 | Zawiercie | Zawiercie | pueblo, en polaco | cap-26 | — |
 | Olkusz | Olkusz | pueblo, en polaco | cap-26 (el de Blumenfeld) | en cap-37, el de Szmul Kornblit |
+| Imre Fekete | Fekete Imre | de los nombres de Hanna; Munkács | cap-26 («Fekete, Imre. Treinta y uno. Munkács.») | orden húngaro, apellido primero (recierre de cap-26, v13) |
+| Estera Rosenzweig | Estera Rosenzweig | de los nombres de Hanna; Chrzanów | cap-26 («Rosenzweig, Estera. Dieciséis. Chrzanów.») | en la lista de Pfister, apellido primero |
+| Abram Blumenfeld | Abram Blumenfeld | de los nombres de Hanna; Olkusz | cap-26 («Blumenfeld, Abram. Cuarenta y cuatro. Olkusz.») | en la lista de Pfister, apellido primero |
+| Chaja Szpiro | Chaja Szpiro | de los nombres de Hanna; Dombrowa | cap-26 («Szpiro, Chaja. Dieciocho. Dombrowa.») | en la lista de Pfister, apellido primero |
+| Lejb Gelbart | Lejb Gelbart | de los nombres de Hanna; Czeladz | cap-26 («Gelbart, Lejb. Cuarenta y siete. Czeladz.») | en la lista de Pfister, apellido primero |
+| Ilona Roth | Roth Ilona | de los nombres de Hanna; Szatmár | cap-26 («Roth, Ilona. Veintidós. Szatmár.») | orden húngaro, apellido primero |
+| Munkács | Munkács | pueblo, en húngaro | cap-26 | — |
+| Chrzanów | Chrzanów | pueblo, en polaco | cap-26 | — |
+| Dombrowa | Dombrowa | pueblo, como lo decía Hanna | cap-26 | sin glosa en página |
+| Czeladz | Czeladz | pueblo, sin diacrítico, como está escrito en el protocolo | cap-26 | sin glosa en página |
+| Szatmár | Szatmár | pueblo, en húngaro | cap-26 | — |
+| *Bedienungspersonal* (*Häftlinge*) | *Bedienungspersonal*; *Häftlinge* | en el protocolo de Pfister, el «personal de operación», con «prisioneros» entre paréntesis; la traducción de la empresa decía «personal» | cap-26 | en cursiva; Dekker: «*Häftlinge* no es personal. Son prisioneros.» |
+| *abwesend* | *abwesend*; «ausente» | lo que Dalldorf escribe de los que miraban el cajón; la traducción de la empresa puso «desmayo» | cap-26 | en cursiva; en castellano, «ausente» (no «desmayado») |
+| *mit weißem Faden* | *Mit weißem Faden*; «con hilo blanco» | el número cosido en el pecho de los hombres que vio el marinero R. | cap-26 | en cursiva |
+| a.d.F.e. | *a.d.F.e.*; *Auf der Flucht erschossen* | «muerta al intentar huir», agregado a mano en el renglón 17 del protocolo, junto a *9.2.45* | cap-26 | en cursiva, con puntos |
+| Kurrent | Kurrent | la letra alemana de Dalldorf (los números, en letra latina) | cap-26 | con mayúscula, en redonda |
+| fs. 6 | «fs. 6» | la foja de la declaración de julio de 1945 en H-41, escrita a lápiz en la esquina | cap-26 | — |
+| la constancia (de entrega, 1997) | la constancia (de entrega) | la de la carpeta de 1997: «Kreimer» a máquina sobre la raya, firma y «P. Freire, capitán de corbeta» | cap-26 | minúscula |
 | *huszonhat*, *dwadzieścia trzy*, *piętnaście* | en cursiva | edades en la lengua de cada nombre (26, en húngaro; 23 y 15, en polaco) | cap-37 | en cursiva, minúscula |
 | la galería de madera | «una galería de madera, alta, con las tablas grises de sal» | la del último fragmento de la ausencia de Lucía, con la mujer de espaldas, la bahía con niebla y «una isla de piedra» | cap-37 | sin nombre de lugar (RV-11; nada de su nombre hasta cap-99); ver «una galería de madera» (cap-11) |
 | el chico rubio | «su propio pelo, muy rubio» | el chico desde cuya altura se ve la galería; llama a la mujer por un nombre con chasquidos | cap-37 | sin nombre; nada dice quién es |
@@ -750,7 +768,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el anciano | un anciano | Tomás en la nota de 1996 | epígrafe de cap-16 | sin nombre en la nota |
 | el doctor del Centro | «un doctor del Centro» | el destinatario del sobre de 1997 (Kreimer, HS-16) | epígrafe de cap-17 | sin apellido en la nota (P-018, RV-05) |
 | el capellán de la Base | el capellán (de la Base) | el que da el responso en el velorio de Silvia, 9/10/2021 | epígrafe de cap-22 | sin nombre; minúscula |
-| Adler | Adler; «Adler, el maquinista» | Emil Adler, maquinista del U-530; sostiene solo el cajón en la noche del aparejo y muere sin volver (HS-06) | cap-26 (nombrado sin leerse); epígrafe de cap-26 | en la bitácora, solo el apellido; «Emil» no está en página |
+| Adler | Adler; «Adler, el maquinista» | Emil Adler, maquinista del U-530; sostiene solo el cajón en la noche del aparejo y muere sin volver (HS-06) | cap-26 («*Adler, 30. Juni*»; «Lo entregaron al mar.», desde el recierre de la alfa, v13); epígrafe de cap-26 | en la bitácora, solo el apellido; «Emil» no está en página |
 | el Doktor | el Doktor | el técnico civil del Prüfgruppe que viaja como segundo pasajero; se tira al agua el 28/6/1945 (HS-06) | cap-26; epígrafe de cap-25 | en redonda, con mayúscula, como apodo; sin nombre en el libro |
 | el pasajero | el pasajero | Vogel en la bitácora de Dalldorf | cap-26; epígrafes de la Parte Cuatro | Dalldorf nunca lo nombra; «el viejo» en boca de Brandt (cap-26) |
 | el comandante | el comandante | el comandante del U-530 (persona real) | epígrafe de cap-24 | nunca se nombra ni decide en página (HS-05, límite) |

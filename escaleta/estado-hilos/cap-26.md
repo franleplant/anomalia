@@ -1,25 +1,25 @@
 # Estado de los hilos después de cap-26
 
-Foto del estado del libro **después de cap-26** («La mesa larga», vuelco y revelación), sobre el texto cerrado en `capitulos/cap-26.md` (**v9**, idéntica a `borradores/parte-4/cap-26-v9.md`; recierre de la alfa, 2026-11-22; `cap-26-v8-continuidad.md`: BLOQUEANTES 0, AJUSTA 1). V9 difiere de v7 en dos cortes de corrector (v8): «Kreimer dio un paso hacia el escritorio. —Lucía.» (sin «y se paró») y «Pedro siguió parado al lado de la fila. Gastón dejó el vaso.» (sin las manos en los bolsillos); nada más cambia, y ninguna ancla del ledger se pierde. Solo lo que está en página; lo que todavía no se reveló no entra. Cap-26 ya no es el último capítulo cerrado en orden de lectura: esta foto no se copia a `escaleta/estado-hilos.md`, y las fotos de cap-27 en adelante no se reescriben.
+Foto del estado del libro **después de cap-26** («La mesa larga», vuelco y revelación), sobre el texto cerrado en `capitulos/cap-26.md` (**v15**, recierre de la alfa del 2026-11-24: v10 es la edición del ítem 27 de `informes/plan-revision.md`, con las correcciones sin juez de v11 a v14; `cap-26-v10-cambios.md`, `cap-26-v12-cambios.md`, `cap-26-v14-cambios.md`; v15 es idéntica a v14). Lo que cambia respecto de v9: Lucía hace la pregunta («¿A mi papá también?») y Kreimer contesta «Sí.» (P-519 PAGADA); Kreimer ya no ofrece contarlo todo; la lectura del cuaderno no se repite entrada por entrada (solo la del 27 de junio); la cifra de Pedro es «Cuatro horas y media sin nadie al timón»; Adler muere en página («Lo entregaron al mar.»); en Silesia el objeto «daba poco»; el desarme de Huemul es Lucía tachando su «¿Huemul?»; el parte del periscopio va en la forma de cap-18; salen el «NICHT ANSEHEN» en imprenta, casi todos los «Perdón» de Dekker y los mates. Ninguna ancla del ledger se pierde (comprobado con la lógica de `libro.py siembras`). Solo lo que está en página; lo que todavía no se reveló no entra. Cap-26 ya no es el último capítulo cerrado en orden de lectura: esta foto no se copia a `escaleta/estado-hilos.md`, y las fotos de cap-27 en adelante no se reescriben.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | Ningún uso en escena (H-41 trae papeles; el cronómetro es solo un reloj). Se mueve **en documento**: la bitácora muestra R15 (el marinero R., «Quedó de pie, ausente, once minutos.»), R16 (la norma de Pfister «Sin fundamento experimental»; «Mirarlo cobraba.») y el contacto («Los que lo sujetaban por la madera, cuando rolaba, nada. Los que le tocaban lo de adentro, horas.»); la cifra del barco, «Cuatro horas y media parado» | 0 (en documento) |
-| H-02 La bitácora | **Leída** en la mesa, dos veces cada entrada: el cuaderno de Dalldorf (*Obersteuermann*), hojas cuadriculadas cosidas, canto chamuscado. Queda sin leer la última entrada (tira de papel). Fechas en página: 25/6 03.10 (Lüderitzbucht), 27/6 22.50 (marinero R.), el Doktor, el aparejo, Adler; julio, la noche de la costa (*Wer einen Mann sucht*; el muchacho argentino, escrita en el bote; la última) | 0 |
-| H-03 El topo | **Cerrado en página** para Lucía: H-41 y la pila en el escritorio de Kreimer; «—Ernesto. Vino Lucía. Tiene la caja abierta.»; él no confiesa. Lucía oye «Ernesto», sin apellido | 0 |
+| H-01 El objeto y sus reglas | Ningún uso en escena (H-41 trae papeles; el cronómetro es solo un reloj). Se mueve **en documento**: la bitácora muestra R15 (el marinero R., «Quedó de pie, ausente, 11 minutos.»), R16 (la norma de Pfister «Sin fundamento experimental»; «Mirarlo cobraba.»), la regla de afuera («En Silesia daba poco. … Contactos de horas para que se parara un péndulo, nunca dos veces igual.») y el contacto («Los que lo sujetaban por la madera, cuando rolaba, nada. Los que le tocaban lo de adentro, horas.»); la cifra del barco, «Cuatro horas y media sin nadie al timón» (el barco sin gobierno, no frenado por el objeto) | 0 (en documento) |
+| H-02 La bitácora | **Leída** en la mesa, en alemán y después en castellano (la del 27 de junio, dos veces): el cuaderno de Dalldorf (*Obersteuermann*), «cosidas por el doblez con un hilo encerado»; no se vuelve a describir. Queda sin leer la última entrada (tira de papel, «la del canto quemado»). Fechas en página: 25/6 03.10 (Lüderitzbucht), 27/6 22.50 (marinero R.), el Doktor, el aparejo, «*Adler, 30. Juni*»; julio, la noche de la costa (*Wer einen Mann sucht*; el muchacho argentino, escrita en el bote; la última) | 0 |
+| H-03 El topo | **Cerrado en página** para Lucía: H-41 y la pila en el escritorio de Kreimer; «—Ernesto. Vino Lucía. Tiene la caja abierta.»; niega lo de la caja, pero a «¿A mi papá también?» contesta «Sí.» (1997). Lucía oye «Ernesto», sin apellido | 0 |
 | H-04 La galería y Tomás | Sin mover (Lucía nombra «la galería» al pasar) | 3 |
 | H-05 La Custodia y la extracción | Tenue: «Ernesto» viene en veinte minutos a buscar la caja; H-41 vuelve a la Marina con la copia de 2003 adentro | 0 (tenue) |
 | H-06 Wade Meridian | **Se mueve en página**: la pick-up que frena en la tranquera a las cuatro y no entra (sin nombre); el teléfono de la empresa sigue en el horno apagado; la traducción «de la empresa» alisaba (*personal*, *desmayo*) | 0 |
 | H-07 El Umbral | Sin mover | 3 |
 | H-08 La cortina de Hitler | **Desarmada** (PF-01): las carbónicas de MARINO por fecha, agosto de 1945 a diciembre de 1952, apretadas en agosto del 45, noviembre del 49 y noviembre del 52 (URGENTE); «Son los muebles del Führer»; a la cabeza, el parte del periscopio de Javier. Nadie dice «Zubiría» | 0 |
-| H-09 Raúl y 2003 | Se mueve: los cuadernos recuperados; el informe «no son confiables» de Kreimer en birome roja; «L. diría que falta el blanco»; «Medía la sombra del cerro.»; la copia de 2003, vista solo la firma, queda dentro de H-41 (RV-08, vis. 3) | 0 |
+| H-09 Raúl y 2003 | Se mueve fuerte: los cuadernos recuperados; el informe «no son confiables» de Kreimer en birome roja; Kreimer admite que también se lo hizo a Raúl («Sí.»); «L. diría que falta el blanco»; «Medía la sombra del cerro.»; «tu padre ya tenía la llave de la sala»; la copia de 2003, vista solo la firma, queda dentro de H-41 (RV-08, vis. 3) | 0 |
 | H-10 Pedro y la Armada | Se mueve: la cuenta de estima (oficio de navegante); el parte de su padre escrito de memoria; la constancia de 1997 en su mano, sin tocar | 0 |
 | H-11 La Anomalía | Tenue, en documento: «En Silesia no tenía base» … «Frente a Brasil, sí.» | 0 (tenue) |
 | H-12 Hanna y los nombres | **RV-06 dicha**: «Nr. 17, Lewin, H., Breslau», *9.2.45*, *a.d.F.e.*; la lista de doce de Pfister; el tercero, Kupferberg, Herschel, 52, Będzin = «Jérshel» de Rosa | 0 |
 | H-13 La ley | Sin mover | 3 |
-| H-14 La mujer de la bahía | Tenue: Lüderitzbucht, «Ahí nací.»; la bahía, sin la mujer ni la canción | 0 (tenue) |
+| H-14 La mujer de la bahía | Tenue: Lüderitzbucht, «Ahí nací.»; Lucía tacha su «¿Huemul?» (PF-09 desarmada); la bahía, sin la mujer ni la canción | 0 (tenue) |
 | H-15 La guardia | **Se mueve, primera vez en escena como hábito**: café, la luz apagada, la ventana; «—La guardia —dijo Pedro, sin darse vuelta.»; hasta que aclaró | 0 |
 | H-16 Los epígrafes | `epigrafes/parte-4.md` sin escribir; cap-24, cap-25 y cap-26 sin epígrafe | 3 |
 
@@ -27,7 +27,7 @@ Foto del estado del libro **después de cap-26** («La mesa larga», vuelco y re
 
 | facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
 |---|---|---|---|
-| La Custodia | Kreimer llama a «Ernesto»; «Veinte minutos»; antes, alguien tomó el té con Kreimer (dos tazas) | Olaciregui llega a Dina Huapi, ve qué falta y decide no perseguirla (comprarla); desde esa noche tiene a Kreimer custodiado en su casa (`facciones.md` §6.2, lun 6/7) | 0 |
+| La Custodia | Kreimer llama a «Ernesto»; «Veinte minutos»; antes, alguien tomó el té con Kreimer (dos tazas en el escurridor) | Olaciregui llega a Dina Huapi, ve qué falta y decide no perseguirla (comprarla); desde esa noche tiene a Kreimer custodiado en su casa (`facciones.md` §6.2, lun 6/7) | 0 |
 | Wade Meridian | La pick-up en el desvío a las cuatro: frena, no entra, sigue | Hollis ubica sin tocar (orden de Wade); cap-29 y cap-30 siembran el cable (P-088) | 0 |
 | Comunidad del Umbral | Nada | la caravana (cap-23) | 3 |
 | CNEA (Gerencia) | Nada en escena (Kreimer actúa como Custodia, no como asesor) | La causa con indagatoria (P-509) | 9 (**alerta**) |
@@ -38,17 +38,17 @@ Foto del estado del libro **después de cap-26** («La mesa larga», vuelco y re
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Lucía Etchart | **Ruptura con Kreimer** sin preguntas (el cronómetro); elige no dejar que él queme 2003 por ella; en la mesa lee entero y en voz alta, deja que Pedro corrija la cifra, le devuelve la constancia sin hablarle; levanta la mesa; libera a Gastón; pide el nombre de la 17 solo después del mate | En su lugar (el silencio con Pedro sigue hasta cap-29; los cuadernos de Raúl, sin devolver a Susana) |
+| Lucía Etchart | **Ruptura con Kreimer** con una sola pregunta, la de su padre («¿A mi papá también?»), y el cronómetro como respuesta a la anécdota; se va antes de los veinte minutos; elige no dejar que él queme 2003 por ella; en la mesa hace leer sin alisar («Ponga lo que dice.»), deja que Pedro saque la cifra, tacha su «¿Huemul?», le devuelve la constancia sin hablarle; levanta la mesa; libera a Gastón; pide el nombre de la 17 solo después del mate | En su lugar (el silencio con Pedro sigue hasta cap-29; los cuadernos de Raúl, sin devolver a Susana) |
 | Pedro Freire | Habla a la mesa, nunca a ella: la cifra, el parte, «Estos tienen el año.»; guardia hasta el alba; recibe la constancia y no la toca | En su lugar (la constancia entra al expediente en cap-28) |
-| Osvaldo Kreimer | Topo descubierto que no se explica: niega en una frase, limpia los anteojos, llama a la Custodia delante de ella; «Eso no le sirve a nadie.» | En su lugar (cap-33, cap-35) |
-| Owen Dekker | Traduce sin alisar y corrige la traducción de la empresa en voz alta; se niega a resumir la lista («No son personal.»); cree que la pick-up es por él | En su lugar |
-| Gastón Quiroga | Ordena las fotocopias de Rosa; objeta la cortina sin chiste; le pasa la planilla de la isla; encuentra «Jérshel»; «Ya podés decirlo» sin respuesta (contención elegida) | En su lugar |
-| Facundo Tello | Pan, «Vos, cortá», papas en la plancha, el desayuno; acepta irse una semana a disgusto | En su lugar |
+| Osvaldo Kreimer | Topo descubierto que no se explica: niega en una frase larga, llama a la Custodia delante de ella; «Eso no le sirve a nadie.»; ante la pregunta por Raúl se limpia los anteojos, se refugia en el recuerdo del Centro y, con la esfera delante, dice «Sí.» | En su lugar (cap-33, cap-35) |
+| Owen Dekker | Traduce sin alisar y corrige la traducción de la empresa en voz alta (*personal*, *desmayo*); se niega a resumir la lista («Perdón. No son personal.», su único perdón); cree que la pick-up es por él | En su lugar |
+| Gastón Quiroga | Ordena las fotocopias de Rosa; frena a Facundo en el horno («Ese no.»); objeta la cortina sin chiste; encuentra «Jérshel»; «Ya podés decirlo» sin respuesta (contención elegida) | En su lugar |
+| Facundo Tello | Pan, «Vos, cortá», papas en la plancha, el desayuno; «Es mi casa», y acepta irse una semana | En su lugar |
 
 ## Lo que el lector ya vio de la historia secreta
 
 - Todo lo de las fotos de cap-00 a cap-25.
-- Cap-26 agrega: Kreimer tenía H-41 en su casa y la devolvía a «Ernesto», con lo que pensaba quemar (los cuadernos robados de Raúl, su informe de 1997 y la constancia de Pedro, las impresiones del cuaderno de Lucía, la copia de 2003); la declaración de 1945 (fs. 6) sobre carga desembarcada y un bote en tierra; MARINO firmaba avisos de agosto de 1945 a diciembre de 1952 en las fechas en que se movía la caja, y la cortina empieza con el parte del periscopio de Javier; la tripulación del U-530 quedaba ausente al mirar el cajón y volvía viendo un lugar con nieve, una muchacha rapada que decía nombres y hombres con número cosido; *Nicht ansehen* era una norma de Pfister sin base que a bordo cobraba; Vogel nació en Lüderitzbucht; el barco estuvo unas cuatro horas y media sin gobierno; los operadores del protocolo eran prisioneros; la 17 es Lewin, H., de Breslau, fusilada el 9.2.45 «al intentar huir»; los sonidos de Javier son nombres de la lista de Pfister (Herschel Kupferberg).
+- Cap-26 agrega: Kreimer tenía H-41 en su casa y la devolvía a «Ernesto», con lo que pensaba quemar (los cuadernos robados de Raúl, su informe de 1997 y la constancia de Pedro, las impresiones del cuaderno de Lucía, la copia de 2003); Kreimer admite que a Raúl también («Sí.»); la declaración de 1945 (fs. 6) sobre carga desembarcada y un bote en tierra; MARINO firmaba avisos de agosto de 1945 a diciembre de 1952 en las fechas en que se movía la caja, y la cortina empieza con el parte del periscopio de Javier; la tripulación del U-530 quedaba ausente al mirar el cajón y volvía viendo un lugar con nieve, una muchacha rapada que decía nombres y hombres con número cosido; *Nicht ansehen* era una norma de Pfister sin base que a bordo cobraba; Vogel nació en Lüderitzbucht; en Silesia el objeto daba poco; Adler murió y lo entregaron al mar el 30 de junio; el barco anduvo unas cuatro horas y media sin nadie al timón; los operadores del protocolo eran prisioneros; la 17 es Lewin, H., de Breslau, fusilada el 9.2.45 «al intentar huir»; los sonidos de Javier son nombres de la lista de Pfister (Herschel Kupferberg).
 - Lo que el lector **no** vio: el texto de la entrada del muchacho argentino; la última entrada; qué dice la declaración de 2003; el apellido de «Ernesto» en boca de Lucía; la mujer de la bahía.
 
 ## Curva de tensión
@@ -57,34 +57,34 @@ Foto del estado del libro **después de cap-26** («La mesa larga», vuelco y re
 |---|---|---|---|
 | cap-00 a cap-24 | — | — | ver `escaleta/estado-hilos/cap-24.md` y anteriores |
 | cap-25 | 8 | la cuenta en voz alta en la cámara de frío | ver `escaleta/estado-hilos/cap-25.md` |
-| cap-26 | 9 | el cronómetro sobre el escritorio; «Jérshel» | alta en Dina Huapi (la caja, Kreimer, «Ernesto»), baja a trabajo en la mesa con respiro de Facundo, sube con la cifra y la cortina, amenaza con la pick-up, cae al alba en la lista leída uno por uno |
+| cap-26 | 9 | el cronómetro sobre el escritorio («¿A mi papá también?» / «Sí.»); «Jérshel» | alta en Dina Huapi (la caja, Kreimer, «Ernesto», la pregunta), baja a trabajo en la mesa con respiro de Facundo, sube con la cifra y la cortina, amenaza con la pick-up, cae al alba en la lista leída uno por uno |
 
 ## Voces
 
 Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-25 siguen en sus fotos.
 
-- **Lucía** (cap-26): «—Tenés lo que tarde en irme.» / «—Ponga lo que dice.» / «—Ya podés decirlo, Gastón —dijo Lucía.» Coincide: órdenes cortas, la cifra («Sin eso no sé cuánto costó mirar.»).
-- **Pedro** (cap-26): «—Cuatro horas y media parado —dijo—.» / «—La guardia —dijo Pedro, sin darse vuelta.» / «Malena tiene once avisos de estos con el año tapado» Coincide: frases de parte, dichas a la mesa.
-- **Osvaldo Kreimer** (cap-26): «—Querida —dijo.» / «—Preguntame algo, Lucía. Lo que quieras. Te lo contesto todo.» / la defensa en una sola frase larga con subordinadas. Coincide con la frase larga de profesor; **se aleja**: «—Veinte minutos —dijo.» y «Lucía. Eso no le sirve a nadie.» son réplicas cortas que `personajes.md` no le da. Se sostiene como quiebre (el topo sin clase que dar); marcarlo para que no se vuelva su voz en cap-33 y cap-35.
-- **Owen Dekker** (cap-26): «—*Häftlinge* no es personal. Son prisioneros.» / «—No. —Dekker se sacó el otro guante—. Perdón. No son personal.» / «—Perdón —dijo Dekker—. Es mi teléfono. Es por mí. Perdón.» Coincide (las disculpas, la palabra buscada, el cuaderno).
-- **Gastón** (cap-26): «—Pará. Que los avisos caigan cuando se mueve la caja puede querer decir…» (la frase larga que corta Pedro) / «—Ese no.» Coincide.
+- **Lucía** (cap-26): «—Tenés lo que tarde en irme.» / «—¿A mi papá también?» / «—Ponga lo que dice.» / «—Ya podés decirlo, Gastón —dijo Lucía.» Coincide: órdenes cortas, la cifra («Sin eso no sé cuánto costó mirar.»).
+- **Pedro** (cap-26): «—Cuatro horas y media sin nadie al timón —dijo—.» / «—La guardia —dijo Pedro, sin darse vuelta.» / «Malena tiene once avisos de estos con el año tapado» Coincide: frases de parte, dichas a la mesa.
+- **Osvaldo Kreimer** (cap-26): «—Querida —dijo.» / «—Cuando yo entré al Centro, tu padre ya tenía la llave de la sala, y los sábados, cuando el pabellón quedaba vacío, nos dejaba a los nuevos mirarlo calibrar con una paciencia que después no encontré en nadie.» / «—Sí.». Coincide con la frase larga de profesor (la negación y la anécdota); **se aleja**: «—Veinte minutos —dijo.», «Lucía. Eso no le sirve a nadie.» y «Sí.» son réplicas cortas que `personajes.md` no le da. «Sí.» es deliberada (ficha y plan: `cap-26-v10-cambios.md`, punto 1); se sostiene como quiebre (el topo sin clase que dar). Marcarlo para que no se vuelva su voz en cap-33 y cap-35.
+- **Owen Dekker** (cap-26): «—*Häftlinge* no es personal. Son prisioneros.» / «—No. —Dekker se sacó el otro guante—. Perdón. No son personal.» / «—Es mi teléfono. Es por mí.» Coincide (la palabra buscada, el cuaderno); las disculpas bajan a una («Perdón. No son personal.»), que se carga por eso.
+- **Gastón** (cap-26): «—Pará.» / «porque en Bariloche te venden los folletos de Inalco en cada kiosco.» (la frase larga, entera: desde v14 ya no corta en «…», que había usado en cap-25) / «—Ese no.» Coincide.
 - **Facundo** (cap-26): «—Esa, que no cojea.» / «—Vos, cortá» / «—Entonces el desayuno lo hago yo, y se van todos comidos.» Coincide.
 
 ## Motivos
 
 | motivo | dónde apareció | estado |
 |---|---|---|
-| testigo | Kreimer, testigo de que ella no pregunta; la mesa entera oye la lista; Pedro en la ventana | **se carga** |
+| testigo | Kreimer, que tiene que contestar delante del cronómetro de Raúl; la mesa entera oye la lista; Pedro en la ventana | **se carga** |
 | grabación | la bitácora (Dalldorf anota lo que los hombres vieron); la planilla de Lucía; las impresiones de su cuaderno; el protocolo; la birome verde de Rosa | **fuerte**: el capítulo es lectura de registros |
 | memoria | el parte del periscopio escrito de memoria; «L. diría que falta el blanco» | se carga |
-| silencio | Lucía no pregunta a Kreimer; no le habla a Pedro; da vuelta la copia de 2003; Gastón no contesta | fuerte, con salida («Ya podés decirlo») |
+| silencio | Lucía le hace a Kreimer una sola pregunta y ninguna sobre la caja; no le habla a Pedro; da vuelta la copia de 2003; Gastón no contesta | fuerte, con salida («Ya podés decirlo») |
 | guardia | Pedro, de cuatro al alba | **se carga**: primera vez en escena |
-| relojes | el cronómetro de Raúl andando y parado en la 40; «Veinte minutos»; la cifra de horas; las horas de cada entrada | fuerte (la cifra del capítulo: cuatro horas y media) |
-| manos | dos dedos por el borde; los guantes de Dekker (se los saca dos veces); la uña de Gastón; el cuchillo por el mango; «Cerró la mano sobre la página» | se gasta otra vez (cap-25 ya pedía respiro): que cap-27 las deje descansar |
+| relojes | el cronómetro de Raúl andando, girado hacia Kreimer («Iba por los doce minutos.») y parado en la 40; «Veinte minutos»; la cifra de horas; las horas de cada entrada | fuerte (la cifra del capítulo: cuatro horas y media) |
+| manos | dos dedos por el borde; los anteojos limpiados con el borde del pulóver; Gastón agarra la muñeca de Facundo; los guantes de Dekker (se los saca dos veces); la uña de Gastón; el cuchillo por el mango; «Cerró la mano sobre la página» | se gasta otra vez (cap-25 ya pedía respiro): que cap-27 las deje descansar |
 
 **Lugares, detalles ya usados (rotar).**
-- Casa de Kreimer en Dina Huapi: la entrada de ripio bajo los álamos; la puerta de vidrio a la cocina; las macetas regadas; las dos tazas y la tetera boca abajo sobre el repasador; la radio apagada; el estudio con la estufa armada y fría, la silla del comedor con la pila, el escritorio con H-41 y el teléfono fijo de tubo; la mesa al lado de la estufa con la bolsa de facturas. No se usaron: la biblioteca de tres paredes, la escalera de riel, la lavanda, la huerta.
-- Ahumadero: la mesa larga con hule, las dos tablas de pan, el paño limpio, la lámpara colgada sobre la mesa, la cocina a oscuras, el vidrio blanco de helada, la ventana al desvío de ripio, la tranquera, la plancha, el horno grande con el teléfono adentro, la cafetera de filtro, la pileta. Ya gastados: la cámara de frío (cap-25), la mesa larga (cap-26).
+- Casa de Kreimer en Dina Huapi: la entrada de ripio bajo los álamos; la puerta de vidrio a la cocina; las macetas regadas; las dos tazas y la tetera lavadas en el escurridor; la radio apagada; el estudio con la estufa armada y fría, la silla del comedor con la pila, el escritorio con H-41 y el teléfono fijo de tubo; la mesa al lado de la estufa con la bolsa de facturas. No se usaron: la biblioteca de tres paredes, la escalera de riel, la lavanda, la huerta.
+- Ahumadero: la mesa larga con hule, las dos tablas de pan, el paño limpio, la lámpara colgada sobre la mesa, la cocina a oscuras, las esquinas de la ventana blancas de helada, el vidrio blanco al amanecer, la ventana al desvío de ripio, la tranquera, la plancha, el horno grande con el teléfono adentro, la cafetera de filtro, la pileta. Ya gastados: la cámara de frío (cap-25), la mesa larga (cap-26).
 - La 40 con el lago a la derecha (de vuelta, hacia el oeste).
 
 ## Relaciones
@@ -92,13 +92,13 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-25 s
 | relación | punto | capítulos sin beat |
 |---|---|---|
 | R-01 Lucía y Pedro | **Tregua sin palabras**: él corrige la cifra a la mesa, ella anota «P. F.»; no le dice que se siente; le deja la traducción y la constancia. No es perdón | 0 |
-| R-05 Lucía y Kreimer | **Ruptura**: el cronómetro; él llama a «Ernesto» delante de ella; ella deja la llave en la puerta | 0 |
-| R-07 Lucía y Raúl | Beat: los cuadernos recuperados; «L. diría que falta el blanco»; «Medía la sombra del cerro.» | 0 |
-| R-11 Lucía y Gastón | Beat: la planilla de la isla; «Ya podés decirlo»; el mate sin respuesta | 0 |
-| R-13 Lucía y Dekker | Beat: colegas desconfiados; dos lecturas; «Ponga lo que dice.» | 0 |
+| R-05 Lucía y Kreimer | **Ruptura**: el cronómetro; él llama a «Ernesto» delante de ella; «¿A mi papá también?» / «Sí.» (P-519 pagada); ella se va antes de los veinte minutos y deja la llave en la puerta | 0 |
+| R-07 Lucía y Raúl | Beat fuerte: los cuadernos recuperados; la pregunta por él a Kreimer y el «Sí.»; «L. diría que falta el blanco»; «Medía la sombra del cerro.»; la llave de la sala y los sábados de calibración | 0 |
+| R-11 Lucía y Gastón | Beat: «Ya podés decirlo»; el mate sin respuesta | 0 |
+| R-13 Lucía y Dekker | Beat: colegas desconfiados; «En alemán primero»; «Ponga lo que dice.»; «Espere. Que Gastón termine de cebar.» | 0 |
 | R-03 Pedro y Javier | Beat: el parte firmado por su padre, escrito de memoria; los nombres que contaba su padre | 0 |
 | R-16 Javier y Rosa (y Pedro) | Beat: la birome verde de Rosa leída en voz alta por Gastón | 0 |
-| Lucía y Facundo (sin ID) | Le pide irse una semana; él protesta y hace el desayuno | 0 |
+| Lucía y Facundo (sin ID) | Le pide irse una semana; «Es mi casa»; él hace el desayuno | 0 |
 | R-06 Pedro y Olaciregui | Tenue: «Ernesto», oído por Lucía, no por Pedro | 0 (tenue) |
 | R-04 Lucía y Susana | Tenue: «Esos son de Susana»; Lucía piensa en devolvérselos y no lo hace (silencio declarado hasta cap-29) | 0 (tenue) |
 | R-02 Pedro y Malena | Tenue: «Malena tiene once avisos…» | 0 (tenue) |
@@ -116,14 +116,14 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-25 s
 
 ## Agencia
 
-Lucía empuja todo el capítulo: entra sin avisar, pone el cronómetro, elige qué se lleva y dónde deja 2003, ordena la lectura («En alemán primero»), levanta la mesa, libera a Gastón, pide el nombre. Pedro empuja la cifra y la cortina por su cuenta. Sin alerta.
+Lucía empuja todo el capítulo: entra sin avisar, pone el cronómetro, elige qué se lleva y dónde deja 2003, hace la pregunta por su padre y se va antes del plazo de Kreimer, ordena la lectura («En alemán primero»), levanta la mesa, libera a Gastón, pide el nombre. Pedro empuja la cifra y la cortina por su cuenta. Sin alerta.
 
 ## Tema: hablar o callar
 
-- Lucía: calla ante Kreimer (no le da la pregunta que él quiere contestar con Raúl); deja que 2003 sobreviva en manos de la Custodia en lugar de que él la queme por ella (costo: su vergüenza archivada); hace leer el cuaderno entero y en voz alta; le dice a Gastón «Ya podés decirlo».
-- Kreimer: habla mucho para no decir nada; calla todo lo de 1997 y de abril; dice el nombre de pila de la Custodia delante de ella.
+- Lucía: ante Kreimer calla todo lo de la caja y de abril y dice una sola cosa, «¿A mi papá también?»; cuando él contesta con un recuerdo del Centro, no habla: gira el cronómetro hasta que él dice «Sí.» (costo: oírlo); deja que 2003 sobreviva en manos de la Custodia en lugar de que él la queme por ella (costo: su vergüenza archivada); hace leer el cuaderno entero y en voz alta; le dice a Gastón «Ya podés decirlo».
+- Kreimer: habla mucho para no decir nada; calla lo de abril; de 1997 dice una sílaba, «Sí.», después de intentar la anécdota; dice el nombre de pila de la Custodia delante de ella.
 - Pedro: habla solo a la mesa, en cifras y fechas; calla ante la constancia.
-- Dekker: habla de más («No son personal.»): se niega a resumir.
+- Dekker: habla de más («No son personal.»): se niega a resumir; corrige en voz alta su propia traducción para la empresa.
 - Gastón: libre de hablar, elige no hacerlo.
 
 ## Última aparición
@@ -135,7 +135,7 @@ Lucía empuja todo el capítulo: entra sin avisar, pone el cronómetro, elige qu
 | Owen Dekker | cap-26, escena 3 (la mesa, la mano sobre la página de la lista) |
 | Gastón Quiroga | cap-26, escena 3 (lee «Jérshel») |
 | Facundo Tello | cap-26, escena 3 (apaga la plancha) |
-| Osvaldo Kreimer | cap-26, escena 1 (en su estudio, con H-41 y la copia de 2003) |
+| Osvaldo Kreimer | cap-26, escena 1 (en su estudio, con H-41 y la copia de 2003, después de decir «Sí.») |
 | Olaciregui | cap-26 («Ernesto», por teléfono, sin apellido); nombrado: cap-24 |
 | Hollis | cap-26 (la pick-up, sin nombre); en escena: cap-23 |
 | Malena | cap-26 (nombrada por Pedro); en escena: cap-23 |
@@ -167,7 +167,7 @@ Lucía empuja todo el capítulo: entra sin avisar, pone el cronómetro, elige qu
 | el teléfono fijo de Kreimer | cap-26 |
 | la lámina de S-114 | cap-25 (de memoria); en depósito judicial |
 
-Capítulos desde el último respiro: 0 (Facundo y el pan, «Vos, cortá», el mate de Gastón).
+Capítulos desde el último respiro: 0 (Facundo y el pan, «Vos, cortá», las papas en la plancha, el desayuno).
 
 ## Apertura y cierre
 
@@ -176,30 +176,40 @@ Capítulos desde el último respiro: 0 (Facundo y el pan, «Vos, cortá», el ma
 
 ## AJUSTA (para las fichas futuras)
 
-De `borradores/parte-4/cap-26-v6-continuidad.md` (10 AJUSTA, ninguna ROMPE), comprobadas contra v7 y de nuevo contra v9 (siguen iguales); `decisiones.md` (2026-11-21, «Notas N-1 a N-10») ya las resolvió. Más una de `cap-26-v8-continuidad.md` (A-14) y una del recierre (A-15).
+De `borradores/parte-4/cap-26-v6-continuidad.md` (10 AJUSTA, ninguna ROMPE), comprobadas contra v7, v9 y v13; `decisiones.md` (2026-11-21, «Notas N-1 a N-10») ya las resolvió. Más una de `cap-26-v8-continuidad.md` (A-14), una del recierre de v9 (A-15) y las del recierre de la alfa sobre v13 (A-16 a A-22). Donde v13 cambia lo que una AJUSTA decía, se corrige en su lugar.
 
-- **A-1. La cifra: 4 h 30 min** («Cuatro horas y media parado»). La heredan la cronología y cap-31.
-- **A-2. La bitácora fechada en página**: 25/6 03.10 (marinero T., Lüderitzbucht); 27/6 22.50 (marinero R.); el Doktor, el aparejo y Adler después; en julio, la noche de la costa, con tres entradas (*Wer einen Mann sucht*, «En la torre, mirando la costa.»; el muchacho argentino, escrita en el bote antes de bajar; la última, marcada). Ninguna entrada es del 7 de julio ni de vuelta a bordo.
+- **A-1. La cifra: 4 h 30 min** («Cuatro horas y media sin nadie al timón», desde v13; antes «parado»). La heredan la cronología (ya corregida) y cualquier ficha que la cite: el barco anduvo sin gobierno, no estuvo parado.
+- **A-2. La bitácora fechada en página**: 25/6 03.10 (marinero T., Lüderitzbucht); 27/6 22.50 (marinero R.); el Doktor, el aparejo y Adler (30/6, «Lo entregaron al mar.») después; en julio, la noche de la costa, con tres entradas (*Wer einen Mann sucht*, «En la torre, mirando la costa.»; el muchacho argentino, escrita en el bote antes de bajar; la última, marcada). Ninguna entrada es del 7 de julio ni de vuelta a bordo.
 - **A-3. Las impresiones de las hojas 1 a 30 se quedan en lo de Kreimer.** Cap-30 y cap-33 lo saben.
 - **A-4. Lo que se lleva Lucía**: cuadernos de Raúl, carpeta de 1997, hoja de Dalldorf y carbónicas. La copia de 2003, dentro de H-41 boca arriba. La constancia, al lado de la taza de Pedro. La llave de la cinta verde, puesta en la puerta de vidrio: ninguna ficha posterior le da esa llave a Lucía (P-069 PAGADA).
 - **A-5. Dato nuevo de Raúl, por Kreimer**: «Medía la sombra del cerro.»
 - **A-6. Previstas para cap-26 que la página no paga**: P-122, P-129, P-130, P-131, P-132, P-151. En el ledger siguen ABIERTAS con la marca; el arquitecto las corre (cap-30 propuesto).
-- **A-7. Glosario**: *Bedienungspersonal (Häftlinge)*; «a.d.F.e.» (*Auf der Flucht erschossen*); «Ostrm.» / *Obersteuermann*; marinero R., marinero T., Brandt en la bitácora; la lista de doce; «Bendin» / «Będzin»; *la torre*.
+- **A-7. Glosario**: *Bedienungspersonal (Häftlinge)*; *abwesend*; *mit weißem Faden*; «a.d.F.e.» (*Auf der Flucht erschossen*); Kurrent; «fs. 6»; «Ostrm.» / *Obersteuermann*; marinero R., marinero T., Brandt en la bitácora; la lista de doce entera, con sus pueblos; «Bendin» / «Będzin»; *la torre*. Pasados al glosario en el recierre de v13 los que faltaban.
 - **A-8. La mesa se levanta** («Nadie duerme otra noche acá.»; Facundo, una semana). El teléfono de la empresa sigue en el horno y la página no dice quién se lo lleva: si alguien lo prende, es señal nueva para Hollis.
 - **A-9. El muchacho argentino y la última entrada salen del diseño viejo**: manda la página. Desalineados `plan-general.md` (epígrafes de la Parte Cuatro, fila 29) y la ficha de cap-26. Para el epígrafe de cap-29: Dalldorf solo escribe lo que vio desde el bote antes de bajar (el muchacho con el farol, hasta las rodillas, el cabo de la borda); no el cajón en la ola, ni la mirada sostenida, ni *Lesen*. Para el de cap-30: la última entrada también se escribe en el bote, antes de envolver el cuaderno. En el ledger, P-011 lleva la nota. Decide el arquitecto.
 - **A-10. P-039 cambia de ancla de progreso**: «—La guardia —dijo Pedro, sin darse vuelta.» (no "Siempre a esta hora"). Anotado en la fila de P-039 sin pasar a la columna `ancla` (que lleva solo siembras).
 - **A-11 (nueva en el cierre). Lo que Lucía sabe de la Custodia**: solo «Ernesto», de pila, marcado de memoria; no oye apellido. Ninguna ficha posterior le pone "Olaciregui" en la boca sin una escena que se lo dé.
 - **A-12 (nueva). Pedro no oyó «Ernesto»**: estaba en el ahumadero. Lo que sabe de dónde salieron las carbónicas y la constancia lo ve en la mesa; la página no dice que Lucía le cuente la casa de Kreimer.
 - **A-13 (nueva). El cronómetro**: Lucía lo paró en la 40, con el lago a la derecha (vuelta hacia el oeste); lo tiene en el bolsillo. La cifra de lo que duró no se dice. Es su uso de cap-26 (una vez por capítulo).
-- **A-14 (recierre v9). P-519 no se paga en página.** El ledger prevé el pago en cap-26 («¿A mi papá también?», después de «Ernesto. Vino Lucía.», con el cronómetro andando; `decisiones.md` 2026-11-21, «Mejora 5»), pero v9 no tiene la pregunta y Kreimer sigue ofreciendo «Te lo contesto todo.». Queda ABIERTA con la marca: o la reescritura de la alfa (`informes/plan-revision.md`, Parte Cuatro, ítem 3) la escribe en cap-26, o el arquitecto la mueve con una entrada en `decisiones.md`. Cap-33 y cap-35 no la repiten. Las fotos posteriores no la dan por pagada; si se paga en cap-26, R-05 y el arco de Lucía cambian desde acá.
+- **A-14 (recierre v9; resuelta en v13). P-519 PAGADA en página**: «—¿A mi papá también?» / la anécdota del Centro / el cronómetro girado («Iba por los doce minutos.») / «—Sí.». Ya no está «Te lo contesto todo.». Las fotos de cap-27 en adelante no la mencionan y no se reescriben: dan por hecho la ruptura, que sigue igual; lo nuevo es que **Lucía sabe desde cap-26 que Kreimer también firmó contra Raúl** (el informe de 1997). Cap-33 («Lo de mi papá no se firma de noche en una playa») y cap-35 son compatibles y no repiten la pregunta. Las filas P-519 y P-203 de la `## Auditoría libro` del ledger todavía las dan sin pago y sin Adler: las actualiza la próxima auditoría.
 - **A-15 (recierre v9). Los dos cortes de v8 no cambian nada de lo que las fotos posteriores dan por hecho**: Kreimer sigue de pie en el estudio y Lucía pasa «a su lado»; Pedro, en la mesa, queda sin gesto hasta la taza de la escena siguiente. En la lista de manos (Motivos) no figuraban; el motivo se gasta un poco menos.
 
-Notas de v6 (N-1 a N-10) quedan para el corrector y la alfa (v8 no las tocó; siguen N-5 y N-8 en v9): el pasaje de las carbónicas a Dekker sin verse; «Las primeras y las últimas tenían el canto chamuscado.» contra «la última hoja, la del canto quemado»; «traducción de la empresa» / «para la fundación»; el sujeto de «A las once fue a prender el horno grande» (Facundo, por la escena, pero el sujeto anterior es Dekker); *la torre*.
+- **A-16 (recierre v13). Adler muere en página** («*Adler, 30. Juni*»; «Lo entregaron al mar.»). La resta de P-203 (56 con 2; 54 sin pasajeros) ya puede cerrar con el comunicado; la cronología pasa la fila del 30/6/1945 a «en página».
+- **A-17 (recierre v13). En Silesia el objeto «daba poco»** («Contactos de horas para que se parara un péndulo, nunca dos veces igual. Las operadoras duraban poco.»). Compatible con cap-31 (Pfister «probó con perros» en Silesia, «y tampoco») mientras cap-31 no diga que en Silesia no daba nada; si alguna ficha posterior lo dice, contradice esta línea.
+- **A-18 (recierre v13). PF-09 se desarma con un gesto de Lucía**, no de Gastón: tacha con una raya su «¿Huemul?» de la hoja del 17 de mayo. Gastón no le pasa la planilla. Nadie dice «Huemul» en voz alta.
+- **A-19 (recierre v13). El cuaderno de Dalldorf no se describe en cap-26** (salen las hojas cuadriculadas, el canto chamuscado de las primeras y el «NICHT ANSEHEN» en imprenta con dos rayas, que siguen en cap-24). Queda «la última hoja, la del canto quemado»: la nota N-5 de v6 deja de aplicar.
+- **A-20 (recierre v13). Kreimer ya no ofrece contarlo todo** y no queda «Lucía no contestó». Ninguna ficha posterior puede citar «Te lo contesto todo.» como dicho en cap-26.
+- **A-21 (recierre v13). El parte del periscopio va en cap-26 con la forma de cap-18**, en tres líneas («San Antonio Este, 18 de julio de 1945.» / «12.10. Avistado periscopio frente al puerto, rumbo N. Sumergió. Se informó al jefe del puesto.» / «Vigía: Marinero Javier Freire»), letra por letra.
+- **A-22 (recierre v13). La cronología no tenía las filas de 2026 de cap-26**; se agregaron (lun 6/7 tarde a mar 7/7 al alba). Lucía llega al ahumadero «antes de las cinco»; Dekker entra a las 19.30; la pick-up, hacia las cuatro del martes 7.
+
+- **A-23 (recierre v15). Las cinco correcciones sin juez de v14 no cambian nada de lo que las fotos posteriores dan por hecho**: «pick-up» con guion, como el glosario; «A las once Facundo fue a prender el horno grande»; un solo dueño de la traducción («La hice yo, pero es de ellos.» / «En la traducción que hice para ellos dice personal.»); Adler aparece una sola vez, en la entrada de horas («Las dos entradas siguientes las leyeron sin que nadie dijera nada: el Doktor, el aparejo de torpedos.»), así que la bitácora leída en cap-26 tiene el Doktor y el aparejo sin comentario y después la entrada de Adler y de las horas; Gastón termina su objeción en «en cada kiosco.», sin corte. En el ledger, las notas viejas de P-030, P-088, P-125, P-126 y P-195 que citaban la redacción anterior (‹el Doktor, el aparejo de torpedos, Adler›, ‹una pickup›, ‹once minutos›, ‹Cuatro horas y media parado›) llevan una nota de recierre con la cita actual; ninguna ancla cambia.
+
+Notas de v6 (N-1 a N-10) para el corrector: el pasaje de las carbónicas a Dekker sin verse (Pedro se las pide «con la mano abierta»; las trajo Lucía en la carpeta); *la torre*. Resueltas en v14: la traducción con dos dueños y el sujeto del horno. N-5 («Las primeras y las últimas tenían el canto chamuscado.») ya no aplica: la frase salió en v10. Queda para el corrector la nota C-1 de `cap-26-v14-continuidad.md`: el «—Sí.» de Kreimer viene después de una acción de Lucía.
 
 ## Para el próximo capítulo
 
 - Cap-27 en adelante: la mesa se levantó a la mañana del martes 7; cada uno se llevó lo suyo y nadie duerme otra noche en el ahumadero (Facundo, una semana afuera). Dónde va cada uno lo decide la ficha.
-- Lucía tiene: los cuadernos de Raúl (sin devolver a Susana: silencio hasta cap-29), la carpeta de 1997, la hoja de Dalldorf, las carbónicas, su planilla con «P. F.» y «J. F.», el cronómetro. Sabe: «Ernesto», la 17, los doce nombres, la cifra, la cortina. No sabe: el apellido de Ernesto, la última entrada, el texto de 2003 que dio vuelta.
+- Lucía tiene: los cuadernos de Raúl (sin devolver a Susana: silencio hasta cap-29), la carpeta de 1997, la hoja de Dalldorf, las carbónicas, su planilla con «P. F.», «J. F.» y el «¿Huemul?» tachado, el cronómetro. Sabe: «Ernesto», que Kreimer también firmó contra su padre («Sí.»), la 17, los doce nombres, la cifra, la cortina, que Adler murió. No sabe: el apellido de Ernesto, la última entrada, el texto de 2003 que dio vuelta.
 - Pedro tiene la traducción de la entrada del muchacho y la constancia de 1997; el silencio de Lucía sigue (tregua, no perdón). Dekker tiene el cuaderno y el protocolo.
 - Kreimer, con H-41 y la copia de 2003 adentro, esperando a «Ernesto».
 - Wade ubicó el ahumadero (la pick-up); el teléfono de la empresa sigue en el horno.
