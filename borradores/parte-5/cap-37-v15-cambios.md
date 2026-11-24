@@ -1,0 +1,27 @@
+# cap-37 v15: cambios (modo 2, ítem 38 de `informes/plan-revision.md`)
+
+Base: v14 (copia en v15). Extensión: 4.010 → 3.132 palabras (ficha: 3.000; 104 %).
+
+REESCRITURA JUSTIFICADA: escena 4 (la puerta y la cadena), tramo de la espera y la cadena. El ítem 38 (LC-E §1, §5, §8, grave) la marca rota en su estructura: la cadena repetía el mecanismo de la playa. La fila pasa a un párrafo de hechos y se dramatiza la espera con el cuaderno mientras los ciento ochenta lo despiertan mirándolo.
+REESCRITURA JUSTIFICADA: escenas 1 y 2 (la credencial; la resolución y la cuenta), comprimidas por LC-F (oferta y no de la jueza en un párrafo cada una, Caroline en una línea, la nota de Gastón en dos o tres oraciones).
+
+## Cambios, por impacto
+1. **La cadena no repite la playa (LC-E §1, §5, §8).** Lo que la playa ya mostró (las filas mano con mano, el cartón abajo, Nadia con el suero, las mantas plateadas, el que vuelve temblando) va en un solo párrafo de hechos, que abre «Lo demás ya lo conocían de la playa.». Lo dramatizado: los ciento ochenta que lo despiertan mirándolo antes de que nadie toque («Llevaba dos meses en ese cajón de cemento sin que nadie lo mirara.»; la curva de arranque, en el vocabulario de Lucía: «Era la curva de cualquier equipo que se prende en frío: las primeras lecturas no se usan.») y la espera con el cuaderno de Raúl (Ismael, la señora de los nietos, la policía, los renglones que se acortan). Adentro, en el orden pedido: 2003, las noches de Raúl, Hanna, la mujer que canta (sin cambios).
+2. **(a) l. 287 sale**: el párrafo «El testigo guardaba el renglón que no cerraba…» entero. P-138 pasa a cap-29 (ítem 30). Aviso a continuidad: el pago de P-036 y la «página de testigo» de la ficha (Emoción) pierden esas citas; lo que se ve es testimonio queda en el orden del pedido (2003 primero) y en la visión misma.
+3. **(a) «Estaba tibio.» sale; (d) ningún *tibio* en el capítulo.** La palma encuentra otra cosa (BAJA-3): «Apoyó la palma desnuda en el casco, sobre el borde áspero donde faltaba la astilla.»
+4. **(a) P-520, siembra:** en la resolución, después de la Cancillería: «la audiencia por ese pedido quedaba fijada para el lunes 21».
+5. **LC-F, la oferta de la CNEA:** de unas 470 a unas 200 palabras. Quedan la apertura, «intacto», «indagatoria» (P-509), «La causa es del fiscal.» / «No digo que se cae.», «agotamiento y confusión», «Lo había dicho con la blusa planchada.», «¿Y si no estoy recuperada?», Osvaldo «que en paz descanse» y «Prudencia», la credencial y «Ya la tenía». Salen jurídico, «Nadie te va a pedir que digas que mentiste», el pasillo de linóleo, la mujer de Personal y quién firma.
+6. **LC-F, el no de la jueza:** un párrafo de narración con lo que Nadia dice de memoria, la línea citada y «Con la coma y todo… No apelo.». Sale «Y lo otro que pediste, el testigo de cada parte y el cronómetro ajeno, tampoco.» (aviso a continuidad: la cita del ledger en P-505; «Un cronómetro que no sea el mío» queda y se sostiene sola).
+7. **LC-F, Caroline:** una oración (el guante derecho, la declaración de abogados, sin el abuelo dicho en inglés) y «Facundo apagó la tele.».
+8. **LC-F y (a), Gastón:** el monólogo cortado en «…» sale entero (con él, «La tormenta de junio me hizo quedar como un tonto. La de julio no fue tormenta.» y la figura del pozo); la nota técnica va en narración: Hermanus nada el 23 de julio, junio la tormenta, las dos y catorce local frente al Brazo y sin explicación natural, el lóbulo de África más del doble de rápido (P-035), y la circulación entre geofísicos del Atlántico Sur (RV-11 vis. 1). Intocable: «—Pudiste separarlas» / «—Lo tenía crudo. Vos me dijiste.». La servilleta de la vereda dibuja «la caída de las dos y catorce» (ya no hay «pozo» en página).
+9. **Plan de la mesa, recortado:** Pedro entra en altavoz al abrir la discusión (L-99), no al final. La cuenta de la séptima parte queda intacta (intocable). Facundo: «Doscientos. Cocino en la vereda. Que sea público.» (sale el intercambio con Gastón). La discusión de Malena por filmar la apertura queda en tres réplicas y su cesión es cerrar el cuaderno. Nadia a Pedro, una réplica.
+10. **(a) Facundo:** «Vos, pelá» y la bolsa de papas salen; queda el cuchillo al del trípode.
+11. **(b) E-L MEDIA-9:** sale «El joven siguió con los ojos abiertos, quieto.»; la ausencia del policía entra por su radio, que lo llama y contesta el compañero.
+12. **(c) E-L BAJA-6:** la olla es de guiso; salen las lentejas (y el plato en la mano de Pedro, que además era comida como cuidado).
+13. **(a) suspensivos:** queda uno solo en el capítulo, el de Lucía en la tumba («que me planchaste la…»); el de Gastón salió con el monólogo.
+14. **La tumba:** intacta salvo la doble réplica seguida de Lucía, que se une: «—No. Lo primero que voy a pedir es la comisión —dijo Lucía—…».
+15. **Escena 4, la llegada:** salen el viento y la nieve del domingo, los de Cosquín con la cebolla, la túnica de Ismael, el bolso de Pedro, «¿Te pusiste algo abajo?», la libreta del oficial, el perdón de Dekker (tope de la Parte) y Susana mirando por encima del hombro de Pedro. Dekker entra al abrir la escena, en el cordón con su cuaderno.
+
+## Notas no atendidas
+- Ninguna del ítem 38. El párrafo de la página de testigo sale como pide (a), aunque la ficha (Emoción) la pida: manda el plan.
+- Intocables respetados: «Lo tenía crudo. Vos me dijiste.»; «Los dedos se iban cerrando de a uno.» (P-521); la cuenta de la séptima parte; el cementerio y la mano de la madre en la cadena; el cierre.
