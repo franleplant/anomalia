@@ -90,23 +90,13 @@ Al pasar al lado de Lucía, le miró el bolsillo.
 
 * * *
 
-El caloventor de la pieza olía a polvo quemado. Lucía arrimó la mesa a la puerta y colgó el péndulo de la percha: el hilo de nailon, la pesa de un kilo. No tenía quién le mirara el reloj, y en la casa del Umbral le iban a mandar a Julián. Apoyó el teléfono contra el vaso del baño, encuadró la pesa y su propia cara y puso a filmar. Desenvolvió la astilla y dejó el pañuelo abierto en la mesa.
+El caloventor de la pieza olía a polvo quemado. Lucía colgó el péndulo de la percha, la pesa de un kilo en el hilo de nailon, y apoyó el teléfono contra el vaso del baño, filmando la pesa y su propia cara. Desenvolvió la astilla y empujó la pesa con un dedo. Cuando llegó al borde del arco, le apoyó la astilla con la palma desnuda, y la pesa no volvió. Contó sesenta con la boca cerrada y abrió la mano sobre el pañuelo.
 
-Empujó la pesa con un dedo. Cuando la pesa llegó al borde del arco, en el instante en que iba a volver, Lucía le apoyó la astilla contra la pesa con la palma desnuda. La pesa no volvió. Contó sesenta con la boca cerrada. En sesenta, abrió la mano sobre el pañuelo y la astilla cayó en el centro de la tela.
-
-Golpeaban la puerta. La pesa saltaba en el hilo con cada golpe, y la raya de sol del piso se había corrido hacia la cama. Era la dueña del hostal, con otra frazada.
-
-Lucía le pidió que se la dejara afuera, paró la grabación y fue para atrás hasta el momento en que la astilla tocaba la tela. Desde ahí, la mujer del video no hacía nada, ni un parpadeo. Detrás de ella, la pesa iba y venía, cada vez más corto. En la pantalla, la mujer volvía a los trece minutos y doce segundos y se miraba la mano.
-
-Se miró la mano de verdad, la que tenía apoyada en la fórmica. No temblaba. En la planilla, la columna de mayo estaba en tinta azul:
+En el video, la mujer volvía a los trece minutos y doce segundos. En la planilla, la columna de mayo estaba en tinta azul:
 
 «Bche: 25. MdP: 17. Caleta: 19».
 
-Abajo escribió, en lápiz: «Capilla: ¿13?». Era el número más bajo que había tenido, sacado lejos de cualquier mar. En Mar del Plata y en la caleta le había costado menos de lo que daba la cuenta, y al lado había anotado: «¿el mar?». Si la diferencia era el mar, en esta sierra seca, con olor a quema, tenía que dar justo la cuenta.
-
-En la carpeta, abajo de la planilla, estaban los números de Gastón: el campo, lugar por lugar, con Capilla subrayado porque era lo más hondo de su lista. Con esa hoja y una calculadora tenía la cuenta en un minuto. La dejó en la carpeta.
-
-Le dolían los dedos de la mano que había abierto. Envolvió la astilla en el pañuelo, la guardó en el bolsillo y bajó el péndulo de la percha. La segunda medición le iba a costar otro tanto, y a las nueve la pasaban a buscar.
+Abajo escribió, en lápiz: «Capilla: ¿13?». Era lo más bajo que había tenido, lejos de cualquier mar, y si la diferencia era el mar, en esta sierra seca tenía que dar justo la cuenta.
 
 * * *
 
@@ -224,7 +214,7 @@ Le dejó la manta en las rodillas, encima de la tabla, y volvió al viejo. Lucí
 
 Se levantó y fue a buscar a su hermana. Lucía dio vuelta la hoja.
 
-Sumó las filas con los dedos entumecidos: unas diecinueve horas entre todos, y tres de esas eran de Ismael. Los que habían estado al lado de Ismael en la ronda, Julián y la mujer del gorro rojo, habían tardado más que los de enfrente. Escribió abajo de la suma: «I.: 3 h de ~19. ¿1/6? ¿1/7?». Tres de unas diecinueve daban entre la sexta y la séptima parte, según cómo redondeara la suma, y eso era lo que había dado una sola noche.
+Sumó las filas con los dedos entumecidos: unas diecinueve horas entre todos, y tres de esas eran de Ismael. Los que habían estado al lado de Ismael en la ronda, Julián y la mujer del gorro rojo, habían tardado más que los de enfrente. Escribió abajo de la suma: «I.: 3 h de ~19. ¿1/6? ¿1/7?».
 
 Si Ismael hubiera subido solo, pidiendo lo mismo, todo eso era de él. Ella quería pedir una noche de noviembre de 1997: su padre entrando al Centro. Sola, con la astilla, eso le iba a costar lo mismo, o más. En la ronda iban a ser unas horas.
 
