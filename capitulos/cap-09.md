@@ -2,11 +2,11 @@
 
 Pedro salió a buscar leña y encontró en la huella las marcas de otro auto. Las cubiertas pisaban las de él en la nieve que la sombra de los coihues no había dejado derretir, así que eran de después. El auto había llegado hasta la tranquera, había frenado y había girado en tres tiempos, como se gira una lancha en una dársena chica, para salir de punta. Nadie había bajado: alrededor de las cubiertas la nieve estaba lisa. Por la ventana de la cocina se veía a Lucía con los guantes puestos, inclinada sobre la mesa. Pedro borró las marcas con la suela hasta la curva, cargó los troncos y entró.
 
-La mañana se fue en descartes. Con guantes de nitrilo, la astilla contra el plomo no hizo nada, y con la pinza tampoco. Lucía pesó el plomo otra vez, miró el plato rayado de la balanza y dijo que un peso sacado de ahí no lo iba a repetir nadie. Tachó el renglón con una sola raya, que lo dejaba leer. Con el mismo nailon colgó de la viga el paquete de yerba de la alacena, todavía cerrado.
+La mañana empezó por la mano desnuda: Lucía tocó la astilla sin pedirle nada, y el solo contacto le costó un par de minutos con los ojos abiertos. Ni con guantes ni con la pinza pasaba nada. Tachó el renglón del plomo sin borrarlo y colgó de la viga, con el mismo nailon, el paquete de yerba de la alacena, todavía cerrado.
 
 —Un kilo que pesó una fábrica —dijo—. Eso lo repite cualquiera.
 
-La primera prueba con la mano desnuda fue sin tope: ella quería saber cuánto aguantaba el paquete parado si nadie le ponía fin. Pedro tuvo el cronómetro. Ella se fue y volvió, y él supo qué había cortado la prueba cuando la vio escribir:
+La primera prueba con la yerba fue sin tope: ella quería saber cuánto aguantaba el paquete parado si nadie le ponía fin. Pedro tuvo el cronómetro. Ella se fue y volvió, y él supo qué había cortado la prueba cuando la vio escribir:
 
 > 9/5 | 11.20 | cabaña, viga central | yerba 1 kg, cerrada | que se pare | 1 min 38 s | 41 min | tic del cronómetro | Sin tope. Cronometró P. F.
 
@@ -54,11 +54,11 @@ Pedro le mostró la esfera.
 
 —Veinticinco y cuarenta.
 
-—A ver. Es un patrón: un kilo, un minuto, veinticinco. Los cuarenta segundos son lo que tardé yo en abrir los ojos. Son míos, no de la piedra.
+—Es un patrón: un kilo, un minuto, veinticinco. Los cuarenta segundos son lo que tardé yo en abrir los ojos. Son míos, no de la piedra.
 
 —Entonces van con usted. En un parte no se redondea.
 
-Agarró el lápiz y escribió «25 min 40 s» en la columna de la ausencia, en letra de imprenta, apretando. Se lo dejó cerca. Lucía miró el renglón un rato largo. Después probó los dedos, uno por uno, contra la madera.
+Agarró el lápiz y escribió «25 min 40 s» en la columna de la ausencia, en letra de imprenta, apretando. Se lo dejó cerca. Lucía miró el renglón y probó los dedos, uno por uno, contra la madera.
 
 —Su cuatro parece un nueve.
 
@@ -102,11 +102,11 @@ Ella esperó el porqué. Pedro desató el pañuelo y lo dejó abierto en el medi
 
 Ella anotó la hora en un renglón nuevo y, en la columna del pedido, lo que él había dicho, con sus palabras. Después se sentó enfrente.
 
-Pedro apoyó la palma sobre la astilla. Estaba tibia. Pensó en su padre a los dieciocho, en un muchacho que él no había conocido, y levantó la mano.
+Pedro apoyó la palma sobre la astilla. Pensó en su padre a los dieciocho, en un muchacho que él no había conocido, y levantó la mano.
 
 Es de noche todavía y el agua de la dársena está negra, con olor a gasoil. Un motor chico se ahoga y agarra en un bote atracado de costado. Alguien larga un cabo antes de tiempo y una voz de viejo dice *carallo*, sin enojo, mientras lo recoge. Sopla del mar. Unas manos jóvenes se cierran en cueva delante de los ojos; adentro raspa un fósforo, que prende al segundo intento, y la llama les alumbra los nudillos. Alguien tose, corto, con el fósforo todavía prendido.
 
-Volvió con la luz cambiada. La ventana estaba en sombra y la estufa, apagada; la ceniza ya ni humeaba. Quiso pararse y las piernas no le contestaron: se le habían dormido de la cadera para abajo, y tuvo que esperar apoyado en la mesa a que se le pasara. Tenía la cara fría y mojada. Se la secó con la manga antes de levantarla. Caminó el largo de la cabaña, ida y vuelta, sin sentir las tablas bajo los pies, y recién entonces buscó a Lucía.
+Las piernas no le contestaron. Se le habían dormido de la cadera para abajo, y cuando quiso pararse tuvo que sostenerse de la mesa hasta que se le pasó. La ventana estaba en sombra y la estufa, apagada; la ceniza ya ni humeaba. Tenía la cara fría y mojada. Se la secó con la manga antes de levantarla. Caminó el largo de la cabaña, ida y vuelta, sin sentir las tablas bajo los pies, y recién entonces buscó a Lucía.
 
 —Una hora diez —dijo ella.
 
@@ -114,11 +114,11 @@ Tenía la voz ronca. En el antebrazo de Pedro, donde se le había subido la mang
 
 —Me sacudió.
 
-—Y le grité. Toda la hora. Usted no se movió, y yo no vi nada.
-
 —Usted me dijo que eso no servía.
 
 —No sirve.
+
+—Hay que prender la estufa.
 
 Pedro se sentó frente a ella y se bajó la manga.
 
@@ -126,13 +126,13 @@ Pedro se sentó frente a ella y se bajó la manga.
 
 —¿Le vio la cara?
 
-—No. Lo que él tenía delante. Y la tos.
+—No. Lo que él tenía delante. Y la tos. —Abrió las manos—. El domingo de abril, en la cocina del Puerto, fue sin guantes. Cuando la solté, el minutero estaba una raya más adelante. Creí que me había dormido parado.
 
-—En abril la agarré con la mano —siguió Pedro—. En la cocina de la casa del Puerto, sin guantes, sin pedirle nada. Cuando la solté, el minutero del reloj estaba una raya más adelante. Creí que me había dormido parado.
-
-Ella volvió al principio de la hoja y, con lo que le quedaba de punta al lápiz, escribió arriba de todo, por encima del renglón tachado del plomo:
+Ella volvió al principio de la hoja y, con lo que le quedaba de punta al lápiz, escribió arriba de todo, por encima del renglón tachado del plomo, dos renglones:
 
 «19/4. Casa del Puerto, cocina. Mano desnuda, sin pedido. Ausencia: una raya del minutero».
+
+«23/4. Melipal, cocina. Mano. Sin pedido. Ausencia: 1 min 6 s».
 
 —¿No pone lo del sueño?
 
@@ -156,17 +156,17 @@ Atendió en el *deck*, con la campera sobre el pijama, y Pedro oyó desde la mes
 
 —¿Y él?
 
-—«No pude pararla». Eso dijo.
+—«No pude pararla» —eso dijo.
 
 —¿Le preguntó dónde estaba?
 
 —Le dije que estaba bien.
 
-A media mañana pasaron por el almacén de la ruta y por la casa de Melipal, donde ella llenó un bolso de ropa sin prender la luz. Pedro la esperó en la vereda, con el motor en marcha.
+A media mañana pasaron por el almacén de la ruta y por la casa de Melipal, donde ella llenó un bolso de ropa sin prender la luz. Pedro se quedó en la vereda, con el motor en marcha.
 
-Al volver, el sedán blanco salía de la huella. Venía en segunda y se abrió sobre el ripio para dejarles lugar. Al volante iba el muchacho del hotel, que no giró la cabeza. Pedro pensó en dar la vuelta y seguirlo hasta el asfalto; Lucía tenía el bolso en la falda y lo apretaba con los dos brazos. Frenó en la tranquera y sacó la libreta de tapas negras: era la patente de la ruta y la del hotel.
+Al volver, el sedán blanco salía de la huella. Venía en segunda y se abrió sobre el ripio para dejarles lugar. Al volante iba el muchacho del hotel, la nuca rapada y las dos manos arriba, sin girar la cabeza: manejaba como un cabo chofer de la Base, y Pedro conocía la escuela. Pedro pensó en dar la vuelta y seguirlo hasta el asfalto; Lucía tenía el bolso en la falda y lo apretaba con los dos brazos. Frenó en la tranquera y sacó la libreta de tapas negras: era la patente de la ruta y la del hotel.
 
-La llave dio dos vueltas. Pedro había dado una sola a la mañana, porque con la segunda la cerradura se trababa. Pedro pensó en las marcas del sábado.
+La llave dio dos vueltas. Pedro había dado una sola a la mañana, porque con la segunda la cerradura se trababa. El sábado ya habían venido: eran las marcas que él había borrado con la suela.
 
 Entró primero y fue derecho a la puerta de atrás. Estaba cerrada, con la llave puesta, como la había dejado. Adentro no faltaba nada; hasta la yerba seguía colgada de la viga. La planilla estaba en el centro de la mesa, con el borde parejo con el de la madera y el lápiz al lado, derecho. Lucía la había dejado torcida, debajo del termo. A la vista quedaba el renglón del sábado, con el cuatro cerrado con una raya.
 
@@ -182,7 +182,7 @@ Lucía no se acercó a la mesa. Pedro levantó la planilla por una esquina y se 
 
 —El de mi escalera.
 
-A la mujer de las botas le había dado el nombre y la plata, y ella no le había pedido el documento. El auto había pasado dos semanas estacionado frente al hotel, a la vista de cualquiera. Pedro lo pensó hasta ahí.
+A la mujer de las botas le había dado el nombre y la plata, y ella no le había pedido el documento. El auto había pasado dos semanas estacionado frente al hotel, a la vista de cualquiera.
 
 —Nos vamos —dijo Lucía—. Hoy. Junto las cosas y nos vamos a otro lado.
 
@@ -194,7 +194,7 @@ A la mujer de las botas le había dado el nombre y la plata, y ella no le había
 
 —Lo que leyeron es lo que me costó a mí.
 
-Pedro sacó el pañuelo del bolsillo de adentro, con la astilla envuelta, y se lo puso delante. Ella lo agarró y lo sostuvo lejos del cuerpo.
+Pedro sacó el pañuelo de la campera, con la astilla envuelta, y se lo puso delante. Ella lo agarró y lo sostuvo lejos del cuerpo.
 
 —Usted la mide —dijo Pedro.
 
