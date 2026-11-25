@@ -112,6 +112,7 @@ El lector aprende que Javier vio un lugar que no es Huemul ni la Patagonia (aunq
 ## Recordatorios
 - **La sospecha de Lucía sobre Malena** (cap-07): «Y la semana pasada. Tampoco me atendió.» la desarma sin que nadie lo diga: quien hace circular una cosa no llama a pedir la otra. La página no explica el cambio.
 - **Rosa** (cap-04): la promesa rota, en media línea.
+- **El audio del domingo 19** (cap-02; deriva de cap-02 v39, A-2): Malena tiene grabada la pelea de la cocina y la lectura del recibo hasta la puerta del cuarto («Zubiría», «¿Qué hizo el abuelo?» «Cumplió.»); no tiene la foto. Por eso pide el papel y no las palabras. El «Cumplió.» de Olaciregui (beat 11) no explica por dónde le llegó: la grabación es un camino posible y la página no lo dice; ninguna escena afirma que a Malena no le quedó nada del domingo.
 - **Los domingos** (cap-04): faltó el 26/4, el 3/5 y el 10/5. Si alguien los cuenta, son esos tres.
 - **Olaciregui** (cap-07, por teléfono): en persona, le palmea el brazo (la mano con las dos no está en cap-11; deriva de cap-11 v13, A-2); sin guantes y sin regalo.
 - **La planilla leída** (cap-09), para el escritor: Olaciregui sabe por Ibarra el patrón, los renglones del 19/4 y del 23/4 (este, sin el termómetro; deriva de cap-09 v13, A-3) y que Pedro pidió ver a su padre de muchacho y le costó una hora y diez (deriva de cap-09 v3, A-1); en la vereda no dice nada de lo que averiguó y nunca nombra la planilla.

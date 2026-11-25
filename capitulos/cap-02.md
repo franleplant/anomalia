@@ -6,9 +6,9 @@
 
 > …de no regularizarse el saldo antes del 30 de abril, la Dirección dispondrá el alta administrativa del residente, que será entregado a su familiar responsable…
 
-Pedro lo leyó con el pelo todavía mojado. Venía del agua. Desde que se había retirado nadaba en la escollera todas las mañanas del año, antes de que aclarara, y en abril el mar estaba más tibio que el viento de la salida. Todavía tenía sal en las cejas.
+Pedro lo leyó con sal en las cejas. Desde que se había retirado nadaba en la escollera todas las mañanas del año, antes de que aclarara, y en abril el agua estaba menos fría que el viento de la salida.
 
-La administradora esperó a que terminara de leer. Tenía el aviso en una carpeta de plástico y otra copia en la pantalla, vuelta hacia él.
+La administradora tenía el aviso en una carpeta de plástico y otra copia en la pantalla, vuelta hacia él.
 
 —Es el segundo, don Pedro. El primero salió en marzo.
 
@@ -26,7 +26,7 @@ En febrero un decreto había disuelto la obra social militar, y desde entonces P
 
 —El retiro de abril lo cobro el 30 —dijo—. Llega justo para la mudanza.
 
-—Por eso mismo. Si usted me trae una garantía, yo le doy plazo hasta el 30 y lo hablo con la Dirección. Sin garantía, yo no tengo nada que llevarles.
+—Entonces tráigame una garantía. Yo le doy plazo hasta el 30 y lo hablo con la Dirección. Sin garantía, no tengo nada que llevarles.
 
 —¿Qué consideran garantía?
 
@@ -42,7 +42,7 @@ La administradora anotó la dirección y nada más.
 
 —Lo tengo.
 
-Lo tenía en la guantera desde el día de la internación. Firmó el compromiso privado de pago con el poder abrochado atrás, en cada hoja, y ella le dio una copia con el sello de la residencia. La casa del Puerto quedó escrita en la segunda hoja, debajo de la palabra «Garantía», con el número de la calle mal puesto. Pedro lo corrigió con la birome de ella y salió.
+Lo tenía en la guantera desde el día de la internación. Firmó el compromiso de pago con el poder abrochado atrás. La casa del Puerto quedó escrita en la segunda hoja, debajo de la palabra «Garantía», con el número de la calle mal puesto. Pedro lo corrigió con la birome de ella y salió.
 
 En el pasillo lo esperaba Rosa, frente a la puerta de la pieza de su padre, con el cuaderno de tapa azul contra el pecho y la birome verde enganchada en la tapa.
 
@@ -52,7 +52,7 @@ En el pasillo lo esperaba Rosa, frente a la puerta de la pieza de su padre, con 
 
 —Un momento. Alguien se tiene que acordar por él, y yo no doy abasto.
 
-Abrió el cuaderno y se lo puso en las manos. Pedro leyó de pie, con la copia del compromiso doblada en la otra mano. La letra de Rosa era redonda, de escuela, toda verde. Cada entrada empezaba con una fecha y una hora, y después venía «Dijo:» y lo que su padre había dicho. En una página decía «es shraib mit», escrito como suena. Dos más abajo, «El nueve de febrero». En la siguiente, «Ana Levín, Breslau».
+Abrió el cuaderno y se lo puso en las manos. Pedro leyó de pie, con el compromiso doblado en la otra mano. La letra de Rosa era redonda, toda verde. Cada entrada empezaba con una fecha y una hora, y después venía «Dijo:» y lo que su padre había dicho. En una página decía «es shraib mit», escrito como suena. Dos más abajo, «El nueve de febrero». En la siguiente, «Ana Levín, Breslau».
 
 —¿Quién es Ana Levín? —preguntó Rosa.
 
@@ -60,7 +60,7 @@ Abrió el cuaderno y se lo puso en las manos. Pedro leyó de pie, con la copia d
 
 —Yo tampoco, y la anoto igual. La nombra de noche.
 
-Le sacó el cuaderno, dio vuelta una hoja y se lo volvió a poner delante, abierto con el pulgar en la última entrada: «12/4, 16.20. Dijo: Usted estaba de guardia».
+Rosa le pasó las hojas con el pulgar hasta la última entrada: «12/4, 16.20. Dijo: Usted estaba de guardia».
 
 —Me lo dijo a mí, mirándome —dijo Rosa—. El domingo, cuando usted ya se había ido.
 
@@ -68,7 +68,7 @@ Le sacó el cuaderno, dio vuelta una hoja y se lo volvió a poner delante, abier
 
 —Está despierto. Pregunta por usted.
 
-Pedro miró la puerta de la pieza. Estaba entornada; adentro estaba la tele prendida, sin volumen, y se oía el golpe del radiador, que tenía aire desde el invierno anterior. Su padre estaba del otro lado, con la silla vuelta hacia la ventana.
+La puerta de la pieza estaba entornada. Adentro estaba la tele prendida sin volumen, y su padre, de espaldas, frente a la ventana.
 
 —Mañana vengo.
 
@@ -80,7 +80,7 @@ En el estacionamiento, Pedro buscó el número de la inmobiliaria. Más arriba, 
 
 * * *
 
-Malena llegó antes que él. Estaba sentada en el escalón de la vereda, con el termo debajo del brazo y el teléfono en la mano, y se levantó cuando lo vio doblar la esquina.
+El domingo, Malena llegó antes que él. Estaba sentada en el escalón de la vereda y se levantó cuando lo vio doblar la esquina.
 
 —Salió esta mañana —dijo, y le puso el teléfono delante de la cara—. Leela.
 
@@ -90,7 +90,7 @@ Malena llegó antes que él. Estaba sentada en el escalón de la vereda, con el 
 
 —Tengo la casa entera, Malena.
 
-La puerta de calle rozaba el piso desde que la madera se había hinchado. Pedro tuvo que empujarla con el hombro. Adentro olía a encierro y a sal, y el reloj de la cocina, el eléctrico de su madre, arrancó con un zumbido cuando él bajó la llave de la luz.
+La puerta de calle rozaba el piso desde que la madera se había hinchado. Pedro tuvo que empujarla con el hombro. El reloj de la cocina, el eléctrico de su madre, arrancó con un zumbido cuando él bajó la llave de la luz.
 
 Malena lo siguió con las bolsas de consorcio y la nota.
 
@@ -102,13 +102,13 @@ Malena lo siguió con las bolsas de consorcio y la nota.
 
 —Los platos de abajo no. Esos se los lleva el que compre.
 
-Llenaron las bolsas de la cocina. Cuando entraba una ráfaga del sur, la persiana del frente golpeaba. Malena sacó de la alacena la olla del caldo de la abuela y la puso en el piso, aparte. Pedro no la volvió a poner en la bolsa.
+Llenaron las bolsas de la cocina. Malena sacó de la alacena la olla del caldo de la abuela y la puso en el piso, aparte. Pedro la dejó donde estaba.
 
 —¿La radio de la abuela también la tirás?
 
 —Afirmativo.
 
-Malena se rio, una sola vez, de golpe. En seguida se le pasó.
+Malena se rio, una sola vez, de golpe.
 
 —No la vendas.
 
@@ -116,7 +116,7 @@ Malena se rio, una sola vez, de golpe. En seguida se le pasó.
 
 —Ya sé por qué la vendés. Lo llamé al padrino.
 
-Pedro ató la bolsa que tenía en la mano. La ató dos veces.
+Pedro ató la bolsa. La ató dos veces.
 
 —¿Le contaste que vendo?
 
@@ -156,7 +156,7 @@ La tapa estaba dura de óxido. Pedro la hizo saltar con el pulgar. Arriba había
 
 —Es la abuela —dijo Malena desde la puerta.
 
-No la había oído subir. Pedro desdobló el papel. Era lápiz común, gris, que en los pliegues casi no se leía.
+No la había oído subir. Pedro desdobló el papel. Era lápiz común, y en los pliegues casi no se leía.
 
 > San Antonio Este, 7 de julio de 1945.
 
@@ -170,19 +170,19 @@ Malena se había acercado y leía por encima del hombro de Pedro.
 
 —Pedro. Mirá la firma.
 
-Abajo, a la derecha, una firma de oficial, inclinada, y la aclaración con la misma letra: «A. Zubiría, C.C.».
+Abajo, a la derecha, una firma de oficial y la aclaración con la misma letra: «A. Zubiría, C.C.».
 
 —Zubiría —dijo Malena—. Ese es mi Zubiría.
 
-Pedro miraba la otra firma, abajo a la izquierda, la del testigo. Era la de su padre, la reconocía aunque nunca la había visto tan joven: torcida, cayéndose hacia la derecha, con la jota más larga que el resto. Debajo, con la letra apretada del oficial, estaba la aclaración: «Mro. Javier Freire».
+La otra firma, abajo a la izquierda, la del testigo, era la de su padre. La reconocía aunque nunca la había visto tan joven: torcida, cayéndose hacia la derecha, con la jota más larga que el resto. Debajo, con la letra apretada del oficial, estaba la aclaración: «Mro. Javier Freire».
 
 Pedro leyó lo que faltaba: el número del submarino, el nombre del suboficial. Nadie firmaba que lo hubiera quemado. De su padre constaba una sola cosa, que había estado ahí, mirando.
 
 —Dejame ver.
 
-Malena le sacó el papel de los dedos con cuidado, por una punta, y lo apoyó abierto sobre la valija de cartón. De la mochila sacó la regla de plástico y la puso al costado, paralela al borde. Levantó el teléfono.
+Malena le sacó el papel de los dedos con cuidado, por una punta, y lo apoyó abierto sobre la valija de cartón. Puso al costado la regla de plástico, paralela al borde, y apuntó el teléfono.
 
-Pedro levantó el papel de la valija antes de que ella hiciera foco. Lo dobló por sus dobleces, en dos y en cuatro. Su padre le había sacado así un papel de las manos, una tarde, en esa misma casa.
+Pedro levantó el papel de la valija antes de que ella hiciera foco. Lo dobló por sus dobleces. Así le había sacado su padre un papel de las manos, cuando él era chico.
 
 —¿Qué hizo el abuelo?
 
@@ -190,7 +190,7 @@ Pedro levantó el papel de la valija antes de que ella hiciera foco. Lo dobló p
 
 —Eso dicen todos los de la Base.
 
-Malena guardó la regla y bajó el teléfono. Desde la puerta del cuarto se dio vuelta.
+Malena guardó la regla y, en la puerta del cuarto, apagó el teléfono.
 
 —Pedro.
 
@@ -198,21 +198,19 @@ Malena guardó la regla y bajó el teléfono. Desde la puerta del cuarto se dio 
 
 * * *
 
-Pedro se guardó el recibo en la campera, bajó a la cocina con la lata y la puso sobre la mesada.
+Pedro metió el papel en la campera, bajó a la cocina con la lata y la puso sobre la mesada, debajo del reloj de su madre.
 
-Se le veía el aliento. Tenía las manos frías desde el agua de la mañana. Desató el pañuelo. El nudo estaba duro y lo tuvo que aflojar con la uña. Adentro había una astilla gris oscura, mate, del largo de un dedo.
+La casa estaba helada. Desató el pañuelo sobre la palma. El nudo estaba duro y lo tuvo que aflojar con la uña. Adentro había una astilla gris oscura, mate, del largo de un dedo.
 
 Estaba tibia. Lo sintió a través de la tela.
 
-Miró el reloj de su madre: el minutero estaba encima de una raya. Agarró la astilla con la mano desnuda. Era liviana para su tamaño y no tenía filo en ningún lado. La miró de cerca, contra la luz de la ventana, buscándole una marca de herramienta. La dejó en el pañuelo.
+Para la merienda de Los Tilos le quedaba poco. Miró el reloj de su madre: el minutero estaba encima de una raya. Agarró la astilla con la mano desnuda. Era liviana para su tamaño y no tenía filo en ningún lado. La miró de cerca, buscándole una marca de herramienta. La dejó en el pañuelo.
 
 El minutero estaba una raya más adelante.
 
-Pedro miró el reloj y después la astilla. Para él habían sido dos segundos. Se había dormido parado, como en las guardias de cadete, cuando uno cabeceaba de pie contra un mamparo y se despertaba con el cuerpo ya andando. Había dormido mal toda la semana. Juntó las puntas del pañuelo, le hizo el nudo y no la volvió a tocar.
+Le pesaba el brazo con que la había sostenido. Se había dormido parado, como en las guardias de cadete. Juntó las puntas del pañuelo, le hizo el nudo y no la volvió a tocar.
 
-A la hora de la merienda estaba en el *deck* de Los Tilos con la lata debajo del brazo.
-
-Su padre tenía una manta en las rodillas y la silla vuelta hacia el lado del mar. Cuando Pedro se paró delante de él, se llevó la mano a una gorra que no tenía.
+A la hora de la merienda estaba en el *deck* de Los Tilos con la lata debajo del brazo. Su padre tenía una manta en las rodillas y la silla vuelta hacia el lado del mar, que desde ahí no se veía. Cuando Pedro se paró delante de él, Javier se llevó la mano a una gorra que no tenía.
 
 —Papá. Vendo la casa del Puerto.
 
@@ -236,15 +234,19 @@ Javier no lo repitió. La mano siguió donde estaba. Pedro oyó a su lado la bir
 
 —Papá, ¿de dónde sacó esto?
 
-Pedro estiró la mano hacia la punta del pañuelo. Su padre apretó más, con la mano abierta.
+Pedro estiró la mano hacia la punta del pañuelo. Su padre apretó más.
 
 —Déjelo, mi hijo —dijo Rosa—. Así no.
 
-Pedro retiró la mano. Su padre metió la otra mano en la lata sin mirar, buscó entre los papeles y sacó la foto de Amparo. Se la llevó al pecho y la sostuvo ahí con la palma.
+—Le estoy preguntando, nada más.
+
+—Mírele la mano.
+
+La mano de su padre temblaba encima del pañuelo, y no aflojaba. Pedro se echó atrás. Su padre metió la otra mano en la lata sin mirar, buscó entre los papeles y sacó la foto del muelle. Se la llevó al pecho y la sostuvo ahí con la palma.
 
 —Eso es mío.
 
-Para agarrar la foto con las dos manos, levantó la que tenía sobre el pañuelo. Pedro juntó las puntas de la tela por afuera, sin tocar la astilla, hizo el nudo y se guardó el pañuelo. Cuando quiso volver a poner la tapa, se le resbaló de los dedos y dio contra las baldosas del *deck* con un ruido de cacerola.
+Su padre la agarró con las dos manos, y el pañuelo quedó libre. Pedro lo anudó sin tocar la astilla y se lo guardó. Cuando quiso volver a poner la tapa, se le resbaló de los dedos y dio contra las baldosas del *deck* con un ruido de cacerola.
 
 —*Carallo*.
 
@@ -254,7 +256,7 @@ Rosa lo anotó.
 
 —Déjela en el ropero de él, mi hijo —dijo Rosa—. Con sus cosas.
 
-Pedro subió la lata al estante de arriba del ropero de la pieza, con el atado adentro, todavía con su piolín. Su padre lo miró hacerlo con la foto contra la manta.
+Pedro subió la lata al estante de arriba del ropero de la pieza, con el atado adentro, todavía con su piolín. Su padre lo miró subirla, con la foto contra la manta.
 
 * * *
 
@@ -266,29 +268,25 @@ A la noche estacionó frente a la casa del Puerto y llamó a Malena antes de baj
 
 —Malena.
 
-—De prensa del Centro.
+—De prensa del Centro —dijo Malena, y cortó.
 
-Cortó.
+La inmobiliaria iba el lunes temprano, y la puerta de calle no cerraba bien. Entró y recorrió la casa con la luz del teléfono. Trabó la puerta de calle con una silla, cerró con llave la del patio y se guardó la llave. Puso otra silla en la cocina, de cara al patio. Se sacó los zapatos y se durmió con la campera puesta.
 
-La inmobiliaria iba el lunes temprano, y la puerta de calle no cerraba bien. Entró y recorrió la casa con la luz del teléfono. Trabó la puerta de calle con una silla, cerró con llave la del patio y se guardó la llave. Puso otra silla en la cocina, de cara al patio. La única salida que le quedaba a la espalda era la escalera, y arriba no había nadie. Se durmió con la campera puesta.
+Abrió los ojos con frío en la cara. Arriba había crujido la tabla que de chico salteaba. La puerta del patio estaba abierta un palmo. Para llegar a la escalera, el que estaba arriba había pasado al lado de su silla, en la oscuridad, y había ido derecho.
 
-Lo despertó un crujido arriba: la tabla floja, delante del ropero. Sonaba así solo cuando alguien cargaba todo el peso sobre ella.
-
-Tenía frío en la cara. La puerta del patio estaba abierta un palmo. Para llegar a la escalera, el que estaba arriba había pasado al lado de su silla, en la oscuridad, y había ido derecho.
-
-Pedro dejó los zapatos debajo de la silla y cruzó la cocina en medias hasta el primer escalón. Contra el techo del pasillo de arriba iba y venía el reflejo de una linterna. Pedro levantó el teléfono con la luz prendida, hacia los escalones de arriba.
+Pedro se levantó sin arrastrar la silla y cruzó la cocina en medias hasta el pie de la escalera. En el techo del pasillo iba y venía el reflejo de una linterna. Pedro alumbró los escalones con el teléfono.
 
 —El que esté arriba, que baje.
 
-El reflejo se apagó. Pedro subió. A mitad de camino oyó los pasos, rápidos. El otro bajaba a ciegas y a la carrera. Pedro se plantó en el medio. El hombro del otro le entró en el esternón y le sacó el aire. Pedro dio de espaldas contra la pared. El revoque le raspó la nuca. El otro ya pasaba. Pedro alcanzó a cerrar los dedos en una manga, y el peso del otro se lo llevó detrás, de cabeza, hasta el pie de la escalera.
+El reflejo se apagó. Subió, y a mitad de camino oyó los pasos: el otro bajaba a ciegas, a la carrera. Pedro se plantó en el medio. El hombro del otro le entró en el esternón, le sacó el aire y lo tiró de espaldas contra la pared. El otro pasó apretándolo contra el revoque, y Pedro alcanzó a cerrarle los dedos en una manga. El peso del otro se lo llevó detrás, de cabeza, hasta el pie de la escalera.
 
-Pegó con el hombro en las baldosas. El teléfono se le fue de la mano y patinó hasta la pared. Cuando Pedro buscó apoyo, el otro ya estaba parado. Pedro le enganchó el tobillo con el pie y tiró. El hombre trastabilló, resopló y no cayó.
+Pegó con el hombro en las baldosas. El teléfono se le fue de la mano y patinó hasta la pared. Cuando buscó apoyo, el otro ya estaba parado. Pedro le enganchó el tobillo con el pie y tiró. El hombre trastabilló, resopló y no cayó.
 
-El teléfono había quedado con la linterna para arriba, y la luz le dio en la cara desde abajo: la cara ancha, el pelo gris cortado al ras, guantes de cuero. Tendría su edad. Dio un paso atrás, fuera del alcance de Pedro, y se quedó firme, con la vista en un punto por encima de su cabeza.
+La luz del teléfono, desde el piso, lo alumbró de abajo: la cara ancha, el pelo gris cortado al ras, guantes de cuero. Tendría su edad. Dio un paso atrás, fuera de su alcance, y se quedó firme, con la vista en un punto por encima de su cabeza.
 
 —Disculpe, capitán.
 
-El hombre se fue por el patio. Pedro se levantó y lo siguió en medias por el pasto helado. Llegó al fondo a tiempo de ver una sombra pasar por arriba de la medianera. Del otro lado, en la cortada, se cerró sin golpe la puerta de un auto. Lo oyó alejarse hasta la esquina y doblar.
+El hombre salió al trote por el patio. Pedro se levantó y lo siguió en medias por el pasto helado. Llegó al fondo a tiempo de ver una sombra pasar por arriba de la medianera. Del otro lado, en la cortada, se cerró sin golpe la puerta de un auto. Lo oyó alejarse hasta la esquina y doblar.
 
 Volvió con la palma derecha despellejada y el hombro que no le dejaba levantar el brazo. Alumbró la cerradura del patio. El cilindro estaba entero, sin una marca, y la lengüeta entraba y salía. El hombre había abierto con llave.
 
