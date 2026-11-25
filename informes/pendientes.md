@@ -15,7 +15,7 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-06: BLOQUEANTE continuidad (1, ver borradores/parte-1/cap-06-v17-continuidad.md) · cerrado-con-pendientes · RESUELTO (capítulo archivado en .thrash/parte-uno-voz-vieja para reescribirlo)
 - cap-08: BLOQUEANTE continuidad (2, ver borradores/parte-2/cap-08-v5-continuidad.md) · cerrado-con-pendientes · RESUELTO (capítulo archivado en .thrash/parte-uno-voz-vieja para reescribirlo)
 - cap-08: CORREGIR sin resolver (4, ver borradores/parte-2/cap-08-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO (capítulo archivado en .thrash/parte-uno-voz-vieja para reescribirlo)
-- cap-00: CORREGIR sin resolver (12, ver borradores/prologo/cap-00-v6-mecanico.md) · cerrado-con-pendientes
+- cap-00: CORREGIR sin resolver (12, ver borradores/prologo/cap-00-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO (2026-11-25: informe de v6, superado por el canónico v22)
 - cap-01: CORREGIR sin resolver (2, ver borradores/parte-1/cap-01-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO (capítulo archivado en .thrash/parte-uno-v2 para reescribirlo)
 - cap-02: CORREGIR sin resolver (6, ver borradores/parte-1/cap-02-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO (capítulo archivado en .thrash/parte-uno-v2 para reescribirlo)
 - cap-03: CORREGIR sin resolver (3, ver borradores/parte-1/cap-03-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO (capítulo archivado en .thrash/parte-uno-v2 para reescribirlo)
@@ -81,18 +81,18 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-37: CORREGIR sin resolver (6, ver borradores/parte-5/cap-37-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-37: CORREGIR sin resolver (6, ver borradores/parte-5/cap-37-v12-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-38: CORREGIR sin resolver (4, ver borradores/parte-5/cap-38-v6-mecanico.md) · cerrado-con-pendientes · RESUELTO
-- cap-00: CORREGIR sin resolver (9, ver borradores/prologo/cap-00-v12-mecanico.md) · cerrado-con-pendientes
-- cap-00: siembra perdida: P-003 · cerrado-con-pendientes
+- cap-00: CORREGIR sin resolver (9, ver borradores/prologo/cap-00-v12-mecanico.md) · cerrado-con-pendientes · RESUELTO (2026-11-25: informe de v12, superado por el canónico v22)
+- cap-00: siembra perdida: P-003 · cerrado-con-pendientes · RESUELTO (2026-11-25: libro.py siembras da 0 perdidas)
 - cap-01: CORREGIR sin resolver (2, ver borradores/parte-1/cap-01-v16-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-08: CORREGIR sin resolver (2, ver borradores/parte-2/cap-08-v12-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-17: CORREGIR sin resolver (4, ver borradores/parte-3/cap-17-v16-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-22: CORREGIR sin resolver (1, ver borradores/parte-3/cap-22-v18-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-27: CORREGIR sin resolver (2, ver borradores/parte-4/cap-27-v14-mecanico.md) · cerrado-con-pendientes · RESUELTO
-- cap-04: BLOQUEANTE continuidad (1, ver borradores/parte-1/cap-04-v15-continuidad.md) · cerrado-con-pendientes
-- cap-04: siembra perdida: P-158 · cerrado-con-pendientes
+- cap-04: BLOQUEANTE continuidad (1, ver borradores/parte-1/cap-04-v15-continuidad.md) · cerrado-con-pendientes · RESUELTO (2026-11-25: informe de v15, superado por el canónico v22)
+- cap-04: siembra perdida: P-158 · cerrado-con-pendientes · RESUELTO (2026-11-25: libro.py siembras da 0 perdidas)
 - cap-11: CORREGIR sin resolver (2, ver borradores/parte-2/cap-11-v18-mecanico.md) · cerrado-con-pendientes · RESUELTO
-- cap-30: CORREGIR sin resolver (5, ver borradores/parte-4/cap-30-v14-mecanico.md) · cerrado-con-pendientes
-- cap-30: siembra perdida: P-049 · cerrado-con-pendientes
+- cap-30: CORREGIR sin resolver (5, ver borradores/parte-4/cap-30-v14-mecanico.md) · cerrado-con-pendientes · RESUELTO (2026-11-25: informe de v14, superado por el canónico v22)
+- cap-30: siembra perdida: P-049 · cerrado-con-pendientes · RESUELTO (2026-11-25: libro.py siembras da 0 perdidas)
 - cap-33: CORREGIR sin resolver (10, ver borradores/parte-5/cap-33-v18-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-34: CORREGIR sin resolver (2, ver borradores/parte-5/cap-34-v16-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-99: CORREGIR sin resolver (5, ver borradores/epilogo/cap-99-v14-mecanico.md) · cerrado-con-pendientes · RESUELTO
@@ -116,8 +116,8 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-37: lecturas completas de la alfa: (1) Apertura en acción: el capítulo abre con Lucía que deja la credencial en el mostrador de la entrada del personal (la había sacado de la billetera en la vereda, por costumbre: lo que hoy dice el segundo párrafo) y después «—Firmás y el lunes tenés la credencial.»; se reordena, no se agrega (neutro). (2) El prefecto de anteojos se reconoce: «—Ese sábado está él —dijo Lucía.» lo nombra por lo que el lector vio en la playa: el de la libreta de tapa dura, el que tachó «derrumbe» y escribió «voladura» (en la réplica de Lucía o en una línea de Malena con el cuaderno de turnos). Es todo su motivo; nada más sobre él antes de la puerta (+25). Balance: +25. · trama, sin juez · RESUELTO
 - cap-00: CORREGIR sin resolver (3, ver borradores/prologo/cap-00-v22-mecanico.md) · cerrado-con-pendientes
 - cap-04: CORREGIR sin resolver (1, ver borradores/parte-1/cap-04-v22-mecanico.md) · cerrado-con-pendientes
-- cap-30: siembra perdida: P-088 · cerrado-con-pendientes
+- cap-30: siembra perdida: P-088 · cerrado-con-pendientes · RESUELTO (2026-11-25: libro.py siembras da 0 perdidas)
 - cap-02: CORREGIR sin resolver (2, ver borradores/parte-1/cap-02-v15-mecanico.md) · cerrado-con-pendientes
-- cap-02: siembra perdida: P-041, P-079, P-141, P-152 · cerrado-con-pendientes
-- cap-35: BLOQUEANTE continuidad (1, ver borradores/parte-5/cap-35-v19-continuidad.md) · cerrado-con-pendientes
-- cap-35: siembra perdida: P-520 · cerrado-con-pendientes
+- cap-02: siembra perdida: P-041, P-079, P-141, P-152 · cerrado-con-pendientes · RESUELTO (2026-11-25: libro.py siembras da 0 perdidas)
+- cap-35: BLOQUEANTE continuidad (1, ver borradores/parte-5/cap-35-v19-continuidad.md) · cerrado-con-pendientes · RESUELTO (2026-11-25: informe de v19, superado por el canónico v20)
+- cap-35: siembra perdida: P-520 · cerrado-con-pendientes · RESUELTO (2026-11-25: libro.py siembras da 0 perdidas)

@@ -852,6 +852,8 @@ async function resolverPendientes(prefijo) {
   for (const [id, lineas] of Object.entries(pend.por_id)) {
     const marca = `${prefijo}-pendiente-${id}-${firmaDe(lineas.join('|'))}`
     if (hecho(marca)) continue
+    // Dos intentos por capítulo y por fase: lo que no se resuelve queda para el bucle de la beta o el plan.
+    if ([...HECHOS].filter(h => h.startsWith(`${prefijo}-pendiente-${id}-`)).length >= 2) continue
     if (!cabe(COSTO.pendiente)) { parcial = true; return pend }
     const info = (await capitulos([id]))[id]
     if (!info.cerrado) continue
