@@ -128,15 +128,9 @@ El sábado bajaron por la costa, pasaron Mar del Sur entre médanos y llegaron a
 
 —Pase, comandante. Eligieron el día. Lo anuncié toda la semana en el programa: el sábado viene la prensa, una chica de Buenos Aires, de *La Sonda*.
 
-Pedro miró hacia la esquina y entró.
+Pedro entró.
 
-Adentro, debajo de las maquetas de submarinos colgadas con tanza, había carteles plastificados en letra de cuaderno. Lucía leyó el primero: «El 29 de julio de 1945, a las 04.17, en una playa del partido que este Museo prefiere no nombrar, desembarcó el pasajero principal. Hora estimada por el Museo».
-
-—Una hora estimada al minuto —dijo Lucía.
-
-Iriarte ya llevaba a Pedro hacia la vitrina del U-977 y golpeaba el vidrio sobre un recorte amarillo.
-
-—Está en los papeles de los americanos: «Llegarán dentro de una semana». ¿Quiénes llegaban, comandante? Usted sabe quiénes.
+Adentro, debajo de las maquetas de submarinos colgadas con tanza, había carteles plastificados en letra de cuaderno.
 
 En un rincón había un bote de goma gris, desinflado sobre una tarima, con su etiqueta: «Bote de goma alemán. Mar del Sud, 1945». Lucía fue hasta la tarima. En el piso del bote, debajo de la pintura, había números en relieve. Pasó el dedo por encima y leyó 1982.
 
@@ -148,9 +142,9 @@ Malena entraba por el portón con el teléfono en alto.
 
 Iriarte se plantó delante del U-977.
 
-—Dieciséis hombres, señorita. Se rindió en Mar del Plata con dieciséis menos. ¿Dónde los bajó? En esta costa.
+—Está en los papeles de los americanos: «Llegarán dentro de una semana». ¿Quiénes llegaban, comandante? Usted sabe quiénes. Dieciséis hombres, señorita. Se rindió en Mar del Plata con dieciséis menos. ¿Dónde los bajó? En esta costa.
 
-—19 de septiembre de 1945 —leyó Malena en la pantalla—. Interrogatorio de los prisioneros del U-977, Marina de los Estados Unidos. Traduzco: «El 10 de mayo, entre las 02.30 y las 03.30, en la isla de Holsenöy, cerca de Bergen, tres marineros y trece suboficiales tomaron tres de los botes grandes». Noruega, Hugo. Los agarraron los ingleses.
+—19 de septiembre de 1945 —leyó Malena en la pantalla—. «El 10 de mayo, entre las 02.30 y las 03.30, en la isla de Holsenöy, cerca de Bergen, tres marineros y trece suboficiales tomaron tres de los botes grandes». Noruega, Hugo. Los agarraron los ingleses.
 
 —¡Holsenöy! ¿Me lo repite para el programa? Con la fecha.
 
@@ -162,7 +156,9 @@ Pedro se rio, y Malena también, cada uno mirando una vitrina distinta. Iriarte 
 
 Malena bajó el teléfono, un segundo tarde. Lucía salió del garaje antes que Pedro.
 
-A la noche, en el hotel, tenía la planilla abierta sobre la cama, en la hoja del cajón. Pedro estaba sentado en la otra.
+A media cuadra había una pick-up gris plomo estacionada, grande y nueva. Pedro se detuvo en la vereda, sacó la libreta y anotó la patente. La guardó sin decir nada.
+
+A la noche, en el hotel, Lucía tenía la planilla abierta sobre la cama, en la hoja del cajón. Pedro estaba sentado en la otra.
 
 —Agrimensora —dijo.
 
