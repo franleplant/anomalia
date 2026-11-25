@@ -1,6 +1,6 @@
 # cap-30 — Vista al frente
 
-**POV:** Pedro. Viernes 17 a lunes 20/7/2026. Texto: v16 (alfa).
+**POV:** Pedro. Viernes 17 a lunes 20/7/2026. Texto: v22 (beta).
 
 ## Qué pasa
 1. **Melipal.** Tomás, por el fijo: luces de mano en la ladera. Pedro sale solo; Lucía se queda «porque Nadia me va a llamar».
@@ -23,7 +23,7 @@ R-06: enemigos. RV-10 dicha como amenaza. La fecha, por primera vez.
 - Velas apagadas en los parabrisas; el de la mochila que cuenta a los que le quedan.
 - Lámparas de cabeza por turnos; la lámpara quieta.
 - El teléfono negro de disco; la escotilla mal trincada.
-- La sonda y las boyas, «una contra otra».
+- La línea de la lancha puesta «contra la de las boyas».
 - La franja clara de raíces cortadas.
 - El reloj abierto contra la nieve; la mano cerrada con la forma del remo.
 - La popa colgada sobre nada.

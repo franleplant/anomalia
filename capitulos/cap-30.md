@@ -72,7 +72,7 @@ La casa del vecino tenía la cocina hacia el Brazo. Tomás estaba en una silla j
 
 —Se quedó con la cuenta.
 
-Tomás miró el cielo por la ventana, sobre los cerros.
+Por la ventana, sobre los cerros, no había una nube.
 
 —Hoy va a estar limpio, como anoche. Las otras noches, con las nubes, esa gente trabajaba tranquila.
 
@@ -108,7 +108,7 @@ Pedro estaba con los prismáticos en una lámpara que bajaba entre los troncos.
 
 * * *
 
-El domingo, a media mañana, la camioneta de Gendarmería dejó el portón y subió por la huella. Al rato apareció arriba, chica, en el claro del lote, y dos hombres de verde caminaron hasta la boca de tierra. La camioneta bajó antes de que el vecino terminara la segunda pava. Nadie llamó.
+El domingo, a media mañana, la camioneta de Gendarmería dejó el portón y subió por la huella. Al rato apareció arriba, chica, en el claro del lote, y dos hombres de verde caminaron hasta la boca de tierra. La camioneta bajó antes de que el vecino terminara la segunda pava.
 
 Al mediodía oyeron el helicóptero antes de verlo, rebotado en las laderas. Apareció sobre el agua, bajo, cruzó hacia el fondo del Brazo y volvió por encima de la playa de la galería con la nariz gacha.
 
@@ -120,7 +120,7 @@ Pedro levantó los remos y los prismáticos. En la lancha más cercana, un hombr
 
 La otra lancha andaba al paso, pegada a la playa de la galería. Llevaba un caño atado a la borda, con la punta hundida, y arriba un mástil corto con una antena. Un hombre sentado a popa miraba una tableta sobre las rodillas. La lancha recorría la orilla hasta el final de la playa, viraba y volvía por una línea apenas más afuera, siempre cerca de las piedras.
 
-Más afuera, sobre lo hondo, estaban las boyas naranjas del estudio de la Custodia. La lancha de la sonda no se les acercaba. Las boyas marcaban la fosa, donde la Custodia pensaba dejarlo para siempre. La lancha medía donde la costa caía hasta lo que alcanza un vehículo de fondo, y no más abajo. El americano medía la orilla. Pedro siguió con los ojos la línea de la lancha y la de las boyas, una contra otra, y no le encontró la razón.
+Más afuera, sobre lo hondo, estaban las boyas naranjas del estudio de la Custodia. La lancha de la sonda no se les acercaba. Las boyas marcaban la fosa, donde la Custodia pensaba dejarlo para siempre. La lancha medía donde la costa caía hasta lo que alcanza un vehículo de fondo, y no más abajo. El americano medía la orilla. Pedro puso la línea de la lancha contra la de las boyas y no le encontró la razón.
 
 —Acá es hondo enseguida —dijo Tomás, mirando por la borda.
 
@@ -132,7 +132,7 @@ Pedro quiso arrimarse para ver cómo caía la costa al pie de la playa. Tomás m
 
 —De día nos ven desde la boca. —Tomás no le soltó la caña—. A la noche lo llevo yo.
 
-De vuelta en la casa, Pedro llamó a Lucía y le dictó en partes cortas, y ella repitió cada una para anotarla: de noche trabajaban en la boca de tierra con lámparas de cabeza, y de día la cerraban; el americano de la barranca tenía dos lanchas en una caleta del Brazo, y una pasaba una sonda a un largo de bote de la orilla, no sobre las boyas; el helicóptero era de ellos. Iban a cargar en la playa. Lucía tardó en repetir eso último.
+De vuelta en la casa, Pedro llamó a Lucía y le dictó en partes cortas, y ella repitió cada una para anotarla: de noche trabajaban en la boca de tierra con lámparas de cabeza, y de día la cerraban; el americano de la barranca tenía dos lanchas en una caleta del Brazo, y una pasaba una sonda a un largo de bote de la orilla, no sobre las boyas. Iban a cargar en la playa. Lucía tardó en repetir eso último.
 
 —El plan la descartaba.
 
@@ -152,7 +152,7 @@ Tomás dejó la Chola en la silla y descolgó del clavo la campera del vecino.
 
 —Ese ya no mira para acá, fíjese. Vamos.
 
-Bajaron al bote sin linterna. Pedro remó despacio, sin golpear el agua, y Tomás llevaba la caña de memoria, pegado a la costa negra. La única luz era la de la nieve en los cerros. Cuando cruzaron, la ladera se les vino encima por partes: arriba, la lámpara quieta en la boca; al pie, una franja angosta de canto rodado; después la playa de la galería, y a dos pasos del agua la costa que se iba a lo hondo.
+Bajaron al bote sin linterna. Pedro remó despacio, sin golpear el agua, y Tomás llevaba la caña de memoria, pegado a la costa negra. La única luz era la de la nieve en los cerros. Cuando cruzaron, la ladera se les vino encima por partes: arriba, la lámpara quieta en la boca; al pie, una franja angosta de canto rodado que a dos pasos del agua se iba a lo hondo.
 
 Tomás arrimó de costado y abrió la tapa del reloj de su padre.
 
@@ -160,7 +160,7 @@ Tomás arrimó de costado y abrió la tapa del reloj de su padre.
 
 Pedro dejó la campera en el banco y bajó por la borda. El agua le llegó a las rodillas, más fría que la de la escollera en agosto. Caminó por la franja tanteando con las botas. Las piedras eran redondas y se le iban de abajo de la suela; un paso más afuera, el fondo dejaba de estar. Ahí iba a apoyar la rampa: de una esquina, sobre piedra que rodaba, con la popa colgada sobre nada.
 
-Levantó la vista hacia la boca. De ahí a las piedras bajaba derecho entre los coihues una franja clara, de tierra suelta y raíces cortadas al ras. Por ahí, con eslingas y un malacate arriba. Pedro recorrió la franja con el casco en la cabeza, el casco contra la pared de la cámara, como se lo había contado Lucía, y buscó dónde iba a frenar si se les soltaba.
+Arriba estaba la boca. De ahí a las piedras bajaba derecho entre los coihues una franja clara, de tierra suelta y raíces cortadas al ras. Por ahí, con eslingas y un malacate arriba. Pedro recorrió la franja con el casco en la cabeza, el casco contra la pared de la cámara, como se lo había contado Lucía, y buscó dónde iba a frenar si se les soltaba.
 
 Tenía la mano de Tomás en el brazo.
 
@@ -252,7 +252,7 @@ Miró lo que quedaba de la casa, la nieve lisa sobre la ceniza y la caja del rel
 
 —No —dijo Pedro.
 
-Olaciregui siguió con la voz del Centro Naval, la de pedir té.
+Olaciregui habló con la voz del Centro Naval, la de pedir té.
 
 —Llamaste a tu jueza. Llamala de nuevo. Prefectura le pidió buzos a la Armada para el jueves. Y anoche te vieron en el agua con don Tomás, al pie de la ladera.
 
