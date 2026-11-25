@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-03
 
-Foto del estado del libro **después de cap-03** («El tercer plato»), sobre el texto cerrado en `capitulos/cap-03.md` (v6, ficha de la tercera reescritura del 2026-11-05; recerrado el 2026-11-22 en la alfa con las correcciones de v10 y el 2026-11-23 con v17, cambio 4 de la alfa: ver las dos secciones de recierre al final). Solo lo que está en página; lo que todavía no se reveló no entra.
+Foto del estado del libro **después de cap-03** («El tercer plato»), sobre el texto cerrado en `capitulos/cap-03.md` (v6, ficha de la tercera reescritura del 2026-11-05; recerrado el 2026-11-22 en la alfa con las correcciones de v10 y el 2026-11-23 con v17, cambio 4 de la alfa; recerrado el 2026-11-25 en la beta con v29, ensamblada por el juez sobre v27/v28: ver las tres secciones de recierre al final). Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
 
@@ -38,8 +38,8 @@ Foto del estado del libro **después de cap-03** («El tercer plato»), sobre el
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Lucía Etchart | Calla en serie y cada silencio tiene precio: no le muestra el sobre a Kreimer, no le cuenta a Gastón, le corta a Pedro y se guarda la llamada, se traga la cifra ante su madre, esquiva la comisión con su madre, no denuncia la sesión. Pierde el control en la cena («¡Las dos!», «Perdoname»), el único de la Parte Uno. Actúa sobre la muestra (la corta, la manda a otra mano) y sobre la estufa | En su lugar (§11.1 cumplido) |
-| Osvaldo Kreimer | Maestro tierno: no le da el error, le da el camino y llama él; admite que le dio las cajas a propósito; mira la carpeta y no pregunta | En su lugar (vis. 2; querible) |
+| Lucía Etchart | Calla en serie y cada silencio tiene precio: no le muestra el sobre a Kreimer, no le cuenta a Gastón, le corta a Pedro, se traga la cifra ante su madre, esquiva la comisión con su madre, no denuncia la sesión. Pierde el control en la cena («Calienta y te puede matar, mamá. Las dos cosas.», «Perdoname»), el único de la Parte Uno. Actúa sobre la muestra (la corta, la manda a otra mano) y sobre la estufa | En su lugar (§11.1 cumplido) |
+| Osvaldo Kreimer | Maestro tierno: no le da el error, le da el camino y llama él; admite que le dio las cajas a propósito y dice para qué; mira la carpeta y no pregunta | En su lugar (vis. 2; querible) |
 | Susana | Distancia educada que empuja: el plato, «Sobrio, Lucía.», la comisión, la llave; se calla cuando Lucía la desvía | En su lugar |
 | Gastón Quiroga | El amigo que habla de más para que ella hable; la broma de la tele; la queja de la compartida | En su lugar (la carga llega en cap-05) |
 | Pedro Freire | Una llamada: se presenta, nombra a Zubiría, ofrece un papel y «otra cosa»; le cortan | En su lugar; cap-04 lo retoma desde el lunes 20 |
@@ -48,7 +48,7 @@ Foto del estado del libro **después de cap-03** («El tercer plato»), sobre el
 ## Lo que el lector ya vio de la historia secreta
 
 - Todo lo de las fotos de cap-00 a cap-02.
-- Kreimer sabía que las cajas de 1997 eran de Raúl y se las dio a Lucía a propósito; no dice para qué.
+- Kreimer sabía que las cajas de 1997 eran de Raúl y se las dio a Lucía a propósito, «Para que las abriera alguien a quien le importaran.»; no dice qué sabía de ellas.
 - Raúl, en 1997, volvía de noche del Centro sobrio, preguntaba la hora con el reloj puesto y la anotaba; su familia lo tapaba ante el Balseiro. Lo llamaron de una «comisión»; Lucía no deja que su madre lo cuente.
 - Alguien con acceso a la sala midió S-114 la madrugada del miércoles 22 con el usuario y la numeración de Lucía, dejó un cuarto pozo y devolvió la lámina a su lugar.
 - La física del lote y el hijo del testigo de 1945 hablaron por teléfono y no se reconocieron; ella sabe su nombre.
@@ -67,10 +67,10 @@ Foto del estado del libro **después de cap-03** («El tercer plato»), sobre el
 
 Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-02 siguen en sus fotos.
 
-- **Lucía** (cap-03): «No te pedí un consejo —dijo ella—. Te pedí el error.» / «Fue un experimento. Dio negativo.» / «Peor.» / «Calienta y te puede matar. Las dos cosas a la vez, mamá. ¡Las dos!» Coincide (frases cortas, cifras, la estufa dicha con datos); la exclamación es la pérdida de control prevista. Sin cronómetro en el capítulo (la manía es una vez por capítulo: NOTA, no alerta).
-- **Kreimer** (cap-03): «Medilo en otro laboratorio.» / «Sí. Por eso te las di.» / «Nosotros les medimos gratis durante veinte años; nos deben.» Coincide: «nosotros» por el Centro, «querida» una sola vez en la escena, sin apócrifos, habla de Raúl joven.
+- **Lucía** (cap-03): «No te pedí un consejo —dijo ella—. Te pedí el error.» / «Fue un experimento. Dio negativo.» / «Peor.» / «Calienta y te puede matar, mamá. Las dos cosas.» Coincide (frases cortas, cifras, la estufa dicha con datos); la réplica es la pérdida de control prevista, sin exclamación desde la beta. Sin cronómetro en el capítulo (la manía es una vez por capítulo: NOTA, no alerta).
+- **Kreimer** (cap-03): «Medilo en otro laboratorio.» / «Sí. Por eso te las di.» / «Nosotros les medimos gratis durante veinte años; nos deben.» / «Para que las abriera alguien a quien le importaran.» Coincide: «nosotros» por el Centro, «querida» una sola vez en la escena, sin apócrifos, habla de Raúl joven.
 - **Gastón** (cap-03): «La Anomalía se muda al oeste, veinte kilómetros por año, como media Buenos Aires en enero.» / «Detalle de porteño.» / «¿Material de Huemul? —Bajó la voz—. Avisale a la tele.» Coincide: humor conspirativo, la mano que arrastra el mapa, la campera roja, la estación en el baúl desde marzo.
-- **Susana** (cap-03): «Ya sé contar, Lucía. Fui maestra treinta y un años.» / «Sobrio, Lucía.» / «Abrigate. Está feo.» Coincide: no la deja terminar el tema del catálogo («Ya sé, me lo dijiste.»), ofrece comida («Comé pan»), dice *tu padre* y nunca *Raúl*.
+- **Susana** (cap-03): «Ya sé contar, Lucía. Fui maestra treinta y un años.» / «Sobrio, Lucía.» / «Abrigate. Está feo.» Coincide: no la deja terminar el tema del catálogo («Me lo dijiste en Pascua.»), ofrece comida («Comé, que se enfría.»), dice *tu padre* y nunca *Raúl*.
 - **Pedro** (cap-03, por teléfono): «No soy de la prensa. Llamo por un nombre que figura en la nota del domingo. Zubiría.» / «Y otra cosa —dijo el hombre—. Por teléfono, no.» Coincide: el dato al final de la frase, sin explicar.
 - **El colega de microscopía** (sin nombre): «Saliste en *La Sonda*, en la nota del domingo sobre el lote. Que no quisiste hacer declaraciones.»
 
@@ -79,19 +79,19 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-02 s
 | motivo | dónde apareció | estado |
 |---|---|---|
 | testigo | Susana como testigo del cuerpo («Yo no digo que vi algo. Digo que le olí el aliento.»); Kreimer como testigo de Raúl joven | se carga |
-| grabación | el registro de sesiones guarda lo que nadie reservó; la planilla de la puerta; Lucía no anota la llamada («Esa llamada se la guardó.») | se carga |
+| grabación | el registro de sesiones guarda lo que nadie reservó; la planilla de la puerta; la foto 0412 del lacre, abierta durante la llamada; la foto de la cara pulida antes del corte | se carga |
 | memoria | el tercer plato; la pausa de 1997; los cuadernos «donde siempre» | se carga |
 | silencio | cinco silencios de Lucía (sobre, Gastón, Pedro, comisión, Seguridad); Kreimer no pregunta por la carpeta; «Susana se calló.» | se carga (pieza central del capítulo) |
 | guardia | no aparece | sembrado (cap-02) |
 | relojes | Raúl pregunta la hora con el reloj puesto y la anota; Kreimer: «la hora en cada renglón», «la hora en que se moría»; las horas de la sesión (03.12 · 04.40). El cronómetro de Raúl no aparece | se carga |
-| manos | Kreimer limpia los anteojos con el pulóver; Susana se limpia los dedos uno por uno; cierra la mano con la llave; el golpecito en el broche; los dedos fríos | se carga |
+| manos | Kreimer limpia los anteojos con el pulóver; Susana se limpia los dedos uno por uno; cierra la mano con la llave; el golpecito en el broche; la mano que le queda en el tubo; los dedos fríos | se carga |
 
 **Lugares, detalles ya usados (rotar).**
-- Oficina de Lucía (CAB): la silla de las visitas, el cuaderno vuelto hacia la puerta, la ventana, la carpeta gris, el cajón de abajo con llave, el teléfono de línea que casi nunca suena, la planilla del lote con la foto 0412. Preparación: la sierra de baja velocidad, el micrómetro, el tubo con tapa a rosca. Pasillo: el colega de microscopía que la para.
+- Oficina de Lucía (CAB): la silla de las visitas, el cuaderno vuelto hacia la puerta, la ventana, la carpeta gris, el cajón de abajo con llave, el teléfono de línea que casi nunca suena, la planilla del lote con la foto 0412. Preparación: la sierra de baja velocidad, la foto de la cara pulida, el micrómetro corrido «contra su propia cuenta», el punto negro en la cara recién cortada. Pasillo: el colega de microscopía que la para.
 - Banco frente al pabellón de Gastón: el viento que infla la campera roja; el mate, la bombilla que suena.
 - Casa de Susana (barrio del Centro, más chica que la de Melipal): la estufa de tiro balanceado en la pared del comedor, a dos pasos de la mesa; el mantel; el aparador con la pila de platos y el cajón de las facturas; el posafuentes, los dos repasadores, la panera; la olla de lentejas con panceta; la ventana de la cocina; el mueble de la entrada con la llave del garaje.
 - Melipal, 1997 (recuerdo): la cocina que da al pasillo, la llave en la puerta, el perchero, el teléfono a la mañana.
-- Sala del TOF-SIMS: la lluvia de la Bustillo en el parabrisas, todavía de noche; las turbomoleculares; el desecador y la sílica azul; el microscopio con objetivo chico y grande; la computadora del espectrómetro y el registro de sesiones; la planilla de reservas en la puerta; el cajón de la mesada con los pendrives; veintiún grados.
+- Sala del TOF-SIMS: todavía de noche; las turbomoleculares; el desecador y la sílica azul; el microscopio con objetivo chico y grande; la computadora del espectrómetro y el registro de sesiones; la planilla de reservas en la puerta; el cajón de la mesada con los pendrives; el interno de Seguridad pegado en la puerta; los dedos fríos.
 
 ## Relaciones
 
@@ -117,7 +117,7 @@ Lucía empuja y calla a la vez: corta la muestra y la manda a otra mano, guarda 
 ## Tema: hablar o callar
 
 - Lucía: calla ante Kreimer (el sobre), Gastón (el lote), Pedro (le corta), Susana (la comisión) y Seguridad (la sesión). Habla solo para dar cifras: a Kreimer, la cifra; a su madre, «Es la misma» y la estufa. Costo: el tercio de la única muestra, la llamada perdida, la madre que se calla, la sesión que queda a su nombre.
-- Kreimer: habla a medias («Por eso.») y no pregunta.
+- Kreimer: habla a medias («Sí. Por eso te las di.», «Para que las abriera alguien a quien le importaran.») y no pregunta.
 - Susana: habla («Sobrio, Lucía.») y la callan dos veces.
 - Pedro: quiere hablar y no por teléfono; lo callan.
 - Gastón: habla de más para que ella hable.
@@ -127,7 +127,7 @@ Lucía empuja y calla a la vez: corta la muestra y la manda a otra mano, guarda 
 | quién / qué | última aparición |
 |---|---|
 | Lucía Etchart | cap-03, escena 5 (sala del TOF-SIMS, miércoles 22, con el pendrive en el bolsillo del pantalón) |
-| Osvaldo Kreimer | cap-03, escena 1 (por teléfono desde el auto, lunes 20 a las cinco) |
+| Osvaldo Kreimer | cap-03, escena 1 (por teléfono desde el auto, lunes 20 a la tarde) |
 | Gastón Quiroga | cap-03, escena 2 (banco frente a su pabellón, martes 21) |
 | Susana Lombardi de Etchart | cap-03, escena 4 (la puerta de su casa, martes 21 a la noche) |
 | Pedro Freire | cap-03, escena 3 (por teléfono); en escena, cap-02 (último escalón de la casa del Puerto, madrugada del lunes 20) |
@@ -156,7 +156,7 @@ Capítulos desde el último respiro: 0 (el mate: «Media Buenos Aires en enero s
 ## Apertura y cierre
 
 - **Apertura:** en diálogo: «Medilo en otro laboratorio.»
-- **Cierre:** decisión (callar): «Dejó el teléfono en la mesada.» La fila del registro queda tres párrafos antes; la ficha pedía cerrar en la fila o en una línea de Lucía sobre ella.
+- **Cierre:** imagen, sobre una decisión implícita (callar): «En la pantalla, la última fila seguía ahí, con su nombre.» Cierra en la fila, como pedía la ficha; la decisión de no denunciar la deduce el lector de la oración anterior («La sesión tenía su usuario y su contraseña, y el concurso era en junio.»). Desde la beta, cap-02 y cap-03 cierran los dos en un nombre leído («Se llamaba Lucía Etchart.»); cap-04 cierra en una cifra dicha (NOTA, no alerta).
 
 ## AJUSTA (para las fichas futuras)
 
@@ -172,7 +172,7 @@ Sobre v6. Retoma los AJUSTA de `borradores/parte-1/cap-03-v1-continuidad.md`, co
 - **A-8. El termómetro infrarrojo:** «Mañana iba a comprar un termómetro infrarrojo»: la compra queda para el miércoles 22. El texto archivado de cap-05 lo hacía comprar otro día; la ficha de cap-05 no lo contradice (puede no haberlo comprado todavía, pero no comprarlo antes del 22).
 - **A-9. El pendrive va al bolsillo del pantalón**, no contra el cronómetro: el cronómetro no aparece en cap-03. La fila de la cronología del mié 22, 07:40 dice lo de la ficha: corregir.
 - **A-10. La llave del garaje:** la página no dice que quedó en el bolsillo ni de qué lado: «Susana cerró la mano con la llave adentro.» y el broche cerrado con un golpecito. La cronología (mar 21, cena) dice *bolsillo derecho*; cap-12, al encontrarla, fija el bolsillo y no puede contradecir que Lucía no la vio entrar.
-- **A-11. La llamada de Pedro, sin miedo en Lucía:** ni tubo húmedo ni pedido del número a la central ni *Todos tienen un papel* (texto archivado). Lucía tenía «la respuesta lista» y corta; no anota la llamada («Esa llamada se la guardó.»). Zubiría, en esa voz, «sonaba a alguien que daba órdenes». El porche de cap-04 parte de un corte frío, no de un miedo.
+- **A-11. La llamada de Pedro, sin miedo en Lucía:** ni tubo húmedo ni pedido del número a la central ni *Todos tienen un papel* (texto archivado). Lucía tenía «la respuesta lista» y corta; «La mano le quedó en el tubo mientras cerraba la foto del lacre.» (desde la beta; antes, *Esa llamada se la guardó.*). La voz de Pedro es «de hombre de sesenta o más, acostumbrada a que la dejaran terminar» (sale *sonaba a alguien que daba órdenes*). El porche de cap-04 parte de un corte frío, no de un miedo.
 - **A-12. La casa de Melipal:** en 1997 los Etchart vivían en Melipal y Lucía duerme hoy en Melipal. La página no dice si es la misma casa (la pausa: «En la casa de Melipal la cocina daba al pasillo»). `lugares.md` describe la casa de Lucía sin decirlo; cap-04 (el porche) y cap-29 no deben afirmarlo de pasada sin decisión.
 - **A-13. Lucía sabe desde cap-03** que su padre estaba sobrio las primeras noches y que Susana tiene algo que contar de la comisión. Cap-12 y cap-29 parten de una Lucía que ya lo oyó y lo cortó.
 
@@ -209,3 +209,20 @@ El texto cerrado es v17 (2412 palabras), una pasada de prosa del plan de la alfa
 - **R-12.** «Lo puso arriba de la pila.» sin *sin ruido*: ledger P-142 alineado.
 - **Glosario:** *nanoteslas* y *el Chaco* figuraban con primera aparición en cap-03 y no están en su página: nanoteslas pasa a cap-10; el Chaco, sin aparición.
 - **AJUSTA:** ninguno nuevo. Las fotos posteriores que citen *Esa llamada no la anotó.* o el *Me quejo con vos.* de Gastón no se reescriben; quien las use, cite el texto de v17.
+
+## Recierre (beta, 2026-11-25)
+
+El texto cerrado es v29 (2320 palabras), ensamblada por el juez sobre v27 con cinco pasajes de v28; `capitulos/cap-03.md` es idéntico a v29 y a v30. Base: `borradores/parte-1/cap-03-v29-continuidad.md` (BLOQUEANTES: 0, AJUSTA: 1). Ningún hilo, facción, relación ni siembra se mueve de lugar. Anclas de cap-03 cotejadas una por una contra el texto: ninguna perdida (P-002, P-013, P-014, P-015, P-016, P-034, P-042, P-058, P-089, P-104, P-113, P-142, P-146, P-147, P-154, más las del epígrafe).
+
+- **R-13. Kreimer dice para qué:** «¿Para qué?» / «Para que las abriera alguien a quien le importaran.» P-015 (vis. 2) gana una línea; ledger, `quien-sabe-que.md`, cronología, Arcos y Voces alineados.
+- **R-14. El corte, sin hora:** «Por la tarde montó S-114 en la sierra de baja velocidad.» (antes *A las tres*); Lucía fotografía la cara pulida, corre el micrómetro para que el tercio sea «un poco menos que un tercio» y en la cara recién cortada ve «un punto negro». Sin tubo con tapa a rosca. La llamada de Kreimer desde el auto, sin hora (antes *a las cinco*). Cronología, `quien-sabe-que.md` y Última aparición corregidas.
+- **R-15. La llamada de Pedro:** salen *Esa llamada se la guardó.* y *sonaba a alguien que daba órdenes*; entra «La mano le quedó en el tubo mientras cerraba la foto del lacre.». Ledger P-154, cronología, `quien-sabe-que.md`, Motivos y A-11 alineados.
+- **R-16. La cena:** «Me lo dijiste en Pascua.»; la llama «Tenía unos cuatro centímetros y se iba hacia arriba en puntas.»; «Calienta y te puede matar, mamá. Las dos cosas.» (sin exclamación); Susana deja la factura «en la punta de la mesa, lejos de Lucía». Ledger P-113 y Voces alineados.
+- **R-17. La sala, sin lluvia ni grados:** sale *la lluvia de la Bustillo en el parabrisas* (N-2 de v29) y no hay *veintiún grados*; quedan «Tenía los dedos fríos.» y el interno de Seguridad en la puerta. Glosario: *la Bustillo* pasa a cap-04; *la compartida* y *el termómetro infrarrojo* tienen primera aparición en cap-03; entra *la sílica*; la edad del estudiante (*veintitrés años*) no está en cap-03.
+- **R-18. El cierre** vuelve a la fila: «En la pantalla, la última fila seguía ahí, con su nombre.» (v28 lo había cambiado; el juez se quedó con el de v27). Resumen y Apertura y cierre corregidos.
+
+**AJUSTA (nuevos; las fotos posteriores no se reescriben):**
+- **A-14. El punto negro.** El grano también va en S-114-B: el disco lo atravesó («En la cara recién cortada del bloque había un punto negro.»). Ya está en `sistema.md` §1 (deriva de cap-03, A-4): ninguna ficha lo usa como prueba de que el material se deja cortar. Nadie lo recoge en página después; cap-05 (el informe de Constituyentes sobre S-114-B) es coherente con él.
+- **A-15. Kreimer dio una razón** en cap-03 («Para que las abriera alguien a quien le importaran.»): cap-05 («para protegerte», P-155) suma una segunda razón sobre una primera ya dicha, no sobre un silencio. Si una foto o ficha posterior dice *no dice para qué*, vale el texto de v29.
+- **A-16. La decisión de no denunciar queda implícita** (A-1 de `cap-03-v29-continuidad.md`): el hecho no cambia (Lucía no llama a Seguridad, la cronología del mié 22/4 sigue valiendo), pero ninguna ficha ni capítulo posterior puede citar que Lucía pensó en llamar ni que *dejó el teléfono en la mesada*.
+- **A-17. Sin hora para el corte ni para la llamada de Kreimer** del lunes 20: ninguna ficha fije *a las tres* ni *a las cinco* como dicho en cap-03.

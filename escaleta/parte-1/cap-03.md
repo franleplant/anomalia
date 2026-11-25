@@ -61,7 +61,7 @@ Escena 1: 900. Escena 2: 500. Escena 3: 400. Escena 4: 1.400. Escena 5: 600. Di�
 - **Obstáculo:** bajo el microscopio, la inclusión tiene un pozo de más.
 - **Giro:** en el registro, una sesión con su usuario esa misma madrugada sobre S-114, mientras ella dormía.
 - **Resultado:** no. La muestra no es solo suya.
-- **Decisión:** copiar la lista de sesiones a un pendrive y no denunciarlo: la sesión está a su nombre, y denunciarla es abrirse un expediente a ella misma. Costo: la sesión queda a su nombre (la cobra cap-10). Pregunta moral: calla para protegerse.
+- **Decisión:** copiar la lista de sesiones a un pendrive y no denunciarlo: la sesión está a su nombre, y denunciarla es abrirse un expediente a ella misma. En página la decisión queda en lo que no hace, sin decirla: el interno de Seguridad pegado en la puerta, «La sesión tenía su usuario y su contraseña, y el concurso era en junio.» (deriva de v29, A-1); la razón dicha llega en cap-05. Ninguna ficha posterior cita que Lucía pensó en llamar ni que dejó el teléfono. Costo: la sesión queda a su nombre (la cobra cap-10). Pregunta moral: calla para protegerse.
 - **Pausa:** ninguna. El frío de saberlo, en una línea.
 
 ## Beats
@@ -74,7 +74,7 @@ Escena 1: 900. Escena 2: 500. Escena 3: 400. Escena 4: 1.400. Escena 5: 600. Di�
 7. **«Sobrio, Lucía.»** «Tu padre también empezó con unas muestras viejas.» «Ya sé. Es la misma.» La cuchara en el aire. «No estaba borracho las primeras noches.» Volvía y preguntaba la hora. «Sobrio, Lucía.» (P-013). La pausa del capítulo, cortada. Susana empieza «cuando lo llamaron de la comisión»; Lucía cambia de tema dos veces y se levanta: la llama está amarilla, quema mal; se lo dice con cifras y le anota el número de un instalador en la factura del gas (P-113). Esa noche decide comprar un termómetro infrarrojo para la estufa de su madre (una línea; lo usa en cap-04).
 8. **La llave.** Al despedirse, Susana le ofrece la llave del garaje: «Los cuadernos están donde siempre.» Lucía dice que no. En la puerta, Susana le cierra el broche del bolsillo de la campera con un golpecito seco; la llave entra sin que la página lo diga (P-058; se encuentra en cap-12).
 9. **El pozo.** Miércoles, 07:40. Bajo el microscopio, los tres pozos de sus mediciones y un cuarto, más hondo, que ella no hizo (P-104). Lo ve con el foco; no lo mide.
-10. **03:12.** El registro del espectrómetro: «22/04/2026 · 03.12 · 04.40 · letchart · S114_perfil_04» (P-002). A esa hora ella dormía en Melipal. Copia la lista entera a un pendrive y se lo guarda contra el cronómetro, en media línea. Gancho: la fila.
+10. **03:12.** El registro del espectrómetro: «22/04/2026 · 03.12 · 04.40 · letchart · S114_perfil_04» (P-002). A esa hora ella dormía en Melipal. Copia la lista entera a un pendrive y se lo guarda en el bolsillo del pantalón, en media línea; mira el interno de Seguridad de la puerta y no llama. Gancho: la fila.
 
 **Para la alfa (`informes/plan-revision.md`, ítem 4; `decisiones.md` 2026-11-23):** Gastón habla de más y sin remate; Kreimer: «Sí. Por eso te las di.» y calla; la cifra es 03:12; extensión objetivo 3.000.
 

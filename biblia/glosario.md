@@ -54,11 +54,11 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Lucía Etchart | Lucía (Etchart) | física del Centro Atómico Bariloche; protagonista de 2026 | cap-01 || trato con Pedro: de usted hasta cap-33; desde cap-34 lo tutea («—¿Estabas con él? —le preguntó a Pedro—. ¿A qué hora?»; A-1 de `cap-34-v11-continuidad.md`); cómo le habla Pedro a ella desde ahí lo fija cap-35 |
 | Kreimer | Kreimer (Osvaldo) | maestro de Lucía; asesor del directorio para el lote Huemul | cap-01 | en documentos «O. Kreimer»; rasgo: firma con birome roja («con la birome roja entre los dedos», cap-22; la sostiene cap-05; la lapicera de cap-01 es para un formulario; `decisiones.md`, deriva de cap-22, A-5) |
 | el técnico | el técnico (de Protección Radiológica) | | cap-01 | sin nombre |
-| el estudiante del Balseiro | el estudiante (del Balseiro) | hace horas en la sala del TOF-SIMS; trabaja con silicio | cap-01 | sin nombre en página; si se lo nombra, es N. Larrea, usuario «nlarrea» (`decisiones.md`, A-5 de cap-03); veintitrés años (cap-03, en boca de Gastón: «Tiene veintitrés años y ya escribe como un expediente.») |
+| el estudiante del Balseiro | el estudiante (del Balseiro) | hace horas en la sala del TOF-SIMS; trabaja con silicio | cap-01 | sin nombre en página; si se lo nombra, es N. Larrea, usuario «nlarrea» (`decisiones.md`, A-5 de cap-03); la edad (veintitrés años, «Tiene veintitrés años y ya escribe como un expediente.») no está en la página de cap-03 (recierre de la beta, 2026-11-25); en cap-03, solo «el pibe de kelvin», con «sus silicios» |
 | el Centro | el Centro | Centro Atómico Bariloche | cap-01 | mayúscula |
 | Centro Atómico Bariloche | Centro Atómico Bariloche | | — | en la narración, «el Centro» |
 | el Balseiro | el Balseiro | Instituto Balseiro; en 1997 llamaban de ahí preguntando por Raúl | cap-01 | |
-| la Bustillo | la Bustillo | avenida Bustillo | cap-03 | |
+| la Bustillo | la Bustillo | avenida Bustillo | cap-04 | no está en la página de cap-03 desde el recierre de la beta (2026-11-25: sale la lluvia de la Bustillo) |
 | Protección Radiológica | Protección Radiológica | sector del Centro | cap-01 | mayúsculas iniciales |
 | la Marina / la Armada | la Marina, la Armada |  | cap-00 |  |
 | la gerencia | la gerencia | la del Centro | cap-01 | minúscula (`hoja-de-estilo.md`); las fichas escriben «Gerencia»: manda la hoja |
@@ -97,9 +97,10 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | legajo | el legajo | | — | |
 | la figura 3 | la figura 3 | figura del borrador de Lucía que se filtra | cap-05 | «figura» en minúscula y cifra |
 | la faja | la faja | precinto de papel engomado con sello | cap-05 | minúscula; la de S-114: «faja N.º 0031»; en cap-05, de papel engomado (el rollo del de la gerencia), sin sello descrito |
-| la compartida | la compartida; la computadora compartida | la de la sala del TOF-SIMS | — | |
+| la compartida | la compartida; la computadora compartida | la de la sala del TOF-SIMS | cap-03 | en boca de Gastón: «los martes la compartida es mía» |
 | planilla de reservas | la planilla de reservas | de la sala del TOF-SIMS | cap-01 | |
 | desecador | el desecador | el de la sala del TOF-SIMS | cap-03 | desde Pedro, «un frasco de vidrio grueso con tapa, del tamaño de una olla» (ficha de cap-07): «frasco» es de Pedro; los capítulos de Lucía dicen desecador |
+| la sílica | la sílica | el gel de sílice del desecador; azul, seco | cap-03 | «La sílica estaba azul.»; no se explica en página |
 | el cronómetro | el cronómetro (de su padre) | de Raúl, de Lucía | cap-01 | lo lleva en el bolsillo del pantalón; en cap-05 (alfa) corre desde el porche y mide la ausencia de Pedro en la cocina: «un minuto y seis segundos» |
 | Pedro Freire | Pedro (Freire) | hijo de Javier, capitán de navío retirado de la Armada | — | |
 | capitán de navío (R) | «capitán de navío (R)» | | — | |
@@ -249,7 +250,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el concurso | el concurso | al que Lucía se presentó; jurado en junio | cap-01 | |
 | Constituyentes | Constituyentes | Centro Atómico Constituyentes (CNEA) | cap-03 | el laboratorio es «Química analítica» |
 | TIMS | TIMS | | cap-05 | sigla sin puntos |
-| ICP-MS | ICP-MS | | cap-05 | con guion; Kreimer puede decir «el ICP» |
+| ICP-MS | ICP-MS | | cap-05 | con guion; Kreimer puede decir «el ICP»; en cap-03, en su boca: «Química analítica tiene un ICP.» |
 | Química analítica | Química analítica | el laboratorio de Constituyentes que mide S-114-B | cap-03 | «Química» con mayúscula, «analítica» en minúscula |
 | tubo de Carius | tubo de Carius | | cap-05 | «Carius» con mayúscula (`sistema.md`) |
 | agua regia | agua regia | | — | minúscula (`sistema.md`) |
@@ -292,7 +293,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | acta de resguardo | el acta (de resguardo) | la de la faja de S-114 | cap-05 | en página, «el acta»; texto que se repite idéntico: «Se coloca faja N.º 0031 sobre caja con muestra S-114 (lámina con cuatro (4) pozos de análisis), que queda en el desecador de la sala. Presentes:» |
 | el de la gerencia | el de la gerencia | hombre joven que precinta S-114 | cap-05 | sin nombre |
 | el jefe del grupo | el jefe del grupo | el de Lucía en el Centro | cap-05 | sin nombre; minúscula |
-| el termómetro infrarrojo | el termómetro infrarrojo | el de Lucía, comprado el miércoles 22/4 para la estufa de su madre (antes, lunes 27/4) | — | de la ferretería de la Onelli (`lugares.md`); lo estrena en el porche el jueves 23 (cap-04); cap-07 lo trae a la sala; en cap-13, «el termómetro de pistola» (variante de narración admitida) |
+| el termómetro infrarrojo | el termómetro infrarrojo | el de Lucía, comprado el miércoles 22/4 para la estufa de su madre (antes, lunes 27/4) | cap-03 (decidido: «Mañana iba a comprar un termómetro infrarrojo») | de la ferretería de la Onelli (`lugares.md`); lo estrena en el porche el jueves 23 (cap-04); cap-07 lo trae a la sala; en cap-13, «el termómetro de pistola» (variante de narración admitida) |
 | la calle Onelli | la calle Onelli; la Onelli | Bariloche | — | (`lugares.md`) |
 | «M. Freire, *La Sonda*» | «M. Freire, *La Sonda*» | cómo figura Malena en las llamadas perdidas de Lucía (cap-10); el pedido de entrevista por correo de cap-05 salió con la tercera reescritura (P-147) | — | texto que se repite idéntico; la llamada del viernes 17 fue «Freire, de *La Sonda*» |
 | Freire, de *La Sonda* | «Freire, de *La Sonda*» | cómo se presentó Malena por teléfono a Lucía el viernes 17 | — | |
