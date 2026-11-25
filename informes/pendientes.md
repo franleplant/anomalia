@@ -119,3 +119,5 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-30: siembra perdida: P-088 · cerrado-con-pendientes
 - cap-02: CORREGIR sin resolver (2, ver borradores/parte-1/cap-02-v15-mecanico.md) · cerrado-con-pendientes
 - cap-02: siembra perdida: P-041, P-079, P-141, P-152 · cerrado-con-pendientes
+- cap-35: BLOQUEANTE continuidad (1, ver borradores/parte-5/cap-35-v19-continuidad.md) · cerrado-con-pendientes
+- cap-35: siembra perdida: P-520 · cerrado-con-pendientes
