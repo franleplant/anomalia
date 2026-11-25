@@ -34,7 +34,7 @@ Pedro siguió en la vereda. Basualdo fumó, mirando el puerto.
 
 Tiró la ceniza al cordón.
 
-—Lo de Informaciones no fue nunca al archivo general, capitán. Estaba en el edificio de arriba, con su llave y su gente. Lo de Zubiría es la carpeta madre: lo que la casa no quería a la vista terminaba en su legajo, fuera del año que fuera. Ahora dicen que la Base no se vende, y por las dudas se mudan. El lunes vienen los camiones. Las cajas del Especial 45 salen primero, así que las bajaron al pabellón del portón, a esperar. —Lo miró por primera vez—. Si es esta semana, es mañana. El lunes ya no están.
+—Lo de Informaciones no fue nunca al archivo general, capitán. Estaba en el edificio de arriba, con su llave y su gente. Lo de Zubiría es la carpeta madre: lo que la Custodia, como le dicen arriba, no quería a la vista terminaba en su legajo, fuera del año que fuera. Ahora dicen que la Base no se vende, y por las dudas se mudan. El lunes vienen los camiones. Las cajas del Especial 45 salen primero, así que las bajaron al pabellón del portón, a esperar. —Lo miró por primera vez—. Si es esta semana, es mañana. El lunes ya no están.
 
 —Usted no tiene por qué venir.
 
