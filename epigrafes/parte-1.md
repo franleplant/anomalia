@@ -12,7 +12,7 @@
 >
 > Source places him now in a house on Lake Nahuel Huapi, reached by water, known locally as Inalco. He travels with a small party and considerable baggage.
 >
-> Source does not use the name. He does not need to.
+> Source does not use the name.
 >
 > [TACHADO] has been asked to look at the house from the lake.
 >
@@ -70,7 +70,7 @@
 >
 > MARINO reports that on the night of [TACHADO] a crate the size of a coffin, or somewhat longer, was moved by launch across Lake Nahuel Huapi without lights and carried up to the house at Inalco by 6 men. Source calls it «los muebles del Führer».
 >
-> I asked the source whether the Führer travels inside, with his furniture. Source did not answer, and did not seem to find the question amusing.
+> I asked the source whether the Führer travels with his furniture. Source did not answer.
 >
 > Army trucks have been on the lake road at night this month.
 >

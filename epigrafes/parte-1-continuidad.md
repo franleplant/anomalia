@@ -1,49 +1,51 @@
-# Continuidad: epígrafes de la Parte Uno (cierre de la Parte Uno reescrita)
+# Continuidad: epígrafes de la Parte Uno (beta)
 
-Modo epígrafes sobre `epigrafes/parte-1.md` (cap-00 a cap-07), en la versión ajustada a los capítulos nuevos (`decisiones.md`, 2026-11-04, epígrafes de la Parte Uno que se conservan). Comparado con `biblia/cronologia.md`, `biblia/glosario.md`, los capítulos cerrados `capitulos/cap-00.md` a `cap-07.md`, `biblia/historia-secreta.md` (HS-06, HS-07, HS-09 a HS-12), `biblia/sistema.md`, `biblia/revelaciones.md` §5, `epigrafes/parte-1-mecanico.md` y el informe archivado de la versión anterior (`.thrash/parte-uno-voz-vieja/epigrafes/parte-1-continuidad.md`), del que se arrastran los AJUSTA que siguen abiertos. Las pistas de `epigrafes/parte-1-pistas.md` pasaron al ledger (abajo).
+Modo epígrafes sobre `epigrafes/parte-1.md` (cap-00 a cap-07), versión de la beta. Todo lo que va entre « » en este informe es copia exacta de `epigrafes/parte-1.md`; lo que viene de otros archivos va parafraseado o en cursiva, con su ruta.
+
+La versión de la beta aplica dos cortes de las notas de los lectores (`parte-1-notas-editorial.md`, `parte-1-notas-literario.md`):
+
+- **cap-01:** sale la oración *He does not need to.*; el memo queda en «Source does not use the name.».
+- **cap-05:** la burla del agente queda en «I asked the source whether the Führer travels with his furniture. Source did not answer.» (salen *inside* y *and did not seem to find the question amusing*).
+
+Los otros seis epígrafes no cambiaron desde el informe anterior (cierre de la Parte Uno reescrita). Los ocho se volvieron a cotejar con `biblia/cronologia.md` (filas del 14/8/1945 al 30/4/1953), `biblia/glosario.md` (MARINO, R. J. Teague, File BA-412, Mar del Sud / Mar del Sur, Inalco, un alto personaje) y los capítulos que citan o parafrasean los memos: `capitulos/cap-11.md`, `cap-20.md`, `cap-26.md`, `cap-29.md`, `cap-30.md`.
 
 ## Reglas del objeto en los epígrafes
 
-- **cap-03**, el único con efectos del objeto, sin nombrarlo: «lost hours» pasado el ecuador y «off southern Brazil» (dentro de la Anomalía de 1945: HS-06, R8); «One man was found on his feet in the after torpedo room and could not be woken until morning.» cumple R2 (queda en la postura) y R4 (al ausente no se lo despierta), y está donde viajaba trincado el cajón (HS-06); horas hasta la mañana es costo de contacto, no de mirada (R15). Los relojes: A-1.
-- **cap-01, cap-05, cap-06**: traslados del cajón en camión o en lancha, sin uso. **cap-00, cap-02, cap-04, cap-07**: ninguno.
-- Nada se revela antes de tiempo: ningún memo dice que el objeto esté vivo ni que grabe; el epígrafe del prólogo no dice contacto, duración ni recuerdo (RV-02). Ningún memo nombra el Brazo ni la galería (`revelaciones.md` §4).
+- **cap-03**, el único con efectos del objeto, sin nombrarlo: «they «lost hours»», «off southern Brazil», «One man was found on his feet in the after torpedo room and could not be woken until morning.» (R2, R4; donde viajaba trincado el cajón, HS-06). Sin cambios.
+- **cap-01, cap-05, cap-06:** traslados del cajón, sin uso. **cap-00, cap-02, cap-04, cap-07:** ninguno.
+- Los dos cortes no tocan el objeto. Nada se revela antes de tiempo: ningún memo dice que el objeto esté vivo ni que grabe, ni nombra el Brazo ni la galería.
 
-## Cotejo, epígrafe por epígrafe
+## Cotejo de los cambios
 
-- **cap-00.** «26°38′S 15°09′E. 1906. Un nombre.» es el texto de `revelaciones.md` §5 y `plan-general.md` §4 sin cambios. Coordenadas de Lüderitz; 1906 cae en la infancia de Vogel frente a la bahía (nace en 1901, HS-02) y en los años del campo de Shark Island. Sin problemas.
-- **cap-01** (14/8/1945, serial 1). La cronología pone el desembarco la noche del 6 al 7/7/1945 y el camión antes del alba del 7: coincide con «in the first days of July» y «taken inland by truck, at night, toward the cordillera». Los avisos empiezan en agosto de 1945 (HS-09). Inalco, como en el glosario y en cap-06. Sin problemas.
-- **cap-02** (6/9/1945, serial 4). El U-977 se rindió el 17/8/1945 (HECHO; fila de la cronología): el memo es posterior. Los dieciséis y el bote son señuelos (HS-09, PF-10). El equipo que MARINO describe es el de cap-00, el bote que llega con la caja de manivela y amanece cortado a cuchillo y sin ella. La oración nueva, «This office prefers the source’s account.», no choca con nada: el agente cree al informante, como en cap-03. Sin problemas.
-- **cap-03** (11/2/1946, serial 9). U-530 rendido el 10/7/1945 (cronología, cap-02), interrogatorios de julio en Mar del Plata, ecuador y sur de Brasil (HS-06), hoja 6 de Dalldorf (HS-10, H-41). La oración nueva, «MARINO, consulted, concurs with the interrogating officer and advises that the matter not be pursued.», da al informante acceso a las actuaciones de la Armada sin decir que sea marino: no adelanta cap-20 (N-2). AJUSTA A-1 y A-2 siguen.
-- **cap-04** (3/6/1947, serial 17). Vogel nace en 1901: en junio de 1947 tiene 45 o 46, «Age about 45» coincide. «Thin, wears spectacles» coincide con cap-00: en 1945, el de civil con anteojos empañados; en 1952, el viejo, más flaco. La salida de marzo de 1947 es falsa a propósito (HS-09; P-130). Sin problemas.
-- **cap-05** (22/11/1949, serial 26). «a crate the size of a coffin, or somewhat longer» repite la medida del cajón de cap-00 (un ataúd y algo más): es el cajón original (el de flejes es de 1952, HS-11). 1949 es el año de la entrada a Huemul (cronología, HS-09); el mes no está fijado. Sale «Source does not mention them.» y el ancla de P-123 (2) se actualizó. Sin problemas.
-- **cap-06** (19/11/1952, serial 38). El 15/11/1952 fue sábado (verificado), la noche en que el cajón sale de Huemul (cronología; cap-00 dice solo "En noviembre de 1952", sin día: el memo no lo contradice). El llamado del martes 18 a las 23.10 cae tres días después; «on Saturday», contado desde el miércoles 19, es el 22. Los camiones del 15 no están en cap-00, donde el cajón va en lancha, y nada los contradice (N-3). Sin problemas.
-- **cap-07** (30/4/1953, serial 41, final). «MARINO has not called since December.» coincide con P-132; los adjuntos «1945–1952» abarcan los tres traslados (julio de 1945, 1949, noviembre de 1952). «We were looking for a man.» es el eco previo de P-021, sin el alemán. Sin problemas; ver N-1.
+- **cap-01.** «Source does not use the name.» sigue sosteniendo PF-01 (el nombre no se dice) sin el guiño. Ningún capítulo cita la oración cortada: `capitulos/cap-11.md` (línea 139) cita un fragmento del memo, con elipsis, que coincide letra por letra con «a high personage» y con «Source places him now in a house on Lake Nahuel Huapi, reached by water»; `cap-30` toma como título de la nota de Malena el «considerable baggage» del memo, que sigue en «He travels with a small party and considerable baggage.». Sin problemas.
+- **cap-05.** La pregunta conserva «the Führer» y «furniture», que son lo que rima con «los muebles del Führer» (P-059). `cap-26` parafrasea el memo en castellano (el cajón del largo de un ataúd, la lancha sin luces, los seis hombres, los muebles del Führer) y no usa la oración cambiada. La fila de la cronología del 22/11/1949 no cita la burla. Sin problemas.
+- **Datos de los ocho epígrafes**, contra cronología y glosario: «File BA-412»; seriales 1, 4, 9, 17, 26, 38 y «serial 41 (final)»; «16 men of the crew of U-977», rendido «at Mar del Plata on August 17»; «Summary of the statements of 9 members of the crew» y «page 6 not included in the copy furnished» (la hoja de Dalldorf, en la cronología); «E. Vogel, born Lüderitzbucht, SW Africa» con «Age about 45» en 1947 (nace en 1901); «carried up to the house at Inalco by 6 men»; «a column of Army trucks was on the lake road on the night of November 15, without lights» (sábado 15/11/1952) y «MARINO telephoned this office at 23.10 on November 18.» (martes); «The house at Inalco was watched from the lake on 11 days between November 1952 and March 1953.». Todo coincide. «Mar del Sud» es la grafía de época que fija el glosario para documentos; la narración dice Mar del Sur. Los memos dicen «Lake Nahuel Huapi», nunca Bariloche, como pide el glosario.
+- **Textos que se repiten.** El último aviso, «there would be nothing to bury», concuerda con la carbónica que lee Lucía en `cap-29` (en castellano, fijada en el glosario como texto que se repite): es el mismo aviso de diciembre de 1952, en otro idioma; no hay choque. El título de cap-30 usa *Considerable baggage* con mayúscula inicial, como título; el memo lo trae en minúscula dentro de la oración. Correcto.
 
 ## Problemas
 
 Ninguno contradice la cronología, el glosario ni los capítulos cerrados.
 
-**A-1 (AJUSTA, reglas del objeto, cap-03; sigue abierto).** «Two state that their wristwatches ran slow, although all had been set together.» Por `sistema.md` §9 el objeto no actúa sobre máquinas; el reloj atrasa porque su dueño lo puso a la hora del cuerpo, como Tomás en cap-06 (la posdata de los relojes que se le atrasan; el de la cocina, once minutos). El memo puede quedar: es lo que declaran los tripulantes. Riesgo en cap-26 (la bitácora no puede leerlo como efecto sobre el mecanismo); la ficha de cap-26 todavía no tiene el pago (auditoría de la parte-1). Anotado en P-127.
+**A-1 (AJUSTA, reglas del objeto, cap-03; sigue abierto).** «Two state that their wristwatches ran slow, although all had been set together.» Por `biblia/sistema.md` §9 el objeto no actúa sobre máquinas: el reloj atrasa porque su dueño lo puso a la hora del cuerpo. `cap-26` no lo lee como efecto sobre el mecanismo (la bitácora no habla de relojes), así que no hay contradicción en página; queda abierto para los epígrafes de la Parte Cuatro, que no pueden darlo por efecto mecánico. Anotado en P-127.
 
-**A-2 (AJUSTA, reglas del objeto, cap-03; sigue abierto).** «a watch ended and they had no memory of standing it» puede leerse como amnesia, que R2 descarta (el ausente se acuerda de lo que vio; lo que no tiene es la guardia). Literalmente es correcto. La bitácora de cap-26 tiene que mostrar que volvían contando lo mismo (HS-06). Anotado en P-125.
+**A-5 (AJUSTA, plan; sigue abierto).** `escaleta/plan-general.md`, tabla de epígrafes, fila 03, sigue describiendo el epígrafe como el informe de un mercante con tripulantes del U-530; el epígrafe es el resumen de las declaraciones tomadas por la Armada: «Summary of the statements of 9 members of the crew, taken by the Argentine Navy at Mar del Plata in July 1945.». Corregir la tabla (arquitecto).
 
-**A-3 (AJUSTA, ficha de cap-11; sigue abierto).** Ningún memo dice "Bariloche": dicen «Lake Nahuel Huapi» e Inalco. La ficha de cap-11, beat 8, pone en las fotocopias de Malena "Bariloche, Inalco, high personage". Si cap-11 lo cita como texto de un memo, contradice el epígrafe. Sugerencia: la ficha cambia "Bariloche" por "Nahuel Huapi". Anotado en el glosario (Inalco, memos).
+**Cerrados desde el informe anterior.** A-2 (la bitácora de `cap-26` muestra que el ausente vuelve contando lo que vio, con la bahía de dunas altas: R2 se cumple para «lost hours»); A-3 (`cap-11` cita «Lake Nahuel Huapi», no Bariloche); A-4 (el memo de `cap-20` aparece con el encabezado tapado, sin serial que choque con «serial 41 (final)»).
 
-**A-4 (AJUSTA, ficha de cap-20; sigue abierto).** El memo de cap-20 ("Argentine naval officer, Naval Intelligence") no está en la Parte Uno y el BA-412 cierra en «serial 41 (final)» el 30/4/1953: tiene que ser un serial intermedio, de 1945 a 1952, o de otro expediente. Anotado en P-022.
+**N-1 (NOTA, cap-07).** «on 11 days» rima con los once días de la ausencia de Lucía y con los once avisos de `cap-11`. No está en las pistas; si es buscado, que vaya a `parte-1-pistas.md`.
 
-**A-5 (AJUSTA, plan; sigue abierto).** `escaleta/plan-general.md`, tabla de epígrafes, fila 03, sigue diciendo "el informe de un mercante"; el epígrafe es el resumen del interrogatorio de la Armada. Corregir la tabla para que ninguna ficha cite un mercante.
+**N-2 (NOTA, cap-01 y cap-20).** Con el corte, el memo de cap-01 dice solo «Source does not use the name.»; el memo de `cap-20` escribe HITLER. No es contradicción (otro memo, años después y sin serial visible), y el contraste ahora es más limpio.
 
-**N-1 (NOTA, cap-07).** «on 11 days» rima con los once días de la ausencia de Lucía (`revelaciones.md`, Parte Cinco). No está en las pistas: si es casual, el epigrafista puede cambiar la cifra; si es buscado, que vaya a `parte-1-pistas.md`.
+**N-3 (NOTA, geografía, cap-05 y cap-06; sigue abierto).** «Army trucks have been on the lake road at night this month.» y la columna del 15/11/1952 están del lado de Bariloche y Huemul, no en la costa del Brazo. Coincide con la cronología (el cajón sale de Huemul en lancha); sin cambio.
 
-**N-2 (NOTA, cap-03).** Con la oración nueva, el lector atento puede sospechar que MARINO está dentro de la Armada antes de cap-20. No gasta nada que el plan reserve (cap-20 da el oficial naval; cap-26, el nombre), pero el desarme de cap-20 pierde algo de sorpresa. Va al ledger como P-151.
+## Ledger
 
-**N-3 (NOTA, geografía, cap-05 y cap-06; sigue abierto).** Al Brazo en 1945 se llega por agua o a caballo y la ruta a Chile es de 1956 (HS-09, `lugares.md`): los camiones «on the lake road» de 1949 y 1952 están del lado de Bariloche y Huemul. Cap-26 no puede ponerlos en la costa del Brazo.
+Pasadas las pistas de `epigrafes/parte-1-pistas.md`: las 21 (P-020, P-021, P-022, P-023, P-045, P-046, P-059, P-122 a P-132 y P-151) ya estaban con siembra `epígrafe parte-1`. Actualizadas en `ledger.md` las dos anclas que cambió el texto:
 
-## Ledger, glosario y cronología
+- **P-020:** la vieja (*Source does not use the name. He does not need to.*) pasa a «Source does not use the name.».
+- **P-059:** la vieja (*I asked the source whether the Führer travels inside, with his furniture.*) pasa a «I asked the source whether the Führer travels with his furniture.».
 
-- **Ledger.** Ya estaban, con ancla comprobada: P-020, P-021, P-022, P-023, P-045, P-046, P-059, P-122 a P-132. Actualizadas: P-123 (el ancla de (2) pasa a «Army trucks have been on the lake road at night this month.» y la descripción ya no dice que MARINO no los menciona), P-023 (el agente prefiere al informante), P-127 (la posdata de Tomás), P-128 (la segunda frase de Dalldorf, de la ficha de cap-26), P-131 (agrega el ancla de los adjuntos, como en las pistas). Nueva: **P-151** (fila "sin ID" de las pistas: MARINO consultado aconseja no seguir; siembra `epígrafe parte-1 (cap-03)`, pago cap-20 y cap-26). `libro.py siembras`: 0 perdidas, 0 sin ancla. La sección "Auditoría parte-1" del ledger cuenta 20 pistas de epígrafes: ahora son 21 (P-151); se corrige en la próxima auditoría.
-- **Glosario** (A-5 del informe archivado y propuesta del mecánico): MARINO, R. J. Teague, File BA-412, U-977, U-530, Mar del Sud / Mar del Sur (grafía de época solo en documentos), Lüderitzbucht, Inalco en los memos; "E. Vogel" en la fila de Vogel.
-- **Cronología** (N-4 del informe archivado): las fechas de los siete memos, los camiones del 15/11/1952, el llamado del 18 a las 23.10, la vigilancia de once días y el último aviso de diciembre de 1952, con capítulo "epígrafe de cap-0X".
+En `ledger.md` no queda ninguna aparición de las oraciones cortadas. Cada ancla de la tabla de pistas está, carácter por carácter, en `epigrafes/parte-1.md` y en la fila de su ID en el ledger. La cuenta de la Auditoría parte-1 (21 pistas) no cambia. Glosario y cronología no citaban las oraciones cortadas: sin cambios.
 
 BLOQUEANTES: 0
-AJUSTA: 5
+AJUSTA: 2
