@@ -114,7 +114,7 @@ Olaciregui puso una mano sobre la de Pedro, en el mantel, y la otra encima.
 
 —Me dijo la nena que vendés lo del Puerto. Tu viejo guardaba todo, ¿no?
 
-Esa madrugada, al pie de la escalera, Pedro había hecho la cuenta de quién sabía que la casa se vaciaba, y la había parado en Malena. Malena se lo había contado al padrino. Las manos del padrino estaban sobre la suya, manchadas, con el anillo de la promoción flojo en el anular. Pedro las miró y no siguió la cuenta.
+La cuenta de la madrugada, al pie de la escalera, se había parado en Malena: ella sabía del domingo vacío. Malena se lo había contado al padrino. Las manos del padrino estaban sobre la suya, manchadas, con el anillo de la promoción flojo en el anular. Pedro las miró y no siguió la cuenta.
 
 —Guardaba diarios —dijo—. Llenamos bolsas toda la tarde.
 
@@ -192,7 +192,7 @@ Pedro no contestó a eso.
 
 Su padre dormía en la pieza con la silla vuelta hacia la ventana, del lado donde estaría el mar si desde ahí se viera. Tenía la foto de Amparo en la falda, boca abajo, con la mano encima. La manta se le había caído. Pedro la levantó, la dobló y se la dejó en el brazo de la silla, al alcance de la mano. Puso los alfajores en la mesa de luz y salió.
 
-A media tarde, desde el estacionamiento, llamó al Centro. La física le cortó cuando él dijo que lo otro no era para el teléfono.
+A media tarde, desde el estacionamiento, llamó al Centro. La física lo cortó cuando él dijo que lo otro no era para el teléfono.
 
 El chico guardó la astilla. La única persona que había medido algo de esas cajas estaba en Bariloche y no lo quería oír por teléfono. Por teléfono, no, le había dicho él. Entonces, en persona.
 
