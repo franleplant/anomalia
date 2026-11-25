@@ -485,3 +485,7 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-11-25 01:20 · cap-37: cerrado con v24 (3133 palabras)
 - 2026-11-25 01:25 · corrida parcial: se cortó en un punto seguro para no pasar el tope de agentes (747 usados). Relanzar con los mismos args.
 - 2026-11-25 01:25 · corrida parcial beta parte-1 · 747 agentes · relanzar con los mismos args
+- 2026-11-25 01:27 · inicio beta parte-1 · estimación ~665 agentes
+- 2026-11-25 01:38 · cap-02: cerrado con v21 (2946 palabras)
+- 2026-11-25 01:42 · cap-02: cerrado-con-pendientes después de dos vueltas de corrección (1 en informes/pendientes.md)
+- 2026-11-25 01:42 · cap-02: los pendientes no se resolvieron con una corrección; pasan al plan

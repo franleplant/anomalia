@@ -230,11 +230,11 @@ Su padre agarró la punta del pañuelo con dos dedos, la pasó por encima de la 
 
 —*Nicht ansehen*.
 
-—¿Qué dijiste?
+—¿Qué dijo?
 
-Javier no lo repitió. La mano se quedó donde estaba. Pedro oyó a su lado la birome de Rosa sobre el papel.
+Javier no lo repitió. La mano siguió donde estaba. Pedro oyó a su lado la birome de Rosa sobre el papel.
 
-—Papá, ¿de dónde sacaste esto?
+—Papá, ¿de dónde sacó esto?
 
 Pedro estiró la mano hacia la punta del pañuelo. Su padre apretó más, con la mano abierta.
 
@@ -244,7 +244,7 @@ Pedro retiró la mano. Su padre metió la otra mano en la lata sin mirar, buscó
 
 —Eso es mío.
 
-Para agarrar la foto con las dos manos, levantó la que tenía sobre el pañuelo. Pedro juntó las puntas de la tela por afuera, sin tocar la astilla, hizo el nudo y se quedó con el pañuelo. Cuando quiso volver a poner la tapa, se le resbaló de los dedos y dio contra las baldosas del *deck* con un ruido de cacerola.
+Para agarrar la foto con las dos manos, levantó la que tenía sobre el pañuelo. Pedro juntó las puntas de la tela por afuera, sin tocar la astilla, hizo el nudo y se guardó el pañuelo. Cuando quiso volver a poner la tapa, se le resbaló de los dedos y dio contra las baldosas del *deck* con un ruido de cacerola.
 
 —*Carallo*.
 
