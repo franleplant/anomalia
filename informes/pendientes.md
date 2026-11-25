@@ -122,3 +122,6 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-35: BLOQUEANTE continuidad (1, ver borradores/parte-5/cap-35-v19-continuidad.md) · cerrado-con-pendientes · RESUELTO (2026-11-25: informe de v19, superado por el canónico v20)
 - cap-35: siembra perdida: P-520 · cerrado-con-pendientes · RESUELTO (2026-11-25: libro.py siembras da 0 perdidas)
 - cap-02: CORREGIR sin resolver (2, ver borradores/parte-1/cap-02-v21-mecanico.md) · cerrado-con-pendientes
+- cap-00: CORREGIR sin resolver (1, ver borradores/prologo/cap-00-v33-mecanico.md) · cerrado-con-pendientes
+- cap-00: siembra perdida: P-082 · cerrado-con-pendientes
+- cap-02: CORREGIR sin resolver (1, ver borradores/parte-1/cap-02-v33-mecanico.md) · cerrado-con-pendientes

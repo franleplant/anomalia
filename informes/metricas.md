@@ -4,14 +4,14 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 
 | ID | palabras | vs_objetivo | oracion_media | oracion_cv | parrafo_media | parrafo_cv | dialogo | similes_1k | lexico_1k | cautelas_1k | mente_1k | escenas | escena_min | apertura | cierre | alertas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| cap-00 | 4822 | 1.07 | 18.2 | 0.72 | 43.8 | 0.91 | 0.05 | 0.21 | 0.21 | 0.21 | 0.0 | 5 | 270 | narración | narración | oracion_media↑, ref:oracion_media↓, oracion_cv↑, ref:oracion_cv↑, parrafo_media↑, ref:parrafo_media↓, ref:parrafo_cv↑, dialogo↓, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
-| cap-01 | 2799 | 1.04 | 12.9 | 0.65 | 25.2 | 0.86 | 0.22 | 0.0 | 0.0 | 0.0 | 0.0 | 3 | 479 | narración | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
-| cap-02 | 2946 | 1.13 | 11.8 | 0.61 | 19.9 | 1.01 | 0.22 | 0.34 | 0.0 | 0.68 | 0.0 | 4 | 603 | documento | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:cautelas_1k↑, ref:mente_1k↓ |
-| cap-03 | 2412 | 1.1 | 11.6 | 0.66 | 19.9 | 1.07 | 0.4 | 0.42 | 0.42 | 0.83 | 0.0 | 5 | 210 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, cautelas_1k↑, ref:cautelas_1k↑, ref:mente_1k↓ |
-| cap-04 | 2604 | 1.0 | 11.8 | 0.64 | 17.6 | 1.12 | 0.4 | 0.38 | 0.0 | 0.0 | 0.0 | 4 | 388 | narración | diálogo+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
-| cap-05 | 3388 | 1.03 | 13.7 | 0.56 | 20.3 | 1.0 | 0.38 | 0.0 | 0.0 | 0.0 | 0.0 | 4 | 339 | diálogo | diálogo+pregunta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
-| cap-06 | 2030 | 1.01 | 14.1 | 0.61 | 33.8 | 0.7 | 0.07 | 0.0 | 0.0 | 0.0 | 0.0 | 3 | 493 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, parrafo_cv↓, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
-| cap-07 | 3245 | 1.01 | 11.4 | 0.64 | 18.0 | 1.0 | 0.27 | 0.0 | 0.31 | 0.0 | 0.0 | 3 | 533 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| cap-00 | 4523 | 1.01 | 17.3 | 0.66 | 41.1 | 0.9 | 0.05 | 0.22 | 0.0 | 0.44 | 0.0 | 5 | 270 | narración | narración | oracion_media↑, ref:oracion_media↓, ref:oracion_cv↑, parrafo_media↑, ref:parrafo_media↓, ref:parrafo_cv↑, dialogo↓, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| cap-01 | 2615 | 0.97 | 12.4 | 0.64 | 23.8 | 0.85 | 0.23 | 0.0 | 0.0 | 0.0 | 0.0 | 3 | 416 | narración | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| cap-02 | 2772 | 1.07 | 11.9 | 0.58 | 19.1 | 1.0 | 0.23 | 0.36 | 0.0 | 0.72 | 0.0 | 4 | 568 | documento | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:cautelas_1k↑, ref:mente_1k↓ |
+| cap-03 | 2337 | 1.06 | 12.5 | 0.63 | 18.8 | 0.89 | 0.42 | 0.0 | 0.43 | 0.86 | 0.0 | 5 | 188 | diálogo | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, cautelas_1k↑, ref:cautelas_1k↑, ref:mente_1k↓ |
+| cap-04 | 2488 | 0.96 | 12.2 | 0.56 | 16.8 | 1.15 | 0.41 | 0.4 | 0.0 | 0.0 | 0.0 | 4 | 367 | narración | diálogo+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| cap-05 | 3254 | 0.99 | 13.4 | 0.55 | 19.8 | 1.0 | 0.39 | 0.0 | 0.0 | 0.0 | 0.0 | 4 | 345 | diálogo | diálogo+pregunta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| cap-06 | 1865 | 0.93 | 13.5 | 0.61 | 31.0 | 0.66 | 0.07 | 0.0 | 0.0 | 0.0 | 0.0 | 3 | 450 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, parrafo_cv↓, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| cap-07 | 3079 | 0.96 | 10.7 | 0.58 | 16.6 | 0.98 | 0.28 | 0.0 | 0.0 | 0.0 | 0.0 | 3 | 516 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-08 | 1827 | 1.14 | 11.4 | 0.57 | 16.6 | 0.98 | 0.31 | 0.0 | 0.0 | 0.0 | 0.0 | 3 | 453 | documento | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-09 | 2114 | 1.11 | 13.4 | 0.63 | 21.3 | 1.12 | 0.27 | 0.47 | 0.0 | 0.0 | 0.0 | 3 | 621 | narración | documento+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-10 | 2276 | 1.08 | 11.6 | 0.61 | 24.7 | 1.01 | 0.24 | 0.0 | 0.0 | 0.0 | 0.0 | 4 | 333 | diálogo | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
@@ -26,7 +26,7 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 | cap-19 | 3680 | 1.15 | 13.0 | 0.64 | 26.6 | 0.87 | 0.25 | 0.54 | 0.0 | 0.27 | 0.0 | 4 | 625 | narración | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-20 | 2874 | 1.06 | 13.2 | 0.62 | 20.0 | 1.18 | 0.39 | 0.35 | 0.0 | 0.0 | 0.0 | 4 | 595 | diálogo | narración | ref:oracion_media↓, ref:parrafo_media↓, parrafo_cv↑, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-21 | 2783 | 1.11 | 14.6 | 0.55 | 26.2 | 1.02 | 0.22 | 1.08 | 0.36 | 0.0 | 0.0 | 4 | 535 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, similes_1k↑, ref:lexico_1k↓, ref:mente_1k↓ |
-| cap-22 | 3779 | 1.02 | 12.7 | 0.62 | 34.7 | 0.85 | 0.09 | 0.0 | 0.26 | 0.0 | 0.0 | 3 | 810 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| cap-22 | 3779 | 1.02 | 12.7 | 0.62 | 34.7 | 0.85 | 0.09 | 0.0 | 0.26 | 0.0 | 0.0 | 3 | 810 | narración | narración | ref:oracion_media↓, parrafo_media↑, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-23 | 2704 | 1.08 | 14.9 | 0.58 | 20.9 | 0.9 | 0.31 | 0.0 | 0.0 | 0.0 | 0.0 | 5 | 92 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-24 | 2870 | 1.02 | 12.7 | 0.6 | 23.9 | 0.97 | 0.28 | 0.0 | 0.0 | 0.35 | 0.0 | 3 | 921 | documento | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-25 | 1921 | 1.01 | 15.6 | 0.6 | 19.6 | 1.07 | 0.37 | 0.0 | 0.0 | 0.0 | 0.0 | 3 | 372 | diálogo | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
@@ -35,34 +35,32 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 | cap-28 | 2819 | 1.01 | 14.3 | 0.65 | 18.9 | 0.9 | 0.42 | 0.0 | 0.0 | 0.35 | 0.0 | 3 | 835 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-29 | 3240 | 1.08 | 11.4 | 0.67 | 23.5 | 1.02 | 0.37 | 0.0 | 0.0 | 0.0 | 0.0 | 4 | 51 | narración | diálogo+corta | ref:oracion_media↓, ref:oracion_cv↑, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-30 | 3398 | 1.06 | 14.2 | 0.59 | 24.8 | 0.99 | 0.29 | 0.0 | 0.59 | 0.0 | 0.0 | 3 | 1029 | narración | diálogo | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, lexico_1k↑, ref:lexico_1k↓, ref:mente_1k↓ |
-| cap-31 | 2898 | 1.03 | 13.4 | 0.54 | 19.2 | 0.94 | 0.49 | 0.35 | 0.0 | 0.35 | 0.0 | 4 | 460 | narración | diálogo | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, dialogo↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| cap-31 | 2898 | 1.03 | 13.4 | 0.54 | 19.2 | 0.94 | 0.49 | 0.35 | 0.0 | 0.35 | 0.0 | 4 | 460 | narración | diálogo | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-32 | 3779 | 0.99 | 13.1 | 0.57 | 31.5 | 0.92 | 0.18 | 0.0 | 0.0 | 0.0 | 0.0 | 3 | 797 | narración | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-33 | 3855 | 1.1 | 12.7 | 0.58 | 27.5 | 0.91 | 0.28 | 0.52 | 0.0 | 0.0 | 0.0 | 3 | 685 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-34 | 4275 | 1.12 | 11.6 | 0.6 | 23.0 | 0.97 | 0.17 | 0.0 | 0.0 | 0.23 | 0.0 | 5 | 325 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-35 | 3633 | 1.17 | 13.0 | 0.63 | 21.2 | 0.87 | 0.34 | 0.0 | 0.0 | 0.0 | 0.0 | 2 | 1689 | narración | diálogo+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-37 | 3133 | 1.04 | 13.6 | 0.6 | 29.8 | 0.83 | 0.22 | 0.0 | 0.32 | 0.0 | 0.0 | 4 | 257 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-38 | 2235 | 0.93 | 12.8 | 0.59 | 22.8 | 0.91 | 0.18 | 0.0 | 0.45 | 0.0 | 0.0 | 4 | 88 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, lexico_1k↑, ref:lexico_1k↓, ref:mente_1k↓ |
-| cap-99 | 2231 | 1.04 | 12.3 | 0.66 | 25.3 | 0.8 | 0.2 | 0.9 | 0.0 | 0.45 | 0.0 | 2 | 789 | documento | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:lexico_1k↓, ref:mente_1k↓ |
-| **media** | | | 12.92 | 0.62 | 23.78 | 0.95 | 0.28 | 0.22 | 0.1 | 0.17 | 0.03 | | | | | |
-| **σ** | | | 1.49 | 0.04 | 5.54 | 0.1 | 0.1 | 0.37 | 0.18 | 0.27 | 0.11 | | | | | |
+| cap-99 | 2231 | 1.04 | 12.3 | 0.66 | 25.3 | 0.8 | 0.2 | 0.9 | 0.0 | 0.45 | 0.0 | 2 | 789 | documento | narración | ref:oracion_media↓, ref:oracion_cv↑, ref:parrafo_media↓, ref:parrafo_cv↑, ref:lexico_1k↓, ref:mente_1k↓ |
+| **media** | | | 12.88 | 0.61 | 23.49 | 0.95 | 0.28 | 0.21 | 0.08 | 0.17 | 0.03 | | | | | |
+| **σ** | | | 1.4 | 0.04 | 5.28 | 0.1 | 0.11 | 0.38 | 0.17 | 0.27 | 0.11 | | | | | |
 | **referencia humana** | | | 24.8 | 0.58 | 122.5 | 0.53 | 0.0 | 1.17 | 1.17 | 0.0 | 3.5 | | | | | |
 
 ## Léxico del §1.2 en el libro (más de 8 usos en total es demasiado)
 
 - acaso: 2
-- umbral: 2
 - harto: 2
 - consignar: 2
-- aguardar: 1
 - quizá: 1
+- umbral: 1
 - crepúsculo: 1
 
 ## Léxico y cautelas por capítulo
 
-- cap-00: léxico aguardar×1 · cautelas casi×1
+- cap-00: léxico - · cautelas casi×2
 - cap-02: léxico - · cautelas casi×2
 - cap-03: léxico acaso×1 · cautelas acaso×1, casi×1
-- cap-07: léxico umbral×1 · cautelas -
 - cap-12: léxico - · cautelas casi×1
 - cap-13: léxico - · cautelas casi×1
 - cap-14: léxico quizá×1 · cautelas quizá×1

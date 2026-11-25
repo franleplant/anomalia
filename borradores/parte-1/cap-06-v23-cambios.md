@@ -1,0 +1,35 @@
+# cap-06 v23: cambios (modo 2, sobre copia de v22)
+
+Edición pasaje por pasaje; sin reescritura de escena. 1.822 palabras de cuerpo (v22: 1.834; ficha: 2.000). Anclas del ledger con siembra en cap-06: todas las que estaban en v22 siguen, letra por letra.
+
+## Cambios, por impacto
+
+1. **El motor de noche tiene costo** (thriller, peor pasaje 2 y mejora 1). Después de que el motor se corta, una luz chica se prende allá a ras del agua, recorre la orilla de enfrente, se da vuelta y queda apuntada para este lado mientras Tomás tiene la cocina prendida a la espalda; después se apaga. Él cuenta las olas y el motor no vuelve a arrancar. No es una lancha con luces de navegación: es una luz de mano, un segundo (P-120 sigue: «sin luces»). Con eso, «Cerró la cortina. La luz de la cocina la dejó prendida.» pasa a ser una decisión después de que lo vieron. AVISO para continuidad: hecho nuevo y chico (la Custodia apunta una luz a la casa de Tomás); no lo une nadie en página.
+2. **«Entró. El de allá no pensaba subir a preguntarle si se acordaba.»** → «Entró. El de allá no había venido a preguntarle si se acordaba.» (thriller, dónde me perdí: la deducción tranquila que hubo que releer). Conserva el eco con la pregunta del visitante que el editorial pide no tocar.
+3. **La tele sin volumen ni «justo»** (thriller, peor pasaje 1; literario, frases flojas; regresión del juez v19-v20, ronda 2, H02). Sale «—Mire, don Tomás, justo —dijo la panadera, y subió el volumen con el control.»; la tele entra sola («La tele mostraba ahora la foto…»), con el volumen bajo del primer párrafo, y vuelve «con la pinza en el aire» en la réplica de la panadera. Las dos réplicas que fija la ficha se quedan.
+4. **«Sabía su domingo, como lo sabía todo El Cruce.»** sale (editorial, marca 1 y peor pasaje 3; literario). La idea queda una sola vez, en la última escena, donde es obstáculo.
+5. **Cierre de la escena 2 en el pensamiento, no en gesto mudo** (editorial, marca 3 y peor pasaje 2; literario, peor pasaje 3). La luz y el repasador suben al párrafo del mantel («La luz bajó de la mesa y después de la ladera, y Tomás tapó el plato de las masas…, por si venían de noche.»); salen «La luz se fue» (el *se fue* queda para la vista que se va a la ladera), «Tomás no levantó nada» y «dejó las dos tazas donde estaban» (las tazas vuelven en «entre las dos tazas frías»). La escena termina en «Le preguntaban, y él no se acordaba de nada, y el año pasaba.»; el cajón queda como único cierre en objeto. La decisión de la ficha (tapar las masas por si vienen de noche) sigue en página.
+6. **La página de testigo, con sujeto** (literario, peor pasaje 2; regresión del juez, ronda 2, H11: la brevedad de «Creía que era la muerte…»). Ahora: «Los ratos en blanco no los entendía. Creía que era la muerte, que a los viejos del pueblo les llegaba por cuotas. Capaz que era otra cosa, que los iba anotando como su padre fiaba la yerba en la libreta del almacén, y no tachaba ninguno.» Queda PF-07 («Creía que era la muerte») textual, un solo «capaz que» y una sola imagen (la libreta), y la ficha (lo cobrado se guarda, la deuda que no prescribe) entra en «no tachaba ninguno».
+7. **«—Usted no tiene la culpa —le dijo al reloj»** → «—Usted está en hora —le dijo al reloj» (literario, frases flojas: la palabra del tema dicha en voz alta). La culpa queda debajo, en el párrafo anterior.
+8. **«la lancha atada con dos vueltas, como la dejaba siempre»**: vuelve el inciso (regresión del juez, ronda 1, H12).
+9. **La barranca**: salen «El frío le agarró las rodillas.» (editorial, DUDA, y muletilla *agarrar*) y la segunda razón («y aunque le dieran, no sabía qué le iba a decir al que estaba allá»; literario). Queda el cuerpo: «Las piernas no le daban para bajar la barranca de noche.»
+10. **«Afuera la noche estaba cubierta, con la luna detrás de las nubes, y el ueste…»** → «Afuera la noche estaba cubierta y el ueste todavía no había bajado al agua.» (editorial, marca 4).
+11. **«Era grave y parejo, lejos, y se perdía y volvía.»** → «Era grave y parejo, y de lejos se perdía y volvía.» (literario).
+12. **«Después no golpeó nadie.»** → «No golpeó nadie más.» (literario; editorial, DUDA; estilo 4.2). Con «No compró nada.», dos oraciones en *No* + verbo: el tope.
+13. **El chofer de 1996**: la oración larga se parte después de la pregunta citada (editorial, DUDA; mecánico): «…le había preguntado lo mismo: «¿Se acuerda de algo, don Tomás?». Tomás le había preguntado a su vez…». Ancla P-048 intacta.
+14. **«se acomodó con el peso de una bolsa de harina»** → «se acomodó.» (literario: símil de catálogo).
+15. **«sonó una sola vez en toda la tarde»** → «sonó una vez en toda la tarde» (editorial, muletilla *una sola*).
+
+## Notas que no atendí, y por qué
+
+- **«Doce minutos era lo que la tarde le había sacado en la ventana.»** (literario, peor pasaje 1; editorial, marca 2 y peor pasaje 1). Es ancla del ledger (P-060), y el juez de v19-v20 la prefirió en las dos rondas (H10). Queda, con «Estaba doce minutos atrás.» (ancla de P-047). Por eso tampoco se funden las dos oraciones.
+- **Cambiar el final para que no termine guardando la carta** (thriller, peor pasaje 3 y mejora 2; literario, peor pasaje 3). La ficha fija el gancho («la última línea es el cajón») y «Puso la carta debajo y cerró el cajón.» es ancla de P-076. Lo que sí cambió: el cajón ya no viene detrás de otra escena cerrada en gesto mudo (cambio 5). Si el arquitecto quiere otro cierre, es cambio de ficha y de ledger.
+- **Sacar la tele de la panadería** (thriller). La ficha la pide con sus dos réplicas; se le sacó el mecanismo (cambio 3).
+- **Seña de qué oficial es el visitante** (thriller). No agrego «de marina» ni otra seña: la ficha dice «un oficial» y no tengo la historia secreta para fijar qué sabe Tomás del cuerpo de los setenta y tres visitantes; el chofer de uniforme de 1996 ya lo ubica. Queda para el arquitecto si lo quiere.
+- **«el ueste»** (thriller; literario): grafía a propósito del glosario («no corregir»). Ahora va pegado a «bajado al agua», que dice que es viento.
+- **«Un hombre que venía a preguntar si uno se acordaba no dejaba de venir porque sí.»** (literario, aforismo). El juez la eligió en las dos rondas (H04) y el editorial cuenta su eco con «preguntarle si se acordaba» como el mejor del capítulo. Queda.
+- **«de una sola vez, sin corregir»** (editorial, DUDA). Es ancla de P-165; no se toca.
+- **«al fondo» en el cajón** (editorial, DUDA). El juez, ronda 2, H14, lo prefirió («el detalle del fondo del cajón»). Queda.
+- **Las tres hojas, dos a la estufa** (editorial, aviso sobre el mensaje escrito y borrado de 6.4). Lo pide la ficha (beat 11: «dos borradores a la estufa»). No es un mensaje escrito y borrado letra por letra; lo aviso para estilo y continuidad.
+- **«Le preguntaban, y él no se acordaba de nada, y el año pasaba.»** (editorial, DUDA sobre la cadencia). Queda como cierre de la escena 2, como el mismo editorial propone.
+- **El reloj de la cocina corrido para atrás y la P. D.** (thriller y literario, relectura). La lógica cierra (lo atrasa él a ojo; la radio dice cuánto) y las dos oraciones son anclas (P-047). No toqué.

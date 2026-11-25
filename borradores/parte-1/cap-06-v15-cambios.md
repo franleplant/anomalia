@@ -1,0 +1,48 @@
+# cap-06 v15: cambios
+
+Modo 2 (revisión dirigida) sobre la copia de v14. Notas atendidas: `cap-06-v14-notas-thriller.md`, `cap-06-v14-notas-literario.md`, `cap-06-v14-notas-editorial.md`. Todo con Edit, pasaje por pasaje; sin reescritura de escena. Extensión: 2.039 → 1.822 palabras (91 % de la ficha, que pide 2.000).
+
+## Cambios, por impacto
+
+1. **El andamio de la decisión** (literario, peor pasaje 1; thriller, peor pasaje 1 y §6; editorial, marca 14). Salen «El que estaba ahora al pie de la ladera no le iba a preguntar nada. Buscaba solo, de noche, sin pasar por esa mesa. Y si buscaban sin preguntarle, lo que él callaba ya no le cuidaba la vida a nadie, ni siquiera a él.». Queda «Entró. El de allá no pensaba subir a preguntarle si se acordaba.»: el contraste con el visitante en una línea, con las palabras de su pregunta, y la carta dice el resto (el resultado de la ficha se ve en el acto; L-63, media frase).
+2. **La lancha cobra algo** (thriller, peor pasaje 1 y mejora 1). Sin tocar la trama (la ficha no deja bajar al muelle ni da un acto de la lancha): «No había una sola luz.» pasa a «En las dos orillas, la única luz era la de su cocina, y él estaba parado adelante.». Tomás queda expuesto en la ventana, y la cortina cerrada con la luz prendida (beat 10) pasa a pesar. Sale también «El motor se perdió otra vez.» (editorial, muletilla *se perdió*).
+3. **«Eso lo sabía cualquiera…»** (editorial, marca 12 y peor pasaje 1; thriller §6; literario §2). La frase «el que andaba sin luces era porque no pensaba pedir permiso» es ancla del ledger (P-120) y no se corta (6, «si la fijan, se corta lo que la rodea»): sale «Eso lo sabía cualquiera que hubiera tenido una lancha en ese lago», y el ancla pasa a ser un dicho del padre que el padre mismo rompió: «Su padre decía que el que andaba sin luces era porque no pensaba pedir permiso, y una noche había cruzado ese Brazo así, con el chico en la proa.». Ya no es el narrador que explica; es la ironía de Tomás. «De noche no se navegaba.» (ancla) queda.
+4. **«Tomás sabía por dónde. Tomás se quedó…»** (editorial, marca 13; literario §2; thriller). → «Tomás sabía por dónde había ido su padre. Se quedó arriba con la linterna apagada.».
+5. **La muerte por cuotas** (literario, peor pasaje 3; thriller, peor pasaje 2; editorial, marca 7). Salen la lista oído-piernas-ratos, la oración trabada de *gastar* y el refrán «Quien paga lo que debe no debe nada» (iba para el otro lado). Queda: «Creía que era la muerte, que a los viejos del pueblo les llegaba por cuotas. Capaz que también llevaba la cuenta de los ratos en blanco, uno un martes y otro un domingo, como la libreta del almacén donde su padre fiaba la yerba.». Conserva «Creía que era la muerte» (PF-07, beat 9) y el *capaz que* único de la ficha.
+6. **El tiempo en lista** (editorial, marca 8 y peor pasaje 2; literario, peor pasaje 3). «Encima habían pasado los inviernos, había crecido el monte…» → «Encima había caído la ceniza del volcán.». Queda una sola lista en el capítulo (la de la noche: padre, hombre, chico, que pide la ficha).
+7. **Eco *tierra*** (editorial, marca 9; literario §2). «a su padre negro de tierra al alba» → «a su padre con las manos negras al alba» (las manos negras de cap-00 y de la ficha).
+8. **Finales de escena** (literario, peor pasaje 2). Escena 1 termina en «—Si Dios quiere.» (sale «Pagó las masas y salió con la bolsa contra el pecho, a buscar la camioneta.»). Escena 2: sale «y dejó las dos tazas donde estaban» y el párrafo «Mientras el visitante viniera…» pasa al final: la escena cierra en el dato («y el año pasaba»), que ahora dice lo que este año ya no sabe. Así no hay dos escenas seguidas en gesto mudo.
+9. **Ficha de aspecto** (editorial, marca 1; literario §2). «Era alto, de pelo muy corto, y tenía unos borceguíes…» → «Tenía unos borceguíes…».
+10. **«sin comerse ninguna»** (editorial, marca 2): sale.
+11. **«Sabía su domingo, como lo sabía todo El Cruce.»** (editorial, marca 3): sale; la réplica de la panadera lo muestra y la escena 3 lo usa.
+12. **Los *Después*** (editorial, marca 4; literario §2). «Después salió» → «Salió»; «Después fue al de pared. Había sido de su padre; tenía péndulo…» → «El de pared había sido de su padre, con péndulo…»; «Después no golpeó nadie. Tomás fue a la ventana.» → «Tomás no volvió a la silla. Desde la ventana se veía…» (además saca un *No* + verbo y la oración de *No vino* de 5.8).
+13. **«No se movió.»** (literario §2): sale; el grito siguiente lo muestra. Quedan dos *No* + verbo (*No compró nada.*, *No la firmó.*).
+14. **El reloj con su explicación** (editorial, marca 6; literario §2). «con el reloj de la cocina descolgado al lado de la radio, porque ese lo había tocado él a la tarde» → «con el reloj de la cocina en la mano». «lo colgó de su clavo» → «lo colgó»; «Descolgó la linterna del clavo de la puerta» → «Descolgó la linterna»; «Entró y colgó la linterna» → «Entró.» (*colg-* de 7 a 4, *clavo* de 3 a 1).
+15. **La noche antes del motor** (editorial, marca 10; literario y thriller, *ueste*). → «Afuera la noche estaba cubierta, con la luna detrás de las nubes, y el ueste todavía no había bajado al agua.». *Ueste* queda (glosario: grafía a propósito, L-130), ahora con el agua al lado para que se lea viento; la luna sigue detrás de las nubes, como en el dossier (al 95 %, ya salida).
+16. **El destello** (editorial, marca 11). → «hubo un destello de vidrio o de metal mojado.».
+17. **«una sola»** (editorial, muletillas). «sonó una sola vez» → «sonó una vez»; sale «No había una sola luz» (cambio 2) y «uno solo». Quedan dos.
+18. **Inventario de la carta** (editorial, marca 15; literario §2). → «Del aparador sacó papel de carta y la lapicera de pistón, y la cargó.».
+19. **La letra de la escuela** (literario §2; editorial, marca 16). → «con la letra inclinada de la escuela del pueblo» (la versión del literario: queda la letra, que el dossier da por segura, sin el molde *que le habían enseñado*).
+20. **«cómo se le escribe a una física»** → «se le escribía» (L-19).
+21. **«pueblo» dos veces** (editorial, muletillas). «bajar al pueblo… en el pueblo todos» → «bajar a El Cruce… y ahí todos».
+22. **La carta que cambia de cuarto sin que nadie la lleve** (editorial, claridad). «la dejó sobre la mesa, al lado de la taza del visitante. / Fue al dormitorio.» → «se la llevó al dormitorio.».
+23. **«Secó el mantel con el repasador.»** (literario §2; editorial, muletillas) → «Secó el mantel.» (*repasador*, de 3 a 2).
+
+## Notas no atendidas, y por qué
+
+- **«Doce minutos era lo que la tarde le había sacado en la ventana.»** (literario §2, editorial marca 5). Es ancla del ledger (P-060) y el thriller dice que sin ella había leído el atraso como propio del reloj (§2): queda. Para aliviar el andamio sale, en cambio, el «porque ese lo había tocado él a la tarde» de la oración de antes (cambio 14). La cifra va dos veces, el máximo de 3.1.
+- **El cierre en el cajón** (thriller, peor pasaje 3 y mejora 2; literario, peor pasaje 2). «Puso la carta debajo y cerró el cajón.» es ancla del ledger (P-076) y la ficha la fija como última línea («Gancho: el cajón que se cierra»). Por la regla de 6 se corta lo que la rodea (cambio 22) y no se toca la línea. No le di cuerda al reloj de Anselmo (propuesta del literario): pondría en marcha un reloj que la biblia hace volver en cap-23 y cap-27, y eso lo decide el arquitecto. Choque para el arquitecto: el cierre callado sobre un objeto es uno por Parte (5.7) y, según el contexto previo, cap-03 ya lo usó; si se cambia, cambian la ficha y el ancla de P-076 en el mismo paso.
+- **«el de tapa de níquel»** (editorial, marca 15). Es el rasgo con que cap-00 presenta el reloj de Anselmo (ancla de P-047); la ficha lo pide como recordatorio en un gesto, y es el rasgo que lo reactiva. Queda.
+- **«Un hombre que venía a preguntar si uno se acordaba no dejaba de venir porque sí.»** (thriller, menores y §6). El editorial la deja (DUDA): es la forma de refrán de Tomás y es el «va a pasar algo» del beat 5, que dispara la mirada a la ladera. Queda; la escena 3 la retoma cambiada («no pensaba subir a preguntarle si se acordaba»).
+- **El thriller pide que Tomás haga un acto con riesgo** (prender la linterna, bajar al muelle, que el motor se acerque). Eso cambia la trama de la ficha (beat 10: no baja, la lancha se va) y no lo decide el escritor. Lo atiendo con el cambio 2: el riesgo es estar a la vista.
+- **«El caballero» sin puente** (literario §2). *El caballero* es como Tomás llama a cualquier hombre que no conoce (`personajes.md`): queda.
+- **«cosa que en mayo no se veía en El Cruce»** (literario §4): el mismo lector dice que pasa. Queda.
+- **El *usted* a la gata y el reto en *vos*** (editorial, DUDA; candidata de `lecciones.md`). Queda como está: la ficha pide ese reto como pérdida de control.
+- **«—Perdone —le dijo—. No es con usted.»** (editorial, DUDA). Es el respiro de la ficha; queda.
+- **El visitante, ¿siempre el mismo?** (thriller §2 y §8). La ficha deja la serie de visitantes para cap-14; «un oficial» queda abierto a propósito.
+- **«salió con la bolsa contra el pecho»** (los dos lectores lo citan como emoción mostrada). Sale con el gesto final de la escena 1 (cambio 8); la emoción de la escena queda en «Él miró la bolsa de papel… y no la tele.».
+
+## Para el ledger (continuidad)
+- P-120: el ancla «el que andaba sin luces era porque no pensaba pedir permiso» sigue en el texto, ahora como dicho de Anselmo.
+- P-024: la página de testigo dice ahora «a su padre con las manos negras al alba».
+- Ninguna otra ancla de cap-06 cambió; cotejadas: P-017, P-019, P-020, P-047, P-048, P-060, P-076, P-120, P-165.
