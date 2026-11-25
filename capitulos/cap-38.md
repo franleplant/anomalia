@@ -200,4 +200,4 @@ El martes 6 habían llegado a Mar del Plata.
 
 El domingo 11 almorzaron en Los Tilos con Javier, Malena y Lucía. Rosa sacó el cuaderno de tapa azul de la cartera y la birome verde, y escribió un renglón. Lo tapó con la mano mientras escribía.
 
-Se despertó con luz de día. Era lunes, feriado, y el reloj de la mesa de luz marcaba las ocho. Se quedó acostado, oyendo los colectivos de la costanera, y tardó en entender qué era lo raro. Había dormido de corrido.
+Pedro se despertó con luz de día. Era lunes, feriado, y el reloj de la mesa de luz marcaba las ocho. Se quedó acostado, oyendo los colectivos de la costanera, y tardó en entender qué era lo raro. Había dormido de corrido.

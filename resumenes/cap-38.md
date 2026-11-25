@@ -1,6 +1,6 @@
 # cap-38 — La herencia
 
-**POV:** Pedro. 20 de septiembre a 12 de octubre de 2026. Texto v18 (recierre de la alfa: v11, ítem 39 del plan de revisión, más las correcciones sin juez de v12 a v18; la v15 corrige la deriva del aviso).
+**POV:** Pedro. 20 de septiembre a 12 de octubre de 2026. Texto v22 (recierre de la beta: v11, ítem 39 del plan de revisión, más las correcciones sin juez de v12 a v22; la v15 corrige la deriva del aviso; la v19 nombra a Pedro en el despertar y la v21 restaura el renglón de Rosa del domingo 11).
 
 ## Qué pasa
 1. **El alba.** Abre en diálogo: «—Mirla Grünspan. Zawiercie.», dicho por una mujer de la playa que acaba de parpadear. La cadena despierta y dicta; Nadia anota en tres columnas. Pedro espera la palabra de su padre, y nadie la dice. Ismael dobla la túnica: «La Comunidad se terminó». Ante la jueza, Pedro: «De guardia, señora.»; «La abrió él» … «Nadie se lo pidió.» y, sin pregunta, «Sabíamos que esta noche estaba él.». Malena admite los turnos. El oficial entrega el arma y la credencial. Nadia da «Doscientos once» y la piedra de Julián. La jueza cita a los ciento ochenta y dice «Lo de la doctora Etchart lo mando a la fiscalía».
