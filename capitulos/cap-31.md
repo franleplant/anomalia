@@ -42,15 +42,7 @@ Nadia dejó el tensiómetro sobre la mochila.
 
 —Y nadie toca —dijo Nadia.
 
-—Una por cabeza —dijo Facundo—, y dos a los flacos.
-
-—Una abajo y una arriba —dijo Nadia.
-
-Facundo la miró de arriba abajo. Era la más flaca de la sala. Se metió en la cocina y volvió con la pila de cartones de las cajas de trucha, y se la dejó a los pies.
-
-—Abajo, esto. Arriba, lo tuyo.
-
-Volvió a la cocina. Nadia se arrodilló entre las filas y empezó a separar las mantas de a dos, una para cada cartón. Lucía se agachó del otro lado de la fila.
+Facundo trajo de la cocina la pila de cartones de las cajas de trucha, se la dejó a Nadia a los pies y volvió adentro. Nadia se arrodilló entre las filas y empezó a separar las mantas de a dos, una para cada cartón. Lucía se agachó del otro lado de la fila.
 
 —La pregunta del papel de Julián era mía —dijo.
 
@@ -88,7 +80,7 @@ Salió al patio. Por la puerta abierta entró el humo del ahumadero.
 
 * * *
 
-Gastón la llevó hasta Muelle de Piedra en su auto, con la estación magnética en el baúl. Al mediodía la caravana seguía en la banquina, antes del retén, con tres autos menos que el sábado. La requisa auto por auto y dos choferes sin las horas de descanso la habían dejado tres días del lado de acá del cartel de Gendarmería. Los colectivos tenían cadenas en las ruedas. Por el otro carril pasaban despacio los autos de las vacaciones de invierno, con los esquíes en el techo, y desde las ventanillas sacaban fotos a la gente que rezaba en la banquina, de rodillas sobre bolsas de nailon.
+Gastón la llevó hasta Muelle de Piedra en su auto, con la estación magnética en el baúl. Al mediodía la caravana seguía en la banquina, antes del retén, con tres autos menos que el sábado. La requisa auto por auto y dos choferes sin las horas de descanso la habían dejado tres días del lado de acá del cartel de Gendarmería. Los colectivos tenían cadenas en las ruedas.
 
 Ismael la esperaba al pie del primer colectivo, con la campera de jean sobre la túnica. Dos pasos detrás estaba Funes, con la mochila puesta, contando con el dedo a los hombres que tomaban mate junto a dos camionetas.
 
@@ -150,15 +142,7 @@ Lucía subió al primer colectivo. Adentro olía a ropa húmeda y a sopa de sobr
 
 La mujer bajó la mano y la apoyó en el respaldo de adelante. Dos muchachos del fondo juntaron sus bolsos, pasaron al lado de Lucía sin mirarla y cruzaron la ruta a hacer dedo para el lado de Bariloche. Ismael los vio irse desde la puerta.
 
-Cuando Lucía bajó, el jefe del retén venía por la banquina hacia el colectivo. Era un suboficial con la libreta de requisas abierta.
-
-—¿Quién responde por los micros?
-
-—Nosotros —dijo Ismael.
-
-—Los rodados que se fueron no son asunto mío hasta que vuelvan. —Pasó una hoja de la libreta—. Los colectivos pasan con los choferes descansados, hasta el estacionamiento de la senda del Parque, y de ahí caminando. Camionetas, ninguna. Si en la senda aparece un fierro, vuelven todos para acá y los ocupantes quedan a disposición de la fiscalía.
-
-—Caminamos —dijo Ismael.
+Cuando Lucía bajó, el jefe del retén le leía a Ismael la libreta de requisas: los colectivos pasaban hasta el estacionamiento de la senda del Parque, y camionetas, ninguna. Si en la senda aparecía un fierro, volvían todos para acá.
 
 * * *
 
@@ -166,13 +150,13 @@ Desde el patio del vecino se veía, del otro lado de la punta, la chapa retorcid
 
 —Bajó a La Villa después de comer —dijo el vecino.
 
-—Primera vez en veinte años que mido algo con público —dijo Gastón, por la gata—. Y el pronóstico para mañana a la noche está quieto como un domingo, que es justo lo que uno quiere si va a medir algo raro, porque si hay tormenta después cualquiera te dice que fue el sol, y después andá a probarle lo contrario.
+—Primera vez en veinte años que mido algo con público —dijo Gastón, por la gata—. Y el pronóstico para mañana está quieto como un domingo.
 
 Lucía se agachó junto a la consola. La línea de la pantalla tenía un temblor fino, de pocos nanoteslas.
 
 —¿Cada cuánto guarda?
 
-—Cada segundo, toda la noche, con la hora. Una batería de auto le sobra para una noche, aunque el frío le coma un poco. —Gastón palmeó la consola—. Si mañana se mueve algo en esa playa, queda acá. Y yo, con cara de no saber nada.
+—Cada segundo, toda la noche, con la hora. —Gastón palmeó la consola—. Si mañana se mueve algo en esa playa, queda acá. Y yo, con cara de no saber nada.
 
 —¿Y si no se mueve?
 
@@ -236,9 +220,11 @@ Lucía puso la planilla del péndulo del otro lado.
 
 —Siga.
 
-Dekker siguió de a pedazos: los contadores se callaban junto al cajón y volvían a contar cuando el que escribía se apartaba; faltaban horas entre un renglón y el siguiente, con los dos relojes de acuerdo. Eran sus columnas, con otra letra y setenta y cinco años antes.
+Dekker siguió de a pedazos: los contadores se callaban junto al cajón y volvían a contar cuando el que escribía se apartaba; faltaban horas entre un renglón y el siguiente, con los dos relojes de acuerdo.
 
-—Pfister escribe *Aufhebung der Trägheit* —dijo Dekker—. Anulación de la inercia. Con esa palabra la empresa compró el proyecto. —Pasó de foto—. Y él, en la hoja once: *Z hat nie etwas gestoßen*. Z nunca empujó nada. Dejó al perro del sereno una noche atado al lado del cajón abierto, y nada. Los contadores solos, con el laboratorio cerrado con llave, cuentan.
+Eran sus columnas, con otra letra y setenta y cinco años antes.
+
+—Pfister escribe *Aufhebung der Trägheit* —dijo Dekker—. Anulación de la inercia. Con esa palabra la empresa compró el proyecto. —Pasó de foto—. Y él, en la hoja once: *Z hat nie etwas gestoßen*. Z nunca empujó nada.
 
 —Aquieta lo que alguien ve —dijo Lucía—. Nada más.
 
@@ -256,7 +242,7 @@ Dekker bajó el teléfono. Ella tomó el lápiz y escribió en el margen de la p
 
 —Caroline le preguntó por las boyas de la Custodia —dijo Lucía—. El domingo una lancha de la empresa pasó una sonda a un largo de bote de la orilla, debajo de la galería. Lejos de las boyas.
 
-—¿Pegada a la playa? —Dekker dejó la lapicera—. En junio la Custodia le prometió a Caroline hundirlo en un punto adonde llegan los vehículos de fondo de la empresa. Ella volvió de ese almuerzo con el acuerdo, y en la empresa lo dimos por hecho. Si ahora me pregunta dónde fondearon las boyas, ¿no será que las boyas están sobre la fosa y no donde le dijeron?
+—¿Pegada a la playa? —Dekker dejó la lapicera—. En junio la Custodia le prometió a Caroline hundirlo en un punto adonde llegan los vehículos de fondo de la empresa. ¿No será que las boyas están sobre la fosa y no donde le dijeron?
 
 Dekker buscó entre los papeles el croquis y lo giró hacia Lucía. Junto a la playa había cotas escritas a mano.
 

@@ -1,18 +1,17 @@
 # Estado
 
-Generado por `herramientas/libro.py estado` el 2026-11-25 00:34. No se edita a mano: sale de los archivos.
+Generado por `herramientas/libro.py estado` el 2026-11-25 00:46. No se edita a mano: sale de los archivos.
 
 - **Última fase terminada:** alfa
 - **Fases terminadas:** investigacion, diseno, piloto, borrador-parte-1, borrador-parte-2, borrador-parte-3, borrador-parte-4, borrador-parte-5, alfa
 - **Fase siguiente:** beta-parte-1
-- **Capítulos cerrados:** 39 de 39 · **palabras:** 114038
+- **Capítulos cerrados:** 39 de 39 · **palabras:** 113808
 - **Último cerrado en orden de lectura:** cap-99 · **primer abierto:** —
-- **Cerrados con pendientes:** cap-00, cap-02, cap-04, cap-30, cap-31, cap-35, cap-37 (ver `informes/pendientes.md`)
+- **Cerrados con pendientes:** cap-00, cap-02, cap-04, cap-30, cap-35, cap-37 (ver `informes/pendientes.md`)
 - **Preguntas para Fran:** 2389 (ver `informes/preguntas-para-fran.md`)
 
 ## Últimas líneas de la bitácora
 
-- 2026-11-24 23:09 · cap-19: cerrado con v24 (3680 palabras)
 - 2026-11-24 23:23 · cap-05: cerrado con v20 (3388 palabras)
 - 2026-11-24 23:32 · cap-15: cerrado con v12 (2300 palabras)
 - 2026-11-24 23:41 · cap-18: cerrado con v16 (3419 palabras)
@@ -20,5 +19,6 @@ Generado por `herramientas/libro.py estado` el 2026-11-25 00:34. No se edita a m
 - 2026-11-24 23:57 · cap-26: cerrado con v25 (3532 palabras)
 - 2026-11-25 00:13 · cap-28: cerrado con v26 (2819 palabras)
 - 2026-11-25 00:29 · cap-29: cerrado con v29 (3240 palabras)
+- 2026-11-25 00:40 · cap-31: cerrado con v33 (2898 palabras)
 
 Cómo lanzar y reanudar una fase: ver `CLAUDE.md`. El detalle de cada paso: `workflow.md`.
