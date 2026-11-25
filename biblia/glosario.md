@@ -14,7 +14,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 |---|---|---|---|---|
 | Javier Freire | Javier Freire | marinero voluntario de la Armada en 1945; padre de Pedro; n. 2/3/1927 | cap-00 | aclaración del recibo: «Mro. Javier Freire» (abreviatura de marinero); en cap-00, «Javier Freire, marinero voluntario, dieciocho años cumplidos en marzo»; «Freire» en boca de Zubiría |
 | Zubiría | Zubiría | capitán de corbeta de la Armada (1945), Servicio de Informaciones Navales; «el de civil» en 1952 | cap-00 | firma «A. Zubiría, C.C.»; en cap-00, «el capitán Zubiría» una vez y «Zubiría» en la escena 1; en la escena 3 no se lo nombra («el de civil») |
-| Vogel | Vogel | SS-Sturmbannführer Ewald Vogel, oficial de seguridad del Prüfgruppe Z (HS-04) | epígrafe de cap-04 («E. Vogel»; en cap-00 sin nombre: «el de civil» en la escena 1; «el alemán viejo», «el viejo» en la escena 3) | Zubiría lo trata de «señor Vogel». En los memos, «E. Vogel» (la inicial es la de Ewald) |
+| Vogel | Vogel | SS-Sturmbannführer Ewald Vogel, oficial de seguridad del Prüfgruppe Z (HS-04) | epígrafe de cap-04 («E. Vogel»; en cap-00 sin nombre: «el de civil» y «el del sobretodo» en la escena 1; «el alemán viejo», «el viejo» en la escena 3) | Zubiría lo trata de «señor Vogel». En los memos, «E. Vogel» (la inicial es la de Ewald) |
 | Brandt | Brandt | Werner Brandt, marinero alemán del U-530, diecinueve años en 1945 (HS-06) | — (en cap-00 sin nombre: «el más flaco», «el muchacho del cigarrillo»; en 1952, «el alemán joven», «el joven», «el muchacho») |  |
 | Dalldorf | Dalldorf | el suboficial navegante del U-530 que entrega el cuaderno | — (en cap-00 sin nombre: «el de la barba», «el de la proa») | en el recibo: «el suboficial navegante del submarino alemán» |
 | Montiel | Montiel | marinero conscripto correntino, de Goya, clase 24, compañero de Javier en la caleta | cap-00 | sin nombre de pila |
@@ -22,7 +22,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Tomás Yáñez | Tomás Yáñez | hijo del lanchero; n. 9/5/1936 | cap-00 | nunca «Barría» (nombre descartado, `biblia/personajes.md`) |
 | Anselmo Yáñez | Anselmo Yáñez | lanchero, padre de Tomás; muere en 1953 | cap-00 | trata de usted a su hijo; lo tutea una sola vez («No viste nada.»); «Anselmo Yáñez» una vez, en el muelle; después «el padre», «Anselmo» |
 | el doctor | el doctor | Richter, visto por Tomás en el Laboratorio 2 | cap-00 | no se lo nombra en el prólogo |
-| el de civil | el de civil | Zubiría en 1952, visto por Tomás | cap-00 | AJUSTA de cap-00: en la escena 1 el rótulo es de Vogel («El de civil bajó último»); en la escena 3, de Zubiría. Las fichas que citen el prólogo aclaran a quién se refiere |
+| el de civil | el de civil | Zubiría en 1952, visto por Tomás | cap-00 | AJUSTA de cap-00: en la escena 1 el rótulo es de Vogel («El de civil bajó último»; alterna con «el del sobretodo»); en la escena 3, de Zubiría. Las fichas que citen el prólogo aclaran a quién se refiere |
 | el General | el General |  | cap-00 | solo en boca del de civil (cap-00, cap-22) y de Basualdo (cap-18: «Zubiría firmaba todo por orden del General. En todos mis años de archivo no vi una orden del General.»; P-523); mayúscula; Perón no se nombra. En la narración del punto de vista de Tomás (ficha de cap-06: «la noticia de que el General volvía»), con mayúscula: DUDA pendiente del arquitecto o de Fran |
 | el Comando | el Comando | | — | mayúscula |
 | la Escuadra | la Escuadra | | — | mayúscula |
@@ -51,6 +51,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | entibado | entibado |  | cap-00 |  |
 | querosén | querosén |  | cap-00 | forma única del libro; nunca «kerosén» ni «kerosene» |
 | coihue | coihue, coihues | árbol | cap-00 | sin tilde, con h |
+| ciprés | ciprés, cipreses | árbol (ciprés de la cordillera) | cap-00 | con tilde; en cap-00, los «puntales de ciprés verde» del túnel de 1952 (desde v43; antes, de coihue) |
 | Lucía Etchart | Lucía (Etchart) | física del Centro Atómico Bariloche; protagonista de 2026 | cap-01 || trato con Pedro: de usted hasta cap-33; desde cap-34 lo tutea («—¿Estabas con él? —le preguntó a Pedro—. ¿A qué hora?»; A-1 de `cap-34-v11-continuidad.md`); cómo le habla Pedro a ella desde ahí lo fija cap-35 |
 | Kreimer | Kreimer (Osvaldo) | maestro de Lucía; asesor del directorio para el lote Huemul | cap-01 | en documentos «O. Kreimer»; rasgo: firma con birome roja («con la birome roja entre los dedos», cap-22; la sostiene cap-05; la lapicera de cap-01 es para un formulario; `decisiones.md`, deriva de cap-22, A-5) |
 | el técnico | el técnico (de Protección Radiológica) | | cap-01 | sin nombre |
@@ -384,7 +385,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el del lanchero | «el del lanchero» | como el guardia llama a Tomás | cap-00 | |
 | flejes | flejes (de hierro) | del cajón nuevo de 1952 | cap-00 | |
 | barreta | la barreta | | cap-00 | |
-| guardapolvo | el guardapolvo | del doctor | cap-00 | |
+| guardapolvo | el guardapolvo | del doctor | cap-00 | salió de cap-00 en v43 (2026-11-25): el doctor es «un hombre grueso» con impermeable; la palabra queda libre |
 | MARINO | MARINO | nombre clave del informante del agregado legal (Zubiría, HS-09) | epígrafe de cap-01 | siempre en mayúsculas, sin comillas ni cursiva, también en la narración |
 | R. J. Teague | R. J. Teague | agregado legal ficticio de la embajada de EE. UU. en Buenos Aires (Legal Attaché), firmante de los memos del File BA-412 | epígrafe de cap-01 | firma completa en el primer y el último memo («R. J. Teague, Legal Attaché.»); en los demás, «R. J. T.» |
 | File BA-412 | File BA-412 | expediente de los memos de MARINO, seriales 1 a 41 (final), 1945-1953 | epígrafe de cap-01 | en los memos, en inglés; en la narración, «el expediente BA-412» |

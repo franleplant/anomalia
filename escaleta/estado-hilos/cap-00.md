@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-00
 
-Foto del estado del libro **después del prólogo** (cap-00, «Testigos»), sobre el texto cerrado en `capitulos/cap-00.md` (v22, correcciones mecánicas sin juez de v17 a v22, 2026-11-24; antes v16 de la alfa, 2026-11-23, v12, 2026-11-22, y v6, ficha rediseñada del 2026-11-04). Solo lo que está en página; lo que todavía no se reveló no entra.
+Foto del estado del libro **después del prólogo** (cap-00, «Testigos»), sobre el texto cerrado en `capitulos/cap-00.md` (v43, beta, 2026-11-25: juez v38-v39 y correcciones sin juez hasta v43; antes v22, correcciones mecánicas sin juez de v17 a v22, 2026-11-24; v16 de la alfa, 2026-11-23, v12, 2026-11-22, y v6, ficha rediseñada del 2026-11-04). Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
 
@@ -85,10 +85,10 @@ Las líneas de origen están en `biblia/personajes.md`.
 | manos | la mano abierta contra el costado roto, los dedos por la rajadura; la mano desnuda del doctor; la mano de Brandt en el casco; las manos negras de Anselmo; la mano de Javier en el bolsillo | se carga; no gastar la imagen de la mano en el bolsillo, sobre algo tibio, hasta el final del libro |
 
 **Lugares, detalles ya usados (rotar).**
-- Caleta: la meseta como raya negra, la jarilla, la huella, la ventana del rancho; la resaca de canto rodado; la tosca; la bajamar de limo y charcos, olor a azufre y alga; la uña de luna sobre el golfo.
+- Caleta: la meseta como raya negra, la jarilla, la huella, la ventana del rancho; la resaca de canto rodado; la tosca; la bajamar de limo y charcos, con el surco del arrastre y las ruedas del camión; la uña de luna sobre el golfo.
 - Huemul: piedras pintadas de blanco, el zumbido de la usina que «se metía en los dientes», la tabla de álamo con el número; el muelle vacío con el pilote mojado.
 - Cocina del puesto: la ventana sobre el Brazo y la ladera de coihues; la radio.
-- Galería: el malacate de troncos, los puntales de coihue que lloran resina, la cámara donde se oye el lago; la playa de piedras angosta, la roca negra que suena hueca.
+- Galería: el malacate de troncos, los puntales de ciprés verde que largan resina, la cámara donde se oye el lago; la playa de piedras angosta, la roca negra que suena hueca.
 
 ## Relaciones
 
@@ -109,10 +109,10 @@ Javier empuja (se da vuelta, empuja el cajón con la mano abierta) y después ob
 ## Tema: hablar o callar
 
 - Javier: calla con la boca («Sí, señor») después de hacer lo contrario de callar con las manos; costo: un hueco, una firma, un objeto que va a cargar.
-- Tomás: elige no preguntar en la cocina (1951) y no contesta «No viste nada» (1952); costo: un hombre vivo detrás de la tierra.
+- Tomás: en la cocina deja la cuchara en el plato y no dice nada (1951; desde v43 la página ya no dice que tuviera una pregunta); no contesta «No viste nada» (1952); costo: un hombre vivo detrás de la tierra.
 - Anselmo: calla para proteger (la radio, «No viste nada»).
 - Montiel: calla; lo que Zubiría le dijo no se oye.
-- Vogel: habla para pedir un papel, «pidió un papel antes que pan»; Zubiría lo calla en alemán.
+- Vogel: habla para pedir un papel («antes que pan pidió un papel»); Zubiría lo calla en alemán.
 
 ## Última aparición
 
@@ -141,7 +141,7 @@ Capítulos desde el último respiro: 0 (el cigarrillo de Brandt; la cuenta de lo
 
 - **A-1. Los dos huecos van con `* * *`**, no con línea en blanco como pedía la ficha: el hueco de Javier (después de «el agua alrededor de la muñeca volvió a moverse») y el de Tomás (después de «tropezó contra la punta del cajón»). Las fichas de cap-13 y cap-22, que remiten a esos huecos, no los llaman «corte en blanco». El ancla de P-137 ya es texto.
 - **A-2. «El de civil» nombra a dos hombres**: a Vogel en la escena 1 y a Zubiría en la escena 3. Las fichas que citen el prólogo dicen a quién se refieren. Zubiría no se nombra en la escena 3; Vogel, Brandt y Dalldorf no se nombran en todo el prólogo.
-- **A-3. P-111, la hora del despertar.** En página Javier despierta todavía de noche, con Venus ya sobre el médano, y Zubiría llega **después**: no estuvo para tomar la hora del despertar con su reloj. El parte de cap-18 toma la hora de Montiel o la da de segunda mano (unos minutos después de las 05:15, por Venus). Montiel no dice que fueron cuatro horas en el prólogo.
+- **A-3. P-111, la hora del despertar.** En página Javier despierta todavía de noche, con Venus ya sobre el médano, y Zubiría llega **después**: no estuvo para tomar la hora del despertar con su reloj. El parte de cap-18 da 05.42 (horas vigentes, 01.31 a 05.42, `decisiones.md` 2026-11-04 A-2): Javier despierta hacia las 05:35 y Zubiría llega minutos después; la cronología se corrigió en el recierre de v43 (decía 01:04 a 05:15). Montiel no dice que fueron cuatro horas en el prólogo.
 - **A-4. Lo que Dalldorf entrega es «un paquete» en hule** atado con piolín, no un cuaderno: nadie en el libro puede recordar haber visto un cuaderno en la playa; el recibo lo nombra. La hoja firmada quedó en el bolsillo del capote, «del otro lado del hule».
 - **A-5. El pueblo de Brandt**: mar con marea grande y planicie de barro («Mañana y tarde se va, lejos»); cap-22 lo respeta.
 - **A-6. Vogel en 1952** se reconoce por el sobretodo de cuero y el «castellano de diccionario», no por los anteojos (solo de 1945). Corregido en P-130.
@@ -182,10 +182,25 @@ Capítulos desde el último respiro: 0 (el cigarrillo de Brandt; la cuenta de lo
   - La firma: «Javier inclinó la cabeza hacia el papel. El capitán no movió la rodilla.» sigue igual (v23 lo había cambiado y v25 lo restauró, porque toca la escena de P-003).
   - El cajón de 1952: «Mendoza quedaba del otro lado de todo lo que conocía.» (sale «él»).
   - Ledger: las 25 promesas sembradas en cap-00 tienen sus anclas en página letra por letra (verificado contra `capitulos/cap-00.md`); ninguna se tocó.
+- **A-16. Revisión de la beta (v27 a v43, 2026-11-25; juez v26-v27, v33-v34 y v38-v39, y correcciones sin juez).** Ningún hecho de trama cambia; ningún ancla del ledger se tocó (las 24 promesas sembradas en cap-00 tienen sus anclas en página letra por letra: `libro.py siembras`, 0 perdidas). Lo que un capítulo posterior no puede citar ya como texto del prólogo (las fotos de cap-01 en adelante no se reescribieron):
+  - **La ventana del rancho:** el cabo vuelve y «dijo que el puestero no iba a prender más la lámpara esa noche: había maniobras» (sale *les había pedido a los del rancho que apagaran*). Cronología corregida.
+  - **El submarino:** sale *Giró sobre los talones con el fusil contra el pecho, y la orden de la tarde quedó atrás*; queda «Javier se dio vuelta.» Sale *Ninguna lancha que conociera era tan larga*. La desobediencia de mirar queda en el gesto solo.
+  - **El bote:** «Eran cinco: tres marineros de su edad, con la piel del color del sebo frío; uno de barba en la proa» (salen los brazos flojos y el *hombre mayor*); «Olían a gasoil y a pan con moho» (sale la sentina). Dalldorf ya no es *mayor* en página.
+  - **Vogel en 1945:** «antes que pan pidió un papel» (orden invertido; sale *Tenía el mismo frío que los otros*). Alterna «el de civil» y «el del sobretodo» (glosario corregido).
+  - **El paquete:** sale *como si esperara que lo abriera ahí mismo, a la luz del farol*; Dalldorf «no le sacó los ojos de la cara, ni soltó el paquete enseguida». P-109 intacta.
+  - **La espera:** sale el bote del padre; queda la red a medio remendar.
+  - **La rompiente:** salen *Era julio, de noche, y tenía el agua a los muslos.* y *Javier no pensó nada que se pudiera decir.* La tibieza queda solo en la comparación («guardaba el sol») y en el pañuelo; corrige lo que A-13 decía del contraste con la noche de julio. El agua a los muslos sigue en «Le llegaba a los muslos.» y en el despertar («con el agua a los muslos»).
+  - **El despertar:** sale el olor de la bajamar (azufre, alga podrida) y la enumeración de lo que no estaba, con *el muchacho que había pedido fuego con dos dedos*: queda «El cajón no estaba, ni los alemanes.» El gesto de los dos dedos queda una sola vez en el prólogo («se llevó dos dedos a los labios»); corrige A-13. Ya no se dice que la lancha ni el camión se fueron: quedan el surco y las ruedas.
+  - **Huemul en 1951:** el doctor ya no lleva guardapolvo («un hombre grueso», impermeable); sale *Tomás se miró las manos, que todavía olían a querosén*.
+  - **La radio:** salen *en esa cocina no lo sabía nadie* y *Tenía una pregunta. La tuvo en la boca y eligió no hacerla.*: queda «Tomás dejó la cuchara en el plato.» Ninguna ficha puede apoyarse en una pregunta que Tomás calló ese día.
+  - **El cajón de 1952:** sale *Las letras de plantilla tienen la autoridad de lo que nadie escribió a mano* y *sin entender ninguna de las dos*; «más largo que el ancho de la lancha». Sale el joven que cuida el cajón *como a un hermano enfermo*. Los tres hombres ya no son *de pocas palabras*; entra «Anselmo les miró los zapatos y tardó en soltar la amarra.»
+  - **La travesía:** «la espuma» (antes *el spray*); Brandt se corre hasta Tomás «Con el cigarrillo en la boca»; Anselmo «habló sin que nadie le preguntara» (sale *por primera vez en todo el viaje*, que contradecía «No tiene cubierta, señor» y «¿Y?»).
+  - **La galería:** los puntales son «de ciprés verde», que «todavía largaban resina» (antes, de coihue, *lloraban*). Ningún capítulo posterior describe los puntales de 1952 (el entibado de cap-21, cap-22 y cap-28 no los nombra). Glosario: entra «ciprés».
+  - **Pendiente de biblia (no de este texto):** HS-12 da horas (03:15, 05:45, 06:15) que no coinciden con la ficha, la cronología ni «Marcaba las cinco y media» (N-3 de `cap-00-v40-continuidad.md`); lo corrige el arquitecto con una entrada en `decisiones.md`.
 
 ## Para el próximo capítulo
 
 - Cap-01 (Lucía, 2026): el lector viene de 1952 con un hombre vivo enterrado y un cajón que detiene lo que cae. No repetir las imágenes de `resumenes/cap-00.md`.
 - Nadie en 2026 sabe nada de lo de cap-00 en página: `quien-sabe-que.md` solo tiene filas de Javier, Montiel, Tomás y Anselmo.
-- Las promesas sembradas en cap-00 ya tienen ancla en el ledger (P-003, P-008, P-011, P-012, P-024, P-025, P-026, P-032, P-033, P-047, P-062, P-063, P-064, P-065, P-082, P-083, P-093, P-094, P-103, P-109, P-110, P-111, P-137).
+- Las promesas sembradas en cap-00 ya tienen ancla en el ledger (P-003, P-008, P-011, P-012, P-024, P-025, P-026, P-032, P-033, P-047, P-062, P-063, P-064, P-065, P-082, P-083, P-093, P-094, P-103, P-109, P-110, P-111, P-137, P-523).
 - Cap-02 paga P-003 (el texto del recibo) y P-011 (la astilla): el lector no vio ninguna de las dos cosas; la página de cap-02 es información nueva, no confirmación.
