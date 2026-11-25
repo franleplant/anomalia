@@ -60,11 +60,9 @@ Lucía pasó la manga por el vidrio de su lado. Abajo, el Moreno tenía cresta b
 
 —Medí el blanco antes y después. La muestra estaba limpia.
 
-—Erik Lagerström, inspector de minas en Falun, le escribió a su hijo en 1688 que una galería siempre avisa antes de venirse abajo. El que tiene razón sobre la veta es el último en oír el aviso. De una galería que avisó se sale caminando o se sale en angarillas, y lo que te pido es que salgas caminando.
+—Una galería siempre avisa antes de venirse abajo. El que tiene razón sobre la veta es el último en oír el aviso. De una galería que avisó se sale caminando o se sale en angarillas, y lo que te pido es que salgas caminando.
 
 —Tengo dónde.
-
-Kreimer se sacó los anteojos y los limpió con la punta de la corbata, primero un vidrio y después el otro. Se los puso.
 
 —Entonces no te demoro más —dijo—, que con esta lluvia la banquina se pone fea para subir y bajar a pie.
 
@@ -166,7 +164,7 @@ A las dos de la mañana estaba en la cocina, con la manta en los hombros. Afuera
 
 > Soy enfermera y no sé qué tengo que anotar.
 
-En el video estaba el hombre del mantel de crochet. El canal se llamaba Comunidad del Umbral, y el hombre tenía nombre: Ismael. De campera de jean, hablaba en plural. Los esperaban arriba, en el cerro, la noche del sábado 20; el domingo 21 a las cinco y veinticuatro empezaba el invierno, y ellos iban a estar despiertos para recibirlo. Al final le dejaba la silla a un chico flaco, de unos veinte años, con un buzo de club.
+En el video estaba el hombre del mantel de crochet. El canal se llamaba Comunidad del Umbral, y el hombre tenía nombre: Ismael. De campera de *jean*, hablaba en plural. Los esperaban arriba, en el cerro, la noche del sábado 20; el domingo 21 a las cinco y veinticuatro empezaba el invierno, y ellos iban a estar despiertos para recibirlo. Al final le dejaba la silla a un chico flaco, de unos veinte años, con un buzo de club.
 
 —Soy Julián, de Rosario. Yo crucé el Umbral. Pedí permiso a los Hermanos, toqué la piedra y me fui, y cuando volví habían pasado horas, horas, y para mí fue nada. Volví con la boca tan seca que no podía hablar, con las manos heladas, y con una cosa que no sé decir. Como que alguien me estaba leyendo.
 
