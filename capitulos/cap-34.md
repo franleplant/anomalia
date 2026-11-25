@@ -6,7 +6,7 @@ Había abierto los ojos pasada la medianoche, sentado en el cartón del primer f
 
 —Yo miro la ladera —le dijo—. Usted mire a los suyos.
 
-Pedro había vuelto al fuego. Desde ahí vio a Malena meterse al lago, con el teléfono adentro del buzo, antes de que él llegara a la orilla.
+Pedro había vuelto al fuego. A las dos y cinco, desde ahí, vio a Malena meterse al lago con el teléfono adentro del buzo. Fue hacia el agua, y Lucía lo mandó a cargar. Desde entonces cargaba.
 
 El croquis lo sabía de memoria: las tres cargas estaban debajo de la ladera, y la ladera, encima de la playa. El papel mandaba cerrar sin sacar nada.
 
@@ -30,7 +30,7 @@ Una le pegó en el hombro. Malena no se cayó. Quedó de pie, con la palma en el
 
 —¡Malena! ¡Malena!
 
-Tomás dio un paso hacia lo hondo. Se hundió hasta la cintura. Apoyó la palma en el casco. Con la otra mano abrió el reloj de su padre por atrás, con la uña, y apretó el pulgar adentro, contra la máquina, hasta pararla.
+Tomás dio un paso hacia lo hondo. Se hundió hasta la cintura. Apoyó la palma en el casco. Miraba a la gente de la playa, debajo de la ladera, no a las piedras. Con la otra mano abrió el reloj de su padre por atrás, con la uña, y apretó el pulgar adentro, contra la máquina, hasta pararla.
 
 Las piedras se pararon.
 
@@ -130,7 +130,7 @@ Lucía fue hacia él con la linterna para arriba. Encima de Tomás colgaban pied
 
 —Nadia dijo que el que volvió no entra dos veces —dijo Gastón desde la orilla.
 
-Lucía no le contestó. Antes de tocar, se dijo lo que iba a pedir: el casco; las piedras que tenía Tomás sobre la cabeza; las de la franja de agua entre él y la lancha, por donde lo iban a sacar. Esas, y ninguna más. Las fue mirando una por una, para tenerlas. Apoyó la palma en el casco, lejos de la de él, y pidió.
+Lucía no le contestó. Antes de tocar el casco, se dijo lo que iba a pedir además de él: las piedras que tenía Tomás sobre la cabeza y las de la franja de agua entre él y la lancha, por donde lo iban a sacar. Esas, y ninguna más. Las fue mirando una por una, para tenerlas. Apoyó la palma en el casco, lejos de la de él, y pidió.
 
 Tomás no la miró. Tenía la boca morada y los ojos en las piedras de los fuegos.
 
@@ -274,7 +274,7 @@ Con la primera claridad bajó Gendarmería por la huella, a pie y en fila, por d
 
 Sacó del bolsillo un pedazo de pan envuelto en una servilleta, duro de frío, y se lo puso en la mano buena. —Comé. Es de ayer, pero es pan.
 
-Después vio la manta tapada junto al fuego, y los zapatos de Tomás que asomaban. Pedro abrió el puño y le mostró el reloj. Facundo lo miró sin tocarlo.
+Después vio la manta tapada junto al fuego, y los zapatos de Tomás que asomaban. Pedro abrió el puño y le mostró el reloj. Facundo lo miró. No lo tocó.
 
 Un gendarme de casco bajó hasta la camilla y preguntó quién estaba a cargo. —Allá —dijo Pedro, y señaló con la cabeza la otra playa—. La de la planilla.
 
@@ -330,7 +330,7 @@ El lápiz se paró y apuntó a las piedras, donde estaba sentado el viejo.
 
 —Él.
 
-Olaciregui tenía los ojos en el agua. El oficial escribió, y Pedro vio salir debajo del lápiz «contraalmirante (R)», con letra de imprenta. La ladera había caído a las dos y catorce, por un reloj que tenía en la mano.
+Olaciregui tenía los ojos en el agua. El oficial escribió, y Pedro vio salir debajo del lápiz «contraalmirante (R)», con letra de imprenta. La ladera había caído a las dos y catorce: lo decía el reloj que tenía en la mano.
 
 —¿Derrumbe, pongo?
 

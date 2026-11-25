@@ -1,11 +1,11 @@
 # cap-34 — El alba
 
-**POV:** Pedro, salvo una sección desde Lucía (la tercera). Jueves 23/7/2026, desde el minuto en que cierra cap-33 hasta la mañana (la grúa); un párrafo de memoria desde «pasada la medianoche». Texto: v16 (alfa, ítem 35 de `informes/plan-revision.md`).
+**POV:** Pedro, salvo una sección desde Lucía (la tercera). Jueves 23/7/2026, desde el minuto en que cierra cap-33 hasta la mañana (la grúa); un párrafo de memoria desde «pasada la medianoche». Texto: v20 (beta: v16 de la alfa, ítem 35 de `informes/plan-revision.md`, con las correcciones sin juez de v17 a v20).
 
 ## Qué pasa
-1. **La orilla.** Pedro carga un ausente; arriba, un paso que «no se apuraba». Memoria: Nadia le cortó el temblor; Tomás: «Usted mire a los suyos.»; Malena entró sola, y Pedro, que sabe el croquis, la deja a su turno.
-2. **La ladera.** Tres golpes de abajo. Una piedra deja ausente a Malena con la palma en el casco. Tomás apoya la palma y para el reloj de su padre con el pulgar: las piedras se paran en el aire; afuera del radio, la ladera cae sobre la franja. Lucía a Pedro: «—Todavía no.» Tomás: «Llévese a la chica.» Pedro la carga hasta la lancha.
-3. **Lucía.** Sacado el último, busca agua sin piedras encima, no le contesta a Gastón, se dice qué va a pedir y pide antes de que Tomás suelte. El cronómetro: «cuarenta y un minutos». Lo demás cae sobre los fuegos; sacan a Tomás; ella suelta el puñado. «Se quedó sola con el casco.»
+1. **La orilla.** Pedro carga un ausente; arriba, un paso que «no se apuraba». Memoria: Nadia le cortó el temblor; Tomás: «Usted mire a los suyos.»; a las dos y cinco vio a Malena entrar sola, y Lucía lo mandó a cargar. Pedro, que sabe el croquis, la deja a su turno.
+2. **La ladera.** Tres golpes de abajo. Una piedra deja ausente a Malena con la palma en el casco. Tomás apoya la palma, mirando a la gente de la playa y no a las piedras, y para el reloj de su padre con el pulgar: las piedras se paran en el aire; afuera del radio, la ladera cae sobre la franja. Lucía a Pedro: «—Todavía no.» Tomás: «Llévese a la chica.» Pedro la carga hasta la lancha.
+3. **Lucía.** Sacado el último, busca agua sin piedras encima, no le contesta a Gastón, se dice qué va a pedir además del casco (las piedras sobre Tomás y las de la franja) y pide antes de que Tomás suelte. El cronómetro: «cuarenta y un minutos». Lo demás cae sobre los fuegos; sacan a Tomás; ella suelta el puñado. «Se quedó sola con el casco.»
 4. **La playa del costado.** La teniente no lo lleva de vuelta («Usted tiembla.»); la mano de Olaciregui se cierra en puño; Ismael: «No eran ángeles.» Pedro cae; Nadia, suero. Gastón: «Dekker vuelve por ella a los diez minutos». Malena vuelve. Tomás muere; el reloj, parado en las dos y catorce, a Pedro. Lucía, de vos: «¿Estabas con él?»; Pedro: «La que dijo Gastón.»
 5. **El parte.** Al alba, Gendarmería y Facundo (la camioneta era de la Custodia); desarman a Funes y a los viejos; Nadia recibe la piedra de Julián. Pedro se niega a irse y da el parte: Olaciregui, «Voladura», Yáñez. La de Cosquín, último turno; la grúa saca el casco.
 
