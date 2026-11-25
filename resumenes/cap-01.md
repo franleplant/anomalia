@@ -1,10 +1,10 @@
 # cap-01 — El lote
 
-**Qué pasa.** Lunes 13/4/2026, pabellón viejo del Centro. Lucía fotografía el lacre de H-41, caja de plomo: «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO». Contó trescientas cuatro cajas. Kreimer trae bolas de fraile, el plazo (antes del 29 de mayo), el concurso y la frase de ella, «Lo que no se mide dos veces no existe». Protección Radiológica mide fondo y frotis limpio y se la lleva sin abrir, por orden de la gerencia («material de la Armada»). Kreimer firma la custodia («Así por lo menos sabemos dónde está.») y dice «Yo tampoco sabía.». Lucía pregunta dos veces dónde pone lo medido; nadie contesta; firma. Desde la puerta, Kreimer le suma las tres cajas de 1997. A la tarde, el asiento 88 de 1953 (H-9, «tibia al tacto») y once hojas en alemán sin traducir.
+**Qué pasa.** Lunes 13/4/2026, pabellón viejo del Centro. Lucía fotografía el lacre de H-41, caja de plomo: «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO». A primera hora contó trescientas cuatro cajas. Kreimer trae bolas de fraile, el plazo (antes del 29 de mayo, «El 29 es viernes»), el concurso de junio y la frase de ella, «Lo que no se mide dos veces no existe». Protección Radiológica mide fondo (0,11) y frotis limpio y se la lleva sin abrir, por orden de la gerencia («material de la Armada»). Kreimer firma la custodia («Así por lo menos sabemos dónde está.»). Lucía pregunta dos veces dónde pone lo medido; nadie contesta; firma, y en su copia rosa escribe de su mano «0,11. Fondo. Frotis limpio». Kreimer: «Yo tampoco sabía.» Desde el marco le suma las tres cajas de 1997. A la tarde, el asiento 88 de 1953 (H-9, «tibia al tacto») y once hojas en alemán sin traducir.
 
-Martes de noche, TOF-SIMS, S-114: litio de reactivo; debajo, iridio en capas que se turnan: 0,731 contra 0,593. La lapicera tiembla; ella cree un segundo que es su mano, como la de su padre, pero la mano está quieta y bajo la palma siente la bomba de apoyo; la deja temblar. El miércoles, un patrón da 0,592; con otro cañón y otro cráter, 0,729; la tercera corrida, a las 22.41 del cronómetro de su padre, 0,731. El gendarme la anota. En el pabellón, el sobre de S-114 lleva un rótulo viejo, «H-9», y, a lápiz, la letra de su padre.
+Martes de noche, TOF-SIMS, S-114: litio de reactivo; debajo, iridio en capas que se turnan: 0,731 contra 0,593 de cualquier roca. La lapicera tiembla; ella cree un segundo que es su mano, como la de su padre, pero la mano está quieta y bajo la palma siente la bomba de apoyo; la deja temblar. En la planilla escribe «Material terrestre. Sin interés para el catálogo», lo borra y pone «En curso». El miércoles anota con el cuaderno en la rodilla, lejos de la mesa; el patrón da el valor de tabla; otro cañón, otro cráter: 0,729; la tercera corrida, a las 22.41 del cronómetro de su padre, 0,731. El gendarme le alumbra la credencial y la anota. En el pabellón, el sobre de S-114 lleva un rótulo viejo, «H-9», y, a lápiz, la letra de su padre.
 
-**Qué aprende.** Lucía: que S-114 no tiene explicación natural conocida, que H-41 se fue sin constancia de lo medido y que su padre midió esa piedra en 1997 (el rótulo «H-9» está en el sobre; ella no lo une con el asiento 88). Kreimer: que ella va a medir todo, de noche. El gendarme: que Lucía entró sola al pabellón el miércoles pasadas las once.
+**Qué aprende.** Lucía: que S-114 no tiene explicación natural conocida, que H-41 se fue sin constancia oficial de lo medido y que su padre midió esa piedra en 1997 (no une «H-9» con el asiento 88). Kreimer: que ella va a medir todo, de noche. El gendarme: que entró sola al pabellón el miércoles pasadas las once.
 
 **Qué cambia.** El catálogo deja de ser un trámite y el padre entra en el lote.
 
@@ -14,12 +14,14 @@ Martes de noche, TOF-SIMS, S-114: litio de reactivo; debajo, iridio en capas que
 - El sello fotografiado antes de tocarlo, con una foto rasante.
 - Bolas de fraile; el azúcar limpiado en el pantalón.
 - La caja que sale con una orden y a los diez años nadie sabe quién la tiene.
-- La birome seca y la inicial doble; la copia rosa.
-- Kreimer golpea el marco y se va silbando.
+- La birome seca y la inicial doble; la copia rosa con la medición escrita a mano.
+- Kreimer se va silbando algo que no terminaba.
 - «circunstancia que el suscripto atribuye a la estufa».
 - Una foto para mandar a alguien, sin saber a quién.
 - «Un reactivo mentiroso era el mejor problema que podía tener un catálogo».
 - La lapicera que tiembla; la mano quieta a dos centímetros.
 - Dos líneas que se turnan.
+- La línea escrita en la planilla y borrada.
+- El cuaderno sobre la rodilla, lejos de la mesa.
 - El lote a franjas, un tubo de cada dos.
 - Los sietes cruzados aprendidos de esa mano.
