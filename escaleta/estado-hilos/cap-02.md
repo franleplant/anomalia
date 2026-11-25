@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-02
 
-Foto del estado del libro **después de cap-02** («La casa del Puerto»), sobre el texto cerrado en `capitulos/cap-02.md` (v6, ficha de la tercera reescritura del 2026-11-05; escena de la escalera según `informes/ancla-escalera.md`). **Recerrada sobre v9 (alfa, 2026-11-23):** la v9 es la v6 con un solo pasaje del juez (H03, en la vereda): «—Después, Malena. Tengo la casa entera.» pasa a «—Tengo la casa entera, Malena.». Nada más cambia en página; los hilos, facciones, arcos, la curva y los motivos de abajo siguen valiendo tal cual. Lo de la v7 que el juez rechazó (la administradora en un párrafo, «¿Marzo lo pagaste?», sin el razonamiento de «Capitán. Un ladrón…», sin «Ahí paró la cuenta.») no está en página. Solo lo que está en página; lo que todavía no se reveló no entra.
+Foto del estado del libro **después de cap-02** («La casa del Puerto»), sobre el texto cerrado en `capitulos/cap-02.md` (v6, ficha de la tercera reescritura del 2026-11-05; escena de la escalera según `informes/ancla-escalera.md`). **Recerrada sobre v9 (alfa, 2026-11-23):** la v9 es la v6 con un solo pasaje del juez (H03, en la vereda): «—Después, Malena. Tengo la casa entera.» pasa a «—Tengo la casa entera, Malena.». Nada más cambia en página; los hilos, facciones, arcos, la curva y los motivos de abajo siguen valiendo tal cual. Lo de la v7 que el juez rechazó (la administradora en un párrafo, «¿Marzo lo pagaste?», sin el razonamiento de «Capitán. Un ladrón…», sin «Ahí paró la cuenta.») no está en página. **Recerrada sobre v15 (beta, 2026-11-24):** cambios chicos en el pasillo de Los Tilos (Rosa: «—Mi hijo. Venga.»; «—Usted viene siempre el domingo.» en lugar de «Mañana es domingo…» / «Por eso.»), en el *deck* (Javier ya no baja los ojos; «Rosa lo anotó.» en lugar de taparse la boca) y en la escalera (ver A-18): en medias, el hombro en el esternón, arrastrado de cabeza, el tobillo enganchado, el hombre que se queda firme mirando por encima de él, la puerta de un auto en la cortada; sale el razonamiento «Capitán. Un ladrón…» / «Un suboficial que entra de noche…»; la cuenta se hace arriba, frente al ropero vacío, y la última oración es «Se llamaba Lucía Etchart.». Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
 
@@ -10,12 +10,12 @@ Foto del estado del libro **después de cap-02** («La casa del Puerto»), sobre
 | H-02 La bitácora | El recibo «para su destrucción», única transcripción, en la caja de lata; nadie firma que se haya quemado. El manual atado con piolín, sin desatar (P-063, vis. 1), sube al ropero de Javier en Los Tilos (vis. 2) | 0 |
 | H-03 El topo | Sin mover (Kreimer no aparece) | 1 |
 | H-04 La galería y Tomás | Sin mover | 2 |
-| H-05 La Custodia y la extracción | Efecto visible: un hombre con llave y guantes entra a la casa del Puerto la madrugada del lunes 20, va al ropero vacío, le da el grado a Pedro y se va. «el padrino» sabe la venta por Malena. Ninguna organización nombrada | 0 |
+| H-05 La Custodia y la extracción | Efecto visible: un hombre con llave y guantes entra a la casa del Puerto la madrugada del lunes 20, va al ropero vacío, le da el grado a Pedro, salta la medianera y se va en un auto desde la cortada. «el padrino» sabe la venta por Malena. Ninguna organización nombrada | 0 |
 | H-06 Wade Meridian | No empezó | — |
 | H-07 El Umbral | No empezó | — |
 | H-08 La cortina de Hitler | Epígrafe de cap-02 (MARINO, los dieciséis del U-977, el bote de Mar del Sud, la embajada que prefiere el relato del informante); la página no la toca | 0 |
 | H-09 Raúl y 2003 | Sin mover | 1 |
-| H-10 Pedro y la Armada | Abre: la obra social militar disuelta; «Cumplió.» / «Eso dicen todos los de la Base.»; el suboficial que se cuadra; «Ochenta años sin que nadie de la Armada preguntara por esa lata»; no llama a la guardia de la Base y busca afuera (la nota) | 0 |
+| H-10 Pedro y la Armada | Abre: la obra social militar disuelta; «Cumplió.» / «Eso dicen todos los de la Base.»; el hombre que se queda firme y le da el grado; «Nadie de la Armada se había acordado de esa lata en ochenta años.»; no llama a la guardia de la Base y busca afuera (la nota) | 0 |
 | H-11 La Anomalía | No empezó por su nombre (el minuto ocurre dentro de ella) | — |
 | H-12 Hanna y los nombres | Abre: «es shraib mit», «El nueve de febrero», «Ana Levín, Breslau» («La nombra de noche.») en el cuaderno de Rosa | 0 |
 | H-13 La ley | No empezó | — |
@@ -38,7 +38,7 @@ Foto del estado del libro **después de cap-02** («La casa del Puerto»), sobre
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Pedro Freire | De hijo que paga y visita a uno que busca: firma la casa como garantía sin pedirle nada a nadie, no entra a ver a su padre el sábado, el domingo le muestra la astilla; le saca el recibo a Malena antes de la foto; pelea en la escalera; no llama a la guardia y lee la nota hasta el nombre de Lucía | En su lugar |
+| Pedro Freire | De hijo que paga y visita a uno que busca: firma la casa como garantía sin pedirle nada a nadie, no entra a ver a su padre el sábado, el domingo le muestra la astilla; le saca el recibo a Malena antes de la foto; pelea en la escalera; no llama a la guardia y busca la nota hasta el párrafo de la investigadora | En su lugar |
 | Malena Freire | Pelea la venta, ofrece plata, graba, llamó al padrino; ve el recibo con su Zubiría y se va sin la foto; a la noche no le da la fuente | En su lugar (distancia con herida) |
 | Javier Freire | Mudo salvo «*Nicht ansehen*.», «Eso es mío.» y «*Carallo*»; tapa la astilla, se queda con la foto | En su lugar |
 | Rosa Benítez | Registra; le pide a Pedro que se acuerde por él; frena su mano: «Así no.» | En su lugar |
@@ -68,10 +68,10 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 y cap-01 s
 
 - **Pedro** (cap-02): «Alta —dijo Pedro, y dejó el papel sobre el escritorio—. Como si se hubiera curado.» / «Afirmativo.» / «Cumplió.» / «—El que esté arriba, que baje.» / (v9) «—Tengo la casa entera, Malena.»: no se repite en la réplica siguiente; el nombre entero, no «Male», cuando la frena Coincide: ironía por lo bajo y en diálogo, «afirmativo» una vez (racionado: no vuelve en la Parte Uno), «papá» en castellano, «*Carallo*» cuando se le cae algo, datos de más cuando miente (la casa a la administradora; la familia de Batán). Una cifra en su percepción: «Para él habían sido dos segundos.» (NOTA de la v3; `personajes.md`: sin cifras). Vigilar.
 - **Malena** (cap-02): «Pa. Es sobre la Base.» / «Te estoy grabando, eh. Para que después no digas que no te pregunté.» / «Eso dicen todos los de la Base.» / «Pedro.» Coincide: «Pedro» enojada, «pa» cuando no; pregunta cerrada («¿Debés más de una cuota?»).
-- **Rosa** (cap-02): «Alguien se tiene que acordar por él, y yo no doy abasto.» / «Yo tampoco, y la anoto igual. La nombra de noche.» / «Déjelo, mi hijo —dijo Rosa—. Así no.» Coincide: «mi hijo», guaraní dicho bajo; no dice horas en escena.
+- **Rosa** (cap-02): «—Mi hijo. Venga.» / (v15) «—Usted viene siempre el domingo.» / «Alguien se tiene que acordar por él, y yo no doy abasto.» / «Yo tampoco, y la anoto igual. La nombra de noche.» / «Déjelo, mi hijo —dijo Rosa—. Así no.» Coincide: «mi hijo», guaraní dicho bajo; no dice horas en escena.
 - **Javier** (cap-02): «—*Nicht ansehen*.» / «Eso es mío.» / «*Carallo*.» Coincide (frases sueltas; el gallego de su madre). Sin «meu fillo» todavía.
 - **La administradora** (sin nombre): «La mitad no frena el aviso, don Pedro. El aviso lo frena el saldo.» / «Es el término.»
-- **El hombre de la escalera** (Ibarra, sin nombre en página): «—Disculpe, capitán.» Sin «se procede» todavía; coherente con pocas palabras.
+- **El hombre de la escalera** (Ibarra, sin nombre en página): «—Disculpe, capitán.» Sin «se procede» todavía; coherente con pocas palabras. (v15) Dicho en posición de firme, la vista por encima de la cabeza de Pedro.
 
 ## Motivos
 
@@ -87,7 +87,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 y cap-01 s
 
 **Lugares, detalles ya usados (rotar).**
 - Los Tilos, oficina: la carpeta de plástico, la pantalla vuelta hacia él, la birome de la administradora. Pasillo: la puerta entornada, la tele sin volumen, el golpe del radiador. *Deck*: la manta en las rodillas, la silla vuelta al mar, la mesa de plástico, las baldosas. Estacionamiento: la agenda del teléfono.
-- Casa del Puerto: la puerta de calle que roza el piso; el olor a encierro y sal; el reloj eléctrico que arranca con la llave de la luz; la persiana del frente con la ráfaga del sur; la olla del caldo y la radio de la abuela; la escalera angosta pegada a la medianera y la tabla que cruje delante del ropero; el ropero de cedro; la valija de cartón; el patio con pasto helado; la cortada detrás de la medianera.
+- Casa del Puerto: la puerta de calle que roza el piso; el olor a encierro y sal; el reloj eléctrico que arranca con la llave de la luz; la persiana del frente con la ráfaga del sur; la olla del caldo y la radio de la abuela; la escalera angosta pegada a la medianera y la tabla que cruje delante del ropero; el ropero de cedro; la valija de cartón; el patio con pasto helado; la cortada detrás de la medianera, con la puerta de un auto que se cierra sin golpe; los zapatos debajo de la silla.
 
 ## Relaciones
 
@@ -119,12 +119,12 @@ Pedro empuja: firma la garantía, llama a la inmobiliaria, abre la lata, le leva
 
 | quién / qué | última aparición |
 |---|---|
-| Pedro Freire | cap-02, escena 4 (sentado en el último escalón de la casa del Puerto, madrugada del lunes 20, con la nota en el teléfono) |
+| Pedro Freire | cap-02, escena 4 (arriba, parado frente al ropero vacío de la casa del Puerto, madrugada del lunes 20, con la nota en el teléfono) |
 | Malena Freire | cap-02, escena 4 (la llamada desde el auto, domingo 19 a la noche) |
 | Javier Freire | cap-02, escena 3 (el *deck*, la foto de Amparo contra la manta) |
 | Rosa Benítez y su cuaderno | cap-02, escena 3 (el *deck*) |
 | la administradora de Los Tilos | cap-02, escena 1 |
-| el hombre de la escalera (Ibarra) | cap-02, escena 4 (se va por la medianera; un motor en la cortada) |
+| el hombre de la escalera (Ibarra) | cap-02, escena 4 (una sombra que pasa la medianera; la puerta de un auto en la cortada) |
 | Olaciregui | cap-02 (nombre en el teléfono; «el padrino») |
 | el recibo de 1945 | cap-02, escena 4 (en la campera de Pedro) |
 | la astilla en el pañuelo anudado | cap-02, escena 4 (en la campera de Pedro) |
@@ -143,7 +143,7 @@ Capítulos desde el último respiro: 0 («Afirmativo.» y la risa de Malena; «*
 ## Apertura y cierre
 
 - **Apertura:** en documento (el «SEGUNDO AVISO» en fragmentos).
-- **Cierre:** decisión, el acto de leer: «La investigadora a cargo se llamaba Lucía Etchart.»
+- **Cierre:** decisión, el acto de buscar y leer: «Se llamaba Lucía Etchart.»
 
 ## AJUSTA (para las fichas futuras)
 
@@ -166,12 +166,13 @@ Sobre v6. Retoma los AJUSTA de `borradores/parte-1/cap-02-v3-continuidad.md`, qu
 - **A-15. Malena llegó antes que Pedro** y lo esperaba en el escalón de la vereda; no hay micro de la noche en página. La cronología del domingo 19 sirve.
 - **A-16. Pedro trabó la puerta de calle con una silla y cerró con llave la del patio**, guardándose la llave: el intruso tenía otra. Cap-04 (cambio del cilindro) parte de ahí.
 - **A-17 (recierre sobre v9, 2026-11-23). Sale *Después, Malena.*** En la vereda, Pedro dice «—Después.» una vez y, a «Pa. Es sobre la Base.», «—Tengo la casa entera, Malena.». La nota de P-050 en `ledger.md` ya cita la frase nueva (no es ancla). Ninguna ficha ni foto posterior cita *Después, Malena* (la coincidencia en `escaleta/parte-3/cap-20.md` es narración de la ficha). Las fotos de cap-03 en adelante no se tocan: nada de lo que dan por hecho cambia.
+- **A-18 (recierre sobre v15, beta, 2026-11-24). La escalera y la pausa cambian de forma, no de hechos.** (a) Pedro va en medias (no descalzo); el otro le entra con el hombro en el esternón, Pedro le agarra una manga y cae arrastrado de cabeza (no ruedan juntos); le engancha el tobillo (no le patea la rodilla) y el hombre no cae; ninguna lesión del intruso queda en página. (b) El hombre «se quedó firme, con la vista en un punto por encima de su cabeza»: ya no junta los talones ni pone los pulgares en la costura, y Pedro no razona que es un suboficial con una orden. Cap-04 («Suboficial, por cómo se para.»), cap-05 («Un suboficial, guantes de cuero.») y cap-07 («Esta vez no se cuadró.») se sostienen sobre la postura firme; si una revisión de cap-07 lo toca, que el contraste sea con «se quedó firme». (c) No hay motor: una sombra pasa la medianera y se cierra sin golpe la puerta de un auto en la cortada. (d) La cuenta («Nadie de la Armada se había acordado de esa lata en ochenta años.» … «Ahí paró la cuenta.») ocurre arriba, frente al ropero vacío; cap-04 la recuerda «al pie de la escalera»: diferencia menor, para la próxima revisión de cap-04. (e) Pedro no lee la nota entera: baja hasta el párrafo de la investigadora. Lo que sabe (el nombre de Lucía, el lote, el remito, que le cortó a Malena) no cambia: A-7 sigue valiendo. (f) Anclas nuevas en el ledger: P-041 «Usted viene siempre el domingo.», P-079 «el pelo gris cortado al ras, guantes de cuero», P-141 «se quedó firme, con la vista en un punto por encima de su cabeza», P-152 «Nadie de la Armada se había acordado de esa lata en ochenta años.». Las fotos de cap-03 en adelante no se tocan.
 - **Cronología y glosario, al recierre:** las filas de cap-02 en `biblia/cronologia.md` ya llevan A-1 (la fila de diciembre de 2025 queda como NO ESTÁ EN PÁGINA), A-2, A-4, A-5, A-9, A-11, A-15 y A-16, con «cap-02» en la columna capítulo. Batán entra al glosario.
 
 ## Para el próximo capítulo
 
 - Cap-03 (Lucía, Bariloche, lunes 20/4): nadie del lado de Lucía sabe nada de cap-02. Pedro sabe su nombre desde la madrugada del lunes 20; la llamada que ella corta (P-154) puede contar con eso.
-- Pedro queda sentado en el último escalón de la casa del Puerto, de madrugada, con el hombro y la palma lastimados, el recibo y la astilla en la campera. Cap-04 lo retoma el lunes 20 al amanecer.
+- Pedro queda arriba, frente al ropero vacío de la casa del Puerto, de madrugada, con el hombro y la palma lastimados, el recibo y la astilla en la campera. Cap-04 lo retoma el lunes 20 al amanecer.
 - La lata está en el ropero de Javier en Los Tilos; la Custodia no lo sabe.
 - No repetir las imágenes de `resumenes/cap-00.md`, `resumenes/cap-01.md` ni `resumenes/cap-02.md`.
-- Anclas de cap-02 en el ledger, cotejadas con v6 y de nuevo con v9 el 2026-11-23 (`libro.py siembras`: 0 perdidas; las 4 sin ancla del libro, P-517, P-518, P-520 y P-521, no son de cap-02): P-003, P-005, P-006, P-007, P-008, P-011, P-012, P-039, P-040, P-041, P-050, P-056, P-061, P-063, P-079, P-081, P-084, P-095, P-115, P-116 (PAGADA), P-134, P-140, P-141, P-144, P-152, P-153, P-159. Progreso previo de P-049 (el velorio) anotado.
+- Anclas de cap-02 en el ledger, cotejadas con v6, con v9 el 2026-11-23 y con v15 el 2026-11-24 (`libro.py siembras`: 0 perdidas, 0 sin ancla; en v15 se rehicieron P-041, P-079, P-141 y P-152, A-18): P-003, P-005, P-006, P-007, P-008, P-011, P-012, P-039, P-040, P-041, P-050, P-056, P-061, P-063, P-079, P-081, P-084, P-095, P-115, P-116 (PAGADA), P-134, P-140, P-141, P-144, P-152, P-153, P-159. Progreso previo de P-049 (el velorio) anotado.

@@ -467,3 +467,6 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-11-24 22:05 · cap-99: cerrado con v20 (2231 palabras)
 - 2026-11-24 22:19 · cap-12: cerrado con v20 (1943 palabras)
 - 2026-11-24 22:33 · cap-38: cerrado con v22 (2235 palabras)
+- 2026-11-24 22:51 · cap-02: cerrado con v15 (2948 palabras)
+- 2026-11-24 22:56 · cap-02: cerrado-con-pendientes después de dos vueltas de corrección (2 en informes/pendientes.md)
+- 2026-11-24 22:56 · cap-02: los pendientes no se resolvieron con una corrección; pasan al plan

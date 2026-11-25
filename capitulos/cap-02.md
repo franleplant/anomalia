@@ -46,7 +46,7 @@ Lo tenía en la guantera desde el día de la internación. Firmó el compromiso 
 
 En el pasillo lo esperaba Rosa, frente a la puerta de la pieza de su padre, con el cuaderno de tapa azul contra el pecho y la birome verde enganchada en la tapa.
 
-—Mi hijo. Venga un momento.
+—Mi hijo. Venga.
 
 —Estoy apurado, Rosa.
 
@@ -72,9 +72,7 @@ Pedro miró la puerta de la pieza. Estaba entornada; adentro estaba la tele pren
 
 —Mañana vengo.
 
-—Mañana es domingo. Viene siempre el domingo.
-
-—Por eso.
+—Usted viene siempre el domingo.
 
 Rosa cerró el cuaderno y dijo algo en guaraní, bajo, que no era para él.
 
@@ -228,7 +226,7 @@ Pedro puso la lata sobre la mesa de plástico, sacó la tapa y la apoyó al lado
 
 —¿Qué es esto, papá?
 
-Su padre bajó los ojos. Agarró la punta del pañuelo con dos dedos, la pasó por encima de la astilla hasta taparla entera y apoyó la mano abierta arriba, firme.
+Su padre agarró la punta del pañuelo con dos dedos, la pasó por encima de la astilla hasta taparla entera y apoyó la mano abierta arriba, firme.
 
 —*Nicht ansehen*.
 
@@ -252,7 +250,7 @@ Para agarrar la foto con las dos manos, levantó la que tenía sobre el pañuelo
 
 —*Carallo* —dijo su padre, con la foto en el pecho.
 
-Rosa se tapó la boca con el cuaderno.
+Rosa lo anotó.
 
 —Déjela en el ropero de él, mi hijo —dijo Rosa—. Con sus cosas.
 
@@ -278,28 +276,28 @@ Lo despertó un crujido arriba: la tabla floja, delante del ropero. Sonaba así 
 
 Tenía frío en la cara. La puerta del patio estaba abierta un palmo. Para llegar a la escalera, el que estaba arriba había pasado al lado de su silla, en la oscuridad, y había ido derecho.
 
-Pedro se sacó los zapatos y se paró al pie de la escalera, de espaldas a la pared, con el patio abierto a su izquierda. Contra el techo del pasillo de arriba iba y venía el reflejo de una linterna. Encendió la del teléfono y alumbró la escalera.
+Pedro dejó los zapatos debajo de la silla y cruzó la cocina en medias hasta el primer escalón. Contra el techo del pasillo de arriba iba y venía el reflejo de una linterna. Pedro levantó el teléfono con la luz prendida, hacia los escalones de arriba.
 
 —El que esté arriba, que baje.
 
-El reflejo se apagó. Pedro subió. A mitad de camino oyó los pasos, rápidos. El otro bajaba a ciegas y a la carrera. Pedro se plantó en el medio. Un antebrazo le dio de lleno en el pecho y lo aplastó contra la medianera. El revoque le raspó la nuca. El otro ya pasaba. Pedro le agarró la campera con las dos manos y no la soltó, y rodaron juntos escalera abajo.
+El reflejo se apagó. Pedro subió. A mitad de camino oyó los pasos, rápidos. El otro bajaba a ciegas y a la carrera. Pedro se plantó en el medio. El hombro del otro le entró en el esternón y le sacó el aire. Pedro dio de espaldas contra la pared. El revoque le raspó la nuca. El otro ya pasaba. Pedro alcanzó a cerrar los dedos en una manga, y el peso del otro se lo llevó detrás, de cabeza, hasta el pie de la escalera.
 
-Pegó con el hombro en las baldosas. El teléfono se le fue de la mano y patinó hasta la pared. El otro se levantó primero. Desde el piso, Pedro le pateó la rodilla. Le dio de costado. El hombre resopló y siguió de pie.
+Pegó con el hombro en las baldosas. El teléfono se le fue de la mano y patinó hasta la pared. Cuando Pedro buscó apoyo, el otro ya estaba parado. Pedro le enganchó el tobillo con el pie y tiró. El hombre trastabilló, resopló y no cayó.
 
-El teléfono había quedado con la linterna para arriba, y la luz le dio en la cara desde abajo. Era un hombre de su edad, de pelo gris cortado al ras, con la cara ancha. Tenía guantes de cuero. Juntó los talones y bajó los brazos, los pulgares sobre la costura del pantalón.
+El teléfono había quedado con la linterna para arriba, y la luz le dio en la cara desde abajo: la cara ancha, el pelo gris cortado al ras, guantes de cuero. Tendría su edad. Dio un paso atrás, fuera del alcance de Pedro, y se quedó firme, con la vista en un punto por encima de su cabeza.
 
 —Disculpe, capitán.
 
-El hombre se fue por el patio. Pedro se levantó y lo siguió en medias por el pasto helado. Cuando llegó al fondo, el hombre ya estaba del otro lado de la medianera. En la cortada arrancó un motor. Lo oyó alejarse hasta la esquina y doblar.
+El hombre se fue por el patio. Pedro se levantó y lo siguió en medias por el pasto helado. Llegó al fondo a tiempo de ver una sombra pasar por arriba de la medianera. Del otro lado, en la cortada, se cerró sin golpe la puerta de un auto. Lo oyó alejarse hasta la esquina y doblar.
 
 Volvió con la palma derecha despellejada y el hombro que no le dejaba levantar el brazo. Alumbró la cerradura del patio. El cilindro estaba entero, sin una marca, y la lengüeta entraba y salía. El hombre había abierto con llave.
 
 Subió. La puerta del ropero estaba abierta, y el estante de arriba seguía vacío desde la mañana. El pañuelo con su nudo y el papel doblado en cuatro seguían en la campera.
 
-Capitán. Un ladrón le habría dicho señor, o nada. Este le había dado el grado a oscuras y se había cuadrado como los suboficiales viejos. Un suboficial que entra de noche a la casa de un oficial lleva una orden, y el que se la había dado sabía que arriba del ropero había una lata. Ochenta años sin que nadie de la Armada preguntara por esa lata, y la venían a buscar a días de que la casa cambiara de dueño. ¿Quién sabía que la vendía? La administradora. La inmobiliaria. Malena.
+Nadie de la Armada se había acordado de esa lata en ochenta años. Se acordaban ahora, con la casa a punto de venderse. ¿Quién sabía que la vendía? La administradora. La inmobiliaria. Malena.
 
 Ahí paró la cuenta.
 
-La guardia de la Base estaba entre los favoritos del teléfono, debajo de Malena. Pensó en cómo sonaría el parte leído en la guardia. Guardó el teléfono. Lo volvió a sacar, se sentó en el último escalón y escribió en el buscador el nombre de la revista de su hija.
+La guardia de la Base estaba entre los favoritos del teléfono, debajo de Malena. Pensó en cómo sonaría el parte leído en la guardia. Guardó el teléfono. Lo volvió a sacar y, parado frente al ropero vacío, buscó la revista de su hija. La nota de esa mañana estaba arriba de todo. Bajó hasta el párrafo de la investigadora.
 
-Leyó la nota entera. La investigadora a cargo se llamaba Lucía Etchart.
+Se llamaba Lucía Etchart.
