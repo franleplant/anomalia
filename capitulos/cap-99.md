@@ -100,7 +100,7 @@ Dejó la caja sobre la mesa, al lado de la torta. Rosa no tocó la caja y le hab
 
 —Hoy no, mi hijo.
 
-Javier había visto entrar a Abigail y no había pasado nada. Miraba la puerta detrás de ella. Cuando entró un enfermero con la bandeja de los remedios, Javier dejó la cuchara y lo siguió con la cabeza hasta la otra puerta, y recién entonces volvió a la torta.
+Javier había visto entrar a Abigail y no había pasado nada. Cuando entró un enfermero con la bandeja de los remedios, Javier dejó la cuchara y lo siguió con la cabeza hasta la otra puerta, y recién entonces volvió a la torta.
 
 Abigail no se sentó. Esperaba a Lucía sin decir a qué venía, y Lucía no le preguntó. Tenía en el bolso, el que le había dado a Malena en la puerta, el sobre con las fotocopias del cuaderno de Rosa. Si lo sacaba, la pregunta siguiente era la otra. Y el nombre lo diría mal. Lo había oído una vez, adentro, en septiembre, y no sabía hacer esos sonidos con la boca.
 
@@ -114,7 +114,7 @@ Entonces Abigail volvió. Se paró al lado de la silla, junto a Javier, sin sent
 
 Del otro lado contestó una voz de mujer vieja, lenta, con el ruido de una casa de noche atrás. Para Lucía eran clics secos y separados, cada uno con su silencio, como un contador con poca cuenta. Entendió una sola palabra en el medio, porque era un nombre que conocía: Abigail.
 
-Javier miró a Abigail desde abajo, con la cuchara quieta en el plato, y dijo la palabra, con la voz finita de un chico que llama a quien lo cuida.
+Javier, con la cuchara quieta en el plato, dijo la palabra, con la voz finita de un chico que llama a quien lo cuida.
 
 —Acá estoy, mi hijo —dijo Rosa, que fue la primera en darse vuelta, y se agachó hacia él.
 
@@ -128,11 +128,11 @@ Preguntó despacio, para que Malena lo pasara: si alguien le había dicho esa pa
 
 —Tráigalo, Rosa.
 
-Rosa fue a la guardia y volvió con un cuaderno de tapa azul igual al otro, ya lleno, con las hojas abombadas de tanta birome. Era el del año pasado. Lo abrió sobre la mesa y fue para atrás, buscando marzo. En octubre se detuvo un segundo y siguió. Lucía, que estaba al lado, alcanzó a leer el renglón de costado, en verde:
+Rosa fue a la guardia y volvió con un cuaderno de tapa azul igual al otro, ya lleno, con las hojas abombadas de tanta birome. Era el del año pasado. Lo abrió sobre la mesa y fue para atrás, buscando marzo. En octubre se detuvo un segundo y pasó la hoja. Lucía, que estaba al lado, alcanzó a leer el renglón de costado, en verde:
 
 «11/10, 13.30. Vino la doctora. Le hizo la venia. Comió todo».
 
-Rosa llegó a marzo y dejó el cuaderno abierto entre la torta y los dátiles. Puso el dedo en el renglón:
+Rosa llegó a marzo y dejó el cuaderno abierto entre la torta y los dátiles. El renglón era este:
 
 «28/3, 03.40. Hizo un ruido con la lengua, como para llamar a un caballo. Lo repitió tres veces. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo».
 
@@ -168,7 +168,7 @@ Malena tradujo eso también. Abigail no preguntó nada sobre Vogel. Repitió el 
 
 Malena empezó a traducir y se calló a la mitad. Lucía había entendido.
 
-El único vivo que la había visto de frente tenía cien años y miraba la puerta. Pedro miraba a Lucía, como en la cabaña antes de cada sesión.
+El único vivo que la había visto de frente tenía cien años. Pedro miraba a Lucía, como en la cabaña antes de cada sesión.
 
 En esa sala la única que tenía con qué era ella.
 

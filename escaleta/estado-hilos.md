@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-99
 
-Foto del estado del libro **después de cap-99** («Cien años», epílogo; escena 1, Abigail, en Keetmanshoop, una tarde de noviembre de 2026; escena 2, Lucía, en Los Tilos, el martes 2 de marzo de 2027), sobre el texto cerrado en `capitulos/cap-99.md` (**v14**, igual a `borradores/epilogo/cap-99-v14.md` y a v13; cerrado con pendientes: `cap-99-v14-mecanico.md`, CORREGIR 5, en `informes/pendientes.md`). **Recierre de la alfa (2026-11-24)**: v9 aplica el ítem 40 de `informes/plan-revision.md` (sale el andamio del grado, la cuenta de R20, «Entonces allá» y la hipótesis de R7; la nota de Windhoek traduce solo lo ya dicho en página); v11 y v13 son correcciones sin juez (miradas de pausa; «miraba la puerta» una vez menos). Última revisión de continuidad: `borradores/epilogo/cap-99-v9-continuidad.md` (BLOQUEANTES: 0, AJUSTA: 3). Fechas en página: «la luz blanca de las tres de la tarde» (escena 1, sin día ni pueblo; la ficha dice sábado 14/11 en Keetmanshoop), «en diciembre», «al calor del último martes de la temporada», «a las cinco menos cuarto», «2/3, 17.20». Cap-99 es el último capítulo en orden de lectura y está cerrado: esta foto se copia a `escaleta/estado-hilos.md`. Es la foto del final del libro.
+Foto del estado del libro **después de cap-99** («Cien años», epílogo; escena 1, Abigail, en Keetmanshoop, una tarde de noviembre de 2026; escena 2, Lucía, en Los Tilos, el martes 2 de marzo de 2027), sobre el texto cerrado en `capitulos/cap-99.md` (**v20**, igual a `borradores/epilogo/cap-99-v20.md`; `cap-99-v20-mecanico.md`, CORREGIR 0: el pendiente de `cap-99-v14-mecanico.md` en `informes/pendientes.md` queda atendido). **Recierre de la beta (2026-11-24)**: v15 a v20 son correcciones sin juez sobre v14 (v15: salen ‹Miraba la puerta detrás de ella.›, ‹miró a Abigail desde abajo›, ‹y miraba la puerta› y ‹Puso el dedo en el renglón:›, que pasa a «El renglón era este:»; v19: «En octubre se detuvo un segundo y pasó la hoja.»; v16, v17, v18 y v20, forma). Ninguna ancla del ledger cambia. Última revisión de continuidad: `borradores/epilogo/cap-99-v15-continuidad.md` (BLOQUEANTES: 0, AJUSTA: 2). **Recierre de la alfa (2026-11-24)**: v9 aplica el ítem 40 de `informes/plan-revision.md` (sale el andamio del grado, la cuenta de R20, «Entonces allá» y la hipótesis de R7; la nota de Windhoek traduce solo lo ya dicho en página); v11 y v13 son correcciones sin juez (miradas de pausa; ‹miraba la puerta› una vez menos). Revisión de continuidad de esa vuelta: `borradores/epilogo/cap-99-v9-continuidad.md` (BLOQUEANTES: 0, AJUSTA: 3). Fechas en página: «la luz blanca de las tres de la tarde» (escena 1, sin día ni pueblo; la ficha dice sábado 14/11 en Keetmanshoop), «en diciembre», «al calor del último martes de la temporada», «a las cinco menos cuarto», «2/3, 17.20». Cap-99 es el último capítulo en orden de lectura y está cerrado: esta foto se copia a `escaleta/estado-hilos.md`. Es la foto del final del libro.
 
 ## Hilos
 
@@ -20,7 +20,7 @@ Foto del estado del libro **después de cap-99** («Cien años», epílogo; esce
 | H-12 Hanna y los nombres | Cerrado (sin nombrar) | — |
 | H-13 La ley | **Abierta a propósito**: la causa sigue («¿El juzgado te dejó venir?», «Lo que no puedo es salir del país.»), sin resultado inventado. Quién se queda con el núcleo ya no se plantea en el epílogo: queda abierta desde cap-38 (AJUSTA A-1 de v9; `historia-secreta.md` §5, punto 6, sin alinear todavía) | 0 |
 | H-14 La mujer de la bahía | **Se cierra (RV-11 entera)**: el nombre tiene familia, grafía y fecha; Javier lo dice; Abigail lo escribe en el cuaderno de Rosa; Lucía confiesa Vogel y las SS. Queda abierta, sin ID, la cara | — |
-| H-15 La guardia | Cerrado; eco: la venia al enfermero | — |
+| H-15 La guardia | Cerrado; eco: «Sin novedad, señor»; Javier sigue con la cabeza al enfermero de los remedios (sin venia en página). La guardia ante la puerta salió en v15 (A-1 de v15) | — |
 | H-16 Los epígrafes | `epigrafes/parte-5.md` escrito (el de cap-99: el registro de la sesión de septiembre). En página, el registro de Lucía de octubre: «26°38′S 15°09′E. 1906. Un nombre» | — |
 
 ## Facciones
@@ -44,7 +44,7 @@ Foto del estado del libro **después de cap-99** («Cien años», epílogo; esce
 | Lucía Etchart | **Cierra**: deja de callar lo que vio y lo que sabía desde octubre; acerca la llamada a la silla («Acá.»); ante la pregunta de la cara no contesta y no desata el pañuelo | Cerrado: la tentación queda en la mano |
 | Pedro Freire | **Cierra**: los cien años de su padre; paga de pie; da el sí con «—Tráigalo, Rosa.» (réplica sin atribución, por el usted suya); mira a Lucía «como en la cabaña antes de cada sesión» | Cerrado |
 | Malena Freire | El puente: le escribió a Abigail sin permiso y lo confiesa; traduce, y deja de traducir cuando Lucía ya entendió | Cerrada |
-| Javier Freire | **Cierra**: dice el nombre, a la mujer que lo cuidaba, a cien años | Cerrado |
+| Javier Freire | **Cierra**: dice el nombre al oír los chasquidos del altavoz, «con la cuchara quieta en el plato», a cien años; ya no mira a Abigail ni la puerta en página (A-1 de v15) | Cerrado |
 | Rosa Benítez | **Cierra**: trae el cuaderno, presta la birome verde, «Eso es lo que dice.», anota la hora | Cerrada (R-16) |
 | Abigail Boois | Recibe el nombre; cumple las dos condiciones de la abuela; lo escribe ella; pregunta por la cara y no tiene respuesta | Cerrada en la pregunta |
 | la abuela de Abigail | Pasa el nombre; oye a Javier; «Dice que lo escriba yo»; corta primero | Cerrada |
@@ -85,9 +85,9 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-38 s
 | grabación | Malena con la grabación apagada | eco |
 | memoria | la hermana chica, una mujer por generación; «La cara no la tenemos»; el cuaderno de 2026 | **se paga** |
 | silencio | «No se escribe y no se manda»; Lucía que calla desde octubre y lo dice; nadie contesta la pregunta de la cara | se paga y vuelve a cargarse en la última línea |
-| guardia | la venia al enfermero; «Sin novedad, señor» | eco, cerrado |
+| guardia | «Sin novedad, señor»; Javier sigue con la cabeza al enfermero hasta la otra puerta (sin venia) | eco, cerrado |
 | relojes | «2/3, 17.20»; las horas del cuaderno; el teléfono que se recalienta | se paga |
-| manos | la derecha de Pedro «cerrada a medias»; «Puso el dedo en el renglón»; la birome de mano en mano; la mano en el bolsillo | **decimoquinto capítulo seguido**; la foto de cap-38 pedía solo la mano sobre la tela; las otras son trama (N-8 de v5, N-2 de v9; `cap-99-v14-mecanico.md` marca «Puso el dedo en el renglón») |
+| manos | la derecha de Pedro «cerrada a medias»; la birome de mano en mano; la mano en el bolsillo | **decimoquinto capítulo seguido**; la foto de cap-38 pedía solo la mano sobre la tela; las otras son trama (N-8 de v5, N-2 de v9). El dedo en el renglón salió en v15 |
 | papeles | el cuaderno lleno de 2026; la nota de Windhoek; el recibo; el sobre de fotocopias sin salir del bolso | se paga |
 | comida | la torta con un cien; los dátiles; los porotos de la abuela; «Comió todo» | respiro |
 
@@ -129,7 +129,7 @@ Abigail **empuja** en la escena 1 (escribe a Malena, cumple las condiciones). Lu
 | Lucía Etchart | cap-99 (sala común de Los Tilos, la mano en el bolsillo) |
 | Pedro Freire | cap-99 (en la mesa, mirándola) |
 | Malena Freire | cap-99 (traduce) |
-| Javier Freire | cap-99 (en su silla, «tenía cien años y miraba la puerta») |
+| Javier Freire | cap-99 (en su silla, de vuelta a la torta; «El único vivo que la había visto de frente tenía cien años.») |
 | Rosa Benítez | cap-99 (cierra el cuaderno) |
 | Abigail Boois | cap-99 (de pie al lado de la silla vacía) |
 | la abuela de Abigail | cap-99 (corta primero) |
@@ -158,14 +158,15 @@ Capítulos desde el último respiro: 0 (la fiesta).
 
 De `borradores/epilogo/cap-99-v1-continuidad.md`, v3 y v5 (registradas en `decisiones.md`, 2026-11-22, *cap-99 (epílogo), deriva de v1*) y de `cap-99-v9-continuidad.md` (AJUSTA 3, ninguna ROMPE). No hay capítulos después: ninguna foto posterior que corregir.
 
-- **A-1 de v9, sin entrada en `decisiones.md` todavía (arquitecto).** El epílogo ya no abre quién se queda con el núcleo: salen «Entonces allá», Lüderitz más hondo, el reclamo de Namibia y la hipótesis de R7. Lo contradicen `historia-secreta.md` §5 punto 6 (‹la pregunta que abre el epílogo›), `final.md` §11 y la ficha (Objetivo, beat 11, NECESARIO 3, Reglas R7/R8). Lo pide la LC del ítem 40. Hay que registrarlo y alinear esos tres.
-- **A-2 y A-3 de v9: hechos en este recierre.** Ledger: P-009, P-011, P-045, P-046, P-056, P-070, P-505, P-506 y P-206 con citas de v14; P-035 deja de nombrar cap-99 en el pago (sigue PAGADA por cap-37); P-206, pago implícito («Después fue oficial de las SS.»). `quien-sabe-que.md`: la fila de Abigail sobre el testimonio sigue la nota nueva; la de Lucía en octubre, con el orden memo → registro; salen las dos filas de Lüderitz y el reclamo (Lucía, Pedro). Cronología: octubre (orden nuevo), 16:45 (sin venia), 17:20 (sin «Entonces allá»), 1944 (la unión con el uniforme, implícita). Glosario: «Keetmanshoop» y «Lüderitz» sin aparición en página.
+- **A-1 de v9, registrada en `decisiones.md` (2026-11-24, *cap-99 (epílogo), deriva de `cap-99-v9-continuidad.md`*).** El epílogo ya no abre quién se queda con el núcleo: salen «Entonces allá», Lüderitz más hondo, el reclamo de Namibia y la hipótesis de R7. Lo contradicen `historia-secreta.md` §5 punto 6 (‹la pregunta que abre el epílogo›), `final.md` §11 y la ficha (Objetivo, beat 11, NECESARIO 3, Reglas R7/R8). Lo pide la LC del ítem 40. Registrado; la alineación de esos tres es del arquitecto.
+- **A-2 y A-3 de v9: hechos en el recierre de la alfa sobre v14.** Ledger: P-009, P-011, P-045, P-046, P-056, P-070, P-505, P-506 y P-206 con citas de v14; P-035 deja de nombrar cap-99 en el pago (sigue PAGADA por cap-37); P-206, pago implícito («Después fue oficial de las SS.»). `quien-sabe-que.md`: la fila de Abigail sobre el testimonio sigue la nota nueva; la de Lucía en octubre, con el orden memo → registro; salen las dos filas de Lüderitz y el reclamo (Lucía, Pedro). Cronología: octubre (orden nuevo), 16:45 (sin venia), 17:20 (sin «Entonces allá»), 1944 (la unión con el uniforme, implícita). Glosario: «Keetmanshoop» y «Lüderitz» sin aparición en página.
 - **A-1 de v5 (sigue).** La fuente de octubre es «las fotocopias de Malena», no la bitácora; en página solo «Vogel». Ahora la página no dice de dónde saca Lucía el grado de SS (lo sabe; el lector lo tiene de cap-19, cap-26 y el epígrafe de cap-31).
 - **A-2 de v5 (sigue).** La cuota de febrero (P-081, P-194): Pedro paga de pie, con recibo.
 - **R7 (sigue):** «En esa sala la única que tenía con qué era ella.»
-- **«—Tráigalo, Rosa.»** queda sin atribución después de «Rosa no se movió.»; por el usted y el arco es de Pedro. NOTA para la gamma, no bloqueante.
+- **«—Tráigalo, Rosa.»** queda sin atribución después de «Rosa no se movió.»; por el usted y el arco es de Pedro. Ahora es **A-2 de v15**: la ficha (beat 8, R-03) pide el permiso de Pedro en página. Sugerencia sin juez: ‹—Tráigalo, Rosa —dijo Pedro.›, o que la ficha siga a la página (arquitecto o editor-estilo).
+- **A-1 de v15 (nueva, beta).** Las tres miradas de Javier que fijan `final.md` §11 (escena 2) y la ficha (beats 6, 7, 10 y 12; R-03) ya no están en página: ni la puerta detrás de Abigail, ni la palabra dicha mirando a Abigail, ni ‹tenía cien años y mira la puerta›. No rompe ningún hecho: lo que dispara la palabra (el sonido, `lugares.md` §13) sigue legible por el orden de los párrafos. Se pierde la guardia de Javier ante la puerta. Decide el arquitecto o el editor-estilo: vuelve una mirada (la de la palabra a Abigail) o `final.md` §11 y la ficha siguen a la página.
 - **Notas que siguen en el texto cerrado** (no bloqueantes): N-3 de v5 («El único vivo que la había visto de frente», deducción de Lucía dada como hecho), N-4 (el teléfono de Abigail; la abuela en «el banco de la cocina» con Abigail en la galería), N-5 (el cuaderno de este año en el bolsillo del uniforme; cap-36 y cap-38 lo ponen en la cartera), N-7 («un signo de admiración sin el punto» se lee como ǀ y no como ǃ). N-6 de v5 («se había vivido en Lüderitz») ya no aplica: salió. N-1 de v9: la resolución de la jueza en la escena 1 queda sin uso en el capítulo.
-- **Ledger** (estado tras el recierre): **pagadas** P-009, P-010, P-011 (última línea), P-045, P-046, P-056, P-070, P-097, P-133 (PF-13 desarmada), P-206, P-504, P-505, P-506, P-509 y P-512; ecos en P-081 y P-194. P-035 ya no tiene consecuencia en cap-99. **Sin toque, siguen ABIERTAS**: P-124 (el equipo del bote) y P-203 (la aritmética de la rendición), para la auditoría del libro. Cap-99 no siembra nada con ID.
+- **Ledger** (estado tras el recierre de la beta, v20; notas nuevas en P-010, P-056 y P-097, sin cambio de estado ni de anclas): **pagadas** P-009, P-010, P-011 (última línea), P-045, P-046, P-056, P-070, P-097, P-133 (PF-13 desarmada), P-206, P-504, P-505, P-506, P-509 y P-512; ecos en P-081 y P-194. P-035 ya no tiene consecuencia en cap-99. **Sin toque, siguen ABIERTAS**: P-124 (el equipo del bote) y P-203 (la aritmética de la rendición), para la auditoría del libro. Cap-99 no siembra nada con ID.
 
 ## Para el próximo capítulo
 

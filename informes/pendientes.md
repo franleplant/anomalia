@@ -95,7 +95,7 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-30: siembra perdida: P-049 · cerrado-con-pendientes
 - cap-33: CORREGIR sin resolver (10, ver borradores/parte-5/cap-33-v18-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-34: CORREGIR sin resolver (2, ver borradores/parte-5/cap-34-v16-mecanico.md) · cerrado-con-pendientes · RESUELTO
-- cap-99: CORREGIR sin resolver (5, ver borradores/epilogo/cap-99-v14-mecanico.md) · cerrado-con-pendientes
+- cap-99: CORREGIR sin resolver (5, ver borradores/epilogo/cap-99-v14-mecanico.md) · cerrado-con-pendientes · RESUELTO
 - cap-12: verificación de la alfa, ALTA 1 (informes/estructura-verificacion.md §2): la pick-up gris estacionada a media cuadra de la vereda de Iriarte al salir del garaje, sin «de culata»; Pedro anota la patente en la libreta sin decir nada. Una o dos frases, unas 40 palabras. Es la siembra que cobra el capítulo siguiente. · trama, sin juez
 - cap-38: verificación de la alfa, ALTA 2: sale el párrafo del domingo 11 en Los Tilos (lo cobra el epílogo) y el despertar nombra a Pedro: «Pedro se despertó con luz de día.». El último renglón de la Parte es de Pedro. Continuidad recoteja los pagos que se apoyaban en ese párrafo. · trama, sin juez
 - cap-02: verificación de la alfa, ALTA 3: salen el párrafo que explica la escalera (de «Capitán. Un ladrón le habría dicho señor, o nada.» a «había una lata»), «Ahí paró la cuenta.» y «—Por eso.». La escena ya lo muestra con «Disculpe, capitán». · trama, sin juez
