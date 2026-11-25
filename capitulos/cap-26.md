@@ -60,7 +60,7 @@ Kreimer dio un paso hacia el escritorio. —Lucía. Eso no le sirve a nadie.
 
 —¿A mi papá también?
 
-Kreimer se sacó los anteojos y los limpió con el borde del pulóver, una lente y la otra. —Cuando yo entré al Centro, tu padre ya tenía la llave de la sala, y los sábados, cuando el pabellón quedaba vacío, nos dejaba a los nuevos mirarlo calibrar con una paciencia que después no encontré en nadie.
+—Cuando yo entré al Centro, tu padre ya tenía la llave de la sala, y los sábados, cuando el pabellón quedaba vacío, nos dejaba a los nuevos mirarlo calibrar con una paciencia que después no encontré en nadie.
 
 Lucía giró el cronómetro sobre el escritorio hasta dejarle la esfera de frente. Iba por los doce minutos.
 
@@ -170,15 +170,11 @@ Llegaron a julio pasada la medianoche. En la entrada de la noche de la costa, De
 
 —*Wer einen Mann sucht, sucht keine Kiste*. —Levantó la vista—. Lo dice el pasajero. En la torre, mirando la costa.
 
-Pedro se levantó, fue hasta el medio de la mesa y le pidió a Dekker las carbónicas con la mano abierta. Las fue poniendo en fila sobre el hule, por fecha, de izquierda a derecha. Iban de agosto de 1945 a diciembre de 1952, casi una por mes. Agosto de 1945, noviembre de 1949 y noviembre de 1952 tenían varias, a veces dos del mismo día. La última de noviembre decía «URGENTE» arriba, a máquina. Lucía levantó una de 1949 y leyó en voz alta el renglón del medio:
+Pedro se levantó, fue hasta el medio de la mesa y le pidió a Dekker las carbónicas con la mano abierta. Las fue poniendo en fila sobre el hule, por fecha, de izquierda a derecha. Iban de agosto de 1945 a diciembre de 1952. Agosto de 1945, noviembre de 1949 y noviembre de 1952 tenían varias. Lucía levantó una de 1949 y leyó en voz alta el renglón del medio:
 
 —«Un cajón del largo de un ataúd, o algo más, cruzó el lago de noche en lancha, sin luces, y seis hombres lo subieron a la casa de Inalco. Son los muebles del Führer».
 
-Gastón, que para todo lo del *Führer* tenía un chiste, se sirvió agua, se la tomó entera y señaló la fila con el vaso. —Pará. Que los avisos caigan cuando se mueve la caja puede querer decir que el que avisaba sabía cuándo se movía la caja, nada más, y eso no dice que el otro no viniera, porque en Bariloche te venden los folletos de Inalco en cada kiosco.
-
-—Malena tiene once avisos de estos con el año tapado —dijo Pedro—. Estos tienen el año.
-
-Volvió a su punta y escribió en otra servilleta, despacio, sin tachar. La trajo al medio y la puso a la cabeza de la fila, a la izquierda de la carbónica de agosto.
+Pedro volvió a su punta y escribió en otra servilleta, despacio, sin tachar. La trajo al medio y la puso a la cabeza de la fila, a la izquierda de la carbónica de agosto.
 
 > San Antonio Este, 18 de julio de 1945.
 
@@ -186,7 +182,7 @@ Volvió a su punta y escribió en otra servilleta, despacio, sin tachar. La traj
 
 > Vigía: Marinero Javier Freire
 
-Lucía copió la servilleta en la planilla, arriba de todo, antes de la primera fecha de MARINO, y al margen puso «J. F.». Gastón dejó el vaso.
+Lucía copió la servilleta en la planilla, arriba de todo, antes de la primera fecha de MARINO, y al margen puso «J. F.».
 
 —En junio salteé una porque no entendía una palabra —dijo Dekker—. Ahora la entiendo. Es un nombre.
 
@@ -194,7 +190,7 @@ Lucía copió la servilleta en la planilla, arriba de todo, antes de la primera 
 
 —Lüderitzbucht —repitió Dekker, con el dedo sobre la palabra—. Es en Namibia. Entonces era África del Sudoeste alemana.
 
-Lucía buscó en la planilla de mayo la hoja del domingo 17, la de Los Tilos. Al lado del renglón de la isla estaban su «dunas y niebla: no cuadra» y el «¿Huemul?» de junio. Tachó el «¿Huemul?» con una raya.
+Lucía buscó en la planilla de mayo la hoja del domingo 17, la de Los Tilos. Al lado del renglón de la isla estaban su «dunas y niebla: no cuadra» y el «¿Huemul?» de junio. Tachó el «¿Huemul?» con una raya. Al margen, en la letra apretada de la planilla, anotó: «Bahía: no del casco, del pasajero. Muestra lo que trae el que toca, no solo lo que pasó al lado».
 
 Hacia las cuatro Pedro se levantó, hizo café en la cafetera de filtro de Facundo y apagó la luz grande. Quedó la lámpara colgada sobre la mesa. Fue con la taza hasta la ventana, que tenía las esquinas blancas de helada.
 
