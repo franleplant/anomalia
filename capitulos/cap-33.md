@@ -4,7 +4,7 @@
 
 Bajaba de la boca de tierra a los saltos por los tablones, y se plantó en la orilla al lado de Olaciregui. Lucía seguía al pie de la rampa, con el muchacho del buzo prendido de su manta. Pedro tenía el agua a la cintura y el brazo derecho estirado hasta el borde del casco. Alrededor de la muñeca el agua estaba quieta, y un poco más allá el lago seguía moviéndose. Caían copos grandes. Los que tocaban la parte quieta no hacían círculos. Lucía soltó al muchacho, sacó el cronómetro de su padre y lo apretó.
 
-—Nada de eslingas —dijo Pedro, sin darse vuelta. Hablaba alto y parejo, para toda la playa—. Es liso y está apoyado en el labio. Un tirón de costado y se va a lo hondo. El malacate no tiene cable y la rampa está rota. Esto se saca desde abajo, de día y con buzos.
+—Nada de eslingas —dijo Pedro, sin darse vuelta, alto y parejo, para toda la playa—. Es liso y está apoyado en el labio. Un tirón de costado y se va a lo hondo. El malacate no tiene cable y la rampa está rota. Esto se saca desde abajo, de día y con buzos.
 
 Los dos del malacate habían saltado de la barcaza y salían del agua por las piedras. Uno traía una faja naranja enrollada al hombro. El de los guantes le señaló el casco, y el hombre revoleó la faja desde la orilla. La faja pegó en la chapa, resbaló por la curva sin morder nada y cayó del otro lado. El casco se corrió un dedo hacia lo negro. Lucía vio bajar el hombro de Pedro con él, y volver a su lugar.
 
@@ -24,15 +24,17 @@ Malena se corrió un paso y giró el teléfono. Lucía bajó hasta la orilla y s
 
 —Soltalo, Pedrito.
 
-Olaciregui hablaba bajo, a dos pasos del agua, con una mano guardada en el abrigo. Lucía lo tenía de frente. A su lado, Kreimer estaba en cuclillas, con el portafolios abierto sobre las rodillas y una lapicera en la mano.
+Olaciregui hablaba bajo, a dos pasos del agua, con una mano guardada en el abrigo. Lucía lo tenía de frente. Kreimer estaba en cuclillas al lado, con el portafolios abierto sobre las rodillas y una lapicera en la mano.
 
 —Que se lo lleven los yanquis. En un depósito de Alabama no lo mira nadie. Ni una jueza.
 
-—*Captain, let it go.* —La voz de Caroline se le montó encima desde el agua, rápida y en inglés. La segunda lancha, la de Wade Meridian, se había arrimado, y la nieta de Pfister estaba en la proa, con los guantes puestos—. *We have a lab ready, and a clinic for you.*
+La segunda lancha, la de Wade Meridian, se había arrimado, y la nieta de Pfister estaba en la proa, con los guantes puestos. La voz de Caroline se le montó encima desde el agua, rápida y en inglés.
+
+—*Captain, let it go. We have a lab ready, and a clinic for you.*
 
 —Raúl Etchart, rehabilitado, sin ruido —siguió Olaciregui por debajo de ella—. Nadie preso. Osvaldo firma acá mismo.
 
-—Hermanos, no lo dejemos solo en el agua. —Entre las velas, Ismael se había levantado y hablaba al mismo tiempo, para los suyos y para el agua—. Bajemos juntos y pongámosle la palma todos a la vez, que para eso caminamos desde la senda con las velas encendidas, para el Descenso, para que nos reciba a todos juntos y no a uno solo en la punta de un cerro.
+—Hermanos, no lo dejemos solo en el agua —dijo Ismael, de pie entre las velas, para los suyos y para el agua al mismo tiempo—. Bajemos juntos y pongámosle la palma todos a la vez, que para eso caminamos desde la senda con las velas encendidas, para el Descenso, para que nos reciba a todos juntos y no a uno solo en la punta de un cerro.
 
 —Si se va al fondo, *my people* lo sacan en semanas —decía Caroline encima de él—, y lo llevamos a Huntsville.
 
@@ -56,7 +58,7 @@ Nadia, Gastón, Dekker y Facundo habían llegado a la orilla con las mantas. La 
 
 —En mayo era un kilo, un minuto, veinticinco. Esto es una tonelada despierta: diez por minuto. Una hora y cuarenta. Algo menos con el tiempo.
 
-—Todo ese tiempo mojados hasta la cintura, acostados en la nieve, sin temblar. —Nadia se había agachado sobre la mochila y sacaba bolsas de suero—. Dijimos que nadie tocaba.
+—Todo ese tiempo mojados hasta la cintura, acostados en la nieve, sin temblar —dijo Nadia, agachada sobre la mochila, y sacó bolsas de suero—. Dijimos que nadie tocaba.
 
 —Nadie toca solo.
 
@@ -74,19 +76,19 @@ Lucía sacó el croquis de abajo de la campera. Caminó desde la orilla hacia la
 
 —Hasta la piedra blanca —dijo—. Los fuegos y los que vuelvan, de acá para adentro. Facundo: tres fuegos.
 
-—Con esa leña. —Facundo señaló los troncos blanqueados de la orilla y agarró a un peregrino flaco de la manga—. Vos, partime eso al medio. Lo de adentro está seco.
+—Con esa leña —dijo Facundo, con el dedo en los troncos blanqueados de la orilla, y agarró a un peregrino flaco de la manga—. Vos, partime eso al medio. Lo de adentro está seco.
 
 —Abajo de la ladera no queda nadie —dijo Lucía—. Ni los nuestros, ni los contratados, ni los del malacate. Todos al costado.
 
-Los contratados estaban sentados contra la ladera con los cascos amarillos sobre las rodillas, y los del malacate chorreaban a su lado. Uno miró a Olaciregui, que no le hizo ninguna seña. Cuando los peregrinos de esa punta se levantaron con las velas, los contratados se fueron con ellos por la orilla, hacia la playa del costado. Los tres viejos armados siguieron al lado de su jefe.
+Los contratados estaban sentados contra la ladera con los cascos amarillos sobre las rodillas, y los del malacate chorreaban al lado. Uno miró a Olaciregui, que no le hizo ninguna seña. Cuando los peregrinos de esa punta se levantaron con las velas, los contratados se fueron con ellos por la orilla, hacia la playa del costado. Los tres viejos armados siguieron al lado del jefe.
 
 —¿Y por qué no llevamos ahí a los que vuelvan? —dijo Gastón—. En la playa del costado no hay ladera, y el agua está más mansa.
 
-—Para llegar hay que pasar por abajo de las cargas. Acá los tenemos al lado del fuego y de la mano que está en el casco. Si la ladera cae, lo único que los cubre es esa mano. —Levantó el lápiz hacia la orilla, donde estaba Olaciregui—. Y él, mientras esté parado ahí.
+—Para llegar hay que pasar por abajo de las cargas. Acá los tenemos al lado del fuego y de la mano que está en el casco. Si la ladera cae, lo único que los cubre es esa mano —dijo, y levantó el lápiz hacia la orilla, donde estaba Olaciregui—. Y él, mientras esté parado ahí.
 
 La lancha de Tomás quedó guardada: era lo único que llegaba por agua al teléfono del vecino. La teniente Medina apagó la linterna roja.
 
-—Las cargas quedaron solas —dijo—. El de los guantes está abajo, con su jefe. Subo a la boca con dos y me quedo arriba.
+—Las cargas quedaron solas —dijo—. El de los guantes está abajo, con el jefe. Subo a la boca con dos y me quedo arriba.
 
 —Vaya.
 
@@ -104,7 +106,7 @@ Lo gritó otra vez, y otra, hasta que Ismael lo repitió para los suyos.
 
 —En enero te metiste hasta los tobillos y saliste corriendo —dijo Gastón.
 
-—Anotá todo. —Lucía le puso la planilla en las manos y el cronómetro encima—. Quién entra, a qué hora, cuánto, quién vuelve. Lo que pase arriba también.
+—Anotá todo —dijo Lucía, y le dio la planilla con el cronómetro encima—. Quién entra, a qué hora, cuánto, quién vuelve. Lo que pase arriba también.
 
 Gastón miró correr la aguja con la planilla contra el pecho. Lucía se sacó la campera y la dejó sobre la piedra blanca.
 
@@ -120,7 +122,7 @@ En la franja, Nadia le buscó a Pedro la vena del brazo izquierdo con la lintern
 
 Los primeros minutos el frío dolía; a los cinco dejó de doler y empezó a quemar, parejo, de la cintura para abajo. Lucía tenía el casco junto al hombro y la cara vuelta hacia la playa. Desde ahí vio a Facundo agachado sobre el primer fuego, soplando.
 
-La teniente subía por los tablones con los dos peregrinos detrás. Olaciregui dijo algo, y los tres viejos armados que estaban a su lado subieron tras ella. La alcanzaron a mitad de la ladera. La agarraron de los codos y la bajaron a empujones, sin un tiro, hasta soltarla en el canto rodado, y volvieron al lado de su jefe. Los peregrinos bajaron solos. El de los guantes siguió en la orilla. Medina se sacudió la nieve de las rodillas y bajó hasta el agua, a la altura de Lucía.
+La teniente subía por los tablones con los dos peregrinos detrás. Olaciregui dijo algo, y los tres viejos armados que estaban al lado subieron tras ella. La alcanzaron a mitad de la ladera. La agarraron de los codos y la bajaron a empujones, sin un tiro, hasta soltarla en el canto rodado, y volvieron al lado del jefe. Los peregrinos bajaron solos. El de los guantes siguió en la orilla. Medina se sacudió la nieve de las rodillas y bajó hasta el agua, a la altura de Lucía.
 
 —Tres efectivos con armas largas, sin disparo, sin lesiones —dijo—. Arriba, la boca abierta y nadie. ¿Vuelvo a subir?
 
@@ -182,7 +184,7 @@ La lancha del vecino estaba en la orilla, del lado de adentro de la piedra, atad
 
 —Dulce —dijo Nadia antes que Lucía—. A todos los que vuelven, dulce.
 
-—Tengo un termo de cada uno, para no mezclar. —La mujer le cebó con el de la derecha—. Yo soy de Cosquín. Allá también nieva, pero de día, y una lo mira desde la cocina.
+—Tengo un termo de cada uno, para no mezclar —dijo la mujer, y le cebó con el de la derecha—. Yo soy de Cosquín. Allá también nieva, pero de día, y una lo mira desde la cocina.
 
 Lucía agarró el mate con las dos manos y tomó hasta que sonó.
 
@@ -192,11 +194,11 @@ Del otro lado del fuego, una chica envuelta en una manta le hablaba a Nadia, que
 
 —¿Y qué cantaba?
 
-—No sé. Cantaba. —La chica se buscó las palabras—. No sé en qué idioma. Hacía unos ruiditos con la lengua, como gotas en una chapa. Le cantaba a un nene rubio.
+—No sé. Cantaba —dijo la chica, y se buscó las palabras—. No sé en qué idioma. Hacía unos ruiditos con la lengua, como gotas en una chapa. Le cantaba a un nene rubio.
 
 Los demás que habían vuelto contaban otra cosa, todos la misma: una chica sin pelo que decía nombres. Dekker, envuelto hasta las orejas junto al segundo fuego, también: «La del protocolo. La del cartón». Lucía le pidió el lápiz a Gastón. Al pie de su propia salida escribió, con la letra torcida por el temblor: «Muchacho con farol, rompiente».
 
-Se echó la manta sobre los hombros. Las rodillas tardaron en sostenerla. Se sentó en una piedra dentro del radio, de espaldas al casco, con la planilla sobre las piernas, y desde ahí volvió a dar los turnos en voz alta, uno por uno, hasta que cada uno le contestó. Escribió la hora de un cambio y se le fue lo que venía después. Cuando volvió a la hoja, la de Cosquín le estaba diciendo algo desde el fuego, y por cómo lo decía no era la primera vez.
+Se echó la manta sobre los hombros. Las rodillas tardaron en sostenerla. Desde una piedra dentro del radio, de espaldas al casco y con la planilla sobre las piernas, volvió a dar los turnos en voz alta. Uno por uno, hasta que cada uno le contestó. Escribió la hora de un cambio y se le fue lo que venía después. Cuando volvió a la hoja, la de Cosquín le estaba diciendo algo desde el fuego, y por cómo lo decía no era la primera vez.
 
 La lancha de Caroline había varado de proa en el canto rodado, fuera de la piedra blanca. Caroline bajó y cruzó la franja hasta el agua, con el americano detrás. En la orilla se sacó el guante de la mano derecha. Entró al lago hasta la cintura con el abrigo puesto y apoyó la palma desnuda en el casco, del otro lado del peregrino de barba que tenía el turno.
 
@@ -222,7 +224,7 @@ Funes bajó del borde del bosque con la mochila a la espalda y el arma colgada, 
 
 El peregrino que entraba apoyó la palma y pidió. Nadia soltó, y en ese instante Funes le agarró la muñeca mojada con la mano desnuda. Quedaron los dos de pie en el agua, sin temblar. Los sacaron entre cuatro y les separaron las manos en la orilla. Al acostarlo, a Funes se le abrió la campera. En el bolsillo de adentro tenía la piedra de Julián, apretada contra las costillas. El arma no la había tocado.
 
-—Osvaldo —dijo Olaciregui, sin levantar la voz, cuando Kreimer se levantó de su lado con el portafolios cerrado—. La lapicera.
+—Osvaldo —dijo Olaciregui, sin levantar la voz, cuando Kreimer se levantó de al lado con el portafolios cerrado—. La lapicera.
 
 Kreimer cruzó la franja y dejó la lapicera sobre la piedra blanca, acostada en la nieve. Se sacó los anteojos y los guardó en el saco. Entró al agua con el traje puesto, agarrándose de las piedras con una mano, y apoyó la palma al lado de la de Gastón, que tenía el turno. Lucía bajó la vista a la planilla antes de que él la buscara.
 
@@ -230,7 +232,7 @@ Kreimer cruzó la franja y dejó la lapicera sobre la piedra blanca, acostada en
 
 «01.10 O. Kreimer».
 
-Caroline volvió poco después, de golpe, con un temblor que le sacudía los hombros. Tenía el guante en la mano y lo miró como si fuera de otro. No se lo puso. Vio al americano a su lado, quieto, mirando el casco, y esperó sentada en el canto rodado a que volviera. Cuando terminó el turno de Kreimer, lo sacaron con el saco chorreando y lo acostaron junto al segundo fuego.
+Caroline volvió poco después, de golpe, con un temblor que le sacudía los hombros. Tenía el guante en la mano y lo miró como si fuera de otro. No se lo puso. Vio al americano al lado, quieto, mirando el casco, y esperó sentada en el canto rodado a que volviera. Cuando terminó el turno de Kreimer, lo sacaron con el saco chorreando y lo acostaron junto al segundo fuego.
 
 Funes y Nadia volvieron a la par. Funes se tocó el bolsillo, oyó a Nadia decir «la chica de los nombres» y volvió solo al borde del bosque. Al rato el americano empezó a masticar otra vez. Él y Caroline fueron hasta la lancha. El motor arrancó y se fue apagando hacia la boca del Brazo.
 
@@ -278,6 +280,6 @@ Tomás sacó del bolsillo del saco el reloj de su padre, lo abrió y lo tuvo en 
 
 Lucía le señaló la lancha, y Dekker volvió a cargar.
 
-La lancha se apartó con los dos primeros y la teniente al motor, hacia la playa del costado. En la orilla, el de los guantes no le sacaba la vista a su jefe. Tiró del puño de un guante y se acomodó los dedos de cuero uno por uno. Los tres viejos, a su lado, tenían los fusiles bajos.
+La lancha se apartó con los dos primeros y la teniente al motor, hacia la playa del costado. En la orilla, el de los guantes no le sacaba la vista al jefe. Tiró del puño de un guante y se acomodó los dedos de cuero uno por uno. Los tres viejos, al lado, tenían los fusiles bajos.
 
 La lancha volvió vacía, y la teniente la arrimó de costado. Estaban subiendo al primero del segundo viaje cuando Lucía miró la orilla. Tomás seguía junto a Olaciregui, con el reloj abierto. Donde había estado el de los guantes quedaba una piedra con la nieve barrida, del ancho de alguien que se había sentado ahí, y unas huellas que salían de la piedra hacia la ladera. Arriba no había ninguna luz.
