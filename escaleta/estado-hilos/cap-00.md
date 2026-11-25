@@ -112,6 +112,7 @@ Javier empuja (se da vuelta, empuja el cajón con la mano abierta) y después ob
 - Tomás: elige no preguntar en la cocina (1951) y no contesta «No viste nada» (1952); costo: un hombre vivo detrás de la tierra.
 - Anselmo: calla para proteger (la radio, «No viste nada»).
 - Montiel: calla; lo que Zubiría le dijo no se oye.
+- Vogel: habla para pedir un papel, «pidió un papel antes que pan»; Zubiría lo calla en alemán.
 
 ## Última aparición
 
@@ -166,7 +167,7 @@ Capítulos desde el último respiro: 0 (el cigarrillo de Brandt; la cuenta de lo
   - La ventana del rancho: «Javier lo siguió de oído mientras pudo. La ventana duró todavía un poco y de golpe no estuvo.» (sale la frase en que Javier sigue mirando la ventana).
   - El viento: «no traía olor a nada, ni siquiera a humo de cocina» (salen la bosta y el yuyo).
   - El cigarrillo de 1945: «El muchacho chupó del cigarrillo» (salen los ojos cerrados).
-  - Vogel y el comprobante: sale el aforismo de los dos miedos; queda «Quería un papel, y quien pasó por una oficina aprende a reconocer ese miedo de lejos».
+  - Vogel y el comprobante: sale el aforismo de los dos miedos (en v23 sale también la oración que lo reemplazaba: ver A-15).
   - La rompiente: «el agua seguía revuelta y el farol se le bamboleaba en el brazo»; Zubiría, durante el grito de Vogel, «no le contestó» (antes miraba el cajón).
   - La bajamar: «una planicie de limo y charcos que se extendía hacia el sur» (sale el canto rodado de la planicie; sigue en la resaca de la noche).
   - Montiel al despertar: «Lo miraba fijo.» (sale que no pestañeaba).
@@ -176,6 +177,11 @@ Capítulos desde el último respiro: 0 (el cigarrillo de Brandt; la cuenta de lo
   - La cámara: «Con la mano, el viejo se sacudió la tierra del sobretodo».
   - El alba de 1952: «La boca ya no estaba.» (sale la anadiplosis de la boca que no había).
   - Ledger: las anclas de cap-00 (P-003, P-008, P-011, P-012, P-024, P-025, P-026, P-032, P-033, P-047, P-062, P-063, P-064, P-065, P-082, P-083, P-093, P-094, P-103, P-109, P-110, P-111, P-137, P-523) siguen todas en página letra por letra; ninguna se tocó.
+- **A-15. Correcciones de v23 a v26 (2026-11-25, beta, sin juez).** Solo forma; ningún hecho, ancla ni dato de `quien-sabe-que.md`, la cronología o el glosario cambia. Lo que un capítulo posterior no puede citar ya como texto del prólogo:
+  - Vogel y el comprobante: sale «No pidió pan ni un fuego. Quería un papel, y quien pasó por una oficina aprende a reconocer ese miedo de lejos; el capitán, que no lo miró, quizá también lo reconocía.» Queda «Tenía el mismo frío que los otros y pidió un papel antes que pan. El capitán no lo miró.» El miedo de Vogel ya no se nombra ni lo comenta el narrador: queda en el orden de lo que pide. Ninguna ficha posterior puede apoyarse en que el prólogo dijo que el capitán «reconocía» ese miedo.
+  - La firma: «Javier inclinó la cabeza hacia el papel. El capitán no movió la rodilla.» sigue igual (v23 lo había cambiado y v25 lo restauró, porque toca la escena de P-003).
+  - El cajón de 1952: «Mendoza quedaba del otro lado de todo lo que conocía.» (sale «él»).
+  - Ledger: las 25 promesas sembradas en cap-00 tienen sus anclas en página letra por letra (verificado contra `capitulos/cap-00.md`); ninguna se tocó.
 
 ## Para el próximo capítulo
 

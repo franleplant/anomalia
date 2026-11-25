@@ -32,7 +32,7 @@ El de civil bajó último y no se mojó más que los zapatos. Llevaba un sobreto
 
 —Por la carga —dijo—. Un comprobante firmado. Es imprescindible.
 
-No pidió pan ni un fuego. Quería un papel, y quien pasó por una oficina aprende a reconocer ese miedo de lejos; el capitán, que no lo miró, quizá también lo reconocía. Le contestó en alemán, cinco o seis palabras, y el de civil se calló.
+Tenía el mismo frío que los otros y pidió un papel antes que pan. El capitán no lo miró. Le contestó en alemán, cinco o seis palabras, y el de civil se calló.
 
 El de la barba se acercó con un paquete contra el pecho, envuelto en hule y atado con piolín. Se lo tendió a Zubiría con las dos manos, y mientras se lo daba no le sacó los ojos de la cara, ni soltó el paquete enseguida, como si esperara que lo abriera ahí mismo, a la luz del farol. Zubiría no lo abrió. Se desabrochó dos botones del capote, metió el paquete adentro, contra el pecho, y se los volvió a abrochar.
 
@@ -144,7 +144,7 @@ El padre se levantó, apagó la radio antes de que el locutor terminara y no sac
 
 «Muestras de mineral. Yacimiento Huemul (Mendoza)».
 
-Las letras estaban pintadas con plantilla sobre la tabla del cajón, negras, todas del mismo alto, y Tomás las leyó y las releyó con la luz que quedaba sin entender ninguna de las dos. Huemul era la isla. Mendoza quedaba del otro lado de todo lo que él conocía. Las letras de plantilla tienen la autoridad de lo que nadie escribió a mano, y estas afirmaban las dos cosas a la vez con la misma pintura. El cajón era nuevo, de pino cepillado, reforzado con flejes de hierro clavados en cruz, y más largo que la lancha de ancha.
+Las letras estaban pintadas con plantilla sobre la tabla del cajón, negras, todas del mismo alto, y Tomás las leyó y las releyó con la luz que quedaba sin entender ninguna de las dos. Huemul era la isla. Mendoza quedaba del otro lado de todo lo que conocía. Las letras de plantilla tienen la autoridad de lo que nadie escribió a mano, y estas afirmaban las dos cosas a la vez con la misma pintura. El cajón era nuevo, de pino cepillado, reforzado con flejes de hierro clavados en cruz, y más largo que la lancha de ancha.
 
 En noviembre de 1952 los laboratorios de la isla ya no tenían luz al caer el sol. El muelle estaba vacío salvo ellos. Alrededor de uno de los pilotes los tablones estaban mojados, aunque no había llovido, y del pilote colgaba el resto de una amarra que alguien había cortado a cuchillo en vez de largarla, con la punta abierta en hebras. Atrás, lejos del motor, el padre le hizo acomodar tres cajones chicos que decían «Explosivo» en letra roja.
 

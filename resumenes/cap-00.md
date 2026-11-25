@@ -12,7 +12,7 @@ Noviembre de 1952: la lancha de Anselmo lleva el cajón «Muestras de mineral»,
 
 **Imágenes ya usadas: no repetir**
 - Resaca como «cajón de bulones»; la ventana que se apaga; «maniobras».
-- Cigarrillo pedido con dos dedos; «manos hechas cueva».
+- Cigarrillo pedido con dos dedos; «manos hechas cueva»; Vogel «pidió un papel antes que pan».
 - Grafito como surcos de bajante; firma torcida, la jota larga.
 - Lona que humea como el lomo del caballo; agua de los muslos que quema.
 - Lo liso que «guardaba el sol como las piedras del muelle al final de la tarde»; agua quieta como la dársena a las cinco.
