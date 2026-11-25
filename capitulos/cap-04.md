@@ -1,8 +1,8 @@
 # Disculpe, capitán
 
-Pedro entró al café de los suboficiales a media mañana, con el hombro duro y la palma derecha despellejada, y un cilindro nuevo en la puerta del patio desde las ocho. El hombre había abierto con llave. Llave tenían él, Malena desde los veranos, y la administración de Los Tilos, que guardaba la de su padre en un sobre con los papeles de los residentes.
+El lunes a media mañana Pedro entró al café de los suboficiales con el hombro duro y la palma derecha despellejada. A las ocho había puesto un cilindro nuevo en la puerta del patio. El hombre había abierto con llave, y llave tenían él, Malena desde los veranos y la administración de Los Tilos, que guardaba la de su padre en un sobre con los papeles de los residentes.
 
-El café quedaba frente al puerto, entre la banquina de los pescadores y la Base, y su padre había tomado café ahí hasta el invierno en que dejó de encontrar la puerta. Olía a gasoil y a fritura, y en un rincón la tele pasaba un partido sin sonido. En la mesa larga del fondo estaban los retirados, con el café en vaso. Reconoció a Basualdo, que había sido archivero de la Base en los noventa y le había subido carpetas a la oficina más de una vez.
+El bar quedaba frente al puerto, entre la banquina de los pescadores y la Base, y su padre había tomado café ahí hasta el invierno en que dejó de encontrar la puerta. Olía a gasoil, y en un rincón la tele muda pasaba un partido. En la mesa larga del fondo estaban los retirados, cada uno con su vaso. Reconoció a Basualdo, que había sido archivero de la Base en los noventa y le había subido carpetas a la oficina más de una vez.
 
 La mesa se calló al verlo. Uno empezó a pararse y Pedro lo sentó con la mano. Siguió de pie en la cabecera, con la puerta a la vista.
 
@@ -12,7 +12,7 @@ La mesa se calló al verlo. Uno empezó a pararse y Pedro lo sentó con la mano.
 
 —Este me lo dijo de noche.
 
-Nadie preguntó dónde. Pedro lo registró como registraba, en una reunión, al que no levantaba la vista de su carpeta.
+Nadie preguntó dónde.
 
 —Guantes de cuero usa medio puerto, con este frío —dijo otro.
 
@@ -22,9 +22,7 @@ Nadie preguntó dónde. Pedro lo registró como registraba, en una reunión, al 
 
 —Lo de Freire se vende, dicen.
 
-Pedro se dirigió al único que no había abierto la boca.
-
-—Basualdo. Usted tuvo en la mano el legajo de cada uno que pasó por la Base.
+—Basualdo —dijo Pedro, al único que no había abierto la boca—. Usted tuvo en la mano el legajo de cada uno que pasó por la Base.
 
 —Los papeles, capitán. Las caras no se archivan.
 
@@ -32,11 +30,11 @@ Pedro se dirigió al único que no había abierto la boca.
 
 —Entonces estará en algún legajo.
 
-Los miró de a uno. El de la punta revolvía el café. Otro le subió el volumen a la tele, donde no pasaba nada. Basualdo tenía las dos manos alrededor del vaso y miraba el vaso.
+Los miró de a uno. El de la punta revolvía el azúcar. Otro le subió el volumen a la tele, donde no pasaba nada. Basualdo tenía las dos manos alrededor del vaso.
 
 —Hasta el domingo estoy en la casa de mi padre —dijo Pedro—. Si alguien se acuerda.
 
-Saludó y salió. En la vereda el viento venía del mar y traía el olor de la banquina. Al norte, sobre la escollera, se veía la Base, y en la Base el galpón de los buzos. Pedro se puso de cara a la banquina. Oyó la puerta del café a su espalda y esperó a que Basualdo estuviera a su lado, con la campera en la mano, sin ponérsela.
+Saludó y salió. En la vereda el viento venía del mar y traía el olor de la banquina. Oyó la puerta a su espalda, y Basualdo se le puso al lado con la campera en la mano, sin ponérsela.
 
 —Ese no toma café con nosotros, capitán. Esos son de Informaciones.
 
@@ -46,11 +44,11 @@ Saludó y salió. En la vereda el viento venía del mar y traía el olor de la b
 
 Volvió a entrar. Por la ventana, Pedro lo vio sentarse en su lugar y agarrar el vaso.
 
-Informaciones. Así le decían los viejos a la casa que Pedro había servido en los noventa, en otro edificio y con otro nombre en la puerta. Y Pedro acababa de describir a uno de ellos de pie, con el apellido de su padre, delante de una mesa donde lo que se decía a media mañana llegaba a alguien antes del almuerzo.
+Informaciones. Así le decían los viejos a la casa donde Pedro había servido en los noventa, con otro nombre en la puerta.
 
-Podía ir caminando hasta la guardia de la Base. Denunciar ahí a un hombre de Informaciones era contárselo a Informaciones. Pedro sacó el teléfono y llamó a la inmobiliaria.
+Podía ir caminando hasta la guardia de la Base, al norte, por la escollera. Denunciar ahí a un hombre de Informaciones era contárselo a Informaciones. Pedro sacó el teléfono y llamó a la inmobiliaria.
 
-El comprador, un desarrollador que llamaba desde febrero y colgaba su cartel en las casas viejas del barrio antes de tirarlas, tenía el boleto listo, y en la escribanía bajó la oferta: había fecha, y el vendedor firmaba por otro. Por la casa del abuelo le dieron lo que valía el terreno. El escribano leyó la cláusula de arrepentimiento, la seña doblada para el que se echara atrás. Después preguntó si el señor Javier Freire estaba en condiciones.
+El comprador era un desarrollador que llamaba desde febrero y colgaba su cartel en las casas viejas del barrio antes de tirarlas. Tenía el boleto listo, y en la escribanía bajó la oferta: había fecha, y el vendedor firmaba por otro. Por la casa del abuelo le dieron lo que valía el terreno. El escribano leyó la cláusula de arrepentimiento, la seña doblada para el que se echara atrás. Después preguntó si el señor Javier Freire estaba en condiciones.
 
 —Sí —dijo Pedro.
 
@@ -102,19 +100,19 @@ Olaciregui contó que lo habían puesto en la comisión del acto de octubre y qu
 
 —¿Lo leíste?
 
-—Me lo mandó ella. Escribe mejor que vos y que yo juntos. La gente lee Huemul y piensa en marcianos. Va a tener lectores.
+—Me lo mandó ella. Escribe mejor que vos y que yo juntos. La gente lee Huemul y piensa en marcianos.
 
 —Nos peleamos el domingo.
 
 —Ya sé. Me contó. Enojada. En ella, llorar y enojarse son lo mismo, como en su madre. No le hagas caso.
 
-—Le hago caso a todo. Ese es el problema.
+—Le hago caso a todo.
 
-Olaciregui puso una mano sobre la de Pedro, en el mantel, y la otra encima.
+Olaciregui le tapó la mano con las dos suyas, en el mantel.
 
 —Me dijo la nena que vendés lo del Puerto. Tu viejo guardaba todo, ¿no?
 
-La cuenta de la madrugada, al pie de la escalera, se había parado en Malena: ella sabía del domingo vacío. Malena se lo había contado al padrino. Las manos del padrino estaban sobre la suya, manchadas, con el anillo de la promoción flojo en el anular. Pedro las miró y no siguió la cuenta.
+La cuenta de la madrugada, frente al ropero, se había parado en Malena. Las manos del padrino estaban sobre la suya, manchadas, con el anillo de la promoción flojo en el anular. Pedro las miró y no siguió la cuenta.
 
 —Guardaba diarios —dijo—. Llenamos bolsas toda la tarde.
 
@@ -124,7 +122,7 @@ La cuenta de la madrugada, al pie de la escalera, se había parado en Malena: el
 
 Olaciregui retiró las manos y agarró la taza.
 
-—Cuando entré yo, Pedro, los de la guerra eran retratos. En primer año, uno de mi promoción le puso la gorra al busto del almirante del patio, para sacarse una foto. El director nos tuvo firmes delante del busto toda la tarde, para que aprendiéramos a respetarlo. Cuando rompimos filas nadie se animó a sacarle la gorra; para eso hacía falta una orden. Y la orden no salió. El almirante pasó el fin de semana de uniforme completo, y nosotros, de arresto.
+—Cuando entré yo, Pedro, los de la guerra eran retratos. En primer año, uno de mi promoción le puso la gorra al busto del almirante del patio. Nadie se animó a sacársela; para eso hacía falta una orden. Y la orden no salió. El almirante pasó el fin de semana de uniforme completo, y nosotros, de arresto.
 
 Pedro se rio con la taza a medio camino y la tuvo que dejar.
 
@@ -136,15 +134,13 @@ Pedro se rio con la taza a medio camino y la tuvo que dejar.
 
 —Ya está. Firmé el boleto esta mañana.
 
-Olaciregui bajó la voz.
-
 —Esas cosas se deshacen.
 
 Deshacerlo era devolver la seña doblada, y Olaciregui no había preguntado cuánto era. Pedro pensó en la cuota de mayo y en la de junio. Si las pagaba la casa, su padre iba a ser de la casa.
 
 —No.
 
-—La oferta no vence —dijo Olaciregui—. Guardá ese cuaderno, Pedro. Lo que dice un viejo de noche no es para que lo lea cualquiera.
+—La oferta no vence —dijo Olaciregui—. Guardá ese cuaderno, Pedro.
 
 Levantó la mano para el mozo, pagó con billetes y empujó la caja de alfajores hacia el lado de Pedro.
 
@@ -156,17 +152,21 @@ El martes al mediodía la seña estaba en la cuenta. En Los Tilos la administrad
 
 —Con esto queda al día, don Pedro.
 
-En el pasillo lo esperaba Rosa, con el cuaderno azul apretado contra el pecho.
+En el pasillo lo esperaba Rosa, con el cuaderno azul.
 
 —Mi hijo, su papá está agitado desde que usted le mostró esa piedra. De noche no duerme. Se quiere levantar, y no sabe adónde va.
 
 —¿Le pasó algo?
 
-—Dijo una cosa. —Abrió el cuaderno donde estaba la birome verde y se lo dio vuelta—. Anoche. Me agarró de acá —se tocó la muñeca— y lo dijo bien clarito, como cuando pide el agua. Lo anoté enseguida.
+—Dijo una cosa. Anoche.
+
+Abrió el cuaderno en la última hoja escrita y se lo dio vuelta.
+
+—Me agarró de acá —se tocó la muñeca— y lo dijo bien clarito, como cuando pide el agua. Lo anoté enseguida.
 
 Pedro leyó: «20/4, 22.35. Dijo: El chico guardó la astilla».
 
-Rosa decía piedra. Su padre había dicho astilla. Era la palabra que Pedro usaba para adentro desde la cocina del Puerto, y no se la había dicho a nadie.
+Rosa decía piedra. Astilla era la palabra que Pedro usaba para adentro desde la cocina del Puerto, y no se la había dicho a nadie.
 
 —¿Lo dijo así?
 
@@ -184,19 +184,17 @@ Rosa decía piedra. Su padre había dicho astilla. Era la palabra que Pedro usab
 
 —Tampoco se la lleve lejos, entonces. Él la busca con la mano.
 
-Pedro no contestó a eso.
+Pedro abrió la puerta de la pieza.
 
-—¿Y la familia de Batán? —dijo ella—. ¿Ya firmaron?
+—¿Y la familia de Batán, la del electricista? —dijo ella a su espalda—. ¿Ya firmaron?
 
-—Ya firmaron.
+—Ayer. Ya compraron la pintura.
 
 Su padre dormía en la pieza con la silla vuelta hacia la ventana, del lado donde estaría el mar si desde ahí se viera. Tenía la foto de Amparo en la falda, boca abajo, con la mano encima. La manta se le había caído. Pedro la levantó, la dobló y se la dejó en el brazo de la silla, al alcance de la mano. Puso los alfajores en la mesa de luz y salió.
 
 A media tarde, desde el estacionamiento, llamó al Centro. La física lo cortó cuando él dijo que lo otro no era para el teléfono.
 
-El chico guardó la astilla. La única persona que había medido algo de esas cajas estaba en Bariloche y no lo quería oír por teléfono. Por teléfono, no, le había dicho él. Entonces, en persona.
-
-Era el primer domingo que iba a faltar a Los Tilos.
+Sacó de la guantera el mapa de rutas y buscó Bariloche. Era el primer domingo que iba a faltar a Los Tilos.
 
 * * *
 
@@ -214,13 +212,13 @@ Olaciregui cortó. Pedro le escribió a Malena:
 
 Ella lo dejó en visto.
 
-Salió el miércoles con el puerto todavía a oscuras. Dejó el pañuelo con la astilla en el asiento del acompañante y, antes de arrancar, le pasó el cinturón por encima y lo trabó, como a un pasajero. Durmió en Neuquén, en un hotel de la ruta, con el auto debajo de la ventana. Desde Neuquén tenía en el espejo un sedán blanco que no lo pasaba nunca. En Piedra del Águila, cargando nafta, lo vio parar en el surtidor de enfrente. Anotó la patente en la libreta.
+Salió el miércoles con el puerto todavía a oscuras. Dejó el pañuelo con la astilla en el asiento del acompañante y, antes de arrancar, le pasó el cinturón por encima y lo trabó, como a un pasajero. Durmió en Neuquén, en un hotel de la ruta, con el auto debajo de la ventana. A la mañana el auto estaba helado y el pañuelo no. El jueves, desde la salida de la ciudad, tenía en el espejo un sedán blanco que no lo pasaba nunca. En Piedra del Águila, cargando nafta, lo vio parar en el surtidor de enfrente. Al volante iba un hombre solo, con la cara vuelta hacia la ruta. Pedro anotó la patente en la libreta apoyado en el techo de su auto, donde el otro lo pudiera ver.
 
-Llegó a Bariloche a media tarde, con lluvia. La barrera del Centro daba a la Bustillo. Pedro estacionó del otro lado de la avenida, apagó el motor y esperó. El sedán no apareció. Salía un auto, después otro, y la barrera subía y bajaba. Al anochecer, bajo la luz de la garita, vio a una mujer de pelo corto al volante de un auto chico. Era la cara de la foto de la nota de Malena. Dejó pasar otro auto y salió detrás.
+Llegó a Bariloche a media tarde, con lluvia. La barrera del Centro daba a la Bustillo. Pedro estacionó del otro lado de la avenida y apagó el motor. El sedán no apareció. Al anochecer, bajo la luz de la garita, salió en un auto chico la mujer de pelo corto que él había buscado en el teléfono. Dejó pasar otro auto y salió detrás.
 
 La siguió por la Bustillo hacia el centro, con ese auto en el medio, hasta que ella dobló en Melipal. Paró frente a una casa de ciprés con una pila de leña más alta que la baranda del porche. Pedro estacionó media cuadra más allá. Cuando se prendió una ventana, agarró el pañuelo y bajó.
 
-Subió los escalones del porche. La madera estaba mojada. Golpeó dos veces. La puerta se abrió un palmo, con la cadena puesta.
+Subió los escalones mojados del porche y golpeó dos veces. La puerta se abrió hasta donde daba la cadena.
 
 —¿Lucía Etchart?
 
@@ -258,8 +256,6 @@ Ella no se movió de la puerta. Miraba la astilla.
 
 —No pensaba.
 
-Sacó la cadena y salió al porche, en medias. Se agachó a un palmo de la baranda y la miró un rato largo, de un lado y del otro.
-
 —¿De dónde la sacó?
 
 —Era de mi padre.
@@ -270,7 +266,7 @@ Sacó la cadena y salió al porche, en medias. Se agachó a un palmo de la baran
 
 —¿Y lo de Zubiría? ¿El papel?
 
-—En el auto. Primero esto. Está tibia.
+—En el auto. Primero esto. No se enfría.
 
 —Si es una piedra que viene de una calefacción, en un minuto se lo digo y se va.
 
@@ -278,7 +274,7 @@ Sacó la cadena y salió al porche, en medias. Se agachó a un palmo de la baran
 
 —Espere acá.
 
-Entró y dejó la puerta abierta. Pedro oyó un cajón. Volvió con un termómetro de pistola que todavía tenía pegada en el mango la etiqueta del precio.
+Se metió adentro con la cadena puesta. Pedro oyó un cajón. Ella volvió a la abertura con un termómetro de pistola que todavía tenía pegada en el mango la etiqueta del precio.
 
 —Lo compré ayer, para la estufa de mi madre. Lo estrena usted. —Le apuntó al pañuelo sin apretar el gatillo—. ¿Dónde estuvo esto la última hora?
 
@@ -290,13 +286,17 @@ Entró y dejó la puerta abierta. Pedro oyó un cajón. Volvió con un termómet
 
 Apuntó a la baranda, a un costado del pañuelo, y apretó.
 
-—Baranda, 6,2.
+—Baranda, 6,2 grados.
 
-Acercó el termómetro a la astilla, a un palmo, sin la mano.
+Apuntó a la astilla y miró la pantalla.
 
-—9,7.
+—Desde acá mide astilla y baranda juntas. —Sacó la cadena—. Y aun así da más que la baranda.
 
-Volvió a la baranda. Volvió a la astilla. Leyó los dos números otra vez en voz alta, iguales, para nadie.
+Salió al porche en medias, se agachó junto a la baranda y acercó el termómetro a la astilla, a un palmo, sin la mano.
+
+—9,7 grados.
+
+Midió la baranda y la astilla otra vez y leyó los dos números en voz alta, para nadie. Eran los mismos. Desde arriba, Pedro le veía la nuca y la pantalla. Ella siguió agachada junto a la baranda más de lo que hacía falta.
 
 —¿Eso es mucho? —dijo Pedro.
 
