@@ -12,7 +12,7 @@ Al pie del compresor corrían hombres. Se juntaban alrededor de algo amarillo ca
 
 Lo levantaron entre dos y lo sentaron en un cajón al lado del compresor. El hombre movió un brazo. Uno le dio de tomar de una botella, y otro le sacó el casco y se lo volvió a poner. El compresor arrancó otra vez, y el de la pala seguía sentado en el cajón, mirando para el agua.
 
-Había creído que era la muerte. Desde que empezaron los relojes pensaba que a un hombre de su edad la muerte se lo iba llevando de a poco, una tarde acá y una mañana allá, para que no se notara, y que los relojes nomás lo anotaban. Lo había escrito en una carta. Ahora un muchacho de casco se había quedado con la pala en el aire al pie de la misma ladera, y a los treinta años nadie se muere de a poco.
+Había creído que era la muerte. Ahora un muchacho de casco se había quedado con la pala en el aire al pie de la misma ladera, y a los treinta años nadie se muere de a poco.
 
 Dejó la taza en la mesada. Corrigió el reloj de la cocina con la uña, contra la radio. Fue al dormitorio y corrigió el de la mesa de luz, que él ponía a ojo a la noche y atrasaba menos. En el comedor abrió el vidrio del reloj de péndulo, el de su padre, que estaba en hora porque nadie lo tocaba, y le empujó el minutero igual, un pelo para adelante y otro para atrás, hasta dejarlo donde estaba.
 
@@ -132,11 +132,7 @@ Ya tarde, cuando él la creía dormida, ella habló desde el sillón.
 
 —Uno de los dos no estaba tirado. Estaba sentado contra algo grande. Recostado, como si hubiera esperado.
 
-—Era un muchacho —dijo él, sentado en la cama.
-
-—En su pueblo el mar se iba lejos —dijo Tomás—. Me lo contaba en el galpón, mientras.
-
-—Me pidió ayuda en alemán —dijo, agarrado con las dos manos al borde de la cama—. Yo me fui para atrás.
+—Era un muchacho —dijo Tomás, sentado en la cama, agarrado con las dos manos al borde—. En su pueblo el mar se iba lejos. Me lo contaba en el galpón, mientras. Me pidió ayuda en alemán. Yo me fui para atrás.
 
 —Mi padre dijo que yo no había visto nada. —Tomás soltó la cama—. Lo dejaron con la mano encima, señora. Encima de eso. Y la tierra.
 
