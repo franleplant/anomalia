@@ -100,7 +100,7 @@ Ninguna.
 - **Facundo**: primera aparición en persona. El lector ya sabe que Gastón está casado (cap-05): Facundo entra como ese marido, sin explicarlo.
 - **Kreimer** (cap-07): un mensaje.
 - **Malena** (cap-07, a oscuras): la página no vuelve sobre ella salvo, si cabe, en una mirada de Lucía al teléfono de él cuando suena.
-- **De la barrera de cap-07**: Lucía ya vio al de los guantes en la cabina; no se vuelve a contar quién es. Su auto quedó en el estacionamiento del Centro y vuelve el miércoles con Pedro; el de la planilla del domingo es el gendarme de la ronda; Pedro firmó el egreso con el apellido entero. Nada de esto se repasa: lo dice la línea del gendarme.
+- **De la barrera de cap-07**: Lucía ya vio al de los guantes en la cabina; no se vuelve a contar quién es. Su auto quedó en el estacionamiento del Centro y vuelve el miércoles con Pedro; el de la planilla del domingo es el gendarme de la ronda; Pedro firmó el egreso con el apellido entero. Además de la planilla queda el asiento del libro de novedades («la dio por terminada el capitán Freire», «la doctora no me contestó»; deriva de cap-07 v28, A-1): el gendarme no dice que solo quedó la planilla. El auto claro de la noche del domingo en la banquina (cap-07, A-2) no reapareció a la salida del lunes; la ficha no lo usa y nadie afirma que fuera el sedán. Nada de esto se repasa: lo dice la línea del gendarme.
 - **Gastón** (cap-05): el lector sabe que ella sabe. Este capítulo no lo recuerda con una frase de ella; lo carga la de Facundo.
 
 ## Exposición

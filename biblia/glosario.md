@@ -64,6 +64,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la gerencia | la gerencia | la del Centro | cap-01 | minúscula (`hoja-de-estilo.md`); las fichas escriben «Gerencia»: manda la hoja |
 | el pabellón viejo | el pabellón viejo | donde está el lote Huemul | cap-01 | minúscula |
 | el gendarme | el gendarme | el de la guardia del Centro (Gendarmería custodia los centros de la CNEA) | cap-01 | sin nombre; la garita; nunca «vigilador» ni «guardia privada». Desde la reescritura del 2026-11-05 el gendarme de la barrera que anota a Pedro el domingo 3 de mayo es el que hace la ronda y entra a la sala (ficha de cap-07, beats 4, 5 y 10; tercera reescritura, antes jueves 7) |
+| libro de novedades | el libro de novedades | el registro de Gendarmería en el Centro, aparte de la planilla de la barrera | cap-07 | minúscula; en boca del gendarme: «Esto lo tengo que poner en el libro de novedades.»; el asiento de la noche del 3 al 4/5 dice que la visita la dio por terminada el capitán Freire y que la doctora no contestó (AJUSTA A-1 de `cap-07-v28-continuidad.md`) |
 | inventario de 1953 | el inventario de 1953 | «Inventario de remanentes», escrito a máquina por un escribiente de la Dirección Nacional de la Energía Atómica | cap-01 | asientos con número y cantidades en letra y cifra: «Una (1)»; un solo asiento en página, el 88 |
 | Dirección Nacional de la Energía Atómica | Dirección Nacional de la Energía Atómica | | cap-01 | mayúsculas iniciales |
 | tibia al tacto | «Una (1) piedra de procedencia mendocina según el rótulo y patagónica según el sentido común, tibia al tacto, circunstancia que el suscripto atribuye a la estufa.» | asiento 88 del inventario de 1953 | cap-01 | texto que se repite idéntico (ficha de cap-01, beat 3) |
@@ -96,7 +97,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | bolas de fraile | bolas de fraile | facturas | cap-01 | minúscula |
 | legajo | el legajo | | — | |
 | la figura 3 | la figura 3 | figura del borrador de Lucía que se filtra | cap-05 | «figura» en minúscula y cifra |
-| la faja | la faja | precinto de papel engomado con sello | cap-05 | minúscula; la de S-114: «faja N.º 0031»; en cap-05, de papel engomado (el rollo del de la gerencia), sin sello descrito |
+| la faja | la faja | precinto de papel engomado con sello | cap-05 | minúscula; la de S-114: «faja N.º 0031»; en cap-05, de papel engomado (el rollo del de la gerencia), sin sello descrito; en diálogo, en cap-07, «Faja 0031.» con los ceros (nunca «Faja 31»; recierre de la beta, v33); en cap-10, en letras: «Cero cero treinta y uno, cortada» |
 | la compartida | la compartida; la computadora compartida | la de la sala del TOF-SIMS | cap-03 | en boca de Gastón: «los martes la compartida es mía» |
 | planilla de reservas | la planilla de reservas | de la sala del TOF-SIMS | cap-01 | |
 | desecador | el desecador | el de la sala del TOF-SIMS | cap-03 | desde Pedro, «un frasco de vidrio grueso con tapa, del tamaño de una olla» (ficha de cap-07): «frasco» es de Pedro; los capítulos de Lucía dicen desecador |
