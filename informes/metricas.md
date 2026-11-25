@@ -4,7 +4,7 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 
 | ID | palabras | vs_objetivo | oracion_media | oracion_cv | parrafo_media | parrafo_cv | dialogo | similes_1k | lexico_1k | cautelas_1k | mente_1k | escenas | escena_min | apertura | cierre | alertas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| cap-00 | 4836 | 1.07 | 18.2 | 0.72 | 44.0 | 0.91 | 0.05 | 0.21 | 0.41 | 0.41 | 0.0 | 5 | 270 | narración | narración | oracion_media↑, ref:oracion_media↓, oracion_cv↑, ref:oracion_cv↑, parrafo_media↑, ref:parrafo_media↓, ref:parrafo_cv↑, dialogo↓, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| cap-00 | 4822 | 1.07 | 18.2 | 0.72 | 43.8 | 0.91 | 0.05 | 0.21 | 0.21 | 0.21 | 0.0 | 5 | 270 | narración | narración | oracion_media↑, ref:oracion_media↓, oracion_cv↑, ref:oracion_cv↑, parrafo_media↑, ref:parrafo_media↓, ref:parrafo_cv↑, dialogo↓, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-01 | 2799 | 1.04 | 12.9 | 0.65 | 25.2 | 0.86 | 0.22 | 0.0 | 0.0 | 0.0 | 0.0 | 3 | 479 | narración | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-02 | 2946 | 1.13 | 11.8 | 0.61 | 19.9 | 1.01 | 0.22 | 0.34 | 0.0 | 0.68 | 0.0 | 4 | 603 | documento | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:cautelas_1k↑, ref:mente_1k↓ |
 | cap-03 | 2412 | 1.1 | 11.6 | 0.66 | 19.9 | 1.07 | 0.4 | 0.42 | 0.42 | 0.83 | 0.0 | 5 | 210 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, cautelas_1k↑, ref:cautelas_1k↑, ref:mente_1k↓ |
@@ -41,25 +41,25 @@ Generado por `herramientas/libro.py metricas`. Cuentan, no juzgan: una medida a 
 | cap-34 | 4275 | 1.12 | 11.6 | 0.6 | 23.0 | 0.97 | 0.17 | 0.0 | 0.0 | 0.23 | 0.0 | 5 | 325 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-35 | 3633 | 1.17 | 13.0 | 0.63 | 21.2 | 0.87 | 0.34 | 0.0 | 0.0 | 0.0 | 0.0 | 2 | 1689 | narración | diálogo+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-37 | 3133 | 1.04 | 13.6 | 0.6 | 29.8 | 0.83 | 0.22 | 0.0 | 0.32 | 0.0 | 0.0 | 4 | 257 | narración | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:dialogo↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
-| cap-38 | 2235 | 0.93 | 12.8 | 0.59 | 22.8 | 0.91 | 0.18 | 0.0 | 0.45 | 0.0 | 0.0 | 4 | 88 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, ref:lexico_1k↓, ref:mente_1k↓ |
+| cap-38 | 2235 | 0.93 | 12.8 | 0.59 | 22.8 | 0.91 | 0.18 | 0.0 | 0.45 | 0.0 | 0.0 | 4 | 88 | diálogo | narración+corta | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:similes_1k↓, lexico_1k↑, ref:lexico_1k↓, ref:mente_1k↓ |
 | cap-99 | 2231 | 1.04 | 12.3 | 0.66 | 25.3 | 0.8 | 0.2 | 0.9 | 0.0 | 0.45 | 0.0 | 2 | 789 | documento | narración | ref:oracion_media↓, ref:parrafo_media↓, ref:parrafo_cv↑, ref:lexico_1k↓, ref:mente_1k↓ |
-| **media** | | | 12.92 | 0.62 | 23.79 | 0.95 | 0.28 | 0.22 | 0.1 | 0.17 | 0.03 | | | | | |
-| **σ** | | | 1.49 | 0.04 | 5.56 | 0.1 | 0.1 | 0.37 | 0.18 | 0.27 | 0.11 | | | | | |
+| **media** | | | 12.92 | 0.62 | 23.78 | 0.95 | 0.28 | 0.22 | 0.1 | 0.17 | 0.03 | | | | | |
+| **σ** | | | 1.49 | 0.04 | 5.54 | 0.1 | 0.1 | 0.37 | 0.18 | 0.27 | 0.11 | | | | | |
 | **referencia humana** | | | 24.8 | 0.58 | 122.5 | 0.53 | 0.0 | 1.17 | 1.17 | 0.0 | 3.5 | | | | | |
 
 ## Léxico del §1.2 en el libro (más de 8 usos en total es demasiado)
 
-- quizá: 2
 - acaso: 2
 - umbral: 2
 - harto: 2
 - consignar: 2
 - aguardar: 1
+- quizá: 1
 - crepúsculo: 1
 
 ## Léxico y cautelas por capítulo
 
-- cap-00: léxico quizá×1, aguardar×1 · cautelas quizá×1, casi×1
+- cap-00: léxico aguardar×1 · cautelas casi×1
 - cap-02: léxico - · cautelas casi×2
 - cap-03: léxico acaso×1 · cautelas acaso×1, casi×1
 - cap-07: léxico umbral×1 · cautelas -

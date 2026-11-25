@@ -32,11 +32,11 @@ Pedro se dirigió al único que no había abierto la boca.
 
 —Entonces estará en algún legajo.
 
-Los miró de a uno. El de la punta revolvía el café. Otro se había dado vuelta hacia la tele, donde no pasaba nada. Basualdo tenía las dos manos alrededor del vaso y miraba el vaso.
+Los miró de a uno. El de la punta revolvía el café. Otro le subió el volumen a la tele, donde no pasaba nada. Basualdo tenía las dos manos alrededor del vaso y miraba el vaso.
 
 —Hasta el domingo estoy en la casa de mi padre —dijo Pedro—. Si alguien se acuerda.
 
-Saludó y salió. En la vereda el viento venía del mar y traía el olor de la banquina. Al norte, sobre la escollera, se veía la Base, y en la Base el galpón de los buzos. Pedro se puso de cara a la banquina. Oyó la puerta del café a su espalda y no se dio vuelta hasta que Basualdo estuvo a su lado, con la campera en la mano, sin ponérsela.
+Saludó y salió. En la vereda el viento venía del mar y traía el olor de la banquina. Al norte, sobre la escollera, se veía la Base, y en la Base el galpón de los buzos. Pedro se puso de cara a la banquina. Oyó la puerta del café a su espalda y esperó a que Basualdo estuviera a su lado, con la campera en la mano, sin ponérsela.
 
 —Ese no toma café con nosotros, capitán. Esos son de Informaciones.
 
@@ -224,7 +224,7 @@ Subió los escalones del porche. La madera estaba mojada. Golpeó dos veces. La 
 
 —¿Lucía Etchart?
 
-Ella lo miró por la abertura. Tenía puesta todavía la campera de la calle.
+Por la abertura se le veía todavía la campera de la calle.
 
 —Usted me llamó.
 
