@@ -140,7 +140,7 @@ El método lo pasó de largo. Digestión en tubo de Carius, TIMS e ICP-MS: otra 
 
 > ¹⁹³Ir/¹⁹¹Ir = 1,370 ± 0,003 (natural: 1,686).
 
-Sacó la cuenta en el margen. Ella había medido el espesor de las capas de un isótopo contra las del otro y le había dado 0,731; la inversa era 1,368. La de 0,729 daba 1,372. Constituyentes no sabía que había capas, medía con otro método, y había caído entre las dos, dentro del error de sus tres corridas.
+Constituyentes no sabía que había capas y medía con otro método, y le había dado lo mismo que a ella, dentro del error de sus tres corridas.
 
 La última línea estaba aparte, en la hoja dos.
 
@@ -228,7 +228,7 @@ A la una, en la sala de reuniones, estaban el jefe del grupo, dos de los nuevos 
 
 —Miércoles, tres y veinte. Tu usuario y mi borrador. Los martes la compartida es tuya, lo dijiste vos. Parece que los miércoles también.
 
-Gastón miró la hoja. No la tocó.
+Gastón miró la hoja sin tocarla.
 
 —Avisale a la tele —dijo Lucía—. ¿No era eso? Te lo tomaste en serio.
 
@@ -294,7 +294,7 @@ Kreimer bajó la radio hasta que fue un ruido.
 
 —Y los marcianos no.
 
-—Los marcianos duran un mes. Después viene otra cosa y nadie se acuerda. Y a los que ya nadie les cree no los toca nadie. —Se sacó los anteojos y se los volvió a poner sin limpiarlos—. Lo hice para protegerte.
+—Los marcianos duran un mes. Después viene otra cosa y nadie se acuerda. Y a los que ya nadie les cree no los toca nadie. Lo hice para protegerte.
 
 —Constituyentes dio lo mismo.
 
