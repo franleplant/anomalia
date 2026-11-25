@@ -20,13 +20,13 @@ Le contó lo que Javier había firmado en 1945, a los dieciocho, sin leerlo: un 
 
 —«Caja personal: recibo; pañuelo con piedra negra. Se deja» —leyó Pedro—. Le abrieron la caja el año que se retiró y se la cerraron. Para ver a quién se la mostraba.
 
-—Se observa y no se toca —dijo ella—. Es el procedimiento.
+—Se observa y no se toca —dijo ella—. Es el procedimiento. La piedra de su padre tiene la misma anotación desde mayo, desde que uno de los nuestros le agarró la muñeca a la doctora en un estacionamiento y volvió media hora después preguntando por una mujer. Desde entonces, se observa.
 
 —Él la bajaba del ropero una vez por año, se encerraba solo un rato y salía sin hablar. La volvía a subir sin abrirla delante de nadie. Durante cincuenta años. Yo creía que era por mi madre.
 
 —¿Y con el que se toca —dijo Pedro—, cuál es el procedimiento?
 
-Le estiró el teléfono con el audio de Tomás. Ella lo oyó entero y lo bajó con la boca apretada.
+Le estiró el teléfono con el audio de Tomás. Ella lo oyó entero y lo bajó.
 
 —El del Brazo, el de enfrente de la ladera —dijo—. La orden de clausura me la dieron el martes para escanear. Dice que, si queda expuesto, se aplica el procedimiento de 1953: tres cargas en el túnel. Qué queda abajo no lo dice, y eso lo decide el que la ejecuta, que no voy a ser yo.
 
@@ -92,7 +92,7 @@ Rosa los vio entrar. Le sacó a Pedro la olla envuelta en el repasador, la acomo
 
 Se llevó la olla a la cocina. Cuando volvió, la teniente ya iba adelante por el pasillo, y Rosa le habló a Pedro más bajo, al pasar:
 
-—Por lo otro no vino nadie. Ningún señor. —Señaló con el mentón la espalda de la teniente—. En la pieza, una visita sola, mi hijo. Lo dice la médica.
+—Por lo otro no vino nadie. Ningún señor. —señaló con el mentón la espalda de la teniente—. En la pieza, una visita sola, mi hijo. Lo dice la médica.
 
 —Se queda en la puerta.
 
@@ -172,9 +172,13 @@ Ella apagó el teléfono y los cantos se cortaron.
 
 A la noche, en el departamento, Pedro apagó la luz de la cocina y se sentó a la mesa de la ventana, sobre el puerto. Sacó el block y escribió a mano una nota de servicio, con la fecha y la hora arriba. Empezaba «Para el relevo». La dejó sin firmar, debajo del sobre de papel madera.
 
-El teléfono se iluminó sobre la mesa. Era Malena: «Mañana sigo con lo del padre de Tomás. Con el chofer del 96, también». Pensó en pedirle un día. Escribió:
+El teléfono se iluminó sobre la mesa. Era Malena:
 
-«Seguí».
+> mañana sigo con lo del padre de tomás. con el chofer del 96, también
+
+Pensó en pedirle un día. Escribió:
+
+> seguí
 
 * * *
 
@@ -254,7 +258,7 @@ La jueza tocó el margen del papel cuadriculado y se volvió a la computadora.
 
 —No.
 
-—Como testigo no lo necesita. Si lo cita la fiscalía, sí. —Dejó que la secretaria terminara la línea—. ¿Va a declarar?
+—Como testigo no lo necesita. Si lo cita la fiscalía, sí. —dejó que la secretaria terminara la línea—. ¿Va a declarar?
 
 —Voy a declarar —dijo Pedro, y abrió el sobre de papel madera.
 
