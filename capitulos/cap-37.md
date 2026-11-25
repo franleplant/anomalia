@@ -1,8 +1,10 @@
 # La puerta del pabellón
 
+Lucía apoyó la credencial en el mostrador de la entrada del personal. La había sacado de la billetera en la vereda, por costumbre.
+
 —Firmás y el lunes tenés la credencial.
 
-El gerente lo dijo del lado de adentro del mostrador de la entrada del personal, con un termo en una mano y la hoja en la otra. Le había corregido los parciales en el Balseiro y todavía le decía Etchart, como en las listas. Lucía ya tenía la credencial en la mano. La había sacado de la billetera en la vereda, por costumbre.
+El gerente lo dijo del lado de adentro, con un termo en una mano y la hoja en la otra. Le había corregido los parciales en el Balseiro y todavía le decía Etchart, como en las listas.
 
 —El concurso queda como estaba, intacto. Y la gerencia levanta la presentación de mayo. Ya fuiste a la indagatoria, sabés lo que es.
 
@@ -64,7 +66,7 @@ Nadia sacó de la mochila una hoja doblada, escrita con su letra: veinte volunta
 
 Malena abrió un cuaderno sobre la mesa. Desde principios de septiembre filmaba la guardia del pabellón desde la Bustillo y tenía los turnos anotados: tres prefectos, que cambiaban a las ocho por el portón de servicio del alambre. Los sábados a la noche, una sola letra repetida, con un dibujo de anteojos al lado.
 
-—Ese sábado está él —dijo Lucía.
+—Ese sábado está él —dijo Lucía—. El de la libreta de tapa dura. El que borró «derrumbe» y puso «voladura».
 
 —¿Le van a avisar? —preguntó Pedro.
 
