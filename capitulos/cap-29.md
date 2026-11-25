@@ -12,9 +12,9 @@ Volvió por los tobillos, que tenía helados. La estufa había bajado a brasas y
 
 Primero dudó del cronómetro. Lo puso contra la radio, que dio las once con un pitido, y no atrasaba. La repetición la dejó para la tarde.
 
-Volvió a la fila de mayo: la misma puerta, el mismo kilo. En dos meses el campo de Bariloche no se había movido nada que un kilo de plomo pudiera notar, y la astilla le cobraba menos. Tachó la flecha que iba del campo al costo. Al campo le dejó la fuerza, en una columna aparte, y en el margen escribió: «costo ∝ 1/uso». En la hoja de Capilla, en junio, había anotado «¿se despierta con el uso?». Le borró los signos de pregunta.
+Volvió a la fila de mayo: la misma puerta, el mismo kilo, y la astilla le cobraba menos. En el margen escribió: «costo ∝ 1/uso». En la hoja de Capilla, a «¿se despierta con el uso?», le borró los signos de pregunta.
 
-Dos hojas más atrás estaba el renglón de la galería, con la barra torcida: «2 h / 5 h. ¿÷10? ¿menos despierto?». Había dividido por diez, como si el núcleo estuviera tan gastado de uso como la piedra de Capilla. Tachó el diez y puso un cuatro. La cuenta dio cinco horas, las que había pagado. A la columna de la derecha le puso título con birome, encima del lápiz: «Cuánto aguanta una mano».
+El renglón de la galería decía «2 h / 5 h. ¿÷10? ¿menos despierto?». Tachó el diez y puso un cuatro. La cuenta dio cinco horas, las que había pagado. A la columna de la derecha le puso título con birome: «Cuánto aguanta una mano».
 
 De la carpeta gris sacó el sobre de S-114. La letra de su padre seguía ahí, a lápiz: «11/97. Ir: 0,62? no cierra. R. E.». Debajo, con el mismo lápiz, escribió: «7/26. 0,62: promedio, sin capas. Capas: 0,731. Cierra. L. E.». Sopló el polvo de grafito y metió el sobre en la carpeta.
 
@@ -188,7 +188,7 @@ Entró. Pedro había corrido la planilla hasta su lado de la mesa.
 
 Lucía agarró la birome. Se le fue de los dedos y rodó hasta el borde de la planilla. Pedro la levantó y esperó con la punta sobre el renglón.
 
-—Usted, quince —dijo ella—. Yo, veinte. La taza, cero.
+—Usted, quince —dijo ella—. Dieciséis menos el minuto que la sostuvo. Yo, veinte: veintitrés menos mis tres. La taza, cero.
 
 Pedro escribió despacio, con letra grande y derecha: «P. F.: 15. L. E.: 20. Taza: 0 cm».
 
