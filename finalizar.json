@@ -1,0 +1,316 @@
+{
+ "receta": "finalizar.md",
+ "actualizado": "2026-11-30",
+ "beta": {
+  "pasos": [
+   "panel",
+   "escritor",
+   "juez",
+   "correcciones",
+   "cierre",
+   "hecho"
+  ],
+  "capitulos": {
+   "cap-08": {
+    "parte": "parte-2",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-09": {
+    "parte": "parte-2",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-10": {
+    "parte": "parte-2",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-11": {
+    "parte": "parte-2",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-12": {
+    "parte": "parte-2",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-13": {
+    "parte": "parte-2",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-14": {
+    "parte": "parte-2",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-15": {
+    "parte": "parte-2",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-16": {
+    "parte": "parte-3",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-17": {
+    "parte": "parte-3",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-18": {
+    "parte": "parte-3",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-19": {
+    "parte": "parte-3",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-20": {
+    "parte": "parte-3",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-21": {
+    "parte": "parte-3",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-22": {
+    "parte": "parte-3",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-23": {
+    "parte": "parte-3",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-24": {
+    "parte": "parte-4",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-25": {
+    "parte": "parte-4",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-26": {
+    "parte": "parte-4",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-27": {
+    "parte": "parte-4",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-28": {
+    "parte": "parte-4",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-29": {
+    "parte": "parte-4",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-30": {
+    "parte": "parte-4",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-31": {
+    "parte": "parte-5",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-32": {
+    "parte": "parte-5",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-33": {
+    "parte": "parte-5",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-34": {
+    "parte": "parte-5",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-35": {
+    "parte": "parte-5",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-37": {
+    "parte": "parte-5",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-38": {
+    "parte": "parte-5",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-99": {
+    "parte": "parte-5",
+    "paso": "panel",
+    "base": null,
+    "nueva": null,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   }
+  },
+  "cierre_parte": {
+   "parte-2": "pendiente",
+   "parte-3": "pendiente",
+   "parte-4": "pendiente",
+   "parte-5": "pendiente"
+  }
+ },
+ "postbeta": {
+  "lecturas": "pendiente",
+  "plan": "pendiente",
+  "aplicar": "pendiente",
+  "pendientes_cap02": "pendiente"
+ },
+ "gamma": {
+  "pruebas": "pendiente",
+  "personajes_contratapa": "pendiente",
+  "nota_del_autor": "pendiente",
+  "lecturas": "pendiente",
+  "compilar": "pendiente",
+  "tag": "pendiente",
+  "informe_final": "pendiente"
+ }
+}
