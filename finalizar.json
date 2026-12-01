@@ -49,11 +49,11 @@
    },
    "cap-12": {
     "parte": "parte-2",
-    "paso": "correcciones",
+    "paso": "hecho",
     "base": 20,
     "nueva": 24,
     "ganador": 22,
-    "final": null,
+    "final": 24,
     "nota": ""
    },
    "cap-13": {

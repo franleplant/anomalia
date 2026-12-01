@@ -2,7 +2,7 @@
 
 —Cállese.
 
-Pedro le venía explicando por qué las lanchas amarillas salían todas juntas, y dejó la explicación en la marea. El péndulo ya iba y venía colgado de la campana del extractor, sobre la hornalla apagada. El teléfono de Lucía lo filmaba apoyado contra el azucarero. En el margen de la planilla estaba la cuenta del martes, hecha con los números de Gastón: «MdP: 18,8».
+Pedro le venía explicando por qué las lanchas amarillas salían todas juntas, y se calló. El péndulo de un kilo ya iba y venía colgado de la campana del extractor, sobre la hornalla apagada. El teléfono de Lucía lo filmaba apoyado contra el azucarero. En el margen de la planilla estaba la cuenta del martes, hecha con los números de Gastón: «MdP: 18,8».
 
 Lucía desató el pañuelo, cerró la mano sobre la astilla y contó sesenta. Al volver, las lanchas estaban afuera de la escollera, en fila, del tamaño de una uña contra el vidrio. Pedro tenía las dos manos sobre la mesa, abiertas, lejos de ella.
 
@@ -14,7 +14,7 @@ Lucía desató el pañuelo, cerró la mano sobre la astilla y contó sesenta. Al
 
 —Espere.
 
-Lucía paró la grabación y corrió el video hasta el cuadro en que la mano se le abría. Desde ahí hasta su primer parpadeo había diecisiete minutos y veinte segundos. Menos que en Bariloche. Menos también que la cuenta: sobraba un minuto y medio, y los números de Gastón no tenían de dónde sacarlo. Escribió debajo de la cuenta, con la letra más chica que le salía:
+Lucía paró la grabación y corrió el video hasta el cuadro en que la mano se le abría. Desde ahí hasta su primer parpadeo había diecisiete minutos y veinte segundos. Menos que en Bariloche con el mismo kilo, y menos también que la cuenta: sobraba un minuto y medio, y los números de Gastón no tenían de dónde sacarlo. Escribió debajo de la cuenta, con la letra más chica que le salía:
 
 «más hondo: confirma. Y algo más: ¿el mar?»
 
@@ -26,7 +26,7 @@ Lucía paró la grabación y corrió el video hasta el cuadro en que la mano se 
 
 —Présteme el teléfono —dijo Lucía, con la mano tendida—. El mío está ocupado.
 
-Pedro se lo pasó por encima de la planilla. Lucía marcó el fijo de su madre sin buscarlo.
+Pedro se lo pasó por encima de la planilla. Lucía dejó el suyo contra el azucarero, detenido en el cuadro del parpadeo, y marcó el fijo de su madre sin buscarlo.
 
 El teléfono sonó largo en la casa del barrio del Centro. Lucía metió la mano en el bolsillo derecho de la campera, el del broche, y tocó algo que no era suyo: una llave con un cartoncito atado con hilo de bordar. Decía «Garaje», en la letra de maestra de su madre.
 
@@ -34,7 +34,7 @@ El teléfono sonó largo en la casa del barrio del Centro. Lucía metió la mano
 
 —Mamá. Soy yo. Es un teléfono prestado.
 
-—¿Pasó algo? —preguntó Susana, después de un rato.
+—¿Pasó algo? —preguntó Susana.
 
 —Necesito los cuadernos de papá. Los de noviembre del 97.
 
@@ -64,11 +64,9 @@ Del otro lado se oyó una silla que se arrastraba.
 
 —Bien, mamá. Te llamo yo.
 
-Lucía le devolvió el teléfono a Pedro. La llave volvió al bolsillo del broche.
-
 * * *
 
-El viernes, delante de Pedro, Lucía abrió sobre la mesa la valija del contador del grupo, que nadie en el Centro le había reclamado. El sol entraba de frente y le pegaba en el vidrio del dial. Prendió el audio. Con la sonda al aire, el aparato daba un clic suelto, después otro, sin apuro. Apoyó el disco de verificación sobre la rejilla, con el trébol para arriba, y los clics se juntaron en un traqueteo parejo. La aguja se fue al fondo de la escala.
+El viernes, delante de Pedro, Lucía abrió sobre la mesa la valija del contador del grupo, que nadie en el Centro le había reclamado. El sol entraba de frente y le pegaba en el vidrio del dial. Prendió el audio. Con la sonda al aire, el aparato daba un clic suelto, después otro. Apoyó el disco de verificación sobre la rejilla, con el trébol para arriba, y los clics se juntaron en un traqueteo parejo. La aguja se fue al fondo de la escala.
 
 Puso la astilla al lado del disco, sobre el pañuelo abierto. El teléfono filmaba desde la tapa de la valija.
 
@@ -88,13 +86,15 @@ Fue a agarrar la astilla. Pedro ya tenía la mano encima.
 
 —Ahora entro yo de guardia.
 
+Lucía tironeó del pañuelo. Pedro no aflojó la mano.
+
 —Medio minuto —dijo Lucía—. Con otro peso.
 
 En la mesada estaban los ocho paquetes de yerba de un kilo que Pedro había subido del almacén a la mañana. Lucía los metió cerrados en la bolsa de red de las verduras y la colgó del gancho de la lámpara, que Pedro probó antes con todo el peso del brazo. Empujó la bolsa. Pedro se paró junto a la mesa con la astilla en la palma, y la bolsa quedó arriba, en la punta del arco, torcida hacia la ventana. Lucía la sopló. La empujó con el lápiz, primero de costado y después con la punta contra los paquetes. No se fue ni un milímetro.
 
 —No anula la inercia —dijo Lucía, para el teléfono—. La congela.
 
-A la media, le dijo «ya» y Pedro abrió la mano. La pesa bajó desde la punta del arco, como si la hubieran soltado recién. Lucía le arrimó una silla por detrás de las rodillas, sin tocarlo, y esperó. Cuando él volvió, miró primero la bolsa, que colgaba quieta bajo la lámpara.
+Al medio minuto le dijo «ya» y Pedro abrió la mano. La pesa bajó desde la punta del arco, como si la hubieran soltado recién. Lucía le arrimó una silla por detrás de las rodillas. Cuando él volvió, miró primero la bolsa, que colgaba quieta bajo la lámpara.
 
 —Como un barco fondeado —dijo.
 
@@ -118,29 +118,25 @@ Copió el video a una memoria, lo borró del teléfono y de la papelera, y guard
 
 * * *
 
-Esa noche volvió a la frase de Javier: «Si buscas un hombre, no buscas una caja». Ella no buscaba un hombre. Buscó en el teléfono quién en la costa decía tener una caja de 1945 y lo encontró en el segundo intento: un garaje de Necochea, un dueño que salía en un programa de cable y, debajo de la foto de un cajón, «Original del desembarco. Medidas reservadas». Le pidió a Pedro la cinta métrica.
+Esa noche volvió a la frase de Javier: «Si buscas un hombre, no buscas una caja». Buscó en el teléfono quién en la costa decía tener una caja de 1945: un garaje de Necochea, un dueño que salía en un programa de cable y, debajo de la foto de un cajón, «Original del desembarco. Medidas reservadas». Le pidió a Pedro la cinta métrica.
 
-El sábado bajaron por la costa, pasaron Mar del Sur entre médanos y llegaron a Necochea al mediodía. Hugo Iriarte los esperaba en la vereda de su garaje, con el portón levantado, y miró a Pedro de arriba abajo.
+El sábado bajaron por la costa, pasaron Mar del Sur entre médanos y llegaron a Necochea al mediodía. Hugo Iriarte los esperaba en la vereda de su garaje, con el portón levantado, y le miró a Pedro los zapatos.
 
 —Usted es marino.
 
 —Capitán de navío, retirado.
 
-—Pase, comandante. Eligieron el día. Lo anuncié toda la semana en el programa: el sábado viene la prensa, una chica de Buenos Aires, de *La Sonda*.
+—Pase, comandante. Eligieron el día: hoy viene la prensa, una chica de Buenos Aires, de *La Sonda*.
 
-Pedro entró.
+Pedro entró. Debajo de las maquetas de submarinos colgadas con tanza, en un rincón, un bote de goma gris estaba desinflado sobre una tarima, con su cartel plastificado: «Bote de goma alemán. Mar del Sud, 1945». Lucía fue hasta la tarima. En el piso del bote, debajo de la pintura, asomaban números en relieve. Pasó el dedo por encima y leyó 1982.
 
-Adentro, debajo de las maquetas de submarinos colgadas con tanza, había carteles plastificados en letra de cuaderno.
+El cajón del desembarco estaba al fondo, sobre dos caballetes. Lucía lo midió con la cinta de Pedro, de punta a punta. En la tabla de abajo tenía el sello de un corralón de Quequén. Abrió la planilla sobre la tapa y anotó: «no es: 1,40 contra ~2 m; pino; sello de corralón».
 
-En un rincón había un bote de goma gris, desinflado sobre una tarima, con su etiqueta: «Bote de goma alemán. Mar del Sud, 1945». Lucía fue hasta la tarima. En el piso del bote, debajo de la pintura, había números en relieve. Pasó el dedo por encima y leyó 1982.
-
-El cajón del desembarco estaba al fondo, sobre dos caballetes. Lucía lo midió con la cinta de Pedro, de punta a punta. En la tabla de abajo tenía un sello en tinta azul, medio borrado, de un corralón de Quequén. Abrió la planilla sobre la tapa y anotó: «no es: 1,40 contra ~2 m; pino; sello de corralón».
-
-Malena entraba por el portón con el teléfono en alto.
+Malena entró por el portón con el teléfono en alto.
 
 —Hugo, te grabo para la nota, eh. —Vio a Pedro—. Pa. ¿Bahía Blanca queda para este lado?
 
-Iriarte se plantó delante del U-977.
+Iriarte se plantó delante de la maqueta del U-977, entre los dos Freire.
 
 —Está en los papeles de los americanos: «Llegarán dentro de una semana». ¿Quiénes llegaban, comandante? Usted sabe quiénes. Dieciséis hombres, señorita. Se rindió en Mar del Plata con dieciséis menos. ¿Dónde los bajó? En esta costa.
 
@@ -148,7 +144,7 @@ Iriarte se plantó delante del U-977.
 
 —¡Holsenöy! ¿Me lo repite para el programa? Con la fecha.
 
-Pedro se rio, y Malena también, cada uno mirando una vitrina distinta. Iriarte miró a Lucía y se puso serio.
+Pedro se rio, y Malena también, cada uno mirando una vitrina distinta. Iriarte se acercó a Lucía.
 
 —Usted es la de la piedra. La quiero en el programa.
 
@@ -156,7 +152,7 @@ Pedro se rio, y Malena también, cada uno mirando una vitrina distinta. Iriarte 
 
 Malena bajó el teléfono, un segundo tarde. Lucía salió del garaje antes que Pedro.
 
-A media cuadra había una pick-up gris plomo estacionada, grande y nueva. Pedro se detuvo en la vereda, sacó la libreta y anotó la patente. La guardó sin decir nada.
+A media cuadra había una pick-up gris plomo estacionada, grande y nueva. Pedro se detuvo en la vereda, sacó la libreta y anotó la patente.
 
 A la noche, en el hotel, Lucía tenía la planilla abierta sobre la cama, en la hoja del cajón. Pedro estaba sentado en la otra.
 
@@ -164,31 +160,31 @@ A la noche, en el hotel, Lucía tenía la planilla abierta sobre la cama, en la 
 
 —Algo que mida. —Dio vuelta la hoja—. Lo que vi estaba en una playa. Quiero ir a esa playa.
 
-—La de mi padre.
+—La de mi padre. La del recibo.
 
-—La del recibo.
+—¿Qué dice el recibo?
 
-—El recibo dice San Antonio Este. Es un puerto, y en el cuarenta y cinco nadie bajaba una caja en el muelle: la bajaba al norte o al sur, donde nadie mirara. Y usted tiene el domicilio fijado en Bariloche. Si la paran en Río Negro, el juez la detiene.
+—San Antonio Este. Es un puerto, y en el cuarenta y cinco nadie bajaba una caja en el muelle: la bajaba al norte o al sur, donde nadie mirara. Y usted tiene el domicilio fijado en Bariloche. Si la paran en Río Negro, el juez la detiene.
 
 —La defensora dice que no. Que me llaman, y que la causa duerme mientras la CNEA no la mueva.
 
-—Un día de ruta, hasta allá.
+—La defensora no va a estar en el control de Viedma. —Pedro apagó el velador de su lado—. Manejo yo. En los controles, usted duerme.
 
 —Entonces salimos temprano.
 
 * * *
 
-El domingo a las ocho el sol acababa de salir y no se veía. La niebla tapaba la calle del hotel hasta la esquina. Pedro había bajado a cargar nafta y a pagar. Lucía, con la campera puesta, cerraba el bolso cuando sonó su teléfono. Era su madre.
+El domingo a las ocho la niebla tapaba la calle del hotel hasta la esquina. Pedro había bajado a cargar nafta y a pagar. Lucía, con la campera puesta, cerraba el bolso cuando sonó su teléfono. Era su madre.
 
 —Entraron al garaje —dijo Susana—. Se llevaron los cuadernos de tu padre.
 
-Lucía se sentó en el borde de la cama. Su madre siguió:
+Lucía soltó el cierre del bolso.
 
-—Las cajas están en el piso, abiertas. Las de mi letra. Las dejaron vacías. La bicicleta está, las herramientas de tu padre están. Se llevaron los cuadernos. Las de la ropa ni las abrieron.
+—Las cajas están en el piso, abiertas —dijo Susana—. Las de mi letra. Las dejaron vacías. La bicicleta está, las herramientas de tu padre están. Se llevaron los cuadernos. Las de la ropa ni las abrieron.
 
 —No toques nada.
 
-—Eso me dijo el policía —dijo Susana—. Tampoco tenía ganas.
+—Eso me dijo el policía. Tampoco tenía ganas.
 
 —¿Estás sola?
 
