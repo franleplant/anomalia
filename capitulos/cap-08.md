@@ -18,9 +18,9 @@
 
 > Me estaban leyendo.
 
-Lo había empezado en la sala y lo había terminado en la mesa de la cocina, con la luz gris del lago sobre la hoja. Habían vuelto en un remís desde la barrera, y Pedro se había llevado las llaves de su auto, que seguía en el estacionamiento del Centro.
+Lo había empezado en la sala y lo había terminado en la mesa de la cocina, con la luz gris del lago sobre la hoja. Habían vuelto en remís desde la barrera; Pedro tenía las llaves del auto de ella, que había quedado en el Centro.
 
-A la derecha de cada renglón, la columna angosta de las unidades estaba vacía. Empezó a poner una temperatura al lado del péndulo y levantó la lapicera antes del número: el aliento era de otro, y ella había mirado desde unos ojos más altos que los suyos. Ningún renglón tenía hora ni lugar, nada que llevara a un instrumento. Sumó con margen lo que tardaba en verse cada cosa y no le dio ni una hora. El cronómetro decía otra cosa. Cualquier guía de laboratorio mandaba tachar con una raya la casilla en blanco, para que nadie escribiera ahí después. Dejó las suyas sin tachar.
+A la derecha de cada renglón, la columna angosta de las unidades estaba vacía. Empezó a poner una temperatura al lado del péndulo y levantó la lapicera antes del número: el aliento era de otro, y ella había mirado desde unos ojos más altos que los suyos. Ningún renglón tenía hora ni lugar, nada que llevara a un instrumento. Sumó con margen lo que tardaba en verse cada cosa y no le dio ni una hora. El cronómetro decía otra cosa. Las guías que conocía pedían tachar con una raya los espacios en blanco, para que nadie escribiera ahí después. Dejó los suyos abiertos.
 
 A las doce sonó el teléfono. Era el de la gerencia, el de la faja.
 
@@ -48,15 +48,13 @@ Lucía miró la columna vacía.
 
 —Sí —dijo.
 
-Cortó y abrió la computadora. El usuario entraba. En la agenda del TOF-SIMS, sus turnos del jueves y del viernes decían «reasignado».
-
-Kreimer no llamó ese día. A Pedro le había dado una línea en la sala, la de la chica, antes de saber qué era. El resto se quedaba en la hoja.
+Cortó y abrió la computadora. El usuario entraba. En la agenda del TOF-SIMS, sus turnos del jueves y del viernes decían «reasignado». Kreimer no llamó ese día.
 
 Desde la tesis fotografiaba cada hoja del cuaderno y la subía a la compartida antes de dormir. Cerró el cuaderno con la hoja treinta y uno sin fotografiar.
 
 * * *
 
-El martes, Facundo, el marido de Gastón, estaba en el porche cuando ella abrió para sacar la basura. No saludó. Olía a humo de leña, el del ahumadero, y traía un táper con las dos manos.
+El martes, Facundo, el marido de Gastón, estaba en el porche cuando ella abrió para sacar la basura. No saludó. Olía a humo de leña, el del ahumadero, y traía un táper.
 
 —Comé —dijo, y se lo puso contra el pecho—. Después pedile perdón.
 
@@ -70,7 +68,7 @@ Ella dejó el táper encima del cuaderno. Facundo lo corrió a un costado, puso 
 
 —Se te nota en la boca. Sentate.
 
-Se sentó. Él le puso la cuchara en la mano y el teléfono al lado del táper.
+Se sentó. Él le dio la cuchara y apoyó el teléfono al lado del táper.
 
 —Mi hermana, de Córdoba. Dice que en el pueblo ya lo vio todo el mundo.
 
@@ -84,7 +82,7 @@ Apoyó dos dedos en la piedra, el índice y el mayor. Los levantó, y ahí termi
 
 —Comé.
 
-Se llevó una cucharada a la boca. Facundo le dio *play*. Esta vez ella no miró la cara ni la piedra: miró los dedos. Un segundo y algo apoyados. Quien lo había editado había elegido ese cuadro.
+Se llevó una cucharada a la boca. Facundo le dio *play*. Lucía miró los dedos, un segundo y algo apoyados. El video no mostraba ni un cuadro de lo que pasaba después.
 
 —Otra.
 
@@ -94,29 +92,23 @@ Facundo le cargó la cuchara hasta el borde, se la puso en la mano y recién ent
 
 Lucía se rio con la boca llena, y él también, por primera vez desde que había llegado. Ella comió.
 
-—La armó y la desarmó dos veces —dijo Facundo—. La estación. En el galpón, el domingo.
+Lucía raspó el fondo del táper con la cuchara. Facundo se guardó el teléfono y abrió la puerta.
 
-Lucía raspó el fondo del táper con la cuchara. Facundo se guardó el teléfono y se fue. El táper quedó en la mesa.
+—La armó y la desarmó dos veces —dijo—. La estación. En el galpón, el domingo.
 
 El miércoles a la tarde Pedro llegó en el auto de ella y habló de pie.
 
-—El gendarme de la ronda me paró en la barrera —dijo—. Se lo contó el de la mañana. El lunes, a la media hora, el del acompañante volvió a pie desde la Bustillo. Le pidió la planilla del domingo y le sacó una foto.
-
-Lucía tenía la planilla en la cabeza tal como la había visto: motivo, documento, anfitriona. Su apellido estaba en ese casillero, y el de él más abajo, entero.
-
-—Ya sabe dónde vive usted —dijo Pedro—. Ya sabe que la tengo yo.
+—El gendarme de la ronda me paró en la barrera —dijo—. Se lo contó el de la mañana. El lunes, a la media hora, el del acompañante volvió a pie desde la Bustillo. Le pidió la planilla del domingo y le sacó una foto. Ya sabe dónde vive usted. Ya sabe que la astilla la tengo yo.
 
 —En la planilla no está mi dirección.
 
 —Yo la encontré a usted siguiéndola desde la barrera, y yo solo tengo un auto. Él tiene más gente que yo.
 
-El teléfono de Pedro vibró sobre la mesa. En la pantalla decía Malena. Él lo dejó sonar hasta que se cortó y no lo dio vuelta.
+El teléfono de Pedro vibró sobre la mesa. En la pantalla decía Malena. Él lo dejó sonar hasta que se cortó.
 
-Lucía pensó en la foto en el teléfono de ese hombre. Ella, de anfitriona del que tenía la astilla, con la letra del gendarme.
+—A ver —dijo Lucía—. Tengo una revisión abierta y un concurso en junio. No me voy de mi casa porque un hombre sacó una foto.
 
-—A ver —dijo—. Tengo una revisión abierta y un concurso en junio. No me voy de mi casa porque un hombre sacó una foto.
-
-—Porque el lunes no se llevó nada.
+—El lunes se fue sin nada. Va a volver.
 
 —Entonces el que se tiene que ir es usted. Lo que él busca lo tiene usted.
 
@@ -130,8 +122,6 @@ Lucía pensó en la foto en el teléfono de ese hombre. Ella, de anfitriona del 
 
 —Ayer.
 
-Ella fue hasta la mesada y volvió.
-
 —¿El doctor sabe dónde vive usted? —preguntó él—. El de anteojos.
 
 —Sabe.
@@ -142,17 +132,17 @@ Ella fue hasta la mesada y volvió.
 
 Ella abrió la canilla y llenó la pava.
 
-—El viernes —dijo ella—. Y no le aviso a nadie del Centro.
+—El viernes —dijo—. Y no le aviso a nadie del Centro.
 
-El jueves, mientras armaba el bolso, le llegó un mensaje.
+El jueves, mientras armaba el bolso, le escribió Kreimer.
 
 > todo bien con la revisión. quedate tranquila. O.
 
-Lucía lo leyó con una media en la otra mano. Guardó el teléfono en el bolsillo sin contestar, y metió la media en el bolso.
+Lucía guardó el teléfono sin contestar y cerró el bolso.
 
 * * *
 
-El viernes nevó por primera vez en el año. Manejaba Pedro, en su auto; el de ella había quedado en la entrada de su casa, a la vista de la calle. Frente al Centro, del otro lado de la Bustillo, había una pick-up gris plomo estacionada de culata, grande y nueva. El del volante tenía el pelo corto y mascaba algo. No bajó. Ninguno de los dos habló hasta el desvío.
+El viernes nevó por primera vez en el año. Manejaba Pedro, en el auto de él; el de Lucía había quedado en la entrada de la casa, a la vista de la calle. Frente al Centro, del otro lado de la Bustillo, había una pick-up gris plomo estacionada de culata, grande y nueva. El del volante tenía el pelo corto y mascaba algo. No bajó. Ninguno de los dos habló hasta el desvío.
 
 La cabaña era de troncos, con una estufa a leña y una mesa larga. Una mujer de botas de goma les dio la llave y contó los billetes mojándose el pulgar. Pedro prendió la estufa. Lucía se sentó a la mesa con un lápiz y una hoja suelta.
 
@@ -160,7 +150,7 @@ Trazó las columnas con el borde del cuaderno.
 
 > Fecha | Hora | Lugar | Masa | Pedido | Sostenido | Ausencia | Cortó por | Notas
 
-Arriba, a la derecha, escribió «Testigo:» y dejó la línea en blanco. El protocolo pedía una segunda persona del Centro, alguien que supiera qué estaba mirando, y ella no podía llamar a nadie del Centro. La única segunda persona estaba en cuclillas frente a la estufa, soplando una brasa.
+Arriba, a la derecha, escribió «Testigo:» y dejó la línea en blanco. Su plan pedía una segunda persona que supiera qué estaba mirando. La única segunda persona estaba en cuclillas frente a la estufa, soplando una brasa.
 
 Pedro se acercó con las manos negras de hollín y leyó la planilla de pie.
 
@@ -168,15 +158,15 @@ Pedro se acercó con las manos negras de hollín y leyó la planilla de pie.
 
 —Porque es lo que vi.
 
-Él esperó. Ella dio vuelta el lápiz.
+Ella dio vuelta el lápiz.
 
-—Un péndulo que se para se cronometra. Lo suelto desde la misma marca, siempre. Primero solo, para saber cuánto tarda en pararse sin nada. Después yo le pido que se pare, con la astilla en la mano. La diferencia entre las dos es el efecto. El tiempo que yo pierdo afuera es el costo.
+—Un péndulo que se para se cronometra —dijo—. Lo suelto siempre desde la misma marca. Primero solo, para saber lo que tarda sin nada. Después, con la astilla en la mano, le pido que se pare.
 
-—Lo que usted pierde.
+—¿Y lo que usted pierde?
 
 —En la sala fueron casi tres horas. Hay que saber cuánto cuesta cada cosa antes de pedir otra.
 
-—¿Y si le pide que se pare y no se para?
+—Si le pide que se pare y no se para, ¿qué?
 
 —Anoto que no se paró.
 
@@ -194,17 +184,15 @@ Pedro no se movió.
 
 —Eso puede hacerlo.
 
-Pedro se quedó mirando la columna de la ausencia. Fue hasta el auto y volvió con una bolsa del puerto, de las que tienen el nombre de una casa de pesca borrado por el agua. Adentro había plomos de varios tamaños y un carrete de nailon.
+Pedro fue hasta el auto y volvió con una bolsa del puerto, de las que tienen el nombre de una casa de pesca borrado por el agua. Adentro había plomos de varios tamaños y un carrete de nailon.
 
 —Mi abuelo pescaba con estos —dijo—. Los compré acá, pero son los mismos.
 
-Ella eligió uno con forma de gota y lo pesó en la balanza de cocina de la cabaña, que tenía el plato rayado.
-
-El sábado temprano el frío subía del piso y había escarcha en el parabrisas. Pedro colgó el plomo de la viga con el nailon. Lucía marcó con lápiz, en el poste, el punto desde donde lo iba a soltar, y le dio el cronómetro de su padre.
+El sábado temprano, Lucía eligió uno con forma de gota y lo pesó en la balanza de cocina. Pedro lo colgó de la viga con el nailon. Ella marcó con lápiz, en el poste, el punto desde donde lo iba a soltar, y le dio el cronómetro de su padre, que nunca había prestado.
 
 —Cuando lo suelte, apriete. Cuando se pare, apriete otra vez.
 
-Lo soltó. Pedro apretó el botón con el pulgar y no levantó la vista del plomo hasta el final. Desde la muerte de su padre, nadie más que ella había apretado ese botón.
+Lo soltó. Pedro apretó el botón con el pulgar y no levantó la vista del plomo hasta el final.
 
 > 9/5 | 08.20 | cabaña, viga central | plomo 85 g, nailon 1,1 m | — | — | — | se paró solo | Blanco, sin astilla: 4 min 10 s. Cronometró P. F.
 

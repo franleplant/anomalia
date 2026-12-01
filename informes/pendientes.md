@@ -129,3 +129,4 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-02: BLOQUEANTE continuidad (1, ver borradores/parte-1/cap-02-v39-continuidad.md) · cerrado-con-pendientes
 - cap-02: CORREGIR sin resolver (2, ver borradores/parte-1/cap-02-v40-mecanico.md) · cerrado-con-pendientes
 - cap-02: CORREGIR sin resolver (2, ver borradores/parte-1/cap-02-v46-mecanico.md) · cerrado-con-pendientes
+- cap-10: la ficha fija «el 3 de mayo» y el dossier actualizado dice 7 de mayo a las 22:40; unificar fecha (arquitecto en la postbeta)

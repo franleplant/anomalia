@@ -1,0 +1,24 @@
+# cap-17 v25: cambios sobre v24
+
+Revisión dirigida, con Edit pasaje por pasaje. No hay reescritura de escena entera. Criterio: cortar antes que agregar. Lo único que crece es la resistencia en la visita de Hollis.
+
+## Cambios, por impacto
+
+1. **Visita de Hollis** (thriller 1 y 11.1, literario: resistencia y frases flojas, editorial: marca 3 y peor pasaje 1). Sale «Funes no le preguntó por qué.» (además era un *No* + verbo). Ahora Funes pregunta «—¿Por qué?» y Lucía no explica: «—Mire la camioneta.» Funes saca su propia conclusión con la jerga de su oficio: la pick-up está de culata («—Estacionó para irse»). Hollis tiene un acto propio: apunta el teléfono a la vitrina. Funes se pone en medio, y Hollis, antes de dejarse llevar, recorre la sala con la vista hasta Lucía. Así su visita deja una consecuencia: ella sabe que él la vio. Se agregó «de culata» a la pick-up de la ventana (beat 4). Sale «Se le cerró la mano en el bolsillo, sobre el pañuelo.», que el literario marcó y que estaba en la lista de imágenes ya usadas en cap-15. Lucía le habla de usted a Funes, como él a ella.
+2. **Sesión de péndulo del hostal** (pedido del brief por la repetición del dispositivo de cap-19, thriller 2 y 11.2, literario 2, editorial marca 4). Pasa de unas 150 a unas 85 palabras. Salen el caloventor, el hilo de nailon, la pesa que «no volvió» (imagen gastada en la Parte Dos según estilo 5.8), la columna de mayo con abreviaturas (al thriller le costó descifrarla) y la oración que explicaba la hipótesis del mar. Ahora Lucía revisa la filmación y se ve a sí misma quieta hasta los trece minutos y doce segundos: el lector ve el costo y deja de leer «la mujer» como si fuera otra persona. Después, «la cifra más baja de la planilla y la única lejos del mar», en lápiz y con signo de pregunta (PF-04, P-034).
+3. **Andamio de la decisión** (editorial marca 6 y peor pasaje 3, thriller 3 y 11.3, literario: frases flojas). Salen «Si Ismael hubiera subido solo…» y «Si le decía para qué…». Queda la noche de 1997 como deseo concreto. El costo queda como hipótesis con margen: «si una noche de datos alcanzaba para creerle a la suma». Así se cumple el resultado de la ficha (un día sola, unas horas en la ronda) sin dar la regla por probada.
+4. **Exposición de Ismael** (editorial marca 1 y peor pasaje 2, literario: frases flojas). La procedencia de la piedra queda en una réplica corta (abuelo albañil en Huemul, en el cincuenta, el cajón de descarte del Laboratorio 2, «porque estaba tibia»). La medición de Lucía la corta, y «La nave» llega justo antes de su réplica de los tres grados. P-044 queda completo.
+5. **Julián caracterizado desde afuera** (editorial marca 2, literario): sale «Tenía veinte años y una seriedad de alumno que se sabe la lección.».
+6. **Frase trabada** (editorial marca 5, literario): «Tardó en poder hablar, y cuando habló, con la voz gastada, fue para…» queda en «Tardó en poder hablar.».
+7. **Sermón** (literario: frases flojas y subtexto): sale «Ellos saben lo que necesitamos mejor que nosotros.».
+8. **«Que veintidós personas vieron lo mismo.»** pasa a «…me dijeron lo mismo.» (thriller: dónde me perdí y resistencia). Lucía cede la cifra, pero en su propio método. Además concuerda con «Todos los que me contestaron».
+9. **Frases flojas menores** (literario): la mochila de Funes sin «la estufa prendida al lado»; Ismael sin «gastada en los codos»; la piedra queda en «gris del tamaño de una nuez»; sale «Tenía las uñas cortadas al ras, de hospital.»; sale el segundo conteo con el dedo de Funes («Después volvió a la estufa» pasa a «Funes volvió a la estufa.»); el visitante «mascaba chicle»; «una mujer de enfrente» pasa a «del otro lado de la ronda» y «los de enfrente» a «los de lejos»; Ismael «más dulce», sin «que a nadie en toda la noche» ni la sonrisa. Para no recargar *campera*, salen «con las camperas puestas» y «encima de la campera».
+10. **Atribución**: «—Para una nave, tres grados es poco —dijo Lucía.», porque ahora la precede una réplica de Ismael. La escena del hostal abre con «Lucía».
+
+## Notas no atendidas
+
+- **Párrafo del correo de Personal** (literario 1, thriller 6): es el texto canónico de la siembra de P-509 y del progreso de P-119 en cap-17 (contexto previo). Queda palabra por palabra y en su lugar.
+- **Culata del arma** (literario 3): el thriller y el editorial aprueban el cierre, y la oración puede ser el ancla de P-054. Queda intacta.
+- **«no inventa: lo que ve el que tiene más fuerte»** (thriller: dónde me perdí): lo fija la ficha (beat 9, P-036). Queda.
+- **Que Ismael ceda más difícil ante Lucía antes de la ronda** (thriller 5): habría que agregar texto. La concesión ya se ve en «Que después lo cuente ella, que sabe medir» y se cobra en «Lucía, dígales lo que midió».
+- **Un detalle concreto del padre ligado a 1997** (thriller 8, literario 5.6): no lo agrego. Con los insumos de este paso no puedo verificar qué sabe Lucía de esa noche, y el brief pide cortar.

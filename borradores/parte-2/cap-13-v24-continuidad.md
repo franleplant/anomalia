@@ -1,0 +1,26 @@
+# Continuidad — cap-13 v24, «La barranca»
+
+## Usos del objeto revisados
+
+1. **Medición en la playa del médano.** Lucía frena la pesa con los dedos, toca la astilla con la palma desnuda y pierde tiempo al apartar la mano: «Cuando apartó la mano ya no estaba». Vuelve y contrasta diecinueve minutos diez con veintiuno y medio. El costo aparece; conviene precisar en página cuánto duró el pedido de quietud del kilo para que la medición sea reproducible según `biblia/sistema.md`, R2 y regla de bolsillo.
+2. **Auto en la barranca.** Lucía detiene el deslizamiento con la astilla (R5, R18); Pedro apoya la palma y pide la misma quietud antes de que ella deje de pedir (R14). Ella pide ver 1945 y entra en ausencia (R7, R20). Pedro sostiene el auto hasta que se corta su atención y pierde más de cinco horas (R2). La inmovilidad y el costo de ambos están en escena; queda abierta la separación de la mano de Pedro, indicada abajo (R17).
+3. **Después de la barranca:** ningún uso nuevo. La planilla y la cuenta en la guardia registran los dos anteriores.
+
+## Bloqueantes
+
+**B-1. El rescate no sigue la posición de las ruedas.** «giró el volante a fondo hacia el talud, hasta que la rueda de adelante tocó la pared» deja la dirección en el tope izquierdo, con la rueda apoyada contra la tosca. Al sacar el auto, Pedro ordena «Dos cuartas a babor» y «Lucía giró el volante a fondo»; no queda recorrido para ese giro ni se explica cómo la primera marcha despega la rueda de la pared. Contradice la geografía de la escena grande en `escaleta/parte-2/cap-13.md` y la secuencia de la propia v24. **Sugerencia:** fijar una maniobra posible desde esa posición (por ejemplo, enderezar las ruedas antes de avanzar y guiar la cola hacia la huella) y ajustar las órdenes de Pedro a ella.
+
+**B-2. Falta el corte del pedido y la separación de la astilla.** Tras irse la pick-up, «Aflojó los dedos sobre la piedra. El auto bajó apenas y se asentó.» Aflojar los dedos no establece que Pedro deje de pedir ni que pierda el contacto; la escena siguiente lo encuentra ausente cinco horas después. Lucía aparece «con el pañuelo anudado en el puño», pero el texto no muestra que haya apartado la astilla de la palma de Pedro. `biblia/sistema.md`, R2 y R17, distingue el fin de la atención del contacto que prolonga la ausencia; su tabla de cap-13 fija que Lucía saca la astilla de debajo de esa mano con el pañuelo. **Sugerencia:** mostrar el instante en que a Pedro se le corta el pedido y, al volver Lucía, el gesto de retirar la astilla sin tocarla con la piel.
+
+**B-3. La guardia atribuye un olvido incompatible con lo que Pedro acaba de contar.** Pedro responde a la médica con el lugar, el cierre de paso, la marcha atrás y la rueda que sale de la huella; enseguida Lucía afirma «No se acordaba de la tarde». Además, el parte sigue hasta el accidente y termina como respuesta, mientras `escaleta/parte-2/cap-13.md`, escena 5 y beat 12, pide que la frase se le corte antes de llegar a la mano sobre la piedra. `biblia/sistema.md`, R2, establece que el ausente recuerda lo vivido y pierde solo el tramo de ausencia. **Sugerencia:** cortar el parte en un punto visible y hacer que Lucía describa el hueco de horas posterior, sin adjudicarle el olvido de los hechos que sí recuerda. Así conserva la omisión que sustenta la hipótesis de la médica según `dossiers/cap-13.md`, problema 4.
+
+**B-4. El teléfono empieza a filmar fuera de página.** Lucía «apoyó el teléfono contra el parabrisas»; más tarde Hollis levanta «el teléfono que filmaba» y corta la grabación. En el intervalo no se ve a nadie activar la cámara. El video de la barranca es parte de la siembra P-507 de `ledger.md` y del pago previsto en cap-20 (`escaleta/parte-2/cap-13.md`, beat 8). **Sugerencia:** añadir el gesto breve de iniciar la grabación cuando apoya el teléfono, antes de entrar en ausencia.
+
+**B-5. Tres anclas literales de cap-13 dejaron de coincidir.** La v24 conserva el sentido, pero `ledger.md` todavía ancla P-038 en una frase que omite «de la astilla» respecto de «Pedro apoyó la palma encima de la astilla, al lado de los dedos de ella, y pidió lo mismo que pedía ella.»; P-066 conserva una réplica anterior donde ahora figura «Ahora dejo de pedir yo»; y P-507 conserva la lista anterior donde ahora figura «Los videos. Las fotos de todas las hojas. No subí ninguna.» La instrucción de `.claude/agents/continuidad.md` exige que cada ancla ya asignada al capítulo siga en el texto. **Sugerencia:** restaurar las formulaciones ancladas cuando encajen en la escena, o actualizar esas tres anclas durante el cierre de esta versión; mantener las de otros capítulos intactas.
+
+## Ajustes
+
+**A-1. Precisar la procedencia del video que paga cap-20.** La lista de Lucía queda en «Los videos. Las fotos de todas las hojas. No subí ninguna.». En la ficha de cap-13, beat 9, y en P-507 de `ledger.md`, el video del péndulo del jueves en Mar del Plata es la fuente directa de la cifra que Caroline cita en cap-20. El video ya existe por cap-12, así que no se rompe el pago; la lista genérica deja menos visible esa conexión. **Sugerencia:** nombrar el video del jueves en la lista o conservar esta omisión como deliberada en la ficha de cap-20.
+
+BLOQUEANTES: 5
+AJUSTA: 1
