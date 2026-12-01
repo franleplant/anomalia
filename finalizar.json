@@ -148,11 +148,11 @@
    },
    "cap-23": {
     "parte": "parte-3",
-    "paso": "escritor",
+    "paso": "correcciones",
     "base": 20,
     "nueva": 21,
-    "ganador": null,
-    "final": null,
+    "ganador": 22,
+    "final": 24,
     "nota": ""
    },
    "cap-24": {

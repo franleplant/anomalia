@@ -1,0 +1,74 @@
+# Verificación de hechos: cap-26 v27
+
+Borrador leído completo: `borradores/parte-4/cap-26-v27.md`. Contraste principal: `dossiers/cap-26.md` ([D26]); para los antecedentes que el propio dossier remite, `investigacion/u-boats.md` ([UB]), `dossiers/cap-11.md` ([D11]) y la biblia. Sin consulta web ni auditoría nueva de las fuentes externas: «OK» significa coherencia con el material local, no comprobación independiente de una URL. Los documentos de la trama se tratan como **INVENCIÓN NUESTRA**, no como hallazgos de archivo.
+
+## Revisados
+
+| # | Dato en la prosa (cita breve) | Resultado |
+|---|---|---|
+| 1 | «viento del oeste», ripio y álamos en la casa de Kreimer | OK para Dina Huapi en julio ([D26], necesidad 6; [D05]). |
+| 2 | «En la 40, con el lago a la derecha» rumbo al ahumadero | OK: desde Dina Huapi hacia Bariloche, la RN 40 deja el Nahuel Huapi a la derecha ([D26] remite a [D05] y [D15]). |
+| 3 | «antes de las cinco, con la luz ya baja»; «hacia las cuatro» y helada; «hasta que aclaró» | OK para la tarde del lunes 6 y el alba del martes 7 de julio de 2026; [D26] da estación y días. La hora solar exacta no se comprobó de nuevo. |
+| 4 | Teléfono fijo «de tubo» en casa de Kreimer | Verosímil; no se nombra proveedor, que sigue **NO VERIFICADO** en [D26]. |
+| 5 | H-41: caja y tapa de plomo, trébol, lacre, formulario de custodia y copia rosa | **INVENCIÓN NUESTRA** de la biblia y la ficha, recogida en [D26]. El papel amarillento en los dobleces es compatible con la textura de conservación (PSAP Illinois, nivel 2, citado en [D26]). |
+| 6 | Hoja «a máquina, en castellano», sello ilegible, «fs. 6», dos firmas, «por intermedio del intérprete», julio de 1945 | El expediente y su forma concreta son **INVENCIÓN NUESTRA** ([D26], propuesta 1). Hubo actuaciones navales y declaraciones foliadas de tripulantes ([D26]: Memoria de Cancillería, nivel 1; Del Ben, nivel 2). La fórmula, el sello y el intérprete para una hoja así siguen **NO VERIFICADO**. |
+| 7 | «hubo carga desembarcada en la costa sur… y que un bote quedó en tierra» | Declaración ficticia de Dalldorf; no debe leerse como confesión histórica del U-530. Está dentro de la hoja inventada y [D26] la clasifica **INVENCIÓN NUESTRA**. |
+| 8 | «copias carbónicas, en un papel tan fino que se veía la madera… a través» | OK: papel de copia fino y semitraslúcido (PSAP Illinois, nivel 2, en [D26]). Las carbónicas de MARINO son ficticias. |
+| 9 | «P. Freire, capitán de corbeta» en una constancia de 1997; cuadernos y cronómetro de Raúl | **INVENCIÓN NUESTRA** según [D26]; el grado no se atribuye a un oficial real. El cronómetro que arranca al apretar la corona es mecánicamente plausible, pero [D26] no documenta el modelo concreto. |
+| 10 | Fotos impresas del cuaderno de Lucía, fecha del 3 de mayo, y el informe de 1997 | **INVENCIÓN NUESTRA** y continuidad interna. No son documentos reales citados. |
+| 11 | «medialunas y una bola de fraile» | OK como facturas argentinas ([D26], textura). |
+| 12 | «Dalldorf. Ostrm., *Obersteuermann*. Es el navegante» | Función de navegación a bordo: OK ([UB], vocabulario naval). La abreviatura exacta «Ostrm.» sigue **NO VERIFICADO**; [D26] no la documenta. Dalldorf es ficticio. |
+| 13 | Hojas «cosidas por el doblez» y guantes de algodón | Coincide con la descripción del cuaderno de cap-24 que recoge [D26]. Para manipular papel frágil, el dossier advierte que muchos conservadores prefieren manos limpias y secas; esa preferencia sigue **NO VERIFICADO** con fuente abierta. El uso de guantes por Dekker es posible. |
+| 14 | *Bedienungspersonal* = «personal de operación»; *Häftlinge* = «prisioneros» | OK. El segundo término sí designa presos; el primero es alemán técnico usado en el protocolo ficticio, no un cargo administrativo histórico de las SS ([D26], necesidad 4). |
+| 15 | *abwesend* = «ausente»; *mit weißem Faden* = «con hilo blanco» | OK como traducciones. La versión empresarial «desmayo» es una alteración ficticia y explícitamente discutida por los personajes. |
+| 16 | «Pasado el ecuador» en las entradas de junio | Compatible con el cruce del ecuador del U-530 el 17 de junio de 1945 (agregado naval y Op-16-Z, nivel 1, en [D26]/[UB]). |
+| 17 | «27 de junio… 25°41′S, 44°52′O» | Posición **INVENCIÓN NUESTRA**, cerca del centro calculado de la Anomalía de 1945 frente al sur de Brasil ([D26]/[AAS]). La bitácora real se arrojó al mar; no hay posición pública con la que cotejarla. |
+| 18 | «hombres con un número en el pecho», «cosido con hilo blanco» | Compatible en términos generales con identificaciones cosidas en la ropa de presos; la posición exacta y el hilo blanco para esa visión son **NO VERIFICADO** en [D26]. La escena de visión es **INVENCIÓN NUESTRA**. |
+| 19 | Ausencias de «11 minutos» o de «horas»; madera que aísla; Silesia con poco efecto | **INVENCIÓN NUESTRA** compatible con las reglas de `biblia/sistema.md` y la ubicación de la Anomalía en [D26]/[AAS]. No se ofrece como experimento histórico. |
+| 20 | *Nicht ansehen* = «El objeto no se mira»; «*Ansehen* no es mirar, exactamente…» | La orden ficticia se entiende; la glosa posterior de Dekker es demasiado estrecha. Véase problema 2. |
+| 21 | «péndulo», «las operadoras duraban poco» y fecha «9.2.45» | Protocolo y destinos personales **INVENCIÓN NUESTRA**. El 9 de febrero de 1945 es compatible con la evacuación de Gross-Rosen/Riese documentada en [D26] (USHMM, niveles 1-2). No se afirma que Hanna perteneciera a un subcampo masculino real. |
+| 22 | «el Doktor», «el aparejo de torpedos», «Adler, 30. Juni» | Tripulación y sucesos **INVENCIÓN NUESTRA**. La forma «Juni» y el cambio de letra en un cuaderno en Kurrent son verosímiles, pero una cabecera de mes alemán en letra latina sigue **NO VERIFICADO** ([D26], necesidad 8). |
+| 23 | «a nueve nudos» frente a Brasil; «la corriente… al sudoeste, más o menos un nudo» | Ambas magnitudes son compatibles con [D26]: 9 nudos de superficie al sur de 20° S según los interrogatorios (nivel 1); corriente de Brasil hacia el sudoeste y valor redondo de un nudo según Bilo et al. 2014 (nivel 2). La deducción que sigue no cierra: problema 1. |
+| 24 | «cuarenta millas a nueve nudos» = «cuatro horas y media» | Aritmética redondeada correcta: 40/9 = 4,44 horas. Que el barco estuviera sin timonel ese tiempo es **INVENCIÓN NUESTRA**, no una conclusión histórica sobre el U-530. |
+| 25 | Teléfono corporativo apagado en el horno; pick-up que busca la tranquera | OK con la posibilidad condicional de [D26]: una ubicación previa solo si la empresa pidió la localización cuando el aparato estaba encendido. La prosa no atribuye poderes nuevos al horno ni dice que hubo seguimiento continuo. |
+| 26 | «*Wer einen Mann sucht, sucht keine Kiste*» | Frase ficticia de Vogel en el cuaderno inventado ([D26], **INVENCIÓN NUESTRA**), no cita de un documento alemán real. |
+| 27 | Carbónicas de agosto de 1945 a diciembre de 1952; «cajón… Inalco»; «muebles del Führer» | MARINO y los informes son **INVENCIÓN NUESTRA**. Hitler en Inalco es **LEYENDA** puesta dentro de una carbónica ficticia y atribuida a quien la escribió, no afirmación del narrador ([D26], LEYENDA). |
+| 28 | Servilleta: «San Antonio Este, 18 de julio de 1945… Avistado periscopio» | La fecha y el aviso de periscopio tienen antecedente en documentación de la Armada citada vía prensa en [UB] (nivel 3). Las 12.10, el rumbo N, el texto del parte y «Vigía: Marinero Javier Freire» son reconstrucción **INVENCIÓN NUESTRA** escrita por Pedro, no transcripción del parte histórico. |
+| 29 | «25 de junio… 22°30′S, 41°10′O» | Otra posición **INVENCIÓN NUESTRA**. Desde el ecuador el 17/6 exigiría una velocidad media alta frente a las velocidades declaradas; véase problema 3. |
+| 30 | «Lüderitzbucht… Es en Namibia. Entonces era África del Sudoeste alemana»; dunas, niebla, isla con cautivos | Lüderitzbucht y el paisaje remiten a la infancia ficticia de Vogel en 1901-1906 (`biblia/historia-secreta.md`). La colonia alemana corresponde a esa infancia, no a junio de 1945. «Entonces» es ambiguo: precisar «cuando nació» o «cuando era chico». La memoria proyectada es **INVENCIÓN NUESTRA**; [D26] no ofrece fuente específica para el topónimo ni para la historia colonial. |
+| 31 | «*Nr. 17, Lewin, H., Breslau*», «9.2.45», «a.d.F.e.», *Auf der Flucht erschossen* | Hanna, el número, la abreviatura y su muerte son **INVENCIÓN NUESTRA**. El eufemismo «muerto en intento de fuga» sí está documentado por el Mauthausen Memorial (nivel 1) y JewishGen (nivel 4) en [D26]. «Muerta al intentar huir» pierde el sentido de *erschossen* («muerta a tiros»): sugerencia de precisión, «fusilada al intentar huir» o «muerta a tiros al intentar huir». |
+| 32 | Doce nombres, edades y ciudades: Zawiercie, Munkács, Bendin/Będzin, Chrzanów, Debrecen, Olkusz, Ungvár, Dombrowa, Breslau, Czeladz, Szatmár | Lista **INVENCIÓN NUESTRA**. [D26] avala «Bendin» como nombre ídish oído por Pfister y «Będzin» como nombre polaco dicho por Dekker. La exactitud de cada combinación nombre + edad + pueblo frente a registros de víctimas es **NO VERIFICADO**. «Chrzanów» con grafía polaca en el manuscrito alemán merece revisión, aunque Dekker puede normalizarla al leer. |
+| 33 | «Kupferberg, Herschel… Bendin» | Riesgo MEDIO abierto en [D26]: el apellido figura asociado a Będzin en un resultado de búsqueda sobre una víctima real, pero la ficha no se abrió; la coincidencia exacta y las demás once identidades son **NO VERIFICADO**. La recomendación del dossier es cambiar el apellido y verificar la lista antes del cierre. |
+| 34 | «suai, drai… Jérshel» en el cuaderno de Rosa | Continuidad interna de [D11] y de la lista ficticia; no es una cita histórica. |
+
+## Problemas que requieren corrección
+
+1. **Cuenta de la corriente (BLOQUEANTE).** Citas: «La observada de la tarde siguiente queda unas cuarenta millas atrás, y cuatro o cinco al sudoeste. La corriente de Brasil corre al sudoeste, más o menos un nudo» y «Las dos cuentas dan lo mismo». Una corriente de un nudo actúa durante toda la navegación, también cuando hay timonel: entre dos observaciones separadas por aproximadamente un día desplazaría el barco unas 24 millas, no solo las cuatro o cinco de las horas supuestamente perdidas. Además, su componente sudoeste favorece parte del rumbo hacia San Matías. Con las posiciones y los datos que la escena da, la deriva no es una segunda prueba independiente de las cuatro horas y media. **Corrección:** conservar la cuenta de 40/9 y quitar «Las dos cuentas dan lo mismo» y el argumento de «cuatro o cinco» por la corriente; o mostrar una estima que ya haya descontado la deriva de todo el intervalo y explicar qué diferencia adicional se mide. **Fuentes:** [D26], «Cómo se hace la cuenta» y «La corriente de Brasil» (Bilo et al., *Ocean Dynamics*, 2014, nivel 2); aritmética propia. El informe de v14 ya registraba este problema; v27 conserva la afirmación.
+
+2. **Significado de *ansehen* (BLOQUEANTE).** Cita: «*Ansehen* no es mirar, exactamente… Es mirar a alguien a la cara. Ponerle atención». El verbo alemán también se usa para mirar **algo**; no exige una persona ni una cara. La glosa contradice el complemento «el objeto» de la misma norma y hace pasar una lectura estrecha por dato lingüístico. **Corrección:** «*Ansehen* es mirar algo, fijarse en ello. Pfister escribe que no lo miren»; si la intención es introducir la atención como regla del objeto, que Dekker la proponga como interpretación del protocolo, no como significado obligatorio del verbo. **Fuente:** la traducción «El objeto no se mira» que el propio pasaje y [D26] dan a *Nicht ansehen*; [D26] no documenta la precisión «a la cara». Sin web, la glosa nueva queda sujeta a cotejo con un diccionario antes de fijarla.
+
+3. **Velocidad implícita hasta el 25 de junio (observación, no bloqueante).** Cita: «25 de junio. 03.10. 22°30′S, 41°10′O». [D26]/[UB] sitúan el cruce del ecuador el 17/6 y la velocidad declarada en superficie en 7,5 nudos hasta 20° S, con inmersión diurna. Desde el ecuador hacia 30° O, punto aproximado del cálculo del dossier, a esa coordenada hay del orden de 1.500 millas: la media necesaria ronda 8 nudos durante los ocho días, incluso contando horas sumergido. **Corrección si se busca concordancia con la declaración pública:** atrasar la posición o la fecha, o hacer explícito que la navegación real desmintió lo declarado por Wermuth. Es una posición inventada y la bitácora real falta; la discrepancia no prueba por sí sola un error histórico. **Fuente:** [D26], «Lo único público» y «presupuesto de tiempo»; distancia aproximada, cálculo propio.
+
+4. **Época de «África del Sudoeste alemana» (aclaración).** En «Ahí nací… Entonces era África del Sudoeste alemana», «entonces» puede leerse como la fecha de la entrada de 1945. La colonia alemana corresponde a la niñez de Vogel, que la biblia ubica a comienzos del siglo XX. **Corrección:** «Cuando él nació, era África del Sudoeste alemana». **Fuente local:** `biblia/historia-secreta.md`, historia de Vogel en Lüderitzbucht (1901-1906); el capítulo no reclama que el territorio siguiera bajo Alemania en 1945.
+
+## Leyenda e invención frente a la voz narradora
+
+No hay un pasaje que afirme como hecho histórico que Hitler vivió en Inalco, que el U-530 descargó la caja, o que existieron el protocolo de Pfister, el cuaderno de Dalldorf, MARINO, Hanna y su lista. La leyenda de los «muebles del Führer» está dentro de una carbónica ficticia. Las frases citadas de documentos inventados están encuadradas como tales en la ficción. La única afirmación de época cuya referencia temporal conviene despejar es «Entonces era África del Sudoeste alemana» (problema 4).
+
+## Citas textuales de obras o documentos reales
+
+Ninguna para agregar a `informes/citas-y-permisos.md`. *Auf der Flucht erschossen* es una fórmula histórica breve, no una transcripción de una obra concreta; la declaración, las carbónicas, el protocolo, la bitácora y el parte en servilleta son textos de la novela.
+
+## NO VERIFICADO en esta revisión
+
+1. Forma exacta, fórmula de preguntas, sello e intérprete de la supuesta hoja naval de 1945.
+2. Abreviatura «Ostrm.» para *Obersteuermann*.
+3. Que ninguno de los nombres ficticios de la tripulación coincida con uno real del U-530 (no hay lista completa en [D26]/[UB]).
+4. Ubicación precisa del número cosido y uso de hilo blanco en la ropa de los presos vistos.
+5. Uso de cabeceras de mes en letra latina dentro de un cuaderno de navegación en Kurrent.
+6. Identidad exacta «Herschel Kupferberg, Bendin» y ausencia de coincidencias de las otras once combinaciones en registros de víctimas.
+7. Modelo concreto del cronómetro de Raúl y práctica histórica de guantes de algodón para ese papel.
+8. La hora «12.10», rumbo N y texto del avistamiento del 18 de julio como datos del parte real (aquí son ficción).
+9. La glosa lingüística de *ansehen* mediante fuente lexicográfica de nivel 1-3; [D26] solo avala «no mirar».
+
+BLOQUEANTES: 2
