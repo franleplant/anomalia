@@ -1,33 +1,26 @@
 # cap-11 — Cumplió
 
-**POV:** Pedro. Domingo 17 a miércoles 20 de mayo de 2026, Mar del Plata.
+**POV:** Pedro. 17-20 de mayo de 2026, Mar del Plata.
 
 ## Qué pasa
 
-1. **Los Tilos (domingo 17).** «Tres domingos sin venir». Marzo en el cuaderno: «suai, drai», «suai, drai, jérshel», con los dedos; el 28/3, el ruido con la lengua. Pedro gira la silla hacia la astilla: una isla de piedra, niebla, cadenas, una señora que canta. Lucía anota «dunas y niebla: no cuadra». La frase alemana, con voz de mando; Rosa la copia. Las fotocopias, «Hasta el viernes.». De noche, a Malena: «Se queda unos días alguien en casa: Lucía, la del Centro.»
-2. **El ropero y los memos (lunes 18).** El cartel, el ropero de cedro; «¿Acá se cayó?» sin respuesta. Lucía no se deja grabar ni dice quién pasó la figura. Un fragmento, «a high personage» en una casa sobre el Nahuel Huapi; «Once avisos», ninguna respuesta. «¿Y el recibo, ahora sí?» «No.»; «Una fuente.»; «Mide bien su hija.»
-3. **El martes.** Lucía con la defensora; la manga se sube: cuatro marcas amarillas en la muñeca; se la baja. Pedro llama a Olaciregui desde el balcón: «Necesito verte.»
-4. **La vereda (miércoles 20).** «Averigualo. Mi viejo cumplió.»; «Saludala a Lucía». «Pedro no le había dicho dónde estaba.» «Tu viejo fue un buen marinero […] Cumplió.» Pedro la llama: «Apague la luz.»
+Pedro lleva a Lucía y la astilla a Los Tilos. Rosa muestra su cuaderno: Javier contó con los dedos e hizo un ruido con la lengua. Lucía copia las horas. Pedro gira la silla hacia la astilla. Javier describe una isla de piedra, niebla, arena móvil, gente encadenada, una galería y una señora que canta. Lucía escribe «dunas y niebla: no cuadra». Javier pronuncia una frase alemana; el traductor da «Si buscas un hombre, no buscas una caja». Rosa la copia y entrega fotocopias. Esa noche avisa que Javier no duerme y pide la silla contra la ventana. Pedro informa a Malena que Lucía se queda en su casa.
 
-## Qué aprende cada uno
-- **Lucía:** las horas de Rosa, la isla, la frase, los memos del lago.
-- **Pedro:** las marcas de la muñeca; que Olaciregui sabe dónde está Lucía y cómo se llama.
-- **Malena:** que Lucía está en casa de su padre y que sabe quién pasó la figura.
-- **Olaciregui:** que Pedro protege a una investigadora.
+El lunes visitan la casa del Puerto. Pedro enseña el ropero de la lata y evita responder por su caída. Ante Malena sostiene la mentira de Bahía Blanca. Ella trae avisos copiados a Washington: un fragmento sitúa a una persona importante en una casa sobre el Nahuel Huapi, accesible por agua. Son once avisos sin respuesta. Lucía rechaza la grabación, admite que la figura es suya y calla quién la filtró. Pedro no muestra el recibo; Malena calla su fuente.
 
-## Qué cambia
-Pedro paga con su padre un pedido a su mentor; la casa deja de ser refugio.
+El martes, durante la llamada de Lucía a la defensora, Pedro ve cuatro marcas amarillentas en su muñeca. Calla y llama a Olaciregui. El miércoles lo espera abajo, pide que dejen tranquila a Lucía y apela a su padre: «Mi viejo cumplió». Olaciregui promete averiguar, menciona un té en el sur y demuestra saber dónde está Lucía. Pedro la ve iluminada desde la calle y le ordena apagar la luz. La casa deja de ofrecer resguardo.
 
-**Apertura:** imagen quieta. **Cierre:** imagen, peligro. Última oración: «Pedro quedó debajo del farol, con el teléfono en la oreja.»
+**Aprenden:** Lucía, el registro y los memos; Pedro, la herida y el alcance de Olaciregui; Malena, la autoría de la figura; Olaciregui, el pedido de Pedro.
+
+**Apertura:** imagen quieta, astilla sobre la mesa. **Cierre:** imagen de peligro. Última oración: «Pedro quedó debajo del farol, con el teléfono en la oreja.»
 
 ## Imágenes ya usadas: no repetir
-- La ventana del lado del mar que no se ve.
-- Las horas en el borde de la planilla; «dunas y niebla: no cuadra».
-- «Atrás la arena es alta. Se mueve.»
-- «Novedad ninguna, señora.» / «Recibido».
-- «DEMOLICIÓN» en rojo; la puerta del medio levantada desde abajo.
-- La regla; «Cuatro por ciento».
-- Las marcas «ya amarillas en los bordes»; la manga hasta los nudillos.
-- «un número que no marcaba desde abril».
-- El olor de las harineras.
-- La única ventana prendida; Pedro bajo el farol.
+
+- Ventana sin mar; silla hacia la astilla.
+- Dedos, ruido con la lengua, horas copiadas.
+- Arena móvil; galería; señora que canta bajo.
+- Birome verde y alemán; «Novedad ninguna, señora.» / «Recibido».
+- «DEMOLICIÓN» en rojo; puerta del ropero levantada.
+- Regla y cuatro por ciento.
+- Marcas amarillas; manga y llamada desde el balcón.
+- Harineras, ventana iluminada, farol.

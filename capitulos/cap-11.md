@@ -1,6 +1,6 @@
 # Cumplió
 
-Lucía puso la astilla sobre la mesa de la sala común, envuelta en el pañuelo, porque Pedro se lo había pedido en el estacionamiento. Pedro corrió el pañuelo hasta el borde, cerca de su padre. Javier estaba de cara a la ventana, del lado del mar, que desde Los Tilos no se veía.
+Lucía puso la astilla sobre la mesa de la sala común, envuelta en el pañuelo. Pedro corrió el pañuelo hasta el borde, cerca de su padre. Javier estaba de cara a la ventana, del lado del mar, que desde Los Tilos no se veía.
 
 Rosa vino del office con el termo. Miró la astilla y después a Pedro.
 
@@ -16,7 +16,7 @@ Rosa se sentó del lado del viejo, con la silla de plástico entre él y la mesa
 
 —De cada cosa. Si no, ¿cómo sé cuándo fue?
 
-Lucía señaló el cuaderno con la bombilla. Rosa no se lo pasó. Lo abrió, pero no en abril, donde Pedro había leído de pie en el pasillo. Fue más atrás, a marzo, y se lo puso delante a él.
+Lucía señaló el cuaderno con la bombilla. Rosa no se lo pasó. Lo abrió en marzo, unas hojas antes de lo que Pedro había leído en abril, y se lo puso delante a él.
 
 —Esto es de su papá, mi hijo. No es de la residencia. Se lo muestro a usted.
 
@@ -56,15 +56,19 @@ Lucía terminó el renglón, escribió algo en el margen y le acercó la planill
 
 —*Wer einen Mann sucht, sucht keine Kiste*.
 
-Lo dijo entero, con voz de mando, sin ninguna de las pausas de lo anterior. Pedro sacó el teléfono y se quedó con el pulgar sobre la pantalla: no sabía por dónde se empezaba a escribir eso. Lucía se lo sacó, tecleó y se lo devolvió. El traductor decía «Si buscas un hombre, no buscas una caja».
+Lo dijo entero, con voz de mando, sin ninguna de las pausas de lo anterior. Pedro sacó el teléfono y se quedó con el pulgar sobre la pantalla. Lucía se lo sacó, tecleó y se lo devolvió. El traductor decía «Si buscas un hombre, no buscas una caja».
 
-—Cosas en alemán, sí —dijo Rosa, inclinada sobre la pantalla—. Esto no. —Destapó la birome verde y lo copió en el cuaderno, letra por letra—. Ya está, mi hijo. Tápela.
+—Cosas en alemán, sí —dijo Rosa, inclinada sobre la pantalla—. Esto no, nunca. —Destapó la birome verde y lo copió en el cuaderno, letra por letra—. Ya está. Tápela.
 
 Pedro dobló las puntas del pañuelo sobre la astilla y se la pasó a Lucía, que la guardó en el bolsillo de adentro. Su padre siguió el pañuelo con los ojos hasta la campera de ella.
 
 —Son fotocopias del cuaderno —dijo Rosa, de vuelta del office con un sobre de papel madera—. Las tenía hechas por si el doctor las pedía. Hasta el viernes.
 
-Le dio el sobre a Lucía, pero miraba a Pedro. Pedro dijo que sí con la cabeza. Lucía guardó el sobre y se paró para irse. Javier se enderezó en la silla, con la espalda separada del respaldo.
+Le dio el sobre a Lucía, pero miraba a Pedro.
+
+—Lo cuida ella —dijo Pedro.
+
+Lucía guardó el sobre y se paró para irse. Javier se enderezó en la silla, con la espalda separada del respaldo.
 
 —Novedad ninguna, señora.
 
@@ -80,19 +84,19 @@ Pedro contestó ese.
 
 * * *
 
-El lunes temprano fueron a la casa del Puerto. El cartel del desarrollador ya tapaba la ventana de la sala: un edificio de vidrio dibujado en computadora y, abajo, «DEMOLICIÓN» en letras rojas. La llave seguía siendo de Pedro hasta la escritura, a fines de junio. Lucía había pedido ver dónde había estado la caja. Subieron por la escalera angosta, él adelante, con la mano en el caño.
+El lunes temprano fueron a la casa del Puerto. El cartel del desarrollador ya tapaba el frente: un edificio de vidrio dibujado en computadora y, abajo, «DEMOLICIÓN» en letras rojas. Pedro entró con la llave, que iba a ser suya hasta la escritura, a fines de junio. Subieron por la escalera angosta, él adelante, con la mano en el caño.
 
-En el cuarto de los abuelos, Pedro abrió el ropero de cedro.
+En el cuarto de los abuelos, Pedro abrió el ropero de cedro. En el estante de arriba no quedaba más que una valija de cartón.
 
-—Arriba —dijo—. Atrás de una valija de cartón. Una lata de galletitas. Mi viejo la bajaba una vez por año y no sé para qué.
+—Atrás de esa valija —dijo—. Una lata de galletitas. Mi viejo la bajaba una vez por año y no sé para qué.
 
-—¿Acá se cayó? —preguntó Lucía, con la vista en la puerta que daba a la escalera.
+—¿Y en esta escalera se cayó usted? —preguntó Lucía.
 
 —Bajemos, que acá no hay calefacción.
 
 Cerró el ropero. La puerta del medio nunca había encajado. La levantó un poco desde abajo, como hacía su madre, y encajó.
 
-Malena tenía que llegar a media mañana, y a esa hora Lucía iba a estar caminando por la escollera; lo habían arreglado en el auto. El portero sonó antes.
+Volvieron al departamento antes de las diez. Malena tenía que llegar a media mañana, y el portero sonó antes.
 
 —Es ella —dijo Pedro—. Si quiere, baje por la escalera mientras sube.
 
@@ -118,7 +122,11 @@ Malena abrió la carpeta. Eran fotocopias de hojas a máquina, con un papel blan
 
 —Sí.
 
-Malena guardó el teléfono en el bolsillo. Esperó a que Lucía se sentara.
+—No lo publico. Es para no citarla mal.
+
+—No me va a citar.
+
+Malena guardó el teléfono en el bolsillo.
 
 —La figura del portal, la del círculo rojo, ¿es suya?
 
@@ -132,7 +140,7 @@ Malena le apoyó la regla al costado de la primera hoja.
 
 —¿Para qué la regla? —dijo Lucía—. Es una fotocopia.
 
-—La fotocopiadora del archivo achica. Cuatro por ciento.
+—La fotocopiadora del archivo achica un cuatro por ciento.
 
 Lucía acercó la silla. Malena leyó en voz alta:
 
@@ -144,7 +152,7 @@ Lucía acercó la silla. Malena leyó en voz alta:
 
 —Eso es lo que busco.
 
-Pedro leyó las hojas como leía los partes, por lo que faltaba. Malena alineó las fotocopias contra la regla y le preguntó a Lucía:
+Malena alineó las fotocopias contra la regla y le preguntó a Lucía:
 
 —¿La puedo llamar otra vez?
 
@@ -170,21 +178,21 @@ Malena cerró la carpeta con la regla adentro. En la puerta le habló bajo, solo
 
 —Chau, pa.
 
-La puerta se cerró. Lucía puso la pava en el fuego.
+La puerta se cerró. Lucía sacó del fuego la pava, que hervía desde hacía rato.
 
 —Mide bien su hija.
 
 * * *
 
-El martes a la mañana Lucía habló con la defensora desde la cocina. Tenía sobre la mesada el dorso de la resolución de la CNEA, con los números de Gastón arriba, y anotaba abajo lo que le dictaban: el número de la causa, la suspensión, el concurso «en suspenso».
+El martes a la mañana Lucía habló con la defensora desde la cocina. Anotaba el número de la causa en el dorso de la resolución de la CNEA, debajo de los números de Gastón.
 
 —¿Y si la CNEA lo mueve? —preguntó, y escuchó la respuesta con la birome quieta—. Sí, doctora. Atiendo.
 
 Se estiró hacia la pava sin soltar el teléfono. La manga del buzo se le subió hasta el codo. En la muñeca tenía cuatro marcas en fila, del ancho de unos dedos, ya amarillas en los bordes.
 
-Pedro estaba en la mesa, con la taza. Ella se bajó la manga sin mirarlo, apretó el teléfono contra el hombro y siguió escribiendo.
+Se bajó la manga sin mirar a Pedro, que estaba en la mesa con la taza, y siguió escribiendo con el teléfono apretado contra el hombro.
 
-Pedro salió al balcón. Buscó en el teléfono un número que no marcaba desde abril y lo marcó. Olaciregui atendió al segundo tono.
+Pedro salió al balcón. Buscó el número de Olaciregui, que no marcaba desde abril, y lo llamó. Atendió al segundo tono.
 
 —Necesito verte.
 
@@ -194,9 +202,9 @@ Pedro salió al balcón. Buscó en el teléfono un número que no marcaba desde 
 
 —El miércoles a la noche. Paso por tu casa.
 
-Pedro volvió a entrar. Lucía había cortado. No le preguntó con quién había hablado. Tenía la manga bajada hasta los nudillos.
+Cuando Pedro volvió a entrar, Lucía había cortado y no le preguntó con quién había hablado. Tenía la manga bajada hasta los nudillos.
 
-El miércoles, después de cenar, bajó a esperarlo a la vereda para que no subiera. Había llovido toda la tarde. El viento venía del mar, del lado del puerto, y traía el olor de las harineras.
+El miércoles, después de cenar, Pedro bajó a esperarlo a la vereda para que no subiera. El viento venía del mar, del lado del puerto, y traía el olor de las harineras.
 
 Olaciregui llegó puntual. Bajó de un taxi con el sobretodo abrochado hasta arriba y las manos vacías. Le pidió al taxista que lo esperara.
 
@@ -220,7 +228,7 @@ Olaciregui llegó puntual. Bajó de un taxi con el sobretodo abrochado hasta arr
 
 —A tu edad yo ya no me mojaba ni los pies.
 
-—Te quiero pedir una cosa. Hay una investigadora del Centro Atómico Bariloche. La denunciaron por una faja que cortó en un laboratorio. Tiene un juez encima. Le suspendieron el concurso. No hizo nada que no hubiera hecho yo.
+—Te quiero pedir una cosa. Una investigadora del Centro Atómico Bariloche tiene un juez encima y el concurso suspendido, por una faja que cortó en un laboratorio. No hizo nada que no hubiera hecho yo.
 
 —¿Y vos qué tenés que ver con una física?
 
@@ -232,7 +240,7 @@ Olaciregui llegó puntual. Bajó de un taxi con el sobretodo abrochado hasta arr
 
 —¿Quiénes, Pedro? ¿Cómo se llama la investigadora?
 
-—Averigualo. Mi viejo cumplió.
+—Lo leíste en la nota. Mi viejo cumplió.
 
 Olaciregui tardó en hablar. El viento le levantaba el faldón del sobretodo.
 
@@ -252,7 +260,7 @@ Pedro no le había dicho dónde estaba.
 
 —Tu viejo fue un buen marinero —dijo Olaciregui, con un pie adentro del taxi—. Cumplió.
 
-El taxi dobló en la esquina. Pedro buscó la ventana. Lucía estaba inclinada sobre la mesa, con papeles abiertos, entera bajo la lámpara. La llamó. Ella atendió al primer tono.
+El taxi dobló en la esquina. Pedro buscó la ventana. Lucía estaba inclinada sobre la mesa, con papeles abiertos, entera bajo la lámpara. La llamó y la vio levantar la cabeza.
 
 —Apague la luz.
 
