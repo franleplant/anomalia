@@ -4,7 +4,7 @@
 >
 > El C.N. entró con un paquete de confitería y salió con otro, envuelto en papel de diario. Lo abrió en la ruta, de noche.
 >
-> Esperé al volante, con el motor en marcha, frente a la ventana de la cocina. El anciano se asomó a esa ventana varias veces. Miraba al chofer.
+> Esperé al volante, con el motor en marcha, frente a la ventana de la cocina. El anciano se asomó varias veces. Miraba al chofer.
 
 ## cap-17
 
@@ -52,6 +52,6 @@
 
 > 12.7.26. Domingo, 23.40.
 >
-> Para el relevo. La cuota de Los Tilos la paga la familia, con recibo a nombre de mi padre. El caldo, los sábados, en la olla grande de mi madre. A la tarde, la silla vuelta hacia la ventana.
+> Para el relevo. La cuota de Los Tilos la paga la familia, con recibo a nombre de mi padre. Llevarle el caldo los sábados, en la olla grande de mi madre. A la tarde, ponerle la silla frente a la ventana.
 >
 > Si pregunta por el cabo, que le digan que está de guardia.

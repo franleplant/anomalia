@@ -2,11 +2,15 @@
 
 Generado por `herramientas/libro.py siembras`. Una siembra perdida es bloqueante: el escritor la restaura como corrección.
 
-- Promesas: 231 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 2
+- Promesas: 231 · siembras perdidas: 5 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 2
 
 ## Perdidas
 
-Ninguna.
+- P-077: «Un oficial, 1984. Joven. Solapas anchas.» no está en epígrafe parte-5, cap-22
+- P-077: «Dijo, con la palma todavía apoyada, hacia alguien fuera de la luz:» no está en epígrafe parte-5, cap-22
+- P-077: «Voz: pareja; baja al final.» no está en epígrafe parte-5, cap-22
+- P-077: «Lo grabado en esa cámara hasta entonces» no está en epígrafe parte-5, cap-22
+- P-077: «Denuncia: no consta.» no está en epígrafe parte-5, cap-22
 
 ## Sin ancla
 

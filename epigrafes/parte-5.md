@@ -8,7 +8,7 @@
 >
 > Pedido: guardar.
 >
-> Contenido: nombres, uno detrás de otro, cada uno con la edad y el pueblo. En polaco, en ídish, en húngaro, en alemán.
+> Contenido: nombres, uno detrás de otro, cada uno con la edad y el pueblo. En polaco, ídish, húngaro y alemán.
 >
 > Duración del pedido y costo: no constan.
 >
@@ -90,24 +90,6 @@
 >
 > Nadie le separó la mano.
 
-## cap-36
-
-> Un oficial, 1984. Joven. Solapas anchas.
->
-> La galería del Brazo, la cámara. Inspección de mayo.
->
-> Contacto: la palma desnuda.
->
-> Pedido: saber.
->
-> Lo grabado en esa cámara hasta entonces: desde noviembre de 1952.
->
-> Dijo, con la palma todavía apoyada, hacia alguien fuera de la luz: «Ya está».
->
-> Cara: no consta. Voz: pareja; baja al final.
->
-> Denuncia: no consta.
-
 ## cap-37
 
 > Tomás Yáñez, 2026.
@@ -140,7 +122,7 @@
 
 > Sesión del 19 al 20/9/2026. Centro Atómico Bariloche, pabellón viejo. Puerta abierta.
 >
-> Núcleo: bajo lona, sobre tacos de madera. Mirado desde las 22.20.
+> Núcleo: bajo lona, sobre tacos de madera. Observación: desde las 22.20.
 >
 > Cadena: 180 personas, en 4 filas, mano con mano. Foco: L. E.
 >

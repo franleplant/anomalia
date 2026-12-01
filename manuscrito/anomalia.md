@@ -65,19 +65,19 @@ A los centinelas los habían puesto de espaldas al mar.
 
 Eran cuatro, a unos treinta pasos uno de otro sobre el lomo del médano alto que cerraba la caleta por el este, y a los cuatro les tocaba la misma meseta: una raya más negra que el cielo, la jarilla que bajaba de ella hasta el pie de la arena y, entre la jarilla, la huella por donde el camión había bajado a la tarde con los faros apagados. Era la tierra más indiferente que la Armada había mandado vigilar; en cuatro siglos había visto pasar menos gente de la que cabía en un vagón de segunda, y no tenía nada que ofrecerle a un centinela salvo su tamaño. Javier Freire, marinero voluntario, dieciocho años cumplidos en marzo, la miraba porque se lo habían ordenado, con la manta terciada, el elástico de invierno debajo de la blusa y el Mauser con la bayoneta calada.
 
-Del lado izquierdo, hacia el oeste, a varios kilómetros, sobre la barranca, había una ventana encendida, chica y amarilla. Un puestero que no se acostaba, pensó Javier, o una mujer con un chico enfermo. Al rato el cabo ensilló y salió al trote por la huella en esa dirección; Javier lo siguió de oído mientras pudo, y después siguió mirando la ventana, que duró todavía un poco y de golpe no estuvo. El cabo volvió al paso, desmontó junto a la camioneta y anunció con voz de dar novedades que les había pedido a los del rancho que apagaran, porque había maniobras. En aquel territorio la palabra «maniobras» alcanzaba para casi todo lo que la gente de uniforme hacía de noche, y en el puesto la recibieron con la misma fe que el parte del tiempo. El cabo fue a desensillar.
+Del lado izquierdo, hacia el oeste, a varios kilómetros, sobre la barranca, había una ventana encendida, chica y amarilla. Un puestero que no se acostaba, pensó Javier, o una mujer con un chico enfermo. Al rato el cabo ensilló y salió al trote por la huella en esa dirección; Javier lo siguió de oído mientras pudo. La ventana duró todavía un poco y de golpe no estuvo. El cabo volvió al paso, desmontó junto a la camioneta y dijo que el puestero no iba a prender más la lámpara esa noche: había maniobras. En aquel territorio la palabra «maniobras» alcanzaba para casi todo lo que la gente de uniforme hacía de noche, y en el puesto la recibieron con la misma fe que el parte del tiempo. El cabo fue a desensillar.
 
 Arriba de la meseta, alto hacia el noroeste, había una luz que no parpadeaba y brillaba más que cualquier estrella. Javier no sabía cómo se llamaba. Los viejos del puerto les tenían nombre a todas las luces de la costa, desde el faro de Mogotes hasta el farolito de la punta de la escollera, y a ninguna del cielo; él había salido a ellos.
 
 A la derecha, el bulto más cercano era Montiel, un conscripto correntino de la clase 24 que había pasado la tarde explicando que en Goya el invierno mojaba y que este frío de acá, seco, no tenía de dónde agarrarse. Desde que oscureció no había vuelto a hablar. Javier tenía las orejas duras y le dolían las rodillas. Se tocó la blusa a la altura del pecho, donde un bulto chato le confirmó que la aguja de velero y el hilo encerado seguían ahí: su padre no bajaba al muelle sin ellos, y decía que el que cose en tierra cose dos veces.
 
-El viento venía de la meseta, de frente, y no traía olor a nada, ni humo de cocina ni bosta ni yuyo. El mar estaba atrás. Lo oía romper corto, con poca gana, y lo oía subir: a la tarde, cuando llegaron, la orilla quedaba lejos del pie del médano, y ahora la resaca arrastraba canto rodado al pie mismo de la arena, con un ruido de cajón de bulones que alguien sacude.
+El viento venía de la meseta, de frente, y no traía olor a nada, ni siquiera a humo de cocina. El mar estaba atrás. Lo oía romper corto, con poca gana, y lo oía subir: a la tarde, cuando llegaron, la orilla quedaba lejos del pie del médano, y ahora la resaca arrastraba canto rodado al pie mismo de la arena, con un ruido de cajón de bulones que alguien sacude.
 
-Le llegó por la espalda un motor. Era un diésel pesado, de barco de altura, de los que hacían temblar los vidrios de la cantina del puerto cuando entraban a la dársena, y sonó un rato sobre el agua, parejo, hasta que alguien lo cortó en seco en mitad de una vuelta. En la orilla, la lámpara del capitán Zubiría guiñó tres veces hacia el mar y se tapó.
+Le llegó por la espalda un motor. Era un diésel pesado, de barco de altura, de los que hacían temblar los vidrios de la cantina del puerto. Sonó un rato sobre el agua, parejo, y alguien lo cortó en seco en mitad de una vuelta. En la orilla, la lámpara del capitán Zubiría guiñó tres veces hacia el mar y se tapó.
 
 Javier se dio vuelta.
 
-Giró sobre los talones con el fusil contra el pecho, y la orden de la tarde quedó atrás, en la jarilla. Los otros tres seguían de cara a la meseta. Abajo el agua era una superficie que no devolvía nada, y el cielo, encima, apenas otra cosa. Lejos, a más de un kilómetro, sobre la raya donde uno y otro se tocaban, había algo bajo y largo, quieto con el mar de fondo, y en el medio de lo largo una joroba de bordes rectos. Ninguna lancha que conociera era tan larga ni se quedaba tan quieta en el agua.
+Los otros tres seguían de cara a la meseta. A más de un kilómetro, sobre la raya donde el agua y el cielo se tocaban, había algo bajo y largo, quieto con el mar de fondo, y en el medio de lo largo una joroba de bordes rectos.
 
 —Freire.
 
@@ -85,25 +85,25 @@ La voz venía de la orilla y no era fuerte. Javier bajó la cuesta hundiéndose 
 
 —Usted, que sabe de botes. —Le dio el farol—. Con el farol.
 
-El bote llegó remando, uno solo, de goma, bajo y gris, con cuatro remos que entraban al agua cada uno a su tiempo. Javier se metió hasta las rodillas, encendió el farol al abrigo del cuerpo y agarró el cabo de la borda cuando la resaca quiso llevárselo de costado. Eran cinco. Tres marineros de su edad, o poco más, con la piel del color del sebo frío y los brazos flojos de no haber tirado de nada en meses; un hombre mayor, de barba, en la proa; y atrás, sentado junto a una caja con manivela y un carrete de alambre que venían atados a la popa, uno de civil. Olían a gasoil, a sentina y a pan con moho. Javier los midió como medía su padre a la gente del muelle, por si servirían en un bote, y de los cinco se habría quedado con uno: el de la proa, que había esperado a que pasara la ola antes de mandar remar.
+El bote llegó remando, uno solo, de goma, bajo y gris, con cuatro remos que entraban al agua cada uno a su tiempo. Javier se metió hasta las rodillas, encendió el farol al abrigo del cuerpo y agarró el cabo de la borda cuando la resaca quiso llevárselo de costado. Eran cinco: tres marineros de su edad, con la piel del color del sebo frío; uno de barba en la proa; y atrás, junto a una caja con manivela y un carrete de alambre atados a la popa, uno de civil. Olían a gasoil y a pan con moho. Javier los midió como medía su padre a la gente del muelle, por si servirían en un bote, y de los cinco se habría quedado con uno: el de la proa, que había esperado a que pasara la ola antes de mandar remar.
 
-Uno de los marineros, el más flaco, saltó al agua, se le aflojaron las piernas, se agarró del hombro de Javier para no caer y, ya derecho, se llevó dos dedos a los labios. Javier sacó el atado de negros, le dio uno y gastó dos fósforos antes de encenderlo con las manos hechas cueva contra el viento. El muchacho chupó con los ojos cerrados, largó el humo por la nariz y dijo algo en su idioma que tenía la forma de un gracias.
+Uno de los marineros, el más flaco, saltó al agua y se le aflojaron las piernas. Se agarró del hombro de Javier para no caer y, ya derecho, se llevó dos dedos a los labios. Javier sacó el atado de negros, le dio uno y gastó dos fósforos antes de encenderlo con las manos hechas cueva contra el viento. El muchacho chupó del cigarrillo, largó el humo por la nariz y dijo algo en su idioma que tenía la forma de un gracias.
 
-El de civil bajó último y no se mojó más que los zapatos. Llevaba un sobretodo de cuero de una holgura ajena, hecho para un hombre más ancho, y unos anteojos empañados que no se limpió. Tenía la cara gris de los otros, de semanas sin sol, y lo primero que hizo al pisar tierra fue buscar con la vista al de más rango y reclamarle, en un castellano de diccionario, un comprobante.
+El de civil bajó último y no se mojó más que los zapatos. Llevaba un sobretodo de cuero hecho para un hombre más ancho y unos anteojos empañados que no se limpió. Tenía la cara gris de los otros, de semanas sin sol, y antes que pan pidió un papel: buscó con la vista al de más rango y le reclamó, en un castellano de diccionario, un comprobante.
 
 —Por la carga —dijo—. Un comprobante firmado. Es imprescindible.
 
-No pidió pan ni un fuego. Hay miedos que se calman comiendo y otros que solo se calman con un papel, y quien pasó por una oficina aprende a distinguirlos de lejos; el capitán, que no lo miró, quizá también los distinguía. Le contestó en alemán, cinco o seis palabras, y el de civil se calló.
+El capitán no lo miró. Le contestó en alemán, cinco o seis palabras, y el del sobretodo se calló.
 
-El de la barba se acercó con un paquete contra el pecho, envuelto en hule y atado con piolín. Se lo tendió a Zubiría con las dos manos, y mientras se lo daba no le sacó los ojos de la cara, ni soltó el paquete enseguida, como si esperara que lo abriera ahí mismo, a la luz del farol. Zubiría no lo abrió. Se desabrochó dos botones del capote, metió el paquete adentro, contra el pecho, y se los volvió a abrochar.
+El de la barba se acercó con un paquete envuelto en hule y atado con piolín. Se lo tendió a Zubiría con las dos manos, y mientras se lo daba no le sacó los ojos de la cara, ni soltó el paquete enseguida. Zubiría no lo abrió. Se desabrochó dos botones del capote, metió el paquete adentro, contra el pecho, y se los volvió a abrochar.
 
-Con las manos vacías, el de la barba buscó otra cara. Los marineros miraban el suelo, el de civil miraba al capitán, y el único que tenía los ojos en él era Javier, porque era el que tenía la luz. El hombre dio un paso hacia el farol.
+Con las manos vacías, el de la barba buscó otra cara y encontró la de Javier, que tenía la luz. Dio un paso hacia el farol.
 
 —*Lesen* —le dijo, bajo—. *Jemand soll lesen*.
 
 Javier no entendió las palabras. Entendió que eran para él.
 
-El de civil volvió a su comprobante. Zubiría sacó una libreta del bolsillo, arrancó una hoja, apoyó la libreta en la rodilla y la hoja encima, y le pidió a Javier que acercara el farol; después lo tapó con la gorra del lado del agua, de modo que la luz caía sobre la mano que escribía y poca sobre lo escrito. Escribió con lápiz, rápido, varias líneas. Le puso la hoja delante.
+El del sobretodo volvió a su comprobante. Zubiría sacó una libreta del bolsillo, arrancó una hoja, apoyó la libreta en la rodilla y la hoja encima, y le pidió a Javier que acercara el farol; después lo tapó con la gorra del lado del agua, de modo que la luz caía sobre la mano que escribía y poca sobre lo escrito. Escribió con lápiz, rápido, varias líneas. Le puso la hoja delante.
 
 —Firme acá. De testigo.
 
@@ -111,21 +111,21 @@ Javier inclinó la cabeza hacia el papel. El capitán no movió la rodilla. Era 
 
 —Gracias, marinero.
 
-La lancha del destacamento salió hacia el submarino con dos del puesto, los tres marineros alemanes y el de la barba. Javier aguardó en la orilla con el farol a los pies, y en esa espera, que fue larga, tuvo tiempo de sentir cómo el agua dejaba de subir y dudaba, de ver que la luz sobre la meseta había bajado un palmo hacia la barranca, y de pensar en el bote de su padre, en la red que había quedado a medio remendar en el galpón cuando se fue a la Base, y en que nadie del puerto iba a creerle, si alguna vez lo contaba, que lo habían traído hasta acá para mirar la jarilla. Detrás de él, el de civil golpeaba un zapato contra el otro.
+La lancha del destacamento salió hacia el submarino con dos del puesto, los tres marineros alemanes y el de la barba. La espera fue larga: el agua dejó de subir y dudó, y la luz de la meseta bajó hacia la barranca. Pensó en la red que había quedado a medio remendar en el galpón, y en que nadie del puerto iba a creerle que lo habían traído hasta acá para mirar la jarilla. Detrás de él, el de civil golpeaba un zapato contra el otro.
 
-Volvió la lancha, hundida de proa, con el motor forzado y el agua a un palmo de la borda. Traía atravesado un cajón del largo de un ataúd y algo más, tapado con una lona que humeaba en el frío como el lomo del caballo del cabo después de un galope. Arriba de la lona venía sentado el muchacho del cigarrillo. La arrimaron de proa a la playa, sobre la tosca que la bajante dejaba cerca de la superficie, y tendieron dos tablones de la proa a la arena.
+Volvió la lancha, hundida de proa, con el motor forzado y el agua casi a ras de la borda. Traía atravesado un cajón del largo de un ataúd y algo más, tapado con una lona que humeaba en el frío como el lomo del caballo del cabo después de un galope. Arriba de la lona venía sentado el muchacho del cigarrillo. La arrimaron de proa a la playa, sobre la tosca que la bajante dejaba cerca de la superficie, y tendieron dos tablones de la proa a la arena.
 
-El de civil se acercó hasta donde empezaba lo mojado y les dijo a los suyos dos palabras en alemán. Los alemanes volvieron la cara hacia el agua. Así, de perfil al cajón, buscaron las agarraderas con las manos y lo bajaron por los tablones al tacto, sin mirar dónde ponían el peso. Javier estaba en el agua junto a la proa, con el farol colgado del brazo y las manos en uno de los tablones, para que no se corriera. Le llegaba a los muslos.
+El de civil se acercó hasta donde empezaba lo mojado y les dijo a los suyos dos palabras en alemán. Los alemanes volvieron la cara hacia el agua. Buscaron las agarraderas a tientas y lo bajaron por los tablones. Javier estaba en el agua junto a la proa, con el farol colgado del brazo y las manos en uno de los tablones, para que no se corriera. Le llegaba a los muslos.
 
 En la arena seca, el de civil le hablaba a Zubiría de pie, rápido, en alemán. Entre una rompiente y la otra Javier pescaba pedazos. Un sonido volvía, «Mann», y otra vez «Mann», y al final de la frase, más fuerte, una palabra que sonaba a golpe de cajón contra cajón: «Kiste». Javier miraba la caja porque los demás no la miraban. El agua de los muslos había dejado de doler y quemaba.
 
-La ola que vino entonces era más larga que las otras. Levantó la popa. El cajón corrió medio metro por los tablones y la punta de abajo pegó contra la tosca. Una tabla del costado se rajó de punta a punta con un ruido seco. El cajón se ladeó. Del otro lado, de espaldas, con las piernas metidas entre la borda y la tosca, estaba el muchacho del cigarrillo.
+Vino una ola más larga que las otras. Levantó la popa. El cajón corrió medio metro por los tablones y la punta de abajo pegó contra la tosca. Una tabla del costado se rajó de punta a punta con un ruido seco. El cajón se ladeó. Del otro lado, de espaldas, con las piernas metidas entre la borda y la tosca, estaba el muchacho del cigarrillo.
 
-Javier soltó el tablón y empujó con la mano abierta contra el costado roto. Los dedos se le fueron por la rajadura y dieron con algo liso, sin brillo, que guardaba el sol como las piedras del muelle al final de la tarde. Era julio, de noche, y tenía el agua a los muslos. La mano no encontró ningún lugar que fuera un borde. Javier no pensó nada que se pudiera decir. Apretó la palma contra aquello y no lo dejó seguir cayendo.
+Javier soltó el tablón y empujó con la mano abierta contra el costado roto. Los dedos se le fueron por la rajadura y dieron con algo liso, sin brillo, que guardaba el sol como las piedras del muelle al final de la tarde. La mano no encontró ningún lugar que fuera un borde. Javier apretó la palma contra aquello y no lo dejó seguir cayendo.
 
-El cajón se paró. Quedó inclinado sobre la tosca, en un ángulo en que nada se sostiene solo. La ola siguiente le pegó de costado y no lo movió. Alrededor de la muñeca de Javier un palmo de agua se había alisado, quieta como la dársena a las cinco de la mañana, antes de que salga la primera lancha, y un poco más allá todo seguía revuelto, espuma, arena, el farol que se le bamboleaba en el brazo.
+El cajón se paró. Quedó inclinado sobre la tosca, en un ángulo en que nada se sostiene solo. La ola siguiente pegó de costado y no lo movió. Alrededor de la muñeca de Javier un palmo de agua se había alisado, quieta como la dársena a las cinco de la mañana. Un poco más allá el agua seguía revuelta y el farol se le bamboleaba en el brazo.
 
-El muchacho del cigarrillo salió por debajo en cuatro patas, por la tosca, resbalando. En la arena seca, el de civil gritaba una frase en alemán, la misma, una y otra vez. Zubiría tenía los ojos en el cajón.
+El muchacho del cigarrillo salió por debajo en cuatro patas, por la tosca, resbalando. Desde la arena, el del sobretodo gritaba una frase en alemán, la misma, una y otra vez. Zubiría no le contestó.
 
 —Montiel. Ustedes dos. Los tablones.
 
@@ -139,11 +139,13 @@ Javier sacó la mano de la rajadura, y el agua alrededor de la muñeca volvió a
 
 * * *
 
-Estaba acostado en arena seca, arriba de la línea de la marea, debajo de una manta que no era la suya. Era de noche todavía. Sin saber por qué, buscó primero la luz de la meseta; el cielo del noroeste tenía estrellas comunes y nada más. Del otro lado, por encima del lomo del médano, donde a la tarde no había nada, había una luz blanca, fija, más fuerte que la otra, a la que tampoco sabía ponerle nombre.
+Estaba acostado en arena seca, arriba de la línea de la marea, debajo de una manta que no era la suya. Era de noche todavía. Buscó primero la luz de la meseta; el cielo del noroeste tenía estrellas comunes y nada más. Del otro lado, por encima del lomo del médano, donde a la tarde no había nada, había una luz blanca, fija, más fuerte que la otra, a la que tampoco sabía ponerle nombre.
 
-Lo segundo fue el silencio: el mar ya no se oía. Javier se apoyó en un codo. Donde había estado parado con el agua a los muslos había una planicie de limo, canto rodado y charcos que seguía hacia el sur cientos de metros, hasta una franja blanca y finita que era la rompiente. Le llegaba en la cara el olor de la bajamar, a azufre y a alga podrida. Por el limo, desde la tosca hasta el pie de la huella, corría un surco ancho y parejo de algo pesado que habían arrastrado de una punta, y al lado del surco, las ruedas del camión. No estaban el camión, ni el cajón, ni la lancha, ni el de civil con su sobretodo, ni la gorra del capitán sobre el farol, ni el muchacho que había pedido fuego con dos dedos. El bote de goma estaba en la arena, aplastado, con los flancos abiertos a cuchillo en tres tajos largos, y en la popa colgaban las ataduras cortadas de lo que había sido la caja de la manivela.
+Lo segundo fue el silencio: el mar ya no se oía. Javier se apoyó en un codo. Donde había estado parado con el agua a los muslos había una planicie de limo y charcos que se extendía hacia el sur cientos de metros, hasta una franja blanca y finita que era la rompiente.
 
-Montiel estaba sentado a su lado, solo, con el fusil sobre las rodillas. Lo miraba fijo y no pestañeaba. Javier había visto esa cara en el puerto, en los hombres del muelle, cuando sacaban a alguien del agua y todavía no se sabía si respiraba. Montiel no dijo nada. Desenroscó la caramañola y se la alcanzó. Era mate cocido, frío y dulce de más. Javier tomó dos tragos y se la devolvió.
+Por el limo, desde la tosca hasta el pie de la huella, corría un surco ancho y parejo de algo pesado que habían arrastrado de una punta, y al lado del surco, las ruedas del camión. El cajón no estaba, ni los alemanes. El bote de goma estaba en la arena, aplastado, con los flancos abiertos a cuchillo en tres tajos largos, y en la popa colgaban las ataduras cortadas de lo que había sido la caja de la manivela.
+
+Montiel estaba sentado a su lado, solo, con el fusil sobre las rodillas. Lo miraba fijo. Javier había visto esa cara en el puerto, en los hombres del muelle, cuando sacaban a alguien del agua y todavía no se sabía si respiraba. Montiel desenroscó la caramañola y se la alcanzó. Era mate cocido, frío y dulce de más. Javier tomó dos tragos y se la devolvió.
 
 Sintió un peso en el bolsillo del pantalón. Puso la mano encima, por afuera: algo duro, del largo de un dedo, envuelto en un trapo. Por la orilla deshilachada que asomaba del bolsillo conoció su propio pañuelo, aunque no se acordaba de haberlo guardado. No lo sacó. Dejó la mano donde estaba, sobre la tela mojada, y lo que había adentro le calentaba la palma.
 
@@ -151,7 +153,7 @@ La camioneta bajó por la huella con los faros apagados y frenó arriba de la pl
 
 —Sí, señor —dijo Montiel.
 
-Después el capitán miró a Javier de arriba abajo, la manta, los borceguíes llenos de arena, la mano en el bolsillo.
+El capitán miró a Javier de arriba abajo, la manta, los borceguíes llenos de arena, la mano en el bolsillo.
 
 —¿Puede caminar?
 
@@ -161,7 +163,7 @@ Javier se puso de pie. Le temblaban las piernas y no se cayó.
 
 —Sí, señor.
 
-Viajó en la caja de la camioneta, sentado contra la rueda de auxilio, con Montiel enfrente. Cuando trepaban la cuesta hacia la meseta, del lado del golfo, detrás, salió una uña de luna tan fina que costaba creerla, y que no estaba cuando empezó la guardia. Javier tenía la mano en el bolsillo, sobre el pañuelo, y lo que había adentro seguía tibio.
+Viajó en la caja de la camioneta, sentado contra la rueda de auxilio, con Montiel enfrente. Cuando trepaban la cuesta hacia la meseta, del lado del golfo, detrás, salió una uña de luna finísima, que no estaba cuando empezó la guardia. Javier tenía la mano en el bolsillo, sobre el pañuelo, y lo que había adentro seguía tibio.
 
 * * *
 
@@ -175,13 +177,13 @@ El número estaba pintado sobre una tabla de álamo clavada con cuatro clavos do
 
 Lo primero que vio fue la madera. Sobre dos caballetes había un cajón largo, de tablas viejas, grises de sal, con una del costado rajada de punta a punta; su padre la hubiera cambiado entera, porque una tabla así no se arregla. La tapa estaba corrida hasta la mitad. Al lado, en una mesa, había unas cajitas con un reloj de aguja en la cara y un cable cada una, y un muchacho de overol acercaba a las cajitas, con una pinza larga, una cosa chica y oscura; las agujas estaban caídas a cero, todas.
 
-Junto al cajón había un hombre de guardapolvo: el doctor, pensó Tomás, porque en la isla todos decían el doctor y no había otro. Era grueso y transpiraba, tenía puesto un impermeable abrochado hasta arriba, adentro de la casa, y el pelo en mechones que apuntaban cada uno a otro lado. Tenía la mano derecha desnuda apoyada en el borde de lo que había dentro del cajón, y no se movía. Movía los labios.
+Junto al cajón había un hombre grueso: el doctor, pensó Tomás, porque en la isla todos decían el doctor y no había otro. Transpiraba, tenía puesto un impermeable abrochado hasta arriba, adentro de la casa, y el pelo en mechones que apuntaban cada uno a otro lado. Tenía la mano derecha desnuda apoyada en el borde de lo que había dentro del cajón. Movía los labios.
 
 A un palmo de la tapa corrida, en el aire, había una bola de acero del tamaño de una nuez grande. Tomás se corrió para verla contra la pared blanca, por si el hilo era fino, y contra la pared blanca tampoco había hilo. La bola no bajaba ni giraba. El muchacho de la pinza escribía en una libreta, sin levantar la vista.
 
 Abajo, en el muelle, sonó la sirena de la lancha: dos toques largos, los de su padre, los de venga.
 
-El hombre giró la cara hacia la ventana, y la mano se le despegó del cajón. Primero tabletearon las cajitas, todas a la vez, con las agujas en el tope; después sonó la bola contra la madera, un golpe de martillo chico, y Tomás la vio rodar por el piso hasta la pata de un caballete. El hombre seguía con la cara vuelta hacia la ventana. Tenía la boca abierta y lo estaba mirando a él.
+El hombre giró la cara hacia la ventana, y la mano se le despegó del cajón. Primero tabletearon las cajitas, todas a la vez, con las agujas en el tope; después sonó la bola contra la madera, un golpe de martillo chico, y Tomás la vio rodar por el piso hasta la pata de un caballete. La cara del hombre no se movió de la ventana. Lo estaba mirando a él.
 
 Tomás saltó de la lata y corrió. En la esquina del pabellón se le cruzó un guardia de la ronda, con el fusil en bandolera, que lo agarró de la oreja con dos dedos que olían a tabaco y lo miró de cerca.
 
@@ -193,9 +195,9 @@ Lo bajó así hasta el muelle, de la oreja, por el sendero de las piedras blanca
 
 —Ya no anda más —dijo Anselmo Yáñez.
 
-La lata quedó arriba, contra la pared. En la lancha, de vuelta, el padre no preguntó qué había visto, y Tomás se miró las manos, que todavía olían a querosén.
+La lata quedó arriba, contra la pared. En la lancha, de vuelta, el padre no preguntó qué había visto.
 
-El sábado 24, a la hora del almuerzo, la radio de la cocina estaba prendida. La cocina era la del puesto de la estancia Dörr, con la ventana sobre el Brazo y, enfrente, la ladera de coihues entera, verde oscura hasta el agua. Un locutor leía un comunicado del Gobierno. Dijo la isla. Dijo «reacciones termonucleares bajo condiciones de control en escala técnica», partiendo en dos la palabra larga y volviendo a juntarla, y no es imposible que él tampoco supiera qué era; en esa cocina no lo sabía nadie. Tomás dejó la cuchara en el plato. Tenía una pregunta. La tuvo en la boca y eligió no hacerla.
+El sábado 24, a la hora del almuerzo, la radio de la cocina estaba prendida. La cocina era la del puesto de la estancia Dörr, con la ventana sobre el Brazo y, enfrente, la ladera de coihues entera, verde oscura hasta el agua. Un locutor leía un comunicado del Gobierno. Dijo la isla. Dijo «reacciones termonucleares bajo condiciones de control en escala técnica», partiendo en dos la palabra larga y volviendo a juntarla, y no es imposible que él tampoco supiera qué era. Tomás dejó la cuchara en el plato.
 
 El padre se levantó, apagó la radio antes de que el locutor terminara y no sacó la mano de la perilla.
 
@@ -205,7 +207,7 @@ El padre se levantó, apagó la radio antes de que el locutor terminara y no sac
 
 «Muestras de mineral. Yacimiento Huemul (Mendoza)».
 
-Las letras estaban pintadas con plantilla sobre la tabla del cajón, negras, todas del mismo alto, y Tomás las leyó y las releyó con la luz que quedaba sin entender ninguna de las dos. Huemul era la isla. Mendoza quedaba del otro lado de todo lo que él conocía. Las letras de plantilla tienen la autoridad de lo que nadie escribió a mano, y estas afirmaban las dos cosas a la vez con la misma pintura. El cajón era nuevo, de pino cepillado, reforzado con flejes de hierro clavados en cruz, y más largo que la lancha de ancha.
+Las letras estaban pintadas con plantilla sobre la tabla del cajón, negras, todas del mismo alto, y Tomás las leyó con la luz que quedaba. Huemul era la isla. Mendoza quedaba del otro lado de todo lo que conocía. El cajón era nuevo, de pino cepillado, reforzado con flejes de hierro clavados en cruz, y más largo que el ancho de la lancha.
 
 En noviembre de 1952 los laboratorios de la isla ya no tenían luz al caer el sol. El muelle estaba vacío salvo ellos. Alrededor de uno de los pilotes los tablones estaban mojados, aunque no había llovido, y del pilote colgaba el resto de una amarra que alguien había cortado a cuchillo en vez de largarla, con la punta abierta en hebras. Atrás, lejos del motor, el padre le hizo acomodar tres cajones chicos que decían «Explosivo» en letra roja.
 
@@ -219,15 +221,15 @@ Subieron los dos alemanes de la isla. El viejo, más flaco que en invierno, con 
 
 —No tiene cubierta, señor —dijo Anselmo.
 
-El otro era joven. Se sentó junto al cajón largo con una mano sobre los flejes, cuidándolo como a un hermano enfermo. Después subió el de civil, sombrero y sobretodo gris, que le dio las buenas tardes al padre por el apellido y no le dijo nada a Tomás, y detrás de él tres hombres de pocas palabras y zapatos de ciudad, de una limpieza ofensiva para ese muelle. La lancha, que estaba hecha para leña y corderos, llevó esa noche un cajón largo con flejes, dos alemanes y un chico de dieciséis años que contaba.
+El otro era joven. Se sentó junto al cajón largo con una mano sobre los flejes. Subió también un hombre de civil, de sombrero y sobretodo gris, que le dio las buenas tardes al padre por el apellido y no le dijo nada a Tomás, y detrás de él tres hombres con zapatos de ciudad, de una limpieza ofensiva para ese muelle. Anselmo les miró los zapatos y tardó en soltar la amarra. La lancha, que estaba hecha para leña y corderos, llevó esa noche un cajón largo con flejes y un chico de dieciséis años que contaba.
 
-Zarparon con el sol recién ido detrás de la cordillera. Al salir del abrigo de la isla el viento del oeste les dio de frente, una ola corta que levantaba la proa y la dejaba caer, y el spray venía helado por encima de la borda. El alemán viejo vomitó sobre el agua y se limpió la boca con un pañuelo planchado.
+Zarparon con el sol recién ido detrás de la cordillera. Al salir del abrigo de la isla el viento del oeste les dio de frente, una ola corta que levantaba la proa y la dejaba caer, y la espuma venía helada por encima de la borda. El alemán viejo vomitó sobre el agua y se limpió la boca con un pañuelo planchado.
 
 —¿Y? —preguntó el padre.
 
 —Tres.
 
-Ya de noche, Anselmo le pasó al alemán joven la petaca del tabaco y el papel, y el muchacho armó con dedos torpes de frío y lo encendió en el hueco de las manos. Después se corrió hasta Tomás.
+Ya de noche, Anselmo le pasó al alemán joven la petaca del tabaco y el papel, y el muchacho armó con dedos torpes de frío y lo encendió en el hueco de las manos. Con el cigarrillo en la boca se corrió hasta Tomás.
 
 —Mi pueblo tiene mar —le dijo, en un castellano de galpón, con las palabras puestas donde caían—. Mar verdadero. Mañana y tarde se va, lejos, y la gente camina abajo, en el barro.
 
@@ -241,13 +243,13 @@ Ya de noche, Anselmo le pasó al alemán joven la petaca del tabaco y el papel, 
 
 En lo más cerrado de la noche pasaron a oscuras frente a la casa. Tomás la reconoció por el filo del techo contra el cerro y por el muelle de tablas; no había nadie para prender una luz. El padre no torció el timón. Siguió derecho hacia la ladera de enfrente, donde desde septiembre Tomás había visto, desde la cocina, subir el humo de un compresor y bajar tierra, un cateo, según el padre.
 
-Anselmo abrió el reloj de bolsillo contra la brasa de un cigarrillo, lo cerró y lo guardó en el chaleco. Poco después arrimó de proa a una playa de piedras angosta, al pie de la ladera, y habló por primera vez en todo el viaje sin que nadie le preguntara.
+Anselmo abrió el reloj de bolsillo contra la brasa de un cigarrillo, lo cerró y lo guardó en el chaleco. Poco después arrimó de proa a una playa de piedras angosta, al pie de la ladera, y habló sin que nadie le preguntara.
 
 —Acá es hondo enseguida.
 
-A la derecha, donde la roca negra bajaba al agua, el lago crecido de primavera golpeaba contra algo que sonaba hueco. El padre tenía los ojos en la proa; Tomás, en las manos del padre.
+A la derecha, donde la roca negra bajaba al agua, el lago crecido de primavera golpeaba contra algo que sonaba hueco.
 
-Arriba, entre los coihues, estaba la boca que había visto desde la cocina, ahora de cerca: un malacate de troncos, tablones, rodillos de palo. Subieron el cajón con el aparejo y lo bajaron por un túnel entibado con puntales de coihue verde, cortados a hacha y no a sierra, que todavía lloraban resina. El padre no bajó: lo necesitaban arriba, en el malacate. Abajo había una cámara de piedra, más ancha que la cocina de la casa, y en algún lado, detrás de la piedra, se oía el lago.
+Arriba, entre los coihues, estaba la boca que había visto desde la cocina, ahora de cerca: un malacate de troncos, tablones, rodillos de palo. Subieron el cajón con el aparejo y lo bajaron por un túnel entibado con puntales de ciprés verde, cortados a hacha y no a sierra, que todavía largaban resina. El padre no bajó: lo necesitaban arriba, en el malacate. Abajo había una cámara de piedra, más ancha que la cocina de la casa, y en algún lado, detrás de la piedra, se oía el lago.
 
 Los tres hombres ya tenían el arma en la mano cuando el de civil le dio a Tomás un farol encendido.
 
@@ -255,15 +257,15 @@ Los tres hombres ya tenían el arma en la mano cuando el de civil le dio a Tomá
 
 El alemán viejo quería ver la carga antes de firmar la entrega. Le hizo levantar la tapa al joven con una barreta, y los dos lo hicieron con la cara vuelta hacia la pared, a ciegas, haciendo palanca de memoria. Tomás miró porque tenía el farol. Adentro había algo curvo, gris oscuro, mate, más grande que un hombre, con la forma de un casco de lancha dado vuelta y ninguna costura de las que Tomás conocía.
 
-El viejo se sacudió la tierra del sobretodo con la mano y se dirigió al de civil. Quería su pasaje. Quería un comprobante.
+El viejo se sacudió la tierra del sobretodo y se dirigió al de civil. Quería su pasaje. Quería un comprobante.
 
 —El General quiere que esto no haya existido nunca —dijo el de civil.
 
-Los hombres dispararon de cerca, sin ceremonia. El viejo cayó contra la pared. El de civil se le acercó y le disparó una vez más. El joven estaba en el suelo, con sangre en el costado, vivo, y miraba a Tomás.
+Los hombres dispararon de cerca. El viejo cayó contra la pared. El de civil se le acercó y le disparó una vez más. El joven estaba en el suelo, con sangre en el costado, vivo, y miraba a Tomás.
 
 —*Hilfe*.
 
-Tomás retrocedió un paso.
+A Tomás le tembló el farol.
 
 El muchacho miró lo que había en el cajón. Se arrastró los dos metros que lo separaban, se agarró del borde de la tabla y apoyó la mano en el casco. Quedó sentado contra la madera, con los ojos abiertos. A la luz del farol parpadeaba muy de tanto en tanto, y el aliento le salía en un vaho corto.
 
@@ -271,19 +273,19 @@ Uno de los hombres levantó el arma. El de civil le puso la mano en el caño y s
 
 —Déjelo. Ese ya no está. —Y a todos, con la misma voz—: Que nadie se acerque al cajón.
 
-Tomás retrocedió de esos ojos que parpadeaban, un paso, otro, hasta que no hubo más pared, y tropezó contra la punta del cajón.
+Tomás retrocedió de esos ojos que parpadeaban, un paso, otro, y tropezó contra la punta del cajón.
 
 * * *
 
 El cielo estaba claro arriba, de un gris que ya era celeste, y la playa seguía en la sombra de la ladera. Tomás estaba sentado sobre las piedras, con su padre al lado. Tenía en la mano el reloj de bolsillo de Anselmo, el de tapa de níquel, con un tiento por cadena; alguien se lo había puesto ahí, abierto. Marcaba las cinco y media.
 
-La ladera tenía una herida nueva, de tierra suelta y piedras recién movidas, que bajaba desde los coihues hasta pocos metros de la playa. Donde había estado la boca no había boca. Tomás no se acordaba de ningún estruendo. Miró a su padre. Anselmo tenía las manos negras de tierra hasta las muñecas, y en la frente una raspadura fresca, todavía con la sangre brillando.
+La ladera tenía una herida nueva, de tierra suelta y piedras recién movidas, que bajaba desde los coihues hasta pocos metros de la playa. La boca ya no estaba. Tomás no se acordaba de ningún estruendo. Miró a su padre. Anselmo tenía las manos negras de tierra hasta las muñecas, y en la frente una raspadura fresca, todavía con la sangre brillando.
 
 Al pie de la ladera, el de civil tenía el farol apagado en la mano. Le habló a Anselmo sin bajar la voz y sin mirar al chico.
 
 —El lunes, en el muelle de la isla, a la hora de siempre. Usted y el chico.
 
-Subió entre los coihues con los suyos, con la primera luz, y los árboles se lo tragaron enseguida. Anselmo esperó a que no se oyeran más los pasos. Después le cerró a Tomás los dedos sobre el reloj, con la mano sucia.
+Subió entre los coihues con los suyos, con la primera luz. Anselmo esperó a que no se oyeran más los pasos. Después le cerró a Tomás los dedos sobre el reloj, con la mano sucia.
 
 —No viste nada.
 
@@ -301,7 +303,7 @@ Tomás no contestó. Miró la ladera. Tenía el reloj de su padre en la mano, fr
 >
 > Source places him now in a house on Lake Nahuel Huapi, reached by water, known locally as Inalco. He travels with a small party and considerable baggage.
 >
-> Source does not use the name. He does not need to.
+> Source does not use the name.
 >
 > [TACHADO] has been asked to look at the house from the lake.
 >
@@ -309,11 +311,11 @@ Tomás no contestó. Miró la ladera. Tenía el reloj de su padre en la mano, fr
 
 Lucía fotografió el sello antes de tocarlo. Sacó cuatro fotos con los guantes de látex puestos, tres de frente y una rasante para el relieve del lacre, y recién entonces leyó lo que decía: «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO».
 
-La caja era de plomo, del tamaño de una de zapatos, con un trébol pintado a mano en la tapa. En la planilla del depósito de Buenos Aires figuraba como H-41, sin más datos que el peso. Era la primera de la fila y la única de plomo.
+La caja era de plomo, del tamaño de una de zapatos, con un trébol pintado a mano en la tapa. En la planilla del depósito de Buenos Aires figuraba como H-41, con el peso y nada más. Era la primera de la fila y la única de plomo.
 
-Detrás estaba el lote Huemul, apilado contra las paredes del pabellón viejo. El remito decía «unas trescientas cajas». Lucía las había contado al llegar, pasillo por pasillo, con el frío del piso de cemento subiéndole por las zapatillas: trescientas cuatro. Las cuatro de más ya estaban en la planilla.
+Detrás estaba el lote Huemul, apilado contra las paredes del pabellón viejo. El remito decía «unas trescientas cajas». Lucía las había contado a primera hora del lunes, pasillo por pasillo, con el frío del piso de cemento subiéndole por las zapatillas: trescientas cuatro. Las cuatro de más ya estaban en la planilla.
 
-Kreimer entró sin golpear, con un paquete de la panadería abierto en la mano. Osvaldo Kreimer había dirigido sus dos tesis, tenía setenta y un años y conservaba en el Centro una oficina y una firma de asesor del directorio.
+Osvaldo Kreimer entró sin golpear, con un paquete de la panadería abierto en la mano. Había dirigido sus dos tesis y todavía firmaba en el Centro como asesor del directorio.
 
 —Bolas de fraile —dijo—. Y medialunas, para la gente seria.
 
@@ -335,13 +337,13 @@ Era una nota de la gerencia, de cinco renglones. Lucía la leyó sosteniéndola 
 
 —Seis semanas —dijo ella.
 
-—Seis semanas y media. Nosotros le prometimos a la gerencia que había una sola persona en el Centro capaz de hacerlo sin inventar nada. —Le sacó el papel de los dedos y lo volvió a doblar—. Y que esa persona se presenta a un concurso en junio, y que un catálogo de trescientas…
+—El 29 es viernes. Nosotros le prometimos a la gerencia que había una sola persona en el Centro capaz de hacerlo sin inventar nada. —Le sacó el papel de los dedos—. Y que esa persona se presenta a un concurso en junio, y que un catálogo de trescientas…
 
 —Cuatro.
 
 —…que un catálogo de trescientas cuatro cajas del proyecto Huemul, bien hecho, lo lee hasta el jurado. Cerrás esto limpio y el concurso es tuyo.
 
-Lucía no contestó enseguida. Hacía nueve años que se presentaba a cosas en ese Centro, y en cada jurado había alguien que, antes de leer lo que ella había escrito, se acordaba de quién era su padre. Un catálogo llevaba solo un número de cajas, una fecha y una firma.
+Lucía no contestó enseguida. En cada jurado del Centro había alguien que, antes de leer lo que ella había escrito, se acordaba de quién era su padre.
 
 —Para abrir esta necesito una segunda persona —dijo—. Ya llamé a Protección Radiológica.
 
@@ -367,7 +369,7 @@ Era lo que ella les decía a los alumnos de primer año cada marzo, cuando algui
 
 —Si ninguna piedra te sale rara.
 
-—Son piedras de Mendoza que alguien trajo a Bariloche para mostrarle algo a Perón.
+—Ninguna me va a salir rara. Son piedras de Mendoza.
 
 Kreimer le dijo que se estaba volviendo cínica, que era lo que le pasaba a la gente buena después de los cuarenta.
 
@@ -389,25 +391,25 @@ El técnico abrió la carpeta de plástico.
 
 —Ahora la retiramos. Tengo orden.
 
-La orden era de la gerencia, firmada esa mañana, y cabía en una línea: «material de la Armada; no es catálogo; disposición final». Abajo venía el formulario de Protección Radiológica, con casillas para el peso, el destino y tres firmas.
+La orden era de la gerencia, firmada esa mañana, y cabía en una línea: «material de la Armada; no es catálogo; disposición final». Abajo venía el formulario de Protección Radiológica, con casillas para tres firmas.
 
-—Esto se avisa —dijo Kreimer. Lo dijo fuerte, y se lo dijo al técnico, que no había escrito nada. —Hay una investigadora trabajando acá desde temprano. Esto se avisa con un día, por lo menos.
+—Esto se avisa —le dijo Kreimer al técnico, que no había escrito la orden—. Hay una investigadora trabajando acá desde temprano. Esto se avisa con un día, por lo menos.
 
 —A mí me avisaron hace una hora, doctor.
 
-—Setenta y tres años en un depósito —dijo Lucía—, y la Armada se acuerda hoy.
+—Estuvo setenta y tres años en el depósito —dijo Lucía—. Puede esperar a mañana.
 
 Lucía se sacó el guante que le quedaba y lo dejó sobre la tapa de H-41.
 
 —Hagamos una cosa —le dijo al técnico—. La abrimos acá, con usted de testigo. Diez minutos. Le leo en voz alta lo que hay, lo anoto, la cerramos y se la lleva.
 
-—Yo no abro bultos ajenos, doctora. Los muevo.
+—No puedo abrirla, doctora.
 
 —Entonces muévala después.
 
 —La orden es de ahora.
 
-—La orden dice que no es catálogo. No dice que no se puede mirar.
+—La orden no dice que no se pueda abrir.
 
 El técnico le mostró la línea con el dedo, sin leerla. Kreimer no dijo nada. Miraba el lacre.
 
@@ -417,7 +419,7 @@ Kreimer leyó el formulario entero, que tenía una carilla. En el renglón de la
 
 —Que quede a mi nombre —dijo—. Una caja que sale de un depósito con una orden de la gerencia no vuelve a aparecer en ninguna planilla, porque la orden se archiva en un edificio y el bulto viaja a otro, y a los diez años nadie sabe quién la tiene. Así por lo menos sabemos dónde está.
 
-Faltaba la firma de quien entregaba. Lucía recorrió el formulario de arriba abajo y después de abajo arriba: peso, destino, custodia, entrega. Buscó dónde iban el 0,11 y el frotis.
+Faltaba la firma de quien entregaba. Lucía volvió a recorrer el formulario.
 
 —¿Dónde pongo lo que medimos?
 
@@ -431,19 +433,19 @@ La birome del técnico no largó tinta en el primer trazo. Lucía lo repasó, m�
 
 H-41 se fue con el lacre entero.
 
-Lucía tenía la copia rosa en la mano. Kreimer juntó el papel de la panadería, que tenía manchas de grasa, y lo dobló en dos.
+Lucía apoyó la copia rosa contra una caja y, con su propia lapicera, escribió debajo de su nombre, en el renglón de quien entregaba: «0,11. Fondo. Frotis limpio». Kreimer juntó el papel de la panadería.
 
 —No me mires así. Yo tampoco sabía.
 
-—Firmaste rápido para no saber.
+—Lo hiciste rápido para no saber.
 
 —Firmé para que no la firme otro. —Le puso la mano en el hombro un segundo—. Es una caja, Lucía. Te quedan trescientas tres. ¿Ves? Ya avanzaste una.
 
-Kreimer fue hacia la puerta. Ya afuera se dio vuelta, con una mano en el marco, y con la otra señaló tres cajas de cartón contra la pared, más nuevas que el resto. Tenían un estarcido negro, «DISPOSICIÓN FINAL», y debajo una fecha de 1997.
+Kreimer fue hacia la puerta y, desde el marco, señaló tres cajas de cartón contra la pared, más nuevas que el resto. Tenían un estarcido negro, «DISPOSICIÓN FINAL», y debajo una fecha de 1997.
 
 —Ah. Ya que estás, esas también. Son del lote y nunca se mandaron.
 
-Del 97. Lucía dijo que sí antes de terminar de leer la fecha. Kreimer golpeó dos veces el marco con los nudillos y se fue por el pasillo, silbando algo que no terminaba.
+Del 97. Lucía dijo que sí antes de terminar de leer la fecha. Kreimer se fue por el pasillo, silbando algo que no terminaba.
 
 A la tarde abrió la primera caja de papeles. Arriba de todo estaba el inventario de 1953, escrito a máquina por un escribiente de la Dirección Nacional de la Energía Atómica que se tomaba en serio cada palabra. Lucía lo hojeó buscando números de caja y se detuvo en uno:
 
@@ -455,15 +457,13 @@ En la misma caja, envuelto en un diario de 1952, había un sobre con once hojas 
 
 * * *
 
-De día, el TOF-SIMS era de los grupos con proyecto. De noche era de quien se anotara en la planilla de reservas, y Lucía se anotó el martes y el miércoles, en el turno que nadie quería.
-
-Empezó por las bandejas de la caja 1997-3 porque eran las más rápidas. Alguien había montado esas piedras en resina y las había pulido, y después nadie las había medido, o nadie lo había anotado. Cada pastilla tenía un número escrito con marcador en el canto. Eligió para empezar la 14 de la segunda bandeja, S-114, porque era la única que tenía algo que mirar: una roca clara de once milímetros por siete, con una inclusión gris oscura cerca del borde, de unos ochenta micrones.
+Lucía reservó el turno de noche del TOF-SIMS para el martes y el miércoles. Empezó por las bandejas de la caja 1997-3 porque eran las más rápidas. Alguien había montado esas piedras en resina y las había pulido, y después nadie las había medido, o nadie lo había anotado. Cada pastilla tenía un número escrito con marcador en el canto. Eligió la 14 de la segunda bandeja, S-114, porque era la única que tenía algo que mirar: una roca clara con una inclusión gris oscura cerca del borde, de unos ochenta micrones.
 
 La tomó con la pinza, la metió en la precámara, dejó bajar el vacío y la pasó a la cámara. Sobre la mesa de la sala, la vibración sorda de las bombas de apoyo le llegaba a los codos. En la otra punta, el estudiante del Balseiro llevaba horas con sus obleas de silicio y no había dicho una palabra.
 
-Hizo primero un espectro de la superficie de la inclusión. Había litio, mucho para una roca y en una proporción que la naturaleza no daba, y el mismo litio en la resina de al lado, donde no había piedra. Lo había dejado el pulido: un reactivo empobrecido en litio seis, de los que salían de fábrica sin decirlo en la etiqueta. Un reactivo mentiroso era el mejor problema que podía tener un catálogo: se nombraba, se anotaba y se seguía. En el cuaderno quedó «Li superficial, 7/6 ≈ 49. Reactivo empobrecido, etiqueta no lo dice. Contaminación. Limpiar».
+Hizo primero un espectro de la superficie de la inclusión. Había litio, mucho para una roca y en una proporción que la naturaleza no daba, y el mismo litio en la resina de al lado, donde no había piedra. Lo había dejado el pulido. En el cuaderno quedó «Li superficial, 7/6 ≈ 49. Reactivo empobrecido, etiqueta no lo dice. Contaminación. Limpiar». Un reactivo mentiroso era el mejor problema que podía tener un catálogo: se anotaba y se seguía.
 
-—¿A cuántos grados está la platina? —preguntó el estudiante desde su punta.
+—¿La platina quedó a veintiuno? —preguntó el estudiante desde su punta—. Así la dejé yo.
 
 —Está en 294 —dijo Lucía, sin levantar la vista.
 
@@ -471,23 +471,23 @@ Hizo primero un espectro de la superficie de la inclusión. Había litio, mucho 
 
 —Kelvin.
 
-El estudiante volvió a su silicio. Lucía barrió la inclusión con el cesio hasta comerse lo que había dejado el pulido, y midió el blanco antes y después. El litio no estaba. Debajo de la contaminación quedaba la piedra, y la piedra tenía iridio.
+El estudiante volvió a su silicio. Lucía barrió la inclusión con el cesio hasta comerse lo que había dejado el pulido, y midió el blanco antes y después. El litio no estaba. Debajo de la contaminación, la piedra tenía iridio.
 
 Lanzó un perfil en profundidad, que iba a tardar, y apoyó la lapicera en el cuaderno abierto para anotar el cráter. La lapicera tembló sobre el papel.
 
-Por un segundo creyó que era su mano. Su padre había empezado así, con una lapicera que no se quedaba quieta encima de un cuaderno, y ella tenía guardada la forma exacta de ese temblor desde los dieciséis años. El pulso le subió a la garganta. Se miró la mano. Estaba quieta, a dos centímetros de la lapicera.
+Por un segundo creyó que era su mano. A su padre el temblor le había empezado así, encima de un cuaderno, el año en que ella cumplió dieciséis. Se miró la mano. Estaba quieta, a dos centímetros de la lapicera.
 
 Apoyó la palma en la mesa y sintió debajo la bomba de apoyo, pareja. La lapicera seguía temblando. La dejó temblar.
 
-En la pantalla, el perfil empezó a bajar por la inclusión. Lucía había puesto en la ventana las dos masas del iridio, la ciento noventa y uno y la ciento noventa y tres, y esperaba dos líneas paralelas. Se turnaban: cuando una subía, la otra bajaba, unas cuarenta veces en el primer micrón, tan parejas que lo primero que revisó fue el haz. El haz estaba bien.
+En la pantalla, el perfil empezó a bajar por la inclusión. Lucía había puesto en la ventana las dos masas del iridio, la ciento noventa y uno y la ciento noventa y tres, y esperaba dos líneas paralelas. Se turnaban: cuando una subía, la otra bajaba, unas cuarenta veces en el primer micrón, tan parejas que revisó el haz antes que nada. Estaba bien.
 
 A un alumno se lo habría dicho en dos frases. El iridio de cualquier roca de la Tierra traía sus dos isótopos mezclados en la misma proporción, la misma en un basalto que en un meteorito. Este venía en capas, una de cada uno, y nada que Lucía conociera en la naturaleza separaba isótopos en capas.
 
-Dividió el espesor de las capas de 191 por el de las de 193. Le dio 0,731. Lo anotó al lado del iridio natural: «0,731 / nat. 0,593».
+Dividió el espesor de las capas de 191 por el de las de 193. Le dio 0,731. Cualquier roca daba 0,593, y de una a otra la cifra apenas se movía en el tercer decimal.
 
-Podía poner en la ficha «material terrestre, sin interés» y pasar a la pastilla siguiente. Cerró la sesión. El registro guardó la corrida con su usuario, letchart, y con la hora.
+En la planilla, la celda de S-114 pedía una línea. Escribió «Material terrestre. Sin interés para el catálogo» y la borró. Puso «En curso» y cerró la sesión. El registro guardó la corrida con su usuario, letchart, y con la hora.
 
-Durmió cuatro horas. El miércoles montó al lado de S-114 un alambre de iridio del cajón de los patrones, y la máquina le dio 0,592, a una milésima del valor de tabla, sin una sola capa. Cambió el cañón, rehízo la calibración desde cero y abrió un cráter del otro lado de la inclusión: 0,729.
+Durmió cuatro horas. El miércoles anotó con el cuaderno sobre la rodilla, lejos de la mesa. Montó al lado de S-114 un alambre de iridio del cajón de los patrones, y la máquina le dio el valor de tabla, a una milésima, sin una sola capa. Cambió el cañón, rehízo la calibración desde cero y abrió un cráter del otro lado de la inclusión: 0,729.
 
 Llevaba dos noches y una pastilla. La tercera corrida la lanzó con la sala vacía, en otro punto de la inclusión, y no miró el perfil mientras bajaba. Cuando la pantalla dejó de moverse, sacó del bolsillo del pantalón el cronómetro de su padre. Eran las diez y cuarenta y uno.
 
@@ -499,35 +499,17 @@ En el margen del cuaderno escribió «tres corridas; 15/4, 22.41», y lo subray�
 
 La ficha de S-114 tenía todas las casillas llenas menos una. En «Procedencia» decía «1997-3, bandeja 2», y nada más. La caja 1997-3 tenía, según la planilla, una carpeta con los sobres de identificación, uno por pastilla. Lucía la había dejado en el pabellón el lunes, porque el lunes no le había parecido importante.
 
-El pabellón estaba del otro lado del estacionamiento, cerrado y a oscuras. La carpeta iba a estar en el mismo lugar a la mañana. El catálogo podía esperar ocho horas; lo había esperado veintinueve años.
+El pabellón estaba del otro lado del estacionamiento, cerrado y a oscuras. La carpeta iba a estar en el mismo lugar a la mañana, y el catálogo ya había esperado veintinueve años.
 
-Lucía guardó el cuaderno en la mochila, apagó la pantalla y se puso la campera.
+Lucía apagó la pantalla y cruzó el estacionamiento con la llave del pabellón en la mano, entre dos autos escarchados. El gendarme de la ronda le alumbró la credencial y anotó el apellido entero en una libreta. Se quedó parado en el estacionamiento hasta que ella llegó a la puerta lateral.
 
-Afuera no había luna. Cruzó el estacionamiento con la llave del pabellón en la mano, entre dos autos escarchados. A mitad de camino la paró el gendarme de la ronda.
+Al bajar la llave de la luz, de cada dos tubos prendió uno, y el lote quedó a franjas: una hilera de cajas iluminada y otra en la sombra.
 
-—¿Adónde va, doctora?
+La caja 1997-3 estaba abajo de las otras dos. Lucía las bajó al piso y levantó la tapa. La carpeta estaba encima de todo. Los sobres seguían el orden de las bandejas, con la posición a máquina en la solapa, y en la mayoría nadie había anotado ni una cifra. Llegó a «1997-3 / B2 / 14».
 
-—Al pabellón viejo. Me olvidé una carpeta.
+El sobre tenía tres cosas escritas. Arriba, a máquina, S-114. Más abajo, pegado con una cinta que se había puesto marrón, un rótulo más viejo decía «H-9» con una caligrafía de oficina. Y debajo, a lápiz, una línea.
 
-—A esta hora está cerrado.
-
-—Por eso tengo la llave.
-
-El gendarme miró la llave, después la credencial que ella le levantó a la altura de la cara, y sacó una libreta del bolsillo de la campera.
-
-—Lo tengo que anotar.
-
-—Anótelo.
-
-Lo anotó con el apellido entero y le preguntó cuánto iba a tardar. Lucía le dijo diez minutos. Él se quedó parado en el estacionamiento hasta que ella llegó a la puerta lateral, y después siguió la ronda hacia la garita.
-
-Al bajar la llave de la luz, de cada dos tubos prendió uno, y el lote quedó a franjas: una hilera de cajas iluminada y otra en la sombra. Las tres de 1997 quedaron en una franja buena.
-
-La caja 1997-3 estaba abajo de las otras dos. Lucía bajó la 1997-1 al piso, después la 1997-2, y levantó la tapa de la tercera. La carpeta estaba encima de todo, donde ella la había visto el lunes sin abrirla. Era de cartón, con elástico. Adentro, los sobres seguían el orden de las bandejas. La posición estaba escrita a máquina en cada solapa. Los fue pasando con el dedo, de pie, con la carpeta apoyada en la caja. La mayoría tenía un número de 1997 arriba y nada más: nadie había anotado en ellos ni una cifra. Llegó a «1997-3 / B2 / 14».
-
-El sobre tenía tres cosas escritas. Arriba, a máquina, S-114. Más abajo, pegado con una cinta que se había puesto marrón, un rótulo más viejo, de papel más grueso, que decía «H-9» con una caligrafía de oficina. Y debajo, a lápiz, una línea.
-
-Lucía reconoció la letra antes de leerla. Era chica, apretada, inclinada hacia la izquierda, con el siete cruzado por una raya en la mitad. Ella había hecho los sietes así hasta los veinte años, porque los había aprendido de esa mano.
+Lucía reconoció la letra antes de leerla. Tenía el siete cruzado por una raya en la mitad. Ella había hecho los sietes así hasta los veinte años, porque los había aprendido de esa mano.
 
 Se sentó en el piso de cemento, debajo de un tubo que andaba, con la carpeta en las rodillas.
 
@@ -553,9 +535,9 @@ Se sentó en el piso de cemento, debajo de un tubo que andaba, con la carpeta en
 
 > …de no regularizarse el saldo antes del 30 de abril, la Dirección dispondrá el alta administrativa del residente, que será entregado a su familiar responsable…
 
-Pedro lo leyó con el pelo todavía mojado. Venía del agua. Desde que se había retirado nadaba en la escollera todas las mañanas del año, antes de que aclarara, y en abril el mar estaba más tibio que el viento de la salida. Todavía tenía sal en las cejas.
+Pedro lo leyó con sal en las cejas. Desde que se había retirado nadaba en la escollera todas las mañanas del año, antes de que aclarara, y en abril el agua estaba menos fría que el viento de la salida.
 
-La administradora esperó a que terminara de leer. Tenía el aviso en una carpeta de plástico y otra copia en la pantalla, vuelta hacia él.
+La administradora tenía el aviso en una carpeta de plástico y otra copia en la pantalla, vuelta hacia él.
 
 —Es el segundo, don Pedro. El primero salió en marzo.
 
@@ -573,7 +555,7 @@ En febrero un decreto había disuelto la obra social militar, y desde entonces P
 
 —El retiro de abril lo cobro el 30 —dijo—. Llega justo para la mudanza.
 
-—Por eso mismo. Si usted me trae una garantía, yo le doy plazo hasta el 30 y lo hablo con la Dirección. Sin garantía, yo no tengo nada que llevarles.
+—Entonces tráigame una garantía. Yo le doy plazo hasta el 30 y lo hablo con la Dirección. Sin garantía, no tengo nada que llevarles.
 
 —¿Qué consideran garantía?
 
@@ -589,17 +571,17 @@ La administradora anotó la dirección y nada más.
 
 —Lo tengo.
 
-Lo tenía en la guantera desde el día de la internación. Firmó el compromiso privado de pago con el poder abrochado atrás, en cada hoja, y ella le dio una copia con el sello de la residencia. La casa del Puerto quedó escrita en la segunda hoja, debajo de la palabra «Garantía», con el número de la calle mal puesto. Pedro lo corrigió con la birome de ella y salió.
+Lo tenía en la guantera desde el día de la internación. Firmó el compromiso de pago con el poder abrochado atrás. La casa del Puerto quedó escrita en la segunda hoja, debajo de la palabra «Garantía», con el número de la calle mal puesto. Pedro lo corrigió con la birome de ella y salió.
 
 En el pasillo lo esperaba Rosa, frente a la puerta de la pieza de su padre, con el cuaderno de tapa azul contra el pecho y la birome verde enganchada en la tapa.
 
-—Mi hijo. Venga un momento.
+—Mi hijo. Venga.
 
 —Estoy apurado, Rosa.
 
 —Un momento. Alguien se tiene que acordar por él, y yo no doy abasto.
 
-Abrió el cuaderno y se lo puso en las manos. Pedro leyó de pie, con la copia del compromiso doblada en la otra mano. La letra de Rosa era redonda, de escuela, toda verde. Cada entrada empezaba con una fecha y una hora, y después venía «Dijo:» y lo que su padre había dicho. En una página decía «es shraib mit», escrito como suena. Dos más abajo, «El nueve de febrero». En la siguiente, «Ana Levín, Breslau».
+Abrió el cuaderno y se lo puso en las manos. Pedro leyó de pie, con el compromiso doblado en la otra mano. La letra de Rosa era redonda, toda verde. Cada entrada empezaba con una fecha y una hora, y después venía «Dijo:» y lo que su padre había dicho. En una página decía «es shraib mit», escrito como suena. Dos más abajo, «El nueve de febrero». En la siguiente, «Ana Levín, Breslau».
 
 —¿Quién es Ana Levín? —preguntó Rosa.
 
@@ -607,7 +589,7 @@ Abrió el cuaderno y se lo puso en las manos. Pedro leyó de pie, con la copia d
 
 —Yo tampoco, y la anoto igual. La nombra de noche.
 
-Le sacó el cuaderno, dio vuelta una hoja y se lo volvió a poner delante, abierto con el pulgar en la última entrada: «12/4, 16.20. Dijo: Usted estaba de guardia».
+Rosa le pasó las hojas con el pulgar hasta la última entrada: «12/4, 16.20. Dijo: Usted estaba de guardia».
 
 —Me lo dijo a mí, mirándome —dijo Rosa—. El domingo, cuando usted ya se había ido.
 
@@ -615,13 +597,11 @@ Le sacó el cuaderno, dio vuelta una hoja y se lo volvió a poner delante, abier
 
 —Está despierto. Pregunta por usted.
 
-Pedro miró la puerta de la pieza. Estaba entornada; adentro estaba la tele prendida, sin volumen, y se oía el golpe del radiador, que tenía aire desde el invierno anterior. Su padre estaba del otro lado, con la silla vuelta hacia la ventana.
+La puerta de la pieza estaba entornada. Adentro estaba la tele prendida sin volumen, y su padre, de espaldas, frente a la ventana.
 
 —Mañana vengo.
 
-—Mañana es domingo. Viene siempre el domingo.
-
-—Por eso.
+—Usted viene siempre el domingo.
 
 Rosa cerró el cuaderno y dijo algo en guaraní, bajo, que no era para él.
 
@@ -629,7 +609,7 @@ En el estacionamiento, Pedro buscó el número de la inmobiliaria. Más arriba, 
 
 * * *
 
-Malena llegó antes que él. Estaba sentada en el escalón de la vereda, con el termo debajo del brazo y el teléfono en la mano, y se levantó cuando lo vio doblar la esquina.
+El domingo, Malena llegó antes que él. Estaba sentada en el escalón de la vereda y se levantó cuando lo vio doblar la esquina.
 
 —Salió esta mañana —dijo, y le puso el teléfono delante de la cara—. Leela.
 
@@ -639,7 +619,7 @@ Malena llegó antes que él. Estaba sentada en el escalón de la vereda, con el 
 
 —Tengo la casa entera, Malena.
 
-La puerta de calle rozaba el piso desde que la madera se había hinchado. Pedro tuvo que empujarla con el hombro. Adentro olía a encierro y a sal, y el reloj de la cocina, el eléctrico de su madre, arrancó con un zumbido cuando él bajó la llave de la luz.
+La puerta de calle rozaba el piso desde que la madera se había hinchado. Pedro tuvo que empujarla con el hombro. El reloj de la cocina, el eléctrico de su madre, arrancó con un zumbido cuando él bajó la llave de la luz.
 
 Malena lo siguió con las bolsas de consorcio y la nota.
 
@@ -651,13 +631,13 @@ Malena lo siguió con las bolsas de consorcio y la nota.
 
 —Los platos de abajo no. Esos se los lleva el que compre.
 
-Llenaron las bolsas de la cocina. Cuando entraba una ráfaga del sur, la persiana del frente golpeaba. Malena sacó de la alacena la olla del caldo de la abuela y la puso en el piso, aparte. Pedro no la volvió a poner en la bolsa.
+Llenaron las bolsas de la cocina. Malena sacó de la alacena la olla del caldo de la abuela y la puso en el piso, aparte. Pedro la dejó donde estaba.
 
 —¿La radio de la abuela también la tirás?
 
 —Afirmativo.
 
-Malena se rio, una sola vez, de golpe. En seguida se le pasó.
+Malena se rio, una sola vez, de golpe.
 
 —No la vendas.
 
@@ -665,7 +645,7 @@ Malena se rio, una sola vez, de golpe. En seguida se le pasó.
 
 —Ya sé por qué la vendés. Lo llamé al padrino.
 
-Pedro ató la bolsa que tenía en la mano. La ató dos veces.
+Pedro ató la bolsa. La ató dos veces.
 
 —¿Le contaste que vendo?
 
@@ -705,7 +685,7 @@ La tapa estaba dura de óxido. Pedro la hizo saltar con el pulgar. Arriba había
 
 —Es la abuela —dijo Malena desde la puerta.
 
-No la había oído subir. Pedro desdobló el papel. Era lápiz común, gris, que en los pliegues casi no se leía.
+No la había oído subir. Pedro desdobló el papel. Era lápiz común, y en los pliegues casi no se leía.
 
 > San Antonio Este, 7 de julio de 1945.
 
@@ -719,19 +699,19 @@ Malena se había acercado y leía por encima del hombro de Pedro.
 
 —Pedro. Mirá la firma.
 
-Abajo, a la derecha, una firma de oficial, inclinada, y la aclaración con la misma letra: «A. Zubiría, C.C.».
+Abajo, a la derecha, una firma de oficial y la aclaración con la misma letra: «A. Zubiría, C.C.».
 
 —Zubiría —dijo Malena—. Ese es mi Zubiría.
 
-Pedro miraba la otra firma, abajo a la izquierda, la del testigo. Era la de su padre, la reconocía aunque nunca la había visto tan joven: torcida, cayéndose hacia la derecha, con la jota más larga que el resto. Debajo, con la letra apretada del oficial, estaba la aclaración: «Mro. Javier Freire».
+La otra firma, abajo a la izquierda, la del testigo, era la de su padre. La reconocía aunque nunca la había visto tan joven: torcida, cayéndose hacia la derecha, con la jota más larga que el resto. Debajo, con la letra apretada del oficial, estaba la aclaración: «Mro. Javier Freire».
 
 Pedro leyó lo que faltaba: el número del submarino, el nombre del suboficial. Nadie firmaba que lo hubiera quemado. De su padre constaba una sola cosa, que había estado ahí, mirando.
 
 —Dejame ver.
 
-Malena le sacó el papel de los dedos con cuidado, por una punta, y lo apoyó abierto sobre la valija de cartón. De la mochila sacó la regla de plástico y la puso al costado, paralela al borde. Levantó el teléfono.
+Malena le sacó el papel de los dedos con cuidado, por una punta, y lo apoyó abierto sobre la valija de cartón. Puso al costado la regla de plástico, paralela al borde, y apuntó el teléfono.
 
-Pedro levantó el papel de la valija antes de que ella hiciera foco. Lo dobló por sus dobleces, en dos y en cuatro. Su padre le había sacado así un papel de las manos, una tarde, en esa misma casa.
+Pedro levantó el papel de la valija antes de que ella hiciera foco. Lo dobló por sus dobleces. Así le había sacado su padre un papel de las manos, cuando él era chico.
 
 —¿Qué hizo el abuelo?
 
@@ -739,7 +719,7 @@ Pedro levantó el papel de la valija antes de que ella hiciera foco. Lo dobló p
 
 —Eso dicen todos los de la Base.
 
-Malena guardó la regla y bajó el teléfono. Desde la puerta del cuarto se dio vuelta.
+Malena guardó la regla y, en la puerta del cuarto, apagó el teléfono.
 
 —Pedro.
 
@@ -747,21 +727,19 @@ Malena guardó la regla y bajó el teléfono. Desde la puerta del cuarto se dio 
 
 * * *
 
-Pedro se guardó el recibo en la campera, bajó a la cocina con la lata y la puso sobre la mesada.
+Pedro metió el papel en la campera, bajó a la cocina con la lata y la puso sobre la mesada, debajo del reloj de su madre.
 
-Se le veía el aliento. Tenía las manos frías desde el agua de la mañana. Desató el pañuelo. El nudo estaba duro y lo tuvo que aflojar con la uña. Adentro había una astilla gris oscura, mate, del largo de un dedo.
+La casa estaba helada. Desató el pañuelo sobre la palma. El nudo estaba duro y lo tuvo que aflojar con la uña. Adentro había una astilla gris oscura, mate, del largo de un dedo.
 
 Estaba tibia. Lo sintió a través de la tela.
 
-Miró el reloj de su madre: el minutero estaba encima de una raya. Agarró la astilla con la mano desnuda. Era liviana para su tamaño y no tenía filo en ningún lado. La miró de cerca, contra la luz de la ventana, buscándole una marca de herramienta. La dejó en el pañuelo.
+Para la merienda de Los Tilos le quedaba poco. Miró el reloj de su madre: el minutero estaba encima de una raya. Agarró la astilla con la mano desnuda. Era liviana para su tamaño y no tenía filo en ningún lado. La miró de cerca, buscándole una marca de herramienta. La dejó en el pañuelo.
 
 El minutero estaba una raya más adelante.
 
-Pedro miró el reloj y después la astilla. Para él habían sido dos segundos. Se había dormido parado, como en las guardias de cadete, cuando uno cabeceaba de pie contra un mamparo y se despertaba con el cuerpo ya andando. Había dormido mal toda la semana. Juntó las puntas del pañuelo, le hizo el nudo y no la volvió a tocar.
+Le pesaba el brazo con que la había sostenido. Se había dormido parado, como en las guardias de cadete. Juntó las puntas del pañuelo, le hizo el nudo y no la volvió a tocar.
 
-A la hora de la merienda estaba en el *deck* de Los Tilos con la lata debajo del brazo.
-
-Su padre tenía una manta en las rodillas y la silla vuelta hacia el lado del mar. Cuando Pedro se paró delante de él, se llevó la mano a una gorra que no tenía.
+A la hora de la merienda estaba en el *deck* de Los Tilos con la lata debajo del brazo. Su padre tenía una manta en las rodillas y la silla vuelta hacia el lado del mar, que desde ahí no se veía. Cuando Pedro se paró delante de él, Javier se llevó la mano a una gorra que no tenía.
 
 —Papá. Vendo la casa del Puerto.
 
@@ -775,35 +753,39 @@ Pedro puso la lata sobre la mesa de plástico, sacó la tapa y la apoyó al lado
 
 —¿Qué es esto, papá?
 
-Su padre bajó los ojos. Agarró la punta del pañuelo con dos dedos, la pasó por encima de la astilla hasta taparla entera y apoyó la mano abierta arriba, firme.
+Su padre agarró la punta del pañuelo con dos dedos, la pasó por encima de la astilla hasta taparla entera y apoyó la mano abierta arriba, firme.
 
 —*Nicht ansehen*.
 
-—¿Qué dijiste?
+—¿Qué dijo?
 
-Javier no lo repitió. La mano se quedó donde estaba. Pedro oyó a su lado la birome de Rosa sobre el papel.
+Javier no lo repitió. La mano siguió donde estaba. Pedro oyó a su lado la birome de Rosa sobre el papel.
 
-—Papá, ¿de dónde sacaste esto?
+—Papá, ¿de dónde sacó esto?
 
-Pedro estiró la mano hacia la punta del pañuelo. Su padre apretó más, con la mano abierta.
+Pedro estiró la mano hacia la punta del pañuelo. Su padre apretó más.
 
 —Déjelo, mi hijo —dijo Rosa—. Así no.
 
-Pedro retiró la mano. Su padre metió la otra mano en la lata sin mirar, buscó entre los papeles y sacó la foto de Amparo. Se la llevó al pecho y la sostuvo ahí con la palma.
+—Le estoy preguntando, nada más.
+
+—Mírele la mano.
+
+La mano de su padre temblaba encima del pañuelo, y no aflojaba. Pedro se echó atrás. Su padre metió la otra mano en la lata sin mirar, buscó entre los papeles y sacó la foto del muelle. Se la llevó al pecho y la sostuvo ahí con la palma.
 
 —Eso es mío.
 
-Para agarrar la foto con las dos manos, levantó la que tenía sobre el pañuelo. Pedro juntó las puntas de la tela por afuera, sin tocar la astilla, hizo el nudo y se quedó con el pañuelo. Cuando quiso volver a poner la tapa, se le resbaló de los dedos y dio contra las baldosas del *deck* con un ruido de cacerola.
+Su padre la agarró con las dos manos, y el pañuelo quedó libre. Pedro lo anudó sin tocar la astilla y se lo guardó. Cuando quiso volver a poner la tapa, se le resbaló de los dedos y dio contra las baldosas del *deck* con un ruido de cacerola.
 
 —*Carallo*.
 
 —*Carallo* —dijo su padre, con la foto en el pecho.
 
-Rosa se tapó la boca con el cuaderno.
+Rosa lo anotó.
 
 —Déjela en el ropero de él, mi hijo —dijo Rosa—. Con sus cosas.
 
-Pedro subió la lata al estante de arriba del ropero de la pieza, con el atado adentro, todavía con su piolín. Su padre lo miró hacerlo con la foto contra la manta.
+Pedro subió la lata al estante de arriba del ropero de la pieza, con el atado adentro, todavía con su piolín. Su padre lo miró subirla, con la foto contra la manta.
 
 * * *
 
@@ -815,41 +797,37 @@ A la noche estacionó frente a la casa del Puerto y llamó a Malena antes de baj
 
 —Malena.
 
-—De prensa del Centro.
+—De prensa del Centro —dijo Malena, y cortó.
 
-Cortó.
+La inmobiliaria iba el lunes temprano, y la puerta de calle no cerraba bien. Entró y recorrió la casa con la luz del teléfono. Trabó la puerta de calle con una silla, cerró con llave la del patio y se guardó la llave. Puso otra silla en la cocina, de cara al patio. Se sacó los zapatos y se durmió con la campera puesta.
 
-La inmobiliaria iba el lunes temprano, y la puerta de calle no cerraba bien. Entró y recorrió la casa con la luz del teléfono. Trabó la puerta de calle con una silla, cerró con llave la del patio y se guardó la llave. Puso otra silla en la cocina, de cara al patio. La única salida que le quedaba a la espalda era la escalera, y arriba no había nadie. Se durmió con la campera puesta.
+Abrió los ojos con frío en la cara. Arriba había crujido la tabla que de chico salteaba. La puerta del patio estaba abierta un palmo. Para llegar a la escalera, el que estaba arriba había pasado al lado de su silla, en la oscuridad, y había ido derecho.
 
-Lo despertó un crujido arriba: la tabla floja, delante del ropero. Sonaba así solo cuando alguien cargaba todo el peso sobre ella.
-
-Tenía frío en la cara. La puerta del patio estaba abierta un palmo. Para llegar a la escalera, el que estaba arriba había pasado al lado de su silla, en la oscuridad, y había ido derecho.
-
-Pedro se sacó los zapatos y se paró al pie de la escalera, de espaldas a la pared, con el patio abierto a su izquierda. Contra el techo del pasillo de arriba iba y venía el reflejo de una linterna. Encendió la del teléfono y alumbró la escalera.
+Pedro se levantó sin arrastrar la silla y cruzó la cocina en medias hasta el pie de la escalera. En el techo del pasillo iba y venía el reflejo de una linterna. Pedro alumbró los escalones con el teléfono.
 
 —El que esté arriba, que baje.
 
-El reflejo se apagó. Pedro subió. A mitad de camino oyó los pasos, rápidos. El otro bajaba a ciegas y a la carrera. Pedro se plantó en el medio. Un antebrazo le dio de lleno en el pecho y lo aplastó contra la medianera. El revoque le raspó la nuca. El otro ya pasaba. Pedro le agarró la campera con las dos manos y no la soltó, y rodaron juntos escalera abajo.
+El reflejo se apagó. Subió, y a mitad de camino oyó los pasos: el otro bajaba a ciegas, a la carrera. Pedro se plantó en el medio. El hombro del otro le entró en el esternón, le sacó el aire y lo tiró de espaldas contra la pared. El otro pasó apretándolo contra el revoque, y Pedro alcanzó a cerrarle los dedos en una manga. El peso del otro se lo llevó detrás, de cabeza, hasta el pie de la escalera.
 
-Pegó con el hombro en las baldosas. El teléfono se le fue de la mano y patinó hasta la pared. El otro se levantó primero. Desde el piso, Pedro le pateó la rodilla. Le dio de costado. El hombre resopló y siguió de pie.
+Pegó con el hombro en las baldosas. El teléfono se le fue de la mano y patinó hasta la pared. Cuando buscó apoyo, el otro ya estaba parado. Pedro le enganchó el tobillo con el pie y tiró. El hombre trastabilló, resopló y no cayó.
 
-El teléfono había quedado con la linterna para arriba, y la luz le dio en la cara desde abajo. Era un hombre de su edad, de pelo gris cortado al ras, con la cara ancha. Tenía guantes de cuero. Juntó los talones y bajó los brazos, los pulgares sobre la costura del pantalón.
+La luz del teléfono, desde el piso, lo alumbró de abajo: la cara ancha, el pelo gris cortado al ras, guantes de cuero. Tendría su edad. Dio un paso atrás, fuera de su alcance, y se quedó firme, con la vista en un punto por encima de su cabeza.
 
 —Disculpe, capitán.
 
-El hombre se fue por el patio. Pedro se levantó y lo siguió en medias por el pasto helado. Cuando llegó al fondo, el hombre ya estaba del otro lado de la medianera. En la cortada arrancó un motor. Lo oyó alejarse hasta la esquina y doblar.
+El hombre salió al trote por el patio. Pedro se levantó y lo siguió en medias por el pasto helado. Llegó al fondo a tiempo de ver una sombra pasar por arriba de la medianera. Del otro lado, en la cortada, se cerró sin golpe la puerta de un auto. Lo oyó alejarse hasta la esquina y doblar.
 
 Volvió con la palma derecha despellejada y el hombro que no le dejaba levantar el brazo. Alumbró la cerradura del patio. El cilindro estaba entero, sin una marca, y la lengüeta entraba y salía. El hombre había abierto con llave.
 
 Subió. La puerta del ropero estaba abierta, y el estante de arriba seguía vacío desde la mañana. El pañuelo con su nudo y el papel doblado en cuatro seguían en la campera.
 
-Capitán. Un ladrón le habría dicho señor, o nada. Este le había dado el grado a oscuras y se había cuadrado como los suboficiales viejos. Un suboficial que entra de noche a la casa de un oficial lleva una orden, y el que se la había dado sabía que arriba del ropero había una lata. Ochenta años sin que nadie de la Armada preguntara por esa lata, y la venían a buscar a días de que la casa cambiara de dueño. ¿Quién sabía que la vendía? La administradora. La inmobiliaria. Malena.
+Nadie de la Armada se había acordado de esa lata en ochenta años. Se acordaban ahora, con la casa a punto de venderse. ¿Quién sabía que la vendía? La administradora. La inmobiliaria. Malena.
 
 Ahí paró la cuenta.
 
-La guardia de la Base estaba entre los favoritos del teléfono, debajo de Malena. Pensó en cómo sonaría el parte leído en la guardia. Guardó el teléfono. Lo volvió a sacar, se sentó en el último escalón y escribió en el buscador el nombre de la revista de su hija.
+La guardia de la Base estaba entre los favoritos del teléfono, debajo de Malena. Pensó en cómo sonaría el parte leído en la guardia. Guardó el teléfono. Lo volvió a sacar y, parado frente al ropero vacío, buscó la revista de su hija. La nota de esa mañana estaba arriba de todo. Bajó hasta el párrafo de la investigadora.
 
-Leyó la nota entera. La investigadora a cargo se llamaba Lucía Etchart.
+Se llamaba Lucía Etchart.
 
 ## El tercer plato
 
@@ -867,7 +845,7 @@ Leyó la nota entera. La investigadora a cargo se llamaba Lucía Etchart.
 
 —Medilo en otro laboratorio.
 
-Kreimer lo dijo desde la puerta de la oficina, con el vaso de café de la máquina en la mano. Era el lunes a las ocho y media. Lucía había llegado a las siete. El cuaderno estaba abierto sobre el escritorio, vuelto hacia la puerta, con la cifra arriba: «0,731 / nat. 0,593».
+Kreimer lo dijo desde la puerta de la oficina, con un vaso de café de la máquina. Era el lunes a las ocho y media. Lucía había llegado a las siete. El cuaderno estaba abierto sobre el escritorio, vuelto hacia la puerta, con la cifra arriba: «0,731 / nat. 0,593».
 
 —No te pedí un consejo —dijo ella—. Te pedí el error.
 
@@ -875,7 +853,7 @@ Kreimer lo dijo desde la puerta de la oficina, con el vaso de café de la máqui
 
 —El litio lo limpié. El patrón da 0,592. La piedra, en tres pozos, 0,731.
 
-Kreimer entró y se sentó en la silla de las visitas sin que ella se la ofreciera. La escuchó hasta el final con el vaso entre las rodillas, sin interrumpirla, él, que interrumpía a los decanos. Cuando ella terminó, siguió callado un rato.
+Kreimer entró y se sentó en la silla de las visitas sin que ella se la ofreciera. La escuchó hasta el final con el vaso entre las rodillas, sin interrumpirla, él, que interrumpía a los decanos. Cuando ella terminó, estuvo callado un rato.
 
 —Entonces no es un error tuyo —dijo—. O es uno que no se ve con ese equipo.
 
@@ -905,13 +883,19 @@ Kreimer se sacó los anteojos y los limpió con el borde del pulóver. Tardó.
 
 Lo dijo con la voz que usaba para los cumpleaños.
 
-—¿Por eso qué?
+—¿Para qué?
 
-—Por eso. Tu viejo, cuando yo entré, ya tenía la llave de la sala y no se la prestaba a nadie. Anotaba la hora en cada renglón. La hora en que prendía la bomba, la hora en que iba a buscar un café. Yo le decía que un día iba a anotar la hora en que se moría. Medía mejor que todos nosotros, querida. Mejor que yo, seguro.
+—Para que las abriera alguien a quien le importaran. Tu viejo, cuando yo entré, ya tenía la llave de la sala y no se la prestaba a nadie. Anotaba la hora en cada renglón, la de prender la bomba y la de ir a buscar un café, y yo le decía que un día iba a anotar la hora en que se moría. Medía mejor que todos nosotros, querida.
 
-Él miró la carpeta y no preguntó. —Mandámelo hoy —dijo, ya de pie—. A la tarde llamo.
+Lucía dejó la mano sobre la carpeta gris. Él miró la carpeta y no preguntó.
 
-A las tres puso S-114 en la sierra de baja velocidad. El disco se llevaba más que el grano entero, así que cortó paralelo a la cara pulida. Arriba quedaba la lámina con los tres pozos. Abajo, el tercio que iba a viajar. Movió el micrómetro de la sierra, lo volvió a mirar y cortó. En la cara recién cortada del bloque había un punto negro. Lo rotuló S-114-B, lo metió en un tubo con tapa a rosca y escribió la nota técnica para Química analítica. Pedía la relación entre los dos isótopos del iridio y nada más. Si la cifra volvía igual, iba a volver limpia, medida por gente que no conocía la letra de nadie. A las cinco Kreimer la llamó desde el auto: el martes 28, como mucho. La carpeta gris fue al cajón de abajo del escritorio, y el cajón, con llave. En el pasillo la paró uno de microscopía.
+—Mandámelo hoy —dijo Kreimer, y se levantó—, que a la tarde los llamo yo y les explico que es tuyo y que tiene apuro.
+
+Por la tarde montó S-114 en la sierra de baja velocidad. El disco se llevaba más que el grano entero, así que iba a cortar paralelo a la cara pulida: arriba quedaba la lámina con los tres pozos; abajo, el tercio que viajaba. Antes de bajar el disco fotografió la cara pulida. Corrió el micrómetro hacia abajo, contra su propia cuenta, para que el tercio fuera un poco menos que un tercio, y cortó. En la cara recién cortada del bloque había un punto negro.
+
+Rotuló el tercio S-114-B y escribió la nota técnica para Química analítica: la relación entre los dos isótopos del iridio y nada más. Si la cifra volvía igual, iba a volver limpia, medida por gente que no conocía la letra de nadie.
+
+Kreimer la llamó desde el auto: el martes 28, como mucho. La carpeta gris fue al cajón de abajo del escritorio, y el cajón, con llave. En el pasillo la paró uno de microscopía.
 
 —Saliste en *La Sonda*, en la nota del domingo sobre el lote. Que no quisiste hacer declaraciones.
 
@@ -919,13 +903,13 @@ A las tres puso S-114 en la sierra de baja velocidad. El disco se llevaba más q
 
 * * *
 
-Gastón cebaba en el banco de enfrente de su pabellón, con la campera roja inflada por el viento. Le pasó el mate sin mirarla.
+El martes al mediodía, Gastón cebaba en el banco al sol, frente al pabellón donde él tenía la oficina, con la campera roja inflada por el viento. Le pasó el mate sin mirarla.
 
 —La Anomalía se muda al oeste, veinte kilómetros por año, como media Buenos Aires en enero.
 
 —Media Buenos Aires en enero se va a la costa. Al este.
 
-—Detalle de porteño. —Gastón movió la mano en el aire, de derecha a izquierda, como si arrastrara el mapa—. El punto es que un día se va a pasar la cordillera y los chilenos van a tener que poner la plata para el magnetómetro.
+—Detalle de porteño. —Gastón arrastró la mano en el aire, de derecha a izquierda—. El punto es que un día se va a pasar la cordillera y los chilenos van a tener que poner la plata para el magnetómetro.
 
 —Yo en enero quiero una semana sin teléfono. Una. Al lado de un agua.
 
@@ -933,9 +917,9 @@ Gastón cebaba en el banco de enfrente de su pabellón, con la campera roja infl
 
 —Fue un experimento. Dio negativo.
 
-Gastón se rio y cebó de nuevo. Después habló de la estación que llevaba en el baúl desde marzo, por si acaso. Hablaba rápido y le dejaba huecos. Lucía no los usó.
+Gastón se rio y habló de la estación que llevaba en el baúl desde marzo, por si acaso. Hablaba rápido y le dejaba huecos. Lucía no los usó.
 
-—Tenés cara de haber medido algo —dijo él al fin—. ¿Te retó Kreimer?
+—Tenés cara de haber medido algo —dijo Gastón al fin—. ¿Te retó Kreimer?
 
 —No.
 
@@ -973,11 +957,13 @@ Freire era el apellido de la periodista del viernes. Lucía tenía la respuesta 
 
 —Buenas tardes. Le habla Pedro Freire.
 
-Era una voz de hombre mayor, sin apuro, que ponía el dato al final de cada frase. —El Centro no da entrevistas sobre el lote —dijo Lucía—. Prensa tiene un correo, se lo puedo pasar.
+Era una voz de hombre de sesenta o más, acostumbrada a que la dejaran terminar.
+
+—El Centro no da entrevistas sobre el lote —dijo Lucía—. Prensa tiene un correo, se lo puedo pasar.
 
 —No soy de la prensa. Llamo por un nombre que figura en la nota del domingo. Zubiría.
 
-Lucía tenía en la pantalla la planilla del lote. Abrió la foto 0412. En el centro del lacre decía Zubiría. Dicho por esa voz, sonaba a alguien que daba órdenes.
+Lucía tenía en la pantalla la planilla del lote. Abrió la foto 0412. En el centro del lacre decía Zubiría.
 
 —Eso salió en el diario el domingo —dijo.
 
@@ -987,13 +973,13 @@ Lucía tenía en la pantalla la planilla del lote. Abrió la foto 0412. En el ce
 
 —No llamo por ella.
 
-Lucía esperó. Del otro lado esperaron también. Se oyó un motor que pasaba, lejos.
+Lucía esperó. Del otro lado tampoco hablaron; se oyó un motor que pasaba, lejos.
 
 —Y otra cosa —dijo el hombre—. Por teléfono, no.
 
 —Entonces, no —dijo Lucía, y colgó.
 
-Cerró la foto y volvió a la planilla. Anotaba todo, hasta la hora en que llegaba un remito. Esa llamada se la guardó.
+La mano le quedó en el tubo mientras cerraba la foto del lacre.
 
 * * *
 
@@ -1001,7 +987,7 @@ Susana vivía en el barrio del Centro, en una casa más chica que la de Melipal,
 
 Su madre estaba en la cocina, con la olla. Lucía levantó el plato de la cabecera, el de enfrente de la ventana, y lo llevó al aparador. Lo puso arriba de la pila.
 
-Susana salió con la olla agarrada con dos repasadores. La apoyó sobre el posafuentes, fue al aparador, sacó el plato de arriba de la pila y lo volvió a poner en la cabecera. Le acomodó el cubierto. Después sirvió lentejas en los tres, empezando por ese.
+Susana salió con la olla agarrada con dos repasadores. La apoyó sobre el posafuentes, fue al aparador, sacó el plato de arriba de la pila y lo volvió a poner en la cabecera. Le acomodó el cubierto y sirvió lentejas en los tres, empezando por ese.
 
 —Mamá. Somos dos.
 
@@ -1011,27 +997,27 @@ Susana salió con la olla agarrada con dos repasadores. La apoyó sobre el posaf
 
 —Y vos hace veintidós años que no lo mirás. —Se sentó—. Comé, que se enfría. Le puse panceta de la buena, la del almacén de la esquina, que la corta fina.
 
-Comieron. El plato de la cabecera echaba vapor y después dejó de echarlo. Lucía no lo miró. Contó, en cambio, cuántas veces su madre le llenaba el vaso de agua sin que ella lo hubiera vaciado: dos.
+Comieron. El plato de la cabecera echaba vapor y después dejó de echarlo. Lucía contó, sin mirarlo, cuántas veces su madre le llenaba el vaso de agua sin que ella lo hubiera vaciado: dos.
 
 —¿Y el concurso? —preguntó Susana.
 
 —En junio. Antes tengo que terminar el catálogo, y el catálogo tiene que estar antes de fin del mes que viene.
 
-—Ya sé, me lo dijiste. Comé pan, que no comés nada.
+—Me lo dijiste en Pascua.
 
-Susana habló de un alumno de hacía treinta años que ahora era intendente de algún lado y la había saludado por la tele. Lucía contestaba con monosílabos y con cifras: cuántos grados había hecho en el Centro, cuántas cajas le quedaban.
+Susana habló de un alumno de hacía treinta años que ahora era intendente de algún lado y la había saludado por la tele. Lucía contestaba con monosílabos y con cifras: cuántas cajas le quedaban, cuántas noches de equipo.
 
 —Leí lo de la revista —dijo Susana.
 
 —No es una revista. Es un portal.
 
-—Lo que sea. Te nombran. —Susana tenía el cucharón en la mano, para servirle más—. Tu padre también empezó con unas muestras viejas.
+—Lo que sea. Te nombran. —Susana levantó el cucharón para servirle más—. Tu padre también empezó con unas muestras viejas.
 
 Lucía apoyó el tenedor.
 
 —Ya sé. Es la misma.
 
-Una lenteja cayó del cucharón al mantel. Susana la miró, dejó el cucharón en la olla y se limpió los dedos en la servilleta, uno por uno.
+Una lenteja cayó del cucharón al mantel. Susana dejó el cucharón en la olla y se limpió los dedos en la servilleta, uno por uno.
 
 —No estaba borracho las primeras noches —dijo.
 
@@ -1047,7 +1033,7 @@ Lucía buscó el número que cerraba la discusión y encontró el de la piedra. 
 
 —Sobrio, Lucía.
 
-En el 97 Lucía tenía dieciséis años y dormía mal. En la casa de Melipal la cocina daba al pasillo, y desde la cama oía la llave en la puerta, el perchero que se movía cuando él colgaba el sobretodo, la pregunta en voz baja: «¿Qué hora es?». A la mañana sonaba el teléfono, y era del Balseiro. Ella levantaba el tubo antes que su madre y decía que su papá estaba descompuesto, que no podía atender.
+En el 97 Lucía tenía dieciséis años y dormía mal. Desde la cama, en la casa de Melipal, oía la llave en la puerta, el perchero que se movía cuando él colgaba el sobretodo, la pregunta en voz baja: «¿Qué hora es?». A la mañana sonaba el teléfono, y era del Balseiro. Ella levantaba el tubo antes que su madre y decía que su papá estaba descompuesto, que no podía atender.
 
 —Cuando lo llamaron de la comisión —dijo Susana—, yo…
 
@@ -1057,9 +1043,9 @@ En el 97 Lucía tenía dieciséis años y dormía mal. En la casa de Melipal la 
 
 —¿Te llegó la factura del gas?
 
-Susana se calló. Lucía se levantó y fue hasta la estufa.
+Susana se calló. Lucía se levantó, fue hasta la estufa y se agachó.
 
-Detrás del vidrio, la llama era amarilla. Alta, despareja, de unos cuatro centímetros, con las puntas que se iban hacia arriba. Lucía se agachó. Eso lo sabía decir.
+Detrás del vidrio, la llama era amarilla. Tenía unos cuatro centímetros y se iba hacia arriba en puntas. Eso lo sabía decir.
 
 —Tiene que ser azul. Azul y chica, pegada al quemador. Amarilla es que le falta aire. Quema mal. Lo que sale de una combustión así no tiene olor ni color. ¿Cuándo te la revisaron?
 
@@ -1069,15 +1055,13 @@ Detrás del vidrio, la llama era amarilla. Alta, despareja, de unos cuatro cent�
 
 —Está bien la estufa, Lucía. Calienta.
 
-—Calienta y te puede matar. Las dos cosas a la vez, mamá. ¡Las dos!
+—Calienta y te puede matar, mamá. Las dos cosas.
 
-Susana no contestó. Se levantó, fue al aparador y le trajo la factura de un cajón, doblada en tres.
+Susana se levantó, fue al aparador y volvió con la factura, doblada en tres. La dejó en la punta de la mesa, lejos de Lucía.
 
-—Perdoname —dijo Lucía.
+Lucía la desdobló sobre el mantel, al lado de la lenteja caída. Buscó en el teléfono el instalador matriculado que le había hecho la estufa de su casa y copió el número en el margen de la factura, grande, para que su madre no tuviera que buscar los anteojos. Mañana iba a comprar un termómetro infrarrojo y a medirle esa estufa por fuera.
 
-La desdobló sobre el mantel, al lado de la lenteja caída. Buscó en el teléfono el instalador matriculado que le había hecho la estufa de su casa y copió el número en el margen de la factura, grande, para que su madre no tuviera que buscar los anteojos. Mañana iba a comprar un termómetro infrarrojo y a medirle esa estufa por fuera, centímetro por centímetro. Lo decidió con la birome en la mano.
-
-—Llamalo mañana a la mañana. No a la tarde. A la mañana. Y hasta que venga, la ventana de la cocina abierta un dedo.
+—Perdoname —dijo—. Llamalo mañana a la mañana. No a la tarde. A la mañana. Y hasta que venga, la ventana de la cocina abierta un dedo.
 
 —Va a entrar frío.
 
@@ -1097,23 +1081,23 @@ Susana cerró la mano con la llave adentro. La acompañó hasta la puerta, y ant
 
 * * *
 
-El miércoles llegó a la sala del TOF-SIMS a las siete y cuarenta, todavía de noche, con la lluvia de la Bustillo en el parabrisas. Las turbomoleculares zumbaban. Tenía que preparar la imagen de S-114 para el informe: el grano, la escala, los tres pozos numerados.
+El miércoles llegó a la sala del TOF-SIMS a las siete y cuarenta, todavía de noche. Las turbomoleculares zumbaban. Tenía que preparar la imagen de S-114 para el informe, con los pozos numerados.
 
 Sacó la lámina del desecador. Estaba en su hueco, con la cara pulida hacia arriba, como la dejaba ella. La sílica estaba azul. Montó la muestra en el microscopio, buscó la inclusión con el objetivo chico y cambió al grande.
 
-El grano ocupaba el centro de la pantalla, oscuro sobre la roca clara. Ahí estaban sus pozos, tres cuadrados de 20 micrones, donde los había dejado. Junto al tercero había un cuarto.
+El grano ocupaba el centro de la pantalla, oscuro sobre la roca clara. Ahí estaban sus pozos, tres cuadrados de 20 micrones. Junto al tercero había un cuarto.
 
-Lucía lo miró sin tocar nada. Contra la escala, a ojo, tenía el mismo lado que los suyos. Giró el foco para traer el fondo de sus pozos y lo tuvo nítido. Para traer el del cuarto tuvo que seguir girando. No lo midió.
+Contra la escala, a ojo, tenía el mismo lado que los suyos. Giró el foco para traer el fondo de sus pozos y lo tuvo nítido. Para traer el del cuarto tuvo que seguir girando. No lo midió.
 
-Se levantó y fue a la computadora del espectrómetro. Abrió el registro de sesiones y bajó hasta abril. Sus tres sesiones estaban donde tenían que estar, con su usuario y la numeración que ella usaba para los archivos. Debajo había una fila más: «22/04/2026 · 03.12 · 04.40 · letchart · S114_perfil_04».
+Fue a la computadora del espectrómetro. Abrió el registro de sesiones y bajó hasta abril. Sus tres sesiones estaban donde tenían que estar, con su usuario y la numeración que ella usaba para los archivos. Debajo había una fila más: «22/04/2026 · 03.12 · 04.40 · letchart · S114_perfil_04». La leyó tres veces.
 
-La leyó tres veces.
-
-A las tres y doce de esa madrugada ella dormía en Melipal. Había vuelto de lo de su madre pasadas las once y no se había levantado hasta las seis. La sílica seguía azul. La sala estaba a veintiún grados y ella tenía los dedos fríos.
+A las tres y doce de esa madrugada ella dormía en Melipal. Había vuelto de lo de su madre pasadas las once y no se había levantado hasta las seis. Tenía los dedos fríos.
 
 En la puerta, la planilla de reservas tenía la letra del estudiante el martes a la tarde y nada después. Nadie había reservado la noche.
 
-Sacó un pendrive del cajón de la mesada, exportó la lista de sesiones entera, desde enero, y lo guardó en el bolsillo del pantalón. Pensó en llamar a Seguridad. La sesión estaba a su nombre, con su contraseña. Seguridad le iba a preguntar dónde estaba a las tres y doce, y ella iba a contestar que en su casa, sola, durmiendo, que era lo que contestaba cualquiera. Denunciarla era pedir que abrieran un expediente con su usuario en la primera línea, con el concurso en junio. Dejó el teléfono en la mesada.
+Sacó un pendrive del cajón de la mesada, exportó la lista de sesiones entera, desde enero, y se lo guardó en el bolsillo del pantalón. El interno de Seguridad estaba pegado en la puerta, debajo de la planilla. La sesión tenía su usuario y su contraseña, y el concurso era en junio.
+
+En la pantalla, la última fila seguía ahí, con su nombre.
 
 ## Disculpe, capitán
 
@@ -1131,9 +1115,9 @@ Sacó un pendrive del cajón de la mesada, exportó la lista de sesiones entera,
 >
 > R. J. T.
 
-Pedro entró al café de los suboficiales a media mañana, con el hombro duro y la palma derecha despellejada, y un cilindro nuevo en la puerta del patio desde las ocho. El hombre había abierto con llave. Llave tenían él, Malena desde los veranos, y la administración de Los Tilos, que guardaba la de su padre en un sobre con los papeles de los residentes.
+El lunes a media mañana Pedro entró al café de los suboficiales con el hombro duro y la palma derecha despellejada. A las ocho había puesto un cilindro nuevo en la puerta del patio. El hombre había abierto con llave, y llave tenían él, Malena desde los veranos y la administración de Los Tilos, que guardaba la de su padre en un sobre con los papeles de los residentes.
 
-El café quedaba frente al puerto, entre la banquina de los pescadores y la Base, y su padre había tomado café ahí hasta el invierno en que dejó de encontrar la puerta. Olía a gasoil y a fritura, y en un rincón la tele pasaba un partido sin sonido. En la mesa larga del fondo estaban los retirados, con el café en vaso. Reconoció a Basualdo, que había sido archivero de la Base en los noventa y le había subido carpetas a la oficina más de una vez.
+El bar quedaba frente al puerto, entre la banquina de los pescadores y la Base, y su padre había tomado café ahí hasta el invierno en que dejó de encontrar la puerta. Olía a gasoil, y en un rincón la tele muda pasaba un partido. En la mesa larga del fondo estaban los retirados, cada uno con su vaso. Reconoció a Basualdo, que había sido archivero de la Base en los noventa y le había subido carpetas a la oficina más de una vez.
 
 La mesa se calló al verlo. Uno empezó a pararse y Pedro lo sentó con la mano. Siguió de pie en la cabecera, con la puerta a la vista.
 
@@ -1143,7 +1127,7 @@ La mesa se calló al verlo. Uno empezó a pararse y Pedro lo sentó con la mano.
 
 —Este me lo dijo de noche.
 
-Nadie preguntó dónde. Pedro lo registró como registraba, en una reunión, al que no levantaba la vista de su carpeta.
+Nadie preguntó dónde.
 
 —Guantes de cuero usa medio puerto, con este frío —dijo otro.
 
@@ -1153,9 +1137,7 @@ Nadie preguntó dónde. Pedro lo registró como registraba, en una reunión, al 
 
 —Lo de Freire se vende, dicen.
 
-Pedro se dirigió al único que no había abierto la boca.
-
-—Basualdo. Usted tuvo en la mano el legajo de cada uno que pasó por la Base.
+—Basualdo —dijo Pedro, al único que no había abierto la boca—. Usted tuvo en la mano el legajo de cada uno que pasó por la Base.
 
 —Los papeles, capitán. Las caras no se archivan.
 
@@ -1163,11 +1145,11 @@ Pedro se dirigió al único que no había abierto la boca.
 
 —Entonces estará en algún legajo.
 
-Los miró de a uno. El de la punta revolvía el café. Otro se había dado vuelta hacia la tele, donde no pasaba nada. Basualdo tenía las dos manos alrededor del vaso y miraba el vaso.
+Los miró de a uno. El de la punta revolvía el azúcar. Otro le subió el volumen a la tele, donde no pasaba nada. Basualdo tenía las dos manos alrededor del vaso.
 
 —Hasta el domingo estoy en la casa de mi padre —dijo Pedro—. Si alguien se acuerda.
 
-Saludó y salió. En la vereda el viento venía del mar y traía el olor de la banquina. Al norte, sobre la escollera, se veía la Base, y en la Base el galpón de los buzos. Pedro se puso de cara a la banquina. Oyó la puerta del café a su espalda y no se dio vuelta hasta que Basualdo estuvo a su lado, con la campera en la mano, sin ponérsela.
+Saludó y salió. En la vereda el viento venía del mar y traía el olor de la banquina. Oyó la puerta a su espalda, y Basualdo se le puso al lado con la campera en la mano, sin ponérsela.
 
 —Ese no toma café con nosotros, capitán. Esos son de Informaciones.
 
@@ -1177,11 +1159,11 @@ Saludó y salió. En la vereda el viento venía del mar y traía el olor de la b
 
 Volvió a entrar. Por la ventana, Pedro lo vio sentarse en su lugar y agarrar el vaso.
 
-Informaciones. Así le decían los viejos a la casa que Pedro había servido en los noventa, en otro edificio y con otro nombre en la puerta. Y Pedro acababa de describir a uno de ellos de pie, con el apellido de su padre, delante de una mesa donde lo que se decía a media mañana llegaba a alguien antes del almuerzo.
+Informaciones. Así le decían los viejos a la casa donde Pedro había servido en los noventa, con otro nombre en la puerta.
 
-Podía ir caminando hasta la guardia de la Base. Denunciar ahí a un hombre de Informaciones era contárselo a Informaciones. Pedro sacó el teléfono y llamó a la inmobiliaria.
+Podía ir caminando hasta la guardia de la Base, al norte, por la escollera. Denunciar ahí a un hombre de Informaciones era contárselo a Informaciones. Pedro sacó el teléfono y llamó a la inmobiliaria.
 
-El comprador, un desarrollador que llamaba desde febrero y colgaba su cartel en las casas viejas del barrio antes de tirarlas, tenía el boleto listo, y en la escribanía bajó la oferta: había fecha, y el vendedor firmaba por otro. Por la casa del abuelo le dieron lo que valía el terreno. El escribano leyó la cláusula de arrepentimiento, la seña doblada para el que se echara atrás. Después preguntó si el señor Javier Freire estaba en condiciones.
+El comprador era un desarrollador que llamaba desde febrero y colgaba su cartel en las casas viejas del barrio antes de tirarlas. Tenía el boleto listo, y en la escribanía bajó la oferta: había fecha, y el vendedor firmaba por otro. Por la casa del abuelo le dieron lo que valía el terreno. El escribano leyó la cláusula de arrepentimiento, la seña doblada para el que se echara atrás. Después preguntó si el señor Javier Freire estaba en condiciones.
 
 —Sí —dijo Pedro.
 
@@ -1233,19 +1215,19 @@ Olaciregui contó que lo habían puesto en la comisión del acto de octubre y qu
 
 —¿Lo leíste?
 
-—Me lo mandó ella. Escribe mejor que vos y que yo juntos. La gente lee Huemul y piensa en marcianos. Va a tener lectores.
+—Me lo mandó ella. Escribe mejor que vos y que yo juntos. La gente lee Huemul y piensa en marcianos.
 
 —Nos peleamos el domingo.
 
 —Ya sé. Me contó. Enojada. En ella, llorar y enojarse son lo mismo, como en su madre. No le hagas caso.
 
-—Le hago caso a todo. Ese es el problema.
+—Le hago caso a todo.
 
-Olaciregui puso una mano sobre la de Pedro, en el mantel, y la otra encima.
+Olaciregui le tapó la mano con las dos suyas, en el mantel.
 
 —Me dijo la nena que vendés lo del Puerto. Tu viejo guardaba todo, ¿no?
 
-Esa madrugada, al pie de la escalera, Pedro había hecho la cuenta de quién sabía que la casa se vaciaba, y la había parado en Malena. Malena se lo había contado al padrino. Las manos del padrino estaban sobre la suya, manchadas, con el anillo de la promoción flojo en el anular. Pedro las miró y no siguió la cuenta.
+La cuenta de la madrugada, frente al ropero, se había parado en Malena. Las manos del padrino estaban sobre la suya, manchadas, con el anillo de la promoción flojo en el anular. Pedro las miró y no siguió la cuenta.
 
 —Guardaba diarios —dijo—. Llenamos bolsas toda la tarde.
 
@@ -1255,7 +1237,7 @@ Esa madrugada, al pie de la escalera, Pedro había hecho la cuenta de quién sab
 
 Olaciregui retiró las manos y agarró la taza.
 
-—Cuando entré yo, Pedro, los de la guerra eran retratos. En primer año, uno de mi promoción le puso la gorra al busto del almirante del patio, para sacarse una foto. El director nos tuvo firmes delante del busto toda la tarde, para que aprendiéramos a respetarlo. Cuando rompimos filas nadie se animó a sacarle la gorra; para eso hacía falta una orden. Y la orden no salió. El almirante pasó el fin de semana de uniforme completo, y nosotros, de arresto.
+—Cuando entré yo, Pedro, los de la guerra eran retratos. En primer año, uno de mi promoción le puso la gorra al busto del almirante del patio. Nadie se animó a sacársela; para eso hacía falta una orden. Y la orden no salió. El almirante pasó el fin de semana de uniforme completo, y nosotros, de arresto.
 
 Pedro se rio con la taza a medio camino y la tuvo que dejar.
 
@@ -1267,15 +1249,13 @@ Pedro se rio con la taza a medio camino y la tuvo que dejar.
 
 —Ya está. Firmé el boleto esta mañana.
 
-Olaciregui bajó la voz.
-
 —Esas cosas se deshacen.
 
 Deshacerlo era devolver la seña doblada, y Olaciregui no había preguntado cuánto era. Pedro pensó en la cuota de mayo y en la de junio. Si las pagaba la casa, su padre iba a ser de la casa.
 
 —No.
 
-—La oferta no vence —dijo Olaciregui—. Guardá ese cuaderno, Pedro. Lo que dice un viejo de noche no es para que lo lea cualquiera.
+—La oferta no vence —dijo Olaciregui—. Guardá ese cuaderno, Pedro.
 
 Levantó la mano para el mozo, pagó con billetes y empujó la caja de alfajores hacia el lado de Pedro.
 
@@ -1287,17 +1267,21 @@ El martes al mediodía la seña estaba en la cuenta. En Los Tilos la administrad
 
 —Con esto queda al día, don Pedro.
 
-En el pasillo lo esperaba Rosa, con el cuaderno azul apretado contra el pecho.
+En el pasillo lo esperaba Rosa, con el cuaderno azul.
 
 —Mi hijo, su papá está agitado desde que usted le mostró esa piedra. De noche no duerme. Se quiere levantar, y no sabe adónde va.
 
 —¿Le pasó algo?
 
-—Dijo una cosa. —Abrió el cuaderno donde estaba la birome verde y se lo dio vuelta—. Anoche. Me agarró de acá —se tocó la muñeca— y lo dijo bien clarito, como cuando pide el agua. Lo anoté enseguida.
+—Dijo una cosa. Anoche.
+
+Abrió el cuaderno en la última hoja escrita y se lo dio vuelta.
+
+—Me agarró de acá —se tocó la muñeca— y lo dijo bien clarito, como cuando pide el agua. Lo anoté enseguida.
 
 Pedro leyó: «20/4, 22.35. Dijo: El chico guardó la astilla».
 
-Rosa decía piedra. Su padre había dicho astilla. Era la palabra que Pedro usaba para adentro desde la cocina del Puerto, y no se la había dicho a nadie.
+Rosa decía piedra. Astilla era la palabra que Pedro usaba para adentro desde la cocina del Puerto, y no se la había dicho a nadie.
 
 —¿Lo dijo así?
 
@@ -1315,19 +1299,17 @@ Rosa decía piedra. Su padre había dicho astilla. Era la palabra que Pedro usab
 
 —Tampoco se la lleve lejos, entonces. Él la busca con la mano.
 
-Pedro no contestó a eso.
+Pedro abrió la puerta de la pieza.
 
-—¿Y la familia de Batán? —dijo ella—. ¿Ya firmaron?
+—¿Y la familia de Batán, la del electricista? —dijo ella a su espalda—. ¿Ya firmaron?
 
-—Ya firmaron.
+—Ayer. Ya compraron la pintura.
 
 Su padre dormía en la pieza con la silla vuelta hacia la ventana, del lado donde estaría el mar si desde ahí se viera. Tenía la foto de Amparo en la falda, boca abajo, con la mano encima. La manta se le había caído. Pedro la levantó, la dobló y se la dejó en el brazo de la silla, al alcance de la mano. Puso los alfajores en la mesa de luz y salió.
 
-A media tarde, desde el estacionamiento, llamó al Centro. La física le cortó cuando él dijo que lo otro no era para el teléfono.
+A media tarde, desde el estacionamiento, llamó al Centro. La física lo cortó cuando él dijo que lo otro no era para el teléfono.
 
-El chico guardó la astilla. La única persona que había medido algo de esas cajas estaba en Bariloche y no lo quería oír por teléfono. Por teléfono, no, le había dicho él. Entonces, en persona.
-
-Era el primer domingo que iba a faltar a Los Tilos.
+Sacó de la guantera el mapa de rutas y buscó Bariloche. Era el primer domingo que iba a faltar a Los Tilos.
 
 * * *
 
@@ -1345,17 +1327,17 @@ Olaciregui cortó. Pedro le escribió a Malena:
 
 Ella lo dejó en visto.
 
-Salió el miércoles con el puerto todavía a oscuras. Dejó el pañuelo con la astilla en el asiento del acompañante y, antes de arrancar, le pasó el cinturón por encima y lo trabó, como a un pasajero. Durmió en Neuquén, en un hotel de la ruta, con el auto debajo de la ventana. Desde Neuquén tenía en el espejo un sedán blanco que no lo pasaba nunca. En Piedra del Águila, cargando nafta, lo vio parar en el surtidor de enfrente. Anotó la patente en la libreta.
+Salió el miércoles con el puerto todavía a oscuras. Dejó el pañuelo con la astilla en el asiento del acompañante y, antes de arrancar, le pasó el cinturón por encima y lo trabó, como a un pasajero. Durmió en Neuquén, en un hotel de la ruta, con el auto debajo de la ventana. A la mañana el auto estaba helado y el pañuelo no. El jueves, desde la salida de la ciudad, tenía en el espejo un sedán blanco que no lo pasaba nunca. En Piedra del Águila, cargando nafta, lo vio parar en el surtidor de enfrente. Al volante iba un hombre solo, con la cara vuelta hacia la ruta. Pedro anotó la patente en la libreta apoyado en el techo de su auto, donde el otro lo pudiera ver.
 
-Llegó a Bariloche a media tarde, con lluvia. La barrera del Centro daba a la Bustillo. Pedro estacionó del otro lado de la avenida, apagó el motor y esperó. El sedán no apareció. Salía un auto, después otro, y la barrera subía y bajaba. Al anochecer, bajo la luz de la garita, vio a una mujer de pelo corto al volante de un auto chico. Era la cara de la foto de la nota de Malena. Dejó pasar otro auto y salió detrás.
+Llegó a Bariloche a media tarde, con lluvia. La barrera del Centro daba a la Bustillo. Pedro estacionó del otro lado de la avenida y apagó el motor. El sedán no apareció. Al anochecer, bajo la luz de la garita, salió en un auto chico la mujer de pelo corto que él había buscado en el teléfono. Dejó pasar otro auto y salió detrás.
 
 La siguió por la Bustillo hacia el centro, con ese auto en el medio, hasta que ella dobló en Melipal. Paró frente a una casa de ciprés con una pila de leña más alta que la baranda del porche. Pedro estacionó media cuadra más allá. Cuando se prendió una ventana, agarró el pañuelo y bajó.
 
-Subió los escalones del porche. La madera estaba mojada. Golpeó dos veces. La puerta se abrió un palmo, con la cadena puesta.
+Subió los escalones mojados del porche y golpeó dos veces. La puerta se abrió hasta donde daba la cadena.
 
 —¿Lucía Etchart?
 
-Ella lo miró por la abertura. Tenía puesta todavía la campera de la calle.
+Por la abertura se le veía todavía la campera de la calle.
 
 —Usted me llamó.
 
@@ -1389,8 +1371,6 @@ Ella no se movió de la puerta. Miraba la astilla.
 
 —No pensaba.
 
-Sacó la cadena y salió al porche, en medias. Se agachó a un palmo de la baranda y la miró un rato largo, de un lado y del otro.
-
 —¿De dónde la sacó?
 
 —Era de mi padre.
@@ -1401,7 +1381,7 @@ Sacó la cadena y salió al porche, en medias. Se agachó a un palmo de la baran
 
 —¿Y lo de Zubiría? ¿El papel?
 
-—En el auto. Primero esto. Está tibia.
+—En el auto. Primero esto. No se enfría.
 
 —Si es una piedra que viene de una calefacción, en un minuto se lo digo y se va.
 
@@ -1409,7 +1389,7 @@ Sacó la cadena y salió al porche, en medias. Se agachó a un palmo de la baran
 
 —Espere acá.
 
-Entró y dejó la puerta abierta. Pedro oyó un cajón. Volvió con un termómetro de pistola que todavía tenía pegada en el mango la etiqueta del precio.
+Se metió adentro con la cadena puesta. Pedro oyó un cajón. Ella volvió a la abertura con un termómetro de pistola que todavía tenía pegada en el mango la etiqueta del precio.
 
 —Lo compré ayer, para la estufa de mi madre. Lo estrena usted. —Le apuntó al pañuelo sin apretar el gatillo—. ¿Dónde estuvo esto la última hora?
 
@@ -1421,13 +1401,17 @@ Entró y dejó la puerta abierta. Pedro oyó un cajón. Volvió con un termómet
 
 Apuntó a la baranda, a un costado del pañuelo, y apretó.
 
-—Baranda, 6,2.
+—Baranda, 6,2 grados.
 
-Acercó el termómetro a la astilla, a un palmo, sin la mano.
+Apuntó a la astilla y miró la pantalla.
 
-—9,7.
+—Desde acá mide astilla y baranda juntas. —Sacó la cadena—. Y aun así da más que la baranda.
 
-Volvió a la baranda. Volvió a la astilla. Leyó los dos números otra vez en voz alta, iguales, para nadie.
+Salió al porche en medias, se agachó junto a la baranda y acercó el termómetro a la astilla, a un palmo, sin la mano.
+
+—9,7 grados.
+
+Midió la baranda y la astilla otra vez y leyó los dos números en voz alta, para nadie. Eran los mismos. Desde arriba, Pedro le veía la nuca y la pantalla. Ella siguió agachada junto a la baranda más de lo que hacía falta.
 
 —¿Eso es mucho? —dijo Pedro.
 
@@ -1441,15 +1425,19 @@ Volvió a la baranda. Volvió a la astilla. Leyó los dos números otra vez en v
 >
 > MARINO reports that on the night of [TACHADO] a crate the size of a coffin, or somewhat longer, was moved by launch across Lake Nahuel Huapi without lights and carried up to the house at Inalco by 6 men. Source calls it «los muebles del Führer».
 >
-> I asked the source whether the Führer travels inside, with his furniture. Source did not answer, and did not seem to find the question amusing.
+> I asked the source whether the Führer travels with his furniture. Source did not answer.
 >
 > Army trucks have been on the lake road at night this month.
 >
 > R. J. T.
 
-—Las condiciones son estas —dijo Lucía—. Guantes, siempre. Yo mido y usted mira. Si quiere opinar, opina después.
+Lucía le dio diez minutos a la piedra, con el cronómetro de su padre corriendo en el bolsillo, hasta que dejó de sentir los dedos. Volvió a medir. La piedra no había perdido una décima.
 
-Puso la caja de guantes de nitrilo en el medio de la mesa de la cocina, entre los dos. En el porche le había dado diez minutos a la piedra para enfriarse, con el cronómetro de su padre corriendo en el bolsillo, hasta dejar de sentir los dedos de la mano del termómetro. La piedra no perdió una décima. El hombre, que tenía los hombros de alguien que todavía nadaba, dijo que había estado ochenta años en una caja, y ella lo hizo pasar con las manos a la vista.
+—Estuvo ochenta años en una caja —dijo él.
+
+—Pase. Las manos donde las vea.
+
+—Las condiciones son estas —dijo en la cocina, y puso la caja de guantes de nitrilo en el medio de la mesa, entre los dos—. Guantes, siempre. Yo mido y usted mira. Si quiere opinar, opina después.
 
 —Una mía —dijo él.
 
@@ -1465,15 +1453,13 @@ Se sentó del lado de la pared y dejó el pañuelo cerrado delante de él, del l
 
 —Ahí no la toca nadie.
 
-—Eso decía mi padre de su ropero.
+Él sacó de la campera un papel que había ido a buscar al auto antes de entrar. Lucía se puso un par de guantes y lo desplegó sobre la mesa. Era una hoja de libreta, amarillenta en los dobleces, escrita a lápiz. La leyó una vez.
 
-Del bolsillo de la campera sacó un papel que había ido a buscar al auto antes de entrar. Lucía se puso un par de guantes y lo desplegó sobre la mesa. Era una hoja de libreta, amarillenta en los dobleces, escrita a lápiz. La leyó entera una vez.
-
-Los ojos se le quedaron en la firma. Era el apellido del lacre de H-41. Las mismas dos letras, C.C., con los mismos puntos.
+Volvió a la firma. Las dos letras, C.C., tenían los mismos trazos que en el lacre de H-41.
 
 —Zubiría —dijo.
 
-—¿Lo conocía? —dijo él.
+—¿Lo conocía?
 
 —Usted me dijo Zubiría por teléfono —dijo Lucía.
 
@@ -1501,7 +1487,7 @@ Cayó y rebotó contra la pata de la silla. Él tenía la mano estirada y los oj
 
 —Freire.
 
-Lucía sacó del bolsillo el cronómetro, que corría desde el porche, y anotó la lectura en la tapa de la caja de guantes con la lapicera de la mesada. Levantó el termómetro del piso y se lo guardó en el pantalón. Le dijo el nombre otra vez, más cerca, y le pasó el guante delante de los ojos. Cuando él parpadeó y cerró la mano sobre la astilla, escribió la segunda lectura debajo de la primera y restó.
+Lucía sacó el cronómetro y anotó la lectura en la tapa de la caja de guantes. La cifra le salió torcida. Se miró la mano y la escribió de nuevo al lado. Le dijo el nombre otra vez, más cerca, y le pasó el guante delante de los ojos. Cuando él parpadeó y cerró la mano sobre la astilla, escribió la segunda lectura debajo de la primera, restó y volvió a hacer la cuenta.
 
 —Se le cayó —dijo él, y buscó el termómetro en la mesa.
 
@@ -1509,7 +1495,11 @@ Lucía sacó del bolsillo el cronómetro, que corría desde el porche, y anotó 
 
 Él abrió la mano. La astilla estaba en la palma, donde la había puesto.
 
-—El domingo también.
+—El domingo también. En la cocina de mi padre.
+
+—¿Cuánto?
+
+—Una raya del minutero.
 
 Lucía empujó la caja de guantes hasta el borde de la mesa, del lado de él.
 
@@ -1529,7 +1519,7 @@ Lucía le miró la mano derecha, apoyada en el hule, con la palma en carne viva.
 
 —Hace veinte minutos no lo sabía.
 
-—Hay otra cosa —dijo él—. Cuando mi padre la vio, la tapó con el pañuelo y le puso la mano encima, abierta. Dijo dos palabras en alemán. Se las repito como las oí —las dijo despacio, separadas—. *Nicht ansehen*.
+—Hay otra cosa. Mi padre, cuando la vio, le puso la mano encima y dijo dos palabras. Se las repito —las dijo despacio, separadas—. *Nicht ansehen*.
 
 Lucía buscó en el poco alemán que tenía, el de los manuales viejos.
 
@@ -1537,21 +1527,21 @@ Lucía buscó en el poco alemán que tenía, el de los manuales viejos.
 
 —¿Más o menos?
 
-—No mirarla, o no mirar. Mi alemán no da para el matiz. —Miró el pañuelo, cerrado sobre la mesa—. ¿Y cómo la mido sin mirarla?
+—No mirarla, o no mirar. Mi alemán no da para el matiz. ¿Y cómo la mido sin mirarla?
 
-Él no contestó. Señaló la ventana de la cocina, negra, con el lago del otro lado.
+Él no contestó a eso. Señaló la ventana de la cocina, negra, con el lago del otro lado.
 
 —Esa da al nornoreste —dijo.
 
-—Un marino.
+—Un marino —dijo Lucía, que en su lugar habría dicho una cifra.
 
 —Retirado.
 
-—El equipo está sin la bomba turbomolecular —dijo Lucía—. La pidieron el miércoles a la mañana, por un ruido en el rodamiento. La mandaron a mantenimiento y vuelve el sábado 2. Después hay que hornear la cámara un día entero, para sacarle el gas de las paredes. El vacío está el domingo 3 a la noche.
+—El equipo está sin la bomba turbomolecular —dijo Lucía—. La pidieron el miércoles a la mañana, por un ruido en el rodamiento. La mandaron a mantenimiento y vuelve el sábado 2. El vacío está el domingo 3 a la noche.
 
 —¿Y hasta el domingo?
 
-—Hasta el domingo es suya. Lo puso como condición.
+—Hasta el domingo es suya. Esa condición la puso usted.
 
 —¿Y el domingo qué mide?
 
@@ -1565,17 +1555,15 @@ Lucía buscó en el poco alemán que tenía, el de los manuales viejos.
 
 —De noche. De día la sala tiene planilla, y la planilla tiene nombres.
 
-Lo oyó mientras lo decía.
+—¿Por qué me lo muestra a mí? Usted no me conoce.
 
-—¿Por qué me lo muestra a mí? —dijo él—. Usted no me conoce.
-
-—Por eso. Si le sale mal, usted vuelve a su casa y no se lo cuenta a nadie que yo conozca.
+—Mejor. Si sale mal, usted vuelve a su casa.
 
 Él abrió el pañuelo apenas, con las puntas, para ver la astilla, y lo volvió a cerrar sin tocarla. Se lo guardó en el bolsillo de adentro de la campera.
 
 —El domingo, entonces.
 
-—El domingo. Llámeme antes. Esta vez atiendo.
+—Llámeme antes. Esta vez atiendo.
 
 * * *
 
@@ -1587,7 +1575,7 @@ El método lo pasó de largo. Digestión en tubo de Carius, TIMS e ICP-MS: otra 
 
 > ¹⁹³Ir/¹⁹¹Ir = 1,370 ± 0,003 (natural: 1,686).
 
-Sacó la cuenta en el margen. Ella había medido el espesor de las capas de un isótopo contra las del otro y le había dado 0,731; la inversa era 1,368. La de 0,729 daba 1,372. Constituyentes no sabía que había capas, medía con otro método, y había caído entre las dos, dentro del error de sus tres corridas.
+Lucía dio vuelta el cociente en el margen: 0,730. Constituyentes no sabía que había capas y medía con otro método, y le había dado lo mismo que a ella, dentro del error de sus tres corridas.
 
 La última línea estaba aparte, en la hoja dos.
 
@@ -1599,7 +1587,7 @@ En el sobre de su padre decía «no cierra».
 
 La primera versión del resumen decía «una relación isotópica anómala». La borró. La segunda decía la cifra, el error y la frase de Constituyentes entre comillas, con el nombre del laboratorio al lado, para que la frase la firmara otro. Esa la dejó.
 
-Escribió el borrador esa tarde y la mañana siguiente, en la compartida, porque la figura 3 salía de un programa de perfiles que corría solo ahí. Eran cuatro páginas y tres figuras. El miércoles a la tarde lo pasó a PDF en su oficina y, al pie de la figura 3, con la herramienta de anotaciones del visor, agregó una caja en otra letra: «tres corridas; 15/4, 22.41».
+Escribió el borrador esa tarde y la mañana siguiente, en la compartida, porque la figura 3 salía de un programa de perfiles que corría solo ahí. El miércoles a la tarde lo pasó a PDF en su oficina y, en el visor, agregó al pie de la figura 3 una caja en otra letra: «tres corridas; 15/4, 22.41».
 
 Antes que a una revista, se lo mandó a Kreimer. Le mandaba todo a Kreimer desde la tesis de licenciatura, hacía más de veinte años, y él se lo devolvía con preguntas en rojo. Apretó enviar con la carpeta gris abierta al lado del teclado.
 
@@ -1607,17 +1595,17 @@ Antes que a una revista, se lo mandó a Kreimer. Le mandaba todo a Kreimer desde
 
 El jueves a las diez de la mañana el jefe del grupo le mandó un enlace sin una palabra.
 
-Era un portal de Buenos Aires. El título ocupaba media pantalla del teléfono: «LA FÍSICA DE LOS MARCIANOS». Debajo estaba su foto de la credencial, y debajo de la foto, la figura 3, con un círculo rojo que alguien de la redacción había dibujado alrededor de las capas. El texto citaba «fuentes del Centro».
+Era un portal de Buenos Aires. El título ocupaba media pantalla del teléfono: «LA FÍSICA DE LOS MARCIANOS». Debajo estaba su foto de la credencial, y debajo de la foto, la figura 3, con un círculo rojo alrededor de las capas. El texto citaba «fuentes del Centro».
 
 A los cinco minutos llegó otro enlace, del mismo número. Era la misma figura, más chica, bajo otro título: «¿La caja de Hitler en el Nahuel Huapi?». La foto era vieja, una casa grande de piedra y madera entre árboles, frente al agua. El epígrafe decía que era Inalco, en la orilla de enfrente, y que según algunos investigadores Hitler había pasado ahí sus últimos años. La nota estaba en condicional de punta a punta. Alguien en una redacción había mirado un cociente de isótopos y había decidido que le faltaba un *Führer*.
 
-El teléfono vibró tres veces mientras lo leía, con números que no tenía agendados. No atendió ninguno. Después llamó el jefe del grupo.
+El teléfono vibró tres veces mientras lo leía, con números que no tenía agendados. Atendió solo el del jefe del grupo.
 
 —¿Lo mandaste a algún lado?
 
 —A ningún lado. Está en la compartida y lo tengo yo.
 
-A las once bajaron a la sala el de la gerencia y el técnico de Protección Radiológica. El de la gerencia era joven y traía una carpeta de tapa transparente y un rollo de faja de papel engomado. El técnico traía el contador colgado del hombro, por el rótulo del lote, y no lo prendió.
+Cortó y le pidió a sistemas el registro de accesos de la carpeta del grupo. A las once bajaron a la sala el de la gerencia y el técnico de Protección Radiológica. El de la gerencia era joven y traía una carpeta de tapa transparente y un rollo de faja de papel engomado. El técnico traía el contador colgado del hombro, por lo que decía el rótulo del lote, y no lo prendió.
 
 —Se resguarda la muestra mientras dura la revisión interna —dijo el de la gerencia—. La custodia es la sala. Lo pidió el asesor del lote.
 
@@ -1643,7 +1631,7 @@ Lo tachó y lo escribió. Lucía leyó el acta antes de firmar.
 
 > Se coloca faja N.º 0031 sobre caja con muestra S-114 (lámina con cuatro (4) pozos de análisis), que queda en el desecador de la sala. Presentes:
 
-Firmó en «Presentes», debajo del técnico, y leyó en voz alta el número de la faja antes de que se la pegaran a la caja.
+Firmó en «Presentes», debajo del técnico. Antes de que pegaran la faja, leyó el número.
 
 —Cero cero treinta y uno.
 
@@ -1657,15 +1645,15 @@ Firmó en «Presentes», debajo del técnico, y leyó en voz alta el número de 
 
 —Va igual. Para cerrar el tema.
 
-A las diez y cuarto, con el primer enlace todavía abierto, Lucía le había pedido a sistemas el registro de accesos de la carpeta del grupo. Lo mandaron a la impresora del pasillo de Mesa de Entradas a la una menos diez. Delante de la ventanilla esperaban dos hombres que Lucía no conocía. Uno tenía el teléfono en la mano, con la foto de la credencial a la vista.
+El registro salió poco antes de la una, en la impresora del pasillo de Mesa de Entradas. Delante de la ventanilla esperaban dos hombres que Lucía no conocía. Uno tenía el teléfono en la mano, con la foto de la credencial a la vista.
 
 —¿La hija del borracho del 97? —le dijo al otro.
 
-—La misma —dijo Lucía, en voz alta, para que la oyera la ventanilla entera—. Él tomaba de noche. Usted habla de día.
+—La misma —dijo Lucía, en voz alta—. Él tomaba de noche. Usted habla de día.
 
 El hombre guardó el teléfono.
 
-Eran tres hojas de columnas angostas, con la hora hasta los segundos y una cuenta por fila. Las leyó de pie, al lado de la impresora. El martes a la tarde y el miércoles a la mañana, su borrador lo abría siempre la misma cuenta, letchart, la suya. Después había una fila distinta.
+El registro eran tres hojas de columnas angostas, con la hora hasta los segundos y una cuenta por fila. Las leyó de pie, al lado de la impresora. El martes a la tarde y el miércoles a la mañana, su borrador lo abría siempre la misma cuenta, letchart, la suya. Había una sola fila distinta.
 
 «29/04/2026 · 15.20.07 · gquiroga · borrador_S114.docx»
 
@@ -1675,13 +1663,13 @@ A la una, en la sala de reuniones, estaban el jefe del grupo, dos de los nuevos 
 
 —Miércoles, tres y veinte. Tu usuario y mi borrador. Los martes la compartida es tuya, lo dijiste vos. Parece que los miércoles también.
 
-Gastón miró la hoja. No la tocó.
+Gastón miró la hoja.
 
 —Avisale a la tele —dijo Lucía—. ¿No era eso? Te lo tomaste en serio.
 
 —Lucía —dijo el jefe.
 
-—No. Que conteste. —Lo dijo para la mesa entera, y no lo bajó—. Me pusieron al lado de Hitler, Gastón. Con la foto de la credencial. En el pasillo de Mesa de Entradas ya soy la hija del borracho.
+—No. Que conteste —lo dijo para la mesa, sin bajar la voz—. Me pusieron al lado de Hitler, Gastón. Con la foto de la credencial. En el pasillo de Mesa de Entradas ya soy la hija del borracho.
 
 Gastón levantó la hoja por una punta, miró el doblez y la volvió a dejar sobre la mesa, del lado de ella.
 
@@ -1689,11 +1677,9 @@ Gastón levantó la hoja por una punta, miró el doblez y la volvió a dejar sob
 
 Se puso la campera roja y salió. La puerta quedó abierta.
 
-—La revisión la lleva la gerencia —dijo el jefe del grupo, a la puerta—. Hasta que termine, nadie habla con la prensa.
+—La revisión la lleva la gerencia —dijo el jefe del grupo—. Hasta que termine, nadie habla con la prensa.
 
-—Yo no hablé con nadie —dijo Lucía.
-
-Lucía guardó la hoja en la carpeta, doblada como estaba.
+—Yo no hablé con nadie —dijo Lucía, y guardó la hoja en la carpeta, doblada como estaba.
 
 * * *
 
@@ -1707,23 +1693,19 @@ En el teléfono, a la mañana, la figura había sido una mancha con un círculo 
 
 La figura de la compartida no la tenía.
 
-Abrió en el correo el PDF del miércoles, para tener la segunda medición. Ahí estaba la caja, en el mismo lugar del pie, con la misma letra.
+Abrió en el correo el PDF del miércoles, para tener la segunda medición. Ahí estaba la caja, en el mismo lugar del pie, con la misma letra. Agarró las llaves.
 
-Agarró las llaves.
-
-Cruzó la ciudad hacia el este y salió a la ruta. Pasado el último semáforo, el viento del oeste le empujaba el auto desde atrás y no paraba. Llegó a Dina Huapi pasadas las once. La casa de Kreimer era de una planta, con los álamos del fondo doblados hacia el mismo lado. Tocó el timbre, volvió a tocar y el viento se llevó el segundo.
+Llegó a Dina Huapi pasadas las once, con el viento del oeste empujándole el auto desde atrás. La casa de Kreimer era de una planta, con los álamos del fondo doblados hacia el mismo lado. Tocó el timbre, volvió a tocar y el viento se llevó el segundo.
 
 Kreimer abrió en pantuflas, con los anteojos puestos. En la cocina había una radio prendida.
 
 —Pasá, que se vuela todo. Te hago un té.
 
-En el estudio, la estufa a leña estaba armada, con los troncos cruzados y el papel abajo, y sin prender. Lucía se dejó la campera puesta. Fue hasta la mesa de la cocina y dejó el teléfono encima, con la figura ampliada en la pantalla y la caja en el medio.
+La estufa a leña del estudio estaba armada y sin prender, y Lucía no se sacó la campera. Puso el teléfono en la mesa de la cocina, con la figura ampliada en la pantalla y la caja en el medio.
 
-Kreimer llenó la pava. Después se acercó y leyó el pie con el teléfono sobre la mesa.
+Kreimer llenó la pava, se acercó y leyó el pie sin levantar el teléfono.
 
 —Fui yo.
-
-Lucía había hecho la ruta con la otra respuesta en la cabeza, la de él diciendo que no, y con lo que le iba a contestar.
 
 —Te lo mandé a vos.
 
@@ -1735,17 +1717,15 @@ Lucía había hecho la ruta con la otra respuesta en la cabeza, la de él dicien
 
 —¿Por qué?
 
-Kreimer bajó la radio hasta que fue un ruido.
-
 —Porque lo ibas a mandar a una revista con referato. Tres revisores, un año, dos. Te iban a pedir la muestra, la cadena de custodia, el testigo del corte. Y al final una carta muy educada con la palabra contaminación, y esa palabra al lado de tu nombre en cada concurso que te quede.
 
 —Y los marcianos no.
 
-—Los marcianos duran un mes. Después viene otra cosa y nadie se acuerda. Y a los que ya nadie les cree no los toca nadie. —Se sacó los anteojos y se los volvió a poner sin limpiarlos—. Lo hice para protegerte.
+—Los marcianos duran un mes. Después viene otra cosa y nadie se acuerda. Y a los que ya nadie les cree no los toca nadie. Lo hice para protegerte.
 
 —Constituyentes dio lo mismo.
 
-—Constituyentes midió lo que había en el tubo. No sabe de dónde salió. La muestra la cortaste vos y la rotulaste vos, sola, sin testigo. Yo hice una llamada para que te la devolvieran rápido. A un revisor no le hace falta nada más.
+—Constituyentes midió lo que había en el tubo. No sabe de dónde salió. La muestra la cortaste vos, sin testigo, y la rotulaste vos, sola. Y te la devolvieron en una semana porque llamé yo. A un revisor no le hace falta nada más.
 
 —La vuelvo a cortar. Delante de quien quieras.
 
@@ -1763,7 +1743,7 @@ La pava empezó a sonar. Kreimer la apagó y sirvió dos tazas.
 
 —Tenés que decir que fuiste vos. Mañana, al grupo y a la gerencia.
 
-Kreimer le puso una taza adelante y se sentó.
+Kreimer se sentó.
 
 —Si digo que fui yo, te quedás sin el único que te defiende adentro. La revisión la manejo yo. Pedí que la muestra se quede en la sala, y se queda. Si mañana soy el que filtró, mañana el asesor del lote es otro, y ese otro no te conoce.
 
@@ -1779,11 +1759,11 @@ Kreimer le puso una taza adelante y se sentó.
 
 —Lo sé mejor que vos, querida, porque yo sé lo que hice, y por eso te pido que me dejes arreglarlo a mi manera y a mi tiempo.
 
-Lucía agarró el teléfono de la mesa y se lo guardó en el bolsillo de la campera. En el mismo bolsillo estaba el pendrive con la lista de las sesiones.
+Lucía agarró el teléfono de la mesa y se lo guardó en el bolsillo de la campera.
 
-Fue hasta la puerta de atrás, que era de vidrio y daba al jardín. Afuera estaba oscuro, y el vidrio le devolvía la cocina con la cara de ella encima y, abajo, apenas, las plantas. Un verano del doctorado, con él en un congreso en Trieste, se las había regado con una lista pegada en la heladera que decía cuántos litros tomaba cada una. No le preguntó de quién la protegía. La otra pregunta, la de su usuario, la empezó por el desecador. Se subió el cierre de la campera hasta arriba, sobre el bolsillo del pendrive.
+Fue hasta la puerta de atrás, que era de vidrio y daba al jardín. Afuera estaba oscuro, y en el vidrio la cara quedaba encima de las plantas. Un verano del doctorado, con él en un congreso en Trieste, se las había regado con una lista pegada en la heladera que decía cuántos litros tomaba cada una. No le preguntó de quién la protegía. La otra pregunta, la de su usuario, la empezó por el desecador: quién había sacado de ahí la lámina a las tres y doce de la madrugada. La dejó a la mitad. Se subió el cierre de la campera hasta arriba, sobre el bolsillo del pendrive.
 
-Detrás de ella, Kreimer volvió a subir la radio.
+Kreimer habló detrás de ella.
 
 —La ruta, a esta hora, es de los camiones y del viento, y en el cuarto del fondo hay una cama hecha que nadie usa desde el invierno. ¿Por qué no te quedás a dormir, y lo terminamos de hablar mañana, en el desayuno?
 
@@ -1809,19 +1789,19 @@ A media mañana el vecino tocó la bocina en el guardaganado y lo llevó al pueb
 
 Por el vidrio de la puerta, Tomás vio entrar a la calle vacía una pick-up gris plomo, más nueva que cualquiera del pueblo. El que manejaba la metió de culata contra el cordón de una sola vez, sin corregir. Su padre atracaba la lancha así. En tierra, Tomás no se lo había visto hacer a nadie.
 
-El caballero entró sin mirar la fila y fue derecho al mostrador. Era alto, de pelo muy corto, y tenía unos borceguíes nuevos sin una gota de barro, cosa que en mayo no se veía en El Cruce.
+El caballero entró sin mirar la fila y fue derecho al mostrador. Tenía unos borceguíes nuevos, sin barro.
 
 —Buenos días. Busco casas históricas. Inalco.
 
-Hablaba un castellano de sílabas enteras, sin comerse ninguna. La panadera le señaló la puerta con la pinza de las facturas.
+Hablaba un castellano de sílabas enteras. La panadera le señaló la puerta con la pinza de las facturas.
 
 —¿La de Hitler? Esa es la casa de los folletos. Pregunte en turismo, que le dan uno con foto y todo. Se mira desde el lago, porque es privada.
 
 —Gracias.
 
-No compró nada. En la puerta se dio vuelta, y por un segundo miró a Tomás, que era el único que lo estaba mirando a él. Después salió, y la pick-up se fue para el lado del lago.
+No compró nada. En la puerta, por un segundo, miró a Tomás, que era el único que lo estaba mirando a él. Salió, y la pick-up se fue para el lado del lago.
 
-—Mire, don Tomás, justo —dijo la panadera, y subió el volumen con el control.
+—Mire, don Tomás, justo —dijo la panadera—, y subió el volumen con el control.
 
 En la tele estaba la foto de una mujer de pelo corto, una foto de carnet, seria. De lo que decía una voz de Buenos Aires, a Tomás le llegó una sola palabra: «Huemul».
 
@@ -1835,8 +1815,6 @@ La panadera cerró la bolsa con un doblez. Sabía su domingo, como lo sabía tod
 
 —Si Dios quiere.
 
-Pagó las masas y salió con la bolsa contra el pecho, a buscar la camioneta.
-
 * * *
 
 A la hora del té, cuando el sol dejó el piso y se subió a la mesa, Tomás puso las masas en el plato grande y sirvió las dos tazas, como todos los años, para que el té estuviera listo cuando golpearan. A la del visitante le puso un chorro de leche, porque lo tomaba así.
@@ -1845,9 +1823,9 @@ Se sentó en su silla. La Chola le subió a la falda y se acomodó con el peso d
 
 —Ya viene —le dijo a la gata—. Es puntual, usted lo conoce.
 
-La Chola no abrió los ojos. El guardaganado sonaba con cualquier auto que bajara por la huella, y sonó una sola vez en toda la tarde. Tomás se levantó tan de golpe que la gata cayó parada. Era el vecino, que volvía a lo suyo con el bote enganchado atrás. Le levantó la mano por la ventanilla y siguió de largo.
+La Chola no abrió los ojos. El guardaganado sonaba con cualquier auto que bajara por la huella, y sonó una vez en toda la tarde. Tomás se levantó tan de golpe que la gata cayó parada. Era el vecino, que volvía a lo suyo con el bote enganchado atrás. Le levantó la mano por la ventanilla y siguió de largo.
 
-Después no golpeó nadie. Tomás fue a la ventana. Desde ahí se veía el camino hasta la curva de los coihues y, abajo, el agua del Brazo, quieta. Un hombre que venía a preguntar si uno se acordaba no dejaba de venir porque sí.
+No golpeó nadie más. Tomás fue a la ventana. Desde ahí se veía el camino hasta la curva de los coihues y, abajo, el agua del Brazo, quieta. Un hombre que venía a preguntar si uno se acordaba no dejaba de venir porque sí.
 
 La vista se le fue a la ladera de enfrente, a la parte de abajo, donde la tierra se había cerrado.
 
@@ -1855,7 +1833,7 @@ Cuando volvió, la luz estaba en otro lado de la mesa, más baja y más naranja,
 
 —¡Salí de ahí!
 
-La gata levantó la cabeza con la boca mojada de leche. No se movió.
+La gata tenía la boca mojada de leche y siguió en la mesa.
 
 —¡Salí, te digo!
 
@@ -1869,13 +1847,13 @@ Desde abajo de la estufa, la gata lo miraba con los ojos redondos. Tomás se aga
 
 —Perdone —le dijo—. No es con usted. Fíjese que no avisaron, y eso no se hace.
 
-Sacó una masa del plato, de las que el té no había mojado, y se la puso delante. La Chola la olió y dio vuelta la cara.
+Sacó una masa del plato, de las que el té no había mojado, y se la puso delante. La Chola la olió y la dejó ahí.
 
 —Tiene razón. Son de ayer.
 
-Se levantó en dos tiempos. El reloj de la cocina, colgado de su clavo al lado de la alacena, marcaba una hora que el cuerpo no le daba. Tomás lo descolgó, le corrió la aguja para atrás hasta donde sentía la tarde, sin mirar el número, y lo volvió a colgar.
+Se levantó en dos tiempos. El reloj de la cocina, colgado de su clavo al lado de la alacena, marcaba una hora que a él no le había pasado. Tomás lo descolgó, le corrió la aguja para atrás hasta donde sentía la tarde, sin mirar el número, y lo volvió a colgar.
 
-Secó el mantel con el repasador. Enderezó la silla del visitante, que nadie había tocado.
+Secó el mantel. Enderezó la silla del visitante, que nadie había tocado.
 
 Un mayo de 1996, el visitante había venido con un chofer, un muchacho de uniforme que no se bajó del auto y lo estuvo mirando por el parabrisas todo lo que duró el té. Esa vez, como todas, al irse le había preguntado lo mismo, «¿Se acuerda de algo, don Tomás?», y Tomás le había preguntado a su vez si no quería llevarse unas masas para el viaje.
 
@@ -1885,45 +1863,47 @@ La luz se fue de la mesa y después de la ladera. Tomás no levantó nada. Tapó
 
 * * *
 
-La radio de Bariloche daba la hora con unos pitidos cortos y uno largo. Tomás los esperó de pie, con el reloj de la cocina descolgado al lado de la radio, porque ese lo había tocado él a la tarde. Cuando sonó el largo, lo miró. Estaba doce minutos atrás.
+La radio de Bariloche daba la hora con unos pitidos cortos y uno largo. Tomás los esperó de pie, con el reloj de la cocina en la mano. Cuando sonó el largo, lo miró. Estaba doce minutos atrás.
 
-Doce minutos era lo que la tarde le había sacado en la ventana. Él no los tenía en ninguna parte del cuerpo. Lo puso en hora y lo colgó de su clavo.
+Doce minutos era lo que la tarde le había sacado en la ventana. Él no los tenía en ninguna parte del cuerpo. Lo puso en hora y lo colgó.
 
-Después fue al de pared. Había sido de su padre; tenía péndulo y una puertita de vidrio que se abría con una llave chica. Estaba en hora. Abrió la puertita y apoyó la yema del dedo en la aguja larga, y no la movió.
+El de pared había sido de su padre, con péndulo y una puertita de vidrio que se abría con una llave chica. Estaba en hora. Abrió la puertita y apoyó la yema del dedo en la aguja larga, y no la movió.
 
-Creía que era la muerte, que a los viejos del pueblo les llegaba por cuotas: primero el oído, después las piernas, después esos ratos en blanco frente a una ventana. Solo que no se llevaba las cosas para gastarlas, como él había supuesto, y esto capaz que no se gastaba. Lo que la muerte le cobraba se lo guardaba. Un rato un martes, otro un domingo, anotado en alguna parte como en la libreta del almacén donde su padre fiaba la yerba. Quien paga lo que debe no debe nada, decía su padre en el mostrador.
+Creía que era la muerte, que a los viejos del pueblo les llegaba por cuotas. Capaz que también llevaba la cuenta de los ratos en blanco, uno un martes y otro un domingo, como la libreta del almacén donde su padre fiaba la yerba.
 
-La tierra que se cerró tenía esa noche entera: a su padre negro de tierra al alba, al hombre que pedía ayuda en una lengua que el chico no sabía, y al chico, que había dado un paso para atrás. Encima habían pasado los inviernos, había crecido el monte, había caído la ceniza del volcán y el lago había subido y bajado. Abajo, eso estaba igual.
+La tierra que se cerró tenía esa noche entera: a su padre con las manos negras al alba, al hombre que pedía ayuda en una lengua que el chico no sabía, y al chico, que había dado un paso para atrás. Encima había caído la ceniza del volcán. Abajo, eso estaba igual.
 
-—Usted no tiene la culpa —le dijo al reloj, y cerró la puertita.
+—Usted no tiene la culpa —le dijo al reloj—, y cerró la puertita.
 
-Apagó la radio. En la casa quedó el péndulo y afuera no había nada: el ueste no había llegado todavía, y la noche estaba cubierta, sin una estrella, con un claro sucio detrás de las nubes por donde tenía que estar la luna.
+Apagó la radio. En la casa quedó el péndulo. Afuera la noche estaba cubierta, con la luna detrás de las nubes, y el ueste todavía no había bajado al agua.
 
 Fue a cerrar la cortina. Tenía la tela agarrada cuando oyó un motor.
 
-Era grave y parejo, lejos, y se perdía y volvía. Venía de enfrente. Tomás arrimó la cara al vidrio y se hizo sombra con las dos manos contra la luz de la cocina. El Brazo era negro de una orilla a la otra, y la ladera, un negro más espeso arriba del agua. No había una sola luz. El motor se perdió otra vez. Al pie de la ladera, a ras del agua, hubo un destello, uno solo, de vidrio o de metal mojado, y nada más.
+Era grave y parejo, y de lejos se perdía y volvía. Venía de enfrente. Tomás arrimó la cara al vidrio y se hizo sombra con las dos manos contra la luz de la cocina. El Brazo era negro de una orilla a la otra, y la ladera, un negro más espeso arriba del agua. En las dos orillas, la única luz era la de su cocina, y él estaba parado adelante. Al pie de la ladera, a ras del agua, hubo un destello de vidrio o de metal mojado.
 
-De noche no se navegaba. Eso lo sabía cualquiera que hubiera tenido una lancha en ese lago, y el que andaba sin luces era porque no pensaba pedir permiso.
+De noche no se navegaba. Su padre decía que el que andaba sin luces era porque no pensaba pedir permiso, y una noche había cruzado ese Brazo así, con el chico en la proa.
 
-Descolgó la linterna del clavo de la puerta y salió. El frío le agarró las rodillas. Abajo, al pie de la barranca, estaba el muelle de tablas, y la lancha atada con dos vueltas, como la dejaba siempre. Su padre había cruzado ese Brazo sin luces una noche, con él en la proa. Tomás sabía por dónde. Tomás se quedó arriba con la linterna apagada. Las piernas no le daban para bajar la barranca de noche, y aunque le dieran, no sabía qué le iba a decir al que estaba allá. El motor volvió una vez más, más lejos, y se perdió del todo.
+Descolgó la linterna y salió. Abajo, al pie de la barranca, estaba el muelle de tablas, y la lancha atada con dos vueltas, como la dejaba siempre. Tomás sabía por dónde había cruzado su padre aquella noche. Se quedó arriba con la linterna apagada. Las piernas no le daban para bajar la barranca de noche. El motor se cortó al pie de la ladera, donde había sido el destello.
 
-Entró y colgó la linterna. El que estaba ahora al pie de la ladera no le iba a preguntar nada. Buscaba solo, de noche, sin pasar por esa mesa. Y si buscaban sin preguntarle, lo que él callaba ya no le cuidaba la vida a nadie, ni siquiera a él.
+Allá se prendió una luz chica, a ras del agua. Anduvo por la orilla de enfrente, buscando, y después se dio vuelta y se paró, un punto blanco apuntado para este lado. Tomás tenía la cocina prendida a la espalda. La luz se apagó. Él contó las olas que llegaban al muelle hasta que el agua se aplanó, y el motor no volvió a arrancar.
+
+Entró. El de allá no había venido a preguntarle si se acordaba.
 
 Cerró la cortina. La luz de la cocina la dejó prendida.
 
-Se sentó de espaldas a la ventana, entre las dos tazas frías. Del aparador sacó papel de carta, el frasco de tinta azul y la lapicera, la de pistón, y la cargó. La Chola salió de abajo de la estufa y se le subió a la falda.
+Se sentó de espaldas a la ventana, entre las dos tazas frías. Del aparador sacó papel de carta y la lapicera de pistón, y la cargó. La Chola salió de abajo de la estufa y se le echó en los pies.
 
-La primera hoja empezó por su padre, y en el segundo renglón ya estaba en la lancha. La hizo un bollo y la tiró a la estufa. La segunda empezó con «Señora» y no pasó de ahí, porque no sabía cómo se llamaba la física de la tele ni cómo se le escribe a una física. También fue a la estufa.
+La primera hoja empezó por su padre, y en el segundo renglón ya estaba en la lancha. La hizo un bollo y la tiró a la estufa. La segunda empezó con «Señora» y no pasó de ahí, porque no sabía cómo se llamaba la física de la tele ni cómo se le escribía a una física. También fue a la estufa.
 
-En la tercera puso arriba la fecha, con la letra inclinada que le habían enseñado en la escuela del pueblo. Abajo escribió:
+En la tercera puso arriba la fecha, con la letra inclinada de la escuela del pueblo. Abajo escribió:
 
 > Sé dónde está lo que usted busca.
 
 > P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.
 
-No la firmó. Mandarla era otra cosa: había que bajar al pueblo con un sobre en la mano, y en el pueblo todos sabían su domingo. Cuando se secó la tinta, la dobló en tres y la dejó sobre la mesa, al lado de la taza del visitante.
+La dejó sin firmar. Mandarla era otra cosa: había que bajar a El Cruce con un sobre en la mano, y ahí todos sabían su domingo. Cuando se secó la tinta, la dobló en tres y se la llevó al dormitorio.
 
-Fue al dormitorio. En el cajón de arriba de la cómoda, al fondo, entre los pañuelos, estaba el reloj de bolsillo de su padre, el de tapa de níquel. Puso la carta debajo y cerró el cajón.
+En el cajón de arriba de la cómoda, al fondo, entre los pañuelos, estaba el reloj de bolsillo de su padre, el de tapa de níquel. Puso la carta debajo y cerró el cajón.
 
 ## La faja
 
@@ -1949,9 +1929,7 @@ Olaciregui llamó a la hora del desayuno. Pedro estaba en la mesa del fondo del 
 
 —Cuidate, Pedro.
 
-La línea quedó muda. Lo había cortado en el andador.
-
-Antes de que terminara el café, el teléfono vibró sobre el mantel.
+Lo había cortado en el andador. Antes de que terminara el café, el teléfono vibró sobre el mantel.
 
 > dónde estás
 
@@ -1967,11 +1945,9 @@ Cruzó la calle entre los autos. Adentro había un muchacho de civil, solo, con 
 
 Pedro estaba en el medio de la calle con la mano levantada. Un auto le tocó bocina, y la bajó.
 
-En el hotel había dado el documento y nada más. Lo habían encontrado igual. Quedaba el teléfono. Lo sacó para apagarlo y lo tuvo un momento en la palma, bajo la lluvia. Para seguir un teléfono hacía falta un juez, un pedido por escrito y una firma; eso lo sabía cualquiera que hubiera servido en Informaciones. Y ese número lo tenían Los Tilos y Rosa. Lo dejó prendido.
+En el hotel había dado el documento y nada más. Lo habían encontrado igual. Quedaba el teléfono. Lo sacó para apagarlo y lo tuvo un momento en la palma, bajo la lluvia. Para seguir un teléfono hacía falta un juez. Y ese número lo tenían Los Tilos y Rosa. Lo dejó prendido.
 
-Volvió a entrar. Desde el viernes 24 había salido cada tarde por la Bustillo a mirar la barrera del Centro desde la banquina de enfrente. El domingo pasado aprendió que los domingos un solo gendarme hacía la barrera y la ronda. Ese domingo faltó a Los Tilos.
-
-En el mostrador, el conserje levantó la vista del diario.
+Volvió a entrar. Desde el viernes 24 había salido cada tarde por la Bustillo a mirar la barrera del Centro desde la banquina de enfrente. El domingo anterior, por mirarla, había faltado a Los Tilos, y así supo que los domingos un solo gendarme hacía la barrera y la ronda. En el mostrador, el conserje levantó la vista del diario.
 
 —¿Alguien preguntó por mí? —dijo Pedro.
 
@@ -1979,15 +1955,11 @@ En el mostrador, el conserje levantó la vista del diario.
 
 —A un sobrino. El hijo de mi hermana, que estudia acá y no tiene auto. Si viene, que me espere en el comedor.
 
-Subió a la pieza con la campera mojada y no se la sacó.
-
-A la hora de la merienda llamó a Los Tilos y pidió por Rosa.
+Subió a la pieza con la campera mojada y no se la sacó. A la hora de la merienda llamó a Los Tilos y pidió por Rosa.
 
 —Es el segundo domingo, mi hijo. Y él sigue buscando la piedra con la mano.
 
-Pedro la tenía en el bolsillo. Cortó.
-
-Con ese mismo teléfono llamó a Lucía. Atendió antes de que terminara el primer tono.
+Pedro la tenía en el bolsillo. Cortó. Con ese mismo teléfono llamó a Lucía. Atendió antes de que terminara el primer tono.
 
 —A las siete, en la esquina del hotel —dijo ella—. Traiga abrigo. La sala es fría.
 
@@ -2025,53 +1997,47 @@ Lucía estacionó cerca de la puerta del pabellón y apagó el motor. Dejó la m
 
 —Ajá.
 
-Pedro se dio vuelta en el asiento y miró la barrera, la garita iluminada y, más allá, la Bustillo.
+Pedro se dio vuelta en el asiento. Del otro lado de la barrera, en la banquina donde él paraba cada tarde, había un auto claro con las luces apagadas.
 
 —¿Qué busca?
 
 —Esta mañana había un sedán blanco en la puerta del hotel. Me sigue desde Neuquén.
 
-Lucía abrió la puerta del auto.
+—Usted también me siguió a mí. —Lucía abrió la puerta del auto.
 
-—Usted también me siguió a mí.
-
-La oficina de ella estaba en el mismo pasillo que la sala. Esperaron a oscuras, porque Lucía no quería una luz encendida en el pasillo antes de la ronda. Pedro corrió la silla de las visitas hasta la pared y dejó la puerta entornada un dedo.
+La oficina de ella estaba en el mismo pasillo que la sala. Esperaron a oscuras, porque Lucía no quería una luz encendida en el pasillo antes de la ronda. Pedro dejó la puerta entornada un dedo.
 
 —¿Y la mano? —dijo Lucía.
 
-Pedro abrió la derecha sobre la rodilla. La palma había cerrado, con una piel nueva y tirante.
+Pedro abrió la derecha sobre la rodilla. Donde se había raspado en la escalera, la piel nueva estaba tirante.
 
 —Cerró.
 
-—Se cayó bien, entonces. La de *La Sonda* es su hija.
+—Cicatriza mejor de lo que miente. La de *La Sonda* es su hija.
 
 —Sí.
 
 —¿Lo de los portales del jueves lo sacó ella?
 
-Pedro cerró la mano.
+—Mi hija cree que estoy en Bahía Blanca. —Pedro cerró la mano.
 
-—Mi hija cree que estoy en Bahía Blanca.
-
-La ronda pasó tarde, con linterna. La luz rebotó en el vidrio de una puerta y le alumbró la cara al que la llevaba: era el de la planilla, como Pedro esperaba. El único gendarme despierto del Centro ya tenía su nombre en una tabla. Los pasos se fueron hasta el fondo, volvieron, y se cerró la puerta del pabellón.
+La ronda pasó tarde, con linterna. La luz rebotó en el vidrio de una puerta y le alumbró la cara al que la llevaba: era el de la planilla. Los pasos se fueron hasta el fondo, volvieron, y se cerró la puerta del pabellón.
 
 —Ahora —dijo Lucía.
 
-La sala tenía una sola puerta, la del pasillo, y ninguna ventana. Pedro lo vio desde el umbral, antes que el equipo: un mal fondeadero, con una sola boca y el pasillo largo detrás. El equipo ocupaba media sala y zumbaba agudo, parejo. Al lado, sobre una mesa de metal, una bomba más chica hacía temblar todo lo que se apoyaba en ella.
+La sala tenía una sola puerta y ninguna ventana. Pedro lo vio antes que el equipo: un mal fondeadero, con una sola boca y el pasillo largo detrás. El equipo ocupaba media sala y zumbaba agudo, parejo. Al lado, sobre una mesa de metal, una bomba más chica hacía temblar todo lo que se apoyaba en ella.
 
 Lucía se sentó frente a esa mesa. A su izquierda había un frasco del tamaño de una olla, de paredes gruesas y tapa de vidrio. Pedro estaba de pie entre la mesa y la puerta. Apoyó el termo en la esquina de la mesa, se sirvió café en la tapa, y el café tembló con la bomba.
 
-Ella abrió el frasco y sacó una caja chica de plástico. Por encima la cruzaba una tira de papel engomado, con un sello y una firma atravesada. La fotografió con el teléfono de un lado, del otro y desde arriba. La leyó en voz alta, mirándolo a él.
+Ella abrió el frasco y sacó una caja chica de plástico. Por encima la cruzaba una tira de papel engomado, con un sello y una firma atravesada. Le sacó tres fotos con el teléfono. La leyó en voz alta, mirándolo a él.
 
-—Faja 31. Puesta el 30 de abril, con acta. Hoy es el 3 de mayo.
+—Faja 0031. Puesta el 30 de abril, con acta. Hoy es el 3 de mayo.
 
 —Lo oí.
 
-—Por eso lo dije. —Sacó un bisturí de un cajón—. Si esto sale mal, en el acta la que firmó soy yo, y en el portal la de la foto también.
+—Acuérdese de la fecha. Se la van a preguntar.
 
-Sostuvo el bisturí arriba de la faja, en el aire. Pedro la vio quedarse así y no le dijo nada. Ella cortó de un solo tajo, al lado del sello.
-
-Escribió algo en la computadora del equipo.
+Sacó un bisturí de un cajón y lo sostuvo arriba de la faja. Pedro la vio quedarse así y no le dijo nada. Ella cortó de un solo tajo, al lado del sello. Tecleó en la computadora del equipo.
 
 —Mi usuario —dijo—. Queda en el registro, con la hora.
 
@@ -2081,9 +2047,7 @@ Escribió algo en la computadora del equipo.
 
 Se puso los guantes. Pedro sacó el pañuelo del bolsillo de la campera y lo abrió sobre la mesa sin tocar lo que había dentro. Lucía levantó la astilla con una pinza y la puso en una placa de metal con huecos. Al lado puso una lámina clara, del tamaño de una uña, que sacó de la caja. Apuntó el termómetro de pistola a la astilla.
 
-—19,6. —Apuntó a la lámina—. 16,1. Lo mismo que la sala.
-
-Metió la placa en el equipo por una puerta chica, cerró, y se puso a esperar que la bomba hiciera su trabajo.
+—19,6. —Apuntó a la lámina—. 16,1. Lo mismo que la sala. —Metió la placa en el equipo por una puerta chica y cerró.
 
 —Lo primero que va a salir es la mano de su padre —dijo—. Sal, grasa. Hay que limpiarla antes de medir.
 
@@ -2091,21 +2055,19 @@ Metió la placa en el equipo por una puerta chica, cerró, y se puso a esperar q
 
 —Sigue siendo. Le saco la grasa, nomás.
 
-Pedro esperó con ella lo que dura un relevo.
-
-Aparecieron curvas en la pantalla. Pedro no sabía leerlas. Leía la cara de ella, que se había acercado tanto a la pantalla que la luz le marcaba los pómulos. Escribió algo en el cuaderno. La lapicera temblaba sobre la hoja con la mesa.
+Pedro esperó con ella lo que dura un relevo. Aparecieron curvas en la pantalla. Pedro no sabía leerlas. Leía la cara de ella, que se había acercado tanto a la pantalla que la luz le marcaba los pómulos. Escribió algo en el cuaderno. La lapicera temblaba sobre la hoja con la mesa.
 
 —0,731 —dijo, bajo.
 
-Tocó algo en el teclado y la imagen cambió de piedra. Pedro vio que se le aflojaba la boca.
+Tocó el teclado y la imagen cambió de piedra. Pedro vio que se le aflojaba la boca.
 
 —0,731.
 
 —¿Es lo mismo?
 
-—Es lo mismo. —Lucía no levantó la vista—. La de su padre y la caja del mío. Y esta no la corté yo.
+—Es lo mismo. —Lucía no levantó la vista—. La de su padre y la caja del mío. Y la astilla no la corté yo.
 
-Anotó otra cosa en el margen y buscó una foto en el teléfono. Pedro vio una hoja escrita a máquina, vieja, con números de asiento a la izquierda.
+Anotó en el margen y buscó una foto en el teléfono. Pedro vio una hoja escrita a máquina, vieja, con números de asiento a la izquierda.
 
 —En el cincuenta y tres la midieron con la mano —dijo ella.
 
@@ -2121,9 +2083,7 @@ Abrió el equipo y sacó la placa. Con la pinza levantó la astilla y la dejó s
 
 Pedro dio medio paso. A él, en la cocina de Melipal, le había costado un minuto. Se quedó donde estaba.
 
-Lucía puso la palma desnuda sobre la astilla. La mesa se calló. La lapicera quedó quieta en el renglón, con la punta sobre la última letra. En la tapa del termo, el café dejó de temblar y la luz de la lámpara estaba fija encima, redonda.
-
-Ella levantó la mano.
+Lucía puso la palma desnuda sobre la astilla. La mesa se calló. La lapicera quedó quieta en el renglón, con la punta sobre la última letra. En la tapa del termo, el café dejó de temblar y la luz de la lámpara estaba fija encima, redonda. Ella levantó la mano.
 
 —¿Lucía?
 
@@ -2131,13 +2091,13 @@ Tenía los ojos abiertos, puestos en la pantalla. No parpadeaba. Respiraba corto
 
 La sala estaba fría. Pedro se sacó la campera, se la puso a ella sobre los hombros y le juntó los dos lados adelante. El bolsillo de adentro iba vacío: la astilla seguía en la mesa, sobre el pañuelo, a un palmo de la mano de ella.
 
-Sacó el teléfono. A la guardia del Centro o a una ambulancia les iba a tener que decir que una física se había quedado así después de tocar una piedra que él traía en el bolsillo, de noche, con una faja cortada sobre la mesa. Lo guardó.
+Sacó el teléfono. A la guardia o a una ambulancia les iba a tener que explicar la piedra de su bolsillo y la faja cortada. Lo guardó.
 
 Su padre había tenido dieciocho años en una playa de San Antonio Este, con esa piedra en algún bolsillo. Pedro nunca le había preguntado por esa noche. Tampoco sabía si alguien se había quedado al lado de ese muchacho hasta que volvió, ni cuánto había tardado en volver.
 
-Una salida, y la ronda iba a volver. Apagó la luz del techo y la lámpara de la mesa. Quedó la pantalla, que a ella le alumbraba la cara de frente. Pedro se puso de espaldas a la pared, al lado de la puerta, con la mano en el picaporte.
+Faltaba la segunda ronda. Apagó la luz del techo y la lámpara de la mesa. Quedó la pantalla, que a ella le alumbraba la cara de frente. Pedro se puso de espaldas a la pared, al lado de la puerta, con la mano en el picaporte.
 
-Las piernas le dijeron que había pasado una guardia entera cuando oyó pasos en el pasillo. Una luz se movió por la rendija de abajo. El picaporte giró contra la palma. Pensó en sostenerlo y lo soltó: una puerta trabada desde adentro iba a dar más que hablar que cualquier cosa que hubiera en la sala.
+Las piernas le dijeron que había pasado media guardia cuando oyó pasos en el pasillo. Una luz se movió por la rendija de abajo. El picaporte giró contra la palma. Pensó en sostenerlo y lo soltó.
 
 La puerta se abrió y la linterna fue derecho a Lucía, sentada frente a la pantalla, con los ojos abiertos.
 
@@ -2145,13 +2105,13 @@ La puerta se abrió y la linterna fue derecho a Lucía, sentada frente a la pant
 
 —Ya terminó la exposición —dijo Pedro, y se puso entre los dos—. Era de larga duración; si se movía, se perdía la corrida. Baje esa linterna.
 
-El gendarme la bajó. Miró a la mujer, que no se había dado vuelta, y después a Pedro, y a Pedro le miró el pelo blanco y la manera de pararse.
+El gendarme la bajó. A Pedro le miró el pelo blanco y la manera de pararse.
 
 —Usted estaba en la planilla.
 
 —Freire. Capitán de navío, retirado. —Pedro levantó el termo—. ¿Toma un café? Afuera debe estar helando.
 
-Le sirvió en la tapa. El gendarme se sentó en un banquito, al lado del equipo, con la linterna apagada sobre las rodillas. Tomaba a sorbos y miraba a la mujer. Pedro le contó cómo se amarra un buque en la dársena de Mar del Plata cuando entra viento sur: que hay que entrar con más máquina de la que uno quisiera, que el primer cabo que llega a tierra es el que importa, y que el marinero que lo pasa tarde lo paga con la mano.
+Le sirvió en la tapa. El gendarme se sentó en un banquito, al lado del equipo, con la linterna apagada sobre las rodillas. Tomaba a sorbos. Pedro le contó cómo se amarra un buque en la dársena de Mar del Plata cuando entra viento sur, y que el marinero que pasa tarde el cabo lo paga con la mano.
 
 —¿Y usted pasaba cabos?
 
@@ -2167,51 +2127,51 @@ El gendarme volvió a mirar a la mujer. Ella seguía con los ojos en la pantalla
 
 —Está leyendo. —Pedro no se dio vuelta—. Si le habla, pierde la cuenta, y después me la hace empezar a mí.
 
-Pedro le sacó la tapa vacía de la mano.
+El gendarme se paró y dio un paso hacia ella, con la linterna en la mano. Pedro le sacó la tapa vacía de la otra.
 
 —La doctora tiene que anotar —dijo—. Damos por terminada la visita.
 
-—Al salir pasen por la garita a firmar el egreso —dijo el gendarme, ya de pie.
+—Esto lo tengo que poner en el libro de novedades.
+
+—Ponga que la dio por terminada el capitán Freire.
+
+—Y que la doctora no me contestó. —El gendarme se colgó la linterna del cinturón.
+
+—Al salir pasen por la garita a firmar el egreso —dijo desde la puerta.
 
 —Pasamos.
 
-Pedro cerró la puerta detrás de él y volvió a la pared. Al rato, Lucía parpadeó.
-
-Sacó del bolsillo del pantalón el cronómetro de su padre, lo miró, miró la hora que había anotado en el margen antes de tocar la astilla, y dijo:
+Pedro cerró la puerta detrás de él y volvió a la pared. Lucía parpadeó. Sacó el cronómetro de su padre, lo comparó con el margen y dijo:
 
 —Dos horas y cuarenta y siete minutos.
 
 —No la pude despertar.
 
-Ella escribió en el margen, debajo de lo anterior. Pedro alcanzó a leer, con su letra chica: «al tacto: tibia». Lucía señaló la lámina con la pinza.
+Ella escribió debajo de la hora. Pedro alcanzó a leer la letra chica de ella: «al tacto: tibia». Lucía apoyó la punta de la pinza en la lámina de la caja.
 
 —En el cincuenta y tres esta piedra se llamaba H-9 y estaba tibia. Ahora no.
 
-Pedro no supo de qué hablaba. Prendió la lámpara.
-
-—¿Adónde se fue?
+—¿Adónde se fue? —Pedro no le preguntó qué era H-9. Prendió la lámpara.
 
 Lucía tardó. Tenía la mano derecha abierta sobre el cuaderno, y no la movía.
 
 —Había una chica pelada. Decía nombres.
 
-Pedro tenía la tapa del termo en la mano. Le salió la voz de Rosa leyendo en el pasillo.
+Pedro tenía la tapa del termo en la mano. Uno de esos nombres lo había leído de pie en el pasillo de Los Tilos, en la tinta verde de Rosa.
 
 —Ana Levín, Breslau.
 
-Ella apartó la mano del cuaderno.
-
-—Mi padre lo dice de noche, en la residencia —dijo Pedro—. Una enfermera le anota en un cuaderno todo lo que dice, y ese nombre está.
+—Mi padre lo dice de noche, en la residencia —dijo Pedro, y ella apartó la mano del cuaderno—. Una enfermera le anota en un cuaderno todo lo que dice, y ese nombre está.
 
 —¿Así, con la ciudad?
 
 —Así.
 
-Lucía lo escribió en el margen, debajo de «tibia». Se sacó la campera de los hombros y se la devolvió. Con la pinza envolvió la astilla en el pañuelo y se la dio, y Pedro la guardó en el bolsillo. Ella volvió a ponerse el guante, abrió el cuaderno en una hoja limpia y escribió hasta que el vidrio del fondo del pasillo se puso gris.
+Lucía lo escribió en el margen, debajo de «tibia». Le devolvió la campera y la astilla envuelta en el pañuelo. Abrió el cuaderno en una hoja limpia y escribió hasta que el vidrio del fondo del pasillo se puso gris.
 
 * * *
 
-A la mañana llovía de costado y el viento empezaba a golpear los vidrios del pabellón. Pedro estaba en la puerta de la sala con el termo vacío.
+El lunes a las ocho y media, sin haber dormido, Pedro estaba en la puerta de la sala con el termo vacío.
 
 —Vamos —dijo otra vez.
 
@@ -2221,19 +2181,15 @@ A la mañana llovía de costado y el viento empezaba a golpear los vidrios del p
 
 —En mi casa no me voy a acordar.
 
-Pedro salió al pasillo.
-
-Por la puerta del fondo entró un hombre joven, con una carpeta abajo del brazo y la campera mojada. Pedro lo vio antes de que el otro lo viera a él.
+Pedro salió al pasillo. Por la puerta del fondo entró un hombre joven, con una carpeta abajo del brazo y la campera mojada. Pedro lo vio antes de que el otro lo viera a él.
 
 —Viene uno —dijo hacia la sala.
 
 —El de la gerencia —dijo Lucía, asomada a la puerta—. El de la faja.
 
-El hombre los miró, primero a ella y después, con una duda, a Pedro.
+—Buen día, doctora. —El hombre se frenó al ver a Pedro—. Vine temprano a preparar lo de la Armada. El camión ya está en la barrera.
 
-—Buen día, doctora. Vine temprano a preparar lo de la Armada. El camión ya está en la barrera.
-
-Entró a la sala. Pedro no pasó de la puerta. El de la gerencia dejó la carpeta sobre la mesa y abrió el frasco de vidrio. La faja colgaba en dos pedazos, cortada al lado del sello.
+Entró a la sala. Pedro no pasó de la puerta. El de la gerencia dejó la carpeta sobre la mesa y abrió el frasco de vidrio. La faja colgaba en dos pedazos.
 
 —¿Quién cortó esto?
 
@@ -2241,15 +2197,11 @@ Entró a la sala. Pedro no pasó de la puerta. El de la gerencia dejó la carpet
 
 —¿Por qué?
 
-Ella cerró el cuaderno.
-
 —Doctora, esto tiene un acta.
 
-—Ya sé. La firmé.
+—Ya sé. —Cerró el cuaderno—. La firmé.
 
-El de la gerencia levantó el teléfono de la pared y pidió por el asesor del lote.
-
-—Doctor, la faja de la S-114 está cortada. La doctora está acá. —Colgó—. ¿El señor viene con usted?
+—Con el asesor del lote —pidió el de la gerencia en el teléfono de la pared—. Doctor, la faja de la S-114 está cortada. La doctora está acá. —Colgó—. ¿El señor viene con usted?
 
 Pedro no alcanzó a contestar. Por el pasillo venía un hombre de campera roja, derecho a la sala. El de la gerencia salió a la puerta antes de que llegara.
 
@@ -2263,9 +2215,7 @@ Diez minutos después llegó un hombre mayor, de anteojos, del lado de la escale
 
 —Un amigo —dijo Lucía.
 
-El del paraguas entró a la sala y le habló al de la gerencia.
-
-—La faja la pedí yo. Si está cortada, se labra el acta con el asesor delante, y hasta que esté labrada de acá no sale una caja. Llame a la barrera, por favor.
+—La faja la pedí yo —le dijo el del paraguas al de la gerencia, ya adentro de la sala—. Si está cortada, se labra el acta con el asesor delante, y hasta que esté labrada de acá no sale una caja. Llame a la barrera, por favor.
 
 —El camión viene de muy lejos.
 
@@ -2279,19 +2229,17 @@ El de la gerencia marcó. El doctor se acercó a Lucía y le puso una mano en el
 
 —Dejámelo a mí.
 
-Lucía apretó el cuaderno contra el pecho. Detrás de ellos, el de la gerencia hablaba con la garita: que no, que hoy no, que el camión se volviera, que ya iban a avisar.
+Lucía se metió el cuaderno abajo del pulóver. Detrás de ellos, el de la gerencia hablaba con la garita: que no, que hoy no, que el camión se volviera, que ya iban a avisar.
 
 —Vamos —dijo Pedro.
 
-Ella se levantó. Al primer paso se le fue el cuerpo para un costado. Pedro le ofreció el brazo, y ella lo tomó. Pasaron al lado del doctor, que no les dijo nada, y salieron por el pasillo.
+Ella se levantó. Al primer paso se le fue el cuerpo para un costado. Pedro le ofreció el brazo, y ella lo tomó. Pasaron delante del hombre del paraguas, que no les dijo nada, y salieron por el pasillo.
 
 Pedro eligió la puerta del frente. Salieron del pabellón, cruzaron el estacionamiento bajo la lluvia, a la vista de todas las ventanas, y fueron caminando hasta la garita. El gendarme de la mañana era otro. Le alcanzó la planilla de la noche y le señaló el renglón.
 
 —Acá dice que entró ayer.
 
-—Y salgo ahora.
-
-Pedro firmó el egreso con el apellido entero.
+—Y salgo ahora. —Pedro firmó el egreso con el apellido entero.
 
 —No se llevan nada —le dijo a Lucía.
 
@@ -2317,7 +2265,7 @@ Lucía miró la cabina. El hombre miraba a Pedro. El camión arrancó hacia la B
 >
 > Lo escribo antes de abrirlo, para que conste la fecha: con Z en el arco, la reacción se sostiene sola.
 >
-> El técnico pidió que nadie lo mire. Yo tampoco. Le pregunté si también estaba prohibido pensar en él, y me dijo que eso más que nada. Me reí delante de los soldados.
+> El técnico pidió que nadie lo mire. Le pregunté si también estaba prohibido pensar en él, y me dijo que eso más que nada. Me reí delante de los soldados.
 
 > 31. Lunes 4/5/2026.
 
@@ -2337,9 +2285,9 @@ Lucía miró la cabina. El hombre miraba a Pedro. El camión arrancó hacia la B
 
 > Me estaban leyendo.
 
-Lo había empezado en la sala y lo había terminado en la mesa de la cocina, con la luz gris del lago sobre la hoja. Habían vuelto en un remís desde la barrera, y Pedro se había llevado las llaves de su auto, que seguía en el estacionamiento del Centro.
+Lo había empezado en la sala y lo había terminado en la mesa de la cocina, con la luz gris del lago sobre la hoja. Habían vuelto en remís desde la barrera; Pedro tenía las llaves del auto de ella, que había quedado en el Centro.
 
-A la derecha de cada renglón, la columna angosta de las unidades estaba vacía. Empezó a poner una temperatura al lado del péndulo y levantó la lapicera antes del número: el aliento era de otro, y ella había mirado desde unos ojos más altos que los suyos. Ningún renglón tenía hora ni lugar, nada que llevara a un instrumento. Sumó con margen lo que tardaba en verse cada cosa y no le dio ni una hora. El cronómetro decía otra cosa. Cualquier guía de laboratorio mandaba tachar con una raya la casilla en blanco, para que nadie escribiera ahí después. Dejó las suyas sin tachar.
+A la derecha de cada renglón, la columna angosta de las unidades estaba vacía. Empezó a poner una temperatura al lado del péndulo y levantó la lapicera antes del número: el aliento era de otro, y ella había mirado desde unos ojos más altos que los suyos. Ningún renglón tenía hora ni lugar, nada que llevara a un instrumento. Sumó con margen lo que tardaba en verse cada cosa y no le dio ni una hora. El cronómetro decía otra cosa. Las guías que conocía pedían tachar con una raya los espacios en blanco, para que nadie escribiera ahí después. Dejó los suyos abiertos.
 
 A las doce sonó el teléfono. Era el de la gerencia, el de la faja.
 
@@ -2367,15 +2315,13 @@ Lucía miró la columna vacía.
 
 —Sí —dijo.
 
-Cortó y abrió la computadora. El usuario entraba. En la agenda del TOF-SIMS, sus turnos del jueves y del viernes decían «reasignado».
-
-Kreimer no llamó ese día. A Pedro le había dado una línea en la sala, la de la chica, antes de saber qué era. El resto se quedaba en la hoja.
+Cortó y abrió la computadora. El usuario entraba. En la agenda del TOF-SIMS, sus turnos del jueves y del viernes decían «reasignado». Kreimer no llamó ese día.
 
 Desde la tesis fotografiaba cada hoja del cuaderno y la subía a la compartida antes de dormir. Cerró el cuaderno con la hoja treinta y uno sin fotografiar.
 
 * * *
 
-El martes, Facundo, el marido de Gastón, estaba en el porche cuando ella abrió para sacar la basura. No saludó. Olía a humo de leña, el del ahumadero, y traía un táper con las dos manos.
+El martes, Facundo, el marido de Gastón, estaba en el porche cuando ella abrió para sacar la basura. No saludó. Olía a humo de leña, el del ahumadero, y traía un táper.
 
 —Comé —dijo, y se lo puso contra el pecho—. Después pedile perdón.
 
@@ -2389,7 +2335,7 @@ Ella dejó el táper encima del cuaderno. Facundo lo corrió a un costado, puso 
 
 —Se te nota en la boca. Sentate.
 
-Se sentó. Él le puso la cuchara en la mano y el teléfono al lado del táper.
+Se sentó. Él le dio la cuchara y apoyó el teléfono al lado del táper.
 
 —Mi hermana, de Córdoba. Dice que en el pueblo ya lo vio todo el mundo.
 
@@ -2403,7 +2349,7 @@ Apoyó dos dedos en la piedra, el índice y el mayor. Los levantó, y ahí termi
 
 —Comé.
 
-Se llevó una cucharada a la boca. Facundo le dio *play*. Esta vez ella no miró la cara ni la piedra: miró los dedos. Un segundo y algo apoyados. Quien lo había editado había elegido ese cuadro.
+Se llevó una cucharada a la boca. Facundo le dio *play*. Lucía miró los dedos, un segundo y algo apoyados. El video no mostraba ni un cuadro de lo que pasaba después.
 
 —Otra.
 
@@ -2413,29 +2359,23 @@ Facundo le cargó la cuchara hasta el borde, se la puso en la mano y recién ent
 
 Lucía se rio con la boca llena, y él también, por primera vez desde que había llegado. Ella comió.
 
-—La armó y la desarmó dos veces —dijo Facundo—. La estación. En el galpón, el domingo.
+Lucía raspó el fondo del táper con la cuchara. Facundo se guardó el teléfono y abrió la puerta.
 
-Lucía raspó el fondo del táper con la cuchara. Facundo se guardó el teléfono y se fue. El táper quedó en la mesa.
+—La armó y la desarmó dos veces —dijo—. La estación. En el galpón, el domingo.
 
 El miércoles a la tarde Pedro llegó en el auto de ella y habló de pie.
 
-—El gendarme de la ronda me paró en la barrera —dijo—. Se lo contó el de la mañana. El lunes, a la media hora, el del acompañante volvió a pie desde la Bustillo. Le pidió la planilla del domingo y le sacó una foto.
-
-Lucía tenía la planilla en la cabeza tal como la había visto: motivo, documento, anfitriona. Su apellido estaba en ese casillero, y el de él más abajo, entero.
-
-—Ya sabe dónde vive usted —dijo Pedro—. Ya sabe que la tengo yo.
+—El gendarme de la ronda me paró en la barrera —dijo—. Se lo contó el de la mañana. El lunes, a la media hora, el del acompañante volvió a pie desde la Bustillo. Le pidió la planilla del domingo y le sacó una foto. Ya sabe dónde vive usted. Ya sabe que la astilla la tengo yo.
 
 —En la planilla no está mi dirección.
 
 —Yo la encontré a usted siguiéndola desde la barrera, y yo solo tengo un auto. Él tiene más gente que yo.
 
-El teléfono de Pedro vibró sobre la mesa. En la pantalla decía Malena. Él lo dejó sonar hasta que se cortó y no lo dio vuelta.
+El teléfono de Pedro vibró sobre la mesa. En la pantalla decía Malena. Él lo dejó sonar hasta que se cortó.
 
-Lucía pensó en la foto en el teléfono de ese hombre. Ella, de anfitriona del que tenía la astilla, con la letra del gendarme.
+—A ver —dijo Lucía—. Tengo una revisión abierta y un concurso en junio. No me voy de mi casa porque un hombre sacó una foto.
 
-—A ver —dijo—. Tengo una revisión abierta y un concurso en junio. No me voy de mi casa porque un hombre sacó una foto.
-
-—Porque el lunes no se llevó nada.
+—El lunes se fue sin nada. Va a volver.
 
 —Entonces el que se tiene que ir es usted. Lo que él busca lo tiene usted.
 
@@ -2449,8 +2389,6 @@ Lucía pensó en la foto en el teléfono de ese hombre. Ella, de anfitriona del 
 
 —Ayer.
 
-Ella fue hasta la mesada y volvió.
-
 —¿El doctor sabe dónde vive usted? —preguntó él—. El de anteojos.
 
 —Sabe.
@@ -2461,17 +2399,17 @@ Ella fue hasta la mesada y volvió.
 
 Ella abrió la canilla y llenó la pava.
 
-—El viernes —dijo ella—. Y no le aviso a nadie del Centro.
+—El viernes —dijo—. Y no le aviso a nadie del Centro.
 
-El jueves, mientras armaba el bolso, le llegó un mensaje.
+El jueves, mientras armaba el bolso, le escribió Kreimer.
 
 > todo bien con la revisión. quedate tranquila. O.
 
-Lucía lo leyó con una media en la otra mano. Guardó el teléfono en el bolsillo sin contestar, y metió la media en el bolso.
+Lucía guardó el teléfono sin contestar y cerró el bolso.
 
 * * *
 
-El viernes nevó por primera vez en el año. Manejaba Pedro, en su auto; el de ella había quedado en la entrada de su casa, a la vista de la calle. Frente al Centro, del otro lado de la Bustillo, había una pick-up gris plomo estacionada de culata, grande y nueva. El del volante tenía el pelo corto y mascaba algo. No bajó. Ninguno de los dos habló hasta el desvío.
+El viernes nevó por primera vez en el año. Manejaba Pedro, en el auto de él; el de Lucía había quedado en la entrada de la casa, a la vista de la calle. Frente al Centro, del otro lado de la Bustillo, había una pick-up gris plomo estacionada de culata, grande y nueva. El del volante tenía el pelo corto y mascaba algo. No bajó. Ninguno de los dos habló hasta el desvío.
 
 La cabaña era de troncos, con una estufa a leña y una mesa larga. Una mujer de botas de goma les dio la llave y contó los billetes mojándose el pulgar. Pedro prendió la estufa. Lucía se sentó a la mesa con un lápiz y una hoja suelta.
 
@@ -2479,7 +2417,7 @@ Trazó las columnas con el borde del cuaderno.
 
 > Fecha | Hora | Lugar | Masa | Pedido | Sostenido | Ausencia | Cortó por | Notas
 
-Arriba, a la derecha, escribió «Testigo:» y dejó la línea en blanco. El protocolo pedía una segunda persona del Centro, alguien que supiera qué estaba mirando, y ella no podía llamar a nadie del Centro. La única segunda persona estaba en cuclillas frente a la estufa, soplando una brasa.
+Arriba, a la derecha, escribió «Testigo:» y dejó la línea en blanco. Su plan pedía una segunda persona que supiera qué estaba mirando. La única segunda persona estaba en cuclillas frente a la estufa, soplando una brasa.
 
 Pedro se acercó con las manos negras de hollín y leyó la planilla de pie.
 
@@ -2487,15 +2425,15 @@ Pedro se acercó con las manos negras de hollín y leyó la planilla de pie.
 
 —Porque es lo que vi.
 
-Él esperó. Ella dio vuelta el lápiz.
+Ella dio vuelta el lápiz.
 
-—Un péndulo que se para se cronometra. Lo suelto desde la misma marca, siempre. Primero solo, para saber cuánto tarda en pararse sin nada. Después yo le pido que se pare, con la astilla en la mano. La diferencia entre las dos es el efecto. El tiempo que yo pierdo afuera es el costo.
+—Un péndulo que se para se cronometra —dijo—. Lo suelto siempre desde la misma marca. Primero solo, para saber lo que tarda sin nada. Después, con la astilla en la mano, le pido que se pare.
 
-—Lo que usted pierde.
+—¿Y lo que usted pierde?
 
 —En la sala fueron casi tres horas. Hay que saber cuánto cuesta cada cosa antes de pedir otra.
 
-—¿Y si le pide que se pare y no se para?
+—Si le pide que se pare y no se para, ¿qué?
 
 —Anoto que no se paró.
 
@@ -2513,17 +2451,15 @@ Pedro no se movió.
 
 —Eso puede hacerlo.
 
-Pedro se quedó mirando la columna de la ausencia. Fue hasta el auto y volvió con una bolsa del puerto, de las que tienen el nombre de una casa de pesca borrado por el agua. Adentro había plomos de varios tamaños y un carrete de nailon.
+Pedro fue hasta el auto y volvió con una bolsa del puerto, de las que tienen el nombre de una casa de pesca borrado por el agua. Adentro había plomos de varios tamaños y un carrete de nailon.
 
 —Mi abuelo pescaba con estos —dijo—. Los compré acá, pero son los mismos.
 
-Ella eligió uno con forma de gota y lo pesó en la balanza de cocina de la cabaña, que tenía el plato rayado.
-
-El sábado temprano el frío subía del piso y había escarcha en el parabrisas. Pedro colgó el plomo de la viga con el nailon. Lucía marcó con lápiz, en el poste, el punto desde donde lo iba a soltar, y le dio el cronómetro de su padre.
+El sábado temprano, Lucía eligió uno con forma de gota y lo pesó en la balanza de cocina. Pedro lo colgó de la viga con el nailon. Ella marcó con lápiz, en el poste, el punto desde donde lo iba a soltar, y le dio el cronómetro de su padre, que nunca había prestado.
 
 —Cuando lo suelte, apriete. Cuando se pare, apriete otra vez.
 
-Lo soltó. Pedro apretó el botón con el pulgar y no levantó la vista del plomo hasta el final. Desde la muerte de su padre, nadie más que ella había apretado ese botón.
+Lo soltó. Pedro apretó el botón con el pulgar y no levantó la vista del plomo hasta el final.
 
 > 9/5 | 08.20 | cabaña, viga central | plomo 85 g, nailon 1,1 m | — | — | — | se paró solo | Blanco, sin astilla: 4 min 10 s. Cronometró P. F.
 
@@ -2555,13 +2491,13 @@ Lucía desató el nudo sin ponerse los guantes.
 >
 > 65 min sin apoyo. Los ayudantes estaban en la usina y el técnico en Bariloche. Lo dejo escrito con la hora. La vi yo primero, y no hubo testigos.
 
-Pedro salió a buscar leña y encontró en la huella las marcas de otro auto. Las cubiertas pisaban las de él en la nieve que la sombra de los coihues no había dejado derretir, así que eran de después. El auto había llegado hasta la tranquera, había frenado y había girado en tres tiempos, como se gira una lancha en una dársena chica, para salir de punta. Nadie había bajado: alrededor de las cubiertas la nieve estaba lisa. Por la ventana de la cocina se veía a Lucía con los guantes puestos, inclinada sobre la mesa. Pedro borró las marcas con la suela hasta la curva, cargó los troncos y entró.
+Pedro salió a buscar leña y encontró en la huella las marcas de otro auto. Las cubiertas pisaban las de él en la nieve vieja, a la sombra de los coihues. El auto había llegado hasta la tranquera, había frenado y había girado en tres tiempos, como se gira una lancha en una dársena chica, para salir de punta. Nadie había bajado: alrededor de las cubiertas la nieve estaba lisa. Por la ventana de la cocina se veía a Lucía con los guantes puestos, inclinada sobre la mesa. Pedro borró las marcas con la suela hasta la curva, cargó los troncos y entró.
 
-La mañana empezó por la mano desnuda: Lucía tocó la astilla sin pedirle nada, y el solo contacto le costó un par de minutos con los ojos abiertos. Ni con guantes ni con la pinza pasaba nada. Tachó el renglón del plomo sin borrarlo y colgó de la viga, con el mismo nailon, el paquete de yerba de la alacena, todavía cerrado.
+Antes del almuerzo Lucía tocó la astilla con la mano desnuda, sin pedir nada, y eso solo le costó un par de minutos con los ojos abiertos. Ni con guantes ni con la pinza pasaba nada. Tachó el renglón del plomo sin borrarlo y colgó de la viga, con el mismo nailon, el paquete de yerba de la alacena, todavía cerrado.
 
 —Un kilo que pesó una fábrica —dijo—. Eso lo repite cualquiera.
 
-La primera prueba con la yerba fue sin tope: ella quería saber cuánto aguantaba el paquete parado si nadie le ponía fin. Pedro tuvo el cronómetro. Ella se fue y volvió, y él supo qué había cortado la prueba cuando la vio escribir:
+La primera prueba con la yerba fue sin tope: ella quería saber cuánto aguantaba el paquete parado si nadie le ponía fin. Pedro tuvo el cronómetro. Pasado el minuto y medio apretó el botón sin pensarlo. El clic sobresaltó a Lucía y los dedos se le despegaron del paquete. Ella se fue, volvió y escribió:
 
 > 9/5 | 11.20 | cabaña, viga central | yerba 1 kg, cerrada | que se pare | 1 min 38 s | 41 min | tic del cronómetro | Sin tope. Cronometró P. F.
 
@@ -2583,9 +2519,9 @@ Pedro tenía el cronómetro todavía en la palma, y el tic le seguía corriendo 
 
 —Se termina. Esta mañana se terminó.
 
-—Esta mañana la prueba la corté yo, con el ruido. La otra vez estuve al lado de la puerta sin saber si llamar a alguien.
+—Porque apreté yo. La otra vez estuve al lado de la puerta sin saber si llamar a alguien.
 
-Lucía le sacó punta al lápiz con el cuchillo del pan, despacio, hasta dejarla fina, y sopló las virutas de la planilla.
+Lucía le sacó punta al lápiz con el cuchillo del pan.
 
 —Un minuto —dijo—. Lo cuenta usted, de cabeza y en voz baja. El cronómetro arranca cuando suelto.
 
@@ -2607,13 +2543,13 @@ Lucía parpadeó cuando la estufa ya no hacía ruido. Pedro apretó el botón y 
 
 Pedro le mostró la esfera.
 
-—Veinticinco y cuarenta.
+—Veinticinco y cuarenta —dijo.
 
-—Es un patrón: un kilo, un minuto, veinticinco. Los cuarenta segundos son lo que tardé yo en abrir los ojos. Son míos, no de la piedra.
+—Es un patrón: un kilo, un minuto, veinticinco. Los cuarenta son míos, no de la piedra.
 
 —Entonces van con usted. En un parte no se redondea.
 
-Agarró el lápiz y escribió «25 min 40 s» en la columna de la ausencia, en letra de imprenta, apretando. Se lo dejó cerca. Lucía miró el renglón y probó los dedos, uno por uno, contra la madera.
+Pedro agarró el lápiz y escribió «25 min 40 s» en la columna de la ausencia, en letra de imprenta, apretando. Se lo dejó cerca. Lucía miró el renglón.
 
 —Su cuatro parece un nueve.
 
@@ -2631,7 +2567,7 @@ El domingo, después de almorzar, Pedro dejó el mate sobre la planilla y pidió
 
 —Yo tengo tiempo de sobra.
 
-Lucía se rió. Fue una risa corta, de sorpresa, que le hizo bajar la bombilla. Se le pasó enseguida.
+Lucía se rió y bajó la bombilla.
 
 —Eso no es un argumento.
 
@@ -2649,13 +2585,13 @@ Lucía se rió. Fue una risa corta, de sorpresa, que le hizo bajar la bombilla. 
 
 —Ver a mi padre. De muchacho.
 
-Ella esperó el porqué. Pedro desató el pañuelo y lo dejó abierto en el medio de la mesa. Era domingo; en Mar del Plata, a esa hora, habría estado entrando a Los Tilos con el caldo que hacía los sábados.
+Lucía tenía el lápiz levantado sobre la columna del pedido. Pedro desató el pañuelo y lo dejó abierto en el medio de la mesa. Era domingo; en Mar del Plata, a esa hora, habría estado entrando a Los Tilos con el caldo que hacía los sábados.
 
 —¿Y si no vuelve? —preguntó Lucía.
 
 —Anote la hora.
 
-Ella anotó la hora en un renglón nuevo y, en la columna del pedido, lo que él había dicho, con sus palabras. Después se sentó enfrente.
+Ella anotó la hora en un renglón nuevo y, en la columna del pedido, lo que él había dicho, con sus palabras. Se sentó enfrente.
 
 Pedro apoyó la palma sobre la astilla. Pensó en su padre a los dieciocho, en un muchacho que él no había conocido, y levantó la mano.
 
@@ -2711,7 +2647,7 @@ Atendió en el *deck*, con la campera sobre el pijama, y Pedro oyó desde la mes
 
 —¿Y él?
 
-—«No pude pararla» —eso dijo.
+—«No pude pararla», eso dijo.
 
 —¿Le preguntó dónde estaba?
 
@@ -2719,15 +2655,15 @@ Atendió en el *deck*, con la campera sobre el pijama, y Pedro oyó desde la mes
 
 A media mañana pasaron por el almacén de la ruta y por la casa de Melipal, donde ella llenó un bolso de ropa sin prender la luz. Pedro se quedó en la vereda, con el motor en marcha.
 
-Al volver, el sedán blanco salía de la huella. Venía en segunda y se abrió sobre el ripio para dejarles lugar. Al volante iba el muchacho del hotel, la nuca rapada y las dos manos arriba, sin girar la cabeza: manejaba como un cabo chofer de la Base, y Pedro conocía la escuela. Pedro pensó en dar la vuelta y seguirlo hasta el asfalto; Lucía tenía el bolso en la falda y lo apretaba con los dos brazos. Frenó en la tranquera y sacó la libreta de tapas negras: era la patente de la ruta y la del hotel.
+Al volver, el sedán blanco salía de la huella. Venía en segunda y se abrió sobre el ripio para dejarles lugar. Al volante iba el muchacho del hotel, la nuca rapada, las dos manos arriba y la cabeza fija: escuela de chofer de la Base, y Pedro la conocía. Pensó en dar la vuelta y seguirlo hasta el asfalto; Lucía tenía el bolso en la falda y lo apretaba con los dos brazos. Frenó en la tranquera y sacó la libreta de tapas negras: era la patente de Piedra del Águila y la del hotel.
 
-La llave dio dos vueltas. Pedro había dado una sola a la mañana, porque con la segunda la cerradura se trababa. El sábado ya habían venido: eran las marcas que él había borrado con la suela.
+La llave dio dos vueltas. Pedro había dado una sola a la mañana, porque con la segunda la cerradura se trababa.
 
 Entró primero y fue derecho a la puerta de atrás. Estaba cerrada, con la llave puesta, como la había dejado. Adentro no faltaba nada; hasta la yerba seguía colgada de la viga. La planilla estaba en el centro de la mesa, con el borde parejo con el de la madera y el lápiz al lado, derecho. Lucía la había dejado torcida, debajo del termo. A la vista quedaba el renglón del sábado, con el cuatro cerrado con una raya.
 
 Pedro se tocó el bolsillo de adentro de la campera. La astilla estaba.
 
-—No es descuido —dijo—. Quieren que sepamos.
+—Quieren que sepamos —dijo.
 
 Lucía no se acercó a la mesa. Pedro levantó la planilla por una esquina y se la llevó a la cara. El papel olía a cuero, apenas.
 
@@ -2743,17 +2679,23 @@ A la mujer de las botas le había dado el nombre y la plata, y ella no le había
 
 —Si nos mudamos, nos siguen a la otra. Acá conozco las puertas.
 
+Lo de las cubiertas del sábado se lo guardó.
+
 —¡Entraron con llave! —Le sacó la planilla—. ¡Se sentaron acá y leyeron!
 
-—La piedra anda conmigo. Vinieron cuando yo no estaba porque no venían por la piedra.
+—La piedra anda conmigo.
 
 —Lo que leyeron es lo que me costó a mí.
 
-Pedro sacó el pañuelo de la campera, con la astilla envuelta, y se lo puso delante. Ella lo agarró y lo sostuvo lejos del cuerpo.
+Pedro sacó el pañuelo de la campera, con la astilla envuelta, y se lo puso delante.
 
-—Usted la mide —dijo Pedro.
+—Usted la mide. Yo miro las puertas.
 
-El bolsillo le quedó liviano contra el pecho. Lucía dejó el pañuelo al lado de la planilla, alisó la hoja y buscó el primer renglón libre, debajo del domingo. Miró la hora en el teléfono y escribió. Pedro la vio escribir.
+Lucía lo agarró y lo sostuvo lejos del cuerpo.
+
+—Hasta que termine la hoja —dijo.
+
+A Pedro el bolsillo le quedó liviano contra el pecho. Lucía dejó el pañuelo al lado de la planilla, alisó la hoja y buscó el primer renglón libre, debajo del domingo. Miró la hora en el teléfono y escribió.
 
 > 11/5 | 12.40 | cabaña, mesa | — | — | — | — | — | leída
 
@@ -2767,7 +2709,7 @@ El bolsillo le quedó liviano contra el pecho. Lucía dejó el pañuelo al lado 
 >
 > El 2 no vuelve a sonar hasta que me aparto del cajón. Revisé válvulas, tensión y cables. Están bien.
 >
-> Un blindaje sin peso. Por eso, desde afuera, no se va a medir nada de lo que pase adentro.
+> Hipótesis: un blindaje sin peso. Por eso, desde afuera, no se va a medir nada de lo que pase adentro.
 >
 > El técnico dice que en Alemania lo hacía a veces, y que no lo trajeron para eso.
 
@@ -2775,9 +2717,9 @@ El bolsillo le quedó liviano contra el pecho. Lucía dejó el pañuelo al lado 
 
 —Soy yo.
 
-Lucía se cerró la campera hasta el cuello. La astilla iba en el bolsillo de adentro, envuelta en el pañuelo, tibia contra las costillas.
+Lucía se cerró la campera hasta el cuello. La astilla iba en el bolsillo de adentro, envuelta en el pañuelo, contra las costillas.
 
-La gerencia la había citado a las nueve en la sala del TOF-SIMS para cerrar lo de la faja. A las ocho había raspado la escarcha del parabrisas en la vereda de Melipal. El comisario llegó detrás de ella, con dos agentes de la Federal y un perito con una valija, y le dio una copia de la orden. La pedía la fiscalía y la firmaba un juez federal, para el laboratorio, la sala y el pabellón viejo. Los motivos copiaban la denuncia de la CNEA.
+La gerencia la había citado el miércoles a las nueve en la sala del TOF-SIMS para cerrar lo de la faja. A las ocho había raspado la escarcha del parabrisas en la vereda de Melipal, adonde había vuelto el martes. El comisario llegó detrás de ella, con dos agentes de la Federal y un perito con una valija, y le dio una copia de la orden. La firmaba un juez federal, a pedido de la fiscalía, y los motivos copiaban la denuncia de la CNEA.
 
 —«Sesiones del equipo con el usuario de la investigadora, el 22 de abril a las tres y doce y el 3 de mayo en horario nocturno, la última con la observación muestra no inventariada».
 
@@ -2787,37 +2729,37 @@ El perito se puso guantes de nitrilo, cortó con una trincheta la faja nueva del
 
 —Cero cero treinta y uno, cortada —leyó, con la faja vieja en la punta de los dedos.
 
-Los agentes volvieron del pabellón viejo a las once con el inventario del secuestro, que abría el acta: «Se secuestran trescientas tres (303) cajas». Lucía bajó por la lista. De la H-40 se pasaba a la H-42.
+Los agentes volvieron del pabellón viejo con el inventario del secuestro, que abría el acta: «Se secuestran trescientas tres (303) cajas». Lucía bajó por la lista. De la H-40 se pasaba a la H-42.
 
 —Acá dice muestra no inventariada —dijo el comisario—. ¿Y la muestra?
 
 —Era de un particular. Se la devolví.
 
-Firmaron de testigos una chica de Administración y el técnico de Protección Radiológica. El detector del perito dio fondo normal. Del estante se llevaron en una caja de cartón los cuadernos de Lucía, del 2009 al año pasado; el de este año estaba en la cabaña. El lote quedó en depósito judicial, a disposición de la fiscalía. El comisario consultó a la fiscalía por teléfono y dictó que ella la había devuelto «sin aportar datos de su identidad».
+El perito pasó el detector por el desecador, por la mesa y por delante de ella, a la altura del bolsillo. Dio fondo normal. Del estante se llevaron en una caja de cartón los cuadernos de Lucía, del 2009 al año pasado; el de este año estaba en la cabaña. El lote quedó en depósito judicial, a disposición de la fiscalía. El comisario consultó a la fiscalía por teléfono y dictó que ella la había devuelto «sin aportar datos de su identidad».
 
-Kreimer llegó a las once y media, sin la bolsa de la panadería. Le explicó al comisario que nadie había cuidado esas cajas como ella y pidió que constara que «el Centro tiene ofrecidos fondos de la Fundación Pfister para equipar estas salas con cámaras y con un registro como corresponde». El comisario no lo anotó. Junto a la ventana, más bajo, Kreimer le dijo a ella:
+Kreimer llegó cuando ya bajaban las cajas, sin la bolsa de la panadería. Le explicó al comisario que nadie había cuidado esas cajas como ella y pidió que constara que «el Centro tiene ofrecidos fondos de la Fundación Pfister para equipar estas salas con cámaras y con un registro como corresponde». El comisario no lo anotó. Junto a la ventana, más bajo, Kreimer le dijo a ella:
 
 —Esto ya no es la revisión que yo podía manejar desde arriba, querida; ahora hay un fiscal, y a ese fiscal no lo conozco.
 
 —Gracias, Osvaldo.
 
-Él le alcanzó el acta para que la viera entera. Lucía dio vuelta la hoja de la lista y siguió leyendo.
+Él le alcanzó el acta. Lucía dio vuelta la hoja de la lista y siguió leyendo. Firmó debajo de su respuesta. Dos de Mantenimiento, que habían mirado todo desde la puerta, firmaron como testigos.
 
-A la una le dieron los papeles. El del juzgado le pedía un domicilio real y otro procesal, que avisara si cambiaba y que se presentara cuando la citaran. El de la CNEA la suspendía mientras durara la causa y dejaba el concurso «en suspenso». La firma digital decía las ocho y cuarto de esa mañana. Era la primera vez que la gerencia le contestaba algo antes de que ella preguntara. Lucía llamó a la defensoría oficial desde la escalera. Cuando le leyó la hora de la firma, la defensora dijo que era rápido y que pasaba siempre que denunciaba un organismo: «Esto duerme mientras la CNEA no lo mueva, doctora. Usted fije domicilio y atienda el teléfono».
+Antes de que se fueran, le dieron los papeles. El del juzgado le pedía un domicilio real y otro procesal, que avisara si cambiaba y que se presentara cuando la citaran. El de la CNEA la suspendía mientras durara la causa y dejaba el concurso «en suspenso». La firma digital decía las ocho y cuarto de esa mañana. Era la primera vez que la gerencia le contestaba algo antes de que ella preguntara. Lucía llamó a la defensoría oficial desde la escalera. La defensora oyó la hora de la firma y no se asombró: «Esto duerme mientras la CNEA no lo mueva, doctora. Usted fije domicilio y atienda el teléfono».
 
-En el pasillo la alcanzó la chica de Administración que había firmado de testigo. Le dijo, bajito, que el video del hombre de la túnica lo tenía todo el Centro.
+En el pasillo, del teléfono de uno de Administración salía la voz del hombre de la túnica: «La piedra de Huemul». El muchacho bajó el volumen cuando ella pasó.
 
-En su oficina, Lucía abrió con llave el cajón de abajo y sacó la carpeta gris de la caja 1997-3. Salió del Centro con la carpeta y con la valija del contador del grupo, que nadie le reclamó.
+En su oficina, Lucía abrió con llave el cajón de abajo y sacó la carpeta gris de la caja 1997-3. Salió del Centro con la carpeta y con la valija del contador Geiger del grupo, que nadie le reclamó.
 
 * * *
 
-El martes, en la cabaña, había decidido volver a Melipal. Si la imputada no dormía en su casa, para un fiscal se había fugado. La astilla la llevaba ella, que era la que medía. Pedro dijo que no, la llevó igual hasta la puerta y volvió a Los Coihues, porque el sedán lo seguía a él. Desde entonces le escribía una vez por día.
+Pedro no había querido que volviera sola. Ella le había dicho, el martes en la cabaña, que le daba miedo que un fiscal tomara por fuga una noche fuera de su casa, y que la astilla la llevaba la que medía. Él la llevó hasta la puerta y volvió a Los Coihues, porque el sedán lo seguía a él. Desde entonces le escribía una vez por día.
 
 > ¿La tiene encima?
 
 Ella contestaba «Sí». En el teléfono tenía, además, dos llamadas perdidas de «M. Freire, *La Sonda*». No devolvió ninguna.
 
-El jueves a la noche abrió la carpeta gris en la mesa de Melipal. En el sobre de S-114 estaba la letra de su padre: «11/97. Ir: 0,62? no cierra. R. E.». En noviembre de 1997 él había medido, y él a todo le anotaba la hora. Lucía buscó dónde. De él, en esa casa, lo único que había servido para medir era el cronómetro. Lo sacó del estuche y levantó con la uña el forro de pana. Debajo había un papel doblado chico, amarillo en los dobleces, con la misma letra: apretada, inclinada hacia la izquierda, el siete cruzado por la mitad.
+El jueves a la noche abrió la carpeta gris en la mesa de Melipal. En el sobre de S-114 estaba la letra de su padre: «11/97. Ir: 0,62? no cierra. R. E.». En el sobre no había una sola hora, y él a todo le anotaba la hora. Lucía sacó el cronómetro del estuche y levantó con la uña el forro de pana. Debajo había un papel doblado chico, amarillo en los dobleces, con la misma letra.
 
 > 18/11/97, 22.40 a 01.10
 
@@ -2859,11 +2801,11 @@ Gastón esperó. Después juntó las servilletas, las guardó en el bolsillo de 
 
 * * *
 
-Lucía vio primero los guantes, en la góndola del pan: cuero gastado en la palma, una mano que no agarraba nada. El hombre estaba de espaldas, sin canasto, mirando los precios de algo que no iba a comprar. Lucía dejó la harina en el estante y empujó el carrito hasta las cajas. En la fila buscó los guantes. No estaban. El reloj de la entrada, en números rojos, daba las siete y cuarenta y uno.
+Lucía vio primero los guantes, en la góndola del pan: cuero gastado en la palma, una mano que no agarraba nada. El hombre estaba de espaldas, sin canasto, frente a los precios. Lucía dejó la harina en el estante y empujó el carrito hasta las cajas. En la fila buscó los guantes. No estaban. Sobre la entrada, un reloj daba la hora en números rojos.
 
-El estacionamiento tenía la luz blanca de las columnas. Su auto estaba en el extremo de la playa, de trompa a la entrada, contra el paredón del depósito, donde siempre había lugar. Abrió el baúl y fue metiendo las bolsas sin ordenarlas, la del pan arriba. Le faltaban dos cuando oyó una puerta de auto cerrarse en la fila de atrás.
+Su auto estaba en el extremo de la playa, de trompa a la entrada, contra el paredón del depósito, donde siempre había lugar. Abrió el baúl y fue metiendo las bolsas sin ordenarlas, la del pan arriba. Le faltaban dos cuando oyó una puerta de auto cerrarse en la fila de atrás.
 
-Se enderezó. El hombre estaba del otro lado del auto, junto a la puerta del conductor. Tenía la cara ancha. Era el de la cabina del camión. Lucía calculó lo que había hasta la entrada: la playa entera, vacía, y un carrito suelto.
+Se enderezó. El hombre estaba del otro lado del auto, junto a la puerta del conductor. Tenía la cara ancha. Era el de la cabina del camión. Entre ella y la entrada quedaban la playa vacía y un carrito suelto.
 
 —Se procede a recuperar el elemento.
 
@@ -2889,15 +2831,15 @@ Retrocedió dos pasos, se dio vuelta y se fue corriendo entre los autos, hacia l
 
 El guante había quedado en el asfalto, al lado de la rueda. Lucía lo levantó. Tenía la costura abierta en un dedo. Bajó la tapa del baúl con dos bolsas todavía en el carrito y se sentó al volante.
 
-La llave no entró. Pegó contra el tambor y resbaló. Se le cayó entre los pies. La buscó en la alfombra, la encontró, y tampoco entró. Lucía apoyó la palma en el volante y apretó. La bocina sonó larga sobre la playa. Dos filas más allá, un hombre que cargaba un carrito se dio vuelta. Ella no sacó la mano. Respiraba por la boca, corto, y el aire no le bajaba del cuello. Le temblaba el codo. Cuando por fin levantó la palma, el hombre del carrito cerró su baúl.
+La llave no entró. Pegó contra el tambor y resbaló. Se le cayó entre los pies. La buscó en la alfombra, la encontró, y tampoco entró. Lucía apoyó la palma en el volante y apretó. La bocina sonó larga sobre la playa. Dos filas más allá, un hombre que cargaba un carrito se dio vuelta. Ella no sacó la mano. Cuando por fin levantó la palma, el hombre del carrito cerró su baúl.
 
 Llamó a Pedro.
 
-—Veinticuatro —dijo, cuando él atendió—. Veinticuatro minutos. Él también, veinticuatro. Las ocho y ocho, en el reloj de la entrada.
+—Veinticuatro —dijo, cuando él atendió—. Veinticuatro minutos. Él también, veinticuatro.
 
 —¿Quién es él?
 
-—El de los guantes. Se sacó uno. —Se tocó la muñeca—. Cuando yo solté, él también. La chica nos miró a los dos. Él vio la misma. Y a mí él me. Estaba en la góndola del pan, de espaldas. Las siete y cuarenta y uno. Las ocho y ocho.
+—El de los guantes. Se sacó uno. —Se tocó la muñeca—. Cuando yo solté, él también. La chica nos miró a los dos. Él vio la misma. Y a mí él me. Estaba en la góndola del pan, de espaldas. Las siete y cuarenta y cuatro. Las ocho y ocho.
 
 —¿Está sola? —preguntó Pedro.
 
@@ -2915,13 +2857,11 @@ Pedro se lo dijo el sábado, con el primer gris en la ventana de la cabaña. A l
 
 —Fui a comprar pan.
 
-—Le escribí todos los días si la tenía encima. Era para que no anduviera sola con ella.
+—Le escribí todos los días si la tenía encima.
 
 —Déjeme decirlo en orden.
 
-Lucía puso la planilla sobre la mesa, al lado del papel de su padre y del dorso de la resolución, con los números de Gastón. Al lado dejó la bolsa del pan con el guante adentro. Pedro se sentó enfrente.
-
-Le contó lo del estacionamiento en orden, con las horas.
+Lucía puso sobre la mesa el papel de su padre y la bolsa del pan con el guante adentro. Pedro se sentó enfrente. Ella se lo contó desde la góndola hasta la llave.
 
 Pedro miró el guante a través de la bolsa y después le miró la muñeca. Tenía las marcas de unos dedos, moradas.
 
@@ -2937,29 +2877,25 @@ Pedro lo leyó sin tocarlo.
 
 —¿La mitad de qué?
 
-—De lo que le costaba acá. Allá la Anomalía es más honda. Si mi papá midió bien, allá cuesta menos.
+—De lo que le costaba acá. En Constituyentes la Anomalía es más honda. Si mi papá midió bien, más adentro cuesta menos.
 
 —¿Y si midió mal?
 
-—Lo mido yo. Allá.
+—Lo mido yo. Donde sea más hondo.
 
-—Nos van a seguir hasta allá.
+—Usted tiene una causa. El martes le daba miedo que el fiscal tomara por fuga una noche fuera de su casa.
 
-—Nos siguen acá también.
-
-—Usted tiene una causa.
-
-—Tengo un domicilio. Si me mudo, aviso.
+—Si me quedo, vuelve el de los guantes.
 
 Pedro descolgó las llaves del clavo de la puerta.
 
 —En Mar del Plata está mi padre —dijo.
 
-Se puso la campera y salió. Lucía siguió hablando un momento sola, de lo que Gastón había dicho de los dos lóbulos, hasta que oyó el motor. Metió la planilla, los dos papeles y la bolsa del pan en el bolso y lo cerró. Afuera, el auto echaba humo blanco junto a la tranquera. Lucía se agachó a la ventanilla de Pedro.
+Se puso la campera y salió. Lucía siguió hablando un momento sola, hasta que oyó el motor. Juntó lo de la mesa en el bolso. Afuera, el auto echaba humo blanco junto a la tranquera. Lucía se agachó a la ventanilla de Pedro, con la muñeca contra el pecho.
 
 —Usted maneja.
 
-Tiró el bolso al asiento de atrás, con el guante en la bolsa del pan.
+Dejó el bolso en el asiento de atrás, con el guante en la bolsa del pan, y rodeó el auto por la trompa, hacia la puerta del acompañante.
 
 ## Cumplió
 
@@ -2975,7 +2911,7 @@ Tiró el bolso al asiento de atrás, con el guante en la bolsa del pan.
 >
 > El técnico, cuando se lo conté, me preguntó cuánto rato había mirado el contador.
 
-Lucía puso la astilla sobre la mesa de la sala común, envuelta en el pañuelo, porque Pedro se lo había pedido en el estacionamiento. Pedro corrió el pañuelo hasta el borde, cerca de su padre. Javier estaba de cara a la ventana, del lado del mar, que desde Los Tilos no se veía.
+Lucía puso la astilla sobre la mesa de la sala común, envuelta en el pañuelo. Pedro corrió el pañuelo hasta el borde, cerca de su padre. Javier estaba de cara a la ventana, del lado del mar, que desde Los Tilos no se veía.
 
 Rosa vino del office con el termo. Miró la astilla y después a Pedro.
 
@@ -2991,7 +2927,7 @@ Rosa se sentó del lado del viejo, con la silla de plástico entre él y la mesa
 
 —De cada cosa. Si no, ¿cómo sé cuándo fue?
 
-Lucía señaló el cuaderno con la bombilla. Rosa no se lo pasó. Lo abrió, pero no en abril, donde Pedro había leído de pie en el pasillo. Fue más atrás, a marzo, y se lo puso delante a él.
+Lucía señaló el cuaderno con la bombilla. Rosa no se lo pasó. Lo abrió en marzo, unas hojas antes de lo que Pedro había leído en abril, y se lo puso delante a él.
 
 —Esto es de su papá, mi hijo. No es de la residencia. Se lo muestro a usted.
 
@@ -3031,15 +2967,19 @@ Lucía terminó el renglón, escribió algo en el margen y le acercó la planill
 
 —*Wer einen Mann sucht, sucht keine Kiste*.
 
-Lo dijo entero, con voz de mando, sin ninguna de las pausas de lo anterior. Pedro sacó el teléfono y se quedó con el pulgar sobre la pantalla: no sabía por dónde se empezaba a escribir eso. Lucía se lo sacó, tecleó y se lo devolvió. El traductor decía «Si buscas un hombre, no buscas una caja».
+Lo dijo entero, con voz de mando, sin ninguna de las pausas de lo anterior. Pedro sacó el teléfono y se quedó con el pulgar sobre la pantalla. Lucía se lo sacó, tecleó y se lo devolvió. El traductor decía «Si buscas un hombre, no buscas una caja».
 
-—Cosas en alemán, sí —dijo Rosa, inclinada sobre la pantalla—. Esto no. —Destapó la birome verde y lo copió en el cuaderno, letra por letra—. Ya está, mi hijo. Tápela.
+—Cosas en alemán, sí —dijo Rosa, inclinada sobre la pantalla—. Esto no, nunca. —Destapó la birome verde y lo copió en el cuaderno, letra por letra—. Ya está. Tápela.
 
 Pedro dobló las puntas del pañuelo sobre la astilla y se la pasó a Lucía, que la guardó en el bolsillo de adentro. Su padre siguió el pañuelo con los ojos hasta la campera de ella.
 
 —Son fotocopias del cuaderno —dijo Rosa, de vuelta del office con un sobre de papel madera—. Las tenía hechas por si el doctor las pedía. Hasta el viernes.
 
-Le dio el sobre a Lucía, pero miraba a Pedro. Pedro dijo que sí con la cabeza. Lucía guardó el sobre y se paró para irse. Javier se enderezó en la silla, con la espalda separada del respaldo.
+Le dio el sobre a Lucía, pero miraba a Pedro.
+
+—Lo cuida ella —dijo Pedro.
+
+Lucía guardó el sobre y se paró para irse. Javier se enderezó en la silla, con la espalda separada del respaldo.
 
 —Novedad ninguna, señora.
 
@@ -3055,19 +2995,19 @@ Pedro contestó ese.
 
 * * *
 
-El lunes temprano fueron a la casa del Puerto. El cartel del desarrollador ya tapaba la ventana de la sala: un edificio de vidrio dibujado en computadora y, abajo, «DEMOLICIÓN» en letras rojas. La llave seguía siendo de Pedro hasta la escritura, a fines de junio. Lucía había pedido ver dónde había estado la caja. Subieron por la escalera angosta, él adelante, con la mano en el caño.
+El lunes temprano fueron a la casa del Puerto. El cartel del desarrollador ya tapaba el frente: un edificio de vidrio dibujado en computadora y, abajo, «DEMOLICIÓN» en letras rojas. Pedro entró con la llave, que iba a ser suya hasta la escritura, a fines de junio. Subieron por la escalera angosta, él adelante, con la mano en el caño.
 
-En el cuarto de los abuelos, Pedro abrió el ropero de cedro.
+En el cuarto de los abuelos, Pedro abrió el ropero de cedro. En el estante de arriba no quedaba más que una valija de cartón.
 
-—Arriba —dijo—. Atrás de una valija de cartón. Una lata de galletitas. Mi viejo la bajaba una vez por año y no sé para qué.
+—Atrás de esa valija —dijo—. Una lata de galletitas. Mi viejo la bajaba una vez por año y no sé para qué.
 
-—¿Acá se cayó? —preguntó Lucía, con la vista en la puerta que daba a la escalera.
+—¿Y en esta escalera se cayó usted? —preguntó Lucía.
 
 —Bajemos, que acá no hay calefacción.
 
 Cerró el ropero. La puerta del medio nunca había encajado. La levantó un poco desde abajo, como hacía su madre, y encajó.
 
-Malena tenía que llegar a media mañana, y a esa hora Lucía iba a estar caminando por la escollera; lo habían arreglado en el auto. El portero sonó antes.
+Volvieron al departamento antes de las diez. Malena tenía que llegar a media mañana, y el portero sonó antes.
 
 —Es ella —dijo Pedro—. Si quiere, baje por la escalera mientras sube.
 
@@ -3093,7 +3033,11 @@ Malena abrió la carpeta. Eran fotocopias de hojas a máquina, con un papel blan
 
 —Sí.
 
-Malena guardó el teléfono en el bolsillo. Esperó a que Lucía se sentara.
+—No lo publico. Es para no citarla mal.
+
+—No me va a citar.
+
+Malena guardó el teléfono en el bolsillo.
 
 —La figura del portal, la del círculo rojo, ¿es suya?
 
@@ -3107,7 +3051,7 @@ Malena le apoyó la regla al costado de la primera hoja.
 
 —¿Para qué la regla? —dijo Lucía—. Es una fotocopia.
 
-—La fotocopiadora del archivo achica. Cuatro por ciento.
+—La fotocopiadora del archivo achica un cuatro por ciento.
 
 Lucía acercó la silla. Malena leyó en voz alta:
 
@@ -3119,7 +3063,7 @@ Lucía acercó la silla. Malena leyó en voz alta:
 
 —Eso es lo que busco.
 
-Pedro leyó las hojas como leía los partes, por lo que faltaba. Malena alineó las fotocopias contra la regla y le preguntó a Lucía:
+Malena alineó las fotocopias contra la regla y le preguntó a Lucía:
 
 —¿La puedo llamar otra vez?
 
@@ -3145,21 +3089,21 @@ Malena cerró la carpeta con la regla adentro. En la puerta le habló bajo, solo
 
 —Chau, pa.
 
-La puerta se cerró. Lucía puso la pava en el fuego.
+La puerta se cerró. Lucía sacó del fuego la pava, que hervía desde hacía rato.
 
 —Mide bien su hija.
 
 * * *
 
-El martes a la mañana Lucía habló con la defensora desde la cocina. Tenía sobre la mesada el dorso de la resolución de la CNEA, con los números de Gastón arriba, y anotaba abajo lo que le dictaban: el número de la causa, la suspensión, el concurso «en suspenso».
+El martes a la mañana Lucía habló con la defensora desde la cocina. Anotaba el número de la causa en el dorso de la resolución de la CNEA, debajo de los números de Gastón.
 
 —¿Y si la CNEA lo mueve? —preguntó, y escuchó la respuesta con la birome quieta—. Sí, doctora. Atiendo.
 
 Se estiró hacia la pava sin soltar el teléfono. La manga del buzo se le subió hasta el codo. En la muñeca tenía cuatro marcas en fila, del ancho de unos dedos, ya amarillas en los bordes.
 
-Pedro estaba en la mesa, con la taza. Ella se bajó la manga sin mirarlo, apretó el teléfono contra el hombro y siguió escribiendo.
+Se bajó la manga sin mirar a Pedro, que estaba en la mesa con la taza, y siguió escribiendo con el teléfono apretado contra el hombro.
 
-Pedro salió al balcón. Buscó en el teléfono un número que no marcaba desde abril y lo marcó. Olaciregui atendió al segundo tono.
+Pedro salió al balcón. Buscó el número de Olaciregui, que no marcaba desde abril, y lo llamó. Atendió al segundo tono.
 
 —Necesito verte.
 
@@ -3169,9 +3113,9 @@ Pedro salió al balcón. Buscó en el teléfono un número que no marcaba desde 
 
 —El miércoles a la noche. Paso por tu casa.
 
-Pedro volvió a entrar. Lucía había cortado. No le preguntó con quién había hablado. Tenía la manga bajada hasta los nudillos.
+Cuando Pedro volvió a entrar, Lucía había cortado y no le preguntó con quién había hablado. Tenía la manga bajada hasta los nudillos.
 
-El miércoles, después de cenar, bajó a esperarlo a la vereda para que no subiera. Había llovido toda la tarde. El viento venía del mar, del lado del puerto, y traía el olor de las harineras.
+El miércoles, después de cenar, Pedro bajó a esperarlo a la vereda para que no subiera. El viento venía del mar, del lado del puerto, y traía el olor de las harineras.
 
 Olaciregui llegó puntual. Bajó de un taxi con el sobretodo abrochado hasta arriba y las manos vacías. Le pidió al taxista que lo esperara.
 
@@ -3195,7 +3139,7 @@ Olaciregui llegó puntual. Bajó de un taxi con el sobretodo abrochado hasta arr
 
 —A tu edad yo ya no me mojaba ni los pies.
 
-—Te quiero pedir una cosa. Hay una investigadora del Centro Atómico Bariloche. La denunciaron por una faja que cortó en un laboratorio. Tiene un juez encima. Le suspendieron el concurso. No hizo nada que no hubiera hecho yo.
+—Te quiero pedir una cosa. Una investigadora del Centro Atómico Bariloche tiene un juez encima y el concurso suspendido, por una faja que cortó en un laboratorio. No hizo nada que no hubiera hecho yo.
 
 —¿Y vos qué tenés que ver con una física?
 
@@ -3207,7 +3151,7 @@ Olaciregui llegó puntual. Bajó de un taxi con el sobretodo abrochado hasta arr
 
 —¿Quiénes, Pedro? ¿Cómo se llama la investigadora?
 
-—Averigualo. Mi viejo cumplió.
+—Lo leíste en la nota. Mi viejo cumplió.
 
 Olaciregui tardó en hablar. El viento le levantaba el faldón del sobretodo.
 
@@ -3227,7 +3171,7 @@ Pedro no le había dicho dónde estaba.
 
 —Tu viejo fue un buen marinero —dijo Olaciregui, con un pie adentro del taxi—. Cumplió.
 
-El taxi dobló en la esquina. Pedro buscó la ventana. Lucía estaba inclinada sobre la mesa, con papeles abiertos, entera bajo la lámpara. La llamó. Ella atendió al primer tono.
+El taxi dobló en la esquina. Pedro buscó la ventana. Lucía estaba inclinada sobre la mesa, con papeles abiertos, entera bajo la lámpara. La llamó y la vio levantar la cabeza.
 
 —Apague la luz.
 
@@ -3237,7 +3181,7 @@ La ventana se apagó. Pedro quedó debajo del farol, con el teléfono en la orej
 
 > 24.3.51. Buenos Aires.
 >
-> Se anunció esta mañana en la Casa de Gobierno, con mis palabras. Esta noche la radio del hotel lo repite cada hora, entre un tango y el pronóstico. Cuando entré al comedor se pusieron de pie y aplaudieron.
+> Se anunció esta mañana en la Casa de Gobierno, con mis palabras. Esta noche la radio del hotel lo repite cada hora. Cuando entré al comedor se pusieron de pie y aplaudieron.
 >
 > Z no figura en el comunicado. No lo nombré.
 >
@@ -3245,7 +3189,7 @@ La ventana se apagó. Pedro quedó debajo del farol, con el teléfono en la orej
 
 —Cállese.
 
-Pedro le venía explicando por qué las lanchas amarillas salían todas juntas, y dejó la explicación en la marea. El péndulo ya iba y venía colgado de la campana del extractor, sobre la hornalla apagada. El teléfono de Lucía lo filmaba apoyado contra el azucarero. En el margen de la planilla estaba la cuenta del martes, hecha con los números de Gastón: «MdP: 18,8».
+Pedro le venía explicando por qué las lanchas amarillas salían todas juntas, y se calló. El péndulo de un kilo ya iba y venía colgado de la campana del extractor, sobre la hornalla apagada. El teléfono de Lucía lo filmaba apoyado contra el azucarero. En el margen de la planilla estaba la cuenta del martes, hecha con los números de Gastón: «MdP: 18,8».
 
 Lucía desató el pañuelo, cerró la mano sobre la astilla y contó sesenta. Al volver, las lanchas estaban afuera de la escollera, en fila, del tamaño de una uña contra el vidrio. Pedro tenía las dos manos sobre la mesa, abiertas, lejos de ella.
 
@@ -3257,7 +3201,7 @@ Lucía desató el pañuelo, cerró la mano sobre la astilla y contó sesenta. Al
 
 —Espere.
 
-Lucía paró la grabación y corrió el video hasta el cuadro en que la mano se le abría. Desde ahí hasta su primer parpadeo había diecisiete minutos y veinte segundos. Menos que en Bariloche. Menos también que la cuenta: sobraba un minuto y medio, y los números de Gastón no tenían de dónde sacarlo. Escribió debajo de la cuenta, con la letra más chica que le salía:
+Lucía paró la grabación y corrió el video hasta el cuadro en que la mano se le abría. Desde ahí hasta su primer parpadeo había diecisiete minutos y veinte segundos. Menos que en Bariloche con el mismo kilo, y menos también que la cuenta: sobraba un minuto y medio, y los números de Gastón no tenían de dónde sacarlo. Escribió debajo de la cuenta, con la letra más chica que le salía:
 
 «más hondo: confirma. Y algo más: ¿el mar?»
 
@@ -3269,7 +3213,7 @@ Lucía paró la grabación y corrió el video hasta el cuadro en que la mano se 
 
 —Présteme el teléfono —dijo Lucía, con la mano tendida—. El mío está ocupado.
 
-Pedro se lo pasó por encima de la planilla. Lucía marcó el fijo de su madre sin buscarlo.
+Pedro se lo pasó por encima de la planilla. Lucía dejó el suyo contra el azucarero, detenido en el cuadro del parpadeo, y marcó el fijo de su madre sin buscarlo.
 
 El teléfono sonó largo en la casa del barrio del Centro. Lucía metió la mano en el bolsillo derecho de la campera, el del broche, y tocó algo que no era suyo: una llave con un cartoncito atado con hilo de bordar. Decía «Garaje», en la letra de maestra de su madre.
 
@@ -3277,7 +3221,7 @@ El teléfono sonó largo en la casa del barrio del Centro. Lucía metió la mano
 
 —Mamá. Soy yo. Es un teléfono prestado.
 
-—¿Pasó algo? —preguntó Susana, después de un rato.
+—¿Pasó algo? —preguntó Susana.
 
 —Necesito los cuadernos de papá. Los de noviembre del 97.
 
@@ -3307,11 +3251,9 @@ Del otro lado se oyó una silla que se arrastraba.
 
 —Bien, mamá. Te llamo yo.
 
-Lucía le devolvió el teléfono a Pedro. La llave volvió al bolsillo del broche.
-
 * * *
 
-El viernes, delante de Pedro, Lucía abrió sobre la mesa la valija del contador del grupo, que nadie en el Centro le había reclamado. El sol entraba de frente y le pegaba en el vidrio del dial. Prendió el audio. Con la sonda al aire, el aparato daba un clic suelto, después otro, sin apuro. Apoyó el disco de verificación sobre la rejilla, con el trébol para arriba, y los clics se juntaron en un traqueteo parejo. La aguja se fue al fondo de la escala.
+El viernes, delante de Pedro, Lucía abrió sobre la mesa la valija del contador del grupo, que nadie en el Centro le había reclamado. El sol entraba de frente y le pegaba en el vidrio del dial. Prendió el audio. Con la sonda al aire, el aparato daba un clic suelto, después otro. Apoyó el disco de verificación sobre la rejilla, con el trébol para arriba, y los clics se juntaron en un traqueteo parejo. La aguja se fue al fondo de la escala.
 
 Puso la astilla al lado del disco, sobre el pañuelo abierto. El teléfono filmaba desde la tapa de la valija.
 
@@ -3331,13 +3273,15 @@ Fue a agarrar la astilla. Pedro ya tenía la mano encima.
 
 —Ahora entro yo de guardia.
 
+Lucía tironeó del pañuelo. Pedro no aflojó la mano.
+
 —Medio minuto —dijo Lucía—. Con otro peso.
 
 En la mesada estaban los ocho paquetes de yerba de un kilo que Pedro había subido del almacén a la mañana. Lucía los metió cerrados en la bolsa de red de las verduras y la colgó del gancho de la lámpara, que Pedro probó antes con todo el peso del brazo. Empujó la bolsa. Pedro se paró junto a la mesa con la astilla en la palma, y la bolsa quedó arriba, en la punta del arco, torcida hacia la ventana. Lucía la sopló. La empujó con el lápiz, primero de costado y después con la punta contra los paquetes. No se fue ni un milímetro.
 
 —No anula la inercia —dijo Lucía, para el teléfono—. La congela.
 
-A la media, le dijo «ya» y Pedro abrió la mano. La pesa bajó desde la punta del arco, como si la hubieran soltado recién. Lucía le arrimó una silla por detrás de las rodillas, sin tocarlo, y esperó. Cuando él volvió, miró primero la bolsa, que colgaba quieta bajo la lámpara.
+Al medio minuto le dijo «ya» y Pedro abrió la mano. La pesa bajó desde la punta del arco, como si la hubieran soltado recién. Lucía le arrimó una silla por detrás de las rodillas. Cuando él volvió, miró primero la bolsa, que colgaba quieta bajo la lámpara.
 
 —Como un barco fondeado —dijo.
 
@@ -3361,43 +3305,33 @@ Copió el video a una memoria, lo borró del teléfono y de la papelera, y guard
 
 * * *
 
-Esa noche volvió a la frase de Javier: «Si buscas un hombre, no buscas una caja». Ella no buscaba un hombre. Buscó en el teléfono quién en la costa decía tener una caja de 1945 y lo encontró en el segundo intento: un garaje de Necochea, un dueño que salía en un programa de cable y, debajo de la foto de un cajón, «Original del desembarco. Medidas reservadas». Le pidió a Pedro la cinta métrica.
+Esa noche volvió a la frase de Javier: «Si buscas un hombre, no buscas una caja». Buscó en el teléfono quién en la costa decía tener una caja de 1945: un garaje de Necochea, un dueño que salía en un programa de cable y, debajo de la foto de un cajón, «Original del desembarco. Medidas reservadas». Le pidió a Pedro la cinta métrica.
 
-El sábado bajaron por la costa, pasaron Mar del Sur entre médanos y llegaron a Necochea al mediodía. Hugo Iriarte los esperaba en la vereda de su garaje, con el portón levantado, y miró a Pedro de arriba abajo.
+El sábado bajaron por la costa, pasaron Mar del Sur entre médanos y llegaron a Necochea al mediodía. Hugo Iriarte los esperaba en la vereda de su garaje, con el portón levantado, y le miró a Pedro los zapatos.
 
 —Usted es marino.
 
 —Capitán de navío, retirado.
 
-—Pase, comandante. Eligieron el día. Lo anuncié toda la semana en el programa: el sábado viene la prensa, una chica de Buenos Aires, de *La Sonda*.
+—Pase, comandante. Eligieron el día: hoy viene la prensa, una chica de Buenos Aires, de *La Sonda*.
 
-Pedro miró hacia la esquina y entró.
+Pedro entró. Debajo de las maquetas de submarinos colgadas con tanza, en un rincón, un bote de goma gris estaba desinflado sobre una tarima, con su cartel plastificado: «Bote de goma alemán. Mar del Sud, 1945». Lucía fue hasta la tarima. En el piso del bote, debajo de la pintura, asomaban números en relieve. Pasó el dedo por encima y leyó 1982.
 
-Adentro, debajo de las maquetas de submarinos colgadas con tanza, había carteles plastificados en letra de cuaderno. Lucía leyó el primero: «El 29 de julio de 1945, a las 04.17, en una playa del partido que este Museo prefiere no nombrar, desembarcó el pasajero principal. Hora estimada por el Museo».
+El cajón del desembarco estaba al fondo, sobre dos caballetes. Lucía lo midió con la cinta de Pedro, de punta a punta. En la tabla de abajo tenía el sello de un corralón de Quequén. Abrió la planilla sobre la tapa y anotó: «no es: 1,40 contra ~2 m; pino; sello de corralón».
 
-—Una hora estimada al minuto —dijo Lucía.
-
-Iriarte ya llevaba a Pedro hacia la vitrina del U-977 y golpeaba el vidrio sobre un recorte amarillo.
-
-—Está en los papeles de los americanos: «Llegarán dentro de una semana». ¿Quiénes llegaban, comandante? Usted sabe quiénes.
-
-En un rincón había un bote de goma gris, desinflado sobre una tarima, con su etiqueta: «Bote de goma alemán. Mar del Sud, 1945». Lucía fue hasta la tarima. En el piso del bote, debajo de la pintura, había números en relieve. Pasó el dedo por encima y leyó 1982.
-
-El cajón del desembarco estaba al fondo, sobre dos caballetes. Lucía lo midió con la cinta de Pedro, de punta a punta. En la tabla de abajo tenía un sello en tinta azul, medio borrado, de un corralón de Quequén. Abrió la planilla sobre la tapa y anotó: «no es: 1,40 contra ~2 m; pino; sello de corralón».
-
-Malena entraba por el portón con el teléfono en alto.
+Malena entró por el portón con el teléfono en alto.
 
 —Hugo, te grabo para la nota, eh. —Vio a Pedro—. Pa. ¿Bahía Blanca queda para este lado?
 
-Iriarte se plantó delante del U-977.
+Iriarte se plantó delante de la maqueta del U-977, entre los dos Freire.
 
-—Dieciséis hombres, señorita. Se rindió en Mar del Plata con dieciséis menos. ¿Dónde los bajó? En esta costa.
+—Está en los papeles de los americanos: «Llegarán dentro de una semana». ¿Quiénes llegaban, comandante? Usted sabe quiénes. Dieciséis hombres, señorita. Se rindió en Mar del Plata con dieciséis menos. ¿Dónde los bajó? En esta costa.
 
-—19 de septiembre de 1945 —leyó Malena en la pantalla—. Interrogatorio de los prisioneros del U-977, Marina de los Estados Unidos. Traduzco: «El 10 de mayo, entre las 02.30 y las 03.30, en la isla de Holsenöy, cerca de Bergen, tres marineros y trece suboficiales tomaron tres de los botes grandes». Noruega, Hugo. Los agarraron los ingleses.
+—19 de septiembre de 1945 —leyó Malena en la pantalla—. «El 10 de mayo, entre las 02.30 y las 03.30, en la isla de Holsenöy, cerca de Bergen, tres marineros y trece suboficiales tomaron tres de los botes grandes». Noruega, Hugo. Los agarraron los ingleses.
 
 —¡Holsenöy! ¿Me lo repite para el programa? Con la fecha.
 
-Pedro se rio, y Malena también, cada uno mirando una vitrina distinta. Iriarte miró a Lucía y se puso serio.
+Pedro se rio, y Malena también, cada uno mirando una vitrina distinta. Iriarte se acercó a Lucía.
 
 —Usted es la de la piedra. La quiero en el programa.
 
@@ -3405,37 +3339,39 @@ Pedro se rio, y Malena también, cada uno mirando una vitrina distinta. Iriarte 
 
 Malena bajó el teléfono, un segundo tarde. Lucía salió del garaje antes que Pedro.
 
-A la noche, en el hotel, tenía la planilla abierta sobre la cama, en la hoja del cajón. Pedro estaba sentado en la otra.
+A media cuadra había una pick-up gris plomo estacionada, grande y nueva. Pedro se detuvo en la vereda, sacó la libreta y anotó la patente.
+
+A la noche, en el hotel, Lucía tenía la planilla abierta sobre la cama, en la hoja del cajón. Pedro estaba sentado en la otra.
 
 —Agrimensora —dijo.
 
 —Algo que mida. —Dio vuelta la hoja—. Lo que vi estaba en una playa. Quiero ir a esa playa.
 
-—La de mi padre.
+—La de mi padre. La del recibo.
 
-—La del recibo.
+—¿Qué dice el recibo?
 
-—El recibo dice San Antonio Este. Es un puerto, y en el cuarenta y cinco nadie bajaba una caja en el muelle: la bajaba al norte o al sur, donde nadie mirara. Y usted tiene el domicilio fijado en Bariloche. Si la paran en Río Negro, el juez la detiene.
+—San Antonio Este. Es un puerto, y en el cuarenta y cinco nadie bajaba una caja en el muelle: la bajaba al norte o al sur, donde nadie mirara. Y usted tiene el domicilio fijado en Bariloche. Si la paran en Río Negro, el juez la detiene.
 
 —La defensora dice que no. Que me llaman, y que la causa duerme mientras la CNEA no la mueva.
 
-—Un día de ruta, hasta allá.
+—La defensora no va a estar en el control de Viedma. —Pedro apagó el velador de su lado—. Manejo yo. En los controles, usted duerme.
 
 —Entonces salimos temprano.
 
 * * *
 
-El domingo a las ocho el sol acababa de salir y no se veía. La niebla tapaba la calle del hotel hasta la esquina. Pedro había bajado a cargar nafta y a pagar. Lucía, con la campera puesta, cerraba el bolso cuando sonó su teléfono. Era su madre.
+El domingo a las ocho la niebla tapaba la calle del hotel hasta la esquina. Pedro había bajado a cargar nafta y a pagar. Lucía, con la campera puesta, cerraba el bolso cuando sonó su teléfono. Era su madre.
 
 —Entraron al garaje —dijo Susana—. Se llevaron los cuadernos de tu padre.
 
-Lucía se sentó en el borde de la cama. Su madre siguió:
+Lucía soltó el cierre del bolso.
 
-—Las cajas están en el piso, abiertas. Las de mi letra. Las dejaron vacías. La bicicleta está, las herramientas de tu padre están. Se llevaron los cuadernos. Las de la ropa ni las abrieron.
+—Las cajas están en el piso, abiertas —dijo Susana—. Las de mi letra. Las dejaron vacías. La bicicleta está, las herramientas de tu padre están. Se llevaron los cuadernos. Las de la ropa ni las abrieron.
 
 —No toques nada.
 
-—Eso me dijo el policía —dijo Susana—. Tampoco tenía ganas.
+—Eso me dijo el policía. Tampoco tenía ganas.
 
 —¿Estás sola?
 
@@ -3457,7 +3393,7 @@ Lucía fue hasta la ventana. En la niebla no se veía el auto de Pedro.
 
 > 7.7.51.
 >
-> Otra vez la muchacha. Llega cuando suelto el material, en el rato que después falta en el cuaderno. Rapada, flaca, con un frío que yo también siento. Dice nombres, uno detrás de otro, cada uno con la edad y un pueblo; pocos en alemán, los demás en lenguas que no hablo. Antes del primero dice uno que debe de ser el suyo. Oigo una H y una L.
+> Otra vez la muchacha. Llega cuando suelto el material, en el rato que después falta en el cuaderno. Rapada, flaca, con un frío que yo también siento. Dice nombres, uno detrás de otro, cada uno con la edad y un pueblo; pocos en alemán, los demás en lenguas que no hablo. Antes de la lista dice un nombre. Oigo una H y una L.
 >
 > Anoto: H. L.
 >
@@ -3471,9 +3407,7 @@ Pedro la vio por encima del hombro de Lucía, con la manguera del surtidor todav
 
 —¿Quién es ese?
 
-Pedro leyó el epígrafe. Constaban la mujer y su abuelo; de los dos hombres no constaba nada.
-
-—Uno que anota —dijo.
+—Uno que anota —dijo Pedro.
 
 Lucía apagó la pantalla y pagó con la izquierda. La derecha la traía cerrada desde el domingo, y para agarrar el vuelto la abrió: una llave, con un cartoncito escrito a mano que decía «Garaje».
 
@@ -3487,7 +3421,7 @@ En el hotel él le ofreció su teléfono, y ella llamó a la madre desde el del 
 
 Pedro lo dejó ahí. El lunes, feriado, hicieron la ruta hasta Viedma.
 
-Desde la estación salieron hacia el oeste. En el control, un policía les hizo seña de seguir sin levantar la vista del mate, y Pedro lo tuvo en el espejo hasta que lo tapó una pick-up gris. Se acomodó atrás, a una distancia que no cambió en toda la recta, ni cuando él aflojó el acelerador para dejarla pasar. Pedro abrió la libreta contra el volante: la patente estaba, anotada el sábado en la vereda de Iriarte. Los seguían desde Necochea. Al sur había una sola ruta, y no hacía falta dejarse ver.
+Desde la estación salieron hacia el oeste. En el control, un policía les hizo seña de seguir sin levantar la vista del mate, y Pedro lo tuvo en el espejo hasta que lo tapó una pick-up gris. Se acomodó atrás, a una distancia que no cambió en toda la recta, ni cuando él aflojó el acelerador para dejarla pasar. Pedro abrió la libreta contra el volante: la patente estaba, anotada el sábado en la vereda de Iriarte. Los seguían desde Necochea. Por la 3, hacia el sur, no hacía falta dejarse ver.
 
 Lucía la buscó en el espejo de su lado. —Salgamos de la ruta. Un camino de tierra cualquiera, y vemos si dobla.
 
@@ -3497,7 +3431,7 @@ Lucía la buscó en el espejo de su lado. —Salgamos de la ruta. Un camino de t
 
 Pedro siguió a la misma velocidad. El viento del norte le empujaba el auto hacia la otra mano, y él lo corregía con la muñeca.
 
-A la noche, en un hotel de San Antonio Oeste, abrió sobre la cama la carta vieja del golfo. Un submarino que no quería testigos no entraba a un puerto. Buscaba agua honda pegada a la costa, para arrimarse sin tocar fondo, y una playa que no se viera desde ningún puesto, con algo alto entre la arena y el camino que tapara las luces. Pedro salió con el dedo de la bahía, siguió la costa hacia el este y lo paró en una entrada chica, con el veril casi en la orilla y un médano dibujado como marca para el que venía de mar afuera.
+A la noche, en un hotel de San Antonio Oeste, abrió sobre la cama la carta vieja del golfo y buscó dónde se arrimaría un submarino que no quisiera testigos. A un puerto no entraría. Buscaría agua honda pegada a la costa, para arrimarse sin tocar fondo, y una playa que no se viera desde ningún puesto, con algo alto entre la arena y el camino que tapara las luces. Pedro salió con el dedo de la bahía, siguió la costa hacia el este y lo paró en una entrada chica. En su carta, el veril pasaba casi por la orilla y había un médano dibujado como marca para el que venía de mar afuera.
 
 —Acá.
 
@@ -3509,7 +3443,7 @@ El miércoles a media mañana el mar ya se iba. La playa de afuera era de canto 
 
 Lucía colgó el péndulo de la puerta trasera levantada y frenó la pesa con dos dedos. Pedro se puso entre ella y el médano. Ella se sacó el guante, apoyó la astilla en la palma desnuda, la arrimó al hilo y contó para adentro, moviendo los labios. Cuando apartó la mano ya no estaba: tenía los ojos en el agua y no parpadeaba. Pedro la sentó en el paragolpes.
 
-El mar se retiraba sobre la tosca y dejaba charcos que brillaban y se apagaban. Si su padre había estado en una playa en 1945, había sido en una así, de noche, con el agua yéndose y nadie que lo contara después. Pedro buscó dónde se habría parado un centinela. Servía cualquier lado. Arriba, la pick-up no se movió en todo el rato.
+Pedro buscó dónde se habría parado su padre, de centinela. Servía cualquier lado. Arriba, la pick-up no se movió en todo el rato.
 
 Lucía volvió con un parpadeo largo. Antes de hablar buscó el teléfono, que había dejado sobre el techo del auto. —Diecinueve diez —dijo—. La cuenta daba veintiuno y medio.
 
@@ -3525,7 +3459,9 @@ Pedro tenía la carta y la tabla de mareas que le habían fotocopiado en el hote
 
 —La huella va por la cara de la barranca. Desde arriba no se ve.
 
-Lucía cerró la planilla.
+—Usted dijo que a la vista no hacen nada.
+
+Pedro dobló la carta, y Lucía cerró la planilla.
 
 * * *
 
@@ -3537,7 +3473,7 @@ Lucía tenía la astilla en la palma desnuda, sobre la consola. En la otra tení
 
 —No.
 
-En la huella no había dónde dar la vuelta, y para atrás estaba la pick-up. Pedro aceleró lo que el ripio aguantaba. La pick-up bajaba más rápido que ellos. En la curva, donde la huella se abría contra el talud, los pasó por adentro, rozando la pared, y se les cruzó adelante. Pedro frenó.
+Para dar la vuelta no había lugar, y atrás venía la pick-up. Pedro aceleró lo que el ripio aguantaba. La pick-up bajaba más rápido que ellos. En la curva, donde la huella se abría contra el talud, los pasó por adentro, rozando la pared, y se les cruzó adelante. Pedro frenó.
 
 La pick-up adelante, el talud a babor, el borde a estribor. Quedaba la popa, donde la huella subía en curva con el ripio suelto del lado de afuera.
 
@@ -3563,7 +3499,7 @@ Pedro metió marcha atrás y soltó el embrague. El auto retrocedió un cuerpo y
 
 Siguieron cayendo piedras, cada vez menos. El auto había quedado inclinado hacia el lado de ella, con la cola sobre el vacío y una sola rueda de atrás en la huella. Pedro tiró del freno de mano hasta arriba, puso primera, cortó el contacto y giró el volante a fondo hacia el talud, hasta que la rueda de adelante tocó la pared. Del otro lado del parabrisas, el americano lo miraba hacer, con la mano levantada en el aire donde había estado el techo. La puerta de Pedro daba al talud y se podía abrir. Se quedó.
 
-Lucía tenía los dedos blancos sobre la astilla y la frente mojada. Pedro apoyó la palma encima, al lado de los dedos de ella, y pidió lo mismo que pedía ella. La piedra estaba tibia; el dedo chico de Lucía, helado.
+Lucía tenía los dedos blancos sobre la astilla. Pedro apoyó la palma encima, al lado de los dedos de ella, y pidió lo mismo que pedía ella. La piedra estaba tibia; el dedo chico de Lucía, helado.
 
 —¿Lo está pidiendo? —Lucía no apartó los dedos.
 
@@ -3571,7 +3507,7 @@ Lucía tenía los dedos blancos sobre la astilla y la frente mojada. Pedro apoy�
 
 —Ahora dejo de pedir yo —dijo Lucía—. No suelto. Dejo de pedir.
 
-Pedro sintió en la espalda el asiento inclinado y en la palma la piedra, igual que antes. Por debajo cayó una piedra suelta, una sola. El auto no se movió. Lucía soltó el cronómetro sobre el tablero y, con la mano libre, apoyó el teléfono contra el parabrisas.
+Por debajo cayó una piedra suelta, una sola. El auto no se movió. Lucía dejó el cronómetro sobre el tablero y, con la mano libre, apoyó el teléfono contra el parabrisas y lo puso a filmar.
 
 —Lo tiene usted —dijo Lucía—. Cuando saque la mano me voy a ir igual.
 
@@ -3585,19 +3521,21 @@ Pedro quedó solo con el auto. El viento entraba por el vidrio bajado y le enfri
 
 El americano dio la vuelta por delante y abrió la puerta de ella. De ese lado no había dónde pararse: puso un pie en la huella, apoyó la bota del otro en el borde y se inclinó hacia adentro, por encima de las rodillas de Lucía, con el brazo estirado hacia la consola. Pedro lo miró a la cara y dejó la mano donde estaba. Un pedazo de tosca se desarmó bajo la suela y cayó. Tardó en oírse abajo, contra la restinga.
 
-Miró la cola del auto, colgada sobre nada, después su bota, y después a Pedro. Retiró el brazo. Al retirarlo levantó del tablero el teléfono que filmaba y miró la pantalla: el cronómetro corriendo, la cara de Lucía con los ojos abiertos. Cortó la grabación y se lo guardó en un bolsillo de la campera.
+El americano miró la cola del auto, colgada sobre nada, y a Pedro. Retiró el brazo. Al retirarlo levantó del tablero el teléfono que filmaba y miró la pantalla: el cronómetro corriendo, la cara de Lucía con los ojos abiertos. Cortó la grabación y se lo guardó en un bolsillo de la campera.
 
 Pedro lo vio y no soltó el auto.
 
-—*Leave it* —le dijo el americano a uno de la cabina, que había bajado y venía por el lado del talud con las manos vacías. Lo dijo masticando, con la misma cara de antes.
+—*Leave it* —le dijo el americano a uno de la cabina, que había bajado y venía por el lado del talud con las manos vacías.
 
-Subieron. La pick-up siguió huella abajo, sin prender las luces, y Pedro oyó el motor trepar lejos, por otro lado, hasta que se lo llevó el viento. Pedro aflojó los dedos sobre la piedra. El auto bajó apenas y se asentó.
+Subieron. La pick-up siguió cuesta abajo, sin prender las luces, y Pedro oyó el motor trepar lejos, por otro lado, hasta que se lo llevó el viento. Con el alivio se le cortó el pedido; la palma siguió sobre la piedra. El auto bajó apenas y se asentó.
 
 * * *
 
-—Más de cinco horas, usted —estaba diciendo Lucía, con el pañuelo anudado en el puño—. Yo volví antes. Tenía la mano en la consola y no parpadeaba. La piedra se la saqué de abajo con el pañuelo, y le puse la campera. Pedimos los dos, y a cada uno le cobró lo suyo.
+El frío le llegó antes que la voz de Lucía. Era de noche, el cuerpo se le sacudía solo y tenía encima la campera de ella.
 
-Era de noche y el cuerpo se le sacudía solo. El auto había cedido hacia afuera lo justo para que la rueda de adelante quedara trabada contra la tosca, con el volante a fondo, como él lo había dejado. Abajo, el agua ya tapaba la restinga.
+—Más de cinco horas, usted —estaba diciendo Lucía, con el pañuelo anudado en el puño—. Yo volví antes. La piedra se la saqué de abajo de la mano con el pañuelo. Pedimos los dos, y a cada uno le cobró lo suyo.
+
+El auto había cedido un palmo hacia afuera, y la rueda de adelante estaba trabada contra la tosca. Abajo, el agua ya tapaba la restinga.
 
 Lucía se miró el puño. —El teléfono no está.
 
@@ -3615,15 +3553,15 @@ Lucía se miró el puño. —El teléfono no está.
 
 —Si soltaba, nos íbamos los dos.
 
-—Los videos de la cabaña. El del péndulo, el del jueves. Las fotos de las hojas. Todas. No subí ninguna. —Abrió la planilla sobre las rodillas y pasó las hojas con el pulgar hasta que tocó la memoria, entre dos, donde la había dejado.
+—Los videos. Las fotos de las hojas. Todas. No subí ninguna. —Abrió la planilla sobre las rodillas y pasó las hojas con el pulgar hasta que tocó la memoria, entre dos, donde la había dejado.
 
-Sacó del bolso el termómetro de pistola y se lo apuntó a la frente. —34.
+Sacó del bolso el termómetro de pistola y le apuntó a Pedro a la frente. —34.
 
 —En un parte no se redondea.
 
 Lucía apretó el gatillo de nuevo. —34,2.
 
-A Lucía le castañeteaban los dientes, y habló entre ellos.
+A ella también le castañeteaban los dientes, y habló entre ellos.
 
 —Hay un chico en la arena. Tirado, con los ojos abiertos. El agua le llega hasta las piernas y se va. No se mueve.
 
@@ -3649,21 +3587,27 @@ Abajo se oía el mar, que seguía subiendo contra la barranca. Lucía se limpió
 
 Lo sacaron con ella al volante. Pedro se bajó del lado del talud, se agarró del techo para no caerse y la guió por la ventanilla abierta.
 
-—Enderece. Primera. Despacio. Dos cuartas a babor.
+—Enderece.
+
+Lucía giró el volante hasta que las ruedas quedaron derechas, y la de adelante se separó de la pared.
+
+—Primera. Despacio. Dos cuartas a babor.
 
 —¿Qué?
 
 —A la izquierda. Poco.
 
-Lucía giró el volante a fondo. El auto se despegó de la tosca con un tirón y la cola volvió a la huella entera.
+Lucía giró el volante a fondo, y la rueda volvió a rozar la tosca.
 
 —Poco, dije.
+
+Ella devolvió media vuelta y soltó el embrague. El auto avanzó con un tirón y la cola volvió a la huella entera.
 
 Manejó ella hasta San Antonio Oeste, con la calefacción al máximo.
 
 * * *
 
-Pasada la medianoche, en la guardia del hospital, le pusieron dos mantas encima y un broche en el dedo. La médica era joven y tenía las preguntas en orden. Le pasó una linterna por los ojos y le hizo seguir con la vista una birome que iba y venía.
+Pasada la medianoche, en la guardia del hospital, le pusieron dos mantas encima y un broche en el dedo. Una enfermera oyó el 34,2 de Lucía, dijo que en la frente, después de tanto frío, eso no valía, y le tomó la temperatura con el termómetro de la guardia. La médica era joven y tenía las preguntas en orden. Le pasó una linterna por los ojos y le hizo seguir con la vista una birome que iba y venía.
 
 —¿Cómo se llama?
 
@@ -3679,19 +3623,17 @@ Pasada la medianoche, en la guardia del hospital, le pusieron dos mantas encima 
 
 —¿Qué estaba haciendo a las tres de la tarde?
 
-—A las quince y veinte, aproximadamente, en una huella de ripio sobre la barranca, al oeste del caserío, rumbo este. Un vehículo nos cierra el paso por la proa. Retrocedo para salir. La rueda trasera de estribor pierde la huella.
+—A las quince y veinte, aproximadamente, en una huella de ripio sobre la barranca, al oeste del caserío, rumbo este. Un vehículo nos cierra el paso por la proa. Retrocedo para salir. La rueda trasera de estribor pierde la huella. La acompañante…
 
-La médica tenía la birome levantada. Pedro tenía la mano abierta sobre la manta, la palma para abajo.
+La médica tenía la birome levantada. Pedro no siguió. Tenía la mano abierta sobre la manta, la palma para abajo.
 
-—Lo encontré en el auto, frío —dijo Lucía, desde la silla—. No se acordaba de la tarde.
-
-Lucía apretó la planilla contra el pecho.
+—Lo encontré en el auto, de noche, frío —dijo Lucía, desde la silla—. Le faltan horas.
 
 —¿Se metió al agua? —preguntó la médica—. ¿Hizo algún esfuerzo grande?
 
 —Hoy no —dijo Pedro.
 
-—Puede ser una amnesia global transitoria. Es lo más probable. —La médica lo anotó—. Pero hay que descartar otras cosas, y para eso hace falta una tomografía. Acá no hay tomógrafo. El más cercano está en Viedma.
+—Podría ser una amnesia global transitoria. Con lo que sé, no lo puedo asegurar. —La médica lo anotó—. Hay que descartar otras cosas, y para eso hace falta una tomografía. Se la consigo en Viedma esta noche.
 
 —A Viedma no voy.
 
@@ -3717,7 +3659,7 @@ Sacó las llaves del auto de abajo de la manta y se las dio.
 
 Se durmió enseguida. A la hora de siempre, de noche cerrada, abrió los ojos. La guardia estaba en silencio y había una sola luz prendida, en el mostrador. Lucía seguía en la silla, con la planilla cerrada en la falda, despierta. Pedro se sentó en la camilla.
 
-—Mi padre, a los dieciocho, me miraba.
+—En el auto me preguntó —dijo—. Mi padre, a los dieciocho, me miraba.
 
 ## El caballero de mayo
 
@@ -3725,7 +3667,7 @@ Se durmió enseguida. A la hora de siempre, de noche cerrada, abrió los ojos. L
 >
 > Del cajón de descarte del Laboratorio 2 faltan piedras otra vez. Se las llevan los albañiles, de recuerdo, en el bolsillo. Uno, el año pasado, dijo que se llevaba la suya porque estaba tibia. Las del descarte están tibias porque el cajón está al lado de la estufa. Que se las lleven.
 >
-> Mis cajas son otra cosa. El de la Marina, Z., guarda papeles en la 41, que es de plomo y es mía. Le pintó a mano un trébol de radiación en la tapa. Dice que son papeles que no son míos y que no los lea. No los leí. La medí cuando se fue: adentro no hay nada que emita.
+> El de la Marina, Z., guarda papeles en la 41, que es de plomo y es mía. Le pintó a mano un trébol de radiación en la tapa. Dice que son papeles que no son míos y que no los lea. No los leí. La medí cuando se fue: adentro no hay nada que emita.
 
 El cajón de los pañuelos había quedado entreabierto. Adentro asomaba el reloj de bolsillo de Anselmo, el de tapa de níquel, y debajo, un papel doblado en tres. En el banco de la ventana dormía la Chola, contra el vidrio empañado.
 
@@ -3743,15 +3685,15 @@ Bajó otra vez la loza del aparador y la lavó con el agua de la pava. El platit
 
 —Usted mañana se porta —le dijo a la Chola—. Nada de subirse a la mesa, ¿cierto? Viene gente.
 
-La Chola se acomodó contra el vidrio.
+La Chola se acomodó.
 
-A la noche descolgó el reloj de la cocina para esperar los pitidos de la radio. Se había atrasado más que nunca. Con el reloj en la mano se acordó de un mayo, uno solo: el del visitante que bajó por la huella con el brazo enyesado hasta el hombro. Tomás le había partido las masas en pedacitos, en el platito de esa taza, y el hombre se las comió de a una, con la izquierda. Todos habían llegado por tierra. Ninguno había venido por el agua, que era por donde Tomás miraba.
+A la noche descolgó el reloj de la cocina para esperar los pitidos de la radio. Se había atrasado más que nunca. Con el reloj en la mano se acordó de un mayo, uno solo: el del visitante que bajó por la huella con el brazo enyesado hasta el hombro. Tomás le había partido las masas en pedacitos, en el platito de esa taza, y el hombre se las comió de a una, con la izquierda. Todos habían llegado por tierra, y él miraba el agua.
 
-Lo de abajo de la ladera se acordaba de ese mayo, quizá mejor que él. Se acordaba de todos: del brazo enyesado y de la mano que partió las masas, y de las otras manos, las del cincuenta y dos, cada una con su dueño. Setenta y tres años alguien había bajado a ver si el viejo se iba olvidando.
+Lo de abajo de la ladera se acordaba de ese mayo, quizá mejor que él. Setenta y tres años alguien había bajado a ver si el viejo se iba olvidando.
 
-Se acostó. En el borde del sueño oyó la voz del muchacho alemán, la de la cámara, que le pedía en su idioma lo mismo que aquella noche: *Hilfe*. Era la voz sola.
+Se acostó. En el borde del sueño oyó la voz del muchacho alemán, la de la cámara, que le pedía en su idioma lo mismo que aquella noche: *Hilfe*.
 
-Tomás se levantó a oscuras y sacó la carta de debajo del reloj de su padre. En la cocina la dejó sobre la mesa y le puso el azucarero encima. Una punta del papel quedó afuera, del lado de la silla del visitante. No la entró.
+Tomás se levantó a oscuras y sacó la carta de debajo del reloj de su padre. En la cocina la dejó sobre la mesa y le puso el azucarero encima. Una punta del papel quedó afuera, del lado de la silla del visitante.
 
 * * *
 
@@ -3763,7 +3705,7 @@ El domingo golpearon a la hora del té, ni antes ni después. El visitante traí
 
 El visitante le dio el paquete: té en hebras, por los noventa. Tomás no sabía que él sabía la fecha. Lo guardó cerrado en la alacena.
 
-Detrás entró otro hombre, ancho, de pelo gris cortado al ras, con guantes de cuero. No dijo su nombre y nadie se lo pidió. Corrió hacia la pared la silla de la cabecera, la que no usaba nadie, y esperó en el hueco, de espaldas a la ventana. Esa silla la habían armado Tomás y su padre con cuñas de ciprés, y en setenta años las patas habían dejado en el piso cuatro marcas más claras que el resto de la madera.
+Detrás entró otro hombre, con guantes de cuero. Corrió hacia la pared la silla de la cabecera, la que no usaba nadie, y esperó en el hueco, de espaldas a la ventana. Esa silla la habían armado Tomás y su padre con cuñas de ciprés, y en setenta años las patas habían dejado en el piso cuatro marcas más claras que el resto de la madera.
 
 —¿Le sirvo al caballero? —preguntó Tomás.
 
@@ -3779,7 +3721,7 @@ El visitante se sentó en su silla de siempre y Tomás en la suya. La Chola baj�
 
 —Le hace bien el frío. A los gatos viejos les hace bien el frío, decía mi mujer.
 
-Desde su silla veía el borde blanco del papel debajo del azucarero, entre la tetera y la taza del visitante. El visitante tomó un sorbo, dejó la taza en el platito de diario y no preguntó por qué no hacía juego.
+Tomás le sirvió también al visitante. Desde su silla veía el borde blanco del papel debajo del azucarero, entre la tetera y la taza del visitante. El visitante tomó un sorbo, dejó la taza en el platito de diario y no preguntó por qué no hacía juego.
 
 —¿Se acuerda de algo, don Tomás?
 
@@ -3807,7 +3749,7 @@ El visitante estiró el brazo hacia el azucarero.
 
 Tomás llegó antes. Lo levantó, le puso una cucharada en la taza y lo volvió a dejar en su lugar, encima del papel.
 
-—¿Y quién va a venir, fíjese, a ver a un viejo?
+—¿Y quién va a venir a ver a un viejo, señor?
 
 El visitante revolvió el té. El de los guantes no se había movido.
 
@@ -3823,11 +3765,9 @@ La visita duró hasta que la luz empezó a bajar en la ventana. Hablaron del inv
 
 —Cuando quiere.
 
-—Ahí salió la física, ¿no? Con los marcianos. —Se abrochó el sobretodo—. La gente oyó Huemul y pensó en marcianos. Un circo. —Miró el vidrio apagado, como si el noticiero siguiera ahí—. Hice ruido —dijo el visitante, hacia la pantalla.
+—Ahí salió la física, ¿no? Con los marcianos. La gente oyó Huemul y pensó en marcianos. Un circo. —Se abrochó el sobretodo—. Hice ruido —dijo el visitante, hacia la pantalla.
 
-Tomás le abrió la puerta.
-
-El de los guantes iba último. Desde la puerta volvió a la cocina, levantó la silla de la cabecera con los guantes puestos y la dejó donde estaba antes, cada pata sobre su marca clara. Salió sin saludar. Al rato sonaron los caños del guardaganado, una vez, cuando el auto pasó por arriba.
+Tomás le abrió la puerta. El de los guantes iba último. Desde la puerta volvió a la cocina, levantó la silla de la cabecera con los guantes puestos y la dejó donde estaba antes, cada pata sobre su marca clara. Salió sin saludar. Tomás oyó los caños del guardaganado, una vez, cuando el auto pasó por arriba.
 
 * * *
 
@@ -3837,11 +3777,11 @@ Tomás se quedó en la ventana. Los buzos salían y volvían a bajar. El de la s
 
 Cuando volvió a mirar el agua, el sol se había corrido. El brillo se había ido de la lancha a las piedras de la punta. Tenía las piernas frías, y la estufa se había apagado.
 
-Salió sin campera. Bajó el camino de piedras hasta el muelle de tablas, se arrodilló al lado de la bita y empezó a soltar la amarra de su lancha. Le dio una vuelta, otra. El cabo estaba duro de helada y le cortaba los dedos. Cuando tuvo la gaza afuera, la lancha empezó a tirar despacio hacia el agua abierta, y él la tuvo del cabo.
+Salió sin campera. Bajó el camino de piedras hasta el muelle de tablas, se arrodilló al lado de la bita y empezó a soltar la amarra de su lancha. Le dio una vuelta, otra. El cabo estaba duro de helada y le cortaba los dedos. Cuando tuvo la gaza afuera, la lancha empezó a irse hacia la de enfrente, y él la tuvo del cabo.
 
 La volvió a atar. Pasó el cabo alrededor de la bita y lo cerró con un nudo de turista, de dos medios nudos, uno encima del otro. Su padre, cuando veía uno en un muelle, se lo hacía deshacer. No lo deshizo.
 
-Subió a la casa con las manos rojas. Levantó el azucarero, sacó la carta y la desdobló sobre la mesa. Lo que había escrito el 3 lo leyó dos veces, y no lo tocó. Entre la línea y la posdata había quedado un renglón libre. Buscó la birome en el cajón del aparador y escribió ahí, despacio, con la letra que le quedaba. La carta quedó así:
+Subió a la casa con las manos rojas. Levantó el azucarero, sacó la carta y la desdobló sobre la mesa. Lo que había escrito el 3 lo leyó dos veces, y no lo tocó. Entre la línea y la posdata había quedado un renglón libre. Buscó la birome en el cajón del aparador y escribió ahí dos palabras, despacio, con la letra que le quedaba. La carta quedó así:
 
 > 3 de mayo de 2026.
 
@@ -3851,7 +3791,7 @@ Subió a la casa con las manos rojas. Levantó el azucarero, sacó la carta y la
 
 > P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.
 
-No la firmó. La volvió a doblar en tres. En un sobre de los que tenía para las boletas escribió adelante: «A la física del Centro Atómico, la de la televisión. Bariloche». Atrás, con letra de imprenta, puso su nombre y debajo dónde vivía: «TOMÁS YÁÑEZ. PUESTO DE LA ESTANCIA DÖRR. BRAZO ÚLTIMA ESPERANZA. VILLA LA ANGOSTURA».
+La dobló en tres, sin firmar. En un sobre de los que tenía para las boletas escribió adelante: «A la física del Centro Atómico, la de la televisión. Bariloche». Atrás, con letra de imprenta, puso su nombre y debajo dónde vivía: «TOMÁS YÁÑEZ. PUESTO DE LA ESTANCIA DÖRR. BRAZO ÚLTIMA ESPERANZA. VILLA LA ANGOSTURA».
 
 Cuando terminó, la lancha de enfrente ya no estaba.
 
@@ -3859,19 +3799,19 @@ Cuando terminó, la lancha de enfrente ya no estaba.
 
 El martes salió con la linterna cuando todavía era de noche. Al vecino no se la podía dar, y en el correo del pueblo la empleada era sobrina de la panadera.
 
-Pasó el guardaganado pisando sobre los caños, de a uno, y esperó al costado de la ruta con el sobre adentro del saco, contra el pecho. Al rato aparecieron los faros, altos, viniendo del pueblo. Tomás levantó la linterna.
+Pasó el guardaganado pisando los caños y se paró al costado de la ruta con el sobre adentro del saco. Al rato aparecieron los faros, altos, viniendo del pueblo. Tomás levantó la linterna.
 
-El internacional frenó con un resoplido de aire. Se abrió la puerta, y con ella el calor de adentro y un olor a café de termo.
+El internacional frenó resoplando. Al abrirse la puerta salió el calor de adentro, con olor a café de termo.
 
 —¡Don Tomás! ¿Se va para Chile?
 
 —No, mijo. Le traigo un encargo, si no es molestia. Para Bariloche.
 
-—Hoy voy para Osorno. A la vuelta se lo dejo en el correo de allá.
+—Hoy voy para Osorno. A la vuelta se lo dejo en Bariloche, en el correo.
 
 —Le agradezco.
 
-Tomás levantó el sobre. El chofer se inclinó desde el asiento y leyó el adelante a la luz del tablero.
+Levantó el sobre. El chofer se inclinó desde el asiento y leyó el adelante a la luz del tablero.
 
 —¿Es de amor, don Tomás?
 
@@ -3885,9 +3825,7 @@ Tomás se lo dio.
 >
 > Se fueron después de 4 días de placas y de preguntas en castellano. El arco no llega a la temperatura: lo midieron bien. Me piden que escriba que fue un error mío. Fue un error mío, el del arco.
 >
-> Todos los que cruzan a la isla piden ver el pozo. Se paran en el borde del hormigón y miran para abajo.
->
-> Lo llené yo, en marzo del 51. Para qué, no lo escribo ni aquí.
+> Todos los que cruzan a la isla piden ver el pozo. Lo llené yo, en marzo del 51.
 
 —Vos, pelá.
 
@@ -3907,7 +3845,7 @@ Facundo puso la pava sobre la estufa. —¿Cuántas llevás?
 
 —Faltan como treinta. La cama es la de arriba, la del fondo. La sábana está en la silla.
 
-Gastón llegó de noche, con la campera roja oscura de lluvia. Le dio un beso a Facundo en la nuca y abrió la heladera para sacar la leche. La figura se fue con la puerta y volvió con ella. Después trajo del fondo una manta de lana a cuadros y se la tiró a Lucía.
+Gastón llegó de noche, con la campera roja, oscura de lluvia. Le dio un beso a Facundo en la nuca y abrió la heladera para sacar la leche. La figura se fue con la puerta y volvió con ella. Trajo del fondo una manta de lana y se la tiró a Lucía.
 
 —Vos, que en enero saliste corriendo del lago.
 
@@ -3929,11 +3867,11 @@ El jueves a la mañana le entró un correo desde una cuenta hecha de números.
 
 Facundo la llevó en la camioneta de reparto y la dejó en la curva de abajo. —Una hora —dijo—. Después se pasa.
 
-Lucía subió por la banquina con la capucha puesta. La explanada estaba vacía y el *deck* de madera brillaba de agua. Había un solo auto, con el motor en marcha y los vidrios empañados por dentro. Kreimer se estiró y le abrió la puerta del acompañante.
+Lucía subió por la banquina con la capucha puesta. En la explanada había un solo auto, con el motor en marcha y los vidrios empañados por dentro. Kreimer se estiró y le abrió la puerta del acompañante.
 
-Tenía puesto un traje gris. Al cuello de la camisa le sobraba un dedo, y a los hombros del saco, más. Desde el allanamiento no se habían visto.
+Al cuello de la camisa le sobraba un dedo, y a los hombros del saco, más. Desde el allanamiento no se habían visto.
 
-—Tu viejo nos traía acá los domingos —dijo Kreimer—, porque era el único de nosotros que tenía auto, uno que en invierno había que empujar hasta la bajada, y nos hacía mirar el Moreno media hora aunque fuera el mismo lago del domingo anterior, y lo curioso es que él siempre encontraba algo que había cambiado, y lo anotaba.
+—Tu viejo nos traía acá los domingos —dijo Kreimer—. Era el único de nosotros que tenía auto, y en invierno había que empujarlo hasta la bajada. Nos hacía mirar el Moreno media hora, el mismo lago del domingo anterior, y él siempre encontraba algo cambiado y lo anotaba.
 
 —¿Para qué me escribiste desde una cuenta que no es tuya?
 
@@ -3941,25 +3879,23 @@ Tenía puesto un traje gris. Al cuello de la camisa le sobraba un dedo, y a los 
 
 —A ver. ¿Quién me busca?
 
-Kreimer esperó a que el limpiaparabrisas pasara una vez. —Lo que importa este invierno es que no figura en ningún registro —dijo—. Y te busca todo el mundo, querida: el juzgado, que quiere un domicilio, la gerencia, que quiere un nombre para el informe, y los de la Marina, que este año andan más que otros inviernos.
+Kreimer esperó a que el limpiaparabrisas pasara una vez. —La cabaña no figura en ningún registro, y este invierno eso es lo único que importa —dijo—. Y te busca todo el mundo, querida: el juzgado, que quiere un domicilio, la gerencia, que quiere un nombre para el informe, y los de la Marina, que este año andan más que otros inviernos.
 
-Lucía pasó la manga por el vidrio de su lado. Abajo, el Moreno tenía cresta blanca hasta la península.
+Lucía pasó la manga por el vidrio de su lado.
 
-—Lo que te aconsejo es que hagas como la otra vez —siguió Kreimer—. Decís lo que hay que decir, que la muestra estaba contaminada y que la faja la cortaste por exceso de celo, firmás donde te pongan el dedo, y en marzo sos la que mejor mide de este lado de la cordillera y nadie se acuerda de por qué estuviste un invierno sin entrar.
+—Lo que te aconsejo es que hagas como la otra vez —siguió Kreimer—. Decís que la muestra estaba contaminada y que la faja la cortaste por exceso de celo, y firmás donde te pongan el dedo. En marzo sos la que mejor mide de este lado de la cordillera, y nadie se acuerda de por qué estuviste un invierno sin entrar.
 
 —Medí el blanco antes y después. La muestra estaba limpia.
 
-—Erik Lagerström, inspector de minas en Falun, le escribió a su hijo en 1688 que una galería siempre avisa antes de venirse abajo. El que tiene razón sobre la veta es el último en oír el aviso. De una galería que avisó se sale caminando o se sale en angarillas, y lo que te pido es que salgas caminando.
+—Una galería siempre avisa antes de venirse abajo. De una que avisó se sale caminando o en angarillas, y yo te pido que salgas caminando.
 
 —Tengo dónde.
 
-Kreimer se sacó los anteojos y los limpió con la punta de la corbata, primero un vidrio y después el otro. Se los puso.
-
 —Entonces no te demoro más —dijo—, que con esta lluvia la banquina se pone fea para subir y bajar a pie.
 
-Antes de que ella abriera la puerta, sacó del bolsillo del saco una llave atada con una cinta verde de regalo, con el moño mal hecho. —Por las plantas. Las del jardín se arreglan solas, pero las de adentro no, y vos sabés cuánto toma cada una, que me lo dejaste anotado en litros el verano de Trieste. —Se la dio—. Y por si me pasa algo.
+Antes de que ella abriera la puerta, Kreimer sacó del bolsillo del saco una llave atada con una cinta verde de regalo, con el moño mal hecho. —Por las plantas. Las del jardín se arreglan solas, pero las de adentro no, y vos sabés cuánto toma cada una, que me lo dejaste anotado en litros el verano de Trieste. —Se la dio—. Y por si me pasa algo.
 
-Era la de la puerta de atrás, la de vidrio. Lucía la guardó en el bolsillo de la campera y bajó caminando hasta la curva. Facundo tenía la radio puesta y la calefacción al máximo. Puso primera antes de que ella cerrara la puerta.
+Era la de la puerta de atrás, la de vidrio.
 
 * * *
 
@@ -3971,17 +3907,21 @@ A la noche, Lucía dijo que se iba a acostar. Gastón estaba secando la tabla de
 
 —Un minuto.
 
-Despegó la figura de la heladera, dejó el imán en la puerta y la alisó sobre la mesa, de cara a ella. Facundo estaba adentro de la cámara de frío; el compresor arrancó y paró. En el pie, dentro de un recuadro, decía «tres corridas; 15/4, 22.41».
+Despegó la figura de la heladera, dejó el imán en la puerta y la alisó sobre la mesa, de cara a ella. Facundo estaba adentro de la cámara de frío. En el pie, dentro de un recuadro, decía «tres corridas; 15/4, 22.41».
 
 —Esta caja la hacés vos —dijo Gastón—. La hacés con el visor de tu oficina, que es el único que te deja poner un recuadro encima sin tocarte el texto, y yo te cargaba con eso, que les escribías a los PDF en el margen igual que a los cuadernos.
 
 —Los portales recortan y vuelven a armar todo —dijo Lucía—. Pasás un archivo por tres capturas y sale con cualquier cosa encima.
 
-—Una captura no le agrega a un archivo una caja que el archivo no tenía. —Gastón corrió la tabla del pan para que la hoja quedara sola—. El miércoles a las tres y veinte cerré tu borrador en la compartida, porque lo habías dejado abierto, y tuve que esperar que guardara, y el pie era el viejo, sin caja, lo tuve delante todo el tiempo que tardó. Y después cinco semanas sin usuario, cargando lo de Hermanus a mano en la máquina de la biblioteca, y Facundo que me pega esto en la heladera para que me ría, y yo me reía, te juro que me reía todas las mañanas con la leche en la mano, hasta que hoy la miré de cerca y…
+—Una captura no le agrega a un archivo una caja que el archivo no tenía. —Gastón corrió la tabla del pan—. El veintinueve de abril a las tres y veinte cerré tu borrador en la compartida, porque lo habías dejado abierto, y tuve que esperar que guardara, y el pie era el viejo, sin caja, lo tuve delante todo el tiempo que tardó. Y Facundo que me pega esto en la heladera para que me ría, y yo me reía, te juro que me reía todas las mañanas con la leche en la mano, hasta que hoy la miré de cerca y…
 
 Se calló. Tenía el dedo sobre el recuadro.
 
 —¿A quién se lo mandaste?
+
+—A la revista.
+
+—Antes de la revista.
 
 Lucía tenía la campera puesta. En el bolsillo, la llave de la cinta verde; cerró la mano alrededor.
 
@@ -3989,33 +3929,33 @@ Lucía tenía la campera puesta. En el bolsillo, la llave de la cinta verde; cer
 
 Gastón levantó el dedo de la hoja.
 
-—Lo sé desde el treinta —dijo Lucía—. El PDF con la caja se lo mandé el miércoles a la tarde, a él solo, antes que a la revista.
+—Lo sé desde el treinta —dijo Lucía—. El PDF con la caja se lo mandé esa tarde, a él solo, antes que a la revista.
 
-—Desde el treinta. —Gastón se paró, y la silla se fue para atrás—. Desde el treinta, y me tiraste lo de la tele en la cara, y me dejaste cinco semanas ir a la biblioteca a cargar a mano, y anoche te sentaste a pelar en esta mesa y yo te tiré la manta, ¡yo te tiré la manta, Lucía, y vos sabías!
+—Y me tiraste lo de la tele en la cara. —Gastón se paró, y la silla se fue para atrás—. Y me dejaste cinco semanas ir a la biblioteca a cargar a mano, y anoche te sentaste a pelar en esta mesa y yo te tiré la manta, ¡yo te tiré la manta, Lucía, y vos sabías!
 
 Barrió la tabla del pan con el brazo. La tabla pegó contra la estufa y cayó boca abajo, entre las migas.
 
 La puerta de la cámara de frío se abrió. Facundo salió con un repasador, vio la tabla en el piso y se secó las manos ahí, en la puerta, del lado del frío.
 
-Gastón respiraba por la boca. Miró a Facundo, y Facundo dobló el repasador y se lo colgó del hombro.
+Gastón respiraba por la boca. Miró a Facundo, y Facundo se colgó el repasador del hombro.
 
 —No lo digas —dijo ella—. Todavía no. A nadie.
 
-La mano siguió en el bolsillo. Gastón levantó la silla y se sentó. Miró la figura un rato largo, con los codos en la mesa. La dobló en cuatro, se levantó y la volvió a poner en la heladera, con el mismo imán.
+—¿Por qué? —dijo Gastón.
 
-Apagó la luz de la mesada y se fue a dormir.
+La mano de Lucía siguió en el bolsillo. Gastón levantó la silla y se sentó. Dobló la figura en cuatro, se levantó y la volvió a poner en la heladera, con el mismo imán.
 
 * * *
 
-El viernes a la mañana abrió la planilla en la hoja del 17 de mayo. Gastón le dejó un mate al lado, sin una palabra, y salió para el Centro. Junto al renglón de la isla y a su propio «dunas y niebla: no cuadra», Lucía escribió «¿Huemul?», aunque de las agencias de la costanera ninguna tenía lancha a Huemul en junio.
+El viernes abrió la planilla en la hoja del 17 de mayo. Gastón le dejó un mate al lado, sin una palabra, y salió para el Centro. Junto al renglón de la isla y a su propio «dunas y niebla: no cuadra», Lucía escribió «¿Huemul?», aunque de las agencias de la costanera ninguna tenía lancha a Huemul en junio.
 
 Gastón volvió al mediodía con un sobre grande de Mesa de Entradas, del grupo, con «Etchart» escrito en birome. Se lo dio en la mano.
 
 —El López se tapó entero —dijo—. Esta noche hiela.
 
-Adentro había tres cosas. La primera era una nota de Personal: el jurado del concurso sesionaba el martes 16, y su postulación seguía «en suspenso» mientras durara la causa. La segunda, una cédula del juzgado con su nombre a máquina: la citaban a prestar declaración indagatoria el martes 4 de agosto. Lucía la leyó una vez y la puso debajo de la tercera.
+Adentro había tres cosas. La primera era una nota de Personal: el jurado del concurso sesionaba el martes 16, y su postulación seguía «en suspenso» mientras durara la causa. La segunda, una cédula del juzgado con su nombre a máquina: la citaban a una audiencia de formalización de la investigación el martes 4 de agosto. Lucía la leyó una vez y la puso debajo de la tercera.
 
-Era un sobre chico, de los de pagar boletas, sin estampilla. Adelante decía «A la física del Centro Atómico, la de la televisión. Bariloche». Atrás, en imprenta grande, de chico de escuela: «TOMÁS YÁÑEZ. PUESTO DE LA ESTANCIA DÖRR. BRAZO ÚLTIMA ESPERANZA. VILLA LA ANGOSTURA». Lucía lo abrió con el cuchillo de las papas. La carta venía doblada en tres, fechada el 3 de mayo, en tinta de pluma y con una letra inclinada de escuela vieja.
+Era un sobre chico, de los de pagar boletas, sin estampilla. Adelante decía «A la física del Centro Atómico, la de la televisión. Bariloche». Atrás, en imprenta grande, de chico de escuela: «TOMÁS YÁÑEZ. PUESTO DE LA ESTANCIA DÖRR. BRAZO ÚLTIMA ESPERANZA. VILLA LA ANGOSTURA». Lucía lo abrió con el cuchillo de las papas. La carta venía doblada en tres, fechada el 3 de mayo, en tinta de pluma y con una letra inclinada, de las de antes.
 
 > Sé dónde está lo que usted busca.
 
@@ -4039,7 +3979,7 @@ A la tarde llamó a Pedro desde el inalámbrico. —Otra de un loco —le dijo�
 
 —Entonces no le cuesta nada mandármela.
 
-Le sacó una foto a la carta y otra al sobre, con el remitente para arriba, y se las mandó desde el teléfono nuevo. Sabía adónde iban: al teléfono desde el que había llamado a su madre aquel jueves, dos días antes del garaje. Las mandó por eso. Si era una trampa, que vieran que no la contestaba.
+Le sacó una foto a la carta y otra al sobre, con el remitente para arriba, y se las mandó desde el teléfono nuevo. Sabía adónde iban: al teléfono desde el que había llamado a su madre aquel jueves, tres días antes del garaje. Si era una trampa, que vieran que no la contestaba.
 
 —La fecha es de hace un mes —dijo Pedro al rato— y el sobre no tiene estampilla. A esto lo trajo alguien.
 
@@ -4055,7 +3995,7 @@ A las dos de la mañana estaba en la cocina, con la manta en los hombros. Afuera
 
 > Soy enfermera y no sé qué tengo que anotar.
 
-En el video estaba el hombre del mantel de crochet. El canal se llamaba Comunidad del Umbral, y el hombre tenía nombre: Ismael. De campera de jean, hablaba en plural. Los esperaban arriba, en el cerro, la noche del sábado 20; el domingo 21 a las cinco y veinticuatro empezaba el invierno, y ellos iban a estar despiertos para recibirlo. Al final le dejaba la silla a un chico flaco, de unos veinte años, con un buzo de club.
+En el video estaba el hombre del mantel de crochet. El canal se llamaba Comunidad del Umbral, y el hombre tenía nombre: Ismael. De campera de *jean*, hablaba en plural. Los esperaban arriba, en el cerro, la noche del sábado 20; el domingo 21 a las cinco y veinticuatro empezaba el invierno, y ellos iban a estar despiertos para recibirlo. Al final le dejaba la silla a un chico flaco, de unos veinte años, con un buzo de club.
 
 —Soy Julián, de Rosario. Yo crucé el Umbral. Pedí permiso a los Hermanos, toqué la piedra y me fui, y cuando volví habían pasado horas, horas, y para mí fue nada. Volví con la boca tan seca que no podía hablar, con las manos heladas, y con una cosa que no sé decir. Como que alguien me estaba leyendo.
 
@@ -4077,15 +4017,15 @@ A las tres le contestó a Nadia.
 >
 > El C.N. entró con un paquete de confitería y salió con otro, envuelto en papel de diario. Lo abrió en la ruta, de noche.
 >
-> Esperé al volante, con el motor en marcha, frente a la ventana de la cocina. El anciano se asomó a esa ventana varias veces. Miraba al chofer.
+> Esperé al volante, con el motor en marcha, frente a la ventana de la cocina. El anciano se asomó varias veces. Miraba al chofer.
 
 —Usted es el muchacho del auto.
 
-El viejo lo dijo con la gata en brazos, después de mirarlo de los zapatos al pelo, y le cerró la puerta en la cara. Del otro lado corrió un pasador.
+El viejo lo dijo con la gata en brazos, después de mirarlo de los zapatos al pelo, y le cerró la puerta en la cara. Corrió un pasador.
 
 Pedro tenía todavía la mano levantada para el segundo golpe. La bajó.
 
-El domingo, cargando nafta en El Cruce, había preguntado por el puesto de la estancia Dörr. El playero le dijo que eso era lo de don Tomás, pasando el guardaganado, y no le preguntó para qué. A la noche llamó a Los Tilos desde un hotel que tenía la mitad de las persianas bajas hasta julio.
+El domingo a la noche había llamado a Los Tilos desde un hotel de El Cruce con la mitad de las persianas bajas hasta julio.
 
 —Este domingo no voy, Rosa.
 
@@ -4095,15 +4035,15 @@ El domingo, cargando nafta en El Cruce, había preguntado por el puesto de la es
 
 —Se puso derecho en la silla. Después me pidió que se la diera vuelta para la ventana. —Rosa le dijo algo a alguien en guaraní, lejos del teléfono—. El caldo se lo guardo.
 
-Pedro cortó y siguió con el teléfono en la mano, de pie contra el vidrio.
+Pedro cortó y se quedó con el teléfono en la mano, frente al lago.
 
-El lunes a la mañana había dejado la ruta 231 en el auto alquilado y había entrado en la huella. Los coihues goteaban sobre el techo. En la segunda curva, entre unos ñires pelados, levantó el pie del acelerador. Pasó los caños del guardaganado, los sintió en el volante y frenó donde la huella se abría al pie de la loma, frente a la casa.
+El lunes había entrado en la huella con el auto alquilado. En la segunda curva, entre unos ñires pelados, levantó el pie del acelerador. Los caños del guardaganado le golpearon el volante.
 
-Ahora, desde el escalón, Pedro se dio vuelta. El auto estaba donde él lo había dejado, con la trompa hacia la casa. La loma a la izquierda, el guardaganado a la espalda y, de frente, la ventana de la cocina, a la altura de los ojos de un hombre sentado al volante. Detrás de ese vidrio, una tarde de mayo de los noventa, había estado el viejo. Pedro lo había mirado por el parabrisas todo lo que duró el té, con el motor en marcha y el uniforme puesto. Cuando el viejo se asomó, Pedro le sostuvo la mirada.
+Ahora, desde el escalón, Pedro se dio vuelta. El auto estaba donde lo había dejado, con la trompa hacia la casa y la ventana de la cocina a la altura de los ojos del que maneja. Detrás de ese vidrio, una tarde de mayo de los noventa, había estado el viejo. Pedro lo había mirado por el parabrisas todo lo que duró el té, con el motor en marcha y el uniforme puesto. Cuando el viejo se asomó, Pedro le sostuvo la mirada.
 
 Olaciregui había bajado del auto con un paquete chico, envuelto en papel de confitería. «Esperame acá». Había golpeado una vez y había entrado por esta puerta, la misma.
 
-Podía volver a la ruta. Tenía para darle lo que su padre había guardado ochenta años en una lata, y eso lo había contado una sola vez, a Lucía, en la cocina de Melipal. Golpeó con la palma abierta.
+Podía volver a la ruta. Lo del recibo se lo había contado a una sola persona, a Lucía. Malena lo había leído por encima de su hombro, y nada más. Golpeó con la palma abierta.
 
 —Señor Yáñez. Me llamo Pedro Freire. Mi padre es Javier Freire, marinero de la Armada. En julio de 1945, en San Antonio Este, firmó un recibo como testigo. Se lo hizo firmar un oficial de apellido Zubiría.
 
@@ -4111,7 +4051,7 @@ Adentro, la gata maulló una vez. Alguien la hizo callar.
 
 —Mi padre firmó y no habló nunca —siguió Pedro—. Ni con mi madre. El recibo lo encontré yo, en abril, arriba de un ropero. Ahora mi padre está en una residencia y de noche habla en un idioma que no sabe.
 
-Llovía fino. Del otro lado se oyó el pasador, y el viejo abrió lo justo para mirarlo con un solo ojo.
+Llovía fino. El pasador volvió a sonar, y el viejo abrió lo justo para mirarlo con un solo ojo.
 
 —¿Freire, dijo?
 
@@ -4121,7 +4061,11 @@ Llovía fino. Del otro lado se oyó el pasador, y el viejo abrió lo justo para 
 
 —Zubiría. En el recibo firma A. Zubiría, capitán de corbeta.
 
-El viejo miró por encima del hombro de Pedro, hacia la huella.
+—¿Y qué dice el papel que le dieron?
+
+—Un cuaderno —dijo Pedro—. Para destruirlo.
+
+La gata volvió a maullar, y nadie la hizo callar. El viejo miró por encima del hombro de Pedro, hacia la huella.
 
 —¿Vino solo?
 
@@ -4153,7 +4097,7 @@ La gata se subió a la mesa. Tomás la levantó por debajo de las patas de adela
 
 Antes de sentarse, Tomás fue hasta el reloj de pared, el del péndulo, y le abrió la puertita de vidrio. Apoyó la yema del dedo en la aguja larga. La dejó donde estaba y cerró la puertita. Pedro lo vio desde la mesa y siguió secando la tetera, que no estaba mojada.
 
-Eligió la silla que daba a la puerta. Tomás se sentó en el banco de la ventana, de costado, con la ladera de enfrente a la izquierda, del otro lado del Brazo. Arriba de la ladera había nieve nueva, una línea blanca y finita. Abajo llovía.
+Eligió la silla que daba a la puerta. Tomás se sentó en el banco de la ventana, de costado, con la ladera de enfrente a la izquierda, del otro lado del Brazo. Arriba de la ladera había nieve nueva; abajo llovía.
 
 —El techo es nuevo —dijo Pedro.
 
@@ -4161,7 +4105,7 @@ Eligió la silla que daba a la puerta. Tomás se sentó en el banco de la ventan
 
 —Nadie.
 
-—El visitante viene una vez por año. —Le dio vuelta el asa de la tetera hacia Pedro—. ¿Sabe que usted está acá?
+—El visitante viene una vez por año. ¿Sabe que usted está acá?
 
 —No.
 
@@ -4183,7 +4127,7 @@ Eligió la silla que daba a la puerta. Tomás se sentó en el banco de la ventan
 
 —Mi padre sondeaba antes de arrimar, aunque conociera la costa de memoria. Decía que el lago se mueve de noche.
 
-Sirvió. El té salió oscuro, negro en el fondo de la taza, y Tomás no le ofreció azúcar ni leche. Se puso la taza entre las dos manos.
+Sirvió. El té salió negro, y Tomás no le ofreció azúcar ni leche. Se puso la taza entre las dos manos.
 
 —¿Usted sigue con ellos?
 
@@ -4209,7 +4153,7 @@ Sirvió. El té salió oscuro, negro en el fondo de la taza, y Tomás no le ofre
 
 Tomás le acercó el plato del pan casero, que nadie había tocado.
 
-—Lo de la puerta —dijo Pedro—. El papel dice que recibieron un cuaderno, para destruirlo. Yo nunca vi el cuaderno, y mi padre nunca dijo de qué fue testigo.
+—Lo de la puerta —dijo Pedro—. Yo nunca vi el cuaderno, y mi padre nunca dijo de qué fue testigo.
 
 —Testigo —dijo Tomás—. ¿El papel lo trae?
 
@@ -4229,7 +4173,7 @@ Tomás le devolvió el folio empujándolo con la punta de los dedos. La gata qui
 
 —Huemul.
 
-—Esa. A mí me llevaba de ayudante, a los catorce, a los quince. —Levantó la tapa de la tetera, miró adentro y la tapó—. En el cincuenta y dos nos mandaron llevar un cajón. Largo, así. —Abrió los brazos lo que le daba el banco—. De madera, con flejes. Pesaba más que la lancha.
+—Esa. A mí me llevaba de ayudante, a los catorce, a los quince. En el cincuenta y dos nos mandaron llevar un cajón. Largo, así. —Abrió los brazos lo que le daba el banco—. De madera, con flejes. Pesaba más que la lancha.
 
 —¿Qué había adentro?
 
@@ -4259,7 +4203,7 @@ Pedro pensó en la astilla, que a esa hora estaba en un bolsillo de Lucía, y en
 
 —Mi padre se ahogó en el 53. Un día de lago quieto. —Tomó un trago—. Este invierno va a ser de nieve, ¿cierto?, porque las bandurrias se fueron temprano.
 
-Iba a seguir y la frase quedó ahí. Tomás tenía la taza a medio camino de la boca y no la movía.
+Tomás tenía la taza a medio camino de la boca, los ojos en la parte baja de la ladera, y no la movía.
 
 —Señor Yáñez.
 
@@ -4281,7 +4225,7 @@ Tomás llamó a la gata con un chasquido y la gata volvió. Se la puso en la fal
 
 —Usted fue navegante, ¿cierto? —Tomás no levantó la vista de la gata—. Le estoy viendo la cuenta en la cara.
 
-Pedro le miró la mano sobre la gata. Dobló el repasador y lo dejó en la mesa.
+Pedro le miró la mano sobre la gata.
 
 —Gracias por el té —dijo.
 
@@ -4315,7 +4259,7 @@ El martes, con lluvia fina, paró en la banquina de una curva de la 231 sobre el
 
 —Un viejo de Villa La Angostura —dijo Pedro—. Tomás Yáñez, en el Brazo Última Esperanza, en el puesto de una estancia Dörr. Quiero saber quién lo visitaba. Un oficial de la Armada, una vez por año, un primer domingo de mayo. Empezá por el 96.
 
-Del otro lado se oyó un teclado, y paró.
+Se oyó un teclado, y paró.
 
 —Yáñez con zeta —dijo Malena—. Dörr con diéresis, supongo. ¿Estás en La Angostura?
 
@@ -4343,7 +4287,7 @@ Del otro lado se oyó un teclado, y paró.
 
 —¿El oficial? ¿Tiene nombre?
 
-—Por eso te llamo.
+—El que figure en un papel.
 
 —¿Vos lo conocés?
 
@@ -4369,7 +4313,7 @@ Cortó sin despedirse. Abrió la conversación con Lucía y escribió con el pul
 
 Lo releyó y le sacó la coma que había puesto antes de «y está lúcido». La última línea la borró primero, entera.
 
-Lo demás le costó más. Tenía la frase del viejo copiada letra por letra. Ese teléfono lo podía estar leyendo cualquiera. Lo que el viejo le había contado, a Lucía se lo iba a decir en persona. Fue borrando de atrás para adelante hasta el nombre del viejo, que acababa de decir en voz alta por el mismo aparato, y el nombre también.
+Ese teléfono lo podía estar leyendo cualquiera. Lo que Tomás le había contado, a Lucía se lo iba a decir en persona. Fue borrando de atrás para adelante hasta el nombre, y el nombre también: acababa de decirlo en voz alta por ese mismo aparato.
 
 Antes de escribir lo otro miró por el espejo. La ruta estaba vacía hasta la curva de atrás, negra de agua.
 
@@ -4381,11 +4325,11 @@ Lo mandó. Dejó el auto en un ensanche, más cerca de la ruta que de la casa de
 
 Enfrente, del otro lado del Brazo, al pie de la ladera, casi contra la piedra, había una lancha. Arriba, en la ruta, pasó un auto.
 
-Pedro sacó del bolsillo unos prismáticos chicos. Era una lancha de trabajo. Prefectura pintaba el nombre grande en el casco, y Parques también; esta no tenía nombre, ni bandera, ni matrícula.
+Pedro sacó del bolsillo unos prismáticos chicos. Era una lancha de trabajo. Buscó una identificación en el casco. No vio nombre ni bandera.
 
-Estaba fondeada a menos de un largo de la piedra. El cabo de la proa entraba al agua casi derecho, y en cubierta quedaba un rollo grande. Sobre un fondo que subiera hacia la costa, el cabo habría quedado tendido. Este bajaba a pique: el ancla estaba muy abajo, al pie mismo de la ladera.
+Estaba fondeada a menos de un largo de la piedra, con un cabo de popa tendido a la roca. En la proa, un hombre seguía largando cabo, mano sobre mano, y el cabo entraba al agua casi derecho. Sobre un fondo que subiera hacia la costa, habría quedado tendido. Este bajaba a pique: el ancla tenía que estar muy abajo, al pie mismo de la ladera.
 
-En la borda se sentaron dos hombres de negro, con capucha y tanques. Se dejaron caer de espaldas. Pedro los siguió con los prismáticos mientras bajaban pegados a la piedra, uno detrás del otro, agarrados a una línea con plomo, hasta que el agua gris los borró. El de la caña recogió la línea, cambió la carnada y volvió a tirar.
+En la borda se sentaron dos hombres de negro, con capucha y tanques. Se dejaron caer de espaldas y el agua gris los borró. Con la lancha ahí, iban a bajar pegados a la piedra, uno detrás del otro, por el cabo del ancla. El de la caña recogió la línea, cambió la carnada y volvió a tirar.
 
 Pedro buscó algo para escribir. Tenía la birome del hotel y el tique de la cena del domingo. Tomó el rumbo de la lancha con la brújula del teléfono y escribió en el dorso, apoyado en la rodilla: «Mar. 9. Lancha sin nombre, al 300 desde la playa, contra la ladera. Mucho cabo. Cae a pique. 2 buzos. 11.40».
 
@@ -4397,9 +4341,9 @@ Cuando levantó la vista del papel, el agua junto a la piedra estaba lisa.
 >
 > Firmé la constancia de entrega. Quedó en su poder.
 
-Lucía apoyó el dorso de la mano en el vidrio de la vitrina, lo sintió frío y corrió la puerta antes de que nadie le dijera que podía. Puso la sonda del termómetro sobre la tapa de la cajita de madera. El número empezó a subir de a décimas.
+Lucía apoyó el dorso de la mano en el vidrio de la vitrina, lo sintió frío y corrió la puerta antes de que nadie le dijera que podía. Ya había medido el aire de la sala con el termómetro de contacto que compró para el viaje. Puso la sonda sobre la tapa de la cajita de madera. El número empezó a subir de a décimas.
 
-Desde la estufa, a dos metros, Funes la contaba con el dedo. Nadia le había dicho el nombre en la puerta, bajito: Funes, el de la guardia. Tenía la mochila colgada de los dos hombros, con la estufa prendida al lado, y el dedo iba de una silla a otra del círculo y terminaba en ella. Uno más.
+Desde la estufa, a dos metros, Funes la contaba con el dedo. Nadia le había dicho el nombre en la puerta, bajito: Funes, el de la guardia. Tenía la mochila colgada de los dos hombros, y el dedo iba de una silla a otra del círculo y terminaba en ella. Uno más.
 
 —Eso no se toca —dijo, sin moverse de la estufa.
 
@@ -4407,7 +4351,7 @@ Desde la estufa, a dos metros, Funes la contaba con el dedo. Nadia le había dic
 
 La semana anterior le había escrito a Nadia sus condiciones: ver una ronda entera, con planilla y reloj, sin que nadie le pidiera fe. Viajó sola, con la astilla en el bolsillo de la campera, envuelta en el pañuelo de Javier. Esa mañana, en el desayuno del hostal, había abierto un correo de Personal del martes 16, el día del jurado: la sustanciación del cargo quedaba «postergada sin fecha» mientras durara la causa, «con indagatoria fijada». Lo archivó.
 
-El número se asentó en poco más que el aire de la sala. La madera aislaba. Ismael venía de la cocina con un termo y una campera de jean gastada en los codos, más bajo que en el video.
+El número se asentó en poco más que el aire de la sala. La madera aislaba. Ismael venía de la cocina con un termo, en campera de jean, más bajo que en el video.
 
 —Así no la va a sentir —dijo, y dejó el termo en una silla—. La estábamos esperando. Usted nos dio la razón.
 
@@ -4415,25 +4359,29 @@ El número se asentó en poco más que el aire de la sala. La madera aislaba. Is
 
 —Y salió con su firma —dijo Ismael—. Acá lo leímos todos.
 
-Abrió la cajita. Adentro, sobre un paño de terciopelo azul, había una piedra del tamaño de una nuez, gris oscura, opaca. Ismael la levantó del paño con dos dedos, el índice y el mayor, y se la mostró de cerca.
+Abrió la cajita. Adentro, sobre un paño de terciopelo azul, había una piedra gris del tamaño de una nuez. Ismael la levantó del paño con dos dedos, el índice y el mayor, y se la mostró de cerca.
 
-—Mi abuelo era albañil en la isla —dijo—. En la obra de Huemul, en el cincuenta. Al lado del Laboratorio 2 había un cajón de descarte, piedras que los alemanes tiraban. Los albañiles se llevaban alguna de recuerdo. Mi abuelo se llevó esta porque estaba tibia. —Bajó la voz—. Lo que trajeron los submarinos y el Gobierno escondió en una isla. La nave.
+—Mi abuelo era albañil en Huemul, en el cincuenta —dijo—. Esta la sacó del cajón de descarte del Laboratorio 2. Se la llevó porque estaba tibia.
 
-Lucía apoyó la sonda en la piedra, al costado de los dedos de él, y contó en silencio hasta que el número dejó de moverse. Marcaba tres grados sobre el aire de la sala.
+Lucía apoyó la sonda en la piedra, al costado de los dedos de él, y contó en silencio hasta que el número dejó de moverse.
 
-—Para una nave, tres grados es poco —dijo.
+—Lo que trajeron los submarinos y el Gobierno escondió en una isla —dijo Ismael, más bajo—. La nave.
+
+El termómetro marcaba tres grados sobre el aire de la sala.
+
+—Para una nave, tres grados es poco —dijo Lucía.
 
 Ismael retiró los dedos. La piedra volvió al terciopelo y él se quedó unos segundos con la mano a medio camino del termo. Lo agarró y habló de la frecuencia del Umbral.
 
 Lucía lo anotó en la planilla, sin cifra: «I. retira los dedos: queda quieto, ojos abiertos. Segundos».
 
-—La piedra está viva, hermanos —dijo Ismael, vuelto hacia el círculo, seis o siete sentados con las camperas puestas—. Lo dice la física.
+—La piedra está viva, hermanos —dijo Ismael, vuelto hacia el círculo, seis o siete sentados en las sillas—. Lo dice la física.
 
 —Lo dice un termómetro que compré en Córdoba, en una sola medición —dijo Lucía—. Sin blanco y sin repetir.
 
 —Esta noche el foco es el maestro —le dijo alguien desde el círculo—. El que pide.
 
-Era Julián, el del video, con una campera de Central y las manos en las mangas. Tenía veinte años y una seriedad de alumno que se sabe la lección.
+Era Julián, el del video, con una campera de Central y las manos en las mangas.
 
 —Los demás vamos de la mano y cruzamos con él —dijo—. El Umbral. Se cruza sin guantes.
 
@@ -4459,25 +4407,33 @@ Nadia volvió a la mochila. Julián se fue a ayudar con las sillas, y cuando est
 
 —Ella viene de testigo, Sergio.
 
-—Testigo de qué.
+—¿Testigo de qué?
 
 —De la ronda entera. Que después lo cuente ella, que sabe medir —dijo Ismael, y le puso a Lucía una mano en el hombro.
 
-Funes la contó otra vez, con el dedo, desde la cabeza. Después volvió a la estufa.
+Funes volvió a la estufa.
 
-A media tarde alguien golpeó el marco de la puerta abierta. Era un hombre que masticaba algo con la boca cerrada.
+A media tarde alguien golpeó el marco de la puerta abierta. Era un hombre alto que mascaba chicle con la boca cerrada.
 
 —Buenas tardes —dijo, con cada sílaba entera—. Pregunto por la piedra.
 
 —Pase, hermano —dijo Ismael, y se levantó—. La casa está abierta.
 
-Desde la ventana, Lucía vio una pick-up gris plomo estacionada en la calle de tierra. A la mañana había pasado al lado de una igual en la calle Techada, entre los marcianos de fibra de vidrio de los bancos. La había visto antes desde más cerca, en la barranca, con la cola del auto de Pedro sobre el vacío.
+Desde la ventana, Lucía vio una pick-up gris plomo estacionada de culata en la calle de tierra. A la mañana había pasado al lado de una igual en la calle Techada, entre los marcianos de fibra de vidrio de los bancos. La había visto antes desde más cerca, en la barranca, con la cola del auto de Pedro sobre el vacío.
 
-Se le cerró la mano en el bolsillo, sobre el pañuelo. El hombre de la puerta miraba la vitrina por encima del hombro de Ismael. Lucía cruzó hasta Funes y le habló sin mover la cara.
+El hombre de la puerta había sacado el teléfono y lo tenía a la altura del pecho, apuntado a la vitrina por encima del hombro de Ismael. Lucía cruzó hasta Funes y le habló sin mover la cara.
 
 —Ese hombre es peligroso.
 
-Funes no le preguntó por qué. Fue hasta la puerta, le puso al hombre una mano en el codo y salió con él a la calle. El americano se dejó llevar tres pasos, escupió el chicle en un papel y se subió a la pick-up. En la vereda, Funes miraba la esquina por donde había doblado.
+—¿Por qué?
+
+—Mire la camioneta.
+
+Funes miró por la ventana la pick-up parada con la trompa hacia la calle.
+
+—Estacionó para irse —dijo.
+
+Fue hasta la puerta, se puso entre el teléfono y la vitrina y le apoyó al hombre una mano en el codo. El americano bajó el teléfono, recorrió la sala con la vista hasta Lucía y se dejó llevar a la calle. Escupió el chicle en un papel y se subió a la pick-up. En la vereda, Funes miraba la esquina por donde había doblado.
 
 —¿Quién era? —preguntó Ismael cuando entró.
 
@@ -4487,27 +4443,13 @@ Al pasar al lado de Lucía, le miró el bolsillo.
 
 * * *
 
-El caloventor de la pieza olía a polvo quemado. Lucía arrimó la mesa a la puerta y colgó el péndulo de la percha: el hilo de nailon, la pesa de un kilo. No tenía quién le mirara el reloj, y en la casa del Umbral le iban a mandar a Julián. Apoyó el teléfono contra el vaso del baño, encuadró la pesa y su propia cara y puso a filmar. Desenvolvió la astilla y dejó el pañuelo abierto en la mesa.
+En la pieza del hostal, Lucía colgó la pesa de un kilo de la percha de la puerta y apoyó el teléfono contra el vaso del baño. Empujó la pesa, le apoyó la astilla con la palma desnuda en el borde del arco, contó sesenta y abrió la mano sobre el pañuelo.
 
-Empujó la pesa con un dedo. Cuando la pesa llegó al borde del arco, en el instante en que iba a volver, Lucía le apoyó la astilla contra la pesa con la palma desnuda. La pesa no volvió. Contó sesenta con la boca cerrada. En sesenta, abrió la mano sobre el pañuelo y la astilla cayó en el centro de la tela.
-
-Golpeaban la puerta. La pesa saltaba en el hilo con cada golpe, y la raya de sol del piso se había corrido hacia la cama. Era la dueña del hostal, con otra frazada.
-
-Lucía le pidió que se la dejara afuera, paró la grabación y fue para atrás hasta el momento en que la astilla tocaba la tela. Desde ahí, la mujer del video no hacía nada, ni un parpadeo. Detrás de ella, la pesa iba y venía, cada vez más corto. En la pantalla, la mujer volvía a los trece minutos y doce segundos y se miraba la mano.
-
-Se miró la mano de verdad, la que tenía apoyada en la fórmica. No temblaba. En la planilla, la columna de mayo estaba en tinta azul:
-
-«Bche: 25. MdP: 17. Caleta: 19».
-
-Abajo escribió, en lápiz: «Capilla: ¿13?». Era el número más bajo que había tenido, sacado lejos de cualquier mar. En Mar del Plata y en la caleta le había costado menos de lo que daba la cuenta, y al lado había anotado: «¿el mar?». Si la diferencia era el mar, en esta sierra seca, con olor a quema, tenía que dar justo la cuenta.
-
-En la carpeta, abajo de la planilla, estaban los números de Gastón: el campo, lugar por lugar, con Capilla subrayado porque era lo más hondo de su lista. Con esa hoja y una calculadora tenía la cuenta en un minuto. La dejó en la carpeta.
-
-Le dolían los dedos de la mano que había abierto. Envolvió la astilla en el pañuelo, la guardó en el bolsillo y bajó el péndulo de la percha. La segunda medición le iba a costar otro tanto, y a las nueve la pasaban a buscar.
+En el video se vio de pie junto a la puerta, con la mano abierta, sin un parpadeo hasta los trece minutos y doce segundos. Era la cifra más baja de la planilla y la única lejos del mar. La anotó en lápiz debajo de las de mayo, con su signo de pregunta: «Capilla: ¿13?».
 
 * * *
 
-A las diez firmaron el libro de la confitería, al pie: veinticuatro nombres a cargo de un guía, y el de ella abajo, en otra letra. Subieron más de una hora detrás de la linterna del guía, con el frío entrando por las suelas, y antes del refugio bajaron del sendero a una piedra suelta del tamaño de un auto.
+A las diez firmaron el libro de la confitería, al pie: veinticinco nombres a cargo de un guía, y el de ella abajo, en otra letra. Subieron más de una hora detrás de la linterna del guía, con el frío entrando por las suelas, y antes del refugio bajaron del sendero a una piedra suelta del tamaño de un auto.
 
 —Usted, afuera —le dijo Funes antes de que se sentara—. Si se mete en la ronda, la saco yo.
 
@@ -4531,7 +4473,7 @@ A los veinte minutos el lápiz ya no le servía para las letras chicas. Metió l
 
 —El de la túnica a veces tarda —dijo el guía—. A las cuatro yo bajo, con él o sin él. En la confitería me cuentan las cabezas a la vuelta.
 
-—Va a bajar con veinticuatro.
+—Va a bajar con veintiséis.
 
 —Usted cuéntelos también, entonces —dijo el guía, y volvió al sendero.
 
@@ -4553,7 +4495,7 @@ A los treinta y cinco minutos un hombre de polar soltó las manos de los costado
 
 —No sé. Un nombre.
 
-La segunda, una mujer de enfrente, fue derecho hacia el de polar con los brazos abiertos. Lucía la sostuvo de la manga hasta que contestó lo mismo, llorando, en el mismo orden, y el de polar le dijo que la soltara. Un muchacho de barba rala volvió diciendo que había visto una luz, y cuando ella le preguntó dónde estaba la luz, dijo que en una cocina, con una señora.
+La segunda, una mujer del otro lado de la ronda, fue derecho hacia el de polar con los brazos abiertos. Lucía la sostuvo de la manga hasta que contestó lo mismo, llorando, en el mismo orden, y el de polar le dijo que la soltara. Un muchacho de barba rala volvió diciendo que había visto una luz, y cuando ella le preguntó dónde estaba la luz, dijo que en una cocina, con una señora.
 
 Los demás volvieron de a uno y de a dos, y Lucía llegó a cada uno antes que nadie, con la tabla contra el pecho. Fila por fila, en la última columna, escribió la misma palabra. La del gorro rojo volvió de las últimas y soltó la muñeca de Ismael.
 
@@ -4577,9 +4519,9 @@ Miró la cajita a los pies de Ismael, y después a Nadia, que tenía dos dedos e
 
 Las dos horas siguientes fueron de Ismael solo, de pie, con el brazo derecho en el aire donde había estado la mano de Julián y escarcha en los hombros de la túnica. Funes estaba a un paso, de espaldas a él, mirando el sendero. Cada tanto Nadia se acercaba, le tomaba el pulso en el cuello y se guardaba el número.
 
-El cronómetro marcaba tres horas cuando a Ismael se le doblaron las rodillas. Funes lo agarró de abajo de los brazos antes de que tocara el pasto. Le pusieron una manta plateada encima de la túnica. Tardó en poder hablar, y cuando habló, con la voz gastada, fue para los que estaban sentados en el pasto, envueltos.
+El cronómetro marcaba tres horas cuando a Ismael se le doblaron las rodillas. Funes lo agarró de abajo de los brazos antes de que tocara el pasto. Le pusieron una manta plateada encima de la túnica. Tardó en poder hablar.
 
-—Los Hermanos nos contestaron. Les pedimos ángeles y nos mandaron una madre. Ellos saben lo que necesitamos mejor que nosotros.
+—Los Hermanos nos contestaron. Les pedimos ángeles y nos mandaron una madre.
 
 —Era mamá, Ismael —dijo Julián—. En la cocina de casa.
 
@@ -4591,7 +4533,7 @@ En el haz rojo, los de las mantas tenían la piel de alrededor de la boca gris. 
 
 —La física estuvo toda la noche con su reloj. Lucía, dígales lo que midió.
 
-—Que veintidós personas vieron lo mismo.
+—Que veintidós personas me dijeron lo mismo.
 
 Alguien se puso a llorar, y alguien dijo gracias, a ella o a los Hermanos. Lucía bajó el frontal hacia la planilla, que tenía en las rodillas. En el margen escribió, con letra chica: «no inventa: lo que ve el que tiene más fuerte».
 
@@ -4621,11 +4563,11 @@ Le dejó la manta en las rodillas, encima de la tabla, y volvió al viejo. Lucí
 
 Se levantó y fue a buscar a su hermana. Lucía dio vuelta la hoja.
 
-Sumó las filas con los dedos entumecidos: unas diecinueve horas entre todos, y tres de esas eran de Ismael. Los que habían estado al lado de Ismael en la ronda, Julián y la mujer del gorro rojo, habían tardado más que los de enfrente. Escribió abajo de la suma: «I.: 3 h de ~19. ¿1/6? ¿1/7?». Tres de unas diecinueve daban entre la sexta y la séptima parte, según cómo redondeara la suma, y eso era lo que había dado una sola noche.
+Sumó las filas con los dedos entumecidos: unas diecinueve horas entre todos, y tres de esas eran de Ismael. Los que habían estado al lado de Ismael en la ronda, Julián y la mujer del gorro rojo, habían tardado más que los de lejos. Escribió abajo de la suma: «I.: 3 h de ~19. ¿1/6? ¿1/7?».
 
-Si Ismael hubiera subido solo, pidiendo lo mismo, todo eso era de él. Ella quería pedir una noche de noviembre de 1997: su padre entrando al Centro. Sola, con la astilla, eso le iba a costar lo mismo, o más. En la ronda iban a ser unas horas.
+Si Ismael hubiera subido solo, pidiendo lo mismo, todo eso era de él. Ella quería pedir una noche de noviembre de 1997: su padre entrando al Centro. Sola, con la astilla, podía costarle un día. En una ronda, si una noche de datos alcanzaba para creerle a la suma, unas horas.
 
-Si le decía para qué, Ismael le iba a pedir algo a cambio, y ella ya le había dado una cifra esa noche. Se levantó con la manta de Nadia sobre los hombros y fue hasta Ismael. Funes estaba a su lado.
+Se levantó con la manta de Nadia sobre los hombros y fue hasta Ismael. Funes estaba a su lado.
 
 —El sábado quiero ser el foco —dijo Lucía.
 
@@ -4639,7 +4581,7 @@ Si le decía para qué, Ismael le iba a pedir algo a cambio, y ella ya le había
 
 —Maestro —dijo Funes—. El foco es de la casa.
 
-—Lo vemos con los Hermanos —dijo Ismael, más dulce que a nadie en toda la noche, y le sonrió.
+—Lo vemos con los Hermanos —dijo Ismael, más dulce.
 
 Para los que todavía temblaban, Funes abrió la mochila en el pasto y empezó a sacar mantas plateadas. Debajo de la tercera, en el haz rojo del frontal de Lucía, apareció la culata de un arma, negra, con el dibujo de goma para la mano.
 
@@ -4669,7 +4611,7 @@ Basualdo estaba en la mesa de siempre, contra la ventana, con el diario abierto 
 
 Prendió el cigarrillo con la espalda contra el viento. Pedro le dio la nota. Basualdo la leyó entera, con el cigarrillo en la boca, y se la devolvió por el mismo doblez.
 
-—El pabellón del portón de carga. ¿Tiene llave?
+—Las cajas están en el pabellón del portón de carga —dijo Pedro—. ¿Tiene llave?
 
 —La devolví cuando me retiré.
 
@@ -4683,7 +4625,11 @@ Pedro siguió en la vereda. Basualdo fumó, mirando el puerto.
 
 Tiró la ceniza al cordón.
 
-—Lo de Informaciones no fue nunca al archivo general, capitán. Estaba en el edificio de arriba, con su llave y su gente. Lo de Zubiría es la carpeta madre: lo que la casa no quería a la vista terminaba en su legajo, fuera del año que fuera. Ahora dicen que la Base no se vende, y por las dudas se mudan. El lunes vienen los camiones. Las cajas del Especial 45 salen primero, así que las bajaron al pabellón del portón, a esperar. —Lo miró por primera vez—. Si es esta semana, es mañana. El lunes ya no están.
+—Lo de Informaciones no fue nunca al archivo general, capitán. Estaba en el edificio de arriba, con su llave y su gente. Ahora dicen que la Base no se vende, y por las dudas se mudan. El lunes vienen los camiones, y las cajas del Especial 45 salen primero.
+
+—Busco a mi padre. Freire, Javier. San Antonio Este, 1945.
+
+—Con ese nombre no va a encontrar caja. —Lo miró por primera vez—. Busque el legajo de Zubiría. Lo que la Custodia, como le dicen arriba, no quería a la vista terminaba ahí, fuera del año que fuera. Si es esta semana, es mañana. El lunes ya no están.
 
 —Usted no tiene por qué venir.
 
@@ -4705,7 +4651,7 @@ La Base tenía guardia de feriado y la plaza de armas vacía. Entraron por la gu
 
 Cruzaron el patio. El galpón de buzos quedaba a la izquierda. Pedro miró al frente, hacia la dársena, donde el único submarino amarrado estaba a oscuras.
 
-El pabellón era de ladrillo, con un portón de chapa para los camiones y una puerta chica al costado. Basualdo metió la llave, apoyó el hombro contra la hoja y la hizo girar en dos tiempos. Algo cedió adentro de la cerradura con un ruido de hueso.
+El pabellón era de ladrillo, con un portón de chapa para los camiones y una puerta chica al costado. Basualdo metió la llave, apoyó el hombro contra la hoja y la hizo girar en dos tiempos. La puerta cedió hacia adentro.
 
 —Del ochenta y dos —dijo Basualdo, y prendió el primero—. Zubiría firmaba todo por orden del General. En todos mis años de archivo no vi una orden del General.
 
@@ -4735,11 +4681,11 @@ Lucía se lo había contado en la caleta: un papel ya escrito en una mesa y un o
 
 > A. Zubiría, C.C.
 
-Constaba la hora en que el suscripto había dado la orden y la hora en que lo había encontrado. Dónde había estado el suscripto entre una y otra, el parte no lo decía. Su padre tenía dieciocho años y había estado esas horas con los ojos abiertos en una playa, y alguien había mirado el reloj al irse y al volver.
+Dónde había estado el suscripto entre una hora y otra, el parte no lo decía. Su padre tenía dieciocho años y había estado esas horas con los ojos abiertos en una playa, y alguien había mirado el reloj al irse y al volver.
 
-Abrochada detrás, media hoja más: un acta del mismo 18 de julio. «Se incineraron los papeles del puesto, incluido un (1) cuaderno en idioma alemán; testigo, Mro. J. Freire». Abajo, otra vez la firma torcida. El recibo de la lata decía «para su destrucción»; esto decía que se había hecho, y que su padre lo había visto.
+Abrochada detrás, media hoja más: un acta del mismo 18 de julio. «Se incineraron los papeles del puesto, incluido un (1) cuaderno en idioma alemán; testigo, Mro. J. Freire». Abajo, otra vez la firma torcida. El recibo de la lata decía «para su destrucción».
 
-Le sacó una foto a cada hoja. Al fondo de la carpeta, suelta, había una ficha de cartulina.
+Fotografió las tres hojas, y en adelante cada una que leía. Al fondo de la carpeta, suelta, había una ficha de cartulina.
 
 «J. Freire. Testigo. Confiable».
 
@@ -4747,25 +4693,23 @@ Pedro había escrito esa palabra en las calificaciones de sus cabos buenos, los 
 
 Debajo, a máquina, con otra cinta y otra fecha: «Rev. 9/70. Caja personal: recibo; pañuelo con piedra negra. Se deja».
 
-Pedro le sacó la foto a la ficha y la devolvió a su lugar, al fondo.
+Pedro la devolvió a su lugar, al fondo.
 
-La carpeta de al lado, en el mismo legajo, se llamaba «Clausura». Adentro había un procedimiento de 1953, cuatro hojas a máquina y un croquis en papel de calco: una ladera y, metida en ella, una galería, una «boca de tierra» arriba, un túnel que bajaba, una «cámara» al fondo y una línea de rayitas que decía «nivel del lago». Las cotas iban en metros desde la playa. No había un nombre de lugar ni una coordenada en ninguna de las cuatro hojas. En la última, a mano, al pie de un cuadro de tres renglones, encima del sello violeta «S.I.N.» y de la firma «A. Zubiría, C.C.»:
+La carpeta de al lado, en el mismo legajo, se llamaba «Clausura». Adentro había un procedimiento de 1953, cuatro hojas a máquina y un croquis en papel de calco: una ladera y una galería que bajaba desde una «boca de tierra» hasta una «cámara», con una línea de rayitas que decía «nivel del lago». Las cotas iban en metros desde la playa. No había un nombre de lugar ni una coordenada en ninguna de las cuatro hojas. En la última hoja, a mano, encima del sello violeta «S.I.N.» y de la firma «A. Zubiría, C.C.»:
 
 «Tres (3) cargas: boca de tierra, túnel, cámara. Con lo que haya adentro».
 
-La ladera dibujada caía como la que había visto el martes 9 desde la playa de canto rodado. Pero un croquis sin nombre se parecía a cualquier ladera, y él no tenía un solo dato que la pusiera en el Brazo. La fotografió igual, hoja por hoja. En la tapa del legajo, sujeta con un clip nuevo, había una ficha en lápiz rojo, con otra letra.
+La ladera dibujada caía como la que había visto el martes 9 desde la playa de canto rodado, o como cualquier otra. En la tapa del legajo, sujeta con un clip nuevo, había una ficha en lápiz rojo, con otra letra.
 
 «Freire, P. — pregunta en el café del puerto por personal de Informaciones. 20/4. Comunicado».
 
-Comunicado a quién, no decía. Afuera, la punta del cigarrillo subía hasta la boca de Basualdo y volvía a bajar. Le sacó una foto a la ficha y siguió.
+Comunicado a quién, no decía. Afuera, la punta del cigarrillo subía hasta la boca de Basualdo y volvía a bajar.
 
 Lo último del legajo era una hoja oficio escrita a lo largo de muchos años, con cintas distintas. Tenía una columna de apellidos y otra de fechas, con un encabezado a mano: «Bautismo». Todas las fechas eran de mayo. Algunos apellidos los había oído en la cámara de oficiales, dichos con respeto. El último renglón escrito tenía otra máquina.
 
 «5/96. Freire, P. Candidato. Hijo de J. Freire. No apto por exceso de escrúpulo».
 
 En mayo de 1996 había manejado el 505 gris de la flota hasta el Brazo, con Olaciregui al lado, y lo había esperado al volante frente a la casa del viejo. A la vuelta, de noche, en la ruta, Olaciregui abrió en la falda el paquete de papel de diario, y Pedro le preguntó una sola cosa: «¿Quién es el viejo, señor?». Olaciregui no contestó. Pedro no volvió a preguntar en treinta años.
-
-Lo habían descartado por esa pregunta.
 
 Para llegar a esa hoja había sacado medio legajo. Pedro juntó las carpetas, las golpeó de canto contra la tapa de cartón hasta que quedaron parejas y recién entonces volvió a la hoja oficio.
 
@@ -4783,7 +4727,7 @@ La linterna entró antes que ella y le dio en la cara. Detrás venía una tenien
 
 —Capitán Freire. —Bajó la luz al pecho de él—. Dejá eso en la caja, por favor.
 
-Lo conocía por el nombre y por el grado, y lo tuteaba igual. Pedro dejó la hoja oficio arriba de la pila, donde la había tenido abierta. La teniente la alumbró y la leyó sin apuro hasta el último renglón escrito. Ahí la luz se detuvo, y subió a la cara de Pedro.
+Pedro dejó la hoja oficio arriba de la pila, donde la había tenido abierta. La teniente la alumbró y la leyó sin apuro hasta el último renglón escrito. Ahí la luz se detuvo, y subió a la cara de Pedro.
 
 —Apagá la linterna del teléfono.
 
@@ -4811,19 +4755,17 @@ Lo escribió así, con esas palabras, y cuando terminó le dio vuelta el formula
 
 —Leela y firmá.
 
-Pedro la leyó. «Lugar: pabellón portón de carga». «Causante: Freire, Pedro. CN (R)». En «Hora de ingreso» había escrito «21.08». Era la hora que la pantalla le había mostrado en la puerta, al prender la linterna. Ella había entrado en el pabellón mucho después, cuando el cigarrillo se apagó. En «Elementos en poder del causante», con la misma letra de imprenta: «Sin elementos».
+Pedro la leyó. «Lugar: pabellón portón de carga». «Causante: Freire, Pedro. CN (R)». En «Hora de ingreso» había escrito «21.08». Era la hora que la pantalla le había mostrado en la puerta, al prender la linterna. En «Elementos en poder del causante», con la misma letra de imprenta: «Sin elementos».
 
-Pedro levantó la vista. Ella miraba el formulario.
+Pedro levantó la vista. Ella miraba el formulario. La hora no se la había preguntado. Y el teléfono no se lo había pedido a propósito.
 
-Lo había dejado trabajar una hora. Y el teléfono no se lo había pedido a propósito.
-
-Firmó donde decía «Causante». La teniente firmó al lado, «V. Medina, TN», sin mirarlo, y le dijo al cabo que el oficial de servicio resolvía a la mañana. El cabo le pidió el cinturón.
+Firmó donde decía «Causante». La teniente firmó al lado, «V. Medina, TN», sin mirarlo, y levantó el interno. El oficial de servicio dispuso el arresto por teléfono, y ella lo asentó en el libro de novedades. A la mañana se resolvía si seguía. El cabo le pidió el cinturón.
 
 * * *
 
-La celda tenía un banco de cemento, una puerta de chapa con mirilla y una luz detrás de una rejilla que no se apagaba. Era la noche más larga del año, y el frío subía del piso por las suelas.
+La celda tenía un banco de cemento, una puerta de chapa con mirilla y una luz detrás de una rejilla que no se apagaba. El frío subía del piso por las suelas.
 
-Pedro apoyó las palmas contra la pared y empezó con las flexiones, como en la escollera antes de entrar al agua. Su padre había firmado lo que escribió otro, y su propio renglón en la hoja oficio también lo había escrito otro, después de que él manejara un auto hasta una casa y esperara afuera. «No apto por exceso de escrúpulo». Con ese renglón bajó y subió contra la pared hasta que le ardieron los brazos y el frío dejó de importarle.
+Pedro apoyó las palmas contra la pared y empezó con las flexiones, como en la escollera antes de entrar al agua. Bajaba con la firma torcida de su padre debajo de la letra de Zubiría. Subía con «No apto por exceso de escrúpulo». Siguió contra la pared hasta que le ardieron los brazos y el frío dejó de importarle.
 
 A la madrugada, al levantarse del banco, la rodilla izquierda le avisó. Cargó el peso en la otra pierna, con la mano en la pared, hasta que la rodilla aguantó. El teléfono seguía en el bolsillo del pantalón. Nadie había abierto la mirilla en toda la noche.
 
@@ -4837,7 +4779,7 @@ Pedro agarró el paquete y lo siguió por el pasillo hasta la guardia. Ahí esta
 
 —Teniente. Sentate, por favor, que es domingo.
 
-Ella no se sentó. Olaciregui le pidió al oficial de servicio el acta de la noche y la leyó entera, de pie, renglón por renglón. Pedro lo vio detenerse en la hora de ingreso y seguir. Firmó abajo, en el espacio en blanco, sin cambiar una palabra, y se la devolvió al oficial.
+Ella no se sentó. Olaciregui le pidió al oficial de servicio el acta de la noche y la leyó entera, de pie, renglón por renglón. Pedro lo vio detenerse en la hora de ingreso y seguir. Firmó abajo, en el espacio en blanco, sin cambiar una palabra, y se la devolvió al oficial. El oficial firmó el cese del arresto debajo.
 
 —Bien labrada —le dijo a Medina.
 
@@ -4847,9 +4789,9 @@ Olaciregui le sonrió y salió con Pedro. En la puerta de la Base le abrió la p
 
 —Te llevo.
 
-Una noche entera sin aviso a un fiscal solo se sostenía como arresto, y un arresto pedía un parte escrito y un superior que lo firmara. Pedro podía pedir ese parte, o un abogado, y quedarse en la guardia hasta que llegara.
+Pedro podía pedir el parte del arresto y esperar en la guardia a un abogado. Olaciregui le sostenía la puerta. Pedro se subió.
 
-Se subió al auto. Olaciregui manejó por la costanera, despacio, con las dos manos en el volante.
+Olaciregui manejó por la costanera, despacio, con las dos manos en el volante.
 
 —¿Cómo lo ves a tu viejo?
 
@@ -4857,7 +4799,7 @@ Se subió al auto. Olaciregui manejó por la costanera, despacio, con las dos ma
 
 —Igual es bueno, a los noventa y nueve. —Esperó a que pasara un colectivo—. ¿Y La Angostura? Linda en junio.
 
-Pedro no le había dicho La Angostura a nadie de la Base. Lo habían seguido hasta la puerta de Tomás. Un semáforo después, con el mismo tono, Olaciregui agregó que la cerradura del pabellón la cambiaban el lunes y que al suboficial Basualdo le iban a retirar el pase de la Base.
+Pedro no le había dicho La Angostura a nadie de la Base. Un semáforo después, con el mismo tono, Olaciregui agregó que la cerradura del pabellón la cambiaban el lunes y que al suboficial Basualdo le iban a retirar el pase de la Base.
 
 —Una pena —dijo—. Era un buen archivero.
 
@@ -4877,11 +4819,7 @@ A la tarde fue a Los Tilos con el sobre de la cuota de mayo. La administradora l
 
 Buscó el recibo en una carpeta y se lo mostró. Donde iba el nombre del que pagaba decía «Consumidor final».
 
-—La trajo un señor, en efectivo. Un señor muy amable.
-
-Ella le vio el sobre en la mano y se apuró a tranquilizarlo.
-
-—No se preocupe, que no es un desconocido. Es el mismo que en abril vino por las llaves de la casa de don Javier, usted ya se había ido. El sábado 18. Quería traerle el abrigo del ropero, por el frío. Las devolvió el lunes, como había dicho.
+—La trajo un señor, en efectivo. Un señor muy amable. —Le vio el sobre en la mano—. No se preocupe, que no es un desconocido. Es el mismo que en abril vino por las llaves de la casa de don Javier, usted ya se había ido. El sábado 18. Quería traerle el abrigo del ropero, por el frío. Las devolvió el lunes, como había dicho.
 
 Detrás de ella, en un tablero, colgaban las llaves de los residentes, cada una con su apellido. Pedro guardó el sobre en la campera.
 
@@ -4905,7 +4843,7 @@ Su padre se enderezó en la silla. Lo miró de abajo arriba, la cara, los hombro
 
 Pedro le acercó una silla y se sentó al lado. Rosa trajo del office un plato hondo con el caldo que él había llevado el domingo anterior.
 
-—Se lo guardé en el freezer —dijo.
+—Se lo guardé en el freezer —dijo, y le acercó la primera cucharada.
 
 Su padre tomó dos cucharadas y dejó que Rosa siguiera. Pedro dejó el paquete de galletitas en la mesa, cerrado, y no lo abrió nadie.
 
@@ -4975,13 +4913,9 @@ Lucía había pasado la columna de mayo en limpio a una hoja nueva, con los deci
 >
 > Capilla, sáb. 20: 11,0 / esp. ~17,5
 
-Con lo hondo del campo de aquí, la hipótesis de su padre daba unos diecisiete y medio, y sobraba más que en ninguna costa, sin una gota de agua salada.
+Con lo hondo del campo de aquí, la hipótesis de su padre daba unos diecisiete y medio, y sobraba más que en ninguna costa, sin una gota de agua salada. Leída por fechas, cada fila sobraba más que la anterior. Entre el jueves y hoy el lugar era el mismo, y la pesa, y la mano; lo nuevo era un uso más de la astilla. Lo que costaba menos cada vez que se lo usaba tenía que estar en la piedra. Al lado de la última fila escribió «¿se despierta con el uso?». Empezó a tachar el verbo y lo dejó a medias.
 
-Leída por fechas, cada fila sobraba más que la anterior. Entre el jueves y hoy el lugar era el mismo, y la pesa, y la mano; lo nuevo era un uso más de la astilla. Lo que costaba menos cada vez que se lo usaba tenía que estar en la piedra. Al lado de la última fila escribió «¿se despierta con el uso?», y le dio vergüenza el verbo, y lo dejó.
-
-En el margen, en lápiz, abrió otra columna sin título: cuánto había aguantado la mano. Puso lo que tenía de mayo, el patrón, la cocina de Mar del Plata con la mano de Pedro y la barranca, y debajo lo de esa mañana, y dejó el renglón abierto.
-
-Nadia le devolvió el cronómetro.
+En el margen, en lápiz, abrió otra columna sin título: cuánto había aguantado la mano. Puso lo que tenía de mayo, el patrón, la cocina de Mar del Plata con la mano de Pedro y la barranca, y debajo lo de esa mañana, y dejó el renglón abierto. Nadia le devolvió el cronómetro.
 
 —Juli quiere estar al lado suyo esta noche —dijo—. Dice que el que está al lado del foco ve más.
 
@@ -5005,9 +4939,7 @@ Subieron a las once por la ladera de afuera del complejo, en fila, con los front
 
 —Sergio. —Ismael le apoyó una mano en el brazo—. La física vino a medir lo que nosotros ya sabemos. Que mida.
 
-El jueves, Funes le había dicho a Lucía que si se metía en la ronda la sacaba él.
-
-—Entonces que entre limpia —dijo—. Los bolsillos, a la vista. En el perímetro nadie sube con nada encima.
+El jueves, Funes le había dicho a Lucía que si se metía en la ronda la sacaba él. —Entonces que entre limpia —dijo—. Los bolsillos, a la vista. En el perímetro nadie sube con nada encima.
 
 La astilla estaba en el bolsillo derecho del pantalón, envuelta en el pañuelo, debajo de la campera. Lucía sacó el cronómetro del otro bolsillo y lo levantó a la altura de la cara de Funes, colgando de la cadena.
 
@@ -5017,9 +4949,7 @@ La astilla estaba en el bolsillo derecho del pantalón, envuelta en el pañuelo,
 
 Funes tardó en correrse. Cuando se corrió, fue a la ronda, justo a la derecha de Julián, dos lugares más allá de ella, con la mochila detrás de los talones. Nadia se acomodó a la izquierda de Lucía.
 
-Mientras esperaban a que se pusiera la luna, Ismael se le acercó con las manos dentro de las mangas de la túnica.
-
-—Mañana, cuando la gente pregunte, ¿qué va a decir la ciencia?
+Mientras esperaban a que se pusiera la luna, Ismael se le acercó con las manos dentro de las mangas de la túnica. —Mañana, cuando la gente pregunte, ¿qué va a decir la ciencia?
 
 —Lo que mida. Una vez no es una medición.
 
@@ -5027,27 +4957,21 @@ Mientras esperaban a que se pusiera la luna, Ismael se le acercó con las manos 
 
 —Sin planilla son una sola.
 
-Ismael se rio despacio y volvió a su lugar.
-
-Cuando la luna se fue detrás de las sierras, Ismael pidió los frontales apagados y el pastizal desapareció. Quedó el pueblo abajo, y el crujido de las mantas plateadas al caer al pasto. Se sacaron los guantes. Ismael abrió la cajita de madera, le puso a Lucía la piedra en la palma derecha, dejó la cajita abierta en el piso, a sus pies, y fue a ocupar su lugar enfrente, con la túnica clara.
+Ismael se rio despacio y volvió a su lugar. Cuando la luna se fue detrás de las sierras, Ismael pidió los frontales apagados y el pastizal desapareció. Quedó el pueblo abajo, y el crujido de las mantas plateadas al caer al pasto. Se sacaron los guantes. Ismael abrió la cajita de madera, le puso a Lucía la piedra en la palma derecha, dejó la cajita abierta en el piso, a sus pies, y fue a ocupar su lugar enfrente, con la túnica clara.
 
 La piedra estaba más caliente que la mano. En la izquierda tenía el cronómetro de su padre en marcha, y los dedos de Nadia cerrados sobre los suyos alrededor de la caja de metal. Le había pedido una sola cosa: que cuando ella volviera le sacara el cronómetro de la mano y anotara la hora de cada uno. Julián, a la derecha, le tomó la muñeca con una mano que quemaba de frío.
 
 —Antes de empezar, la cuenta —dijo Lucía, en voz alta, para que la oyeran los de la otra punta—. Esto cuesta lo que cuesta y se reparte entre todos. El foco paga más. Yo voy a pagar más o menos la séptima parte. Ustedes, entre media hora y tres cuartos cada uno. El que no quiera pagar eso, que suelte ahora.
 
-Nadie soltó.
+Nadie soltó. —Lo que dice la física —dijo Ismael, del otro lado de la ronda— es lo que siempre dijeron los Hermanos.
 
-—Lo que dice la física —dijo Ismael, del otro lado de la ronda— es lo que siempre dijeron los Hermanos.
-
-Ismael dio la fórmula. Pidió permiso para subir, en plural y despacio, y la ronda lo repitió detrás de él, palabra por palabra. Lucía la dijo también, con la boca, y se alegró de que estuviera oscuro. Cuando Ismael hizo silencio, ella habló en el mismo tono, como si fuera el renglón siguiente de la oración.
+Ismael dio la fórmula. Pidió permiso para subir, en plural y despacio, y la ronda lo repitió detrás de él, palabra por palabra. Lucía la dijo también, con la boca, y bajó la cara. Cuando Ismael hizo silencio, ella habló en el mismo tono, como si fuera el renglón siguiente de la oración.
 
 —Quién te tocó.
 
-Sintió que Julián le apretaba la muñeca.
-
 —Subimos —dijo Ismael.
 
-Lucía abrió la mano, y la piedra cayó en la cajita.
+Sintió que Julián le apretaba la muñeca, y abrió la mano. La piedra cayó en la cajita.
 
 Una mano con cal en las uñas entra en un cajón de piedras al lado de una estufa, y se cierra sobre la más caliente. Al fondo del galpón hay otro cajón abierto, y adentro algo curvo, gris, mate, del largo de un hombre acostado. Una muchacha rapada dice nombres y no para. Un hombre con uniforme de las SS apoya la palma en lo gris, una vez, mirando hacia la puerta, y la saca. Un muchacho en una rompiente, con el agua a la cintura. Una mano de hombre en la consola de un auto, sobre una piedra negra. Una cámara de piedra, y dos cuerpos en el piso. Ella, vista desde arriba, inclinada sobre la bomba de vacío.
 
@@ -5055,25 +4979,17 @@ De noche, una mesa de laboratorio. Una mano aprieta el botón de un cronómetro,
 
 Ya no había manos. Una voz de mujer cantaba lejos, sin nada que ver, en una lengua que Lucía no conocía.
 
-Lo primero fue la palma derecha, vacía y helada. Estaba de pie, en el mismo lugar, y la ronda se había abierto. Quiso dar un paso y las rodillas tardaron en obedecer; Nadia la agarró del codo hasta que pudo sola. Veintitrés personas la miraban de pie, con las mantas plateadas sobre los hombros, sin hablar. Nadia tenía el cronómetro y la planilla, con una vuelta anotada por cada uno en su letra redonda; el cronómetro marcaba dos horas y media largas.
+Lo primero fue la palma derecha, vacía y helada. Estaba de pie, en el mismo lugar, y la ronda se había abierto. Quiso dar un paso y las rodillas tardaron en obedecer; Nadia la agarró del codo hasta que pudo sola. Veintitrés personas la miraban de pie, con las mantas plateadas sobre los hombros. Nadia tenía el cronómetro y la planilla, con una vuelta anotada por cada uno en su letra redonda; el cronómetro marcaba dos horas y media largas.
 
-Una mujer de campera violeta dio un paso hacia ella.
-
-—¿Esa era usted? —le preguntó—. ¿Ese era su papá?
-
-Funes ya tenía la mochila otra vez colgada. Ismael estaba enfrente.
+Funes ya tenía la mochila otra vez colgada. Ismael estaba enfrente. Una mujer de campera violeta le preguntó si ese era su papá.
 
 —Era mi papá. Estaba sobrio.
 
-Nadia le puso en la mano la planilla y el lápiz.
+Nadia le puso en la mano la planilla y el lápiz. Después le preguntaron por la chica que decía nombres, y por dos cosas más. A la chica Lucía la tenía anotada desde mayo en la hoja treinta y uno de su cuaderno, y los nombres seguían sin entenderse. Por la voz que cantaba no preguntó nadie. Lucía escribió en su fila, al lado de la hora, «al final, sola: una voz».
 
-La mujer de la campera violeta le preguntó después por la chica que decía nombres, y por dos cosas más. A la chica Lucía la tenía anotada desde mayo en la hoja treinta y uno de su cuaderno, y los nombres seguían sin entenderse. Por la voz que cantaba no preguntó, ni ella ni los demás. Lucía escribió en su fila, al lado de la hora, «al final, sola: una voz».
+Ismael levantó los brazos y se le abrió la túnica sobre la campera. —La nave existe —dijo—. Está viva. Esta noche la vimos todos, hermanos, y nos llama. ¿Cuándo tocó la hermana nuestra piedra? Nunca. Y la piedra la conocía.
 
-Ismael levantó los brazos y se le abrió la túnica sobre la campera.
-
-—La nave existe —dijo—. Está viva. Esta noche la vimos todos, hermanos, y nos llama. ¿Cuándo tocó la hermana nuestra piedra? Nunca. Y la piedra la conocía.
-
-Lucía no la había tocado nunca hasta esa noche. Había tocado la astilla, y la astilla estaba en la piedra de Ismael igual que el muchacho de la rompiente y el hombre de uniforme. La mano de Pedro en la consola tenía tres semanas. La piedra seguía escribiendo.
+Hasta esa noche Lucía solo había tocado la astilla, y la astilla estaba en la piedra de Ismael igual que el muchacho de la rompiente y el hombre de uniforme. La mano de Pedro en la consola tenía tres semanas. La piedra seguía escribiendo.
 
 —Eran los alemanes —dijo Funes. Miraba hacia el pueblo, no a Ismael—. Están volviendo.
 
@@ -5087,13 +5003,9 @@ Ismael bajó los brazos despacio. Buscó a Lucía con la cara, delante de todos.
 
 —La tiene él.
 
-Funes estaba a dos lugares, con la culata que ella le había visto el jueves en la mochila: que la buscaran lejos de su bolsillo, aunque fuera en el de Pedro.
+Funes estaba a dos lugares, con la culata que ella le había visto el jueves en la mochila: que la buscaran lejos de su bolsillo, aunque fuera en el de Pedro. Nadia le sacó la planilla de la mano y la guardó en la mochila.
 
-Nadia le sacó la planilla de la mano y la guardó en la mochila, sin mirarla.
-
-Ismael se agachó, cerró la cajita y se la llevó contra el pecho. Julián miraba la cajita.
-
-Bajaron por la senda hacia la portada, y Julián se le puso al lado en la parte más empinada, donde había que bajar de costado.
+Ismael se agachó, cerró la cajita y se la llevó contra el pecho. Julián miraba la cajita. Bajaron por la senda hacia la portada, y Julián se le puso al lado en la parte más empinada, donde había que bajar de costado.
 
 —¿Usted vio todo porque le preguntó así? —dijo, en voz baja.
 
@@ -5113,7 +5025,7 @@ A las siete del domingo Nadia golpeó la puerta de la pieza. Tenía puesta la ro
 
 —Se acostó en el colchón de al lado del mío. No sé a qué hora se levantó. No sé.
 
-En la casa del Umbral, Ismael había sacado la cajita a la mesa del patio, abierta sobre el paño azul, y pasó la mañana en el teléfono, con los que tenían auto, preguntando si alguien había llevado a Julián a la terminal. Lucía revisó el perchero de la entrada: faltaba una campera de algodón gris, y en el piso, al lado de las zapatillas de los demás, quedaba el lugar de un par de borceguíes.
+En la casa del Umbral, Ismael había sacado la cajita a la mesa del patio, abierta sobre el paño azul, y pasó la mañana en el teléfono, con los que tenían auto, preguntando si alguien había llevado a Julián a la terminal. En el perchero de la entrada faltaba una campera de algodón gris.
 
 A las doce el patio olía a pasto quemado, y en el capó de los autos de la calle empezó a juntarse una ceniza fina. Un vecino que pasaba con la radio de bolsillo dijo desde la tranquera que la provincia había cerrado el cerro, por un foco al norte, y que no subía nadie hasta nuevo aviso.
 
@@ -5125,27 +5037,13 @@ Lucía fue hasta la mesa de Ismael. En el patio estaban casi todos los de la ron
 
 —Si viene la policía, maestro —dijo Funes—, nos cierran el cerro para siempre. A él y a todos.
 
-Nadia cruzó el patio en tres pasos y llegó tan cerca de Ismael que él tuvo que echar la cabeza para atrás.
-
-—¿Se cuida solo? ¿Solo? Tiene veinte años, tiene una campera de algodón, no comió nada, no se llevó agua, usted lo vio mirar esa caja toda la noche, lo vimos todos, y usted dejó la llave colgada en la cocina, ¿y ahora se cuida solo? ¿Quién lo cuida? ¿Los Hermanos? ¿Usted, con la túnica? La otra vez volvió bradicárdico, se lo dije, se lo dije en esa cocina, y usted me habló de la frecuencia, ¿qué frecuencia? ¡Tenía las manos como un muerto!
+Nadia cruzó el patio en tres pasos y llegó tan cerca de Ismael que él tuvo que echar la cabeza para atrás. —¿Se cuida solo? ¿Solo? Tiene veinte años, tiene una campera de algodón, no comió nada, no se llevó agua, usted lo vio mirar esa caja toda la noche, lo vimos todos, y usted dejó la llave colgada en la cocina, ¿y ahora se cuida solo? ¿Quién lo cuida? ¿Los Hermanos? ¿Usted, con la túnica? La otra vez volvió bradicárdico, se lo dije, se lo dije en esa cocina, y usted me habló de la frecuencia, ¿qué frecuencia? ¡Tenía las manos como un muerto!
 
 Agarró la cajita de la mesa y la tiró contra el piso de tierra. La tapa saltó y fue a parar contra el pie de una silla. Funes dio un paso hacia ella. Ismael lo paró con la mano abierta, sin mirarlo.
 
-Nadia no dijo nada más. Se sentó en el escalón de la cocina con la mochila entre las rodillas. Lucía levantó la tapa de la cajita, le sacudió la tierra con el pulgar y la tuvo en la mano mientras marcaba el número del cuartel de bomberos voluntarios.
+Nadia no dijo nada más. Se sentó en el escalón de la cocina con la mochila entre las rodillas. Lucía levantó la tapa de la cajita, le sacudió la tierra con el pulgar y se la guardó en el bolsillo.
 
-Atendió un voluntario solo. Atrás de la voz se oía una radio con otras voces, cortadas, que daban coordenadas y pedían agua.
-
-—Todas las dotaciones del valle están en el foco, señora. Los de acá, los de La Falda, los de Cruz del Eje. El ETAC también. La búsqueda arranca cuando lo controlemos.
-
-—¿Y eso cuándo es?
-
-—Cuando lo controlemos.
-
-—Anote que está solo, sin abrigo, desde la madrugada, y que subió por la ladera de afuera.
-
-—Ya lo anoté, señora. Está en la lista.
-
-A la tarde empezó una llovizna fina, y el cuartel le repitió lo mismo. Lucía fue a la comisaría caminando y calculó cuánto tardaba esa llovizna en atravesar una campera de algodón. El comisario salió de una oficina del fondo a ver quién era.
+A la tarde empezó una llovizna fina. Lucía fue a la comisaría caminando y calculó cuánto tardaba esa llovizna en atravesar una campera de algodón. El comisario salió de una oficina del fondo a ver quién era.
 
 —A usted la vi en la tele —dijo—. La de los marcianos.
 
@@ -5167,9 +5065,7 @@ A la tarde empezó una llovizna fina, y el cuartel le repitió lo mismo. Lucía 
 
 —Por eso vine acá.
 
-El comisario escribió en el renglón de observaciones «Según la declarante, horas, no días», y Lucía firmó al pie.
-
-El lunes a la mañana Nadia hizo la denuncia, con una foto de Julián impresa en un kiosco, y la causa pasó al fiscal de Cruz del Eje. Lucía no entró.
+El comisario escribió en el renglón de observaciones «Según la declarante, horas, no días», y Lucía firmó al pie. El lunes a la mañana Nadia hizo la denuncia, con una foto de Julián impresa en un kiosco, y la causa pasó al fiscal de Cruz del Eje. Lucía no entró.
 
 Cuando Nadia salió, abrió la mochila para guardar la copia y Lucía vio adentro dos bolsas de suero y un equipo de goteo enrollado. Una tercera bolsa le hacía bulto a Nadia debajo de la campera, contra la panza.
 
@@ -5181,9 +5077,7 @@ Cuando Nadia salió, abrió la mochila para guardar la copia y Lucía vio adentr
 
 —No me digas doctora.
 
-Nadia cerró la mochila.
-
-—En mayo ya la había tocado —dijo—. Solo, de noche. Ismael dormía, y él abrió la vitrina con la llave que está en la cocina. Volvió y me despertó para contarme. Vio a una chica rapada que decía nombres, uno atrás del otro, y que no paraba nunca. Me lo contó a mí sola. El permiso del video se lo dio Ismael después, para el canal.
+Nadia cerró la mochila. —En mayo ya la había tocado —dijo—. Solo, de noche. Ismael dormía, y él abrió la vitrina con la llave que está en la cocina. Volvió y me despertó para contarme. Vio a una chica rapada que decía nombres, uno atrás del otro, y que no paraba nunca. Me lo contó a mí sola. El permiso del video se lo dio Ismael después, para el canal.
 
 Se colgó la mochila de los dos hombros.
 
@@ -5215,9 +5109,7 @@ Ismael sonrió hacia la vitrina cerrada. Lucía le dio la espalda a la mujer.
 
 —Ismael. Escúcheme una vez. Frenar un minuto un péndulo de un kilo me cobra once minutos quieta. Julián le pidió todo.
 
-Detrás de ella, la lapicera del joven flaco dejó de rascar el papel.
-
-—*A pendulum* —dijo él, bajito, palabra por palabra—. ¿Con un péndulo?
+Detrás de ella, la lapicera del joven flaco dejó de rascar el papel. —*A pendulum* —dijo él, bajito, palabra por palabra—. ¿Con un péndulo?
 
 Nadie le contestó. Funes salió de la cocina secándose las manos, vio al americano en la puerta y dejó de secárselas.
 
@@ -5225,15 +5117,11 @@ Nadie le contestó. Funes salió de la cocina secándose las manos, vio al ameri
 
 Tenía la mochila puesta. El americano miró la mochila y no a Funes, y se hizo a un lado para dejar salir a la mujer. El vaso de agua quedó lleno junto a la tarjeta. El joven flaco salió último, con el cuaderno abierto.
 
-Ismael guardó la tarjeta en el bolsillo de la campera de jean.
-
-—Usted también, hermana —le dijo a Lucía—. Ya nos dio lo que vino a dar. Julián no está perdido. Julián ascendió, y los que ascienden no se buscan con la policía.
+Ismael guardó la tarjeta en el bolsillo de la campera de jean. —Usted también, hermana —le dijo a Lucía—. Ya nos dio lo que vino a dar. Julián no está perdido. Julián ascendió, y los que ascienden no se buscan con la policía.
 
 —Los que suben vuelven, Ismael. Hace dos días que él no vuelve.
 
-Ismael le abrió la puerta del patio.
-
-Nadia estaba en la tranquera. La acompañó hasta la terminal por la calle de tierra, sin hablar, y esperó al lado de la ventanilla mientras Lucía compraba un pasaje para el colectivo de la noche a Córdoba, con combinación a Bariloche.
+Ismael le abrió la puerta del patio. Nadia estaba en la tranquera. La acompañó hasta la terminal por la calle de tierra, sin hablar, y esperó al lado de la ventanilla mientras Lucía compraba un pasaje para el colectivo de la noche a Córdoba, con combinación a Bariloche.
 
 —Todavía no lo encontraron —dijo Lucía.
 
@@ -5247,15 +5135,11 @@ Abrió la mochila y sacó la planilla, la que se había guardado el sábado bajo
 
 —Están todos —dijo—. El de Juli también.
 
-Se fue caminando hacia el centro, con la mochila del suero en los dos hombros.
+Se fue caminando hacia el centro, con la mochila del suero en los dos hombros. En el hostal, mientras la dueña le cobraba las cinco noches, la tele del mostrador pasó el comunicado de la Armada sobre Pedro. Abajo, en el zócalo, alguien había agregado lo de un portal: atendido en mayo en la guardia del hospital de San Antonio Oeste.
 
-En el hostal, mientras la dueña le cobraba las cinco noches, la tele del mostrador pasó el comunicado de la Armada, leído por una locutora: un oficial superior en situación de retiro, dependencias de la Base Naval Mar del Plata, episodios de desorientación de público conocimiento. Abajo, en el zócalo, alguien había agregado lo de un portal: atendido en mayo en la guardia del hospital de San Antonio Oeste.
+Lucía había estado en esa guardia, en una silla de plástico, hasta que él se despertó. Sacó el teléfono. Arriba tenía dos llamadas perdidas de la defensora, desde el domingo. El último mensaje de Pedro seguía siendo el del martes 9, «Después le cuento». Tuvo el dedo sobre su nombre. Guardó el teléfono y le pidió a la dueña el de la pared.
 
-Lucía había estado en esa guardia, en una silla de plástico, hasta que él se despertó. Sacó el teléfono. Arriba tenía dos llamadas perdidas de la defensora, desde el domingo, sin devolver. El último mensaje de Pedro seguía siendo el del martes 9, «Después le cuento». Tuvo el dedo sobre su nombre. Guardó el teléfono y le pidió a la dueña el de la pared.
-
-Su madre atendió al tercer timbre.
-
-—¿Lucía? ¿Desde dónde me llamás?
+Su madre atendió al tercer timbre. —¿Lucía? ¿Desde dónde me llamás?
 
 —Desde Córdoba. Un hostal.
 
@@ -5287,7 +5171,7 @@ Arrancó una hoja en blanco del final de la planilla y escribió, para Tomás Y�
 
 —Te estoy grabando, eh.
 
-Malena dejó el teléfono boca arriba entre la taza de él y una fotocopia, y puso la regla de plástico al costado del papel. El monoambiente de Almagro tenía una sola mesa, que era escritorio hasta la noche, y Pedro estaba sentado del lado de la cama. Había llegado en el micro de la mañana porque ella le había dicho que tenía algo y que por teléfono no se lo iba a mandar.
+Malena dejó el teléfono boca arriba entre la taza de él y una fotocopia, y puso la regla de plástico al costado del papel. Pedro había llegado a Almagro en el micro de la mañana: ella tenía algo y por teléfono no se lo iba a mandar.
 
 —Desde el segundo párrafo —dijo ella.
 
@@ -5319,11 +5203,11 @@ Faltaban el nombre y el grado. Un agregado que escribía *officer* sin grado lo 
 
 —No te pregunté cuándo entraste.
 
-Tomó la fotocopia por el borde y la dio vuelta, para que él no siguiera leyendo. Debajo tenía una carpeta de cartulina con su letra en la tapa.
+Tomó la fotocopia por el borde y la dio vuelta. Debajo tenía una carpeta de cartulina con su letra en la tapa.
 
 —¿Tenés más hojas como esa? —dijo Pedro.
 
-—Tengo esto. —Sacó de la carpeta una hoja impresa y le leyó un renglón, con la regla debajo—: «Episodios de desorientación de público conocimiento». Lo publicó la Armada el martes. ¿Qué fuiste a buscar a la Base un sábado a la noche?
+—Tengo esto. —Sacó de la carpeta una hoja impresa y le leyó un renglón—: «Episodios de desorientación de público conocimiento». Lo publicó la Armada el martes. ¿Qué fuiste a buscar a la Base un sábado a la noche?
 
 —Los legajos de tu abuelo. Los pedí por nota y me los negaron.
 
@@ -5341,11 +5225,11 @@ Malena guardó el comunicado.
 
 —¿Qué hacías vos en el noventa y seis, Pedro?
 
-La otra vez le había mentido con los grados que hacía. Pedro sacó el suyo. Buscó la carpeta donde había guardado las fotos del sábado en el pabellón, la abrió en la primera y le puso el teléfono delante, al lado de la regla.
+La otra vez le había mentido con los grados que hacía. Pedro sacó el suyo. Buscó la carpeta donde había guardado las fotos del sábado en el pabellón, la abrió en la primera y le puso el teléfono delante.
 
-Malena tardó en tocarlo. Lo levantó y empezó a pasar. Agrandaba cada foto hasta el borde del papel, como si le apoyara la regla, y leía en voz alta lo que podía. «Avistado periscopio frente al puerto». Se detuvo en la firma de abajo, torcida, y Pedro vio que la reconocía. No preguntó nada. Pasó de largo el resto.
+Malena tardó en tocarlo. Lo levantó y empezó a pasar. Agrandaba cada foto con dos dedos y leía lo que podía. «Avistado periscopio frente al puerto». Se detuvo en la firma de abajo, torcida, y Pedro vio que la reconocía. No preguntó nada. Pasó de largo el resto.
 
-Llegó a la hoja de los bautismos. Leyó en voz alta el primer apellido y el segundo. Bajó por las fechas, todas de mayo, y se le fue apagando la voz. En el último renglón leyó «5/96» en voz alta, y «Freire, P. Candidato» ya no. Agrandó la foto un poco más y la dejó quieta en la pantalla.
+Llegó a la hoja de los bautismos. Leyó el primer apellido y el segundo. Bajó por las fechas, todas de mayo, y se le fue apagando la voz. En el último renglón leyó «5/96» en voz alta, y «Freire, P. Candidato» ya no. Agrandó la foto un poco más y la dejó quieta en la pantalla.
 
 —Manejé —dijo Pedro—. Esperé en el auto.
 
@@ -5363,7 +5247,7 @@ Malena buscó un cable en un cajón de la mesa, enchufó el teléfono de él a s
 
 —Yo cubrí tres juicios por la Base.
 
-Las fotos terminaron de bajar. Malena desenchufó el cable y le devolvió el teléfono.
+Malena desenchufó el cable y le devolvió el teléfono.
 
 —No publiques todavía.
 
@@ -5407,9 +5291,13 @@ Malena miró el teléfono apagado y no le preguntó quién. Se puso el suyo en e
 
 En el hotel, un ruido de cubiertos tapaba las conversaciones de las otras mesas. Pedro se sentó en la barra, de espaldas al salón, delante de un espejo, y pidió un café. Malena entró después, fue a una mesa del fondo y apoyó el teléfono en el azucarero, con la cámara para el salón.
 
-Olaciregui llegó a la una en punto, con un paquete chico de una confitería. La mujer ya estaba sentada junto a la ventana, con unos guantes de cuero fino, claros; en el espejo, era la de la foto que Pedro había visto por encima del hombro de Lucía. Ni al llegar ni al irse se dieron la mano. Olaciregui dejó el paquete sobre la mesa, pidió un té y habló inclinado, con la voz baja que usaba para las cosas que importaban; ella contestaba poco, con la espalda derecha. En un momento ella puso una carpeta entre los dos, y él la hojeó sin sacarla de la mesa. Una vez miró el espejo de la barra, y Pedro se inclinó sobre el café hasta que el hombro del mozo se lo tapó. Al fondo, Malena pidió una ensalada que no comió, y cuando el mozo quiso llevarse el azucarero, le puso la mano encima. Duró menos que un almuerzo. Pagó Olaciregui, y al salir pasó por detrás de los taburetes, a un paso de la espalda de Pedro, con el paso corto de siempre. La mujer siguió en la mesa y pidió agua.
+Olaciregui llegó a la una en punto, con un paquete chico de una confitería. La mujer ya estaba sentada junto a la ventana, con unos guantes de cuero fino, claros; en el espejo, era la de la foto que Pedro había visto por encima del hombro de Lucía. Ni al llegar ni al irse se dieron la mano. Olaciregui dejó el paquete sobre la mesa, pidió un té y habló inclinado. Desde la barra no se oía nada.
 
-Pedro dejó el café sin tocar y salió. Malena salió diez minutos después y en la vereda le mostró la pantalla. En el primer plano estaban la mesa del fondo, el azucarero y la carta abierta. Al fondo, chico pero nítido, Olaciregui hojeaba la carpeta de la mujer. Tenía la mano abierta sobre las hojas.
+Ella puso una carpeta entre los dos, y él la hojeó sin sacarla de la mesa. Una vez levantó la vista al espejo de la barra, y Pedro se inclinó sobre el café hasta que el hombro del mozo se lo tapó. Al fondo, Malena pidió una ensalada que no comió, y cuando el mozo quiso llevarse el azucarero, le puso la mano encima.
+
+Olaciregui vino a pagar a la barra, a dos taburetes de Pedro, y esperó el vuelto con la billetera abierta. Pedro se agachó a buscar debajo del taburete una moneda que no se le había caído. Vio pasar por detrás los zapatos de Olaciregui, con el paso corto de siempre, hacia la puerta. Cuando se enderezó, la mujer seguía en la mesa y pedía agua.
+
+Pedro dejó el café sin tocar y salió. Malena salió diez minutos después y en la vereda le mostró la pantalla. En primer plano estaba la carta abierta. Al fondo, chico pero nítido, Olaciregui hojeaba la carpeta de la mujer. Tenía la mano abierta sobre las hojas.
 
 —Salió de fondo —dijo Pedro.
 
@@ -5417,7 +5305,11 @@ Pedro dejó el café sin tocar y salió. Malena salió diez minutos después y e
 
 —No.
 
-—Saqué seis. En otra se le ve la cara a ella. Caroline Pfister Wade. —Guardó el teléfono—. El dato del lote me lo pasó él. En abril, en un almuerzo: que en Bariloche había cajas de Huemul con papeles de la Armada, y que una física las estaba catalogando. «Por si te sirve para lo de la Base. Mejor que lo escribas vos, que sos seria, y no alguno de esos de los nazis». Yo encontré lo de Zubiría. Lo demás me lo dio él.
+—Saqué seis. En otra se le ve la cara a ella. Caroline Pfister Wade. —Guardó el teléfono—. El dato del lote me lo pasó él.
+
+—¿Cuándo?
+
+—En abril, en un almuerzo. Que en Bariloche había cajas de Huemul con papeles de la Armada, y que una física las estaba catalogando. «Por si te sirve para lo de la Base. Mejor que lo escribas vos, que sos seria, y no alguno de esos de los nazis». Yo encontré lo de Zubiría. Lo demás me lo dio él.
 
 Pedro se acordó del auto frente a la casa del Puerto, la noche del domingo, y de la voz de ella por teléfono: «De prensa del Centro». Unas horas después había un hombre en la escalera de su padre.
 
@@ -5445,11 +5337,11 @@ Se rio él primero. Ella le mostró en el teléfono las dos que iba a usar, la d
 
 * * *
 
-El sábado a media mañana, en el sillón de Malena donde había dormido, le entró un mensaje de un número que no conocía, en un castellano sin una falta. Firmaba una asistente, y la dirección era la del hotel del viernes.
+El sábado a media mañana, en el sillón de Malena donde había dormido, le entró un mensaje de un número que no conocía. El hotel no lo nombraba, y no hacía falta: era el del viernes.
 
 > Capitán Freire: la señora Caroline Pfister Wade le agradecería un café hoy a las cinco. Lo esperamos en el bar del hotel.
 
-Ella paraba ahí, entonces. Pedro contestó que sí con una palabra y le mostró la pantalla a Malena.
+Pedro le mostró la pantalla a Malena.
 
 —Voy con vos —dijo ella—. A la misma mesa del fondo.
 
@@ -5467,23 +5359,23 @@ Pedro se guardó el teléfono en el bolsillo y no le contestó. A las cinco, Car
 
 —La escucho.
 
-—*We know your situation.* Su padre está en una residencia de Mar del Plata, Los Tilos. Junio no está pagado. En abril vendió la casa de su familia.
+—*We know your situation*. Su padre está en una residencia de Mar del Plata, Los Tilos. Junio no está pagado. En abril vendió la casa de su familia.
 
 —La casa era de mi abuelo.
 
 Sacó una carpeta del bolso y la abrió sobre la mesa, de su lado, con las hojas hacia él. Arriba había una foto de un edificio de ladrillo con un parque. Debajo, un formulario a máquina con el nombre de su padre, Javier Freire, y la fecha de nacimiento, exacta.
 
-—Una clínica en Boston. Reciben pacientes de afuera, tienen un servicio de memoria muy bueno. Avión sanitario, con un médico a bordo. La deuda de la residencia, cancelada el lunes. *My people* se ocupan de todo, usted no firma nada más que una autorización. —Pasó una hoja—. Calculamos medio millón de dólares. *We cover it.*
+—Una clínica en Boston. Reciben pacientes de afuera; el pabellón de memoria tiene lista de espera. *We skipped it*. Avión sanitario, con un médico a bordo. La deuda de la residencia, cancelada el lunes. *My people* se ocupan de todo, usted no firma nada más que una autorización. —Pasó una hoja—. El avión solo pasa de cien mil dólares. *We cover it*.
 
 Pedro miró la foto del parque. Su padre pedía todas las tardes que le dieran vuelta la silla hacia la ventana, del lado del mar, aunque desde Los Tilos el mar no se veía.
 
 —Mi padre no sabe en qué año está —dijo—. ¿Quién le explica en Boston dónde lo llevaron?
 
-—Hay enfermeras que hablan español. *We checked.*
+—Hay enfermeras que hablan español. *We checked*.
 
 —¿Y gallego?
 
-—*Sorry?*
+—*Sorry*?
 
 —Nada. ¿A cambio de qué?
 
@@ -5491,7 +5383,7 @@ Pedro miró la foto del parque. Su padre pedía todas las tardes que le dieran v
 
 —¿Qué estudian en el lago?
 
-—Profundidades. Es un lago muy hondo, capitán, y nadie lo midió bien. —Juntó las manos sobre la mesa—. La Armada dice que usted tiene episodios de desorientación. Lo leímos. Nosotros no pensamos eso. Pensamos que usted vio algo y que nadie le va a creer. Nosotros sí.
+—Profundidades. Es un lago muy hondo, capitán, y nadie lo midió bien. —Juntó las manos sobre la mesa—. La Armada dice que usted tiene episodios de desorientación. Lo leímos. Si usted nos cuenta lo que vio, queda en nuestro informe con su firma, antes de que lo llamen así otra vez.
 
 —A mi padre nadie le preguntó nada —dijo Pedro.
 
@@ -5501,21 +5393,19 @@ El mozo trajo el agua y el café. Ella no tocó el vaso.
 
 —¿Cómo sabe lo de Los Tilos? —dijo Pedro.
 
-Caroline corrió el vaso hacia el borde de la mesa, lejos de la carpeta. Lo de la cuota lo sabían la administradora, Malena y él. Lo sabía también el hombre que en abril le había ofrecido pagarla, entre marinos. Pedro cerró la carpeta y la empujó hacia el lado de ella, hasta que tocó el vaso.
+Caroline corrió el vaso hacia el borde de la mesa, lejos de la carpeta, y no contestó. Pedro cerró la carpeta y la empujó hacia el lado de ella, hasta que tocó el vaso.
 
 Caroline guardó la carpeta en el bolso. Con el bolso todavía abierto, dijo:
 
-—*Your friend the physicist keeps it in her pocket. I know. Seventeen minutes, in your kitchen.*
+—*Your friend the physicist keeps it in her pocket. I know. Seventeen minutes, in your kitchen*.
 
 Pedro vio el teléfono que filmaba sobre el tablero, en la barranca, y la mano que se lo guardaba.
 
-—*I’d rather have a receipt* —dijo Caroline, y cerró el bolso—. *A stone with an invoice is an asset. A stone taken is a lawsuit.*
+—*I’d rather have a receipt* —dijo Caroline, y cerró el bolso—. *A stone with an invoice is an asset. A stone taken is a lawsuit*.
 
-Si decía que no, la cuenta de ellos cambiaba. Pedro se puso de pie.
+—Negativo —dijo Pedro, y se puso de pie.
 
-—Negativo.
-
-—*We’ll be in touch*, capitán —dijo ella, y levantó por fin el vaso.
+—Junio sigue sin pagar, capitán —dijo ella, y levantó por fin el vaso—. *We’ll be in touch*.
 
 Pedro contó las monedas del café y la propina justa, las dejó en el plato. Salió por la puerta giratoria.
 
@@ -5543,11 +5433,11 @@ La teniente apretó el teléfono contra la rodilla, con la pantalla para abajo. 
 
 —¿Qué van a mover?
 
-Ella no dijo nada. Pedro le dio lo único que tenía.
+La teniente miró hacia el hall, por donde había venido.
 
-—Había una lancha sin nombre frente a la ladera. Con buzos.
+—Había una lancha sin nombre frente a la ladera —dijo Pedro—. Con buzos.
 
-La teniente se apartó el pelo. Le costó la media frase siguiente.
+Ella se apartó el pelo de la cara.
 
 —Saben que el viejo le escribió.
 
@@ -5569,15 +5459,15 @@ Llamó primero a Los Tilos. Lo atendió una enfermera del turno de la tarde, que
 
 —Dígale que el cabo vuelve de guardia el lunes.
 
-Después probó con Lucía, cuando el tren salió de la estación. El teléfono estaba apagado. Llamó otra vez a la altura de los primeros campos, y tampoco. Al rato le entró un mensaje de un número que no tenía. En la pantalla decía Gastón.
+Después probó con Lucía, cuando el tren salió de la estación. El teléfono estaba apagado. Llamó otra vez a la altura de los primeros campos, y tampoco. Al rato le escribió Gastón, el compañero de Lucía en el Centro, desde un número que Pedro no tenía.
 
 > Mañana temprano se va a La Angostura. Dice que el viejo la espera a ella sola. No me dijo más.
 
-Pedro abrió la conversación con Lucía. El último mensaje era suyo, del martes 9: «Después le cuento». Lo que pasaba por ese teléfono lo leían ellos, y que iban a mover algo en el Brazo tenía una sola fuente posible, una teniente que acababa de irse por el andén sin darse vuelta. Le escribió lo que podía leer cualquiera, y lo mandó.
+Pedro abrió la conversación con Lucía. El último mensaje era suyo, del martes 9: «Después le cuento». Lo del Brazo no lo escribió: eso solo podía habérselo dicho la teniente. Le escribió lo que podía leer cualquiera, y lo mandó.
 
 > No vaya sola. Espéreme: llego el miércoles. P.
 
-A los pocos minutos el mensaje figuró como leído. Abajo no apareció nada. Mientras la pampa se oscurecía en la ventanilla, Pedro buscó en la página de la aerolínea el vuelo del martes. El último del día tenía un lugar, uno solo, y aterrizaba de noche en Bariloche. Sacó la billetera, apoyó la tarjeta en la rodilla y empezó a copiar el número.
+A los pocos minutos el mensaje figuró como leído. Abajo no apareció nada. Pedro buscó en la página de la aerolínea el vuelo del martes. El último del día tenía un solo lugar y aterrizaba de noche en Bariloche. Apoyó la tarjeta en la rodilla, copió el número en la pantalla y pagó.
 
 ## La boca de agua
 
@@ -5601,7 +5491,7 @@ Al pie del compresor corrían hombres. Se juntaban alrededor de algo amarillo ca
 
 Lo levantaron entre dos y lo sentaron en un cajón al lado del compresor. El hombre movió un brazo. Uno le dio de tomar de una botella, y otro le sacó el casco y se lo volvió a poner. El compresor arrancó otra vez, y el de la pala seguía sentado en el cajón, mirando para el agua.
 
-Había creído que era la muerte. Desde que empezaron los relojes pensaba que a un hombre de su edad la muerte se lo iba llevando de a poco, una tarde acá y una mañana allá, para que no se notara, y que los relojes nomás lo anotaban. Lo había escrito en una carta. Ahora un muchacho de casco se había quedado con la pala en el aire al pie de la misma ladera, y a los treinta años nadie se muere de a poco.
+Había creído que era la muerte. Ahora un muchacho de casco se había quedado con la pala en el aire al pie de la misma ladera, y a los treinta años nadie se muere de a poco.
 
 Dejó la taza en la mesada. Corrigió el reloj de la cocina con la uña, contra la radio. Fue al dormitorio y corrigió el de la mesa de luz, que él ponía a ojo a la noche y atrasaba menos. En el comedor abrió el vidrio del reloj de péndulo, el de su padre, que estaba en hora porque nadie lo tocaba, y le empujó el minutero igual, un pelo para adelante y otro para atrás, hasta dejarlo donde estaba.
 
@@ -5721,11 +5611,7 @@ Ya tarde, cuando él la creía dormida, ella habló desde el sillón.
 
 —Uno de los dos no estaba tirado. Estaba sentado contra algo grande. Recostado, como si hubiera esperado.
 
-—Era un muchacho —dijo él, sentado en la cama.
-
-—En su pueblo el mar se iba lejos —dijo Tomás—. Me lo contaba en el galpón, mientras.
-
-—Me pidió ayuda en alemán —dijo, agarrado con las dos manos al borde de la cama—. Yo me fui para atrás.
+—Era un muchacho —dijo Tomás, sentado en la cama, agarrado con las dos manos al borde—. En su pueblo el mar se iba lejos. Me lo contaba en el galpón, mientras. Me pidió ayuda en alemán. Yo me fui para atrás.
 
 —Mi padre dijo que yo no había visto nada. —Tomás soltó la cama—. Lo dejaron con la mano encima, señora. Encima de eso. Y la tierra.
 
@@ -5829,7 +5715,7 @@ Debajo de la visera el agua golpeaba hueco contra la roca. Tomás estaba en el u
 >
 > hoy lo enterramos.
 
-El 24 ella estaba en Bariloche. El titular le había aparecido arriba de la pantalla, «Encuentran sin vida a un joven en el Uritorco», y ella apagó el teléfono sin abrirlo. El jueves 25 fue al estudio de la defensora. La gerencia había agregado a la causa la nota del portal de Córdoba, «Según la física del Centro Atómico…», como uso del cargo. La defensora le pidió que no saliera de la provincia sin avisar al juzgado y que no hablara como física del Centro hasta el 4 de agosto, «que es cuando le van a preguntar por Córdoba». Lucía no le dijo adónde iba.
+El 24 ella estaba en Bariloche. El titular le había aparecido arriba de la pantalla, «Encuentran sin vida a un joven en el Uritorco», y ella apagó el teléfono sin abrirlo. El jueves 25 fue al estudio de la defensora. La gerencia había agregado a la causa la nota del portal de Córdoba, «Según la física del Centro Atómico…», como uso del cargo. La defensora le pidió que no saliera de la provincia sin avisar al juzgado y que no hablara como física del Centro hasta el 4 de agosto, «que es cuando le van a preguntar por Córdoba». Lucía dijo que sí y se guardó adónde iba.
 
 Contó los días que lo había tenido apagado. Miércoles 24, jueves, viernes, sábado, domingo, lunes: seis. El domingo a la noche lo había prendido una vez, para escribirle a Gastón, así que el domingo no contaba entero, y el martes no sabía si contarlo. Seis otra vez, o siete. Empezó de nuevo por el miércoles, despacio, y le sobró uno que no supo dónde estaba. La tercera vez la empezó en voz baja. En el viernes perdió por dónde iba.
 
@@ -5879,7 +5765,7 @@ Después sacó el reloj de su padre y lo abrió. Lucía puso el cronómetro al l
 
 El túnel tenía el ancho de sus hombros, y a los tres pasos el agua le llegó a las rodillas. Primero dolió. Después quemó, y después las piernas dejaron de avisarle nada. Iba con la linterna entre los dientes, y la bolsa y la manta enrollada en alto, una en cada mano. Más adelante el techo subía y el aire dejaba de moverse.
 
-La cámara tenía pocos metros por lado, y el vaho se le quedaba delante de la cara. Del lado del túnel el piso estaba bajo agua, quieta y negra en la luz. Al fondo había un banco de roca seco, medio metro más alto, y contra la pared del banco estaba el casco, sobre lo que quedaba de un cajón. Era gris, mate, más largo que un hombre acostado. Lucía le buscó la junta con la luz, por costumbre, y no la encontró.
+La cámara tenía pocos metros por lado, y el vaho se le quedaba delante de la cara. Del lado del túnel el piso estaba bajo agua, quieta y negra en la luz. Al fondo había un banco de roca seco, medio metro más alto, y contra la pared del banco estaba el casco, sobre lo que quedaba de un cajón. Era gris, mate, más largo que un hombre acostado. Lucía no le encontró la junta, aunque se la buscó con la luz, por costumbre.
 
 El cajón se había abierto en tablas sueltas. Encima tenía una lona podrida y un fleje oxidado, y en una tabla del costado seguía entero un rótulo de plantilla. Lo leyó letra por letra: «Muestras de mineral. Yacimiento Huemul (Mendoza)».
 
@@ -5887,9 +5773,9 @@ Al pie del casco, sobre el banco, había un hombre sentado contra la madera. Que
 
 Le temblaban las rodillas. Salió del agua por el lado opuesto al recostado y subió al banco. Se escurrió el pantalón con las dos manos, lo que pudo, y vació las botas. Una gotera daba en el borde del banco, al lado de una piedra con una veta blanca, y la alumbró para tenerla de referencia.
 
-Sacó el termómetro, estiró el brazo y apoyó la sonda en el metal. Con la otra mano apretó el cronómetro. El casco estaba más tibio que el aire. Leyó la cifra en voz alta, hacia el túnel, para que la oyera Tomás, como leía el número de un precinto.
+Sacó el termómetro, estiró el brazo y apoyó la sonda en el metal. Con la otra mano apretó el cronómetro. La cifra subió por encima de la del aire. Leyó la cifra en voz alta, hacia el túnel, para que la oyera Tomás, como leía el número de un precinto.
 
-Con la sonda todavía apoyada, a menos de un brazo, pensó en lo que iba a pedir. Si pedía a su padre entero, iba a tenerlo entero, y lo que viera iba a contestarle algo que ella había dicho en voz alta en 2003, delante de gente que tomaba nota. A los dieciséis había atendido el teléfono cuando llamaban del Balseiro preguntando por él, y había dicho que estaba descompuesto. A los veintidós había dicho otra cosa. Guardó el termómetro en el bolsillo. Abrió la mano y la puso a un palmo del casco. El calor le llegaba a la palma: los grados que acababa de leer. La luz de la linterna estaba en la pared de roca, sobre una mancha de humedad, y no se movía.
+Con la sonda todavía apoyada, a menos de un brazo, pensó en lo que iba a pedir. Si pedía a su padre entero, iba a tenerlo entero, y lo que viera iba a contestarle algo que ella había dicho en voz alta en 2003, delante de gente que tomaba nota. A los dieciséis había atendido el teléfono cuando llamaban del Balseiro preguntando por él, y había dicho que estaba descompuesto. A los veintidós había dicho otra cosa. Guardó el termómetro en el bolsillo. Abrió la mano y la puso a un palmo del casco. El calor le llegaba a la palma: los grados que acababa de leer. La luz de la linterna se quedó quieta en la pared de roca, sobre una mancha de humedad.
 
 Una mano le apretaba el hombro. Tomás estaba en el banco, al lado de ella, con el pantalón chorreando, y le miraba la cara. Al casco no. Parpadeó tarde, una sola vez.
 
@@ -5909,7 +5795,7 @@ La mano de Tomás seguía en el hombro. Cuando ella se movió, tardó en irse. �
 
 Lucía sacó la planilla y anotó la hora. La hora de Tomás la dejó como estaba. Guardó la hoja en la bolsa y puso la bolsa en el banco, lejos del agua.
 
-Apoyó la palma desnuda en el casco. Estaba tibio y liso, sin poro.
+Apoyó la palma desnuda en el casco. Estaba liso, sin poro.
 
 —Mi padre, entero —dijo en voz alta, con la linterna en la mano libre—. Y lo que pasó acá.
 
@@ -5917,7 +5803,7 @@ Una gota le cayó en la nuca y le corrió por el cuello, helada. Quiso que parar
 
 Después le cayó todo encima, de golpe. La cascada, pensó.
 
-Llegan de a uno. Un hombre de uniforme apoya la palma, la deja un minuto y la levanta, y detrás viene otro, con otra gorra y otra lámpara en la mano libre. Son muchos, más rápido de lo que ella puede contar. El corte de las chaquetas cambia de uno a otro, y cambia la luz que traen, de una llama que humea a una lámpara de pilas. Uno, antes de tocar, mide el largo del cajón con una cinta y anota algo en una libreta. Todos miran el casco. Ninguno mira a los del piso.
+Llegan de a uno. Un hombre de uniforme apoya la palma, la deja un minuto y la levanta, y detrás viene otro, con otra gorra y otra lámpara en la mano libre. Son muchos, más rápido de lo que ella puede contar. El corte de las chaquetas cambia de uno a otro, y cambia la luz que traen, de una llama que humea a una lámpara de pilas. Uno, antes de tocar, mide el largo del cajón con una cinta y anota algo en una libreta. Ninguno mira a los del piso. Todos miran el casco.
 
 Una de esas manos se queda más que las otras, y de adentro de ella sale algo que Lucía no pidió. Una playa de noche, con el mar lejos. El motor de una camioneta que se apaga. Una boca que desde adentro es la suya habla bajo, al oído de un muchacho sentado con un fusil en las rodillas:
 
@@ -5933,13 +5819,13 @@ Después llega un oficial joven. Lucía no le ve la cara ni un gesto que pueda g
 
 Es una voz pareja, educada, que baja al final.
 
-Lucía buscó entre las manos la de Osvaldo, la que le había firmado las dos tesis. La conocía de memoria, con la birome roja entre los dedos. No estaba.
+Lucía buscó entre las manos la de Osvaldo, la que le había firmado las dos tesis. La conocía de memoria, con la birome roja entre los dedos. Faltaba.
 
 Veinte años trabajando con instrumentos, y todos tenían un cero. Se medía el blanco, se restaba, se empezaba de nuevo, y lo de antes quedaba en un cuaderno que alguien podía tirar. Este no tenía cero y guardaba la primera lectura con la misma resolución que la última, sin descartar ninguna.
 
 Buscó el principio de la escala. Empezaba antes que ella y seguía después, y en algún renglón del medio estaba su padre.
 
-Lo encontró. Primero es un instante. Una sierra de laboratorio abre una piedra por una línea gris. La parte negra se suelta y le queda en los dedos, tibia. Al lado, en la mesada, hay un sobre con un rótulo viejo que dice «H-9». Los dedos son de él, y ella los siente desde adentro.
+Lo encontró. Primero es un instante. Una sierra de laboratorio abre una piedra por una línea gris. La parte negra se suelta y le queda en los dedos. Al lado, en la mesada, hay un sobre con un rótulo viejo que dice «H-9». Los dedos son de él, y ella los siente desde adentro.
 
 Después es de noche y él está solo. Hay una sola lámpara prendida, y debajo, dos cuadernos abiertos, uno al lado del otro. La caja de plomo está abierta. Al lado del cuaderno está la piedra partida, con la inclusión gris a la vista, y el sobre. Él apoya la mano desnuda sobre la astilla, y la mano no tiembla. Lucía lo sabe desde adentro de esa mano, que es más ancha que la suya y tiene una quemadura vieja en el nudillo del índice. Lo que él ve cuando se va es poco: una muchacha que dice nombres, una playa de noche.
 
@@ -5969,7 +5855,7 @@ El muchacho da un paso para atrás. Él se arrastra los dos metros hasta el casc
 
 Está. Oye todo y lo ve todo, con la mano encima, sin poder mover nada más que los párpados. Ve al muchacho del farol retroceder hasta que no hay más pared, tropezar con la punta del cajón y apoyar la mano en el casco. Alguien que está fuera de la luz baja, se la separa y se lo lleva.
 
-Los faroles se van. Queda la oscuridad, con el olor de la pólvora. Él está despierto, con la palma en el metal tibio y la herida que late, y arriba, en la boca de tierra, alguien trabaja. Palas. Pasan horas. Él cuenta las paladas y pierde la cuenta. Tiene sed y la voz no le sale. Después el trabajo de arriba para y empieza otra cosa.
+Los faroles se van. Queda la oscuridad, con el olor de la pólvora. Él está despierto, con la palma en el metal y la herida que late, y arriba, en la boca de tierra, alguien trabaja. Palas. Pasan horas. Él cuenta las paladas y pierde la cuenta. Tiene sed y la voz no le sale. Después el trabajo de arriba para y empieza otra cosa.
 
 Llega un golpe, y desde ese golpe no oye nada más. La ausencia lo toma ahí, con la mano encima, y lo que queda es el cuerpo. El frío le sube desde la roca. El corazón va más lento, y después más lento. La boca se le seca y no le importa. En algún momento está en el barro de su pueblo, con el mar lejos, y el mar vuelve, cada día un poco más tarde. La palma sigue contra el casco, y es lo único tibio que tiene.
 
@@ -6055,7 +5941,7 @@ Tomás dejó de remar. Del lado de su costa, abajo del cerro, la casa ardía ent
 
 > 12.7.26. Domingo, 23.40.
 >
-> Para el relevo. La cuota de Los Tilos la paga la familia, con recibo a nombre de mi padre. El caldo, los sábados, en la olla grande de mi madre. A la tarde, la silla vuelta hacia la ventana.
+> Para el relevo. La cuota de Los Tilos la paga la familia, con recibo a nombre de mi padre. Llevarle el caldo los sábados, en la olla grande de mi madre. A la tarde, ponerle la silla frente a la ventana.
 >
 > Si pregunta por el cabo, que le digan que está de guardia.
 
@@ -6591,7 +6477,7 @@ Pedro no sabía alemán. Las leyó bajo, letra por letra, y le salieron con la v
 
 > 28 de junio. 03.40. 26°14′S, 45°27′O. Viento SE, fuerza 5.
 >
-> El Doktor volvió a la 01.30, después de la inspección de anoche. Estuvo sentado en su litera sin hablar hasta las 03.00. Después me pidió subir a la torre a tomar aire. En la escala me dijo una fecha, 9.2.45, y que ese día él solo anotaba los tiempos. Lo repitió como quien da una posición. Desde la torre se tiró al agua por babor. Con esta mar no se lo volvió a ver.
+> El Doktor volvió a la 01.30, después de la inspección de anoche. Estuvo sentado en su litera sin hablar hasta las 03.00. Después me pidió subir a la torre a tomar aire. En la escala me dijo una fecha, 9.2.45, y que ese día él solo anotaba los tiempos. Desde la torre se tiró al agua por babor. Con esta mar no se lo volvió a ver.
 >
 > Yo le había dado paso en la escala.
 
@@ -6863,7 +6749,7 @@ Kreimer dio un paso hacia el escritorio. —Lucía. Eso no le sirve a nadie.
 
 —¿A mi papá también?
 
-Kreimer se sacó los anteojos y los limpió con el borde del pulóver, una lente y la otra. —Cuando yo entré al Centro, tu padre ya tenía la llave de la sala, y los sábados, cuando el pabellón quedaba vacío, nos dejaba a los nuevos mirarlo calibrar con una paciencia que después no encontré en nadie.
+—Cuando yo entré al Centro, tu padre ya tenía la llave de la sala, y los sábados, cuando el pabellón quedaba vacío, nos dejaba a los nuevos mirarlo calibrar con una paciencia que después no encontré en nadie.
 
 Lucía giró el cronómetro sobre el escritorio hasta dejarle la esfera de frente. Iba por los doce minutos.
 
@@ -6973,15 +6859,11 @@ Llegaron a julio pasada la medianoche. En la entrada de la noche de la costa, De
 
 —*Wer einen Mann sucht, sucht keine Kiste*. —Levantó la vista—. Lo dice el pasajero. En la torre, mirando la costa.
 
-Pedro se levantó, fue hasta el medio de la mesa y le pidió a Dekker las carbónicas con la mano abierta. Las fue poniendo en fila sobre el hule, por fecha, de izquierda a derecha. Iban de agosto de 1945 a diciembre de 1952, casi una por mes. Agosto de 1945, noviembre de 1949 y noviembre de 1952 tenían varias, a veces dos del mismo día. La última de noviembre decía «URGENTE» arriba, a máquina. Lucía levantó una de 1949 y leyó en voz alta el renglón del medio:
+Pedro se levantó, fue hasta el medio de la mesa y le pidió a Dekker las carbónicas con la mano abierta. Las fue poniendo en fila sobre el hule, por fecha, de izquierda a derecha. Iban de agosto de 1945 a diciembre de 1952. Agosto de 1945, noviembre de 1949 y noviembre de 1952 tenían varias. Lucía levantó una de 1949 y leyó en voz alta el renglón del medio:
 
 —«Un cajón del largo de un ataúd, o algo más, cruzó el lago de noche en lancha, sin luces, y seis hombres lo subieron a la casa de Inalco. Son los muebles del Führer».
 
-Gastón, que para todo lo del *Führer* tenía un chiste, se sirvió agua, se la tomó entera y señaló la fila con el vaso. —Pará. Que los avisos caigan cuando se mueve la caja puede querer decir que el que avisaba sabía cuándo se movía la caja, nada más, y eso no dice que el otro no viniera, porque en Bariloche te venden los folletos de Inalco en cada kiosco.
-
-—Malena tiene once avisos de estos con el año tapado —dijo Pedro—. Estos tienen el año.
-
-Volvió a su punta y escribió en otra servilleta, despacio, sin tachar. La trajo al medio y la puso a la cabeza de la fila, a la izquierda de la carbónica de agosto.
+Pedro volvió a su punta y escribió en otra servilleta, despacio, sin tachar. La trajo al medio y la puso a la cabeza de la fila, a la izquierda de la carbónica de agosto.
 
 > San Antonio Este, 18 de julio de 1945.
 
@@ -6989,7 +6871,7 @@ Volvió a su punta y escribió en otra servilleta, despacio, sin tachar. La traj
 
 > Vigía: Marinero Javier Freire
 
-Lucía copió la servilleta en la planilla, arriba de todo, antes de la primera fecha de MARINO, y al margen puso «J. F.». Gastón dejó el vaso.
+Lucía copió la servilleta en la planilla, arriba de todo, antes de la primera fecha de MARINO, y al margen puso «J. F.».
 
 —En junio salteé una porque no entendía una palabra —dijo Dekker—. Ahora la entiendo. Es un nombre.
 
@@ -6997,7 +6879,7 @@ Lucía copió la servilleta en la planilla, arriba de todo, antes de la primera 
 
 —Lüderitzbucht —repitió Dekker, con el dedo sobre la palabra—. Es en Namibia. Entonces era África del Sudoeste alemana.
 
-Lucía buscó en la planilla de mayo la hoja del domingo 17, la de Los Tilos. Al lado del renglón de la isla estaban su «dunas y niebla: no cuadra» y el «¿Huemul?» de junio. Tachó el «¿Huemul?» con una raya.
+Lucía buscó en la planilla de mayo la hoja del domingo 17, la de Los Tilos. Al lado del renglón de la isla estaban su «dunas y niebla: no cuadra» y el «¿Huemul?» de junio. Tachó el «¿Huemul?» con una raya. Al margen, en la letra apretada de la planilla, anotó: «Bahía: no del casco, del pasajero. Muestra lo que trae el que toca, no solo lo que pasó al lado».
 
 Hacia las cuatro Pedro se levantó, hizo café en la cafetera de filtro de Facundo y apagó la luz grande. Quedó la lámpara colgada sobre la mesa. Fue con la taza hasta la ventana, que tenía las esquinas blancas de helada.
 
@@ -7085,7 +6967,7 @@ Cerró la mano sobre la página. Del otro lado de la mesa, Gastón pasaba las fo
 
 > 3 de julio. 04.20. 35°05′S, 53°10′O. Viento O, fuerza 5.
 >
-> Anteanoche, a las 23.00, encontramos de pie en la cámara de popa, al lado del cajón, a uno de los que duermen allí. No lo pudimos despertar hasta la mañana. Desde que volvió tararea dormido, siempre la misma tonada, una que sube y baja despacio, y a veces dice palabras que nadie de a bordo entiende. Es de Kassel. No había visto el mar hasta que lo mandaron a Kiel. Despierto no sabe ninguna canción así.
+> Anteanoche, a las 23.00, encontramos de pie en la cámara de popa, al lado del cajón, a uno de los que duermen allí. No lo pudimos despertar hasta la mañana. Desde que volvió tararea dormido, siempre la misma tonada, y a veces dice palabras que nadie de a bordo entiende. Es de Kassel. Despierto no sabe ninguna canción así.
 >
 > El pasajero lo oyó desde su litera. Dijo que es «una canción de negros» y prohibió que se cante en este barco. Tuvo la luz prendida hasta el final de la guardia.
 
@@ -7135,9 +7017,7 @@ Contó la noche de noviembre de 1952 en orden, sin adornos, hasta la boca de la 
 
 —Al viejo lo mataron adentro —dijo Tomás—. El del sobretodo. El del castellano de diccionario.
 
-Malena levantó la vista de la carpeta.
-
-—¿En el cincuenta y dos? Acá dice que se fue en barco en el cuarenta y siete.
+—¿En el cincuenta y dos? —Malena levantó la vista de la carpeta—. Acá dice que se fue en barco en el cuarenta y siete.
 
 —Estaba ahí. Más al sur de lo que mira nadie. Acá abajo.
 
@@ -7159,9 +7039,7 @@ Entró la enfermera de la guardia del feriado, una muchacha de Zapala que le dec
 
 —Declare con el termómetro puesto, entonces.
 
-Se lo calzó debajo del brazo, le tocó la bolsa del suero con un dedo para ver cuánto quedaba y se fue diciendo que a las doce pasaba la sopa, que no se la dejara como ayer.
-
-Con el termómetro apretado, Tomás no podía levantar el brazo.
+Se lo calzó debajo del brazo, le tocó la bolsa del suero con un dedo para ver cuánto quedaba y se fue diciendo que a las doce pasaba la sopa, que no se la dejara como ayer. Con el termómetro apretado, Tomás no podía levantar el brazo.
 
 —Al alba, mi padre tenía las manos negras de tierra. Hasta acá. —Se marcó la muñeca con la otra mano, y después la frente, arriba de la ceja—. Y una raspadura acá, fresca, con la sangre todavía brillando. Nunca le pregunté de qué.
 
@@ -7169,9 +7047,7 @@ Se calló. Malena tampoco dijo nada. Por el pasillo pasó alguien arrastrando un
 
 —La cueva está debajo de la ladera de enfrente de mi casa —dijo Tomás—, a la altura del agua. Se entra por abajo de una piedra grande, cuando el lago está bajo. Los dos alemanes siguen adentro. Eso es lo que usted vino a buscar, y ya está dicho.
 
-Malena sacó del bolso una tableta, la prendió y se la puso sobre la frazada, encima de las rodillas.
-
-—Esto lo fotografió mi papá en un archivo de la Marina —dijo—. Son apellidos y fechas. ¿Le dice algo algún apellido?
+Malena sacó del bolso una tableta, la prendió y se la puso sobre la frazada, encima de las rodillas. —Esto lo fotografió mi papá en un archivo de la Marina —dijo—. Son apellidos y fechas. ¿Le dice algo algún apellido?
 
 Era una hoja larga, escrita a máquina en tiempos distintos: se notaba en la tinta, más negra en unos renglones que en otros. A la izquierda, apellidos. Tomás los leyó con los anteojos que ella le alcanzó, de arriba abajo, y ninguno le dijo nada. Eran apellidos de oficiales, de los que se escriben con una zeta o con dos erres.
 
@@ -7187,9 +7063,7 @@ A la derecha estaban las fechas, con día, mes y año. Eran todas de mayo. Tomá
 
 —Búsquele el día a una. La que quiera.
 
-Malena se inclinó sobre la tableta, eligió una con el dedo y la buscó en el calendario del teléfono, con el cable puesto.
-
-—Domingo.
+Malena se inclinó sobre la tableta, eligió una con el dedo y la buscó en el calendario del teléfono, con el cable puesto. —Domingo.
 
 —Busque otra.
 
@@ -7217,7 +7091,7 @@ Lo dijo despacio. Malena tocó la pantalla del teléfono para ver si seguía gra
 
 La sopa llegó a las doce y se la llevaron fría. Tomás no durmió la siesta.
 
-En el bote, la señora le había dicho que lo había visto, que él tenía dieciséis. Él había seguido remando y no le había contestado. Ahora, sin remos en las manos, la frase le volvía entera, y detrás de la frase una cuenta de lanchero: si ella lo había visto, el muchacho seguía allá abajo. Seguía con el farol en la mano y el pie para atrás, y daba ese paso siempre igual. Tomás había tenido setenta y tres años para hacerse viejo y callarse en el almacén. El muchacho no había tenido ni un día. Iba a seguir así cuando a él lo enterraran en el cementerio del pueblo, y el alemán joven iba a seguir pidiendo lo mismo, en su idioma, delante de cualquiera que quisiera mirar. En el año de la ceniza, el pueblo se había despertado gris y cada cosa había quedado con su forma: la bicicleta contra el alambrado, el balde boca abajo. Lo de la cueva guardaba igual, y de cada uno guardaba también la culpa. Un juez perdona o condena, y después se cansa, o se muere. Lo de la cueva no se cansaba.
+En el bote, la señora le había dicho que lo había visto, que él tenía dieciséis. Él había seguido remando y no le había contestado. Ahora, sin remos en las manos, la frase le volvía entera, y detrás de la frase una cuenta de lanchero: si ella lo había visto, el muchacho seguía allá abajo. Seguía con el farol en la mano y el pie para atrás, y daba ese paso siempre igual. Tomás había tenido setenta y tres años para hacerse viejo y callarse en el almacén. El muchacho no había tenido ni un día. Iba a seguir así cuando a él lo enterraran en el cementerio del pueblo, y el alemán joven iba a seguir pidiendo lo mismo, en su idioma, delante de cualquiera que quisiera mirar. En el año de la ceniza, el pueblo se había despertado gris y cada cosa había quedado con su forma: la bicicleta contra el alambrado, el balde boca abajo. Lo de la cueva guardaba igual, y de cada uno guardaba también la culpa. Un juez perdona o condena, y después se cansa, o se muere.
 
 Por el pasillo vinieron unos zapatos de suela a la hora en que abrían las visitas, ni antes ni después. Tomás los conocía del ruido que hacían en el ripio de la huella.
 
@@ -7233,7 +7107,7 @@ Se acercó a la cama y le dio la mano con las dos, la izquierda encima, cuidánd
 
 —En un pueblo se sabe todo. Usted me lo enseñó.
 
-Salió al pasillo y volvió con la enfermera, a la que ya le había preguntado el nombre. Ella traía un termo de agua caliente y dos vasos de plástico del carrito. El visitante le dio las gracias llamándola Romina, sacó del bolsillo del saco dos saquitos de té, los puso en los vasos y sirvió él. Dejó un vaso en la mesa de luz, al alcance de Tomás, y se sentó con el otro en la silla de la ventana. Desde esa silla no se veía el lago. Se veía la calle y dos autos con patente de afuera, estacionados para el fin de semana largo.
+Salió al pasillo y volvió con la enfermera, a la que ya le había preguntado el nombre. Ella traía un termo de agua caliente y dos vasos de plástico del carrito. El visitante le dio las gracias llamándola Romina, sacó del bolsillo del saco dos saquitos de té, los puso en los vasos y sirvió él. Dejó un vaso en la mesa de luz, al alcance de Tomás, y se sentó con el otro en la silla de la ventana. Desde esa silla se veía la calle y dos autos con patente de afuera, estacionados para el fin de semana largo.
 
 —¿Y la Chola?
 
@@ -7259,9 +7133,7 @@ Sopló el té. Tomás tomó un sorbo del suyo. Estaba flojo, de saquito, y quema
 
 —Nada. No hay nada que firmar ni nada que decir. Esa es la ventaja.
 
-Tomó un sorbo y dejó el vaso sobre la rodilla, derecho.
-
-—Usted le hizo un servicio a la Patria, don Tomás. Setenta años sin abrir la boca. Hay generales que no pueden decir lo mismo. La llave se la traigo yo el lunes, en mano. El vecino es buena gente, pero tiene la casa llena de redes y una sola estufa.
+Tomó un sorbo y dejó el vaso sobre la rodilla, derecho. —Usted le hizo un servicio a la Patria, don Tomás. Setenta años sin abrir la boca. Hay generales que no pueden decir lo mismo. La llave se la traigo yo el lunes, en mano. El vecino es buena gente, pero tiene la casa llena de redes y una sola estufa.
 
 —¿Y usted cómo sabe cuántas estufas tiene el vecino?
 
@@ -7271,9 +7143,7 @@ Le tocaba preguntar qué tenía la casa de malo, o dar las gracias y decir que l
 
 —La de allá la levantó mi padre —dijo—. Con alerce. Sin un plano.
 
-El vaso del visitante ya no humeaba.
-
-—Su padre conocía el lago mejor que nadie.
+El vaso del visitante ya no humeaba. —Su padre conocía el lago mejor que nadie.
 
 Tomás tenía el vaso a mitad de camino. Un hombre que conoce el lago no se ahoga un día de lago quieto. Lo pensó con las palabras del pueblo, las mismas que él había dicho toda la vida en el almacén y en la panadería para que nadie preguntara, y esta vez le llegaron dadas vuelta. La mano izquierda se le fue a la falda, al hueco de la frazada donde tendría que haber estado la gata, y encontró la rodilla.
 
@@ -7283,9 +7153,7 @@ Dejó el vaso en la mesa de luz.
 
 —No.
 
-El visitante bajó la voz.
-
-—Usted siempre supo cuándo irse, don Tomás. En el 52 también.
+El visitante bajó la voz. —Usted siempre supo cuándo irse, don Tomás. En el 52 también.
 
 Eso no se lo había contado a nadie antes de esa mañana, ni a su padre. La señora lo había visto en la cueva, setenta y tres años tarde, y en el bote no le había dicho más que eso. El visitante tenía el vaso en las dos manos y ahora, en vez de la calle, lo miraba a él.
 
@@ -7301,7 +7169,7 @@ No hizo falta. Las agujas del de su padre iban con las de la pared, minuto por m
 
 Se quedó mirándolo con la tapa abierta hasta que entró la enfermera de la noche a cambiarle la bolsa del suero. Pasó la noche despierto.
 
-Lo de la mañana estaba grabado con su nombre y el de su padre, y al padre lo había dejado en la playa, al alba, con las manos negras y la frente raspada. Ahí lo había dejado también el pueblo, y él con el pueblo. Faltaba el resto, y el resto se lo había dicho el visitante mirando la calle. Cuando la ventana se puso gris ya sabía qué iba a pedir y a quién.
+Lo de la mañana estaba grabado con su nombre y el de su padre, y al padre lo había dejado en la playa, al alba, con las manos negras y la frente raspada. Ahí lo había dejado también el pueblo. Faltaba el resto, y el resto se lo había dicho el visitante mirando la calle. Cuando la ventana se puso gris ya sabía qué iba a pedir y a quién.
 
 A la mañana, la de Zapala vino a juntar las cosas de la mesa de luz. Se llevó el vaso de él e iba a llevarse también el otro, el que tenía el saquito adentro.
 
@@ -7315,23 +7183,15 @@ Lo dejó y le trajo, a cambio, el teléfono de la enfermería, porque él lo hab
 
 —Lo del cincuenta y dos lo dije una sola vez, ayer, en su teléfono, y a la tarde el visitante lo sabía —dijo—. Grabe una cosa más.
 
-Del otro lado, Malena dijo que le diera un segundo. Después dijo:
-
-—Ya.
+Del otro lado, Malena dijo que le diera un segundo. —Ya —dijo.
 
 —Mi padre se ahogó.
 
-Por el pasillo pasó el carro del desayuno, con las tazas que golpeaban unas contra otras en la bandeja de abajo.
+Por el pasillo pasó el carro del desayuno, con las tazas que golpeaban unas contra otras en la bandeja de abajo. —Mi padre se ahogó en el 53. Un día.
 
-—Mi padre se ahogó en el 53. Un día.
+Una tos larga, contra el tubo, y la respiración que volvía de a poco, con un silbido. —Mi padre se ahogó en el 53. Un día de lago.
 
-Una tos larga, contra el tubo, y la respiración que volvía de a poco, con un silbido.
-
-—Mi padre se ahogó en el 53. Un día de lago.
-
-Del lado de Malena, una puerta que se cerraba. Ella no dijo nada.
-
-—Mi padre no se ahogó. Conocía el lago mejor que nadie: me lo dijo ayer el visitante de mayo, sentado en la silla de la ventana. Lo mataron los que mandan al visitante.
+Del lado de Malena se cerró una puerta. —Mi padre no se ahogó. Conocía el lago mejor que nadie: me lo dijo ayer el visitante de mayo, sentado en la silla de la ventana. Lo mataron los que mandan al visitante.
 
 —Está grabado —dijo Malena del otro lado.
 
@@ -7343,13 +7203,9 @@ Del lado de Malena, una puerta que se cerraba. Ella no dijo nada.
 
 El médico pasó a media mañana, le escuchó la espalda con el aparato frío y le dijo que el lunes se iba, a lo del vecino del bote, que ya había llamado para saber a qué hora. Tomás le preguntó si la gata podía dormir en la cama. El médico dijo que eso no era cosa del hospital.
 
-Llegaron pasado el mediodía. Habían hecho juntos el camino desde Bariloche en el auto de la señora, y por cómo entraron, sin cederse la puerta, no se habían dicho una palabra en todo el camino. El marino traía un bolso de viaje colgado del hombro. Malena estaba desde temprano en la silla de la ventana, con la computadora en las rodillas y el teléfono enchufado en la cabecera, pasando en limpio lo de la mañana. Siguió escribiendo. El marino la miró trabajar desde la puerta antes de entrar.
+Llegaron pasado el mediodía. Habían hecho juntos el camino desde Bariloche en el auto de la señora, y por cómo entraron, sin cederse la puerta, no se habían dicho una palabra en todo el camino. El marino traía un bolso de viaje colgado del hombro. Malena estaba desde temprano en la silla de la ventana, con la computadora en las rodillas y el teléfono enchufado en la cabecera, pasando en limpio lo de la mañana. Siguió escribiendo. El marino la miró trabajar desde la puerta antes de entrar. Ninguno se sentó: la señora quedó del lado del suero, y el marino del lado de la cama vacía.
 
-La señora quedó del lado del suero, y el marino del lado de la cama vacía. Ninguno se sentó.
-
-—Le dije que no —dijo Tomás, al techo.
-
-Nadie le preguntó a quién.
+—Le dije que no —dijo Tomás, al techo. Nadie le preguntó a quién.
 
 —¿Quedó grabado? —le dijo la señora a Malena.
 
@@ -7357,9 +7213,7 @@ Nadie le preguntó a quién.
 
 —¿Cuánto aguanta un hombre de sesenta y cuatro en el agua a cinco grados, quieto? —dijo el marino.
 
-La señora sacó del bolsillo una hoja cuadriculada, doblada, llena de números chicos escritos a mano, y la abrió sobre la frazada, a la altura de las rodillas de Tomás. Al marino no lo miró.
-
-—Un kilo, un minuto, con la astilla: veinticinco minutos, en mayo. Haga la cuenta.
+Sin mirar al marino, la señora sacó del bolsillo una hoja cuadriculada doblada, llena de números chicos escritos a mano, y la abrió sobre la frazada a la altura de las rodillas de Tomás. —Un kilo, un minuto, con la astilla: veinticinco minutos, en mayo. Haga la cuenta.
 
 —Ya la hice —dijo el marino.
 
@@ -7369,9 +7223,7 @@ La señora lo dijo alto, y la de Zapala se asomó desde el pasillo. Tomás los o
 
 Volvió a doblar la hoja y se la guardó. Le apretó a Tomás el pie por encima de la frazada, una vez, y salió. Dijo desde el pasillo que esperaba en el auto.
 
-El marino siguió al pie de la cama, con el bolso en el hombro.
-
-—Don Tomás —dijo—. Lo de su casa. Yo fui al Brazo en junio, a su cocina, y por mi teléfono supieron lo de la carta.
+El marino siguió al pie de la cama, con el bolso en el hombro. —Don Tomás —dijo—. Lo de su casa. Yo fui al Brazo en junio, a su cocina, y por mi teléfono supieron lo de la carta.
 
 Tomás sacó de abajo de la almohada el reloj de su padre. Lo abrió, miró las agujas y miró el reloj de arriba de la puerta.
 
@@ -7387,7 +7239,7 @@ Miró el vaso de plástico del visitante, en la mesa de luz, con el té frío ha
 
 > 4 de julio. 21.30. 38°40′S, 56°20′O. Viento SO, fuerza 6.
 >
-> El pasajero pidió un hombre que baje con la carga y se quede con ella en tierra. Se ofreció Brandt, marinero, 19 años. Desde la noche del aparejo duerme sentado en el pasillo de proa y no entra a la cámara de popa ni a buscar su ropa; la ropa se la llevo yo. Le pregunté si sabía lo que pedía. Dijo que sí: quedarse con el cajón y con el pasajero hasta que alguien los venga a buscar. Le dije que puede ser que no venga nadie. Dijo que mejor. Desde que se ofreció viene a la mesa de cartas en cada guardia a preguntar cuántas millas faltan.
+> El pasajero pidió un hombre que baje con la carga y se quede con ella en tierra. Se ofreció Brandt, marinero, 19 años. Desde la noche del aparejo duerme sentado en el pasillo de proa y no entra a la cámara de popa ni a buscar su ropa; la ropa se la llevo yo. Le pregunté si sabía lo que pedía. Dijo que sí. Le dije que puede ser que no venga nadie. Dijo que mejor. Desde que se ofreció viene a la mesa de cartas en cada guardia a preguntar cuántas millas faltan.
 >
 > El pasajero quiso su nombre por escrito, para los papeles de tierra. Lo anoto también aquí, entero: Werner Brandt.
 
@@ -7411,13 +7263,13 @@ Le contó lo que Javier había firmado en 1945, a los dieciocho, sin leerlo: un 
 
 —«Caja personal: recibo; pañuelo con piedra negra. Se deja» —leyó Pedro—. Le abrieron la caja el año que se retiró y se la cerraron. Para ver a quién se la mostraba.
 
-—Se observa y no se toca —dijo ella—. Es el procedimiento.
+—Se observa y no se toca —dijo ella—. Es el procedimiento. La piedra de su padre tiene la misma anotación desde mayo, desde que uno de los nuestros le agarró la muñeca a la doctora en un estacionamiento y volvió media hora después preguntando por una mujer. Desde entonces, se observa.
 
 —Él la bajaba del ropero una vez por año, se encerraba solo un rato y salía sin hablar. La volvía a subir sin abrirla delante de nadie. Durante cincuenta años. Yo creía que era por mi madre.
 
 —¿Y con el que se toca —dijo Pedro—, cuál es el procedimiento?
 
-Le estiró el teléfono con el audio de Tomás. Ella lo oyó entero y lo bajó con la boca apretada.
+Le estiró el teléfono con el audio de Tomás. Ella lo oyó entero y lo bajó.
 
 —El del Brazo, el de enfrente de la ladera —dijo—. La orden de clausura me la dieron el martes para escanear. Dice que, si queda expuesto, se aplica el procedimiento de 1953: tres cargas en el túnel. Qué queda abajo no lo dice, y eso lo decide el que la ejecuta, que no voy a ser yo.
 
@@ -7483,7 +7335,7 @@ Rosa los vio entrar. Le sacó a Pedro la olla envuelta en el repasador, la acomo
 
 Se llevó la olla a la cocina. Cuando volvió, la teniente ya iba adelante por el pasillo, y Rosa le habló a Pedro más bajo, al pasar:
 
-—Por lo otro no vino nadie. Ningún señor. —Señaló con el mentón la espalda de la teniente—. En la pieza, una visita sola, mi hijo. Lo dice la médica.
+—Por lo otro no vino nadie. Ningún señor. —señaló con el mentón la espalda de la teniente—. En la pieza, una visita sola, mi hijo. Lo dice la médica.
 
 —Se queda en la puerta.
 
@@ -7563,9 +7415,13 @@ Ella apagó el teléfono y los cantos se cortaron.
 
 A la noche, en el departamento, Pedro apagó la luz de la cocina y se sentó a la mesa de la ventana, sobre el puerto. Sacó el block y escribió a mano una nota de servicio, con la fecha y la hora arriba. Empezaba «Para el relevo». La dejó sin firmar, debajo del sobre de papel madera.
 
-El teléfono se iluminó sobre la mesa. Era Malena: «Mañana sigo con lo del padre de Tomás. Con el chofer del 96, también». Pensó en pedirle un día. Escribió:
+El teléfono se iluminó sobre la mesa. Era Malena:
 
-«Seguí».
+> mañana sigo con lo del padre de tomás. con el chofer del 96, también
+
+Pensó en pedirle un día. Escribió:
+
+> seguí
 
 * * *
 
@@ -7645,7 +7501,7 @@ La jueza tocó el margen del papel cuadriculado y se volvió a la computadora.
 
 —No.
 
-—Como testigo no lo necesita. Si lo cita la fiscalía, sí. —Dejó que la secretaria terminara la línea—. ¿Va a declarar?
+—Como testigo no lo necesita. Si lo cita la fiscalía, sí. —dejó que la secretaria terminara la línea—. ¿Va a declarar?
 
 —Voy a declarar —dijo Pedro, y abrió el sobre de papel madera.
 
@@ -7699,7 +7555,7 @@ Pedro firmó despacio, con la firma derecha, y la miró un segundo antes de solt
 
 > 6 de julio. En el bote, antes de bajar.
 >
-> En el agua nos espera un solo hombre. Es un marinero argentino, joven, de la edad de Brandt o menos. Está metido hasta las rodillas, con un farol prendido, y sostiene el cabo de la borda para que la resaca no nos lleve de costado. Brandt saltó primero, se le aflojaron las piernas y se agarró del hombro. El muchacho no se movió. Brandt le pidió un cigarrillo por señas, y el muchacho gastó dos fósforos para darle fuego.
+> En el agua nos esperaba un solo hombre. Es un marinero de los de tierra, de la edad de Brandt o menos. Está metido hasta las rodillas, con un farol prendido, y sostiene el cabo de la borda para que la resaca no nos lleve de costado. Brandt saltó primero, se le aflojaron las piernas y se agarró del hombro. El muchacho no se movió. Brandt le pidió un cigarrillo por señas, y el muchacho gastó dos fósforos para darle fuego.
 
 «Mayo. Puerta de la cocina. Péndulo, 1 kg. Astilla en la palma: 1 min. Ausencia: 25 min.» Y al final de la fila, en lápiz, sin encabezado: «1 min. ¿Más?».
 
@@ -7713,9 +7569,9 @@ Volvió por los tobillos, que tenía helados. La estufa había bajado a brasas y
 
 Primero dudó del cronómetro. Lo puso contra la radio, que dio las once con un pitido, y no atrasaba. La repetición la dejó para la tarde.
 
-Volvió a la fila de mayo: la misma puerta, el mismo kilo. En dos meses el campo de Bariloche no se había movido nada que un kilo de plomo pudiera notar, y la astilla le cobraba menos. Tachó la flecha que iba del campo al costo. Al campo le dejó la fuerza, en una columna aparte, y en el margen escribió: «costo ∝ 1/uso». En la hoja de Capilla, en junio, había anotado «¿se despierta con el uso?». Le borró los signos de pregunta.
+Volvió a la fila de mayo: la misma puerta, el mismo kilo, y la astilla le cobraba menos. En el margen escribió: «costo ∝ 1/uso». En la hoja de Capilla, a «¿se despierta con el uso?», le borró los signos de pregunta.
 
-Dos hojas más atrás estaba el renglón de la galería, con la barra torcida: «2 h / 5 h. ¿÷10? ¿menos despierto?». Había dividido por diez, como si el núcleo estuviera tan gastado de uso como la piedra de Capilla. Tachó el diez y puso un cuatro. La cuenta dio cinco horas, las que había pagado. A la columna de la derecha le puso título con birome, encima del lápiz: «Cuánto aguanta una mano».
+El renglón de la galería decía «2 h / 5 h. ¿÷10? ¿menos despierto?». Tachó el diez y puso un cuatro. La cuenta dio cinco horas, las que había pagado. A la columna de la derecha le puso título con birome: «Cuánto aguanta una mano».
 
 De la carpeta gris sacó el sobre de S-114. La letra de su padre seguía ahí, a lápiz: «11/97. Ir: 0,62? no cierra. R. E.». Debajo, con el mismo lápiz, escribió: «7/26. 0,62: promedio, sin capas. Capas: 0,731. Cierra. L. E.». Sopló el polvo de grafito y metió el sobre en la carpeta.
 
@@ -7889,7 +7745,7 @@ Entró. Pedro había corrido la planilla hasta su lado de la mesa.
 
 Lucía agarró la birome. Se le fue de los dedos y rodó hasta el borde de la planilla. Pedro la levantó y esperó con la punta sobre el renglón.
 
-—Usted, quince —dijo ella—. Yo, veinte. La taza, cero.
+—Usted, quince —dijo ella—. Dieciséis menos el minuto que la sostuvo. Yo, veinte: veintitrés menos mis tres. La taza, cero.
 
 Pedro escribió despacio, con letra grande y derecha: «P. F.: 15. L. E.: 20. Taza: 0 cm».
 
@@ -8071,7 +7927,7 @@ La casa del vecino tenía la cocina hacia el Brazo. Tomás estaba en una silla j
 
 —Se quedó con la cuenta.
 
-Tomás miró el cielo por la ventana, sobre los cerros.
+Por la ventana, sobre los cerros, no había una nube.
 
 —Hoy va a estar limpio, como anoche. Las otras noches, con las nubes, esa gente trabajaba tranquila.
 
@@ -8107,7 +7963,7 @@ Pedro estaba con los prismáticos en una lámpara que bajaba entre los troncos.
 
 * * *
 
-El domingo, a media mañana, la camioneta de Gendarmería dejó el portón y subió por la huella. Al rato apareció arriba, chica, en el claro del lote, y dos hombres de verde caminaron hasta la boca de tierra. La camioneta bajó antes de que el vecino terminara la segunda pava. Nadie llamó.
+El domingo, a media mañana, la camioneta de Gendarmería dejó el portón y subió por la huella. Al rato apareció arriba, chica, en el claro del lote, y dos hombres de verde caminaron hasta la boca de tierra. La camioneta bajó antes de que el vecino terminara la segunda pava.
 
 Al mediodía oyeron el helicóptero antes de verlo, rebotado en las laderas. Apareció sobre el agua, bajo, cruzó hacia el fondo del Brazo y volvió por encima de la playa de la galería con la nariz gacha.
 
@@ -8119,7 +7975,7 @@ Pedro levantó los remos y los prismáticos. En la lancha más cercana, un hombr
 
 La otra lancha andaba al paso, pegada a la playa de la galería. Llevaba un caño atado a la borda, con la punta hundida, y arriba un mástil corto con una antena. Un hombre sentado a popa miraba una tableta sobre las rodillas. La lancha recorría la orilla hasta el final de la playa, viraba y volvía por una línea apenas más afuera, siempre cerca de las piedras.
 
-Más afuera, sobre lo hondo, estaban las boyas naranjas del estudio de la Custodia. La lancha de la sonda no se les acercaba. Las boyas marcaban la fosa, donde la Custodia pensaba dejarlo para siempre. La lancha medía donde la costa caía hasta lo que alcanza un vehículo de fondo, y no más abajo. El americano medía la orilla. Pedro siguió con los ojos la línea de la lancha y la de las boyas, una contra otra, y no le encontró la razón.
+Más afuera, sobre lo hondo, estaban las boyas naranjas del estudio de la Custodia. La lancha de la sonda no se les acercaba. Las boyas marcaban la fosa, donde la Custodia pensaba dejarlo para siempre. La lancha medía donde la costa caía hasta lo que alcanza un vehículo de fondo, y no más abajo. El americano medía la orilla. Pedro puso la línea de la lancha contra la de las boyas y no le encontró la razón.
 
 —Acá es hondo enseguida —dijo Tomás, mirando por la borda.
 
@@ -8131,7 +7987,7 @@ Pedro quiso arrimarse para ver cómo caía la costa al pie de la playa. Tomás m
 
 —De día nos ven desde la boca. —Tomás no le soltó la caña—. A la noche lo llevo yo.
 
-De vuelta en la casa, Pedro llamó a Lucía y le dictó en partes cortas, y ella repitió cada una para anotarla: de noche trabajaban en la boca de tierra con lámparas de cabeza, y de día la cerraban; el americano de la barranca tenía dos lanchas en una caleta del Brazo, y una pasaba una sonda a un largo de bote de la orilla, no sobre las boyas; el helicóptero era de ellos. Iban a cargar en la playa. Lucía tardó en repetir eso último.
+De vuelta en la casa, Pedro llamó a Lucía y le dictó en partes cortas, y ella repitió cada una para anotarla: de noche trabajaban en la boca de tierra con lámparas de cabeza, y de día la cerraban; el americano de la barranca tenía dos lanchas en una caleta del Brazo, y una pasaba una sonda a un largo de bote de la orilla, no sobre las boyas. Iban a cargar en la playa. Lucía tardó en repetir eso último.
 
 —El plan la descartaba.
 
@@ -8151,7 +8007,7 @@ Tomás dejó la Chola en la silla y descolgó del clavo la campera del vecino.
 
 —Ese ya no mira para acá, fíjese. Vamos.
 
-Bajaron al bote sin linterna. Pedro remó despacio, sin golpear el agua, y Tomás llevaba la caña de memoria, pegado a la costa negra. La única luz era la de la nieve en los cerros. Cuando cruzaron, la ladera se les vino encima por partes: arriba, la lámpara quieta en la boca; al pie, una franja angosta de canto rodado; después la playa de la galería, y a dos pasos del agua la costa que se iba a lo hondo.
+Bajaron al bote sin linterna. Pedro remó despacio, sin golpear el agua, y Tomás llevaba la caña de memoria, pegado a la costa negra. La única luz era la de la nieve en los cerros. Cuando cruzaron, la ladera se les vino encima por partes: arriba, la lámpara quieta en la boca; al pie, una franja angosta de canto rodado que a dos pasos del agua se iba a lo hondo.
 
 Tomás arrimó de costado y abrió la tapa del reloj de su padre.
 
@@ -8159,7 +8015,7 @@ Tomás arrimó de costado y abrió la tapa del reloj de su padre.
 
 Pedro dejó la campera en el banco y bajó por la borda. El agua le llegó a las rodillas, más fría que la de la escollera en agosto. Caminó por la franja tanteando con las botas. Las piedras eran redondas y se le iban de abajo de la suela; un paso más afuera, el fondo dejaba de estar. Ahí iba a apoyar la rampa: de una esquina, sobre piedra que rodaba, con la popa colgada sobre nada.
 
-Levantó la vista hacia la boca. De ahí a las piedras bajaba derecho entre los coihues una franja clara, de tierra suelta y raíces cortadas al ras. Por ahí, con eslingas y un malacate arriba. Pedro recorrió la franja con el casco en la cabeza, el casco contra la pared de la cámara, como se lo había contado Lucía, y buscó dónde iba a frenar si se les soltaba.
+Arriba estaba la boca. De ahí a las piedras bajaba derecho entre los coihues una franja clara, de tierra suelta y raíces cortadas al ras. Por ahí, con eslingas y un malacate arriba. Pedro recorrió la franja con el casco en la cabeza, el casco contra la pared de la cámara, como se lo había contado Lucía, y buscó dónde iba a frenar si se les soltaba.
 
 Tenía la mano de Tomás en el brazo.
 
@@ -8251,7 +8107,7 @@ Miró lo que quedaba de la casa, la nieve lisa sobre la ceniza y la caja del rel
 
 —No —dijo Pedro.
 
-Olaciregui siguió con la voz del Centro Naval, la de pedir té.
+Olaciregui habló con la voz del Centro Naval, la de pedir té.
 
 —Llamaste a tu jueza. Llamala de nuevo. Prefectura le pidió buzos a la Armada para el jueves. Y anoche te vieron en el agua con don Tomás, al pie de la ladera.
 
@@ -8289,7 +8145,7 @@ Al timón, el de los guantes arrimó la lancha contra los pilotes. Olaciregui pu
 >
 > Pedido: guardar.
 >
-> Contenido: nombres, uno detrás de otro, cada uno con la edad y el pueblo. En polaco, en ídish, en húngaro, en alemán.
+> Contenido: nombres, uno detrás de otro, cada uno con la edad y el pueblo. En polaco, ídish, húngaro y alemán.
 >
 > Duración del pedido y costo: no constan.
 >
@@ -8339,15 +8195,7 @@ Nadia dejó el tensiómetro sobre la mochila.
 
 —Y nadie toca —dijo Nadia.
 
-—Una por cabeza —dijo Facundo—, y dos a los flacos.
-
-—Una abajo y una arriba —dijo Nadia.
-
-Facundo la miró de arriba abajo. Era la más flaca de la sala. Se metió en la cocina y volvió con la pila de cartones de las cajas de trucha, y se la dejó a los pies.
-
-—Abajo, esto. Arriba, lo tuyo.
-
-Volvió a la cocina. Nadia se arrodilló entre las filas y empezó a separar las mantas de a dos, una para cada cartón. Lucía se agachó del otro lado de la fila.
+Facundo trajo de la cocina la pila de cartones de las cajas de trucha, se la dejó a Nadia a los pies y volvió adentro. Nadia se arrodilló entre las filas y empezó a separar las mantas de a dos, una para cada cartón. Lucía se agachó del otro lado de la fila.
 
 —La pregunta del papel de Julián era mía —dijo.
 
@@ -8385,7 +8233,7 @@ Salió al patio. Por la puerta abierta entró el humo del ahumadero.
 
 * * *
 
-Gastón la llevó hasta Muelle de Piedra en su auto, con la estación magnética en el baúl. Al mediodía la caravana seguía en la banquina, antes del retén, con tres autos menos que el sábado. La requisa auto por auto y dos choferes sin las horas de descanso la habían dejado tres días del lado de acá del cartel de Gendarmería. Los colectivos tenían cadenas en las ruedas. Por el otro carril pasaban despacio los autos de las vacaciones de invierno, con los esquíes en el techo, y desde las ventanillas sacaban fotos a la gente que rezaba en la banquina, de rodillas sobre bolsas de nailon.
+Gastón la llevó hasta Muelle de Piedra en su auto, con la estación magnética en el baúl. Al mediodía la caravana seguía en la banquina, antes del retén, con tres autos menos que el sábado. La requisa auto por auto y dos choferes sin las horas de descanso la habían dejado tres días del lado de acá del cartel de Gendarmería. Los colectivos tenían cadenas en las ruedas.
 
 Ismael la esperaba al pie del primer colectivo, con la campera de jean sobre la túnica. Dos pasos detrás estaba Funes, con la mochila puesta, contando con el dedo a los hombres que tomaban mate junto a dos camionetas.
 
@@ -8447,15 +8295,7 @@ Lucía subió al primer colectivo. Adentro olía a ropa húmeda y a sopa de sobr
 
 La mujer bajó la mano y la apoyó en el respaldo de adelante. Dos muchachos del fondo juntaron sus bolsos, pasaron al lado de Lucía sin mirarla y cruzaron la ruta a hacer dedo para el lado de Bariloche. Ismael los vio irse desde la puerta.
 
-Cuando Lucía bajó, el jefe del retén venía por la banquina hacia el colectivo. Era un suboficial con la libreta de requisas abierta.
-
-—¿Quién responde por los micros?
-
-—Nosotros —dijo Ismael.
-
-—Los rodados que se fueron no son asunto mío hasta que vuelvan. —Pasó una hoja de la libreta—. Los colectivos pasan con los choferes descansados, hasta el estacionamiento de la senda del Parque, y de ahí caminando. Camionetas, ninguna. Si en la senda aparece un fierro, vuelven todos para acá y los ocupantes quedan a disposición de la fiscalía.
-
-—Caminamos —dijo Ismael.
+Cuando Lucía bajó, el jefe del retén le leía a Ismael la libreta de requisas: los colectivos pasaban hasta el estacionamiento de la senda del Parque, y camionetas, ninguna. Si en la senda aparecía un fierro, volvían todos para acá.
 
 * * *
 
@@ -8463,13 +8303,13 @@ Desde el patio del vecino se veía, del otro lado de la punta, la chapa retorcid
 
 —Bajó a La Villa después de comer —dijo el vecino.
 
-—Primera vez en veinte años que mido algo con público —dijo Gastón, por la gata—. Y el pronóstico para mañana a la noche está quieto como un domingo, que es justo lo que uno quiere si va a medir algo raro, porque si hay tormenta después cualquiera te dice que fue el sol, y después andá a probarle lo contrario.
+—Primera vez en veinte años que mido algo con público —dijo Gastón, por la gata—. Y el pronóstico para mañana está quieto como un domingo.
 
 Lucía se agachó junto a la consola. La línea de la pantalla tenía un temblor fino, de pocos nanoteslas.
 
 —¿Cada cuánto guarda?
 
-—Cada segundo, toda la noche, con la hora. Una batería de auto le sobra para una noche, aunque el frío le coma un poco. —Gastón palmeó la consola—. Si mañana se mueve algo en esa playa, queda acá. Y yo, con cara de no saber nada.
+—Cada segundo, toda la noche, con la hora. —Gastón palmeó la consola—. Si mañana se mueve algo en esa playa, queda acá. Y yo, con cara de no saber nada.
 
 —¿Y si no se mueve?
 
@@ -8533,9 +8373,11 @@ Lucía puso la planilla del péndulo del otro lado.
 
 —Siga.
 
-Dekker siguió de a pedazos: los contadores se callaban junto al cajón y volvían a contar cuando el que escribía se apartaba; faltaban horas entre un renglón y el siguiente, con los dos relojes de acuerdo. Eran sus columnas, con otra letra y setenta y cinco años antes.
+Dekker siguió de a pedazos: los contadores se callaban junto al cajón y volvían a contar cuando el que escribía se apartaba; faltaban horas entre un renglón y el siguiente, con los dos relojes de acuerdo.
 
-—Pfister escribe *Aufhebung der Trägheit* —dijo Dekker—. Anulación de la inercia. Con esa palabra la empresa compró el proyecto. —Pasó de foto—. Y él, en la hoja once: *Z hat nie etwas gestoßen*. Z nunca empujó nada. Dejó al perro del sereno una noche atado al lado del cajón abierto, y nada. Los contadores solos, con el laboratorio cerrado con llave, cuentan.
+Eran sus columnas, con otra letra y setenta y cinco años antes.
+
+—Pfister escribe *Aufhebung der Trägheit* —dijo Dekker—. Anulación de la inercia. Con esa palabra la empresa compró el proyecto. —Pasó de foto—. Y él, en la hoja once: *Z hat nie etwas gestoßen*. Z nunca empujó nada.
 
 —Aquieta lo que alguien ve —dijo Lucía—. Nada más.
 
@@ -8553,7 +8395,7 @@ Dekker bajó el teléfono. Ella tomó el lápiz y escribió en el margen de la p
 
 —Caroline le preguntó por las boyas de la Custodia —dijo Lucía—. El domingo una lancha de la empresa pasó una sonda a un largo de bote de la orilla, debajo de la galería. Lejos de las boyas.
 
-—¿Pegada a la playa? —Dekker dejó la lapicera—. En junio la Custodia le prometió a Caroline hundirlo en un punto adonde llegan los vehículos de fondo de la empresa. Ella volvió de ese almuerzo con el acuerdo, y en la empresa lo dimos por hecho. Si ahora me pregunta dónde fondearon las boyas, ¿no será que las boyas están sobre la fosa y no donde le dijeron?
+—¿Pegada a la playa? —Dekker dejó la lapicera—. En junio la Custodia le prometió a Caroline hundirlo en un punto adonde llegan los vehículos de fondo de la empresa. ¿No será que las boyas están sobre la fosa y no donde le dijeron?
 
 Dekker buscó entre los papeles el croquis y lo giró hacia Lucía. Junto a la playa había cotas escritas a mano.
 
@@ -8899,7 +8741,7 @@ El agua estaba a cinco grados.
 
 Bajaba de la boca de tierra a los saltos por los tablones, y se plantó en la orilla al lado de Olaciregui. Lucía seguía al pie de la rampa, con el muchacho del buzo prendido de su manta. Pedro tenía el agua a la cintura y el brazo derecho estirado hasta el borde del casco. Alrededor de la muñeca el agua estaba quieta, y un poco más allá el lago seguía moviéndose. Caían copos grandes. Los que tocaban la parte quieta no hacían círculos. Lucía soltó al muchacho, sacó el cronómetro de su padre y lo apretó.
 
-—Nada de eslingas —dijo Pedro, sin darse vuelta. Hablaba alto y parejo, para toda la playa—. Es liso y está apoyado en el labio. Un tirón de costado y se va a lo hondo. El malacate no tiene cable y la rampa está rota. Esto se saca desde abajo, de día y con buzos.
+—Nada de eslingas —dijo Pedro, sin darse vuelta, alto y parejo, para toda la playa—. Es liso y está apoyado en el labio. Un tirón de costado y se va a lo hondo. El malacate no tiene cable y la rampa está rota. Esto se saca desde abajo, de día y con buzos.
 
 Los dos del malacate habían saltado de la barcaza y salían del agua por las piedras. Uno traía una faja naranja enrollada al hombro. El de los guantes le señaló el casco, y el hombre revoleó la faja desde la orilla. La faja pegó en la chapa, resbaló por la curva sin morder nada y cayó del otro lado. El casco se corrió un dedo hacia lo negro. Lucía vio bajar el hombro de Pedro con él, y volver a su lugar.
 
@@ -8919,15 +8761,17 @@ Malena se corrió un paso y giró el teléfono. Lucía bajó hasta la orilla y s
 
 —Soltalo, Pedrito.
 
-Olaciregui hablaba bajo, a dos pasos del agua, con una mano guardada en el abrigo. Lucía lo tenía de frente. A su lado, Kreimer estaba en cuclillas, con el portafolios abierto sobre las rodillas y una lapicera en la mano.
+Olaciregui hablaba bajo, a dos pasos del agua, con una mano guardada en el abrigo. Lucía lo tenía de frente. Kreimer estaba en cuclillas al lado, con el portafolios abierto sobre las rodillas y una lapicera en la mano.
 
 —Que se lo lleven los yanquis. En un depósito de Alabama no lo mira nadie. Ni una jueza.
 
-—*Captain, let it go.* —La voz de Caroline se le montó encima desde el agua, rápida y en inglés. La segunda lancha, la de Wade Meridian, se había arrimado, y la nieta de Pfister estaba en la proa, con los guantes puestos—. *We have a lab ready, and a clinic for you.*
+La segunda lancha, la de Wade Meridian, se había arrimado, y la nieta de Pfister estaba en la proa, con los guantes puestos. La voz de Caroline se le montó encima desde el agua, rápida y en inglés.
+
+—*Captain, let it go. We have a lab ready, and a clinic for you.*
 
 —Raúl Etchart, rehabilitado, sin ruido —siguió Olaciregui por debajo de ella—. Nadie preso. Osvaldo firma acá mismo.
 
-—Hermanos, no lo dejemos solo en el agua. —Entre las velas, Ismael se había levantado y hablaba al mismo tiempo, para los suyos y para el agua—. Bajemos juntos y pongámosle la palma todos a la vez, que para eso caminamos desde la senda con las velas encendidas, para el Descenso, para que nos reciba a todos juntos y no a uno solo en la punta de un cerro.
+—Hermanos, no lo dejemos solo en el agua —dijo Ismael, de pie entre las velas, para los suyos y para el agua al mismo tiempo—. Bajemos juntos y pongámosle la palma todos a la vez, que para eso caminamos desde la senda con las velas encendidas, para el Descenso, para que nos reciba a todos juntos y no a uno solo en la punta de un cerro.
 
 —Si se va al fondo, *my people* lo sacan en semanas —decía Caroline encima de él—, y lo llevamos a Huntsville.
 
@@ -8951,7 +8795,7 @@ Nadia, Gastón, Dekker y Facundo habían llegado a la orilla con las mantas. La 
 
 —En mayo era un kilo, un minuto, veinticinco. Esto es una tonelada despierta: diez por minuto. Una hora y cuarenta. Algo menos con el tiempo.
 
-—Todo ese tiempo mojados hasta la cintura, acostados en la nieve, sin temblar. —Nadia se había agachado sobre la mochila y sacaba bolsas de suero—. Dijimos que nadie tocaba.
+—Todo ese tiempo mojados hasta la cintura, acostados en la nieve, sin temblar —dijo Nadia, agachada sobre la mochila, y sacó bolsas de suero—. Dijimos que nadie tocaba.
 
 —Nadie toca solo.
 
@@ -8969,19 +8813,19 @@ Lucía sacó el croquis de abajo de la campera. Caminó desde la orilla hacia la
 
 —Hasta la piedra blanca —dijo—. Los fuegos y los que vuelvan, de acá para adentro. Facundo: tres fuegos.
 
-—Con esa leña. —Facundo señaló los troncos blanqueados de la orilla y agarró a un peregrino flaco de la manga—. Vos, partime eso al medio. Lo de adentro está seco.
+—Con esa leña —dijo Facundo, con el dedo en los troncos blanqueados de la orilla, y agarró a un peregrino flaco de la manga—. Vos, partime eso al medio. Lo de adentro está seco.
 
 —Abajo de la ladera no queda nadie —dijo Lucía—. Ni los nuestros, ni los contratados, ni los del malacate. Todos al costado.
 
-Los contratados estaban sentados contra la ladera con los cascos amarillos sobre las rodillas, y los del malacate chorreaban a su lado. Uno miró a Olaciregui, que no le hizo ninguna seña. Cuando los peregrinos de esa punta se levantaron con las velas, los contratados se fueron con ellos por la orilla, hacia la playa del costado. Los tres viejos armados siguieron al lado de su jefe.
+Los contratados estaban sentados contra la ladera con los cascos amarillos sobre las rodillas, y los del malacate chorreaban al lado. Uno miró a Olaciregui, que no le hizo ninguna seña. Cuando los peregrinos de esa punta se levantaron con las velas, los contratados se fueron con ellos por la orilla, hacia la playa del costado. Los tres viejos armados siguieron al lado del jefe.
 
 —¿Y por qué no llevamos ahí a los que vuelvan? —dijo Gastón—. En la playa del costado no hay ladera, y el agua está más mansa.
 
-—Para llegar hay que pasar por abajo de las cargas. Acá los tenemos al lado del fuego y de la mano que está en el casco. Si la ladera cae, lo único que los cubre es esa mano. —Levantó el lápiz hacia la orilla, donde estaba Olaciregui—. Y él, mientras esté parado ahí.
+—Para llegar hay que pasar por abajo de las cargas. Acá los tenemos al lado del fuego y de la mano que está en el casco. Si la ladera cae, lo único que los cubre es esa mano —dijo, y levantó el lápiz hacia la orilla, donde estaba Olaciregui—. Y él, mientras esté parado ahí.
 
 La lancha de Tomás quedó guardada: era lo único que llegaba por agua al teléfono del vecino. La teniente Medina apagó la linterna roja.
 
-—Las cargas quedaron solas —dijo—. El de los guantes está abajo, con su jefe. Subo a la boca con dos y me quedo arriba.
+—Las cargas quedaron solas —dijo—. El de los guantes está abajo, con el jefe. Subo a la boca con dos y me quedo arriba.
 
 —Vaya.
 
@@ -8999,7 +8843,7 @@ Lo gritó otra vez, y otra, hasta que Ismael lo repitió para los suyos.
 
 —En enero te metiste hasta los tobillos y saliste corriendo —dijo Gastón.
 
-—Anotá todo. —Lucía le puso la planilla en las manos y el cronómetro encima—. Quién entra, a qué hora, cuánto, quién vuelve. Lo que pase arriba también.
+—Anotá todo —dijo Lucía, y le dio la planilla con el cronómetro encima—. Quién entra, a qué hora, cuánto, quién vuelve. Lo que pase arriba también.
 
 Gastón miró correr la aguja con la planilla contra el pecho. Lucía se sacó la campera y la dejó sobre la piedra blanca.
 
@@ -9015,7 +8859,7 @@ En la franja, Nadia le buscó a Pedro la vena del brazo izquierdo con la lintern
 
 Los primeros minutos el frío dolía; a los cinco dejó de doler y empezó a quemar, parejo, de la cintura para abajo. Lucía tenía el casco junto al hombro y la cara vuelta hacia la playa. Desde ahí vio a Facundo agachado sobre el primer fuego, soplando.
 
-La teniente subía por los tablones con los dos peregrinos detrás. Olaciregui dijo algo, y los tres viejos armados que estaban a su lado subieron tras ella. La alcanzaron a mitad de la ladera. La agarraron de los codos y la bajaron a empujones, sin un tiro, hasta soltarla en el canto rodado, y volvieron al lado de su jefe. Los peregrinos bajaron solos. El de los guantes siguió en la orilla. Medina se sacudió la nieve de las rodillas y bajó hasta el agua, a la altura de Lucía.
+La teniente subía por los tablones con los dos peregrinos detrás. Olaciregui dijo algo, y los tres viejos armados que estaban al lado subieron tras ella. La alcanzaron a mitad de la ladera. La agarraron de los codos y la bajaron a empujones, sin un tiro, hasta soltarla en el canto rodado, y volvieron al lado del jefe. Los peregrinos bajaron solos. El de los guantes siguió en la orilla. Medina se sacudió la nieve de las rodillas y bajó hasta el agua, a la altura de Lucía.
 
 —Tres efectivos con armas largas, sin disparo, sin lesiones —dijo—. Arriba, la boca abierta y nadie. ¿Vuelvo a subir?
 
@@ -9077,7 +8921,7 @@ La lancha del vecino estaba en la orilla, del lado de adentro de la piedra, atad
 
 —Dulce —dijo Nadia antes que Lucía—. A todos los que vuelven, dulce.
 
-—Tengo un termo de cada uno, para no mezclar. —La mujer le cebó con el de la derecha—. Yo soy de Cosquín. Allá también nieva, pero de día, y una lo mira desde la cocina.
+—Tengo un termo de cada uno, para no mezclar —dijo la mujer, y le cebó con el de la derecha—. Yo soy de Cosquín. Allá también nieva, pero de día, y una lo mira desde la cocina.
 
 Lucía agarró el mate con las dos manos y tomó hasta que sonó.
 
@@ -9087,11 +8931,11 @@ Del otro lado del fuego, una chica envuelta en una manta le hablaba a Nadia, que
 
 —¿Y qué cantaba?
 
-—No sé. Cantaba. —La chica se buscó las palabras—. No sé en qué idioma. Hacía unos ruiditos con la lengua, como gotas en una chapa. Le cantaba a un nene rubio.
+—No sé. Cantaba —dijo la chica, y se buscó las palabras—. No sé en qué idioma. Hacía unos ruiditos con la lengua, como gotas en una chapa. Le cantaba a un nene rubio.
 
 Los demás que habían vuelto contaban otra cosa, todos la misma: una chica sin pelo que decía nombres. Dekker, envuelto hasta las orejas junto al segundo fuego, también: «La del protocolo. La del cartón». Lucía le pidió el lápiz a Gastón. Al pie de su propia salida escribió, con la letra torcida por el temblor: «Muchacho con farol, rompiente».
 
-Se echó la manta sobre los hombros. Las rodillas tardaron en sostenerla. Se sentó en una piedra dentro del radio, de espaldas al casco, con la planilla sobre las piernas, y desde ahí volvió a dar los turnos en voz alta, uno por uno, hasta que cada uno le contestó. Escribió la hora de un cambio y se le fue lo que venía después. Cuando volvió a la hoja, la de Cosquín le estaba diciendo algo desde el fuego, y por cómo lo decía no era la primera vez.
+Se echó la manta sobre los hombros. Las rodillas tardaron en sostenerla. Desde una piedra dentro del radio, de espaldas al casco y con la planilla sobre las piernas, volvió a dar los turnos en voz alta. Uno por uno, hasta que cada uno le contestó. Escribió la hora de un cambio y se le fue lo que venía después. Cuando volvió a la hoja, la de Cosquín le estaba diciendo algo desde el fuego, y por cómo lo decía no era la primera vez.
 
 La lancha de Caroline había varado de proa en el canto rodado, fuera de la piedra blanca. Caroline bajó y cruzó la franja hasta el agua, con el americano detrás. En la orilla se sacó el guante de la mano derecha. Entró al lago hasta la cintura con el abrigo puesto y apoyó la palma desnuda en el casco, del otro lado del peregrino de barba que tenía el turno.
 
@@ -9117,7 +8961,7 @@ Funes bajó del borde del bosque con la mochila a la espalda y el arma colgada, 
 
 El peregrino que entraba apoyó la palma y pidió. Nadia soltó, y en ese instante Funes le agarró la muñeca mojada con la mano desnuda. Quedaron los dos de pie en el agua, sin temblar. Los sacaron entre cuatro y les separaron las manos en la orilla. Al acostarlo, a Funes se le abrió la campera. En el bolsillo de adentro tenía la piedra de Julián, apretada contra las costillas. El arma no la había tocado.
 
-—Osvaldo —dijo Olaciregui, sin levantar la voz, cuando Kreimer se levantó de su lado con el portafolios cerrado—. La lapicera.
+—Osvaldo —dijo Olaciregui, sin levantar la voz, cuando Kreimer se levantó de al lado con el portafolios cerrado—. La lapicera.
 
 Kreimer cruzó la franja y dejó la lapicera sobre la piedra blanca, acostada en la nieve. Se sacó los anteojos y los guardó en el saco. Entró al agua con el traje puesto, agarrándose de las piedras con una mano, y apoyó la palma al lado de la de Gastón, que tenía el turno. Lucía bajó la vista a la planilla antes de que él la buscara.
 
@@ -9125,7 +8969,7 @@ Kreimer cruzó la franja y dejó la lapicera sobre la piedra blanca, acostada en
 
 «01.10 O. Kreimer».
 
-Caroline volvió poco después, de golpe, con un temblor que le sacudía los hombros. Tenía el guante en la mano y lo miró como si fuera de otro. No se lo puso. Vio al americano a su lado, quieto, mirando el casco, y esperó sentada en el canto rodado a que volviera. Cuando terminó el turno de Kreimer, lo sacaron con el saco chorreando y lo acostaron junto al segundo fuego.
+Caroline volvió poco después, de golpe, con un temblor que le sacudía los hombros. Tenía el guante en la mano y lo miró como si fuera de otro. No se lo puso. Vio al americano al lado, quieto, mirando el casco, y esperó sentada en el canto rodado a que volviera. Cuando terminó el turno de Kreimer, lo sacaron con el saco chorreando y lo acostaron junto al segundo fuego.
 
 Funes y Nadia volvieron a la par. Funes se tocó el bolsillo, oyó a Nadia decir «la chica de los nombres» y volvió solo al borde del bosque. Al rato el americano empezó a masticar otra vez. Él y Caroline fueron hasta la lancha. El motor arrancó y se fue apagando hacia la boca del Brazo.
 
@@ -9173,7 +9017,7 @@ Tomás sacó del bolsillo del saco el reloj de su padre, lo abrió y lo tuvo en 
 
 Lucía le señaló la lancha, y Dekker volvió a cargar.
 
-La lancha se apartó con los dos primeros y la teniente al motor, hacia la playa del costado. En la orilla, el de los guantes no le sacaba la vista a su jefe. Tiró del puño de un guante y se acomodó los dedos de cuero uno por uno. Los tres viejos, a su lado, tenían los fusiles bajos.
+La lancha se apartó con los dos primeros y la teniente al motor, hacia la playa del costado. En la orilla, el de los guantes no le sacaba la vista al jefe. Tiró del puño de un guante y se acomodó los dedos de cuero uno por uno. Los tres viejos, al lado, tenían los fusiles bajos.
 
 La lancha volvió vacía, y la teniente la arrimó de costado. Estaban subiendo al primero del segundo viaje cuando Lucía miró la orilla. Tomás seguía junto a Olaciregui, con el reloj abierto. Donde había estado el de los guantes quedaba una piedra con la nieve barrida, del ancho de alguien que se había sentado ahí, y unas huellas que salían de la piedra hacia la ladera. Arriba no había ninguna luz.
 
@@ -9201,7 +9045,7 @@ Había abierto los ojos pasada la medianoche, sentado en el cartón del primer f
 
 —Yo miro la ladera —le dijo—. Usted mire a los suyos.
 
-Pedro había vuelto al fuego. Desde ahí vio a Malena meterse al lago, con el teléfono adentro del buzo, antes de que él llegara a la orilla.
+Pedro había vuelto al fuego. A las dos y cinco, desde ahí, vio a Malena meterse al lago con el teléfono adentro del buzo. Fue hacia el agua, y Lucía lo mandó a cargar. Desde entonces cargaba.
 
 El croquis lo sabía de memoria: las tres cargas estaban debajo de la ladera, y la ladera, encima de la playa. El papel mandaba cerrar sin sacar nada.
 
@@ -9225,7 +9069,7 @@ Una le pegó en el hombro. Malena no se cayó. Quedó de pie, con la palma en el
 
 —¡Malena! ¡Malena!
 
-Tomás dio un paso hacia lo hondo. Se hundió hasta la cintura. Apoyó la palma en el casco. Con la otra mano abrió el reloj de su padre por atrás, con la uña, y apretó el pulgar adentro, contra la máquina, hasta pararla.
+Tomás dio un paso hacia lo hondo. Se hundió hasta la cintura. Apoyó la palma en el casco. Miraba a la gente de la playa, debajo de la ladera, no a las piedras. Con la otra mano abrió el reloj de su padre por atrás, con la uña, y apretó el pulgar adentro, contra la máquina, hasta pararla.
 
 Las piedras se pararon.
 
@@ -9325,7 +9169,7 @@ Lucía fue hacia él con la linterna para arriba. Encima de Tomás colgaban pied
 
 —Nadia dijo que el que volvió no entra dos veces —dijo Gastón desde la orilla.
 
-Lucía no le contestó. Antes de tocar, se dijo lo que iba a pedir: el casco; las piedras que tenía Tomás sobre la cabeza; las de la franja de agua entre él y la lancha, por donde lo iban a sacar. Esas, y ninguna más. Las fue mirando una por una, para tenerlas. Apoyó la palma en el casco, lejos de la de él, y pidió.
+Lucía no le contestó. Antes de tocar el casco, se dijo lo que iba a pedir además de él: las piedras que tenía Tomás sobre la cabeza y las de la franja de agua entre él y la lancha, por donde lo iban a sacar. Esas, y ninguna más. Las fue mirando una por una, para tenerlas. Apoyó la palma en el casco, lejos de la de él, y pidió.
 
 Tomás no la miró. Tenía la boca morada y los ojos en las piedras de los fuegos.
 
@@ -9469,7 +9313,7 @@ Con la primera claridad bajó Gendarmería por la huella, a pie y en fila, por d
 
 Sacó del bolsillo un pedazo de pan envuelto en una servilleta, duro de frío, y se lo puso en la mano buena. —Comé. Es de ayer, pero es pan.
 
-Después vio la manta tapada junto al fuego, y los zapatos de Tomás que asomaban. Pedro abrió el puño y le mostró el reloj. Facundo lo miró sin tocarlo.
+Después vio la manta tapada junto al fuego, y los zapatos de Tomás que asomaban. Pedro abrió el puño y le mostró el reloj. Facundo lo miró. No lo tocó.
 
 Un gendarme de casco bajó hasta la camilla y preguntó quién estaba a cargo. —Allá —dijo Pedro, y señaló con la cabeza la otra playa—. La de la planilla.
 
@@ -9525,7 +9369,7 @@ El lápiz se paró y apuntó a las piedras, donde estaba sentado el viejo.
 
 —Él.
 
-Olaciregui tenía los ojos en el agua. El oficial escribió, y Pedro vio salir debajo del lápiz «contraalmirante (R)», con letra de imprenta. La ladera había caído a las dos y catorce, por un reloj que tenía en la mano.
+Olaciregui tenía los ojos en el agua. El oficial escribió, y Pedro vio salir debajo del lápiz «contraalmirante (R)», con letra de imprenta. La ladera había caído a las dos y catorce: lo decía el reloj que tenía en la mano.
 
 —¿Derrumbe, pongo?
 
@@ -9599,11 +9443,11 @@ Pedro tenía en el puño el reloj de Tomás. El oficial todavía estaba escribie
 >
 > Nadie le separó la mano.
 
-—Esa ventana no da al norte —dijo Pedro—. Da al nornordeste. Media cuarta.
-
 La enfermera le estaba cambiando la bolsa del suero.
 
-—Para mí es la ventana del estacionamiento —dijo—. ¿Cómo pasó la noche, Freire?
+—Esa ventana no da al norte —dijo Pedro—. Da al nornordeste. Media cuarta.
+
+—Para mí es la ventana del estacionamiento —dijo ella—. ¿Cómo pasó la noche, Freire?
 
 —Bien. Anote treinta y seis y medio.
 
@@ -9619,7 +9463,7 @@ La enfermera se llevó la bolsa vacía. Pedro tenía la mano derecha vendada has
 
 Malena se asomó a la sala y le hizo una seña con el teléfono. En el pasillo, la enfermera ordenaba el carro de las medicaciones. Malena esperó a que Lucía cerrara la puerta.
 
-—El plan era tuyo —dijo, tan alto que la enfermera dejó el carro—. Vos contaste los pasos hasta la piedra blanca, vos pusiste diez minutos por mano, vos tenías el cronómetro, y a mí me había prometido que no lo iba a tocar. «Hipotermia grave», dice la historia clínica, con esa palabra, grave. La mano es de los nervios, por el frío. No la vuelve a cerrar del todo. No vuelve a navegar, ni a meterse en el agua a las seis de la mañana, que es lo único que hacía desde que se retiró, lo único, y eso se lo sacó tu plan para que vos midieras una cosa que ya sabías.
+—El plan era tuyo —dijo, tan alto que la enfermera dejó el carro—. «Hipotermia grave», dice la historia clínica, con esa palabra, grave. La mano es de los nervios, por el frío. No la vuelve a cerrar del todo. No vuelve a navegar. Eso se lo sacó tu plan, para que vos midieras una cosa que ya sabías.
 
 Lucía tenía la correa del bolso en el puño. Malena fue hasta el ascensor y lo llamó. Cuando se abrió, salió Susana con una bolsa de supermercado y dos táperes. Le dio a Lucía el de arriba y un beso apurado sobre la oreja. Con el otro fue hasta la sala y abrió la puerta sin golpear.
 
@@ -9627,19 +9471,17 @@ Lucía tenía la correa del bolso en el puño. Malena fue hasta el ascensor y lo
 
 —A la orden, señora —dijo Pedro.
 
-El teléfono de Lucía vibró en el bolso. Era la secretaría del juzgado federal, del lado de Neuquén: la jueza la citaba como testigo para el día siguiente a la mañana, en el galpón de Prefectura del puerto de La Villa. La secretaria lo leyó de una hoja, con el número de la causa y la palabra «elemento».
+El teléfono de Lucía vibró en el bolso. Era la secretaría del juzgado federal, del lado de Neuquén: la jueza la citaba como testigo para el día siguiente a la mañana, en el galpón de Prefectura del puerto de La Villa.
 
 —Mañana no puedo —dijo Lucía—. Voy a pedir que me escuchen otro día.
 
 —Andá a declarar lo que vimos —dijo Pedro desde la cama.
 
-La puerta había quedado abierta. Él tenía la cara vuelta hacia la ventana del estacionamiento, y Susana, al lado, le destapaba las lentejas. Lucía tapó el teléfono con la mano.
+La puerta había quedado abierta. Él tenía la cara vuelta hacia la ventana del estacionamiento, y Susana, al lado, le destapaba las lentejas.
 
 —Mañana te cambian la venda. Alguien tiene que estar.
 
 —Está Malena. Lo que pasó en esa playa lo vimos vos y yo de cerca, y yo no me puedo levantar. Andá.
-
-Susana le puso a Pedro una cuchara en la mano izquierda, y en el teléfono la secretaria preguntó si Lucía seguía ahí.
 
 —Ahí voy a estar —dijo Lucía.
 
@@ -9651,29 +9493,23 @@ La jueza estaba en una mesa plegable junto a la puerta, con un gorro de lana que
 
 —Los tengo así desde la primera noche —dijo la jueza—. Dos se quedaron mirándolo y perdieron media hora sin enterarse. Siéntese, doctora.
 
-Tocó con la birome un oficio de Cancillería, con una nota de la embajada de Estados Unidos abrochada atrás.
+Tocó con la birome un oficio de Cancillería: Estados Unidos pedía el casco para análisis y que soltaran al hombre que Gendarmería había parado en Samoré, y Cancillería le pedía prudencia.
 
-—Me piden que se lo manden para análisis. En el mismo sobre, que suelte a un ciudadano que Gendarmería paró el viernes en Samoré con una camioneta llena de equipos. La señora que andaba con él cruzó el jueves. Cancillería me pide prudencia.
-
-—Para análisis —dijo Lucía—. Lejos de acá, se duerme. Allá no hay nada que analizar.
-
-—Entonces que se lo lleven, y yo me saco un problema de encima.
-
-—Y lo que tiene adentro no lo lee nadie más.
+—Lejos de acá, se duerme —dijo Lucía.
 
 —Eso lo voy a decidir yo. —La jueza abrió una carpeta—. En el parte de Prefectura, el capitán Freire dice que las horas las tiene usted en una planilla.
 
 Gastón le pasó la carpeta por encima del hombro. Lucía sacó la planilla y la dejó sobre la mesa. La jueza la leyó columna por columna, anotando al margen.
 
-—¿Cómo sabe lo que dice este papel? Antes de que me conteste: no está obligada a declarar sobre hechos que la puedan comprometer. Se lo tengo que decir.
+—¿Cómo sabe lo que dice este papel? —preguntó, después de advertirle que no estaba obligada a declarar contra sí misma.
 
-Lo que le iban a preguntar el 4 de agosto como imputada se lo estaban preguntando ahora, como testigo. Podía contestar con la playa: trescientas personas habían visto lo mismo que ella. Buscó con la uña entre las hojas hasta tocar la memoria.
+Lo que le iban a preguntar el 4 de agosto como imputada se lo estaban preguntando ahora, como testigo.
 
 —Porque lo medí antes —dijo—. Con una astilla del mismo material, sin permiso de nadie, desde mayo.
 
 La jueza dejó de escribir. El secretario siguió. Lucía le dio los lugares y las fechas, y lo de fin de junio: que había entrado a la cámara de la galería, que había visto dos muertos al lado del casco, uno con la mano encima, y que no lo había denunciado. Puso la memoria al lado de la planilla.
 
-En la pantalla del secretario, la aguja del contador estaba arriba, y en el cuadro siguiente estaba en cero. La Lucía del video seguía sentada, con los ojos abiertos. La jueza no pidió que lo adelantaran.
+En la pantalla del secretario, la aguja del contador estaba arriba, y en el cuadro siguiente estaba en cero.
 
 —¿Y esa astilla dónde está ahora?
 
@@ -9703,17 +9539,9 @@ La jueza la miró por encima de la carpeta.
 
 Lucía lo repitió, con el nombre entero de Gastón y la fecha de la reunión. El secretario tecleó. Detrás de ella, Gastón no dijo nada.
 
-—¿Y eso qué es, doctora? —La jueza señaló la lona por encima del hombro con la birome, sin darse vuelta.
-
-—No sé. En abril me escribieron de Constituyentes que no se conocía material terrestre ni meteorítico con esa composición. Se sigue sin conocer. Sé lo que hace y cuánto cobra.
-
 La jueza cerró la carpeta.
 
-—El elemento no sale del país. Por ahora. Usted es testigo, doctora. No es perito. No lo va a tocar.
-
-—Alguien lo tiene que medir.
-
-—Para eso hay peritos. Voy a mandar copia de esto a la fiscalía de Bariloche. Le van a pedir el pasaporte.
+—El elemento no sale del país. Por ahora. Por el pedido de Estados Unidos fijé audiencia en septiembre. Usted es testigo, doctora. No es perito. No lo va a tocar. Voy a mandar copia de esto a la fiscalía de Bariloche. Le van a pedir el pasaporte.
 
 Lucía sacó el pasaporte del bolso y lo dejó al lado de la memoria.
 
@@ -9737,7 +9565,7 @@ Del cementerio, el vecino llevó a Lucía a la orilla del Brazo, frente a lo que
 
 Lucía se sentó en un tronco, frente a la ceniza, y el vecino se sentó al lado.
 
-—Vino un perito del juzgado el jueves —dijo—. Sacó fotos de todo. El acta nueva ya no dice estufa a leña.
+—Vino un perito del juzgado —dijo—. El acta nueva ya no dice estufa a leña.
 
 La gata había bajado detrás del vecino por la nieve, a distancia, con las patas mojadas.
 
@@ -9761,19 +9589,17 @@ El miércoles compró bolas de fraile en la panadería de la esquina del hospita
 
 Una enfermera salía con la bandeja del desayuno entera, con el film todavía puesto.
 
-—No le insista con la comida —le dijo a Lucía—. Con lo del páncreas, ya no le pasa nada.
+—Con lo del páncreas, ya no le pasa nada —le dijo a Lucía.
 
 Kreimer tenía puesto un pulóver de cuello alto encima del camisón, y al cuello le sobraban dos dedos. Los anteojos estaban sobre la frazada. La radio del de la cama de al lado hablaba bajo de los cortes de la ruta.
 
 Ella dejó la bolsa de las facturas en la mesa de luz y se sentó en la silla de las visitas. La silla estaba fría: nadie se había sentado ahí en toda la mañana.
 
-Él miró la bolsa. Limpió los anteojos con el borde de la sábana.
+Él miró la bolsa. Limpió los anteojos con el borde de la sábana y se los puso.
 
-—Las de esa panadería las rellenan con dulce de leche de repostería, que es más firme y no se corre con el calor de la bolsa —dijo—, y por eso aguantan hasta el otro día, que en un hospital, donde la comida llega a las once y se la llevan a las once y diez, es casi una virtud.
+—Las tres y doce —dijo Lucía.
 
-Se puso los anteojos.
-
-—La piedra se la di yo a tu padre, en el noventa y siete, porque quería saber qué era lo que la Marina me hacía guardar, y él la midió con su cronómetro. Cuando llegó el sobre, elegí el Centro, y el informe sobre sus horas lo corregí yo, en rojo.
+—La sesión la cerré a las cuatro y cuarenta. El cuarto pozo lo hice yo, más hondo que los suyos.
 
 Lucía le corrió la bolsa en la mesa de luz hasta donde él la alcanzaba con la mano, y no le contestó.
 
@@ -9782,8 +9608,6 @@ Lucía le corrió la bolsa en la mesa de luz hasta donde él la alcanzaba con la
 —Una hora quince.
 
 Él asintió con la cabeza, una sola vez, y no le corrigió nada.
-
-La radio de al lado pasó a los partes de la ruta, y Kreimer escuchó el de Samoré entero.
 
 —Gracias, querida.
 
@@ -9807,17 +9631,11 @@ Lo mandó. Sacó de la billetera la credencial que no había abierto la barrera 
 
 * * *
 
-> …habiendo el causante formulado declaraciones públicas ante la Comisión de Defensa Nacional de la Honorable Cámara de Diputados de la Nación, relacionadas con el servicio y sin autorización de la Superioridad…
-
-En agosto, en la mesa de su cocina de Mar del Plata, Pedro abrió el sobre de la Armada de pie, con la mano izquierda en el bolsillo del pantalón, sobre el reloj de Tomás.
-
 > …no se encuentra autorizado al uso del uniforme, grado, insignias ni distintivos en actos y ceremonias de la Fuerza…
 
-> …se dispone la instrucción de actuaciones por presunta falta gravísima, pudiendo el causante presentar descargo y proponer defensor dentro del plazo reglamentario.
+En agosto, en la mesa de su cocina de Mar del Plata, Pedro abrió el sobre de la Armada de pie, con la mano izquierda en el bolsillo del pantalón, sobre el reloj de Tomás. Por lo que había dicho ante la comisión de Diputados le abrían un sumario. Llevó la resolución al dormitorio y la dejó en el estante de arriba del placard, al lado de la gorra. El uniforme colgaba debajo, en la funda del sastre. Su padre se había puesto uno a los diecisiete años para ser argentino de verdad.
 
-El martes anterior, ante la comisión, había contado lo del sobre de 1997 de pie, sin papeles y sin el nombre. Llevó la resolución al dormitorio y la dejó en el estante de arriba del placard, al lado de la gorra. El uniforme colgaba debajo, en la funda del sastre. Su padre se había puesto uno a los diecisiete años para ser argentino de verdad.
-
-Dejó vencer el plazo del descargo. Esa semana firmó la escritura de la casa del Puerto, la que en junio no se había hecho, con un certificado que pidió él y que decía lo que la médica veía. Después llamó a la administradora de Los Tilos: desde septiembre la cuota la pagaba él, y la de mayo, que había pagado otro, que la devolvieran.
+Esa semana firmó la escritura de la casa del Puerto, con un certificado que decía lo que la médica veía, y avisó en Los Tilos que desde septiembre la cuota la pagaba él y que devolvieran la de mayo, que había pagado otro.
 
 El domingo, en Los Tilos, Rosa lo frenó en la puerta de la pieza. Tenía la birome verde enganchada en el bolsillo del ambo.
 
@@ -9853,7 +9671,7 @@ Pedro sacó del bolsillo el reloj de Tomás. Desde la playa seguía envuelto en 
 
 Su padre lo pensó y dijo la palabra con chasquidos. La dijo bajo, y Rosa cruzó la pieza y se paró al lado de la silla, donde él la pudiera ver.
 
-—Acá estoy, don Javier. —Y a Pedro, por lo bajo—: Así me llama de noche. La dice desde marzo. Yo no la sé escribir. Pongo que hizo el ruido.
+—Acá estoy, don Javier. —Y a Pedro, por lo bajo—. Así me llama de noche. La dice desde marzo. Yo no la sé escribir. Pongo que hizo el ruido.
 
 Javier volvió a la ventana. Pedro cerró el cuaderno sin marcar la hoja y se lo devolvió a Rosa.
 
@@ -9863,15 +9681,11 @@ Javier volvió a la ventana. Pedro cerró el cuaderno sin marcar la hoja y se lo
 
 —Si un juez se lo pide, dígale la verdad. Yo no voy a decir que existe.
 
-—¿Y a su hija? La del diario.
-
-—Tampoco. Esto es de él.
-
 Rosa puso la birome verde adentro del cuaderno, de señalador, y lo guardó en la cartera. Pedro envolvió el reloj en el tiento sin cerrarle la tapa y se lo guardó en el bolsillo. Al salir, su padre le dijo *meu fillo* desde la ventana.
 
-El jueves 13 lo hicieron esperar en un banco del pasillo del juzgado federal, con la bolsa de las hojas sobre las rodillas. En el banco de enfrente, citado para la tarde, Basualdo daba vueltas en la mano un atado sin abrir.
+El jueves 13 lo hicieron esperar en un banco del pasillo del juzgado federal, con la bolsa de las hojas sobre las rodillas. En el banco de enfrente, citado para la tarde, Basualdo levantó un atado sin abrir, y Pedro le contestó con la cabeza.
 
-Por el fondo del pasillo entraron dos policías federales empujando un carro con cajas de cartón precintadas. Detrás venía la teniente Medina. Llevaba con las dos manos una caja de plomo chica envuelta en film. Pedro le vio el rótulo antes que la cara: «H-9 — 1997». La había fotografiado en junio, en el estante de abajo del archivo. Al pasar frente al banco, la teniente levantó un poco la caja, lo justo para que el rótulo le quedara a la altura de los ojos, y siguió detrás del carro.
+Por el fondo del pasillo pasaron dos federales con un carro de cajas de cartón precintadas, y detrás la teniente Medina, con una caja de plomo chica rotulada «H-9 — 1997».
 
 Cuando el carro volvió vacío, trajeron a Olaciregui. Venía entre otros dos federales, sin esposas, con su paso de siempre. Pedro siguió sentado. Desde 1984 se ponía de pie cada vez que ese hombre entraba a un lugar.
 
@@ -9881,47 +9695,29 @@ Olaciregui lo vio en el banco y aflojó la marcha.
 
 Rosa le había contado que en Los Tilos preguntaba lo mismo. Pedro no le dio el parte, y Olaciregui dejó que el federal le abriera la puerta de la sala del fondo.
 
-A Pedro lo llamaron a la otra, una sala chica con una pantalla en la pared y una cámara encima. En la pantalla apareció la jueza, en su despacho de la cordillera, con la voz un poco atrás de la boca. Pedro desató la bolsa y desenvolvió de cara a la cámara las hojas cuadriculadas de Dalldorf, sueltas, que venían en el repasador de Rosa.
-
-—Hojas cuadriculadas manuscritas, en lápiz, en idioma extranjero, envueltas en un paño de cocina —dictó el secretario para el acta, después de contarlas.
-
-—Repasador —dijo Pedro.
-
-El secretario lo miró por encima de los anteojos y escribió «paño de cocina». La jueza buscó una hoja en su carpeta.
+A Pedro lo llamaron a la otra, una sala chica con una pantalla en la pared y una cámara encima. En la pantalla apareció la jueza, en su despacho de la cordillera, con la voz un poco atrás de la boca. Pedro entregó las hojas de Dalldorf en el repasador de Rosa, y el secretario las contó para el acta. La jueza buscó una hoja en su carpeta.
 
 —«Preguntado por quién le impartió en 1997 la orden de entregar el sobre, se niega a responder». —Levantó la vista hacia la cámara—. Es su acta del 13 de julio. Le hago la pregunta otra vez, capitán, con la misma advertencia: no está obligado a contestar lo que lo exponga a un proceso. ¿Quién le dio esa orden?
 
-El secretario dejó de teclear. En la pantalla la jueza estaba quieta, o la imagen se había trabado. Pedro apoyó la mano de la férula sobre las hojas.
+El secretario dejó de teclear. Pedro no contestó.
+
+La jueza mandó abrir, delante de la cámara, una de las cajas de cartón que la teniente había entregado esa mañana con el archivo de la Custodia. En la tapa tenía pegado un índice a máquina. Pedro lo había fotografiado en junio, con el renglón «sobre CAB: entregado; constancia en poder del destinatario». Adentro, arriba de todo, había una hoja de papel cebolla, sin membrete y sin firma, con el sello violeta «S.I.N.» corrido por la humedad.
+
+—Una copia carbónica sin firma —dictó el secretario, y se la puso a Pedro sobre la mesa.
+
+Pedro la acercó con dos dedos y la leyó de a renglones. Arriba decía «Portador: C.C. P. Freire». Debajo, «Destinatario: Dr. O. Kreimer». Después venían los renglones cortos, a máquina: «Conclusión de la asesoría: contaminación por reactivo de litio». «R. E.: sin acceso a la sala desde la entrega». «H-9: se retira al archivo». El último estaba separado de los otros por un espacio: «De no producirse el informe, la tenencia del material de la Armada se informará como del Centro».
+
+Pedro apoyó la mano de la férula sobre su propio nombre.
 
 —Ernesto Olaciregui —dijo—. Era mi jefe.
 
-La jueza se lo dictó al secretario con la misma voz. Después le mandó abrir, delante de la cámara, una de las cajas que la teniente había entregado esa mañana con el archivo de la Custodia. Era de plomo, con un trébol pintado a mano en la tapa y el lacre cortado. Pedro la conocía por lo que le había contado Lucía.
+La jueza se lo dictó al secretario con la misma voz. Antes de irse, Pedro dejó sobre la mesa el pañuelo de su padre, sin abrirlo, y la jueza hizo constar que era de la familia y se lo devolvió.
 
-—El capitán es testigo de la apertura —dijo la jueza.
+Más tarde, en la vereda, salió la teniente.
 
-Adentro había papeles. Arriba de todo, boca arriba, había una fotocopia de 2003 con una firma y, debajo, a máquina, el nombre de Lucía.
+—No declaró —dijo—. Ni el nombre. Pidió un té. Buenas tardes, capitán.
 
-—Una fotocopia —dictó el secretario.
-
-Pedro la vio y no dijo nada. Sacó del bolsillo el pañuelo de su padre y lo puso sobre la mesa, sin abrirlo.
-
-—Lo que le dijo la doctora Etchart —dijo—. Es de mi padre.
-
-—Deje —dijo la jueza, y siguió para el acta—: Se deja constancia de que el compareciente exhibe un objeto envuelto en un pañuelo, que manifiesta pertenecer a su padre y que queda en poder de la familia. Sin otra medida. La constancia no se publica.
-
-Más tarde, en la vereda, salió la teniente con un teléfono en cada mano.
-
-—No declaró —dijo—. Ni el nombre. Pidió un té. —Guardó uno de los teléfonos—. La de plomo la firmé yo. Buenas tardes, capitán.
-
-La nota de Malena salió esa noche, con las voces de la playa: una chica del Umbral había hablado de una bahía con niebla, de una isla de piedra y de una señora que cantaba en una casa con galería. La única foto era la de Caroline en el hotel de junio; la de la mano la tenía él.
-
-—La jueza fijó audiencia en septiembre por el pedido de Estados Unidos —dijo Lucía, que llamó el sábado 29 a la mañana—. El mío lo resuelve antes. Pedí la sesión con un testigo de cada parte y un cronómetro que no sea el mío.
-
-—Te van a decir que no.
-
-—Ya sé.
-
-Lucía le preguntó por la mano, y Pedro le dijo que saludaba. A la tarde lo pasó a buscar Malena.
+El sábado 29, a la tarde, lo pasó a buscar Malena.
 
 —¿Adónde? —preguntó ella.
 
@@ -9931,11 +9727,7 @@ Lucía le preguntó por la mano, y Pedro le dijo que saludaba. A la tarde lo pas
 
 —Por afuera.
 
-—Ayer fue viernes —dijo Malena, en el semáforo de la avenida—. No fui a verlo.
-
-—Te va a mandar a pedir que vayas.
-
-—Ya me mandó a pedir. Por el defensor, el miércoles. Le contesté con el enlace de la nota del 13. —Arrancó con el verde—. La leyó. Siempre lee lo que le mando.
+—Ayer fue viernes y no fui a verlo —dijo Malena, en el semáforo de la avenida—. Ya me mandó a pedir que vaya. Le mandé la nota.
 
 Estacionó frente al muro, del lado de la calle, cerca del puesto de guardia. Un marinero de guardia seguía en su garita.
 
@@ -9949,7 +9741,7 @@ Pedro bajó y quedó con la calle adelante y el muro a la espalda, de cara a ell
 
 —¿Sabés qué pasó en el galpón de buzos en el ochenta y cuatro?
 
-—Lo sé mejor que vos, Pedro —dijo Malena, sin bajar el teléfono—. El 28 de junio entró la CONADEP con un testigo. Fotografiaron la planta baja. Cubrí los juicios. Todas las audiencias.
+—Lo sé mejor que vos, Pedro —dijo Malena, sin bajar el teléfono—. El 28 de junio entró la CONADEP con un testigo. Fotografiaron la planta baja.
 
 —Yo estaba en la puerta.
 
@@ -10005,9 +9797,11 @@ Pedro no retiró el sobre.
 >
 > Costo: excede.
 
+Lucía apoyó la credencial en el mostrador de la entrada del personal. La había sacado de la billetera en la vereda, por costumbre.
+
 —Firmás y el lunes tenés la credencial.
 
-El gerente lo dijo del lado de adentro del mostrador de la entrada del personal, con un termo en una mano y la hoja en la otra. Le había corregido los parciales en el Balseiro y todavía le decía Etchart, como en las listas. Lucía ya tenía la credencial en la mano. La había sacado de la billetera en la vereda, por costumbre.
+El gerente lo dijo del lado de adentro, con un termo en una mano y la hoja en la otra. Le había corregido los parciales en el Balseiro y todavía le decía Etchart, como en las listas.
 
 —El concurso queda como estaba, intacto. Y la gerencia levanta la presentación de mayo. Ya fuiste a la indagatoria, sabés lo que es.
 
@@ -10069,7 +9863,7 @@ Nadia sacó de la mochila una hoja doblada, escrita con su letra: veinte volunta
 
 Malena abrió un cuaderno sobre la mesa. Desde principios de septiembre filmaba la guardia del pabellón desde la Bustillo y tenía los turnos anotados: tres prefectos, que cambiaban a las ocho por el portón de servicio del alambre. Los sábados a la noche, una sola letra repetida, con un dibujo de anteojos al lado.
 
-—Ese sábado está él —dijo Lucía.
+—Ese sábado está él —dijo Lucía—. El de la libreta de tapa dura. El que borró «derrumbe» y puso «voladura».
 
 —¿Le van a avisar? —preguntó Pedro.
 
@@ -10225,7 +10019,7 @@ La mujer no se dio vuelta. Detrás de ella, en la niebla, había una isla de pie
 >
 > Centro Atómico Bariloche, de noche, 3/5. La mesa de la bomba de vacío.
 >
-> Contacto: la palma desnuda sobre la astilla de H-9.
+> Contacto: la palma desnuda sobre la astilla de J. Freire.
 >
 > Pedido: medirla.
 >
@@ -10437,7 +10231,7 @@ El martes 6 habían llegado a Mar del Plata.
 
 El domingo 11 almorzaron en Los Tilos con Javier, Malena y Lucía. Rosa sacó el cuaderno de tapa azul de la cartera y la birome verde, y escribió un renglón. Lo tapó con la mano mientras escribía.
 
-Se despertó con luz de día. Era lunes, feriado, y el reloj de la mesa de luz marcaba las ocho. Se quedó acostado, oyendo los colectivos de la costanera, y tardó en entender qué era lo raro. Había dormido de corrido.
+Pedro se despertó con luz de día. Era lunes, feriado, y el reloj de la mesa de luz marcaba las ocho. Se quedó acostado, oyendo los colectivos de la costanera, y tardó en entender qué era lo raro. Había dormido de corrido.
 
 # Epílogo
 
@@ -10445,7 +10239,7 @@ Se despertó con luz de día. Era lunes, feriado, y el reloj de la mesa de luz m
 
 > Sesión del 19 al 20/9/2026. Centro Atómico Bariloche, pabellón viejo. Puerta abierta.
 >
-> Núcleo: bajo lona, sobre tacos de madera. Mirado desde las 22.20.
+> Núcleo: bajo lona, sobre tacos de madera. Observación: desde las 22.20.
 >
 > Cadena: 180 personas, en 4 filas, mano con mano. Foco: L. E.
 >
@@ -10559,7 +10353,7 @@ Dejó la caja sobre la mesa, al lado de la torta. Rosa no tocó la caja y le hab
 
 —Hoy no, mi hijo.
 
-Javier había visto entrar a Abigail y no había pasado nada. Miraba la puerta detrás de ella. Cuando entró un enfermero con la bandeja de los remedios, Javier dejó la cuchara y lo siguió con la cabeza hasta la otra puerta, y recién entonces volvió a la torta.
+Javier había visto entrar a Abigail y no había pasado nada. Cuando entró un enfermero con la bandeja de los remedios, Javier dejó la cuchara y lo siguió con la cabeza hasta la otra puerta, y recién entonces volvió a la torta.
 
 Abigail no se sentó. Esperaba a Lucía sin decir a qué venía, y Lucía no le preguntó. Tenía en el bolso, el que le había dado a Malena en la puerta, el sobre con las fotocopias del cuaderno de Rosa. Si lo sacaba, la pregunta siguiente era la otra. Y el nombre lo diría mal. Lo había oído una vez, adentro, en septiembre, y no sabía hacer esos sonidos con la boca.
 
@@ -10573,7 +10367,7 @@ Entonces Abigail volvió. Se paró al lado de la silla, junto a Javier, sin sent
 
 Del otro lado contestó una voz de mujer vieja, lenta, con el ruido de una casa de noche atrás. Para Lucía eran clics secos y separados, cada uno con su silencio, como un contador con poca cuenta. Entendió una sola palabra en el medio, porque era un nombre que conocía: Abigail.
 
-Javier miró a Abigail desde abajo, con la cuchara quieta en el plato, y dijo la palabra, con la voz finita de un chico que llama a quien lo cuida.
+Javier, con la cuchara quieta en el plato, dijo la palabra, con la voz finita de un chico que llama a quien lo cuida.
 
 —Acá estoy, mi hijo —dijo Rosa, que fue la primera en darse vuelta, y se agachó hacia él.
 
@@ -10587,11 +10381,11 @@ Preguntó despacio, para que Malena lo pasara: si alguien le había dicho esa pa
 
 —Tráigalo, Rosa.
 
-Rosa fue a la guardia y volvió con un cuaderno de tapa azul igual al otro, ya lleno, con las hojas abombadas de tanta birome. Era el del año pasado. Lo abrió sobre la mesa y fue para atrás, buscando marzo. En octubre se detuvo un segundo y siguió. Lucía, que estaba al lado, alcanzó a leer el renglón de costado, en verde:
+Rosa fue a la guardia y volvió con un cuaderno de tapa azul igual al otro, ya lleno, con las hojas abombadas de tanta birome. Era el del año pasado. Lo abrió sobre la mesa y fue para atrás, buscando marzo. En octubre se detuvo un segundo y pasó la hoja. Lucía, que estaba al lado, alcanzó a leer el renglón de costado, en verde:
 
 «11/10, 13.30. Vino la doctora. Le hizo la venia. Comió todo».
 
-Rosa llegó a marzo y dejó el cuaderno abierto entre la torta y los dátiles. Puso el dedo en el renglón:
+Rosa llegó a marzo y dejó el cuaderno abierto entre la torta y los dátiles. El renglón era este:
 
 «28/3, 03.40. Hizo un ruido con la lengua, como para llamar a un caballo. Lo repitió tres veces. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo».
 
@@ -10627,7 +10421,7 @@ Malena tradujo eso también. Abigail no preguntó nada sobre Vogel. Repitió el 
 
 Malena empezó a traducir y se calló a la mitad. Lucía había entendido.
 
-El único vivo que la había visto de frente tenía cien años y miraba la puerta. Pedro miraba a Lucía, como en la cabaña antes de cada sesión.
+El único vivo que la había visto de frente tenía cien años. Pedro miraba a Lucía, como en la cabaña antes de cada sesión.
 
 En esa sala la única que tenía con qué era ella.
 

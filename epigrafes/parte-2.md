@@ -8,7 +8,7 @@
 >
 > Lo escribo antes de abrirlo, para que conste la fecha: con Z en el arco, la reacción se sostiene sola.
 >
-> El técnico pidió que nadie lo mire. Yo tampoco. Le pregunté si también estaba prohibido pensar en él, y me dijo que eso más que nada. Me reí delante de los soldados.
+> El técnico pidió que nadie lo mire. Le pregunté si también estaba prohibido pensar en él, y me dijo que eso más que nada. Me reí delante de los soldados.
 
 ## cap-09
 
@@ -32,7 +32,7 @@
 >
 > El 2 no vuelve a sonar hasta que me aparto del cajón. Revisé válvulas, tensión y cables. Están bien.
 >
-> Un blindaje sin peso. Por eso, desde afuera, no se va a medir nada de lo que pase adentro.
+> Hipótesis: un blindaje sin peso. Por eso, desde afuera, no se va a medir nada de lo que pase adentro.
 >
 > El técnico dice que en Alemania lo hacía a veces, y que no lo trajeron para eso.
 
@@ -54,7 +54,7 @@
 
 > 24.3.51. Buenos Aires.
 >
-> Se anunció esta mañana en la Casa de Gobierno, con mis palabras. Esta noche la radio del hotel lo repite cada hora, entre un tango y el pronóstico. Cuando entré al comedor se pusieron de pie y aplaudieron.
+> Se anunció esta mañana en la Casa de Gobierno, con mis palabras. Esta noche la radio del hotel lo repite cada hora. Cuando entré al comedor se pusieron de pie y aplaudieron.
 >
 > Z no figura en el comunicado. No lo nombré.
 >
@@ -64,7 +64,7 @@
 
 > 7.7.51.
 >
-> Otra vez la muchacha. Llega cuando suelto el material, en el rato que después falta en el cuaderno. Rapada, flaca, con un frío que yo también siento. Dice nombres, uno detrás de otro, cada uno con la edad y un pueblo; pocos en alemán, los demás en lenguas que no hablo. Antes del primero dice uno que debe de ser el suyo. Oigo una H y una L.
+> Otra vez la muchacha. Llega cuando suelto el material, en el rato que después falta en el cuaderno. Rapada, flaca, con un frío que yo también siento. Dice nombres, uno detrás de otro, cada uno con la edad y un pueblo; pocos en alemán, los demás en lenguas que no hablo. Antes de la lista dice un nombre. Oigo una H y una L.
 >
 > Anoto: H. L.
 >
@@ -78,7 +78,7 @@
 >
 > Del cajón de descarte del Laboratorio 2 faltan piedras otra vez. Se las llevan los albañiles, de recuerdo, en el bolsillo. Uno, el año pasado, dijo que se llevaba la suya porque estaba tibia. Las del descarte están tibias porque el cajón está al lado de la estufa. Que se las lleven.
 >
-> Mis cajas son otra cosa. El de la Marina, Z., guarda papeles en la 41, que es de plomo y es mía. Le pintó a mano un trébol de radiación en la tapa. Dice que son papeles que no son míos y que no los lea. No los leí. La medí cuando se fue: adentro no hay nada que emita.
+> El de la Marina, Z., guarda papeles en la 41, que es de plomo y es mía. Le pintó a mano un trébol de radiación en la tapa. Dice que son papeles que no son míos y que no los lea. No los leí. La medí cuando se fue: adentro no hay nada que emita.
 
 ## cap-15
 
@@ -86,6 +86,4 @@
 >
 > Se fueron después de 4 días de placas y de preguntas en castellano. El arco no llega a la temperatura: lo midieron bien. Me piden que escriba que fue un error mío. Fue un error mío, el del arco.
 >
-> Todos los que cruzan a la isla piden ver el pozo. Se paran en el borde del hormigón y miran para abajo.
->
-> Lo llené yo, en marzo del 51.
+> Todos los que cruzan a la isla piden ver el pozo. Lo llené yo, en marzo del 51.

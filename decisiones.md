@@ -3536,3 +3536,6 @@ En los dos AJUSTA manda la página: se alinean la biblia y las fichas. El BLOQUE
 
 ## 2026-11-30 · Fin del libro sin el script de workflow (orquestador, pedido de Fran)
 El límite semanal cortó la beta de la Parte Dos y Fran pidió no esperar más: el orquestador termina el libro a mano según `finalizar.md`, con el estado en `finalizar.json`. Claude escribe la prosa y el diseño (escritor, arquitecto, epigrafista); Codex hace todo lo que no es escribir (panel, juez a ciegas en un modelo distinto, continuidad, hechos, corrector, lecturas completas). La beta de las Partes Dos a Cinco es de una vuelta por capítulo (antes: hasta tres en el bucle completo); el paso de lecciones por capítulo y la deriva por capítulo se saltean, y lo que rompan lo recogen las lecturas completas de la postbeta.
+
+## 2026-12-01 · El epígrafe de cap-36 sale (orquestador)
+cap-36 se fundió en cap-35 en la alfa, pero su epígrafe seguía en `epigrafes/parte-5.md` sin imprimirse (el compilador solo pone epígrafes de capítulos en el orden). Se archiva en `.thrash/corte-cap-36/epigrafe-cap-36.md`; `libro.py siembras` sigue en 0 perdidas.
