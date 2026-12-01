@@ -1,32 +1,27 @@
 # cap-17 — La primera noche
 
-**POV:** Lucía. Jueves 18/6/2026 a madrugada del viernes 19, Capilla del Monte. Texto: v24 (correcciones sin juez de v23 sobre v22, 2026-11-24).
+**POV:** Lucía. Jueves 18 y madrugada del viernes 19 de junio de 2026, Capilla del Monte.
 
 ## Qué pasa
-1. **La casa del Umbral.** Lucía mide la cajita con la sonda. Esa mañana leyó un correo de Personal: «con indagatoria fijada». Ismael muestra la piedra: el abuelo albañil de Huemul, «porque estaba tibia». Tres grados sobre el aire. Nadia: «Volvió bradicárdico. Eso no lo dice el video.» Hollis pregunta por la piedra; Lucía a Funes: «—Ese hombre es peligroso.»; Funes lo saca; a Ismael, «Un turista».
-2. **El hostal.** Sola, filmándose, la astilla contra la pesa. En el video vuelve a los trece minutos y doce segundos. Anota «Capilla: ¿13?»: lo más bajo, lejos del mar. No hace la cuenta.
-3. **La ronda.** Veinticuatro sin guantes; Ismael pide ángeles. Cada uno cuenta una señora con manta de hospital en una cocina de azulejos verdes. Julián: «—Es mi mamá.»; «Esta vez la vimos todos».
-4. **La cuenta.** Lucía, en público: «veintidós personas vieron lo mismo»; en el margen, «no inventa». Nadia: «Yo también la vi». La suma: «¿1/6? ¿1/7?». Pide el foco del sábado; Ismael: «Lo vemos con los Hermanos». En la mochila de Funes, la culata de un arma.
 
-## Qué aprende cada uno
-- **Lucía:** que Hollis está en Capilla; 13 minutos lejos del mar; que la ronda ve lo mismo y el foco paga más; que Funes está armado.
-- **Funes:** que el extranjero es peligroso; que ella quiere el foco y vio el arma.
-- **Ismael:** la cifra; que ella quiere el foco; «Un turista» (falso).
+Lucía llega al Umbral para observar una ronda con planilla y reloj. El correo de Personal anuncia la sustanciación «postergada sin fecha» y la causa «con indagatoria fijada». La piedra que Ismael atribuye a su abuelo de Huemul está tres grados sobre el aire. Cuando él suelta la piedra queda inmóvil unos segundos. Julián explica la cadena sin guantes; Nadia revela que él volvió bradicárdico.
 
-## Qué cambia
-Lucía avala al Umbral con un número y se pone en la mira de Funes.
+El hombre de la barranca llega en una pick-up plomo estacionada de culata y apunta su teléfono a la vitrina. Lucía alerta a Funes, quien lo saca, miente a Ismael y vigila el bolsillo de ella. El visitante ve a Lucía.
 
-**Apertura:** acción. **Cierre:** peligro (gesto). Última oración: «Funes vio adónde apuntaba la luz y subió el cierre.»
+En el hostal, Lucía prueba la astilla contra una pesa: queda inmóvil trece minutos y doce segundos, su menor cifra y la única lejos del mar. Anota «Capilla: ¿13?».
+
+De noche, veinticuatro personas piden ángeles. Lucía interroga a quienes vuelven: describen a una mujer con manta de hospital en una cocina de azulejos verdes. Julián reconoce a su madre. Ismael tarda tres horas de unas diecinueve acumuladas. Lucía declara que veintidós le dijeron lo mismo; Nadia agrega su testimonio. Lucía quiere pedir por su padre en 1997, pero a Ismael solo le dice que quiere ser foco el sábado para medir. Él aplaza la respuesta. Ella ve un arma en la mochila de Funes; él se da cuenta.
+
+**Qué cambia:** Ismael obtiene el aval de Lucía. Ella conoce el costo; Funes sabe que pidió el foco y vio el arma, pero desconoce el motivo.
+
+**Apertura:** acción, mano en la vitrina. **Cierre:** peligro en un gesto. Última oración: «Funes vio adónde apuntaba la luz y subió el cierre.»
 
 ## Imágenes ya usadas: no repetir
-- Funes contando gente con el dedo.
-- La sonda sobre la tapa; tres grados.
-- La mano a medio camino del termo.
-- El chicle escupido en un papel.
-- El caloventor con olor a polvo quemado; el teléfono contra el vaso del baño.
-- Contar sesenta con la boca cerrada.
-- El vapor de las bocas en el haz rojo.
-- La mano en la axila para escribir.
-- La escarcha en los hombros de la túnica.
-- «señora» en cada fila.
-- La culata con el dibujo de goma.
+
+- El dedo de Funes contando sillas; la mano de Ismael suspendida entre piedra y termo.
+- La pick-up de culata; el teléfono dirigido a la vitrina.
+- La pesa en la percha y el teléfono contra el vaso.
+- El vapor de las bocas en el haz rojo; la mano en la axila para escribir.
+- La cocina de azulejos verdes; «señora» en cada fila.
+- El brazo suspendido, la escarcha en la túnica y los dedos de Nadia en el cuello.
+- La culata bajo la tercera manta y el cierre de la mochila.

@@ -94,7 +94,7 @@
    },
    "cap-17": {
     "parte": "parte-3",
-    "paso": "correcciones",
+    "paso": "hecho",
     "base": 24,
     "nueva": 25,
     "ganador": 26,
@@ -220,11 +220,11 @@
    },
    "cap-31": {
     "parte": "parte-5",
-    "paso": "escritor",
+    "paso": "correcciones",
     "base": 33,
     "nueva": 34,
-    "ganador": null,
-    "final": null,
+    "ganador": 35,
+    "final": 37,
     "nota": ""
    },
    "cap-32": {
@@ -238,20 +238,20 @@
    },
    "cap-33": {
     "parte": "parte-5",
-    "paso": "escritor",
+    "paso": "correcciones",
     "base": 26,
     "nueva": 27,
-    "ganador": null,
-    "final": null,
+    "ganador": 28,
+    "final": 30,
     "nota": ""
    },
    "cap-34": {
     "parte": "parte-5",
-    "paso": "escritor",
+    "paso": "correcciones",
     "base": 20,
     "nueva": 21,
-    "ganador": null,
-    "final": null,
+    "ganador": 22,
+    "final": 24,
     "nota": ""
    },
    "cap-35": {
@@ -274,11 +274,11 @@
    },
    "cap-38": {
     "parte": "parte-5",
-    "paso": "escritor",
+    "paso": "correcciones",
     "base": 22,
     "nueva": 23,
-    "ganador": null,
-    "final": null,
+    "ganador": 24,
+    "final": 26,
     "nota": ""
    },
    "cap-99": {
