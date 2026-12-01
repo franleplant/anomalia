@@ -20,7 +20,7 @@ Basualdo estaba en la mesa de siempre, contra la ventana, con el diario abierto 
 
 Prendió el cigarrillo con la espalda contra el viento. Pedro le dio la nota. Basualdo la leyó entera, con el cigarrillo en la boca, y se la devolvió por el mismo doblez.
 
-—El pabellón del portón de carga. ¿Tiene llave?
+—Las cajas están en el pabellón del portón de carga —dijo Pedro—. ¿Tiene llave?
 
 —La devolví cuando me retiré.
 
@@ -34,7 +34,11 @@ Pedro siguió en la vereda. Basualdo fumó, mirando el puerto.
 
 Tiró la ceniza al cordón.
 
-—Lo de Informaciones no fue nunca al archivo general, capitán. Estaba en el edificio de arriba, con su llave y su gente. Lo de Zubiría es la carpeta madre: lo que la Custodia, como le dicen arriba, no quería a la vista terminaba en su legajo, fuera del año que fuera. Ahora dicen que la Base no se vende, y por las dudas se mudan. El lunes vienen los camiones. Las cajas del Especial 45 salen primero, así que las bajaron al pabellón del portón, a esperar. —Lo miró por primera vez—. Si es esta semana, es mañana. El lunes ya no están.
+—Lo de Informaciones no fue nunca al archivo general, capitán. Estaba en el edificio de arriba, con su llave y su gente. Ahora dicen que la Base no se vende, y por las dudas se mudan. El lunes vienen los camiones, y las cajas del Especial 45 salen primero.
+
+—Busco a mi padre. Freire, Javier. San Antonio Este, 1945.
+
+—Con ese nombre no va a encontrar caja. —Lo miró por primera vez—. Busque el legajo de Zubiría. Lo que la Custodia, como le dicen arriba, no quería a la vista terminaba ahí, fuera del año que fuera. Si es esta semana, es mañana. El lunes ya no están.
 
 —Usted no tiene por qué venir.
 
@@ -56,7 +60,7 @@ La Base tenía guardia de feriado y la plaza de armas vacía. Entraron por la gu
 
 Cruzaron el patio. El galpón de buzos quedaba a la izquierda. Pedro miró al frente, hacia la dársena, donde el único submarino amarrado estaba a oscuras.
 
-El pabellón era de ladrillo, con un portón de chapa para los camiones y una puerta chica al costado. Basualdo metió la llave, apoyó el hombro contra la hoja y la hizo girar en dos tiempos. Algo cedió adentro de la cerradura con un ruido de hueso.
+El pabellón era de ladrillo, con un portón de chapa para los camiones y una puerta chica al costado. Basualdo metió la llave, apoyó el hombro contra la hoja y la hizo girar en dos tiempos. La puerta cedió hacia adentro.
 
 —Del ochenta y dos —dijo Basualdo, y prendió el primero—. Zubiría firmaba todo por orden del General. En todos mis años de archivo no vi una orden del General.
 
@@ -86,11 +90,11 @@ Lucía se lo había contado en la caleta: un papel ya escrito en una mesa y un o
 
 > A. Zubiría, C.C.
 
-Constaba la hora en que el suscripto había dado la orden y la hora en que lo había encontrado. Dónde había estado el suscripto entre una y otra, el parte no lo decía. Su padre tenía dieciocho años y había estado esas horas con los ojos abiertos en una playa, y alguien había mirado el reloj al irse y al volver.
+Dónde había estado el suscripto entre una hora y otra, el parte no lo decía. Su padre tenía dieciocho años y había estado esas horas con los ojos abiertos en una playa, y alguien había mirado el reloj al irse y al volver.
 
-Abrochada detrás, media hoja más: un acta del mismo 18 de julio. «Se incineraron los papeles del puesto, incluido un (1) cuaderno en idioma alemán; testigo, Mro. J. Freire». Abajo, otra vez la firma torcida. El recibo de la lata decía «para su destrucción»; esto decía que se había hecho, y que su padre lo había visto.
+Abrochada detrás, media hoja más: un acta del mismo 18 de julio. «Se incineraron los papeles del puesto, incluido un (1) cuaderno en idioma alemán; testigo, Mro. J. Freire». Abajo, otra vez la firma torcida. El recibo de la lata decía «para su destrucción».
 
-Le sacó una foto a cada hoja. Al fondo de la carpeta, suelta, había una ficha de cartulina.
+Fotografió las tres hojas, y en adelante cada una que leía. Al fondo de la carpeta, suelta, había una ficha de cartulina.
 
 «J. Freire. Testigo. Confiable».
 
@@ -98,25 +102,23 @@ Pedro había escrito esa palabra en las calificaciones de sus cabos buenos, los 
 
 Debajo, a máquina, con otra cinta y otra fecha: «Rev. 9/70. Caja personal: recibo; pañuelo con piedra negra. Se deja».
 
-Pedro le sacó la foto a la ficha y la devolvió a su lugar, al fondo.
+Pedro la devolvió a su lugar, al fondo.
 
-La carpeta de al lado, en el mismo legajo, se llamaba «Clausura». Adentro había un procedimiento de 1953, cuatro hojas a máquina y un croquis en papel de calco: una ladera y, metida en ella, una galería, una «boca de tierra» arriba, un túnel que bajaba, una «cámara» al fondo y una línea de rayitas que decía «nivel del lago». Las cotas iban en metros desde la playa. No había un nombre de lugar ni una coordenada en ninguna de las cuatro hojas. En la última, a mano, al pie de un cuadro de tres renglones, encima del sello violeta «S.I.N.» y de la firma «A. Zubiría, C.C.»:
+La carpeta de al lado, en el mismo legajo, se llamaba «Clausura». Adentro había un procedimiento de 1953, cuatro hojas a máquina y un croquis en papel de calco: una ladera y una galería que bajaba desde una «boca de tierra» hasta una «cámara», con una línea de rayitas que decía «nivel del lago». Las cotas iban en metros desde la playa. No había un nombre de lugar ni una coordenada en ninguna de las cuatro hojas. En la última hoja, a mano, encima del sello violeta «S.I.N.» y de la firma «A. Zubiría, C.C.»:
 
 «Tres (3) cargas: boca de tierra, túnel, cámara. Con lo que haya adentro».
 
-La ladera dibujada caía como la que había visto el martes 9 desde la playa de canto rodado. Pero un croquis sin nombre se parecía a cualquier ladera, y él no tenía un solo dato que la pusiera en el Brazo. La fotografió igual, hoja por hoja. En la tapa del legajo, sujeta con un clip nuevo, había una ficha en lápiz rojo, con otra letra.
+La ladera dibujada caía como la que había visto el martes 9 desde la playa de canto rodado, o como cualquier otra. En la tapa del legajo, sujeta con un clip nuevo, había una ficha en lápiz rojo, con otra letra.
 
 «Freire, P. — pregunta en el café del puerto por personal de Informaciones. 20/4. Comunicado».
 
-Comunicado a quién, no decía. Afuera, la punta del cigarrillo subía hasta la boca de Basualdo y volvía a bajar. Le sacó una foto a la ficha y siguió.
+Comunicado a quién, no decía. Afuera, la punta del cigarrillo subía hasta la boca de Basualdo y volvía a bajar.
 
 Lo último del legajo era una hoja oficio escrita a lo largo de muchos años, con cintas distintas. Tenía una columna de apellidos y otra de fechas, con un encabezado a mano: «Bautismo». Todas las fechas eran de mayo. Algunos apellidos los había oído en la cámara de oficiales, dichos con respeto. El último renglón escrito tenía otra máquina.
 
 «5/96. Freire, P. Candidato. Hijo de J. Freire. No apto por exceso de escrúpulo».
 
 En mayo de 1996 había manejado el 505 gris de la flota hasta el Brazo, con Olaciregui al lado, y lo había esperado al volante frente a la casa del viejo. A la vuelta, de noche, en la ruta, Olaciregui abrió en la falda el paquete de papel de diario, y Pedro le preguntó una sola cosa: «¿Quién es el viejo, señor?». Olaciregui no contestó. Pedro no volvió a preguntar en treinta años.
-
-Lo habían descartado por esa pregunta.
 
 Para llegar a esa hoja había sacado medio legajo. Pedro juntó las carpetas, las golpeó de canto contra la tapa de cartón hasta que quedaron parejas y recién entonces volvió a la hoja oficio.
 
@@ -134,7 +136,7 @@ La linterna entró antes que ella y le dio en la cara. Detrás venía una tenien
 
 —Capitán Freire. —Bajó la luz al pecho de él—. Dejá eso en la caja, por favor.
 
-Lo conocía por el nombre y por el grado, y lo tuteaba igual. Pedro dejó la hoja oficio arriba de la pila, donde la había tenido abierta. La teniente la alumbró y la leyó sin apuro hasta el último renglón escrito. Ahí la luz se detuvo, y subió a la cara de Pedro.
+Pedro dejó la hoja oficio arriba de la pila, donde la había tenido abierta. La teniente la alumbró y la leyó sin apuro hasta el último renglón escrito. Ahí la luz se detuvo, y subió a la cara de Pedro.
 
 —Apagá la linterna del teléfono.
 
@@ -162,19 +164,17 @@ Lo escribió así, con esas palabras, y cuando terminó le dio vuelta el formula
 
 —Leela y firmá.
 
-Pedro la leyó. «Lugar: pabellón portón de carga». «Causante: Freire, Pedro. CN (R)». En «Hora de ingreso» había escrito «21.08». Era la hora que la pantalla le había mostrado en la puerta, al prender la linterna. Ella había entrado en el pabellón mucho después, cuando el cigarrillo se apagó. En «Elementos en poder del causante», con la misma letra de imprenta: «Sin elementos».
+Pedro la leyó. «Lugar: pabellón portón de carga». «Causante: Freire, Pedro. CN (R)». En «Hora de ingreso» había escrito «21.08». Era la hora que la pantalla le había mostrado en la puerta, al prender la linterna. En «Elementos en poder del causante», con la misma letra de imprenta: «Sin elementos».
 
-Pedro levantó la vista. Ella miraba el formulario.
+Pedro levantó la vista. Ella miraba el formulario. La hora no se la había preguntado. Y el teléfono no se lo había pedido a propósito.
 
-Lo había dejado trabajar una hora. Y el teléfono no se lo había pedido a propósito.
-
-Firmó donde decía «Causante». La teniente firmó al lado, «V. Medina, TN», sin mirarlo, y le dijo al cabo que el oficial de servicio resolvía a la mañana. El cabo le pidió el cinturón.
+Firmó donde decía «Causante». La teniente firmó al lado, «V. Medina, TN», sin mirarlo, y levantó el interno. El oficial de servicio dispuso el arresto por teléfono, y ella lo asentó en el libro de novedades. A la mañana se resolvía si seguía. El cabo le pidió el cinturón.
 
 * * *
 
-La celda tenía un banco de cemento, una puerta de chapa con mirilla y una luz detrás de una rejilla que no se apagaba. Era la noche más larga del año, y el frío subía del piso por las suelas.
+La celda tenía un banco de cemento, una puerta de chapa con mirilla y una luz detrás de una rejilla que no se apagaba. El frío subía del piso por las suelas.
 
-Pedro apoyó las palmas contra la pared y empezó con las flexiones, como en la escollera antes de entrar al agua. Su padre había firmado lo que escribió otro, y su propio renglón en la hoja oficio también lo había escrito otro, después de que él manejara un auto hasta una casa y esperara afuera. «No apto por exceso de escrúpulo». Con ese renglón bajó y subió contra la pared hasta que le ardieron los brazos y el frío dejó de importarle.
+Pedro apoyó las palmas contra la pared y empezó con las flexiones, como en la escollera antes de entrar al agua. Bajaba con la firma torcida de su padre debajo de la letra de Zubiría. Subía con «No apto por exceso de escrúpulo». Siguió contra la pared hasta que le ardieron los brazos y el frío dejó de importarle.
 
 A la madrugada, al levantarse del banco, la rodilla izquierda le avisó. Cargó el peso en la otra pierna, con la mano en la pared, hasta que la rodilla aguantó. El teléfono seguía en el bolsillo del pantalón. Nadie había abierto la mirilla en toda la noche.
 
@@ -188,7 +188,7 @@ Pedro agarró el paquete y lo siguió por el pasillo hasta la guardia. Ahí esta
 
 —Teniente. Sentate, por favor, que es domingo.
 
-Ella no se sentó. Olaciregui le pidió al oficial de servicio el acta de la noche y la leyó entera, de pie, renglón por renglón. Pedro lo vio detenerse en la hora de ingreso y seguir. Firmó abajo, en el espacio en blanco, sin cambiar una palabra, y se la devolvió al oficial.
+Ella no se sentó. Olaciregui le pidió al oficial de servicio el acta de la noche y la leyó entera, de pie, renglón por renglón. Pedro lo vio detenerse en la hora de ingreso y seguir. Firmó abajo, en el espacio en blanco, sin cambiar una palabra, y se la devolvió al oficial. El oficial firmó el cese del arresto debajo.
 
 —Bien labrada —le dijo a Medina.
 
@@ -198,9 +198,9 @@ Olaciregui le sonrió y salió con Pedro. En la puerta de la Base le abrió la p
 
 —Te llevo.
 
-Una noche entera sin aviso a un fiscal solo se sostenía como arresto, y un arresto pedía un parte escrito y un superior que lo firmara. Pedro podía pedir ese parte, o un abogado, y quedarse en la guardia hasta que llegara.
+Pedro podía pedir el parte del arresto y esperar en la guardia a un abogado. Olaciregui le sostenía la puerta. Pedro se subió.
 
-Se subió al auto. Olaciregui manejó por la costanera, despacio, con las dos manos en el volante.
+Olaciregui manejó por la costanera, despacio, con las dos manos en el volante.
 
 —¿Cómo lo ves a tu viejo?
 
@@ -208,7 +208,7 @@ Se subió al auto. Olaciregui manejó por la costanera, despacio, con las dos ma
 
 —Igual es bueno, a los noventa y nueve. —Esperó a que pasara un colectivo—. ¿Y La Angostura? Linda en junio.
 
-Pedro no le había dicho La Angostura a nadie de la Base. Lo habían seguido hasta la puerta de Tomás. Un semáforo después, con el mismo tono, Olaciregui agregó que la cerradura del pabellón la cambiaban el lunes y que al suboficial Basualdo le iban a retirar el pase de la Base.
+Pedro no le había dicho La Angostura a nadie de la Base. Un semáforo después, con el mismo tono, Olaciregui agregó que la cerradura del pabellón la cambiaban el lunes y que al suboficial Basualdo le iban a retirar el pase de la Base.
 
 —Una pena —dijo—. Era un buen archivero.
 
@@ -228,11 +228,7 @@ A la tarde fue a Los Tilos con el sobre de la cuota de mayo. La administradora l
 
 Buscó el recibo en una carpeta y se lo mostró. Donde iba el nombre del que pagaba decía «Consumidor final».
 
-—La trajo un señor, en efectivo. Un señor muy amable.
-
-Ella le vio el sobre en la mano y se apuró a tranquilizarlo.
-
-—No se preocupe, que no es un desconocido. Es el mismo que en abril vino por las llaves de la casa de don Javier, usted ya se había ido. El sábado 18. Quería traerle el abrigo del ropero, por el frío. Las devolvió el lunes, como había dicho.
+—La trajo un señor, en efectivo. Un señor muy amable. —Le vio el sobre en la mano—. No se preocupe, que no es un desconocido. Es el mismo que en abril vino por las llaves de la casa de don Javier, usted ya se había ido. El sábado 18. Quería traerle el abrigo del ropero, por el frío. Las devolvió el lunes, como había dicho.
 
 Detrás de ella, en un tablero, colgaban las llaves de los residentes, cada una con su apellido. Pedro guardó el sobre en la campera.
 
@@ -256,7 +252,7 @@ Su padre se enderezó en la silla. Lo miró de abajo arriba, la cara, los hombro
 
 Pedro le acercó una silla y se sentó al lado. Rosa trajo del office un plato hondo con el caldo que él había llevado el domingo anterior.
 
-—Se lo guardé en el freezer —dijo.
+—Se lo guardé en el freezer —dijo, y le acercó la primera cucharada.
 
 Su padre tomó dos cucharadas y dejó que Rosa siguiera. Pedro dejó el paquete de galletitas en la mesa, cerrado, y no lo abrió nadie.
 
