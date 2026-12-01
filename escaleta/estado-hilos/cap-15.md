@@ -1,26 +1,26 @@
 # Estado de los hilos después de cap-15
 
-Foto del estado del libro **después de cap-15** («Vos, pelá»), sobre el texto cerrado en `capitulos/cap-15.md` (**recierre de la beta, 2026-11-24: v12** = v8 con las correcciones sin juez de v9 a v12: sale la atribución a Lagerström de la réplica de Kreimer, sale el gesto de los anteojos limpiados con la corbata, *jean* en cursiva; `informes/pendientes.md`, lecturas completas de la alfa; `cap-15-v12-mecanico.md`. **Antes, recierre de la alfa: v8** = v5, ítem 16 de `informes/plan-revision.md` (la cédula de indagatoria, Gastón explota, una sola vía al Umbral, la carta sin transcribir entera, la astilla en el bolsillo, Lucía manda las fotos a sabiendas, las fotos del manuscrito en el correo, Lagerström corto), con las correcciones sin juez de v6 a v8; `cap-15-v7-continuidad.md`: BLOQUEANTES 0, AJUSTA 11; `cap-15-v8-mecanico.md`: CORREGIR 0). Solo lo que está en página; lo que todavía no se reveló no entra. La foto archivada de la primera escritura de la Parte Dos no vale, y tampoco las notas *Cierre de cap-15 (2026-11-12)* del ledger ni las filas de cap-15 de las tablas archivadas de `quien-sabe-que.md`, la cronología y el glosario. Las fotos de cap-16 en adelante no se reescriben: lo que esta revisión cambia y ellas daban por hecho va en AJUSTA. Cap-15 no es el último capítulo cerrado en orden de lectura: esta foto no se copia a `escaleta/estado-hilos.md`. Cierra la Parte Dos.
+Foto **después de cap-15**, sobre el texto vigente de `capitulos/cap-15.md`, revisada el 2026-11-30. Solo contiene lo visto por el lector hasta aquí. Las fotos de cap-16 en adelante no se reescriben; sus supuestos afectados se registran en AJUSTA. Cap-15 cierra la Parte Dos y no es el último capítulo cerrado, por lo que esta foto no se copia a `escaleta/estado-hilos.md`.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
 | H-01 El objeto y sus reglas | Ningún uso en página. La astilla, una vez, sin uso: al leer «Sé dónde está lo que usted busca.», «Se llevó la mano al bolsillo del pantalón, donde tenía la astilla en el pañuelo, y la dejó ahí.» De lejos, en el video: Julián «toqué la piedra y me fui, y cuando volví habían pasado horas, horas, y para mí fue nada», la boca seca, las manos heladas, «Como que alguien me estaba leyendo.» (R8, R10 y R13 sin explicar; el costo, en el cuerpo de un testigo). Lucía lo compara con la hoja de Los Coihues: «Estaba todo ahí, con su letra.», y en su cabeza: «Si la de Ismael era otro pedazo de lo mismo, la isla no era la única piedra.» Nada revela que el objeto está vivo ni que graba | 0 (de lejos) |
-| H-02 La bitácora | Epígrafe (8.9.52): la comisión se fue; «Fue un error mío, el del arco.»; el pozo que todos piden ver; «Lo llené yo, en marzo del 51. Para qué, no lo escribo ni aquí.» En la historia, nada | 0 (epígrafe) |
+| H-02 La bitácora | Epígrafe (8.9.52): la comisión se fue; «Fue un error mío, el del arco.»; el pozo que todos piden ver; «Lo llené yo, en marzo del 51.» En la historia, nada | 0 (epígrafe) |
 | H-03 El topo | Se mueve dos veces: Kreimer sabe que la buscan «los de la Marina, que este año andan más que otros inviernos» y escribe desde una cuenta ajena; Gastón descubre por la figura que la filtración salió del PDF que ella le mandó a Osvaldo («¿A quién se lo mandaste?» «A Osvaldo.»), Gastón grita y barre la tabla del pan, y ella le pide que lo calle | 0 |
 | H-04 La galería y Tomás | La carta llega al Centro y Gastón la trae de Mesa de Entradas el viernes 5 (no se transcribe entera: «Sé dónde está lo que usted busca.», «Venga sola.», la posdata nombrada); Lucía la lee como trampa («el americano tenía su teléfono, con las fotos de la planilla») y la aparta; Pedro tiene foto de la carta y del sobre con el remitente, y deduce «A esto lo trajo alguien.» | 0 |
 | H-05 La Custodia y la extracción | Por Kreimer («los de la Marina») y en la cabeza de Lucía: manda las fotos al teléfono de Pedro sabiendo que lo leen («Si era una trampa, que vieran que no la contestaba.»). Quién lee, la página no lo dice (lo cobra cap-20) | 0 |
 | H-06 Wade Meridian | Una línea en la cabeza de Lucía: «Y el americano tenía su teléfono, con las fotos de la planilla: cualquiera que lo hubiera abierto sabía qué buscaba ella.» | 0 (mención) |
-| H-07 El Umbral | Vuelve fuerte: Ismael tiene nombre y canal (Comunidad del Umbral); la vigilia «arriba, en el cerro», la noche del sábado 20, el invierno el domingo 21 a las cinco y veinticuatro; Julián «cruzó el Umbral»; el video llega adjunto al correo de Nadia (una sola vía). Alerta cerrada | 0 |
+| H-07 El Umbral | Vuelve fuerte: Ismael tiene nombre y canal (Comunidad del Umbral); la vigilia «arriba, en el cerro», la noche del sábado 20, el invierno el domingo 21 a las cinco y veinticuatro; Julián «Yo crucé el Umbral.»; el video llega adjunto al correo de Nadia (una sola vía). Alerta cerrada | 0 |
 | H-08 La cortina de Hitler | Sin mover (sale el clip de Iriarte, por ficha) | 3 |
-| H-09 Raúl y 2003 | Raúl en boca de Kreimer: «Tu viejo nos traía acá los domingos», «él siempre encontraba algo que había cambiado, y lo anotaba»; «hagas como la otra vez» (RV-08, vis. 2), sin nombrar 2003 | 0 |
+| H-09 Raúl y 2003 | Raúl en boca de Kreimer: «Tu viejo nos traía acá los domingos», «él siempre encontraba algo cambiado y lo anotaba»; «hagas como la otra vez» (RV-08, vis. 2), sin nombrar 2003 | 0 |
 | H-10 Pedro y la Armada | Tenue: «los de la Marina»; Pedro, por teléfono, pide la foto | 0 (tenue) |
-| H-11 La Anomalía | Tenue: Gastón, «el índice está planchado, nada, ni una tormentita» | 0 (tenue) |
+| H-11 La Anomalía | Tenue: Gastón, «el índice planchado, ni una tormentita» | 0 (tenue) |
 | H-12 Hanna y los nombres | Sin mover | 2 |
-| H-13 La ley | **Se mueve**: la cédula, «la citaban a prestar declaración indagatoria el martes 4 de agosto» (P-509); el juzgado busca un domicilio (Kreimer); la postulación «en suspenso» mientras dure la causa | 0 |
-| H-14 La mujer de la bahía | PF-09 en página: «¿Huemul?» junto al renglón de la isla y a «dunas y niebla: no cuadra», en la hoja del 17 de mayo; «la isla no era la única piedra» empuja hacia afuera de Huemul | 0 |
-| H-15 La guardia | Sin la palabra: Facundo en la puerta de la cámara de frío, «del lado del frío», que no entra después del grito; Facundo que espera en la curva con la radio. Baja | 1 |
+| H-13 La ley | **Se mueve**: la cédula, «la citaban a una audiencia de formalización de la investigación el martes 4 de agosto.» (P-509); el juzgado busca un domicilio (Kreimer); la postulación «en suspenso» mientras dure la causa | 0 |
+| H-14 La mujer de la bahía | PF-09 en página: «¿Huemul?» junto al renglón de la isla y a «dunas y niebla: no cuadra», en la hoja del 17 de mayo; «la isla no era la única piedra.» empuja hacia afuera de Huemul | 0 |
+| H-15 La guardia | Sin la palabra: Facundo en la puerta de la cámara de frío, «del lado del frío», que no entra después del grito; Facundo que la deja en la curva de abajo. Baja | 1 |
 | H-16 Los epígrafes | Epígrafe de cap-15 (8.9.52): el arco que no llega a la temperatura; el pozo de hormigón (PF-08, P-177); «Fue un error mío, el del arco.» (P-188) | 0 |
 
 ## Facciones
@@ -31,7 +31,7 @@ Foto del estado del libro **después de cap-15** («Vos, pelá»), sobre el text
 | Wade Meridian | Nada en escena; el teléfono de Lucía, en la cabeza de ella | El teléfono en manos de Wade; Caroline prepara cap-20 | 2 |
 | Comunidad del Umbral | El video, adjunto al correo de Nadia: vigilia del solsticio, Julián | Coincide con `facciones.md` en la vigilia; la página da una sola noche (20 al 21), sin la ronda del 18 ni Capilla | alerta cerrada (0) |
 | Iriarte y la televisión | No aparece (sale el clip, por ficha); «la de la televisión» en el sobre; el noticiero en boca de Gastón | Vuelve en cap-36 | — |
-| Instituciones | Personal (el jurado del martes 16, la postulación en suspenso); el juzgado, con la cédula de indagatoria para el 4/8; Mesa de Entradas; el juzgado y la gerencia, en boca de Kreimer | Coincide con `facciones.md` (CNEA, 1-5/6: la Gerencia mueve la causa, P-509) | — |
+| Instituciones | Personal (el jurado del martes 16, la postulación en suspenso); el juzgado, con la cédula de audiencia de formalización para el 4/8; Mesa de Entradas; el juzgado y la gerencia, en boca de Kreimer | Coincide con `facciones.md` (CNEA, 1-5/6: la Gerencia mueve la causa, P-509) | — |
 | Prensa | — | — | — |
 
 ## Arcos
@@ -39,7 +39,7 @@ Foto del estado del libro **después de cap-15** («Vos, pelá»), sobre el text
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
 | Lucía Etchart | Por primera vez le dice que no a Kreimer («—Tengo dónde.») y no le pregunta cómo sabe lo de la Marina; le dice la verdad entera a Gastón cuando se la pregunta, aguanta el grito y le pide que la calle, con la llave de Kreimer en el puño; lee la cédula una vez y la pone debajo; lee la carta de Tomás como trampa y usa el teléfono leído a propósito (el rigor que se defiende y se equivoca, PF-08) y sigue la pista del chico; hace la pregunta de una física | En su lugar (cierre de la Dos: la verdad dicha a uno, el error de una persona inteligente, el método como miedo) |
-| Gastón Quiroga | Descubre solo, con la figura de la heladera, lo que ella calló cinco semanas; **explota**: la oración larga se le va en grito y barre la tabla del pan; después levanta la silla, dobla la figura y la devuelve con el mismo imán; a la mañana, el mate sin palabra; sigue sin usuario | En su lugar (R-11: él sabe; callan los dos, por pedido de ella; el plan de la alfa pide la explosión) |
+| Gastón Quiroga | Descubre con la figura lo que ella calló cinco semanas; **explota**, barre la tabla del pan, luego levanta la silla y devuelve la figura al mismo imán; a la mañana, el mate sin palabra; dice que lleva cinco semanas cargando a mano en la biblioteca | En su lugar (R-11: él sabe; callan los dos, por pedido de ella) |
 | Osvaldo Kreimer | Le ofrece salida y la llave; habla en frases largas que terminan; adelgazó (P-176); «Y por si me pasa algo.» | En su lugar (los dos callan lo mismo) |
 | Facundo Tello | Refugio con trabajo: las papas, la camioneta, la hora del mirador; sale de la cámara por el ruido y se queda en la puerta | En su lugar |
 | Pedro Freire | A distancia: pide la foto, deduce la entrega en mano | Tiene el remitente para cap-16 |
@@ -50,8 +50,8 @@ Foto del estado del libro **después de cap-15** («Vos, pelá»), sobre el text
 - Todo lo de las fotos de cap-00 a cap-14.
 - Kreimer sabe que «los de la Marina» buscan a Lucía este invierno, y escribe desde una cuenta ajena porque la suya la leen.
 - Kreimer adelgazó (el traje que le sobra); le da a Lucía la llave de su casa «por si me pasa algo».
-- Gastón sabe que la filtración salió del PDF que Lucía le mandó a Osvaldo y que ella lo sabía desde el 30/4; Facundo oye el grito («Desde el treinta») y el pedido de silencio; el nombre, la página no dice que lo oyó.
-- La causa se mueve: indagatoria el martes 4 de agosto.
+- Gastón sabe que la filtración salió del PDF que Lucía le mandó a Osvaldo y que ella lo sabía desde el 30/4; Facundo sale de la cámara de frío después del grito y oye el pedido de silencio. La página no confirma que oyera el nombre ni la fecha.
+- La causa se mueve: audiencia de formalización de la investigación el martes 4 de agosto.
 - Lucía da por leído el teléfono de Pedro y lo usa a propósito.
 - La carta de Tomás llega; Lucía no le cree; Pedro tiene la foto del remitente.
 - La piedra del Umbral da a Julián lo mismo que la astilla dio en la planilla: horas que no sintió, sed, frío, «alguien me estaba leyendo».
@@ -70,11 +70,11 @@ Foto del estado del libro **después de cap-15** («Vos, pelá»), sobre el text
 
 Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-14 siguen en sus fotos.
 
-- **Lucía** (cap-15): «—¿No me vas a preguntar nada?» / «—Medí el blanco antes y después. La muestra estaba limpia.» / «—Tengo dónde.» / «—No lo digas —dijo ella—. Todavía no. A nadie.» / «¿Cuánto tiempo exactamente? ¿Quién lo vio volver?» Coincide: el dato antes que la frase; preguntas de física.
-- **Facundo** (cap-15): «—Vos, pelá.» / «—Más finito. Que pase la luz.» / «—Una hora —dijo—. Después se pasa.» Coincide con la voz de origen (pocas palabras, de cocina, órdenes).
-- **Gastón** (cap-15): «—Vos, que en enero saliste corriendo del lago.» / «y el índice planchado, ni una tormentita, así que la estación la tengo armada en el galpón al pedo» / «—Una captura no le agrega a un archivo una caja que el archivo no tenía.» / «—¿A quién se lo mandaste?» / «Desde el treinta, y me tiraste lo de la tele en la cara, y me dejaste cinco semanas ir a la biblioteca a cargar a mano» / «¡yo te tiré la manta, Lucía, y vos sabías!» Coincide: encadena y se corta una sola vez («hasta que hoy la miré de cerca y…», uno de sus tres cortes del libro); la pregunta corta y el grito son las excepciones buscadas; el grito es la misma oración larga que se le va.
-- **Kreimer** (cap-15): «Tengo una cabaña que nunca puse a mi nombre, por una desidia que con los años resultó previsora.» / «Y te busca todo el mundo, querida» / «El que tiene razón sobre la veta es el último en oír el aviso.» / «lo que te pido es que salgas caminando» / «—Entonces no te demoro más —dijo—, que con esta lluvia la banquina se pone fea para subir y bajar a pie.» Coincide: frases largas que terminan, «querida», retoma donde estaba («Kreimer esperó a que el limpiaparabrisas pasara una vez»). Desde v12, sin apócrifo con nombre ni el tic de los anteojos: la galería que avisa es suya, sin cita.
-- **Pedro** (cap-15, por teléfono): «—¿Y qué busca usted?» / «—Entonces no le cuesta nada mandármela.» / «A esto lo trajo alguien.» Coincide: usted, preguntas cortas, lee lo que no consta.
+- **Lucía** (cap-15): «—Medí el blanco antes y después. La muestra estaba limpia.» / «¿Cuánto tiempo exactamente? ¿Quién lo vio volver?» Coincide: dato y pregunta precisa.
+- **Facundo** (cap-15): «—Vos, pelá.» / «—Más finito. Que pase la luz.» Coincide: órdenes breves y concretas.
+- **Gastón** (cap-15): «—Una captura no le agrega a un archivo una caja que el archivo no tenía.» / «¡yo te tiré la manta, Lucía, y vos sabías!» La voz se acelera hasta el grito; el registro de origen sigue reconocible.
+- **Kreimer** (cap-15): «Tengo una cabaña que nunca puse a mi nombre, por una desidia que con los años resultó previsora.» / «—Entonces no te demoro más —dijo—, que con esta lluvia la banquina se pone fea para subir y bajar a pie.» Frases largas y cerradas, sin apócrifo atribuido.
+- **Pedro** (cap-15, por teléfono): «—¿Y qué busca usted?» / «A esto lo trajo alguien.» Coincide: usted, pregunta corta, deducción.
 - **Julián** (cap-15, en el video): «—Soy Julián, de Rosario. Yo crucé el Umbral.» / «Como que alguien me estaba leyendo.»
 - **Nadia** (cap-15, por correo, leído antes que el video): «Doctora, perdone que le escriba así.» / «Soy enfermera y no sé qué tengo que anotar.» Le dice «Doctora»; todavía sin el registro clínico de su voz de origen (asustada, por escrito): no se marca como deriva.
 - **Ismael**: solo en indirecto («hablaba en plural»).
@@ -92,8 +92,8 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-14 s
 | manos | la mano en el bolsillo con la llave; el dedo de Gastón en el recuadro; el brazo que barre la tabla; la mano a la astilla en el pañuelo; la mano que va al sobre y vuelve a la planilla; las manos heladas de Julián | medio |
 
 **Lugares, detalles ya usados (rotar).**
-- El ahumadero: el galpón y el portón corrido; la mesa larga; la bolsa de papas, el balde de las cáscaras; la estufa de leña que tira mal y el olor a ciprés; la heladera con el imán de la pizzería; la pava; la cama de arriba, la del fondo; la manta de lana a cuadros; la tabla del pan (barrida contra la estufa, boca abajo entre las migas); el mate; la cámara de frío y su compresor; la luz de la mesada; el inalámbrico; la camioneta de reparto con los vidrios blancos de escarcha.
-- El mirador: la curva de abajo, la banquina, la explanada, el *deck* de madera mojado, el auto con el motor en marcha y los vidrios empañados, el limpiaparabrisas, la calefacción, el Moreno con cresta blanca hasta la península.
+- El ahumadero: el galpón y el portón corrido; la mesa larga; la bolsa de papas, el balde de las cáscaras; la estufa de leña que tira mal y el olor a ciprés; la heladera con el imán de la pizzería; la pava; la cama de arriba, la del fondo; la manta de lana; la tabla del pan (barrida contra la estufa, boca abajo entre las migas); el mate; la cámara de frío; el inalámbrico; la camioneta de reparto con los vidrios blancos de escarcha.
+- El mirador: la curva de abajo, la banquina, la explanada, el auto con el motor en marcha y los vidrios empañados, el limpiaparabrisas, la calefacción, el vidrio empañado por dentro.
 - Bariloche (de lejos): Mesa de Entradas, el juzgado (la cédula), las agencias de la costanera.
 - No repetir: el López «blanco desde la mitad para arriba» ya lo dijo Gastón (y la ficha); la estación «en el galpón» es la segunda vez (cap-10).
 
@@ -154,11 +154,11 @@ Lucía empuja cuatro veces: le dice que no a Kreimer, le dice la verdad a Gastó
 | Javier Freire; Rosa Benítez | cap-11, escena 1 |
 | la carta de Tomás y el sobre | cap-15, escena 4 (en la otra punta de la mesa larga del ahumadero) |
 | la nota de Personal | cap-15, escena 4 |
-| la cédula de indagatoria | cap-15, escena 4 (debajo de la carta de Tomás, en la mesa larga) |
+| la cédula de audiencia de formalización | cap-15, escena 4 (debajo de la carta de Tomás, en la mesa larga) |
 | la tabla del pan | cap-15, escena 3 (barrida contra la estufa) |
 | la figura 3 de la heladera | cap-15, escena 3 (doblada en cuatro, en la heladera, con el mismo imán) |
 | la llave de la cinta verde | cap-15, escena 3 (en el bolsillo de la campera de Lucía) |
-| la manta de lana a cuadros | cap-15, escena 4 (en los hombros de Lucía) |
+| la manta de lana | cap-15, escena 4 (en los hombros de Lucía) |
 | la planilla | cap-15, escena 4 (abierta en la hoja de Los Coihues; «¿Huemul?» en la del 17 de mayo) |
 | el teléfono nuevo de Lucía | cap-15, escena 4 (fotos de la carta, mandadas a Pedro; el correo con las del manuscrito, el de Nadia y el video) |
 | las fotos del manuscrito alemán | cap-15, escena 4 (en el correo de Lucía: se las mandó a sí misma en abril) |
@@ -181,29 +181,29 @@ Capítulos desde el último respiro: 0 («Vos, pelá.», las papas, la manta).
 
 Las de `cap-15-v7-continuidad.md` (A-1 a A-11), con lo que el cierre resolvió. Lo que esta revisión cambia y las fotos de cap-16 en adelante daban por hecho va acá; esas fotos no se reescriben.
 
-- **A-1. Raúl y el mirador.** «porque era el único de nosotros que tenía auto, uno que en invierno había que empujar hasta la bajada». Ninguna ficha le da a Raúl otro auto ni pone a Kreimer manejando en esos años.
-- **A-2. Pedro tiene el remitente y una deducción; la llamada sale del inalámbrico; Lucía lo hace a sabiendas.** «Sabía adónde iban: al teléfono desde el que había llamado a su madre aquel jueves, dos días antes del garaje. Las mandó por eso.» Cap-16, cap-20 y cap-21 parten de ahí; cap-20 («Saben que el viejo le escribió.») no puede presentar como sorpresa para Lucía que el teléfono de Pedro esté leído (fila nueva en `quien-sabe-que.md`). Pedro no sabe que ella lo mandó a propósito.
+- **A-1. Raúl y el mirador.** «Era el único de nosotros que tenía auto, y en invierno había que empujarlo hasta la bajada.». Ninguna ficha le da a Raúl otro auto ni pone a Kreimer manejando en esos años.
+- **A-2. Pedro tiene el remitente y una deducción; la llamada sale del inalámbrico; Lucía lo hace a sabiendas.** «Sabía adónde iban: al teléfono desde el que había llamado a su madre aquel jueves, tres días antes del garaje.» Cap-16, cap-20 y cap-21 parten de ahí; cap-20 no puede presentar como sorpresa para Lucía que el teléfono de Pedro esté leído. Pedro no sabe que ella lo mandó a propósito. **2026-11-30: ancla movida en la beta** (dos días pasa a tres; sale la oración que decía que las mandó por eso).
 - **A-3. Las fotos del manuscrito salen del correo** («en abril se las había mandado a sí misma»): resuelve la A-3 anterior. `escaleta/parte-5/cap-31.md` (beat 7) todavía dice ‹subió a la compartida el mismo día› (pedido al arquitecto). Si Wade también las tiene, la página no lo dice: solo «vos tendrías que pensar quién lee la tuya».
-- **A-4. Lagerström fuera de página (beta, v9).** La réplica queda «—Una galería siempre avisa antes de venirse abajo. El que tiene razón sobre la veta es el último en oír el aviso.»; Kreimer no tiene ningún apócrifo con nombre en el libro (`decisiones.md` 2026-11-24, thriller 11 y fluidez). Glosario: Lagerström y Falun marcados FUERA DE PÁGINA. `escaleta/parte-4/cap-26.md` (Recordatorios) todavía dice que Lagerström es «su único apócrifo en página» (pedido al arquitecto); cap-26 no puede hacerlo recordar.
+- **A-4. Lagerström fuera de página (beta, v9).** La réplica queda «—Una galería siempre avisa antes de venirse abajo.»; Kreimer no tiene ningún apócrifo con nombre en este capítulo. El glosario todavía da a Lagerström primera aparición en cap-15, aunque lo marca FUERA DE PÁGINA; la ficha de cap-26 todavía lo recuerda como apócrifo dicho en página. Esas referencias requieren corrección fuera del alcance de este recierre.
 - **A-14. Los anteojos de Kreimer salen de cap-15** (beta, v9; `decisiones.md` 2026-11-24, MEDIA 11): en el mirador no se los toca. Quedan en cap-03, cap-32 y cap-35; ninguna foto ni ficha posterior puede dar por visto el gesto en el mirador.
-- **A-5. Cronología y glosario**: filas de cap-15 rehechas en este cierre desde la página (mirador a las cuatro, el mate, la cédula, la explosión, la tabla, Facundo después del grito, «¿Huemul?» sin tachar, sin Prefectura ni número de agencias; Gastón sin usuario de invitado). Julián, Nadia, la Comunidad del Umbral, el mirador, el López y el inalámbrico tienen ahora cap-15 como primera aparición.
+- **A-5. Cronología y glosario**: sus filas de cap-15 conservan detalles que ya no están en la página: la cédula llamada indagatoria, la manta a cuadros, el *deck* del mirador, la cresta blanca del Moreno y la frase de Hermanus atribuida a Gastón. No se editaron por el alcance de este pedido. Julián, Nadia, la Comunidad del Umbral, el mirador, el López y el inalámbrico aparecen en cap-15.
 - **A-6. La fecha del video.** Llega adjunto al correo de Nadia, «del miércoles»: se publicó el 3/6 o antes. Cap-17 no puede fecharlo después.
 - **A-7. La ficha de cap-15 contra la página** (manda la página): beat 7 ‹Gastón no levanta la voz› ahora es «¡yo te tiré la manta, Lucía, y vos sabías!» y la tabla del pan; beat 2, el parlamento del pronóstico cierra con punto; beat 9, sin llamadas a agencias; beats 11 y 12, el video llega por el correo de Nadia. La curva de tensión de la foto de cap-16 todavía da 6 a cap-15 (la de antes de la explosión); vale el 7 de esta foto. Las fichas de cap-25 y cap-26, donde Gastón vuelve, parten del grito, no de un silencio sin voz.
 - **A-8. `escaleta/parte-3/cap-22.md`** (PF-08) cita ‹las tres agencias›; la página no da número (pedido al arquitecto).
-- **A-9. Qué oye Facundo.** Está en la cámara de frío durante «¿A quién se lo mandaste?», «A Osvaldo.» y «Lo sé desde el treinta»; sale por el ruido de la tabla, después del grito (que dice «Desde el treinta» y no nombra a nadie), y oye «No lo digas», «Todavía no. A nadie.». Cap-25 y cap-26 no pueden dar por hecho que oyó el nombre.
-- **A-10. P-509 en página en cap-15**: siembra con ancla «la citaban a prestar declaración indagatoria el martes 4 de agosto». La foto de cap-17 (A-12: «aparece por primera vez aquí») queda desmentida: Lucía sabe la fecha desde el viernes 5/6, y no se la dijo a nadie en página.
+- **A-9. Qué oye Facundo.** Está en la cámara de frío durante «—¿A quién se lo mandaste?», «—A Osvaldo.» y «—Lo sé desde el treinta»; sale después de que la tabla pega contra la estufa. Oye «—No lo digas —dijo ella—. Todavía no. A nadie.» La página no confirma que oyera el nombre ni la fecha. Cap-25 y cap-26 no pueden darlos por sabidos.
+- **A-10. P-509 en página en cap-15**: siembra con ancla «la citaban a una audiencia de formalización de la investigación el martes 4 de agosto.» La foto de cap-17 da por primera vez allí la fecha y el vocabulario de indagatoria; la primera fecha para Lucía está aquí, el viernes 5/6. **2026-11-30: ancla movida en la beta.** Las referencias posteriores a indagatoria deben conciliarse con esta audiencia; no se reescribieron sus fotos.
 - **A-11. Ismael y el mantel**: el mantel de crochet es de cap-08 y vuelve en cap-15 («el hombre del mantel de crochet»); fila del glosario corregida.
-- **A-12. «la isla no era la única piedra».** Lucía piensa que la piedra de Ismael puede ser otro pedazo de lo mismo. Las fichas de cap-17 y cap-19 parten de esa sospecha, no de que crea que es la de Huemul.
-- **A-13. Gastón sigue sin usuario**: «cinco semanas sin usuario, cargando lo de Hermanus a mano en la máquina de la biblioteca». Ninguna ficha le da usuario de invitado en junio.
+- **A-12. «la isla no era la única piedra.».** Lucía piensa que la piedra de Ismael puede ser otro pedazo de lo mismo. Las fichas de cap-17 y cap-19 parten de esa sospecha, no de que crea que es la de Huemul.
+- **A-13. Gastón sigue cargando a mano en la biblioteca**: «Y me dejaste cinco semanas ir a la biblioteca a cargar a mano». La página no dice expresamente si tiene o no un usuario de invitado en junio.
 - **NOTA.** «Estaba todo ahí, con su letra.»: la sensación de lectura está en la hoja 31 del cuaderno (cap-08), no en la planilla. Tolerable.
 - **NOTA.** Lucía no le explica a Gastón la llave ni el «por si me pasa algo». Gastón no sabe lo de las 03:12, H-41 ni la bomba (cuenta de cap-25).
 
 ## Para el próximo capítulo
 
 - Cap-16 es de Pedro (domingo 7 a martes 9 de junio, Villa La Angostura y el Brazo): llega con el remitente de la foto (A-2) y la deducción de la entrega en mano; su auto sigue raspado en el galpón del ahumadero.
-- Lucía, al cerrar la Parte: en el ahumadero, con la llave de Kreimer en la campera, la astilla en el bolsillo del pantalón, la carta apartada con la cédula debajo, la planilla abierta y un correo mandado a Nadia a las tres de la mañana del sábado 6. No contestó la carta. Indagatoria el martes 4/8.
+- Lucía, al cerrar la Parte: en el ahumadero, con la llave de Kreimer en la campera, la astilla en el bolsillo del pantalón, la carta apartada con la cédula debajo, la planilla abierta y un correo mandado a Nadia a las tres de la mañana del sábado 6. No contestó la carta. Audiencia de formalización el martes 4/8.
 - Gastón sabe y calla después de gritar; Facundo calla lo que oyó; Pedro no sabe que Gastón sabe ni que Lucía le mandó las fotos para que las leyeran.
 - La vigilia es la noche del 20 al 21/6 «arriba, en el cerro»; el jurado, el martes 16.
 - Alertas: R-17 (5), R-18 (11); el silencio lleva tres capítulos fuerte: en cap-16 que lo cargue Pedro con lo que elige callarle a Lucía, sin otra escena de pedido de silencio.
 - No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-15.md`.
-- Anclas de cap-15 en el ledger, cotejadas con el texto cerrado (v12; `libro.py siembras`: 0 perdidas; ninguna ancla tocaba lo que salió en v9): siembras P-055, P-069, P-099, P-176, P-509 (ancla nueva); anclas de pista en P-015 (RV-05), P-107 (ancla nueva: «Sabía adónde iban…») y P-177 (PF-08). Pagos: P-508 (PAGADA); P-016, pago para Gastón y Facundo (con la explosión). Progresos sin ancla, con nota del recierre: P-011 (la astilla), P-044, P-075, P-076, P-172. Sin cambios: P-042, P-089, P-096, P-119.
+- Anclas de cap-15 en el ledger, cotejadas el 2026-11-30 con el texto vigente: siembras P-055, P-069, P-099, P-176, P-509; pistas P-015 (RV-05), P-107 y P-177 (PF-08). Las de P-107 y P-509 fueron movidas en la beta. Pagos: P-508 (PAGADA); P-016, pago para Gastón. Facundo presencia la consecuencia y oye el pedido de silencio, sin conocer la respuesta que dio Lucía. Progresos sin ancla nueva: P-011, P-044, P-075, P-076, P-172.

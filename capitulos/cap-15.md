@@ -18,7 +18,7 @@ Facundo puso la pava sobre la estufa. —¿Cuántas llevás?
 
 —Faltan como treinta. La cama es la de arriba, la del fondo. La sábana está en la silla.
 
-Gastón llegó de noche, con la campera roja oscura de lluvia. Le dio un beso a Facundo en la nuca y abrió la heladera para sacar la leche. La figura se fue con la puerta y volvió con ella. Después trajo del fondo una manta de lana a cuadros y se la tiró a Lucía.
+Gastón llegó de noche, con la campera roja, oscura de lluvia. Le dio un beso a Facundo en la nuca y abrió la heladera para sacar la leche. La figura se fue con la puerta y volvió con ella. Trajo del fondo una manta de lana y se la tiró a Lucía.
 
 —Vos, que en enero saliste corriendo del lago.
 
@@ -40,11 +40,11 @@ El jueves a la mañana le entró un correo desde una cuenta hecha de números.
 
 Facundo la llevó en la camioneta de reparto y la dejó en la curva de abajo. —Una hora —dijo—. Después se pasa.
 
-Lucía subió por la banquina con la capucha puesta. La explanada estaba vacía y el *deck* de madera brillaba de agua. Había un solo auto, con el motor en marcha y los vidrios empañados por dentro. Kreimer se estiró y le abrió la puerta del acompañante.
+Lucía subió por la banquina con la capucha puesta. En la explanada había un solo auto, con el motor en marcha y los vidrios empañados por dentro. Kreimer se estiró y le abrió la puerta del acompañante.
 
-Tenía puesto un traje gris. Al cuello de la camisa le sobraba un dedo, y a los hombros del saco, más. Desde el allanamiento no se habían visto.
+Al cuello de la camisa le sobraba un dedo, y a los hombros del saco, más. Desde el allanamiento no se habían visto.
 
-—Tu viejo nos traía acá los domingos —dijo Kreimer—, porque era el único de nosotros que tenía auto, uno que en invierno había que empujar hasta la bajada, y nos hacía mirar el Moreno media hora aunque fuera el mismo lago del domingo anterior, y lo curioso es que él siempre encontraba algo que había cambiado, y lo anotaba.
+—Tu viejo nos traía acá los domingos —dijo Kreimer—. Era el único de nosotros que tenía auto, y en invierno había que empujarlo hasta la bajada. Nos hacía mirar el Moreno media hora, el mismo lago del domingo anterior, y él siempre encontraba algo cambiado y lo anotaba.
 
 —¿Para qué me escribiste desde una cuenta que no es tuya?
 
@@ -52,23 +52,23 @@ Tenía puesto un traje gris. Al cuello de la camisa le sobraba un dedo, y a los 
 
 —A ver. ¿Quién me busca?
 
-Kreimer esperó a que el limpiaparabrisas pasara una vez. —Lo que importa este invierno es que no figura en ningún registro —dijo—. Y te busca todo el mundo, querida: el juzgado, que quiere un domicilio, la gerencia, que quiere un nombre para el informe, y los de la Marina, que este año andan más que otros inviernos.
+Kreimer esperó a que el limpiaparabrisas pasara una vez. —La cabaña no figura en ningún registro, y este invierno eso es lo único que importa —dijo—. Y te busca todo el mundo, querida: el juzgado, que quiere un domicilio, la gerencia, que quiere un nombre para el informe, y los de la Marina, que este año andan más que otros inviernos.
 
-Lucía pasó la manga por el vidrio de su lado. Abajo, el Moreno tenía cresta blanca hasta la península.
+Lucía pasó la manga por el vidrio de su lado.
 
-—Lo que te aconsejo es que hagas como la otra vez —siguió Kreimer—. Decís lo que hay que decir, que la muestra estaba contaminada y que la faja la cortaste por exceso de celo, firmás donde te pongan el dedo, y en marzo sos la que mejor mide de este lado de la cordillera y nadie se acuerda de por qué estuviste un invierno sin entrar.
+—Lo que te aconsejo es que hagas como la otra vez —siguió Kreimer—. Decís que la muestra estaba contaminada y que la faja la cortaste por exceso de celo, y firmás donde te pongan el dedo. En marzo sos la que mejor mide de este lado de la cordillera, y nadie se acuerda de por qué estuviste un invierno sin entrar.
 
 —Medí el blanco antes y después. La muestra estaba limpia.
 
-—Una galería siempre avisa antes de venirse abajo. El que tiene razón sobre la veta es el último en oír el aviso. De una galería que avisó se sale caminando o se sale en angarillas, y lo que te pido es que salgas caminando.
+—Una galería siempre avisa antes de venirse abajo. De una que avisó se sale caminando o en angarillas, y yo te pido que salgas caminando.
 
 —Tengo dónde.
 
 —Entonces no te demoro más —dijo—, que con esta lluvia la banquina se pone fea para subir y bajar a pie.
 
-Antes de que ella abriera la puerta, sacó del bolsillo del saco una llave atada con una cinta verde de regalo, con el moño mal hecho. —Por las plantas. Las del jardín se arreglan solas, pero las de adentro no, y vos sabés cuánto toma cada una, que me lo dejaste anotado en litros el verano de Trieste. —Se la dio—. Y por si me pasa algo.
+Antes de que ella abriera la puerta, Kreimer sacó del bolsillo del saco una llave atada con una cinta verde de regalo, con el moño mal hecho. —Por las plantas. Las del jardín se arreglan solas, pero las de adentro no, y vos sabés cuánto toma cada una, que me lo dejaste anotado en litros el verano de Trieste. —Se la dio—. Y por si me pasa algo.
 
-Era la de la puerta de atrás, la de vidrio. Lucía la guardó en el bolsillo de la campera y bajó caminando hasta la curva. Facundo tenía la radio puesta y la calefacción al máximo. Puso primera antes de que ella cerrara la puerta.
+Era la de la puerta de atrás, la de vidrio.
 
 * * *
 
@@ -80,17 +80,21 @@ A la noche, Lucía dijo que se iba a acostar. Gastón estaba secando la tabla de
 
 —Un minuto.
 
-Despegó la figura de la heladera, dejó el imán en la puerta y la alisó sobre la mesa, de cara a ella. Facundo estaba adentro de la cámara de frío; el compresor arrancó y paró. En el pie, dentro de un recuadro, decía «tres corridas; 15/4, 22.41».
+Despegó la figura de la heladera, dejó el imán en la puerta y la alisó sobre la mesa, de cara a ella. Facundo estaba adentro de la cámara de frío. En el pie, dentro de un recuadro, decía «tres corridas; 15/4, 22.41».
 
 —Esta caja la hacés vos —dijo Gastón—. La hacés con el visor de tu oficina, que es el único que te deja poner un recuadro encima sin tocarte el texto, y yo te cargaba con eso, que les escribías a los PDF en el margen igual que a los cuadernos.
 
 —Los portales recortan y vuelven a armar todo —dijo Lucía—. Pasás un archivo por tres capturas y sale con cualquier cosa encima.
 
-—Una captura no le agrega a un archivo una caja que el archivo no tenía. —Gastón corrió la tabla del pan para que la hoja quedara sola—. El miércoles a las tres y veinte cerré tu borrador en la compartida, porque lo habías dejado abierto, y tuve que esperar que guardara, y el pie era el viejo, sin caja, lo tuve delante todo el tiempo que tardó. Y después cinco semanas sin usuario, cargando lo de Hermanus a mano en la máquina de la biblioteca, y Facundo que me pega esto en la heladera para que me ría, y yo me reía, te juro que me reía todas las mañanas con la leche en la mano, hasta que hoy la miré de cerca y…
+—Una captura no le agrega a un archivo una caja que el archivo no tenía. —Gastón corrió la tabla del pan—. El veintinueve de abril a las tres y veinte cerré tu borrador en la compartida, porque lo habías dejado abierto, y tuve que esperar que guardara, y el pie era el viejo, sin caja, lo tuve delante todo el tiempo que tardó. Y Facundo que me pega esto en la heladera para que me ría, y yo me reía, te juro que me reía todas las mañanas con la leche en la mano, hasta que hoy la miré de cerca y…
 
 Se calló. Tenía el dedo sobre el recuadro.
 
 —¿A quién se lo mandaste?
+
+—A la revista.
+
+—Antes de la revista.
 
 Lucía tenía la campera puesta. En el bolsillo, la llave de la cinta verde; cerró la mano alrededor.
 
@@ -98,33 +102,33 @@ Lucía tenía la campera puesta. En el bolsillo, la llave de la cinta verde; cer
 
 Gastón levantó el dedo de la hoja.
 
-—Lo sé desde el treinta —dijo Lucía—. El PDF con la caja se lo mandé el miércoles a la tarde, a él solo, antes que a la revista.
+—Lo sé desde el treinta —dijo Lucía—. El PDF con la caja se lo mandé esa tarde, a él solo, antes que a la revista.
 
-—Desde el treinta. —Gastón se paró, y la silla se fue para atrás—. Desde el treinta, y me tiraste lo de la tele en la cara, y me dejaste cinco semanas ir a la biblioteca a cargar a mano, y anoche te sentaste a pelar en esta mesa y yo te tiré la manta, ¡yo te tiré la manta, Lucía, y vos sabías!
+—Y me tiraste lo de la tele en la cara. —Gastón se paró, y la silla se fue para atrás—. Y me dejaste cinco semanas ir a la biblioteca a cargar a mano, y anoche te sentaste a pelar en esta mesa y yo te tiré la manta, ¡yo te tiré la manta, Lucía, y vos sabías!
 
 Barrió la tabla del pan con el brazo. La tabla pegó contra la estufa y cayó boca abajo, entre las migas.
 
 La puerta de la cámara de frío se abrió. Facundo salió con un repasador, vio la tabla en el piso y se secó las manos ahí, en la puerta, del lado del frío.
 
-Gastón respiraba por la boca. Miró a Facundo, y Facundo dobló el repasador y se lo colgó del hombro.
+Gastón respiraba por la boca. Miró a Facundo, y Facundo se colgó el repasador del hombro.
 
 —No lo digas —dijo ella—. Todavía no. A nadie.
 
-La mano siguió en el bolsillo. Gastón levantó la silla y se sentó. Miró la figura un rato largo, con los codos en la mesa. La dobló en cuatro, se levantó y la volvió a poner en la heladera, con el mismo imán.
+—¿Por qué? —dijo Gastón.
 
-Apagó la luz de la mesada y se fue a dormir.
+La mano de Lucía siguió en el bolsillo. Gastón levantó la silla y se sentó. Dobló la figura en cuatro, se levantó y la volvió a poner en la heladera, con el mismo imán.
 
 * * *
 
-El viernes a la mañana abrió la planilla en la hoja del 17 de mayo. Gastón le dejó un mate al lado, sin una palabra, y salió para el Centro. Junto al renglón de la isla y a su propio «dunas y niebla: no cuadra», Lucía escribió «¿Huemul?», aunque de las agencias de la costanera ninguna tenía lancha a Huemul en junio.
+El viernes abrió la planilla en la hoja del 17 de mayo. Gastón le dejó un mate al lado, sin una palabra, y salió para el Centro. Junto al renglón de la isla y a su propio «dunas y niebla: no cuadra», Lucía escribió «¿Huemul?», aunque de las agencias de la costanera ninguna tenía lancha a Huemul en junio.
 
 Gastón volvió al mediodía con un sobre grande de Mesa de Entradas, del grupo, con «Etchart» escrito en birome. Se lo dio en la mano.
 
 —El López se tapó entero —dijo—. Esta noche hiela.
 
-Adentro había tres cosas. La primera era una nota de Personal: el jurado del concurso sesionaba el martes 16, y su postulación seguía «en suspenso» mientras durara la causa. La segunda, una cédula del juzgado con su nombre a máquina: la citaban a prestar declaración indagatoria el martes 4 de agosto. Lucía la leyó una vez y la puso debajo de la tercera.
+Adentro había tres cosas. La primera era una nota de Personal: el jurado del concurso sesionaba el martes 16, y su postulación seguía «en suspenso» mientras durara la causa. La segunda, una cédula del juzgado con su nombre a máquina: la citaban a una audiencia de formalización de la investigación el martes 4 de agosto. Lucía la leyó una vez y la puso debajo de la tercera.
 
-Era un sobre chico, de los de pagar boletas, sin estampilla. Adelante decía «A la física del Centro Atómico, la de la televisión. Bariloche». Atrás, en imprenta grande, de chico de escuela: «TOMÁS YÁÑEZ. PUESTO DE LA ESTANCIA DÖRR. BRAZO ÚLTIMA ESPERANZA. VILLA LA ANGOSTURA». Lucía lo abrió con el cuchillo de las papas. La carta venía doblada en tres, fechada el 3 de mayo, en tinta de pluma y con una letra inclinada de escuela vieja.
+Era un sobre chico, de los de pagar boletas, sin estampilla. Adelante decía «A la física del Centro Atómico, la de la televisión. Bariloche». Atrás, en imprenta grande, de chico de escuela: «TOMÁS YÁÑEZ. PUESTO DE LA ESTANCIA DÖRR. BRAZO ÚLTIMA ESPERANZA. VILLA LA ANGOSTURA». Lucía lo abrió con el cuchillo de las papas. La carta venía doblada en tres, fechada el 3 de mayo, en tinta de pluma y con una letra inclinada, de las de antes.
 
 > Sé dónde está lo que usted busca.
 
@@ -148,7 +152,7 @@ A la tarde llamó a Pedro desde el inalámbrico. —Otra de un loco —le dijo�
 
 —Entonces no le cuesta nada mandármela.
 
-Le sacó una foto a la carta y otra al sobre, con el remitente para arriba, y se las mandó desde el teléfono nuevo. Sabía adónde iban: al teléfono desde el que había llamado a su madre aquel jueves, dos días antes del garaje. Las mandó por eso. Si era una trampa, que vieran que no la contestaba.
+Le sacó una foto a la carta y otra al sobre, con el remitente para arriba, y se las mandó desde el teléfono nuevo. Sabía adónde iban: al teléfono desde el que había llamado a su madre aquel jueves, tres días antes del garaje. Si era una trampa, que vieran que no la contestaba.
 
 —La fecha es de hace un mes —dijo Pedro al rato— y el sobre no tiene estampilla. A esto lo trajo alguien.
 
