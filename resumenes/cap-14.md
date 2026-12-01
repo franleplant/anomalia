@@ -1,35 +1,28 @@
 # cap-14 — El caballero de mayo
 
-**POV:** Tomás. Sáb 30/5 a mar 2/6/2026, la casa del Brazo. Texto: v16.
+**POV:** Tomás. Del sábado 30 de mayo al martes 2 de junio de 2026, en el Brazo.
 
 ## Qué pasa
 
-1. **El aviso (sábado 30).** El reloj de bolsillo de Anselmo sobre la carta, en el cajón. El vecino del bote: «Que mañana viene el caballero de mayo.» Tomás baja otra vez la loza; a la taza del visitante, un platito de diario. Descuelga el reloj de la cocina: «Se había atrasado más que nunca.» Un solo mayo: el del brazo enyesado. Lo de abajo de la ladera se acuerda de todas las manos. La voz de Brandt: *Hilfe*. Deja la carta debajo del azucarero, una punta afuera.
-2. **El té (domingo 31).** El visitante le tapa la mano con la otra, «Así le tienen la mano a uno en los velorios.»; «Le debo mayo, don Tomás.» El de los guantes corre la silla de la cabecera y espera de pie. «¿Se acuerda de algo, don Tomás?», sentado. ¿Vino alguien? Un tal Freire, marino retirado; la física. El visitante estira el brazo al azucarero; Tomás llega antes. «¿Y quién va a venir, fíjese, a ver a un viejo?» Frente a la tele: «Hice ruido». La silla vuelve a sus marcas.
-3. **Los buzos (lunes 1).** Una lancha sin bandera, dos buzos, una sondaleza debajo de la ladera. Tomás pierde el rato mirando. Suelta su lancha y la vuelve a atar con un nudo de turista. Con la birome del cajón del aparador agrega «Venga sola.»; el sobre, con remitente.
-4. **El colectivo (martes 2).** De noche, en la ruta, le da el sobre al chofer del internacional, que lo dejará en el correo de Bariloche.
+El vecino avisa que el visitante de mayo llegará el domingo. Tomás sustituye el platito roto por uno de diario. El reloj de la cocina se atrasó más que nunca. Recuerda al visitante enyesado y al alemán que pedía *Hilfe*. Deja la carta bajo el azucarero, con una punta visible.
 
-## Qué aprende cada uno
-- **Tomás:** la Custodia busca a Pedro y a Lucía y mide la costa de la ladera.
-- **Olaciregui:** que no vino nadie (mentira).
-- **El chofer:** a quién va el sobre.
+El visitante llega con té por los noventa años de Tomás y un acompañante con guantes. Pregunta si alguien vino por el Brazo; menciona a Freire y a una física del Centro Atómico. Tomás niega saber nada desde 1952 y se adelanta cuando el visitante alcanza el azucarero. Al irse, este relaciona a la física con Huemul y los marcianos y admite que hizo ruido. El acompañante devuelve la silla a sus marcas.
 
-## Qué cambia
-Tomás miente por primera vez en setenta y tres años; la carta sale y ya no la puede quemar.
+El lunes, Tomás ve buzos y una sondaleza bajo la ladera. Pierde tiempo mirándolos, sin comprenderlo. Suelta su lancha, vuelve a atarla y añade «Venga sola.» a la carta. Escribe el sobre con su nombre y dirección. El martes evita al vecino y al correo del pueblo y entrega el sobre al chofer del internacional, que promete dejarlo en Bariloche tras volver de Osorno.
 
-**Apertura:** imagen quieta. **Cierre:** decisión, en acto. Última oración: «Tomás se lo dio.»
+## Qué aprende cada uno y qué cambia
+
+Tomás descubre la búsqueda de Freire y la física, pero ignora quién mandó la lancha. El visitante oye su negativa; no sabemos si vio el papel. El acompañante conoce la cocina y el chofer lee el destino. Tomás protege su secreto de palabra y se expone por escrito.
+
+**Apertura:** imagen quieta del cajón. **Cierre:** decisión ejecutada. **Última oración textual:** «Tomás se lo dio.»
 
 ## Imágenes ya usadas: no repetir
-- El reloj de bolsillo sobre la carta, entre los pañuelos.
-- El platito de diario que no hace juego; el otro, en dos pedazos al fondo del estante.
-- El brazo enyesado; las masas partidas en pedacitos.
-- La mano tapada con la otra, «en los velorios».
-- La silla, «cada pata sobre su marca clara».
-- La taza llena, con el cuero puesto.
-- El azucarero encima del papel; la cucharada.
-- La tetera arrimada a su lado de la mesa.
-- La gata a contrapelo, que se baja de la falda.
-- «como si el noticiero siguiera ahí».
-- El brillo que pasa de la lancha a las piedras.
-- El nudo de turista.
-- «¿Es de amor, don Tomás?»
+
+- El reloj sobre la carta y la Chola contra el vidrio.
+- El platito en dos pedazos y el sustituto blanco de diario.
+- El brazo enyesado y las masas partidas.
+- La mano tapada con otra, como en un velorio.
+- La silla de ciprés y sus marcas; la taza con guantes.
+- El azucarero sobre la punta del papel; la gata acariciada a contrapelo.
+- Los buzos, el plomo, el brillo que pasa de la lancha a las piedras.
+- El cabo helado, el nudo de turista y el café de termo del colectivo.
