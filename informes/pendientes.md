@@ -140,3 +140,4 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-33: REGLA DEL OBJETO: la ficha pide que el casco se corra un dedo y continuidad lo marca como fuera de las reglas (B-1); el arquitecto corrige la ficha o registra la excepción en biblia/sistema.md con decisión (postbeta, prioridad alta)
 - cap-99: P-194 (cuota de Los Tilos): la ficha da por pagada la cuota de junio con «Lo de febrero.»; ajustar la fila del ledger (continuidad en el cierre o en la postbeta)
 - cap-99: las coordenadas 26°38′S 15°09′E (P-046, sembradas en el prólogo y repetidas en el epílogo) sin verificar: investigador con web en la gamma
+- epígrafe de cap-36 (capítulo fundido en cap-35): no se imprime pero sostiene cinco anclas del ledger; mover esas anclas a texto impreso (epígrafe de cap-35 u otro) — arquitecto y continuidad en la postbeta, prioridad alta
