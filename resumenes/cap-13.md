@@ -1,31 +1,26 @@
 # cap-13 — La barranca
 
-**POV:** Pedro. Dom 24 (en resumen) a jue 28/5/2026. Texto: v22.
+**POV:** Pedro. Del domingo 24 al jueves 28 de mayo de 2026, con escena principal el miércoles 27.
 
 ## Qué pasa
 
-1. **La ruta (martes 26).** En Viedma, la foto de Caroline Pfister Wade con uno de anteojos y «Uno que anota». Lucía abre el puño: la llave «Garaje». El domingo no tomó el micro en Bahía Blanca («La caleta no tiene a nadie.») y llamó a la madre desde el mostrador: «Mi mamá. Nada.» Una pick-up gris los sigue; su patente está en la libreta desde Iriarte: los siguen desde Necochea.
-2. **La caleta (miércoles 27).** «Diecinueve diez» contra «veintiuno y medio»; «¿más mar, más resto?».
-3. **La barranca (15:20).** «*What are you carrying?*»: Pedro miente y da marcha atrás; el auto se va de culata y Lucía lo para con la mano; después, el cronómetro. Pedro pide lo mismo con la palma junto a la de ella; ella deja de pedir, filma y se va a «ver la noche de su padre». La tosca cede bajo la bota del americano, que se lleva el teléfono. Pedro no suelta.
-4. **La noche.** «Más de cinco horas»; «Pedimos los dos, y a cada uno le cobró lo suyo.» Videos y fotos, «Todas», se fueron con el teléfono; la memoria no los copia. Lo que vio: el chico tirado, el pañuelo, «Sí, señor», «Usted estaba de guardia», «Guárdelo usted». Pedro: «Eso lo dice mi viejo».
-5. **La guardia.** El parte se corta; Lucía miente a la médica; amnesia global transitoria. «¿cambio de manos? el auto no se movió»; debajo, una cuenta, una tilde y P. F. Lucía se lleva el auto a Bariloche.
+El martes, a la salida de Viedma, Lucía mira una foto de Caroline Pfister Wade en el Centro Atómico. Se detiene en el joven del cuaderno; Pedro lo llama «Uno que anota». Al pagar, abre la mano cerrada desde el domingo y él ve la llave «Garaje». En Bahía Blanca había rechazado un micro a Bariloche; llamó a su madre desde el hotel, mencionó un cerrajero y calló el robo de los cuadernos. Una pick-up gris los sigue; Pedro reconoce la patente que anotó en Necochea. En San Antonio Oeste, ubica en una carta la caleta; Lucía confirma que lo visto era mar abierto.
 
-## Qué aprende cada uno
-- **Pedro:** los siguen desde Necochea; el americano tiene el teléfono; la frase de su padre tiene un oficial y una mesa. No sabe del robo.
-- **Lucía:** con mar sobra más; el relevo; cada uno paga lo suyo; perdió videos y fotos.
-- **Hollis:** el auto quieto y la pantalla.
+El miércoles Lucía mide en la playa: pierde diecinueve minutos y diez segundos frente a los veintiuno y medio previstos. Anota «¿más mar, más resto?». En la barranca, la pick-up les cierra el paso. Pedro miente y da marcha atrás; el auto se desliza sobre el borde. Lucía lo detiene con la astilla y después aprieta el cronómetro. Pedro pone la mano junto a la suya y pide lo mismo; ella deja de pedir sin soltar. Luego retira la mano para ver la noche de Javier. El americano roba el teléfono que filma. Pedro sostiene el auto y pierde más de cinco horas.
 
-## Qué cambia
-Wade cobra; la sociedad se separa.
+Lucía cuenta su visión: un chico caído, otro que le saca algo del puño con un pañuelo, un oficial, un papel ya escrito y «Usted estaba de guardia». Pedro reconoce la frase de su padre, pero calla su propia visión. Rescatan el auto. En la guardia, la médica plantea una posible amnesia global transitoria; Pedro rechaza la tomografía. Lucía anota una cuenta y el cambio de manos como pregunta. Él le da las llaves para volver a Bariloche. Al final le dice lo que vio de su padre.
 
-**Apertura:** en documento. **Cierre:** revelación, en réplica. Última oración: «—Mi padre, a los dieciocho, me miraba.»
+**Qué cambia:** Ambos saben que cada pedido cobró a quien lo hizo. Lucía perdió el teléfono con sus videos y fotos; Pedro conoce la persecución desde Necochea. Ella contó su visión y oyó la primera confesión de él. Se separan: Pedro queda en observación y Lucía se lleva el auto.
+
+**Apertura:** foto y epígrafe periodístico. **Cierre:** revelación íntima en réplica. **Última oración textual:** «—En el auto me preguntó —dijo—. Mi padre, a los dieciocho, me miraba.»
 
 ## Imágenes ya usadas: no repetir
-- La cara que «se le deshizo en cuadros».
-- La llave «Garaje» en el puño abierto para el vuelto.
+
+- La cara del joven del cuaderno que «se le deshizo en cuadros».
+- La llave «Garaje» en la mano cerrada de Lucía, abierta para recibir el vuelto.
+- La pick-up inmóvil contra el cielo, arriba del médano.
 - «La pick-up adelante, el talud a babor, el borde a estribor.»
 - «El cielo se le metió en el parabrisas.»
-- La piedra tibia, el dedo chico helado.
-- La tosca que tarda en oírse abajo.
-- La tilde y P. F.
-- «Dos cuartas a babor.»
+- La piedra tibia y el dedo chico de Lucía helado; la tosca que tarda en oírse abajo.
+- La campera sobre Pedro, el pañuelo anudado en el puño y la tilde junto a P. F.
+- El broche en el dedo, la birome de la médica y la única luz del mostrador.
