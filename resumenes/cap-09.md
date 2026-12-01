@@ -1,16 +1,17 @@
 # cap-09 — En un parte no se redondea
 
-**Qué pasa.** Punto de vista de Pedro. Sábado 9: en la nieve, las marcas de otro auto que llegó a la tranquera y se fue; Pedro las borra. En resumen: el solo contacto de la mano desnuda le cuesta a Lucía un par de minutos; guantes y pinza, nada; el plomo tachado, la yerba de un kilo; sin tope, el tic corta la prueba: 41 min. A la tarde, el patrón: Él escribe «25 min 40 s»: «En un parte no se redondea.» Domingo 10: Pedro se impone («Yo tengo tiempo de sobra.») y pide ver a su padre de muchacho: la dársena, *carallo*, manos en cueva con un fósforo, una tos. «Una hora diez»; la voz ronca de ella, tres marcas de uñas. Pedro cuenta el domingo de abril, «Creí que me había dormido parado.»; ella escribe arriba de la hoja el 19/4 y el 23/4 de Melipal, sin el sueño. Lunes 11: Kreimer, por la denuncia: «No pude pararla». Al volver de Melipal, el sedán sale de la huella, con el muchacho del hotel manejando como un cabo chofer. Dos vueltas de llave; la planilla escuadrada; olor a cuero: «El de mi escalera.» Él se queda («Acá conozco las puertas.») y le da la astilla: «Usted la mide». Ella escribe «leída» debajo del domingo.
+**Qué pasa.** El sábado 9, Pedro borra las marcas de un auto que llegó a la tranquera sin que nadie bajara. Calla. Lucía toca la astilla sin pedir nada y pierde minutos; con guantes y pinza no pasa nada. Sustituye el plomo por un kilo de yerba. El tic del cronómetro de Pedro corta la primera prueba: 1 min 38 s sostenido, 41 min de ausencia. En la segunda, con tope, la yerba se detiene un minuto y Lucía regresa después de 25 min 40 s. Quiere redondear el patrón; Pedro anota la cifra exacta: «En un parte no se redondea.»
 
-**Qué aprende cada uno.** Lucía: el patrón; que sacudirlo no lo despierta; que él vio lo que su padre tenía delante; la denuncia; que leyeron la planilla. No sabe lo del sábado. Pedro: el costo; que el chofer tiene escuela militar; que entró el de la escalera; no sabe el apellido Kreimer ni el termómetro. Ibarra: la planilla entera, con el pedido de Pedro.
+El domingo 10, Pedro pide ver a su padre de muchacho. Desde otra mirada ve una dársena, unas manos que prenden un fósforo y oye una tos. Regresa una hora y diez después, con las piernas dormidas y tres marcas de uñas. Lucía no pudo despertarlo sacudiéndolo. Él cuenta que el 19 de abril vio el minutero adelantado y creyó haberse dormido parado. Ella registra ese hecho y su propia ausencia del 23 de abril arriba de la misma hoja, sin escribir la explicación del sueño.
 
-**Apertura:** en acción (las marcas en la nieve). **Cierre:** dato, en documento. Última oración: «> 11/5 | 12.40 | cabaña, mesa | — | — | — | — | — | leída»
+El lunes 11, Kreimer llama por la denuncia de la gerencia sobre la faja y el uso del instrumento. Lucía le dice que está bien, sin revelar dónde está; Pedro sigue sin saber su apellido. De regreso de Melipal, ven salir el sedán blanco, conducido por el muchacho del hotel. Pedro reconoce la escuela de chofer de la Base. Alguien entró con llave y leyó la planilla; por el olor a cuero, Pedro lo atribuye al hombre de su escalera. Lucía quiere irse. Pedro se queda, entrega la astilla y dice que mirará las puertas. Calla las marcas. Ella añade «leída» a la planilla.
+
+**Apertura:** acción, marcas en la nieve. **Cierre:** dato en documento. Última oración: «> 11/5 | 12.40 | cabaña, mesa | — | — | — | — | — | leída».
 
 **Imágenes ya usadas: no repetir**
-- El giro «en tres tiempos, como se gira una lancha».
-- La yerba colgada de la viga que «se clavó en el aire», el nailon en diagonal.
-- El lápiz y el cuchillo del pan; el cuatro cerrado con una raya.
-- Las manos en cueva con el fósforo; la tos.
-- Tres marcas de uñas; la voz ronca; la fila de horas con «igual».
-- «manejaba como un cabo chofer de la Base, y Pedro conocía la escuela».
-- El papel que huele a cuero; el bolsillo liviano.
+- El auto que gira «en tres tiempos, como se gira una lancha en una dársena chica».
+- La yerba que «se clavó en el aire»; el cuatro cerrado con una raya.
+- Las manos en cueva, el fósforo y la tos.
+- La voz ronca, las marcas de uñas y las horas con «igual».
+- El chofer de la Base con la cabeza fija.
+- Las dos vueltas de llave, la planilla escuadrada, el olor a cuero y el bolsillo liviano.
