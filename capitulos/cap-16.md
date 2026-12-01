@@ -2,11 +2,11 @@
 
 —Usted es el muchacho del auto.
 
-El viejo lo dijo con la gata en brazos, después de mirarlo de los zapatos al pelo, y le cerró la puerta en la cara. Del otro lado corrió un pasador.
+El viejo lo dijo con la gata en brazos, después de mirarlo de los zapatos al pelo, y le cerró la puerta en la cara. Corrió un pasador.
 
 Pedro tenía todavía la mano levantada para el segundo golpe. La bajó.
 
-El domingo, cargando nafta en El Cruce, había preguntado por el puesto de la estancia Dörr. El playero le dijo que eso era lo de don Tomás, pasando el guardaganado, y no le preguntó para qué. A la noche llamó a Los Tilos desde un hotel que tenía la mitad de las persianas bajas hasta julio.
+El domingo a la noche había llamado a Los Tilos desde un hotel de El Cruce con la mitad de las persianas bajas hasta julio.
 
 —Este domingo no voy, Rosa.
 
@@ -16,15 +16,15 @@ El domingo, cargando nafta en El Cruce, había preguntado por el puesto de la es
 
 —Se puso derecho en la silla. Después me pidió que se la diera vuelta para la ventana. —Rosa le dijo algo a alguien en guaraní, lejos del teléfono—. El caldo se lo guardo.
 
-Pedro cortó y siguió con el teléfono en la mano, de pie contra el vidrio.
+Pedro cortó y se quedó con el teléfono en la mano, frente al lago.
 
-El lunes a la mañana había dejado la ruta 231 en el auto alquilado y había entrado en la huella. Los coihues goteaban sobre el techo. En la segunda curva, entre unos ñires pelados, levantó el pie del acelerador. Pasó los caños del guardaganado, los sintió en el volante y frenó donde la huella se abría al pie de la loma, frente a la casa.
+El lunes había entrado en la huella con el auto alquilado. En la segunda curva, entre unos ñires pelados, levantó el pie del acelerador. Los caños del guardaganado le golpearon el volante.
 
-Ahora, desde el escalón, Pedro se dio vuelta. El auto estaba donde él lo había dejado, con la trompa hacia la casa. La loma a la izquierda, el guardaganado a la espalda y, de frente, la ventana de la cocina, a la altura de los ojos de un hombre sentado al volante. Detrás de ese vidrio, una tarde de mayo de los noventa, había estado el viejo. Pedro lo había mirado por el parabrisas todo lo que duró el té, con el motor en marcha y el uniforme puesto. Cuando el viejo se asomó, Pedro le sostuvo la mirada.
+Ahora, desde el escalón, Pedro se dio vuelta. El auto estaba donde lo había dejado, con la trompa hacia la casa y la ventana de la cocina a la altura de los ojos del que maneja. Detrás de ese vidrio, una tarde de mayo de los noventa, había estado el viejo. Pedro lo había mirado por el parabrisas todo lo que duró el té, con el motor en marcha y el uniforme puesto. Cuando el viejo se asomó, Pedro le sostuvo la mirada.
 
 Olaciregui había bajado del auto con un paquete chico, envuelto en papel de confitería. «Esperame acá». Había golpeado una vez y había entrado por esta puerta, la misma.
 
-Podía volver a la ruta. Tenía para darle lo que su padre había guardado ochenta años en una lata, y eso lo había contado una sola vez, a Lucía, en la cocina de Melipal. Golpeó con la palma abierta.
+Podía volver a la ruta. Lo del recibo se lo había contado a una sola persona, a Lucía. Malena lo había leído por encima de su hombro, y nada más. Golpeó con la palma abierta.
 
 —Señor Yáñez. Me llamo Pedro Freire. Mi padre es Javier Freire, marinero de la Armada. En julio de 1945, en San Antonio Este, firmó un recibo como testigo. Se lo hizo firmar un oficial de apellido Zubiría.
 
@@ -32,7 +32,7 @@ Adentro, la gata maulló una vez. Alguien la hizo callar.
 
 —Mi padre firmó y no habló nunca —siguió Pedro—. Ni con mi madre. El recibo lo encontré yo, en abril, arriba de un ropero. Ahora mi padre está en una residencia y de noche habla en un idioma que no sabe.
 
-Llovía fino. Del otro lado se oyó el pasador, y el viejo abrió lo justo para mirarlo con un solo ojo.
+Llovía fino. El pasador volvió a sonar, y el viejo abrió lo justo para mirarlo con un solo ojo.
 
 —¿Freire, dijo?
 
@@ -42,7 +42,11 @@ Llovía fino. Del otro lado se oyó el pasador, y el viejo abrió lo justo para 
 
 —Zubiría. En el recibo firma A. Zubiría, capitán de corbeta.
 
-El viejo miró por encima del hombro de Pedro, hacia la huella.
+—¿Y qué dice el papel que le dieron?
+
+—Un cuaderno —dijo Pedro—. Para destruirlo.
+
+La gata volvió a maullar, y nadie la hizo callar. El viejo miró por encima del hombro de Pedro, hacia la huella.
 
 —¿Vino solo?
 
@@ -74,7 +78,7 @@ La gata se subió a la mesa. Tomás la levantó por debajo de las patas de adela
 
 Antes de sentarse, Tomás fue hasta el reloj de pared, el del péndulo, y le abrió la puertita de vidrio. Apoyó la yema del dedo en la aguja larga. La dejó donde estaba y cerró la puertita. Pedro lo vio desde la mesa y siguió secando la tetera, que no estaba mojada.
 
-Eligió la silla que daba a la puerta. Tomás se sentó en el banco de la ventana, de costado, con la ladera de enfrente a la izquierda, del otro lado del Brazo. Arriba de la ladera había nieve nueva, una línea blanca y finita. Abajo llovía.
+Eligió la silla que daba a la puerta. Tomás se sentó en el banco de la ventana, de costado, con la ladera de enfrente a la izquierda, del otro lado del Brazo. Arriba de la ladera había nieve nueva; abajo llovía.
 
 —El techo es nuevo —dijo Pedro.
 
@@ -82,7 +86,7 @@ Eligió la silla que daba a la puerta. Tomás se sentó en el banco de la ventan
 
 —Nadie.
 
-—El visitante viene una vez por año. —Le dio vuelta el asa de la tetera hacia Pedro—. ¿Sabe que usted está acá?
+—El visitante viene una vez por año. ¿Sabe que usted está acá?
 
 —No.
 
@@ -104,7 +108,7 @@ Eligió la silla que daba a la puerta. Tomás se sentó en el banco de la ventan
 
 —Mi padre sondeaba antes de arrimar, aunque conociera la costa de memoria. Decía que el lago se mueve de noche.
 
-Sirvió. El té salió oscuro, negro en el fondo de la taza, y Tomás no le ofreció azúcar ni leche. Se puso la taza entre las dos manos.
+Sirvió. El té salió negro, y Tomás no le ofreció azúcar ni leche. Se puso la taza entre las dos manos.
 
 —¿Usted sigue con ellos?
 
@@ -130,7 +134,7 @@ Sirvió. El té salió oscuro, negro en el fondo de la taza, y Tomás no le ofre
 
 Tomás le acercó el plato del pan casero, que nadie había tocado.
 
-—Lo de la puerta —dijo Pedro—. El papel dice que recibieron un cuaderno, para destruirlo. Yo nunca vi el cuaderno, y mi padre nunca dijo de qué fue testigo.
+—Lo de la puerta —dijo Pedro—. Yo nunca vi el cuaderno, y mi padre nunca dijo de qué fue testigo.
 
 —Testigo —dijo Tomás—. ¿El papel lo trae?
 
@@ -150,7 +154,7 @@ Tomás le devolvió el folio empujándolo con la punta de los dedos. La gata qui
 
 —Huemul.
 
-—Esa. A mí me llevaba de ayudante, a los catorce, a los quince. —Levantó la tapa de la tetera, miró adentro y la tapó—. En el cincuenta y dos nos mandaron llevar un cajón. Largo, así. —Abrió los brazos lo que le daba el banco—. De madera, con flejes. Pesaba más que la lancha.
+—Esa. A mí me llevaba de ayudante, a los catorce, a los quince. En el cincuenta y dos nos mandaron llevar un cajón. Largo, así. —Abrió los brazos lo que le daba el banco—. De madera, con flejes. Pesaba más que la lancha.
 
 —¿Qué había adentro?
 
@@ -180,7 +184,7 @@ Pedro pensó en la astilla, que a esa hora estaba en un bolsillo de Lucía, y en
 
 —Mi padre se ahogó en el 53. Un día de lago quieto. —Tomó un trago—. Este invierno va a ser de nieve, ¿cierto?, porque las bandurrias se fueron temprano.
 
-Iba a seguir y la frase quedó ahí. Tomás tenía la taza a medio camino de la boca y no la movía.
+Tomás tenía la taza a medio camino de la boca, los ojos en la parte baja de la ladera, y no la movía.
 
 —Señor Yáñez.
 
@@ -202,7 +206,7 @@ Tomás llamó a la gata con un chasquido y la gata volvió. Se la puso en la fal
 
 —Usted fue navegante, ¿cierto? —Tomás no levantó la vista de la gata—. Le estoy viendo la cuenta en la cara.
 
-Pedro le miró la mano sobre la gata. Dobló el repasador y lo dejó en la mesa.
+Pedro le miró la mano sobre la gata.
 
 —Gracias por el té —dijo.
 
@@ -236,7 +240,7 @@ El martes, con lluvia fina, paró en la banquina de una curva de la 231 sobre el
 
 —Un viejo de Villa La Angostura —dijo Pedro—. Tomás Yáñez, en el Brazo Última Esperanza, en el puesto de una estancia Dörr. Quiero saber quién lo visitaba. Un oficial de la Armada, una vez por año, un primer domingo de mayo. Empezá por el 96.
 
-Del otro lado se oyó un teclado, y paró.
+Se oyó un teclado, y paró.
 
 —Yáñez con zeta —dijo Malena—. Dörr con diéresis, supongo. ¿Estás en La Angostura?
 
@@ -264,7 +268,7 @@ Del otro lado se oyó un teclado, y paró.
 
 —¿El oficial? ¿Tiene nombre?
 
-—Por eso te llamo.
+—El que figure en un papel.
 
 —¿Vos lo conocés?
 
@@ -290,7 +294,7 @@ Cortó sin despedirse. Abrió la conversación con Lucía y escribió con el pul
 
 Lo releyó y le sacó la coma que había puesto antes de «y está lúcido». La última línea la borró primero, entera.
 
-Lo demás le costó más. Tenía la frase del viejo copiada letra por letra. Ese teléfono lo podía estar leyendo cualquiera. Lo que el viejo le había contado, a Lucía se lo iba a decir en persona. Fue borrando de atrás para adelante hasta el nombre del viejo, que acababa de decir en voz alta por el mismo aparato, y el nombre también.
+Ese teléfono lo podía estar leyendo cualquiera. Lo que Tomás le había contado, a Lucía se lo iba a decir en persona. Fue borrando de atrás para adelante hasta el nombre, y el nombre también: acababa de decirlo en voz alta por ese mismo aparato.
 
 Antes de escribir lo otro miró por el espejo. La ruta estaba vacía hasta la curva de atrás, negra de agua.
 
@@ -302,11 +306,11 @@ Lo mandó. Dejó el auto en un ensanche, más cerca de la ruta que de la casa de
 
 Enfrente, del otro lado del Brazo, al pie de la ladera, casi contra la piedra, había una lancha. Arriba, en la ruta, pasó un auto.
 
-Pedro sacó del bolsillo unos prismáticos chicos. Era una lancha de trabajo. Prefectura pintaba el nombre grande en el casco, y Parques también; esta no tenía nombre, ni bandera, ni matrícula.
+Pedro sacó del bolsillo unos prismáticos chicos. Era una lancha de trabajo. Buscó una identificación en el casco. No vio nombre ni bandera.
 
-Estaba fondeada a menos de un largo de la piedra. El cabo de la proa entraba al agua casi derecho, y en cubierta quedaba un rollo grande. Sobre un fondo que subiera hacia la costa, el cabo habría quedado tendido. Este bajaba a pique: el ancla estaba muy abajo, al pie mismo de la ladera.
+Estaba fondeada a menos de un largo de la piedra, con un cabo de popa tendido a la roca. En la proa, un hombre seguía largando cabo, mano sobre mano, y el cabo entraba al agua casi derecho. Sobre un fondo que subiera hacia la costa, habría quedado tendido. Este bajaba a pique: el ancla tenía que estar muy abajo, al pie mismo de la ladera.
 
-En la borda se sentaron dos hombres de negro, con capucha y tanques. Se dejaron caer de espaldas. Pedro los siguió con los prismáticos mientras bajaban pegados a la piedra, uno detrás del otro, agarrados a una línea con plomo, hasta que el agua gris los borró. El de la caña recogió la línea, cambió la carnada y volvió a tirar.
+En la borda se sentaron dos hombres de negro, con capucha y tanques. Se dejaron caer de espaldas y el agua gris los borró. Con la lancha ahí, iban a bajar pegados a la piedra, uno detrás del otro, por el cabo del ancla. El de la caña recogió la línea, cambió la carnada y volvió a tirar.
 
 Pedro buscó algo para escribir. Tenía la birome del hotel y el tique de la cena del domingo. Tomó el rumbo de la lancha con la brújula del teléfono y escribió en el dorso, apoyado en la rodilla: «Mar. 9. Lancha sin nombre, al 300 desde la playa, contra la ladera. Mucho cabo. Cae a pique. 2 buzos. 11.40».
 

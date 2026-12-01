@@ -132,3 +132,7 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-10: la ficha fija «el 3 de mayo» y el dossier actualizado dice 7 de mayo a las 22:40; unificar fecha (arquitecto en la postbeta) · RESUELTO
 - cap-20: hechos contra ficha: la ficha fija «el último del día» (un solo lugar, llegada de noche a Bariloche) y el informe de hechos lo objeta; verificar el vuelo del martes 30 o ajustar la ficha (arquitecto en la postbeta)
 - cap-22: hechos contra ficha: el banco «medio metro más alto» se habría inundado en las crecidas; la ficha fija esa altura tres veces (arquitecto en la postbeta; ver borradores/parte-3/cap-22-problemas.md ítem 7)
+- cap-28: ficha contra texto: la ficha dice «tres cargas en el túnel» y el texto quedó «en la galería» (abarca boca, túnel y cámara); ajustar la ficha (arquitecto en la postbeta)
+- cap-23: hechos y continuidad contra ficha: la camioneta del Poder Judicial (ancla de P-067) que la ficha pide; y la réplica literal del beat 4 cambió a «La 237 estaba cerrada por la nieve y el hielo» (arquitecto en la postbeta; ver borradores/parte-3/cap-23-problemas.md punto 2)
+- cap-99: la ficha pide el gesto de Malena dando vuelta el teléfono y el texto ya no lo tiene desde v20 (decidir en la postbeta: devolverlo o sacarlo de la ficha)
+- cap-35: la beta bajó a unas 3.540 palabras (objetivo 3.100); llegar exige sacar escenas enteras: decisión de estructura para el arquitecto en la postbeta

@@ -1,31 +1,28 @@
 # cap-16 — El muchacho del auto
 
-**POV:** Pedro. Dom 7 a mar 9/6/2026, El Cruce y el Brazo. Texto v17 (cierre rehecho; reemplaza el de la v13).
+**POV:** Pedro. **Tiempo y lugares:** domingo 7 a martes 9 de junio de 2026; El Cruce y el Brazo.
 
 ## Qué pasa
 
-1. **La puerta (lunes 8).** Tomás, con la gata: «—Usted es el muchacho del auto.» Portazo. El domingo había llamado a Rosa desde El Cruce: no va a Los Tilos. Desde el escalón reconoce el lugar: en mayo de los noventa esperó ahí al volante mientras Olaciregui entraba con un paquete de confitería. Golpea otra vez y dice todo; Tomás abre.
-2. **El té.** La loza buena; la yema en la aguja del reloj; los datos de más de Pedro. Tomás lee el recibo y cuenta 1952 a medias: el cajón desde Huemul, la lancha sin luces, los de la Marina, dos alemanes, el farol, «A uno lo dejamos vivo.»; su padre «se ahogó en el 53». Se queda quieto con la taza a medio camino; el té se enfría; Pedro lo pone en la cuenta de la edad. En la puerta: «Que venga la física. Sola.», «A usted lo conocen.», «—El que lo trajo.»
-3. **La llamada y la lancha (martes 9).** Desde una curva de la 231 le pide a Malena que busque al visitante desde el 96; le miente con el 505 gris y los grados: «—Cuando me mentís sabés hasta los grados.» Escribe a Lucía todo y lo borra («Ese teléfono lo podía estar leyendo cualquiera.»); manda «Estoy en La Angostura.» / «Después le cuento.» Desde una playa ve una lancha sin nombre contra la ladera, el cabo a pique, dos buzos, y lo anota.
+El lunes, Tomás Yáñez reconoce a Pedro como el chofer de Olaciregui de los noventa y le cierra la puerta. Pedro recuerda el paquete de confitería y la orden de esperar. El domingo había avisado a Rosa que no visitaría a Javier. Vuelve a golpear: es hijo del marinero que firmó en 1945 el recibo de un cuaderno destinado a destruirse. Tomás lo deja entrar.
 
-## Qué aprende cada uno
-- **Pedro:** que fue el chofer del visitante; 1952 a medias; que lo conocen; que enfrente el fondo cae a pique.
-- **Tomás:** el recibo, Javier, Zubiría; que nadie mandó a Pedro.
-- **Malena:** Yáñez y el Brazo; que su padre está solo allá y le miente.
-- **Lucía:** solo que Pedro está en La Angostura.
+Durante el té, Tomás lee el recibo y cuenta que en 1952 ayudó a su padre lanchero a transportar un cajón con flejes y sin luces. Iban un civil que mandaba y dos alemanes. Tomás alumbró con un farol: «A uno lo dejamos vivo.» Calla el contenido y el destino. Su padre se ahogó al año siguiente. Con los ojos en la ladera, queda inmóvil a mitad de frase; el té se enfría. Pedro lo atribuye a la edad. Tomás pide que vaya la física sola y advierte que quien llevó a Pedro ya lo conoce.
 
-## Qué cambia
-Pedro sospecha de su teléfono, le calla a Lucía el 96 y que el viejo es real, y le debe a Tomás el aviso.
+El martes, Pedro pide a Malena que investigue al visitante anual. Ella detecta su mentira sobre 1996. Pedro redacta lo averiguado para Lucía, pero sospecha que leen su teléfono y envía solo su ubicación. Desde una playa ve una lancha sin nombre ni bandera, el cabo casi vertical y dos buzos. Infiere profundidad y lo anota en un tique.
 
-**Apertura:** diálogo. **Cierre:** imagen. Última oración: «Cuando levantó la vista del papel, el agua junto a la piedra estaba lisa.»
+## Qué aprende cada personaje y qué cambia
+
+- **Pedro:** conoce parte del traslado de 1952 y ve la actividad de buceo; le debe a Tomás avisar a Lucía.
+- **Tomás:** conoce el vínculo de Pedro con Javier, Zubiría y el recibo; sabe que vino solo.
+- **Malena:** obtiene nombre, lugar y patrón de visitas; reconoce la mentira paterna. **Lucía:** recibe solo la ubicación de Pedro.
+
+**Apertura:** diálogo y portazo. **Cierre:** imagen. Última oración: «Cuando levantó la vista del papel, el agua junto a la piedra estaba lisa.»
 
 ## Imágenes ya usadas: no repetir
-- La mano levantada para el segundo golpe.
-- «Usted abajo, señora, que hay gente.»
-- La ceniza «como sal gruesa».
-- La uña sobre la firma, por encima del folio.
-- El té derramado; secar el plato con el repasador.
-- La taza a medio camino; el té que deja de humear.
-- El cordón suelto en el ripio.
-- Borrar un mensaje de atrás para adelante.
-- El cabo a pique; el agua lisa junto a la piedra.
+
+- Mano suspendida tras el portazo; zapatos ante el piso encerado.
+- Tetera con la tapa atada; yema en la aguja del reloj.
+- Ceniza «como sal gruesa»; uña sobre la firma en el folio.
+- Té derramado; taza detenida mientras el vapor desaparece.
+- Gata en brazos; cordón suelto sobre el ripio.
+- Mensaje borrado de atrás para adelante; cabo casi vertical; agua lisa junto a la piedra.

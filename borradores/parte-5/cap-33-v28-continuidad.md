@@ -1,0 +1,25 @@
+# Continuidad — cap-33 v28
+
+## Usos del objeto revisados
+
+- **Quietud del casco y relevo:** Pedro sostiene el casco; Lucía lo releva pidiendo la misma quietud, y después entran Dekker, Gastón, peregrinos, Nadia, Kreimer, Ismael y Malena. La ausencia de Pedro (2 h 20), la de Lucía (1 h 40) y el acortamiento posterior de los turnos aparecen en la planilla o en el regreso de los cuerpos. El radio hasta la piedra blanca, el trabajo de espaldas y los minutos perdidos al mirar o pensar en el casco están en página.
+- **Pedidos ajenos y cadena:** Caroline toca para llevárselo, queda ausente y vuelve sin el casco; Hollis pierde minutos mirando sin tocar. Funes busca entrar al agarrar a Nadia; Olaciregui hace lo mismo con Ismael. Estos dos contactos de cadena tienen el problema de orden indicado abajo.
+- **Cuidado de los ausentes:** los separan del contacto, los sacan del agua y los acuestan sobre cartón con manta y suero. La visión de Lucía y los relatos de quienes vuelven dan el primer plano y fragmentos, sin nombres completos. El objeto no actúa fuera de la Anomalía ni hace un efecto físico distinto de la quietud.
+
+## Bloqueantes
+
+**B-1. El casco se desplaza mientras Pedro lo sostiene.** «El casco se corrió un dedo hacia lo negro. Lucía vio bajar el hombro de Pedro con él, y volver a su lugar.» Contradice `biblia/sistema.md` R1, R2 y R5: mientras Pedro mantiene contacto y atención, el casco queda fijo respecto del suelo; si el tirón le corta la atención, Pedro entra en ausencia al instante. La ficha `escaleta/parte-5/cap-33.md`, escena 1, pide este desplazamiento, de modo que la contradicción también está en la ficha. **Sugerencia:** que la faja resbale y le venza el hombro o la mano a Pedro sin desplazar el casco; si el casco se mueve, mostrar la interrupción del pedido y resolver quién lo sostiene en ese instante.
+
+**B-2. Las dos entradas por cadena ocurren después de que el foco deja de pedir o suelta.** En el caso de Funes: «Nadia ya había dejado de pedir. Soltó, y en ese instante Funes le agarró la muñeca mojada con la mano desnuda.» En el de Olaciregui: «Ismael soltó, y Olaciregui le agarró la muñeca mojada.» `biblia/sistema.md` R2 inicia la ausencia al cortarse la atención; R9 exige contacto de piel **en el instante** en que el foco suelta. Tal como está secuenciado, Funes y Olaciregui llegan tarde, aunque la ficha de cap-33 y el ledger P-054 y P-503 necesitan que compartan la ausencia. **Sugerencia:** en ambos pasajes, hacer que la mano desnuda agarre la muñeca mientras el foco aún pide y antes de que suelte; después, el foco deja de pedir y suelta. En Nadia, quitar el `ya` que adelanta el corte de atención.
+
+**B-3. La costura de Olaciregui salta de la espalda a Ibarra a la evacuación sin cobrar la lectura de Lucía.** «En la orilla, Olaciregui le dio la espalda al de los guantes. Lucía lo vio de costado, desde su piedra, y volvió a la planilla.» Después: «El seguro estaba ido. A pie, por abajo de la ladera, ella ya no llegaba a cruzar a nadie antes de que alguien subiera a la boca.» La ficha de cap-33, escena 5 y `ledger.md` P-521 fijan que Lucía entienda ahí que Olaciregui se apartó de la orilla para dejar la contingencia en manos de Ibarra; la versión cerrada que describe el ledger tenía ese paso. Sin él, la huida inmediata al bote depende de una orden que el lector todavía no puede leer en el gesto. **Sugerencia:** añadir una frase desde la percepción de Lucía que conecte la espalda, la ausencia del jefe y la posibilidad de que Ibarra suba, sin atribuirle a ella conocimiento de la intención privada de Olaciregui.
+
+**B-4. Falta la causa visible de que los grupos armados dejen continuar el relevo.** «Los tres viejos, al lado, tenían los fusiles bajos.» y «El motor arrancó y se fue apagando hacia la boca del Brazo.» La ficha de cap-33, escena 4 y beat 9, y `biblia/sistema.md` R2 establecen que un golpe al que sostiene bastaría para romperlo y que cada facción tiene un motivo distinto para no hacerlo. Funes sí declara que vino a ver; en esta versión no entra la lectura de Lucía sobre el accidente de obra que necesita Wade ni sobre la espera del frío por los custodios. **Sugerencia:** dos observaciones breves de Lucía, apoyadas en Malena filmando y en las armas bajas de los custodios, antes de que Caroline y Funes entren. No hace falta acceder a la mente de ninguna facción.
+
+## Notas
+
+- La voz de Olaciregui reconocida en la cascada, el rechazo de la rehabilitación de Raúl, la planilla en letra de Gastón, la visión de la mujer que canta, el turno de Kreimer, la respuesta de Tomás y las huellas finales de Ibarra conservan los pagos y anclas previstos por la ficha y el ledger. No detecté otros datos de nombre, fecha, lugar, ropa u objeto que contradigan la cronología, el glosario o el contexto previo.
+- La oferta de Caroline omite la frase sobre el trabajo de su abuelo que pide la ficha, aunque la narración ya la presenta como nieta de Pfister y su turno paga P-053. Se puede reponer para reforzar la oferta; la omisión no altera la continuidad futura.
+
+BLOQUEANTES: 4
+AJUSTA: 0

@@ -85,7 +85,7 @@
    },
    "cap-16": {
     "parte": "parte-3",
-    "paso": "correcciones",
+    "paso": "hecho",
     "base": 17,
     "nueva": 18,
     "ganador": 19,
@@ -157,42 +157,87 @@
    },
    "cap-24": {
     "parte": "parte-4",
-    "paso": "escritor",
+    "paso": "correcciones",
     "base": 29,
     "nueva": 30,
-    "ganador": null,
-    "final": null,
+    "ganador": 31,
+    "final": 33,
     "nota": ""
    },
    "cap-25": {
     "parte": "parte-4",
-    "paso": "escritor",
+    "paso": "correcciones",
     "base": 18,
     "nueva": 19,
-    "ganador": null,
-    "final": null,
+    "ganador": 20,
+    "final": 22,
     "nota": ""
    },
    "cap-26": {
     "parte": "parte-4",
-    "paso": "escritor",
+    "paso": "correcciones",
     "base": 25,
     "nueva": 26,
-    "ganador": null,
-    "final": null,
+    "ganador": 27,
+    "final": 29,
     "nota": ""
    },
    "cap-27": {
     "parte": "parte-4",
-    "paso": "escritor",
+    "paso": "correcciones",
     "base": 30,
     "nueva": 31,
-    "ganador": null,
-    "final": null,
+    "ganador": 32,
+    "final": 34,
     "nota": ""
    },
    "cap-28": {
     "parte": "parte-4",
+    "paso": "correcciones",
+    "base": 26,
+    "nueva": 27,
+    "ganador": 28,
+    "final": 30,
+    "nota": ""
+   },
+   "cap-29": {
+    "parte": "parte-4",
+    "paso": "correcciones",
+    "base": 29,
+    "nueva": 30,
+    "ganador": 31,
+    "final": 33,
+    "nota": ""
+   },
+   "cap-30": {
+    "parte": "parte-4",
+    "paso": "correcciones",
+    "base": 22,
+    "nueva": 23,
+    "ganador": 24,
+    "final": 26,
+    "nota": ""
+   },
+   "cap-31": {
+    "parte": "parte-5",
+    "paso": "escritor",
+    "base": 33,
+    "nueva": 34,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-32": {
+    "parte": "parte-5",
+    "paso": "escritor",
+    "base": 17,
+    "nueva": 18,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-33": {
+    "parte": "parte-5",
     "paso": "escritor",
     "base": 26,
     "nueva": 27,
@@ -200,17 +245,35 @@
     "final": null,
     "nota": ""
    },
-   "cap-29": {
-    "parte": "parte-4",
+   "cap-34": {
+    "parte": "parte-5",
     "paso": "escritor",
-    "base": 29,
-    "nueva": 30,
+    "base": 20,
+    "nueva": 21,
     "ganador": null,
     "final": null,
     "nota": ""
    },
-   "cap-30": {
-    "parte": "parte-4",
+   "cap-35": {
+    "parte": "parte-5",
+    "paso": "escritor",
+    "base": 20,
+    "nueva": 21,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-37": {
+    "parte": "parte-5",
+    "paso": "escritor",
+    "base": 24,
+    "nueva": 25,
+    "ganador": null,
+    "final": null,
+    "nota": ""
+   },
+   "cap-38": {
+    "parte": "parte-5",
     "paso": "escritor",
     "base": 22,
     "nueva": 23,
@@ -218,74 +281,11 @@
     "final": null,
     "nota": ""
    },
-   "cap-31": {
-    "parte": "parte-5",
-    "paso": "panel",
-    "base": null,
-    "nueva": null,
-    "ganador": null,
-    "final": null,
-    "nota": ""
-   },
-   "cap-32": {
-    "parte": "parte-5",
-    "paso": "panel",
-    "base": null,
-    "nueva": null,
-    "ganador": null,
-    "final": null,
-    "nota": ""
-   },
-   "cap-33": {
-    "parte": "parte-5",
-    "paso": "panel",
-    "base": null,
-    "nueva": null,
-    "ganador": null,
-    "final": null,
-    "nota": ""
-   },
-   "cap-34": {
-    "parte": "parte-5",
-    "paso": "panel",
-    "base": null,
-    "nueva": null,
-    "ganador": null,
-    "final": null,
-    "nota": ""
-   },
-   "cap-35": {
-    "parte": "parte-5",
-    "paso": "panel",
-    "base": null,
-    "nueva": null,
-    "ganador": null,
-    "final": null,
-    "nota": ""
-   },
-   "cap-37": {
-    "parte": "parte-5",
-    "paso": "panel",
-    "base": null,
-    "nueva": null,
-    "ganador": null,
-    "final": null,
-    "nota": ""
-   },
-   "cap-38": {
-    "parte": "parte-5",
-    "paso": "panel",
-    "base": null,
-    "nueva": null,
-    "ganador": null,
-    "final": null,
-    "nota": ""
-   },
    "cap-99": {
     "parte": "parte-5",
-    "paso": "panel",
-    "base": null,
-    "nueva": null,
+    "paso": "escritor",
+    "base": 20,
+    "nueva": 21,
     "ganador": null,
     "final": null,
     "nota": ""
