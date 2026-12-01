@@ -1,28 +1,21 @@
 # cap-22 — La galería
 
-**POV:** Lucía. Noche del 30/6 al 1/7/2026. Texto: v26 (recierre del 2026-11-24, beta: correcciones de forma sobre v22).
+**POV:** Lucía. Noche del 30 de junio al 1 de julio de 2026.
 
 ## Qué pasa
-1. **La visera.** Mensaje de Nadia: Julián, muerto el 24 con la piedra en el puño y «Quién te tocó. Todo.» en el bolsillo; la piedra, fuera del acta, con Funes. El jueves 25, la defensora: la nota del portal de Córdoba, sumada a la causa; no salir de la provincia sin avisar ni hablar como física del Centro hasta el 4 de agosto. «Lucía dijo que sí y se guardó adónde iba.» La cuenta de días no le sale. No contesta a Pedro. Planilla: Capilla, por el campo, dividido por diez: dos horas; «El divisor no lo había medido nadie.» Instrucción a Tomás: una hora, la manga.
-2. **La cámara.** El casco, el rótulo de Huemul, dos muertos. A un palmo pierde doce minutos; Tomás entra.
-3. **La cascada.** «Mi padre, entero» / «Y lo que pasó acá.» Uniformes; «¿El chico guardó la astilla?»; el «17»; un oficial de los ochenta: «Ya está.». Raúl en 1997, sobrio: la sierra, la astilla en los dedos, «no cierra», pensando en ella. Brandt: el fósforo, «El General quiere que esto no haya existido nunca.», «Déjelo. Ese ya no está.», la agonía. Lucía se queda hasta el final.
-4. **La vuelta.** «2 h / 5 h». Tres pasos, seis. La Custodia cava. Tomás, helado. El reflector los encuentra. «Usted tenía dieciséis.» Gastón: caída a las 23.06, también en Hermanus. «guardalo crudo». Arde la casa de Tomás.
 
-## Qué aprende cada uno
-- **Lucía:** la pregunta del papel de Julián es la suya; el núcleo cobra sin tocarlo; su padre estaba sobrio; Kreimer no tocó.
-- **Tomás:** que ella lo vio a los dieciséis; que los vieron. No sabe que pidió a su padre.
+Bajo la visera, Lucía lee que Julián murió con la piedra en el puño y un papel que repite su pregunta: «Quién te tocó. Todo.» Nadia informa que la piedra está con Funes, fuera del acta. Lucía recuerda la advertencia de su defensora: avisar al juzgado antes de salir de la provincia y no hablar como física del Centro hasta el 4 de agosto. Le dijo que sí, sin revelar adónde iba. La cuenta de días no le sale. Relee el aviso de Pedro y entra sin esperarlo. Calcula dos horas, aunque nadie midió el divisor, e instruye a Tomás para separarle la mano y abrigarla.
 
-## Qué cambia
-Lucía no espera, le promete a la defensora y se va sin decir adónde, y paga cinco horas; Tomás pierde la casa.
+En la cámara encuentra el casco sobre el cajón deshecho, el rótulo de Huemul y dos cadáveres. Al medirlo, pierde doce minutos con la mano a un palmo; Tomás entra y la sacude. Lucía toca el casco y pide a su padre entero y lo ocurrido allí. La cascada muestra manos de distintas épocas, una muchacha con el número 17, un oficial de los ochenta y la pregunta por la astilla. La mano de Kreimer falta. Dentro de Raúl ve que partió la piedra en 1997, midió con el mismo cronómetro y estaba sobrio, solo y contento. Por los ojos del recostado presencia el traslado del cajón en 1952, los disparos y su agonía con la palma apoyada. También ve en su recuerdo a un muchacho de dieciocho años a la luz de un fósforo, sin reconocerlo.
 
-**Apertura:** continuación directa. **Cierre:** imagen. Última oración: «Del lado de su costa, abajo del cerro, la casa ardía entera arriba del camino de piedras, y en el agua ardían el muelle y la lancha.»
+Tomás le separa la mano y la abriga. Lucía anota «2 h / 5 h», mide el alcance de la quietud y oye cavar del otro lado del túnel. El reflector encuentra el bote. Ella le dice a Tomás que lo vio a los dieciséis. Gastón comunica una caída simultánea en su estación y en Hermanus, quizá por la tormenta; Lucía pide los datos crudos. A mitad del Brazo ven arder la casa, el muelle y la lancha de Tomás.
+
+**Qué cambia:** Lucía obtiene la historia y paga cinco horas; Tomás pierde su casa. **Apertura:** continuación directa. **Cierre:** imagen. Última oración: «Del lado de su costa, abajo del cerro, la casa ardía entera arriba del camino de piedras, y en el agua ardían el muelle y la lancha.»
 
 ## Imágenes ya usadas: no repetir
-- La cuenta de días que no sale; la pantalla tapada con la mano.
-- Las medias enrolladas en el bolsillo.
-- La gota a media caída; la piedra de la veta blanca.
-- «La cascada, pensó.»
-- El instrumento sin cero.
-- La quemadura en el nudillo de Raúl.
-- El fósforo en cueva; las paladas contadas.
-- El pantalón duro de helada; «El que para es el que se esconde.»
+
+- La pantalla tapada y la cuenta de días fallida; las medias de lana enrolladas.
+- El agua que duele, quema y deja de avisar; la gota detenida y la piedra de la veta blanca.
+- El instrumento sin cero; las manos de distintas épocas; la quemadura de Raúl.
+- El fósforo ante la cara del muchacho; las paladas contadas junto al moribundo.
+- El pantalón duro de helada; el reflector sobre el bote; la casa y la lancha ardiendo en el agua.

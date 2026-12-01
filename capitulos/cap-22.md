@@ -48,11 +48,11 @@ Se la pasó a Tomás por encima del hombro. Él la tuvo un momento lejos de la c
 
 —¿Cuánto menos?
 
-Lucía no tenía ese número.
+Lucía no tenía ese número. Tomás le devolvió la planilla.
 
 —Algo seco —dijo Tomás—. ¿Qué trajo?
 
-Ella abrió la bolsa con la linterna adentro. Medias no había. Tomás metió la mano en el bolsillo de la campera, sacó un par de medias de lana enrolladas, se las mostró y las volvió a guardar.
+Ella abrió la bolsa. Medias no había. Tomás metió la mano en el bolsillo de la campera, sacó un par de medias de lana enrolladas, se las mostró y las volvió a guardar.
 
 Después sacó el reloj de su padre y lo abrió. Lucía puso el cronómetro al lado, en la palma de él, y Tomás corrió la aguja con la uña hasta que los dos marcaron lo mismo.
 
@@ -66,13 +66,13 @@ El cajón se había abierto en tablas sueltas. Encima tenía una lona podrida y 
 
 Al pie del casco, sobre el banco, había un hombre sentado contra la madera. Quedaban las botas, una tela oscura sobre las rodillas y la cabeza caída hacia un hombro. Era el recostado. El otro estaba abajo, al pie del banco, en el agua baja, frente al medio del cajón. Lo que el sobretodo de cuero no le tapaba tenía el gris de una cera vieja, y por una manga le salían los huesos de una mano.
 
-Le temblaban las rodillas. Salió del agua por el lado opuesto al recostado y subió al banco. Se escurrió el pantalón con las dos manos, lo que pudo, y vació las botas. Una gotera daba en el borde del banco, al lado de una piedra con una veta blanca, y la alumbró para tenerla de referencia.
+Salió del agua por el lado opuesto al recostado y subió al banco. Se escurrió el pantalón con las dos manos, lo que pudo, y vació las botas. Una gotera daba en el borde del banco, al lado de una piedra con una veta blanca, y la alumbró.
 
 Sacó el termómetro, estiró el brazo y apoyó la sonda en el metal. Con la otra mano apretó el cronómetro. La cifra subió por encima de la del aire. Leyó la cifra en voz alta, hacia el túnel, para que la oyera Tomás, como leía el número de un precinto.
 
 Con la sonda todavía apoyada, a menos de un brazo, pensó en lo que iba a pedir. Si pedía a su padre entero, iba a tenerlo entero, y lo que viera iba a contestarle algo que ella había dicho en voz alta en 2003, delante de gente que tomaba nota. A los dieciséis había atendido el teléfono cuando llamaban del Balseiro preguntando por él, y había dicho que estaba descompuesto. A los veintidós había dicho otra cosa. Guardó el termómetro en el bolsillo. Abrió la mano y la puso a un palmo del casco. El calor le llegaba a la palma: los grados que acababa de leer. La luz de la linterna se quedó quieta en la pared de roca, sobre una mancha de humedad.
 
-Una mano le apretaba el hombro. Tomás estaba en el banco, al lado de ella, con el pantalón chorreando, y le miraba la cara. Al casco no. Parpadeó tarde, una sola vez.
+Una mano le apretaba el hombro. Tomás estaba en el banco, al lado de ella, con el pantalón chorreando, y le miraba la cara. Parpadeó tarde, una sola vez.
 
 —La luz se quedó quieta en la piedra —dijo—. Desde afuera se veía. La sacudí y nada.
 
@@ -84,7 +84,7 @@ Lucía se sacó la linterna de la boca.
 
 —Eso no puede ser.
 
-Tomás no le discutió. Lucía miró el cronómetro, que había apretado al apoyar la sonda: decía lo mismo que él, con los segundos. Había perdido doce minutos por tener la mano cerca, sin tocar nada.
+Tomás no le discutió. Lucía miró el cronómetro, que había apretado al apoyar la sonda: decía lo mismo que él, con los segundos. Ella no había tocado nada.
 
 La mano de Tomás seguía en el hombro. Cuando ella se movió, tardó en irse. Él bajó del banco y se fue por el agua hacia el túnel, de espaldas al casco. Desde el agua, sin darse vuelta, dijo que a la hora volvía.
 
@@ -92,13 +92,13 @@ Lucía sacó la planilla y anotó la hora. La hora de Tomás la dejó como estab
 
 Apoyó la palma desnuda en el casco. Estaba liso, sin poro.
 
-—Mi padre, entero —dijo en voz alta, con la linterna en la mano libre—. Y lo que pasó acá.
+—Mi padre, entero —dijo, con la linterna en la mano libre—. Y lo que pasó acá.
 
 Una gota le cayó en la nuca y le corrió por el cuello, helada. Quiso que parara. En la luz, a unos pasos, otra gota estaba quieta en el aire, a media caída. Más allá de la piedra de la veta blanca, la gotera siguió cayendo y sonó en el agua.
 
 Después le cayó todo encima, de golpe. La cascada, pensó.
 
-Llegan de a uno. Un hombre de uniforme apoya la palma, la deja un minuto y la levanta, y detrás viene otro, con otra gorra y otra lámpara en la mano libre. Son muchos, más rápido de lo que ella puede contar. El corte de las chaquetas cambia de uno a otro, y cambia la luz que traen, de una llama que humea a una lámpara de pilas. Uno, antes de tocar, mide el largo del cajón con una cinta y anota algo en una libreta. Ninguno mira a los del piso. Todos miran el casco.
+Llegan de a uno. Un hombre de uniforme apoya la palma, la deja un minuto y la levanta, y detrás viene otro, con otra gorra y otra lámpara en la mano libre. Son muchos, más rápido de lo que ella puede contar. El corte de las chaquetas cambia de uno a otro, y cambia la luz que traen, de una llama que humea a una lámpara de pilas. Uno, antes de tocar, mide el largo del cajón con una cinta y anota algo en una libreta. Pasan junto a los del piso con los ojos en el casco.
 
 Una de esas manos se queda más que las otras, y de adentro de ella sale algo que Lucía no pidió. Una playa de noche, con el mar lejos. El motor de una camioneta que se apaga. Una boca que desde adentro es la suya habla bajo, al oído de un muchacho sentado con un fusil en las rodillas:
 
@@ -108,7 +108,7 @@ Lucía conoce esa voz. Es la del oficial de la mesa con sol, la de «Usted estab
 
 Al fondo de todos, una muchacha rapada dice nombres y no para. Le cuelga del cuello, de un hilo, un cartón con un número pintado: «17».
 
-Después llega un oficial joven. Lucía no le ve la cara ni un gesto que pueda guardar: ve una mano desnuda y el uniforme, que fecha en los ochenta por el ancho de las solapas. Toca el casco. Con la palma todavía apoyada, dice en voz alta, hacia alguien que no está en la luz:
+Llega un oficial joven. Lucía no le ve la cara ni un gesto que pueda guardar: ve una mano desnuda y el uniforme, que fecha en los ochenta por el ancho de las solapas. Toca el casco. Con la palma todavía apoyada, dice en voz alta, hacia alguien que no está en la luz:
 
 —Ya está.
 
@@ -116,17 +116,17 @@ Es una voz pareja, educada, que baja al final.
 
 Lucía buscó entre las manos la de Osvaldo, la que le había firmado las dos tesis. La conocía de memoria, con la birome roja entre los dedos. Faltaba.
 
-Veinte años trabajando con instrumentos, y todos tenían un cero. Se medía el blanco, se restaba, se empezaba de nuevo, y lo de antes quedaba en un cuaderno que alguien podía tirar. Este no tenía cero y guardaba la primera lectura con la misma resolución que la última, sin descartar ninguna.
+Veinte años trabajando con instrumentos, y todos tenían un cero: se medía el blanco, se restaba y se empezaba de nuevo. Este no tenía cero.
 
 Buscó el principio de la escala. Empezaba antes que ella y seguía después, y en algún renglón del medio estaba su padre.
 
-Lo encontró. Primero es un instante. Una sierra de laboratorio abre una piedra por una línea gris. La parte negra se suelta y le queda en los dedos. Al lado, en la mesada, hay un sobre con un rótulo viejo que dice «H-9». Los dedos son de él, y ella los siente desde adentro.
+Lo encontró. Una sierra de laboratorio abre una piedra por una línea gris. La parte negra se suelta y le queda en los dedos. Al lado, en la mesada, hay un sobre con un rótulo viejo que dice «H-9». Los dedos son de él, y ella los siente desde adentro.
 
 Después es de noche y él está solo. Hay una sola lámpara prendida, y debajo, dos cuadernos abiertos, uno al lado del otro. La caja de plomo está abierta. Al lado del cuaderno está la piedra partida, con la inclusión gris a la vista, y el sobre. Él apoya la mano desnuda sobre la astilla, y la mano no tiembla. Lucía lo sabe desde adentro de esa mano, que es más ancha que la suya y tiene una quemadura vieja en el nudillo del índice. Lo que él ve cuando se va es poco: una muchacha que dice nombres, una playa de noche.
 
 Cuando vuelve, aprieta el cronómetro que tiene al lado del cuaderno. Es este, el mismo, con la tapa todavía sin rayar, y Lucía siente el botón bajo el pulgar de él. Mira el cronómetro, lo compara con la hora que anotó al apoyar la mano y se ríe solo, por la nariz. Agarra la lapicera. Lucía lee por encima del hombro de él, en la letra apretada de la nota de Constituyentes: la hora, los minutos, la hora otra vez. Al margen, con un signo de pregunta: «¿cambia con el campo?». En el sobre de la piedra escribe a lápiz «no cierra».
 
-Lucía siente el pecho de él, que respira más rápido, y la mano, que quiere escribir más de lo que la lapicera alcanza. En la sala no hay nadie más, y él no piensa en nadie más que en la medición y en su hija, que tiene dieciséis años y a esa hora duerme. Piensa en cómo se lo va a explicar cuando sea física. Arma la primera frase. Empieza por el blanco.
+Lucía siente el pecho de él, que respira más rápido, y la mano, que quiere escribir más de lo que la lapicera alcanza. En la sala no hay nadie más, y él no piensa en nadie más que en la medición y en su hija, que tiene dieciséis años y a esa hora duerme. Arma la primera frase que le va a decir cuando sea física. Empieza por el blanco.
 
 Ella quiso quedarse ahí, adentro de esa mano. La conocía de afuera: de la mesa de la cocina, de los dos cuadernos abiertos donde no se podía poner la pava, de la última vez, en 2004, cuando ya no le hablaba de física.
 
@@ -152,11 +152,9 @@ Está. Oye todo y lo ve todo, con la mano encima, sin poder mover nada más que 
 
 Los faroles se van. Queda la oscuridad, con el olor de la pólvora. Él está despierto, con la palma en el metal y la herida que late, y arriba, en la boca de tierra, alguien trabaja. Palas. Pasan horas. Él cuenta las paladas y pierde la cuenta. Tiene sed y la voz no le sale. Después el trabajo de arriba para y empieza otra cosa.
 
-Llega un golpe, y desde ese golpe no oye nada más. La ausencia lo toma ahí, con la mano encima, y lo que queda es el cuerpo. El frío le sube desde la roca. El corazón va más lento, y después más lento. La boca se le seca y no le importa. En algún momento está en el barro de su pueblo, con el mar lejos, y el mar vuelve, cada día un poco más tarde. La palma sigue contra el casco, y es lo único tibio que tiene.
+Llega un golpe, y desde ese golpe no oye nada más. La ausencia lo toma ahí, con la mano encima. El frío le sube desde la roca. El corazón va más lento, y después más lento. La boca se le seca y no le importa. En algún momento está en el barro de su pueblo, con el mar lejos, y el mar vuelve, cada día un poco más tarde. La palma sigue contra el casco, y es lo único tibio que tiene.
 
-Lucía estuvo en ese frío. Era de otro, y lo sentía de adentro para afuera. Estuvo en la sed que ya no pedía nada y en el corazón que se demoraba entre un golpe y el otro, cada vez más, hasta que el que esperaba no vino. La mano no se movió nunca. Nadie bajó a separársela.
-
-Pudo volver a su padre. Estaba ahí, en otro renglón, con la lapicera en la mano. Siguió en el recostado hasta el final.
+Lucía pudo volver a su padre. Estaba ahí, en otro renglón, con la lapicera en la mano. Siguió en el recostado, en el corazón que se demoraba entre un latido y el otro, hasta el último. La mano quedó en el metal, y nadie bajó a separársela.
 
 * * *
 
@@ -164,7 +162,7 @@ El frío la agarró de golpe, en la espalda y en los dientes, y el cuerpo se pus
 
 Tomás había entrado a la hora. El casco estaba a un metro, a su izquierda, en el borde de la luz. Lo dejó ahí. Mirarlo también cobraba.
 
-Sacó la planilla. Los dedos no le cerraban sobre el lápiz y lo agarró con el puño. Miró el cronómetro y escribió debajo de la cuenta: «2 h / 5 h». La mano le temblaba tanto que la barra le salió torcida. Quiso decir el número en voz alta y la voz no salió. A un metro, el recostado seguía sentado contra la madera.
+Sacó la planilla. Los dedos no le cerraban sobre el lápiz y lo agarró con el puño. Miró el cronómetro y escribió debajo de la cuenta, al lado de las dos horas del círculo: «2 h / 5 h». La mano le temblaba tanto que la barra le salió torcida. Quiso decir el número en voz alta y la voz no salió. A un metro, el recostado seguía sentado contra la madera.
 
 Se paró a la segunda, agarrada de la pared. Contó los pasos desde el casco hasta donde la gota se había quedado quieta en el aire: tres. Hasta la piedra de la veta blanca, seis. Del otro lado de la piedra la gotera seguía cayendo, y sonaba.
 
@@ -174,7 +172,7 @@ Del otro lado del piso inundado, detrás de la tierra y los puntales rotos del t
 
 Tapó la linterna con los dedos hasta dejar una raya de luz en el piso. Se puso las botas mojadas sobre las medias de Tomás. Guardó la planilla y el cronómetro en la bolsa, se colgó la manta del hombro y entró en el agua.
 
-El túnel estaba más frío que a la ida. Cuando salió a las piedras de la boca temblaba más que en la cámara.
+Cuando salió a las piedras de la boca temblaba más que en la cámara.
 
 Tomás estaba en el bote, sentado de espaldas a la cueva, con su manta encima y la campera cerrada hasta el cuello. Tenía el reloj de su padre abierto en la mano, sin guante, y la boca morada. El pantalón se le había puesto duro de helada hasta los muslos.
 
@@ -218,7 +216,7 @@ A mitad del Brazo, frente a la punta desde donde se veían las luces de El Cruce
 
 —Ahí agarra. En la costa, no.
 
-Lucía sacó el teléfono de la bolsa. Agarró una raya y entró un mensaje de Gastón.
+Lucía sacó el teléfono de la bolsa. Tenía una raya, y entró un mensaje de Gastón.
 
 > la estación vio una caída corta a las 23.06. unos nanoteslas, menos de un minuto, y vuelve. lo raro es que el de mi amigo de hermanus también, 04.06 de allá, que es la misma hora, y eso a ocho mil kilómetros solo lo hace…
 >
@@ -228,6 +226,10 @@ Lucía sacó el teléfono de la bolsa. Agarró una raya y entró un mensaje de G
 
 Sacó la planilla, mojada en los bordes, y la alumbró con la linterna. La hora que había anotado antes de apoyar la mano era esa.
 
-Escribió con el pulgar: «guardalo crudo. todo. no lo limpies». Lo mandó. La raya se fue antes de que el mensaje figurara como leído.
+Escribió con el pulgar:
+
+> guardalo crudo. todo. no lo limpies
+
+Lo mandó. La raya se fue antes de que el mensaje figurara como leído.
 
 Tomás dejó de remar. Del lado de su costa, abajo del cerro, la casa ardía entera arriba del camino de piedras, y en el agua ardían el muelle y la lancha.
