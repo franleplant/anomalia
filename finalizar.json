@@ -112,12 +112,12 @@
    },
    "cap-19": {
     "parte": "parte-3",
-    "paso": "escritor",
+    "paso": "correcciones",
     "base": 24,
     "nueva": 25,
-    "ganador": null,
-    "final": null,
-    "nota": ""
+    "ganador": 26,
+    "final": 28,
+    "nota": "modo 3 preparado en .trabajo/fin/cap-19.modo3.txt, sin lanzar"
    },
    "cap-20": {
     "parte": "parte-3",
@@ -135,7 +135,7 @@
     "nueva": 19,
     "ganador": 20,
     "final": 22,
-    "nota": ""
+    "nota": "modo 3 preparado en .trabajo/fin/cap-21.modo3.txt, sin lanzar"
    },
    "cap-22": {
     "parte": "parte-3",
