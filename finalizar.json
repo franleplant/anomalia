@@ -85,29 +85,29 @@
    },
    "cap-16": {
     "parte": "parte-3",
-    "paso": "escritor",
+    "paso": "correcciones",
     "base": 17,
     "nueva": 18,
-    "ganador": null,
-    "final": null,
+    "ganador": 19,
+    "final": 21,
     "nota": ""
    },
    "cap-17": {
     "parte": "parte-3",
-    "paso": "escritor",
+    "paso": "correcciones",
     "base": 24,
     "nueva": 25,
-    "ganador": null,
-    "final": null,
+    "ganador": 26,
+    "final": 28,
     "nota": ""
    },
    "cap-18": {
     "parte": "parte-3",
-    "paso": "escritor",
+    "paso": "correcciones",
     "base": 16,
     "nueva": 17,
-    "ganador": null,
-    "final": null,
+    "ganador": 18,
+    "final": 20,
     "nota": ""
    },
    "cap-19": {
@@ -121,29 +121,29 @@
    },
    "cap-20": {
     "parte": "parte-3",
-    "paso": "escritor",
+    "paso": "correcciones",
     "base": 16,
     "nueva": 17,
-    "ganador": null,
-    "final": null,
+    "ganador": 18,
+    "final": 20,
     "nota": ""
    },
    "cap-21": {
     "parte": "parte-3",
-    "paso": "escritor",
+    "paso": "correcciones",
     "base": 18,
     "nueva": 19,
-    "ganador": null,
-    "final": null,
+    "ganador": 20,
+    "final": 22,
     "nota": ""
    },
    "cap-22": {
     "parte": "parte-3",
-    "paso": "escritor",
+    "paso": "correcciones",
     "base": 26,
     "nueva": 27,
-    "ganador": null,
-    "final": null,
+    "ganador": 28,
+    "final": 30,
     "nota": ""
    },
    "cap-23": {
