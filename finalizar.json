@@ -197,7 +197,7 @@
     "base": 26,
     "nueva": 27,
     "ganador": 32,
-    "final": 34,
+    "final": 39,
     "nota": ""
    },
    "cap-29": {
@@ -402,7 +402,7 @@
     "v1": 31,
     "modo1": 2,
     "paso": "hecho",
-    "final": 34
+    "final": 39
    },
    "cap-29": {
     "tipo": "trama",

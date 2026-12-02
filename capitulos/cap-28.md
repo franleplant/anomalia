@@ -64,15 +64,15 @@ Pedro levantó la hoja. Debajo venía la fotocopia del procedimiento de 1953, co
 
 —Puedo llevarlo yo.
 
-—Sola, es lo que le robó a la Armada un retirado inestable, como dijo el comunicado. Y las fotos del croquis las saqué yo, de noche, en el archivo. Eso lo contesto yo.
+—Si lo lleva usted sola, es lo que le robó a la Armada un retirado inestable, como dijo el comunicado. Y las fotos del croquis las saqué yo, de noche, en el archivo. Eso lo contesto yo.
 
 —El lunes —dijo ella—. Antes quiero ver al testigo confiable.
 
 —Mañana. Los Tilos, a las once.
 
-—Y apague eso —dijo ella—. Lo tienen a usted acá, y al viejo en el hospital, desde que lo prendió.
+—Y apague eso —dijo ella—. Lo tienen a usted acá desde que lo prendió. Al viejo en el hospital ya lo tenían. Ahora tienen también lo que dijo.
 
-—Desde 1970.
+—A mi padre, desde 1970.
 
 Ella se fue entre los puestos. Pedro se guardó el teléfono prendido. A la tarde metió la constancia en un sobre de papel madera, con el plan de la teniente y la fotocopia.
 
@@ -126,7 +126,7 @@ Pedro desdobló la hoja. Era la traducción a mano que Lucía le había dejado: 
 
 La leyó dos veces y empezó una tercera. El caldo se enfrió en el plato sin que Javier lo tocara, y la tarde se fue en eso.
 
-Al fondo del pasillo, en la sala común, la tele estaba prendida sin volumen delante de tres viejos dormidos en los sillones. El zócalo pasaba en letras blancas sobre una franja roja: «Testigo con nombre: dos alemanes muertos en 1952 en el Brazo Última Esperanza». Lo cambiaron por un hombre de uniforme y, en la franja, «La Armada niega la versión».
+Al fondo del pasillo, en la sala común, la tele estaba prendida sin volumen delante de tres viejos dormidos en los sillones. El zócalo pasaba en letras blancas sobre una franja roja: «Testigo con nombre: dos alemanes muertos en 1952 en el Brazo Última Esperanza». Después mostraron a un hombre de uniforme y, en la franja, «La Armada niega la versión».
 
 —Es el mismo molde que el suyo —dijo la teniente, bajo—. Cambian el nombre y la fecha.
 
@@ -160,7 +160,7 @@ En el estacionamiento ya era de noche. La teniente le dio las llaves de su auto 
 
 —En la ficha de su papá no dice nada de eso.
 
-—En la ficha dice «Confiable».
+—Dice «Confiable».
 
 Ella apagó el teléfono. Los cantos se cortaron.
 
@@ -212,7 +212,7 @@ La jueza le preguntó por dónde, y la teniente le leyó la ruta y la segunda l�
 
 —Ahí no se pregunta, doctora.
 
-Pedro tenía la bitácora y se calló. Eso lo tenía que decir Lucía, que había estado adentro.
+Pedro sabía lo de la bitácora y se calló. Eso lo tenía que decir Lucía, que había estado adentro.
 
 —¿Y a la cámara esa por dónde se entra? —dijo la jueza, y dejó la fotocopia boca arriba sobre el plan.
 
@@ -236,15 +236,9 @@ La secretaria habló poco por teléfono. Dictó el número del expediente y tap�
 
 —El pontón es de ellos, doctora, pero los buzos de apoyo se los piden a la Armada. Los tienen el jueves 23. Antes no.
 
-La jueza tocó el margen del papel cuadriculado. Después se volvió a la computadora.
+La jueza tocó en el margen del papel cuadriculado el «Fin de mes» y se volvió a la computadora. —Jueves 23, a las diez. Como medida urgente, sin audiencia de la contraria. Notifíquese con un día de anticipación. —Dejó que la secretaria terminara la línea—. Señor Freire, ¿va a declarar?
 
-—Fin de mes, dice acá. Jueves 23, a las diez. Como medida urgente, sin audiencia de la contraria. Notifíquese con un día de anticipación. Señor Freire, ¿tiene abogado?
-
-—No.
-
-—Como testigo no lo necesita. Si lo cita la fiscalía, sí. —Dejó que la secretaria terminara la línea—. ¿Va a declarar?
-
-—Voy a declarar —dijo Pedro, y abrió el sobre de papel madera.
+—Sí —dijo Pedro, y abrió el sobre de papel madera.
 
 —Nombre y grado —dijo la secretaria.
 
