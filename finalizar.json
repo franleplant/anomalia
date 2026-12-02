@@ -834,7 +834,7 @@
     }
   },
   "audiolibro": {
-    "paso": "en curso",
+    "paso": "pendiente (después de cortes_thriller)",
     "cuando": "al terminar cortes_final, recompilar y verificar la calidad con una lectura del libro entero",
     "pedido": "Fran 2026-12-02: audiolibro para escuchar",
     "plan": "TTS local (piper es_AR o mejor voz disponible; fallback say Mónica), un MP3/M4B por capítulo + M4B con capítulos"
@@ -847,5 +847,20 @@
     "cap-37": 40,
     "epigrafes": "parte-2, parte-5",
     "paso": "hecho"
+  },
+  "cortes_thriller": {
+    "plan": "informes/plan-cortes-thriller.md",
+    "versiones": {
+      "cap-11": 30,
+      "cap-12": 29,
+      "cap-13": 28,
+      "cap-17": 30,
+      "cap-19": 33,
+      "cap-30": 36,
+      "cap-37": 41,
+      "cap-38": 36
+    },
+    "retiro": "cap-35",
+    "paso": "escritor"
   }
 }
