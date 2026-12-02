@@ -52,17 +52,17 @@ El termómetro quedó quieto en el aire, con la punta para abajo, a media altura
 
 —¡Eh! —gritó Lucía.
 
-Cayó y rebotó contra la pata de la silla. Él tenía la mano estirada y los ojos abiertos sobre el lugar vacío, y no parpadeaba.
+Cayó y rebotó contra la pata de la silla. La palma se le había ladeado, y la astilla resbaló a la mesa. Él tenía la mano estirada y los ojos abiertos sobre el lugar vacío, y no parpadeaba.
 
 —Freire.
 
-Lucía sacó el cronómetro y anotó la lectura en la tapa de la caja de guantes. La cifra le salió torcida. Se miró la mano y la escribió de nuevo al lado. Le dijo el nombre otra vez, más cerca, y le pasó el guante delante de los ojos. Cuando él parpadeó y cerró la mano sobre la astilla, escribió la segunda lectura debajo de la primera, restó y volvió a hacer la cuenta.
+Lucía sacó el cronómetro y anotó la lectura en la tapa de la caja de guantes. La cifra le salió torcida. Se miró la mano y la escribió de nuevo al lado. Le dijo el nombre otra vez, más cerca, y le pasó el guante delante de los ojos. Cuando él parpadeó y cerró la mano vacía, escribió la segunda lectura debajo de la primera, restó y volvió a hacer la cuenta.
 
 —Se le cayó —dijo él, y buscó el termómetro en la mesa.
 
 —Estuvo un minuto y seis segundos sin contestarme.
 
-Él abrió la mano. La astilla estaba en la palma, donde la había puesto.
+Él se miró la mano vacía y después la astilla, en la mesa.
 
 —El domingo también. En la cocina de mi padre.
 
