@@ -1,12 +1,12 @@
 # Estado de los hilos después de cap-21
 
-Foto después de «La boca de agua», sobre `capitulos/cap-21.md` en la beta del 2026-11-30. Sexto capítulo de la Parte Tres. Incluye el registro de Pedro que lo precede en `epigrafes/parte-3.md`.
+Foto después de La boca de agua, sobre el texto vigente de `capitulos/cap-21.md`, que coincide con la v25. Sexto capítulo de la Parte Tres. Incluye el registro de Pedro en `epigrafes/parte-3.md`.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | **Fuerte.** R15 en Tomás y en el hombre de la pala. Once minutos de radio para Tomás, a pleno día y a dos kilómetros por agua. El hueco del obrero queda sin medir. En la visera Tomás confirma el contacto de 1952 y las tres horas (P-048, P-137). Lucía cuenta en pasado el contacto de Córdoba. Durante la travesía y en la boca de agua nadie usa el objeto | 0 |
+| H-01 El objeto y sus reglas | **Fuerte.** R15 en Tomás, a pleno día y a dos kilómetros por agua. Once minutos por radio. El obrero que Tomás recuerda inmóvil con la pala aparece caído al pie del compresor. Su hueco queda sin medir. En la visera Tomás confirma el contacto de 1952 y las tres horas (P-048, P-137). Lucía refiere el contacto anterior de Córdoba. El capítulo llega hasta la entrada por agua sin un contacto nuevo | 0 |
 | H-02 La bitácora | Sin avance desde cap-20 | 1 |
 | H-03 El topo | Sin mover | 4 |
 | H-04 La galería y Tomás | **Fuerte.** Tomás reconoce al recostado por lo que cuenta Lucía, admite que lo dejaron vivo y la lleva a la visera. La boca queda accesible por las piedras que descubrió el lago bajo. Tomás entra de espaldas. La costa cae a pique (P-024, P-025, P-065) | 0 |
@@ -16,12 +16,12 @@ Foto después de «La boca de agua», sobre `capitulos/cap-21.md` en la beta del
 | H-08 La cortina de Hitler | Sin mover | 1 |
 | H-09 Raúl y 2003 | Tenue. Lucía lleva el cronómetro de Raúl en la bolsa de nailon | 0 (tenue) |
 | H-10 Pedro y la Armada | Tenue. Tomás menciona al marino retirado y se guarda lo de 1996. El registro de Pedro muestra su primera entrada al agua tras el retiro | 0 (tenue) |
-| H-11 La Anomalía | Tenue. Once minutos a dos kilómetros. Lucía comprueba la fuente y escribe una cuenta cuyo resultado todavía queda fuera de la vista de Tomás (P-060, P-515) | 0 (tenue) |
+| H-11 La Anomalía | Tenue. Once minutos a dos kilómetros. Lucía confirma la referencia de la radio, escribe una línea y encierra una cifra. Tomás la ve escribir desde la mesada. Sus anteojos quedan en el aparador y la cifra se reserva para el punto de vista de Lucía (P-060, P-515) | 0 (tenue) |
 | H-12 Hanna y los nombres | Sin mover | 2 |
 | H-13 La ley | Sin mover | 1 |
 | H-14 La mujer de la bahía | Sin mover | 2 |
 | H-15 La guardia | Tomás cierra la cortina que siempre dejaba abierta de día, cubre las brasas y deja la casa. El epígrafe registra la primera mañana de la rutina de Pedro en la escollera | 0 |
-| H-16 Los epígrafes | **Se mueve.** Registro del 2 de agosto de 2016, a las 06.40. Primera entrada al agua de Pedro, sin traje. Sale a los cuatro minutos sin sentir las manos (P-040) | 0 |
+| H-16 Los epígrafes | **Se mueve.** Registro del 2 de agosto de 2016, a las 06.40. Primera entrada al agua de Pedro, sin traje. Se demora en la última piedra y responde al pescador antes de entrar. Sale a los cuatro minutos sin sentir las manos (P-040, PF-11) | 0 |
 
 ## Facciones
 
@@ -38,15 +38,15 @@ Foto después de «La boca de agua», sobre `capitulos/cap-21.md` en la beta del
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Tomás Yáñez | Pasa de vigilar la ladera a llevar una testigo. El hueco del hombre de la pala cambia lo que cree de sus propios minutos. Cierra la cortina, da cuerda al reloj de bolsillo, finge desconocer la cámara y finalmente cuenta lo de 1952. Vuelve detrás de Lucía, de espaldas a la cueva | En su lugar. La confesión con el cuerpo agarrado al borde de la cama cumple la pérdida de control de la Parte Tres. Llegar a la boca es una decisión suya |
-| Lucía Etchart | Llega sola, coteja los relojes, deduce que Pedro se adelantó, dice qué vio en Córdoba y vuelve a precisar la postura del recostado. El martes hace su cuenta, se cubre del haz y pasa debajo de la visera | En su lugar. De la carta a la confianza con Tomás (R-08). La culpa por Julián queda para cuando abra el mensaje en cap-22 |
+| Tomás Yáñez | Pasa de vigilar la ladera a llevar una testigo. Al ver al obrero en el suelo, cambia lo que cree de sus propios huecos. Pone en hora el reloj de bolsillo, cierra la cortina, finge desconocer la cámara y cuenta lo que presenció en 1952. Cruza a remo y entra detrás de Lucía, de espaldas a la cueva | En su lugar. La confesión empieza con las manos agarradas al borde de la cama. Llegar a la boca y atravesarla son decisiones suyas |
+| Lucía Etchart | Llega sola, coteja los relojes, deduce que Pedro se adelantó y completa lo que vio en Córdoba con la postura del recostado. El martes confirma la referencia de los once minutos y escribe su cuenta. Se cubre del haz y pasa primera debajo de la visera | En su lugar. De la carta a la confianza con Tomás (R-08). Sus motivos para entrar se reservan para su punto de vista |
 | Pedro Freire | Fuera de escena. Tomás lo hace presente como el marino retirado del segundo lunes. El epígrafe lo muestra en la escollera en 2016 | Sigue el trayecto fijado en cap-20. La próxima aparición en persona es en cap-23 |
 | el vecino | Recibe a la Chola y facilita el bote. Advierte que uno de los remos tiene la pala rajada | Mantiene el vínculo de ayuda con Tomás fijado en `biblia/lugares.md` |
 
 ## Lo que el lector ya vio de la historia secreta
 
 - Lo asentado en las fotos hasta [cap-20](cap-20.md).
-- Tomás dejó vivo al muchacho que le pidió ayuda en alemán en 1952. Lo dejaron con la mano encima de aquello que había en la cámara. La postura del recostado en la visión de Lucía le permite reconocerlo.
+- La postura que Lucía describe le permite a Tomás reconocer al recostado. Es el muchacho que le habló del mar en la lancha y que, ya en la cámara, le pidió ayuda en alemán en 1952. Tomás retrocedió. Cuando se fueron, el muchacho seguía vivo, con la mano encima de aquello.
 - Tomás dice que tocó el objeto una vez y perdió tres horas. El prólogo dejaba un hueco entre el tropiezo y el alba.
 - La obra reabre por tierra el acceso a la galería. La otra entrada está bajo la roca negra, a ras del agua, y ahora deja pasar por las piedras sueltas. El reflector vigila la lancha de Tomás y barre la costa mientras avanzan en el bote prestado.
 - El registro de Pedro agrega su primera entrada al agua de agosto tras el retiro. Salió sin sentir las manos y se propuso volver a la misma hora.
@@ -82,7 +82,7 @@ Foto después de «La boca de agua», sobre `capitulos/cap-21.md` en la beta del
 
 Las líneas de origen están en `biblia/personajes.md`. Las de los capítulos anteriores están en sus fotos.
 
-- **Tomás** (cap-21). «—Esta noche. Remo yo.» / «—Los de la luz, señora. Anoche la estuvieron mirando harto.» Conserva el usted, el «harto» y las decisiones en frases cortas. Desde la cama, el parlamento sobre 1952 se interrumpe cuando suelta el borde y retoma la voz para decir que el muchacho seguía vivo.
+- **Tomás** (cap-21). «—Esta noche. Remo yo.» / «—Los de la luz, señora. Anoche la estuvieron mirando harto.» Conserva el usted y las decisiones en frases cortas. Durante la confesión suelta el borde de la cama. Entre sus dos intervenciones cruje el sillón.
 - **Lucía** (cap-21). «—Los minutos de ayer —dijo ella sin levantar la cabeza—. ¿Eran de reloj o de radio?» / «—Hoy hay luna llena —dijo ella—. A dos kilómetros, un bote en el agua se ve.» Conserva la precisión de las preguntas. Se aleja del humor de su voz de origen, en un capítulo de mediciones y respuestas cortas.
 - **El vecino** (cap-21). «—Los remos están en el galpón —dijo—. Uno tiene la pala rajada, pero rema igual.» Responde al pedido y da el dato que hace falta.
 - **Pedro** (cap-21, epígrafe). «Salí a los 4 min. No sentía las manos.» / «Mañana, a la misma hora.» El frío y el tiempo entran en el registro con la concisión de un parte.
@@ -93,8 +93,8 @@ Las líneas de origen están en `biblia/personajes.md`. Las de los capítulos an
 |---|---|---|
 | testigo | Tomás cierra la cortina, dice «Mi padre dijo que yo no había visto nada.» y lleva a Lucía hasta lo que conoce. Ella lo ve apagar la estufa | se carga |
 | grabación | Ninguna | descansa |
-| memoria | El obrero de pie con la pala arriba y luego en el suelo. Tomás recuerda al muchacho que le hablaba del mar de su pueblo. Tomás refiere el gesto de retroceder en 1952 | se carga |
-| silencio | Tomás calla lo de 1996 y se guarda hasta el martes que la luz vigilaba su lancha. Lucía se reserva lo que calcula y qué quiere ver en la cámara. El vecino recibe a la gata y presta el bote sin preguntas | fuerte |
+| memoria | El último recuerdo del obrero con la pala en alto y lo que Tomás ve al volver en sí. Del muchacho de 1952 recuerda el mar que describió en la lancha, el pedido de ayuda y el gesto de retroceder | se carga |
+| silencio | Tomás calla lo de 1996 y se guarda hasta el martes que la luz vigilaba su lancha. Lucía se reserva lo que busca en la cámara. La cifra queda en su planilla y Tomás le llena la taza. El vecino recibe a la gata y presta el bote sin preguntas | fuerte |
 | guardia | La cortina cerrada de día y el relevo de la mirada por un acto. El compresor cesa a la hora del último pronóstico el lunes y sigue pasadas las diez del martes | tenue |
 | relojes | Once minutos por radio. El péndulo conserva la hora, incluso después de que Tomás le mueve el minutero a ambos lados. El reloj de bolsillo vuelve a andar y le marca la hora en el muelle | se carga |
 | manos | Las manos heladas de la huella, el pelo de la Chola a contrapelo, el borde de la cama, la mano que quedó encima de aquello en 1952 y la palma de Tomás contra la roca hasta que pasa el haz | fuerte |
@@ -111,7 +111,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de los capítulos an
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-01 Lucía y Pedro | A distancia. Lucía se entera por Tomás de que Pedro vino antes. Consulta el teléfono y pregunta por fecha y duración | 0 |
+| R-01 Lucía y Pedro | A distancia. El marino retirado del relato de Tomás le da a Lucía la pista de que Pedro vino antes. Consulta el teléfono y pregunta por la fecha y la duración | 0 |
 | R-02 Pedro y Malena | Socios desde las fotos y la confesión del 96 en cap-20 | 1 |
 | R-03 Pedro y Javier | La clínica rechazada y la guardia que sostiene Pedro, en cap-20 | 1 |
 | R-04 Lucía y Susana | La charla y el silencio de Lucía en cap-19 | 2 |
@@ -133,7 +133,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de los capítulos an
 | Lucía y Funes (sin ID) | Sin beat desde cap-19 | 2 |
 | Tomás y el vecino (sin ID) | El vecino recibe a la Chola y presta el bote sin preguntas | 0 |
 | Tomás y su padre (sin ID) | Tomás lleva su reloj y rompe el silencio que le ordenó | 0 |
-| Javier y Brandt (sin ID) | Brandt aparece en el relato de Tomás sin que lo nombre | 21 (**alerta** ya registrada) |
+| Javier y Brandt (sin ID) | Sin beat entre los dos. Tomás habla del muchacho sin dar su nombre | 21 (**alerta** ya registrada) |
 
 ## Agencia
 
@@ -142,7 +142,7 @@ Tomás empuja los hechos. Interroga a Lucía, decide cuándo contar y cuándo cr
 ## Tema de hablar o callar
 
 - Tomás reserva lo de 1996 para que lo diga Pedro. Lucía se entera de la visita con esa parte fuera. Primero niega saber dónde está la cámara. Cuando cuenta lo del muchacho, vuelve al momento en que retrocedió y rompe la orden de su padre. Al explicar el bote, comparte lo que vio en el muelle y pone a Lucía al tanto de la vigilancia.
-- Lucía dice que vio la cámara y vuelve sobre la postura del recostado. Da a Tomás el detalle que le permite hablar. Se reserva lo que busca y el resultado de su cuenta, de modo que él decide llevarla con esa información todavía en manos de ella.
+- Lucía vuelve sobre la postura del recostado y le da a Tomás el detalle que le permite hablar. Se guarda qué quiere ver en la cámara. Tomás decide llevarla con esa pregunta abierta. A la mañana ella deja la cifra en la planilla y él sigue sirviéndole el té.
 - El vecino se limita a decir dónde están los remos y cuál está rajado. La ayuda queda entre ellos.
 
 ## Última aparición
@@ -154,6 +154,7 @@ Tomás empuja los hechos. Interroga a Lucía, decide cuándo contar y cuándo cr
 | el vecino y la Chola | cap-21, escena 4. En la puerta de su casa antes de oscurecer |
 | el chofer del internacional | cap-21, escena 1. Alcanza la hoja desde la ventanilla |
 | el hombre de la pala | cap-21, escena 1. Sentado en el cajón junto al compresor |
+| el muchacho de 1952 | cap-21, escena 3. El recuerdo de Tomás y la visión que refiere Lucía. En escena, cap-00 |
 | Pedro Freire | cap-20, escena 4. Mencionado en cap-21 y presente en su epígrafe de 2016 |
 | Malena, Olaciregui, Caroline y Valeria | cap-20 |
 | Gastón | cap-20 por mensaje. En escena, cap-15 |
@@ -170,7 +171,7 @@ Tomás empuja los hechos. Interroga a Lucía, decide cuándo contar y cuándo cr
 | los relojes de la cocina y de la mesa de luz, y el péndulo | cap-21, escena 3. Tomás vuelve a cotejar los relojes con la radio antes del alba |
 | el reloj de bolsillo de Anselmo | cap-21, escena 4. Contra el pecho de Tomás al entrar |
 | la estufa de Tomás | cap-21, escena 4. Brasas cubiertas antes de salir |
-| la lancha de Tomás y su muelle | cap-21, escenas 3 y 4. Sigue atada a la bita con los dos medios nudos |
+| la lancha de Tomás y su muelle | cap-21, escena 3. Bajo el reflector, atada a la bita con los dos medios nudos. Tomás la menciona al día siguiente |
 | el bote de remos del vecino | cap-21, escena 4. Amarrado a una raíz con el nudo de siempre de Tomás |
 | las dos mantas oscuras | cap-21, escena 4. En el bote. Lucía se cubre la cabeza con una al pasar el reflector |
 | las dos linternas | cap-21, escena 4. La de Lucía, entre los dientes al anotar. La de Tomás, en la mano al bajar del bote |
@@ -189,12 +190,14 @@ Capítulos desde el último respiro: 0. Tomás lleva a la Chola al vecino y le h
 
 - **A-17. Cálculo del túnel.** «Con dos máquinas y hombres pagados por día, a Tomás la cuenta le dio menos de una semana.» La beta quitó la frase que atribuía el cálculo al ruido del lunes. La ficha de cap-21 todavía lo da por errado porque el compresor sigue el martes de noche. En la página, menos de una semana es la estimación de Tomás. El compresor en marcha sostiene la urgencia de Lucía en cap-22.
 - **A-18. Linterna de Tomás.** La página vigente muestra su linterna de mano en el muelle y al bajar a la visera. Salió la procedencia del clavo de la puerta que registra la ficha de cap-22. El objeto y su uso siguen en página.
+- **A-19. El recuerdo del mar.** «Me lo contaba en la lancha, mientras.» La corrección post-beta ubica allí la conversación de 1952, como en cap-00. Las referencias al galpón como lugar de esa conversación quedaron desactualizadas. El pedido de ayuda en alemán ocurre después, en la cámara.
+- **A-20. Las veintisiete mañanas.** Si se cuentan de corrido hasta el lunes 29 de junio inclusive, empiezan el miércoles 3. Coincide con `dossiers/cap-21.md`. La fila de `biblia/cronologia.md` aún da dos posibles días de comienzo con días de semana incorrectos.
 
 **Arrastre de los recierres anteriores.** A-1 a A-5 y A-9 a A-11 quedan cotejadas con cap-22. La luna se abre sobre el bote, el haz busca a la ida, Tomás ya está en el umbral al comienzo de cap-22, Lucía lleva linterna de mano y sabe lo del muchacho y de la vigilancia. Las medias secas salen del bolsillo de Tomás en cap-22. A-7 y A-8 siguen como datos para las fichas. La obra llevaba unos días instalada y el reloj de la cocina empezó a atrasarse hace seis o siete inviernos.
 
-**A-6 y A-12 a A-16.** Sigue fuera la ida a El Cruce. En cap-22 el mensaje de Nadia entra en el agua, frente a la punta, y se abre bajo la visera. Gastón escribe por su cuenta y Lucía recuerda que escribió la cuenta esa mañana. La hoja del chofer sigue debajo del azucarero. En beat 3 de la ficha de cap-21, la mirada de Tomás a la cara de Lucía salió con la beta. El subtexto de la excusa se sostiene con la hoja en la mesa.
+**A-6 y A-12 a A-16.** En cap-22 el mensaje de Nadia entra en el agua, frente a la punta, y se abre bajo la visera. Gastón escribe por su cuenta y Lucía recuerda que escribió la cuenta esa mañana. La hoja del chofer sigue debajo del azucarero. El subtexto de la excusa se sostiene con la hoja en la mesa y con Tomás llevando la valija al pasillo. El silencio sobre la cifra queda en «Tomás le llenó la taza.»
 
-**Notas de continuidad anteriores.** Tomás ubica a Pedro donde está sentada Lucía, junto a la ventana. En cap-16 Pedro eligió la silla que daba a la puerta. El recuerdo del mar se cuenta desde el galpón en el relato de Tomás. En cap-00 el lector oyó hablar del mar en la lancha.
+**Nota de continuidad anterior.** Tomás ubica a Pedro donde está sentada Lucía, junto a la ventana. En cap-16 Pedro eligió la silla que daba a la puerta y Tomás se sentó en el banco de la ventana.
 
 ## Para el próximo capítulo
 
