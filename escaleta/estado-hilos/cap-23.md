@@ -1,226 +1,214 @@
 # Estado de los hilos después de cap-23
 
-Foto del estado del libro **después de cap-23** («El acta», convergencia), sobre el texto cerrado en `capitulos/cap-23.md` (**v20**, idéntica a `borradores/parte-3/cap-23-v20.md`). **Recierre del 2026-11-24 sobre v20** (alfa, ítem 24 de `informes/plan-revision.md`): v17 es la edición creativa (−25 %: corte de las escenas del jueves y del viernes, más los muertos, el cierre anclado, Julián en la cocina y la mentira de Pedro que cuesta; `cap-23-v17-cambios.md`); v18 es igual a v17; v19 aplica los 7 CORREGIR de `cap-23-v18-mecanico.md` sin juez; v20 es igual a v19 (`cap-23-v20-mecanico.md`: CORREGIR 0). `cap-23-v17-continuidad.md`: BLOQUEANTES 0, AJUSTA 5. Rehace la foto del recierre sobre v16 (2026-11-22), que rehacía la del 2026-11-13 sobre v12. Octavo y último capítulo de la Parte Tres. Solo lo que está en página; lo que todavía no se reveló no entra. Cap-23 no es el último capítulo cerrado en orden de lectura (el libro está cerrado hasta cap-38 y cap-99): esta foto **no** se copia a `escaleta/estado-hilos.md`, y las fotos posteriores no se reescriben (lo que dan por hecho y ya no está, en AJUSTA, abajo).
-
-Escenas de v20 (separadas por `* * *`): 1, la ceniza (miércoles); 2, la cocina del vecino; 3, la cabaña, jueves temprano (la estufa); 4, el jueves (portón, curva, seccional, El Cruce, llamadas, el video, la fundación, el correo); 5, el viernes (el juzgado, Malena, la fiebre, el nado, la mesa). Las fotos posteriores que dicen ‹escena 4› para el viernes se leen como escena 5.
+Recierre de la beta sobre la v24 de El acta, último capítulo de la Parte Tres. POV Pedro Freire. Del miércoles 1 al viernes 3 de julio de 2026. Cinco escenas: la costa quemada; la cocina del vecino; el traslado a La Villa y la estufa del jueves; la obra, Parques, El Cruce y los mensajes del jueves; el viernes hasta el apellido en la planilla.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | Ningún uso en escena. Solo la cuenta: «Cinco horas. Había calculado dos.»; la planilla: «Anotó en un renglón libre, debajo de lo escrito en el bote, los doce minutos y los pasos.» y, al lado de «2 h / 5 h», «¿÷10? ¿menos despierto?» (P-515, sin glosa) | 0 (tenue) |
-| H-02 La bitácora | **Se mueve**: la pregunta de dónde está. «El cuaderno del recibo. El de los alemanes. Lo recibió Zubiría.»; «En el archivo no estaba»; el sello de Zubiría en la última hoja y en el lacre; «Si Zubiría recibió el cuaderno, cerró una sola caja con su nombre.»; H-41; Kreimer (PF-03 en su punto más alto). Sin el capote | 0 |
-| H-03 El topo | Kreimer con contexto: «Mi director: firmó la custodia ahí mismo, en el pabellón, y salió con la caja en un carrito, bajo la lluvia.»; Lucía escribe el apellido en mayúsculas; Pedro toca el bolsillo con la foto de H-9 y no la saca | 0 |
-| H-04 La galería y Tomás | La ceniza: casa, muelle y lancha; la máquina del reloj sin caja; Tomás en la piedra, después en una cabaña de La Villa, con fiebre. En la cámara siguen «Los dos. Y el casco.»; la decisión de no denunciarlos («Entonces lo dice el que estuvo. Con su nombre.») | 0 |
-| H-05 La Custodia y la extracción | **Fuerte**: portón nuevo con candado, «estudio geotécnico», seguridad que consulta por radio, compresor al pie de la ladera; un hombre de gorro y guantes cierra un contenedor; un hombre de capucha en un bote frente a la visera, de guardia. Nadie dice quién quemó la casa | 0 |
-| H-06 Wade Meridian | **Se mueve**: la pick-up de culata en El Cruce; el americano de la barranca sabe de la seccional («*The ranger only had mate*») y le paga el café: «*For the road, captain.*»; la fundación («pionero en la anulación de la inercia»); el flaco del cuaderno, con nombre en la foto del equipo | 0 |
-| H-07 El Umbral | **Se mueve**: el video del descenso «al lugar donde la nave espera», sin decir dónde; tres hombres con armas largas nuevas. El mensaje de Nadia, visto por Pedro: «Quién te tocó. Todo.» («Eso es de Córdoba») | 0 |
-| H-08 La cortina de Hitler | Sin mover | 3 |
-| H-09 Raúl y 2003 | Raúl en 1997, contado a Pedro: «Estaba solo. Estaba contento. Mi mamá tenía razón.». 2003, callado | 0 |
-| H-10 Pedro y la Armada | Se mueve: «—Pedro Freire, capitán de navío, retirado.»; «Decían que se desorienta.» / «En archivos ajenos»; firma «con el grado entero» una declaración contra un acta policial; la foto de H-9 y la hoja de 1996, en el bolsillo | 0 |
-| H-11 La Anomalía | Sin mover | 1 |
-| H-12 Hanna y los nombres | Tenue: «Su protocolo tiene una operadora número 17. Yo la vi.» (sale la muchacha contada y ‹A los presos los numeraban›) | 0 (tenue) |
-| H-13 La ley | **Se mueve**: el acta de la policía («La estufa a leña»), la declaración en la seccional, la camioneta del Poder Judicial de la Nación en el portón («La federal había tardado un día.»); la denuncia de los muertos, descartada por la policía de la estufa | 0 |
-| H-14 La mujer de la bahía | Sin mover | 4 |
-| H-15 La guardia | El hombre del bote «como en un puesto de guardia»; Tomás en la piedra «Desde que amaneció»; el epígrafe de cap-23 (‹Para el relevo.›) | 0 |
-| H-16 Los epígrafes | El epígrafe de cap-23, la última nota de servicio del 12.7.26 (‹Si pregunta por el cabo, que le digan que está de guardia.›), se lee antes del capítulo | 0 |
+| H-01 El objeto y sus reglas | Lucía cuenta el costo del uso anterior: «Cinco horas. Había calculado dos.» Anota los doce minutos y los pasos, y pone «¿÷10? ¿menos despierto?» junto a «2 h / 5 h» (P-515). Ningún contacto con el objeto ni hueco nuevo | 0 |
+| H-02 La bitácora | Falta el cuaderno que recibió Zubiría. Lucía proyecta el sello del lacre sobre H-41 y conjetura que está en esa caja. PF-03 en su punto más alto | 0 |
+| H-03 El topo | Kreimer, director de Lucía, firmó la custodia de H-41. Su apellido queda escrito en la planilla. Pedro se guarda la foto del archivo con H-9 | 0 |
+| H-04 La galería y Tomás | Casa, muelle y lancha quemados. Tomás se muda a La Villa y tiene fiebre. Los dos muertos y el casco siguen en la cámara según Lucía. Malena quiere el testimonio de Tomás, que estuvo allí en 1952 | 0 |
+| H-05 La Custodia y la extracción | Portón, candado, cartel, seguridad con radio, compresor, un hombre con guantes y otro en el bote frente a la visera. El agente anota la versión de la estufa. El incendio queda sin autor identificado en página | 0 |
+| H-06 Wade Meridian | El americano de la barranca sabe de la visita a Parques. Lucía reconoce al hombre del péndulo en la foto de la fundación y le escribe | 0 |
+| H-07 El Umbral | Gastón manda el video del descenso. Lucía compara las tres armas largas con la única de Capilla. Pedro ve un renglón del mensaje de Nadia; para él es de Córdoba | 0 |
+| H-08 La cortina de Hitler | Sin avance | 3 |
+| H-09 Raúl y 2003 | Lucía le cuenta a Pedro que vio desde Raúl el laboratorio de 1997, la sierra y el sobre H-9. Que estaba contento le da la razón a Susana. 2003 queda reservado | 0 |
+| H-10 Pedro y la Armada | El guardaparque trae la desorientación de las noticias. Pedro entrega el documento y firma con el grado entero. Conserva en el teléfono la foto de su renglón de 1996 | 0 |
+| H-11 La Anomalía | Sin avance en el campo; la duda de la cuenta mueve H-01 | 1 |
+| H-12 Hanna y los nombres | El número 17 del capítulo anterior entra en el mensaje a Dekker como número de operadora | 0 |
+| H-13 La ley | Del acta de la Policía del Neuquén a la declaración de Pedro en Parques. El viernes aparece la camioneta del Poder Judicial. Continúa abierta la vía de un testimonio sobre los muertos | 0 |
+| H-14 La mujer de la bahía | Dormancia declarada | 4 |
+| H-15 La guardia | El bote frente a la visera, Tomás ante la ceniza y Pedro midiéndose en el agua. El epígrafe encarga el relevo | 0 |
+| H-16 Los epígrafes | La nota de servicio del 12 de julio se lee antes del capítulo. «Si pregunta por el cabo, que le digan que está de guardia.» | 0 |
 
 ## Facciones
 
-| facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
+| facción | qué hizo según el texto | cronología entre bambalinas | capítulos sin actuar |
 |---|---|---|---|
-| La Custodia | Cierra el lote con portón, candado y seguridad; sigue moviendo tierra (compresor); un hombre de gorro y guantes en un contenedor; un hombre con un bote frente a la visera; la seguridad consulta por radio y no deja pasar a Pedro. Por el teléfono de Pedro oye (no en página) la llamada a Malena y la de Rosa | Coincide con `facciones.md` (1-3/7: portón, seguridad, el hombre del bote en la boca de agua). Ibarra sin nombre | 0 |
-| Wade Meridian | Hollis (sin nombre) en un hotel de El Cruce; sabe que Pedro estuvo en la seccional y rechazó el mate; le paga el café | Coincide (Hollis en Villa La Angostura). Cómo supo lo del mate, sin decir: que no sea el teléfono (A-4 de v17) | 0 |
-| Comunidad del Umbral | El video del descenso, sin lugar; tres hombres armados, el del medio con la mochila (Funes, sin nombre). Ismael sin nombre | Coincide (jue 2: la caravana anunciada; Funes compra armas) | 0 |
-| CNEA (Gerencia) | Nada en escena; Kreimer, por la caja que se llevó y la custodia que firmó | La causa con indagatoria (P-509) | 1 |
-| La justicia (federal, Parques, policía) | Policía del Neuquén: el acta de la estufa, un perito de Junín anunciado. Parques: el guardaparque escribe la declaración y la eleva. Juzgado federal: el viernes, un hombre de saco y otro con una cámara miran los papeles, en regla | Coincide (P-067: el juzgado manda a mirar; la jueza, en cap-28) | 0 |
-| Prensa | Malena llega con la cámara el viernes; pone la condición del testimonio | cap-28 (publica el testimonio) | 0 |
+| La Custodia | Obra sobre la ladera, portón cerrado y seguridad que habla por radio las dos veces que va Pedro. Un hombre cierra el contenedor y otro guarda la boca de agua, ambos sin identificar | Del 1 al 3 coloca seguridad y guardia en el agua. El jueves oye por el teléfono las dos llamadas de Pedro y dispone que haya papeles a mano; decisiones de Olaciregui fuera de página | 0 |
+| Wade Meridian | Hollis, sin nombre, espera en El Cruce. Sabe de Parques y del mate, y le paga el café a Pedro. La fundación expone el equipo en su página | Hollis se instala en La Angostura y vigila a Pedro desde el jueves. La fuente del dato del mate queda reservada | 0 |
+| Comunidad del Umbral | Ismael anuncia el descenso en video; tres hombres con armas largas, el del medio con la mochila. Sus nombres quedan fuera de la escena | El jueves se anuncia la caravana; Funes se arma, según la cronología de la facción | 0 |
+| CNEA (Gerencia) | La firma de Kreimer y el retiro de H-41 son retrospectivos | Sigue la causa con indagatoria (P-509), activa por última vez en cap-22 | 1 |
+| Iriarte y la televisión | Sin intervención en el presente. El guardaparque recuerda las noticias sobre Pedro | Sin beat programado en este tramo | — |
+| Policía, Parques y Poder Judicial | El agente plantea la estufa y anuncia un perito de Junín. El guardaparque toma la declaración y anuncia que la eleva. El viernes se ve la camioneta judicial con dos hombres y el guardaparque | P-067. El trámite y el carácter de la visita quedan por resolver; la jueza aparece en cap-28 | 0 |
+| Prensa | Malena llega con la cámara y pide el testimonio con nombre | Prepara cap-27 y la publicación de cap-28 | 0 |
 
 ## Arcos
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Pedro Freire | **Vuelco del capítulo**: el miércoles calla ante el agente; el jueves, con el permiso de Tomás, desmiente el acta con su nombre y su grado («Ayer no era mío para decirlo.»); llama a Malena por el teléfono que leen, a propósito. Lucía le cobra la visita de junio y él contesta con el vuelo: la culpa no sale. Calla la foto de H-9 y 1996; carga lo del teléfono; se mete al lago solo | En su lugar (de callar a usar una institución contra otra; PF-11 se sostiene) |
-| Lucía Etchart | Cuenta la cámara y a Raúl; calla 2003, el fósforo y por qué no esperó; calla Córdoba («y no siguió»); le dice a Pedro que supo de junio por Tomás; anota sin que le tiemble la mano; escribe a Dekker; nombra H-41 y a Kreimer y escribe el apellido | En su lugar (R-13 empieza; PF-03; la cuenta de cap-25 sale de esa hoja) |
-| Tomás Yáñez | Lo perdió todo menos el reloj de bolsillo y la gata; no contesta al agente; le da a Pedro el dato y el permiso («A usted.»); no deja filmar la casa («Lo que hicieron lo vi yo, señorita. Filme la obra.»); fiebre | En su lugar (RV-07, vis. 1: prepara cap-27) |
-| Malena Freire | Llega con la cámara; sabe que escuchan a su padre y lo acepta («A los dos.»); quiere filmar la ceniza y Tomás la manda a la obra; quiere denunciar los muertos y cede con condición; probablemente vio el nado (los leños) y no dice nada | En su lugar (R-02; cap-27, cap-28) |
-| Gastón Quiroga | Por mensaje: el video, «¿esto es tu gente?» | En su lugar |
+| Pedro Freire | Calla ante el agente, apaga el teléfono y firma en Parques cuando ya oyó a Tomás. Se expone con el documento y con la llamada a Malena. Le cuenta lo de 1952 y se guarda el café, H-9 y su renglón de 1996. Compara su resistencia en el lago con la de la escollera | Asume el costo de declarar y deja sin decir la culpa (P-106). El nado sostiene PF-11 |
+| Lucía Etchart | Cuenta lo de Raúl y se planta ante Pedro por la visita de junio. Revisa su cuenta, escribe a Dekker y formula su hipótesis sobre H-41 cuando Malena le pide respaldo | Empieza R-13. Termina la Parte con Kreimer como pregunta que ella se propone seguir |
+| Tomás Yáñez | Calla ante el agente, dice lo de la estufa a Pedro y manda a Malena a filmar la obra. Se lleva el reloj de bolsillo y la Chola. Tiene tos y fiebre | Prepara el testimonio y la internación de cap-27 |
+| Malena Freire | Acepta venir desde la llamada. Pedro le cuenta en la ruta lo que Tomás vio en 1952. Quiere denunciar y decide esperar el testimonio con nombre | Pasa de pedir imágenes a buscar a quien pueda responder por lo que vio (cap-27 y cap-28) |
+| Gastón Quiroga | Envía el video a Lucía con una pregunta | Mantiene el contacto y le acerca material que ella puede reconocer |
 
 ## Lo que el lector ya vio de la historia secreta
 
-- Todo lo de las fotos de cap-00 a cap-22.
-- Cap-23 no agrega ninguna pieza de la historia secreta. Agrega, en el presente: que la Custodia cerró la ladera como obra privada y vigila la boca de agua; que el juzgado federal ya miró la obra; que la lancha quemada era la única de esa costa que podía llevar carga por agua (los dos cascos en la playa; nadie lo dice); que el abuelo de la fundación fue «pionero en la anulación de la inercia»; que H-41, con el sello de Zubiría, la firmó y se la llevó Kreimer, y que el cuaderno del recibo no estaba en el archivo.
-- Lo que el lector **no** vio: quién quemó la casa (Ibarra, sin nombre); dónde está la bitácora; qué declaró Lucía en 2003; qué hace Kreimer con H-41.
+- Se mantienen las revelaciones de las fotos de cap-00 a cap-22. Vuelve por el relato de Lucía lo que vio desde Raúl en 1997. Pedro vincula el sobre H-9 de ese recuerdo con la caja de plomo que fotografió en el archivo.
+- El croquis de 1953 muestra el túnel y la cámara a la altura del lago. La última hoja ordena las tres cargas y lleva el sello y la firma de Zubiría. En el presente, Lucía reconoce el sello que fotografió en el lacre de H-41 y propone ahí buscar el cuaderno. La firma de custodia de Kreimer y el traslado por el técnico son hechos; la ubicación del cuaderno sigue siendo una hipótesis.
 
 ## Curva de tensión
 
 | cap | tensión (1-10) | pico | nota |
 |---|---|---|---|
-| cap-00 a cap-21 | — | — | ver `escaleta/estado-hilos/cap-21.md` y anteriores |
-| cap-22 | 10 | la cascada y la casa que arde | ver `escaleta/estado-hilos/cap-22.md` |
-| cap-23 | 6 | el reproche de junio; la seccional; el café pago; Kreimer | baja después del fuego (la ceniza), sube en la cocina (el reproche), en el portón, la seccional, el café y el video; respiro con Malena y la gata; sube en la mesa (los muertos, H-41) y corta en un acto. Más corto (−25 %): se lee más rápido |
+| cap-00 | 7 | la rompiente (escena 1); los tiros en la cámara (escena 3) | dos picos con un valle (Huemul); cierra en imagen quieta |
+| cap-01 | 5 | el retiro de H-41 (escena 1); la letra en el sobre (escena 3) | sube por acumulación: el plazo, la caja que se va, la cifra que no se va, la letra; valle en la medición repetida |
+| cap-02 | 6 | el recibo (escena 2); la escalera (escena 4) | doméstico que se carga (aviso, pelea, astilla, el *deck*) y un pico físico corto al final; cierra en decisión |
+| cap-03 | 5 | la cena («Sobrio, Lucía.», la estufa); la fila de las 03:12 (escena 5) | emocional en el centro, frío al final; valle en el mate; cierra en decisión (callar) |
+| cap-04 | 6 | Basualdo en la vereda (escena 1); el porche, 9,7 contra 6,2 (escena 4) | amenaza dentro del cariño en el té; valle en la anécdota del busto y en la ruta; cierra en revelación |
+| cap-05 | 7 | el termómetro en el aire (escena 1); la acusación (escena 3); «Fui yo.» (escena 4) | pico temprano y físico, valle en «Esa da al nornoreste» y en el informe; sube en escalera (portales, faja, pasillo, registro, reunión, la suspensión) y la última subida es callada; cierra en pregunta |
+| cap-06 | 5 | el reto a la gata (escena 2); la luz de enfrente apuntada a la casa (escena 3) | intermezzo de amenaza quieta: baja después de cap-05, como pide la ficha; valle en la página de testigo; desde v25 la noche sube un punto (lo miran de vuelta); cierra en decisión a medias |
+| cap-07 | 8 | la palma y la ausencia; la ronda que abre la puerta (escena 2); el camión (escena 3) | sube de la inquietud al miedo en escalera (la faja, la cifra, la mano); valle en el café del gendarme; alivio de una línea y golpe final; cierra en peligro |
+| cap-08 | 5 | «Me estaban leyendo.» y la llamada de la gerencia (escena 1); la foto de la planilla (escena 2) | baja después del pico de cap-07: extrañeza, respiro («La ración.») y amenaza; sube al final hacia el nudo desatado; cierra en decisión, en acto |
+| cap-09 | 6 | la ausencia de Pedro y «Una hora diez» (escena 2); las dos vueltas y la planilla escuadrada (escena 3) | amenaza quieta al abrir (las marcas), cuidado que discute, golpe emocional en el centro, amenaza quieta que sube al final; cierra en dato, en documento |
+| cap-10 | 8 | «¿Y la muestra?» y la firma (escena 1); la muñeca, la ausencia compartida y la bocina (escena 3) | presión institucional, pausa tensa con Gastón, pico físico y pérdida de control en el auto; cierra con la salida hacia el viaje |
+| cap-11 | 6 | frase alemana; marcas de la muñeca; nombre de Lucía en boca de Olaciregui. Valle doméstico entre Los Tilos y la vereda; cierre en peligro | ver foto de cap-11 |
+| cap-12 | 6 | contador mudo y ocho kilos; respiro en el garaje; robo relatado por teléfono | ver foto de cap-12 |
+| cap-13 | 9 | la barranca: el auto que se va de culata, «Out.», la tosca bajo la bota, el teléfono (escena 3); lo que vio Lucía (escena 4) | inquietud en la ruta, valle frustrado en la caleta, el pico de acción de la Parte, reacción en voz de ella, guardia en baja; cierra en revelación, en réplica |
+| cap-14 | 5 | el visitante alcanza el azucarero | Valle tras cap-13: suspenso doméstico, amenaza costera y decisión en la ruta. |
+| cap-15 | 7 | «A Osvaldo.» y el grito de Gastón, con la tabla del pan contra la estufa (escena 3) | refugio y respiro (escena 1), sospecha callada (mirador), el pico es una verdad dicha en una cocina y la explosión; baja con el mate; la cédula y la carta la sostienen; sube a la madrugada con el video; cierra en pregunta escrita |
+| cap-16 | 6 | «A uno lo dejamos vivo.» (escena 2) | abre alto (el portazo), baja con la loza buena, sube con 1952 y la pausa de Tomás con los ojos en la ladera; la llamada a Malena sostiene; el mensaje borrado y la lancha cierran en amenaza callada |
+| cap-17 | 7 | La madre de Julián y la culata al cierre | Hollis en la puerta; pausa en el hostal; la ronda crece por repetición; respiro breve con Nadia y Julián; cierra en amenaza |
+| cap-18 | 7 | el descarte en la lista Bautismo y la entrada de Medina | Crece con los hallazgos del archivo, alcanza el peligro físico con la teniente, baja en la celda y vuelve a tensarse en el auto y en el comunicado; cierra en un acto quieto |
+| cap-19 | 9 | la ronda y «—Era mi papá. Estaba sobrio.»; «La cajita está vacía.» y el grito de Nadia | el número del patio abre tensión; la visión y la mentira la elevan; el incendio impide buscar a Julián, incluso con bomberos en la portada; la denuncia sostiene la urgencia; Wade baja el pulso y Susana da un respiro antes de la decisión |
+| cap-20 | 7 | «Seventeen minutes, in your kitchen» (escena 3) y «Saben que el viejo le escribió.» (escena 4) | baja después de cap-19 y sube por escalones: el renglón del 96, la carpeta en el espejo, la oferta, el andén; respira en Constitución (los sándwiches, «pa»); cierre en una acción cumplida: Pedro paga el vuelo |
+| cap-21 | 8 | la confesión en la noche («Cuando nos fuimos, ese estaba vivo.») y el reflector que pasa dos veces | inquietud en la ventana, tregua en el té, presión en el muelle y en el dormitorio, respiro con la Chola, peligro en el bote y decisión en la visera |
+| cap-22 | 10 | la cascada (Raúl por dentro; Brandt hasta el final) y la casa que arde | sube en la visera (Julián, la cuenta que falla), sube con los doce minutos, pico en la cascada, baja en el cuerpo («2 h / 5 h»), sube con el reflector, golpe final en el fuego. Sin respiro (declarado en la ficha) |
+| cap-23 | 6 | el reproche, la firma, el café y la mesa | Baja ante la ceniza, sube cuando el guardaparque cuestiona la palabra de Pedro y con el video. La Chola da un respiro. Sube con la discusión de los muertos y la hipótesis de H-41 |
 
 ## Voces
 
-Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-22 siguen en sus fotos.
+Las líneas de origen están en `biblia/personajes.md`. Las muestras de cap-00 a cap-22 siguen en sus fotos. En la v24 se mantienen el mando breve de Pedro, la exigencia de medir de Lucía, el trato formal de Tomás y las preguntas directas de Malena.
 
-- **Pedro** (cap-23): «—Un conocido.» / «—En archivos ajenos —dijo Pedro—. Escriba igual.» / «—Ayer no era mío para decirlo. Era la casa de otro, y el otro estaba sentado ahí.» / «—Hoy el otro me lo dijo a mí.» / «—Fui.» / «—Esta noche no duermen en la costa —dijo Pedro» / «—A los dos.» Coincide: frases cortas, de mando; ante el reproche, datos (el vuelo, la ruta).
-- **Lucía** (cap-23): «Si un alumno me trae un error así, lo mando a medir de nuevo.» / «—Usted fue tres días después de que le mandé esto —dijo Lucía—. Y yo me enteré por Tomás.» / «Su protocolo tiene una operadora número 17. Yo la vi.» / «—Una denuncia de restos manda a la cueva a la policía que escribió estufa a leña —dijo Lucía—.» Una ironía (el alumno); el número antes que la frase; razona como de laboratorio.
-- **Tomás** (cap-23): «—La señora está en lo del vecino. Duerme.» / «—La estufa la apagué yo —dijo, sin mirarlo—. Antes de salir.» / «—Lo que hicieron lo vi yo, señorita. Filme la obra. Esa todavía está.» / «—Las mujeres le gustan más, fíjese —dijo Tomás.» Coincide: «señora», «señorita», usted; ante el agente, silencio.
-- **Malena** (cap-23): «¿Esto me lo decís a mí o a los que te escuchan?» / «—Estás quemado del sol, pa.» / «—Entonces lo dice el que estuvo. Con su nombre.» Coincide («pa», preguntas de periodista, una por vez) y suma una condición de editora.
-- **Gastón** (cap-23, por mensaje): «¿esto es tu gente?» Coincide (minúsculas).
-- **Hollis** (sin nombre): «—*The ranger only had mate*» / «—*For the road, captain.*» **Ismael** (sin nombre, en el video): «—Nos llamaron, hermanos, y vamos. Bajamos todos juntos al lugar donde la nave espera.» **El vecino**: «—Desde que amaneció está ahí.» / «—Pregúntele a él.» **El agente**: «—La estufa a leña, ¿no, don? —dijo—. Se le quedó prendida.» **El guardaparque**: «—Usted salió en las noticias» / «Con esto va a ir a la federal.» **El de seguridad**: «—Es obra privada, señor.» Rosa, en narración (no habla en página).
+- **Pedro (cap-23)** «—En archivos ajenos —dijo Pedro—. Escriba igual.» / «—A los dos.»
+- **Lucía (cap-23)** «Si un alumno me trae un error así, lo mando a medir de nuevo.» / «—No. Lo digo yo.»
+- **Tomás (cap-23)** «—La estufa la apagué yo —dijo, sin mirarlo—. Antes de salir.» / «—Lo que hicieron lo vi yo, señorita. Filme la obra. Esa todavía está.»
+- **Malena (cap-23)** «¿Esto me lo decís a mí o a los que te escuchan?» / «—Entonces lo dice el que estuvo. Con su nombre.»
+- **Gastón (cap-23, mensaje)** «¿esto es tu gente?»
+- **El vecino (cap-23)** «—Desde que amaneció está ahí.» / «—Pregúntele a él.»
+- **El agente (cap-23)** «—La estufa a leña, ¿no, don? —dijo—. Se le quedó prendida.»
+- **El de seguridad (cap-23)** «—Es obra privada, señor.» / «—Suelo.»
+- **El guardaparque (cap-23)** «Así lo van a leer arriba.» / «Con esto va a ir a la federal, y su nombre adelante.»
+- **Hollis (cap-23, sin nombre)** «—*The ranger only had mate*» / «—*For the road, captain.*»
+- **Ismael (cap-23, en video, sin nombre)** «—Nos llamaron, hermanos, y vamos. Bajamos todos juntos al lugar donde la nave espera.»
+- Rosa se oye en narración indirecta. La mujer de la barra le dice a Pedro, también en indirecta, que el café ya está pagado.
 
 ## Motivos
 
 | motivo | dónde apareció | estado |
 |---|---|---|
-| testigo | Tomás: «Lo que hicieron lo vi yo»; Lucía a Dekker: «Yo la vi.»; «Entonces lo dice el que estuvo.»; el guardaparque como testigo de papel | se carga (el testimonio de Tomás, cap-27 y cap-28) |
-| grabación | ninguna | descansa (bien) |
-| memoria | Lucía cuenta en orden; Pedro recuerda el reloj de pared en junio; Lucía recuerda el pabellón y el lacre | tenue |
-| silencio | Pedro ante el agente; H-9 en el bolsillo; Lucía y Córdoba («y no siguió»); Tomás ante el agente; Pedro no cuenta el café a Malena; el nado solo | **fuerte**; se rompe dos veces: la seccional y el reproche de Lucía |
-| guardia | el hombre del bote frente a la visera; Tomás frente a la ceniza; el epígrafe | se carga |
-| relojes | la máquina y el péndulo sin caja; el de bolsillo puesto en hora con la muñeca de Pedro; el jueves, abierto en la mesa; Pedro mira el reloj al entrar y al salir del agua | fuerte; el de bolsillo es lo único que queda de la casa |
-| manos | la mano de Pedro sobre el bolsillo; los guantes del de gorro; la mano de Lucía que no tiembla; el índice en el sello; el dorso en la frente de Tomás; «hasta que dejó de sentir las manos» | en gestos chicos |
+| testigo | Lucía al físico; Pedro en Parques; Tomás ante Malena; la condición de dar nombre | Se carga. El documento abre la vía institucional y Malena busca un testimonio |
+| grabación | El video de Gastón y la cámara que trae Malena | Se carga como medio de circulación. Todavía no se graba a Tomás |
+| memoria | Lucía cuenta lo de Raúl y recuerda el lacre; Pedro compara la duración del nado con la escollera | Activa el archivo, la hipótesis y la prueba corporal |
+| silencio | Tomás ante el agente, H-9 en el bolsillo, el mensaje de Córdoba, el café que Pedro reserva | Fuerte. Las declaraciones tienen destinatarios escogidos |
+| guardia | Bote frente a la visera, Tomás en la piedra y la nota de servicio | Se carga |
+| relojes | Péndulo y mecanismo en la ceniza, reloj de bolsillo sincronizado y el de muñeca en el agua | Fuerte; el de bolsillo queda con Tomás |
+| manos | Vuelven a cerrarle a Lucía; los guantes del contenedor, la mano sobre el teléfono, el documento, el dorso en la frente y el índice ante el sello. Pedro recupera los dedos tras el lago | Se carga entre el frío y la prueba |
 
-**Lugares, detalles ya usados (rotar).**
-- La costa quemada: el humo bajo, la chapa retorcida, el elástico de la cama con el vidrio derretido y la hebilla, la máquina del reloj, el casco de la lancha contra los palos del muelle, el bote del vecino dado vuelta, el patrullero, el compresor del otro lado del Brazo.
-- La casa del vecino: la cocina, el jarro, el pulóver que le sobra de mangas, la ventana hacia la piedra.
-- La huella de la obra: los dos coihues, el portón de caño galvanizado, el cartel blanco, la casilla de chapa, el contenedor.
-- La curva de la 231 sobre el Brazo: la visera de roca negra y el bote amarrado.
-- La seccional: casa de madera con una bandera, la birome atada con hilo, el mate ofrecido.
-- El Cruce: el hotel de dos pisos, la barra, la mesa del fondo.
-- La cabaña de La Villa: el sillón, la mesada, la alacena, el bolso azul, la pila de leña y el escalón, la orilla con una piedra seca, la pieza de Tomás.
+**Detalles de lugar ya usados**
+
+- **Costa quemada.** Puños tiznados en la ventanilla, patrullero abierto, vidrio derretido y hebilla en los resortes, casco contra los palos, bote del vecino dado vuelta y compresor del otro lado.
+- **Casa del vecino.** Pulóver prestado con mangas largas, jarro y ventana que da a la piedra.
+- **Huella y curva.** Los dos coihues de la 231, el cartel blanco, la casilla de chapa, el portón galvanizado, el candado de cadena, el contenedor y la visera de roca negra.
+- **Parques.** Casa de madera, bandera, birome atada con hilo y el mate ofrecido.
+- **El Cruce.** Hotel de dos pisos, pick-up gris plomo de culata, mesa al fondo, chicle y café en la barra.
+- **La Villa.** Sillón, mesada, alacena, bolso azul, leños en el escalón, piedra seca en la orilla y la pieza donde duerme Tomás.
 
 ## Relaciones
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-01 Lucía y Pedro | **Beat**: juntos otra vez, con dos secretos; «Fui.»; el teléfono entre los dos y el reproche («Y yo me enteré por Tomás.»); él contesta con el vuelo; él ve «Quién te tocó. Todo.» y no pregunta; ella le sostiene la mirada ante las armas; le escribe a Dekker con él al lado; ella dice H-41 y Kreimer | 0 |
-| R-09 Pedro y Tomás | **Beat**: Pedro se sienta en la piedra de al lado y calla; el reloj puesto en hora con el suyo; «¿A quién más se lo dijo?» «A usted.» | 0 |
-| R-02 Pedro y Malena | **Beat**: la llamada a propósito («A los dos.»); el aeropuerto («Estás quemado del sol, pa.»); los leños en el escalón y el mate | 0 |
-| R-08 Lucía y Tomás | Le toca la frente: «Tiene fiebre.» | 0 |
-| R-07 Lucía y Raúl | Lo cuenta: «Estaba contento.» | 0 |
-| R-04 Lucía y Susana | Por Pedro: «Mi mamá tenía razón.» | 0 (tenue) |
-| R-13 Lucía y Dekker | **Beat**: el correo | 0 |
-| R-05 Lucía y Kreimer | «Mi director»; el apellido en mayúsculas | 0 |
-| R-16 Javier y Rosa (y Pedro) | La llamada, en narración: pide «la caja»; él va el sábado | 0 |
-| R-03 Pedro y Javier | Por Rosa | 0 (tenue) |
-| R-11 Lucía y Gastón | El video por mensaje | 0 (tenue) |
-| R-15 Lucía e Ismael | El video; Lucía no contesta | 0 (tenue) |
-| R-14 Lucía y Nadia (y Julián) | El mensaje visto por Pedro; «Eso es de Córdoba», y no sigue. Silencio declarado hasta cap-30 | 0 (declarado) |
-| R-17 Lucía e Ibarra | Sin beat (el de los guantes lo ve Pedro, sin saber quién es) | 1 |
-| R-10 Tomás y Olaciregui | Sin beat | 1 |
+| R-01 Lucía y Pedro | Ella le cobra la visita de junio; él responde con el vuelo y la ruta. Comparten la mesa y el correo a Dekker. Pedro ve el mensaje de Córdoba y se guarda H-9 | 0 |
+| R-02 Pedro y Malena | La llamada se dirige también a quienes escuchan. En el auto, él le da el testigo de 1952 y ella hace preguntas de a una | 0 |
+| R-03 Pedro y Javier | Rosa le dice qué pide Javier; Pedro promete llegar el sábado | 0 (a distancia) |
+| R-04 Lucía y Susana | Tras ver a Raúl contento, Lucía dice «Mi mamá tenía razón.» | 0 (tenue) |
+| R-05 Lucía y Kreimer | Nombra a su director como responsable de H-41 y escribe el apellido | 0 |
 | R-06 Pedro y Olaciregui | Sin beat | 1 |
+| R-07 Lucía y Raúl | Cuenta lo que vio desde él en 1997 | 0 |
+| R-08 Lucía y Tomás | Le toca la frente y cuenta en voz alta lo que soportó | 0 |
+| R-09 Pedro y Tomás | Pedro le presta la hora; Tomás le cuenta solo a él lo que hizo con la estufa | 0 |
+| R-10 Tomás y Olaciregui | Sin beat | 1 |
+| R-11 Lucía y Gastón | El video por mensaje | 0 |
+| R-12 Pedro y Valeria | La escucha es fuera de página y él no la nombra | 3 |
+| R-13 Lucía y Dekker | Lucía lo identifica en la foto y envía el correo sobre la operadora 17 | 0 |
+| R-14 Lucía y Nadia (y Julián) | El mensaje reaparece en la pantalla. Lucía reserva lo demás. Sigue el silencio declarado desde cap-22 | 1 (declarado) |
+| R-15 Lucía e Ismael | Lucía mira el video y reconoce la escalada del grupo | 0 (tenue) |
+| R-16 Javier y Rosa (y Pedro) | Rosa transmite el pedido de Javier y recibe la promesa de Pedro | 0 |
+| R-17 Lucía e Ibarra | Pedro ve los guantes de lejos; Lucía no interviene | 1 |
 | R-18 Malena y Olaciregui | Sin beat | 3 |
-| R-12 Pedro y Valeria | Sin beat (no se la nombra) | 3 |
-| R-19 | No empezó | — |
-| Pedro y Hollis (sin ID) | «*The ranger only had mate*»; el café pago; Pedro deja el billete igual | 0 |
-| Tomás y el vecino (sin ID) | El vecino a su lado en la piedra; la casa y el pulóver para Lucía | 0 |
-| Malena y Tomás (sin ID) | Primer encuentro: él se para a darle la mano; la Chola en la falda de ella; la casa no se filma; ella espera su testimonio | 0 (nueva) |
+| R-19 El oficial del parte, con Pedro y Lucía | Empieza en cap-34 | — |
+| Pedro y Hollis | Hollis le muestra que lo tiene ubicado; Pedro deja igual el billete | 0 |
+| Tomás y el vecino | El vecino acoge a Lucía y acompaña a Tomás ante la ceniza | 0 |
+| Malena y Tomás | Se dan la mano; él la manda a filmar la obra. Ella quiere su testimonio | 0 |
 
 ## Agencia
 
-Pedro empuja: va al portón, declara en la seccional con su nombre, llama a Malena a propósito por el teléfono que leen, saca a todos de la costa. Lucía empuja: escribe a Dekker, frena la denuncia con un argumento, nombra a Kreimer. Malena empuja: pone la condición. Sin alerta (cap-22 también empujó).
+Pedro saca al grupo de la costa, va a la obra, firma, hace la llamada a Malena y le da el dato de 1952. Lucía confronta a Pedro, envía el correo, objeta la denuncia y propone buscar el cuaderno en H-41. Malena propone denunciar y luego exige un testimonio con nombre. Tomás da el dato de la estufa y orienta la cámara hacia la obra. Sin alerta de agencia.
 
 ## Tema: hablar o callar
 
-- Pedro: calla ante el agente (costo: un acta falsa que cubre a la Custodia); calla H-9 y 1996 (costo: le niega a Lucía la prueba de dónde terminó la muestra de su padre); ante el reproche de junio contesta con el vuelo (costo: la culpa sigue sin decir; P-106); habla en la seccional cuando Tomás le da la palabra (costo: su nombre contra la policía; «Decían que se desorienta.»); habla por el teléfono que leen a propósito (costo: trae a su hija). Calla el café a Malena y para qué se mete al agua.
-- Lucía: habla de la cámara, de Raúl y de junio; calla 2003, el fósforo, por qué no esperó y Córdoba; habla a Dekker («Yo la vi.»; costo: decirle a la otra parte que entró); calla la denuncia de los muertos (costo: los muertos siguen en la cámara).
-- Tomás: calla ante el agente; habla solo a Pedro («A usted.»).
-- Malena: quiere hablar esa noche; acepta callar hasta que hable el que estuvo. No dice nada de lo que vio en la orilla (si lo vio).
+- **Pedro** calla frente al agente y el acta queda con la versión de la estufa. En Parques pone el documento y el grado detrás de la versión de Tomás. En la llamada a Malena elige que lo oigan y revela su llegada. Se guarda H-9, el café y la culpa por los mensajes.
+- **Lucía** cuenta lo de Raúl y confronta a Pedro. Reserva Córdoba y 2003. Al escribirle al físico se expone como testigo. En la mesa defiende la reserva de los muertos y se hace cargo de la hipótesis sobre H-41.
+- **Tomás** calla ante quien levanta el acta y le habla solo a Pedro. Le pide a Malena que filme lo que todavía puede registrar.
+- **Malena** propone hablar esa noche y acepta esperar a que el testigo pueda hablar con su nombre. Los restos siguen en la cámara mientras esperan.
 
 ## Última aparición
 
 | quién / qué | última aparición |
 |---|---|
-| Pedro Freire | cap-23, escena 5 (la mesa de la cabaña, viernes 3 a la noche) |
-| Lucía Etchart | cap-23, escena 5 (misma mesa: escribe KREIMER en la planilla) |
-| Malena Freire | cap-23, escena 5 (misma mesa) |
-| Tomás Yáñez | cap-23, escena 5 (dormido en la pieza de la cabaña, con fiebre) |
-| la Chola | cap-23, escena 5 (en la cabaña de La Villa; en la falda de Malena) |
-| el vecino | cap-23, escena 2 (en la piedra con Tomás) |
-| Rosa (por teléfono), Javier (por Rosa) | cap-23 (en narración); en escena: cap-18 |
-| Gastón | cap-23 (mensaje); en escena: cap-15 |
-| Nadia | cap-23 (su mensaje, visto por Pedro); cap-22 |
-| Hollis (sin nombre) | cap-23, escena 4 (El Cruce) |
-| Ismael, Funes (sin nombre) | cap-23 (el video); en escena: cap-19 |
-| Dekker | cap-23 (la foto del equipo, el correo); en escena: cap-19 |
-| Caroline | cap-23 («la americana», la fundación); en escena: cap-20 |
-| Kreimer | cap-23 (nombrado: la custodia de H-41); en escena: cap-15 |
-| Ibarra (sin nombre) | cap-23, escena 4 (el de gorro y guantes en el contenedor) |
-| Olaciregui, Valeria | cap-20 (Olaciregui sin cara en la cascada: cap-22) |
-| el guardaparque de la seccional | cap-23, escenas 4 y 5 |
-| el agente de la Policía del Neuquén | cap-23, escena 1 |
-| el casco (el núcleo) | cap-22 (en cap-23, solo «Los dos. Y el casco.») |
-| el reloj de bolsillo de Anselmo | cap-23, escena 3 (abierto en la mesa de la cabaña, jueves) |
-| el reloj de pared de Anselmo | cap-23, escena 1 (la máquina y el péndulo en la ceniza) |
-| la planilla | cap-23, escena 5 (ondulada de agua; una hoja limpia con KREIMER); el cronómetro no aparece |
-| el teléfono de Pedro (fotos del archivo: croquis, última hoja, H-9, hoja de 1996) | cap-23, escena 5 |
-| el teléfono de Lucía | cap-23, escenas 2 y 4 (el mensaje de Nadia, la conversación con Pedro, el video, la fundación, el correo) |
-| la caja H-41 | cap-23 (nombrada; en escena: cap-01) |
-| H-9 «H-9 — 1997» | cap-23 (la foto en el bolsillo, sin sacarla) |
-| la casa, el muelle, la lancha de Tomás | cap-23, escena 1 (ceniza; el casco quemado) |
-| el bote del vecino | cap-23, escena 1 (entero, dado vuelta en la playa) |
-| la obra de la ladera (portón, compresor, seguridad, contenedor) | cap-23, escenas 4 y 5 |
-| la boca de agua (la visera) | cap-23, escena 4 (desde la ruta, con el hombre del bote) |
-| la seccional de guardaparques | cap-23, escena 4 |
-| la pick-up de Hollis | cap-23, escena 4 (El Cruce) |
-| la caja de lata de Javier | cap-23 («la caja», por Rosa); en escena: cap-02 |
+| Pedro, Lucía y Malena | cap-23, escena 5, en la mesa el viernes de noche |
+| Tomás; la Chola | cap-23, escena 5. Tomás duerme en la pieza; la gata aparece en la falda de Malena más temprano |
+| El vecino | cap-23, escena 2, en la piedra con Tomás |
+| Rosa y Javier | cap-23, por la llamada. En escena, cap-18 |
+| Gastón; Nadia | cap-23, mensajes. Gastón en escena en cap-15; el mensaje completo de Nadia en cap-22 |
+| Ismael y Funes | cap-23, en el video. En escena, cap-19 |
+| Hollis y su pick-up | cap-23, escena 4, El Cruce, sin nombre |
+| Dekker; Caroline | cap-23, foto del equipo y referencia de Lucía. En escena, cap-19 y cap-20, respectivamente |
+| Kreimer | cap-23, mencionado en la mesa. En escena, cap-15; su ausencia del índice de la cascada pesa en cap-22 |
+| Raúl | cap-23, contado por Lucía. En la visión, cap-22 |
+| Ibarra; Olaciregui; Valeria | cap-23, el hombre de los guantes según el diseño; Olaciregui y Valeria en cap-20, con Olaciregui sin cara en la cascada de cap-22 |
+| Guardaparque, agente, guardia privado y visitantes judiciales | cap-23. El guardaparque, el guardia y los visitantes en la escena 5; el agente, en la 1 |
+| Reloj de pared; reloj de bolsillo; reloj de Pedro | cap-23. Máquina y péndulo en la escena 1; reloj de bolsillo abierto en la escena 3; reloj de Pedro en la orilla en la escena 5 |
+| Planilla, teléfonos y fotos del archivo | cap-23. Planilla y teléfono de Pedro en la mesa de la escena 5. Teléfono de Lucía en la escena 4. H-9 y el renglón de 1996 solo en el recuerdo de Pedro en la escena 2 |
+| H-41; caja de Javier | cap-23, nombradas. En escena, H-41 en cap-01 y la caja de Javier en cap-02 |
+| Casco, dos muertos y cámara | cap-22 en escena; Lucía los menciona en cap-23 |
+| Astilla y pañuelo; piedra del Umbral; cronómetro; termómetro | cap-22. Astilla y pañuelo en la cascada de 1997; piedra por el mensaje de Nadia, con Funes; cronómetro en la bolsa y termómetro en el bolsillo de Lucía |
+| S-114; S-114-B | Cap-10: el perito retira un sobre del desecador y el lote queda en depósito judicial. El sobre rotulado se ve en la carpeta de Lucía. S-114-B fue a Constituyentes en cap-03; el informe llega en cap-05 |
+| Casa, muelle, lancha y bote del vecino | cap-23, escena 1, costa quemada. Lancha contra el muelle y bote intacto en la playa |
+| Obra, visera, seccional, hotel y cabaña | cap-23. Obra en escenas 4 y 5; visera, seccional y hotel en la 4; cabaña al cierre |
 
-Capítulos desde el último respiro: 0 (cap-23 lo trae: la Chola, «Las mujeres le gustan más, fíjese»).
+Capítulos desde el último respiro: 0. La Chola se instala en la falda de Malena el viernes.
 
 ## Apertura y cierre
 
-- **Apertura:** imagen: lo que Pedro ve al llegar («Donde había estado la casa de Tomás quedaba un humo bajo…»); «—Desde que amaneció está ahí.» pasa a segunda. Distinta de cap-22 (continuación directa).
-- **Cierre:** acto cortado: «Lucía ya había dado vuelta la planilla hasta una hoja limpia y lo escribía arriba de todo, en mayúsculas.» Distinto de cap-22 (imagen). Cap-24 abre en documento.
+- **Apertura en diálogo.** «—Desde que amaneció está ahí.» La imagen de la costa viene enseguida. Cambia el POV y salta de la madrugada de cap-22 a la mañana.
+- **Cierre en acto de escritura.** «Arriba de todo, en mayúsculas, escribió el apellido.» Cap-24 abre en documento.
 
-## AJUSTA (para las fichas futuras)
+## AJUSTA
 
-### Del recierre sobre v20 (2026-11-24): lo que cambió y las fotos posteriores daban por hecho
+1. **Bordes y escenas.** La apertura de la beta es diálogo. El cierre sigue en un acto, con dos oraciones nuevas y el apellido al final. Las últimas apariciones que la foto de cap-24 ubica en la escena 4 de cap-23 corresponden a la 5.
+2. **Vuelo, 237 y traslado.** La réplica vigente dice «La 237 estaba cerrada por la nieve y el hielo.» El beat 4 y la cronología conservan el Correntoso y las ocho. El traslado a La Villa es esa noche y la cabaña está vacía hasta las vacaciones; la llamada para conseguirla queda fuera de la beta. La entrada del glosario para la cabaña arrastra esa llamada y la de la federal conserva la réplica abreviada.
+3. **Lo que Pedro oye en la cocina.** Lucía cuenta la cueva en pocas frases y aclara que Tomás entró dos veces sin mirar a los muertos. La boca y la gota siguen en cap-22; esta conversación no las explicita. Pedro solo alcanza a leer «¿Quién te tocó? Todo». H-9 es la foto que sigue a su renglón de 1996 en la serie. Queda resuelta la nota anterior sobre su posición en la serie.
+4. **Parques y el viernes.** Tomás le da a Pedro el dato en privado. El guardaparque le pregunta dónde durmió el dueño, cuestiona la credibilidad de Pedro y le toma el número de documento. El viernes el hombre de saco revisa y devuelve los papeles. La validez de los papeles queda fuera de página y se omite la afirmación de que la federal tardó un día. La visita se mantiene como siembra de P-067.
+5. **Base del testimonio.** En la ruta del viernes Malena ya oye de Pedro que Tomás vio lo ocurrido en 1952. La referencia al testigo en la mesa remite a ese hecho. Se sostiene el paso al testimonio de cap-27 aunque Tomás haya evitado mirar los cuerpos en sus entradas recientes.
+6. **H-41.** La hipótesis del cuaderno pertenece a Lucía y Malena pregunta si consta en un papel. Kreimer firmó la custodia; un técnico de Radiológica movió la caja en el carrito, como en cap-01. El material, el trébol y el rótulo quedan en cap-01 y no se los enseña a Pedro ni a Malena en esta mesa.
+7. **Planilla.** P-515 sigue anclada. Cap-23 pone «¿÷10? ¿menos despierto?» en otro renglón junto a «2 h / 5 h». Cap-29 reproduce ambos como un solo renglón; la corrección a cuatro sigue teniendo la misma base.
+8. **Caja del reloj de pared.** La beta conserva «La caja de madera se había ido con el resto.» Cap-30 muestra la caja derretida todavía en las ruinas, del lado de la cocina. Sigue abierta la diferencia que ya registraba la foto de cap-30.
 
-Las cinco AJUSTA de `cap-23-v17-continuidad.md` (A-1 a A-5) piden filas en `decisiones.md` (las de A-1 y A-2 contradicen la ficha y el reparto de ganchos); no estaban registradas al recierre: quedan para el arquitecto.
+## Pendiente del texto cerrado
 
-- **V-1 (A-1 de v17). Lucía le cobra a Pedro la visita de junio**: «—Usted fue tres días después de que le mandé esto —dijo Lucía—. Y yo me enteré por Tomás.»; él contesta «El vuelo aterrizó a las once…». Contradice la ficha (beat 4, ‹Ninguno de los dos pregunta…›) y las filas de `decisiones.md` del 2026-11-02 (cap-16, cap-21: ‹ninguno lo reprocha en cap-23›); lo manda `plan-revision.md`. Cap-25 (la cuenta de Lucía) y R-01 parten de un reproche ya dicho y no contestado; P-106 (pago en cap-27) no cambia: la culpa sigue sin decir.
-- **V-2 (A-2 de v17). El cierre ya no es «Kreimer se la llevó.»**: corta en Lucía escribiendo el apellido; tipo de cierre: acto cortado (era diálogo-gancho). Quedan viejos `biblia/final.md` §0 (tabla de bordes), la ficha (Gancho final: ‹Pregunta›) y el reparto de ganchos en `decisiones.md` (‹23 pregunta›). Cap-24 ya coincide (‹Lucía dijo un apellido, y él lo oyó como el del hombre que le había dirigido la tesis…›). La foto de cap-24 dice ‹el apellido Kreimer al cierre›: sigue valiendo. Dato nuevo: la planilla de Lucía tiene una hoja con KREIMER en mayúsculas (Pedro y Malena la vieron escribir).
-- **V-3 (A-3 de v17). Malena sabe que el teléfono de su padre lo oyen** (ya en `quien-sabe-que.md`). Sin cambio de dato; la llamada pasa a narración.
-- **V-4 (A-4 de v17). Hollis sabe que Pedro estuvo en la seccional** y lo del mate: «—*The ranger only had mate* —dijo desde la mesa.». Fila nueva en `quien-sabe-que.md`. Si una ficha dice cómo lo supo, que no sea el teléfono.
-- **V-5. Salen de la página** (ninguna la cita un capítulo posterior; buscado en cap-24 a cap-38 y cap-99): la réplica del vecino sobre el fijo muerto (P-092: el fijo de cap-30, cap-31 y cap-34 queda sin contradicción y sin explicación de la mañana del 1/7); ‹Durmió hasta el mediodía del miércoles›; la escena del jueves a la noche con ‹Ahora saben que usted sabe.› (Lucía sabe de la declaración **fuera de página**: fila marcada en `quien-sabe-que.md`; la A-8 vieja pasa a esto); ‹La del péndulo con el lápiz› (la AJUSTA A-1 de la foto de cap-12 queda sin objeto); la muchacha rapada contada y ‹A los presos los numeraban› (Pedro sabe solo de la «operadora número 17»); ‹Vení con la cámara.› y ‹Tengo la que la desmiente. La firmé yo.› (la llamada y la de Rosa, en narración); ‹Tomás Yáñez, señorita. Para servirle.› y ‹Malena. La hija.› (Tomás se para a darle la mano; la presentación queda fuera de página: la fila de Tomás de `quien-sabe-que.md` que cap-27 usa sigue, con nota); la cinta métrica del perito; el hombre del bote en la declaración; las uñas moradas; la camioneta verde y la chimenea de la seccional; ‹una campera que él no conocía› (la A-16 vieja sale).
-- **V-6. Entran a la página** (antes eran previstos o no existían): la discusión de los muertos y la condición de Malena («Entonces lo dice el que estuvo. Con su nombre.»: cap-27 y cap-28 ya se apoyan en ella; la fila de la cronología y la de `quien-sabe-que.md` dejan de ser ‹previstas›); «Quién te tocó. Todo.» visto por Pedro, «Eso es de Córdoba» (cap-29, ‹En Córdoba era una ronda›, ya tiene fila previa en página); la mirada de Lucía ante las armas; el renglón «¿÷10? ¿menos despierto?» (P-515 re-anclada; NOTA: cap-29 lo cita en el mismo renglón que «2 h / 5 h», ‹con la barra torcida›, y cap-23 dice «puso otro renglón»: para la beta de cap-29, una palabra); el sello y la firma en la última hoja como prueba del lacre (A-3 de la foto vieja, resuelta); Kreimer con «Mi director» y el carrito bajo la lluvia (coincide con cap-01 y cap-25).
-- **V-7. Escenas renumeradas**: el viernes es la escena 5 (las fotos de cap-24 en adelante dicen ‹escena 4›).
-
-### Siguen del cierre anterior (con lo que cambió)
-
-- **A-1. El nado es el viernes con la última luz**, en la orilla de la cabaña, hasta el pecho, «hasta que dejó de sentir las manos»; mira el reloj al entrar y al salir. Malena no lo ve en página: los dos leños en el escalón; «—En el bolso azul.»; sin blíster.
-- **A-2. Lucía y Malena vieron del archivo el croquis y la última hoja** (las tres cargas, el sello). No vieron H-9 ni la hoja de 1996 (P-098 sigue).
-- **A-3. La declaración queda por escrito**: «Declaración del Sr. Freire, que contradice el acta policial». El guardaparque lo conoce por las noticias. Pedro dice «Por el dueño» y no nombra a Lucía ni la galería. Los buzos, «en junio, un martes a media mañana».
-- **A-4. El correo de Dekker es el de sus artículos** (Lucía «Lo buscó por sus artículos de física, encontró un correo»). Cap-25 decide adónde llegó.
-- **A-5. La Custodia oyó el jueves, por el teléfono de Pedro**, la llamada a Malena (la obra arriba de una cueva, el acta que él firmó, el vuelo del viernes, «A los dos.») y la de Rosa («la caja», el sábado). No en página. Sabe de la declaración, de la prensa el viernes y del sábado en Los Tilos; no toca a nadie y no se interesa por la caja de un viejo (`decisiones.md`, A-5 de v5).
-- **A-6. P-079: solo los guantes, de lejos, sin recuerdo** («Lo hizo sin sacarse los guantes, de un solo gesto.»). El reconocimiento queda entero para cap-30.
-- **A-7. PF-03 sin el capote**: la pregunta sale del recibo («Lo recibió Zubiría.») y del sello de H-41.
-- **A-9. Malena sabe que escuchan a su padre**; desde cap-20 sabía que lo seguían.
-- **A-10. Tomás le dijo lo de la estufa solo a Pedro** («A usted.»). El acta de la policía no tiene su versión; el guardaparque la tiene por Pedro.
-- **A-11. Nombres que la página no dice**: Hollis («El americano de la barranca»), Ismael («un hombre de barba corta y túnica clara»), Funes («El del medio tenía una mochila»), Dekker («el flaco del cuaderno», con nombre en la foto pero no en página), Ibarra («otro con gorro»), el secretario y el perito («Un hombre de saco», «otro con una cámara»), Caroline («la americana», «la señora»), Nadia y Julián («Eso es de Córdoba»).
-- **A-12. El juzgado**: la camioneta lleva «Poder Judicial de la Nación»; los papeles del de seguridad están en regla. N-8 de v5 (Zapala; en lo penal investiga el fiscal) sigue para el arquitecto.
-- **A-13. Lo que Lucía le contó a Pedro de la cámara**: la boca, los dos muertos, 1952 (del alemán del banco, «los tiros y la oscuridad»), la gota; el reflector; que Tomás dejó de remar al ver el fuego y remó ella; las cinco horas; Raúl con el sobre H-9, solo y contento. Pedro la vio anotar los doce minutos y los pasos, sin cifras dichas. No le dijo el fósforo ni la cara del muchacho, ni 2003.
-- **A-14. La Chola está en la cabaña de La Villa** (llegó «en una caja de cartón»); la ficha de cap-27 la devuelve a lo del vecino el sábado.
-- **A-15. Pedro no dice la culpa del teléfono ni nombra a Valeria**; la culpa entra por «el que los leyera sabía que Lucía llegaba antes que él» y por el reproche de Lucía, que él no contesta. P-106 se paga en cap-27.
-- **A-17. Ledger**: siembras de cap-23 con ancla: P-067, P-073, P-087, P-106, P-191; P-515 suma el ancla del progreso «¿÷10? ¿menos despierto?». Todas en página (`libro.py`: 0 perdidas de cap-23; la única perdida del ledger, P-194 ‹Lo de junio, don Pedro.›, es de cap-24).
-
-## Pendientes del texto cerrado (para la beta o el modo corrección)
-
-- Los BLOQUEANTES y CORREGIR anteriores están RESUELTOS (`informes/pendientes.md`). `cap-23-v20-mecanico.md`: CORREGIR 0. Los ítems DUDA 8 a 11 de `cap-23-v18-mecanico.md` no estaban en el encargo de v19.
-- Notas de v17 (`cap-23-v17-continuidad.md`) a criterio del corrector: N-1 (dos réplicas seguidas de Lucía en párrafos separados: «Si un alumno…» / «—Mi papá estaba…» y «Mi mamá tenía razón.» / «—Tomás me dijo…»); N-2 («la última de la serie del archivo»: en cap-18, después de H-9, Pedro fotografía todavía la tapa con el índice); N-5 («¿Y si no existe?» sin respuesta; cap-25 lo cobra); N-6 (el juzgado contra la PROPUESTA 1 del dossier); N-7 (la Chola en la falda de Tomás, cuando en cap-21 quedó con el vecino).
-- Glosario, cronología, `quien-sabe-que.md` y ledger: rehechos en este recierre (filas de cap-23).
+- **BLOQUEANTE 1, heredado de v22.** El paso de la declaración del jueves a la presencia del Poder Judicial el viernes sigue objetado en el dossier (PROPUESTA 1), en `borradores/parte-3/cap-23-v22-continuidad.md` y en `informes/pendientes.md`. La v24 preserva la visita que pide la ficha, sin dar el trámite. Los otros tres bloqueantes de v22 se resolvieron en v24: el traslado de H-41, el dato de 1952 para Malena y la restitución literal de P-106.
 
 ## Para el próximo capítulo
 
-- Cap-24 abre la Parte Cuatro: Pedro, domingo 5 de julio, Los Tilos. Llega el sábado 4 (le dijo a Rosa que iba el sábado). Rosa: Javier «agitado desde el miércoles», pide «la caja».
-- Lo que Pedro sabe y lleva: la foto de H-9 y la hoja de 1996 en el teléfono, el croquis y la última hoja; que H-41 era de plomo, con el sello de Zubiría, «NO ABRIR», y que Kreimer, el director de Lucía, firmó la custodia y se la llevó; que el cuaderno del recibo «Lo recibió Zubiría» y no estaba en el archivo; que Lucía sabe que él fue en junio y se lo guardó; que Wade lo tiene contado; que la Custodia oyó la llamada a Malena; que firmó la declaración; que Lucía tiene un mensaje «de Córdoba» que no explica.
-- Quedan en La Villa: Lucía, Malena, Tomás con fiebre (la internación es el sábado 4, cap-27) y la Chola. Malena espera el testimonio de Tomás.
-- Lucía calla 2003, el fósforo y Córdoba; el correo a Dekker salió el jueves 2 a la noche, sin respuesta en página; tiene KREIMER escrito en una hoja de la planilla.
-- Alertas: ninguna de facción (la CNEA, 1). R-12 y R-18 en 3 sin beat.
-- Apertura de cap-23: imagen; cierre: acto cortado. Cap-24 abre en documento.
-- Voz de Lucía: una ironía; ya no es alerta.
-- Motivos: silencio fuerte y roto dos veces; relojes fuertes; grabación descansa; testigo y guardia se cargan.
-- No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-23.md`.
+- Cap-24 abre la Parte Cuatro en Los Tilos. Pedro dijo a Rosa que iba el sábado. Javier está agitado desde el miércoles y pide la caja.
+- Pedro lleva las fotos del archivo. Se guarda H-9, su renglón de 1996 y el café de Hollis. Sabe que Lucía sospecha de H-41, que Kreimer firmó la custodia y que el cuaderno falta en el legajo. Ha firmado ante Parques con documento y grado.
+- En La Villa quedan Lucía, Malena, Tomás con fiebre y la Chola. Malena espera el testimonio de Tomás. El correo a Dekker salió el jueves, sin respuesta en este capítulo. En la planilla quedó el apellido de Kreimer escrito en mayúsculas.
+- Anclas de siembra y progreso del capítulo: P-067, P-073, P-087, P-106, P-191 y P-515. P-067 lleva ahora la réplica completa. P-106 conserva su frase restaurada en v24. Las pistas PF-03, PF-05 y PF-11 progresan con H-41, la página de la fundación y el nado.
+- Los relojes, las manos y el silencio quedaron cargados. Rotar los detalles de los lugares según esta foto y las imágenes de `resumenes/cap-23.md`.
+
+BLOQUEANTES: 1  
+AJUSTA: 8

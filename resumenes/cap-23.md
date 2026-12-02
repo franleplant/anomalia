@@ -1,31 +1,21 @@
 # cap-23 — El acta
 
-**POV:** Pedro. 1 a 3 de julio de 2026, La Angostura. Texto v20 (recierre de la alfa, 2026-11-24). Cierra la Parte Tres.
+**POV:** Pedro. Villa La Angostura y el Brazo, 1 al 3 de julio de 2026. V24. Cierra la Parte Tres.
 
 ## Qué pasa
-1. **La ceniza (miércoles).** La casa de Tomás, quemada. El agente ofrece «La estufa a leña» y escribe; Tomás y Pedro callan. Tomás pone en hora el reloj de bolsillo con el de Pedro.
-2. **Lo que vio.** Lucía cuenta la cámara (cinco horas, calculadas dos) y a Raúl en 1997 con el sobre H-9, contento. Pedro toca el bolsillo con la foto de H-9 y no la saca. Lee en el teléfono de ella «Quién te tocó. Todo.»: «Eso es de Córdoba». «Fui.» Lucía le cobra la visita de junio; él contesta con el vuelo. Ella anota «¿÷10? ¿menos despierto?».
-3. **El portón (jueves).** Tomás: «La estufa la apagué yo», solo a Pedro. Portón con seguridad; un bote de guardia frente a la visera. En la seccional Pedro desmiente el acta con grado y nombre. En El Cruce el americano le paga el café. Llama a Malena sabiendo que lo oyen. El video del descenso, con tres armas largas. Lucía escribe al flaco del cuaderno: «Yo la vi.»
-4. **La caja (viernes).** El juzgado federal en el portón. Llega Malena; Tomás tiene fiebre; Pedro se mete al lago. A la noche, las tres cargas; Malena cede sobre los muertos: «Entonces lo dice el que estuvo.» Falta el cuaderno de Zubiría: H-41, y Kreimer se la llevó.
 
-## Qué aprende cada uno
-- **Pedro:** la cámara y Raúl; la estufa apagada; H-41 y Kreimer.
-- **Lucía:** que Pedro fue tres días después de sus fotos.
-- **Malena:** que los escuchan; la cámara; H-41.
-- **Hollis:** que Pedro estuvo en la seccional. **La Custodia** (fuera de página): la declaración y la llegada de Malena.
+El miércoles, Pedro encuentra a Tomás y la Chola frente a la casa quemada. Un agente atribuye el incendio a la estufa y escribe. Pedro reconoce que los mensajes del domingo delataban que Lucía llegaría primero y apaga el teléfono. En lo del vecino, Lucía cuenta los dos muertos, el reflector sobre el bote y las cinco horas que perdió donde esperaba dos. Vio a su padre serrar una piedra en 1997 junto a un sobre H-9. Pedro se guarda la foto de la caja del mismo rótulo. Lucía le reprocha la visita de junio. Él responde con la hora del vuelo y el cierre de la 237. Ella anota «¿÷10? ¿menos despierto?». Esa noche Pedro los lleva a La Villa.
 
-## Qué cambia
-Pedro pasa de callar a firmar contra la policía; la Parte cierra apuntando a Kreimer (PF-03).
+El jueves, Tomás le dice solo a Pedro que apagó la estufa. Pedro ve el portón y el bote de guardia. En Parques, el guardaparque cuestiona su credibilidad. Pedro presenta el documento y firma con su grado una declaración contra el acta. El americano de El Cruce sabe de la visita. Rosa avisa que Javier pide la caja. Malena acepta venir con la cámara y oye que su padre cuenta con que lo escuchen. El video de Gastón muestra tres armas largas. Lucía reconoce al hombre del péndulo en la foto de la fundación y le escribe sobre la operadora 17.
 
-**Apertura:** imagen. **Cierre:** acto cortado. Última oración: «Lucía ya había dado vuelta la planilla hasta una hoja limpia y lo escribía arriba de todo, en mayúsculas.»
+El viernes, Pedro ve la camioneta judicial y le cuenta a Malena lo que Tomás vio en 1952. Tomás tiene fiebre. Pedro mide cuánto aguanta en el lago. Malena ve los planos, quiere denunciar los muertos y acepta esperar el testimonio con nombre. Lucía reconoce el sello de Zubiría y sitúa el cuaderno, como hipótesis, en H-41. Kreimer firmó la custodia. Un técnico de Radiológica retiró la caja.
+
+**Apertura:** diálogo del vecino. **Cierre:** acto de escritura. Última oración textual «Arriba de todo, en mayúsculas, escribió el apellido.»
 
 ## Imágenes ya usadas: no repetir
-- Los dos cascos en la playa; la hebilla entre los resortes.
-- La máquina del reloj sin la caja; el de bolsillo en hora.
-- La gata de cola; en la falda de Malena.
-- El teléfono entre los dos.
-- «*The ranger only had mate*»; «*For the road, captain.*»
-- El pavón nuevo.
-- Los dos leños en el escalón.
-- La birome atada con hilo.
-- El apellido en mayúsculas en una hoja limpia.
+
+- Puños tiznados, casco que golpea el muelle y hebilla entre resortes.
+- Péndulo en la ceniza y reloj de bolsillo sincronizado.
+- Mangas prestadas, jarro y planilla ondulada.
+- Birome atada con hilo y documento sobre la carpeta.
+- Café pago, pavón nuevo, leños en el escalón e índice sobre el sello violeta.

@@ -1,10 +1,8 @@
 # El acta
 
-Donde había estado la casa de Tomás quedaba un humo bajo, pegado al suelo, y la chapa del techo retorcida sobre un montón negro. En el agua, contra los palos del muelle, flotaba el casco quemado de la lancha. Arriba del camino de piedras había un patrullero con la puerta abierta. Tomás estaba sentado en una piedra frente a la ceniza, de espaldas a la huella, con la gata en la falda.
-
 —Desde que amaneció está ahí.
 
-Lo dijo un hombre agachado a la ventanilla, antes de que Pedro apagara el motor: el vecino de la punta, con una gorra de lana y los puños de la campera tiznados. No dio el nombre.
+Lo dijo el vecino de la punta, agachado a la ventanilla antes de que Pedro apagara el motor, con los puños de la campera tiznados. Abajo, donde había estado la casa, Tomás estaba sentado en una piedra frente a la ceniza, de espaldas a la huella, con la gata en la falda. Contra los palos del muelle golpeaba el casco quemado de la lancha. Arriba del camino de piedras había un patrullero con la puerta abierta.
 
 —Los bomberos vinieron a las seis y media —dijo el vecino, más bajo—. Ya no había qué.
 
@@ -12,9 +10,9 @@ Lo dijo un hombre agachado a la ventanilla, antes de que Pedro apagara el motor:
 
 —Pregúntele a él.
 
-Pedro bajó por el camino de piedras. Olía a chapa quemada. Del lado de las piezas quedaba el elástico de una cama, negro, vencido hacia adentro, y Pedro se agachó junto al borde: entre los resortes había vidrio derretido y la hebilla de un cinturón.
+Pedro bajó por el camino de piedras. Del lado de las piezas quedaba el elástico de una cama, negro, vencido hacia adentro, y Pedro se agachó junto al borde: entre los resortes había vidrio derretido y la hebilla de un cinturón.
 
-En la playa, al lado del casco negro, estaba el bote a remo del vecino, entero, dado vuelta sobre las piedras. El quemado tenía el largo de una lancha de trabajo, con lugar para carga. El otro era un bote para dos personas y nada más.
+En la playa, junto al casco negro, estaba el bote a remo del vecino, entero, dado vuelta sobre las piedras: un bote para dos, al lado de una lancha de carga.
 
 El agente de la Policía del Neuquén era joven y le habló a Tomás de costado, con la birome lista.
 
@@ -30,7 +28,7 @@ Tomás acariciaba a la gata entre las orejas. El agente escribió.
 
 —Llegué recién —dijo Pedro—. De Bariloche.
 
-Fue hasta la piedra de al lado y se sentó. Del otro lado del Brazo, al pie de la ladera, trabajaba un compresor. Los dos mensajes del domingo habían viajado por el mismo teléfono: el que los leyera sabía que Lucía llegaba antes que él.
+Fue hasta la piedra de al lado y se sentó. Del otro lado del Brazo, al pie de la ladera, trabajaba un compresor. Los dos mensajes del domingo habían viajado por el mismo teléfono: el que los leyera sabía que Lucía llegaba antes que él. Pedro sacó el teléfono del bolsillo y lo apagó.
 
 Entre la ceniza, del lado donde había estado el comedor, asomaban el péndulo y la máquina de un reloj de pared. La caja de madera se había ido con el resto. Pedro lo había visto colgado en junio, con su puertita de vidrio.
 
@@ -52,7 +50,13 @@ Por la ventana se veía a Tomás en su piedra, con el vecino al lado.
 
 —Las manos ya me cierran. Los pies, todavía no del todo.
 
-Pedro se sentó enfrente. Ella le contó la cámara de punta a punta, desde la boca bajo la roca hasta la gota que se quedó en el aire, con los dos muertos y la noche de 1952 en el medio. Del alemán del banco dijo los tiros y la oscuridad. Al casco lo llamó el casco.
+Pedro se sentó enfrente. Ella le contó la cueva en pocas frases. Cuando llegó a los dos muertos, él la cortó.
+
+—¿Tomás los vio?
+
+—Entró dos veces y no los miró.
+
+Del alemán del banco dijo los tiros y la oscuridad. Al casco lo llamó el casco.
 
 —¿Los vieron? —dijo Pedro.
 
@@ -66,19 +70,23 @@ Pedro se sentó enfrente. Ella le contó la cámara de punta a punta, desde la b
 
 —Cinco horas. Había calculado dos. —Levantó el jarro y no tomó—. Si un alumno me trae un error así, lo mando a medir de nuevo.
 
-—Mi papá estaba en el laboratorio, de noche, en 1997 —dijo Lucía, más despacio—. Partió una piedra con una sierra. Al lado tenía un sobre con un rótulo viejo: H-9.
+—¿Cinco horas mirando qué?
 
-Pedro apoyó la mano sobre el bolsillo de la campera, donde tenía el teléfono. La foto estaba ahí, la última de la serie del archivo: una caja de plomo chica, envuelta en film, «H-9 — 1997». La anterior era la hoja oficio con su renglón de mayo de 1996. Dejó la mano donde estaba.
+—A mi papá. En el laboratorio, de noche, en 1997. —Dejó el jarro—. Partió una piedra con una sierra. Al lado tenía un sobre con un rótulo viejo: H-9.
+
+Pedro apoyó la mano sobre el bolsillo de la campera. En el teléfono apagado, en la serie del archivo, tenía una caja de plomo rotulada «H-9 — 1997», una foto después de su propio renglón de 1996. Dejó la mano donde estaba.
 
 —¿Lo vio a él?
 
 —Vi lo que él veía. La cara no: uno no se ve la cara. Estaba solo. Estaba contento. Mi mamá tenía razón.
 
+—¿Y usted? —dijo Pedro.
+
 —Tomás me dijo que vino un caballero de la Armada —dijo ella—. Un lunes de junio.
 
 —Fui.
 
-Lucía sacó el teléfono del bolsillo del pulóver y lo desbloqueó. Se abrió en otra conversación, un mensaje largo en minúsculas, y Pedro alcanzó a leer un renglón: «Quién te tocó. Todo.».
+Lucía sacó el teléfono del bolsillo del pulóver y lo desbloqueó. Se abrió en otra conversación, un mensaje largo en minúsculas, y Pedro alcanzó a leer un renglón: «¿Quién te tocó? Todo».
 
 —Eso es de Córdoba —dijo ella, y no siguió.
 
@@ -86,9 +94,9 @@ Volvió atrás hasta la conversación con él y dejó el teléfono sobre la mesa
 
 —Usted fue tres días después de que le mandé esto —dijo Lucía—. Y yo me enteré por Tomás.
 
-—El vuelo aterrizó a las once —dijo Pedro—. La ruta estaba cerrada en el Correntoso hasta las ocho. La llamé desde el aeropuerto.
+—El vuelo aterrizó a las once —dijo Pedro—. La 237 estaba cerrada por la nieve y el hielo. La llamé desde el aeropuerto.
 
-Lucía apagó la pantalla y sacó la planilla, ondulada de agua en los bordes. Anotó en un renglón libre, debajo de lo escrito en el bote, los doce minutos y los pasos. La letra era chica y derecha, y la mano no le temblaba. Al lado de «2 h / 5 h» puso otro renglón:
+Lucía apagó la pantalla y sacó la planilla, ondulada de agua en los bordes. Anotó en un renglón libre, debajo de lo escrito en el bote, los doce minutos y los pasos. Al lado de «2 h / 5 h» puso otro renglón:
 
 «¿÷10? ¿menos despierto?»
 
@@ -96,7 +104,7 @@ Lucía apagó la pantalla y sacó la planilla, ondulada de agua en los bordes. A
 
 * * *
 
-La cabaña la consiguió en La Villa con una sola llamada: el pueblo estaba medio vacío, esperando las vacaciones de invierno. Tomás subió al auto con la Chola en una caja de cartón y no se dio vuelta para mirar la costa. El jueves, cuando Pedro se ponía la campera, Tomás estaba en la mesa con el reloj de su padre abierto delante, mirándole la aguja.
+Esa noche los llevó a una cabaña de La Villa, vacía hasta las vacaciones de invierno. Tomás subió al auto con la Chola en una caja de cartón y no se dio vuelta para mirar la costa. El jueves, cuando Pedro se ponía la campera, Tomás estaba en la mesa con el reloj de su padre abierto delante, mirándole la aguja.
 
 —La estufa la apagué yo —dijo, sin mirarlo—. Antes de salir.
 
@@ -144,15 +152,17 @@ El guardaparque levantó la birome.
 
 —¿Usted estaba ayer, cuando vino la policía? ¿Y al agente no le dijo nada de esto?
 
-—Ayer no era mío para decirlo. Era la casa de otro, y el otro estaba sentado ahí.
+—Ayer el dueño no había hablado.
 
-—¿Y hoy?
+—Si la casa estaba vacía, el dueño durmió en otro lado. ¿Dónde?
 
-—Hoy el otro me lo dijo a mí.
+—Eso pregúnteselo a él.
 
-El guardaparque bajó la vista y escribió todo, hasta el reflector, y al final una línea que Pedro alcanzó a leer: «Declaración del Sr. Freire, que contradice el acta policial».
+—Entonces es la palabra de uno que se desorienta contra un acta de la policía. —Golpeó la carpeta con la birome—. Así lo van a leer arriba.
 
-—Esto lo elevo a la intendencia —dijo—. Con esto va a ir a la federal.
+Pedro sacó el documento y lo dejó abierto sobre la carpeta. El guardaparque copió el número y escribió todo, hasta el reflector, y al final una línea que Pedro alcanzó a leer: «Declaración del Sr. Freire, que contradice el acta policial».
+
+—Esto lo elevo a la intendencia —dijo—. Con esto va a ir a la federal, y su nombre adelante.
 
 Le dio vuelta la carpeta y le señaló dónde firmar. Pedro firmó con el grado entero.
 
@@ -164,7 +174,7 @@ Cuando Pedro sacó la billetera, la mujer de la barra le dijo que el café ya es
 
 —*For the road, captain.*
 
-Pedro dejó el billete sobre la barra igual y salió. Desde el auto devolvió una llamada perdida de Los Tilos: Rosa, que su padre estaba agitado desde el miércoles y pedía «la caja»; él, que iba el sábado. Llamó a Malena. Sabía quién más oía esa llamada. La hizo igual: que viniera con la cámara, que la obra estaba arriba de una cueva. Y que el acta que desmentía a la policía la había firmado él.
+Pedro dejó el billete sobre la barra igual y salió. En el auto prendió el teléfono y devolvió una llamada perdida de Los Tilos: Rosa, que su padre estaba agitado desde el miércoles y pedía «la caja»; él, que iba el sábado. A Malena la llamó en seguida: que viniera con la cámara, que la obra estaba arriba de una cueva y que el acta que desmentía a la policía la había firmado él.
 
 —Saco el del viernes a la tarde —dijo Malena—. ¿Esto me lo decís a mí o a los que te escuchan?
 
@@ -178,15 +188,15 @@ Lo puso una vez, con el volumen alto. Pedro estaba en la mesada cortando pan, oy
 
 —Nos llamaron, hermanos, y vamos. Bajamos todos juntos al lugar donde la nave espera.
 
-No dijo dónde. Detrás de él, en el cuadro, había tres hombres parados contra una pared de piedra. El del medio tenía una mochila colgada de un hombro, y los tres tenían un arma larga cruzada sobre el pecho, con el pavón nuevo.
+Detrás de él, en el cuadro, había tres hombres parados contra una pared de piedra. El del medio tenía una mochila colgada de un hombro, y los tres tenían un arma larga cruzada sobre el pecho, con el pavón nuevo.
 
 —En Capilla tenían una sola —dijo Lucía—. En la mochila de ese.
 
-Le sostuvo la mirada a Pedro un segundo de más y cerró el mensaje.
+Lucía levantó la vista hacia él. Pedro no supo qué le estaba preguntando. Ella cerró el mensaje.
 
-Buscó la página de la fundación de la americana. Debajo de la foto del abuelo, «pionero en la anulación de la inercia», había una foto del equipo, y en la punta estaba el flaco del cuaderno, con nombre y apellido.
+Buscó la página de la fundación de la americana. Debajo de la foto del abuelo, «pionero en la anulación de la inercia», había una foto del equipo, y agrandó la cara de la punta, la de un flaco.
 
-—*My grandfather’s protocols* —dijo Lucía—. Eso dijo la señora, en Capilla.
+—Este estaba en Capilla con la señora. Anotaba en un cuaderno y fue el que preguntó por el péndulo. —Bajó hasta el nombre—. Y ella dijo *my grandfather’s protocols*.
 
 Lo buscó por sus artículos de física, encontró un correo y escribió en castellano, con Pedro al lado.
 
@@ -198,19 +208,19 @@ Lo mandó.
 
 * * *
 
-El viernes a la mañana, antes del aeropuerto, Pedro subió por la huella de la obra. En el portón había una camioneta blanca. En la puerta tenía una oblea con el escudo y «Poder Judicial de la Nación». Un hombre de saco leía los papeles del de seguridad, que estaban en regla, con el guardaparque y otro con una cámara al lado; cuando terminó, miró la ladera hasta que el de la cámara le dijo algo. La federal había tardado un día.
+El viernes a la mañana, antes del aeropuerto, Pedro subió por la huella de la obra. En el portón había una camioneta blanca. En la puerta tenía una oblea con el escudo y «Poder Judicial de la Nación». Un hombre de saco leía unos papeles que le había pasado el de seguridad; el guardaparque y otro con una cámara esperaban al lado. Cuando terminó, se los devolvió y miró la ladera hasta que el de la cámara le dijo algo. El de seguridad vio pasar el auto de Pedro y habló por la radio.
 
 A la tarde, en la puerta de arribos, Malena se acomodó la mochila de la cámara en el hombro y le miró la cara de cerca.
 
 —Estás quemado del sol, pa.
 
-En la ruta le preguntó de a una cosa, empezando por el dueño del lote. Él le dio lo que tenía, y del café de El Cruce no dijo nada.
+En la ruta le preguntó de a una cosa, empezando por el dueño del lote. Él le dio lo que tenía, también lo que Tomás había visto la noche de 1952, y del café de El Cruce no dijo nada.
 
 En la cabaña, Tomás se paró del sillón para darle la mano a Malena, con una tos honda que le movió los hombros, y la Chola le saltó a la falda a ella apenas se sentó.
 
 —Las mujeres le gustan más, fíjese —dijo Tomás.
 
-Malena quería filmar al día siguiente la costa donde había estado la casa, para que se viera lo que habían hecho.
+Malena quería filmar al día siguiente la costa donde había estado la casa.
 
 —Lo que hicieron lo vi yo, señorita. Filme la obra. Esa todavía está.
 
@@ -220,9 +230,9 @@ Lucía le tocó la frente a Tomás con el dorso de la mano.
 
 —No es nada, señora. Un resfrío.
 
-Con la última luz, Pedro bajó a la orilla, se desvistió sobre una piedra seca, miró el reloj y entró al lago hasta el pecho. Aguantó con los brazos abiertos debajo del agua hasta que dejó de sentir las manos, y al salir, tiritando, con la piel roja a manchas, miró el reloj antes que la toalla.
+Con la última luz, Pedro bajó a la orilla, se desvistió sobre una piedra seca, miró el reloj y entró al lago hasta el pecho. Aguantó con los brazos abiertos debajo del agua hasta que dejó de sentir las manos, y al salir, tiritando, con la piel roja a manchas, miró el reloj antes que la toalla. Era menos que en la escollera. Se frotó de espaldas a la cabaña hasta que los dedos le cerraron.
 
-Cuando subió, en el escalón había dos leños en el piso, al lado de la pila. Adentro, Malena abría y cerraba las puertas de la alacena.
+Cuando subió con el pelo mojado, en el escalón había dos leños en el piso, al lado de la pila. Adentro, Malena abría y cerraba las puertas de la alacena.
 
 —¿Dónde está el mate?
 
@@ -238,7 +248,11 @@ A la noche, con Tomás dormido en la pieza, se sentaron los tres a la mesa. Pedr
 
 —Dos muertos en una cueva de un Parque Nacional son una denuncia —dijo Malena—. Y se hace esta noche.
 
-—Una denuncia de restos manda a la cueva a la policía que escribió estufa a leña —dijo Lucía—. Con perito y cinta, por el portón de los que tienen la llave. En dos días la cámara está vacía.
+—Una denuncia de restos manda a la cueva a la policía que escribió estufa a leña —dijo Lucía.
+
+—Y a un perito.
+
+—Con cinta, por el portón de los que tienen la llave. En dos días la cámara está vacía.
 
 —Y la llamada sale por el teléfono que leen —dijo Pedro.
 
@@ -254,14 +268,18 @@ Malena miró la puerta de la pieza donde dormía Tomás.
 
 Lucía agrandó con dos dedos la última hoja, la de las tres cargas, y apoyó el índice sobre el sello violeta y la firma: «A. Zubiría, C.C.».
 
-—Este sello lo fotografié en un lacre —dijo—. El primer día, en el pabellón del Centro: una caja de plomo con un trébol pintado a mano, «NO ABRIR», y nadie la había abierto. Si Zubiría recibió el cuaderno, cerró una sola caja con su nombre.
+—Este sello lo fotografié en un lacre el primer día, en el pabellón del Centro —dijo—. Si Zubiría recibió el cuaderno, lo guardó en la única caja que cerró con su nombre.
 
-—¿Qué caja? —dijo Malena.
+—¿Eso lo dice algún papel? —dijo Malena.
+
+—No. Lo digo yo.
+
+—¿Qué caja?
 
 —H-41.
 
 —¿Dónde está ahora?
 
-—Kreimer se la llevó. Mi director: firmó la custodia ahí mismo, en el pabellón, y salió con la caja en un carrito, bajo la lluvia.
+—Kreimer se la llevó. Mi director: firmó la custodia ahí mismo, en el pabellón, y un técnico de Radiológica sacó la caja en un carrito, bajo la lluvia.
 
-Para Pedro el apellido era el de un director de tesis y nada más. Lucía ya había dado vuelta la planilla hasta una hoja limpia y lo escribía arriba de todo, en mayúsculas.
+Lucía dio vuelta la planilla hasta una hoja limpia. Arriba de todo, en mayúsculas, escribió el apellido.
