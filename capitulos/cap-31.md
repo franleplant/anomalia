@@ -96,8 +96,6 @@ Ismael la esperaba al pie del primer colectivo, con la campera de jean sobre la 
 
 —Sentados —dijo Ismael.
 
-Funes se rio por la nariz.
-
 —¿Sentados en la nieve, con la gente del sur armada en la ladera? Nos quiere de colchón, maestro. Sentaditos adelante, para que los de arriba lo piensen dos veces.
 
 —Con trescientas personas mirando, nadie tira —dijo Lucía.
@@ -106,9 +104,7 @@ Funes se rio por la nariz.
 
 —La nave —dijo Ismael—. ¿Nos va a recibir?
 
-—No.
-
-—Van a estar en la nieve toda la noche, frente a gente armada —dijo Lucía—. Lo que hay en esa cueva no se lleva a nadie.
+—No. Van a estar en la nieve toda la noche, frente a gente armada —dijo Lucía—. Lo que hay en esa cueva no se lleva a nadie.
 
 En el segundo colectivo, una mujer había pegado un cartón contra el vidrio, con una palabra escrita en marcador: «DESCENSO».
 
@@ -226,9 +222,9 @@ Lucía arrimó la planilla al teléfono, hasta que el borde del papel tocó la p
 
 —Es palabra de Pfister.
 
-Dekker destapó la lapicera y escribió una línea larga en el cuaderno de tapa dura. Pasó a la última foto.
+Dekker destapó la lapicera y escribió una línea larga en el cuaderno de tapa dura. Volvió a la pantalla y bajó por la misma hoja.
 
-—Es de la semana de la comisión. Septiembre de 1952. —Se acercó la pantalla—. *Seit dem Achtundzwanzigsten*. Desde el 28 la bola ya no se queda quieta y los contadores volvieron a contar. Y abajo, con otra tinta: de noche, en el muelle, dos hombres con el aparejo. Bajaron algo al agua con una soga.
+—Es de la semana de la comisión. Septiembre de 1952. —Se acercó la pantalla—. *Seit dem Achtundzwanzigsten*. Desde el 28 de agosto la bola ya no se queda quieta y los contadores volvieron a contar. Y abajo, con otra tinta: de noche, en el muelle, dos hombres con el aparejo. Bajaron algo al agua con una soga.
 
 —El viejo y el muchacho —dijo Lucía.
 
@@ -268,9 +264,9 @@ Lucía repasó la línea con el lápiz. Rayó la franja de playa que quedaba deb
 
 Pedro entró pasadas las once. Venía de La Angostura en su auto, y habló de pie.
 
-—Llamé —les dijo a Lucía y a Malena, al pasar—. Gendarmería baja al alba.
+—Llamé —les dijo a Lucía y a Malena, al pasar—. Gendarmería baja el jueves al alba.
 
-Malena sabía desde el hospital que le escuchaban el teléfono. Lo prendió igual, lo puso a grabar y lo dejó sobre el croquis, de cara a su padre.
+Malena miró el teléfono apagado y después a la teniente. Lo prendió igual, lo puso a grabar y lo dejó sobre el croquis, de cara a su padre.
 
 —Prometeme que no lo vas a tocar.
 
