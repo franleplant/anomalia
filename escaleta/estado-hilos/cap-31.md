@@ -1,17 +1,17 @@
 # Estado de los hilos después de cap-31
 
-*Las mantas*. Lucía Etchart, martes 21 de julio de 2026, de la mañana a pasadas las once. Abre la Parte Cinco. Recierre sobre la v40 vigente.
+*Las mantas*. Lucía Etchart, martes 21 de julio de 2026, de la mañana a pasadas las once. Abre la Parte Cinco. Recierre sobre el texto gamma (v42).
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | **RV-09.** Dekker traduce la bola en el aire con la mano de Richter sobre Z, los contadores que callan junto al cajón y vuelven a contar al apartarse él, y la tarde que falta aunque concuerdan los relojes. Abre el protocolo de Pfister en *Objekt Z*. En la hoja once lee que Z nunca empujó nada y que el efecto cesó el 28 de agosto de 1952. Lucía dice que Z aquieta lo que alguien ve. Nadia describe la falta de temblor y de deglución de los idos. El capítulo registra esos efectos en relatos y papeles | 0 |
+| H-01 El objeto y sus reglas | **RV-09.** Dekker traduce la bola en el aire con la mano de Richter sobre Z, los contadores que callan junto al cajón y vuelven a contar al apartarse él, y la tarde que falta aunque concuerdan los relojes. Abre el protocolo de Pfister en *Objekt Z*. En la hoja once lee que Z nunca empujó nada y que los efectos cesaron el 28 de agosto de 1952. Lucía dice que Z aquieta lo que uno tiene presente por la vista, el oído o el tacto. Nadia describe la falta de temblor y de deglución de los idos. Los efectos aparecen en relatos y papeles | 0 |
 | H-02 La bitácora | En dormancia declarada, de cap-29 a cap-35 | 3 |
 | H-03 El topo | Lucía asocia el nombre de Olaciregui con el número que Kreimer marcó de memoria en Dina Huapi | 0 (tenue) |
 | H-04 La galería y Tomás | Tomás, de alta hace ocho días, prueba el motor y ofrece llevarlos en la lancha del vecino. Defiende su conocimiento de la costa y Lucía le confía el cruce | 0 |
 | H-05 La Custodia y la extracción | La teniente trae el plan de la barcaza, la rampa, las eslingas y el croquis sellado con las cargas. Lucía delimita la caída del casco y apuesta a la presencia de Olaciregui abajo ante testigos y una cámara. La orden de contingencia queda a cargo del jefe en el lugar | 0 |
-| H-06 Wade Meridian | La pregunta de Caroline por las boyas y la sonda del domingo cobran sentido con las cotas de Dekker. Los vehículos de fondo alcanzan la profundidad frente a la playa y quedan fuera de alcance bajo las boyas. «¿playa?» queda como hipótesis. PF-05 se desarma para Dekker | 0 |
+| H-06 Wade Meridian | La pregunta de Caroline por las boyas y la sonda del domingo cobran sentido con las cotas de Dekker. Los vehículos de fondo alcanzan la profundidad frente a la playa. El fondo bajo las boyas queda fuera de su alcance. «¿playa?» queda como hipótesis. PF-05 se desarma para Dekker | 0 |
 | H-07 El Umbral | Ismael acepta ir como testigo. Funes anuncia una huella a la 231 y se va con dos camionetas. Lucía habla en el primer colectivo y dos muchachos se bajan. El retén autoriza los colectivos hasta el estacionamiento de la senda, con exclusión de camionetas y armas | 0 |
 | H-08 La cortina de Hitler | Último avance en cap-30 con la publicación de Malena | 1 |
 | H-09 Raúl y 2003 | El cronómetro aparece en la mano de Lucía, parado. Ella lo guarda. El hilo de 2003 sigue en el punto de cap-30 | 1 |
@@ -19,7 +19,7 @@
 | H-11 La Anomalía | Gastón instala la estación magnética. El pronóstico es geomagnéticamente quieto y la línea ya muestra un temblor fino de pocos nanoteslas | 0 |
 | H-12 Hanna y los nombres | En el texto del capítulo, sin avance. El epígrafe del Nr. 17 avanza por H-16 | 5 |
 | H-13 La ley | El jefe del retén lee la condición de paso hasta la senda. Pedro anuncia el descenso de Gendarmería para el jueves al alba. Lucía quiere impedir la carga hasta las diez de ese jueves, cuando llega la jueza | 0 |
-| H-14 La mujer de la bahía | Sigue donde estaba | 5 |
+| H-14 La mujer de la bahía | Sigue en dormancia desde el epígrafe de cap-27 | 4 (declarada) |
 | H-15 La guardia | El vecino acepta quedarse junto al fijo. Pedro dice que alguien tiene que quedarse de guardia y la escena corta en su réplica | 0 |
 | H-16 Los epígrafes | Parte Cinco, registro de Hanna Lewin, Nr. 17, con el pedido de guardar y los nombres. La otra entrada registra un contacto de un oficial de las SS | 0 |
 
@@ -46,7 +46,7 @@
 | Nadia Acosta | Vuelve con mantas y suero. Pide ayuda para atender ausentes, fija condiciones y le dice a Lucía que le tomará el pulso antes y después del agua | En su lugar para atender a la gente. Ver los compromisos pendientes en AJUSTA |
 | Ismael Cejas | Reconoce la pregunta de Lucía en el papel de Julián. Lleva treinta años prometiendo el Descenso y adopta la palabra testigos en la banquina | En su lugar para reunir a los peregrinos en la playa |
 | Sergio Funes | Rechaza la estrategia de sentarse y mirar. Se va con las camionetas | En su lugar para intervenir en la huella |
-| Owen Dekker | Traduce las hojas y coteja la Z con el protocolo de Pfister. Toma nota al oír a Lucía. Vuelve a la misma hoja once para leer la fecha y la soga al pie. Más tarde, tras oír lo de la sonda, aporta el límite de alcance de los vehículos de fondo | En su lugar para su toma de partido en cap-33 |
+| Owen Dekker | Traduce las hojas y coteja la Z con el protocolo de Pfister. Toma nota al oír la explicación de Lucía sobre lo que uno tiene presente. Sigue con la fecha y la anotación del muelle en la misma hoja once. Tras oír lo de la sonda, aporta el límite de alcance de los vehículos de fondo | En su lugar para su toma de partido en cap-33 |
 | Gastón Quiroga | Instala la estación, explica la cadencia de registro y se queda en el Brazo. Le presta el auto a Lucía | En su lugar para registrar la anomalía local y llegar a la playa por la senda |
 | Valeria Medina | Muestra el plan y las cargas en el croquis y precisa quién puede ordenar la contingencia | En su lugar para ordenar a la gente en la playa |
 | Facundo Tello | Presta la sala, aporta cartones y pregunta hasta dónde llega lo que rueda | En su lugar para el apoyo en la playa |
@@ -57,11 +57,11 @@
 ## Lo que el lector ya vio de la historia secreta
 
 - Lo revelado hasta cap-30 queda en la foto de ese capítulo.
-- **RV-09.** Las notas privadas de Richter describen la bola sostenida mientras él tiene la mano sobre Z, los contadores que se callan y vuelven a contar cuando se aparta, y una tarde que falta entre dos horas con los relojes de acuerdo. Dekker enlaza la Z con el *Objekt Z* de Silesia. La empresa compró el proyecto con el vocabulario de Pfister. Richter anotó «Z nunca empujó nada.»
+- **RV-09.** Las notas privadas de Richter describen la bola sostenida mientras él tiene la mano sobre Z, los contadores que se callan y vuelven a contar cuando se aparta, y una tarde que falta entre dos horas con los relojes de acuerdo. Dekker enlaza la Z con el *Objekt Z* de Silesia. La empresa compró el proyecto con el vocabulario de Pfister. Richter anotó «Z nunca empujó nada.» Lucía reconoce en las notas la quietud de lo que uno tiene presente por la vista, el oído o el tacto.
 - La hoja once corresponde a la semana de la comisión, en septiembre de 1952, y fecha el cese de los efectos el 28 de agosto. En otra tinta, Richter anota que dos hombres bajaron algo al agua con soga y aparejo. Lucía reconoce «El viejo y el muchacho» y escribe «La comisión tenía razón. Richter también vio algo».
 - **El sobre de la cámara de frío.** Olaciregui se lo dio a Pedro. Lucía confirma su nombre, Ernesto, y recuerda «Ernesto. Vino Lucía».
 - **Las boyas y la sonda.** Caroline preguntó por las boyas. La lancha sondeó junto a la playa, donde alcanzan los vehículos de fondo. Lucía deja abiertas las dos preguntas en el margen.
-- **Epígrafe.** El registro de Hanna consigna el pedido de guardar y los nombres. En el mismo lugar queda registrado el contacto de un oficial de las SS.
+- **Epígrafe.** El registro identifica a Hanna Lewin, Nr. 17, y consigna su pedido de guardar. Recita nombres, casi siempre con el pueblo y a veces con la edad. En el mismo lugar queda registrado el contacto de un oficial de las SS.
 
 ## Curva de tensión
 
@@ -104,14 +104,14 @@
 
 Las voces de origen están en `biblia/personajes.md`. Las líneas de capítulos anteriores se conservan en sus fotos.
 
-- **Lucía** (cap-31) «—Le dije el precio —dijo Lucía—. Se fue a pagarlo solo.» / «—Aquieta lo que alguien ve —dijo Lucía—. Nada más.» Precisión al enunciar tanto la deuda como el efecto.
+- **Lucía** (cap-31) «—Le dije el precio —dijo Lucía—. Se fue a pagarlo solo.» / «—Aquieta lo que uno tiene presente —dijo Lucía—. Lo que ve, lo que oye, lo que toca. Nada más.» Precisa tanto la deuda como el alcance del efecto.
 - **Nadia** (cap-31) «Al que está ido no le tiembla nada, ni traga. Se enfría callado.» / «—No me haga la cuenta.» Observación clínica y límite personal, con el ustedeo habitual.
 - **Facundo** (cap-31) «Y si ya saben el día, esconderse no sirve. Las dejamos acá.» / «Se te cae una bolsa de papas y no se quedan donde cayó.» Habla desde lo que tiene a mano.
 - **Ismael** (cap-31) «—Con una pregunta suya en el papel —dijo Ismael.» / «—Testigos —dijo—. Sentados, con las velas encendidas, sin tocar. Hace treinta años que miramos. Testigos.» Pasa de hablarle a Lucía a nombrar al grupo.
 - **Funes** (cap-31) «Nos quiere de colchón, maestro.» / «La columna pasa de noche, y pasa como tiene que pasar.» Conserva el tratamiento al maestro y habla de su gente como columna.
 - **Peregrina de la tercera fila** (cap-31) «—¿Y con dos dedos? Como el maestro.»
 - **Gastón** (cap-31) «—Primera vez en veinte años que mido algo con público —dijo Gastón, por la gata—. Y el pronóstico para mañana está quieto como un domingo.» / «—Cada segundo, toda la noche, con la hora. Si mañana se mueve algo en esa playa, queda acá.» Más breve que en su voz de origen. Mantiene el humor y la precisión de la medición.
-- **Tomás** (cap-31) «—¿Y quién le va a decir dónde cae a pique la costa, usted?» / «—Al tiro». El saber práctico y el habla de origen se sostienen.
+- **Tomás** (cap-31) «—¿Y quién le va a decir dónde cae a pique la costa? ¿Usted?» / «—Al tiro». El saber práctico y el habla de origen se sostienen.
 - **El vecino** (cap-31) «Bajó a La Villa después de comer» / «—Yo de acá no me muevo. Tengo el único teléfono de la costa y una gata que no es mía.»
 - **Dekker** (cap-31) «—La bola queda en el aire mientras tengo la mano sobre Z —leyó Dekker.» / «Hasta ahí llegan los vehículos de fondo de la empresa. Debajo de las boyas, no.» Traduce por partes y anota al oír la lectura de Lucía, como en su voz de origen.
 - **Valeria** (cap-31) «—Ahora tiene fecha —dijo.» / «—La orden de la contingencia la da el jefe en el lugar —dijo la teniente—. Por procedimiento.» Conserva el registro de procedimiento.
@@ -154,7 +154,7 @@ Las voces de origen están en `biblia/personajes.md`. Las líneas de capítulos 
 | R-11 Lucía y Gastón | Ella pregunta cómo registrará la estación. Él se queda a cargo y le presta el auto | 0 |
 | R-12 Pedro y Valeria | Coinciden en el ahumadero, sin intercambio en página | 3 |
 | R-13 Lucía y Dekker | Hacen el cotejo de Richter y Pfister. A la sonda que trae Lucía, Dekker le suma las profundidades | 0 |
-| R-14 Lucía y Nadia (y Julián) | La confesión de la senda cambia el trato. Nadia se queda por el suero y sostiene sus condiciones | 0 |
+| R-14 Lucía y Nadia (y Julián) | En el ahumadero, Lucía le cuenta a Nadia lo que habló con Julián en la senda. Nadia se queda por el suero y fija sus condiciones | 0 |
 | R-15 Lucía e Ismael | Ismael le recuerda la pregunta de Julián. Lucía asume decir la verdad. Él acepta ser testigo | 0 |
 | R-16 Javier y Rosa (y Pedro) | El último avance sigue en cap-28 | 3 |
 | R-17 Lucía e Ibarra | El guante queda como rastro de la escalera | 9 (**alerta**) |
@@ -181,6 +181,9 @@ Lucía lleva la iniciativa. Prepara la atención con Nadia, dice lo de Julián, 
 - **Funes** dice en voz alta que la gente quedaría de colchón. Anuncia el desvío y se va con sus hombres, por fuera del acuerdo con Ismael.
 - **Tomás** insiste en llevarlos y pone en juego su conocimiento de la costa. Lucía acepta el cruce con él al timón.
 - **Medina** muestra el recorrido de una posible caída y dice quién ordena la contingencia. Su advertencia obliga al grupo a despejar la franja.
+- **Facundo** advierte que las mantas son pocas y pregunta hasta dónde puede llegar lo que rueda. Su pregunta obliga a Lucía a admitir el riesgo para toda la playa.
+- **Gastón** se compromete a dejar registro aun si la noche resulta quieta. Se queda con la estación y le presta el auto a Lucía.
+- **El vecino** se compromete a quedarse junto al fijo para dar aviso si ve la señal.
 
 ## Última aparición
 
@@ -194,7 +197,7 @@ Lucía lleva la iniciativa. Prepara la atención con Nadia, dice lo de Julián, 
 | Olaciregui | cap-30 en escena. cap-31, nombrado por Lucía y Pedro |
 | Caroline | cap-29 en su pregunta por correo. cap-31, mencionada por Lucía |
 | Ibarra, Glenn Hollis | cap-30 en escena. En cap-31 vuelve, en el relato de Lucía, la sonda de Wade |
-| Osvaldo Kreimer, Raúl Etchart, Julián Acosta | cap-31, por el recuerdo de la llamada, el cronómetro y la confesión de la senda |
+| Osvaldo Kreimer, Raúl Etchart, Julián Acosta | cap-31, por el recuerdo de la llamada, el cronómetro y la confesión a Nadia sobre la senda |
 | Javier Freire | cap-30, aludido por Olaciregui y Pedro. cap-28 en escena |
 | Rosa, Basualdo | cap-28 |
 | Susana | cap-29, el patio y el garaje |
@@ -214,9 +217,10 @@ Lucía lleva la iniciativa. Prepara la atención con Nadia, dice lo de Julián, 
 | Casco y galería | cap-22, última vista directa del casco. cap-31, preparación de la extracción |
 | Astilla de Javier | cap-29, con la taza |
 | S-114 | Su sobre queda registrado por última vez en cap-29 |
+| S-114-B | cap-05, último tercio disuelto |
 | Bitácora de Dalldorf | cap-28 en escena. La última hoja aparece en el epígrafe de cap-30 |
 | Sobre de la cámara de frío | Su entrega se aclara en cap-31 por boca de Pedro |
-| Reloj de bolsillo de Anselmo, caja del reloj de pared y prismáticos | cap-30 |
+| Reloj de bolsillo de Anselmo, péndulo torcido del reloj de pared y prismáticos | cap-30 |
 | Lanchas de Wade, lancha gris de la Custodia | cap-30 a la vista. En cap-31 se refiere la sonda de una lancha de Wade |
 | Hoja de Capilla, carpeta de 1997, cuadernos de Raúl y pendrive de Medina | cap-29, con el pendrive aludido. En cap-31 Medina trae el plan impreso |
 | Carbónicas de MARINO y nota *Considerable baggage* | cap-30 en la prensa. Las carbónicas se ven en cap-29 |
@@ -236,15 +240,16 @@ Lucía lleva la iniciativa. Prepara la atención con Nadia, dice lo de Julián, 
 
 - **A-18. Wade (P-088).** La pregunta por las boyas, la sonda junto a la playa y el alcance de los vehículos sostienen la hipótesis de Lucía. El acuerdo de junio, la explicación de dónde querría hundirlo cada uno y la decisión de levantarlo quedan entre bambalinas. Si una ficha o foto posterior los da como saber adquirido aquí, el punto de partida es «¿playa?». Pedro llega después de la conversación. La fila del 26/6 de la cronología da el trato por contado en cap-31. El glosario de la fosa todavía atribuye a Dekker una frase que salió.
 - **A-19. Retén y ahumadero (P-055).** La jueza cierra el Brazo. El retén retiene los autos con armas y revisa los colectivos. Ismael espera las camionetas de Funes. Los choferes sin horas de descanso salen de la causa de la demora. El paso se autoriza hasta el estacionamiento, con la condición que lee el jefe. La apertura del ahumadero queda sin hora fijada en página. Las filas del 21/7 de la cronología aún llevan la hora y la causa anteriores.
-- **A-20. Richter (P-032, P-033, P-179, P-182 y P-184).** La hoja once fecha el cese de los efectos el 28 de agosto y contiene la anotación del muelle en otra tinta. Dekker sigue leyendo esa misma hoja. Entre las dos horas al margen falta la tarde, con los relojes de acuerdo. R19 queda en la frase de Lucía «Aquieta lo que alguien ve». La ficha y `biblia/sistema.md` todavía remiten a pruebas explícitas con animales o aparatos en esta escena. Los ensayos de cap-09 y cap-12 sostienen esa regla de cara al clímax.
+- **A-20. Richter (P-032, P-033, P-175, P-179, P-182 y P-184).** La hoja once fecha el cese de los efectos el 28 de agosto y contiene la anotación del muelle en otra tinta. Entre las dos horas al margen falta la tarde, con los relojes de acuerdo. Para R19, el saber que Dekker se lleva al clímax abarca vista, oído y tacto. Lucía dice «—Aquieta lo que uno tiene presente —dijo Lucía—. Lo que ve, lo que oye, lo que toca. Nada más.» La ficha y `biblia/sistema.md` todavía remiten a pruebas explícitas con animales o aparatos en esta escena. Los ensayos de cap-09 y cap-12 sostienen esa parte de la regla.
 - **A-21. Geografía de cap-32 (P-068, P-092 y P-503).** La lancha mide el doble que el bote de remos y es la que sale por agua. El fijo sigue a cargo del vecino. La franja vacía va del pie de la rampa al agua, con la mitad de los peregrinos a cada lado. Esa distribución coincide con cap-32. El malacate sigue en los pasajes de cap-28 y cap-30. El plan que despliega Medina aquí nombra la rampa y las eslingas.
-- **A-22. Formas que pueden arrastrarse.** El cierre es la réplica de Pedro y la ficha todavía describe el gesto de apagar la luz. Lucía resume ante Nadia la conversación de la senda y conserva el precio en su réplica. En el retén Ismael le recuerda la autoría de la pregunta. Para las voces de Gastón y del vecino, quedan el registro por segundo y la señal de tres linternas seguidas.
+- **A-22. Formas que pueden arrastrarse.** El cierre es la réplica de Pedro y la ficha todavía describe el gesto de apagar la luz. En el retén Ismael le recuerda a Lucía la autoría de la pregunta. Para las voces quedan el registro por segundo de Gastón, la señal de tres linternas seguidas al vecino y la pregunta de Tomás «—¿Y quién le va a decir dónde cae a pique la costa? ¿Usted?»
 - **A-23. Llegada de Gendarmería (P-067).** Pedro anuncia «Gendarmería baja el jueves al alba.». Es el jueves 23 de julio y coincide con la llegada con luz en cap-34. Las diez son el plazo del reconocimiento. El aviso de la víspera en la cronología todavía transcribe la frase sin el día.
 - **A-24. La promesa grabada (P-050 y P-072).** Toda la escena se ve desde Lucía. Malena mira primero el teléfono apagado y después a Medina, y lo prende para grabar. Si se retoma lo que Malena sabe del monitoreo, viene de cap-27. La promesa ante el teléfono sigue en página.
+- **A-25. Arrastres en la foto de cap-32.** En R-14, Lucía le confiesa a Nadia lo de Julián en el ahumadero. La conversación con Julián fue en la senda. H-14 lleva cuatro capítulos sin moverse al cierre de cap-31, desde el epígrafe de cap-27. En cap-32 corresponde contar cinco.
 
 **Pendientes de los recierres anteriores.** En cap-32 Pedro entra al agua y en cap-33 Lucía entra primera de su relevo (A-3). La condición de que nadie pida y la toma del pulso siguen planteadas. El pedido colectivo en cap-33 deja pendiente el costo de romperlas (A-4). La frase sobre que nadie dispara expresa la apuesta de Lucía. Cap-32 la desmiente con lo que sucede en la playa (A-6). En el pago de P-184 Lucía reconoce al viejo y al muchacho. Sus nombres quedan fuera de lo que ella sabe aquí (A-7). P-181 sigue cumplida por la decisión del 23/11.
 
-**Ledger.** P-072, P-503 y P-504 conservan sus nueve anclas literales. En las notas de P-033, P-050, P-067 y P-184 quedan las citas vigentes del cese de los efectos, la grabación y el anuncio del jueves. Se mantienen los pagos de RV-09 y del nombre de Olaciregui. El progreso de P-088 queda en la hipótesis de la playa.
+**Ledger.** P-072, P-503 y P-504 conservan sus nueve anclas literales. P-175 recoge la frase gamma de Lucía al desarmar la anulación de la inercia para Dekker. Se mantienen los pagos de RV-09 y del nombre de Olaciregui. El progreso de P-088 queda en la hipótesis de la playa.
 
 ## Para el próximo capítulo
 

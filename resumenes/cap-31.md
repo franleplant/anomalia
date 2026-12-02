@@ -4,21 +4,21 @@
 
 ## Qué pasa
 
-Lucía cuenta 264 mantas. Nadia le explica el riesgo del agua a cinco grados y del frío en la nieve para los idos. Facundo aporta cartones para aislarlos. Nadia se entera de que Julián aprendió de Lucía el precio de pedir todo. Se queda por el suero y exige que nadie toque ni pida. Lucía se ofrece a entrar primera si hace falta. Nadia le tomará el pulso antes y después.
+Lucía cuenta 264 mantas. Nadia advierte del frío y Facundo trae cartones para aislar a los idos. Nadia se entera de que Lucía le enseñó a Julián lo de pedir todo y le dijo el precio. Se queda por el suero y exige que nadie toque ni pida. Si alguien debe entrar al agua, Lucía irá primera y Nadia le tomará el pulso.
 
-En el retén, Lucía pide que los peregrinos se sienten a ambos lados del pie de la rampa para demorar la carga hasta las diez del jueves. Ismael acepta llevar testigos. Funes anuncia un desvío hacia la 231 y se va con dos camionetas. Al oír que la nave no se lleva a nadie, dos peregrinos bajan. El retén habilita los colectivos hasta la senda, sin camionetas ni armas.
+Ismael acepta llevar testigos a ambos lados de la rampa para demorar la carga hasta el jueves a las diez, cuando llega la jueza. Funes anuncia un desvío hacia la 231 y se va con dos camionetas. Lucía dice en el primer colectivo que la nave no se lleva a nadie. Dos muchachos se bajan. El retén habilita el paso hasta el estacionamiento de la senda, sin camionetas ni armas.
 
-Gastón instala la estación magnética en lo del vecino, con registro por segundo. Tres linternas seguidas serán la señal para que el vecino llame a la comisaría y a Prefectura. Tomás convence a Lucía de que lo deje pilotear.
+Gastón instala la estación magnética, con registro por segundo. Tres linternas seguidas indicarán al vecino que llame a la comisaría y a Prefectura. Tomás convence a Lucía de que le confíe el cruce.
 
-Dekker traduce las notas de Richter y vincula Z con Pfister. El efecto cesó el 28 de agosto de 1952. Dos hombres bajaron algo al agua. Lucía reconoce al viejo y al muchacho. Dekker se entera del sondeo y muestra dónde alcanzan los vehículos de fondo. Lucía anota su hipótesis sobre la playa. Raya la franja de caída y apuesta a que Olaciregui se contenga ante testigos y una cámara.
+De noche, Dekker traduce las notas de Richter, vincula Z con Pfister y fecha el cese de los efectos el 28 de agosto de 1952. Lucía explica que Z aquieta lo que uno tiene presente por la vista, el oído o el tacto. Reconoce al viejo y al muchacho en los hombres del muelle. El sondeo y las cotas apuntan a la playa. Medina señala la posible caída del casco. Lucía raya la franja y apuesta a que Olaciregui se contenga ante testigos y una cámara.
 
-Pedro anuncia que Gendarmería baja el jueves al alba. Malena graba su promesa de no tocar el casco. A solas, Lucía le explica la señal de las velas. Él revela quién le dio el sobre y ella enlaza a Olaciregui con el Ernesto de la llamada de Kreimer.
+Pedro anuncia que Gendarmería baja el jueves al alba. Malena graba su promesa de no tocar el casco. A solas, Lucía le explica qué señalan las velas. Pedro dice que el sobre vino de Olaciregui. Lucía lo enlaza con el Ernesto de la llamada de Kreimer.
 
 **Apertura** en imagen quieta. **Cierre** en réplica sin respuesta. Última oración «—Alguien tiene que quedarse de guardia —dijo Pedro.»
 
 ## Imágenes ya usadas: no repetir
 
 - Mantas en filas de doce, pulgar lejos del botón, suero contra la panza.
-- Cartón «DESCENSO», túnica al viento, sopa de sobre.
-- La Chola en la ventana, humo azul en el tacho, bujía a contraluz.
-- Letra en cuadrados, planilla contra pantalla, grafito brillante, teléfono de cara al padre.
+- Cartón «DESCENSO», túnica al viento, sopa de sobre, mate en la nieve.
+- La Chola en la ventana, humo azul, bujía contra la luz.
+- Letra deshecha en cuadrados, planilla contra pantalla, grafito brillante, teléfono de cara al padre.

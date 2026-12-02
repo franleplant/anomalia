@@ -216,7 +216,7 @@ Lucía arrimó la planilla al teléfono, hasta que el borde del papel tocó la p
 
 —Pfister escribe *Aufhebung der Trägheit* —dijo Dekker—. Anulación de la inercia. Con esa palabra la empresa compró el proyecto. —Pasó de foto—. Y él, en la hoja once: *Z hat nie etwas gestoßen*. Z nunca empujó nada.
 
-—Aquieta lo que alguien ve —dijo Lucía—. Nada más.
+—Aquieta lo que uno tiene presente —dijo Lucía—. Lo que ve, lo que oye, lo que toca. Nada más.
 
 —¿Y la inercia?
 
