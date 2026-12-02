@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-25
 
-Recierre sobre el texto vigente de La cámara de frío, v25. POV Lucía Etchart. Lunes 6 de julio de 2026, en el ahumadero de Colonia Suiza y en la ruta hacia Dina Huapi. Incluye el epígrafe de Dalldorf del 28 de junio. La astilla queda fuera de escena. La acción del presente transcurre sin uso del objeto ni tiempo perdido.
+Recierre de la gamma sobre la v29 de La cámara de frío. POV de Lucía Etchart. Lunes 6 de julio de 2026, en el ahumadero de Colonia Suiza y en la ruta hacia Dina Huapi. Incluye el epígrafe de Dalldorf del 28 de junio. La astilla queda fuera de escena y en el presente no hay tiempo perdido.
 
 ## Hilos
 
@@ -11,7 +11,7 @@ Recierre sobre el texto vigente de La cámara de frío, v25. POV Lucía Etchart.
 | H-03 El topo | RV-05 en voz alta. Pedro le confirma a Lucía que Kreimer recibió el sobre de diciembre de 1997. Ella admite que lo sospechaba y cuenta lo del acceso de abril con su usuario, la contraseña que Kreimer le gestionó y lo que sabía en mayo sobre los portales. Pedro se reserva el nombre del jefe que lo mandó | 0 |
 | H-04 La galería y Tomás | Tomás sigue en La Villa, con fiebre. La galería queda fuera de escena | 2 |
 | H-05 La Custodia y la extracción | Pedro llama desde un teléfono prestado. El suyo sigue apagado desde cap-24 | 1 |
-| H-06 Wade Meridian | Dekker deserta con el protocolo. Su teléfono de la empresa pasa la noche encendido en el patio (P-195). Él pagó vuelo y auto, y Lucía ve un posible rastro en el contrato de alquiler | 0 |
+| H-06 Wade Meridian | Dekker deserta con el protocolo. Su teléfono de la empresa pasa la noche encendido en el patio y muestra una llamada perdida de un número sin nombre. Lucía lo apaga y se lo queda. Lo guarda en el horno apagado y Gastón advierte que el horno puede fallar (P-195). Lucía ve otro posible rastro en el contrato de alquiler | 0 |
 | H-07 El Umbral | Sigue el anuncio del descenso y el video de cap-23 | 2 |
 | H-08 La cortina de Hitler | Sigue en segundo plano | 5 (**alerta**) |
 | H-09 Raúl y 2003 | Pedro recuerda lo que Lucía vio de Raúl en el laboratorio una noche de 1997 y vincula por el año el recuerdo y la entrega. Lucía refiere el mote que le quedó a su padre y dice que también se guardó la pregunta por él (P-519). 2003 sigue reservado | 0 (tenue) |
@@ -27,7 +27,7 @@ Recierre sobre el texto vigente de La cámara de frío, v25. POV Lucía Etchart.
 
 | facción | qué hizo según el texto | cronología entre bambalinas | capítulos sin actuar en escena |
 |---|---|---|---|
-| La Custodia | Pedro cuenta la orden de su antiguo jefe. En el presente llama desde el teléfono de un remisero | El lote sigue con seguridad y papeles a mano. La Custodia sabe del viaje por la caja y desconoce las hojas | 2 |
+| La Custodia | La orden del antiguo jefe aparece en el relato de Pedro. En el presente, Pedro usa un teléfono prestado para avisar que llega | El lote sigue con seguridad y papeles a mano. La Custodia sabe del viaje por la caja y desconoce las hojas | 2 |
 | Wade Meridian y Fundación Pfister | Se ve la llamada perdida de un número sin nombre en el teléfono de la empresa. Por Dekker se conoce la deserción | Hollis está en La Angostura. El teléfono de la empresa abre el rastro hasta el ahumadero (P-195, cap-26) | 2 (llamada sin atribuir) |
 | Comunidad del Umbral | Fuera de escena | Prepara la caravana que anunció Ismael. Funes se arma | 2 |
 | CNEA (Gerencia) | Kreimer aparece en el relato de Pedro y en los recuerdos de Lucía | Sigue la causa con indagatoria (P-509) | 3 (**alerta**) |
@@ -91,8 +91,8 @@ Las muestras de origen están en `biblia/personajes.md`. Las voces anteriores si
 
 - **Lucía** (cap-25). «—Saben dónde estuvo un teléfono —dijo Lucía.» / «—Lo sabía en mayo.» La distinción precisa y la frase corta sostienen su voz.
 - **Pedro** (cap-25). «—Necesito un lugar con puerta —dijo.» / «—Yo tampoco pregunté —dijo Pedro.» Pedido concreto y admisión breve. Mantiene el usted con Lucía.
-- **Owen Dekker** (cap-25). «—Es muy temprano, lo sé —dijo.» / «Si se lo digo acá y usted me manda de vuelta al aeropuerto, no me queda nada.» La cortesía inicial, la búsqueda de palabras y el apunte en el cuaderno sostienen su voz.
-- **Gastón** (cap-25). «—Si es de los nuevos, el horno no te garantiza nada —dijo Gastón—, en Hermanus tuvimos uno que mandaba la posición desde adentro de una caja de herramientas.» / «—Lugar a solas en esta casa hay uno solo, y es una heladera —dijo Gastón.» Conserva la advertencia técnica y el remate seco.
+- **Owen Dekker** (cap-25). «—Es muy temprano, lo sé —dijo.» / «Si se lo digo acá y usted me manda de vuelta al aeropuerto, no me queda nada.» La cortesía, la búsqueda de palabras y el apunte en el cuaderno sostienen su voz. La disculpa explícita de la apertura quedó reducida a una fórmula de cortesía.
+- **Gastón** (cap-25). «—Si es de los nuevos, el horno no te garantiza nada —dijo Gastón, que cebaba el primer mate.» / «—Lugar a solas en esta casa hay uno solo, y es una heladera —dijo Gastón.» La advertencia técnica se acorta con respecto a sus explicaciones habituales. El humor sigue en la réplica sobre la heladera.
 - **Facundo** (cap-25). «—En mi patio no se congela nadie —dijo—, y menos uno que no conozco.» La frase de hospitalidad va con el gesto del termo.
 - **Dalldorf** (epígrafe de cap-25). «Desde la torre se tiró al agua por babor.» / «Yo le había dado paso en la escala.» El dato de maniobra y la responsabilidad asentada en el mismo registro.
 
@@ -101,7 +101,7 @@ Las muestras de origen están en `biblia/personajes.md`. Las voces anteriores si
 | motivo | dónde apareció | estado |
 |---|---|---|
 | testigo | Pedro oye la cuenta de Lucía. El nombre a máquina sobre su firma sostiene el relato del sobre | Se carga |
-| grabación | Dekker escribe al oír la descripción de la 17. La llamada perdida queda en la pantalla y Gastón evoca un aparato que seguía dando posición | Se carga |
+| grabación | Dekker anota una línea al oír la descripción de la 17. La llamada perdida queda registrada en la pantalla. Lucía considera qué rastro dejaría el contrato del auto | Se carga |
 | memoria | La contraseña que Lucía nunca cambió, el despacho de la tesis y la noche de Raúl en el laboratorio que Pedro recuerda por ella | Se carga |
 | silencio | Dekker guarda el nombre. Pedro calla al jefe. Lucía habla de mayo y se va sin volver a hablarle a Pedro, con el teléfono apagado | Se carga |
 | guardia | La palanca que Pedro prueba antes de cerrar es un gesto de oficio. La guardia como motivo descansa | Descansa |
@@ -110,7 +110,7 @@ Las muestras de origen están en `biblia/personajes.md`. Las voces anteriores si
 
 **Detalles de lugar ya usados**
 
-- **Ahumadero.** Ventana de la cocina, patio de ripio, parabrisas escarchado, horno apagado y bandeja del medio, pinza de la trucha y mate. Clavo de las llaves junto a la heladera, figura impresa con imán de pizzería, cama sin usar en el galpón.
+- **Ahumadero.** Ventana de la cocina, patio de ripio, parabrisas escarchado, horno apagado, pinza de las espinas y primer mate. Termo por la ventanilla a medio bajar, clavo de las llaves junto a la heladera, figura impresa con imán de pizzería y cama sin usar en el galpón.
 - **Cámara de frío.** Puerta de chapa con palanca interior y pestillo, dos hileras de truchas de gancho por la cabeza, brillo del oreado, mesa de acero, evaporador en la pared del fondo, radio y voz de Gastón al otro lado, aliento blanco hacia el techo.
 - **Despacho recordado.** Ventana al lago, silla de las visitas más baja, tesis corregida en birome roja.
 - **Auto y ruta.** Humo de leña de manzano, Bustillo hacia el este, semáforo del centro y bocinazos, costanera, ruta 40, recta de la estepa y temblor del volante.
@@ -129,7 +129,7 @@ Las muestras de origen están en `biblia/personajes.md`. Las voces anteriores si
 | R-08 Lucía y Tomás | Sigue la escena de la fiebre y la cuenta en voz alta | 2 |
 | R-09 Pedro y Tomás | Sigue entre ellos el dato de la estufa | 2 |
 | R-10 Tomás y Olaciregui | Sin beat | 3 |
-| R-11 Lucía y Gastón | Él advierte por qué el horno puede fallar. Después permanece en la cocina y Pedro señala su presencia para mantener la conversación dentro de la cámara | 0 |
+| R-11 Lucía y Gastón | Él le advierte que el horno puede fallar y le pasa la llamada de Pedro. Durante la confesión permanece en la cocina. Su presencia hace que Lucía acepte quedarse en la cámara | 0 |
 | R-12 Pedro y Valeria | Sin beat | 5 (**alerta**) |
 | R-13 Lucía y Dekker | Él trae el protocolo y retiene el nombre. Ella se queda con el teléfono de la empresa, le pide que espere y confirma que debe quedarse | 0 |
 | R-14 Lucía y Nadia (y Julián) | Silencio declarado hasta cap-30 | 3 (declarado) |
@@ -154,7 +154,7 @@ Lucía apaga el teléfono de la empresa, decide a quién escuchar primero, respo
 - **Lucía** admite ante Pedro que sospechaba del destinatario, dice lo que sabía desde mayo de los portales y reconoce qué preguntas se guardó. Deja las hojas atrás y se va sin llamar a Kreimer. La salida prolonga su silencio con Pedro.
 - **Pedro** cuenta su participación en el traslado y deja fuera a Olaciregui. Expone lo que hizo y se queda con una parte de la confesión pendiente.
 - **Dekker** describe cómo se fue con el protocolo y se reserva el nombre de la 17. Espera en el auto a que Lucía lo reciba.
-- **Gastón** da la advertencia completa sobre el teléfono. Su lugar en la cocina lo deja fuera de la conversación sobre el sobre. **Facundo** ofrece café al desconocido y da las llaves sin pedirle explicaciones a Lucía.
+- **Gastón** advierte que el horno puede fallar y le transmite la llamada de Pedro a Lucía. Su lugar en la cocina lo deja fuera de la conversación sobre el sobre. **Facundo** justifica que le lleve café al desconocido y da las llaves sin pedirle explicaciones a Lucía.
 
 ## Última aparición
 
@@ -168,12 +168,14 @@ Lucía apaga el teléfono de la empresa, decide a quién escuchar primero, respo
 | Kreimer | cap-25, en la confesión y el recuerdo del despacho. En escena, cap-15 |
 | Caroline Pfister | cap-25, al presentar a Dekker. En escena, cap-20 |
 | Olaciregui | cap-25, aludido como el jefe de Pedro. Nombrado en cap-24 |
-| Raúl Etchart | cap-25, recordado por Lucía y Pedro. En la experiencia que Lucía cuenta, cap-23 |
+| Raúl Etchart | cap-25, recordado por Lucía y Pedro. Lucía cuenta lo que vio de él en cap-23 |
 | El Doktor y Dalldorf | epígrafe de cap-25 |
 | Javier, Rosa y Los Tilos | cap-24. El cuaderno de Rosa y el manual vacío quedaron allí |
 | Malena, Tomás, la Chola y el vecino | cap-23, La Villa y el Brazo |
 | Hollis | cap-23, El Cruce |
-| Nadia, Ismael y Funes | cap-23, por mensaje y video. Para las apariciones en escena, ver cap-24 |
+| Nadia | cap-23, por mensaje. El último mensaje completo está en cap-22 |
+| Ismael y Funes | cap-23, en el video. En escena, cap-19 |
+| Ibarra, Valeria y Basualdo | Ibarra figura en la planificación como el hombre de los guantes de cap-23. Valeria en escena en cap-20 y Basualdo en cap-18 |
 | Astilla y pañuelo de Javier | cap-22 en escena. Pedro recuerda el pañuelo en cap-24. La astilla sigue con Lucía |
 | Cronómetro de Raúl y planilla | cap-22, cronómetro. cap-23, planilla con el apellido de Kreimer |
 | S-114 y S-114-B | S-114 en depósito judicial desde cap-10. El informe de Constituyentes sobre S-114-B llega en cap-05 |
@@ -181,8 +183,8 @@ Lucía apaga el teléfono de la empresa, decide a quién escuchar primero, respo
 | Hojas de la bitácora y repasador | cap-25, cerrados sobre el acero de la cámara de frío |
 | Recibo de 1945 | cap-24, doblado en la campera de Pedro |
 | Protocolo, cuaderno de tapa dura y lapicera de Dekker | cap-25, con Dekker en el auto alquilado |
-| Teléfono de la empresa de Dekker | cap-25, apagado en la bandeja del medio del horno apagado |
-| Teléfono personal de Dekker y tarjeta | cap-25, él conserva el aparato y la tarjeta aparte |
+| Teléfono de la empresa de Dekker | cap-25, apagado dentro del horno de la cocina |
+| Teléfono personal de Dekker y tarjeta | cap-25, Lucía saca la tarjeta con un clip y le devuelve el aparato. El paradero de la tarjeta queda abierto |
 | Teléfono de Lucía | cap-25, apagado en la consola del auto de Facundo |
 | Teléfono de Gastón | cap-25, en la cocina |
 | Teléfono de Pedro | cap-24, apagado en el bolsillo |
@@ -191,7 +193,7 @@ Lucía apaga el teléfono de la empresa, decide a quién escuchar primero, respo
 | Casco y cámara de la galería | cap-22 en escena, mencionados en cap-23 |
 | Ahumadero, patio, cámara de frío, Bustillo, costanera y 40 | cap-25 |
 
-Capítulos desde el último respiro: 1. El último fue el sueño de Javier y el caldo en cap-24.
+Ha pasado un capítulo desde el último respiro, el sueño de Javier y el caldo en cap-24.
 
 ## Apertura y cierre
 
@@ -203,14 +205,14 @@ Capítulos desde el último respiro: 1. El último fue el sueño de Javier y el 
 - **A-1. La entrega de 1997.** La ficha de cap-25 todavía parte de que Lucía sabía el apellido del destinatario y de que Pedro hace coincidir las fechas. Lucía dice «—Lo sospechaba —dijo Lucía.» y Pedro liga la entrega con la noche del laboratorio por el año: «—El mismo año.» La confesión de cap-31 completa el nombre de quien dio la orden.
 - **A-2. La lámina en la foto de cap-26.** La fila de S-114 todavía atribuye una evocación a cap-25. La conversación de la cámara menciona la caja. La lámina sigue en depósito judicial.
 - **A-3. El nombre de la 17 en la ficha de cap-26.** MEDIA-4 parte de que Lucía pasó el día sin preguntar. Ella pregunta en el patio «—¿Cómo se llama?» y Dekker le niega el nombre allí. La lectura de cap-26 recoge la pregunta pendiente.
-- **A-4. El eco de cap-29.** La ficha y RV-08 lo remiten a una fórmula anterior de la cámara. El anuncio ahora se oye en la llamada: «Antes de dársela le tengo que hablar. A solas.» En la cámara queda «Antes, esto.»
-- **A-5. La primera escena en la ficha y en la cronología.** Quedan allí la disculpa anterior de Dekker y, en `biblia/cronologia.md`, el corte de Gastón. La apertura vigente es «—Es muy temprano, lo sé —dijo.» y Gastón termina su ejemplo de Hermanus.
+- **A-4. El eco de cap-29.** La ficha y RV-08 lo remiten a una fórmula anterior de la cámara. En la llamada Pedro dice «Antes de dársela le tengo que hablar. A solas.» En la cámara queda «Antes, esto.»
+- **A-5. La primera escena en la ficha, la cronología y el glosario.** La ficha y `biblia/cronologia.md` conservan la disculpa anterior de Dekker. La apertura vigente es «—Es muy temprano, lo sé —dijo.» La cronología todavía da por explícita la tarjeta integrada del teléfono de empresa y pone la del personal en la palma de Dekker. El glosario conserva la explicación en inglés y atribuye al capítulo una anécdota de Gastón que salió de la gamma. Ahora Lucía retiene el de la empresa tras ver el costado liso y devuelve el personal después de sacarle la tarjeta. Gastón advierte que el horno puede fallar y su intervención termina ahí.
 - **A-6. Ubicación del Doktor, pendiente anterior.** El epígrafe registra 26°14′S. La mención de que eso ocurre cerca del ecuador sigue pendiente de alineación en `biblia/personajes.md`, `biblia/historia-secreta.md` y `decisiones.md` (2026-11-02), según A-1 de `epigrafes/parte-4-continuidad.md`.
 
 ## Para el próximo capítulo
 
-- Lucía va sola hacia Dina Huapi en el auto de Facundo. Lleva la llave de cinta verde suelta en el asiento y el teléfono apagado en la consola. La siembra P-519 queda en las preguntas que se guardó en mayo. Las dos anclas de P-195 siguen en la escena del patio. El contrato de alquiler solo permitiría seguirle el rastro a Dekker si alguien consiguiera sus datos. La llamada perdida queda sin atribuir.
+- Lucía va sola hacia Dina Huapi en el auto de Facundo. Lleva la llave de cinta verde suelta en el asiento y el teléfono apagado en la consola. La siembra P-519 queda en las preguntas que se guardó en mayo. P-195 se sostiene en el teléfono encendido y en la cláusula que muestra a Lucía quedándoselo. El contrato de alquiler podría dejar rastro si alguien consigue sus datos. La llamada perdida queda sin atribuir.
 - Lucía sabe que Kreimer recibió el sobre, que Javier guardó las hojas en alemán y que Dekker reconoció a la 17. Tiene pendiente el nombre de quien dio la orden, el contenido de las hojas y el nombre de la 17.
-- Pedro sabe de la caja por lo que Lucía le dice, del acceso de abril con el usuario de ella, de la intervención de Kreimer en los portales y de la frase de Dina Huapi. Las hojas quedan sobre el acero. En el ahumadero siguen Gastón, Facundo y Dekker con el protocolo. El teléfono de la empresa está apagado en el horno.
+- Pedro oye a Lucía mencionar la caja. Ya sabe del acceso de abril con el usuario de ella, de la intervención de Kreimer en los portales y de la frase de Dina Huapi. Las hojas quedan sobre el acero. En el ahumadero siguen Gastón, Facundo y Dekker con el protocolo. El teléfono de la empresa está apagado en el horno.
 - P-014 y P-164 cerradas por decisión. P-104 se paga en sustancia por la contraseña. P-016 se cobra en escena en cap-26, cuando Lucía le da la palabra a Gastón.
 - El Doktor ya falta a bordo en el epígrafe que sigue. En el ahumadero quedan por usar la mesa larga y el trabajo compartido. Quedan en alerta H-08, H-14, R-12, R-18 y la Gerencia.

@@ -16,7 +16,7 @@ Era Owen Dekker, el físico de Caroline Pfister que en Capilla había dejado de 
 
 —Yo. Con mi tarjeta. El auto también.
 
-Lucía pensó en el contrato del auto, con la patente y el nombre de él. Si alguien conseguía esos datos, podía seguirle el rastro. Dekker también miró la patente.
+Dekker miró la patente. Lucía pensó en el contrato del auto, con la patente y el nombre de él. Si alguien conseguía esos datos, podía seguirle el rastro.
 
 —Le escribí por la diecisiete.
 
@@ -32,29 +32,23 @@ Dekker abrió el cuaderno sobre la carpeta, escribió una línea corta con la la
 
 —Voy a necesitar el protocolo. —Lucía extendió la mano—. Deme los teléfonos.
 
-Sacó uno de cada bolsillo. El de la izquierda estaba apagado. El de la derecha lo retuvo contra la palma, con la pantalla encendida y una llamada perdida de un número sin nombre.
-
-—Es el de la empresa. Lo dejé prendido para que no sospechen.
+Dekker sacó uno de cada bolsillo. El de la izquierda estaba apagado. El de la derecha lo retuvo contra la palma, con la pantalla encendida y una llamada perdida de un número sin nombre. —Es el de la empresa. Lo dejé prendido para que no sospechen.
 
 —Se fue el domingo con el protocolo de la familia. Ya sospechan.
 
-Lucía lo apagó. Con la punta de un clip de la carpeta abrió la bandeja del personal y le puso la tarjeta a Dekker en la palma. El de la empresa tenía el costado liso.
+Lucía lo apagó. Le sacó la tarjeta al personal con un clip de la carpeta y se lo devolvió; el de la empresa tenía el costado liso, y se lo quedó. —Espere en el auto.
 
-—*Embedded* —dijo Dekker—. Ese no tiene para sacar.
+Desde la ventana de la cocina lo vio subir al auto. Metió el teléfono en el horno apagado y cerró.
 
-Le devolvió el suyo y se guardó el otro en el bolsillo. —Espere en el auto.
+—Si es de los nuevos, el horno no te garantiza nada —dijo Gastón, que cebaba el primer mate.
 
-Desde la ventana de la cocina lo vio subir y cerrar la puerta despacio. Facundo le sacaba las espinas a una trucha con una pinza, y Gastón cebaba el primer mate. Lucía abrió el horno apagado, metió el teléfono en la bandeja del medio y cerró.
+Facundo señaló la ventana con la pinza de las espinas. —¿Y este?
 
-—Si es de los nuevos, el horno no te garantiza nada —dijo Gastón—. En Hermanus tuvimos uno que mandaba la posición desde adentro de una caja de herramientas.
+—Que espere —dijo Lucía.
 
-—¿Y este? —dijo Facundo, y señaló la ventana con la pinza.
+A las nueve y pico Facundo llenó un termo de café. —En mi patio no se congela nadie —dijo—, y menos uno que no conozco.
 
-—Que espere.
-
-A las nueve y pico Facundo llenó un termo de café y se puso la campera encima del delantal. —En mi patio no se congela nadie —dijo—, y menos uno que no conozco. Lucía lo vio pasarle el termo por la ventanilla a medio bajar.
-
-A Pedro lo habían esperado el domingo hasta la madrugada, con la ruta helada y sin un aviso de ningún teléfono; Facundo había dejado una cama hecha en el galpón y a la mañana la encontró igual.
+Lucía lo vio pasarle el termo por la ventanilla a medio bajar. A Pedro lo habían esperado el domingo hasta la madrugada, con la ruta helada y sin un aviso de ningún teléfono; Facundo había dejado una cama hecha en el galpón y a la mañana la encontró igual.
 
 A media mañana Gastón atendió un número que no tenía agendado y le pasó el teléfono por encima de la mesa. —Para vos. El marino.
 
@@ -86,7 +80,7 @@ Pedro llegó pasado el mediodía, en un remís con el cartel de la agencia en el
 
 —¿Con teléfono?
 
-—Con dos. Uno venía apagado. El otro lo apagué yo y está en el horno.
+—Con dos. El que venía prendido está en el horno.
 
 —¿Cuánto tiempo estuvo prendido?
 
@@ -104,9 +98,7 @@ Pedro llegó pasado el mediodía, en un remís con el cartel de la agencia en el
 
 —De hablar con usted.
 
-Entró detrás de ella a la cocina y saludó a Gastón y a Facundo con la cabeza.
-
-—Necesito un lugar con puerta —dijo.
+Entró detrás de ella a la cocina y saludó a Gastón y a Facundo con la cabeza. —Necesito un lugar con puerta —dijo.
 
 Facundo le indicó con el mentón la puerta de chapa de la cámara de frío, y Lucía entró primero. Adentro colgaban dos hileras de truchas, de ganchos por la cabeza, con el brillo pegajoso del oreado. En el centro estaba la mesa de acero, y el ventilador del evaporador soplaba desde la pared del fondo.
 
@@ -164,9 +156,7 @@ Lucía apoyó las dos manos en el acero, al lado del repasador, sin tocarlo. El 
 
 Facundo se secó en el delantal, descolgó las llaves del clavo de al lado de la heladera, donde seguía la figura impresa con el imán de la pizzería, y se las dio sin preguntar. Gastón la vio pasar con el mate quieto a mitad de camino de la boca. Detrás de ella, la puerta de chapa se abrió con el chasquido del pestillo. Las hojas habían quedado sobre el acero, dentro del repasador.
 
-En el patio el sol ya llegaba a la mitad del ripio. Cuando la vio pasar, Dekker bajó la ventanilla un dedo.
-
-—Doctora. ¿Me quedo?
+En el patio el sol ya llegaba a la mitad del ripio. Cuando la vio pasar, Dekker bajó la ventanilla un dedo. —Doctora. ¿Me quedo?
 
 —Quédese.
 
