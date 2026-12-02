@@ -4,7 +4,7 @@ Pasadas las dos, Pedro tenía a un ausente agarrado por debajo de los brazos, co
 
 Había abierto los ojos pasada la medianoche en el cartón del primer fuego, con tres fogones donde antes había velas. El temblor le llegó después, y Nadia se lo cortó sin decir nada: una manta, otra encima y un termo entre las rodillas. Cuando pudo pararse, le llevó a Tomás otra manta del fogón. El viejo estaba de pie en la orilla, con los zapatos en el agua y la cara hacia la ladera, y la aceptó sin darse vuelta.
 
-—¿Y su hijo? —preguntó.
+—¿Y su padre? —preguntó.
 
 —Lo voy a ver los domingos. No sabe nada de esto.
 
@@ -30,7 +30,7 @@ Una le pegó en el hombro. Malena no se cayó. Quedó de pie, con la palma en el
 
 —¡Malena! ¡Malena!
 
-Tomás dio un paso hacia lo hondo. Se hundió hasta la cintura. Apoyó la palma en el casco. Miraba las piedras que caían sobre la gente de la playa, debajo de la ladera. Con la otra mano abrió el reloj de su padre por atrás, con la uña, y apretó el pulgar adentro, contra la máquina, hasta pararla.
+Tomás dio un paso hacia lo hondo. Se hundió hasta la cintura. Apoyó la palma en el casco, y el casco dejó de correrse. Miraba las piedras que caían sobre la gente de la playa, debajo de la ladera. Con la otra mano abrió el reloj de su padre por atrás, con la uña, y apretó el pulgar adentro, contra la máquina, hasta pararla.
 
 Las piedras se pararon.
 
@@ -316,7 +316,7 @@ Contó la noche desde que oscureció, con el nombre de quien había mandado segu
 
 —Ya termino.
 
-Pedro siguió con lo que él sabía de la orden de clausura de 1953, del croquis y de las tres cargas. Dijo que había visto los tres cajones del custodio de guantes de cuero y después su piedra vacía, y que había oído a alguien subir a oscuras antes de los tres golpes. Para él, las cargas las había hecho estallar ese hombre, el que ahora custodiaban dos gendarmes. Le repitió, con las mismas palabras, lo que Olaciregui le había anunciado en el muelle quemado de Tomás: «Si no se puede, lo cerramos con lo que haya adentro».
+Pedro siguió con lo que él sabía de la orden de clausura de 1953, del croquis y de las tres cargas. Dijo que había visto los tres cajones del custodio de guantes de cuero y después su piedra vacía, y que había oído a alguien subir a oscuras antes de los tres golpes. Para él, las cargas las había hecho estallar ese hombre, el que ahora custodiaban dos gendarmes. Le repitió, con las mismas palabras, lo que Olaciregui le había anunciado en el muelle quemado de Tomás: «Si no se puede, lo cerramos con lo que haya adentro». Le aclaró al oficial que eso lo había oído y que lo que seguía lo deducía él, y que lo firmaba igual.
 
 —Por orden del contraalmirante retirado Ernesto Olaciregui —dijo.
 
