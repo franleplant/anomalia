@@ -102,7 +102,7 @@ Lucía tenía la campera puesta. En el bolsillo, la llave de la cinta verde; cer
 
 Gastón levantó el dedo de la hoja.
 
-—Lo sé desde el 30 —dijo Lucía—. El PDF con la caja se lo mandé esa tarde, a él solo, antes que a la revista.
+—Lo sé desde el 30 —dijo Lucía—. El PDF con la caja se lo mandé el 29 a la tarde, a él solo, antes que a la revista.
 
 —Y me tiraste lo de la tele en la cara. —Gastón se paró, y la silla se fue para atrás—. Y me dejaste cinco semanas ir a la biblioteca a cargar a mano, y anoche te sentaste a pelar en esta mesa y yo te tiré la manta, ¡yo te tiré la manta, Lucía, y vos sabías!
 

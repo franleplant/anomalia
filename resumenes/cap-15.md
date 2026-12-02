@@ -1,27 +1,24 @@
 # cap-15 — Vos, pelá
 
-**POV:** Lucía. 3 al 6/6/2026; ahumadero y mirador.
+**POV** Lucía Etchart. 3–6 de junio de 2026. Ahumadero y mirador del Moreno.
 
-## Qué pasa
+Facundo aloja a Lucía y la pone a pelar papas. El auto raspado de Pedro queda en el galpón y la figura 3 en la heladera. Gastón le tira una manta y se suma.
 
-Facundo pone a Lucía a pelar papas. El auto de Pedro queda en el galpón; la figura 3, en la heladera. Gastón le da una manta.
+El jueves, Kreimer la cita desde una cuenta ajena. Recuerda a Raúl anotando los cambios del Moreno y ofrece una cabaña sin registrar. Dice que la buscan el juzgado, la gerencia y la Marina. Le aconseja declarar contaminada la muestra y atribuir a exceso de celo el corte de la faja. Lucía defiende la muestra, rechaza la cabaña y acepta la llave de Kreimer.
 
-Kreimer la cita desde una cuenta de números. Recuerda a Raúl anotando cambios del Moreno; ofrece una cabaña oculta y advierte que la buscan el juzgado, la gerencia y la Marina. Le aconseja declarar contaminada la muestra. Ella sostiene que estaba limpia. Rechaza la cabaña; acepta una llave por si le pasa algo.
+De noche, Gastón reconoce el recuadro hecho con el visor de Lucía. El borrador que cerró el 29 de abril tenía el pie viejo. Gastón insiste. Lucía admite que envió el PDF solo a Osvaldo antes que a la revista y lo sabe desde el 30. Gastón grita y barre la tabla del pan. Facundo sale de la cámara de frío y oye el pedido de silencio. Gastón pregunta por qué, cuelga la figura y al día siguiente deja un mate en silencio.
 
-Esa noche Gastón reconoce en la figura una caja hecha con el visor de Lucía, ausente del borrador del 29 de abril. Ella admite que envió el PDF a Osvaldo antes que a la revista y que lo sabe desde el treinta. Gastón grita y barre la tabla; Facundo sale de la cámara de frío. Lucía pide silencio. Gastón devuelve la figura a la heladera y al día siguiente le deja un mate sin hablar.
+El viernes anota «¿Huemul?» en la planilla. Gastón trae el aviso del concurso en suspenso, la citación a declaración indagatoria del 4 de agosto y la carta de Tomás Yáñez. Él dice saber dónde está lo buscado, menciona relojes atrasados y pide que vaya sola. Sospecha una trampa y manda fotos al teléfono de Pedro. Él deduce una entrega en mano.
 
-El viernes Lucía anota «¿Huemul?» en la planilla. Gastón trae la suspensión del concurso, una audiencia de formalización para el 4 de agosto y la carta de Tomás Yáñez: sabe dónde está lo que busca, menciona relojes atrasados y pide que vaya sola. Lucía sospecha una trampa. Manda fotos a Pedro sabiendo qué teléfono las recibirá; él deduce la entrega en mano. Ella aparta la carta. De madrugada encuentra el manuscrito alemán y el video de Nadia: Ismael convoca al cerro; Julián perdió horas tras tocar una piedra. Lucía sospecha otra piedra y pregunta por duración y testigos.
+De madrugada, Lucía encuentra las fotos del manuscrito alemán y el correo de Nadia. En el video adjunto, Ismael anuncia la vigilia del solsticio y Julián dice que perdió horas tras tocar una piedra. Lucía reconoce los síntomas, sospecha que hay otra piedra y pregunta a Nadia por la duración y los testigos. Deja la carta sin respuesta.
 
-**Qué aprende cada uno:** Lucía, la citación, la carta y el video; Gastón, el envío a Osvaldo; Facundo, el pedido de silencio; Pedro, el remitente y la entrega probable; Nadia, las preguntas.
+**Apertura** Orden en diálogo, «—Vos, pelá.»
 
-**Qué cambia:** Gastón sabe y calla; la causa ya tiene fecha; Lucía sigue el video y deja sin respuesta a Tomás.
-
-**Apertura:** orden en diálogo, «—Vos, pelá.» **Cierre:** preguntas escritas. Última oración textual: «¿Cuánto tiempo exactamente? ¿Quién lo vio volver?»
+**Cierre** Dos preguntas por correo. La última oración es «¿Quién lo vio volver?»
 
 ## Imágenes ya usadas: no repetir
 
-- Cáscara traslúcida; papa en una tira; figura e imán.
-- Manta y cuchillo levantado; traje holgado; cinta verde.
-- Dedo sobre el recuadro; tabla entre migas; Facundo del lado del frío.
-- Mate mudo; cédula bajo la carta; cuchillo de papas.
-- Manos: a la astilla y del sobre a la planilla.
+- Cáscara a contraluz, papa en una tira, figura que se va con la puerta.
+- Manta atajada con el cuchillo en alto, moño verde mal hecho.
+- Dedo en el recuadro, tabla entre migas, Facundo del lado del frío.
+- Vidrios blancos, mano del sobre a la planilla.
