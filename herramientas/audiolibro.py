@@ -23,7 +23,8 @@ def pistas(md):
     lines = md.split("\n")
     out, cur, parte, skip = [], None, None, False
     # portada
-    cur = ["Para su destrucción", [("titulo", "Para su destrucción.", "es")]]
+    libro = lines[0].lstrip("# ").strip()
+    cur = [libro, [("titulo", libro + ".", "es")]]
     out.append(cur)
     buf = []
 
@@ -78,7 +79,7 @@ def pistas(md):
     for t in out:
         while t[1] and t[1][-1][0] == "escena":
             t[1].pop()
-    return [t for t in out if any(b[0] != "titulo" for b in t[1]) or t[0] == "Para su destrucción"]
+    return [t for t in out if any(b[0] != "titulo" for b in t[1]) or t is out[0]]
 
 
 _header = None
@@ -235,7 +236,7 @@ def main():
     if solo is not None:
         return
     # mp3 por pista
-    libro = "Para su destrucción"
+    libro = ps[0][0]
     for i, (t, _) in enumerate(ps):
         w = os.path.join(outdir, "wav", f"{i:02d}.wav")
         safe = re.sub(r"[/:]", "-", t)
