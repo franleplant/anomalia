@@ -1,90 +1,83 @@
 # Repeticiones en el libro
 
-Generado por `herramientas/libro.py repeticiones`. Textos: 40. Palabras: 115027. Cuentan, no juzgan: los lee el editor de estilo y el editor estructural.
+Generado por `herramientas/libro.py repeticiones`. Textos: 40. Palabras: 111452. Cuentan, no juzgan: los lee el editor de estilo y el editor estructural.
 
 ## Ecos de cinco o más palabras entre textos
 
 Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni términos del glosario).
 
 - «lo guardó en el bolsillo del pantalón»: cap-00, cap-03, cap-05, cap-13, cap-18, cap-21, cap-24, cap-26, cap-35, cap-37
-- «el bolsillo de la campera un papel»: cap-05, cap-10, cap-15, cap-17, cap-19, cap-20, cap-21, cap-22, cap-23, epígrafes
-- «en la silla vuelta hacia la ventana del lado del mar aunque»: cap-04, cap-11, cap-20, cap-24, cap-28, cap-35, cap-99, epígrafes
+- «el bolsillo de la campera un papel»: cap-05, cap-10, cap-17, cap-19, cap-20, cap-21, cap-22, cap-23, epígrafes
 - «miró por encima del hombro de pedro hacia»: cap-02, cap-13, cap-16, cap-17, cap-20, cap-22, cap-32, cap-37
 - «por encima del hombro de pedro hacia»: cap-02, cap-13, cap-16, cap-17, cap-20, cap-22, cap-32, cap-37
 - «por encima del hombro de pedro»: cap-02, cap-13, cap-16, cap-17, cap-20, cap-22, cap-32, cap-37
 - «por encima del hombro de lucía»: cap-02, cap-13, cap-16, cap-17, cap-20, cap-22, cap-32, cap-37
 - «con el motor en marcha y»: cap-07, cap-09, cap-15, cap-16, cap-26, cap-32, cap-33, epígrafes
 - «con el motor en marcha»: cap-07, cap-09, cap-15, cap-16, cap-26, cap-32, cap-33, epígrafes
-- «sobre la mesa al lado de la planilla»: cap-09, cap-10, cap-19, cap-20, cap-31, cap-35, cap-99
 - «apagado en el bolsillo del pantalón»: cap-00, cap-03, cap-13, cap-18, cap-24, cap-35, cap-37
-- «lo guardó en el bolsillo del buzo»: cap-00, cap-03, cap-05, cap-21, cap-26, cap-35, cap-37
-- «la guardó en el bolsillo del»: cap-00, cap-03, cap-11, cap-15, cap-19, cap-21, cap-35
-- «del bolsillo de la campera y»: cap-03, cap-07, cap-15, cap-21, cap-22, cap-23, cap-38
 - «en el bolsillo del pantalón»: cap-00, cap-03, cap-13, cap-18, cap-24, cap-35, cap-37
-- «lo dejó en la mesa de luz y»: cap-04, cap-16, cap-20, cap-24, cap-27, cap-35, cap-38
 - «la ventana de la cocina el»: cap-03, cap-05, cap-09, cap-16, cap-25, cap-31, epígrafes
 - «la ventana de la cocina a»: cap-03, cap-05, cap-09, cap-16, cap-25, cap-31, epígrafes
 - «la ventana de la cocina»: cap-03, cap-05, cap-09, cap-16, cap-25, cap-31, epígrafes
+- «la silla vuelta hacia la ventana del lado del mar aunque»: cap-04, cap-11, cap-20, cap-28, cap-35, cap-99
 - «hacia la ventana del lado del mar aunque desde»: cap-04, cap-11, cap-20, cap-28, cap-35, cap-99
-- «la silla vuelta hacia la ventana del lado»: cap-04, cap-20, cap-28, cap-35, cap-99, epígrafes
+- «con la silla vuelta hacia la ventana del lado»: cap-04, cap-20, cap-24, cap-28, cap-35, cap-99
+- «sobre la mesa al lado de la planilla»: cap-09, cap-19, cap-20, cap-26, cap-31, cap-99
+- «pedro se guardó el teléfono en el»: cap-11, cap-18, cap-20, cap-24, cap-28, cap-35
 - «en el piso al lado de la silla»: cap-20, cap-23, cap-28, cap-35, cap-38, cap-99
+- «la pared al lado de la puerta»: cap-04, cap-07, cap-09, cap-29, cap-31, cap-37
 - «del bolsillo de la campera un»: cap-03, cap-07, cap-21, cap-22, cap-38, epígrafes
-- «apagó la luz de la cocina y»: cap-06, cap-15, cap-18, cap-28, cap-29, cap-37
-- «lo puso en la mesa de luz»: cap-04, cap-06, cap-08, cap-24, cap-27, cap-35
+- «del bolsillo de la campera y»: cap-03, cap-07, cap-21, cap-22, cap-23, cap-38
+- «lo puso en la mesa de luz al»: cap-04, cap-06, cap-08, cap-21, cap-27, cap-35
 - «con las dos manos y»: cap-00, cap-01, cap-02, cap-32, cap-33, cap-37
 - «al pie de la ladera»: cap-00, cap-06, cap-16, cap-21, cap-23, cap-30
-- «tres 3 cargas boca de tierra túnel cámara con lo que haya adentro»: cap-18, cap-23, cap-28, cap-29, cap-30
-- «la campera cerrada hasta el cuello y»: cap-07, cap-22, cap-24, cap-25, cap-37
 - «la palma desnuda sobre la astilla y»: cap-07, cap-12, cap-13, cap-22, epígrafes
-- «pedro se guardó el teléfono en el»: cap-11, cap-18, cap-20, cap-24, cap-28
-- «la pared al lado de la puerta»: cap-04, cap-07, cap-09, cap-29, cap-37
-- «con la cara vuelta hacia la»: cap-00, cap-04, cap-32, cap-33, cap-35
+- «la campera cerrada hasta el cuello»: cap-07, cap-22, cap-24, cap-25, cap-30
+- «la guardó en el bolsillo del»: cap-00, cap-03, cap-11, cap-19, cap-21
 - «la ventana del lado del mar»: cap-11, cap-20, cap-28, cap-35, cap-99
-- «se paró al lado de la silla»: cap-07, cap-28, cap-35, cap-37, cap-99
-- «parado al lado de la puerta»: cap-04, cap-07, cap-09, cap-29, cap-37
+- «lo dejó en la mesa de luz y»: cap-04, cap-20, cap-27, cap-35, cap-38
 - «del bolsillo de la campera»: cap-03, cap-07, cap-21, cap-22, cap-38
 - «con los ojos abiertos y no»: cap-09, cap-17, cap-34, cap-38, epígrafes
-- «se sentó a la mesa con»: cap-08, cap-15, cap-18, cap-21, cap-28
-- «la luz de la cocina y»: cap-06, cap-18, cap-28, cap-29, cap-37
-- «se sentó a la mesa de»: cap-08, cap-15, cap-18, cap-21, cap-28
-- «al lado de la puerta»: cap-04, cap-07, cap-09, cap-29, cap-37
-- «en la mesa de luz y»: cap-04, cap-24, cap-27, cap-35, cap-38
-- «la luz de la cocina»: cap-06, cap-18, cap-28, cap-29, cap-37
-- «se paró al lado de»: cap-07, cap-28, cap-35, cap-37, cap-99
+- «de adentro de la campera»: cap-05, cap-09, cap-16, cap-24, cap-26
+- «guardó el teléfono en el»: cap-11, cap-18, cap-20, cap-24, cap-35
+- «el domingo a la noche»: cap-05, cap-16, cap-22, cap-25, cap-30
+- «al lado de la puerta»: cap-04, cap-07, cap-09, cap-31, cap-37
+- «tres 3 cargas boca de tierra túnel cámara con lo que haya adentro»: cap-18, cap-23, cap-28, cap-30
+- «una pick-up gris plomo estacionada de culata»: cap-08, cap-12, cap-17, cap-23
 - «lucía tenía la planilla abierta sobre la»: cap-12, cap-13, cap-30, cap-34
-- «con la campera de jean sobre la túnica»: cap-19, cap-31, cap-33, cap-37
 - «se agachó a la ventanilla de pedro»: cap-07, cap-10, cap-13, cap-26
+- «apoyó la palma desnuda en el casco»: cap-17, cap-22, cap-33, cap-37
 - «la palma desnuda sobre la astilla»: cap-07, cap-12, cap-13, epígrafes
 - «gris mate del largo de un hombre»: cap-02, cap-04, cap-19, epígrafes
 - «con las dos manos en el volante»: cap-07, cap-13, cap-18, cap-25
+- «pedro estaba sentado en la cama»: cap-12, cap-21, cap-26, cap-35
 - «un cajón del largo de un hombre»: cap-00, cap-19, cap-26, epígrafes
 - «gris mate del largo de un dedo»: cap-00, cap-02, cap-04, cap-19
 - «tenía los ojos abiertos y no»: cap-09, cap-32, cap-34, epígrafes
 - «tenía los ojos abiertos y la»: cap-09, cap-32, cap-34, cap-38
-- «el pelo gris cortado al ras»: cap-02, cap-04, cap-07, cap-14
-- «se lo pasó por encima de la»: cap-02, cap-12, cap-25, cap-34
+- «con la cara vuelta hacia la»: cap-00, cap-04, cap-32, cap-33
+- «se paró al lado de la silla»: cap-07, cap-28, cap-35, cap-99
+- «lucía se sacó la campera se»: cap-07, cap-32, cap-33, cap-37
 - «le puso la mano en el caño»: cap-00, cap-01, cap-11, cap-34
 - «con los ojos abiertos y la»: cap-17, cap-32, cap-38, epígrafes
 - «de pie al lado de la silla»: cap-05, cap-28, cap-35, cap-99
 - «mate del largo de un dedo»: cap-00, cap-02, cap-04, cap-19
 - «el primer domingo de mayo»: cap-06, cap-16, cap-20, cap-27
-- «lucía metió la mano en el»: cap-12, cap-22, cap-23, cap-37
-- «tomás metió la mano en el»: cap-12, cap-22, cap-23, cap-37
 - «el de tapa de níquel con»: cap-00, cap-06, cap-14, cap-27
-- «de adentro de la campera»: cap-05, cap-09, cap-16, cap-24
 - «de espaldas a la ventana»: cap-06, cap-14, cap-21, cap-27
-- «guardó el teléfono en el»: cap-11, cap-18, cap-20, cap-24
 - «en el piso al lado de la»: cap-20, cap-23, cap-28, cap-38
 - «le dio la mano con las»: cap-04, cap-18, cap-27, epígrafes
-- «al lado de la planilla»: cap-09, cap-19, cap-31, cap-35
-- «con la campera de jean»: cap-19, cap-31, cap-33, cap-37
+- «se sentó a la mesa con»: cap-08, cap-15, cap-18, cap-21
+- «al lado de la planilla»: cap-09, cap-19, cap-26, cap-31
+- «la palma desnuda en el»: cap-17, cap-22, cap-33, cap-37
 - «el agua a la cintura y»: cap-19, cap-31, cap-33, cap-34
-- «pasó por encima de la»: cap-02, cap-12, cap-25, cap-34
-- «el domingo a la noche»: cap-05, cap-22, cap-25, cap-30
+- «a la altura del pecho»: cap-00, cap-08, cap-17, cap-33
 - «del largo de un dedo»: cap-00, cap-02, cap-04, cap-19
 - «el agua a la cintura»: cap-19, cap-31, cap-33, cap-34
-- «en la mesa de luz le»: cap-04, cap-24, cap-27, cap-35
+- «en la mesa de luz y»: cap-04, cap-27, cap-35, cap-38
 - «el medio de la mesa»: cap-05, cap-09, cap-26, cap-37
+- «la luz de la cocina»: cap-06, cap-18, cap-29, cap-37
+- «se paró al lado de»: cap-07, cap-28, cap-35, cap-99
 - «en el piso al lado»: cap-20, cap-23, cap-28, cap-38
 - «san antonio este 18 de julio de 1945 12 10 avistado periscopio frente al puerto rumbo»: cap-18, cap-20, cap-26
 - «una llave con un cartoncito atado con hilo de bordar decía garaje»: cap-03, cap-12, cap-13
@@ -93,14 +86,12 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «con las dos la izquierda encima y apretó»: cap-04, cap-18, cap-27
 - «se subió el cierre de la campera hasta»: cap-05, cap-21, cap-30
 - «con un paquete chico envuelto en papel»: cap-14, cap-16, cap-27
+- «con la campera de jean sobre la túnica»: cap-19, cap-31, cap-33
 - «la birome verde enganchada en la tapa»: cap-02, cap-35, cap-99
 - «se sacó los anteojos y los limpió con»: cap-03, cap-32, cap-33
 - «a la hora de siempre de noche cerrada»: cap-00, cap-13, cap-38
-- «había leído de pie en el pasillo de»: cap-07, cap-11, cap-18
-- «una pick-up gris plomo estacionada»: cap-08, cap-12, cap-17
 - «un paquete chico envuelto en papel»: cap-14, cap-16, cap-27
 - «le abrió la puerta del acompañante»: cap-15, cap-18, cap-19
-- «apoyó la palma desnuda en el casco»: cap-22, cap-33, cap-37
 - «la mano desnuda sobre la astilla y»: cap-12, cap-22, epígrafes
 - «a la parte de abajo de la ladera»: cap-06, cap-14, cap-21
 - «p d los relojes de esta casa se»: cap-06, cap-14, cap-19
@@ -109,7 +100,6 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «el agua le llegó a las rodillas»: cap-21, cap-22, cap-30
 - «apagado en el bolsillo del buzo»: cap-24, cap-35, cap-37
 - «un cajón del largo de un ataúd»: cap-00, cap-26, epígrafes
-- «lucía dio vuelta la hoja de la»: cap-10, cap-17, cap-21
 - «tenía la mano abierta sobre la»: cap-13, cap-20, cap-24
 - «del otro lado del brazo al pie»: cap-16, cap-21, cap-23
 - «en el asiento del acompañante»: cap-04, cap-25, cap-26
@@ -119,16 +109,23 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «pedro se sentó de golpe en el»: cap-28, cap-33, cap-34
 - «atrasan desde hace unos años»: cap-06, cap-14, cap-19
 - «se agachó a la ventanilla de»: cap-07, cap-10, cap-26
-- «el americano de la barranca»: cap-23, cap-30, cap-32
-- «en la silla vuelta hacia el»: cap-02, cap-24, cap-28
+- «lucía sacó el cronómetro del»: cap-10, cap-19, cap-37
+- «sacó del bolsillo de adentro»: cap-16, cap-26, cap-35
+- «desnuda en el borde del arco»: cap-17, cap-19, cap-32
+- «con la silla vuelta hacia el»: cap-02, cap-04, cap-24
+- «el pelo gris cortado al ras»: cap-02, cap-04, cap-07
+- «astilla en la palma desnuda»: cap-13, cap-19, cap-29
+- «la jueza le hizo una seña a»: cap-28, cap-35, cap-38
 - «con la taza a medio camino»: cap-04, cap-07, cap-16
 - «la ladera de enfrente a la»: cap-06, cap-16, cap-21
 - «pedro estaba sentado en la»: cap-12, cap-26, cap-35
 - «sacó del bolsillo del saco»: cap-15, cap-27, cap-33
+- «la llave de la cinta verde»: cap-15, cap-25, cap-26
+- «lucía se sacó la campera y»: cap-32, cap-33, cap-37
 - «lucía apagó la pantalla y»: cap-01, cap-13, cap-23
 - «punta de la mesa lejos de»: cap-03, cap-20, cap-29
-- «con los números de gastón»: cap-10, cap-11, cap-12
 - «sin levantar la vista del»: cap-13, cap-37, cap-99
+- «tomás metió la mano en el»: cap-12, cap-22, cap-23
 - «con la mano derecha en la»: cap-10, cap-29, cap-37
 - «dunas y niebla no cuadra»: cap-11, cap-15, cap-26
 - «con la mochila del suero»: cap-19, cap-31, cap-34
@@ -136,43 +133,40 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «el agua a las rodillas y»: cap-23, cap-33, cap-34
 - «se sentó en la silla de»: cap-03, cap-21, cap-35
 - «la silla de las visitas»: cap-03, cap-25, cap-35
-- «el miércoles a la tarde»: cap-05, cap-08, cap-15
 - «el miércoles a la noche»: cap-05, cap-11, cap-30
-- «se enderezó en la silla»: cap-11, cap-18, cap-24
-- «se sentó en el borde de»: cap-12, cap-27, cap-35
 - «del otro lado del brazo»: cap-16, cap-21, cap-23
 - «con los ojos abiertos y»: cap-17, cap-38, epígrafes
 - «la altura de la cara de»: cap-19, cap-28, cap-34
 - «del tamaño de una nuez»: cap-00, cap-08, cap-17
+- «con la campera de jean»: cap-19, cap-31, cap-33
 - «le tapó la cara con el»: cap-20, cap-34, cap-37
-- «a la altura del pecho»: cap-00, cap-08, cap-33
-- «sobre la mesa al lado»: cap-10, cap-31, cap-99
+- «pasó por encima de la»: cap-02, cap-12, cap-34
+- «le subió a la falda y»: cap-06, cap-14, cap-35
 - «la dejó sobre la mesa»: cap-14, cap-29, cap-35
 - «en el cincuenta y dos»: cap-16, cap-27, cap-32
 - «otro lado de la punta»: cap-16, cap-21, cap-31
-- «lo dejó en la mesa de»: cap-16, cap-20, cap-27
 - «la mesa al lado de la»: cap-20, cap-31, cap-99
-- «y leyó en voz alta el»: cap-20, cap-23, cap-26
+- «al pie de la rampa la»: cap-31, cap-32, cap-33
 - «a la hora de siempre»: cap-00, cap-13, cap-38
 - «la hora en el margen»: cap-07, cap-29, cap-32
 - «pedro se sentó en la»: cap-13, cap-20, cap-30
+- «de la mesa de luz al»: cap-21, cap-27, cap-38
 - «al lado de la estufa»: cap-26, cap-30, epígrafes
-- «la luz de la ventana»: cap-26, cap-28, cap-29
 - «la silla de al lado»: cap-02, cap-20, cap-21
 - «del lado de la mano»: cap-05, cap-34, cap-35
 - «no se bajó del auto»: cap-06, cap-16, cap-27
+- «metió la mano en el»: cap-12, cap-22, cap-23
 - «el dorso de la mano»: cap-16, cap-17, cap-23
-- «lo puso en la mano»: cap-16, cap-24, cap-34
-- «lo dejó en la mesa»: cap-16, cap-20, cap-27
+- «puso en la mesa de»: cap-06, cap-27, cap-35
+- «lo puso en la mesa»: cap-08, cap-27, cap-35
 - «la mesa de al lado»: cap-20, cap-26, cap-99
 - «el agua le llegó a»: cap-21, cap-22, cap-30
 - «a dos pasos de la»: cap-03, cap-32, cap-34
-- «de la mesa de luz»: cap-21, cap-27, cap-38
 - «se entra por abajo de una piedra grande cuando el lago está bajo los dos alemanes siguen adentro»: cap-27, cap-28
 - «para llamar a un caballo lo repitió tres veces no es guaraní lo dice como cuando»: cap-11, cap-99
 - «source places him now in a house on lake nahuel huapi reached by water»: cap-11, epígrafes
 - «preguntado por quién le impartió en 1997 la orden de entregar el sobre»: cap-28, cap-35
-- «lo que trajeron los submarinos y el gobierno escondió en una isla la»: cap-08, cap-17
+- «lo que trajeron los submarinos y el gobierno escondió en una isla»: cap-08, cap-17
 - «sobre cab entregado constancia en poder del destinatario»: cap-18, cap-35
 - «caja personal recibo pañuelo con piedra negra se deja»: cap-18, cap-28
 - «tomás yáñez 2026 pedido sostener duración del pedido»: cap-38, epígrafes
@@ -181,7 +175,6 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «llevé un sobre cerrado al centro atómico bariloche»: cap-28, epígrafes
 - «el general quiere que esto no haya existido nunca»: cap-00, cap-22
 - «mi padre se ahogó en el 53 un día de lago quieto»: cap-16, cap-27
-- «la volvía a subir sin abrirla delante de nadie»: cap-02, cap-28
 - «rumbo n sumergió se informó al jefe del puesto»: cap-18, cap-26
 - «la derecha con la jota más larga que el resto»: cap-00, cap-02
 - «una quemadura vieja en el nudillo del índice»: cap-22, cap-37
@@ -189,138 +182,146 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «atómico la de la televisión bariloche atrás»: cap-14, cap-15
 - «una muchacha rapada dice nombres y no para»: cap-19, cap-22
 - «una muchacha que dice nombres una playa de»: cap-22, epígrafes
-- «una sonda a un largo de bote de la orilla»: cap-30, cap-31
 - «el minutero estaba una raya más adelante»: cap-02, cap-09
 - «apoyó la yema del dedo en la aguja larga»: cap-06, cap-16
 - «un papel con su letra quién te tocó todo»: cap-22, epígrafes
 - «con la otra mano apretó el cronómetro la»: cap-22, cap-29
 - «con el capote abrochado hasta el cuello»: cap-00, cap-13
+- «del cajón de descarte del laboratorio 2»: cap-17, epígrafes
 - «a la derecha en mayúsculas marino en la»: cap-26, cap-29
 - «tenía las manos negras de tierra hasta»: cap-00, cap-27
 - «si buscas un hombre no buscas una caja»: cap-11, cap-12
 - «con el brazo estirado hacia la consola»: cap-13, cap-30
 - «lo mataron los que mandan al visitante»: cap-27, cap-28
 - «tomás bajó la loza buena del aparador»: cap-06, cap-16
-- «la mochila colgada de los dos hombros»: cap-17, cap-19
 - «desde arriba inclinada sobre la bomba»: cap-19, epígrafes
 - «se sacó el guante de la mano derecha»: cap-07, cap-33
 - «piedra se llamaba h-9 y estaba tibia»: cap-07, cap-18
 - «dos medios nudos uno encima del otro»: cap-14, cap-21
+- «una caja con manivela y un carrete»: cap-00, cap-30
+- «pasó las hojas con el pulgar hasta»: cap-02, cap-13
+- «pedro sacó el pañuelo del bolsillo»: cap-07, cap-08
+- «no puede cargar ni salir del brazo»: cap-30, cap-32
+- «el hombre había abierto con llave»: cap-02, cap-04
+- «los cuadernos están donde siempre»: cap-03, cap-12
+- «sin aportar datos de su identidad»: cap-10, cap-35
+- «en voz alta por ese mismo aparato»: cap-16, cap-20
 
 ## Frases cortas repetidas (3 y 4 palabras, en 2+ textos y 3+ veces)
 
-- «las dos manos»: 27 veces (cap-00×2, cap-01, cap-02×2, cap-04, cap-06, cap-07, cap-08, cap-09, cap-12, cap-13, cap-16×2, cap-18, cap-21, cap-22, cap-23, cap-24, cap-25×2, cap-27, cap-32×2, cap-33, cap-37, cap-38)
-- «en voz alta»: 26 veces (cap-01×2, cap-04, cap-05×2, cap-07, cap-11, cap-16, cap-19, cap-20×4, cap-22×7, cap-23, cap-26, cap-28, cap-33, cap-37, cap-38)
-- «con las dos manos»: 19 veces (cap-00×2, cap-01, cap-02×2, cap-06, cap-07, cap-08, cap-16, cap-18, cap-21, cap-22, cap-23, cap-24, cap-32×2, cap-33, cap-37, cap-38)
-- «bolsillo de la campera»: 18 veces (cap-03, cap-05, cap-07, cap-10, cap-13, cap-15, cap-17, cap-19, cap-20, cap-21×2, cap-22×3, cap-23×2, cap-38, epígrafes)
+- «las dos manos»: 26 veces (cap-00×2, cap-01, cap-02×2, cap-04, cap-06, cap-07, cap-09, cap-12, cap-13, cap-16×2, cap-18, cap-21, cap-22, cap-23, cap-24, cap-25×2, cap-27, cap-32×2, cap-33, cap-37, cap-38)
+- «en voz alta»: 22 veces (cap-01×2, cap-04, cap-05×2, cap-07, cap-11, cap-16, cap-19, cap-20×2, cap-22×6, cap-23, cap-26, cap-33, cap-37, cap-38)
+- «se dio vuelta»: 19 veces (cap-00, cap-06, cap-07×2, cap-10×2, cap-13, cap-16, cap-17, cap-23×2, cap-24, cap-31, cap-32, cap-35, cap-37, cap-38×2, cap-99)
 - «los ojos abiertos»: 18 veces (cap-00, cap-05, cap-07×2, cap-09×2, cap-12, cap-13×2, cap-17, cap-18, cap-32, cap-34×3, cap-38×2, epígrafes)
-- «se dio vuelta»: 18 veces (cap-00, cap-06, cap-07×2, cap-10×2, cap-13, cap-16, cap-17, cap-23×2, cap-24, cap-32, cap-35, cap-37, cap-38×2, cap-99)
-- «la mesa de luz»: 17 veces (cap-04, cap-21×2, cap-24, cap-27×8, cap-35×3, cap-38×2)
-- «levantó la vista»: 16 veces (cap-02, cap-07×2, cap-08, cap-13, cap-16×2, cap-18, cap-23, cap-26×2, cap-27, cap-28, cap-30, cap-35×2)
-- «la mano derecha»: 16 veces (cap-00, cap-05, cap-07×2, cap-10, cap-24, cap-25, cap-29×2, cap-33×2, cap-34×2, cap-35×2, cap-37)
-- «la mano izquierda»: 15 veces (cap-04, cap-05×3, cap-17, cap-19, cap-27, cap-31, cap-33, cap-34, cap-35×2, cap-37, cap-99, epígrafes)
+- «con las dos manos»: 18 veces (cap-00×2, cap-01, cap-02×2, cap-06, cap-07, cap-16, cap-18, cap-21, cap-22, cap-23, cap-24, cap-32×2, cap-33, cap-37, cap-38)
+- «bolsillo de la campera»: 17 veces (cap-03, cap-05, cap-07, cap-10, cap-13, cap-17, cap-19, cap-20, cap-21×2, cap-22×3, cap-23×2, cap-38, epígrafes)
+- «levantó la vista»: 17 veces (cap-02, cap-07×2, cap-08, cap-13, cap-16×2, cap-18, cap-20, cap-23×2, cap-26, cap-27, cap-28, cap-30, cap-35×2)
+- «la mano izquierda»: 16 veces (cap-04, cap-05×3, cap-17, cap-19, cap-27, cap-31, cap-33, cap-34, cap-35×3, cap-37, cap-99, epígrafes)
+- «la mesa de luz»: 16 veces (cap-04, cap-21×2, cap-27×8, cap-35×3, cap-38×2)
+- «la mano derecha»: 15 veces (cap-00, cap-05, cap-07×2, cap-10, cap-24, cap-29×2, cap-33×2, cap-34×2, cap-35×2, cap-37)
 - «a media mañana»: 15 veces (cap-04, cap-06, cap-09, cap-11, cap-13, cap-14, cap-18×2, cap-20, cap-23, cap-25, cap-27, cap-30, cap-38×2)
 - «bolsillo del pantalón»: 13 veces (cap-00, cap-01, cap-03, cap-13, cap-15, cap-18×2, cap-24×2, cap-26, cap-35, cap-37, cap-99)
+- «la mano abierta»: 13 veces (cap-00, cap-02, cap-13×2, cap-16×2, cap-17, cap-19, cap-20, cap-21, cap-24×2, cap-30)
 - «la mano encima»: 13 veces (cap-00, cap-04, cap-05, cap-08, cap-12, cap-13, cap-20, cap-21, cap-22×3, cap-35, cap-37)
-- «guardó en el bolsillo»: 12 veces (cap-00, cap-03, cap-05×2, cap-10, cap-11, cap-15, cap-19, cap-21, cap-26, cap-35×2)
 - «con los ojos abiertos»: 12 veces (cap-00, cap-07, cap-09, cap-12, cap-13×2, cap-17, cap-18, cap-34, cap-38×2, epígrafes)
 - «por encima del hombro»: 12 veces (cap-01, cap-02×2, cap-13, cap-16, cap-17, cap-20, cap-22×2, cap-32, cap-35, cap-37)
+- «sacó del bolsillo»: 12 veces (cap-01, cap-15, cap-16×2, cap-21, cap-26, cap-27×2, cap-33, cap-34, cap-35×2)
 - «guantes de cuero»: 12 veces (cap-02, cap-04×2, cap-05, cap-07, cap-13, cap-14, cap-20, cap-30, cap-32, cap-34×2)
+- «sacó el teléfono»: 12 veces (cap-04, cap-11×2, cap-21, cap-22×2, cap-23×2, cap-24×2, cap-30, cap-99)
 - «la palma desnuda»: 12 veces (cap-07, cap-12, cap-13×2, cap-17, cap-19, cap-22, cap-29, cap-33, cap-37, epígrafes×2)
-- «la mano abierta»: 12 veces (cap-00, cap-02, cap-13×2, cap-16×2, cap-19, cap-20, cap-24×2, cap-26, cap-30)
-- «dio vuelta la»: 12 veces (cap-10, cap-12, cap-17×2, cap-21, cap-23, cap-26, cap-28, cap-29, cap-34, cap-37×2)
-- «sacó el teléfono»: 11 veces (cap-04, cap-11×2, cap-21, cap-22×2, cap-23, cap-24×2, cap-30, cap-99)
-- «abrió la puerta»: 11 veces (cap-04, cap-07, cap-13, cap-14×2, cap-15, cap-18×2, cap-19, cap-21, cap-35)
+- «dio vuelta la»: 12 veces (cap-10, cap-12, cap-17×2, cap-23×2, cap-26, cap-28, cap-29, cap-34, cap-37×2)
 - «el bolsillo del pantalón»: 10 veces (cap-00, cap-03, cap-13, cap-18×2, cap-24×2, cap-35, cap-37, cap-99)
-- «sacó del bolsillo»: 10 veces (cap-01, cap-15, cap-16×2, cap-21, cap-27×2, cap-33, cap-35×2)
-- «lucía se sentó»: 10 veces (cap-07, cap-08, cap-12, cap-13, cap-17, cap-26, cap-29, cap-34, cap-35, cap-37)
+- «abrió la puerta»: 10 veces (cap-04, cap-07, cap-08, cap-13, cap-14, cap-15, cap-18×2, cap-19, cap-35)
+- «pie de la rampa»: 10 veces (cap-31×3, cap-32×6, cap-33)
 - «pedro se sentó»: 10 veces (cap-09, cap-10, cap-13, cap-20, cap-23, cap-24, cap-28, cap-30, cap-33, cap-34)
-- «toda la noche»: 10 veces (cap-17×2, cap-18, cap-19, cap-21, cap-26, cap-31×3, cap-32)
-- «en voz baja»: 10 veces (cap-03, cap-09, cap-19, cap-22, cap-31, cap-32, cap-33×2, cap-37, cap-99)
+- «con dos dedos»: 10 veces (cap-00, cap-02, cap-09, cap-13, cap-17, cap-20, cap-23, cap-26, cap-31, cap-35)
+- «pedro sacó el»: 10 veces (cap-04, cap-07, cap-08, cap-09, cap-11, cap-20, cap-23×2, cap-24, cap-28)
+- «guardó en el bolsillo»: 9 veces (cap-00, cap-03, cap-05×2, cap-10, cap-11, cap-19, cap-21, cap-26)
 - «encima del hombro de»: 9 veces (cap-02×2, cap-13, cap-16, cap-17, cap-20, cap-22, cap-32, cap-37)
 - «ventana de la cocina»: 9 veces (cap-03, cap-05, cap-09, cap-16×2, cap-25×2, cap-31, epígrafes)
+- «guardó el teléfono»: 9 veces (cap-05, cap-08×2, cap-11, cap-18, cap-20, cap-24, cap-28, cap-35)
 - «el motor en marcha»: 9 veces (cap-07, cap-09, cap-15, cap-16, cap-18, cap-26, cap-32, cap-33, epígrafes)
 - «pie de la ladera»: 9 veces (cap-00×2, cap-06×2, cap-16, cap-21, cap-23, cap-30×2)
 - «sacó la planilla»: 9 veces (cap-09, cap-19×3, cap-21, cap-22, cap-23, cap-35×2)
 - «levantó la mano»: 9 veces (cap-06, cap-07, cap-09×2, cap-24, cap-28, cap-29, cap-30, cap-31)
-- «campera de jean»: 9 veces (cap-15, cap-17, cap-19×2, cap-30, cap-31, cap-33, cap-37, cap-38)
-- «con dos dedos»: 9 veces (cap-00, cap-02, cap-09, cap-13, cap-17, cap-23, cap-26, cap-31, cap-35)
-- «lucía puso la»: 9 veces (cap-07, cap-10, cap-11×2, cap-19, cap-25, cap-31×2, cap-37)
+- «lucía sacó el»: 9 veces (cap-05, cap-10, cap-19, cap-22×2, cap-23, cap-33, cap-35, cap-37)
+- «dio vuelta el»: 9 veces (cap-05, cap-08, cap-16, cap-18, cap-24, cap-32, cap-34, cap-35, cap-37)
+- «toda la noche»: 9 veces (cap-17, cap-18, cap-19, cap-21, cap-26, cap-31×3, cap-32)
+- «en voz baja»: 9 veces (cap-03, cap-09, cap-19, cap-22, cap-31, cap-33×2, cap-37, cap-99)
 - «la ladera de enfrente»: 8 veces (cap-00, cap-06×2, cap-14, cap-16, cap-21, cap-27, cap-31)
+- «se sacó la campera»: 8 veces (cap-05, cap-07, cap-09, cap-32, cap-33, cap-34, cap-37, cap-38)
 - «alguien tiene que»: 8 veces (cap-04, cap-24×2, cap-30, cap-31×3, cap-35)
 - «letra de imprenta»: 8 veces (cap-09, cap-14, cap-18×2, cap-19, cap-21, cap-28, cap-34)
-- «sonó el teléfono»: 8 veces (cap-03, cap-04×2, cap-08, cap-18, cap-25, cap-29, cap-30)
-- «la birome verde»: 8 veces (cap-02, cap-11, cap-24, cap-28, cap-35×2, cap-38, cap-99)
 - «la mano desnuda»: 8 veces (cap-02, cap-09, cap-10, cap-22, cap-32, cap-33×2, epígrafes)
-- «pie de la rampa»: 8 veces (cap-31, cap-32×6, cap-33)
-- «pedro abrió la»: 8 veces (cap-04, cap-07, cap-12, cap-13, cap-20, cap-24, cap-28, cap-35)
+- «la primera hoja»: 8 veces (cap-06, cap-11, cap-18, cap-24×3, cap-26, cap-38)
+- «campera de jean»: 8 veces (cap-15, cap-17, cap-19×2, cap-30, cap-31, cap-33, cap-38)
+- «la última hoja»: 8 veces (cap-04, cap-18, cap-23×2, cap-26, cap-29, cap-38, epígrafes)
+- «lucía se sentó»: 8 veces (cap-07, cap-08, cap-13, cap-17, cap-26, cap-29, cap-34, cap-37)
 - «apoyar la mano»: 8 veces (cap-22×4, cap-34×2, epígrafes×2)
 - «la mesa larga»: 8 veces (cap-04, cap-15×2, cap-26×3, cap-31, cap-37)
-- «dio vuelta el»: 8 veces (cap-05, cap-08, cap-16×2, cap-18, cap-24, cap-32, cap-35)
+- «le dio vuelta»: 8 veces (cap-18, cap-23, cap-24, cap-29, cap-34×2, cap-37×2)
 - «lado del mar»: 8 veces (cap-02, cap-04, cap-11, cap-20, cap-24, cap-28, cap-35, cap-99)
-- «pedro le dio»: 8 veces (cap-18×4, cap-20, cap-28, cap-29, cap-34)
+- «a dos pasos»: 8 veces (cap-00, cap-03, cap-10, cap-30, cap-32, cap-33×2, cap-34)
 - «primer domingo de mayo»: 7 veces (cap-06, cap-16×3, cap-20, cap-27×2)
-- «le agarró la muñeca»: 7 veces (cap-10, cap-17, cap-26, cap-28, cap-33×2, cap-34)
 - «del lado de adentro»: 7 veces (cap-23, cap-25, cap-29, cap-33×2, cap-37×2)
 - «con la mano encima»: 7 veces (cap-04, cap-13, cap-21, cap-22×3, cap-35)
-- «guardó el teléfono»: 7 veces (cap-05, cap-08, cap-11, cap-18, cap-20, cap-24, cap-28)
-- «se sacó la campera»: 7 veces (cap-05, cap-07, cap-09, cap-33, cap-34, cap-37, cap-38)
 - «cerró el cuaderno»: 7 veces (cap-02, cap-24, cap-28, cap-35, cap-37×2, cap-99)
 - «agua a la cintura»: 7 veces (cap-19, cap-31, cap-33×2, cap-34×3)
-- «leyó en voz alta»: 7 veces (cap-01, cap-07, cap-11, cap-20, cap-23, cap-26, cap-38)
 - «del lado del mar»: 7 veces (cap-04, cap-11, cap-20, cap-24, cap-28, cap-35, cap-99)
-- «sin darse vuelta»: 7 veces (cap-20, cap-22, cap-26, cap-28, cap-33, cap-34, cap-38)
 - «las dos manos y»: 7 veces (cap-00, cap-01, cap-02, cap-27, cap-32, cap-33, cap-37)
+- «la birome verde»: 7 veces (cap-02, cap-11, cap-24, cap-28, cap-35, cap-38, cap-99)
 - «la campera roja»: 7 veces (cap-03, cap-05×2, cap-07, cap-10, cap-15, cap-32)
-- «la primera hoja»: 7 veces (cap-06, cap-11, cap-18, cap-24×3, cap-26)
-- «cincuenta y dos»: 7 veces (cap-14×2, cap-16, cap-27×3, cap-32)
-- «la cara vuelta»: 7 veces (cap-00, cap-04, cap-21, cap-32×2, cap-33, cap-35)
 - «estiró la mano»: 7 veces (cap-02, cap-20, cap-23, cap-33, cap-35, cap-37, cap-38)
-- «la última hoja»: 7 veces (cap-04, cap-23×2, cap-26, cap-29, cap-38, epígrafes)
-- «sacó una foto»: 7 veces (cap-01, cap-08×2, cap-15, cap-18×3)
-- «cerró la mano»: 7 veces (cap-03, cap-05, cap-07, cap-12, cap-15, cap-17, cap-19)
-- «pedro sacó el»: 7 veces (cap-04, cap-07, cap-08, cap-09, cap-11, cap-20, cap-24)
-- «lucía sacó el»: 7 veces (cap-05, cap-19, cap-22×2, cap-23, cap-33, cap-35)
-- «le dio vuelta»: 7 veces (cap-16, cap-18, cap-23, cap-24, cap-29, cap-34, cap-37)
+- «pedro abrió la»: 7 veces (cap-04, cap-07, cap-12, cap-13, cap-20, cap-24, cap-28)
 - «puso la mano»: 7 veces (cap-00, cap-01, cap-05, cap-20, cap-25, cap-29, cap-34)
-- «pedro lo vio»: 7 veces (cap-04, cap-07×2, cap-13, cap-16, cap-18, cap-32)
+- «pedro le dio»: 7 veces (cap-18×4, cap-29, cap-34×2)
 - «dio un paso»: 7 veces (cap-00, cap-02, cap-07, cap-19, cap-26, cap-32, cap-34)
-- «a dos pasos»: 7 veces (cap-00, cap-03, cap-10, cap-30, cap-32, cap-33, cap-34)
-- «cerrada hasta el cuello»: 6 veces (cap-07, cap-22, cap-24, cap-25, cap-30, cap-37)
 - «sin levantar la vista»: 6 veces (cap-00, cap-01, cap-13, cap-34, cap-37, cap-99)
+- «adentro de la campera»: 6 veces (cap-05, cap-09, cap-16, cap-24, cap-26, cap-34)
+- «se guardó el teléfono»: 6 veces (cap-08, cap-18, cap-20, cap-24, cap-28, cap-35)
 - «cuadernos de su padre»: 6 veces (cap-26×4, cap-37×2)
-- «la cara vuelta hacia»: 6 veces (cap-00, cap-04, cap-32×2, cap-33, cap-35)
 - «levantó la vista del»: 6 veces (cap-02, cap-07, cap-08, cap-13, cap-16, cap-28)
 - «el cuaderno abierto»: 6 veces (cap-01, cap-19, cap-24×2, cap-38, cap-99)
 - «la ventana del lado»: 6 veces (cap-04, cap-11, cap-20, cap-28, cap-35, cap-99)
 - «los ojos abiertos y»: 6 veces (cap-09, cap-17, cap-32, cap-34, cap-38, epígrafes)
-- «debajo de la ladera»: 6 veces (cap-14, cap-27×2, cap-31, cap-34×2)
-- «dio vuelta la hoja»: 6 veces (cap-10, cap-12, cap-17, cap-21, cap-26, cap-37)
-- «la campera de jean»: 6 veces (cap-19×2, cap-31, cap-33, cap-37, cap-38)
+- «le agarró la muñeca»: 6 veces (cap-10, cap-17, cap-26, cap-28, cap-33, cap-34)
+- «con la misma letra»: 6 veces (cap-02, cap-05, cap-10, cap-18, cap-19, cap-26)
 - «se sacó el guante»: 6 veces (cap-01, cap-07, cap-10, cap-13, cap-33, cap-37)
 - «el primer domingo»: 6 veces (cap-04, cap-06, cap-16, cap-20, cap-27×2)
-- «la puerta abierta»: 6 veces (cap-04, cap-17, cap-23, cap-31, cap-35, cap-37)
 - «el último renglón»: 6 veces (cap-18×2, cap-20, cap-27, cap-33, cap-35)
-- «las dos y catorce»: 6 veces (cap-34×2, cap-35, cap-37×2, cap-99)
 - «viento del oeste»: 6 veces (cap-00, cap-05, cap-15, cap-26, cap-30, cap-32)
 - «un papel doblado»: 6 veces (cap-01, cap-07, cap-10, cap-13, cap-14, cap-30)
 - «papel doblado en»: 6 veces (cap-01, cap-02×2, cap-07, cap-14, cap-30)
-- «le sacó una foto»: 6 veces (cap-01, cap-08, cap-15, cap-18×3)
+- «leyó en voz alta»: 6 veces (cap-01, cap-07, cap-11, cap-23, cap-26, cap-38)
 - «pedro se levantó»: 6 veces (cap-02×2, cap-11, cap-26×2, cap-28)
-- «luz de la cocina»: 6 veces (cap-06×2, cap-18, cap-28, cap-29, cap-37)
+- «sonó el teléfono»: 6 veces (cap-03, cap-04×2, cap-08, cap-18, cap-29)
+- «lucía levantó la»: 6 veces (cap-07, cap-09, cap-19, cap-23, cap-26, cap-33)
 - «dejó el teléfono»: 6 veces (cap-09, cap-18, cap-20, cap-23, cap-25, cap-27)
+- «lado de la silla»: 6 veces (cap-14, cap-28×2, cap-35, cap-99×2)
+- «la firma torcida»: 6 veces (cap-16, cap-18×3, cap-24×2)
+- «sin darse vuelta»: 6 veces (cap-22, cap-26, cap-28, cap-33, cap-34, cap-38)
+- «hombro de pedro»: 6 veces (cap-02×2, cap-16, cap-32, cap-33, cap-37)
+- «cincuenta y dos»: 6 veces (cap-14, cap-16, cap-27×3, cap-32)
+- «la cara vuelta»: 6 veces (cap-00, cap-04, cap-21, cap-32×2, cap-33)
+- «noventa y seis»: 6 veces (cap-14, cap-20×2, cap-21, cap-27×2)
+- «una sola cosa»: 6 veces (cap-01, cap-02, cap-10, cap-18, cap-19, cap-29)
+- «a media tarde»: 6 veces (cap-03, cap-04×2, cap-13×2, cap-17)
+- «cerró la mano»: 6 veces (cap-03, cap-05, cap-07, cap-12, cap-15, cap-19)
+- «abrió la mano»: 6 veces (cap-05, cap-12, cap-17, cap-19, cap-26, cap-33)
+- «estufa a leña»: 6 veces (cap-05, cap-08, cap-23×3, cap-35)
 
 ## Copias de la biblia (lecciones, guía de estilo, referencias humanas)
 
 - «la silla vuelta hacia el lado del mar que desde» (biblia/lecciones.md): cap-02, cap-11, cap-24
-- «en la silla vuelta hacia el» (biblia/lecciones.md): cap-02, cap-24, cap-28
+- «con la silla vuelta hacia el» (biblia/lecciones.md): cap-02, cap-04, cap-24
 - «cerró la mano sobre la tela» (biblia/lecciones.md): cap-05, cap-12, cap-38
-- «se enderezó en la silla» (biblia/lecciones.md): cap-11, cap-18, cap-24
 - «en el cincuenta y dos» (biblia/lecciones.md): cap-16, cap-27, cap-32
 - «de la mesa de luz la» (biblia/lecciones.md): cap-21, cap-27, cap-38
 - «la escollera antes de entrar al agua» (biblia/lecciones.md): cap-18, cap-32
 - «cuánto anduvo el barco sin gobierno» (biblia/lecciones.md): cap-26, epígrafes
+- «y los números de gastón y» (biblia/lecciones.md): cap-11, cap-12
 - «en la hoja treinta y uno» (biblia/lecciones.md): cap-08, cap-19
+- «se enderezó en la silla» (biblia/lecciones.md): cap-11, cap-18
 - «el teléfono en la oreja» (biblia/lecciones.md): cap-11, cap-37
 - «le puso la mano encima» (biblia/lecciones.md): cap-05, cap-20
 - «en el cuarenta y cinco» (biblia/lecciones.md): cap-12, cap-20
@@ -329,15 +330,12 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «el termómetro de pistola a la astilla» (biblia/lecciones.md): cap-07
 - «los ojos más arriba de las rodillas» (biblia/lecciones.md): cap-37
 - «la firma torcida como en el recibo» (biblia/lecciones.md): cap-18
-- «las declaraciones del 13 de agosto» (biblia/lecciones.md): cap-37
 - «pregunta el renglón de la galería» (biblia/lecciones.md): cap-29
-- «en el estacionamiento del centro» (biblia/lecciones.md): cap-08
 - «tenés cara de haber medido algo» (biblia/lecciones.md): cap-03
 - «nadie había reservado la noche» (biblia/lecciones.md): cap-03
 - «que nadie se acerque al cajón» (biblia/lecciones.md): cap-00
 - «los papeles de los americanos» (biblia/lecciones.md): cap-12
 - «cajón un formulario impreso y» (biblia/lecciones.md): cap-18
-- «sin notificación a las partes» (biblia/lecciones.md): cap-28
 - «le había dado lo mismo que a» (biblia/lecciones.md): cap-05
 - «lo que declaró el comandante» (biblia/lecciones.md): cap-30
 - «anduvo el barco sin gobierno» (biblia/lecciones.md): epígrafes
@@ -355,11 +353,10 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «y la fecha de nacimiento» (biblia/lecciones.md): cap-20
 - «la noche contra el pecho» (biblia/lecciones.md): cap-21
 - «en la sala de reuniones» (biblia/lecciones.md): cap-05
+- «los números de gastón y» (biblia/lecciones.md): cap-11
 - «y los números de gastón» (biblia/lecciones.md): cap-12
 - «se paró en la puerta de» (biblia/lecciones.md): cap-26
-- «cabo chofer de la base» (biblia/lecciones.md): cap-09
 - «la otra punta del país» (biblia/lecciones.md): cap-10
-- «día sin orden de nadie» (biblia/lecciones.md): cap-25
 - «un paso hacia lo hondo» (biblia/lecciones.md): cap-34
 - «el ancho de la lancha» (biblia/lecciones.md): cap-00
 - «no se sacó la campera» (biblia/lecciones.md): cap-05
@@ -370,8 +367,6 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «la cara gris de tomás» (biblia/lecciones.md): cap-34
 - «la cuota de los tilos» (biblia/lecciones.md): epígrafes
 - «la cara con la manga» (biblia/lecciones.md): cap-13
-- «la noche de la cueva» (biblia/lecciones.md): cap-27
-- «siguió en la mesa y» (biblia/lecciones.md): cap-20
 - «la gata en la falda» (biblia/lecciones.md): cap-23
 - «se dio vuelta en la» (biblia/lecciones.md): cap-23
 - «de cara a la puerta» (biblia/lecciones.md): cap-23
@@ -380,8 +375,8 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «le dio a pedro en» (biblia/lecciones.md): cap-38
 - «se subió el cierre de la campera hasta» (biblia/estilo.md): cap-05, cap-21, cap-30
 - «le puso la mano en el hombro» (biblia/estilo.md): cap-00, cap-01, cap-34
-- «le tengo que decir una cosa» (biblia/estilo.md): cap-25, cap-29
 - «otro lado de la mesa» (biblia/estilo.md): cap-06, cap-26
+- «le tengo que decir una cosa» (biblia/estilo.md): cap-29
 - «el papel doblado en cuatro» (biblia/estilo.md): cap-02
 - «con las dos manos lo que» (biblia/estilo.md): cap-22
 - «la mano a una gorra que» (biblia/estilo.md): cap-02
@@ -390,7 +385,6 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - «la leyó en voz alta» (biblia/estilo.md): cap-07
 - «y no lo abrió nadie» (biblia/estilo.md): cap-18
 - «la gata en la falda» (biblia/estilo.md): cap-23
-- «la muerte de su padre» (biblia/referencias-humanas.md): cap-08
 
 ## Textos que se repiten iguales (hoja de estilo)
 
@@ -425,7 +419,7 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 
 ## Léxico del §1.2 (máximo uno por capítulo; más de 8 en el libro es demasiado)
 
-- En el libro: acaso 2, harto 2, consignar 2, quizá 1, umbral 1, crepúsculo 1
+- En el libro: consignar 3, acaso 2, harto 2, quizá 1, umbral 1, crepúsculo 1
 
 ## Cautelas y símiles por capítulo (por 1.000 palabras)
 
@@ -438,61 +432,61 @@ Frases de 5+ palabras que aparecen en dos o más textos (sin nombres propios ni 
 - cap-06: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
 - cap-07: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
 - cap-08: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
-- cap-09: cautelas 0 (0.0) [-] · símiles 1 (0.47) · -mente 0
+- cap-09: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
 - cap-10: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
 - cap-11: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
-- cap-12: cautelas 1 (0.52) [casi×1] · símiles 3 (1.55) · -mente 0
+- cap-12: cautelas 1 (0.52) [casi×1] · símiles 3 (1.57) · -mente 0
 - cap-13: cautelas 1 (0.34) [casi×1] · símiles 0 (0.0) · -mente 1
-- cap-14: cautelas 1 (0.55) [quizá×1] · símiles 2 (1.1) · -mente 0
+- cap-14: cautelas 1 (0.57) [quizá×1] · símiles 1 (0.57) · -mente 0
 - cap-15: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 1
-- cap-16: cautelas 3 (1.06) [casi×3] · símiles 0 (0.0) · -mente 0
+- cap-16: cautelas 3 (1.12) [casi×3] · símiles 0 (0.0) · -mente 0
 - cap-17: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
-- cap-18: cautelas 1 (0.29) [parecía×1] · símiles 0 (0.0) · -mente 1
-- cap-19: cautelas 1 (0.27) [casi×1] · símiles 2 (0.54) · -mente 0
-- cap-20: cautelas 0 (0.0) [-] · símiles 1 (0.35) · -mente 0
-- cap-21: cautelas 0 (0.0) [-] · símiles 3 (1.08) · -mente 0
+- cap-18: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 1
+- cap-19: cautelas 1 (0.27) [casi×1] · símiles 2 (0.55) · -mente 0
+- cap-20: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
+- cap-21: cautelas 0 (0.0) [-] · símiles 2 (0.76) · -mente 0
 - cap-22: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
 - cap-23: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
-- cap-24: cautelas 1 (0.35) [casi×1] · símiles 0 (0.0) · -mente 0
+- cap-24: cautelas 1 (0.38) [casi×1] · símiles 0 (0.0) · -mente 0
 - cap-25: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
-- cap-26: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 1
-- cap-27: cautelas 0 (0.0) [-] · símiles 1 (0.31) · -mente 0
-- cap-28: cautelas 1 (0.35) [casi×1] · símiles 0 (0.0) · -mente 0
+- cap-26: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
+- cap-27: cautelas 0 (0.0) [-] · símiles 1 (0.34) · -mente 0
+- cap-28: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
 - cap-29: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
 - cap-30: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
-- cap-31: cautelas 1 (0.35) [casi×1] · símiles 1 (0.35) · -mente 0
+- cap-31: cautelas 1 (0.36) [casi×1] · símiles 1 (0.36) · -mente 0
 - cap-32: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
 - cap-33: cautelas 0 (0.0) [-] · símiles 2 (0.52) · -mente 0
-- cap-34: cautelas 1 (0.23) [casi×1] · símiles 0 (0.0) · -mente 0
+- cap-34: cautelas 1 (0.24) [casi×1] · símiles 0 (0.0) · -mente 0
 - cap-35: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
 - cap-37: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
 - cap-38: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
-- cap-99: cautelas 1 (0.45) [parecía×1] · símiles 2 (0.9) · -mente 0
+- cap-99: cautelas 1 (0.48) [parecía×1] · símiles 2 (0.96) · -mente 0
 - epígrafes: cautelas 0 (0.0) [-] · símiles 0 (0.0) · -mente 0
 
 ## Familias de imágenes (por 10.000 palabras; capítulos con más usos)
 
-- luz y sombra: 192 (16.7) · cap-22×16, cap-21×15, cap-00×14
+- luz y sombra: 179 (16.1) · cap-22×16, cap-21×15, cap-00×14
 - aliento y respiración: 9 (0.8) · cap-08×2, cap-00×1, cap-03×1
-- peso: 20 (1.7) · cap-00×4, cap-02×2, cap-12×2
-- metal: 19 (1.7) · cap-25×5, cap-00×2, cap-07×2
+- peso: 20 (1.8) · cap-00×4, cap-02×2, cap-12×2
+- metal: 20 (1.8) · cap-25×5, cap-22×3, cap-00×2
 - silencio y quietud: 8 (0.7) · cap-00×1, cap-12×1, cap-13×1
-- hilos y tejido: 41 (3.6) · cap-24×9, cap-00×5, cap-26×3
-- eco y vibración: 12 (1.0) · cap-17×3, cap-31×2, cap-00×1
-- frío: 107 (9.3) · cap-17×8, cap-22×8, cap-19×7
-- ceniza y polvo: 21 (1.8) · cap-23×3, cap-29×3, cap-21×2
+- hilos y tejido: 38 (3.4) · cap-24×9, cap-00×5, cap-02×2
+- eco y vibración: 11 (1.0) · cap-17×3, cap-31×2, cap-00×1
+- frío: 102 (9.2) · cap-17×8, cap-19×7, cap-00×6
+- ceniza y polvo: 19 (1.7) · cap-23×3, cap-35×3, cap-21×2
 
 ## Marcas de personaje (más de 2 en un capítulo se nota)
 
-- Lucía: cronómetro: 73 · cap-01×1, cap-05×2, cap-07×1, cap-08×7 ⚠, cap-09×5 ⚠, cap-10×1, cap-13×4 ⚠, cap-17×2, cap-19×12 ⚠, cap-21×1, cap-22×7 ⚠, cap-26×5 ⚠, cap-29×8 ⚠, cap-31×2, cap-33×2, cap-34×4 ⚠, cap-37×5 ⚠, cap-38×1, epígrafes×3 ⚠
+- Lucía: cronómetro: 72 · cap-01×1, cap-05×2, cap-07×1, cap-08×7 ⚠, cap-09×5 ⚠, cap-10×1, cap-13×4 ⚠, cap-17×2, cap-19×12 ⚠, cap-21×1, cap-22×7 ⚠, cap-26×5 ⚠, cap-29×8 ⚠, cap-31×2, cap-33×2, cap-34×3 ⚠, cap-37×5 ⚠, cap-38×1, epígrafes×3 ⚠
 - Pedro: guardia de cuatro: 0 · -
 - Pedro: caldo gallego: 13 · cap-02×1, cap-09×1, cap-11×1, cap-12×1, cap-16×1, cap-18×1, cap-24×3 ⚠, cap-28×2, cap-35×1, epígrafes×1
-- Tomás: relojes: 85 · cap-00×5 ⚠, cap-02×3 ⚠, cap-03×1, cap-06×6 ⚠, cap-10×5 ⚠, cap-14×6 ⚠, cap-15×1, cap-16×1, cap-17×2, cap-18×1, cap-19×5 ⚠, cap-21×12 ⚠, cap-22×4 ⚠, cap-23×5 ⚠, cap-27×5 ⚠, cap-30×5 ⚠, cap-31×1, cap-33×2, cap-34×7 ⚠, cap-35×4 ⚠, cap-38×1, epígrafes×3 ⚠
-- Tomás: la Chola: 25 · cap-06×6 ⚠, cap-14×6 ⚠, cap-21×2, cap-23×3 ⚠, cap-27×2, cap-30×2, cap-31×1, cap-35×3 ⚠
+- Tomás: relojes: 83 · cap-00×5 ⚠, cap-02×3 ⚠, cap-03×1, cap-06×6 ⚠, cap-10×4 ⚠, cap-14×6 ⚠, cap-15×1, cap-16×1, cap-17×2, cap-18×1, cap-19×5 ⚠, cap-21×11 ⚠, cap-22×4 ⚠, cap-23×5 ⚠, cap-27×5 ⚠, cap-30×5 ⚠, cap-31×1, cap-33×2, cap-34×7 ⚠, cap-35×4 ⚠, cap-38×1, epígrafes×3 ⚠
+- Tomás: la Chola: 26 · cap-06×6 ⚠, cap-14×6 ⚠, cap-21×2, cap-23×3 ⚠, cap-27×2, cap-30×2, cap-31×1, cap-35×4 ⚠
 
 ## Gestos y frases de manual en el libro (por 10.000 palabras)
 
-- asintió: 1 (0.1)
-- sonrió: 3 (0.3)
-- parpadeó: 8 (0.7)
+- asintió: 3 (0.3)
+- sonrió: 2 (0.2)
+- parpadeó: 10 (0.9)
 - no es imposible: 1 (0.1)
