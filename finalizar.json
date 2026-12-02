@@ -786,6 +786,42 @@
    "nueva": 33,
    "modo": 3,
    "paso": "escritor"
+  },
+  "cap-25": {
+   "base": 26,
+   "nueva": 27,
+   "modo": 2,
+   "paso": "escritor"
+  },
+  "cap-26": {
+   "base": 34,
+   "nueva": 35,
+   "modo": 2,
+   "paso": "escritor"
+  },
+  "cap-28": {
+   "base": 35,
+   "nueva": 36,
+   "modo": 2,
+   "paso": "escritor"
+  },
+  "cap-29": {
+   "base": 38,
+   "nueva": 39,
+   "modo": 2,
+   "paso": "escritor"
+  },
+  "cap-30": {
+   "base": 32,
+   "nueva": 33,
+   "modo": 2,
+   "paso": "escritor"
+  },
+  "cap-33": {
+   "base": 34,
+   "nueva": 35,
+   "modo": 2,
+   "paso": "escritor"
   }
  }
 }
