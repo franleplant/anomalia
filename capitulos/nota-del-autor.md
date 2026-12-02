@@ -31,6 +31,7 @@ El objeto, sus reglas y su relación con la Anomalía son invención, igual que 
 Perón no supo nada de este objeto, que no existió. En la novela, «el General» es palabra de un oficial inventado.
 
 Los nombres de la Lista, entre ellos Hanna Lewin, Weisz Ilma, Mirla Grünspan y Szmul Kornblit, son inventados, en homenaje. Los cotejamos con los registros de víctimas que pudimos consultar, y cuando una combinación de nombre y ciudad coincidió con la de una víctima registrada, la cambiamos.
+
 La familia nama, la mujer sacada de la isla para servir en la casa de un oficial y el chico Vogel son invención. No encontramos documentos de que en 1906 se cedieran presas a casas particulares de Lüderitz.
 
 Konrad Pfister, su fundación y Wade Meridian son inventados. Osvaldo Kreimer, Ernesto Olaciregui y los demás personajes de la Comisión Nacional de Energía Atómica y de la Armada no representan a nadie que haya trabajado en esas instituciones. La Comunidad del Umbral no es ningún grupo real de Capilla del Monte. La guardia de Pedro Freire en el galpón, en 1984, es ficción; el galpón y lo que se hizo en él, no.

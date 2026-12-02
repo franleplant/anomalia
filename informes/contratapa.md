@@ -8,7 +8,7 @@ En Mar del Plata, Pedro Freire, capitán de navío retirado, visita cada domingo
 
 En el Nahuel Huapi, un lanchero de noventa años sirve el té, cada primer domingo de mayo, a un oficial de la Armada. El oficial le pregunta si se acuerda. Él dice que no.
 
-Sobre los tres avanza la Anomalía del Atlántico Sur, donde el campo magnético de la Tierra es más débil. Lo que estuvo setenta años quieto en esas cajas empieza a responder.
+Los tres viven dentro de la Anomalía del Atlántico Sur, donde el campo magnético de la Tierra es más débil. Lo que estuvo setenta años quieto en esas cajas empieza a responder.
 
 ## Solapa
 
