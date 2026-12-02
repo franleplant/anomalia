@@ -1,16 +1,16 @@
 # Estado de los hilos después de cap-29
 
-*La taza*. POV de Lucía Etchart, 14, 16 y 17 de julio de 2026. Recierre gamma sobre `capitulos/cap-29.md`.
+*La taza*. POV de Lucía Etchart, 14, 16 y 17 de julio de 2026. Melipal y casa de Susana. Recierre gamma sobre `capitulos/cap-29.md` (v41).
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | **Se mueve fuerte**: el kilo de yerba en Melipal da dieciséis minutos de ausencia frente a los 25 min 40 s de la cabaña en mayo. R16 confirmada en la planilla («costo ∝ 1/uso»). Lucía compara la mano anual del núcleo con el uso semanal de la piedra de Capilla desde 1991 y cambia el divisor de diez a cuatro (cinco horas). A Pedro le dice que el núcleo está dormido y cuánto pagó. En el ensayo de la taza, el relevo se produce hacia 1 min 10 s del cronómetro común y Lucía suelta hacia 3 min 10 s. La taza queda inmóvil durante el cambio. Cada ausencia se cuenta desde su suelta: quince minutos para Pedro y veinte para Lucía. Tras la última suelta coinciden las ausencias. El repasador marrón indica que el café se volcó. En escena, R2 (la conversación no corta la atención), R5 (quietud), R14 (relevo), R17 (retirar toda la mano) y R18 (astilla en contacto con la pesa o la taza) | 0 |
+| H-01 El objeto y sus reglas | **Se mueve fuerte**. El kilo de yerba en Melipal da dieciséis minutos de ausencia frente a los 25 min 40 s de la cabaña en mayo. Lucía coteja el cronómetro con la radio de las once y repite a las tres, con medio minuto de diferencia. Registra la vigilia en la planilla («costo ∝ 1/uso», R16). Contrasta la mano anual del núcleo con el uso semanal de la piedra de Capilla desde 1991 y cambia el divisor de diez a cuatro. A Pedro le dice que el núcleo está dormido y le cobró cinco horas. En la prueba con la misma astilla, la taza queda inmóvil durante el cambio de manos. El relevo se produce hacia 1 min 10 s del cronómetro común y Lucía suelta hacia 3 min 10 s. Cada ausencia empieza al soltar: quince minutos para Pedro y veinte para Lucía. Coinciden después de la última suelta. La taza lavada y el repasador marrón dan el rastro del vuelco. En escena, R2 (hablar con la quietud en marcha), R5 (quietud), R14 (relevo), R17 (retirar toda la mano) y R18 (contacto de la astilla con la pesa o la taza) | 0 |
 | H-02 La bitácora | Sin mover en la trama (la entrada de Dalldorf del 6 de julio, solo en el epígrafe: H-16) | 1 |
 | H-03 El topo | Sin mover | 3 |
-| H-04 La galería y Tomás | **Se mueve**: Lucía sabe la fecha del 23 y que lo de adentro lo van a sacar cuando apuntalen el túnel (sin plazo); Tomás, de alta desde el lunes, en lo del vecino con la gata; Pedro le va a pasar el número del teléfono nuevo; el viernes cerca de medianoche Tomás llama desde el fijo del vecino y el capítulo corta cuando se presenta. Las luces de la ladera **no** están en cap-29: son de cap-30 | 0 |
-| H-05 La Custodia y la extracción | **Se mueve**: Lucía aprende de Dekker qué es la Custodia (Pedro ya oyó el nombre en cap-18); el croquis completo en la mesa de Lucía (tres cruces de la boca de tierra a la cámara, la playa con cotas escritas a mano, las flechas de la ladera) | 0 |
+| H-04 La galería y Tomás | **Se mueve**. Pedro le cuenta a Lucía que sacarán lo de adentro cuando apuntalen el túnel y que Tomás, de alta desde el lunes, está en lo del vecino con la gata. Prevé pasarle el número nuevo. Cerca de la medianoche del viernes Tomás llama desde el fijo del vecino y se presenta | 0 |
+| H-05 La Custodia y la extracción | **Se mueve**. Lucía aprende de Dekker quiénes son la Custodia (Pedro ya oyó el nombre en cap-18). Lee la fotocopia del croquis con dos sellos y el folio, sigue las tres cruces de la boca de tierra a la cámara y las flechas de la ladera sobre la playa acotada, y le devuelve la hoja a Pedro | 0 |
 | H-06 Wade Meridian | **Se mueve**: Caroline le ofrece a Dekker volver (el caso legal se cae, el puesto lo espera) si le dice dónde fondeó la Custodia sus boyas; Dekker lee el correo personal en la computadora de Gastón, se entera de que hay boyas y lo deja sin respuesta. Lucía anota «¿boyas?» | 0 |
 | H-07 El Umbral | Sin mover | 1 |
 | H-08 La cortina de Hitler | Eco de la cortina desarmada en cap-26: Lucía lee el último aviso de MARINO y recuerda al viejo y al muchacho de la cámara. Pago de P-132 | 0 (tenue) |
@@ -42,10 +42,10 @@
 | Lucía Etchart | **Rompe el silencio de 2003**, dos veces: a Pedro, con la taza en el aire y sin darle tiempo a contestar; a su madre, en una frase («Yo fui a esa comisión para no ser él, mamá.»). **Le cuesta el cuerpo**: «¿Me oyó?», y sale al patio sin campera, al aguanieve, con las manos que tiemblan; no puede sostener la birome y le dicta a Pedro. Cierra R16 y el 0,62 de su padre, se hace cargo del relevo («Cuánto aguanta una mano»), le cree a Dekker | En su lugar (cap-31 con Nadia; caps. 33-34) |
 | Pedro Freire | Trae la ley como buena noticia («Alcanza.»). Sostiene mientras oye 2003 y no contesta; a «¿Me oyó?», «Sí»; no la sigue al patio; mira el cronómetro y escribe lo que ella le dicta con su letra; hace mate con la yerba de Susana; pide que anoten lo suyo («Ahí falta lo mío») y escribe «P. F.» con el renglón vacío al lado. Lo de la cámara de frío queda sin decir («Lo de la cámara de frío» / «Después.») | En su lugar (cap-30, la orilla con Olaciregui) |
 | Valeria Medina | Pedro informa que la relevaron. Está en lo de Gastón con Dekker y conserva el pendrive | Su declaración con nombre propio tiene una consecuencia inmediata |
-| Susana | **Habla**: leyó los cuadernos en 2003, sabía que Lucía iba a ir; sirve dos platos y deja el tercero; la muñeca, sin nombrarla; espera la lamparita para el primer cruce y después va con Lucía a buscar la olla y vuelve con ella | En su lugar (cap-37) |
+| Susana | **Habla**. Leyó los cuadernos en 2003, entendió por la letra que Raúl había visto algo y sabía que Lucía iba a declarar. Espera la lamparita para cruzar, se toma la muñeca en el umbral y va con Lucía a buscar la olla. Sirve dos platos y deja el tercero donde estaba | En su lugar (cap-37) |
 | Owen Dekker | Le cuenta la oferta de Caroline sin contestarla; leyó el correo en la computadora de Gastón; el teléfono de la empresa «sigue apagado en el horno»; define la Custodia | En su lugar (cap-30, cap-31, cap-32) |
 | Tomás Yáñez | De alta desde el lunes, en lo del vecino del bote con la gata. Llama a Lucía de usted, cerca de la medianoche del viernes, y se presenta | En su lugar para retomar la observación de la ladera en cap-30 |
-| Gastón Quiroga | Le presta a Dekker la computadora y le pasa su llamada a Lucía. Según Pedro, también aloja a Medina | Sostiene al grupo en Bariloche (cap-30) |
+| Gastón Quiroga | Llama a Lucía, le pasa el teléfono a Dekker y vuelve a tomarlo para defenderlo. Dekker cuenta que leyó el correo en su computadora. Según Pedro, Medina está en su casa | Sostiene al grupo en Bariloche (cap-30) |
 | Caroline | Busca la ubicación de las boyas y ofrece devolverle el puesto a Dekker. Él guarda el mensaje sin respuesta | Wade sigue la extracción y busca dónde intervenir (cap-30) |
 | Javier y Rosa | Sus últimos actos en el presente siguen en cap-28. El epígrafe muestra al marinero del cabo sin nombrarlo | El cuaderno de Rosa conserva lo que dijo Javier |
 | Malena | Su audio y la nota del Brazo ya circularon. Sigue la pesquisa del chofer y Anselmo | Continúa su investigación (cap-30) |
@@ -61,7 +61,7 @@
 - **HS-16, en parte**: Lucía atribuye el 0,62 de Raúl de 1997 a la inclusión medida junto con la roca circundante. La inclusión sola da 0,731.
 - Dekker le explica a Lucía qué es la Custodia: los de la Armada que cuidan el lote desde 1953, fuera de todo organigrama. Caroline quiere saber dónde están sus boyas.
 - El costo baja con el uso. De las palmas que vio en la cascada, Lucía deduce que al núcleo lo tocaba una mano por año. MARINO, en diciembre de 1952: «El personaje ha fallecido. No habrá nada que enterrar». La cerradura del garaje de Susana se cambió en mayo.
-- En el epígrafe: el marinero argentino de 1945 en el agua con el farol, sosteniendo el cabo, sin moverse (Javier, sin nombre).
+- En el epígrafe, antes de bajar del bote en 1945, Dalldorf ve a un marinero argentino con el farol, sosteniendo el cabo en el agua. Brandt se agarra de su hombro y el muchacho gasta dos fósforos para darle fuego. La entrada deja al marinero sin nombre.
 
 ## Curva de tensión
 
@@ -96,7 +96,7 @@
 | cap-26 | 9 | — | ver `escaleta/estado-hilos/cap-26.md` |
 | cap-27 | 7 | — | ver `escaleta/estado-hilos/cap-27.md` |
 | cap-28 | 8 | — | ver `escaleta/estado-hilos/cap-28.md` |
-| cap-29 | 6 | la taza en el aire con 2003 dicho contra el cronómetro; Lucía en el patio, al aguanieve | baja después de cap-28: laboratorio y llamada; sube en la taza (suspenso físico y vergüenza), cae en el patio (el costo de haberlo dicho), respiro mientras Lucía sostiene y en la preparación del mate, alivio en el garaje; el cierre a mitad de la llamada de Tomás la levanta sin decir qué ve |
+| cap-29 | 6 | la confesión de 2003 mientras Pedro sostiene la taza | baja con el péndulo, sube con el parte y el croquis y llega al pico en el ensayo. Hay un respiro mientras Lucía sostiene. Tras el relevo, la confirmación de Pedro da paso al temblor en el patio. Afloja con el registro y la comida en el garaje. La llamada de Tomás vuelve a tensarla |
 
 ## Voces
 
@@ -105,8 +105,8 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-28 s
 - **Lucía** (cap-29): «Yo, veinte: veintitrés menos los tres que iban cuando solté.» / «—Yo fui a esa comisión para no ser él, mamá.» Coincide con la voz de origen: cifras precisas, usted con Pedro, trato directo al hablar con su madre.
 - **Pedro** (cap-29): «—Aprieto, pido, levanto la mano entera. Nada encima.» / «—Dieciséis cuando volví yo —dijo—. Veintitrés cuando volvió usted. Lo miré.» Coincide: repite la orden y da los tiempos como en un parte.
 - **Susana** (cap-29): «—Te planché la blusa —dijo Susana.» / «—Comé, que se enfría —dijo Susana.» Coincide: el cuidado pasa por la ropa y la comida.
-- **Dekker** (cap-29): «—Doctora —Dekker hablaba bajo—. Caroline me escribió al correo personal.» / «—No sé qué le contestaría. —Se oyó la lapicera contra el papel—. Mentira. Sí sé. Nada.» Coincide en el trato formal y el cuaderno. Se corrige en voz alta cuando admite que decidió callar.
-- **Gastón** (cap-29): «—Te paso al inglés, que no quiere usar el suyo, y hace bien, aunque el mío tampoco es una caja fuerte.» / «Te dije que era buena gente. Le pide perdón a la pava.» Coincide en las acotaciones al pasar y el remate doméstico.
+- **Dekker** (cap-29): «—Doctora —Dekker hablaba bajo—. Caroline me escribió al correo personal.» / «—No sabía que tenían boyas. No le contesté.» Coincide en el trato formal y la precisión con que cuenta lo que sabe y desde cuándo.
+- **Gastón** (cap-29): «—¿Viste? —Gastón había recuperado el teléfono—. Te dije que era buena gente.» Coincide en el trato familiar y la franqueza con Lucía.
 - **Tomás** (cap-29): «—Señora, soy Tomás. Le hablo de lo del vecino. En la costa el celular no agarra.» Coincide: trato de usted e información concreta.
 
 ## Motivos
@@ -116,7 +116,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-28 s
 | testigo | «no queda nadie que mire»; Pedro «Lo miré.» (el cronómetro); en el epígrafe, el muchacho que no se movió | se carga (tenue) |
 | grabación | la planilla como registro: la fila de mayo, «P. F.: 15. L. E.: 20. Taza: 0 cm» con la letra de Pedro, «P. F.» con el renglón en blanco; el renglón de Lucía bajo el de Raúl en el sobre; la carbónica que no anota | se carga |
 | memoria | 2003, dos veces; los cuadernos leídos en 2003; la blusa celeste; la letra de Raúl en el sobre | **fuerte** |
-| silencio | se rompe: Lucía (2003) y Susana (los cuadernos); queda: lo de la cámara de frío de Pedro («Después.»), la carbónica «sin anotarla», la muñeca sin nombrar, Pedro que no la sigue al patio | **fuerte** |
+| silencio | Lucía dice lo de 2003 y Susana habla de los cuadernos. Quedan pendientes la cámara de frío («Después.»), el registro de la carbónica y lo que trae la muñeca de Susana. Dekker deja el correo de Caroline sin respuesta | **fuerte** |
 | guardia | «Con dos, mientras la taza está en el aire, siempre hay uno acá.»; Gendarmería en el portón (dicho por Pedro); el muchacho del epígrafe con el cabo | tenue |
 | relojes | **vuelve**: el cronómetro de Raúl (en cero, contra la radio, en la taza, el que Pedro mira); la radio que da las once | se carga (descansaba en cap-28) |
 | manos | la astilla en la palma desnuda; la uña blanca de Pedro; las uñas que se rozan; la mano en el aire; las manos que tiemblan en el patio; la birome que se le escapa y rueda; «Cuánto aguanta una mano»; la muñeca de Susana | **quinto capítulo seguido con manos**, ahora en el centro: es el motivo del ensayo y se gana, pero cap-30 (Pedro) tiene que dejarlas descansar |
@@ -136,8 +136,8 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-28 s
 | R-07 Lucía y Raúl | 2003 dicho con el cronómetro de él; el renglón de ella bajo el de él en el sobre («Cierra»); «en los márgenes te nombraba, con una ele»; los cuadernos en su mesa | 0 |
 | R-13 Lucía y Dekker | **Le cree**: «Que me lo contó. Está bien.» | 0 |
 | R-08 Lucía y Tomás | Tenue: Tomás la llama a ella, de usted; el capítulo corta en su presentación | 0 (tenue) |
-| R-11 Lucía y Gastón | Tenue: la llamada, cortada por ella | 0 (tenue) |
-| R-05 Lucía y Kreimer | Tenue: «Kreimer me dirigía la tesis»; las carbónicas de su casa; la carpeta de 1997, que Lucía cree que Kreimer no va a denunciar porque lo nombra | 0 (tenue) |
+| R-11 Lucía y Gastón | Tenue. Él facilita la llamada y avala a Dekker. Ella corta después de oírlo | 0 (tenue) |
+| R-05 Lucía y Kreimer | Tenue y a distancia. Lucía cuenta quién le dijo que fuera a la comisión. Guarda la carpeta de 1997 en el garaje porque da por hecho que Kreimer no denunciará su falta | 0 (tenue) |
 | R-14 Lucía y Nadia (y Julián) | La hoja de Capilla evoca a Julián. Último beat a distancia en cap-22. Silencio declarado hasta cap-30 | 7 (declarado) |
 | R-12 Pedro y Valeria | Sin beat (nombrada por Pedro: «Se pasó y declaró con su nombre») | 1 |
 | R-03 Pedro y Javier | Sin beat (Javier solo en el epígrafe, sin nombre) | 1 |
@@ -158,15 +158,15 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-28 s
 
 ## Agencia
 
-Lucía coteja el patrón, corrige las dos cuentas y diseña el ensayo. Elige contar lo de 2003 mientras corre el cronómetro, devuelve los cuadernos y se queda a comer. Pedro trae el parte y el croquis, sostiene el primer turno y registra los tiempos. Dekker hace llegar la oferta a Lucía por Gastón. Susana le cuenta cuándo leyó los cuadernos. Tomás inicia la llamada desde el fijo. Sin alerta.
+Lucía coteja el patrón, corrige las cuentas de la galería y de S-114 y diseña el ensayo. Elige contar lo de 2003 mientras corre el cronómetro, devuelve los cuadernos y se queda a comer. Pedro trae el parte y el croquis, sostiene el primer turno y anota los tiempos que ella le dicta. Dekker le cuenta la oferta a Lucía por medio de Gastón y deja el correo sin respuesta. Susana toma la iniciativa al contar cuándo leyó los cuadernos. Tomás inicia la llamada desde el fijo. Sin alerta de agencia.
 
 ## Tema: hablar o callar
 
-- Lucía: habla de 2003 a Pedro, sin dejarle contestar (costo: ser vista por el único que podía no perdonarla, y el cuerpo en el patio) y a su madre (costo: la distancia educada); calla la carbónica de MARINO («sin anotarla»); le pospone a Pedro lo suyo («Después.»).
-- Pedro: calla lo de la cámara de frío; no dice *te perdono*: dice «Sí», mira el cronómetro y hace mate.
+- Lucía cuenta la declaración mientras Pedro sostiene la taza y cada segundo de demora le cuesta a él tiempo de ausencia. Después de confirmar que la oyó, ella sale al aguanieve y le tiemblan las manos. Ante Susana dice por qué declaró y cede la distancia que venían guardando. Deja la carbónica de MARINO sin anotar y aplaza la conversación sobre la cámara de frío con «Después.»
+- Pedro intenta hablar de la cámara de frío y acepta aplazarlo. Sostiene mientras escucha lo de 2003 y después confirma que la oyó, prepara el mate y escribe los tiempos que ella le dicta.
 - Susana: habla después de veintitrés años («Los leí en 2003»; «Si te lo decía, te partía.»); calla la muñeca.
-- Dekker: le cuenta la oferta a Lucía y se guarda la respuesta para Caroline («Sí sé. Nada.»). El puesto queda en juego.
-- Gastón: presta el teléfono para que Dekker pueda hablar. Advierte que esa línea también es vulnerable.
+- Dekker le cuenta la oferta a Lucía y deja sin respuesta el correo de Caroline. El puesto queda en juego.
+- Gastón le pasa el teléfono a Dekker. Al recuperar la línea, le dice a Lucía que confía en él.
 - Tomás: busca a Lucía por el fijo del vecino. Al cierre solo se ha presentado.
 
 ## Última aparición
@@ -188,7 +188,8 @@ Lucía coteja el patrón, corrige las dos cuentas y diseña el ensayo. Elige con
 | Javier, Rosa, Malena, Ernesto Olaciregui, Basualdo | cap-28. Javier aparece además sin nombre en el epígrafe de cap-29 |
 | Hollis | cap-26 |
 | la astilla de Javier, en su pañuelo | cap-29 (el péndulo y la taza, en la cocina de Lucía) |
-| el cronómetro de Raúl | cap-29 (la taza) |
+| el cronómetro de Raúl | cap-29 (la prueba de la taza y las lecturas al volver) |
+| la taza, el repasador y la pava | cap-29 (taza en el escurridor, repasador en el grifo y agua para el mate) |
 | la planilla de Lucía | cap-29 (la fila de mayo; «costo ∝ 1/uso»; «Cuánto aguanta una mano»; «J 23, 10.00»; «P. F.: 15. L. E.: 20. Taza: 0 cm»; «¿boyas?») |
 | el sobre de S-114 | cap-29 (Lucía añade su renglón debajo del de Raúl). La muestra, en depósito judicial, se recuerda en cap-25 |
 | la hoja de Capilla («Quién te tocó») | cap-29 (sobre la mesa de Lucía) |
@@ -210,7 +211,7 @@ Lucía coteja el patrón, corrige las dos cuentas y diseña el ensayo. Elige con
 | el casco; la galería | cap-22 (en escena); cap-29 (en el croquis y en la memoria de Lucía) |
 | la barcaza | cap-29 (nombrada por Pedro); la ladera del Brazo, cap-29 solo en el croquis (las flechas) |
 | la caravana del Umbral | cap-28 |
-| la bitácora de Dalldorf | cap-28 (la traducción); cap-29, epígrafe |
+| la bitácora de Dalldorf | cap-26 (el original, con Dekker), cap-28 (la traducción manuscrita que Pedro lee a Javier) y cap-29 (el asiento del 6 de julio en el epígrafe) |
 
 Capítulos desde el último respiro: 0. Lucía habla de la campera, el café y el noroeste mientras Pedro está ausente. Hay mate preparado al regreso y las dos comen juntas en el garaje.
 
@@ -221,10 +222,11 @@ Capítulos desde el último respiro: 0. Lucía habla de la campera, el café y e
 
 ## AJUSTA
 
-1. **Facundo y el ahumadero en la foto de cap-30.** Esa foto da a Facundo por aludido en cap-29 y al ahumadero por nombrado en la llamada. La última aparición de Facundo al cerrar cap-29 queda en cap-26. En la llamada, Dekker dice «El teléfono de la empresa sigue apagado en el horno.». El ahumadero se identifica por cap-25 y cap-26.
+1. **Facundo y el ahumadero en la foto de cap-30.** Esa foto da a Facundo por aludido en cap-29 y al ahumadero por nombrado en la llamada. La última aparición de Facundo al cerrar cap-29 queda en cap-26. En la llamada, Dekker dice «el teléfono de la empresa sigue apagado en el horno.» El ahumadero se identifica por cap-25 y cap-26.
 2. **Patrón y vigilia en la ficha de cap-29.** La ficha conserva la comparación en un mismo sitio, con veinticinco minutos en mayo, y la hipótesis del campo tachada. La página fija 25 min 40 s en la cabaña y dieciséis minutos de ausencia en Melipal, con el mismo peso y en la misma ciudad. El razonamiento corresponde a la vigilia (P-514). El último movimiento de H-11 sigue en cap-27.
 3. **Equipo de Dekker en la ficha de cap-29.** Lee el correo en la computadora de Gastón. El teléfono de empresa sigue apagado en el horno, el del ahumadero según cap-25 y cap-26. La ficha conserva la biblioteca y el cajón.
 4. **Los dos renglones de la galería.** Cap-29 lee «2 h / 5 h. ¿÷10? ¿menos despierto?» en un solo renglón. Cap-23 presenta la pregunta aparte. El cambio a cuatro y el resultado de cinco horas sostienen el pago de P-515.
+5. **El epígrafe en la ficha de cap-29.** La ficha conserva la fecha del 7 de julio y la caja en la ola. El asiento vigente es del 6, escrito en el bote antes de bajar. Dalldorf ve al marinero con el cabo y el farol. La traducción que Pedro lee a Javier en cap-28 corresponde a esa entrada.
 
 ## Para el próximo capítulo
 
@@ -232,6 +234,6 @@ Capítulos desde el último respiro: 0. Lucía habla de la campera, el café y e
 - Lo que Pedro sabe al cerrar cap-29: la declaración de 2003 (lo oyó y se lo confirma a Lucía); que el núcleo está dormido y a Lucía le cobró cinco horas; el relevo, el minuto y diez que sostuvo y las dos ausencias registradas; la ronda de Capilla y «Sola, un pedido así mata»; que el agua está a cinco grados lo dijo él. Lo de la cámara de frío sigue sin decir («Después.»).
 - Pedro trajo la fotocopia del croquis y Lucía le devolvió la hoja; la teniente, relevada, en lo de Gastón con Dekker y el pendrive; el teléfono de la empresa de Dekker, apagado, en el horno del ahumadero. Pedro llegó en remís. En cap-30 la fotocopia está bajo la planilla y Pedro sale en su auto, que lo espera en Bariloche desde junio.
 - Caroline preguntó por las boyas en el correo que Dekker leyó en la computadora de Gastón. Él no contestó. Lucía anotó «¿boyas?». La sonda de Hollis (cap-30) es la segunda mitad de P-088.
-- Gendarmería está en el portón (parte de Pedro). Lucía no sabe *fin de mes*.
+- Gendarmería está en el portón (parte de Pedro). Lucía sabe que hay que apuntalar el túnel y sigue sin un plazo de extracción.
 - Alertas: CNEA 12; R-18 en 9; R-17 en 7; R-15 en 6.
 - Motivos: manos, cinco capítulos seguidos: cap-30 las deja descansar. Teléfonos que traen el dato, dos seguidos. El cronómetro de Raúl volvió: una vez por escena cuando mide.
