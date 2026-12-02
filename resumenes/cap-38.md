@@ -1,33 +1,24 @@
 # cap-38 — La herencia
 
-**POV:** Pedro. 20 de septiembre a 12 de octubre de 2026. Texto v22 (recierre de la beta: v11, ítem 39 del plan de revisión, más las correcciones sin juez de v12 a v22; la v15 corrige la deriva del aviso; la v19 nombra a Pedro en el despertar y la v21 restaura el renglón de Rosa del domingo 11).
+**POV:** Pedro Freire. Del 20 de septiembre al 12 de octubre de 2026. Texto v26.
 
 ## Qué pasa
-1. **El alba.** Abre en diálogo: «—Mirla Grünspan. Zawiercie.», dicho por una mujer de la playa que acaba de parpadear. La cadena despierta y dicta; Nadia anota en tres columnas. Pedro espera la palabra de su padre, y nadie la dice. Ismael dobla la túnica: «La Comunidad se terminó». Ante la jueza, Pedro: «De guardia, señora.»; «La abrió él» … «Nadie se lo pidió.» y, sin pregunta, «Sabíamos que esta noche estaba él.». Malena admite los turnos. El oficial entrega el arma y la credencial. Nadia da «Doscientos once» y la piedra de Julián. La jueza cita a los ciento ochenta y dice «Lo de la doctora Etchart lo mando a la fiscalía».
-2. **Once días.** Hospital: «estupor», sonda. Pedro duerme en la silla; la llave de Susana queda en el marco de la ventana. El miércoles 30 da el parte: «Diez días y once horas.» Lucía busca «28/3, 03.40» en las fotocopias y las guarda, y Pedro no pregunta.
-3. **La caleta.** Maneja Lucía, imputada y sin pasaporte. La radio dice que la audiencia por el pedido de Estados Unidos quedó suspendida y que la crecida tapó la boca de agua, «por ahora». Llega el correo de Gross-Rosen: los datos son compatibles y no hay lista nominal. En San Antonio Oeste, Pedro la oye dictar el registro de Tomás. Sabe de dónde salió el aviso de la Custodia (lo que ella le dijo a Gastón y Gastón le escribió a él) y calla las dos cosas. En la caleta le da la astilla en el pañuelo: «Es tuya.» Ella cierra la mano sobre la tela sin deshacer el nudo.
-4. **El domingo.** Almuerzo en Los Tilos con Javier, Malena y Lucía. Rosa escribe un renglón y lo tapa con la mano. El lunes, feriado, Pedro duerme hasta las ocho.
 
-## Qué aprende cada uno
-- **Pedro:** que la Lista no trae la palabra de su padre, lo de Gross-Rosen, que Lucía transcribe los registros y que la audiencia de Estados Unidos quedó suspendida.
-- **La jueza:** quién abrió y que ellos lo sabían, los turnos de Malena y la piedra.
-- **Lucía:** que está imputada; qué buscó en el 28/3 no lo cuenta.
+En el pabellón, los de la cadena despiertan y dictan nombres. Nadia registra hora, nombre y quién lo dijo, y marca las coincidencias. Pedro espera en vano la palabra de Javier. Ismael dobla la túnica, da por terminada la Comunidad y dicta sus nombres ante una mujer que objeta que los Hermanos carecían de nombre.
 
-## Qué cambia
-El Umbral se disuelve, el oficial queda desarmado, Lucía queda imputada, la astilla pasa a ser de ella y Pedro deja la guardia.
+Al alba quedan varios sin parpadear. La jueza oye de Pedro que el oficial abrió por decisión propia y que ellos sabían de su turno. Malena confirma que tenía los turnos. El oficial entrega arma y credencial. Nadia aporta 211 nombres distintos y la piedra de su hermano. La jueza incorpora ambos a la causa, cita a los 180, remite lo de Lucía a la fiscalía y deja a Pedro y Malena bajo evaluación.
 
-**Apertura:** diálogo. **Cierre:** consecuencia sin gancho. Última oración: «Había dormido de corrido.»
+En el hospital Pedro hace turnos con Susana y Nadia. Los estudios dan normales. El miércoles 30, a las 11.10, Pedro le dice a Lucía que estuvo ausente diez días y once horas. Ella busca «28/3, 03.40» en las fotocopias de Rosa y devuelve el sobre en silencio.
+
+El sábado 3 Lucía maneja pese a la indicación del alta. Pedro se entera de la imputación y del pasaporte en poder de la fiscalía. Ambos oyen que se suspende la audiencia por el pedido estadounidense y que la crecida tapó la boca de agua. En Los Menucos leen que los datos de la Lista son compatibles con un subcampo de mujeres. En el hotel Pedro oye a Lucía dictar el registro de Tomás y se guarda lo que oyó y cómo cree que la Custodia llegó a la casa.
+
+En la caleta Lucía recibe de Pedro la astilla en el pañuelo anudado de Javier. En Los Tilos Rosa tapa un renglón del cuaderno. El lunes Pedro duerme de corrido.
+
+**Apertura** en diálogo. **Cierre** en consecuencia sin gancho. Última oración «Había dormido de corrido.»
 
 ## Imágenes ya usadas: no repetir
-- El nombre antes del vaso de agua; la cruz al costado.
-- «La jueza se dio vuelta hacia la pared.»; el teléfono que baja con el «Sí».
-- La túnica doblada; la faja con el sello en dos mitades.
-- El arma con la culata para adelante; «El muchacho fue solo.»
-- La piedra en la bolsa sobre el cuaderno.
-- La pomada en los ojos; la sonda y la cinta en la mejilla.
-- La llave en el marco de la ventana.
-- El parte al despertar.
-- La carta desplegada en la meseta; «Ya van dos.»
-- «Pedro tardó en entender que dictaba.»; «Eso tampoco se lo iba a decir.»
-- El nudo sin deshacer; los loros por encima de los dos.
-- El renglón tapado con la mano.
+
+- El nombre antes del agua, la cruz al margen, la túnica doblada.
+- El sello partido, los labios de la jueza al leer, la bolsa sobre el cuaderno.
+- La llave en la ventana, la carta náutica en la meseta, las vueltas al auto.
+- El agua contra el muro, el pañuelo anudado, la mano sobre el renglón.
