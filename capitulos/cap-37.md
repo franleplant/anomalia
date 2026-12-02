@@ -28,13 +28,13 @@ Salió por la barrera de a pie. El molinete giró para afuera.
 
 * * *
 
-El jueves a la tarde la resolución estaba impresa sobre la mesa larga del ahumadero, subrayada en amarillo con el resaltador de las facturas de Facundo. Nadia la sabía de memoria y empezó por el final: no ha lugar. Estados Unidos reclamaba el elemento por la Cancillería, la Cancillería pedía prudencia, y la audiencia por ese pedido quedaba fijada para el lunes 21. Los peritos médicos medían el riesgo para la vida de la solicitante con los números que Lucía les había dado. A ella la nombraba, con su documento, para que se abstuviera de todo contacto. Entre comillas había una sola línea:
+El jueves a la tarde la resolución estaba impresa sobre la mesa larga del ahumadero, subrayada en amarillo con el resaltador de las facturas de Facundo. Nadia la sabía de memoria y empezó por el final: «No ha lugar». Estados Unidos había pedido el elemento por la vía del tratado. La Cancillería pedía prudencia y la audiencia por ese pedido quedaba fijada para el lunes 21. Los peritos médicos medían el riesgo para la vida de la solicitante con los números que Lucía les había dado. A ella la nombraba, con su documento, para que se abstuviera de todo contacto. Entre comillas había una sola línea:
 
 > Conforme lo consignado por la propia presentante en la planilla acompañada, «fuera de la Anomalía, se duerme».
 
 —Con la coma y todo —dijo Lucía—. El Centro tardó veinte años en citarme así. No apelo.
 
-Malena publicó la nota a las seis, con el no ha lugar en el título. En la tele de la cocina, ante el Senado de Estados Unidos, Caroline se sacó el guante derecho y leyó una declaración de abogados, sin el abuelo dicho en inglés. Facundo apagó la tele.
+Malena publicó la nota a las seis, con el «no ha lugar» en el título. En la tele de la cocina, ante el Senado de Estados Unidos, Caroline se sacó el guante derecho y leyó una declaración de abogados, sin el abuelo dicho en inglés. Facundo apagó la tele.
 
 El martes llegó Gastón con la nota técnica, que su amigo de Hermanus iba a hacer circular entre los geofísicos del Atlántico Sur. Según la nota, su colega de Hermanus no veía una caída equivalente el 23 de julio, y la de junio coincidía con actividad geomagnética. Gastón leía como local la de las dos y catorce, de su estación frente al Brazo, y no le encontraba causa natural. En la tercera hoja, el lóbulo de África se ahondaba más del doble de rápido que el de acá.
 
@@ -68,7 +68,7 @@ Malena abrió un cuaderno sobre la mesa. Desde principios de septiembre filmaba 
 
 —Ese sábado está él —dijo Lucía.
 
-—El de la libreta, en la playa —dijo Pedro por el altavoz—. El que borró «derrumbe» y escribió «voladura». ¿Le van a avisar?
+—El de la libreta, en la playa —dijo Pedro por el altavoz—. El que escribió el nombre cuando su superior le dijo que eso no iba en un parte. ¿Le van a avisar?
 
 —No le pedimos nada —dijo Lucía—. Que elija él.
 
@@ -106,15 +106,11 @@ Susana se le paró a la izquierda, tan cerca que le tocaba la manga.
 
 —Yo también estaba —dijo—. Ponete a mi lado.
 
-Lucía bajó en cuclillas contra la lápida, con la espalda en la piedra fría y las rodillas contra el pecho, y siguió llorando ahí, con la boca abierta, mojándose la manga de la campera. El hombre de la escoba dejó de barrer. Susana no le hizo ninguna seña para que se fuera.
+Lucía bajó en cuclillas contra la lápida, con la espalda en la piedra fría y las rodillas contra el pecho, y siguió llorando ahí, con la boca abierta, mojándose la manga de la campera. El hombre de la escoba dejó de barrer. Susana no le hizo ninguna seña para que se fuera. Del bolsillo, Lucía sacó el cronómetro y lo abrió con el pulgar, sin mirarlo, para la hora.
 
-Lucía sacó el cronómetro del bolsillo y lo abrió con el pulgar, sin mirarlo, para la hora.
-
-Susana le cerró la tapa del cronómetro con la palma y le dejó la mano encima, apretada, hasta que la tapa hizo clic. Miró la lápida.
+Susana le cerró la tapa del cronómetro con la palma y le dejó la mano encima, apretada, hasta que la tapa hizo clic. Cuando Lucía pudo respirar por la nariz, Susana la levantó tirándole del codo y juntó las flores viejas en el plástico de las nuevas. Miró la lápida.
 
 —Raúl —dijo.
-
-Cuando Lucía pudo respirar por la nariz, Susana la levantó tirándole del codo y juntó las flores viejas en el plástico de las nuevas. Fueron hacia la salida por la calle de adentro.
 
 * * *
 
@@ -138,11 +134,9 @@ Lucía cruzó la vereda hasta quedar delante del portón, sin credencial, con la
 
 El oficial miró por encima de los anteojos a la gente de las mantas, que había dejado de hablar. Pasó un colectivo por la Bustillo y frenó en la parada, y Lucía oyó cómo se cerraban las puertas sin que bajara nadie. Desde atrás, uno de los otros dos prefectos le dijo «Señor», bajo, una vez.
 
-El oficial sacó un llavero del cinturón. Abrió el candado, desenrolló la cadena y la dejó colgando del alambre. Empujó el portón hacia adentro. Caminó hasta la puerta del pabellón, metió la llave y abrió. La faja se partió por el medio, sobre el sello, con un ruido de papel seco.
+Del cinturón, el oficial sacó un llavero. Abrió el candado, desenrolló la cadena y la dejó colgando del alambre. Empujó el portón hacia adentro. Caminó hasta la puerta del pabellón, metió la llave y abrió. La faja se partió por el medio, sobre el sello, con un ruido de papel seco.
 
-Uno de los otros dos se corrió contra el alambre. El tercero se plantó al lado de la puerta, se llevó la radio a la boca y habló sin sacarle los ojos de encima al oficial: «Puesto pabellón a Bariloche. El oficial de guardia abrió el portón y la puerta. Hay civiles ingresando. Solicito instrucciones».
-
-El oficial le sostuvo la mirada y no le sacó la radio.
+Uno de los otros dos se corrió contra el alambre. El tercero se plantó al lado de la puerta, se llevó la radio a la boca y habló sin sacarle los ojos de encima al oficial: «Puesto pabellón a Bariloche. El oficial de guardia abrió el portón y la puerta. Hay civiles ingresando. Solicito instrucciones». El oficial le sostuvo la mirada y lo dejó terminar.
 
 La gente empezó a entrar de a dos, por el lado que el tercer prefecto dejaba libre, con las colchonetas a cuestas. Lucía entró entre los primeros. Al pasar vio a Malena en la vereda, de espaldas al portón, con el teléfono en la oreja: «Sí. Abierta. Frente al Centro Atómico. Ahora». Pedro cruzó el portón y se puso en la puerta del pabellón.
 
@@ -164,9 +158,7 @@ La primera hora volvían tarde y de a muchos. Algunos volvían, miraban otra vez
 
 —Hermana, la gente tiene frío.
 
-Lucía le dio vuelta el cuaderno para que viera los renglones.
-
-—Todavía vuelven a la media hora.
+—Todavía vuelven a la media hora —dijo Lucía, y le dio vuelta el cuaderno para que viera los renglones.
 
 Una señora de las que se habían ido dos veces se acercó con la manta apretada y le dijo que se quería ir, que tenía nietos. Lucía le señaló la puerta.
 
@@ -174,7 +166,7 @@ Una señora de las que se habían ido dos veces se acercó con la manta apretada
 
 La señora salió entre Pedro y el marco. Lucía tachó su renglón y rehízo la cuenta en el margen.
 
-Antes de la medianoche llegó el primer patrullero, con la sirena apagada y las luces encendidas, y detrás el gendarme de la barrera, corriendo, con la gorra en la mano. Lucía fue hasta la puerta. Pedro estaba en el marco, de espaldas a la calle, con la férula contra el pecho, y miraba hacia adentro. Miraba la sala, la gente, a ella. Al casco, nunca.
+Antes de la medianoche llegó el primer patrullero, con la sirena apagada y las luces encendidas, y detrás el gendarme de la barrera, corriendo, con la gorra en la mano. Lucía fue hasta la puerta. Pedro estaba en el marco, de espaldas a la calle, y miraba hacia adentro. Miraba la sala, la gente, a ella. Al casco, nunca.
 
 Un policía joven se asomó por encima del hombro de Pedro para ver qué había. Así, inclinado, con una mano en el marco, dejó de moverse. La radio que llevaba en el pecho lo llamó por el número del patrullero, una vez y otra, y la contestó su compañero.
 
@@ -188,11 +180,11 @@ Lucía volvió a su colchoneta. Pasada la medianoche, los renglones se acortaron
 
 —Ahora —dijo.
 
-Lo demás ya lo conocían de la playa. Las colchonetas formaron cuatro filas que salían de un punto junto al casco, con cartón abajo. La gente se sentó de a uno, mano con mano, sin guantes, de espaldas al centro para no mirarlo; Ismael encabezó una fila y Dekker otra. Nadia colgó el suero de una viga, y los voluntarios esperaron de pie con las mantas plateadas abiertas, para acostar de costado a cada uno apenas Lucía soltara y abrigar al que volviera temblando. Malena filmaba desde la pared.
+Lo demás ya lo conocían de la playa. Las colchonetas formaron cuatro filas que salían de un punto junto al casco, con cartón abajo. La gente se sentó de a uno, mano con mano, sin guantes, de espaldas al centro para no mirarlo; Ismael encabezó una fila y Dekker otra. Nadia colgó el suero de una viga, y los voluntarios esperaron de pie con las mantas plateadas abiertas, para echarle una manta encima a cada uno apenas Lucía soltara y abrigar al que volviera temblando. Malena filmaba desde la pared.
 
-Susana entró del brazo de un voluntario, se sentó en la colchoneta de la izquierda del casco y estiró la mano.
+Susana entró del brazo de un voluntario y se sentó en la colchoneta de la izquierda del casco, a la cabeza de la primera fila. Las filas se unieron de a pares por las puntas, una vez por el fondo y otra por el frente, hasta quedar en una sola cadena. A Susana le quedó una mano libre, y la estiró.
 
-—Un cronómetro que no sea el mío —dijo Lucía, y le dio el cronómetro de su padre a Gastón.
+—Cronometrá vos —dijo Lucía, y le dio el cronómetro de su padre a Gastón.
 
 Gastón lo abrió sobre la planilla. Lucía se sacó la campera y se la dio a Nadia. Se sentó entre el casco y Susana. Le tomó la mano a su madre, que estaba fría y apretaba. Apoyó la palma desnuda en el casco, sobre el borde áspero donde faltaba una astilla.
 
@@ -210,7 +202,7 @@ Tenía frío en la cabeza rapada y un cartón colgado del cuello que le raspaba 
 
 A Rachela no le seguía ningún pueblo. Quedó un hueco del largo de un pueblo. Después, otro nombre. Entre dos nombres, la muchacha giró la cabeza hacia la de al lado, otra rapada con otro número, y le dijo en voz baja, para ella sola: «Es schreibt mit». Volvió a los nombres.
 
-Los nombres seguían. Los pueblos cambiaban de lengua a mitad de una frase. Alguien, muy lejos, le apretaba la mano izquierda. La presión se fue. Ya no había manos.
+Los pueblos cambiaban de lengua a mitad de una frase. Alguien, muy lejos, le apretaba la mano izquierda. La presión se fue. Ya no había manos.
 
 Había una galería de madera, alta, con las tablas grises de sal. La veía desde abajo, desde la altura de un chico. Contra la baranda, de espaldas, había una mujer a contraluz. Tenía las manos en la madera y cantaba bajo, en una lengua de golpes y de aire. Más allá, la niebla estaba tan baja sobre la bahía que no se veía dónde terminaba el agua.
 

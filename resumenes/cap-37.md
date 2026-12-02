@@ -2,17 +2,19 @@
 
 **POV:** Lucía Etchart. Septiembre de 2026.
 
-1. El gerente ofrece restituirle la credencial, mantener el concurso y retirar la presentación de mayo si desiste de la sesión y atribuye sus declaraciones a agotamiento y confusión. Lucía se entera de que Kreimer murió. Deja la credencial y se va sin firmar.
-2. El jueves, Lucía conoce la negativa judicial, la orden de abstenerse de contacto y la audiencia del 21 por el reclamo estadounidense. Decide no apelar. Malena publica la negativa. Caroline lee ante el Senado. El martes, Gastón distingue la caída local de las dos y catorce de la actividad geomagnética de junio y del registro de Hermanus, donde su colega no ve una caída equivalente. Lucía fija la sesión y calcula once días como foco. Nadia lee la cuenta y prepara los cuidados. Malena muestra los turnos y Pedro identifica al oficial de la libreta por altavoz. Lucía decide dejarlo elegir.
-3. En el cementerio, Susana oye que Lucía quiere mostrar primero su declaración de 2003. Lucía llora. Susana se pone a su izquierda, le cierra el cronómetro y dice «Raúl».
-4. El sábado, el oficial abre el portón y rompe la faja al abrir el pabellón. Otro prefecto da parte por radio. Malena llama a la prensa. Pedro hace guardia. Lucía destapa el casco y anota las ausencias por mirada en el cuaderno de su padre. Una mujer se va y Lucía recalcula. Un policía se ausenta al mirar. Nadia advierte del riesgo y al compañero le ordenan esperar afuera.
-5. Pasada la medianoche, dos vuelven en menos de un minuto. Lucía inicia la cadena con Susana a su izquierda. Revive su declaración, ve a Raúl escribir de madrugada y oye a Hanna Lewin decir su nombre y recitar los demás. Ya sin la presión de la mano, oye un nombre con chasquidos cuyo dueño desconoce.
+El gerente ofrece devolverle la credencial, mantener el concurso y retirar la presentación de mayo si Lucía desiste de la sesión y se retracta por escrito. Ella se entera de que Kreimer murió y deja la credencial sin firmar.
 
-**Apertura en acción y cierre en imagen.** Última oración: «Detrás de ella, en la niebla, había una isla de piedra.»
+La resolución del jueves deniega la sesión, prohíbe el contacto y fija para el lunes 21 la audiencia por el pedido estadounidense cursado por tratado. Lucía no apela. Malena publica la negativa y Caroline lee ante el Senado. El martes, Gastón interpreta como local la caída de las dos y catorce. Su colega de Hermanus no ve una caída equivalente. Lucía fija la sesión para el sábado 19. Calcula once días para ella y de seis a diez horas por integrante. Nadia organiza el cuidado y deja a Pedro fuera de la cadena por la hipotermia de julio. Malena muestra los turnos. Pedro reconoce al prefecto que escribió el nombre pese a la indicación de su superior. Lucía lo deja elegir si abre.
+
+En el cementerio, Susana oye que Lucía quiere mostrar primero su declaración de 2003. La acompaña mientras llora, le cierra el cronómetro y dice «Raúl». Esa noche el prefecto abre, otro da parte, Malena llama a la prensa y Pedro queda de guardia. Lucía destapa el casco y mide las ausencias. Una mujer se retira y Lucía recalcula. Un policía se ausenta al mirar y al compañero le ordenan esperar afuera.
+
+Pasada la medianoche, dos vuelven en menos de un minuto. Las cuatro filas se enlazan por los extremos. Gastón recibe el cronómetro y Susana le da la mano a Lucía, que pide su declaración, las primeras noches de Raúl y a la diecisiete. Al soltar revive 2003, ve escribir a Raúl y oye a Hanna Lewin recitar. Cuando cesa la presión de la mano, oye un nombre cuyo dueño desconoce.
+
+**Apertura en acción. Cierre en imagen, dentro de la ausencia.** Última oración «Detrás de ella, en la niebla, había una isla de piedra.»
 
 ## Imágenes ya usadas: no repetir
 
-- Credencial con foto hacia arriba, molinete, crisantemos con plástico, clic del cronómetro.
-- Colectivo sin pasajeros que bajen, faja partida, cigarrillo detenido camino a la boca.
-- Servilleta con la caída magnética, quemadura en el nudillo, vaso a medias.
-- Hueco del largo de un pueblo, pelo rubio en los ojos, tablas grises de sal.
+- Credencial con la foto hacia arriba junto al termo.
+- Crisantemos en plástico, manga mojada, clic del cronómetro.
+- Faja partida sobre el sello, cigarrillo detenido, caída magnética en una servilleta.
+- Vaso a medias, nudillo quemado, hueco del largo de un pueblo, tablas grises de sal.

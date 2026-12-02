@@ -1,25 +1,25 @@
 # Estado de los hilos después de cap-37
 
-**Recierre beta del 2026-11-30** sobre el texto vigente de `capitulos/cap-37.md` («La puerta del pabellón», v28). Lucía lleva el punto de vista. En septiembre de 2026, la oferta cae el lunes 7 según la ficha. La resolución se lee el jueves 10 por la tarde y Malena publica a las seis. El plan se discute el martes 15. Lucía avisa a Susana el jueves 17. La sesión empieza el sábado 19 a la noche y la cadena, pasada la medianoche del 20. La audiencia por el reclamo estadounidense queda fijada para el lunes 21.
+**Recierre sobre el texto vigente de `capitulos/cap-37.md` (v33).** Lucía lleva el punto de vista. En septiembre de 2026, la oferta cae el lunes 7 según la ficha. La resolución se lee el jueves 10 por la tarde y Malena publica a las seis. El plan se discute el martes 15. Lucía avisa a Susana el jueves 17. El sábado 19 la gente se reúne desde las nueve y Pedro llega poco antes de las diez. El casco cobra la primera ausencia anotada entre las 22.20 y las 22.45. El policía joven se ausenta antes de medianoche, sin duración indicada. Lucía suelta el casco pasada la medianoche del 20. La audiencia por el pedido estadounidense queda fijada para el lunes 21.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | Las miradas despiertan el núcleo (R15, R16). La primera ausencia anotada va de 22.20 a 22.45. La primera hora los retornos se cuentan por decenas de minutos. Pasada la medianoche, dos seguidos de una fila vuelven en menos de un minuto. Lucía arma cuatro filas con contacto de piel (R9), calcula once días para el foco y de seis a diez horas por persona con ciento ochenta (R10). Rehace la cuenta cuando una mujer se va. Pide el archivo en voz alta y suelta (R20). La página termina dentro de su ausencia. La duración efectiva de la cadena se cobra después | 0 |
+| H-01 El objeto y sus reglas | Las miradas despiertan el núcleo (R15, R16). Al principio los retornos se cuentan por decenas de minutos. Cuando dos seguidos de una fila vuelven en menos de un minuto, Lucía da la señal. Las cuatro filas sin guantes se enlazan por puntas alternas hasta la mano de Susana (R9). La cuenta prevé once días para el foco y de seis a diez horas por participante con ciento ochenta (R10). Lucía la rehace cuando una mujer se va. Al soltar empieza el cobro del pedido (R2, R20). La página termina dentro de su ausencia | 0 |
 | H-02 La bitácora | Las hojas de Dalldorf siguen reservadas en el juzgado | 1 |
 | H-03 El topo | Cerrado. El gerente confirma la muerte de Kreimer | 0 (cerrado) |
 | H-04 La galería y Tomás | Tomás está enterrado y el reloj sigue con Pedro. La galería que aparece en la última visión se registra en H-14 | 1 |
 | H-05 La Custodia y la extracción | La operación terminó en cap-35. Olaciregui queda bajo custodia y el archivo en el juzgado | 1 |
-| H-06 Wade Meridian | Caroline se quita el guante derecho y lee una declaración de abogados ante el Senado. Facundo apaga la tele. Sigue el reclamo estadounidense por vía diplomática | 0 |
+| H-06 Wade Meridian | Caroline se quita el guante derecho y lee una declaración de abogados ante el Senado. Facundo apaga la tele. Sigue el pedido de Estados Unidos cursado por tratado | 0 |
 | H-07 El Umbral | Los de la playa vuelven a reunirse ante el pabellón. Ismael apura el comienzo y luego encabeza una fila. Una mujer pide irse y se va | 0 |
 | H-08 La cortina de Hitler | Cerrado. El desarme de P-020 sigue en cap-20 y cap-26. En cap-26, Pedro pone el parte del periscopio a la cabeza de las carbónicas. La escena televisiva de Iriarte salió al fusionar cap-35 y cap-36 | — |
 | H-09 Raúl y 2003 | Lucía rechaza la retractación, escribe en las columnas de su padre y pide primero su propia declaración. Revive lo que dijo a los veintidós años y después ve a Raúl escribir de madrugada, con la mano firme y un vaso de agua | 0 (cierra) |
 | H-10 Pedro y la Armada | Pedro llega sin uniforme y Nadia todavía lo llama capitán. El sumario sigue fuera de escena | 0 (tenue) |
 | H-11 La Anomalía | La resolución cita «fuera de la Anomalía, se duerme». El colega de Gastón en Hermanus no ve una caída equivalente el 23 de julio. La de junio coincide con actividad geomagnética. Gastón interpreta como local la de las dos y catorce y no le encuentra causa natural. El lóbulo africano se ahonda más del doble de rápido. Se desarma PF-12 | 0 |
-| H-12 Hanna y los nombres | Hanna Lewin se nombra, recita nombres con pueblos y algunas edades, y dice «Es schreibt mit» a la mujer de al lado. Quedan pendientes la Lista y su cifra | 0 |
-| H-13 La ley | El juzgado deniega la sesión, ordena a Lucía abstenerse de contacto y fija la audiencia del 21 por el reclamo estadounidense (P-520). Lucía no apela, no firma la hoja de la Comisión y hace la sesión. Se rompen las dos fajas, Prefectura reporta el ingreso y al policía mayor le ordenan esperar afuera | 0 |
-| H-14 La mujer de la bahía | Tercera visión. El chico rubio llama a la mujer que canta de espaldas en la galería. Lucía oye el nombre entero. La cara y la identidad quedan pendientes. Empieza a desarmarse PF-13 | 0 |
+| H-12 Hanna y los nombres | Hanna Lewin se nombra, recita nombres con pueblos y algunas edades, y dice «Es schreibt mit» a la mujer de al lado. Se oye Weisz Ilma, de Debrecen. Quedan pendientes la Lista y su cifra | 0 |
+| H-13 La ley | El juzgado deniega la sesión, ordena a Lucía abstenerse de contacto y fija la audiencia del 21 por el pedido estadounidense (P-520). Lucía deja sin firma la hoja de la Comisión y hace la sesión sin apelar. El prefecto rompe la faja de la puerta al abrir, Lucía arranca la de la lona y el tercer prefecto reporta el ingreso. Al policía mayor le ordenan esperar afuera | 0 |
+| H-14 La mujer de la bahía | Después de que cesa la presión en su mano izquierda, Lucía ve a la mujer que canta de espaldas en la galería desde la altura de un chico rubio. Oye el nombre entero. La cara y la identidad quedan pendientes. Empieza a desarmarse PF-13 | 0 |
 | H-15 La guardia | Pedro se queda en el marco, de espaldas a la calle, mirando a la gente y a Lucía. Su posición invierte la guardia de 1984 | 0 |
 | H-16 Los epígrafes | El registro de Tomás acompaña cap-37 en `epigrafes/parte-5.md`. En el relato queda pendiente cómo se compusieron los registros | 0 |
 
@@ -28,8 +28,8 @@
 | facción | qué hizo según el texto | qué le toca según su cronología | capítulos sin actuar |
 |---|---|---|---|
 | La Custodia | Su última intervención queda en cap-35 | La extracción terminó. Siguen las detenciones y la causa | 1 |
-| Wade Meridian | Caroline lee ante el Senado | Última intervención pública de Caroline | 0 |
-| Estados Unidos (embajada) | Reclama el elemento por Cancillería | Tramitar el pedido en la audiencia fijada para el 21 | 0 |
+| Wade Meridian y la Fundación Pfister | Caroline lee ante el Senado | Última intervención pública de Caroline | 0 |
+| Estados Unidos (embajada) | Pide el elemento por la vía del tratado. Cancillería pide prudencia | Tramitar el pedido en la audiencia fijada para el 21 | 0 |
 | Comunidad del Umbral | Los de la playa se reúnen y forman la cadena. Ismael encabeza una fila | Al alba se define el destino de la Comunidad | 0 |
 | CNEA (Gerencia) | El gerente ofrece la credencial, el concurso y retirar la presentación de mayo si Lucía firma | Lucía rechaza la oferta. La causa sigue en manos del fiscal | 0 |
 | Justicia federal | Deniega la sesión, dicta la orden de abstención y fija la audiencia | Constatar lo ocurrido y encauzar la desobediencia en cap-38 | 0 |
@@ -37,6 +37,7 @@
 | Policía y Gendarmería | Llegan antes de medianoche. Un policía queda ausente y al compañero le ordenan esperar del lado de afuera | Sostener el perímetro hasta el relevo | 0 |
 | Prensa | Malena publica, llama con la puerta abierta y filma la cadena | Las cámaras siguen en la vereda al alba | 0 |
 | La Armada | El último acto fue la notificación de cap-35 | Siguen el sumario y la restricción de uniforme fuera de página | 1 |
+| Iriarte y la televisión | Última aparición de Iriarte en cap-13 | La intervención televisiva prevista salió en la fusión de cap-35 y cap-36 | 23 (sin acción prevista) |
 
 ## Arcos
 
@@ -45,8 +46,8 @@
 | Lucía Etchart | Rechaza la retractación, decide cómo hacer la sesión, cede al oficial la decisión de abrir y pone su declaración primero. Queda ausente | En su lugar. El costo físico y judicial sigue en cap-38 |
 | Pedro Freire | Identifica al oficial por altavoz, acepta quedar fuera de la cadena y hace guardia mirando hacia adentro | En su lugar para dar cuenta de quién abrió |
 | Susana | Se pone a la izquierda de Lucía ante la lápida, dice «Raúl» y ofrece su mano en la cadena | Cierra la distancia con su hija. Queda el cuidado de la ausencia |
-| Gastón Quiroga | Lleva la nota, explica su lectura a una periodista y se queda con planilla y cronómetro | Cumple su función de medir y de llevar la cuenta |
-| Nadia | Empieza el plan de cuidados al leer la cuenta. Advierte a la policía, prepara el suero y queda fuera de la cadena | A cargo de los ausentes y del registro al alba |
+| Gastón Quiroga | Lleva la nota y explica su lectura a una periodista. Por encargo de Lucía, abre el cronómetro de Raúl sobre su planilla | Cumple su función de medir y de llevar la cuenta |
+| Nadia | Empieza el plan de cuidados al leer la cuenta. Advierte a la policía, cuelga el suero y queda fuera de la cadena con los voluntarios | A cargo de los ausentes y del registro al alba |
 | Malena Freire | Releva los turnos y discute la filmación. Llama cuando ya abrieron y después documenta la sesión | En su lugar para responder por los turnos |
 | Facundo Tello | Sostiene la presencia pública con el guiso y recibe a la prensa | En su lugar |
 | Ismael | Apura la sesión y encabeza una fila | En su lugar para la decisión del alba |
@@ -60,7 +61,7 @@
 
 - Sigue vigente lo revelado hasta cap-35.
 - En 2003, Lucía dijo ante una comisión que los cuadernos de su padre mostraban confusión y que lo había visto tomar de noche. En las primeras madrugadas de Melipal, la mano de Raúl escribe las horas con firmeza, junto a un vaso de agua.
-- Hanna Lewin, de Breslau, se nombra antes de recitar. Está rapada y lleva un cartón al cuello. Dice nombres con pueblos y algunas edades en varias lenguas. Rachela queda sin pueblo. Entre dos nombres le dice «Es schreibt mit» a otra presa.
+- Hanna Lewin, de Breslau, se nombra antes de recitar. Está rapada y lleva un cartón al cuello. Dice nombres con pueblos y algunas edades en varias lenguas. Weisz Ilma aparece con veintiséis años y Debrecen. Rachela queda sin pueblo. Entre dos nombres le dice «Es schreibt mit» a otra presa.
 - Durante la ausencia de Lucía aparece una galería de tablas grises de sal, una mujer de espaldas que canta y una isla de piedra en una bahía con niebla. Un chico rubio llama a la mujer. Lucía oye el nombre entero y desconoce de quién es.
 - La nota de Gastón distingue la caída local de las dos y catorce de los registros de su colega de Hermanus y de la actividad geomagnética de junio.
 
@@ -104,21 +105,21 @@
 | cap-33 | 8 → 9 | las ofertas; la evacuación; el lugar vacío de Ibarra | Segundo tiempo del clímax. La guardia sostiene una meseta de tensión, con el respiro de la planilla y el mate. Las entradas de Caroline, Funes, Kreimer y Olaciregui precipitan el cierre. |
 | cap-34 | 10 → 5 | las cargas, las piedras suspendidas, el relevo y la muerte de Tomás | el cruce y el suero separan el derrumbe del relevo. La duración de la guardia se conoce desde Lucía. Baja con el parte y la llegada de la grúa. Dan respiro el mate y el deletreo de Yáñez |
 | cap-35 | 4 → 6 → 3 → 5 → 7 → 7 | declaración de Lucía, carbónica y confesión de 1984 | respiros en la orilla y en Los Tilos. El reproche del hospital y la confesión en la Base encuadran el costo de hablar |
-| cap-37 | 3 → 5 → 6 → 8 → 9 | la apertura, la radio, el policía ausente y la cadena | tras el cementerio sube desde la espera en la vereda. El guiso y la servilleta dan un respiro antes de la cadena |
+| cap-37 | 3 → 5 → 6 → 8 → 9 | el prefecto abre, la radio da parte, el policía se ausenta y Lucía suelta | La presión institucional pasa a la discusión sobre el riesgo y al llanto en el cementerio. La espera y la entrada elevan la tensión. El guiso y la servilleta dan un respiro antes del contacto. La última visión deja en suspenso el nombre |
 
 ## Voces
 
 Las voces de origen siguen en `biblia/personajes.md` y las muestras de capítulos anteriores en sus fotos.
 
-- **Lucía** (cap-37). «—No le pedimos nada —dijo Lucía—. Que elija él.» / «—Todavía vuelven a la media hora.» La medición y las órdenes cortas mantienen su voz. En la tumba se le corta la frase, como pide el arco.
-- **Pedro** (cap-37). «—El de la libreta, en la playa —dijo Pedro por el altavoz—.» / «—Voy igual —dijo Pedro, después de una sirena del puerto—. Voy a estar en la puerta.» Reconoce al hombre por el gesto del parte y dice dónde va a estar.
+- **Lucía** (cap-37). «—No le pedimos nada —dijo Lucía—. Que elija él.» / «—Cronometrá vos —dijo Lucía, y le dio el cronómetro de su padre a Gastón.» Conserva las órdenes cortas y le confía la medida a otro. En la tumba se le corta la frase.
+- **Pedro** (cap-37). «El que escribió el nombre cuando su superior le dijo que eso no iba en un parte.» / «—Voy igual —dijo Pedro, después de una sirena del puerto—. Voy a estar en la puerta.» Reconoce al hombre por lo que anotó y dice dónde va a estar.
 - **Susana** (cap-37). «—Yo también estaba —dijo—. Ponete a mi lado.» / «—Raúl —dijo.» El nombre propio es el cambio deliberado de su voz de origen.
 - **Nadia** (cap-37). «—Yo afuera de la cadena, con el suero, los once días. Y el que tiembla no entra.» / «No se despiertan. No tragan.» Su voz sigue siendo clínica.
 - **Gastón** (cap-37). «—Lo tenía crudo. Vos me dijiste.» Conserva el registro técnico y el trato directo.
 - **Facundo** (cap-37). «—Doscientos —dijo Facundo—. Cocino en la vereda. Que sea público.»
 - **Malena** (cap-37). «—A la prensa la llamo yo cuando la puerta esté abierta —dijo Malena—. Y filmo la apertura.» / «Sí. Abierta. Frente al Centro Atómico. Ahora».
 - **Ismael** (cap-37). «—Hermana, la gente tiene frío.»
-- **Hanna** (cap-37). «—*Tsvey. Dray.* Herschel Kupferberg, Bendin. Dwojra Halpern, Bendin.» / «Es schreibt mit».
+- **Hanna** (cap-37). «—*Tsvey. Dray.* Herschel Kupferberg, Bendin. Dwojra Halpern, Bendin. Weisz Ilma, *huszonhat*, Debrecen.» / «Es schreibt mit».
 - **El gerente** (cap-37). «—Firmás y el lunes tenés la credencial.» / «—Por eso digo que la Comisión se retira. No digo que se cae.»
 - **Los prefectos** (cap-37). Uno dice «Señor». El tercero reporta «Puesto pabellón a Bariloche. El oficial de guardia abrió el portón y la puerta. Hay civiles ingresando. Solicito instrucciones». El oficial de anteojos abre en silencio.
 - La mujer que se va, Caroline y los policías tienen habla referida, sin réplica textual.
@@ -129,11 +130,11 @@ Las voces de origen siguen en `biblia/personajes.md` y las muestras de capítulo
 |---|---|---|
 | testigo | Lucía pide primero su propio testimonio, ante la cadena, y deja el cronómetro con Gastón | Se paga por acción |
 | grabación | El núcleo devuelve la escena de 2003. Malena filma desde la pared con la cadena armada | Se carga. La apertura queda fuera de cámara |
-| memoria | Susana dice el nombre de Raúl. Lucía continúa sus columnas y revive lo que dijo en 2003. Hanna recita | Se paga |
+| memoria | Susana dice el nombre de Raúl. Lucía continúa sus columnas y revive lo que dijo en 2003. Hanna recita. El prefecto vuelve por lo que Pedro recuerda que anotó | Se paga en Raúl y se carga con el parte |
 | silencio | Lucía deja elegir al oficial. Él abre sin hablar y permite el aviso por radio. Pedro no responde al policía | Se carga |
 | guardia | Turnos de Prefectura. Pedro vigila el interior desde el marco | Se paga la inversión de 1984 |
 | relojes | El clic de la tapa en la tumba, el cronómetro abierto con Gastón, 22.20 / 22.45, 02.40 y el policía mirando la hora al volver | Se paga. El cronómetro queda con Gastón |
-| manos | La palma de Susana en la tapa, el cigarrillo detenido, la férula, el contacto sin guantes y el fin de la presión en la mano izquierda | Trece capítulos seguidos. La cadena le da función a la repetición |
+| manos | La palma de Susana en la tapa, el cigarrillo detenido, la férula al señalar el portón, la mano que Susana deja libre al enlazar las filas y el fin de la presión en la izquierda de Lucía | Trece capítulos seguidos. El contacto une las filas y el cese de la presión marca el último fragmento |
 | papeles | La hoja de la Comisión, la resolución subrayada con la cuenta al dorso, la nota técnica y los tres registros de turnos, ausencias y nombres por fila | Muy presente |
 | comida | El guiso en la parada y el cuchillo que Facundo alcanza al del trípode | Respiro |
 
@@ -159,20 +160,20 @@ Las voces de origen siguen en `biblia/personajes.md` y las muestras de capítulo
 | R-09 Pedro y Tomás | El reloj sigue con Pedro desde cap-35 | 1 |
 | R-10 Tomás y Olaciregui | Cerrada en cap-33 | — |
 | R-11 Lucía y Gastón | Gastón trae la nota. Lucía le confía el cronómetro de Raúl | 0 (cierra) |
-| R-12 Pedro y Valeria | Último beat en el juzgado, cap-35 | — |
-| R-13 Lucía y Dekker | Integran la misma cadena. Dekker encabeza una fila | 0 |
+| R-12 Pedro y Valeria | Último beat en el juzgado, cap-35 | 1 |
+| R-13 Lucía y Dekker | Integran la misma cadena. Dekker encabeza una fila y el pedido recupera a la muchacha que él identificó en el protocolo | 0 (cierra) |
 | R-14 Lucía y Nadia (y Julián) | Nadia pasa de objetar el riesgo a organizar el cuidado. Lucía le da la campera | 0 |
 | R-15 Lucía e Ismael | Ismael le pide empezar. Lucía le muestra los registros y espera. Él acaba encabezando una fila | 0 |
 | R-16 Javier y Rosa (y Pedro) | Último beat en Los Tilos, con el cuaderno, en cap-35 | 1 |
 | R-17 Lucía e Ibarra | Cerrada en cap-34 | — |
-| R-18 Malena y Olaciregui | Último beat indirecto, por Pedro, en cap-35 | — |
-| R-19 El oficial del parte | Pedro lo reconoce por altavoz. Lucía le deja elegir y él abre | 0 |
+| R-18 Malena y Olaciregui | Último beat indirecto, por Pedro, en cap-35. Última coincidencia en escena, cap-33 | 1 desde el beat indirecto |
+| R-19 El oficial del parte | Pedro lo reconoce por lo que anotó en la playa. Lucía le deja elegir y él abre. El tercer prefecto da parte por radio | 0 |
 | Lucía y la jueza (sin ID) | La orden pone a Lucía por nombre y documento frente a la decisión de tocar | 0 |
-| Pedro y Hollis (sin ID) | El oficio de cap-35 fue el último toque indirecto | 4 |
+| Pedro y el estadounidense de la barranca (sin ID) | El oficio de cap-35 lo trae de vuelta en la escena de Lucía. Pedro queda fuera de esa conversación | 4 para Pedro |
 
 ## Agencia
 
-Lucía rechaza la oferta, fija fecha y método, impide que la espera se convierta en entrada forzada, deja salir a quien quiere irse y hace depender el inicio de los tiempos medidos. Elige el orden del pedido. Pedro reconoce al prefecto y se hace cargo de la puerta. Sin alerta de agencia.
+Lucía rechaza la oferta, fija fecha y método, impide que la espera se convierta en entrada forzada, deja salir a quien quiere irse y decide cuándo iniciar el contacto según los tiempos medidos. Elige el orden del pedido y delega el cronómetro. Pedro reconoce al prefecto y decide ocuparse de la puerta aun fuera de la cadena. Sin alerta de agencia.
 
 ## Tema
 
@@ -181,7 +182,11 @@ Lucía rechaza la oferta, fija fecha y método, impide que la espera se conviert
 - **Pedro** reconoce al oficial y se pone en la puerta. Ante el policía guarda silencio.
 - **Malena** defiende la filmación, cede sobre la apertura y documenta la cadena. Conserva el testimonio de la sesión.
 - **Nadia** dice en voz alta el costo físico. Ante la policía lo convierte en una advertencia y queda a cargo del cuidado.
+- **Gastón** comparte su lectura con Lucía y con la periodista. En el pabellón queda a cargo de la medición pública.
+- **Facundo** ofrece cocinar en la vereda y sostiene el carácter público de la reunión.
+- **Ismael** dice que la gente tiene frío, ve los tiempos de Lucía y espera para encabezar una fila.
 - **El oficial** abre en silencio y deja que su compañero lo reporte. El tercero da parte con su identificación funcional.
+- **Hanna** dice primero su propio nombre, después los de los demás. Le habla en voz baja a la presa de al lado y sigue recitando.
 - **Caroline** lee el texto de los abogados y omite al abuelo.
 
 ## Última aparición
@@ -189,7 +194,7 @@ Lucía rechaza la oferta, fija fecha y método, impide que la espera se conviert
 | quién o qué | última aparición |
 |---|---|
 | Lucía Etchart | cap-37. Suelta el casco y queda ausente junto a él, pasada la medianoche |
-| Pedro Freire | cap-37. En el marco, con la férula, mirándola |
+| Pedro Freire | cap-37. En el marco, mirando a Lucía. La férula se ve al llegar y al señalar al oficial |
 | Susana | cap-37. A la izquierda de Lucía, mano con mano al inicio de la cadena |
 | Gastón Quiroga | cap-37. Abre el cronómetro de Raúl sobre la planilla |
 | Nadia Acosta | cap-37. Queda fuera de la cadena, con la campera de Lucía y el suero dispuesto |
@@ -203,7 +208,7 @@ Lucía rechaza la oferta, fija fecha y método, impide que la espera se conviert
 | Hanna Lewin y Raúl Etchart | cap-37, en las visiones. Raúl también está nombrado en la lápida |
 | La mujer y el chico de la galería | cap-37. En la última visión de Lucía |
 | Javier, Rosa, Olaciregui, Medina, Tomás, la Chola y Basualdo | cap-35 |
-| Kreimer y Hollis | Kreimer, nombrado en cap-37, en escena en cap-35. Hollis, nombrado en cap-35, en escena en cap-33 |
+| Kreimer y Hollis | Kreimer, nombrado en cap-37, en escena en cap-35. Hollis, aludido como el estadounidense de la barranca en cap-35, en escena en cap-33 |
 | Ibarra, los tres viejos y Funes | cap-34 |
 | Iriarte | cap-13 |
 | El casco | cap-37. Destapado, en el pabellón viejo |
@@ -211,6 +216,7 @@ Lucía rechaza la oferta, fija fecha y método, impide que la espera se conviert
 | La resolución y la nota técnica | cap-37. En el ahumadero, la cuenta en el dorso de la resolución |
 | El último cuaderno de Raúl | cap-37. Cerrado. Contiene los tiempos y el ajuste en el margen |
 | El cronómetro de Raúl y la planilla de Gastón | cap-37. Con Gastón. La planilla tiene nombres y filas |
+| El suero y las mantas plateadas | cap-37. Suero colgado de la viga y mantas abiertas en manos de los voluntarios |
 | El cuaderno de turnos y el teléfono de Malena | cap-37. El cuaderno se cierra en el ahumadero. El teléfono se usa en la vereda para llamar a la prensa |
 | La lona, las fajas y la olla | cap-37. La lona cae a los pies de Lucía. Una faja se parte sobre el sello y la otra queda arrancada. La olla está al lado de la parada |
 | El reloj de Tomás y la astilla de Javier | cap-35. Con Pedro |
@@ -230,16 +236,17 @@ Capítulos desde el último respiro: 0. El guiso y la servilleta, en la vereda, 
 
 ## AJUSTA
 
-- **A-20. Reconocimiento del oficial.** La foto anterior atribuía a Lucía el recuerdo de la libreta. Ahora Lucía identifica el turno y Pedro identifica por altavoz al de la playa, el que borró derrumbe y escribió voladura. La declaración de cap-38 sobre saber quién estaría de guardia se sostiene con lo que ambos dicen en el ahumadero.
-- **A-21. Alcance de la planilla.** Una mujer que ya había mirado se retira antes de la cadena. Lucía tacha el renglón de su cuaderno de tiempos y rehace la cuenta. La planilla de Gastón sigue registrando a los ciento ochenta convocados. Cap-38 cita como testigos a los de esa planilla. La cifra efectiva de la cadena queda sin fijar en cap-37.
-- **A-22. Policía y cuidado.** En el recierre, Nadia anuncia que serán ciento ochenta. El policía mayor recibe por radio la orden de esperar afuera antes de que se arme la cadena. Los voluntarios están listos para acostar de costado a los ausentes apenas Lucía suelte y abrigar al que vuelva temblando.
-- **A-23. Nota de Gastón.** La circulación de la nota que alcanza a Abigail conserva su función. La conclusión queda atribuida a Gastón y a su colega. En junio hay coincidencia con actividad geomagnética y en Hermanus el colega no ve una caída equivalente el 23 de julio. Gastón lee como local la de las dos y catorce.
+- **A-20. Reconocimiento del oficial.** Lucía identifica el turno y Pedro reconoce por altavoz al de la libreta. Lo recuerda por el nombre que escribió pese a la indicación de su superior. Cap-34 muestra al oficial anotando y preguntando cómo se escribe Yáñez. La indicación del superior queda referida por Pedro en cap-37. La declaración de cap-38 se sostiene con el reconocimiento y el cuaderno de Malena. La fila del 15/9 en la cronología todavía recoge el recuerdo anterior.
+- **A-21. Alcance de la planilla.** Una mujer se retira antes de la cadena y Lucía rehace la cuenta en el cuaderno de tiempos. Cap-38 cita como testigos a los ciento ochenta de la planilla de convocados. El epígrafe de cap-99 registra ciento ochenta en la cadena. Cap-37 deja el total definitivo sin fijar.
+- **A-22. Cuidado, enlace y reloj.** Las filas se enlazan por las puntas alternas. Los voluntarios esperan con las mantas abiertas para cubrir a cada ausente al soltar y abrigar al que vuelva temblando. Ismael y Lucía pueden seguir sentados al comienzo de cap-38. Gastón mide por encargo con el cronómetro que le da Lucía. En cap-38 le lleva a la jueza la planilla con el cronómetro abierto encima.
+- **A-23. Vigilia y duración.** Las miradas repetidas preceden al pedido. La señal es el regreso de dos seguidos en menos de un minuto. El contacto, el pedido y el cobro empiezan seguidos en la escena. La ficha y la fila de septiembre de `biblia/sistema.md` §6 todavía atribuyen vigilia plena a un pedido de horas.
+- **A-24. El oficio y el tratado.** La resolución de cap-37 precisa la vía del tratado. Las fotos de cap-38 y cap-99 dan por contada la detención de Hollis en Samoré. En la escena vigente de cap-35 la jueza se refiere al estadounidense de la barranca, la detención queda fuera de página y Pedro queda fuera de esa conversación.
 
 ## Para el próximo capítulo
 
-- Pedro está en el marco, de espaldas a la calle. En el pabellón, Lucía está ausente junto al casco destapado, Susana a su izquierda al armarse la cadena, Gastón con el cronómetro abierto y Nadia con el suero y los voluntarios. Malena filma desde la pared. Ismael y Dekker encabezan dos de las cuatro filas.
+- Pedro está en el marco, de espaldas a la calle. En el pabellón, Lucía está ausente junto al casco destapado. Susana queda a su izquierda, en un extremo de la cadena. Gastón tiene el cronómetro de Raúl abierto sobre la planilla. Nadia queda fuera de la cadena y los voluntarios esperan con las mantas abiertas. Malena filma desde la pared. Ismael y Dekker encabezan dos de las cuatro filas.
 - El portón queda abierto con la cadena colgando. La faja de la puerta está partida sobre el sello. Al policía mayor le ordenaron esperar afuera y retiró al joven cuando volvió. Las cámaras y el guiso están en la vereda.
 - Pedro oyó el pedido, reconoció al oficial y vio qué hizo. La filmación de Malena empieza después de la apertura. El tercer prefecto ya informó la entrada por radio.
-- Mantener la grafía de los nombres de Hanna al pasar al dictado. La última visión de Lucía ocurre después de que cesa la presión en su mano izquierda. Pedro queda fuera de la cadena.
-- La orden judicial nombra a Lucía, la audiencia por el reclamo estadounidense está fijada para el 21 y la causa de mayo sigue. Lucía toca el borde donde faltaba una astilla. La astilla de Javier sigue con Pedro.
+- Mantener Weisz Ilma, Debrecen, y Mirla Grünspan, Zawiercie, en el dictado. La última visión de Lucía ocurre después de que cesa la presión en su mano izquierda. Pedro queda fuera de la cadena.
+- La orden judicial nombra a Lucía. La audiencia por el pedido estadounidense cursado por tratado está fijada para el 21 y la causa de mayo sigue. Lucía toca el borde donde faltaba una astilla. La astilla de Javier sigue con Pedro.
 - Para rotar imágenes, quedan registrados el clic del cronómetro, el cigarrillo suspendido, la radio del policía joven contestada por su compañero, la servilleta con la caída magnética y la niebla sobre la bahía.
