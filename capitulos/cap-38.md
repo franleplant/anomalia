@@ -78,9 +78,35 @@ Pedro hizo turnos con Susana y con Nadia. El cuarto día Susana lo encontró dor
 
 Pedro dejó la llave en el marco de la ventana. Ahí quedó hasta el final. Dormía de a pedazos, con la cabeza contra la pared, y se despertaba a cualquier hora. Desde que se había retirado se despertaba siempre a la misma.
 
-El jueves vino una oficial de la fiscalía a pedir un informe médico. La médica de planta contestó que la paciente no estaba en condiciones de comparecer.
+El jueves lo hicieron esperar en un banco del pasillo del juzgado federal de Bariloche, con la bolsa de las hojas sobre las rodillas.
 
-El miércoles 30, a media mañana, Pedro estaba en la silla con el diario cerrado sobre las rodillas. Lucía parpadeó. Fue un parpadeo solo, después otro. Los ojos le cambiaron de lugar, de la pared a la ventana y de la ventana a él.
+Por el fondo del pasillo pasaron dos federales con un carro de cajas de cartón precintadas, y detrás la teniente Medina, con una caja de plomo chica rotulada «H-9 — 1997».
+
+Cuando el carro volvió vacío, trajeron a Olaciregui. Venía entre otros dos federales, sin esposas, con su paso de siempre. Pedro siguió sentado. Desde 1984 se ponía de pie cada vez que ese hombre entraba a un lugar.
+
+Olaciregui lo vio en el banco y aflojó la marcha. —¿Cómo anda tu viejo?
+
+Pedro no le dio el parte, y Olaciregui entró a la sala del fondo.
+
+A Pedro lo llamaron a otra sala, donde lo esperaba la jueza. Pedro entregó las hojas de Dalldorf, y el secretario las contó para el acta.
+
+—«Preguntado por quién le impartió en 1997 la orden de entregar el sobre, se niega a responder» —leyó la jueza—. Es su acta del 13 de julio. Le hago la pregunta otra vez, capitán, con la misma advertencia: no está obligado a contestar lo que lo exponga a un proceso. ¿Quién le dio esa orden?
+
+El secretario esperó con las manos sobre el teclado. Pedro no contestó.
+
+La jueza mandó abrir una de las cajas de cartón que la teniente había entregado esa mañana con el archivo de la Custodia. Adentro, arriba de todo, había una hoja de papel cebolla, sin membrete y sin firma, con el sello violeta «S.I.N.» corrido por la humedad.
+
+—Una copia carbónica sin firma —dictó el secretario, y se la puso a Pedro sobre la mesa.
+
+Con dos dedos, Pedro la acercó y la leyó de a renglones. Arriba decía «Portador: C.C. P. Freire». Debajo, «Destinatario: Dr. O. Kreimer». Después venían los renglones cortos, a máquina: «Conclusión de la asesoría: contaminación por reactivo de litio». «R. E.: sin acceso a la sala desde la entrega»: Raúl Etchart, el padre de Lucía. «H-9: se retira al archivo». El último estaba separado de los otros por un espacio: «De no producirse el informe, la tenencia del material de la Armada se informará como del Centro».
+
+Pedro apoyó la mano de la férula sobre su propio nombre. —Ernesto Olaciregui —dijo—. Era mi jefe.
+
+La jueza se lo dictó al secretario con la misma voz. Antes de irse, Pedro dejó sobre la mesa el pañuelo de su padre, sin abrirlo, y la jueza hizo constar que era de la familia y se lo devolvió.
+
+Más tarde, en la vereda, salió la teniente. —No declaró —dijo—. Ni el nombre. Pidió un té. Buenas tardes, capitán.
+
+El miércoles 30, a media mañana, Pedro estaba en la silla de acompañante con el diario cerrado sobre las rodillas. Lucía parpadeó. Fue un parpadeo solo, después otro. Los ojos le cambiaron de lugar, de la pared a la ventana y de la ventana a él.
 
 Pedro miró la hora en el teléfono antes de levantarse. —30 de septiembre —dijo—. Once y diez. Diez días y once horas.
 
@@ -92,9 +118,7 @@ Pedro no le preguntó qué buscaba. Fue a llamar al médico.
 
 * * *
 
-El auto se lo prestó Gastón. Manejó Lucía, porque Pedro no podía cerrar la mano sobre el volante. Los papeles del alta iban en la guantera, junto al magnetómetro de mano, y decían que no manejara hasta el control.
-
-—Por si acaso —había dicho Gastón al darle las llaves—. No lo prendas. O prendelo, total.
+El auto se lo prestó Gastón. Manejó Lucía, porque Pedro no podía cerrar la mano sobre el volante.
 
 Salieron de Bariloche el sábado 3 a la mañana, con viento. Lucía manejaba con las dos manos, más abajo de la velocidad que Pedro le conocía, y cada hora paraba en la banquina a caminar alrededor del auto. En las rodillas, Pedro llevaba la carta vieja del golfo, que ella había sacado de la guantera del auto de él. En la meseta no servía de nada, y él la había desplegado igual.
 
@@ -106,17 +130,7 @@ Salieron de Bariloche el sábado 3 a la mañana, con viento. Lucía manejaba con
 
 —Entonces voy bien.
 
-Más adelante él le marcó una curva que no venía. Ella no contestó. Pasado Jacobacci, sin que él preguntara, le dijo que el viernes la había llamado la defensora: la fiscalía la había notificado de la imputación.
-
-—¿Y el pasaporte? —preguntó Pedro.
-
-—Lo tiene la fiscalía. Para ir a la costa de Río Negro no me lo pidió nadie.
-
-—Es el mismo país.
-
-—Eso me dijo la defensora. Con otra cara.
-
-En la radio dijeron que la audiencia por el pedido de Estados Unidos quedaba suspendida mientras durara la causa. Después, que la crecida había tapado la boca de agua, debajo de la visera, y que no se iba a excavar, por ahora. Lucía bajó el volumen. —Lo mismo dijo la jueza en julio, del casco —dijo—. Ya van dos.
+En la radio dijeron que la audiencia por el pedido de Estados Unidos quedaba suspendida mientras durara la causa. Después, que la crecida había tapado la boca de agua, debajo de la visera, y que no se iba a excavar, por ahora.
 
 Cargaron nafta en Los Menucos. Al lado del surtidor, Pedro leyó en voz alta un correo que Malena le había reenviado, traducido. Era de una historiadora del museo de Gross-Rosen, en Polonia, que había recibido las actas de la Lista.
 
@@ -158,6 +172,112 @@ Los loros pasaron otra vez por encima de los dos. Lucía no deshizo el nudo. Cer
 
 El martes 6 habían llegado a Mar del Plata.
 
+> …no se encuentra autorizado al uso del uniforme, grado, insignias ni distintivos en actos y ceremonias de la Fuerza…
+
+El sobre de la Armada lo esperaba debajo de la puerta. Pedro lo abrió de pie, en la cocina, con la mano izquierda en el bolsillo del pantalón, sobre el reloj de Tomás. Por lo que había declarado le abrían un sumario. Guardó la resolución en el placard, al lado de la gorra, arriba del uniforme en su funda. Su padre se había puesto uno a los diecisiete años para ser argentino de verdad.
+
+Esa semana firmó la escritura de la casa del Puerto, con un certificado que decía lo que la médica veía. En Los Tilos avisó que desde ese mes la cuota la pagaba él, y que devolvieran la de mayo a quien la había pagado.
+
+El miércoles, en Los Tilos, Rosa lo frenó en la puerta de la pieza. Tenía la birome verde enganchada en el bolsillo del ambo. —Cortito, mi hijo —dijo—. Anoche se levantó a buscar la ventana y la médica no quiere que lo agiten.
+
+Los domingos de agosto Pedro había venido y le había hablado del tiempo. Su padre estaba en la silla, vuelto hacia la ventana del lado del mar. Pedro le sirvió el caldo y se sentó en el borde de la cama, de costado, para verle la cara. —Papá. Te vengo a contar lo de julio.
+
+Le contó la playa en orden, aunque el viejo se iba a la ventana y volvía, y le puso delante la mano de la férula para que la viera.
+
+—¿Había mar de fondo? —preguntó Javier.
+
+—Era un lago, papá. Estaba quieto.
+
+—Con agua quieta se ve todo lo que hay abajo.
+
+Cuando Pedro llegó a Tomás, bajó la voz. —Un señor se quedó en el agua sosteniendo —dijo—. Para que los demás pudiéramos salir.
+
+Javier sacó la vista de la ventana y la puso en él. Rosa había vuelto a la puerta. Fue a buscar el cuaderno de tapa azul a la cartera, lo abrió por la mitad y se lo dejó a Pedro sobre la rodilla, del derecho para él.
+
+«23/7, 02.14. Dijo: “Ya lo están mirando todos. Que no tengan miedo”».
+
+Pedro sacó del bolsillo el reloj de Tomás. Desde la playa seguía envuelto en el tiento que le había puesto Nadia. Lo desenvolvió sobre la colcha. La tapa de atrás estaba abierta. Las agujas marcaban las dos y catorce.
+
+—Esa noche estaba yo de turno —dijo Rosa—. Se sentó en la cama derecho, como cuando le pasan revista, lo dijo una sola vez y durmió hasta el desayuno.
+
+—¿Y el señor que se quedó? —preguntó Javier.
+
+—Se quedó, papá.
+
+Su padre dijo bajo una palabra con chasquidos, y Rosa cruzó la pieza y se paró al lado de la silla, donde él la pudiera ver.
+
+—Acá estoy, don Javier. —Y a Pedro, por lo bajo—. Así me llama de noche. La dice desde marzo. Yo no la sé escribir. Pongo que hizo el ruido.
+
+Javier volvió a la ventana. Pedro cerró el cuaderno sin marcar la hoja y se lo devolvió a Rosa.
+
+—Esto no sale de Los Tilos, Rosa. Ni para un juzgado.
+
+—Mire que yo a un juez no le miento, mi hijo —dijo Rosa, con el cuaderno contra el ambo.
+
+—Si un juez se lo pide, dígale la verdad. Yo no voy a decir que existe.
+
+Pedro envolvió el reloj en el tiento sin cerrarle la tapa. Al salir, su padre le dijo *meu fillo* desde la ventana.
+
+El sábado 10, a la tarde, lo pasó a buscar Malena. —¿Adónde? —preguntó ella.
+
+—A la Base.
+
+—No te dejan entrar, pa.
+
+—Por afuera.
+
+Malena estacionó frente al muro, cerca de la garita, donde había un marinero de guardia.
+
+Pedro bajó y quedó con el muro a la espalda, de cara a ella. Detrás, lejos, del lado del agua, quedaba el galpón de buzos.
+
+—Te estoy grabando, eh —dijo Malena, con el teléfono en alto.
+
+—Grabá.
+
+—¿Para qué me trajiste acá, pa?
+
+—¿Sabés qué pasó en el galpón de buzos en el 84?
+
+—Lo sé mejor que vos, Pedro —dijo Malena, sin bajar el teléfono—. El 28 de junio entró la CONADEP con sobrevivientes. Fotografiaron la planta baja.
+
+—Yo estaba en la puerta.
+
+—Te pregunté. —La voz le subió tanto que el marinero se asomó de la garita—. Cuando empezaron los juicios te pregunté dónde estabas en el 84. Me dijiste embarcado. Me dijiste el nombre del destructor y el del comandante.
+
+—Estuve embarcado. Después —dijo Pedro—. Era guardiamarina, recién destinado acá. Me pusieron de guardia en la puerta del galpón, con la orden de mirar hacia afuera. La persiana estaba baja. Del otro lado se oían voces. Al terminar la guardia firmé el parte. Sin novedad.
+
+—¿Qué decían?
+
+—Está en el expediente. Vos lo leíste.
+
+—¿Quién te puso ahí?
+
+—Olaciregui.
+
+—¿Sabías qué era el galpón?
+
+—Sabía.
+
+—¿Mamá lo sabía?
+
+—No. Se lo iba a contar cuando me retirara. Me retiré, y al tiempo empezó lo de ella.
+
+—¿Te diste vuelta?
+
+Pedro se dio vuelta. El galpón estaba lejos, detrás de otros techos. Levantó el brazo y lo señaló. —Ese —dijo—. Yo miraba para acá. —Se quedó así, con el brazo levantado, hasta que le dolió el hombro. Lo bajó y se volvió hacia ella—. En el muelle, Olaciregui me dijo que te lo iba a contar él —dijo—. Ante la jueza no abrió la boca. Seguí grabando.
+
+Malena apretó el costado del teléfono hasta que la pantalla se puso negra. —A mamá se lo ibas a contar al retirarte. ¿Y a mí?
+
+—A vos no.
+
+Malena se guardó el teléfono en el bolsillo del buzo y dejó la mano adentro. Fue hasta el auto, abrió la puerta del conductor y no subió. —¿Lo puedo publicar, pa? —preguntó desde ahí.
+
+Pedro cruzó hasta el auto. Sacó de la campera un sobre de papel madera con sus notas de servicio, desde la de aquella guardia hasta la del domingo de julio que empezaba «Para el relevo». Se lo extendió por encima de la puerta.
+
+—¿Todas? —preguntó Malena—. ¿La del 97 también?
+
+Pedro no retiró el sobre. —Todas. Publicalas.
+
 El domingo 11 almorzaron en Los Tilos con Javier, Malena y Lucía. Rosa sacó el cuaderno de tapa azul de la cartera y la birome verde, y escribió un renglón. Lo tapó con la mano mientras escribía.
 
-Pedro se despertó con luz de día. Era lunes, feriado, y el reloj de la mesa de luz marcaba las ocho. Se quedó acostado, oyendo los colectivos de la costanera, y tardó en entender qué era lo raro. Había dormido de corrido.
+Pedro se despertó con luz de día. Era lunes, feriado, y el reloj de la mesa de luz marcaba las ocho. Desde la cama oyó los colectivos de la costanera, y tardó en entender qué era lo raro. Había dormido de corrido.

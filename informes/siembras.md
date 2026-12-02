@@ -51,8 +51,8 @@ Ninguna.
 | cap-32 | 4 | 15 |
 | cap-33 | 4 | 19 |
 | cap-34 | 4 | 27 |
-| cap-37 | 9 | 37 |
-| cap-38 | 4 | 25 |
+| cap-37 | 10 | 37 |
+| cap-38 | 4 | 26 |
 | cap-99 | 2 | 21 |
 
 - Capítulos sin siembras: ninguno
