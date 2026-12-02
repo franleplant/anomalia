@@ -901,8 +901,11 @@ Registro que solo crece: una fila por cada dato importante que un personaje apre
 | Pedro Freire | Si aparece un arma en la senda, el retén hace volver a todos. Ismael firmó esa condición | cap-32 | Lucía se lo cuenta camino a la lancha y lo retoma al ver los faros. Pedro distingue la senda de la huella y ubica el retén en la ruta |
 | Pedro Freire | Un par de faros atravesado corta la bajada por la huella. Atribuye el bloqueo a Funes | cap-32 | ve los faros cruzados y oye el bocinazo. Reconoce la huella y deduce quién la cortó |
 | Lucía Etchart | Pedro atribuye a Funes el corte. Los faros están en la huella, fuera de la senda sujeta a la condición del retén | cap-32 | anota la hora al ver los faros cruzados. Pedro le aclara por dónde fue el corte y ubica el retén en la ruta |
-| Pedro Freire | Ismael y una docena ocupan la chapa a ambos lados de una línea libre hasta el agua. Nadia pone un cartón debajo y una manta plateada encima de cada peregrino | cap-32 | ve cómo Medina ordena la entrada con la linterna roja y cómo Nadia reparte el abrigo en la playa |
-| los peregrinos de la playa | Deben mirar la vela y dejar el casco sin tocar. Cada uno recibe un cartón para sentarse y una manta plateada para cubrirse | cap-32 | Nadia reparte el abrigo y les dice «Miren la vela, no la chapa. Y nadie toca.» |
+| Pedro Freire | Ismael y una docena ocupan la chapa a ambos lados de una línea libre hasta el agua | cap-32 | ve a Medina ordenar la entrada con la linterna roja y a Ismael sentarse primero en el labio |
+| Pedro Freire | Cada peregrino tiene un cartón debajo y quienes llegaron sin abrigo reciben una manta plateada | cap-32 | ve a Nadia repartir los cartones y las mantas al pie de la rampa |
+| Pedro Freire | El fardo de mantas para los ausentes queda atado al borde del bosque | cap-32 | lo distingue del fardo que Nadia usa para el reparto inicial |
+| los peregrinos de la playa | Hay cartón para cada persona y manta para quienes llegaron sin abrigo | cap-32 | Nadia les reparte el material cuando se sientan |
+| los peregrinos de la playa | Deben mirar la vela y dejar el casco sin tocar | cap-32 | Nadia les dice «Miren la vela, no la chapa. Y nadie toca.» |
 | Malena Freire | Su teléfono está sin señal en la playa | cap-32 | lo comprueba en el borde del bosque y decide grabar |
 | Gastón Quiroga | El teléfono de Malena está sin señal en la playa | cap-32 | ella le dice «Sin señal» y empieza a grabar. Gastón se corre para dejarle libre el encuadre |
 | Ernesto Olaciregui | Hay civiles en el labio y a ambos lados de la rampa | cap-32 | el hombre de los guantes se lo informa antes de pedir orden para seguir |
@@ -920,7 +923,7 @@ Registro que solo crece: una fila por cada dato importante que un personaje apre
 | Pedro Freire | Con la barcaza al garete, Olaciregui ya no puede hundir el casco bajo sus boyas. El americano lo quiere al pie de la playa, en el fondo que sondeó | cap-32 | deduce el objetivo de los disparos al ver la rampa fuera de apoyo y la lancha sobre lo hondo. Recuerda el sondeo que vio en cap-30 |
 | Lucía Etchart | El muchacho del buzo queda parado en la trayectoria del casco cuando salta la rampa | cap-32 | lo ve en la línea y lo arrastra de la manta hacia los suyos |
 | Pedro Freire | El casco baja por la línea que Lucía acaba de despejar y resbala en el borde del bajo | cap-32 | oye el ruido de la chapa, se da vuelta y mira el casco de frente |
-| Malena Freire | Su padre entra al lago hacia el casco | cap-32 | vuelve a ponerse de pie con el teléfono alzado cuando él entra. En cap-33 constata cuánto tiempo le falta |
+| Malena Freire | Su padre entra al lago hacia el casco | cap-32 | Pedro la ve otra vez de pie con el teléfono alzado al entrar al lago |
 | Pedro Freire | El borde del casco está tibio. El casco se detiene y el agua se alisa alrededor de su muñeca al tocarlo | cap-32 | entra hasta la cintura y apoya la mano derecha desnuda en el borde |
 | Lucía Etchart | Un tirón de costado puede mandar el casco a lo hondo. Para sacarlo hacen falta luz, buzos y acceso desde abajo | cap-33 | Pedro explica que el casco es liso y está sobre el labio, con el malacate sin cable y la rampa rota |
 | Lucía Etchart | El golpe de la faja baja el hombro de Pedro mientras el casco sigue fijo | cap-33 | ve que la faja resbala y cae del otro lado y que el hombro vuelve a su lugar |
