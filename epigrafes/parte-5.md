@@ -66,7 +66,7 @@
 >
 > Testigos: ninguno. L., 16 años, dormía.
 
-## cap-35
+## cap-37
 
 > Tomás Yáñez, 1952. 16 años.
 >
@@ -105,9 +105,7 @@
 > Cara: no consta. Voz: pareja; baja al final.
 >
 > Denuncia: no consta.
-
-## cap-37
-
+>
 > Tomás Yáñez, 2026.
 >
 > Pedido: sostener.
