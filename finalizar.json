@@ -238,7 +238,7 @@
    },
    "cap-33": {
     "parte": "parte-5",
-    "paso": "correcciones",
+    "paso": "hecho",
     "base": 26,
     "nueva": 27,
     "ganador": 31,
@@ -421,7 +421,8 @@
     "base": 30,
     "v1": 31,
     "modo1": 3,
-    "paso": "escritor"
+    "paso": "hecho",
+    "final": 33
    },
    "cap-34": {
     "tipo": "trama",
