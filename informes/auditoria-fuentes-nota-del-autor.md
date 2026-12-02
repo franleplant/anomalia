@@ -70,3 +70,40 @@ Investigador, gamma, 2026-12-02. Archivo auditado: `capitulos/nota-del-autor.md`
 Largo de la nota: unas 900 palabras.
 
 BLOQUEANTES: 0
+
+## Respuesta a la auditoría independiente
+
+Investigador, gamma, 2026-12-02. Respuesta a `informes/auditoria-fuentes-nota-del-autor-independiente.md`, fila por fila (las líneas son las de la nota anterior). Las fuentes que se agregan a la nota (Erichsen, sentencia Base Naval II, Goodrick-Clarke, Almirantazgo británico, informe de Balseiro) son las que abrió y registró esa auditoría. Las tablas de arriba quedan como historia; donde contradicen esta sección, manda esta sección. Largo de la nota después de los cambios: unas 1.000 palabras.
+
+| línea | fila | respuesta |
+|---|---|---|
+| 7 | Entrega de los submarinos | APLICADA. «puso… a disposición de los Estados Unidos y de Gran Bretaña; por acuerdo entre ambos, se hicieron cargo los Estados Unidos». La fila 6 de arriba («entregó») era imprecisa. |
+| 9 | Veinte kilómetros por año | APLICADA. Acotado a 1970–2020 (la tasa es de ese intervalo en ESA). |
+| 9 | Segundo centro «desde 2020» | APLICADA. «en los cinco años anteriores a 2020 se formó un segundo mínimo». Mi fila 9 lo había aceptado; la objeción es correcta. |
+| 9 | Los satélites «fallan y pierden datos» | APLICADA en versión breve: «pueden sufrir fallas, y algunos apagan instrumentos al pasar». |
+| 9 | 32.000 nT «convención de los geofísicos» | APLICADA. «un umbral que usan algunos estudios»: no es una convención general. |
+| 11 | La comisión «concluyó que no había nada de eso» | APLICADA. La conclusión se atribuye al informe de Balseiro, en sus términos técnicos; se agrega el informe a la referencia. |
+| 13 y 37 | CONADEP y «un testigo» | APLICADA. «sectores del galpón… que sobrevivientes reconocieron»; la fuente pasa a ser la sentencia Base Naval II (las fichas del ANM no abrieron). En el cierre de la línea 37 se mantiene la sustancia con redacción propia. Fuera de esta tarea: `capitulos/cap-35.md` dice «entró la CONADEP con un testigo» en voz de Malena; es voz de personaje, no narrador, pero conviene que continuidad lo mire. |
+| 15 | «mataron» | APLICADA. «la campaña de las autoridades coloniales alemanas causó… la muerte de» (incluye muertes por sed y en campos). Referencia: Gobierno alemán en lugar de Al Jazeera como principal. |
+| 15 | «en seis meses habían muerto más de mil quinientos» | APLICADA. Estimación de Erichsen atribuida, con intervalo septiembre 1906–abril 1907 y «unos mil quinientos cincuenta prisioneros namas», sin ligarla al contingente de septiembre. |
+| 15 | Coordenadas (OK, sugerencia de fuente) | APLICADA. La referencia pasa de la Autoridad Portuaria (que daba la oficina portuaria) al Almirantazgo británico. |
+| 17 | Procedencia de las mujeres judías | APLICADA. Se separa el recuento del 1/1/1945 de la procedencia de los judíos deportados entre octubre de 1943 y enero de 1945; «después de marzo de 1944». |
+| 21 | *Grey Wolf* y *Hunting Hitler* «repitieron» | APLICADA. *Grey Wolf* la presenta como residencia; la serie la explora como posible escondite. Se quita la genealogía «después». |
+| 23 | Rumor del U-530 «hecho de testimonios de pescadores y vecinos» (NO VERIFICADO) | APLICADA. Se quita el origen; queda «Circularon rumores… Ese desembarco nunca se probó». |
+| 23 | «Faltaban dieciséis hombres» como leyenda nacida de Noruega (NO VERIFICADO) | APLICADA. Era invención nuestra (memo ficticio de `cap-02`), no leyenda documentada: pasa a «Lo que inventamos» como «La novela convierte en rumor el dato de los dieciséis tripulantes del U-977». |
+| 25 | Literatura ovni-nazi | APLICADA. La novela inventa el recorrido; se nombra a Goodrick-Clarke (*Black Sun*) como estudio de esa tradición. Se conserva «sin prueba alguna» y «No la suscribe». |
+| 29 | Notas de Richter; «la comisión de 1952 dijo la verdad» | APLICADA. Notas y admisión «atribuidas a Richter» y ficticias; se quita el juicio global sobre la comisión, que ya queda dicho con precisión en «Lo que pasó». |
+| 29 (anclas) | Antecedente real del FBI | APLICADA en una cláusula: «El FBI sí archivó avisos sin corroborar sobre Hitler en la Argentina, pero los memos… son ficticios». |
+| 29 (anclas) | U-977 conservaba sus papeles de navegación | RECHAZADA. No hay en el libro un documento del U-977 que pueda confundirse con uno real; la bitácora inventada es del U-530 y la nota ya dice que su comandante declaró haber tirado la suya. Agregarlo alarga sin despejar una confusión. |
+| 29 (anclas) | Protocolo de Pfister | APLICADA. «el protocolo de Pfister y el experimento que describe» entra en la lista de invenciones. |
+| 29 | Correo de la historiadora «nunca examinó ninguna lista» | APLICADA. Se declaran ficticios el correo, su evaluación de la Lista y la conjetura sobre la nómina perdida; se quita la afirmación sobre una persona (no identificada) que no podíamos verificar. |
+| 31 | «Perón no supo nada de este objeto» | APLICADA. «Lo que la novela sugiere sobre Perón y el objeto es ficción». |
+| 33 | Cotejo de todos los nombres con registros (NO VERIFICADO) | APLICADA. Sale la afirmación general; queda el caso documentado (Weisz Margit de Debrecen → Weisz Ilma) y se agrega que algunos nombres coinciden con víctimas registradas, por ser frecuentes, y que las personas de la novela no son ellas (homónimas halladas: Hanna Lewin en Berlín, Mirla Grunspan en Krosno, Szmul Josef Kornblit en Lublin). |
+| 35 | «No encontramos documentos de que se cedieran presas a casas particulares» | APLICADA. Erichsen documenta asignaciones de presos a particulares: la frase era falsa por omisión. Queda: el trabajo forzado está documentado; la escena de la casa y el cuidado de Vogel, no. Mi NO VERIFICADO 2 de arriba queda superado. |
+| 37 | Kreimer, Olaciregui «no representan a nadie» | APLICADA. «los demás personajes ficticios… fueron creados para la novela». |
+| 37 | Comunidad del Umbral «no es ningún grupo real» | APLICADA, fundida en la misma oración («como la Comunidad del Umbral de Capilla del Monte»). |
+| varias | Puntuación, concordancia y tildes | APLICADAS: «entró en el puerto de»; «treinta y dos tripulantes»; *Memoria…* en cursiva y 1945–1946 con raya corta (hoja de estilo); coma tras fechas iniciales; «lago Nahuel Huapi»; «Base Naval Mar del Plata» y «Agrupación de Buzos Tácticos»; «hereros», «namas» (Fundéu; los capítulos no usan el plural, no hay conflicto); orden de la enumeración de Dalldorf; «se crearon como homenaje»; «32.000 nanoteslas» en cifra (dato técnico). Para ahorrar palabras, la referencia de Del Ben queda abreviada a autor, revista y año. |
+
+NO VERIFICADO que quedan en la nota como hecho: 0 (los tres señalados salieron o pasaron a invención).
+
+BLOQUEANTES: 0
