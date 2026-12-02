@@ -64,7 +64,7 @@
 
 > 7.7.51.
 >
-> Otra vez la muchacha. Llega cuando suelto el material, en el rato que después falta en el cuaderno. Rapada, flaca, con un frío que yo también siento. Dice nombres, uno detrás de otro, cada uno con la edad y un pueblo; pocos en alemán, los demás en lenguas que no hablo. Antes de la lista dice un nombre. Oigo una H y una L.
+> Otra vez la muchacha. Llega cuando suelto el material, en el rato que después falta en el cuaderno. Rapada, flaca, con un frío que yo también siento. Dice nombres, uno detrás de otro, casi todos con la edad y un pueblo; pocos en alemán, los demás en lenguas que no hablo. Antes de la lista dice un nombre. Oigo una H y una L.
 >
 > Anoto: H. L.
 >
