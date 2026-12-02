@@ -585,3 +585,4 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-12-01 23:47 · cap-99: beta (orquestador) cerrado con v24 · 0 siembras perdidas · 0 promesas sin ancla · informes/siembras.md
 - 2026-12-01 23:47 · cap-26: cerrado con v29 (3472 palabras)
 - 2026-12-01 23:55 · cap-26: beta (orquestador) cerrado con v29 · 0 siembras perdidas · 0 promesas sin ancla · informes/siembras.md
+- 2026-12-01 23:55 · Postbeta: arrancan las lecturas del libro entero (Codex sol: estructura y continuidad; Claude 1M: thriller y fluidez)
