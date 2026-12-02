@@ -8,7 +8,7 @@
 >
 > Pedido: guardar.
 >
-> Contenido: nombres, uno detrás de otro, cada uno con la edad y el pueblo. En polaco, ídish, húngaro y alemán.
+> Contenido: nombres, uno detrás de otro, con el pueblo y a veces la edad. En polaco, ídish, húngaro y alemán.
 >
 > Duración del pedido y costo: no constan.
 >

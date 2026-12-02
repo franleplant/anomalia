@@ -22,3 +22,7 @@
 
 - cap-33, «Hallado el 24/6 a la mañana, por los bomberos, con la piedra en el puño.» → «Hallado por los bomberos el 24/6 a la mañana, con la piedra en el puño.». NO. No hay error según la hoja ni ambigüedad: el registro da los datos uno por uno (cuándo, quién, cómo estaba), que es la voz del índice. Cambiar el orden no aclara nada.
 - DUDA, cap-99, «Dictado al volver: 211 nombres, sin repetir.». NO. La línea anterior es «Los demás, de 6 a 10 h.», así que «al volver» se lee como el regreso de la cadena. El registro no dice quién dictó y eso no contradice cap-38. Además es texto fijo de `plan-general.md` §4 y ancla del epílogo.
+
+## Gamma: bloqueantes finales (`informes/plan-post-beta.md`, ítem 27; CG B-03)
+
+- cap-31 (`epigrafes/parte-5.md`), «Contenido: nombres, uno detrás de otro, cada uno con la edad y el pueblo.» → «Contenido: nombres, uno detrás de otro, con el pueblo y a veces la edad.». APLICADO. Concuerda con cap-37 («A Rachela no le seguía ningún pueblo.») y con `quien-sabe-que.md`. El ancla de P-205 («Contenido: nombres, uno detrás de otro») queda intacta. La fila sin ID de cap-31 en `epigrafes/parte-5-pistas.md` citaba la oración entera y se actualizó; **ledger: ancla nueva de esa fila, si la cita entera**.
