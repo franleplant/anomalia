@@ -21,7 +21,7 @@
 **En el Brazo Última Esperanza, sobre el Nahuel Huapi**
 
 - **Tomás Yáñez**: hijo de un lanchero, noventa años; vive solo con una gata, la Chola.
-- **El vecino**: el de la camioneta y el bote, la casa más cercana a la de Tomás.
+- **El vecino**: el de la camioneta y el bote; vive en la casa más cercana a la de Tomás.
 
 **En la Armada**
 
@@ -31,9 +31,9 @@
 
 **En Capilla del Monte, al pie del cerro Uritorco**
 
-- **Ismael**: fundador de la Comunidad del Umbral, ex profesor de física de secundaria.
-- **Funes**: ex gendarme, jefe de la guardia del Umbral.
-- **Nadia Acosta**: ex enfermera de Rosario, miembro del Umbral.
+- **Ismael**: fundador de la Comunidad del Umbral, exprofesor de física de secundaria.
+- **Funes**: exgendarme, jefe de la guardia del Umbral.
+- **Nadia Acosta**: exenfermera de Rosario, miembro del Umbral.
 - **Julián Acosta**: su hermano menor, veinte años.
 
 **Los de afuera**

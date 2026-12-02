@@ -1,12 +1,12 @@
 # Nota del autor
 
-*Anomalía* es una novela. Se apoya en hechos que cualquiera puede consultar, en leyendas y en invenciones nuestras. Esta nota separa las tres cosas.
+*Para su destrucción* es una novela. Se apoya en hechos que cualquiera puede consultar, en leyendas y en invenciones nuestras. Esta nota separa las tres cosas.
 
 ## Lo que pasó
 
 El submarino alemán U-530 entró en el puerto de Mar del Plata el 10 de julio de 1945 con cincuenta y cuatro hombres. Su comandante declaró que antes de entrar había tirado al mar la bitácora y los libros secretos. El U-977 se rindió el 17 de agosto con treinta y dos tripulantes. Otros dieciséis habían desembarcado en Noruega en mayo. La Argentina puso los dos submarinos y sus tripulaciones a disposición de los Estados Unidos y de Gran Bretaña; por acuerdo entre ambos, se hicieron cargo los Estados Unidos. (*Memoria del Ministerio de Relaciones Exteriores*, 1945–1946; informes de interrogatorio estadounidenses; Pablo Del Ben, *Casus Belli*, 2025.)
 
-La Anomalía del Atlántico Sur existe. Es la región entre Sudamérica y el sudoeste de África donde el campo magnético terrestre es más débil en la superficie. Entre 1970 y 2020 se corrió hacia el oeste unos veinte kilómetros por año, y en los cinco años anteriores a 2020 se formó un segundo mínimo al sudoeste de África. Los satélites que la cruzan pueden sufrir fallas, y algunos apagan instrumentos al pasar. En el suelo no se siente. El libro toma como borde la línea de las 32.000 nanoteslas en superficie, un umbral que usan algunos estudios. (Agencia Espacial Europea, 2020; NASA, 2020; modelo IGRF-14.)
+La Anomalía del Atlántico Sur existe. Es la región entre Sudamérica y el sudoeste de África donde el campo magnético terrestre es más débil en la superficie. Entre 1970 y 2020 se corrió hacia el oeste unos veinte kilómetros por año, y en los cinco años anteriores a 2020 se formó un segundo mínimo al sudoeste de África. Los satélites que la cruzan pueden sufrir fallas, y algunos apagan instrumentos al pasar. En el suelo no se siente. El libro toma como borde la línea de 32.000 nanoteslas en superficie, un umbral que usan algunos estudios. (Agencia Espacial Europea, 2020; NASA, 2020; modelo IGRF-14.)
 
 El 24 de marzo de 1951, Perón anunció que en la isla Huemul, en el lago Nahuel Huapi, Ronald Richter había logrado «reacciones termonucleares bajo condiciones de control en escala técnica». Una comisión que integraban José Antonio Balseiro y Mario Báncora inspeccionó la isla del 5 al 8 de septiembre de 1952. En su informe, Balseiro concluyó que lo observado no demostraba reacciones termonucleares controladas. (Informe de Balseiro, 1952; Mario Mariscotti, *El secreto atómico de Huemul*, 1985; Guido Beck, 1962.)
 
