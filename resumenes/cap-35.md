@@ -1,29 +1,25 @@
 # cap-35 — Sin novedad
 
-**POV:** Lucía (24-31/7/2026) y Pedro (agosto). Texto v20 (v15 con las correcciones sin juez de v16 a v20); funde cap-35 y cap-36.
+**POV:** Lucía (24 al 31 de julio de 2026) y Pedro (agosto).
 
-## Qué pasa
-1. **Sala de clínica (vie 24).** Pedro corrige el rumbo de la ventana. Malena acusa a Lucía: «El plan era tuyo»; la mano no vuelve a cerrar. La jueza cita a Lucía; Pedro: «Andá a declarar lo que vimos».
-2. **Galpón (sáb 25).** Estados Unidos pide el casco. Lucía confiesa la astilla «desde mayo», la cámara y el acta falsa; la jueza no secuestra la astilla («Que la declare el hijo»). Lucía limpia a Gastón para el acta. Audiencia en septiembre por el pedido; deja el pasaporte. A Pedro, el pañuelo: «Declarala vos.»
-3. **Lun-vie.** Entierro; la Chola. La credencial no abre. Kreimer, con cáncer: «Las tres y doce»; él cerró la sesión y el cuarto pozo es suyo. «Una hora quince.» Jueves, la cama vacía. Viernes, el escrito.
-4. **Pedro, agosto.** Resolución y sumario; la escritura; la cuota de mayo, devuelta. Los Tilos: la entrada de las 02.14 y el reloj de Tomás; el cuaderno no sale. Juzgado (jue 13): H-9 pasa; Olaciregui; Pedro calla, lee la carbónica del sobre de 1997 (portador él, destinatario Kreimer, el litio, la tenencia «como del Centro») y dice: «Ernesto Olaciregui. Era mi jefe.» Sábado 29, frente a la Base: 1984 a Malena; las notas de servicio.
+## Qué pasa y qué cambia
 
-## Qué aprende cada uno
-- **Lucía:** el daño de Pedro; el cáncer de Kreimer; que la sesión de las 03:12 y el cuarto pozo fueron de él.
-- **La jueza:** la astilla, el acta, la cámara, Gastón limpio, la carbónica y el nombre de 1997.
-- **Pedro:** la hora de Rosa; lo que llevó en el sobre de 1997.
-- **Malena:** 1984.
+Malena le reprocha a Lucía el plan de la playa. Su padre tiene hipotermia grave, no volverá a cerrar del todo la mano ni a navegar. Pedro convence a Lucía de declarar.
 
-## Qué cambia
-Núcleo en el pabellón; Lucía sin pasaporte ni credencial; Kreimer muerto (implícito); Pedro sin uniforme en actos, con sumario; las notas, con Malena.
+En el galpón, Lucía se entera de que dos prefectos perdieron media hora mirando el casco. Un oficio de Cancillería adjunta una nota de la embajada estadounidense por Hollis, interceptado en Samoré, y anticipa el pedido del casco por tratado. Lucía declara que usó la astilla desde mayo, aporta el video del cesio, admite que calló el hallazgo de dos muertos y desmiente el acta de devolución. Exonera a Gastón para el acta. La jueza fija audiencia en septiembre por el casco y deja la astilla con la familia. Lucía deja el pasaporte y le pasa a Pedro el pañuelo con la astilla.
 
-**Apertura:** acción (la enfermera y el suero). **Cierre:** diálogo (decisión). Última oración: «—Todas. Publicalas.»
+Entierran a Tomás. El acta nueva del incendio omite la estufa y la Chola se va con Lucía. La barrera del Centro no le abre. Kreimer reconoce que cerró la sesión y que hizo el cuarto pozo. El jueves su habitación está vacía. Lucía pide la sesión.
+
+En agosto, Pedro recibe el sumario, firma la escritura y asume la cuota de Los Tilos desde septiembre. Rosa le muestra la entrada de Javier de las 02.14, la hora del reloj de Tomás. Pedro deja el cuaderno con Rosa. Ante la jueza entrega las hojas de Dalldorf, lee en la carbónica lo que llevó en 1997 y nombra a Olaciregui. Frente a la Base, Pedro le cuenta a Malena su guardia de 1984. Malena apaga el teléfono y pide permiso para publicar. Pedro le extiende todas sus notas.
+
+**Apertura:** acción, con el cambio de suero. **Cierre:** diálogo de decisión. Última oración «—Todas. Publicalas.»
 
 ## Imágenes ya usadas: no repetir
-- «Media cuarta»; los prefectos de espaldas.
-- El pañuelo sin abrir; «puntas de caño»; nieve en el lomo de la gata.
-- La luz roja; la silla fría; el colchón desnudo; la pelota roja.
-- «Las tres y doce»; «más hondo que los suyos»; «Una hora quince.»
-- La resolución junto a la gorra; «Con agua quieta se ve todo lo que hay abajo».
-- El papel cebolla; la mano de la férula sobre su nombre.
-- El brazo señalando; la pantalla negra.
+
+- «Media cuarta.»
+- Los prefectos de espaldas y el pañuelo anudado.
+- La cruz de ciprés, los caños en la nieve y la gata en la falda.
+- El lector en rojo, «Una hora quince.», el colchón desnudo y la pelota roja.
+- La resolución junto a la gorra y el reloj sobre la colcha.
+- El sello violeta corrido y la férula sobre el nombre de Pedro.
+- El brazo levantado y la pantalla negra.

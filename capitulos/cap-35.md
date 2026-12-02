@@ -8,7 +8,7 @@ La enfermera le estaba cambiando la bolsa del suero.
 
 —Bien. Anote treinta y seis y medio.
 
-Lucía había entrado con el bolso todavía colgado del hombro. Al subir, el ascensor había parado dos pisos más abajo, frente a un policía federal sentado en una silla de plástico, al lado de una puerta con la tarjeta «O. Kreimer». Lucía sacó la planilla de enfermería del pie de la cama y bajó hasta el último renglón.
+Lucía había entrado con el bolso todavía colgado del hombro. Al subir, el ascensor había parado dos pisos más abajo, frente a un policía federal sentado en una silla de plástico junto a una puerta con la tarjeta «O. Kreimer». Lucía sacó la planilla de enfermería del pie de la cama y bajó hasta el último renglón.
 
 —Treinta y seis con dos.
 
@@ -18,11 +18,11 @@ La enfermera se llevó la bolsa vacía. Pedro tenía la mano derecha vendada has
 
 —Todavía no la probé.
 
-Malena se asomó a la sala y le hizo una seña con el teléfono. En el pasillo, la enfermera ordenaba el carro de las medicaciones. Malena esperó a que Lucía cerrara la puerta.
+Malena se asomó a la sala y le hizo una seña con el teléfono. En el pasillo, al lado del carro de las medicaciones, esperó a que Lucía cerrara la puerta.
 
-—El plan era tuyo —dijo, tan alto que la enfermera dejó el carro—. «Hipotermia grave», dice la historia clínica, con esa palabra, grave. La mano es de los nervios, por el frío. No la vuelve a cerrar del todo. No vuelve a navegar. Eso se lo sacó tu plan, para que vos midieras una cosa que ya sabías.
+—El plan era tuyo —dijo, tan alto que la enfermera soltó el carro—. «Hipotermia grave», dice la historia clínica. La mano no la vuelve a cerrar del todo. No vuelve a navegar. Se metió al agua por tu plan, y vos estabas midiendo.
 
-Lucía tenía la correa del bolso en el puño. Malena fue hasta el ascensor y lo llamó. Cuando se abrió, salió Susana con una bolsa de supermercado y dos táperes. Le dio a Lucía el de arriba y un beso apurado sobre la oreja. Con el otro fue hasta la sala y abrió la puerta sin golpear.
+Lucía tenía la correa del bolso en el puño y no se defendió. Malena fue hasta el ascensor y lo llamó. Cuando se abrió, salió Susana con dos táperes. Le dio uno a Lucía con un beso apurado sobre la oreja y entró a la sala sin golpear.
 
 —Este es para el capitán.
 
@@ -34,11 +34,17 @@ El teléfono de Lucía vibró en el bolso. Era la secretaría del juzgado federa
 
 —Andá a declarar lo que vimos —dijo Pedro desde la cama.
 
-La puerta había quedado abierta. Él tenía la cara vuelta hacia la ventana del estacionamiento, y Susana, al lado, le destapaba las lentejas.
+La puerta había quedado abierta; adentro, Susana le destapaba las lentejas.
 
 —Mañana te cambian la venda. Alguien tiene que estar.
 
 —Está Malena. Lo que pasó en esa playa lo vimos vos y yo de cerca, y yo no me puedo levantar. Andá.
+
+—Me va a preguntar cómo sé las horas.
+
+—Decíselo.
+
+Susana le puso la cuchara en la mano izquierda.
 
 —Ahí voy a estar —dijo Lucía.
 
@@ -46,39 +52,41 @@ Al otro día, en el galpón de Prefectura, había cuatro prefectos, uno en cada 
 
 Gastón la esperaba adentro con una carpeta de plástico. Se había llevado la planilla de la playa para pasarla a la computadora.
 
-La jueza estaba en una mesa plegable junto a la puerta, con un gorro de lana que no se sacó y un secretario que escribía en una computadora. La silla del testigo también daba la espalda a la lona.
+La jueza estaba en una mesa plegable junto a la puerta, con el gorro de lana puesto y un secretario que escribía en una computadora. La silla del testigo también daba la espalda a la lona.
 
 —Los tengo así desde la primera noche —dijo la jueza—. Dos se quedaron mirándolo y perdieron media hora sin enterarse. Siéntese, doctora.
 
-Tocó con la birome un oficio de Cancillería: Estados Unidos pedía el casco para análisis y que soltaran al hombre que Gendarmería había parado en Samoré, y Cancillería le pedía prudencia.
+Tocó con la birome un oficio de Cancillería. Adjuntaba una nota de la embajada de Estados Unidos por Hollis, el hombre que Gendarmería había parado en Samoré, y avisaba que el casco lo iban a pedir para análisis por la vía del tratado. Cancillería le pedía prudencia.
 
 —Lejos de acá, se duerme —dijo Lucía.
 
 —Eso lo voy a decidir yo. —La jueza abrió una carpeta—. En el parte de Prefectura, el capitán Freire dice que las horas las tiene usted en una planilla.
 
-Gastón le pasó la carpeta por encima del hombro. Lucía sacó la planilla y la dejó sobre la mesa. La jueza la leyó columna por columna, anotando al margen.
+Gastón le pasó la carpeta por encima del hombro. Lucía sacó la planilla y la dejó sobre la mesa.
 
-—¿Cómo sabe lo que dice este papel? —preguntó, después de advertirle que no estaba obligada a declarar contra sí misma.
+—¿Cómo sabe lo que dice este papel? —preguntó la jueza, después de advertirle que no estaba obligada a declarar contra sí misma.
 
-Lo que le iban a preguntar el 4 de agosto como imputada se lo estaban preguntando ahora, como testigo.
+—Porque lo medí antes. Con una astilla del mismo material, sin permiso de nadie, desde mayo.
 
-—Porque lo medí antes —dijo—. Con una astilla del mismo material, sin permiso de nadie, desde mayo.
+La jueza dejó de escribir. El secretario siguió. Lucía le dio los lugares y las fechas, sacó la memoria de entre las hojas de la planilla y el secretario la conectó. En la pantalla del secretario, la aguja del contador estaba arriba, y en el cuadro siguiente estaba en cero.
 
-La jueza dejó de escribir. El secretario siguió. Lucía le dio los lugares y las fechas, y lo de fin de junio: que había entrado a la cámara de la galería, que había visto dos muertos al lado del casco, uno con la mano encima, y que no lo había denunciado. Puso la memoria al lado de la planilla.
+—¿Usted estuvo en esa galería antes del 22? —preguntó la jueza.
 
-En la pantalla del secretario, la aguja del contador estaba arriba, y en el cuadro siguiente estaba en cero.
+—A fin de junio. Entré a la cámara. Había dos muertos al lado del casco, uno con la mano encima.
+
+—¿Lo denunció?
+
+—No.
 
 —¿Y esa astilla dónde está ahora?
 
-Antes de que Lucía contestara, la jueza buscó en la carpeta una fotocopia con sello de Bariloche y leyó sin cambiar el tono:
+Lucía tenía la mano sobre el cierre del bolso. Antes de que contestara, la jueza sacó de la carpeta una fotocopia con sello de Bariloche. Arriba, en birome, alguien había escrito «Audiencia 4/8». La jueza leyó sin cambiar el tono:
 
 —«Preguntada por el paradero de la muestra mencionada, la Dra. Etchart manifiesta que pertenecía a un particular y que le fue restituida, sin aportar datos de su identidad».
 
-Lucía apoyó el bolso en las rodillas.
+—En mayo firmé que la había devuelto. No la devolví. Está acá. —Se acercó el bolso—. Es de Javier Freire, que la guarda desde 1945; me la prestaron. Si la pone debajo de esa lona, la familia no la vuelve a ver.
 
-—En mayo firmé que la había devuelto. No la devolví. Está acá. Es de Javier Freire, que la guarda desde 1945; me la prestaron.
-
-La jueza no estiró la mano. Le dictó al secretario:
+La jueza miró el bolso y no estiró la mano. Le dictó al secretario:
 
 —La testigo manifiesta tener en su poder un fragmento que pertenece a la familia Freire. No estuvo en el lugar del hecho ni se usó en él: no se secuestra; queda en poder de la familia, a disposición de la fiscalía. —Levantó la vista—. Que la declare el hijo. Hasta entonces responde usted por ella.
 
@@ -90,45 +98,51 @@ Gastón abrió la boca. Lucía habló antes.
 
 —Esa sesión no fue de él. Y en abril, la que dijo delante del grupo que él había filtrado el borrador fui yo. No había sido él.
 
-La jueza la miró por encima de la carpeta.
-
 —Repítalo para el acta. Con el nombre.
 
 Lucía lo repitió, con el nombre entero de Gastón y la fecha de la reunión. El secretario tecleó. Detrás de ella, Gastón no dijo nada.
 
 La jueza cerró la carpeta.
 
-—El elemento no sale del país. Por ahora. Por el pedido de Estados Unidos fijé audiencia en septiembre. Usted es testigo, doctora. No es perito. No lo va a tocar. Voy a mandar copia de esto a la fiscalía de Bariloche. Le van a pedir el pasaporte.
+—El elemento no sale del país. Por ahora. Por el pedido de Estados Unidos fijé audiencia en septiembre.
+
+—Lo tienen de espaldas —dijo Lucía—. Si nadie lo mira, se apaga. Alguien lo va a tener que medir.
+
+—Usted es testigo, doctora. No es perito. No lo va a tocar. —La jueza le hizo una seña al secretario—. Voy a mandar copia de esto a la fiscalía de Bariloche. Le van a pedir el pasaporte.
 
 Lucía sacó el pasaporte del bolso y lo dejó al lado de la memoria.
 
-Esa noche, en la sala de clínica, Pedro tenía el táper vacío de Susana en la mesa de luz.
+Esa noche, en la sala de clínica, Pedro estaba despierto.
 
 —¿Le dijiste todo? —preguntó.
 
-—Desde mayo. Me quedé sin pasaporte.
+—Desde mayo. Dejé el pasaporte en la mesa.
 
-Lucía sacó del bolso el pañuelo de Javier y lo dejó al lado del táper.
+Lucía sacó del bolso el pañuelo de Javier, anudado, y lo puso en la mesa de luz.
 
 —Es de tu papá —dijo—. Declarala vos.
 
 Pedro lo agarró con la mano izquierda y lo guardó en el cajón sin abrir el pañuelo.
 
-A Tomás lo enterraron el lunes en el cementerio de arriba de El Cruce, con nieve nueva sobre la tierra removida y una cruz de ciprés que había hecho y clavado el vecino. Pedro no tenía el alta.
+A Tomás lo enterraron el lunes en el cementerio de arriba de El Cruce, con nieve nueva sobre la tierra removida y una cruz de ciprés que había hecho el vecino. Pedro no tenía el alta.
 
 Del cementerio, el vecino llevó a Lucía a la orilla del Brazo, frente a lo que había sido la casa. La ceniza estaba debajo de la nieve, y asomaban puntas de caño.
 
 —Era buen vecino —dijo—. Me arregló el bote dos veces y no me cobró ninguna.
 
-Lucía se sentó en un tronco, frente a la ceniza, y el vecino se sentó al lado.
+Gastón había venido detrás.
+
+—Decí algo, Lucía.
+
+Lucía no dijo nada. Se sentó en un tronco, frente a la ceniza, y el vecino se sentó al lado.
 
 —Vino un perito del juzgado —dijo—. El acta nueva ya no dice estufa a leña.
 
-La gata había bajado detrás del vecino por la nieve, a distancia, con las patas mojadas.
+La gata había bajado detrás de ellos por la nieve, a distancia.
 
 —La Chola no se deja agarrar —dijo el vecino—. Desde el incendio duerme en mi galpón y no me deja ni tocarla.
 
-La Chola dio la vuelta al tronco, se subió a la falda de Lucía y se acomodó.
+La Chola se sentó en la nieve, lejos del tronco, de cara a la ceniza. Cuando Lucía se iba a levantar, la gata cruzó, se le subió a la falda y se acomodó.
 
 —Llévesela —dijo el vecino—. Me araña al perro.
 
@@ -136,29 +150,25 @@ La Chola dio la vuelta al tronco, se subió a la falda de Lucía y se acomodó.
 
 —Ella también, desde el miércoles.
 
-Lucía no sabía cuántos gramos comía una gata por día, ni de qué. A la gata le caía la nieve en el lomo y no se sacudía.
+Lucía no sabía cuántos gramos comía una gata por día, ni de qué. A la vuelta, con la Chola maullando en una caja de cartón con agujeros, siguió por la Bustillo hasta el Centro. En la barrera del personal pasó la credencial por el lector. La luz quedó en rojo. La volvió a pasar. El gendarme de la garita le dijo que el pabellón viejo tenía faja del juzgado desde que Prefectura había traído la cosa, y que ella no estaba en la lista. Lucía guardó la credencial en la billetera.
 
-El vecino le hizo agujeros a una caja de cartón con la punta de un cuchillo. A la vuelta, con la gata maullando en la caja, Lucía siguió por la Bustillo hasta el Centro. En la barrera del personal pasó la credencial por el lector. La luz quedó en rojo. La volvió a pasar. El gendarme de la garita le dijo que el pabellón viejo tenía faja del juzgado desde que Prefectura había traído la cosa, y que ella no estaba en la lista. Lucía guardó la credencial en la billetera.
-
-El miércoles compró bolas de fraile en la panadería de la esquina del hospital y subió hasta el piso de Kreimer. El policía federal le pidió el documento y anotó el número en una hoja.
+El miércoles subió al piso de Kreimer con bolas de fraile de la panadería de la esquina. El policía federal le pidió el documento y anotó el número en una hoja.
 
 —Diez minutos, señora —dijo.
 
 Una enfermera salía con la bandeja del desayuno entera, con el film todavía puesto.
 
-—Con lo del páncreas, ya no le pasa nada —le dijo a Lucía.
+—Con lo del páncreas ya no le pasa ni el té —le dijo a Lucía.
 
-Kreimer tenía puesto un pulóver de cuello alto encima del camisón, y al cuello le sobraban dos dedos. Los anteojos estaban sobre la frazada. La radio del de la cama de al lado hablaba bajo de los cortes de la ruta.
+Kreimer tenía puesto un pulóver de cuello alto encima del camisón, y al cuello le sobraban dos dedos. Los anteojos estaban sobre la frazada.
 
-Ella dejó la bolsa de las facturas en la mesa de luz y se sentó en la silla de las visitas. La silla estaba fría: nadie se había sentado ahí en toda la mañana.
-
-Él miró la bolsa. Limpió los anteojos con el borde de la sábana y se los puso.
+Ella dejó la bolsa de las facturas en la mesa de luz y se sentó en la silla de las visitas. Él miró la bolsa. Limpió los anteojos con el borde de la sábana y se los puso.
 
 —Las tres y doce —dijo Lucía.
 
 —La sesión la cerré a las cuatro y cuarenta. El cuarto pozo lo hice yo, más hondo que los suyos.
 
-Lucía le corrió la bolsa en la mesa de luz hasta donde él la alcanzaba con la mano, y no le contestó.
+Lucía le corrió la bolsa en la mesa de luz hasta donde él la alcanzaba con la mano.
 
 —¿Cuánto me cobró el turno? —preguntó Kreimer.
 
@@ -190,9 +200,9 @@ Lo mandó. Sacó de la billetera la credencial que no había abierto la barrera 
 
 > …no se encuentra autorizado al uso del uniforme, grado, insignias ni distintivos en actos y ceremonias de la Fuerza…
 
-En agosto, en la mesa de su cocina de Mar del Plata, Pedro abrió el sobre de la Armada de pie, con la mano izquierda en el bolsillo del pantalón, sobre el reloj de Tomás. Por lo que había dicho ante la comisión de Diputados le abrían un sumario. Llevó la resolución al dormitorio y la dejó en el estante de arriba del placard, al lado de la gorra. El uniforme colgaba debajo, en la funda del sastre. Su padre se había puesto uno a los diecisiete años para ser argentino de verdad.
+En agosto, en la mesa de su cocina de Mar del Plata, Pedro abrió el sobre de la Armada de pie, con la mano izquierda en el bolsillo del pantalón, sobre el reloj de Tomás. Por lo que había dicho ante la comisión de Diputados le abrían un sumario. Guardó la resolución en el placard, al lado de la gorra, arriba del uniforme en su funda. Su padre se había puesto uno a los diecisiete años para ser argentino de verdad.
 
-Esa semana firmó la escritura de la casa del Puerto, con un certificado que decía lo que la médica veía, y avisó en Los Tilos que desde septiembre la cuota la pagaba él y que devolvieran la de mayo, que había pagado otro.
+Esa semana firmó la escritura de la casa del Puerto, con un certificado que decía lo que la médica veía. En Los Tilos avisó que desde septiembre la cuota la pagaba él, y que devolvieran la de mayo a quien la había pagado.
 
 El domingo, en Los Tilos, Rosa lo frenó en la puerta de la pieza. Tenía la birome verde enganchada en el bolsillo del ambo.
 
@@ -210,7 +220,7 @@ Le contó la playa en orden, aunque el viejo se iba a la ventana y volvía, y le
 
 —Con agua quieta se ve todo lo que hay abajo.
 
-Era la voz de los días buenos, la del marinero, y le duró una frase. Cuando Pedro llegó a Tomás, bajó la voz.
+Cuando Pedro llegó a Tomás, bajó la voz.
 
 —Un señor se quedó en el agua sosteniendo —dijo—. Para que los demás pudiéramos salir.
 
@@ -218,15 +228,15 @@ Javier sacó la vista de la ventana y la puso en él. Rosa había vuelto a la pu
 
 «23/7, 02.14. Dijo: Ya lo están mirando todos. Que no tengan miedo».
 
-Pedro sacó del bolsillo el reloj de Tomás. Desde la playa seguía envuelto en el tiento que le había puesto Nadia. Lo abrió sobre la colcha. La tapa de atrás estaba abierta. Las agujas marcaban las dos y catorce.
+Pedro sacó del bolsillo el reloj de Tomás. Desde la playa seguía envuelto en el tiento que le había puesto Nadia. Lo desenvolvió sobre la colcha. La tapa de atrás estaba abierta. Las agujas marcaban las dos y catorce.
 
-—Esa noche estaba yo de turno —dijo Rosa, bajo—. Se sentó en la cama derecho, como cuando le pasan revista, y lo dijo una sola vez. Después durmió hasta el desayuno.
+—Esa noche estaba yo de turno —dijo Rosa—. Se sentó en la cama derecho, como cuando le pasan revista, lo dijo una sola vez y durmió hasta el desayuno.
 
 —¿Y el señor que se quedó? —preguntó Javier.
 
 —Se quedó, papá.
 
-Su padre lo pensó y dijo la palabra con chasquidos. La dijo bajo, y Rosa cruzó la pieza y se paró al lado de la silla, donde él la pudiera ver.
+Su padre dijo bajo una palabra con chasquidos, y Rosa cruzó la pieza y se paró al lado de la silla, donde él la pudiera ver.
 
 —Acá estoy, don Javier. —Y a Pedro, por lo bajo—. Así me llama de noche. La dice desde marzo. Yo no la sé escribir. Pongo que hizo el ruido.
 
@@ -238,7 +248,7 @@ Javier volvió a la ventana. Pedro cerró el cuaderno sin marcar la hoja y se lo
 
 —Si un juez se lo pide, dígale la verdad. Yo no voy a decir que existe.
 
-Rosa puso la birome verde adentro del cuaderno, de señalador, y lo guardó en la cartera. Pedro envolvió el reloj en el tiento sin cerrarle la tapa y se lo guardó en el bolsillo. Al salir, su padre le dijo *meu fillo* desde la ventana.
+Pedro envolvió el reloj en el tiento sin cerrarle la tapa. Al salir, su padre le dijo *meu fillo* desde la ventana.
 
 El jueves 13 lo hicieron esperar en un banco del pasillo del juzgado federal, con la bolsa de las hojas sobre las rodillas. En el banco de enfrente, citado para la tarde, Basualdo levantó un atado sin abrir, y Pedro le contestó con la cabeza.
 
@@ -262,7 +272,7 @@ La jueza mandó abrir, delante de la cámara, una de las cajas de cartón que la
 
 —Una copia carbónica sin firma —dictó el secretario, y se la puso a Pedro sobre la mesa.
 
-Pedro la acercó con dos dedos y la leyó de a renglones. Arriba decía «Portador: C.C. P. Freire». Debajo, «Destinatario: Dr. O. Kreimer». Después venían los renglones cortos, a máquina: «Conclusión de la asesoría: contaminación por reactivo de litio». «R. E.: sin acceso a la sala desde la entrega». «H-9: se retira al archivo». El último estaba separado de los otros por un espacio: «De no producirse el informe, la tenencia del material de la Armada se informará como del Centro».
+Pedro la acercó con dos dedos y la leyó de a renglones. Arriba decía «Portador: C.C. P. Freire». Debajo, «Destinatario: Dr. O. Kreimer». Después venían los renglones cortos, a máquina: «Conclusión de la asesoría: contaminación por reactivo de litio». «R. E.: sin acceso a la sala desde la entrega»: Raúl Etchart, el padre de Lucía. «H-9: se retira al archivo». El último estaba separado de los otros por un espacio: «De no producirse el informe, la tenencia del material de la Armada se informará como del Centro».
 
 Pedro apoyó la mano de la férula sobre su propio nombre.
 
@@ -284,11 +294,9 @@ El sábado 29, a la tarde, lo pasó a buscar Malena.
 
 —Por afuera.
 
-—Ayer fue viernes y no fui a verlo —dijo Malena, en el semáforo de la avenida—. Ya me mandó a pedir que vaya. Le mandé la nota.
+Malena estacionó frente al muro, cerca de la garita, donde había un marinero de guardia.
 
-Estacionó frente al muro, del lado de la calle, cerca del puesto de guardia. Un marinero de guardia seguía en su garita.
-
-Pedro bajó y quedó con la calle adelante y el muro a la espalda, de cara a ella. Detrás, lejos, del lado del agua, quedaba el galpón de buzos. El viento venía del norte, suave, el primero del invierno que no cortaba la cara.
+Pedro bajó y quedó con el muro a la espalda, de cara a ella. Detrás, lejos, del lado del agua, quedaba el galpón de buzos.
 
 —Te estoy grabando, eh —dijo Malena, con el teléfono en alto.
 
@@ -304,9 +312,9 @@ Pedro bajó y quedó con la calle adelante y el muro a la espalda, de cara a ell
 
 —Te pregunté. —La voz le subió tanto que el marinero se asomó de la garita—. Cuando empezaron los juicios te pregunté dónde estabas en el ochenta y cuatro. Me dijiste embarcado. Me dijiste el nombre del destructor y el del comandante.
 
-—Estuve embarcado. Después —dijo Pedro—. En el ochenta y cuatro era guardiamarina, recién destinado acá. Me pusieron de guardia en la puerta del galpón, con la orden de mirar hacia afuera. La persiana estaba baja. Del otro lado alguien hablaba. Reconocía un lugar: decía dónde había estado y qué había en cada parte. Al terminar la guardia firmé el parte. Sin novedad.
+—Estuve embarcado. Después —dijo Pedro—. En el ochenta y cuatro era guardiamarina, recién destinado acá. Me pusieron de guardia en la puerta del galpón, con la orden de mirar hacia afuera. La persiana estaba baja. Del otro lado se oían voces. Al terminar la guardia firmé el parte. Sin novedad.
 
-—¿Qué decía?
+—¿Qué decían?
 
 —Está en el expediente. Vos lo leíste.
 
@@ -330,13 +338,19 @@ Pedro se dio vuelta. El galpón estaba lejos, detrás de otros techos. Levantó 
 
 Se quedó así, con el brazo levantado, hasta que le dolió el hombro. Lo bajó y se volvió hacia ella.
 
-—En el muelle quemado me avisó que si yo iba a esa playa, esto te lo contaba él —dijo—. A su manera. Fui a la playa, y ante la jueza no abrió la boca. Así que te lo cuento yo. Seguí grabando.
+—En el muelle, Olaciregui me dijo que te lo iba a contar él —dijo—. Ante la jueza no abrió la boca. Seguí grabando.
 
-Malena apretó el costado del teléfono hasta que la pantalla se puso negra. Se lo guardó en el bolsillo del buzo y dejó la mano adentro.
+Malena apretó el costado del teléfono hasta que la pantalla se puso negra.
 
-—¿Lo puedo publicar, pa?
+—A mamá se lo ibas a contar al retirarte. ¿Y a mí?
 
-Pedro abrió la campera y sacó del bolsillo de adentro un sobre de papel madera. En el sobre estaban sus notas de servicio, desde la de aquella guardia hasta la del domingo de julio que empezaba «Para el relevo». Se lo extendió.
+—A vos no.
+
+Malena se guardó el teléfono en el bolsillo del buzo y dejó la mano adentro. Fue hasta el auto, abrió la puerta del conductor y no subió. El marinero volvió a meterse en la garita.
+
+—¿Lo puedo publicar, pa? —preguntó desde ahí.
+
+Pedro cruzó hasta el auto. Abrió la campera y sacó del bolsillo de adentro un sobre de papel madera. En el sobre estaban sus notas de servicio, desde la de aquella guardia hasta la del domingo de julio que empezaba «Para el relevo». Se lo extendió por encima de la puerta.
 
 —¿Todas? —preguntó Malena—. ¿La del noventa y siete también?
 
