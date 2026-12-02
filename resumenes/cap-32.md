@@ -1,30 +1,22 @@
 # cap-32 — La rompiente
 
-**POV:** Pedro. Miércoles 22/7/2026, noche (la página no fija horas; la ficha: 19:15 a 22:12). Texto: v17 (recierre de la alfa, 2026-11-24; v12 a v17 solo cambian la forma).
+**POV** Pedro Freire. Miércoles 22 de julio de 2026, de noche. Recierre beta sobre la v21.
 
 ## Qué pasa
-1. **La lancha.** Apagada frente a la playa de la galería, Tomás al timón, Lucía con la planilla. Un hombre de casco amarillo vuelve la cara hacia lo que bajan y queda ido: «Uno menos». Pedro cuenta hombres y cajones y no mira el casco: «Lo lleva Tomás», que lo sigue por el ruido del malacate. «Son tres, caballero. En el cincuenta y dos también eran tres.» Faros cruzados en la huella: «Funes». Pedro: «Esperamos las velas». Llegan cien, más; se saca la campera y los zapatos.
-2. **La orilla.** Los peregrinos se sientan a los costados de la rampa y dejan una línea vacía; Malena, «Sin señal», graba. Olaciregui: «Seguí». El patrón grita que está notificado. «Estás en la playa, Pedro.» Pedro se le pone delante. Kreimer limpia los anteojos; Pedro lo reconoce por la mano del sobre. No vuelve a la línea. «Qué bien salió mi ahijada» / «Salió sola.»
-3. **El cable.** El americano tira al malacate y al aire; Pedro baja el fusil de un custodio. El cable se corta, la popa se va con el viento, la rampa salta. El casco baja por la línea vacía y resbala en el borde del bajo. Pedro lo mira de frente, entra al lago con Malena filmando y apoya la mano desnuda: el casco se detiene, el agua se alisa, vuelve a nevar.
 
-## Qué aprende cada uno
-- **Pedro:** la fuerza de la Custodia; Kreimer en la playa; Wade no tira a la gente.
-- **Olaciregui:** Pedro está en la playa; Malena graba.
-- **Malena:** ve a su padre entrar al agua.
+Desde la lancha apagada, Pedro ve caer a un hombre de casco amarillo que vuelve la cara hacia el casco y queda ido. Pedro cuenta a los armados y Lucía anota. Tomás oye al casco llegar a la rampa. Paran el malacate y miden eslingas. Lucía ofrece ocupar la chapa sola. Pedro insiste en esperar las velas. Tomás anticipa el tercer cajón y recuerda que en 1952 también eran tres. Lucía anota la hora de los faros cruzados que Pedro atribuye a Funes.
 
-## Qué cambia
-La promesa a Malena, rota. Pagadas P-008, P-065, P-068, P-088, P-103, P-105, P-516.
+Con las velas, Tomás los deja en tierra. Ismael y una docena ocupan la chapa y dejan libre una línea hasta el agua. Malena graba sin señal. Olaciregui ordena seguir izando con civiles en la rampa. Al ver el teléfono, frena al armado que iba por Ismael. Pedro le recuerda la prohibición de cargar. Reconoce a Kreimer por la mano que recibió el sobre en 1997. Kreimer dice que vino a firmar un papel que devuelve el nombre a un muerto y encuentra a Lucía entre las mantas. Pedro recuerda la persiana de 1984 y se queda frente a Olaciregui.
 
-**Apertura:** acción. **Cierre:** imagen con el peligro adentro. Última oración: «El agua estaba a cinco grados.»
+Llegan dos lanchas blancas. Pedro reconoce a la mujer del hotel en la segunda. El americano dispara contra la barcaza y corta el cable. Pedro baja el fusil de un custodio y Lucía arrastra a un muchacho fuera de la línea. El viento desplaza la popa y el casco baja por la rampa ladeada. Pedro entra al lago frente a la cámara de Malena y rompe su promesa. El casco se detiene bajo su mano desnuda, el agua se alisa alrededor de la muñeca y vuelve a nevar.
+
+**Apertura** Acción vista por los prismáticos. **Cierre** Imagen de peligro físico. Última oración textual «El agua estaba a cinco grados.»
 
 ## Imágenes ya usadas: no repetir
-- El hombre de casco amarillo con la soga floja.
-- El ocular que tarda en bajar.
-- «El malacate cambió de ruido».
-- Los faros cruzados en la huella.
-- Velas en frascos; «Miren la vela, no la chapa».
-- La línea vacía de la rampa al agua.
-- Los anteojos limpiados con la bufanda.
-- El molinete; el chicote contra la grúa.
-- La dársena a la hora de las lanchas del abuelo.
-- «Aquí no había brazada que lo calentara.»
+
+- El hombre de rodillas con la soga floja y el borde gris que llena el ocular.
+- Los faros cruzados después del bocinazo.
+- Las velas en frascos y la línea vacía hasta el agua.
+- La bufanda sobre el vidrio de los anteojos.
+- El chicote contra el brazo de la grúa.
+- La dársena del abuelo en un palmo de agua.

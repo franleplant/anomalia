@@ -1,217 +1,234 @@
 # Estado de los hilos después de cap-32
 
-Foto del estado del libro **después de cap-32** («La rompiente», Pedro, miércoles 22 de julio de 2026, de noche; la página no fija horas, la ficha va de las 19:15 a las 22:12), sobre el texto cerrado en `capitulos/cap-32.md` (**v17**; cerrado el 22/11 sobre v11 después de las correcciones v6 a v11 por la deriva de v4, `decisiones.md` 2026-11-22, cap-32; recerrado el 24/11 en la alfa: v12, ítem 33 de `informes/plan-revision.md`, la línea suelta ‹Pedro bajó la voz.› fundida en «—Está notificada desde el lunes —siguió, más bajo—.»; v14 y v16, correcciones sin juez de forma: «Lucía apretó la planilla», «Se lo creyó a Tomás.», «Toda la vida había tomado Pedro las marcaciones», «Pedro la vio llegar al borde del bosque.», «quedó sobre lo hondo», «y avanzó hasta que el agua le dio en la cintura»; v17, mecánica, idéntica a v16). Últimas revisiones de continuidad: `borradores/parte-5/cap-32-v4-continuidad.md` (BLOQUEANTES 0, AJUSTA 11) y `borradores/parte-5/cap-32-v12-continuidad.md` (BLOQUEANTES 0, AJUSTA 1). De v5 a v11 cambian solo palabras y colas de oración (A-2, A-11, N-7 y las correcciones mecánicas: «Volvió a nevar.», «la caleta de su padre», «su firma», «Aquí» por «Acá», «Le sacaron la soga de las manos.», «Había rolado al oeste.»); ningún hecho de esta foto cambia; de v12 a v17 tampoco (se quitó la lista ‹a la izquierda, la gente sentada› de la orilla y el lago como salida: la posición de la gente no cambia). Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-5.md` todavía no está escrito (el de cap-32 es el registro de Javier, 18 años, la rompiente). Cap-32 ya no es el último capítulo cerrado en orden de lectura (cap-33 a cap-38 y cap-99 están cerrados): esta foto no se copia a `escaleta/estado-hilos.md`, y las fotos posteriores no se reescriben (lo nuevo va como AJUSTA abajo). Cap-31 se recerró el 22/11 con la v17 (última oración: «Lucía estiró el brazo y apagó la luz de la mesa.»); no cambia nada de lo que esta foto da por hecho.
+*La rompiente*. Pedro Freire, miércoles 22 de julio de 2026, de noche. Recierre de la beta sobre el texto vigente, cotejado con la v21. Las horas de la ficha van de las 19:15 a las 22:12. En página transcurre la primera hora y Lucía anota otras horas sin que se lean las cifras.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | **Se mueve fuerte**: R15 en página dos veces: el de casco amarillo que vuelve la cara y queda ido («Tenía los ojos abiertos y la soga floja en las manos.»); Pedro no mira el casco y lo deja al oído de Tomás. R5 y R19: el casco que resbala se detiene bajo la mano desnuda de Pedro, no con eslingas («El casco se detuvo.»); el casco «Estaba tibio, más que el aire.»; el agua alrededor de la muñeca se alisa (eco de cap-00). El costo (12 min sostenidos, 2 h 20 de ausencia al soltar, `sistema.md` §6) **no se paga en este capítulo**: se cobra en cap-33. **AJUSTA A-1**: Pedro mira el casco de frente sin pérdida en página, a pocos metros del núcleo despierto; Malena filma de frente; cap-33 tiene que mostrar los minutos que pierden los que miran (R15, R16) | 0 |
-| H-02 La bitácora | Sin mover (dormancia declarada, cap-29 a cap-35) | 4 (declarada) |
-| H-03 El topo | **Se mueve (tenue)**: Kreimer y Olaciregui juntos en la playa, en página, delante de Pedro: «Ernesto», «Vos tenés la lapicera, Osvaldo»; Kreimer vino a firmar «un papel que le devuelve el nombre a un muerto» | 0 |
-| H-04 La galería y Tomás | **Se mueve**: Tomás lleva la lancha, sigue el casco de oído sin mirar la ladera, cuenta los tres cajones («En el cincuenta y dos también eran tres»), anuncia la nieve y se queda en la lancha apagada a un largo de las piedras | 0 |
-| H-05 La Custodia y la extracción | **Se mueve fuerte**: la bajada por la ladera iluminada (tablones y rodillos, malacate, tres reflectores, el generador); tres custodios viejos armados; el de los guantes sube tres cajones al túnel; con gente en la rampa, Olaciregui ordena «Seguí»; el cable cortado; el casco en el agua, en el borde del bajo. Nadie dice *con lo que haya adentro* | 0 |
-| H-06 Wade Meridian | **Se mueve fuerte**: dos lanchas desde la boca del Brazo; el americano tira al tambor y al aire, «ninguna a la orilla», y corta el cable; la mujer de los guantes de pie en la segunda lancha mira la rampa; la lancha del americano se queda sobre lo hondo con el motor en marcha. Pedro no formula el plan en página (AJUSTA A-9) | 0 |
-| H-07 El Umbral | **Se mueve fuerte**: las velas en frascos, cien y más; los peregrinos sentados a los dos costados de la rampa, la línea vacía; Ismael en el labio reza en plural; Funes corta la huella (faros cruzados, bocinazo; a quién, no en página) | 0 |
-| H-08 La cortina de Hitler | Sin mover | 2 |
-| H-09 Raúl y 2003 | Tenue: Kreimer nombra «la hija de Raúl» | 0 (tenue) |
-| H-10 Pedro y la Armada | **Se mueve**: Pedro se planta desarmado ante su mentor, «entre su mentor y la rampa»; piensa la persiana de 1984 y no la dice; «Salió sola.» | 0 |
-| H-11 La Anomalía | Sin mover en página (la estación registra sola, fuera de página; «Sin señal» es el Brazo) | 1 |
-| H-12 Hanna y los nombres | Sin mover | 6 |
-| H-13 La ley | **Se mueve**: la orden de la jueza, dicha en la playa («—Está notificada desde el lunes —siguió, más bajo—. No puede cargar ni salir del Brazo.»); el patrón: «¡Estoy notificado!»; Olaciregui la ignora; «donde bajan los buzos el jueves». El porqué de esa noche queda implícito (AJUSTA A-8) | 0 |
-| H-14 La mujer de la bahía | Sin mover (dormancia declarada) | 6 |
-| H-15 La guardia | **Punto más alto**: Pedro hace la guardia mirando a las personas; rompe la promesa y entra al agua a cinco grados hasta la cintura, quieto, con la mano en el casco | 0 |
-| H-16 Los epígrafes | `epigrafes/parte-4.md` ya escrito; `parte-5.md` sin escribir (cap-31 y cap-32 sin epígrafe) | 2 (parte-5) |
+| H-01 El objeto y sus reglas | R15: el hombre que vuelve la cara queda ido. Pedro aparta el ocular cuando se demora y Tomás sigue el casco de oído. R5 y R19: el casco que resbala se detiene bajo la mano desnuda de Pedro y se alisa un palmo de agua alrededor de la muñeca. El contacto sigue al cierre. La pérdida por ese uso se cobra al soltar en cap-33 | 0 |
+| H-02 La bitácora | Dormancia declarada de cap-29 a cap-35 | 4 |
+| H-03 El topo | Kreimer y Olaciregui se llaman por sus nombres de pila. Pedro reconoce a quien recibió el sobre de 1997. Kreimer anuncia la firma y Olaciregui se reserva el resto | 0 |
+| H-04 La galería y Tomás | Tomás pilotea, corrige la deriva de la lancha apagada con el remo, sigue la carga por el sonido, anticipa el tercer cajón por 1952 y anuncia la nieve. Después del desembarco queda a un largo de las piedras | 0 |
+| H-05 La Custodia y la extracción | Casco sobre rodillos y luego sobre la chapa. El malacate se detiene mientras miden eslingas. Ibarra sube tres cajones. Olaciregui ordena seguir con civiles en la rampa y acelera cuando rola el viento. Al cortarse el cable, el casco cae al agua | 0 |
+| H-06 Wade Meridian | Las dos lanchas llegan por el lado de la barcaza. Hollis dispara y corta el cable. Caroline observa la rampa desde la segunda lancha. Hollis queda sobre lo hondo, donde Pedro recuerda el sondeo. La intención se infiere por la maniobra | 0 |
+| H-07 El Umbral | Los peregrinos llegan con velas. Ismael y una docena ocupan la chapa a los lados de la línea vacía. Ismael reza en plural y otros lo siguen. Pedro atribuye a Funes los faros atravesados en la huella | 0 |
+| H-08 La cortina de Hitler | Último avance con la publicación de Malena en cap-30 | 2 |
+| H-09 Raúl y 2003 | Kreimer menciona a la hija de Raúl al plantear que el papel que devuelve el nombre a un muerto se firme en una oficina | 0 (tenue) |
+| H-10 Pedro y la Armada | Pedro se planta ante su mentor y recuerda la persiana de 1984. Ante el fusil del custodio interviene con las manos. Olaciregui manda bajarlo | 0 |
+| H-11 La Anomalía | Último avance con la estación de Gastón en cap-31. La falta de señal del teléfono ocurre en la costa del Brazo | 1 |
+| H-12 Hanna y los nombres | El registro de Hanna quedó en el epígrafe de cap-31. El hilo principal sigue en el mismo punto | 6 |
+| H-13 La ley | Pedro reitera la prohibición de cargar y sacar la barcaza del Brazo. El patrón se declara notificado. Olaciregui ordena seguir tirando. Pedro menciona a los buzos del jueves | 0 |
+| H-14 La mujer de la bahía | Sigue en dormancia declarada | 6 |
+| H-15 La guardia | Pedro vigila a los hombres y delega el seguimiento del casco. Después ocupa el lugar del que sostiene, con el agua a la cintura, frente al teléfono de su hija | 0 |
+| H-16 Los epígrafes | El registro de Javier a los 18 años fija a quién sostuvo en 1945, qué pidió, cuándo soltó y cuánto duró la ausencia | 0 |
 
 ## Facciones
 
-| facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
+| facción | qué hizo según el texto | qué tendría que estar haciendo entre bambalinas | capítulos sin actuar |
 |---|---|---|---|
-| La Custodia | Baja el casco por la ladera con contratados de cara vuelta; tres custodios viejos armados; el de los guantes sube tres cajones al túnel; Olaciregui ordena seguir izando con gente en la rampa y contra la orden notificada; hace tirar más rápido cuando rola el viento | 23/7 de madrugada: el seguro inmóvil (cap-33); la ladera (cap-34) | 0 |
-| Wade Meridian | Hollis y Caroline (sin nombres en página) en dos lanchas; tiros al malacate y al aire; el cable cortado | sobre lo hondo, esperando que el casco caiga donde su batimetría llega (cap-33) | 0 |
-| Comunidad del Umbral | La caravana sentada a los costados de la rampa con velas; Ismael en el labio; Funes corta la huella | cap-33: los peregrinos en el radio; Funes no usa el arma; cap-34: Gendarmería lo desarma | 0 |
-| CNEA (Gerencia) | Kreimer en la playa con el portafolios: viene a firmar la retractación | cap-35 y siguientes: la causa (P-509) | 0 (Kreimer en escena) |
-| La justicia (federal) y Gendarmería | La orden notificada, ignorada de noche; nadie de la ley en la playa | Gendarmería baja al alba; la jueza el jueves a las diez | 0 (la orden en escena) |
-| Prensa | Malena graba todo desde el borde del bosque, «Sin señal» | cap-36 | 0 |
-| La Armada | Olaciregui y la teniente Medina en la playa, en lados opuestos («Medina también») | — | 0 |
+| La Custodia | Baja el casco, prepara las eslingas, sube los tres cajones y reanuda el tiro con gente sobre la rampa | Mantener el control de la playa y la contingencia de clausura en cap-33 y cap-34 | 0 |
+| Wade Meridian | Lleva dos lanchas a la barcaza. Hollis corta el cable con una ráfaga y queda sobre lo hondo | Aprovechar el fondo ya medido y pasar a la intervención de Caroline en cap-33 | 0 |
+| Comunidad del Umbral | Ocupa la rampa por los costados. Nadia, Facundo y Dekker sostienen la logística. El bloqueo en la huella se atribuye a la columna de Funes | Mantener separados el grupo de la senda y los armados. Los peregrinos entran al relevo en cap-33 | 0 |
+| CNEA (Gerencia) | Kreimer llega con el portafolios y declara que vino a firmar. Olaciregui le habla de la lapicera | La firma queda pendiente en la playa. La causa sigue en cap-35 | 0 (Kreimer en escena) |
+| Justicia federal, Gendarmería y Prefectura | Sigue en vigor la orden ya notificada. El patrón la invoca en la barcaza. Pedro menciona a los buzos | Gendarmería y Prefectura bajan con luz en cap-34. El reconocimiento está fijado para el jueves | 1 (vigencia de la orden, última actuación en cap-31) |
+| Prensa | Malena registra la escena con el teléfono sin señal | Conservar el registro de la playa. Lo que se publique queda para después | 0 |
+| Armada | Medina ordena el paso y la ocupación por los lados. Olaciregui la reconoce entre las velas mientras dirige la extracción de la Custodia | Medina sigue con los civiles en cap-33. Los buzos están pedidos para el jueves | 0 |
 
 ## Arcos
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Pedro Freire | Confía la marcación al oído de Tomás; se queda al lado de Olaciregui en vez de volver a la línea; calla 1984 delante de su hija; baja el fusil de un custodio; rompe la promesa y detiene el casco con la mano | En su lugar (cap-33: el relevo y la ausencia; cap-34: el parte) |
-| Lucía Etchart | Su plan funciona hasta los tiros (la rampa ocupada); quería bajar antes y cede; le hace a Pedro el gesto de volver; arrastra al muchacho fuera de la línea vacía | En su lugar (cap-33: *¡Al bote!*) |
-| Tomás Yáñez | Conduce, oye, cuenta, anuncia la nieve; se queda en la lancha | En su lugar (cap-33, cap-34) |
-| Malena Freire | Graba sin señal; se levanta del suelo con el teléfono alzado cuando su padre entra al lago | En su lugar (cap-36) |
-| Olaciregui | En la orilla, de pie, sin casco; «Seguí»; ve a Malena y frena a un custodio; no se tira al suelo con los tiros | En su lugar (cap-33: el seguro inmóvil) |
-| Kreimer | En la playa con el portafolios; protesta («eso puede hacerse en una oficina») y se calla; en cuclillas con los tiros | En su lugar (cap-35) |
-| Ismael Cejas | En el labio de la rampa, ojos cerrados, reza en plural | En su lugar (cap-33) |
-| Sergio Funes | Corta la huella (de lejos) | En su lugar (cap-33, cap-34) |
-| Nadia, Facundo, Dekker, Gastón, Valeria | En la playa: mantas («Y nadie toca»), termos, vasos; Gastón al lado de Malena; la teniente con la linterna roja ordena las filas | En su lugar (cap-33) |
+| Pedro Freire | Espera a los testigos, se planta ante Olaciregui, interviene para parar el fusil y rompe la promesa al sostener el casco | En su lugar para el relevo y el costo de cap-33 |
+| Lucía Etchart | Quiere adelantar la ocupación y ofrece bajar sola. En tierra toma su puesto y arrastra al muchacho fuera de la línea | En su lugar para organizar el relevo y despejar la franja |
+| Tomás Yáñez | Guía el cruce y la observación. Deja a los dos en tierra y conserva la lancha disponible | En su lugar para el relevo y los traslados |
+| Malena Freire | Graba sin señal y vuelve a levantarse con el teléfono alzado cuando su padre entra al lago | En su lugar para descubrir el hueco de la grabación en cap-33 |
+| Ernesto Olaciregui | Ordena seguir y luego apurar el tiro. Frena al custodio que iba por Ismael al ver a Malena. Sigue de pie durante los disparos | En su lugar para el encuentro con Lucía en cap-33 |
+| Osvaldo Kreimer | Habla de la firma, busca a Lucía entre las mantas y calla después de la respuesta de Olaciregui | En su lugar para la oferta de cap-33 y la causa de cap-35 |
+| Ismael Cejas | Se sienta primero en el labio de la rampa y sostiene la oración que otros siguen | En su lugar para el Descenso y el turno de cap-33 |
+| Sergio Funes | El corte de la huella se ve de lejos y Pedro lo atribuye a él | En su lugar para reaparecer con los armados en cap-33 |
+| Nadia Acosta | Reparte mantas y sostiene la instrucción de mirar las velas y evitar el contacto | En su lugar para poner condiciones al relevo |
+| Valeria Medina | Con la linterna roja organiza el paso por la franja y abre las filas a los lados | En su lugar para intervenir en la ladera |
+| Gastón Quiroga, Facundo Tello, Owen Dekker | Gastón despeja el encuadre de Malena. Facundo reparte termos y Dekker le sostiene los vasos | En su lugar para la planilla, los fogones y el relevo |
+| Ibarra | Sube los tres cajones, pide la orden ante los civiles, la transmite y vuelve hacia la boca | En su lugar para bajar al comienzo de cap-33 |
+| Glenn Hollis y Caroline Pfister Wade | Él corta el cable a tiros. Ella mira la rampa desde la segunda lancha | En su lugar para la intervención de Wade en cap-33 |
 
 ## Lo que el lector ya vio de la historia secreta
 
-- Todo lo de las fotos de cap-00 a cap-31.
-- Cap-32 no revela ninguna pieza de la historia secreta. Agrega en escena: Kreimer y Olaciregui juntos, tuteándose por el nombre de pila; Kreimer viene a firmar «un papel que le devuelve el nombre a un muerto»; Wade corta el cable a propósito, sin tirar a la gente (el porqué no está dicho).
-- Lo que el lector **no** vio: que Olaciregui tocó el casco en 1984 (P-077); el origen de «Z» (P-178) y el hombre de la Marina (P-181); a quién emboscó Funes (cap-34).
+- Lo revelado hasta cap-31 queda en las fotos previas.
+- El registro que abre cap-32 dice que Javier puso la mano por la rajadura del cajón y pidió que dejara de caer. Debajo estaba W. Brandt. El pedido terminó a una orden y el parte de Zubiría registró una ausencia de 4 h 11 min.
+- Tomás vincula los tres cajones con 1952. El lector ve juntos a Kreimer y Olaciregui. La mano que limpia los anteojos confirma para Pedro la identidad del destinatario del sobre de 1997. Olaciregui deja la firma a Kreimer.
+- La persiana de chapa de 1984 vuelve en el recuerdo de Pedro. En la playa permanece frente a Olaciregui, con el casco a la espalda.
 
 ## Curva de tensión
 
 | cap | tensión (1-10) | pico | nota |
 |---|---|---|---|
-| cap-00 a cap-30 | — | — | ver `escaleta/estado-hilos/cap-30.md` y anteriores |
-| cap-31 | 6 | la franja rayada; «Alguien tiene que quedarse de guardia» | ver `escaleta/estado-hilos/cap-31.md` |
-| cap-32 | 9 | los tiros; el casco en el borde del bajo; la mano en el casco | primer tiempo del clímax (EG-5): sube por escalones (el ido, los cajones, los faros, las velas, «Seguí», «Estás en la playa», el viento, las lanchas, el cable) y cierra con el peligro adentro |
+| cap-00 | 7 | — | ver `escaleta/estado-hilos/cap-00.md` |
+| cap-01 | 5 | — | ver `escaleta/estado-hilos/cap-01.md` |
+| cap-02 | 6 | — | ver `escaleta/estado-hilos/cap-02.md` |
+| cap-03 | 5 | — | ver `escaleta/estado-hilos/cap-03.md` |
+| cap-04 | 6 | — | ver `escaleta/estado-hilos/cap-04.md` |
+| cap-05 | 7 | — | ver `escaleta/estado-hilos/cap-05.md` |
+| cap-06 | 5 | — | ver `escaleta/estado-hilos/cap-06.md` |
+| cap-07 | 8 | — | ver `escaleta/estado-hilos/cap-07.md` |
+| cap-08 | 5 | — | ver `escaleta/estado-hilos/cap-08.md` |
+| cap-09 | 6 | — | ver `escaleta/estado-hilos/cap-09.md` |
+| cap-10 | 8 | — | ver `escaleta/estado-hilos/cap-10.md` |
+| cap-11 | 6 | — | ver `escaleta/estado-hilos/cap-11.md` |
+| cap-12 | 6 | — | ver `escaleta/estado-hilos/cap-12.md` |
+| cap-13 | 9 | — | ver `escaleta/estado-hilos/cap-13.md` |
+| cap-14 | 5 | — | ver `escaleta/estado-hilos/cap-14.md` |
+| cap-15 | 7 | — | ver `escaleta/estado-hilos/cap-15.md` |
+| cap-16 | 6 | — | ver `escaleta/estado-hilos/cap-16.md` |
+| cap-17 | 7 | — | ver `escaleta/estado-hilos/cap-17.md` |
+| cap-18 | 7 | — | ver `escaleta/estado-hilos/cap-18.md` |
+| cap-19 | 9 | — | ver `escaleta/estado-hilos/cap-19.md` |
+| cap-20 | 7 | — | ver `escaleta/estado-hilos/cap-20.md` |
+| cap-21 | 8 | — | ver `escaleta/estado-hilos/cap-21.md` |
+| cap-22 | 10 | — | ver `escaleta/estado-hilos/cap-22.md` |
+| cap-23 | 6 | — | ver `escaleta/estado-hilos/cap-23.md` |
+| cap-24 | 6 | — | ver `escaleta/estado-hilos/cap-24.md` |
+| cap-25 | 8 | — | ver `escaleta/estado-hilos/cap-25.md` |
+| cap-26 | 9 | — | ver `escaleta/estado-hilos/cap-26.md` |
+| cap-27 | 7 | — | ver `escaleta/estado-hilos/cap-27.md` |
+| cap-28 | 8 | — | ver `escaleta/estado-hilos/cap-28.md` |
+| cap-29 | 6 | la taza en el aire con 2003 dicho contra el cronómetro; Lucía en el patio, al aguanieve | baja después de cap-28: laboratorio y llamada; sube en la taza (suspenso físico y vergüenza), cae en el patio (el costo de haberlo dicho), respiro del mate, alivio en el garaje; el cierre a mitad de la llamada de Tomás la levanta sin decir qué ve |
+| cap-30 | 8 | La ausencia de Pedro en el agua y la amenaza de Olaciregui | Retén, lámparas y sonda llevan al cruce nocturno. La prohibición judicial y la falta de guardia conducen al muelle, donde la amenaza de 1984 se une a la fecha del miércoles |
+| cap-31 | 6 | Lo de Julián, la franja rayada, la promesa grabada y la guardia | El respiro de las mantas da paso a la disputa en el retén. La vigilancia en la otra orilla prepara el cruce. En la mesa sube la presión con la apuesta y la promesa de Pedro. Corta en una réplica sin respuesta |
+| cap-32 | 9 | los disparos, el casco en el borde del bajo y la mano de Pedro | Primer tiempo del clímax. La espera se tensa con el hombre ido, los cajones y los faros. Las velas llevan el conflicto a la playa. El corte del cable precipita la entrada al agua |
 
 ## Voces
 
-Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-31 siguen en sus fotos.
+Las voces de origen están en `biblia/personajes.md`. Las citas anteriores quedan en sus fotos.
 
-- **Pedro** (cap-32): «—Siete de casco amarillo en la ladera, más el que cayó —dijo—. Dos en el malacate. Al pie de la rampa, tres armados, de pie. Viejos.» / «—Salió sola.» Coincide: parte de guerra, frases cortas; «No le tiran a nadie».
-- **Tomás** (cap-32): «—¿Y para qué lo voy a mirar, si lo oigo?» / «—Son tres, caballero. En el cincuenta y dos también eran tres.» Coincide (la pregunta como respuesta, «señora»); *caballero* vuelve dos veces (N-4 de v2, sigue).
-- **Lucía** (cap-32): «—Si nadie lo toca, vuelve solo —dijo Lucía, con el lápiz en el margen—.» / «—Vamos ahora —dijo Lucía, vuelta hacia la orilla—. Desembarcamos y nos sentamos en la rampa nosotros.» Coincide: la cuenta; la impaciencia.
-- **Olaciregui** (cap-32): «—Seguí —dijo Olaciregui.» / «—Estás en la playa, Pedro.» / «—Qué bien salió mi ahijada —dijo, bajo—. Mirala, Pedro. Firme como vos a su edad.» Coincide: voz baja, la amenaza debajo del afecto, el tuteo.
-- **Kreimer** (cap-32): «—Ernesto —dijo Kreimer, medio paso más cerca de él—, yo vine a firmar un papel que le devuelve el nombre a un muerto» (oración larga, subordinadas, formal). Coincide con su voz de origen.
-- **Ibarra** (cap-32, «el de los guantes»): «—Hay personal civil sobre la rampa, señor. En el labio y a los dos costados. ¿Se procede?» Lenguaje de parte.
-- **Nadia** (cap-32): «—La vela —les decía—. Miren la vela, no la chapa. Y nadie toca.» Coincide.
-- **Malena** (cap-32): «—Sin señal —le dijo a Gastón». Una línea.
-- **El patrón** (cap-32): «—¡Con gente arriba no la levanto! —gritó hacia la orilla—. ¡Estoy notificado!»
+- **Pedro** (cap-32) «—Siete de casco amarillo en la ladera, más el que cayó —dijo—. Dos en el malacate. Al pie de la rampa, tres armados, de pie. Viejos.» / «—Salió sola.» Parte breve y respuesta directa.
+- **Tomás** (cap-32) «—¿Y para qué lo voy a mirar, si lo oigo?» / «—Son tres, caballero. En el cincuenta y dos también eran tres.» Pregunta de vuelta, cortesía y asociación con su memoria.
+- **Lucía** (cap-32) «—Si nadie lo toca, vuelve solo —dijo Lucía, con el lápiz en el margen—.» / «—Con que Tomás me deje en el costado, alcanza. Bajo y me siento en la chapa.» Regla y propuesta concreta.
+- **Olaciregui** (cap-32) «—Estás en la playa, Pedro.» / «—Qué bien salió mi ahijada —dijo, bajo—. Mirala, Pedro. Firme como vos a su edad.» Tuteo y voz baja.
+- **Kreimer** (cap-32) «—Ernesto —dijo Kreimer, medio paso más cerca de él—, yo vine a firmar un papel que le devuelve el nombre a un muerto, y eso se firma en una oficina, con luz, no en una playa donde la hija de Raúl está sentada en las piedras con una manta encima.» La beta acorta la frase y conserva la sintaxis larga y el registro de profesor.
+- **Ibarra** (cap-32) «—Hay personal civil sobre la rampa, señor. En el labio y a los dos costados. ¿Se procede?» Lenguaje de parte.
+- **Nadia** (cap-32) «—La vela —les decía—. Miren la vela, no la chapa. Y nadie toca.» Instrucción de cuidado.
+- **Malena** (cap-32) «—Sin señal —le dijo a Gastón, que estaba a su lado con la campera roja.» Dato de situación seguido de una acción.
+- **El patrón** (cap-32) «—¡Con gente arriba no la levanto! —gritó hacia la orilla—. ¡Estoy notificado!»
+
+Ismael reza en plural. Pedro oye que lo siguen y la página deja sin transcribir la oración. Las voces citadas conservan su registro de origen.
 
 ## Motivos
 
-| motivo | dónde apareció | estado |
+| motivo | aparición | estado |
 |---|---|---|
-| testigo | los peregrinos sentados a mirar la vela; Malena filma; Olaciregui frena a un custodio porque lo filman | **se carga** |
-| grabación | el teléfono de Malena, de costado, «Sin señal» | se carga |
-| memoria | 1952 de Tomás («también eran tres»); la persiana de 1984 en Pedro; la escollera; la dársena del abuelo | se carga |
-| silencio | Pedro calla 1984 delante de Malena; Olaciregui no contesta; Kreimer se calla | **fuerte** |
-| guardia | Pedro hace la guardia mirando a los hombres; en el agua | **punto más alto** |
-| relojes | ninguno (la página no fija horas) | descansa |
-| manos | los que buscan la soga al tacto; los guantes del de los guantes; el molinete; las manos de Pedro en el caño del fusil; la mano desnuda en el casco | octavo capítulo seguido; la mano del casco era obligada; cap-33 tiene manos por R17 (separar la mano), que el resto descanse |
-| teléfonos | «Sin señal»; el fijo del vecino no se nombra | descansa |
-| frío | los pies en la lancha, las medias mojadas, el agua a cinco grados, la nieve | **se carga** (cap-33, cap-34) |
+| testigo | Los peregrinos ocupan ambos lados con velas. Olaciregui ve el teléfono y frena al hombre que iba por Ismael | Se carga con la presencia de los civiles y el registro |
+| grabación | El teléfono alzado de costado sigue funcionando como cámara sin señal | Se carga. La promesa grabada en cap-31 tiene ahora un acto en contra |
+| memoria | Los tres de 1952, la mano del sobre de 1997, la persiana de 1984 y la dársena del abuelo | Se carga. Cada recuerdo nace de un gesto o una percepción |
+| silencio | El malacate se calla al entrar el casco en la rampa. Pedro y Kreimer se reconocen en silencio. Pedro guarda 1984 y Kreimer interrumpe su protesta | Se carga |
+| guardia | Pedro cuenta hombres, Tomás sigue el casco de oído y luego queda con la lancha. Pedro termina sosteniendo | Se carga |
+| relojes | Lucía anota la hora de los faros. En el epígrafe queda medida la ausencia de Javier | La cifra queda en el documento |
+| manos | La soga al tacto, los guantes de Ibarra, la mano que limpia los anteojos, el caño bajado y la mano desnuda en el casco | Octavo capítulo seguido. El contacto final concentra el motivo |
+| frío | Los dedos dentro de los zapatos, las medias mojadas, el jadeo en el lago y los copos en el reflector | Se carga hasta los cinco grados del cierre |
 
-**Lugares, detalles ya usados (rotar).**
-- El agua frente a la playa de la galería, de noche: la lancha apagada sobre el agua negra; el generador que tapa la costa; los tres reflectores (dos en un poste, uno en la barcaza); el camino de tablones con rodillos; las nubes altas con la luna; las lanchas blancas como manchas contra la costa.
-- La playa: el canto rodado helado bajo las medias; la rampa que apoya de una esquina; el labio de la rampa; el coihue donde sientan al ido; la línea vacía; el borde del bajo, el agua negra a dos metros; la nieve a la luz del reflector. **No se usaron** (ficha): la tierra suelta y las raíces cortadas de la ladera, la piedra blanca de cuarzo a seis pasos del bajo, la ventana iluminada del vecino enfrente.
+**Detalles de lugar ya usados**
+
+- Frente a la playa, el agua negra y la lancha apagada. El generador tapa el ruido de la costa. Dos reflectores en un poste y uno en la barcaza. La luna queda entre nubes altas.
+- En la ladera, tablones y rodillos, el coihue donde sientan al hombre ido y los faros cruzados en la huella hacia el portón. En la caleta, dos lanchas blancas con la proa a la piedra.
+- En la playa, canto rodado bajo las medias, linterna roja, velas en frascos, mantas plateadas, la rampa sobre una sola esquina y la línea libre a través de los dos grupos. En el bajo, dos metros hasta el agua negra y nieve a la luz del reflector.
 
 ## Relaciones
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-01 Lucía y Pedro | Él sostiene el plan de ella frente a Olaciregui y no vuelve a la línea cuando ella lo llama | 0 |
-| R-02 Pedro y Malena | **La promesa rota**, con ella grabando; «Salió sola.» | 0 |
-| R-03 Pedro y Javier | **El gesto heredado**: la mano desnuda en el borde, el agua que se alisa (sin nombrar a Javier) | 0 |
-| R-06 Pedro y Olaciregui | **Enemigos frente a frente**: «Estás en la playa, Pedro.»; Pedro entre él y la rampa | 0 |
-| R-09 Pedro y Tomás | Pedro se fía de su oído; Tomás lo ve sacarse los zapatos y arranca | 0 |
-| R-05 Pedro y Kreimer (lateral) | Se reconocen por el sobre; nadie habla | 0 |
-| R-05 Lucía y Kreimer | Kreimer la busca entre las mantas y la encuentra; ella no lo ve en página | 0 (tenue) |
-| R-18 Malena y Olaciregui | Él la mira grabar («Mirala, Pedro»); ella no lo ve en página | 0 (tenue) |
-| R-12 Pedro y Valeria | «Medina también» (Olaciregui la ve); sin intercambio con Pedro | 4 |
-| Pedro y Hollis (sin ID) | Pedro lee su puntería | 0 |
-| R-15 Lucía e Ismael | Sin intercambio en página | 1 |
-| R-14 Lucía y Nadia | Sin intercambio en página | 1 |
-| R-13 Lucía y Dekker | Sin beat | 1 |
-| R-11 Lucía y Gastón | Sin beat | 1 |
-| R-08 Lucía y Tomás | «¿Usted lo está mirando, don Tomás?» | 0 |
-| R-10 Tomás y Olaciregui | Sin beat | 2 |
-| R-07 Lucía y Raúl | Tenue: «la hija de Raúl» (Kreimer) | 0 (tenue) |
-| R-04 Lucía y Susana | Sin beat | 3 |
-| R-16 Javier y Rosa (y Pedro) | Sin beat | 4 |
-| Tomás y Malena (sin ID) | Sin beat | 5 (**alerta**) |
-| R-17 Lucía e Ibarra | Sin beat (Ibarra en escena, sin cruzarse con ella) | 10 (**alerta**; cap-33 y cap-34 lo tienen en la orilla) |
-| R-19 | No empezó | — |
+| R-01 Lucía y Pedro | Discrepan sobre cuándo bajar. Él defiende la ocupación ante Olaciregui y se queda frente a él cuando ella lo llama a la línea | 0 |
+| R-02 Pedro y Malena | Pedro dice «—Salió sola.» y después rompe la promesa con ella en la playa y el teléfono alzado | 0 |
+| R-03 Pedro y Javier | La mano desnuda detiene lo que cae y alisa el agua. El epígrafe hace visible el eco de 1945 | 0 (eco) |
+| R-04 Lucía y Susana | Último beat en cap-29, los cuadernos | 3 |
+| R-05 Lucía y Kreimer | Él la nombra como hija de Raúl y después la busca entre las mantas y la encuentra | 0 (tenue) |
+| R-06 Pedro y Olaciregui | Cara a cara. Pedro ocupa el espacio entre el mentor y la rampa. El recuerdo de 1984 queda en su cabeza | 0 |
+| R-07 Lucía y Raúl | Kreimer menciona a la hija de Raúl al discutir dónde debería poner la firma | 0 (tenue) |
+| R-08 Lucía y Tomás | Ella pregunta cómo sigue el casco y él le explica el cambio de sonido. La deja en tierra y queda con la lancha | 0 |
+| R-09 Pedro y Tomás | Pedro le confía la marcación del casco. Tomás anticipa los cajones y arranca cuando lo ve descalzarse | 0 |
+| R-10 Tomás y Olaciregui | Último eco en cap-30, el té y la vigilancia | 2 |
+| R-11 Lucía y Gastón | Último beat en cap-31, la estación y el auto | 1 |
+| R-12 Pedro y Valeria | Pedro la ve ordenar las filas. Último intercambio en cap-28 | 4 |
+| R-13 Lucía y Dekker | Último beat en cap-31, la sonda y el cotejo de los documentos | 1 |
+| R-14 Lucía y Nadia (y Julián) | Último beat en cap-31, la confesión en la senda y las condiciones del cuidado | 1 |
+| R-15 Lucía e Ismael | Último beat en cap-31, la convocatoria como testigos | 1 |
+| R-16 Javier y Rosa (y Pedro) | Último avance en cap-28 | 4 |
+| R-17 Lucía e Ibarra | Los dos están en la playa y actúan por separado. Último rastro en cap-22 | 10 (**alerta**) |
+| R-18 Malena y Olaciregui | Él la ve grabar, frena al custodio y la menciona como su ahijada ante Pedro | 0 |
+| R-19 El oficial del parte con Pedro y Lucía | Empieza en cap-34 | — |
+
+Tomás y Malena llevan cinco capítulos sin beat lateral (**alerta**). Pedro y Kreimer se reconocen en silencio.
 
 ## Agencia
 
-Pedro empuja: decide esperar las velas, baja a tierra sin que se lo pidan, se planta ante Olaciregui, baja el fusil del custodio y entra al agua. Lo único que cede es la marcación del casco (a Tomás). Lucía empuja el plan y saca al muchacho de la línea. Sin alerta.
+Pedro decide esperar las velas, se aparta de la línea para enfrentar a Olaciregui, impide que el custodio dispare y entra al lago. Lucía propone ocupar la rampa sola, sostiene la intervención colectiva y saca al muchacho del paso del casco. Los dos cambian el curso de la escena.
 
-## Tema: hablar o callar
+## Tema de hablar o callar
 
-- Pedro: dice la orden notificada (costo: Olaciregui no contesta, y él queda en la playa: la condición de la amenaza); **calla 1984** delante del teléfono de su hija (costo: Olaciregui conserva la amenaza); dice «Salió sola»; no le dice nada a Kreimer.
-- Olaciregui: no da razones («Seguí»); no habla de 1984 en la playa; habla de Malena: «Qué bien salió mi ahijada».
-- Kreimer: protesta una vez y se calla ante «Lo demás es mío».
-- Malena: no dice nada; graba.
+- Pedro invoca la orden ante su mentor y corrige lo que dice de Malena. Conserva en silencio lo de 1984 con la cámara a diez pasos. Se expone al cumplir la condición de la amenaza y rompe con un acto la promesa que ella grabó.
+- Lucía pide que intervengan antes y después llama a Pedro a la línea. Baja el brazo cuando él se niega y se ocupa de una mujer que tiembla. Con los tiros, usa el cuerpo para sacar al muchacho de la trayectoria del casco.
+- Olaciregui sostiene la orden ante la objeción del patrón y frena al custodio al ver el teléfono alzado. Conserva el mando de la carga a la vista de los testigos.
+- Kreimer objeta el lugar de la firma. Después calla, con el portafolios en la mano y Lucía entre las mantas.
+- Malena avisa a Gastón de la falta de señal y graba. Su registro queda expuesto a la interrupción que provocan las ráfagas y la cercanía del casco.
 
 ## Última aparición
 
-| quién / qué | última aparición |
+| quién o qué | última aparición |
 |---|---|
-| Pedro Freire | cap-32 (en el agua, con la mano en el casco) |
-| Lucía Etchart | cap-32 (al pie de la rampa, con el muchacho) |
-| Tomás Yáñez | cap-32 (en la lancha apagada, a un largo de las piedras) |
-| Malena Freire | cap-32 (de pie, con el teléfono alzado) |
-| Gastón Quiroga | cap-32 (al lado de Malena, campera roja) |
-| Nadia Acosta, Facundo Tello, Owen Dekker | cap-32 (la playa) |
-| Valeria Medina | cap-32 (entre las velas, linterna roja) |
-| Ismael Cejas | cap-32 (en el labio de la rampa) |
-| Sergio Funes | cap-32 (inferido, en la huella) |
-| Ernesto Olaciregui | cap-32 (de pie detrás de Pedro) |
-| Osvaldo Kreimer | cap-32 (en cuclillas, portafolios contra el pecho) |
-| Ibarra («el de los guantes») | cap-32 (subió hacia la boca de tierra) |
-| Glenn Hollis («el americano») | cap-32 (en la lancha, sobre lo hondo) |
-| Caroline («la mujer de los guantes») | cap-32 (de pie en la segunda lancha) |
-| el patrón de la barcaza | cap-32 |
-| el vecino del bote | cap-31 (en página); en cap-32, junto al fijo, fuera de página |
-| Raúl Etchart | cap-32 (nombrado por Kreimer) |
-| Javier Freire | cap-30 (aludido); en escena: cap-28 |
-| Rosa, Basualdo | cap-28 |
-| Susana | cap-29 |
-| la jueza federal | cap-32 (aludida: los buzos el jueves) |
-| el casco | cap-32 (en el borde del bajo, bajo la mano de Pedro) |
-| la barcaza | cap-32 (la popa suelta, la rampa fuera de la piedra) |
-| las lanchas de Wade | cap-32 |
-| la lancha del vecino | cap-32 |
-| los tres cajones (cargas) | cap-32 (en el túnel) |
-| el portafolios de Kreimer (la retractación) | cap-32 |
-| la planilla y el croquis de Lucía | cap-32 (bajo la campera) |
-| la campera y los zapatos de Pedro | cap-32 (bajo el banco de proa de la lancha) |
-| el cronómetro de Raúl | cap-31 |
-| la estación de Gastón | cap-31 (registra sola, fuera de página) |
-| la astilla de Javier | cap-29 |
-| la bitácora de Dalldorf | cap-28 |
+| Pedro Freire | cap-32, en el agua hasta la cintura, mano derecha desnuda en el casco |
+| Lucía Etchart | cap-32, en el pie de la rampa, tras arrastrar al muchacho |
+| Tomás Yáñez | cap-32, en la lancha del vecino, apagada a un largo de las piedras |
+| Malena Freire y su teléfono | cap-32, de pie con el teléfono alzado en el borde del bosque |
+| Gastón Quiroga | cap-32, junto a Malena, con la campera roja |
+| Valeria Medina y la linterna roja | cap-32, entre las velas, con la linterna apagada cuando Olaciregui la ve |
+| Nadia Acosta, Facundo Tello, Owen Dekker | cap-32, mantas, termos y vasos en la playa |
+| Ismael Cejas, los peregrinos y el muchacho del buzo | cap-32, en el labio y a los lados de la rampa. Lucía lleva al muchacho a las piedras |
+| Sergio Funes | cap-31 en escena. Pedro lo identifica por el bloqueo de la huella en cap-32 |
+| Ernesto Olaciregui y los tres armados | cap-32, en la orilla. Uno tiene el fusil bajo |
+| Osvaldo Kreimer y el portafolios | cap-32, en cuclillas, con el portafolios contra el pecho |
+| Ibarra y sus guantes | cap-32, sube hacia la boca de tierra después de señalar a la barcaza |
+| Los hombres de casco amarillo, el patrón y los dos del malacate | cap-32, el caído junto al coihue, el patrón dentro y los dos del malacate en cubierta |
+| Glenn Hollis, Caroline Pfister Wade y las dos lanchas blancas | cap-32, la primera queda sobre lo hondo y Caroline está de pie en la segunda |
+| El vecino y la Chola | cap-31, casa y galpón. El vecino queda a cargo del fijo |
+| Javier Freire y W. Brandt | epígrafe de cap-32, en la caleta de 1945. Javier en escena por última vez en cap-28 |
+| Raúl Etchart y la jueza | cap-32, por la filiación de Lucía y la orden. La jueza está en escena en cap-28 |
+| Julián Acosta y su piedra | Julián, aludido en la confesión de cap-31. Último rastro de la piedra en cap-22, cuando Lucía deduce que la tiene Funes |
+| Rosa y Basualdo | cap-28 |
+| Susana | cap-29, patio y garaje |
+| Casco, bajo y playa de la galería | cap-32, el casco detenido al borde del bajo y la ladera detrás de la playa |
+| Barcaza, rampa, malacate y eslingas | cap-32, la popa se fue con el viento, la rampa saltó del apoyo y el chicote quedó colgando de la grúa |
+| Lancha del vecino, remo, prismáticos, campera y zapatos de Pedro | cap-32. Los prismáticos quedan en el piso de la lancha. Pedro baja con camisa, chaleco y medias |
+| Tres cajones | cap-32, llevados hacia el túnel |
+| Planilla y croquis de Lucía | cap-32, el croquis sobre la planilla en la lancha. Lucía mete la planilla bajo la campera al bajar |
+| Velas, mantas, termos y vasos | cap-32, playa y borde del bosque. Algunos frascos se apagan con los tiros |
+| Cronómetro de Raúl y estación magnética de Gastón | cap-31 |
+| Astilla de Javier | cap-29 |
+| Bitácora de Dalldorf | cap-28 en escena. Última hoja en el epígrafe de cap-30 |
+| Reloj de Anselmo | cap-30 |
+| Ahumadero, Muelle de Piedra y casa del vecino | cap-31 |
 
-Capítulos desde el último respiro: 1 (cap-31; cap-32 no tiene, por ficha).
+**Capítulos desde el último respiro** 1. El último fue la preparación de las mantas en cap-31.
 
 ## Apertura y cierre
 
-- **Apertura:** acción (por los prismáticos, el hombre del casco amarillo que cae). Distinta de cap-31 (imagen quieta).
-- **Cierre:** imagen con el peligro adentro: «Volvió a nevar. […] El agua estaba a cinco grados.» Distinto de cap-31 (pregunta).
+- **Apertura** En acción. Pedro ve caer al hombre de casco amarillo por los prismáticos.
+- **Cierre** Imagen de peligro físico. El casco queda inmóvil, Pedro sigue en el agua y vuelve a nevar. Última oración «El agua estaba a cinco grados.»
 
-## AJUSTA (para las fichas futuras)
+## AJUSTA
 
-De `borradores/parte-5/cap-32-v4-continuidad.md` (11 AJUSTA, ninguna ROMPE; la página manda y las fichas heredan):
+1. **Maniobra y ocupación de la rampa.** La beta hace visible la espera con el malacate parado mientras miden las eslingas, y los tirones se oyen otra vez al acercarse Pedro. También ubica a Ismael y una docena sobre la chapa, con una línea libre. Para el arranque de cap-33, el muchacho ya salió de esa línea y los del malacate pasan de cubierta a tierra. La cronología todavía resume la maniobra con el detalle anterior a la beta.
+2. **Información disponible en la playa.** Pedro oye las ráfagas y ve sus impactos en el tambor y la grúa. La frase que afirmaba que ninguna bala iba a la orilla salió, igual que la llegada en lancha narrada por Kreimer. Para cap-33 y siguientes, el propósito de Wade se infiere por sus actos. El traslado de Kreimer queda fuera de página.
+3. **El seguro de la franja (P-503).** Olaciregui sigue de pie y Pedro se coloca delante de él. La deducción de que su presencia protege a los que están abajo pertenece a Lucía desde cap-31 y se cobra en cap-33. Pedro conserva el recuerdo de la persiana sin formular esa deducción ni explicar su silencio de 1984.
+4. **Datos de arrastre.** Tomás corrige la deriva con el remo. La comparación de edad es «—Como Olaciregui.», aunque el glosario conserva la réplica de la alfa. La estimación de medio grado salió. El desprendimiento de la popa se explica por el cable cortado y el viento. Pedro se descalza en la lancha y la v21 deja sin precisar dónde guarda la ropa.
+5. **Epígrafes.** El registro de Javier ya acompaña cap-32. La foto de cap-33 todavía da la Parte Cinco por pendiente en H-16. El avance de este hilo cuenta desde el registro vigente.
 
-- **A-1. R15 en el agua sin pérdida.** Pedro mira el casco de frente («Era la primera vez en toda la noche.») y lo toca enseguida; Malena filma de frente; los peregrinos están a los costados. Cap-33 muestra los minutos que pierden los que miran (R15, R16).
-- **A-2. La nevada vuelve en página a las 22:12** («Volvió a nevar.»; Tomás la anuncia: «Esta noche nieva, caballero»). Nevó de madrugada y a la mañana (HECHO, `dossiers/cap-32.md`); la tarde y el anochecer, secos (INVENCIÓN NUESTRA). Cap-33 y cap-34 heredan nieve desde el gancho y nieve vieja en el canto rodado; no nieva desde el anochecer (`decisiones.md` 2026-11-22, A-2).
-- **A-3. Malena está en el borde del bosque, a diez pasos de las últimas velas y a diez de Pedro y Olaciregui**, de frente a ellos; al final, de pie, con el teléfono alzado.
-- **A-4. Kreimer llegó a la playa en una lancha** que no se ve; queda en cuclillas al lado de Olaciregui con el portafolios contra el pecho.
-- **A-5. Wade queda en escena**: la lancha del americano sobre lo hondo con el motor en marcha; la mujer de los guantes de pie, mirando la rampa.
-- **A-6. Pedro, con chaleco, camisa y medias**; la campera y los zapatos en la lancha de Tomás.
-- **A-7. Lo que queda en la playa para cap-33**: el chicote colgando de la grúa; la barcaza con la popa suelta y la rampa fuera de la piedra; los dos del malacate tirados en cubierta; frascos apagados; los peregrinos tirados sobre las piedras a los dos costados de la línea vacía; Olaciregui de pie detrás de Pedro; los tres custodios (uno, con el fusil que Pedro le bajó); el de los guantes arriba, en la boca de tierra.
-- **A-8. P-067 implícito**: la lectura de Pedro detrás del «Seguí» no está en página. Cap-33 a cap-35 no pueden citar ese pensamiento.
-- **A-9. Pedro no formula el plan de Wade** (cortar el cable para que caiga donde llega su batimetría): solo ve la puntería y piensa que «se iba al fondo que había medido el americano». Si cap-33 a cap-35 lo necesitan dicho, que lo diga alguien en voz alta.
-- **A-10. P-503 sin pensamiento de Pedro**: no piensa a Olaciregui como el seguro; el pago de cap-33 se apoya en la siembra de cap-31 y en que Olaciregui estuvo de pie toda la escena.
-- **A-11. El recuerdo de la mano de Javier sobre la astilla no está en página**: queda «Cargaban como los alemanes de la caleta de su padre.» («de su padre» se agregó en v6 para no confundirla con la caleta del americano ni con la del Brazo de 1952). Cap-33 y siguientes no pueden contar con ese recuerdo de Pedro en cap-32.
-- **Notas que siguen** (no bloquean): N-1, «Lo firmó Ismael en el retén.» (en cap-31 nadie firma); N-4, *caballero* dos veces; N-7, resuelta en v6: «En ese portafolios tenía que venir su firma.»; N-8, «Aquí es hondo enseguida.» sin atribución (Anselmo en cap-00 y Tomás en cap-30 dijeron «Acá»: el eco es de sentido, no de letra); N-10, P-103 pagada con la dársena y sin «vidrio» (manda `estilo.md`): **las fichas futuras y `biblia/final.md` §4 dejan de citar «lisa como un vidrio»** (problema 1 de `cap-32-problemas.md`, para el arquitecto); N-11, P-516 sin atribución a Tomás.
-- **Ledger:** pagadas en cap-32 P-008, P-065, P-068, P-088, P-103, P-105, P-516. Pagos parciales (siguen ABIERTAS): P-032 (cap-34), P-054 (cap-33, cap-34), P-055 (cap-33), P-072 (cap-36), P-089 (cap-34). Progresos: P-026, P-027, P-030, P-039, P-040, P-053, P-067 (implícito), P-074, P-092, P-134 (PF-11), P-503 (sin pensamiento). Ecos: P-018 (Kreimer por la mano); P-195 (no está en página). Ninguna siembra nueva.
-
-De `borradores/parte-5/cap-32-v12-continuidad.md` (recierre de la alfa, 2026-11-24; 1 AJUSTA, ninguna ROMPE). Las fotos de cap-33 en adelante ya estaban escritas y no se reescriben; las fichas y los recierres posteriores lo tienen en cuenta:
-
-- **A-12 (A-1 de v12). Pedro sabe el apellido Funes, que su columna salió armada por la huella de ripio y la condición del retén**: se lo contó Lucía el miércoles 22, fuera de página; en página lo nombra al ver los faros cruzados («—Funes —dijo Pedro.»). Fila nueva en `quien-sabe-que.md` (cap-32). Cap-33 y cap-34 pueden darlo por sabido para Pedro.
-- **Notas de v12 que siguen** (no bloquean): N-2, «Aquí es hondo enseguida.» sigue con *aquí* (Tomás dijo ‹Acá› en cap-30; el eco se lee igual; ver N-8 arriba); N-3, «—Como él.» antes de que Olaciregui entre a la página.
-- **Ledger:** las notas de cierre de cap-32 se actualizaron a v17 (P-039, P-067 y P-105 citaban frases de v11 que cambiaron); ninguna ancla cambió; ningún pago ni progreso nuevo.
+**Ledger.** El cuerpo de cap-32 cobra P-008, P-032, P-054, P-055, P-065, P-068, P-072, P-088, P-089, P-103, P-105 y P-516. Los progresos y ecos conservan su condición. Las citas movidas de sus notas quedaron actualizadas. Las siembras del epígrafe siguen en el texto de su propio registro.
 
 ## Para el próximo capítulo
 
-- Cap-33 abre con Pedro en el agua hasta la cintura, la mano derecha desnuda en el borde del casco, quieto; el casco, en el borde del bajo, detenido; vuelve a nevar desde el gancho (nevó de madrugada: puede haber nieve vieja en el canto rodado, no nieve desde el anochecer). El costo (12 min sostenidos, 2 h 20 de ausencia al soltar, `sistema.md` §6) todavía no se pagó.
-- En la playa: los peregrinos tirados sobre las piedras a los costados de la línea vacía, con mantas y frascos (algunos apagados); Lucía al pie de la rampa con el muchacho; Malena de pie con el teléfono alzado, Gastón al lado; Nadia, Facundo, Dekker, la teniente; Ismael en el labio.
-- Olaciregui de pie detrás de Pedro, sin tirarse al suelo; Kreimer en cuclillas a su lado; los tres custodios (uno con el fusil bajado por Pedro); el de los guantes arriba, en la boca de tierra con los tres cajones.
-- La barcaza con la popa suelta, la rampa fuera de la piedra, el cable cortado y el chicote colgando de la grúa; los dos del malacate en cubierta; el patrón adentro.
-- Wade: la lancha del americano sobre lo hondo, con el motor en marcha; la mujer de los guantes de pie en la segunda lancha.
-- Tomás en la lancha apagada a un largo de las piedras, fuera de la luz; Pedro no la ve desde tierra.
-- Funes cortó la huella (a quién, no se sabe en página). Las tres linternas al vecino todavía no se hicieron.
-- Lo que cada uno sabe: Olaciregui, que Pedro estuvo en la playa (la condición de su amenaza, cumplida) y que Malena graba; Kreimer, que Pedro y Lucía están ahí; Pedro, que Kreimer vino a firmar.
-- Alertas: R-17 en 10; Tomás y Malena en 5; manos, ocho capítulos seguidos; H-12 y H-14 dormidos (H-14 declarado).
-- Apertura de cap-32: acción; cierre: imagen con el peligro adentro. Cap-33 abre distinto de acción; su cierre de peligro (ficha) no puede ser otra imagen quieta del agua.
-- No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-32.md`.
+- Pedro sigue en el agua, mano derecha sobre el borde tibio. El casco está detenido en el bajo. El costo se cobra cuando Pedro suelte. La nieve acaba de volver y el agua está a cinco grados.
+- Lucía queda al pie de la rampa con el muchacho. La gente está en las piedras a ambos lados de la línea, con mantas y frascos, algunos apagados. Malena sigue con el teléfono alzado. Cap-33 mide la pérdida de tiempo de los que miraron el casco.
+- Olaciregui sigue de pie, Kreimer está en cuclillas y los tres armados conservan su lugar en la orilla. La última vez que se ve a Ibarra, sube hacia la boca de tierra. El intento de sujetar el casco con eslingas abre cap-33.
+- La rampa se salió de la piedra y el chicote cuelga de la grúa. La lancha de Hollis queda sobre lo hondo con el motor en marcha. Tomás espera con la del vecino apagada, a un largo de las piedras.
+- Lo único que llega de Funes en este punto son los faros, el bocinazo y la identificación de Pedro. Queda pendiente la señal de tres linternas al vecino.
+- Alertas vigentes. R-17 lleva diez capítulos sin beat, Tomás y Malena llevan cinco y las manos llevan ocho capítulos seguidos como motivo. Rotar las imágenes del bajo y de la guardia que ya figuran en el resumen.
