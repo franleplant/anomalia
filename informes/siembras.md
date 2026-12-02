@@ -120,7 +120,7 @@ Ninguna.
 - P-111: de cap-00 a cap-18 (18 capítulos sin tocarla)
 - P-111: de cap-18 a cap-32 (14 capítulos sin tocarla)
 - P-115: de cap-02 a cap-19 (17 capítulos sin tocarla)
-- P-119: de cap-17 a cap-37 (18 capítulos sin tocarla)
+- P-119: de cap-15 a cap-37 (20 capítulos sin tocarla)
 - P-122: de cap-05 a cap-30 (25 capítulos sin tocarla)
 - P-123: de cap-08 a cap-26 (18 capítulos sin tocarla)
 - P-124: de cap-02 a cap-30 (28 capítulos sin tocarla)

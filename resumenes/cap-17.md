@@ -4,15 +4,15 @@
 
 ## Qué pasa
 
-Lucía llega al Umbral para observar una ronda con planilla y reloj. El correo de Personal anuncia la sustanciación «postergada sin fecha» y la causa «con indagatoria fijada». La piedra que Ismael atribuye a su abuelo de Huemul está tres grados sobre el aire. Cuando él suelta la piedra queda inmóvil unos segundos. Julián explica la cadena sin guantes; Nadia revela que él volvió bradicárdico.
+Lucía viaja sola a Capilla del Monte con la astilla envuelta en el pañuelo de Javier. En la casa del Umbral mide primero la caja y después la piedra que Ismael atribuye a su abuelo de Huemul. La piedra está tres grados sobre el aire. Cuando él la suelta queda inmóvil unos segundos. Julián explica la cadena sin guantes y Nadia revela que él volvió bradicárdico.
 
-El hombre de la barranca llega en una pick-up plomo estacionada de culata y apunta su teléfono a la vitrina. Lucía alerta a Funes, quien lo saca, miente a Ismael y vigila el bolsillo de ella. El visitante ve a Lucía.
+Un visitante pregunta por la piedra. Lucía reconoce la pick-up de la barranca, estacionada de culata. Funes se interpone entre el teléfono del visitante y la vitrina y lo acompaña a la calle. El hombre mira a Lucía antes de irse. Funes le dice a Ismael que era un turista, toma a su cargo el perímetro de esa noche y le mira el bolsillo a Lucía.
 
 En el hostal, Lucía prueba la astilla contra una pesa: queda inmóvil trece minutos y doce segundos, su menor cifra y la única lejos del mar. Anota «Capilla: ¿13?».
 
-De noche, veinticuatro personas piden ángeles. Lucía interroga a quienes vuelven: describen a una mujer con manta de hospital en una cocina de azulejos verdes. Julián reconoce a su madre. Ismael tarda tres horas de unas diecinueve acumuladas. Lucía declara que veintidós le dijeron lo mismo; Nadia agrega su testimonio. Lucía quiere pedir por su padre en 1997, pero a Ismael solo le dice que quiere ser foco el sábado para medir. Él aplaza la respuesta. Ella ve un arma en la mochila de Funes; él se da cuenta.
+De noche, Ismael pide ver ángeles en una ronda de veinticuatro. Lucía interroga a quienes vuelven. El primero describe a una mujer con manta de hospital en una cocina de azulejos verdes. Julián reconoce a su madre. Ismael vuelve a las tres horas y le pide a Lucía que diga lo que midió. Ella declara que veintidós le dijeron lo mismo. Nadia confirma que también vio a la mujer. La planilla suma unas diecinueve horas. Lucía quiere ver a su padre entrando al Centro en 1997 y le pide a Ismael ser el foco el sábado para medir desde adentro. Él aplaza la respuesta. Ella ve un arma en la mochila de Funes. Él se da cuenta.
 
-**Qué cambia:** Ismael obtiene el aval de Lucía. Ella conoce el costo; Funes sabe que pidió el foco y vio el arma, pero desconoce el motivo.
+**Qué cambia.** Ismael invoca la autoridad de Lucía ante el grupo. Ella calcula cuánto podría costarle ser el foco. Funes oye el pedido y advierte que Lucía vio el arma.
 
 **Apertura:** acción, mano en la vitrina. **Cierre:** peligro en un gesto. Última oración: «Funes vio adónde apuntaba la luz y subió el cierre.»
 

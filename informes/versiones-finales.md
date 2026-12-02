@@ -1,8 +1,8 @@
 # Versiones finales
 
-Generado por `herramientas/libro.py versiones-finales` el 2026-12-02 14:57. Cambios posteriores: `informes/notas-de-fran.md`.
+Generado por `herramientas/libro.py versiones-finales` el 2026-12-02 15:35. Cambios posteriores: `informes/notas-de-fran.md`.
 
-**Palabras:** 103417
+**Palabras:** 105861
 
 | ID | versión | palabras | sha256 |
 |---|---|---|---|
@@ -23,7 +23,7 @@ Generado por `herramientas/libro.py versiones-finales` el 2026-12-02 14:57. Camb
 | cap-14 | v21 | 1740 | 30bf304ae913 |
 | cap-15 | v18 | 2158 | 321916ff4e7a |
 | cap-16 | v22 | 2692 | cac7e88efcfe |
-| cap-17 | v29 | 2514 | caaebe89a8b0 |
+| cap-17 | v30 | 2162 | a83bbe85b062 |
 | cap-18 | v21 | 3266 | 5aaea3b496dd |
 | cap-19 | v32 | 3658 | 9c887a1294a7 |
 | cap-20 | v21 | 2749 | 2a08e740c425 |
@@ -41,6 +41,6 @@ Generado por `herramientas/libro.py versiones-finales` el 2026-12-02 14:57. Camb
 | cap-32 | v24 | 3560 | 7b57820a943d |
 | cap-33 | v37 | 3808 | a49101665272 |
 | cap-34 | v29 | 4276 | 2ce93022ddd1 |
-| cap-37 | v40 | 3083 | 027f69cca578 |
-| cap-38 | v35 | 2175 | 911fb591944f |
+| cap-37 | v41 | 4557 | 990cd993feca |
+| cap-38 | v36 | 3497 | 24dc0ea3c0e7 |
 | cap-99 | v29 | 2110 | 5e83956b001d |

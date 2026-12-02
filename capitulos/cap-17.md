@@ -8,17 +8,11 @@ Desde la estufa, a dos metros, Funes la contaba con el dedo. Nadia le había dic
 
 —Ya termino —dijo Lucía, con la sonda donde estaba.
 
-La semana anterior le había escrito a Nadia sus condiciones: ver una ronda entera, con planilla y reloj, sin que nadie le pidiera fe. Viajó sola, con la astilla en el bolsillo de la campera, envuelta en el pañuelo de Javier. Esa mañana, en el desayuno del hostal, había abierto un correo de Personal del martes 16, el día del jurado: la sustanciación del cargo quedaba «postergada sin fecha» mientras durara la causa, «con indagatoria fijada». Lo archivó.
+Viajó sola, con la astilla en el bolsillo de la campera, envuelta en el pañuelo de Javier.
 
 El número se asentó en poco más que el aire de la sala. La madera aislaba. Ismael venía de la cocina con un termo, en campera de *jean*, más bajo que en el video.
 
-—Así no la va a sentir —dijo, y dejó el termo en una silla—. La estábamos esperando. Usted nos dio la razón.
-
-—Yo escribí un borrador. Alguien lo filtró.
-
-—Y salió con su firma —dijo Ismael—. Acá lo leímos todos.
-
-Abrió la cajita. Adentro, sobre un paño de terciopelo azul, había una piedra gris del tamaño de una nuez. Ismael la levantó del paño con dos dedos, el índice y el mayor, y se la mostró de cerca.
+Ismael dejó el termo en una silla y abrió la cajita. Adentro, sobre un paño de terciopelo azul, había una piedra gris del tamaño de una nuez. Ismael la levantó del paño con dos dedos, el índice y el mayor, y se la mostró de cerca.
 
 —Mi abuelo era albañil en Huemul, en el 50 —dijo—. Esta la sacó del cajón de descarte del Laboratorio 2. Se la llevó porque estaba tibia.
 
@@ -62,37 +56,17 @@ Nadia volvió a la mochila. Julián se fue a ayudar con las sillas, y cuando est
 
 —Eso me lo preguntó usted a mí —dijo Nadia, y se fue a la cocina a poner agua.
 
-—Maestro —dijo Funes, que se había acercado desde la estufa—. La ronda es de la gente de la casa.
-
-—Ella viene de testigo, Sergio.
-
-—¿Testigo de qué?
-
-—De la ronda entera. Que después lo cuente ella, que sabe medir —dijo Ismael, y le puso a Lucía una mano en el hombro.
-
-Funes volvió a la estufa.
-
 A media tarde alguien golpeó el marco de la puerta abierta. Era un hombre alto que mascaba chicle con la boca cerrada.
 
 —Buenas tardes —dijo, con cada sílaba entera—. Pregunto por la piedra.
 
 —Pase, hermano —dijo Ismael, y se levantó—. La casa está abierta.
 
-Desde la ventana, Lucía vio una *pick-up* gris plomo estacionada de culata en la calle de tierra. A la mañana había pasado al lado de una igual en la calle Techada, entre los marcianos de fibra de vidrio de los bancos. La había visto antes desde más cerca, en la barranca, con la cola del auto de Pedro sobre el vacío.
+Desde la ventana, Lucía vio una *pick-up* gris plomo estacionada de culata en la calle de tierra. La había visto antes desde más cerca, en la barranca, con la cola del auto de Pedro sobre el vacío.
 
-El hombre de la puerta había sacado el teléfono y lo tenía a la altura del pecho, apuntado a la vitrina por encima del hombro de Ismael. Lucía cruzó hasta Funes y le habló sin mover la cara.
+El hombre de la puerta había sacado el teléfono y lo tenía a la altura del pecho, apuntado a la vitrina por encima del hombro de Ismael.
 
-—Ese hombre es peligroso.
-
-—¿Por qué?
-
-—Mire la camioneta.
-
-Funes miró por la ventana la *pick-up* parada con la trompa hacia la calle.
-
-—Estacionó para irse —dijo.
-
-Fue hasta la puerta, se puso entre el teléfono y la vitrina y le apoyó al hombre una mano en el codo. El americano bajó el teléfono, recorrió la sala con la vista hasta Lucía y se dejó llevar a la calle. Escupió el chicle en un papel y se subió a la *pick-up*. En la vereda, Funes miraba la esquina por donde había doblado.
+Funes fue hasta la puerta, se puso entre el teléfono y la vitrina y le apoyó al hombre una mano en el codo. El americano bajó el teléfono, recorrió la sala con la vista hasta Lucía y se dejó llevar a la calle. Escupió el chicle en un papel y se subió a la *pick-up*. En la vereda, Funes miraba la esquina por donde había doblado.
 
 —¿Quién era? —preguntó Ismael cuando entró.
 
@@ -124,17 +98,7 @@ Ismael se había puesto una túnica clara encima de la campera. Tenía la piedra
 
 Dio vuelta la mano y la piedra cayó en la cajita abierta a sus pies, sobre el terciopelo. Lucía apretó el cronómetro de su padre en ese instante. Los veinticuatro siguieron de pie, con los ojos abiertos, y lo único que se movía en la ronda era el vapor de las bocas, que pasaba por el haz rojo y se iba.
 
-A los veinte minutos el lápiz ya no le servía para las letras chicas. Metió la mano izquierda en la axila y siguió escribiendo con la derecha. El guía bajó del sendero hasta ella, con la linterna tapada con la mano.
-
-—¿Usted es la científica?
-
-—Soy la que mide.
-
-—El de la túnica a veces tarda —dijo el guía—. A las cuatro yo bajo, con él o sin él. En la confitería me cuentan las cabezas a la vuelta.
-
-—Va a bajar con veintiséis.
-
-—Usted cuéntelos también, entonces —dijo el guía, y volvió al sendero.
+A los veinte minutos el lápiz ya no le servía para las letras chicas. Metió la mano izquierda en la axila y siguió escribiendo con la derecha.
 
 A los treinta y cinco minutos un hombre de polar soltó las manos de los costados y se miró los dedos. Lucía anotó la hora en su fila y se le puso delante antes de que pudiera darse vuelta hacia nadie.
 
@@ -153,8 +117,6 @@ A los treinta y cinco minutos un hombre de polar soltó las manos de los costado
 —¿Cuál?
 
 —No sé. Un nombre.
-
-La segunda, una mujer del otro lado de la ronda, fue derecho hacia el de polar con los brazos abiertos. Lucía la sostuvo de la manga hasta que contestó lo mismo, llorando, en el mismo orden, y el de polar le dijo que la soltara. Un muchacho de barba rala volvió diciendo que había visto una luz, y cuando ella le preguntó dónde estaba la luz, dijo que en una cocina, con una señora.
 
 Los demás volvieron de a uno y de a dos, y Lucía llegó a cada uno antes que nadie, con la tabla contra el pecho. Fila por fila, en la última columna, escribió la misma palabra. La del gorro rojo volvió de las últimas y soltó la muñeca de Ismael.
 

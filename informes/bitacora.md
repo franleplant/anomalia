@@ -726,3 +726,5 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-12-02 15:22 · cap-37: beta (orquestador) cerrado con v41 · 0 siembras perdidas · 0 promesas sin ancla · informes/siembras.md
 - 2026-12-02 15:22 · cap-38: cerrado con v36 (3497 palabras)
 - 2026-12-02 15:31 · cap-38: beta (orquestador) cerrado con v36 · 0 siembras perdidas · 0 promesas sin ancla · informes/siembras.md
+- 2026-12-02 15:35 · cap-17: cerrado con v30 (2162 palabras)
+- 2026-12-02 15:48 · cap-17 30: beta (orquestador) cerrado con vAdemás: esta versión aplica informes/plan-cortes-thriller.md; seguí su sección «Continuidad» para este capítulo (re-anclajes del ledger, filas de quien-sabe-que y cronología). · 0 siembras perdidas · 0 promesas sin ancla · informes/siembras.md
