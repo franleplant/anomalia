@@ -1,8 +1,8 @@
 # La mesa larga
 
-La llave de la cinta verde se trabó a mitad de la cerradura. Lucía la sacó con el viento del oeste apretándole la campera contra la espalda, la dio vuelta y la segunda vez entró hasta el fondo.
+La llave de la cinta verde se trabó a mitad de la cerradura. El viento del oeste le apretaba la campera contra la espalda. Lucía sacó la llave, la dio vuelta y la segunda vez entró hasta el fondo.
 
-El auto de Kreimer no estaba en la entrada de ripio, debajo de los álamos. La puerta de vidrio daba a la cocina, y en la cocina las macetas de la ventana tenían la tierra oscura, recién regada. En el escurridor había dos tazas y la tetera, lavadas. Kreimer tenía visita para el té. La radio estaba apagada, y en esa casa la radio se apagaba solo cuando él salía.
+El auto de Kreimer no estaba en la entrada de ripio, debajo de los álamos. La puerta de vidrio daba a la cocina, y en la cocina las macetas de la ventana tenían la tierra oscura, recién regada. En el escurridor había dos tazas y la tetera, lavadas. La radio estaba apagada, y en esa casa la radio se apagaba solo cuando él salía.
 
 Fue derecho al estudio. La estufa estaba armada y fría, y al lado, en una silla del comedor, había una pila de papeles.
 
@@ -12,7 +12,7 @@ Adentro había papeles. El de arriba era una hoja escrita a máquina, en castell
 
 > Preguntado si la unidad desembarcó carga antes de su arribo a este puerto, dijo que sí, que hubo carga desembarcada en la costa sur, de noche, y que un bote quedó en tierra. Preguntado qué carga, dijo que no sabe.
 
-Al pie, dos firmas y «por intermedio del intérprete», con el nombre del intérprete en blanco. La fecha decía julio de 1945. Debajo había copias carbónicas, en un papel tan fino que se veía la madera del escritorio a través. Cada una terminaba igual, a la derecha, en mayúsculas: MARINO.
+Al pie, dos firmas, debajo de la primera «Dalldorf» a máquina, y «por intermedio del intérprete», con el nombre del intérprete en blanco. La fecha decía julio de 1945. Debajo había copias carbónicas, en un papel tan fino que se veía la madera del escritorio a través. Cada una terminaba igual, a la derecha, en mayúsculas: MARINO.
 
 En la silla estaban los cuadernos de su padre. Abrió uno: la letra apretada, una hora al principio de cada renglón. Eran los que alguien había sacado del garaje de su madre en mayo. Sacó de debajo una carpeta con «1997» en el lomo y la abrió: un borrador de informe a máquina, sin membrete, corregido en birome roja. La letra de la birome la conocía de los márgenes de su tesis.
 
@@ -20,11 +20,11 @@ En la silla estaban los cuadernos de su padre. Abrió uno: la letra apretada, un
 
 «De esta asesoría» estaba escrito en rojo, arriba de otras palabras tachadas, y «no son confiables», subrayado en rojo. Detrás del informe había una constancia de entrega: «Kreimer», a máquina sobre la raya, y en la raya una firma y «P. Freire, capitán de corbeta».
 
-Las hojas impresas sueltas entre los cuadernos eran fotos de su propio cuaderno de este año, una hoja por página, con la fecha de impresión al pie. La última era la de la sala, la de la noche del 3 de mayo, con «al tacto: tibia» y «Ana Levín, Breslau» en el margen. Eran treinta.
+Las hojas impresas sueltas entre los cuadernos eran fotos de su propio cuaderno de este año, con la fecha de impresión al pie. La última era la de la sala, la de la noche del 3 de mayo, con «al tacto: tibia» y «Ana Levín, Breslau» en el margen. Eran treinta.
 
-Arriba de todo quedaba una fotocopia. Lucía vio primero la firma, porque era la suya, con la ele de cuando tenía veintidós años. Antes de que los ojos bajaran al texto, dio vuelta la hoja contra la pila. Lo de la silla iba al fuego; la caja, de vuelta a la Marina.
+Arriba de todo quedaba una fotocopia. Lucía vio primero la firma, porque era la suya, con la ele de cuando tenía veintidós años. Dio vuelta la hoja contra la pila antes de leer una línea. Lo de la silla iba al fuego; la caja, de vuelta a la Marina.
 
-Afuera, un motor subió por el ripio y se apagó debajo de los álamos. Lucía levantó de la silla los cuadernos de su padre y se quedó con ellos contra el pecho, de pie entre la estufa y el escritorio, donde la iba a ver desde la puerta.
+Afuera, un motor subió por el ripio y se apagó debajo de los álamos. Lucía levantó de la silla los cuadernos de su padre y se quedó con ellos contra el pecho, de pie entre la estufa y el escritorio.
 
 La puerta de calle se abrió con la llave. Kreimer apareció en la puerta del estudio con el pulóver de cuello alto, el saco encima y una bolsa de panadería en la mano. Se detuvo en el marco lo que dura un paso. Ella había calculado más.
 
@@ -40,21 +40,21 @@ Lucía dejó los cuadernos sobre la pila. Sacó del bolsillo del pantalón el cr
 
 Kreimer miró el cronómetro. —Ese lo llevaba tu padre al mirador. Medía la sombra del cerro. Nos reíamos de él.
 
-El segundero dio una vuelta entera. Kreimer levantó delante de ella el teléfono fijo, el de tubo, que estaba en la punta del escritorio, y marcó sin buscar el número en ninguna parte.
+El segundero dio una vuelta entera. Kreimer levantó delante de ella el tubo del teléfono fijo y marcó sin buscar el número en ninguna parte.
 
 —Ernesto. Vino Lucía. Tiene la caja abierta.
 
-Escuchó. Del otro lado alguien habló, bajo y parejo. Kreimer dijo «sí» una vez y colgó.
+Escuchó, dijo «sí» una vez y colgó.
 
 —Veinte minutos —dijo.
 
-Los veinte minutos podían ser para ella o para él. Lucía levantó de la pila los cuadernos de su padre.
+Lucía levantó de la pila los cuadernos de su padre.
 
 —Esos son de Susana —dijo Kreimer—. Se los iba a devolver yo. Con una carta. Hay cosas que a una mujer que enviudó así no se le dicen por teléfono. Y menos de parte de una hija que hace veinte años que no le pregunta por ellos.
 
 Tendría que llevárselos a su madre, que había vuelto a la comisaría por esos cuadernos. Sumó la carpeta de 1997, con la constancia adentro. De la caja sacó la hoja mecanografiada y las carbónicas, y las metió dentro de la carpeta. Las hojas impresas de su cuaderno las dejó donde estaban.
 
-Quedaba la fotocopia boca abajo. Si la dejaba en la silla, la iba a quemar él, por ella, como había hecho todo lo demás. La sacó de la pila, la dio vuelta y la puso dentro de H-41, boca arriba, con su firma a la vista.
+Quedaba la fotocopia boca abajo. La sacó de la pila, la dio vuelta y la puso dentro de H-41, boca arriba, con su firma a la vista.
 
 Kreimer dio un paso hacia el escritorio. —Lucía. Eso no le sirve a nadie.
 
@@ -86,13 +86,13 @@ En la cocina, Gastón le vio los cuadernos y le vio la cara, y puso la pava. Ped
 
 —Esa, que no cojea.
 
-Facundo había puesto pan en dos tablas. En el medio de la mesa larga, sobre un paño de cocina limpio, estaban las hojas que Pedro había traído de Los Tilos, cosidas por el doblez con un hilo encerado. Gastón ordenaba por fecha, con la uña, las fotocopias del cuaderno de Rosa. Dekker tenía guantes de algodón blancos y, abierto a su izquierda, el protocolo, con tiras de papel marcando páginas. Lucía se sentó frente a él con su cuaderno y una planilla en blanco.
+En el medio de la mesa larga, sobre un paño, estaban las hojas que Pedro había traído de Los Tilos, cosidas por el doblez. Gastón ordenaba por fecha las fotocopias del cuaderno de Rosa. Lucía se sentó frente a Dekker con una planilla en blanco.
 
 —En alemán primero —le dijo—. Después en castellano. La palabra que no sepa, la deja en alemán.
 
-Dekker se inclinó sobre la primera hoja. —La misma mano, otra letra. Arriba hay un nombre. Dalldorf. Ostrm., *Obersteuermann*. Es el navegante.
+Dekker se puso unos guantes de algodón y se inclinó sobre la primera hoja. —La misma mano, otra letra. Arriba hay un nombre. Dalldorf. Ostrm., *Obersteuermann*. Es el navegante.
 
-Lucía lo escribió arriba de la planilla. Antes de la primera entrada, Dekker abrió el protocolo en una de las tiras, en una tabla a máquina.
+Lucía lo escribió arriba de la planilla. Era el apellido de la declaración de la caja. Antes de la primera entrada, Dekker abrió el protocolo en una de las tiras de papel que lo marcaban, en una tabla a máquina.
 
 —*Bedienungspersonal* —leyó—. Personal de operación. Y entre paréntesis, *Häftlinge*. En la traducción que hice para ellos dice personal. Yo la revisé. Dice personal.
 
@@ -134,11 +134,7 @@ La entrada siguiente tenía entre comillas la orden del pasajero. —*Nicht anse
 
 Lucía apoyó la birome sobre la hora del marinero. —Yo lo medí, en la galería. A un palmo, sin tocar.
 
-—*Ansehen* no es mirar, exactamente. —Dekker buscó la palabra—. Es mirar a alguien. A la cara. Fijarse.
-
-—Entonces es no mirarlo a él.
-
-—No ponerle atención —dijo Dekker, y lo anotó.
+—*Ansehen* es mirar algo, fijarse en algo. —Dekker buscó la palabra—. Yo a Pfister lo leo así: no ponerle atención.
 
 Las dos entradas siguientes las leyeron sin que nadie dijera nada: el Doktor, el aparejo de torpedos. En la del Doktor, entre fechas de junio, había una fecha en números que no seguía el orden de las demás. Lucía la copió en la planilla como estaba, «9.2.45», y siguió.
 
@@ -154,9 +150,9 @@ En la otra punta, Pedro corrió la silla. —¿Me pasa las dos posiciones? —le
 
 Dekker le leyó las dos, grados y minutos, y lo que Dalldorf había escrito de las máquinas. Gastón le pasó una servilleta y una birome. Pedro hizo dos columnas y una flecha, con la letra chica y derecha.
 
-—Al crepúsculo estaban acá —dijo, hacia la servilleta—. A nueve nudos, toda la noche, tendrían que haber amanecido acá. La observada de la tarde siguiente queda unas cuarenta millas atrás, y unas millas al sudoeste. La corriente de Brasil corre al sudoeste, más o menos un nudo.
+—Al crepúsculo estaban acá —dijo, hacia la servilleta—. A nueve nudos, toda la noche, tendrían que haber amanecido acá. Con la corriente de Brasil descontada, la observada de la tarde siguiente queda unas cuarenta millas atrás.
 
-Tachó una línea, escribió otra debajo y levantó la servilleta. —Cuatro horas y media sin nadie al timón —dijo—. Es lo que le falta al rumbo y es lo que lo corrió la corriente. Las dos cuentas dan lo mismo.
+Tachó una línea, escribió otra debajo y levantó la servilleta. —Cuatro horas y media sin nadie al timón —dijo—. Cuarenta millas a nueve nudos.
 
 Lucía la anotó en la planilla tal como él la había dicho. Al margen escribió «P. F.». Dekker dejó la lapicera sobre el cuaderno y tardó en volver a agarrarla.
 
@@ -168,11 +164,13 @@ Facundo miró la puerta del horno, donde desde la mañana dormía el teléfono d
 
 Llegaron a julio pasada la medianoche. En la entrada de la noche de la costa, Dekker se detuvo en una frase que el navegante había puesto entre comillas, con la letra más grande.
 
-—*Wer einen Mann sucht, sucht keine Kiste*. —Levantó la vista—. Lo dice el pasajero. En la torre, mirando la costa.
+—*Wer einen Mann sucht, sucht keine Kiste*. Lo dice el pasajero. En la torre, mirando la costa.
 
-Pedro se levantó, fue hasta el medio de la mesa y le pidió a Dekker las carbónicas con la mano abierta. Las fue poniendo en fila sobre el hule, por fecha, de izquierda a derecha. Iban de agosto de 1945 a diciembre de 1952. Agosto de 1945, noviembre de 1949 y noviembre de 1952 tenían varias. Lucía levantó una de 1949 y leyó en voz alta el renglón del medio:
+Pedro se levantó, fue hasta el medio de la mesa y abrió la mano hacia la carpeta de Lucía. Ella sacó las carbónicas y se las dio sin mirarlo. Las fue poniendo en fila sobre el hule, por fecha, de izquierda a derecha. Iban de agosto de 1945 a diciembre de 1952. Agosto de 1945, noviembre de 1949 y noviembre de 1952 tenían varias. Lucía levantó una de 1949 y leyó en voz alta el renglón del medio:
 
 —«Un cajón del largo de un ataúd, o algo más, cruzó el lago de noche en lancha, sin luces, y seis hombres lo subieron a la casa de Inalco. Son los muebles del Führer».
+
+Pedro sacó del bolsillo de adentro de la campera unas fotocopias dobladas en cuatro. Lucía las conocía de la cocina de Mar del Plata: los avisos de Malena, con el papel blanco pegado donde iba el encabezado. Pedro puso cada una debajo de la carbónica de su mismo día y su mismo mes. Agosto de 1945 era un mes después de la costa. En 1949 el cajón cruzaba el lago. Las de noviembre de 1952 caían en la noche del Brazo.
 
 Pedro volvió a su punta y escribió en otra servilleta, despacio, sin tachar. La trajo al medio y la puso a la cabeza de la fila, a la izquierda de la carbónica de agosto.
 
@@ -181,6 +179,8 @@ Pedro volvió a su punta y escribió en otra servilleta, despacio, sin tachar. L
 > 12.10. Avistado periscopio frente al puerto, rumbo N. Sumergió. Se informó al jefe del puesto.
 
 > Vigía: Marinero Javier Freire
+
+Abajo, con la misma letra chica, agregó: «Letra del parte: Zubiría». Era el apellido del lacre de la caja de donde habían salido las carbónicas.
 
 Lucía copió la servilleta en la planilla, arriba de todo, antes de la primera fecha de MARINO, y al margen puso «J. F.».
 
@@ -198,7 +198,7 @@ Hacia las cuatro Pedro se levantó, hizo café en la cafetera de filtro de Facun
 
 —La guardia —dijo Pedro, sin darse vuelta.
 
-La silla de él estaba corrida en la otra punta de la mesa, y Lucía la dejó así. A los pocos minutos una pick-up subió por el desvío a paso de hombre, con las luces bajas. Frenó a la altura de la tranquera, con el motor en marcha. Pedro no se movió de la ventana. La pick-up no entró; arrancó, siguió hasta la curva y las luces se perdieron entre los álamos.
+La silla de él estaba corrida en la otra punta de la mesa, y Lucía la dejó así. A los pocos minutos una pick-up subió por el desvío a paso de hombre, con las luces bajas. Frenó a la altura de la tranquera, con el motor en marcha. Pedro no se movió de la ventana. La pick-up no entró; arrancó y siguió hasta pasar la curva.
 
 Dekker se había levantado de la silla. —Es mi teléfono. Es por mí.
 
@@ -214,21 +214,19 @@ Pedro estuvo en la ventana hasta que aclaró.
 
 * * *
 
-Facundo freía huevos en la plancha cuando el vidrio se puso blanco. Pedro había vuelto a su silla con otra taza.
+Facundo freía huevos en la plancha. Pedro había vuelto a su silla con otra taza.
 
-Quedaba una entrada en la última hoja, la del canto quemado. Dekker le puso una tira de papel y la dejó para después. La anterior era de la misma noche de la costa, escrita en el bote, antes de bajar. Era corta, y hablaba de un muchacho argentino. Dekker la leyó palabra por palabra, despacio, una sola vez.
+Quedaba una entrada en la última hoja, la del canto quemado. Dekker le puso una tira de papel y la dejó para después. La anterior era de la misma noche de la costa, escrita en el bote, antes de bajar. Era corta y hablaba de un muchacho argentino con un farol, metido en el agua. Dekker la tradujo de corrido, sin trabarse en ninguna palabra.
 
-Lucía escribió la traducción a mano en una hoja limpia, entera, en el orden en que Dekker la había dicho. Abrió la carpeta de 1997 y sacó la constancia. Se levantó, dio la vuelta a la mesa y dejó la hoja al lado de la taza de Pedro, con la constancia debajo, asomada un dedo. Volvió a su silla.
+Lucía la escribió a mano en una hoja limpia. Abrió la carpeta de 1997 y sacó la constancia. Se levantó, dio la vuelta a la mesa y dejó la hoja al lado de la taza de Pedro, con la constancia debajo, asomada un dedo. Volvió a su silla.
 
-Pedro bajó los ojos a la hoja. Vio el borde de la otra, la de la raya y el nombre a máquina, y la dejó donde estaba mientras ella lo miraba.
+Pedro bajó los ojos a la hoja. Vio el borde de la otra, la de la raya y el nombre a máquina, y dejó las dos donde estaban.
 
 —Ya podés decirlo, Gastón —dijo Lucía.
 
 Gastón le pasó el mate por encima de las fotocopias y no contestó.
 
-—Dekker —dijo Lucía—. La diecisiete.
-
-Dekker alargó la mano hacia el protocolo, y Lucía lo frenó: —Espere. Que Gastón termine de cebar.
+Lucía dejó el mate lleno al lado de la planilla. —Dekker. La diecisiete.
 
 Dekker abrió el protocolo en la tira de papel que tenía puesta desde el domingo. Giró el protocolo para que Lucía viera el renglón, y lo leyó igual.
 
@@ -236,7 +234,7 @@ Dekker abrió el protocolo en la tira de papel que tenía puesta desde el doming
 
 Facundo apagó la plancha.
 
-—Abajo hay una lista. Es del día que Pfister le prohibió recitar. Anotó lo que ella decía. Apellido primero, como lo decía ella. Edad y pueblo.
+—Abajo hay una lista. Es del día que Pfister le prohibió recitar. Anotó lo que ella decía.
 
 —¿Cuántos son?
 
@@ -246,7 +244,7 @@ Facundo apagó la plancha.
 
 —No. —Dekker se sacó el otro guante—. Perdón. No son personal.
 
-Empezó a leer, uno por línea, con la edad dicha entera y el pueblo como estaba escrito. —Grünspan, Mirla. Veintitrés. Zawiercie.
+Bajó los ojos a la página. —Grünspan, Mirla. Veintitrés. Zawiercie.
 
 —Fekete, Imre. Treinta y uno. Munkács.
 
@@ -270,6 +268,6 @@ Empezó a leer, uno por línea, con la edad dicha entera y el pueblo como estaba
 
 —Roth, Ilona. Veintidós. Szatmár.
 
-Cerró la mano sobre la página. Del otro lado de la mesa, Gastón pasaba las fotocopias de marzo con la uña, rápido, buscando una que había visto a la noche al ordenarlas. La encontró y la levantó hacia la luz de la ventana.
+Cerró la mano sobre la página. Del otro lado de la mesa, Gastón pasaba las fotocopias de marzo con la uña, rápido, buscando una. La encontró y la levantó hacia la luz de la ventana.
 
 —Dieciséis del tres —leyó—. Cuatro menos cinco. «Dijo: suai, drai» —y se trabó en la palabra siguiente, que Rosa había escrito como sonaba, y la leyó de a una letra—. Jérshel.
