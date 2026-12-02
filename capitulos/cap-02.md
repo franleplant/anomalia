@@ -152,11 +152,11 @@ Pedro subió a terminar arriba, donde ella no lo siguiera. La escalera era angos
 
 La conocía. Su padre la bajaba una vez por año y la volvía a subir sin abrirla delante de nadie.
 
-La tapa estaba dura de óxido. Pedro la hizo saltar con el pulgar. Arriba había un atado de papeles de servicio con piolín, y entre ellos el lomo de un manual. No lo desató. Debajo estaba la foto de su madre a los veinte, en el muelle, con el pelo atado y los ojos chicos por el sol. La sacó. Había un pañuelo anudado y, en el fondo, un papel de libreta doblado en cuatro, gastado en los dobleces hasta casi partirse.
+Pedro hizo saltar con el pulgar la tapa, dura de óxido. Arriba había un atado de papeles de servicio con piolín, y entre ellos el lomo de un manual. Lo dejó atado. Debajo estaba la foto de su madre a los veinte, en el muelle, con el pelo atado y los ojos chicos por el sol. La sacó. Había un pañuelo anudado y, en el fondo, un papel de libreta, gastado en los dobleces hasta casi partirse.
 
 —Es la abuela —dijo Malena desde la puerta.
 
-No la había oído subir. Pedro desdobló el papel. Era lápiz común, y en los pliegues casi no se leía.
+Había subido sin que él la oyera. Pedro desdobló el papel. Era lápiz común, y en los pliegues casi no se leía.
 
 > San Antonio Este, 7 de julio de 1945.
 
@@ -176,7 +176,7 @@ Abajo, a la derecha, una firma de oficial y la aclaración con la misma letra: �
 
 La otra firma, abajo a la izquierda, la del testigo, era la de su padre. La reconocía aunque nunca la había visto tan joven: torcida, cayéndose hacia la derecha, con la jota más larga que el resto. Debajo, con la letra apretada del oficial, estaba la aclaración: «Mro. Javier Freire».
 
-Pedro leyó lo que faltaba: el número del submarino, el nombre del suboficial. Nadie firmaba que lo hubiera quemado. De su padre constaba una sola cosa, que había estado ahí, mirando.
+Pedro leyó lo que faltaba: el número del submarino, el nombre del suboficial. De su padre constaba una sola cosa, que había estado ahí, mirando.
 
 —Dejame ver.
 
@@ -194,7 +194,7 @@ Malena guardó la regla y, en la puerta del cuarto, apagó el teléfono.
 
 —Pedro.
 
-Él tenía el papel doblado en la mano. La oyó bajar la escalera y la puerta de calle, que rozó el piso y no terminó de cerrarse.
+Él tenía el papel doblado en la mano. La oyó bajar la escalera. La puerta de calle rozó el piso y quedó entornada.
 
 * * *
 
@@ -280,7 +280,7 @@ Pedro se levantó sin arrastrar la silla y cruzó la cocina en medias hasta el p
 
 El reflejo se apagó. Subió, y a mitad de camino oyó los pasos: el otro bajaba a ciegas, a la carrera. Pedro se plantó en el medio. El hombro del otro le entró en el esternón, le sacó el aire y lo tiró de espaldas contra la pared. El otro pasó apretándolo contra el revoque, y Pedro alcanzó a cerrarle los dedos en una manga. El peso del otro se lo llevó detrás, de cabeza, hasta el pie de la escalera.
 
-Pegó con el hombro en las baldosas. El teléfono se le fue de la mano y patinó hasta la pared. Cuando buscó apoyo, el otro ya estaba parado. Pedro le enganchó el tobillo con el pie y tiró. El hombre trastabilló, resopló y no cayó.
+Pegó con el hombro en las baldosas. El teléfono se le fue de la mano y patinó hasta la pared. Cuando buscó apoyo, el otro ya estaba parado. Pedro le enganchó el tobillo con el pie y tiró. El hombre trastabilló, resopló y se sostuvo.
 
 La luz del teléfono, desde el piso, lo alumbró de abajo: la cara ancha, el pelo gris cortado al ras, guantes de cuero. Tendría su edad. Dio un paso atrás, fuera de su alcance, y se quedó firme, con la vista en un punto por encima de su cabeza.
 
@@ -290,11 +290,9 @@ El hombre salió al trote por el patio. Pedro se levantó y lo siguió en medias
 
 Volvió con la palma derecha despellejada y el hombro que no le dejaba levantar el brazo. Alumbró la cerradura del patio. El cilindro estaba entero, sin una marca, y la lengüeta entraba y salía. El hombre había abierto con llave.
 
-Subió. La puerta del ropero estaba abierta, y el estante de arriba seguía vacío desde la mañana. El pañuelo con su nudo y el papel doblado en cuatro seguían en la campera.
+Subió. La puerta del ropero estaba abierta, y el estante de arriba seguía vacío desde la mañana. El pañuelo con su nudo y el recibo seguían en la campera.
 
 Nadie de la Armada se había acordado de esa lata en ochenta años. Se acordaban ahora, con la casa a punto de venderse. ¿Quién sabía que la vendía? La administradora. La inmobiliaria. Malena.
-
-Ahí paró la cuenta.
 
 La guardia de la Base estaba entre los favoritos del teléfono, debajo de Malena. Pensó en cómo sonaría el parte leído en la guardia. Guardó el teléfono. Lo volvió a sacar y, parado frente al ropero vacío, buscó la revista de su hija. La nota de esa mañana estaba arriba de todo. Bajó hasta el párrafo de la investigadora.
 

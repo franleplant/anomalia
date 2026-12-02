@@ -291,7 +291,7 @@
     "nota": ""
    },
    "cap-02": {
-    "paso": "correcciones",
+    "paso": "hecho",
     "ganador": 47,
     "final": 49
    },
@@ -321,7 +321,8 @@
     "base": 46,
     "v1": 47,
     "modo1": 3,
-    "paso": "escritor"
+    "paso": "hecho",
+    "final": 49
    },
    "cap-04": {
     "tipo": "trama",
