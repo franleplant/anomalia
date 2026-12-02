@@ -255,3 +255,47 @@ TIPO cap-99: trama
    - Antes de «Una gotera daba en el borde del banco, al lado de una piedra con una veta blanca, y la alumbró.», una oración nueva: «Un palmo abajo del borde, la roca tenía una raya clara, pareja de punta a punta: hasta ahí había llegado el agua algún año.»
    - «Él bajó del banco y se fue por el agua hacia el túnel, de espaldas al casco.» → «Él bajó del banco por las gradas, de a una, y se fue por el agua hacia el túnel, de espaldas al casco.»
    - Nada más cambia: «banco» sigue siendo la palabra en todo el capítulo; «al pie del banco, en el agua baja» (Vogel), «cae contra la pared del banco y resbala hasta el agua» y «Cuando lo asientan en el banco» (el aparejo de 1952) ya concuerdan con un banco alto. Por qué: el lago sube hasta 3,40 m en los años altos (1985, 1995) y un banco a medio metro del piso se habría inundado; el recostado no seguiría «sentado contra la madera». Con el banco por encima de las crecidas, Brandt nunca estuvo sumergido y la raya del agua lo muestra sin explicarlo. Unas +40 palabras. *(dossier de cap-22, PROPUESTA 3 (a); `informes/pendientes.md`; `decisiones.md` 2026-12-02)*
+
+## Gamma: bloqueantes finales
+
+Sale de `informes/continuidad-gamma.md` (CG, B-01 a B-08) y de `informes/lectura-completa-estructura-gamma.md` (EG, ALTA 1 a 3). Criterio: el arreglo más chico que cierra la regla o la cuenta; ninguna escena nueva; ninguna frase ancla del ledger se toca. Balance: unas +140 palabras en ocho capítulos y un epígrafe. Lo que se descarta, con su cita, está en `decisiones.md` (2026-12-02, «Gamma: bloqueantes finales»).
+
+25. cap-05 · trama · BLOQUEANTE (CG B-01; R17 de `biblia/sistema.md`)
+   - «Cayó y rebotó contra la pata de la silla. Él tenía la mano estirada…» → entre las dos oraciones, una nueva: «La palma se le había ladeado, y la astilla resbaló a la mesa.» (la quietud ya se hizo con contacto; la ausencia empieza sin la mano encima).
+   - «Cuando él parpadeó y cerró la mano sobre la astilla, escribió la segunda lectura…» → «Cuando él parpadeó y cerró la mano vacía, escribió la segunda lectura…»
+   - «Él abrió la mano. La astilla estaba en la palma, donde la había puesto.» → «Él se miró la mano vacía y después la astilla, en la mesa.»
+   - cap-09 **no** cambia: «23/4. Melipal, cocina. Mano. Sin pedido. Ausencia: 1 min 6 s» es la lectura de Lucía delante de Pedro, que no sabe del termómetro (A-2 de `cap-05-v13-continuidad.md`; PF-07). Ninguna ancla. **Biblia** (continuidad al cerrar): en la fila «Pedro y el termómetro» de `sistema.md` §6, agregar «la astilla se le resbala de la palma ladeada a la mesa al empezar la ausencia (R17)».
+
+26. cap-29 · prosa · BLOQUEANTE (CG B-02)
+   - «Yo, veinte: veintitrés menos mis tres.» → «Yo, veinte: veintitrés menos los tres que iban cuando solté.» Los veinte, el relevo al minuto y «un minuto diez» quedan. Ninguna ancla (el ledger cita la frase en P-038 como progreso sin ancla: continuidad actualiza la cita).
+
+27. epígrafe parte-5 (`## cap-31`) · BLOQUEANTE (CG B-03)
+   - «Contenido: nombres, uno detrás de otro, cada uno con la edad y el pueblo. En polaco, ídish, húngaro y alemán.» → «Contenido: nombres, uno detrás de otro, con el pueblo y a veces la edad. En polaco, ídish, húngaro y alemán.» Concuerda con cap-37 («A Rachela no le seguía ningún pueblo.») y con `quien-sabe-que.md` (cap-37: «nombres con pueblos y algunas edades»). **Ancla P-205** («Contenido: nombres, uno detrás de otro»): intacta, el cambio empieza después.
+
+28. cap-32 · trama · BLOQUEANTE (CG B-04; el informe lo ubica en cap-31 a cap-33: la frase está en cap-32)
+   - «Nadia iba entre ellos con un fardo de mantas plateadas, tirando una abajo y otra arriba de cada uno.» → «Nadia iba entre ellos con los cartones y un fardo de mantas plateadas: un cartón abajo y una manta arriba de cada uno.» Con ciento ochenta en la playa caben en doscientas sesenta y cuatro y sobra para el par de cada ausente (cap-33, cap-34: «una manta, otra encima»), y paga lo que cap-31 ya dijo («No alcanzan»; «Abajo aísla mejor que una manta»). cap-31 no cambia. Ninguna ancla.
+
+29. cap-34 · trama · BLOQUEANTE + ALTA (CG B-05, B-06; EG ALTA 1)
+   - «—¿Y su hijo? —preguntó.» → «—¿Y su padre? —preguntó.» (lo que se visita los domingos es Javier; «Usted tiene a quién ir a ver los domingos» ya concuerda). **quien-sabe-que.md** (continuidad): la fila de Tomás de cap-34 pasa a «Pedro ve a su padre los domingos y el padre ignora lo de la playa».
+   - «Apoyó la palma en el casco. Miraba las piedras que caían sobre la gente de la playa, debajo de la ladera.» → «Apoyó la palma en el casco, y el casco dejó de correrse. Miraba las piedras que caían sobre la gente de la playa, debajo de la ladera.» (R3, R5, R14: el nuevo foco sostiene lo que Malena sostenía; concuerda con la fila de Tomás en `sistema.md` §6). El reloj y «Las piedras se pararon.» no se mueven (EG MEDIA 11 no entra).
+   - Al final del párrafo que termina en «Le repitió, con las mismas palabras, lo que Olaciregui le había anunciado en el muelle quemado de Tomás: «Si no se puede, lo cerramos con lo que haya adentro».», una oración nueva: «Le aclaró al oficial que eso lo había oído y que lo que seguía lo deducía él, y que lo firmaba igual.» La línea siguiente, «—Por orden del contraalmirante retirado Ernesto Olaciregui —dijo.», queda **sin tocar** (es la cita de P-518 y P-074 en el ledger); la objeción del de más grado y «contraalmirante (R)» quedan. Ninguna ancla.
+
+30. cap-35 · prosa · BLOQUEANTE (CG B-07)
+   - «Arriba, en birome, alguien había escrito «Audiencia 4/8».» → «Arriba, en birome, alguien había escrito «Acta 13/5».» Lo que lee la jueza es el acta del secuestro (cap-10: «sin aportar datos de su identidad», firmada debajo de su respuesta); la indagatoria del 4/8 sigue por venir. `quien-sabe-que.md` ya dice «El acta de mayo» (fila de la jueza, cap-35): no cambia. Ninguna ancla.
+
+31. cap-37 · trama · ALTA (EG ALTA 2)
+   - Al final de la réplica que termina en «Con ciento ochenta, cada uno paga de seis a diez horas.», sin tocar lo anterior, dos oraciones más de Lucía: «Setenta y siete es el techo: la cuenta de la cámara, con el casco dormido. Mirado, baja.» (enlaza con la cascada de cap-22, cinco horas con el núcleo solo mirado, corregida en cap-29, P-515; R16).
+   - «—Yo afuera de la cadena, con el suero, los once días. Y el que tiembla no entra.» → agregar al final: «Y nadie lo toca hasta que los que lo miran vuelvan en menos de un minuto.» (siembra el criterio que la escena de la noche ya cumple: «Cuando dos seguidos de la misma fila volvieron en menos de un minuto, escribió el renglón…»). Ninguna ancla; la cita de P-029 en el ledger sigue en página entera.
+
+32. cap-38 · trama · ALTA (EG ALTA 3)
+   - «Susana despertó antes que su hija. Se sentó en la colchoneta, buscó la mano de Lucía y no se la soltó más.» → «Susana despertó antes que su hija. Le dictó a Nadia lo primero que había oído: una sala con ventana al lago, un hombre de bigote que escribía, y su hija a los veintidós diciendo «confusión» y «de noche». Nadia lo anotó con la hora. Después Susana se sentó en la colchoneta, buscó la mano de Lucía y no se la soltó más.» (unas +40 palabras; cap-37 da el contenido: «los cuadernos de su padre mostraban confusión y que lo había visto tomar de noche»). La última visión de la mujer sigue siendo solo de Lucía. **quien-sabe-que.md** (continuidad): fila nueva de Nadia (y de la jueza, que recibe el cuaderno) en cap-38: lo que Lucía declaró en 2003, dictado por Susana. Ninguna ancla.
+
+33. cap-99 · trama · BLOQUEANTE (CG B-08; EG MEDIA 14, que es el mismo punto)
+   - «Rosa cerró el cuaderno. En octubre Lucía había encontrado en las fotocopias de Malena el renglón «E. Vogel, born Lüderitzbucht», con una edad que ponía al chico de la galería hacia 1906.» → agregar, antes de «Esa noche escribió…», sin tocar lo anterior: «Lo juntó con el pasajero de la bitácora que había reconocido esa bahía y con el uniforme de su ronda de Capilla.» (la identidad del oficial queda como lo que Lucía unió, no como prueba).
+   - «—Lo sé desde octubre —le dijo Lucía a Abigail» → «—Lo junté en octubre —le dijo Lucía a Abigail». «*I wrote in November*» / «*I know*» quedan.
+   - «El recuerdo era de él de grande, del oficial de las SS que tocó el casco una vez en Silesia.» **no cambia** (cita del pago de P-206 en el ledger). El epígrafe del prólogo («26°38′S 15°09′E. 1906. Un nombre.», **ancla P-046**) no cambia: «hacia 1906» ya marca la estimación, y el año de la abuela la confirma (decisión B-13 de la postbeta). El epígrafe de cap-31 no gana el apellido (P-206: el oficial no tiene nombre en el registro). **Biblia** (continuidad al cerrar): en `final.md`, escena 2 de cap-99, «que lo sabe desde octubre» → «que lo juntó en octubre».
+
+34. `capitulos/personajes.md` (arquitecto, ya aplicado): «**Ewald Vogel**: oficial de las SS.» → «**Vogel**: alemán nacido en Lüderitzbucht, en el África del Sudoeste; la embajada de los Estados Unidos lo busca en 1947.» El nombre de pila no está en página (HS-02) y el grado adelantaba RV-11.
+
+CAPITULOS: cap-05, cap-29, cap-32, cap-34, cap-35, cap-37, cap-38, cap-99
+EPIGRAFES: parte-5

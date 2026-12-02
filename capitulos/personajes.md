@@ -48,7 +48,7 @@
 - **Javier Freire**: en 1945, marinero voluntario de dieciocho años en un puesto de la costa de Río Negro.
 - **Montiel**: marinero conscripto, correntino, compañero de guardia de Javier.
 - **Aurelio Zubiría**: capitán de corbeta del Servicio de Informaciones Navales.
-- **Ewald Vogel**: oficial de las SS.
+- **Vogel**: alemán nacido en Lüderitzbucht, en el África del Sudoeste; la embajada de los Estados Unidos lo busca en 1947.
 - **Konrad Pfister**: físico alemán de las SS; después de la guerra, en los Estados Unidos.
 - **Werner Brandt**: marinero del submarino alemán U-530, diecinueve años.
 - **Ulrich Dalldorf**: suboficial navegante del U-530.
