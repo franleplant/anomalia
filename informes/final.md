@@ -1,10 +1,19 @@
 # Informe final: «Para su destrucción»
 
-**Manuscrito:** `manuscrito/anomalia.md`, compilado el 2026-12-02 sin `--borrador`, con tag `manuscrito-v2` (la v1 es anterior a las rondas de cortes del 2 de diciembre).
+**Manuscrito:** `manuscrito/anomalia.md`, compilado el 2026-12-02 sin `--borrador`, con tag `manuscrito-v3` (v1: antes de los cortes del 2 de diciembre; v2: después de las codas y la meseta; v3: después de los cortes del lector de thriller).
 
-Contiene preliminares, prólogo, 5 Partes, epílogo, nota del autor y personajes: 39 capítulos y 112.663 palabras. El objetivo nominal era de 200.000; quedó en poco más de la mitad porque en cada vuelta se cortó para que el libro avance, que era la prioridad de Fran.
+Contiene preliminares, prólogo, 5 Partes, epílogo, nota del autor y personajes: 38 capítulos y 110.912 palabras. El objetivo nominal era de 200.000; quedó en poco más de la mitad porque en cada vuelta se cortó para que el libro avance, que era la prioridad de Fran.
 
-## Evaluaciones finales (lecturas del libro entero, después de los cortes)
+## Evaluaciones finales (después de los cortes del lector de thriller, v3)
+
+| Lectura | Resultado | Informe |
+|---|---|---|
+| Thriller | **8/10, PASA** (antes 7). Tensión 8, claridad 7, ritmo 7, deseo 8, emoción 9. Necochea y Kreimer resueltos; Capilla, a medias | `informes/lectura-completa-thriller-thriller2.md` |
+| Fluidez y avance | FLUIDEZ 8 · AVANCE 7 | `informes/lectura-completa-fluidez-thriller2.md` |
+| Estructura | 1 GRAVE, corregido (la cuenta y el control de la cadena en cap-37) | `informes/lectura-completa-estructura-thriller2.md` |
+| Continuidad | 9 BLOQUEANTES: 7 corregidos (cap-09, 12, 22, 28, 29, 32, 33, 37); B-08 y B-09 (1906 y Vogel) ya decididos como deducción de Lucía | `informes/continuidad-thriller2.md` |
+
+## Evaluaciones de v2 (después de las codas y la meseta)
 
 | Lectura | Resultado | Informe |
 |---|---|---|
@@ -29,7 +38,8 @@ Los mejores tramos, según los lectores: el prólogo, la barranca (cap-13), cap-
 ## Lo que quedó (para una vuelta opcional de Fran)
 
 - **Hechas el 2 de diciembre:** la poda de las codas (cap-35, cap-37, cap-38) y de la meseta de la Parte Cuatro (cap-25, 26, 28, 29, 30, 33). El juez aceptó solo parte de los cortes; el libro quedó más liviano, no transformado.
-- **Lo que propone ahora el lector de thriller** (`informes/lectura-completa-thriller-cortes.md`): cortar Necochea en «Ocho kilos» y una visita a Los Tilos, comprimir Capilla, fundir «Sin novedad» con «La herencia», dar a Olaciregui una frase clara de motivo en el muelle y mostrar (o quitar) la muerte de Kreimer.
+- **Hecho en v3:** sale Necochea y la casa del Puerto; Capilla comprimida; cap-35 retirado (su julio abre cap-37, su agosto pasa a cap-38 con fechas nuevas); Olaciregui dice su motivo; la muerte de Kreimer en escena.
+- **Lo que quedaba antes de v3, según el lector de thriller** (`informes/lectura-completa-thriller-cortes.md`): cortar Necochea en «Ocho kilos» y una visita a Los Tilos, comprimir Capilla, fundir «Sin novedad» con «La herencia», dar a Olaciregui una frase clara de motivo en el muelle y mostrar (o quitar) la muerte de Kreimer.
 - **Tres cargas que frenan,** según el lector literario: logística de vigilancia, aritmética en prosa y procedimiento. La lista de cortes concretos está en `informes/lectura-completa-fluidez-gamma.md`.
 - **Menores:**
   - en cap-24, el bloque de Rosa queda pegado al epígrafe de Dalldorf en el compilado;
