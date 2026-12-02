@@ -4,21 +4,21 @@
 
 ## Qué pasa
 
-El martes 14, en Melipal, Lucía aquieta un kilo de yerba durante un minuto con la astilla. Pierde dieciséis minutos frente a los 25 min 40 s de la cabaña en mayo. Verifica el cronómetro con la radio y repite a las tres, con medio minuto de diferencia. En la planilla registra que el costo baja con el uso. Compara el contacto anual que deduce de las palmas de la cascada con el semanal en Capilla desde 1991. Cambia el divisor de diez a cuatro, obtiene las cinco horas de la galería y titula la columna «Cuánto aguanta una mano». En el sobre de S-114 atribuye el 0,62 de Raúl a la inclusión medida con la roca circundante. La inclusión sola da 0,731. Durante el primer apagón lee la carbónica de MARINO de diciembre de 1952 y la deja sin anotar.
+El martes 14, en Melipal, Lucía aquieta un kilo de yerba durante un minuto con la astilla y pierde dieciséis minutos, frente a los 25 min 40 s de mayo en la cabaña. Coteja el cronómetro con la radio, repite la prueba y anota que el costo baja con el uso. Deduce de las palmas de la cascada un contacto anual con el núcleo y lo compara con el semanal de Capilla. El núcleo estaba poco despierto. Con un divisor de cuatro en lugar de diez, la cuenta da las cinco horas de la galería. Titula la columna «Cuánto aguanta una mano». En el sobre de S-114 distingue el 0,62 de la inclusión con la roca del 0,731 de la inclusión sola. Lee el último aviso de MARINO durante el apagón y lo deja sin anotar.
 
-Por el teléfono de Gastón, Dekker cuenta que Caroline le ofrece el puesto y el fin del caso por el protocolo si ubica las boyas. Él acaba de saber que existen y decide callar ante Caroline. Lucía aprende quiénes son la Custodia y le dice que valora que se lo haya contado. Esa noche, Pedro trae la fotocopia del croquis y da el parte. Medina fue relevada y conserva el pendrive. La jueza irá con buzos el jueves 23 a las diez. Pedro confirma que el agua está a cinco grados. Lucía recuerda el auto de la barranca y propone ensayar el relevo con una taza.
+Gastón le pasa el teléfono a Dekker. Caroline le ofrece el puesto y el fin del caso por el protocolo si ubica las boyas de la Custodia. Él se entera por el correo de que existen y lo deja sin respuesta. Lucía aprende quiénes son la Custodia. A la noche Pedro trae la copia judicial del croquis. Le cuenta que relevaron a Medina y que conserva el pendrive. La jueza irá con buzos el jueves 23 a las diez. El agua está a cinco grados. Lucía recuerda el auto de la barranca y propone ensayar el relevo.
 
-El jueves, mientras Pedro sostiene la taza, Lucía le cuenta cómo su declaración contra Raúl cerró el caso en 2003. Pide la misma quietud y comprueba que la taza sigue inmóvil cuando él suelta. Pedro confirma que la oyó. Del cronómetro común descuentan lo transcurrido al soltar cada mano. Él anota quince minutos de ausencia para sí y veinte para ella.
+El jueves, mientras Pedro sostiene la taza en el aire, Lucía le cuenta que su declaración contra Raúl cerró el caso en 2003. Pide la misma quietud antes de que él suelte y la taza sigue inmóvil. Cuando Lucía vuelve, Pedro confirma que la oyó. Ella descuenta de cada lectura del cronómetro el tiempo hasta la suelta respectiva. Le dicta quince minutos para él y veinte para ella.
 
-Esa noche Lucía devuelve los cuadernos. Susana se entera de cuánto tiempo estuvieron en cada casa. Lucía descubre que su madre los leyó enteros en 2003 y sabía que ella iba a declarar. Comen juntas en el garaje. El viernes, Tomás llama desde el fijo del vecino.
+Esa noche, en el garaje, Lucía devuelve los cuadernos. Susana aprende cuánto tiempo estuvieron en cada casa. Lucía descubre que su madre los leyó enteros en 2003 y sabía que iba a declarar. Le dice por qué fue a la comisión. Comen juntas y dejan un tercer plato sin servir. El viernes, cerca de la medianoche, Tomás llama desde el fijo del vecino.
 
-**Apertura en documento. Cierre a mitad de la llamada.** Última oración «En la costa el celular no agarra.»
+**Apertura en documento**, con el registro de mayo. **Cierre a mitad de un acto**, con la llamada de Tomás. La última oración es «En la costa el celular no agarra.»
 
 ## Imágenes ya usadas: no repetir
 
-- La yerba inclinada hacia la heladera, el nailon tirante y la estufa en brasas al volver.
-- La carbónica junto a la ventana durante el apagón y la vela junto a la planilla en el segundo corte.
-- El café torcido contra la loza, la uña blanca, el dedo de luz y el repasador marrón.
-- El ojal sobrante, el café a precio de turista y la ventana al noroeste.
-- Las tablas del cerco contadas bajo el aguanieve y la birome que rueda hasta el borde de la planilla.
-- La llave de latón trabada, la mano sobre la muñeca, el botón de otro color y el tercer plato sin servir.
+- El paquete de yerba ladeado hacia la heladera, el nailon tenso y los tobillos helados al volver.
+- La carbónica leída junto a la ventana y el sobre de papel madera seco por dentro en el segundo apagón.
+- El «café torcido contra la loza», la uña blanca de apretar y el dedo de luz bajo la mano de Pedro.
+- El ojal sobrante, el café a precio de turista y la ventana al noroeste, enumerados frente a Pedro ausente.
+- El recuento fallido de las tablas del cerco bajo el aguanieve, la birome que rueda hasta la planilla y el repasador marrón al volver.
+- La llave de latón que entra hasta la mitad, la muñeca tomada sobre el puño, el botón de otro color y el tercer plato sin servir.

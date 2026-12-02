@@ -206,7 +206,7 @@
     "base": 29,
     "nueva": 30,
     "ganador": 34,
-    "final": 41,
+    "final": 42,
     "nota": ""
    },
    "cap-30": {
@@ -410,7 +410,7 @@
     "v1": 34,
     "modo1": 3,
     "paso": "hecho",
-    "final": 41
+    "final": 42
    },
    "cap-30": {
     "tipo": "ambos",
