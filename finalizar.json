@@ -1,842 +1,851 @@
 {
- "receta": "finalizar.md",
- "actualizado": "2026-12-02",
- "beta": {
-  "pasos": [
-   "panel",
-   "escritor",
-   "juez",
-   "correcciones",
-   "cierre",
-   "hecho"
-  ],
-  "capitulos": {
-   "cap-08": {
-    "parte": "parte-2",
-    "paso": "hecho",
-    "base": 18,
-    "nueva": 22,
-    "ganador": 20,
-    "final": 22,
-    "nota": ""
-   },
-   "cap-09": {
-    "parte": "parte-2",
-    "paso": "hecho",
-    "base": 16,
-    "nueva": 20,
-    "ganador": 18,
-    "final": 20,
-    "nota": ""
-   },
-   "cap-10": {
-    "parte": "parte-2",
-    "paso": "hecho",
-    "base": 12,
-    "nueva": 16,
-    "ganador": 14,
-    "final": 16,
-    "nota": ""
-   },
-   "cap-11": {
-    "parte": "parte-2",
-    "paso": "hecho",
-    "base": 24,
-    "nueva": 28,
-    "ganador": 26,
-    "final": 28,
-    "nota": ""
-   },
-   "cap-12": {
-    "parte": "parte-2",
-    "paso": "hecho",
-    "base": 20,
-    "nueva": 24,
-    "ganador": 24,
-    "final": 27,
-    "nota": ""
-   },
-   "cap-13": {
-    "parte": "parte-2",
-    "paso": "hecho",
-    "base": 22,
-    "nueva": 26,
-    "ganador": 24,
-    "final": 26,
-    "nota": ""
-   },
-   "cap-14": {
-    "parte": "parte-2",
-    "paso": "hecho",
-    "base": 16,
-    "nueva": 20,
-    "ganador": 18,
-    "final": 20,
-    "nota": ""
-   },
-   "cap-15": {
-    "parte": "parte-2",
-    "paso": "hecho",
-    "base": 12,
-    "nueva": 16,
-    "ganador": 14,
-    "final": 16,
-    "nota": ""
-   },
-   "cap-16": {
-    "parte": "parte-3",
-    "paso": "hecho",
-    "base": 17,
-    "nueva": 18,
-    "ganador": 19,
-    "final": 21,
-    "nota": ""
-   },
-   "cap-17": {
-    "parte": "parte-3",
-    "paso": "hecho",
-    "base": 24,
-    "nueva": 25,
-    "ganador": 26,
-    "final": 28,
-    "nota": ""
-   },
-   "cap-18": {
-    "parte": "parte-3",
-    "paso": "hecho",
-    "base": 16,
-    "nueva": 17,
-    "ganador": 18,
-    "final": 20,
-    "nota": ""
-   },
-   "cap-19": {
-    "parte": "parte-3",
-    "paso": "hecho",
-    "base": 24,
-    "nueva": 25,
-    "ganador": 29,
-    "final": 31,
-    "nota": "modo 3 preparado en .trabajo/fin/cap-19.modo3.txt, sin lanzar"
-   },
-   "cap-20": {
-    "parte": "parte-3",
-    "paso": "hecho",
-    "base": 16,
-    "nueva": 17,
-    "ganador": 18,
-    "final": 20,
-    "nota": ""
-   },
-   "cap-21": {
-    "parte": "parte-3",
-    "paso": "hecho",
-    "base": 18,
-    "nueva": 19,
-    "ganador": 23,
-    "final": 25,
-    "nota": "modo 3 preparado en .trabajo/fin/cap-21.modo3.txt, sin lanzar"
-   },
-   "cap-22": {
-    "parte": "parte-3",
-    "paso": "hecho",
-    "base": 26,
-    "nueva": 27,
-    "ganador": 32,
-    "final": 35,
-    "nota": ""
-   },
-   "cap-23": {
-    "parte": "parte-3",
-    "paso": "hecho",
-    "base": 20,
-    "nueva": 21,
-    "ganador": 22,
-    "final": 24,
-    "nota": ""
-   },
-   "cap-24": {
-    "parte": "parte-4",
-    "paso": "hecho",
-    "base": 29,
-    "nueva": 30,
-    "ganador": 31,
-    "final": 33,
-    "nota": ""
-   },
-   "cap-25": {
-    "parte": "parte-4",
-    "paso": "hecho",
-    "base": 18,
-    "nueva": 19,
-    "ganador": 23,
-    "final": 29,
-    "nota": ""
-   },
-   "cap-26": {
-    "parte": "parte-4",
-    "paso": "hecho",
-    "base": 25,
-    "nueva": 26,
-    "ganador": 31,
-    "final": 39,
-    "nota": ""
-   },
-   "cap-27": {
-    "parte": "parte-4",
-    "paso": "hecho",
-    "base": 30,
-    "nueva": 31,
-    "ganador": 35,
-    "final": 37,
-    "nota": ""
-   },
-   "cap-28": {
-    "parte": "parte-4",
-    "paso": "hecho",
-    "base": 26,
-    "nueva": 27,
-    "ganador": 32,
-    "final": 39,
-    "nota": ""
-   },
-   "cap-29": {
-    "parte": "parte-4",
-    "paso": "hecho",
-    "base": 29,
-    "nueva": 30,
-    "ganador": 34,
-    "final": 41,
-    "nota": ""
-   },
-   "cap-30": {
-    "parte": "parte-4",
-    "paso": "hecho",
-    "base": 22,
-    "nueva": 23,
-    "ganador": 29,
-    "final": 35,
-    "nota": ""
-   },
-   "cap-31": {
-    "parte": "parte-5",
-    "paso": "hecho",
-    "base": 33,
-    "nueva": 34,
-    "ganador": 38,
-    "final": 42,
-    "nota": ""
-   },
-   "cap-32": {
-    "parte": "parte-5",
-    "paso": "hecho",
-    "base": 17,
-    "nueva": 18,
-    "ganador": 19,
-    "final": 21,
-    "nota": ""
-   },
-   "cap-33": {
-    "parte": "parte-5",
-    "paso": "hecho",
-    "base": 26,
-    "nueva": 27,
-    "ganador": 31,
-    "final": 37,
-    "nota": ""
-   },
-   "cap-34": {
-    "parte": "parte-5",
-    "paso": "hecho",
-    "base": 20,
-    "nueva": 21,
-    "ganador": 25,
-    "final": 29,
-    "nota": ""
-   },
-   "cap-35": {
-    "parte": "parte-5",
-    "paso": "hecho",
-    "base": 20,
-    "nueva": 21,
-    "ganador": 25,
-    "final": 33,
-    "nota": ""
-   },
-   "cap-37": {
-    "parte": "parte-5",
-    "paso": "hecho",
-    "base": 24,
-    "nueva": 25,
-    "ganador": 30,
-    "final": 40,
-    "nota": ""
-   },
-   "cap-38": {
-    "parte": "parte-5",
-    "paso": "hecho",
-    "base": 22,
-    "nueva": 23,
-    "ganador": 28,
-    "final": 35,
-    "nota": ""
-   },
-   "cap-99": {
-    "parte": "parte-5",
-    "paso": "hecho",
-    "base": 20,
-    "nueva": 21,
-    "ganador": 25,
-    "final": 29,
-    "nota": ""
-   },
-   "cap-02": {
-    "paso": "hecho",
-    "ganador": 47,
-    "final": 49
-   },
-   "cap-07": {
-    "paso": "hecho",
-    "ganador": 34,
-    "final": 36
-   },
-   "cap-04": {
-    "paso": "hecho",
-    "final": 42
-   }
+  "receta": "finalizar.md",
+  "actualizado": "2026-12-02",
+  "beta": {
+    "pasos": [
+      "panel",
+      "escritor",
+      "juez",
+      "correcciones",
+      "cierre",
+      "hecho"
+    ],
+    "capitulos": {
+      "cap-08": {
+        "parte": "parte-2",
+        "paso": "hecho",
+        "base": 18,
+        "nueva": 22,
+        "ganador": 20,
+        "final": 22,
+        "nota": ""
+      },
+      "cap-09": {
+        "parte": "parte-2",
+        "paso": "hecho",
+        "base": 16,
+        "nueva": 20,
+        "ganador": 18,
+        "final": 20,
+        "nota": ""
+      },
+      "cap-10": {
+        "parte": "parte-2",
+        "paso": "hecho",
+        "base": 12,
+        "nueva": 16,
+        "ganador": 14,
+        "final": 16,
+        "nota": ""
+      },
+      "cap-11": {
+        "parte": "parte-2",
+        "paso": "hecho",
+        "base": 24,
+        "nueva": 28,
+        "ganador": 26,
+        "final": 28,
+        "nota": ""
+      },
+      "cap-12": {
+        "parte": "parte-2",
+        "paso": "hecho",
+        "base": 20,
+        "nueva": 24,
+        "ganador": 24,
+        "final": 27,
+        "nota": ""
+      },
+      "cap-13": {
+        "parte": "parte-2",
+        "paso": "hecho",
+        "base": 22,
+        "nueva": 26,
+        "ganador": 24,
+        "final": 26,
+        "nota": ""
+      },
+      "cap-14": {
+        "parte": "parte-2",
+        "paso": "hecho",
+        "base": 16,
+        "nueva": 20,
+        "ganador": 18,
+        "final": 20,
+        "nota": ""
+      },
+      "cap-15": {
+        "parte": "parte-2",
+        "paso": "hecho",
+        "base": 12,
+        "nueva": 16,
+        "ganador": 14,
+        "final": 16,
+        "nota": ""
+      },
+      "cap-16": {
+        "parte": "parte-3",
+        "paso": "hecho",
+        "base": 17,
+        "nueva": 18,
+        "ganador": 19,
+        "final": 21,
+        "nota": ""
+      },
+      "cap-17": {
+        "parte": "parte-3",
+        "paso": "hecho",
+        "base": 24,
+        "nueva": 25,
+        "ganador": 26,
+        "final": 28,
+        "nota": ""
+      },
+      "cap-18": {
+        "parte": "parte-3",
+        "paso": "hecho",
+        "base": 16,
+        "nueva": 17,
+        "ganador": 18,
+        "final": 20,
+        "nota": ""
+      },
+      "cap-19": {
+        "parte": "parte-3",
+        "paso": "hecho",
+        "base": 24,
+        "nueva": 25,
+        "ganador": 29,
+        "final": 31,
+        "nota": "modo 3 preparado en .trabajo/fin/cap-19.modo3.txt, sin lanzar"
+      },
+      "cap-20": {
+        "parte": "parte-3",
+        "paso": "hecho",
+        "base": 16,
+        "nueva": 17,
+        "ganador": 18,
+        "final": 20,
+        "nota": ""
+      },
+      "cap-21": {
+        "parte": "parte-3",
+        "paso": "hecho",
+        "base": 18,
+        "nueva": 19,
+        "ganador": 23,
+        "final": 25,
+        "nota": "modo 3 preparado en .trabajo/fin/cap-21.modo3.txt, sin lanzar"
+      },
+      "cap-22": {
+        "parte": "parte-3",
+        "paso": "hecho",
+        "base": 26,
+        "nueva": 27,
+        "ganador": 32,
+        "final": 35,
+        "nota": ""
+      },
+      "cap-23": {
+        "parte": "parte-3",
+        "paso": "hecho",
+        "base": 20,
+        "nueva": 21,
+        "ganador": 22,
+        "final": 24,
+        "nota": ""
+      },
+      "cap-24": {
+        "parte": "parte-4",
+        "paso": "hecho",
+        "base": 29,
+        "nueva": 30,
+        "ganador": 31,
+        "final": 33,
+        "nota": ""
+      },
+      "cap-25": {
+        "parte": "parte-4",
+        "paso": "hecho",
+        "base": 18,
+        "nueva": 19,
+        "ganador": 23,
+        "final": 29,
+        "nota": ""
+      },
+      "cap-26": {
+        "parte": "parte-4",
+        "paso": "hecho",
+        "base": 25,
+        "nueva": 26,
+        "ganador": 31,
+        "final": 39,
+        "nota": ""
+      },
+      "cap-27": {
+        "parte": "parte-4",
+        "paso": "hecho",
+        "base": 30,
+        "nueva": 31,
+        "ganador": 35,
+        "final": 37,
+        "nota": ""
+      },
+      "cap-28": {
+        "parte": "parte-4",
+        "paso": "hecho",
+        "base": 26,
+        "nueva": 27,
+        "ganador": 32,
+        "final": 39,
+        "nota": ""
+      },
+      "cap-29": {
+        "parte": "parte-4",
+        "paso": "hecho",
+        "base": 29,
+        "nueva": 30,
+        "ganador": 34,
+        "final": 41,
+        "nota": ""
+      },
+      "cap-30": {
+        "parte": "parte-4",
+        "paso": "hecho",
+        "base": 22,
+        "nueva": 23,
+        "ganador": 29,
+        "final": 35,
+        "nota": ""
+      },
+      "cap-31": {
+        "parte": "parte-5",
+        "paso": "hecho",
+        "base": 33,
+        "nueva": 34,
+        "ganador": 38,
+        "final": 42,
+        "nota": ""
+      },
+      "cap-32": {
+        "parte": "parte-5",
+        "paso": "hecho",
+        "base": 17,
+        "nueva": 18,
+        "ganador": 19,
+        "final": 21,
+        "nota": ""
+      },
+      "cap-33": {
+        "parte": "parte-5",
+        "paso": "hecho",
+        "base": 26,
+        "nueva": 27,
+        "ganador": 31,
+        "final": 37,
+        "nota": ""
+      },
+      "cap-34": {
+        "parte": "parte-5",
+        "paso": "hecho",
+        "base": 20,
+        "nueva": 21,
+        "ganador": 25,
+        "final": 29,
+        "nota": ""
+      },
+      "cap-35": {
+        "parte": "parte-5",
+        "paso": "hecho",
+        "base": 20,
+        "nueva": 21,
+        "ganador": 25,
+        "final": 33,
+        "nota": ""
+      },
+      "cap-37": {
+        "parte": "parte-5",
+        "paso": "hecho",
+        "base": 24,
+        "nueva": 25,
+        "ganador": 30,
+        "final": 40,
+        "nota": ""
+      },
+      "cap-38": {
+        "parte": "parte-5",
+        "paso": "hecho",
+        "base": 22,
+        "nueva": 23,
+        "ganador": 28,
+        "final": 35,
+        "nota": ""
+      },
+      "cap-99": {
+        "parte": "parte-5",
+        "paso": "hecho",
+        "base": 20,
+        "nueva": 21,
+        "ganador": 25,
+        "final": 29,
+        "nota": ""
+      },
+      "cap-02": {
+        "paso": "hecho",
+        "ganador": 47,
+        "final": 49
+      },
+      "cap-07": {
+        "paso": "hecho",
+        "ganador": 34,
+        "final": 36
+      },
+      "cap-04": {
+        "paso": "hecho",
+        "final": 42
+      }
+    },
+    "cierre_parte": {
+      "parte-2": "hecho",
+      "parte-3": "hecho",
+      "parte-4": "hecho",
+      "parte-5": "hecho"
+    }
   },
-  "cierre_parte": {
-   "parte-2": "hecho",
-   "parte-3": "hecho",
-   "parte-4": "hecho",
-   "parte-5": "hecho"
+  "postbeta": {
+    "lecturas": "hecho",
+    "plan": "hecho",
+    "aplicar": {
+      "cap-02": {
+        "tipo": "trama",
+        "base": 46,
+        "v1": 47,
+        "modo1": 3,
+        "paso": "hecho",
+        "final": 49
+      },
+      "cap-04": {
+        "tipo": "trama",
+        "base": 39,
+        "v1": 40,
+        "modo1": 3,
+        "paso": "hecho",
+        "final": 42
+      },
+      "cap-07": {
+        "tipo": "trama",
+        "base": 33,
+        "v1": 34,
+        "modo1": 3,
+        "paso": "hecho",
+        "final": 36
+      },
+      "cap-12": {
+        "tipo": "prosa",
+        "base": 24,
+        "v1": 25,
+        "modo1": 2,
+        "paso": "hecho",
+        "final": 27
+      },
+      "cap-19": {
+        "tipo": "trama",
+        "base": 28,
+        "v1": 29,
+        "modo1": 3,
+        "paso": "hecho",
+        "final": 31
+      },
+      "cap-21": {
+        "tipo": "trama",
+        "base": 22,
+        "v1": 23,
+        "modo1": 3,
+        "paso": "hecho",
+        "final": 25
+      },
+      "cap-22": {
+        "tipo": "ambos",
+        "base": 30,
+        "v1": 31,
+        "modo1": 3,
+        "paso": "hecho",
+        "final": 35
+      },
+      "cap-25": {
+        "tipo": "trama",
+        "base": 22,
+        "v1": 23,
+        "modo1": 3,
+        "paso": "hecho",
+        "final": 29
+      },
+      "cap-26": {
+        "tipo": "trama",
+        "base": 30,
+        "v1": 31,
+        "modo1": 3,
+        "paso": "hecho",
+        "final": 39
+      },
+      "cap-27": {
+        "tipo": "trama",
+        "base": 34,
+        "v1": 35,
+        "modo1": 3,
+        "paso": "hecho",
+        "final": 37
+      },
+      "cap-28": {
+        "tipo": "prosa",
+        "base": 30,
+        "v1": 31,
+        "modo1": 2,
+        "paso": "hecho",
+        "final": 39
+      },
+      "cap-29": {
+        "tipo": "trama",
+        "base": 33,
+        "v1": 34,
+        "modo1": 3,
+        "paso": "hecho",
+        "final": 41
+      },
+      "cap-30": {
+        "tipo": "ambos",
+        "base": 26,
+        "v1": 27,
+        "modo1": 3,
+        "paso": "hecho",
+        "final": 35
+      },
+      "cap-31": {
+        "tipo": "trama",
+        "base": 37,
+        "v1": 38,
+        "modo1": 3,
+        "paso": "hecho",
+        "final": 42
+      },
+      "cap-33": {
+        "tipo": "trama",
+        "base": 30,
+        "v1": 31,
+        "modo1": 3,
+        "paso": "hecho",
+        "final": 37
+      },
+      "cap-34": {
+        "tipo": "trama",
+        "base": 24,
+        "v1": 25,
+        "modo1": 3,
+        "paso": "hecho",
+        "final": 29
+      },
+      "cap-35": {
+        "tipo": "trama",
+        "base": 24,
+        "v1": 25,
+        "modo1": 3,
+        "paso": "hecho",
+        "final": 33
+      },
+      "cap-37": {
+        "tipo": "ambos",
+        "base": 29,
+        "v1": 30,
+        "modo1": 3,
+        "paso": "hecho",
+        "final": 40
+      },
+      "cap-38": {
+        "tipo": "trama",
+        "base": 27,
+        "v1": 28,
+        "modo1": 3,
+        "paso": "hecho",
+        "final": 35
+      },
+      "cap-99": {
+        "tipo": "trama",
+        "base": 24,
+        "v1": 25,
+        "modo1": 3,
+        "paso": "hecho",
+        "final": 29
+      }
+    },
+    "pendientes_cap02": "hecho",
+    "verificacion_web": "informes/auditoria-fuentes-web-gamma.md: Weisz Margit→Ilma aplicado (cap-26 v30, cap-37 v29, cap-38 v27); coordenadas y pasaporte OK; Grünspan NO VERIFICADO, riesgo bajo",
+    "estado": "hecho (informes/fase-6-postbeta.md)"
+  },
+  "gamma": {
+    "pruebas": "hecho (commit 7f99681; 39 capítulos, epígrafes, nota, personajes; 0 siembras perdidas)",
+    "personajes_contratapa": "hecho",
+    "nota_del_autor": "hecho",
+    "lecturas": "hecho (fluidez 8, avance 7, thriller 7/10; bloqueantes finales aplicados)",
+    "compilar": "hecho (113.035 palabras)",
+    "tag": "manuscrito-v1",
+    "informe_final": "informes/final.md",
+    "aplicar": {
+      "cap-00": {
+        "base": 43,
+        "v": 44,
+        "items": 7,
+        "paso": "cerrado"
+      },
+      "cap-01": {
+        "base": 35,
+        "v": 36,
+        "items": 3,
+        "paso": "cerrado"
+      },
+      "cap-02": {
+        "base": 49,
+        "v": 50,
+        "items": 3,
+        "paso": "cerrado"
+      },
+      "cap-03": {
+        "base": 30,
+        "v": 31,
+        "items": 1,
+        "paso": "cerrado"
+      },
+      "cap-04": {
+        "base": 42,
+        "v": 43,
+        "items": 2,
+        "paso": "cerrado"
+      },
+      "cap-05": {
+        "base": 37,
+        "v": 38,
+        "items": 5,
+        "paso": "cerrado"
+      },
+      "cap-06": {
+        "base": 25,
+        "v": 26,
+        "items": 6,
+        "paso": "cerrado"
+      },
+      "cap-07": {
+        "base": 36,
+        "v": 37,
+        "items": 4,
+        "paso": "cerrado"
+      },
+      "cap-08": {
+        "base": 22,
+        "v": 23,
+        "items": 3,
+        "paso": "cerrado"
+      },
+      "cap-09": {
+        "base": 20,
+        "v": 21,
+        "items": 2,
+        "paso": "cerrado"
+      },
+      "cap-10": {
+        "base": 16,
+        "v": 17,
+        "items": 7,
+        "paso": "cerrado"
+      },
+      "cap-11": {
+        "base": 28,
+        "v": 29,
+        "items": 1,
+        "paso": "cerrado"
+      },
+      "cap-12": {
+        "base": 27,
+        "v": 28,
+        "items": 5,
+        "paso": "cerrado"
+      },
+      "cap-13": {
+        "base": 26,
+        "v": 27,
+        "items": 23,
+        "paso": "cerrado"
+      },
+      "cap-14": {
+        "base": 20,
+        "v": 21,
+        "items": 3,
+        "paso": "cerrado"
+      },
+      "cap-15": {
+        "base": 16,
+        "v": 17,
+        "items": 10,
+        "paso": "cerrado"
+      },
+      "cap-16": {
+        "base": 21,
+        "v": 22,
+        "items": 1,
+        "paso": "cerrado"
+      },
+      "cap-17": {
+        "base": 28,
+        "v": 29,
+        "items": 10,
+        "paso": "cerrado"
+      },
+      "cap-18": {
+        "base": 20,
+        "v": 21,
+        "items": 8,
+        "paso": "cerrado"
+      },
+      "cap-19": {
+        "base": 31,
+        "v": 32,
+        "items": 6,
+        "paso": "cerrado"
+      },
+      "cap-20": {
+        "base": 20,
+        "v": 21,
+        "items": 7,
+        "paso": "cerrado"
+      },
+      "cap-21": {
+        "base": 25,
+        "v": 26,
+        "items": 2,
+        "paso": "cerrado"
+      },
+      "cap-22": {
+        "base": 35,
+        "v": 36,
+        "items": 5,
+        "paso": "cerrado"
+      },
+      "cap-23": {
+        "base": 24,
+        "v": 25,
+        "items": 11,
+        "paso": "cerrado"
+      },
+      "cap-24": {
+        "base": 33,
+        "v": 34,
+        "items": 6,
+        "paso": "cerrado"
+      },
+      "cap-25": {
+        "base": 25,
+        "v": 26,
+        "items": 10,
+        "paso": "cerrado"
+      },
+      "cap-26": {
+        "base": 33,
+        "v": 34,
+        "items": 29,
+        "paso": "cerrado"
+      },
+      "cap-27": {
+        "base": 37,
+        "v": 38,
+        "items": 10,
+        "paso": "cerrado"
+      },
+      "cap-28": {
+        "base": 34,
+        "v": 35,
+        "items": 10,
+        "paso": "cerrado"
+      },
+      "cap-29": {
+        "base": 36,
+        "v": 37,
+        "items": 7,
+        "paso": "cerrado"
+      },
+      "cap-30": {
+        "base": 31,
+        "v": 32,
+        "items": 6,
+        "paso": "cerrado"
+      },
+      "cap-31": {
+        "base": 40,
+        "v": 41,
+        "items": 3,
+        "paso": "cerrado"
+      },
+      "cap-32": {
+        "base": 21,
+        "v": 22,
+        "items": 2,
+        "paso": "cerrado"
+      },
+      "cap-33": {
+        "base": 33,
+        "v": 34,
+        "items": 2,
+        "paso": "cerrado"
+      },
+      "cap-34": {
+        "base": 27,
+        "v": 28,
+        "items": 2,
+        "paso": "cerrado"
+      },
+      "cap-35": {
+        "base": 27,
+        "v": 28,
+        "items": 7,
+        "paso": "cerrado"
+      },
+      "cap-37": {
+        "base": 33,
+        "v": 34,
+        "items": 1,
+        "paso": "cerrado"
+      },
+      "cap-38": {
+        "base": 30,
+        "v": 31,
+        "items": 4,
+        "paso": "cerrado"
+      },
+      "cap-99": {
+        "base": 27,
+        "v": 28,
+        "items": 2,
+        "paso": "cerrado"
+      }
+    },
+    "bloqueantes_finales": {
+      "cap-05": {
+        "base": 38,
+        "v": 39,
+        "paso": "escritor"
+      },
+      "cap-29": {
+        "base": 37,
+        "v": 38,
+        "paso": "escritor"
+      },
+      "cap-32": {
+        "base": 22,
+        "v": 23,
+        "paso": "escritor"
+      },
+      "cap-34": {
+        "base": 28,
+        "v": 29,
+        "paso": "escritor"
+      },
+      "cap-35": {
+        "base": 28,
+        "v": 29,
+        "paso": "escritor"
+      },
+      "cap-37": {
+        "base": 34,
+        "v": 35,
+        "paso": "escritor"
+      },
+      "cap-38": {
+        "base": 31,
+        "v": 32,
+        "paso": "escritor"
+      },
+      "cap-99": {
+        "base": 28,
+        "v": 29,
+        "paso": "escritor"
+      }
+    }
+  },
+  "cortes_final": {
+    "cap-35": {
+      "base": 29,
+      "nueva": 30,
+      "modo": 2,
+      "paso": "hecho",
+      "final": 33
+    },
+    "cap-37": {
+      "base": 35,
+      "nueva": 36,
+      "modo": 2,
+      "paso": "hecho",
+      "final": 39
+    },
+    "cap-38": {
+      "base": 32,
+      "nueva": 33,
+      "modo": 3,
+      "paso": "hecho",
+      "final": 35
+    },
+    "cap-25": {
+      "base": 26,
+      "nueva": 27,
+      "modo": 2,
+      "paso": "hecho",
+      "final": 29
+    },
+    "cap-26": {
+      "base": 34,
+      "nueva": 35,
+      "modo": 2,
+      "paso": "hecho",
+      "final": 38
+    },
+    "cap-28": {
+      "base": 35,
+      "nueva": 36,
+      "modo": 2,
+      "paso": "hecho",
+      "final": 39
+    },
+    "cap-29": {
+      "base": 38,
+      "nueva": 39,
+      "modo": 2,
+      "paso": "hecho",
+      "final": 41
+    },
+    "cap-30": {
+      "base": 32,
+      "nueva": 33,
+      "modo": 2,
+      "paso": "hecho",
+      "final": 35
+    },
+    "cap-33": {
+      "base": 34,
+      "nueva": 35,
+      "modo": 2,
+      "paso": "hecho",
+      "final": 37
+    }
+  },
+  "audiolibro": {
+    "paso": "en curso",
+    "cuando": "al terminar cortes_final, recompilar y verificar la calidad con una lectura del libro entero",
+    "pedido": "Fran 2026-12-02: audiolibro para escuchar",
+    "plan": "TTS local (piper es_AR o mejor voz disponible; fallback say Mónica), un MP3/M4B por capítulo + M4B con capítulos"
+  },
+  "continuidad_cortes": {
+    "cap-15": 18,
+    "cap-26": 39,
+    "cap-31": 42,
+    "cap-32": 24,
+    "cap-37": 40,
+    "epigrafes": "parte-2, parte-5",
+    "paso": "hecho"
   }
- },
- "postbeta": {
-  "lecturas": "hecho",
-  "plan": "hecho",
-  "aplicar": {
-   "cap-02": {
-    "tipo": "trama",
-    "base": 46,
-    "v1": 47,
-    "modo1": 3,
-    "paso": "hecho",
-    "final": 49
-   },
-   "cap-04": {
-    "tipo": "trama",
-    "base": 39,
-    "v1": 40,
-    "modo1": 3,
-    "paso": "hecho",
-    "final": 42
-   },
-   "cap-07": {
-    "tipo": "trama",
-    "base": 33,
-    "v1": 34,
-    "modo1": 3,
-    "paso": "hecho",
-    "final": 36
-   },
-   "cap-12": {
-    "tipo": "prosa",
-    "base": 24,
-    "v1": 25,
-    "modo1": 2,
-    "paso": "hecho",
-    "final": 27
-   },
-   "cap-19": {
-    "tipo": "trama",
-    "base": 28,
-    "v1": 29,
-    "modo1": 3,
-    "paso": "hecho",
-    "final": 31
-   },
-   "cap-21": {
-    "tipo": "trama",
-    "base": 22,
-    "v1": 23,
-    "modo1": 3,
-    "paso": "hecho",
-    "final": 25
-   },
-   "cap-22": {
-    "tipo": "ambos",
-    "base": 30,
-    "v1": 31,
-    "modo1": 3,
-    "paso": "hecho",
-    "final": 35
-   },
-   "cap-25": {
-    "tipo": "trama",
-    "base": 22,
-    "v1": 23,
-    "modo1": 3,
-    "paso": "hecho",
-    "final": 29
-   },
-   "cap-26": {
-    "tipo": "trama",
-    "base": 30,
-    "v1": 31,
-    "modo1": 3,
-    "paso": "hecho",
-    "final": 39
-   },
-   "cap-27": {
-    "tipo": "trama",
-    "base": 34,
-    "v1": 35,
-    "modo1": 3,
-    "paso": "hecho",
-    "final": 37
-   },
-   "cap-28": {
-    "tipo": "prosa",
-    "base": 30,
-    "v1": 31,
-    "modo1": 2,
-    "paso": "hecho",
-    "final": 39
-   },
-   "cap-29": {
-    "tipo": "trama",
-    "base": 33,
-    "v1": 34,
-    "modo1": 3,
-    "paso": "hecho",
-    "final": 41
-   },
-   "cap-30": {
-    "tipo": "ambos",
-    "base": 26,
-    "v1": 27,
-    "modo1": 3,
-    "paso": "hecho",
-    "final": 35
-   },
-   "cap-31": {
-    "tipo": "trama",
-    "base": 37,
-    "v1": 38,
-    "modo1": 3,
-    "paso": "hecho",
-    "final": 42
-   },
-   "cap-33": {
-    "tipo": "trama",
-    "base": 30,
-    "v1": 31,
-    "modo1": 3,
-    "paso": "hecho",
-    "final": 37
-   },
-   "cap-34": {
-    "tipo": "trama",
-    "base": 24,
-    "v1": 25,
-    "modo1": 3,
-    "paso": "hecho",
-    "final": 29
-   },
-   "cap-35": {
-    "tipo": "trama",
-    "base": 24,
-    "v1": 25,
-    "modo1": 3,
-    "paso": "hecho",
-    "final": 33
-   },
-   "cap-37": {
-    "tipo": "ambos",
-    "base": 29,
-    "v1": 30,
-    "modo1": 3,
-    "paso": "hecho",
-    "final": 40
-   },
-   "cap-38": {
-    "tipo": "trama",
-    "base": 27,
-    "v1": 28,
-    "modo1": 3,
-    "paso": "hecho",
-    "final": 35
-   },
-   "cap-99": {
-    "tipo": "trama",
-    "base": 24,
-    "v1": 25,
-    "modo1": 3,
-    "paso": "hecho",
-    "final": 29
-   }
-  },
-  "pendientes_cap02": "hecho",
-  "verificacion_web": "informes/auditoria-fuentes-web-gamma.md: Weisz Margit→Ilma aplicado (cap-26 v30, cap-37 v29, cap-38 v27); coordenadas y pasaporte OK; Grünspan NO VERIFICADO, riesgo bajo",
-  "estado": "hecho (informes/fase-6-postbeta.md)"
- },
- "gamma": {
-  "pruebas": "hecho (commit 7f99681; 39 capítulos, epígrafes, nota, personajes; 0 siembras perdidas)",
-  "personajes_contratapa": "hecho",
-  "nota_del_autor": "hecho",
-  "lecturas": "hecho (fluidez 8, avance 7, thriller 7/10; bloqueantes finales aplicados)",
-  "compilar": "hecho (113.035 palabras)",
-  "tag": "manuscrito-v1",
-  "informe_final": "informes/final.md",
-  "aplicar": {
-   "cap-00": {
-    "base": 43,
-    "v": 44,
-    "items": 7,
-    "paso": "cerrado"
-   },
-   "cap-01": {
-    "base": 35,
-    "v": 36,
-    "items": 3,
-    "paso": "cerrado"
-   },
-   "cap-02": {
-    "base": 49,
-    "v": 50,
-    "items": 3,
-    "paso": "cerrado"
-   },
-   "cap-03": {
-    "base": 30,
-    "v": 31,
-    "items": 1,
-    "paso": "cerrado"
-   },
-   "cap-04": {
-    "base": 42,
-    "v": 43,
-    "items": 2,
-    "paso": "cerrado"
-   },
-   "cap-05": {
-    "base": 37,
-    "v": 38,
-    "items": 5,
-    "paso": "cerrado"
-   },
-   "cap-06": {
-    "base": 25,
-    "v": 26,
-    "items": 6,
-    "paso": "cerrado"
-   },
-   "cap-07": {
-    "base": 36,
-    "v": 37,
-    "items": 4,
-    "paso": "cerrado"
-   },
-   "cap-08": {
-    "base": 22,
-    "v": 23,
-    "items": 3,
-    "paso": "cerrado"
-   },
-   "cap-09": {
-    "base": 20,
-    "v": 21,
-    "items": 2,
-    "paso": "cerrado"
-   },
-   "cap-10": {
-    "base": 16,
-    "v": 17,
-    "items": 7,
-    "paso": "cerrado"
-   },
-   "cap-11": {
-    "base": 28,
-    "v": 29,
-    "items": 1,
-    "paso": "cerrado"
-   },
-   "cap-12": {
-    "base": 27,
-    "v": 28,
-    "items": 5,
-    "paso": "cerrado"
-   },
-   "cap-13": {
-    "base": 26,
-    "v": 27,
-    "items": 23,
-    "paso": "cerrado"
-   },
-   "cap-14": {
-    "base": 20,
-    "v": 21,
-    "items": 3,
-    "paso": "cerrado"
-   },
-   "cap-15": {
-    "base": 16,
-    "v": 17,
-    "items": 10,
-    "paso": "cerrado"
-   },
-   "cap-16": {
-    "base": 21,
-    "v": 22,
-    "items": 1,
-    "paso": "cerrado"
-   },
-   "cap-17": {
-    "base": 28,
-    "v": 29,
-    "items": 10,
-    "paso": "cerrado"
-   },
-   "cap-18": {
-    "base": 20,
-    "v": 21,
-    "items": 8,
-    "paso": "cerrado"
-   },
-   "cap-19": {
-    "base": 31,
-    "v": 32,
-    "items": 6,
-    "paso": "cerrado"
-   },
-   "cap-20": {
-    "base": 20,
-    "v": 21,
-    "items": 7,
-    "paso": "cerrado"
-   },
-   "cap-21": {
-    "base": 25,
-    "v": 26,
-    "items": 2,
-    "paso": "cerrado"
-   },
-   "cap-22": {
-    "base": 35,
-    "v": 36,
-    "items": 5,
-    "paso": "cerrado"
-   },
-   "cap-23": {
-    "base": 24,
-    "v": 25,
-    "items": 11,
-    "paso": "cerrado"
-   },
-   "cap-24": {
-    "base": 33,
-    "v": 34,
-    "items": 6,
-    "paso": "cerrado"
-   },
-   "cap-25": {
-    "base": 25,
-    "v": 26,
-    "items": 10,
-    "paso": "cerrado"
-   },
-   "cap-26": {
-    "base": 33,
-    "v": 34,
-    "items": 29,
-    "paso": "cerrado"
-   },
-   "cap-27": {
-    "base": 37,
-    "v": 38,
-    "items": 10,
-    "paso": "cerrado"
-   },
-   "cap-28": {
-    "base": 34,
-    "v": 35,
-    "items": 10,
-    "paso": "cerrado"
-   },
-   "cap-29": {
-    "base": 36,
-    "v": 37,
-    "items": 7,
-    "paso": "cerrado"
-   },
-   "cap-30": {
-    "base": 31,
-    "v": 32,
-    "items": 6,
-    "paso": "cerrado"
-   },
-   "cap-31": {
-    "base": 40,
-    "v": 41,
-    "items": 3,
-    "paso": "cerrado"
-   },
-   "cap-32": {
-    "base": 21,
-    "v": 22,
-    "items": 2,
-    "paso": "cerrado"
-   },
-   "cap-33": {
-    "base": 33,
-    "v": 34,
-    "items": 2,
-    "paso": "cerrado"
-   },
-   "cap-34": {
-    "base": 27,
-    "v": 28,
-    "items": 2,
-    "paso": "cerrado"
-   },
-   "cap-35": {
-    "base": 27,
-    "v": 28,
-    "items": 7,
-    "paso": "cerrado"
-   },
-   "cap-37": {
-    "base": 33,
-    "v": 34,
-    "items": 1,
-    "paso": "cerrado"
-   },
-   "cap-38": {
-    "base": 30,
-    "v": 31,
-    "items": 4,
-    "paso": "cerrado"
-   },
-   "cap-99": {
-    "base": 27,
-    "v": 28,
-    "items": 2,
-    "paso": "cerrado"
-   }
-  },
-  "bloqueantes_finales": {
-   "cap-05": {
-    "base": 38,
-    "v": 39,
-    "paso": "escritor"
-   },
-   "cap-29": {
-    "base": 37,
-    "v": 38,
-    "paso": "escritor"
-   },
-   "cap-32": {
-    "base": 22,
-    "v": 23,
-    "paso": "escritor"
-   },
-   "cap-34": {
-    "base": 28,
-    "v": 29,
-    "paso": "escritor"
-   },
-   "cap-35": {
-    "base": 28,
-    "v": 29,
-    "paso": "escritor"
-   },
-   "cap-37": {
-    "base": 34,
-    "v": 35,
-    "paso": "escritor"
-   },
-   "cap-38": {
-    "base": 31,
-    "v": 32,
-    "paso": "escritor"
-   },
-   "cap-99": {
-    "base": 28,
-    "v": 29,
-    "paso": "escritor"
-   }
-  }
- },
- "cortes_final": {
-  "cap-35": {
-   "base": 29,
-   "nueva": 30,
-   "modo": 2,
-   "paso": "hecho",
-   "final": 33
-  },
-  "cap-37": {
-   "base": 35,
-   "nueva": 36,
-   "modo": 2,
-   "paso": "hecho",
-   "final": 39
-  },
-  "cap-38": {
-   "base": 32,
-   "nueva": 33,
-   "modo": 3,
-   "paso": "hecho",
-   "final": 35
-  },
-  "cap-25": {
-   "base": 26,
-   "nueva": 27,
-   "modo": 2,
-   "paso": "hecho",
-   "final": 29
-  },
-  "cap-26": {
-   "base": 34,
-   "nueva": 35,
-   "modo": 2,
-   "paso": "hecho",
-   "final": 38
-  },
-  "cap-28": {
-   "base": 35,
-   "nueva": 36,
-   "modo": 2,
-   "paso": "hecho",
-   "final": 39
-  },
-  "cap-29": {
-   "base": 38,
-   "nueva": 39,
-   "modo": 2,
-   "paso": "hecho",
-   "final": 41
-  },
-  "cap-30": {
-   "base": 32,
-   "nueva": 33,
-   "modo": 2,
-   "paso": "hecho",
-   "final": 35
-  },
-  "cap-33": {
-   "base": 34,
-   "nueva": 35,
-   "modo": 2,
-   "paso": "hecho",
-   "final": 37
-  }
- },
- "audiolibro": {
-  "paso": "pendiente",
-  "cuando": "al terminar cortes_final, recompilar y verificar la calidad con una lectura del libro entero",
-  "pedido": "Fran 2026-12-02: audiolibro para escuchar",
-  "plan": "TTS local (piper es_AR o mejor voz disponible; fallback say Mónica), un MP3/M4B por capítulo + M4B con capítulos"
- }
 }

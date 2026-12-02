@@ -1,10 +1,19 @@
 # Informe final: «Para su destrucción»
 
-**Manuscrito:** `manuscrito/anomalia.md`, compilado el 2026-12-02 sin `--borrador`, con tag `manuscrito-v1`.
+**Manuscrito:** `manuscrito/anomalia.md`, compilado el 2026-12-02 sin `--borrador`, con tag `manuscrito-v2` (la v1 es anterior a las rondas de cortes del 2 de diciembre).
 
-Contiene preliminares, prólogo, 5 Partes, epílogo, nota del autor y personajes: 39 capítulos y 113.035 palabras. El objetivo nominal era de 200.000; quedó en poco más de la mitad porque en cada vuelta se cortó para que el libro avance, que era la prioridad de Fran.
+Contiene preliminares, prólogo, 5 Partes, epílogo, nota del autor y personajes: 39 capítulos y 112.663 palabras. El objetivo nominal era de 200.000; quedó en poco más de la mitad porque en cada vuelta se cortó para que el libro avance, que era la prioridad de Fran.
 
-## Evaluaciones finales (lecturas del libro entero, gamma)
+## Evaluaciones finales (lecturas del libro entero, después de los cortes)
+
+| Lectura | Resultado | Informe |
+|---|---|---|
+| Thriller | 7/10, VUELVE: «Lo terminé, y lo recomendaría». Tensión 8, claridad 6, ritmo 6, deseo 8, emoción 8 | `informes/lectura-completa-thriller-cortes.md` |
+| Fluidez y avance | FLUIDEZ 8 · AVANCE 7 | `informes/lectura-completa-fluidez-cortes.md` |
+| Estructura | 2 GRAVES (de 3), corregidos: el motivo de Wade en cap-32 y la cuenta de los 77 días en cap-37 | `informes/lectura-completa-estructura-cortes.md` |
+| Continuidad | 5 BLOQUEANTES (de 8), corregidos: cap-15, cap-26, cap-31, cap-32 y epígrafes de Richter y Hanna | `informes/continuidad-cortes.md` |
+
+## Evaluaciones de la gamma (antes de los cortes)
 
 | Lectura | Resultado | Informe |
 |---|---|---|
@@ -19,8 +28,8 @@ Los mejores tramos, según los lectores: el prólogo, la barranca (cap-13), cap-
 
 ## Lo que quedó (para una vuelta opcional de Fran)
 
-- **Meseta de la Parte Cuatro.** cap-25, la segunda mitad de cap-26 (noche de traducción y cuentas), cap-29 y cap-30 son de mesa, llamadas y arreglos. El lector de thriller y el literario coinciden: ritmo 6.
-- **Codas después del clímax.** cap-35 y cap-37 cargan procedimiento judicial y la operación de la cadena. El thriller dice que el libro «se alarga tres capítulos más de lo que la tensión aguanta». Una poda de cap-35 y cap-37, o la fusión de cap-37 con cap-38, es el corte de mayor impacto que queda.
+- **Hechas el 2 de diciembre:** la poda de las codas (cap-35, cap-37, cap-38) y de la meseta de la Parte Cuatro (cap-25, 26, 28, 29, 30, 33). El juez aceptó solo parte de los cortes; el libro quedó más liviano, no transformado.
+- **Lo que propone ahora el lector de thriller** (`informes/lectura-completa-thriller-cortes.md`): cortar Necochea en «Ocho kilos» y una visita a Los Tilos, comprimir Capilla, fundir «Sin novedad» con «La herencia», dar a Olaciregui una frase clara de motivo en el muelle y mostrar (o quitar) la muerte de Kreimer.
 - **Tres cargas que frenan,** según el lector literario: logística de vigilancia, aritmética en prosa y procedimiento. La lista de cortes concretos está en `informes/lectura-completa-fluidez-gamma.md`.
 - **Menores:**
   - en cap-24, el bloque de Rosa queda pegado al epígrafe de Dalldorf en el compilado;

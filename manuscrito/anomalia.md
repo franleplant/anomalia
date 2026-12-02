@@ -3371,7 +3371,7 @@ Lucía fue hasta la ventana. En la niebla no se veía el auto de Pedro.
 
 > 7.7.51.
 >
-> Otra vez la muchacha. Llega cuando suelto el material, en el rato que después falta en el cuaderno. Rapada, flaca, con un frío que yo también siento. Dice nombres, uno detrás de otro, cada uno con la edad y un pueblo; pocos en alemán, los demás en lenguas que no hablo. Antes de la lista dice un nombre. Oigo una H y una L.
+> Otra vez la muchacha. Llega cuando suelto el material, en el rato que después falta en el cuaderno. Rapada, flaca, con un frío que yo también siento. Dice nombres, uno detrás de otro, casi todos con la edad y un pueblo; pocos en alemán, los demás en lenguas que no hablo. Antes de la lista dice un nombre. Oigo una H y una L.
 >
 > Anoto: H. L.
 >
@@ -3907,7 +3907,7 @@ Lucía tenía la campera puesta. En el bolsillo, la llave de la cinta verde; cer
 
 Gastón levantó el dedo de la hoja.
 
-—Lo sé desde el 30 —dijo Lucía—. El PDF con la caja se lo mandé esa tarde, a él solo, antes que a la revista.
+—Lo sé desde el 30 —dijo Lucía—. El PDF con la caja se lo mandé el 29 a la tarde, a él solo, antes que a la revista.
 
 —Y me tiraste lo de la tele en la cara. —Gastón se paró, y la silla se fue para atrás—. Y me dejaste cinco semanas ir a la biblioteca a cargar a mano, y anoche te sentaste a pelar en esta mesa y yo te tiré la manta, ¡yo te tiré la manta, Lucía, y vos sabías!
 
@@ -6755,7 +6755,7 @@ Las entradas de junio empezaban como asientos de navegante: hora, posición, vie
 
 —¿Dice «desmayó»?
 
-—Dice *abwesend*. Ausente. Estuvo ausente. En la traducción de la empresa pusimos «desmayo». A la señora Wade, «ausente» le sonaba a palabra de espiritistas.
+—Dice *abwesend*. Ausente. Estuvo ausente. —Dekker apoyó la mano en el protocolo—. Pfister usa la misma palabra, y en mi traducción del protocolo para la empresa pusimos «desmayo». A la señora Wade, «ausente» le sonaba a palabra de espiritistas.
 
 —Ponga lo que dice.
 
@@ -8013,7 +8013,7 @@ Al timón, el de los guantes arrimó la lancha contra los pilotes. Olaciregui pu
 >
 > Pedido: guardar.
 >
-> Contenido: nombres, uno detrás de otro, con el pueblo y a veces la edad. En polaco, ídish, húngaro y alemán.
+> Contenido: nombres, uno detrás de otro, casi siempre con el pueblo y a veces la edad. En polaco, ídish, húngaro y alemán.
 >
 > Duración del pedido y costo: no constan.
 >
@@ -8237,7 +8237,7 @@ Lucía arrimó la planilla al teléfono, hasta que el borde del papel tocó la p
 
 —Pfister escribe *Aufhebung der Trägheit* —dijo Dekker—. Anulación de la inercia. Con esa palabra la empresa compró el proyecto. —Pasó de foto—. Y él, en la hoja once: *Z hat nie etwas gestoßen*. Z nunca empujó nada.
 
-—Aquieta lo que alguien ve —dijo Lucía—. Nada más.
+—Aquieta lo que uno tiene presente —dijo Lucía—. Lo que ve, lo que oye, lo que toca. Nada más.
 
 —¿Y la inercia?
 
@@ -8559,11 +8559,11 @@ El viejo aflojó. En la segunda lancha, la mujer de los guantes se había puesto
 
 Olaciregui seguía de pie detrás de Pedro, mirando la segunda lancha. Kreimer estaba en cuclillas a su lado, con el portafolios contra el pecho.
 
-El americano tiró una tercera ráfaga, más larga, contra el tambor. El cable se cortó con un chasquido seco, el que Pedro conocía de cubierta, el de un cabo que falta en una maniobra. El chicote saltó hacia la grúa, pegó contra el brazo de acero y quedó colgando. La popa de la barcaza, sin el cable que la apretaba contra la playa, se fue con el viento. La rampa saltó de la piedra. La lancha del americano viró hacia afuera y quedó sobre lo hondo, con el motor en marcha.
+El americano tiró una tercera ráfaga, más larga, contra el tambor. El cable se cortó con un chasquido seco, el que Pedro conocía de cubierta, el de un cabo que falta en una maniobra. El chicote saltó hacia la grúa, pegó contra el brazo de acero y quedó colgando. La popa de la barcaza, sin el cable que la apretaba contra la playa, se fue con el viento. La rampa saltó de la piedra. La lancha del americano viró hacia afuera y quedó sobre lo hondo, con el motor en marcha. Con la barcaza al garete, Olaciregui ya no llegaba a hundir el casco bajo sus boyas. El americano lo quería al pie de la playa, donde había pasado su sonda.
 
 En el pie de la rampa un muchacho de buzo se levantó de entre las mantas para correr hacia el bosque, y quedó parado en la línea vacía, sin saber para qué lado. Pedro le gritó que se tirara. Lucía llegó antes: lo agarró de la manta y lo arrastró hacia los suyos, a las piedras.
 
-Detrás de Pedro hubo un ruido largo de chapa, y se dio vuelta. El casco bajaba por la rampa ladeada, por la línea que nadie había pisado, entre la gente tirada a los dos costados. Cruzó el canto rodado arrastrando piedras y entró al agua. Se paró un instante en el borde del bajo. Empezó a resbalar.
+Detrás de Pedro hubo un ruido largo de chapa, y se dio vuelta. El casco bajaba por la rampa ladeada, por la línea que Lucía acababa de despejar, entre la gente tirada a los dos costados. Cruzó el canto rodado arrastrando piedras y entró al agua. Se paró un instante en el borde del bajo. Empezó a resbalar.
 
 Pedro lo miró de frente. Era la primera vez en toda la noche. Era gris oscuro, más grande que un hombre. Dos metros más allá el agua era negra. Aquí es hondo enseguida. Si pasaba el labio, se iba al fondo que había medido el americano.
 
@@ -9617,7 +9617,7 @@ Salió por la barrera de a pie. El molinete giró para afuera.
 
 * * *
 
-El jueves a la tarde la resolución estaba impresa sobre la mesa larga del ahumadero, subrayada en amarillo con el resaltador de las facturas de Facundo. Nadia la sabía de memoria y empezó por el final: «No ha lugar». Estados Unidos había pedido el elemento por la vía del tratado, y la audiencia por ese pedido quedaba fijada para el lunes 21. A Lucía la jueza la nombraba, con su documento, para que se abstuviera de todo contacto. Entre comillas había una sola línea:
+El jueves a la tarde la resolución estaba impresa sobre la mesa larga del ahumadero. Nadia empezó por el final: «No ha lugar». Estados Unidos había pedido el elemento por la vía del tratado, y la audiencia por ese pedido quedaba fijada para el lunes 21. A Lucía la jueza le ordenaba abstenerse de todo contacto. Citaba una sola línea:
 
 > Conforme lo consignado por la propia presentante en la planilla acompañada, «fuera de la Anomalía, se duerme».
 
@@ -9625,7 +9625,7 @@ El jueves a la tarde la resolución estaba impresa sobre la mesa larga del ahuma
 
 Malena publicó la nota a las seis, con el «no ha lugar» en el título. En la tele de la cocina, ante el Senado de Estados Unidos, Caroline se sacó el guante derecho y leyó una declaración de abogados, sin el abuelo dicho en inglés. Facundo apagó la tele.
 
-El martes llegó Gastón con la nota técnica, que su amigo de Hermanus iba a hacer circular entre los geofísicos del Atlántico Sur. Según la nota, su colega de Hermanus no veía una caída equivalente el 23 de julio, y la de junio coincidía con actividad geomagnética. Gastón leía como local la de las dos y catorce, de su estación frente al Brazo, y no le encontraba causa natural. En la tercera hoja, el lóbulo de África se ahondaba más del doble de rápido que el de acá.
+El martes llegó Gastón con la nota técnica que su amigo de Hermanus iba a hacer circular. Según la nota, su colega de Hermanus no veía una caída equivalente el 23 de julio, y la de junio coincidía con actividad geomagnética. Gastón leía como local la de las dos y catorce, de su estación frente al Brazo, y no le encontraba causa natural. En la tercera hoja, el lóbulo de África se ahondaba más del doble de rápido que el de acá.
 
 —Pudiste separarlas —dijo Lucía.
 
@@ -9635,7 +9635,11 @@ El teléfono de Malena estaba en el medio de la mesa, en altavoz, con Pedro del 
 
 —Una persona inmóvil todo ese tiempo —dijo Nadia—. Aunque la cuide. Al tercer día ya no alcanza con suero. Sonda, darla vuelta, la piel del sacro.
 
-—Sola son setenta y siete días, y me mata —dijo Lucía, dio vuelta la resolución y escribió en el dorso—. En una cadena el foco paga la séptima parte: setenta y siete entre siete, once. Lo que sobra se reparte. Con ciento ochenta, cada uno paga de seis a diez horas. Setenta y siete es el techo: la cuenta de la cámara, con el casco dormido. Mirado, baja.
+—Sola son setenta y siete días, y me mata —dijo Lucía, dio vuelta la resolución y escribió en el dorso—. Setenta y siete es el techo: la cuenta de la cámara, con el casco dormido. Ahí vi una noche de mi padre y un muerto, para mí sola: cinco horas con el casco despierto; dormido, veinte. Ahora pido sus primeras noches, la comisión y la chica entera, para ciento ochenta. Lo extrapolé por el tamaño, por lo peor: unas noventa veces eso. Mirado, baja.
+
+—En Capilla éramos veinticuatro —dijo Nadia.
+
+—Y Ismael pagó tres horas de diecinueve. Con ciento ochenta no lo midió nadie. Si se sostiene, setenta y siete entre siete, once. Lo que sobra se reparte. De seis a diez horas cada uno. Vos prepará para once; yo espero menos.
 
 —¿Ciento ochenta de dónde?
 
