@@ -2,11 +2,11 @@
 
 Generado por `herramientas/libro.py siembras`. Una siembra perdida es bloqueante: el escritor la restaura como corrección.
 
-- Promesas: 231 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 2
+- Promesas: 231 · siembras perdidas: 1 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 2
 
 ## Perdidas
 
-Ninguna.
+- P-203: «De Horten salimos 56, con 2 pasajeros. En el puerto vamos a ser 54, sin pasajero» no está en epígrafe cap-30
 
 ## Sin ancla
 

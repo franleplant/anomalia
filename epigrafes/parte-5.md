@@ -54,7 +54,7 @@
 >
 > Bariloche. Sobre la mesa, 2 cuadernos abiertos.
 >
-> Contacto: la mano desnuda sobre la astilla de H-9, partida por él con una sierra de laboratorio.
+> Contacto: la mano desnuda sobre la astilla desprendida al serrar la piedra H-9.
 >
 > Pedido: saber qué es.
 >
@@ -89,12 +89,10 @@
 > Pedido: no consta.
 >
 > Nadie le separó la mano.
-
-## cap-36
-
+>
 > Un oficial, 1984. Joven. Solapas anchas.
 >
-> La galería del Brazo, la cámara. Inspección de mayo.
+> Misma cámara. Inspección de mayo.
 >
 > Contacto: la palma desnuda.
 >

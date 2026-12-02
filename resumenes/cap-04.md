@@ -1,25 +1,21 @@
 # cap-04 — Disculpe, capitán
 
-Texto cerrado: `capitulos/cap-04.md` (beta, v39).
+Texto cerrado en `capitulos/cap-04.md` (v42). Punto de vista de Pedro.
 
-**Qué pasa.** Lunes 20/4, media mañana. Pedro entra al café de los suboficiales; a las ocho puso un cilindro nuevo: «El hombre había abierto con llave», y llave tenían él, Malena y Los Tilos. De pie, describe al hombre; la mesa se cierra («Lo de Freire se vende, dicen.»; otro le sube el volumen a la tele). En la vereda, Basualdo se le pone al lado: «Esos son de Informaciones.» / «Usted no me preguntó nada.» Pedro no va a la guardia de la Base: vende la casa del abuelo por el terreno; al escribano, «—Sí». Al mediodía llama Olaciregui.
+El lunes 20 de abril, Pedro entra al café de los suboficiales. Ya cambió el cilindro del patio: el intruso entró con llave y tenían una Pedro, Malena y Los Tilos, que guarda la de Javier. Basualdo le dice en la vereda que el hombre es de Informaciones, donde Pedro sirvió. Pedro vende la casa del abuelo por el valor del terreno y afirma ante el escribano que Javier está en condiciones.
 
-Té en el Centro Naval: el cuaderno de Rosa; «La gente lee Huemul y piensa en marcianos.»; «Me dijo la nena que vendés lo del Puerto.» La cuenta de la madrugada, frente al ropero, se había parado en Malena; Pedro no la sigue. Zubiría: «los de la guerra eran retratos», el busto con la gorra. «Entre marinos»; «Esas cosas se deshacen.» / «—No.»; «Guardá ese cuaderno».
+En el Centro Naval, Olaciregui se entera de que Rosa anota lo que Javier dice de noche, incluso en alemán. Pedro descubre que Malena le contó al padrino la pelea y la venta. Se detiene en Malena y dice que Javier guardaba diarios. Olaciregui esquiva la pregunta por Zubiría, ofrece pagar Los Tilos y deshacer el boleto. Pedro se niega. Olaciregui le pide que guarde el cuaderno.
 
-Martes 21: la seña pone Los Tilos al día. Rosa: «20/4, 22.35. Dijo: El chico guardó la astilla», la palabra de Pedro. La mentira de Batán crece («Ya compraron la pintura.»). La física lo corta por teléfono. A la noche le miente a Olaciregui con datos de más; Malena lo deja en visto.
+El martes la seña salda la deuda. Rosa le muestra la anotación del lunes a las 22.35: «El chico guardó la astilla». Javier usó la palabra que Pedro guardaba para sí. Rosa consigue que prometa no traerla más y oye que la supuesta familia compradora ya compró pintura. Lucía le corta por teléfono. Pedro decide ir a Bariloche y le inventa a Olaciregui un viaje a Punta Alta. Malena deja en visto su aviso de que se va unos días.
 
-Miércoles: la astilla con el cinturón; Neuquén; a la mañana el auto helado y el pañuelo no. Jueves: el sedán blanco; en Piedra del Águila anota la patente a la vista del conductor. La barrera; la sigue hasta Melipal. Porche, cadena: «Y usted me cortó.»; «Es mi hija.»; a «¿Y qué es?», «—No sé.»; «No se enfría.» Termómetro: desde la abertura, después agachada: baranda 6,2; astilla 9,7.
+El miércoles sale con la astilla y prevé faltar por primera vez un domingo a Los Tilos. El jueves en Neuquén, el auto amanece helado y el pañuelo no. Pedro anota la patente de un sedán blanco para que el conductor pueda verlo. Sigue a Lucía hasta Melipal. En el porche ella confirma que es el padre de Malena, ve la astilla y mide 9,7 grados frente a los 6,2 de la baranda.
 
-**Qué aprende cada uno.** Pedro: entró con llave; es de Informaciones; Malena le contó la venta al padrino (cuenta sin terminar); la frase de su padre; la astilla no toma el frío; lo siguen; la cifra. Olaciregui: el cuaderno, el boleto, el no, Punta Alta. El sedán: Pedro tiene su patente. Lucía: es el padre de la periodista; la astilla está tres grados y medio sobre el aire.
+**Apertura en acción**, con Pedro entrando al café. **Cierre de revelación**, con la medida de Lucía. Última oración textual: «Y está tres grados y medio arriba.»
 
-**Qué cambia.** Pedro vende, rechaza la plata del padrino, miente, se deja ver anotando y se va; Lucía tiene una cifra imposible.
+## Imágenes ya usadas: no repetir
 
-**Apertura:** en acción, en el café. **Cierre:** revelación. Última oración: «Y está tres grados y medio arriba.»
-
-**Imágenes ya usadas: no repetir**
-- El cilindro de las ocho; las llaves contadas.
-- La tele muda a la que le suben el volumen (cap-06 ya tiene otra: no una tercera); cada uno con su vaso; el de la punta revuelve el azúcar; Basualdo con la campera en la mano; «cara de legajo».
-- La mano tapada con las dos; el anillo flojo; el busto con gorra; la ventana del casamiento.
-- La foto de Amparo boca abajo; la venia; la manta en el brazo de la silla.
-- El cinturón sobre la astilla, como a un pasajero; el auto helado y el pañuelo no; la patente anotada sobre el techo, a la vista.
-- La cadena; la campera vista por la abertura; la leña; en medias; la etiqueta del precio; «para nadie»; agachada más de lo que hacía falta.
+- La tele muda a la que le suben el volumen.
+- El anillo flojo del padrino. La gorra sobre el busto.
+- La venia a Rosa. La foto de Amparo boca abajo.
+- El cinturón sobre el pañuelo. La libreta sobre el techo.
+- La campera por la abertura. Las medias en el porche. La etiqueta del termómetro.

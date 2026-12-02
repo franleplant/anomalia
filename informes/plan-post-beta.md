@@ -246,3 +246,12 @@ TIPO cap-35: trama
 TIPO cap-37: ambos
 TIPO cap-38: trama
 TIPO cap-99: trama
+
+## Gamma: correcciones de trama
+
+24. cap-22 · trama · ALTA
+   - «Al fondo había un banco de roca seco, medio metro más alto, y contra la pared del banco estaba el casco, sobre lo que quedaba de un cajón.» → «Al fondo, la roca subía en gradas hasta un banco seco, más alto que ella, y contra la pared del banco estaba el casco, sobre lo que quedaba de un cajón.»
+   - «Salió del agua por el lado opuesto al recostado y subió al banco.» → «Salió del agua por el lado opuesto al recostado, tiró arriba la bolsa y la manta y subió al banco por las gradas.»
+   - Antes de «Una gotera daba en el borde del banco, al lado de una piedra con una veta blanca, y la alumbró.», una oración nueva: «Un palmo abajo del borde, la roca tenía una raya clara, pareja de punta a punta: hasta ahí había llegado el agua algún año.»
+   - «Él bajó del banco y se fue por el agua hacia el túnel, de espaldas al casco.» → «Él bajó del banco por las gradas, de a una, y se fue por el agua hacia el túnel, de espaldas al casco.»
+   - Nada más cambia: «banco» sigue siendo la palabra en todo el capítulo; «al pie del banco, en el agua baja» (Vogel), «cae contra la pared del banco y resbala hasta el agua» y «Cuando lo asientan en el banco» (el aparejo de 1952) ya concuerdan con un banco alto. Por qué: el lago sube hasta 3,40 m en los años altos (1985, 1995) y un banco a medio metro del piso se habría inundado; el recostado no seguiría «sentado contra la madera». Con el banco por encima de las crecidas, Brandt nunca estuvo sumergido y la raya del agua lo muestra sin explicarlo. Unas +40 palabras. *(dossier de cap-22, PROPUESTA 3 (a); `informes/pendientes.md`; `decisiones.md` 2026-12-02)*

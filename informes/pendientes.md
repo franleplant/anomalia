@@ -141,3 +141,5 @@ Una línea por bloqueante abierto al cerrar un capítulo (cerrado-con-pendientes
 - cap-99: P-194 (cuota de Los Tilos): la ficha da por pagada la cuota de junio con «Lo de febrero.»; ajustar la fila del ledger (continuidad en el cierre o en la postbeta)
 - cap-99: las coordenadas 26°38′S 15°09′E (P-046, sembradas en el prólogo y repetidas en el epílogo) sin verificar: investigador con web en la gamma · RESUELTO
 - epígrafe de cap-36 (capítulo fundido en cap-35): no se imprime pero sostiene cinco anclas del ledger; mover esas anclas a texto impreso (epígrafe de cap-35 u otro) — arquitecto y continuidad en la postbeta, prioridad alta
+- cap-27: el beat 7 de la ficha supone que Tomás no se lo contó a nadie; tras la corrección B-1 (postbeta) Tomás dice que Pedro se lo grabó en el teléfono; ajustar la ficha (arquitecto) · RESUELTO
+- cap-22: hechos contra ficha (postbeta): el banco a medio metro y el recostado en la misma postura no resisten las crecidas (dossier, PROPUESTA 3); el arquitecto decide si sube la repisa en la ficha y en decisiones/parte-3.md, y después va una corrección de trama; además el beat 2 de la ficha cita la frase vieja de P-515 (gamma) · RESUELTO

@@ -26,10 +26,6 @@ Nadie preguntó dónde.
 
 —Los papeles, capitán. Las caras no se archivan.
 
-—Este tiene cara de legajo.
-
-—Entonces estará en algún legajo.
-
 Los miró de a uno. El de la punta revolvía el azúcar. Otro le subió el volumen a la tele, donde no pasaba nada. Basualdo tenía las dos manos alrededor del vaso.
 
 —Hasta el domingo estoy en la casa de mi padre —dijo Pedro—. Si alguien se acuerda.
@@ -46,7 +42,7 @@ Volvió a entrar. Por la ventana, Pedro lo vio sentarse en su lugar y agarrar el
 
 Informaciones. Así le decían los viejos a la casa donde Pedro había servido en los noventa, con otro nombre en la puerta.
 
-Podía ir caminando hasta la guardia de la Base, al norte, por la escollera. Denunciar ahí a un hombre de Informaciones era contárselo a Informaciones. Pedro sacó el teléfono y llamó a la inmobiliaria.
+Podía ir caminando hasta la guardia de la Base, al norte, por la escollera. Pedro sacó el teléfono y llamó a la inmobiliaria.
 
 El comprador era un desarrollador que llamaba desde febrero y colgaba su cartel en las casas viejas del barrio antes de tirarlas. Tenía el boleto listo, y en la escribanía bajó la oferta: había fecha, y el vendedor firmaba por otro. Por la casa del abuelo le dieron lo que valía el terreno. El escribano leyó la cláusula de arrepentimiento, la seña doblada para el que se echara atrás. Después preguntó si el señor Javier Freire estaba en condiciones.
 
@@ -60,7 +56,7 @@ Al mediodía, en el auto, sonó el teléfono. Era Olaciregui.
 
 * * *
 
-La confitería del Centro Naval tenía ventanales a las amarras del Puerto Deportivo. Pedro llegó antes y eligió la mesa del fondo, contra la pared.
+La confitería del Centro Naval tenía ventanales a las amarras del Puerto Deportivo. Pedro llegó antes.
 
 Olaciregui entró a la hora justa, de saco gris, con una caja de alfajores atada con cinta. Lo tuteaba desde que Pedro era guardiamarina; le había enseñado el oficio y era el padrino de Malena.
 
@@ -70,7 +66,7 @@ Le dio la mano con las dos, la izquierda encima, y apretó. Pidió té. Pedro pi
 
 —¿Cómo está Javier?
 
-Lo preguntó con el nombre, mirándolo. Pedro le contó que comía poco y dormía de día. Que de noche hablaba, y que había una enfermera, Rosa, que le anotaba lo que decía en un cuaderno, con birome verde.
+Pedro le contó que comía poco y dormía de día. Que de noche hablaba, y que había una enfermera, Rosa, que le anotaba lo que decía en un cuaderno, con birome verde.
 
 —¿Y qué dice?
 
@@ -136,7 +132,7 @@ Pedro se rio con la taza a medio camino y la tuvo que dejar.
 
 —Esas cosas se deshacen.
 
-Deshacerlo era devolver la seña doblada, y Olaciregui no había preguntado cuánto era. Pedro pensó en la cuota de mayo y en la de junio. Si las pagaba la casa, su padre iba a ser de la casa.
+Deshacerlo era devolver la seña doblada, y Olaciregui no había preguntado cuánto era. Pedro pensó en la cuota de mayo y en la de junio.
 
 —No.
 
@@ -192,7 +188,7 @@ Pedro abrió la puerta de la pieza.
 
 Su padre dormía en la pieza con la silla vuelta hacia la ventana, del lado donde estaría el mar si desde ahí se viera. Tenía la foto de Amparo en la falda, boca abajo, con la mano encima. La manta se le había caído. Pedro la levantó, la dobló y se la dejó en el brazo de la silla, al alcance de la mano. Puso los alfajores en la mesa de luz y salió.
 
-A media tarde, desde el estacionamiento, llamó al Centro. La física lo cortó cuando él dijo que lo otro no era para el teléfono.
+A media tarde, desde el estacionamiento, llamó al Centro. La física le cortó cuando él dijo que lo otro no era para el teléfono.
 
 Sacó de la guantera el mapa de rutas y buscó Bariloche. Era el primer domingo que iba a faltar a Los Tilos.
 
@@ -232,7 +228,7 @@ Por la abertura se le veía todavía la campera de la calle.
 
 —Es mi hija. No vengo por ella.
 
-—Eso me dijo por teléfono. ¿Cuántos más vienen detrás de usted?
+—Que no venía por ella, eso me dijo por teléfono. ¿Cuántos más vienen detrás de usted?
 
 La calle estaba vacía hasta la esquina, con la lluvia en los charcos y su auto solo, media cuadra más allá. El sedán blanco se había quedado en Piedra del Águila, o en algún otro lado.
 

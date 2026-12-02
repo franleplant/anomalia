@@ -34,7 +34,7 @@
 
 > 4 de julio. 21.30. 38°40′S, 56°20′O. Viento SO, fuerza 6.
 >
-> El pasajero pidió un hombre que baje con la carga y se quede con ella en tierra. Se ofreció Brandt, marinero, 19 años. Desde la noche del aparejo duerme sentado en el pasillo de proa y no entra a la cámara de popa ni a buscar su ropa; la ropa se la llevo yo. Le pregunté si sabía lo que pedía. Dijo que sí. Le dije que puede ser que no venga nadie. Dijo que mejor. Desde que se ofreció viene a la mesa de cartas en cada guardia a preguntar cuántas millas faltan.
+> El pasajero pidió un hombre que baje con la carga y se quede con ella en tierra. Se ofreció Brandt, marinero, 19 años. Desde que entregamos a Adler al mar duerme sentado en el pasillo de proa y no entra a la cámara de popa ni a buscar su ropa; la ropa se la llevo yo. Le pregunté si sabía lo que pedía. Dijo que sí. Le dije que puede ser que no venga nadie. Dijo que mejor. Desde que se ofreció viene a la mesa de cartas en cada guardia a preguntar cuántas millas faltan.
 >
 > El pasajero quiso su nombre por escrito, para los papeles de tierra. Lo anoto también aquí, entero: Werner Brandt.
 
@@ -54,7 +54,7 @@
 >
 > Si en el puerto alguno declara que su reloj atrasaba, que conste: el cronómetro de a bordo mantuvo su marcha desde Horten.
 >
-> De Horten salimos 56, con 2 pasajeros. En el puerto vamos a ser 54, sin pasajeros, y la cuenta va a cerrar.
+> De Horten salimos 56 de dotación y 2 pasajeros. En el puerto vamos a ser 54, sin pasajeros, y la cuenta va a cerrar.
 >
 > El pasajero va a tener su recibo. El que lo firme no lee nuestra letra.
 >

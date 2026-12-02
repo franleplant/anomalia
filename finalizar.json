@@ -49,11 +49,11 @@
    },
    "cap-12": {
     "parte": "parte-2",
-    "paso": "hecho",
+    "paso": "correcciones",
     "base": 20,
     "nueva": 24,
-    "ganador": 22,
-    "final": 24,
+    "ganador": 24,
+    "final": 27,
     "nota": ""
    },
    "cap-13": {
@@ -112,11 +112,11 @@
    },
    "cap-19": {
     "parte": "parte-3",
-    "paso": "hecho",
+    "paso": "correcciones",
     "base": 24,
     "nueva": 25,
-    "ganador": 26,
-    "final": 28,
+    "ganador": 29,
+    "final": 31,
     "nota": "modo 3 preparado en .trabajo/fin/cap-19.modo3.txt, sin lanzar"
    },
    "cap-20": {
@@ -130,20 +130,20 @@
    },
    "cap-21": {
     "parte": "parte-3",
-    "paso": "hecho",
+    "paso": "correcciones",
     "base": 18,
     "nueva": 19,
-    "ganador": 20,
-    "final": 22,
+    "ganador": 23,
+    "final": 25,
     "nota": "modo 3 preparado en .trabajo/fin/cap-21.modo3.txt, sin lanzar"
    },
    "cap-22": {
     "parte": "parte-3",
-    "paso": "hecho",
+    "paso": "correcciones",
     "base": 26,
     "nueva": 27,
-    "ganador": 28,
-    "final": 30,
+    "ganador": 32,
+    "final": 34,
     "nota": ""
    },
    "cap-23": {
@@ -166,65 +166,65 @@
    },
    "cap-25": {
     "parte": "parte-4",
-    "paso": "hecho",
+    "paso": "correcciones",
     "base": 18,
     "nueva": 19,
-    "ganador": 20,
-    "final": 22,
+    "ganador": 23,
+    "final": 25,
     "nota": ""
    },
    "cap-26": {
     "parte": "parte-4",
-    "paso": "hecho",
+    "paso": "correcciones",
     "base": 25,
     "nueva": 26,
-    "ganador": 27,
-    "final": 30,
-    "nota": ""
-   },
-   "cap-27": {
-    "parte": "parte-4",
-    "paso": "hecho",
-    "base": 30,
-    "nueva": 31,
-    "ganador": 32,
-    "final": 34,
-    "nota": ""
-   },
-   "cap-28": {
-    "parte": "parte-4",
-    "paso": "hecho",
-    "base": 26,
-    "nueva": 27,
-    "ganador": 28,
-    "final": 30,
-    "nota": ""
-   },
-   "cap-29": {
-    "parte": "parte-4",
-    "paso": "hecho",
-    "base": 29,
-    "nueva": 30,
     "ganador": 31,
     "final": 33,
     "nota": ""
    },
+   "cap-27": {
+    "parte": "parte-4",
+    "paso": "correcciones",
+    "base": 30,
+    "nueva": 31,
+    "ganador": 35,
+    "final": 37,
+    "nota": ""
+   },
+   "cap-28": {
+    "parte": "parte-4",
+    "paso": "correcciones",
+    "base": 26,
+    "nueva": 27,
+    "ganador": 32,
+    "final": 34,
+    "nota": ""
+   },
+   "cap-29": {
+    "parte": "parte-4",
+    "paso": "correcciones",
+    "base": 29,
+    "nueva": 30,
+    "ganador": 34,
+    "final": 36,
+    "nota": ""
+   },
    "cap-30": {
     "parte": "parte-4",
-    "paso": "hecho",
+    "paso": "correcciones",
     "base": 22,
     "nueva": 23,
-    "ganador": 24,
-    "final": 26,
+    "ganador": 29,
+    "final": 31,
     "nota": ""
    },
    "cap-31": {
     "parte": "parte-5",
-    "paso": "hecho",
+    "paso": "correcciones",
     "base": 33,
     "nueva": 34,
-    "ganador": 35,
-    "final": 37,
+    "ganador": 38,
+    "final": 40,
     "nota": ""
    },
    "cap-32": {
@@ -238,57 +238,71 @@
    },
    "cap-33": {
     "parte": "parte-5",
-    "paso": "hecho",
+    "paso": "correcciones",
     "base": 26,
     "nueva": 27,
-    "ganador": 28,
-    "final": 30,
+    "ganador": 31,
+    "final": 33,
     "nota": ""
    },
    "cap-34": {
     "parte": "parte-5",
-    "paso": "hecho",
+    "paso": "correcciones",
     "base": 20,
     "nueva": 21,
-    "ganador": 22,
-    "final": 24,
+    "ganador": 25,
+    "final": 27,
     "nota": ""
    },
    "cap-35": {
     "parte": "parte-5",
-    "paso": "hecho",
+    "paso": "correcciones",
     "base": 20,
     "nueva": 21,
-    "ganador": 22,
-    "final": 24,
+    "ganador": 25,
+    "final": 27,
     "nota": ""
    },
    "cap-37": {
     "parte": "parte-5",
-    "paso": "hecho",
+    "paso": "correcciones",
     "base": 24,
     "nueva": 25,
-    "ganador": 26,
-    "final": 29,
+    "ganador": 30,
+    "final": 33,
     "nota": ""
    },
    "cap-38": {
     "parte": "parte-5",
-    "paso": "hecho",
+    "paso": "correcciones",
     "base": 22,
     "nueva": 23,
-    "ganador": 24,
-    "final": 27,
+    "ganador": 28,
+    "final": 30,
     "nota": ""
    },
    "cap-99": {
     "parte": "parte-5",
-    "paso": "hecho",
+    "paso": "correcciones",
     "base": 20,
     "nueva": 21,
-    "ganador": 22,
-    "final": 24,
+    "ganador": 25,
+    "final": 27,
     "nota": ""
+   },
+   "cap-02": {
+    "paso": "correcciones",
+    "ganador": 47,
+    "final": 49
+   },
+   "cap-07": {
+    "paso": "correcciones",
+    "ganador": 34,
+    "final": 36
+   },
+   "cap-04": {
+    "paso": "hecho",
+    "final": 42
    }
   },
   "cierre_parte": {
@@ -299,9 +313,151 @@
   }
  },
  "postbeta": {
-  "lecturas": "pendiente",
-  "plan": "pendiente",
-  "aplicar": "pendiente",
+  "lecturas": "hecho",
+  "plan": "hecho",
+  "aplicar": {
+   "cap-02": {
+    "tipo": "trama",
+    "base": 46,
+    "v1": 47,
+    "modo1": 3,
+    "paso": "escritor"
+   },
+   "cap-04": {
+    "tipo": "trama",
+    "base": 39,
+    "v1": 40,
+    "modo1": 3,
+    "paso": "hecho",
+    "final": 42
+   },
+   "cap-07": {
+    "tipo": "trama",
+    "base": 33,
+    "v1": 34,
+    "modo1": 3,
+    "paso": "escritor"
+   },
+   "cap-12": {
+    "tipo": "prosa",
+    "base": 24,
+    "v1": 25,
+    "modo1": 2,
+    "paso": "escritor"
+   },
+   "cap-19": {
+    "tipo": "trama",
+    "base": 28,
+    "v1": 29,
+    "modo1": 3,
+    "paso": "escritor"
+   },
+   "cap-21": {
+    "tipo": "trama",
+    "base": 22,
+    "v1": 23,
+    "modo1": 3,
+    "paso": "escritor"
+   },
+   "cap-22": {
+    "tipo": "ambos",
+    "base": 30,
+    "v1": 31,
+    "modo1": 3,
+    "paso": "escritor"
+   },
+   "cap-25": {
+    "tipo": "trama",
+    "base": 22,
+    "v1": 23,
+    "modo1": 3,
+    "paso": "escritor"
+   },
+   "cap-26": {
+    "tipo": "trama",
+    "base": 30,
+    "v1": 31,
+    "modo1": 3,
+    "paso": "escritor"
+   },
+   "cap-27": {
+    "tipo": "trama",
+    "base": 34,
+    "v1": 35,
+    "modo1": 3,
+    "paso": "escritor"
+   },
+   "cap-28": {
+    "tipo": "prosa",
+    "base": 30,
+    "v1": 31,
+    "modo1": 2,
+    "paso": "escritor"
+   },
+   "cap-29": {
+    "tipo": "trama",
+    "base": 33,
+    "v1": 34,
+    "modo1": 3,
+    "paso": "escritor"
+   },
+   "cap-30": {
+    "tipo": "ambos",
+    "base": 26,
+    "v1": 27,
+    "modo1": 3,
+    "paso": "escritor"
+   },
+   "cap-31": {
+    "tipo": "trama",
+    "base": 37,
+    "v1": 38,
+    "modo1": 3,
+    "paso": "escritor"
+   },
+   "cap-33": {
+    "tipo": "trama",
+    "base": 30,
+    "v1": 31,
+    "modo1": 3,
+    "paso": "escritor"
+   },
+   "cap-34": {
+    "tipo": "trama",
+    "base": 24,
+    "v1": 25,
+    "modo1": 3,
+    "paso": "escritor"
+   },
+   "cap-35": {
+    "tipo": "trama",
+    "base": 24,
+    "v1": 25,
+    "modo1": 3,
+    "paso": "escritor"
+   },
+   "cap-37": {
+    "tipo": "ambos",
+    "base": 29,
+    "v1": 30,
+    "modo1": 3,
+    "paso": "escritor"
+   },
+   "cap-38": {
+    "tipo": "trama",
+    "base": 27,
+    "v1": 28,
+    "modo1": 3,
+    "paso": "escritor"
+   },
+   "cap-99": {
+    "tipo": "trama",
+    "base": 24,
+    "v1": 25,
+    "modo1": 3,
+    "paso": "escritor"
+   }
+  },
   "pendientes_cap02": "pendiente",
   "verificacion_web": "informes/auditoria-fuentes-web-gamma.md: Weisz Margit→Ilma aplicado (cap-26 v30, cap-37 v29, cap-38 v27); coordenadas y pasaporte OK; Grünspan NO VERIFICADO, riesgo bajo"
  },
