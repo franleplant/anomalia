@@ -1,22 +1,22 @@
 # Estado de los hilos después de cap-27
 
-Foto del recierre de beta de *El último té*, cotejada con `capitulos/cap-27.md` (v34). POV de Tomás Yáñez. Hospital de Villa La Angostura, jueves 9 y viernes 10 de julio de 2026. RV-07 queda en página mediante la lista, la silla del té y el agregado de Tomás sobre Anselmo.
+Foto del recierre de *El último té*, cotejada con `capitulos/cap-27.md` (v37). POV de Tomás Yáñez. Hospital de Villa La Angostura, jueves 9 y viernes 10 de julio de 2026. La lista, la silla del té y el agregado sobre Anselmo sostienen RV-07.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | Sin uso ni tiempo perdido nuevo. Lucía da la cifra de bolsillo delante de Tomás. R15 queda en el reloj de Anselmo, que marcha a la par del de pared en el hospital. Tomás recuerda que Lucía lo vio a los dieciséis y piensa en el paso atrás que se repite | 0 |
+| H-01 El objeto y sus reglas | Sin uso ni tiempo perdido nuevo en el hospital. La cifra de Lucía remite a un ensayo anterior con la astilla (R2). La lectura de R11 queda para más adelante. Tomás recuerda que Lucía lo vio a los dieciséis y piensa en el paso atrás que se repite | 0 |
 | H-02 La bitácora | Sigue la última entrada marcada, pendiente de lectura. El epígrafe suma un asiento de Dalldorf | 0 (epígrafe) |
 | H-03 El topo | Lucía lo descubrió en cap-26 | 1 |
 | H-04 La galería y Tomás | Testimonio con nombre: el viejo asesinado adentro, el joven vivo cuando Tomás retrocede, la entrada bajo la piedra y los dos alemanes todavía en la cueva. Malena conserva la primera toma y reanuda en audio | 0 |
-| H-05 La Custodia y la extracción | Dos fechas verificadas apuntan al primer domingo de mayo. La silla frente a la ladera y el té cubrían la inspección. El visitante ofrece una casa; Tomás la rechaza y acusa a quienes lo mandan de matar a Anselmo | 0 |
+| H-05 La Custodia y la extracción | Malena comprueba dos domingos. Las fechas, la silla frente a la ladera y la piedra visible con el lago bajo vinculan el té con la inspección. Tomás rechaza la casa del visitante y acusa a quienes lo mandan de matar a Anselmo | 0 |
 | H-06 Wade Meridian | Último movimiento: la pick-up en la tranquera del ahumadero | 1 |
 | H-07 El Umbral | La caravana sigue fuera de escena | 4 |
 | H-08 La cortina de Hitler | Desarmada en cap-26. Aquí se desarma otra versión, la partida del alemán del sobretodo en 1947 (P-130) | 1 |
 | H-09 Raúl y 2003 | Cuadernos recuperados en cap-26 y copia de 2003 dentro de H-41 | 1 |
 | H-10 Pedro y la Armada | La lista fotografiada en la Marina deja ver mayo de 1996 y el apellido del marino. Tomás identifica a Pedro como el chofer. Pedro admite que por su teléfono supieron lo de la carta | 0 |
-| H-11 La Anomalía | R15 fuera del Brazo: el reloj de Anselmo marcha a la par del reloj del hospital | 0 (tenue) |
+| H-11 La Anomalía | Eco de R15. El reloj de Anselmo marcha a la par del de la pared en el hospital. El atraso en el Brazo queda como percepción de Tomás | 0 (tenue) |
 | H-12 Hanna y los nombres | Último movimiento: RV-06 dicha en cap-26 | 1 |
 | H-13 La ley | La declaración con nombre cumple la condición de Malena en cap-23. El agregado sobre Anselmo queda guardado | 0 (tenue) |
 | H-14 La mujer de la bahía | En el epígrafe avanza por la tonada que el marinero de Kassel tararea dormido y que el pasajero prohíbe | 0 (epígrafe) |
@@ -27,11 +27,12 @@ Foto del recierre de beta de *El último té*, cotejada con `capitulos/cap-27.md
 
 | facción | qué hizo según el texto | qué tendría que estar haciendo entre bambalinas | capítulos sin actuar |
 |---|---|---|---|
-| La Custodia | El visitante llega con té, ofrece la casa por silencio y alude a 1952. Deja abierta la oferta al irse | El último té del 9-10/7 coincide con `biblia/facciones.md` §6.2. El 11/7 deserta Valeria | 0 |
-| Wade Meridian | Sin acto en escena | Hollis ya ubicó el ahumadero en cap-26. El siguiente movimiento está en cap-29 y cap-30 | 1 |
+| La Custodia | El jueves 9 el visitante llega con té, ofrece la casa por silencio y alude a 1952. Deja abierta la oferta al irse | El último té coincide con `biblia/facciones.md` §6.2. El 11/7 deserta Valeria | 0 |
+| Wade Meridian y Fundación Pfister | Sin acto en escena | Hollis ya ubicó el ahumadero en cap-26. El siguiente movimiento está en cap-29 y cap-30 | 1 |
 | Comunidad del Umbral | Sin acto en escena | La caravana sale de Córdoba el domingo 12 | 4 (**alerta**) |
-| CNEA (Gerencia) | Sin acto en escena | Sigue la causa que desemboca en la indagatoria (P-509) | 10 (**alerta**) |
+| CNEA (Gerencia) | Sin acto en escena | Sigue la causa que desemboca en la indagatoria (P-509) | 5 (**alerta**) |
 | Justicia, Parques y policía | Sin acto institucional en escena. Malena conserva la declaración con nombre | Valeria declara ante la jueza el lunes 13 | 4 (**alerta**) |
+| Iriarte y la televisión | Fuera de escena | Sin intervención prevista en este tramo | — |
 | Prensa | Malena graba, conserva y pasa en limpio. Frena la publicación del agregado por falta de respaldo | La nota del domingo 12 publica el testimonio sobre los dos alemanes y ubica el Brazo | 0 |
 
 ## Arcos
@@ -39,17 +40,21 @@ Foto del recierre de beta de *El último té*, cotejada con `capitulos/cap-27.md
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
 | Tomás Yáñez | Declara con nombre, cambia el sentido de los tés de mayo, rechaza la casa y promete quedarse. Atribuye la muerte de Anselmo a quienes mandan al visitante. Pide que se guarde la acusación y convoca a Lucía y Pedro | En el vuelco previsto. El no a la casa y la promesa quedan para el contraste de cap-30 y el pago de cap-34 |
-| Malena Freire | Verifica las fechas y conserva la toma. Oye el dato de su padre y la sospecha sobre su teléfono. Decide qué está en condiciones de publicar | Pasa del testimonio a la nota en cap-28. Conserva el audio completo para que pueda circular fuera de la publicación |
+| Malena Freire | Verifica dos fechas y conserva la toma. Tomás corrobora lo que ya sabía del viaje de su padre. El viernes ella oye a Tomás relacionar el audio con la alusión del visitante y reserva la acusación por falta de respaldo | Pasa del testimonio a la nota en cap-28. Conserva el audio completo para que pueda circular fuera de la publicación |
 | Ernesto Olaciregui (el visitante) | Intenta comprar el silencio de Tomás. Alude al paso atrás del 52 y deja la casa disponible cuando Tomás se niega | Empieza a perder el control del testigo. Sus próximas ofertas van en cap-30 y cap-33 |
 | Lucía Etchart | Trae a Pedro en su auto. Da la cifra sin mirarlo, luego levanta la voz. Antes de irse aprieta el pie de Tomás sobre la frazada | Queda la primera pelea expresa con Pedro. En cap-29 ya compartieron esta cuenta |
 | Pedro Freire | Pregunta cuánto aguanta un hombre de su edad en agua a cinco grados. Dice que ya hizo la cuenta. Reconoce que por su teléfono supieron lo de la carta | Sostiene PF-11 y pone en palabras la culpa ante Tomás. Viaja a Mar del Plata y lleva el testimonio al juzgado en cap-28 |
+| Osvaldo Kreimer | Sigue en Dina Huapi. En cap-26 quedó con H-41 y la declaración de 2003 | La ruptura con Lucía sigue vigente |
+| Owen Dekker | Conserva la bitácora y el protocolo tras la lectura de cap-26 | Queda pendiente la última entrada marcada |
+| Gastón Quiroga y Facundo Tello | Siguen en el ahumadero al cierre de cap-26. Lucía liberó a Gastón del silencio y Facundo sostuvo la mesa | Queda pendiente la respuesta de Facundo al pedido de alojamiento |
+| Javier y Rosa | El parte y las anotaciones de Rosa sostienen el cotejo de cap-26 | El estado de Javier y el registro quedan pendientes hasta la visita de cap-28 |
 
 ## Lo que el lector ya vio de la historia secreta
 
 - Sigue lo revelado hasta cap-26. En el epígrafe del 27, Dalldorf cuenta que un marinero de Kassel quedó de pie junto al cajón hasta la mañana y tarareaba una tonada mientras dormía. El pasajero la prohíbe y deja prendida la luz durante la guardia.
 - El viejo del sobretodo estaba en la cueva en noviembre de 1952 y lo mataron adentro. Dejaron vivo al joven que pidió ayuda. Tomás retrocedió, recuerda la mano de Anselmo en su muñeca y despertó en la playa. Su padre tenía tierra negra en las manos y una raspadura fresca. Tomás da la ubicación de la entrada y dice que los dos alemanes siguen adentro.
-- Las fechas con día coinciden con los tés del primer domingo de mayo. El visitante miraba la ladera y Tomás servía de espaldas. La piedra de la entrada asomaba algunos mayos. En la lista se ve un 1984 en tinta más negra y, en otro renglón, mayo de 1996 y el apellido del marino. Tomás declara que Pedro fue el chofer y se quedó en el auto.
-- El visitante alude a lo que hizo Tomás en el 52. Tomás vincula esa alusión con lo que grabó ese día en el teléfono de Malena. A partir de lo que el visitante dice de Anselmo y el lago, Tomás acusa a quienes lo mandan de haberlo matado.
+- La lista tiene fechas con día y Malena comprueba dos domingos. Tomás los vincula con los tés del primer domingo de mayo. El visitante miraba la ladera y Tomás servía de espaldas. La piedra de la entrada asomaba algunos mayos. En la lista se ve un 1984 en tinta más negra y, en otro renglón, mayo de 1996 y el apellido del marino. Tomás declara que Pedro fue el chofer y se quedó en el auto.
+- El visitante alude a lo que hizo Tomás en el 52. El viernes, Tomás vincula esa alusión con lo que le grabó Malena el jueves. Cómo lo supo el visitante queda abierto. A partir de lo que este dice de Anselmo y el lago, Tomás acusa a quienes lo mandan de haberlo matado.
 
 ## Curva de tensión
 
@@ -102,7 +107,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las muestras anteriores 
 | Testigo | Declaración con nombre. El muchacho con el farol y el pie para atrás repite su paso. El visitante alude a que Tomás se fue en el 52 | Se carga |
 | Grabación | Teléfono contra la jarra y luego sobre la almohada. Se conserva la primera toma y sigue el audio. El viernes, Malena graba por teléfono y pasa el agregado en limpio | Fuerte |
 | Memoria | Lana apretada contra la muñeca, manos negras de Anselmo, silla de los domingos, piedra que asomaba algunos mayos | Se carga |
-| Silencio | Tomás autoriza el nombre. Malena guarda silencio ante lo del chofer y la sospecha sobre su teléfono. Tomás deja la hoja de Lucía al revés | Cambia de función de un personaje a otro |
+| Silencio | Tomás autoriza el nombre. Malena guarda la tableta sin contestar cuando él nombra al chofer. Tomás deja la hoja de Lucía al revés | La declaración rompe el silencio público y la acusación queda en audio privado |
 | Guardia | La luz encendida en el epígrafe. En el hospital, Romina está de guardia y la enfermera de la noche cambia el suero. La guardia de Pedro queda en cap-26 | Descansa en el presente |
 | Relojes | El reloj de Anselmo debajo de la almohada, la tapa que abre Tomás y el segundero del hospital que no le saca ventaja. «Acá no atrasa» | Se carga (R15) |
 | Manos | Mano de Anselmo en la muñeca, manos negras de tierra, saludo con las dos manos, dedos que encuentran la rodilla al buscar a la gata | Tercer capítulo seguido con el motivo cargado |
@@ -119,7 +124,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las muestras anteriores 
 | relación | punto | capítulos sin beat |
 |---|---|---|
 | R-01 Lucía y Pedro | Entran juntos y ninguno cede la puerta. Cruzan la cuenta sobre la cama. Ella levanta la voz ante la respuesta de Pedro y sale a esperarlo en el auto | 0 |
-| R-02 Pedro y Malena | El apellido del marino queda visible en el renglón de 1996. Malena calla ante Tomás. Pedro la mira trabajar desde la puerta y anuncia que llamará por ella | 0 |
+| R-02 Pedro y Malena | Tomás corrobora que Pedro fue el chofer de mayo de 1996. Malena guarda la tableta. Pedro la mira trabajar desde la puerta y anuncia que llamará por ella | 0 |
 | R-03 Pedro y Javier | Último beat: el parte de Javier en cap-26 | 1 |
 | R-04 Lucía y Susana | Siguen pendientes los papeles y el silencio hasta cap-29 | 1 |
 | R-05 Lucía y Kreimer | Ruptura en cap-26 | 1 |
@@ -129,19 +134,21 @@ Las líneas de origen están en `biblia/personajes.md`. Las muestras anteriores 
 | R-09 Pedro y Tomás | Pedro vincula su teléfono con la carta. Tomás responde con el reloj (P-106) | 0 |
 | R-10 Tomás y Olaciregui | Tomás rechaza la casa y promete quedarse la próxima vez. El visitante se va sin despedirse de mano | 0 |
 | R-11 Lucía y Gastón | Último beat: Lucía le cede la palabra en cap-26 | 1 |
-| R-12 Pedro y Valeria | Pendiente el encuentro de cap-28 | 3 |
+| R-12 Pedro y Valeria | Pendiente el encuentro de cap-28 | 7 (**alerta**) |
 | R-13 Lucía y Dekker | Último beat: la traducción en cap-26 | 1 |
 | R-14 Lucía y Nadia (y Julián) | Último beat a distancia en cap-22. Silencio declarado hasta cap-30 | 5 (declarado) |
 | R-15 Lucía e Ismael | Sigue pendiente | 4 |
 | R-16 Javier y Rosa (y Pedro) | Último beat: la birome verde leída en cap-26 | 1 |
 | R-17 Lucía e Ibarra | Sigue pendiente | 5 (**alerta**) |
-| R-18 Malena y Olaciregui | Ella graba por la mañana y el visitante llega por la tarde. Malena oye de Tomás la sospecha sobre el teléfono | 7 (**alerta**) |
+| R-18 Malena y Olaciregui | Tomás le cuenta que el visitante aludió al 52 después de la grabación. Malena y el visitante se mantienen en escenas distintas | 7 (**alerta**) |
 | R-19 El oficial del parte, Pedro y Lucía | Aún pendiente su primer beat | — |
 | Tomás y Malena | Ella graba el testimonio con nombre y pone un límite editorial al agregado. Él pide que lo guarde | 0 |
 | Tomás y Anselmo | Los dos nombres quedan grabados. Tomás cambia su testimonio sobre la muerte de su padre | 0 |
+| Tomás y el vecino del bote | El vecino cuida a la Chola y llama al hospital para preguntar por el alta. Tomás va a alojarse con él | 0 (a distancia) |
 | Lucía y Facundo | Último beat en el ahumadero | 1 |
 | Pedro y Hollis | Último indicio: la pick-up en la tranquera | 1 |
-| Pedro y Basualdo | Sigue pendiente | 3 |
+| Pedro y Basualdo | Último beat en cap-18 (P-160) | 9 (cerrado) |
+| Rosa y Olaciregui | Sigue el pedido de reserva de Pedro a Rosa | 3 |
 
 ## Agencia
 
@@ -150,7 +157,7 @@ Tomás habilita la declaración, hace comprobar las fechas, rechaza la casa, pid
 ## Tema: hablar o callar
 
 - **Tomás.** Da su nombre y el de Anselmo, con el costo de exponerse al pueblo y perder la protección del visitante. Repite la versión del ahogo tres veces antes de acusar a quienes mandan al visitante. Se queda con la cuenta de Lucía y contesta a Pedro con lo que marca el reloj.
-- **Malena.** Deja que Tomás hable a su ritmo. Calla ante lo del chofer y la sospecha sobre su teléfono. Pone en palabras el límite de lo que puede publicar y conserva el agregado.
+- **Malena.** Deja que Tomás hable a su ritmo. Guarda silencio cuando él identifica a su padre como chofer. Acepta grabar el agregado, advierte que le falta respaldo para publicarlo y lo conserva.
 - **El visitante.** Ofrece la casa a cambio de silencio. Habla en voz baja de 1952 y obtiene una negativa.
 - **Lucía.** Da el dato que Pedro pide. Levanta la voz al enterarse de que él ya hizo la cuenta y se retira.
 - **Pedro.** Pregunta por el agua y admite el papel de su teléfono. Tomás responde con el reloj. Pedro sale sin retomar el asunto.
@@ -163,17 +170,19 @@ Tomás habilita la declaración, hace comprobar las fechas, rechaza la casa, pid
 | Malena Freire | cap-27, en la silla de la ventana, pasando en limpio |
 | Ernesto Olaciregui | cap-27, se va del hospital sin dar la mano. Para Tomás es el visitante |
 | Lucía Etchart | cap-27, sale a esperar en el auto |
-| Pedro Freire | cap-27, sale con el bolso de viaje. Vuela a la tarde desde Bariloche |
+| Pedro Freire | cap-27, sale con el bolso de viaje. Tiene previsto volar a la tarde desde Bariloche |
 | Romina | cap-27, se asoma cuando Lucía levanta la voz |
 | Enfermera de la noche y médico | cap-27, cambio de suero y anuncio del alta, respectivamente |
 | Anselmo, el alemán del sobretodo y el joven | cap-27, en la declaración de Tomás |
 | La Chola y el vecino del bote | Nombrados en cap-27. En escena, cap-23 |
 | Kreimer, Owen Dekker, Gastón y Facundo | cap-26, en escena |
 | Raúl, Susana, Javier y Rosa | cap-26, en los papeles y alusiones |
+| Valeria Medina | cap-20, en el andén, advierte a Pedro sobre la carta |
 | Hollis y Caroline | cap-26, la pick-up sin nombre y la alusión a la señora Wade. En escena, cap-23 y cap-20, respectivamente |
 | Reloj de bolsillo de Anselmo | cap-27, bajo la almohada de Tomás |
 | Vaso del visitante y paquete de té | cap-27, en la mesa de luz. El vaso está a medio tomar, con el saquito adentro. El paquete queda cerrado en página |
 | Lista, tableta, teléfono y grabaciones | cap-27, con Malena. Primera toma, audio que la continúa y agregado telefónico del viernes |
+| Teléfono de la enfermería | cap-27, Romina se lo lleva a Tomás para que llame a Malena |
 | Hoja cuadriculada y auto de Lucía | cap-27, con Lucía |
 | Bitácora de Dalldorf y protocolo de Pfister | cap-26, con Dekker. El epígrafe de cap-27 trae el asiento del 3 de julio |
 | H-41 y la copia de 2003 | cap-26, en lo de Kreimer |
@@ -192,16 +201,22 @@ Capítulos desde el último respiro: **0** (la Chola y el hígado).
 - **Apertura.** Diálogo. «—Del lado bueno, si no le molesta.»
 - **Cierre.** Imagen, nota baja. «Miró el vaso de plástico del visitante, en la mesa de luz, con el té frío hasta la mitad y el saquito adentro.»
 
-## AJUSTA del recierre sobre v34
+## AJUSTA de recierres anteriores
 
 - **A-22. Toma y destino del agregado.** La primera toma queda guardada, la declaración sigue en audio y Malena reserva el agregado del viernes por falta de respaldo. En cap-28 Pedro puede oír la acusación en el audio completo, la nota del domingo difunde el testimonio sobre los dos alemanes y el agregado queda disponible para el juzgado. El mensaje de Malena del domingo deja pendiente seguir con Anselmo y el chofer.
 - **A-23. Mayo en la ladera y renglón de 1996.** Tomás recuerda algunos mayos con la piedra a la vista. La asociación del té con la inspección se apoya en los primeros domingos y en las sillas. El último renglón muestra el mes y año y el apellido del marino. Falta el día y la página reserva la transcripción íntegra. Cap-34 hereda el dato con esa precisión.
 - **A-24. Ida al hospital.** Cap-27 muestra la llegada en el auto de Lucía y la entrada sin cederse la puerta. La salida desde Bariloche y el silencio de todo el trayecto quedan fuera de página. Se mantiene la pelea en la habitación y el vuelo de Pedro desde Bariloche. A-12 y A-16 de la foto anterior, la fila del mediodía en `biblia/cronologia.md` y la alusión al auto en la foto de cap-28 deben leerse con ese alcance.
-- **A-25. Página de testigo y fuente de la sospecha.** Se conserva el recuerdo del bote y el paso atrás que sigue repitiéndose. Salen la ceniza, el juez, la reflexión sobre la condena y la frase que afirmaba que Tomás nunca se lo había contado a nadie. Su indicio sobre el teléfono queda en lo que le dice a Malena el viernes. Cap-31 fija lo que ella da por hecho desde el hospital. Se conserva el reconocimiento posterior de cap-33.
+- **A-25. Página de testigo.** Se conserva el recuerdo del bote y el paso atrás que sigue repitiéndose. Salen la ceniza, el juez y la reflexión sobre la condena. La alusión al teléfono queda actualizada en A-29.
 - **A-26. La culpa de Pedro.** Dice completa la parte sobre la visita de junio y el teléfono por el que supieron lo de la carta. Tomás responde con el reloj. Las menciones a una confesión verbalmente interrumpida corresponden al cierre anterior. La salida de Pedro conserva el cierre de P-106.
 - **A-27. El reloj y la noche del bote.** La frase que explica por qué sobrevivió al incendio ahora identifica la noche del bote con Lucía. Sigue cerrado desde la cabaña y en hora con el de la pared. Queda resuelta la ambigüedad recogida en A-18 a A-21 del cierre anterior.
 
 **Decisiones previas vigentes.** A-2 y A-3, la ubicación de la boca se graba y se reserva de la publicación. Lucía y Pedro salen del hospital sabiendo que Malena grabó las dos declaraciones. A-4 y A-5, oferta rechazada y tratamiento de la señora y el marino en el POV de Tomás. A-6 y A-7, fin de semana largo y Romina identificada por el visitante. A-8 y A-11, pagos de P-110, P-191 y P-130. A-9 y A-10, vaso guardado y paquete cerrado, como detalles de escena. A-13, el relato de 1952 se da en resumen antes de las declaraciones directas. A-14 y A-17, se conserva la muerte de Anselmo atribuida a quienes mandan al visitante y la cifra de bolsillo de Lucía, sin R11.
+
+## AJUSTA del recierre sobre v37
+
+- **A-28. Reloj de Anselmo (P-047).** «En el Brazo a veces le parecía atrasado.» El atraso queda en la percepción de Tomás. Sigue el cotejo parejo en el hospital recogido en la foto de cap-28. En cap-23 Tomás lo puso en hora frente a la ceniza el miércoles 1 y lo abrió en la cabaña el jueves 2. La fila del jueves 9 a la noche en `biblia/cronologia.md` y el beat 8 de la ficha precisan una actualización con esas dos fechas.
+- **A-29. La fuente del visitante (P-077).** «—Lo del cincuenta y dos me lo grabó usted ayer, en su teléfono, y a la tarde el visitante me lo nombró —dijo—. Grabe una cosa más.» Tomás ya había hablado del 52 con Lucía en cap-21 y con Pedro en cap-16. En el hospital el origen de lo que sabe el visitante sigue abierto. La fila del viernes temprano en `biblia/cronologia.md` aún recoge la afirmación anterior. En el texto vigente de cap-31 Malena tiene el teléfono apagado a pedido de Medina y lo prende para grabar la promesa de Pedro.
+- **A-30. Inactividad de la Gerencia.** El conteo de la CNEA sigue los cuatro capítulos registrados en la foto de cap-26 y suma uno aquí. Las fotos desde cap-28 arrastran el conteo anterior de diez para cap-27. La alerta sigue vigente.
 
 ## Para el próximo capítulo
 
@@ -209,4 +224,4 @@ Capítulos desde el último respiro: **0** (la Chola y el hígado).
 - Malena conserva el testimonio con los nombres, la entrada y los dos alemanes, además del agregado del viernes. La nota del domingo 12 da los dos muertos y el Brazo. La grabación completa llega al juzgado el lunes 13.
 - Tomás se muda a lo del vecino del bote tras el alta del lunes. La Chola ya está allí. Quedan la casa ofrecida, el reloj y el vaso a medio tomar.
 - Lucía y Pedro ya discutieron en voz alta la cifra del agua. La pregunta de Pedro sostiene PF-11. En la habitación Tomás se quedaba con la cuenta y dejaba la hoja al revés.
-- Siguen las alertas de inactividad de CNEA, Umbral y justicia. R-12 se mueve en cap-28. R-17 y R-18 siguen en alerta. El motivo de las manos lleva tres capítulos cargado.
+- Siguen las alertas de inactividad de CNEA, Umbral y justicia. R-12 llega en alerta hasta su encuentro de cap-28. R-17 y R-18 siguen en alerta. El motivo de las manos lleva tres capítulos cargado.

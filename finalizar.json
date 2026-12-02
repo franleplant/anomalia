@@ -184,7 +184,7 @@
    },
    "cap-27": {
     "parte": "parte-4",
-    "paso": "correcciones",
+    "paso": "hecho",
     "base": 30,
     "nueva": 31,
     "ganador": 35,
@@ -388,7 +388,8 @@
     "base": 34,
     "v1": 35,
     "modo1": 3,
-    "paso": "escritor"
+    "paso": "hecho",
+    "final": 37
    },
    "cap-28": {
     "tipo": "prosa",
