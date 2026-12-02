@@ -12,7 +12,7 @@ Al pie del compresor corrían hombres. Se juntaban alrededor de algo amarillo ca
 
 Lo levantaron entre dos y lo sentaron en un cajón al lado del compresor. El hombre movió un brazo. Los otros esperaban alrededor, de pie. El compresor arrancó otra vez, y el de la pala seguía sentado en el cajón, mirando para el agua.
 
-Los relojes atrasados los había creído la muerte, que le venía de a poco. Al pie de la misma ladera, ahora, se había quedado con la pala en el aire un muchacho de casco.
+Había creído que los relojes atrasados eran la muerte, que le venía de a poco. Al pie de la misma ladera, ahora, se había quedado con la pala en el aire un muchacho de casco.
 
 Dejó la taza en la mesada y corrigió con la uña, contra la radio, el reloj de la cocina y después el de la mesa de luz. Al de péndulo de su padre, en el comedor, que estaba en hora porque nadie lo tocaba, le movió el minutero igual, un pelo para cada lado, y lo dejó donde estaba.
 
@@ -22,7 +22,7 @@ La cortina de la cocina estaba corrida a un costado. De día no la había cerrad
 
 * * *
 
-A la tarde, con algo de sol, sonó el guardaganado y después unos pasos en el ripio. Tomás abrió antes de que golpearan. Era una mujer de pelo corto, sola, con una valija chica que traía levantada de la manija, porque en el ripio las rueditas no servían.
+A la tarde, con algo de sol, sonó el guardaganado y después sonaron unos pasos en el ripio. Tomás abrió antes de que golpearan. Era una mujer de pelo corto, sola, con una valija chica que traía levantada de la manija, porque en el ripio las rueditas no servían.
 
 —Etchart —dijo—. Del Centro Atómico.
 
@@ -102,7 +102,7 @@ La lapicera quedó arriba de la planilla. La física sacó el teléfono, lo desp
 
 —Lo que dura un té.
 
-Lo del noventa y seis, el muchacho al volante del auto con la radio prendida, era del caballero. Que se lo contara él.
+Lo del 96, el muchacho al volante del auto con la radio prendida, era del caballero. Que se lo contara él.
 
 —Hace unos días, en Córdoba, toqué una piedra de lo mismo que había en Huemul —dijo la física—. Vi una cámara de piedra, con dos cuerpos en el piso. ¿Dónde es?
 

@@ -20,7 +20,7 @@ En el hotel él le ofreció su teléfono, y ella llamó a la madre desde el del 
 
 Pedro lo dejó ahí. El lunes, feriado, hicieron la ruta hasta Viedma.
 
-Desde la estación salieron hacia el oeste. En el control, un policía les hizo seña de seguir sin levantar la vista del mate, y Pedro lo tuvo en el espejo hasta que lo tapó una pick-up gris. Se acomodó atrás, a una distancia que no cambió en toda la recta, ni cuando él aflojó el acelerador para dejarla pasar. Pedro abrió la libreta contra el volante: la patente estaba, anotada el sábado en la vereda de Iriarte. Los seguían desde Necochea. Por la 3, hacia el sur, no hacía falta dejarse ver.
+Desde la estación salieron hacia el oeste. En el control, un policía les hizo seña de seguir sin levantar la vista del mate, y Pedro lo tuvo en el espejo hasta que lo tapó una *pick-up* gris. Se acomodó atrás, a una distancia que no cambió en toda la recta, ni cuando él aflojó el acelerador para dejarla pasar. Pedro abrió la libreta contra el volante: la patente estaba, anotada el sábado en la vereda de Iriarte. Los seguían desde Necochea. Por la ruta, hacia el sur, no hacía falta dejarse ver.
 
 Lucía la buscó en el espejo de su lado. —Salgamos de la ruta. Un camino de tierra cualquiera, y vemos si dobla.
 
@@ -38,11 +38,11 @@ Lucía se sentó en la otra cama, con la planilla cerrada sobre las rodillas, y 
 
 * * *
 
-El miércoles a media mañana el mar ya se iba. La playa de afuera era de canto rodado y tosca, al pie de un médano alto, y no había nadie. Arriba del médano, contra el cielo, estaba la pick-up gris, con la trompa hacia la meseta.
+El miércoles a media mañana el mar ya se iba. La playa de afuera era de canto rodado y tosca, al pie de un médano alto, y no había nadie. Arriba del médano, contra el cielo, estaba la *pick-up* gris, con la trompa hacia la meseta.
 
 Lucía colgó el péndulo de la puerta trasera levantada y frenó la pesa con dos dedos. Pedro se puso entre ella y el médano. Ella se sacó el guante, apoyó la astilla en la palma desnuda, la arrimó al hilo y contó para adentro, moviendo los labios. Cuando apartó la mano ya no estaba: tenía los ojos en el agua y no parpadeaba. Pedro la sentó en el paragolpes.
 
-Pedro buscó dónde se habría parado su padre, de centinela. Servía cualquier lado. Arriba, la pick-up no se movió en todo el rato.
+Pedro buscó dónde se habría parado su padre, de centinela. Servía cualquier lado. Arriba, la *pick-up* no se movió en todo el rato.
 
 Lucía volvió con un parpadeo largo. Antes de hablar buscó el teléfono, que había dejado sobre el techo del auto. —Diecinueve diez —dijo—. La cuenta daba veintiuno y medio.
 
@@ -64,7 +64,7 @@ Pedro dobló la carta, y Lucía cerró la planilla.
 
 * * *
 
-Pasaron el caserío a media tarde, con la proveeduría cerrada y el camping sin una carpa. Más allá, la huella dejaba el camino de arriba y bajaba en diagonal por la cara de la barranca, de vuelta hacia la caleta. Iba tan cerca del borde que desde la ventanilla de Lucía se veía la restinga descubierta, y el mar lejos. La pared estaba en sombra. Los agujeros de los loros, encima de ellos, estaban vacíos. Adelante, del otro lado de la boca, se veía el médano de la mañana. En el espejo, arriba, la pick-up dejó el camino y tomó la huella.
+Pasaron el caserío a media tarde, con la proveeduría cerrada y el camping sin una carpa. Más allá, la huella dejaba el camino de arriba y bajaba en diagonal por la cara de la barranca, de vuelta hacia la caleta. Iba tan cerca del borde que desde la ventanilla de Lucía se veía la restinga descubierta, y el mar lejos. La pared estaba en sombra. Los agujeros de los loros, encima de ellos, estaban vacíos. Adelante, del otro lado de la boca, se veía el médano de la mañana. En el espejo, arriba, la *pick-up* dejó el camino y tomó la huella.
 
 Lucía tenía la astilla en la palma desnuda, sobre la consola. En la otra tenía el cronómetro.
 
@@ -72,9 +72,9 @@ Lucía tenía la astilla en la palma desnuda, sobre la consola. En la otra tení
 
 —No.
 
-Para dar la vuelta no había lugar, y atrás venía la pick-up. Pedro aceleró lo que el ripio aguantaba. La pick-up bajaba más rápido que ellos. En la curva, donde la huella se abría contra el talud, los pasó por adentro, rozando la pared, y se les cruzó adelante. Pedro frenó.
+Para dar la vuelta no había lugar, y atrás venía la *pick-up*. Pedro aceleró lo que el ripio aguantaba. La *pick-up* bajaba más rápido que ellos. En la curva, donde la huella se abría contra el talud, los pasó por adentro, rozando la pared, y se les cruzó adelante. Pedro frenó.
 
-La pick-up adelante, el talud a babor, el borde a estribor. Quedaba la popa, donde la huella subía en curva con el ripio suelto del lado de afuera.
+La *pick-up* adelante, el talud a babor, el borde a estribor. Quedaba la popa, donde la huella subía en curva con el ripio suelto del lado de afuera.
 
 El que manejaba bajó. Era grande, de pelo corto, y masticaba con toda la mandíbula. En la cabina quedaron dos. Dio una vuelta alrededor del auto, se agachó a mirar la rueda del lado del borde y volvió a la ventanilla de Pedro. Sobre la consola, la mano de Lucía se endureció.
 
@@ -92,7 +92,7 @@ Lucía tenía las rodillas contra la tapa. Pedro dejó las dos manos en el volan
 
 —Ahí van los papeles del auto. El seguro, la cédula verde, el manual. Son míos.
 
-El americano apoyó la mano abierta en el techo del auto. —*Out.*
+El americano apoyó la mano abierta en el techo del auto. —*Out*.
 
 Pedro metió marcha atrás y soltó el embrague. El auto retrocedió un cuerpo y la rueda de atrás del lado de Lucía se fue al ripio suelto. Pedro lo sintió en el asiento antes que en el volante: la cola cedió hacia afuera, el auto se ladeó hacia ella y empezó a irse de culata con un ruido de piedras que caían por debajo. El cielo se le metió en el parabrisas. Lucía aplastó la mano contra la consola y el auto se paró en seco. Recién entonces apretó el cronómetro.
 
@@ -116,7 +116,7 @@ Por debajo cayó una piedra suelta, una sola. El auto no se movió. Lucía dejó
 
 Sacó la mano. Los ojos le quedaron abiertos sobre el parabrisas.
 
-Pedro quedó solo con el auto. El viento entraba por el vidrio bajado y le enfriaba la mitad de la cara. En la cabina de la pick-up seguían los dos de adentro, y el americano estaba junto al capó.
+Pedro quedó solo con el auto. El viento entraba por el vidrio bajado y le enfriaba la mitad de la cara. En la cabina de la *pick-up* seguían los dos de adentro, y el americano estaba junto al capó.
 
 El americano dio la vuelta por delante y abrió la puerta de ella. De ese lado no había dónde pararse: puso un pie en la huella, apoyó la bota del otro en el borde y se inclinó hacia adentro, por encima de las rodillas de Lucía, con el brazo estirado hacia la consola. Pedro lo miró a la cara y dejó la mano donde estaba. Un pedazo de tosca se desarmó bajo la suela y cayó. Tardó en oírse abajo, contra la restinga.
 
@@ -126,7 +126,7 @@ Pedro lo vio y no soltó el auto.
 
 —*Leave it* —le dijo el americano a uno de la cabina, que había bajado y venía por el lado del talud con las manos vacías.
 
-Subieron. La pick-up siguió cuesta abajo, sin prender las luces, y Pedro oyó el motor trepar lejos, por otro lado, hasta que se lo llevó el viento. Con el alivio se le cortó el pedido; la palma siguió sobre la piedra. El auto bajó apenas y se asentó.
+Subieron. La *pick-up* siguió cuesta abajo, sin prender las luces, y Pedro oyó el motor trepar lejos, por otro lado, hasta que se lo llevó el viento. Con el alivio se le cortó el pedido; la palma siguió sobre la piedra. El auto bajó apenas y se asentó.
 
 * * *
 

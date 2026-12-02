@@ -34,7 +34,7 @@ El de civil bajó último y no se mojó más que los zapatos. Llevaba un sobreto
 
 El capitán no lo miró. Le contestó en alemán, cinco o seis palabras, y el del sobretodo se calló.
 
-El de la barba se acercó con un paquete envuelto en hule y atado con piolín. Se lo tendió a Zubiría con las dos manos, y mientras se lo daba no le sacó los ojos de la cara, ni soltó el paquete enseguida. Zubiría no lo abrió. Se desabrochó dos botones del capote, metió el paquete adentro, contra el pecho, y se los volvió a abrochar.
+El de la barba se acercó con un paquete envuelto en hule y atado con piolín. Se lo tendió a Zubiría con las dos manos, y mientras se lo daba no le sacó los ojos de la cara ni soltó el paquete enseguida. Zubiría no lo abrió. Se desabrochó dos botones del capote, metió el paquete adentro, contra el pecho, y se los volvió a abrochar.
 
 Con las manos vacías, el de la barba buscó otra cara y encontró la de Javier, que tenía la luz. Dio un paso hacia el farol.
 
@@ -82,7 +82,7 @@ Estaba acostado en arena seca, arriba de la línea de la marea, debajo de una ma
 
 Lo segundo fue el silencio: el mar ya no se oía. Javier se apoyó en un codo. Donde había estado parado con el agua a los muslos había una planicie de limo y charcos que se extendía hacia el sur cientos de metros, hasta una franja blanca y finita que era la rompiente.
 
-Por el limo, desde la tosca hasta el pie de la huella, corría un surco ancho y parejo de algo pesado que habían arrastrado de una punta, y al lado del surco, las ruedas del camión. El cajón no estaba, ni los alemanes. El bote de goma estaba en la arena, aplastado, con los flancos abiertos a cuchillo en tres tajos largos, y en la popa colgaban las ataduras cortadas de lo que había sido la caja de la manivela.
+Por el limo, desde la tosca hasta el pie de la huella, corría un surco ancho y parejo de algo pesado que habían arrastrado de una punta, y al lado del surco, las marcas de las ruedas del camión. El cajón no estaba, ni los alemanes. El bote de goma estaba en la arena, aplastado, con los flancos abiertos a cuchillo en tres tajos largos, y en la popa colgaban las ataduras cortadas de lo que había sido la caja de la manivela.
 
 Montiel estaba sentado a su lado, solo, con el fusil sobre las rodillas. Lo miraba fijo. Javier había visto esa cara en el puerto, en los hombres del muelle, cuando sacaban a alguien del agua y todavía no se sabía si respiraba. Montiel desenroscó la caramañola y se la alcanzó. Era mate cocido, frío y dulce de más. Javier tomó dos tragos y se la devolvió.
 
@@ -120,7 +120,7 @@ Junto al cajón había un hombre grueso: el doctor, pensó Tomás, porque en la 
 
 A un palmo de la tapa corrida, en el aire, había una bola de acero del tamaño de una nuez grande. Tomás se corrió para verla contra la pared blanca, por si el hilo era fino, y contra la pared blanca tampoco había hilo. La bola no bajaba ni giraba. El muchacho de la pinza escribía en una libreta, sin levantar la vista.
 
-Abajo, en el muelle, sonó la sirena de la lancha: dos toques largos, los de su padre, los de venga.
+Abajo, en el muelle, sonó la sirena de la lancha: dos toques largos, los de su padre, los de «venga».
 
 El hombre giró la cara hacia la ventana, y la mano se le despegó del cajón. Primero tabletearon las cajitas, todas a la vez, con las agujas en el tope; después sonó la bola contra la madera, un golpe de martillo chico, y Tomás la vio rodar por el piso hasta la pata de un caballete. La cara del hombre no se movió de la ventana. Lo estaba mirando a él.
 
@@ -168,7 +168,7 @@ Zarparon con el sol recién ido detrás de la cordillera. Al salir del abrigo de
 
 —Tres.
 
-Ya de noche, Anselmo le pasó al alemán joven la petaca del tabaco y el papel, y el muchacho armó con dedos torpes de frío y lo encendió en el hueco de las manos. Con el cigarrillo en la boca se corrió hasta Tomás.
+Ya de noche, Anselmo le pasó al alemán joven la petaca del tabaco y el papel, y el muchacho armó un cigarrillo con dedos torpes de frío y lo encendió en el hueco de las manos. Con el cigarrillo en la boca se corrió hasta Tomás.
 
 —Mi pueblo tiene mar —le dijo, en un castellano de galpón, con las palabras puestas donde caían—. Mar verdadero. Mañana y tarde se va, lejos, y la gente camina abajo, en el barro.
 

@@ -154,7 +154,7 @@ La tomó con la pinza, la metió en la precámara, dejó bajar el vacío y la pa
 
 Hizo primero un espectro de la superficie de la inclusión. Había litio, mucho para una roca y en una proporción que la naturaleza no daba, y el mismo litio en la resina de al lado, donde no había piedra. Lo había dejado el pulido. En el cuaderno quedó «Li superficial, 7/6 ≈ 49. Reactivo empobrecido, etiqueta no lo dice. Contaminación. Limpiar». Un reactivo mentiroso era el mejor problema que podía tener un catálogo: se anotaba y se seguía.
 
-—¿La platina quedó a veintiuno? —preguntó el estudiante desde su punta—. Así la dejé yo.
+—¿La platina quedó a 21? —preguntó el estudiante desde su punta—. Así la dejé yo.
 
 —Está en 294 —dijo Lucía, sin levantar la vista.
 
@@ -184,7 +184,7 @@ Llevaba dos noches y una pastilla. La tercera corrida la lanzó con la sala vac�
 
 0,731.
 
-En el margen del cuaderno escribió «tres corridas; 15/4, 22.41», y lo subrayó una vez.
+En el margen del cuaderno escribió «tres corridas; 15/4, 22.41» y lo subrayó una vez.
 
 * * *
 

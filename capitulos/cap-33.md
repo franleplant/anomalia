@@ -222,7 +222,7 @@ Funes bajó del borde del bosque con la mochila a la espalda y el arma colgada, 
 
 —Lo que vio el pibe lo veo yo —dijo Funes.
 
-El peregrino que entraba apoyó la palma y pidió. Funes le agarró a Nadia la muñeca mojada con la mano desnuda, y en ese instante ella dejó de pedir y soltó. Quedaron los dos de pie en el agua, sin temblar. Los sacaron entre cuatro y les separaron las manos en la orilla. Al acostarlo, a Funes se le abrió la campera. En el bolsillo de adentro tenía la piedra de Julián, apretada contra las costillas. El arma no la había tocado.
+El peregrino que entraba apoyó la palma y pidió. Funes le agarró a Nadia la muñeca mojada con la mano desnuda, y en ese instante ella dejó de pedir y soltó. Quedaron los dos de pie en el agua, sin temblar. Los sacaron entre cuatro y les separaron las manos en la orilla. Cuando lo acostaron, a Funes se le abrió la campera. En el bolsillo de adentro tenía la piedra de Julián, apretada contra las costillas. El arma no la había tocado.
 
 —Osvaldo —dijo Olaciregui, sin levantar la voz, cuando Kreimer se levantó de al lado con el portafolios cerrado—. La lapicera.
 
@@ -240,7 +240,7 @@ Funes y Nadia volvieron a la par. Funes se tocó el bolsillo, oyó a Nadia decir
 
 Cada uno que salía volvía antes que el anterior, y cada vez costaba más encontrar quién entrara. Lucía tenía que pedir cada turno con nombre y apellido, y repetirlo.
 
-Ismael entró a su turno con la campera de jean sobre la túnica. Avanzó hasta el peregrino que sostenía, con el agua a la cintura, y le acercó al casco dos dedos.
+Ismael entró a su turno con la campera de *jean* sobre la túnica. Avanzó hasta el peregrino que sostenía, con el agua a la cintura, y le acercó al casco dos dedos.
 
 —La palma entera —le dijo Lucía desde su piedra.
 

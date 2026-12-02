@@ -86,7 +86,7 @@ Pedro apoyó la mano sobre el bolsillo de la campera. En el teléfono apagado, e
 
 —Fui.
 
-Lucía sacó el teléfono del bolsillo del pulóver y lo desbloqueó. Se abrió en otra conversación, un mensaje largo en minúsculas, y Pedro alcanzó a leer un renglón: «¿Quién te tocó? Todo».
+Lucía sacó el teléfono del bolsillo del pulóver y lo desbloqueó. Se abrió en otra conversación, un mensaje largo en minúsculas, y Pedro alcanzó a leer un renglón: «Quién te tocó. Todo».
 
 —Eso es de Córdoba —dijo ella, y no siguió.
 
@@ -96,7 +96,7 @@ Volvió atrás hasta la conversación con él y dejó el teléfono sobre la mesa
 
 —El vuelo aterrizó a las once —dijo Pedro—. La 237 estaba cerrada por la nieve y el hielo. La llamé desde el aeropuerto.
 
-Lucía apagó la pantalla y sacó la planilla, ondulada de agua en los bordes. Anotó en un renglón libre, debajo de lo escrito en el bote, los doce minutos y los pasos. Al lado de «2 h / 5 h» puso otro renglón:
+Lucía apagó la pantalla y sacó la planilla, ondulada de agua en los bordes. Anotó en un renglón libre, debajo de lo escrito en la cámara, los doce minutos y los pasos. Al lado de «2 h / 5 h» puso otro renglón:
 
 «¿÷10? ¿menos despierto?»
 
@@ -138,9 +138,9 @@ La seccional de Parques era una casa de madera con una bandera en la entrada. El
 
 —En archivos ajenos —dijo Pedro—. Escriba igual.
 
-Le dio lo que había visto: en un lote rodeado de Parque se movía tierra sobre una cueva a la altura del lago, y en junio, un martes a media mañana, una lancha sin nombre había fondeado al pie de esa piedra con dos buzos.
+Le dio lo que había visto: en un lote rodeado por el Parque se movía tierra sobre una cueva a la altura del lago, y en junio, un martes a media mañana, una lancha sin nombre había fondeado al pie de esa piedra con dos buzos.
 
-—A la mañana me llegó el acta de la policía —dijo el guardaparque—. El incendio del vecino del lote. Dice estufa a leña.
+—A la mañana me llegó el acta de la policía —dijo el guardaparque—. El incendio del vecino del lote. Dice «estufa a leña».
 
 —La estufa estaba apagada —dijo Pedro—. La casa estaba vacía esa noche, y el dueño la apagó antes de salir. La obra tenía un reflector prendido sobre el agua.
 
@@ -166,13 +166,13 @@ Pedro sacó el documento y lo dejó abierto sobre la carpeta. El guardaparque co
 
 Le dio vuelta la carpeta y le señaló dónde firmar. Pedro firmó con el grado entero.
 
-En El Cruce, frente a un hotel de dos pisos, había una pick-up doble cabina gris plomo, estacionada de culata contra el cordón. Pedro entró a pedir un café en la barra. El americano de la barranca estaba en una mesa del fondo, de cara a la puerta, masticando chicle, y no se levantó.
+En El Cruce, frente a un hotel de dos pisos, había una *pick-up* doble cabina gris plomo, estacionada de culata contra el cordón. Pedro entró a pedir un café en la barra. El americano de la barranca estaba en una mesa del fondo, de cara a la puerta, masticando chicle, y no se levantó.
 
 —*The ranger only had mate* —dijo desde la mesa.
 
 Cuando Pedro sacó la billetera, la mujer de la barra le dijo que el café ya estaba pago. El americano levantó la taza.
 
-—*For the road, captain.*
+—*For the road, captain*.
 
 Pedro dejó el billete sobre la barra igual y salió. En el auto prendió el teléfono y devolvió una llamada perdida de Los Tilos: Rosa, que su padre estaba agitado desde el miércoles y pedía «la caja»; él, que iba el sábado. A Malena la llamó en seguida: que viniera con la cámara, que la obra estaba arriba de una cueva y que el acta que desmentía a la policía la había firmado él.
 
@@ -196,7 +196,7 @@ Lucía levantó la vista hacia él. Pedro no supo qué le estaba preguntando. El
 
 Buscó la página de la fundación de la americana. Debajo de la foto del abuelo, «pionero en la anulación de la inercia», había una foto del equipo, y agrandó la cara de la punta, la de un flaco.
 
-—Este estaba en Capilla con la señora. Anotaba en un cuaderno y fue el que preguntó por el péndulo. —Bajó hasta el nombre—. Y ella dijo *my grandfather’s protocols*.
+—Este estaba en Capilla con la señora. Anotaba en un cuaderno y fue el que preguntó por el péndulo. —Bajó hasta el nombre—. Y ella dijo «My grandfather’s protocols».
 
 Lo buscó por sus artículos de física, encontró un correo y escribió en castellano, con Pedro al lado.
 
@@ -246,9 +246,9 @@ A la noche, con Tomás dormido en la pieza, se sentaron los tres a la mesa. Pedr
 
 —Lo que había adentro está ahí todavía —dijo Lucía—. Los dos. Y el casco.
 
-—Dos muertos en una cueva de un Parque Nacional son una denuncia —dijo Malena—. Y se hace esta noche.
+—Dos muertos en una cueva de un parque nacional son una denuncia —dijo Malena—. Y se hace esta noche.
 
-—Una denuncia de restos manda a la cueva a la policía que escribió estufa a leña —dijo Lucía.
+—Una denuncia de restos manda a la cueva a la policía que escribió «estufa a leña» —dijo Lucía.
 
 —Y a un perito.
 

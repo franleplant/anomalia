@@ -152,7 +152,7 @@ Pedro se rio, y Malena también, cada uno mirando una vitrina distinta. Iriarte 
 
 Malena bajó el teléfono, un segundo tarde. Lucía salió del garaje antes que Pedro.
 
-A media cuadra había una pick-up gris plomo estacionada, grande y nueva. Pedro se detuvo en la vereda, sacó la libreta y anotó la patente.
+A media cuadra había una *pick-up* gris plomo estacionada, grande y nueva. Pedro se detuvo en la vereda, sacó la libreta y anotó la patente.
 
 A la noche, en el hotel, Lucía tenía la planilla abierta sobre la cama, en la hoja del cajón. Pedro estaba sentado en la otra.
 
@@ -164,7 +164,7 @@ A la noche, en el hotel, Lucía tenía la planilla abierta sobre la cama, en la 
 
 —¿Qué dice el recibo?
 
-—San Antonio Este. Es un puerto, y en el cuarenta y cinco nadie bajaba una caja en el muelle: la bajaba al norte o al sur, donde nadie mirara. Y usted tiene el domicilio fijado en Bariloche. Si la paran en Río Negro, el juez la detiene.
+—San Antonio Este. Es un puerto, y en el 45 nadie bajaba una caja en el muelle: la bajaba al norte o al sur, donde nadie mirara. Y usted tiene el domicilio fijado en Bariloche. Si la paran en Río Negro, el juez la detiene.
 
 —La defensora dice que no. Que me llaman, y que la causa duerme mientras la CNEA no la mueva.
 
@@ -190,7 +190,7 @@ Lucía soltó el cierre del bolso.
 
 —Vino la de al lado. Me hizo un té en mi cocina, como si yo no supiera dónde están las tazas.
 
-—Mamá, el jueves. El jueves yo te llamé desde el teléfono de. ¿A qué hora entraron?
+—Mamá, el jueves. El jueves yo te llamé desde el teléfono de… ¿A qué hora entraron?
 
 —Anoche —dijo Susana, después de un silencio—. Oí el portón y salí al patio. Uno de guantes me sacó de la puerta del garaje, sin una palabra. Me agarró de acá.
 

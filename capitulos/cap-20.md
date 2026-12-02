@@ -10,13 +10,13 @@ Era una hoja a máquina como las de mayo, con el encabezado tapado con papel bla
 
 > Informant MARINO, Argentine naval officer, Naval Intelligence, has again been most helpful. He reports that a man answering the description of HITLER was seen on the pier of the house known locally as Inalco, on Lake Nahuel Huapi.
 
-—«*Argentine naval officer*» —leyó Malena, con la regla debajo del renglón—. «*Naval Intelligence*». Los avisos que te traje en mayo los mandaba un marino. Uno de Informaciones.
+—«Argentine naval officer» —leyó Malena, con la regla debajo del renglón—. «Naval Intelligence». Los avisos que te traje en mayo los mandaba un marino. Uno de Informaciones.
 
 Faltaban el nombre y el grado. Un agregado que escribía *officer* sin grado lo sabía y no quería ponerlo, o alguien le había pedido que no lo pusiera.
 
 —¿De dónde la sacaste?
 
-—De donde salieron las otras. ¿Informaciones existía en el cuarenta y cinco?
+—De donde salieron las otras. ¿Informaciones existía en el 45?
 
 —Con ese nombre o con otro. No sé.
 
@@ -38,7 +38,7 @@ Tomó la fotocopia por el borde y la dio vuelta. Debajo tenía una carpeta de ca
 
 —¿Tenés más hojas como esa? —dijo Pedro.
 
-—Tengo esto. —Sacó de la carpeta una hoja impresa y le leyó un renglón—: «Episodios de desorientación de público conocimiento». Lo publicó la Armada el martes. ¿Qué fuiste a buscar a la Base un sábado a la noche?
+—Tengo esto. —Sacó de la carpeta una hoja impresa y le leyó un renglón—: «episodios de desorientación de público conocimiento». Lo publicó la Armada el martes. ¿Qué fuiste a buscar a la Base un sábado a la noche?
 
 —Los legajos de tu abuelo. Los pedí por nota y me los negaron.
 
@@ -50,11 +50,11 @@ Malena guardó el comunicado.
 
 —Es un viejo solo.
 
-—Vos me dijiste que lo visitaba un oficial. Todos los años, el primer domingo de mayo. Desde el noventa y seis.
+—Vos me dijiste que lo visitaba un oficial. Todos los años, el primer domingo de mayo. Desde el 96.
 
 —Eso me dijo él.
 
-—¿Qué hacías vos en el noventa y seis, Pedro?
+—¿Qué hacías vos en el 96, Pedro?
 
 La otra vez le había mentido con los grados que hacía. Pedro sacó el suyo. Buscó la carpeta donde había guardado las fotos del sábado en el pabellón, la abrió en la primera y le puso el teléfono delante.
 
@@ -150,7 +150,7 @@ Miró la puerta giratoria, la única salida del hotel a la calle, hasta que dej�
 
 —Me lo va a explicar, y le voy a creer.
 
-Fueron en subte a Constitución a sacar el pasaje del domingo, y en un bar del hall comieron de parados dos sándwiches de miga con café con leche.
+Fueron en subte a Constitución a sacar el pasaje del domingo, y en un bar del *hall* comieron de parados dos sándwiches de miga con café con leche.
 
 —Seis fotos son muchas —dijo Malena—. Uso dos.
 
@@ -168,7 +168,7 @@ Se rio él primero. Ella le mostró en el teléfono las dos que iba a usar, la d
 
 * * *
 
-El sábado a media mañana, en el sillón de Malena donde había dormido, le entró un mensaje de un número que no conocía. El hotel no lo nombraba, y no hacía falta: era el del viernes.
+El sábado a media mañana, en el sillón de Malena donde había dormido, le entró un mensaje de un número que no conocía. No nombraba el hotel, y no hacía falta: era el del viernes.
 
 > Capitán Freire: la señora Caroline Pfister Wade le agradecería un café hoy a las cinco. Lo esperamos en el bar del hotel.
 
@@ -244,7 +244,7 @@ Pedro contó las monedas del café y la propina justa, las dejó en el plato. Sa
 
 El domingo, cuando Pedro llegó al andén con el pasaje del viernes, el tren a Mar del Plata ya estaba abierto.
 
-La teniente Medina estaba sentada en un banco, a mitad de camino entre el hall y la locomotora. Tenía una campera de civil y el pelo suelto, y un teléfono boca abajo sobre la rodilla. Pedro la conoció por el teléfono antes que por la cara. Ella siguió sentada.
+La teniente Medina estaba sentada en un banco, a mitad de camino entre el *hall* y la locomotora. Tenía una campera de civil y el pelo suelto, y un teléfono boca abajo sobre la rodilla. Pedro la conoció por el teléfono antes que por la cara. Ella siguió sentada.
 
 —Usted no me conoce de ningún lado —dijo.
 
@@ -252,7 +252,7 @@ En el pabellón lo había tuteado. Pedro dejó el bolso en el piso, al lado del 
 
 —Lo que usted leyó en el archivo —dijo ella—. ¿Estaba dentro del procedimiento?
 
-—Mi padre firmó en el cuarenta y cinco un parte de vigía que había escrito otro —dijo Pedro—. Tenía dieciocho años. Firmó lo que le pusieron delante, y la Armada lo anotó como testigo confiable.
+—Mi padre firmó en el 45 un parte de vigía que había escrito otro —dijo Pedro—. Tenía dieciocho años. Firmó lo que le pusieron delante, y la Armada lo anotó como testigo confiable.
 
 —Eso no es lo que le pregunté.
 
@@ -264,7 +264,7 @@ La teniente apretó el teléfono contra la rodilla, con la pantalla para abajo. 
 
 —¿Qué van a mover?
 
-La teniente miró hacia el hall, por donde había venido.
+La teniente miró hacia el *hall*, por donde había venido.
 
 —Había una lancha sin nombre frente a la ladera —dijo Pedro—. Con buzos.
 
@@ -280,7 +280,7 @@ La teniente Medina se levantó. Guardó el teléfono en el bolsillo de la camper
 
 —Desde que usted fue al Brazo, aceleraron.
 
-Se fue hacia el hall, contra la gente que subía, antes de que el tren arrancara. Pedro levantó el bolso y subió.
+Se fue hacia el *hall*, contra la gente que subía, antes de que el tren arrancara. Pedro levantó el bolso y subió.
 
 Llamó primero a Los Tilos. Lo atendió una enfermera del turno de la tarde, que no era Rosa.
 
@@ -294,7 +294,11 @@ Después probó con Lucía, cuando el tren salió de la estación. El teléfono 
 
 > Mañana temprano se va a La Angostura. Dice que el viejo la espera a ella sola. No me dijo más.
 
-Pedro abrió la conversación con Lucía. El último mensaje era suyo, del martes 9: «Después le cuento». Lo del Brazo no lo escribió: eso solo podía habérselo dicho la teniente. Le escribió lo que podía leer cualquiera, y lo mandó.
+Pedro abrió la conversación con Lucía. El último mensaje era suyo, del martes 9:
+
+> Después le cuento.
+
+Lo del Brazo no lo escribió: eso solo podía habérselo dicho la teniente. Le escribió lo que podía leer cualquiera, y lo mandó.
 
 > No vaya sola. Espéreme: llego el miércoles. P.
 

@@ -40,13 +40,13 @@ Afuera, en el pasillo, alguien empujaba el carro de la ropa. Tomás pensó en el
 
 —Primero la fecha de hoy. Para que conste.
 
-—Jueves nueve de julio. Día de la Independencia, que no es mala fecha para empezar. —Se acomodó contra la almohada—. Me llamo Tomás Yáñez. Nací acá, en Villa La Angostura, el nueve de mayo de mil novecientos treinta y seis. Mi padre se llamaba Anselmo Yáñez. Era lanchero del lago, y yo lo ayudaba. Lo que voy a contar lo vi yo, a los dieciséis años, y no me lo contó nadie.
+—Jueves 9 de julio. Día de la Independencia, que no es mala fecha para empezar. —Se acomodó contra la almohada—. Me llamo Tomás Yáñez. Nací acá, en Villa La Angostura, el 9 de mayo de 1936. Mi padre se llamaba Anselmo Yáñez. Era lanchero del lago, y yo lo ayudaba. Lo que voy a contar lo vi yo, a los dieciséis años, y no me lo contó nadie.
 
 Contó la noche de noviembre de 1952 en orden, sin adornos, hasta la boca de la cueva debajo de la ladera. Malena no lo interrumpió. Tenía en las rodillas una carpeta con fotocopias y no la abrió.
 
 —Al viejo lo mataron adentro —dijo Tomás—. El del sobretodo. El del castellano de diccionario.
 
-—¿En el cincuenta y dos? —Malena levantó la vista de la carpeta—. Acá dice que se fue en barco en el cuarenta y siete.
+—¿En el 52? —Malena levantó la vista de la carpeta—. Acá dice que se fue en barco en el 47.
 
 —Estaba ahí. Más al sur de lo que mira nadie. Acá abajo.
 
@@ -88,7 +88,7 @@ Era una hoja larga, escrita a máquina, con la tinta más negra en unos renglone
 
 —¿Y las fechas?
 
-A la derecha estaban las fechas, con día, mes y año. Eran todas de mayo. Tomás bajó por la columna con la uña. Un cuatro, un siete, un dos, un seis, un tres. En el medio había un ochenta y cuatro, con la tinta más negra que las de arriba, y lo pasó como a los otros.
+A la derecha estaban las fechas, con día, mes y año. Eran todas de mayo. Tomás bajó por la columna con la uña. Un cuatro, un siete, un dos, un seis, un tres. En el medio había un ochenta y cuatro, con la tinta más negra que la de arriba, y lo pasó como a los otros.
 
 —Ninguna pasa del siete —dijo.
 
@@ -108,9 +108,9 @@ Malena se inclinó sobre la tableta, eligió una con el dedo y la buscó en el c
 
 Le devolvió la tableta. Se acordaba de algunos mayos con la piedra de la boca asomando frente a la ladera. El primer domingo de mayo no la había visto nunca, porque ese día estaba en la cocina, de espaldas a la ventana, cortando el pan.
 
-El último renglón de la hoja era de otra máquina, con las letras más gordas, y no tenía día: decía mayo del noventa y seis, y después el apellido del marino. Tomás lo había leído entero antes de devolverla.
+El último renglón de la hoja era de otra máquina, con las letras más gordas, y no tenía día: decía mayo de 1996, y después el apellido del marino. Tomás lo había leído entero antes de devolverla.
 
-—El chofer del noventa y seis era su padre de usted —dijo, sin mirarla—. No se bajó del auto.
+—El chofer del 96 era su padre de usted —dijo, sin mirarla—. No se bajó del auto.
 
 Malena no contestó. Apagó la tableta y la metió en el bolso. Tomás no le explicó nada. Se sacó el termómetro, lo dejó en la mesa de luz y le habló al teléfono que estaba sobre la almohada.
 
@@ -168,7 +168,7 @@ Sopló el té. Tomás tomó un sorbo del suyo. Estaba flojo, de saquito, y quema
 
 Tomó un sorbo y apoyó el vaso en la rodilla, derecho.
 
-—Usted le hizo un servicio a la Patria, don Tomás. Setenta años sin abrir la boca. Hay generales que no pueden decir lo mismo. La llave se la traigo yo el lunes, en mano. El vecino es buena gente, pero tiene la casa llena de redes y una sola estufa.
+—Usted le hizo un servicio a la patria, don Tomás. Setenta años sin abrir la boca. Hay generales que no pueden decir lo mismo. La llave se la traigo yo el lunes, en mano. El vecino es buena gente, pero tiene la casa llena de redes y una sola estufa.
 
 —¿Y usted cómo sabe cuántas estufas tiene el vecino?
 
@@ -214,7 +214,7 @@ A la mañana, la de Zapala vino a juntar las cosas de la mesa de luz. Se llevó 
 
 Lo dejó y le trajo, a cambio, el teléfono de la enfermería, porque él lo había pedido antes del desayuno. Tomás marcó el número que Malena le había escrito en el borde del diario.
 
-—Lo del cincuenta y dos me lo grabó usted ayer, en su teléfono, y a la tarde el visitante me lo nombró —dijo—. Grabe una cosa más.
+—Lo del 52 me lo grabó usted ayer, en su teléfono, y a la tarde el visitante me lo nombró —dijo—. Grabe una cosa más.
 
 Del otro lado, Malena dijo que le diera un segundo.
 
@@ -250,7 +250,7 @@ Llegaron pasado el mediodía, en el auto de la señora. Entraron juntos y ningun
 
 —¿Quedó grabado? —le dijo la señora a Malena.
 
-—Todo. Lo del cincuenta y dos ayer, y hoy lo del padre, con la tos y todo —dijo Malena, que seguía tecleando.
+—Todo. Lo del 52 ayer, y hoy lo del padre, con la tos y todo —dijo Malena, que seguía tecleando.
 
 —¿Cuánto aguanta un hombre de sesenta y cuatro en el agua a cinco grados, quieto? —dijo el marino.
 

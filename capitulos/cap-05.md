@@ -6,7 +6,7 @@ Lucía le dio diez minutos a la piedra, con el cronómetro de su padre corriendo
 
 —Pase. Las manos donde las vea.
 
-—Las condiciones son estas —dijo en la cocina, y puso la caja de guantes de nitrilo en el medio de la mesa, entre los dos—. Guantes, siempre. Yo mido y usted mira. Si quiere opinar, opina después.
+—Las condiciones son estas —dijo Lucía en la cocina, y puso la caja de guantes de nitrilo en el medio de la mesa, entre los dos—. Guantes, siempre. Yo mido y usted mira. Si quiere opinar, opina después.
 
 —Una mía —dijo él.
 
@@ -150,7 +150,7 @@ La última línea estaba aparte, en la hoja dos.
 
 > No se conoce material terrestre ni meteorítico con esta composición.
 
-Se rió una vez, sola, con la puerta de la oficina cerrada. Había mandado un milímetro de piedra a Buenos Aires para que alguien le dijera contaminación, y le volvía con la frase que ella no se había animado a escribir.
+Se rio una vez, sola, con la puerta de la oficina cerrada. Había mandado un milímetro de piedra a Buenos Aires para que alguien le dijera contaminación, y le volvía con la frase que ella no se había animado a escribir.
 
 En el sobre de su padre decía «no cierra».
 
@@ -174,7 +174,7 @@ El teléfono vibró tres veces mientras lo leía, con números que no tenía age
 
 —A ningún lado. Está en la compartida y lo tengo yo.
 
-Cortó y le pidió a sistemas el registro de accesos de la carpeta del grupo. A las once bajaron a la sala el de la gerencia y el técnico de Protección Radiológica. El de la gerencia era joven y traía una carpeta de tapa transparente y un rollo de faja de papel engomado. El técnico traía el contador colgado del hombro, por lo que decía el rótulo del lote, y no lo prendió.
+Cortó y le pidió a Sistemas el registro de accesos de la carpeta del grupo. A las once bajaron a la sala el de la gerencia y el técnico de Protección Radiológica. El de la gerencia era joven y traía una carpeta de tapa transparente y un rollo de faja de papel engomado. El técnico traía el contador colgado del hombro, por lo que decía el rótulo del lote, y no lo prendió.
 
 —Se resguarda la muestra mientras dura la revisión interna —dijo el de la gerencia—. La custodia es la sala. Lo pidió el asesor del lote.
 
@@ -226,7 +226,7 @@ El registro eran tres hojas de columnas angostas, con la hora hasta los segundos
 
 «29/04/2026 · 15.20.07 · gquiroga · borrador_S114.docx»
 
-A la derecha seguían otras columnas. En el pendrive tenía una sesión de las tres y doce de la madrugada con su propio usuario, y esa noche ella no había estado en la sala: un usuario no decía quién estaba sentado. Sacó la lapicera igual y escribió en el margen, al lado de la fila: «15.20 Gastón». Después dobló la hoja a lo largo, justo después del nombre del archivo, y la marcó con la uña.
+A la derecha seguían otras columnas. En el *pendrive* tenía una sesión de las tres y doce de la madrugada con su propio usuario, y esa noche ella no había estado en la sala: un usuario no decía quién estaba sentado. Sacó la lapicera igual y escribió en el margen, al lado de la fila: «15.20 Gastón». Después dobló la hoja a lo largo, justo después del nombre del archivo, y la marcó con la uña.
 
 A la una, en la sala de reuniones, estaban el jefe del grupo, dos de los nuevos y Gastón, con la campera roja colgada del respaldo. El jefe empezó a decir que la gerencia había abierto una revisión. Lucía, de pie, puso la hoja doblada delante de Gastón.
 
@@ -330,7 +330,7 @@ Kreimer se sentó.
 
 Lucía agarró el teléfono de la mesa y se lo guardó en el bolsillo de la campera.
 
-Fue hasta la puerta de atrás, que era de vidrio y daba al jardín. Afuera estaba oscuro, y en el vidrio la cara quedaba encima de las plantas. Un verano del doctorado, con él en un congreso en Trieste, se las había regado con una lista pegada en la heladera que decía cuántos litros tomaba cada una. No le preguntó de quién la protegía. La otra pregunta, la de su usuario, la empezó por el desecador: quién había sacado de ahí la lámina a las tres y doce de la madrugada. La dejó a la mitad. Se subió el cierre de la campera hasta arriba, sobre el bolsillo del pendrive.
+Fue hasta la puerta de atrás, que era de vidrio y daba al jardín. Afuera estaba oscuro, y en el vidrio la cara quedaba encima de las plantas. Un verano del doctorado, con él en un congreso en Trieste, se las había regado con una lista pegada en la heladera que decía cuántos litros tomaba cada una. No le preguntó de quién la protegía. La otra pregunta, la de su usuario, la empezó por el desecador: quién había sacado de ahí la lámina a las tres y doce de la madrugada. La dejó a la mitad. Se subió el cierre de la campera hasta arriba, sobre el bolsillo del *pendrive*.
 
 Kreimer habló detrás de ella.
 

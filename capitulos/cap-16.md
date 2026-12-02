@@ -124,9 +124,7 @@ Sirvió. El té salió negro, y Tomás no le ofreció azúcar ni leche. Se puso 
 
 —¿Y quién ganó?
 
-—No me acuerdo.
-
-—Su carta dice que sabe dónde está lo que ella busca —dijo Pedro.
+—No me acuerdo. Su carta dice que sabe dónde está lo que ella busca —dijo Pedro.
 
 —¿Y usted para qué lo quiere saber?
 
@@ -154,7 +152,7 @@ Tomás le devolvió el folio empujándolo con la punta de los dedos. La gata qui
 
 —Huemul.
 
-—Esa. A mí me llevaba de ayudante, a los catorce, a los quince. En el cincuenta y dos nos mandaron llevar un cajón. Largo, así. —Abrió los brazos lo que le daba el banco—. De madera, con flejes. Pesaba más que la lancha.
+—Esa. A mí me llevaba de ayudante, a los catorce, a los quince. En el 52 nos mandaron llevar un cajón. Largo, así. —Abrió los brazos lo que le daba el banco—. De madera, con flejes. Pesaba más que la lancha.
 
 —¿Qué había adentro?
 

@@ -80,7 +80,7 @@ Salió al patio.
 
 Gastón la llevó hasta Muelle de Piedra en su auto, con la estación magnética en el baúl. Al mediodía la caravana seguía en la banquina, antes del retén, con tres autos menos que el sábado. Llevaba tres días del lado de acá del cartel de Gendarmería. El retén se había quedado con los autos de las armas y revisaba los colectivos uno por uno; la consigna de la jueza cerraba el Brazo, no la ruta. Lo demás de la espera era de Ismael, que no quería entrar sin las camionetas de Funes. Los colectivos tenían cadenas en las ruedas.
 
-Ismael la esperaba al pie del primer colectivo, con la campera de jean sobre la túnica. Dos pasos detrás estaba Funes, con la mochila puesta, contando con el dedo a los hombres que tomaban mate junto a dos camionetas.
+Ismael la esperaba al pie del primer colectivo, con la campera de *jean* sobre la túnica. Dos pasos detrás estaba Funes, con la mochila puesta, contando con el dedo a los hombres que tomaban mate junto a dos camionetas.
 
 —Vino, hermana —dijo Ismael—. Le pedimos que viniera y vino.
 
@@ -180,7 +180,7 @@ La silla de Tomás estaba junto a la ventana, vuelta hacia la ladera de enfrente
 
 Tomás miró la bujía contra la luz, le sopló la punta y la volvió a enroscar.
 
-—¿Y quién le va a decir dónde cae a pique la costa, usted?
+—¿Y quién le va a decir dónde cae a pique la costa? ¿Usted?
 
 Lucía se dio vuelta hacia el Brazo. Del muelle a la playa de la galería había dos kilómetros y medio de agua. Mañana los iban a cruzar a oscuras, hacia el núcleo despierto.
 

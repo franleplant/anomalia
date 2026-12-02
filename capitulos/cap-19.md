@@ -16,7 +16,7 @@ Nadia entró al patio pasadas las diez a avisarle a qué hora la pasaban a busca
 
 Lucía desató el pañuelo. La astilla salió gris y mate contra la tela, del largo de un dedo. Nadia la vio salir y levantó el cronómetro, con el pulgar en el botón.
 
-Empujó la pesa con un dedo y la hizo oscilar. Se apoyó la astilla en la palma desnuda, cerró la mano contra la pesa en el borde del arco y contó sesenta. La pesa se quedó ahí, sin volver. Soltó la astilla sobre el pañuelo, y Nadia apretó el botón.
+Lucía empujó la pesa con un dedo y la hizo oscilar. Se apoyó la astilla en la palma desnuda, cerró la mano contra la pesa en el borde del arco y contó sesenta. La pesa se quedó ahí, sin volver. Soltó la astilla sobre el pañuelo, y Nadia apretó el botón.
 
 —Once minutos —dijo Nadia. Tenía dos dedos en la muñeca de Lucía, y no los sacó—. Y está bradicárdica, doctora.
 
@@ -86,7 +86,7 @@ Funes le miró el bolsillo derecho y tardó en correrse. Fue a la ronda, justo a
 
 Ismael se rio sin ruido y volvió a su lugar. Cuando la luna se fue detrás de las sierras, Ismael pidió los frontales apagados y el pastizal desapareció. Quedó el pueblo abajo, y el crujido de las mantas plateadas al caer al pasto. Se sacaron los guantes. Ismael abrió la cajita de madera, le puso a Lucía la piedra en la palma derecha, dejó la cajita abierta en el piso, a sus pies, y fue a ocupar su lugar enfrente, con la túnica clara.
 
-La piedra estaba más caliente que la mano. En la izquierda tenía el cronómetro de su padre en marcha, y los dedos de Nadia cerrados sobre los suyos alrededor de la caja de metal. Le había pedido una sola cosa: que cuando Nadia volviera le sacara el cronómetro de la mano y anotara la hora de cada uno, y que los que volvieran antes le dijeran la hora de su propio teléfono. Julián, a la derecha, le tomó la muñeca con una mano más fría que la suya.
+La piedra estaba más caliente que la mano. En la izquierda tenía el cronómetro de su padre en marcha, y los dedos de Nadia cerrados sobre los suyos alrededor de la caja de metal. Le había pedido a Nadia una sola cosa: que cuando volviera le sacara el cronómetro de la mano y anotara la hora de cada uno, y que a los que volvieran antes les pidiera la hora de su propio teléfono. Julián, a la derecha, le tomó la muñeca con una mano más fría que la suya.
 
 —Antes de empezar, la cuenta —dijo Lucía, en voz alta, para que la oyeran los de la otra punta—. Esto cuesta lo que cuesta y se reparte entre todos. El foco paga más. Yo voy a pagar más o menos la séptima parte. Ustedes, entre media hora y tres cuartos cada uno. El que no quiera pagar eso, que suelte ahora.
 
@@ -132,7 +132,7 @@ Ismael bajó los brazos. Buscó a Lucía con la cara, delante de todos.
 
 —La tiene él.
 
-Funes estaba a dos lugares, con la culata que ella le había visto el jueves en la mochila: que la buscaran lejos de su bolsillo, aunque fuera en el de Pedro. Nadia le sacó la planilla de la mano y la guardó en la mochila.
+Funes estaba a dos lugares, con la culata que ella le había visto el jueves en la mochila: que a la astilla la buscaran lejos de su bolsillo, aunque fuera en el de Pedro. Nadia le sacó la planilla de la mano y la guardó en la mochila.
 
 Ismael se agachó, cerró la cajita y se la llevó contra el pecho. Julián fue detrás de él, a un paso de la cajita. Bajaron por la senda hacia la portada, y Julián se le puso al lado en la parte más empinada, donde había que bajar de costado.
 
@@ -214,13 +214,13 @@ Cuando Nadia salió, abrió la mochila para guardar la copia y Lucía vio adentr
 
 * * *
 
-El martes volvió a la casa del Umbral con la tapa de la cajita en el bolsillo. Ismael estaba en el salón, con la campera de jean, y la vitrina estaba abierta. Lucía le dejó la tapa en la mesa. Él la puso sobre la cajita vacía, cerró la vitrina y le dio una vuelta a la llave.
+El martes volvió a la casa del Umbral con la tapa de la cajita en el bolsillo. Ismael estaba en el salón, con la campera de *jean*, y la vitrina estaba abierta. Lucía le dejó la tapa en la mesa. Él la puso sobre la cajita vacía, cerró la vitrina y le dio una vuelta a la llave.
 
 —Usted tiene que declarar que se llevó la piedra —dijo Lucía—. El fiscal busca a un chico perdido que camina. Tiene que buscar a uno quieto, sentado en algún lado, con algo en la mano.
 
 —La piedra está con los Hermanos, hermana. Y Julián también.
 
-Afuera frenó una pick-up gris plomo. Lucía conoció al que bajó del volante mascando chicle: era el de la barranca.
+Afuera frenó una *pick-up* gris plomo. Lucía conoció al que bajó del volante mascando chicle: era el de la barranca.
 
 Entró primero Caroline Pfister Wade, con un tapado claro que no se sacó. Atrás, el joven flaco del cuaderno; el americano se quedó en la puerta.
 
@@ -248,7 +248,7 @@ Nadie le contestó. Funes salió de la cocina secándose las manos, vio al ameri
 
 Tenía la mochila puesta. El americano miró la mochila y se hizo a un lado para dejar salir a la mujer. El vaso de agua quedó lleno junto a la tarjeta. El joven flaco salió último, con el cuaderno abierto.
 
-—Usted también, hermana —le dijo Ismael a Lucía, mientras guardaba la tarjeta en el bolsillo de la campera de jean—. Ya nos dio lo que vino a dar. Julián no está perdido. Julián ascendió, y los que ascienden no se buscan con la policía.
+—Usted también, hermana —le dijo Ismael a Lucía, mientras guardaba la tarjeta en el bolsillo de la campera de *jean*—. Ya nos dio lo que vino a dar. Julián no está perdido. Julián ascendió, y los que ascienden no se buscan con la policía.
 
 —Los que suben vuelven, Ismael. Hace dos días que él no vuelve.
 

@@ -1,9 +1,9 @@
 # La casa del Puerto
 
 > Residencia Los Tilos. SEGUNDO AVISO.
-
+>
 > Residente: Freire, Javier. Responsable: Freire, Pedro. Concepto: cuota básica + dependencia, marzo y abril.
-
+>
 > …de no regularizarse el saldo antes del 30 de abril, la Dirección dispondrá el alta administrativa del residente, que será entregado a su familiar responsable…
 
 Pedro lo leyó con sal en las cejas. Desde que se había retirado nadaba en la escollera todas las mañanas del año, antes de que aclarara, y en abril el agua estaba menos fría que el viento de la salida.
@@ -12,9 +12,7 @@ La administradora tenía el aviso en una carpeta de plástico y otra copia en la
 
 —Es el segundo, don Pedro. El primero salió en marzo.
 
-—Me llegó.
-
-—Le traigo la mitad el lunes y el resto con el retiro.
+—Me llegó. Le traigo la mitad el lunes y el resto con el retiro.
 
 —La mitad no frena el aviso, don Pedro. El aviso lo frena el saldo.
 
@@ -268,7 +266,7 @@ A la noche estacionó frente a la casa del Puerto y llamó a Malena antes de baj
 
 —Malena.
 
-—De prensa del Centro —dijo Malena, y cortó.
+—De Prensa del Centro —dijo Malena, y cortó.
 
 La inmobiliaria iba el lunes temprano, y la puerta de calle no cerraba bien. Entró y recorrió la casa con la luz del teléfono. Trabó la puerta de calle con una silla, cerró con llave la del patio y se guardó la llave. Puso otra silla en la cocina, de cara al patio. Se sacó los zapatos y se durmió con la campera puesta.
 

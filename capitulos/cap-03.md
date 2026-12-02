@@ -252,6 +252,6 @@ A las tres y doce de esa madrugada ella dormía en Melipal. Había vuelto de lo 
 
 En la puerta, la planilla de reservas tenía la letra del estudiante el martes a la tarde y nada después. Nadie había reservado la noche.
 
-Sacó un pendrive del cajón de la mesada, exportó la lista de sesiones entera, desde enero, y se lo guardó en el bolsillo del pantalón. El interno de Seguridad estaba pegado en la puerta, debajo de la planilla. La sesión tenía su usuario y su contraseña, y el concurso era en junio.
+Sacó un *pendrive* del cajón de la mesada, exportó la lista de sesiones entera, desde enero, y se lo guardó en el bolsillo del pantalón. El interno de Seguridad estaba pegado en la puerta, debajo de la planilla. La sesión tenía su usuario y su contraseña, y el concurso era en junio.
 
 En la pantalla, la última fila seguía ahí, con su nombre.

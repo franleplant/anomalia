@@ -22,7 +22,7 @@ A la noche descolgó el reloj de la cocina para esperar los pitidos de la radio.
 
 Lo de abajo de la ladera se acordaba de ese mayo, quizá mejor que él. Setenta y tres años alguien había bajado a ver si el viejo se iba olvidando.
 
-Se acostó. En el borde del sueño oyó la voz del muchacho alemán, la de la cámara, que le pedía en su idioma lo mismo que aquella noche: *Hilfe*.
+Se acostó. En el borde del sueño oyó la voz del muchacho alemán, la de la cámara, que le pedía en su idioma lo mismo que aquella noche: «Hilfe».
 
 Tomás se levantó a oscuras y sacó la carta de debajo del reloj de su padre. En la cocina la dejó sobre la mesa y le puso el azucarero encima. Una punta del papel quedó afuera, del lado de la silla del visitante.
 
@@ -62,7 +62,7 @@ Lo había preguntado sentado, con la tarde por delante. En setenta y tres mayos 
 
 —Está bien así. —El visitante giró la taza sobre el platito—. ¿Vino alguien este mes? ¿Alguien que preguntara por el Brazo?
 
-—Yo no sé nada desde el cincuenta y dos, señor.
+—Yo no sé nada desde el 52, señor.
 
 —Ya sé. Usted es el único al que le creo.
 
@@ -104,7 +104,7 @@ Tomás le abrió la puerta. El de los guantes iba último. Desde la puerta volvi
 
 El lunes la niebla se levantó a media mañana, de golpe, y la ladera apareció entera, con una lancha delante. Estaba anclada sobre el agua quieta, frente a la parte de abajo de la ladera, sin bandera ni cartel. En la popa, dos hombres de negro, con capucha, se sentaron en la borda de espaldas al agua y se dejaron caer. Un tercero largaba por la banda un cabo con un plomo en la punta, lo dejaba bajar, lo recogía, corría la lancha un poco y lo volvía a largar. Medía el fondo pegado a la costa, debajo de la ladera, donde un lanchero no tiene nada que buscar.
 
-Tomás se quedó en la ventana. Los buzos salían y volvían a bajar. El de la sondaleza seguía con su cabo. En algún momento el hombre dejó el cabo y fue hasta la proa, de cara a la casa. Tomás se acordó del chofer del noventa y seis, un muchacho de uniforme que no soltó el volante en toda la tarde.
+Tomás se quedó en la ventana. Los buzos salían y volvían a bajar. El de la sondaleza seguía con su cabo. En algún momento el hombre dejó el cabo y fue hasta la proa, de cara a la casa. Tomás se acordó del chofer del 96, un muchacho de uniforme que no soltó el volante en toda la tarde.
 
 Cuando volvió a mirar el agua, el sol se había corrido. El brillo se había ido de la lancha a las piedras de la punta. Tenía las piernas frías, y la estufa se había apagado.
 

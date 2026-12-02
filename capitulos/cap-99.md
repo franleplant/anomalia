@@ -50,7 +50,7 @@ Abigail levantó el teléfono del piso, ya frío. Había encontrado el nombre de
 
 —Vos también lo decís mal. Y yo sé que es el mismo.
 
-Abigail escribió en inglés. Puso su cargo en el Servicio Geológico de Namibia y la caída del campo de la nota técnica de un tal Gastón Quiroga, a las dos y catorce del 23 de julio, sin correlato regional. De la resolución de una jueza copió la línea que venía de la planilla de una física: «fuera de la Anomalía, se duerme». Al final escribió que su familia podía tener relación con la mujer de la casa, y pidió hablar con la física que había sostenido la sesión.
+Abigail escribió en inglés. Puso su cargo en el Servicio Geológico de Namibia y la caída del campo que consignaba la nota técnica de un tal Gastón Quiroga, a las dos y catorce del 23 de julio, sin correlato regional. De la resolución de una jueza copió la línea que venía de la planilla de una física: «fuera de la Anomalía, se duerme». Al final escribió que su familia podía tener relación con la mujer de la casa, y pidió hablar con la física que había sostenido la sesión.
 
 La abuela tiró otra piedrita al patio. Abigail apretó «enviar» con el nombre en la boca, contra el paladar, donde su abuela le había dicho que se hacía el chasquido.
 

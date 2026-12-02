@@ -72,7 +72,7 @@ Se sentó. Él le dio la cuchara y apoyó el teléfono al lado del táper.
 
 —Mi hermana, de Córdoba. Dice que en el pueblo ya lo vio todo el mundo.
 
-Era un video vertical. Un hombre de túnica clara, detrás de un mantel de crochet. Delante tenía una piedra oscura, del tamaño de una nuez. Hablaba en plural, despacio. Los subtítulos automáticos escribían «sub marinos», separado.
+Era un video vertical. Un hombre de túnica clara, detrás de un mantel de croché. Delante tenía una piedra oscura, del tamaño de una nuez. Hablaba en plural, despacio. Los subtítulos automáticos escribían «sub marinos», separado.
 
 —La piedra de Huemul —decía—. Lo que trajeron los submarinos y el Gobierno escondió en una isla. La nave. Nos dijeron durante setenta años que estábamos locos. Y ahora la ciencia por fin nos da la razón.
 
@@ -104,7 +104,7 @@ El miércoles a la tarde Pedro llegó en el auto de ella y habló de pie.
 
 —Yo la encontré a usted siguiéndola desde la barrera, y yo solo tengo un auto. Él tiene más gente que yo.
 
-El teléfono de Pedro vibró sobre la mesa. En la pantalla decía Malena. Él lo dejó sonar hasta que se cortó.
+El teléfono de Pedro vibró sobre la mesa. En la pantalla decía «Malena». Él lo dejó sonar hasta que se cortó.
 
 —A ver —dijo Lucía—. Tengo una revisión abierta y un concurso en junio. No me voy de mi casa porque un hombre sacó una foto.
 
@@ -142,7 +142,7 @@ Lucía guardó el teléfono sin contestar y cerró el bolso.
 
 * * *
 
-El viernes nevó por primera vez en el año. Manejaba Pedro, en el auto de él; el de Lucía había quedado en la entrada de la casa, a la vista de la calle. Frente al Centro, del otro lado de la Bustillo, había una pick-up gris plomo estacionada de culata, grande y nueva. El del volante tenía el pelo corto y mascaba algo. No bajó. Ninguno de los dos habló hasta el desvío.
+El viernes nevó por primera vez en el año. Manejaba Pedro, en el auto de él; el de Lucía había quedado en la entrada de la casa, a la vista de la calle. Frente al Centro, del otro lado de la Bustillo, había una *pick-up* gris plomo estacionada de culata, grande y nueva. El del volante tenía el pelo corto y mascaba algo. No bajó. Ninguno de los dos habló hasta el desvío.
 
 La cabaña era de troncos, con una estufa a leña y una mesa larga. Una mujer de botas de goma les dio la llave y contó los billetes mojándose el pulgar. Pedro prendió la estufa. Lucía se sentó a la mesa con un lápiz y una hoja suelta.
 

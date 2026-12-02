@@ -1,6 +1,6 @@
 # Se procede
 
-—…por violación de precinto, uso no autorizado de instrumental y sustracción de material sujeto a custodia —leyó el comisario desde la puerta—. ¿La doctora Etchart?
+—… por violación de precinto, uso no autorizado de instrumental y sustracción de material sujeto a custodia —leyó el comisario desde la puerta—. ¿La doctora Etchart?
 
 —Soy yo.
 
@@ -8,7 +8,7 @@ Lucía se cerró la campera hasta el cuello. La astilla iba en el bolsillo de ad
 
 La gerencia la había citado el miércoles a las nueve en la sala del TOF-SIMS para cerrar lo de la faja. A las ocho había raspado la escarcha del parabrisas en la vereda de Melipal, adonde había vuelto el martes. El comisario llegó detrás de ella, con dos agentes de la Federal y un perito con una valija, y le dio una copia de la orden. La firmaba un juez federal, a pedido de la fiscalía, y los motivos copiaban la denuncia de la CNEA.
 
-—«Sesiones del equipo con el usuario de la investigadora, el 22 de abril a las tres y doce y el 3 de mayo en horario nocturno, la última con la observación muestra no inventariada».
+—«Sesiones del equipo con el usuario de la investigadora, el 22 de abril a las 03.12 y el 3 de mayo en horario nocturno, la última con la observación “muestra no inventariada”».
 
 La de las tres y doce le cayó a su nombre. Lucía no la discutió.
 
@@ -18,7 +18,7 @@ El perito se puso guantes de nitrilo, cortó con una trincheta la faja nueva del
 
 Los agentes volvieron del pabellón viejo con el inventario del secuestro, que abría el acta: «Se secuestran trescientas tres (303) cajas». Lucía bajó por la lista. De la H-40 se pasaba a la H-42.
 
-—Acá dice muestra no inventariada —dijo el comisario—. ¿Y la muestra?
+—Acá dice «muestra no inventariada» —dijo el comisario—. ¿Y la muestra?
 
 —Era de un particular. Se la devolví.
 
@@ -36,7 +36,7 @@ Antes de que se fueran, le dieron los papeles. El del juzgado le pedía un domic
 
 En el pasillo, del teléfono de uno de Administración salía la voz del hombre de la túnica: «La piedra de Huemul». El muchacho bajó el volumen cuando ella pasó.
 
-En su oficina, Lucía abrió con llave el cajón de abajo y sacó la carpeta gris de la caja 1997-3. Salió del Centro con la carpeta y con la valija del contador Geiger del grupo, que nadie le reclamó.
+En su oficina, Lucía abrió con llave el cajón de abajo y sacó la carpeta gris de la caja 1997-3. Salió del Centro con la carpeta y con la valija del contador del grupo, que nadie le reclamó.
 
 * * *
 
@@ -100,7 +100,7 @@ Lucía metió la mano derecha en la campera y buscó la astilla por la abertura 
 
 El hombre rodeó el auto por la cola, entre el carrito y el paredón. Se sacó el guante derecho con los dientes y lo dejó caer. Le agarró la muñeca por encima del bolsillo, piel contra piel, y tiró.
 
-Lucía clavó el codo contra el cuerpo. Por encima del capot, el reloj de la entrada daba las siete y cuarenta y cuatro. Pidió una sola cosa: que esa mano dejara de tirar.
+Lucía clavó el codo contra el cuerpo. Por encima del capó, el reloj de la entrada daba las siete y cuarenta y cuatro. Pidió una sola cosa: que esa mano dejara de tirar.
 
 La mano dejó de tirar. Siguió cerrada en la muñeca. El hombre hacía fuerza desde el hombro y el brazo no le avanzaba un milímetro.
 

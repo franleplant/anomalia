@@ -6,11 +6,11 @@ La enfermera le estaba cambiando la bolsa del suero.
 
 —Para mí es la ventana del estacionamiento —dijo ella—. ¿Cómo pasó la noche, Freire?
 
-—Bien. Anote treinta y seis y medio.
+—Bien. Anote 36,5.
 
 Lucía había entrado con el bolso todavía colgado del hombro. Al subir, el ascensor había parado dos pisos más abajo, frente a un policía federal sentado en una silla de plástico junto a una puerta con la tarjeta «O. Kreimer». Lucía sacó la planilla de enfermería del pie de la cama y bajó hasta el último renglón.
 
-—Treinta y seis con dos.
+—36,2.
 
 La enfermera se llevó la bolsa vacía. Pedro tenía la mano derecha vendada hasta la muñeca, en alto sobre una almohada. Los dedos asomaban, rojos e hinchados, con las uñas oscuras.
 
@@ -96,7 +96,7 @@ La jueza miró el bolso y no estiró la mano. Le dictó al secretario:
 
 Dio vuelta otra hoja de la carpeta.
 
-—Quiroga, Gastón. Usted es del grupo de la doctora. Acá dice que a fin de abril le suspendieron el usuario, y que hubo una sesión con el de ella a las tres y doce de la madrugada.
+—Quiroga, Gastón. Usted es del grupo de la doctora. Acá dice que a fin de abril le suspendieron el usuario y que hubo una sesión con el de ella a las tres y doce de la madrugada.
 
 Lucía habló antes que Gastón.
 
@@ -308,15 +308,15 @@ Pedro bajó y quedó con el muro a la espalda, de cara a ella. Detrás, lejos, d
 
 —¿Para qué me trajiste acá, pa?
 
-—¿Sabés qué pasó en el galpón de buzos en el ochenta y cuatro?
+—¿Sabés qué pasó en el galpón de buzos en el 84?
 
-—Lo sé mejor que vos, Pedro —dijo Malena, sin bajar el teléfono—. El 28 de junio entró la CONADEP con un testigo. Fotografiaron la planta baja.
+—Lo sé mejor que vos, Pedro —dijo Malena, sin bajar el teléfono—. El 28 de junio entró la CONADEP con sobrevivientes. Fotografiaron la planta baja.
 
 —Yo estaba en la puerta.
 
-—Te pregunté. —La voz le subió tanto que el marinero se asomó de la garita—. Cuando empezaron los juicios te pregunté dónde estabas en el ochenta y cuatro. Me dijiste embarcado. Me dijiste el nombre del destructor y el del comandante.
+—Te pregunté. —La voz le subió tanto que el marinero se asomó de la garita—. Cuando empezaron los juicios te pregunté dónde estabas en el 84. Me dijiste embarcado. Me dijiste el nombre del destructor y el del comandante.
 
-—Estuve embarcado. Después —dijo Pedro—. En el ochenta y cuatro era guardiamarina, recién destinado acá. Me pusieron de guardia en la puerta del galpón, con la orden de mirar hacia afuera. La persiana estaba baja. Del otro lado se oían voces. Al terminar la guardia firmé el parte. Sin novedad.
+—Estuve embarcado. Después —dijo Pedro—. En el 84 era guardiamarina, recién destinado acá. Me pusieron de guardia en la puerta del galpón, con la orden de mirar hacia afuera. La persiana estaba baja. Del otro lado se oían voces. Al terminar la guardia firmé el parte. Sin novedad.
 
 —¿Qué decían?
 
@@ -356,7 +356,7 @@ Malena se guardó el teléfono en el bolsillo del buzo y dejó la mano adentro. 
 
 Pedro cruzó hasta el auto. Abrió la campera y sacó del bolsillo de adentro un sobre de papel madera. En el sobre estaban sus notas de servicio, desde la de aquella guardia hasta la del domingo de julio que empezaba «Para el relevo». Se lo extendió por encima de la puerta.
 
-—¿Todas? —preguntó Malena—. ¿La del noventa y siete también?
+—¿Todas? —preguntó Malena—. ¿La del 97 también?
 
 Pedro no retiró el sobre.
 

@@ -10,7 +10,7 @@ Los demás fueron despertando desde la madrugada, con frío y sed, a medida que 
 
 Su padre decía de noche una palabra con chasquidos que Rosa no sabía escribir, y Pedro esperaba oírla en alguna de esas bocas. Nadie la dijo.
 
-Ismael despertó sentado en su colchoneta, a la cabeza de la fila. Se sacó la campera de jean, se pasó la túnica clara por encima de la cabeza y la dobló sobre la colchoneta. Se volvió a poner la campera.
+Ismael despertó sentado en su colchoneta, a la cabeza de la fila. Se sacó la campera de *jean*, se pasó la túnica clara por encima de la cabeza y la dobló sobre la colchoneta. Se volvió a poner la campera.
 
 —La Comunidad se terminó —dijo, a los que tenía cerca—. Lo que hay ahora es esto.
 
@@ -58,7 +58,7 @@ El de anteojos se desabrochó la funda. El prefecto de más grado estiró la man
 
 El oficial le dio el arma con la culata para adelante y la credencial encima. El otro las guardó y le indicó la camioneta. El muchacho fue solo.
 
-—Doscientos once —dijo Nadia, y le alcanzó a la jueza el cuaderno abierto en la última hoja—. Sin repetir. Las cruces son los que dijeron dos o más.
+—Doscientos once —dijo Nadia, y le alcanzó a la jueza el cuaderno abierto en la última hoja—. Sin repetir. Las cruces son los que dijeron dos o más personas.
 
 La jueza leyó el primer renglón de la primera hoja moviendo los labios. Las demás las pasó de corrido. Nadia sacó de la mochila una bolsa de plástico con una piedra chica, gris, y la puso encima del cuaderno.
 

@@ -126,9 +126,7 @@ Sacó un bisturí de un cajón y lo sostuvo arriba de la faja. Pedro la vio qued
 
 Se puso los guantes. Pedro sacó el pañuelo del bolsillo de la campera y lo abrió sobre la mesa sin tocar lo que había dentro. Lucía levantó la astilla con una pinza y la puso en una placa de metal con huecos. Al lado puso una lámina clara, del tamaño de una uña, que sacó de la caja. Apuntó el termómetro de pistola a la astilla.
 
-—19,6. —Apuntó a la lámina—. 16,1. Lo mismo que la sala. —Metió la placa en el equipo por una puerta chica y cerró.
-
-—Lo primero que va a salir es la mano de su padre —dijo—. Sal, grasa. Hay que limpiarla antes de medir.
+—19,6. —Apuntó a la lámina—. 16,1. Lo mismo que la sala. —Metió la placa en el equipo por una puerta chica y cerró—. Lo primero que va a salir es la mano de su padre. Sal, grasa. Hay que limpiarla antes de medir.
 
 —Era de él.
 
@@ -140,11 +138,11 @@ Pedro esperó con ella lo que dura un relevo. Aparecieron curvas en la pantalla.
 
 —¿Es lo mismo?
 
-—La de su padre y la caja del mío. Y la astilla no la corté yo.
+—La de su padre y la de la caja del mío. Y la astilla no la corté yo.
 
 Anotó en el margen y buscó una foto en el teléfono. Pedro vio una hoja escrita a máquina, vieja, con números de asiento a la izquierda.
 
-—En el cincuenta y tres la midieron con la mano —dijo ella.
+—En el 53 la midieron con la mano —dijo ella.
 
 Abrió el equipo y sacó la placa. Con la pinza levantó la astilla y la dejó sobre el pañuelo, al lado del termo. Se sacó el guante de la mano derecha.
 
@@ -166,7 +164,7 @@ Tenía los ojos abiertos, puestos en la pantalla. No parpadeaba. Respiraba corto
 
 La sala estaba fría. Pedro se sacó la campera, se la puso a ella sobre los hombros y le juntó los dos lados adelante. El bolsillo de adentro iba vacío: la astilla seguía en la mesa, sobre el pañuelo, al alcance de la mano de ella.
 
-Sacó el teléfono. A la guardia o a una ambulancia les iba a tener que explicar la piedra de su bolsillo y la faja cortada. Lo guardó.
+Sacó el teléfono. A la guardia o a una ambulancia les iba a tener que explicar la piedra que había traído en el bolsillo y la faja cortada. Lo guardó.
 
 Su padre había tenido dieciocho años en una playa de San Antonio Este, con esa piedra en algún bolsillo. Pedro no sabía si alguien se había quedado al lado de ese muchacho hasta que volvió.
 
@@ -222,7 +220,7 @@ Pedro cerró la puerta detrás de él y volvió a la pared. Lucía parpadeó. Sa
 
 Ella escribió debajo de la hora. Pedro alcanzó a leer la letra chica de ella: «al tacto: tibia». Lucía apoyó la punta de la pinza en la lámina de la caja.
 
-—En el cincuenta y tres esta piedra se llamaba H-9 y estaba tibia. Ahora no.
+—En el 53 esta piedra se llamaba H-9 y estaba tibia. Ahora no.
 
 —¿Adónde se fue? —Pedro no le preguntó qué era H-9. Prendió la lámpara.
 
@@ -284,7 +282,7 @@ Diez minutos después llegó un hombre mayor, de anteojos, del lado de la escale
 
 —Un amigo —dijo Lucía.
 
-—La faja la pedí yo —le dijo el del paraguas al de la gerencia, ya adentro de la sala—. Si está cortada, se labra el acta con el asesor delante, y hasta que esté labrada de acá no sale una caja. Llame a la barrera, por favor.
+—La faja la pedí yo —le dijo el del paraguas al de la gerencia, ya adentro de la sala—. Si está cortada, se labra el acta con el asesor delante, y hasta que esté labrada, de acá no sale una caja. Llame a la barrera, por favor.
 
 —El camión viene de muy lejos.
 

@@ -76,7 +76,7 @@ El domingo, después de almorzar, Pedro dejó el mate sobre la planilla y pidió
 
 —Yo tengo tiempo de sobra.
 
-Lucía se rió y bajó la bombilla.
+Lucía se rio y bajó la bombilla.
 
 —Eso no es un argumento.
 
@@ -130,7 +130,7 @@ Pedro se sentó frente a ella y se bajó la manga.
 
 Ella volvió al principio de la hoja y, con lo que le quedaba de punta al lápiz, escribió arriba de todo, por encima del renglón tachado del plomo, dos renglones:
 
-«19/4. Casa del Puerto, cocina. Mano desnuda, sin pedido. Ausencia: una raya del minutero».
+«19/4. Casa del Puerto, cocina. Mano desnuda, sin pedido. Ausencia: 1 raya del minutero».
 
 «23/4. Melipal, cocina. Mano. Sin pedido. Ausencia: 1 min 6 s».
 

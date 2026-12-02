@@ -12,7 +12,7 @@ Adentro había papeles. El de arriba era una hoja escrita a máquina, en castell
 
 > Preguntado si la unidad desembarcó carga antes de su arribo a este puerto, dijo que sí, que hubo carga desembarcada en la costa sur, de noche, y que un bote quedó en tierra. Preguntado qué carga, dijo que no sabe.
 
-Al pie, dos firmas, debajo de la primera «Dalldorf» a máquina, y «por intermedio del intérprete», con el nombre del intérprete en blanco. La fecha decía julio de 1945. Debajo había copias carbónicas, en un papel tan fino que dejaba ver la madera del escritorio. Cada una terminaba igual, a la derecha, en mayúsculas: MARINO.
+Al pie, dos firmas. Debajo de la primera, «Dalldorf» a máquina y «por intermedio del intérprete», con el nombre del intérprete en blanco. La fecha decía julio de 1945. Debajo había copias carbónicas, en un papel tan fino que dejaba ver la madera del escritorio. Cada una terminaba igual, a la derecha, en mayúsculas: MARINO.
 
 En la silla estaban los cuadernos de su padre. Abrió uno: la letra apretada, una hora al principio de cada renglón. Eran los que alguien había sacado del garaje de su madre en mayo. Sacó de debajo una carpeta con «1997» en el lomo y la abrió: un borrador de informe a máquina, sin membrete, corregido en birome roja. La letra de la birome la conocía de los márgenes de su tesis.
 
@@ -46,7 +46,9 @@ El segundero dio una vuelta entera. Kreimer levantó delante de ella el tubo del
 
 Escuchó, dijo «sí» una vez y colgó. —Veinte minutos —dijo.
 
-Lucía levantó de la pila los cuadernos de su padre. —Esos son de Susana —dijo Kreimer—. Se los iba a devolver yo. Con una carta. Hay cosas que a una mujer que enviudó así no se le dicen por teléfono. Y menos de parte de una hija que hace veinte años que no le pregunta por ellos.
+Lucía levantó de la pila los cuadernos de su padre.
+
+—Esos son de Susana —dijo Kreimer—. Se los iba a devolver yo. Con una carta. Hay cosas que a una mujer que enviudó así no se le dicen por teléfono. Y menos de parte de una hija que hace veinte años que no le pregunta por ellos.
 
 Tendría que llevárselos a su madre, que había vuelto a la comisaría por esos cuadernos. Sumó la carpeta de 1997, con la constancia adentro. De la caja sacó la hoja mecanografiada y las carbónicas, y las metió dentro de la carpeta. Las hojas impresas de su cuaderno las dejó donde estaban.
 
@@ -114,7 +116,7 @@ Lo cerró y lo puso debajo de la planilla. La entrada siguiente era de fines de 
 
 > 27 de junio. 22.50. 25°41′S, 44°52′O. Viento SE, fuerza 4. Inspección del pasajero, cajón abierto. El marinero R. miraba desde la escotilla. Quedó de pie, ausente, 11 minutos. Al volver pidió agua. Dice que estuvo en un lugar con nieve, donde una muchacha sin pelo decía nombres, y que había hombres con un número en el pecho. Nadie lo tocó a él. Él no tocó nada.
 
-Lucía se la hizo leer de nuevo, y Dekker encontró dos palabras que se le habían pasado. —*Mit weißem Faden* —leyó—. Con hilo blanco. El número estaba cosido con hilo blanco.
+Lucía se la hizo leer de nuevo, y Dekker encontró tres palabras que se le habían pasado. —*Mit weißem Faden* —leyó—. Con hilo blanco. El número estaba cosido con hilo blanco.
 
 Lucía tenía esa línea en una hoja que nunca había fotografiado. La agregó a la planilla.
 
@@ -132,7 +134,7 @@ Lucía apoyó la birome sobre la hora del marinero. —Yo lo medí, en la galer�
 
 Las dos entradas siguientes las leyeron sin que nadie dijera nada: el Doktor, el aparejo de torpedos. En la del Doktor, entre fechas de junio, había una fecha en números que no seguía el orden de las demás. Lucía la copió en la planilla como estaba: «9.2.45».
 
-Después venía una entrada de horas sueltas. —*Adler, 30. Juni* —leyó Dekker—. Adler, el treinta de junio. Lo entregaron al mar. Abajo. Al lado de cada nombre, lo que había perdido ese hombre en la noche del aparejo.
+Después venía una entrada de horas sueltas. —*Adler, 30. Juni* —leyó Dekker—. Adler, el 30 de junio. Lo entregaron al mar. Abajo. Al lado de cada nombre, lo que había perdido ese hombre en la noche del aparejo.
 
 Lucía sumó la columna. —Acá dice lo que perdió cada uno. Lo que me falta es cuánto anduvo el barco sin nadie que lo gobernara.
 
@@ -162,7 +164,7 @@ Llegaron a julio pasada la medianoche. En la entrada de la noche de la costa, De
 
 Pedro se levantó, fue hasta el medio de la mesa y abrió la mano hacia la carpeta de Lucía. Ella sacó las carbónicas y se las dio sin mirarlo. Las fue poniendo en fila sobre el hule, por fecha, de izquierda a derecha. Iban de agosto de 1945 a diciembre de 1952. Agosto de 1945, noviembre de 1949 y noviembre de 1952 tenían varias. Lucía levantó una de 1949 y leyó en voz alta el renglón del medio:
 
-—«Un cajón del largo de un ataúd, o algo más, cruzó el lago de noche en lancha, sin luces, y seis hombres lo subieron a la casa de Inalco. Son los muebles del Führer».
+—«Un cajón del largo de un ataúd, o algo más, cruzó el lago de noche en lancha, sin luces, y 6 hombres lo subieron a la casa de Inalco. Son los muebles del Führer».
 
 Pedro sacó del bolsillo de adentro de la campera unas fotocopias dobladas en cuatro. Lucía las conocía de la cocina de Mar del Plata: los avisos de Malena, con el papel blanco pegado donde iba el encabezado. Pedro puso cada una debajo de la carbónica de su mismo día y su mismo mes. Agosto de 1945 era un mes después de la costa. En 1949 el cajón cruzaba el lago. Las de noviembre de 1952 caían en la noche del Brazo.
 
@@ -182,7 +184,7 @@ Lucía copió la servilleta en la planilla, arriba de todo, antes de la primera 
 
 > 25 de junio. 03.10. 22°30′S, 41°10′O. Viento E, fuerza 3. Marinero T., de la guardia de popa, ausente desde las 01.40. Al volver habla de una bahía con dunas altas que se mueven, mucha niebla, una isla de piedra adentro y gente con cadenas que carga. El pasajero lo oye desde su litera. Dice: Lüderitzbucht. Ahí nací. En toda la guardia no vuelve a hablar.
 
-—Lüderitzbucht —repitió Dekker—. Es en Namibia. Entonces era África del Sudoeste alemana.
+—Lüderitzbucht —repitió Dekker—. Es en Namibia. Entonces era África del Sudoeste Alemana.
 
 Lucía buscó en la planilla de mayo la hoja del domingo 17, la de Los Tilos. Al lado del renglón de la isla estaban su «dunas y niebla: no cuadra» y el «¿Huemul?» de junio. Tachó el «¿Huemul?» con una raya. Al margen, en la letra apretada de la planilla, anotó: «Bahía: no del casco, del pasajero. Muestra lo que trae el que toca, no solo lo que pasó al lado».
 
@@ -192,7 +194,7 @@ Hacia las cuatro Pedro se levantó, hizo café en la cafetera de filtro de Facun
 
 —La guardia —dijo Pedro, sin darse vuelta.
 
-La silla de él estaba corrida en la otra punta de la mesa, y Lucía la dejó así. A los pocos minutos una pick-up subió por el desvío a paso de hombre, con las luces bajas. Frenó a la altura de la tranquera, con el motor en marcha. Pedro no se movió de la ventana, y no se movería hasta que aclarara. La pick-up no entró; arrancó y siguió hasta pasar la curva.
+La silla de él estaba corrida en la otra punta de la mesa, y Lucía la dejó así. A los pocos minutos una *pick-up* subió por el desvío a paso de hombre, con las luces bajas. Frenó a la altura de la tranquera, con el motor en marcha. Pedro no se movió de la ventana, y no se movería hasta que aclarara. La *pick-up* no entró; arrancó y siguió hasta pasar la curva.
 
 Dekker se había levantado de la silla. —Es mi teléfono. Es por mí.
 

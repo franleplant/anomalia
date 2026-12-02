@@ -34,7 +34,7 @@ La luz volvió a las dos; a las tres repitió y le dio lo mismo con medio minuto
 
 —¿La Custodia?
 
-—Así les dicen en la empresa. Los de la Armada que cuidan el lote desde el cincuenta y tres. No figuran en ningún organigrama.
+—Así les dicen en la empresa. Los de la Armada que cuidan el lote desde el 53. No figuran en ningún organigrama.
 
 —¿Sabe dónde?
 
@@ -58,7 +58,9 @@ El segundo corte llegó con la noche. Lucía prendió una vela en la mesa y sigu
 
 Pedro estaba empapado de los hombros a los zapatos. El remís arrancaba detrás de él, en la calle. Respiraba corto y traía un sobre de papel madera apretado contra el pecho, abajo de la campera. Entró con la rodilla izquierda dura, sin doblarla, y se paró en el felpudo, goteando.
 
-—Siéntese —dijo Lucía, y le alcanzó una toalla del baño. Pedro se secó las manos antes que la cara y se sentó con el sobre en las rodillas.
+—Siéntese —dijo Lucía, y le alcanzó una toalla del baño.
+
+Pedro se secó las manos antes que la cara y se sentó con el sobre en las rodillas.
 
 —Ayer declaré ante una jueza federal —dijo Pedro—. En la cordillera, del lado de Neuquén. Dormí allá y volví hoy por Buenos Aires.
 
@@ -76,7 +78,7 @@ Lucía escribió al pie de la hoja: «J 23, 10.00».
 
 —¿Dónde está su teniente?
 
-—En lo de Gastón, con su inglés. Vinimos en el mismo avión. El pendrive lo tiene ella; lo demás quedó en el juzgado. Hoy la relevaron.
+—En lo de Gastón, con su inglés. Vinimos en el mismo avión. El *pendrive* lo tiene ella; lo demás quedó en el juzgado. Hoy la relevaron.
 
 Tomás estaba en lo del vecino del bote, con la gata, desde el alta del lunes, y lo de adentro lo iban a sacar cuando apuntalaran el túnel. Pedro le iba a pasar el número del teléfono nuevo.
 

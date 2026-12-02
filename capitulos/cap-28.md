@@ -38,9 +38,9 @@ Pedro le mostró la foto del croquis que había sacado en junio. Era el túnel e
 
 —A los treinta y cuatro manejé un auto hasta La Angostura —dijo Pedro—. Esperé adentro.
 
-Ella se desabrochó la campera y le dio un papel cuadriculado, doblado en cuatro, y un pendrive negro.
+Ella se desabrochó la campera y le dio un papel cuadriculado, doblado en cuatro, y un *pendrive* negro.
 
-—El pendrive tiene el original. El papel lo copié yo anoche, a mano, porque el papel no se hackea.
+—El *pendrive* tiene el original. El papel lo copié yo anoche, a mano, porque el papel no se hackea.
 
 Pedro desdobló el papel. Era su letra, de imprenta:
 
@@ -164,7 +164,7 @@ En el estacionamiento ya era de noche. La teniente le dio las llaves de su auto 
 
 Ella apagó el teléfono. Los cantos se cortaron.
 
-A la noche, en la mesa de la ventana del departamento, Pedro sacó el block y escribió a mano una nota de servicio, con la fecha y la hora arriba. Empezaba «Para el relevo». La dejó sin firmar, debajo del sobre de papel madera.
+A la noche, en la mesa de la ventana del departamento, Pedro sacó el bloc y escribió a mano una nota de servicio, con la fecha y la hora arriba. Empezaba «Para el relevo». La dejó sin firmar, debajo del sobre de papel madera.
 
 El teléfono se iluminó sobre la mesa. Era Malena:
 
@@ -176,7 +176,7 @@ Pensó en pedirle un día. Escribió:
 
 * * *
 
-El lunes, en el aeropuerto de Mar del Plata, todavía de noche, Pedro le devolvió a la teniente el plan, la fotocopia y el pendrive. En el sobre de papel madera quedó la constancia. A la tarde, con viento de través y un auto alquilado, llegaron con la hora justa al juzgado federal que tenía el Brazo en su jurisdicción. Los recibió una secretaria joven.
+El lunes, en el aeropuerto de Mar del Plata, todavía de noche, Pedro le devolvió a la teniente el plan, la fotocopia y el *pendrive*. En el sobre de papel madera quedó la constancia. A la tarde, con viento de través y un auto alquilado, llegaron con la hora justa al juzgado federal que tenía el Brazo en su jurisdicción. Los recibió una secretaria joven.
 
 La jueza los ubicó del mismo lado de una mesa cubierta de expedientes atados con piolín, frente a ella. La secretaria abrió el acta en la computadora. La teniente dio su grado, su nombre y su destino.
 
@@ -196,7 +196,7 @@ La jueza los ubicó del mismo lado de una mesa cubierta de expedientes atados co
 
 —Porque leí una orden que tapa a dos muertos —dijo la teniente—. Soy funcionaria, doctora. Estoy obligada a denunciar.
 
-La teniente puso sobre los expedientes el papel cuadriculado, la fotocopia del procedimiento con su sello y la orden de clausura, que la secretaria imprimió del pendrive. Pedro dejó al lado su teléfono, con las fotos del archivo y el audio de Tomás, y la secretaria lo enchufó a la computadora para copiarlo.
+La teniente puso sobre los expedientes el papel cuadriculado, la fotocopia del procedimiento con su sello y la orden de clausura, que la secretaria imprimió del *pendrive*. Pedro dejó al lado su teléfono, con las fotos del archivo y el audio de Tomás, y la secretaria lo enchufó a la computadora para copiarlo.
 
 —Al señor Yáñez lo leí ayer en el diario —dijo la jueza, y levantó el papel cuadriculado—. Esto no tiene fecha.
 
@@ -224,9 +224,7 @@ La secretaria buscó el audio y subió el volumen. Tomás carraspeaba antes de c
 
 La secretaria lo paró. La jueza pasó con el dedo las fotos del teléfono de Pedro.
 
-—Esta copia es de este año —dijo—. Estas son del original, sacadas de noche, con flash, adentro de un archivo. ¿Quién las sacó?
-
-—Antes de que me conteste, señor Freire —dijo la jueza, y le levantó la mano—. Usted puede negarse a contestar lo que lo exponga a un proceso penal. Lo piensa mientras dicto.
+—Esta copia es de este año —dijo—. Estas son del original, sacadas de noche, con flas, adentro de un archivo. ¿Quién las sacó? Antes de que me conteste, señor Freire —dijo la jueza, y le levantó la mano—. Usted puede negarse a contestar lo que lo exponga a un proceso penal. Lo piensa mientras dicto.
 
 Pedro no contestó. Se puso el sobre de papel madera en las rodillas.
 

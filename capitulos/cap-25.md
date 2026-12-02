@@ -46,7 +46,7 @@ Le devolvió el suyo y se guardó el otro en el bolsillo. —Espere en el auto.
 
 Desde la ventana de la cocina lo vio subir y cerrar la puerta despacio. Facundo le sacaba las espinas a una trucha con una pinza, y Gastón cebaba el primer mate. Lucía abrió el horno apagado, metió el teléfono en la bandeja del medio y cerró.
 
-—Si es de los nuevos, el horno no te garantiza nada —dijo Gastón—, en Hermanus tuvimos uno que mandaba la posición desde adentro de una caja de herramientas.
+—Si es de los nuevos, el horno no te garantiza nada —dijo Gastón—. En Hermanus tuvimos uno que mandaba la posición desde adentro de una caja de herramientas.
 
 —¿Y este? —dijo Facundo, y señaló la ventana con la pinza.
 
@@ -126,13 +126,13 @@ Lucía miró el repasador. Por un doblez asomaba el borde de un papel cuadricula
 
 Del otro lado de la chapa se oía la radio de la cocina y, más bajo, la voz de Gastón contándole algo a Facundo. Lucía soltó la palanca.
 
-—En el noventa y siete, a principios de diciembre, mi jefe de entonces me dio una orden verbal —dijo Pedro—. Llevar un sobre cerrado de Mar del Plata al Centro Atómico, en mano. Me recibió un doctor en su despacho. Me ofreció café y no lo tomé, porque quería hacer la ruta con luz. Firmé una constancia de entrega. No pregunté qué había adentro.
+—En el 97, a principios de diciembre, mi jefe de entonces me dio una orden verbal —dijo Pedro—. Llevar un sobre cerrado de Mar del Plata al Centro Atómico, en mano. Me recibió un doctor en su despacho. Me ofreció café y no lo tomé, porque quería hacer la ruta con luz. Firmé una constancia de entrega. No pregunté qué había adentro.
 
 Lucía pensó en un despacho que conocía: la ventana al lago y la silla de las visitas más baja que la de él. Ahí le había corregido la tesis en birome roja, hoja por hoja. En un bolsillo, contra los nudillos, tenía el llavero.
 
-—Qué había en el sobre no lo sé —siguió él—. Sé lo que usted me contó en La Angostura: que su padre estaba en el laboratorio una noche del noventa y siete, solo, y contento.
+—Qué había en el sobre no lo sé —siguió él—. Sé lo que usted me contó en La Angostura: que su padre estaba en el laboratorio una noche del 97, solo, y contento.
 
-—Y después todo el mundo dijo que era el borracho del noventa y siete —dijo Lucía.
+—Y después todo el mundo dijo que era el borracho del 97 —dijo Lucía.
 
 —El mismo año. El nombre del que recibía iba a máquina, arriba de la raya donde firmé. Kreimer.
 
@@ -174,7 +174,7 @@ Lucía subió al auto de Facundo, que olía a humo de leña de manzano, y dio ma
 
 Por el ripio del desvío salió a la Bustillo y tomó hacia el este. Iba más rápido de lo que pedían las curvas, y lo sabía, y seguía con el pie abajo.
 
-El teléfono estaba en el bolsillo, apagado. En el semáforo del centro lo sacó. Si lo prendía, lo llamaba. Él iba a atender al segundo timbre, como siempre, y a decirle «querida», y después una frase larga de profesor, con incisos, que iba a terminar en un dato que ella iba a querer creer. Lo conocía veinticinco años de frases así.
+El teléfono estaba en el bolsillo, apagado. En el semáforo del centro lo sacó. Si lo prendía, lo llamaba. Él iba a atender al segundo timbre, como siempre, y a decirle «querida», y después una frase larga de profesor, con incisos, que iba a terminar en un dato que ella iba a querer creer. Le conocía veinticinco años de frases así.
 
 El semáforo se puso en verde. Atrás le tocaron bocina, una vez y otra más larga. Lucía dejó el teléfono en la consola, apagado, y arrancó.
 

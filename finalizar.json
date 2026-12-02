@@ -482,12 +482,248 @@
     "estado": "hecho (informes/fase-6-postbeta.md)"
   },
   "gamma": {
-    "pruebas": "pendiente",
-    "personajes_contratapa": "pendiente",
-    "nota_del_autor": "pendiente",
+    "pruebas": "en curso",
+    "personajes_contratapa": "hecho",
+    "nota_del_autor": "hecho",
     "lecturas": "pendiente",
     "compilar": "pendiente",
     "tag": "pendiente",
-    "informe_final": "pendiente"
+    "informe_final": "pendiente",
+    "aplicar": {
+      "cap-00": {
+        "base": 43,
+        "v": 44,
+        "items": 7,
+        "paso": "cerrado"
+      },
+      "cap-01": {
+        "base": 35,
+        "v": 36,
+        "items": 3,
+        "paso": "cerrado"
+      },
+      "cap-02": {
+        "base": 49,
+        "v": 50,
+        "items": 3,
+        "paso": "cerrado"
+      },
+      "cap-03": {
+        "base": 30,
+        "v": 31,
+        "items": 1,
+        "paso": "cerrado"
+      },
+      "cap-04": {
+        "base": 42,
+        "v": 43,
+        "items": 2,
+        "paso": "cerrado"
+      },
+      "cap-05": {
+        "base": 37,
+        "v": 38,
+        "items": 5,
+        "paso": "cerrado"
+      },
+      "cap-06": {
+        "base": 25,
+        "v": 26,
+        "items": 6,
+        "paso": "cerrado"
+      },
+      "cap-07": {
+        "base": 36,
+        "v": 37,
+        "items": 4,
+        "paso": "cerrado"
+      },
+      "cap-08": {
+        "base": 22,
+        "v": 23,
+        "items": 3,
+        "paso": "cerrado"
+      },
+      "cap-09": {
+        "base": 20,
+        "v": 21,
+        "items": 2,
+        "paso": "cerrado"
+      },
+      "cap-10": {
+        "base": 16,
+        "v": 17,
+        "items": 7,
+        "paso": "cerrado"
+      },
+      "cap-11": {
+        "base": 28,
+        "v": 29,
+        "items": 1,
+        "paso": "cerrado"
+      },
+      "cap-12": {
+        "base": 27,
+        "v": 28,
+        "items": 5,
+        "paso": "cerrado"
+      },
+      "cap-13": {
+        "base": 26,
+        "v": 27,
+        "items": 23,
+        "paso": "cerrado"
+      },
+      "cap-14": {
+        "base": 20,
+        "v": 21,
+        "items": 3,
+        "paso": "cerrado"
+      },
+      "cap-15": {
+        "base": 16,
+        "v": 17,
+        "items": 10,
+        "paso": "cerrado"
+      },
+      "cap-16": {
+        "base": 21,
+        "v": 22,
+        "items": 1,
+        "paso": "cerrado"
+      },
+      "cap-17": {
+        "base": 28,
+        "v": 29,
+        "items": 10,
+        "paso": "cerrado"
+      },
+      "cap-18": {
+        "base": 20,
+        "v": 21,
+        "items": 8,
+        "paso": "cerrado"
+      },
+      "cap-19": {
+        "base": 31,
+        "v": 32,
+        "items": 6,
+        "paso": "cerrado"
+      },
+      "cap-20": {
+        "base": 20,
+        "v": 21,
+        "items": 7,
+        "paso": "cerrado"
+      },
+      "cap-21": {
+        "base": 25,
+        "v": 26,
+        "items": 2,
+        "paso": "cerrado"
+      },
+      "cap-22": {
+        "base": 35,
+        "v": 36,
+        "items": 5,
+        "paso": "cerrado"
+      },
+      "cap-23": {
+        "base": 24,
+        "v": 25,
+        "items": 11,
+        "paso": "cerrado"
+      },
+      "cap-24": {
+        "base": 33,
+        "v": 34,
+        "items": 6,
+        "paso": "cerrado"
+      },
+      "cap-25": {
+        "base": 25,
+        "v": 26,
+        "items": 10,
+        "paso": "cerrado"
+      },
+      "cap-26": {
+        "base": 33,
+        "v": 34,
+        "items": 29,
+        "paso": "cerrado"
+      },
+      "cap-27": {
+        "base": 37,
+        "v": 38,
+        "items": 10,
+        "paso": "cerrado"
+      },
+      "cap-28": {
+        "base": 34,
+        "v": 35,
+        "items": 10,
+        "paso": "cerrado"
+      },
+      "cap-29": {
+        "base": 36,
+        "v": 37,
+        "items": 7,
+        "paso": "cerrado"
+      },
+      "cap-30": {
+        "base": 31,
+        "v": 32,
+        "items": 6,
+        "paso": "cerrado"
+      },
+      "cap-31": {
+        "base": 40,
+        "v": 41,
+        "items": 3,
+        "paso": "cerrado"
+      },
+      "cap-32": {
+        "base": 21,
+        "v": 22,
+        "items": 2,
+        "paso": "cerrado"
+      },
+      "cap-33": {
+        "base": 33,
+        "v": 34,
+        "items": 2,
+        "paso": "cerrado"
+      },
+      "cap-34": {
+        "base": 27,
+        "v": 28,
+        "items": 2,
+        "paso": "cerrado"
+      },
+      "cap-35": {
+        "base": 27,
+        "v": 28,
+        "items": 7,
+        "paso": "cerrado"
+      },
+      "cap-37": {
+        "base": 33,
+        "v": 34,
+        "items": 1,
+        "paso": "cerrado"
+      },
+      "cap-38": {
+        "base": 30,
+        "v": 31,
+        "items": 4,
+        "paso": "cerrado"
+      },
+      "cap-99": {
+        "base": 27,
+        "v": 28,
+        "items": 2,
+        "paso": "cerrado"
+      }
+    }
   }
 }

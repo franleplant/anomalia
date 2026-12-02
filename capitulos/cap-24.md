@@ -12,9 +12,9 @@
 
 La cuota de junio de Los Tilos iba a salir de la escritura, que no se hizo: el escribano pedía un certificado de que el señor estaba en condiciones.
 
-Rosa le dio vuelta el cuaderno sobre el mostrador del office para que Pedro lo leyera derecho. Él tenía todavía en la mano la olla del caldo.
+Rosa le dio vuelta el cuaderno sobre el mostrador del ofis para que Pedro lo leyera derecho. Él tenía todavía en la mano la olla del caldo.
 
-—Lo último es de esta madrugada —dijo ella—. Desde el miércoles no duerme, mi hijo. Un viejo que no duerme se cae, y a los noventa y nueve no se levanta. La médica de guardia está hasta la tarde. Si yo la llamo, viene, y le da algo para que duerma.
+—Lo último es de esta madrugada —dijo ella—. Desde el miércoles no duerme, mi hijo. Un viejo que no duerme se cae, y a los noventa y nueve no se levanta. La médica de guardia está hasta la tarde. Si yo la llamo, viene y le da algo para que duerma.
 
 Pedro dejó la olla sobre el mostrador.
 
@@ -32,7 +32,7 @@ Pedro dejó la olla sobre el mostrador.
 
 —Papeles de él.
 
-—Por papeles un viejo no se levanta descalzo de noche, don Pedro. —Rosa cerró el cuaderno con la birome adentro, de señalador—. Y él pide muchas cosas. La señora Elvira pide el perro todos los días, y el perro se le murió en el ochenta. Usted tiene un avión.
+—Por papeles un viejo no se levanta descalzo de noche, don Pedro. —Rosa cerró el cuaderno con la birome adentro, de señalador—. Y él pide muchas cosas. La señora Elvira pide el perro todos los días, y el perro se le murió en el 80. Usted tiene un avión.
 
 —Deme una hora antes de llamarla.
 
@@ -80,7 +80,7 @@ Rosa se guardó el teléfono en el bolsillo del delantal con la aplicación abie
 
 Por la puerta entornada vio pasar a la médica de guardia, y vio a Rosa salirle al cruce con una pregunta por la señora Elvira y llevársela para el otro lado. Pedro abrió la lata. Arriba estaba el atado de papeles de servicio, con su piolín. Desató el nudo, que se deshizo al primer tirón. Entre los papeles, el manual.
 
-Tenía tapas de tela gris, con las esquinas peladas. En la tapa decía «Manual de señales» y, más chico, 1943.
+Tenía tapas de tela gris, con las esquinas peladas. En la tapa decía «Manual de señales» y, más chico, «1943».
 
 Su padre se inclinó desde la silla. Estiró el brazo por encima de los papeles, sin mirarlos, y apoyó la mano abierta sobre la tapa del manual, con los dedos separados. Pedro le había visto esa mano en abril, en el *deck*, sobre el pañuelo de la astilla.
 
@@ -134,7 +134,7 @@ Arriba de una columna, entre letras que no entendía, había una palabra que sí
 
 Su padre miraba las hojas. Tenía la boca entreabierta y respiraba por ella, corto.
 
-—Este no lo quemé —lo dijo claro, en el tono de los partes.
+—Este no lo quemé. —Lo dijo claro, en el tono de los partes.
 
 —¿Quién te lo dio, papá? —Pedro le acercó la primera hoja—. ¿Qué es esto?
 

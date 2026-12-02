@@ -34,7 +34,7 @@
 >
 > Hipótesis: un blindaje sin peso. Por eso, desde afuera, no se va a medir nada de lo que pase adentro.
 >
-> El técnico dice que en Alemania lo hacía a veces, y que no lo trajeron para eso.
+> El técnico dice que en Alemania lo hacía a veces y que no lo trajeron para eso.
 
 ## cap-11
 
@@ -58,7 +58,7 @@
 >
 > Z no figura en el comunicado. No lo nombré.
 >
-> El técnico mandó decir desde la isla que ahora todos van a querer verlo, y que hay que sacarlo de ahí antes. Le contesté por telegrama: el material Z se queda.
+> El técnico mandó decir desde la isla que ahora todos van a querer verlo y que hay que sacarlo de ahí antes. Le contesté por telegrama: el material Z se queda.
 
 ## cap-13
 

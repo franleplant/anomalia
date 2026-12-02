@@ -16,7 +16,7 @@ Basualdo estaba en la mesa de siempre, contra la ventana, con el diario abierto 
 
 —Usted fue archivero de la Base.
 
-—Hasta el noventa y ocho.
+—Hasta el 98.
 
 Prendió el cigarrillo con la espalda contra el viento. Pedro le dio la nota. Basualdo la leyó entera, con el cigarrillo en la boca, y se la devolvió por el mismo doblez.
 
@@ -26,7 +26,7 @@ Prendió el cigarrillo con la espalda contra el viento. Pedro le dio la nota. Ba
 
 Pedro siguió en la vereda. Basualdo fumó, mirando el puerto.
 
-—Devolví una —dijo—. Esa cerradura es del ochenta y dos. Después de Malvinas cambiaron todas las de la Base, y esa se les pasó porque nadie entraba.
+—Devolví una —dijo—. Esa cerradura es del 82. Después de Malvinas cambiaron todas las de la Base, y esa se les pasó porque nadie entraba.
 
 —Necesito entrar.
 
@@ -62,7 +62,7 @@ Cruzaron el patio. El galpón de buzos quedaba a la izquierda. Pedro miró al fr
 
 El pabellón era de ladrillo, con un portón de chapa para los camiones y una puerta chica al costado. Basualdo metió la llave, apoyó el hombro contra la hoja y la hizo girar en dos tiempos. La puerta cedió hacia adentro.
 
-—Del ochenta y dos —dijo Basualdo, y prendió el primero—. Zubiría firmaba todo por orden del General. En todos mis años de archivo no vi una orden del General.
+—Del 82 —dijo Basualdo, y prendió el primero—. Zubiría firmaba todo por orden del General. En todos mis años de archivo no vi una orden del General.
 
 Pedro entró y cerró sin trabar. Prendió la linterna del teléfono; la pantalla le mostró la hora un segundo. Olía a cartón húmedo. Las estanterías de metal llegaban al techo y estaban llenas de cajas numeradas a mano, las más viejas con un sello violeta, «S.I.N.», que la humedad había corrido.
 
@@ -126,7 +126,7 @@ La hoja salía el lunes en un camión, con el resto, a un lugar donde él no iba
 
 Iba a guardar el legajo como lo había encontrado, con la hoja oficio todavía en la mano, y al agacharse la linterna dio en el estante de abajo. Entre dos cajas de cartón había una caja de plomo chica, envuelta en film, con un rótulo a mano: «H-9 — 1997».
 
-Lucía había dicho esa sigla en la sala de Bariloche: que en 1953 esa piedra se llamaba H-9 y estaba tibia. Pedro no la había entendido entonces. Le sacó una foto sin tocarla.
+Lucía había dicho ese código en la sala de Bariloche: que en 1953 esa piedra se llamaba H-9 y estaba tibia. Pedro no la había entendido entonces. Le sacó una foto sin tocarla.
 
 La caja de cartón de al lado tenía pegado en la tapa un índice de 1997, una hoja a máquina con renglones cortos: «Caja 44: sin novedad». «Caja 45: v. índice 1979». «sobre CAB: entregado; constancia en poder del destinatario». Pedro fotografió la tapa con todo lo demás y se enderezó. Por la ventana, la punta encendida ya no estaba.
 
@@ -162,9 +162,9 @@ En la guardia, la teniente se sentó a la mesa del oficial de servicio y dejó u
 
 Lo escribió así, con esas palabras, y cuando terminó le dio vuelta el formulario.
 
-—Leela y firmá.
+—Leelo y firmá.
 
-Pedro la leyó. «Lugar: pabellón portón de carga». «Causante: Freire, Pedro. CN (R)». En «Hora de ingreso» había escrito «21.08». Era la hora que la pantalla le había mostrado en la puerta, al prender la linterna. En «Elementos en poder del causante», con la misma letra de imprenta: «Sin elementos».
+Pedro lo leyó. «Lugar: pabellón portón de carga». «Causante: Freire, Pedro. CN (R)». En «Hora de ingreso» había escrito «21.08». Era la hora que la pantalla le había mostrado en la puerta, al prender la linterna. En «Elementos en poder del causante», con la misma letra de imprenta: «Sin elementos».
 
 Pedro levantó la vista. Ella miraba el formulario. La hora no se la había preguntado. Y el teléfono no se lo había pedido a propósito.
 
@@ -252,7 +252,7 @@ Su padre se enderezó en la silla. Lo miró de abajo arriba, la cara, los hombro
 
 Pedro le acercó una silla y se sentó al lado. Rosa trajo del office un plato hondo con el caldo que él había llevado el domingo anterior.
 
-—Se lo guardé en el freezer —dijo, y le acercó la primera cucharada.
+—Se lo guardé en el *freezer* —dijo, y le acercó la primera cucharada.
 
 Su padre tomó dos cucharadas y dejó que Rosa siguiera. Pedro dejó el paquete de galletitas en la mesa, cerrado, y no lo abrió nadie.
 
@@ -264,7 +264,7 @@ El lunes, al salir del agua en la escollera, vio dos camiones grises que salían
 
 A la tarde, un portal de la ciudad lo levantó con un párrafo de más: «Según pudo saber este medio, el oficial había sido atendido en mayo en la guardia del hospital de San Antonio Oeste por un cuadro de amnesia global transitoria». En esa guardia, de madrugada, Pedro había firmado que no quería ir a Viedma. Cerró el portal y dejó el teléfono en la mesa de la cocina, con la pantalla para arriba. Al Tito no le contestó.
 
-Esa noche sonó el teléfono. En la pantalla decía Malena. Pedro la había dejado sonar muchas veces desde abril. Lo agarró y atendió.
+Esa noche sonó el teléfono. En la pantalla decía «Malena». Pedro la había dejado sonar muchas veces desde abril. Lo agarró y atendió.
 
 Del otro lado se cerró una puerta, y la calle dejó de oírse.
 

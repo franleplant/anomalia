@@ -6,7 +6,7 @@ Setenta y tres veces, el primer domingo de mayo, un oficial había bajado por la
 
 A media mañana el vecino tocó la bocina en el guardaganado y lo llevó al pueblo. En El Cruce todo estaba a media persiana, menos la panadería. Adentro había dos señoras antes que él y una tele prendida arriba de la heladera de las tortas, con el volumen bajo.
 
-Por el vidrio de la puerta, Tomás vio entrar a la calle vacía una pick-up gris plomo, más nueva que cualquiera del pueblo. El que manejaba la metió de culata contra el cordón de una sola vez, sin corregir. Su padre atracaba la lancha así. En tierra, Tomás no se lo había visto hacer a nadie.
+Por el vidrio de la puerta, Tomás vio entrar a la calle vacía una *pick-up* gris plomo, más nueva que cualquiera del pueblo. El que manejaba la metió de culata contra el cordón de una sola vez, sin corregir. Su padre atracaba la lancha así. En tierra, Tomás no se lo había visto hacer a nadie.
 
 El caballero entró sin mirar la fila y fue derecho al mostrador. Tenía unos borceguíes nuevos, sin barro.
 
@@ -18,9 +18,9 @@ Hablaba un castellano de sílabas enteras. La panadera le señaló la puerta con
 
 —Gracias.
 
-No compró nada. En la puerta, por un segundo, miró a Tomás, que era el único que lo estaba mirando a él. Salió, y la pick-up se fue para el lado del lago.
+No compró nada. En la puerta, por un segundo, miró a Tomás, que era el único que lo estaba mirando a él. Salió, y la *pick-up* se fue para el lado del lago.
 
-—Mire, don Tomás, justo —dijo la panadera—, y subió el volumen con el control.
+—Mire, don Tomás, justo —dijo la panadera, y subió el volumen con el control.
 
 En la tele estaba la foto de una mujer de pelo corto, una foto de carnet, seria. De lo que decía una voz de Buenos Aires, a Tomás le llegó una sola palabra: «Huemul».
 
@@ -74,7 +74,7 @@ Se levantó en dos tiempos. El reloj de la cocina, colgado de su clavo al lado d
 
 Secó el mantel. Enderezó la silla del visitante, que nadie había tocado.
 
-Un mayo de 1996, el visitante había venido con un chofer, un muchacho de uniforme que no se bajó del auto y lo estuvo mirando por el parabrisas todo lo que duró el té. Esa vez, como todas, al irse le había preguntado lo mismo, «¿Se acuerda de algo, don Tomás?», y Tomás le había preguntado a su vez si no quería llevarse unas masas para el viaje.
+En mayo de 1996, el visitante había venido con un chofer, un muchacho de uniforme que no se bajó del auto y lo estuvo mirando por el parabrisas todo lo que duró el té. Esa vez, como todas, al irse le había preguntado lo mismo, «¿Se acuerda de algo, don Tomás?», y Tomás le había preguntado a su vez si no quería llevarse unas masas para el viaje.
 
 Mientras el visitante viniera, Tomás sabía en qué estaban. Le preguntaban, y él no se acordaba de nada, y el año pasaba.
 
@@ -92,7 +92,7 @@ Creía que era la muerte, que a los viejos del pueblo les llegaba por cuotas. Ca
 
 La tierra que se cerró tenía esa noche entera: a su padre con las manos negras al alba, al hombre que pedía ayuda en una lengua que el chico no sabía, y al chico, que había dado un paso para atrás. Encima había caído la ceniza del volcán. Abajo, eso estaba igual.
 
-—Usted no tiene la culpa —le dijo al reloj—, y cerró la puertita.
+—Usted no tiene la culpa —le dijo al reloj, y cerró la puertita.
 
 Apagó la radio. En la casa quedó el péndulo. Afuera la noche estaba cubierta, con la luna detrás de las nubes, y el ueste todavía no había bajado al agua.
 
@@ -117,7 +117,7 @@ La primera hoja empezó por su padre, y en el segundo renglón ya estaba en la l
 En la tercera puso arriba la fecha, con la letra inclinada de la escuela del pueblo. Abajo escribió:
 
 > Sé dónde está lo que usted busca.
-
+>
 > P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.
 
 La dejó sin firmar. Mandarla era otra cosa: había que bajar a El Cruce con un sobre en la mano, y ahí todos sabían su domingo. Cuando se secó la tinta, la dobló en tres y se la llevó al dormitorio.

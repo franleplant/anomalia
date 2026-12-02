@@ -74,7 +74,7 @@ Pedro tenía el ocular en la boca de tierra. El segundo cajón todavía no habí
 
 —Van dos.
 
-—Son tres, caballero. En el cincuenta y dos también eran tres.
+—Son tres, caballero. En el 52 también eran tres.
 
 El de los guantes salió del túnel, bajó a la barcaza y volvió a subir con el tercero. El malacate seguía parado. En la cubierta, los dos del tambor estiraban las eslingas y las volvían a medir.
 

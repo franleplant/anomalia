@@ -40,7 +40,7 @@
 >
 > Summary of the statements of 9 members of the crew, taken by the Argentine Navy at Mar del Plata in July 1945. Copy obtained through [TACHADO]. Pages 1 to 14; page 6 not included in the copy furnished.
 >
-> No statement supports a landing. Several men state that after crossing the equator, off southern Brazil, they «lost hours»: a watch ended and they had no memory of standing it. One man was found on his feet in the after torpedo room and could not be woken until morning. Two state that their wristwatches ran slow, although all had been set together. The interrogating officer attributes this to fatigue and bad air. MARINO, consulted, concurs with the interrogating officer and advises that the matter not be pursued.
+> No statement supports a landing. Several men state that, after crossing the equator, they «lost hours» off southern Brazil: a watch ended and they had no memory of standing it. One man was found on his feet in the after torpedo room and could not be woken until morning. Two state that their wristwatches ran slow, although all had been set together. The interrogating officer attributes this to fatigue and bad air. MARINO, consulted, concurs with the interrogating officer and advises that the matter not be pursued.
 >
 > Of no intelligence value. Filed for color.
 >
@@ -100,7 +100,7 @@
 >
 > MARINO has not called since December. His last notice was that the personage had died, and that there would be nothing to bury.
 >
-> Attached: dates of notices received from this source, 1945–1952, and dates of Army movements on the southern roads reported to this office. Each came after trucks had moved on the roads of the south. I note it for the record, since no one has asked.
+> Attached: dates of notices received from this source, 1945–1952, and dates of Army movements on the southern roads reported to this office. Each notice came after trucks had moved on the roads of the south. I note it for the record, since no one has asked.
 >
 > We were looking for a man.
 >

@@ -42,7 +42,7 @@
 
 > 6 de julio. En el bote, antes de bajar.
 >
-> En el agua nos esperaba un solo hombre. Es un marinero de los de tierra, de la edad de Brandt o menos. Está metido hasta las rodillas, con un farol prendido, y sostiene el cabo de la borda para que la resaca no nos lleve de costado. Brandt saltó primero, se le aflojaron las piernas y se agarró del hombro. El muchacho no se movió. Brandt le pidió un cigarrillo por señas, y el muchacho gastó dos fósforos para darle fuego.
+> En el agua nos esperaba un solo hombre. Es un marinero de los de tierra, de la edad de Brandt o menos. Está metido hasta las rodillas, con un farol prendido, y sostiene el cabo de la borda para que la resaca no nos lleve de costado. Brandt saltó primero, se le aflojaron las piernas y se agarró del hombro del marinero. El muchacho no se movió. Brandt le pidió un cigarrillo por señas, y el muchacho gastó 2 fósforos para darle fuego.
 
 ## cap-30
 

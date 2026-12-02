@@ -38,13 +38,13 @@ Salió con la primera luz, en su auto, que esperaba en Bariloche desde junio. Pa
 
 —¿Qué pasa con la columna? —preguntó, sin el buen día, en el tono de cubierta.
 
-—Se encontraron armas de fuego en tres rodados. Quedan retenidos con sus ocupantes, y el resto en la banquina hasta que termine la requisa. —Le miró el documento y se lo devolvió—. Usted siga, señor.
+—Se encontraron armas de fuego en tres rodados. Quedan retenidos con sus ocupantes, y el resto, en la banquina hasta que termine la requisa. —Le miró el documento y se lo devolvió—. Usted siga, señor.
 
 —¿Adónde iban?
 
 —A un lago, dicen. —El gendarme miró la fila de micros—. Todos dicen que a un lago. Lago acá sobra.
 
-Pedro avanzó por el costado de la fila. Al pie de uno de los micros, el de la túnica del video de Gastón, ahora de campera de jean, hablaba con un oficial. Más atrás, el de la mochila les daba la espalda a los gendarmes y contaba a los suyos con el dedo. Contaba a los que le quedaban. Cuando pasó el auto, levantó la vista hasta Pedro, lo midió y siguió contando.
+Pedro avanzó por el costado de la fila. Al pie de uno de los micros, el de la túnica del video de Gastón, ahora de campera de *jean*, hablaba con un oficial. Más atrás, el de la mochila les daba la espalda a los gendarmes y contaba a los suyos con el dedo. Contaba a los que le quedaban. Cuando pasó el auto, levantó la vista hasta Pedro, lo midió y siguió contando.
 
 El pueblo estaba lleno de autos con portaesquíes. Pedro lo cruzó sin parar y tomó la 231, que tenía hielo donde no le daba el sol.
 
@@ -122,7 +122,7 @@ De vuelta en la casa, Pedro llamó a Lucía y le dictó lo que había visto, en 
 
 —¿Miró mucho con los prismáticos?
 
-—Un rato. Con el sol de frente no se ve gran cosa, y son los del vecino, para los patos, tienen una lente rayada y el foco duro, y hay que corregirlo con el dedo a cada rato.
+—Un rato. Con el sol de frente no se ve gran cosa, y son los del vecino, para los patos. Tienen una lente rayada y el foco duro, y hay que corregirlo con el dedo a cada rato.
 
 —Anoto. —Lucía dejó correr la línea—. Ismael quiere hablar conmigo. Le dije que mañana.
 
@@ -228,7 +228,7 @@ Olaciregui habló con la voz del Centro Naval, la de pedir té.
 
 —Los de la guerra eran retratos, me dijiste.
 
-—Y lo eran. Yo les limpiaba el marco. *Since no one has asked.* Lo leí esta mañana. Sigue sin preguntar nadie. La cuota de mayo de tu viejo la pagué yo, y la de junio te la dejé a vos.
+—Y lo eran. Yo les limpiaba el marco. *Since no one has asked*. Lo leí esta mañana. Sigue sin preguntar nadie. La cuota de mayo de tu viejo la pagué yo, y la de junio te la dejé a vos.
 
 En abril, en el Centro Naval, le había ofrecido pagar Los Tilos antes de que Pedro dijera una palabra de la deuda. Esa tarde, en la mesa, Pedro había dejado una cuenta por la mitad. La terminó en el muelle. Olaciregui sabía la deuda de antes. Sabía también que la casa del Puerto quedaba vacía el domingo a la noche, la noche de la escalera.
 

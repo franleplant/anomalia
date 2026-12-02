@@ -86,7 +86,7 @@ Lo cargaron entre los dos. Lucía tenía la planilla abierta y gritaba los nombr
 
 —¡Ya salió!
 
-La linterna de Lucía barrió el cartón vacío y se paró en una chica sentada contra una piedra, que nadie había visto. Dos peregrinos fueron por ella agachados, mirando para arriba. Uno se pegó la frente contra una piedra quieta y se fue para atrás, sentado en el agua. Se levantó solo.
+La linterna de Lucía barrió el cartón vacío y se paró en una chica que nadie había visto, sentada contra una piedra. Dos peregrinos fueron por ella agachados, mirando para arriba. Uno se pegó la frente contra una piedra quieta y se fue para atrás, sentado en el agua. Se levantó solo.
 
 —¡No las toquen! —gritó Lucía—. ¡Por abajo!
 
@@ -304,7 +304,7 @@ El de más grado se enderezó y llamó a uno joven, de anteojos, con una libreta
 
 —En una campera, del otro lado. La tiene Dekker, que está en el agua.
 
-Su padre, en ese lugar, había dicho «sin novedad, señor». Pedro empezó por la hora.
+Su padre, en su parte, había dicho «sin novedad, señor». Pedro empezó por la hora.
 
 Contó la noche desde que oscureció, con el nombre de quien había mandado seguir izando con gente sentada en la rampa. El oficial escribía despacio. Cuando no entendía, preguntaba, y Pedro lo repetía más corto.
 
