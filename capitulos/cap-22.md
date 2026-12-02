@@ -12,7 +12,7 @@ Debajo de la visera el agua golpeaba hueco contra la roca. Tomás estaba en el u
 
 El 24 ella estaba en Bariloche. El titular le había aparecido arriba de la pantalla, «Encuentran sin vida a un joven en el Uritorco», y ella apagó el teléfono sin abrirlo. El jueves 25 fue al estudio de la defensora. La gerencia había agregado a la causa la nota del portal de Córdoba, «Según la física del Centro Atómico…», como uso del cargo. La defensora le pidió que no saliera de la provincia sin avisar al juzgado y que no hablara como física del Centro hasta el 4 de agosto, «que es cuando le van a preguntar por Córdoba». Lucía dijo que sí y se guardó adónde iba.
 
-Contó los días que lo había tenido apagado. Miércoles 24, jueves, viernes, sábado, domingo, lunes: seis. El domingo a la noche lo había prendido una vez, para escribirle a Gastón, así que el domingo no contaba entero, y el martes no sabía si contarlo. Seis otra vez, o siete. Empezó de nuevo por el miércoles, despacio, y le sobró uno que no supo dónde estaba. La tercera vez la empezó en voz baja. En el viernes perdió por dónde iba.
+Contó los días que había tenido el teléfono apagado, y en el viernes perdió por dónde iba.
 
 La pregunta del papel era suya. La había escrito arriba de la planilla en Capilla y la había dicho en voz alta delante de veintitrés personas, con Julián a su derecha, agarrándole la muñeca. Debajo del de Nadia estaba el de Pedro, del domingo, el que había leído la noche que lo prendió para Gastón.
 
@@ -20,7 +20,7 @@ La pregunta del papel era suya. La había escrito arriba de la planilla en Capil
 
 Lo leyó entero, una vez. Tomás había dicho «Esta noche». Arriba, en la ladera, el compresor andaba todavía. La noche anterior, a esa hora, ya se había callado. Y el que le pedía que lo esperara había estado en la cocina de Tomás antes que ella y se lo había guardado. Apagó la pantalla y metió el teléfono en la bolsa de nailon.
 
-Sacó la planilla y la alumbró con la linterna, bajo, contra el pecho. La cuenta la había escrito esa mañana en la mesa de la cocina, con la cifra del pie en un círculo. Lo que había costado Capilla, más caro acá porque el campo era más fuerte, y dividido por diez, le daba dos horas. El diez lo ponían los once minutos de Tomás a dos kilómetros: el núcleo estaba tan despierto como la piedra de Capilla. El divisor no lo había medido nadie. La leyó una vez y no la rehízo. Julián había estado solo, a cuatro bajo cero, y en horas. Ella iba a estar fuera del agua, y con alguien.
+Sacó la planilla y la alumbró con la linterna, bajo, contra el pecho. La cuenta la había escrito esa mañana en la mesa de la cocina, con la cifra del pie en un círculo. Lo que había costado Capilla, más caro acá porque la Anomalía era menos profunda, y dividido por diez, le daba dos horas. El diez lo ponían los once minutos de Tomás a dos kilómetros: el núcleo estaba tan despierto como la piedra de Capilla. El divisor no lo había medido nadie. La leyó una vez y no la rehízo. Julián había estado solo, a cuatro bajo cero, y en horas. Ella iba a estar fuera del agua, y con alguien.
 
 Se la pasó a Tomás por encima del hombro. Él la tuvo un momento lejos de la cara, de espaldas a ella.
 
@@ -58,15 +58,15 @@ Después sacó el reloj de su padre y lo abrió. Lucía puso el cronómetro al l
 
 * * *
 
-El túnel tenía el ancho de sus hombros, y a los tres pasos el agua le llegó a las rodillas. Primero dolió. Después quemó, y después las piernas dejaron de avisarle nada. Iba con la linterna entre los dientes, y la bolsa y la manta enrollada en alto, una en cada mano. Más adelante el techo subía y el aire dejaba de moverse.
+El túnel tenía el ancho de sus hombros, y a los tres pasos el agua le llegó a las rodillas. Primero dolió. Después quemó, hasta que las piernas dejaron de avisarle nada. Iba con la linterna entre los dientes, y la bolsa y la manta enrollada en alto, una en cada mano. Más adelante el techo subía y el aire dejaba de moverse.
 
-La cámara tenía pocos metros por lado, y el vaho se le quedaba delante de la cara. Del lado del túnel el piso estaba bajo agua, quieta y negra en la luz. Al fondo había un banco de roca seco, medio metro más alto, y contra la pared del banco estaba el casco, sobre lo que quedaba de un cajón. Era gris, mate, más largo que un hombre acostado. Lucía no le encontró la junta, aunque se la buscó con la luz, por costumbre.
+La cámara tenía pocos metros por lado, y el vaho se le quedaba delante de la cara. Del lado del túnel el piso estaba bajo agua, quieta y negra en la luz. Al fondo, la roca subía en gradas hasta un banco seco, más alto que ella, y contra la pared del banco estaba el casco, sobre lo que quedaba de un cajón. Era gris, mate, más largo que un hombre acostado. Lucía no le encontró la junta, aunque se la buscó con la luz, por costumbre.
 
 El cajón se había abierto en tablas sueltas. Encima tenía una lona podrida y un fleje oxidado, y en una tabla del costado seguía entero un rótulo de plantilla. Lo leyó letra por letra: «Muestras de mineral. Yacimiento Huemul (Mendoza)».
 
 Al pie del casco, sobre el banco, había un hombre sentado contra la madera. Quedaban las botas, una tela oscura sobre las rodillas y la cabeza caída hacia un hombro. Era el recostado. El otro estaba abajo, al pie del banco, en el agua baja, frente al medio del cajón. Lo que el sobretodo de cuero no le tapaba tenía el gris de una cera vieja, y por una manga le salían los huesos de una mano.
 
-Salió del agua por el lado opuesto al recostado y subió al banco. Se escurrió el pantalón con las dos manos, lo que pudo, y vació las botas. Una gotera daba en el borde del banco, al lado de una piedra con una veta blanca, y la alumbró.
+Salió del agua por el lado opuesto al recostado, tiró arriba la bolsa y la manta y subió al banco por las gradas. Se escurrió el pantalón con las dos manos, lo que pudo, y vació las botas. Un palmo abajo del borde, la roca tenía una raya clara, pareja de punta a punta: hasta ahí había llegado el agua algún año. Una gotera daba en el borde del banco, al lado de una piedra con una veta blanca, y la alumbró.
 
 Sacó el termómetro, estiró el brazo y apoyó la sonda en el metal. Con la otra mano apretó el cronómetro. La cifra subió por encima de la del aire. Leyó la cifra en voz alta, hacia el túnel, para que la oyera Tomás, como leía el número de un precinto.
 
@@ -76,19 +76,17 @@ Una mano le apretaba el hombro. Tomás estaba en el banco, al lado de ella, con 
 
 —La luz se quedó quieta en la piedra —dijo—. Desde afuera se veía. La sacudí y nada.
 
-Lucía se sacó la linterna de la boca.
-
-—Recién leí el termómetro.
+—Recién leí el termómetro —dijo Lucía, con la linterna ya en la mano.
 
 —Doce minutos, señora. Desde que usted dijo el número. Yo miré el reloj.
 
 —Eso no puede ser.
 
-Tomás no le discutió. Lucía miró el cronómetro, que había apretado al apoyar la sonda: decía lo mismo que él, con los segundos. Ella no había tocado nada.
+Tomás no le discutió. Ella no había tocado nada. Lucía miró el cronómetro, que había apretado al apoyar la sonda: decía lo mismo que él, con los segundos.
 
-La mano de Tomás seguía en el hombro. Cuando ella se movió, tardó en irse. Él bajó del banco y se fue por el agua hacia el túnel, de espaldas al casco. Desde el agua, sin darse vuelta, dijo que a la hora volvía.
+La mano de Tomás seguía en el hombro. Cuando ella se movió, tardó en irse. Él bajó del banco por las gradas, de a una, y se fue por el agua hacia el túnel, de espaldas al casco. Desde el agua, sin darse vuelta, dijo que a la hora volvía.
 
-Lucía sacó la planilla y anotó la hora. La hora de Tomás la dejó como estaba. Guardó la hoja en la bolsa y puso la bolsa en el banco, lejos del agua.
+Lucía sacó la planilla y anotó la hora, sin tocar la que le había dado a Tomás. Guardó la hoja en la bolsa y puso la bolsa en el banco, lejos del agua.
 
 Apoyó la palma desnuda en el casco. Estaba liso, sin poro.
 
@@ -108,15 +106,13 @@ Lucía conoce esa voz. Es la del oficial de la mesa con sol, la de «Usted estab
 
 Al fondo de todos, una muchacha rapada dice nombres y no para. Le cuelga del cuello, de un hilo, un cartón con un número pintado: «17».
 
-Llega un oficial joven. Lucía no le ve la cara ni un gesto que pueda guardar: ve una mano desnuda y el uniforme, que fecha en los ochenta por el ancho de las solapas. Toca el casco. Con la palma todavía apoyada, dice en voz alta, hacia alguien que no está en la luz:
+Llega un oficial joven. De él, Lucía alcanza a ver una mano desnuda y el uniforme, que fecha en los ochenta por el ancho de las solapas. Toca el casco. Con la palma todavía apoyada, dice en voz alta, hacia alguien que no está en la luz:
 
-—Ya está.
-
-Es una voz pareja, educada, que baja al final.
+—Ya está —en una voz pareja, educada, que baja al final.
 
 Lucía buscó entre las manos la de Osvaldo, la que le había firmado las dos tesis. La conocía de memoria, con la birome roja entre los dedos. Faltaba.
 
-Veinte años trabajando con instrumentos, y todos tenían un cero: se medía el blanco, se restaba y se empezaba de nuevo. Este no tenía cero.
+En veinte años de instrumentos les había medido el blanco a todos para restarlo, y a este le faltaba el cero.
 
 Buscó el principio de la escala. Empezaba antes que ella y seguía después, y en algún renglón del medio estaba su padre.
 
