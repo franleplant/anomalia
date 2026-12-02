@@ -1,177 +1,222 @@
 # Estado de los hilos después de cap-99
 
-Foto del estado del libro **después de cap-99** («Cien años», epílogo; escena 1, Abigail, en Keetmanshoop, una tarde de noviembre de 2026; escena 2, Lucía, en Los Tilos, el martes 2 de marzo de 2027), sobre el texto cerrado en `capitulos/cap-99.md` (**v20**, igual a `borradores/epilogo/cap-99-v20.md`; `cap-99-v20-mecanico.md`, CORREGIR 0: el pendiente de `cap-99-v14-mecanico.md` en `informes/pendientes.md` queda atendido). **Recierre de la beta (2026-11-24)**: v15 a v20 son correcciones sin juez sobre v14 (v15: salen ‹Miraba la puerta detrás de ella.›, ‹miró a Abigail desde abajo›, ‹y miraba la puerta› y ‹Puso el dedo en el renglón:›, que pasa a «El renglón era este:»; v19: «En octubre se detuvo un segundo y pasó la hoja.»; v16, v17, v18 y v20, forma). Ninguna ancla del ledger cambia. Última revisión de continuidad: `borradores/epilogo/cap-99-v15-continuidad.md` (BLOQUEANTES: 0, AJUSTA: 2). **Recierre de la alfa (2026-11-24)**: v9 aplica el ítem 40 de `informes/plan-revision.md` (sale el andamio del grado, la cuenta de R20, «Entonces allá» y la hipótesis de R7; la nota de Windhoek traduce solo lo ya dicho en página); v11 y v13 son correcciones sin juez (miradas de pausa; ‹miraba la puerta› una vez menos). Revisión de continuidad de esa vuelta: `borradores/epilogo/cap-99-v9-continuidad.md` (BLOQUEANTES: 0, AJUSTA: 3). Fechas en página: «la luz blanca de las tres de la tarde» (escena 1, sin día ni pueblo; la ficha dice sábado 14/11 en Keetmanshoop), «en diciembre», «al calor del último martes de la temporada», «a las cinco menos cuarto», «2/3, 17.20». Cap-99 es el último capítulo en orden de lectura y está cerrado: esta foto se copia a `escaleta/estado-hilos.md`. Es la foto del final del libro.
+*Cien años*, epílogo. Recierre de la beta sobre el texto canónico, idéntico a `borradores/epilogo/cap-99-v24.md`. Abigail es el punto de vista de la primera escena, en la galería de su abuela a las tres de la tarde de noviembre de 2026. Keetmanshoop y el día exacto los fija la ficha. Lucía lleva la segunda escena, en Los Tilos, el martes 2 de marzo de 2027. Abigail llega a las 16.45 y Rosa fecha el nombre a las 17.20.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | **Cerrado sin uso**: nadie lo toca con la piel. La astilla, en el pañuelo anudado de la caleta, en el bolsillo de Lucía, tibia (R13, R15, R16). R7 en una oración: «En esa sala la única que tenía con qué era ella.» El núcleo no se nombra. R8 solo como dato de prensa que leyó Abigail («fuera de la Anomalía, el objeto se duerme»), sin uso. Sin regla nueva (Primera Ley intacta) | 0 |
-| H-02 La bitácora | Cerrado (sin toque) | — |
+| H-01 El objeto y sus reglas | La astilla sigue tibia dentro del pañuelo anudado, en el bolsillo de Lucía. La mano queda sobre la tela. Cero contacto de piel, uso o tiempo perdido. La regla de que el objeto duerme fuera de la Anomalía aparece en el correo, tomada de la resolución que cita la planilla | 0 (cierre) |
+| H-02 La bitácora | Investigación cerrada, sin mención nueva | 3 |
 | H-03 El topo | Cerrado | — |
-| H-04 La galería y Tomás | Cerrado | — |
-| H-05 La Custodia y la extracción | Cerrado (sin toque) | — |
-| H-06 Wade Meridian | Cerrado (sin toque) | — |
-| H-07 El Umbral | Cerrado; eco: el testimonio de la peregrina, en un diario de Windhoek | — |
+| H-04 La galería y Tomás | El registro de Tomás quedó dictado en cap-38. La excavación sigue aplazada por la crecida | 1 |
+| H-05 La Custodia y la extracción | La operación terminó con las detenciones. Sigue la atribución que Pedro se guardó en cap-38 | 3 (sin acción nueva, cierre) |
+| H-06 Wade Meridian | Cerrado. La suspensión de la audiencia por el pedido estadounidense queda como en cap-38 | — |
+| H-07 El Umbral | Disuelto en cap-38. En el epílogo llega a Windhoek el testimonio de una peregrina | 0 (eco) |
 | H-08 La cortina de Hitler | Cerrado | — |
-| H-09 Raúl y 2003 | Cerrado | — |
-| H-10 Pedro y la Armada | Cerrado (sin toque; nadie dice destitución) | — |
-| H-11 La Anomalía | Cerrado en cap-37; en cap-99 solo la nota técnica de Gastón que leyó Abigail («una caída del campo a las dos y catorce del 23 de julio, sin correlato regional») y la resolución de la jueza. El lóbulo africano no vuelve (sale en el recierre) | — |
-| H-12 Hanna y los nombres | Cerrado (sin nombrar) | — |
-| H-13 La ley | **Abierta a propósito**: la causa sigue («¿El juzgado te dejó venir?», «Lo que no puedo es salir del país.»), sin resultado inventado. Quién se queda con el núcleo ya no se plantea en el epílogo: queda abierta desde cap-38 (AJUSTA A-1 de v9; `historia-secreta.md` §5, punto 6, sin alinear todavía) | 0 |
-| H-14 La mujer de la bahía | **Se cierra (RV-11 entera)**: el nombre tiene familia, grafía y fecha; Javier lo dice; Abigail lo escribe en el cuaderno de Rosa; Lucía confiesa Vogel y las SS. Queda abierta, sin ID, la cara | — |
-| H-15 La guardia | Cerrado; eco: «Sin novedad, señor»; Javier sigue con la cabeza al enfermero de los remedios (sin venia en página). La guardia ante la puerta salió en v15 (A-1 de v15) | — |
-| H-16 Los epígrafes | `epigrafes/parte-5.md` escrito (el de cap-99: el registro de la sesión de septiembre). En página, el registro de Lucía de octubre: «26°38′S 15°09′E. 1906. Un nombre» | — |
+| H-09 Raúl y 2003 | Cerrado en cap-37 | — |
+| H-10 Pedro y la Armada | Arco cerrado en cap-38. Las actuaciones siguen fuera de página | 2 |
+| H-11 La Anomalía | Abigail cita la caída local del campo del 23 de julio y la resolución de la jueza. El lóbulo africano queda como en cap-37 | 0 (eco) |
+| H-12 Hanna y los nombres | Cerrado en cap-38. Los 211 nombres entraron en la causa con el cuaderno de Nadia. El epígrafe de cap-99 confirma el registro | — |
+| H-13 La ley | Lucía puede viajar dentro del país y sigue impedida de salir. La causa queda abierta. El destino del núcleo sigue en suspenso desde cap-38 | 0 |
+| H-14 La mujer de la bahía | Se paga RV-11. Javier dice el nombre que guarda la familia de Abigail. Ella lo escribe, Rosa lo fecha y Lucía identifica al chico como Vogel. La pregunta por la cara queda abierta | 0 (cierre) |
+| H-15 La guardia | Cerrado en cap-38. En el cumpleaños Javier dice «Sin novedad, señor» y sigue con la cabeza al enfermero hasta la puerta | 0 (eco) |
+| H-16 Los epígrafes | Cierra el registro de la sesión de septiembre en el epígrafe de cap-99. En página, el registro de Lucía recoge «26°38′S 15°09′E. 1906. Un nombre» | 0 (cierre) |
 
 ## Facciones
 
-| facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
+| facción | qué hizo según el texto | qué tendría que estar haciendo entre bambalinas | capítulos sin acción |
 |---|---|---|---|
-| La Custodia | Nada | cerrada | — |
-| Wade Meridian | Nada | cerrada | — |
-| Estados Unidos (embajada) | Nada en página | el reclamo sigue fuera de página; el libro no lo contesta | — (cierre) |
-| Comunidad del Umbral | Solo el testimonio de la peregrina | disuelta | — |
-| CNEA (Gerencia) | Nada | cerrada | — |
-| La justicia y la fiscalía | Presente solo por la causa abierta, el país que Lucía no puede dejar y la resolución que leyó Abigail | sin resultado en el libro | — |
-| Prensa | La nota de Malena viaja a Windhoek; Malena trae a Abigail y traduce | cerrada | — |
-| Namibia (sin facción en la biblia) | Solo «La asociación dice que es de cuatro familias»; sale el reclamo («ya hay quien pregunta») | no reclama nada en página | — |
-| La Armada | Nada | fuera de página | — |
+| La Custodia | Sin intervención nueva | Operación cerrada con las detenciones | 3 (umbral de alerta, operación cerrada) |
+| Wade Meridian y Fundación Pfister | Sin intervención | Hollis detenido. Continúa el estado de cap-38 | — (cerrada) |
+| Estados Unidos (embajada) | Sin intervención | El pedido sigue en suspenso mientras dure la causa | 1 |
+| Comunidad del Umbral | Circula el testimonio de una exintegrante | Disuelta tras los dictados | — (cerrada) |
+| Iriarte y la televisión | Sin intervención | La cortina ya cumplió su función | — (cerrada) |
+| CNEA (Gerencia) | Sin intervención | Continúa la situación de Lucía fuera del Centro | 2 |
+| Justicia federal y fiscalía | La resolución que lee Abigail cita la planilla. Lucía confirma la restricción de salida | Tramitar la causa y evaluar la situación de Pedro y Malena | 1 (sin actuación nueva) |
+| Prefectura | Sin intervención | El depósito sigue a disposición del juzgado | 1 |
+| Policía y Gendarmería | Sin intervención | Las diligencias quedan en manos de la justicia | 1 |
+| Prensa | El diario de Windhoek levanta los testimonios de Malena. Malena escribe a Abigail en diciembre y traduce en la fiesta con la grabación apagada al recibir a Lucía | Siguen circulando los testimonios ya publicados | 0 |
+| La Armada | Sin intervención | Actuaciones fuera de página | 3 (alerta, actuaciones abiertas) |
+| Asociación de memoria en Namibia | Abigail dice que la asociación atribuye el testimonio a cuatro familias | La búsqueda familiar continúa por Abigail | 0 (mención) |
 
 ## Arcos
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Lucía Etchart | **Cierra**: deja de callar lo que vio y lo que sabía desde octubre; acerca la llamada a la silla («Acá.»); ante la pregunta de la cara no contesta y no desata el pañuelo | Cerrado: la tentación queda en la mano |
-| Pedro Freire | **Cierra**: los cien años de su padre; paga de pie; da el sí con «—Tráigalo, Rosa.» (réplica sin atribución, por el usted suya); mira a Lucía «como en la cabaña antes de cada sesión» | Cerrado |
-| Malena Freire | El puente: le escribió a Abigail sin permiso y lo confiesa; traduce, y deja de traducir cuando Lucía ya entendió | Cerrada |
-| Javier Freire | **Cierra**: dice el nombre al oír los chasquidos del altavoz, «con la cuchara quieta en el plato», a cien años; ya no mira a Abigail ni la puerta en página (A-1 de v15) | Cerrado |
-| Rosa Benítez | **Cierra**: trae el cuaderno, presta la birome verde, «Eso es lo que dice.», anota la hora | Cerrada (R-16) |
-| Abigail Boois | Recibe el nombre; cumple las dos condiciones de la abuela; lo escribe ella; pregunta por la cara y no tiene respuesta | Cerrada en la pregunta |
-| la abuela de Abigail | Pasa el nombre; oye a Javier; «Dice que lo escriba yo»; corta primero | Cerrada |
+| Lucía Etchart | Acerca la llamada a Javier y dice lo que oyó y lo que sabe desde octubre. Reconoce en inglés que sabía del correo de noviembre. Guarda silencio ante la pregunta por la cara, con el pañuelo anudado todavía en el bolsillo | Cierre de su silencio sobre Vogel y de la sesión de septiembre. La última imagen deja pendiente su decisión sobre la astilla |
+| Pedro Freire | Paga febrero de pie, lee el recibo y sopla la vela de Javier. Asiente a Rosa y le pide el cuaderno. Al final está pendiente de Lucía | Cierre de su responsabilidad por el padre y de su decisión sobre el cuaderno |
+| Javier Freire | Cumple cien años, llama cabo a Pedro y dice el nombre al oír los chasquidos de la llamada. Al final mira la puerta por donde salió el enfermero | Cierre como testigo |
+| Rosa Benítez | Trae el cuaderno de 2026 con permiso de Pedro, presta la birome, reconoce lo que dice Javier y fecha el nombre | Cierre de R-16 y del registro que abrió en cap-02 |
+| Malena Freire | Le cuenta a Lucía que escribió en diciembre, traduce los testimonios en la mesa y se interrumpe cuando Lucía entiende la pregunta | Cierre como vínculo entre Abigail y Los Tilos |
+| Abigail Boois | Recibe el nombre, lo guarda en el correo, llama a su abuela y lo escribe con su permiso. Pide ver la cara | Cierra la búsqueda del nombre. La cara queda fuera del alcance de este capítulo |
+| la abuela de Abigail | Pasa el nombre a la nieta que se fue, escucha a Javier y decide que Abigail lo escriba. Corta primero | Cierre de la transmisión |
+| Nadia, Susana, Gastón, Ismael y el oficial del parte | Sus arcos cierran en cap-38. De Gastón llega su nota técnica | Cierres ya cumplidos |
+| La jueza | Vuelve por la resolución que Abigail leyó | La causa sigue abierta |
 
 ## Lo que el lector ya vio de la historia secreta
 
-- Todo lo de las fotos de cap-00 a cap-38.
-- **RV-11 entera (HS-02)**: la palabra de Javier es el nombre de una mujer que en 1906 sacaron de la isla para trabajar en la casa de un oficial alemán frente a la bahía; cuidaba al chico; la devolvieron a la isla y murió ahí. Su familia guardó el nombre por boca de la hermana chica que salió viva, una mujer por generación; no tiene la cara. El chico era Vogel, después oficial de las SS (solo «Vogel» en página). Javier la llamaba así de noche desde antes de toda publicación (el cuaderno, 28/3/2026).
-- **HS-17, «Lo que vuelve en Javier»**: la palabra es memoria, no eco (implícito: nadie la explica).
-- Lo que el lector **no** vio: la cara de la mujer; el nombre transcripto; quién se queda con el núcleo.
+- En 1906 sacaron a la mujer de la isla para trabajar en la casa de un oficial alemán frente a la bahía. Cuidaba al chico de la casa. La devolvieron a la isla y murió allí. La hermana menor sobrevivió y transmitió lo ocurrido. Una mujer de cada generación guardó el nombre.
+- La palabra de Javier es ese nombre. Rosa ya había anotado la entonación y la repetición la madrugada del 28 de marzo de 2026. La abuela lo reconoce por teléfono y Abigail lo escribe en el cuaderno de Los Tilos. La narración describe dos signos y deja el nombre fuera de página.
+- Lucía ubica la casa en Lüderitzbucht e identifica a Vogel como el chico que llamaba a la mujer. Dice que después fue oficial de las SS. La identificación con el uniforme de la ronda queda implícita. La cara no aparece.
 
 ## Curva de tensión
 
-| cap | tensión (1-10) | pico | nota |
-|---|---|---|---|
-| cap-00 a cap-37 | — | — | ver fotos anteriores |
-| cap-38 | 6 → 7 → 4 → 3 → 2 | «Sabíamos que esta noche estaba él.» | la caída |
-| cap-99 | 3 → 2 → 5 → 7 → 5 | Javier dice el nombre por el altavoz; «¿Alguien le puede ver la cara?» | epílogo: respiro largo (la fiesta), suba corta, la pregunta sin respuesta y el cierre en imagen |
+| cap | tensión (1-10) |
+|---|---|
+| cap-00 | 7 |
+| cap-01 | 5 |
+| cap-02 | 6 |
+| cap-03 | 5 |
+| cap-04 | 6 |
+| cap-05 | 7 |
+| cap-06 | 5 |
+| cap-07 | 8 |
+| cap-08 | 5 |
+| cap-09 | 6 |
+| cap-10 | 8 |
+| cap-11 | 6 |
+| cap-12 | 6 |
+| cap-13 | 9 |
+| cap-14 | 5 |
+| cap-15 | 7 |
+| cap-16 | 6 |
+| cap-17 | 7 |
+| cap-18 | 7 |
+| cap-19 | 9 |
+| cap-20 | 7 |
+| cap-21 | 8 |
+| cap-22 | 10 |
+| cap-23 | 6 |
+| cap-24 | 6 |
+| cap-25 | 8 |
+| cap-26 | 9 |
+| cap-27 | 7 |
+| cap-28 | 8 |
+| cap-29 | 6 |
+| cap-30 | 8 |
+| cap-31 | 6 |
+| cap-32 | 9 |
+| cap-33 | 8 → 9 |
+| cap-34 | 10 → 5 |
+| cap-35 | 4 → 6 → 3 → 5 → 7 → 7 |
+| cap-37 | 3 → 5 → 6 → 8 → 9 |
+| cap-38 | 6 → 7 → 4 → 3 → 2 |
+| cap-99 | 3 → 2 → 5 → 7 → 5 |
+
+La fiesta da el último respiro. La tensión sube con el nombre en el altavoz y llega al pico en «¿Alguien le puede ver la cara?». Cierra con la mano sobre la astilla.
 
 ## Voces
 
-Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-38 siguen en sus fotos.
+Las voces de origen están en `biblia/personajes.md`. Las muestras previas conservan su ID en las fotos correspondientes.
 
-- **Abigail** (cap-99, nueva en página): «—La asociación dice que es de cuatro familias —dijo Abigail—. Cuatro abuelas que cantaban.» / «—Le pregunté si lo había dicho ella —dijo Abigail en inglés—. Dice que no.» / «—¿Alguien le puede ver la cara?» Coincide con la de origen: el inglés de los informes, sin adorno.
-- **La abuela de Abigail** (cap-99, nueva): «—Más atrás —dijo la abuela—. Con la lengua, no con los dientes. Parecés de Windhoek.» / «—Vos también lo decís mal. Y yo sé que es el mismo.»
-- **Lucía** (cap-99): «—Para venir no tengo que pedir.» / «—Acá.» / «—Lo sé desde octubre —dijo Lucía.» Coincide: seca, la medida.
-- **Pedro** (cap-99): «—Mar del Plata, por ahora, es el país.» / «—Tráigalo, Rosa.» Coincide: el humor por lo bajo; el usted a Rosa.
-- **Malena** (cap-99): «—Le escribí a la namibia en diciembre —dijo Malena, bajo—. Que vos la oíste.» / «—Dale, pa, que se derrite.» Coincide.
-- **Javier** (cap-99): «—Sin novedad, señor —dijo Javier.» / «—Cabo. La torta.» Coincide: el marinero; «Cabo» a Pedro, sin duda («—Ya va, papá.»).
-- **Rosa** (cap-99): «—Hoy no, mi hijo.» / «—Eso —dijo—. Eso es lo que dice.» Coincide («mi hijo»).
-- **La recepcionista** (cap-99): «—Don Pedro —dijo la recepcionista desde el mostrador del pasillo—. Ya que está. Lo de febrero.» Coincide con cap-24 («Lo de junio, don Pedro.»).
+- **Abigail (cap-99).** «—Le pregunté si lo había dicho ella —dijo Abigail en inglés—. Dice que no.» / «—*I wrote in November* —dijo Abigail.» Mantiene la precisión y la economía de su voz de origen.
+- **La abuela de Abigail (cap-99).** «—Más atrás —dijo la abuela—. Con la lengua, no con los dientes. Parecés de Windhoek.» / «—Vos también lo decís mal. Y yo sé que es el mismo.»
+- **Lucía (cap-99).** «—Acá.» / «—*I know* —dijo Lucía, en inglés, antes que Malena.» La sequedad de su voz se sostiene también en inglés.
+- **Pedro (cap-99).** «—Mar del Plata, por ahora, es el país.» / «—Tráigalo, Rosa —dijo.» Conserva el humor bajo y el trato de usted.
+- **Malena (cap-99).** «—Le escribí a la namibia en diciembre —dijo Malena, bajo—. Que vos la oíste.» / «—Dale, pa, que se derrite.»
+- **Javier (cap-99).** «—Sin novedad, señor —dijo Javier.» / «—Cabo. La torta.» Conserva las fórmulas de servicio al hablar con la familia.
+- **Rosa (cap-99).** «—Hoy no, mi hijo.» / «—Eso —dijo—. Eso es lo que dice.» Conserva el modo de dirigirse a Pedro y la precisión de lo que anota.
+- **La recepcionista (cap-99).** «—Don Pedro —dijo la recepcionista desde el mostrador del pasillo—. Ya que está. Lo de febrero.» Se repite la fórmula del pedido de junio de cap-24.
 
 ## Motivos
 
 | motivo | dónde apareció | estado |
 |---|---|---|
-| testigo | Javier, el único vivo que la vio de frente; la prueba a ciegas de la abuela | **se paga** |
-| grabación | Malena con la grabación apagada | eco |
-| memoria | la hermana chica, una mujer por generación; «La cara no la tenemos»; el cuaderno de 2026 | **se paga** |
-| silencio | «No se escribe y no se manda»; Lucía que calla desde octubre y lo dice; nadie contesta la pregunta de la cara | se paga y vuelve a cargarse en la última línea |
-| guardia | «Sin novedad, señor»; Javier sigue con la cabeza al enfermero hasta la otra puerta (sin venia) | eco, cerrado |
-| relojes | «2/3, 17.20»; las horas del cuaderno; el teléfono que se recalienta | se paga |
-| manos | la derecha de Pedro «cerrada a medias»; la birome de mano en mano; la mano en el bolsillo | **decimoquinto capítulo seguido**; la foto de cap-38 pedía solo la mano sobre la tela; las otras son trama (N-8 de v5, N-2 de v9). El dedo en el renglón salió en v15 |
-| papeles | el cuaderno lleno de 2026; la nota de Windhoek; el recibo; el sobre de fotocopias sin salir del bolso | se paga |
-| comida | la torta con un cien; los dátiles; los porotos de la abuela; «Comió todo» | respiro |
+| Testigo | La peregrina, la prueba de la abuela, Javier que dice el nombre y Lucía que cuenta lo que oyó | Se paga |
+| Grabación | El teléfono de Malena empieza con la grabación apagada. El cuaderno reúne por escrito el nombre y la fecha | Eco |
+| Memoria | La hermana que sobrevivió, las mujeres que guardaron el nombre y el renglón de marzo | Se paga |
+| Silencio | El nombre queda fuera del correo. Lucía dice lo que sabía desde octubre y calla ante la pregunta por la cara | Se carga en el cierre |
+| Guardia | Javier dice «Sin novedad, señor» y sigue con la cabeza al enfermero | Eco de hospital y residencia |
+| Relojes | Las 02.14 en la nota de Gastón, las 03.40 y las 13.30 en el cuaderno, las 17.20 bajo el nombre | Se paga con la fecha del registro |
+| Manos | La derecha de Pedro cerrada a medias, Rosa que demora el préstamo de la birome, la mano de Lucía sobre el pañuelo | Motivo reiterado. Los tres gestos cumplen acciones distintas en la escena |
+| Comida | Porotos en la galería, torta con un cien, cuchara de Javier, dátiles confitados y el renglón del almuerzo | Respiro y eco del cuidado |
 
-**Lugares, detalles ya usados.**
-- Los Tilos (§7.3): la puerta; la sala común con las ventanas abiertas y la tele muda; la silla de Javier vuelta hacia la ventana del lado del mar; el mostrador del pasillo; el office; la puerta del *deck*; el radiador apagado; la guardia con el cajón de los cuadernos. El deck no se usa.
-- La galería de la abuela (Keetmanshoop en la biblia; nueva): la galería de atrás con chapa, el piso de cemento, la tierra roja del patio, el banco de la cocina (el pueblo no se nombra en página; sale el observatorio).
+- **Galería de la abuela.** Chapa que cruje, tierra roja, escalón al sol, cemento bajo la silla, plato de porotos y banco de la cocina.
+- **Los Tilos.** Puerta de entrada, sala común con tele muda y ventanas abiertas, silla del lado del mar, office, mostrador del pasillo, guardia de los cuadernos, puerta del *deck* y radiador apagado.
+- **Bahía de Lüderitzbucht e isla.** En el testimonio aparecen la niebla, la isla de piedra, la galería y el chico rubio. La abuela sitúa la casa del oficial frente a la bahía.
 
 ## Relaciones
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-01 Lucía y Pedro | **Cierre**: él la mira «como en la cabaña antes de cada sesión»; ella confiesa delante de él; la astilla que él le dio, en el bolsillo | 0 (cerrada) |
-| R-02 Pedro y Malena | Cerrada: «Dale, pa»; Malena traduce y trae a Abigail | 0 (cerrada) |
-| R-03 Pedro y Javier | **Cierre**: los cien años; «Cabo. La torta.» / «Ya va, papá.»; Pedro sopla la vela por él; el sí a Rosa | 0 (cerrada) |
-| R-16 Javier y Rosa (y Pedro) | **Cierre**: el cuaderno, la birome verde prestada, «Eso es lo que dice.», la hora debajo; Rosa se da vuelta primero («Acá estoy, mi hijo») y Javier no la mira | 0 (cerrada) |
-| Lucía y Malena (sin ID) | Malena confiesa el correo; Lucía no contesta, le da el bolso | 0 |
-| Abigail y Lucía (sin ID, nueva) | «Acá.»; la confesión; la pregunta de la cara, sin respuesta | 0 (cerrada en la pregunta) |
-| Pedro y Hollis (sin ID) | Sin beat: queda cerrada en cap-35 (la auditoría del libro lo anota) | 7 |
-| Las demás (R-04 a R-19) | Cerradas en sus fotos | — |
+| R-01 Lucía y Pedro | Ella cuenta lo que oyó delante de él. Pedro queda pendiente de ella y la astilla que le entregó sigue en el bolsillo | 0 (cierre) |
+| R-02 Pedro y Malena | Ella sostiene la torta mientras él paga, lo llama «pa» y traduce en la mesa | 0 (cierre) |
+| R-03 Pedro y Javier | Pedro sopla la vela por su padre. Javier lo llama cabo. Pedro autoriza el cuaderno | 0 (cierre) |
+| R-04 Lucía y Susana | Último eco en el hospital de cap-38 | 1 |
+| R-05 Lucía y Kreimer | Cerrada antes del epílogo | — |
+| R-06 Pedro y Olaciregui | Cerrada antes del epílogo | — |
+| R-07 Lucía y Raúl | Cerrada antes del epílogo | — |
+| R-08 Lucía y Tomás | Su último eco es el dictado de cap-38 | 1 |
+| R-09 Pedro y Tomás | Su último eco es el dictado que oye Pedro en cap-38 | 1 |
+| R-10 Tomás y Olaciregui | Cerrada antes del epílogo | — |
+| R-11 Lucía y Gastón | Último eco entre ambos en cap-38. La nota técnica se lee en Namibia | 1 |
+| R-12 Pedro y Valeria | Cerrada antes del epílogo | — |
+| R-13 Lucía y Dekker | Cerrada antes del epílogo | — |
+| R-14 Lucía y Nadia | Cerrada en cap-38 | — |
+| R-15 Lucía e Ismael | Cerrada en cap-38 | — |
+| R-16 Javier y Rosa (y Pedro) | Rosa trae el cuaderno con el asentimiento de Pedro, presta la birome y fecha el nombre | 0 (cierre) |
+| R-17 Lucía e Ibarra | Cerrada antes del epílogo | — |
+| R-18 Malena y Olaciregui | Cerrada antes del epílogo | — |
+| R-19 El oficial del parte | Cerrada en cap-38 | — |
+| Lucía y Malena | Malena reconoce el correo de diciembre. Lucía le da el bolso. En la mesa la traducción se interrumpe cuando Lucía entiende | 0 |
+| Lucía y Abigail | Abigail llama junto a Javier a pedido de Lucía. Lucía cuenta lo de Vogel y acusa recibo del correo de noviembre. Queda la pregunta por la cara | 0 |
+| Pedro y Hollis | El cierre queda en cap-35 con la detención, según la auditoría del ledger | — (cerrada) |
 
 ## Agencia
 
-Abigail **empuja** en la escena 1 (escribe a Malena, cumple las condiciones). Lucía **empuja** en la escena 2 en dos actos: el «Acá.» que acerca la llamada a Javier y la confesión que nadie le pidió. Ante la pregunta de la cara no contesta y no desata el pañuelo. Sin alerta.
+Abigail escribe desde Namibia, hace la llamada, comprueba con la abuela quién dijo el nombre y lo escribe. Lucía indica dónde hacer la llamada y decide contar lo que oyó y lo que sabe de Vogel. Pedro autoriza a Rosa a traer el cuaderno. La pregunta final queda pendiente por el silencio de Lucía. Sin alerta de agencia.
 
-## Tema: hablar o callar
+## Tema
 
-- La abuela: **calla** por escrito y **habla** de viva voz; pone a prueba a los argentinos («Lo tienen que decir ellos.»). Costo: confiar el nombre a la nieta que se fue.
-- Abigail: **calla** el nombre en el correo; lo **escribe** cuando la abuela lo permite.
-- Malena: **habló** sin permiso (el correo de diciembre) y lo confiesa.
-- Lucía: **habla** al fin lo que sabía desde octubre («Lo sé desde octubre»); ante «¿Alguien le puede ver la cara?» **calla**, sabiéndose la única con qué. Costo: la tentación queda en el bolsillo.
-- Rosa: **habla** con el cuaderno que antes tapaba; presta la birome.
-- Javier: **dice** el nombre.
-- Pedro: **habla** una vez, para dar permiso.
+- La abuela dice el nombre en privado, lo protege en el correo y autoriza la escritura al oír a Javier. Confía el nombre a la nieta que se fue.
+- Abigail acepta guardar el nombre hasta oírlo de otro. Lo escribe cuando su abuela se lo pide y pregunta en público por la cara.
+- Malena cuenta lo del correo y presta su voz a los otros al traducir. En la puerta la grabación está apagada.
+- Rosa comparte el cuaderno ante la familia y los presentes. Le cuesta entregar la birome y fija la hora cuando la recupera.
+- Pedro autoriza que el cuaderno se abra delante de Abigail. Javier pronuncia en público el nombre que Rosa había oído de noche.
+- Lucía declara lo que oyó y cuánto tiempo llevaba sabiendo lo de Vogel. Reconoce el correo de noviembre y queda expuesta su demora. Guarda silencio ante el pedido por la cara.
 
 ## Última aparición
 
-| quién / qué | última aparición |
+| quién o qué | última aparición |
 |---|---|
-| Lucía Etchart | cap-99 (sala común de Los Tilos, la mano en el bolsillo) |
-| Pedro Freire | cap-99 (en la mesa, mirándola) |
-| Malena Freire | cap-99 (traduce) |
-| Javier Freire | cap-99 (en su silla, de vuelta a la torta; «El único vivo que la había visto de frente tenía cien años.») |
-| Rosa Benítez | cap-99 (cierra el cuaderno) |
-| Abigail Boois | cap-99 (de pie al lado de la silla vacía) |
-| la abuela de Abigail | cap-99 (corta primero) |
-| la recepcionista de Los Tilos | cap-99 |
-| Gastón Quiroga | cap-99 (solo su nota técnica) |
-| la jueza | cap-99 (solo su resolución, en una nota) |
-| la peregrina joven | cap-99 (su testimonio, en el diario de Windhoek) |
-| Vogel | cap-99 (nombrado por Lucía y repetido por Abigail) |
-| Susana, Nadia, Ismael, el oficial del parte | cap-38 |
-| la astilla de Javier | cap-99 (en el pañuelo anudado, en el bolsillo de Lucía, tibia) |
-| el núcleo | cap-38 (en cap-99 no se nombra desde el recierre) |
-| el cuaderno de Rosa de 2026 | cap-99 (con el nombre escrito y «2/3, 17.20») |
-| el cuaderno de Rosa de 2027 | cap-99 (en el bolsillo del uniforme; N-5 de v5) |
-| las fotocopias del cuaderno de Rosa | cap-99 (en el sobre, en el bolso de Lucía, sin salir) |
-| Los Tilos | cap-99 |
-| Keetmanshoop | cap-99 |
+| Lucía Etchart | cap-99, en Los Tilos, mano en el bolsillo |
+| Pedro Freire | cap-99, pendiente de Lucía |
+| Malena Freire | cap-99, interrumpe la traducción de la pregunta |
+| Javier Freire | cap-99, desde la silla mira la puerta por donde se fue el enfermero |
+| Rosa Benítez | cap-99, anota las 17.20 y cierra el cuaderno |
+| Abigail Boois | cap-99, de pie junto a la silla vacía |
+| Abuela de Abigail | cap-99, corta la llamada desde su casa |
+| Recepcionista, auxiliar, enfermero y residentes | cap-99, Los Tilos |
+| Gastón y la jueza | cap-38 en persona. Cap-99 por la nota técnica y la resolución |
+| Peregrina, mujer de la galería y Vogel | cap-99 por el testimonio y por lo que dicen la abuela, Lucía y Abigail |
+| Susana, Nadia, Ismael y el oficial del parte | cap-38 |
+| Astilla y pañuelo de Javier | cap-99, en el bolsillo de Lucía, con el nudo de la caleta |
+| Núcleo, piedra de Julián, cuaderno de Nadia, planilla de Gastón y cronómetro de Raúl | cap-38 |
+| Cuaderno de Rosa de 2026 | cap-99, cerrado tras anotar el nombre y la hora |
+| Cuaderno de Rosa de 2027 y birome verde | cap-99, en el uniforme de Rosa y en sus manos, respectivamente |
+| Fotocopias del cuaderno de Rosa | cap-99, en el bolso de Lucía que tiene Malena |
+| Registro y fotocopias de Malena con el dato de Vogel | cap-99, recuerdo de octubre |
+| Los Tilos, Mar del Plata y galería de la abuela | cap-99 |
+| Caleta, hospital, San Antonio Oeste, ruta y Centro Atómico | cap-38. El nudo remite a la caleta en cap-99 |
 
-Capítulos desde el último respiro: 0 (la fiesta).
+Capítulos desde el último respiro: 0 (el cumpleaños en Los Tilos).
 
 ## Apertura y cierre
 
-- **Apertura:** en documento (la nota del diario de Windhoek, en bloques intercalados). Distinta de cap-38 (salto de tiempo).
-- **Cierre:** imagen: «Lucía tenía la mano en el bolsillo, sobre la astilla, y la astilla estaba tibia.» Igual a `final.md` §0. Distinto de cap-38 (consecuencia sin gancho).
+- **Apertura en documento.** El testimonio en inglés del diario de Windhoek se intercala con la escena de la galería. Cap-38 abre en diálogo.
+- **Cierre en imagen.** «Lucía tenía la mano en el bolsillo, sobre la astilla, y la astilla estaba tibia.»
 
-## AJUSTA (para la alfa y la gamma)
+## Ledger
 
-De `borradores/epilogo/cap-99-v1-continuidad.md`, v3 y v5 (registradas en `decisiones.md`, 2026-11-22, *cap-99 (epílogo), deriva de v1*) y de `cap-99-v9-continuidad.md` (AJUSTA 3, ninguna ROMPE). No hay capítulos después: ninguna foto posterior que corregir.
+P-009, P-010, P-011, P-045, P-046, P-056, P-070, P-097, P-133, P-194, P-206, P-506 y P-512 tienen pago o desarme en el epílogo. P-504 y P-505 tienen consecuencias, P-081 y P-509 tienen eco. P-194 cierra por decisión del 2026-11-24 con el pago documentado de febrero. El saldo de junio a agosto de 2026 queda fuera de página. P-124 y P-203 ya están pagadas antes del epílogo. La prosa de cap-99 no siembra promesas con ID.
 
-- **A-1 de v9, registrada en `decisiones.md` (2026-11-24, *cap-99 (epílogo), deriva de `cap-99-v9-continuidad.md`*).** El epílogo ya no abre quién se queda con el núcleo: salen «Entonces allá», Lüderitz más hondo, el reclamo de Namibia y la hipótesis de R7. Lo contradicen `historia-secreta.md` §5 punto 6 (‹la pregunta que abre el epílogo›), `final.md` §11 y la ficha (Objetivo, beat 11, NECESARIO 3, Reglas R7/R8). Lo pide la LC del ítem 40. Registrado; la alineación de esos tres es del arquitecto.
-- **A-2 y A-3 de v9: hechos en el recierre de la alfa sobre v14.** Ledger: P-009, P-011, P-045, P-046, P-056, P-070, P-505, P-506 y P-206 con citas de v14; P-035 deja de nombrar cap-99 en el pago (sigue PAGADA por cap-37); P-206, pago implícito («Después fue oficial de las SS.»). `quien-sabe-que.md`: la fila de Abigail sobre el testimonio sigue la nota nueva; la de Lucía en octubre, con el orden memo → registro; salen las dos filas de Lüderitz y el reclamo (Lucía, Pedro). Cronología: octubre (orden nuevo), 16:45 (sin venia), 17:20 (sin «Entonces allá»), 1944 (la unión con el uniforme, implícita). Glosario: «Keetmanshoop» y «Lüderitz» sin aparición en página.
-- **A-1 de v5 (sigue).** La fuente de octubre es «las fotocopias de Malena», no la bitácora; en página solo «Vogel». Ahora la página no dice de dónde saca Lucía el grado de SS (lo sabe; el lector lo tiene de cap-19, cap-26 y el epígrafe de cap-31).
-- **A-2 de v5 (sigue).** La cuota de febrero (P-081, P-194): Pedro paga de pie, con recibo.
-- **R7 (sigue):** «En esa sala la única que tenía con qué era ella.»
-- **«—Tráigalo, Rosa.»** queda sin atribución después de «Rosa no se movió.»; por el usted y el arco es de Pedro. Ahora es **A-2 de v15**: la ficha (beat 8, R-03) pide el permiso de Pedro en página. Sugerencia sin juez: ‹—Tráigalo, Rosa —dijo Pedro.›, o que la ficha siga a la página (arquitecto o editor-estilo).
-- **A-1 de v15 (nueva, beta).** Las tres miradas de Javier que fijan `final.md` §11 (escena 2) y la ficha (beats 6, 7, 10 y 12; R-03) ya no están en página: ni la puerta detrás de Abigail, ni la palabra dicha mirando a Abigail, ni ‹tenía cien años y mira la puerta›. No rompe ningún hecho: lo que dispara la palabra (el sonido, `lugares.md` §13) sigue legible por el orden de los párrafos. Se pierde la guardia de Javier ante la puerta. Decide el arquitecto o el editor-estilo: vuelve una mirada (la de la palabra a Abigail) o `final.md` §11 y la ficha siguen a la página.
-- **Notas que siguen en el texto cerrado** (no bloqueantes): N-3 de v5 («El único vivo que la había visto de frente», deducción de Lucía dada como hecho), N-4 (el teléfono de Abigail; la abuela en «el banco de la cocina» con Abigail en la galería), N-5 (el cuaderno de este año en el bolsillo del uniforme; cap-36 y cap-38 lo ponen en la cartera), N-7 («un signo de admiración sin el punto» se lee como ǀ y no como ǃ). N-6 de v5 («se había vivido en Lüderitz») ya no aplica: salió. N-1 de v9: la resolución de la jueza en la escena 1 queda sin uso en el capítulo.
-- **Ledger** (estado tras el recierre de la beta, v20; notas nuevas en P-010, P-056 y P-097, sin cambio de estado ni de anclas): **pagadas** P-009, P-010, P-011 (última línea), P-045, P-046, P-056, P-070, P-097, P-133 (PF-13 desarmada), P-206, P-504, P-505, P-506, P-509 y P-512; ecos en P-081 y P-194. P-035 ya no tiene consecuencia en cap-99. **Sin toque, siguen ABIERTAS**: P-124 (el equipo del bote) y P-203 (la aritmética de la rendición), para la auditoría del libro. Cap-99 no siembra nada con ID.
+## AJUSTA
+
+1. **Ficha y final.** El asentimiento de Pedro está en página. La versión cerrada incorpora el intercambio en inglés sobre noviembre y conserva la grabación apagada a la entrada. La ficha y el diseño aún describen la preparación de la traducción, el teléfono boca abajo, la afirmación de que Javier es el único vivo que vio la cara y hechos del lóbulo africano o del núcleo retirados en la alfa. Javier mira la puerta del enfermero.
+2. **Cronología.** La versión cerrada retira el mensaje del domingo sobre el apetito de Javier y la fecha en que apagaron el radiador. La abuela confirma solo que ella no pronunció el nombre por teléfono. El correo de noviembre queda fechado por la réplica de Abigail.
+3. **Glosario.** El regalo se nombra como dátiles confitados. La lengua de la llamada y la grafía del nombre siguen descritas sin transcribir el nombre.
 
 ## Para el próximo capítulo
 
-No hay próximo capítulo: cap-99 es el último en orden de lectura. Para la alfa, la beta y la gamma:
-- La pregunta de Abigail («¿Alguien le puede ver la cara?») queda sin respuesta en página, sin ID. Quién se queda con el núcleo no se plantea en el epílogo (A-1 de v9).
-- Si la nota del autor o `capitulos/personajes.md` vuelven a Namibia, que no reabran el reclamo ni Lüderitz más hondo sin decisión registrada.
-- Nadie transcribe el nombre ni le da cara, pelo o color a la mujer.
-- No repetir en la nota del autor ni en `capitulos/personajes.md` las imágenes de `resumenes/cap-99.md`.
+Cap-99 es el último capítulo en el orden de lectura. La pregunta por la cara queda abierta. La verificación cartográfica del registro de Lucía sigue consignada en `informes/pendientes.md`.

@@ -1,33 +1,21 @@
 # cap-99 — Cien años
 
-**POV:** Abigail (escena 1, noviembre de 2026); Lucía (escena 2, Los Tilos, 2/3/2027). Texto v20.
+**Punto de vista.** Abigail, noviembre de 2026. Lucía, 2 de marzo de 2027. Texto cerrado v24.
 
-## Qué pasa
-1. **La galería.** Abigail traduce a su abuela el testimonio de la peregrina. La abuela: «Ahora es tuyo». 1906, la casa del oficial frente a la bahía, el chico, la hermana chica que salió viva. Condiciones: no se escribe ni se manda; «Lo tienen que decir ellos»; llamarla. Abigail escribe a Malena sin el nombre.
-2. **Los Tilos.** Malena confiesa que le escribió a «la namibia». Torta con un cien; Pedro paga febrero de pie. Llega Abigail con dátiles; Rosa: «Hoy no, mi hijo.» Javier sigue con la cabeza al enfermero, no a ella.
-3. **El nombre.** Lucía: «Acá.» Abigail llama con altavoz junto a la silla; Javier dice la palabra. «—Tráigalo, Rosa.»: el cuaderno de 2026; Lucía lee de costado el 11/10; el 28/3, 03.40. Abigail escribe el nombre con la birome verde; Rosa: «Eso es lo que dice.», y anota «2/3, 17.20».
-4. **La cara.** Lucía confiesa: la oyó en septiembre; Lüderitzbucht; Vogel; las SS; «Lo sé desde octubre». Abigail: «¿Alguien le puede ver la cara?» Nadie contesta. La única con qué es Lucía; el nudo sigue sin desatar.
+Abigail traduce al afrikáans una nota de Windhoek que recoge el testimonio publicado por Malena. Una peregrina vio una bahía con niebla, una isla de piedra y una mujer de espaldas cantándole a un chico rubio en una casa con galería. La abuela le confía el nombre. En 1906 sacaron a la mujer de la isla para cuidar al chico en casa de un oficial alemán y la devolvieron allí, donde murió. Su hermana menor sobrevivió y lo contó. Abigail aprende a pronunciarlo y acepta llamar a su abuela cuando pueda oírlo de un testigo. Le escribe a Malena sin revelarlo.
 
-## Qué aprende cada uno
-- **Abigail:** que Javier dice el nombre; la entrada fechada; Vogel y las SS.
-- **Lucía:** la grafía; de quién es el nombre; el renglón del 11/10.
-- **Pedro, Rosa:** que la palabra es un nombre; lo que Lucía calló.
+En Los Tilos, Malena le cuenta a Lucía que en diciembre avisó a Abigail que Lucía había oído a la mujer. Javier cumple cien años. Pedro paga febrero y pide recibo. Abigail trae dátiles confitados. Lucía le indica que llame junto a Javier. Él dice el nombre al oír el altavoz y la abuela confirma que ella no lo pronunció.
 
-## Qué cambia
-El nombre sale de la familia por escrito, en el cuaderno de Rosa. PF-13 se desarma. La pregunta de la cara queda abierta; el destino del núcleo ya no se plantea.
+Pedro asiente y le pide a Rosa el cuaderno de 2026. Lucía lee de costado la entrada del 11 de octubre. Malena traduce la del 28 de marzo, que documenta que Javier decía la palabra antes de la publicación. La abuela autoriza a Abigail a escribirla. Rosa reconoce lo que Javier dice y anota fecha y hora.
 
-**Apertura:** en documento. **Cierre:** imagen. Última oración: «Lucía tenía la mano en el bolsillo, sobre la astilla, y la astilla estaba tibia.»
+Lucía cuenta que oyó a la mujer en septiembre y sitúa la casa en Lüderitzbucht. Sabe desde octubre que el chico era Vogel, luego oficial de las SS. Abigail recuerda que escribió en noviembre. Lucía contesta en inglés que lo sabe. Abigail pregunta si alguien puede verle la cara. Lucía calla, con la astilla aún envuelta.
+
+**Apertura en documento. Cierre en imagen.** «Lucía tenía la mano en el bolsillo, sobre la astilla, y la astilla estaba tibia.»
 
 ## Imágenes ya usadas: no repetir
-- El teléfono recalentado a la sombra de la silla; la chapa que cruje; las gotas en la chapa; las piedritas tiradas al patio.
-- «Parecés de Windhoek.»
-- El nombre contra el paladar al apretar «enviar».
-- La torta con un cien de crema y una vela sola.
-- El recibo leído entero.
-- Los dátiles con etiqueta de aduana.
-- «Acá.»; la silla vacía.
-- Los clics «como un contador con poca cuenta».
-- «Parecía puntuación metida donde no iba.»: admiración sin punto, dos rayas.
-- La birome verde que Rosa tarda en prestar.
-- El radiador apagado que golpea una vez.
-- El nudo de la caleta.
+
+- El teléfono sobre el cemento, las gotas en la chapa, las piedritas de los porotos.
+- El nombre contra el paladar al enviar el correo.
+- El cien de crema, los dátiles con etiqueta de aduana y el recibo leído entero.
+- Los clics de contador, los signos que parecen puntuación y la birome verde prestada.
+- La silla vacía, el golpe del radiador apagado y el nudo duro de la caleta.
