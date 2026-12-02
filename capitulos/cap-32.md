@@ -226,11 +226,11 @@ El viejo aflojó. En la segunda lancha, la mujer de los guantes se había puesto
 
 Olaciregui seguía de pie detrás de Pedro, mirando la segunda lancha. Kreimer estaba en cuclillas a su lado, con el portafolios contra el pecho.
 
-El americano tiró una tercera ráfaga, más larga, contra el tambor. El cable se cortó con un chasquido seco, el que Pedro conocía de cubierta, el de un cabo que falta en una maniobra. El chicote saltó hacia la grúa, pegó contra el brazo de acero y quedó colgando. La popa de la barcaza, sin el cable que la apretaba contra la playa, se fue con el viento. La rampa saltó de la piedra. La lancha del americano viró hacia afuera y quedó sobre lo hondo, con el motor en marcha.
+El americano tiró una tercera ráfaga, más larga, contra el tambor. El cable se cortó con un chasquido seco, el que Pedro conocía de cubierta, el de un cabo que falta en una maniobra. El chicote saltó hacia la grúa, pegó contra el brazo de acero y quedó colgando. La popa de la barcaza, sin el cable que la apretaba contra la playa, se fue con el viento. La rampa saltó de la piedra. La lancha del americano viró hacia afuera y quedó sobre lo hondo, con el motor en marcha. Con la barcaza al garete, Olaciregui ya no llegaba a hundir el casco bajo sus boyas. El americano lo quería al pie de la playa, donde había pasado su sonda.
 
 En el pie de la rampa un muchacho de buzo se levantó de entre las mantas para correr hacia el bosque, y quedó parado en la línea vacía, sin saber para qué lado. Pedro le gritó que se tirara. Lucía llegó antes: lo agarró de la manta y lo arrastró hacia los suyos, a las piedras.
 
-Detrás de Pedro hubo un ruido largo de chapa, y se dio vuelta. El casco bajaba por la rampa ladeada, por la línea que nadie había pisado, entre la gente tirada a los dos costados. Cruzó el canto rodado arrastrando piedras y entró al agua. Se paró un instante en el borde del bajo. Empezó a resbalar.
+Detrás de Pedro hubo un ruido largo de chapa, y se dio vuelta. El casco bajaba por la rampa ladeada, por la línea que Lucía acababa de despejar, entre la gente tirada a los dos costados. Cruzó el canto rodado arrastrando piedras y entró al agua. Se paró un instante en el borde del bajo. Empezó a resbalar.
 
 Pedro lo miró de frente. Era la primera vez en toda la noche. Era gris oscuro, más grande que un hombre. Dos metros más allá el agua era negra. Aquí es hondo enseguida. Si pasaba el labio, se iba al fondo que había medido el americano.
 
