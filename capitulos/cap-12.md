@@ -118,47 +118,11 @@ Copió el video a una memoria, lo borró del teléfono y de la papelera, y guard
 
 * * *
 
-Esa noche volvió a la frase de Javier: «Si buscas un hombre, no buscas una caja». Buscó en el teléfono quién en la costa decía tener una caja de 1945: un garaje de Necochea, un dueño que salía en un programa de cable y, debajo de la foto de un cajón, «Original del desembarco. Medidas reservadas». Le pidió a Pedro la cinta métrica.
+El sábado, al volver del almacén, Pedro vio a media cuadra una *pick-up* gris plomo estacionada, grande y nueva. Se detuvo en la vereda, sacó la libreta y anotó la patente.
 
-El sábado bajaron por la costa, pasaron Mar del Sur entre médanos y llegaron a Necochea al mediodía. Hugo Iriarte los esperaba en la vereda de su garaje, con el portón levantado, y le miró a Pedro los zapatos.
+A la noche, en la cocina, Pedro estaba sentado enfrente de Lucía. Ella tenía la planilla abierta sobre la mesa.
 
-—Usted es marino.
-
-—Capitán de navío, retirado.
-
-—Pase, comandante. Eligieron el día: hoy viene la prensa, una chica de Buenos Aires, de *La Sonda*.
-
-Pedro entró. Debajo de las maquetas de submarinos colgadas con tanza, en un rincón, un bote de goma gris estaba desinflado sobre una tarima, con su cartel plastificado: «Bote de goma alemán. Mar del Sud, 1945». Lucía fue hasta la tarima. En el piso del bote, debajo de la pintura, asomaban números en relieve. Pasó el dedo por encima y leyó 1982.
-
-El cajón del desembarco estaba al fondo, sobre dos caballetes. Lucía lo midió con la cinta de Pedro, de punta a punta. En la tabla de abajo tenía el sello de un corralón de Quequén. Abrió la planilla sobre la tapa y anotó: «no es: 1,40 contra ~2 m; pino; sello de corralón».
-
-Malena entró por el portón con el teléfono en alto.
-
-—Hugo, te grabo para la nota, eh. —Vio a Pedro—. Pa. ¿Bahía Blanca queda para este lado?
-
-Iriarte se plantó delante de la maqueta del U-977, entre los dos Freire.
-
-—Está en los papeles de los americanos: «Llegarán dentro de una semana». ¿Quiénes llegaban, comandante? Usted sabe quiénes. Dieciséis hombres, señorita. Se rindió en Mar del Plata con dieciséis menos. ¿Dónde los bajó? En esta costa.
-
-—19 de septiembre de 1945 —leyó Malena en la pantalla—. «El 10 de mayo, entre las 02.30 y las 03.30, en la isla de Holsenöy, cerca de Bergen, tres marineros y trece suboficiales tomaron tres de los botes grandes». Noruega, Hugo. Los agarraron los ingleses.
-
-—¡Holsenöy! ¿Me lo repite para el programa? Con la fecha.
-
-Pedro se rio, y Malena también, cada uno mirando una vitrina distinta. Iriarte se acercó a Lucía.
-
-—Usted es la de la piedra. La quiero en el programa.
-
-—No —dijo Lucía, con el teléfono de Malena encendido al lado—. Soy agrimensora.
-
-Malena bajó el teléfono, un segundo tarde. Lucía salió del garaje antes que Pedro.
-
-A media cuadra había una *pick-up* gris plomo estacionada, grande y nueva. Pedro se detuvo en la vereda, sacó la libreta y anotó la patente.
-
-A la noche, en el hotel, Lucía tenía la planilla abierta sobre la cama, en la hoja del cajón. Pedro estaba sentado en la otra.
-
-—Agrimensora —dijo.
-
-—Algo que mida. —Dio vuelta la hoja—. Lo que vi estaba en una playa. Quiero ir a esa playa.
+—Lo que vi estaba en una playa. Quiero ir a esa playa.
 
 —La de mi padre. La del recibo.
 
@@ -168,13 +132,13 @@ A la noche, en el hotel, Lucía tenía la planilla abierta sobre la cama, en la 
 
 —La defensora dice que no. Que me llaman, y que la causa duerme mientras la CNEA no la mueva.
 
-—La defensora no va a estar en el control de Viedma. —Pedro apagó el velador de su lado—. Manejo yo. En los controles, usted duerme.
+—La defensora no va a estar en el control de Viedma. —Pedro apagó la luz de la cocina—. Manejo yo. En los controles, usted duerme.
 
 —Entonces salimos temprano.
 
 * * *
 
-El domingo a las ocho la niebla tapaba la calle del hotel hasta la esquina. Pedro había bajado a cargar nafta y a pagar. Lucía, con la campera puesta, cerraba el bolso cuando sonó su teléfono. Era su madre.
+El domingo a las ocho la niebla tapaba la calle hasta la esquina. Pedro había bajado a cargar nafta. Lucía, con la campera puesta, cerraba el bolso cuando sonó su teléfono. Era su madre.
 
 —Entraron al garaje —dijo Susana—. Se llevaron los cuadernos de tu padre.
 

@@ -19,7 +19,7 @@ Ninguna.
 |---|---|---|
 | cap-00 | 25 | 2 |
 | cap-01 | 20 | 1 |
-| cap-02 | 29 | 1 |
+| cap-02 | 30 | 1 |
 | cap-03 | 20 | 2 |
 | cap-04 | 13 | 2 |
 | cap-05 | 11 | 3 |
@@ -29,7 +29,7 @@ Ninguna.
 | cap-09 | 7 | 2 |
 | cap-10 | 13 | 7 |
 | cap-11 | 11 | 3 |
-| cap-12 | 11 | 4 |
+| cap-12 | 9 | 3 |
 | cap-13 | 8 | 5 |
 | cap-14 | 6 | 2 |
 | cap-15 | 9 | 3 |
@@ -73,7 +73,7 @@ Ninguna.
 - P-013: de cap-05 a cap-19 (14 capítulos sin tocarla)
 - P-021: de cap-11 a cap-26 (15 capítulos sin tocarla)
 - P-022: de cap-01 a cap-20 (19 capítulos sin tocarla)
-- P-023: de cap-12 a cap-30 (18 capítulos sin tocarla)
+- P-023: de cap-02 a cap-30 (28 capítulos sin tocarla)
 - P-025: de cap-06 a cap-22 (16 capítulos sin tocarla)
 - P-026: de cap-00 a cap-18 (18 capítulos sin tocarla)
 - P-027: de cap-14 a cap-34 (20 capítulos sin tocarla)
@@ -153,6 +153,7 @@ Ninguna.
 - P-168: de cap-08 a cap-26 (18 capítulos sin tocarla)
 - P-170: de cap-09 a cap-29 (20 capítulos sin tocarla)
 - P-172: de cap-11 a cap-26 (15 capítulos sin tocarla)
+- P-173: de cap-02 a cap-18 (16 capítulos sin tocarla)
 - P-175: de cap-12 a cap-31 (19 capítulos sin tocarla)
 - P-178: de cap-08 a cap-26 (18 capítulos sin tocarla)
 - P-179: de cap-09 a cap-31 (22 capítulos sin tocarla)

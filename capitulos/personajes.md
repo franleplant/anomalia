@@ -41,7 +41,6 @@
 - **Caroline Pfister Wade**: presidenta de Wade Meridian Systems, una empresa de Huntsville, Alabama, y de la fundación que lleva el nombre de su abuelo.
 - **Owen Dekker**: físico de Wade Meridian; lee alemán.
 - **Glenn Hollis**: jefe de seguridad de Wade Meridian.
-- **Hugo Iriarte**: dueño de un museo casero de submarinos en Necochea.
 
 ## 1945 y 1952
 
