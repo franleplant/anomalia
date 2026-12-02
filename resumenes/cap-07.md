@@ -1,28 +1,17 @@
 # cap-07 — La faja
 
-Sobre el texto cerrado en `capitulos/cap-07.md` (v33, beta: v28 ensamblada por el juez de v26 contra v27, con las correcciones sin juez de v30 y v32; `cap-07-v33-mecanico.md`: CORREGIR 2, cerrado con pendientes; `cap-07-v28-continuidad.md`: BLOQUEANTES 0, AJUSTA 2).
+**Qué pasa.** Domingo 3 de mayo de 2026, Bariloche, desde Pedro. Al desayuno, Olaciregui pregunta por la cadera del Tito y corta tras oír lo del andador. Pedro le escribe a Malena «Bahía Blanca.», su primera mentira por escrito. Frente al Ñirihuau reconoce por la patente el sedán blanco de Piedra del Águila. Golpea el vidrio y el conductor se va. Deja el teléfono prendido. Lleva desde el viernes 24 mirando la barrera del Centro y sabe que los domingos un solo gendarme cubre la entrada y la ronda. A la merienda, Rosa le dice que Javier sigue buscando la piedra y que es el segundo domingo que falta.
 
-**Qué pasa.** Domingo 3/5/2026, Bariloche, punto de vista de Pedro. Olaciregui llama al desayuno, pregunta solo por el Tito y lo corta: «Cuidate, Pedro.» A Malena le contesta «Bahía Blanca.», su primera mentira por escrito. Enfrente del hotel, el sedán blanco de Piedra del Águila; Pedro golpea el vidrio y el muchacho arranca. Deja el teléfono prendido. Desde el viernes 24 mira la barrera cada tarde: los domingos, un solo gendarme hace la barrera y la ronda. A la merienda, Rosa: «Es el segundo domingo, mi hijo.»; él corta.
+Lucía lo hace entrar como visita. Pedro dice que ya estuvo allí de uniforme y ve un auto claro en la banquina. Mientras esperan la ronda a oscuras, Lucía pregunta por la filtración. Pedro confirma que Malena es su hija y elude lo de los portales. Lucía fotografía y corta la faja 0031 y usa su propia cuenta. La astilla está a 19,6 y la lámina de S-114 a 16,1. Ambas dan 0,731. Lucía anota la hora y toca la astilla. Cesa la vibración y, cuando levanta la mano, queda ausente. Pedro la abriga y encubre su estado ante el gendarme, que anuncia que lo asentará en el libro de novedades.
 
-A la noche, la barrera: el egreso queda en blanco. «Yo ya estuve acá. De uniforme.», con datos de más. En la banquina, un auto claro con las luces apagadas. A oscuras: «Cicatriza mejor de lo que miente.», «La de *La Sonda* es su hija.», y si Malena sacó lo de los portales; él: «Mi hija cree que estoy en Bahía Blanca.» En la sala Lucía lee «Faja 0031», le pide que se acuerde de la fecha y la corta con su usuario. Astilla 19,6; lámina 16,1; dos veces «0,731». Rompe a sabiendas el «ni la suya ni la mía» y pone la palma: la mesa se calla. Al soltar, se va. Pedro la abriga y le miente a la ronda, que lo asentará en el libro de novedades. Ella vuelve: «Dos horas y cuarenta y siete minutos.»; «al tacto: tibia»; H-9; «una chica pelada» que decía nombres. Pedro: «Ana Levín, Breslau».
+Lucía vuelve tras dos horas y cuarenta y siete minutos. Identifica la lámina con la H-9 tibia de 1953 y cuenta que vio a una chica pelada decir nombres. Ella dice «Ana Levín, Breslau.» y Pedro confirma que Javier pronuncia el nombre con la ciudad. Lucía lo anota y escribe hasta el alba.
 
-Lunes 4, sin dormir: el de la gerencia encuentra la faja cortada y llama al asesor. Al de campera roja (Gastón, sin nombre) no lo dejan entrar. El doctor de anteojos frena la entrega hasta el acta: «Dejámelo a mí.» Salen a la vista, ella del brazo; él firma el egreso. El camión de la Armada se va vacío; el de los guantes le mira el bolsillo.
+El lunes 4, a las ocho y media, el de la gerencia descubre el corte, llama al asesor e impide que Gastón entre. El asesor detiene la entrega hasta que se labre el acta. Pedro firma el egreso, identifica al acompañante para Lucía y recibe la mirada del hombre sobre el bolsillo de la astilla mientras el camión se va vacío.
 
-**Qué aprende cada uno.** Pedro: lo siguen y Olaciregui lo sabe; Lucía sospecha de Malena; la cifra; quien toca se va y no se lo despierta; lo que vio Lucía cruza con lo que dice su padre; el de la escalera venía por el lote. Lucía: Pedro le miente a su hija; su primera ausencia; quién iba en el camión. Rosa: segundo domingo sin él. El gendarme: la doctora no le contestó. Kreimer e Ibarra: Pedro está con ella.
-
-**Apertura:** en diálogo. **Cierre:** peligro, en imagen. Última oración: «Esta vez no se cuadró.»
+**Apertura:** diálogo. **Cierre:** peligro en imagen. Última oración: «Esta vez no se cuadró.»
 
 **Imágenes ya usadas: no repetir**
-- «Lo había cortado en el andador.»; el mensaje «con el punto, como mandaba los partes».
-- Golpear el vidrio «como se golpea la puerta de un camarote donde alguien se hace el dormido»; la mano levantada en medio de la calle.
-- La barrera mirada desde la banquina; el auto claro con las luces apagadas; el sobrino inventado; la campera mojada que no se saca.
-- «Y él sigue buscando la piedra con la mano.» / «Pedro la tenía en el bolsillo. Cortó.»
-- La perra ovejera; «Un curso.» / «De seguridad.» / «Ajá.»
-- «Cicatriza mejor de lo que miente.»; «Pedro cerró la mano.»
-- La sala como «un mal fondeadero, con una sola boca»; el café que tiembla en la tapa del termo; la lapicera «con la punta sobre la última letra».
-- «Acuérdese de la fecha. Se la van a preguntar.»
-- «Lo primero que va a salir es la mano de su padre»; «Sigue siendo.»; «lo que dura un relevo»; «media guardia».
-- La campera sobre los hombros con el bolsillo vacío; el picaporte que gira contra la palma.
-- El buque en la dársena de Mar del Plata; el padre del gendarme que amarraba pesqueros en Madryn; el libro de novedades.
-- El de campera roja que busca a Lucía con los ojos; el paraguas que gotea; el cuaderno abajo del pulóver.
-- La lona suelta contra los parantes de una caja vacía; «conocía un remito a cualquier distancia».
+
+- El punto del parte, la lluvia hecha hielo, los nudillos contra el vidrio.
+- El fondeadero de una sola boca, el café y la lapicera inmóviles.
+- La palma en el picaporte, el paraguas que gotea, la lona contra la caja vacía.

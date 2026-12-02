@@ -296,7 +296,7 @@
     "final": 49
    },
    "cap-07": {
-    "paso": "correcciones",
+    "paso": "hecho",
     "ganador": 34,
     "final": 36
    },
@@ -337,7 +337,8 @@
     "base": 33,
     "v1": 34,
     "modo1": 3,
-    "paso": "escritor"
+    "paso": "hecho",
+    "final": 36
    },
    "cap-12": {
     "tipo": "prosa",

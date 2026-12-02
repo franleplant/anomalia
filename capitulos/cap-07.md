@@ -2,9 +2,9 @@
 
 —¿Y el Tito? ¿Cómo anda de la cadera?
 
-Olaciregui llamó a la hora del desayuno. Pedro estaba en la mesa del fondo del comedor del Ñirihuau, la que tenía la pared atrás y la puerta adelante, con la taza a medio levantar.
+Olaciregui llamó a la hora del desayuno. Pedro estaba en la mesa del fondo del comedor del Ñirihuau, con la taza a medio levantar.
 
-—Mejor. Ya llega solo hasta la cocina, con el andador. La mujer vuelve el jueves, si la hija le larga el nieto, y mientras tanto yo le hago las compras y le…
+—Mejor. Ya llega solo hasta la cocina, con el andador.
 
 —Cuidate, Pedro.
 
@@ -20,7 +20,7 @@ Lo mandó con el punto, como mandaba los partes. Era la primera vez que le ment�
 
 Cuando salió a la puerta, la lluvia caía a chaparrones y se hacía hielo en los parabrisas. Enfrente, contra el cordón, había un sedán blanco con el motor en marcha. El viento se llevaba el humo del caño hacia el lago. Pedro sacó la libreta de tapas negras y la abrió en la página de Piedra del Águila. Era la misma patente.
 
-Cruzó la calle entre los autos. Adentro había un muchacho de civil, solo, con las dos manos en el volante. Pedro golpeó el vidrio con los nudillos, fuerte, como se golpea la puerta de un camarote donde alguien se hace el dormido. El muchacho miró hacia adelante. No bajó el vidrio. Puso el cambio y el sedán salió del cordón, llegó a la esquina y dobló hacia el oeste.
+Cruzó la calle entre los autos. Adentro había un muchacho de civil, solo, con las dos manos en el volante. Pedro golpeó el vidrio con los nudillos, fuerte. El muchacho, con la vista adelante, puso el cambio y el sedán salió del cordón, llegó a la esquina y dobló hacia el oeste.
 
 Pedro estaba en el medio de la calle con la mano levantada. Un auto le tocó bocina, y la bajó.
 
@@ -48,7 +48,7 @@ Llegaron a la barrera con la última luz. El gendarme salió de la garita con un
 
 —¿Visita?
 
-—Visita —dijo Lucía—. Conmigo.
+—Viene conmigo —dijo Lucía.
 
 —¿Motivo?
 
@@ -58,9 +58,9 @@ Llegaron a la barrera con la última luz. El gendarme salió de la garita con un
 
 —La bomba volvió el sábado. Si espero al lunes, pierdo una semana.
 
-El gendarme escribió «medición» en la columna del motivo. Le pidió el documento a Pedro. Copió el número con letra de escuela, escribió en la columna de la anfitriona el apellido de ella y dejó en blanco la del egreso. Levantó la barrera.
+El gendarme anotó a Pedro con el documento, puso a Lucía de anfitriona y dejó en blanco el egreso. Levantó la barrera.
 
-Pasaron. Contra el cielo, el cerro era una sola mancha negra. Pedro lo miró.
+Pasaron. Contra el cielo, el cerro era una sola mancha negra.
 
 —Yo ya estuve acá. De uniforme.
 
@@ -134,17 +134,13 @@ Se puso los guantes. Pedro sacó el pañuelo del bolsillo de la campera y lo abr
 
 —Sigue siendo. Le saco la grasa, nomás.
 
-Pedro esperó con ella lo que dura un relevo. Aparecieron curvas en la pantalla. Pedro no sabía leerlas. Leía la cara de ella, que se había acercado tanto a la pantalla que la luz le marcaba los pómulos. Escribió algo en el cuaderno. La lapicera temblaba sobre la hoja con la mesa.
+Pedro esperó con ella lo que dura un relevo. Aparecieron curvas en la pantalla. Lucía se acercó tanto que la luz le marcaba los pómulos. Escribió algo en el cuaderno. La lapicera temblaba sobre la hoja con la mesa.
 
-—0,731 —dijo, bajo.
-
-Tocó el teclado y la imagen cambió de piedra. Pedro vio que se le aflojaba la boca.
-
-—0,731.
+—0,731 —dijo, bajo. Tocó el teclado y la imagen cambió de piedra—. 0,731.
 
 —¿Es lo mismo?
 
-—Es lo mismo. —Lucía no levantó la vista—. La de su padre y la caja del mío. Y la astilla no la corté yo.
+—La de su padre y la caja del mío. Y la astilla no la corté yo.
 
 Anotó en el margen y buscó una foto en el teléfono. Pedro vio una hoja escrita a máquina, vieja, con números de asiento a la izquierda.
 
@@ -156,7 +152,7 @@ Abrió el equipo y sacó la placa. Con la pinza levantó la astilla y la dejó s
 
 —La mido.
 
-—Usted dijo ni la suya ni la mía.
+—Usted dijo «ni la suya ni la mía».
 
 —Y que usted mira. —Anotó la hora en el margen.
 
@@ -166,13 +162,13 @@ Lucía puso la palma desnuda sobre la astilla. La mesa se calló. La lapicera qu
 
 —¿Lucía?
 
-Tenía los ojos abiertos, puestos en la pantalla. No parpadeaba. Respiraba corto, por la nariz. Pedro la llamó por el apellido y después por el nombre. Le puso las manos en los hombros y la sacudió, primero con cuidado y después fuerte. La cabeza se le fue hacia atrás y volvió. Los ojos siguieron donde estaban.
+Tenía los ojos abiertos, puestos en la pantalla. No parpadeaba. Respiraba corto, por la nariz. Pedro la llamó por el apellido y por el nombre. Le puso las manos en los hombros y la sacudió, primero con cuidado y después fuerte. La cabeza se le fue hacia atrás y volvió. Los ojos siguieron donde estaban.
 
-La sala estaba fría. Pedro se sacó la campera, se la puso a ella sobre los hombros y le juntó los dos lados adelante. El bolsillo de adentro iba vacío: la astilla seguía en la mesa, sobre el pañuelo, a un palmo de la mano de ella.
+La sala estaba fría. Pedro se sacó la campera, se la puso a ella sobre los hombros y le juntó los dos lados adelante. El bolsillo de adentro iba vacío: la astilla seguía en la mesa, sobre el pañuelo, al alcance de la mano de ella.
 
 Sacó el teléfono. A la guardia o a una ambulancia les iba a tener que explicar la piedra de su bolsillo y la faja cortada. Lo guardó.
 
-Su padre había tenido dieciocho años en una playa de San Antonio Este, con esa piedra en algún bolsillo. Pedro nunca le había preguntado por esa noche. Tampoco sabía si alguien se había quedado al lado de ese muchacho hasta que volvió, ni cuánto había tardado en volver.
+Su padre había tenido dieciocho años en una playa de San Antonio Este, con esa piedra en algún bolsillo. Pedro no sabía si alguien se había quedado al lado de ese muchacho hasta que volvió.
 
 Faltaba la segunda ronda. Apagó la luz del techo y la lámpara de la mesa. Quedó la pantalla, que a ella le alumbraba la cara de frente. Pedro se puso de espaldas a la pared, al lado de la puerta, con la mano en el picaporte.
 
@@ -200,11 +196,11 @@ Le sirvió en la tapa. El gendarme se sentó en un banquito, al lado del equipo,
 
 —Entonces su viejo sabe más que yo.
 
-El gendarme volvió a mirar a la mujer. Ella seguía con los ojos en la pantalla.
+El gendarme volvió a mirar a la mujer.
 
 —¿La doctora se siente bien?
 
-—Está leyendo. —Pedro no se dio vuelta—. Si le habla, pierde la cuenta, y después me la hace empezar a mí.
+—Está leyendo. Si le habla, pierde la cuenta, y después me la hace empezar a mí.
 
 El gendarme se paró y dio un paso hacia ella, con la linterna en la mano. Pedro le sacó la tapa vacía de la otra.
 
@@ -214,9 +210,7 @@ El gendarme se paró y dio un paso hacia ella, con la linterna en la mano. Pedro
 
 —Ponga que la dio por terminada el capitán Freire.
 
-—Y que la doctora no me contestó. —El gendarme se colgó la linterna del cinturón.
-
-—Al salir pasen por la garita a firmar el egreso —dijo desde la puerta.
+—Y que la doctora no me contestó. —El gendarme se colgó la linterna del cinturón y habló desde la puerta—. Al salir pasen por la garita a firmar el egreso.
 
 —Pasamos.
 
@@ -232,21 +226,19 @@ Ella escribió debajo de la hora. Pedro alcanzó a leer la letra chica de ella: 
 
 —¿Adónde se fue? —Pedro no le preguntó qué era H-9. Prendió la lámpara.
 
-Lucía tardó. Tenía la mano derecha abierta sobre el cuaderno, y no la movía.
+Lucía tardó. Tenía la mano derecha abierta sobre el cuaderno.
 
-—Había una chica pelada. Decía nombres.
+—Había una chica pelada. Decía nombres. Ana Levín, Breslau.
 
-Pedro tenía la tapa del termo en la mano. Uno de esos nombres lo había leído de pie en el pasillo de Los Tilos, en la tinta verde de Rosa.
-
-—Ana Levín, Breslau.
+Pedro tenía la tapa del termo en la mano. Ese nombre lo había leído de pie en el pasillo de Los Tilos, en la tinta verde de Rosa.
 
 —Mi padre lo dice de noche, en la residencia —dijo Pedro, y ella apartó la mano del cuaderno—. Una enfermera le anota en un cuaderno todo lo que dice, y ese nombre está.
 
 —¿Así, con la ciudad?
 
-—Así.
+—Con Breslau, sí.
 
-Lucía lo escribió en el margen, debajo de «tibia». Le devolvió la campera y la astilla envuelta en el pañuelo. Abrió el cuaderno en una hoja limpia y escribió hasta que el vidrio del fondo del pasillo se puso gris.
+Lucía lo escribió en el margen. Le devolvió la campera y la astilla envuelta en el pañuelo. Abrió el cuaderno en una hoja limpia y escribió hasta que el vidrio del fondo del pasillo se puso gris.
 
 * * *
 
@@ -274,9 +266,7 @@ Entró a la sala. Pedro no pasó de la puerta. El de la gerencia dejó la carpet
 
 —Yo —dijo Lucía.
 
-—¿Por qué?
-
-—Doctora, esto tiene un acta.
+—¿Por qué? Doctora, esto tiene un acta.
 
 —Ya sé. —Cerró el cuaderno—. La firmé.
 
@@ -298,13 +288,13 @@ Diez minutos después llegó un hombre mayor, de anteojos, del lado de la escale
 
 —El camión viene de muy lejos.
 
-—Y va a volver. Con el acta, vuelve.
+—Con el acta, vuelve.
 
 —Yo tengo que dar cuenta de esto, doctor.
 
-—Dé cuenta. Diga que el asesor estaba presente y que pidió el acta.
+—Diga que el asesor estaba presente y que pidió el acta.
 
-El de la gerencia marcó. El doctor se acercó a Lucía y le puso una mano en el hombro. Pedro lo oyó igual, aunque lo dijo bajo.
+El de la gerencia marcó. El doctor se acercó a Lucía. Pedro lo oyó igual, aunque lo dijo bajo.
 
 —Dejámelo a mí.
 
@@ -314,13 +304,9 @@ Lucía se metió el cuaderno abajo del pulóver. Detrás de ellos, el de la gere
 
 Ella se levantó. Al primer paso se le fue el cuerpo para un costado. Pedro le ofreció el brazo, y ella lo tomó. Pasaron delante del hombre del paraguas, que no les dijo nada, y salieron por el pasillo.
 
-Pedro eligió la puerta del frente. Salieron del pabellón, cruzaron el estacionamiento bajo la lluvia, a la vista de todas las ventanas, y fueron caminando hasta la garita. El gendarme de la mañana era otro. Le alcanzó la planilla de la noche y le señaló el renglón.
+Pedro eligió la puerta del frente. Salieron del pabellón, cruzaron el estacionamiento bajo la lluvia, a la vista de todas las ventanas, y fueron caminando hasta la garita. El gendarme de la mañana era otro, y Pedro firmó el egreso en la planilla de la noche.
 
-—Acá dice que entró ayer.
-
-—Y salgo ahora. —Pedro firmó el egreso con el apellido entero.
-
-—No se llevan nada —le dijo a Lucía.
+—No se llevan nada —le dijo el gendarme a Lucía.
 
 —Hoy.
 
@@ -330,4 +316,4 @@ El camión terminó la maniobra frente a la garita. En la cabina, del lado del a
 
 —El del acompañante —le dijo a Lucía, bajo—. Es el de los guantes. El que me dijo capitán.
 
-Lucía miró la cabina. El hombre miraba a Pedro. El camión arrancó hacia la Bustillo. Antes de que la cabina pasara la garita, el hombre bajó la vista a la campera de Pedro, al bolsillo donde iba la astilla, y la dejó ahí. Esta vez no se cuadró.
+El hombre miraba a Pedro. El camión arrancó hacia la Bustillo. Antes de que la cabina pasara la garita, el hombre bajó la vista a la campera de Pedro, al bolsillo donde iba la astilla, y la dejó ahí. Esta vez no se cuadró.
