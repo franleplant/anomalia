@@ -27,7 +27,8 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única de
 Clima: después de la nevada del 22, frío seco; el paso Samoré cerrado por nevada el viernes 24 y el domingo 26 (HECHO, `patagonia-hoy.md`); clima medio de julio cerca de 0 °C (la prosa no da cifras).
 
 ## Extensión objetivo
-**Extensión objetivo**: 3.100 palabras
+**Extensión objetivo**: 3.500 palabras
+(Postbeta, 2026-12-02, `decisiones.md`: se acepta el largo del canónico, unas 3.500. Ninguna escena se va: cada una cierra un arco con nombre (Malena–Lucía, Lucía ante la ley, Lucía–Tomás y la Chola, Lucía–Kreimer, Pedro–Javier, Pedro ante la ley con la carbónica, Pedro–Malena en la Base); lo que excedía el reparto de abajo ya salió en la beta. El plan post-beta solo corrige (B-11, A-15, el americano sin nombre, el sumario sin la comisión de Diputados). Reemplaza la cifra de 3.100; el reparto por escena de abajo vale como proporción.)
 (Beta, 2026-11-24, lecturas completas de la verificación de la alfa: el canónico tiene 4.352. Reparto: Lucía unas 1.640 (hospital 380, galpón 520, pañuelo 70, entierro, Chola y barrera 290, Kreimer, silla vacía y «¿Pasaste por abajo?» 290, escrito 90); Pedro unas 1.460 (resolución de la Armada y escritura 80, Los Tilos 400, juzgado del jueves 13 con la carbónica 550, la Base 430). Reemplaza el reparto de abajo.)
 (Alfa, 2026-11-23, fusión con cap-36; ítem 36 del plan. Reemplaza el reparto anterior, 4.400 solo para Lucía.)
 - Lucía, unas 2.000: la sala y el galpón, 900 (Malena acusa en el pasillo; la jueza); la orilla con la Chola y la barrera en una línea, 450; Kreimer y la silla vacía, 500; el escrito, 150.

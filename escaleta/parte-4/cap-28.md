@@ -125,7 +125,7 @@ El lector aprende que Javier, en 1945, desobedeció la orden de no mirar (dicho 
 
 ## Exposición
 1. **NECESARIO:** la Custodia planea sacar el núcleo con una barcaza que tiene rampa, eslingas y malacate, por la huella y no por la playa de abajo (angosta, cae a pique, la rampa apoya mal, se ve desde enfrente), para hundirlo en lo hondo del lago; el plan no tiene fecha: espera el túnel entibado de nuevo, para fin de mes. Vía: documento (el plan de Valeria, en papel cuadriculado), en conflicto (la deserción).
-2. **NECESARIO:** el procedimiento de 1953: si el objeto queda expuesto, tres cargas en el túnel tiran la ladera sobre lo que está debajo, "con lo que haya adentro". Vía: documento (el croquis) en discusión (qué es "adentro").
+2. **NECESARIO:** el procedimiento de 1953: si el objeto queda expuesto, tres cargas en la galería (boca, túnel y cámara) tiran la ladera sobre lo que está debajo, "con lo que haya adentro". Vía: documento (el croquis) en discusión (qué es "adentro").
 3. **NECESARIO:** la jueza paraliza la obra, pone una consigna en el portón sobre la huella, ordena identificar la barcaza y fija el reconocimiento con buzos el jueves 23 a las diez (el primer día en que Prefectura tiene el pontón y los buzos), sin notificar. Vía: escena (la jueza dicta delante de ellos).
 - TEXTURA: la advertencia sobre declarar contra sí mismo; la Base a la venta en su centenario.
 
