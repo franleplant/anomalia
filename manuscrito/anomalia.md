@@ -1,4 +1,4 @@
-# Para su destrucción
+# Anomalía
 
 ---
 
@@ -9998,7 +9998,7 @@ Lucía tenía la mano en el bolsillo, sobre la astilla, y la astilla estaba tibi
 
 # Nota del autor
 
-*Para su destrucción* es una novela. Se apoya en hechos que cualquiera puede consultar, en leyendas y en invenciones nuestras. Esta nota separa las tres cosas.
+*Anomalía* es una novela. Se apoya en hechos que cualquiera puede consultar, en leyendas y en invenciones nuestras. Esta nota separa las tres cosas.
 
 ## Lo que pasó
 
