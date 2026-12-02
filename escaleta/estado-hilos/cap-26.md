@@ -1,17 +1,17 @@
 # Estado de los hilos después de cap-26
 
-Foto de La mesa larga sobre el texto cerrado v38 (gamma). POV de Lucía Etchart. Del lunes 6 de julio de 2026 por la tarde al alba del martes 7. H-41 contiene papeles. Las ausencias y sus duraciones se conocen por la bitácora.
+Foto de La mesa larga sobre la gamma revisada. POV de Lucía Etchart. Del lunes 6 de julio de 2026 por la tarde al alba del martes 7. H-41 contiene papeles. Las ausencias que se leen ocurrieron durante la travesía de 1945.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | H-41 contiene papeles. En la bitácora, mirar el cajón abierto le cuesta once minutos al marinero R. y tocar el interior cuesta horas. Lucía contrasta el efecto débil en Silesia con lo que costaba mirar frente a Brasil. La entrada sobre Lüderitzbucht le permite deducir que el objeto también muestra una memoria de quien lo tocó (R13) | 0 |
-| H-02 La bitácora | Las hojas extendidas en el paño conservan las marcas de la costura en el doblez. Dekker lee el apellido y el grado del navegante. Lucía reconoce al declarante de H-41. Dekker lee en alemán y castellano y vuelve sobre la entrada del 27 de junio a pedido de Lucía. La última hoja tiene el canto quemado y queda marcada con una tira | 0 |
+| H-01 El objeto y sus reglas | En la bitácora, mirar el cajón abierto le cuesta once minutos al marinero R. (R15). Sujetar la madera no cobra y tocar el interior cuesta horas. Lucía coteja el costo de mirar frente a Brasil con su medición en la galería. La orden de Pfister se lee como una regla sobre la atención (R16). Lüderitzbucht le permite deducir que el objeto muestra una memoria de quien lo tocó (R13) | 0 |
+| H-02 La bitácora | Las hojas extendidas en el paño conservan las marcas de la costura en el doblez. Al oír el apellido del navegante, Lucía reconoce al declarante de H-41. Dekker traduce la bitácora en la mesa y corrige *abwesend* a pedido de Lucía. Relee el asiento del 27 de junio y recupera el hilo blanco. Deja marcada la última hoja, la del canto quemado | 0 |
 | H-03 El topo | Kreimer tenía H-41 y los cuadernos de Raúl. Llama a Ernesto delante de Lucía y admite lo de 1997. Lucía oye el nombre de pila | 0 |
 | H-04 La galería y Tomás | Lucía alude a su medición a un palmo en la galería. Tomás sigue fuera de escena | 3 |
 | H-05 La Custodia y la extracción | Kreimer avisa que Lucía tiene la caja abierta. Anuncia veinte minutos. H-41 queda en su estudio con la declaración de 2003 adentro | 0 (tenue) |
-| H-06 Wade Meridian | El protocolo revela los cambios de sentido de la traducción de la empresa. Una pick-up frena y sigue. El teléfono de la empresa está en el horno apagado. Dekker cree que la visita se debe a ese teléfono | 0 |
+| H-06 Wade Meridian | Dekker explica dos decisiones de su traducción del protocolo para Wade: *Häftlinge* quedó como «personal» y la señora Wade prefirió «desmayo» para *abwesend*. Una pick-up frena y sigue. Dekker atribuye la visita al teléfono de la empresa, guardado en el horno apagado | 0 |
 | H-07 El Umbral | Sigue el descenso anunciado y el video de cap-23 | 3 |
 | H-08 La cortina de Hitler | PF-01 desarmada. Pedro coteja las carbónicas de H-41 con los avisos por día y mes y pone al frente el parte de Javier. Atribuye su letra a Zubiría, apellido que Lucía reconoce del lacre. El aviso de noviembre de 1952 llega dos días después de la noche del Brazo | 0 |
 | H-09 Raúl y 2003 | Lucía recupera los cuadernos, reconoce el informe en rojo y obtiene el sí de Kreimer. Lee la nota de octubre sobre el blanco. La copia de 2003 queda boca arriba en H-41, con la firma visible | 0 |
@@ -28,7 +28,7 @@ Foto de La mesa larga sobre el texto cerrado v38 (gamma). POV de Lucía Etchart.
 | facción | qué hizo según el texto | cronología entre bambalinas | capítulos sin actuar en escena |
 |---|---|---|---|
 | La Custodia | Kreimer llama a Ernesto de memoria y le dice que Lucía tiene la caja abierta. En el escurridor hay dos tazas lavadas y una tetera. Lucía sale con los papeles antes de que llegue nadie | Olaciregui llega a Dina Huapi y ve qué falta. Decide intentar comprar a Lucía y deja a Kreimer custodiado desde esa noche (facciones, §6.2) | 0 |
-| Wade Meridian y Fundación Pfister | La empresa conserva la traducción de Dekker. La pick-up tiene luces bajas, frena en la tranquera y sigue. Su conductor queda fuera de vista | Hollis ubica el ahumadero según la orden de Wade. El rastro del teléfono avanza en P-195, en camino al cable de P-088 | 0 |
+| Wade Meridian y Fundación Pfister | Aparece la terminología de la traducción que Dekker hizo del protocolo para la empresa. Una pick-up de conductor desconocido frena en la tranquera con las luces bajas y sigue | Hollis ubica el ahumadero según la orden de Wade. El rastro del teléfono avanza en P-195, en camino al cable de P-088 | 0 |
 | Comunidad del Umbral | Fuera de escena | Prepara el descenso anunciado. Funes se arma | 3 (**alerta**) |
 | CNEA (Gerencia) | Aparecen un informe y recuerdos del Centro | Sigue la causa con indagatoria (P-509) | 4 (**alerta**) |
 | Policía, Parques y Poder Judicial | Lucía recuerda que Susana volvió a la comisaría por los cuadernos | Sigue el trámite de la visita al lote y la declaración ante Parques | 3 (**alerta**) |
@@ -42,7 +42,7 @@ Foto de La mesa larga sobre el texto cerrado v38 (gamma). POV de Lucía Etchart.
 | Lucía Etchart | Rompe con Kreimer, recupera los papeles y elige qué dejar en H-41. Dirige la lectura, registra su deducción, establece una tregua con Pedro mediante la constancia y dispone levantar la mesa | Los cuadernos todavía no vuelven a Susana. La conversación con Pedro queda para cap-29 |
 | Pedro Freire | Proyecta la marcha hasta la hora de la segunda observación, descuenta la corriente y obtiene unas cuatro horas y media. Ordena los avisos y antepone el parte. Hace guardia. Al alba mira el borde de la constancia junto a la taza y deja ambos papeles donde están | La constancia sigue disponible para el expediente en cap-28 |
 | Osvaldo Kreimer | Protege la versión de la Marina, llama a Ernesto y cede una sílaba ante Lucía | Queda en Dina Huapi con H-41 y la declaración de 2003 antes de cap-33 y cap-35 |
-| Owen Dekker | Traduce el original, reconoce sus cambios para Wade y elige leer los doce nombres. Cree que lo rastrearon hasta el ahumadero | La lectura lo acerca a Lucía. El protocolo sigue con él |
+| Owen Dekker | Traduce la bitácora a medida que la lee. Reconoce las decisiones de su traducción del protocolo para Wade y elige leer los doce nombres. Cree que lo rastrearon hasta el ahumadero | La lectura lo acerca a Lucía. El protocolo sigue con él |
 | Gastón Quiroga | Cuida el horno, ordena el registro de Rosa y encuentra el nombre. Lucía lo libera del silencio sobre la filtración | Puede hablar de la filtración. Elige callar en la mesa |
 | Facundo Tello | Ofrece pan, pasa a la plancha cuando Gastón lo frena en el horno y prepara el desayuno. Reivindica su casa cuando Lucía le pide que se vaya | La petición abarca una semana. Su respuesta sobre el alojamiento queda pendiente |
 | Javier y Rosa | El parte y el cuaderno entran en el cotejo. Su registro conserva el sonido que Gastón liga al nombre | Siguen fuera de escena. El cuaderno reaparece por sus fotocopias |
@@ -52,6 +52,7 @@ Foto de La mesa larga sobre el texto cerrado v38 (gamma). POV de Lucía Etchart.
 
 - Kreimer llama a un hombre al que dice Ernesto. El lector puede ligarlo con el Don Ernesto de Rosa en cap-24. Lucía oye el nombre de pila. Encuentra el informe de 1997 y obtiene la admisión sobre Raúl. El cronómetro era el que su padre llevaba al mirador para medir la sombra del cerro. Cuando Kreimer entró al Centro, Raúl ya tenía la llave de la sala y dejaba que los nuevos lo vieran calibrar los sábados. La declaración de 2003 pasa de la pila a la caja con la firma a la vista.
 - Dalldorf declaró que desembarcaron carga en la costa sur y quedó un bote en tierra. La bitácora y el protocolo dejan ver el costo de mirar, los prisioneros de Pfister y la entrega de Adler al mar el 30 de junio. La misma fecha, 9.2.45, sale en la entrada del Doktor y en el renglón de la 17. Pedro compara la posición prevista con la observada a la misma hora del día siguiente, descuenta la corriente de Brasil y estima cuatro horas y media sin timón.
+- Pfister y Dalldorf usan *abwesend*. Dekker usa primero «se desmayó» al leer el asiento y restituye «Ausente» cuando Lucía le pregunta. La preferencia de Wade por «desmayo» viene de la traducción del protocolo. En esa traducción los prisioneros quedaron como «personal».
 - El pasajero dice la frase sobre buscar al hombre y la caja. El cotejo de las carbónicas con los avisos muestra el rastro de los traslados. «El aviso de noviembre de 1952 llegaba dos días después de la noche del Brazo.» El parte del periscopio pone a Javier como vigía. Pedro atribuye la letra a Zubiría y antepone el parte a los avisos. El apellido del lacre enlaza el parte con las carbónicas de MARINO. La identificación queda sugerida por los papeles.
 - El pasajero reconoce la bahía que vio el marinero T. como su lugar de nacimiento. Lucía deduce que el objeto muestra algo de la persona que lo toca. El protocolo registra la muerte de Lewin, H. y los nombres que recitaba. El tercero coincide con el nombre que Rosa escribió al oírselo a Javier.
 - La penúltima entrada ubica a un muchacho argentino con un farol metido en el agua. Lucía copia la traducción de Dekker y se la deja a Pedro. Quedan reservados el texto completo de esa entrada, la última entrada y el contenido de la declaración de 2003.
@@ -134,7 +135,7 @@ Las voces de origen están en `biblia/personajes.md`. Las muestras anteriores si
 | R-10 Tomás y Olaciregui | Sin beat en la mesa | 4 |
 | R-11 Lucía y Gastón | Ella levanta el pedido de silencio. Él le pasa el mate | 0 |
 | R-12 Pedro y Valeria | Sigue pendiente la intervención de Valeria | 6 (**alerta**, silencio declarado hasta cap-27) |
-| R-13 Lucía y Dekker | Ella pide el alemán y el castellano. Él corrige su traducción y ella escribe los datos | 0 |
+| R-13 Lucía y Dekker | Ella pide el alemán antes del castellano. Él corrige en el acto la lectura de Dalldorf y cuenta cómo había traducido el protocolo para Wade. Ella escribe los datos en su planilla | 0 |
 | R-14 Lucía y Nadia (y Julián) | Silencio declarado hasta cap-30 | 4 (declarado) |
 | R-15 Lucía e Ismael | Sigue el video | 3 |
 | R-16 Javier y Rosa (y Pedro) | Gastón lee cómo Rosa anotó el nombre que oyó de Javier. Lo encuentra en la fotocopia de marzo | 0 |
@@ -157,7 +158,7 @@ Lucía entra por su cuenta, recupera los papeles, fuerza una respuesta, fija el 
 - **Lucía** pregunta por Raúl y obtiene una admisión que le cuesta oír. Conserva la declaración de 2003 en H-41, expuesta a quienes se lleven la caja. Con Pedro usa los papeles. A Gastón le devuelve la decisión de hablar.
 - **Kreimer** ofrece el trámite y la anécdota, luego admite lo de Raúl en una sílaba. Hace la llamada delante de Lucía y le deja oír el nombre de pila.
 - **Pedro** pone en voz alta la estima y deja el cotejo y la atribución por escrito. Ante la constancia se queda callado.
-- **Dekker** se hace cargo de las palabras que acomodó para la empresa. Al leer todos los nombres convierte la corrección en un testimonio delante de la mesa.
+- **Dekker** admite cómo acomodó las palabras del protocolo para la empresa. Rectifica su lectura de *abwesend* ante Lucía y decide decir cada nombre de la lista delante de la mesa.
 - **Gastón** calla la filtración aun después de que Lucía lo libera. Elige leer la entrada donde Rosa conserva el nombre.
 - **Facundo** protesta por la casa y ofrece el desayuno cuando le piden que se vaya.
 
@@ -183,7 +184,7 @@ Lucía entra por su cuenta, recupera los papeles, fuerza una respuesta, fija el 
 | Fotocopias de Rosa | cap-26, Gastón levanta la hoja del 16 de marzo a la luz de la ventana |
 | Cronómetro de Raúl | cap-26, Lucía lo para en la 40 y lo conserva |
 | Llave de cinta verde | cap-26, puesta en la puerta de vidrio |
-| Teléfonos | cap-26, el de Dekker en el horno apagado y el fijo en lo de Kreimer. El de Lucía queda apagado en el auto según cap-25 |
+| Teléfonos | cap-26, el de la empresa de Dekker en el horno apagado y el fijo en lo de Kreimer. El de Lucía queda apagado en el auto según cap-25 |
 | Autos | cap-26, Lucía usa el de Facundo. Dekker llega en el alquilado |
 | Astilla y pañuelo de Javier | cap-19 |
 | Lámina S-114 | cap-25, evocada. En depósito judicial |

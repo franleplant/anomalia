@@ -102,7 +102,7 @@ Las entradas de junio empezaban como asientos de navegante: hora, posición, vie
 
 —¿Dice «desmayó»?
 
-—Dice *abwesend*. Ausente. Estuvo ausente. En la traducción de la empresa pusimos «desmayo». A la señora Wade, «ausente» le sonaba a palabra de espiritistas.
+—Dice *abwesend*. Ausente. Estuvo ausente. —Dekker apoyó la mano en el protocolo—. Pfister usa la misma palabra, y en mi traducción del protocolo para la empresa pusimos «desmayo». A la señora Wade, «ausente» le sonaba a palabra de espiritistas.
 
 —Ponga lo que dice.
 
