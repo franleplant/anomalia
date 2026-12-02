@@ -16,7 +16,7 @@ Generado por `herramientas/libro.py bordes`: título, primer y último párrafo 
 - cap-09: En un parte no se redondea
 - cap-10: Se procede
 - cap-11: Cumplió
-- cap-12: No la anula, la congela
+- cap-12: Ocho kilos
 - cap-13: La barranca
 - cap-14: El caballero de mayo
 - cap-15: Vos, pelá
@@ -39,10 +39,8 @@ Generado por `herramientas/libro.py bordes`: título, primer y último párrafo 
 - cap-32: La rompiente
 - cap-33: La guardia
 - cap-34: El alba
-- cap-35: Elemento secuestrado
-- cap-36: Sin novedad
 - cap-37: La puerta del pabellón
-- cap-38: La guardia de cuatro
+- cap-38: La herencia
 - cap-99: Cien años
 
 ## cap-00: Testigos
@@ -71,19 +69,23 @@ Lucía fotografió el sello antes de tocarlo. Sacó cuatro fotos con los guantes
 
 ## cap-02: La casa del Puerto
 
-Apertura: documento · cierre: narración
+Apertura: documento · cierre: narración+corta
 
 **Primer párrafo**
 
 > Residencia Los Tilos. SEGUNDO AVISO.
+>
+> Residente: Freire, Javier. Responsable: Freire, Pedro. Concepto: cuota básica + dependencia, marzo y abril.
+>
+> …de no regularizarse el saldo antes del 30 de abril, la Dirección dispondrá el alta administrativa del residente, que será entregado a su familiar responsable…
 
 **Último párrafo**
 
-Leyó la nota entera. La investigadora a cargo se llamaba Lucía Etchart.
+Se llamaba Lucía Etchart.
 
 ## cap-03: El tercer plato
 
-Apertura: diálogo · cierre: narración+corta
+Apertura: diálogo · cierre: narración
 
 **Primer párrafo**
 
@@ -91,31 +93,31 @@ Apertura: diálogo · cierre: narración+corta
 
 **Último párrafo**
 
-Sacó un pendrive del cajón de la mesada, exportó la lista de sesiones entera, desde enero, y lo guardó en el bolsillo del pantalón. Pensó en llamar a Seguridad. La sesión estaba a su nombre, con su contraseña. Seguridad le iba a preguntar dónde estaba a las tres y doce, y ella iba a contestar que en su casa, sola, durmiendo, que era lo que contestaba cualquiera. Denunciarla era pedir que abrieran un expediente con su usuario en la primera línea, con el concurso en junio. Dejó el teléfono en la mesada.
+En la pantalla, la última fila seguía ahí, con su nombre.
 
 ## cap-04: Disculpe, capitán
 
-Apertura: narración · cierre: diálogo
+Apertura: narración · cierre: diálogo+corta
 
 **Primer párrafo**
 
-El tornillo del cilindro estaba en el canto de la puerta del patio, a la altura de la cerradura, y Pedro lo atacó al amanecer con un destornillador de su abuelo, de mango de madera atado con alambre. A la primera vuelta la palma derecha, despellejada desde la madrugada, no aguantó, y el destornillador rebotó en las baldosas. Lo levantó y siguió con la izquierda, el hombro derecho pegado al cuerpo. Apoyó el pecho contra la hoja para sostenerla.
+El lunes a media mañana Pedro entró al café de los suboficiales con el hombro duro y la palma derecha despellejada. A las ocho había puesto un cilindro nuevo en la puerta del patio. El hombre había abierto con llave, y llave tenían él, Malena desde los veranos y la administración de Los Tilos, que guardaba la de su padre en un sobre con los papeles de los residentes.
 
 **Último párrafo**
 
-—Una piedra no tiene de dónde sacar calor. —Lucía bajó el termómetro con los ojos en la astilla—. Si estuvo en un auto frío, tiene que estar como el aire. La madera mojada puede dar un poco menos; tres grados y medio, no. —Volvió a apuntar y leyó el mismo número.
+—Una piedra no tiene de dónde sacar calor —dijo Lucía, y bajó el termómetro—. Si estuvo en un auto frío, tiene que estar como el aire, o un poco menos, por la madera mojada. Y está tres grados y medio arriba.
 
 ## cap-05: La física de los marcianos
 
-Apertura: narración · cierre: narración
+Apertura: narración · cierre: diálogo+pregunta
 
 **Primer párrafo**
 
-Lucía le dio diez minutos a la piedra para enfriarse.
+Lucía le dio diez minutos a la piedra, con el cronómetro de su padre corriendo en el bolsillo, hasta que dejó de sentir los dedos. Volvió a medir. La piedra no había perdido una décima.
 
 **Último párrafo**
 
-Tenía la mano en el bolsillo del pantalón, sobre el cronómetro de su padre. Detrás de ella, Kreimer volvió a subir la radio.
+—La ruta, a esta hora, es de los camiones y del viento, y en el cuarto del fondo hay una cama hecha que nadie usa desde el invierno. ¿Por qué no te quedás a dormir, y lo terminamos de hablar mañana, en el desayuno?
 
 ## cap-06: La loza buena
 
@@ -127,7 +129,7 @@ Tomás bajó la loza buena del aparador y lavó dos tazas que estaban limpias. L
 
 **Último párrafo**
 
-Fue al dormitorio. En el cajón de arriba de la cómoda, al fondo, entre los pañuelos, estaba el reloj de bolsillo de su padre, el de tapa de níquel. Puso la carta debajo y cerró el cajón.
+En el cajón de arriba de la cómoda, al fondo, entre los pañuelos, estaba el reloj de bolsillo de su padre, el de tapa de níquel. Puso la carta debajo y cerró el cajón.
 
 ## cap-07: La faja
 
@@ -139,7 +141,7 @@ Apertura: diálogo · cierre: narración+corta
 
 **Último párrafo**
 
-Lucía miró la cabina. El hombre miraba a Pedro. El camión arrancó hacia la Bustillo. Antes de que la cabina pasara la garita, el hombre bajó la vista a la campera de Pedro, al bolsillo donde iba la astilla, y la dejó ahí. Esta vez no se cuadró.
+El hombre miraba a Pedro. El camión arrancó hacia la Bustillo. Antes de que la cabina pasara la garita, el hombre bajó la vista a la campera de Pedro, al bolsillo donde iba la astilla, y la dejó ahí. Esta vez no se cuadró.
 
 ## cap-08: Lo que vio
 
@@ -159,7 +161,7 @@ Apertura: narración · cierre: documento+corta
 
 **Primer párrafo**
 
-Pedro salió a buscar leña y encontró en la huella las marcas de otro auto. Las cubiertas pisaban las de él en la nieve que la sombra de los coihues no había dejado derretir, así que eran de después. El auto había llegado hasta la tranquera, había frenado y había girado en tres tiempos, como se gira una lancha en una dársena chica, para salir de punta. Nadie había bajado: alrededor de las cubiertas la nieve estaba lisa. Por la ventana de la cocina se veía a Lucía con los guantes puestos, inclinada sobre la mesa. Pedro borró las marcas con la suela hasta la curva, cargó los troncos y entró.
+Pedro salió a buscar leña y encontró en la huella las marcas de otro auto. Las cubiertas pisaban las de él en la nieve vieja, a la sombra de los coihues. El auto había llegado hasta la tranquera, había frenado y había girado en tres tiempos, como se gira una lancha en una dársena chica, para salir de punta. Nadie había bajado: alrededor de las cubiertas la nieve estaba lisa. Por la ventana de la cocina se veía a Lucía con los guantes puestos, inclinada sobre la mesa. Pedro borró las marcas con la suela hasta la curva, cargó los troncos y entró.
 
 **Último párrafo**
 
@@ -171,11 +173,11 @@ Apertura: diálogo · cierre: narración
 
 **Primer párrafo**
 
-—…por violación de precinto, uso no autorizado de instrumental y sustracción de material sujeto a custodia —leyó el comisario desde la puerta—. ¿La doctora Etchart?
+—… por violación de precinto, uso no autorizado de instrumental y sustracción de material sujeto a custodia —leyó el comisario desde la puerta—. ¿La doctora Etchart?
 
 **Último párrafo**
 
-Tiró el bolso al asiento de atrás, con el guante en la bolsa del pan.
+Dejó el bolso en el asiento de atrás, con el guante en la bolsa del pan, y rodeó el auto por la trompa, hacia la puerta del acompañante.
 
 ## cap-11: Cumplió
 
@@ -183,13 +185,13 @@ Apertura: narración · cierre: narración
 
 **Primer párrafo**
 
-Lucía puso la astilla sobre la mesa de la sala común, envuelta en el pañuelo, porque Pedro se lo había pedido en el estacionamiento. Pedro corrió el pañuelo hasta el borde, cerca de su padre. Javier estaba de cara a la ventana, del lado del mar, que desde Los Tilos no se veía.
+Lucía puso la astilla sobre la mesa de la sala común, envuelta en el pañuelo. Pedro corrió el pañuelo hasta el borde, cerca de su padre. Javier estaba de cara a la ventana, del lado del mar, que desde Los Tilos no se veía.
 
 **Último párrafo**
 
 La ventana se apagó. Pedro quedó debajo del farol, con el teléfono en la oreja.
 
-## cap-12: No la anula, la congela
+## cap-12: Ocho kilos
 
 Apertura: diálogo · cierre: diálogo+pregunta+corta
 
@@ -211,7 +213,7 @@ La foto ocupaba la pantalla entera. Una mujer rubia, con guantes de cuero, en un
 
 **Último párrafo**
 
-—Mi padre, a los dieciocho, me miraba.
+—En el auto me preguntó —dijo—. Mi padre, a los dieciocho, me miraba.
 
 ## cap-14: El caballero de mayo
 
@@ -219,7 +221,7 @@ Apertura: narración · cierre: narración+corta
 
 **Primer párrafo**
 
-El cajón de los pañuelos había quedado entreabierto. Entre la lana blanca asomaba el reloj de bolsillo de Anselmo, con la tapa de níquel cerrada y el tiento enrollado encima, y debajo del reloj, un papel doblado en tres. En el banco de la ventana dormía la Chola, contra el vidrio empañado.
+El cajón de los pañuelos había quedado entreabierto. Adentro asomaba el reloj de bolsillo de Anselmo, el de tapa de níquel, y debajo, un papel doblado en tres. En el banco de la ventana dormía la Chola, contra el vidrio empañado.
 
 **Último párrafo**
 
@@ -255,7 +257,7 @@ Apertura: narración · cierre: narración
 
 **Primer párrafo**
 
-Lucía apoyó el dorso de la mano en el vidrio de la vitrina, lo sintió frío y corrió la puerta antes de que nadie le dijera que podía. Puso la sonda del termómetro sobre la tapa de la cajita de madera. El número empezó a subir de a décimas.
+Lucía apoyó el dorso de la mano en el vidrio de la vitrina, lo sintió frío y corrió la puerta antes de que nadie le dijera que podía. Ya había medido el aire de la sala con el termómetro de contacto que compró para el viaje. Puso la sonda sobre la tapa de la cajita de madera. El número empezó a subir de a décimas.
 
 **Último párrafo**
 
@@ -263,7 +265,7 @@ Funes vio adónde apuntaba la luz y subió el cierre.
 
 ## cap-18: Archivo Especial 45
 
-Apertura: documento · cierre: diálogo+corta
+Apertura: documento · cierre: narración
 
 **Primer párrafo**
 
@@ -271,23 +273,23 @@ Apertura: documento · cierre: diálogo+corta
 
 **Último párrafo**
 
-—Pa —dijo Malena.
+Pedro prendió la luz de la cocina y se sentó a la mesa. Con ella en el oído, abrió las fotos del sábado y las fue pasando con el pulgar, desde el parte del periscopio hasta la hoja oficio, sin cortar.
 
 ## cap-19: La ronda del solsticio
 
-Apertura: narración · cierre: narración+corta
+Apertura: narración · cierre: documento+corta
 
 **Primer párrafo**
 
-El péndulo colgaba de la soga del tendedero, en el medio del patio, y la pesa de un kilo apuntaba a la tierra sin un temblor. En la mesa de chapa, debajo, Lucía tenía desplegada la carta de Tomás Yáñez, sujeta con una piedra del patio, al lado de la planilla. El pañuelo de Javier estaba abierto junto al cronómetro.
+El péndulo colgaba de la soga del tendedero, en el medio del patio, y la pesa de un kilo apuntaba a la tierra sin un temblor. En la mesa de chapa, debajo, Lucía tenía desplegada la carta de Tomás Yáñez, sujeta con una piedra del patio, al lado de la planilla. El pañuelo de Javier estaba atado junto al cronómetro.
 
 **Último párrafo**
 
-«Voy. Sola. L. E.»
+> Voy. Sola. L. E.
 
 ## cap-20: Marino
 
-Apertura: diálogo · cierre: narración+corta
+Apertura: diálogo · cierre: narración
 
 **Primer párrafo**
 
@@ -295,7 +297,7 @@ Apertura: diálogo · cierre: narración+corta
 
 **Último párrafo**
 
-A los pocos minutos el mensaje figuró como leído. Pedro tuvo el teléfono en la mano mientras la pampa se oscurecía en la ventanilla, hasta que en el vidrio quedó el vagón iluminado y él adentro. Debajo de su mensaje no apareció nada.
+A los pocos minutos el mensaje figuró como leído. Abajo no apareció nada. Pedro buscó en la página de la aerolínea el vuelo del martes. El último del día tenía un solo lugar y aterrizaba de noche en Bariloche. Apoyó la tarjeta en la rodilla, copió el número en la pantalla y pagó.
 
 ## cap-21: La boca de agua
 
@@ -307,7 +309,7 @@ Veintisiete mañanas subió la huella a oscuras para ver pasar el colectivo de C
 
 **Último párrafo**
 
-Tomás bajó a las piedras con la linterna de mano y el reloj de su padre contra el pecho. Entró detrás de ella de espaldas a la cueva, mirando el agua.
+Tomás bajó a las piedras con la linterna de mano y el reloj de su padre contra el pecho. Le dio la espalda a la cueva, se agachó debajo de la visera y entró para atrás, mirando el agua.
 
 ## cap-22: La galería
 
@@ -315,7 +317,7 @@ Apertura: narración · cierre: narración
 
 **Primer párrafo**
 
-Debajo de la visera el agua golpeaba hueco contra la roca, y Lucía tenía en la mano un teléfono sin señal con el mensaje de Nadia abierto. Lo había leído esa tarde en el almacén de El Cruce, al lado de la heladera. Lo leyó otra vez agachada en las piedras sueltas de la boca, con la pantalla tapada con la otra mano para que la luz no saliera al lago. Tomás estaba en el umbral, de espaldas a la cueva, mirando el bote amarrado a la raíz.
+Debajo de la visera el agua golpeaba hueco contra la roca. Tomás estaba en el umbral, de espaldas a la cueva, mirando el bote amarrado a la raíz. Lucía, agachada en las piedras sueltas de la boca, sacó el teléfono del bolsillo de la campera y abrió el mensaje de Nadia, que había entrado en la ida, frente a la punta. Tapó la pantalla con la otra mano para que la luz no saliera al lago.
 
 **Último párrafo**
 
@@ -323,7 +325,7 @@ Tomás dejó de remar. Del lado de su costa, abajo del cerro, la casa ardía ent
 
 ## cap-23: El acta
 
-Apertura: diálogo · cierre: diálogo+corta
+Apertura: diálogo · cierre: narración
 
 **Primer párrafo**
 
@@ -331,7 +333,7 @@ Apertura: diálogo · cierre: diálogo+corta
 
 **Último párrafo**
 
-—Kreimer se la llevó.
+Lucía dio vuelta la planilla hasta una hoja limpia. Arriba de todo, en mayúsculas, escribió el apellido.
 
 ## cap-24: El manual
 
@@ -355,15 +357,15 @@ Apertura: documento · cierre: narración+corta
 
 ## cap-25: La cámara de frío
 
-Apertura: narración · cierre: narración
+Apertura: diálogo · cierre: narración
 
 **Primer párrafo**
 
-El auto alquilado estaba en el patio de ripio con el motor apagado y el parabrisas blanco de escarcha. Lucía lo vio desde la ventana de la cocina a las ocho, todavía de noche, con la luz de la mesada, la única que llegaba al patio. Adentro, un hombre tenía sobre las rodillas una carpeta gruesa y, encima, un cuaderno de tapa dura abierto, con la lapicera parada sobre la hoja.
+—Es muy temprano, lo sé —dijo.
 
 **Último párrafo**
 
-Pasó la costanera y salió por la 40. Sacó el llavero con la mano derecha y, sin soltar el volante con la otra, buscó con la uña la llave más chica, la de la cinta verde, la de la puerta de vidrio de atrás. Él se la había dado en el mirador, por las plantas, y por si le pasaba algo. La argolla se le resistió. La abrió con el pulgar, hizo girar la llave hasta afuera y la dejó sola en el asiento del acompañante, con la cinta suelta sobre el tapizado, y volvió a agarrar el volante. Puso quinta en la recta de la estepa y apretó el acelerador hasta que el auto de Facundo empezó a vibrar en el piso, debajo de los pies.
+Pasó la costanera y salió por la 40. Sacó del llavero la llave de la cinta verde, la de la puerta de vidrio de atrás. Kreimer se la había dado en el mirador, por las plantas y por si le pasaba algo. La dejó sola en el asiento del acompañante. Puso quinta en la recta de la estepa y apretó el acelerador hasta que el volante empezó a temblarle en las manos.
 
 ## cap-26: La mesa larga
 
@@ -371,11 +373,11 @@ Apertura: narración · cierre: diálogo+corta
 
 **Primer párrafo**
 
-La llave de la cinta verde se trabó a mitad de la cerradura. Lucía la sacó con el viento del oeste apretándole la campera contra la espalda, la dio vuelta y la segunda vez entró hasta el fondo.
+La llave de la cinta verde se trabó a mitad de la cerradura. El viento del oeste le apretaba la campera contra la espalda. Lucía sacó la llave, la dio vuelta y la segunda vez entró hasta el fondo.
 
 **Último párrafo**
 
-—Dieciséis del tres —leyó—. Cuatro menos cinco. «Dijo: suai, drai» —y se trabó en la palabra siguiente, que Rosa había escrito como sonaba, y la leyó de a una letra—. Jérshel.
+—Dieciséis del tres —leyó—. Cuatro menos cinco. «Dijo: suai, drai». —Y se trabó en la palabra siguiente, que Rosa había escrito como sonaba, y la leyó de a una letra—. Jérshel.
 
 ## cap-27: El último té
 
@@ -395,11 +397,11 @@ Apertura: narración · cierre: narración+corta
 
 **Primer párrafo**
 
-Pedro prendió el teléfono en la banquina de los pescadores, con la niebla todavía pegada al agua. Tardó en agarrar señal. Cuando la agarró, el aparato le vibró en la mano con una semana de llamadas y mensajes que entraban todos de golpe, y él lo dejó boca arriba sobre el banco de cemento, con la pantalla prendida, al lado de un lobo marino que dormía contra la pata del banco. El lobo abrió un ojo y lo cerró.
+Pedro prendió el teléfono en la banquina de los pescadores, con la niebla todavía pegada al agua. Cuando agarró señal le entró una semana de mensajes, y lo dejó boca arriba sobre el banco de cemento, al lado de un lobo marino dormido.
 
 **Último párrafo**
 
-Pedro firmó.
+Pedro firmó despacio, con la firma derecha.
 
 ## cap-29: La taza
 
@@ -407,11 +409,11 @@ Apertura: narración · cierre: diálogo+corta
 
 **Primer párrafo**
 
-La columna de la derecha no tenía título. Lucía la llevaba en lápiz desde mayo, al borde de la planilla, y el martes a la mañana la planilla estaba abierta ahí, sobre la mesa de la cocina, con la lluvia pegando en diagonal contra el vidrio. Al lado había extendido el pañuelo de Javier. El cronómetro de su padre estaba en cero.
+«Mayo. Cabaña, viga central. Yerba, 1 kg. Astilla en la palma: 1 min. Ausencia: 25 min 40 s». Y al final de la fila, en lápiz, sin encabezado: «1 min. ¿Más?».
 
 **Último párrafo**
 
-—Hay luces en el Brazo, señora. Arriba, en la ladera. No hay ruido de máquina.
+—Señora, soy Tomás. Le hablo de lo del vecino. En la costa el celular no agarra.
 
 ## cap-30: Vista al frente
 
@@ -419,7 +421,7 @@ Apertura: narración · cierre: diálogo
 
 **Primer párrafo**
 
-Pedro le sacó el teléfono de la mano a Lucía y apretó el altavoz. Había entrado a la cocina en medias, al oír el nombre del Brazo.
+Pedro le sacó el teléfono de la mano a Lucía y apretó el altavoz. Había entrado a la cocina en medias, al oír que llamaba Tomás. Lucía ya se había puesto la campera, cerrada hasta el cuello.
 
 **Último párrafo**
 
@@ -427,15 +429,15 @@ Pedro le sacó el teléfono de la mano a Lucía y apretó el altavoz. Había ent
 
 ## cap-31: Las mantas
 
-Apertura: narración · cierre: narración
+Apertura: narración · cierre: diálogo
 
 **Primer párrafo**
 
-Las mantas estaban en el piso de la sala grande, dobladas en cuadrados del tamaño de un paquete de pañuelos, en filas de doce. Lucía las contaba en voz baja, de pie entre las filas, con el cronómetro de su padre en la mano izquierda y el pulgar lejos del botón. Todas juntas pesaban menos que una bolsa de leña. Doscientas sesenta y cuatro.
+Las mantas estaban en el piso de la sala grande, dobladas en cuadrados, en filas de doce. Lucía las contaba en voz baja, de pie entre las filas, con el cronómetro de su padre en la mano izquierda y el pulgar lejos del botón. Todas juntas pesaban menos que una bolsa de leña. Doscientas sesenta y cuatro.
 
 **Último párrafo**
 
-Lucía estiró el brazo y apagó la luz de la mesa.
+—Alguien tiene que quedarse de guardia —dijo Pedro.
 
 ## cap-32: La rompiente
 
@@ -459,7 +461,7 @@ Apertura: diálogo · cierre: narración+corta
 
 **Último párrafo**
 
-La lancha volvió vacía, y la teniente la arrimó de costado. Estaban subiendo al primero del segundo viaje cuando Lucía miró la orilla. Tomás seguía junto a Olaciregui, con el reloj abierto. Donde había estado el de los guantes quedaba una piedra con la nieve barrida, del ancho de alguien que se había sentado ahí, y unas huellas que salían de la piedra hacia la ladera. Arriba no había ninguna luz.
+La teniente volvió con la lancha vacía y la arrimó de costado. Estaban subiendo al primero del segundo viaje cuando Lucía miró la orilla. Tomás seguía junto a Olaciregui, con el reloj abierto. Donde había estado el de los guantes quedaba una piedra con la nieve barrida, del ancho de alguien que se había sentado ahí, y unas huellas que salían de la piedra hacia la ladera. Arriba no había ninguna luz.
 
 ## cap-34: El alba
 
@@ -467,59 +469,35 @@ Apertura: narración · cierre: narración
 
 **Primer párrafo**
 
-Pedro tenía a un ausente agarrado por debajo de los brazos, con el brazo bueno, y la borda de la lancha contra la cadera. La piedra donde se había sentado el de los guantes estaba vacía. Arriba, en la ladera, una piedra suelta rodó un trecho y se paró. Al rato rodó otra, más arriba. El paso que las movía no se apuraba.
+Pasadas las dos, Pedro tenía a un ausente agarrado por debajo de los brazos, con el brazo bueno, y la borda de la lancha contra la cadera. La piedra donde se había sentado el de los guantes estaba vacía. Arriba, en la ladera, una piedra suelta rodó un trecho y se paró. Al rato rodó otra, más arriba. Alguien subía, y no se apuraba. Pedro se enderezó, y las dos mantas se le fueron de los hombros al agua.
 
 **Último párrafo**
 
-Pedro tenía en el puño el reloj de Tomás. El oficial todavía estaba escribiendo el parte. La lancha de Prefectura lo esperaba con el motor en marcha.
-
-## cap-35: Elemento secuestrado
-
-Apertura: diálogo · cierre: narración
-
-**Primer párrafo**
-
-—Esa ventana no da al norte —dijo Pedro—. Da al nornordeste. Media cuarta.
-
-**Último párrafo**
-
-Lo mandó. Sacó de la billetera la credencial que no había abierto la barrera, la dejó al lado del teléfono y fue a llenar la pava.
-
-## cap-36: Sin novedad
-
-Apertura: documento · cierre: narración
-
-**Primer párrafo**
-
-> …habiendo el causante formulado declaraciones públicas ante la Comisión de Defensa Nacional de la Honorable Cámara de Diputados de la Nación, relacionadas con el servicio y sin autorización de la Superioridad…
-
-**Último párrafo**
-
-Malena sacó la mano del bolsillo y lo agarró con las dos.
+Pedro tenía en el puño el reloj de Tomás. El oficial todavía estaba escribiendo el parte. La lancha de Prefectura lo esperaba con el motor prendido.
 
 ## cap-37: La puerta del pabellón
 
-Apertura: diálogo · cierre: narración
+Apertura: narración · cierre: narración
 
 **Primer párrafo**
 
-—Firmás y el lunes tenés la credencial.
+En el galpón de Prefectura del puerto de La Villa había cuatro prefectos, uno en cada esquina de una lona verde, y los cuatro miraban la puerta. Debajo de la lona, sobre tacos de madera, estaba el casco. De un lado la lona no llegaba al piso, y asomaba una franja gris, mate. Lucía la vio de reojo y apartó la cara.
 
 **Último párrafo**
 
-La mujer no se dio vuelta. Detrás de ella, en la niebla, había una isla de piedra.
+El viento le metía en los ojos el pelo, muy rubio. Llamó a la mujer. Dijo un nombre que tenía chasquidos, como agua que se corta. La mujer no se dio vuelta. Lucía lo había oído entero, y no sabía de quién era.
 
-## cap-38: La guardia de cuatro
+## cap-38: La herencia
 
-Apertura: narración · cierre: narración+corta
+Apertura: diálogo · cierre: narración+corta
 
 **Primer párrafo**
 
-Una mujer de la playa abrió los ojos, pidió un vaso de agua y, antes de tomarlo, dijo un nombre y un pueblo.
+—Mirla Grünspan. Zawiercie.
 
 **Último párrafo**
 
-Se despertó con luz de día. Era lunes, feriado, y el reloj de la mesa de luz marcaba las ocho. Estuvo un rato acostado, oyendo los colectivos de la costanera, y tardó en entender qué era lo raro. Había dormido de corrido.
+Pedro se despertó con luz de día. Era lunes, feriado, y el reloj de la mesa de luz marcaba las ocho. Desde la cama oyó los colectivos de la costanera, y tardó en entender qué era lo raro. Había dormido de corrido.
 
 ## cap-99: Cien años
 
@@ -527,7 +505,7 @@ Apertura: documento · cierre: narración
 
 **Primer párrafo**
 
-> A young pilgrim who spent the night of 22 July on the beach described a bay in fog and, inside it, an island of stone where people in chains were carrying loads.
+> *A young pilgrim who spent the night of 22 July on the beach described a bay in fog and an island of stone.*
 
 **Último párrafo**
 

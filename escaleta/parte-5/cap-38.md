@@ -1,178 +1,188 @@
 # cap-38 — La herencia
 
-> **Alineada con la página (deriva de `cap-38-v11-continuidad.md` y `cap-38-v13-continuidad.md`, 2026-11-24; `decisiones.md`).** Canónico = v14 (v11 = ítem 39 de `informes/plan-revision.md`; v13 = B-1, B-2 y la siembra de P-097). Donde esta ficha y un bloque histórico de abajo («Para la beta», «Para la alfa») no coinciden, manda la ficha. La mesa de Los Tilos salió en v11: el domingo 11 queda en dos oraciones (el almuerzo y el renglón de Rosa); no hay «Tibia», ni venia, ni «Tomá, pa», ni residente de noventa y cuatro.
+> **Recierre del 2026-12-02 (cortes del lector de thriller; `informes/plan-cortes-thriller.md`, ítem 9; `decisiones.md`, «Cortes del lector de thriller», 4).** Alineada con el texto cerrado (v36). cap-35 salió del orden: su sección de Pedro (antes cap-36, en agosto) pasa a este capítulo, comprimida y con fechas nuevas, después de la cadena: el juzgado, el jueves 24/9 en Bariloche y en persona; el sobre de la Armada y la escritura, el martes 6/10; Los Tilos, el miércoles 7/10; la Base, el sábado 10/10. Salen de la página: la oficial de la fiscalía, la jueza en pantalla, Basualdo en el pasillo, el índice de junio, el magnetómetro y «No lo prendas. O prendelo, total.», la imputación y el pasaporte en la ruta, y la oración sobre el aviso que llevó a la Custodia a la casa de Tomás. Las versiones anteriores de esta ficha están en git; donde no coincidan con esta, manda esta.
 
-Base: `escaleta/plan-general.md` §2 (cap-38) y §1 (escalada), `biblia/final.md` §0 (cierre de la Parte Cinco), §9, §10 (cap-38) y §12, `biblia/revelaciones.md` RV-11 (pista de cap-38), `biblia/facciones.md` §3.5, §4.3 y §6.3, `biblia/lugares.md` §1, §5, §7 y §9, `escaleta/hilos.md` y `escaleta/relaciones.md`. Con lo que `decisiones/parte-5.md` pasa de cap-37 a este capítulo: el alba del 20 de septiembre en la puerta del depósito (la Lista, la jueza, la imputación, la disolución del Umbral). Epígrafe (va en `epigrafes/parte-5.md`): registro de Lucía Etchart, 3 de mayo de 2026: la mesa de la bomba de vacío; 2 h 47 min.
+Base: `escaleta/plan-general.md` §2 (cap-38), `biblia/final.md` §0, §9, §10 y §12, `biblia/revelaciones.md` RV-05 (coda del sobre), RV-10 (confesión), RV-11 (pistas de cap-38), PF-13, `biblia/facciones.md` §3.5, §4.3 y §6.3, `biblia/lugares.md` §1, §2, §5, §7 y §9, `escaleta/relaciones.md`. Epígrafe (va en `epigrafes/parte-5.md`): Lucía Etchart, 2026, la mesa de la bomba de vacío, 3/5; 2 h 47 min.
 
 ## Objetivo
-La caída se despide. Al alba del 20 de septiembre Pedro, de guardia en la puerta del depósito, ve despertar a los de la cadena y dictar los nombres, ve llegar a la jueza e imputar a una mujer ausente, y cuando la jueza pregunta quién abrió la puerta dice la verdad entera: quién abrió y que ellos sabían que esa noche estaba él; con eso entrega al hombre que les abrió y compromete a Lucía y a su hija. Cuida a Lucía once días. En octubre, en el hotel de San Antonio Oeste, la oye dictar el registro de Tomás y se calla dos cosas: que la oyó y de dónde salió el aviso que llevó a la Custodia a la casa de Tomás. En Caleta de los Loros, donde empezó todo, le da la astilla de su padre. El domingo 11 almuerzan en Los Tilos y Rosa anota un renglón que tapa con la mano; al otro día Pedro duerme de corrido por primera vez desde que se retiró.
+La caída se despide. Al alba Pedro, de guardia en la puerta del pabellón, dice ante la jueza quién abrió y que sabían que esa noche estaba él: entrega al hombre que les abrió y pone en la causa a Lucía y a su hija. Mientras Lucía está ausente, nombra ante la jueza a su jefe. La cuida hasta que vuelve, le da la astilla de su padre en la caleta donde empezó todo, le cuenta la playa a su padre y 1984 a su hija, y el lunes 12 duerme de corrido por primera vez desde que se retiró.
 
 ## POV
-Pedro Freire, 65 años. Del domingo 20 de septiembre al lunes 12 de octubre de 2026.
-
-Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): en clave de mando y de riesgo, sin cifras: rumbos, gente, jerarquías, salidas; ni temperaturas, ni escalones, ni cifras del cuerpo. Las horas de esta ficha son andamio, no percepción de Pedro; solo entra una cifra en su página cuando es trama (un parte por encargo, una cuenta de estima) y lo dice la ficha. Sin apartes irónicos del narrador sobre instituciones ni objetos personificados: el humor de Pedro es de cámara de oficiales, dicho en diálogo y por lo bajo («Un marino.»), nunca una generalización (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2). Dosis (evaluación de la parte-2, mejora 5; `plan-general.md` §16.5): mirar la puerta, sentarse de cara a la salida o contar salidas, una vez por capítulo como mucho y nunca para cerrar un párrafo; un símil naval por capítulo; la planilla leída «al revés, desde su lado», ninguna.
+Pedro Freire, 65 años. Del domingo 20 de septiembre al lunes 12 de octubre de 2026. Percepción en clave de mando y de riesgo, sin cifras salvo cuando son trama (el parte: «Diez días y once horas»). Humor de cámara de oficiales, en diálogo y por lo bajo («Entonces voy bien.»). Un símil naval como mucho; mirar la puerta, una vez como mucho.
 
 ## Ubicación y fecha
-- **La puerta del pabellón del lote Huemul, Centro Atómico Bariloche, domingo 20 de septiembre, de las 06:00 a las 09:00.** Detalles de `lugares.md` §1 distintos de cap-37: la luz que entra por la puerta abierta; la olla vacía de Facundo en la vereda; el sello del juzgado roto en el piso. Hace de **tribunal**.
-- **El Hospital Zonal de Bariloche, del 20 al 30 de septiembre.** Detalles de §2 distintos de cap-35: el ascensor; una silla de acompañante junto a la ventana. Hace de **puesto de guardia**.
-- **La ruta y Caleta de los Loros, del 3 al 6 de octubre.** Detalles de §9 (2026): la barranca de ripio, los agujeros de los loros en el acantilado, el cartel de área protegida, nadie; el mar que se va y vuelve rápido; la carta náutica vieja de Pedro con la declinación de otro tiempo. Hace de **origen**: el lugar del crimen de 1945, del testimonio de cap-13 y ahora de la despedida. Clima: primavera ventosa, luz larga.
-- **Residencia Los Tilos y el lugar donde duerme Pedro, Mar del Plata, domingo 11 y lunes 12 de octubre.** En página, una oración cada uno: el almuerzo en Los Tilos (sin deck, sin caldo, sin alfajores) y el despertar («oyendo los colectivos de la costanera»; la página no nombra el departamento). Hace de **casa**.
+- **La puerta del pabellón del lote Huemul, domingo 20 de septiembre, de la noche al alba.** La luz gris que entra por la puerta y le da en la espalda; la faja partida en el piso, el sello en dos mitades; la olla vacía y fría de Facundo junto a la parada; nieve fina. Hace de **tribunal**.
+- **El Hospital Zonal de Bariloche, del 20 al 30 de septiembre.** Tercer piso, una ventana a la calle, la silla de acompañante; la llave de Susana en el marco de la ventana. Hace de **puesto de guardia**.
+- **El juzgado federal de Bariloche, jueves 24.** El banco del pasillo; el carro de cajas precintadas; la sala donde lo espera la jueza. Hace de **lugar donde se pone el nombre**.
+- **La ruta, San Antonio Oeste y Caleta de los Loros, sábado 3 y domingo 4 de octubre** (`lugares.md` §9). La meseta, Comallo, el surtidor de Los Menucos; el hotel sobre la bahía, una pieza con dos camas; la barranca de ripio, el cartel de área protegida comido por la sal, los loros, la restinga al aire. Hace de **origen**.
+- **Mar del Plata, martes 6 a lunes 12.** La cocina y el placard del uniforme; Los Tilos (la pieza, la silla vuelta hacia la ventana del lado del mar); el muro de la Base junto a la garita, el galpón de buzos lejos, detrás de otros techos; los colectivos de la costanera. Hace de **casa**.
+
+Clima: primavera; nieve fina en Bariloche el 20; viento en la meseta; la crecida del Nahuel Huapi del 1 de octubre (HECHO), en la radio.
 
 ## Extensión objetivo
-**Extensión objetivo**: 2.400 palabras
-(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 39; el capítulo termina en «Había dormido de corrido.»; el reparto de abajo baja en la misma proporción y no se rellena.)
-- Escena 1, el alba en la puerta (20 de septiembre): 1.000.
-- Escena 2, once días (20 al 30 de septiembre): 450.
-- Escena 3, la ruta, el hotel y la caleta (3 y 4 de octubre): 850.
-- Cierre, el domingo 11 y el despertar del lunes 12: 100.
-(Canónico v14: 2.243 palabras.)
+**Extensión objetivo**: 3.500 palabras
+(Gamma, 2026-12-02: el texto cerrado v36; el plan pedía unas 3.100. No se rellena ni se corta.)
+- Escena 1, el alba en la puerta (domingo 20): 930.
+- Escena 2, el hospital y el juzgado (20 al 24): 630.
+- Escena 3, Lucía vuelve (miércoles 30): 180.
+- Escena 4, la ruta, el hotel y la caleta (3 y 4 de octubre): 650.
+- Escena 5, el sobre y Los Tilos (6 y 7 de octubre): 600.
+- Escena 6, la Base (sábado 10): 440.
+- Cierre, el domingo 11 y el lunes 12: 80.
 
 ## Escenas
 
 ### Escena 1 — El alba en la puerta
-- **Objetivo de Pedro:** sostener la puerta hasta que Lucía vuelva, sin impedir nada que sea verdad.
-- **Conflicto:** desde las seis, los de la cadena despiertan de a uno (seis, ocho, diez horas) y dictan a la cámara de Malena los nombres que oyeron; Nadia los escribe en un cuaderno con tres columnas (hora, nombre, quién lo dijo) y marca los que se repiten. Ismael despierta, se queda sentado en la colchoneta y dice que la Comunidad se terminó: que lo que hay ahora es esto, y dicta los nombres que oyó. Susana despierta, se sienta junto a su hija y no la suelta. Al alba llegan la jueza y Gendarmería. La jueza le pregunta a Pedro quién es y qué hace ahí; la hora y lo que pasó adentro los tiene en el video de Malena y en la planilla de Gastón, y no se los pide. La apertura no está filmada: Malena llamó a la prensa con la puerta ya abierta, de espaldas, al teléfono; el prefecto que no se corrió dio por radio una versión, y la jueza quiere la de un testigo. Le pregunta quién abrió la puerta. Pedro vio al oficial sacar la llave mirando a Lucía, y sabe lo que no vio nadie de afuera: que Malena tenía los turnos y que Lucía eligió la noche por él (lo oyó en altavoz, cap-37). Callar lo protege; decir quién abrió lo entrega; decir también lo de los turnos compromete a Lucía, ausente en la colchoneta, y a su hija, y le saca al oficial algo del peso de haber decidido solo.
-- **Resultado:** sí, pero. Pedro contesta "De guardia, señora" y después: "La abrió él. Nadie se lo pidió." Y sin que se lo pregunte: "Sabíamos que esta noche estaba él." El oficial no asiente ni habla: el prefecto de más grado le pide «El arma, oficial. Y la credencial.», él se la da con la culata para adelante y la credencial encima, y va solo a la camioneta (en página no se dice *sumario*; deriva de cap-38 v3, A-1). La jueza incorpora a la causa el cuaderno de Nadia (registro de lo que otros dijeron, no testimonio: manda la página, `decisiones.md` 2026-12-02) y la piedra con su origen; lo de Lucía, la que tocó contra la orden, ausente en una colchoneta con suero, lo manda a la fiscalía (la imputación es de la fiscalía y le llega en la ruta); cita como testigos a los ciento ochenta; a Malena, que tenía los turnos, y a Pedro, que acaba de decir "sabíamos", los deja en una calidad que va a evaluar, y lo hace constar. Nadia le entrega a la jueza, con la Lista, la piedra del Umbral.
-- **La decisión:** decir quién abrió y que sabían que estaba él. Costo: le entrega a la jueza al único de uniforme que eligió como ellos, delante de él, y pone en la causa a Lucía y a Malena por haber elegido la noche. Pregunta moral: la verdad entera aunque perjudique a un aliado y a los suyos (lo que él no hizo en 1984, ahora contra los que quiere).
+- **Objetivo de Pedro:** sostener la puerta hasta que Lucía vuelva, sin tapar nada que sea verdad.
+- **Conflicto:** los de la cadena despiertan y dictan los nombres; Nadia los escribe en tres columnas (la hora, el nombre, quién lo dijo) y marca con una cruz los repetidos. Pedro espera oír la palabra de su padre y nadie la dice. Llega la jueza; la puerta no está filmada y por radio le dieron una versión; quiere la de alguien que estaba. Callar protege al oficial; decir quién abrió lo entrega; decir lo de los turnos compromete a Lucía, ausente, y a Malena.
+- **Resultado:** sí, pero. «De guardia, señora.»; «La abrió él. Nadie se lo pidió.»; y, sin que se lo pregunte: «Sabíamos que esta noche estaba él.» Malena confirma los turnos. El oficial entrega el arma con la culata para adelante y la credencial encima y va solo a la camioneta. La jueza incorpora el cuaderno y la piedra, cita a los ciento ochenta, manda lo de Lucía a la fiscalía y deja a Pedro y a Malena para evaluar.
+- **La decisión:** decir la verdad entera. Costo: el muchacho de anteojos, y Lucía y Malena en la causa. Pregunta moral: lo que él no hizo en 1984, ahora contra los que quiere.
 
-### Escena 2 — Once días
-- **Objetivo de Pedro:** estar despierto cuando ella vuelva.
-- **Conflicto:** la jueza ordena que la internen en el Hospital Zonal; los médicos la llaman "estupor" y le ponen sonda y suero. Pedro hace guardia junto a la cama, turnándose con Susana y con Nadia, contra el médico, que le pidió que durmiera. La guardia de cuatro se vuelve una guardia de todas las horas.
-- **Resultado:** sí, pero. El 30 de septiembre, a media mañana, Lucía parpadea; vuelve con algo que no le cuenta.
-- **La decisión:** darle el parte antes que el abrazo: «—30 de septiembre —dijo—. Once y diez. Diez días y once horas.» Costo: ninguno visible; es lo que ella habría pedido, sin redondear. Es la escena de reacción del capítulo: Lucía, que vuelve, le pide a Nadia la mochila; Nadia saca el sobre con las fotocopias del cuaderno de Rosa, las de mayo; Lucía las pasa hasta marzo, se detiene en «28/3, 03.40», la mira y devuelve el sobre; no dice nada, y Pedro no pregunta: va a llamar al médico.
+### Escena 2 — La silla y el juzgado
+- **Objetivo de Pedro:** estar despierto cuando ella vuelva; el jueves, declarar.
+- **Conflicto:** «estupor», la sonda, la pomada en los ojos; el médico joven: «Y usted no duerme.» El jueves, en el juzgado de Bariloche, traen a Olaciregui y le preguntan otra vez quién le dio la orden de 1997, con la advertencia de que no está obligado.
+- **Resultado:** no, y además. No contesta la pregunta del acta; y además, ante la carbónica sin firma, pone el nombre que el papel no tiene: «Ernesto Olaciregui. Era mi jefe.»
+- **La decisión (dos):** quedarse sentado cuando entra Olaciregui (desde 1984 se ponía de pie) y no darle el parte; nombrarlo con la mano de la férula sobre su propio nombre. Costo: se incrimina en la cadena de 1997. Pregunta moral: el que obedeció pone el nombre del que mandó.
+- Deja el pañuelo de su padre sobre la mesa, sin abrirlo; la jueza hace constar que es de la familia y se lo devuelve.
 
-### Escena 3 — La ruta, el hotel y la caleta
-- **Objetivo de Pedro:** llevar a Lucía, que todavía camina despacio, al lugar donde empezó todo, y darle algo antes de volver a Mar del Plata.
-- **Conflicto:** Pedro no puede manejar (no cierra la mano sobre el volante); maneja Lucía, en el auto que les presta Gastón, con los papeles del alta y el magnetómetro de mano en la guantera («Por si acaso. No lo prendas. O prendelo, total.»). Salen el sábado 3. Pasado Jacobacci, ella le cuenta que el viernes la defensora le dijo que la fiscalía la notificó de la imputación; el pasaporte lo tiene la fiscalía. En la radio: la audiencia por el pedido de Estados Unidos, suspendida mientras dure la causa (P-520); la crecida tapó la boca de agua, debajo de la visera, y no se va a excavar, «por ahora». En Los Menucos, junto al surtidor, Pedro lee en voz alta el correo de la historiadora de Gross-Rosen que le reenvía Malena; Lucía: «Doscientas once». De noche, en el hotel de San Antonio Oeste (una pieza con dos camas), Pedro se despierta a su hora y oye a Lucía dictar al teléfono: «Tomás Yáñez, 2026. Pedido: sostener. Duración del pedido: cuarenta y un minutos. Costo: excede.» Vela hasta que la ventana se pone gris. (Postbeta, 2026-12-02: sale de la página la oración sobre el aviso que llevó a la Custodia a la casa de Tomás; esa culpa ya la tiene Pedro en cap-20 y cap-23, y acá no se repite.) En la caleta, la marea se va rápido.
-- **Resultado:** sí, pero. Pedro le da la astilla de su padre, anudada en el pañuelo. Lucía no la agarra de entrada: «Está declarada. A nombre de tu papá.» «En poder de la familia.» «Entonces es de la familia.» Pedro se la pone en la mano: «Es tuya.» Lucía no deshace el nudo: cierra la mano sobre la tela. No hay «Tibia» ni ninguna medida de la astilla en el capítulo (`decisiones.md` 2026-11-23, «Un final de novela»).
-- **La decisión (dos):** en el hotel, callar que la oyó y callar de dónde salió el aviso («Eso tampoco se lo iba a decir.»); costo: carga solo lo que su teléfono dejó pasar y la deja sin saber que la culpa es compartida. En la caleta, darle la astilla; costo: el último objeto de la noche de su padre sale de la familia Freire, y lo que consta en la causa («en poder de la familia», cap-35) deja de ser exacto: Pedro lo sabe y lo hace igual. Pregunta moral: la herencia de un testigo se le da a quien eligió mirar, no a quien lleva el apellido.
+### Escena 3 — Diez días y once horas (escena de reacción)
+- **Objetivo de Pedro:** darle el parte.
+- **Conflicto:** ella vuelve con algo que no cuenta.
+- **Resultado:** sí, pero. «30 de septiembre. Once y diez. Diez días y once horas.»; ella pide la mochila a Nadia, pasa las fotocopias de Rosa hasta «28/3, 03.40» y las devuelve.
+- **La decisión (cierra la reacción):** no preguntarle qué buscaba; ir a llamar al médico. Costo: la deja sola con lo que vio. Pregunta moral: mirar sin pedir.
 
-### Cierre — El domingo 11 y el despertar (no es escena)
-Dos párrafos cortos, resumen: «El martes 6 habían llegado a Mar del Plata.»; el domingo 11 almuerzan en Los Tilos con Javier, Malena y Lucía, y Rosa saca el cuaderno de tapa azul y la birome verde, escribe un renglón y lo tapa con la mano (siembra de P-097; la página no dice qué escribe ni muestra a Javier hablar ni hacer la venia). El lunes 12, feriado, Pedro se despierta con luz de día, a las ocho: «Había dormido de corrido.» La decisión de dejar la guardia no se dice: se ve en el resultado.
+### Escena 4 — La ruta, el hotel y la caleta
+- **Objetivo de Pedro:** llevarla al lugar donde empezó todo y darle algo antes de volver a Mar del Plata.
+- **Conflicto:** no puede manejar; maneja ella, despacio, parando cada hora. En la radio, la audiencia suspendida mientras dure la causa y la boca de agua tapada, «por ahora». El correo de Gross-Rosen. En el hotel la oye dictar el registro de Tomás. En la caleta, la astilla está declarada a nombre de su padre.
+- **Resultado:** sí, pero. Le da la astilla: «Es tuya.»; pero desde ese momento lo que consta en el juzgado consta mal, y él lo sabe.
+- **La decisión (dos):** en el hotel, no decirle que la oyó; en la caleta, darle la astilla. Costo: el último objeto de la noche de su padre sale de la familia. Pregunta moral: la herencia de un testigo se le da a quien eligió mirar.
+- Ningún tramo de pensamiento salvo la vela del hotel (mira la ventana hasta que se pone gris).
+
+### Escena 5 — El sobre y Los Tilos
+- **Objetivo de Pedro:** contarle a su padre lo de julio.
+- **Conflicto:** el sobre de la Armada lo espera debajo de la puerta (no puede usar uniforme, grado ni distintivos en actos de la Fuerza; un sumario por lo que declaró). En Los Tilos, Rosa: «Cortito, mi hijo»; la médica no quiere que lo agiten. Desde agosto venía los domingos y le hablaba del tiempo.
+- **Resultado:** sí, pero. Le cuenta la playa en orden y «Se quedó, papá.»; Rosa le muestra la entrada del 23/7 a las 02.14 y el reloj de Tomás marca la misma hora; pero el viejo vuelve a la ventana y dice la palabra con chasquidos.
+- **La decisión:** que el cuaderno no salga de Los Tilos («Ni para un juzgado.»), y que Rosa diga la verdad si un juez se la pide. Costo: guarda lo de su padre fuera de la causa. Pregunta moral: el registro es del que habla.
+
+### Escena 6 — La Base
+- **Objetivo de Pedro:** contarle 1984 a su hija, frente a la Base.
+- **Conflicto:** Malena graba y lo anuncia; sabe más de los juicios que él; él le dijo «embarcado».
+- **Resultado:** sí, pero. Lo cuenta entero, se da vuelta y señala el galpón; pero «A vos no.» y ella apaga el teléfono.
+- **La decisión:** darle sus notas de servicio, todas, también la del 97: «Todas. Publicalas.» Costo: su nombre en la prensa que escribe ella. Pregunta moral entera.
+
+### Cierre — El domingo 11 y el lunes 12 (no es escena)
+Dos oraciones: el almuerzo en Los Tilos con Javier, Malena y Lucía, y Rosa que escribe un renglón y lo tapa con la mano; el lunes feriado, luz de día, las ocho, los colectivos de la costanera: «Había dormido de corrido.»
 
 ## Beats
-1. **Apertura, en diálogo.** «—Mirla Grünspan. Zawiercie.»: lo dice una mujer de la playa que acaba de parpadear, antes de tomar el vaso de agua que pidió. Todavía es de noche. Pedro, en el marco de la puerta del pabellón, de espaldas a la calle. Malena levanta el teléfono.
-2. Los que despiertan dictan, de a uno, lo que oyeron. Nadia los escribe en un cuaderno con tres columnas (hora, nombre, quién lo dijo) y marca con una cruz los que se repiten. Los nombres no son los mismos para todos; se superponen. Pedro, que conoce la palabra de su padre (cap-36, «Ya está con eso.»), escucha los dictados esperando ese sonido y no lo oye; no dice nada. Ismael despierta, se sienta, se saca la túnica que tenía debajo de la campera y dice que la Comunidad se terminó, que lo que hay ahora es esto, y dicta los suyos. Susana despierta y no suelta la mano de su hija.
-3. Al alba, la jueza y Gendarmería en la vereda, entre las ollas vacías. La jueza a Pedro: "¿Usted quién es?" "De guardia, señora." La jueza no le pide la hora: la tiene filmada. La puerta, no: le pregunta quién la abrió. El oficial del parte está a dos metros. Pedro: "La abrió él. Nadie se lo pidió." Y después de un momento, sin que se lo pregunte: "Sabíamos que esta noche estaba él." La jueza se da vuelta hacia Malena: "¿Usted tenía los turnos?" Malena, con la cámara baja: "Sí." La jueza lo hace constar.
-4. El oficial entrega el arma y la credencial al prefecto de más grado, sin asentir ni hablar, y va solo a la camioneta. La jueza incorpora la Lista a la causa con las actas, imputa a Lucía, ausente en la colchoneta con el suero colgado de una viga, y cita como testigos a los ciento ochenta; deja constancia de que va a evaluar la situación de Pedro y de Malena. Nadia le da a la jueza, con el cuaderno de tres columnas, la piedra del Umbral que le pidió a Funes en la playa.
-5. Once días: el hospital, la sonda, el suero, "estupor"; la silla de acompañante junto a la ventana. Pedro, Susana y Nadia en turnos. Pedro no duerme a las cuatro: no duerme a ninguna hora fija.
-6. El 30 de septiembre, a media mañana, Lucía parpadea. Pedro mira la hora en el teléfono: «—30 de septiembre —dijo—. Once y diez. Diez días y once horas.» Ella pide la mochila; las fotocopias del cuaderno de Rosa, «28/3, 03.40»; las devuelve. Pedro no pregunta.
-7. La ruta, en el auto de Gastón, sábado 3: Lucía maneja, Pedro con la carta vieja del golfo en las rodillas, corrigiéndole rumbos que no hacen falta («Entonces voy bien.»). La imputación y el pasaporte, en dos réplicas. En la radio, la audiencia suspendida y la boca de agua tapada, «por ahora». El correo de Gross-Rosen, leído en voz alta junto al surtidor de Los Menucos.
-8. Hotel en San Antonio Oeste. Pedro, despierto a su hora, oye a Lucía dictar al teléfono, en la otra cama, el registro de Tomás. Sabe de dónde salió el aviso que llevó a la Custodia a la casa de Tomás (lo que ella le dijo a Gastón, que Gastón le escribió a él, al teléfono que leían ellos) y no se lo va a decir; a la mañana no le dice que la oyó. (Deriva de cap-34 v11, A-2: es la primera vez que Pedro oye la cifra; no la comenta.)
-9. Caleta de los Loros, domingo 4: la barranca de ripio, el cartel de área protegida, los loros, nadie; la marea que se va. Pedro sabe dónde estuvo parado el centinela. «—Porque acá la levantó él.» El pañuelo anudado; «Está declarada.» / «En poder de la familia.» / «Entonces es de la familia.»; «Es tuya.» Lucía no deshace el nudo y cierra la mano sobre la tela.
-10. «El martes 6 habían llegado a Mar del Plata.» El domingo 11, almuerzo en Los Tilos con Javier, Malena y Lucía; Rosa escribe un renglón con la birome verde y lo tapa con la mano.
-11. **Cierre, consecuencia sin gancho.** Lunes 12, feriado: se despierta con luz de día, a las ocho, oyendo los colectivos de la costanera. «Había dormido de corrido.»
-
-**Para la beta (respuesta a `informes/estructura-parte-5.md`, 2026-11-22; histórico: BAJA-2, BAJA-6 y MEDIA-8 están en página; BAJA-3, MEDIA-5 y MEDIA-2 quedaron sin objeto al salir la mesa y «Tibia» en la alfa).**
-- **BAJA-2.** Abre con la réplica «—Mirla Grünspan. Zawiercie.»; la mujer que pide el vaso de agua viene después. Apertura en diálogo.
-- **BAJA-6.** «La doctora Etchart va a quedar imputada.» pasa a que lo de la doctora va a la fiscalía (`plan-general.md` §22.7).
-- **MEDIA-8.** En la radio del auto, junto a la crecida del 1 de octubre, media línea: la audiencia por el pedido de Estados Unidos, suspendida mientras dure la causa. Quién se queda con el núcleo sigue abierto (el epílogo no lo retoma: deriva de cap-99 v9, A-1).
-- **BAJA-3.** En la caleta, «Tibia» una sola vez.
-- **MEDIA-5.** Sale la residente de los noventa y cuatro con su caja de alfajores y su siesta (corrige la paleta de Ubicación, «la caja de alfajores de otra residente»). La pregunta «¿Usted es la novia del capitán?» la hace Rosa, en serio, y nadie la contesta. El coro de residentes es de cap-99. Unas 90 palabras menos.
-- **MEDIA-2.** En la cocina, cortando el repollo, Malena le pasa el cuchillo a Pedro y le dice que a ese no lo va a tocar (eco de «Prometeme que no lo vas a tocar.», cap-31, grabado sobre el croquis). Va antes de «Me refiero a lo otro.» o en su lugar. Pedro no contesta. Sin reproche dicho.
-
-**Para la alfa (`informes/plan-revision.md`, ítem 39; `decisiones.md` 2026-11-23):** en el hotel de San Antonio Oeste, antes de «A la mañana no le dijo que la había oído.», una oración: Pedro sabe de qué mensaje salió el aviso que llevó a la Custodia a la cocina de Tomás (el de Lucía a Gastón) y también eso se lo calla. El título deja de tener «guardia». **Corregido por la deriva de v11/v13, A-1 (2026-11-24):** el aviso salió de lo que Lucía le dijo a Gastón y Gastón le escribió a Pedro, al teléfono de Pedro, el que leían ellos (cap-20); a la casa de Tomás, no a la cocina. Ninguna página dice que Lucía le escribiera a Gastón.
+1. **Apertura en diálogo.** «—Mirla Grünspan. Zawiercie.», dicho por una mujer que acaba de parpadear, antes del vaso de agua. Todavía es de noche. Pedro en el marco. Malena levanta el teléfono. Los que despiertan dictan; «Weisz Ilma, Debrecen» dos veces, sin oírse; las cruces. Pedro espera la palabra de su padre; nadie la dice (PF-13). Ismael se saca la túnica: «La Comunidad se terminó. Lo que hay ahora es esto.»; «Los Hermanos no tenían nombre.» Susana dicta 2003 y no suelta la mano de su hija.
+2. Al alba, nieve fina; Gendarmería; la jueza mira la faja partida: «¿Usted quién es acá?» «De guardia, señora.» (RV-10). «¿Quién abrió?» Malena: «Pedro», desde la pared. «La abrió él. Nadie se lo pidió. Sabíamos que esta noche estaba él.» «¿Usted tenía los turnos?» «Sí.»
+3. «El arma, oficial. Y la credencial.»; «El muchacho fue solo.» (P-501). «Doscientos once.» La piedra en una bolsa: «Esta no entró nunca en un acta. Era de mi hermano.» (P-078). Lo de la doctora, a la fiscalía; Pedro y «la señorita Freire», a evaluar (P-067). «A ella llévenla al hospital. Ahora.»
+4. El hospital: «estupor», la sonda, la pomada; «Todo normal. Eso es lo que no le sé explicar a nadie.»; la llave de Susana: «Va a querer que estés bañado.»; la deja en el marco de la ventana.
+5. **El juzgado.** La teniente Medina con «H-9 — 1997» (P-098); Olaciregui sin esposas; Pedro sentado; «¿Cómo anda tu viejo?»; las hojas de Dalldorf (P-204); el acta del 13 de julio y la pregunta otra vez (P-518); la carbónica: «Portador: C.C. P. Freire», «Destinatario: Dr. O. Kreimer», «R. E.: sin acceso a la sala», «H-9: se retira al archivo», «la tenencia del material de la Armada se informará como del Centro»; «Ernesto Olaciregui. Era mi jefe.» (RV-05, coda). El pañuelo, declarado y devuelto. «No declaró. Ni el nombre. Pidió un té. Buenas tardes, capitán.»
+6. El 30: «Diez días y once horas.»; la mochila; «28/3, 03.40» (RV-11, vis. 1).
+7. La ruta: el auto de Gastón; la carta vieja del golfo en las rodillas; «Vas al estesudeste.» «Entonces voy bien.»; la radio (P-520; la crecida); Los Menucos, el correo de Gross-Rosen; «Doscientas once.» (P-043, P-007). El hotel: «Tomás Yáñez, 2026. Pedido: sostener. Duración del pedido: cuarenta y un minutos. Costo: excede.»; a la mañana no le dice que la oyó.
+8. La caleta: donde el centinela se dio vuelta y donde le pusieron el farol en la mano; «Porque ahí enfrente la levantó él.»; «Está declarada.» «En poder de la familia.» «Entonces es de la familia.» «Es tuya.»; ella no deshace el nudo y cierra la mano sobre la tela (P-011).
+9. Mar del Plata: el fragmento del sobre de la Armada; el sumario; la resolución en el placard, arriba del uniforme; la escritura de la casa del Puerto (P-140); la cuota de Los Tilos y la de mayo que devuelven.
+10. Los Tilos: «Te vengo a contar lo de julio.»; «¿Había mar de fondo?»; «23/7, 02.14. Dijo: “Ya lo están mirando todos. Que no tengan miedo”» y el reloj de Tomás (P-057, P-056); «¿Y el señor que se quedó?» «Se quedó, papá.»; la palabra; «Pongo que hizo el ruido.» (PF-13); «Esto no sale de Los Tilos, Rosa.»; *meu fillo*.
+11. La Base: «Te estoy grabando, eh.» «Grabá.»; «Lo sé mejor que vos, Pedro.»; «Me dijiste embarcado.»; la guardia, la persiana, «Sin novedad»; «Olaciregui.»; «¿Te diste vuelta?»: se da vuelta y señala (RV-10, P-189, P-192); «Ante la jueza no abrió la boca. Seguí grabando.» (P-074); «A vos no.»; «¿Lo puedo publicar, pa?»; «Todas. Publicalas.» (P-050, P-144, P-072).
+12. **Cierre, consecuencia sin gancho.** El almuerzo del 11 y el renglón tapado (P-097, P-041); el lunes 12: «Había dormido de corrido.» (P-039).
 
 ## Emoción
-- **Asombro y orgullo dolido** en los beats 1 a 4: la Lista, dictada por gente que se despierta con frío y pide agua, carga cap-02 ("cuenta en un idioma raro") y cap-37 (los nombres en la ausencia de Lucía). "De guardia, señora" carga 1984 al revés (cap-36, cap-37). "La abrió él. Nadie se lo pidió." carga el parte de cap-34 y la libreta donde ese mismo oficial escribió "Yáñez". Subtexto: Pedro entrega al hombre que les abrió porque es lo que ese hombre haría, y el oficial no le agradece nada: le da el arma al de más grado y va solo a la camioneta.
-- **Ternura contenida** en los beats 5 y 6: el parte antes del abrazo carga "Tres y cincuenta" de cap-34, la hora que él le dio cuando ella no estuvo. Medio: la omisión (no hay abrazo en página).
-- **Melancolía luminosa** en los beats 7 a 9: el dictado que Pedro oye carga el epígrafe fijo de cap-37 (el lector entiende de dónde salen los registros de la Parte Cinco); lo que Pedro sabe del aviso carga cap-20 y cap-23 (subtexto: la culpa por Tomás es de los dos, y él se la queda). La astilla carga cap-00 (el pañuelo de Javier), cap-04 (Pedro la encuentra), cap-08 (el café). Medio: el objeto cargado.
-- **Paz** en los beats 10 y 11: el renglón tapado deja el domingo a cap-99; «Había dormido de corrido.» carga la guardia de cuatro (epígrafe de cap-20, cap-26) y todo el libro. Medio: la omisión y la imagen quieta, sin comentario.
+- **Beats 1 a 3: asombro y orgullo dolido.** La Lista carga cap-02 («cuenta en un idioma raro») y cap-37. «De guardia, señora» carga 1984. Subtexto: el oficial no le agradece nada.
+- **Beats 4 a 6: ternura contenida.** «Era mi jefe.» carga cap-28 (el acta del 13 de julio) y cap-31 («¿Se llama Ernesto?»); el parte antes del abrazo carga «Tres y cincuenta» de cap-34.
+- **Beats 7 y 8: melancolía luminosa.** El dictado carga el epígrafe de cap-37; la astilla carga cap-00, cap-04 y cap-13.
+- **Beats 9 a 11: la culpa dicha.** Los Tilos carga cap-34 (el reloj parado a las 2:14); la Base carga cap-30 y la nota de servicio de la Parte Tres. Subtexto: a su padre le cuenta todo menos 1984; a su hija, 1984.
+- **Beat 12: paz.** Carga la guardia de cuatro (epígrafe de cap-20; cap-26) y todo el libro. Medio: la omisión.
 
 ## Respiro
-En la ruta: Pedro de copiloto corrigiendo rumbos con la carta vieja del golfo («—La ruta va al estesudeste. —Entonces voy bien.»), y Gastón al dar las llaves («No lo prendas. O prendelo, total.»). El domingo 11 no es respiro en página: es una oración.
+En la ruta: «Vas al estesudeste.» / «Entonces voy bien.»; Lucía en el hotel: «a ella la habían dado vuelta cada dos horas durante once días»; Susana con la llave: «Va a querer que estés bañado.»
 
 ## Relaciones
-- **R-01 Lucía y Pedro:** él la pone en la causa diciendo lo de los turnos; once días de guardia; el parte al despertar; en el hotel calla que la oyó y de dónde salió el aviso; la astilla en la caleta: «Es tuya.», y ella cierra la mano sobre la tela. Estado: la herencia.
-- **R-02 Pedro y Malena:** en página, solo «—Pedro —dijo Malena desde la pared.» y su «Sí» a los turnos, que la pone en la causa por él; reenvía el correo de Gross-Rosen; está en el almuerzo del 11. Sin «pa» (cierra en la Base, cap-35; «pa» vuelve en cap-99, «Dale, pa, que se derrite.»).
-- **R-03 Pedro y Javier:** el almuerzo del domingo 11, sin réplica ni gesto de Javier en página. Estado: (cierra en cap-99).
-- **R-16 Javier y Rosa (y Pedro):** Rosa escribe un renglón y lo tapa con la mano. Estado: (cierra en cap-99, donde Lucía lo lee de costado).
-- **R-14 Lucía y Nadia** (cierre que `relaciones.md` ponía en cap-37): Nadia organiza la Lista, entrega la piedra de su hermano y la cuida once días. Estado: cerrada.
-- **R-19 El oficial del parte** (P-501): Pedro dice que abrió él y que sabían que estaba de guardia; el oficial, sin asentir, entrega el arma y la credencial y va solo a la camioneta. Estado: cerrada (el que abrió).
-- **R-15 Lucía e Ismael** (cierre que `relaciones.md` ponía en cap-37): disuelve la Comunidad en la Lista. Estado: cerrada.
-- **R-04 Lucía y Susana**: Susana no le suelta la mano al despertar (sin cambio de estado: ya cerrada en cap-37).
-- Hilos que mueve: H-01 (la astilla pasa a Lucía), H-04 (cierra: el lago tapa la boca de agua; "por ahora"), H-07 (cierra: el Umbral se disuelve en la Lista), H-12 (cierra: la Lista y la confirmación de Gross-Rosen), H-13 (la imputación; la causa abierta), H-14 (la astilla; la entrada del 28 de marzo), H-15 (cierra: nadie hace la guardia de cuatro).
+- **R-01 Lucía y Pedro:** «Sabíamos»; la silla; el parte; el dictado que calla; «Es tuya.» Estado: la herencia.
+- **R-02 Pedro y Malena:** su «Sí» a los turnos; la Base; «Todas. Publicalas.» Estado: la verdad dicha (cierre de la relación en la Parte; «pa» vuelve en cap-99).
+- **R-03 Pedro y Javier:** la playa contada; «Se quedó, papá.»; el almuerzo. Estado: el hijo que le cuenta.
+- **R-04 Lucía y Susana:** no le suelta la mano; la llave. Sin cambio de estado.
+- **R-06 Pedro y Olaciregui:** sentado; «¿Cómo anda tu viejo?»; «Era mi jefe.»; «Pidió un té.» Estado: cerrada.
+- **R-12 Pedro y Valeria:** la caja H-9; «Buenas tardes, capitán.» Estado: cerrada.
+- **R-14 Lucía y Nadia:** la Lista, la piedra, los turnos, la mochila. Estado: cerrada.
+- **R-15 Lucía e Ismael:** se saca la túnica. Estado: cerrada.
+- **R-16 Javier y Rosa (y Pedro):** la entrada de las 02.14; el renglón tapado. Estado: el registro guardado (cierra en cap-99).
+- **R-18 Malena y Olaciregui** (a distancia): «Ante la jueza no abrió la boca.» Estado: cerrada.
+- **R-19 El oficial del parte:** «La abrió él.»; el arma y la credencial. Estado: cerrada.
 
 ## Escena grande
 Ninguna.
 
 ## Promesas que siembra
-- **P-097** Rosa anota un renglón con birome verde el domingo 11 y lo tapa con la mano (anclas: «Rosa sacó el cuaderno de tapa azul de la cartera y la birome verde, y escribió un renglón.» y «Lo tapó con la mano mientras escribía.»; pago: cap-99).
-- Queda abierta, sin ID, la pregunta del capítulo: qué hace Lucía con lo que vio y con la astilla (la toma cap-99).
-- **P-025** (eco) Dónde está la galería: bajo la ladera y bajo el agua crecida, "por ahora".
-- **Progreso de P-506** (el pasaporte): Lucía, imputada, sin pasaporte; el viaje a la caleta es dentro del país (pago: cap-99).
+- **P-097** Rosa anota un renglón y lo tapa con la mano (anclas: «Rosa sacó el cuaderno de tapa azul de la cartera y la birome verde, y escribió un renglón.» y «Lo tapó con la mano mientras escribía.»). Pago en cap-99.
+- Sin ID: qué hace Lucía con lo que vio y con la astilla (la toma cap-99).
 
 ## Promesas que paga
-- **P-011** La astilla de Javier: su destino, en la caleta, anudada en el pañuelo; «Cerró la mano sobre la tela.» (sin «Tibia»; eco en la última línea de cap-99).
-- **P-007 y P-043** Hanna y los nombres: la Lista dictada; Gross-Rosen confirma lo verificable y que de ese subcampo no quedó otra lista: la de Nadia es el único registro (cierre).
-- **P-039** La guardia de cuatro: «Había dormido de corrido.» (cierre).
-- **P-041** Los domingos de Pedro con Javier: un toque, el almuerzo del 11 (el último domingo del libro).
-- **P-520** La audiencia por el pedido de Estados Unidos: en la radio, «quedaba suspendida mientras durara la causa».
-- (P-050 no se paga acá: sin «pa»; queda en cap-35 y cap-99.)
-- **P-067** La jueza: incorpora la Lista e imputa a Lucía.
-- **P-501** El oficial del parte: Pedro dice quién abrió y que sabían que estaba él; el oficial, sin asentir, entrega el arma y la credencial y va solo a la camioneta; *sumario* no se dice (consecuencia del pago de cap-37; eco de la libreta de cap-34).
-- **P-078** La piedra del Umbral: Nadia se la entrega a la jueza con la Lista (`facciones.md` §3: "la entrega a la justicia en septiembre"). Es la piedra que nunca entró al acta de Cruz del Eje: Funes se la sacó del puño a Julián antes de que llegara la policía (cap-22; respuesta a `informes/estructura-parte-3.md`, MEDIA-2); entregarla es darle a la justicia lo que el Umbral le escondió.
+- **P-501** El oficial del parte: «La abrió él. Nadie se lo pidió.»; el arma y la credencial; *sumario* no se dice del oficial.
+- **P-078** La piedra del Umbral: «Esta no entró nunca en un acta. Era de mi hermano.»
+- **P-067** La jueza: incorpora el cuaderno, cita a los ciento ochenta, manda lo de Lucía a la fiscalía.
+- **P-098** La caja de plomo «H-9 — 1997».
+- **P-204** Las hojas de Dalldorf, contadas para el acta.
+- **P-518** El nombre que Pedro calló bajo juramento: «Ernesto Olaciregui. Era mi jefe.»
+- **P-018** (coda del sobre) La carbónica: lo que iba adentro.
+- **P-051** Valeria: la teniente Medina con el archivo de la Custodia; «Pidió un té.»
+- **P-520** La audiencia por el pedido de Estados Unidos: «quedaba suspendida mientras durara la causa».
+- **P-007 y P-043** Hanna y los nombres: la Lista y Gross-Rosen.
+- **P-011** La astilla de Javier: «Es tuya.»; la mano cerrada sobre la tela (sin *tibia*).
+- **P-140** La casa del Puerto: «Esa semana firmó la escritura de la casa del Puerto».
+- **P-081** La cuota de Los Tilos: desde ese mes la paga él; que devuelvan la de mayo.
+- **P-057** «Ya lo están mirando todos»: la hora de Rosa y el reloj de Tomás.
+- **P-056** El cuaderno de Rosa como registro.
+- **P-189 y P-192** La guardia de espaldas: se da vuelta y señala el galpón.
+- **P-074** La amenaza de Olaciregui: «En el muelle, Olaciregui me dijo que te lo iba a contar él.»
+- **P-072** La promesa a Malena (eco: la rompió en el agua; acá le da lo que le debía).
+- **P-050** Malena y Pedro: «Te estoy grabando, eh.»; «¿Lo puedo publicar, pa?»
+- **P-144** El recibo que le sacó de las manos: ahora le da todas sus notas.
+- **P-041** Los domingos con Javier: los de agosto; el almuerzo del 11.
+- **P-039** La guardia de cuatro: «Había dormido de corrido.»
 
 ## Pistas
-- **RV-11**: la astilla pasa a Lucía (vis. 2); Lucía abre la copia del cuaderno de Rosa en la entrada del 28 de marzo, 03.40, y la cierra sin decir nada (vis. 2: el lector que recuerda la palabra con chasquidos y el último instante de cap-37 sospecha qué busca; Pedro no). Ningún nombre, ninguna Namibia, ningún Vogel.
-- La transcripción de Lucía de los registros (beat 8): el lector entiende de dónde salen los epígrafes de la Parte Cinco; se oye solo el de Tomás. El registro sin sujeto del prólogo no se oye.
+- **RV-11**: Lucía abre la copia del cuaderno de Rosa en «28/3, 03.40» y la devuelve (vis. 1; Pedro no pregunta); la astilla pasa a Lucía (vis. 2). Ningún nombre, ninguna Namibia, ningún Vogel.
+- **PF-13** se sostiene para Pedro: nadie del alba dice la palabra; en Los Tilos, «Pongo que hizo el ruido.» Sin Lucía delante: cap-99 la necesita así.
+- **RV-10**: «De guardia, señora.» y la confesión a Malena (no es revelación para el lector).
+- El dictado del hotel: el lector entiende de dónde salen los epígrafes de la Parte Cinco.
 
 ## Revelación
-La Lista es verosímil y es el único registro que existe de esas doscientas once personas: la historiadora del Museo Gross-Rosen confirma que los pueblos, las edades, los transportes y el subcampo de mujeres cuadran con lo documentado, y que la lista nominal de ese subcampo se perdió en la evacuación de febrero de 1945. El testigo como único archivo. La regla del autor (nombres inventados que no coincidan con víctimas reales identificables) va en la nota final y en el dossier, nunca en boca de un personaje. No revela ninguna pieza de `biblia/historia-secreta.md`.
+- **Lo que iba en el sobre de 1997** (`revelaciones.md` RV-05, coda; pieza de **HS-16**, «La carbónica»): la copia carbónica de la Custodia, sin firma, con portador, destinatario, la conclusión de la asesoría (contaminación por reactivo de litio), R. E. sin acceso a la sala, H-9 al archivo, y el precio: si el informe no sale, el material de la Armada se informa como del Centro. La lee Pedro de a renglones; nadie la explica.
+- La Lista es el único registro de ese subcampo: la historiadora del museo de Gross-Rosen confirma lo verificable y que la lista nominal se perdió en la evacuación de febrero de 1945. La regla del autor sobre los nombres inventados va en la nota final, nunca en boca de un personaje.
 
 ## Recordatorios
-- **Una visita sola en la pieza** (cap-28; deriva de cap-28 v5, A-7): «En la pieza, una visita sola, mi hijo. Lo dice la médica.» (Rosa). Lo que junta a más de una visita con Javier pasa en el deck o en la sala común; en la pieza entra uno solo, o alguien rompe la regla en página y Rosa lo ve.
-- **«Cabo»** (cap-28; deriva de cap-28 v5, A-6): en cap-28 Javier dijo «—Cabo. Esa puerta.» y la que obedeció fue la teniente. El apodo es de Pedro (P-039; *Si pregunta por el cabo*): cuando Javier vuelve a decir «cabo», es a Pedro, sin duda en la página. La mano a la gorra no se usó en cap-28 (quedó en «—Puesto sin novedad» / «—Descanse», con los talones juntos): está libre aquí, una vez.
-- **Rosa** (cap-36): birome verde; anota con hora. Está de turno el domingo 11; el cuaderno sale de su cartera (cap-02).
-- **El submarino** (`lugares.md` §7.1; ya no está en cap-02, deriva de cap-02 v3, A-12): la ventana de la guardia de cuatro da a una dársena con un solo submarino amarrado, que no sale. Si la imagen final muestra el puerto, el submarino sigue ahí, quieto, sin comentario; ninguna línea dice que la dársena está vacía.
-- **Javier** (cap-36): la mano a la gorra que no tiene.
-- **Gastón** (cap-37): el magnetómetro de mano en la guantera, "por si acaso".
-- **La carta náutica vieja de Pedro con la declinación de 1945** (`lugares.md` §9; cap-13).
-- **El pañuelo de Javier** (cap-00, cap-04, cap-08): la astilla vuelve en él.
-- **El pasaporte** (cap-35; deriva de cap-35 v5, A-3): Lucía lo dejó ella sobre la mesa de la jueza («Le van a pedir el pasaporte.»), que lo hizo constar sin tocarlo; la retención es de la fiscalía de Bariloche. Nadie dice que la jueza se lo pidió.
-- **La copia del cuaderno de Rosa** que Rosa les dio en cap-11: llega hasta el viernes 15 de mayo («Hasta el viernes. Lo de hoy no está.»). Tiene marzo y el 28/3; no tiene la entrada del domingo 17 («Wer einen Mann…»), que está solo en el cuaderno original, copiada de la pantalla letra por letra: el alemán bien escrito, la única entrada en alemán con la grafía correcta; la traducción quedó en el traductor del teléfono de Pedro, no en la planilla. La isla del 17 tampoco está en la copia: está en la planilla de Lucía (deriva de cap-11 v1 de la reescritura, A-4).
-- **La libreta del oficial** (cap-34; deriva de cap-34 v3, A-3; lista completa en los Recordatorios de cap-35): lo que el oficial escribió a lápiz en la playa, incluido «Yáñez» deletreado y «Voladura» sobre «Derrumbe». El eco de beat 3 no cita nada que no esté en esa lista.
-- **Pedro y la Armada** (cap-36; deriva de cap-36 v3, A-1): conserva el grado de capitán de navío; no puede usar uniforme, grado ni distintivos en actos y ceremonias de la Fuerza; perdió la invitación al centenario de la Base; las actuaciones por presunta falta gravísima siguen fuera de página (dejó vencer el descargo el viernes 14) y la destitución no se resuelve en el libro. Nadie dice que lo destituyeron ni que le quitaron el grado; «capitán» sigue siendo correcto.
-- **La nota de Malena del jueves 13 de agosto** (cap-36; deriva de cap-36 v3, A-4): las voces de la playa, Lucía con nombre y apellido, una sola foto (la cara de Caroline en el hotel de junio; la de la mano la tiene Pedro). Desde el 13 el testimonio de Lucía y la cara de Caroline son públicos. Olaciregui la pidió por el defensor el miércoles 26 y Malena le contestó con el enlace.
-- **Olaciregui** (cap-36; deriva de cap-36 v3, A-6): está detenido y el jueves 13 de agosto no declaró («Ni el nombre. Pidió un té.»); en el pasillo solo dijo «¿Cómo anda tu viejo?». Dónde está detenido y ante quién se negó no se dice; si hace falta, entra nuevo y en acto.
-- **1984 y Malena** (cap-36; deriva de cap-36 v3, A-5): antes del sábado 29 de agosto Malena sabía solo «embarcado», el destructor y el comandante; Pedro no se lo contó a Silvia («Se lo iba a contar cuando me retirara»). Ninguna escena pone a Malena ni a Silvia sabiendo antes dónde estaba Pedro el 28/6/1984.
-- **El cuaderno de Rosa después de cap-36** (deriva de cap-36 v3, A-7): Pedro le pidió que no saliera de Los Tilos, «Ni para un juzgado ni para mi hija.», «Esto es de él.»; Rosa: «Mire que yo a un juez no le miento». La médica lo lee los lunes, en el office, y conoce la entrada del 23/7, 02.14. La copia que tiene Lucía (cap-11) llega hasta el 15 de mayo: no tiene esa entrada. Que Malena lo lea o que salga de la residencia pasa solo con el sí de Pedro, en página.
-- **Lo que cap-37 dejó fijado para el alba** (deriva de cap-37 v3, A-1 a A-8; `decisiones.md`):
-  - **La hora.** La cadena se cerró y Lucía apoyó la palma pasada la medianoche del domingo 20 (00.10 en la planilla de Gastón, que no sale en página como cifra de Lucía). Los primeros despiertan desde las seis; el alba (la jueza) es hacia las siete y media. De 00.10 del 20 a las 11.10 del 30: «Diez días y once horas».
-  - **El cronómetro de Raúl** quedó con Gastón, abierto sobre la planilla, tapa para arriba («Un cronómetro que no sea el mío»): las horas de cada uno que la jueza tiene en la planilla salen de ese cronómetro. Si vuelve a Lucía, vuelve en página y de mano de Gastón. **La campera** de Lucía la tiene Nadia (se la sacó antes de tocar). **El último cuaderno de Raúl**, cerrado por Lucía antes de la cadena, con su renglón al lado del último de él.
-  - **Las fajas.** La de la puerta la partió el oficial al abrir («por el medio, sobre el sello»): es la que está en el piso. La de la lona la arrancó Lucía, de espaldas al bulto; la resolución la nombraba («Con tu nombre y tu documento»): la imputación es por tocar contra la orden y por la faja de la lona.
-  - **La radio y la policía.** El tercer prefecto dio la versión por radio en el momento («Puesto pabellón a Bariloche. El oficial de guardia abrió el portón y la puerta. Hay civiles ingresando. Solicito instrucciones»); el otro se corrió contra el alambre. El primer móvil llegó antes de la medianoche, con el gendarme de la barrera; la policía se quedó del lado de afuera del alambre. Un policía joven miró por encima del hombro de Pedro y se ausentó un rato: Pedro lo vio de cerca.
-  - **Lo filmado.** Malena filmó la cadena desde la pared, de costado; la apertura no (estaba de espaldas al portón, al teléfono: «Sí. Abierta. Frente al Centro Atómico. Ahora»). Las cámaras de la prensa llegaron después de la apertura.
-  - **Pedro** no entró en la cadena por la hipotermia de julio y el piso de cemento (Nadia, por altavoz), no por el corazón; llegó en avión y remís poco antes de las diez, más flaco, sin uniforme, con la campera azul y la férula. Estuvo toda la noche en el marco, de espaldas a la calle; nunca miró el casco.
-  - **Susana** esperó afuera, en el banco de la parada, con la manta, hasta la cadena; entró del brazo de un voluntario y se sentó a la izquierda de Lucía: es la mano que Lucía sintió soltarse. Paga como los demás de la cadena (seis a diez horas) y despierta antes que su hija.
-  - **La Lista.** Si un dictado del alba nombra a alguien de los que Lucía oyó, va con la grafía de cap-37 (Hanna Lewin, Breslau, primero; Herschel Kupferberg, Bendin; Dwojra Halpern, Bendin; Weisz Ilma, Debrecen; Klein Sándor, Ungvár; Mirla Grünspan, Zawiercie; Szmul Kornblit, Olkusz; Jakob Mandel, Breslau; Rachela, sin pueblo: en el cuaderno de Nadia, la columna del pueblo queda vacía). Lo que Lucía vio de 2003 (la comisión con ventana al lago, el hombre de bigote) y de Raúl («02.40», el vaso a la mitad, la quemadura en el nudillo) es solo de ella: nadie lo dicta.
-  - **Kreimer** murió a fines de julio (cap-35, implícito); cap-37 lo dice en media línea, en boca del gerente («Osvaldo, que en paz descanse»): ya está dicho, nadie lo anuncia de nuevo. El gerente fue profesor de Lucía en el Balseiro y le dice «Etchart». Lucía no firmó la retractación del gerente y dejó la credencial sobre el mostrador de la entrada del personal, con la foto para arriba: no está en la billetera ni al lado del teléfono (cap-35).
+- **La astilla**: en el cajón de la mesa de luz de Pedro desde el 25 de julio (cap-37); la declara él el jueves 24.
+- **El reloj de Tomás** (cap-34): desde la playa, envuelto en el tiento que le puso Nadia, en el bolsillo de Pedro.
+- **Valeria Medina** (cap-34): la teniente; vuelve con el archivo de la Custodia.
+- **Olaciregui** (cap-34): custodiado desde la playa.
+- **La copia del cuaderno de Rosa** (cap-11): llega hasta mayo; tiene el 28/3; no tiene la entrada del 23 de julio.
+- **«Una visita sola en la pieza»** (cap-28): en Los Tilos entra Pedro solo; Rosa en la puerta.
+- **Pedro y la Armada**: conserva el grado; no puede usar uniforme ni distintivos en actos de la Fuerza; el sumario no se resuelve en el libro; «capitán» sigue siendo correcto.
 
 ## Exposición
-- **NECESARIO 1.** La Lista: los que despiertan dictan los nombres; la jueza la incorpora a la causa e imputa a Lucía. Vía: **hallazgo** en escena (la mujer que pide agua y dice un nombre; el cuaderno de Nadia) y **conflicto** breve (la jueza en la puerta).
-- **NECESARIO 2.** El lago creció el 1 de octubre y tapó la boca de agua; el gobierno no excava "por ahora". Vía: **documento** (la radio en el auto), en una línea.
-- **NECESARIO 3.** La confirmación del Museo Gross-Rosen: lo verificable cuadra, y de ese subcampo no quedó ninguna lista nominal. Vía: **documento** (el correo, leído en voz alta por Pedro en una estación de servicio), en dos líneas.
-- TEXTURA: la sonda y el "estupor"; el hotel de San Antonio Oeste; la imputación y el pasaporte, en dos réplicas en la ruta.
+1. **NECESARIO:** la Lista: los que despiertan dictan; doscientos once nombres; la jueza la incorpora. Vía: hallazgo (el cuaderno de Nadia) y conflicto breve (la jueza en la puerta).
+2. **NECESARIO:** quién mandó el sobre de 1997 y qué decía. Vía: documento en fragmentos (la carbónica, leída de a renglones) y el nombre que pone Pedro.
+3. **NECESARIO:** Gross-Rosen: lo verificable cuadra y de ese subcampo no quedó lista nominal. Vía: documento (el correo leído junto al surtidor), en dos líneas.
+- TEXTURA: «estupor», la sonda; la crecida y la boca de agua; el sobre de la Armada en un fragmento.
 
 ## Reglas del objeto en juego
-- **R2** (por dentro, un instante; afuera, once días): Lucía vuelve lúcida y con lo que vio intacto.
-- **R4** (al ausente no se lo despierta; no traga): la sonda y el suero del hospital.
-- **R13 y R20**, de lejos: la astilla en la mano de Lucía, a través del pañuelo anudado; nadie la usa y la página no dice cómo está (ningún *tibia*). Con la piel, en la caleta, la ausencia se cobraría (R1, R2): por eso no deshace el nudo.
-- **Cómo se ve el ausente** (`sistema.md`, «Cómo se ve»): ojos abiertos sin parpadear; volver es parpadear («acababa de parpadear», «Lucía parpadeó.»). Nadie del pabellón «abre los ojos» al volver. La astilla da fragmentos, no la cara entera: el lector lo sabe y Lucía también.
-- Ninguna regla resuelve nada en el capítulo.
+- **R2** (por dentro, un instante; afuera, once días): Lucía vuelve lúcida.
+- **R4** (al ausente no se lo despierta; no traga): la sonda, la pomada en los ojos.
+- **Cómo se ve el ausente** (`sistema.md`): volver es parpadear («acababa de parpadear», «Lucía parpadeó.»).
+- **R1**: en la caleta la astilla va en el pañuelo anudado y ella no deshace el nudo: con la piel, la ausencia se cobraría. Nadie la usa; ningún *tibia* en el capítulo.
 
 ## Apertura
-**En diálogo** (BAJA-2 de la beta, en página): «—Mirla Grünspan. Zawiercie.», dicho por una mujer de la playa que acaba de parpadear, antes de tomar el vaso de agua que pidió; todavía es de noche (el salto de tiempo desde cap-37 queda implícito). No es "en documento", porque cap-99 abre en documento (`final.md` §0) y dos capítulos seguidos no repiten tipo de apertura (pedido de `decisiones/epilogo.md`). Contrapunto con el epígrafe (Lucía, 3 de mayo de 2026: la astilla de Javier en la mesa de la bomba de vacío; 2 h 47 min): el registro de la primera vez que tocó, antes del capítulo en que le dan la astilla.
+**En diálogo**: «—Mirla Grünspan. Zawiercie.» Distinta de cap-37 (imagen quieta) y de cap-99 (documento). Contrapunto con el epígrafe (Lucía la primera vez que tocó, 2 h 47 min) en el capítulo en que le dan la astilla.
 
 ## Gancho final
-**Consecuencia sin gancho** (fijada por `biblia/final.md` §0 como cierre de la Parte Cinco): Pedro se despierta con luz de día, a las ocho, el lunes feriado: «Había dormido de corrido.» Pregunta abierta del capítulo, que no cierra en el gancho: qué hace Lucía con lo que vio y con la astilla. No repite el tipo de cap-37 (imagen).
+**Consecuencia sin gancho** (`final.md` §0, cierre de la Parte Cinco): «Había dormido de corrido.» Distinto de cap-37 (pregunta). Pregunta abierta, fuera del gancho: qué hace Lucía con lo que vio y con la astilla.
 
 ## Necesidades de investigación
-1. **Paciente en estupor once días** (`sistema.md` §11, punto 4): qué hace un hospital (sonda, suero, posición, diagnóstico), qué parte da a la justicia si la paciente está imputada.
-2. **Imputación de una persona inconsciente**: cómo se notifica y qué medidas puede tomar la jueza (prohibición de salir del país, de acercarse al depósito); si Lucía puede viajar a Río Negro y Buenos Aires con la causa abierta; si a quienes participaron sin tocar el núcleo se los cita como testigos o se los imputa.
-3. **Sumario a un oficial de Prefectura** que abre la puerta de un depósito judicial: qué se le retira en el momento (arma, credencial) y quién; cómo pregunta una jueza a un testigo en el lugar quién abrió.
-4. **Alta para manejar** después de once días de estupor con sonda: qué evalúa un neurólogo y en cuántos días puede darla. Si el dossier no sostiene el 2 de octubre, el viaje se corre (la caleta, del 6 al 9) y el domingo 11 no se mueve; Pedro no maneja.
-5. **Crecida del Nahuel Huapi el 1 de octubre de 2026** (HECHO, `patagonia-hoy.md`): cómo lo comunicó Prefectura; cuánto sube el lago en una semana de lluvias y deshielo.
-6. **Ruta Bariloche–San Antonio Oeste–Caleta de los Loros–Mar del Plata** en auto: tramos, horas, dónde se duerme; estación de servicio en la meseta.
-7. **Museo Gross-Rosen** (`final.md` §14, punto 10): qué puede verificar una historiadora de esa institución sobre subcampos, pueblos y transportes; si las listas nominales de los subcampos de mujeres evacuados en febrero de 1945 se perdieron (si alguna sobrevivió, elegir un subcampo del que no sobrevivió y registrarlo en `decisiones.md`); cómo contesta un pedido de un periodista extranjero.
-8. **Caleta de los Loros en octubre**: marea, viento, si hay guardaparque y acceso por la barranca; la marea del día del viaje (Lucía ya no dice una hora).
+1. **Paciente en estupor once días**: sonda, pomada, diagnóstico, parte a la justicia.
+2. **Testigo que declara en persona en un juzgado federal** mientras otro imputado espera en el pasillo; cómo se le exhibe un documento del archivo secuestrado.
+3. **Prefectura**: qué se le retira en el momento a un oficial que abre un depósito judicial y quién lo hace.
+4. **Alta para manejar** tras once días de estupor (maneja Lucía, despacio, el 3 de octubre).
+5. **Crecida del Nahuel Huapi del 1 de octubre de 2026** (HECHO): cómo lo comunicó la radio.
+6. **Museo Gross-Rosen**: qué puede verificar una historiadora sobre subcampos de mujeres evacuados en febrero de 1945.
+7. **Sumario a un capitán de navío retirado** por declarar ante la justicia: qué dice la notificación. NO VERIFICADO.

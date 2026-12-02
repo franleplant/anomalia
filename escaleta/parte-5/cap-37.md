@@ -1,194 +1,202 @@
 # cap-37 — La puerta del pabellón
 
-> **Beta, 2026-11-24 (lecturas completas de la verificación de la alfa; `decisiones.md`).** (1) Apertura en acción (MEDIA 8): abre con Lucía que deja la credencial en el mostrador; después «—Firmás y el lunes tenés la credencial.». (2) El prefecto de anteojos se reconoce en el ahumadero (MEDIA 4): «Ese sábado está él» lo nombra como el de la libreta de la playa, el que escribió «voladura»; es todo su motivo. Supera, en eso, la A-2 de la deriva de cap-35 v9 («los anteojos y la libreta de cap-34 lo identifican a dos capítulos de distancia»): dos lecturas completas no lo reconocieron. Instrucción exacta en `informes/pendientes.md`.
+> **Recierre del 2026-12-02 (cortes del lector de thriller; `informes/plan-cortes-thriller.md`, ítem 8; `decisiones.md`, «Cortes del lector de thriller», 4, 5, 6 y 8).** Alineada con el texto cerrado (v41). cap-35 salió del orden: su sección de Lucía (24 al 31 de julio), podada, abre este capítulo, y lo que ya era cap-37 sigue después de «* * *». Sin cap-35 este capítulo sigue a cap-34: abre en imagen quieta y cierra en pregunta. Salen de la página la enfermera y el 36,5, «Este es para el capitán.», la citación y «Andá a declarar lo que vimos», la barrera del personal del lunes 27, «Le había corregido los parciales en el Balseiro», el par «La causa es del fiscal.» y el renglón vacío de la retractación. Las versiones anteriores de esta ficha (beta y postbeta) están en git; donde no coincidan con esta, manda esta.
 
-Base: `escaleta/plan-general.md` §2 (cap-37) y §3 (EG-6), `biblia/final.md` §6 (las grabaciones, contra la ley), §8 (segunda cascada), §9, §10 (cap-37) y §12, `biblia/sistema.md` R2, R7, R9, R10, R12, R13, R15, R16, R20, R21 y §6 (fila de la liberación de septiembre), `biblia/revelaciones.md` RV-11, PF-12, PF-13 y §4, `biblia/historia-secreta.md` HS-04 (los nombres) y HS-02 (solo el sonido del nombre), `biblia/lugares.md` §1 (el depósito, en septiembre), `escaleta/hilos.md` y `escaleta/relaciones.md`. Decisiones de esta ficha: `decisiones/parte-5.md` (la Lista, la jueza al alba y la disolución del Umbral pasan a cap-38; extensión 5.500). Epígrafe fijo (va en `epigrafes/parte-5.md`): registro de Tomás Yáñez, 2026: "Pedido: sostener. Duración del pedido: 41 min. Costo: excede."
+Base: `escaleta/plan-general.md` §2 (cap-37) y §3 (EG-6), `biblia/final.md` §6 y §10, `biblia/sistema.md` R2, R4, R8, R9, R10, R12, R13, R15, R16, R20, R21 y §6 (fila de la liberación de septiembre), `biblia/revelaciones.md` RV-10, RV-11, PF-12, PF-13 y §4, `biblia/historia-secreta.md` HS-04 (los nombres) y HS-02 (solo el sonido del nombre), `biblia/lugares.md` §1 (el depósito, en septiembre), `escaleta/relaciones.md`. Epígrafe (va en `epigrafes/parte-5.md`, `## cap-37`): Tomás Yáñez, 1952; Werner Brandt, 1952; un oficial, 1984; Tomás Yáñez, 2026 («Pedido: sostener. Duración del pedido: 41 min. Costo: excede.»). Tomás abre y cierra la entrada, y el capítulo lo entierra.
 
 ## Objetivo
-Septiembre. La CNEA le ofrece volver si se retracta y no pide la sesión; la jueza se la prohíbe. Lucía la hace igual, de noche y de frente, con unos ciento ochenta testigos de la playa, en el pabellón de su propio Centro donde el Estado guarda el núcleo: es la foco de una cadena elegida para que el pedido no la mate. Empieza por su propia declaración de 2003, para que nadie diga que eligió qué mostrar; sigue con las noches sobrias de su padre; después Hanna, entera, con los 211 nombres. En el último instante de su ausencia, una mujer en una galería de madera y un nombre con chasquidos.
+Lucía confiesa ante la ley lo que hizo con la astilla, entierra a Tomás, ve morir a su maestro sin perdonarlo en voz alta y pide la sesión. En septiembre la institución le ofrece volver si se retracta y la jueza le prohíbe tocar el núcleo; ella lo hace igual, de noche y de frente, con ciento ochenta testigos, en el pabellón de su propio Centro: empieza por su declaración de 2003, sigue con las noches sobrias de su padre y después Hanna entera. En el último instante de su ausencia oye un nombre con chasquidos y no sabe de quién es.
 
 ## POV
-Lucía Etchart, 45 años. Septiembre de 2026, hasta la noche del sábado 19; el final del capítulo transcurre adentro de su ausencia, en el instante que dura por dentro (R2).
-
-Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única del elenco que mide con números (unidades, horas, grados, segundas mediciones); nadie más le presta esa mirada. La ironía sobre instituciones es de ella y de los documentos, como mucho un aparte por capítulo, y la dice o la piensa ella, no el narrador (segunda evaluación de la parte-1, mejora 2; `plan-general.md` §11.2).
+Lucía Etchart, 45 años. Del sábado 25 de julio a la noche del sábado 19 de septiembre de 2026; el final transcurre adentro de su ausencia, en el instante que dura por dentro (R2). Mide con números; la ironía sobre instituciones es de ella («Con la coma y todo. El Centro tardó veinte años en citarme así.»), una por capítulo.
 
 ## Ubicación y fecha
-- **La entrada del personal del Centro Atómico Bariloche, lunes 7 de septiembre** (la oferta). Detalles de `lugares.md` §1: pasillos de linóleo, termos de agua caliente en cada oficina. Hace de **tentación**: la institución que le ofrece volver.
-- **El ahumadero de Colonia Suiza, del jueves 10 al martes 15**: el olor que se queda en la ropa; la tele de la cocina; la resolución de la jueza, impresa, sobre la mesa larga. Hace de **sala de guardia**.
-- **El cementerio de Bariloche, sábado 19 a la mañana** (dossier): la tumba de Raúl. Hace de **espejo**.
-- **La puerta del pabellón del lote Huemul y el depósito, sábado 19 a la noche.** Detalles de §1 (el depósito, en septiembre): la avenida Bustillo con las cámaras; el cerco; el pabellón de cap-01; piso de cemento, el núcleo sobre tacos de madera bajo una lona, el sello del juzgado; colchonetas en el piso y suero colgado de las vigas; afuera, la olla de Facundo en la vereda. Hace de **altar y de tribunal**: el lugar donde empezó el catálogo (cap-01) y donde termina el pedido.
+- **El galpón de Prefectura del puerto de La Villa, sábado 25 de julio** (INVENCIÓN el galpón). Cuatro prefectos en las esquinas de una lona verde, de espaldas al casco; la franja gris que asoma; la mesa plegable de la jueza, con gorro de lana, junto a la puerta; la silla del testigo, también de espaldas a la lona. Hace de **tribunal provisorio**: la ley ya aprendió a no mirarlo.
+- **El Hospital Zonal de Bariloche, esa noche, y el miércoles 29 y jueves 30.** El ascensor que para dos pisos antes, el federal en una silla de plástico, la tarjeta «O. Kreimer»; el carro de las medicaciones; la sala de clínica de Pedro. Hace de **pasillo entre dos camas**: el maestro abajo, el amigo arriba.
+- **El cementerio de arriba de El Cruce y la orilla del Brazo, lunes 27.** Nieve nueva sobre la tierra removida, una cruz de ciprés; la ceniza bajo la nieve con puntas de caño. Hace de **espejo** de la galería: otra vez algo tapado.
+- **La cocina de Melipal, viernes 31.** La Chola en la silla de enfrente.
+- **La entrada del personal del Centro Atómico, septiembre.** El mostrador, el termo del gerente, el molinete que gira para afuera. Hace de **tentación**.
+- **El ahumadero de Colonia Suiza, un jueves y el martes siguiente de septiembre.** La mesa larga, la tele de la cocina, el teléfono de Malena en el medio, en altavoz. Hace de **sala de guardia**.
+- **El cementerio de Bariloche, sábado 19 a la mañana.** La lápida «Raúl Etchart», el frasco, el hombre que barre dos filas más allá. Hace de **espejo**.
+- **La vereda de la Bustillo, el portón de servicio y el pabellón del lote Huemul, sábado 19 a la noche.** El cerco, el portón con cadena y candado, la faja del juzgado en la puerta; adentro, el frío de abril, el bulto bajo una lona verde sobre tacos, colchonetas con cartón abajo, suero de las vigas; afuera, la parada del colectivo y la olla de Facundo. Hace de **altar y de tribunal**: donde empezó el catálogo (cap-01) y donde termina el pedido.
 
-Clima: primavera temprana en Bariloche, noches todavía de helada, días más largos; el lago empieza a crecer (la crecida es del 1 de octubre, HECHO: no se adelanta).
+Clima: invierno en julio (nieve nueva en El Cruce); primavera temprana en septiembre, noches de helada. La crecida del lago es del 1 de octubre (HECHO): no se adelanta.
 
 ## Extensión objetivo
-**Extensión objetivo**: 3.000 palabras
-(Alfa, 2026-11-23: cifra LC de `informes/plan-revision.md`, ítem 38: la fila de la cadena va en un párrafo y la escena es la de adentro de Lucía; el reparto de abajo se ajusta a eso y no se rellena.)
-- Escena 1, la credencial (lunes 7): 700.
-- Escena 2, la resolución y la cuenta (ahumadero, 10 a 15): 1.200.
-- Escena 3, la tumba (sábado 19, mañana): 800.
-- Escena 4, la puerta y la cadena (sábado 19, noche): 2.800.
+**Extensión objetivo**: 4.550 palabras
+(Gamma, 2026-12-02: el texto cerrado v41; el plan pedía unas 4.200. No se rellena ni se corta.)
+- Escena 1, el galpón (sábado 25/7): 720.
+- Escena 2, el hospital y la orilla (25 a 27/7): 410.
+- Escena 3, Kreimer y el escrito (29 a 31/7): 400.
+- Escena 4, el gerente (septiembre): 210.
+- Escena 5, la resolución y la cuenta (septiembre): 740.
+- Escena 6, la tumba (sábado 19, mañana): 360.
+- Escena 7, la puerta y la cadena (sábado 19, noche): 1.710.
 
 ## Escenas
 
-### Escena 1 — La credencial
-- **Objetivo de Lucía:** oír la oferta de la CNEA sin que la oferta la cambie.
-- **Conflicto:** un gerente del Centro, que la conoce desde el Balseiro, le ofrece volver el lunes siguiente, con el concurso intacto y la CNEA fuera de la causa de mayo (la Gerencia, que la movió en junio para postergar el concurso, retira la denuncia: P-509; la indagatoria del 4 de agosto ya se hizo, fuera de página, y en la oferta entra en media línea), si firma una retractación de lo que declaró a la prensa y retira el pedido de sesión. Es lo que Kreimer le enseñó a llamar prudencia. Es, también, lo que ella le hizo a su padre en 2003.
-- **Resultado:** no. Rechaza; deja la credencial sobre el mostrador de la entrada del personal. Es la última vez que entra por esa puerta.
-- **La decisión:** devolver la credencial. Costo: la carrera, el concurso, el Centro que fue su armadura. Pregunta moral: la pertenencia a la institución contra lo que vio.
+### Escena 1 — El galpón
+- **Objetivo de Lucía:** que el casco no salga del país.
+- **Conflicto:** la jueza tiene un oficio de Cancillería (Estados Unidos lo va a pedir por la vía del tratado; el americano de la barranca, parado en Samoré) y el acta de mayo, donde Lucía firmó que la muestra era de un particular y que la había devuelto. Para que le crean que lejos de acá se duerme, tiene que decir cómo lo sabe.
+- **Resultado:** sí, pero. El elemento no sale del país «por ahora» y hay audiencia en septiembre; pero ella queda como la que mintió en su propia causa, sin pasaporte, y la jueza le prohíbe tocarlo: «Usted es testigo, doctora. No es perito.»
+- **La decisión:** confesar la astilla, con lugares y fechas, y desmentir el acta («En mayo firmé que la había devuelto. No la devolví.»); dejar a Gastón limpio para el acta, con el nombre entero. Costo: la causa, el pasaporte, la astilla expuesta. Pregunta moral: la verdad que la compromete a ella para proteger al testigo y a un inocente.
 
-### Escena 2 — La resolución y la cuenta
-- **Objetivo de Lucía:** decidir si lo hace igual, y cómo, sin que nadie muera.
-- **Conflicto:** el jueves 10 llega la resolución de la jueza; no se lee en fragmentos (cap-36 abrió con la resolución de la Armada en fragmentos y cap-35 tuvo la barrera: tercera institución en tres capítulos; segunda evaluación de la parte-1, mejora 4, `plan-general.md` §11.4): entra por la discusión de la mesa larga, con una sola línea citada, el «no ha lugar» y la planilla. No hay sesión (Estados Unidos reclama el núcleo; la Cancillería pide prudencia; los peritos médicos dicen que es un riesgo, con las cifras que Lucía misma les dio: sola, unos setenta y siete días, y la mata); cita su planilla ("fuera de la Anomalía, se duerme"). La jueza no es enemiga: es una jueza. Malena la publica esa tarde. En la tele de la cocina, Caroline, en una audiencia del Senado de Estados Unidos, se saca un guante antes de leer y lee una declaración escrita por abogados, sin decir "my grandfather": lo que vio en la playa no lo cuenta nunca. Gastón llega con su nota técnica: Hermanus no registró nada el 23 de julio; la caída del 30 de junio fue la tormenta (Kp 4+); la de las 2:14, en su estación frente al Brazo, fue local y no tiene explicación natural; y el lóbulo africano se ahonda más rápido que el nuestro. La publica como nota técnica y su amigo de Hermanus la hace circular entre los geofísicos del Atlántico Sur. Nadia se opone a la sesión: once días de una persona inmóvil, aunque la cuiden. Lucía hace la cuenta en voz alta: setenta y siete días de pedido; con una cadena de unas ciento ochenta personas, el foco paga la séptima parte (unos once días) y los demás de seis a diez horas (R10).
-- **Resultado:** sí, pero. Lo van a hacer el sábado 19 a la noche, de frente: Nadia con suero y voluntarios, colchonetas, Gastón con la planilla, Malena con la cámara, Facundo cocinando en la vereda "porque es público". La noche la elige Lucía: Malena, que filma la guardia del pabellón desde la Bustillo desde principios de septiembre para su nota, tiene los turnos, y el oficial del parte está de guardia los sábados a la noche. "Ese sábado está él.", dicho con Pedro en altavoz desde Mar del Plata. No le van a pedir nada: que elija él. La prensa se avisa cuando la puerta ya esté abierta, no antes (Malena llama desde la vereda), para que nadie refuerce la guardia. Pero Pedro no puede estar en la cadena: la hipotermia grave de julio (lo dice Nadia al teléfono; deriva de cap-37 v3, A-6).
-- **La decisión:** no apelar y hacerlo igual, de frente y no a escondidas, la noche en que está él. Costo: lo que haga desde ahora es contra una orden judicial; la imputación segura; exponer a ciento ochenta personas a un delito; y poner al oficial ante una elección que le puede costar la carrera sin habérselo preguntado. Pregunta moral: la ley que protege contra la verdad que necesita testigos; la desobediencia que se muestra contra el secreto que protege.
+### Escena 2 — El pasillo y la orilla (escena de reacción)
+- **Objetivo de Lucía:** ver a Pedro; después, despedir a Tomás.
+- **Conflicto:** Malena la espera en el pasillo y le cobra la mano de su padre («El plan era tuyo»); en la orilla, el vecino y Gastón esperan que diga algo.
+- **Resultado:** no, y además. No se defiende ni dice nada; y además vuelve a Melipal con una gata.
+- **La decisión (cierra la reacción):** devolverle a Pedro la astilla: «Es de tu papá. Declarala vos.» Costo: se queda sin el instrumento que medía todo. Pregunta moral: lo que es de un testigo vuelve a su familia.
 
-### Escena 3 — La tumba
+### Escena 3 — Kreimer y el escrito
+- **Objetivo de Lucía:** cerrar con su maestro sin pedirle nada.
+- **Conflicto:** él no explica 1997 ni pide perdón; ella no se lo da.
+- **Resultado:** no. Él da la hora de cierre y el pozo, pregunta cuánto le cobró el turno y dice «Gracias, querida.» Al día siguiente la cama está vacía.
+- **La decisión:** el viernes, pedir por escrito la sesión con el núcleo, con su nombre y su documento. Costo: se pone a la vista de la jueza que le prohibió tocarlo. Pregunta moral: pedir permiso para mirar, la última vez que lo pide.
+
+### Escena 4 — La credencial
+- **Objetivo de Lucía:** oír la oferta de la CNEA sin que la cambie.
+- **Conflicto:** el gerente le ofrece la credencial, el concurso intacto y que la gerencia levante la presentación de mayo si desiste del pedido y firma que sus declaraciones a la prensa «obedecieron a un estado de agotamiento y confusión»: la palabra que ella usó contra su padre en 2003. «Osvaldo, que en paz descanse, te habría dicho lo mismo que yo. Prudencia.»
+- **Resultado:** no. Deja la credencial con la foto para arriba: «Ya la tenía.» Sale por el molinete.
+- **La decisión:** devolver la credencial. Costo: la carrera, el concurso, el Centro. Pregunta moral: pertenecer contra lo que vio.
+
+### Escena 5 — La resolución y la cuenta
+- **Objetivo de Lucía:** hacerlo igual sin que nadie muera.
+- **Conflicto:** «No ha lugar»: abstenerse de todo contacto, audiencia por el pedido de Estados Unidos el lunes 21, y una sola línea citada, la de su planilla. Nadia se opone: una persona inmóvil todo ese tiempo. Malena quiere filmar la apertura.
+- **Resultado:** sí, pero. Lo van a hacer el sábado 19, de frente; Nadia pone condiciones; Malena tiene los turnos y el de anteojos está ese sábado; la apertura, sin cámara. Pero Pedro no puede entrar en la cadena.
+- **La decisión:** no apelar y elegir la noche en que está él, sin pedirle nada («Que elija él.»); y que Malena no filme la apertura («Tu video no lo agrega.»). Costo: desobedecer una orden judicial, exponer a ciento ochenta, poner a un oficial ante una elección que le cuesta la carrera. Pregunta moral: la ley que protege el secreto contra la verdad que necesita testigos.
+
+### Escena 6 — La tumba
 - **Objetivo de Lucía:** decirle a su madre qué va a mostrar primero.
-- **Conflicto:** en la tumba de Raúl, Susana, que siempre dijo "tu padre" y nunca "Raúl", tiene que oír que su hija va a mostrarle a ciento ochenta desconocidos lo que declaró en 2003. Susana decide estar en la cadena, a la izquierda de Lucía: "Yo también estaba." Lucía lleva en la mochila el último cuaderno de su padre.
-- **Resultado:** sí, pero. Susana va a estar. Y por primera vez dice "Raúl".
-- **La decisión:** empezar por 2003, delante de su madre. Costo: la vergüenza ante la persona que más la conoce, y que su madre vea a su marido otra vez sobrio en la misma noche. Pregunta moral: mostrar primero lo propio.
+- **Conflicto:** delante de Susana, que le planchó la blusa en 2003, no puede terminar la frase.
+- **Resultado:** sí, pero. Susana va a estar a su izquierda y dice «Raúl»; pero Lucía se quiebra en cuadro.
+- **La decisión:** empezar por 2003, delante de su madre. Costo: la vergüenza ante la persona que más la conoce. Pregunta moral: mostrar primero lo propio.
+- **Pérdida de control** (la única de Lucía en la Parte, la única vez que se la ve llorar): el ruido de garganta, el antebrazo, en cuclillas contra la lápida; abre el cronómetro sin mirarlo y Susana se lo cierra con la palma. La página no se va.
 
-### Escena 4 — La puerta y la cadena
+### Escena 7 — La puerta y la cadena (escena grande, EG-6)
 - **Objetivo de Lucía:** liberar lo que el testigo guarda, empezando por ella, y sobrevivir.
-- **Conflicto:** la puerta del pabellón, con tres prefectos de guardia y el sello del juzgado; ciento ochenta personas en la vereda de la Bustillo, del otro lado del alambre, sin cruzar el predio: el pabellón del lote Huemul está pegado al cerco y su puerta da a la avenida por un portón de servicio del alambre, el que usa Prefectura para el cambio de guardia (es el que Lucía vio en cap-35 desde la parada del colectivo). Nadie entra al predio antes de que el oficial decida, así que nadie da aviso antes: la seguridad del Centro llega cuando la puerta ya está abierta, junto con la policía que trae la radio del tercer prefecto. El oficial del parte abre el portón y la puerta sin que nadie se lo pida; uno de los otros dos se corre, el tercero no: se planta, mira al oficial y llama por radio a su superior. El oficial le sostiene la mirada sin tocarlo, y los ciento ochenta entran por el costado. Esa llamada es la que trae a la policía más tarde. Recién con la puerta abierta Malena llama a la prensa: la apertura no está filmada; lo que se filma es una puerta ya abierta. Adentro, el núcleo lleva dos meses de cajón, dormido (R16): los ciento ochenta lo despiertan mirándolo, y durante horas pierden decenas de minutos de pie, de a muchos, con los ojos abiertos (R15); Lucía espera con la planilla y el cronómetro, contra la ansiedad de todos, a que el costo baje. Esa espera es la tensión real de la escena.
-- **Resultado:** sí, pero. La cadena se arma; Lucía toca, pide y suelta. Cuando llega la policía, llamada por el prefecto que no se corrió, Nadia, en la puerta, le dice la verdad que alcanza: "No se despiertan. No tragan. Si se llevan a uno, se lo llevan con suero, al frío. Y son ciento ochenta." (R4). La policía no tiene dónde poner a ciento ochenta inmóviles con suero, y espera. Nadie entra hasta el alba. El costo es de Lucía: once días.
-- **La decisión:** tocar sin guantes y pedir en voz alta, delante de todos, el orden: 2003, las noches de su padre, Hanna. Costo: once días de su vida; una causa penal; ser para siempre "la que vio". Pregunta moral: la última respuesta de Lucía a la pregunta del libro.
+- **Conflicto:** el portón y la puerta con tres prefectos y el sello del juzgado; nadie cruza el alambre antes de que el oficial decida; el tercer prefecto da parte por radio; la policía; adentro, el núcleo dormido que ciento ochenta despiertan mirándolo, y la espera hasta que el costo baje.
+- **Resultado:** sí, pero. La cadena se arma y Lucía pide y suelta; once días.
+- **La decisión:** tocar sin guantes y pedir en voz alta, en este orden: lo que dijo en 2003, las primeras noches de su padre y la diecisiete entera. Costo: once días; la causa; ser para siempre «la que vio». Pregunta moral: la última respuesta de Lucía a la pregunta del libro.
+- Ningún tramo de pensamiento: lo que el testigo guarda se ve (sin página de testigo).
 
 ## Beats
-1. **Apertura, en diálogo.** El gerente, en la entrada del personal, con un termo en la mano: "Firmás y el lunes tenés la credencial." Lucía ya la tiene en la mano. La deja sobre el mostrador. "Ya la tenía."
-2. Jueves 10, el ahumadero: la resolución impresa sobre la mesa larga, sin leerse en página; Nadia la tiene subrayada y discute con ella lo que dice (la nota de Estados Unidos, la Cancillería, los peritos con las cifras que ella misma les dio); de la resolución se cita una sola línea, la de su planilla. No. Lucía no apela. Malena la publica esa tarde.
-3. Caroline en la tele, ante el Senado; antes de leer se saca un guante, y lee una declaración de abogados sin decir "my grandfather". Facundo apaga la tele sin preguntar.
-4. Gastón con la nota técnica impresa: Hermanus, nada el 23 de julio; la del 30 de junio, la tormenta; la de las 2:14, local y sin explicación natural; el lóbulo africano, más rápido, con la cifra, en la tercera hoja (lo que Gastón dijo en la servilleta de cap-10, «La de allá se ahonda más rápido que la nuestra.», ahora medido; no se presenta como nuevo). La nota se cuenta en estilo indirecto, sin monólogo de Gastón; va a circular entre los geofísicos del Atlántico Sur. Puede separar la de junio de la de julio porque guardó el registro crudo, sin limpiar, como ella le pidió desde el bote en cap-22 («guardalo crudo. todo. no lo limpies»; eco de «Limpiar» de cap-01): Lucía, «Pudiste separarlas»; Gastón, «Lo tenía crudo. Vos me dijiste.», y nada más (deriva de cap-22 v1, A-3; deriva de cap-37 v17, A-3: sale ‹La tormenta de junio me hizo quedar como un tonto…›).
-5. La cuenta en voz alta, contra Nadia: setenta y siete días sola; once con ciento ochenta; de seis a diez horas cada uno. Nadia acepta con condiciones (colchonetas, suero, voluntarios, ella afuera de la cadena). Facundo: "Doscientos. Cocino en la vereda. Que sea público." Malena pone sobre la mesa los turnos de la guardia del pabellón, anotados desde la Bustillo. Pedro está en altavoz desde Mar del Plata, con el teléfono en el medio de la mesa larga, y oye todo: los turnos, y a Lucía: "Ese sábado está él." Pedro: va a venir; va a estar en la puerta.
-6. La tumba de Raúl, a la mañana del 19. Susana con flores de supermercado. Lucía empieza a decirle qué va a mostrar primero y no termina (la pérdida de control, en cuadro: ver Emoción; evaluación de la parte-4). Susana: "Yo también estaba. Ponete a mi lado." Después, mirando la lápida: "Raúl." Lucía lleva en la mochila el último cuaderno de su padre y el cronómetro.
-7. La noche: ciento ochenta personas de la playa con mantas en la vereda de la Bustillo; Nadia con el suero; Gastón con la planilla; Dekker; Ismael; Susana; Facundo con la olla. Pedro llega del aeropuerto, flaco, sin uniforme. Todavía no hay cámaras.
-8. La puerta: tres prefectos de guardia; uno es el oficial del parte. Lucía no le pide nada; se para delante, sin credencial. El oficial la mira, saca la llave, abre la cadena del portón de servicio y después la puerta. Uno de los otros se corre. El tercero no: se planta y habla por radio, con los ojos en el oficial; el oficial le sostiene la mirada y no lo toca. Los ciento ochenta entran por el costado. Malena, en la vereda, de espaldas, con el teléfono en la oreja, llama a la prensa; las cámaras llegan a una puerta abierta. Pedro se pone en la puerta.
-9. Adentro: el pabellón de cap-01, el núcleo bajo la lona, los tacos, el sello. Los ciento ochenta lo miran y, de a muchos, se quedan quietos con los ojos abiertos, de pie: minutos, decenas de minutos. Lucía anota en el cuaderno de su padre, con la letra de ella en las columnas de él, la hora de antes y de después. Espera a que baje. Pedro, en la puerta, de espaldas a la calle, mirando hacia adentro (1984 al revés): mira a Lucía y a la gente, no al casco, como decidió en el bote (cap-32). Llega la policía; Nadia, en la puerta: "No se despiertan. No tragan. Si se llevan a uno, se lo llevan con suero, al frío. Y son ciento ochenta." Esperan al alba.
-10. La cadena: colchonetas en el piso, gente sentada mano con mano en cuatro filas que salen de Lucía; Susana a su izquierda; Dekker; Ismael. Lucía se saca la campera, apoya la palma desnuda en el casco y pide en voz alta, para que lo oigan todos: lo que hizo en 2003; las noches de su padre; y después Hanna, entera. Suelta.
-11. **Adentro.** Un instante que contiene todo: la sala de la comisión de 2003 y su propia voz diciendo que vio a su padre beber; Raúl, sobrio, solo, de noche, con la hora en cada línea; y Hanna Lewin, Nr. 17, recitando lo que eligió dejar: nombres, uno detrás de otro, con la edad y el pueblo cuando los sabía, en polaco, en ídish, en húngaro, en alemán; "Es schreibt mit", dicho a alguien. El objeto no da números: cuántos son lo va a saber la Lista que se dicta al alba (cap-38), doscientos once (nota para el escritor: la cifra no va en la prosa de este capítulo). Su muerte no se pide ni se muestra.
-12. **Gancho.** Al final de la ausencia de Lucía, ya sin las manos de los otros (los demás ya volvieron; la página no explica la regla), cuando el pedido de horas con ciento ochenta mirando ya despertó del todo al núcleo: una mujer en una galería de madera, de espaldas, a contraluz contra una bahía con niebla, vista desde la altura de un chico (las manos, la voz, la galería; no la cara); un chico rubio la llama por un nombre que tiene chasquidos, como agua que se corta; detrás, una isla de piedra. Se oye el nombre. Lucía no sabe de quién es. Ahí termina el capítulo.
-
-**Para la beta (respuesta a `informes/estructura-parte-5.md`, 2026-11-22).**
-- **MEDIA-8 (diseño).** En la discusión de la mesa larga, después de la Cancillería, Nadia dice en media línea que la resolución fija audiencia por el pedido de Estados Unidos para el lunes 21. El sábado 19 es el último antes de la audiencia, y el cuaderno de turnos de Malena dice que ese sábado a la noche está de guardia el de anteojos. «Lo voy a hacer igual» se vuelve una carrera; nadie lo explica. NO VERIFICADO: la forma procesal (pedido al investigador, `decisiones.md`); si no se sostiene, es el vencimiento del traslado a la Cancillería, misma fecha.
-- **BAJA-3.** En la puerta, la palma de Lucía sobre el núcleo encuentra otra cosa que la temperatura: en página, «sobre el borde áspero donde faltaba una astilla» (artículo indefinido: el borde de fractura de `sistema.md` §1; nadie dice que de ahí salió la de Javier, ni aquí ni en cap-38 ni en cap-99; deriva de cap-37 v17, A-2). «Tibio» queda para cap-32, la caleta de cap-38 y la última línea del libro.
-
-**Postbeta (2026-12-02, `informes/plan-post-beta.md`, `decisiones.md`).** (a) Pedro reconoce al prefecto por lo que hizo en la playa: escribió el nombre de Olaciregui cuando su superior le dijo que eso no iba en un parte (siembra en cap-34). (b) Lucía le da el cronómetro de su padre a Gastón con «Cronometrá vos» (un testigo mide; el instrumento sigue siendo el de ella). (c) Las cabezas de las cuatro filas se dan la mano con Susana: la cadena es una sola (R9). (d) La resolución y la nota técnica se aprietan; quedan «no ha lugar», la audiencia del lunes 21, la línea entre comillas, Hermanus y el lóbulo de África.
+1. **Apertura en imagen quieta.** Cuatro prefectos en las esquinas de una lona verde, de espaldas al casco; asoma una franja gris, mate; Lucía la ve de reojo y aparta la cara. La jueza vino en sábado. **La confesión.** «Lejos de acá, se duerme.» «Eso lo voy a decidir yo.» Con la planilla y la memoria del cesio en la pantalla del secretario (P-080): «Porque lo medí antes. Con una astilla del mismo material, sin autorización del Centro, desde mayo.» El «Acta 13/5» leída en voz alta; «En mayo firmé que la había devuelto. No la devolví. Está acá.» (P-101). La astilla no se secuestra: queda en poder de la familia; «Que la declare el hijo».
+2. **Gastón limpio.** «Y en abril, la que dijo delante del grupo que él había filtrado el borrador fui yo. No había sido él.» «Repítalo para el acta. Con el nombre.» (P-016). Audiencia en septiembre (P-520); «Si nadie lo mira, se apaga.»; el pasaporte al lado de la memoria (P-506).
+3. **El pasillo.** El ascensor frente a la puerta de «O. Kreimer». Malena: «El plan era tuyo. […] La mano no la vuelve a cerrar del todo. No vuelve a navegar.» (P-040). La mano vendada de Pedro. «Es de tu papá. Declarala vos.»; él guarda el pañuelo en el cajón sin abrirlo.
+4. **La orilla.** El entierro el lunes en El Cruce; «Decí algo, Lucía.»; «El acta nueva ya no dice «estufa a leña».» (P-087); la Chola cruza y se le sube a la falda: «Llévesela. Me araña al perro.» «Vivo sola.» «Ella también, desde el miércoles.»
+5. **Kreimer.** El miércoles, bolas de fraile; el pulóver al que le sobran dos dedos; «Las tres y doce.» «La sesión la cerré a las cuatro y cuarenta. El cuarto pozo lo hice yo, más hondo que los suyos.» (eco de P-104); «Una hora quince.»; «Gracias, querida.» El jueves, el colchón desnudo; una enfermera dice que fue esa madrugada (P-176). Pedro: «¿Pasaste por abajo?» «Sí.» **El escrito.** Viernes, con la Chola enfrente: pide la sesión (P-505) y deja al lado del teléfono la credencial que no abrió la barrera (P-502).
+6. **La credencial.** «En septiembre», el gerente: «Firmás y el lunes tenés la credencial.»; «Ya fuiste a la indagatoria, sabés lo que es.» (P-509); la retractación con «confusión»; «Osvaldo, que en paz descanse»; «Ya la tenía» (P-502, P-119). El molinete gira para afuera.
+7. **No ha lugar.** La línea citada de su planilla; «No apelo.» Caroline ante el Senado, con un guante menos (P-053). El martes, la nota técnica de Gastón: Hermanus, la tormenta de junio, la caída local de las dos y catorce, el lóbulo de África (PF-12; P-035, P-504); «Pudiste separarlas.» «Lo tenía crudo. Vos me dijiste.» **La cuenta y los turnos.** Setenta y siete días sola; ciento ochenta; de seis a diez horas cada uno; Nadia y su lista (veinte voluntarios, sonda, pañales; el que tiembla no entra); «Doscientos. Cocino en la vereda. Que sea público.»; el cuaderno de Malena, una letra repetida los sábados con un dibujo de anteojos; «Ese sábado está él.»; Pedro: «El de la libreta, en la playa.» (P-501); la apertura sin cámara; Nadia a Pedro: hipotermia grave; «Voy a estar en la puerta.»
+8. **La tumba.** Crisantemos en el plástico; «Lo primero que voy a pedir es la comisión. […] Delante de vos, que me planchaste la…»; el ruido de garganta; en cuclillas contra la lápida; el cronómetro que Susana le cierra con la palma; «Yo también estaba. Ponete a mi lado.»; «Raúl.»
+9. **La puerta.** Pedro llega con la férula: «El de anteojos es el del medio.» «Nadie toca el alambre.» El oficial abre el candado y la puerta; la faja se parte sobre el sello; uno se corre, el tercero da parte por radio; Malena al teléfono, de espaldas: «Sí. Abierta. Frente al Centro Atómico. Ahora». Pedro se pone en la puerta (P-039; RV-10, vis. 2).
+10. **La espera.** Lucía arranca la lona de espaldas: «Mírenlo. Todos.» La mujer del poncho con el cigarrillo a medio camino. Escribe en las columnas del último cuaderno de su padre, debajo de las de él (P-058). Ismael apura; «Está abierta», a la que se quiere ir. El policía joven que se asoma por encima del hombro de Pedro y se queda; Nadia: «No se despiertan. No tragan.» (R4). Cuando dos seguidos vuelven en menos de un minuto: «Ahora.»
+11. **La cadena.** Cuatro filas que se unen en una; Susana a su izquierda, con una mano libre; «Cronometrá vos»; la palma en el borde áspero donde falta una astilla; el pedido en voz alta; Pedro la mira a ella (P-028, P-029). **Adentro.** La comisión y la blusa: «Lo decía bien.» (P-042, P-036); la mano de Raúl, «02.40», el vaso a la mitad (P-013); Hanna Lewin, Breslau, los dedos que se cierran de a uno, los nombres en cuatro lenguas, «Rachela» sin pueblo, «Es schreibt mit» a la de al lado (P-007, P-043; eco de P-005).
+12. **Gancho (pregunta).** La presión de la mano se va. La galería de madera, la mujer de espaldas, la niebla, la isla de piedra; el viento, el pelo muy rubio; el nombre con chasquidos. «Lucía lo había oído entero, y no sabía de quién era.»
 
 ## Emoción
-- **Resolución seca** en los beats 1 y 2: dejar la credencial carga cap-35 (la barrera que no abrió) y cap-01 (la institución como armadura). Subtexto: el gerente le ofrece lo que Kreimer le enseñó; Kreimer está muerto.
-- **Una alegría difícil** en el beat 4 (la escena de la resolución, que carga "Te van a decir que no" de cap-36): Gastón, que en cap-05 fue el sospechoso que ella eligió, tiene la cifra que nadie puede discutir. Lo carga cap-22 (la duda de la tormenta).
-- **Ternura y miedo** en el beat 6: "Raúl", dicho por primera vez por Susana, carga cap-03, cap-29 y todos los "tu padre". Medio: la omisión (Lucía no comenta que su madre dijo el nombre).
-- **Suspenso y asombro** en los beats 8 a 10: el lector sabe que el oficial va a abrir (cap-34, cap-35); el riesgo está en el tercer prefecto que no se corre y en la radio; después, la espera con el cronómetro, que es lo que el lector no sabe cuánto va a durar. Pedro en la puerta mirando hacia adentro carga 1984 (cap-30, cap-36). Medio: el ritmo (la espera con el cronómetro).
-- **Duelo, justicia y vértigo** en los beats 11 y 12: 2003 visto desde afuera carga cap-29; Raúl sobrio, cap-19 y cap-22; los nombres, cap-02 ("cuenta en un idioma raro"), cap-19, cap-26. El último fragmento abre una puerta que el lector no sabía que había. Medio: la percepción alterada (todo a la vez, nítido, sin tiempo).
-- **Pérdida de control** (evaluación de la parte-1, mejora 1; la única de Lucía en la Parte): la tumba de Raúl, el sábado 19 a la mañana, desde «Yo también estaba. Ponete a mi lado.» hasta que se van. **Forma: lo dice otra.** Habla Susana; Lucía dice una sola palabra o ninguna. Saca el cronómetro por costumbre y Susana se lo cierra en la mano; esa mañana no anota la hora. La página se queda afuera de Lucía: lo que pierde se ve en lo que no hace. (Segunda evaluación de la parte-1, mejora 1: la oración-torrente es una sola en el libro, la de cap-02; cada pérdida de control tiene su forma, `plan-general.md` §11.1.) **Corregido desde la evaluación de la parte-4** (mejora 5; `plan-general.md` §23.3): «lo dice otra» no alcanza; la culpa central del libro no puede volver a pasar sin una grieta. Habla Susana, como estaba, pero la pérdida va en cuadro y en el cuerpo de Lucía: empieza a decirle a su madre qué va a mostrar primero y no puede terminar; llora delante de ella, con ruido, de pie y después en cuclillas contra la lápida, y la página no se va ni corta en blanco. Es la única vez del libro que se la ve llorar. Susana le cierra el cronómetro en la mano y dice «Raúl». Nadie lo explica, y a la noche, en la puerta del pabellón, Lucía no lo comenta.
-- **Sin página de testigo** (la sacó el ítem 38 de `informes/plan-revision.md` en v15; deriva de cap-37 v17, A-3): lo que el testigo guarda se ve, no se piensa. Lo carga el orden del pedido (2003 primero, «Para que nadie diga que elegí qué mostrar.») y la visión misma (la voz de veintidós años, «Lo decía bien.»). Ni ‹El testigo guardaba el renglón que no cerraba…› ni ‹A ella también la tenía entera.›; ninguna ficha posterior las cita.
+- **Beats 1 y 2: resolución seca.** La confesión carga cap-10 (el acta) y cap-05 (la acusación a Gastón). Subtexto: lo que se pierde (el pasaporte) lo deja ella antes de que se lo pidan.
+- **Beats 3 y 4: culpa sin defensa.** Malena carga cap-31 (la promesa) y cap-32. La Chola carga cap-23. Subtexto: nadie le pide perdón a nadie.
+- **Beat 5: el maestro que no se explica.** Carga cap-26 (el cronómetro sobre el escritorio). «Gracias, querida.» es lo único que da; ella no le da nada.
+- **Beats 6 y 7: una alegría difícil.** Gastón con la cifra que nadie discute carga cap-22; «Ese sábado está él.» carga cap-34 (la libreta).
+- **Beat 8: la pérdida de control** (Escena 6). Carga cap-29 (la blusa planchada) y todos los «tu padre».
+- **Beats 9 a 12: suspenso y asombro.** El riesgo está en el tercer prefecto y en la espera, que el lector no sabe cuánto dura. Pedro en el marco carga 1984 (cap-30). Lo de adentro carga cap-29, cap-22, cap-19 y cap-11 (la galería, «una señora que canta»). Medio: la percepción sin tiempo.
 
 ## Respiro
-Facundo en la vereda de la Bustillo, con la olla del guiso al lado de la parada del colectivo, alcanzándole un cuchillo a uno que cargaba un trípode, sin diálogo (sale ‹vos, pelá›: deriva de cap-37 v17, A-3); y Gastón dibujándole a una periodista en una servilleta la caída de las dos y catorce. Antes, en la tumba, «En el supermercado había crisantemos o nada.» (Susana).
+La Chola y el vecino («Ella también, desde el miércoles.»); Susana: «En el supermercado había crisantemos o nada.»; «Con la coma y todo»; Facundo en la parada, alcanzándole un cuchillo a uno que carga un trípode, y Gastón dibujándole a una periodista la caída de las dos y catorce en una servilleta.
 
 ## Relaciones
-- **R-01 Lucía y Pedro:** él en la puerta del depósito, mirando hacia adentro, mientras ella entra en once días. Estado: la guardia es por ella.
-- **R-04 Lucía y Susana:** la tumba a la mañana; Susana a su izquierda en la cadena; "Raúl". Estado: cerrada (madre e hija en la tumba).
-- **R-07 Lucía y Raúl:** la tumba; rechaza la retractación; en la sesión, 2003 primero y después las noches sobrias de él; escribe en su cuaderno. Estado: le devuelve el nombre.
-- **R-11 Lucía y Gastón:** la nota técnica; la planilla en la sesión. Estado: cerrada.
-- **R-13 Lucía y Dekker:** en la cadena, ve a la Nr. 17 que leyó en el protocolo. Estado: cerrada (dos que leyeron lo mismo y lo vieron).
-- **R-14 Lucía y Nadia:** el suero; la cuida desde afuera de la cadena (la Lista que organiza va a cap-38). Estado: la enfermera de su ausencia.
-- **R-15 Lucía e Ismael:** en la cadena (su disolución de la Comunidad va a cap-38). Estado: testigo.
-- **R-19 El oficial del parte:** abre la puerta sin que nadie se lo pida y le sostiene la mirada al prefecto que llama por radio. Estado: el que abrió.
-- Hilos que mueve: H-01 (el archivo entero), H-06 (cierra: Caroline en el Senado), H-07 (el Umbral en la cadena), H-09 (cierra: 2003 primero; la retractación rechazada), H-11 (la nota de Gastón; PF-12 se desarma), H-12 (los 211 nombres, revelados en la ausencia), H-13 (la jueza prohíbe), H-14 (el último fragmento, vis. 3), H-15 (Pedro en la puerta).
+- **R-01 Lucía y Pedro:** «Declarala vos.»; «¿Pasaste por abajo?»; «Voy a estar en la puerta.»; él en el marco, mirándola a ella. Estado: la guardia es por ella.
+- **R-04 Lucía y Susana:** la tumba; «Raúl»; a su izquierda en la cadena. Estado: cerrada.
+- **R-05 Lucía y Kreimer:** la visita del 29; muere el 30. Estado: cerrada sin perdón en palabras.
+- **R-07 Lucía y Raúl:** 2003 primero; las columnas de él con la letra de ella. Estado: le devuelve el nombre.
+- **R-08 Lucía y Tomás:** el entierro, la orilla, la Chola; el epígrafe. Estado: cerrada sin despedida.
+- **R-11 Lucía y Gastón:** limpio ante la jueza; la nota técnica; «Cronometrá vos». Estado: cerrada.
+- **R-13 Lucía y Dekker:** encabeza una fila; ella ve a la diecisiete. Estado: cerrada.
+- **R-14 Lucía y Nadia:** la cuenta con condiciones; la puerta; el suero. Estado: la enfermera de su ausencia.
+- **R-15 Lucía e Ismael:** apura la espera; encabeza una fila. Estado: testigo.
+- **R-19 El oficial del parte:** abre sin que nadie se lo pida. Estado: el que abrió.
+- **Lucía y Malena** (sin ID): «El plan era tuyo»; la apertura, sin cámara.
 
 ## Escena grande
-**EG-6, la sesión del depósito** (`plan-general.md` §3; `final.md` §6 y §10).
-- **Geografía.** La avenida Bustillo frente al Centro Atómico, con la parada del colectivo y las cámaras; el cerco de alambre, al que el pabellón del lote Huemul está pegado; en el alambre, frente a la puerta del pabellón, el portón de servicio de la guardia de Prefectura, con cadena y la llave del que está de guardia; la puerta del pabellón, con el sello del juzgado, a unos pasos del portón. Los ciento ochenta esperan en la vereda, sin cruzar el predio; la barrera del personal y la seguridad del Centro quedan lejos, en la entrada principal. Adentro: piso de cemento; el núcleo sobre tacos de madera bajo una lona, que se corre; colchonetas en cuatro filas que salen de un punto junto al casco; suero colgado de las vigas. Afuera, la olla de Facundo.
-- **Quién está dónde y qué tiene.** Lucía junto al casco, sin guantes, con el cronómetro de Raúl y su último cuaderno; Susana a su izquierda; Dekker, Ismael y unos ciento ochenta de la playa en la cadena; Nadia con el suero y voluntarios, afuera de la cadena; Gastón con la planilla; Malena con la cámara (en la vereda, al teléfono, cuando se abre la puerta; adentro después); Pedro en la puerta, de espaldas a la calle; el oficial del parte, un prefecto que se corre y otro que se planta con la radio; la prensa en la vereda, desde que la puerta ya está abierta; Facundo.
-- **Escaladas.** (1) La puerta: el oficial del parte, de guardia la noche que Lucía eligió, abre; uno se corre y el otro llama por radio con los ojos en él; la apertura queda fuera de cuadro; la policía que trajo esa llamada llega y Nadia la frena con la verdad de R4: no se despiertan, no tragan, y son ciento ochenta. (2) Los ciento ochenta lo despiertan mirándolo y pierden decenas de minutos de pie; Lucía espera con la planilla a que el costo baje. (3) Lucía toca y muestra primero su propia grabación de 2003, delante de su madre.
-- **Vuelco.** Hanna entera; los nombres. Y, al final, la mujer de la galería.
-- **Regla del objeto en juego y su costo.** R9 y R10 (la cadena reparte; el foco paga la séptima parte), R15 y R16 (mirar cobra y despierta), R20 (solo el núcleo, a quien pide ver, da el archivo entero), R12 (no inventa: lo que se ve es testimonio), R13 (graba entero: su recuerdo de 2003 quedó grabado cuando tocó la astilla en mayo). Unas 1.850 horas en total; Lucía, once días; los demás, de seis a diez horas.
-- **Imagen que se lleva el lector.** Pedro de espaldas a la calle en la puerta de un pabellón, mirando hacia adentro, donde ciento ochenta personas sentadas de la mano tienen los ojos abiertos; y, al cerrar, la mujer de la galería de madera adentro de la ausencia de Lucía.
+**EG-6, la sesión del depósito** (`plan-general.md` §3; `final.md` §6).
+- **Geografía.** La vereda de la Bustillo frente al Centro, con la parada del colectivo; el cerco de alambre, al que el pabellón viejo está pegado; el portón de servicio del alambre, con cadena y candado; entre el portón y la puerta, unos pasos; la puerta con la faja del juzgado. Adentro: piso de cemento, el bulto bajo la lona verde sobre tacos, con otra faja; colchonetas con cartón abajo; el suero de una viga.
+- **Quién está dónde y qué tiene.** Lucía, sin credencial, con el último cuaderno de su padre y el cronómetro (que pasa a Gastón); Susana en el banco de la parada y después a su izquierda; Gastón con la planilla de los ciento ochenta; Nadia y los voluntarios con mantas plateadas; Ismael y Dekker a la cabeza de dos filas; Malena al teléfono, de espaldas, y después filmando desde la pared; Pedro en el marco, con la férula; el oficial de anteojos, un prefecto que se corre y otro con la radio; la policía y el gendarme de la barrera; la prensa, cuando la puerta ya está abierta; Facundo con la olla.
+- **Escaladas.** (1) El portón: el oficial mira a la gente que dejó de hablar, pasa un colectivo, «Señor»; abre; el tercero habla por radio sin sacarle los ojos de encima. (2) Los ciento ochenta lo despiertan mirándolo y pierden media hora de pie; la primera hora vuelven tarde; Ismael apura; una señora se va. (3) La policía: el joven que se asoma y se queda; Nadia en la puerta.
+- **Vuelco.** Lucía pide primero lo suyo; adentro, la diecisiete entera, y al final la mujer de la galería.
+- **Regla del objeto en juego y su costo.** R15 y R16 (mirar cobra y despierta; dos meses de lona lo durmieron), R9 y R10 (la cadena reparte; el foco paga la séptima parte), R20 (solo el núcleo da el archivo entero), R12 y R13 (no inventa; graba entero: su 2003 quedó grabado cuando tocó la astilla en mayo), R4 (al ausente no se lo mueve). Lucía, once días; los demás, de seis a diez horas.
+- **Imagen que se lleva el lector.** Pedro en el marco, de espaldas a la calle, mirando hacia adentro; y, al cerrar, la mujer de la galería de espaldas, a contraluz, y un nombre que nadie sabe de quién es.
 
 ## Promesas que siembra
-- **Progreso de P-009 y P-010** (la isla, la galería, la señora que canta; la palabra con chasquidos): el último instante, con el sonido del nombre. Pago: cap-99.
+- **P-505** El pedido de sesión: el escrito del viernes 31 (anclas: «Solicito una sesión con el elemento secuestrado…»). Pago en este mismo capítulo: «No ha lugar».
+- **P-502** La credencial (ancla: «Sacó de la billetera la credencial que no había abierto la barrera y la dejó al lado del teléfono.»). Pago en este capítulo: «Ya la tenía».
+- **P-506** El pasaporte, sobre la mesa de la jueza. Pago en cap-99.
+- **P-520** La audiencia por el pedido de Estados Unidos: «Para el pedido que anuncia Estados Unidos fijé audiencia en septiembre.»; «el lunes 21». Pago en cap-38 (la radio).
+- **Progreso de P-009 y P-010** (la galería, la mujer que canta; la palabra con chasquidos): el último instante, con el sonido del nombre. Pago en cap-99.
+- Del epígrafe (fuente de siembra «epígrafe parte-5 (cap-37)»): P-024, P-077, P-083, P-202, P-207.
 
 ## Promesas que paga
-- **P-007** Hanna Lewin ("Ana Levín, Breslau"; "H. L."): entera.
-- **P-043** Los nombres "en un idioma raro": los nombres enteros (la cifra, doscientos once, la da la Lista en cap-38).
-- **P-013** Raúl no estaba borracho las primeras noches: visto por ciento ochenta.
-- **P-028** La cadena al soltar.
-- **P-029** El reparto; el foco paga más.
-- **P-036** El objeto no inventa: lo que se ve es testimonio. Pago por demostración, sin página de testigo: Lucía pide primero lo suyo («Para que nadie diga que elegí qué mostrar.»; «Lo que yo dije en 2003, ante la comisión») y la cadena la ve a los veintidós años diciendo confusión («Lo decía bien.»).
-- **P-042** La declaración de Lucía en 2003: mostrada primero.
-- **P-058** Los cuadernos de Raúl: Lucía escribe las horas de la sesión en las columnas del último.
-- **P-053** Caroline: el Senado; se saca un guante y lee una declaración de abogados; lo que vio no lo cuenta.
-- **P-035** Dos lóbulos; el africano se ahonda (la nota técnica; la consecuencia es de cap-99).
+- **P-080** La memoria con el video del cesio: a la pantalla del secretario.
+- **P-101** El acta de mayo: «En mayo firmé que la había devuelto. No la devolví.»
+- **P-016** (pago público) Gastón limpio, con el nombre entero.
+- **P-040** El cuerpo de Pedro y el agua fría: «Hipotermia grave»; la mano; «No vuelve a navegar.»
+- **P-087** «El acta nueva ya no dice «estufa a leña».»
+- **P-176** Kreimer adelgaza: el cuello al que le sobran dos dedos, el páncreas, el colchón desnudo.
+- **P-086** El pabellón viejo del lote Huemul (cap-01): la sesión, en el mismo pabellón.
+- **P-509** La causa de mayo: «Ya fuiste a la indagatoria, sabés lo que es.»; la gerencia ofrece levantar la presentación.
+- **P-119** El concurso: «queda como estaba, intacto»; lo pierde al dejar la credencial.
+- **P-502** y **P-505** (sembradas arriba).
+- **P-067** La jueza: retiene el casco; «No ha lugar».
+- **P-053** Caroline: el guante, el Senado, una declaración de abogados.
+- **P-035** Dos lóbulos; el africano se ahonda (la nota técnica).
+- **P-504** La estación de Gastón frente al Brazo: la caída local de las dos y catorce.
+- **P-501** El oficial del parte: de guardia la noche que eligieron por él; abre.
 - **P-039** La guardia: Pedro en la puerta, mirando hacia adentro.
-- **P-067** La jueza: prohíbe la sesión (la resolución, discutida en la mesa; una línea citada).
-- **P-501** El oficial del parte: de guardia la noche que Lucía eligió por él, abre la puerta sin que se lo pidan.
-- **P-502** La credencial: la devuelve en la entrada del personal; esa noche entra de frente.
-- **P-119** El concurso de junio (cap-05, «Junio, dicen.»; en suspenso desde cap-10): el gerente lo ofrece «intacto», todavía sin sustanciar en septiembre; ella lo pierde al devolver la credencial.
-- **P-509** La causa de mayo que la Gerencia movió (cap-15, alfa: la cédula de indagatoria en el sobre de Mesa de Entradas; progreso en cap-17 y cap-35): el gerente ofrece retirar la denuncia; ella rechaza y la causa sigue (cap-99, «imputada en la causa»). Eco de la siembra: la palabra «indagatoria» y la mano de la Gerencia, no la de Kreimer.
-- **P-086** El pabellón viejo del lote Huemul (cap-01): la sesión, en el mismo pabellón donde empezó el catálogo.
-- **P-504** La estación de Gastón frente al Brazo: la caída local de las 2:14, sin explicación natural, en la nota técnica (PF-12 se desarma; la nota que le llega a Abigail es consecuencia de cap-99).
-- **P-505** El pedido de sesión: la resolución del jueves 10 lo niega, cita la planilla y Malena la publica.
-
-Ecos (no son pagos: ya se pagaron antes): **P-005** "Es schreibt mit", en boca de Hanna (pagada en cap-19); **P-006** "El nueve de febrero" (pagada en cap-26): la muerte de Hanna no se pide ni se muestra, y el objeto no da fechas (R7); si la fecha aparece, es algo que Hanna dice en voz alta, no un dato.
+- **P-007** Hanna Lewin, entera; **P-043** los nombres «en un idioma raro»; **P-013** Raúl sobrio; **P-042** 2003, mostrado primero; **P-036** no inventa («Lo decía bien.»); **P-028** y **P-029** la cadena y el reparto; **P-058** el último cuaderno de Raúl.
+- Ecos (ya pagadas): **P-104** («cuatro y cuarenta», el cuarto pozo); **P-005** «Es schreibt mit».
 
 ## Pistas
-- **RV-11**: el último instante (una mujer en una galería de madera, de espaldas y a contraluz, nunca la cara; un chico rubio que la llama por un nombre con chasquidos; una isla de piedra), visibilidad 3; cap-99 depende de que nadie le haya visto la cara; la nota técnica de Gastón que circula entre geofísicos del Atlántico Sur, visibilidad 1.
-- **PF-12** se desarma, con la nota técnica contada en estilo indirecto y sin diálogo que la explique: el 30 de junio fue la tormenta; el 23 de julio Hermanus no registró nada; la caída de las 2:14 fue local. Queda: no hay otro testigo; lo que agranda el mundo en cap-99 es una memoria.
+- **RV-11** (vis. 3): el último instante; nunca la cara. La nota técnica de Gastón que va a circular desde Hermanus (vis. 1).
+- **RV-10** (vis. 2): Pedro en la puerta, mirando hacia adentro; la guardia de 1984 al revés.
+- **PF-12** se desarma: la tormenta de junio, Hermanus sin caída el 23 de julio, la de las dos y catorce local.
 - **PF-13** empieza a desarmarse: la palabra con chasquidos es un nombre (de quién, no).
-- **RV-10** (vis. 2): Pedro en la puerta, la guardia de 1984 al revés.
+- El epígrafe pone a Tomás dos veces y al oficial de 1984 («Ya está») a un capítulo de donde Pedro nombra a Olaciregui.
 
 ## Revelación
-- **Los 211 nombres enteros** (`revelaciones.md` §4: protegidos hasta este capítulo). Pieza: **HS-04**, solo en esto: Hanna Lewin, Nr. 17, recitaba en voz baja los nombres de los muertos de la instalación y de su subcampo, con edad y pueblo cuando los sabía, en polaco, en ídish, en húngaro y en alemán, "para que alguien los guarde"; "Es schreibt mit". Nada de su fusilamiento en página.
-- **Que la palabra con chasquidos es un nombre**: solo el sonido y la escena (la mujer, la galería, el chico rubio, la isla). Pieza: **HS-02**, únicamente lo que cabe en ese instante; nada de Shark Island por su nombre, ni Vogel, ni de quién es el nombre (eso es de cap-99).
-- La verdad sobre Raúl (sobrio, anotando la hora) dicha ante ciento ochenta: el lector la conocía desde cap-22; lo nuevo es que es pública.
+- **Los nombres** (`revelaciones.md` §4). Pieza **HS-04**, solo en esto: Hanna Lewin, Nr. 17, recitaba en voz baja los nombres de los muertos, con edad y pueblo cuando los sabía, en polaco, ídish, húngaro y alemán; «Es schreibt mit». La cifra no va en la prosa; nada de su muerte.
+- **Que la palabra con chasquidos es un nombre.** Pieza **HS-02**, únicamente lo que cabe en ese instante: la galería, la mujer de espaldas que canta, el chico rubio, la isla de piedra. Nada de Shark Island, de Vogel ni de quién es el nombre.
+- Que lejos de la Anomalía el núcleo se duerme, dicho por primera vez en voz alta y ante la ley (el lector lo tenía desde cap-33).
 
 ## Recordatorios
-- **Susana y 2003** (cap-29; deriva de cap-29 v5, A-4 y A-5): sabía de antemano que Lucía iba a declarar («Te planché la blusa») y leyó los cuadernos en 2003, uno por noche, en la cocina de Melipal; en el garaje sirvió dos platos y dejó el tercero vacío (P-142). La cerradura del garaje es nueva, de mayo, y la llave la tiene Susana: la de latón «Garaje» de Lucía ya no abre. «Yo también estaba.» en la tumba se apoya en eso.
-- **Susana** (cap-35): los táperes de lentejas, «Este es para el capitán.», el médico que habló «como si yo fuera un perchero»; termina frases; aquí, una frase que no termina nadie.
-- **La credencial** (cap-35; deriva de cap-35 v5, A-1): no la desactivó la CNEA sino la orden del juzgado del lunes 27 (la lista del pabellón viejo vino con el núcleo; «Ahora la tarjeta no la reconoce el sistema»); hasta el viernes 24 entraba a la biblioteca. Está en la billetera desde la barrera y el viernes 31 la dejó al lado del teléfono. El gerente ofrece reactivarla para la entrada del personal, no para el pabellón, que sigue siendo del juzgado.
-- **Kreimer** (cap-35; A-2): murió el jueves 30 y la página no lo nombró; si la escena 1 lo nombra, la muerte entra como dato confirmado en acto, en media línea.
-- **Caroline** (cap-33): los guantes, en la tele.
-- **La planilla de la noche** (cap-33; deriva de cap-33 v3, A-1 y A-8): la nota de Gastón dice «Kp 2. Noche de sobra quieta», no `Kp 0`; si Gastón la cita en la nota técnica, con esas palabras. Cap-33 no puso en página el plan de Wade (el accidente de obra) ni la jueza a las diez: si la resolución o la discusión los necesitan, entran como dato nuevo, no como algo que el lector ya leyó. **El motivo de Olaciregui sí está desde cap-33 v13** (deriva de cap-33 v15, A-3), en la cabeza de Lucía: la chapa del ochenta y cuatro y que se sacó de la orilla «para que la orden la diera el jefe en el lugar». «Los dedos se iban cerrando de a uno.» (lo que vio Hanna) se reconoce sin glosa: nadie lo vuelve a explicar, y Pedro solo sabe lo que Lucía le haya dicho.
-- **Ismael** (cap-34, "Eran muertos"): en la cadena, con la campera de jean y la túnica debajo (se la saca en cap-38).
-- **Dekker** (cap-34): el cuaderno de tapa dura; en la cadena, sin él.
-- **El último cuaderno de Raúl** (cap-26, cap-29): las columnas con la hora antes y después.
-- **El oficial del parte** (cap-34; en cap-35 no aparece, deriva de cap-35 v9, A-2): el lector lo vio por última vez en la playa, joven, de anteojos, con la libreta de tapa dura y el lápiz, preguntando cómo se escribe «Yáñez». Cuando Malena o Pedro lo nombran («el de anteojos») o cuando Lucía lo ve en la puerta, un rasgo de esos (los anteojos, la libreta o el lápiz) lo identifica; nadie dice que lo vieron en el galpón ni en la puerta del pabellón en julio.
-- **El temblor de la tarde del 21** (deriva de cap-31 v16, A-2): en cap-31 la pantalla de Gastón mostró «un temblor fino, de pocos nanoteslas», sin marca. En la nota técnica (P-504) es ruido de fondo, la línea base contra la que se mide; la única firma del núcleo es la caída de las 2:14 (R21: aparece solo cuando el núcleo actúa fuerte). Nadie lo lee como el núcleo despierto la víspera.
-- **Pedro y la Armada** (cap-36; deriva de cap-36 v3, A-1): conserva el grado de capitán de navío; no puede usar uniforme, grado ni distintivos en actos y ceremonias de la Fuerza; perdió la invitación al centenario de la Base; las actuaciones por presunta falta gravísima siguen fuera de página (dejó vencer el descargo el viernes 14) y la destitución no se resuelve en el libro. Nadie dice que lo destituyeron ni que le quitaron el grado; «capitán» sigue siendo correcto.
-- **La audiencia del pedido de Lucía** (cap-36; deriva de cap-36 v3, A-3): Lucía dijo el 29 de agosto «La jueza fijó audiencia para mi pedido. En septiembre.» y «Pedí la sesión con un testigo de cada parte y un cronómetro que no sea el mío.». La audiencia es el jueves 10 a la mañana, por videoconferencia, con la defensora, fuera de página; la resolución que llega impresa al ahumadero esa tarde es la que sale de ella, y su «no ha lugar» contesta también el testigo de cada parte y el cronómetro ajeno. Ninguna audiencia después del 10.
-- **La nota de Malena del jueves 13 de agosto** (cap-36; deriva de cap-36 v3, A-4): las voces de la playa, Lucía con nombre y apellido, una sola foto (la cara de Caroline en el hotel de junio; la de la mano la tiene Pedro). Desde el 13 el testimonio de Lucía y la cara de Caroline son públicos. Olaciregui la pidió por el defensor el miércoles 26 y Malena le contestó con el enlace.
-- **Olaciregui** (cap-36; deriva de cap-36 v3, A-6): está detenido y el jueves 13 de agosto no declaró («Ni el nombre. Pidió un té.»); en el pasillo solo dijo «¿Cómo anda tu viejo?». Dónde está detenido y ante quién se negó no se dice; si hace falta, entra nuevo y en acto.
-- **1984 y Malena** (cap-36; deriva de cap-36 v3, A-5): antes del sábado 29 de agosto Malena sabía solo «embarcado», el destructor y el comandante; Pedro no se lo contó a Silvia («Se lo iba a contar cuando me retirara»). Ninguna escena pone a Malena ni a Silvia sabiendo antes dónde estaba Pedro el 28/6/1984.
+- **La astilla**: desde esta noche, en el cajón de la mesa de luz de Pedro, en el pañuelo anudado; la declara él en cap-38.
+- **El oficial del parte** (cap-34): los anteojos y la libreta; Pedro lo identifica por altavoz («El que escribió el nombre cuando su superior le dijo que eso no iba en un parte.»).
+- **Susana y 2003** (cap-29): leyó los cuadernos en 2003 y planchó la blusa; «Yo también estaba.» se apoya en eso.
+- **Kreimer** (cap-33): tomó un turno en el agua, una hora quince; custodiado desde la playa.
+- **Pedro y Lucía** se tutean desde cap-34.
+- **Ismael y Dekker** (cap-34): Dekker sin el cuaderno en la cadena.
 
 ## Exposición
-- **Cifra del capítulo** (tercera evaluación de la parte-1, mejora 5; `plan-general.md` §14.5): ciento ochenta testigos. La cifra de la Lista no va en la prosa (ya en la ficha); la cuenta contra Nadia se dice una vez. Las otras horas y medidas de esta ficha son andamio: entran en la planilla como documento, una por escena como mucho, o no entran.
-- **NECESARIO 1.** Por qué hace falta la cadena: sola, el pedido cuesta unos setenta y siete días y la mata; con unos ciento ochenta, ella paga unos once días y los demás de seis a diez horas. Vía: **conflicto** (la cuenta en voz alta contra Nadia).
-- **NECESARIO 2.** La nota de Gastón: el 30 de junio fue la tormenta; la de las 2:14, local y sin explicación natural. Que el lóbulo africano se ahonda más rápido ya está en página desde cap-10 (la servilleta): aquí entra como cifra confirmada, no como dato nuevo. Vía: **hallazgo** (Gastón con la nota impresa) y **discusión** breve.
-- **NECESARIO 3.** La jueza prohíbe la sesión (Estados Unidos, la Cancillería, los peritos). Vía: **discusión** (Nadia con la resolución subrayada contra la cuenta de Lucía; una sola línea citada).
-- TEXTURA: Caroline en el Senado; la olla en la vereda; las cámaras en la Bustillo.
+1. **NECESARIO:** por qué hace falta la cadena: sola, setenta y siete días, y la mata; con ciento ochenta, unos once días ella y de seis a diez horas los demás. Vía: conflicto (la cuenta contra Nadia, escrita en el dorso de la resolución).
+2. **NECESARIO:** la jueza prohíbe la sesión y fija audiencia por el pedido de Estados Unidos. Vía: documento en fragmentos (Nadia lee «No ha lugar» y una sola línea citada).
+3. **NECESARIO:** la caída de las dos y catorce fue local; el 30 de junio fue la tormenta. Vía: hallazgo (la nota técnica en tres hojas, en estilo indirecto).
+- TEXTURA: Caroline en el Senado; Samoré; la olla en la vereda; las cámaras.
 
 ## Reglas del objeto en juego
-- **R9 y R10** (la cadena; el foco paga la séptima parte): mostradas en cap-10 y cap-17, probadas en cap-19 y cap-29; aquí resuelven (sin cadena, la mataría).
-- **R20** (solo el núcleo, a quien pide ver, da el archivo entero): mostrado en cap-08 y cap-09, probado en cap-19 y cap-22.
-- **R12 y R13** (no inventa; graba entero): lo que se ve es testimonio; su recuerdo de 2003 quedó grabado cuando tocó la astilla en mayo (cap-08).
-- **R15 y R16** (mirar cobra y despierta): los ciento ochenta lo despiertan antes de que ella toque; dos meses de cajón lo habían dormido.
-- **R2** (por dentro dura un instante): el final del capítulo es ese instante.
-- **R21**: la nota de Gastón (la firma).
-- **Con el núcleo muy despierto** (R20, `sistema.md` §2): lo que despierta del todo al núcleo es el pedido de horas con ciento ochenta mirando; los once días son ausencia, no pedido (R2). El último fragmento llega al final de la ausencia de Lucía, cuando los demás ya volvieron: solo lo ve ella (R9 con la precisión de R10: cada uno vuelve cuando terminó de pagar lo suyo; sembrado en cap-19, la voz que solo oye Lucía). Por eso nadie más dicta ese nombre en cap-38.
+- **R8** (lejos de la Anomalía se duerme): dicha ante la ley y citada por la jueza.
+- **R15 y R16** (mirar cobra y despierta): los prefectos de espaldas en el galpón; los ciento ochenta lo despiertan; el policía joven.
+- **R4** (al ausente no se lo despierta ni se lo mueve): Nadia en la puerta.
+- **R9 y R10** (la cadena; el foco paga la séptima parte): mostradas en cap-17, probadas en cap-19 y en la playa; acá resuelven.
+- **R20, R12, R13**: el archivo entero; no inventa; graba entero.
+- **R2**: el final es un instante. **R9**, con la precisión de R10: cada uno vuelve cuando terminó de pagar lo suyo; el último fragmento le llega solo a ella (sembrado en cap-19).
 
 ## Apertura
-**En diálogo**: "Firmás y el lunes tenés la credencial." Contrapunto con el epígrafe fijo (Tomás, 2026: "Pedido: sostener. Duración del pedido: 41 min. Costo: excede."): el registro del hombre que se quedó, antes de una institución que le ofrece a Lucía irse.
+**En imagen quieta**: el casco bajo la lona verde y los cuatro prefectos de espaldas. Hace eco del epígrafe (Tomás en la cámara en 1952 y en el agua en 2026). Distinta de cap-34 (en acción).
 
 ## Gancho final
-**Imagen**, adentro de la ausencia de Lucía: una mujer en una galería de madera, de espaldas, sin cara, a la que un chico rubio llama por un nombre con chasquidos, y una isla de piedra detrás (RV-11, vis. 3). No repite el tipo de cap-36 (decisión). Lo que pasa afuera mientras Lucía está ausente (los que despiertan dictan los nombres, la jueza al alba, la imputación, la disolución del Umbral) no se puede contar desde ella: lo cuenta Pedro en cap-38.
+**Pregunta**: «Lucía lo había oído entero, y no sabía de quién era.» Distinto de cap-34 (imagen). Lo que pasa afuera mientras está ausente lo cuenta Pedro en cap-38.
 
 ## Necesidades de investigación
-1. **Los 211 nombres** (`historia-secreta.md` HS-04 y §9): nombres polacos, ídish, húngaros y alemanes inventados, con pueblos y edades plausibles para los subcampos de Gross-Rosen, que no coincidan con víctimas reales identificables (regla del autor: va en la nota final y en el dossier, nunca en boca de un personaje; ver cap-38); la grafía correcta de cada uno (`hoja-de-estilo.md`). La escena usa diez o doce; la Lista completa es para cap-38 y la nota del autor.
-2. **El nombre nama** (`final.md` §14, punto 8; `historia-secreta.md` §9): la escena solo da su sonido; la grafía la fija el dossier del epílogo con una fuente nama.
-3. **Desobediencia a una orden judicial** sobre un elemento secuestrado (`final.md` §14, punto 5): qué delito comete Lucía, qué comete el prefecto que abre, qué hace el que no se corre (a quién llama por radio y qué le contestan), qué hace la jueza al llegar; si quedan imputados los ciento ochenta o solo la que tocó; si es verosímil que un pabellón del predio tenga salida directa a la Bustillo por un portón de servicio del cerco (si no lo es, el depósito se muda a un edificio que la tenga), y cuánto tarda la seguridad del Centro en llegar desde la entrada principal; qué hace la policía que llega de noche ante gente inmóvil con suero.
-4. **Cementerio de Bariloche**: dónde estaría enterrado un físico del Centro muerto en 2004.
-5. **Senado de Estados Unidos**: qué tipo de audiencia citaría a la presidenta de un contratista de defensa por un incidente en el extranjero; sin nombres de senadores reales.
-6. **Nota técnica de un observatorio**: cómo se escribe y por dónde circula una nota sobre una caída local del campo total entre servicios geológicos del Atlántico Sur (`final.md` §14, punto 11).
-7. **Colchonetas y suero para ciento ochenta personas inmóviles seis a diez horas**: qué haría falta (voluntarios, posición, vejiga, frío del piso de cemento).
-8. **La denuncia de un organismo público en una causa federal** (P-509): si la CNEA, como denunciante (o querellante), puede retirarse o desistir en septiembre y qué efecto tiene sobre una causa de acción pública con indagatoria ya tomada; si el fiscal sigue igual (lo esperable: la causa sigue). NO VERIFICADO.
+1. **Desobediencia a una orden judicial** sobre un elemento secuestrado: qué delito comete quien toca, qué el prefecto que abre, qué el que da parte por radio; si quedan imputados los ciento ochenta o solo la que tocó.
+2. **La retractación ante un organismo público** y el retiro de una denuncia en una causa de acción pública con indagatoria ya tomada (P-509). NO VERIFICADO.
+3. **Cementerios**: el de arriba de El Cruce en Villa La Angostura y el de Bariloche, para un físico del Centro muerto en 2004.
+4. **Nota técnica de un observatorio** sobre una caída local del campo: cómo circula entre servicios geológicos del Atlántico Sur.
+5. **Colchonetas y suero para ciento ochenta personas inmóviles de seis a diez horas**.

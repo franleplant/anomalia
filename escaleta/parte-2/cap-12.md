@@ -3,7 +3,7 @@
 **Recierre del 2026-12-02.** V29, ítem 2 del [plan de cortes](../../informes/plan-cortes-thriller.md). El sábado Pedro anota la patente al volver del almacén, y esa noche acuerda el viaje con Lucía en la cocina. El domingo Susana llama al departamento de Pedro. Las reglas de la Parte siguen en la cabecera de cap-08.
 
 ## Objetivo
-Lucía prueba en la costa lo que su padre escribió. La cifra respalda su hipótesis sobre la profundidad y le deja la duda del mar. Filma el contador mudo y guarda el video. El recibo de Javier orienta la búsqueda de la playa hacia San Antonio Este. Susana llama con la noticia del robo.
+Lucía prueba en Mar del Plata lo que su padre escribió. La cifra respalda su hipótesis sobre la profundidad y le deja la duda del mar. Filma el contador mudo y guarda el video. El recibo de Javier orienta la búsqueda de la playa hacia San Antonio Este. Susana llama con la noticia del robo.
 
 ## POV
 Lucía Etchart, 2026. Mide con números. El breve pasaje de la patente sigue a Pedro.
@@ -16,8 +16,10 @@ Lucía Etchart, 2026. Mide con números. El breve pasaje de la patente sigue a P
 Clima: otoño atlántico, viento del sur, 10 a 15 °C.
 
 ## Extensión objetivo
-**Extensión objetivo:** unas 1.450 palabras según el plan de cortes.
+**Extensión objetivo**: 1.500 palabras
+(Gamma, 2026-12-02: el texto cerrado v29 después del ítem 2 del plan de cortes; por debajo del piso, como cap-09 a cap-11, por prioridad de Fran. No se rellena.)
 
+Escena 1: 450. Escena 2: 650. Escena 3: 170. Escena 4: 230.
 
 ## Escenas
 
@@ -39,7 +41,9 @@ Clima: otoño atlántico, viento del sur, 10 a 15 °C.
 - **Hecho:** al volver del almacén, Pedro ve a media cuadra una pick-up gris plomo y anota la patente (P-165). La reconoce en cap-13.
 - **Objetivo de Lucía:** encontrar la playa que vio.
 - **Conflicto:** en la cocina, Pedro advierte sobre el control de Viedma y el domicilio fijado en Bariloche. Lucía le cuenta lo que le dijo la defensora.
-- **Resultado:** el recibo apunta a la costa de San Antonio Este. Pedro se ofrece a manejar y acuerdan salir temprano.
+- **Resultado:** sí, pero. El recibo apunta a la costa de San Antonio Este; pero en el control de Viedma ella puede quedar detenida.
+- **Decisión:** ir igual, con el domicilio fijado en Bariloche, y dejar que Pedro maneje («En los controles, usted duerme.»). Costo: viola las condiciones de la causa y pone a Pedro en el auto. Pregunta moral: ir a mirar contra la orden que la manda quieta.
+- **Pausa:** ninguna.
 
 ### Escena 4 — El garaje (domingo 24). Escena de reacción.
 - **Objetivo de Lucía:** salir temprano.

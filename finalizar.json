@@ -143,7 +143,7 @@
     "base": 26,
     "nueva": 27,
     "ganador": 32,
-    "final": 35,
+    "final": 37,
     "nota": ""
    },
    "cap-23": {
@@ -370,7 +370,7 @@
     "v1": 31,
     "modo1": 3,
     "paso": "hecho",
-    "final": 35
+    "final": 37
    },
    "cap-25": {
     "tipo": "trama",

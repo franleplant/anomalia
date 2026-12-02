@@ -15,7 +15,10 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única de
 - **Qué hace el lugar.** Laboratorio y espejo: es el lugar más hondo de la Anomalía del libro y a la vez el más ajeno al método de Lucía. Las mantas térmicas plateadas, los mantras para "pedir permiso", alguien que nombra luces del cielo como si respondieran: todo lo que ella desprecia le da los números más limpios que tuvo. Junio seco, humo de incendios en el valle (siembra del cierre del cerro en cap-19).
 
 ## Extensión objetivo
-**Extensión objetivo** de v30: unas 2.160 palabras (`informes/plan-cortes-thriller.md`, ítem 4). La ronda se cuenta desde afuera. La planilla y el testimonio de quienes vuelven sostienen la escena.
+**Extensión objetivo**: 2.200 palabras
+(Gamma, 2026-12-02: el texto cerrado v30, `informes/plan-cortes-thriller.md`, ítem 4. La ronda se cuenta desde afuera; la planilla y el testimonio de quienes vuelven sostienen la escena. Salen las condiciones a Nadia, el «Maestro» de Funes en la tarde, la calle Techada, el guía y la segunda mujer que vuelve.)
+
+Escena 1: 800. Escena 2: 120. Escena 3: 700. Escena 4: 580.
 
 ## Escenas
 
@@ -58,7 +61,7 @@ Percepción (evaluación de la parte-1, mejora 1; `personajes.md`): la única de
 12. **Gancho:** Funes abre la mochila para sacar las mantas plateadas; entre las mantas, la culata de un arma; él ve que ella la vio, y cierra el cierre despacio (peligro; P-054).
 
 ## Emoción
-- **Beat 4:** miedo físico en un lugar de folleto; lo carga cap-13 (la barranca, el auto en el borde). Medio: percepción alterada; la pick-up de culata entre los aliens de los bancos.
+- **Beat 4:** miedo físico en un lugar de folleto; lo carga cap-13 (la barranca, el auto en el borde). Medio: percepción alterada; la pick-up de culata en la calle de tierra, la misma de la barranca.
 - **Beat 8:** el lector siente la pena de Julián antes de que él la nombre, y que Lucía la convierte en dato. Lo carga cap-15 (el correo de Nadia, preocupada por su hermano). Medio: ritmo; las respuestas de los que vuelven se repiten en frases cortas, la misma mujer, la misma cocina.
 - **Beat 10:** calidez y culpa: alguien cuida a Lucía sin que ella lo pida, en el momento en que ella usaba a todos de muestra. Medio: el gesto (los dedos en la muñeca).
 - **Subtexto:** Lucía no dice que tiene una astilla ni para qué quiere la ronda; Ismael no dice que lo que más quiere es una firma de la ciencia; Julián no dice que ya había tocado la piedra solo.

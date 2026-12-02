@@ -2,6 +2,8 @@
 
 > **Alfa, lecturas completas (2026-11-23; `decisiones.md`).** cap-36 se funde en cap-35: los beats de cap-36 (Pedro–Malena, Pedro–Javier, Pedro–Olaciregui) pasan a cap-35, sección de Pedro. Beats nuevos: **Lucía–Nadia**, cap-31: Lucía le dice que la pregunta de Julián era suya; Nadia no la absuelve y se queda por el suero (lo que se ocultaban deja de estar oculto). **Lucía–Pedro**, cap-34: el primer «vos» de ella, en página. **Lucía–Gastón**, cap-35: Lucía lo deja limpio ante la jueza (pago público de «¿Vas a decir que no fui yo?»). **Lucía–Kreimer**, cap-35: un renglón suyo sobre 1997, sin perdón. **Pedro–Lucía**, cap-38: la relación cierra en la caleta («Es tuya.»), y el capítulo, en el sueño de Pedro.
 
+> **Cortes del lector de thriller (2026-12-02; `informes/plan-cortes-thriller.md`, ítems 1, 2, 8 y 9; `decisiones.md`).** cap-35 sale del orden. Sus beats de julio (Lucía: el galpón, el pasillo con Malena, el hospital, el entierro y la Chola, Kreimer, el escrito) pasan a cap-37; los de Pedro (antes cap-36, fundido en cap-35: el juzgado, Los Tilos, la Base) pasan a cap-38, con fechas nuevas (jue 24/9, mié 7/10, sáb 10/10). R-05 y R-08 terminan en cap-37; R-06, R-12 y R-18 terminan en cap-38. Salen de las tablas los beats que no quedaron en página (los táperes de Susana, «Andá a declarar lo que vimos», «Te van a decir que no», el aviso que Pedro calla en el hotel). La casa del Puerto sale de cap-11 y Necochea de cap-12.
+
 Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para cada relación importante: dónde empieza y dónde termina, qué se ocultan los dos y sus beats capítulo por capítulo. Sale de las líneas **Qué oculta**, **Arco** y **Decisiones por Parte** de `biblia/personajes.md`, y respeta `biblia/final.md` (caída: cada capítulo cierra una relación con nombre), `biblia/revelaciones.md` (RV, PF) y `biblia/facciones.md` §6.
 
 **Rediseño del 2026-11-04** (`decisiones.md`): los beats de cap-00 a cap-15 de R-01, R-02, R-04, R-05, R-06 y R-11 siguen las fichas nuevas del prólogo y las Partes Uno y Dos; donde una tabla de abajo y una de esas fichas no coinciden, manda la ficha.
@@ -26,20 +28,20 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | R-02 | Pedro y Malena | cap-02 (la nota) | cap-99 | distancia → padre e hija | él: 1996, 1984; ella: que el dato del lote se lo dio el padrino, que nunca le preguntó por miedo |
 | R-03 | Pedro y Javier | cap-02 (y cap-00 para el lector) | cap-99 | un hijo que cumple → un hijo que le cree y le cuenta | Javier: que se dio vuelta y no quemó; Pedro: que él no se dio vuelta en 1984 |
 | R-04 | Lucía y Susana | cap-03 | cap-37 (eco en cap-38) | distancia educada → madre e hija en la tumba y en la cadena | Lucía: 2003 dicho a medias, que su llamada trajo el robo, los cuadernos recuperados; Susana: que leyó los cuadernos en 2003 y entendió |
-| R-05 | Lucía y Kreimer | cap-01 | cap-35 | maestro → cerrada sin perdón en palabras | él: todo 1995-2004, H-41, las 3:12, la filtración, el cáncer; ella: que lo sabe desde mayo |
-| R-06 | Pedro y Olaciregui | cap-02 (el nombre en el teléfono; fuera: 1984) | cap-36 | mentor → enemigos → acusado y testigo | Olaciregui: 1984 desde su lado, la ficha "no apto", el sobre, la cuota, el dato a Malena; Pedro: el viaje, la astilla, Lucía |
+| R-05 | Lucía y Kreimer | cap-01 | cap-37 | maestro → cerrada sin perdón en palabras | él: todo 1995-2004, H-41, las 3:12, la filtración, el cáncer; ella: que lo sabe desde mayo |
+| R-06 | Pedro y Olaciregui | cap-02 (el nombre en el teléfono; fuera: 1984) | cap-38 | mentor → enemigos → acusado y testigo | Olaciregui: 1984 desde su lado, la ficha "no apto", el sobre, la cuota, el dato a Malena; Pedro: el viaje, la astilla, Lucía |
 | R-07 | Lucía y Raúl | cap-01 (Raúl muerto) | cap-37 | lo usa sin pensarlo → le devuelve el nombre | él, en los cuadernos: lo que vio; ella: lo que hizo en 2003 |
-| R-08 | Lucía y Tomás | cap-06 (la carta) | cap-35 | una carta sin mandar → cerrada sin despedida | él: dónde está la galería, el miedo; ella: que no le creyó la carta |
+| R-08 | Lucía y Tomás | cap-06 (la carta) | cap-37 | una carta sin mandar → cerrada sin despedida | él: dónde está la galería, el miedo; ella: que no le creyó la carta |
 | R-09 | Pedro y Tomás | cap-06 (el chofer de 1996) | cap-34 (el reloj) | el muchacho del auto → el que se lleva a la chica | Tomás: 1952 entero; Pedro: que fue el chofer y no preguntó |
 | R-10 | Tomás y Olaciregui | cap-00 (fuera: 1953) | cap-33 | el testigo y su visitante → "Me acuerdo de todo" | Tomás: lo que se acuerda, a quién escribió; Olaciregui: la inspección, Anselmo, que sabe de 1952 |
 | R-11 | Lucía y Gastón | cap-03 | cap-37 | amigos → el que lleva la cuenta | ella: que sabía que no había sido él (hasta cap-15, cuando él lo descubre); desde ahí, los dos: lo que ella le pidió callar |
-| R-12 | Pedro y Valeria | cap-18 | cap-36 | adversarios → dos que desobedecieron | ella: que le sigue el teléfono desde abril, que no se lo revisó a propósito; él: lo que fotografió |
+| R-12 | Pedro y Valeria | cap-18 | cap-38 | adversarios → dos que desobedecieron | ella: que le sigue el teléfono desde abril, que no se lo revisó a propósito; él: lo que fotografió |
 | R-13 | Lucía y Dekker | cap-13 (de lejos) | cap-37 | bandos opuestos → dos que leyeron lo mismo y lo vieron | él: el protocolo; ella: que lo busca para usarlo |
 | R-14 | Lucía y Nadia (y Julián) | cap-15 (el correo) | cap-38 | una creyente asustada y una física → la enfermera de su ausencia | Nadia: lo que Julián vio solo; Lucía: que la pregunta fue suya |
 | R-15 | Lucía e Ismael | cap-08 (el video) | cap-38 | él la usa → disuelve su fe en la Lista | él: que no denunció; ella: que lo necesita |
 | R-16 | Javier y Rosa (y Pedro) | cap-02 | cap-99 | una enfermera que anota → la que guardó el registro del libro | Rosa: nada; Javier: lo que dice sin saber |
 | R-17 | Lucía e Ibarra | cap-10 | cap-34 | la muñeca desnuda → el que eligió no ver | él: el terror desde cap-10 |
-| R-18 | Malena y Olaciregui | antes del libro (fuera) | cap-36 | padrino y ahijada → la periodista que lo fotografió y lo publica | él: por qué le pasó el dato; ella: de dónde salió el dato |
+| R-18 | Malena y Olaciregui | antes del libro (fuera) | cap-38 | padrino y ahijada → la periodista que lo fotografió y lo publica | él: por qué le pasó el dato; ella: de dónde salió el dato |
 | R-19 | El oficial del parte (con Pedro y Lucía) | cap-34 | cap-38 | un oficial joven que escribe → el que abrió | él: nada; Pedro: que lo va a entregar diciendo la verdad |
 
 ---
@@ -50,7 +52,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 
 **Lo que se ocultan.**
 - **Lucía a Pedro:** que sabe lo de Kreimer desde mayo (lo dice delante de él en cap-25); que leyó su aviso y fue sola (lo deja a la vista en cap-23, con el teléfono sobre la mesa); 2003 (cap-29); que desde el domingo 24 de mayo une el robo del garaje con su llamada del jueves desde el teléfono de él, y que el 5 de junio le mandó a ese teléfono, a sabiendas, las fotos de la carta de Tomás (cap-12, cap-13, cap-15; respuesta a `informes/estructura-parte-2.md` de la reescritura, ALTA-1). No lo dice nunca: en cap-23 las dos fotos quedan en la conversación, arriba del aviso, sobre la mesa; Pedro carga solo lo de su teléfono.
-- **Pedro a Lucía:** que fue a ver a Tomás y que en 1996 fue el chofer del visitante (cap-16; "Fui." en cap-23, donde ella le cobra la visita una vez, «Usted fue tres días después de que le mandé esto. Y yo me enteré por Tomás.», y él contesta con el vuelo y la ruta, no con 1996: deriva de cap-23 v17, A-1); el sobre de 1997, que une con el apellido en cap-24 y dice en cap-25, salvo quién se lo mandó, que anuncia en cap-29 («Lo de la cámara de frío»; ella: «Después») y dice en cap-31; el nado en el lago helado (cap-23); 1984 no se lo cuenta nunca: lo sabe por las notas que Malena publica después de cap-36.
+- **Pedro a Lucía:** que fue a ver a Tomás y que en 1996 fue el chofer del visitante (cap-16; "Fui." en cap-23, donde ella le cobra la visita una vez, «Usted fue tres días después de que le mandé esto. Y yo me enteré por Tomás.», y él contesta con el vuelo y la ruta, no con 1996: deriva de cap-23 v17, A-1); el sobre de 1997, que une con el apellido en cap-24 y dice en cap-25, salvo quién se lo mandó, que anuncia en cap-29 («Lo de la cámara de frío»; ella: «Después») y dice en cap-31; el nado en el lago helado (cap-23); 1984 no se lo cuenta nunca: lo sabe por las notas que Malena publica después de cap-38.
 
 **Beats.**
 | cap | beat | estado |
@@ -82,10 +84,8 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 32 | En la orilla, frente a Olaciregui, él sostiene la línea del plan de ella; después se mete en el agua. | — |
 | 33 | Ella lo releva primera; él queda ausente dos horas veinte y ella anota su tiempo. | relevo |
 | 34 | Ella coordina el rescate con el cronómetro y le dice "Todavía no."; él la ve decidir; cae en la nieve; no sabe qué pidió ella en el relevo; está despierto cuando ella vuelve y le da la hora; ella lo tutea por primera vez («¿Estabas con él? ¿A qué hora?»; deriva de cap-34 v11, A-1). | los dos de guardia |
-| 35 | Hospital: él le corrige a la enfermera el rumbo de la ventana, ella a él los miligramos; "Andá a declarar lo que vimos." (él la tutea por primera vez) y ella obedece por primera vez. | amigos |
-| 36 | (A distancia.) Por teléfono: "Te van a decir que no." "Ya sé." Ninguno pregunta qué va a hacer el otro. | — |
-| 37 | Él, de guardia en la puerta del depósito, mirando hacia adentro, mientras ella entra en once días. | la guardia es por ella |
-| 38 | Once días de guardia; el parte al despertar ("Diez días y once horas"); la ruta; en San Antonio Oeste la oye dictar el registro de Tomás y no le dice que la oyó, ni que el aviso que llevó a la Custodia a la casa de Tomás salió de lo que ella le dijo a Gastón y Gastón le escribió a él, al teléfono que leían ellos; en la caleta le da la astilla de su padre: "Es tuya." | la herencia |
+| 37 | Julio, el hospital: ella le cuenta lo que declaró y le devuelve el pañuelo con la astilla: «Es de tu papá. Declarala vos.»; él lo guarda en el cajón sin abrirlo. El jueves 30: «¿Pasaste por abajo?» «Sí.», y él le hace lugar del lado de la mano buena. Septiembre, por altavoz: reconoce al de la libreta; «Voy igual. Voy a estar en la puerta.» La noche del 19, en el marco, de espaldas a la calle, la mira a ella y nunca al casco mientras ella entra en once días. | la guardia es por ella |
+| 38 | Al alba, ante la jueza, «Sabíamos que esta noche estaba él.» la pone en la causa; once días de guardia en la silla; el jueves 24 declara la astilla ante la jueza; el parte al despertar («Diez días y once horas»); la ruta («Vas al estesudeste»); en San Antonio Oeste la oye dictar el registro de Tomás y a la mañana no le dice que la oyó; en la caleta le da la astilla de su padre: «Es tuya.», y ella cierra la mano sobre la tela. | la herencia |
 | 99 | Él está en la mesa y la oye confesar lo de octubre; no interviene. Ella aprieta en el bolsillo la astilla en el pañuelo. | se eligieron |
 
 **Silencios declarados:** ninguno pasa de cinco capítulos. De cap-16 a cap-22 la relación avanza a distancia, por mensajes leídos y no contestados: es el silencio de los dos, y cada beat es una decisión de callar.
@@ -97,7 +97,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 **Empieza** en cap-02 (rediseño 2026-11-04): la escena entera en la casa del Puerto, el recibo que él le saca de las manos. **Termina** en cap-99, cuando ella traduce para Abigail y da vuelta el teléfono. La herida: después de la muerte de Silvia él se encerró, y ella, que escribe sobre los crímenes de la dictadura en la Base, lo ve como un militar más que cubre a los suyos. Tiene razón en una cosa que no sabe (`personajes.md`, Pedro).
 
 **Lo que se ocultan.**
-- **Pedro a Malena:** 1996 (se lo dice en cap-20: "Manejé."); 1984 (Olaciregui se lo nombra en cap-30; él se lo confiesa en cap-36).
+- **Pedro a Malena:** 1996 (se lo dice en cap-20: "Manejé."); 1984 (Olaciregui se lo nombra en cap-30; él se lo confiesa en cap-38, frente a la Base).
 - **Malena a Pedro:** que el dato del lote se lo pasó su padrino "por si te sirve para lo de la Base" ("De prensa del Centro", cap-02; "Una fuente", cap-11; lo dice en cap-20); que el sábado 18 le contó al padrino que él vendía y vaciaba la casa (cap-02, P-153: él lo sabe por Olaciregui en cap-04; ella no sabe lo que costó); que nunca le preguntó qué hizo en esos años porque tenía miedo de la respuesta.
 
 **Beats.**
@@ -117,8 +117,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 31 | (POV Lucía.) "Prometeme que no lo vas a tocar." "Afirmativo." "En serio, Pedro." "Te lo prometo." | la promesa |
 | 32 | Él rompe la promesa en el agua, con ella grabando. | la promesa rota |
 | 34 | Ella queda ausente con la mano en el casco; él le separa la mano y la saca cargada hasta el bote; al volver, ella se sienta a su lado sin hablar. | él la saca |
-| 36 | Frente al alambrado, 1984, de espaldas al galpón; se da vuelta y lo señala; le pide que siga grabando y ella apaga el teléfono; ella pide permiso para publicar; él le da sus notas de servicio. | la verdad dicha |
-| 38 | (POV Pedro.) «—Pedro —dijo Malena desde la pared.»; su «Sí» a los turnos la pone en la causa; reenvía el correo de Gross-Rosen; está en el almuerzo del 11, sin réplica. Sin «Tomá, pa.» (la relación cierra en la Base, cap-35; «pa» vuelve en cap-99). | — |
+| 38 | (POV Pedro.) Al alba, «—Pedro —dijo Malena desde la pared.» y su «Sí» a los turnos, que la pone en la causa; reenvía el correo de Gross-Rosen. El sábado 10/10, frente al muro de la Base («Te estoy grabando, eh.» «Grabá.»): «Lo sé mejor que vos, Pedro»; «Me dijiste embarcado»; 1984 entero; él se da vuelta y señala el galpón con el brazo en alto; «A vos no.»; ella apaga el teléfono; «¿Lo puedo publicar, pa?»; él le da sus notas de servicio: «Todas. Publicalas.» El domingo 11, en el almuerzo, sin réplica. | la verdad dicha |
 | 99 | Trajo a Abigail con el sí de él; traduce y deja de traducir cuando importa; sabía lo de Vogel y lo guardó; da vuelta el teléfono. | — |
 
 **Silencios declarados:** ninguno pasa de cinco capítulos.
@@ -131,7 +130,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 
 **Lo que se ocultan.**
 - **Javier a Pedro:** todo y nada: la demencia lo deja decir sin saber qué dice. En sus ratos lúcidos, que no quemó el cuaderno (cap-24: "Este no lo quemé.") y que se dio vuelta (cap-28: "Miré.").
-- **Pedro a Javier:** que él no se dio vuelta en 1984. No se lo dice nunca a su padre: se lo dice a Malena (cap-36).
+- **Pedro a Javier:** que él no se dio vuelta en 1984. No se lo dice nunca a su padre: se lo dice a Malena (cap-38).
 
 **Beats.**
 | cap | beat | estado |
@@ -148,8 +147,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 28 | Pedro le lee la entrada del muchacho argentino; "Yo estaba de guardia. El alemán me dijo que no mirara. Miré." "Ya sé, papá." | el hijo le cree en voz alta |
 | 32 | Pedro repite el gesto de su padre: la mano en el borde del casco, el agua lisa como un vidrio. | el gesto heredado |
 | 34 | Tomás: "Usted tiene a quién ir a ver los domingos." Pedro sale vivo por su padre. | el hijo vuelve |
-| 36 | El domingo 9 le cuenta la playa; la entrada de Rosa de las 2:14 y el reloj de Tomás; "¿Y el señor que se quedó?" "Se quedó, papá." | el hijo que le cuenta |
-| 38 | (POV Pedro.) El almuerzo del domingo 11 en Los Tilos, en una oración (v13, siembra de P-097): Javier está, sin réplica ni gesto en página. La venia a Lucía llega solo por el renglón de Rosa en cap-99. | — |
+| 38 | (POV Pedro.) Los domingos de agosto le habló del tiempo. El miércoles 7/10 le cuenta la playa en orden y le muestra la mano de la férula; «¿Había mar de fondo?»; la entrada de Rosa de las 2:14 y el reloj de Tomás; «¿Y el señor que se quedó?» «Se quedó, papá.»; *meu fillo* desde la ventana. El domingo 11, el almuerzo en una oración (siembra de P-097): Javier está, sin réplica ni gesto. La venia a Lucía llega solo por el renglón de Rosa en cap-99. | el hijo que le cuenta |
 | 99 | Los cien años: Javier dice la palabra mirando a Abigail, y Pedro lo ve decir, por última vez, algo que nadie le creía y que era verdad. | cerrada |
 
 **Silencios declarados:** ninguno pasa de cinco capítulos.
@@ -176,9 +174,8 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 19 | Después de "Era mi papá. Estaba sobrio.", Lucía la llama y no puede decir nada; Susana: "¿Comiste?" | — |
 | 23 | (POV Pedro, a distancia.) Lucía, contando lo que vio en la galería: "Mi mamá tenía razón." | — |
 | 29 | El garaje: Susana espera en la puerta de la cocina a que Lucía prenda la lamparita; la cerradura de dos vueltas; la mano en la muñeca (P-510, sin nombrarlo). Lucía devuelve los cuadernos ("Los tuve diez días."); "Los leí en 2003. Enteros." | reconciliación |
-| 35 | Susana en el hospital, con dos táperes, uno para Pedro. | madre e hija |
 | 37 | La tumba a la mañana: "Yo también estaba. Ponete a mi lado."; "Raúl"; a la noche, a su izquierda en la cadena. | cerrada |
-| 38 | (POV Pedro.) En los turnos del hospital; al despertar, no le suelta la mano. | — |
+| 38 | (POV Pedro.) Despierta antes que su hija y no le suelta la mano; los turnos del hospital; la llave de su casa en la mano de Pedro. | — |
 
 **Silencios declarados:** cap-24 a cap-28 (Lucía tiene los cuadernos de Raúl desde cap-26 y no se los devuelve; el silencio es el beat que llega en cap-29) y cap-30 a cap-34 (el clímax: Susana no está en el Brazo).
 
@@ -186,7 +183,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 
 ## R-05. Lucía y Kreimer
 
-**Empieza** en cap-01 (veinticinco años de maestro y alumna detrás). **Termina** en cap-35, el miércoles 29 de julio: la única visita, con facturas, el día antes de que él muera. Es la ceguera elegida de Lucía: tiene la cuenta en cap-05 y decide no hacerla (RV-05).
+**Empieza** en cap-01 (veinticinco años de maestro y alumna detrás). **Termina** en cap-37, el miércoles 29 de julio: la única visita, con bolas de fraile, el día antes de que él muera; el jueves 30, la cama con el colchón desnudo. Es la ceguera elegida de Lucía: tiene la cuenta en cap-05 y decide no hacerla (RV-05).
 
 **Lo que se ocultan.**
 - **Kreimer a Lucía:** todo lo de 1995-2004; que en 1997 expuso a Raúl; que tiene H-41 en su estudio; que la sesión de las 3:12 fue suya; que filtró el borrador; el cáncer. Y lo que no se dice ni a sí mismo: que quiere que ella lo encuentre (HS-17).
@@ -209,7 +206,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 26 | Dina Huapi: H-41 abierta y la pila para quemar; "Querida."; él limpia los anteojos; ella pone el cronómetro de Raúl sobre el escritorio y lo hace andar: "Tenés lo que tarde en irme."; "Ernesto. Vino Lucía."; con el cronómetro andando, «¿A mi papá también?»; él empieza una anécdota, ve el cronómetro y dice «Sí.» (alfa; evaluación de la parte-4); ella se lleva lo de su padre y deja la copia de 2003 en la caja. Él no le ofrece nada. | ruptura |
 | 32 | (Lateral, POV Pedro.) Kreimer en la orilla, con Olaciregui, limpiando los anteojos; Pedro lo reconoce por la mano del sobre. | — |
 | 33 | 01:10: él deja la lapicera de la retractación sobre la piedra blanca y toma un turno en el agua; ella anota la hora y no le dice nada. | sin palabras |
-| 35 | La visita del 29: él limpia los anteojos y no explica nada de 1997 (beta, lecturas completas de la verificación de la alfa: sale lo de la piedra y el informe en rojo; lo que iba en el sobre lo lee Pedro en agosto); ella le dice «Las tres y doce» y él contesta la hora de cierre y que el cuarto pozo es suyo, sin razón; pregunta cuánto le cobró el turno ("Una hora quince"); ella le deja facturas y no le dice que lo perdona. Muere el 30. | cerrada sin perdón en palabras |
+| 37 | La visita del 29, con bolas de fraile y un federal en la puerta: él limpia los anteojos y no explica nada de 1997 (lo que iba en el sobre lo lee Pedro en septiembre, cap-38); ella le dice «Las tres y doce» y él contesta la hora de cierre y que el cuarto pozo es suyo, sin razón; pregunta cuánto le cobró el turno («Una hora quince»); «Gracias, querida.» El jueves 30 una enfermera le dice que fue esa madrugada. En septiembre, el gerente: «Osvaldo, que en paz descanse». Ella no le dice que lo perdona. | cerrada sin perdón en palabras |
 
 **Silencios declarados:** cap-16 a cap-21 (el lector lleva la cuenta solo: el epígrafe de cap-17, "a un doctor del Centro", y el índice de 1997 en cap-18) y cap-27 a cap-31 (Kreimer custodiado fuera de escena después de Dina Huapi).
 
@@ -217,7 +214,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 
 ## R-06. Pedro y Olaciregui
 
-**Empieza** para el lector en cap-02 (el nombre de Olaciregui en el teléfono, que Pedro no llama, y "el padrino" en boca de Malena) y en persona en cap-04 (el té del lunes 20); para ellos, en 1984, cuando Olaciregui lo puso de guardia en la puerta del galpón de buzos. **Termina** en cap-36: Olaciregui custodiado calla ante la jueza y Pedro declara. El mentor que lo eligió porque miraba para adelante y lo descartó en 1996 por escrúpulo; padrino de Malena.
+**Empieza** para el lector en cap-02 (el nombre de Olaciregui en el teléfono, que Pedro no llama, y "el padrino" en boca de Malena) y en persona en cap-04 (el té del lunes 20); para ellos, en 1984, cuando Olaciregui lo puso de guardia en la puerta del galpón de buzos. **Termina** en cap-38: Olaciregui custodiado calla ante la jueza y Pedro, ante la carbónica, lo nombra. El mentor que lo eligió porque miraba para adelante y lo descartó en 1996 por escrúpulo; padrino de Malena.
 
 **Lo que se ocultan.**
 - **Olaciregui a Pedro:** 1984 visto desde su lado; la ficha "no apto por exceso de escrúpulo"; que el sobre de 1997 destruyó a Raúl; que pagó la cuota de Los Tilos; que el dato del lote se lo pasó a Malena; que lo hace seguir.
@@ -239,7 +236,7 @@ Capa 6 del diseño (`workflow.md`, Fase 1), junto con `escaleta/hilos.md`. Para 
 | 32 | Frente a la rampa ocupada: Olaciregui ordena seguir izando; "Con la rampa ocupada no se zarpa."; un comentario sobre lo bien que salió la chica. | — |
 | 33 | (POV Lucía.) "Soltalo, Pedrito."; a las 02:05 Olaciregui entra a propósito en la ausencia de Ismael. | — |
 | 34 | Pedro, en la camilla, da el parte verdadero mientras Olaciregui lo oye sentado en las piedras sin dar órdenes. | acusado y testigo |
-| 36 | El pasillo del juzgado: lo traen custodiado; se miran; nadie habla; "No dijo nada. Ni el nombre." | cerrada |
+| 38 | El pasillo del juzgado federal de Bariloche, jueves 24/9: lo traen custodiado; Pedro sigue sentado (desde 1984 se ponía de pie); «¿Cómo anda tu viejo?», y Pedro no le da el parte. Ante la carbónica: «Ernesto Olaciregui. Era mi jefe.» La teniente: «No declaró. Ni el nombre. Pidió un té.» En la Base, a Malena: «En el muelle, Olaciregui me dijo que te lo iba a contar él. Ante la jueza no abrió la boca.» | cerrada |
 
 **Silencios declarados:** ninguno pasa de cinco capítulos.
 
@@ -272,7 +269,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 
 ## R-08. Lucía y Tomás
 
-**Empieza** en cap-06, cuando él escribe "a la física del Centro Atómico" y no manda la carta. **Termina** en cap-35: ella estaba ausente cuando él murió; en el entierro se queda con la Chola.
+**Empieza** en cap-06, cuando él escribe "a la física del Centro Atómico" y no manda la carta. **Termina** en cap-37: ella estaba ausente cuando él murió; en el entierro se queda con la Chola. El epígrafe de cap-37 lo pone dos veces, en 1952 y en 2026.
 
 **Lo que se ocultan.**
 - **Tomás a Lucía:** dónde está la galería (le miente en cap-21: "No sé dónde es eso"); que Pedro fue el chofer de 1996; el miedo.
@@ -290,7 +287,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | 27 | En el hospital, ella contesta con la planilla la pregunta de Pedro; él la oye y no pregunta nada. | — |
 | 31 | Él decide llevarlos en el bote; ella intenta disuadirlo; "¿Y quién le va a decir dónde cae a pique la costa, usted?"; ella cede. | confianza |
 | 34 | (POV Pedro; el relevo, POV Lucía.) "Todavía no.": ella lo deja sostener hasta que sale el último; a las 02:55, parada donde no tiene nada encima, pide el casco y las piedras que ve antes de que él suelte; él saca la mano. Pedro no sabe qué pidió (deriva de cap-34 v11, A-2). | el relevo |
-| 35 | El entierro; la ceremonia frente a la ceniza; no dice nada; la Chola se le sube a la falda: "A usted la eligió." | cerrada sin despedida |
+| 37 | El entierro del lunes 27 en El Cruce; la orilla frente a la ceniza; «Decí algo, Lucía.» y no dice nada; el acta ya no dice «estufa a leña»; la Chola se le sube a la falda: «Llévesela.» «Vivo sola.» «Ella también, desde el miércoles.» | cerrada sin despedida |
 
 **Silencios declarados:** cap-07 a cap-13 (todavía no se conocen; Tomás vuelve en cap-14).
 
@@ -298,7 +295,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 
 ## R-09. Pedro y Tomás
 
-**Empieza** en cap-06: Tomás recuerda que en 1996 el visitante vino con un muchacho de uniforme que no bajó del auto y lo miró por el parabrisas. **Termina** en cap-34: "Usted tiene a quién ir a ver los domingos. Llévese a la chica." y el reloj parado en la mano de Pedro (eco en cap-36).
+**Empieza** en cap-06: Tomás recuerda que en 1996 el visitante vino con un muchacho de uniforme que no bajó del auto y lo miró por el parabrisas. **Termina** en cap-34: "Usted tiene a quién ir a ver los domingos. Llévese a la chica." y el reloj parado en la mano de Pedro (eco en cap-38).
 
 **Lo que se ocultan.**
 - **Tomás a Pedro:** 1952 entero (en cap-16 lo cuenta a medias y sin decir dónde).
@@ -317,7 +314,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | 32 | Tomás lo trae en el bote, cuenta los cajones y se queda en el bote. | el que los trae |
 | 34 | Pedro va a relevarlo y Tomás lo frena: "Usted tiene a quién ir a ver los domingos. Llévese a la chica." A las 03:50 Nadia le da a Pedro el reloj parado. | cerrada |
 
-**Silencios declarados:** cap-07 a cap-13: es una relación de pocos encuentros, cada uno decisivo. El reloj la sigue en cap-36.
+**Silencios declarados:** cap-07 a cap-13: es una relación de pocos encuentros, cada uno decisivo. El reloj la sigue en cap-38 (Los Tilos y el sobre de la Armada).
 
 ---
 
@@ -362,7 +359,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | 26 | Al alba: "Ya podés decirlo." Él le ceba un mate y no contesta. | sin deuda de silencio |
 | 31 | Atornilla la estación en el patio del vecino. | socios |
 | 33 | Ella le deja la planilla y el cronómetro de su padre para entrar al agua; la planilla tiene huecos con la letra de él. | el que lleva la cuenta |
-| 37 | La nota técnica: "La tormenta de junio me hizo quedar como un tonto; la de julio no fue tormenta."; la planilla en la sesión. | cerrada |
+| 37 | El galpón, sábado 25/7: ante la jueza ella dice que la sesión no dice quién la abrió y que la que lo acusó en abril fue ella, «No había sido él.», y lo repite con el nombre entero para el acta; él no dice nada. Septiembre: la nota técnica; «Pudiste separarlas.» «Lo tenía crudo. Vos me dijiste.»; en la sesión, «Cronometrá vos», y el cronómetro de Raúl queda en su mano. | cerrada |
 
 **Silencios declarados:** cap-16 a cap-21 (Lucía en Capilla y en el Brazo, sin Gastón).
 
@@ -370,7 +367,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 
 ## R-12. Pedro y Valeria
 
-**Empieza** en cap-18, cuando ella lo detiene en el archivo. **Termina** en cap-36, cuando ella entrega el archivo de la Custodia al juzgado. Ella es Pedro a los treinta y tres: cree en la institución, no en la oficina.
+**Empieza** en cap-18, cuando ella lo detiene en el archivo. **Termina** en cap-38, cuando ella entrega el archivo de la Custodia al juzgado de Bariloche. Ella es Pedro a los treinta y tres: cree en la institución, no en la oficina.
 
 **Lo que se ocultan.**
 - **Valeria a Pedro:** que le sigue el teléfono desde abril; que no se lo revisó a propósito (su primera duda); que leyó la orden "con lo que haya adentro".
@@ -385,7 +382,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | 31 | (POV Lucía.) Trae el plan y el croquis y traza la línea por donde bajaría el casco. | — |
 | 32 | Marca a los peregrinos dónde sentarse. | — |
 | 33 | (POV Lucía.) Sube hacia las cargas y la bajan los custodios viejos; vuelve a cargar ausentes. | — |
-| 36 | En el pasillo del juzgado, con la caja de plomo de H-9 en las manos, hace un gesto con la caja; "No dijo nada. Ni el nombre." | cerrada |
+| 38 | (POV Pedro.) Jueves 24/9, el pasillo del juzgado de Bariloche: detrás del carro con las cajas del archivo de la Custodia, con la caja de plomo «H-9 — 1997»; en la vereda: «No declaró. Ni el nombre. Pidió un té. Buenas tardes, capitán.» | cerrada |
 
 **Silencios declarados:** cap-21 a cap-27.
 
@@ -430,8 +427,8 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | 31 | Nadia llega con el suero y le toma el pulso sin saludar; la cuenta clínica del agua; "nadie toca". | aliadas |
 | 33 | El suero; su turno; Funes la agarra al soltar. | aliadas |
 | 34 | (POV Pedro.) Le pide a Funes la piedra de su hermano y se la queda. | — |
-| 37 | Acepta la cuenta con condiciones; el suero; la cuida desde afuera de la cadena; "Si mueven a uno, lo matan." | la enfermera de su ausencia |
-| 38 | (POV Pedro.) Escribe la Lista en tres columnas; le da a la jueza la piedra con el cuaderno; turnos en el hospital. | cerrada |
+| 37 | Se opone (la sonda, la piel del sacro) y después acepta la cuenta con condiciones: veinte voluntarios, ella afuera de la cadena, el que tiembla no entra; en la puerta frena a la policía: «No se despiertan. No tragan.»; el suero; la campera de Lucía en sus manos. | la enfermera de su ausencia |
+| 38 | (POV Pedro.) Escribe la Lista en tres columnas; le da a la jueza la piedra de su hermano con el cuaderno; turnos en el hospital; al despertar, Lucía le pide a ella la mochila. | cerrada |
 
 **Silencios declarados:** cap-23 a cap-30 (Nadia vuelve a Córdoba con la muerte de su hermano; la caravana de cap-28 la mantiene en la memoria del lector).
 
@@ -474,11 +471,10 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | 18 | Rosa le sirve el caldo del domingo; Javier: "Sin novedad, señor." | — |
 | 24 | El cuaderno de Rosa pone a Pedro a buscar ("Lesen"); el traductor del teléfono de Rosa; Rosa anota "Este no lo quemé"; le da el repasador; "El doctor no lo deja viajar, mi hijo." | — |
 | 28 | Rosa en la mesa cuando Javier dice "Miré"; lo anota en verde. | — |
-| 36 | La entrada del 23 de julio, 2:14: "Ya lo están mirando todos. Que no tengan miedo."; Pedro le pide que el cuaderno no salga de Los Tilos: "Esto es de él." | el registro guardado |
-| 38 | (POV Pedro.) En el almuerzo del 11, Rosa saca el cuaderno de tapa azul y la birome verde, escribe un renglón y lo tapa con la mano (P-097); el renglón se lee en cap-99. | — |
+| 38 | (POV Pedro.) El miércoles 7/10, «Cortito, mi hijo»; la entrada del 23 de julio, 02.14: «Ya lo están mirando todos. Que no tengan miedo»; «Pongo que hizo el ruido.»; Pedro: «Esto no sale de Los Tilos, Rosa. Ni para un juzgado.»; ella: «Mire que yo a un juez no le miento». En el almuerzo del 11 saca el cuaderno de tapa azul y la birome verde, escribe un renglón y lo tapa con la mano (P-097); el renglón se lee en cap-99. | el registro guardado |
 | 99 | No quiere una desconocida que lo ponga de guardia el día de su torta; Javier dice la palabra con la entonación con que la llama a ella de noche; Rosa le presta la birome verde a Abigail: "Eso." | cerrada |
 
-**Silencios declarados:** cap-19 a cap-23 (Pedro lejos de Los Tilos; la llamada de cap-16 y el caldo guardado la sostienen) y cap-29 a cap-35 (Javier y Rosa quedan en Mar del Plata mientras todo pasa en el Brazo; la entrada de las 2:14, que se lee en cap-36, se escribe en ese tramo).
+**Silencios declarados:** cap-19 a cap-23 (Pedro lejos de Los Tilos; la llamada de cap-16 y el caldo guardado la sostienen) y cap-29 a cap-37 (Javier y Rosa quedan en Mar del Plata mientras todo pasa en el Brazo y en Bariloche; la entrada de las 2:14, que se lee en cap-38, se escribe en ese tramo).
 
 ---
 
@@ -501,7 +497,7 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 
 ## R-18. Malena y Olaciregui
 
-**Empieza** antes del libro: es su padrino. **Termina** en cap-36, con él preso y ella publicando. Le pasó el dato del lote "por si te sirve para lo de la Base" y le salió mal.
+**Empieza** antes del libro: es su padrino. **Termina** en cap-38, con él preso y callado ante la jueza y ella con las notas de servicio de su padre para publicar. Le pasó el dato del lote "por si te sirve para lo de la Base" y le salió mal.
 
 **Beats.**
 | cap | beat | estado |
@@ -509,10 +505,10 @@ Relación con un muerto (1948-2004), por objetos: el cronómetro de bolsillo, la
 | 02 | (Fuera.) El sábado 18 ella lo llama y le cuenta que su padre vende y vacía la casa (P-153); el domingo la nota sale con la firma de Zubiría; a la noche miente a su padre sobre de dónde salió el dato. | padrino |
 | 04 | (A distancia.) Él la nombra en el té: «Me dijo la nena», «Salió lindo lo de la nena.», «Me lo mandó ella.»: Malena le manda lo que publica (beat fuera de página; deriva de cap-04 v3, A-5). | — |
 | 11 | (A distancia.) "Mi ahijada escribe muy bien"; ella: "Una fuente." | — |
-| 20 | Él le suspende por primera vez el almuerzo de los viernes (desde que murió Silvia; «Otro día, querida.», sin fecha) y ella va al hotel: lo fotografía con Caroline y le cuenta a su padre que el dato salió de él. Elige dos fotos y no las publica hasta cap-36. Los almuerzos no vuelven (deriva de cap-20 v5, A-1, A-4). | ella lo investiga |
+| 20 | Él le suspende por primera vez el almuerzo de los viernes (desde que murió Silvia; «Otro día, querida.», sin fecha) y ella va al hotel: lo fotografía con Caroline y le cuenta a su padre que el dato salió de él. Elige dos fotos y no las publica en página. Los almuerzos no vuelven (deriva de cap-20 v5, A-1, A-4). | ella lo investiga |
 | 30 | Ella publica MARINO; él no la nombra en el muelle, pero la amenaza la incluye. | — |
 | 32 | (POV Pedro.) Él la ve grabar y comenta lo bien que salió la chica. | — |
-| 36 | Él preso y callado; ella publica y no lo visita. | cerrada |
+| 38 | (A distancia, POV Pedro.) En la Base, Pedro le cuenta que Olaciregui le había dicho que 1984 se lo iba a contar él, y que ante la jueza no abrió la boca; ella se lleva las notas de servicio para publicarlas. | cerrada |
 
 **Silencios declarados:** cap-05 a cap-10, cap-12 a cap-19 y cap-21 a cap-29: es una relación de fondo; cada beat es un dato que pasa de uno a otro.
 
@@ -526,8 +522,7 @@ Nueva en esta versión (`decisiones/parte-5.md`, pedido 16; P-501). **Empieza** 
 | cap | beat | estado |
 |---|---|---|
 | 34 | Pedro, en la camilla, le da el parte de toda la noche, con horas y nombres; él lo escribe despacio. | el que anota |
-| 35 | Sin beat: el gesto en el galpón y los prefectos en la puerta del pabellón salieron con el ítem 36 (deriva de cap-35 v9, A-2). | — |
-| 37 | (POV Lucía.) Lucía no le pide nada; él saca la llave y abre. | el que abrió |
+| 37 | (POV Lucía.) En el cuaderno de Malena, una letra repetida los sábados con un dibujo de anteojos; «Ese sábado está él»; Pedro, por altavoz: «El de la libreta, en la playa». En el portón Lucía no le pide nada; él saca el llavero, abre el candado y la puerta, y le sostiene la mirada al que habla por radio. | el que abrió |
 | 38 | (POV Pedro.) "¿Quién abrió la puerta?" "La abrió él. Nadie se lo pidió." El oficial entrega el arma y la credencial, sin asentir; «El muchacho fue solo.» | cerrada |
 
 ---
@@ -539,6 +534,7 @@ Las fichas nombran también estas, de uno o dos capítulos: no llevan foto de es
 - **Pedro y Hollis** (cap-13, cap-23: "For the road, captain."): Wade lo tiene contado.
 - **Lucía y Olaciregui** (cap-33): reconoce su voz, la del «Ya está.» de 1984 (P-077).
 - **Pedro y Kreimer** (cap-32): se reconocen por el sobre de 1997; nadie habla.
+- **Lucía y Malena** (cap-11: «Usted me llamó en abril. Le corté.»; cap-37: «El plan era tuyo», en el pasillo del hospital, y en el ahumadero «La apertura, sin cámara»): dos que miden, cada una a su modo, y se cobran a Pedro.
 - **Abigail y Lucía** (cap-99): una espera que Lucía no rompe, una confesión que Abigail no pidió y una pregunta no contestada; abre hacia afuera.
 
 ---
@@ -546,7 +542,7 @@ Las fichas nombran también estas, de uno o dos capítulos: no llevan foto de es
 ## Decisiones de esta capa
 
 Registradas en `decisiones.md` (2026-11-02, capa 6) junto con las de `escaleta/hilos.md` §5. Las de la primera versión siguen (Malena en caps. 12, 16 y 18; Susana en caps. 10, 15 y 19; "Sabía que no eras vos" en cap-26; la llave de las plantas en cap-15 y la cascada sin Kreimer; Pedro junto a Tomás frente a la ceniza; Lucía no sabe 1984 por Pedro). Las de esta alineación:
-1. **R-01, el viaje sola** es de Lucía: cap-16 (Pedro calla), cap-19 (ella calla), cap-20 (el aviso leído), cap-21 y cap-22 (relee y elige no esperar), cap-23 (el teléfono sobre la mesa, "Fui." y la cuenta de ella por la visita, que él contesta con el vuelo). Se borra el silencio declarado de cap-16 a cap-18: la relación avanza a distancia cada capítulo. Cap-13 los separa en página; cap-35 suma "Andá a declarar lo que vimos"; cap-36 y cap-38 suman beats.
+1. **R-01, el viaje sola** es de Lucía: cap-16 (Pedro calla), cap-19 (ella calla), cap-20 (el aviso leído), cap-21 y cap-22 (relee y elige no esperar), cap-23 (el teléfono sobre la mesa, "Fui." y la cuenta de ella por la visita, que él contesta con el vuelo). Se borra el silencio declarado de cap-16 a cap-18: la relación avanza a distancia cada capítulo. Cap-13 los separa en página; cap-37 suma el pañuelo devuelto en el hospital («Declarala vos.»); cap-38 suma beats (cortes del lector de thriller, 2026-12-02).
 2. **R-14 y R-15** cierran en cap-38 (el alba del 20); "Eran muertos. No eran ángeles." es de cap-34.
 3. **R-08** suma cap-14 (a distancia), cap-31 (Tomás decide llevarlos; Lucía cede) y "Todavía no." en cap-34.
 4. **R-19, el oficial del parte**, nueva (cap-34 a cap-38).

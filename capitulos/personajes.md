@@ -27,7 +27,7 @@
 
 - **Ernesto Olaciregui**: contraalmirante retirado; fue el jefe de Pedro en la inteligencia naval y es el padrino de Malena.
 - **La teniente Medina**: teniente de navío en actividad, analista de inteligencia.
-- **Ibarra**: suboficial mayor retirado, artificiero.
+- **El de los guantes**: suboficial mayor retirado, artificiero.
 
 **En Capilla del Monte, al pie del cerro Uritorco**
 
@@ -40,7 +40,7 @@
 
 - **Caroline Pfister Wade**: presidenta de Wade Meridian Systems, una empresa de Huntsville, Alabama, y de la fundación que lleva el nombre de su abuelo.
 - **Owen Dekker**: físico de Wade Meridian; lee alemán.
-- **Glenn Hollis**: jefe de seguridad de Wade Meridian.
+- **El americano de la *pick-up***: jefe de seguridad de Wade Meridian.
 
 ## 1945 y 1952
 
