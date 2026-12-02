@@ -1,30 +1,28 @@
 # cap-19 — La ronda del solsticio
 
-**POV:** Lucía. Sáb 20 a mar 23/6/2026, Capilla del Monte. Texto: v24.
+**POV:** Lucía. Del sábado 20 al martes 23 de junio de 2026, Capilla del Monte.
 
 ## Qué pasa
-1. **La tabla** (sábado, mañana). Lucía subraya la posdata de Tomás. Nadia cronometra la astilla contra la pesa: «Once minutos», bradicárdica. En la tabla, Capilla sobra más que la costa y cada uso cuesta menos («¿se despierta con el uso?»; empieza a tachar el verbo). Pregunta de la noche: «Quién te tocó».
-2. **La ronda** (noche del 20). Lucía, foco, hace la cuenta en voz alta. Ven el cajón de 1950, el SS, la muchacha rapada, la mano de Pedro, dos cuerpos, a ella misma; después, la mano sobria de su padre con este cronómetro; sola, una voz. Vuelve a las dos horas y media: «Era mi papá. Estaba sobrio.» La astilla está en la piedra: el testigo sigue escribiendo. A «la otra», con Funes armado a dos lugares, miente: «La tiene él.»
-3. **La búsqueda** (domingo y lunes). Julián, la piedra y una campera de algodón gris faltan; el humo cierra el cerro. Nadie del Umbral denuncia; Nadia grita y tira la cajita; Lucía se guarda la tapa. Comisaría: «Según la declarante, horas, no días». Nadia denuncia, lleva suero y cuenta que Julián ya la tocó solo en mayo.
-4. **Wade y la carta** (martes). Lucía reconoce al americano: «era el de la barranca.» Caroline ofrece doscientos mil dólares; Lucía deja ver el péndulo (Dekker: «¿Con un péndulo?»); Funes los echa. Nadia le da la planilla y el cronómetro. En la tele del hostal, el comunicado sobre Pedro. No devuelve a la defensora ni llama a Pedro; con Susana, calla. En la terminal decide «seguir hasta el Brazo» y escribe para Tomás.
 
-## Qué aprende cada uno
-- **Lucía:** el objeto graba a todos y sigue; su padre estaba sobrio; el costo baja con el uso.
-- **Nadia:** la segunda pieza.
-- **Ismael:** que existe «la otra»; que el americano no era turista.
-- **Wade:** el péndulo.
+Lucía subraya la posdata de Tomás sobre los relojes. Nadia cronometra un minuto de contacto de la astilla con el péndulo: Lucía pierde once y vuelve bradicárdica. En la planilla, el costo cae frente al previsto y al del jueves. Escribe «¿se despierta con el uso?» y deja el verbo medio tachado. Para la ronda elige «Quién te tocó».
 
-## Qué cambia
-Lucía deja el lote y la causa en Bariloche y va hacia el Brazo; Julián sigue perdido.
+Esa noche advierte a todos del costo. Sostiene la piedra del Umbral como foco; Nadia y Julián la acompañan. Ve el cajón, el objeto curvo, la muchacha rapada, un SS, la rompiente, la mano en un auto, dos cuerpos y a sí misma. Ve la mano sobria de su padre en el cronómetro y, sola, oye cantar a una mujer. Vuelve tras más de dos horas y media. Dice que su padre estaba sobrio: la piedra sigue registrando contactos. A Ismael, que pregunta por la otra pieza, le miente: «La tiene él.» Julián pregunta si vio tanto por la forma de pedir.
 
-**Apertura:** imagen quieta. **Cierre:** decisión. Última oración: «Voy. Sola. L. E.»
+El domingo faltan Julián y la piedra. Nadia increpa a Ismael, que se niega a denunciar. En la portada, un bombero les dice a ella y a Lucía que el incendio demora la búsqueda; anota «campera gris» tras ver la foto de Julián. Lucía denuncia que un chico inmóvil y mojado aguantaría horas, no días. El lunes Nadia amplía la denuncia, lleva suero y cuenta que Julián tocó la piedra solo en mayo.
+
+El martes Caroline ofrece dinero por la piedra y financiación a Lucía; Dekker oye lo del péndulo. Funes los echa e Ismael echa a Lucía. Nadia le devuelve la planilla y el cronómetro. Lucía ve el comunicado sobre Pedro, ignora a la defensora y calla ante Pedro y Susana. Sigue hasta el Brazo y escribe a Tomás.
+
+## Qué aprende cada uno y qué cambia
+
+Lucía descubre el costo decreciente, el registro reciente, la sobriedad de Raúl y el contacto secreto de Julián. Nadia conoce la astilla; Ismael se niega a denunciar. Ismael y Funes ven al uniformado; Ismael oye que existe otra pieza y recibe la oferta de Caroline. Wade oye lo del péndulo. Julián desaparece con la piedra; Lucía va hacia Tomás.
+
+**Apertura:** imagen quieta, el péndulo en el tendedero. **Cierre:** decisión escrita. Última oración: «Voy. Sola. L. E.»
 
 ## Imágenes ya usadas: no repetir
-- El péndulo quieto en la soga del tendedero.
-- Mantas plateadas que crujen al caer al pasto.
-- La piedra que cae en la cajita.
-- La mano que no tiembla sobre el cronómetro.
-- La tapa contra el pie de una silla.
-- El suero contra la panza.
-- El vaso lleno junto a la tarjeta.
-- La planilla doblada con el cronómetro encima.
+
+- El péndulo inmóvil bajo la soga y la escarcha que deja la sombra del espinillo.
+- Las mantas plateadas crujientes sobre el pastizal; la piedra que cae en la cajita.
+- La mano con cal, la palma del SS y la mano sobria sobre el cronómetro.
+- La ceniza fina en los capós y «campera gris» escrita en la palma del bombero.
+- La tapa contra el pie de la silla; la bolsa de suero tibia contra la panza.
+- El vaso lleno junto a la tarjeta y la planilla doblada bajo el cronómetro.
