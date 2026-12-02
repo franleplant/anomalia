@@ -1,31 +1,27 @@
 # cap-30 — Vista al frente
 
-**POV:** Pedro. Viernes 17 a lunes 20/7/2026. Texto: v22 (beta).
+**POV** Pedro Freire. Del 17 de julio de 2026 a medianoche al 20 al caer el sol. Texto v26.
 
 ## Qué pasa
-1. **Melipal.** Tomás, por el fijo: luces de mano en la ladera. Pedro sale solo; Lucía se queda «porque Nadia me va a llamar».
-2. **Sábado.** En Muelle de Piedra, la caravana retenida: armas en tres rodados. En el portón: «La playa es de Prefectura, señor. Yo tengo el portón.» De noche, lámparas en la boca de tierra; una se queda quieta: «Ese se fue.» Pedro denuncia al juzgado.
-3. **Domingo.** La consigna sube y no ve nada. Helicóptero. Una lancha de Hollis sondea la orilla, no las boyas. Pedro dicta a Lucía: cargan en la playa. De noche entra hasta las rodillas, mira la franja con el casco en la cabeza y se va; Tomás lo sostiene, reloj en mano: «No lo mire así, caballero.»
-4. **Lunes.** La barcaza amarra mal sentada; la orden: no cargar ni salir del Brazo. Malena publica; «¿El abuelo te habló alguna vez de un bote?» / «No.»
-5. **El muelle quemado.** Olaciregui, con el de los guantes al timón (Pedro une escalera y guante, y calla). Sin oferta: «Quedate lejos esta semana.» / «No»; «El ruido lo hice yo»; la cuota de mayo. Pedro termina la cuenta de abril. 1984 como amenaza. La fecha.
 
-## Qué aprende cada uno
-- **Pedro:** la ruta nueva; que mirar cobra; que de noche nadie mira; que Olaciregui mandó la escalera; que leen el teléfono de Malena; el día.
-- **Lucía:** lo que Pedro le dicta.
-- **Olaciregui:** que Pedro no se va a ir.
+Tomás avisa desde lo del vecino que ve luces en la ladera. El compresor sigue callado. Pedro sale al alba. Lucía le advierte que mirar también cobra y se queda con la planilla porque espera el llamado de Nadia.
 
-## Qué cambia
-R-06: enemigos. RV-10 dicha como amenaza. La fecha, por primera vez.
+El sábado Pedro encuentra al Umbral retenido en Muelle de Piedra por armas en tres rodados. Gendarmería custodia el portón y Prefectura tiene la playa. Pedro y Tomás ven lámparas de cabeza en la boca de tierra. Una queda inmóvil. Pedro avisa al juzgado y se queda de guardia.
 
-**Apertura:** acción. **Cierre:** peligro. Última oración: «—El miércoles a la noche lo hundimos. Si no se puede, lo cerramos con lo que haya adentro.»
+El domingo la consigna encuentra una chapa con candado. Un helicóptero sobrevuela la playa. Desde el bote Pedro reconoce al americano y ve una lancha sondear lejos de las boyas. Dicta lo que vio a Lucía y le dice que cargarán en la playa que el plan descartaba. Ella le cuenta que Ismael quiere hablarle. El juzgado informa que falta guardia nocturna. Tomás lleva a Pedro a la playa. Al figurarse el casco bajando, Pedro pierde tiempo sin saber cuánto. Tomás lo sostiene, reloj en mano.
+
+El lunes la barcaza amarra con la rampa apoyada de una esquina. La jueza mantiene el jueves y Prefectura notifica la prohibición de cargar y salir del Brazo. Malena publica la conexión del informante con el lacre y las declaraciones sobre el U-530 y el bote. Pedro le calla lo de la barcaza.
+
+En el muelle quemado, Pedro reconoce al hombre de la escalera y lo vincula con el guante del estacionamiento. Olaciregui admite que pagó mayo y se atribuye el ruido. Pedro termina la cuenta de abril y se niega a apartarse. Olaciregui amenaza con contar la guardia de 1984 y fija el miércoles a la noche.
+
+**Apertura en acción, en la llamada de cap-29. Cierre de peligro.** Última oración «Si no se puede, lo cerramos con lo que haya adentro.»
 
 ## Imágenes ya usadas: no repetir
-- Velas apagadas en los parabrisas; el de la mochila que cuenta a los que le quedan.
-- Lámparas de cabeza por turnos; la lámpara quieta.
-- El teléfono negro de disco; la escotilla mal trincada.
-- La línea de la lancha puesta «contra la de las boyas».
-- La franja clara de raíces cortadas.
-- El reloj abierto contra la nieve; la mano cerrada con la forma del remo.
-- La popa colgada sobre nada.
-- Nieve lisa sobre la ceniza; hielo fino entre los pilotes.
-- Los guantes nuevos, de costuras sanas.
+
+- Velas apagadas en los parabrisas.
+- Lámpara quieta entre las que entran y salen.
+- Frío de escotilla mal trincada.
+- Raíces cortadas y popa sobre nada.
+- Reloj contra la nieve y mano con forma de remo.
+- Nieve sobre ceniza, hielo entre pilotes.
+- Guantes nuevos de costuras sanas.
