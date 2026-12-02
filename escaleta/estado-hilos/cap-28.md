@@ -1,235 +1,230 @@
 # Estado de los hilos después de cap-28
 
-Foto del estado del libro **después de cap-28** («Boca arriba», Pedro, sábado 11 a lunes 13 de julio de 2026), sobre el texto cerrado en `capitulos/cap-28.md` (**v26**, idéntica a `borradores/parte-4/cap-28-v26.md`; recerrado en la beta el 2026-11-25: v21, corrección sin juez del pendiente de las lecturas completas de la alfa, punto (1): la anotación de mayo en boca de Medina; v23, corrección sin juez: los mensajes de Malena y Pedro en bloque citado; v25, corrección sin juez: «lo bajó» sin «con la boca apretada»; v22, v24 y v26, mecánico. Antes, v20, recerrado el 2026-11-24: v17, ítem 29 de `informes/plan-revision.md` sobre v16 (la banquina a la mitad, recortes por extensión, la firma derecha restaurada); v18 y v20, mecánico; v19, corrección sin juez (B-1 de `cap-28-v17-continuidad.md`: «la jueza que mandó la camioneta al portón»); `cap-28-v19-continuidad.md`: BLOQUEANTES 0, AJUSTA 2; `cap-28-v17-hechos.md`. Recierre anterior, sobre v16, en la alfa: v13 edita sobre v12 (P-518 en página, la persiana, la caja anual de Javier, «Con lo que haya adentro» una sola vez, el amparo, los buzos de la Armada, el chofer del 96 en el mensaje de Malena, el muelle con Medina más corto); v14 y v16, mecánico (v14 pasa a cifras «1945», «1953», «1982»; v16, CORREGIR 0); v15, copia de v14. `cap-28-v13-continuidad.md`: BLOQUEANTES 0, AJUSTA 2; `cap-28-v13-hechos.md`: BLOQUEANTES 0. Antes: v12 (recierre del 2026-11-22) y v10 (deriva de cap-28 v5, `decisiones.md` 2026-11-21)). Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-4.md` todavía no está escrito. Cap-28 ya no es el último capítulo cerrado en orden de lectura (están cerrados cap-29 a cap-99): esta foto no se copia a `escaleta/estado-hilos.md`.
+Foto del recierre de beta de *Boca arriba*, cotejada con `capitulos/cap-28.md` (v30). POV de Pedro Freire, sábado 11 a lunes 13 de julio de 2026. Puerto de Mar del Plata, Los Tilos y juzgado federal con jurisdicción sobre el Brazo.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | Ningún uso en escena. La astilla, solo como renglón de archivo («pañuelo con piedra negra. Se deja») y como anotación de la Custodia desde mayo («La piedra de su padre tiene la misma anotación desde mayo […] Desde entonces, se observa.», la teniente), en la caja cerrada del ropero («Que no la abra nadie.») y, de oídas, en el rato a solas de Javier una vez por año («se encerraba solo un rato y salía sin hablar»; nadie lo explica). R16 en boca de Javier («El alemán me dijo que no mirara.»), ya explicada | 1 (tenue) |
-| H-02 La bitácora | Tenue: Pedro le lee a Javier la traducción a mano de Lucía de la entrada del navegante escrita en el bote; el texto no se cita | 0 (tenue) |
-| H-03 El topo | Sin mover | 2 |
-| H-04 La galería y Tomás | **Se mueve**: el agregado de Tomás llega a Pedro, a la teniente y a la jueza; la boca de agua y los dos muertos, en la sala del juzgado; reconocimiento con buzos el jueves 23 a las 10.00 | 0 |
-| H-05 La Custodia y la extracción | **Se mueve**: el plan (barcaza, rampa, eslingas, malacate; por la huella; sin fecha, «cuando la galería esté abierta»; entibado de 60 m, «Fin de mes»; la playa descartada); la orden de clausura (procedimiento de 1953, tres cargas; qué queda abajo «lo decide el que la ejecuta»); copia autenticada de este año; la jueza lee en el croquis «Con lo que haya adentro» y cierra la huella | 0 |
-| H-06 Wade Meridian | Sin mover | 2 |
-| H-07 El Umbral | **Se mueve**: la caravana sale de Córdoba, micros y autos con velas, «Para el sur» (por el teléfono de la teniente) | 0 |
-| H-08 La cortina de Hitler | Desarmada en cap-26; sin mover | 2 |
-| H-09 Raúl y 2003 | Sin mover | 2 |
-| H-10 Pedro y la Armada | **Se mueve**: Pedro declara ante la jueza la entrada al archivo con la llave vieja y el sobre de 1997, y se niega a nombrar a su jefe de entonces («se niega a responder», en el acta: P-518); la constancia, en el expediente; la Armada niega la nota de Malena («La Armada niega la versión»); el comunicado del «retirado inestable», recordado por la teniente | 0 |
-| H-11 La Anomalía | Sin mover | 1 |
-| H-12 Hanna y los nombres | Sin mover | 2 |
-| H-13 La ley | **Se mueve fuerte**: la jueza en persona; en el expediente del amparo del Parque, obra parada, gendarmes en el portón, Prefectura y la barcaza; reconocimiento sin notificación (los buzos de apoyo, de la Armada); lo del archivo y lo del sobre, a la fiscalía; la teniente espera la disponibilidad | 0 |
-| H-14 La mujer de la bahía | Sin mover | 2 |
-| H-15 La guardia | **Se mueve**: la persiana de chapa del galpón de buzos, baja, vista desde la banquina (la página no vuelve a ella); «Yo estaba de guardia», «Miré.»; la nota de servicio «Para el relevo», sin firmar, debajo del sobre de papel madera; «Cabo. Esa puerta.», dicho a la teniente | 0 |
-| H-16 Los epígrafes | `epigrafes/parte-4.md` sin escribir; cap-24 a cap-28 sin epígrafe | 5 |
+| H-01 El objeto y sus reglas | La Custodia observa la piedra de Javier desde el incidente de mayo. Pedro recuerda el encierro anual y Javier pide que no abran la caja. La astilla queda fuera de escena. Ningún uso ni pérdida de tiempo | 0 (tenue) |
+| H-02 La bitácora | Pedro lee a Javier la traducción manuscrita de Lucía de la entrada del navegante en el bote. Calla lo de la bitácora ante la jueza y deja que Lucía lo diga | 0 |
+| H-03 El topo | Último movimiento en cap-26. El apellido Kreimer queda a la vista en la constancia de 1997 | 2 |
+| H-04 La galería y Tomás | El audio íntegro pasa de Malena a Pedro y a Medina. El juzgado oye la ubicación de la entrada y que los dos alemanes siguen adentro. Reconocimiento con buzos el jueves 23 a las 10.00 | 0 |
+| H-05 La Custodia y la extracción | Barcaza, rampa, eslingas y malacate. El plan sale por la huella, descarta la playa inferior y espera el entibado de sesenta metros, estimado para fin de mes. La orden reinstala el procedimiento de 1953, tres cargas en la galería si esta queda expuesta. El croquis dice «Con lo que haya adentro». La jueza pone gendarmes en el portón | 0 |
+| H-06 Wade Meridian | Último movimiento en el ahumadero, cap-26 | 2 |
+| H-07 El Umbral | Sale la caravana de Córdoba hacia el sur, en micros y autos con velas. Pedro oye los cantos en el teléfono de Medina | 0 |
+| H-08 La cortina de Hitler | Desarmada en cap-26 | 2 |
+| H-09 Raúl y 2003 | Cuadernos recuperados y copia de 2003, cap-26 | 2 |
+| H-10 Pedro y la Armada | Pedro se compromete por la entrada al archivo y por el sobre de 1997. La negativa a identificar a su jefe queda en acta (P-518). Medina declara sin invocar secreto militar. La Armada niega el testimonio difundido por TV | 0 |
+| H-11 La Anomalía | Último movimiento tenue en cap-27: el reloj de Anselmo marcha a la par del de pared | 1 |
+| H-12 Hanna y los nombres | Último movimiento en cap-26, RV-06 | 2 |
+| H-13 La ley | La jueza para la obra, pone la consigna, manda identificar la barcaza y fija el reconocimiento urgente sin audiencia de la contraria, con aviso un día antes. Prefectura pide los buzos de apoyo a la Armada. Lo del archivo y el sobre irá a la fiscalía | 0 |
+| H-14 La mujer de la bahía | Último movimiento en el epígrafe de cap-27, con la tonada del marinero de Kassel | 1 |
+| H-15 La guardia | Pedro ve de reojo la persiana baja y aparta la vista. Javier dice que estaba de guardia y miró. Medina se cuadra y se retira al umbral a su pedido. Pedro escribe la nota de relevo y firma el acta | 0 |
+| H-16 Los epígrafes | Asiento del 4 de julio en la Parte Cuatro. Brandt se ofrece para bajar con la carga y quedarse con ella en tierra. El pasajero pide el nombre por escrito y Dalldorf anota el nombre entero (P-024, P-202) | 0 |
 
 ## Facciones
 
-| facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
+| facción | qué hizo según el texto | qué tendría que estar haciendo entre bambalinas | capítulos sin actuar |
 |---|---|---|---|
-| La Custodia | Fuera de escena, por sus papeles: el plan de extracción sin fecha, la orden de clausura escaneada el martes, la copia autenticada de este año; la Armada niega la nota por televisión. Por la teniente, desde adentro: la piedra de Javier está anotada «se observa» desde mayo, desde que «uno de los nuestros» (el de los guantes, cap-10) agarró a la doctora en el estacionamiento; ya no se recupera, se mira. Tiene a Pedro ubicado por el teléfono, prendido desde el sábado («Pedro se guardó el teléfono prendido.») hasta el juzgado (A-8), y lee el domingo que Malena sigue «con el chofer del 96, también» | 11-13/7 (`facciones.md` §6.2): Valeria deserta (cumple); con la nota, apura el entibado; se entera de la consigna el 14 y de la fecha por el pedido de buzos de Prefectura (cap-30) | 0 |
-| Wade Meridian | Nada | Hollis sondea frente a la playa (cap-30) | 2 |
-| Comunidad del Umbral | La caravana sale de Córdoba, con velas | baja al sur (cap-30, cap-32, cap-33) | 0 (levantada) |
-| CNEA (Gerencia) | Nada | la causa con indagatoria (P-509) | 11 (**alerta**) |
-| La justicia (federal) | **Actúa en escena**: la jueza recibe a la teniente y a Pedro, dicta las medidas, fija el 23, manda a la fiscalía | la consigna en el portón el martes 14 | 0 (levantada) |
-| Prensa | La nota de Malena sale el domingo 12 («Testigo con nombre: dos alemanes muertos en 1952 en el Brazo Última Esperanza»); Malena anuncia otra, «lo del padre de Tomás», y suma «el chofer del 96» (su padre) | la segunda nota, si sale (P-196) | 0 |
+| La Custodia | Figuran el plan de extracción, la orden de clausura, la copia de este año y la pauta de observación desde mayo. Medina confirma que el hombre del estacionamiento era de los suyos. La Armada niega la nota por TV | Medina deserta el 11–13/7. La nota precipita el entibado según ella. Por el teléfono pueden ubicar a Pedro en el juzgado el lunes. La consigna del 14 y el pedido de buzos les dan noticias de las medidas y de la fecha (`biblia/facciones.md` §6.2) | 0 |
+| Wade Meridian | Sin acto en escena | Hollis ya ubicó el ahumadero. El siguiente movimiento se sigue en cap-29 y cap-30 | 2 |
+| Comunidad del Umbral | La caravana sale de Córdoba con velas | Baja al sur. La alerta de cap-27 se levanta | 0 |
+| CNEA (Gerencia) | Sin acto en escena | Sigue el trámite que desemboca en la indagatoria (P-509) | 11 (**alerta**) |
+| Justicia, Parques y policía | La jueza habilita el trámite urgente en el amparo del Parque. La jueza firma las órdenes para Gendarmería y Prefectura. La jueza anuncia el envío a la fiscalía | La consigna se materializa el martes 14. El reconocimiento se agenda para el 23 y se ordena avisar con un día de anticipación. La alerta de cap-27 se levanta | 0 |
+| Prensa | Sale la nota de Malena con los dos muertos y el Brazo. La grabación completa circula en privado y llega al juzgado | El lunes 13 sale fuera de página la segunda nota, con Anselmo y el chofer de uniforme sin nombre (`decisiones.md`, 2026-11-24, A-2 de v13) | 0 |
 
 ## Arcos
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Pedro Freire | **Firma algo verdadero**: se deja encontrar (el teléfono boca arriba), gana a la teniente con la ficha de su padre, la caja anual y la voz de Tomás; le dice a Malena «seguí» aunque ella va a escribir sobre el chofer del 96; oye «Miré.» y no le pregunta nada más («Ya sé, papá»); escribe «Para el relevo»; declara contra sí mismo y pone la constancia de 1997 sobre la mesa. Imputable; lo del archivo y el sobre van a la fiscalía. Calla a Basualdo (la llave), a Olaciregui (bajo juramento: «Me niego.») y a Lucía (la bitácora: «Eso lo tenía que decir la que había estado adentro») | En su lugar (cap-29 con Lucía; cap-30, Olaciregui en la orilla) |
-| Valeria Medina | **Deserta**: tira doce años; declara con su nombre, sin secreto militar; espera el relevo y la disponibilidad; trata a Pedro de usted | En su lugar (caps. 33-34 y 36) |
-| Javier Freire | El día bueno: «Puesto sin novedad»; «Yo estaba de guardia», «El alemán me dijo que no mirara. Miré.»; vuelve a irse, contando con los dedos | En su lugar (cap-36, cap-38) |
-| Rosa | Guarda la puerta («una visita sola»); anota «Miré» en verde; «Esto queda acá.» | En su lugar |
-| Malena | Publica; la Armada niega; sigue con lo del padre de Tomás y con el chofer del 96; Pedro: «seguí» | En su lugar (cap-31, cap-36) |
-| La jueza federal (sin nombre) | Recibe, advierte (larga, formal), dicta en el amparo; registra la negativa de Pedro; manda a la fiscalía | En su lugar (caps. 34-35, 37) |
+| Pedro Freire | Se deja encontrar, persuade a Medina para que vaya al juzgado y le cree en voz alta a Javier. Deja que Malena siga. Declara con su nombre y ofrece la constancia. Protege al dueño de la llave, reserva el nombre de su jefe de 1997 y deja lo de la bitácora en manos de Lucía | En el punto previsto para retomar el vínculo con Lucía en cap-29 y afrontar a Olaciregui en cap-30 |
+| Valeria Medina | Le entrega a Pedro la prueba y declara como funcionaria sin invocar secreto militar. Ve a Javier, escucha el audio y prevé que la releven y pasen a disponibilidad | En el punto de desobediencia previsto. Cap-29 confirma el relevo |
+| Javier Freire | Recibe a Medina con la fórmula de guardia, pide que no abran su caja, dice que miró y vuelve a la ventana a contar con los dedos | El hijo ya puede creerle y llevarse lo que dijo. El cuaderno de Rosa conserva la frase |
+| Rosa Benítez | Limita las visitas, registra las palabras de Javier en verde y se queda con el cuaderno | En su papel de guardiana del registro |
+| Malena Freire | Publica lo respaldado del testimonio. Hace llegar el audio completo a Pedro. Anuncia que sigue con Anselmo y el chofer | La segunda nota queda fuera de página. Pedro le da vía libre |
+| Tomás Yáñez | Su testimonio pasa de la grabación y la prensa a la sala del juzgado. El agregado sobre Anselmo llega a Pedro y Medina | Sigue fuera de escena hasta su próximo beat. El alta se anunció en cap-27 |
+| La jueza federal | Recibe el testimonio y los documentos, dispone medidas sobre el lote y registra bajo juramento lo que Pedro dice y rehúsa decir | El reconocimiento tiene fecha y la vía penal queda abierta |
 
 ## Lo que el lector ya vio de la historia secreta
 
-- Todo lo de las fotos de cap-00 a cap-27.
-- Cap-28 agrega: la Custodia planea sacar una carga («Una carga. El plan no dice qué es.») (el plan no dice qué es) con una barcaza con rampa, eslingas y malacate, por la boca de tierra, la huella y el portón hasta la costa, para hundirla en lo hondo del lago; espera el túnel entibado de nuevo (sesenta metros, fin de mes); descarta la playa de abajo (angosta, cae a pique, se ve desde enfrente). El procedimiento de 1953 está vigente: la orden de clausura aplica tres cargas en el túnel y no dice qué queda abajo; en el croquis la playa queda al pie, con las tres cruces encima, y la jueza lee «Con lo que haya adentro»; la copia autenticada es de este año. Javier, en 1945, de guardia, desobedeció la orden de no mirar («Miré.»). En 1970 le revisaron la caja y se la dejaron a propósito (lectura de Pedro: «Para ver a quién se la mostraba»). Desde mayo de 2026 la Custodia tiene la piedra anotada igual, «se observa», por el estacionamiento de Bariloche: el de los guantes era de ellos (lo dice la teniente: «uno de los nuestros»). Durante cincuenta años Javier la bajó una vez por año y se encerró solo un rato (sin explicación en página). Los buzos del reconocimiento se los piden a la Armada.
-- Lo que el lector **no** vio: qué es la carga; cuándo es la extracción; qué vio Javier al mirar; qué hacía Javier en ese rato a solas; qué no hizo Pedro en 1984 (el galpón de buzos y su persiana baja se nombran una vez, sin más); si la segunda nota de Malena nombra al chofer del 96; qué dice la nota «Para el relevo» (la conoce por el epígrafe de cap-23).
+- Sigue lo revelado hasta cap-27. En el epígrafe del 28 un marinero de diecinueve años, Werner Brandt, se ofrece a bajar con la carga y quedarse con ella en tierra. El pasajero pide el nombre por escrito y Dalldorf lo anota en el diario.
+- Javier firmó a los dieciocho, en 1945, un recibo por el cuaderno alemán destinado a destrucción y un parte de un periscopio que él no vio. En 1970 inspeccionaron su caja y le dejaron el recibo y el pañuelo con la piedra. Pedro interpreta que querían saber a quién se la mostraba. Durante cincuenta años Javier se encerraba con la caja una vez al año. Medina dice que la Custodia observa la piedra desde el incidente de mayo y confirma que el hombre del estacionamiento era de los suyos.
+- Javier cuenta que estaba de guardia y miró pese a la orden del alemán. Rosa deja la frase registrada. Pedro le dice a Medina que ese alemán murió hace mucho.
+- La orden de clausura aplica el procedimiento de 1953 si la galería queda expuesta. El plan de extracción prevé sacar una carga por la boca de tierra, la huella y el portón hacia la barcaza, para llevarla a lo hondo. El plan reserva la identidad de la carga y depende del apuntalamiento. El juzgado oye por dónde se entra a la galería y que los dos alemanes siguen adentro.
+- Pedro declara haber entregado cerrado el sobre de 1997 en el Centro Atómico Bariloche. La constancia lleva el apellido Kreimer y la firma de Pedro. Queda asentada la negativa a identificar al jefe que lo mandó.
 
 ## Curva de tensión
 
 | cap | tensión (1-10) | pico | nota |
 |---|---|---|---|
-| cap-00 a cap-26 | — | — | ver `escaleta/estado-hilos/cap-26.md` y anteriores |
-| cap-27 | 7 | «En el 52 también.» / ‹La próxima vez no me voy› | ver `escaleta/estado-hilos/cap-27.md` |
-| cap-28 | 8 | «Miré.»; la firma derecha | sube con el reclutamiento en la banquina (el lector teme que la teniente lo entregue), baja en el respiro de «Puesto sin novedad», pico emocional en «Miré.» y Pedro en el piso, baja en la noche de la nota, sube con la advertencia, el dictado de la jueza y la negativa bajo juramento («Me niego.»), cierra en decisión. Pone el reloj de la Parte: jueves 23 a las 10.00 |
+| cap-00 | 7 | la rompiente (escena 1); los tiros en la cámara (escena 3) | dos picos con un valle (Huemul); cierra en imagen quieta |
+| cap-01 | 5 | el retiro de H-41 (escena 1); la letra en el sobre (escena 3) | sube por acumulación: el plazo, la caja que se va, la cifra que no se va, la letra; valle en la medición repetida |
+| cap-02 | 6 | el recibo (escena 2); la escalera (escena 4) | doméstico que se carga (aviso, pelea, astilla, el *deck*) y un pico físico corto al final; cierra en decisión |
+| cap-03 | 5 | la cena (*Sobrio, Lucía.*, la estufa); la fila de las 03:12 (escena 5) | emocional en el centro, frío al final; valle en el mate; cierra en decisión (callar) |
+| cap-04 | 6 | Basualdo en la vereda (escena 1); el porche, 9,7 contra 6,2 (escena 4) | amenaza dentro del cariño en el té; valle en la anécdota del busto y en la ruta; cierra en revelación |
+| cap-05 | 7 | el termómetro en el aire (escena 1); la acusación (escena 3); *Fui yo.* (escena 4) | pico temprano y físico, valle en *Esa da al nornoreste* y en el informe; sube en escalera (portales, faja, pasillo, registro, reunión, la suspensión) y la última subida es callada; cierra en pregunta |
+| cap-06 | 5 | el reto a la gata (escena 2); la luz de enfrente apuntada a la casa (escena 3) | intermezzo de amenaza quieta: baja después de cap-05, como pide la ficha; valle en la página de testigo; desde v25 la noche sube un punto (lo miran de vuelta); cierra en decisión a medias |
+| cap-07 | 8 | la palma y la ausencia; la ronda que abre la puerta (escena 2); el camión (escena 3) | sube de la inquietud al miedo en escalera (la faja, la cifra, la mano); valle en el café del gendarme; alivio de una línea y golpe final; cierra en peligro |
+| cap-08 | 5 | *Me estaban leyendo.* y la llamada de la gerencia (escena 1); la foto de la planilla (escena 2) | baja después del pico de cap-07: extrañeza, respiro (*La ración.*) y amenaza; sube al final hacia el nudo desatado; cierra en decisión, en acto |
+| cap-09 | 6 | la ausencia de Pedro y *Una hora diez* (escena 2); las dos vueltas y la planilla escuadrada (escena 3) | amenaza quieta al abrir (las marcas), cuidado que discute, golpe emocional en el centro, amenaza quieta que sube al final; cierra en dato, en documento |
+| cap-10 | 8 | *¿Y la muestra?* y la firma (escena 1); la muñeca, la ausencia compartida y la bocina (escena 3) | presión institucional, pausa tensa con Gastón, pico físico y pérdida de control en el auto; cierra con la salida hacia el viaje |
+| cap-11 | 6 | frase alemana | marcas de la muñeca; nombre de Lucía en boca de Olaciregui. Valle doméstico entre Los Tilos y la vereda; cierre en peligro |
+| cap-12 | 6 | contador mudo y ocho kilos | respiro en el garaje; robo relatado por teléfono |
+| cap-13 | 9 | la barranca: el auto que se va de culata, *Out.*, la tosca bajo la bota, el teléfono (escena 3); lo que vio Lucía (escena 4) | inquietud en la ruta, valle frustrado en la caleta, el pico de acción de la Parte, reacción en voz de ella, guardia en baja; cierra en revelación, en réplica |
+| cap-14 | 5 | el visitante alcanza el azucarero | Valle tras cap-13: suspenso doméstico, amenaza costera y decisión en la ruta. |
+| cap-15 | 7 | *A Osvaldo.* y el grito de Gastón, con la tabla del pan contra la estufa (escena 3) | refugio y respiro (escena 1), sospecha callada (mirador), el pico es una verdad dicha en una cocina y la explosión; baja con el mate; la cédula y la carta la sostienen; sube a la madrugada con el video; cierra en pregunta escrita |
+| cap-16 | 6 | *A uno lo dejamos vivo.* (escena 2) | abre alto (el portazo), baja con la loza buena, sube con 1952 y la pausa de Tomás con los ojos en la ladera; la llamada a Malena sostiene; el mensaje borrado y la lancha cierran en amenaza callada |
+| cap-17 | 7 | La madre de Julián y la culata al cierre | Hollis en la puerta; pausa en el hostal; la ronda crece por repetición; respiro breve con Nadia y Julián; cierra en amenaza |
+| cap-18 | 7 | el descarte en la lista Bautismo y la entrada de Medina | Crece con los hallazgos del archivo, alcanza el peligro físico con la teniente, baja en la celda y vuelve a tensarse en el auto y en el comunicado; cierra en un acto quieto |
+| cap-19 | 9 | la ronda y *—Era mi papá. Estaba sobrio.*; *La cajita está vacía.* y el grito de Nadia | el número del patio abre tensión; la visión y la mentira la elevan; el incendio impide buscar a Julián, incluso con bomberos en la portada; la denuncia sostiene la urgencia; Wade baja el pulso y Susana da un respiro antes de la decisión |
+| cap-20 | 7 | *Seventeen minutes, in your kitchen* (escena 3) y el aviso de que saben de la carta (escena 4) | baja después de cap-19 y sube por escalones: el renglón del 96, la carpeta en el espejo, la oferta, el andén; respira en Constitución (los sándwiches, *pa*); cierre en una acción cumplida: Pedro paga el vuelo |
+| cap-21 | 8 | la confesión en la noche (la confesión de que dejaron a uno vivo) y el reflector que pasa dos veces | inquietud en la ventana, tregua en el té, presión en el muelle y en el dormitorio, respiro con la Chola, peligro en el bote y decisión en la visera |
+| cap-22 | 10 | la cascada (Raúl por dentro; Brandt hasta el final) y la casa que arde | sube en la visera (Julián, la cuenta que falla), sube con los doce minutos, pico en la cascada, baja en el cuerpo (*2 h / 5 h*), sube con el reflector, golpe final en el fuego. Sin respiro (declarado en la ficha) |
+| cap-23 | 6 | el reproche, la firma, el café y la mesa | Baja ante la ceniza, sube cuando el guardaparque cuestiona la palabra de Pedro y con el video. La Chola da un respiro. Sube con la discusión de los muertos y la hipótesis de H-41 |
+| cap-24 | 6 | la navaja, la frase de Javier y el apellido sobre la firma | la hora de Rosa abre el suspenso doméstico. Sube con la costura y el pulgar en la tecla verde. El sueño de Javier y el caldo dan respiro. El reproche en el pasillo y la advertencia en el micro vuelven a tensar |
+| cap-25 | 8 | la confesión en la cámara y *—Lo sabía en mayo.* | Sube con el teléfono encendido. El termo y la espera dan una pausa breve. Sube con el sobre y la confesión, y se sostiene en la ruta |
+| cap-26 | 9 | el cronómetro sobre el escritorio (*¿A mi papá también?* / *Sí.*); *Jérshel* | alta en Dina Huapi (la caja, Kreimer, *Ernesto*, la pregunta), baja a trabajo en la mesa con respiro de Facundo, sube con la cifra y la cortina, amenaza con la pick-up, cae al alba en la lista leída uno por uno |
+| cap-27 | 7 | La alusión a 1952 y la promesa de Tomás | Respiro con la Chola. Sube con los domingos y el último té. Baja con el reloj. Vuelve a subir en los intentos de grabar y en el cruce de Lucía y Pedro. Cierra en el vaso frío |
+| cap-28 | 8 | Javier dice que miró y Pedro firma la declaración | La banquina sube con la orden y el plan. Los Tilos dan un respiro y vuelven a subir con Javier. La escena judicial instala el plazo y sostiene el riesgo de Pedro hasta la firma |
 
 ## Voces
 
-Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-27 siguen en sus fotos.
+Las líneas de origen están en `biblia/personajes.md`. Las muestras anteriores siguen en sus fotos.
 
-- **Pedro** (cap-28): «—Usted lo puso. Yo lo firmé. Es mi padre.» / «—A los treinta y cuatro manejé un auto hasta La Angostura —dijo Pedro—. Esperé adentro.» / «—Ya sé, papá —dijo Pedro.» / «—Usted me dijo que puedo negarme a contestar lo que me exponga a un proceso penal —dijo Pedro—. Me niego.» / «—Es lo que voy a decir de la llave.» Coincide: frase de parte, sin adjetivos; usted a la teniente y a la jueza.
-- **Valeria Medina** (cap-28): «—El pendrive tiene el original. El papel lo copié yo anoche, a mano, porque el papel no se hackea.» / «—Usted me está pidiendo que tire doce años de carrera, capitán, por un viejo y una cartulina.» / «—Lo pensé en los dos aviones, doctora. No.» / «—¿Y usted fue, cuando tenía mis años?» / «—Porque leí una orden que tapa a dos muertos —dijo la teniente—. Soy funcionaria, doctora. Estoy obligada a denunciar.» Coincide: el procedimiento como forma de dudar («Se observa y no se toca», «Es el procedimiento»); usted a Pedro. Beta (v21): «La piedra de su padre tiene la misma anotación desde mayo, desde que uno de los nuestros le agarró la muñeca a la doctora en un estacionamiento y volvió media hora después preguntando por una mujer. Desde entonces, se observa.»: parlamento largo, de parte leído, en su registro; «uno de los nuestros», todavía de adentro. En la alfa no corta seco en cada réplica (la de la orden, con cola: «y eso lo decide el que la ejecuta, que no voy a ser yo.»).
-- **Javier** (cap-28): «—Puesto sin novedad —dijo.» / «—Cabo. Esa puerta.» / «—Yo estaba de guardia —dijo—. El alemán me dijo que no mirara. Miré.» Coincide: fórmulas de guardia; la frase lúcida en tres oraciones cortas.
-- **Rosa** (cap-28): «—¿Y la señora, mi hijo?» / «—Usted dice eso y después entran todos.» / «—Váyase tranquilo, mi hijo —dijo—. Esto queda acá.» Coincide: «mi hijo», el guaraní, la guardia de la pieza.
-- **La jueza** (cap-28, nueva en escena): «—Antes de que me conteste, señor Freire, y le pido que me deje terminar, porque es una advertencia que tengo que hacerle yo y que conviene que oiga entera aunque la sepa de memoria por su carrera. Usted puede negarse a contestar lo que lo exponga a un proceso penal. Lo piensa mientras dicto.» / «—Eso no es un nombre, señor Freire, y la advertencia que le hice lo cubre a usted, no a quien le prestó la llave.» / «—Fin de mes, dice acá. Jueves 23, a las diez. Sin notificación a las partes.» Voz propia: formal, larga, con subordinadas; no habla como Pedro. Cap-36 tiene que sonar igual.
-- **La secretaria del juzgado** (cap-28, nueva): «—El pontón es de ellos, doctora, pero los buzos de apoyo se los piden a la Armada. Los tienen el jueves 23. Antes no.» / «Preguntado por quién le impartió en 1997 la orden de entregar el sobre, se niega a responder».
-- **Malena** (cap-28, por mensaje): «Lo de Tomás. Completo» / «mañana sigo con lo del padre de tomás. con el chofer del 96, también» (bloque citado, en minúsculas, desde v23). Coincide: el dato justo.
+- **Pedro** (cap-28) «—Usted lo puso. Yo lo firmé. Es mi padre.» / «—Usted me dijo que puedo negarme a contestar lo que me exponga a un proceso penal —dijo Pedro—. Me niego.» Conserva la precisión de parte y el usted. Retoma las palabras de la jueza para fijar hasta dónde declara.
+- **Valeria Medina** (cap-28) «—El pendrive tiene el original. El papel lo copié yo anoche, a mano, porque el papel no se hackea.» / «—Porque leí una orden que tapa a dos muertos —dijo la teniente—. Soy funcionaria, doctora. Estoy obligada a denunciar.» Se apoya en el procedimiento y trata de usted a Pedro. El trato formal es el que ya usa con él.
+- **Javier** (cap-28) «—Cabo. Esa puerta.» / «—Yo estaba de guardia —dijo—. El alemán me dijo que no mirara. Miré.» Fórmula de guardia y oraciones breves en el momento de lucidez.
+- **Rosa** (cap-28) «—¿Y la señora, mi hijo?» / «—Váyase tranquilo, mi hijo —dijo—. Esto queda acá.» Mantiene la calidez práctica, el mi hijo y el guaraní al cuidar la pieza.
+- **La jueza federal** (cap-28) «—Antes de que me conteste, señor Freire. Usted puede negarse a contestar lo que lo exponga a un proceso penal. Lo piensa mientras dicto.» / «—Una declaración falsa o reticente es delito —dijo la jueza—. Lo escucho.» Primera escena. Advertencias formales en oraciones breves.
+- **La secretaria del juzgado** (cap-28) «—La doctora habilitó horas —dijo—. Tienen hasta que terminen.» / «—El pontón es de ellos, doctora, pero los buzos de apoyo se los piden a la Armada. Los tienen el jueves 23. Antes no.» Primera escena. Informa con frases prácticas y llama doctora a la jueza.
+- **Tomás** (cap-28, audio) «Lo mataron los que mandan al visitante» / «Se entra por abajo de una piedra grande, cuando el lago está bajo. Los dos alemanes siguen adentro». Sigue nombrando al visitante por su función y da la entrada en términos concretos.
+- **Malena** (cap-28, por mensaje) «Lo de Tomás. Completo» / «mañana sigo con lo del padre de tomás. con el chofer del 96, también». Va al dato con pocas palabras.
 
 ## Motivos
 
 | motivo | dónde apareció | estado |
 |---|---|---|
-| testigo | «J. Freire. Testigo. Confiable»; la Custodia como testigo que mira sin tocar («Desde entonces, se observa.»); «Antes quiero ver al testigo confiable.»; la teniente y Pedro, testigos ante la jueza; «Lo dice el testigo» | **fuerte**: primera vez que un Freire firma como testigo algo verdadero |
-| grabación | el audio de Tomás en la banquina, en la oreja de la teniente y en la sala del juzgado; la secretaria que tipea y lee en voz alta («se niega a responder»); Rosa anota en verde | se carga |
-| memoria | 1945 («Miré.»); 1970 (la caja); la caja una vez por año, cincuenta años; 1996 («Esperé adentro.»); 1997 (la constancia) | se carga |
-| silencio | Pedro calla a Basualdo, a Olaciregui («Me niego.», tipeado en el acta) y a Lucía («Pedro sabía lo de la bitácora y se calló.») ante la jueza; Javier, el rato a solas con la caja; «Ya sé, papá» en lugar de lo que no hizo; «Ahí no se pregunta, doctora.» | se carga |
-| guardia | **vuelve**: «Yo estaba de guardia»; «Puesto sin novedad» / «Descanse»; «Cabo. Esa puerta.»; «Para el relevo» | **fuerte** (descansaba desde cap-26) |
-| relojes | ninguno en página | descansa |
-| manos | la mano de Javier en el apoyabrazos, con la mancha nueva; Javier cuenta con los dedos (las manos de la teniente sobre la carpeta salieron en v17) | **cuarto capítulo con manos**, más bajas: cap-29 que las deje descansar |
-| teléfonos | el de Pedro boca arriba y prendido; el de la teniente con la pantalla contra la palma (la única vez en la Parte); la caravana en la pantalla | se gasta: no repetir el teléfono boca arriba/boca abajo |
-| firmas | «Usted lo puso. Yo lo firmé.»; la firma de capitán de corbeta de 1997 en la constancia; «Pedro firmó despacio, con la firma derecha, y la miró un segundo antes de soltar la lapicera.» | **se cierra en la Parte**: la única firma en escena de la Cuatro |
+| Testigo | La ficha de Javier, la Custodia que observa, la nota con el nombre de Tomás y Pedro que declara con el suyo | Se carga al pasar de ficha y noticia a testimonio judicial |
+| Grabación | El audio en la banquina y en el juzgado. Rosa anota en verde y la secretaria asienta la negativa de Pedro | Fuerte. Conviven el audio, el registro doméstico y el acta |
+| Memoria | La caja anual, la lectura del bote, el viaje a La Angostura y la constancia de 1997 | Se carga |
+| Silencio | Javier y la caja. Pedro reserva al dueño de la llave, al jefe de 1997 y lo que sabe por la bitácora. Medina declara que en su destino no se pregunta por la carga | Se carga |
+| Guardia | La persiana, los talones juntos, el cabo en la puerta y la nota «Para el relevo» | Fuerte tras el descanso en cap-27 |
+| Relojes | Fechas y horas en el cuaderno y en la nota. El reconocimiento pone un plazo de calendario | El motivo del reloj físico descansa |
+| Manos | Mano de Javier en el apoyabrazos a la altura de la cara de Pedro. Después Javier cuenta con los dedos | Cuarto capítulo seguido con manos. Conviene darles descanso |
+| Teléfonos | El de Pedro boca arriba. La pantalla de Medina contra la palma. Los cantos que cesan al apagarlo. El teléfono de Pedro enchufado a la computadora del juzgado | El gesto de mostrar u ocultar la pantalla se gasta |
+| Firmas | El recuerdo del acta que firmó Pedro, la firma de 1997 y la firma derecha de hoy | Cierra la decisión de Pedro en la Parte |
 
 **Lugares, detalles ya usados (rotar).**
-- La banquina de los pescadores del puerto de Mar del Plata: el banco de cemento, el lobo marino dormido (en v17 ya no abre el ojo ni brama), los puestos de pescado, el bolardo, la niebla en el agua; la Base del otro lado de las dársenas, el galpón de los buzos detrás del muro y la persiana de chapa del frente, baja. Salieron en la alfa (libres): el hombre del delantal de goma, las gaviotas sobre la lancha. No se usaron: el olor a harina de pescado, la guardia de la entrada de la Base.
-- Los Tilos: el pasillo, la pieza con la silla vuelta a la ventana del lado del mar (el paredón, el cielo blanco), la mesita con el cuaderno azul, el caldo, la sala común con la tele sin volumen y tres viejos dormidos, el estacionamiento de noche. Salieron en v17 (libres): el mostrador del office, la recepción. Regla nueva: «una visita sola» en la pieza (A-7). No se usó: el deck.
-- El departamento de Pedro: la mesa de la ventana sobre el puerto, la luz de la cocina apagada, el block.
-- El viaje: el aeropuerto de Mar del Plata de noche; «el otro aeropuerto», sin nombre; el auto alquilado con viento de través (Cutral Co salió en v13; Neuquén y la ruta de la meseta, en v17).
-- El juzgado: la placa de bronce «Poder Judicial de la Nación», el ascensor chico con el carro de expedientes, la mesa larga con expedientes atados con piolín, la secretaria en la computadora y el teléfono, la impresora, el viento en la ventana. Sin sede nombrada (E-L MEDIA-15, NO VERIFICADO).
+
+- **Banquina de Mar del Plata.** Niebla en el agua, banco de cemento, lobo marino dormido, bolardo y puestos. Del otro lado de las dársenas, el muro de la Base y la persiana baja del galpón de los buzos.
+- **Los Tilos.** La olla envuelta en el repasador, el pasillo, la silla junto a la ventana del lado del mar, el paredón y el cielo blanco. La mesita, el caldo frío y el cuaderno azul. En la sala común, tres viejos dormidos y la tele muda con la franja roja. Estacionamiento de noche.
+- **Departamento.** Mesa junto a la ventana, block, sobre de papel madera y teléfono que se ilumina.
+- **Viaje y juzgado.** Aeropuerto de Mar del Plata de noche, auto alquilado con viento de través y llegada a la tarde. Expedientes atados con piolín, mesa compartida, computadora, tubo del teléfono, impresora y lapicera entre el acta y la constancia.
 
 ## Relaciones
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-12 Pedro y Valeria | **Aliados**: ella deserta y declara; él declara con ella. Se tratan de usted; ella le dice «Capitán» para sacarlo del piso | 0 |
-| R-03 Pedro y Javier | **El hijo le cree en voz alta**: «Miré.» / «Ya sé, papá». Pedro se sienta en el piso de la pieza | 0 |
-| R-16 Javier y Rosa (y Pedro) | Rosa en la mesa cuando Javier dice «Miré»; lo anota; «Esto queda acá.» | 0 |
-| R-02 Pedro y Malena | Por mensajes: el audio; la nota publicada; «mañana sigo con lo del padre de tomás. con el chofer del 96, también» / «seguí»: la deja escribir sobre él (no le pide que espere) | 0 |
-| R-09 Pedro y Tomás | Tenue: la voz grabada de Tomás gana a la teniente y llega a la jueza | 0 (tenue) |
-| Pedro y Basualdo (sin ID) | Tenue: «De alguien que ya no tiene pase.»; a la réplica de la jueza, «Es lo que voy a decir de la llave.»; no lo nombra | 0 (tenue) |
-| R-06 Pedro y Olaciregui | «Mi jefe de entonces»; el nombre, negado bajo juramento («Me niego.»): lo protege todavía (paga en cap-36) | 0 |
-| R-10 Tomás y Olaciregui | Sin beat en escena (el agregado, oído por otros) | 1 |
-| R-08 Lucía y Tomás | Sin beat | 1 |
-| R-01 Lucía y Pedro | Tenue: la traducción de Lucía en manos de Pedro; ante la jueza calla lo de la bitácora para que lo diga ella («la que había estado adentro»). Silencio declarado hasta cap-29 | 0 (tenue) |
-| Tomás y Malena (sin ID) | Sin beat | 1 |
-| Tomás y Anselmo (sin ID) | Tenue: «Lo mataron los que mandan al visitante», en el audio | 0 (tenue) |
-| R-05 Lucía y Kreimer | Sin beat («Kreimer» solo en la constancia) | 2 |
-| R-07 Lucía y Raúl | Sin beat | 2 |
-| R-11 Lucía y Gastón | Sin beat | 2 |
-| R-13 Lucía y Dekker | Sin beat | 2 |
-| Lucía y Facundo (sin ID) | Sin beat | 2 |
-| Pedro y Hollis (sin ID) | Sin beat | 2 |
-| R-04 Lucía y Susana | Silencio declarado hasta cap-29 | 2 |
-| R-15 Lucía e Ismael | Sin beat (la caravana sin Ismael) | 5 (**alerta**) |
-| R-14 Lucía y Nadia (y Julián) | Silencio declarado hasta cap-30 | — (declarado) |
-| R-17 Lucía e Ibarra | Sin beat en escena; el estacionamiento, aludido por la teniente («uno de los nuestros le agarró la muñeca a la doctora»), no cuenta como beat | 6 (**alerta**) |
-| R-18 Malena y Olaciregui | Sin beat; la segunda nota de Malena (P-196), ahora también sobre el chofer del 96, puede tocarla | 8 (**alerta**) |
-| R-19 | No empezó | — |
+| R-01 Lucía y Pedro | A distancia. Pedro lee la traducción que ella le dejó y guarda para ella lo de la bitácora ante la jueza. El silencio entre ellos sigue hasta cap-29 | 0 (tenue) |
+| R-02 Pedro y Malena | Ella le manda el audio y anuncia lo del chofer. Él podría pedirle un día y le dice que siga | 0 |
+| R-03 Pedro y Javier | El hijo le cree y se lo dice. Javier vuelve a la ventana | 0 |
+| R-04 Lucía y Susana | Siguen pendientes los papeles hasta cap-29 | 2 (declarado) |
+| R-05 Lucía y Kreimer | Último beat en cap-26. Su apellido vuelve a verse en la constancia | 2 |
+| R-06 Pedro y Olaciregui | Pedro reserva bajo juramento el nombre de quien le dio la orden en 1997 y la negativa queda en acta (P-518) | 0 |
+| R-07 Lucía y Raúl | Último beat en cap-26, cuadernos recuperados | 2 |
+| R-08 Lucía y Tomás | Último beat en el hospital en cap-27 | 1 |
+| R-09 Pedro y Tomás | Pedro lleva la voz grabada de Tomás a Medina y al juzgado | 0 (a distancia) |
+| R-10 Tomás y Olaciregui | Último beat entre ambos en cap-27. La acusación grabada llega a otros | 1 |
+| R-11 Lucía y Gastón | Último beat en cap-26 | 2 |
+| R-12 Pedro y Valeria | Aliados. Ella aporta documentos y declara sin secreto. Él declara junto a ella y responde por el archivo | 0 |
+| R-13 Lucía y Dekker | Último beat en cap-26, la traducción | 2 |
+| R-14 Lucía y Nadia (y Julián) | Último beat a distancia en cap-22. Silencio declarado hasta cap-30 en la escaleta de relaciones | 6 (declarado) |
+| R-15 Lucía e Ismael | La caravana se mueve sin Ismael en escena | 5 (**alerta**) |
+| R-16 Javier y Rosa (y Pedro) | Rosa limita las visitas, registra lo que dice Javier y se compromete a guardarlo | 0 |
+| R-17 Lucía e Ibarra | El incidente del estacionamiento se cuenta de oídas | 6 (**alerta**) |
+| R-18 Malena y Olaciregui | La segunda nota queda anunciada. Última mención en el registro de cap-27 | 8 (**alerta**) |
+| R-19 El oficial del parte, Pedro y Lucía | Pendiente el primer beat | — |
+| Tomás y Malena | El audio que ella guardó circula y su nota ya salió. Último intercambio entre ambos en cap-27 | 1 |
+| Tomás y Anselmo | La voz de Tomás vuelve a atribuirles la muerte de su padre a quienes mandan al visitante | 0 (tenue) |
+| Lucía y Facundo | Último beat en el ahumadero | 2 |
+| Pedro y Hollis | Último indicio en cap-26, la pick-up en la tranquera | 2 |
+| Pedro y Basualdo | Pedro reserva el nombre de quien le dio la llave y sostiene esa respuesta cuando la jueza insiste | 0 (a distancia) |
 
 ## Agencia
 
-Pedro empuja todo: prende el teléfono para que lo encuentren, recluta a la teniente con la ficha y el audio, lleva a la teniente a Los Tilos, lee, declara contra sí mismo y pone la constancia sobre la mesa. Reacciona solo en Los Tilos (la pérdida de control: se sienta en el piso), a propósito. La teniente también empuja (deserta, pone la condición, declara). Sin alerta.
+Pedro prende el teléfono para que lo encuentren, lleva la ficha y el audio a Medina, la lleva a Los Tilos, lee a Javier y decide declarar. En el juzgado entrega la constancia y elige hasta dónde responde. Medina prepara la copia a mano, entrega la documentación y se presenta con su grado, nombre y destino. Sin alerta de agencia.
 
 ## Tema: hablar o callar
 
-- Pedro: habla ante la jueza con su nombre (costo: una causa penal, lo que le quedaba de honores, su firma de 1997 al lado de la de hoy); calla a Basualdo, a Olaciregui (bajo juramento, amparado en la advertencia: queda en el acta) y a Lucía; deja que Malena escriba sobre el chofer del 96 («seguí»); ante su padre, calla lo que él no hizo («Ya sé, papá»).
-- La teniente: habla con su nombre (costo: doce años, el relevo, la disponibilidad); le cuenta a Pedro lo que su lado anota de la piedra («se observa»); «Ahí no se pregunta, doctora.»: no preguntó qué era la carga.
-- Javier: habla: «Miré.» (setenta y un años después). Cincuenta años calló con la caja: «salía sin hablar».
-- Rosa: anota y guarda («Esto queda acá.»).
-- La Armada: niega.
+- **Pedro.** Admite su intervención en el archivo y en la entrega de 1997, con el costo de exponerse a la fiscalía. Guarda los nombres del dueño de la llave y del jefe que dio la orden. Reserva a Lucía la palabra sobre la bitácora. Deja que Malena siga con el chofer de 1996.
+- **Medina.** Denuncia una orden que taparía a dos muertos y espera perder el pase y quedar a disponibilidad. Cuenta lo que sabe del estacionamiento y de la orden. Ante la jueza explica que en su destino no se preguntaba por la carga.
+- **Javier.** Dice que miró. Su recuerdo queda en manos de Rosa y de los que lo oyen.
+- **Rosa.** Registra a Javier y promete guardar lo escrito. Sostiene el límite de visitas aun frente a Pedro.
+- **Malena.** Publica con el nombre del testigo y guarda el audio íntegro para que circule por otra vía. Anuncia la nota siguiente a Pedro.
+- **La jueza.** Advierte a Pedro sobre lo que puede reservarse y las consecuencias de una declaración falsa o reticente. Deja constancia de la negativa y anuncia el envío a fiscalía.
+- **La Armada.** Niega en público la versión del testigo.
 
 ## Última aparición
 
 | quién / qué | última aparición |
 |---|---|
-| Pedro Freire | cap-28, escena 3 (firma la declaración en el juzgado, lunes 13) |
-| Valeria Medina | cap-28, escena 3 (en la sala del juzgado, mientras Pedro firma; sin gesto final propio desde v17) |
-| Javier Freire | cap-28, escena 2 (en la silla, contando con los dedos) |
-| Rosa | cap-28, escena 2 (cierra el cuaderno azul) |
-| la jueza federal; la secretaria | cap-28, escena 3 (nuevas en escena; sin nombre) |
-| Malena | cap-28 (mensajes y nota; en escena: cap-27) |
-| Tomás Yáñez | cap-28 (el audio); en escena: cap-27 (alta el lunes 13 a lo del vecino del bote) |
-| Ernesto Olaciregui | cap-28 (aludido: «por una orden», «el visitante»); en escena: cap-27 |
-| Lucía Etchart | cap-28 (aludida: la traducción); en escena: cap-27 |
-| Basualdo | cap-28 (aludido: «De alguien que ya no tiene pase.») |
-| Ibarra (el de los guantes) | cap-28 (aludido por la teniente, sin nombre: «uno de los nuestros»); en escena: ver fotos anteriores |
-| Osvaldo Kreimer | cap-28 (el nombre a máquina en la constancia); en escena: cap-26 |
-| Owen Dekker, Gastón Quiroga, Facundo Tello, Hollis, Susana, Raúl Etchart | cap-26 |
-| el teléfono de Pedro | cap-28 (copiado por la secretaria en el juzgado; prendido desde el sábado) |
-| el plan de la teniente (papel cuadriculado) y el pendrive | cap-28 (el pendrive: Pedro se lo devuelve en el aeropuerto el lunes y la secretaria imprime de él la orden de clausura; el papel cuadriculado y la copia autenticada quedan en el juzgado, `decisiones.md` A-3; la carpeta de plástico salió en v17 y la página ya no lo contradice) |
-| la copia autenticada del procedimiento de 1953, con el croquis | cap-28 (ante la jueza; queda en el juzgado, A-3; en cap-29 Pedro trae la fotocopia que le da la secretaria) |
-| el auto de la teniente | cap-28 (domingo 12: ella le da las llaves y maneja Pedro; el de Pedro sigue en Bariloche) |
-| la orden de clausura (impresa) | cap-28 (en el juzgado) |
-| la constancia de 1997 con la firma de Pedro | cap-28 (sobre los expedientes del juzgado; va a la fiscalía) |
-| el sobre de papel madera | cap-28 (con Pedro, en el juzgado) |
-| la nota «Para el relevo» | cap-28 (en el departamento, debajo del sobre; sin firmar) |
-| la traducción de Lucía | cap-28 (con Pedro; el recibo de la cuota de junio ya no existe en página desde v17) |
-| la caja de Javier (la lata, con la astilla) | cap-28 (arriba del ropero, cerrada; y, de oídas, la bajada anual) |
-| la astilla de Javier | cap-28 (sin escena: anotada «se observa» por la Custodia desde mayo) |
-| el cuaderno azul de Rosa | cap-28 (con la entrada de «Miré» en verde) |
-| la ficha «J. Freire. Testigo. Confiable» (impresa) | cap-28 (con la teniente en la banquina; no vuelve) |
-| la caravana del Umbral | cap-28 (sale de Córdoba) |
-| el casco; la galería | cap-22 (en escena); cap-28 (en el croquis, el plan y el audio) |
-| el vaso del visitante; el reloj de Anselmo | cap-27 |
-| la bitácora de Dalldorf | cap-26 (con Dekker); cap-28 (la traducción de una entrada) |
+| Pedro Freire | cap-28, firma la declaración en el juzgado |
+| Valeria Medina | cap-28, en la sala donde declara Pedro |
+| Javier Freire | cap-28, vuelto hacia la ventana, cuenta con los dedos |
+| Rosa Benítez | cap-28, en la pieza, cierra el cuaderno azul y lo aprieta contra la bandeja |
+| la jueza federal y la secretaria | cap-28, acta y órdenes en la sala del juzgado |
+| Malena Freire | cap-28, por la nota y sus mensajes. En escena, cap-27 |
+| Tomás Yáñez | cap-28, por el audio. En escena, cap-27, hospital |
+| Ernesto Olaciregui | cap-28, aludido sin nombre como visitante y jefe de 1997. En escena, cap-27 |
+| Lucía Etchart | cap-28, aludida por la traducción y lo que Pedro reserva. En escena, cap-27 |
+| Basualdo e Ibarra | cap-28, aludidos sin nombres por la llave y por el estacionamiento respectivamente |
+| Osvaldo Kreimer | cap-28, apellido en la constancia. En escena, cap-26 |
+| Dekker, Gastón y Facundo | cap-26, en escena |
+| Hollis y Caroline | cap-26, aludidos por la pick-up y la señora Wade |
+| Raúl y Susana | cap-26, en los papeles y en alusiones |
+| la Chola y el vecino del bote | cap-27, nombrados. En escena, cap-23 |
+| el teléfono de Pedro | cap-28, la secretaria lo conecta para copiar las fotos y el audio |
+| el teléfono y el auto de Medina | cap-28, el domingo el teléfono trae los cantos y Pedro maneja el auto de ella |
+| el plan cuadriculado y el pendrive | cap-28, Pedro devuelve ambos a Medina en el aeropuerto. Ella presenta el papel y la secretaria imprime la orden desde el pendrive |
+| la copia autenticada y la orden impresa | cap-28, presentadas en el juzgado |
+| el acta, la constancia de 1997 y el sobre de papel madera | cap-28, acta firmada y constancia presentada. El sobre queda con Pedro |
+| la nota de relevo y la traducción de Lucía | cap-28, nota sin firmar en el departamento. Traducción leída en Los Tilos y plegada por Pedro |
+| la caja, la astilla y el pañuelo de Javier | cap-28, mencionados. La caja queda en el ropero. La astilla se vio por última vez en cap-19 |
+| el cuaderno azul y la birome verde | cap-28, con Rosa |
+| la ficha impresa de Javier | cap-28, Pedro se la da a Medina en la banquina |
+| la caravana | cap-28, sale de Córdoba |
+| bitácora y protocolo de Pfister | cap-26, registro material con Dekker. En cap-28 hay una traducción, una mención en el juzgado y un asiento en el epígrafe |
+| H-41 y copia de 2003 | cap-26, en lo de Kreimer |
+| cuadernos de Raúl, cronómetro, carpeta de 1997, carbónicas y declaración de Dalldorf | cap-26, con Lucía tras la lectura en el ahumadero |
+| S-114 | cap-25, recordada. En depósito judicial |
+| reloj de Anselmo y vaso del visitante | cap-27, bajo la almohada y en la mesa de luz respectivamente |
+| casco y galería | cap-22, en escena. La galería se menciona en el plan, el croquis y el audio de cap-28 |
+| lugares de cap-28 | Banquina y Base, escena 1. Los Tilos y el departamento, escena 2. Aeropuerto de Mar del Plata y juzgado federal con jurisdicción en el Brazo, escena 3 |
 
-Capítulos desde el último respiro: 0 («Puesto sin novedad» / «Descanse», la teniente junta los talones).
+Capítulos desde el último respiro: **0**. Javier saluda a Medina como en la guardia y ella junta los talones.
 
 ## Apertura y cierre
 
-- **Apertura:** acción (Pedro prende el teléfono en la banquina). Distinta de cap-27 (diálogo).
-- **Cierre:** decisión, en un gesto: «Pedro firmó despacio, con la firma derecha, y la miró un segundo antes de soltar la lapicera.» Distinto de cap-27 (imagen baja).
+- **Apertura.** Acción. Pedro prende el teléfono en la banquina.
+- **Cierre.** Decisión en un gesto. «Pedro firmó despacio, con la firma derecha.»
 
-## AJUSTA (para las fichas futuras)
+## AJUSTA del recierre sobre v30
 
-De `borradores/parte-4/cap-28-v5-continuidad.md` (8 AJUSTA, ninguna ROMPE), resueltas en `decisiones.md` (2026-11-21, ‹cap-28 (Parte Cuatro), deriva de `cap-28-v5-continuidad.md`›). `cap-28-v7-continuidad.md` y `cap-28-v9-continuidad.md`: AJUSTA 0. Lo que heredan las fichas:
+- **A-1. Aviso del reconocimiento (P-067).** El jueves 23 a las diez sigue fijo. La jueza dicta «Como medida urgente, sin audiencia de la contraria. Notifíquese con un día de anticipación.» El aviso formal corresponde al miércoles 22. La Custodia puede enterarse antes por el pedido de buzos a la Armada, vía confirmada en cap-30. La falta de notificación que daban por hecha el cierre anterior, `biblia/facciones.md` §6.2 y la fila del 23 en `biblia/cronologia.md` queda superada por v30.
+- **A-2. Alcance de la orden de 1953 (P-026).** Medina distingue el procedimiento de contacto, que queda fuera de lo escrito, de la orden de clausura. La frase vigente es «tres cargas en la galería». Sigue valiendo la distribución del documento de cap-18 en boca de tierra, túnel y cámara, reproducida en cap-29. La ficha de cap-28 y la fila del sábado 11 de la cronología retienen la formulación anterior, que concentraba las cargas en el túnel.
+- **A-3. Persiana y teléfonos (P-189, P-107).** Pedro ve la persiana de reojo y aparta la vista. El eco de cap-30 y cap-35 conserva su apoyo. En cap-28 solo se describe el teléfono que Medina tiene en la mano. Sus dos teléfonos siguen documentados en las otras apariciones donde se ven.
+- **A-4. Alcance de lo que calla Pedro.** «Pedro tenía la bitácora y se calló: eso lo tenía que decir Lucía, que había estado adentro.» La frase admite una lectura material. El último movimiento físico comprobado es el de cap-26, con Dekker. Pedro sí lleva la traducción manuscrita. En cap-29 no se da por hecha una entrega material del cuaderno a Pedro fuera de página.
+- **A-5. Acta y firma (P-018, P-518).** Se mantiene la negativa sobre el jefe con la fórmula que se lee en cap-35. La advertencia ahora es más breve y la jueza explicita el riesgo de una declaración falsa o reticente. Quedaron fuera el examen de la constancia a contraluz, el gesto de Pedro mirando su firma y la línea que decía que la jueza no insistió. El pico de la firma registrado en cap-29 se sostiene en el gesto y en la firma derecha.
 
-- **A-1. La segunda nota de Malena** («Mañana sigo con lo del padre de Tomás» / «Seguí»), por el teléfono que lee la Custodia. Nueva promesa **P-196**. Decidido: la nota sale el lunes 13, fuera de página, con Anselmo, el reloj y la frase de Tomás, sin nombrar al visitante; la Custodia la lee y no toca a Tomás; carga el muelle de cap-30 y R-18 en cap-33.
-- **A-2. El pase del martes de la teniente** («Eso lo sé el martes. Si el martes tengo pase.» / «Me lo cuenta otro.»): canal de adentro para el plazo del entibado. Nueva promesa **P-197**. Decidido (A-2 y A-4): no hay canal de adentro; el martes 14 la relevan; viaja con Pedro sin pase; el plazo lo cierra una línea de Pedro en cap-29 y la fecha sigue siendo de Olaciregui en cap-30.
-- **A-3. La copia del procedimiento es de 2026 y está autenticada**: la Custodia lo sacó del archivo este año para aplicarlo. Cap-29 y cap-30 lo heredan (en el ledger, nota en P-026). El papel cuadriculado y la copia quedan en el juzgado; el pendrive vuelve a la teniente; en cap-29 Pedro trae la fotocopia de la secretaria y en cap-31 Valeria, el plan impreso del pendrive.
-- **A-4. La teniente: relevo y disponibilidad**; lo del archivo y lo del sobre van a la fiscalía. Caps. 33-34 y 36 parten de ahí.
-- **A-5. La cuota de junio, pagada** (P-194 PAGADA; queda el eco de cap-99). **Deshecho en v17: ver abajo.**
-- **A-6. Quién sabe qué**, en `quien-sabe-que.md`. El croquis tiene «tres cruces» y la playa ‹con sus cotas escritas a mano›: cap-29, cap-30 y cap-34 lo copian así. En la alfa (v13) las cotas salen de cap-28: el croquis en página es «la ladera, el túnel hasta la cámara y, al pie, la playa, con las tres cruces de las cargas encima de todo»; las cotas siguen en la foto del archivo (cap-18, cap-23), así que cap-29, cap-30 y cap-34 no se rompen, pero no las citan como texto de cap-28. «Cabo. Esa puerta.» va a la teniente: si cap-34 o cap-36 vuelven a "el cabo", que sea Pedro sin duda. El respiro de la gorra no se usó: cap-36 y cap-38 pueden usarlo.
-- **A-7. Los Tilos: una sola visita en la pieza** («Lo dice la médica»). Cap-36, cap-38 y cap-99 lo respetan (los demás en el deck o la sala común) o alguien lo rompe en página.
-- **A-8. El teléfono de Pedro queda prendido hasta el juzgado**: la Custodia puede saber el lunes a la tarde que Pedro está en el juzgado federal (nota en P-107); la fecha del reconocimiento le llega igual por el pedido de buzos. Cap-30 no lo trata como sorpresa.
-- **Corregido en v11** (alfa, sin juez, ninguna ancla tocada): se corta el enderezarse del viejo contra el respaldo; el reflejo militar queda en «Puesto sin novedad» y los talones de la teniente. Las fotos posteriores no dependen de ese gesto: nada que ajustar.
-- **Corregido en v7 y v9** (sin juez, ninguna ancla tocada): N-1 (el pendrive vuelve a la teniente en el aeropuerto; la secretaria imprime la orden), N-2 («Pedro se guardó el teléfono prendido.»), N-3 («Ella apagó el teléfono»), N-5 («Eran las mismas hojas»), N-11 («llegó una hora después»); B-1 de v7: «La teniente le dio las llaves de su auto y se sentó del lado del acompañante»; los gestos de postura del corrector.
-- **AJUSTA nueva de este recierre:** el domingo 12 Pedro maneja el auto de la teniente (el suyo sigue en Bariloche desde mayo; el de Lucía quedó en Bariloche en cap-27). Ninguna ficha posterior le da a Pedro auto en Mar del Plata: que siga así.
-- **Notas para la alfa** (`cap-28-v5-continuidad.md` y `cap-28-v9-continuidad.md`): N-4 de v5, «ya era de noche» el domingo, la misma imagen que cap-24 (la ficha se alineó: la salida es al anochecer); N-6; N-9, «desde guardiamarina»; de v9: la tele detrás de la teniente, que la comenta sin girarse; «Javier volvió a la ventana» sin el giro previo; «juntó sus papeles en la carpeta de plástico» contra A-3. Resueltas en la alfa (v13): ‹—Escriba —le dijo a la secretaria.› y «Pedro no lo tocó.» salieron.
-
-**AJUSTA de este recierre (alfa, v16; `cap-28-v13-continuidad.md`, AJUSTA 2, ninguna ROMPE). No reescribo las fotos posteriores: lo que ya daban por hecho y cambió queda acá.**
-
-- **A-1 (cap-30, texto cerrado).** La secretaria dice delante de Pedro: «El pontón es de ellos, doctora, pero los buzos de apoyo se los piden a la Armada.». Cap-30 (‹La jueza no le había dicho de dónde salían los buzos. Se lo había dicho la Armada a Olaciregui.›) suena a que Pedro no lo sabía: en la alfa de cap-30 tiene que pasar a *lo oyó y no lo unió* (ítem 29 (d): «lo entiende en cap-30»). Las fotos de cap-29 a cap-30 dicen que la fecha le llega a la Custodia por el pedido de buzos: sigue valiendo, ahora con el dato en página.
-- **A-2 (P-196, cap-30, R-18; decidida después: ver abajo).** El mensaje de Malena dice ahora «Mañana sigo con lo del padre de Tomás. Con el chofer del 96, también», por el teléfono que lee la Custodia. El pago fijado de P-196 (`decisiones.md` 2026-11-21, A-1: la nota del lunes 13 «sin nombrar al visitante») no dice si el chofer de 1996 (Pedro) entra. Hace falta una línea en `decisiones.md`: si entra, Pedro queda nombrado en público el lunes 13 y cap-30 (‹Lo mismo que la otra vez›; ‹si esto lo lee mi ahijada›) y cap-33 (R-18) lo dan por hecho; si no, qué hizo Malena con el chofer. Las fotos de cap-29 en adelante no lo saben.
-- **P-518 sembrada en página.** La condición de cap-36 (AJUSTA A-2 de `cap-36-v3-continuidad.md`) queda cumplida: el acta dice «Preguntado por quién le impartió en 1997 la orden de entregar el sobre, se niega a responder», la fórmula que cap-36 lee. Las notas de las auditorías del ledger que marcan P-518 como bloqueante de la beta de cap-28 quedan resueltas (las cierra la próxima auditoría). «La jueza no insistió.» está en cap-28 y en cap-36: eco con la misma jueza; si el editor lo quiere distinto, que cambie uno solo. La llave: en cap-28 Pedro dice «Es lo que voy a decir de la llave.»; en cap-36, ‹Eso lo mantengo, doctora›: coherentes. La negativa de la llave no se tipea en página (N-5): cap-35 y cap-36 no pueden citar un acta de la llave.
-- **La carga ante la jueza.** «Pedro sabía lo de la bitácora y se calló. Eso lo tenía que decir la que había estado adentro.»: cap-35 (Lucía lo dice en el galpón) lo cobra; sin cambio para las fotos posteriores.
-- **La caja anual de Javier** («se encerraba solo un rato y salía sin hablar»): nueva en página, sin explicación (ítem 29, LC (2)). Ninguna ficha posterior la explica en voz alta; el lector la une con «El chico guardó la astilla» (P-114). La lata queda en dos lugares del libro: cap-02 y cap-28.
-- **La persiana** («la persiana de chapa del frente, baja»): sembrada acá (P-189, con ancla); cap-30 y cap-32 la cobran como está. N-1 de v13: NO VERIFICADO que se distinga desde la banquina (investigador).
-- **Lo que salió y otras fotos podían usar:** ‹Adentro es lo que esté abajo cuando caiga› (Pedro), ‹Desde enfrente es lo de Yáñez› / ‹Lo que queda›, la recapitulación del 96 con la calefacción prendida, la llamada de la secretaria a Gendarmería, la relectura ‹…para el día jueves 23 de julio a las 10.00…›, Cutral Co, la cinta del pendrive. Si una ficha o foto posterior los cita como texto de cap-28, ya no lo son. «Con lo que haya adentro» en cap-28 lo dice solo la jueza, leído en el croquis.
-- **N-4 de v13 (para el editor):** la firma derecha, intocable del ítem 29, faltaba en v16. **Restaurada en v17.**
-
-**AJUSTA de este recierre (v20; `cap-28-v17-continuidad.md` y `cap-28-v19-continuidad.md`, AJUSTA 2 cada uno, ninguna ROMPE; B-1 de v17 corregido en v19). No reescribo las fotos posteriores: lo que ya daban por hecho y cambió queda acá.**
-
-- **A-1 (P-194, sin decidir).** Sale ‹Al salir, Pedro pagó junio en la recepción, con la tarjeta, y guardó el recibo con la hoja de la traducción.›: la cuota de junio queda impaga en página. Contradice `decisiones.md` 2026-11-21 (A-5) y 2026-11-24 (cap-24, A-2, ‹El pago de cap-28 no cambia.›). En el ledger P-194 pasa a ABIERTA con el pago **pendiente de `decisiones.md`** (arquitecto): moverlo a cap-99 («Lo de febrero.») o volver la línea a cap-28. Las fotos de cap-29 en adelante que nombren «el recibo de junio» o la cuota pagada en cap-28 ya no tienen apoyo en página; cap-30 («la cuota de tu viejo, de por vida») gana con la cuota impaga. La cronología del dom 12/7 ya no dice que la paga.
-- **A-2 (P-197, ancla).** La réplica es ahora «—Eso lo sé el martes, si el martes tengo pase. Su papá dijo «el alemán». ¿Cuál?»; sale ‹Me lo cuenta otro.› (coherente con el pago fijado: no hay canal de adentro). Ancla nueva en el ledger: «Eso lo sé el martes, si el martes tengo pase».
-- **A-2 de v13, decidida** (`decisiones.md` 2026-11-24): el chofer de 1996 entra en la nota del lunes 13 **sin nombre**. En público nadie sabe que es Pedro; la Custodia sabe por el mensaje del domingo que Malena lo tiene. Cap-30 y cap-33 no dan a Pedro por nombrado. Anotado en P-196 y en `quien-sabe-que.md`.
-- **B-1 de v17 (corregido en v19).** Pedro dice «la jueza que mandó la camioneta al portón»: en cap-23 fueron un secretario y un perito; la jueza en persona aparece recién en el juzgado. Glosario al día.
-- **Lo que salió en v17 y otras fotos o fichas podían citar como texto de cap-28:** ‹¿Quién es? / Tomás Yáñez. Noventa años…› (la teniente reconoce a Tomás por el audio); ‹Abajo está la playa›, ‹Ahí trabajan los buzos›, ‹Y ahí está la boca de agua›; ‹El croquis llegaba a un juzgado con la noche del sábado 20 pegada…›; ‹Ahora lo tienen con usted al lado.›; el lobo que brama; ‹desde el mostrador del office›; ‹El viejo no insistió.›; el pago de junio; ‹¿Y si no lo tiene? / Me lo cuenta otro.›; ‹como las que escribía desde guardiamarina›; Neuquén y ‹la ruta de la meseta›; ‹La jueza escribió una palabra en el margen…›; ‹La teniente juntó sus papeles en la carpeta de plástico…›; ‹La voz de Tomás llenó la sala›; las órdenes ‹que se iban a ir esa misma noche›. Ya no son texto de cap-28. Nuevo en página: «Lo pensé en los dos aviones, doctora. No.» (la teniente pensó en el viaje), «que no voy a ser yo», «capitán» en boca de la teniente en la banquina.
-- **La jueza entra hacia el 66 % del capítulo** (`cap-28-v17-cambios.md`, no atendido): queda para el arquitecto; no afecta fotos posteriores.
-
-**AJUSTA de este recierre (beta, v26; correcciones sin juez v21, v23 y v25, mecánico v22, v24 y v26). No reescribo las fotos posteriores: lo que ya daban por hecho y cambió queda acá.**
-
-- **A-1. La anotación de mayo** (v21): la teniente le dice a Pedro, en la banquina, que la piedra de Javier está anotada «se observa» desde el estacionamiento de cap-10 y que el de los guantes es «uno de los nuestros». Desde cap-28 Pedro sabe por alguien de adentro que la Custodia cambió de «recuperar» a observar, y la teniente sabe del estacionamiento (lo leyó en sus papeles). Fila nueva en `quien-sabe-que.md`; progreso en P-027 y P-011. Las fotos de cap-29 en adelante no lo saben: ninguna ficha posterior hace que la Custodia vuelva a buscar la astilla por la fuerza antes de la playa; si alguna lo hiciera, tiene que romper el «se observa» en página. La teniente, en cap-31 a cap-34, puede dar por sabido el estacionamiento.
-- **N-1 (NOTA).** «volvió media hora después»: en cap-10 son veinticuatro minutos. Redondeo de quien lo leyó en un parte; no es error de continuidad. «preguntando por una mujer» coincide con «¿Quién es la femenina?».
-- **A-2. Mensajes en bloque citado, en minúsculas** (v23): «mañana sigo con lo del padre de tomás. con el chofer del 96, también» / «seguí». Las palabras no cambian; las anclas de P-196 se rehicieron con la grafía nueva. Las fotos y fichas posteriores que citen «Seguí» o «Mañana sigo…» con mayúscula como texto de cap-28 citan la grafía vieja.
-- **Sale** ‹lo bajó con la boca apretada› (v25): la teniente oye el audio y lo baja, sin gesto. Ninguna foto posterior lo cita.
+**Decisiones previas vigentes.** En P-194, junio queda impago en página y el pago de la promesa va en cap-99 (`decisiones.md`, 2026-11-24, A-1 de la deriva de cap-28 v19). La segunda nota del lunes incluye al chofer de 1996 sin su nombre. P-197 se paga con el relevo en cap-29. La copia autenticada y el plan quedan en el juzgado. Medina conserva el pendrive y Pedro lleva a cap-29 la fotocopia que le da la secretaria. La placa de bronce del juzgado que aún recoge el glosario salió de la escena.
 
 ## Para el próximo capítulo
 
-- Cap-29: el lunes 13 a la noche Pedro y la teniente siguen en la cordillera, con el temporal empezando; Pedro firmó como testigo y queda expuesto a la fiscalía. Lucía no sabe nada de la declaración (nadie la nombró ante la jueza); silencio con Pedro declarado hasta cap-29.
-- Medidas dictadas el lunes 13 en el expediente del amparo del Parque: obra del lote parada; gendarmes en el portón, sobre la huella, desde la mañana (el martes 14); Prefectura identifica la barcaza; reconocimiento con buzos el **jueves 23 a las 10.00**, sin notificación (el pontón es de Prefectura; los buzos de apoyo se los piden a la Armada, dicho delante de Pedro). Pedro se negó a nombrar a su jefe de 1997; consta en el acta. La Custodia todavía no sabe la fecha (la sabrá por el pedido de buzos; Olaciregui se la dice a Pedro en cap-30), pero puede saber por el teléfono que Pedro estuvo en el juzgado (A-8).
-- El plan de extracción no tiene fecha: espera el entibado (fin de mes); con la nota, lo van a apurar (la teniente). La playa de abajo, descartada en el plan (P-065).
-- Malena publicó el domingo; la Armada negó; la segunda nota (lo del padre de Tomás, y el chofer del 96 sin nombre: A-2 de v13, decidida) sale el lunes 13, fuera de página. La caravana del Umbral viene al sur.
-- La teniente le dijo a Pedro que la Custodia observa la piedra desde mayo (no la busca: la mira); el de los guantes es de los suyos.
-- La teniente: el martes 14 la relevan y la pasan a disponibilidad; viaja con Pedro sin pase (P-197). El pendrive lo tiene ella; el papel cuadriculado y la copia autenticada quedaron en el juzgado; Pedro lleva la fotocopia que le dio la secretaria (A-3). En Mar del Plata Pedro no tiene auto.
-- Tomás: alta el lunes 13 a lo del vecino del bote, con la Chola (cap-27); no aparece en cap-28.
-- La constancia de 1997 está en el expediente; Pedro conserva el sobre de papel madera y la traducción; la cuota de junio de Los Tilos sigue impaga en página (P-194, pendiente de decisión); la nota «Para el relevo» quedó en el departamento.
-- Alertas: CNEA 11; R-18 en 8; R-17 en 6; R-15 en 5. Umbral y justicia, levantadas.
-- Motivos: las manos, cuatro capítulos; que descansen. Los teléfonos boca arriba/boca abajo, gastados. La firma se cerró en la Parte.
-- Apertura de cap-28: acción; cierre: decisión en un gesto (la firma mirada). Cap-29 cierra en dato (ficha).
-- No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-28.md`.
+- Pedro y Medina llegan a la cordillera el lunes 13. Él queda expuesto a la fiscalía por el archivo y el sobre. Lucía se entera de la declaración por Pedro en cap-29. La constancia de 1997 queda en el juzgado y Pedro conserva el sobre y la traducción.
+- La obra está parada, Gendarmería tiene el portón sobre la huella desde el martes 14 y Prefectura identifica la barcaza. El reconocimiento queda fijado para el jueves 23 a las 10.00, con aviso el día anterior. Pedro oyó que los buzos de apoyo vienen de la Armada. Liga ese dato a Olaciregui en cap-30.
+- El plan espera sesenta metros de entibado, sin fecha de extracción. Fin de mes es la estimación del plan y Medina espera que la nota lo acelere. La playa inferior está descartada en ese papel. En cap-29, Pedro trae la fotocopia y la jueza ya tiene el plan y la copia autenticada.
+- Medina espera el relevo y la disponibilidad del martes. Puede viajar con Pedro sin pase. Pedro conserva el teléfono prendido hasta el juzgado. La Custodia puede seguir sus movimientos y leer el mensaje sobre Anselmo y el chofer.
+- La caravana viene al sur. Tomás pasa a lo del vecino del bote cuando le den el alta el lunes, según cap-27. La Chola ya está allí.
+- La cuota de junio sigue impaga. La nota de relevo quedó sin firmar en el departamento.
+- Alertas vigentes: CNEA (11), R-18 (8), R-17 (6), R-15 (5). Las manos llevan cuatro capítulos cargadas. Cap-29 abre después de una firma y cierra en dato según su ficha.

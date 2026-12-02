@@ -2,15 +2,15 @@
 
 Pedro prendió el teléfono en la banquina de los pescadores, con la niebla todavía pegada al agua. Cuando agarró señal le entró una semana de mensajes, y lo dejó boca arriba sobre el banco de cemento, al lado de un lobo marino dormido.
 
-Se sentó en la otra punta, de cara al puerto. Del otro lado de las dársenas estaba la Base, con el galpón de los buzos detrás del muro y la persiana de chapa del frente, baja, y Pedro no la miró. Entre los mensajes había un audio de Malena, del viernes: «Lo de Tomás. Completo». Lo escuchó hasta la voz del viejo, que ya no se trababa: «Lo mataron los que mandan al visitante».
+Del otro lado de las dársenas estaba la Base, con el galpón de los buzos detrás del muro. Pedro le vio de reojo la persiana de chapa del frente, baja, y apartó la vista. Entre los mensajes había un audio de Malena, del viernes: «Lo de Tomás. Completo». Lo escuchó hasta la voz del viejo, que ya no se trababa: «Lo mataron los que mandan al visitante».
 
-La teniente Medina llegó una hora después, de civil, con un gorro de lana y dos teléfonos: uno en el bolsillo y el otro en la mano, con la pantalla contra la palma. Se sentó en un bolardo de enfrente, fuera del alcance de un brazo.
+La teniente Medina llegó una hora después, de civil, con un gorro de lana y un teléfono en la mano, la pantalla contra la palma. Se sentó en un bolardo de enfrente, fuera del alcance de un brazo.
 
 —Lo apagó el domingo en Los Tilos —dijo— y lo prendió acá.
 
 —Acá me encuentran rápido.
 
-Pedro le dio una hoja doblada: la foto de la ficha de cartulina, impresa grande. «J. Freire. Testigo. Confiable».
+Pedro cruzó hasta el bolardo y le dio una hoja doblada: la foto de la ficha de cartulina, impresa grande. «J. Freire. Testigo. Confiable».
 
 —Es de la carpeta de esa noche —dijo ella—. La del acta donde yo puse «Sin elementos».
 
@@ -20,15 +20,13 @@ Le contó lo que Javier había firmado en 1945, a los dieciocho, sin leerlo: un 
 
 —«Caja personal: recibo; pañuelo con piedra negra. Se deja» —leyó Pedro—. Le abrieron la caja el año que se retiró y se la cerraron. Para ver a quién se la mostraba.
 
-—Se observa y no se toca —dijo ella—. Es el procedimiento. La piedra de su padre tiene la misma anotación desde mayo, desde que uno de los nuestros le agarró la muñeca a la doctora en un estacionamiento y volvió media hora después preguntando por una mujer. Desde entonces, se observa.
+—Se observa y no se toca —dijo ella—. Es el procedimiento. La piedra de su padre tiene la misma anotación desde mayo, desde que uno de los nuestros le agarró la muñeca a la doctora en un estacionamiento y volvió media hora después preguntando por una mujer.
 
-—Él la bajaba del ropero una vez por año, se encerraba solo un rato y salía sin hablar. La volvía a subir sin abrirla delante de nadie. Durante cincuenta años. Yo creía que era por mi madre.
+—Él la bajaba del ropero una vez por año —dijo Pedro—, se encerraba solo un rato y salía sin hablar. Durante cincuenta años. Yo creía que era por mi madre. ¿Y con el que se toca, cuál es el procedimiento?
 
-—¿Y con el que se toca —dijo Pedro—, cuál es el procedimiento?
+Le estiró el teléfono con el audio de Tomás. Ella lo oyó entero y se lo devolvió.
 
-Le estiró el teléfono con el audio de Tomás. Ella lo oyó entero y lo bajó.
-
-—El del Brazo, el de enfrente de la ladera —dijo—. La orden de clausura me la dieron el martes para escanear. Dice que, si queda expuesto, se aplica el procedimiento de 1953: tres cargas en el túnel. Qué queda abajo no lo dice, y eso lo decide el que la ejecuta, que no voy a ser yo.
+—Ese no está escrito —dijo—. El que está escrito es el del Brazo, el de enfrente de la ladera. La orden de clausura me la dieron el martes para escanear. Dice que, si queda expuesto, se aplica el procedimiento de 1953: tres cargas en la galería. Qué queda abajo no lo dice, y eso lo decide el que la ejecuta, que no voy a ser yo.
 
 Pedro le mostró la foto del croquis que había sacado en junio: el túnel en la ladera y, al pie, la playa de los buzos, con las tres cruces de las cargas encima de todo.
 
@@ -66,7 +64,7 @@ Debajo venía la fotocopia del procedimiento de 1953, con el croquis y un sello 
 
 —Puedo llevarlo yo.
 
-—Si lo lleva usted, es un papel que, según el comunicado, un retirado inestable le robó a la Armada. Si lo llevo yo, es una denuncia. Y cuando la jueza le pregunte de dónde salieron las fotos del croquis, usted le va a contestar.
+—Sola, lo que usted lleva es lo que le robó a la Armada un retirado inestable, como dijo el comunicado. Y las fotos del croquis las saqué yo, de noche, en el archivo. Eso lo contesto yo.
 
 —El lunes —dijo ella—. Antes quiero ver al testigo confiable.
 
@@ -92,13 +90,13 @@ Rosa los vio entrar. Le sacó a Pedro la olla envuelta en el repasador, la acomo
 
 Se llevó la olla a la cocina. Cuando volvió, la teniente ya iba adelante por el pasillo, y Rosa le habló a Pedro más bajo, al pasar:
 
-—Por lo otro no vino nadie. Ningún señor. —señaló con el mentón la espalda de la teniente—. En la pieza, una visita sola, mi hijo. Lo dice la médica.
+—Por lo otro no vino nadie. Ningún señor. —Señaló con el mentón la espalda de la teniente—. En la pieza, una visita sola, mi hijo. Lo dice la médica.
 
 —Se queda en la puerta.
 
 —Usted dice eso y después entran todos.
 
-Su padre estaba en la pieza, en la silla vuelta hacia la ventana del lado del mar, aunque de ese lado había un paredón y un pedazo de cielo blanco. El viejo la vio.
+Su padre estaba en la silla vuelta hacia la ventana del lado del mar, aunque de ese lado había un paredón y un pedazo de cielo blanco. El viejo la vio.
 
 —Puesto sin novedad —dijo.
 
@@ -126,13 +124,13 @@ Rosa entró con la bandeja y dijo algo en guaraní, para ella sola, mirando a la
 
 Pedro desdobló la hoja. Era la traducción a mano que Lucía le había dejado: la entrada del navegante escrita en el bote, la noche de la costa, antes de bajar. Se paró al lado de la silla y leyó en castellano, frase por frase, con un silencio entre una y otra para que el viejo llegara.
 
-El caldo humeaba en el plato y Javier no lo tocaba.
+La leyó dos veces y empezó una tercera. El caldo se enfrió en el plato sin que Javier lo tocara, y la tarde se fue en eso.
 
-Al fondo del pasillo, en la sala común, la tele estaba prendida sin volumen delante de tres viejos dormidos en los sillones. El zócalo pasaba en letras blancas sobre una franja roja: «Testigo con nombre: dos alemanes muertos en 1952 en el Brazo Última Esperanza». Lo cambiaron por un hombre de uniforme detrás de un atril, con un papel en la mano y una bandera atrás, y abajo, en la franja, «La Armada niega la versión».
+Al fondo del pasillo, en la sala común, la tele estaba prendida sin volumen delante de tres viejos dormidos en los sillones. El zócalo pasaba en letras blancas sobre una franja roja: «Testigo con nombre: dos alemanes muertos en 1952 en el Brazo Última Esperanza». Lo cambiaron por un hombre de uniforme y, en la franja, «La Armada niega la versión».
 
 —Es el mismo molde que el suyo —dijo la teniente, bajo—. Cambian el nombre y la fecha.
 
-Pedro siguió leyendo donde se había cortado, hasta el final de la hoja, y la dobló. Su padre tenía los ojos enteros, quietos, los de los días buenos que Pedro ya casi no le encontraba los domingos.
+Pedro terminó la hoja y la dobló. Su padre se había dado vuelta en la silla y lo miraba a él.
 
 —Yo estaba de guardia —dijo—. El alemán me dijo que no mirara. Miré.
 
@@ -170,7 +168,7 @@ Pedro arrancó sin mirar la pantalla.
 
 Ella apagó el teléfono y los cantos se cortaron.
 
-A la noche, en el departamento, Pedro apagó la luz de la cocina y se sentó a la mesa de la ventana, sobre el puerto. Sacó el block y escribió a mano una nota de servicio, con la fecha y la hora arriba. Empezaba «Para el relevo». La dejó sin firmar, debajo del sobre de papel madera.
+A la noche, en la mesa de la ventana del departamento, Pedro sacó el block y escribió a mano una nota de servicio, con la fecha y la hora arriba. Empezaba «Para el relevo». La dejó sin firmar, debajo del sobre de papel madera.
 
 El teléfono se iluminó sobre la mesa. Era Malena:
 
@@ -182,13 +180,11 @@ Pensó en pedirle un día. Escribió:
 
 * * *
 
-El lunes, en el aeropuerto de Mar del Plata, todavía de noche, Pedro le devolvió a la teniente el plan, la fotocopia y el pendrive. En el sobre de papel madera quedó la constancia. Del otro aeropuerto Pedro manejó un auto alquilado, con un viento de través que le pedía el volante como la caña de un bote con mar de costado. Llegaron con la hora justa.
-
-El edificio tenía una placa de bronce, «Poder Judicial de la Nación», y un ascensor chico donde subieron apretados con un empleado y un carro de expedientes. Arriba los recibió una secretaria joven.
+El lunes, en el aeropuerto de Mar del Plata, todavía de noche, Pedro le devolvió a la teniente el plan, la fotocopia y el pendrive. En el sobre de papel madera quedó la constancia. A la tarde, con viento de través y un auto alquilado, llegaron con la hora justa al juzgado federal que tenía el Brazo en su jurisdicción. Los recibió una secretaria joven.
 
 —La doctora habilitó horas —dijo—. Tienen hasta que terminen.
 
-La jueza los hizo pasar a una sala con una mesa larga cubierta de expedientes atados con piolín. Les señaló dos sillas del mismo lado y se sentó enfrente. La secretaria se puso a un costado, delante de una computadora, y tipeaba lo que se decía y lo leía en voz alta cuando la jueza se lo pedía. La teniente dio su grado, su nombre y su destino.
+La jueza los ubicó del mismo lado de una mesa cubierta de expedientes atados con piolín, frente a ella. La secretaria abrió el acta en la computadora. La teniente dio su grado, su nombre y su destino.
 
 —¿Va a invocar el secreto militar, teniente?
 
@@ -222,7 +218,7 @@ La jueza le preguntó por dónde, y la teniente le leyó la ruta y la segunda l�
 
 —Ahí no se pregunta, doctora.
 
-Pedro sabía lo de la bitácora y se calló. Eso lo tenía que decir la que había estado adentro.
+Pedro tenía la bitácora y se calló: eso lo tenía que decir Lucía, que había estado adentro.
 
 —¿Y a la cámara esa por dónde se entra? —dijo la jueza, y dejó la fotocopia boca arriba sobre el plan.
 
@@ -238,7 +234,7 @@ La secretaria lo paró. La jueza pasó con el dedo las fotos del teléfono de Pe
 
 Pedro abrió la boca y la jueza levantó la mano.
 
-—Antes de que me conteste, señor Freire, y le pido que me deje terminar, porque es una advertencia que tengo que hacerle yo y que conviene que oiga entera aunque la sepa de memoria por su carrera. Usted puede negarse a contestar lo que lo exponga a un proceso penal. Lo piensa mientras dicto.
+—Antes de que me conteste, señor Freire. Usted puede negarse a contestar lo que lo exponga a un proceso penal. Lo piensa mientras dicto.
 
 Pedro se puso el sobre de papel madera en las rodillas.
 
@@ -252,13 +248,11 @@ La secretaria habló poco por teléfono, dictó el número del expediente y tap�
 
 La jueza tocó el margen del papel cuadriculado y se volvió a la computadora.
 
-—Fin de mes, dice acá. Jueves 23, a las diez. Sin notificación a las partes.
-
-—Señor Freire —dijo la jueza—. ¿Tiene abogado?
+—Fin de mes, dice acá. Jueves 23, a las diez. Como medida urgente, sin audiencia de la contraria. Notifíquese con un día de anticipación. Señor Freire, ¿tiene abogado?
 
 —No.
 
-—Como testigo no lo necesita. Si lo cita la fiscalía, sí. —dejó que la secretaria terminara la línea—. ¿Va a declarar?
+—Como testigo no lo necesita. Si lo cita la fiscalía, sí. —Dejó que la secretaria terminara la línea—. ¿Va a declarar?
 
 —Voy a declarar —dijo Pedro, y abrió el sobre de papel madera.
 
@@ -270,7 +264,7 @@ La jueza tocó el margen del papel cuadriculado y se volvió a la computadora.
 
 —Prometo.
 
-—Lo escucho.
+—Una declaración falsa o reticente es delito —dijo la jueza—. Lo escucho.
 
 —Que el sábado 20 de junio, de noche, entré al pabellón del portón de carga de la Base Naval Mar del Plata con una llave vieja —dijo Pedro—. Que la llave no era mía. Que fotografié lo que había en las cajas, y entre eso, el croquis.
 
@@ -294,16 +288,16 @@ La jueza le hizo una seña a la secretaria para que siguiera. Pedro sacó la con
 
 —Usted me dijo que puedo negarme a contestar lo que me exponga a un proceso penal —dijo Pedro—. Me niego.
 
-La jueza no insistió. Le pidió a la secretaria que leyera, y la secretaria leyó lo último que había tipeado: «Preguntado por quién le impartió en 1997 la orden de entregar el sobre, se niega a responder».
+La jueza le pidió a la secretaria que leyera, y la secretaria leyó lo último que había tipeado: «Preguntado por quién le impartió en 1997 la orden de entregar el sobre, se niega a responder».
 
 —¿Qué había en el sobre?
 
 —No lo abrí.
 
-La secretaria tipeó eso también. La jueza levantó la constancia por una punta, la miró contra la luz de la ventana y la dejó donde estaba.
+La secretaria tipeó eso también.
 
-—Esto lo voy a tener que mandar a la fiscalía, señor Freire —dijo—. Lo del archivo y lo del sobre.
+—Esto lo voy a tener que mandar a la fiscalía, señor Freire —dijo la jueza—. Lo del archivo y lo del sobre.
 
-La impresora sacó dos hojas tibias. La secretaria las acomodó delante de él, con una lapicera encima. Pedro leyó la declaración entera, renglón por renglón, mientras afuera el viento golpeaba la ventana y la jueza firmaba las órdenes para Gendarmería y Prefectura. La constancia de 1997 quedaba a la izquierda, sobre los expedientes, con su firma de entonces.
+La impresora sacó dos hojas. La secretaria las acomodó delante de él, con una lapicera encima, al lado de la constancia de 1997. Pedro leyó la declaración entera, renglón por renglón, mientras la jueza firmaba las órdenes para Gendarmería y Prefectura.
 
-Pedro firmó despacio, con la firma derecha, y la miró un segundo antes de soltar la lapicera.
+Pedro firmó despacio, con la firma derecha.
