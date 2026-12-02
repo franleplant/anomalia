@@ -1,16 +1,14 @@
 # La cámara de frío
 
-—Perdón —dijo—. Es muy temprano.
+—Es muy temprano, lo sé —dijo.
 
 Se enderezó apoyado en el techo del auto alquilado, con una carpeta gruesa contra el pecho. El parabrisas estaba blanco de escarcha. Lucía lo había visto desde la ventana de la cocina a las ocho, todavía de noche: un hombre quieto en el patio de ripio, con el motor apagado y un cuaderno de tapa dura abierto sobre la carpeta.
 
-Era Owen Dekker, el físico de Caroline Pfister que en Capilla había dejado de escribir cuando ella dijo péndulo. El domingo a la noche, desde el teléfono de Gastón, Lucía le había mandado la dirección del ahumadero con una sola condición: los dos teléfonos apagados desde que tocara Bariloche.
+Era Owen Dekker, el físico de Caroline Pfister que en Capilla había dejado de escribir cuando ella dijo «péndulo». El domingo a la noche, desde el teléfono de Gastón, Lucía le había mandado la dirección del ahumadero con una sola condición: los dos teléfonos apagados desde que tocara Bariloche.
 
 —¿Desde cuándo está acá?
 
-—Desde la noche. No quise golpear con la casa dormida.
-
-Tenía la nariz roja y los labios partidos, y antes de cada frase se le veía buscar la palabra.
+—Desde la noche. No quise golpear con la casa dormida —dijo. Tenía la nariz roja y los labios partidos, y antes de cada frase se le veía buscar la palabra.
 
 —Lo traje entero —dijo él, y le mostró el lomo de la carpeta—. El protocolo, en alemán, como está. El domingo no fui a la oficina. Salí con esto y no avisé a nadie. En mi país esto tiene dos nombres. Uno es para un juez civil y el otro no.
 
@@ -26,9 +24,7 @@ Lucía pensó en el contrato del auto, con la patente y el nombre de él. Si alg
 
 —Rapada. Con un cartón colgado del cuello, con el número. Decía nombres.
 
-Dekker abrió el cuaderno sobre la carpeta, escribió una línea corta con la lapicera y lo cerró.
-
-—Cuando leí su correo, la vi. Sé quién es.
+Dekker abrió el cuaderno sobre la carpeta, escribió una línea corta con la lapicera y lo cerró. —Cuando leí su correo, la vi. Sé quién es.
 
 —¿Cómo se llama?
 
@@ -46,33 +42,21 @@ Lucía lo apagó. Con la punta de un clip de la carpeta abrió la bandeja del pe
 
 —*Embedded* —dijo Dekker—. Ese no tiene para sacar.
 
-Le devolvió el suyo y se guardó el otro en el bolsillo.
+Le devolvió el suyo y se guardó el otro en el bolsillo. —Espere en el auto.
 
-—Espere en el auto.
+Desde la ventana de la cocina lo vio subir y cerrar la puerta despacio. Facundo le sacaba las espinas a una trucha con una pinza, y Gastón cebaba el primer mate. Lucía abrió el horno apagado, metió el teléfono en la bandeja del medio y cerró.
 
-Desde la ventana de la cocina lo vio subir y cerrar la puerta despacio.
-
-Facundo le sacaba las espinas a una trucha con una pinza, y Gastón cebaba el primer mate. Lucía abrió el horno apagado, metió el teléfono en la bandeja del medio y cerró.
-
-—Si es de los nuevos, el horno no te garantiza nada —dijo Gastón—, en Hermanus tuvimos uno que mandaba la posición desde adentro de una caja de herramientas, y el que lo había metido ahí estaba seguro de que…
-
-Gastón se cortó solo. Lucía lo estaba mirando.
+—Si es de los nuevos, el horno no te garantiza nada —dijo Gastón—, en Hermanus tuvimos uno que mandaba la posición desde adentro de una caja de herramientas.
 
 —¿Y este? —dijo Facundo, y señaló la ventana con la pinza.
 
 —Que espere.
 
-A las nueve y pico Facundo llenó un termo de café y se puso la campera encima del delantal.
-
-—En mi patio no se congela nadie —dijo—, y menos uno que no conozco.
-
-Lucía lo vio pasarle el termo por la ventanilla a medio bajar.
+A las nueve y pico Facundo llenó un termo de café y se puso la campera encima del delantal. —En mi patio no se congela nadie —dijo—, y menos uno que no conozco. Lucía lo vio pasarle el termo por la ventanilla a medio bajar.
 
 A Pedro lo habían esperado el domingo hasta la madrugada, con la ruta helada y sin un aviso de ningún teléfono; Facundo había dejado una cama hecha en el galpón y a la mañana la encontró igual.
 
-A media mañana Gastón atendió un número que no tenía agendado y le pasó el teléfono por encima de la mesa.
-
-—Para vos. El marino.
+A media mañana Gastón atendió un número que no tenía agendado y le pasó el teléfono por encima de la mesa. —Para vos. El marino.
 
 —Es un teléfono prestado —dijo Pedro, y atrás de su voz un altavoz anunciaba algo en dos idiomas—. De un remisero, en el aeropuerto. Llego al mediodía. Traigo una cosa de mi padre. Antes de dársela le tengo que hablar. A solas.
 
@@ -90,7 +74,7 @@ Cortó. Lucía le devolvió el teléfono a Gastón.
 
 —Al mediodía. Quiere hablar a solas —dijo Lucía.
 
-—Lugar a solas en esta casa hay uno solo, y es una heladera —dijo Gastón, y le pasó el mate. Lucía lo tomó.
+—Lugar a solas en esta casa hay uno solo, y es una heladera —dijo Gastón.
 
 * * *
 
@@ -144,7 +128,7 @@ Del otro lado de la chapa se oía la radio de la cocina y, más bajo, la voz de 
 
 —En el noventa y siete, a principios de diciembre, mi jefe de entonces me dio una orden verbal —dijo Pedro—. Llevar un sobre cerrado de Mar del Plata al Centro Atómico, en mano. Me recibió un doctor en su despacho. Me ofreció café y no lo tomé, porque quería hacer la ruta con luz. Firmé una constancia de entrega. No pregunté qué había adentro.
 
-Lucía conocía ese despacho: la ventana al lago y la silla de las visitas más baja que la de él. Ahí le había corregido la tesis en birome roja, hoja por hoja. En un bolsillo, contra los nudillos, tenía el llavero.
+Lucía pensó en un despacho que conocía: la ventana al lago y la silla de las visitas más baja que la de él. Ahí le había corregido la tesis en birome roja, hoja por hoja. En un bolsillo, contra los nudillos, tenía el llavero.
 
 —Qué había en el sobre no lo sé —siguió él—. Sé lo que usted me contó en La Angostura: que su padre estaba en el laboratorio una noche del noventa y siete, solo, y contento.
 
@@ -152,7 +136,7 @@ Lucía conocía ese despacho: la ventana al lago y la silla de las visitas más 
 
 —El mismo año. El nombre del que recibía iba a máquina, arriba de la raya donde firmé. Kreimer.
 
-—Ya sé —dijo Lucía.
+—Lo sospechaba —dijo Lucía.
 
 —¿Desde cuándo?
 
@@ -190,7 +174,7 @@ Lucía subió al auto de Facundo, que olía a humo de leña de manzano, y dio ma
 
 Por el ripio del desvío salió a la Bustillo y tomó hacia el este. Iba más rápido de lo que pedían las curvas, y lo sabía, y seguía con el pie abajo.
 
-El teléfono estaba en el bolsillo, apagado. En el semáforo del centro lo sacó. Si lo prendía, lo llamaba. Él iba a atender al segundo timbre, como siempre, y a decirle querida, y después una frase larga de profesor, con incisos, que iba a terminar en un dato que ella iba a querer creer. Lo conocía veinticinco años de frases así.
+El teléfono estaba en el bolsillo, apagado. En el semáforo del centro lo sacó. Si lo prendía, lo llamaba. Él iba a atender al segundo timbre, como siempre, y a decirle «querida», y después una frase larga de profesor, con incisos, que iba a terminar en un dato que ella iba a querer creer. Lo conocía veinticinco años de frases así.
 
 El semáforo se puso en verde. Atrás le tocaron bocina, una vez y otra más larga. Lucía dejó el teléfono en la consola, apagado, y arrancó.
 

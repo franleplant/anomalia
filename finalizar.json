@@ -166,7 +166,7 @@
    },
    "cap-25": {
     "parte": "parte-4",
-    "paso": "correcciones",
+    "paso": "hecho",
     "base": 18,
     "nueva": 19,
     "ganador": 23,
@@ -374,7 +374,8 @@
     "base": 22,
     "v1": 23,
     "modo1": 3,
-    "paso": "escritor"
+    "paso": "hecho",
+    "final": 25
    },
    "cap-26": {
     "tipo": "trama",

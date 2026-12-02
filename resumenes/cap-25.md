@@ -1,22 +1,23 @@
 # cap-25 — La cámara de frío
 
-**POV:** Lucía Etchart. Lunes 6 de julio de 2026, del ahumadero de Colonia Suiza a la ruta 40, rumbo a Dina Huapi. Beta, v22.
+**POV:** Lucía Etchart. Lunes 6 de julio de 2026. Del ahumadero de Colonia Suiza a la ruta 40, rumbo a Dina Huapi. Texto vigente, v25.
 
-En el epígrafe del 28 de junio de 1945, el Doktor le dice a Dalldorf que el 9.2.45 él solo anotaba los tiempos. Se tira al agua por babor. Dalldorf anota que le había dado paso.
+En el epígrafe del 28 de junio de 1945, el Doktor le dice a Dalldorf en la escala que el 9.2.45 él solo anotaba los tiempos. Después se tira al agua por babor. Dalldorf deja asentado que le había dado paso.
 
-Lucía encuentra a Dekker, que esperó de noche en el auto alquilado. Desertó con el protocolo entero en alemán y pagó viaje y auto con su tarjeta. Lucía piensa que el contrato podría delatarlo. Dekker oye cómo vio ella a la operadora 17. Dice que la reconoció por el correo y se reserva el nombre para negociar. Dejó encendido el teléfono de la empresa y tiene una llamada perdida. Lucía lo apaga y lo guarda en el horno. Le devuelve el personal con la tarjeta aparte. Gastón advierte sobre el horno y Facundo le lleva café a Dekker.
+A las ocho, Lucía ve a Owen Dekker en el patio. Él esperó desde la noche y dice que se fue el domingo con el protocolo completo en alemán. Pagó el pasaje y el auto con su tarjeta. Lucía ve en el contrato de alquiler un posible rastro. Le describe a la operadora 17. Dekker dice que la reconoció por el correo y se guarda su nombre. Lucía descubre que el teléfono de la empresa sigue encendido, con una llamada perdida sin identificar. Lo apaga y lo mete en el horno. Devuelve el teléfono personal y la tarjeta por separado. Gastón advierte que en Hermanus un aparato seguía enviando su ubicación desde una caja de herramientas. Facundo le lleva café a Dekker.
 
-Pedro llama desde el teléfono de un remisero y pide hablar a solas. Llega pasado el mediodía y se entera de los dos teléfonos. En la cámara de frío deja el repasador cerrado. Lucía lee «Juni» y oye que Javier guardó esas hojas ajenas en alemán. Pedro cuenta que entregó un sobre cerrado a Kreimer a principios de diciembre de 1997 y firmó la constancia. Vincula por el año la entrega con la noche de Raúl en el laboratorio. Ella le cuenta el acceso de abril con su usuario, la contraseña que él gestionó y los portales. Dice que lo sabía en mayo. Pedro responde que él tampoco preguntó.
+Pedro llama desde un teléfono prestado y llega pasado el mediodía. Se entera de que el teléfono de la empresa estuvo encendido toda la noche. En la cámara de frío deja sobre el acero el repasador con las hojas en alemán que guardó su padre. Lucía alcanza a leer «Juni». Pedro cuenta que a principios de diciembre de 1997 entregó un sobre cerrado a Kreimer y firmó la constancia. Vincula la entrega con la noche de Raúl en el laboratorio por el año. Lucía admite que sospechaba de Kreimer. Pedro se entera del ingreso de abril al espectrómetro con el usuario de ella, de quién gestionó su contraseña y de lo que Kreimer le dijo sobre los portales. Lucía reconoce que en mayo ya lo sabía y que se guardó las preguntas sobre la protección.
 
-Lucía deja las hojas, toma el auto de Facundo y le pide a Dekker que se quede. Con el teléfono apagado, separa en la 40 la llave de cinta verde y la deja en el asiento.
+Lucía deja las hojas, toma el auto de Facundo y le dice a Dekker que se quede. En la ruta mantiene apagado su teléfono y separa la llave de la puerta trasera de Kreimer.
 
-**Apertura en diálogo.** «—Perdón —dijo—. Es muy temprano.»
+**Apertura en diálogo.** «—Es muy temprano, lo sé —dijo.»
 
-**Cierre en decisión.** «Puso quinta en la recta de la estepa y apretó el acelerador hasta que el volante empezó a temblarle en las manos.»
+**Cierre en decisión y movimiento.** «Puso quinta en la recta de la estepa y apretó el acelerador hasta que el volante empezó a temblarle en las manos.»
 
 ## Imágenes ya usadas: no repetir
 
-- El parabrisas escarchado, el teléfono contra la palma, el termo por la ventanilla.
-- El pestillo, la trucha que gira, el aliento hacia el techo, las palmas en el acero.
-- La silla baja, la tesis en birome roja.
-- Dos bocinazos, la llave sola y el temblor del volante.
+- El parabrisas blanco de escarcha, el teléfono contra la palma y el termo por la ventanilla a medio bajar.
+- La cama intacta en el galpón, la pinza de las espinas y el mate quieto a mitad de camino de la boca.
+- La palanca y el pestillo, la trucha que gira hasta mostrar el lomo, el aliento blanco y las palmas sobre el acero.
+- La silla de visitas más baja, la tesis corregida en birome roja y el llavero contra los nudillos.
+- Los dos bocinazos, la llave sola en el asiento y el volante que tiembla en la recta.
