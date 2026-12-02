@@ -260,7 +260,7 @@
     "base": 20,
     "nueva": 21,
     "ganador": 25,
-    "final": 27,
+    "final": 29,
     "nota": ""
    },
    "cap-37": {
@@ -450,7 +450,7 @@
     "v1": 25,
     "modo1": 3,
     "paso": "hecho",
-    "final": 27
+    "final": 29
    },
    "cap-37": {
     "tipo": "ambos",

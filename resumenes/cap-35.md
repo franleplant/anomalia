@@ -4,15 +4,15 @@
 
 ## Qué pasa y qué cambia
 
-Malena responsabiliza a Lucía por el plan de la playa. Pedro sufrió hipotermia grave, le queda dañada la mano y no volverá a navegar. Él convence a Lucía de declarar.
+En el hospital, Malena le dice a Lucía que Pedro sufrió hipotermia grave, que la mano derecha no volverá a cerrar del todo y que no volverá a navegar. Le atribuye el daño al plan de la playa. Pedro convence a Lucía de acudir a la citación como testigo.
 
-En el galpón, Lucía se entera de que dos prefectos perdieron media hora mirando el casco, que Gendarmería paró al estadounidense de la barranca en Samoré y que Estados Unidos pedirá el casco por tratado. Lucía entrega el video y admite que midió con la astilla desde mayo, que calló el hallazgo de dos muertos y que nunca devolvió la muestra. Aclara que el registro no identifica a quien abrió la sesión y rectifica para el acta su acusación de que Gastón filtró el borrador. La jueza deja la astilla a la familia y fija audiencia en septiembre por el pedido estadounidense. Lucía deja el pasaporte y le pasa el pañuelo a Pedro para que declare la astilla.
+En el galpón, Lucía se entera de que dos prefectos perdieron media hora mirando el casco. Gendarmería paró al estadounidense de la barranca en Samoré y Estados Unidos pedirá el casco por tratado. Lucía entrega la planilla y la memoria del video. Admite que midió con la astilla desde mayo y calló el hallazgo de dos muertos. La jueza lee la fotocopia rotulada «Acta 13/5». Lucía reconoce que firmó haber devuelto la muestra y que aún la tiene. La jueza deja la astilla a los Freire. Lucía aclara que el registro no identifica a quien abrió la sesión y rectifica para el acta la acusación de filtración contra Gastón. La jueza fija audiencia en septiembre por el pedido estadounidense. Lucía deja el pasaporte y esa noche pasa a Pedro el pañuelo de Javier para que declare la muestra.
 
-Tras el entierro de Tomás, el vecino cuenta que el acta nueva omite la estufa. Lucía se lleva a la Chola y la barrera del Centro le niega el paso. Kreimer admite que cerró la sesión e hizo el cuarto pozo. Ella le dice que el turno en la playa le costó una hora y quince. Al día siguiente la cama está vacía. El viernes Lucía solicita medir el casco con testigos y por reloj.
+Tras el entierro de Tomás, el vecino cuenta que el acta nueva omite la estufa a leña. Lucía se lleva a la Chola y pierde el acceso al Centro. Kreimer admite que cerró la sesión e hizo el cuarto pozo. Lucía le dice que el turno en la playa le costó una hora y quince minutos. El jueves encuentra su cama vacía. El viernes solicita medir el casco con testigos y por reloj.
 
-En agosto, Pedro recibe el sumario, firma la escritura y asume la cuota de Los Tilos desde septiembre. Rosa le muestra su entrada del 23/7 a las 02.14, la hora del reloj de Tomás. Pedro le devuelve el cuaderno. En el juzgado entrega las hojas de Dalldorf, lee la carbónica de 1997 y nombra a Olaciregui. Frente a la Base, Malena se entera de la guardia de su padre en 1984 y del parte que firmó. Pide permiso para publicar y Pedro le ofrece todas sus notas.
+En agosto, la Armada abre un sumario a Pedro. Él firma la escritura y asume la cuota de Los Tilos desde septiembre. Le cuenta a Javier lo de la playa y descubre que el apunte de Rosa coincide con el reloj de Tomás a las 02.14. Decide guardar silencio sobre el cuaderno. En el juzgado entrega las hojas de Dalldorf, lee la carbónica de 1997 y nombra a Olaciregui como quien le dio la orden. Frente a la Base, Malena se entera de que su padre hizo guardia en 1984 sabiendo qué era el galpón. Pedro le ofrece todas sus notas de servicio y la autoriza a publicarlas.
 
-**Apertura** en acción, con el cambio de suero. **Cierre** en diálogo.  
+**Apertura** en acción, con el cambio de suero. **Cierre** en diálogo, con una autorización.  
 **Última oración** «Publicalas.»
 
 ## Imágenes ya usadas: no repetir

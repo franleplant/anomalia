@@ -1,8 +1,8 @@
 # Estado de los hilos después de cap-35
 
-**Recierre post-beta** sobre el texto vigente de `capitulos/cap-35.md` («Sin novedad»). Lucía lleva el punto de vista del viernes 24 al viernes 31 de julio de 2026. Pedro lo lleva en agosto, hasta el sábado 29. El capítulo reúne los antiguos cap-35 y cap-36.
+**Recierre gamma** sobre el texto vigente de `capitulos/cap-35.md` («Sin novedad»). Lucía lleva el punto de vista del viernes 24 al viernes 31 de julio de 2026. Pedro lo lleva en agosto, hasta el sábado 29. El capítulo reúne los antiguos cap-35 y cap-36.
 
-La anotación de Rosa fija el 23/7 a las 02.14. La jueza menciona la sesión de las 03.12 y Kreimer dice que la cerró a las 04.40. El domingo de Los Tilos corresponde al 9 de agosto según la ficha. La fotocopia con sello de Bariloche lleva la anotación «Audiencia 4/8». La audiencia por el casco queda para septiembre. La jueza cuenta que dos prefectos perdieron media hora al mirarlo. Lucía mide en una hora y quince minutos el costo del turno de Kreimer en la playa. En el presente del capítulo nadie toca el casco ni la astilla.
+La fotocopia que la jueza lee el 25 de julio lleva el rótulo «Acta 13/5» y corresponde al secuestro de cap-10. La cédula de cap-15 fija la indagatoria para el 4 de agosto. La audiencia por el pedido estadounidense queda para septiembre. La jueza cuenta que dos prefectos perdieron media hora al mirar el casco. En el hospital, Kreimer dice que cerró a las 04.40 la sesión de las 03.12. Lucía le dice que su turno en la playa le costó una hora y quince minutos. En Los Tilos, el reloj de Tomás coincide con el apunte de Rosa del 23/7 a las 02.14. El domingo de la visita corresponde al 9 de agosto según la ficha. En el presente del capítulo nadie toca el casco ni la astilla.
 
 ## Hilos
 
@@ -20,7 +20,7 @@ La anotación de Rosa fija el 23/7 a las 02.14. La jueza menciona la sesión de 
 | H-10 Pedro y la Armada | Sumario por lo que Pedro declaró y prohibición de usar uniforme y distintivos en actos de la Fuerza. La carbónica identifica a Pedro como portador de 1997. Confiesa la guardia de 1984 y ofrece las notas a Malena | 0 |
 | H-11 La Anomalía | La dependencia de la distancia llega a la jueza. Fuera del Brazo, Javier queda como eco de las 02.14 | 0 (tenue) |
 | H-12 Hanna y los nombres | Último toque tenue en cap-34. Javier vuelve a decir la palabra, cuya historia sigue en H-14 | 1 |
-| H-13 La ley | Declaración de Lucía como testigo, desmentida de la devolución firmada en mayo, rectificación de su acusación a Gastón por la filtración, entrega del pasaporte y pedido de sesión. Astilla en poder de la familia. Casco bajo faja en el pabellón. En agosto, Pedro aporta las hojas, la jueza abre la caja con la carbónica y él nombra a Olaciregui | 0 |
+| H-13 La ley | En la testimonial del 25 de julio, Lucía desmiente la devolución que firmó en el acta del 13 de mayo, rectifica su acusación a Gastón por la filtración y deja el pasaporte. La astilla queda con la familia y el casco, bajo faja en el pabellón. Lucía pide la sesión por escrito. El 13 de agosto Pedro aporta las hojas de Dalldorf, lee la carbónica y nombra a Olaciregui | 0 |
 | H-14 La mujer de la bahía | Javier dice la palabra con chasquidos. Rosa la oye desde marzo y la registra como ruido (PF-13). La publicación de la peregrina queda fuera de escena | 0 |
 | H-15 La guardia | La lesión de Pedro es consecuencia de la playa. En la Base admite que miró hacia afuera y firmó «Sin novedad.» | 0 |
 | H-16 Los epígrafes | El epígrafe de cap-35 registra a Tomás y Brandt en 1952 y termina con el oficial de 1984 (E-4, P-077). El sobre de Pedro reúne las notas de servicio que alimentan la Parte Tres | 0 |
@@ -52,7 +52,7 @@ La anotación de Rosa fija el 23/7 a las 02.14. La jueza menciona la sesión de 
 | Ernesto Olaciregui | Bajo custodia. Pregunta por Javier y se abstiene de declarar. Pedro lo nombra en las dos historias | Cierre judicial de su intervención. Queda el eco de los dedos en cap-37 |
 | Valeria Medina | Lleva H-9 y le cuenta a Pedro el silencio de Olaciregui | Cierra su intervención directa en el expediente |
 | Susana | Lleva los táperes y ayuda a Pedro a comer | Cap-37: con Lucía en la sesión |
-| La jueza federal | Conserva el casco, fija audiencia, deja la astilla a la familia y toma la declaración de Pedro | Cap-37: resolver el pedido de sesión |
+| La jueza federal | Cita el acta de mayo ante Lucía, mantiene el casco en el país por ahora y fija audiencia por el pedido de Estados Unidos. Deja la astilla a los Freire, toma la declaración de Pedro y le devuelve el pañuelo | Cap-37: resolver el pedido de sesión |
 | Ismael, Funes, Nadia, Dekker y Facundo | Sus últimos actos quedaron en cap-34. De Nadia queda el tiento del reloj | El Umbral y los aliados vuelven en cap-37 |
 | Ibarra | Última aparición en cap-34, bajo custodia | Cerrado en escena |
 
@@ -111,7 +111,7 @@ Las voces de origen están en `biblia/personajes.md`. Las líneas anteriores que
 
 - **Lucía (cap-35):** «—Porque lo medí antes. Con una astilla del mismo material, sin permiso de nadie, desde mayo.» / «—Las tres y doce —dijo Lucía.» La formulación breve y la hora exacta siguen su voz.
 - **Pedro (cap-35):** «—Esa ventana no da al norte —dijo Pedro—. Da al nornordeste. Media cuarta.» / «—Todas. Publicalas.» Rumbo y orden breve.
-- **Malena (cap-35):** «—Lo sé mejor que vos, Pedro —dijo Malena, sin bajar el teléfono—. El 28 de junio entró la CONADEP con un testigo. Fotografiaron la planta baja.» / «—¿Lo puedo publicar, pa?» El dato exacto y el paso de Pedro a pa siguen su voz.
+- **Malena (cap-35):** «—Lo sé mejor que vos, Pedro —dijo Malena, sin bajar el teléfono—. El 28 de junio entró la CONADEP con sobrevivientes. Fotografiaron la planta baja.» / «—¿Lo puedo publicar, pa?» El dato exacto y el paso de Pedro a pa siguen su voz.
 - **Kreimer (cap-35):** «—La sesión la cerré a las cuatro y cuarenta. El cuarto pozo lo hice yo, más hondo que los suyos.» / «—Gracias, querida.» Marca de voz: la confesión es seca frente a su cadencia de profesor y el trato de «los suyos» se aparta de su tuteo previo a Lucía.
 - **Susana (cap-35):** «—Este es para el capitán.»
 - **La jueza (cap-35):** «Hasta entonces responde usted por ella.» / «—Repítalo para el acta. Con el nombre.»
@@ -138,13 +138,13 @@ Las voces de origen están en `biblia/personajes.md`. Las líneas anteriores que
 | guardia | Prefectos de espaldas al casco. Pedro en la puerta del galpón de 1984, con orden de mirar hacia afuera. El epígrafe cierra con una denuncia que no consta | paga 1984 y prepara el reverso de cap-37 |
 | relojes | Reloj de Tomás y entrada de Rosa a las 02.14. Horas de la sesión de abril. El pedido de medición por reloj | paga R21 |
 | manos | Venda, pelota roja, férula ante Javier y sobre el nombre de Pedro, brazo que señala | undécimo capítulo seguido. Acá muestran lesión y responsabilidad |
-| uniforme y papeles | Gorra y uniforme en el placard, acta, planilla, oficio, carbónica y sobre de papel madera | se carga el costo de declarar |
+| uniforme y papeles | Gorra y uniforme en el placard, fotocopia del acta de mayo, planilla, oficio, carbónica y sobre de papel madera | se carga el costo de declarar |
 | comida | Táperes, lentejas, bolas de fraile, desayuno con film y caldo | sostiene los respiros |
 
 **Detalles de lugar ya usados**
 
 - Hospital Zonal: ventana del estacionamiento, carro de medicaciones, tarjeta «O. Kreimer», silla de plástico, film intacto del desayuno, colchón desnudo y escalera.
-- Galpón de Prefectura: lona verde corta, tacos de madera, mesa plegable, gorro de lana, birome sobre el oficio y silla del testigo de espaldas a la lona.
+- Galpón de Prefectura: lona verde corta, tacos de madera, mesa plegable, gorro de lana, birome sobre el oficio, fotocopia con sello de Bariloche y silla del testigo de espaldas a la lona.
 - Cementerio de arriba de El Cruce y orilla: cruz de ciprés, nieve nueva, ceniza, puntas de caño, tronco y gata en la falda.
 - Centro Atómico y Melipal: guardia de la barrera, lector rojo, gata en caja con agujeros, silla de enfrente y credencial al lado del teléfono.
 - Mar del Plata: gorra y funda en el placard, ventana de Los Tilos, tiento sobre la colcha, atado intacto de Basualdo, carro sellado, pantalla con retardo, papel cebolla y sello violeta corrido por la humedad. En la Base, el muro, la garita y el galpón de buzos detrás de otros techos.
@@ -221,6 +221,7 @@ Lucía acepta declarar y elige cuánto decir. Rectifica su acusación a Gastón,
 | el pasaporte de Lucía | cap-35 (en la mesa de la jueza) |
 | la credencial de Lucía | cap-35 (al lado del teléfono, en Melipal) |
 | la resolución de la Armada, el uniforme, la gorra | cap-35 (en el placard) |
+| la fotocopia del acta de secuestro | cap-35 (en la carpeta de la jueza en el galpón, rotulada «Acta 13/5») |
 | las notas de servicio de Pedro | cap-35 (sobre de papel madera que Pedro le tiende a Malena por encima de la puerta del auto) |
 | el cronómetro de Raúl | cap-34 |
 | la casa de Tomás | cap-35 (la ceniza bajo la nieve) |
@@ -240,7 +241,7 @@ Capítulos desde el último respiro: 0. La visita a Los Tilos distiende el tramo
 
 ## AJUSTA
 
-1. **La retractación de cap-37.** Lucía declara en el galpón el 25 de julio. Pedro declara el 13 de agosto. La fotocopia del galpón lleva la anotación «Audiencia 4/8». Cap-37 da la indagatoria por realizada y la hoja que le ofrece el gerente se refiere a declaraciones a la prensa, sin fecha.
+1. **Las actuaciones de mayo y agosto.** En la testimonial del 25 de julio, la jueza lee «Acta 13/5», la copia del acta de secuestro que Lucía firmó en cap-10. La indagatoria del 4 de agosto queda fijada por la cédula de cap-15 y cap-37 la da por realizada. Pedro declara el 13 de agosto. La retractación que ofrece el gerente en cap-37 se refiere a declaraciones a la prensa.
 2. **Las notas de Malena y las dos fotos.** La escena en que Malena mandaba la nota a Olaciregui y rechazaba visitarlo salió. R-18 tiene un beat indirecto en la confesión. En la Base queda el permiso de publicar las notas de servicio y el ofrecimiento del sobre. La publicación de los testimonios se acredita en cap-99. P-190 sigue ABIERTA por las fotos del hotel.
 3. **El oficio de Cancillería.** Las fotos de cap-37 y cap-38 dan por nombrado a Hollis. En cap-35 la jueza se refiere al estadounidense de la barranca y cita el parte por el disparo al cable. Lucía se entera del pedido del casco por tratado y de la audiencia de septiembre. El lunes 21 se fija en cap-37. La fecha de Samoré, el cruce de Caroline, un pedido de libertad y la llamada a Pedro quedan fuera de la escena vigente.
 4. **Custodia y archivos.** H-41 y la fotocopia de 2003 no aparecen en la apertura judicial. La carbónica sale de la caja de cartón. Pedro lee su contenido. Lucía conoce lo que oyó de Kreimer sobre la sesión y el cuarto pozo. La foto de cap-38 registra el paso de Medina con H-9 y su última aparición en cap-35 es en la vereda, donde le habla a Pedro del silencio de Olaciregui.

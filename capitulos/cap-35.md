@@ -82,7 +82,7 @@ La jueza dejó de escribir. El secretario siguió. Lucía le dio los lugares y l
 
 —¿Y esa astilla dónde está ahora?
 
-Lucía tenía la mano sobre el cierre del bolso. Antes de que contestara, la jueza sacó de la carpeta una fotocopia con sello de Bariloche. Arriba, en birome, alguien había escrito «Audiencia 4/8». La jueza leyó:
+Lucía tenía la mano sobre el cierre del bolso. Antes de que contestara, la jueza sacó de la carpeta una fotocopia con sello de Bariloche. Arriba, en birome, alguien había escrito «Acta 13/5». La jueza leyó:
 
 —«Preguntada por el paradero de la muestra mencionada, la Dra. Etchart manifiesta que pertenecía a un particular y que le fue restituida, sin aportar datos de su identidad».
 
