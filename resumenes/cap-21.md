@@ -1,28 +1,27 @@
 # cap-21 — La boca de agua
 
-**POV:** Tomás. Lunes 29 y martes 30 de junio de 2026: la casa del Brazo y el Brazo de noche. Texto: v18.
+**Punto de vista.** Tomás Yáñez. Brazo Última Esperanza, lunes 29 y martes 30 de junio de 2026.
 
 ## Qué pasa
-1. **Veintisiete mañanas** sube a la huella a ver el colectivo de Chile; un jueves el chofer le da «Voy. Sola. L. E.».
-2. **Lunes 29, al clarear.** Obra en la ladera. Tomás va a la ventana con el té; vuelve con el té frío: once minutos. Al pie del compresor cayó un contratado que quedó quieto con la pala arriba. Deja de creer que es la muerte. Lleva encima el reloj de bolsillo de su padre. Cierra la cortina de día por primera vez desde 1953.
-3. **Tarde.** Lucía llega sola («La encomienda.»); la hoja del chofer está desde el jueves debajo del azucarero. Anota los atrasos. Tomás le cuenta el caballero de la Armada del segundo lunes; ella mira el teléfono. Calla lo de 1996. Ella cuenta la cámara; él, con la Chola en la falda: «No sé dónde es eso.»
-4. **Noche.** El reflector se clava en su lancha; brillan unos binoculares. Lucía: uno estaba recostado. Tomás, roto, de un tirón: el muchacho, el alemán, «Yo me fui para atrás.»; después, «ese estaba vivo». Cuenta días. Al alba: «Esta noche. Remo yo.»
-5. **Martes 30.** Aguanieve; en la cocina Lucía hace una cuenta y encierra una cifra. La Chola al vecino; el bote prestado («esa lancha la conocen»). Ahoga la estufa. Rema; el reflector busca; el remo no toca fondo. En la visera: «Yo ya lo toqué una vez. No lo toco más.», «Tres horas.» Ella entra; él, de espaldas.
 
-## Qué aprende cada uno
-- **Tomás:** es la ladera, no la vejez; el recostado es el que dejaron vivo; vigilan su lancha.
-- **Lucía:** que Pedro vino antes; 1952 de boca de Tomás; la boca de agua; las tres horas.
+Tomás sube a la huella durante veintisiete madrugadas. El colectivo se detiene una sola vez, un jueves. El chofer que se llevó su carta le alcanza una hoja cuadriculada con «Voy. Sola. L. E.» El lunes, cuando arranca el compresor que trabaja frente a su casa, Tomás va a la ventana. Pierde once minutos según la radio. Al pie de la ladera ve en el suelo a un hombre que recuerda con la pala en alto. Lo que Tomás atribuía a la muerte también le pasa a un muchacho. Corrige dos relojes, pone en marcha el de bolsillo de su padre y se lo guarda. Cierra la cortina de día por primera vez desde 1953.
 
-## Qué cambia
-Tomás deja de mirar, habla y vuelve.
+Lucía llega sola esa tarde. Mide la taza, registra los atrasos y pregunta por el hueco de esa mañana. Se entera de la visita de un marino retirado el segundo lunes del mes y ata que fue Pedro. Tomás calla lo del chofer de 1996. Lucía le cuenta que tocó en Córdoba una piedra como la de Huemul y vio dos cuerpos en una cámara. Él niega conocer el lugar.
 
-**Apertura:** salto de tiempo. **Cierre:** decisión. Última oración: «Entró detrás de ella de espaldas a la cueva, mirando el agua.»
+Al anochecer el reflector de la obra se detiene sobre su muelle y su lancha. Más tarde, Lucía precisa que uno de los cuerpos estaba recostado contra algo grande. Tomás lo reconoce por la postura y cuenta que el muchacho le pidió ayuda en alemán y seguía vivo cuando lo dejaron en 1952. Calcula que la obra puede alcanzar la cueva en menos de una semana. Antes del alba decide llevarla.
+
+El martes Lucía confirma que los once minutos salieron de la radio y encierra una cifra en su planilla. Tomás deja a la Chola con el vecino y le pide el bote. Apaga la estufa. Salen pasadas las diez, con dos mantas oscuras y el compresor en marcha. Tomás aguanta el bote contra la roca mientras el reflector barre la costa. El nivel del lago deja al descubierto las piedras de acceso bajo la visera. Lucía anota que Tomás tocó el objeto una vez, perdió tres horas y se niega a tocarlo de nuevo. Ella pasa primero y él vuelve a entrar.
+
+**Apertura.** Salto de tiempo. **Cierre.** Decisión en acto.
+
+**Última oración.** «Le dio la espalda a la cueva, se agachó debajo de la visera y entró para atrás, mirando el agua.»
 
 ## Imágenes ya usadas: no repetir
-- El poste del alambrado; la hoja cuadriculada bajo el azucarero.
-- El contratado sentado en un cajón mirando el agua.
-- El péndulo «un pelo para adelante y otro para atrás».
-- La cocina «del color de la tela».
-- Los binoculares; el compresor que corta y vuelve.
-- La estufa ahogada; «ni un cajón de manzanas»; el remo hasta la muñeca.
-- Entrar de espaldas; el reloj del padre «contra el pecho».
+
+- Las piernas que cuentan las subidas y el descanso junto al poste del alambrado.
+- La hoja cuadriculada bajo el azucarero, el té ya frío y el hombre de la pala sentado en un cajón.
+- El minutero movido «un pelo para cada lado» y la cocina «del color de la tela».
+- El reflejo redondo junto al haz inmóvil y el agua que se oye en los pilotes al callarse el compresor.
+- Las uñas de la Chola en el pulóver, las brasas bajo ceniza y los puños mojados en cada palada.
+- La mano abierta contra la roca y los dedos que tardan en cerrarse sobre el remo.
+- El remo hundido hasta la muñeca, la raíz del amarre y la linterna entre los dientes.
