@@ -256,7 +256,7 @@
    },
    "cap-35": {
     "parte": "parte-5",
-    "paso": "correcciones",
+    "paso": "hecho",
     "base": 20,
     "nueva": 21,
     "ganador": 25,
@@ -439,7 +439,8 @@
     "base": 24,
     "v1": 25,
     "modo1": 3,
-    "paso": "escritor"
+    "paso": "hecho",
+    "final": 27
    },
    "cap-37": {
     "tipo": "ambos",
