@@ -12,7 +12,7 @@ Adentro había papeles. El de arriba era una hoja escrita a máquina, en castell
 
 > Preguntado si la unidad desembarcó carga antes de su arribo a este puerto, dijo que sí, que hubo carga desembarcada en la costa sur, de noche, y que un bote quedó en tierra. Preguntado qué carga, dijo que no sabe.
 
-Al pie, dos firmas, debajo de la primera «Dalldorf» a máquina, y «por intermedio del intérprete», con el nombre del intérprete en blanco. La fecha decía julio de 1945. Debajo había copias carbónicas, en un papel tan fino que se veía la madera del escritorio a través. Cada una terminaba igual, a la derecha, en mayúsculas: MARINO.
+Al pie, dos firmas, debajo de la primera «Dalldorf» a máquina, y «por intermedio del intérprete», con el nombre del intérprete en blanco. La fecha decía julio de 1945. Debajo había copias carbónicas, en un papel tan fino que dejaba ver la madera del escritorio. Cada una terminaba igual, a la derecha, en mayúsculas: MARINO.
 
 En la silla estaban los cuadernos de su padre. Abrió uno: la letra apretada, una hora al principio de cada renglón. Eran los que alguien había sacado del garaje de su madre en mayo. Sacó de debajo una carpeta con «1997» en el lomo y la abrió: un borrador de informe a máquina, sin membrete, corregido en birome roja. La letra de la birome la conocía de los márgenes de su tesis.
 
@@ -44,13 +44,9 @@ El segundero dio una vuelta entera. Kreimer levantó delante de ella el tubo del
 
 —Ernesto. Vino Lucía. Tiene la caja abierta.
 
-Escuchó, dijo «sí» una vez y colgó.
+Escuchó, dijo «sí» una vez y colgó. —Veinte minutos —dijo.
 
-—Veinte minutos —dijo.
-
-Lucía levantó de la pila los cuadernos de su padre.
-
-—Esos son de Susana —dijo Kreimer—. Se los iba a devolver yo. Con una carta. Hay cosas que a una mujer que enviudó así no se le dicen por teléfono. Y menos de parte de una hija que hace veinte años que no le pregunta por ellos.
+Lucía levantó de la pila los cuadernos de su padre. —Esos son de Susana —dijo Kreimer—. Se los iba a devolver yo. Con una carta. Hay cosas que a una mujer que enviudó así no se le dicen por teléfono. Y menos de parte de una hija que hace veinte años que no le pregunta por ellos.
 
 Tendría que llevárselos a su madre, que había vuelto a la comisaría por esos cuadernos. Sumó la carpeta de 1997, con la constancia adentro. De la caja sacó la hoja mecanografiada y las carbónicas, y las metió dentro de la carpeta. Las hojas impresas de su cuaderno las dejó donde estaban.
 
@@ -64,9 +60,7 @@ Kreimer dio un paso hacia el escritorio. —Lucía. Eso no le sirve a nadie.
 
 Lucía giró el cronómetro sobre el escritorio hasta dejarle la esfera de frente. Iba por los doce minutos.
 
-Kreimer miró la esfera.
-
-—Sí.
+Kreimer miró la esfera. —Sí.
 
 Lucía recogió el cronómetro y se lo guardó en el bolsillo, andando. Pasó a su lado. La llave de la cinta verde quedó puesta en la puerta de vidrio. Cargó todo en el asiento del acompañante del auto de Facundo y arrancó.
 
@@ -86,7 +80,7 @@ En la cocina, Gastón le vio los cuadernos y le vio la cara, y puso la pava. Ped
 
 —Esa, que no cojea.
 
-En el medio de la mesa larga, sobre un paño, estaban las hojas que Pedro había traído de Los Tilos, cosidas por el doblez. Gastón ordenaba por fecha las fotocopias del cuaderno de Rosa. Lucía se sentó frente a Dekker con una planilla en blanco.
+En el medio de la mesa larga, sobre un paño, estaban las hojas que Pedro había traído de Los Tilos, con las marcas de la costura en el doblez. Gastón ordenaba por fecha las fotocopias del cuaderno de Rosa. Lucía se sentó frente a Dekker con una planilla en blanco.
 
 —En alemán primero —le dijo—. Después en castellano. La palabra que no sepa, la deja en alemán.
 
@@ -136,7 +130,7 @@ Lucía apoyó la birome sobre la hora del marinero. —Yo lo medí, en la galer�
 
 —*Ansehen* es mirar algo, fijarse en algo. —Dekker buscó la palabra—. Yo a Pfister lo leo así: no ponerle atención.
 
-Las dos entradas siguientes las leyeron sin que nadie dijera nada: el Doktor, el aparejo de torpedos. En la del Doktor, entre fechas de junio, había una fecha en números que no seguía el orden de las demás. Lucía la copió en la planilla como estaba, «9.2.45», y siguió.
+Las dos entradas siguientes las leyeron sin que nadie dijera nada: el Doktor, el aparejo de torpedos. En la del Doktor, entre fechas de junio, había una fecha en números que no seguía el orden de las demás. Lucía la copió en la planilla como estaba: «9.2.45».
 
 Después venía una entrada de horas sueltas. —*Adler, 30. Juni* —leyó Dekker—. Adler, el treinta de junio. Lo entregaron al mar. Abajo. Al lado de cada nombre, lo que había perdido ese hombre en la noche del aparejo.
 
@@ -160,7 +154,7 @@ A las once Facundo fue a prender el horno grande para unas papas. Gastón le aga
 
 —Ese no.
 
-Facundo miró la puerta del horno, donde desde la mañana dormía el teléfono de la empresa, y se fue a la plancha. Las papas salieron igual, más chatas.
+Facundo miró la puerta del horno, donde el teléfono de la empresa estaba guardado desde la mañana, y se fue a la plancha. Las papas salieron igual, más chatas.
 
 Llegaron a julio pasada la medianoche. En la entrada de la noche de la costa, Dekker se detuvo en una frase que el navegante había puesto entre comillas, con la letra más grande.
 
@@ -188,7 +182,7 @@ Lucía copió la servilleta en la planilla, arriba de todo, antes de la primera 
 
 > 25 de junio. 03.10. 22°30′S, 41°10′O. Viento E, fuerza 3. Marinero T., de la guardia de popa, ausente desde las 01.40. Al volver habla de una bahía con dunas altas que se mueven, mucha niebla, una isla de piedra adentro y gente con cadenas que carga. El pasajero lo oye desde su litera. Dice: Lüderitzbucht. Ahí nací. En toda la guardia no vuelve a hablar.
 
-—Lüderitzbucht —repitió Dekker, con el dedo sobre la palabra—. Es en Namibia. Entonces era África del Sudoeste alemana.
+—Lüderitzbucht —repitió Dekker—. Es en Namibia. Entonces era África del Sudoeste alemana.
 
 Lucía buscó en la planilla de mayo la hoja del domingo 17, la de Los Tilos. Al lado del renglón de la isla estaban su «dunas y niebla: no cuadra» y el «¿Huemul?» de junio. Tachó el «¿Huemul?» con una raya. Al margen, en la letra apretada de la planilla, anotó: «Bahía: no del casco, del pasajero. Muestra lo que trae el que toca, no solo lo que pasó al lado».
 
@@ -198,7 +192,7 @@ Hacia las cuatro Pedro se levantó, hizo café en la cafetera de filtro de Facun
 
 —La guardia —dijo Pedro, sin darse vuelta.
 
-La silla de él estaba corrida en la otra punta de la mesa, y Lucía la dejó así. A los pocos minutos una pick-up subió por el desvío a paso de hombre, con las luces bajas. Frenó a la altura de la tranquera, con el motor en marcha. Pedro no se movió de la ventana. La pick-up no entró; arrancó y siguió hasta pasar la curva.
+La silla de él estaba corrida en la otra punta de la mesa, y Lucía la dejó así. A los pocos minutos una pick-up subió por el desvío a paso de hombre, con las luces bajas. Frenó a la altura de la tranquera, con el motor en marcha. Pedro no se movió de la ventana, y no se movería hasta que aclarara. La pick-up no entró; arrancó y siguió hasta pasar la curva.
 
 Dekker se había levantado de la silla. —Es mi teléfono. Es por mí.
 
@@ -209,8 +203,6 @@ Dekker se había levantado de la silla. —Es mi teléfono. Es por mí.
 —Vos también, Facundo. Una semana.
 
 Facundo juntó las migas de la tabla y fue a tirarlas en la pileta, a oscuras, al lado de Pedro. —Entonces el desayuno lo hago yo, y se van todos comidos.
-
-Pedro estuvo en la ventana hasta que aclaró.
 
 * * *
 
@@ -232,9 +224,7 @@ Dekker abrió el protocolo en la tira de papel que tenía puesta desde el doming
 
 —*Nr. 17, Lewin, H., Breslau*. —Pasó el dedo a la columna siguiente, donde alguien había agregado algo a mano—. Una fecha. *9.2.45*. Y unas letras. *a.d.F.e.* *Auf der Flucht erschossen*. —Tardó en encontrar el castellano—. Muerta al intentar huir. Así lo anotaban.
 
-Facundo apagó la plancha.
-
-—Abajo hay una lista. Es del día que Pfister le prohibió recitar. Anotó lo que ella decía.
+—Abajo hay una lista —siguió Dekker, mientras Facundo apagaba la plancha—. Es del día que Pfister le prohibió recitar. Anotó lo que ella decía.
 
 —¿Cuántos son?
 
@@ -244,7 +234,7 @@ Facundo apagó la plancha.
 
 —No. —Dekker se sacó el otro guante—. Perdón. No son personal.
 
-Bajó los ojos a la página. —Grünspan, Mirla. Veintitrés. Zawiercie.
+—Grünspan, Mirla. Veintitrés. Zawiercie.
 
 —Fekete, Imre. Treinta y uno. Munkács.
 
@@ -270,4 +260,4 @@ Bajó los ojos a la página. —Grünspan, Mirla. Veintitrés. Zawiercie.
 
 Cerró la mano sobre la página. Del otro lado de la mesa, Gastón pasaba las fotocopias de marzo con la uña, rápido, buscando una. La encontró y la levantó hacia la luz de la ventana.
 
-—Dieciséis del tres —leyó—. Cuatro menos cinco. «Dijo: suai, drai» —y se trabó en la palabra siguiente, que Rosa había escrito como sonaba, y la leyó de a una letra—. Jérshel.
+—Dieciséis del tres —leyó—. Cuatro menos cinco. «Dijo: suai, drai». —Y se trabó en la palabra siguiente, que Rosa había escrito como sonaba, y la leyó de a una letra—. Jérshel.

@@ -1,13 +1,13 @@
 # Estado de los hilos después de cap-26
 
-Foto de «La mesa larga» sobre el texto cerrado v29. Del lunes 6 de julio de 2026 a la tarde al alba del martes 7.
+Foto de La mesa larga sobre el texto cerrado v33. POV de Lucía Etchart. Del lunes 6 de julio de 2026 por la tarde al alba del martes 7. El objeto queda fuera de escena. Las ausencias y sus duraciones se conocen por la bitácora.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | H-41 contiene papeles. En la bitácora, mirar el cajón abierto le cuesta once minutos al marinero R. y tocar el interior cuesta horas. En Silesia el efecto era débil. Lucía comprueba en su planilla que puede aparecer algo que trae quien toca (R13). El cronómetro funciona como reloj durante la visita | 0 |
-| H-02 La bitácora | Dekker identifica al autor como el navegante Dalldorf. Lucía reconoce el apellido de la declaración de H-41. Lee las entradas en alemán y castellano, con una segunda lectura de la del 27 de junio. La última queda marcada con una tira | 0 |
+| H-01 El objeto y sus reglas | H-41 contiene papeles. En la bitácora, mirar el cajón abierto le cuesta once minutos al marinero R. y tocar el interior cuesta horas. Lucía contrasta el efecto débil en Silesia con lo que costaba mirar frente a Brasil. La entrada sobre Lüderitzbucht le permite deducir que el objeto también muestra una memoria de quien lo tocó (R13) | 0 |
+| H-02 La bitácora | Las hojas extendidas en el paño conservan las marcas de la costura en el doblez. Dekker lee el apellido y el grado del navegante. Lucía reconoce al declarante de H-41. Dekker lee en alemán y castellano y vuelve sobre la entrada del 27 de junio a pedido de Lucía. La última hoja tiene el canto quemado y queda marcada con una tira | 0 |
 | H-03 El topo | Kreimer tenía H-41 y los cuadernos de Raúl. Llama a Ernesto delante de Lucía y admite lo de 1997. Lucía oye el nombre de pila | 0 |
 | H-04 La galería y Tomás | Lucía alude a su medición a un palmo en la galería. Tomás sigue fuera de escena | 3 |
 | H-05 La Custodia y la extracción | Kreimer avisa que Lucía tiene la caja abierta. Anuncia veinte minutos. H-41 queda en su estudio con la declaración de 2003 adentro | 0 (tenue) |
@@ -17,17 +17,17 @@ Foto de «La mesa larga» sobre el texto cerrado v29. Del lunes 6 de julio de 20
 | H-09 Raúl y 2003 | Lucía recupera los cuadernos, reconoce el informe en rojo y obtiene el sí de Kreimer. Lee la nota de octubre sobre el blanco. La copia de 2003 queda boca arriba en H-41, con la firma visible | 0 |
 | H-10 Pedro y la Armada | Pedro calcula por estima, reconstruye el parte de Javier y vuelve a ver su constancia de 1997 junto a la taza | 0 |
 | H-11 La Anomalía | Avance documental. Lucía contrasta el efecto débil en Silesia, el costo de mirar frente a Brasil y su medición a distancia en la galería | 0 (tenue) |
-| H-12 Hanna y los nombres | RV-06 en página. La 17 figura como Lewin, H., de Breslau, fusilada según la anotación del 9.2.45. Dekker lee los doce nombres. Gastón coteja a Herschel Kupferberg con el Jérshel del 16 de marzo | 0 |
+| H-12 Hanna y los nombres | RV-06 en página. La 17 figura como Lewin, H., de Breslau. El renglón del 9.2.45 registra su fusilamiento. Dekker lee los doce nombres con edades y lugares, entre ellos Weisz Ilma, de Debrecen. Gastón coteja el tercero, Herschel Kupferberg, con el Jérshel anotado por Rosa el 16 de marzo | 0 |
 | H-13 La ley | Sigue la visita judicial al lote y la declaración de Pedro ante Parques | 3 |
 | H-14 La mujer de la bahía | El pasajero reconoce Lüderitzbucht como su lugar de nacimiento. Lucía tacha Huemul en su planilla (PF-09). La mujer y la canción quedan pendientes | 0 (tenue) |
-| H-15 La guardia | Pedro hace café, apaga la luz grande y se queda junto a la ventana hasta que aclara. Primera guardia de cuatro en escena como hábito | 0 |
+| H-15 La guardia | Hacia las cuatro, Pedro hace café, apaga la luz grande y se queda junto a la ventana durante el paso de la pick-up y hasta que aclara. Él mismo llama guardia a lo que hace | 0 |
 | H-16 Los epígrafes | Dalldorf anota el intento de echar el cajón al mar, a Adler con las manos adentro y la noche sin nadie en la torre. La mesa recupera por estima el tiempo que Dalldorf no anotó (P-201) | 0 |
 
 ## Facciones
 
 | facción | qué hizo según el texto | cronología entre bambalinas | capítulos sin actuar en escena |
 |---|---|---|---|
-| La Custodia | Kreimer llama a Ernesto de memoria. En el escurridor hay dos tazas lavadas y una tetera | Olaciregui llega a Dina Huapi y ve qué falta. Decide intentar comprar a Lucía y deja a Kreimer custodiado desde esa noche (facciones, §6.2) | 0 |
+| La Custodia | Kreimer llama a Ernesto de memoria y le dice que Lucía tiene la caja abierta. En el escurridor hay dos tazas lavadas y una tetera. Lucía sale con los papeles antes de que llegue nadie | Olaciregui llega a Dina Huapi y ve qué falta. Decide intentar comprar a Lucía y deja a Kreimer custodiado desde esa noche (facciones, §6.2) | 0 |
 | Wade Meridian y Fundación Pfister | La empresa conserva la traducción de Dekker. La pick-up tiene luces bajas, frena en la tranquera y sigue. Su conductor queda fuera de vista | Hollis ubica el ahumadero según la orden de Wade. El rastro del teléfono avanza en P-195, en camino al cable de P-088 | 0 |
 | Comunidad del Umbral | Fuera de escena | Prepara el descenso anunciado. Funes se arma | 3 (**alerta**) |
 | CNEA (Gerencia) | Aparecen un informe y recuerdos del Centro | Sigue la causa con indagatoria (P-509) | 4 (**alerta**) |
@@ -44,13 +44,13 @@ Foto de «La mesa larga» sobre el texto cerrado v29. Del lunes 6 de julio de 20
 | Osvaldo Kreimer | Protege la versión de la Marina, llama a Ernesto y cede una sílaba ante Lucía | Queda en Dina Huapi con H-41 y la declaración de 2003 antes de cap-33 y cap-35 |
 | Owen Dekker | Traduce el original, reconoce sus cambios para Wade y elige leer los doce nombres. Cree que lo rastrearon hasta el ahumadero | La lectura lo acerca a Lucía. El protocolo sigue con él |
 | Gastón Quiroga | Cuida el horno, ordena el registro de Rosa y encuentra el nombre. Lucía lo libera del silencio sobre la filtración | Puede hablar de la filtración. Elige callar en la mesa |
-| Facundo Tello | Sostiene la cocina. Reivindica su casa y se compromete con el desayuno cuando Lucía le pide que se vaya | La petición abarca una semana. Su respuesta sobre el alojamiento queda pendiente |
+| Facundo Tello | Ofrece pan, pasa a la plancha cuando Gastón lo frena en el horno y prepara el desayuno. Reivindica su casa cuando Lucía le pide que se vaya | La petición abarca una semana. Su respuesta sobre el alojamiento queda pendiente |
 | Javier y Rosa | El parte y el cuaderno entran en el cotejo. Su registro conserva el sonido que Gastón liga al nombre | Siguen fuera de escena. El cuaderno reaparece por sus fotocopias |
 | Malena y Tomás | Los avisos de Malena sostienen el cotejo. Tomás sigue en La Villa | El testimonio con nombre sigue pendiente hasta cap-27 |
 
 ## Lo que el lector ya vio de la historia secreta
 
-- Sigue lo registrado hasta cap-25. En este capítulo Kreimer abre la vía a Ernesto con una llamada. Lucía ve H-41, encuentra el informe de 1997 y obtiene la admisión sobre Raúl. La declaración de 2003 pasa de la pila a la caja con la firma a la vista.
+- Kreimer llama a un hombre al que dice Ernesto. El lector puede ligarlo con el Don Ernesto de Rosa en cap-24. Lucía oye el nombre de pila. Encuentra el informe de 1997 y obtiene la admisión sobre Raúl. El cronómetro era el que su padre llevaba al mirador para medir la sombra del cerro. Cuando Kreimer entró al Centro, Raúl ya tenía la llave de la sala y dejaba que los nuevos lo vieran calibrar los sábados. La declaración de 2003 pasa de la pila a la caja con la firma a la vista.
 - Dalldorf declaró que desembarcaron carga en la costa sur y quedó un bote en tierra. La bitácora y el protocolo dejan ver el costo de mirar, los prisioneros de Pfister y la muerte de Adler. La misma fecha, 9.2.45, sale en la entrada del Doktor y en el renglón de la 17. Pedro establece cuánto navegó el barco sin timón.
 - El pasajero dice la frase sobre buscar al hombre y la caja. Las fechas de los avisos encajan con los traslados. El parte del periscopio firmado por Javier y atribuido a Zubiría antecede a los avisos. El apellido del lacre enlaza el parte con las carbónicas de MARINO. La identificación queda sugerida por los papeles.
 - El pasajero reconoce la bahía que vio el marinero T. como su lugar de nacimiento. Lucía deduce que el objeto muestra algo de la persona que lo toca. El protocolo registra la muerte de Lewin, H. y los nombres que recitaba. El tercero coincide con el nombre que Rosa escribió al oírselo a Javier.
@@ -86,7 +86,7 @@ Foto de «La mesa larga» sobre el texto cerrado v29. Del lunes 6 de julio de 20
 | cap-23 | 6 | el reproche, la firma, el café y la mesa | Baja ante la ceniza, sube cuando el guardaparque cuestiona la palabra de Pedro y con el video. La Chola da un respiro. Sube con la discusión de los muertos y la hipótesis de H-41 |
 | cap-24 | 6 | la navaja, la frase de Javier y el apellido sobre la firma | la hora de Rosa abre el suspenso doméstico. Sube con la costura y el pulgar en la tecla verde. El sueño de Javier y el caldo dan respiro. El reproche en el pasillo y la advertencia en el micro vuelven a tensar |
 | cap-25 | 8 | la confesión en la cámara y «—Lo sabía en mayo.» | Sube con el teléfono encendido. El termo y la espera dan una pausa breve. Sube con el sobre y la confesión, y se sostiene en la ruta |
-| cap-26 | 9 | la admisión de Kreimer y el nombre que lee Gastón | La visita sube hasta el sí de Kreimer. La mesa pasa del trabajo al cotejo, vuelve a tensarse con la pick-up y cierra con el nombre al alba |
+| cap-26 | 9 | la admisión de Kreimer, la pick-up y el nombre que lee Gastón | La visita sube hasta el sí ante la esfera. La lectura da un respiro con el pan y vuelve a cargar la tensión con la estima y el cotejo. La pick-up corta el trabajo de madrugada. Al alba, la lectura de los nombres lleva al hallazgo de Gastón |
 
 ## Voces
 
@@ -94,9 +94,9 @@ Las voces de origen están en `biblia/personajes.md`. Las muestras anteriores si
 
 - **Lucía** (cap-26). «—Tenés lo que tarde en irme.» / «—¿A mi papá también?» Pedidos breves y una pregunta precisa.
 - **Pedro** (cap-26). «Cuarenta millas a nueve nudos.» / «—La guardia —dijo Pedro, sin darse vuelta.» Conserva el registro de parte.
-- **Kreimer** (cap-26). «Cuando yo entré al Centro, tu padre ya tenía la llave de la sala, y los sábados, cuando el pabellón quedaba vacío, nos dejaba a los nuevos mirarlo calibrar con una paciencia que después no encontré en nadie.» / «—Sí.» La anécdota sostiene la voz de profesor. El monosílabo se aparta deliberadamente de esa voz ante la esfera.
+- **Kreimer** (cap-26). «Cuando yo entré al Centro, tu padre ya tenía la llave de la sala, y los sábados, cuando el pabellón quedaba vacío, nos dejaba a los nuevos mirarlo calibrar con una paciencia que después no encontré en nadie.» / «Kreimer miró la esfera. —Sí.» La anécdota sostiene la voz de profesor. Ante la esfera se aparta de ese registro con una admisión de una sílaba.
 - **Dekker** (cap-26). «Yo a Pfister lo leo así: no ponerle atención.» / «Perdón. No son personal.» La precisión de traductor desemboca en una sola disculpa y en su decisión de leer la lista. Acá se aparta de su hábito de disculparse a cada paso.
-- **Gastón** (cap-26). «—Ese no.» / «—Dieciséis del tres —leyó—. Cuatro menos cinco.» Se aparta de su voz de explicaciones largas. Acá interviene con el aviso del horno y un dato leído.
+- **Gastón** (cap-26). «—Ese no.» / «—Dieciséis del tres —leyó—. Cuatro menos cinco. «Dijo: suai, drai».» Se aparta de su voz de explicaciones largas. Acá interviene para detener a Facundo y lee el dato que encuentra en la fotocopia.
 - **Facundo** (cap-26). «—Vos, cortá» / «—Entonces el desayuno lo hago yo, y se van todos comidos.» Sostiene la voz de cocina.
 - **Dalldorf** (epígrafe de cap-26). «Anoche quisimos echar el cajón al mar.» / «Esa noche nadie quedó en la torre. No anoté cuánto tiempo anduvo el barco sin gobierno.» Registro de maniobra con su propia omisión anotada.
 
@@ -106,7 +106,7 @@ Las voces de origen están en `biblia/personajes.md`. Las muestras anteriores si
 |---|---|---|
 | testigo | El vigía que firma el parte, el navegante que declara, la mesa que oye los nombres, Pedro de guardia | Se carga |
 | grabación | La bitácora, el protocolo, las fotocopias de Rosa, los avisos y las copias de H-41. Lucía suma sus planillas | Fuerte |
-| memoria | La servilleta con el parte, el margen de Raúl, Lüderitzbucht y el nombre escrito como sonaba | Se carga |
+| memoria | La servilleta con el parte, el margen de Raúl, el recuerdo del pasajero reconocido en Lüderitzbucht y el nombre escrito como sonaba | Se carga |
 | silencio | La copia de 2003 dada vuelta, la entrega entre Lucía y Pedro, Gastón con el mate. El cotejo de los avisos ocurre en silencio | Se carga |
 | guardia | Café de filtro, luz grande apagada, Pedro en la ventana hasta el alba | Se carga |
 | relojes | El cronómetro avanza doce minutos, Kreimer anuncia veinte y la estima recupera cuatro horas y media | Fuerte |
@@ -115,14 +115,14 @@ Las voces de origen están en `biblia/personajes.md`. Las muestras anteriores si
 **Detalles usados por lugar**
 
 - Dina Huapi. Entrada y álamos, viento del oeste, macetas regadas, dos tazas y tetera, radio apagada, estufa fría, puerta de vidrio, escritorio y teléfono fijo.
-- Ahumadero. Hule, paño, guantes, tabla de pan, plancha, horno grande, servilletas, lámpara colgante, cafetera, helada en las esquinas del vidrio, desvío y tranquera.
+- Ahumadero. Hule, paño con las hojas de marcas en el doblez, guantes, tabla de pan, plancha, puerta del horno con el teléfono guardado, servilletas, lámpara colgante, café de filtro, helada en las esquinas del vidrio, desvío y tranquera.
 - Ruta 40. Lago a la derecha al parar el cronómetro.
 
 ## Relaciones
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-01 Lucía y Pedro | Tregua muda. Él aporta la estima, ella le entrega las carbónicas y él le deja el parte a la vista. Ella pone la traducción y la constancia junto a su taza | 0 |
+| R-01 Lucía y Pedro | Tregua muda. Él aporta la estima y ella la registra con sus iniciales. Lucía le alcanza las carbónicas sin mirarlo. Al alba pone la traducción y la constancia junto a su taza | 0 |
 | R-02 Pedro y Malena | Las fotocopias de ella sostienen el cotejo de Pedro. Sigue pendiente el pedido de testimonio con nombre | 0 (documental) |
 | R-03 Pedro y Javier | Pedro recompone el parte de su padre y oye el cotejo del nombre que Javier dijo | 0 |
 | R-04 Lucía y Susana | Lucía piensa devolverle los cuadernos y recuerda que su madre volvió a la comisaría por ellos | 0 (tenue) |
@@ -137,7 +137,7 @@ Las voces de origen están en `biblia/personajes.md`. Las muestras anteriores si
 | R-13 Lucía y Dekker | Ella pide el alemán y el castellano. Él corrige su traducción y ella escribe los datos | 0 |
 | R-14 Lucía y Nadia (y Julián) | Silencio declarado hasta cap-30 | 4 (declarado) |
 | R-15 Lucía e Ismael | Sigue el video | 3 |
-| R-16 Javier y Rosa (y Pedro) | Gastón lee cómo Rosa anotó lo que oyó de Javier | 0 |
+| R-16 Javier y Rosa (y Pedro) | Gastón lee cómo Rosa anotó el nombre que oyó de Javier. Lo encuentra en la fotocopia de marzo | 0 |
 | R-17 Lucía e Ibarra | Continúa la distancia | 4 |
 | R-18 Malena y Olaciregui | Pendiente lo del padrino | 6 (**alerta**) |
 | R-19 El oficial del parte (con Pedro y Lucía) | Todavía por empezar | — |
@@ -167,7 +167,7 @@ Lucía entra por su cuenta, recupera los papeles, fuerza una respuesta, fija el 
 |---|---|
 | Lucía, Pedro, Dekker, Gastón y Facundo | cap-26, mesa larga al alba |
 | Kreimer | cap-26, en el estudio de Dina Huapi |
-| Ernesto Olaciregui | cap-26, solo el nombre de pila por teléfono |
+| Ernesto Olaciregui | cap-26, destinatario de la llamada. Lucía oye su nombre de pila del lado de Kreimer |
 | Hollis | cap-26, pick-up sin atribución en página. En escena, cap-23 |
 | Malena | cap-26, nombrada por sus avisos. En escena, cap-23 |
 | Susana y Raúl | cap-26, evocados por los cuadernos, el informe y el cronómetro |
@@ -179,7 +179,7 @@ Lucía entra por su cuenta, recupera los papeles, fuerza una respuesta, fija el 
 | Declaración de Dalldorf, carbónicas, carpeta de 1997 y cuadernos de Raúl | cap-26, Lucía los lleva al ahumadero. Las carbónicas se abren sobre el hule |
 | Dos servilletas y fotocopias de Malena | cap-26, en la fila de la mesa. El destino de las fotocopias después del cotejo queda pendiente |
 | Traducción manuscrita y constancia de 1997 | cap-26, junto a la taza de Pedro, sin que él las levante |
-| Bitácora, protocolo y planillas de Lucía | cap-26, en la mesa. La última entrada queda marcada y la planilla del 17 de mayo lleva la tachadura y la nota de la bahía |
+| Bitácora, protocolo y planillas de Lucía | cap-26, en la mesa. Hojas con marcas de la costura, última hoja de canto quemado marcada para después, protocolo abierto en el renglón de la 17 y planilla del 17 de mayo con la tachadura y la nota de la bahía |
 | Fotocopias de Rosa | cap-26, Gastón levanta la hoja del 16 de marzo a la luz de la ventana |
 | Cronómetro de Raúl | cap-26, Lucía lo para en la 40 y lo conserva |
 | Llave de cinta verde | cap-26, puesta en la puerta de vidrio |
@@ -197,13 +197,13 @@ Lucía entra por su cuenta, recupera los papeles, fuerza una respuesta, fija el 
 
 ## AJUSTA
 
-- **Procedencia de las fotocopias.** El resumen de cap-20 registra que Malena mostró el memo y copió las fotos del archivo que Pedro le dio. Cap-11 muestra que Malena las llevó a la cocina y cerró la carpeta al salir. Cap-26 establece que Pedro lleva fotocopias de los avisos. Queda por fijar cuándo obtuvo su ejemplar. Registrado en su fila de cap-26.
-- **Empalmes del cotejo.** Las fotos posteriores se apoyan en la cortina desarmada y en que Lucía conserva las carbónicas para cap-29. Desde v29, cap-26 sí muestra cómo llegan a manos de Pedro para el cotejo y cómo se vincula su día y mes con los avisos de Malena. Pedro escribe la atribución del parte a Zubiría. La publicación de cap-30 confirma esa pista al lector.
-- **Avisos de continuidad de v27 todavía vigentes.** Según Dekker, Caroline conocía la palabra *ausente* y la asociaba al espiritismo. Facundo oye el pedido de dejar su casa una semana y responde sobre el desayuno. Su salida queda sin mostrar.
+- **Procedencia de las fotocopias.** En cap-20 Malena muestra el memo y copia las fotos del archivo que Pedro le da. En cap-11 las lleva a la cocina y cierra la carpeta al salir. Aquí Pedro saca de su campera un ejemplar de los avisos. Cuándo lo consiguió queda abierto.
+- **Custodia de las hojas.** Las fotos de cap-27 y cap-28 dan la bitácora por entregada a Dekker. Al cierre de cap-26, su último paradero visible es la mesa, donde él marca la hoja del canto quemado. Las hojas conservan las marcas del hilo que Pedro cortó en cap-24. La traducción y la constancia quedan junto a la taza de Pedro, que las ve y las deja ahí. Cap-27 ya cuenta con ambos papeles para su viaje.
+- **Registro de Rosa.** La foto de cap-27 atribuye a cap-26 la lectura de la birome verde. En la escena se ve la fotocopia y Gastón lee la palabra que Rosa escribió como sonaba. El color queda fuera de la lectura.
 
 ## Para el próximo capítulo
 
-- La mesa queda levantada por decisión de Lucía. La pick-up se fue hacia la curva. El teléfono de la empresa quedó en el horno.
+- Lucía decide levantar la mesa a la mañana. Al cierre el grupo sigue en el ahumadero. Facundo ha oído el pedido de irse por una semana. La pick-up se fue hacia la curva y el teléfono de la empresa sigue en el horno.
 - Lucía tiene los cuadernos de Raúl, la carpeta, la declaración de Dalldorf, las carbónicas, las planillas y el cronómetro. Oye a Ernesto de pila. La última entrada de la bitácora sigue reservada.
 - Pedro vio la traducción y su constancia junto a la taza. El cotejo de los avisos pasó por sus manos. El acercamiento con Lucía sigue en silencio.
 - La copia de 2003 queda en H-41 en manos de Kreimer. La llave sigue en la puerta.
