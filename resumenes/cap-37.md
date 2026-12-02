@@ -1,37 +1,18 @@
 # cap-37 — La puerta del pabellón
 
-**POV:** Lucía. Septiembre de 2026: la oferta (lunes 7, por la ficha), jueves 10, martes 15, sábado 19. Texto v24 (v23: apertura en acción y reconocimiento del oficial, sin juez; v24, mecánica), recerrado el 2026-11-25.
+**POV:** Lucía Etchart. Septiembre de 2026.
 
-## Qué pasa
-1. **La credencial.** Lucía la apoya en el mostrador. El gerente, que le corrigió los parciales en el Balseiro, le ofrece credencial, concurso «intacto» y que la gerencia levante la presentación de mayo, si firma «agotamiento y confusión». «Osvaldo, que en paz descanse». Ella deja la credencial: «Ya la tenía».
-2. **El ahumadero.** No ha lugar; Estados Unidos reclama el elemento, audiencia el lunes 21; la resolución cita su planilla y la nombra. «No apelo.» Caroline ante el Senado; Facundo apaga la tele. El martes, la nota de Gastón: las dos y catorce, local. La cuenta: setenta y siete días sola, once en cadena. Los turnos de Malena: «Ese sábado está él», y Lucía lo nombra por lo que le contó Pedro: «El de la libreta de tapa dura. El que borró «derrumbe» y puso «voladura».» Malena quiere filmar la apertura: «Tu video no lo agrega.»; cierra el cuaderno. Pedro, en altavoz: «Voy a estar en la puerta.»
-3. **La tumba.** Lucía no termina la frase y llora contra la lápida. Susana: «Ponete a mi lado.»; le cierra el cronómetro; «Raúl».
-4. **La puerta.** El de anteojos abre sin que se lo pidan; el tercero llama por radio. Pedro en la puerta, mirando hacia adentro. Ciento ochenta miran el casco, que despierta de a poco; Lucía anota las ausencias en el cuaderno de Raúl; Nadia frena a la policía. Pasada la medianoche, la cadena y el pedido: 2003, las noches de su padre, «la diecisiete».
-5. **Adentro.** Ella a los veintidós años diciendo «confusión»; Raúl sobrio, «02.40»; Hanna Lewin y los nombres. Al final, sola: una mujer en una galería; el chico rubio la llama por un nombre con chasquidos.
+1. El gerente ofrece restituirle la credencial, mantener el concurso y retirar la presentación de mayo si desiste de la sesión y atribuye sus declaraciones a agotamiento y confusión. Lucía se entera de que Kreimer murió. Deja la credencial y se va sin firmar.
+2. El jueves, Lucía conoce la negativa judicial, la orden de abstenerse de contacto y la audiencia del 21 por el reclamo estadounidense. Decide no apelar. Malena publica la negativa. Caroline lee ante el Senado. El martes, Gastón distingue la caída local de las dos y catorce de la actividad geomagnética de junio y del registro de Hermanus, donde su colega no ve una caída equivalente. Lucía fija la sesión y calcula once días como foco. Nadia lee la cuenta y prepara los cuidados. Malena muestra los turnos y Pedro identifica al oficial de la libreta por altavoz. Lucía decide dejarlo elegir.
+3. En el cementerio, Susana oye que Lucía quiere mostrar primero su declaración de 2003. Lucía llora. Susana se pone a su izquierda, le cierra el cronómetro y dice «Raúl».
+4. El sábado, el oficial abre el portón y rompe la faja al abrir el pabellón. Otro prefecto da parte por radio. Malena llama a la prensa. Pedro hace guardia. Lucía destapa el casco y anota las ausencias por mirada en el cuaderno de su padre. Una mujer se va y Lucía recalcula. Un policía se ausenta al mirar. Nadia advierte del riesgo y al compañero le ordenan esperar afuera.
+5. Pasada la medianoche, dos vuelven en menos de un minuto. Lucía inicia la cadena con Susana a su izquierda. Revive su declaración, ve a Raúl escribir de madrugada y oye a Hanna Lewin decir su nombre y recitar los demás. Ya sin la presión de la mano, oye un nombre con chasquidos cuyo dueño desconoce.
 
-## Qué aprende cada uno
-- **Lucía:** (por Pedro, fuera de página) que el de anteojos escribió el parte y puso «voladura»; que la mirada despierta al núcleo; que la guarda también a ella; un nombre que no sabe de quién es.
-- **Nadia:** la cuenta. **Malena:** que su video no agrega nada contra el que abre.
-- **Los ciento ochenta y Susana:** 2003, Raúl sobrio, Hanna.
-
-## Qué cambia
-Lucía fuera del Centro y contra una orden judicial; PF-12 desarmada; el oficial, expuesto; Susana dice «Raúl».
-
-**Apertura:** acción («Lucía apoyó la credencial en el mostrador de la entrada del personal.»). **Cierre:** imagen. Última oración: «Detrás de ella, en la niebla, había una isla de piedra.»
+**Apertura en acción y cierre en imagen.** Última oración: «Detrás de ella, en la niebla, había una isla de piedra.»
 
 ## Imágenes ya usadas: no repetir
-- La credencial apoyada en el mostrador y después dejada con la foto para arriba; el molinete que gira para afuera.
-- «Con la coma y todo».
-- Crisantemos o nada; la tapa cerrada hasta el clic.
-- El llanto en golpes, como la tos.
-- La faja que se parte «con un ruido de papel seco».
-- «Llevaba dos meses en ese cajón de cemento sin que nadie lo mirara.»
-- «Mírenlo»; la mano quieta con el cigarrillo; la colchoneta que arrastra una punta; los botines de Gastón y el lápiz.
-- «Era la curva de cualquier equipo que se prende en frío»
-- La radio del policía que lo llama y contesta el compañero.
-- La caída de las dos y catorce en una servilleta.
-- El borde áspero donde faltaba una astilla.
-- La quemadura en el nudillo; el vaso a la mitad.
-- «A Rachela no le seguía ningún pueblo.»
-- «Ya no había manos.»; «como agua que se corta».
-- La sirena del puerto en el altavoz.
+
+- Credencial con foto hacia arriba, molinete, crisantemos con plástico, clic del cronómetro.
+- Colectivo sin pasajeros que bajen, faja partida, cigarrillo detenido camino a la boca.
+- Servilleta con la caída magnética, quemadura en el nudillo, vaso a medias.
+- Hueco del largo de un pueblo, pelo rubio en los ojos, tablas grises de sal.
