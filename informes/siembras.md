@@ -45,7 +45,7 @@ Ninguna.
 | cap-26 | 3 | 43 |
 | cap-27 | 6 | 8 |
 | cap-28 | 7 | 2 |
-| cap-29 | 5 | 7 |
+| cap-29 | 6 | 7 |
 | cap-30 | 12 | 24 |
 | cap-31 | 6 | 12 |
 | cap-32 | 4 | 15 |
@@ -152,7 +152,7 @@ Ninguna.
 - P-163: de cap-04 a cap-20 (16 capítulos sin tocarla)
 - P-167: de cap-08 a cap-24 (16 capítulos sin tocarla)
 - P-168: de cap-08 a cap-26 (18 capítulos sin tocarla)
-- P-170: de cap-09 a cap-33 (24 capítulos sin tocarla)
+- P-170: de cap-09 a cap-29 (20 capítulos sin tocarla)
 - P-172: de cap-11 a cap-26 (15 capítulos sin tocarla)
 - P-175: de cap-12 a cap-31 (19 capítulos sin tocarla)
 - P-176: de cap-15 a cap-35 (20 capítulos sin tocarla)

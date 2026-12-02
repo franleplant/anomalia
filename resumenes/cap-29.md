@@ -1,31 +1,25 @@
 # cap-29 — La taza
 
-**POV:** Lucía. Martes 14, jueves 16 y viernes 17/7/2026. Texto: v29.
+**POV:** Lucía Etchart. 14, 16 y 17 de julio de 2026. v33.
 
 ## Qué pasa
-1. **La planilla.** Abre con la fila de mayo («Ausencia: 25 min.»); el péndulo, en la misma puerta, da dieciséis: «costo ∝ 1/uso». Galería: «Tachó el diez y puso un cuatro.» Columna: «Cuánto aguanta una mano». En el sobre de S-114, bajo la letra de Raúl: «7/26. 0,62: promedio, sin capas. Capas: 0,731. Cierra. L. E.» Dekker, por teléfono: Caroline le ofrece volver a cambio de las boyas de la Custodia, que él define; no contestó. «Me lo contó.»
-2. **Pedro llega** empapado: declaró con Medina; buzos el 23. El croquis. «Cinco grados.» Lucía se corrige: «Sí lo tocaban», una mano por año; eso es dormido. El relevo de dos: «Sola, un pedido así mata.»
-3. **La taza.** Pedro la detiene; contra el cronómetro, Lucía le cuenta 2003. «Suelte.» Después: «¿Me oyó?» «Sí.» Ella sale al aguanieve; Pedro no la sigue y escribe lo que ella dicta: «P. F.: 15. L. E.: 20. Taza: 0 cm».
-4. **El garaje.** Cerradura nueva; la muñeca de Susana. Devuelve los cuadernos. «Los leí en 2003»; «Te planché la blusa»; «Yo fui a esa comisión para no ser él, mamá.» Tres platos; Susana sirve dos.
-5. **Coda.** Viernes, medianoche: llama Tomás desde lo del vecino.
 
-## Qué aprende cada uno
-- **Lucía:** el costo baja con el uso; por qué no cerraba el 0,62; qué es la Custodia; la oferta de Caroline; el 23; Susana sabía.
-- **Pedro:** la vigilia; 2003; el relevo.
-- **Susana:** que los cuadernos estuvieron en otra casa.
-- **Tomás:** el número del teléfono nuevo (fuera de página).
+El martes Lucía suspende un kilo de yerba un minuto en Melipal. La astilla le cobra dieciséis minutos frente a los veinticinco de mayo en la cabaña, con el mismo kilo y en la misma ciudad. La repetición confirma «costo ∝ 1/uso». Al núcleo lo tocaba una mano por año y a la piedra de Capilla, cada semana desde 1991. Lucía baja el divisor de diez a cuatro y obtiene las cinco horas que pagó en la galería. En el sobre de S-114 corrige el 0,62 de Raúl, promedio sin capas. Con ellas da 0,731. Durante el apagón lee el último aviso de MARINO, de diciembre de 1952, y guarda silencio.
 
-## Qué cambia
-R-01 y R-04: reconciliación sin perdón dicho; 2003 le cuesta el cuerpo. R16 cerrada; P-138 pagada. R-13: le cree a Dekker.
+Dekker lee en la computadora de Gastón un correo personal de Caroline. Ella le ofrece el puesto y el fin del caso legal a cambio de ubicar las boyas. Dekker aprende que existen, le explica a Lucía quién es la Custodia y deja el correo sin respuesta. Ella le cree. Esa noche Pedro trae el croquis y el parte judicial. Lucía se entera del relevo de Medina, del reconocimiento con buzos del jueves 23 a las diez y de que el agua está a cinco grados.
 
-**Apertura:** documento. **Cierre:** mitad de un acto. Última oración: «En la costa el celular no agarra.»
+El jueves Pedro sostiene la taza mientras Lucía le cuenta que declaró contra Raúl en 2003. Ella pide la misma quietud antes de que él suelte. Pedro paga quince minutos, Lucía veinte y la taza queda inmóvil durante el cambio. Ella sale al aguanieve. Pedro anota la cuenta que ella le dicta.
+
+En el garaje, Susana se entera de cuánto tiempo estuvieron los cuadernos en las dos casas. Lucía descubre que su madre los leyó en 2003 y sabía que ella iba a declarar. Buscan juntas la olla. Lucía pone tres platos y Susana sirve dos. El viernes, con el número nuevo conseguido fuera de página, Tomás llama desde el fijo del vecino.
+
+**Apertura de documento. Cierre a mitad de un acto.** Última oración «En la costa el celular no agarra.»
 
 ## Imágenes ya usadas: no repetir
-- La fila de mayo; «costo ∝ 1/uso».
-- El polvo de grafito soplado del sobre.
-- La taza en el aire; el café torcido contra la loza.
-- La uña blanca; «un dedo de luz».
-- El aguanieve en el pulóver; el cerco contado.
-- La birome que rueda; la letra grande de Pedro.
-- El ojal de más.
-- La blusa celeste con un botón de otro color.
+
+- Yerba inclinada hacia la heladera.
+- Carbónica junto a la ventana.
+- Café torcido, repasador seco, uña blanca y dedo de luz.
+- Ojal sobrante.
+- Aguanieve y tablas del cerco.
+- Birome que rueda.
+- Muñeca apretada, botón desigual y tercer plato vacío.

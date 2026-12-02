@@ -1,10 +1,10 @@
 # La taza
 
-«Mayo. Puerta de la cocina. Péndulo, 1 kg. Astilla en la palma: 1 min. Ausencia: 25 min.» Y al final de la fila, en lápiz, sin encabezado: «1 min. ¿Más?».
+«Mayo. Cabaña, viga central. Yerba, 1 kg. Astilla en la palma: 1 min. Ausencia: 25 min.» Y al final de la fila, en lápiz, sin encabezado: «1 min. ¿Más?».
 
-La columna de la derecha no tenía título. Lucía la llevaba en lápiz desde mayo, al borde de la planilla, y el martes a la mañana la planilla estaba abierta ahí, sobre la mesa de la cocina, con la lluvia pegando en diagonal contra el vidrio. Al lado había extendido el pañuelo de Javier. El cronómetro de su padre estaba en cero.
+Lucía llevaba esa columna en lápiz desde mayo, al borde de la planilla. El martes a la mañana la planilla estaba abierta sobre la mesa de la cocina, con la lluvia pegando en diagonal contra el vidrio. Al lado había extendido el pañuelo de Javier. El cronómetro de su padre estaba en cero.
 
-Antes de empezar trabó la puerta de calle y apagó la hornalla. Si algo se caía mientras ella no estaba, iba a quedar en el piso hasta que volviera. El péndulo colgaba del marco de la puerta de la cocina: un kilo de plomo en un hilo de pescar, atado a un clavo que ella había puesto en mayo. Lo llevó con la mano hasta la punta del arco y lo largó. En la tercera ida, cuando la pesa llegó al borde y se frenó antes de volver, Lucía apoyó contra el plomo la astilla, en la palma desnuda, y con la otra mano apretó el cronómetro.
+Antes de empezar trabó la puerta de calle y apagó la hornalla. Si algo se caía mientras ella no estaba, iba a quedar en el piso hasta que volviera. El péndulo colgaba del marco de la puerta de la cocina: un paquete cerrado de yerba de un kilo, atado con nailon a un clavo nuevo. Lo llevó con la mano hasta la punta del arco y lo largó. En la tercera ida, cuando la pesa llegó al borde y se frenó antes de volver, Lucía apoyó contra el paquete la astilla, en la palma desnuda, y con la otra mano apretó el cronómetro.
 
 La pesa siguió arriba, inclinada hacia la heladera, con el hilo tirante para un costado y la mano de ella abierta detrás, acompañándola apenas. Al minuto exacto retiró la mano y dejó caer la astilla sobre el pañuelo.
 
@@ -12,13 +12,13 @@ Volvió por los tobillos, que tenía helados. La estufa había bajado a brasas y
 
 Primero dudó del cronómetro. Lo puso contra la radio, que dio las once con un pitido, y no atrasaba. La repetición la dejó para la tarde.
 
-Volvió a la fila de mayo: la misma puerta, el mismo kilo, y la astilla le cobraba menos. En el margen escribió: «costo ∝ 1/uso». En la hoja de Capilla, a «¿se despierta con el uso?», le borró los signos de pregunta.
+La fila de mayo era de la cabaña, pero el kilo y la ciudad eran los mismos, y la astilla ahora le cobraba menos. En el margen escribió: «costo ∝ 1/uso». En la hoja de Capilla, a «¿se despierta con el uso?», le borró los signos de pregunta.
 
-El renglón de la galería decía «2 h / 5 h. ¿÷10? ¿menos despierto?». Tachó el diez y puso un cuatro. La cuenta dio cinco horas, las que había pagado. A la columna de la derecha le puso título con birome: «Cuánto aguanta una mano».
+El renglón de la galería decía «2 h / 5 h. ¿÷10? ¿menos despierto?». Había dividido por diez como en Capilla, donde a la piedra la tocaban cada semana desde 1991. Al núcleo, según las palmas que había visto en la cascada, lo tocaba una mano por año: estaba menos despierto y dividía menos. Tachó el diez y puso un cuatro. La cuenta dio cinco horas, las que había pagado. A la columna de la derecha le puso título con birome: «Cuánto aguanta una mano».
 
-De la carpeta gris sacó el sobre de S-114. La letra de su padre seguía ahí, a lápiz: «11/97. Ir: 0,62? no cierra. R. E.». Debajo, con el mismo lápiz, escribió: «7/26. 0,62: promedio, sin capas. Capas: 0,731. Cierra. L. E.». Sopló el polvo de grafito y metió el sobre en la carpeta.
+De la carpeta gris sacó el sobre de S-114. La letra de su padre estaba ahí, a lápiz: «11/97. Ir: 0,62? no cierra. R. E.». Debajo, con el mismo lápiz, escribió: «7/26. 0,62: promedio, sin capas. Capas: 0,731. Cierra. L. E.».
 
-A las doce se cortó la luz. La heladera dejó de zumbar y la cocina quedó en el gris que entraba del lago. Lucía llevó a la ventana las carbónicas que había sacado de lo de Kreimer. La de diciembre del 1952 era la última de la pila y nadie la había leído. Decía, con la letra corrida, «El personaje ha fallecido. No habrá nada que enterrar», y a la derecha, en mayúsculas, MARINO.
+A las doce se cortó la luz y la heladera dejó de zumbar. Lucía llevó a la ventana las carbónicas que había sacado de lo de Kreimer. La de diciembre del 1952 era la última de la pila y nadie la había leído. Decía, con la letra corrida, «El personaje ha fallecido. No habrá nada que enterrar», y a la derecha, en mayúsculas, MARINO.
 
 En la cámara había visto al viejo tirado al pie del banco y al muchacho sentado contra la madera. Dejó la carbónica arriba de la pila, sin anotarla.
 
@@ -26,7 +26,7 @@ La luz volvió a las dos; a las tres repitió y le dio lo mismo con medio minuto
 
 —Te paso al inglés, que no quiere usar el suyo, y hace bien, aunque el mío tampoco es una caja fuerte, el otro día Facundo… —Se oyó el teléfono cambiar de mano.
 
-—Doctora —Dekker hablaba bajo—. Caroline me escribió. Al correo personal, no al de la empresa. Lo leí en una computadora de la biblioteca del Centro Cívico y cerré la sesión al salir. El teléfono de la empresa sigue apagado en el horno.
+—Doctora —Dekker hablaba bajo—. Caroline me escribió al correo personal. Lo leí en la computadora de Gastón. El teléfono de la empresa sigue apagado en el horno.
 
 —¿Qué le escribió?
 
@@ -52,15 +52,11 @@ La luz volvió a las dos; a las tres repitió y le dio lo mismo con medio minuto
 
 —¿Viste? —Gastón había recuperado el teléfono—. Te dije que era buena gente. Le pide perdón a la pava.
 
-—Gastón, se me va a cortar la luz.
-
-—¿Cómo sabés?
-
-Lucía cortó. Para qué quería Caroline las boyas de la Custodia era otra cuenta. Anotó «¿boyas?» en el margen y volvió a la columna nueva.
+Lucía cortó. Para qué quería Caroline las boyas de la Custodia era otra cuenta. Anotó «¿boyas?» en el margen.
 
 El segundo corte llegó con la noche. Lucía prendió una vela en la mesa y siguió con la cuenta hasta que golpearon la puerta, porque el timbre sin luz no sonaba.
 
-Pedro estaba empapado de los hombros a los zapatos. El remís arrancaba detrás de él, en la calle. Respiraba corto y traía un sobre de papel madera apretado contra el pecho, abajo de la campera. Entró con la rodilla izquierda dura, sin doblarla, y siguió parado al lado de la puerta, goteando en el felpudo.
+Pedro estaba empapado de los hombros a los zapatos. El remís arrancaba detrás de él, en la calle. Respiraba corto y traía un sobre de papel madera apretado contra el pecho, abajo de la campera. Entró con la rodilla izquierda dura, sin doblarla, y se paró en el felpudo, goteando.
 
 —Siéntese —dijo Lucía, y le alcanzó una toalla del baño.
 
@@ -92,7 +88,7 @@ Pedro abrió el sobre, seco por dentro. Era una fotocopia abrochada, con el sell
 
 —El croquis —dijo Lucía.
 
-Pedro buscó la última hoja y se la dio. Lo que en el teléfono había sido una mancha tenía ahora letras y cotas. Lo leyó como leía un espectro: primero la línea de base, después lo que sobresalía. Boca de tierra, túnel, cámara, nivel del lago. Tres cruces, de la boca de tierra a la cámara. Abajo, la playa con sus cotas escritas a mano, y desde la ladera, unas flechas que caían sobre la playa. Alguien había pagado el sello de una copia autenticada para tirar abajo un cerro según el procedimiento. Le devolvió la hoja.
+Pedro buscó la última hoja y se la dio. Lo que en el teléfono había sido una mancha tenía ahora letras y cotas. Lucía buscó primero la línea del lago y después lo que sobresalía: tres cruces, de la boca de tierra a la cámara, y abajo la playa con sus cotas escritas a mano, con unas flechas que le caían encima desde la ladera. Alguien había pagado el sello de una copia autenticada para tirar abajo un cerro según el procedimiento. Le devolvió la hoja.
 
 —¿A cuánto está?
 
@@ -102,11 +98,7 @@ Pedro buscó la última hoja y se la dio. Lo que en el teléfono había sido una
 
 Pedro no dijo nada. Lucía le dio vuelta la planilla y le mostró las dos filas y el renglón tachado.
 
-—Lo de abajo del agua no lo tocaba nadie —dijo, y se frenó en la fila de la galería.
-
-En la cascada había visto las palmas: hombres de uniforme, uno detrás de otro, un minuto cada uno.
-
-—Sí lo tocaban —siguió—. Una mano por año, un minuto, y once meses de nadie. En un mes de nadie se le va la mitad. Para lo de abajo, eso es dormido. Por eso en la galería me cobró cinco horas por una mano.
+—Lo de abajo está dormido —dijo—. Me cobró cinco horas por una mano.
 
 —¿Y si lo tocan para sacarlo?
 
@@ -124,7 +116,7 @@ Lucía buscó la hoja de Capilla y se la pasó. Arriba, con su letra, decía «Q
 
 Pedro leyó el renglón de arriba. La dejó sobre la mesa, entre los dos.
 
-—Repartido, se paga —siguió ella—. Pero en una ronda se van todos juntos y no queda nadie que mire. Con dos, siempre hay uno acá.
+—Repartido, se paga —siguió ella—. Pero en una ronda se van todos juntos y no queda nadie que mire. Con dos, mientras la taza está en el aire, siempre hay uno acá.
 
 —¿Cuándo?
 
@@ -156,11 +148,11 @@ La taza se inclinó, todavía pegada a la astilla. El café corrió hacia el bor
 
 La taza quedó en el aire más allá del canto, ladeada sobre el repasador, con el café torcido contra la loza y el repasador seco. La astilla seguía pegada al costado y los dedos de Pedro, encima. Lucía apretó el cronómetro. Tenía la mano derecha lista, a la altura de la astilla. Cada segundo que tardara en tocar se lo iba a cobrar a él, multiplicado.
 
-—Antes de tocar le tengo que decir una cosa —dijo Lucía—. En el 2003 yo era alumna. Kreimer me dirigía la tesis de licenciatura. Mi papá había apelado lo del informe. Había una comisión interna de la CNEA. Kreimer me dijo que fuera a declarar. Nadie me obligaba. Fui. Dije que en los cuadernos de mi papá había confusión. Que lo había visto tomar de noche, en la cocina. Lo dije con fechas. Con eso cerraron el caso.
+—Antes de tocar le tengo que decir una cosa —dijo Lucía—. En el 2003 yo era alumna. Declaré contra mi papá, en una comisión interna de la CNEA, cuando él apeló lo del informe. Kreimer me dirigía la tesis y me dijo que fuera. Nadie me obligaba.
 
 Pedro tenía la uña del índice blanca de apretar. Con la primera frase se le había movido la boca, y nada más.
 
-—Se murió al año siguiente —dijo Lucía—. No me volvió a hablar de física.
+—Dije que en sus cuadernos había confusión —dijo Lucía—. Que lo había visto tomar de noche, en la cocina. Con fechas. Con eso cerraron el caso. Se murió al año siguiente, sin volver a hablarme de física.
 
 El cronómetro iba por el minuto. El café seguía contra el borde de la loza, con la superficie inclinada como la taza. Lucía apoyó dos dedos en la astilla, al lado de los de él. Las uñas se rozaron. La de ella temblaba un poco contra la astilla; la taza, nada. Pidió lo mismo.
 
@@ -172,7 +164,7 @@ Pedro levantó la mano. Quedó de pie junto a la mesa, con la mano derecha en el
 
 Dos minutos después levantó los dedos.
 
-La pava silbaba. Pedro, de espaldas, cargaba yerba en el mate de ella, y la taza estaba lavada, boca abajo en el escurridor. El repasador seguía en el piso, marrón.
+La pava silbaba. Pedro, de espaldas, cargaba yerba en el mate de ella, y la taza estaba lavada, boca abajo en el escurridor. El repasador estaba en el piso, marrón.
 
 Lo primero era el cronómetro. Lucía no lo buscó.
 
@@ -196,8 +188,6 @@ Pedro escribió despacio, con letra grande y derecha: «P. F.: 15. L. E.: 20. Ta
 
 —Es de mi madre. Me la deja cada vez que viene, por si no compro.
 
-—Entonces es buena.
-
 Pedro juntó el repasador del piso y lo colgó del grifo.
 
 —¿Sirve? —dijo.
@@ -208,23 +198,21 @@ Pedro juntó el repasador del piso y lo colgó del grifo.
 
 —Usted aguantó un minuto diez con una taza de café.
 
-—Lo anoto igual.
-
-Escribió «P. F.» en la columna, con el renglón en blanco al lado. Le pasó el primer mate, amargo y demasiado caliente, y cuando ella se lo devolvió le cebó otro.
+Pedro escribió igual «P. F.» en la columna, con el renglón en blanco al lado. Le pasó el primer mate, amargo y demasiado caliente, y cuando ella se lo devolvió le cebó otro.
 
 * * *
 
-A la noche Lucía llevó los cuadernos a lo de su madre, en una bolsa de tela. Susana le abrió antes de que tocara: la había visto estacionar desde la ventana del living. El garaje quedaba al fondo del patio, a diez metros de la puerta de la cocina. Le miró la bolsa, la acompañó por el pasillo y salió al escalón que bajaba al patio, con la luz de la cocina a la espalda.
+A la noche Lucía llevó los cuadernos a lo de su madre, en una bolsa de tela. Susana le abrió antes de que tocara. Le miró la bolsa, la acompañó por el pasillo y salió al escalón que bajaba al patio, con la luz de la cocina a la espalda.
 
 —Prendé la de allá y voy —dijo.
 
-Lucía cruzó a oscuras, con la bolsa contra la cadera. La llave de latón del cartoncito «Garaje», la que llevaba desde abril en el bolsillo del broche, entró hasta la mitad y no giró.
+Lucía cruzó a oscuras hasta el garaje, al fondo, con la bolsa contra la cadera. La llave de latón del cartoncito «Garaje», la que llevaba desde abril en el bolsillo del broche, entró hasta la mitad y no giró.
 
 —La cambiaron en mayo —dijo Susana desde el escalón—. Es esta.
 
 Tenía otra llave levantada en la mano. Lucía volvió a buscarla, y su madre no bajó el escalón para dársela. Era nueva, de doble paleta. La cerradura pedía dos vueltas. Prendió la lamparita. Recién entonces Susana cruzó el patio, rápido, con los brazos cruzados sobre el pulóver.
 
-Adentro estaban las cajas de vino, blandas de abajo por la humedad, con la letra de maestra de Susana en los costados. Las de los cuadernos seguían vacías desde mayo. Sobre la mesa de trabajo de Raúl había polvo de dos meses y la morsa abierta. Lucía sacó los cuadernos de la bolsa y los fue dejando de a uno, por fecha, hasta que formaron una pila con el de noviembre del 1997 arriba. La carpeta de 1997 la guardó en una de las cajas vacías, al fondo: la había sacado de una casa ajena con una causa abierta, y Kreimer no la iba a denunciar, porque lo que había adentro lo nombraba a él.
+Adentro estaban las cajas de vino, blandas de abajo por la humedad, con la letra de maestra de Susana en los costados. Las de los cuadernos estaban vacías desde mayo. Sobre la mesa de trabajo de Raúl había polvo de dos meses y la morsa abierta. Lucía sacó los cuadernos de la bolsa y los fue dejando por fecha, hasta que formaron una pila con el de noviembre del 1997 arriba. Metió la carpeta de 1997 al fondo de una caja vacía. Era de una casa ajena con una causa abierta, y Kreimer no la iba a denunciar: lo que había adentro lo nombraba a él.
 
 Susana miró la pila desde la puerta. Se tomó la muñeca derecha con la otra mano, por encima del puño del pulóver, y la tuvo así un momento.
 
@@ -234,7 +222,7 @@ Susana miró la pila desde la puerta. Se tomó la muñeca derecha con la otra ma
 
 —Es un minuto.
 
-Trajo la olla agarrada con un trapo, con dos platos hondos encima de la tapa.
+Lucía fue con ella hasta la cocina y volvieron juntas. Susana trajo la olla agarrada con un trapo, con dos platos hondos encima de la tapa.
 
 —Los tuve diez días —dijo Lucía—. Los quería traer el mismo lunes.
 
@@ -258,7 +246,7 @@ Lucía se quedó con la bolsa vacía en la mano.
 
 —Ya sé. Los leí. ¿Por qué no me lo dijiste?
 
-—Te lo empecé a decir este otoño, en la cocina, y me cortaste con el comino. En 2003 tenías veintidós años y una tesis. Si te lo decía, te partía. —Tapó la olla—. Tu padre ya estaba partido.
+—Te lo empecé a decir este otoño y me cortaste con el comino. —Tapó la olla—. En 2003 tenías veintidós años y una tesis. Si te lo decía, te partía.
 
 —Sabías que iba a ir.
 
