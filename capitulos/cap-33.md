@@ -6,15 +6,13 @@ Bajaba de la boca de tierra a los saltos por los tablones, y se plantó en la or
 
 —Nada de eslingas —dijo Pedro, sin darse vuelta, alto y parejo, para toda la playa—. Es liso y está apoyado en el labio. Un tirón de costado y se va a lo hondo. El malacate no tiene cable y la rampa está rota. Esto se saca desde abajo, de día y con buzos.
 
-Los dos del malacate habían saltado de la barcaza y salían del agua por las piedras. Uno traía una faja naranja enrollada al hombro. El de los guantes le señaló el casco, y el hombre revoleó la faja desde la orilla. La faja pegó en la chapa, resbaló por la curva sin morder nada y cayó del otro lado. El casco quedó donde estaba. Con el golpe de la faja, Lucía vio bajar el hombro de Pedro y volver a su lugar.
+Los dos del malacate salían del agua por las piedras, uno con una faja naranja al hombro. El de los guantes le señaló el casco, y el hombre revoleó la faja desde la orilla. La faja pegó en la chapa, resbaló por la curva sin morder nada y cayó del otro lado. El casco quedó donde estaba. Con el golpe de la faja, Lucía vio bajar el hombro de Pedro y volver a su lugar.
 
 —Basta —dijo Olaciregui.
 
 Arriba se calló el generador. Los reflectores del poste se apagaron con él, y la playa quedó a la luz de las velas y de las linternas de cabeza. Sobre lo hondo, la lancha del americano seguía con el motor en marcha.
 
-Malena estaba en el borde del bosque, con el teléfono alzado hacia su padre, igual que cuando él había entrado al agua. En las puntas de la línea, los peregrinos tenían las velas a la altura del pecho, y la cera les corría por los dedos sin que la sacudieran. Lucía le siguió a Malena el vapor de la boca: salía una nube, y la siguiente tardaba lo que no tarda nadie en respirar. Fue hasta ella.
-
-—Fijate la hora en el teléfono.
+Malena estaba en el borde del bosque, con el teléfono alzado hacia su padre, igual que cuando él había entrado al agua. En las puntas de la línea, los peregrinos tenían las velas a la altura del pecho, y la cera les corría por los dedos sin que la sacudieran. Lucía le siguió a Malena el vapor de la boca: salía una nube, y la siguiente tardaba lo que no tarda nadie en respirar. Fue hasta ella. —Fijate la hora en el teléfono.
 
 —Perdí cuatro minutos —dijo Malena, con el teléfono bajo.
 
@@ -28,13 +26,11 @@ Olaciregui hablaba bajo, a dos pasos del agua, con una mano guardada en el abrig
 
 —Que se lo lleven los yanquis. En un depósito de Alabama no lo mira nadie. Ni una jueza.
 
-La segunda lancha, la de Wade Meridian, se había arrimado, y la nieta de Pfister estaba en la proa, con los guantes puestos. La voz de Caroline se le montó encima desde el agua, rápida y en inglés.
-
-—*Captain, let it go. We have a lab ready, and a clinic for you*.
+La segunda lancha, la de Wade Meridian, se había arrimado, y la nieta de Pfister estaba en la proa, con los guantes puestos. La voz de Caroline se le montó encima desde el agua, rápida y en inglés. —*Captain, let it go. We have a lab ready, and a clinic for you*.
 
 —Raúl Etchart, rehabilitado, sin ruido —siguió Olaciregui por debajo de ella—. Nadie preso. Osvaldo firma acá mismo.
 
-—Hermanos, no lo dejemos solo en el agua —dijo Ismael, de pie entre las velas, para los suyos y para el agua al mismo tiempo—. Bajemos juntos y pongámosle la palma todos a la vez, que para eso caminamos desde la senda con las velas encendidas, para el Descenso, para que nos reciba a todos juntos y no a uno solo en la punta de un cerro.
+—Hermanos, no lo dejemos solo en el agua —dijo Ismael, de pie entre las velas, para los suyos y para el agua al mismo tiempo—. Bajemos juntos y pongámosle la palma todos a la vez, que para eso caminamos, para el Descenso, para que nos reciba a todos juntos y no a uno solo en la punta de un cerro.
 
 —Si se va al fondo, *my people* lo sacan en semanas —decía Caroline encima de él—, y lo llevamos a Huntsville.
 
@@ -82,19 +78,11 @@ Los contratados estaban sentados contra la ladera con los cascos amarillos sobre
 
 —¿Y por qué no llevamos ahí a los que vuelvan? —dijo Gastón—. En la playa del costado no hay ladera, y el agua está más mansa.
 
-—Para llegar hay que pasar por abajo de las cargas. Acá los tenemos al lado del fuego y de la mano que está en el casco. Si la ladera cae, lo único que los cubre es esa mano —dijo, y levantó el lápiz hacia la orilla, donde estaba Olaciregui—. Y él, mientras esté parado ahí. La lancha de Tomás no se toca: es lo único que llega por agua al teléfono del vecino.
+—Para llegar hay que pasar por abajo de las cargas. Acá los tenemos al lado del fuego y de la mano que está en el casco. Si la ladera cae, lo único que los cubre es esa mano —dijo Lucía, y levantó el lápiz hacia la orilla, donde estaba Olaciregui—. Y él, mientras esté parado ahí. La lancha de Tomás no se toca: es lo único que llega por agua al teléfono del vecino.
 
-La teniente Medina apagó la linterna roja.
+La teniente Medina apagó la linterna roja. —Las cargas quedaron solas —dijo—. El de los guantes está abajo, con el jefe. Subo a la boca con dos y me quedo arriba. Eligió a dos peregrinos con el dedo y salió hacia los tablones.
 
-—Las cargas quedaron solas —dijo—. El de los guantes está abajo, con el jefe. Subo a la boca con dos y me quedo arriba.
-
-—Vaya.
-
-La teniente eligió a dos peregrinos con el dedo y salió hacia los tablones. Lucía levantó la voz hacia el bosque hasta que la oyeron las últimas velas.
-
-—¡Ustedes, mírenlo! ¡Que no se duerma! —gritó, y a los que tenía cerca les dijo—: Ustedes no. El que trabaja, de espaldas.
-
-Lo gritó otra vez, y otra, hasta que Ismael lo repitió para los suyos.
+—¡Ustedes, mírenlo! ¡Que no se duerma! —les gritó Lucía a las velas del bosque, y a los que tenía cerca les dijo—: Ustedes no. El que trabaja, de espaldas. Lo gritó otra vez, y otra, hasta que Ismael lo repitió para los suyos.
 
 —¿Y el Descenso, hermana?
 
@@ -106,11 +94,7 @@ Lo gritó otra vez, y otra, hasta que Ismael lo repitió para los suyos.
 
 —Anotá todo —dijo Lucía, y le dio la planilla con el cronómetro encima—. Quién entra, a qué hora, cuánto, quién vuelve. Lo que pase arriba también.
 
-Gastón miró correr la aguja con la planilla contra el pecho. Lucía se sacó la campera y la dejó sobre la piedra blanca.
-
-El agua le cerró la garganta en el primer paso. Respiró corto, por la nariz, hasta que el aire volvió a entrar entero. Cuando le llegó a la cintura ya no sabía dónde tenía los pies. Puso la palma sobre la chapa, al lado de la de Pedro, y la chapa le devolvió calor a la mano helada. Quiso que no se moviera.
-
-Pedro tenía la cara blanca.
+Se sacó la campera y la dejó sobre la piedra blanca. El agua le cerró la garganta en el primer paso. Respiró corto, por la nariz, hasta que el aire volvió a entrar entero. Cuando le llegó a la cintura ya no sabía dónde tenía los pies. Puso la palma sobre la chapa, al lado de la de Pedro, y la chapa le devolvió calor a la mano helada. Quiso que no se moviera. Pedro tenía la cara blanca.
 
 —Suelte, Pedro.
 
@@ -120,19 +104,13 @@ En la franja, Nadia le buscó a Pedro la vena del brazo izquierdo con la lintern
 
 Los primeros minutos el frío dolía; a los cinco dejó de doler y empezó a quemar, parejo, de la cintura para abajo. Lucía tenía el casco junto al hombro y la cara vuelta hacia la playa. Desde ahí vio a Facundo agachado sobre el primer fuego, soplando.
 
-La teniente subía por los tablones con los dos peregrinos detrás. Olaciregui dijo algo, y los tres viejos armados que estaban al lado subieron tras ella. La alcanzaron a mitad de la ladera. La agarraron de los codos y la bajaron a empujones, sin un tiro, hasta soltarla en el canto rodado, y volvieron al lado del jefe. Los peregrinos bajaron solos. El de los guantes siguió en la orilla. Medina se sacudió la nieve de las rodillas y bajó hasta el agua, a la altura de Lucía.
+La teniente subía por los tablones con los dos peregrinos detrás. Olaciregui dijo algo, y los tres viejos armados que estaban al lado subieron tras ella. La alcanzaron a mitad de la ladera. La agarraron de los codos y la bajaron a empujones, sin un tiro, hasta soltarla en el canto rodado, y volvieron al lado del jefe. Los peregrinos bajaron solos. El de los guantes siguió en la orilla. Medina se sacudió la nieve de las rodillas y bajó hasta el agua, a la altura de Lucía. —Tres efectivos con armas largas, sin disparo, sin lesiones —dijo—. Arriba, la boca abierta y nadie. ¿Vuelvo a subir?
 
-—Tres efectivos con armas largas, sin disparo, sin lesiones —dijo—. Arriba, la boca abierta y nadie. ¿Vuelvo a subir?
-
-—No. Cargue ausentes.
-
-—¡Gastón, anotá eso! —gritó Lucía.
+—No. Cargue ausentes —dijo Lucía, y gritó—: ¡Gastón, anotá eso!
 
 Gastón escribió apoyado en la rodilla. Ya había otro fuego prendido, y Facundo estaba en el tercero.
 
-Dekker entró al agua con la cara torcida por el frío. Se le cortó el aire y lo recuperó. Apoyó la palma al lado de la de ella.
-
-—Ya —dijo.
+Dekker entró al agua con la cara torcida por el frío. Se le cortó el aire y lo recuperó. Apoyó la palma al lado de la de ella. —Ya —dijo.
 
 Lucía dejó de pedir. Soltó.
 
@@ -150,9 +128,7 @@ Nadia le tenía la muñeca entre dos dedos. Detrás de ella, una bolsa de suero 
 
 Lucía sacó la mano de la manta y la estiró hacia Gastón.
 
-Gastón se arrodilló del otro lado del fuego y se la puso delante de la cara, porque ella no podía cerrar los dedos sobre el papel.
-
-—Las doce y catorce —dijo—. Te fuiste lo que dijiste.
+Gastón se arrodilló del otro lado del fuego y le puso la planilla delante de la cara, porque ella no podía cerrar los dedos sobre el papel. —Las doce y catorce —dijo—. Te fuiste lo que dijiste.
 
 La letra de Gastón llenaba la hoja desde el último renglón de ella. Era chica y derecha, con la hora de cada entrada hasta el segundo. Al lado de su nombre, en la columna de la derecha, estaba lo que había tardado en volver. En los renglones de abajo, la columna seguía en blanco. Su propia salida estaba en esa letra: «22.34.20 L. E. sale. O. D. entra».
 
@@ -186,9 +162,7 @@ La lancha del vecino estaba en la orilla, del lado de adentro de la piedra, atad
 
 Lucía agarró el mate con las dos manos y tomó hasta que sonó.
 
-Del otro lado del fuego, una chica envuelta en una manta le hablaba a Nadia, que le estaba poniendo el manguito.
-
-—Había una señora que cantaba —dijo—. En una casa con galería. De espaldas. No le vi la cara.
+Del otro lado del fuego, una chica envuelta en una manta le hablaba a Nadia, que le estaba poniendo el manguito. —Había una señora que cantaba —dijo—. En una casa con galería. De espaldas. No le vi la cara.
 
 —¿Y qué cantaba?
 
@@ -200,15 +174,11 @@ Se echó la manta sobre los hombros. Las rodillas tardaron en sostenerla. Desde 
 
 Un empujón al que sostenía alcanzaba para cortarle el pedido, y nadie lo había dado. Malena seguía filmando desde el borde del bosque: Wade necesitaba un accidente de obra, y un peregrino golpeado delante de ese teléfono era otra causa. Los custodios tenían las armas bajas y esperaban al frío, que el relevo se rompiera solo antes del alba.
 
-La lancha de Caroline había varado de proa en el canto rodado, fuera de la piedra blanca. Caroline bajó y cruzó la franja hasta el agua, con el americano detrás. En la orilla se sacó el guante de la mano derecha. Entró al lago hasta la cintura con el abrigo puesto y apoyó la palma desnuda en el casco, del otro lado del peregrino de barba que tenía el turno.
-
-—*I’m taking it* —dijo.
+La lancha de Caroline había varado de proa en el canto rodado, fuera de la piedra blanca. Caroline bajó y cruzó la franja hasta el agua, con el americano detrás. En la orilla se sacó el guante de la mano derecha. Entró al lago hasta la cintura con el abrigo puesto y apoyó la palma desnuda en el casco, del otro lado del peregrino de barba que tenía el turno. —*I’m taking it* —dijo.
 
 El peregrino siguió sosteniendo. A Caroline la mano se le había resbalado a una cuarta de la chapa. Lucía mandó a dos a sacarla. La sentaron en el canto rodado, fuera de la piedra blanca, con el guante en la otra mano.
 
-Al lado de ella, el americano dejó de masticar a mitad del chicle. Desde Capilla, Lucía no lo había visto nunca quieto. Junto al primer fuego, Pedro se sentó de golpe en la manta.
-
-—¿Quién tiene la guardia?
+Al lado de ella, el americano dejó de masticar a mitad del chicle. Desde Capilla, Lucía no lo había visto nunca quieto. Junto al primer fuego, Pedro se sentó de golpe en la manta. —¿Quién tiene la guardia?
 
 —Nadia —le contestó Lucía.
 
@@ -226,9 +196,7 @@ El peregrino que entraba apoyó la palma y pidió. Funes le agarró a Nadia la m
 
 —Osvaldo —dijo Olaciregui, sin levantar la voz, cuando Kreimer se levantó de al lado con el portafolios cerrado—. La lapicera.
 
-Kreimer cruzó la franja y dejó la lapicera sobre la piedra blanca, acostada en la nieve. Se sacó los anteojos y los guardó en el saco. Entró al agua con el traje puesto, agarrándose de las piedras con una mano, y apoyó la palma al lado de la de Gastón, que tenía el turno. Lucía bajó la vista a la planilla antes de que él la buscara.
-
-—Soltá —le dijo ella.
+Kreimer cruzó la franja y dejó la lapicera sobre la piedra blanca, acostada en la nieve. Se sacó los anteojos y los guardó en el saco. Entró al agua con el traje puesto, agarrándose de las piedras con una mano, y apoyó la palma al lado de la de Gastón, que tenía el turno. Lucía bajó la vista a la planilla antes de que él la buscara. —Soltá —le dijo ella.
 
 «01.10 O. Kreimer».
 
@@ -258,19 +226,15 @@ El seguro estaba ido. Recién ahora le leía la espalda que él le había dado a
 
 —¡A la lancha! —gritó Lucía—. ¡Los que están del lado de la ladera, primero! ¡A la lancha!
 
-Buscó a la teniente entre los fuegos.
+Buscó a la teniente entre los fuegos. —¡Medina, el motor!
 
-—¡Medina, el motor!
-
-La teniente ya corría hacia la lancha del vecino, amarrada en la orilla del lado de adentro de la piedra blanca. Dekker y dos peregrinos levantaron al primer ausente de la punta y lo pasaron por la borda. Pedro dejó el fuego y agarró a otro de los tobillos con el brazo derecho doblado, porque la mano no le cerraba. Malena no sacó la palma del casco. Pedro la vio. Soltó los tobillos del ausente y fue hacia el agua.
+La teniente ya corría hacia la lancha del vecino, amarrada en la orilla del lado de adentro de la piedra blanca. Dekker y dos peregrinos levantaron al primer ausente de la punta y lo pasaron por la borda. Malena no sacó la palma del casco. Pedro la vio desde el fuego y fue hacia el agua.
 
 —¡Pedro! —le gritó Lucía—. Usted carga. A ella le faltan ocho minutos.
 
-Pedro frenó con el agua en las medias. Volvió a la lancha y agarró al ausente con el otro brazo.
+Pedro frenó con el agua en las medias. Fue a la lancha y agarró a otro ausente con el brazo bueno.
 
-Tomás no se había movido de la orilla. Se metió al agua con los zapatos puestos. Pasó al lado de Malena sin mirarla y llegó hasta Olaciregui, con el agua a las rodillas.
-
-—Me acuerdo de todo —le dijo.
+Tomás no se había movido de la orilla. Se metió al agua con los zapatos puestos. Pasó al lado de Malena sin mirarla y llegó hasta Olaciregui, con el agua a las rodillas. —Me acuerdo de todo —le dijo.
 
 Tomás sacó del bolsillo del saco el reloj de su padre, lo abrió y lo tuvo en la mano izquierda, vuelto hacia la ladera.
 
@@ -282,4 +246,4 @@ Lucía le señaló la lancha, y Dekker volvió a cargar.
 
 La lancha se apartó con los dos primeros y la teniente al motor, hacia la playa del costado. En la orilla, el de los guantes no le sacaba la vista al jefe. Tiró del puño de un guante y se acomodó los dedos de cuero uno por uno. Los tres viejos, al lado, tenían los fusiles bajos.
 
-La lancha volvió vacía, y la teniente la arrimó de costado. Estaban subiendo al primero del segundo viaje cuando Lucía miró la orilla. Tomás seguía junto a Olaciregui, con el reloj abierto. Donde había estado el de los guantes quedaba una piedra con la nieve barrida, del ancho de alguien que se había sentado ahí, y unas huellas que salían de la piedra hacia la ladera. Arriba no había ninguna luz.
+La teniente volvió con la lancha vacía y la arrimó de costado. Estaban subiendo al primero del segundo viaje cuando Lucía miró la orilla. Tomás seguía junto a Olaciregui, con el reloj abierto. Donde había estado el de los guantes quedaba una piedra con la nieve barrida, del ancho de alguien que se había sentado ahí, y unas huellas que salían de la piedra hacia la ladera. Arriba no había ninguna luz.

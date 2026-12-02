@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-33
 
-Recierre de la postbeta sobre el texto v33 de `capitulos/cap-33.md`. Punto de vista de Lucía, noche del miércoles 22 al jueves 23 de julio de 2026. La ficha ubica los extremos hacia las 22.12 y las 02.10. La página da las horas de la planilla y la vuelta de Lucía a las 00.14.
+Recierre gamma sobre la v37 de `capitulos/cap-33.md`. Punto de vista de Lucía, noche del miércoles 22 al jueves 23 de julio de 2026. La ficha ubica los extremos hacia las 22.12 y las 02.10. La página da las horas de la planilla y la vuelta de Lucía a las 00.14.
 
 ## Hilos
 
@@ -12,7 +12,7 @@ Recierre de la postbeta sobre el texto v33 de `capitulos/cap-33.md`. Punto de vi
 | H-04 La galería y Tomás | **Se mueve fuerte**: le tira la campera de Pedro a Dekker; a las 00.02 amarra la lancha adentro de la piedra blanca y baja; a las dos y algo entra al agua junto a Olaciregui: «Me acuerdo de todo»; el reloj de su padre abierto, vuelto hacia la ladera. Con el agua **a las rodillas**, no a la cintura | 0 |
 | H-05 La Custodia y la extracción | La faja golpea y resbala sobre el casco fijo. Olaciregui frena la maniobra. Ofrece Alabama y la rehabilitación. Sus tres custodios bajan a Medina y esperan al frío con las armas bajas, según Lucía. Olaciregui le da la espalda a Ibarra, toma la muñeca de Ismael y queda ausente. Lucía entiende entonces el gesto: «Recién ahora le leía la espalda que él le había dado al de los guantes: la orilla quedaba para ese hombre, y lo de arriba también.» Ibarra se acomoda el guante y al cierre sus huellas van hacia la ladera; la boca sigue a oscuras | 0 |
 | H-06 Wade Meridian | Caroline ofrece laboratorio, clínica y Huntsville; Lucía atribuye la cautela de Wade a la filmación: «Wade necesitaba un accidente de obra, y un peregrino golpeado delante de ese teléfono era otra causa.» Caroline toca y queda ausente; Hollis deja de mascar mientras mira. Vuelven y se van en la lancha de Caroline hacia la boca del Brazo | 0 |
-| H-07 El Umbral | **Se mueve fuerte**: Ismael pide el Descenso y Lucía le contesta «Si tocan todos, cada uno pide otra cosa. Julián pidió todo, y estaba solo.»; los peregrinos miran desde el bosque («¡Que no se duerma!») y entran a los turnos; la de Cosquín ceba mate; Ismael entra con la palma entera; Funes y seis armados en el borde del bosque desde las 23.40, sin hacer nada; Funes entra por la muñeca de Nadia con la piedra de Julián y el arma sin tocar | 0 |
+| H-07 El Umbral | **Se mueve fuerte.** Ismael pide el Descenso colectivo y Lucía le contesta «Si tocan todos, cada uno pide otra cosa. Julián pidió todo, y estaba solo.» Los peregrinos miran desde el bosque y relevan. La de Cosquín ceba mate. Ismael abre la mano cuando Lucía se lo pide. Funes y sus seis están en el bosque a las 23.40. Más tarde Funes entra por la muñeca de Nadia con la piedra de Julián en el bolsillo | 0 |
 | H-08 La cortina de Hitler | Sin mover | 3 |
 | H-09 Raúl y 2003 | Olaciregui ofrece rehabilitar a Raúl sin ruido y Lucía rechaza la firma en la playa: «Lo de mi papá no se firma de noche en una playa, para que no lo lea nadie.» El cronómetro de Raúl pasa a Gastón | 0 |
 | H-10 Pedro y la Armada | Tenue: «Soltalo, Pedrito»; Pedro habla «alto y parejo, para toda la playa», con voz de cubierta; «¿Quién tiene la guardia?» | 0 (tenue) |
@@ -27,9 +27,9 @@ Recierre de la postbeta sobre el texto v33 de `capitulos/cap-33.md`. Punto de vi
 
 | facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
 |---|---|---|---|
-| La Custodia | Olaciregui rechaza seguir tirando y ofrece la rehabilitación. Sus tres hombres impiden la subida de Medina y, en la lectura de Lucía, esperan que el frío rompa el relevo. Olaciregui abandona la orilla y queda ausente. Ibarra se queda mirando al jefe hasta que desaparece hacia la ladera | Sostener la contingencia de clausura. Ibarra y las cargas en cap-34 | 0 |
+| La Custodia | Olaciregui detiene la maniobra y ofrece la rehabilitación. Sus tres hombres impiden la subida de Medina y, según Lucía, esperan que el frío rompa el relevo. Olaciregui abandona la orilla y queda ausente. Ibarra mira al jefe mientras sale la primera lancha. Al regreso queda su lugar vacío y un rastro hacia la ladera | Sostener la contingencia de clausura. Ibarra y las cargas en cap-34 | 0 |
 | Wade Meridian | Caroline negocia, toca y vuelve. Lucía lee en la presencia del teléfono el motivo para evitar un golpe. Caroline y Hollis se van hacia la boca del Brazo | Salir antes de la caída de la ladera; retomar la presión por la prensa o la causa | 0 |
-| Comunidad del Umbral | Miran y relevan; Ismael con la palma entera; Funes y seis armados en el bosque, sin actuar; Funes entra con Nadia | cap-34: Ismael cuenta lo que vio; Gendarmería desarma a Funes | 0 |
+| Comunidad del Umbral | Los peregrinos miran y relevan. Ismael toma su turno con la palma entera. Funes deja a sus seis en el bosque y entra por la muñeca de Nadia | cap-34: Ismael cuenta lo que vio y Gendarmería desarma a Funes | 0 |
 | CNEA (Gerencia) | Kreimer no firma; deja la lapicera y toma un turno | cap-35: Kreimer internado | 0 |
 | La justicia (federal) y Gendarmería | La jueza solo se nombra en la oferta. El llamado del vecino queda sin confirmar | Gendarmería y Prefectura llegan con luz en cap-34. El reconocimiento está fijado para el jueves | 2 desde la actuación de cap-31 |
 | Prensa | Malena filma de costado. Lucía lee ese registro como freno a un golpe al relevo. A las 02.05 Malena entra con el teléfono guardado | Conservar el registro de la playa para la publicación posterior | 0 |
@@ -39,8 +39,8 @@ Recierre de la postbeta sobre el texto v33 de `capitulos/cap-33.md`. Punto de vi
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Lucía Etchart | Rechaza la rehabilitación de su padre, de frente a Olaciregui; hace la cuenta con el patrón de mayo; arma el relevo y el radio; entra primera; vuelve, estira la mano hacia Gastón y retoma la planilla; no le habla a Kreimer; entiende qué deja Olaciregui a cargo del hombre de los guantes cuando ya quedó ausente; ordena la lancha; deja a Tomás en el agua | En su lugar (cap-34: coordina el rescate, segundo turno; cap-35: confiesa) |
-| Pedro Freire | Sostiene, explica por qué no se ata, suelta; 2 h 20 ausente; la mano derecha no cierra; carga ausentes con el brazo doblado; Lucía lo frena cuando va hacia Malena | En su lugar (cap-34: la ladera, Tomás, el parte) |
+| Lucía Etchart | Rechaza la firma en la playa. Hace la cuenta con el patrón de mayo, marca el radio y releva primero a Pedro. Vuelve y retoma la planilla. Baja la vista cuando entra Kreimer. Cuando Olaciregui queda ausente, deduce a quién deja a cargo y ordena la evacuación. Deja a Tomás junto a Olaciregui | En su lugar (cap-34: coordina el rescate, segundo turno; cap-35: confiesa) |
+| Pedro Freire | Sostiene el casco y explica por qué un tirón lateral lo hundiría. Suelta y vuelve tras 2 h 20 con la mano derecha que no cierra. Ve a Malena desde el fuego y va al agua. Tras la orden de Lucía carga con el brazo bueno | En su lugar (cap-34: la ladera, Tomás, el parte) |
 | Tomás Yáñez | Se queda; entra al agua; «Me acuerdo de todo» | En su lugar (cap-34: sostiene y muere) |
 | Malena Freire | «Perdí cuatro minutos»; filma de costado; a las 02.05 entra al agua y releva a Ismael | En su lugar (cap-34: la primera piedra; cap-36) |
 | Olaciregui | Ofrece; «Ni una jueza.»; le da la espalda a Ibarra; entra a propósito y queda ausente, de pie, con la mano cerrada | En su lugar (cap-34: vuelve; cap-36) |
@@ -53,7 +53,7 @@ Recierre de la postbeta sobre el texto v33 de `capitulos/cap-33.md`. Punto de vi
 
 ## Lo que el lector ya vio de la historia secreta
 
-- Se suma la identificación de la voz del oficial de la cascada: Lucía reconoce a Olaciregui por el «Ya está» y le mira las solapas (P-077). En el agua, él mira el punto donde el oficial apoyó la palma. Lucía puede situar el uniforme en los ochenta por las solapas.
+- Lucía reconoce en Olaciregui la voz del oficial joven de la cascada por el «Ya está» y le mira las solapas (P-077). Cuando entra al agua, él mira la chapa donde el oficial había apoyado la palma. El recuerdo de Lucía da las solapas anchas y la voz. La fecha queda sin precisar.
 - El testigo muestra a la chica de los nombres con el cartón. Dekker la vincula con el protocolo. Lucía ve también el muchacho del farol y siente que algo le toma nota. Una chica oye a una mujer cantar a un nene rubio en una casa con galería.
 - En el epígrafe, Julián escribió qué quería ver y subió solo con la piedra del Umbral. El registro fija el pedido y el costo y consigna la muerte por hipotermia.
 
@@ -100,7 +100,7 @@ Recierre de la postbeta sobre el texto v33 de `capitulos/cap-33.md`. Punto de vi
 
 Las voces de origen están en `biblia/personajes.md`. Las citas anteriores quedan en sus fotos.
 
-- **Lucía** (cap-33) «—Lo sostenemos entre todos hasta que sea de día —dijo Lucía—. Diez minutos por mano.» / «—Nadie toca solo.» Mide y da órdenes breves, en su registro.
+- **Lucía** (cap-33) «—Lo sostenemos entre todos hasta que sea de día —dijo Lucía—. Diez minutos por mano.» / «—No. Cargue ausentes —dijo Lucía, y gritó—: ¡Gastón, anotá eso!» Mide y da órdenes breves, en su registro.
 - **Pedro** (cap-33) «—Nada de eslingas —dijo Pedro, sin darse vuelta, alto y parejo, para toda la playa—.» / «—¿Quién tiene la guardia?» Voz de cubierta.
 - **Olaciregui** (cap-33) «—Soltalo, Pedrito.» / «—Que se lo lleven los yanquis. En un depósito de Alabama no lo mira nadie. Ni una jueza.» Diminutivo, voz baja y oferta.
 - **Caroline** (cap-33) «—*Captain, let it go. We have a lab ready, and a clinic for you*.» / «—*I’m taking it* —dijo.» Habla en nombre de Wade y pasa a la primera persona al tocar.
@@ -135,8 +135,8 @@ Kreimer y Hollis guardan silencio toda la escena. De la recitación de la muchac
 | fuego (nuevo en el Brazo) | Tres fuegos con leña partida. Los ausentes vuelven sobre el cartón y el suero de reserva se calienta en una olla al borde del fuego | nuevo |
 
 **Lugares, detalles ya usados (rotar).**
-- La playa de noche, después del generador: velas, linternas de cabeza, tres fuegos con leña blanqueada de la orilla; las mantas plateadas que crujen; el cartón bajo los que vuelven; el suero en la pala de un remo y las bolsas de reserva en la olla al borde del fuego; la piedra blanca de cuarzo, del tamaño de una cabeza, con nieve en la curva; la lapicera acostada en la nieve; la lancha del vecino atada a un tronco adentro de la piedra; la ventana de enfrente que se apaga y se prende; «como gotas en una chapa» (los ruiditos de la canción). Salen en v13, y quedan libres: el humo aplastado por la nevada, la piedra del anillo que revienta, la nieve en los pliegues de la manta, la bombilla que quema el labio.
-- El agua: el palmo quieto donde los copos no hacen círculos, la faja naranja que resbala por la chapa, el hombro de Pedro que baja y vuelve, el agua que cierra la garganta. **No se usó** (ficha): `el agua tan clara que se ve el fondo junto a la orilla y negra dos metros más allá`; tampoco la ladera caída, las piedras quietas en el aire ni la grúa del pontón (son de cap-34).
+- Playa de noche. Velas, linternas de cabeza y tres fuegos de leña blanqueada. Mantas plateadas que crujen, cartón bajo los que vuelven y bolsa de suero abrigada en la pala del remo. Piedra blanca de cuarzo con nieve en la curva, lapicera acostada en la nieve, lancha atada al tronco y ventana de enfrente que se apaga y se prende. El canto suena «como gotas en una chapa».
+- Agua y orilla. Copos que no hacen círculos alrededor de la muñeca, faja naranja que resbala por la chapa, hombro de Pedro que baja y vuelve. El agua le cierra la garganta a Lucía y después le quema de la cintura para abajo. En la orilla queda la piedra con la nieve barrida y las huellas hacia la ladera.
 
 ## Relaciones
 
@@ -188,7 +188,7 @@ Lucía rechaza la oferta, arma la guardia, entra primera después de Pedro y ret
 | quién / qué | última aparición |
 |---|---|
 | Lucía Etchart | cap-33 (en la orilla, mirando las huellas que dejó el hombre de los guantes) |
-| Pedro Freire | cap-33 (cargando ausentes con el brazo doblado; la mano derecha no cierra) |
+| Pedro Freire | cap-33 (carga a un ausente con el brazo bueno tras la orden de Lucía. La mano derecha no cierra) |
 | Tomás Yáñez | cap-33 (en el agua a las rodillas, junto a Olaciregui, con el reloj abierto) |
 | Malena Freire | cap-33 (en el agua, con la palma en el casco; el teléfono adentro del buzo) |
 | Gastón Quiroga | cap-33 (después de su turno; la planilla volvió a Lucía) |
@@ -217,7 +217,7 @@ Lucía rechaza la oferta, arma la guardia, entra primera después de Pedro y ret
 | la jueza federal | cap-33 (nombrada: «Ni una jueza.») |
 | el casco | cap-33 (en el borde del bajo, sostenido por Malena) |
 | las cargas | cap-33 (la boca sigue abierta y sola en el parte de Medina; al cierre hay huellas del hombre de los guantes hacia la ladera) |
-| la barcaza | cap-33 (los dos del malacate saltan de ella y llegan a la orilla) |
+| la barcaza | cap-32 (la popa se va con el viento al cortarse el cable). En cap-33 reaparecen los dos del malacate saliendo del agua por las piedras |
 | la lapicera de Kreimer | cap-33 (sobre la piedra blanca) |
 | la piedra de Julián | cap-33 (en el bolsillo de Funes) |
 | la planilla y el croquis | cap-33 (la planilla, en las rodillas de Lucía; el croquis, al contar los pasos) |
@@ -253,7 +253,9 @@ Capítulos desde el último respiro: 0 (el mate de la mujer de Cosquín y la lec
 ## AJUSTA (para las fichas futuras)
 
 - **A-32. Quietud del casco.** La faja golpea y resbala. «El casco quedó donde estaba.» El hombro de Pedro baja y vuelve a su lugar. La v33 resuelve el B-1 del cierre beta conforme a R5. La cronología de la apertura y el dossier todavía arrastran el desplazamiento de la versión anterior.
-- **A-33. Información de Lucía.** Reconoce al hombre de los guantes y deduce que queda a cargo de la orilla y de lo que pase arriba. Su apellido queda en la ficha y la biblia. Lucía reconoce a Olaciregui como el oficial de la cascada y sitúa el uniforme en los ochenta. Las referencias posteriores a un año preciso requieren un personaje o un registro que lo conozca.
+- **A-33. Información de Lucía.** Reconoce al hombre de los guantes y deduce que queda a cargo de la orilla y de lo que pase arriba. Su apellido queda en la ficha y la biblia. Lucía reconoce la voz de Olaciregui en el recuerdo de la cascada. Una referencia a la fecha del uniforme requiere un personaje o un registro que la conozca.
+- **A-34. Pedro y la evacuación (gamma).** En cap-33 Lucía ve que Pedro sale del fuego hacia Malena, que ya tiene la palma en el casco. Pedro empieza a cargar con el brazo bueno después de que Lucía se lo ordene. Cap-34 conserva esa secuencia y, desde Pedro, sitúa la primera mirada a las 02.05, cuando Malena se mete al lago.
+- **A-35. Subida de Medina y hombres del malacate (gamma).** Medina anuncia la subida y elige a dos peregrinos por iniciativa propia. Al volver da el parte y Lucía le ordena cargar ausentes. Al comienzo, los dos del malacate salen del agua por las piedras. Su salida de la barcaza queda elidida.
 
 **Antecedentes del recierre beta**
 
@@ -270,10 +272,10 @@ Capítulos desde el último respiro: 0 (el mate de la mujer de Cosquín y la lec
 - Cap-34 (Pedro) abre a la hora del gancho de cap-33: la lancha del vecino volvió del primer viaje y están subiendo al primero del segundo; la teniente está al motor. El lugar del hombre de los guantes está vacío. Quedan nieve barrida, huellas hacia la ladera y oscuridad arriba.
 - En el agua: Malena con la palma en el casco desde las 02.05, el teléfono adentro del buzo; Olaciregui ausente, de pie, el agua a las rodillas, la mano cerrada; Tomás a su lado, también a las rodillas, con el reloj de su padre abierto en la mano izquierda, vuelto hacia la ladera.
 - En la franja dentro del radio: tres fuegos; ausentes en mantas plateadas sobre cartón (Ismael entre ellos, sacado en andas); Kreimer acostado junto al segundo fuego; Nadia con el suero; la de Cosquín con los termos; Lucía con la planilla. El cronómetro de Raúl no volvió a sus manos en página.
-- Pedro: volvió a las 00.44 tras 2 h 20; tiene la mano derecha que no cierra; carga ausentes con el brazo doblado y está mojado en las medias. Lucía lo frenó cuando iba hacia Malena: «A ella le faltan ocho minutos.»
+- Pedro volvió a las 00.44 tras 2 h 20, con la mano derecha que no cierra. Frenó con el agua en las medias al oír «Usted carga. A ella le faltan ocho minutos.» Fue a la lancha a cargar con el brazo bueno.
 - En la orilla: los tres viejos armados, con los fusiles bajos. En el bosque: Funes y seis armados; los peregrinos con velas. En la playa del costado: los contratados, los dos del malacate y los primeros ausentes que cruzó la lancha.
 - Ya no están: Caroline y Hollis (se fueron en la lancha hacia la boca del Brazo) ni Facundo (salió a pie a las 22.40). Si el vecino llamó tras las tres linternas, no se sabe.
-- La lapicera de Kreimer sigue sobre la piedra blanca. Los del malacate salieron de la barcaza al principio y fueron a la playa del costado.
+- La lapicera de Kreimer sigue sobre la piedra blanca. Los del malacate salieron del agua por las piedras y luego fueron a la playa del costado.
 - Lucía se guarda que la voz del oficial de la cascada es la de Olaciregui y deduce que el hombre de los guantes queda a cargo. Pedro sabe que Nadia tenía la guardia y que Malena está en el agua. Funes oye a Nadia nombrar a la chica. Tomás le habla a Olaciregui mientras está ausente.
 - Alertas: R-12 en 5; R-16 en 5; Tomás y Malena en 6; manos, nueve capítulos seguidos; H-08 en 3.
 - Cap-34 abre con Pedro cargando a un ausente en el segundo viaje. Desde ese momento evoca su vuelta a las 00.44.
