@@ -2,9 +2,9 @@
 
 —Perdón —dijo—. Es muy temprano.
 
-Había bajado del auto alquilado, que tenía el parabrisas blanco de escarcha, y se apoyaba en el techo para enderezarse, entumecido, con una carpeta gruesa contra el pecho. Lucía lo había visto desde la ventana de la cocina a las ocho, todavía de noche: un hombre quieto en el patio de ripio, con el motor apagado y un cuaderno de tapa dura abierto sobre la carpeta.
+Se enderezó apoyado en el techo del auto alquilado, con una carpeta gruesa contra el pecho. El parabrisas estaba blanco de escarcha. Lucía lo había visto desde la ventana de la cocina a las ocho, todavía de noche: un hombre quieto en el patio de ripio, con el motor apagado y un cuaderno de tapa dura abierto sobre la carpeta.
 
-Era Owen Dekker, el físico de la empresa de Caroline Pfister, el flaco del cuaderno que en Capilla había dejado de escribir cuando ella dijo péndulo. El domingo a la noche, desde el teléfono de Gastón, Lucía le había mandado la dirección del ahumadero con una sola condición: los dos teléfonos apagados desde que tocara Bariloche.
+Era Owen Dekker, el físico de Caroline Pfister que en Capilla había dejado de escribir cuando ella dijo péndulo. El domingo a la noche, desde el teléfono de Gastón, Lucía le había mandado la dirección del ahumadero con una sola condición: los dos teléfonos apagados desde que tocara Bariloche.
 
 —¿Desde cuándo está acá?
 
@@ -18,7 +18,7 @@ Tenía la nariz roja y los labios partidos, y antes de cada frase se le veía bu
 
 —Yo. Con mi tarjeta. El auto también.
 
-Lucía sumó: una tarjeta a su nombre en dos mostradores, una lista de pasajeros, un contrato de alquiler con la patente. Eso se encontraba en un día, sin orden de nadie. Por la cara, Dekker acababa de hacer la misma suma.
+Lucía pensó en el contrato del auto, con la patente y el nombre de él. Si alguien conseguía esos datos, podía seguirle el rastro. Dekker también miró la patente.
 
 —Le escribí por la diecisiete.
 
@@ -32,13 +32,13 @@ Dekker abrió el cuaderno sobre la carpeta, escribió una línea corta con la la
 
 —¿Cómo se llama?
 
-—Está acá. —Puso la mano plana sobre la tapa—. No se lo voy a leer en un estacionamiento. Usted me va a necesitar.
+—Está acá. —Puso la mano plana sobre la tapa—. No se lo voy a leer en un estacionamiento. Si se lo digo acá y usted me manda de vuelta al aeropuerto, no me queda nada.
 
 —Voy a necesitar el protocolo. —Lucía extendió la mano—. Deme los teléfonos.
 
-Sacó uno de cada bolsillo. El de la izquierda estaba apagado. El de la derecha tenía la pantalla encendida, con una llamada perdida de un número sin nombre.
+Sacó uno de cada bolsillo. El de la izquierda estaba apagado. El de la derecha lo retuvo contra la palma, con la pantalla encendida y una llamada perdida de un número sin nombre.
 
-—Es el de la empresa. Si me llaman y no contesto, ellos sospechan. Lo dejé prendido para que no sospechen.
+—Es el de la empresa. Lo dejé prendido para que no sospechen.
 
 —Se fue el domingo con el protocolo de la familia. Ya sospechan.
 
@@ -50,7 +50,7 @@ Le devolvió el suyo y se guardó el otro en el bolsillo.
 
 —Espere en el auto.
 
-Desde la ventana de la cocina lo vio subir y cerrar la puerta despacio. Si era un anzuelo, el teléfono prendido era lo de menos: a un anzuelo lo mandaban para que ella lo hiciera pasar, y eso ya se lo había negado.
+Desde la ventana de la cocina lo vio subir y cerrar la puerta despacio.
 
 Facundo le sacaba las espinas a una trucha con una pinza, y Gastón cebaba el primer mate. Lucía abrió el horno apagado, metió el teléfono en la bandeja del medio y cerró.
 
@@ -70,7 +70,7 @@ Lucía lo vio pasarle el termo por la ventanilla a medio bajar.
 
 A Pedro lo habían esperado el domingo hasta la madrugada, con la ruta helada y sin un aviso de ningún teléfono; Facundo había dejado una cama hecha en el galpón y a la mañana la encontró igual.
 
-A media mañana sonó el teléfono de Gastón, con un número que no tenía agendado. Gastón atendió, escuchó y se lo pasó por encima de la mesa.
+A media mañana Gastón atendió un número que no tenía agendado y le pasó el teléfono por encima de la mesa.
 
 —Para vos. El marino.
 
@@ -124,13 +124,11 @@ Entró detrás de ella a la cocina y saludó a Gastón y a Facundo con la cabeza
 
 —Necesito un lugar con puerta —dijo.
 
-Facundo le indicó con el mentón la puerta de chapa del fondo, la de la cámara de frío, y Lucía entró primero. Adentro había una lámpara estanca en el techo y, debajo, dos hileras de truchas colgadas de ganchos por la cabeza, sin tocarse, con el brillo pegajoso del oreado. En el centro, la mesa de acero. El ventilador del evaporador soplaba desde la pared del fondo, y las truchas giraban apenas en sus ganchos, todas hacia el mismo lado.
+Facundo le indicó con el mentón la puerta de chapa de la cámara de frío, y Lucía entró primero. Adentro colgaban dos hileras de truchas, de ganchos por la cabeza, con el brillo pegajoso del oreado. En el centro estaba la mesa de acero, y el ventilador del evaporador soplaba desde la pared del fondo.
 
 Pedro entró atrás. Antes de cerrar buscó la palanca de liberación del lado de adentro, la movió hasta oír el pestillo, la soltó y cerró.
 
 Se desabrochó dos botones de la camisa y sacó un repasador doblado, con algo chato adentro que tenía esquinas. Lo puso sobre el acero, entre los dos. No lo abrió.
-
-—Antes de esto le tengo que decir una cosa.
 
 Lucía miró el repasador. Por un doblez asomaba el borde de un papel cuadriculado, amarillento, escrito a lápiz, y arriba de una columna de números se leía una sola palabra en letra latina: «Juni».
 
@@ -148,11 +146,11 @@ Del otro lado de la chapa se oía la radio de la cocina y, más bajo, la voz de 
 
 Lucía conocía ese despacho: la ventana al lago y la silla de las visitas más baja que la de él. Ahí le había corregido la tesis en birome roja, hoja por hoja. En un bolsillo, contra los nudillos, tenía el llavero.
 
-—Qué había en el sobre no lo sé —siguió él—. Sé lo que usted me contó en La Angostura: que su padre estaba en el laboratorio esa noche, solo, y contento.
+—Qué había en el sobre no lo sé —siguió él—. Sé lo que usted me contó en La Angostura: que su padre estaba en el laboratorio una noche del noventa y siete, solo, y contento.
 
 —Y después todo el mundo dijo que era el borracho del noventa y siete —dijo Lucía.
 
-—Las fechas coinciden. El nombre del que recibía iba a máquina, arriba de la raya donde firmé. Kreimer.
+—El mismo año. El nombre del que recibía iba a máquina, arriba de la raya donde firmé. Kreimer.
 
 —Ya sé —dijo Lucía.
 
@@ -162,11 +160,9 @@ Lucía conocía ese despacho: la ventana al lago y la silla de las visitas más 
 
 —La caja no es de este viernes. ¿Desde cuándo?
 
-Le contestó como dictaba los valores en la sala cuando había otro anotando: el dato, una pausa para que el otro lo escribiera, el dato siguiente.
-
 —En abril alguien entró de noche al espectrómetro con mi usuario. La contraseña me la gestionó él cuando me dieron la sala. Nunca la cambié.
 
-Una de las truchas de la hilera de adelante giró en su gancho hasta mostrar el lomo, y volvió. El aliento de los dos subía blanco hacia la lámpara.
+Una de las truchas de la hilera de adelante giró en su gancho hasta mostrar el lomo, y volvió. El aliento de los dos subía blanco hacia el techo.
 
 —Lo de los portales también. «Lo hice para protegerte», me dijo en su cocina, en Dina Huapi. No le pregunté de quién. Ni si a mi papá también.
 
@@ -198,4 +194,4 @@ El teléfono estaba en el bolsillo, apagado. En el semáforo del centro lo sacó
 
 El semáforo se puso en verde. Atrás le tocaron bocina, una vez y otra más larga. Lucía dejó el teléfono en la consola, apagado, y arrancó.
 
-Pasó la costanera y salió por la 40. Sacó el llavero con la mano derecha y, sin soltar el volante con la otra, buscó con la uña la llave más chica, la de la cinta verde, la de la puerta de vidrio de atrás. Él se la había dado en el mirador, por las plantas, y por si le pasaba algo. La argolla se le resistió. La abrió con el pulgar, hizo girar la llave hasta afuera y la dejó sola en el asiento del acompañante, con la cinta suelta sobre el tapizado, y volvió a agarrar el volante. Puso quinta en la recta de la estepa y apretó el acelerador hasta que el auto de Facundo empezó a vibrar en el piso, debajo de los pies.
+Pasó la costanera y salió por la 40. Sacó del llavero la llave de la cinta verde, la de la puerta de vidrio de atrás. Kreimer se la había dado en el mirador, por las plantas y por si le pasaba algo. La dejó sola en el asiento del acompañante. Puso quinta en la recta de la estepa y apretó el acelerador hasta que el volante empezó a temblarle en las manos.
