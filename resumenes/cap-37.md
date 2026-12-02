@@ -1,21 +1,22 @@
 # cap-37 — La puerta del pabellón
 
-**POV** Lucía Etchart. 25–31 de julio y 7–20 de septiembre de 2026. El 7 viene de la ficha.
+**POV** Lucía Etchart. 25–31 de julio y 7–20 de septiembre de 2026. El 7 lo fija la ficha.
 
-En el galpón de Prefectura, la jueza cuenta que dos prefectos perdieron media hora mirando el casco y que Gendarmería paró al estadounidense en Samoré. Lucía entrega la memoria del cesio, admite que conservó la astilla de Javier y rectifica la acusación contra Gastón. La jueza deja la astilla con la familia, anuncia audiencia por el pedido estadounidense y le prohíbe tocar el casco. Lucía entrega el pasaporte. Malena le reprocha el plan y le cuenta las secuelas de Pedro. Esa noche Lucía le deja a Pedro la astilla en el pañuelo para que la declare.
+En Prefectura, Lucía se entera de que dos prefectos perdieron media hora mirando el casco. Entrega la memoria del cesio, admite que retuvo la astilla de Javier y exculpa a Gastón. La jueza deja la astilla con los Freire, prohíbe el contacto y anuncia audiencia. Lucía deja el pasaporte. Malena le reprocha el plan y le dice que Pedro no volverá a navegar. Esa noche Pedro recibe el pañuelo y el encargo de declarar la astilla.
 
-Tras el entierro de Tomás, el vecino le cuenta que cambió el acta del incendio. Lucía se lleva a la Chola. Kreimer admite que cerró la sesión de las 03.12 e hizo el cuarto pozo. Lucía le da la duración de su turno en la playa. El jueves una enfermera le comunica su muerte. El viernes Lucía pide medir con testigos.
+Tras el entierro de Tomás, Lucía se entera de que cambió el acta del incendio. La Chola acaba en Melipal. Kreimer admite que cerró la sesión de las 03.12 e hizo el cuarto pozo. Ella le da la duración de su turno. Él muere al día siguiente. Lucía pide medir con testigos.
 
-En septiembre, Lucía deja la credencial en el mostrador y rechaza retractarse. Nadia lee la negativa judicial y la fecha del 21. Malena publica. Gastón separa la caída local de julio de la geomagnética de junio. Lucía fija la sesión para el 19. Proyecta once días para el foco si el reparto de Capilla se sostiene. Nadia pide retornos de menos de un minuto. Pedro reconoce al prefecto de la libreta. Malena deja la apertura fuera de cámara.
+En septiembre, Lucía rechaza retractarse. La jueza deniega la sesión y fija el 21 para el pedido estadounidense. Malena publica. Gastón distingue la caída local de julio de la geomagnética de junio. Lucía convoca para el 19. Estima un techo de 77 días sola, unas noventa y dos veces la referencia de la cámara con el casco dormido. A partir de Capilla, proyecta once días para el foco. Pedro reconoce al prefecto de la libreta. Malena deja la apertura fuera de cámara.
 
-Susana se pone al lado de Lucía ante la tumba de Raúl. El prefecto abre por decisión propia. Pedro hace guardia mirando hacia adentro. Dos regresos cumplen el umbral. Gastón cronometra y Susana enlaza a Lucía con la cadena. Lucía revive su declaración de 2003, ve a Raúl escribir y oye a Hanna Lewin recitar. Después oye un nombre en la bahía.
+Susana acompaña a Lucía ante la lápida. El prefecto abre. Pedro hace guardia. Pasada la medianoche, dos retornos por mirada duran menos de un minuto. Lucía frena un kilo de yerba un minuto con la mano en el casco. Vuelve en 1 min 40 s frente al límite de 2 min 30 s de Nadia. Susana enlaza a Lucía con la cadena. Al soltar, Lucía revive su declaración de 2003, ve escribir a Raúl, oye recitar a Hanna Lewin y oye un nombre en la bahía.
 
-**Apertura en imagen quieta. Cierre en pregunta.** Última oración «Lucía lo había oído entero, y no sabía de quién era.»
+**Apertura en imagen quieta. Cierre en pregunta implícita.** Última oración «Lucía lo había oído entero, y no sabía de quién era.»
 
 ## Imágenes ya usadas: no repetir
 
-- Lona verde y cuatro prefectos de espaldas al casco.
-- Cruz de ciprés, puntas de caño y caja agujereada.
+- Lona verde y prefectos mirando la puerta.
+- Cruz de ciprés y caños en la nieve.
 - Bandeja intacta, colchón desnudo y pelota roja.
-- Crisantemos en plástico y clic bajo la palma.
-- Cigarrillo suspendido, nudillo quemado y tablas grises de sal.
+- Crisantemos en plástico.
+- Faja partida, cigarrillo suspendido y yerba colgada de un hilo.
+- Nudillo quemado y tablas grises de sal.

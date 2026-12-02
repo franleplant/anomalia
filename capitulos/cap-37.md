@@ -2,7 +2,7 @@
 
 En el galpón de Prefectura del puerto de La Villa había cuatro prefectos, uno en cada esquina de una lona verde, y los cuatro miraban la puerta. Debajo de la lona, sobre tacos de madera, estaba el casco. De un lado la lona no llegaba al piso, y asomaba una franja gris, mate. Lucía la vio de reojo y apartó la cara.
 
-Gastón la esperaba adentro, con la planilla de la playa en una carpeta de plástico. La jueza había venido en sábado y estaba en una mesa plegable junto a la puerta, con el gorro de lana puesto y un secretario en la computadora. La silla del testigo también daba la espalda a la lona.
+Gastón la esperaba adentro, con la planilla de la playa en una carpeta de plástico. La jueza había venido en sábado y estaba en una mesa plegable junto a la puerta, con un secretario en la computadora. La silla del testigo también daba la espalda a la lona.
 
 —Los tengo así desde la primera noche —dijo la jueza—. Dos se quedaron mirándolo y perdieron media hora sin enterarse. Siéntese, doctora.
 
@@ -18,7 +18,7 @@ Gastón le pasó la carpeta por encima del hombro, y Lucía dejó la planilla so
 
 —Porque lo medí antes. Con una astilla del mismo material, sin autorización del Centro, desde mayo.
 
-La jueza dejó la birome. El secretario siguió tecleando. Lucía le dio los lugares y las fechas, sacó la memoria de entre las hojas de la planilla y el secretario la conectó. En la pantalla del secretario, el traqueteo del contador se cortaba de un cuadro al siguiente, y la aguja caía después hasta el cero.
+La jueza dejó la birome. Lucía le dio los lugares y las fechas, sacó la memoria de entre las hojas de la planilla y el secretario la conectó. En la pantalla del secretario, el traqueteo del contador se cortaba de un cuadro al siguiente, y la aguja caía después hasta el cero.
 
 —¿Y esa astilla dónde está ahora?
 
@@ -62,7 +62,7 @@ Sacó del bolso el pañuelo de Javier, anudado, y lo puso en la mesa de luz. —
 
 Pedro lo agarró con la mano izquierda y lo guardó en el cajón sin abrir el pañuelo.
 
-A Tomás lo enterraron el lunes en el cementerio de arriba de El Cruce, con nieve nueva sobre la tierra removida y una cruz de ciprés que había hecho el vecino. Pedro seguía internado.
+A Tomás lo enterraron el lunes en el cementerio de arriba de El Cruce, con una cruz de ciprés que había hecho el vecino. Pedro seguía internado.
 
 Del cementerio, el vecino llevó a Lucía a la orilla del Brazo, frente a lo que había sido la casa. La ceniza estaba debajo de la nieve, y asomaban puntas de caño.
 
@@ -84,15 +84,13 @@ Lejos del tronco, la Chola se sentó en la nieve, de cara a la ceniza. Cuando Lu
 
 —Ella también, desde el miércoles.
 
-A la vuelta, con la Chola maullando en una caja de cartón con agujeros, manejó hasta Melipal.
-
 El miércoles subió al piso de Kreimer con bolas de fraile de la panadería de la esquina. El policía federal le pidió el documento y anotó el número en una hoja.
 
 —Diez minutos, señora —dijo.
 
 Una enfermera salía con la bandeja del desayuno entera, con el film todavía puesto. —Con lo del páncreas ya no le pasa ni el té —le dijo a Lucía.
 
-Kreimer tenía puesto un pulóver de cuello alto encima del camisón, y al cuello le sobraban dos dedos. Los anteojos estaban sobre la frazada.
+Kreimer tenía puesto un pulóver de cuello alto encima del camisón, y al cuello le sobraban dos dedos.
 
 Ella dejó la bolsa de las facturas en la mesa de luz y se sentó en la silla de las visitas. Él limpió los anteojos con el borde de la sábana y se los puso.
 
@@ -118,7 +116,7 @@ Pedro estaba sentado en la cama, sin el suero, con una pelota de goma roja en la
 
 Pedro se corrió en la cama y le hizo lugar del lado de la mano buena.
 
-El viernes, en la cocina de Melipal, con la Chola en la silla de enfrente, Lucía le escribió a la jueza. Puso su nombre, su número de documento y el número de la causa que le había leído la secretaria.
+El viernes, en la cocina de Melipal, con la Chola en la silla de enfrente, Lucía le escribió a la jueza.
 
 > Solicito una sesión con el elemento secuestrado, bajo la custodia que V. S. disponga, para medir, con testigos y por reloj, el tiempo que cuesta cada contacto.
 
@@ -126,7 +124,7 @@ Lo mandó. Sacó de la billetera la credencial que no había abierto la barrera 
 
 * * *
 
-En septiembre, Lucía apoyó la credencial en el mostrador de la entrada del personal. La había sacado de la billetera en la vereda, por costumbre.
+En septiembre, Lucía apoyó la credencial en el mostrador de la entrada del personal.
 
 —Firmás y el lunes tenés la credencial.
 
@@ -162,7 +160,7 @@ El teléfono de Malena estaba en el medio de la mesa, en altavoz, con Pedro del 
 
 —Una persona inmóvil todo ese tiempo —dijo Nadia—. Aunque la cuide. Al tercer día ya no alcanza con suero. Sonda, darla vuelta, la piel del sacro.
 
-—Sola son setenta y siete días, y me mata —dijo Lucía, dio vuelta la resolución y escribió en el dorso—. Setenta y siete es el techo: la cuenta de la cámara, con el casco dormido. Ahí vi una noche de mi padre y un muerto, para mí sola: cinco horas con el casco despierto; dormido, veinte. Ahora pido sus primeras noches, la comisión y la chica entera, para ciento ochenta. Lo extrapolé por el tamaño, por lo peor: unas noventa veces eso. Mirado, baja.
+—Sola son setenta y siete días, y me mata —dijo Lucía, dio vuelta la resolución y escribió en el dorso—. Setenta y siete es el techo: la cuenta de la cámara, con el casco dormido. Ahí vi una noche de mi padre y un muerto, y me cobró cinco horas: estaba despierto y dividía por cuatro. Dormido, sin dividir, veinte. Ahora pido sus primeras noches, la comisión y la chica entera, para ciento ochenta: unas noventa y dos veces lo de la cámara, contado por lo peor. Noventa y dos por veinte horas da el techo. Mirado, baja.
 
 —En Capilla éramos veinticuatro —dijo Nadia.
 
@@ -180,7 +178,7 @@ Nadia agarró la resolución, leyó la cuenta del dorso y sacó de la mochila un
 
 —Doscientos —dijo Facundo—. Cocino en la vereda. Que sea público.
 
-Malena abrió un cuaderno sobre la mesa. Desde principios de septiembre filmaba la guardia del pabellón desde la Bustillo y tenía los turnos anotados: tres prefectos, que cambiaban a las ocho por el portón de servicio del alambre. Los sábados a la noche había una sola letra repetida, con un dibujo de anteojos al lado.
+Malena abrió un cuaderno sobre la mesa. Desde principios de septiembre tenía anotados los turnos de la guardia del pabellón: tres prefectos, que cambiaban a las ocho. Los sábados a la noche había una sola letra repetida, con un dibujo de anteojos al lado.
 
 —Ese sábado está él —dijo Lucía.
 
@@ -268,6 +266,12 @@ La primera hora volvían tarde y de a muchos. Algunos volvían, miraban otra vez
 
 —Todavía vuelven a la media hora —dijo Lucía, y le dio vuelta el cuaderno para que viera los renglones.
 
+—Y antes de la cadena, algo que ya mediste —dijo Nadia, agachada del otro lado.
+
+—El kilo de yerba, un minuto, la mano en el casco. Con la astilla eran veinticinco; con el casco, la décima.
+
+—Si pasa de dos y medio, volvemos el sábado que viene.
+
 Una señora de las que se habían ido dos veces se acercó con la manta apretada y le dijo que se quería ir, que tenía nietos. Lucía le señaló la puerta. —Está abierta —dijo.
 
 La señora salió entre Pedro y el marco. Lucía tachó su renglón y rehízo la cuenta en el margen.
@@ -283,6 +287,12 @@ El policía mayor habló por la radio desde el portón y le ordenaron esperar af
 Ahí ya había cámaras. Habían llegado a una puerta abierta. En la parada del colectivo, al lado de la olla del guiso, Facundo le alcanzaba un cuchillo a uno que cargaba un trípode, y Gastón le dibujaba a una periodista en una servilleta la caída de las dos y catorce.
 
 Lucía volvió a su colchoneta. Pasada la medianoche, los renglones se acortaron. Cuando dos seguidos de la misma fila volvieron en menos de un minuto, escribió el renglón con su letra, al lado del último de su padre, y cerró el cuaderno. —Ahora —dijo.
+
+Ismael sacó de la mochila de ella el paquete de yerba y lo hizo hamacar de un hilo, a un paso del casco. Lucía apoyó la mano en el gris, lo frenó un minuto y soltó.
+
+—Uno cuarenta —dijo Nadia cuando ella volvió, alto, para las filas—. Menos que dormido. Con ciento ochenta no lo midió nadie. El que se quiera ir, ahora.
+
+La mujer del poncho fue la primera en sentarse de espaldas al casco.
 
 Lo demás ya lo conocían de la playa. Las colchonetas formaron cuatro filas que salían de un punto junto al casco, con cartón abajo. La gente se sentó de a uno, mano con mano, sin guantes, de espaldas al centro para no mirarlo; Ismael encabezó una fila y Dekker otra. Nadia colgó el suero de una viga, y los voluntarios esperaron de pie con las mantas plateadas abiertas, para acostarlos de costado cuando soltaran. Malena filmaba desde la pared.
 
