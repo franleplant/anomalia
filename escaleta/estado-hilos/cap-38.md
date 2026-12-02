@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-38
 
-*La herencia*. POV de Pedro Freire. Del domingo 20 de septiembre al lunes 12 de octubre de 2026. Recierre sobre el texto canónico v30. La cadena se cobra desde la madrugada del 20 y Lucía vuelve el miércoles 30 a las 11.10, tras diez días y once horas.
+*La herencia*. POV de Pedro Freire. Del domingo 20 de septiembre al lunes 12 de octubre de 2026. Recierre sobre el texto canónico v32 (gamma). Los de la cadena vuelven desde la madrugada del 20. Lucía vuelve el miércoles 30 a las 11.10, tras diez días y once horas.
 
 ## Hilos
 
@@ -14,10 +14,10 @@
 | H-06 Wade Meridian | Cerrado. La radio informa de la suspensión de la audiencia por el pedido de Estados Unidos | — |
 | H-07 El Umbral | Ismael acaba con la Comunidad. La mujer de su fila objeta que los Hermanos carecían de nombre y lo oye dictar hasta el último. La piedra de Julián entra en la causa | 0 (cierra) |
 | H-08 La cortina de Hitler | Cerrado | — |
-| H-09 Raúl y 2003 | Cerrado en cap-37 | — |
+| H-09 Raúl y 2003 | Cerrado en cap-37. Susana corrobora un fragmento de la declaración de 2003 al dictar lo que oyó. Nadia lo anota con la hora y la jueza incorpora el cuaderno a la causa | 0 (eco) |
 | H-10 Pedro y la Armada | Siguen las actuaciones fuera de página | 1 |
 | H-11 La Anomalía | Magnetómetro de mano en la guantera | 1 |
-| H-12 Hanna y los nombres | El cuaderno reúne 211 nombres distintos entre quienes ya volvieron. Se incorpora a la causa. Gross-Rosen encuentra que los datos son compatibles con un subcampo de mujeres sin lista nominal conservada | 0 (cierra) |
+| H-12 Hanna y los nombres | El cuaderno reúne 211 nombres distintos entre quienes ya volvieron. Las cruces señalan los dichos por dos o más personas. Gross-Rosen encuentra que los datos son compatibles con un subcampo de mujeres sin lista nominal conservada | 0 (cierra) |
 | H-13 La ley | La jueza tiene la versión de Pedro y la confirmación de Malena, incorpora el cuaderno y la piedra, cita a los 180 y remite lo de Lucía a la fiscalía. Pedro y Malena quedan bajo evaluación. La fiscalía pide informe médico y notifica la imputación, y tiene el pasaporte. Se paga P-520 con la suspensión de la audiencia por el pedido estadounidense. El destino del núcleo queda abierto | 0 |
 | H-14 La mujer de la bahía | Pedro espera la palabra de su padre en los dictados. Lucía busca «28/3, 03.40» al despertar y devuelve el sobre. Rosa tapa lo que escribe el domingo 11 | 0 |
 | H-15 La guardia | Marco del pabellón, silla del hospital, despertar a la hora habitual en San Antonio Oeste. El lunes 12 Pedro duerme de corrido | 0 (cierra) |
@@ -33,7 +33,7 @@
 | Comunidad del Umbral | Ismael la disuelve, dicta a Nadia y la piedra de Julián entra en la causa | La disolución pasa por los nombres de la Lista | 0 (cierra) |
 | Iriarte y la televisión | Hay cámaras junto al pabellón; Iriarte queda fuera de la escena | La cortina ya cumplió su función | — (cerrada) |
 | CNEA (Gerencia) | Sin intervención nueva | Lucía sigue fuera del Centro | 1 |
-| Justicia federal y fiscalía | Incorporan el cuaderno y la piedra, citan a los 180, piden el informe médico y notifican la imputación; la fiscalía tiene el pasaporte | Tramitar la causa y evaluar la situación de Pedro y Malena | 0 |
+| Justicia federal y fiscalía | La jueza incorpora el cuaderno, que incluye el dictado de Susana, y la piedra con su origen. Cita a los 180. La fiscalía pide el informe médico, notifica la imputación y tiene el pasaporte | Tramitar la causa y evaluar la situación de Pedro y Malena | 0 |
 | Prefectura | El superior recibe el arma y la credencial del oficial | Custodia del depósito a disposición del juzgado | 0 |
 | Policía y Gendarmería | Gendarmería llega con la jueza en dos camionetas | Sostienen el perímetro y las diligencias | 0 |
 | Prensa | Malena filma a la mujer de la playa y confirma ante la jueza que filmó la cadena entera. Reenvía el correo traducido de Gross-Rosen | Siguen circulando la nota y los testimonios | 0 |
@@ -46,18 +46,19 @@
 | Pedro Freire | Cuenta lo que vio y lo que sabían del turno, sostiene la espera y se guarda que oyó a Lucía dictar. Da la astilla sabiendo lo que consta en el juzgado. Duerme de corrido | Guardia cerrada antes de Los Tilos en cap-99 |
 | Lucía Etchart | Vuelve y busca la entrada de marzo; queda imputada, maneja pese al alta, dicta sobre Tomás y recibe la astilla anudada | Llega a cap-99 con el registro, la astilla y la causa abierta |
 | Malena Freire | Confirma los turnos, queda bajo evaluación y reenvía el correo traducido | Puente con Abigail en cap-99 |
-| Nadia | Reúne la Lista, entrega la piedra de su hermano, hace turnos y alcanza la mochila | Arco cerrado |
-| Susana | Toma la mano de su hija, hace turnos y ofrece la cama a Pedro | Arco cerrado |
+| Nadia | Reúne la Lista y registra con la hora lo que Susana oyó de 2003. Entrega el cuaderno y la piedra de su hermano, hace turnos y alcanza la mochila | Arco cerrado |
+| Susana | Dicta el fragmento en que oyó declarar a su hija. Le sostiene la mano, hace turnos en el hospital y le ofrece la cama a Pedro | Arco cerrado |
 | Ismael | Renuncia a la Comunidad y dicta pese a la objeción de su compañera | Arco cerrado |
 | Gastón | Entrega planilla y cronómetro; presta el auto con el magnetómetro | Arco cerrado |
 | El oficial del parte | Oye a Pedro, entrega arma y credencial y va solo a la camioneta | Arco cerrado en la escena |
 | Javier Freire | Pedro aguarda su palabra en la Lista; Javier está en el almuerzo del 11 | Los cien años y el nombre en cap-99 |
 | Rosa Benítez | El cuaderno vuelve por la copia y por el original; Rosa escribe y tapa el renglón | La entrada de marzo y el renglón de octubre llegan a cap-99 |
-| La jueza federal | Reconstruye la apertura y pone la causa en marcha desde el pabellón | Sigue la causa |
+| La jueza federal | Reconstruye la apertura e incorpora a la causa el cuaderno que recoge el dictado de Susana | Sigue la causa |
 
 ## Lo que el lector ya vio de la historia secreta
 
 - Los nombres oídos durante la cadena se dictan al volver. Dos personas que no se oyeron entre sí dicen «Weisz Ilma, Debrecen» con media hora de diferencia. La historiadora de Gross-Rosen confirma que los datos son compatibles con un subcampo de mujeres y sitúa la pérdida probable de la lista nominal en la evacuación de febrero de 1945.
+- Susana oyó a su hija de veintidós años en la sala con ventana al lago y el hombre de bigote. Dicta el fragmento sobre la confusión en los cuadernos de Raúl y haberlo visto tomar de noche. Nadia lo registra con la hora. La última visión de la mujer, al final de la ausencia, sigue reservada a Lucía.
 - Lucía dicta el registro del pedido de Tomás en 2026: sostener durante cuarenta y un minutos, con un costo que excede.
 - Pedro busca en los dictados la palabra con chasquidos de Javier. Al despertar, Lucía vuelve a la entrada del 28 de marzo en la copia de Rosa. Pedro alcanza a leer la fecha y la hora.
 - Pedro ubica por la carta la playa de enfrente, al pie del médano del este. Javier se dio vuelta en lo alto y recibió el farol abajo, en la orilla. Pedro señala la playa donde Javier levantó la astilla y se la entrega a Lucía al pie de la barranca.
@@ -113,34 +114,36 @@ Las voces de origen están en `biblia/personajes.md`. Las líneas anteriores sig
 
 - **Pedro (cap-38).** «—De guardia, señora.» / «—Vas al estesudeste —le dijo, pasado Comallo.» El parte y el rumbo en frases cortas.
 - **Lucía (cap-38).** «—Voy por la ruta.» / «—Lo mismo dijo la jueza en julio, del casco —dijo—. Ya van dos.» Conserva la sequedad y la ironía.
-- **Nadia (cap-38).** «—Doscientos once —dijo Nadia, y le alcanzó a la jueza el cuaderno abierto en la última hoja—. Sin repetir. Las cruces son los que dijeron dos o más.» / «—Esta no entró nunca en un acta —dijo—. Era de mi hermano.» Precisión del registro y del origen.
+- **Nadia (cap-38).** «—Doscientos once —dijo Nadia, y le alcanzó a la jueza el cuaderno abierto en la última hoja—. Sin repetir. Las cruces son los que dijeron dos o más personas.» / «—Esta no entró nunca en un acta —dijo—. Era de mi hermano.» Precisión del registro y del origen.
 - **Ismael (cap-38).** «—La Comunidad se terminó —dijo, a los que tenía cerca—. Lo que hay ahora es esto.» / «—Los estamos anotando —dijo Ismael, y le señaló el cuaderno de Nadia.» Baja el tono de predicador al dar por terminada la Comunidad.
 - **Mujer de Cosquín de la fila de Ismael (cap-38).** «—¿Y los Hermanos, Ismael?» / «—Los Hermanos no tenían nombre —dijo ella.»
 - **Mujer de la playa (cap-38).** «—Mirla Grünspan. Zawiercie.»
 - **Muchacho de Cosquín y señora de la otra punta (cap-38).** «Weisz Ilma, Debrecen».
-- **Susana (cap-38).** «—La de casa. La cama del cuarto de atrás está hecha.» / «—Va a querer que estés bañado.» Conserva su forma práctica de cuidar.
+- **Susana (cap-38).** «—La de casa. La cama del cuarto de atrás está hecha.» / «—Va a querer que estés bañado.» Conserva su forma práctica de cuidar. El dictado de 2003 aparece referido.
 - **Gastón (cap-38).** «—Por si acaso —había dicho Gastón al darle las llaves—. No lo prendas. O prendelo, total.» Conserva su manera de restar solemnidad al instrumental.
 - **Malena (cap-38).** «—Pedro —dijo Malena desde la pared.» / «—Sí —dijo Malena, y bajó el teléfono.» Réplicas breves ante la jueza.
 - **La jueza (cap-38).** «—Freire —dijo—. ¿Usted quién es acá?» / «—Lo de la doctora Etchart lo mando a la fiscalía.» Conserva la voz directa de cap-35.
 - **El médico joven (cap-38).** «—Todo normal —dijo—. Eso es lo que no le sé explicar a nadie. Y usted no duerme.»
 - **El prefecto de más grado (cap-38).** «—El arma, oficial. Y la credencial.»
+- El médico de guardia escribe «estupor». La médica de planta y la defensora tienen habla referida.
 
 ## Motivos
 
 | motivo | dónde apareció | estado |
 |---|---|---|
-| testigo | Los nombres y sus declarantes, la versión de Pedro, los 180 citados y la piedra con su origen | Se paga |
-| grabación | Malena desde la pared y Lucía dictando al teléfono | Se paga y sigue en cap-99 |
-| memoria | La palabra que Pedro espera, la fecha de marzo y el renglón de Rosa | Se carga |
+| testigo | Los nombres y sus declarantes, Susana al dictar 2003, la versión de Pedro, los 180 citados y la piedra con su origen | Se paga |
+| grabación | Malena desde la pared, el fragmento de 2003 que Susana oyó y Lucía dictando al teléfono | Se paga y sigue en cap-99 |
+| memoria | La declaración de 2003, la palabra que Pedro espera, la fecha de marzo y el renglón de Rosa | Se carga |
 | silencio | Lucía devuelve el sobre tras detenerse en marzo, Pedro se guarda que oyó el dictado y Rosa tapa el renglón | Elegido |
 | guardia | Marco del pabellón, silla del hospital, hora de siempre en el hotel, despertar del lunes | Se cierra |
-| relojes | Cronómetro sobre la planilla, teléfono al despertar Lucía, reloj de mesa a las ocho | Se gasta |
+| relojes | Hora anotada por Nadia, cronómetro sobre la planilla, teléfono al despertar Lucía, reloj de mesa a las ocho | Se gasta |
 | manos | Susana toma la de Lucía; llave en mano de Pedro; mano que no cierra sobre el volante; brazo izquierdo en el ripio; tela y renglón tapado | Decimocuarto capítulo seguido |
 | papeles | Cuaderno de Nadia, informe médico, alta, carta náutica, fotocopias y cuaderno azul | Se carga como registro |
 
 **Detalles de lugar ya usados**
 
-- **Pabellón.** El nombre antes del vaso de agua, las cruces en el cuaderno, la nieve fina, la olla fría junto a la parada y la faja con el sello partido en dos.
+- **Pabellón.** El nombre antes del vaso de agua, las cruces en el cuaderno, la túnica doblada sobre la colchoneta, el suero que baja de la viga, la nieve fina, la olla fría junto a la parada y la faja con el sello partido en dos.
+- **Sala de la comisión de 2003 (dictado).** Ventana al lago y hombre de bigote que escribe.
 - **Hospital.** Tercer piso con ventana a la calle, silla de acompañante, ascensor, cinta de la sonda y llave en el marco.
 - **Ruta.** Viento, Comallo, Jacobacci, pausas en la banquina, carta desplegada en la meseta y surtidor de Los Menucos.
 - **San Antonio Oeste.** Hotel sobre la bahía, pieza con dos camas, agua contra el muro.
@@ -155,7 +158,7 @@ Las voces de origen están en `biblia/personajes.md`. Las líneas anteriores sig
 | R-01 Lucía y Pedro | Él da el parte al despertar, se guarda que la oyó dictar en el hotel y le pone la astilla en la mano en la caleta | 0 |
 | R-02 Pedro y Malena | Ella lo llama antes de que responda y luego confirma los turnos. Le reenvía el correo traducido | 0 |
 | R-03 Pedro y Javier | Pedro busca su palabra en los dictados, señala desde la otra orilla la playa donde Javier levantó la astilla y almuerza con él el domingo 11 | 0 |
-| R-04 Lucía y Susana | Susana le sostiene la mano y la acompaña en el hospital | 0 (eco de cap-37) |
+| R-04 Lucía y Susana | Susana dicta lo que oyó de la declaración de su hija, le sostiene la mano y la acompaña en el hospital | 0 (eco de cap-37) |
 | R-05 Lucía y Kreimer | Cerrada | — |
 | R-06 Pedro y Olaciregui | Cerrada | — |
 | R-07 Lucía y Raúl | Cerrada; Gastón lleva el cronómetro | — |
@@ -165,7 +168,7 @@ Las voces de origen están en `biblia/personajes.md`. Las líneas anteriores sig
 | R-11 Lucía y Gastón | Eco del préstamo del auto, con el magnetómetro | 0 |
 | R-12 Pedro y Valeria | Cerrada | — |
 | R-13 Lucía y Dekker | Cerrada | — |
-| R-14 Lucía y Nadia | La Lista, la piedra, los turnos y la mochila | 0 (cierra) |
+| R-14 Lucía y Nadia | La Lista, la piedra, el dictado de Susana sobre 2003, los turnos y la mochila | 0 (cierra) |
 | R-15 Lucía e Ismael | Ismael acaba con la Comunidad y dicta para la Lista | 0 (cierra) |
 | R-16 Javier y Rosa (y Pedro) | Rosa tapa el renglón del almuerzo, P-097 | 0 |
 | R-17 Lucía e Ibarra | Cerrada | — |
@@ -176,13 +179,14 @@ Las voces de origen están en `biblia/personajes.md`. Las líneas anteriores sig
 
 ## Agencia
 
-Pedro empuja en el pabellón al identificar a quien abrió y agregar lo del turno. Hace la guardia del hospital, ubica el sitio en la caleta y decide entregar la astilla. En el hotel decide guardarse que oyó el dictado. Lucía pide las fotocopias, maneja, le cuenta a Pedro la imputación y dicta el registro. La espera del hospital baja la acción sin abrir una racha de capítulos reactivos.
+Pedro identifica a quien abrió y agrega lo del turno. Hace la guardia del hospital, ubica el sitio en la caleta y decide entregar la astilla. En el hotel se guarda que oyó el dictado. Lucía pide las fotocopias, maneja, le cuenta a Pedro la imputación y dicta el registro. Susana aporta su testimonio y Nadia lo registra y entrega el cuaderno. La espera del hospital baja la acción.
 
 ## Tema: hablar o callar
 
 - **Pedro** cuenta más de lo que le preguntan. Expone al oficial, compromete a los suyos y queda bajo evaluación. Luego se guarda que oyó el dictado de Lucía. Cuando entrega la astilla, sabe que deja desactualizado lo que consta en el juzgado.
 - **Malena** confirma que tenía los turnos y su situación queda bajo evaluación.
-- **Nadia** entrega el registro de nombres con sus declarantes y pone en la causa la piedra de su hermano.
+- **Susana** dicta la declaración en que su hija habló contra Raúl. Pone en el registro lo que oyó de una historia familiar que había guardado.
+- **Nadia** registra el fragmento de Susana con la hora y entrega el cuaderno junto con la piedra de su hermano.
 - **Ismael** declara disuelta la Comunidad y responde a la objeción de su compañera con el dictado.
 - **Lucía** reserva qué buscaba en la entrada de marzo, le cuenta a Pedro la imputación y el destino del pasaporte y dicta sobre Tomás de noche.
 - **Rosa** registra y cubre lo escrito con la mano.
@@ -211,7 +215,7 @@ Pedro empuja en el pabellón al identificar a quien abrió y agregar lo del turn
 | Ibarra y Funes | cap-34 |
 | Casco o núcleo | cap-38, pabellón al alba |
 | Astilla y pañuelo de Javier | cap-38, en manos de Lucía en la caleta |
-| Piedra de Julián y cuaderno de Nadia | cap-38, incorporados a la causa |
+| Piedra de Julián y cuaderno de Nadia | cap-38, incorporados a la causa. El cuaderno incluye el fragmento de 2003 que dictó Susana |
 | Planilla de Gastón y cronómetro de Raúl | cap-38, Gastón los lleva a la jueza |
 | Faja | cap-38, partida a los pies de Pedro |
 | Fotocopias de Rosa, sobre y mochila | cap-38, hospital |
@@ -237,10 +241,11 @@ Capítulos desde el último respiro: 0. La ruta y la caleta dan el respiro antes
 2. **Las dos orillas.** Pedro señala desde el pie de la barranca la playa al otro lado de la boca. Javier se dio vuelta en lo alto del médano del este y recibió el farol abajo, en la orilla. La entrega de la astilla ocurre del lado de Pedro y Lucía.
 3. **Alba y hospital.** Los 211 son los ya dictados al entregar el cuaderno. La jueza lo incorpora a la causa y cita a los 180 como testigos. Nadia identifica la piedra por su hermano. El 30 Nadia trae la mochila desde el pasillo. Las referencias al cuaderno incorporado como testimonio, a Funes en el relato de la entrega y al cambio de turno con Susana proceden de versiones anteriores.
 4. **Los Tilos y el epílogo.** Cap-38 muestra el almuerzo y el gesto de Rosa al tapar el renglón. Su contenido se lee en cap-99. Las dos anclas de P-097 siguen literales. La apertura de cap-38 entra con el dictado de la mujer de la playa.
+5. **El testimonio de 2003.** H-09 en la foto de cap-99 da el hilo por cerrado en cap-37. El cierre se mantiene y tiene un eco en cap-38: Susana dicta el fragmento que oyó y el cuaderno de Nadia lo lleva a la causa. La última visión de la mujer pertenece solo a Lucía.
 
 ## Para el próximo capítulo
 
 - Lucía llega a cap-99 con la causa abierta, el pasaporte en poder de la fiscalía y la astilla en el pañuelo anudado. La audiencia del pedido estadounidense está suspendida. El destino del núcleo queda abierto.
 - El lector vio que Lucía buscó «28/3, 03.40» el 30 de septiembre. El sentido de esa fecha y el contenido del renglón del domingo 11 quedan para el epílogo.
-- El registro que Pedro oyó fue el de Tomás. Malena tiene el correo traducido de Gross-Rosen; el cuaderno de Nadia y la piedra están en la causa.
+- En el hotel Pedro oyó el registro de Tomás. Malena tiene el correo traducido de Gross-Rosen. El cuaderno que incluye el dictado de Susana y la piedra de Julián están en la causa.
 - La tela bajo la mano, el renglón tapado y los loros sobre la restinga ya tuvieron su escena. Cap-99 abre con el documento de Windhoek.

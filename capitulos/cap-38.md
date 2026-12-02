@@ -22,7 +22,7 @@ Ismael despertó sentado en su colchoneta, a la cabeza de la fila. Se sacó la c
 
 Ismael le hizo una seña a Nadia y dictó los suyos. Dos ya tenían cruz. La mujer de Cosquín lo oyó dictar hasta el último y volvió a su lugar.
 
-Susana despertó antes que su hija. Se sentó en la colchoneta, buscó la mano de Lucía y no se la soltó más. Lucía seguía sentada junto al casco, con los ojos abiertos y la otra mano en la falda, y el suero bajaba de la viga hasta el brazo.
+Susana despertó antes que su hija. Le dictó a Nadia lo primero que había oído: una sala con ventana al lago, un hombre de bigote que escribía, y su hija a los veintidós diciendo «confusión» y «de noche». Nadia lo anotó con la hora. Después Susana se sentó en la colchoneta, buscó la mano de Lucía y no se la soltó más. Lucía seguía sentada junto al casco, con los ojos abiertos y la otra mano en la falda, y el suero bajaba de la viga hasta el brazo.
 
 Aclaró tarde, con nieve fina. La luz entró gris por la puerta y le dio a Pedro en la espalda. En las colchonetas, varios seguían sin parpadear. En la vereda, la olla de Facundo estaba vacía y fría junto a la parada. Llegaron dos camionetas de Gendarmería y estacionaron entre las cámaras. De la segunda bajó la jueza, con un abrigo de viaje y una carpeta. La seguían el secretario y un prefecto de más grado que los tres de la guardia.
 
