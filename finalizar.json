@@ -482,10 +482,10 @@
     "estado": "hecho (informes/fase-6-postbeta.md)"
   },
   "gamma": {
-    "pruebas": "en curso",
+    "pruebas": "hecho (commit 7f99681; 39 capítulos, epígrafes, nota, personajes; 0 siembras perdidas)",
     "personajes_contratapa": "hecho",
     "nota_del_autor": "hecho",
-    "lecturas": "pendiente",
+    "lecturas": "en curso (.trabajo/fin/lecturas-gamma.sh)",
     "compilar": "pendiente",
     "tag": "pendiente",
     "informe_final": "pendiente",
