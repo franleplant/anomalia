@@ -179,7 +179,7 @@
     "base": 25,
     "nueva": 26,
     "ganador": 31,
-    "final": 33,
+    "final": 38,
     "nota": ""
    },
    "cap-27": {
@@ -386,7 +386,7 @@
     "v1": 31,
     "modo1": 3,
     "paso": "hecho",
-    "final": 33
+    "final": 38
    },
    "cap-27": {
     "tipo": "trama",
