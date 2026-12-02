@@ -14,13 +14,9 @@ Ismael despertó sentado en su colchoneta, a la cabeza de la fila. Se sacó la c
 
 —La Comunidad se terminó —dijo, a los que tenía cerca—. Lo que hay ahora es esto.
 
-Una mujer de Cosquín, de su fila, se le acercó de rodillas.
+—¿Y los Hermanos, Ismael? —le preguntó una mujer de Cosquín, de su fila, que se le había acercado de rodillas.
 
-—¿Y los Hermanos, Ismael?
-
-Le señaló el cuaderno de Nadia.
-
-—Los estamos anotando.
+—Los estamos anotando —dijo Ismael, y le señaló el cuaderno de Nadia.
 
 —Los Hermanos no tenían nombre —dijo ella.
 
@@ -30,17 +26,15 @@ Susana despertó antes que su hija. Se sentó en la colchoneta, buscó la mano d
 
 Aclaró tarde, con nieve fina. La luz entró gris por la puerta y le dio a Pedro en la espalda. En las colchonetas, varios seguían sin parpadear. En la vereda, la olla de Facundo estaba vacía y fría junto a la parada. Llegaron dos camionetas de Gendarmería y estacionaron entre las cámaras. De la segunda bajó la jueza, con un abrigo de viaje y una carpeta. La seguían el secretario y un prefecto de más grado que los tres de la guardia.
 
-La jueza cruzó el portón abierto y se paró delante de Pedro. Miró la faja del juzgado, partida en el piso a los pies de él, con el sello en dos mitades, y lo miró a él.
+La jueza cruzó el portón abierto y se paró delante de Pedro. Miró la faja del juzgado, partida en el piso a los pies de él, con el sello en dos mitades.
 
 —Freire —dijo—. ¿Usted quién es acá?
 
 —De guardia, señora.
 
-La jueza le pidió la planilla a Gastón. Gastón se la trajo con el cronómetro abierto encima. Ella le preguntó a Malena si había filmado, y Malena dijo que la cadena, desde la pared, entera.
+La jueza le pidió la planilla a Gastón. Gastón se la trajo con el cronómetro abierto encima. Ella le preguntó a Malena si había filmado, y Malena dijo que la cadena, desde la pared, entera. El de anteojos estaba a dos metros, entre los otros dos prefectos, con los brazos al costado del cuerpo.
 
 —La puerta no está filmada —le dijo a Pedro—. Por radio me dieron una versión. Quiero la de alguien que estaba. ¿Quién abrió?
-
-El de anteojos estaba a dos metros, entre los otros dos prefectos, con los brazos al costado del cuerpo.
 
 —Esto no es una declaración —dijo la jueza—. No le tomo juramento. Si no quiere contestar, no conteste.
 
@@ -50,13 +44,9 @@ El de anteojos estaba a dos metros, entre los otros dos prefectos, con los brazo
 
 —La abrió él —dijo Pedro—. Nadie se lo pidió.
 
-El secretario escribió.
+—Sabíamos que esta noche estaba él —dijo Pedro, mientras el secretario escribía.
 
-—Sabíamos que esta noche estaba él —dijo Pedro.
-
-La jueza se dio vuelta hacia la pared.
-
-—¿Usted tenía los turnos?
+—¿Usted tenía los turnos? —le preguntó la jueza a Malena, vuelta hacia la pared.
 
 —Sí —dijo Malena, y bajó el teléfono.
 
@@ -68,9 +58,7 @@ El de anteojos se desabrochó la funda. El prefecto de más grado estiró la man
 
 El oficial le dio el arma con la culata para adelante y la credencial encima. El otro las guardó y le indicó la camioneta. El muchacho fue solo.
 
-Nadia se levantó del piso y le alcanzó a la jueza el cuaderno abierto en la última hoja.
-
-—Doscientos once —dijo—. Sin repetir. Las cruces son los que dijeron dos o más.
+—Doscientos once —dijo Nadia, y le alcanzó a la jueza el cuaderno abierto en la última hoja—. Sin repetir. Las cruces son los que dijeron dos o más.
 
 La jueza leyó el primer renglón de la primera hoja moviendo los labios. Las demás las pasó de corrido. Nadia sacó de la mochila una bolsa de plástico con una piedra chica, gris, y la puso encima del cuaderno.
 
@@ -114,13 +102,9 @@ Pedro miró la hora en el teléfono antes de levantarse.
 
 —30 de septiembre —dijo—. Once y diez. Diez días y once horas.
 
-Ella tardó en mover la boca, por la sonda.
+—Nadia —dijo ella al rato, con una voz que la sonda hacía raspar—. La mochila.
 
-—Nadia —dijo, con una voz que raspaba—. La mochila.
-
-Nadia estaba en el pasillo. Entró con la mochila de Lucía, la abrió sobre la cama y Lucía señaló adentro. Nadia sacó el sobre de papel madera con las fotocopias del cuaderno de Rosa, que ella les había dado en mayo. Lucía las fue pasando sobre la sábana hasta marzo. Se detuvo en una. Desde la silla, Pedro alcanzó a leer la fecha y la hora en la letra redonda de Rosa: «28/3, 03.40».
-
-Lucía la miró, volvió a meter las hojas en el sobre y se lo devolvió a Nadia.
+Nadia estaba en el pasillo. Entró con la mochila de Lucía, la abrió sobre la cama y Lucía señaló adentro. Nadia sacó el sobre de papel madera con las fotocopias del cuaderno de Rosa, que ella les había dado en mayo. Lucía las fue pasando sobre la sábana hasta marzo. Se detuvo en una. Desde la silla, Pedro alcanzó a leer la fecha y la hora en la letra redonda de Rosa: «28/3, 03.40». Lucía volvió a meter las hojas en el sobre y se lo devolvió a Nadia.
 
 Pedro no le preguntó qué buscaba. Fue a llamar al médico.
 
@@ -154,8 +138,6 @@ En la radio dijeron que la audiencia por el pedido de Estados Unidos quedaba sus
 
 —Lo mismo dijo la jueza en julio, del casco —dijo—. Ya van dos.
 
-Pedro dobló la carta por un pliegue y la volvió a abrir.
-
 Cargaron nafta en Los Menucos. Al lado del surtidor, Pedro leyó en voz alta un correo que Malena le había reenviado, traducido. Era de una historiadora del museo de Gross-Rosen, en Polonia, que había recibido las actas de la Lista.
 
 > Los pueblos, las edades y los transportes son compatibles con lo documentado para un subcampo de mujeres. De ese subcampo no se conserva ninguna lista nominal: lo más probable es que se perdiera en la evacuación de febrero de 1945.
@@ -170,21 +152,21 @@ Pedro se despertó a la hora de siempre, de noche cerrada. Afuera, el agua de la
 
 —Tomás Yáñez, 2026. Pedido: sostener. Duración del pedido: cuarenta y un minutos. Costo: excede.
 
-Calló. Se oyó el ruido del teléfono sobre la mesa de luz, y la respiración de ella, que tardó mucho en volverse la de alguien dormido. Pedro siguió con los ojos abiertos hasta que la ventana se puso gris. La Custodia había llegado a la casa de Tomás por lo que ella le contó a Gastón y Gastón le escribió a él, al teléfono que le leían. A la mañana no le dijo que la había oído, y eso tampoco.
+Calló. Se oyó el ruido del teléfono sobre la mesa de luz, y la respiración de ella, que tardó mucho en volverse la de alguien dormido. Pedro siguió con los ojos abiertos hasta que la ventana se puso gris. A la mañana no le dijo que la había oído.
 
 A la caleta llegaron por el desvío de ripio, a media mañana del domingo. Lucía estacionó arriba de la barranca, donde terminaba la huella. Había un cartel de área protegida, con la pintura comida por la sal, y nadie. En el acantilado, los agujeros de los loros estaban llenos. Entraban y salían en bandadas cortas, a los gritos.
 
 Bajaron por el ripio. Lucía se agarraba de él en los tramos sueltos; él le daba el brazo izquierdo. Abajo, la marea se iba rápido y dejaba la restinga al aire.
 
-Marca no había. Pedro ubicó el lugar por la carta y por el médano del este. Ahí había estado parado un centinela de dieciocho años, de espaldas al mar y con un farol en la mano, la noche en que se dio vuelta.
+Marca no había. Pedro ubicó el lugar por la carta: la playa del otro lado de la boca, al pie del médano del este. En lo alto de ese médano se había dado vuelta una noche un centinela de dieciocho años. Abajo, en la orilla, le habían puesto un farol en la mano.
 
 —¿Por qué acá? —preguntó Lucía.
 
-—Porque acá la levantó él.
+—Porque ahí enfrente la levantó él.
 
-Sacó del bolsillo de la campera el pañuelo de su padre, anudado, con la astilla adentro. Lucía no lo agarró.
+Sacó del bolsillo de la campera el pañuelo de su padre, anudado, con la astilla adentro, y se lo ofreció.
 
-—Está declarada —dijo—. A nombre de tu papá.
+—Está declarada —dijo Lucía, sin agarrarlo—. A nombre de tu papá.
 
 —En poder de la familia.
 

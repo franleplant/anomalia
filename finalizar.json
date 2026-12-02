@@ -274,7 +274,7 @@
    },
    "cap-38": {
     "parte": "parte-5",
-    "paso": "correcciones",
+    "paso": "hecho",
     "base": 22,
     "nueva": 23,
     "ganador": 28,
@@ -462,7 +462,8 @@
     "base": 27,
     "v1": 28,
     "modo1": 3,
-    "paso": "escritor"
+    "paso": "hecho",
+    "final": 30
    },
    "cap-99": {
     "tipo": "trama",
