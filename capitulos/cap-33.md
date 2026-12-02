@@ -12,13 +12,13 @@ Los dos del malacate habían saltado de la barcaza y salían del agua por las pi
 
 Arriba se calló el generador. Los reflectores del poste se apagaron con él, y la playa quedó a la luz de las velas y de las linternas de cabeza. Sobre lo hondo, la lancha del americano seguía con el motor en marcha.
 
-Malena estaba en el borde del bosque, con el teléfono alzado hacia su padre, igual que cuando él había entrado al agua. En las puntas de la línea, los peregrinos tenían las velas a la altura del pecho, y la cera les corría por los dedos sin que la sacudieran. Lucía le siguió a Malena el vapor de la boca: salía una nube, y la siguiente tardaba lo que no tarda nadie en respirar. Lucía fue hasta Malena.
+Malena estaba en el borde del bosque, con el teléfono alzado hacia su padre, igual que cuando él había entrado al agua. En las puntas de la línea, los peregrinos tenían las velas a la altura del pecho, y la cera les corría por los dedos sin que la sacudieran. Lucía le siguió a Malena el vapor de la boca: salía una nube, y la siguiente tardaba lo que no tarda nadie en respirar. Fue hasta ella.
 
 —Fijate la hora en el teléfono.
 
 —Perdí cuatro minutos —dijo Malena, con el teléfono bajo.
 
-—Filmalo de costado. Y no lo mirés a él: mirá la pantalla.
+—Filmalo de costado. Y no lo mires a él: mirá la pantalla.
 
 Malena se corrió un paso y giró el teléfono. Lucía bajó hasta la orilla y se puso de espaldas al casco.
 
@@ -38,9 +38,7 @@ La segunda lancha, la de Wade Meridian, se había arrimado, y la nieta de Pfiste
 
 —Si se va al fondo, *my people* lo sacan en semanas —decía Caroline encima de él—, y lo llevamos a Huntsville.
 
-Lucía conocía la voz de Olaciregui. Era pareja y educada, y bajaba al final. En la cascada, con la palma sobre el casco, la había oído decir «Ya está» desde la boca de un oficial joven de solapas anchas, al que no le había visto la cara. Le miró las solapas del abrigo. Hundido en el Brazo o dormido en Alabama con la chica de los nombres adentro: para él daba lo mismo, mientras no lo mirara nadie.
-
-Las tres voces se pisaban, y Lucía las dejó pisarse. Desde 2003 quería el nombre de su padre limpio, sin escándalo.
+Las tres voces se pisaban. Lucía conocía la de Olaciregui. Era pareja y educada, y bajaba al final. En la cascada, con la palma sobre el casco, la había oído decir «Ya está» desde la boca de un oficial joven de solapas anchas, al que no le había visto la cara. Le miró las solapas del abrigo. Hundido en el Brazo o dormido en Alabama con la chica de los nombres adentro: para él daba lo mismo, mientras no lo mirara nadie.
 
 —No —le dijo a Olaciregui.
 
@@ -52,7 +50,7 @@ Detrás de Lucía el agua hizo un ruido chico. Pedro había cambiado el peso de 
 
 Nadia, Gastón, Dekker y Facundo habían llegado a la orilla con las mantas. La teniente Medina venía detrás, con la linterna roja apuntada al suelo.
 
-—Lo sostenemos entre todos hasta que sea de día —dijo Lucía—. Diez minutos por mano. Es lo que aguanta el cuerpo en el agua; después las piernas no responden. El que entra apoya la palma entera al lado de la del otro y pide lo mismo. El que está no suelta: deja de pedir, y suelta cuando se lo dicen. Al que sale lo sacan entre dos, le separan la mano y lo acuestan junto al fuego.
+—Lo sostenemos entre todos hasta que sea de día —dijo Lucía—. Diez minutos por mano. Es lo que aguanta el cuerpo en el agua. El que entra apoya la palma entera al lado de la del otro y pide lo mismo, antes de que el otro suelte.
 
 —¿Y cuánto se va? —preguntó Nadia.
 
@@ -66,7 +64,7 @@ Nadia, Gastón, Dekker y Facundo habían llegado a la orilla con las mantas. La 
 
 —Así me quedo sin gente antes del alba.
 
-—Suero a cada uno —dijo Nadia—. Y abajo de cada uno, cartón.
+—Suero a cada uno, calentado a cuarenta —dijo Nadia—. Y abajo de cada uno, cartón.
 
 —¿Cómo se pide lo mismo? —preguntó Dekker.
 
@@ -84,9 +82,9 @@ Los contratados estaban sentados contra la ladera con los cascos amarillos sobre
 
 —¿Y por qué no llevamos ahí a los que vuelvan? —dijo Gastón—. En la playa del costado no hay ladera, y el agua está más mansa.
 
-—Para llegar hay que pasar por abajo de las cargas. Acá los tenemos al lado del fuego y de la mano que está en el casco. Si la ladera cae, lo único que los cubre es esa mano —dijo, y levantó el lápiz hacia la orilla, donde estaba Olaciregui—. Y él, mientras esté parado ahí.
+—Para llegar hay que pasar por abajo de las cargas. Acá los tenemos al lado del fuego y de la mano que está en el casco. Si la ladera cae, lo único que los cubre es esa mano —dijo, y levantó el lápiz hacia la orilla, donde estaba Olaciregui—. Y él, mientras esté parado ahí. La lancha de Tomás no se toca: es lo único que llega por agua al teléfono del vecino.
 
-La lancha de Tomás quedó guardada: era lo único que llegaba por agua al teléfono del vecino. La teniente Medina apagó la linterna roja.
+La teniente Medina apagó la linterna roja.
 
 —Las cargas quedaron solas —dijo—. El de los guantes está abajo, con el jefe. Subo a la boca con dos y me quedo arriba.
 
@@ -94,7 +92,7 @@ La lancha de Tomás quedó guardada: era lo único que llegaba por agua al telé
 
 La teniente eligió a dos peregrinos con el dedo y salió hacia los tablones. Lucía levantó la voz hacia el bosque hasta que la oyeron las últimas velas.
 
-—¡Ustedes, mírenlo! ¡Que no se duerma! —Y a los que tenía cerca—: Ustedes no. El que trabaja, de espaldas.
+—¡Ustedes, mírenlo! ¡Que no se duerma! —gritó, y a los que tenía cerca les dijo—: Ustedes no. El que trabaja, de espaldas.
 
 Lo gritó otra vez, y otra, hasta que Ismael lo repitió para los suyos.
 
@@ -142,11 +140,11 @@ Una muchacha rapada, con un cartón colgado del cuello, dice nombres en voz baja
 
 * * *
 
-Le temblaba la mandíbula, y el temblor le llegaba a los dientes en golpes que no podía parar. Estaba acostada de costado sobre un cartón, envuelta en una manta plateada que crujía a cada golpe, con un fuego a un paso de las rodillas.
+Le temblaba la mandíbula, y el temblor le llegaba a los dientes en golpes que no podía parar. Estaba acostada de costado sobre un cartón, envuelta en una manta plateada que crujía a cada golpe, con un fuego a dos pasos del pecho.
 
 —La planilla —dijo.
 
-Nadia le tenía la muñeca entre dos dedos. Detrás de ella, una bolsa de suero colgaba de la pala de un remo clavado entre las piedras, envuelta en un gorro de lana.
+Nadia le tenía la muñeca entre dos dedos. Detrás de ella, una bolsa de suero colgaba de la pala de un remo clavado entre las piedras, envuelta en un gorro de lana. Las de reserva estaban en una olla con agua, al borde del fuego.
 
 —Primero algo caliente —dijo Nadia.
 
@@ -158,7 +156,7 @@ Gastón se arrodilló del otro lado del fuego y se la puso delante de la cara, p
 
 La letra de Gastón llenaba la hoja desde el último renglón de ella. Era chica y derecha, con la hora de cada entrada hasta el segundo, como se anota una estación. Al lado de su nombre, en la columna de la derecha, estaba lo que había tardado en volver. En los renglones de abajo, la columna seguía en blanco. Su propia salida estaba en esa letra: «22.34.20 L. E. sale. O. D. entra».
 
-«22.30 3 linternas al vecino. ¿Llamó?»
+«22.30 3 linternas al vecino. ¿Llamó?».
 
 —¿Llamó?
 
@@ -200,6 +198,8 @@ Los demás que habían vuelto contaban otra cosa, todos la misma: una chica sin 
 
 Se echó la manta sobre los hombros. Las rodillas tardaron en sostenerla. Desde una piedra dentro del radio, de espaldas al casco y con la planilla sobre las piernas, volvió a dar los turnos en voz alta. Uno por uno, hasta que cada uno le contestó. Escribió la hora de un cambio y se le fue lo que venía después. Cuando volvió a la hoja, la de Cosquín le estaba diciendo algo desde el fuego, y por cómo lo decía no era la primera vez.
 
+Un empujón al que sostenía alcanzaba para cortarle el pedido, y nadie lo había dado. Malena seguía filmando desde el borde del bosque: Wade necesitaba un accidente de obra, y un peregrino golpeado delante de ese teléfono era otra causa. Los custodios tenían las armas bajas y esperaban al frío, que el relevo se rompiera solo antes del alba.
+
 La lancha de Caroline había varado de proa en el canto rodado, fuera de la piedra blanca. Caroline bajó y cruzó la franja hasta el agua, con el americano detrás. En la orilla se sacó el guante de la mano derecha. Entró al lago hasta la cintura con el abrigo puesto y apoyó la palma desnuda en el casco, del otro lado del peregrino de barba que tenía el turno.
 
 —*I’m taking it* —dijo.
@@ -218,11 +218,11 @@ Pedro estiró la mano derecha hacia el mate que le ofrecía la de Cosquín y no 
 
 Funes bajó del borde del bosque con la mochila a la espalda y el arma colgada, y se metió en el lago con las botas puestas. Llegó por detrás de Nadia, que terminaba su turno.
 
-—Funes —dijo Lucía.
+—¡Nadia, no sueltes! —gritó Lucía.
 
 —Lo que vio el pibe lo veo yo —dijo Funes.
 
-El peregrino que entraba apoyó la palma y pidió. Nadia soltó, y en ese instante Funes le agarró la muñeca mojada con la mano desnuda. Quedaron los dos de pie en el agua, sin temblar. Los sacaron entre cuatro y les separaron las manos en la orilla. Al acostarlo, a Funes se le abrió la campera. En el bolsillo de adentro tenía la piedra de Julián, apretada contra las costillas. El arma no la había tocado.
+El peregrino que entraba apoyó la palma y pidió. Funes le agarró a Nadia la muñeca mojada con la mano desnuda, y en ese instante ella dejó de pedir y soltó. Quedaron los dos de pie en el agua, sin temblar. Los sacaron entre cuatro y les separaron las manos en la orilla. Al acostarlo, a Funes se le abrió la campera. En el bolsillo de adentro tenía la piedra de Julián, apretada contra las costillas. El arma no la había tocado.
 
 —Osvaldo —dijo Olaciregui, sin levantar la voz, cuando Kreimer se levantó de al lado con el portafolios cerrado—. La lapicera.
 
@@ -238,23 +238,23 @@ Funes y Nadia volvieron a la par. Funes se tocó el bolsillo, oyó a Nadia decir
 
 * * *
 
-Después de la lancha de Wade, la noche se volvió turnos. Cada uno que salía volvía antes que el anterior, y cada vez costaba más encontrar quién entrara. Lucía tenía que pedir cada turno con nombre y apellido, y repetirlo.
+Cada uno que salía volvía antes que el anterior, y cada vez costaba más encontrar quién entrara. Lucía tenía que pedir cada turno con nombre y apellido, y repetirlo.
 
 Ismael entró a su turno con la campera de jean sobre la túnica. Avanzó hasta el peregrino que sostenía, con el agua a la cintura, y le acercó al casco dos dedos.
 
 —La palma entera —le dijo Lucía desde su piedra.
 
-Ismael miró los dos dedos y abrió la mano. Por primera vez desde que Lucía lo conocía, estuvo callado un turno entero. Malena se metió al agua con el teléfono guardado adentro del buzo y apoyó la palma al lado de la de él, con la cara hacia la playa. En la orilla, Olaciregui le dio la espalda al de los guantes. Lucía lo vio de costado, desde su piedra, y volvió a la planilla.
+Ismael miró los dos dedos y abrió la mano. Estuvo callado el turno entero. Malena se metió al agua con el teléfono guardado adentro del buzo y apoyó la palma al lado de la de él, con la cara hacia la playa. En la orilla, Olaciregui le dio la espalda al de los guantes. Lucía lo vio de costado, desde su piedra, y volvió a la planilla.
 
 «02.05 Malena».
 
 —Ya —dijo Malena.
 
-Olaciregui estaba en el agua. Había bajado de la orilla mientras Malena entraba, y nadie lo había parado. Estaba a la espalda de Ismael, con el agua a las rodillas y la mano desnuda abierta a la altura de la muñeca del otro. Miraba la chapa donde un oficial joven había apoyado la palma en el ochenta y cuatro, antes de decir «Ya está». Ismael soltó, y Olaciregui le agarró la muñeca mojada.
+Olaciregui estaba en el agua. Había bajado de la orilla mientras Malena entraba, y nadie lo había parado. Estaba a la espalda de Ismael, con el agua a las rodillas y la mano desnuda abierta a la altura de la muñeca del otro. Miraba la chapa donde un oficial joven había apoyado la palma en el ochenta y cuatro, antes de decir «Ya está». Olaciregui le agarró la muñeca mojada, y en ese instante Ismael soltó.
 
 Dos peregrinos entraron por Ismael, le abrieron a Olaciregui los dedos uno por uno y se llevaron a Ismael en andas. Olaciregui siguió en el agua, con la mano cerrada.
 
-El seguro estaba ido. Recién entonces Lucía entendió la mirada al de los guantes: Olaciregui se había sacado de la orilla para que la orden la diera el jefe en el lugar, y no él delante de trescientos y del teléfono de Malena. A pie, por abajo de la ladera, ella ya no llegaba a cruzar a nadie antes de que alguien subiera a la boca.
+El seguro estaba ido. Recién ahora le leía la espalda que él le había dado al de los guantes: la orilla quedaba para Ibarra, y lo de arriba también. A pie, por abajo de la ladera, ella ya no llegaba a cruzar a nadie antes de que alguien subiera a la boca.
 
 —¡A la lancha! —gritó Lucía—. ¡Los que están del lado de la ladera, primero! ¡A la lancha!
 
