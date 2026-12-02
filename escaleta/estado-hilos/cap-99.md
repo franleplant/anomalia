@@ -1,13 +1,13 @@
 # Estado de los hilos después de cap-99
 
-*Cien años*, epílogo. Recierre sobre el texto canónico, idéntico a `borradores/epilogo/cap-99-v27.md`. Abigail es el punto de vista de la primera escena, en la galería de su abuela a las tres de la tarde de noviembre de 2026. Keetmanshoop y el día exacto los fija la ficha. Lucía lleva la segunda escena, en Los Tilos, el martes 2 de marzo de 2027. Abigail llega a las 16.45 y Rosa fecha el nombre a las 17.20.
+*Cien años*, epílogo. Recierre gamma sobre `capitulos/cap-99.md`. Abigail es el punto de vista de la primera escena, en la galería de su abuela a las tres de la tarde de noviembre de 2026. Keetmanshoop y el día exacto los fija la ficha. Lucía lleva la segunda escena, en Los Tilos, el martes 2 de marzo de 2027. Abigail llega a las 16.45 y Rosa fecha el nombre a las 17.20.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
 | H-01 El objeto y sus reglas | La astilla sigue tibia dentro del pañuelo anudado, en el bolsillo de Lucía. La mano queda sobre la tela. Cero contacto de piel, uso o tiempo perdido. Abigail copia en su correo «fuera de la Anomalía, se duerme», la línea de la planilla recogida en la resolución | 0 (cierre) |
-| H-02 La bitácora | Investigación cerrada, sin mención nueva | 3 |
+| H-02 La bitácora | Investigación cerrada. Lucía usa el reconocimiento de la bahía por el pasajero para juntar lo de Vogel en octubre | 0 (eco) |
 | H-03 El topo | Cerrado | — |
 | H-04 La galería y Tomás | El registro de Tomás quedó dictado en cap-38. La excavación sigue aplazada por la crecida | 1 |
 | H-05 La Custodia y la extracción | La operación terminó con las detenciones. Sigue la atribución que Pedro se guardó en cap-38 | 3 (sin acción nueva, cierre) |
@@ -19,7 +19,7 @@
 | H-11 La Anomalía | Abigail cita la caída local del campo del 23 de julio y la resolución de la jueza. El lóbulo africano queda como en cap-37 | 0 (eco) |
 | H-12 Hanna y los nombres | Cerrado en cap-38. Los 211 nombres entraron en la causa con el cuaderno de Nadia. El epígrafe de cap-99 confirma el registro | — |
 | H-13 La ley | Lucía puede viajar dentro del país y sigue impedida de salir. La causa queda abierta. El destino del núcleo sigue en suspenso desde cap-38 | 0 |
-| H-14 La mujer de la bahía | Se paga RV-11. Javier dice el nombre que guarda la familia de Abigail. Abigail escribe el nombre y Rosa lo fecha. Lucía identifica al chico como Vogel y atribuye el recuerdo a su contacto con el casco en Silesia. La pregunta por la cara queda abierta | 0 (cierre) |
+| H-14 La mujer de la bahía | Se paga RV-11. Javier dice el nombre que guarda la familia de Abigail. Abigail escribe el nombre y Rosa lo fecha. Lucía comparte su deducción de octubre: el chico era Vogel y el recuerdo era de él de adulto, el oficial de las SS que tocó el casco en Silesia. La pregunta por la cara queda abierta | 0 (cierre) |
 | H-15 La guardia | Cerrado en cap-38. En el cumpleaños Javier dice «Sin novedad, señor» y sigue con la cabeza al enfermero hasta la puerta | 0 (eco) |
 | H-16 Los epígrafes | Cierra el registro de la sesión de septiembre en el epígrafe de cap-99. En página, el registro de Lucía recoge «26°38′S 15°09′E. 1906. Un nombre» | 0 (cierre) |
 
@@ -44,7 +44,7 @@
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Lucía Etchart | Le contó a Malena en el hospital que había oído a la mujer. En Los Tilos acerca la llamada a Javier y dice lo que oyó en septiembre y lo que sabe de Vogel desde octubre. Reconoce en inglés que sabía del correo de noviembre. Guarda silencio ante la pregunta por la cara, con el pañuelo anudado todavía en el bolsillo | Cuenta en la sala lo que antes había confiado solo en parte a Malena. Cierra el testimonio de la sesión de septiembre. La última imagen deja pendiente su decisión sobre la astilla |
+| Lucía Etchart | Le contó a Malena en el hospital que había oído a la mujer. En Los Tilos acerca la llamada a Javier y dice lo que oyó en septiembre y lo que juntó en octubre sobre Vogel. Reconoce en inglés que sabía del correo de noviembre. Guarda silencio ante la pregunta por la cara, con el pañuelo anudado todavía en el bolsillo | Cuenta en la sala lo que antes había confiado solo en parte a Malena. Cierra el testimonio de la sesión de septiembre. La última imagen deja pendiente su decisión sobre la astilla |
 | Pedro Freire | Paga febrero de pie, lee el recibo y sopla la vela de Javier. Asiente a Rosa y le pide el cuaderno. Al final está pendiente de Lucía | Cierre de su responsabilidad por el padre y de su decisión sobre el cuaderno |
 | Javier Freire | Cumple cien años, llama cabo a Pedro y dice el nombre al oír los chasquidos de la llamada. Al final mira la puerta por donde salió el enfermero | Cierre como testigo |
 | Rosa Benítez | Trae el cuaderno de 2026 con permiso de Pedro, presta la birome, reconoce lo que dice Javier y fecha el nombre | Cierre de R-16 y del registro que abrió en cap-02 |
@@ -58,7 +58,7 @@
 
 - En 1906 sacaron a la mujer de la isla para trabajar en la casa de un oficial alemán frente a la bahía. Cuidaba al chico de la casa. La devolvieron a la isla y murió allí. La hermana menor sobrevivió y transmitió lo ocurrido. Una mujer de cada generación guardó el nombre.
 - La palabra de Javier es ese nombre. Rosa ya había anotado la repetición y cómo sonaba el llamado el 28 de marzo de 2026 a las 03.40. La abuela lo reconoce por teléfono y Abigail lo escribe en el cuaderno de Los Tilos. La narración describe dos signos y deja el nombre fuera de página.
-- Lucía ubica la casa en Lüderitzbucht e identifica a Vogel como el chico que llamaba a la mujer. La edad del memo sitúa al chico hacia 1906. La abuela da 1906 como el año en que sacaron a la mujer de la isla. Lucía dice que el recuerdo era de Vogel, el oficial de las SS que de adulto tocó una vez el casco en Silesia. La cara sigue sin revelarse.
+- Lucía ubica la casa en Lüderitzbucht. En octubre juntó el renglón sobre E. Vogel de las fotocopias de Malena, el reconocimiento de la bahía por el pasajero de la bitácora y el uniforme de la ronda de Capilla. De ahí deduce que el chico era Vogel y que el recuerdo era de él de adulto, el oficial de las SS que tocó una vez el casco en Silesia. La edad del memo sitúa al chico hacia 1906. La abuela da 1906 como el año en que sacaron a la mujer de la isla. La cara sigue sin revelarse.
 
 ## Curva de tensión
 
@@ -112,7 +112,7 @@ Las voces de origen están en `biblia/personajes.md`. Las muestras previas conse
 
 - **Abigail (cap-99).** «—Le pregunté si lo había dicho ella —dijo Abigail en inglés—. Dice que no.» / «—*I wrote in November* —dijo Abigail.» Mantiene la precisión y la economía de su voz de origen.
 - **La abuela de Abigail (cap-99).** «—Más atrás —dijo la abuela—. Con la lengua, no con los dientes. Parecés de Windhoek.» / «—Vos también lo decís mal. Y yo sé que es el mismo.»
-- **Lucía (cap-99).** «—Acá.» / «—*I know* —dijo Lucía, en inglés, antes que Malena.» La sequedad de su voz se sostiene también en inglés.
+- **Lucía (cap-99).** «—Lo junté en octubre —le dijo Lucía a Abigail, y Malena tradujo eso también.» / «—*I know* —dijo Lucía, en inglés, antes que Malena.» La sequedad de su voz se sostiene también en inglés.
 - **Pedro (cap-99).** «—Mar del Plata, por ahora, es el país.» / «—Tráigalo, Rosa —dijo.» Conserva el humor bajo y el trato de usted.
 - **Malena (cap-99).** «—Le escribí a la namibia en diciembre —dijo Malena, bajo—. Que vos la oíste.» / «—Dale, pa, que se derrite.»
 - **Javier (cap-99).** «—Sin novedad, señor —dijo Javier.» / «—Cabo. La torta.» Conserva las fórmulas de servicio al hablar con la familia.
@@ -126,7 +126,7 @@ Las voces de origen están en `biblia/personajes.md`. Las muestras previas conse
 | Testigo | La peregrina, la prueba de la abuela, Javier que dice el nombre y Lucía que cuenta lo que oyó | Se paga |
 | Grabación | El teléfono de Malena empieza con la grabación apagada. El cuaderno reúne por escrito el nombre y la fecha | Eco |
 | Memoria | La hermana que sobrevivió, las mujeres que guardaron el nombre y el renglón de marzo | Se paga |
-| Silencio | El nombre queda fuera del correo y de la confidencia en el hospital. Lucía dice lo que sabía de Vogel desde octubre y calla ante la pregunta por la cara | Se carga en el cierre |
+| Silencio | El nombre queda fuera del correo y de la confidencia en el hospital. Lucía dice lo que juntó sobre Vogel en octubre y calla ante la pregunta por la cara | Se carga en el cierre |
 | Guardia | Javier dice «Sin novedad, señor» y sigue con la cabeza al enfermero | Eco de hospital y residencia |
 | Relojes | Las 02.14 en la nota de Gastón, las 03.40 y las 13.30 en el cuaderno, las 17.20 bajo el nombre | Se paga con la fecha del registro |
 | Manos | La derecha de Pedro cerrada a medias, Rosa que demora el préstamo de la birome, la mano de Lucía sobre el pañuelo | Decimoquinto capítulo seguido. Los gestos muestran la lesión, la decisión de compartir el cuaderno y la posibilidad de abrir el pañuelo |
@@ -160,12 +160,12 @@ Las voces de origen están en `biblia/personajes.md`. Las muestras previas conse
 | R-18 Malena y Olaciregui | Cerrada antes del epílogo | — |
 | R-19 El oficial del parte | Cerrada en cap-38 | — |
 | Lucía y Malena | Lucía le confía en el hospital que oyó a la mujer. En Los Tilos, Malena le cuenta que se lo escribió a Abigail y traduce lo que Lucía amplía en la mesa | 0 |
-| Lucía y Abigail | Abigail llama junto a Javier a pedido de Lucía. Lucía le cuenta lo de Vogel y dice que sabía del correo de noviembre. Queda la pregunta por la cara | 0 |
+| Lucía y Abigail | Abigail llama junto a Javier a pedido de Lucía. Lucía le cuenta lo que dedujo sobre Vogel y confirma que sabía del correo de noviembre. Queda la pregunta por la cara | 0 |
 | Pedro y Hollis | El cierre queda en cap-35 con la detención, según la auditoría del ledger | — (cerrada) |
 
 ## Agencia
 
-Abigail escribe desde Namibia, hace la llamada, comprueba con la abuela quién dijo el nombre y lo escribe. Lucía elige hacer la llamada junto a Javier y luego cuenta lo que oyó en septiembre y cómo identifica a Vogel. Pedro autoriza a Rosa a traer el cuaderno. La pregunta final queda pendiente por el silencio de Lucía. Sin alerta de agencia.
+Abigail escribe desde Namibia, hace la llamada, comprueba con la abuela quién dijo el nombre y lo escribe. Lucía le indica a Abigail que llame junto a Javier y luego cuenta lo que oyó en septiembre y lo que dedujo sobre Vogel en octubre. Pedro autoriza a Rosa a traer el cuaderno. La pregunta final queda pendiente por el silencio de Lucía. Sin alerta de agencia.
 
 ## Tema
 
@@ -174,7 +174,7 @@ Abigail escribe desde Namibia, hace la llamada, comprueba con la abuela quién d
 - Malena cuenta lo del correo y presta su voz a los otros al traducir. En la puerta la grabación está apagada.
 - Rosa comparte el cuaderno ante la familia y los presentes. Le cuesta entregar la birome y fija la hora cuando la recupera.
 - Pedro autoriza que el cuaderno se abra delante de Abigail. Javier pronuncia en público el nombre que Rosa había oído de noche.
-- Lucía compartió lo que oyó con Malena en el hospital y reservó el nombre. En Los Tilos dice lo que sabe de Vogel y desde cuándo. Cuando Abigail menciona el correo de noviembre, Lucía reconoce que lo sabía y su demora queda expuesta. Guarda silencio ante la pregunta por la cara.
+- Lucía compartió lo que oyó con Malena en el hospital y reservó el nombre. En Los Tilos dice lo que dedujo sobre Vogel en octubre. Cuando Abigail menciona el correo de noviembre, Lucía reconoce que lo sabía y su demora queda expuesta. Guarda silencio ante la pregunta por la cara.
 
 ## Última aparición
 
@@ -189,7 +189,7 @@ Abigail escribe desde Namibia, hace la llamada, comprueba con la abuela quién d
 | Abuela de Abigail | cap-99, corta la llamada desde su casa |
 | Recepcionista, auxiliar, enfermero y residentes | cap-99, Los Tilos |
 | Gastón y la jueza | cap-38 en persona. Cap-99 por la nota técnica y la resolución |
-| Peregrina, mujer de la galería y Vogel | cap-99, por el testimonio en la nota, el relato de la abuela y la identificación de Lucía |
+| Peregrina, mujer de la galería y Vogel | cap-99, por el testimonio en la nota, el relato de la abuela y la deducción de Lucía |
 | Susana, Nadia, Ismael y el oficial del parte | cap-38 |
 | Astilla y pañuelo de Javier | cap-99, en el bolsillo de Lucía, con el nudo de la caleta |
 | Núcleo, piedra de Julián, cuaderno de Nadia, planilla de Gastón y cronómetro de Raúl | cap-38. El núcleo reaparece en el epígrafe de cap-99 y el casco en el relato sobre Silesia |
@@ -209,12 +209,12 @@ Capítulos desde el último respiro: 0 (el cumpleaños en Los Tilos).
 
 ## Ledger
 
-P-009, P-010, P-011, P-045, P-046, P-056, P-070, P-097, P-133, P-194, P-206, P-506 y P-512 tienen pago o desarme en el epílogo. P-504 y P-505 tienen consecuencias, P-081 y P-509 tienen eco. P-194 cierra por decisión del 2026-11-24 con el pago documentado de febrero. El saldo de junio a agosto de 2026 queda fuera de página. P-124 y P-203 ya están pagadas antes del epílogo. La prosa de cap-99 cierra promesas anteriores. P-205 y P-209 conservan sus anclas en el epígrafe.
+P-009, P-010, P-011, P-045, P-046, P-056, P-070, P-097, P-133, P-194, P-206, P-506 y P-512 tienen pago o desarme en el epílogo. P-045 y P-206 se pagan con la deducción que Lucía comparte. P-504 y P-505 tienen consecuencias, P-081 y P-509 tienen eco. P-194 cierra por decisión del 2026-11-24 con el pago documentado de febrero. El saldo de junio a agosto de 2026 queda fuera de página. P-124 y P-203 ya están pagadas antes del epílogo. La prosa de cap-99 cierra promesas anteriores. P-205 y P-209 conservan sus anclas en los epígrafes.
 
 ## AJUSTA
 
-1. **Ficha y final.** El asentimiento de Pedro está en página. La versión cerrada incorpora el intercambio en inglés sobre noviembre y conserva la grabación apagada a la entrada. La ficha y el diseño aún describen la preparación de la traducción, el teléfono boca abajo, la afirmación de que Javier es el único vivo que vio la cara y hechos del lóbulo africano o del núcleo retirados en la alfa. Javier mira la puerta del enfermero.
-2. **Cronología.** En el hospital, Lucía le cuenta a Malena que oyó a la mujer y guarda el nombre. En octubre la edad del memo sitúa al chico hacia 1906. En noviembre la abuela le da a Abigail el año preciso. El 2/3 Lucía identifica expresamente al Vogel adulto con el contacto de Silesia. La abuela confirma que ella no pronunció el nombre. El correo de noviembre queda fechado por la réplica de Abigail. El mensaje del domingo sobre el apetito y la fecha en que apagaron el radiador pertenecen a una versión anterior.
+1. **Ficha y final.** La ficha aún presenta como certeza lo que Lucía juntó en octubre. El asentimiento de Pedro está en página. La versión cerrada incorpora el intercambio en inglés sobre noviembre y conserva la grabación apagada a la entrada. La ficha y el diseño aún describen la preparación de la traducción, el teléfono boca abajo, la afirmación de que Javier es el único vivo que vio la cara y hechos del lóbulo africano o del núcleo retirados en la alfa. Javier mira la puerta del enfermero.
+2. **Cronología.** En el hospital, Lucía le cuenta a Malena que oyó a la mujer y guarda el nombre. En octubre la edad del memo sitúa al chico hacia 1906. En noviembre la abuela le da a Abigail el año preciso. El 2/3 Lucía comparte su deducción sobre el chico y el oficial de Silesia. La abuela confirma que ella no pronunció el nombre. El correo de noviembre queda fechado por la réplica de Abigail. El mensaje del domingo sobre el apetito y la fecha en que apagaron el radiador pertenecen a una versión anterior.
 3. **Glosario.** El regalo se nombra como dátiles confitados. La lengua de la llamada se describe por sus chasquidos y la grafía por los signos iniciales de las dos palabras.
 4. **Puntuación del cuaderno.** El renglón del 28/3 repite las palabras de cap-11. En cap-99 el punto final está dentro de las comillas. Cap-11 y la hoja de estilo lo dejan fuera.
 

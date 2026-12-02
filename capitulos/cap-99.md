@@ -146,7 +146,7 @@ En el teléfono, la abuela cortó primero. Rosa recuperó la birome y, debajo de
 
 «2/3, 17.20».
 
-Rosa cerró el cuaderno. En octubre Lucía había encontrado en las fotocopias de Malena el renglón «E. Vogel, born Lüderitzbucht», con una edad que ponía al chico de la galería hacia 1906. Esa noche escribió en su registro lo único que tenía: «26°38′S 15°09′E. 1906. Un nombre».
+Rosa cerró el cuaderno. En octubre Lucía había encontrado en las fotocopias de Malena el renglón «E. Vogel, born Lüderitzbucht», con una edad que ponía al chico de la galería hacia 1906. Lo juntó con el pasajero de la bitácora que había reconocido esa bahía y con el uniforme de su ronda de Capilla. Esa noche escribió en su registro lo único que tenía: «26°38′S 15°09′E. 1906. Un nombre».
 
 —La oí yo —dijo Lucía—. En septiembre. Al final, cuando ya no había nadie.
 
@@ -156,7 +156,7 @@ Malena tradujo. Abigail esperó.
 
 Malena lo pasó al inglés. No tuvo que buscar ninguna palabra.
 
-—Lo sé desde octubre —le dijo Lucía a Abigail, y Malena tradujo eso también.
+—Lo junté en octubre —le dijo Lucía a Abigail, y Malena tradujo eso también.
 
 —*I wrote in November* —dijo Abigail.
 
