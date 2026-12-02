@@ -1,22 +1,142 @@
 # La puerta del pabellón
 
-Lucía apoyó la credencial en el mostrador de la entrada del personal. La había sacado de la billetera en la vereda, por costumbre.
+En el galpón de Prefectura del puerto de La Villa había cuatro prefectos, uno en cada esquina de una lona verde, y los cuatro miraban la puerta. Debajo de la lona, sobre tacos de madera, estaba el casco. De un lado la lona no llegaba al piso, y asomaba una franja gris, mate. Lucía la vio de reojo y apartó la cara.
+
+Gastón la esperaba adentro, con la planilla de la playa en una carpeta de plástico. La jueza había venido en sábado y estaba en una mesa plegable junto a la puerta, con el gorro de lana puesto y un secretario en la computadora. La silla del testigo también daba la espalda a la lona.
+
+—Los tengo así desde la primera noche —dijo la jueza—. Dos se quedaron mirándolo y perdieron media hora sin enterarse. Siéntese, doctora.
+
+Tocó con la birome un oficio de Cancillería. Adjuntaba una nota de la embajada de Estados Unidos por el americano de la barranca, que Gendarmería había parado en el paso de Samoré, y avisaba que el casco lo iban a pedir para análisis por la vía del tratado. Cancillería le pedía prudencia.
+
+—Lejos de acá, se duerme —dijo Lucía.
+
+—Eso lo voy a decidir yo. —La jueza abrió una carpeta—. En el parte de Prefectura, el capitán Freire dice que las horas las tiene usted en una planilla.
+
+Gastón le pasó la carpeta por encima del hombro, y Lucía dejó la planilla sobre la mesa.
+
+—¿Cómo sabe lo que dice este papel? —preguntó la jueza, después de advertirle que no estaba obligada a declarar contra sí misma.
+
+—Porque lo medí antes. Con una astilla del mismo material, sin autorización del Centro, desde mayo.
+
+La jueza dejó la birome. El secretario siguió tecleando. Lucía le dio los lugares y las fechas, sacó la memoria de entre las hojas de la planilla y el secretario la conectó. En la pantalla del secretario, el traqueteo del contador se cortaba de un cuadro al siguiente, y la aguja caía después hasta el cero.
+
+—¿Y esa astilla dónde está ahora?
+
+Lucía tenía la mano sobre el cierre del bolso. Antes de que contestara, la jueza sacó de la carpeta una fotocopia con sello de Bariloche. Arriba, en birome, alguien había escrito «Acta 13/5». La jueza leyó:
+
+—«Preguntada por el paradero de la muestra mencionada, la Dra. Etchart manifiesta que pertenecía a un particular y que le fue restituida, sin aportar datos de su identidad».
+
+—En mayo firmé que la había devuelto. No la devolví. Está acá. —Se acercó el bolso—. Es de Javier Freire, que la guarda desde 1945; me la prestaron. Si la pone debajo de esa lona, la familia no la vuelve a ver.
+
+La jueza miró el bolso y no estiró la mano. Le dictó al secretario:
+
+—La testigo manifiesta tener en su poder un fragmento que pertenece a la familia Freire. No estuvo en el lugar del hecho ni se usó en él: no se secuestra; queda en poder de la familia, a disposición de la fiscalía.
+
+—Que la declare el hijo —le dijo a Lucía—. Hasta entonces responde usted por ella. —Dio vuelta otra hoja de la carpeta—. Quiroga, Gastón. Usted es del grupo de la doctora. Acá dice que a fin de abril le suspendieron el usuario y que hubo una sesión con el de ella a las tres y doce de la madrugada.
+
+Lucía habló antes que Gastón. —El registro no dice quién abrió esa sesión. Y en abril, la que dijo delante del grupo que él había filtrado el borrador fui yo. No había sido él.
+
+—Repítalo para el acta. Con el nombre.
+
+Lucía lo repitió con el nombre entero. Detrás de ella, Gastón no dijo nada.
+
+La jueza cerró la carpeta. —El elemento no sale del país. Por ahora. Para el pedido que anuncia Estados Unidos fijé audiencia en septiembre.
+
+—Lo tienen de espaldas —dijo Lucía—. Si nadie lo mira, se apaga. Alguien lo va a tener que medir.
+
+—Usted es testigo, doctora. No es perito. No lo va a tocar. —La jueza le hizo una seña al secretario—. Voy a mandar copia de esto a la fiscalía de Bariloche. Le van a pedir el pasaporte.
+
+Lucía sacó el pasaporte del bolso y lo dejó al lado de la memoria.
+
+Esa tarde volvió al hospital. Al subir, el ascensor había parado dos pisos más abajo, frente a un policía federal sentado en una silla de plástico junto a una puerta con la tarjeta «O. Kreimer». Arriba, Malena la esperaba en el pasillo, al lado del carro de las medicaciones.
+
+—El plan era tuyo —dijo, tan alto que la enfermera soltó el carro—. «Hipotermia grave», dice la historia clínica. La mano no la vuelve a cerrar del todo. No vuelve a navegar. Se metió al agua por tu plan, y vos estabas midiendo.
+
+Lucía tenía la correa del bolso en el puño y no se defendió. Malena se fue por la escalera, y Lucía entró a la sala.
+
+Pedro tenía la mano derecha vendada hasta la muñeca, en alto sobre una almohada. Los dedos asomaban, rojos e hinchados, con las uñas oscuras.
+
+Esa noche, en la sala de clínica, Lucía le contó a Pedro lo que había declarado. —Todo, desde mayo. Dejé el pasaporte en la mesa.
+
+Sacó del bolso el pañuelo de Javier, anudado, y lo puso en la mesa de luz. —Es de tu papá —dijo—. Declarala vos.
+
+Pedro lo agarró con la mano izquierda y lo guardó en el cajón sin abrir el pañuelo.
+
+A Tomás lo enterraron el lunes en el cementerio de arriba de El Cruce, con nieve nueva sobre la tierra removida y una cruz de ciprés que había hecho el vecino. Pedro seguía internado.
+
+Del cementerio, el vecino llevó a Lucía a la orilla del Brazo, frente a lo que había sido la casa. La ceniza estaba debajo de la nieve, y asomaban puntas de caño.
+
+Gastón había venido detrás. —Decí algo, Lucía.
+
+Lucía no dijo nada. Se sentó en un tronco, frente a la ceniza, y el vecino se sentó al lado.
+
+—Vino un perito del juzgado —dijo—. El acta nueva ya no dice «estufa a leña».
+
+La gata había bajado detrás de ellos por la nieve, a distancia.
+
+—La Chola no se deja agarrar —dijo el vecino—. Desde el incendio duerme en mi galpón y no me deja ni tocarla.
+
+Lejos del tronco, la Chola se sentó en la nieve, de cara a la ceniza. Cuando Lucía se iba a levantar, la gata cruzó, se le subió a la falda y se acomodó.
+
+—Llévesela —dijo el vecino—. Me araña al perro.
+
+—Vivo sola.
+
+—Ella también, desde el miércoles.
+
+A la vuelta, con la Chola maullando en una caja de cartón con agujeros, manejó hasta Melipal.
+
+El miércoles subió al piso de Kreimer con bolas de fraile de la panadería de la esquina. El policía federal le pidió el documento y anotó el número en una hoja.
+
+—Diez minutos, señora —dijo.
+
+Una enfermera salía con la bandeja del desayuno entera, con el film todavía puesto. —Con lo del páncreas ya no le pasa ni el té —le dijo a Lucía.
+
+Kreimer tenía puesto un pulóver de cuello alto encima del camisón, y al cuello le sobraban dos dedos. Los anteojos estaban sobre la frazada.
+
+Ella dejó la bolsa de las facturas en la mesa de luz y se sentó en la silla de las visitas. Él limpió los anteojos con el borde de la sábana y se los puso.
+
+—Las tres y doce —dijo Lucía.
+
+—La sesión la cerré a las cuatro y cuarenta. El cuarto pozo lo hice yo, más hondo que los suyos.
+
+Lucía le corrió la bolsa en la mesa de luz hasta donde él la alcanzaba con la mano.
+
+—¿Cuánto me cobró el turno en la playa? —preguntó Kreimer.
+
+—Una hora quince.
+
+Él asintió con la cabeza, una sola vez, y no le corrigió nada. —Gracias, querida.
+
+Ella salió. El policía anotó la hora en su hoja.
+
+El jueves, al subir a ver a Pedro, bajó del ascensor dos pisos antes. La silla de plástico estaba vacía contra la pared. Por la puerta abierta se veía la cama deshecha, con el colchón desnudo. Una enfermera que doblaba la frazada le dijo que había sido esa madrugada. Subió los dos pisos que faltaban por la escalera.
+
+Pedro estaba sentado en la cama, sin el suero, con una pelota de goma roja en la mano derecha. Los dedos no llegaban a tocarse alrededor de la goma. —¿Pasaste por abajo? —preguntó.
+
+—Sí.
+
+Pedro se corrió en la cama y le hizo lugar del lado de la mano buena.
+
+El viernes, en la cocina de Melipal, con la Chola en la silla de enfrente, Lucía le escribió a la jueza. Puso su nombre, su número de documento y el número de la causa que le había leído la secretaria.
+
+> Solicito una sesión con el elemento secuestrado, bajo la custodia que V. S. disponga, para medir, con testigos y por reloj, el tiempo que cuesta cada contacto.
+
+Lo mandó. Sacó de la billetera la credencial que no había abierto la barrera y la dejó al lado del teléfono.
+
+* * *
+
+En septiembre, Lucía apoyó la credencial en el mostrador de la entrada del personal. La había sacado de la billetera en la vereda, por costumbre.
 
 —Firmás y el lunes tenés la credencial.
 
-El gerente lo dijo del lado de adentro, con un termo en una mano y la hoja en la otra. Le había corregido los parciales en el Balseiro y todavía le decía Etchart, como en las listas. —El concurso queda como estaba, intacto. Y la gerencia levanta la presentación de mayo. Ya fuiste a la indagatoria, sabés lo que es.
+El gerente lo dijo del lado de adentro, con un termo en una mano y la hoja en la otra. —El concurso queda como estaba, intacto. Y la gerencia levanta la presentación de mayo. Ya fuiste a la indagatoria, sabés lo que es.
 
-—La causa es del fiscal.
-
-—Por eso digo que la Comisión se retira. No digo que se cae. —Le dio vuelta la hoja sobre el mostrador.
-
-Eran dos párrafos. El primero desistía del pedido de sesión. El segundo decía que las declaraciones de la firmante a la prensa «obedecieron a un estado de agotamiento y confusión, del que la firmante se encuentra recuperada». En 2003, delante de una comisión interna, Lucía había dicho que los cuadernos de su padre mostraban confusión. Lo había dicho con la blusa planchada.
+Le dio vuelta la hoja sobre el mostrador. Eran dos párrafos. El primero desistía del pedido de sesión. El segundo decía que las declaraciones de la firmante a la prensa «obedecieron a un estado de agotamiento y confusión, del que la firmante se encuentra recuperada». En 2003, delante de una comisión interna, Lucía había dicho que los cuadernos de su padre mostraban confusión. Lo había dicho con la blusa planchada.
 
 —¿Y si no estoy recuperada?
 
 —Etchart. —Dejó el termo en el mostrador, entre los dos—. Osvaldo, que en paz descanse, te habría dicho lo mismo que yo. Prudencia.
-
-Abajo, a la derecha, había dos firmas y un sello. A la izquierda quedaba el renglón vacío, con su nombre impreso.
 
 Lucía dejó la credencial sobre el mostrador, al lado del termo, con la foto para arriba. —Ya la tenía —dijo.
 
@@ -184,8 +304,6 @@ A Rachela no le seguía ningún pueblo. Quedó un hueco del largo de un pueblo. 
 
 Los pueblos cambiaban de lengua a mitad de una frase. Alguien, muy lejos, le apretaba la mano izquierda. La presión se fue. Ya no había manos.
 
-Había una galería de madera, alta, con las tablas grises de sal. La veía desde abajo, desde la altura de un chico. Contra la baranda, de espaldas, había una mujer a contraluz. Tenía las manos en la madera y cantaba bajo, en una lengua de golpes y de aire. Más allá, la niebla estaba tan baja sobre la bahía que no se veía dónde terminaba el agua.
+Había una galería de madera, alta, con las tablas grises de sal. La veía desde abajo, desde la altura de un chico. Contra la baranda, de espaldas, había una mujer a contraluz. Tenía las manos en la madera y cantaba bajo, en una lengua de golpes y de aire. Más allá, la niebla estaba tan baja sobre la bahía que no se veía dónde terminaba el agua. Detrás de ella, en la niebla, había una isla de piedra.
 
-El viento le metía en los ojos el pelo, muy rubio. Llamó a la mujer. Dijo un nombre que tenía chasquidos, como agua que se corta, y Lucía lo oyó entero. No sabía de quién era.
-
-La mujer no se dio vuelta. Detrás de ella, en la niebla, había una isla de piedra.
+El viento le metía en los ojos el pelo, muy rubio. Llamó a la mujer. Dijo un nombre que tenía chasquidos, como agua que se corta. La mujer no se dio vuelta. Lucía lo había oído entero, y no sabía de quién era.

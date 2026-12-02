@@ -269,7 +269,7 @@
     "base": 24,
     "nueva": 25,
     "ganador": 30,
-    "final": 40,
+    "final": 41,
     "nota": ""
    },
    "cap-38": {
@@ -458,7 +458,7 @@
     "v1": 30,
     "modo1": 3,
     "paso": "hecho",
-    "final": 40
+    "final": 41
    },
    "cap-38": {
     "tipo": "trama",

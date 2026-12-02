@@ -1,21 +1,21 @@
 # cap-37 — La puerta del pabellón
 
-**POV** Lucía Etchart. Septiembre de 2026.
+**POV** Lucía Etchart. 25–31 de julio y 7–20 de septiembre de 2026. El 7 viene de la ficha.
 
-El gerente le ofrece a Lucía la credencial, el concurso y retirar la presentación de mayo si se retracta y desiste de la sesión. Confirma la muerte de Kreimer. La causa sigue en manos del fiscal. Lucía deja la credencial y sale sin firmar.
+En el galpón de Prefectura, la jueza cuenta que dos prefectos perdieron media hora mirando el casco y que Gendarmería paró al estadounidense en Samoré. Lucía entrega la memoria del cesio, admite que conservó la astilla de Javier y rectifica la acusación contra Gastón. La jueza deja la astilla con la familia, anuncia audiencia por el pedido estadounidense y le prohíbe tocar el casco. Lucía entrega el pasaporte. Malena le reprocha el plan y le cuenta las secuelas de Pedro. Esa noche Lucía le deja a Pedro la astilla en el pañuelo para que la declare.
 
-El jueves, Nadia y Lucía conocen la negativa judicial, la orden de abstención y la audiencia del lunes 21 por el pedido estadounidense cursado por tratado. Lucía decide no apelar. Malena publica la negativa. Caroline lee una declaración de abogados ante el Senado y omite al abuelo. El martes, Gastón trae la nota. La caída de junio coincide con actividad geomagnética. Gastón lee como local la de julio a las 2.14, sin equivalente en Hermanus ni causa natural conocida. El lóbulo africano se ahonda más del doble de rápido.
+Tras el entierro de Tomás, el vecino le cuenta que cambió el acta del incendio. Lucía se lleva a la Chola. Kreimer admite que cerró la sesión de las 03.12 e hizo el cuarto pozo. Lucía le da la duración de su turno en la playa. El jueves una enfermera le comunica su muerte. El viernes Lucía pide medir con testigos.
 
-Lucía fija la sesión para el sábado 19. Para estimar el techo mortal de 77 días sola, multiplica por unas noventa las veinte horas que calcula para la cámara con el casco dormido. Allí vio una noche de Raúl y un muerto. Proyecta la séptima parte desde Capilla, donde Ismael pagó tres de diecinueve horas. Si se sostiene con 180, calcula once días para ella y de seis a diez horas para los demás. Nadia prepara los cuidados y exige retornos de menos de un minuto. Pedro reconoce al prefecto de la libreta y decide cuidar la puerta. Malena acuerda dejar la apertura fuera de cámara.
+En septiembre, Lucía deja la credencial en el mostrador y rechaza retractarse. Nadia lee la negativa judicial y la fecha del 21. Malena publica. Gastón separa la caída local de julio de la geomagnética de junio. Lucía fija la sesión para el 19. Proyecta once días para el foco si el reparto de Capilla se sostiene. Nadia pide retornos de menos de un minuto. Pedro reconoce al prefecto de la libreta. Malena deja la apertura fuera de cámara.
 
-Ante la lápida, Susana oye que Lucía mostrará primero su declaración de 2003. Se pone a su lado y le cierra el cronómetro. Esa noche el prefecto abre por su cuenta, otro da parte y Malena llama a la prensa. Lucía recalcula cuando una mujer se retira. Un policía se ausenta al mirar. Pasada la medianoche, dos retornos seguidos cumplen el umbral y Lucía da la señal. Gastón recibe el cronómetro y Susana enlaza a Lucía con la cadena. Al soltar, Lucía revive su declaración, ve escribir a Raúl y oye a Hanna Lewin recitar. Luego oye un nombre con chasquidos en la bahía.
+Susana se pone al lado de Lucía ante la tumba de Raúl. El prefecto abre por decisión propia. Pedro hace guardia mirando hacia adentro. Dos regresos cumplen el umbral. Gastón cronometra y Susana enlaza a Lucía con la cadena. Lucía revive su declaración de 2003, ve a Raúl escribir y oye a Hanna Lewin recitar. Después oye un nombre en la bahía.
 
-**Apertura en acción. Cierre en imagen, dentro de la ausencia.** Última oración «Detrás de ella, en la niebla, había una isla de piedra.»
+**Apertura en imagen quieta. Cierre en pregunta.** Última oración «Lucía lo había oído entero, y no sabía de quién era.»
 
 ## Imágenes ya usadas: no repetir
 
-- Credencial junto al termo y cuenta al dorso de la resolución.
-- Crisantemos en plástico y clic del cronómetro bajo la palma.
-- Faja partida sobre el sello, cigarrillo detenido y servilleta con la caída magnética.
-- Vaso a medias, nudillo quemado y hueco del largo de un pueblo.
-- Tablas grises de sal y niebla sobre la bahía.
+- Lona verde y cuatro prefectos de espaldas al casco.
+- Cruz de ciprés, puntas de caño y caja agujereada.
+- Bandeja intacta, colchón desnudo y pelota roja.
+- Crisantemos en plástico y clic bajo la palma.
+- Cigarrillo suspendido, nudillo quemado y tablas grises de sal.
