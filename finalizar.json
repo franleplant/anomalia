@@ -834,10 +834,15 @@
     }
   },
   "audiolibro": {
-    "paso": "en curso",
+    "paso": "hecho",
     "cuando": "al terminar cortes_final, recompilar y verificar la calidad con una lectura del libro entero",
     "pedido": "Fran 2026-12-02: audiolibro para escuchar",
-    "plan": "TTS local (piper es_AR o mejor voz disponible; fallback say Mónica), un MP3/M4B por capítulo + M4B con capítulos"
+    "plan": "TTS local (piper es_AR o mejor voz disponible; fallback say Mónica), un MP3/M4B por capítulo + M4B con capítulos",
+    "salida": "audiolibro/ (gitignored): mp3/ por capítulo y «Para su destrucción.m4b»",
+    "duracion_h": 8.72,
+    "pistas": 41,
+    "fuente": "manuscrito-v3",
+    "script": "herramientas/audiolibro.py (piper es_AR-daniela-high + en_US-ryan-high para los memos)"
   },
   "continuidad_cortes": {
     "cap-15": 18,
