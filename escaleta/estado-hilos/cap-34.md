@@ -1,21 +1,21 @@
 # Estado de los hilos después de cap-34
 
-Foto del estado del libro **después de cap-34** («El alba»), sobre el texto vigente en `capitulos/cap-34.md`. Jueves 23 de julio de 2026, desde el final de cap-33 hasta la mañana. Pedro lleva el punto de vista, salvo en la cuarta sección, desde Lucía. **Recierre de la beta del 2026-11-30.** Horas asentadas en página: Malena entra a las 02.05, la voladura es a las 02.14 según el reloj, el cronómetro mide cuarenta y un minutos hasta el relevo (02.55 por suma), y Tomás muere a las 03.50. Gendarmería llega «Con la primera claridad» y Prefectura «con la luz».
+Foto del estado del libro **después de cap-34** («El alba»). Jueves 23 de julio de 2026, de la madrugada al alba. Pedro lleva el punto de vista y la cuarta sección pasa a Lucía. **Recierre de la beta del 2026-11-30.** Malena entra a las 02:05. El reloj fija la voladura a las 02:14 y el cronómetro mide cuarenta y un minutos hasta el relevo, a las 02:55 por suma. Pedro da dos veces las 03:50 como hora de la muerte de Tomás. Gendarmería llega «Con la primera claridad» y Prefectura «con la luz».
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | **Punto más alto.** R5 y R18 en escala: «Las piedras se pararon.» dentro del radio. «Más allá de la piedra blanca, la ladera se vino abajo.» R19: «—Las que ve él, las ve él —dijo—. Si saca la mano, caen. Ahí.» El golpe corta la atención de Malena (R2) y Pedro le separa la mano (R17). Tomás sostiene mientras le habla a Pedro. **R3, R14 y R19 desde Lucía:** alumbra las piedras sobre Tomás y las de la franja de agua hasta la lancha. «Los fogones los dejó afuera. Apoyó la palma en el casco, lejos de la de él, y pidió el casco y esas piedras.» Tomás suelta. «Nada de lo que ella había pedido se movió.» Las otras piedras caen sobre los fogones. Ella suelta el puñado al alejarse la lancha. Cargan a los ausentes (R4). Tomás sostiene cuarenta y un minutos y muere sin volver (R11, el costo en el cuerpo). Malena vuelve junto al fuego y Lucía vuelve de su segunda ausencia. La última mano es la de la mujer de Cosquín, que queda inmóvil en el agua hasta que la guía el buzo. Pedro queda fuera del relevo | 0 |
+| H-01 El objeto y sus reglas | **Punto más alto.** El golpe corta la atención de Malena y el casco se corre (R2). Tomás sostiene las piedras que ve dentro del radio de la piedra blanca (R5, R18, R19). Pedro separa del casco la mano de Malena y los ausentes salen por agua (R17, R4). Con la playa evacuada, Lucía pide la quietud del casco y de las piedras que alumbra sobre Tomás y la salida antes de que él suelte (R3, R14, R19). Caen las de los fogones. Cuando la lancha se aleja, Lucía suelta el puñado al agua y queda sola con el casco. Tomás sostiene cuarenta y un minutos y muere sin volver (R11). Malena y Lucía vuelven junto al fuego. La mujer de Cosquín queda inmóvil al soltar y el buzo la guía del codo. Pedro queda fuera del relevo | 0 |
 | H-02 La bitácora | Sin mover (dormancia declarada de cap-29 a cap-35) | 6 (declarada) |
-| H-03 El topo | Tenue: a Kreimer lo cruzan ausente en la lancha («con el traje mojado y la cabeza colgando»). No habla | 0 (tenue) |
+| H-03 El topo | Kreimer pasa a la playa del costado, ausente y «con el traje mojado y la cabeza colgando». El último avance del hilo queda en cap-33, con la oferta y la lapicera | 1 |
 | H-04 La galería y Tomás | **Cerrado**: Tomás apoya la palma y para el reloj de su padre con el pulgar, «contra la máquina, hasta pararla»; sostiene cuarenta y un minutos, hasta que Lucía lo releva; muere en la playa del costado (en el parte, «a las tres y cincuenta»); el reloj, parado en las dos y catorce, pasa a Pedro. La galería queda otra vez bajo la tierra (la página no nombra a Vogel ni a Brandt). Lo que vio en su última ausencia no se dice. Enfrente, la casa: «una mancha negra y una chapa doblada»; la gata, en lo del vecino | 0 |
-| H-05 La Custodia y la extracción | **Se mueve fuerte**: las tres cargas; la ladera sobre la franja; los tres viejos vadean a la otra playa; por Facundo, «La camioneta que bajaba anoche era de la Custodia, con gente para los suyos, y Funes se le cruzó en la huella. En el portón eran dos.»; Gendarmería desarma a los viejos; al de los guantes lo bajan «con los guantes de cuero puestos»; Olaciregui queda con un gendarme al lado; en el parte, «Por orden del contraalmirante retirado Ernesto Olaciregui». El casco sale en la grúa del Estado | 0 |
+| H-05 La Custodia y la extracción | **Se mueve fuerte.** La ladera cae sobre la franja vacía y los tres viejos vadean hacia la otra playa. Facundo cuenta que la camioneta venía por los suyos y que Funes le salió al paso. Gendarmería desarma a los viejos, baja al de los guantes de la ladera y deja un gendarme junto a Olaciregui. Pedro relaciona los cajones, la piedra vacía y la subida a oscuras con los golpes. Atribuye al custodio la voladura y a Olaciregui la orden. Prefectura saca el casco con la grúa | 0 |
 | H-06 Wade Meridian | Sin mover (se fue en cap-33) | 1 |
 | H-07 El Umbral | **Se mueve**: Ismael vuelve: «—Eran muertos —dijo, a nadie—. No eran ángeles.»; Funes lleva en brazos a una peregrina al fuego, se le cruzó a la camioneta de la Custodia, y lo desarman; le da a Nadia la piedra de Julián; los peregrinos relevan hasta el día; la de Cosquín, última mano; «sin velas, mirando el agua» | 0 |
 | H-08 La cortina de Hitler | Sin mover | 4 |
 | H-09 Raúl y 2003 | **Se carga**: el cronómetro de Raúl mide el sostén de Tomás: Lucía lo larga cuando las piedras se quedan quietas y lo para al soltar Tomás: «marcaba cuarenta y un minutos»; al final, «Lucía levantó el cronómetro de su padre». El epígrafe del capítulo es Raúl, 1997 («Hora al apoyar la mano y hora al volver: anotadas por él en uno de los cuadernos, con su cronómetro.») | 0 |
-| H-10 Pedro y la Armada | **Se mueve fuerte**: el parte verdadero: «Su padre, en ese lugar, había dicho «sin novedad, señor». Pedro empezó por la hora.»; «Freire, Pedro. Capitán de navío, retirado.»; la orden con nombre y grado delante de Olaciregui. 1984 no se nombra | 0 |
+| H-10 Pedro y la Armada | **Se mueve fuerte.** Pedro recuerda el «sin novedad, señor» de su padre y empieza por la hora. Da su nombre y grado. Nombra a Olaciregui delante de él y el oficial escribe «contraalmirante (R)» pese a la objeción del superior | 0 |
 | H-11 La Anomalía | Sin mover en página (la estación de Gastón no se nombra) | 1 |
 | H-12 Hanna y los nombres | Tenue: el epígrafe («una muchacha que dice nombres»); Ismael: «Eran muertos» | 0 (tenue) |
 | H-13 La ley | **Se mueve fuerte**: Gendarmería al alba; Prefectura, el pontón, la grúa, los buzos del reconocimiento, los guardaparques; el parte en una libreta con lápiz; la negativa de Pedro «con la hora»; la jueza no aparece | 0 |
@@ -27,32 +27,32 @@ Foto del estado del libro **después de cap-34** («El alba»), sobre el texto v
 
 | facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
 |---|---|---|---|
-| La Custodia | Tras las cargas y la caída, los tres viejos vadean hacia la otra playa. Facundo dice que Funes le cortó el paso a la camioneta de la Custodia. Gendarmería desarma a los viejos y baja al de los guantes. Pedro atribuye en el parte la voladura al custodio de guantes por orden de Olaciregui, que se queda al lado de un gendarme | Cierre de la operación y paso a la causa según `biblia/facciones.md` §1.7 y §6.3 | 0 |
+| La Custodia | Los tres viejos vadean hacia la otra playa y Gendarmería los desarma. Facundo dice que Funes le cortó el paso a la camioneta. Pedro atribuye al custodio de guantes la voladura y a Olaciregui la orden. Los gendarmes bajan al de los guantes y custodian a Olaciregui | Cierre de la operación y paso a la causa según `biblia/facciones.md` §1.7 y §6.3 | 0 |
 | Wade Meridian | No aparece | fuera del Brazo; vuelve por la prensa o la causa (cap-35 a cap-37) | 1 |
 | Comunidad del Umbral | Relevan hasta el día; Ismael, «No eran ángeles»; Funes se le cruza a la camioneta y queda desarmado; la piedra a Nadia | cap-35 en adelante: el Umbral sin el Descenso | 0 |
 | CNEA (Gerencia) | Kreimer cruza ausente en la lancha | cap-35: Kreimer internado | 1 sin actuar |
 | La justicia (federal), Gendarmería y Prefectura | Los del portón «Esperaron la luz»; «En el portón eran dos»; Gendarmería a pie con la primera claridad; Prefectura con la luz, el pontón y la grúa; el oficial toma el parte | cap-35: el núcleo secuestrado, el galpón, la jueza | 0 |
 | Prensa | Malena entra con el teléfono en el buzo y está ausente durante la evacuación | Conservar el registro de la playa para su publicación posterior | 1 sin actuar |
-| La Armada | Olaciregui, nombrado en el parte; la teniente al motor toda la noche | — | 0 |
+| La Armada | Olaciregui, retirado, es nombrado en el parte. Medina evacúa a los ausentes con la lancha del vecino | Medina sigue con los civiles. La orden de Olaciregui y el testimonio de Pedro pasan a la causa | 0 |
 
 ## Arcos
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Pedro Freire | Respeta el turno de Malena, la saca del agua y cae en la otra playa. Da a Lucía la hora de la muerte y después demora la evacuación para dar el parte con el nombre de Olaciregui. Se queda con el reloj de Tomás | En su lugar (cap-35: daño confirmado y declaración ampliada) |
-| Lucía Etchart | Coordina la carga con la planilla. Releva a Tomás después de la evacuación y mide cuarenta y un minutos. Al volver, tutea a Pedro y recibe la hora de la muerte. Cruza de nuevo y lleva el relevo hasta la grúa | En su lugar (cap-35) |
-| Tomás Yáñez | Sostiene, objeta («Esas no las va a ver usted, señora.»), suelta y muere: arco cerrado (de 1952, cuando retrocedió, a *La próxima vez no me voy*, cap-27) | Cerrado |
-| Malena Freire | Ausente por la piedra; la saca su padre; vuelve y se sienta a su lado; «Treinta y cuatro» | En su lugar (cap-36) |
-| Olaciregui | Vuelve; cruza solo; la mano se cierra en puño; oye el parte sin hablar | En su lugar (cap-36; los dedos, cap-37) |
+| Pedro Freire | Respeta el turno de Malena, la saca del agua a pedido de Tomás y cae en la otra playa. Recibe el reloj y da a Lucía la hora de la muerte. Demora la evacuación para que consten su negativa, la voladura y el nombre de Olaciregui | En su lugar (cap-35: daño confirmado y declaración ampliada) |
+| Lucía Etchart | Coordina la carga con la planilla, espera a que salga el último ausente y releva a Tomás para abrir el paso de rescate. Mide cuarenta y un minutos. Al volver, tutea a Pedro y recibe la hora de la muerte. Cruza de nuevo y coordina el relevo hasta la grúa | En su lugar (cap-35) |
+| Tomás Yáñez | Sostiene, manda a Pedro con Malena, objeta el alcance del relevo y suelta cuando Lucía confirma que los fogones están vacíos. Muere junto al fuego | Cerrado. Cumple la decisión que tomó en cap-27 |
+| Malena Freire | Una piedra la deja ausente. Pedro la saca y ella, al volver, se sienta a su lado. Oye que él la identifica como su hija ante el oficial y confirma su edad | En su lugar (cap-35, que incorpora los beats de cap-36) |
+| Olaciregui | Vuelve y cruza solo. Sentado junto al fuego, cierra la mano dedo a dedo. Durante el parte queda a unos pasos de Pedro, con un gendarme al lado y los ojos en el agua | En su lugar (cap-35; el gesto de los dedos vuelve en cap-37) |
 | Kreimer | Cruzado ausente | En su lugar (cap-35) |
 | Ismael Cejas | «—Eran muertos —dijo, a nadie—. No eran ángeles.» | En su lugar |
 | Sergio Funes | Se le cruza a la camioneta de la Custodia; lleva una peregrina al fuego; desarmado; entrega la piedra | En su lugar |
 | Nadia, Gastón, Dekker, Facundo, Valeria | Nadia, mantas, suero, la muerte de Tomás, la piedra; Gastón, el cronómetro, la condición de Nadia dicha a Lucía y la réplica cortada; Dekker, carga, saca a Tomás con Gastón y releva a Lucía; Facundo, a pie hasta la ruta y vuelta con Gendarmería; Valeria, al motor bajo las piedras | En su lugar |
-| Ibarra | Pedro lo identifica por los guantes como quien hizo estallar las cargas. Gendarmería lo baja de la ladera entre dos | Cerrado en escena, bajo custodia |
+| Ibarra | Pedro atribuye la detonación al custodio de guantes a partir de lo que vio y oyó. Gendarmería lo baja de la ladera entre dos | Cerrado en escena, bajo custodia |
 
 ## Lo que el lector ya vio de la historia secreta
 
-- Las revelaciones acumuladas hasta cap-33 siguen en su foto. La clausura de 1953 se repite en el presente. El parte de Pedro identifica al custodio que detonó las cargas y a Olaciregui como quien dio la orden. La galería vuelve a quedar bajo tierra y Tomás sostiene las piedras hasta que sacan al último ausente.
+- Las revelaciones acumuladas hasta cap-33 siguen en su foto. La clausura de 1953 se repite en el presente. Pedro declara cómo llegó a atribuirle la voladura al custodio y la orden a Olaciregui. La ladera vuelve a cerrar la galería y Tomás sostiene las piedras sobre la gente hasta que evacúan al último ausente.
 - El epígrafe registra el pedido de Raúl en 1997 («saber qué es») y el contenido («una muchacha que dice nombres. Una playa de noche.»).
 
 ## Curva de tensión
@@ -93,7 +93,7 @@ Foto del estado del libro **después de cap-34** («El alba»), sobre el texto v
 | cap-31 | 6 | Lo de Julián, la franja rayada, la promesa grabada y la guardia | El respiro de las mantas da paso a la disputa en el retén. La vigilancia en la otra orilla prepara el cruce. En la mesa sube la presión con la apuesta y la promesa de Pedro. Corta en una réplica sin respuesta |
 | cap-32 | 9 | los disparos, el casco en el borde del bajo y la mano de Pedro | Primer tiempo del clímax. La espera se tensa con el hombre ido, los cajones y los faros. Las velas llevan el conflicto a la playa. El corte del cable precipita la entrada al agua |
 | cap-33 | 8 → 9 | las ofertas; la evacuación; el lugar vacío de Ibarra | Segundo tiempo del clímax. La guardia sostiene una meseta de tensión, con el respiro de la planilla y el mate. Las entradas de Caroline, Funes, Kreimer y Olaciregui precipitan el cierre. |
-| cap-34 | 10 → 5 | las cargas, las piedras suspendidas, el relevo y la muerte de Tomás | el cruce y el suero separan el derrumbe del relevo. La duración de la guardia se conoce desde Lucía. Baja con el parte y la llegada de la grúa. Dan respiro el mate y el deletreo de Yáñez |
+| cap-34 | 10 → 5 | las piedras suspendidas, el relevo y la muerte de Tomás | La caída de la ladera lleva al rescate y al cruce de Malena. El suero da una pausa antes de pasar a Lucía, que mide el sostén mientras rescatan a Tomás. La muerte desplaza la tensión al parte. El mate y el deletreo de Yáñez dan respiro antes del izado |
 
 ## Voces
 
@@ -119,11 +119,11 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-33 s
 | motivo | dónde apareció | estado |
 |---|---|---|
 | testigo | «La enfermera es testigo.»; los de las velas «mirando el agua»; el oficial que escribe; el epígrafe, «Testigos: ninguno» | **se carga** (hacia el registro y la causa) |
-| grabación | ninguna: el teléfono de Malena no graba; la libreta del oficial y la planilla reemplazan a la cámara | descansa |
+| grabación | Malena entra con el teléfono guardado. El registro de la madrugada pasa por la planilla y la libreta del oficial | descansa |
 | memoria | el párrafo de la vuelta; «Pedro había visto esa cara por primera vez en 1996, por un parabrisas, sin bajarse del auto.» | se gasta |
-| silencio | Lucía no le contesta a Gastón; «Pedro tardó en contestar.»; «Olaciregui tenía los ojos en el agua.»; Pedro se guarda el dolor del pecho | fuerte |
+| silencio | Lucía guarda silencio ante Gastón y entra. Pedro se guarda el dolor de pecho y hace una pausa al dar la hora. Olaciregui tiene los ojos en el agua mientras el oficial escribe | se carga |
 | guardia | «Yo miro la ladera»; «Suelte, Tomás.»; el relevo hasta el día; el parte | **pagado** |
-| relojes | el reloj de Anselmo parado con el pulgar, en las dos y catorce, y en el puño de Pedro en la última imagen; el cronómetro de Raúl, largado y parado por Lucía: «cuarenta y un minutos»; el teléfono de Gastón, sin cifra | **punto final**; a partir de cap-35, solo el reloj en el bolsillo de Pedro |
+| relojes | El reloj de Anselmo fija las 02:14 y pasa al puño de Pedro. Lucía mide cuarenta y un minutos con el cronómetro de Raúl. Gastón consulta en su teléfono la hora de la muerte y Pedro la dice en voz alta | se carga (el reloj de Tomás sigue con Pedro) |
 | manos | la palma de Tomás; la de Lucía «lejos de la de él»; la mano de Malena separada; la mano que no cierra; la de Olaciregui que se cierra en puño; el puño de Tomás abierto dedo por dedo; la última mano en el casco y el buzo que lleva a la mujer del codo | **décimo capítulo seguido**; a partir de cap-35, descanso (ficha) |
 | frío | la nieve que no se derrite en la frente de Tomás; los labios morados; «El frío le agarró las piernas y le cortó el aire.»; el temblor | se gasta (último capítulo en el agua) |
 | fuego | los fogones que arden solos; el que revienta en chispas y se apaga en la nieve; el fuego nuevo de la playa del costado; las rodillas de Gastón que humean | se gasta |
@@ -139,24 +139,24 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-33 s
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-01 Lucía y Pedro | Ella le pide que espere antes de relevar y al despertar lo tutea por primera vez. Él le da la hora: «—A las tres y cincuenta.» | 0 |
+| R-01 Lucía y Pedro | Ella lo frena cuando propone relevar a Tomás. Al despertar lo tutea por primera vez. Pedro, que estaba junto a Tomás, le da la hora de la muerte | 0 |
 | R-02 Pedro y Malena | **Él la saca**: le separa la mano, la carga; «Ya salimos, Male»; ella vuelve y se sienta a su lado sin hablar; «Malena Freire. Mi hija.» | 0 |
-| R-03 Pedro y Javier | Por Tomás («a quién ir a ver los domingos») y el parte («sin novedad, señor»): el hijo vuelve | 0 |
+| R-03 Pedro y Javier | Tomás le devuelve a Pedro el compromiso de ver a su hijo los domingos. Al dar el parte, Pedro recuerda el «sin novedad, señor» de su padre | 0 |
 | R-05 Lucía y Kreimer | Sin beat (Kreimer cruzado ausente, visto por Pedro) | 1 |
 | R-05 Pedro y Kreimer (lateral) | Sin beat | 2 |
 | R-06 Pedro y Olaciregui | **Acusado y testigo**: el nombre y el grado en el parte; Olaciregui no contesta | 0 |
 | R-07 Lucía y Raúl | **Se carga**: el cronómetro de su padre mide a Tomás; el epígrafe de Raúl, 1997 | 0 |
-| R-08 Lucía y Tomás | **Cerrada en página**: «Todavía no.»; ella le pide que suelte y él objeta de usted: «Esas no las va a ver usted, señora.» / «Suelte, Tomás.» | 0 |
+| R-08 Lucía y Tomás | Último intercambio en vida. Lucía espera a que salgan los ausentes, se hace cargo del paso y le pide que suelte. Le queda por anotar la hora de la muerte, que le da Pedro | 0 |
 | R-09 Pedro y Tomás | **Cerrada**: «Llévese a la chica»; el reloj | 0 |
 | R-10 Tomás y Olaciregui | Cerrada en cap-33. Coinciden en el agua al inicio, sin hablar | — |
 | R-11 Lucía y Gastón | Le devuelve el cronómetro; le dice la condición de Nadia y ella no le contesta; entra a sacar a Tomás bajo las piedras de ella; «le saco la mano aunque me…» | 0 |
 | R-12 Pedro y Valeria | «—Lléveme de vuelta.» / «—No, capitán.» | 0 |
-| R-13 Lucía y Dekker | Entra bajo las piedras de ella a sacar a Tomás. Gastón anuncia que la releva a los diez minutos y luego Pedro ve a Dekker «de pie en el agua» | 0 |
+| R-13 Lucía y Dekker | Él entra bajo las piedras de Lucía a sacar a Tomás. Gastón anuncia el relevo a los diez minutos. Cuando Medina trae a Lucía, Dekker falta en la lancha y Pedro deduce que se quedó sosteniendo | 0 |
 | R-14 Lucía y Nadia | Tenue: Lucía rompe la condición de Nadia; Nadia le da gente para el relevo | 0 (tenue) |
 | R-15 Lucía e Ismael | Sin beat | 1 |
 | R-17 Lucía e Ibarra | **Cerrada**: bajado con los guantes puestos | 0 |
 | R-18 Malena y Olaciregui | Sin beat desde que coincidieron al entrar en cap-33 | 1 |
-| R-19 El oficial del parte | **Empieza**: escribe con lápiz; «Yáñez, ¿cómo se escribe?» | 0 |
+| R-19 El oficial del parte | Empieza en la playa. El oficial verifica cómo se escribe Yáñez y consigna el nombre de Olaciregui pese a la objeción del superior | 0 |
 | Lucía y Olaciregui (lateral) | Sin beat | 1 |
 | Lucía y Caroline (sin ID) | Sin beat | 1 |
 | R-04 Lucía y Susana | Sin beat | 5 (**alerta**) |
@@ -166,7 +166,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-33 s
 
 ## Agencia
 
-Pedro respeta el turno de Malena al inicio, la saca bajo las piedras en la segunda sección y se desploma en la tercera. En la sexta demora su evacuación hasta dar el parte y nombrar a Olaciregui. Lucía dirige la evacuación. En la cuarta elige dónde pararse y qué sostener para que saquen a Tomás. Tomás toma la guardia y se queda hasta que sale el último ausente. Ambos protagonistas actúan sobre el curso de los hechos.
+Pedro respeta el turno de Malena y, cuando Tomás se lo pide, la saca del agua. Intenta volver. Desde la camilla exige dar el parte y nombra a Olaciregui. Lucía dirige la evacuación, elige dónde pararse y qué piedras sostener para que saquen a Tomás. Tomás toma la guardia y sostiene hasta que sale el último ausente. Malena y la mujer de Cosquín asumen sus turnos por iniciativa propia. Los dos protagonistas cambian el curso de los hechos.
 
 ## Tema: hablar o callar
 
@@ -177,6 +177,8 @@ Pedro respeta el turno de Malena al inicio, la saca bajo las piedras en la segun
 - Olaciregui: calla; oye su nombre en el parte con los ojos en el agua.
 - Ismael: dice lo que vio en una línea, «a nadie».
 - Nadia le dice a Pedro «Usted lo conocía» al entregarle el reloj. Ante Funes dice «—Era de mi hermano —dijo Nadia.» y recupera la piedra.
+- Malena responde con su edad cuando el oficial pregunta. Pedro acaba de nombrarla como su hija.
+- El prefecto de más grado pide que conste su desacuerdo con la negativa al traslado y luego objeta la inclusión del nombre. El oficial joven escribe el nombre en la libreta.
 
 ## Última aparición
 
@@ -188,7 +190,7 @@ Pedro respeta el turno de Malena al inicio, la saca bajo las piedras en la segun
 | Malena Freire | cap-34 (sentada en un tronco junto a la camilla, la manta sobre la cabeza) |
 | Gastón Quiroga | cap-34 (junto al fuego, sin campera) |
 | Nadia Acosta | cap-34 (con los ausentes; la piedra de Julián en la mochila) |
-| Owen Dekker | cap-34 (del otro lado, de pie en el agua, después de Lucía) |
+| Owen Dekker | cap-34 (vuelve con Medina hacia Lucía. Su ausencia en la lancha permite a Pedro deducir que quedó sosteniendo) |
 | Facundo Tello | cap-34 (junto a la camilla, con un gorro prestado) |
 | Valeria Medina | cap-34 (al motor de la lancha; trae a Lucía en brazos) |
 | Ismael Cejas | cap-34 (descalzo en el agua, mirando lo que cayó) |
@@ -211,12 +213,16 @@ Pedro respeta el turno de Malena al inicio, la saca bajo las piedras en la segun
 | el reloj de Anselmo | cap-34 (en el puño de Pedro, parado en las dos y catorce, envuelto en el tiento) |
 | el cronómetro de Raúl | cap-34 (en la mano de Lucía; marcó cuarenta y un minutos) |
 | la planilla | cap-34 (Lucía escribe algo al final) |
+| el croquis de clausura | cap-34 (Pedro lo recuerda antes de la caída y lo menciona en el parte) |
+| el teléfono de Malena | cap-34 (guardado en el buzo al entrar a su turno) |
+| el teléfono de Gastón | cap-34 (junto al fuego, para consultar la hora) |
+| las cargas | cap-34 (los tres golpes. Pedro las vincula con los cajones y la orden de clausura en su parte) |
 | la piedra de Julián | cap-34 (en la mochila de Nadia, entre las bolsas vacías) |
 | la lapicera de Kreimer | cap-33 (sobre la piedra blanca; cap-34 no la nombra) |
 | la lancha del vecino | cap-34 |
 | la casa de Tomás | cap-34 (vista de enfrente: mancha negra y chapa doblada) |
-| la camioneta de la Custodia | cap-34 (por Facundo; atravesada en la huella) |
-| la estación de Gastón | cap-33 |
+| la camioneta de la Custodia | cap-34 (Facundo cuenta de quién era y por quiénes venía. Gendarmería llega por detrás de la camioneta atravesada) |
+| la estación de Gastón | cap-31 en escena. Aludida por el pronóstico en cap-33 |
 | la astilla de Javier | cap-29 (la de H-9, en el epígrafe de cap-34, 1997) |
 | la bitácora de Dalldorf | cap-28 |
 
@@ -224,31 +230,31 @@ Capítulos desde el último respiro: 0 (la de Cosquín; «Yáñez, ¿cómo se es
 
 ## Apertura y cierre
 
-- **Apertura:** en acción («Pedro tenía a un ausente agarrado por debajo de los brazos»), con el párrafo de memoria adentro. Distinta de cap-33 (continuación con un grito).
-- **Cierre:** imagen. La mujer de Cosquín suelta, la grúa saca el casco y la gente mira hacia la ladera. «Las piedras aguantaron.» Pedro tiene el reloj en el puño y el oficial sigue escribiendo. Última oración «La lancha de Prefectura lo esperaba con el motor prendido.»
+- **Apertura.** En acción, con Pedro cargando a un ausente. Dentro de la primera sección, vuelve a su despertar pasada la medianoche y a la entrada de Malena a las 02:05.
+- **Cierre.** Imagen. La grúa saca el casco y las piedras aguantan. Pedro tiene el reloj en el puño y el oficial sigue escribiendo. Última oración «La lancha de Prefectura lo esperaba con el motor prendido.»
 
 ## AJUSTA (para las fichas futuras)
 
-Las referencias A-1 y A-3 a A-16 conservan la numeración del cierre anterior. Los cinco ajustes del recierre del 2026-11-30 están marcados **Beta**.
+La numeración conserva las referencias del cierre anterior. Los seis ajustes de la beta están marcados **Beta**.
 
 - **A-1. Llegadas al alba.** Gendarmería baja «Con la primera claridad», a pie y por detrás de la camioneta atravesada. Prefectura entra «con la luz». El obstáculo se ve en la huella y Facundo transmite la condición de Prefectura. La hora de las siete pertenece al planteo anterior.
-- **A-3. Parte de Pedro (Beta).** Ante el oficial, Pedro da su nombre, su grado y la ubicación del documento. Cuenta quién mandó seguir izando con gente en la rampa. Remite las horas a la planilla de Lucía. Da la orden de clausura de 1953, el croquis, las tres cargas y el custodio de guantes. Dice «—Por orden del contraalmirante retirado Ernesto Olaciregui —dijo.» y el oficial escribe «contraalmirante (R)». Pedro le muestra las agujas del reloj y dice «—Dos y catorce.» El oficial borra al oír «—Voladura. Ponga voladura.» Pedro identifica a Tomás y dice hasta cuándo sostuvo («—Hasta que salió el último.») y cuándo murió («—Tomás Yáñez. Murió a las tres y cincuenta.»). El oficial verifica la grafía con él. Pedro da el nombre y el parentesco de Malena, y ella da su edad. Antes de empezar el parte, Pedro pide que conste su negativa al traslado con la hora y Nadia como testigo. El prefecto de más grado pide que conste también su disconformidad. El parte sigue en curso al cierre. Cap-37 conserva el reconocimiento del oficial por la corrección de derrumbe a voladura, que Lucía conoce por Pedro fuera de escena.
+- **A-3. Parte de Pedro (Beta).** Pide que conste la negativa al traslado, con la hora y Nadia como testigo. El prefecto de más grado pide que conste su desacuerdo. Pedro declara quién mandó seguir izando con gente en la rampa y remite las horas a la planilla de Lucía. Expone cómo llegó a atribuirle la voladura al custodio de guantes y la orden a Olaciregui. El superior objeta: «—Eso no va en un parte —le dijo el de más grado al oficial.» El joven escribe «contraalmirante (R)». Pedro muestra el reloj, hace escribir «Voladura. Ponga voladura.» y da el nombre de Tomás, cuánto sostuvo y cuándo murió. El oficial comprueba la grafía. Pedro identifica a Malena y ella da su edad. El parte sigue en curso al cierre. En cap-37, Pedro identifica al oficial por haber escrito el nombre pese a la objeción.
 - **A-4. Estado de Pedro.** Suero en el brazo izquierdo, dolor en el medio del pecho y mano derecha que no cierra. Reloj en la mano izquierda. Camilla de troncos en la orilla de la playa del costado y lancha de Prefectura lista.
 - **A-5. Último turno (Beta).** La mujer de Cosquín suelta cuando el buzo le toca el brazo y queda inmóvil en el agua. El buzo la lleva del codo hacia la orilla antes de que la grúa saque el casco. La página muestra el comienzo del costo. Su vuelta queda fuera de escena.
 - **A-6. Facundo.** Llega con pan y responde a tres preguntas: caminó hasta la ruta, la consigna pidió gente por radio y esperaron la luz. La camioneta era de la Custodia, Funes se le cruzó y en el portón eran dos. El vecino llamó del fijo, Prefectura esperaba la luz y darían la vuelta si aparecía un arma. Después ve la manta y los zapatos de Tomás. Pedro le muestra el reloj y Facundo se limita a mirarlo.
 - **A-7. Segundo cruce de Lucía.** Vuelve hacia el relevo «antes de que hubiera luz». Al final levanta el cronómetro y «escribió algo en la planilla». El renglón queda sin transcribir.
-- **A-8. Dekker y los turnos.** Dekker y Gastón sacan a Tomás. Gastón anuncia diez minutos hasta el relevo de Lucía y Pedro ve luego a Dekker de pie en el agua. El relevo sigue a diez minutos por mano. Al final «Las piedras aguantaron.»
+- **A-8. Dekker y los turnos (Beta).** Dekker y Gastón sacan a Tomás. Gastón anuncia que Dekker irá por Lucía a los diez minutos. A Pedro le basta ver que falta en la lancha cuando Medina la trae: «En la lancha faltaba Dekker, y Pedro entendió que se había quedado con la mano en el casco.» La duración exacta del turno de Lucía queda fuera de escena. El relevo sigue a diez minutos por mano. Cuando sale el casco, «Las piedras aguantaron.»
 - **A-9. Custodia al alba.** Desarman a Funes, a sus hombres y a los tres viejos. Al de los guantes lo bajan de la ladera con los guantes puestos. A Olaciregui le dejan un gendarme al lado.
 - **A-10. Reloj de Anselmo.** Tomás lo abre por detrás y lo para con el pulgar «contra la máquina, hasta pararla». Las dos y catorce quedan en las agujas. Nadia lo envuelve en el tiento y se lo da a Pedro. El reloj fija la hora. La quietud corresponde al pedido con la palma en el casco.
 - **A-11. Grafías y lugares.** «Male», «La enfermera» (Nadia), «la doctora Etchart» (Lucía), «Los del portón». La franja de agua llega hasta la lancha. La franja de tierra queda bajo la ladera.
 - **A-12. Trato de Lucía a Pedro.** Empieza a tutearlo con «—¿Estabas con él? —le preguntó a Pedro—. ¿A qué hora?» Cap-35 ya recoge el trato.
 - **A-13. Qué sabe Pedro del relevo.** Gastón le anuncia que Dekker vuelve por Lucía a los diez minutos. Pedro está en la playa del costado cuando Lucía releva a Tomás. La elección de las piedras y el tiempo que sostuvo Tomás se conocen por Lucía. En cap-38 la duración la da ella.
-- **A-14. Hora de la muerte (Beta).** Gastón mira el teléfono y le dice la hora a Pedro, con la cifra elidida en la narración. Lucía vuelve después, ve la manta y pregunta. Pedro tarda y le contesta «—A las tres y cincuenta.» Lucía sabe la hora por Pedro desde este capítulo. Esa respuesta corrige el dato que la cronología del cierre anterior daba por vigente. El parte vuelve a fijar la misma hora.
-- **A-15. Duración.** Lucía mide los cuarenta y un minutos de Tomás con el cronómetro de Raúl. El reloj de Anselmo da las 02.14 de la voladura. De ambas referencias se deducen las 02.55 para el relevo. Cap-37 retoma la duración en el epígrafe y cap-38 por Lucía.
-- **A-16. Cómo se hace el relevo (Beta).** Lucía busca un sitio sin piedras encima y alumbra las que va a sostener. «Los fogones los dejó afuera. Apoyó la palma en el casco, lejos de la de él, y pidió el casco y esas piedras.» Pide antes de que él suelte. Al soltar Tomás, las piedras de los fogones caen y las de la franja quedan quietas. Al alejarse la lancha, Lucía suelta el puñado. La cronología y el glosario del cierre anterior conservan la formulación previa del pedido y de la franja.
+- **A-14. Hora de la muerte (Beta).** Gastón consulta el teléfono y le da la hora a Pedro. El narrador elide la cifra hasta que Lucía ve la manta y pregunta. Pedro le responde «—A las tres y cincuenta —dijo Pedro, al rato.» La misma hora queda en el parte. La fila de las 03.50 de `biblia/cronologia.md` aún recoge la réplica anterior.
+- **A-15. Duración.** Lucía mide cuarenta y un minutos con el cronómetro de Raúl. El reloj de Anselmo da las 02:14 de la voladura. De ambas referencias se deducen las 02:55 para el relevo. La duración vuelve en el epígrafe de cap-37 y Lucía la dice en voz alta en cap-38.
+- **A-16. Cómo se hace el relevo (Beta).** Lucía busca un sitio sin piedras encima, a un paso de Tomás, y alumbra las que va a sostener. «Los fogones los dejó afuera. Apoyó la palma en el casco, lejos de la de él, y pidió el casco y esas piedras.» Cuando él suelta, caen las piedras de los fogones y quedan quietas las del paso de rescate. Lucía suelta el puñado cuando se aleja la lancha. La cronología y el glosario todavía citan la formulación anterior del pedido y de la franja.
 - **A-17. Orden de escenas (Beta).** El cruce de Pedro con Malena, la negativa de Medina y el suero ocurren en la tercera sección, antes del relevo desde Lucía en la cuarta. La quinta vuelve a Pedro: oye caer las piedras desde el cartón y ve llegar a Tomás. La sexta sigue desde el relevo de madrugada hasta la grúa.
 
-**Ledger.** P-057 (el reloj) y P-501 (el oficial) conservan las cuatro anclas de siembra literales. Pagos en cap-34: P-024, P-026, P-027, P-030, P-031, P-032, P-038, P-047, P-066, P-071, P-083, P-089, P-091, P-092, P-099 y P-503. P-134 se desarma. Pagos parciales: P-039, P-040, P-041, P-051, P-067 y P-074. Progresos: P-050, P-078, P-518 y P-521 (dedos de Olaciregui). Eco de P-079 y consecuencia de P-054.
+**Ledger.** P-057 (el reloj) y P-501 (el oficial) conservan cuatro anclas de siembra literales. Se actualizaron las citas de P-027 (atribución de las cargas), P-032 (polvo suspendido), P-066 (relevo de Dekker) y P-518 (lápiz del oficial). Pagos en cap-34: P-024, P-026, P-027, P-030, P-031, P-032, P-038, P-047, P-066, P-071, P-083, P-089, P-091, P-092, P-099 y P-503. P-134 se desarma. Pagos parciales: P-039, P-040, P-041, P-051, P-067 y P-074. Progresos: P-050, P-078, P-518 y P-521. Eco de P-079 y consecuencia de P-054.
 
 ## Para el próximo capítulo
 

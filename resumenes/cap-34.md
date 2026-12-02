@@ -1,20 +1,20 @@
 # cap-34 — El alba
 
-**Punto de vista:** Pedro, salvo la cuarta sección, desde Lucía. Jueves 23 de julio de 2026, de la madrugada al alba.
+**Punto de vista.** Pedro, salvo la cuarta sección, desde Lucía. Jueves 23 de julio de 2026, de madrugada al alba.
 
-Pedro carga a un ausente mientras alguien sube por la ladera. Recuerda que Nadia lo abrigó al despertar y que a las dos y cinco vio a Malena meterse al lago a su turno. Tres golpes preceden la voladura. Una piedra deja ausente a Malena. Tomás apoya la palma en el casco y detiene con el pulgar el reloj de Anselmo. Las piedras del radio quedan suspendidas. Fuera de él, la ladera sepulta la franja vacía. Lucía le explica a Pedro por qué todavía deben dejar a Tomás sosteniendo. Tomás le pide que se lleve a Malena y Pedro la carga hasta la lancha.
+Pedro carga a un ausente y oye rodar piedras en la ladera. Recuerda las mantas de Nadia, la guardia de Tomás y la entrada de Malena a las dos y cinco. Tras tres golpes, una piedra alcanza a Malena y el casco se corre. Tomás apoya la palma en el casco y para el reloj de Anselmo. Sostiene las piedras sobre la gente. La ladera cae fuera del radio, sobre la franja vacía. Lucía frena el relevo. Tomás le pide que se lleve a Malena y Pedro le separa la mano del casco y la carga.
 
-En la playa del costado, Medina le impide volver porque tiembla. Ismael despierta y dice que vio muertos. Pedro cae y Nadia le pone suero. Cuando ya evacuaron al último ausente, Lucía alumbra las piedras sobre Tomás y la franja de agua hasta la lancha. Pide el casco y esas piedras. Al soltar Tomás, caen las de los fogones. Lucía mide cuarenta y un minutos. Gastón y Dekker lo sacan.
+En la otra playa, Medina le impide volver porque tiembla. Olaciregui cruza solo. Ismael dice que vio muertos. Pedro cae y Nadia le pone suero. Evacuado el último ausente, Lucía pide sostener el casco y las piedras que alumbra sobre Tomás y su salida. Al soltar él, caen las de los fogones. Lucía mide cuarenta y un minutos. Dekker y Gastón sacan a Tomás.
 
-Malena vuelve y se sienta junto a Pedro. Nadia le entrega el reloj, cuyas agujas marcan las dos y catorce. Gastón consulta su teléfono y le da a Pedro la hora de la muerte. Cuando Lucía vuelve y lo tutea, Pedro le contesta «—A las tres y cincuenta.» Lucía vuelve al relevo.
+Cuando Medina trae a Lucía, Pedro deduce que Dekker la relevó. Malena vuelve al lado de su padre. Nadia le cubre la cara a Tomás y le da a Pedro el reloj parado a las dos y catorce. Gastón consulta el teléfono. Lucía ve la manta, tutea a Pedro y recibe de él la hora de la muerte, las tres y cincuenta. Luego vuelve al relevo.
 
-Al alba, Facundo explica que la camioneta era de la Custodia. Gendarmería desarma a Funes, sus hombres y los tres viejos y Nadia recupera la piedra de Julián de manos de Funes. Pedro demora la evacuación para atribuir la voladura a una orden de Olaciregui ante un oficial de Prefectura. Un buzo guía del codo a la mujer de Cosquín tras su turno y la grúa saca el casco.
+Facundo llega con Gendarmería al alba e identifica la camioneta de la Custodia. Desarman a Funes y Nadia recupera la piedra de Julián. Pedro demora el traslado para dar el parte. Atribuye la voladura al custodio de guantes por orden de Olaciregui. El oficial escribe el nombre pese a la objeción del superior. La de Cosquín suelta el casco. Un buzo la guía del codo. La grúa iza el casco.
 
-**Apertura:** en acción con una vuelta atrás. **Cierre:** imagen. Última oración: «La lancha de Prefectura lo esperaba con el motor prendido.»
+**Apertura.** En acción, con una retrospección. **Cierre.** Imagen. Última oración «La lancha de Prefectura lo esperaba con el motor prendido.»
 
 ## Imágenes ya usadas: no repetir
 
-- Mantas al agua, polvo suspendido, coihues que se acuestan.
-- Pulgar contra la máquina del reloj, haz limpio hasta la nieve.
-- Puño de Olaciregui, suero en una rama, nieve intacta en la frente de Tomás.
-- Pan duro en servilleta, camilla de troncos, chapa doblada enfrente.
+- Mantas al agua, polvo suspendido y coihues que se acuestan.
+- Pulgar contra la máquina del reloj y haz limpio hasta la nieve.
+- Puño de Olaciregui, suero en una rama y nieve intacta en la frente de Tomás.
+- Pan duro en servilleta, camilla de troncos y chapa doblada enfrente.

@@ -923,40 +923,45 @@ Registro que solo crece: una fila por cada dato importante que un personaje apre
 | Pedro Freire | Malena sostiene el casco y aún le faltan ocho minutos | cap-33 | va hacia ella y Lucía le dice «Usted carga. A ella le faltan ocho minutos.» |
 | Lucía Etchart | Tomás dice que se acuerda de todo y decide quedarse junto a Olaciregui | cap-33 | oye «Me acuerdo de todo» dirigido a Olaciregui ausente. Lo ve con el reloj abierto hacia la ladera y le pide a Dekker que lo deje |
 | Lucía Etchart | El hombre de los guantes ya no está en la orilla. Las huellas llevan hacia la ladera, que sigue a oscuras | cap-33 | al cargar el segundo viaje ve la piedra con la nieve barrida y el rastro |
-| Pedro Freire | Tomás hace guardia sobre la ladera | cap-34 | le lleva una manta y Tomás le dice «—Yo miro la ladera —le dijo—. Usted mire a los suyos.» |
-| Pedro Freire | Malena entra sola a su turno, a las dos y cinco, con el teléfono en el buzo | cap-34 | la ve desde el fuego y Lucía lo manda a cargar |
-| Pedro Freire | Las cargas tiran la ladera sobre la franja vacía. Las piedras del radio quedan suspendidas | cap-34 | siente tres golpes y ve la caída por fuera de la piedra blanca. Reconoce el croquis y después declara lo que sabe de la orden de clausura de 1953 |
-| Pedro Freire | Tomás sostiene las piedras sobre la gente. Si lo relevan en ese momento, esas piedras caen | cap-34 | corre hacia el agua y Lucía lo frena: «—Las que ve él, las ve él —dijo—. Si saca la mano, caen. Ahí.» |
-| Pedro Freire | Tomás quiere que se lleve a Malena y se queda sosteniendo | cap-34 | «Usted tiene a quién ir a ver los domingos. Llévese a la chica.» |
-| Lucía Etchart | Tomás manda a Pedro con Malena y se queda sosteniendo | cap-34 | lo oye mientras dirige la evacuación en la orilla |
-| Pedro Freire | Los que tiemblan se quedan en la playa del costado | cap-34 | Medina le impide subir de vuelta por indicación de Nadia y le señala el temblor |
-| Ismael Cejas | Las figuras que vio eran muertos | cap-34 | recupera la conciencia en la playa del costado: «—Eran muertos —dijo, a nadie—. No eran ángeles.» |
-| Pedro Freire | Con nevada nadie cruza hasta la luz | cap-34 | Nadia se lo dice al ponerle suero después de la caída |
-| Pedro Freire | Malena respira bien. Solo ella sabe qué pidió | cap-34 | se lo dice Nadia junto al fuego cuando él pregunta por su hija y cuánto le falta |
-| Lucía Etchart | Puede mantener el casco y las piedras que alumbra sobre Tomás y la franja. Al soltar él, caen las otras | cap-34 | alumbra el trayecto de rescate y pide el casco y esas piedras antes de que él saque la mano |
-| Lucía Etchart | Tomás sostuvo cuarenta y un minutos | cap-34 | para el cronómetro que había largado cuando las piedras quedaron en el aire |
-| Tomás Yáñez | Los fogones ya están vacíos y Lucía puede tomar el relevo para que lo saquen | cap-34 | Lucía le pide que suelte después de apoyar la palma: «—En los fuegos no hay nadie. Suelte, Tomás.» |
-| Gastón Quiroga | Lucía vuelve a entrar pese a la instrucción de Nadia y mantiene quietas las piedras de la franja de agua | cap-34 | la ve desde la orilla y pasa bajo esas piedras con Dekker para sacar a Tomás |
-| Owen Dekker | Lucía mantiene quieta la franja por donde pueden sacar a Tomás | cap-34 | entra bajo las piedras con Gastón, lleva a Tomás a la lancha y vuelve a la orilla del casco |
-| Pedro Freire | Gastón espera que Dekker releve a Lucía a los diez minutos | cap-34 | Gastón se lo dice junto al fuego. Pedro ve después a Dekker de pie en el agua |
-| Pedro Freire | El reloj de Anselmo quedó parado a las dos y catorce | cap-34 | Nadia abre el puño de Tomás y le entrega el reloj con la tapa de atrás abierta |
-| Pedro Freire | Tomás murió a las tres y cincuenta | cap-34 | Nadia le tapa la cara a Tomás. Gastón le dice a Pedro la hora del teléfono, que Pedro luego le da a Lucía y al oficial |
-| Lucía Etchart | Tomás murió a las tres y cincuenta. Pedro estaba con él | cap-34 | vuelve en la playa del costado, ve la manta tapada y pregunta. Pedro le responde «—A las tres y cincuenta.» |
-| Gastón Quiroga | Tomás murió. La hora es la del teléfono que consulta para Pedro | cap-34 | está junto al fuego cuando Nadia tapa a Tomás y Pedro le pide la hora |
-| Malena Freire | Su padre está tendido con suero y Tomás ha muerto | cap-34 | al volver se sienta al lado de Pedro y está allí cuando Nadia tapa a Tomás |
-| Pedro Freire | Facundo llegó a pie hasta la ruta. La consigna pidió refuerzos por radio y esperaron la luz | cap-34 | Facundo se lo cuenta al llegar con Gendarmería |
-| Pedro Freire | La camioneta nocturna era de la Custodia y venía por los suyos. Funes le cortó el paso. En el portón eran dos | cap-34 | Facundo le contesta junto a la camilla |
-| Pedro Freire | El vecino llamó desde el fijo. Prefectura saldría con luz y el operativo daría la vuelta si aparecía un arma | cap-34 | Facundo le cuenta lo del llamado y la condición. Dice que les preguntó por dónde |
-| Facundo Tello | Tomás murió. Pedro tiene su reloj | cap-34 | ve los zapatos bajo la manta y Pedro le muestra el reloj |
+| Pedro Freire | Tomás toma la guardia sobre la ladera | cap-34 | le lleva una manta y Tomás le dice «—Yo miro la ladera —le dijo—. Usted mire a los suyos.» |
+| Tomás Yáñez | Pedro ve a su hijo los domingos y el hijo ignora lo de la playa | cap-34 | se lo pregunta y Pedro responde «—Lo voy a ver los domingos. No sabe nada de esto.» |
+| Pedro Freire | Malena entra al agua a las dos y cinco, sola y con el teléfono en el buzo | cap-34 | la ve desde el fuego. Lucía lo manda a cargar |
+| Pedro Freire | Una piedra alcanza a Malena y el casco se corre. Tomás apoya la palma, para el reloj y sostiene las piedras sobre la gente | cap-34 | lo ve junto a la lancha tras sentir los tres golpes |
+| Pedro Freire | La ladera cae sobre la franja vacía, más allá de la piedra blanca | cap-34 | ve caer la tierra fuera del radio, mientras las piedras sobre la gente siguen suspendidas |
+| Pedro Freire | Las piedras que ve Tomás caerán si él saca la mano. Todavía hay gente debajo | cap-34 | ofrece relevarlo y Lucía lo frena: «—Las que ve él, las ve él —dijo—. Si saca la mano, caen. Ahí.» |
+| Pedro Freire | Tomás se queda sosteniendo y quiere que se lleve a Malena | cap-34 | le dice «Usted tiene a quién ir a ver los domingos. Llévese a la chica.» |
+| Lucía Etchart | Tomás manda a Pedro a sacar a Malena | cap-34 | lo oye mientras dirige la evacuación |
+| Pedro Freire | Medina aplica la indicación de Nadia de mantener en la playa del costado a quienes tiemblan | cap-34 | Medina le impide volver y le señala el temblor de la mano en la borda |
+| Pedro Freire | Olaciregui ha vuelto y cruza a pie hasta la playa del costado | cap-34 | lo ve salir del agua y sentarse al borde de la luz |
+| Ismael Cejas | Las figuras que vio eran muertos | cap-34 | vuelve de su ausencia y dice «—Eran muertos —dijo, a nadie—. No eran ángeles.» |
+| Pedro Freire | Nadia le impide volver a cruzar con la nevada hasta que haya luz | cap-34 | se lo dice al ponerle suero, después de la caída |
+| Pedro Freire | Malena respira bien. Nadia ignora cuánto le falta para volver y dice que solo Malena sabe qué pidió | cap-34 | le pregunta junto al fuego por su hija y por cuánto le falta |
+| Lucía Etchart | Puede mantener el casco y las piedras que ve sobre Tomás y el trayecto hasta la lancha. Cuando él suelta, caen las de los fogones | cap-34 | alumbra el trayecto, pide el casco y esas piedras antes de que Tomás saque la mano y comprueba el efecto |
+| Tomás Yáñez | Los fogones están vacíos y Lucía está lista para que lo saquen | cap-34 | ella le pide que suelte con la palma ya en el casco: «—En los fuegos no hay nadie. Suelte, Tomás.» |
+| Lucía Etchart | Tomás sostuvo cuarenta y un minutos | cap-34 | para el cronómetro que había largado cuando las piedras se quedaron quietas |
+| Gastón Quiroga | Lucía vuelve a entrar pese a la indicación de Nadia y mantiene quietas las piedras del trayecto de rescate | cap-34 | la ve desde la orilla y pasa bajo esas piedras con Dekker para sacar a Tomás |
+| Owen Dekker | La franja de agua queda transitable bajo las piedras que sostiene Lucía | cap-34 | entra con Gastón, agarra a Tomás de un brazo y lo pasa a la lancha |
+| Pedro Freire | Gastón espera que Dekker releve a Lucía a los diez minutos. Después Pedro deduce que Dekker quedó sosteniendo | cap-34 | Gastón se lo dice junto al fuego. Cuando Medina trae a Lucía, Dekker falta en la lancha |
+| Malena Freire | Pedro está en el cartón, con suero, y Tomás ha muerto | cap-34 | al volver se sienta al lado de su padre. Está allí cuando Nadia le cubre la cara a Tomás |
+| Nadia Acosta | Tomás ha muerto | cap-34 | lo examina junto al fuego y, después de dejarle los dedos en el cuello, le cubre la cara |
+| Pedro Freire | El reloj de Anselmo quedó parado a las dos y catorce | cap-34 | Nadia le abre el puño a Tomás y le entrega el reloj con la tapa de atrás abierta |
+| Gastón Quiroga | Tomás murió y son las tres y cincuenta al comprobar la hora | cap-34 | está junto al fuego cuando Nadia le cubre la cara y consulta el teléfono a pedido de Pedro |
+| Pedro Freire | Tomás murió a las tres y cincuenta | cap-34 | Nadia le cubre la cara a Tomás y Gastón le dice a Pedro la hora que leyó en el teléfono |
+| Lucía Etchart | Tomás murió a las tres y cincuenta | cap-34 | ve la manta tapada, pregunta y Pedro le responde «—A las tres y cincuenta —dijo Pedro, al rato.» |
+| Pedro Freire | Facundo caminó hasta la ruta. Los del portón pidieron gente por radio y esperaron la luz | cap-34 | Facundo se lo cuenta al llegar con Gendarmería |
+| Pedro Freire | La camioneta de anoche era de la Custodia y venía por los suyos. Funes le salió al paso. En el portón eran dos | cap-34 | Facundo le responde junto a la camilla |
+| Pedro Freire | El vecino llamó desde el fijo. Prefectura saldría con la luz por la nevada y darían la vuelta si aparecía un arma | cap-34 | Facundo le cuenta el llamado y la condición que oyó. Les preguntó por dónde venían |
+| Facundo Tello | Tomás murió y Pedro tiene su reloj | cap-34 | ve los zapatos que asoman de la manta y Pedro le muestra el reloj |
+| el gendarme que pregunta quién está a cargo | Lucía dirige el operativo en la otra playa | cap-34 | Pedro le señala la otra orilla y le responde «La de la planilla.» |
 | Nadia Acosta | Funes todavía tenía la piedra de Julián | cap-34 | se la pide al alba, él se la entrega y ella la guarda en la mochila |
-| Pedro Freire | Nadia recupera la piedra de Julián | cap-34 | ve la entrega desde la camilla |
-| El prefecto de más grado | Pedro rechaza la evacuación hasta dar el parte y pide que conste su negativa con hora y testigo | cap-34 | Pedro se lo dice junto a Nadia. El prefecto llama al oficial y expresa su disconformidad |
-| el oficial de Prefectura (P-501) | Pedro Freire es capitán de navío retirado. Su documento está en la campera que tiene Dekker | cap-34 | le pregunta el nombre y por el documento al empezar el parte |
-| el oficial de Prefectura (P-501) | Quién mandó seguir izando con gente en la rampa y dónde están anotadas las horas | cap-34 | Pedro le cuenta la noche desde que oscureció y lo remite a la planilla de la doctora Etchart |
-| el oficial de Prefectura (P-501) | Hubo una voladura a las dos y catorce: tres cargas del procedimiento de clausura de 1953, detonadas por el custodio de guantes por orden del contraalmirante retirado Ernesto Olaciregui | cap-34 | Pedro se lo dicta, le muestra las agujas y le corrige «Derrumbe» por «Voladura» |
-| Ernesto Olaciregui | Pedro lo identifica como quien ordenó la voladura ante el oficial de Prefectura | cap-34 | está sentado a unos pasos con el gendarme y oye el parte |
-| el oficial de Prefectura (P-501) | Tomás Yáñez sostuvo las piedras hasta que salió el último y murió a las tres y cincuenta | cap-34 | Pedro le da la hora, explica cómo se escribe Yáñez y verifica el nombre en la libreta |
-| el oficial de Prefectura (P-501) | La mujer a la que Pedro sacó del agua es su hija Malena Freire, de treinta y cuatro años | cap-34 | Pedro da el nombre y el parentesco; Malena contesta la edad |
+| Pedro Freire | Nadia recupera la piedra de Julián | cap-34 | presencia la entrega desde la playa del costado |
+| el prefecto de más grado | Pedro se niega al traslado hasta dar el parte y pide que conste su negativa con hora y testigo | cap-34 | Pedro se lo dice junto a Nadia. El prefecto expresa su disconformidad y llama al oficial |
+| el oficial de Prefectura (P-501) | Pedro Freire es capitán de navío retirado y dice que su documento está en la campera que tiene Dekker | cap-34 | le pregunta el nombre y por el documento al empezar el parte |
+| el oficial de Prefectura (P-501) | Quién mandó seguir izando con gente en la rampa y dónde puede consultar las horas | cap-34 | Pedro cuenta la noche desde que oscureció y lo remite a la planilla de la doctora Etchart |
+| el oficial de Prefectura (P-501) | Pedro atribuye la voladura de las dos y catorce al custodio de guantes, por orden del contraalmirante retirado Ernesto Olaciregui | cap-34 | Pedro relaciona los tres cajones, la subida a oscuras y los golpes con la orden de clausura de 1953. Le muestra el reloj y le hace escribir «Voladura» |
+| Ernesto Olaciregui | Pedro lo nombra ante Prefectura como quien ordenó la voladura | cap-34 | está sentado a unos pasos, con un gendarme al lado, mientras Pedro da el parte |
+| el oficial de Prefectura (P-501) | Tomás Yáñez sostuvo las piedras hasta que salió el último ausente y murió a las tres y cincuenta | cap-34 | Pedro da los datos y deletrea el apellido. El oficial le muestra la libreta |
+| el oficial de Prefectura (P-501) | La mujer a la que Pedro sacó del agua es su hija Malena Freire, de treinta y cuatro años | cap-34 | Pedro da el nombre y el parentesco. Malena contesta la edad |
 | la de Cosquín | El hombre de la camilla se llama Pedro | cap-34 | le pregunta el nombre y le sostiene el mate mientras toma |
 | Lucía Etchart | Kreimer está internado bajo custodia federal en el mismo hospital, dos pisos debajo de Pedro | cap-35 | el ascensor para frente a la silla del policía y la puerta con la tarjeta «O. Kreimer», el viernes 24 |
 | Lucía Etchart | La historia clínica de Pedro dice «Hipotermia grave». La mano no volverá a cerrar del todo y él no volverá a navegar | cap-35 | Malena se lo dice en el pasillo del hospital el viernes 24, al reprocharle el plan de la playa |
