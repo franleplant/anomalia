@@ -1,17 +1,18 @@
 # cap-09 — En un parte no se redondea
 
-**Qué pasa.** El sábado 9, Pedro borra las marcas de un auto que llegó a la tranquera sin que nadie bajara. Calla. Lucía toca la astilla sin pedir nada y pierde minutos; con guantes y pinza no pasa nada. Sustituye el plomo por un kilo de yerba. El tic del cronómetro de Pedro corta la primera prueba: 1 min 38 s sostenido, 41 min de ausencia. En la segunda, con tope, la yerba se detiene un minuto y Lucía regresa después de 25 min 40 s. Quiere redondear el patrón; Pedro anota la cifra exacta: «En un parte no se redondea.»
+El sábado 9 de mayo, Pedro borra las huellas de un auto que giró en la tranquera y se las guarda. Tocar la astilla con la mano desnuda y sin pedido le cuesta a Lucía un par de minutos. Con guantes o pinza no hay efecto. Cambia el plomo por un kilo de yerba en paquete cerrado. El clic del cronómetro corta la primera prueba tras 1 min 38 s de quietud. Ella pierde 41 min. Por la tarde Pedro cuenta el minuto de quietud acordado. Lucía vuelve a los 25 min 40 s y quiere redondear. Pedro registra la cifra completa y ella le cierra el cuatro.
 
-El domingo 10, Pedro pide ver a su padre de muchacho. Desde otra mirada ve una dársena, unas manos que prenden un fósforo y oye una tos. Regresa una hora y diez después, con las piernas dormidas y tres marcas de uñas. Lucía no pudo despertarlo sacudiéndolo. Él cuenta que el 19 de abril vio el minutero adelantado y creyó haberse dormido parado. Ella registra ese hecho y su propia ausencia del 23 de abril arriba de la misma hoja, sin escribir la explicación del sueño.
+El domingo 10, Pedro pide ver a su padre de muchacho. Ve lo que él tenía delante en la dársena y reconoce el gesto del fósforo y la tos. Vuelve después de una hora y diez. Lucía lo sacudió sin despertarlo. Pedro cuenta que el 19/4 atribuyó al sueño la raya que avanzó el minutero tras tocar la astilla. Ella registra el contacto y la raya. También asienta la quietud del termómetro del 23/4 en Melipal, el pedido no dicho y la ausencia de Pedro de 1 min 6 s.
 
-El lunes 11, Kreimer llama por la denuncia de la gerencia sobre la faja y el uso del instrumento. Lucía le dice que está bien, sin revelar dónde está; Pedro sigue sin saber su apellido. De regreso de Melipal, ven salir el sedán blanco, conducido por el muchacho del hotel. Pedro reconoce la escuela de chofer de la Base. Alguien entró con llave y leyó la planilla; por el olor a cuero, Pedro lo atribuye al hombre de su escalera. Lucía quiere irse. Pedro se queda, entrega la astilla y dice que mirará las puertas. Calla las marcas. Ella añade «leída» a la planilla.
+El lunes 11, Kreimer avisa que la gerencia hizo una denuncia por la faja y el uso del instrumento. Lucía le reserva su paradero. Al volver de Melipal, Pedro reconoce al muchacho del hotel al volante del sedán blanco y coteja la patente. La doble vuelta de llave y la planilla escuadrada delatan la visita. Pedro la atribuye al hombre de la escalera por el olor a cuero. Lucía quiere irse. Pedro decide quedarse y le entrega la astilla para que mida mientras él vigila. Ella registra la intrusión.
 
-**Apertura:** acción, marcas en la nieve. **Cierre:** dato en documento. Última oración: «> 11/5 | 12.40 | cabaña, mesa | — | — | — | — | — | leída».
+**Apertura en acción.** Pedro borra las huellas. **Cierre con un dato en documento.** Último renglón «> 11/5 | 12.40 | cabaña, mesa | — | — | — | — | — | leída».
 
 **Imágenes ya usadas: no repetir**
-- El auto que gira «en tres tiempos, como se gira una lancha en una dársena chica».
-- La yerba que «se clavó en el aire»; el cuatro cerrado con una raya.
-- Las manos en cueva, el fósforo y la tos.
-- La voz ronca, las marcas de uñas y las horas con «igual».
-- El chofer de la Base con la cabeza fija.
-- Las dos vueltas de llave, la planilla escuadrada, el olor a cuero y el bolsillo liviano.
+
+- Maniobra de lancha y nieve borrada con la suela.
+- Nailon inmóvil en diagonal y cuatro corregido.
+- Manos en cueva, fósforo al segundo intento y tos.
+- Marcas de uñas, lápiz roto y horas con «igual».
+- La nuca rapada y las dos manos arriba del chofer.
+- Dos vueltas de llave, planilla escuadrada, olor a cuero y bolsillo liviano.

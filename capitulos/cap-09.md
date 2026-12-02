@@ -132,7 +132,7 @@ Ella volvió al principio de la hoja y, con lo que le quedaba de punta al lápiz
 
 «19/4. Casa del Puerto, cocina. Mano desnuda, sin pedido. Ausencia: 1 raya del minutero».
 
-«23/4. Melipal, cocina. Mano. Sin pedido. Ausencia: 1 min 6 s».
+«23/4. Melipal, cocina. Mano. Quietud (termómetro). Pedido no dicho. Ausencia: 1 min 6 s».
 
 —¿No pone lo del sueño?
 

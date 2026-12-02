@@ -1,16 +1,16 @@
 # Estado de los hilos después de cap-09
 
-Foto del estado del libro **después de cap-09** («En un parte no se redondea»), cotejada el 2026-11-30 con el texto de `capitulos/cap-09.md` después de la beta. Solo registra lo que está en página y lo ya revelado al lector. Cap-09 no es el último capítulo cerrado: esta foto no se copia a `escaleta/estado-hilos.md`, ni se reescriben las fotos posteriores. Las diferencias con lo que esas fotos pueden presuponer figuran en AJUSTA.
+Foto del estado del libro **después de cap-09** («En un parte no se redondea»), cotejada con el capítulo cerrado tras la gamma y la corrección v22.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | Primeros usos medidos. La mano desnuda sin pedido: «eso solo le costó un par de minutos con los ojos abiertos» (R2). Guantes y pinza: nada (R1). La yerba sin tope, 1 min 38 s, cortada por un tic: 41 min. El patrón, en escena: un kilo quieto un minuto, 25 min 40 s (P-170). Pedro pide ver a su padre y ve, desde unos ojos ajenos, la dársena, el fósforo, la tos: una hora y diez, piernas dormidas, la estufa apagada (R2, R7, R20). Al ausente no lo despierta sacudirlo (R4; la voz ronca de ella, sin relato de un grito). El minuto de abril y el de Melipal (23/4, 1 min 6 s), anotados como cosas que pasaron. Nada dice que el objeto grabe ni que esté vivo | 0 |
+| H-01 El objeto y sus reglas | La mano desnuda sin pedido le cuesta a Lucía un par de minutos (R2). Guantes y pinza bloquean el efecto (R1). La yerba sin tope queda quieta 1 min 38 s hasta el clic del cronómetro, con 41 min de ausencia. Con el tope de un minuto, el kilo da 25 min 40 s de ausencia (P-170). Pedro pide ver a su padre y ve la dársena, el fósforo y la tos desde la perspectiva del muchacho. Pierde una hora y diez (R2, R7, R20) y sacudirlo no lo despierta (R4). La hoja registra el contacto sin pedido el 19/4 y la quietud del termómetro el 23/4, con pedido no dicho y 1 min 6 s de ausencia de Pedro (P-032, P-115) | 0 |
 | H-02 La bitácora | Sin mover | 7 |
 | H-03 El topo | Kreimer llama: la gerencia hizo una denuncia, «No pude pararla» (RV-05, vis. 1); Lucía le dice que está bien, no dónde | 0 |
 | H-04 La galería y Tomás | Sin mover | 3 |
-| H-05 La Custodia y la extracción | Marcas de un auto en la huella el sábado; el lunes, el sedán con el muchacho del hotel al volante: «escuela de chofer de la Base, y Pedro la conocía.»; Pedro relaciona las marcas del sábado con la entrada, pero se lo guarda; la cabaña abierta con llave, la planilla leída y escuadrada, olor a cuero. Saben dónde están y lo que cuesta | 0 |
+| H-05 La Custodia y la extracción | El sábado Pedro borra las marcas de otro auto. El lunes identifica al chofer del sedán y coteja la patente. La llave da dos vueltas y la planilla queda escuadrada, con el renglón del sábado a la vista. Pedro atribuye la visita al hombre de la escalera por el olor a cuero y se guarda lo de las cubiertas del sábado. Alguien conoce la cabaña y ha podido leer la hoja | 0 |
 | H-06 Wade Meridian | Sin mover | 1 |
 | H-07 El Umbral | Sin mover | 1 |
 | H-08 La cortina de Hitler | Sin mover | 3 |
@@ -27,7 +27,7 @@ Foto del estado del libro **después de cap-09** («En un parte no se redondea»
 
 | facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
 |---|---|---|---|
-| La Custodia | El sábado un auto llega a la tranquera y se va; el lunes, el sedán sale de la huella (el muchacho del hotel al volante, con la escuela de chofer de la Base); alguien entra con llave, lee la planilla y la escuadra; Pedro lo reconoce por el cuero | Coincide en lo grueso con `facciones.md` 9-11/5. Difiere en lo que leyeron (A-1) y en lo que hay en página (sin pisadas, sin *un hombre solo*, sin el segundo hombre en el sedán): ver AJUSTA | — |
+| La Custodia | El sábado quedan huellas de un auto sin identificar. El lunes Pedro ve al muchacho del hotel al volante del sedán. La doble vuelta, la posición de la planilla y el olor a cuero le indican que alguien entró y que fue el hombre de la escalera | `facciones.md` 9-11/5 sitúa al chofer en el sedán y a Ibarra adentro, leyendo la planilla. En página la identificación de Ibarra es una deducción de Pedro. La hoja incluye los dos renglones de abril (A-4) | — |
 | Wade Meridian | Nada | Hollis vigila por su cuenta | — (1) |
 | Comunidad del Umbral | Nada | Ismael usa la filtración | — (1) |
 | Iriarte y la televisión | Nada | Parte Dos | — (9 capítulos sin entrar: no empezó) |
@@ -38,20 +38,20 @@ Foto del estado del libro **después de cap-09** («En un parte no se redondea»
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Lucía Etchart | Mide su cuerpo como un instrumento y quiere redondear; acepta el tope y el número exacto; le prohíbe probar a Pedro y cede; anota lo de él con sus palabras y sin explicaciones; quiere huir y se queda; recibe la astilla | En su lugar (Dos: hacerse cargo) |
-| Pedro Freire | Testigo que no deja redondear; pone el cuerpo («Yo tengo tiempo de sobra.»); mira por los ojos de su padre de muchacho y vuelve con la cara mojada, sin nombrar el llanto; borra las marcas sin decirlo y, al encontrar la cabaña abierta, las relaciona con la entrada sin decírselo a ella; entrega la astilla («Usted la mide. Yo miro las puertas.») y se queda porque conoce las puertas | En su lugar (de guardia a socio) |
+| Lucía Etchart | Mide su cuerpo, pacta el tope y conserva 25 min 40 s. Acepta que Pedro pruebe y escribe el pedido con sus palabras. Deja la explicación del sueño fuera de la hoja y registra la quietud del 23/4. Quiere irse tras la intrusión y acepta medir con la astilla a su cargo hasta terminar la hoja | En su lugar (Dos: hacerse cargo) |
+| Pedro Freire | Exige la duración exacta, prueba la astilla y reconoce a su padre por el gesto y la tos. Vuelve con la cara mojada. Se guarda las marcas del sábado. El lunes decide quedarse y entrega la astilla: «Usted la mide. Yo miro las puertas.» | En su lugar (de guardia a socio) |
 | Osvaldo Kreimer | Por teléfono: «No pude pararla» | En su lugar (protector, engañado sin saberlo; la denuncia es su señal) |
-| Ibarra (sin nombre) | Fuera de escena: el cuero en la planilla | En su lugar (antes de cap-10) |
+| Ibarra (sin nombre) | Pedro atribuye la intrusión al hombre de la escalera por el olor a cuero de la planilla | En su lugar (antes de cap-10) |
 | el muchacho del hotel | Al volante del sedán, la nuca rapada, las dos manos arriba, la cabeza fija: escuela de chofer de la Base | En su lugar |
-| Facundo, Gastón, Hollis, Ismael, Olaciregui, Malena, Tomás, Susana, Javier, Rosa | No aparecen (Javier, solo en la ausencia y en el recuerdo de Pedro) | — |
+| Javier | Pedro reconoce su gesto y su tos en la ausencia y recuerda la visita del domingo a Los Tilos | Avance de Pedro en R-03 |
+| Facundo, Gastón, Hollis, Ismael, Olaciregui, Malena, Tomás, Susana, Rosa | Sin avance en este capítulo | — |
 
 ## Lo que el lector ya vio de la historia secreta
 
 - Todo lo de las fotos de cap-00 a cap-08.
-- Lo que vio Pedro tocando la astilla y pidiendo a su padre: una dársena de noche con olor a gasoil, un bote, una voz de viejo que dice *carallo*, unas manos jóvenes en cueva que prenden un fósforo al segundo intento, una tos corta. Pedro lo vio desde unos ojos que no eran los suyos («Lo que él tenía delante.»); no vio la cara. El lector puede unirlo con el fósforo de cap-00 y de la hoja 31.
-- El costo con número: el solo contacto, un par de minutos; un kilo quieto un minuto, unos veinticinco minutos; sin tope, cuarenta y uno; lo de Pedro, una hora y diez.
-- Que el que maneja el sedán es el muchacho del hotel y tiene escuela de chofer de la Base (por el ojo de Pedro).
-- Lo que el lector **no** vio: por qué la astilla muestra eso; que grabe o esté viva; quién manejaba el auto del sábado; si el hombre de la escalera estuvo en el sedán; quién empujó la denuncia.
+- Al pedir ver a su padre, Pedro ve lo que el joven tenía delante en la dársena y lo reconoce por las manos en cueva y la tos. El fósforo en esas manos hace eco de cap-00 y de la hoja 31.
+- Un kilo quieto un minuto le cuesta a Lucía 25 min 40 s. Su prueba sin tope le cuesta 41 min y el solo contacto, un par de minutos. Pedro pierde una hora y diez. En Melipal el termómetro quedó quieto y Pedro perdió 1 min 6 s, ahora asentados por Lucía.
+- Pedro identifica al muchacho del hotel al volante. Asocia su postura y su forma de manejar con la escuela de chofer de la Base. Las dos vueltas de llave y la hoja escuadrada exponen el acceso a la cabaña. Pedro atribuye la visita al hombre de la escalera.
 
 ## Curva de tensión
 
@@ -74,7 +74,9 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-08 s
 
 - **Pedro** (cap-09): «Entonces van con usted. En un parte no se redondea.» / «Usted la mide. Yo miro las puertas.» Coincide: parte, usted sostenido, oficio de guardia convertido en decisión.
 - **Lucía** (cap-09): «Si le pongo un tope, mido el tope. Lo que quiero saber es dónde se termina sola.» / «Dormirse parado es una explicación. Acá van las cosas que pasaron.» Coincide: precisa qué mide y separa dato de explicación.
-- **Kreimer** (cap-09, citado por Lucía): «No pude pararla». Pedro oye una voz que hablaba «de corrido, en frases largas que llegaban hasta el final»; coincide con su voz de origen.
+- **Kreimer** (cap-09, citado por Lucía): «No pude pararla». Pedro oye una voz que hablaba «de corrido, en frases largas que llegaban hasta el final». Coincide con su voz de origen.
+- **La voz del viejo** (cap-09, en la dársena): *carallo*, dicho sin enojo al recoger el cabo.
+
 ## Motivos
 
 | motivo | dónde apareció | estado |
@@ -83,8 +85,8 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-08 s
 | grabación | la planilla como registro que alguien lee; «Lo que él tenía delante.» | se carga sin decirse (rotó de *leer* a *registrar*: bien) |
 | memoria | el padre de Pedro a los dieciocho; el minuto de abril | se carga |
 | silencio | Pedro borra las marcas y no lo dice; no nombra su cara mojada; ella no dice que tuvo miedo; Lucía no le dice a Kreimer dónde está | se carga |
-| guardia | «Acá conozco las puertas.»; vuelve a la silla sin tocarla; «Yo miro las puertas.»; «el bolsillo le quedó liviano contra el pecho.» | sube, con la entrega de la astilla |
-| relojes | el cronómetro (el tic que corta la prueba; «Sesenta.»; la esfera antes que la cara de ella); el minutero de abril y el «1 min 6 s» de Melipal en la planilla; la fila de horas con «igual» | **fuerte** por segundo capítulo: cap-10 debería bajarlos |
+| guardia | «Acá conozco las puertas.», la vuelta a la silla sin tocarla, «Yo miro las puertas.» y «el bolsillo le quedó liviano contra el pecho.» | sube con la entrega de la astilla |
+| relojes | El clic que corta la prueba, «Sesenta.», la esfera antes que la cara de Lucía, la raya del minutero del 19/4, los «1 min 6 s» del 23/4 y la fila de horas con «igual» | **fuerte** por segundo capítulo. Bajar en cap-10 |
 | manos | la mano desnuda de la mañana; la palma sobre el paquete; los dedos que no cierran; las manos en cueva que se abren; las marcas de uñas; las dos manos arriba del chofer | **sigue fuerte** (tercer capítulo): cap-10 tiene la muñeca de Ibarra (R-17) y no debería sumar otras |
 
 **Lugares, detalles ya usados (rotar).**
@@ -96,11 +98,11 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-08 s
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-01 Lucía y Pedro | Socios: él no la deja redondear y ella le cierra el cuatro; ella le cronometra la ausencia y lo sacude (la voz ronca; no relata un grito y dice «Hay que prender la estufa.»); él le da la astilla y dice que mirará las puertas. Se ríen una vez | 0 |
-| R-03 Pedro y Javier | Lo ve a los dieciocho, en el puerto: de un hijo que pregunta a uno que vio | 0 |
+| R-01 Lucía y Pedro | Él escribe hasta los segundos y ella le cierra el cuatro. Se turnan de testigos. Lucía se ríe en la discusión del domingo. El lunes él le confía la astilla y asume la guardia | 0 |
+| R-03 Pedro y Javier | Pedro pide verlo a los dieciocho y reconoce el gesto de los fósforos y la tos desde la perspectiva del muchacho | 0 |
 | R-05 Lucía y Kreimer | A distancia: «No pude pararla»; ella le calla dónde está | 0 |
 | R-07 Lucía y Raúl | El cronómetro, otra vez en la mano de otro | 0 |
-| R-17 Lucía e Ibarra | No empezó (cap-10); él leyó lo que a ella le costó | — |
+| R-17 Lucía e Ibarra | Segundo beat a distancia, después de la planilla de la barrera. Por lo que Pedro le dice, Lucía atribuye al hombre de la escalera la lectura de su planilla. El encuentro directo está previsto en cap-10 | 0 |
 | R-02 Pedro y Malena | Sin beat | 1 |
 | R-11 Lucía y Gastón | Sin beat | 1 |
 | R-15 Lucía e Ismael | Sin beat | 1 |
@@ -118,9 +120,9 @@ Pedro empuja la escena 1 (el número exacto contra la voluntad de ella) y la esc
 
 ## Tema: hablar o callar
 
-- Pedro: dice lo exacto («En un parte no se redondea.»), cuenta el puerto y el minuto de abril, dice que mirará las puertas; calla las marcas del sábado (aunque las relaciona con la entrada) y no nombra su cara mojada. Costo: Lucía no sabe que ya habían venido.
-- Lucía: anota lo de Pedro con sus palabras y sin explicaciones; calla a Kreimer dónde está; no relata el miedo ni un grito de la hora (dice «Hay que prender la estufa.»). Costo: lo que anota exacto es lo que leyeron.
-- Kreimer: habla para descargarse («No pude pararla»).
+- Pedro exige que se registren los segundos, cuenta el puerto y la raya del minutero, y se compromete a mirar las puertas. Se guarda las huellas del sábado. Lucía evalúa el peligro del lunes sin el antecedente de la primera visita.
+- Lucía transcribe el pedido de Pedro, deja el sueño fuera de la planilla y registra la quietud del termómetro. Reserva a Kreimer su paradero. Cuando alguien lee la hoja, queda expuesto el costo que ella venía midiendo.
+- Kreimer comunica la denuncia y dice «No pude pararla». Termina la llamada sin la ubicación de Lucía.
 
 ## Última aparición
 
@@ -130,7 +132,7 @@ Pedro empuja la escena 1 (el número exacto contra la voluntad de ella) y la esc
 | Pedro Freire | cap-09, escena 3 |
 | Osvaldo Kreimer | cap-09, escena 3 (por teléfono, lunes 11 temprano); en escena, cap-07 |
 | el de la gerencia | cap-08, escena 1 (cap-09: la denuncia, por Kreimer) |
-| el hombre de la escalera (Ibarra) | cap-09, escena 3 (por el olor a cuero en la planilla); en escena, cap-07 |
+| el hombre de la escalera (Ibarra) | cap-09, escena 3 (atribuido por el olor a cuero en la planilla). Presencia directa en cap-07 |
 | el muchacho del hotel | cap-09, escena 3 (al volante del sedán) |
 | el sedán blanco | cap-09, escena 3 (sale de la huella el lunes 11) |
 | la mujer de las botas | cap-09, escena 3 (nombrada por Pedro); en escena, cap-08 |
@@ -144,7 +146,7 @@ Pedro empuja la escena 1 (el número exacto contra la voluntad de ella) y la esc
 | la astilla | cap-09, escena 3 (en el pañuelo, al lado de la planilla; desde ahí la tiene Lucía) |
 | el pañuelo de Javier | cap-09, escena 3 |
 | el cronómetro del padre de Lucía | cap-09, escena 2 |
-| la planilla a lápiz | cap-09, escena 3 (una sola hoja, como en cap-08; de arriba abajo: el 19/4 y el 23/4, el plomo tachado, 9/5 mañana y tarde, 10/5, y 11/5 «leída» debajo del domingo) |
+| la planilla a lápiz | cap-09, escena 3. Arriba lleva el 19/4 (mano desnuda sin pedido, una raya), el 23/4 (quietud del termómetro, pedido no dicho, 1 min 6 s) y el plomo tachado. Siguen las pruebas de yerba, el pedido del domingo y «leída» el 11/5 a las 12.40 |
 | el paquete de yerba de un kilo | cap-09, escena 3 (sigue colgado de la viga) |
 | el plomo de pesca | cap-09, escena 1 (tachado; ya no cuelga) |
 | la libreta de tapas negras de Pedro | cap-09, escena 3 (las patentes) |
@@ -161,24 +163,21 @@ Capítulos desde el último respiro: 0 («Yo tengo tiempo de sobra.» y la risa 
 
 ## Apertura y cierre
 
-- **Apertura:** en acción: Pedro lee y borra las marcas en la nieve. Distinta de cap-08 (documento).
-- **Cierre:** dato, en documento; última línea: «> 11/5 | 12.40 | cabaña, mesa | — | — | — | — | — | leída». Distinto de cap-08 (decisión).
+- **Apertura en acción.** Pedro encuentra y borra las marcas en la nieve.
+- **Cierre con un dato en documento.** Último renglón «> 11/5 | 12.40 | cabaña, mesa | — | — | — | — | — | leída».
 
 ## AJUSTA (para las fichas futuras)
 
-- **A-1. Chofer.** La frase actual es «Al volante iba el muchacho del hotel, la nuca rapada, las dos manos arriba y la cabeza fija: escuela de chofer de la Base, y Pedro la conocía.» Las fotos posteriores que citen *manejaba como un cabo chofer de la Base* conservan la idea, pero esa frase ya no es textual.
-- **A-2. Visita del sábado.** Pedro borró las marcas y, ante la planilla revisada, «Lo de las cubiertas del sábado se lo guardó.» La versión anterior formulaba la deducción en una oración explícita; ninguna ficha posterior puede citarla como texto de cap-09. Lucía sigue sin saber del auto del sábado.
-- **A-3. Entrega y guardia.** Pedro dice «Usted la mide. Yo miro las puertas.» La versión de la alfa terminaba en «Usted la mide»; las fotos posteriores pueden contar con que el compromiso de vigilar fue dicho. La astilla queda en el pañuelo junto a la planilla, a cargo de Lucía; el texto no la pone en el bolsillo de ella.
-**Continuidad vigente.** Lo que leyó el intruso: La planilla, una sola hoja, contiene arriba los renglones del 19/4 y el 23/4; también la prueba sin tope de 41 min, el patrón de 25 min 40 s y el pedido de Pedro escrito con sus palabras («Ver a mi padre. De muchacho.»). El hombre de la escalera es una identificación por olor a cuero, no una aparición vista. La cabaña se alquiló con nombre y plata, sin documento; el texto no revela cómo dieron con ella.
+- **A-1. Chofer e intruso.** Pedro reconoce la «escuela de chofer de la Base» en el muchacho del hotel. Atribuye la visita al hombre de la escalera por el olor a cuero. La presencia del segundo hombre en el sedán y el trayecto a pie pertenecen a la cronología de la Custodia.
+- **A-2. Visita del sábado.** Pedro borra las marcas y al encontrar la planilla revisada «Lo de las cubiertas del sábado se lo guardó.» Lucía sigue sin saber del auto del sábado. La relación entre las dos visitas queda implícita.
+- **A-3. Entrega y guardia.** El compromiso queda dicho en «Usted la mide. Yo miro las puertas.» La astilla queda envuelta en el pañuelo junto a la planilla y a cargo de Lucía. Ese es el punto de partida antes de cualquier traslado posterior.
+- **A-4. Renglones de abril y alcance de la lectura.** La primera entrada es «19/4. Casa del Puerto, cocina. Mano desnuda, sin pedido. Ausencia: 1 raya del minutero». La segunda es «23/4. Melipal, cocina. Mano. Quietud (termómetro). Pedido no dicho. Ausencia: 1 min 6 s». Esto actualiza la descripción de la hoja para cualquier referencia posterior a lo que leyó el intruso. Lucía ya había visto la quietud en cap-05. Pedro conocía la duración de su ausencia y recordaba la caída. En cap-09 Lucía deja la quietud por escrito, sin que se muestre a Pedro leyendo el renglón o recibiendo una explicación.
 
-El conocimiento que queda al cierre: Pedro no sabe el apellido Kreimer ni lo del termómetro de Melipal; Lucía no sabe del auto del sábado. Lo que Pedro vio del padre fue «Lo que él tenía delante», sin ver la cara; el fósforo puede cruzarse con la hoja 31, pero nadie lo explica aquí. La ausencia de Pedro no se interrumpe al sacudirlo; la voz ronca y las marcas quedan en el cuerpo, sin relato de que tocarlo le haya mostrado nada.
-- **NOTA.** Las anclas formales de cap-09 en el ledger siguen textuales: P-015, P-100, P-169 (RETIRADA) y P-170. No se movió ninguna en esta beta. Los progresos de P-002 y P-011 reciben nota del 2026-11-30 en el ledger; los pagos y la cronología posteriores no se alteran.
+Las citas de progreso actualizadas están en P-002 y P-115. Las anclas de cap-09 en la columna del ledger siguen textuales en P-015, P-100, P-169 y P-170.
+
 ## Para el próximo capítulo
 
-- Desde el lunes 11 a las 12.40: Lucía tiene la astilla envuelta en el pañuelo, al lado de la planilla, para medirla; Pedro se queda porque conoce las puertas y dice «Yo miro las puertas.» Siguen en la cabaña de Los Coihues, que el sedán conoce. La yerba sigue colgada de la viga.
-- La planilla tiene, de arriba abajo: el 19/4 y el 23/4 (Melipal, 1 min 6 s, sin el termómetro), el plomo tachado, la prueba sin tope (41 min), el patrón (25 min 40 s), el renglón de Pedro (el pedido con sus palabras, 1 h 10, la fila de horas con «igual») y «leída». El hombre de la escalera, identificado por Pedro a partir del olor del papel, la leyó.
-- La denuncia de la gerencia existe (por teléfono); Kreimer no sabe dónde está Lucía; Pedro no sabe su apellido.
-- Lucía no sabe que el sábado vino un auto; Pedro relaciona esas marcas con la entrada y se lo guarda. Pedro reconoce la escuela de chofer de la Base en el muchacho del hotel.
-- Pedro sigue sin saber lo del termómetro de cap-05: el renglón del 23/4 solo dice la ausencia.
+- Lunes 11, 12.40. Siguen en Los Coihues. Lucía tiene la astilla envuelta en el pañuelo, al lado de la planilla, y Pedro se encarga de las puertas. La yerba sigue colgada de la viga.
+- La hoja registra los dos episodios de abril, las pruebas de yerba, el pedido de Pedro con la fila de horas y la lectura del intruso. Tener en cuenta A-4 si se cita lo que se leyó.
+- Lucía y Pedro saben de la denuncia por la llamada. Kreimer ignora dónde está ella y Pedro sigue sin saber su apellido. Pedro conserva para sí las marcas del sábado y la identificación del sedán.
 - Relojes y manos, fuertes: bajar. R-04, R-16 y R-18 en alerta. No repetir las imágenes de `resumenes/cap-00.md` a `resumenes/cap-09.md`.
-- Anclas de cap-09 en el ledger cotejadas el 2026-11-30: P-015, P-100, P-169 y P-170. Progresos sin ancla nueva: P-002, P-011, P-031, P-032, P-037, P-090, P-107, P-115, P-141 y P-143. P-083 sigue sin progreso.
