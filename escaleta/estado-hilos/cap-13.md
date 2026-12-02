@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-13
 
-Foto del texto vigente de `capitulos/cap-13.md`, recierre beta del **2026-11-30**. Registra lo visto hasta este capítulo. El libro está cerrado hasta cap-99, por lo que esta foto no sustituye `escaleta/estado-hilos.md`. Las diferencias que afectan fotos posteriores constan en AJUSTA.
+Foto del texto vigente de `capitulos/cap-13.md`, recierre de la v28 del **2026-12-02**. Registra lo visto hasta este capítulo. El libro está cerrado hasta cap-99, por lo que esta foto no sustituye `escaleta/estado-hilos.md`. Las diferencias que afectan fotos posteriores constan en AJUSTA.
 
 ## Hilos
 
@@ -11,7 +11,7 @@ Foto del texto vigente de `capitulos/cap-13.md`, recierre beta del **2026-11-30*
 | H-03 El topo | Sin mover (Malena viene a la guardia; fuera de página) | 2 |
 | H-04 La galería y Tomás | Sin mover | 2 |
 | H-05 La Custodia y la extracción | Tenue: el robo del garaje (cap-12) asoma en la llave «Garaje» del puño de Lucía y en el cerrajero de la llamada, que Pedro no entiende; Lucía llama desde el mostrador del hotel y no desde el teléfono de Pedro (P-107); a Malena la llama la enfermera desde el mostrador | 0 |
-| H-06 Wade Meridian | La foto muestra a Caroline en el Centro con un joven del cuaderno. La pick-up sigue el auto desde Viedma; Pedro encuentra su patente en la libreta, anotada el sábado en la vereda de Iriarte, como ya mostró cap-12. En la barranca el americano mira la consola, exige abrir la guantera, observa el auto suspendido y roba el teléfono que filma. Nadie lo nombra en página | 0 |
+| H-06 Wade Meridian | La foto muestra a Caroline en el Centro con un joven del cuaderno. A la salida de Viedma, Pedro reconoce la patente que anotó el sábado a media cuadra de su departamento en cap-12. Deduce que los siguen desde Mar del Plata. En la barranca el americano mira la consola, exige abrir la guantera, observa el auto suspendido y roba el teléfono que filma. Nadie lo nombra en página | 0 |
 | H-07 El Umbral | Sin mover | 3 |
 | H-08 La cortina de Hitler | Sin mover | 1 |
 | H-09 Raúl y 2003 | Tenue: el cronómetro en la mano de Lucía (la página no dice de quién es); los cuadernos que pidió el jueves, «ni una palabra» en la llamada | 0 |
@@ -30,7 +30,6 @@ Foto del texto vigente de `capitulos/cap-13.md`, recierre beta del **2026-11-30*
 | La Custodia | Sin acto directo; el robo de cap-12 reaparece en la llave «Garaje», el cerrajero y el silencio de Lucía ante Pedro | Kreimer con los cuadernos de Raúl (M-7); la visita a Tomás el 31/5 según su cronología | — (1) |
 | Wade Meridian | La foto muestra a Caroline con dos hombres sin nombre. La pick-up aparece en la ruta, en el médano y en la barranca. El americano cierra el paso, exige abrir la guantera, intenta alcanzar la consola y se lleva el teléfono que filmaba | Hollis sigue a Lucía y Pedro y entrega el teléfono según `biblia/facciones.md`; esto último queda fuera de página | alerta cerrada |
 | Comunidad del Umbral | Nada | Ismael usa la filtración | **alerta** (4) |
-| Iriarte y la televisión | Nada | — | — |
 | Instituciones | El policía del control con el mate; la médica y la enfermera del hospital de San Antonio Oeste | — | — |
 | Prensa | La nota del Centro con la foto de Caroline | — | — |
 
@@ -39,16 +38,16 @@ Foto del texto vigente de `capitulos/cap-13.md`, recierre beta del **2026-11-30*
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
 | Lucía Etchart | No toma el micro a Bariloche con su madre sola; calla el robo ante Pedro; mide en la caleta; no guarda la piedra cuando Pedro se lo pide; elige ver la noche del padre de Pedro; pierde el teléfono con sus videos y fotos de todas las hojas, y se lo reprocha; cuenta su visión; ante la médica cuenta que halló a Pedro frío y que le faltan horas, sin mencionar la astilla; decide volver a Bariloche | En su lugar: el costo de callar ya alcanza a otros y la sociedad se rompe por decisión |
-| Pedro Freire | Le ofrece el micro y el teléfono; no pregunta por la llamada («Pedro lo dejó ahí.»); une la pick-up con Necochea por la libreta y no lo dice; elige no salir de la ruta (costo: la barranca); miente al americano; fondea el auto con las manos; elige el auto antes que el teléfono; no cuenta lo suyo; el parte no le sale; deja ir a Lucía con su auto; dice que su padre lo miraba | En su lugar (pérdida de control de la Parte: el parte que no termina) |
+| Pedro Freire | Le ofrece el micro y el teléfono; no pregunta por la llamada («Pedro lo dejó ahí.»); reconoce la patente de la pick-up y se guarda que los siguen desde Mar del Plata; elige no salir de la ruta (costo: la barranca); miente al americano; fondea el auto con las manos; elige el auto antes que el teléfono; no cuenta lo suyo; el parte no le sale; deja ir a Lucía con su auto; dice que su padre lo miraba | En su lugar (pérdida de control de la Parte: el parte que no termina) |
 | Hollis | Primer acto en página desde cap-08: la cuenta de un contratado, sin nombre | En su lugar |
 | Malena Freire | Fuera de página: la llaman desde el mostrador; viene al día siguiente | En su lugar |
-| Javier, Rosa, Olaciregui, Kreimer (en la foto, sin nombre), Gastón, Ibarra, Facundo, Ismael, Tomás, Susana, Iriarte | Fuera de página; Javier, por «Eso lo dice mi viejo» y «Mi padre, a los dieciocho, me miraba.» | — |
+| Javier, Rosa, Olaciregui, Kreimer (en la foto, sin nombre), Gastón, Ibarra, Facundo, Ismael, Tomás, Susana | Fuera de página; Javier, por «Eso lo dice mi viejo» y «Mi padre, a los dieciocho, me miraba.» | — |
 
 ## Lo que el lector ya vio de la historia secreta
 
 - Todo lo de las fotos de cap-00 a cap-12.
 - «Caroline Pfister Wade, presidenta de la fundación que lleva el nombre de su abuelo, recorrió los laboratorios del Centro Atómico Bariloche»; con ella, un hombre mayor de anteojos y uno joven con un cuaderno de tapa dura, sin nombre. La fundación no se nombra en el epígrafe (Kreimer la nombró en cap-10).
-- El americano de la pick-up los sigue desde Necochea (la patente en la libreta de Pedro) y quiere saber qué llevan; vio el auto quieto en el borde, la pantalla con el cronómetro y la cara de Lucía con los ojos abiertos; se lleva el teléfono. Lucía dice que allí estaban sus videos y las fotos de todas las hojas. Su nombre y lo que haga con el teléfono no se revelan aquí.
+- El americano de la pick-up los sigue desde Mar del Plata (Pedro reconoce la patente en su libreta) y quiere saber qué llevan; vio el auto quieto en el borde, la pantalla con el cronómetro y la cara de Lucía con los ojos abiertos; se lleva el teléfono. Lucía dice que allí estaban sus videos y las fotos de todas las hojas. Su nombre y lo que haga con el teléfono no se revelan aquí.
 - En la caleta la astilla cuesta menos que la cuenta y sobra más que en Mar del Plata, con mar abierto.
 - Dos manos pueden pedir lo mismo; la primera deja de pedir sin soltar y lo quieto no se mueve; después la segunda lo tiene sola. A cada uno le cobra lo suyo. La cuenta del auto cierra (una tilde), sin números en página.
 - Lucía lleva la llave del garaje de su madre en el puño y no le cuenta a Pedro lo del garaje; a la madre le va un cerrajero.
@@ -137,7 +136,6 @@ Pedro empuja: elige no salir de la ruta, elige la caleta y la huella, miente al 
 | el del cuaderno de tapa dura (Dekker, sin nombre) | cap-13, escena 1 (en la foto) |
 | Osvaldo Kreimer | cap-13, escena 1 (en la foto, sin nombre); en escena, cap-10 |
 | Susana | cap-13, escena 1 (por teléfono, de un solo lado, en el resumen del domingo) |
-| Hugo Iriarte | cap-12, escena 3 |
 | Javier Freire | cap-11, escena 1 (en cap-13, en lo que ve Lucía, sin nombre, y en las dos frases de Pedro) |
 | Rosa Benítez | cap-11, escena 1 |
 | Ernesto Olaciregui | cap-11, escena 3 |
@@ -177,7 +175,7 @@ Capítulos desde el último respiro: 0 («En un parte no se redondea.» / «—3
 ## AJUSTA para fotos y fichas posteriores
 
 - **A-1, teléfono de Lucía.** En página ella dice «Los videos. Las fotos de las hojas. Todas. No subí ninguna.» No identifica cuáles videos. El teléfono se lo lleva el americano; la memoria sigue entre las hojas de la planilla. Las fotos posteriores que enumeran videos concretos, y el uso de la cifra de la cocina en cap-20 como si se hubiera visto en este teléfono, requieren otra prueba en página. No se reescriben aquí.
-- **A-2, persecución.** La patente ya estaba anotada por Pedro el sábado en la vereda de Iriarte: cap-12 vigente muestra esa anotación. Pedro reconoce la misma pick-up en la ruta y sabe que los siguen desde Necochea; Lucía la busca en el espejo, pero no se dice que lea la patente.
+- **A-2, salida y persecución.** El domingo salen de Mar del Plata y llegan a Bahía Blanca al anochecer. La v29 de cap-12 muestra a Pedro anotando la patente a media cuadra de su departamento. En ruta reconoce la pick-up y deduce que los siguen desde Mar del Plata. Lucía ve la pick-up en el espejo y propone probar si dobla. Las fotos posteriores que dan por hecha la visita a Iriarte describen el texto anterior.
 - **A-3, médico y memoria.** Lucía dice que halló a Pedro en el auto, de noche y frío, y que le faltan horas; no declara que él olvidó la tarde. La médica presenta la amnesia global transitoria como posibilidad y exige tomografía para descartar otras causas. Pedro rechaza ir a Viedma y firma. Las fotos posteriores que convierten el diagnóstico en certeza o atribuyen a Lucía una frase sobre el olvido quedan desactualizadas.
 - **A-4, experiencia y relevo.** Lucía relata lo que vio en 1945; Pedro solo dice al final que su padre, a los dieciocho, lo miraba. La prueba de pasar el pedido de una mano a otra sigue anotada como pregunta; el costo separado de los dos se dice explícitamente. La cuenta de la guardia tiene una tilde y P. F., pero Pedro no lee números. Las fotos posteriores que tratan esa cifra como dicha en página deben corregirse al usarse.
 - **A-5, objetos y salida.** Pedro le da a Lucía las llaves del auto en la guardia, de madrugada. El recibo sigue en la guantera, sin extracción mostrada; una recuperación anterior al viaje de ella requiere una escena o una elipsis explícita. La astilla queda en el pañuelo anudado en el puño de Lucía. El texto no fija que lleve el cronómetro, la llave del garaje o la carta náutica en el viaje.
@@ -185,8 +183,8 @@ Capítulos desde el último respiro: 0 («En un parte no se redondea.» / «—3
 ## Para el próximo capítulo
 
 - Jueves 28 de madrugada: Pedro está en observación en la guardia del hospital de San Antonio Oeste; Malena recibió la llamada de una enfermera y viene ese día. Lucía tiene las llaves del auto de Pedro y dice que vuelve a Bariloche, de día y por la 23. Pedro rechazó la tomografía en Viedma y firmó.
-- Lucía conserva la planilla con la memoria entre las hojas y la astilla bajo el pañuelo. El americano tiene su teléfono con videos sin identificar y fotos de todas las hojas. El recibo sigue en la guantera. Pedro no sabe del robo de los cuadernos; sabe que la pick-up los sigue desde Necochea.
+- Lucía conserva la planilla con la memoria entre las hojas y la astilla bajo el pañuelo. El americano tiene su teléfono con videos sin identificar y fotos de todas las hojas. El recibo sigue en la guantera. Pedro no sabe del robo de los cuadernos; dedujo que la pick-up los sigue desde Mar del Plata.
 - La caleta da diecinueve minutos y diez segundos contra veintiuno y medio calculados; la causa del resto sigue abierta. El relevo se probó una vez, con el resultado anotado como pregunta; cada pedido cobró su costo.
 - Pedro no contó su visión completa. Lucía contó la suya y oyó la frase final de él.
 - Cap-14 vuelve a Tomás. Umbral lleva cuatro capítulos sin acto visible; R-08, R-09, R-15 y R-18 siguen en alerta. Bajar guardia y manos como motivos.
-- Las anclas de siembra de cap-13 en el ledger fueron cotejadas con la página vigente el 2026-11-30: ninguna perdida.
+- Las anclas de siembra de cap-13 en el ledger se cotejaron con la v28 el 2026-12-02. Todas siguen en página.

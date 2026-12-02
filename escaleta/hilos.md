@@ -166,8 +166,8 @@ Hollis visible desde la Parte Uno; Caroline y Dekker en persona desde cap-19.
 - **cap-06.** Un extranjero alto (Hollis) pregunta por "casas históricas, Inalco"; la pick-up de culata en la calle vacía.
 - **cap-08.** Bajo la primera nevada, una pick-up gris plomo de culata frente a la entrada del Centro (vis. 1).
 - **cap-10.** La Fundación Pfister ofrece fondos al Centro, por boca de Kreimer.
-- **cap-12.** La frase de la página de la Fundación ("pionero en la anulación de la inercia"); la pick-up de culata en la vereda del museo de Iriarte: Lucía anota la patente.
-- **cap-13.** La foto de la visita de Caroline al Centro, con Kreimer y un hombre de cuaderno de tapa dura; Hollis les cierra el paso en la barranca: "What are you carrying?"; ve dos personas inmóviles con los ojos abiertos (PF-05, P-052, P-053).
+- **cap-12.** Pedro anota la patente de la pick-up a media cuadra de su departamento en Mar del Plata.
+- **cap-13.** La foto de la visita de Caroline al Centro, con Kreimer y un hombre de cuaderno de tapa dura. Pedro reconoce la patente a la salida de Viedma. Hollis les cierra el paso en la barranca y se lleva el teléfono de Lucía (P-052, P-053, P-165, P-507).
 - **cap-17.** Hollis pregunta "por la piedra" en la casa comunitaria; Funes lo saca.
 - **cap-19.** Caroline, Hollis y Dekker en Capilla para comprar la piedra; Ismael se niega, Funes los echa; Dekker escribe mientras Lucía habla ("¿Con un péndulo?") (P-053).
 - **cap-20.** Olaciregui y Caroline en el bar de un hotel; la oferta a Pedro (Boston, la deuda de Los Tilos, "a receipt"); "Your friend the physicist keeps it in her pocket."

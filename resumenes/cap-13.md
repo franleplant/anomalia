@@ -4,13 +4,13 @@
 
 ## Qué pasa
 
-El martes, a la salida de Viedma, Lucía mira una foto de Caroline Pfister Wade en el Centro Atómico. Se detiene en el joven del cuaderno; Pedro lo llama «Uno que anota». Al pagar, abre la mano cerrada desde el domingo y él ve la llave «Garaje». En Bahía Blanca había rechazado un micro a Bariloche; llamó a su madre desde el hotel, mencionó un cerrajero y calló el robo de los cuadernos. Una pick-up gris los sigue; Pedro reconoce la patente que anotó en Necochea. En San Antonio Oeste, ubica en una carta la caleta; Lucía confirma que lo visto era mar abierto.
+El martes, a la salida de Viedma, Lucía mira una foto de Caroline Pfister Wade en el Centro Atómico. Se detiene en el joven del cuaderno. Pedro lo llama «Uno que anota». Al pagar, abre la mano cerrada desde el domingo y él ve la llave «Garaje». El domingo salieron de Mar del Plata al mediodía. En Bahía Blanca, Lucía rechazó un micro a Bariloche. Llamó a su madre desde el hotel, mencionó un cerrajero y calló el robo de los cuadernos. Una pick-up gris los sigue. Pedro reconoce la patente que anotó el sábado a media cuadra de su departamento. En San Antonio Oeste, ubica en una carta la caleta. Lucía confirma que lo visto era mar abierto.
 
 El miércoles Lucía mide en la playa: pierde diecinueve minutos y diez segundos frente a los veintiuno y medio previstos. Anota «¿más mar, más resto?». En la barranca, la pick-up les cierra el paso. Pedro miente y da marcha atrás; el auto se desliza sobre el borde. Lucía lo detiene con la astilla y después aprieta el cronómetro. Pedro pone la mano junto a la suya y pide lo mismo; ella deja de pedir sin soltar. Luego retira la mano para ver la noche de Javier. El americano roba el teléfono que filma. Pedro sostiene el auto y pierde más de cinco horas.
 
 Lucía cuenta su visión: un chico caído, otro que le saca algo del puño con un pañuelo, un oficial, un papel ya escrito y «Usted estaba de guardia». Pedro reconoce la frase de su padre, pero calla su propia visión. Rescatan el auto. En la guardia, la médica plantea una posible amnesia global transitoria; Pedro rechaza la tomografía. Lucía anota una cuenta y el cambio de manos como pregunta. Él le da las llaves para volver a Bariloche. Al final le dice lo que vio de su padre.
 
-**Qué cambia:** Ambos saben que cada pedido cobró a quien lo hizo. Lucía perdió el teléfono con sus videos y fotos; Pedro conoce la persecución desde Necochea. Ella contó su visión y oyó la primera confesión de él. Se separan: Pedro queda en observación y Lucía se lleva el auto.
+**Qué cambia:** Ambos saben que cada pedido cobró a quien lo hizo. Lucía perdió el teléfono con sus videos y fotos. Pedro deduce que los siguen desde Mar del Plata y se lo guarda. Ella contó su visión y oyó la primera confesión de él. Pedro queda en observación y Lucía se lleva el auto.
 
 **Apertura:** foto y epígrafe periodístico. **Cierre:** revelación íntima en réplica. **Última oración textual:** «—En el auto me preguntó —dijo—. Mi padre, a los dieciocho, me miraba.»
 
