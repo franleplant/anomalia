@@ -50,7 +50,7 @@ Abigail levantó el teléfono del piso, ya frío. Había encontrado el nombre de
 
 —Vos también lo decís mal. Y yo sé que es el mismo.
 
-Abigail escribió en inglés. Puso su cargo en el Servicio Geológico de Namibia y la caída del campo de la nota técnica de un tal Gastón Quiroga, a las dos y catorce del 23 de julio, sin correlato regional. De la resolución de una jueza copió la línea que venía de la planilla de una física: fuera de la Anomalía, el objeto se duerme. Al final escribió que su familia podía tener relación con la mujer de la casa, y pidió hablar con la física que había sostenido la sesión.
+Abigail escribió en inglés. Puso su cargo en el Servicio Geológico de Namibia y la caída del campo de la nota técnica de un tal Gastón Quiroga, a las dos y catorce del 23 de julio, sin correlato regional. De la resolución de una jueza copió la línea que venía de la planilla de una física: «fuera de la Anomalía, se duerme». Al final escribió que su familia podía tener relación con la mujer de la casa, y pidió hablar con la física que había sostenido la sesión.
 
 La abuela tiró otra piedrita al patio. Abigail apretó «enviar» con el nombre en la boca, contra el paladar, donde su abuela le había dicho que se hacía el chasquido.
 
@@ -60,7 +60,7 @@ Malena estaba en la puerta de Los Tilos, con el teléfono en la mano, la grabaci
 
 —Le escribí a la namibia en diciembre —dijo Malena, bajo—. Que vos la oíste.
 
-Lucía le dio el bolso y pasó. En la sala común las ventanas estaban abiertas al calor del último martes de la temporada, y la tele estaba prendida y muda. Rosa había vuelto la silla de Javier hacia la ventana, del lado del mar, aunque desde ahí el mar no se veía, y le había puesto una camisa planchada. Tenía el cuaderno de tapa azul en el bolsillo del uniforme, con la birome verde enganchada en la tapa.
+Lucía se lo había contado en el hospital, sin el nombre. Le dio el bolso y pasó. En la sala común las ventanas estaban abiertas al calor del último martes de la temporada, y la tele estaba prendida y muda. Rosa había vuelto la silla de Javier hacia la ventana, del lado del mar, aunque desde ahí el mar no se veía, y le había puesto una camisa planchada. Tenía el cuaderno de tapa azul en el bolsillo del uniforme, con la birome verde enganchada en la tapa.
 
 Pedro entró desde el office con la torta en la mano izquierda, apoyada en el antebrazo. La derecha le colgaba al costado, cerrada a medias. La torta tenía un cien de crema y una vela sola.
 
@@ -108,15 +108,15 @@ Abigail se dio vuelta. Lucía le señaló la silla vacía al lado de la de Javie
 
 Entonces Abigail volvió. Se paró al lado de la silla, junto a Javier, sin sentarse, y llamó. Habló en la lengua de los chasquidos. Puso el altavoz.
 
-Del otro lado contestó una voz de mujer vieja, lenta, con el ruido de una casa de noche atrás. Para Lucía eran clics secos y separados, cada uno con su silencio, como un contador con poca cuenta. Entendió una sola palabra en el medio, porque era un nombre que conocía: Abigail.
+Del otro lado contestó una voz de mujer vieja, lenta, con el ruido de una casa de noche atrás. Para Lucía eran clics secos y separados, cada uno con su silencio. Entendió una sola palabra en el medio, porque era un nombre que conocía: Abigail.
 
-Javier, con la cuchara quieta en el plato, dijo la palabra, con la voz finita de un chico que llama a quien lo cuida.
+Javier tenía la cuchara quieta en el plato. Dijo la palabra con la voz finita de un chico que llama a quien lo cuida.
 
 —Acá estoy, mi hijo —dijo Rosa, que fue la primera en darse vuelta, y se agachó hacia él.
 
 Javier no la miraba a ella. En el teléfono, la abuela se había callado.
 
-Abigail le habló al teléfono en una tercera lengua, sin chasquidos, una frase corta, y la abuela le contestó con una sílaba.
+Abigail le habló al teléfono en una tercera lengua, sin chasquidos. Fue una frase corta, y la abuela le contestó con una sílaba.
 
 —Le pregunté si lo había dicho ella —dijo Abigail en inglés—. Dice que no.
 
@@ -138,7 +138,7 @@ Malena lo tradujo al inglés tal como estaba, con la fecha y la hora. Abigail le
 
 Le pidió una birome a Rosa. Rosa sacó la verde del bolsillo y no se la dio enseguida. Javier había vuelto a la torta. Se la dio.
 
-Abigail se agachó sobre el cuaderno y escribió en el renglón de abajo, al lado de la descripción. Escribió dos palabras. Al principio de cada una había un signo que Lucía no había visto nunca adentro de una palabra: en la primera, algo como un signo de admiración sin el punto; en la segunda, dos rayas paralelas. Parecía puntuación metida donde no iba. Rosa se acercó a los signos, que no sabía leer.
+Abigail se agachó sobre el cuaderno y escribió en el renglón de abajo, al lado de la descripción. Escribió dos palabras. Al principio de cada una había un signo que Lucía no había visto nunca adentro de una palabra: en la primera, algo como un signo de admiración sin el punto; en la segunda, dos rayas paralelas. Rosa se acercó a los signos, que no sabía leer.
 
 —Eso —dijo—. Eso es lo que dice.
 
@@ -146,19 +146,17 @@ En el teléfono, la abuela cortó primero. Rosa recuperó la birome y, debajo de
 
 «2/3, 17.20».
 
-Rosa cerró el cuaderno. En octubre Lucía había encontrado en las fotocopias de Malena el renglón «E. Vogel, born Lüderitzbucht», con una edad que ponía al chico de la galería en 1906. Esa noche escribió en su registro lo único que tenía: «26°38′S 15°09′E. 1906. Un nombre».
+Rosa cerró el cuaderno. En octubre Lucía había encontrado en las fotocopias de Malena el renglón «E. Vogel, born Lüderitzbucht», con una edad que ponía al chico de la galería hacia 1906. Esa noche escribió en su registro lo único que tenía: «26°38′S 15°09′E. 1906. Un nombre».
 
 —La oí yo —dijo Lucía—. En septiembre. Al final, cuando ya no había nadie.
 
-Malena tradujo. Abigail asintió una vez.
+Malena tradujo. Abigail esperó.
 
-—No le vi la cara. La casa daba a la bahía de Lüderitzbucht. El chico que la llamaba se llamaba Vogel. Después fue oficial de las SS.
+—No le vi la cara. La casa daba a la bahía de Lüderitzbucht. El chico que la llamaba se llamaba Vogel. El recuerdo era de él de grande, del oficial de las SS que tocó el casco una vez en Silesia.
 
-Malena lo pasó al inglés sin buscar ninguna palabra.
+Malena lo pasó al inglés. No tuvo que buscar ninguna palabra.
 
-—Lo sé desde octubre —dijo Lucía.
-
-Malena tradujo eso también.
+—Lo sé desde octubre —le dijo Lucía a Abigail, y Malena tradujo eso también.
 
 —*I wrote in November* —dijo Abigail.
 
@@ -170,9 +168,7 @@ Abigail no preguntó nada sobre Vogel. Repitió el apellido una vez, en voz baja
 
 Malena empezó a traducir y se calló a la mitad. Lucía había entendido.
 
-Lucía miró a Javier, que miraba la puerta por donde se había ido el enfermero. Pedro estaba pendiente de ella, como en la cabaña antes de cada sesión.
-
-En esa sala la única que tenía con qué era ella.
+Lucía miró a Javier, que miraba la puerta por donde se había ido el enfermero. Pedro estaba pendiente de ella. En esa sala la única que tenía con qué era ella.
 
 Abigail estaba de pie al lado de la silla vacía. El radiador apagado golpeó una vez en la pared.
 
