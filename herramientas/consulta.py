@@ -238,7 +238,7 @@ def main(a):
             return {'resueltas': 0}
         n, out = 0, []
         for l in L.leer(f).splitlines():
-            if re.search(r'\b' + re.escape(r[0]) + r'\b', l) and l.strip().startswith(('-', '*')) and not re.search(r'RESUELT|~~', l, re.I):
+            if re.search(r'\b' + re.escape(r[0]) + r'\b', l) and (len(r) < 2 or r[1] in l) and l.strip().startswith(('-', '*')) and not re.search(r'RESUELT|~~', l, re.I):
                 l, n = l + ' \u00b7 RESUELTO', n + 1
             out.append(l)
         L.escribir(f, '\n'.join(out) + '\n')

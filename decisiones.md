@@ -3539,3 +3539,6 @@ El límite semanal cortó la beta de la Parte Dos y Fran pidió no esperar más:
 
 ## 2026-12-01 · El epígrafe de cap-36 no se imprime y sostiene anclas (orquestador)
 cap-36 se fundió en cap-35 en la alfa, pero su epígrafe seguía en `epigrafes/parte-5.md` sin imprimirse (el compilador solo pone epígrafes de capítulos en el orden). Se intentó archivar, pero cinco promesas tienen su ancla solo ahí (`libro.py siembras` dio 5 perdidas): vuelve a su lugar y el arquitecto decide en la postbeta si sus anclas pasan al epígrafe de cap-35 o a otro texto impreso. Mientras tanto esas cinco siembras no las ve el lector.
+
+## 2026-12-01 — Los cierres ya no resuelven pendientes a ciegas
+`consulta.py resolver ID` marcaba RESUELTO todas las líneas abiertas del capítulo, también las que eran para la postbeta y la gamma (fichas, regla del objeto en cap-33, anclas del epígrafe de cap-36, verificaciones con web). Los cierres de la beta las cerraron sin atenderlas. Se reabrieron 29 líneas. Desde ahora `resolver ID "<texto>"` marca solo las líneas que contienen ese texto, y el cierre no llama a resolver: cada pendiente se resuelve explícitamente cuando se atiende. El arquitecto de la postbeta coteja contra el texto cuáles de las de la alfa ya aplicó la beta.
