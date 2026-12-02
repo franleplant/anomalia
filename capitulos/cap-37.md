@@ -24,7 +24,7 @@ Salió por la barrera de a pie. El molinete giró para afuera.
 
 * * *
 
-El jueves a la tarde la resolución estaba impresa sobre la mesa larga del ahumadero, subrayada en amarillo con el resaltador de las facturas de Facundo. Nadia la sabía de memoria y empezó por el final: «No ha lugar». Estados Unidos había pedido el elemento por la vía del tratado, y la audiencia por ese pedido quedaba fijada para el lunes 21. A Lucía la jueza la nombraba, con su documento, para que se abstuviera de todo contacto. Entre comillas había una sola línea:
+El jueves a la tarde la resolución estaba impresa sobre la mesa larga del ahumadero. Nadia empezó por el final: «No ha lugar». Estados Unidos había pedido el elemento por la vía del tratado, y la audiencia por ese pedido quedaba fijada para el lunes 21. A Lucía la jueza le ordenaba abstenerse de todo contacto. Citaba una sola línea:
 
 > Conforme lo consignado por la propia presentante en la planilla acompañada, «fuera de la Anomalía, se duerme».
 
@@ -32,7 +32,7 @@ El jueves a la tarde la resolución estaba impresa sobre la mesa larga del ahuma
 
 Malena publicó la nota a las seis, con el «no ha lugar» en el título. En la tele de la cocina, ante el Senado de Estados Unidos, Caroline se sacó el guante derecho y leyó una declaración de abogados, sin el abuelo dicho en inglés. Facundo apagó la tele.
 
-El martes llegó Gastón con la nota técnica, que su amigo de Hermanus iba a hacer circular entre los geofísicos del Atlántico Sur. Según la nota, su colega de Hermanus no veía una caída equivalente el 23 de julio, y la de junio coincidía con actividad geomagnética. Gastón leía como local la de las dos y catorce, de su estación frente al Brazo, y no le encontraba causa natural. En la tercera hoja, el lóbulo de África se ahondaba más del doble de rápido que el de acá.
+El martes llegó Gastón con la nota técnica que su amigo de Hermanus iba a hacer circular. Según la nota, su colega de Hermanus no veía una caída equivalente el 23 de julio, y la de junio coincidía con actividad geomagnética. Gastón leía como local la de las dos y catorce, de su estación frente al Brazo, y no le encontraba causa natural. En la tercera hoja, el lóbulo de África se ahondaba más del doble de rápido que el de acá.
 
 —Pudiste separarlas —dijo Lucía.
 
@@ -42,7 +42,11 @@ El teléfono de Malena estaba en el medio de la mesa, en altavoz, con Pedro del 
 
 —Una persona inmóvil todo ese tiempo —dijo Nadia—. Aunque la cuide. Al tercer día ya no alcanza con suero. Sonda, darla vuelta, la piel del sacro.
 
-—Sola son setenta y siete días, y me mata —dijo Lucía, dio vuelta la resolución y escribió en el dorso—. En una cadena el foco paga la séptima parte: setenta y siete entre siete, once. Lo que sobra se reparte. Con ciento ochenta, cada uno paga de seis a diez horas. Setenta y siete es el techo: la cuenta de la cámara, con el casco dormido. Mirado, baja.
+—Sola son setenta y siete días, y me mata —dijo Lucía, dio vuelta la resolución y escribió en el dorso—. Setenta y siete es el techo: la cuenta de la cámara, con el casco dormido. Ahí vi una noche de mi padre y un muerto, para mí sola: cinco horas con el casco despierto; dormido, veinte. Ahora pido sus primeras noches, la comisión y la chica entera, para ciento ochenta. Lo extrapolé por el tamaño, por lo peor: unas noventa veces eso. Mirado, baja.
+
+—En Capilla éramos veinticuatro —dijo Nadia.
+
+—Y Ismael pagó tres horas de diecinueve. Con ciento ochenta no lo midió nadie. Si se sostiene, setenta y siete entre siete, once. Lo que sobra se reparte. De seis a diez horas cada uno. Vos prepará para once; yo espero menos.
 
 —¿Ciento ochenta de dónde?
 
