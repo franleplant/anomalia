@@ -178,7 +178,7 @@ Entró. Pedro había corrido la planilla hasta su lado de la mesa.
 
 Lucía agarró la birome. Se le fue de los dedos y rodó hasta el borde de la planilla. Pedro la levantó y esperó con la punta sobre el renglón.
 
-—Usted, quince —dijo ella—. Dieciséis menos el minuto que la sostuvo. Yo, veinte: veintitrés menos mis tres. La taza, cero.
+—Usted, quince —dijo ella—. Dieciséis menos el minuto que la sostuvo. Yo, veinte: veintitrés menos los tres que iban cuando solté. La taza, cero.
 
 Pedro escribió despacio, con letra grande y derecha: «P. F.: 15. L. E.: 20. Taza: 0 cm». —No había más café —dijo—. Le encontré la yerba.
 

@@ -216,8 +216,8 @@ Cada uso planeado, con lo que pide y lo que cuesta. Un uso nuevo tiene que caber
 | La ronda, primera noche | jue 18/6, cap-17, Capilla, 9.650 | piedra, muy despierta | Ismael pide a los Hermanos | Ismael 3 h; los otros veintitrés, 35-60 min (Julián y la del gorro rojo, a su lado, hacia la hora); todos ven a la madre de Julián | R9, R10, R12 |
 | La ronda del solsticio, Lucía foco | sáb 20 a dom 21/6, cap-19, Capilla, 9.650 | piedra, muy despierta | Lucía pregunta "quién te tocó" | Lucía ~2 h 30; los otros veintitrés, 30-45 min; total ~15 h | R9, R10, R13, R20 |
 | Julián | 21/6, cap-19, cumbre, 9.650 | piedra | "todo", solo, con la piedra en el puño | días; muere de frío en horas; lo encuentran al tercer día | R11, R17 |
-| La cascada | cap-22, galería, 6.750 | núcleo, despierto | quién lo tocó (y quietud del agua) | unas 5 h (Lucía calculó 2: dividió por la vigilia de la piedra de Capilla, usada cada semana; el núcleo solo era mirado; lo corrige en cap-29, P-515); firma magnética con la duda de la tormenta | R7, R13, R18, R20, R21 |
-| El ensayo (relevo) | cap-29, Bariloche | astilla | él, quietud de una taza; ella, la misma quietud, pedida antes de que él suelte | él ~15 min; ella ~20 min (la astilla ya despierta) | R5, R14 |
+| La cascada | cap-22, galería, 6.750 | núcleo, despierto | quién lo tocó (y quietud del agua) | unas 5 h. Lucía calculó 2 al usar el divisor diez de la piedra de Capilla, tocada semanalmente. Por las palmas de la cascada estima que una mano tocaba el núcleo cada año y corrige el divisor a cuatro (cap-29, P-515). Firma magnética con la duda de la tormenta | R7, R13, R18, R20, R21 |
+| El ensayo (relevo) | cap-29, Bariloche | astilla, ya despierta | Pedro aquieta la taza. Lucía pide la misma quietud antes de que él suelte, hacia 1 min 10 s del cronómetro común. Ella suelta hacia 3 min 10 s | Pedro ~15 min, Lucía ~20 min. Al volver, el cronómetro marca dieciséis y veintitrés. Cada resta descuenta la lectura del cronómetro común en la suelta respectiva, redondeada a minutos | R5, R14, R17, R18 |
 | Pedro detiene el casco | 22/7, 22:12-22:24, Brazo, 6.750 | núcleo, vigilia alta (2,5) | detener una tonelada que se desliza y sostenerla 12 min | 2 h 20 min (vuelve a las 00:44) | R5, R2 |
 | Turnos del relevo | 22:24 a 09:40 | núcleo, vigilia que sube toda la noche (2,5 a 5) | quietud del casco, 10 min | de 1 h 40 (los primeros) a unos 50 min (al alba) | R5, R14, R16 |
 | Peregrinos que miran desde el bosque | toda la noche, a decenas de metros | idem | ninguno (mirar) | minutos cada vez, de a uno | R15, R16 |
@@ -238,7 +238,7 @@ Cada uso planeado, con lo que pide y lo que cuesta. Un uso nuevo tiene que caber
 | 21-24/5, Mar del Plata | 8.950 | ~17 min | "más fuerte junto al mar" (error, ver 8) |
 | 25-28/5, Caleta | 7.810 | ~19 min | junto al mar, pero menos que Mar del Plata |
 | 18-24/6, Capilla del Monte | 9.650 | ~13 min el primer día, ~11 el tercero | lejos del mar y lo más fuerte; baja día a día |
-| comienzos de julio, Bariloche | 6.750 | ~16 min | mismo lugar que en mayo y cuesta menos: no es el lugar, es el uso |
+| 14/7, cocina de Melipal, Bariloche | 6.750 | 16 min en el primer ensayo | en mayo, con el mismo kilo en la cabaña de Bariloche, 25 min 40 s. En julio cuesta menos con la astilla más despierta. La repetición a las 15.00 difiere por medio minuto |
 
 Con esos puntos Lucía separa las dos cosas: el lugar (la fuerza crece con la profundidad, con el cero cerca de 32.000) y la vigilia (el costo baja con el uso, en cualquier lugar). Lo primero lo cierra en cap-19, con Capilla; lo segundo, entre cap-19 y la vuelta a Bariloche.
 
