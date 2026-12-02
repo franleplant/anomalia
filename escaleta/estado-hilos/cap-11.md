@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-11
 
-Foto del texto vigente de `capitulos/cap-11.md`, recierre del **2026-11-30**. Solo registra lo que el lector ya vio. Cap-11 no es el último capítulo cerrado: `escaleta/estado-hilos.md` y las fotos posteriores siguen en su lugar. Las diferencias que las afectan están en AJUSTA.
+Foto del texto vigente de `capitulos/cap-11.md` tras el recierre del **2026-12-02** (v30). Las consecuencias para las fotos posteriores figuran en AJUSTA.
 
 ## Hilos
 
@@ -38,7 +38,7 @@ Foto del texto vigente de `capitulos/cap-11.md`, recierre del **2026-11-30**. So
 
 | personaje | dónde está | trayectoria |
 |---|---|---|
-| Pedro | Lleva la astilla ante Javier, evita hablar de la caída, miente a Malena, ve la muñeca, llama a Olaciregui y paga con la palabra de su padre. Termina expuesto bajo el farol | La lealtad al mentor empieza a costar; en su lugar |
+| Pedro | Lleva la astilla ante Javier, miente a Malena, ve la muñeca, llama a Olaciregui y paga con la palabra de su padre. Termina expuesto bajo el farol | La lealtad al mentor empieza a costar; en su lugar |
 | Lucía | Registra horas, toma en serio la descripción de Javier, se queda ante Malena, rechaza la grabación y protege a quien filtró la figura. Atiende sola la causa y esconde la muñeca | En su lugar |
 | Malena | Mide las copias, presenta un dato preciso, insiste con el recibo y se reserva la fuente | Tregua tensa con Pedro; en su lugar |
 | Olaciregui | Escucha sin prometer intervención, menciona el té y revela que conoce la ubicación de Lucía | Advertencia dentro del trato afectuoso; en su lugar |
@@ -89,13 +89,13 @@ Se conservan las líneas anteriores en las fotos de cap-00 a cap-10; el origen e
 |---|---|---|
 | testigo | Rosa registra; Javier describe; Olaciregui mira la ventana; Pedro queda visible bajo el farol | se carga |
 | grabación | cuaderno, fotocopias, traductor, memos; Lucía rechaza el teléfono de Malena | fuerte: conviene rotar |
-| memoria | la isla, el ropero y la puerta levantada como hacía la madre de Pedro | se carga |
-| silencio | Lucía oculta la fuente y la muñeca; Pedro calla la caída, el recibo y la herida; Malena guarda su fuente; Olaciregui no dice con quién tomará el té | se carga |
+| memoria | la isla y las entradas de marzo en el cuaderno de Rosa | se carga |
+| silencio | Lucía oculta la fuente y la muñeca; Pedro se reserva el recibo y calla ante la herida; Malena guarda su fuente; Olaciregui no dice con quién tomará el té | se carga |
 | guardia | Pedro espera abajo y manda apagar la luz | se invierte: él queda expuesto |
 | relojes | horas del cuaderno, contrapunto con el epígrafe | bajan tras cap-10 |
 | manos | dedos que cuentan, pulgar sobre el teléfono, marcas en la muñeca, palmada en el brazo | suben por la muñeca; rotar |
 
-Detalles usados: Los Tilos, ventana sin mar visible, mesa, silla, freno, termo, office y birome verde; casa del Puerto, cartel rojo, escalera angosta, caño, valija, ropero de cedro y puerta del medio; departamento de Pedro, cocina, pava, escurridor, pileta, balcón y lámpara; vereda, olor de las harineras, farol, taxi y única ventana prendida.
+Detalles usados en Los Tilos: ventana sin mar visible, mesa, silla, freno, termo, office y birome verde. En el departamento: cocina, pava, escurridor, pileta, balcón y lámpara. En la vereda: olor de las harineras, farol, taxi y única ventana prendida.
 
 ## Relaciones
 
@@ -118,7 +118,7 @@ Detalles usados: Los Tilos, ventana sin mar visible, mesa, silla, freno, termo, 
 
 ## Agencia y tema
 
-Pedro empuja los hechos: lleva la astilla, gira la silla, lleva a Lucía al ropero, llama a Olaciregui y le pide ayuda. Lucía registra, se queda ante Malena, rechaza la grabación y atiende su causa; ambos actúan. No hay dos capítulos de POV consecutivos solo reactivos.
+Pedro lleva la astilla, gira la silla de Javier, llama a Olaciregui y le pide ayuda. Lucía registra, se queda ante Malena, rechaza la grabación y atiende su causa.
 
 Pedro elige hablarle a su mentor y paga con el nombre, la situación legal y el servicio de su padre; calla ante Malena y Lucía. Lucía elige callar la fuente y su muñeca; ese silencio la deja sola ante la causa. Rosa habla mediante el cuaderno y entrega las copias. Malena guarda su fuente. Olaciregui calla con quién tomará el té y dice que sabe dónde está Lucía.
 
@@ -143,7 +143,7 @@ Pedro elige hablarle a su mentor y paga con el nombre, la situación legal y el 
 | guante de Ibarra y nota de Raúl | cap-10 |
 | carpeta gris y libreta de tapas negras | cap-10 y cap-09, respectivamente |
 | auto de Lucía | cap-10, en Los Coihues; el de Pedro no aparece en cap-11 |
-| Los Tilos, casa del Puerto, departamento de Pedro | domingo 17, lunes 18, miércoles 20, respectivamente |
+| Los Tilos y departamento de Pedro | domingo 17 y miércoles 20, respectivamente |
 
 Capítulos desde el último respiro: **0**. Javier da un parte de servicio y Lucía responde; Rosa se ríe. La precisión de la regla de Malena aligera la cocina.
 
@@ -159,8 +159,9 @@ Capítulos desde el último respiro: **0**. Javier da un parte de servicio y Luc
 - **A-4, memos:** solo hay un fragmento, el de la casa sobre Lake Nahuel Huapi; once avisos y ninguna respuesta encontrada. No hay segundo memo, fecha, archivo, Inalco ni Bariloche en el papel.
 - **A-5, conocimiento:** Malena ya sabe que Lucía hizo la figura, pero no quién la filtró. Pedro oye la misma negativa. Pedro ve las marcas de la muñeca; Lucía no se las explica. Pedro conoce la causa antes de esta escena y el martes oye la llamada a la defensora.
 - **A-6, amenaza:** la llamada a Olaciregui ocurre el martes desde el balcón; no hay auto vigilando ni patente anotada en este capítulo. El miércoles Pedro le da datos legales y apela a Javier, sin decir el nombre de Lucía ni dónde duerme. Olaciregui lo sabe de otro modo, todavía no mostrado.
-- **A-7, objetos:** el recibo sigue con Pedro, sin lugar fijado; las copias de Rosa están con Lucía y los memos con Malena; la astilla va en el pañuelo dentro de la campera de Lucía. La llave de la casa del Puerto queda con Pedro hasta la escritura de fines de junio.
+- **A-7, objetos.** El recibo sigue con Pedro, sin lugar fijado. Las copias de Rosa están con Lucía y los memos con Malena. La astilla va en el pañuelo dentro de la campera de Lucía.
 - **A-8, trato y cierre:** Pedro usa usted con Lucía: «—Apague la luz.» La respuesta de Olaciregui termina en «Cumplió.»; Pedro queda visible bajo el farol. La frase de cierre de esta foto debe prevalecer sobre citas de versiones anteriores.
+- **A-9, casa del Puerto.** La visita del lunes sale del capítulo y Lucía pierde lo que aprendía sobre el ropero y la lata. P-140 queda abierta hasta el recierre de cap-38: el pago previsto es la firma de la escritura en v36. P-158 se paga en cap-24.
 
 ## Para el próximo capítulo
 

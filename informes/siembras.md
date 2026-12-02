@@ -28,7 +28,7 @@ Ninguna.
 | cap-08 | 14 | 4 |
 | cap-09 | 7 | 2 |
 | cap-10 | 13 | 7 |
-| cap-11 | 12 | 4 |
+| cap-11 | 11 | 3 |
 | cap-12 | 11 | 4 |
 | cap-13 | 8 | 5 |
 | cap-14 | 6 | 2 |
@@ -53,7 +53,7 @@ Ninguna.
 | cap-33 | 4 | 19 |
 | cap-34 | 4 | 27 |
 | cap-37 | 2 | 28 |
-| cap-38 | 4 | 10 |
+| cap-38 | 4 | 11 |
 | cap-99 | 2 | 22 |
 
 - Capítulos sin siembras: ninguno
@@ -136,6 +136,7 @@ Ninguna.
 - P-134: de cap-02 a cap-24 (22 capítulos sin tocarla)
 - P-137: de cap-00 a cap-21 (21 capítulos sin tocarla)
 - P-138: de cap-05 a cap-22 (17 capítulos sin tocarla)
+- P-140: de cap-04 a cap-38 (32 capítulos sin tocarla)
 - P-141: de cap-14 a cap-30 (16 capítulos sin tocarla)
 - P-142: de cap-03 a cap-29 (26 capítulos sin tocarla)
 - P-145: de cap-08 a cap-22 (14 capítulos sin tocarla)
@@ -144,7 +145,7 @@ Ninguna.
 - P-152: de cap-02 a cap-30 (28 capítulos sin tocarla)
 - P-155: de cap-05 a cap-25 (20 capítulos sin tocarla)
 - P-157: de cap-04 a cap-18 (14 capítulos sin tocarla)
-- P-158: de cap-11 a cap-24 (13 capítulos sin tocarla)
+- P-158: de cap-04 a cap-24 (20 capítulos sin tocarla)
 - P-159: de cap-04 a cap-18 (14 capítulos sin tocarla)
 - P-160: de cap-04 a cap-18 (14 capítulos sin tocarla)
 - P-163: de cap-04 a cap-20 (16 capítulos sin tocarla)

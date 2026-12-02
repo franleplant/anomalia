@@ -6,7 +6,7 @@
 
 Pedro lleva a Lucía y la astilla a Los Tilos. Rosa muestra su cuaderno: Javier contó con los dedos e hizo un ruido con la lengua. Lucía copia las horas. Pedro gira la silla hacia la astilla. Javier describe una isla de piedra, niebla, arena móvil, gente encadenada, una galería y una señora que canta. Lucía escribe «dunas y niebla: no cuadra». Javier pronuncia una frase alemana; el traductor da «Si buscas un hombre, no buscas una caja». Rosa la copia y entrega fotocopias. Esa noche avisa que Javier no duerme y pide la silla contra la ventana. Pedro informa a Malena que Lucía se queda en su casa.
 
-El lunes visitan la casa del Puerto. Pedro enseña el ropero de la lata y evita responder por su caída. Ante Malena sostiene la mentira de Bahía Blanca. Ella trae avisos copiados a Washington: un fragmento sitúa a una persona importante en una casa sobre el Nahuel Huapi, accesible por agua. Son once avisos sin respuesta. Lucía rechaza la grabación, admite que la figura es suya y calla quién la filtró. Pedro no muestra el recibo; Malena calla su fuente.
+El lunes Malena llega antes de la hora y encuentra a Lucía en la cocina de Pedro. Él sostiene la mentira de Bahía Blanca. Malena trae avisos copiados a Washington. Un fragmento sitúa a una persona importante en una casa sobre el Nahuel Huapi, accesible por agua. Encontró once avisos y ninguna respuesta. Lucía rechaza la grabación, admite que la figura es suya y calla quién la filtró. Pedro se queda con el recibo y Malena se reserva el nombre de quien le habló de Zubiría.
 
 El martes, durante la llamada de Lucía a la defensora, Pedro ve cuatro marcas amarillentas en su muñeca. Calla y llama a Olaciregui. El miércoles lo espera abajo, pide que dejen tranquila a Lucía y apela a su padre: «Mi viejo cumplió». Olaciregui promete averiguar, menciona un té en el sur y demuestra saber dónde está Lucía. Pedro la ve iluminada desde la calle y le ordena apagar la luz. La casa deja de ofrecer resguardo.
 
@@ -20,7 +20,6 @@ El martes, durante la llamada de Lucía a la defensora, Pedro ve cuatro marcas a
 - Dedos, ruido con la lengua, horas copiadas.
 - Arena móvil; galería; señora que canta bajo.
 - Birome verde y alemán; «Novedad ninguna, señora.» / «Recibido».
-- «DEMOLICIÓN» en rojo; puerta del ropero levantada.
 - Regla y cuatro por ciento.
 - Marcas amarillas; manga y llamada desde el balcón.
 - Harineras, ventana iluminada, farol.

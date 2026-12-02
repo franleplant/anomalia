@@ -84,19 +84,7 @@ Pedro contestó ese.
 
 * * *
 
-El lunes temprano fueron a la casa del Puerto. El cartel del desarrollador ya tapaba el frente: un edificio de vidrio dibujado en computadora y, abajo, «DEMOLICIÓN» en letras rojas. Pedro entró con la llave, que iba a ser suya hasta la escritura, a fines de junio. Subieron por la escalera angosta, él adelante, con la mano en el caño.
-
-En el cuarto de los abuelos, Pedro abrió el ropero de cedro. En el estante de arriba no quedaba más que una valija de cartón.
-
-—Atrás de esa valija —dijo—. Una lata de galletitas. Mi viejo la bajaba una vez por año y no sé para qué.
-
-—¿Y en esta escalera se cayó usted? —preguntó Lucía.
-
-—Bajemos, que acá no hay calefacción.
-
-Cerró el ropero. La puerta del medio nunca había encajado. La levantó un poco desde abajo, como hacía su madre, y encajó.
-
-Volvieron al departamento antes de las diez. Malena tenía que llegar a media mañana, y el portero sonó antes.
+El lunes, Malena tenía que llegar a media mañana, y el portero sonó antes.
 
 —Es ella —dijo Pedro—. Si quiere, baje por la escalera mientras sube.
 

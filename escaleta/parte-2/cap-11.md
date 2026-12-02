@@ -2,6 +2,8 @@
 
 **Reescritura del 2026-11-12** (`informes/evaluacion-parte-2.md`; `informes/respuesta-evaluacion-parte-2.md`; `plan-general.md` §16 y §17). La evaluación marca la segunda mitad de este capítulo como el lugar donde el lector puede dejar el libro. Cambios: **ningún auto vigilando** (salen los dos: el de la casa del Puerto y el de enfrente del edificio; la amenaza del capítulo es Olaciregui en persona, que nombra a Lucía); la casa del Puerto, un párrafo de resumen salvo el ropero vacío; **una sola escena de Olaciregui**, la vereda; Malena con su registro nuevo (el dato exacto, una pregunta por vez; nunca la frase cortada en «…», que es de Gastón); los memos del FBI a la mitad; **sale el «Hitler» de Rosa** (la leyenda tiene en la Parte dos escenas: los memos de este capítulo y el museo de cap-12); fuera el caldo de rotisería; el cierre deja de ser una réplica: termina en la imagen de la ventana que se apaga. Se conservan «Saludala a Lucía, que no se olvide de comer.» / «Pedro no le había dicho dónde estaba.» (la única vez en el libro de esa glosa) y «Mide bien su hija». Las reglas de toda la Parte, en la cabecera de cap-08.
 
+**Recierre del 2026-12-02 (v30).** El lunes empieza con la llegada de Malena a la cocina de Pedro. El pago de P-140 pasa a la escritura en cap-38. P-158 se paga en cap-24.
+
 ## Objetivo
 En Mar del Plata, Lucía conoce a la fuente de las frases y a su registro; Javier dice dónde estuvo sin saber dónde fue; Malena trae los memos del FBI y un "una fuente"; Pedro le pide por primera vez algo a su mentor y paga con su padre. Olaciregui contesta en la vereda nombrando a Lucía: la ventana del departamento, con ella adentro, es un blanco.
 
@@ -10,7 +12,7 @@ Pedro Freire; 2026. Percepción en clave de mando y de riesgo, sin cifras; humor
 
 ## Ubicación y fecha
 - **Escena 1.** Residencia Los Tilos, la sala común; domingo 17 de mayo, mediodía. La mesa con el cuaderno de Rosa, la planilla de Lucía y, entre los dos, la astilla en el pañuelo. La silla de Javier vuelta hacia la ventana, del lado del mar.
-- **Escena 2.** La casa del Puerto (en resumen) y la cocina del departamento de Pedro frente al puerto; lunes 18.
+- **Escena 2.** La cocina del departamento de Pedro frente al puerto; lunes 18.
 - **Escena 3.** La cocina y el balcón del departamento; martes 19, a la mañana (ALTA-4 de `informes/estructura-parte-2.md`, reescritura).
 - **Escena 4.** La vereda del edificio; miércoles 20, de noche. Paleta: el viento del sur, las luces del puerto, el submarino amarrado, la única ventana prendida del tercer piso. **Qué hace el lugar:** de casa que se vuelve vidriera.
 
@@ -29,7 +31,7 @@ Escena 1: 1.000. Escena 2: 800. Escena 3: 300. Escena 4: 700.
 - **Decisión:** dejar la astilla en la mesa delante de su padre, sabiendo que lo agita y rompiéndole a Rosa la promesa de cap-04 («No la traigo más.»). Costo: el viejo no duerme esa noche. Pregunta moral: usa a su padre como fuente.
 - **Pausa:** ninguna; la isla es lo que dice Javier, en su voz.
 
-### Escena 2 — El ropero y los memos (lunes 18)
+### Escena 2 — Los memos (lunes 18)
 - **Objetivo de Pedro:** que Malena y Lucía no se crucen.
 - **Conflicto:** Malena viene con los memos del FBI y con la regla; Lucía no quiere estar; Malena le vuelve a pedir el recibo.
 - **Resultado:** no, y además. Se cruzan; y además Malena no dice de dónde sacó a Zubiría.
@@ -56,7 +58,6 @@ Escena 1: 1.000. Escena 2: 800. Escena 3: 300. Escena 4: 700.
 3. **La isla.** Javier mira la astilla y describe, despacio, lo que tiene delante: una isla de piedra en una bahía con niebla, dunas, gente con cadenas, «una galería de madera», «una señora que canta» (P-009). Lucía anota y, al margen: «dunas y niebla: no cuadra» (PF-09).
 4. **«Wer einen Mann sucht.»** Javier, en alemán, claro: «Wer einen Mann sucht, sucht keine Kiste.» Pedro no puede escribirlo; Lucía lo escribe en el teléfono de él como lo oyó, y el traductor devuelve: «Si buscas un hombre, no buscas una caja.» (P-021). Rosa: «Cosas en alemán, sí. Esto no.», y lo anota en verde. Nadie dice "Hitler": la ironía es del lector, que oyó «Mann» y «Kiste» en el prólogo (PF-01).
 5. **Las fotocopias.** Rosa saca las fotocopias del cuaderno que tenía hechas "por si el doctor las pedía" y se las da a Lucía (P-056). El respiro (manda la página, deriva de cap-11 v13, A-2): Javier se endereza en la silla, con la espalda separada del respaldo, y le da a Lucía el parte: «—Novedad ninguna, señora.»; ella: «—Recibido». A la noche, una línea: Pedro contesta a Malena «Sin cámara. Se queda unos días alguien en casa: Lucía, la del Centro.» El mensaje que escribe para cuidarla es el que la expone (P-107; la página no lo subraya).
-6. **El ropero.** Lunes temprano, un párrafo de resumen: el cartel del desarrollador con el render y «DEMOLICIÓN» en la fachada, la llave que todavía tiene hasta la escritura (fines de junio; P-158), la escalera con la mano en el caño. En escena, solo esto: él abre la puerta del ropero de los abuelos y está vacío (P-140 pago); le dice dónde estaba la caja; no le dice lo que costó ni dónde se cayó.
 7. **Malena.** En la cocina, con la regla al costado de cada fotocopia. Lucía la reconoce por la voz: «Usted me llamó en abril. Le corté.» Malena: «Y la semana pasada. Tampoco me atendió.» (P-147); Pedro no sabía y no dice nada. Con Lucía, Malena pregunta de a una y espera, y corrige con el dato exacto («Cuatro por ciento.», contra la regla; respiro); lee en voz alta, entre comillas, lo que dice el papel. Los memos, a la mitad: un informante, un agregado que copia a Washington, «a high personage» en una casa sobre el lago, y ninguna orden que baje; la leyenda no se discute. Lucía la mira con respeto profesional desde ahí.
 8. **«¿Ahora sí?»** Con su padre, por el recibo, las cerradas le salen una detrás de otra: «¿Ahora sí?» «No.» «¿Lo tenés?» «Sí.» «¿Acá?» (P-144). «¿Quién te pasó lo de Zubiría?» «Una fuente.» (P-084, progreso). Antes de irse, a él, bajo: «Chau, pa.» Lucía, con la pava: «Mide bien su hija.»
 9. **La muñeca y la llamada** (escena 3; ALTA-4 de `informes/estructura-parte-2.md`, reescritura; unas 300 palabras que reemplazan «El martes Pedro lo llamó y le pidió verlo. Por teléfono no le dijo nada más.»). Martes a la mañana, en la cocina: Lucía al teléfono con la defensora, escribiendo en el dorso de la resolución de la CNEA (la suspensión, el concurso en suspenso, el número de la causa). Se estira por la pava y la manga se le sube: en la muñeca, los dedos de Ibarra, cuatro marcas que ya amarillean (cap-10: la mano quieta y agarrada veinticuatro minutos). Ella se baja la manga sin mirarlo y sigue anotando; ninguno lo nombra. Pedro sale al balcón con el teléfono, busca un número que no marca desde abril y lo marca. Dos réplicas suyas, nada más: «Necesito verte.» (lo tutea, como en todo el capítulo; deriva de cap-11 v13, A-2) y, cuando Olaciregui pregunta para qué, «Por teléfono, no.» (eco, sin subrayar, de lo que él le dijo a Lucía en cap-03). Olaciregui dice que el miércoles a la noche. Pedro vuelve a entrar; ella no pregunta con quién habló. Sin pensamiento del narrador: el lector une la muñeca y la llamada.
@@ -66,7 +67,7 @@ Escena 1: 1.000. Escena 2: 800. Escena 3: 300. Escena 4: 700.
 
 ## Emoción
 - **Escena 1:** asombro y ternura (Javier saluda a Lucía); inquietud por la isla. **Subtexto:** Pedro usa a su padre; Rosa lo sabe y lo deja.
-- **Escena 2:** la pérdida de la casa, en una imagen (el ropero vacío). Malena y Lucía: dos mujeres que desconfían de lo mismo por razones distintas.
+- **Escena 2.** Malena y Lucía desconfían de lo mismo por razones distintas.
 - **Escena 3 (el martes):** la decisión de Pedro de la Parte, vista por fuera: la manga que se sube y se baja, el número que no marcaba. **Subtexto:** ella no le muestra la muñeca y él no le dice a quién llama.
 - **Escena 4:** la amenaza dentro del cariño, más cerca. Lo cargan cap-04 (el té) y cap-02 ("Cumplió", la palabra que Pedro le dijo a Malena del abuelo). El cierre da vuelta el blanco: ahora el que se ve es él.
 
@@ -95,8 +96,6 @@ Ninguna.
 - **P-147** (de cap-03), eco: «Usted me llamó en abril. Le corté.»
 - **P-041** (de cap-02), progreso: el domingo 17 en Los Tilos, el primero que vuelve después de tres que faltó.
 - **P-050** (de cap-02), progreso: «No.» al recibo; «Una fuente.»; «pa».
-- **P-140** (de cap-02): el cartel y el ropero vacío.
-- **P-158** (de cap-04), progreso: «hasta la escritura (fines de junio)», sin comentario.
 - **P-081** (de cap-02), progreso: la cuota de mayo, pagada por otro esa semana, fuera de página (se sabe en cap-18).
 
 ## Pistas
