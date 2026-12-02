@@ -252,7 +252,7 @@ Bajó los ojos a la página. —Grünspan, Mirla. Veintitrés. Zawiercie.
 
 —Rosenzweig, Estera. Dieciséis. Chrzanów.
 
-—Weisz, Margit. Veintiséis. Debrecen.
+—Weisz, Ilma. Veintiséis. Debrecen.
 
 —Blumenfeld, Abram. Cuarenta y cuatro. Olkusz.
 

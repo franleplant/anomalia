@@ -6,7 +6,7 @@ Lo dijo una mujer de la playa que acababa de parpadear, antes de tomar el vaso d
 
 Nadia se sentó en el piso al lado de ella, con un cuaderno de hojas rayadas apoyado en la rodilla. Le había trazado tres columnas con una birome: la hora, el nombre, quién lo dijo. Escribió el renglón y le preguntó a la mujer cómo se llamaba ella.
 
-Los demás fueron despertando desde la madrugada, con frío y sed, a medida que se les terminaba la cuenta. Cada uno, antes de pararse, dictaba lo que había oído. Un muchacho de Cosquín dijo «Weisz Margit, Debrecen», y media hora después lo dijo una señora de la otra punta de la sala, que no lo había oído a él. Nadia le hizo una cruz al costado. Algunos se pisaban de a dos, de a tres.
+Los demás fueron despertando desde la madrugada, con frío y sed, a medida que se les terminaba la cuenta. Cada uno, antes de pararse, dictaba lo que había oído. Un muchacho de Cosquín dijo «Weisz Ilma, Debrecen», y media hora después lo dijo una señora de la otra punta de la sala, que no lo había oído a él. Nadia le hizo una cruz al costado. Algunos se pisaban de a dos, de a tres.
 
 Su padre decía de noche una palabra con chasquidos que Rosa no sabía escribir, y Pedro esperaba oírla en alguna de esas bocas. Nadie la dijo.
 

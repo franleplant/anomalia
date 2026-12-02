@@ -179,7 +179,7 @@
     "base": 25,
     "nueva": 26,
     "ganador": 27,
-    "final": 29,
+    "final": 30,
     "nota": ""
    },
    "cap-27": {
@@ -269,7 +269,7 @@
     "base": 24,
     "nueva": 25,
     "ganador": 26,
-    "final": 28,
+    "final": 29,
     "nota": ""
    },
    "cap-38": {
@@ -278,7 +278,7 @@
     "base": 22,
     "nueva": 23,
     "ganador": 24,
-    "final": 26,
+    "final": 27,
     "nota": ""
    },
    "cap-99": {
@@ -302,7 +302,8 @@
   "lecturas": "pendiente",
   "plan": "pendiente",
   "aplicar": "pendiente",
-  "pendientes_cap02": "pendiente"
+  "pendientes_cap02": "pendiente",
+  "verificacion_web": "informes/auditoria-fuentes-web-gamma.md: Weisz Margit→Ilma aplicado (cap-26 v30, cap-37 v29, cap-38 v27); coordenadas y pasaporte OK; Grünspan NO VERIFICADO, riesgo bajo"
  },
  "gamma": {
   "pruebas": "pendiente",

@@ -3542,3 +3542,6 @@ cap-36 se fundió en cap-35 en la alfa, pero su epígrafe seguía en `epigrafes/
 
 ## 2026-12-01 — Los cierres ya no resuelven pendientes a ciegas
 `consulta.py resolver ID` marcaba RESUELTO todas las líneas abiertas del capítulo, también las que eran para la postbeta y la gamma (fichas, regla del objeto en cap-33, anclas del epígrafe de cap-36, verificaciones con web). Los cierres de la beta las cerraron sin atenderlas. Se reabrieron 29 líneas. Desde ahora `resolver ID "<texto>"` marca solo las líneas que contienen ese texto, y el cierre no llama a resolver: cada pendiente se resuelve explícitamente cuando se atiende. El arquitecto de la postbeta coteja contra el texto cuáles de las de la alfa ya aplicó la beta.
+
+## 2026-12-02 — «Weisz Margit» pasa a «Weisz Ilma»
+La verificación web (`informes/auditoria-fuentes-web-gamma.md`) encontró una Weisz Margit de Debrecen real, deportada de Auschwitz a Allendorf en 1944. Para no atribuirle una muerte inventada a una víctima real, la mujer de la Lista pasa a llamarse Weisz Ilma (invención nuestra; el nombre es de uso de época y la combinación con Debrecen no dio coincidencias). Cambia en cap-26, cap-37 y cap-38, y en el glosario, el ledger, quién-sabe-qué, la ficha, el dossier y la foto de hilos. Mirla Grünspan queda NO VERIFICADO, con riesgo bajo (hay una homónima posible en Krosno, otra localidad).

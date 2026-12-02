@@ -530,7 +530,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | *Tsvey. Dray.* | *Tsvey. Dray.* | «dos, tres» en ídish, antes del primer nombre; lo que Javier oye «suai, drai» (cap-11) | cap-37 | en cursiva, con mayúscula y punto cada uno |
 | Herschel Kupferberg | Herschel Kupferberg | de los nombres de Hanna; Bendin | cap-26 («Kupferberg, Herschel», en la lista de Pfister) | orden de pila y apellido en cap-37; riesgo MEDIO del apellido (`dossiers/cap-37.md`): si cambia, cambia también en cap-26 |
 | Dwojra Halpern | Dwojra Halpern | de los nombres de Hanna; Bendin | cap-26 («Halpern, Dwojra. Veinte. Bendin.», en la lista de Pfister) | orden de pila y apellido en cap-37 |
-| Weisz Margit | Weisz Margit | de los nombres de Hanna; *huszonhat* (26); Debrecen | cap-26 («Weisz, Margit. Veintiséis. Debrecen.») | orden húngaro, apellido primero |
+| Weisz Ilma | Weisz Ilma | de los nombres de Hanna; *huszonhat* (26); Debrecen | cap-26 («Weisz, Ilma. Veintiséis. Debrecen.») | orden húngaro, apellido primero |
 | Klein Sándor | Klein Sándor | de los nombres de Hanna; Ungvár | cap-26 («Klein, Sándor. Treinta y cinco. Ungvár.») | orden húngaro, apellido primero |
 | Mirla Grünspan | Mirla Grünspan | de los nombres de Hanna; *dwadzieścia trzy* (23); Zawiercie | cap-26 («Grünspan, Mirla. Veintitrés. Zawiercie.») | en cap-37, pila y apellido |
 | Szmul Kornblit | Szmul Kornblit | de los nombres de Hanna; *piętnaście* (15); Olkusz | cap-37 | — |

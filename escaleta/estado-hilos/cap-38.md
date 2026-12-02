@@ -117,7 +117,7 @@ Las voces de origen están en `biblia/personajes.md`. Las líneas anteriores sig
 - **Ismael (cap-38).** «—La Comunidad se terminó —dijo, a los que tenía cerca—. Lo que hay ahora es esto.» / «—Los estamos anotando.» Deja el tono de predicador al dar por terminada la Comunidad.
 - **Mujer de Cosquín de la fila de Ismael (cap-38).** «—¿Y los Hermanos, Ismael?» / «—Los Hermanos no tenían nombre —dijo ella.»
 - **Mujer de la playa (cap-38).** «—Mirla Grünspan. Zawiercie.»
-- **Muchacho de Cosquín y señora de la otra punta (cap-38).** «Weisz Margit, Debrecen».
+- **Muchacho de Cosquín y señora de la otra punta (cap-38).** «Weisz Ilma, Debrecen».
 - **Susana (cap-38).** «—La de casa. La cama del cuarto de atrás está hecha.» / «—Va a querer que estés bañado.» Conserva su forma práctica de cuidar.
 - **Gastón (cap-38).** «—Por si acaso —había dicho Gastón al darle las llaves—.» Conserva su manera de restar solemnidad al instrumental.
 - **Malena (cap-38).** «—Pedro —dijo Malena desde la pared.» / «—Sí —dijo Malena, y bajó el teléfono.» Réplicas breves ante la jueza.
@@ -202,7 +202,7 @@ Pedro empuja en el pabellón al identificar a quien abrió y agregar lo del turn
 | Oficial de la fiscalía, médico joven, médica de planta y médico de guardia | cap-38, hospital |
 | Defensora e historiadora de Gross-Rosen | cap-38, por llamada y correo, respectivamente |
 | Hanna Lewin | cap-37 |
-| Mirla Grünspan y Weisz Margit | cap-38, nombres dictados |
+| Mirla Grünspan y Weisz Ilma | cap-38, nombres dictados |
 | Tomás Yáñez | cap-38, registro oído en el hotel |
 | Caroline y Kreimer | cap-37 |
 | Olaciregui y Hollis | cap-35 |
