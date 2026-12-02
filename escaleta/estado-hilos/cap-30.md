@@ -1,15 +1,15 @@
 # Estado de los hilos después de cap-30
 
-Foto después de cap-30 (*Vista al frente*, POV Pedro Freire, del viernes 17 a medianoche al lunes 20 de julio de 2026 al caer el sol). Recierre sobre el texto vigente de `capitulos/cap-30.md`, v31. Cierra la Parte Cuatro.
+Foto después de cap-30 (*Vista al frente*, POV Pedro Freire, de la medianoche del viernes 17 al atardecer del lunes 20 de julio de 2026). Recierre gamma sobre `capitulos/cap-30.md`, v35. Cierra la Parte Cuatro.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | **Se mueve**. Lucía recuerda sus doce minutos a un palmo del casco. Pedro se figura el casco bajando mientras está en el agua y pierde un lapso sin cifra (R15). El reloj de Anselmo marca el salto, Tomás lo sostiene del brazo y la mano derecha de Pedro tarda en abrirse junto a la estufa. La lámpara quieta en la boca sugiere otro cobro | 0 |
+| H-01 El objeto y sus reglas | **Se mueve**. Lucía recuerda sus doce minutos a un palmo del casco. Pedro se figura el casco bajando mientras está en el agua y pierde un lapso sin cifra (R15). El reloj de Anselmo marca el salto, Tomás lo sostiene del brazo y la mano derecha de Pedro tarda en abrirse junto a la estufa. La lámpara que para en la sombra de la boca sugiere otro cobro | 0 |
 | H-02 La bitácora | Sin mover en la trama (dormancia declarada). La última hoja de Dalldorf aparece en el epígrafe de cap-30. La declaración que cita Malena permite hacer la resta (H-16) | 2 (declarada) |
 | H-03 El topo | **Se mueve**. Olaciregui liga la cifra del noticiero al interés por la lata y se atribuye el ruido. «La cifra de tu física en el noticiero. El doctorcito firma. El ruido lo hice yo.» | 0 |
-| H-04 La galería y Tomás | **Se mueve fuerte**: la Custodia trabaja de noche en la boca de tierra; la franja clara de la ladera hasta la playa; Pedro tantea dónde apoyaría la rampa; la barcaza amarrada en la playa con la rampa baja; «El miércoles a la noche lo hundimos» | 0 |
+| H-04 La galería y Tomás | **Se mueve fuerte**. Tomás ve las lámparas, frena la aproximación de día y guía el cruce nocturno. Pedro tantea dónde apoyaría la rampa al pie de la franja despejada. La barcaza amarra allí al día siguiente | 0 |
 | H-05 La Custodia y la extracción | **Se mueve fuerte**: Pedro deduce la ruta hacia la barcaza por la franja de raíces cortadas. Olaciregui le ordena apartarse, lo amenaza con hablar de 1984 y anuncia el hundimiento para el miércoles a la noche, con la clausura como alternativa | 0 |
 | H-06 Wade Meridian | **Se mueve**. Dos lanchas blancas. Hollis ve y saluda a Pedro desde una. La otra sondea junto a la playa y lejos de las boyas naranjas de la fosa. «Pedro puso la línea de la lancha contra la de las boyas y se quedó con la pregunta.» El helicóptero pasa sobre la playa y queda sin atribución en página | 0 |
 | H-07 El Umbral | **Se mueve**: la caravana retenida en Muelle de Piedra, armas en tres rodados; el de la túnica habla con un oficial; el de la mochila cuenta a los que le quedan; Ismael quiere hablar con Lucía | 0 |
@@ -18,8 +18,8 @@ Foto después de cap-30 (*Vista al frente*, POV Pedro Freire, del viernes 17 a m
 | H-10 Pedro y la Armada | **Se mueve fuerte (RV-10)**: Olaciregui invoca la pertenencia de Pedro y convierte la guardia de 1984 en amenaza. También sabe que Prefectura le pidió buzos a la Armada para el jueves | 0 |
 | H-11 La Anomalía | Sin mover desde cap-27. El cobro por mirar cerca del núcleo avanza H-01 | 3 |
 | H-12 Hanna y los nombres | Sin mover | 4 |
-| H-13 La ley | **Se mueve**. Gendarmería cubre el portón y el domingo encuentra una chapa con candado. Esa noche, la secretaria lee el acta y comunica que los efectivos están ocupados en el retén. El lunes Prefectura notifica al patrón la prohibición de cargar y salir del Brazo. La jueza mantiene el jueves. Pedro queda de testigo desde la otra orilla | 0 |
-| H-14 La mujer de la bahía | Sin mover | 4 |
+| H-13 La ley | **Se mueve**. Pedro denuncia el trabajo nocturno con su nombre. Gendarmería sube de día y encuentra una chapa con candado. A la noche, la secretaria lee el acta y comunica que los efectivos están ocupados en el retén. El lunes Prefectura notifica al patrón la prohibición de cargar y salir del Brazo. La jueza mantiene el jueves. Pedro queda de testigo desde la otra orilla | 0 |
+| H-14 La mujer de la bahía | Sin mover desde el epígrafe de cap-27 | 3 (declarada) |
 | H-15 La guardia | **Se mueve fuerte**: la noche del sábado en la ventana; «—¿Mirando para dónde?» / «—Para donde me decían.»; «no te diste vuelta» | 0 |
 | H-16 Los epígrafes | El epígrafe de cap-30 (`epigrafes/parte-4.md`): la última hoja de Dalldorf; la resta la cierra Malena en página (P-203) | 0 |
 
@@ -28,10 +28,10 @@ Foto después de cap-30 (*Vista al frente*, POV Pedro Freire, del viernes 17 a m
 | facción | qué hizo según el texto | qué tendría que estar haciendo (cronología entre bambalinas) | alerta |
 |---|---|---|---|
 | La Custodia | Trabaja de noche con lámparas y cierra la boca de día. La barcaza amarra al pie de la ladera. Olaciregui llega con el hombre de los guantes al timón, le dice a Pedro que los vieron en el agua y lo amenaza con hablar de 1984 | 21/7 prepara la bajada por la ladera. 22/7 carga en la playa contra la orden notificada (cap-32) | 0 |
-| Wade Meridian | Dos lanchas en una caleta del Brazo; sonda pegada a la orilla; Hollis ve a Pedro (el helicóptero bajo sobre la playa es suyo entre bambalinas; la página no lo dice: A-9) y lo saluda | 22/7: Hollis corta el cable del malacate (cap-32; P-088) | 0 |
+| Wade Meridian | Dos lanchas en una caleta del Brazo. Una sondea la orilla. Desde la otra, Hollis ve a Pedro y lo saluda. El helicóptero queda sin atribución en página | 19/7 sobrevuela el Brazo y mide la playa. 22/7 Hollis corta el cable del malacate (cap-32, P-088) | 0 |
 | Comunidad del Umbral | Retenida en el retén con armas en tres rodados; Ismael pide hablar con Lucía | 21/7: Nadia llega; Lucía convence a Ismael de venir como testigo; Funes no (cap-31) | 0 |
 | CNEA (Gerencia) | Nada en el presente (Kreimer, en boca de Olaciregui: «El doctorcito firma.») | la causa con indagatoria (P-509) | 13 (**alerta**) |
-| La justicia (federal) | La secretaria toma la denuncia del sábado; el acta del domingo; la orden sobre la barcaza (no cargar ni salir del Brazo) notificada de día por Prefectura; la jueza mantiene el jueves 23; Gendarmería sin efectivos de noche | mar 21: Pedro lleva la fecha al juzgado; Gendarmería al alba (cap-31, una línea) | 0 |
+| Justicia federal, Parques y fuerzas de seguridad | La secretaria recibe la denuncia del sábado y comunica el domingo el acta de la consigna y la falta de efectivos nocturnos. Parques dio permiso para el estudio batimétrico. Prefectura notifica al patrón la prohibición de cargar y salir. La jueza mantiene el jueves 23 | El martes 21 Pedro lleva la fecha al juzgado. En cap-31 informa que Gendarmería baja el jueves al alba | 0 |
 | Prensa | Malena publica su nota sobre el lacre y las declaraciones del U-530. Olaciregui la lee esa mañana | La llamada del lunes a la noche figura fuera de página en la decisión de la v3 (ver AJUSTA previo A-3) | 0 |
 | La Armada | Saca un comunicado de tres líneas, según Malena. Prefectura le pide buzos para el jueves y Olaciregui se entera | Buzos para el reconocimiento del jueves, según el pedido que refiere Olaciregui | 0 |
 
@@ -52,7 +52,7 @@ Foto después de cap-30 (*Vista al frente*, POV Pedro Freire, del viernes 17 a m
 
 - Todo lo de las fotos de cap-00 a cap-29.
 - **RV-10.** Olaciregui eligió a Pedro en 1984 porque supo quedarse de espaldas cuando, detrás de la persiana, empezó a hablar un testigo. Pedro revive la chapa contra la espalda y el viento de junio. Olaciregui amenaza con contarlo si Pedro está en la playa o si su ahijada lee esto.
-- **La nota de Malena.** Quien le decía al FBI que no tenía el otro nombre del alemán selló la caja. El comandante del U-530 declaró cincuenta y cuatro hombres sin pasajeros. En el epígrafe, Dalldorf anota cincuenta y seis a la salida de Horten y dos pasajeros. La declaración de un tripulante sitúa el bote en la costa sur, de noche, con la caja con manivela y el carrete.
+- **La nota de Malena.** Quien le decía al FBI que no tenía el otro nombre del alemán lacró la caja. El comandante del U-530 declaró cincuenta y cuatro hombres sin pasajeros. En el epígrafe, Dalldorf anota cincuenta y seis de dotación más dos pasajeros a la salida de Horten. La declaración de un tripulante sitúa el bote en la costa sur, de noche, con la caja con manivela y el carrete. Olaciregui dice haber leído la nota y cita el memo: «*Since no one has asked*. Lo leí esta mañana. Sigue sin preguntar nadie.»
 - **El ruido y la escalera.** Olaciregui se atribuye el ruido en relación con la cifra de Lucía y la firma de Kreimer. Dice que pagó mayo en Los Tilos. Pedro deduce que ya conocía la deuda y sabía cuándo quedaba vacía la casa del Puerto. Reconoce en el timonel al hombre que vio en la escalera.
 - **El plan en la ladera.** Pedro ve la franja despejada que baja a la playa y el amarre de la barcaza. Olaciregui da la fecha del hundimiento y la alternativa de cerrar la galería con lo que quede dentro.
 
@@ -98,7 +98,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las voces de cap-00 a ca
 
 - **Pedro** (cap-30). «—Un poco más. Quiero ver dónde apoya una rampa.» / «—Para donde me decían.» Evalúa apoyo y rumbo, con frases cortas.
 - **Lucía** (cap-30). «—Mirar también cobra. En la cámara perdí doce minutos a un palmo del casco.» / «—El plan descartaba la playa.» Precisa la medición y corrige el punto de partida.
-- **Tomás** (cap-30). «—Son luces de mano. Caminan un trecho, se paran harto rato y vuelven a caminar.» / «—No lo mire así, caballero.» Conserva el usted y el giro chilote. Usa «caballero» con Pedro por trato, aunque la voz de origen reserva el sustantivo para desconocidos.
+- **Tomás** (cap-30). «—Son luces de mano. Caminan un trecho, se paran harto rato y vuelven a caminar.» / «—No lo mire así, caballero.» Conserva el usted y el giro chilote. Extiende «caballero» a Pedro en el agua. La voz de origen lo reserva para desconocidos.
 - **Malena** (cap-30). «—Lo publiqué, pa.» / «—El padrino no me contestó. Siempre me contesta. ¿Y qué ves desde ahí?» Pasa del anuncio directo al dato personal y vuelve a preguntar.
 - **Olaciregui** (cap-30). «El doctorcito firma. El ruido lo hice yo.» / «—Te elegí en el 84 porque sabías mirar para adelante.» Mantiene el diminutivo despectivo y la voz baja.
 - **La secretaria** (cap-30). «—Lo que usted dijo el sábado consta, señor Freire. Está agregado al expediente.»
@@ -112,7 +112,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las voces de cap-00 a ca
 | motivo | dónde apareció | estado |
 |---|---|---|
 | testigo | Pedro denuncia y queda como «un testigo desde la otra orilla». Hollis lo mira a él. Olaciregui invoca a «aquel testigo» de 1984 | se carga |
-| grabación | el registro se vuelve papel: Lucía repite y anota el dictado; «consta», «agregado al expediente»; el acta; el patrón firma sobre la borda | se carga (la ley registra y no actúa) |
+| grabación | Lucía repite y anota el dictado. El aviso consta en el expediente, la consigna labra un acta y el patrón firma sobre la borda | se carga (el expediente registra lo que sucede y la playa queda sin vigilancia nocturna) |
 | memoria | 1984 en el cuerpo (la chapa contra la espalda, el viento de junio); la cuenta de abril terminada; la escalera; «todos los mayos desde que vos eras cadete» | **fuerte** |
 | silencio | Pedro dice «—No.» y «—El lago.» a Malena. Calla la barcaza y luego guarda para sí la asociación de los guantes y el rostro. Olaciregui espera su respuesta antes de anunciar el miércoles. Tomás sabe adónde va Pedro y deja sin preguntar quién llamó | **fuerte** |
 | guardia | el título; la noche en la ventana; «Para donde me decían.»; la consigna que mira la huella; sin guardia nocturna; «no te diste vuelta» | **fuerte** (pico de la Parte) |
@@ -122,7 +122,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las voces de cap-00 a ca
 | agua fría | Pedro hasta las rodillas, «más fría que la de la escollera en agosto»; las piernas que no siente | se carga (para cap-32 a cap-34) |
 
 **Lugares, detalles ya usados (rotar).**
-- La casa del vecino del bote: la cocina hacia el Brazo, la silla junto a la ventana, la Chola en la falda, el mate que el vecino ceba, el teléfono negro de disco junto a la puerta, el marco viejo con frío por la junta, la frazada, los prismáticos de los patos (lente rayada, foco duro), la estufa (la mano que se abre), la campera del vecino en el clavo. No se usó: el dormitorio.
+- La cocina del vecino del bote da al Brazo. La silla junto a la ventana, la Chola en la falda, el teléfono negro de disco junto a la puerta, el frío por la junta del marco, la frazada, los prismáticos de los patos (lente rayada, foco duro), la mano que se abre junto a la estufa y la campera en el clavo. La segunda pava mide cuánto tarda la consigna en bajar.
 - La ruta: cadenas pasando Dina Huapi, nieve empujada a la banquina, el retén de Muelle de Piedra (velas apagadas en los parabrisas, bultos en una frazada sobre el capó de una camioneta verde), el pueblo lleno de portaesquíes, hielo de sombra en la 231.
 - El portón: el caño con la cadena, la camioneta atravesada, el cabo.
 - El Brazo de día: la caleta con las dos lanchas blancas, las boyas naranjas sobre lo hondo, el helicóptero, la barcaza.
@@ -207,7 +207,7 @@ Pedro sale, da su nombre al juzgado y consigue que la consigna suba. Deduce la r
 | la lancha gris de la Custodia | cap-30 |
 | el auto de Pedro | cap-30 (en lo del vecino desde el sábado) |
 | la caravana del Umbral | cap-30 (retenida en la banquina de Muelle de Piedra) |
-| el casco y la galería | cap-22 (en escena). En cap-30 Pedro se figura el casco bajando por la franja de raíces cortadas |
+| la cámara y el casco | cap-22 (en escena). En cap-30 Lucía recuerda el cobro de la cámara y Pedro se figura el casco bajando por la franja de raíces cortadas |
 | la astilla de Javier y el cronómetro de Raúl | cap-29, durante la prueba de la taza |
 | el sobre de S-114, la hoja de Capilla, la carpeta de 1997 y los cuadernos de Raúl | cap-29 |
 | las carbónicas de MARINO | cap-29, en la pila de la cocina. Su rastro en la prensa reaparece en cap-30 |
@@ -229,9 +229,11 @@ Capítulos desde el último respiro: 1. En cap-29, Lucía le habla a Pedro duran
 
 ## AJUSTA
 
-- **A-12. El dictado a Lucía queda elíptico.** Cap-30 explicita que la carga va por la playa. Cap-31 confirma que Lucía recibió la posición de la sonda respecto de la orilla y las boyas, y precisa la distancia al hablar con Dekker. La capacidad de los vehículos de fondo aparece en ese diálogo. El helicóptero queda sin atribución y el dato de la chapa con candado llega a Pedro por la secretaria esa noche.
+- **A-12. El dictado a Lucía queda elíptico.** Cap-30 explicita que la carga va por la playa. Cap-31 confirma que Lucía recibió la posición de la sonda y en ese diálogo se precisa que pasó a un largo de bote de la orilla. Allí Dekker explica el alcance de los vehículos de fondo. El helicóptero queda sin atribución y el dato de la chapa con candado llega a Pedro por la secretaria esa noche.
 - **A-14. El reloj de pared en las ruinas.** Cap-30 muestra el péndulo torcido del lado del comedor, de acuerdo con cap-23. La foto de cap-31 todavía lista la caja del reloj. También figura la caja en la fila del muelle de `biblia/cronologia.md`, en `biblia/lugares.md` y en la ficha de cap-30. El reloj de bolsillo de Anselmo sigue con Tomás y marca la ausencia de Pedro sin dar una cifra.
 - **A-15. El silencio de Pedro y el pedido de buzos.** En la llamada de Malena, la página deja la reserva de Pedro en «—El lago.». La cronología todavía transcribe su sospecha sobre el teléfono de Malena. En el muelle, Olaciregui menciona el pedido de buzos que Pedro había oído en cap-28. La página deja implícito cómo lo interpreta Pedro.
+- **A-16. El aviso del sábado.** Pedro se identifica, menciona su declaración del lunes y da su ubicación y lo que ve. La secretaria dice que subirá la consigna. La fila del sábado 18 a la noche de `biblia/cronologia.md` todavía atribuye al aviso el apellido de Tomás. El fijo sostiene los avisos del sábado y el lunes y la lectura del acta el domingo.
+- **A-17. El cobro y la oferta en los documentos de planificación.** La ficha de cap-30 conserva la ausencia de más de un minuto en la ventana. En página ocurre en el agua y queda sin cifra. La ficha y la fila del 18–20/7 en `biblia/facciones.md` todavía sitúan una oferta para Lucía en el muelle. En cap-30 Pedro recibe la orden de apartarse y la amenaza de 1984. La oferta de rehabilitación queda en cap-33.
 
 ### Notas de cierres anteriores
 
@@ -243,12 +245,12 @@ Capítulos desde el último respiro: 1. En cap-29, Lucía le habla a Pedro duran
 - **A-7 a A-9.** Ismael quiere hablar con Lucía. Cap-31 trae por su cuenta los tres autos menos. El auto de Pedro estaba en Bariloche desde junio. El helicóptero sobrevuela la playa sin dueño explícito en cap-30.
 - **A-10 y A-11.** P-088 conserva «El americano medía la orilla.» y actualiza la comparación con las boyas. La consigna sube de día y su acta llega el domingo a la noche.
 - **Otros cambios incorporados.** Pedro le dice a Tomás que va al muelle antes de recibir la linterna. La escena del lunes dice «un testigo desde la otra orilla», conforme a su declaración en el amparo. El fijo del vecino permite llamar desde la costa, donde falta señal de celular.
-- **Ledger.** Siembras con ancla P-074, P-088, P-092, P-105 y P-516. P-049 progresa con «El doctorcito firma.». P-047 progresa con el lapso que marca el reloj de bolsillo y el péndulo del reloj de pared entre la ceniza. El guante y el hombre de la escalera se pagan en el muelle (P-079 y P-141). P-189 tiene pago parcial en el muelle y se completa en cap-35.
+- **Ledger.** Nueve anclas literales del capítulo en P-049, P-074, P-088, P-092, P-105 y P-516. Se actualizaron las citas del retén (P-054) y del memo que repite Olaciregui (P-131). P-047 progresa con el lapso que marca el reloj de bolsillo y el péndulo del reloj de pared entre la ceniza. El guante y el hombre de la escalera se pagan en el muelle (P-079 y P-141). P-189 tiene pago parcial en el muelle y se completa en cap-35.
 
 ## Para el próximo capítulo
 
 - Cap-31 (Lucía, martes 21). Pedro sigue en lo del vecino con Tomás y su auto. Lucía tiene la planilla y el croquis. Sabe que cargarán en la playa, tiene el dato de la sonda por el dictado elíptico y espera hablar con Ismael. El lunes a la noche, fuera de página, Pedro le dice la fecha y que Olaciregui estará dando órdenes en la orilla (`decisiones/parte-4.md`, pedido 6 (a)). La negativa, la amenaza de 1984 y la ausencia en el agua quedan con Pedro y quienes las presenciaron.
-- Pedro sabe el día y el precio: «Si estás en esa playa, o si esto lo lee mi ahijada, hablo yo.» Va a la playa en cap-32 sabiendo el precio. Ya tanteó con las botas dónde apoya la rampa. Lleva la fecha al juzgado el martes 21 (una línea en cap-31).
+- Pedro sabe el día y el precio por la amenaza «Si estás en esa playa, o si esto lo lee mi ahijada, hablo yo.» Ya tanteó con las botas dónde apoya la rampa. Llama al juzgado el martes 21 y en cap-31 da el jueves al alba como hora de llegada de Gendarmería.
 - La barcaza está en la playa, notificada: no puede cargar ni salir del Brazo hasta el reconocimiento (P-105); Gendarmería sin guardia nocturna; Prefectura se fue de día; el pontón y los buzos, el jueves 23.
 - Hollis ya vio a Pedro. La sonda de la orilla queda sin explicar (P-088, a cap-32).
 - La barcaza mal amarrada (P-516): con viento del oeste la popa se va y la rampa salta de la piedra; cap-31 no la toca, cap-32 la cobra.
