@@ -16,7 +16,7 @@ Lucía desató el pañuelo, cerró la mano sobre la astilla y contó sesenta. Al
 
 Lucía paró la grabación y corrió el video hasta el cuadro en que la mano se le abría. Desde ahí hasta su primer parpadeo había diecisiete minutos y veinte segundos. Menos que en Bariloche con el mismo kilo, y menos también que la cuenta: sobraba un minuto y medio, y los números de Gastón no tenían de dónde sacarlo. Escribió debajo de la cuenta, con la letra más chica que le salía:
 
-«más hondo: confirma. Y algo más: ¿el mar?»
+«más hondo: confirma. Y algo más: ¿el mar?».
 
 —¿Qué es lo del mar? —preguntó Pedro.
 
@@ -74,7 +74,7 @@ Lucía apoyó la palma desnuda sobre la astilla y pensó en lo que salía del di
 
 La aguja estaba en cero.
 
-Volvió con el traqueteo otra vez en la mesa, el sol corrido hasta el borde del mantel y la campera de Pedro sobre los hombros. El video decía once minutos.
+El traqueteo sonaba otra vez en la mesa. El sol se había corrido hasta el borde del mantel, y Lucía tenía la campera de Pedro sobre los hombros. El video decía once minutos.
 
 —La mano se le aflojó sola —dijo Pedro—. El aparato volvió a sonar enseguida, y usted ya no estaba.
 
@@ -86,7 +86,7 @@ Fue a agarrar la astilla. Pedro ya tenía la mano encima.
 
 —Ahora entro yo de guardia.
 
-Lucía tironeó del pañuelo. Pedro no aflojó la mano.
+Lucía tironeó del pañuelo. Pedro apretó los dedos sobre el pañuelo.
 
 —Medio minuto —dijo Lucía—. Con otro peso.
 
@@ -100,15 +100,15 @@ Al medio minuto le dijo «ya» y Pedro abrió la mano. La pesa bajó desde la pu
 
 Lucía lo midió en el video, como había medido el suyo, y lo anotó debajo:
 
-«P. F., 8 kg, 30 s: 16 min 50 s. ×8 masa: ×2. ¿∛?»
+«P. F., 8 kg, 30 s: 16 min 50 s. ×8 masa: ×2. ¿∛?».
 
 Ocho veces la masa y la mitad del tiempo. Si la masa sumara derecho, Pedro tendría que haber tardado más de una hora, y había tardado casi lo mismo que ella con un kilo.
 
-Vieron el video de pie, inclinados sobre el teléfono. Lucía lo pasó cuadro por cuadro: la aguja saltaba de arriba a cero de una imagen a la siguiente, sin nada entre las dos. Después el traqueteo volvía, y al lado del aparato una mujer pasaba once minutos con los ojos abiertos, sin parpadear.
+Vieron el video de pie, inclinados sobre el teléfono. Lucía lo pasó cuadro por cuadro: el traqueteo se cortaba de una imagen a la siguiente, y la aguja caía después, en un barrido corto, hasta el cero. Después el traqueteo volvía, y al lado del aparato una mujer pasaba once minutos con los ojos abiertos, sin parpadear.
 
 —Con esto le devuelven el concurso —dijo Pedro.
 
-—Con esto me sacan la piedra. Si lo subo, el martes el fiscal la pide, con orden y con un perito, y el perito dice cable flojo. Para la mujer de la silla piden un psiquiatra. La causa dice que me llevé algo; esto dice qué.
+—Si lo subo, el martes el fiscal pide la piedra, con orden y con un perito, y el perito dice cable flojo. Para la mujer de la silla piden un psiquiatra. La causa dice que me llevé algo; esto dice qué.
 
 —¿Qué haría su padre? —preguntó Pedro.
 
@@ -180,7 +180,7 @@ El domingo a las ocho la niebla tapaba la calle del hotel hasta la esquina. Pedr
 
 Lucía soltó el cierre del bolso.
 
-—Las cajas están en el piso, abiertas —dijo Susana—. Las de mi letra. Las dejaron vacías. La bicicleta está, las herramientas de tu padre están. Se llevaron los cuadernos. Las de la ropa ni las abrieron.
+—Las cajas están en el piso, abiertas —dijo Susana—. Las de mi letra. Las dejaron vacías. La bicicleta está, las herramientas de tu padre están. Las de la ropa ni las abrieron.
 
 —No toques nada.
 

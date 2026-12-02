@@ -4,20 +4,21 @@
 
 ## Qué pasa
 
-Lucía frena un péndulo de un kilo durante un minuto y pierde diecisiete minutos y veinte segundos: menos que en Bariloche y que la cuenta de Gastón. Anota «¿el mar?». Desde el teléfono de Pedro pide a Susana los cuadernos de Raúl de noviembre de 1997. Encuentra en su campera la llave del garaje; su madre recuerda que Raúl comparaba dos cuadernos.
+El jueves, Lucía filma el ensayo del péndulo de un kilo en la cocina de Pedro. Cuenta sesenta con la astilla en la mano y, al revisar el video, mide diecisiete minutos y veinte segundos de ausencia. Es menos que en Bariloche y que los 18,8 minutos calculados con los números de Gastón. Se pregunta si el mar explica la diferencia. Llama a Susana desde el teléfono de Pedro para pedirle los cuadernos de noviembre de 1997. Mientras espera, encuentra la llave del garaje en la campera. Susana confirma que los cuadernos siguen guardados y recuerda cómo Raúl los comparaba.
 
-El viernes, al tocar la astilla pensando en el disco de verificación, Lucía hace caer a cero el contador y pierde once minutos. Pedro toma el relevo: congela medio minuto una bolsa con ocho kilos de yerba en la punta del arco. Ni el soplo ni el lápiz la mueven; al abrir la mano, la bolsa continúa su caída. Pedro pierde dieciséis minutos y cincuenta segundos. Lucía apunta que ocho veces la masa duplican el costo. Guarda el video del contador en una memoria y lo borra del teléfono: publicarlo permitiría al fiscal pedir la piedra.
+El viernes, Lucía hace callar el contador con la astilla y pierde once minutos. Pedro ve que el aparato vuelve a sonar apenas se le afloja la mano, mientras ella sigue ausente. Toma el relevo y deja suspendida medio minuto una bolsa de ocho kilos de yerba. Lucía prueba moverla con un soplo y un lápiz. La bolsa retoma la caída cuando Pedro abre la mano. Él pierde dieciséis minutos y cincuenta segundos, casi lo mismo que Lucía con un kilo durante el doble de tiempo. Ella apunta una posible raíz cúbica. Guarda el video del contador en una memoria y lo borra del teléfono porque teme que el fiscal pida la piedra.
 
-Siguiendo la frase de Javier, Lucía busca una caja de 1945 en un garaje de Necochea. El sábado descarta el bote, que lleva 1982 bajo la pintura, y el cajón de pino de 1,40 metros. Iriarte invoca los dieciséis hombres del U-977 y «Llegarán dentro de una semana»; Malena lee el dato de Holsenöy que desarma lo primero. Ante el teléfono encendido de Malena, Lucía niega ser «la de la piedra». Pedro anota la patente de una pick-up gris plomo. En el hotel, Lucía decide ir a la playa del recibo de San Antonio Este; Pedro advierte del riesgo judicial y acepta conducir.
+La frase de Javier lleva a Lucía a buscar una caja de 1945. El sábado, en el garaje de Iriarte, encuentra un 1982 bajo la pintura del bote y descarta el cajón por sus 1,40 metros, el pino y el sello de corralón. Malena encuentra a su padre en Necochea y lee el dato de Holsenöy que desarma la versión de Iriarte sobre los dieciséis del U-977. Lucía se presenta como agrimensora ante el teléfono encendido. Pedro anota la patente de una pick-up y, en el hotel, ubica el recibo en San Antonio Este. Accede a llevarla hacia esa costa pese al riesgo de un control.
 
-El domingo Susana llama: un hombre de guantes la apartó de la puerta del garaje mientras robaban solo los cuadernos. Lucía empieza a mencionar su llamada del jueves y se interrumpe. **Aprendizajes:** Lucía mide los efectos y descubre el robo; Pedro conoce las pruebas y el destino; Malena descubre a su padre en Necochea; Susana sabe qué cuadernos buscaba su hija. **Cambio:** la búsqueda alcanza a Susana en el cuerpo.
+El domingo a las ocho, Susana cuenta que un hombre de guantes la agarró y la apartó de la puerta del garaje. Se llevaron los cuadernos y dejaron la cerradura rota. Lucía empieza a mencionar la llamada del jueves y se interrumpe. Susana le pide que le diga qué había en los cuadernos.
 
-**Apertura:** orden en diálogo. **Cierre:** pregunta en diálogo. Última oración: «¿Qué tenían esos cuadernos?»
+**Apertura.** Una orden en diálogo interrumpe a Pedro. **Cierre.** Una pregunta de Susana por teléfono. La última oración es «¿Qué tenían esos cuadernos?»
 
 ## Imágenes ya usadas: no repetir
 
-- Las lanchas «del tamaño de una uña contra el vidrio» y la llave con hilo de bordar.
-- La aguja en cero, los ojos abiertos sin parpadear y la bolsa «torcida hacia la ventana».
-- El 1982 bajo la pintura del bote y el sello del corralón de Quequén.
-- El teléfono de Malena bajado «un segundo tarde» y la pick-up a media cuadra.
-- Las cajas abiertas con la letra de Susana; el té de la vecina en su cocina.
+- Las lanchas «del tamaño de una uña contra el vidrio» y el cartoncito «Garaje» atado con hilo de bordar.
+- El teléfono contra el azucarero, el clic de fondo que desaparece y los once minutos con los ojos abiertos sin parpadear.
+- La bolsa de red «torcida hacia la ventana» y el lápiz contra los paquetes de yerba.
+- El 1982 bajo la pintura del bote, el sello del corralón de Quequén y las maquetas colgadas con tanza.
+- El teléfono de Malena bajado «un segundo tarde» y la niebla que oculta el auto de Pedro.
+- Las cajas vacías con la letra de Susana y el té que le prepara la vecina en su propia cocina.
