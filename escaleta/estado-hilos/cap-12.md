@@ -1,12 +1,12 @@
 # Estado de los hilos después de cap-12
 
-Recierre del **2026-12-02** sobre la v29 de `capitulos/cap-12.md`. Del jueves 21 al domingo 24 de mayo en Mar del Plata. El punto de vista es de Lucía, con un breve pasaje que sigue a Pedro al volver del almacén.
+Recierre de la gamma (v30 de `capitulos/cap-12.md`). Del jueves 21 al domingo 24 de mayo de 2026 en Mar del Plata. El punto de vista es de Lucía, con un pasaje breve desde Pedro al volver del almacén.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | Lucía pierde 17 min 20 s con el péndulo de un kilo el jueves y once minutos al silenciar el contador el viernes. El traqueteo vuelve cuando la mano se le afloja, antes de que ella vuelva. Pedro suspende medio minuto ocho kilos de yerba y pierde 16 min 50 s. Al abrir la mano, la bolsa retoma la caída. En la planilla queda la hipótesis de raíz cúbica | 0 |
+| H-01 El objeto y sus reglas | Lucía apoya la astilla contra la pesa de un kilo en la bajada y detiene el péndulo. Lo sostiene quieto un minuto y mide 17 min 20 s de ausencia. El viernes silencia el contador con la palma sobre la astilla y pierde once minutos. El traqueteo vuelve apenas la mano se le afloja. Pedro apoya la astilla contra la red en lo alto del arco, suspende los ocho kilos de yerba medio minuto y pierde 16 min 50 s. La bolsa vuelve a caer al abrir él la mano. Lucía anota la hipótesis de raíz cúbica | 0 |
 | H-02 La bitácora | Sin mover | 10 |
 | H-03 El topo | El último avance sigue siendo la admisión de Lucía ante Malena y Pedro en cap-11 | 1 |
 | H-04 La galería y Tomás | Sin mover | 1 |
@@ -20,7 +20,7 @@ Recierre del **2026-12-02** sobre la v29 de `capitulos/cap-12.md`. Del jueves 21
 | H-12 Hanna y los nombres | Sin mover | 1 |
 | H-13 La ley | Lucía teme que un video público permita al fiscal pedir la piedra; Pedro advierte de un control en Río Negro; ella contrapone lo dicho por su defensora | 0 |
 | H-14 La mujer de la bahía | El testimonio de Javier sobre la señora que canta queda en cap-11. Aquí la búsqueda avanza hacia la playa que Lucía vio | 1 |
-| H-15 La guardia | Pedro cubre la astilla y toma el relevo con «Ahora entro yo de guardia.». Lucía cronometra la prueba en el video y le arrima una silla antes de que vuelva | 0 |
+| H-15 La guardia | Pedro cubre la astilla y toma el relevo con «Ahora entro yo de guardia.». Lucía cuenta durante el ensayo, le arrima una silla tras la suelta y mide su ausencia en el video | 0 |
 | H-16 Los epígrafes | El epígrafe de cap-12 registra el anuncio de 1951 y dice que el material Z queda fuera del comunicado y sigue en la isla. En la cocina, Lucía conserva por su cuenta la prueba del contador | 0 |
 
 ## Facciones
@@ -28,8 +28,9 @@ Recierre del **2026-12-02** sobre la v29 de `capitulos/cap-12.md`. Del jueves 21
 | facción | en página | entre bambalinas según su cronología | alerta |
 |---|---|---|---|
 | La Custodia | El relato de Susana pone en página la sustracción selectiva y el agarre. La identidad del hombre queda por revelar | La cronología de `biblia/facciones.md` asigna la vigilancia del teléfono de Pedro a la Custodia y la sustracción de los cuadernos a Ibarra, la noche del 23 al 24/5 | — |
-| Wade Meridian | Reaparece el indicio de la pick-up gris plomo. Pedro anota la patente | Hollis los vigila en Mar del Plata el 23/5 | Se corta el silencio de tres capítulos desde cap-08 |
+| Wade Meridian | Reaparece el indicio de la pick-up gris plomo. Pedro anota la patente | Hollis los vigila en Mar del Plata el 23/5 | Vuelve el indicio tras tres capítulos, cap-09 a cap-11 |
 | Comunidad del Umbral | Sin acto visible | Ismael aprovecha la filtración | **Alerta** de tres capítulos |
+| Iriarte y la televisión | Sin aparición en este tramo | El corte de la visita a Necochea retira su intervención en cap-12 | — |
 | Instituciones | El fiscal y el juez aparecen como riesgos discutidos; la defensora ofrece otra lectura; Susana denuncia el robo y llega un patrullero | La causa depende de la CNEA | — |
 | Prensa | Sin acto visible. Pedro sugiere que el video puede devolverle el concurso a Lucía | — | — |
 
@@ -47,8 +48,8 @@ Recierre del **2026-12-02** sobre la v29 de `capitulos/cap-12.md`. Del jueves 21
 
 Se suma a lo registrado hasta [cap-11](cap-11.md).
 
-- El ensayo de un kilo cuesta menos en Mar del Plata que en Bariloche, incluso menos de lo previsto por los números de Gastón. El mar es una hipótesis de Lucía. Con la astilla y el disco, cesa hasta el clic de fondo del contador. El ruido vuelve al aflojarse la mano.
-- La bolsa suspendida conserva el movimiento. Retoma el arco al abrir Pedro la mano. Los ocho kilos durante medio minuto cuestan casi lo mismo que un kilo durante un minuto. Lucía anota el factor dos para la masa y tantea una raíz cúbica.
+- El péndulo se clava cuando Lucía apoya la astilla contra la pesa en la bajada. Su ausencia con un kilo durante un minuto es menor que en Bariloche e incluso menor que la prevista con los números de Gastón. El mar queda como hipótesis. En el ensayo del disco, cesa hasta el clic de fondo del contador. El traqueteo se corta antes de la caída de la aguja y vuelve al aflojarse la mano.
+- Pedro apoya la astilla contra la red en la punta del arco. La bolsa resiste el soplo y el lápiz y retoma la caída desde ese punto cuando él abre la mano. Ocho kilos durante medio minuto cuestan casi lo mismo que un kilo durante un minuto. Lucía anota el factor dos para la masa y tantea una raíz cúbica.
 - El recibo dice San Antonio Este. Pedro propone buscar el desembarco en la costa a uno u otro lado del puerto. El sábado anota la patente de la pick-up gris plomo en Mar del Plata.
 - Después de pedir los cuadernos desde el teléfono prestado, Lucía se entera de que se los llevaron y de que un hombre de guantes agarró a Susana. La frase truncada sugiere que Lucía relaciona la llamada con el robo.
 
@@ -87,8 +88,8 @@ Las voces de origen están en `biblia/personajes.md` y las citas anteriores en l
 | memoria | cuadernos de Raúl y los números de noviembre de 1997 | se carga |
 | silencio | Lucía guarda el video y corta la frase del teléfono. Susana interrumpe su recuerdo de Raúl | se carga y cobra costo |
 | guardia | Pedro toma el relevo de la astilla | se carga |
-| relojes | medición por video, sin reloj destacado | baja |
-| manos | palma sobre la astilla, mano que se afloja y agarre de Susana | fuerte: conviene rotar |
+| relojes | Lucía cuenta sesenta para el péndulo y medio minuto para la bolsa. Mide las ausencias con los videos | la cuenta pasa al cuerpo y a la grabación |
+| manos | palmas que aprietan la astilla contra la pesa y la red, mano que se afloja en el ensayo del contador y agarre que relata Susana | fuerte, conviene rotar |
 
 Detalles usados: cocina de Pedro, campana del extractor, hornalla apagada, azucarero, lanchas amarillas, escollera, gancho de la lámpara, bolsa de red, yerba, mantel y valija del contador. La pick-up está a media cuadra y el domingo la niebla tapa la calle. El garaje, el patio, las cajas, la cerradura y la cocina de Susana aparecen en el relato por teléfono.
 
@@ -107,12 +108,13 @@ Detalles usados: cocina de Pedro, campana del extractor, hornalla apagada, azuca
 | R-08 Lucía y Tomás; R-09 Pedro y Tomás | Sin beat | 6: alerta |
 | R-18 Malena y Olaciregui | Sin beat | 8: alerta |
 | R-12 a R-14, R-19 | Aún no empezaron | — |
+| Javier y Brandt, sin ID | Sin beat | 12, alerta previa |
 
 ## Agencia y tema
 
 Lucía hace las pruebas, pide los cuadernos y elige buscar la playa. Pedro toma una prueba, anota la patente y asume el manejo. La llamada de Susana interrumpe la salida. Sin alerta de agencia.
 
-Lucía rompe el silencio sobre los cuadernos al pedirlos. Después guarda la prueba del contador y, cuando se entera del robo, deja la frase a medias. Susana denuncia el robo, le cuenta el agarre a su hija y le pide una explicación. Pedro toma la guardia y habla para advertir del control.
+Lucía vuelve a pedir los cuadernos de su padre. Conserva el video en privado por temor a perder la astilla y, al enterarse del robo, deja a medias la frase sobre el teléfono de Pedro. Susana interrumpe el recuerdo de Raúl en la primera llamada. En la segunda relata el agarre, cuenta que denunció el robo y le pide a su hija la explicación que le falta. Pedro advierte del control, decide manejar y le pide a Lucía que duerma cuando los paren. En la cocina se ofrece a entrar de guardia y carga él con la ausencia.
 
 ## Última aparición y respiro
 
@@ -157,12 +159,12 @@ Capítulos desde el último respiro: **0**. El caldo gallego y la llama azul ali
 
 ## AJUSTA para fotos y fichas posteriores
 
-- **A-1. Pruebas del péndulo y de la bolsa.** El lápiz toca los paquetes de yerba del viernes. La ficha de cap-23 todavía lo asocia al péndulo. Los 16 min 50 s quedan anotados en el renglón de Pedro. La foto de cap-13 registra que en la guardia él ve la tilde y sus iniciales sin leer los números.
-- **A-2. Patente.** Pedro la anota en Mar del Plata al volver del almacén. En cap-13 v28 la compara con la de la camioneta que los sigue en ruta. La v27 sitúa todavía el origen de la patente en Necochea.
-- **A-3. Pistas falsas.** P-023 y P-173 quedan en el epígrafe de cap-02. P-023 se desarma en cap-30 con la nota de Malena. El parte del periscopio desarma P-173 en cap-18.
-- **A-4. Garaje de Susana.** Ella oyó el portón de noche y salió al patio. El agarre, relatado con «Me agarró de acá.», sostiene P-510 y deja abierto dónde la tomó. A las ocho llama al teléfono de Lucía. La foto de cap-29 retoma ese contacto desde la reacción de Susana ante el garaje.
+- **A-1. Pruebas de contacto.** La gamma muestra a Lucía apoyar la astilla contra la pesa en la bajada y a Pedro contra la red en lo alto del arco. El lápiz toca los paquetes de yerba del viernes. La referencia al péndulo con lápiz en la ficha de cap-23 arrastra una versión anterior. Los 16 min 50 s quedan anotados en el renglón de Pedro. En la foto de cap-13 él ve la tilde y sus iniciales, sin leer los números.
+- **A-2. Patente.** Pedro la anota en Mar del Plata al volver del almacén. El capítulo siguiente ya recoge ese origen al identificar la camioneta en ruta. Las referencias a Necochea vienen de la versión anterior.
+- **A-3. Corte del museo.** La última aparición en persona de Malena antes de este cierre queda en cap-11. Las fotos de cap-13 a cap-16 que aún ubican a Malena o Iriarte en cap-12 arrastran la visita a Necochea. P-023 y P-173 tienen su siembra en el epígrafe de cap-02. La nota de Malena en cap-30 desarma P-023 al caer el relato de MARINO, y el parte del periscopio desarma P-173 en cap-18. La alusión de la foto de cap-30 a un desarme previo de los dieciséis remite a la escena retirada.
+- **A-4. Garaje de Susana.** El sábado a la noche oye el portón, sale al patio y un hombre de guantes la aparta. El agarre, relatado con «Me agarró de acá.», sostiene P-510 y deja abierto dónde la tomó. El domingo a las ocho llama al teléfono de Lucía. Los tres días que cuenta cap-15 desde el jueves llevan hasta la llamada del domingo, cuando Lucía se entera. La foto de cap-29 retoma el contacto desde la reacción de Susana ante el garaje.
 - **A-5. Playa y viaje.** En la cocina de Pedro, Lucía solo dice que vio una playa. El detalle de la hoja 31 llega en cap-13. Pedro aporta el lugar del recibo y advierte del control. Sigue sin enterarse del robo en página.
-- **A-6. Videos.** El ensayo del jueves se filma con el teléfono de Lucía. El viernes ella guarda en una memoria el video del contador y elimina esa copia del teléfono y de la papelera. La enumeración genérica de videos en cap-13 deja abierta la fuente concreta de los diecisiete minutos de Caroline en cap-20.
+- **A-6. Videos.** El ensayo del jueves se filma con el teléfono de Lucía. El viernes ella guarda en la memoria el video del contador y elimina esa copia del teléfono y de la papelera. Lucía mide también la ausencia de Pedro por video. La enumeración de cap-13 deja abierta tanto la suerte de ese registro como la fuente concreta de los diecisiete minutos de Caroline en cap-20.
 
 ## Para el próximo capítulo
 

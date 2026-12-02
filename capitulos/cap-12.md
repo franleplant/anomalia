@@ -4,7 +4,7 @@
 
 Pedro le venía explicando por qué las lanchas amarillas salían todas juntas, y se calló. El péndulo de un kilo ya iba y venía colgado de la campana del extractor, sobre la hornalla apagada. El teléfono de Lucía lo filmaba apoyado contra el azucarero. En el margen de la planilla estaba la cuenta del martes, hecha con los números de Gastón: «MdP: 18,8».
 
-Lucía desató el pañuelo, cerró la mano sobre la astilla y contó sesenta. Al volver, las lanchas estaban afuera de la escollera, en fila, del tamaño de una uña contra el vidrio. Pedro tenía las dos manos sobre la mesa, abiertas, lejos de ella.
+Lucía desató el pañuelo y, en la bajada, apretó la astilla contra la pesa con la palma. El péndulo se clavó en el aire. Ella contó sesenta. Al volver, las lanchas estaban afuera de la escollera, en fila, del tamaño de una uña contra el vidrio. Pedro tenía las dos manos sobre la mesa, abiertas, lejos de ella.
 
 —No la toqué —dijo—. Le hablé un poco, al principio.
 
@@ -90,7 +90,7 @@ Lucía tironeó del pañuelo. Pedro apretó los dedos sobre el pañuelo.
 
 —Medio minuto —dijo Lucía—. Con otro peso.
 
-En la mesada estaban los ocho paquetes de yerba de un kilo que Pedro había subido del almacén a la mañana. Lucía los metió cerrados en la bolsa de red de las verduras y la colgó del gancho de la lámpara, que Pedro probó antes con todo el peso del brazo. Empujó la bolsa. Pedro se paró junto a la mesa con la astilla en la palma, y la bolsa quedó arriba, en la punta del arco, torcida hacia la ventana. Lucía la sopló. La empujó con el lápiz, primero de costado y después con la punta contra los paquetes. No se fue ni un milímetro.
+En la mesada estaban los ocho paquetes de yerba de un kilo que Pedro había subido del almacén a la mañana. Lucía los metió cerrados en la bolsa de red de las verduras y la colgó del gancho de la lámpara, que Pedro probó antes con todo el peso del brazo. Empujó la bolsa. Pedro se paró junto a la mesa y, cuando la bolsa llegó arriba, le apoyó la astilla contra la red con la palma. La bolsa quedó ahí, en la punta del arco, torcida hacia la ventana. Lucía empezó a contar. La sopló. La empujó con el lápiz, primero de costado y después con la punta contra los paquetes. No se fue ni un milímetro.
 
 —No anula la inercia —dijo Lucía, para el teléfono—. La congela.
 

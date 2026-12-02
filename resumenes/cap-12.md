@@ -1,23 +1,25 @@
 # cap-12 — Ocho kilos
 
-**POV:** Lucía, con un breve pasaje centrado en Pedro. Del jueves 21 al domingo 24 de mayo de 2026, en Mar del Plata.
+**POV.** Lucía, salvo un pasaje breve de Pedro. Mar del Plata, del jueves 21 al domingo 24 de mayo de 2026.
 
 ## Qué pasa
 
-El jueves, Lucía filma el ensayo del péndulo de un kilo en la cocina de Pedro. Cuenta sesenta con la astilla en la mano y, al revisar el video, mide diecisiete minutos y veinte segundos de ausencia. Es menos que en Bariloche y que los 18,8 minutos calculados con los números de Gastón. Se pregunta si el mar explica la diferencia. Llama a Susana desde el teléfono de Pedro para pedirle los cuadernos de noviembre de 1997. Mientras espera, encuentra la llave del garaje en la campera. Susana confirma que los cuadernos siguen guardados y recuerda cómo Raúl los comparaba.
+El jueves, Lucía aprieta la astilla contra la pesa de un kilo en la bajada. El péndulo se clava y ella cuenta sesenta. El video da diecisiete minutos y veinte segundos de ausencia, menos que en Bariloche y un minuto y medio menos de lo previsto por Gastón. Lucía anota la hipótesis del mar.
 
-El viernes, Lucía hace callar el contador con la astilla y pierde once minutos. Pedro ve que el aparato vuelve a sonar apenas se le afloja la mano, mientras ella sigue ausente. Toma el relevo y deja suspendida medio minuto una bolsa de ocho kilos de yerba. Lucía intenta moverla con un soplo y un lápiz. La bolsa retoma la caída cuando Pedro abre la mano. Él pierde dieciséis minutos y cincuenta segundos, casi lo mismo que Lucía con un kilo durante el doble de tiempo. Ella apunta una posible raíz cúbica. Guarda el video del contador en una memoria y lo borra del teléfono porque teme que el fiscal pida la piedra.
+Desde el teléfono de Pedro pide los cuadernos de noviembre del 97. Mientras suena, encuentra la llave del garaje en el bolsillo del broche. Susana se entera de que Lucía quiere comparar números, recuerda que Raúl hacía lo mismo y le cuenta que la llama ya está azul.
 
-El sábado, al volver del almacén, Pedro ve una camioneta gris plomo a media cuadra y anota la patente. Esa noche, en la cocina, Lucía dice que quiere buscar la playa que vio. Pedro ubica el recibo de Javier en San Antonio Este y advierte del riesgo de un control. Lucía le cuenta lo que dijo la defensora. Pedro se ofrece a manejar y acuerdan salir temprano.
+El viernes, Lucía silencia el contador y pierde once minutos. Pedro ve que el traqueteo vuelve cuando se le afloja la mano. Toma el relevo y apoya la astilla contra la red con ocho kilos de yerba en lo alto del arco. La bolsa resiste el soplo y el lápiz y vuelve a caer al soltarla. Pedro pierde dieciséis minutos y cincuenta segundos tras medio minuto de quietud. Lucía tantea una raíz cúbica. Por temor a que el fiscal pida la piedra, copia el video del contador a una memoria y lo borra del teléfono y de la papelera.
 
-El domingo a las ocho, Susana llama mientras Pedro carga nafta. Un hombre de guantes la agarró y la apartó de la puerta del garaje. Se llevaron los cuadernos y dejaron la cerradura rota. Lucía empieza a mencionar la llamada del jueves y se interrumpe. Susana le pregunta qué había en los cuadernos.
+El sábado, Pedro anota la patente de una camioneta gris plomo. Esa noche, Lucía le dice que busca la playa que vio. Pedro la orienta con el recibo de San Antonio Este. Discuten el riesgo del control y acuerdan que él maneje.
 
-**Apertura.** Una orden en diálogo interrumpe a Pedro. **Cierre.** Susana pregunta por teléfono «¿Qué tenían esos cuadernos?»
+El domingo a las ocho, Susana llama a Lucía. Un hombre de guantes la apartó del garaje y se llevaron los cuadernos. Lucía menciona a medias el teléfono prestado.
+
+**Apertura.** Orden en diálogo, con el péndulo en marcha. **Cierre.** Pregunta de Susana por teléfono. Última oración «¿Qué tenían esos cuadernos?»
 
 ## Imágenes ya usadas: no repetir
 
-- Las lanchas «del tamaño de una uña contra el vidrio» y el cartoncito del garaje atado con hilo de bordar.
-- El teléfono contra el azucarero, el clic de fondo que desaparece y los once minutos con los ojos abiertos sin parpadear.
-- La bolsa de red «torcida hacia la ventana» y el lápiz contra los paquetes de yerba.
-- La camioneta gris plomo a media cuadra y la niebla que el domingo oculta el auto de Pedro.
-- Las cajas vacías con la letra de Susana y el té que le prepara la vecina en su propia cocina.
+- Lanchas «del tamaño de una uña contra el vidrio» y azucarero como apoyo del teléfono.
+- Llave con cartoncito e hilo de bordar.
+- Traqueteo cortado entre dos cuadros y ojos abiertos sin parpadeo.
+- Bolsa «torcida hacia la ventana» y quieta «Como un barco fondeado».
+- Niebla que tapa el auto, cajas con letra de Susana y té servido por la vecina en su propia cocina.
