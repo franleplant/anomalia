@@ -2,11 +2,12 @@
 
 Generado por `herramientas/libro.py siembras`. Una siembra perdida es bloqueante: el escritor la restaura como corrección.
 
-- Promesas: 231 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 2
+- Promesas: 231 · siembras perdidas: 2 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 2
 
 ## Perdidas
 
-Ninguna.
+- P-083: «Alguien fuera de la luz le separó la mano.» no está en epígrafe cap-32, cap-00
+- P-083: «Nadie le separó la mano.» no está en epígrafe cap-32, cap-00
 
 ## Sin ancla
 
@@ -51,24 +52,23 @@ Ninguna.
 | cap-32 | 4 | 15 |
 | cap-33 | 4 | 19 |
 | cap-34 | 4 | 27 |
-| cap-35 | 8 | 33 |
 | cap-37 | 2 | 28 |
 | cap-38 | 4 | 10 |
 | cap-99 | 2 | 22 |
 
 - Capítulos sin siembras: ninguno
-- Capítulos con más de seis siembras: cap-00, cap-01, cap-02, cap-03, cap-04, cap-05, cap-06, cap-07, cap-08, cap-09, cap-10, cap-11, cap-12, cap-13, cap-15, cap-17, cap-19, cap-23, cap-24, cap-28, cap-30, cap-35
+- Capítulos con más de seis siembras: cap-00, cap-01, cap-02, cap-03, cap-04, cap-05, cap-06, cap-07, cap-08, cap-09, cap-10, cap-11, cap-12, cap-13, cap-15, cap-17, cap-19, cap-23, cap-24, cap-28, cap-30
 
 ## Huecos de más de 12 capítulos entre toques de una promesa
 
 - P-001: de cap-03 a cap-22 (19 capítulos sin tocarla)
 - P-003: de cap-07 a cap-23 (16 capítulos sin tocarla)
-- P-005: de cap-22 a cap-37 (14 capítulos sin tocarla)
+- P-005: de cap-22 a cap-37 (13 capítulos sin tocarla)
 - P-006: de cap-11 a cap-25 (14 capítulos sin tocarla)
 - P-007: de cap-02 a cap-19 (17 capítulos sin tocarla)
 - P-008: de cap-08 a cap-24 (16 capítulos sin tocarla)
 - P-009: de cap-11 a cap-26 (15 capítulos sin tocarla)
-- P-010: de cap-11 a cap-99 (27 capítulos sin tocarla)
+- P-010: de cap-11 a cap-99 (26 capítulos sin tocarla)
 - P-012: de cap-03 a cap-18 (15 capítulos sin tocarla)
 - P-013: de cap-05 a cap-19 (14 capítulos sin tocarla)
 - P-021: de cap-11 a cap-26 (15 capítulos sin tocarla)
@@ -78,20 +78,21 @@ Ninguna.
 - P-026: de cap-00 a cap-18 (18 capítulos sin tocarla)
 - P-027: de cap-14 a cap-34 (20 capítulos sin tocarla)
 - P-028: de cap-19 a cap-33 (14 capítulos sin tocarla)
-- P-029: de cap-19 a cap-37 (17 capítulos sin tocarla)
+- P-029: de cap-19 a cap-37 (16 capítulos sin tocarla)
 - P-032: de cap-09 a cap-32 (23 capítulos sin tocarla)
 - P-033: de cap-12 a cap-31 (19 capítulos sin tocarla)
-- P-034: de cap-22 a cap-37 (14 capítulos sin tocarla)
-- P-035: de cap-22 a cap-37 (14 capítulos sin tocarla)
-- P-036: de cap-19 a cap-37 (17 capítulos sin tocarla)
+- P-034: de cap-22 a cap-37 (13 capítulos sin tocarla)
+- P-035: de cap-22 a cap-37 (13 capítulos sin tocarla)
+- P-036: de cap-19 a cap-37 (16 capítulos sin tocarla)
 - P-038: de cap-13 a cap-29 (16 capítulos sin tocarla)
 - P-040: de cap-02 a cap-21 (19 capítulos sin tocarla)
 - P-045: de cap-04 a cap-26 (22 capítulos sin tocarla)
-- P-046: de cap-00 a cap-99 (38 capítulos sin tocarla)
+- P-046: de cap-00 a cap-99 (37 capítulos sin tocarla)
 - P-049: de cap-04 a cap-27 (23 capítulos sin tocarla)
 - P-051: de cap-20 a cap-34 (14 capítulos sin tocarla)
 - P-053: de cap-20 a cap-33 (13 capítulos sin tocarla)
 - P-056: de cap-11 a cap-24 (13 capítulos sin tocarla)
+- P-056: de cap-24 a cap-99 (13 capítulos sin tocarla)
 - P-058: de cap-12 a cap-26 (14 capítulos sin tocarla)
 - P-061: de cap-02 a cap-18 (16 capítulos sin tocarla)
 - P-062: de cap-00 a cap-30 (30 capítulos sin tocarla)
@@ -100,19 +101,17 @@ Ninguna.
 - P-065: de cap-00 a cap-16 (16 capítulos sin tocarla)
 - P-075: de cap-01 a cap-15 (14 capítulos sin tocarla)
 - P-075: de cap-15 a cap-31 (16 capítulos sin tocarla)
-- P-078: de cap-22 a cap-38 (15 capítulos sin tocarla)
+- P-078: de cap-22 a cap-38 (14 capítulos sin tocarla)
 - P-066: de cap-13 a cap-29 (16 capítulos sin tocarla)
 - P-079: de cap-10 a cap-23 (13 capítulos sin tocarla)
-- P-080: de cap-12 a cap-35 (23 capítulos sin tocarla)
-- P-081: de cap-18 a cap-99 (20 capítulos sin tocarla)
+- P-081: de cap-18 a cap-99 (19 capítulos sin tocarla)
 - P-082: de cap-00 a cap-27 (27 capítulos sin tocarla)
 - P-084: de cap-07 a cap-20 (13 capítulos sin tocarla)
-- P-086: de cap-10 a cap-35 (25 capítulos sin tocarla)
+- P-086: de cap-10 a cap-37 (25 capítulos sin tocarla)
 - P-089: de cap-03 a cap-27 (24 capítulos sin tocarla)
 - P-093: de cap-00 a cap-22 (22 capítulos sin tocarla)
 - P-094: de cap-00 a cap-31 (31 capítulos sin tocarla)
 - P-099: de cap-19 a cap-33 (14 capítulos sin tocarla)
-- P-101: de cap-10 a cap-35 (25 capítulos sin tocarla)
 - P-102: de cap-14 a cap-30 (16 capítulos sin tocarla)
 - P-103: de cap-00 a cap-32 (32 capítulos sin tocarla)
 - P-104: de cap-05 a cap-25 (20 capítulos sin tocarla)
@@ -121,7 +120,7 @@ Ninguna.
 - P-111: de cap-00 a cap-18 (18 capítulos sin tocarla)
 - P-111: de cap-18 a cap-32 (14 capítulos sin tocarla)
 - P-115: de cap-02 a cap-19 (17 capítulos sin tocarla)
-- P-119: de cap-17 a cap-37 (19 capítulos sin tocarla)
+- P-119: de cap-17 a cap-37 (18 capítulos sin tocarla)
 - P-122: de cap-05 a cap-30 (25 capítulos sin tocarla)
 - P-123: de cap-08 a cap-26 (18 capítulos sin tocarla)
 - P-124: de cap-02 a cap-30 (28 capítulos sin tocarla)
@@ -133,13 +132,12 @@ Ninguna.
 - P-130: de cap-04 a cap-26 (22 capítulos sin tocarla)
 - P-131: de cap-07 a cap-30 (23 capítulos sin tocarla)
 - P-132: de cap-07 a cap-22 (15 capítulos sin tocarla)
-- P-133: de cap-11 a cap-37 (25 capítulos sin tocarla)
+- P-133: de cap-11 a cap-37 (24 capítulos sin tocarla)
 - P-134: de cap-02 a cap-24 (22 capítulos sin tocarla)
 - P-137: de cap-00 a cap-21 (21 capítulos sin tocarla)
 - P-138: de cap-05 a cap-22 (17 capítulos sin tocarla)
 - P-141: de cap-14 a cap-30 (16 capítulos sin tocarla)
 - P-142: de cap-03 a cap-29 (26 capítulos sin tocarla)
-- P-144: de cap-11 a cap-35 (24 capítulos sin tocarla)
 - P-145: de cap-08 a cap-22 (14 capítulos sin tocarla)
 - P-149: de cap-07 a cap-24 (17 capítulos sin tocarla)
 - P-151: de cap-03 a cap-20 (17 capítulos sin tocarla)
@@ -163,10 +161,9 @@ Ninguna.
 - P-185: de cap-12 a cap-26 (14 capítulos sin tocarla)
 - P-186: de cap-13 a cap-26 (13 capítulos sin tocarla)
 - P-188: de cap-15 a cap-31 (16 capítulos sin tocarla)
-- P-509: de cap-19 a cap-37 (17 capítulos sin tocarla)
-- P-511: de cap-19 a cap-38 (18 capítulos sin tocarla)
-- P-512: de cap-19 a cap-37 (17 capítulos sin tocarla)
-- P-190: de cap-20 a cap-35 (15 capítulos sin tocarla)
-- P-193: de cap-22 a cap-37 (14 capítulos sin tocarla)
+- P-509: de cap-19 a cap-37 (16 capítulos sin tocarla)
+- P-511: de cap-19 a cap-38 (17 capítulos sin tocarla)
+- P-512: de cap-19 a cap-37 (16 capítulos sin tocarla)
+- P-193: de cap-22 a cap-37 (13 capítulos sin tocarla)
 - P-510: de cap-12 a cap-29 (17 capítulos sin tocarla)
 - P-523: de cap-00 a cap-18 (18 capítulos sin tocarla)
