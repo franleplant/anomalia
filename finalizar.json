@@ -112,7 +112,7 @@
    },
    "cap-19": {
     "parte": "parte-3",
-    "paso": "correcciones",
+    "paso": "hecho",
     "base": 24,
     "nueva": 25,
     "ganador": 29,
@@ -353,7 +353,8 @@
     "base": 28,
     "v1": 29,
     "modo1": 3,
-    "paso": "escritor"
+    "paso": "hecho",
+    "final": 31
    },
    "cap-21": {
     "tipo": "trama",

@@ -1,28 +1,23 @@
 # cap-19 — La ronda del solsticio
 
-**POV:** Lucía. Del sábado 20 al martes 23 de junio de 2026, Capilla del Monte.
+**POV** Lucía Etchart. Capilla del Monte, del sábado 20 al martes 23 de junio de 2026.
 
 ## Qué pasa
 
-Lucía subraya la posdata de Tomás sobre los relojes. Nadia cronometra un minuto de contacto de la astilla con el péndulo: Lucía pierde once y vuelve bradicárdica. En la planilla, el costo cae frente al previsto y al del jueves. Escribe «¿se despierta con el uso?» y deja el verbo medio tachado. Para la ronda elige «Quién te tocó».
+El sábado, Lucía cree la carta de Tomás por la posdata de los relojes atrasados. Nadia ve la astilla y cronometra desde que cae en el pañuelo. Un minuto contra la pesa le cuesta a Lucía once de ausencia y le enlentece el pulso. El jueves había pagado 13,2 en el mismo hostal. Por profundidad esperaba unos 17,5. Sospecha que el uso reduce el costo y copia la columna de cuánto aguantó la mano desde la hoja de mayo.
 
-Esa noche advierte a todos del costo. Sostiene la piedra del Umbral como foco; Nadia y Julián la acompañan. Ve el cajón, el objeto curvo, la muchacha rapada, un SS, la rompiente, la mano en un auto, dos cuerpos y a sí misma. Ve la mano sobria de su padre en el cronómetro y, sola, oye cantar a una mujer. Vuelve tras más de dos horas y media. Dice que su padre estaba sobrio: la piedra sigue registrando contactos. A Ismael, que pregunta por la otra pieza, le miente: «La tiene él.» Julián pregunta si vio tanto por la forma de pedir.
+Esa noche Funes intenta controlar qué lleva Lucía. Ismael le permite entrar con el cronómetro. Ella advierte del costo, pregunta «Quién te tocó.» y suelta la piedra. Nadia vuelve antes, recupera el cronómetro y registra los regresos. Lucía reconoce su propio contacto y la mano reciente de Pedro y la de Raúl. Oye sola a una mujer cantar. Vuelve tras más de dos horas y media y dice que su padre estaba sobrio. Ismael proclama que la nave está viva. Lucía le miente sobre la astilla. Julián le pregunta si vio todo por la forma de pedir.
 
-El domingo faltan Julián y la piedra. Nadia increpa a Ismael, que se niega a denunciar. En la portada, un bombero les dice a ella y a Lucía que el incendio demora la búsqueda; anota «campera gris» tras ver la foto de Julián. Lucía denuncia que un chico inmóvil y mojado aguantaría horas, no días. El lunes Nadia amplía la denuncia, lleva suero y cuenta que Julián tocó la piedra solo en mayo.
+El domingo faltan Julián y la piedra. Ismael rechaza la denuncia y Nadia tira la cajita. En la portada, el bombero confirma que el incendio demora la búsqueda. Lucía denuncia esa tarde. El lunes Nadia amplía la denuncia con una foto, prepara suero y cuenta que Julián tocó la piedra solo en mayo y quería ver a su madre.
 
-El martes Caroline ofrece dinero por la piedra y financiación a Lucía; Dekker oye lo del péndulo. Funes los echa e Ismael echa a Lucía. Nadia le devuelve la planilla y el cronómetro. Lucía ve el comunicado sobre Pedro, ignora a la defensora y calla ante Pedro y Susana. Sigue hasta el Brazo y escribe a Tomás.
+El martes Caroline invoca los protocolos del abuelo y ofrece comprar la piedra y financiar a Lucía. Dekker oye la medición del péndulo. Funes echa a los visitantes e Ismael despide a Lucía. Nadia devuelve la planilla y el cronómetro. Lucía ve el comunicado sobre Pedro. Llama a Susana y calla lo de Raúl. En la terminal decide seguir hasta el Brazo y escribe a Tomás.
 
-## Qué aprende cada uno y qué cambia
+**Apertura** Imagen quieta, el péndulo en el tendedero. **Cierre** Decisión escrita. Última oración «Sola.»
 
-Lucía descubre el costo decreciente, el registro reciente, la sobriedad de Raúl y el contacto secreto de Julián. Nadia conoce la astilla; Ismael se niega a denunciar. Ismael y Funes ven al uniformado; Ismael oye que existe otra pieza y recibe la oferta de Caroline. Wade oye lo del péndulo. Julián desaparece con la piedra; Lucía va hacia Tomás.
-
-**Apertura:** imagen quieta, el péndulo en el tendedero. **Cierre:** decisión escrita. Última oración: «Voy. Sola. L. E.»
+Nota con firma «Voy. Sola. L. E.»
 
 ## Imágenes ya usadas: no repetir
 
-- El péndulo inmóvil bajo la soga y la escarcha que deja la sombra del espinillo.
-- Las mantas plateadas crujientes sobre el pastizal; la piedra que cae en la cajita.
-- La mano con cal, la palma del SS y la mano sobria sobre el cronómetro.
-- La ceniza fina en los capós y «campera gris» escrita en la palma del bombero.
-- La tapa contra el pie de la silla; la bolsa de suero tibia contra la panza.
-- El vaso lleno junto a la tarjeta y la planilla doblada bajo el cronómetro.
+- La escarcha ausente del espinillo y el rumor de las mantas plateadas.
+- La mano con cal, el cajón con el bulto curvo y la palma helada.
+- La ceniza en los capós, «campera gris» en la palma y el suero contra la panza.
