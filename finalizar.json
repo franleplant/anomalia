@@ -278,7 +278,7 @@
     "base": 22,
     "nueva": 23,
     "ganador": 28,
-    "final": 32,
+    "final": 34,
     "nota": ""
    },
    "cap-99": {
@@ -466,7 +466,7 @@
     "v1": 28,
     "modo1": 3,
     "paso": "hecho",
-    "final": 32
+    "final": 34
    },
    "cap-99": {
     "tipo": "trama",
@@ -823,5 +823,11 @@
    "modo": 2,
    "paso": "escritor"
   }
+ },
+ "audiolibro": {
+  "paso": "pendiente",
+  "cuando": "al terminar cortes_final, recompilar y verificar la calidad con una lectura del libro entero",
+  "pedido": "Fran 2026-12-02: audiolibro para escuchar",
+  "plan": "TTS local (piper es_AR o mejor voz disponible; fallback say Mónica), un MP3/M4B por capítulo + M4B con capítulos"
  }
 }

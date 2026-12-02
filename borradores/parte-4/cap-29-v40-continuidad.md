@@ -1,0 +1,26 @@
+# Continuidad — cap-29 v40
+
+## Reglas del objeto
+
+- **Martes 14, péndulo patrón y repetición.** En Melipal, dentro de la Anomalía, Lucía mantiene la astilla en la palma desnuda contra la pesa de un kilo durante un minuto y la deja caer sobre el pañuelo al soltar. «Sin el minuto de la pesa, el cronómetro daba dieciséis.» Los tobillos helados, las brasas y el cambio de luz marcan la ausencia. La repetición de las tres difiere en medio minuto. El montaje y las cifras coinciden con R2, R5, R8, R16, R17 y R18 y la tabla de `biblia/sistema.md` §6. Los 25 min 40 s de la cabaña reproducen la lectura de cap-09. El mismo peso y la misma ciudad sostienen la comparación de vigilia.
+- **Jueves 16, taza, un pedido por cada mano.** Pedro pide al empezar el vuelco, con las yemas sobre la astilla y la astilla contra la loza. La quietud alcanza la taza y el café. Pedro oye la confesión mientras sostiene. Lucía pide la misma quietud antes de que él retire la mano entera. La taza permanece fija en el relevo. Al soltar Lucía se superponen las dos ausencias. El repasador marrón permite reconstruir la caída durante ese hueco. «P. F.: 15. L. E.: 20. Taza: 0 cm» registra dos pagos y cero desplazamiento durante el relevo. Coincide con R2, R5, R14, R17 y R18. Cap-13 ya mostró el cambio de manos. La ronda invocada en el diálogo remite a R10, establecida en caps. 17 y 19. La prueba prepara la aplicación de caps. 33 y 34.
+- **Otros usos, ninguno.** «De la carpeta gris sacó el sobre de S-114.» Lucía trabaja sobre mediciones previas. Las palmas y los dos cuerpos pertenecen a lo visto en cap-22. La carbónica prolonga la lectura documental de cap-26. El orden de revelación se sostiene.
+
+## Costuras y correcciones del plan
+
+- **Ensamblado H02, líneas 23–31.** El acta del juez y el cotejo v38–v40 localizan el único injerto entre la lectura de MARINO y la pregunta «¿La Custodia?». «Le pasó enseguida a Dekker.» identifica el cambio de interlocutor. El parlamento reúne el correo, la oferta y la pregunta sobre las boyas. Lucía repite el nombre que acaba de oír y Dekker le explica quiénes son. El regreso de Gastón al teléfono y la reacción de Lucía en las líneas 41–49 conservan el paso de la sospecha de cap-25 a la confianza en Dekker. Las dos anclas de P-088 en cap-29 siguen literales. El sondeo de cap-30 y el pago de cap-32 conservan su apoyo.
+- **S-114, línea 19.** «7/26. 0,62: inclusión + roca de alrededor. Inclusión sola: 0,731. Cierra. L. E.» cumple el ítem 13 de `informes/plan-post-beta.md` (CP B-04). La mezcla sitúa el 0,62 entre el 0,593 de la roca y el 0,731 de la inclusión de cap-01. El 0,730 de Constituyentes en cap-05 sigue siendo compatible. La cita de Raúl coincide con caps. 01 y 10 y con la hoja de estilo. El sobre sigue en la carpeta gris de Lucía (P-146). La carpeta de 1997 que guarda esa noche es la que sacó de lo de Kreimer en cap-26.
+- **Cronómetro común, líneas 149–187.** «El segundero dio otra vuelta» y «Un minuto después levantó los dedos.» dejan unos dos minutos entre el relevo de 1:10 y la última suelta de 3:10. «Yo, veinte: veintitrés menos los tres que iban cuando solté.» aclara qué descuenta Lucía. La resta redondeada de Pedro sigue dando quince. Se cumplen el ítem 13 (CP B-05) y el 26 (CG B-02) de `informes/plan-post-beta.md` y se conservan los tiempos de `biblia/cronologia.md` y `biblia/sistema.md` §6.
+
+## AJUSTA
+
+**A-1. Equipo de Dekker, línea 27.** «Lo leí en la computadora de Gastón» y «el teléfono de la empresa sigue apagado en el horno» difieren de la biblioteca y el cajón sin SIM del beat 2 de `escaleta/parte-4/cap-29.md`. El horno concuerda con caps. 25 y 26 y con el recordatorio de cap-31. La unión de ambas frases puede hacer que se lea como el horno de Gastón. **Sugerencia.** Alinear el beat 2 y su recordatorio de investigación con la computadora de Gastón y el horno grande del ahumadero de Facundo. Si hace falta precisar el lugar en la réplica, nombrar el ahumadero.
+
+## Notas
+
+- **Planilla de la galería, línea 17.** «2 h / 5 h. ¿÷10? ¿menos despierto?» reúne la cifra de cap-22 y la pregunta que cap-23 coloca en otro renglón. Ambas frases siguen literales. Si se mantiene la cita como transcripción, conviene devolverles sus dos renglones. Las palmas de cap-22 sostienen la estimación de menor uso y el ÷4 paga P-515. En cap-22, Lucía había tomado los once minutos de Tomás como señal de que el núcleo estaba tan despierto como la piedra de Capilla.
+- **Punto de vista, líneas 21 y 163.** «nadie la había leído» puede acotarse a la mesa del ahumadero de cap-26, la lectura que Lucía presenció. «¿Me oyó?» puede remitir por proximidad a lo que ella dijo después del relevo. Si se precisa el referente, basta con aludir a 2003, cuando Pedro todavía estaba sosteniendo.
+- **Datos y promesas.** Las fechas, el viaje por Buenos Aires, los grados del lago y la comisión interna cuadran con `biblia/cronologia.md`, `biblia/glosario.md` y `dossiers/cap-29.md`. El parte, el croquis y el *pendrive* siguen la salida de cap-28. La confesión corresponde a HS-16. La carbónica, la devolución de los cuadernos, los tres platos y la espera de Susana en el escalón pagan P-132, P-058, P-142 y P-510. Tomás recibe el número por Pedro y la llamada deja las luces para cap-30. Las siete anclas de cap-29 registradas en P-088, P-089, P-090, P-092 y P-170 están en v40.
+
+BLOQUEANTES: 0
+AJUSTA: 1
