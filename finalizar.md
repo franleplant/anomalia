@@ -5,8 +5,8 @@ Desde el 2026-11-30 el orquestador (la sesión principal de Claude Code) termina
 **Quién hace qué**
 - La prosa la escribe solo Claude, con un subagente `escritor` (Agent tool) en modo 2 (revisión, va al juez) o modo 3 (corrección, sin juez). Lo mismo vale para el diseño: `arquitecto` y `epigrafista` son subagentes de Claude.
 - El resto lo hace Codex, que no escribe prosa. Se llama así: `codex exec -m <modelo> -s workspace-write --skip-git-repo-check "<prompt>" < /dev/null`.
-  - `gpt-6-sol` (272k): panel de lectores, continuidad, hechos, corrector y lecturas del libro entero.
-  - `gpt-6-astra`: el juez a ciegas, que así corre en un modelo distinto del escritor.
+  - `gpt-6.2-sol` (500k): panel de lectores, continuidad, hechos, corrector y lecturas del libro entero.
+  - `gpt-6.2-astra`: el juez a ciegas, que así corre en un modelo distinto del escritor.
 - Cada prompt de Codex empieza diciendo que es el agente `X` y que su rol y su formato están en `.claude/agents/X.md`. Le pide escribir solo los archivos indicados y no tocar git.
 - Codex corre en paralelo entre capítulos. El escritor también, salvo en los cierres, porque ledger, quien-sabe-que y resúmenes tienen un solo escritor y van en serie.
 
