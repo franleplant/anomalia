@@ -42,7 +42,7 @@ Lucía había pasado la columna de mayo en limpio a una hoja nueva, con los deci
 
 Con lo hondo del campo de aquí, la hipótesis de su padre daba unos diecisiete y medio, y lo medido quedaba muy por debajo, lejos de toda costa. El jueves, en el mismo hostal y con la misma pesa, le había cobrado más, y en dos días el campo no se muda. Lo que costaba menos cada vez que se lo usaba tenía que estar en la piedra. Al lado de la última fila escribió «¿se despierta con el uso?». Empezó a tachar el verbo y lo dejó a medias.
 
-Al margen copió de la hoja vieja la otra columna, sin título: cuánto había aguantado la mano. Estaba lo de mayo, el patrón y las dos veces de Pedro, y debajo agregó lo de esa mañana. Nadia le devolvió el cronómetro.
+Nadia le devolvió el cronómetro.
 
 —Juli quiere estar al lado suyo esta noche —dijo—. Dice que el que está al lado del foco ve más.
 
@@ -72,19 +72,7 @@ La astilla estaba en el bolsillo derecho del pantalón, envuelta en el pañuelo,
 
 —Esto. Lo traje el jueves y lo vio todo el mundo.
 
-—La física sube con su reloj, Sergio —dijo Ismael, más bajo—. Los Hermanos no le tienen miedo a un reloj.
-
-Funes le miró el bolsillo derecho y tardó en correrse. Fue a la ronda, justo a la derecha de Julián, dos lugares más allá de ella, con la mochila detrás de los talones. Nadia se acomodó a la izquierda de Lucía. Mientras esperaban a que se pusiera la luna, Ismael se le acercó con las manos dentro de las mangas de la túnica.
-
-—Mañana, cuando la gente pregunte, ¿qué va a decir la ciencia?
-
-—Lo que mida. Una vez no es una medición.
-
-—Treinta y cinco años, hermana. Son muchas veces.
-
-—Sin planilla son una sola.
-
-Ismael se rio sin ruido y volvió a su lugar. Cuando la luna se fue detrás de las sierras, Ismael pidió los frontales apagados y el pastizal desapareció. Quedó el pueblo abajo, y el crujido de las mantas plateadas al caer al pasto. Se sacaron los guantes. Ismael abrió la cajita de madera, le puso a Lucía la piedra en la palma derecha, dejó la cajita abierta en el piso, a sus pies, y fue a ocupar su lugar enfrente, con la túnica clara.
+Funes le miró el bolsillo derecho y tardó en correrse. Fue a la ronda, justo a la derecha de Julián, dos lugares más allá de ella, con la mochila detrás de los talones. Nadia se acomodó a la izquierda de Lucía. Cuando la luna se fue detrás de las sierras, Ismael pidió los frontales apagados y el pastizal desapareció. Quedó el pueblo abajo, y el crujido de las mantas plateadas al caer al pasto. Se sacaron los guantes. Ismael abrió la cajita de madera, le puso a Lucía la piedra en la palma derecha, dejó la cajita abierta en el piso, a sus pies, y fue a ocupar su lugar enfrente, con la túnica clara.
 
 La piedra estaba más caliente que la mano. En la izquierda tenía el cronómetro de su padre en marcha, y los dedos de Nadia cerrados sobre los suyos alrededor de la caja de metal. Le había pedido a Nadia una sola cosa: que cuando volviera le sacara el cronómetro de la mano y anotara la hora de cada uno, y que a los que volvieran antes les pidiera la hora de su propio teléfono. Julián, a la derecha, le tomó la muñeca con una mano más fría que la suya.
 
@@ -174,8 +162,6 @@ Agarró la cajita de la mesa y la tiró contra el piso de tierra. La tapa saltó
 
 Nadia no dijo nada más. Se sentó en el escalón de la cocina. Lucía levantó la tapa, le sacudió la tierra con el pulgar y se la guardó en el bolsillo.
 
-A las dos, Lucía y Nadia subieron por la calle de tierra hasta la portada. Una camioneta de la provincia estaba atravesada delante de la tranquera, y al lado un bombero voluntario con la cara tiznada tomaba agua de una botella. Todas las dotaciones del valle estaban en el foco, dijo. La búsqueda subía cuando lo controlaran, y antes no subía nadie, ni ellas. Nadia le mostró en el teléfono una foto de Julián. El bombero se anotó con una birome, en la palma de la mano, «campera gris».
-
 Una llovizna fina empezó a la tarde. Lucía fue a la comisaría caminando y calculó cuánto tardaba esa llovizna en atravesar una campera de algodón. El comisario salió de una oficina del fondo a ver quién era.
 
 —A usted la vi en la tele —dijo—. La de los marcianos.
@@ -186,17 +172,13 @@ Una llovizna fina empezó a la tarde. Lucía fue a la comisaría caminando y cal
 
 —Nada. Estuvimos en la misma reunión, el sábado a la noche, al pie del cerro.
 
-—Los del Umbral. —Abrió el libro de guardia—. Le tomo la denuncia. Un chico mayor de edad que se fue de una casa a la noche. Si subió al cerro, el cerro está cerrado y la búsqueda depende del foco. Eso no lo decido yo.
+—Los del Umbral. —Abrió el libro de guardia—. Le tomo la denuncia.
 
 —Entonces anote también esto. —Lucía puso la tapa de la cajita sobre el mostrador—. Ese chico no camina. Está quieto donde se sentó. Un hombre que tiembla aguanta un día ahí arriba, con este frío. Uno que no tiembla, mojado y con viento, aguanta horas.
 
 —¿Y usted cómo sabe que no tiembla? —dijo el comisario, sin tocar la tapa.
 
 —Porque lo medí en otro.
-
-—Si quiere que lo busquen rápido, llame a la tele. A usted la atienden.
-
-—Por eso vine acá.
 
 El comisario escribió en el renglón de observaciones «Según la declarante, horas, no días», y Lucía firmó al pie. Se guardó la tapa en el bolsillo antes de salir. El lunes a la mañana Nadia amplió la denuncia, con una foto de Julián impresa en un kiosco, y la causa pasó al fiscal de Cruz del Eje. Lucía no entró.
 
@@ -234,7 +216,7 @@ La mujer no se acercó a la vitrina ni a las sillas. Dejó una tarjeta sobre la 
 
 —Lo leyeron antes que el jurado —dijo Lucía.
 
-Ismael sonrió hacia la vitrina cerrada. Lucía le dio la espalda a la mujer.
+Le dio la espalda a la mujer.
 
 —Ismael. Escúcheme una vez. Frenar un minuto un péndulo de un kilo me cobra once minutos quieta. Julián le pidió todo.
 
@@ -266,9 +248,9 @@ Abrió la mochila y sacó la planilla de la ronda. Se la dio doblada al medio, c
 
 —Están todos —dijo—. El de Juli también.
 
-Se fue caminando hacia el centro, con la mochila del suero en los dos hombros. En el hostal, mientras la dueña le cobraba las cinco noches, la tele del mostrador pasó el comunicado de la Armada sobre Pedro. Abajo, en el zócalo, alguien había agregado lo de un portal: atendido en mayo en la guardia del hospital de San Antonio Oeste.
+Se fue caminando hacia el centro, con la mochila del suero en los dos hombros.
 
-Lucía había estado en esa guardia, en una silla de plástico, hasta que él se despertó. Sacó el teléfono. Arriba tenía dos llamadas perdidas de la defensora, desde el domingo. El último mensaje de Pedro seguía siendo el del martes 9:
+En el hostal, mientras la dueña le cobraba las cinco noches, Lucía sacó el teléfono. El último mensaje de Pedro seguía siendo el del martes 9:
 
 > Después le cuento.
 

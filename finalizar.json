@@ -116,7 +116,7 @@
     "base": 24,
     "nueva": 25,
     "ganador": 29,
-    "final": 31,
+    "final": 33,
     "nota": "modo 3 preparado en .trabajo/fin/cap-19.modo3.txt, sin lanzar"
    },
    "cap-20": {
@@ -354,7 +354,7 @@
     "v1": 29,
     "modo1": 3,
     "paso": "hecho",
-    "final": 31
+    "final": 33
    },
    "cap-21": {
     "tipo": "trama",

@@ -4,20 +4,19 @@
 
 ## Qué pasa
 
-El sábado, Lucía cree la carta de Tomás por la posdata de los relojes atrasados. Nadia ve la astilla y cronometra desde que cae en el pañuelo. Un minuto contra la pesa le cuesta a Lucía once de ausencia y le enlentece el pulso. El jueves había pagado 13,2 en el mismo hostal. Por profundidad esperaba unos 17,5. Sospecha que el uso reduce el costo y copia la columna de cuánto aguantó la mano desde la hoja de mayo.
+El sábado, Lucía cree la carta de Tomás por la posdata de los relojes atrasados. Nadia cronometra desde que la astilla cae en el pañuelo. Un minuto de contacto le cuesta a Lucía once de ausencia y le enlentece el pulso. Había pagado 13,2 el jueves y esperaba 17,5. Sospecha que el uso reduce el costo.
 
-Esa noche Funes intenta controlar qué lleva Lucía. Ismael le permite entrar con el cronómetro. Ella advierte del costo, pregunta «Quién te tocó.» y suelta la piedra. Nadia vuelve antes, recupera el cronómetro y registra los regresos. Lucía reconoce su propio contacto y la mano reciente de Pedro y la de Raúl. Oye sola a una mujer cantar. Vuelve tras más de dos horas y media y dice que su padre estaba sobrio. Ismael proclama que la nave está viva. Lucía le miente sobre la astilla. Julián le pregunta si vio todo por la forma de pedir.
+Esa noche Lucía le muestra el cronómetro a Funes y esconde la astilla. Como foco, explica el reparto del costo, pregunta «Quién te tocó.» y suelta la piedra. Ve la mano reciente de Pedro, una cámara con dos cuerpos, su propia figura sobre la bomba de vacío y la mano firme de Raúl. Al final oye sola a una mujer cantar. Vuelve tras dos horas y media largas. Nadia anotó los regresos. Lucía dice que su padre estaba sobrio. Ismael proclama que la nave está viva. Lucía miente que Pedro tiene la astilla. En la bajada le dice a Julián que pedirlo todo hace que la piedra cobre todo.
 
-El domingo faltan Julián y la piedra. Ismael rechaza la denuncia y Nadia tira la cajita. En la portada, el bombero confirma que el incendio demora la búsqueda. Lucía denuncia esa tarde. El lunes Nadia amplía la denuncia con una foto, prepara suero y cuenta que Julián tocó la piedra solo en mayo y quería ver a su madre.
+El domingo faltan Julián y la piedra. Cierran el cerro por un incendio. Ismael se niega a denunciar y Nadia tira la cajita. Lucía lleva la tapa a la comisaría y firma la denuncia. El comisario asienta «Según la declarante, horas, no días». El lunes Nadia lleva suero y amplía la denuncia con una foto. Cuenta que Julián ya había abierto la vitrina a solas en mayo y quería ver a su madre.
 
-El martes Caroline invoca los protocolos del abuelo y ofrece comprar la piedra y financiar a Lucía. Dekker oye la medición del péndulo. Funes echa a los visitantes e Ismael despide a Lucía. Nadia devuelve la planilla y el cronómetro. Lucía ve el comunicado sobre Pedro. Llama a Susana y calla lo de Raúl. En la terminal decide seguir hasta el Brazo y escribe a Tomás.
+El martes Caroline ofrece comprar la piedra y financiar a Lucía. Dekker oye la medición del péndulo. Funes echa a los visitantes. Ismael dice que Julián ascendió. Nadia despide a Lucía y le entrega el cronómetro y la planilla con el tiempo de Julián. Lucía relee el mensaje de Pedro y llama a Susana. Se guarda lo de Raúl. En la terminal decide seguir hasta el Brazo y escribe a Tomás.
 
-**Apertura** Imagen quieta, el péndulo en el tendedero. **Cierre** Decisión escrita. Última oración «Sola.»
+**Apertura** Imagen quieta, el péndulo en el tendedero. **Cierre** Decisión escrita. Última oración «Sola.» antes de la firma.
 
 Nota con firma «Voy. Sola. L. E.»
 
 ## Imágenes ya usadas: no repetir
 
-- La escarcha ausente del espinillo y el rumor de las mantas plateadas.
-- La mano con cal, el cajón con el bulto curvo y la palma helada.
-- La ceniza en los capós, «campera gris» en la palma y el suero contra la panza.
+- Espinillo sin escarcha, mantas plateadas y uñas con cal.
+- Tapa en el mostrador y suero contra la panza.

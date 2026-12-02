@@ -1,8 +1,8 @@
 # Versiones finales
 
-Generado por `herramientas/libro.py versiones-finales` el 2026-12-02 15:35. Cambios posteriores: `informes/notas-de-fran.md`.
+Generado por `herramientas/libro.py versiones-finales` el 2026-12-02 15:53. Cambios posteriores: `informes/notas-de-fran.md`.
 
-**Palabras:** 105861
+**Palabras:** 105532
 
 | ID | versión | palabras | sha256 |
 |---|---|---|---|
@@ -25,7 +25,7 @@ Generado por `herramientas/libro.py versiones-finales` el 2026-12-02 15:35. Camb
 | cap-16 | v22 | 2692 | cac7e88efcfe |
 | cap-17 | v30 | 2162 | a83bbe85b062 |
 | cap-18 | v21 | 3266 | 5aaea3b496dd |
-| cap-19 | v32 | 3658 | 9c887a1294a7 |
+| cap-19 | v33 | 3329 | f8434fbd924b |
 | cap-20 | v21 | 2749 | 2a08e740c425 |
 | cap-21 | v26 | 2626 | a4d085543971 |
 | cap-22 | v36 | 3657 | e05965fdd397 |

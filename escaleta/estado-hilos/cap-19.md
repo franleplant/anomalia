@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-19
 
-Foto después de La ronda del solsticio, cuarto capítulo de la Parte Tres. El texto vigente coincide con `borradores/parte-3/cap-19-v31.md`. Cuenta el epígrafe de cap-19 de `epigrafes/parte-3.md`.
+Foto después de La ronda del solsticio, cuarto capítulo de la Parte Tres. El texto vigente coincide con `borradores/parte-3/cap-19-v33.md`. Cuenta el epígrafe de cap-19 de `epigrafes/parte-3.md`.
 
 ## Hilos
 
@@ -10,29 +10,28 @@ Foto después de La ronda del solsticio, cuarto capítulo de la Parte Tres. El t
 | H-02 La bitácora | En el epígrafe de 1990, la lata de galletitas desaparece de la mesa mientras Pedro busca la radio (P-063) | 0 (tenue) |
 | H-03 El topo | Sin movimiento | 2 |
 | H-04 La galería y Tomás | Lucía toma en serio la posdata de los relojes. Ve una cámara de piedra con dos cuerpos. En la terminal asocia la pieza grande del galpón con la carta del hombre del Brazo y decide buscarla. Escribe «Voy. Sola. L. E.» | 0 |
-| H-05 La Custodia y la extracción | Eco del comunicado de cap-18, ahora en la tele del hostal. El zócalo agrega la guardia de San Antonio Oeste | 0 (tenue) |
+| H-05 La Custodia y la extracción | Sin movimiento en este capítulo | 1 |
 | H-06 Wade Meridian | Caroline ofrece doscientos mil dólares por la piedra, invoca los protocolos del abuelo y deja una tarjeta. Le ofrece financiar a Lucía y revela que leyó su borrador. Dekker oye la medición del péndulo. Lucía reconoce a Hollis por la barranca. Funes reconoce al visitante del jueves y los echa. Ismael guarda la tarjeta | 0 |
 | H-07 El Umbral | Ismael dice que la nave está viva. Funes dice que los alemanes están volviendo. Julián falta y la caja está vacía. Ismael sostiene que Julián subió y rechaza la denuncia. Nadia le grita y tira la cajita. El martes Ismael rechaza la compra de Wade, habla de ascensión y echa a Lucía | 0 |
 | H-08 La cortina de Hitler | Sin movimiento | 7 (alerta) |
 | H-09 Raúl y 2003 | Lucía reconoce a Raúl por el cronómetro y la mano firme. Dice en público que estaba sobrio. Guarda para sí esa confirmación cuando llama a Susana | 0 |
-| H-10 Pedro y la Armada | Lucía ve el comunicado en el hostal y reconoce la guardia de San Antonio Oeste en el zócalo. Guarda el teléfono con el último mensaje de Pedro a la vista | 0 (tenue) |
+| H-10 Pedro y la Armada | Lucía relee el último mensaje de Pedro y guarda el teléfono | 0 (tenue) |
 | H-11 La Anomalía | Mide 11,0 frente a unos 17,5 esperados por profundidad y 13,2 del jueves con la misma pesa y en el mismo hostal. La diferencia tierra adentro desarma PF-04. Lucía anota «¿se despierta con el uso?» y deja el verbo a medio tachar | 0 |
 | H-12 Hanna y los nombres | La muchacha rapada dice nombres en la ronda. Julián la había visto en mayo. Los nombres siguen ininteligibles. La visión muestra a un hombre con uniforme de las SS que apoya la palma en lo gris | 0 (alerta cerrada) |
-| H-13 La ley | El incendio cierra el cerro al mediodía. A las dos el bombero de la portada confirma que la búsqueda espera al control del foco. El domingo Lucía presenta y firma la denuncia. El lunes Nadia la amplía con una foto y la causa pasa al fiscal de Cruz del Eje. La defensora de Lucía dejó dos llamadas perdidas desde el domingo | 0 |
+| H-13 La ley | El incendio cierra el cerro al mediodía. El domingo Lucía presenta y firma la denuncia. El lunes Nadia la amplía con una foto y la causa pasa al fiscal de Cruz del Eje. | 0 |
 | H-14 La mujer de la bahía | «Una voz de mujer cantaba lejos, sin nada que ver, en una lengua que Lucía no conocía.» Lucía escribe «al final, sola: una voz» (P-512) | 0 |
-| H-15 La guardia | Funes controla el perímetro. Lucía recuerda la culata y conserva la astilla en el bolsillo. La provincia bloquea la tranquera del cerro por el incendio | 0 |
+| H-15 La guardia | Funes controla el perímetro. Lucía recuerda la culata y conserva la astilla en el bolsillo. Un vecino anuncia el cierre provincial del cerro por el incendio | 0 |
 | H-16 Los epígrafes | El registro del 7/7/1990 contiene la pregunta de Pedro por San Antonio Este, el pedido de la radio y la desaparición de la lata (P-063) | 0 |
 
 ## Facciones
 
 | facción | qué hizo según el texto | qué tendría que estar haciendo según su cronología | capítulos sin actuar |
 |---|---|---|---|
-| La Custodia | El comunicado de la Armada de cap-18 llega a Lucía por la tele | Seguimiento y mudanza del archivo del 19 al 23. Enlace con Wade el viernes 26 | 0 (eco público) |
+| La Custodia | Sin acción en página | Seguimiento y mudanza del archivo del 19 al 23. Enlace con Wade el viernes 26 | 1 |
 | Wade Meridian | Caroline intenta comprar la piedra el martes 23. Dekker oye la medición y Hollis se queda en la puerta. Funes echa a los tres | La visita del 23 cumple la fila del 21 al 24 de `biblia/facciones.md`. Siguen el pacto del 26 y la cita con Pedro | 0 |
-| Comunidad del Umbral | Ronda del solsticio, búsqueda informal de Julián por teléfono y negativa a denunciar. Ismael rechaza a Wade y guarda la tarjeta | Ronda del 20 al 21 y cierre del cerro. `biblia/facciones.md` aún da a Nadia la primera denuncia. Ver AJUSTA 3 | 0 |
-| CNEA (Gerencia) | Dos llamadas de la defensora de Lucía, de motivo aún desconocido en página | La causa de mayo sigue activa según P-509 | 2 sin acción directa (señal indirecta) |
-| Iriarte y la televisión | El comisario reconoce a Lucía de la tele y le sugiere que recurra a ella | Iriarte reaparece en cap-36 | — |
-| Prensa | El zócalo incorpora el dato de San Antonio Oeste al comunicado de la Armada | Sigue la circulación del comunicado de cap-18 | 0 |
+| Comunidad del Umbral | Ronda del solsticio, búsqueda informal de Julián por teléfono y negativa a denunciar. Ismael rechaza a Wade y guarda la tarjeta | Ronda del 20 al 21 y cierre del cerro | 0 |
+| CNEA (Gerencia) | Sin acción en página | La causa de mayo sigue activa según P-509 | 2 sin acción directa |
+| Prensa | El comisario reconoce a Lucía de la tele | Sigue la circulación del comunicado de cap-18 | 1 sin acción directa |
 
 ## Arcos
 
@@ -47,7 +46,7 @@ Foto después de La ronda del solsticio, cuarto capítulo de la Parte Tres. El t
 | Owen Dekker | Interrumpe la escritura al oír el dato del péndulo | Primer puente técnico con Lucía (R-13) |
 | Glenn Hollis | Conduce la pick-up, queda en la puerta y sale con Caroline y Dekker | Lucía y Funes lo reconocen por encuentros distintos |
 | Susana | Le cuenta a Lucía que volvió a la comisaría por el garaje y le pregunta si comió | La conversación abre la ocasión para hablar de Raúl. Lucía se lo guarda |
-| Pedro, Malena, Tomás, Olaciregui, Valeria y Javier | Pedro entra por el recuerdo de la consola, el comunicado, el mensaje y el epígrafe. Tomás, por la carta. Los demás quedan fuera de la acción del capítulo | Sus arcos siguen donde los dejó cap-18 |
+| Pedro, Malena, Tomás, Olaciregui, Valeria y Javier | Pedro entra por la visión de la consola, el mensaje y el epígrafe. Tomás, por la carta. Los demás quedan fuera de la acción del capítulo | Sus arcos siguen donde los dejó cap-18 |
 
 ## Lo que el lector ya vio de la historia secreta
 
@@ -82,24 +81,24 @@ Foto después de La ronda del solsticio, cuarto capítulo de la Parte Tres. El t
 | cap-16 | 6 | A uno lo dejamos vivo. (escena 2) | abre alto (el portazo), baja con la loza buena, sube con 1952 y la pausa de Tomás con los ojos en la ladera; la llamada a Malena sostiene; el mensaje borrado y la lancha cierran en amenaza callada |
 | cap-17 | 7 | La madre de Julián y la culata al cierre | Hollis en la puerta; pausa en el hostal; la ronda crece por repetición; respiro breve con Nadia y Julián; cierra en amenaza |
 | cap-18 | 7 | el descarte en la lista Bautismo y la entrada de Medina | Crece con los hallazgos del archivo, alcanza el peligro físico con la teniente, baja en la celda y vuelve a tensarse en el auto y en el comunicado; cierra en un acto quieto |
-| cap-19 | 9 | la mano firme de Raúl, la cajita vacía y el grito de Nadia | El ensayo abre la tensión física. La ronda la sube y la desaparición la sostiene. La portada y la denuncia vuelven urgente la búsqueda. La llamada a Susana baja el ritmo antes de la decisión escrita |
+| cap-19 | 9 | la mano firme de Raúl, la cajita vacía y el grito de Nadia | El ensayo abre la tensión física. La ronda la sube y la desaparición la sostiene. La denuncia vuelve urgente la búsqueda. La llamada a Susana baja el ritmo antes de la decisión escrita |
 
 ## Voces
 
 Las líneas de origen están en `biblia/personajes.md`. Las de capítulos anteriores constan en sus respectivas fotos.
 
-- **Lucía** (cap-19) «—Sin planilla son una sola.» / «—Era mi papá. Estaba sobrio.» Método y afirmación corta cuando toma la palabra.
+- **Lucía** (cap-19) «—Porque lo medí en otro.» / «—Era mi papá. Estaba sobrio.» Respuestas breves que parten de lo que vio o midió.
 - **Nadia** (cap-19) «Y está bradicárdica, doctora.» / «—Váyase —dijo Nadia—. Usted ya hizo la cuenta.» Sostiene el vocabulario clínico y el trato formal. El grito en el patio es un quiebre de situación.
 - **Julián** (cap-19) «—¿Usted vio todo porque le preguntó así?» Pregunta en voz baja y sostiene el trato de usted.
-- **Ismael** (cap-19) «—Treinta y cinco años, hermana. Son muchas veces.» / «Julián ascendió, y los que ascienden no se buscan con la policía.» Usa el vocativo del Umbral y la doctrina para cerrar la discusión.
+- **Ismael** (cap-19) «—El Umbral se cuida solo —dijo Ismael—.» / «Julián ascendió, y los que ascienden no se buscan con la policía.» Recurre a la doctrina para cerrar la discusión.
 - **Funes** (cap-19) «—Maestro. La piedra no se le da a una de afuera.» / «—Usted ya vino —le dijo—. Afuera. Los tres.» Orden directa y atención al perímetro.
 - **Caroline** (cap-19) «—*My grandfather’s protocols* describen una piedra como la de ustedes. Ofrecemos doscientos mil dólares.» Cortesía, plural institucional y cambios de idioma.
 - **Dekker** (cap-19) «—*A pendulum*. ¿Con un péndulo?» Repite el término técnico antes de preguntar.
 - **Susana** (cap-19) «—¿Lucía? ¿Desde dónde me llamás?» / «—¿Comiste? —dijo Susana.» Pasa de ubicar a Lucía a cuidarla con una pregunta cotidiana.
-- **El comisario** (cap-19) «Le tomo la denuncia.» / «—Si quiere que lo busquen rápido, llame a la tele. A usted la atienden.»
+- **El comisario** (cap-19) «La de los marcianos.» / «Le tomo la denuncia.»
 - **La mujer del gorro rojo** (cap-19) «El de la gorra con la calavera, maestro. Eso no era un ángel.»
 
-La pregunta de la mujer de campera violeta y las intervenciones del vecino y del bombero quedan en discurso indirecto. El canto se oye en una lengua que Lucía desconoce. Hollis permanece en silencio. Sin deriva de voz registrada.
+La pregunta de la mujer de campera violeta y la intervención del vecino quedan en discurso indirecto. El canto se oye en una lengua que Lucía desconoce. Hollis permanece en silencio. Sin deriva de voz registrada.
 
 ## Motivos y lugares
 
@@ -107,22 +106,22 @@ La pregunta de la mujer de campera violeta y las intervenciones del vecino y del
 |---|---|---|
 | testigo | La pregunta por quién tocó la piedra, los contactos registrados y el testimonio de Lucía sobre Raúl | Fuerte, se carga con RV-02 |
 | grabación | El cronómetro, las horas de los teléfonos, la planilla en letra de Nadia, el libro de guardia y el cuaderno de Dekker | Fuerte |
-| memoria | La mano de Raúl, el contacto reciente de Pedro, la silla de la guardia y el relato de Nadia sobre mayo | Fuerte |
+| memoria | La mano de Raúl, el contacto reciente de Pedro y el relato de Nadia sobre mayo | Fuerte |
 | silencio | Lucía calla el motivo de su pregunta y guarda la astilla. Nadia guarda el secreto. Nadie más menciona el canto. Ismael omite que la piedra falta. Lucía se reserva lo de Raúl ante Susana | Fuerte |
-| guardia | El perímetro y la mochila de Funes. La camioneta provincial y el voluntario en la portada | Se carga |
+| guardia | El perímetro y la mochila de Funes. El cierre del cerro anunciado por el vecino | Se carga |
 | relojes | Posdata, cronómetro de Raúl en las dos pruebas, horas de los teléfonos y planilla doblada | Fuerte |
-| manos | Cal en las uñas, palma del uniforme, mano en la consola, muñeca de Lucía, pulso, palma vacía al volver y escritura en la del bombero | Fuerte |
+| manos | Cal en las uñas, palma del uniforme, mano en la consola, muñeca de Lucía, pulso, palma vacía al volver y el pulgar que sacude la tierra de la tapa | Fuerte |
 
-- **Hostal.** Patio de tierra, mesa de chapa, soga del tendedero, espinillo y escarcha, teléfono de la pared y tele del mostrador.
+- **Hostal.** Patio de tierra, mesa de chapa, soga del tendedero, espinillo y escarcha, teléfono de la pared.
 - **Ladera y explanada.** Frontales en rojo, pastizal amarillo, franja de humo gris bajo la media luna, mantas plateadas y pendiente que obliga a bajar de costado.
 - **Casa del Umbral.** Paño azul, perchero, escalón de la cocina, llave y vitrina, ceniza fina en los capós, vaso lleno junto a la tarjeta.
-- **Portada, comisaría y terminal.** Camioneta atravesada en la tranquera, bombero tiznado y botella de agua, llovizna y algodón, tapa en el mostrador, renglón de observaciones, ventanilla y banco con el bolso entre los pies.
+- **Comisaría y terminal.** Llovizna y algodón, tapa en el mostrador, renglón de observaciones, ventanilla y banco con el bolso entre los pies.
 
 ## Relaciones
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-01 Lucía y Pedro | Ve la mano en la consola y el comunicado, se queda con el último mensaje y guarda el teléfono | 0 |
+| R-01 Lucía y Pedro | Ve la mano en la consola, relee el último mensaje de Pedro y guarda el teléfono | 0 |
 | R-02 Pedro y Malena | Sin beat | 1 |
 | R-03 Pedro y Javier | En el epígrafe Pedro pregunta por San Antonio Este, Javier lo manda por la radio y la lata desaparece | 0 (tenue) |
 | R-04 Lucía y Susana | Susana pregunta si comió. Lucía se guarda lo de Raúl | 0 (alerta cerrada) |
@@ -135,7 +134,7 @@ La pregunta de la mujer de campera violeta y las intervenciones del vecino y del
 | R-11 Lucía y Gastón | Sin beat | 4 |
 | R-12 Pedro y Valeria | Sin beat | 1 |
 | R-13 Lucía y Dekker | Ella da la cifra del ensayo. Él oye y pregunta por el péndulo | 0 |
-| R-14 Lucía y Nadia, con Julián | Comparten el cronómetro y el secreto. Buscan juntas. Nadia cuenta lo de mayo y entrega la planilla antes de despedirse | 0 |
+| R-14 Lucía y Nadia, con Julián | Comparten el cronómetro y el secreto. Lucía denuncia y Nadia amplía la denuncia. Nadia cuenta lo de mayo y entrega la planilla antes de despedirse | 0 |
 | R-15 Lucía e Ismael | Ella oculta la astilla y exige que declare por Julián. Ismael habla de ascensión y la echa | 0 |
 | R-16 Javier y Rosa, con Pedro | Sin beat | 1 |
 | R-17 Lucía e Ibarra | Sin beat | 9 (alerta) |
@@ -151,7 +150,7 @@ Lucía dirige el ensayo, elige la pregunta, decide participar como foco y pone e
 
 ## Tema, hablar o callar
 
-- **Lucía.** Dice en público que Raúl estaba sobrio y lo calla ante Susana. Miente sobre la astilla para conservarla y deriva la atención hacia Pedro. Denuncia la desaparición y deja asentada la urgencia por escrito. Guarda el teléfono ante las llamadas de la defensora y el mensaje de Pedro. Al escribirle a Tomás elige ir sola.
+- **Lucía.** Dice en público que Raúl estaba sobrio y lo calla ante Susana. Miente sobre la astilla para conservarla y deriva la atención hacia Pedro. Denuncia la desaparición y deja asentada la urgencia por escrito. Guarda el teléfono después de releer el último mensaje de Pedro. Al escribirle a Tomás elige ir sola.
 - **Nadia.** Guarda el secreto del ensayo. Acusa a Ismael en el patio y rompe la relación de obediencia. Amplía la denuncia y le cuenta a Lucía lo que Julián le había confiado.
 - **Ismael y Funes.** Ismael predica la ascensión y omite que la piedra falta cuando Caroline quiere comprarla. Funes se opone a la policía por temor al cierre definitivo y echa a los emisarios de Wade.
 - **Julián.** Pregunta en voz baja. Deja sin respuesta a Lucía y luego falta de la casa.
@@ -170,7 +169,7 @@ Lucía dirige el ensayo, elige la pregunta, decide participar como foco y pone e
 | Caroline, Dekker y Hollis | cap-19, salen de la casa del Umbral. Dekker lleva el cuaderno abierto |
 | Susana | cap-19, por teléfono, en casa |
 | Comisario y libro de guardia | cap-19, denuncia firmada el domingo por la tarde |
-| Bombero y foto en el teléfono | cap-19, portada el domingo a las dos. El lunes la foto se presenta impresa en la comisaría |
+| Foto de Julián | cap-19, Nadia la presenta impresa en la comisaría el lunes |
 | Pedro Freire y teléfono con fotos | cap-18, final. En cap-19 aparece su mano en la visión y queda su mensaje en el teléfono de Lucía |
 | Malena, Olaciregui, Valeria, Javier, Rosa, Basualdo, Tito y Zubiría | cap-18. Javier aparece también en el epígrafe de cap-19 |
 | Tomás y el Brazo | cap-16 en escena. La carta reaparece en el patio del hostal en cap-19 |
@@ -183,7 +182,7 @@ Lucía dirige el ensayo, elige la pregunta, decide participar como foco y pone e
 | Planilla, cronómetro de Raúl y respuesta a Tomás | cap-19, Nadia devuelve planilla y cronómetro en la terminal. Lucía arranca una hoja para escribirle a Tomás |
 | Péndulo de un kilo | cap-19, patio del hostal |
 | Hostal, terminal y casa del Umbral | cap-19, martes 23 |
-| Portada y comisaría de Capilla del Monte | cap-19, domingo y lunes respectivamente |
+| Comisaría de Capilla del Monte | cap-19, domingo y lunes |
 | Legajo de Zubiría, caja 31, caja H-9, índice de 1997, acta de arresto, recibo y legajo de Javier | cap-18 |
 
 Capítulos desde el último respiro 0. La llamada a Susana da un breve descenso antes de la decisión.
@@ -195,11 +194,11 @@ Capítulos desde el último respiro 0. La llamada a Susana da un breve descenso 
 
 ## AJUSTA para las fichas y fotos posteriores
 
-1. **Tiempos y planilla.** En el patio el cronómetro arranca cuando la astilla toca el pañuelo. En la ronda Nadia lo recupera al regresar y tiene instrucciones de reunir las horas de los teléfonos de quienes vuelven antes. El tiempo de Julián queda registrado. La columna sin título se copia de la hoja vieja con los datos de mayo, como requiere cap-29. La conversación del patio ya deja la pregunta como primer paso y la sostiene con el gesto de escribirla.
-2. **Portada y ropa.** El domingo a las dos vuelven a página la camioneta en la tranquera, el voluntario y las dotaciones del valle en el foco. Queda la campera de algodón gris. La búsqueda de cap-22 no puede contar como antecedentes narrados el llamado al cuartel, el ETAC, el libro de la subida ni los borceguíes.
-3. **Denuncia y ampliación.** Lucía presenta y firma la denuncia el domingo. Nadia la amplía el lunes y el expediente pasa a Cruz del Eje. Las entradas del domingo y lunes de `biblia/cronologia.md`, la cronología del Umbral en `biblia/facciones.md` y la ficha de cap-19 todavía describen una exposición o la primera denuncia el lunes.
+1. **Tiempos y planilla.** En el patio el cronómetro arranca cuando la astilla toca el pañuelo. En la ronda Nadia lo recupera al regresar y tiene instrucciones de reunir las horas de los teléfonos de quienes vuelven antes. El tiempo de Julián queda registrado. La columna de cuánto aguanta una mano se siembra en cap-29 (P-090). La conversación del patio ya deja la pregunta como primer paso y la sostiene con el gesto de escribirla.
+2. **Cierre del cerro y ropa.** El vecino anuncia el cierre al mediodía. La campera de algodón gris falta del perchero. En cap-22, el hallazgo por los bomberos se conoce por el mensaje de Nadia.
+3. **Denuncia y ampliación.** Lucía presenta y firma la denuncia el domingo. Nadia la amplía el lunes y el expediente pasa a Cruz del Eje.
 4. **La barranca en el diálogo.** Ismael dice «—Y la otra. La que tocó el señor de la barranca.» La visión solo muestra el interior del auto. Sigue pendiente de dónde saca Ismael el lugar. Lucía sí lo conoce por haber estado ahí.
-5. **Comunicado y portal.** La narración identifica el comunicado como referido a Pedro antes de dar el zócalo de San Antonio Oeste. El texto de la Armada de cap-18 preserva el anonimato. La mención de un portal en el zócalo corresponde a San Antonio Oeste. La nota de un portal local que ubicaría a Lucía en Capilla salió del capítulo; cap-20, cap-22 y cap-35 deben tratar ese dato como nuevo si lo usan.
+5. **Comunicado y causa.** Pedro lee el comunicado y el portal sobre San Antonio Oeste en cap-18. Cap-22 introduce en la visita a la defensora la nota del portal de Córdoba y su incorporación a la causa.
 6. **Epígrafe.** La foto de cap-20 alude a un cap-19 sin epígrafe. El registro del 7/7/1990 ya se lee y mueve H-02, H-16 y R-03.
 
 **Nota sobre RV-02.** La visión vigente pone la mano de Pedro antes de Lucía y Raúl. La ficha y `biblia/revelaciones.md` ordenan de otro modo los fragmentos compartidos. P-005 y P-037 se pagan con la visión y la conclusión de Lucía sobre Pedro.

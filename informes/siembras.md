@@ -164,7 +164,7 @@ Ninguna.
 - P-185: de cap-12 a cap-26 (14 capítulos sin tocarla)
 - P-186: de cap-13 a cap-26 (13 capítulos sin tocarla)
 - P-188: de cap-15 a cap-31 (16 capítulos sin tocarla)
-- P-509: de cap-19 a cap-37 (16 capítulos sin tocarla)
+- P-509: de cap-22 a cap-37 (13 capítulos sin tocarla)
 - P-511: de cap-19 a cap-38 (17 capítulos sin tocarla)
 - P-512: de cap-19 a cap-37 (16 capítulos sin tocarla)
 - P-193: de cap-22 a cap-37 (13 capítulos sin tocarla)
