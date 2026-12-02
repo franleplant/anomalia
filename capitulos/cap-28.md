@@ -212,7 +212,7 @@ La jueza le preguntó por dónde, y la teniente le leyó la ruta y la segunda l�
 
 —Ahí no se pregunta, doctora.
 
-Pedro sabía lo de la bitácora y se calló. Eso lo tenía que decir Lucía, que había estado adentro.
+Pedro sabía que querían sacar el casco y se calló. Eso lo tenía que decir Lucía, que había estado adentro.
 
 —¿Y a la cámara esa por dónde se entra? —dijo la jueza, y dejó la fotocopia boca arriba sobre el plan.
 

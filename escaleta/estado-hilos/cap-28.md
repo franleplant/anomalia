@@ -1,16 +1,16 @@
 # Estado de los hilos después de cap-28
 
-Foto del recierre gamma de *Boca arriba*, cotejada con `capitulos/cap-28.md` (v39). POV de Pedro Freire, sábado 11 a lunes 13 de julio de 2026. Puerto de Mar del Plata, Los Tilos y juzgado federal con jurisdicción sobre el Brazo.
+Foto del recierre de *Boca arriba*, cotejada con `capitulos/cap-28.md` (v40). POV de Pedro Freire, sábado 11 a lunes 13 de julio de 2026. Puerto de Mar del Plata, Los Tilos y juzgado federal con jurisdicción sobre el Brazo.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
 | H-01 El objeto y sus reglas | La Custodia observa la piedra de Javier desde el incidente de mayo. Pedro recuerda el encierro anual y Javier pide que no abran la caja. La astilla queda fuera de escena. Ningún uso ni pérdida de tiempo | 0 (tenue) |
-| H-02 La bitácora | Pedro lee a Javier la traducción manuscrita de Lucía de la entrada del navegante en el bote. Ante la jueza se guarda lo que sabe de la bitácora y deja que Lucía cuente lo que vio. El último movimiento material del original fue en cap-26, con Dekker | 0 |
+| H-02 La bitácora | Pedro lee a Javier la traducción manuscrita de Lucía de la entrada del navegante en el bote. El último movimiento material del original fue en cap-26, con Dekker | 0 |
 | H-03 El topo | Último movimiento en cap-26. El apellido Kreimer queda a la vista en la constancia de 1997 | 2 |
 | H-04 La galería y Tomás | El audio íntegro pasa de Malena a Pedro y a Medina. Según Medina, el teléfono vigilado da a la Custodia acceso a lo que dijo Tomás desde el sábado 11. El juzgado oye dónde está la entrada y que los dos alemanes siguen adentro. Reconocimiento con buzos el jueves 23 a las 10.00 | 0 |
-| H-05 La Custodia y la extracción | Barcaza, rampa, eslingas y malacate. El plan sale por la huella, descarta la playa inferior y espera el entibado de sesenta metros, estimado para fin de mes. La orden recupera el procedimiento de 1953, tres cargas en la galería si esta queda expuesta. La jueza lee «Con lo que haya adentro» al cotejar los documentos y dispone gendarmes en el portón | 0 |
+| H-05 La Custodia y la extracción | Barcaza, rampa, eslingas y malacate. El plan sale por la huella, descarta la playa inferior y espera el entibado de sesenta metros, estimado para fin de mes. La orden recupera el procedimiento de 1953, tres cargas en la galería si esta queda expuesta. La jueza lee «Con lo que haya adentro» y pregunta por la carga. Medina dice que el plan no la identifica. Pedro sabe que quieren sacar el casco y deja para Lucía el testimonio sobre lo que vio adentro. La jueza dispone gendarmes en el portón | 0 |
 | H-06 Wade Meridian | Último movimiento en el ahumadero, cap-26 | 2 |
 | H-07 El Umbral | Sale la caravana de Córdoba hacia el sur, en micros y autos con velas. Pedro oye los cantos en el teléfono de Medina | 0 |
 | H-08 La cortina de Hitler | Desarmada en cap-26 | 2 |
@@ -40,13 +40,13 @@ Foto del recierre gamma de *Boca arriba*, cotejada con `capitulos/cap-28.md` (v3
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Pedro Freire | Se deja encontrar, persuade a Medina para que vaya al juzgado y le cree en voz alta a Javier. Deja que Malena siga. Declara con su nombre y ofrece la constancia. Protege al dueño de la llave, reserva el nombre de su jefe de 1997 y deja lo de la bitácora en manos de Lucía | En el punto previsto para retomar el vínculo con Lucía en cap-29 y afrontar a Olaciregui en cap-30 |
+| Pedro Freire | Se deja encontrar, persuade a Medina para que vaya al juzgado y le cree en voz alta a Javier. Deja que Malena siga. Declara con su nombre y ofrece la constancia. Protege al dueño de la llave, reserva el nombre de su jefe de 1997 y le deja a Lucía la palabra sobre el casco | En el punto previsto para retomar el vínculo con Lucía en cap-29 y afrontar a Olaciregui en cap-30 |
 | Valeria Medina | Le entrega a Pedro la prueba y declara como funcionaria sin invocar secreto militar. Ve a Javier, escucha el audio y prevé que la releven y pasen a disponibilidad | En el punto de desobediencia previsto. Cap-29 confirma el relevo |
 | Javier Freire | Recibe a Medina con la fórmula de guardia, pide que no abran su caja, dice que miró y vuelve a la ventana a contar con los dedos | El hijo ya puede creerle y llevarse lo que dijo. El cuaderno de Rosa conserva la frase |
 | Rosa Benítez | Limita las visitas, registra las palabras de Javier en verde y se queda con el cuaderno | En su papel de guardiana del registro |
 | Malena Freire | Publica lo respaldado del testimonio. Hace llegar el audio completo a Pedro. Anuncia que sigue con Anselmo y el chofer | La segunda nota queda fuera de página. Pedro le da vía libre |
 | Tomás Yáñez | Su testimonio pasa de la grabación y la prensa a la sala del juzgado. Pedro y Medina oyen el agregado sobre Anselmo y, según ella, la Custodia ya tiene acceso a él. En el juzgado se reproduce el tramo de la entrada y los dos alemanes | Sigue fuera de escena hasta su próximo beat. El alta se anunció en cap-27 |
-| Lucía Etchart | Está ausente. Su traducción llega a Javier por la voz de Pedro. Él reserva para ella lo que puede contar de la galería | Sigue pendiente el reencuentro tras la discusión de cap-27 |
+| Lucía Etchart | Está ausente. Su traducción llega a Javier por la voz de Pedro. Pedro le deja a ella contar qué vio en la cámara cuando la jueza pregunta qué quieren extraer | Sigue pendiente el reencuentro tras la discusión de cap-27 |
 | Ernesto Olaciregui | Tras intentar comprar el silencio de Tomás en cap-27, queda aludido por el audio y por la negativa de Pedro a identificar a su jefe | Pierde control de lo que declaran los testigos. El próximo encuentro con Pedro es en cap-30 |
 | Osvaldo Kreimer | Su apellido queda a la vista en la constancia incorporada al expediente. Última escena en cap-26 | Sigue la ruptura con Lucía |
 | Owen Dekker | Conserva la bitácora y el protocolo desde cap-26 | Queda pendiente la última entrada marcada |
@@ -59,7 +59,7 @@ Foto del recierre gamma de *Boca arriba*, cotejada con `capitulos/cap-28.md` (v3
 - Javier firmó a los dieciocho, en 1945, un recibo por el cuaderno alemán destinado a destrucción y un parte de un periscopio que él no vio. En 1970 inspeccionaron su caja y le dejaron el recibo y el pañuelo con la piedra. Pedro interpreta que querían saber a quién se la mostraba. Durante cincuenta años Javier se encerraba con la caja una vez al año. Medina dice que la Custodia observa la piedra desde el incidente de mayo y confirma que el hombre del estacionamiento era de los suyos.
 - Según Medina, la Custodia ya tenía ubicado a Tomás en el hospital. El teléfono encendido le permite ubicar a Pedro y acceder al audio con la acusación sobre Anselmo. Pedro vincula 1970 con la vigilancia de Javier.
 - Javier cuenta que estaba de guardia y miró pese a la orden del alemán. Rosa deja la frase registrada. Pedro le dice a Medina que ese alemán murió hace mucho.
-- La orden de clausura aplica el procedimiento de 1953 si la galería queda expuesta. El plan de extracción prevé sacar una carga por la boca de tierra, la huella y el portón hacia la barcaza, para llevarla a lo hondo. El plan reserva la identidad de la carga y depende del apuntalamiento. El juzgado oye por dónde se entra a la galería y que los dos alemanes siguen adentro.
+- La orden de clausura aplica el procedimiento de 1953 si la galería queda expuesta. El plan de extracción prevé sacar una carga por la boca de tierra, la huella y el portón hacia la barcaza, para llevarla a lo hondo. El plan depende del apuntalamiento y omite la identidad de la carga. El lector sabe por Pedro que quieren sacar el casco. En el juzgado, el audio informa por dónde se entra a la galería y que los dos alemanes siguen adentro.
 - Pedro declara haber entregado cerrado el sobre de 1997 en el Centro Atómico Bariloche. La constancia lleva el apellido Kreimer y la firma de Pedro. Queda asentada la negativa a identificar al jefe que lo mandó.
 
 ## Curva de tensión
@@ -94,7 +94,7 @@ Foto del recierre gamma de *Boca arriba*, cotejada con `capitulos/cap-28.md` (v3
 | cap-25 | 8 | la confesión en la cámara y *—Lo sabía en mayo.* | Sube con el teléfono encendido. El termo y la espera dan una pausa breve. Sube con el sobre y la confesión, y se sostiene en la ruta |
 | cap-26 | 9 | el cronómetro sobre el escritorio (*¿A mi papá también?* / *Sí.*); *Jérshel* | alta en Dina Huapi (la caja, Kreimer, *Ernesto*, la pregunta), baja a trabajo en la mesa con respiro de Facundo, sube con la cifra y la cortina, amenaza con la pick-up, cae al alba en la lista leída uno por uno |
 | cap-27 | 7 | La alusión a 1952 y la promesa de Tomás | Respiro con la Chola. Sube con los domingos y el último té. Baja con el reloj. Vuelve a subir en los intentos de grabar y en el cruce de Lucía y Pedro. Cierra en el vaso frío |
-| cap-28 | 8 | Javier dice que miró y Pedro firma la declaración | En la banquina sube con el plan y la advertencia de que la Custodia tiene el audio. Los Tilos dan un respiro antes de que Javier hable. El dictado del reconocimiento instala el plazo y la escena sostiene el riesgo de Pedro hasta la firma |
+| cap-28 | 8 | Javier dice que miró y Pedro firma la declaración | En la banquina sube con el plan y la advertencia de que la Custodia tiene el audio. Los Tilos dan un respiro antes de que Javier hable. La pregunta por la carga abre un silencio. El reconocimiento instala el plazo y el anuncio de la fiscalía sostiene el riesgo hasta la firma |
 
 ## Voces
 
@@ -116,7 +116,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las muestras anteriores 
 | Testigo | La ficha de Javier, la Custodia que observa, la nota con el nombre de Tomás y Pedro que declara con el suyo | Se carga al pasar de ficha y noticia a testimonio judicial |
 | Grabación | El audio en la banquina, al alcance de la Custodia según Medina, y en el juzgado. Rosa escribe «Dijo:» en verde y registra a Javier. La secretaria lee la negativa asentada de Pedro | Se carga con la vigilancia y con los tres registros: el audio, el cuaderno de Rosa y el acta |
 | Memoria | La caja anual, la lectura del bote, el viaje a La Angostura y la constancia de 1997 | Se carga |
-| Silencio | Javier y la caja. Pedro reserva al dueño de la llave, al jefe de 1997 y lo que sabe por la bitácora. Medina declara que en su destino no se pregunta por la carga | Se carga |
+| Silencio | Javier y la caja. Pedro reserva los nombres del dueño de la llave y del jefe de 1997. Se guarda que la carga es el casco. Medina declara que en su destino no se pregunta por la carga | Se carga |
 | Guardia | La persiana, los talones juntos, el cabo en la puerta y la nota «Para el relevo» | Fuerte tras el descanso en cap-27 |
 | Relojes | Fechas y horas en el cuaderno y en la nota. El reconocimiento pone un plazo de calendario | El motivo del reloj físico descansa |
 | Manos | Mano de Javier en el apoyabrazos a la altura de la cara de Pedro. Después Javier cuenta con los dedos | Cuarto capítulo seguido con manos. Conviene darles descanso |
@@ -134,7 +134,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las muestras anteriores 
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-01 Lucía y Pedro | A distancia. Pedro lee la traducción que ella le dejó y guarda para ella lo de la bitácora ante la jueza. El silencio entre ellos sigue hasta cap-29 | 0 (tenue) |
+| R-01 Lucía y Pedro | A distancia. Pedro lee la traducción que ella le dejó y le reserva el testimonio sobre el casco, que ella vio en la cámara. El silencio entre ellos sigue hasta cap-29 | 0 (tenue) |
 | R-02 Pedro y Malena | Ella le manda el audio y anuncia lo del chofer. Él podría pedirle un día y le dice que siga | 0 |
 | R-03 Pedro y Javier | El hijo le cree y se lo dice. Javier vuelve a la ventana | 0 |
 | R-04 Lucía y Susana | Siguen pendientes los papeles hasta cap-29 | 2 (declarado) |
@@ -165,7 +165,7 @@ Pedro prende el teléfono para que lo encuentren, lleva la ficha y el audio a Me
 
 ## Tema: hablar o callar
 
-- **Pedro.** Admite su intervención en el archivo y en la entrega de 1997, con el costo de exponerse a la fiscalía. Guarda los nombres del dueño de la llave y del jefe que dio la orden. Reserva a Lucía la palabra sobre la bitácora. Le responde «Seguí.» a Malena, aun sabiendo quién era el chofer de 1996.
+- **Pedro.** Admite su intervención en el archivo y en la entrega de 1997, con el costo de exponerse a la fiscalía. Guarda los nombres del dueño de la llave y del jefe que dio la orden. Se guarda que quieren extraer el casco y deja que Lucía cuente lo que vio. En esa audiencia la jueza solo oye que el plan prevé sacar una carga. Le responde «Seguí.» a Malena, aun sabiendo quién era el chofer de 1996.
 - **Medina.** Denuncia una orden que taparía a dos muertos y espera el relevo y el pase a disponibilidad. Cuenta lo que sabe del estacionamiento, del audio vigilado y de la orden. Ante la jueza explica que en su destino no se preguntaba por la carga.
 - **Javier.** Dice que miró. Su recuerdo queda en manos de Rosa y de los que lo oyen.
 - **Rosa.** Registra a Javier y promete guardar lo escrito. Sostiene el límite de visitas aun frente a Pedro.
@@ -185,7 +185,7 @@ Pedro prende el teléfono para que lo encuentren, lleva la ficha y el audio a Me
 | Malena Freire | cap-28, por la nota y sus mensajes. En escena, cap-27 |
 | Tomás Yáñez | cap-28, por el audio. En escena, cap-27, hospital |
 | Ernesto Olaciregui | cap-28, aludido sin nombre como visitante y jefe de 1997. En escena, cap-27 |
-| Lucía Etchart | cap-28, aludida por la traducción y lo que Pedro reserva. En escena, cap-27 |
+| Lucía Etchart | cap-28, aludida por la traducción y como testigo del casco en la cámara. En escena, cap-27 |
 | Basualdo e Ibarra | cap-28, aludidos sin nombres por la llave y por el estacionamiento respectivamente |
 | Osvaldo Kreimer | cap-28, apellido en la constancia. En escena, cap-26 |
 | Dekker, Gastón y Facundo | cap-26, en escena |
@@ -205,7 +205,7 @@ Pedro prende el teléfono para que lo encuentren, lleva la ficha y el audio a Me
 | el manual de señales | cap-24, vacío y con la contratapa suelta, con Javier |
 | la ficha impresa de Javier | cap-28, Pedro se la da a Medina en la banquina |
 | la caravana | cap-28, sale de Córdoba |
-| bitácora y protocolo de Pfister | cap-26, registro material con Dekker. En cap-28 hay una traducción, una mención en el juzgado y un asiento en el epígrafe |
+| bitácora y protocolo de Pfister | cap-26, originales con Dekker. En cap-28, Pedro lee la traducción manuscrita en Los Tilos y el epígrafe trae otro asiento |
 | H-41 y copia de 2003 | cap-26, en lo de Kreimer |
 | cuadernos de Raúl, cronómetro, carpeta de 1997, carbónicas y declaración de Dalldorf | cap-26, con Lucía tras la lectura en el ahumadero |
 | S-114 | cap-25, recordada. En depósito judicial |
@@ -226,7 +226,6 @@ Capítulos desde el último respiro: **0**. Javier saluda a Medina como en la gu
 - **A-1. Aviso del reconocimiento (P-067).** El jueves 23 a las diez sigue fijo. La jueza dicta «Como medida urgente, sin audiencia de la contraria. Notifíquese con un día de anticipación.» El aviso formal corresponde al miércoles 22. La Custodia se entera antes por el pedido de buzos a la Armada, vía confirmada en cap-30. La ficha de cap-28, `biblia/cronologia.md` (fila del jueves 23), `biblia/facciones.md` (§§4.3 y 6.2) y `biblia/final.md` (§2) todavía prescinden de ese aviso.
 - **A-2. Alcance de la orden de 1953 (P-026).** Medina distingue el procedimiento de contacto, que queda fuera de lo escrito, de la orden de clausura. La frase vigente es «tres cargas en la galería». Sigue valiendo la distribución del documento de cap-18 en boca de tierra, túnel y cámara, reproducida en cap-29. La ficha de cap-28 y la fila del sábado 11 de la cronología retienen la formulación anterior, que concentraba las cargas en el túnel.
 - **A-3. Persiana y teléfonos (P-189, P-107).** Pedro ve la persiana de reojo y aparta la vista. El eco de cap-30 y cap-35 conserva su apoyo. En cap-28 solo se describe el teléfono que Medina tiene en la mano. Sus dos teléfonos siguen documentados en las otras apariciones donde se ven.
-- **A-4. Alcance de lo que calla Pedro.** «Pedro sabía lo de la bitácora y se calló. Eso lo tenía que decir Lucía, que había estado adentro.» Pedro lleva la traducción manuscrita. El último movimiento físico comprobado del original es en cap-26, con Dekker. La foto de cap-29 distingue los dos papeles. Las fotos de cap-31 y cap-32 que sitúan el original en escena en cap-28, y las referencias abreviadas de cap-30, cap-33 y cap-34, se leen con esa distinción.
 - **A-5. Acta y firma (P-018, P-518).** Se mantiene la negativa sobre el jefe con la fórmula que se lee en cap-35. La advertencia ahora es más breve y la jueza explicita el riesgo de una declaración falsa o reticente. Quedaron fuera el examen de la constancia a contraluz, el gesto de Pedro mirando su firma y la línea que decía que la jueza no insistió. El pico de la firma registrado en cap-29 se sostiene en el gesto y en la firma derecha.
 
 **Decisiones previas vigentes.** En P-194, junio queda impago en página y el pago de la promesa va en cap-99 (`decisiones.md`, 2026-11-24, A-1 de la deriva de cap-28 v19). La segunda nota del lunes incluye al chofer de 1996 sin su nombre. P-197 se paga con el relevo en cap-29. La copia autenticada y el plan quedan en el juzgado. Medina conserva el pendrive y Pedro lleva a cap-29 la fotocopia que le da la secretaria. La placa de bronce del juzgado que aún recoge el glosario salió de la escena.
@@ -240,9 +239,13 @@ Capítulos desde el último respiro: **0**. Javier saluda a Medina como en la gu
 - **A-7. Lo que la Custodia sabe y cuándo (P-107, P-196).** El sábado 11, el teléfono revela dónde está Pedro y da acceso al audio, según Medina. Tomás ya estaba ubicado desde la visita del jueves 9 en cap-27. «A mi padre, desde 1970.» fecha la vigilancia de Javier. El domingo 12 se publica el testimonio sobre los dos alemanes. El lunes 13, el audio llega al juzgado y, según la cronología de facciones, la segunda nota sale fuera de página. La ficha de cap-28 atribuye al encendido la ubicación de Tomás y `biblia/facciones.md` §6.2 registra la lectura de la nota del lunes. El acceso privado al audio se adelanta al sábado.
 - **A-8. Cuenta de inactividad del CNEA.** Desde su último acto en cap-22 van seis capítulos, como se desprende de la cuenta de cap-27. La foto de cap-29 arrastra el conteo de la versión anterior y marca doce. La alerta sigue activa.
 
+## AJUSTA del recierre sobre v40
+
+- **A-4. Alcance de lo que calla Pedro (B-04 de `informes/continuidad-thriller2.md`).** «Pedro sabía que querían sacar el casco y se calló. Eso lo tenía que decir Lucía, que había estado adentro.» Lucía vio el casco y los cuerpos en cap-22 y contó que seguían ahí en cap-23. La jueza oye por el audio que los cuerpos siguen adentro. La identidad de la carga queda pendiente de lo que cuente Lucía. En Los Tilos, Pedro lee la traducción manuscrita. El último movimiento físico del original sigue en cap-26, con Dekker. La foto de cap-29 distingue ambos papeles. Las referencias de cap-30 a cap-34 a la bitácora en cap-28 corresponden a la traducción. Para las hojas que la foto de cap-37 da por entregables, separar esa mención del último movimiento comprobado acá.
+
 ## Para el próximo capítulo
 
-- Pedro y Medina llegan a la cordillera el lunes 13. Él queda expuesto a la fiscalía por el archivo y el sobre. Lucía se entera de la declaración por Pedro en cap-29. La constancia de 1997 queda en el juzgado y Pedro conserva el sobre y la traducción.
+- Pedro y Medina llegan a la cordillera el lunes 13. Él queda expuesto a la fiscalía por el archivo y el sobre. Lucía se entera de la declaración por Pedro en cap-29. En el juzgado quedaron sin identificar la carga y los nombres del dueño de la llave y del jefe de 1997. La constancia queda en el expediente y Pedro conserva el sobre y la traducción.
 - La obra está parada, la consigna de Gendarmería en el portón sobre la huella empieza el martes 14 y Prefectura debe identificar la barcaza. El reconocimiento queda fijado para el jueves 23 a las 10.00, con aviso el día anterior. Pedro oyó que los buzos de apoyo vienen de la Armada. Liga ese dato a Olaciregui en cap-30.
 - El plan espera sesenta metros de entibado, sin fecha de extracción. Fin de mes es la estimación del plan y Medina espera que la nota lo acelere. La playa inferior está descartada en ese papel. En cap-29, Pedro trae la fotocopia y la jueza ya tiene el plan y la copia autenticada.
 - Medina espera el relevo y el pase a disponibilidad del martes. Pedro conserva el teléfono prendido hasta el juzgado. La Custodia puede seguir sus movimientos y leer el mensaje del domingo sobre Anselmo y el chofer. Según Medina, ya tiene acceso al audio del sábado.
