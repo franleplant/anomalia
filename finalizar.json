@@ -278,7 +278,7 @@
     "base": 22,
     "nueva": 23,
     "ganador": 28,
-    "final": 34,
+    "final": 35,
     "nota": ""
    },
    "cap-99": {
@@ -466,7 +466,7 @@
     "v1": 28,
     "modo1": 3,
     "paso": "hecho",
-    "final": 34
+    "final": 35
    },
    "cap-99": {
     "tipo": "trama",

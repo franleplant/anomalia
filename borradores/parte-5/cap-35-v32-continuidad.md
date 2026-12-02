@@ -1,0 +1,32 @@
+# Continuidad — cap-35 v32
+
+## Reglas del objeto
+
+- **Contacto con el material en escena: ninguno.** El casco queda bajo la lona y la jueza le dice a Lucía «No lo va a tocar.» Pedro guarda la astilla «sin abrir el pañuelo» y la lleva al juzgado «sin abrirlo». H-9 sigue en la caja de plomo. El escrito del viernes 31 pide una sesión futura (P-505).
+- **R15 y R16, custodia y vigilia.** «Dos se quedaron mirándolo y perdieron media hora sin enterarse.» El costo de la mirada sostenida se cuenta en el galpón y ocurrió la primera noche, con el núcleo todavía despierto. «Lucía la vio de reojo y apartó la cara.» El vistazo es fugaz. «Si nadie lo mira, se apaga.» La guardia de espaldas prepara el descenso de la vigilia y los retornos medidos en cap-37 (`biblia/sistema.md`, §§4 y 6).
+- **R8, alcance.** «Lejos de acá, se duerme» aplica al traslado la regla del campo que Lucía ya conoce y que asocia con el depósito de Alabama en cap-33. La explicación llega a la jueza después de que el lector ya vio la regla en acción.
+- **R2, R6 y R14, usos anteriores.** La aguja en cero y el corte del traqueteo coinciden con el video de cap-12 (P-080). El costo de aquel ensayo ya se vio en la cocina. «¿Cuánto me cobró el turno en la playa?» y «Una hora quince.» recuperan el relevo de Kreimer de la madrugada del 23 (cap-33, `biblia/sistema.md`, §6). La precisión del lugar separa ese costo de las horas del TOF-SIMS.
+- **R21, eco.** «23/7, 02.14» y «Las agujas marcaban las dos y catorce.» hacen coincidir el cuaderno de Rosa con el reloj que Nadia le dio a Pedro en cap-34 (P-056 y P-057). Es el eco previsto en Los Tilos (`biblia/sistema.md`, §5). «La dice desde marzo.» ubica la palabra con chasquidos antes del eco, como recuerdo de 1945 (P-010 y P-133).
+
+## Bloqueantes
+
+**B-1. Falta el paso del aviso al pedido del casco (ll. 53 y 95).** El oficio «avisaba que el casco lo iban a pedir para análisis por la vía del tratado». Al cerrar la declaración, la jueza dice «Por el pedido de Estados Unidos fijé audiencia en septiembre.» La v32 recupera la distinción entre la nota consular por el detenido y el aviso por el casco (`dossiers/cap-35.md`, propuesta 2, y P-067), pero el único antecedente del pedido que motiva la audiencia sigue en futuro. Cap-37 confirma la solicitud por tratado y fija el lunes 21. Cap-38 anuncia la suspensión de esa misma audiencia (P-520). **Sugerencia.** Antes de fijar la audiencia, hacer constar en una cláusula que el pedido por el casco ya ingresó. Así se conservan la nota por el detenido y la réplica que funciona como ancla de P-520.
+
+## AJUSTA
+
+**A-1. P-101 conserva dos citas anteriores del pago (l. 63).** «Porque lo medí antes. Con una astilla del mismo material, sin autorización del Centro, desde mayo.» La precisión concuerda con el préstamo de caps. 07 y 09 y con el allanamiento de cap-10. La v32 conserva el desmentido del acta. Dos entradas del inventario `.trabajo/fin/cap-35-anclas.txt` quedan desactualizadas por la misma corrección, y `ledger.md`, P-101, todavía registra la fórmula anterior en la descripción y en la columna de pago. **Sugerencia.** Actualizar la cita breve y la completa del pago en el recierre.
+
+**A-2. La ficha de P-509 todavía pone el 4 de agosto en la carpeta de la jueza (ll. 77–81).** «Acta 13/5» identifica correctamente la fotocopia que se lee en el galpón, según cap-10 y el ítem 30 de `informes/plan-post-beta.md`. La fecha del 4 de agosto ya consta en la cédula de cap-15 y la comparecencia se recoge en cap-37. `escaleta/parte-5/cap-35.md` todavía cuenta la fecha en la tapa como progreso de P-509. **Sugerencia.** Referir la fecha a la cédula de cap-15 en la ficha y mantener en el galpón la lectura del acta de mayo.
+
+**A-3. Quedan dos referencias de planificación anteriores al ítem 19 del post-beta (ll. 89 y 175).** «El registro no dice quién abrió esa sesión.» La ficha de cap-35 aún atribuye a Lucía una exoneración por la sesión bajo P-016. La rectificación pública se limita a la filtración y el miércoles Kreimer se atribuye la sesión y el cuarto pozo (P-104). «Por lo que había declarado le abrían un sumario.» La fila de agosto de `biblia/facciones.md`, §6.3, aún da por hecha la comparecencia ante una comisión del Congreso. **Sugerencia.** Alinear la ficha y la fila de la Armada con el alcance de ambas declaraciones en página.
+
+## Notas y cotejos
+
+- **Testimonio sobre la cámara (l. 69).** «Había dos muertos al lado del casco, uno con la mano encima.» En cap-22 Lucía observa los dos cuerpos al entrar y ve la palma de Brandt sobre el casco en el recuerdo de 1952. Puede declarar los dos cuerpos como observación propia. Si se conserva el detalle de la palma, conviene distinguir cómo lo supo.
+- **Costuras del galpón (ll. 49–65).** Gastón trae y entrega la misma carpeta. «La jueza dejó de escribir. El secretario siguió.» La birome de la jueza ya está en escena. Un gesto breve de anotación cuando recibe la planilla prepararía la pausa.
+- **Mano derecha y fechas.** La mano vendada y elevada del viernes 24 sigue siendo la de la pelota del jueves 30 y la de la férula en agosto (P-040). El pronóstico tajante sale de Malena en el reproche. La propuesta 6 del dossier permite atribuirle a la médica un pronóstico provisional si se explicita su fuente. El entierro del lunes 27 con nieve nueva, la vuelta por la Bustillo y las fechas del juzgado y la Base encajan con `biblia/cronologia.md` y el dossier.
+- **Post-beta y ensamblado.** La v32 corrige la v31 ensamblada. La llamada desemboca en la decisión de declarar. La advertencia precede a la confesión del uso de la astilla y la lectura del acta de mayo precede al desmentido. Lucía deja el pasaporte por decisión propia. Esa noche le cuenta a Pedro qué declaró y le entrega el pañuelo que él presenta el 13 de agosto. Tras el corte, la lectura de la carbónica sigue a la pregunta del acta de cap-28 y conserva los renglones de HS-16 (P-018 y P-518). El teléfono de Malena se apaga antes de la entrega de las notas y el permiso de publicarlas. Cada sección sostiene su punto de vista, Lucía en julio y Pedro en agosto.
+- **Promesas y textos fijos.** Las nueve anclas de siembra de P-502, P-505, P-506 y P-520 aparecen literales. Quedan 116 de las 118 citas del inventario, con las dos diferencias de P-101 consignadas arriba. Las grafías cotejadas siguen el glosario y se conservan los dos textos de la última tabla de `biblia/hoja-de-estilo.md` que vuelven en el cuerpo del capítulo, «H-9 — 1997» y «Para el relevo».
+
+BLOQUEANTES: 1
+AJUSTA: 3

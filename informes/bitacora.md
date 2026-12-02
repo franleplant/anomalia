@@ -688,3 +688,5 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-12-02 10:37 · cap-29: cerrado con v41 (3053 palabras)
 - 2026-12-02 10:44 · cap-38: beta (orquestador) cerrado con v34 · 0 siembras perdidas · 0 promesas sin ancla · informes/siembras.md
 - 2026-12-02 10:51 · cap-29: beta (orquestador) cerrado con v41 · 0 siembras perdidas · 0 promesas sin ancla · informes/siembras.md
+- 2026-12-02 10:51 · cap-38: cerrado con v35 (2175 palabras)
+- 2026-12-02 10:59 · cap-38: beta (orquestador) cerrado con v35 · 0 siembras perdidas · 0 promesas sin ancla · informes/siembras.md
