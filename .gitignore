@@ -5,3 +5,4 @@ __pycache__/
 .trabajo/
 .claude/worktrees/
 audiolibro/
+audiolibro-qwen/
