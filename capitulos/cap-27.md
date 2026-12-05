@@ -56,13 +56,13 @@ Ella dejó la carpeta cerrada.
 
 La pantalla del teléfono se apagó.
 
-—La puta madre —dijo Malena. Buscó el cable en el bolso y enchufó el teléfono en la cabecera, al lado de la toma del oxígeno. Dejó el teléfono acostado sobre la almohada, al lado de la oreja de él. Revisó que lo grabado hubiera quedado guardado y volvió a grabar, solo el audio.
+—La puta madre —dijo Malena. Enchufó el teléfono en la cabecera y lo dejó sobre la almohada, al lado de la oreja de él. Comprobó que la grabación se había guardado y volvió a grabar, solo el audio.
 
 —Desde «me fui para atrás» —dijo.
 
 —Me fui para atrás y tropecé con la punta del cajón —dijo Tomás—. Lo último que me acuerdo es la mano de mi padre en la muñeca. Me agarró por arriba del pulóver. La lana del puño, apretada contra el hueso. Después desperté en la playa, con el día, y la ladera estaba cerrada.
 
-Entró la enfermera de la guardia del feriado, una muchacha de Zapala que le decía abuelo y le había prohibido levantarse solo.
+Entró la enfermera de la guardia del feriado, una muchacha de Zapala.
 
 —¿Le están haciendo una nota, abuelo?
 
@@ -82,7 +82,7 @@ Malena sacó del bolso una tableta, la prendió y se la puso sobre la frazada, e
 
 —Esto lo fotografió mi papá en un archivo de la Marina —dijo—. Una hoja que dice «Bautismo»: apellidos y fechas. ¿Le dice algo algún apellido?
 
-Era una hoja larga, escrita a máquina, con la tinta más negra en unos renglones que en otros. A la izquierda, apellidos. Tomás los leyó con los anteojos que ella le alcanzó, de arriba abajo, y ninguno le dijo nada. Eran apellidos de oficiales, de los que se escriben con una zeta o con dos erres.
+Era una hoja larga, escrita a máquina. A la izquierda había apellidos de oficiales, de los que se escriben con una zeta o con dos erres. Tomás se puso los anteojos y leyó los apellidos de arriba abajo. Ninguno le dijo nada.
 
 —Ninguno —dijo.
 
@@ -96,7 +96,7 @@ A la derecha estaban las fechas. Eran todas de mayo. Tomás bajó por la columna
 
 —Búsquele el día a una. La que quiera.
 
-Malena se inclinó sobre la tableta, eligió una con el dedo y la buscó en el calendario del teléfono, con el cable puesto.
+Malena eligió una y la buscó en el calendario del teléfono.
 
 —Domingo.
 
@@ -142,7 +142,7 @@ Se acercó a la cama y le dio la mano con las dos, la izquierda encima, cuidánd
 
 —En un pueblo se sabe todo. Usted me lo enseñó.
 
-Salió al pasillo y volvió con la enfermera, a la que ya le había preguntado el nombre. Ella traía un termo de agua caliente y dos vasos de plástico del carrito. El visitante le dio las gracias llamándola Romina, sacó del bolsillo del saco dos saquitos de té, los puso en los vasos y sirvió él. Dejó un vaso en la mesa de luz, al alcance de Tomás, y se sentó con el otro en la silla de la ventana. Desde esa silla se veía la calle y dos autos con patente de afuera, estacionados para el fin de semana largo.
+Salió al pasillo y volvió con la enfermera, que traía un termo y dos vasos de plástico. El visitante le dio las gracias llamándola Romina. Puso él un saquito en cada vaso y sirvió el agua. Dejó un vaso en la mesa de luz, al alcance de Tomás, y se sentó con el otro en la silla de la ventana, la que daba a la calle.
 
 —¿Y la Chola?
 
@@ -198,9 +198,9 @@ El visitante dejó el vaso en la mesa de luz, a medio tomar, al lado del suyo. S
 
 * * *
 
-A la noche, con la luz del pasillo prendida y la otra cama vacía, Tomás sacó de abajo de la almohada el reloj de bolsillo de su padre, el de tapa de níquel con el tiento por cadena. Era lo único que había salido entero del fuego, porque lo llevaba encima la noche del bote, con la señora. Desde la cabaña no lo había abierto. Arriba de la puerta había un reloj redondo de hospital, de los que tienen la aguja larga de los segundos. Abrió la tapa para corregirlo.
+A la noche, con la luz del pasillo prendida, Tomás sacó de abajo de la almohada el reloj de bolsillo de su padre, el de tapa de níquel con el tiento por cadena. Era lo único que había salido entero del fuego, porque lo llevaba encima la noche del bote, con la señora. Desde la cabaña no lo había abierto. Abrió la tapa para ponerlo en hora con el reloj de pared, encima de la puerta.
 
-No hizo falta. Las agujas del de su padre iban con las de la pared, minuto por minuto, y el segundero de arriba de la puerta daba la vuelta y no le sacaba ventaja. En el Brazo a veces le parecía atrasado.
+No hizo falta. Las agujas del de su padre iban con las de la pared, minuto por minuto. En el Brazo a veces le parecía atrasado.
 
 Se quedó mirándolo con la tapa abierta hasta que entró la enfermera de la noche a cambiarle la bolsa del suero. Pasó la noche despierto.
 
@@ -212,7 +212,7 @@ A la mañana, la de Zapala vino a juntar las cosas de la mesa de luz. Se llevó 
 
 —Déjelo igual.
 
-Lo dejó y le trajo, a cambio, el teléfono de la enfermería, porque él lo había pedido antes del desayuno. Tomás marcó el número que Malena le había escrito en el borde del diario.
+Lo dejó y le trajo el teléfono de la enfermería, que Tomás había pedido antes del desayuno. Tomás marcó el número que Malena le había escrito en el borde del diario.
 
 —Lo del 52 me lo grabó usted ayer, en su teléfono, y a la tarde el visitante me lo nombró —dijo—. Grabe una cosa más.
 
@@ -242,9 +242,9 @@ Del lado de Malena se cerró una puerta.
 
 —Entonces que lo traiga la señora, que tiene auto.
 
-El médico pasó a media mañana, le escuchó la espalda con el aparato frío y le dijo que el lunes se iba, a lo del vecino del bote, que ya había llamado para saber a qué hora. Tomás le preguntó si la gata podía dormir en la cama. El médico dijo que eso no era cosa del hospital.
+A media mañana el médico le dijo que el lunes salía del hospital y se iba a lo del vecino del bote. Tomás le preguntó si la gata podía dormir en la cama. El médico dijo que eso no era cosa del hospital.
 
-Llegaron pasado el mediodía, en el auto de la señora. Entraron juntos y ninguno le cedió la puerta al otro. El marino traía un bolso de viaje colgado del hombro. Malena estaba desde temprano en la silla de la ventana, con la computadora en las rodillas y el teléfono enchufado en la cabecera, pasando en limpio lo de la mañana. Siguió escribiendo. El marino la miró trabajar desde la puerta antes de entrar. Ninguno se sentó: la señora quedó del lado del suero, y el marino del lado de la cama vacía.
+Llegaron pasado el mediodía en el auto de la señora. Entraron juntos, sin cederse el paso. El marino traía un bolso de viaje colgado del hombro. Malena estaba desde temprano en la silla de la ventana, pasando en limpio en la computadora lo de la mañana. Ninguno se sentó: la señora quedó del lado del suero, y el marino del lado de la cama vacía.
 
 —Le dije que no —dijo Tomás, al techo. Nadie le preguntó a quién.
 
@@ -254,7 +254,7 @@ Llegaron pasado el mediodía, en el auto de la señora. Entraron juntos y ningun
 
 —¿Cuánto aguanto yo en el agua a cinco grados, quieto? —dijo el marino.
 
-Sin mirar al marino, la señora sacó del bolsillo una hoja cuadriculada doblada, llena de números chicos escritos a mano, y la abrió sobre la frazada a la altura de las rodillas de Tomás.
+Sin mirar al marino, la señora abrió sobre la frazada una hoja cuadriculada llena de números.
 
 —Un kilo, un minuto, con la astilla: veinticinco minutos, en mayo. Haga la cuenta.
 
@@ -262,9 +262,9 @@ Sin mirar al marino, la señora sacó del bolsillo una hoja cuadriculada doblada
 
 —Entonces no me la pregunte a mí.
 
-La señora lo dijo alto, y la de Zapala se asomó desde el pasillo. Tomás los oyó desde la cama. La hoja le quedaba al revés, con los números para el lado de ella, y él no la dio vuelta. En la calle, uno de los autos con patente de otra provincia arrancó y se fue.
+La señora lo dijo alto, y la de Zapala se asomó desde el pasillo. La hoja le quedaba al revés. Tomás no la dio vuelta.
 
-Volvió a doblar la hoja y se la guardó. Le apretó a Tomás el pie por encima de la frazada, una vez, y salió. Dijo desde el pasillo que esperaba en el auto.
+La señora volvió a doblar la hoja y se la guardó. Le apretó a Tomás el pie por encima de la frazada, una vez, y salió. Dijo desde el pasillo que esperaba en el auto.
 
 El marino siguió al pie de la cama, con el bolso en el hombro.
 
