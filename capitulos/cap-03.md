@@ -20,13 +20,13 @@ Kreimer entró y se sentó en la silla de las visitas sin que ella se la ofrecie
 
 —¿Cuál?
 
-—Constituyentes. Química analítica. Disuelven y cuentan de otra manera, con otra mano, sin capas ni pozos. Si te da lo mismo, la cifra es de la piedra. Si da distinto, tenés tu error, y te lo encontró otro.
+—Constituyentes. Química analítica. Disuelven y cuentan de otra manera, sin capas ni pozos. Si te da lo mismo, la cifra es de la piedra. Si da distinto, tenés tu error, y te lo encontró otro.
 
 —Disuelven —repitió Lucía—. Es la única muestra que tengo.
 
 —Un tercio les alcanza.
 
-—Un tercio del grano, Osvaldo. Son ochenta micrones. Lo que no mandás, no lo vuelve a medir nadie.
+—Un tercio del grano, Osvaldo. Son ochenta micrones.
 
 —Lo que mandás, lo mide otro. —Tomó un trago de café frío—. El resultado te lo dan en una semana si llamo yo. Nosotros les medimos gratis durante veinte años; nos deben.
 
@@ -48,15 +48,11 @@ Lucía dejó la mano sobre la carpeta gris. Él miró la carpeta y no preguntó.
 
 —Mandámelo hoy —dijo Kreimer, y se levantó—, que a la tarde los llamo yo y les explico que es tuyo y que tiene apuro.
 
-Por la tarde, en la sierra, separó de S-114 un fragmento con cerca de un tercio de la inclusión y se quedó con la lámina de la cara pulida y sus tres pozos. En la cara recién cortada del fragmento había un punto negro.
+Por la tarde Lucía cortó un fragmento de S-114 con un tercio de la inclusión y se quedó con la lámina de la cara pulida y sus tres pozos. En la cara recién cortada del fragmento había un punto negro.
 
-Rotuló el fragmento S-114-B y escribió la nota técnica para Química analítica: la relación entre los dos isótopos del iridio y nada más. Si la cifra volvía igual, iba a volver limpia, medida por gente que no conocía la letra de nadie.
+Rotuló el fragmento S-114-B. A Química analítica le pidió la relación entre los dos isótopos del iridio y nada más. Si la cifra volvía igual, iba a volver limpia, medida por gente que no conocía la letra de nadie.
 
-Kreimer la llamó desde el auto: el martes 28, como mucho. La carpeta gris fue al cajón de abajo del escritorio, y el cajón, con llave. En el pasillo la paró uno de microscopía.
-
-—Saliste en *La Sonda*, en la nota del domingo sobre el lote. Que no quisiste hacer declaraciones.
-
-—No quise —dijo Lucía—. Está bien escrito.
+Kreimer la llamó desde el auto: el martes 28, como mucho. La carpeta gris fue al cajón de abajo del escritorio, y el cajón, con llave.
 
 * * *
 
@@ -80,19 +76,7 @@ Gastón se rio y habló de la estación que llevaba en el baúl desde marzo, por
 
 —No.
 
-—¿Te ofrecieron algo? ¿Te ofrecieron Buenos Aires?
-
-—Gastón.
-
-—Bueno. Tenés cara de haber medido algo.
-
-—Tengo cara de lunes.
-
-—Es martes.
-
-—Peor.
-
-—Leí la nota. —Le sacó el mate de la mano antes de que terminara—. «No quiso hacer declaraciones». A mí me podés hacer declaraciones. Yo no tengo diario.
+—Leí la nota de *La Sonda*. —Le sacó el mate de la mano—. «No quiso hacer declaraciones». A mí me podés hacer declaraciones. Yo no tengo diario.
 
 —Son piedras, Gastón. Trescientas tres cajas de piedras de una isla.
 
@@ -120,7 +104,7 @@ Era una voz de hombre de sesenta o más, acostumbrada a que la dejaran terminar.
 
 —No soy de la prensa. Llamo por un nombre que figura en la nota del domingo. Zubiría.
 
-Lucía tenía en la pantalla la planilla del lote. Abrió la foto 0412. En el centro del lacre decía Zubiría.
+Lucía abrió en la pantalla la foto del lacre. En el centro decía Zubiría.
 
 —Sí —dijo.
 
@@ -140,11 +124,11 @@ La mano le quedó en el tubo mientras cerraba la foto del lacre.
 
 * * *
 
-Susana vivía en el barrio del Centro, en una casa más chica que la de Melipal, con una estufa de tiro balanceado en la pared del comedor y la mesa a dos pasos de la estufa. Cuando Lucía llegó, la mesa tenía mantel y tres platos.
+Susana vivía en el barrio del Centro, en una casa más chica que la de Melipal, con una estufa de tiro balanceado en la pared del comedor. Cuando Lucía llegó, la mesa tenía mantel y tres platos.
 
-Su madre estaba en la cocina, con la olla. Lucía levantó el plato de la cabecera, el de enfrente de la ventana, y lo llevó al aparador. Lo puso arriba de la pila.
+Su madre estaba en la cocina. Lucía levantó el plato de la cabecera y lo llevó al aparador.
 
-Susana salió con la olla agarrada con dos repasadores. La apoyó sobre el posafuentes, fue al aparador, sacó el plato de arriba de la pila y lo volvió a poner en la cabecera. Le acomodó el cubierto y sirvió lentejas en los tres, empezando por ese.
+Susana salió con la olla y la apoyó en la mesa. Fue al aparador, sacó el plato y lo volvió a poner en la cabecera. Sirvió lentejas en los tres, empezando por ese.
 
 —Mamá. Somos dos.
 
@@ -158,7 +142,7 @@ Comieron. El plato de la cabecera echaba vapor y después dejó de echarlo. Luc�
 
 —¿Y el concurso? —preguntó Susana.
 
-—En junio. Antes tengo que terminar el catálogo, y el catálogo tiene que estar antes de fin del mes que viene.
+—En junio. Antes tengo que terminar el catálogo, para fin del mes que viene.
 
 —Me lo dijiste en Pascua.
 
@@ -202,27 +186,19 @@ En el 97 Lucía tenía dieciséis años y dormía mal. Desde la cama, en la casa
 
 Susana se calló. Lucía se levantó, fue hasta la estufa y se agachó.
 
-Detrás del vidrio, la llama era amarilla. Tenía unos cuatro centímetros y se iba hacia arriba en puntas. Eso lo sabía decir.
+Detrás del vidrio, la llama era amarilla. Eso lo sabía decir.
 
-—Tiene que ser azul. Amarilla es que le falta aire. Puede largar un gas sin olor ni color. ¿Cuándo te la revisaron?
-
-—En el 2019, me parece. Vino el muchacho de la otra vez.
-
-—Siete años. ¿Dónde está la factura?
+—Tiene que ser azul. Amarilla es que le falta aire. Puede largar un gas sin olor ni color. ¿Dónde está la factura?
 
 —Está bien la estufa, Lucía. Calienta.
 
-—Calienta y te puede matar, mamá. Las dos cosas.
+—Calienta y te puede matar, mamá.
 
-Susana se levantó, fue al aparador y volvió con la factura, doblada en tres. La dejó en la punta de la mesa, lejos de Lucía.
+Susana fue al aparador y volvió con la factura. La dejó en la punta de la mesa, lejos de Lucía.
 
-Lucía la desdobló sobre el mantel, al lado de la lenteja caída. Buscó en el teléfono el instalador matriculado que le había hecho la estufa de su casa y copió el número en el margen de la factura, grande, para que su madre no tuviera que buscar los anteojos. Mañana iba a comprar un termómetro infrarrojo y a medirle esa estufa por fuera.
+Lucía buscó en el teléfono el número del gasista que le había hecho la estufa de su casa y lo anotó grande en el margen de la factura. Mañana iba a comprar un termómetro infrarrojo y a medirle esa estufa por fuera.
 
-—Perdoname —dijo—. Llamalo mañana a la mañana. No a la tarde. A la mañana. Y hasta que venga, la ventana de la cocina abierta un dedo.
-
-—Va a entrar frío.
-
-—Va a entrar aire. Es lo que le falta.
+—Perdoname —dijo—. Llamalo mañana a la mañana. No a la tarde. A la mañana.
 
 —Sí, hija.
 
@@ -246,9 +222,9 @@ El grano ocupaba el centro de la pantalla, oscuro sobre la roca clara. Ahí esta
 
 Contra la escala, a ojo, tenía el mismo lado que los suyos. Giró el foco para traer el fondo de sus pozos y lo tuvo nítido. Para traer el del cuarto tuvo que seguir girando. No lo midió.
 
-Fue a la computadora del espectrómetro. Abrió el registro de sesiones y bajó hasta abril. Sus tres sesiones estaban donde tenían que estar, con su usuario y la numeración que ella usaba para los archivos. Debajo había una fila más: «22/04/2026 · 03.12 · 04.40 · letchart · S114_perfil_04». La leyó tres veces.
+En la computadora del espectrómetro abrió el registro de sesiones. Debajo de sus tres sesiones de abril había una fila más: «22/04/2026 · 03.12 · 04.40 · letchart · S114_perfil_04».
 
-A las tres y doce de esa madrugada ella dormía en Melipal. Había vuelto de lo de su madre pasadas las once y no se había levantado hasta las seis. Tenía los dedos fríos.
+A las tres y doce de esa madrugada ella dormía en Melipal. Ahora tenía los dedos fríos.
 
 En la puerta, la planilla de reservas tenía la letra del estudiante el martes a la tarde y nada después. Nadie había reservado la noche.
 

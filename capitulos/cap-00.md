@@ -2,9 +2,9 @@
 
 A los centinelas los habían puesto de espaldas al mar.
 
-Eran cuatro, a unos treinta pasos uno de otro sobre el lomo del médano alto que cerraba la caleta por el este, y a los cuatro les tocaba la misma meseta: una raya más negra que el cielo, la jarilla que bajaba de ella hasta el pie de la arena y, entre la jarilla, la huella por donde el camión había bajado a la tarde con los faros apagados. Era la tierra más indiferente que la Armada había mandado vigilar; en cuatro siglos había visto pasar menos gente de la que cabía en un vagón de segunda, y no tenía nada que ofrecerle a un centinela salvo su tamaño. Javier Freire, marinero voluntario, dieciocho años cumplidos en marzo de 1945, la miraba porque se lo habían ordenado, con la manta terciada, el elástico de invierno debajo de la blusa y el Mauser con la bayoneta calada.
+Eran cuatro, repartidos sobre el médano alto que cerraba la caleta, y a los cuatro les tocaba la misma meseta, una raya más negra que el cielo. Por la huella que bajaba de ella entre la jarilla, el camión había llegado a la tarde con los faros apagados. Javier Freire, marinero voluntario, dieciocho años cumplidos en marzo de 1945, tenía la manta al hombro, sostenía el Mauser con la bayoneta calada y miraba la meseta porque se lo habían ordenado.
 
-Del lado izquierdo, hacia el oeste, a varios kilómetros, sobre la barranca, había una ventana encendida, chica y amarilla. Un puestero que no se acostaba, pensó Javier, o una mujer con un chico enfermo. Al rato el cabo ensilló y salió al trote por la huella en esa dirección; Javier lo siguió de oído mientras pudo. La ventana duró todavía un poco y de golpe no estuvo. El cabo volvió al paso, desmontó junto a la camioneta y dijo que el puestero no iba a prender más la lámpara esa noche: había maniobras. En aquel territorio la palabra «maniobras» alcanzaba para casi todo lo que la gente de uniforme hacía de noche, y en el puesto la recibieron con la misma fe que el parte del tiempo. El cabo fue a desensillar.
+Hacia el oeste, lejos, sobre la barranca, había una ventana encendida. Al rato el cabo ensilló y salió al trote por la huella en esa dirección. La ventana duró todavía un poco y de golpe no estuvo. El cabo volvió al paso, desmontó junto a la camioneta y dijo que el puestero de la barranca no iba a prender más la lámpara esa noche: había maniobras.
 
 Arriba de la meseta, alto hacia el noroeste, había una luz que no parpadeaba y brillaba más que cualquier estrella. Javier no sabía cómo se llamaba. Los viejos del puerto les tenían nombre a todas las luces de la costa, desde el faro de Mogotes hasta el farolito de la punta de la escollera, y a ninguna del cielo; él había salido a ellos.
 
@@ -42,7 +42,7 @@ Con las manos vacías, el de la barba buscó otra cara y encontró la de Javier,
 
 Javier no entendió las palabras. Entendió que eran para él.
 
-El del sobretodo volvió a su comprobante. Zubiría sacó una libreta del bolsillo, arrancó una hoja, apoyó la libreta en la rodilla y la hoja encima, y le pidió a Javier que acercara el farol; después lo tapó con la gorra del lado del agua, de modo que la luz caía sobre la mano que escribía y poca sobre lo escrito. Escribió con lápiz, rápido, varias líneas. Le puso la hoja delante.
+El del sobretodo volvió a su comprobante. Zubiría arrancó una hoja de una libreta, la apoyó en la rodilla y le pidió a Javier que acercara el farol. Lo tapó con la gorra del lado del agua, y la luz caía sobre la mano que escribía y apenas llegaba al papel. Escribió con lápiz, rápido, varias líneas. Le puso la hoja delante.
 
 —Firme acá. De testigo.
 
@@ -50,13 +50,13 @@ Javier inclinó la cabeza hacia el papel. El capitán no movió la rodilla. Era 
 
 —Gracias, marinero.
 
-La lancha del destacamento salió hacia el submarino con dos del puesto, los tres marineros alemanes y el de la barba. La espera fue larga: el agua dejó de subir y dudó, y la luz de la meseta bajó hacia la barranca. Pensó en la red que había quedado a medio remendar en el galpón, y en que nadie del puerto iba a creerle que lo habían traído hasta acá para mirar la jarilla. Detrás de él, el de civil golpeaba un zapato contra el otro.
+La lancha del destacamento salió hacia el submarino con dos del puesto y cuatro de los cinco del bote. El de civil se quedó en tierra, golpeando un zapato contra el otro. La espera fue larga: el agua dejó de subir y dudó, y la luz de la meseta bajó hacia la barranca.
 
-Volvió la lancha, hundida de proa, con el motor forzado y el agua casi a ras de la borda. Traía atravesado un cajón del largo de un ataúd y algo más, tapado con una lona que humeaba en el frío como el lomo del caballo del cabo después de un galope. Arriba de la lona venía sentado el muchacho del cigarrillo. La arrimaron de proa a la playa, sobre la tosca que la bajante dejaba cerca de la superficie, y tendieron dos tablones de la proa a la arena.
+La lancha volvió baja de proa. Llevaba atravesado un cajón algo más largo que un ataúd, tapado con una lona. Arriba de la lona venía sentado el muchacho del cigarrillo. La arrimaron de proa a la playa, sobre la tosca que la bajante dejaba cerca de la superficie, y tendieron dos tablones hasta la arena.
 
-El de civil se acercó hasta donde empezaba lo mojado y les dijo a los suyos dos palabras en alemán. Los alemanes volvieron la cara hacia el agua. Buscaron las agarraderas a tientas y bajaron el cajón por los tablones. Javier estaba en el agua junto a la proa, con el farol colgado del brazo y las manos en uno de los tablones, para que no se corriera. Le llegaba a los muslos.
+El de civil se acercó hasta donde empezaba lo mojado y les dijo a los suyos dos palabras en alemán. Los alemanes volvieron la cara hacia el agua. Bajaron el cajón a tientas por los tablones. Junto a la proa, Javier sujetaba uno de los tablones para que no se corriera. Tenía el agua a los muslos y el farol colgado del brazo.
 
-En la arena seca, el de civil le hablaba a Zubiría de pie, rápido, en alemán. Entre una rompiente y la otra Javier pescaba pedazos. Un sonido volvía, «Mann», y otra vez «Mann», y al final de la frase, más fuerte, una palabra que sonaba a golpe de cajón contra cajón: «Kiste». Javier miraba la caja porque los demás no la miraban. El agua de los muslos había dejado de doler y quemaba.
+En la arena seca, el de civil le hablaba a Zubiría rápido, en alemán. Entre una rompiente y otra Javier pescaba pedazos. Una palabra volvía, «Mann», y al final de la frase, más fuerte, otra que sonaba a cajón contra cajón: «Kiste». Javier miraba la caja porque los demás no la miraban. El agua de los muslos había dejado de doler y quemaba.
 
 Vino una ola más larga que las otras. Levantó la popa. El cajón corrió medio metro por los tablones y la punta de abajo pegó contra la tosca. Una tabla del costado se rajó de punta a punta con un ruido seco. El cajón se ladeó. Del otro lado, de espaldas, con las piernas metidas entre la borda y la tosca, estaba el muchacho del cigarrillo.
 
@@ -112,7 +112,7 @@ En la isla Huemul, a mediados de marzo de 1951, el zumbido de la usina se metía
 
 —La puerta de atrás del Laboratorio 2 —le había dicho el padre—. La deja y se vuelve.
 
-El número estaba pintado sobre una tabla de álamo clavada con cuatro clavos donde alcanzaban dos. La puerta de atrás estaba cerrada. Tomás golpeó con los nudillos y después con la palma. Nadie. Al costado de la puerta, alta, había una ventana con el vidrio limpio. Tomás miró para los dos lados, puso la lata contra la pared, se subió encima y apoyó los dedos en el marco.
+La puerta de atrás estaba cerrada, y cuando Tomás golpeó no contestó nadie. Al costado de la puerta, alta, había una ventana con el vidrio limpio. Tomás miró para los dos lados, puso la lata contra la pared, se subió encima y apoyó los dedos en el marco.
 
 Lo primero que vio fue la madera. Sobre dos caballetes había un cajón largo, de tablas viejas, grises de sal, con una del costado rajada de punta a punta; su padre la hubiera cambiado entera, porque una tabla así no se arregla. La tapa estaba corrida hasta la mitad. Al lado, en una mesa, había unas cajitas con un reloj de aguja en la cara; las agujas estaban caídas a cero, todas.
 
@@ -136,7 +136,7 @@ Lo bajó así hasta el muelle, de la oreja, por el sendero de las piedras blanca
 
 La lata quedó arriba, contra la pared. En la lancha, de vuelta, el padre no preguntó qué había visto.
 
-El sábado 24, a la hora del almuerzo, la radio de la cocina estaba prendida. La cocina era la del puesto de la estancia Dörr, con la ventana sobre el Brazo y, enfrente, la ladera de coihues entera, verde oscura hasta el agua. Un locutor leía un comunicado del Gobierno. Dijo la isla. Dijo «reacciones termonucleares bajo condiciones de control en escala técnica», partiendo en dos la palabra larga y volviendo a juntarla, y no es imposible que él tampoco supiera qué era. Tomás dejó la cuchara en el plato.
+El sábado 24, a la hora del almuerzo, la radio estaba prendida en la cocina del puesto de la estancia Dörr, con la ventana sobre el Brazo, frente a la ladera de coihues. Un locutor leía un comunicado del Gobierno. Dijo la isla. Dijo «reacciones termonucleares bajo condiciones de control en escala técnica». Tomás dejó la cuchara en el plato.
 
 El padre se levantó, apagó la radio antes de que el locutor terminara y no sacó la mano de la perilla.
 
@@ -160,9 +160,9 @@ Subieron dos alemanes de la isla. El viejo, con un sobretodo de cuero cuarteado 
 
 —No tiene cubierta, señor —dijo Anselmo.
 
-El otro era joven. Se sentó junto al cajón largo con una mano sobre los flejes. Subió también un hombre de civil, de sombrero y sobretodo gris, que le dio las buenas tardes al padre por el apellido y no le dijo nada a Tomás, y detrás de él tres hombres con zapatos de ciudad, de una limpieza ofensiva para ese muelle. Anselmo les miró los zapatos y tardó en soltar la amarra. La lancha, que estaba hecha para leña y corderos, llevó esa noche un cajón largo con flejes y un chico de dieciséis años que contaba.
+El otro era joven y se sentó junto al cajón largo, con una mano sobre los flejes. Subió también un hombre de civil, de sombrero, que saludó al padre por el apellido. Detrás de él subieron tres hombres con zapatos de ciudad. Anselmo les miró los zapatos y tardó en soltar la amarra. La lancha, hecha para leña y corderos, llevó esa noche a un chico de dieciséis años que contaba.
 
-Zarparon con el sol recién ido detrás de la cordillera. Al salir del abrigo de la isla el viento del oeste les dio de frente, una ola corta que levantaba la proa y la dejaba caer, y la espuma venía helada por encima de la borda. El alemán viejo vomitó sobre el agua y se limpió la boca con un pañuelo planchado.
+Salieron del abrigo de la isla con la última luz y encontraron el lago picado. El alemán viejo vomitó sobre el agua y se limpió la boca con un pañuelo planchado.
 
 —¿Y? —preguntó el padre.
 

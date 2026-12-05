@@ -10,7 +10,7 @@ Pedro lo leyó con sal en las cejas. Desde que se había retirado nadaba en la e
 
 La administradora tenía el aviso en una carpeta de plástico y otra copia en la pantalla, vuelta hacia él.
 
-—Es el segundo, don Pedro. El primero salió en marzo.
+—Es el segundo. El primero salió en marzo.
 
 —Me llegó. Le traigo la mitad el lunes y el resto con el retiro.
 
@@ -24,11 +24,11 @@ En febrero un decreto había disuelto la obra social militar, y desde entonces P
 
 —El retiro de abril lo cobro el 30 —dijo.
 
-—Entonces tráigame una garantía. Yo le doy plazo hasta el 30 y lo hablo con la Dirección. Sin garantía, no tengo nada que llevarles.
+—Entonces tráigame una garantía. Con la garantía le doy plazo hasta el 30 y lo hablo con la Dirección.
 
 —¿Qué consideran garantía?
 
-—Un codeudor. Un recibo de sueldo de un familiar. Un inmueble.
+—Un recibo de sueldo de un familiar. Un inmueble.
 
 Pedro pensó en el recibo de sueldo de Malena y lo descartó.
 
@@ -40,7 +40,7 @@ La administradora anotó la dirección y nada más.
 
 —Lo tengo.
 
-Lo tenía en la guantera desde el día de la internación. Firmó el compromiso de pago con el poder abrochado atrás. La casa del Puerto quedó escrita en la segunda hoja, debajo de la palabra «Garantía», con el número de la calle mal puesto. Pedro lo corrigió con la birome de ella y salió.
+Lo tenía en la guantera desde el día de la internación. Firmó el compromiso de pago con el poder abrochado atrás. La casa del Puerto quedó escrita en la segunda hoja, debajo de la palabra «Garantía».
 
 En el pasillo lo esperaba Rosa, frente a la puerta de la pieza de su padre, con el cuaderno de tapa azul contra el pecho y la birome verde enganchada en la tapa.
 
@@ -98,9 +98,7 @@ Malena lo siguió con las bolsas de consorcio y la nota.
 
 —La investigadora a cargo no quiso hacer declaraciones. La llamé el viernes y me cortó.
 
-—Los platos de abajo no. Esos se los lleva el que compre.
-
-Llenaron las bolsas de la cocina. Malena sacó de la alacena la olla del caldo de la abuela y la puso en el piso, aparte. Pedro la dejó donde estaba.
+Llenaron las bolsas de la cocina. Malena sacó de la alacena la olla del caldo de la abuela y la puso en el piso, aparte.
 
 —¿La radio de la abuela también la tirás?
 
@@ -150,7 +148,7 @@ Pedro subió a terminar arriba, donde ella no lo siguiera. La escalera era angos
 
 La conocía. Su padre la bajaba una vez por año y la volvía a subir sin abrirla delante de nadie.
 
-Pedro hizo saltar con el pulgar la tapa, dura de óxido. Arriba había un atado de papeles de servicio con piolín, y entre ellos el lomo de un manual. Lo dejó atado y lo apoyó en el piso. Debajo estaba la foto de su madre a los veinte, en el muelle, con el pelo atado y los ojos chicos por el sol. Había un pañuelo anudado y, en el fondo, un papel de libreta, gastado en los dobleces hasta casi partirse.
+Pedro hizo saltar con el pulgar la tapa, dura de óxido. Primero venía un atado de papeles de servicio con piolín, y entre ellos el lomo de un manual. Lo dejó atado y lo apoyó en el piso. Debajo estaba la foto de su madre a los veinte, en el muelle, con el pelo atado y los ojos chicos por el sol. Había un pañuelo anudado y, en el fondo, un papel de libreta, gastado en los dobleces hasta casi partirse.
 
 —Es la abuela —dijo Malena desde la puerta.
 
@@ -168,11 +166,11 @@ Malena se había acercado y leía por encima del hombro de Pedro.
 
 —Pedro. Mirá la firma.
 
-Abajo, a la derecha, una firma de oficial y la aclaración con la misma letra: «A. Zubiría, C.C.».
+Abajo firmaba un oficial, con la misma letra que había escrito el recibo: «A. Zubiría, C.C.».
 
 —Zubiría —dijo Malena—. Ese es mi Zubiría.
 
-La otra firma, abajo a la izquierda, la del testigo, era la de su padre. La reconocía aunque nunca la había visto tan joven: torcida, cayéndose hacia la derecha, con la jota más larga que el resto. Debajo, con la letra apretada del oficial, estaba la aclaración: «Mro. Javier Freire».
+La otra firma era la de su padre, de testigo. Pedro la reconoció aunque nunca la había visto tan joven: torcida, cayéndose hacia la derecha, con la jota más larga que el resto. Debajo, con la letra apretada del oficial, decía «Mro. Javier Freire».
 
 Pedro leyó lo que faltaba: el número del submarino, el nombre del suboficial. De su padre constaba una sola cosa, que había estado ahí, mirando.
 
@@ -198,11 +196,11 @@ Malena guardó la regla y, en la puerta del cuarto, apagó el teléfono.
 
 Pedro metió el papel en la campera, bajó a la cocina con la lata y la puso sobre la mesada, debajo del reloj de su madre.
 
-La casa estaba helada. Desató el pañuelo sobre la palma. El nudo estaba duro y lo tuvo que aflojar con la uña. Adentro había una astilla gris oscura, mate, del largo de un dedo.
+La casa estaba helada. Desató el pañuelo sobre la palma. Adentro había una astilla gris oscura, mate, del largo de un dedo.
 
 Estaba tibia. Lo sintió a través de la tela.
 
-Para la merienda de Los Tilos le quedaba poco. Miró el reloj de su madre: el minutero estaba encima de una raya. Agarró la astilla con la mano desnuda. Era liviana para su tamaño y no tenía filo en ningún lado. La miró de cerca, buscándole una marca de herramienta. La dejó en el pañuelo.
+Miró la hora en el reloj de su madre, para llegar a la merienda de Los Tilos: el minutero estaba encima de una raya. Agarró la astilla con la mano desnuda, la miró de cerca y la dejó en el pañuelo.
 
 El minutero estaba una raya más adelante.
 
@@ -218,7 +216,7 @@ Javier no contestó. Seguía mirando por encima del hombro de Pedro, hacia donde
 
 Rosa levantó la vista del cuaderno y lo miró a él.
 
-Pedro puso la lata sobre la mesa de plástico, sacó la tapa y la apoyó al lado, dada vuelta. Desató el pañuelo encima de la tapa. La astilla quedó a la vista, gris sobre el blanco gastado de la tela.
+Pedro puso la lata sobre la mesa de plástico, le sacó la tapa y desató el pañuelo. La astilla quedó a la vista.
 
 —¿Qué es esto, papá?
 
@@ -284,14 +282,14 @@ La luz del teléfono, desde el piso, lo alumbró de abajo: la cara ancha, el pel
 
 —Disculpe, capitán.
 
-El hombre salió al trote por el patio. Pedro se levantó y lo siguió en medias por el pasto helado. Llegó al fondo a tiempo de ver una sombra pasar por arriba de la medianera. Del otro lado, en la cortada, se cerró sin golpe la puerta de un auto. Lo oyó alejarse hasta la esquina y doblar.
+El hombre salió al trote por el patio. Pedro se levantó y lo siguió en medias por el pasto helado y llegó al fondo a tiempo de ver una sombra pasar por arriba de la medianera. Del otro lado, en la cortada, oyó cerrarse la puerta de un auto y enseguida el motor que se alejaba.
 
-Volvió con la palma derecha despellejada y el hombro que no le dejaba levantar el brazo. Recogió el teléfono del piso y alumbró la cerradura del patio. El cilindro estaba entero, sin una marca, y la lengüeta entraba y salía. El hombre había abierto con llave.
+Volvió con la palma derecha despellejada y el hombro que no le dejaba levantar el brazo. Recogió el teléfono y alumbró la cerradura del patio. El cilindro estaba entero, sin una marca. El hombre había abierto con llave.
 
 Subió. La puerta del ropero estaba abierta, y el estante de arriba seguía vacío desde la mañana. El pañuelo con su nudo y el recibo seguían en la campera.
 
 Nadie de la Armada se había acordado de esa lata en ochenta años. Se acordaban ahora, con la casa a punto de venderse. ¿Quién sabía que la vendía? La administradora. La inmobiliaria. Malena.
 
-La guardia de la Base estaba entre los favoritos del teléfono, debajo de Malena. Pensó en cómo sonaría el parte leído en la guardia. Guardó el teléfono. Lo volvió a sacar y, parado frente al ropero vacío, abrió *La Sonda*. La nota de su hija estaba arriba de todo. Bajó hasta el párrafo de la investigadora.
+Tenía el número de la guardia de la Base en el teléfono. Pensó en cómo sonaría el parte leído en la guardia. Dejó el número sin marcar y abrió *La Sonda*. En la nota de su hija bajó hasta el párrafo de la investigadora.
 
 Se llamaba Lucía Etchart.
