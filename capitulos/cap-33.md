@@ -50,7 +50,7 @@ Nadia, Gastón, Dekker y Facundo habían llegado a la orilla con las mantas. La 
 
 —¿Y cuánto queda ausente el que suelta? —preguntó Nadia.
 
-—Una hora y cuarenta. El patrón es el de mayo: un kilo, un minuto, veinticinco. El casco pesa mil veces más, y eso cobra diez veces más; pero calculo que con la mano en el casco todo cobra la décima parte. Queda igual: una tonelada, un minuto, veinticinco. Despierto, menos; cuento diez, por las dudas. Diez minutos de mano, una hora y cuarenta. La primera que vuelve la confirma.
+—Cuento lo peor que sé. El patrón es el de mayo: un kilo, un minuto, veinticinco. El casco pesa mil veces más, y eso cobra diez veces más; pero con la mano en el casco todo cobra la décima parte. Queda igual: una tonelada, un minuto, veinticinco. Diez minutos de mano, unas cuatro horas. Despierto, menos; cuánto, lo dice el primero que vuelva.
 
 —Todo ese tiempo mojados hasta la cintura, acostados en la nieve, sin temblar —dijo Nadia, agachada sobre la mochila, y sacó bolsas de suero—. Dijimos que nadie tocaba.
 
@@ -130,7 +130,11 @@ Nadia le tenía la muñeca entre dos dedos. Detrás de ella, una bolsa de suero 
 
 Lucía sacó la mano de la manta y la estiró hacia Gastón.
 
-Gastón se arrodilló del otro lado del fuego y le puso la planilla delante de la cara, porque ella no podía cerrar los dedos sobre el papel. —Las doce y catorce —dijo—. Te fuiste lo que dijiste.
+Gastón se arrodilló del otro lado del fuego y le puso la planilla delante de la cara, porque ella no podía cerrar los dedos sobre el papel. —Las doce y catorce —dijo—. Una hora cuarenta. Menos de la mitad de lo que dijiste.
+
+—Despertó —dijo Lucía.
+
+—Igual nadie entra dos veces —dijo Nadia.
 
 La letra de Gastón llenaba la hoja desde el último renglón de ella. Era chica y derecha, con la hora de cada entrada, a veces hasta el segundo. Al lado de su nombre, en la columna de la derecha, estaba lo que había tardado en volver. En los renglones de abajo, la columna seguía en blanco. Su entrada y su salida estaban en esa letra: «22.24 L. E. entra. P. F. sale» y «22.34.20 L. E. sale. O. D. entra».
 
@@ -170,7 +174,7 @@ Los demás que habían vuelto contaban otra cosa, todos la misma: una chica sin 
 
 Se echó la manta sobre los hombros. Las rodillas tardaron en sostenerla. Desde una piedra dentro del radio, de espaldas al casco y con la planilla sobre las piernas, volvió a dar los turnos en voz alta. Uno por uno, hasta que cada uno le contestó. Escribió la hora de un cambio y se le fue lo que venía después. Cuando volvió a la hoja, la de Cosquín le estaba diciendo algo desde el fuego, y por cómo lo decía ya se lo había dicho antes.
 
-Un empujón al que sostenía alcanzaba para cortarle el pedido, y nadie lo había dado. Malena seguía filmando desde el borde del bosque. Contra el tambor, el americano había tirado a un cable, y un cable cortado pasaba por accidente de obra; un peregrino golpeado delante de ese teléfono, no. A Wade Meridian le convenía esperar: si el relevo se rompía solo antes del alba, el casco volvía al agua, al lado de sus lanchas. Los custodios también esperaban, con las armas bajas, al frío.
+Un empujón al que sostenía alcanzaba para cortarle el pedido, y nadie lo había dado. Malena seguía filmando desde el borde del bosque. A Wade Meridian le convenía esperar: si el relevo se rompía solo antes del alba, el casco volvía al agua, al lado de sus lanchas. Los custodios también esperaban, con las armas bajas, al frío.
 
 Las dos lanchas blancas habían varado de proa en el canto rodado. Caroline bajó, con el americano detrás, y en la orilla se sacó el guante de la mano derecha. Entró al lago hasta la cintura con el abrigo puesto y apoyó la palma desnuda en el casco, del otro lado del peregrino de barba que tenía el turno. —*I’m taking it* —dijo.
 

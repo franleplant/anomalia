@@ -52,7 +52,7 @@ Gastón le había devuelto a Lucía el cronómetro, y ella lo llevaba en el puñ
 
 —Las piedras las tiene él, y algunas las ve solo él —dijo—. Si saca la mano, les caen encima a los que cargan.
 
-—¡Dos por viaje! —gritó Lucía—. ¡Dos y uno que sostenga!
+—¡Dos por viaje! —gritó Lucía—. ¡Y uno que los sostenga en la lancha!
 
 Los tres viejos estaban en la orilla, con los fusiles. Uno miró la piedra que tenía encima. Se metieron al agua al pie de la tierra caída, con las armas en alto, y vadearon hacia la otra playa, lejos de la lancha.
 
