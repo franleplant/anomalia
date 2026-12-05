@@ -1,0 +1,19 @@
+# cap-10 v19 · cambios (segunda vuelta, fluidez)
+
+Base: copia del canónico. Lectura: `informes/refinado/fluidez-cap-10.md`. Palabras: 2143 → 1889 (wc). Anclas del ledger: las dieciocho siguen en página, letra por letra.
+
+## Cambios
+1. **Llamada a Pedro** (ítem 1, apagado). Fuera la segunda y tercera mención de «veinticuatro», «Y a mí él me», la góndola y las dos horas del reloj, que el lector acaba de ver. Quedan «Veinticuatro minutos», «Él también», quién es («El de los guantes. Se sacó uno y me agarró»), «La chica nos miró a los dos» como antecedente de «Él vio la misma» (ancla), y el «¿Está sola?» de Pedro. «¿Quién es él?» pasa a «¿Quién?».
+2. **Servilletas de Gastón** (ítem 2, trabado). Fuera los dos incisos sobre Facundo y la estación armada y desarmada (ya la cuenta Facundo en cap-08). El parlamento va directo a la figura en la heladera; el ancla de P-508 queda letra por letra y el corte de Lucía («A ver. La Anomalía.») intacto.
+3. **Llegada del comisario** (ítem 3, procedimiento). Fuera la escarcha, la hora de salida, Melipal (lo dice la escena siguiente), la valija del perito y el recorrido de la orden por la fiscalía. Quedan la cita a las nueve, el juez federal y la denuncia de la CNEA. La fiscalía entra por Kreimer y por el depósito judicial.
+4. **Detector y secuestro** (ítem 4, procedimiento). Fuera el desecador y la mesa, la caja de cartón, «del 2009 al año pasado» y la consulta telefónica. Quedan el detector a la altura del bolsillo con fondo normal, los cuadernos menos el de este año (en la cabaña), el depósito judicial (P-139) y la fórmula del acta (P-101).
+5. **La Anomalía en servilletas** (ítem 5, trabado). Fuera el borde convenido y la deriva al oeste (veinte kilómetros por año ya está en cap-03, grep en `manuscrito/anomalia.md`), y la oración del narrador que adelantaba Mar del Plata contra Bariloche. Quedan el dibujo, «Cuanto más adentro, más hondo», la segunda mancha con su ancla (P-035), la relación campo más débil, más honda, y la comparación en el diálogo.
+6. **Mañana del sábado** (ítem 6, estira). Fuera el té, el reproche de los mensajes y «desde la góndola hasta la llave». Quedan la cama y la silla con la puerta abierta, el guante en la bolsa del pan y el relato en una frase («y se lo contó»), para llegar a la muñeca. Las dos réplicas seguidas de Lucía van en un solo párrafo.
+7. **Supermercado** (ítem 7, estira). Fuera la orientación del auto, «donde siempre había lugar» y las bolsas metidas sin orden. Quedan los guantes que pierde de vista, el reloj de la entrada, el paredón y el hombre de la cabina. Las dos bolsas que faltan siguen (las usa «con dos bolsas todavía en el carrito»). «No estaban» pasa a «y no los vio».
+8. **La llave** (ítem 8, estira). Fuera la llave que se cae, la búsqueda en la alfombra y el hombre del carrito. Quedan un intento fallido y la bocina, para que «La llave entró a la primera» conserve su efecto.
+9. **Papel del padre** (ítem 9, procedimiento). Las tres restas pasan a «Unas dos horas y media cada vez»; fuera «renglón por renglón» y «en la otra punta del país». Quedan el papel con sus horarios, «en Constituyentes, la mitad», Constituyentes en Buenos Aires y el ancla de P-171.
+10. **Resolución y defensora** (ítem 10, estira). Fuera la defensoría llamada desde la escalera como acto aparte. Quedan la suspensión, el concurso en suspenso, la firma de las ocho y cuarto, la ironía de Lucía sobre la gerencia (la única del capítulo) y la indicación de la defensora.
+11. **Salida** (ítem 11, estira). Fuera el humo del auto y la vuelta por la trompa. Quedan el motor que la corta («hasta que la cortó el motor»), «Usted maneja» y el guante en la bolsa del pan (P-079). Última oración: «y rodeó el auto hacia la puerta del acompañante».
+
+## Lo que no atendí
+- Nada sin atender. No toqué el forcejeo ni la visión del estacionamiento, ni la escena de Kreimer en el laboratorio: avanzan y llevan anclas.
