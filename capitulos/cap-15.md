@@ -154,7 +154,7 @@ Le sacó una foto a la carta y otra al sobre, con el remitente para arriba, y se
 
 Cortó. Dejó la carta en la otra punta de la mesa larga, lejos de la planilla.
 
-A las dos de la mañana estaba en la cocina, con la manta en los hombros. Afuera, los vidrios de la camioneta se habían puesto blancos. En el correo seguían las fotos de las once hojas del manuscrito alemán. Se las había mandado a su propio correo en abril, y la letra seguía sin dejarse leer. Más abajo había un mensaje del miércoles, de una Nadia Acosta, desde Rosario, con un video adjunto.
+A las dos de la mañana estaba en la cocina, con la manta en los hombros. Afuera, los vidrios de la camioneta se habían puesto blancos. En el correo seguían las fotos de las once hojas del manuscrito alemán. Se las había mandado a su propio correo en abril, y la letra seguía sin dejarse leer. No las había mandado a traducir: no quería ser la que rehabilitaba el fraude de la fusión en Huemul. Más abajo había un mensaje del miércoles, de una Nadia Acosta, desde Rosario, con un video adjunto.
 
 > Doctora, perdone que le escriba así.
 

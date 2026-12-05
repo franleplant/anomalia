@@ -44,9 +44,9 @@ Lucía colgó el péndulo de un kilo de la puerta trasera levantada y lo hizo ha
 
 Pedro buscó dónde se habría parado su padre, de centinela. Servía cualquier lado. Arriba, la *pick-up* no se movió en todo el rato.
 
-Lucía volvió con un parpadeo largo y buscó el teléfono en el techo del auto. —Diecinueve minutos y diez segundos —dijo—. Un minuto de contacto, como en la cocina, y por el campo magnético de acá esperaba veintiuno y medio de ausencia.
+Lucía volvió con un parpadeo largo y buscó el teléfono en el techo del auto. —Diecinueve minutos y diez segundos —dijo—. Un minuto con el kilo, como en Mar del Plata, y por el campo magnético de acá esperaba veintiuno y medio de ausencia.
 
-Abrió la planilla sobre el capó y anotó los dos números. —En la cocina sobraba un minuto y medio —dijo—; acá, más de dos.
+Abrió la planilla sobre el capó y anotó los dos números. —En Mar del Plata sobraba un minuto y medio —dijo—; acá, más de dos.
 
 Debajo escribió «¿más mar, más resto?» y levantó la vista hacia el agua que se iba. —¿Fue acá?
 

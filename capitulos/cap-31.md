@@ -188,17 +188,13 @@ Gastón se quedó en el Brazo con la estación y le prestó el auto a Lucía. A 
 
 —¿Las tiene en el teléfono? Las once hojas manuscritas del lote Huemul. Si alguien tuvo eso dos años en un laboratorio, ¿no lo habrá anotado?
 
-Lucía le pasó el teléfono. En tres meses no había mandado a traducir once hojas para no ser la que rehabilitaba el fraude de la fusión en Huemul. Dekker abrió la primera foto. Era la letra alemana de antes, apretada y en punta, con las palabras técnicas en letra latina.
+Lucía le pasó el teléfono. Dekker abrió la primera foto. Era la letra alemana de antes, apretada y en punta, con las palabras técnicas en letra latina.
 
 —La bola de acero queda en el aire mientras tengo la mano apoyada en Z —leyó Dekker.
 
 —¿Quién tiene la mano?
 
 —El que escribe. Dice «mi laboratorio», «mi llave». Es Richter, el doctor de la isla. —Buscó en el protocolo de Pfister una página marcada y la abrió al lado del teléfono—. *Objekt Z*. En Silesia también llamaban Z al casco.
-
-Lucía puso la planilla del péndulo del otro lado.
-
-—Siga.
 
 —Junto al cajón, los contadores de radiación se callan. Cuando me aparto, vuelven a contar. —Dekker abrió la foto siguiente—. Acá hay dos horas al margen, una arriba de la otra, y entre las dos falta la tarde. Richter no se acuerda de esa tarde, y los dos relojes la cuentan igual.
 

@@ -142,7 +142,7 @@ Lucía acercó la silla. Malena leyó en voz alta:
 
 —Llame. Atiendo cuando puedo.
 
-—¿Y el recibo de San Antonio Este, el que firmaste de testigo, ahora sí? —le dijo a su padre.
+—¿Y el recibo de San Antonio Este, el que firmó el abuelo de testigo, ahora sí? —le dijo a su padre.
 
 —No.
 
