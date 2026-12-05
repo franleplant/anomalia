@@ -6,4 +6,4 @@ __pycache__/
 .claude/worktrees/
 audiolibro/
 audiolibro-qwen/
-audiolibro-qwen-v9/
+audiolibro-qwen-v*/
