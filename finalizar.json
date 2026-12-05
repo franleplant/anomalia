@@ -1095,6 +1095,9 @@
     "vuelta7_pulido": {
       "estado": "hecho 2026-12-05: MENORES de libro-entero-v8 (GRAVES: 0, listo para leer de corrido); manuscrito-v9"
     },
-    "relectura": "hecho: libro-entero-v5 (4) → v6 (3) → v7 (2) → v8 (0 GRAVES)"
+    "relectura": "hecho: libro-entero-v5 (4) → v6 (3) → v7 (2) → v8 (0 GRAVES)",
+    "vuelta8_tijera": {
+      "estado": "hecho 2026-12-05: cortes de glosas tras lecturas 1M de v9 (thriller 8 PASA; FLUIDEZ 8 AVANCE 7); 24 capítulos; manuscrito-v10"
+    }
   }
 }
