@@ -470,7 +470,7 @@ El primer espectro de la inclusión dio litio, mucho para una roca y con una pro
 
 El estudiante volvió a su silicio. Lucía limpió la inclusión con el haz hasta comerse lo que había dejado el pulido, y la volvió a medir. El litio no estaba. Debajo de la contaminación, la piedra tenía iridio.
 
-Lanzó un perfil en profundidad: el haz iba a ir comiendo la inclusión y midiendo el iridio a cada profundidad. Iba a tardar. Apoyó la lapicera en el cuaderno abierto para anotar el cráter. La lapicera tembló sobre el papel.
+Lanzó un perfil en profundidad, que iba a tardar. Apoyó la lapicera en el cuaderno abierto para anotar el cráter. La lapicera tembló sobre el papel.
 
 Por un segundo creyó que era su mano. A su padre el temblor le había empezado así, encima de un cuaderno, el año en que ella cumplió dieciséis. Se miró la mano. Estaba quieta, a dos centímetros de la lapicera.
 
@@ -1484,7 +1484,7 @@ Lucía buscó en el poco alemán que tenía, el de los manuales viejos.
 
 Él no contestó a eso.
 
-—La quiero en la misma corrida que S-114, la muestra del lote que ya medí tres veces, para ver si las dos dan la misma proporción de iridio —dijo Lucía, y se sacó los guantes y los juntó en una bola—. El domingo 3 a la noche, ya con la bomba de vacío. La pidieron el miércoles a la mañana, por un ruido en el rodamiento. La mandaron a mantenimiento y vuelve el sábado 2. Y delante de alguien.
+—La quiero en la misma corrida que S-114, la muestra del lote que ya medí tres veces, para ver si las dos dan la misma proporción de iridio —dijo Lucía, y se sacó los guantes y los juntó en una bola—. El domingo 3 a la noche, por la bomba de vacío. La pidieron el miércoles a la mañana, por un ruido en el rodamiento. La mandaron a mantenimiento y vuelve el sábado 2. Y delante de alguien.
 
 —¿De quién?
 
@@ -6582,7 +6582,7 @@ Facundo juntó las migas de la tabla y fue a tirarlas en la pileta, a oscuras, a
 
 Facundo freía huevos en la plancha. Pedro había dejado la ventana cuando aclaró y estaba en su silla con otra taza.
 
-Quedaba una entrada en la última hoja, la del canto quemado, y Dekker la dejó para después. La anterior era de la misma noche de la costa, escrita en el bote, antes de bajar. Hablaba de un muchacho argentino con un farol, metido en el agua.
+Quedaba una entrada en la última hoja, la del canto quemado, y Dekker la dejó para después. La anterior era de la misma noche de la costa, escrita en el bote, antes de que Dalldorf bajara. Hablaba de un muchacho argentino con un farol, metido en el agua.
 
 Lucía copió la traducción de Dekker en una hoja limpia y al margen puso «J. F.». Dio la vuelta a la mesa y dejó la hoja al lado de la taza de Pedro, con la constancia de 1997 debajo, asomada un dedo.
 
@@ -6646,7 +6646,7 @@ Cerró la mano sobre la página. Del otro lado de la mesa, Gastón pasaba con la
 
 —Del lado bueno, si no le molesta.
 
-Malena, la hija de Pedro, el marino, bajó el teléfono y dejó la grabación andando. Tomás le mostró el brazo derecho, el del suero, con el moretón violeta alrededor de la cinta, y volvió la cara hacia el otro lado. La otra cama de la habitación estaba vacía, con el colchón forrado en plástico. Era jueves y feriado. Se subió la frazada hasta el pecho y le estiró las arrugas, como si recibiera visita.
+Malena bajó el teléfono y dejó la grabación andando. Tomás le mostró el brazo derecho, el del suero, con el moretón violeta alrededor de la cinta, y volvió la cara hacia el otro lado. La otra cama de la habitación estaba vacía, con el colchón forrado en plástico. Era jueves y feriado. Se subió la frazada hasta el pecho y le estiró las arrugas, como si recibiera visita.
 
 —Lo estoy grabando, eh —dijo Malena.
 
@@ -6960,7 +6960,7 @@ Le contó lo que Javier había firmado en 1945, a los dieciocho, sin leerlo: un 
 
 Le estiró el teléfono con el audio de Tomás. Ella lo oyó entero y se lo devolvió.
 
-—Ese no está escrito —dijo—. El que está escrito es el del Brazo. La orden de clausura me la dieron el martes para escanear. Dice que, si el objeto queda a la vista de alguien de afuera, se aplica el procedimiento de 1953: tres cargas explosivas en la galería. Qué queda abajo no lo dice. Eso lo decide el que la ejecuta, y no voy a ser yo.
+—Ese no está escrito —dijo—. El que está escrito es el del Brazo. La orden de clausura me la dieron el martes para escanear. Dice que, si no pueden ocultar el objeto a los de afuera, se aplica el procedimiento de 1953: tres cargas explosivas en la galería. Qué queda abajo no lo dice. Eso lo decide el que la ejecuta, y no voy a ser yo.
 
 Pedro le mostró la foto del croquis que había sacado en junio. En la pantalla se adivinaban el túnel en la ladera, la cámara a la altura del lago y la playa al pie; el resto era una mancha.
 
@@ -7054,7 +7054,7 @@ Rosa entró con la bandeja y dijo algo en guaraní, para ella sola, mirando a la
 
 —Le leo, nada más.
 
-Pedro desdobló la hoja. Era la traducción a mano que Lucía le había dejado: la entrada que el navegante escribió en el bote antes del desembarco de 1945, la del muchacho del farol que esperaba metido en el agua. Se paró al lado de la silla y leyó en castellano, frase por frase, con un silencio entre una y otra para que el viejo llegara.
+Pedro desdobló la hoja. Era la traducción a mano que Lucía le había dejado: la entrada que el navegante escribió en el bote antes de bajar él mismo, la del muchacho del farol que esperaba metido en el agua. Se paró al lado de la silla y leyó en castellano, frase por frase, con un silencio entre una y otra para que el viejo llegara.
 
 La leyó dos veces y empezó una tercera. El caldo se enfrió en el plato sin que Javier lo tocara, y la tarde se fue en eso.
 
@@ -7236,7 +7236,7 @@ Primero dudó del cronómetro. La repetición la dejó para la tarde.
 
 La fila de mayo era de la cabaña, pero el kilo, el minuto y la ciudad eran los mismos, y la astilla ahora le cobraba menos. En el margen escribió: «cobra menos cuanto más se la usa».
 
-El renglón de la galería decía «2 h / 5 h. ¿÷10? ¿menos despierto?». Había partido de las veinte horas que la ronda de Capilla habría costado en el Brazo y las había dividido por diez, como si el núcleo estuviera tan despierto como la piedra de Capilla, que tocaban cada semana. Ahora sospechaba que al núcleo lo tocaban mucho menos: estaba menos despierto y dividía menos. Tachó el diez y puso un cuatro. Veinte dividido cuatro daba las cinco horas que había pagado. El cuatro no lo había medido: lo sacaba de esas cinco horas. A la columna de la derecha le puso título con birome: «Cuánto aguanta una mano».
+El renglón de la galería decía «2 h / 5 h. ¿÷10? ¿menos despierto?». Había partido de las veinte horas que la ronda de Capilla habría costado en el Brazo y las había dividido por diez, como si el núcleo estuviera tan despierto como la piedra de Capilla, que tocaban cada semana. Ahora sospechaba que al núcleo lo tocaban mucho menos: estaba menos despierto y dividía menos. Tachó el diez y no puso otro número. Para saber cuánto menos dividía tenía solo esas cinco horas, y eran de una sola mano. A la columna de la derecha le puso título con birome: «Cuánto aguanta una mano».
 
 De la carpeta gris sacó el sobre de S-114, la roca con la inclusión de iridio. La letra de su padre estaba ahí, a lápiz: «11/97. Ir: 0,62? no cierra. R. E.». Debajo, con el mismo lápiz, escribió: «7/26. 0,62: inclusión + roca de alrededor. Inclusión sola: 0,731. Cierra. L. E.». Su padre había medido la proporción de los dos isótopos de iridio con la roca de alrededor pegada, y la roca le diluía el exceso.
 
@@ -7928,8 +7928,6 @@ Lucía le pasó el teléfono. Dekker abrió la primera foto. Era la letra aleman
 
 —Junto al cajón, los contadores de radiación se callan. Cuando me aparto, vuelven a contar. —Dekker abrió la foto siguiente—. Acá hay dos horas al margen, una arriba de la otra, y entre las dos falta la tarde. Richter no se acuerda de esa tarde, y los dos relojes la cuentan igual.
 
-Lucía arrimó la planilla al teléfono, hasta que el borde del papel tocó la pantalla.
-
 —Pfister escribe *Aufhebung der Trägheit* —dijo Dekker—. Anulación de la inercia. Con esa palabra la empresa compró el proyecto. —Pasó de foto—. Y Richter, en la hoja once: Z nunca empujó nada.
 
 —Aquieta lo que uno tiene presente —dijo Lucía—. Lo que ve, lo que oye, lo que toca. Nada más.
@@ -7964,7 +7962,7 @@ Lucía rayó con el lápiz la franja de playa que quedaba debajo de la ladera, d
 
 —¿Y lo que rueda? —dijo Facundo—. Se te cae una bolsa de papas y no se quedan donde cayó.
 
-—Las piedras sueltas pueden llegar a los costados, con la franja vacía y todo. Lo que vuela la ladera son las cargas, y las cargas son para cuando el casco quede a la vista. Olaciregui va a estar acá abajo, dando órdenes, con trescientas personas y una cámara enfrente. Él es el seguro.
+—Las piedras sueltas pueden llegar a los costados, con la franja vacía y todo. Lo que vuela la ladera son las cargas, y las cargas son para si no pueden hundir el casco. Olaciregui va a estar acá abajo, dando órdenes, con trescientas personas y una cámara enfrente. Él es el seguro.
 
 —¿Y si no? —dijo Nadia.
 
@@ -8312,7 +8310,7 @@ Nadia, Gastón, Dekker y Facundo habían llegado a la orilla con las mantas. La 
 
 —¿Y cuánto queda ausente el que suelta? —preguntó Nadia.
 
-—Una hora y cuarenta. El patrón es el de mayo: un kilo, un minuto, veinticinco. El casco pesa mil veces más, y eso cobra diez veces más; pero calculo que con la mano en el casco todo cobra la décima parte. Queda igual: una tonelada, un minuto, veinticinco. Despierto, menos; cuento diez, por las dudas. Diez minutos de mano, una hora y cuarenta. La primera que vuelve la confirma.
+—Cuento lo peor que sé. El patrón es el de mayo: un kilo, un minuto, veinticinco. El casco pesa mil veces más, y eso cobra diez veces más; pero con la mano en el casco todo cobra la décima parte. Queda igual: una tonelada, un minuto, veinticinco. Diez minutos de mano, unas cuatro horas. Despierto, menos; cuánto, lo dice el primero que vuelva.
 
 —Todo ese tiempo mojados hasta la cintura, acostados en la nieve, sin temblar —dijo Nadia, agachada sobre la mochila, y sacó bolsas de suero—. Dijimos que nadie tocaba.
 
@@ -8392,7 +8390,11 @@ Nadia le tenía la muñeca entre dos dedos. Detrás de ella, una bolsa de suero 
 
 Lucía sacó la mano de la manta y la estiró hacia Gastón.
 
-Gastón se arrodilló del otro lado del fuego y le puso la planilla delante de la cara, porque ella no podía cerrar los dedos sobre el papel. —Las doce y catorce —dijo—. Te fuiste lo que dijiste.
+Gastón se arrodilló del otro lado del fuego y le puso la planilla delante de la cara, porque ella no podía cerrar los dedos sobre el papel. —Las doce y catorce —dijo—. Una hora cuarenta. Menos de la mitad de lo que dijiste.
+
+—Despertó —dijo Lucía.
+
+—Igual nadie entra dos veces —dijo Nadia.
 
 La letra de Gastón llenaba la hoja desde el último renglón de ella. Era chica y derecha, con la hora de cada entrada, a veces hasta el segundo. Al lado de su nombre, en la columna de la derecha, estaba lo que había tardado en volver. En los renglones de abajo, la columna seguía en blanco. Su entrada y su salida estaban en esa letra: «22.24 L. E. entra. P. F. sale» y «22.34.20 L. E. sale. O. D. entra».
 
@@ -8432,7 +8434,7 @@ Los demás que habían vuelto contaban otra cosa, todos la misma: una chica sin 
 
 Se echó la manta sobre los hombros. Las rodillas tardaron en sostenerla. Desde una piedra dentro del radio, de espaldas al casco y con la planilla sobre las piernas, volvió a dar los turnos en voz alta. Uno por uno, hasta que cada uno le contestó. Escribió la hora de un cambio y se le fue lo que venía después. Cuando volvió a la hoja, la de Cosquín le estaba diciendo algo desde el fuego, y por cómo lo decía ya se lo había dicho antes.
 
-Un empujón al que sostenía alcanzaba para cortarle el pedido, y nadie lo había dado. Malena seguía filmando desde el borde del bosque. Contra el tambor, el americano había tirado a un cable, y un cable cortado pasaba por accidente de obra; un peregrino golpeado delante de ese teléfono, no. A Wade Meridian le convenía esperar: si el relevo se rompía solo antes del alba, el casco volvía al agua, al lado de sus lanchas. Los custodios también esperaban, con las armas bajas, al frío.
+Un empujón al que sostenía alcanzaba para cortarle el pedido, y nadie lo había dado. Malena seguía filmando desde el borde del bosque. A Wade Meridian le convenía esperar: si el relevo se rompía solo antes del alba, el casco volvía al agua, al lado de sus lanchas. Los custodios también esperaban, con las armas bajas, al frío.
 
 Las dos lanchas blancas habían varado de proa en el canto rodado. Caroline bajó, con el americano detrás, y en la orilla se sacó el guante de la mano derecha. Entró al lago hasta la cintura con el abrigo puesto y apoyó la palma desnuda en el casco, del otro lado del peregrino de barba que tenía el turno. —*I’m taking it* —dijo.
 
@@ -8578,7 +8580,7 @@ Gastón le había devuelto a Lucía el cronómetro, y ella lo llevaba en el puñ
 
 —Las piedras las tiene él, y algunas las ve solo él —dijo—. Si saca la mano, les caen encima a los que cargan.
 
-—¡Dos por viaje! —gritó Lucía—. ¡Dos y uno que sostenga!
+—¡Dos por viaje! —gritó Lucía—. ¡Y uno que los sostenga en la lancha!
 
 Los tres viejos estaban en la orilla, con los fusiles. Uno miró la piedra que tenía encima. Se metieron al agua al pie de la tierra caída, con las armas en alto, y vadearon hacia la otra playa, lejos de la lancha.
 
@@ -9096,11 +9098,11 @@ El teléfono de Malena estaba en el medio de la mesa, en altavoz, con Pedro del 
 
 —¿Inmóvil cuántos días? —dijo Nadia—. Al tercero ya no alcanza con suero.
 
-Lucía dio vuelta la resolución y escribió en el dorso. —En la cámara vi una noche de papá y la última del alemán que se murió ahí, y paré una gota: cinco horas, con el casco despierto. Cuento cinco por cada noche que se ve, y me sobra. Lo que pido son unas noventa noches: las primeras de papá, un mes de cuaderno; la tarde de la comisión; y la chica entera, que en el protocolo está meses: le pongo dos. Sola, semanas. Dormido del todo, como puede estar ahora, hasta cuatro veces eso: el cuatro que me dio la cámara. Me mata.
+Lucía dio vuelta la resolución y escribió en el dorso. —En la cámara vi una noche de papá y la última del alemán que se murió ahí, y paré una gota: cinco horas, con el casco despierto. Cuento cinco por cada noche que se ve, y me sobra. Lo que pido son meses de noches: las primeras de papá, la tarde de la comisión y la chica entera. Sola, con el casco despierto, semanas. Dormido, como puede estar ahora, más, y cuánto más no lo medí nunca. Me mata.
 
 —En Capilla éramos veinticuatro —dijo Nadia.
 
-—Y Ismael, que era el foco, pagó más o menos la séptima parte. Si con ciento ochenta se sostiene, a mí me tocan de tres a once días, y a cada uno de ellos, horas. Cuanto más lo miren antes, más cerca de tres.
+—Y Ismael, que era el foco, pagó más o menos la séptima parte. Si con ciento ochenta se sostiene, a mí me tocan días, y a cada uno de ellos, horas. Si sigue dormido, más de una semana. Cuanto más lo miren antes, menos.
 
 —¿Ciento ochenta de dónde?
 
@@ -9110,7 +9112,7 @@ Lucía dio vuelta la resolución y escribió en el dorso. —En la cámara vi un
 
 —Que vea a quién mueve. Por eso de frente, con la puerta abierta y la prensa afuera.
 
-Nadia agarró la resolución, leyó la cuenta del dorso y sacó de la mochila una hoja en blanco. Empezó una lista: veinte voluntarios, sonda, pañales de adulto, una ambulancia en la vereda. —Yo afuera de la cadena, con el suero. Acá nos dan una noche: a la mañana, el que siga ido va al hospital, con sonda, y yo con él, aunque sean los once. Y el que tiembla no entra. Y nadie lo toca hasta que los que lo miran vuelvan en menos de un minuto.
+Nadia agarró la resolución, leyó la cuenta del dorso y sacó de la mochila una hoja en blanco. Empezó una lista: veinte voluntarios, sonda, pañales de adulto, una ambulancia en la vereda. —Yo afuera de la cadena, con el suero. Acá nos dan una noche: a la mañana, el que siga ido va al hospital, con sonda, y yo con él, lo que dure. Y el que tiembla no entra. Y nadie lo toca hasta que los que lo miran vuelvan en menos de un minuto.
 
 —Doscientos platos —dijo Facundo—. Cocino en la vereda. Que sea público.
 
