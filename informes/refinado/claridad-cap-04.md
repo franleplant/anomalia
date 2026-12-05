@@ -1,0 +1,21 @@
+- AJUSTA · «El lunes a media mañana» · El capítulo anterior termina el miércoles 22 y al principio cuesta ubicar este lunes en la misma semana · Añadir la fecha en «El lunes 20, a media mañana».
+- AJUSTA · «El hombre había abierto con llave, y llave tenían él, Malena desde los veranos y la administración de Los Tilos» · «Él» puede remitir al intruso, que es el sujeto de la primera parte, y confunde la lista de quienes ya tenían llave · Poner «Pedro» en lugar de «él».
+- AJUSTA · «—Por eso vengo acá.» · Queda impreciso si Pedro responde a que el hombre es ajeno a la Base o a que los retirados reconocerían a quienes pasaron por ella · Precisar el motivo en la réplica con «Por eso les pregunto a ustedes, que conocieron a los de antes».
+- AJUSTA · «—Lo de Freire se vende, dicen.» · El cambio de tema deja en duda quién habla y si «lo de Freire» es la casa donde entró el intruso · Añadir «dijo uno de los retirados» y nombrar «la casa de los Freire».
+- AJUSTA · «Así le decían los viejos a la casa donde Pedro había servido en los noventa, con otro nombre en la puerta.» · «La casa» puede leerse como un edificio y demora entender que Basualdo acaba de vincular al intruso con el servicio de inteligencia naval donde trabajó Pedro · Poner «al servicio de inteligencia naval» en lugar de «a la casa».
+- AJUSTA · «La guardia podía esperar; el 30 de abril, no.» · La fecha queda suelta si el lector no retiene el aviso de Los Tilos y pierde el motivo inmediato para cerrar la venta · Añadir «vencía el plazo de Los Tilos».
+- AJUSTA · «la seña doblada para el que se echara atrás» · «Para el que» suena a que quien se arrepiente recibe el doble, aunque más adelante se aclara qué tendría que pagar Pedro · Precisar «si Pedro se echaba atrás, devolvía el doble de la seña».
+- AJUSTA · «Después preguntó si el señor Javier Freire estaba en condiciones.» · Queda abierto qué le está asegurando Pedro al escribano sobre su padre · Completar con «de entender la venta».
+- AJUSTA · «Ahora sumaba al padrino.» · En el capítulo 02 Malena ya le había dicho que llamó al padrino, y cuesta ver qué dato acaba de cambiar la cuenta de Pedro · Precisar «Ahora tenía la confirmación de que el padrino sabía de la venta».
+- AJUSTA · «Hay cosas que la casa paga sin que nadie firme nada.» · Entre la confitería del Centro Naval, Informaciones y la casa en venta, «la casa» deja impreciso a qué institución atribuye Olaciregui el pago · Nombrar a la institución en lugar de «la casa» y conservar la alusión al pago sin firmas.
+- AJUSTA · «—Ayer. Ya compraron la pintura.» · Después de la firma con el desarrollador, la seguridad de Pedro puede hacer pensar que hubo una segunda operación con la familia de Batán · Añadir «Sostuvo la historia que le había contado a su padre».
+- AJUSTA · «Su padre dormía en la pieza con la silla vuelta hacia la ventana» · La primera parte permite imaginarlo en la cama y la foto en la falda obliga a rehacer la imagen · Poner «dormía en la silla, vuelta hacia la ventana».
+- AJUSTA · «A media tarde, desde el estacionamiento, llamó al Centro. La física le cortó cuando él dijo que lo otro no era para el teléfono.» · Puede leerse como un segundo intento porque el capítulo anterior ya mostró la llamada desde el lado de Lucía · Repetir el detalle que la identifica en el capítulo 03 con «llamó al Centro por el papel de Zubiría».
+- AJUSTA · «Era el primer domingo que iba a faltar a Los Tilos.» · «Era el primer domingo» suena por un momento a un salto de fecha dentro de la escena del martes · Poner «Ese domingo iba a faltar por primera vez a Los Tilos».
+- AJUSTA · «la mujer de pelo corto que había buscado en el teléfono» · Lo que se había mostrado era la búsqueda del nombre de Lucía, así que falta la pista visual que permite reconocerla desde la barrera · Precisar «la mujer de pelo corto de la foto que había encontrado en el teléfono».
+- AJUSTA · «Dejó pasar otro auto y salió detrás.» · «Detrás» puede apuntar al auto de Lucía o al que acaba de pasar, y recién al comienzo del párrafo siguiente se entiende la maniobra · Poner «Pedro salió detrás, con ese auto entre los dos».
+- AJUSTA · «acercó el termómetro a la astilla, a un palmo, sin la mano» · «Sin la mano» deja en duda cómo usa Lucía el termómetro y qué contacto está evitando mientras mide · Poner «a un palmo y sin tocar la astilla».
+
+CLARIDAD: 8
+BLOQUEANTES: 0
+AJUSTA: 17

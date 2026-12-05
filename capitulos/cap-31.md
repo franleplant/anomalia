@@ -14,13 +14,13 @@ Nadia entró por la puerta del patio con la mochila del suero colgada de un homb
 
 —Se nota.
 
-Soltó la muñeca, dejó la mochila en el piso y sacó el tensiómetro. Enrolló el manguito contra la pera.
+Soltó la muñeca y dejó la mochila en el piso.
 
 —¿Cuántos va a traer? —dijo.
 
 —Los que quieran venir.
 
-—Ismael dice trescientos. —Nadia apretó el manguito—. El agua del lago está a cinco grados. Con el agua a la cintura, diez minutos, y después las manos ya no le obedecen. Para sacar a uno necesito a dos que no se metan. En la nieve es otra cosa. Acostado y quieto, sin nada abajo, el frío le entra por el suelo. El que tiembla se defiende. Al que está ido no le tiembla nada, ni traga. Se enfría callado.
+—Ismael dice trescientos. El agua del lago está a cinco grados. Con el agua a la cintura, diez minutos, y después las manos ya no le obedecen. En la nieve es otra cosa. Si uno queda acostado y quieto, sin nada debajo, el frío le entra por el suelo. El que tiembla se defiende. Al que está ido no le tiembla nada, ni traga. Se enfría callado.
 
 —Van a estar en la playa —dijo Lucía—. En el agua no entra nadie.
 
@@ -32,9 +32,7 @@ Soltó la muñeca, dejó la mochila en el piso y sacó el tensiómetro. Enrolló
 
 —Julián subió solo, con la piedra en el puño. Facundo guarda el cartón de las cajas de trucha. Abajo aísla mejor que una manta.
 
-Nadia dejó el tensiómetro sobre la mochila.
-
-—Sola sostengo pocas vías a la vez —dijo—. Si se me van muchos juntos, necesito manos. Que alguien tape y alguien me avise si uno deja de respirar parejo. Gente que no sepa nada y haga lo que le digo.
+—Sola sostengo pocas vías a la vez —dijo Nadia—. Si se me van muchos juntos, necesito manos. Que alguien tape y alguien me avise si uno deja de respirar parejo. Gente que no sepa nada y haga lo que le digo.
 
 —Va a tener las manos.
 
@@ -46,11 +44,7 @@ Facundo trajo de la cocina la pila de cartones de las cajas de trucha, se la pus
 
 —Ya sé. La dijo en la ronda. Yo estaba.
 
-—Y lo de «todo» lo aprendió de mí.
-
-Le contó lo que le había dicho a Julián en la senda, bajando de la ronda: que si uno le pedía todo a la piedra, la piedra cobraba todo, y que en la ronda se repartía el costo.
-
-—Le dije el precio —dijo Lucía—. Se fue a pagarlo solo.
+—Y lo de «todo» lo aprendió de mí. En la senda le dije que si le pedía todo a la piedra, la piedra le cobraba todo. En la ronda ese costo se repartía. Se fue a pagarlo solo.
 
 Nadia dejó un par de mantas a medio separar.
 
@@ -62,7 +56,7 @@ Nadia dejó un par de mantas a medio separar.
 
 —En la cumbre, sin temblar, el suero ya no llegaba a tiempo.
 
-—No me haga la cuenta. —Nadia se levantó y se sacudió las rodillas—. No vine por usted. Si mañana se le van treinta juntos en la nieve, alguien tiene que tener las vías puestas. Me quedo por el suero. Y mañana ninguno de esos pide nada. Ni una pregunta. Se sientan y miran la vela, no eso.
+—No me haga la cuenta. —Nadia se levantó y se sacudió las rodillas—. No vine por usted. Me quedo por el suero. Y mañana ninguno de esos pide nada. Ni una pregunta. Se sientan y miran la vela, no eso.
 
 —Ninguno.
 
@@ -78,7 +72,7 @@ Salió al patio.
 
 * * *
 
-Gastón la llevó hasta Muelle de Piedra en su auto, con la estación magnética en el baúl. Al mediodía la caravana seguía en la banquina, antes del retén, con tres autos menos que el sábado. Llevaba tres días del lado de acá del cartel de Gendarmería. El retén se había quedado con los autos de las armas y revisaba los colectivos uno por uno; la consigna de la jueza cerraba el Brazo, no la ruta. Lo demás de la espera era de Ismael, que no quería entrar sin las camionetas de Funes. Los colectivos tenían cadenas en las ruedas.
+Gastón la llevó hasta Muelle de Piedra en su auto, con la estación magnética en el baúl. Al mediodía la caravana seguía en la banquina, antes del retén de Gendarmería, con tres autos menos que el sábado: los de las armas. El retén seguía revisando los colectivos. Ismael no quería entrar sin las camionetas de Funes.
 
 Ismael la esperaba al pie del primer colectivo, con la campera de *jean* sobre la túnica. Dos pasos detrás estaba Funes, con la mochila puesta, contando con el dedo a los hombres que tomaban mate junto a dos camionetas.
 
@@ -144,7 +138,7 @@ Cuando Lucía bajó, el jefe del retén le leía a Ismael la libreta de requisas
 
 * * *
 
-Desde el patio del vecino se veía, del otro lado de la punta, la chapa retorcida de la casa de Tomás. Gastón clavó el trípode en el patio y puso la consola bajo el alero, sobre una batería de auto. La pantalla mostró una línea casi plana. La Chola lo miraba desde la ventana de la cocina, y el auto de Pedro no estaba.
+Desde el patio del vecino se veía, del otro lado de la punta, la chapa retorcida de la casa de Tomás. Gastón clavó ahí el trípode, de cara a la playa, y puso la consola bajo el alero. La Chola lo miraba desde la ventana de la cocina, y el auto de Pedro no estaba.
 
 —Bajó a La Villa después de comer —dijo el vecino.
 
@@ -190,11 +184,11 @@ Lucía se dio vuelta hacia el Brazo. Del muelle a la playa de la galería había
 
 * * *
 
-Gastón se quedó en el Brazo con la estación y le prestó el auto a Lucía. A la noche, la mesa larga del ahumadero estaba cubierta de papeles. Malena había llegado en el vuelo de la tarde y tenía el teléfono apagado sobre la mesa, como le había pedido la teniente Medina. Facundo todavía levantaba los platos cuando Dekker le pidió a Lucía las fotos de abril.
+Gastón se quedó en el Brazo con la estación y le prestó el auto a Lucía. A la noche, la mesa larga del ahumadero estaba cubierta de papeles. Malena había llegado esa tarde y tenía el teléfono apagado sobre la mesa, como le había pedido la teniente Medina. Dekker le pidió a Lucía las fotos de abril.
 
-—¿Las tiene en el teléfono? Las once hojas del lote. Si alguien tuvo eso dos años en un laboratorio, ¿no lo habrá anotado?
+—¿Las tiene en el teléfono? Las hojas del lote. Si alguien tuvo eso dos años en un laboratorio, ¿no lo habrá anotado?
 
-Lucía buscó la carpeta y le pasó el teléfono. En tres meses no había mandado a traducir once hojas para no ser la que rehabilitaba a un fraude. Dekker abrió la primera foto y la agrandó hasta que la letra se le deshizo en cuadrados. Era la letra alemana de antes, apretada y en punta, con las palabras técnicas en letra latina, sueltas en el medio.
+Lucía le pasó el teléfono. En tres meses no había mandado a traducir once hojas para no ser la que rehabilitaba a un fraude. Dekker abrió la primera foto. Era la letra alemana de antes, apretada y en punta, con las palabras técnicas en letra latina.
 
 —La bola queda en el aire mientras tengo la mano sobre Z —leyó Dekker.
 
@@ -218,45 +212,39 @@ Lucía arrimó la planilla al teléfono, hasta que el borde del papel tocó la p
 
 —Es palabra de Pfister.
 
-Dekker destapó la lapicera y escribió una línea larga en el cuaderno de tapa dura. Volvió a la pantalla y bajó por la misma hoja.
+Dekker anotó una línea en el cuaderno y siguió leyendo la hoja once en el teléfono.
 
-—Es de septiembre de 1952, la semana en que la comisión midió el arco en Huemul. La temperatura no alcanzaba para la fusión. —Se acercó la pantalla—. Desde el 28 de agosto la bola ya no se queda quieta y los contadores volvieron a contar. Y abajo, con otra tinta: de noche, en el muelle, dos hombres con el aparejo. Bajaron algo al agua con una soga.
+—Es de septiembre de 1952, la semana en que la comisión midió el arco en Huemul. La temperatura no alcanzaba para la fusión. Desde el 28 de agosto la bola ya no se queda quieta y los contadores volvieron a contar. Y abajo, con otra tinta: de noche, en el muelle, dos hombres con el aparejo. Bajaron algo al agua con una soga.
 
 —El viejo y el muchacho —dijo Lucía—. Tienen que haber sido ellos. Lo habrán escondido en el agua, abajo del muelle, hasta noviembre, cuando lo cruzaron en la lancha del padre de Tomás.
 
-Dekker bajó el teléfono. Ella tomó el lápiz y escribió en el margen de la planilla, al lado de la columna del péndulo: «La comisión tenía razón. Richter también vio algo». Más arriba, en el mismo margen, estaba el «¿boyas?» del martes anterior.
+Tomó el lápiz y escribió en el margen de la planilla: «La comisión tenía razón. Richter también vio algo». Más arriba, en el mismo margen, estaba el «¿boyas?» del martes anterior.
 
 —Caroline le preguntó por las boyas de la Custodia —dijo Lucía—. El domingo una lancha de la empresa pasó una sonda a un largo de bote de la orilla, debajo de la galería. Lejos de las boyas.
 
-—¿Pegada a la playa?
+Dekker buscó el croquis entre los papeles y apoyó el dedo junto a la playa.
 
-Dekker buscó entre los papeles el croquis y lo giró hacia Lucía. Junto a la playa había cotas escritas a mano.
+—Acá la costa cae a ciento y pico de metros. Hasta ahí llegan los vehículos de fondo de la empresa. Debajo de las boyas, no.
 
-—Acá la costa cae a ciento y pico de metros —dijo—. Hasta ahí llegan los vehículos de fondo de la empresa. Debajo de las boyas, no.
+Lucía escribió «¿playa?» al lado de «¿boyas?».
 
-Lucía escribió «¿playa?» al lado de «¿boyas?» y dejó el lápiz sobre la planilla.
+La teniente Medina desplegó al lado el plan impreso de la barcaza, con la rampa y las eslingas.
 
-La teniente Medina desplegó al lado el plan impreso de la barcaza, con la rampa y las eslingas. Tenía los dos teléfonos sobre la mesa, uno boca abajo.
+—Olaciregui le puso fecha: el miércoles —dijo, y recorrió con el dedo la ladera del croquis, con las cargas marcadas en el túnel, desde la boca de tierra hasta donde el lunes habían apoyado la rampa—. Si se corta una eslinga en la pendiente, el casco baja por acá. Con ese peso no lo para nadie.
 
-—Olaciregui le puso fecha: el miércoles —dijo.
-
-El croquis del expediente tenía el sello del juzgado, y las cargas estaban marcadas en el túnel. La teniente apoyó el dedo en la boca de tierra y lo bajó por la ladera dibujada hasta donde el lunes habían apoyado la rampa para la maniobra del miércoles.
-
-—Si se corta una eslinga en la pendiente, baja por acá —dijo—. Con ese peso no lo para nadie.
-
-Lucía repasó la línea con el lápiz. Rayó la franja de playa que quedaba debajo de la ladera, del pie de la rampa hasta el agua, hasta que el grafito brilló.
+Lucía rayó con el lápiz la franja de playa que quedaba debajo de la ladera, del pie de la rampa hasta el agua, hasta que el grafito brilló.
 
 —Ahí no se sienta nadie. Van a los dos costados del pie de la rampa, la mitad de cada lado de la raya.
 
 —¿Y lo que rueda? —dijo Facundo—. Se te cae una bolsa de papas y no se quedan donde cayó.
 
-—Las sueltas pueden llegar a los costados, con la franja vacía y todo. —Lucía apoyó el lápiz en la orilla dibujada—. Lo que vuela la ladera son las cargas, y las cargas son para cuando el casco quede a la vista. Olaciregui va a estar acá abajo, dando órdenes, con trescientas personas y una cámara enfrente. Él es el seguro.
+—Las sueltas pueden llegar a los costados, con la franja vacía y todo. Lo que vuela la ladera son las cargas, y las cargas son para cuando el casco quede a la vista. Olaciregui va a estar acá abajo, dando órdenes, con trescientas personas y una cámara enfrente. Él es el seguro.
 
 —¿Y si no? —dijo Nadia.
 
 —Entonces no hay seguro.
 
-—La orden de la contingencia la da el jefe en el lugar —dijo la teniente—. Por procedimiento. —Dobló el plan por la mitad.
+—La orden de la contingencia la da el jefe en el lugar —dijo la teniente—. Por procedimiento.
 
 Pedro entró pasadas las once. Venía de La Angostura en su auto, y habló de pie.
 
@@ -282,14 +270,14 @@ Pedro estaba del otro lado del croquis. Lucía le marcó con el lápiz el borde 
 
 —Tomás. Usted, él y yo.
 
-—Tomás conoce la costa —dijo Pedro. Dio la vuelta a la mesa hasta quedar del lado de ella, de espaldas a la puerta—. Lo de la cámara de frío. El sobre me lo dio Olaciregui.
+Pedro dio la vuelta a la mesa hasta quedar del lado de ella, de espaldas a la puerta.
+
+—Lo de la cámara de frío. El sobre me lo dio Olaciregui.
 
 —¿Se llama Ernesto?
 
 —Sí.
 
-En Dina Huapi, Kreimer había marcado ese número de memoria: «Ernesto. Vino Lucía». Lucía dejó el croquis sobre la mesa, al lado de la planilla.
-
-Ella juntó los lápices en el frasco y apiló las fotocopias de la teniente. Pedro se inclinó sobre el croquis, con la franja rayada debajo de la cara.
+En Dina Huapi, Kreimer había marcado ese número de memoria: «Ernesto. Vino Lucía». Pedro se inclinó sobre el croquis, con la franja rayada debajo de la cara.
 
 —Alguien tiene que quedarse de guardia —dijo Pedro.

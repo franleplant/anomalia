@@ -34,7 +34,7 @@ Pedro le devolvió el teléfono. —Yo voy a estar del otro lado del agua.
 
 Pedro fue a buscar los zapatos.
 
-Salió con la primera luz, en su auto, que esperaba en Bariloche desde junio. Pasando Dina Huapi la ruta bordeaba el lago entre la nieve que las máquinas habían empujado a la banquina, y Pedro paró a poner las cadenas. En Muelle de Piedra la fila empezaba antes de la curva: micros y autos particulares, detenidos sobre la banquina, con velas apagadas pegadas por dentro de los parabrisas. Al lado de la garita, sobre el capó de una camioneta verde, había tres bultos largos envueltos en una frazada. Cuando le tocó, Pedro bajó el vidrio.
+Salió en su auto con la primera luz. En Muelle de Piedra la fila empezaba antes de la curva: micros y autos detenidos sobre la banquina, con velas apagadas pegadas por dentro de los parabrisas. Sobre el capó de una camioneta verde, al lado de la garita, había tres bultos largos envueltos en una frazada. Cuando le tocó, Pedro bajó el vidrio.
 
 —¿Qué pasa con la columna? —preguntó, sin el buen día, en el tono de cubierta.
 
@@ -46,7 +46,7 @@ Salió con la primera luz, en su auto, que esperaba en Bariloche desde junio. Pa
 
 Pedro avanzó por el costado de la fila. Al pie de uno de los micros, el de la túnica del video de Gastón, ahora de campera de *jean*, hablaba con un oficial. Más atrás, el de la mochila les daba la espalda a los gendarmes y contaba a los suyos con el dedo. Contaba a los que le quedaban. Cuando pasó el auto, levantó la vista hasta Pedro, lo midió y siguió contando.
 
-El pueblo estaba lleno de autos con portaesquíes. Pedro lo cruzó sin parar y tomó la 231, que tenía hielo donde no le daba el sol.
+Pedro cruzó Villa La Angostura sin parar y tomó la 231.
 
 La huella del lote salía de la ruta entre los coihues. Delante del portón de caño, cerrado con su cadena, estaba atravesada la camioneta de Gendarmería, de cara a la huella. Un cabo se acercó antes de que Pedro bajara del auto.
 
@@ -72,7 +72,7 @@ Una de las lámparas paró en la sombra de la boca. Las otras entraban y salían
 
 —Ese se fue —dijo Tomás, que miraba la ladera a ojo desde su silla.
 
-Pedro tuvo la lámpara quieta en el cuadro hasta que otra se le acercó y las dos se fueron juntas para adentro. Entonces descolgó el teléfono de la pared. El número del juzgado de turno lo tenía en un papel doblado en la billetera, con la letra de la secretaria. Dijo su nombre, que había declarado el lunes ante la jueza, dónde estaba y qué veía: hombres trabajando de noche con lámparas en la boca de un túnel, arriba de la playa. La secretaria le dijo que la consigna iba a subir. El vecino había dejado una frazada sobre el respaldo de la otra silla.
+Pedro tuvo la lámpara quieta en el cuadro hasta que otra se le acercó y las dos se fueron juntas para adentro. Entonces descolgó el teléfono de la pared y llamó al juzgado. Dijo su nombre, que había declarado el lunes, dónde estaba y qué veía: hombres trabajando de noche con lámparas en la boca de un túnel, arriba de la playa. La secretaria le dijo que la consigna iba a subir. El vecino había dejado una frazada sobre el respaldo de la otra silla.
 
 —Si quiere volver a Bariloche, mañana temprano bajo al pueblo.
 
@@ -96,7 +96,7 @@ A la tarde salieron en el bote del vecino. Pedro remaba y Tomás iba a popa con 
 
 Pedro levantó los remos y los prismáticos. En la lancha más cercana, un hombre alto de pelo muy corto miraba la ladera con binoculares, y masticaba. Pedro lo había visto mover esa mandíbula en una barranca de la costa atlántica, con el brazo estirado hacia la consola de un auto. El americano bajó los binoculares, encontró el bote y lo tuvo en la mira. Levantó la mano abierta, un saludo, y volvió a la ladera.
 
-La otra lancha iba a poca máquina, pegada a la playa de la galería, con una sonda colgada de la borda. La lancha recorría la orilla hasta el final de la playa, viraba y volvía por una línea apenas más afuera, siempre cerca de las piedras.
+La otra lancha llevaba una sonda colgada de la borda. Bordeaba la playa de la galería a un largo de bote de las piedras. Al final viraba y volvía por una línea paralela.
 
 Más afuera, sobre la fosa, estaban las boyas naranjas de la Custodia. La lancha de la sonda no se les acercaba. El americano medía la orilla. Pedro puso la línea de la lancha contra la de las boyas y se quedó con la pregunta.
 
@@ -226,7 +226,7 @@ Olaciregui habló con la voz del Centro Naval, la de pedir té.
 
 —Y lo eran. Yo les limpiaba el marco. *Since no one has asked*. Lo leí esta mañana, en la nota de mi ahijada. Sigue sin preguntar nadie. La cuota de mayo de tu viejo la pagué yo, y la de junio te la dejé a vos.
 
-En abril, en el Centro Naval, le había ofrecido pagar Los Tilos antes de que Pedro dijera una palabra de la deuda. Esa tarde, en la mesa, Pedro había dejado una cuenta por la mitad. La terminó en el muelle. Olaciregui sabía la deuda de antes. Y la cuota de mayo la había pagado el mismo hombre que en abril retiró las llaves de la casa del Puerto, las que abrieron la puerta la noche de la escalera.
+En abril, en el Centro Naval, le había ofrecido pagar Los Tilos antes de que Pedro dijera una palabra de la deuda. Esa tarde Pedro había sumado al padrino a los que sabían de la venta y había dejado la cuenta ahí. La terminó en el muelle. La cuota de mayo la había pagado el mismo hombre que en abril retiró las llaves de la casa del Puerto, las que abrieron la puerta la noche de la escalera.
 
 Olaciregui bajó el volumen. Pedro tuvo que acercarse para oírlo, y lo primero que oyó fue el agua contra los pilotes quemados.
 
@@ -234,8 +234,6 @@ Olaciregui bajó el volumen. Pedro tuvo que acercarse para oírlo, y lo primero 
 
 Pedro tuvo otra vez la chapa de la persiana contra la espalda y el viento de junio en la cara. Detrás de la chapa, una voz reconocía un lugar.
 
-El hielo crujió contra un pilote y paró. A espaldas de Olaciregui, en la playa de enfrente, la barcaza tenía la rampa baja. Olaciregui le dio tiempo para contestar.
-
-Al timón, el de los guantes arrimó la lancha contra los pilotes. Olaciregui puso un pie en la borda y, con el otro todavía en las tablas, volvió la cara.
+Olaciregui le dio tiempo para contestar, y el de los guantes arrimó la lancha contra los pilotes. Con un pie en la borda, Olaciregui volvió la cara.
 
 —El miércoles a la noche lo hundimos. Si no se puede, lo cerramos con lo que haya adentro.

@@ -1,0 +1,23 @@
+- AJUSTA · «El lunes volvió con las manos heladas y la cocina todavía a oscuras.» · El jueves del papel parece cerrar las veintisiete subidas y «volvió» deja sin nombrar de dónde regresa Tomás · Precisar «El lunes siguiente volvió de su última subida a la curva».
+- AJUSTA · «Su padre, en 1952, había dicho «un cateo».» · Cuesta recuperar del prólogo que el padre se refería a la excavación en esa misma ladera · Usar «había llamado cateo a la excavación de esa misma ladera».
+- AJUSTA · «Descolgó el reloj de la cocina y le corrió la aguja hasta donde le decía el cuerpo.» · La dirección del ajuste importa para entender los once minutos que marca de menos · Agregar «para atrás», como cuando Tomás hace lo mismo en el cap-06.
+- AJUSTA · «Lo último que Tomás tenía de ese hombre era verlo de pie, quieto, con la pala arriba, a medio golpe. Después nada, y el hombre en el suelo con los otros corriendo hacia él.» · La caída y el rato que Tomás perdió quedan mezclados en «Después nada» · Empezar con «Lo último que recordaba antes del blanco era haberlo visto de pie».
+- BLOQUEANTE · «Había creído que los relojes atrasados eran la muerte, que le venía de a poco. Al pie de la misma ladera, ahora, se había quedado con la pala en el aire un muchacho de casco.» · El salto de los relojes al muchacho deja implícito qué le hace cambiar de idea a Tomás · Agregar «Al muchacho también le había pasado, pensó».
+- AJUSTA · «El de péndulo de su padre, en el comedor, estaba en hora, porque nadie lo tocaba.» · «Lo tocaba» se puede leer como contacto físico, que ya tiene efectos en la novela · Usar «nadie le corría la aguja».
+- AJUSTA · «Empezó hace seis o siete inviernos, con dos o tres por día» · La primera cifra del historial de atrasos queda sin unidad · Agregar «minutos» después de «tres».
+- AJUSTA · «—¿Y a usted? —dijo Tomás—. ¿Cuánto se le atrasa?» · La pregunta suena todavía a un reloj de Lucía, aunque la respuesta se refiere al tiempo que perdió en Córdoba · Cambiar la segunda pregunta por «¿Cuánto tiempo pierde?».
+- AJUSTA · «Se sentó ahí donde está usted, y yo le dije que viniera usted. Sola.» · «Le dije que viniera» puede sonar a que Tomás le encargó al marino que la hiciera venir · Usar «Le dije que la esperaba a usted. Sola».
+- AJUSTA · «El retirado era el chofer del 96, el que se quedó al volante con la radio prendida. Que Freire se lo contara a la física.» · El «chofer» puede confundirse con el del colectivo y «se lo» deja en el aire qué decide callarse Tomás · Identificar a «Freire, el que había llevado al visitante en auto en mayo del 96» y precisar «Que le contara él lo del 96».
+- AJUSTA · «Hace unos días, en Córdoba, toqué una piedra de lo mismo que había en Huemul» · En Córdoba hubo dos piedras y la imagen de los cuerpos vino de la de Ismael · Cambiar «una piedra» por «la piedra de la ronda».
+- AJUSTA · «Ella la corrió sola, y durmió en el sillón del comedor» · La frase da por pasada la noche y el párrafo siguiente vuelve a esa misma noche para la conversación · Cambiar «durmió» por «se acostó».
+- AJUSTA · «Me lo contaba en la lancha, mientras.» · El «mientras» queda sin acción a la que referirse · Cerrar con «mientras cruzábamos el lago».
+- BLOQUEANTE · «Lo dejaron con la mano encima, señora. Encima de eso. Y la tierra.» · Cuesta reconstruir sobre qué tenía la mano el muchacho y qué hicieron con la tierra mientras seguía vivo · Precisar «con la mano encima de lo que traíamos en el cajón» y «taparon la boca de arriba».
+- AJUSTA · «Por abajo, desde el agua, a la misma cueva se llegaba en una noche.» · «En una noche» se puede leer como tiempo de viaje y «por abajo» deja implícita la segunda entrada que les permite adelantarse a la obra · Usar «Por la entrada del lago se podía llegar esa misma noche».
+- AJUSTA · «—De radio.» · La radio dio la hora y queda elíptico qué comparó Tomás para sacar los once minutos · Usar «Mi reloj marcaba once menos que la radio».
+- AJUSTA · «El agua le mojaba los puños en cada palada y dejó de sentirlos.» · «Los» remite a los puños de la ropa y cuesta identificar qué se le entumece · Usar «y dejó de sentir las manos».
+- AJUSTA · «—Yo ya lo toqué una vez. No lo toco más.» · Después de «Espéreme afuera», el «lo» no tiene un antecedente inmediato y la pregunta por lo que perdió queda flotando · Nombrar «lo que había en el cajón» en la primera frase.
+- AJUSTA · «Le dio la espalda a la cueva, se agachó debajo de la visera y entró para atrás, mirando el agua.» · Parece que Tomás se interna detrás de Lucía pese al pedido de esperar, cuando se queda en el umbral · Precisar «pasó la visera de espaldas y se quedó en el umbral, mirando el agua».
+
+CLARIDAD: 8
+BLOQUEANTES: 2
+AJUSTA: 17

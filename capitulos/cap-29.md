@@ -4,11 +4,11 @@
 
 Lucía llevaba esa columna en lápiz desde mayo, al borde de la planilla. El martes a la mañana la planilla estaba abierta sobre la mesa de la cocina, con la lluvia pegando en diagonal contra el vidrio. Al lado había extendido el pañuelo de Javier. El cronómetro de su padre estaba en cero.
 
-Antes de empezar trabó la puerta de calle y apagó la hornalla. Si algo se caía mientras ella no estaba, iba a quedar en el piso hasta que volviera. El péndulo colgaba del marco de la puerta de la cocina: un paquete cerrado de yerba de un kilo, atado con nailon a un clavo nuevo. Lo llevó con la mano hasta la punta del arco y lo soltó. Cuando la pesa empezó a bajar, le apoyó la astilla, en la palma desnuda; con la otra mano apretó el cronómetro.
+Antes de empezar trabó la puerta de calle y apagó la hornalla. El péndulo colgaba del marco de la puerta de la cocina: un paquete de yerba de un kilo, atado a un clavo. Lo llevó hasta la punta del arco y lo soltó. Cuando la pesa empezó a bajar, le puso encima la palma desnuda, con la astilla entre la mano y el paquete. Con la otra mano apretó el cronómetro.
 
 La pesa se quedó arriba, inclinada hacia la heladera, con el hilo tirante para un costado y la mano de ella abierta detrás. Al minuto exacto retiró la mano y dejó caer la astilla sobre el pañuelo.
 
-Volvió por los tobillos, que tenía helados. La estufa había bajado a brasas y la luz de la ventana estaba más blanca. Sin el minuto de la pesa, el cronómetro daba dieciséis.
+Volvió por los tobillos, que tenía helados. Sin el minuto de la pesa, el cronómetro daba dieciséis.
 
 Primero dudó del cronómetro. La repetición la dejó para la tarde.
 
@@ -22,9 +22,9 @@ A las doce se cortó la luz y la heladera dejó de zumbar. Lucía llevó a la ve
 
 En la cámara había visto al viejo tirado al pie del banco y al muchacho sentado contra la madera. Dejó la carbónica arriba de la pila, sin anotarla.
 
-La luz volvió a las dos; a las tres repitió y le dio lo mismo con medio minuto de diferencia. Recién entonces, en la hoja de Capilla, a «¿se despierta con el uso?» le borró los signos de pregunta. Gastón llamó a las cuatro al teléfono nuevo, el de junio, que solo tenían él, Pedro y su madre, y que nadie leía. Le pasó enseguida a Dekker.
+A la tarde, con la luz de vuelta, repitió la prueba y le dio lo mismo, con medio minuto de diferencia. Recién entonces, en la hoja de Capilla, a «¿se despierta con el uso?» le borró los signos de pregunta. Gastón llamó a las cuatro al teléfono nuevo, el de junio. Ese número solo lo tenían él, Pedro y Susana. Ahí nadie le leía los mensajes. Le pasó enseguida a Dekker.
 
-—Doctora —Dekker hablaba bajo—. Caroline me escribió al correo personal. Lo leí en la computadora de Gastón; el teléfono de la empresa sigue apagado en el horno. Dice que no me denuncian por el protocolo y que el puesto me espera. —Lo oyó pasar una hoja de su cuaderno—. A cambio me pregunta una sola cosa. Si sé dónde fondeó la Custodia sus boyas.
+—Doctora —Dekker hablaba bajo—. Caroline me escribió al correo personal. Lo leí en la computadora de Gastón; el teléfono de la empresa sigue apagado en el horno. Dice que no me denuncian por el protocolo y que el puesto me espera. A cambio me pregunta una sola cosa. Si sé dónde fondeó la Custodia sus boyas.
 
 —¿La Custodia?
 
@@ -54,13 +54,11 @@ Pedro estaba empapado de los hombros a los zapatos. El remís arrancaba detrás 
 
 —Siéntese —dijo Lucía, y le alcanzó una toalla del baño.
 
-Pedro se secó las manos antes que la cara y se sentó con el sobre en las rodillas. —Ayer declaré ante una jueza federal —dijo Pedro—. En la cordillera, del lado de Neuquén. Dormí allá y volví hoy por Buenos Aires.
+Pedro se secó las manos antes que la cara y se sentó con el sobre en las rodillas. —Ayer declaré ante una jueza federal.
 
 —¿Declaró qué?
 
-—Lo del Brazo. Con una teniente de la Custodia, Medina. Se pasó y declaró con su nombre.
-
-—El jueves 23, a las diez, va la jueza con buzos —dijo Pedro, después de darle el parte: la obra parada, Gendarmería en el portón, la barcaza a identificar.
+—Lo del Brazo. Con una teniente de la Custodia, Medina. Se pasó y declaró con su nombre. La jueza paró la obra, puso Gendarmería en el portón y mandó identificar la barcaza. El jueves 23, a las diez, va con buzos.
 
 —¿Y eso alcanza?
 
@@ -76,7 +74,7 @@ Pedro abrió el sobre, seco por dentro. Era la copia que le habían dado en el j
 
 —El croquis —dijo Lucía.
 
-Pedro buscó la última hoja y se la dio. Lo que en el teléfono había sido una mancha tenía ahora letras y cotas. Lucía buscó primero la línea del lago y después lo que sobresalía: tres cruces, de la boca de tierra a la cámara, y abajo la playa con sus cotas escritas a mano, con unas flechas que le caían encima desde la ladera. Alguien había pagado el sello de una copia autenticada para tirar abajo un cerro según el procedimiento. Le devolvió la hoja.
+Pedro buscó la última hoja y se la dio. Lo que en el teléfono había sido una mancha tenía ahora letras. Lucía vio tres cruces, de la boca de tierra a la cámara, y unas flechas que bajaban de la ladera hasta la playa. Alguien había pagado el sello de una copia autenticada para tirar abajo un cerro. Le devolvió la hoja.
 
 —¿A cuánto está?
 
@@ -114,11 +112,7 @@ Lucía dobló un repasador en un cuadrado grueso y lo puso en el piso, debajo de
 
 —¿Y si se cae? —dijo Pedro.
 
-—Para eso está el repasador. —Lucía corrió la planilla al centro de la mesa, lejos del borde—. Usted aprieta la astilla contra la taza y no la suelta. Yo la empujo. Cuando empiece a caer, pida. Después pongo los dedos en la misma astilla, al lado de los suyos, y cuando le diga, levante la mano entera. Que no le quede nada encima. Ni yo.
-
-—Aprieto, pido, levanto la mano entera. Nada encima.
-
-—Usted mire la taza, no me mire a mí. Cuando vuelva, lo primero es el cronómetro. Me dice el número. No lo toque.
+—Para eso está el repasador. Usted aprieta la astilla contra la taza y no la suelta. Yo la empujo. Cuando empiece a caer, pida. Después pongo los dedos en la misma astilla, al lado de los suyos, y cuando le diga, levante la mano entera de la astilla. Que no le quede nada encima. Cuando vuelva, lo primero es el cronómetro: me dice el número.
 
 —¿Y usted cuánto tarda en poner los dedos?
 
@@ -136,7 +130,7 @@ Pedro tenía la uña del índice blanca de apretar. Con la primera frase se le h
 
 —Dije que en sus cuadernos había confusión —dijo Lucía—. Que lo había visto tomar de noche, en la cocina. Con fechas. Con eso cerraron el caso. Se murió al año siguiente, sin volver a hablarme de física.
 
-El cronómetro iba por el minuto. El café seguía contra el borde de la loza, con la superficie inclinada como la taza. Lucía apoyó dos dedos en la astilla, al lado de los de él. Las uñas se rozaron. La de ella temblaba un poco contra la astilla; la taza, nada. Pidió lo mismo. —Suelte.
+El cronómetro iba por el minuto. Lucía apoyó dos dedos en la astilla, al lado de los de él. Un dedo le temblaba contra la astilla. La taza seguía quieta. Pidió lo mismo. —Suelte.
 
 Pedro levantó la mano. Quedó de pie junto a la mesa, con la mano derecha en el aire, encima de la taza. Lucía se agachó a mirar entre la yema de él y la loza, y había un dedo de luz. Pedro ya se había ido.
 
@@ -152,7 +146,7 @@ Lo primero era el cronómetro. Lucía no lo buscó.
 
 —Lo de la comisión, sí —dijo Pedro.
 
-Lucía salió al patio sin la campera. Caía aguanieve de costado y se le pegaba al pulóver y al pelo. Se apoyó contra las tablas de la pared, al lado de la leña, con las manos abiertas, porque cerradas le temblaban más. Le temblaban igual. Cada vez que llenaba el pecho se le cerraba la garganta. Contó las tablas del cerco y perdió la cuenta. Adentro la pava dejó de silbar. La puerta no se abrió. Cuando el pecho le dejó entrar aire entero, tenía el pulóver mojado hasta la piel, y las manos seguían.
+Lucía salió al patio sin la campera. Caía aguanieve de costado. Se apoyó contra las tablas de la pared con las manos abiertas, porque cerradas le temblaban más. Cada vez que llenaba el pecho se le cerraba la garganta. La puerta no se abrió. Cuando el pecho le dejó entrar aire entero, tenía el pulóver mojado hasta la piel, y todavía le temblaban las manos.
 
 Entró. Pedro había corrido la planilla hasta su lado de la mesa.
 
@@ -180,7 +174,7 @@ Pedro escribió igual «P. F.» en la columna, con el renglón en blanco al lado
 
 A la noche Lucía llevó los cuadernos a lo de su madre, en una bolsa de tela. Susana le abrió antes de que tocara. Le miró la bolsa, la acompañó por el pasillo y salió al escalón que bajaba al patio, con la luz de la cocina a la espalda. —Prendé la de allá y voy —dijo.
 
-Lucía cruzó a oscuras hasta el garaje, al fondo, con la bolsa contra la cadera. La llave de latón del cartoncito «Garaje», la que llevaba desde abril en el bolsillo del broche, entró hasta la mitad y no giró.
+Lucía cruzó a oscuras hasta el garaje, al fondo. La llave de latón del cartoncito «Garaje», la que llevaba desde abril, no giró.
 
 —La cambiaron en mayo —dijo Susana desde el escalón—. Es esta.
 

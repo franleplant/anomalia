@@ -1,0 +1,18 @@
+- AJUSTA · «Lo había cortado en el andador.» · «Lo» puede remitir a Pedro o a la llamada, y «en el andador» se lee primero como lugar. · «Olaciregui cortó apenas oyó lo del andador.»
+- AJUSTA · «A las siete, en la esquina del hotel» · Lucía parece saber en qué hotel para Pedro apenas atiende. · Antes de la réplica, agregar «Pedro le dio el nombre del hotel».
+- AJUSTA · «La bomba volvió el sábado. El lunes es tarde.» · La vuelta de la bomba explica por qué pueden medir el domingo. Para entender por qué urge, hay que recuperar la fecha de entrega anunciada en el capítulo 5. · «La bomba volvió el sábado. El lunes se llevan el lote.»
+- AJUSTA · «La oficina de ella estaba en el mismo pasillo que la sala.» · «La sala» queda sin identificar al pasar del auto al pasillo. En el capítulo 1, el laboratorio y el pabellón viejo del lote están a lados distintos del estacionamiento. · Precisar «pabellón del laboratorio» al estacionar y «sala del espectrómetro» al entrar.
+- AJUSTA · «¿Lo de los portales del jueves lo sacó su hija?» · «Lo de los portales» puede ser la nota original de Malena o la filtración posterior de la figura. · «¿Su hija hizo circular mi informe entre los portales el jueves?»
+- AJUSTA · «Lo primero que va a salir es la mano de su padre. Sal, grasa. Hay que limpiarla antes de medir.» · Queda implícito qué detectaría el equipo primero y qué hay que limpiar. · «Primero salen la sal y la grasa que quedaron en la superficie. Quito esa capa y mido la piedra.»
+- AJUSTA · «La de su padre y la de la caja del mío.» · La frase se presta a leer que las muestras pertenecieron a los dos padres. La lámina es la S-114 del lote que midió el padre de Lucía. · «La astilla de su padre y la lámina que midió el mío. Las dos dan 0,731.»
+- AJUSTA · «Y la astilla no la corté yo.» · Puede sonar a un detalle de preparación. La importancia del resultado es que se repite en una pieza ajena al corte que Kreimer había objetado. · «La misma cifra en una astilla que trajo usted.»
+- BLOQUEANTE · «En el 53 alguien la tocó y anotó que estaba tibia, nada más» · El primer «la» parece seguir refiriéndose a la astilla de Javier. El inventario describe la H-9, la lámina del lote. Lucía va a probar con la otra pieza, que sigue tibia. · «En el inventario del 53, la H-9 figura tibia. Quiero ver qué pasa si toco la astilla.»
+- AJUSTA · «Miró el cronómetro y anotó la hora en el margen.» · Desde que llegan con la última luz hasta que empieza la prueba pasan varias horas sin un anclaje. El capítulo 8 fecha el contacto a las 23.50. · Agregar «Eran casi las doce» al anotar la hora.
+- AJUSTA · «Pedro no sabía si alguien se había quedado al lado de ese muchacho hasta que volvió.» · «Volvió» queda sin referencia inmediata y puede leerse como un regreso a la playa. La asociación es con el rato que su padre pasó sin responder en 1945. · «Pedro no sabía si alguien se había quedado al lado de su padre hasta que recobró el sentido.»
+- AJUSTA · «Pedro alcanzó a leer: «al tacto: tibia».» · La nota queda pegada a la comprobación de que la lámina ahora está a temperatura ambiente. Hay que volver atrás para saber a cuál de las dos piezas llamó tibia. · «astilla, al tacto: tibia».
+- AJUSTA · «—Con el acta, vuelve.» · Cuesta decidir si el camión vuelve a su base con el acta o regresa al Centro cuando esté lista. · «Que vuelva cuando esté el acta.»
+- AJUSTA · «Es el de los guantes. El que me dijo capitán.» · El reconocimiento depende de recordar dónde le dijo «capitán». Un detalle de la irrupción distingue al acompañante del conductor que vigilaba el hotel. · «Es el que entró en casa de mi viejo. El de los guantes.»
+
+CLARIDAD: 8
+BLOQUEANTES: 1
+AJUSTA: 13
