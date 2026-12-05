@@ -50,7 +50,7 @@ Nadia, Gastón, Dekker y Facundo habían llegado a la orilla con las mantas. La 
 
 —¿Y cuánto queda ausente el que suelta? —preguntó Nadia.
 
-—Con el casco despierto, el patrón del kilo de mayo me da diez minutos de ausencia por cada minuto de mano: una hora y cuarenta. En mayo, con la astilla, un minuto con el péndulo de un kilo me costó veinticinco. Acá sostenemos todo el casco. La pieza grande cobra menos, y despierta todavía menos. Es una cuenta. La primera que vuelve la confirma.
+—Una hora y cuarenta. El patrón es el de mayo: un kilo, un minuto, veinticinco. El casco pesa mil veces más, y eso cobra diez veces más; pero calculo que con la mano en el casco todo cobra la décima parte. Queda igual: una tonelada, un minuto, veinticinco. Despierto, menos; cuento diez, por las dudas. Diez minutos de mano, una hora y cuarenta. La primera que vuelve la confirma.
 
 —Todo ese tiempo mojados hasta la cintura, acostados en la nieve, sin temblar —dijo Nadia, agachada sobre la mochila, y sacó bolsas de suero—. Dijimos que nadie tocaba.
 
@@ -78,7 +78,13 @@ Cuando los peregrinos de esa punta se levantaron con las velas, los contratados 
 
 La teniente Medina apagó la linterna roja. —Las cargas quedaron solas —dijo—. El de los guantes está abajo, con el jefe. Subo a la boca con dos y me quedo arriba. Eligió a dos peregrinos con el dedo y salió hacia los tablones.
 
-—¡Ustedes, miren el casco! ¡Que no se duerma! —les gritó Lucía a las velas del bosque, y a los que tenía cerca les dijo—: Ustedes no. Los que hacen el relevo y los que cargan, de espaldas al casco. Lo gritó otra vez, y otra, hasta que Ismael lo repitió para los suyos.
+—Los del bosque, que lo miren —le dijo Lucía a Nadia—. Si lo miran, se despierta, y cada turno cobra menos.
+
+—Quedamos en la vela.
+
+—Al que mira le cuesta minutos. Al que está en el agua le ahorra horas.
+
+—¡Ustedes, miren el casco! ¡Que no se duerma! ¡Cuesta minutos: el que no quiera, que mire la vela! —les gritó Lucía a las velas del bosque, y a los que tenía cerca les dijo—: Ustedes no. Los que hacen el relevo y los que cargan, de espaldas al casco. Lo gritó otra vez, y otra, hasta que Ismael lo repitió para los suyos.
 
 —¿Y el Descenso, hermana?
 
@@ -234,7 +240,7 @@ Sacó el reloj de su padre, lo abrió y lo tuvo vuelto hacia la ladera.
 
 —Saco a Tomás —dijo Dekker, que volvía de la lancha empapado hasta el pecho.
 
-—Déjelo —dijo Lucía.
+—Déjelo —dijo Lucía—. Es el único que está mirando la ladera.
 
 La lancha se apartó con los dos primeros y la teniente al motor, hacia la playa del costado. En la orilla, el de los guantes no le sacaba la vista al jefe. Tiró del puño de un guante y se acomodó los dedos de cuero uno por uno. Los tres viejos, al lado, tenían los fusiles bajos.
 

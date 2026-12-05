@@ -46,11 +46,11 @@ Contó la noche de noviembre de 1952 en orden, sin adornos, hasta la entrada del
 
 —Al viejo lo mataron adentro —dijo Tomás—. El del sobretodo. El del castellano de diccionario.
 
-—¿En el 52? —Malena levantó la vista de la carpeta—. Un informe de la embajada dice que ese alemán se fue en barco en el 47.
+—¿En el 52? —Malena abrió la carpeta en una fotocopia en inglés—. Un informe de la embajada tiene a uno así: E. Vogel, nacido en Lüderitzbucht, flaco, de anteojos. Dice que se fue en barco en el 47.
 
 —Estaba ahí. Más al sur de lo que mira nadie. Acá abajo.
 
-Ella dejó la carpeta cerrada.
+Ella cerró la carpeta.
 
 —Al joven lo dejaron vivo —siguió Tomás—. Desde el piso, a unos pasos del cajón que traíamos, me pidió ayuda en su idioma. Yo el idioma no lo sabía, pero eso se entiende en cualquiera. Me fui para atrás.
 

@@ -8,7 +8,7 @@ Gastón la esperaba adentro, con la planilla de la playa en una carpeta de plás
 
 Tocó con la birome un oficio de Cancillería. Según el oficio, Gendarmería había parado en el paso de Samoré al americano de la barranca, y la embajada de Estados Unidos avisaba que iba a pedir el casco por la vía del tratado. Cancillería le pedía prudencia.
 
-—Fuera de la Anomalía, se duerme —dijo Lucía.
+—Fuera de la Anomalía, se duerme —dijo Lucía—. Allá no le van a poder pedir casi nada.
 
 —Eso lo voy a decidir yo. —La jueza abrió una carpeta—. En el parte de Prefectura, el capitán Freire dice que las horas las tiene usted en una planilla.
 
@@ -158,7 +158,7 @@ El teléfono de Malena estaba en el medio de la mesa, en altavoz, con Pedro del 
 
 —¿Inmóvil cuántos días? —dijo Nadia—. Al tercero ya no alcanza con suero.
 
-—Sola son setenta y siete días, y me mata. —Lucía dio vuelta la resolución y escribió en el dorso—. Días de ausencia, como techo, con el casco dormido, para lo que pido: las primeras noches de papá, la comisión y la chica entera. Parto de las cinco horas que me cobró en la cámara y lo estiro al largo de lo que pido. Si lo miran, baja.
+—Sola son setenta y siete días, y me mata. —Lucía dio vuelta la resolución y escribió en el dorso—. En la cámara vi una noche de papá y un muerto: cinco horas, con el casco despierto. Dormido, como está ahora, veinte. Lo que pido son las primeras noches de papá, la comisión y la chica entera: noventa y dos veces eso. Es el techo. Si lo miran, baja.
 
 —En Capilla éramos veinticuatro —dijo Nadia.
 

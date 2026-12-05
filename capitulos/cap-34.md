@@ -38,7 +38,7 @@ Más allá de la piedra blanca, la ladera se vino abajo. Pedro la sintió en el 
 
 —¡A la lancha! —gritó Lucía—. ¡Los de la punta! ¡Sigan cargando!
 
-Dekker y dos peregrinos cargaban un ausente entre los tres; Gastón arrastraba otro hasta la lancha, que estaba de costado contra el canto rodado. Por la franja ya no se pasaba: era una loma de tierra con raíces para arriba. Pedro corrió al agua.
+Dekker y dos peregrinos cargaban un ausente entre los tres; Gastón arrastraba otro hasta la lancha, que estaba de costado contra el canto rodado. Por la franja ya no se pasaba: era una loma de tierra con raíces para arriba. A la playa del costado se llegaba solo en la lancha, y Medina cargaba de este lado de la piedra blanca. Pedro corrió al agua.
 
 —¡Pedro!
 
@@ -68,7 +68,7 @@ La lancha salió de atrás de la loma, con la teniente parada al motor. Arrimó.
 
 Dos traían a Kreimer entre los brazos, con el traje mojado y la cabeza colgando. Lo subieron a la lancha, al lado de la mujer. Ismael fue en el viaje siguiente, en andas, con la túnica arrastrando.
 
-Pedro volvió a tierra por otro. Tropezó con un termo y lo pateó lejos. Las rodillas se le doblaron y se paró. Arriba de la cabeza tenía una piedra chata, quieta, del ancho de una pala.
+Pedro volvió por otro. Arriba de la cabeza tenía una piedra chata, quieta, del ancho de una pala.
 
 —Agáchese —dijo Nadia, a su lado, sosteniendo a un ausente por las axilas.
 
