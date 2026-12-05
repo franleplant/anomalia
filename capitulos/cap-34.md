@@ -180,7 +180,7 @@ Las otras cayeron dentro del radio, las más bajas primero, sobre los fogones y 
 
 Dekker y Gastón entraron por la franja, por debajo de las piedras que ella tenía, y agarraron a Tomás de los brazos. Tenía los ojos abiertos y no los ayudó. La lancha volvía vacía. Lo pasaron por la borda y subieron con él.
 
-Lucía tuvo el puñado hasta que el motor se alejó detrás de la tierra caída, y lo soltó. Las piedras del paso cayeron al agua donde habían estado los tres, y el agua se cerró encima.
+Lucía sostuvo las piedras del paso hasta que el motor se alejó detrás de la tierra caída, y las soltó. Cayeron al agua donde habían estado los tres, y el agua se cerró encima.
 
 Estaba sola con el casco, con la mano todavía encima.
 

@@ -158,7 +158,7 @@ El teléfono de Malena estaba en el medio de la mesa, en altavoz, con Pedro del 
 
 —¿Inmóvil cuántos días? —dijo Nadia—. Al tercero ya no alcanza con suero.
 
-Lucía dio vuelta la resolución y escribió en el dorso. —En la cámara vi una noche de papá y la última del alemán que se murió ahí, y paré una gota: cinco horas, con el casco despierto. Cuento cinco por cada noche que se ve, y me sobra. Lo que pido son meses de noches: las primeras de papá, la tarde de la comisión y la chica entera. Sola, con el casco despierto, semanas. Dormido, como puede estar ahora, más, y cuánto más no lo medí nunca. Me mata.
+Lucía dio vuelta la resolución y escribió en el dorso. —En la cámara vi una noche de papá y la última del alemán que se murió ahí, y paré una gota: cinco horas, con el casco despierto, aunque menos que la piedra de Capilla. Cuento las cinco enteras por cada noche que se ve, y me sobra. Lo que pido son meses de noches: las primeras de papá, la tarde de la comisión y la chica entera. Sola, con el casco despierto, semanas. Dormido, como puede estar ahora, más, y cuánto más no lo medí nunca. Me mata.
 
 —En Capilla éramos veinticuatro —dijo Nadia.
 
@@ -266,7 +266,7 @@ La primera hora volvían tarde y de a muchos. Algunos volvían, miraban otra vez
 
 —Y antes de la cadena, algo que ya mediste —dijo Nadia, agachada del otro lado.
 
-—El kilo de yerba, un minuto, la mano en el casco. En mayo, con la astilla, me costó veinticinco minutos. El casco es mucho más grande y frena más barato: dormido, calculo la décima parte, dos minutos y medio. Si ya despertó, tiene que dar menos. No mide lo que voy a pedir: mide cuánto despertó.
+—El kilo de yerba, un minuto, la mano en el casco. En mayo, con la astilla, me costó veinticinco minutos. Con la mano en el casco calculo que todo cobra la décima parte: dormido, dos minutos y medio. Si ya despertó, tiene que dar menos. No mide lo que voy a pedir: mide cuánto despertó.
 
 —Si pasa de dos y medio, volvemos el sábado que viene.
 
@@ -292,7 +292,7 @@ Ismael sacó de la mochila de ella el paquete de yerba y lo hizo hamacar de un h
 
 La mujer del poncho fue la primera en sentarse de espaldas al casco.
 
-Lo demás ya lo conocían de la playa. Las colchonetas formaron cuatro filas que salían de un punto junto al casco, con cartón abajo. La gente se sentó de a uno, mano con mano, sin guantes, de espaldas al centro para no mirarlo; Ismael encabezó una fila y Dekker otra. Nadia colgó el suero de una viga, y los voluntarios esperaron de pie con las mantas plateadas abiertas, para acostarlos de costado cuando se soltaran las manos. Malena filmaba desde la pared.
+Tomarse de las manos para repartir lo traían de las rondas de Capilla; el cartón, el suero y las mantas, de la playa. Las colchonetas formaron cuatro filas que salían de un punto junto al casco, con cartón abajo. La gente se sentó de a uno, mano con mano, sin guantes, de espaldas al centro para no mirarlo; Ismael encabezó una fila y Dekker otra. Nadia colgó el suero de una viga, y los voluntarios esperaron de pie con las mantas plateadas abiertas, para acostarlos de costado cuando se soltaran las manos. Malena filmaba desde la pared.
 
 Susana entró del brazo de un voluntario y se sentó en la colchoneta de la izquierda del casco, a la cabeza de la primera fila. Las cuatro filas se unieron por las puntas en una sola cadena. A Susana le quedó una mano libre, y la estiró.
 
