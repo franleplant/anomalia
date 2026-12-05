@@ -1,0 +1,1 @@
+- cap-26 v43 (claridad): el escritor agregó que cada aviso repite en inglés lo mismo que su carbónica; no está confirmado en otros capítulos: continuidad lo verifica en el cierre de la vuelta 3.
