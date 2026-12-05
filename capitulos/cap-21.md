@@ -148,9 +148,9 @@ El martes amaneció con la primera aguanieve. La física se sentó a la mesa de 
 
 —Los minutos de ayer —dijo ella sin levantar la cabeza—. ¿Eran de reloj o de radio?
 
-—De radio. El de la cocina marcaba once menos que los pitidos.
+—De radio. Pero el reloj lo corro yo, a ojo, hasta donde me dice el cuerpo. Once, más o menos.
 
-Ella subrayó algo. Al pie de la hoja escribió un número y lo encerró en un círculo.
+Ella anotó «≈ 11, a ojo» y lo subrayó. Al pie de la hoja escribió un número y lo encerró en un círculo.
 
 —¿Cuánto se tarda remando? —dijo.
 

@@ -148,9 +148,7 @@ En la otra punta, Pedro corrió la silla. —¿Me pasa las dos posiciones? —le
 
 Dekker le leyó las dos, grados y minutos, y lo que Dalldorf había escrito de las máquinas. Gastón le pasó una servilleta y una birome. Pedro hizo dos columnas y una flecha, con la letra chica y derecha.
 
-—Al crepúsculo estaban acá —dijo, hacia la servilleta—. A la marcha que anotó, nueve nudos de noche, a esa hora del día siguiente tendrían que estar acá. Dalldorf observó otra posición. Con la corriente de Brasil descontada, la observada de la tarde siguiente queda unas cuarenta millas atrás. Son millas que el barco no anduvo.
-
-Tachó una línea, escribió otra debajo y levantó la servilleta. —Cuatro horas y media sin nadie al timón —dijo—. Cuarenta millas a nueve nudos.
+—Cuatro horas y media sin nadie al timón —dijo, y levantó la servilleta—. Cuarenta millas a nueve nudos.
 
 Lucía la anotó en la planilla tal como él la había dicho. Al margen escribió «P. F.». Dekker dejó la lapicera sobre el cuaderno y tardó en volver a agarrarla.
 
@@ -168,7 +166,7 @@ Era la frase que Javier había dicho en Los Tilos. Pedro se levantó y abrió la
 
 —«Un cajón del largo de un ataúd, o algo más, cruzó el lago de noche en lancha, sin luces, y 6 hombres lo subieron a la casa de Inalco. Son los muebles del Führer».
 
-Pedro sacó unas fotocopias: los avisos de MARINO que la embajada copiaba a Washington, los que Lucía conocía de la cocina de Mar del Plata. Puso cada una debajo de la carbónica de su mismo día y su mismo mes. Agosto de 1945 era un mes después de la costa. En 1949 el cajón cruzaba el lago. El aviso de noviembre de 1952 llegaba dos días después de la noche del Brazo.
+Pedro sacó unas fotocopias: los avisos de MARINO que la embajada copiaba a Washington, los que Lucía conocía de la cocina de Mar del Plata. Puso cada una debajo de la carbónica de su mismo día y su mismo mes. Agosto de 1945 era un mes después de la costa. En 1949 el cajón cruzaba el lago. El aviso de noviembre de 1952 llegaba dos días después de la noche del Brazo. La primera de agosto de 1945 tenía al pie, debajo de MARINO, una línea a mano: «Entregado en mano, 13/8». Pedro sacó de la campera el recibo de San Antonio Este y lo puso al lado. Era la misma letra, inclinada, con las mayúsculas de escuela.
 
 De vuelta en su punta, Pedro copió en otra servilleta, sin tachar, el parte que había encontrado en el archivo, y la puso a la cabeza de la fila.
 

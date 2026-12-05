@@ -194,6 +194,8 @@ Buscó la página de la fundación de Caroline Pfister. Debajo de la foto del ab
 
 —Este estaba en Capilla con la señora. Anotaba en un cuaderno y fue el que preguntó por el péndulo. —Bajó hasta el nombre—. Y ella dijo «My grandfather’s protocols».
 
+Lo que había visto en la cámara no lo respaldaba ningún papel. Si el protocolo de Pfister anotaba a la chica del cartón, era el primero.
+
 Lo buscó por sus artículos de física, encontró un correo y escribió en castellano, con Pedro al lado.
 
 > Su protocolo tiene una operadora número 17. Yo la vi.
