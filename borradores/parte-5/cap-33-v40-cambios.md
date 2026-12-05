@@ -1,0 +1,21 @@
+# cap-33 v40 · cambios (modo 2, fluidez)
+
+Base: copia del canónico (`capitulos/cap-33.md`). Lectura: `informes/refinado/fluidez-cap-33.md`. Palabras: 3860 → 3310 (cambio estimado 10 %, por debajo del 35 %).
+
+Anclas del ledger presentes en el capítulo, intactas: P-070 («Había una señora que cantaba», «En una casa con galería. De espaldas. No le vi la cara.», «Hacía unos ruiditos con la lengua, como gotas en una chapa.», «una chica sin pelo que decía nombres») y P-521 («En la orilla, Olaciregui le dio la espalda al de los guantes.»). Siguen en página los pagos de P-030, P-038, P-048 («Me acuerdo de todo»), P-049, P-053, P-054, P-055, P-071 (la piedra blanca), P-077 (la voz de Olaciregui), P-090 (diez minutos por mano), P-092 («22.30 3 linternas al vecino. ¿Llamó?»), P-099 (el suero colgado del remo), P-170 (el patrón del kilo) y P-503 (el seguro ido).
+
+## Cambios
+
+1. **La planilla al despertar** (ítem 1). Fuera la descripción de la letra de Gastón y la columna en blanco, las preguntas de Lucía que releían los asientos («¿Llamó?», «¿Volvió? —No.»), los siete hombres entre las velas y la segunda descripción de la lancha atada. Quedan los asientos con las horas de entrada y salida, las tres linternas con el llamado sin confirmar, Facundo hacia la ruta con la huella cortada, Funes y sus seis, Tomás que amarra y mira la ladera, y el Kp 2 con la réplica de Gastón.
+2. **El radio de la piedra blanca** (ítem 2). Fuera el croquis, el tamaño y la nieve de la piedra, los fuegos marcados, el reparto de la leña de Facundo, el inventario de contratados y hombres del malacate contra la ladera y «el agua está más mansa». Las órdenes de Lucía (radio, fuegos, evacuar la franja) van en una réplica; la respuesta a Gastón se parte en dos y el acto del lápiz hacia Olaciregui corta la réplica en lugar de cerrarla. Quedan la cuenta de pasos, los ausentes dentro del radio, las piedras que se pueden frenar, Olaciregui como seguro, la lancha reservada para el fijo y Medina que sube.
+3. **El seguro ido** (ítem 3). Fuera «Recién ahora le leía la espalda», el deíctico «ese hombre» y «lo de arriba». Queda dicho en claro: Olaciregui le dio la espalda al de los guantes, nadie le impide subir a la boca donde están las cargas, y a pie Lucía no llega a cruzar a los ausentes.
+4. **Tomás y el reloj** (ítem 4). Fuera «Tomás no se había movido de la orilla», la profundidad del agua, el bolsillo del saco y la mano izquierda, y la indicación repetida de volver a la lancha. «Me acuerdo de todo» pasa a párrafo propio. «Déjelo.» lleva el nombre de Lucía, porque se fue el acto que la identificaba.
+5. **Eslingas y faja** (ítem 5). Pedro ya no explica casco, apoyo, cable y rampa: queda el tirón de costado y la extracción de día con buzos. La faja va en tres oraciones, sin el hombre que sale del agua ni «El casco quedó donde estaba».
+6. **El primer relevo** (ítem 6). Fuera Pedro de pie con el brazo colgando, los sobacos y los talones, el cartón y las dos capas de abrigo, y la posición de Lucía junto al casco. Quedan el casco quieto, Tomás que arrima la campera, Nadia con la vía y el frío que pasa de doler a quemar.
+7. **Las tres voces** (ítem 7). Caroline entra con una sola identificación (la lancha de Wade Meridian, los guantes puestos, que el guante que se saca después necesita); fuera «la nieta de Pfister». La réplica de Ismael termina en «para el Descenso», sin la vuelta sobre el cerro. Fuera «Las tres voces se pisaban» (las réplicas ya se pisan en página) y la reflexión sobre Alabama, que subrayaba el encubrimiento ya ofrecido.
+8. **Medina bajada a empujones** (ítem 8). Fuera el punto del encuentro, los codos, el canto rodado, la vuelta de los viejos, los peregrinos que bajan solos, la nieve de las rodillas y el parte del forcejeo. Su parte queda en la boca abierta y nadie.
+9. **Caroline al agua** (ítem 9). Fuera el cruce de la franja y la segunda mención del canto rodado donde la sientan.
+10. **La mujer de Cosquín** (ítem 10). Fuera la explicación de los dos termos y la nevada en Cosquín. Queda «Yo soy de Cosquín» con el cebado, el dulce por orden de Nadia y las dos manos de Lucía.
+
+## No atendido
+- Nada de la lectura quedó sin atender. No toqué la visión de Lucía ni el regreso de Pedro con la mano que no cierra: son pago y costo del objeto.

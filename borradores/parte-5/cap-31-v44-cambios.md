@@ -1,0 +1,21 @@
+# cap-31 v44 · cambios (modo 2, fluidez)
+
+Base: copia del canónico (v43 = `capitulos/cap-31.md`). Lectura: `informes/refinado/fluidez-cap-31.md`. Palabras: 2916 → 2481 (cambio estimado 11 %, por debajo del 35 %).
+
+Anclas del ledger presentes en el capítulo, intactas: P-072 («Prometeme que no lo vas a tocar.», «En serio, Pedro.», «Te lo prometo.»), P-503 («Ahí no se sienta nadie.», «Él es el seguro.», «Entonces no hay seguro.»), P-504 («Primera vez en veinte años que mido algo con público», «quieto como un domingo», «Cada segundo, toda la noche, con la hora.»). Siguen en página los pagos de P-033, P-075, P-094, P-175 («Es palabra de Pfister.»), P-178, P-179, P-182, P-184, P-188 («La comisión tenía razón. Richter también vio algo») y P-517 («¿Se llama Ernesto?»).
+
+## Cambios
+
+1. **Las fotos de Richter** (ítem 1). Fuera la repetición de «once hojas» en la pregunta de Dekker (queda en la oración de Lucía), la carpeta, el zoom hasta los cuadrados, el segundo movimiento de la planilla («arrimó… tocó la pantalla»), «Se acercó la pantalla», «Dekker bajó el teléfono», la lapicera destapada y el lugar exacto del margen. La lectura de los contadores se parte en dos oraciones. Las dos réplicas de Dekker que quedaron seguidas (contadores e inercia) van en un solo párrafo. Quedan la reticencia de Lucía, la planilla junto a la traducción, la bola, Z en Silesia, los contadores, la tarde perdida, la inercia, la comisión, la soga y la nota en el margen.
+2. **El plan de Medina** (ítem 2). Fuera los dos teléfonos, el sello del juzgado, las cargas marcadas en el túnel, el lápiz que repasa la línea, el lápiz en la orilla dibujada y el plan doblado. La explicación de la teniente queda en una réplica con un acto adentro. Quedan el miércoles, la eslinga, la franja rayada, el alcance de las piedras sueltas, el momento de las cargas, el seguro y la advertencia del procedimiento.
+3. **El tensiómetro de Nadia** (ítem 3). Fuera el tensiómetro, el manguito y la pera (tres apariciones), la cifra de diez minutos con el agua a la cintura y la maniobra de «dos que no se metan». Quedan los trescientos, el agua a cinco grados (cifra que vuelve en cap-32), las manos que dejan de obedecer y el frío callado. La réplica siguiente de Nadia lleva su nombre, porque se fue el acto que la separaba.
+4. **La lancha del vecino** (ítem 4). Fuera la comparación con el bote de remos, la perita, la cuerda de arranque, el inventario de la silla de Tomás y la secuencia de la bujía. La vuelta de Lucía desde la cocina lleva media frase. El cierre de escena pide arrancar el motor en vez de tirar de la cuerda.
+5. **La llegada a la caravana** (ítem 5). El párrafo de traslado queda en tres oraciones: la estación, los tres autos que se quedó el retén (los de las armas) y la espera de Ismael por Funes. Fuera los días del lado del cartel, el alcance de la consigna de la jueza y las cadenas (no vuelven en el libro). Las requisas siguen al final de la escena, en la libreta del jefe del retén.
+6. **Pedro y Ernesto** (ítem 6). Fuera «Tomás conoce la costa» (ya dicho en la escena del vecino), el croquis que se deja otra vez y los lápices y fotocopias. El acto de Pedro de espaldas a la puerta pasa a párrafo propio antes de su confesión.
+7. **La senda y Nadia** (ítem 7). El relato indirecto de lo que Lucía le dijo a Julián pasa a media réplica suya, en el mismo párrafo que la anterior. Fuera la segunda cuenta de cuántos se le pueden ir a Nadia («treinta juntos… vías puestas»), que repetía el aviso de las manos.
+8. **Las boyas y la playa** (ítem 8). Fuera la pregunta que confirmaba la ubicación, el croquis girado y el lápiz dejado. Dekker busca el croquis y señala la playa en un solo acto.
+9. **Entrada de la última escena** (ítem 9). Fuera el préstamo del auto, el vuelo y los platos de Facundo; Malena llega «esa tarde».
+10. **La estación en el patio** (ítem 10). Fuera la batería, la pantalla con la línea casi plana y el temblor en nanoteslas. La consola se presenta en la misma oración que el trípode, para que Lucía se agache junto a algo ya visto.
+
+## No atendido
+- Nada de la lectura quedó sin atender. No corté más allá de lo marcado en la escena de los colectivos: la resistencia de Funes y la mujer de los dos dedos mueven la relación con Ismael.
