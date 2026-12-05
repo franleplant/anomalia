@@ -2,7 +2,7 @@
 
 > Se informa al Sr. Capitán de Navío (R) D. Pedro Freire que la documentación solicitada no se encuentra disponible para su consulta en razón de hallarse el archivo en proceso de reorganización. […] Oportunamente se comunicará […]
 
-El viernes, de vuelta en Mar del Plata, Pedro la leyó de pie en el pasillo de la oficina de personal de la Base, entre cajas de cartón con etiquetas de mudanza. A las nueve había pedido dos legajos, el de su padre y el del capitán de corbeta Zubiría, que le había hecho firmar el recibo a Javier, y la nota contestaba los dos con la misma frase. El teniente que se la había dado ya le hablaba, de espaldas, a un cabo con una caja contra el pecho.
+El viernes 19 de junio, de vuelta en Mar del Plata, Pedro la leyó de pie en el pasillo de la oficina de personal de la Base, entre cajas de cartón con etiquetas de mudanza. A las nueve había pedido dos legajos, el de su padre y el del capitán de corbeta Zubiría, que le había hecho firmar el recibo a Javier, y la nota contestaba los dos con la misma frase. El teniente que se la había dado ya le hablaba, de espaldas, a un cabo con una caja contra el pecho.
 
 —Esa no. Esa va con las del 45, al pabellón del portón.
 
@@ -34,7 +34,7 @@ Pedro siguió en la vereda. Basualdo fumó, mirando el puerto.
 
 Tiró la ceniza al cordón.
 
-—Lo de Informaciones no fue nunca al archivo general, capitán. Lo guardaba aparte un grupo de Informaciones, la Custodia. El lunes vienen los camiones, y las cajas del Especial 45 salen primero.
+—Lo de Informaciones no fue nunca al archivo general, capitán. La Custodia, un grupo de Informaciones, lo guardaba aparte, en el Especial 45. El lunes vienen los camiones, y esas cajas salen primero.
 
 —Busco a mi padre. Freire, Javier. San Antonio Este, 1945.
 
@@ -52,11 +52,11 @@ Tiró la ceniza al cordón.
 
 —Para una guardia, alcanzan —dijo Basualdo, y sacudió el atado.
 
-Al día siguiente era sábado, y feriado. Pedro le dio la hora y el lugar, y Basualdo se guardó el atado sin preguntar nada más.
+Mañana era sábado, y feriado. Pedro le dio la hora y el lugar, y Basualdo se guardó el atado sin preguntar nada más.
 
 * * *
 
-La Base tenía guardia de feriado y la plaza de armas vacía. Entraron por la guardia con la credencial de retirado de Pedro. Al cabo, que no había pedido explicaciones, Pedro le dio tres: el libro del centenario, unas fotos de su padre, un capitán que lo esperaba adentro. El cabo anotó el nombre y les levantó la barrera.
+El sábado a la noche, la Base tenía guardia de feriado y la plaza de armas vacía. Entraron por la guardia con la credencial de retirado de Pedro. Al cabo, que no había pedido explicaciones, Pedro le dio tres: el libro del centenario, unas fotos de su padre, un capitán que lo esperaba adentro. El cabo anotó el nombre y les levantó la barrera.
 
 Cruzaron el patio. El galpón de buzos quedaba a la izquierda. Pedro miró al frente, hacia la dársena, donde el único submarino amarrado estaba a oscuras.
 
@@ -64,7 +64,7 @@ En el pabellón, Basualdo metió la llave en la puerta chica, al costado del por
 
 —Del 82 —dijo Basualdo, y prendió el primero—. Zubiría firmaba todo por orden del General. En todos mis años de archivo no vi una orden del General.
 
-Pedro entró y cerró sin trabar. Prendió la linterna del teléfono; la pantalla le mostró la hora un segundo. Olía a cartón húmedo. Las estanterías de metal llegaban al techo y estaban llenas de cajas numeradas a mano, las más viejas con un sello violeta, «S.I.N.», que la humedad había corrido.
+Pedro entró y cerró sin trabar. Prendió la linterna del teléfono; la pantalla le mostró la hora un segundo. Olía a cartón húmedo. Las estanterías de metal llegaban al techo y estaban llenas de cajas numeradas a mano, las más viejas con el sello violeta del Servicio de Inteligencia Naval, «S.I.N.», que la humedad había corrido.
 
 Al lado del portón había una ventana alta, con un vidrio roto tapado con cartón. Por la parte sana se veía la punta encendida del cigarrillo de Basualdo.
 
@@ -82,7 +82,7 @@ La 31 estaba en el estante de abajo, atada con cinta de embalar. Pedro la cortó
 
 La letra la conocía de la hoja de libreta de la lata: inclinada, pareja, con mayúsculas de escuela. Era la de Zubiría, desde la fecha hasta el nombre del vigía. La de su padre estaba en un solo lugar, en la firma, torcida como en el recibo.
 
-Era el parte que Lucía le había descrito en el auto. El papel ya estaba escrito sobre la mesa cuando el oficial dijo «Usted estaba de guardia». Detrás, con un broche que había dejado su óxido en las dos hojas, había otro parte, este a máquina.
+Era el parte que Lucía había visto en su visión, en el auto: el que le habían dado a firmar a su padre. El papel ya estaba escrito sobre la mesa cuando el oficial dijo «Usted estaba de guardia». Detrás, con un broche que había dejado su óxido en las dos hojas, había otro parte, este a máquina.
 
 > San Antonio Este, 7 de julio de 1945.
 
@@ -92,7 +92,7 @@ Era el parte que Lucía le había descrito en el auto. El papel ya estaba escrit
 
 Dónde había estado el suscripto entre una hora y otra, el parte no lo decía. Su padre tenía dieciocho años y había estado esas horas con los ojos abiertos en una playa, y alguien había mirado el reloj al irse y al volver.
 
-Abrochada detrás, media hoja más: un acta del 18 de julio, el día del periscopio. «Se incineraron los papeles del puesto, incluido un (1) cuaderno en idioma alemán; testigo, Mro. J. Freire». Abajo, otra vez la firma torcida. El recibo de la lata decía «para su destrucción».
+Abrochada detrás, media hoja más: un acta del 18 de julio, el día del periscopio. «Se incineraron los papeles del puesto, incluido un (1) cuaderno en idioma alemán; testigo, Mro. J. Freire». Abajo, otra vez la firma torcida. El cuaderno sería el de navegación, el del recibo. El recibo de la lata decía «para su destrucción».
 
 Fotografió las tres hojas, y en adelante cada una que leía. Al fondo de la carpeta, suelta, había una ficha de cartulina.
 
@@ -102,13 +102,13 @@ Pedro había escrito esa palabra en las calificaciones de sus cabos buenos, los 
 
 Debajo, a máquina, con otra cinta y otra fecha: «Rev. 9/70. Caja personal: recibo; pañuelo con piedra negra. Se deja».
 
-Pedro la devolvió a su lugar, al fondo.
+Habían revisado la caja de su padre en el 70 y habían dejado las dos cosas adentro. Pedro devolvió la ficha a su lugar, al fondo.
 
 La carpeta de al lado, en el mismo legajo, se llamaba «Clausura». Adentro había un procedimiento de 1953, cuatro hojas a máquina, y un croquis: una ladera y una galería que bajaba desde una «boca de tierra» hasta una «cámara», con una línea que decía «nivel del lago». No había un nombre de lugar ni una coordenada en ninguna de las cuatro hojas. En la última hoja, a mano, encima del sello violeta «S.I.N.» y de la firma «A. Zubiría, C.C.»:
 
 «Tres (3) cargas: boca de tierra, túnel, cámara. Con lo que haya adentro».
 
-La ladera dibujada caía como la que había visto el martes 9 desde la playa de canto rodado, o como cualquier otra. En la tapa del legajo, sujeta con un clip nuevo, había una ficha en lápiz rojo, con otra letra.
+La ladera dibujada caía como la del Brazo, donde el martes 9 había visto bajar a los buzos, o como cualquier otra. En la tapa del legajo, sujeta con un clip nuevo, había una ficha en lápiz rojo, con otra letra.
 
 «Freire, P. — pregunta en el café del puerto por personal de Informaciones. 20/4. Comunicado».
 
@@ -118,15 +118,15 @@ Lo último del legajo era una hoja oficio con un encabezado a mano: «Bautismo»
 
 «5/96. Freire, P. Candidato. Hijo de J. Freire. No apto por exceso de escrúpulo».
 
-En mayo de 1996 había manejado el 505 gris de la flota hasta el Brazo, con Olaciregui al lado, y lo había esperado al volante frente a la casa del viejo. A la vuelta, de noche, en la ruta, Olaciregui abrió en la falda el paquete de papel de diario, y Pedro le preguntó una sola cosa: «¿Quién es el viejo, señor?». Olaciregui no contestó. Pedro no volvió a preguntar en treinta años.
+En mayo de 1996 había manejado el 505 gris de la flota hasta el Brazo, con Olaciregui al lado, y lo había esperado al volante frente a la casa de Tomás Yáñez. A la vuelta, de noche, en la ruta, Olaciregui abrió en la falda el paquete de papel de diario, y Pedro le preguntó una sola cosa: «¿Quién es el viejo, señor?». Olaciregui no contestó. Pedro no volvió a preguntar en treinta años.
 
 Sostuvo el teléfono sobre la hoja y le sacó la foto, con su renglón en el medio.
 
 Iba a guardar el legajo como lo había encontrado, con la hoja oficio todavía en la mano, y al agacharse la linterna dio en el estante de abajo. Entre dos cajas de cartón había una caja de plomo chica, envuelta en film, con un rótulo a mano: «H-9 — 1997».
 
-Lucía había dicho ese código en la sala de Bariloche: que en 1953 esa piedra se llamaba H-9 y estaba tibia. Pedro no la había entendido entonces. Le sacó una foto sin tocarla.
+Lucía había dicho ese código en la sala de Bariloche: que en 1953 la muestra de su caja, la S-114, se llamaba H-9 y estaba tibia. Pedro no la había entendido entonces. Le sacó una foto sin tocarla.
 
-La caja de cartón de al lado tenía pegado en la tapa un índice de 1997, una hoja a máquina con renglones cortos: «Caja 44: sin novedad». «Caja 45: v. índice 1979». «sobre Centro Atómico Bariloche: entregado; constancia en poder del destinatario». Pedro fotografió la tapa con todo lo demás y se enderezó. Por la ventana, la punta encendida ya no estaba.
+La caja de cartón de al lado tenía pegado en la tapa un índice de 1997, una hoja a máquina con renglones cortos: «Caja 44: sin novedad». «Caja 45: v. índice 1979». «Sobre para el Centro Atómico Bariloche: entregado; constancia en poder del destinatario». Pedro fotografió la tapa con todo lo demás y se enderezó. Por la ventana, la punta encendida ya no estaba.
 
 * * *
 
@@ -162,9 +162,9 @@ Lo escribió así y le dio vuelta el formulario.
 
 —Leelo y firmá.
 
-En «Hora de ingreso» había escrito «21.08». Era la hora que la pantalla le había mostrado en la puerta, al prender la linterna. En «Elementos en poder del causante»: «Sin elementos».
+En «Hora de ingreso al pabellón» había escrito «21.08». Era la hora que la pantalla le había mostrado en la puerta, al prender la linterna. En «Elementos en poder del causante»: «Sin elementos».
 
-Pedro levantó la vista. Ella miraba el formulario. La hora no se la había preguntado. Y el teléfono no se lo había pedido a propósito.
+Pedro levantó la vista. Ella miraba el formulario. La hora no se la había preguntado. Y el teléfono no se lo había pedido a propósito. Lo había visto, y lo había dejado fuera del acta.
 
 Pedro firmó. La teniente firmó al lado, «V. Medina, TN», sin mirarlo, y llamó por el interno al oficial de servicio, que dispuso el arresto. El cabo le pidió el cinturón.
 
@@ -206,7 +206,7 @@ Olaciregui manejó por la costanera, despacio, con las dos manos en el volante.
 
 —Igual es bueno, a los noventa y nueve. —Esperó a que pasara un colectivo—. ¿Y La Angostura? Linda en junio.
 
-Pedro no le había dicho La Angostura a nadie de la Base. Un semáforo después, con el mismo tono, Olaciregui agregó que la cerradura del pabellón la cambiaban el lunes y que al suboficial Basualdo le iban a retirar el pase de la Base.
+Pedro no le había dicho La Angostura a nadie de la Base. A Lucía se lo había escrito desde ese teléfono. Un semáforo después, con el mismo tono, Olaciregui agregó que la cerradura del pabellón la cambiaban el lunes y que al suboficial Basualdo le iban a retirar el pase de la Base.
 
 —Una pena —dijo—. Era un buen archivero.
 
@@ -228,7 +228,7 @@ Buscó el recibo en una carpeta y se lo mostró. Donde iba el nombre del que pag
 
 —La trajo un señor, en efectivo. Un señor muy amable. No se preocupe, que no es un desconocido: es el mismo que en abril vino por las llaves de la casa de don Javier, el sábado 18, para traerle el abrigo del ropero. Las devolvió el lunes.
 
-Las llaves de la casa del Puerto, las que Los Tilos guardaba con los papeles de su padre, habían estado en manos de ese hombre del sábado al lunes, y el domingo a la noche el hombre de la escalera había abierto con llave. Pedro guardó el sobre.
+Las llaves de la casa del Puerto, las que Los Tilos guardaba con los papeles de su padre, habían estado en manos de ese hombre del sábado al lunes, y el domingo a la noche el hombre de la escalera había abierto con llave la puerta del patio. Pedro guardó el sobre.
 
 —Desde hoy, nadie retira nada de mi padre sin llamarme a mí —dijo—. Ni llaves ni ropa. Ni un papel.
 

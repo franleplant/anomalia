@@ -6,7 +6,7 @@ El viejo lo dijo con la gata en brazos, después de mirarlo de los zapatos al pe
 
 Pedro tenía todavía la mano levantada para el segundo golpe. La bajó.
 
-El domingo a la noche había llamado a Los Tilos desde un hotel de El Cruce con la mitad de las persianas bajas hasta julio.
+El domingo a la noche, con la visita ya perdida, había llamado a Los Tilos desde un hotel de El Cruce con la mitad de las persianas bajas hasta julio.
 
 —Este domingo no voy, Rosa.
 
@@ -14,13 +14,13 @@ El domingo a la noche había llamado a Los Tilos desde un hotel de El Cruce con 
 
 —¿Se lo creyó?
 
-—Se puso derecho en la silla. Después me pidió que se la diera vuelta para la ventana. —Rosa le dijo algo a alguien en guaraní, lejos del teléfono—. El caldo se lo guardo.
+—Se puso derecho en la silla. Después me pidió que le girara la silla hacia la ventana. —Rosa le dijo algo a alguien en guaraní, lejos del teléfono—. El caldo se lo guardo.
 
-Pedro cortó y se quedó con el teléfono en la mano, frente al lago.
+Pedro cortó y se quedó con el teléfono en la mano, frente al lago. El cabo de guardia era él.
 
-El lunes había encontrado la casa por la dirección del sobre. Lucía le había mandado una foto.
+Esa mañana, lunes, había encontrado la casa por la dirección del sobre, que Lucía le había mandado en una foto.
 
-Ahora, desde el escalón, Pedro se dio vuelta. El auto alquilado estaba donde lo había dejado, frente a la ventana de la cocina. Detrás de ese vidrio, una tarde de mayo de los noventa, había estado el viejo. Pedro lo había mirado por el parabrisas todo lo que duró el té, con el motor en marcha y el uniforme puesto. Cuando el viejo se asomó, Pedro le sostuvo la mirada.
+Ahora, desde el escalón, Pedro se dio vuelta. El auto alquilado estaba donde lo había dejado, frente a la ventana de la cocina. Detrás de ese vidrio, una tarde de mayo de los noventa, había estado el viejo. Pedro lo había mirado por el parabrisas todo lo que duró el té, con el motor en marcha y el uniforme puesto. Cuando el viejo se asomó, Pedro le sostuvo la mirada. El té lo tomaba con Olaciregui, su jefe de entonces.
 
 Olaciregui había bajado del auto con un paquete chico, envuelto en papel de confitería. «Esperame acá». Había golpeado una vez y había entrado por esta puerta, la misma.
 
@@ -66,7 +66,7 @@ Tomás bajó la loza buena del aparador de a una pieza, con las dos manos. La te
 
 —Esto es para las visitas —dijo Pedro.
 
-—Porque usted ya vino una vez. —Puso la tetera en el centro—. ¿Le dieron las masas, aquella vez? Yo le mandé al chofer.
+—Porque usted ya vino una vez. —Puso la tetera en el centro—. ¿Le dieron las masas, aquella vez? Yo se las mandé al chofer con el otro.
 
 —Se las comió él en la ruta —dijo Pedro—. Todas.
 
@@ -106,7 +106,7 @@ Eligió la silla que daba a la puerta. Tomás se sentó en el banco de la ventan
 
 Sirvió. El té salió negro, y Tomás no le ofreció azúcar ni leche. Se puso la taza entre las dos manos.
 
-—¿Usted sigue con ellos?
+—¿Usted sigue con los de la Marina?
 
 —Retirado.
 
@@ -124,11 +124,11 @@ Sirvió. El té salió negro, y Tomás no le ofreció azúcar ni leche. Se puso 
 
 —¿Y usted para qué lo quiere saber?
 
-—Porque a mi padre le falta un pedazo de una noche, y yo no sé cuál.
+—Porque a mi padre le falta un pedazo de una noche, y yo no sé qué parte.
 
 Tomás le acercó el plato del pan casero, que nadie había tocado.
 
-—Lo de la puerta —dijo Pedro—. Yo nunca vi el cuaderno, y mi padre nunca dijo de qué fue testigo.
+—Lo que le dije en la puerta —dijo Pedro—. Yo nunca vi el cuaderno, y mi padre nunca dijo de qué fue testigo.
 
 —Testigo —dijo Tomás—. ¿El papel lo trae?
 
@@ -166,11 +166,11 @@ Tomás le sirvió a Pedro un chorrito en la taza llena, y el té se derramó en 
 
 Pedro secó el plato con el repasador.
 
-—El joven me dijo una cosa en alemán —dijo Tomás—. Yo no sé alemán. Pero se entendía. ¿El suyo qué vio?
+—El joven me dijo una cosa en alemán —dijo Tomás—. Yo no sé alemán. Pero se entendía. ¿Su padre qué vio?
 
-Pedro pensó en la astilla, que a esa hora estaba en un bolsillo de Lucía, y en la mano abierta de su padre encima de ella, en Los Tilos.
+Pedro pensó en la astilla, que a esa hora estaba en un bolsillo de Lucía, y en la mano abierta de su padre encima de la piedra, en Los Tilos.
 
-—No sé —dijo—. Ochenta años callado. Ahora le dice a la enfermera que ella estaba de guardia.
+—No sé —dijo—. Ochenta años callado. Ahora le dice a la enfermera: «Usted estaba de guardia».
 
 —¿Ella le cree?
 
@@ -260,7 +260,7 @@ Se oyó un teclado, y paró.
 
 —¿El oficial? ¿Tiene nombre?
 
-—El que figure en un papel.
+—Quiero un papel que lo nombre.
 
 —¿Vos lo conocés?
 
@@ -298,10 +298,10 @@ Enfrente, del otro lado del Brazo, al pie de la ladera, casi contra la piedra, h
 
 Pedro sacó del bolsillo unos prismáticos chicos. Era una lancha de trabajo. Buscó una identificación en el casco. No vio nombre ni bandera.
 
-Estaba fondeada a menos de un largo de la piedra, con un cabo de popa tendido a la roca. En la proa, un hombre seguía largando el cabo, mano sobre mano. Este bajaba a pique: el ancla tenía que estar muy abajo, al pie mismo de la ladera.
+Estaba fondeada a menos de un largo de la piedra, con un cabo de popa tendido a la roca. En la proa, un hombre seguía largando otro cabo, mano sobre mano; ya había largado mucho. Este bajaba a pique: el ancla tenía que estar muy abajo, al pie mismo de la ladera.
 
 En la borda se sentaron dos hombres de negro, con capucha y tanques. Se dejaron caer de espaldas y el agua gris los borró. El de la caña recogió la línea, cambió la carnada y volvió a tirar.
 
-Pedro buscó algo para escribir. Tenía la birome del hotel y el tique de la cena del domingo. Tomó el rumbo de la lancha con la brújula del teléfono y escribió en el dorso, apoyado en la rodilla: «Mar. 9. Lancha sin nombre, al 300 desde la playa, contra la ladera. Mucho cabo. Cae a pique. 2 buzos. 11.40».
+Pedro buscó algo para escribir. Tenía la birome del hotel y el tique de la cena del domingo. Tomó el rumbo de la lancha con la brújula del teléfono y escribió en el dorso, apoyado en la rodilla: «Mar. 9/6. Lancha sin nombre, rumbo 300° desde la playa, contra la ladera. Mucho cabo. Cae a pique. 2 buzos. 11.40».
 
 Cuando levantó la vista del papel, el agua junto a la piedra estaba lisa.

@@ -6,7 +6,7 @@ La posdata era lo último de la hoja, en pluma, con la misma letra inclinada del
 
 > P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.
 
-Subrayó con el lápiz la última oración. A una trampa le alcanzaba con «Venga sola»; los relojes que se atrasan eran su planilla.
+Subrayó con el lápiz la última oración. A una trampa le alcanzaba con «Venga sola»; los relojes que se atrasan eran su planilla. ¿A Yáñez también le faltaban minutos?
 
 Nadia entró al patio pasadas las diez a avisarle a qué hora la pasaban a buscar. Lucía le puso el cronómetro en la mano antes de que se sentara.
 
@@ -18,23 +18,25 @@ Lucía desató el pañuelo. La astilla salió gris y mate contra la tela, del la
 
 Lucía repitió el ensayo del jueves: la astilla entre la palma desnuda y la pesa, y la pesa quieta en el arco durante un minuto. Soltó la astilla sobre el pañuelo, y Nadia apretó el botón.
 
+Lucía parpadeó. Nadia paró el cronómetro.
+
 —Once minutos —dijo Nadia. Tenía dos dedos en la muñeca de Lucía, y no los sacó—. Y está bradicárdica, doctora.
 
 La escarcha se había ido de la sombra del espinillo. Lucía buscó el lápiz, se le cayó de los dedos y lo levantó del piso a la segunda.
 
-—Esto no lo vio nadie —dijo—. La segunda piedra.
+—Esto no lo vio nadie —dijo, y señaló la astilla—. La segunda piedra.
 
 —¿Y a quién le voy a contar?
 
-Lucía pasó en limpio la fila del jueves, la del video, y anotó la del día debajo:
+Lucía pasó en limpio la fila del jueves, la del video, y anotó debajo la del día, con lo que la cuenta de su padre esperaba para la Anomalía de Capilla:
 
-> Costo de 60 s de contacto (min)
+> Minutos de ausencia tras 60 s de contacto
 >
 > Capilla, jue. 18: 13,2
 >
 > Capilla, sáb. 20: 11,0 / esp. ~17,5
 
-Con lo hondo del campo de aquí, la hipótesis de su padre daba unos diecisiete y medio, y lo medido quedaba muy por debajo, lejos de toda costa. El jueves, en el mismo hostal y con la misma pesa, le había cobrado más, y en dos días el campo no se muda. Lo que costaba menos cada vez que se lo usaba tenía que estar en la piedra. Al lado de la última fila escribió «¿se despierta con el uso?». Empezó a tachar el verbo y lo dejó a medias.
+Con lo hondo del campo de aquí, la hipótesis de su padre daba unos diecisiete y medio, y lo medido quedaba muy por debajo, lejos de toda costa. El jueves, en el mismo hostal y con la misma pesa, la astilla le había cobrado trece; hoy, once. En dos días el campo no se muda. Lo que costaba menos cada vez que se lo usaba tenía que estar en la piedra. Al lado de la última fila escribió «¿se despierta con el uso?». Empezó a tachar el verbo y lo dejó a medias.
 
 Nadia le devolvió el cronómetro.
 
@@ -44,7 +46,7 @@ Nadia le devolvió el cronómetro.
 
 —Se lo dije. ¿Y esta noche qué le va a preguntar?
 
-—Quién la tocó.
+—Quién tocó la del Umbral.
 
 —¿Eso es todo?
 
@@ -68,7 +70,7 @@ La astilla estaba en el bolsillo derecho del pantalón, envuelta en el pañuelo,
 
 Funes le miró el bolsillo derecho y tardó en correrse. Fue a la ronda, justo a la derecha de Julián, dos lugares más allá de ella, con la mochila detrás de los talones. Nadia se acomodó a la izquierda de Lucía. Cuando la luna se fue detrás de las sierras, Ismael pidió los frontales apagados y el pastizal desapareció. Quedó el pueblo abajo, y el crujido de las mantas plateadas al caer al pasto. Se sacaron los guantes. Ismael abrió la cajita de madera, le puso a Lucía la piedra en la palma derecha, dejó la cajita abierta en el piso, a sus pies, y fue a ocupar su lugar enfrente, con la túnica clara.
 
-La piedra estaba más caliente que la mano. En la izquierda tenía el cronómetro de su padre, y los dedos de Nadia cerrados sobre los suyos alrededor de la caja de metal. Le había pedido a Nadia una sola cosa: que cuando volviera le sacara el cronómetro de la mano y anotara la hora de cada uno, y que a los que volvieran antes les pidiera la hora de su propio teléfono. Julián, a la derecha, le tomó la muñeca con una mano más fría que la suya.
+La piedra estaba más caliente que la mano. En la izquierda tenía el cronómetro de su padre, y los dedos de Nadia cerrados sobre los suyos alrededor de la caja de metal. Le había pedido a Nadia una sola cosa: que, al volver, Nadia le sacara el cronómetro de la mano y anotara la hora de cada uno, y que a los que volvieran antes que ella les pidiera la hora de regreso que mostraban sus teléfonos. Julián, a la derecha, le tomó la muñeca con una mano más fría que la suya.
 
 —Antes de empezar, la cuenta —dijo Lucía, en voz alta, para que la oyeran los de la otra punta—. Esto cuesta lo que cuesta y se reparte entre todos. El foco paga más. Yo voy a pagar más o menos la séptima parte. Ustedes, entre media hora y tres cuartos cada uno. El que no quiera pagar eso, que suelte ahora.
 
@@ -82,11 +84,13 @@ Ismael dio la fórmula. Pidió permiso para subir, en plural y despacio, y la ro
 
 —Subimos —dijo Ismael.
 
-Sintió que Julián le apretaba la muñeca, y abrió la mano. Con la piedra todavía en el aire, Nadia apretó el botón, y Lucía sintió el clic en la mano izquierda, debajo de los dedos de Nadia.
+Sintió que Julián le apretaba la muñeca, y volcó la palma sobre la cajita. Con la piedra todavía en el aire, Nadia apretó el botón, y Lucía sintió el clic en la mano izquierda, debajo de los dedos de Nadia.
 
 Una mano con cal en las uñas entra en un cajón de piedras al lado de una estufa, y se cierra sobre la más caliente. Al fondo del galpón hay otro cajón abierto, y adentro algo curvo, gris, mate, del largo de un hombre acostado. Una muchacha rapada dice nombres y no para. Un hombre con uniforme de las SS apoya la palma en lo gris, una vez, mirando hacia la puerta, y la saca. Un muchacho en una rompiente, con el agua a la cintura. Una mano de hombre en la consola de un auto, sobre una piedra negra. Una cámara de piedra, y dos cuerpos en el piso. Ella, vista desde arriba, inclinada sobre la bomba de vacío.
 
 De noche, una mesa de laboratorio. Una mano aprieta el botón de un cronómetro, y no tiembla. Una letra apretada anota la hora. El cronómetro es este, el de la mano izquierda de Lucía, debajo de los dedos de Nadia.
+
+Era la letra del papel del forro, la de su padre. La mano de su padre, de noche, y sin temblar.
 
 Ya no había manos. Una voz de mujer cantaba lejos, sin nada que ver, en una lengua que Lucía no conocía.
 
@@ -99,6 +103,8 @@ Una mujer de campera violeta le preguntó si ese era su papá.
 Nadia le puso en la mano la planilla y el lápiz. Le preguntaron por la muchacha rapada que decía nombres; Lucía la tenía anotada desde mayo, en la hoja treinta y uno de su cuaderno. Por la voz que cantaba no preguntó nadie. Lucía escribió en su fila, al lado de la hora, «al final, sola: una voz».
 
 —La nave existe —dijo Ismael, con los brazos levantados y la túnica abierta sobre la campera—. Está viva. Esta noche la vimos todos, hermanos, y nos llama. ¿Cuándo tocó la hermana nuestra piedra? Nunca. Y la piedra la conocía.
+
+La piedra del Umbral también le había mostrado la barranca: la palma de Pedro sobre la astilla de Javier.
 
 La mano de Pedro en la consola tenía tres semanas. La piedra seguía escribiendo.
 
@@ -140,7 +146,7 @@ A las siete del domingo Nadia golpeó la puerta de la pieza. Tenía puesta la ro
 
 —Se acostó en el colchón de al lado del mío. No sé a qué hora se levantó. No sé.
 
-En la casa del Umbral, Ismael había sacado la cajita a la mesa del patio, abierta sobre el paño azul, y pasó la mañana en el teléfono, con los que tenían auto, preguntando si alguien había llevado a Julián a la terminal. En el perchero de la entrada faltaba una campera de algodón gris.
+Cuando llegaron a la casa del Umbral, Ismael ya había sacado la cajita a la mesa del patio, abierta sobre el paño azul, y pasó la mañana en el teléfono, con los que tenían auto, preguntando si alguien había llevado a Julián a la terminal. En el perchero de la entrada faltaba una campera de algodón gris.
 
 A las doce el patio olía a pasto quemado, y en el capó de los autos de la calle empezó a juntarse una ceniza fina. Un vecino que pasaba con la radio de bolsillo dijo desde la tranquera que la provincia había cerrado el cerro, por un foco al norte, y que no subía nadie hasta nuevo aviso.
 
@@ -172,13 +178,13 @@ Una llovizna fina empezó a la tarde. Lucía fue a la comisaría caminando y cal
 
 —Los del Umbral. —Abrió el libro de guardia—. Le tomo la denuncia.
 
-—Entonces anote también esto. —Lucía puso la tapa de la cajita sobre el mostrador—. Ese chico no camina. Está quieto donde se sentó. Un hombre que tiembla aguanta un día ahí arriba, con este frío. Uno que no tiembla, mojado y con viento, aguanta horas.
+—Entonces anote también esto. —Lucía puso la tapa de la cajita sobre el mostrador—. Falta la piedra de esta caja. Si se la llevó y la tocó, ese chico no camina. Está quieto donde se sentó. Un hombre que tiembla aguanta un día ahí arriba, con este frío. Uno que no tiembla, mojado y con viento, aguanta horas.
 
 —¿Y usted cómo sabe que no tiembla? —dijo el comisario, sin tocar la tapa.
 
-—Porque el jueves estuve fuera de la ronda y los miré: mientras están afuera, nadie tiembla.
+—Porque el jueves estuve fuera de la ronda y los miré: mientras están ausentes, nadie tiembla.
 
-El comisario escribió «Según la declarante, horas, no días». Lucía se llevó la tapa. El lunes a la mañana Nadia amplió la denuncia con una foto de Julián, y la causa pasó al fiscal de Cruz del Eje. Lucía no entró.
+El comisario escribió «Según la declarante, horas, no días». Lucía se llevó la tapa. El lunes a la mañana Nadia amplió la denuncia con una foto de Julián, y la causa pasó al fiscal de Cruz del Eje. Lucía la esperó en la puerta de la comisaría.
 
 Cuando Nadia salió, abrió la mochila para guardar la copia y Lucía vio adentro dos bolsas de suero y un equipo de goteo enrollado. Una tercera bolsa le hacía bulto a Nadia debajo de la campera, contra la panza.
 
@@ -196,7 +202,7 @@ Cuando Nadia salió, abrió la mochila para guardar la copia y Lucía vio adentr
 
 El martes volvió a la casa del Umbral con la tapa de la cajita en el bolsillo. Ismael estaba en el salón, con la campera de *jean*, y la vitrina estaba abierta. Lucía le dejó la tapa en la mesa. Él la puso sobre la cajita vacía, cerró la vitrina y le dio una vuelta a la llave.
 
-—Usted tiene que declarar que se llevó la piedra —dijo Lucía—. El fiscal busca a un chico perdido que camina. Tiene que buscar a uno quieto, sentado en algún lado, con algo en la mano.
+—Usted tiene que declarar que Julián se llevó la piedra —dijo Lucía—. El fiscal busca a un chico perdido que camina. Tiene que buscar a uno quieto, sentado en algún lado, con algo en la mano.
 
 —La piedra está con los Hermanos, hermana. Y Julián también.
 
@@ -214,7 +220,7 @@ Entró primero Caroline Pfister Wade, con un tapado claro que no se sacó, y det
 
 Le dio la espalda a la mujer.
 
-—Ismael. Escúcheme una vez. Frenar un minuto un péndulo de un kilo me cobra once minutos quieta. Julián le pidió todo.
+—Ismael. Escúcheme una vez. Frenar un minuto un péndulo de un kilo me cobra once minutos quieta. Si Julián le pidió todo, lo pagó él solo.
 
 Detrás de ella, la lapicera del joven flaco dejó de rascar el papel. Él lo repitió bajito, palabra por palabra:
 
@@ -242,11 +248,11 @@ Ismael le abrió la puerta del patio. Nadia estaba en la tranquera. La acompañ�
 
 Abrió la mochila y sacó la planilla de la ronda. Se la dio doblada al medio, con el cronómetro de su padre encima.
 
-—Están todos —dijo—. El de Juli también.
+—Están todos —dijo—. El de Juli también, la hora en que volvió el sábado.
 
 Se fue caminando hacia el centro, con la mochila del suero en los dos hombros.
 
-En el hostal, mientras la dueña le cobraba las cinco noches, Lucía sacó el teléfono. El último mensaje de Pedro seguía siendo el del martes 9:
+En el hostal, mientras la dueña le cobraba las cinco noches, Lucía sacó el teléfono. El último mensaje que había leído de Pedro era el del martes 9:
 
 > Después le cuento.
 
@@ -260,7 +266,7 @@ Tuvo el dedo sobre su nombre. Guardó el teléfono y le pidió a la dueña el de
 
 —Estaba trabajando.
 
-—Fui otra vez a la comisaría, por lo del garaje. Que no hay novedad. Que si aparece algo me llaman.
+—Fui otra vez a la comisaría, por los cuadernos de tu papá. Que no hay novedad. Que si aparece algo me llaman.
 
 Del otro lado se oía la radio de la cocina. Lucía tenía la frase entera: *lo vi, estaba sobrio, vos tenías razón*. Su madre, que le terminaba todas las frases, esta vez no la ayudó.
 
@@ -270,7 +276,7 @@ Del otro lado se oía la radio de la cocina. Lucía tenía la frase entera: *lo 
 
 Cortó. Pagó la llamada y llevó el bolso a la terminal.
 
-En el banco de la terminal, con el bolso entre los pies, sacó la planilla. Si la piedra del Umbral le había mostrado a su padre, quizá la pieza grande del fondo del galpón lo guardaba entero. Y un viejo del Brazo Última Esperanza le había escrito en mayo que sabía dónde estaba lo que ella buscaba.
+En el banco de la terminal, con el bolso entre los pies, sacó la planilla. Si la piedra del Umbral le había mostrado a su padre, quizá la pieza grande del fondo del galpón guardaba entera aquella noche de su padre. Y un viejo del Brazo Última Esperanza le había escrito en mayo que sabía dónde estaba lo que ella buscaba.
 
 Arrancó una hoja en blanco del final de la planilla y escribió, para Tomás Yáñez, en letra de imprenta:
 
