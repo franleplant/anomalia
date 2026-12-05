@@ -2,7 +2,7 @@
 
 El cajón de los pañuelos había quedado entreabierto. Adentro asomaba el reloj de bolsillo de Anselmo, el de tapa de níquel, y debajo, un papel doblado en tres. En el banco de la ventana dormía la Chola, contra el vidrio empañado.
 
-Tomás oyó pasos en el camino de piedras y cerró el cajón con la cadera. Era el vecino del bote, con la gorra mojada de niebla. No quiso pasar.
+El último sábado de mayo, Tomás oyó pasos en el camino de piedras y cerró el cajón con la cadera. Era el vecino del bote, con la gorra mojada de niebla. No quiso pasar.
 
 —Me pararon en el pueblo —dijo desde la puerta—. Que mañana viene el caballero de mayo. A la tarde.
 
@@ -10,7 +10,7 @@ Tomás oyó pasos en el camino de piedras y cerró el cajón con la cadera. Era 
 
 —Eso dijeron. Que le avisara, nomás.
 
-Tomás le ofreció un mate, pero el vecino tenía el bote atado de una sola amarra.
+Tomás le ofreció un mate, pero el vecino tenía el bote atado de una sola amarra y quería volver antes de que se soltara.
 
 Bajó otra vez la loza del aparador y la lavó con el agua de la pava. El platito de la taza del visitante seguía en dos pedazos, al fondo del estante. Le puso uno de diario, blanco, que no hacía juego.
 
@@ -20,11 +20,11 @@ La Chola se acomodó.
 
 A la noche descolgó el reloj de la cocina para esperar los pitidos de la radio. Se había atrasado más que nunca. Con el reloj en la mano se acordó de un mayo, uno solo: el del visitante que bajó por la huella con el brazo enyesado hasta el hombro. Tomás le había partido las masas en pedacitos, en el platito de esa taza, y el hombre se las comió de a una, con la izquierda. Todos habían llegado por tierra, y él miraba el agua.
 
-Lo de abajo de la ladera se acordaba de ese mayo, quizá mejor que él. Setenta y tres años alguien había bajado a ver si el viejo se iba olvidando.
+Lo de abajo de la ladera se acordaba de ese mayo, quizá mejor que él. Seguía detrás de la boca tapada del túnel. Cada mayo, durante setenta y tres años, había bajado alguien a ver si el viejo se iba olvidando.
 
-Se acostó. En el borde del sueño oyó la voz del muchacho alemán, la de la cámara, que le pedía en su idioma lo mismo que aquella noche: «Hilfe».
+Se acostó. En el borde del sueño oyó la voz del muchacho alemán al que habían baleado en la cámara, que le pedía en su idioma lo mismo que aquella noche: «Hilfe».
 
-Tomás se levantó a oscuras y sacó la carta de debajo del reloj de su padre. En la cocina la dejó sobre la mesa y le puso el azucarero encima. Una punta del papel quedó afuera, del lado de la silla del visitante. Si preguntaba por el papel, se lo daba.
+Tomás se levantó a oscuras y sacó la carta de debajo del reloj de su padre. La había escrito para la física. En la cocina la dejó sobre la mesa y le puso el azucarero encima. Una punta del papel quedó afuera, del lado de la silla del visitante. Si preguntaba por el papel, se lo daba.
 
 * * *
 
@@ -38,7 +38,7 @@ El visitante le dio el paquete: té en hebras, por los noventa. Tomás nunca le 
 
 Detrás entró otro hombre, con guantes de cuero. Corrió hacia la pared la silla de la cabecera, la que no usaba nadie. En el piso quedaron a la vista las cuatro marcas claras de sus patas. Se quedó de pie en el hueco.
 
-—¿Le sirvo al caballero? —preguntó Tomás.
+—¿Le sirvo al caballero? —preguntó Tomás, mirando al de los guantes.
 
 —No se moleste —dijo el visitante.
 
@@ -112,7 +112,7 @@ Tomás se quedó en la ventana. Los buzos salían y volvían a bajar. En algún 
 
 Cuando volvió a mirar el agua, el sol se había corrido. El brillo se había ido de la lancha a las piedras de la punta. Tenía las piernas frías, y la estufa se había apagado.
 
-Salió sin campera. Bajó el camino de piedras hasta el muelle de tablas y soltó la amarra de su lancha, con el cabo duro de helada cortándole los dedos. La lancha empezó a irse hacia la de enfrente, y tiró del cabo para frenarla. Podía pedirle a la física que viniera.
+No recordaba haber apartado la vista. Salió sin campera. Bajó el camino de piedras hasta el muelle de tablas y soltó la amarra de su lancha para cruzar, con el cabo duro de helada cortándole los dedos. La lancha empezó a irse hacia la de enfrente, y tiró del cabo para frenarla. Podía pedirle a la física que viniera.
 
 La volvió a atar con un nudo de turista, dos medios nudos uno encima del otro. Su padre, cuando veía uno en un muelle, se lo hacía deshacer. No lo deshizo.
 
@@ -132,7 +132,7 @@ Cuando terminó, la lancha de enfrente ya no estaba.
 
 * * *
 
-El martes salió con la linterna cuando todavía era de noche. Al vecino no se la podía dar, y en el correo del pueblo la empleada era sobrina de la panadera.
+El martes salió con la linterna cuando todavía era de noche. No podía darle la carta al vecino, y en el correo del pueblo la empleada era sobrina de la panadera.
 
 Pasó el guardaganado pisando los caños y se paró al costado de la ruta con el sobre adentro del saco. Al rato aparecieron los faros, altos, viniendo del pueblo. Tomás levantó la linterna.
 
@@ -142,7 +142,7 @@ El colectivo internacional frenó resoplando. Al abrirse la puerta salió el cal
 
 —No, mijo. Le traigo un encargo, si no es molestia. Para Bariloche.
 
-Levantó el sobre. El chofer se inclinó desde el asiento y leyó el adelante a la luz del tablero.
+Levantó el sobre. El chofer se inclinó desde el asiento y leyó la dirección del sobre a la luz del tablero.
 
 —Hoy voy para Osorno. A la vuelta se lo dejo en Bariloche, en el Centro Atómico.
 

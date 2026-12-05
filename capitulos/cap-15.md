@@ -8,7 +8,7 @@ La primera cáscara le salió de medio centímetro. Facundo la levantó de la me
 
 —Más finito. Que pase la luz.
 
-La estufa de leña tiraba mal, y la cocina olía a ciprés quemado. En la heladera, sujeta con el imán de una pizzería, había una hoja impresa: la figura 3 de los portales. Desde la mesa no se leía el pie. Lucía agarró otra papa.
+La estufa de leña tiraba mal, y la cocina olía a ciprés quemado. En la heladera, sujeta con el imán de una pizzería, había una hoja impresa: la figura 3 de los portales. Era el gráfico del iridio que habían publicado los portales. Desde la mesa no se leía el pie. Lucía agarró otra papa.
 
 —¿No me vas a preguntar nada? —dijo.
 
@@ -26,7 +26,7 @@ Lucía la atajó contra el pecho, con el cuchillo todavía levantado.
 
 —Gastón.
 
-—El López está blanco desde la mitad para arriba. Y el campo está quieto, ni una tormentita, así que la estación la tengo armada en el galpón al pedo, al lado de un auto que no pregunto de quién es.
+—El López está blanco desde la mitad para arriba. Y el campo magnético está quieto, ni una tormentita, así que la estación la tengo armada en el galpón al pedo, al lado de un auto que no pregunto de quién es.
 
 Facundo le alcanzó un cuchillo. Gastón se sentó del otro lado de la bolsa y se puso a pelar.
 
@@ -34,11 +34,11 @@ Lucía dobló la manta sobre las rodillas. La papa siguiente le salió en una so
 
 * * *
 
-El jueves a la mañana le entró un correo desde una cuenta hecha de números.
+El jueves 4 de junio, a la mañana, le entró un correo desde una cuenta hecha de números.
 
 > hoy a las cuatro en el mirador de arriba del Moreno. el de los domingos de tu viejo. O.
 
-Facundo la llevó en la camioneta de reparto y la dejó en la curva de abajo. —Una hora —dijo—. Después se pasa.
+Facundo la llevó en la camioneta de reparto y la dejó en la curva de abajo. —Una hora —dijo—. Después te paso a buscar.
 
 Lucía subió por la banquina con la capucha puesta. En la explanada había un solo auto, con el motor en marcha y los vidrios empañados por dentro. Kreimer se estiró y le abrió la puerta del acompañante.
 
@@ -52,13 +52,13 @@ Al cuello de la camisa le sobraba un dedo, y a los hombros del saco, más. Desde
 
 —A ver. ¿Quién me busca?
 
-Kreimer esperó a que el limpiaparabrisas pasara una vez. —Todo el mundo, querida: el juzgado, que quiere un domicilio, la gerencia, que quiere un nombre para el informe, y los de la Marina, que este año andan más que otros inviernos.
+Kreimer esperó a que el limpiaparabrisas pasara una vez. —Todo el mundo, querida: el juzgado, que quiere saber dónde vivís, la gerencia, que quiere un nombre para el informe, y los de la Marina, que este año andan más que otros inviernos.
 
 Lucía pasó la manga por el vidrio de su lado.
 
 —Lo que te aconsejo es que hagas como la otra vez —siguió Kreimer—. Decís que la muestra estaba contaminada y que la faja la cortaste por exceso de celo, y firmás donde te pongan el dedo. En marzo sos la que mejor mide de este lado de la cordillera, y nadie se acuerda de por qué estuviste un invierno sin entrar.
 
-—Medí el blanco antes y después. La muestra estaba limpia.
+—Medí el blanco antes y después. La S-114 estaba limpia.
 
 —Una galería siempre avisa antes de venirse abajo. De una que avisó se sale caminando o en angarillas, y yo te pido que salgas caminando.
 
@@ -66,7 +66,7 @@ Lucía pasó la manga por el vidrio de su lado.
 
 —Entonces no te demoro más —dijo—, que con esta lluvia la banquina se pone fea para subir y bajar a pie.
 
-Antes de que ella abriera la puerta, Kreimer sacó del bolsillo del saco una llave atada con una cinta verde de regalo, con el moño mal hecho. —Por las plantas. Las del jardín se arreglan solas, pero las de adentro no, y vos sabés cuánto toma cada una, que me lo dejaste anotado en litros el verano de Trieste. —Se la dio—. Y por si me pasa algo.
+Antes de que ella abriera la puerta, Kreimer sacó del bolsillo del saco una llave atada con una cinta verde de regalo, con el moño mal hecho. —Por las plantas. Las del jardín de mi casa se arreglan solas, pero las de adentro no, y vos sabés cuánto toma cada una, que me lo dejaste anotado en litros el verano de Trieste. —Se la dio—. Y por si me pasa algo.
 
 Era la de la puerta de atrás, la de vidrio, de la casa de Dina Huapi.
 
@@ -82,7 +82,7 @@ A la noche, Lucía dijo que se iba a acostar. Gastón estaba secando la tabla de
 
 Despegó la figura de la heladera, dejó el imán en la puerta y la alisó sobre la mesa, de cara a ella. Facundo estaba adentro de la cámara de frío. En el pie, dentro de un recuadro, decía «tres corridas; 15/4, 22.41».
 
-—Esta caja la hacés vos, en el visor de la oficina —dijo Gastón, y corrió la tabla del pan—. Les escribís a los PDF en el margen igual que a los cuadernos. El 29 de abril a las tres y veinte cerré tu borrador en la compartida, y el pie era el viejo, sin recuadro. Y Facundo que me pega esto en la heladera para que me ría, y yo me reía, te juro que me reía todas las mañanas con la leche en la mano, hasta que hoy la miré de cerca y…
+—Esta caja la hacés vos, en el visor de la oficina —dijo Gastón, y corrió la tabla del pan—. Les escribís a los PDF en el margen igual que a los cuadernos. El 29 de abril a las tres y veinte cerré el archivo de tu borrador en la compartida, y el pie era el viejo, sin recuadro. Y Facundo que me pega esto en la heladera para que me ría, y yo me reía, te juro que me reía todas las mañanas con la leche en la mano, hasta que hoy la miré de cerca y…
 
 Se calló. Tenía el dedo sobre el recuadro.
 
@@ -98,9 +98,9 @@ Lucía tenía la campera puesta. En el bolsillo, la llave de la cinta verde; cer
 
 Gastón levantó el dedo de la hoja.
 
-—Lo sé desde el 30 —dijo Lucía—. El PDF con la caja se lo mandé el 29 a la tarde, a él solo, antes que a la revista.
+—Sé desde el 30 de abril que lo filtró él —dijo Lucía—. El PDF con la caja se lo mandé el 29 a la tarde, a él solo, antes que a la revista.
 
-—Y me tiraste el “avisale a la tele” en la cara, delante de todos. —Gastón se paró, y la silla se fue para atrás—. Y me dejaste cinco semanas ir a la biblioteca a cargar a mano, y anoche te sentaste a pelar en esta mesa y yo te tiré la manta, ¡yo te tiré la manta, Lucía, y vos sabías!
+—Y me tiraste el “avisale a la tele” en la cara, delante de todos. —Gastón se paró, y la silla se fue para atrás—. Y me dejaste cinco semanas ir a la biblioteca a cargar los datos a mano, sin usuario, y anoche te sentaste a pelar en esta mesa y yo te tiré la manta, ¡yo te tiré la manta, Lucía, y vos sabías!
 
 Barrió la tabla del pan con el brazo. La tabla pegó contra la estufa y cayó boca abajo, entre las migas.
 
@@ -114,7 +114,7 @@ La mano de Lucía siguió en el bolsillo. Gastón levantó la silla y se sentó.
 
 * * *
 
-El viernes abrió la planilla en la hoja del 17 de mayo. Gastón le dejó un mate al lado, sin una palabra, y salió para el Centro. Junto al renglón de la isla y a su propio «dunas y niebla: no cuadra», Lucía escribió «¿Huemul?», aunque de las agencias de la costanera ninguna tenía lancha a Huemul en junio.
+El viernes abrió la planilla en la hoja del 17 de mayo. Gastón le dejó un mate al lado, sin una palabra, y salió para el Centro. Junto al renglón de la isla que había descrito Javier y a su propio «dunas y niebla: no cuadra», Lucía escribió «¿Huemul?», aunque de las agencias de la costanera ninguna tenía lancha a Huemul en junio.
 
 Gastón volvió al mediodía con un sobre grande de Mesa de Entradas, del grupo, con «Etchart» escrito en birome. Se lo dio en la mano.
 
@@ -132,7 +132,7 @@ Se llevó la mano al bolsillo del pantalón, donde tenía la astilla en el pañu
 
 —Eso es lo que pasan en el noticiero —dijo Gastón— la semana antes de que encuentren a alguien en un pozo.
 
-Para sacar a alguien de un galpón con el portón cerrado, ella habría escrito eso mismo, con esas dos palabras. Y el americano tenía su teléfono, con las fotos de la planilla: cualquiera que lo hubiera abierto sabía qué buscaba ella.
+Para hacer salir a alguien de su escondite, ella habría escrito eso mismo, con esas dos palabras. Y el americano tenía su teléfono, con las fotos de la planilla: cualquiera que lo hubiera abierto sabía qué buscaba ella.
 
 A la tarde llamó a Pedro desde el inalámbrico. —Otra de un loco —le dijo—. Me llegó una carta al Centro. Dice que sabe dónde está lo que busco.
 
@@ -146,7 +146,7 @@ A la tarde llamó a Pedro desde el inalámbrico. —Otra de un loco —le dijo�
 
 —Entonces no le cuesta nada mandármela.
 
-Le sacó una foto a la carta y otra al sobre, con el remitente para arriba, y se las mandó desde el teléfono nuevo. Sabía adónde iban: al teléfono desde el que había llamado a su madre aquel jueves, tres días antes del garaje. Si era una trampa, que vieran que no la contestaba.
+Le sacó una foto a la carta y otra al sobre, con el remitente para arriba, y se las mandó desde el teléfono nuevo. Sabía adónde iban: al teléfono desde el que había llamado a su madre aquel jueves, tres días antes del garaje. Si le leían ese teléfono y la carta era una trampa, que vieran que no la contestaba.
 
 —La fecha es de hace un mes —dijo Pedro al rato— y el sobre no tiene estampilla. A esto lo trajo alguien.
 
@@ -154,7 +154,7 @@ Le sacó una foto a la carta y otra al sobre, con el remitente para arriba, y se
 
 Cortó. Dejó la carta en la otra punta de la mesa larga, lejos de la planilla.
 
-A las dos de la mañana estaba en la cocina, con la manta en los hombros. Afuera, los vidrios de la camioneta se habían puesto blancos. En el correo seguían las fotos de las once hojas del manuscrito alemán. Se las había mandado en abril, y la letra seguía sin dejarse leer. Más abajo había un mensaje del miércoles, de una Nadia Acosta, desde Rosario, con un video adjunto.
+A las dos de la mañana estaba en la cocina, con la manta en los hombros. Afuera, los vidrios de la camioneta se habían puesto blancos. En el correo seguían las fotos de las once hojas del manuscrito alemán. Se las había mandado a su propio correo en abril, y la letra seguía sin dejarse leer. Más abajo había un mensaje del miércoles, de una Nadia Acosta, desde Rosario, con un video adjunto.
 
 > Doctora, perdone que le escriba así.
 
@@ -166,11 +166,11 @@ En el video estaba el hombre del mantel de croché. El canal se llamaba Comunida
 
 —Soy Julián, de Rosario. Yo crucé el Umbral. Pedí permiso a los Hermanos, toqué la piedra y me fui, y cuando volví habían pasado horas, horas, y para mí fue nada. Volví con la boca tan seca que no podía hablar, con las manos heladas, y con una cosa que no sé decir. Como que alguien me estaba leyendo.
 
-Lucía paró el video y abrió la planilla en la hoja de Los Coihues, la de las tres ausencias. Estaba todo ahí.
+Lucía paró el video y abrió la planilla en la hoja de Los Coihues, la de las tres ausencias. Estaba todo ahí: las manos heladas y las horas perdidas después de tocar la piedra.
 
 Estiró la mano hacia el sobre, en la otra punta de la mesa, y la volvió a la planilla. —La piedra de Huemul.
 
-Si la de Ismael era otro pedazo de lo mismo, la isla no era la única piedra.
+La piedra que había tocado Julián era la de Ismael, y hacía lo mismo que la astilla. Si la de Ismael era otro pedazo de lo mismo, la isla no era la única piedra.
 
 A las tres le contestó a Nadia.
 
