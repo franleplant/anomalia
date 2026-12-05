@@ -122,7 +122,7 @@ Nadie frena para esperar a Fran. Él lee `informes/muestra.md`, los informes de 
 ### Bitácora, estado y commits
 - `libro.py bitacora "mensaje"` agrega una línea con fecha a `informes/bitacora.md`. El script la llama al empezar y terminar cada fase, al cerrar cada capítulo y ante cada falla.
 - `libro.py estado` reescribe `estado.md` desde los archivos (fase, Parte, último capítulo cerrado, siguiente). Ningún agente lo escribe a mano.
-- Commit al cerrar cada capítulo, cada informe y cada decisión de biblia. Todo es local: sin remoto, sin push. Borrar es mover a `.thrash/`.
+- Commit al cerrar cada capítulo, cada informe y cada decisión de biblia. Push a `origin` solo cuando Fran lo pide (nunca force-push). Borrar es mover a `.thrash/`.
 
 ### Pasos idempotentes
 Antes de cada paso, el script consulta si la salida ya existe (`herramientas/consulta.py`, con la misma lógica que `libro.py estado-paso ID PASO`: `dossier`, `v1`, `mecanico-vX`, `continuidad-vX`, `hechos-vX`, `notas-vX`, `juicio-vX-vY`, `cerrado`, `resumen`, `sabe`, `ledger`, `estado-hilos`, `lecciones`). Si la salida ya existe, el paso se saltea. Los pasos de cierre de un capítulo que no tienen archivo propio, y los pasos de fase, dejan una marca en `.trabajo/hecho/` (`ID-PASO`, la misma que `libro.py marcar ID PASO`), así que un corte entre `cerrar` y la memoria se repara al relanzar.
