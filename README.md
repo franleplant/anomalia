@@ -1,284 +1,286 @@
 # Anomalía
 
-**Una novela de unas 107.000 palabras, en castellano rioplatense, escrita de punta a punta por un pipeline de agentes de IA en 34 días.** Este repo tiene el libro terminado y todo lo que lo hizo: la biblia, las fichas, los 1.453 borradores, los informes de cada crítica y las herramientas.
+**A novel of about 107,000 words, written end to end by a pipeline of AI agents in 34 days.** The novel itself is written in Rioplatense Spanish; this README is in English. The repo holds the finished book and everything that made it: the bible, the chapter cards, the 1,453 drafts, the reports from every round of criticism, and the tools.
 
-> **English summary.** *Anomalía* is a ~107,000-word Spanish-language (Rioplatense) techno-thriller written end to end by AI agents between 1 November and 5 December 2026, directed by one person (Fran) who set the rules, read samples and gave notes, but wrote no prose. Claude Code subagents (Opus 5.5 for prose and design, Haiku 5.5 for mechanical passes and shell steps, Sonnet 5.5 as a blind judge) did research, design, drafting and revision; from 30 November, OpenAI's Codex CLI took over criticism, verification and blind judging. Measured from local transcripts: **≈9.4 billion tokens in total** (≈8.5 billion Claude + ≈0.8 billion Codex; about 92% are cache reads), **≈81,000 Claude API responses, ≈10,400 subagent runs, ≈780 Codex sessions, 780 commits**, about **166 hours of machine activity** spread over 18 days, and **91 messages typed by the human**. The finished book is [`manuscrito/anomalia.md`](manuscrito/anomalia.md). Every number below says how it was measured.
+> One person, Fran, set the rules, read samples and gave notes, but wrote no prose. Everything else was done by agents, and every number below says how it was measured.
 
 ---
 
-## De qué trata
+## What it's about
 
-Bariloche, otoño de 2026. Lucía Etchart, física del Centro Atómico, cataloga cajas olvidadas de la isla Huemul, el proyecto nuclear fallido de Perón, y encuentra una muestra con una firma isotópica que nadie podía fabricar en 1952. En Mar del Plata, Pedro Freire, capitán de navío retirado, encuentra entre los papeles de su padre un recibo de julio de 1945, el mes en que un submarino alemán se rindió en ese puerto. En el Nahuel Huapi, un lanchero de noventa años le sirve el té, cada primer domingo de mayo, a un oficial de la Armada. Los tres viven dentro de la Anomalía del Atlántico Sur, donde el campo magnético de la Tierra es más débil. (Resumen de la contratapa, [`informes/contratapa.md`](informes/contratapa.md).)
+Bariloche, autumn 2026. Lucía Etchart, a physicist at the Centro Atómico, is cataloguing forgotten boxes from Huemul Island, Perón's failed nuclear project, and finds a sample with an isotopic signature nobody could have produced in 1952. In Mar del Plata, Pedro Freire, a retired navy captain, finds among his father's papers a receipt from July 1945, the month a German submarine surrendered in that port. On Lake Nahuel Huapi, a ninety-year-old boatman serves tea to a navy officer on the first Sunday of every May. All three live inside the South Atlantic Anomaly, where the Earth's magnetic field is weakest. (Back-cover summary, [`informes/contratapa.md`](informes/contratapa.md).)
 
-## TL;DR en números
+## TL;DR in numbers
 
 | | |
 |---|---|
-| **Libro** | 38 capítulos (prólogo, 5 Partes, epílogo) · **102.421 palabras** de capítulos · **108.004** con epígrafes, índice, nota del autor y lista de personajes |
-| **Calendario** | primer commit 1/11/2026 21:08 → último 5/12/2026 19:02 (**34 días**), con actividad en **18** de ellos |
-| **Tokens en total** | **≈ 9.400 millones (9,4 mil millones)** entre Claude y Codex; el 92 % son lecturas de caché |
-| **Tokens de Claude** | **≈ 8.500 millones (8,5 mil millones)** (Opus 5.5: 7.080 M · Haiku 5.5: 1.446 M · Sonnet 5.5: 20 M); **92 %** son lecturas de caché |
-| **Tokens de Codex** | **≈ 830 millones** en 783 sesiones (desde el 30/11); **92 %** es entrada cacheada |
-| **Tokens de salida** (lo que los modelos escribieron) | **≈ 98 millones** (Claude 92 M + Codex 6 M) |
-| **Agentes** | **≈ 10.400** corridas de subagentes de Claude · **≈ 81.000** respuestas de la API · **≈ 96.000** llamadas a herramientas |
-| **Borradores** | **1.453** versiones de capítulo en el repo (**4,39 millones de palabras**, unas 43 veces el libro) · hasta 55 versiones de un mismo capítulo |
-| **Horas** | **≈ 166 h** de actividad de la máquina · **≈ 290 h-agente** sumando agentes en paralelo · **91 mensajes** escritos por Fran |
-| **Costo a precio de lista** | **≈ US$ 5.500** solo la parte de Claude (estimación gruesa, ver abajo). Codex no está cotizado |
-| **Commits** | **780**, más 9 tags `manuscrito-v1` … `manuscrito-v9` |
+| **Book** | 38 chapters (prologue, 5 Parts, epilogue) · **102,421 words** of chapters · **108,004** with epigraphs, table of contents, author's note and list of characters |
+| **Calendar** | first commit Nov 1, 2026 21:08 → last Dec 5, 2026 19:02 (**34 days**), with activity on **18** of them |
+| **Total tokens** | **≈9.4 billion** across Claude and Codex; 92% are cache reads |
+| **Claude tokens** | **≈8.5 billion** (Opus 5.5: 7,080 M · Haiku 5.5: 1,446 M · Sonnet 5.5: 20 M); **92%** are cache reads |
+| **Codex tokens** | **≈0.83 billion** in 783 sessions (from Nov 30); **92%** is cached input |
+| **Output tokens** (what the models wrote) | **≈98 million** (Claude 92 M + Codex 6 M) |
+| **Agents** | **≈10,400** Claude subagent runs · **≈81,000** API responses · **≈96,000** tool calls |
+| **Drafts** | **1,453** chapter versions in the repo (**4.39 million words**, about 43 times the book) · up to 55 versions of a single chapter |
+| **Hours** | **≈166 h** of machine activity · **≈290 agent-hours** counting parallel agents · **91 messages** written by Fran |
+| **Cost at list price** | **≈US$5,500** for the Claude part alone (rough estimate, see below). Codex is not priced |
+| **Commits** | **780**, plus 9 tags `manuscrito-v1` … `manuscrito-v9` |
 
 ---
 
-## Cómo se hizo, en una imagen
+## How it was made, in one picture
 
 ```mermaid
 flowchart TD
-    F([Fran: reglas, notas, muestras]) -.-> O
-    O[Orquestador<br/>sesión principal de Claude Code] --> W[Script de workflow<br/>.claude/workflows/anomalia.js]
+    F([Fran: rules, notes, samples]) -.-> O
+    O[Orchestrator<br/>main Claude Code session] --> W[Workflow script<br/>.claude/workflows/anomalia.js]
 
-    W --> I[0 · Investigación<br/>investigador]
-    I --> D[1 · Diseño<br/>arquitecto + juez]
-    D --> P[2 · Piloto<br/>voz ancla]
-    P --> B[3 · Borrador<br/>una corrida por Parte]
-    B --> A[4 · Alfa<br/>lecturas del libro entero]
-    A --> BE[5 · Beta<br/>panel + juez a ciegas]
-    BE --> PB[6 · Postbeta]
-    PB --> G[7 · Gamma<br/>pulido, manuscrito-v1]
-    G --> R[Refinado de diciembre<br/>coherencia · fluidez · claridad<br/>relecturas Codex: GRAVES 6→4→3→2→0]
+    W --> I[0 · Research<br/>investigador]
+    I --> D[1 · Design<br/>arquitecto + juez]
+    D --> P[2 · Pilot<br/>anchor voice]
+    P --> B[3 · Draft<br/>one run per Part]
+    B --> A[4 · Alpha<br/>whole-book readings]
+    A --> BE[5 · Beta<br/>panel + blind judge]
+    BE --> PB[6 · Post-beta]
+    PB --> G[7 · Gamma<br/>polish, manuscrito-v1]
+    G --> R[December refinement<br/>coherence · flow · clarity<br/>Codex rereads: GRAVES 6→4→3→2→0]
     R --> M[(manuscrito/anomalia.md<br/>manuscrito-v9)]
 
-    subgraph Capítulo["Cada capítulo, en el borrador y la beta"]
+    subgraph Chapter["Each chapter, in the draft and the beta"]
       direction LR
-      E[escritor<br/>vN] --> L[panel: thriller,<br/>literario, editorial]
+      E[escritor<br/>vN] --> L[panel: thriller,<br/>literary, editorial]
       L --> E2[escritor<br/>vN+1]
-      E2 --> J{juez a ciegas<br/>A contra B}
-      J --> C[continuidad, hechos,<br/>corrector]
-      C --> X[libro.py cerrar<br/>ledger con anclas]
+      E2 --> J{blind judge<br/>A versus B}
+      J --> C[continuity, facts,<br/>copyeditor]
+      C --> X[libro.py cerrar<br/>ledger with anchors]
     end
-    B -.-> Capítulo
-    BE -.-> Capítulo
+    B -.-> Chapter
+    BE -.-> Chapter
 ```
 
-La idea central: **crear de arriba hacia abajo** (investigación → libro → trama → ficha de capítulo → plan de escenas → prosa) y **revisar empezando por lo grande** (estructura del libro → capítulo → párrafo → letra), para no pulir párrafos que después se cortan. El detalle completo está en [`workflow.md`](workflow.md).
+(Agent roles keep their Spanish names: `investigador` is the researcher, `arquitecto` the architect, `juez` the judge, `escritor` the writer. The full list is under [The agents](#the-agents).)
 
-## Las fases y cuándo terminó cada una
+The core idea: **create top-down** (research → book → plot → chapter card → scene plan → prose) and **revise starting from the large scale** (book structure → chapter → paragraph → letter), so as not to polish paragraphs that later get cut. The full detail is in [`workflow.md`](workflow.md).
 
-Fechas tomadas del commit que creó cada informe de fase (`informes/fase-*.md`).
+## The phases and when each one ended
 
-| # | Fase | Qué produce | Terminó |
+Dates taken from the commit that created each phase report (`informes/fase-*.md`).
+
+| # | Phase | What it produces | Ended |
 |---|---|---|---|
-| 0 | Investigación | 12 informes de fondo (102.702 palabras), 53 auditorías de fuentes | 2/11 00:18 |
-| 1 | Diseño | `biblia/` (núcleo, historia secreta, sistema del objeto, personajes, final, revelaciones), escaleta y fichas | 2/11 11:41 |
-| 2 | Piloto | prólogo y capítulo 1, voz ancla, muestra para Fran | 4/11 01:52 |
-| 3 | Borrador | las 5 Partes, una corrida cada una, con epígrafes | Parte Uno 4/11 · Dos 12/11 · Tres 13/11 · Cuatro 21/11 · Cinco 22/11 |
-| 4 | Alfa | lecturas del libro entero, plan de revisión estructural aplicado | 24/11 |
-| 5 | Beta | cada capítulo: panel de tres lectores, nueva versión, juez a ciegas, correcciones | Parte Uno 25/11 · Dos a Cinco 1/12 |
-| 6 | Postbeta | plan post-beta aplicado | 2/12 03:17 |
-| 7 | Gamma | pulido, compilado, `manuscrito-v1` | 2/12 04:44 |
-| — | Cortes del 2/12 | lector de thriller, codas, meseta de la Parte Cuatro (`manuscrito-v2` a `v4`) | 2/12 18:26 |
-| — | Refinado del 5/12 | 7 vueltas (abajo), `manuscrito-v5` a `v9` | 5/12 19:02 |
+| 0 | Research | 12 background reports (102,702 words), 53 source audits | Nov 2 00:18 |
+| 1 | Design | `biblia/` (core, secret history, the object's system, characters, ending, revelations), outline and chapter cards | Nov 2 11:41 |
+| 2 | Pilot | prologue and chapter 1, anchor voice, sample for Fran | Nov 4 01:52 |
+| 3 | Draft | the 5 Parts, one run each, with epigraphs | Part One Nov 4 · Two Nov 12 · Three Nov 13 · Four Nov 21 · Five Nov 22 |
+| 4 | Alpha | whole-book readings, structural revision plan applied | Nov 24 |
+| 5 | Beta | each chapter: three-reader panel, new version, blind judge, corrections | Part One Nov 25 · Two to Five Dec 1 |
+| 6 | Post-beta | post-beta plan applied | Dec 2 03:17 |
+| 7 | Gamma | polish, compile, `manuscrito-v1` | Dec 2 04:44 |
+| — | Dec 2 cuts | thriller reader, codas, Part Four plateau (`manuscrito-v2` to `v4`) | Dec 2 18:26 |
+| — | Dec 5 refinement | 7 passes (below), `manuscrito-v5` to `v9` | Dec 5 19:02 |
 
-La Parte Uno se escribió **tres veces** y la Parte Dos **dos**: las evaluaciones de Parte y las notas de Fran mandaron rehacer las fichas y reescribir de cero (las entradas están en `decisiones.md`; el texto descartado se archivó fuera del repo).
+Part One was written **three times** and Part Two **twice**: the Part evaluations and Fran's notes sent the chapter cards back to be redone and the prose rewritten from scratch (the entries are in `decisiones.md`; the discarded text was archived outside the repo).
 
-### El refinado de diciembre
+### The December refinement
 
-Fran leyó `manuscrito-v4` y pidió menos procedimiento de laboratorio, más coherencia interna por capítulo y que todo se entendiera. Eso dio siete vueltas sobre los 38 capítulos ([`informes/refinado/informe-para-fran.md`](informes/refinado/informe-para-fran.md)):
+Fran read `manuscrito-v4` and asked for less lab procedure, more internal coherence within each chapter, and for everything to be understandable. That led to seven passes over the 38 chapters ([`informes/refinado/informe-para-fran.md`](informes/refinado/informe-para-fran.md)):
 
-| Vuelta | Qué | Resultado |
+| Pass | What | Result |
 |---|---|---|
-| 1 | Coherencia y anclas: crítica Codex por capítulo, plan del arquitecto por Parte, arreglos | 38 cerrados, 0 siembras perdidas |
-| 2 | Fluidez: cortes de procedimiento; **juez a ciegas** pasaje por pasaje, dos rondas | 38 cerrados |
-| 3 | Claridad: un lector Codex «de primera vez» marca dónde se pierde | 81 bloqueantes de claridad marcados y atendidos |
-| 4–6 | Relectura Codex del libro entero y arreglos dirigidos | **GRAVES: 6 → 4 → 3 → 2 → 0** |
-| 7 | Pulido de los menores | 9 capítulos |
+| 1 | Coherence and anchors: Codex critique per chapter, architect's plan per Part, fixes | 38 closed, 0 setups lost |
+| 2 | Flow: procedure cuts; **blind judge** passage by passage, two rounds | 38 closed |
+| 3 | Clarity: a "first-time" Codex reader marks where they get lost | 81 clarity blockers marked and addressed |
+| 4–6 | Codex rereads of the whole book and targeted fixes | **GRAVES: 6 → 4 → 3 → 2 → 0** |
+| 7 | Polish of the minor issues | 9 chapters |
 
-Los conteos de GRAVES salen de la línea `GRAVES: N` de cada `informes/refinado/libro-entero*.md`.
+The GRAVES (serious issues) counts come from the `GRAVES: N` line of each `informes/refinado/libro-entero*.md`.
 
 ---
 
-## Los agentes
+## The agents
 
-Cada rol es un archivo en [`.claude/agents/`](.claude/agents/). Desde el 30 de noviembre, la prosa y el diseño siguieron en Claude y **todo lo que critica, verifica o juzga pasó a Codex** ([`finalizar.md`](finalizar.md)).
+Each role is a file in [`.claude/agents/`](.claude/agents/). From November 30, prose and design stayed on Claude and **everything that criticizes, verifies or judges moved to Codex** ([`finalizar.md`](finalizar.md)).
 
-| Agente | Qué hace | Modelo |
+| Agent | What it does | Model |
 |---|---|---|
-| `investigador` | investigación de fondo, dossiers por capítulo, auditoría de fuentes, nota del autor | Claude Opus 5.5 |
-| `arquitecto` | diseño en capas, alternativas de decisiones grandes, fichas de capítulo, planes de revisión | Claude Opus 5.5 |
-| `escritor` | la prosa: capítulo nuevo (modo 1), revisión creativa (modo 2, va al juez), correcciones (modo 3) | Claude Opus 5.5 |
-| `epigrafista` | epígrafes documentales de cada Parte (memos, bitácoras, notas) y sus pistas | Claude Opus 5.5 |
-| `juez` | elige entre dos textos presentados **a ciegas** como A y B, pasaje por pasaje | Sonnet 5.5 (pipeline) · Codex `gpt-6.2-astra` (desde 30/11) |
-| `lector-thriller`, `lector-literario`, `editor-editorial` | el panel de tres lectores: tensión, prosa, cazador de marcas de texto de máquina | Opus 5.5 · Codex `gpt-6.2-sol` |
-| `continuidad` | coherencia y memoria: resúmenes, quién-sabe-qué, cronología, glosario, **ledger con anclas** | Opus 5.5 · Codex `gpt-6.2-sol` |
-| `editor-estructural` | estructura del libro y de cada Parte, agujeros de trama | Opus 5.5 · Codex |
-| `editor-estilo` | aplica la guía de estilo y destila `biblia/lecciones.md` | Opus 5.5 |
-| `corrector` | tipografía, muletillas, calcos, voseo mezclado | Haiku 5.5 (modo mecánico) |
-| `evaluador` | juicio frío de cada Parte cerrada | Opus 5.5 |
-| pasos de shell | corren `libro.py`, `consulta.py` y `git` dentro del workflow y devuelven la línea `JSON:` | Haiku 5.5 |
+| `investigador` (researcher) | background research, per-chapter dossiers, source audits, author's note | Claude Opus 5.5 |
+| `arquitecto` (architect) | layered design, alternatives for big decisions, chapter cards, revision plans | Claude Opus 5.5 |
+| `escritor` (writer) | the prose: new chapter (mode 1), creative revision (mode 2, goes to the judge), corrections (mode 3) | Claude Opus 5.5 |
+| `epigrafista` (epigraph writer) | documentary epigraphs for each Part (memos, logbooks, notes) and the clues they plant | Claude Opus 5.5 |
+| `juez` (judge) | chooses between two texts presented **blind** as A and B, passage by passage | Sonnet 5.5 (pipeline) · Codex `gpt-6.2-astra` (from Nov 30) |
+| `lector-thriller`, `lector-literario`, `editor-editorial` (thriller reader, literary reader, publishing-house editor) | the three-reader panel: tension, prose, hunter of machine-text tells | Opus 5.5 · Codex `gpt-6.2-sol` |
+| `continuidad` (continuity) | coherence and memory: summaries, who-knows-what, chronology, glossary, **ledger with anchors** | Opus 5.5 · Codex `gpt-6.2-sol` |
+| `editor-estructural` (structural editor) | structure of the book and of each Part, plot holes | Opus 5.5 · Codex |
+| `editor-estilo` (style editor) | applies the style guide and distills `biblia/lecciones.md` | Opus 5.5 |
+| `corrector` (copyeditor) | typography, verbal tics, calques, mixed voseo | Haiku 5.5 (mechanical mode) |
+| `evaluador` (evaluator) | cold judgment of each closed Part | Opus 5.5 |
+| shell steps | run `libro.py`, `consulta.py` and `git` inside the workflow and return the `JSON:` line | Haiku 5.5 |
 
-Las lecturas del libro entero (~110.000 palabras de una vez) no entraban en un subagente, así que [`herramientas/lectura-completa.sh`](herramientas/lectura-completa.sh) abre una sesión aparte con contexto de 1M y la retoma en varios turnos hasta haber leído todo.
+Whole-book readings (~110,000 words at once) didn't fit in a subagent, so [`herramientas/lectura-completa.sh`](herramientas/lectura-completa.sh) opens a separate session with a 1M context and resumes it over several turns until it has read everything.
 
-## Las reglas que lo mantuvieron honesto
+## The rules that kept it honest
 
-Están en [`CLAUDE.md`](CLAUDE.md) y [`workflow.md`](workflow.md). Las más importantes:
+They are in [`CLAUDE.md`](CLAUDE.md) and [`workflow.md`](workflow.md). The most important:
 
-- **La biblia manda.** Si un capítulo contradice `biblia/`, se corrige el capítulo. La biblia solo cambia con una entrada en [`decisiones.md`](decisiones.md) (1.785 filas fechadas, cada una con lo decidido, lo descartado y los archivos afectados).
-- **Ninguna siembra se pierde.** [`ledger.md`](ledger.md) registra **231 promesas** (algo sembrado que el libro tiene que pagar), cada una con su **ancla**: la frase exacta del capítulo donde se siembra. `libro.py siembras` coteja cada ancla, carácter por carácter, contra el texto vigente; una siembra perdida es un bloqueante y el escritor la repone palabra por palabra. Estado final: 0 perdidas ([`informes/siembras.md`](informes/siembras.md)).
-- **Nunca se pisa un borrador.** Cada versión es un archivo nuevo (`ID-vN.md`, creado por `libro.py nueva-version`); borrar es mover a una carpeta ignorada por git.
-- **Juez a ciegas, en otro modelo.** Una edición creativa siempre compite contra la versión anterior. El juez ve `texto-A` y `texto-B` sin saber cuál es cuál (la clave queda aparte), decide pasaje por pasaje en dos rondas con el orden invertido, y `libro.py veredicto` arma la versión ganadora. Las correcciones puntuales no pasan por el juez.
-- **Hecho, leyenda e invención, separados.** Cada dossier separa HECHO (con fuente), LEYENDA e INVENCIÓN NUESTRA; lo no verificado dice NO VERIFICADO. La nota del autor al final del libro hace lo mismo para el lector.
-- **El objeto obedece sus reglas** (solo funciona fuerte dentro de la Anomalía y cada uso cuesta tiempo perdido) y **los nazis nunca son glamorosos**: el objeto es un testigo que los juzga.
-- **Ningún capítulo cierra con bloqueantes**, salvo que quede anotado en `informes/pendientes.md`.
+- **The bible rules.** If a chapter contradicts `biblia/`, the chapter is fixed. The bible only changes with an entry in [`decisiones.md`](decisiones.md) (1,785 dated rows, each with what was decided, what was discarded and the files affected).
+- **No setup is ever lost.** [`ledger.md`](ledger.md) records **231 promises** (something planted that the book has to pay off), each with its **anchor**: the exact sentence in the chapter where it is planted. `libro.py siembras` checks each anchor, character by character, against the current text; a lost setup is a blocker and the writer restores it word for word. Final state: 0 lost ([`informes/siembras.md`](informes/siembras.md)).
+- **A draft is never overwritten.** Each version is a new file (`ID-vN.md`, created by `libro.py nueva-version`); deleting means moving to a git-ignored folder.
+- **Blind judge, on a different model.** A creative edit always competes against the previous version. The judge sees `texto-A` and `texto-B` without knowing which is which (the key is kept apart), decides passage by passage in two rounds with the order reversed, and `libro.py veredicto` assembles the winning version. Point corrections don't go through the judge.
+- **Fact, legend and invention, kept apart.** Each dossier separates HECHO (fact, with source), LEYENDA (legend) and INVENCIÓN NUESTRA (our invention); anything unverified says NO VERIFICADO. The author's note at the end of the book does the same for the reader.
+- **The object obeys its rules** (it only works strongly inside the Anomaly and every use costs lost time) and **the Nazis are never glamorous**: the object is a witness that judges them.
+- **No chapter closes with blockers**, unless it is logged in `informes/pendientes.md`.
 
-## Las herramientas
+## The tools
 
-| Archivo | Qué hace |
+| File | What it does |
 |---|---|
-| [`herramientas/libro.py`](herramientas/libro.py) (2.141 líneas) | no juzga prosa: cuenta, mide, compara, arma y ordena. Versiones, juicios a ciegas, veredictos, cierres, siembras, métricas, repeticiones, compilado. Cada comando termina en una línea `JSON:` |
-| [`herramientas/consulta.py`](herramientas/consulta.py) | lee los informes (BLOQUEANTES, PUNTAJES, VEREDICTO…) y el estado de cada capítulo para el workflow |
-| [`.claude/workflows/anomalia.js`](.claude/workflows/anomalia.js) (1.700 líneas) | el script que corre una fase (o una Parte) por corrida, con pasos idempotentes y reanudables |
-| [`herramientas/lectura-completa.sh`](herramientas/lectura-completa.sh) | lectura del libro entero en una sesión de 1M de contexto |
-| [`herramientas/refinado/`](herramientas/refinado/) | los scripts de diciembre que llaman a Codex: `critica.sh`, `fluidez.sh`, `juez.sh`, `verifica*.sh`, `claridad.sh`, `continuidad-v*.sh` |
-| [`herramientas/audiolibro_qwen.py`](herramientas/audiolibro_qwen.py) | el audiolibro (ver abajo) |
+| [`herramientas/libro.py`](herramientas/libro.py) (2,141 lines) | doesn't judge prose: it counts, measures, compares, assembles and sorts. Versions, blind judgments, verdicts, closings, setups, metrics, repetitions, compiling. Every command ends with a `JSON:` line |
+| [`herramientas/consulta.py`](herramientas/consulta.py) | reads the reports (BLOQUEANTES, PUNTAJES, VEREDICTO…) and each chapter's state for the workflow |
+| [`.claude/workflows/anomalia.js`](.claude/workflows/anomalia.js) (1,700 lines) | the script that runs one phase (or one Part) per run, with idempotent, resumable steps |
+| [`herramientas/lectura-completa.sh`](herramientas/lectura-completa.sh) | whole-book reading in a 1M-context session |
+| [`herramientas/refinado/`](herramientas/refinado/) | the December scripts that call Codex: `critica.sh`, `fluidez.sh`, `juez.sh`, `verifica*.sh`, `claridad.sh`, `continuidad-v*.sh` |
+| [`herramientas/audiolibro_qwen.py`](herramientas/audiolibro_qwen.py) | the audiobook (see below) |
 
 ---
 
-## Los números en detalle
+## The numbers in detail
 
-### Tokens de Claude, por modelo
+### Claude tokens, by model
 
-| Modelo | Respuestas | Entrada sin caché | Escritura de caché | Lectura de caché | Salida | **Total** |
+| Model | Responses | Uncached input | Cache write | Cache read | Output | **Total** |
 |---|---:|---:|---:|---:|---:|---:|
-| Opus 5.5 | 58.367 | 0,12 M | 353,1 M | 6.666,5 M | 60,4 M | **7.080 M** |
-| Haiku 5.5 | 22.597 | 0,05 M | 228,1 M | 1.186,1 M | 31,3 M | **1.446 M** |
-| Sonnet 5.5 | 321 | 0,00 M | 4,5 M | 14,8 M | 0,3 M | **20 M** |
-| **Total** | **81.285** | 0,16 M | 585,6 M | 7.867,4 M | 92,1 M | **8.545 M** |
+| Opus 5.5 | 58,367 | 0.12 M | 353.1 M | 6,666.5 M | 60.4 M | **7,080 M** |
+| Haiku 5.5 | 22,597 | 0.05 M | 228.1 M | 1,186.1 M | 31.3 M | **1,446 M** |
+| Sonnet 5.5 | 321 | 0.00 M | 4.5 M | 14.8 M | 0.3 M | **20 M** |
+| **Total** | **81,285** | 0.16 M | 585.6 M | 7,867.4 M | 92.1 M | **8,545 M** |
 
-Casi todo es contexto releído: cada vuelta de un agente reenvía la biblia, la ficha, el dossier y el borrador, y la caché lo cobra como lectura. Los tokens «nuevos» (entrada sin caché, escritura de caché y salida) suman **≈ 678 M**.
+Almost all of it is reread context: every turn of an agent resends the bible, the chapter card, the dossier and the draft, and the cache bills it as a read. The "new" tokens (uncached input, cache writes and output) add up to **≈678 M**.
 
-**Quién gastó qué.** De las ≈ 10.400 corridas de subagentes, unas **6.600 son pasos de shell** del workflow (Haiku: corren `libro.py`, `consulta.py` o `git` y devuelven el JSON) y unas **3.800 son trabajo**: unas 2.970 de Opus (escritor, arquitecto, lectores, continuidad, investigador…), unas 690 de Haiku (sobre todo el corrector mecánico) y 81 del juez en Sonnet. Las de trabajo en Opus se llevan **≈ 6.620 M** de los 8.545 M; los pasos de shell, ≈ 566 M; las sesiones principales (el orquestador y las lecturas del libro entero), ≈ 463 M.
+**Who spent what.** Of the ≈10,400 subagent runs, about **6,600 are workflow shell steps** (Haiku: they run `libro.py`, `consulta.py` or `git` and return the JSON) and about **3,800 are actual work**: about 2,970 on Opus (writer, architect, readers, continuity, researcher…), about 690 on Haiku (mostly the mechanical copyeditor) and 81 of the judge on Sonnet. The Opus work runs take **≈6,620 M** of the 8,545 M; the shell steps, ≈566 M; the main sessions (the orchestrator and the whole-book readings), ≈463 M.
 
-### Tokens de Codex, por modelo (30/11 al 5/12)
+### Codex tokens, by model (Nov 30 to Dec 5)
 
-| Modelo | Sesiones | Entrada | de la cual cacheada | Salida (incl. razonamiento) | **Total** |
+| Model | Sessions | Input | of which cached | Output (incl. reasoning) | **Total** |
 |---|---:|---:|---:|---:|---:|
-| `gpt-6.2-sol` (lectores, continuidad, hechos, críticas, relecturas) | 418 | 597,1 M | 556,2 M | 4,18 M | **601,2 M** |
-| `gpt-6-sol` (lo mismo, antes de actualizar el modelo) | 196 | 178,1 M | 166,1 M | 1,72 M | **179,9 M** |
-| `gpt-6.2-astra` (juez a ciegas) | 103 | 24,4 M | 21,2 M | 0,14 M | **24,6 M** |
-| `gpt-6-astra` | 64 | 21,8 M | 18,8 M | 0,08 M | **21,9 M** |
-| revisión automática | 2 | 0,08 M | 0,05 M | 0,00 M | **0,08 M** |
-| **Total** | **783** | 821,5 M | 762,5 M | 6,12 M | **827,7 M** |
+| `gpt-6.2-sol` (readers, continuity, facts, critiques, rereads) | 418 | 597.1 M | 556.2 M | 4.18 M | **601.2 M** |
+| `gpt-6-sol` (the same, before the model update) | 196 | 178.1 M | 166.1 M | 1.72 M | **179.9 M** |
+| `gpt-6.2-astra` (blind judge) | 103 | 24.4 M | 21.2 M | 0.14 M | **24.6 M** |
+| `gpt-6-astra` | 64 | 21.8 M | 18.8 M | 0.08 M | **21.9 M** |
+| automatic review | 2 | 0.08 M | 0.05 M | 0.00 M | **0.08 M** |
+| **Total** | **783** | 821.5 M | 762.5 M | 6.12 M | **827.7 M** |
 
-### Tokens por etapa
+### Tokens by stage
 
-Separados por fecha (hora de Buenos Aires); las etapas se superponen un poco en los bordes.
+Split by date (Buenos Aires time); the stages overlap a little at the edges.
 
-| Fechas | Etapa | Claude | Codex |
+| Dates | Stage | Claude | Codex |
 |---|---|---:|---:|
-| 1–3 nov | investigación, diseño, piloto | 972 M | — |
-| 4–5 nov | Parte Uno (tres veces) y primera Parte Dos | 2.089 M | — |
-| 12–14 nov | Parte Dos reescrita, Parte Tres | 1.367 M | — |
-| 21–22 nov | Partes Cuatro y Cinco | 1.296 M | — |
-| 23–25 nov | alfa, beta de la Parte Uno | 2.147 M | — |
-| 30 nov – 3 dic | beta 2–5, postbeta, gamma, cortes, audiolibro | 370 M | 601 M |
-| 5 dic | refinado (7 vueltas) | 305 M | 227 M |
-| **Total** | | **8.545 M** | **828 M** |
+| Nov 1–3 | research, design, pilot | 972 M | — |
+| Nov 4–5 | Part One (three times) and first Part Two | 2,089 M | — |
+| Nov 12–14 | Part Two rewritten, Part Three | 1,367 M | — |
+| Nov 21–22 | Parts Four and Five | 1,296 M | — |
+| Nov 23–25 | alpha, beta of Part One | 2,147 M | — |
+| Nov 30 – Dec 3 | beta 2–5, post-beta, gamma, cuts, audiobook | 370 M | 601 M |
+| Dec 5 | refinement (7 passes) | 305 M | 227 M |
+| **Total** | | **8,545 M** | **828 M** |
 
-### Palabras escritas contra palabras que quedaron
+### Words written versus words kept
 
-| | Palabras |
+| | Words |
 |---|---:|
-| Libro final, solo capítulos | 102.421 |
-| Libro final compilado (`wc -w manuscrito/anomalia.md`) | 108.004 |
-| Todas las versiones de capítulo en `borradores/` (1.453 archivos) | 4.388.209 |
-| Versiones archivadas fuera del repo (reescrituras de las Partes Uno y Dos y otras; 402 archivos) | ≈ 1.790.000 |
-| Investigación de fondo (`investigacion/`, 12 archivos) | 102.702 |
-| Dossiers por capítulo (`dossiers/`, 40 archivos) | 160.755 |
-| Biblia y decisiones (`biblia/*.md` + `decisiones.md`) | 501.351 |
+| Final book, chapters only | 102,421 |
+| Final compiled book (`wc -w manuscrito/anomalia.md`) | 108,004 |
+| All chapter versions in `borradores/` (1,453 files) | 4,388,209 |
+| Versions archived outside the repo (rewrites of Parts One and Two and others; 402 files) | ≈1,790,000 |
+| Background research (`investigacion/`, 12 files) | 102,702 |
+| Per-chapter dossiers (`dossiers/`, 40 files) | 160,755 |
+| Bible and decisions (`biblia/*.md` + `decisiones.md`) | 501,351 |
 
-Por Parte (solo capítulos, `manuscrito-v9`):
+By Part (chapters only, `manuscrito-v9`):
 
-| Parte | Capítulos | Palabras |
+| Part | Chapters | Words |
 |---|---:|---:|
-| Prólogo | 1 | 4.135 |
-| Parte Uno | 7 | 16.998 |
-| Parte Dos | 8 | 15.345 |
-| Parte Tres | 8 | 22.596 |
-| Parte Cuatro | 7 | 19.119 |
-| Parte Cinco | 6 | 22.094 |
-| Epílogo | 1 | 2.134 |
-| **Total** | **38** | **102.421** |
+| Prologue | 1 | 4,135 |
+| Part One | 7 | 16,998 |
+| Part Two | 8 | 15,345 |
+| Part Three | 8 | 22,596 |
+| Part Four | 7 | 19,119 |
+| Part Five | 6 | 22,094 |
+| Epilogue | 1 | 2,134 |
+| **Total** | **38** | **102,421** |
 
-El plan original era de 200.000 palabras. Quedó en la mitad porque en cada vuelta se cortó para que el libro avance, que fue la prioridad que Fran repitió en sus notas. Cada capítulo pasó en promedio por **37 versiones** dentro del repo (mínimo 21, máximo 55 en cap-02).
+The original plan was 200,000 words. It ended up at half because every pass cut so the book would move forward, which was the priority Fran kept repeating in their notes. Each chapter went through an average of **37 versions** inside the repo (minimum 21, maximum 55 in cap-02).
 
-### Horas
+### Hours
 
-Hay tres medidas distintas y no hay que sumarlas:
+There are three different measures and they should not be added together:
 
-| Medida | Horas | Cómo se midió |
+| Measure | Hours | How it was measured |
 |---|---:|---|
-| **Calendario** | 34 días | primer commit (1/11 21:08) a último (5/12 19:02) |
-| **Actividad de la máquina** | **≈ 166 h** | se juntaron en una sola línea de tiempo los timestamps de cada respuesta de Claude, cada evento de tokens de Codex y cada commit; se sumó cada intervalo entre eventos consecutivos **menor a 30 minutos** (con 15 minutos da 161 h). Es el tiempo en que *algo* estaba trabajando |
-| **Horas-agente** | **≈ 290 h** | suma de la duración de cada corrida (primer a último mensaje): subagentes de Claude 218 h, sesiones de Codex 40 h, sesiones principales del orquestador 31 h (estas con la regla de 30 min). Es mayor que la anterior porque muchos agentes corrían en paralelo |
-| Commits solos | 76 h | la misma regla de 30 min, solo con los 780 commits |
+| **Calendar** | 34 days | first commit (Nov 1 21:08) to last (Dec 5 19:02) |
+| **Machine activity** | **≈166 h** | the timestamps of every Claude response, every Codex token event and every commit were merged into a single timeline; every interval between consecutive events **shorter than 30 minutes** was summed (with 15 minutes it gives 161 h). It is the time during which *something* was working |
+| **Agent-hours** | **≈290 h** | sum of the duration of each run (first to last message): Claude subagents 218 h, Codex sessions 40 h, main orchestrator sessions 31 h (these with the 30-minute rule). It is larger than the previous one because many agents ran in parallel |
+| Commits only | 76 h | the same 30-minute rule, with the 780 commits alone |
 
-**El humano.** Fran escribió **91 mensajes** (sin contar notificaciones de tareas, resúmenes automáticos de contexto ni los prompts que arman los scripts), repartidos en **16 días**, con unas **2.400 palabras** en total contando los handoffs pegados. Además dejó 740 palabras de notas en [`informes/notas-de-fran.md`](informes/notas-de-fran.md). No hay forma de medir desde los registros cuánto tiempo pasó leyendo; como referencia, leer `manuscrito-v4` entero a 250 palabras por minuto lleva unas 7 horas (estimación, no medida).
+**The human.** Fran wrote **91 messages** (not counting task notifications, automatic context summaries or the prompts the scripts assemble), spread over **16 days**, about **2,400 words** in total including pasted handoffs. Fran also left 740 words of notes in [`informes/notas-de-fran.md`](informes/notas-de-fran.md). There is no way to measure from the logs how long they spent reading; for reference, reading all of `manuscrito-v4` at 250 words per minute takes about 7 hours (an estimate, not a measurement).
 
-### Costo (estimación gruesa)
+### Cost (rough estimate)
 
-Solo la parte de Claude, a precios de lista de la API: Opus 5.5 a US$ 4 / 20 por millón (entrada / salida), lectura de caché US$ 0,20, escritura de caché a 2× la entrada (TTL de 1 hora, el que usa Claude Code); Sonnet 5.5 a US$ 2 / 10 con lectura de caché a 0,10; Haiku 5.5 a US$ 0,10 / 0,50 con lectura de caché a 0,1×.
+Only the Claude part, at API list prices: Opus 5.5 at US$4 / 20 per million (input / output), cache read US$0.20, cache write at 2× input (1-hour TTL, the one Claude Code uses); Sonnet 5.5 at US$2 / 10 with cache read at 0.10; Haiku 5.5 at US$0.10 / 0.50 with cache read at 0.1×.
 
-| Modelo | Salida | Escritura de caché | Lectura de caché | Total |
+| Model | Output | Cache write | Cache read | Total |
 |---|---:|---:|---:|---:|
-| Opus 5.5 | US$ 1.208 | US$ 2.825 | US$ 1.333 | **US$ 5.367** |
-| Haiku 5.5 | US$ 16 | US$ 46 | US$ 12 | **US$ 73** |
-| Sonnet 5.5 | US$ 3 | US$ 18 | US$ 1 | **US$ 23** |
-| **Total** | | | | **≈ US$ 5.460** |
+| Opus 5.5 | US$1,208 | US$2,825 | US$1,333 | **US$5,367** |
+| Haiku 5.5 | US$16 | US$46 | US$12 | **US$73** |
+| Sonnet 5.5 | US$3 | US$18 | US$1 | **US$23** |
+| **Total** | | | | **≈US$5,460** |
 
-Rango razonable: **US$ 4.400 a 5.800**. El piso supone que todas las escrituras de caché fueron de 5 minutos (1,25×); el techo, que todo Haiku cayó en el tramo de prompts de más de 100.000 tokens (5× más caro). Sin caché, el mismo trabajo habría costado varias veces más. Esto es lo que valdría por API: el libro se hizo con suscripciones, no pagando por token. **Codex no está cotizado** porque no tengo precios confiables para esos modelos.
+Reasonable range: **US$4,400 to 5,800**. The floor assumes all cache writes were 5-minute ones (1.25×); the ceiling, that all of Haiku fell in the tier for prompts over 100,000 tokens (5× more expensive). Without caching, the same work would have cost several times more. This is what it would be worth through the API: the book was made on subscriptions, not paying per token. **Codex is not priced** because I have no reliable prices for those models.
 
-### Cómo se midió (para reproducirlo)
+### How it was measured (to reproduce it)
 
-- **Claude Code:** se recorrieron todos los `.jsonl` de `~/.claude/projects/<este proyecto>/` (20 sesiones principales y 10.352 transcripciones de subagentes, 5,1 GB). Cada respuesta del asistente trae `message.usage` (`input_tokens`, `output_tokens`, `cache_creation_input_tokens`, `cache_read_input_tokens`) y `message.model`; se deduplicó por `message.id`, porque una misma respuesta aparece en varias líneas. Las llamadas a herramientas se deduplicaron por el id de cada bloque `tool_use`. El tipo de cada subagente sale de su `.meta.json`.
-- **Una sesión de otro proyecto.** El 5 de diciembre a la mañana, la primera vuelta del refinado se corrió por error desde una sesión abierta en otro repo. Se sumaron sus 35 subagentes que trabajan sobre este libro y las respuestas de su sesión principal entre las 8:07 y las 16:16 de ese día (≈ 184 M tokens). Puede haber algún mensaje de ese otro proyecto mezclado en esa ventana.
-- **Codex:** de `~/.codex/sessions/` (41 GB, todos los proyectos) se tomaron las 805 sesiones cuyo `session_meta` tiene como `cwd` este repo; 783 tienen eventos de tokens. De cada una se tomó el **último** `total_token_usage` acumulado (no la suma de eventos, que contaría doble). El modelo sale del `turn_context`. En el formato de OpenAI, la entrada cacheada es parte de la entrada y el razonamiento es parte de la salida.
-- **Qué falta:** la conversación de planificación previa al primer commit (el proyecto arrancó desde un handoff de otra charla) y el tiempo humano de lectura. Los totales de Claude incluyen unos minutos de la sesión que escribió este README.
+- **Claude Code:** every `.jsonl` in `~/.claude/projects/<this project>/` was walked (20 main sessions and 10,352 subagent transcripts, 5.1 GB). Each assistant response carries `message.usage` (`input_tokens`, `output_tokens`, `cache_creation_input_tokens`, `cache_read_input_tokens`) and `message.model`; it was deduplicated by `message.id`, because the same response appears on several lines. Tool calls were deduplicated by the id of each `tool_use` block. Each subagent's type comes from its `.meta.json`.
+- **A session from another project.** On the morning of December 5, the first refinement pass was run by mistake from a session opened in another repo. Its 35 subagents that worked on this book were added, along with the responses from its main session between 8:07 and 16:16 that day (≈184 M tokens). Some message from that other project may be mixed into that window.
+- **Codex:** from `~/.codex/sessions/` (41 GB, all projects), the 805 sessions whose `session_meta` has this repo as `cwd` were taken; 783 have token events. From each, the **last** cumulative `total_token_usage` was taken (not the sum of events, which would double count). The model comes from the `turn_context`. In OpenAI's format, cached input is part of input and reasoning is part of output.
+- **What's missing:** the planning conversation before the first commit (the project started from a handoff from another chat) and human reading time. The Claude totals include a few minutes of the session that wrote this README.
 
 ---
 
-## Lo que hizo el humano
+## What the human did
 
-Fran no escribió prosa. Lo que hizo, según los mensajes registrados:
+Fran wrote no prose. What Fran did, according to the logged messages:
 
-- **Fijó el marco** (a partir de un handoff inicial): la voz («argentina en el tono, castellano cuidado»), las referencias (Borges como economía, Sanderson para el sistema), que el final fuera el mejor posible, que la investigación usara el material especulativo de Jason Jorjani para atar hechos históricos con temas de ciencia ficción, y que no hubiera lector de sensibilidad.
-- **Diseñó el proceso con los agentes:** pidió revisar el ciclo de retroalimentación, reemplazar lints deterministas por subagentes chicos, lecturas del libro entero en una sola sesión de 1M, un paso que verifique que «el libro se mueva y se lea fluido», commits chicos, borrar moviendo a una carpeta, todo local.
-- **Leyó muestras y dio notas:** «demasiado descriptivo», «¿se mueve el plot?», la escena de la escalera, el capítulo de la casa del Puerto, «durito, no fluye», «se excede en detalles de laboratorio», «se tiene que entender lo que decimos». Varias de esas notas mandaron reescribir Partes enteras.
-- **Cambió de herramienta** cuando se agotaba la cuota: desde el 30 de noviembre, Codex pasó a hacer críticas, verificaciones y juicios.
-- **Eligió el título:** *Anomalía*, en lugar de *Para su destrucción*, que quedó como la frase del recibo dentro del libro.
+- **Set the frame** (starting from an initial handoff): the voice («argentina en el tono, castellano cuidado», Argentine in tone, careful Spanish), the references (Borges as economy, Sanderson for the system), that the ending be the best possible, that the research use Jason Jorjani's speculative material to tie historical facts to science-fiction themes, and that there be no sensitivity reader.
+- **Designed the process with the agents:** asked to review the feedback loop, to replace deterministic lints with small subagents, whole-book readings in a single 1M session, a step that checks that "the book moves and reads smoothly", small commits, deleting by moving to a folder, everything local.
+- **Read samples and gave notes:** "too descriptive", "is the plot moving?", the staircase scene, the chapter at the house in Puerto, "stiff, it doesn't flow", "goes overboard on lab details", "what we're saying has to be understood". Several of those notes sent entire Parts back to be rewritten.
+- **Switched tools** when quota ran out: from November 30, Codex took over criticism, verification and judging.
+- **Chose the title:** *Anomalía*, instead of *Para su destrucción* ("For its destruction"), which remained as the phrase on the receipt inside the book.
 
-## Audiolibro
+## Audiobook
 
-Hay un audiolibro de unas **12 horas**, generado localmente con **Qwen3-TTS** (modelo de 1,7 B en MLX) clonando una voz de referencia, con pausas distintas para párrafo, título, cambio de escena y epígrafe ([`herramientas/audiolibro_qwen.py`](herramientas/audiolibro_qwen.py)). Antes se probaron voces del sistema y otras variantes que Fran descartó. Es de `manuscrito-v4` y **los archivos de audio no están en el repo**.
+There is an audiobook of about **12 hours**, generated locally with **Qwen3-TTS** (a 1.7 B model on MLX) cloning a reference voice, with different pauses for paragraph, title, scene change and epigraph ([`herramientas/audiolibro_qwen.py`](herramientas/audiolibro_qwen.py)). System voices and other variants were tried first and Fran discarded them. It is from `manuscrito-v4` and **the audio files are not in the repo**.
 
-## Cómo leerlo
+## How to read it
 
-El libro está en **[`manuscrito/anomalia.md`](manuscrito/anomalia.md)**: un solo archivo de texto plano con índice, prólogo, cinco Partes con sus epígrafes, epílogo, nota del autor (qué es documentado, qué es leyenda y qué es invención) y lista de personajes. Es la versión del tag `manuscrito-v9`.
+The book is in **[`manuscrito/anomalia.md`](manuscrito/anomalia.md)**: a single plain-text file with table of contents, prologue, five Parts with their epigraphs, epilogue, author's note (what is documented, what is legend and what is invention) and list of characters. It is the version at tag `manuscrito-v9`.
 
-Para ver cómo cambió: `git diff manuscrito-v4 manuscrito-v9 -- manuscrito/anomalia.md`, o los borradores de un capítulo en `borradores/<parte>/cap-NN-vX.md` junto con sus notas, juicios y correcciones.
+To see how it changed: `git diff manuscrito-v4 manuscrito-v9 -- manuscrito/anomalia.md`, or a chapter's drafts in `borradores/<parte>/cap-NN-vX.md` along with their notes, judgments and corrections.
 
-## Mapa del repo
+## Repo map
 
-| Carpeta / archivo | Qué hay |
+| Folder / file | What's there |
 |---|---|
-| `manuscrito/anomalia.md` | **el libro** |
-| `capitulos/` | la versión cerrada de cada capítulo, nota del autor, personajes |
-| `borradores/<parte>/` | todas las versiones (`cap-NN-vX.md`), planes, notas del panel, juicios a ciegas, informes de continuidad, hechos, estilo y corrección (3.860 archivos) |
-| `biblia/` | la fuente de verdad: núcleo, historia secreta, sistema, personajes, facciones, lugares, final, revelaciones, estilo, lecciones, rúbrica, cronología, glosario |
-| `escaleta/` | orden de lectura, plan general, hilos, relaciones y la ficha de cada capítulo |
-| `investigacion/`, `dossiers/` | investigación de fondo y dossier por capítulo (HECHO / LEYENDA / INVENCIÓN NUESTRA) |
-| `epigrafes/` | epígrafes de cada Parte y las pistas que siembran |
-| `ledger.md` | promesas y pagos, con anclas |
-| `decisiones.md`, `decisiones/` | cada cambio a la biblia o al plan, con lo descartado |
-| `resumenes/`, `quien-sabe-que.md` | memoria del libro: qué pasó y qué sabe cada personaje en cada punto |
-| `informes/` | 426 informes: fases, evaluaciones, lecturas del libro entero, auditorías de fuentes, refinado, bitácora (911 eventos) |
-| `.claude/agents/`, `.claude/workflows/` | los roles de los agentes y el script del pipeline |
-| `herramientas/` | `libro.py`, `consulta.py`, lecturas completas, scripts del refinado, audiolibro |
-| `CLAUDE.md`, `workflow.md`, `finalizar.md` | reglas del proyecto, flujo por fase y la receta para terminar sin el script |
+| `manuscrito/anomalia.md` | **the book** |
+| `capitulos/` | the closed version of each chapter, author's note, characters |
+| `borradores/<parte>/` | every version (`cap-NN-vX.md`), plans, panel notes, blind judgments, continuity, fact, style and copyediting reports (3,860 files) |
+| `biblia/` | the source of truth: core, secret history, system, characters, factions, places, ending, revelations, style, lessons, rubric, chronology, glossary |
+| `escaleta/` | reading order, general plan, threads, relationships and each chapter's card |
+| `investigacion/`, `dossiers/` | background research and per-chapter dossier (HECHO / LEYENDA / INVENCIÓN NUESTRA) |
+| `epigrafes/` | each Part's epigraphs and the clues they plant |
+| `ledger.md` | promises and payoffs, with anchors |
+| `decisiones.md`, `decisiones/` | every change to the bible or the plan, with what was discarded |
+| `resumenes/`, `quien-sabe-que.md` | the book's memory: what happened and what each character knows at each point |
+| `informes/` | 426 reports: phases, evaluations, whole-book readings, source audits, refinement, log (911 events) |
+| `.claude/agents/`, `.claude/workflows/` | the agent roles and the pipeline script |
+| `herramientas/` | `libro.py`, `consulta.py`, whole-book readings, refinement scripts, audiobook |
+| `CLAUDE.md`, `workflow.md`, `finalizar.md` | project rules, per-phase flow and the recipe for finishing without the script |
