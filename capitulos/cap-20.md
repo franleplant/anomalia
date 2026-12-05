@@ -200,7 +200,7 @@ Sacó una carpeta del bolso y la abrió sobre la mesa, de su lado, con las hojas
 
 —Una clínica en Boston, con el parque de la foto. El pabellón de memoria tiene lista de espera, y a su padre ya lo pasamos adelante. Avión sanitario. Si acepta, el lunes pagamos la deuda de la residencia. El avión solo pasa de cien mil dólares. *We cover it*.
 
-Pedro miró la foto del parque. Su padre pedía todas las tardes que le dieran vuelta la silla hacia la ventana, del lado del mar, aunque desde Los Tilos el mar no se veía.
+Pedro miró la foto del parque. Su padre pedía todas las tardes que le dieran vuelta la silla hacia la ventana.
 
 —Mi padre no sabe en qué año está —dijo—. ¿Quién le explica en Boston dónde lo llevaron?
 
@@ -230,9 +230,9 @@ Caroline no contestó. Pedro cerró la carpeta y la empujó hacia el lado de ell
 
 —*Your friend the physicist keeps it in her pocket. I know. Seventeen minutes, in your kitchen*.
 
-Pedro recordó al americano guardándose el teléfono de Lucía en la barranca. Se había llevado también el video de la cocina: los diecisiete minutos que Lucía estuvo ausente después de apartar la mano de la pesa.
+Pedro se acordó del americano en la barranca, guardándose el teléfono de Lucía.
 
-—*I’d rather have a receipt* —dijo Caroline, y cerró el bolso—. *A stone with an invoice is an asset. A stone taken is a lawsuit*. Comprada, la piedra es nuestra. Si nos la llevamos, es un juicio.
+—*I’d rather have a receipt* —dijo Caroline, y cerró el bolso—. Comprada, la piedra es nuestra. Si nos la llevamos, es un juicio.
 
 —Negativo —dijo Pedro, y se puso de pie.
 
@@ -272,7 +272,7 @@ Ella se apartó el pelo de la cara.
 
 —Saben que el viejo le escribió.
 
-Tomás le había escrito a Lucía. Las fotos de la carta y del sobre estaban en el teléfono de Pedro desde el viernes 5, y el nombre del viejo lo había dicho él, en voz alta, por ese mismo aparato. Ningún juez había firmado nada. Tampoco había sido Malena.
+Tomás le había escrito a Lucía.
 
 —¿Por qué ahora? —dijo.
 

@@ -82,7 +82,7 @@ La 31 estaba en el estante de abajo, atada con cinta de embalar. Pedro la cortó
 
 La letra la conocía de la hoja de libreta de la lata: inclinada, pareja, con mayúsculas de escuela. Era la de Zubiría, desde la fecha hasta el nombre del vigía. La de su padre estaba en un solo lugar, en la firma, torcida como en el recibo.
 
-Era el parte que Lucía había visto en su visión, en el auto: el que le habían dado a firmar a su padre. El papel ya estaba escrito sobre la mesa cuando el oficial dijo «Usted estaba de guardia». Detrás, con un broche que había dejado su óxido en las dos hojas, había otro parte, este a máquina.
+Era el papel de la visión de Lucía: ya estaba escrito sobre la mesa cuando el oficial dijo «Usted estaba de guardia». Detrás, con un broche que había dejado su óxido en las dos hojas, había otro parte, este a máquina.
 
 > San Antonio Este, 7 de julio de 1945.
 
@@ -228,7 +228,7 @@ Buscó el recibo en una carpeta y se lo mostró. Donde iba el nombre del que pag
 
 —La trajo un señor, en efectivo. Un señor muy amable. No se preocupe, que no es un desconocido: es el mismo que en abril vino por las llaves de la casa de don Javier, el sábado 18, para traerle el abrigo del ropero. Las devolvió el lunes.
 
-Las llaves de la casa del Puerto, las que Los Tilos guardaba con los papeles de su padre, habían estado en manos de ese hombre del sábado al lunes, y el domingo a la noche el hombre de la escalera había abierto con llave la puerta del patio. Pedro guardó el sobre.
+El domingo a la noche, el hombre de la escalera había abierto con llave la puerta del patio. Pedro guardó el sobre.
 
 —Desde hoy, nadie retira nada de mi padre sin llamarme a mí —dijo—. Ni llaves ni ropa. Ni un papel.
 

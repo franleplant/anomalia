@@ -36,7 +36,7 @@ Lucía pasó en limpio la fila del jueves, la del video, y anotó debajo la del 
 >
 > Capilla, sáb. 20: 11,0 / esp. ~17,5
 
-Con lo hondo del campo de aquí, la hipótesis de su padre daba unos diecisiete y medio, y lo medido quedaba muy por debajo, lejos de toda costa. El jueves, en el mismo hostal y con la misma pesa, la astilla le había cobrado trece; hoy, once. En dos días el campo no se muda. Lo que costaba menos cada vez que se lo usaba tenía que estar en la piedra. Al lado de la última fila escribió «¿se despierta con el uso?». Empezó a tachar el verbo y lo dejó a medias.
+El jueves, en el mismo hostal y con la misma pesa, la astilla le había cobrado trece; hoy, once. En dos días el campo no se muda. Lo que costaba menos cada vez que se lo usaba tenía que estar en la piedra. Al lado de la última fila escribió «¿se despierta con el uso?». Empezó a tachar el verbo y lo dejó a medias.
 
 Nadia le devolvió el cronómetro.
 
@@ -120,7 +120,7 @@ Ismael bajó los brazos. Buscó a Lucía con la cara, delante de todos.
 
 —La tiene él.
 
-Lo dijo por Funes, que estaba a dos lugares, con la culata que ella le había visto el jueves en la mochila: que Funes creyera la astilla en manos de Pedro y no le revisara el bolsillo a ella. Nadia le sacó la planilla de la mano y la guardó en la mochila.
+Funes estaba a dos lugares. Nadia le sacó la planilla de la mano y la guardó en la mochila.
 
 Ismael se agachó, cerró la cajita y se la llevó contra el pecho.
 

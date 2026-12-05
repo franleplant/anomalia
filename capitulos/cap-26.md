@@ -120,7 +120,7 @@ Lucía se la hizo leer de nuevo, y Dekker encontró tres palabras que se le hab�
 
 —*Mit weißem Faden* —leyó—. Con hilo blanco. El número estaba cosido con hilo blanco.
 
-Ese hilo blanco lo había visto en mayo, en la visión que tuvo en la sala del Centro. Lucía tenía esa línea en una hoja que nunca había fotografiado. La agregó a la planilla.
+Lucía tenía ese hilo blanco en una hoja que nunca había fotografiado. Lo agregó a la planilla.
 
 —Hay más —dijo Dekker, pasando hojas—. A los que sujetaban el cajón por la madera, cuando rolaba, no les pasaba nada. Los que le tocaban lo de adentro quedaban ausentes horas. Y vuelven todos con lo mismo.
 
@@ -134,7 +134,7 @@ Lucía apoyó la birome sobre la hora del marinero. —Yo lo medí, en la galer�
 
 —*Ansehen* es mirar algo, fijarse en algo —dijo Dekker—. Yo a Pfister lo leo así: no ponerle atención.
 
-Las dos entradas siguientes las leyeron sin que nadie dijera nada: el Doktor, el aparejo de torpedos. El Doktor se había tirado al mar desde la torre; con el aparejo habían querido echar el cajón por la escotilla de popa. En la del Doktor, entre fechas de junio, había una fecha en números que no seguía el orden de las demás. Lucía la copió en la planilla como estaba: «9.2.45».
+Las dos entradas siguientes las leyeron sin que nadie dijera nada: el Doktor, el aparejo de torpedos. En la del Doktor, entre fechas de junio, había una fecha en números que no seguía el orden de las demás. Lucía la copió en la planilla como estaba: «9.2.45».
 
 Después venía una entrada de horas sueltas. —*Adler, 30. Juni* —leyó Dekker—. Adler, el 30 de junio. Lo entregaron al mar. Más abajo en la hoja hay una columna de horas. Al lado de cada nombre, lo que había perdido ese hombre en la noche del aparejo.
 
@@ -166,7 +166,7 @@ Era la frase que Javier había dicho en Los Tilos. Pedro se levantó y abrió la
 
 —«Un cajón del largo de un ataúd, o algo más, cruzó el lago de noche en lancha, sin luces, y 6 hombres lo subieron a la casa de Inalco. Son los muebles del Führer».
 
-Pedro sacó unas fotocopias: los avisos de MARINO que la embajada copiaba a Washington, los que Lucía conocía de la cocina de Mar del Plata. Las emparejó por fecha. El primer memo era del 14 de agosto de 1945, un mes después de la costa. En 1949 el cajón cruzaba el lago. En noviembre de 1952, MARINO había llamado a la embajada dos días después de la noche del Brazo. La primera de agosto de 1945 tenía al pie, debajo de MARINO, una línea a mano: «Entregado en mano, 13/8». Pedro sacó de la campera el recibo de San Antonio Este y lo puso al lado. Era la misma letra, inclinada, con las mayúsculas de escuela.
+Pedro sacó unas fotocopias, los avisos de MARINO que la embajada copiaba a Washington, y las emparejó por fecha con las carbónicas. La primera de agosto de 1945 tenía al pie, debajo de MARINO, una línea a mano: «Entregado en mano, 13/8». Pedro sacó de la campera el recibo de San Antonio Este y lo puso al lado. Era la misma letra.
 
 De vuelta en su punta, Pedro copió en otra servilleta, sin tachar, el parte que había encontrado en el archivo, y la puso a la cabeza de la fila.
 

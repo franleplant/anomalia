@@ -26,7 +26,7 @@ Tomás acariciaba a la gata entre las orejas. El agente escribió.
 
 —Llegué recién —dijo Pedro—. De Bariloche. Anoche la 237 estaba cerrada por el hielo.
 
-Fue hasta la piedra de al lado y se sentó. Del otro lado del Brazo, al pie de la ladera, trabajaba un compresor. Los dos mensajes del domingo habían viajado por el mismo teléfono: el que los leyera sabía que Lucía llegaba antes que él. Gastón le había escrito a Pedro que ella salía el lunes y que Tomás la esperaba sola; Pedro le había contestado a Lucía, desde ese mismo aparato, que él llegaba el miércoles. Pedro sacó el teléfono del bolsillo y lo apagó.
+Fue hasta la piedra de al lado y se sentó. Del otro lado del Brazo, al pie de la ladera, trabajaba un compresor. Los dos mensajes del domingo habían viajado por el mismo teléfono: el que los leyera sabía que Lucía llegaba antes que él. Pedro sacó el teléfono del bolsillo y lo apagó.
 
 Entre la ceniza, del lado donde había estado el comedor, asomaban el péndulo y la máquina del reloj de pared que Pedro había visto colgado en junio. La caja de madera se había ido con el resto.
 
@@ -166,7 +166,7 @@ En El Cruce, frente a un hotel, había una *pick-up* gris plomo estacionada de c
 
 —*The ranger only had mate* —dijo desde la mesa.
 
-El mate se lo habían ofrecido en la seccional de Parques, una hora antes. Cuando Pedro sacó la billetera, la mujer de la barra le dijo que el café ya estaba pago. El americano levantó la taza.
+Cuando Pedro sacó la billetera, la mujer de la barra le dijo que el café ya estaba pago. El americano levantó la taza.
 
 —*For the road, captain*.
 

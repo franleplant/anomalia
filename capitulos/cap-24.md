@@ -10,7 +10,7 @@
 >
 > 5/7, 03.40. Levantado, descalzo, con la mano en la puerta del ropero. Dijo: la caja. Lo acostamos entre dos.
 
-Pedro voló a Mar del Plata el sábado, y el domingo a la mañana llegó a Los Tilos con el pasaje de vuelta a Bariloche para la tarde. La cuota de junio de Los Tilos iba a salir de la escritura, que no se hizo: el escribano pedía un certificado de que el señor estaba en condiciones. La escritura era la de la casa del Puerto, y el certificado tenía que decir que su padre entendía la venta.
+Pedro voló a Mar del Plata el sábado, y el domingo a la mañana llegó a Los Tilos con el pasaje de vuelta a Bariloche para la tarde. La cuota de junio de Los Tilos iba a salir de la escritura, que no se hizo: el escribano pedía un certificado de que el señor estaba en condiciones de vender la casa del Puerto.
 
 Rosa le dio vuelta el cuaderno sobre el mostrador del ofis para que Pedro lo leyera derecho. Él tenía todavía en la mano la olla del caldo.
 
@@ -44,7 +44,7 @@ Pedro dejó la olla sobre el mostrador.
 
 No pensaba irse sin saber qué buscaba su padre, y el avión de la tarde no lo iba a esperar. Desde su teléfono no podía avisarle a Lucía sin avisarles también a los que se lo leían. Dejó ir el avión.
 
-La pieza de su padre era la última del pasillo del fondo. El radiador golpeteaba debajo de la ventana. Su padre estaba sentado con la silla vuelta hacia el vidrio, del lado donde quedaba el mar aunque desde ahí no se veía, con la camisa de franela abrochada hasta el cuello. Al oír la puerta se enderezó.
+La pieza de su padre era la última del pasillo del fondo. El radiador golpeteaba debajo de la ventana. Su padre estaba sentado con la silla vuelta hacia la ventana, con la camisa de franela abrochada hasta el cuello. Al oír la puerta se enderezó.
 
 —Cabo.
 
@@ -224,7 +224,7 @@ Rosa lo alcanzó en el pasillo, cuando salía. Él ya tenía la campera cerrada 
 
 —Esta semana.
 
-Afuera ya era de noche. En la vereda sacó el teléfono, lo apagó y lo guardó apagado en el bolsillo del pantalón. Desde la esquina, por el costado del edificio, se veía la ventana de la pieza del fondo con la luz del pasillo detrás, y contra el vidrio el respaldo de la silla, vuelta del lado del mar.
+Afuera ya era de noche. En la vereda sacó el teléfono, lo apagó y lo guardó apagado en el bolsillo del pantalón. Desde la esquina, por el costado del edificio, se veía la ventana de la pieza del fondo con la luz del pasillo detrás, y contra el vidrio el respaldo de la silla.
 
 En la terminal sacó pasaje para el micro de la noche a Retiro. De ahí tomaría el primer avión de la mañana a Bariloche. Pasó al lado de un teléfono público y siguió de largo.
 
@@ -232,6 +232,6 @@ El micro tomó la ruta 2 de noche cerrada. Cuando apagaron las luces del pasillo
 
 La letra de puntas seguía siendo de otro. Las columnas de horas bajaban por el margen. Entre dos de ellas, en el medio de la hoja, había dos palabras que no eran de esa letra. Mayúsculas de imprenta, apretadas contra el papel hasta marcarlo, y subrayadas dos veces.
 
-Pedro no sabía alemán, pero esas dos palabras las conocía: en abril Lucía se las había traducido como una orden de no mirar. Las leyó bajo, letra por letra, y le salieron con la voz de su padre en el *deck*.
+Pedro no sabía alemán, pero esas dos palabras las conocía de abril: no mirar. Las leyó bajo, letra por letra, y le salieron con la voz de su padre en el *deck*.
 
 «NICHT ANSEHEN».
