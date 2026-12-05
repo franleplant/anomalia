@@ -96,7 +96,7 @@ Lucía buscó en el poco alemán que tenía, el de los manuales viejos.
 
 Él no contestó a eso.
 
-—La quiero en la misma corrida que S-114, la muestra del lote que ya medí tres veces, para ver si las dos dan la misma proporción de iridio —dijo Lucía, y se sacó los guantes y los juntó en una bola—. El domingo 3 a la noche, cuando vuelva la bomba de vacío. La pidieron el miércoles a la mañana, por un ruido en el rodamiento. La mandaron a mantenimiento y vuelve el sábado 2. Y delante de alguien.
+—La quiero en la misma corrida que S-114, la muestra del lote que ya medí tres veces, para ver si las dos dan la misma proporción de iridio —dijo Lucía, y se sacó los guantes y los juntó en una bola—. El domingo 3 a la noche, ya con la bomba de vacío. La pidieron el miércoles a la mañana, por un ruido en el rodamiento. La mandaron a mantenimiento y vuelve el sábado 2. Y delante de alguien.
 
 —¿De quién?
 

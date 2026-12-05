@@ -13,3 +13,7 @@ Plan: `informes/refinado/plan-v6.md`, sección cap-33. Escritor, modo 3 (sin jue
 **Mínimo coherente (fuera del plan).** La orden a Medina contradecía el ítem 2: «—No. Ayude a llevar a los ausentes al fuego —dijo Lucía» → «—No. Ayude a acostar a los ausentes contra el agua —dijo Lucía». Es cita de progreso de P-051 en `ledger.md` (no ancla): continuidad la actualiza. Las otras menciones de ausentes junto a un fuego («junto al primer fuego», «con un fuego a dos pasos») quedan: dentro de cinco pasos, el agua y los fuegos están a mano.
 
 Pagos: P-071 sigue pagado («hasta la piedra blanca»), con el margen a la vista; continuidad actualiza su cita de pago. Intactas las frases que el plan manda no tocar. `consulta.py siembras-version cap-33 44`: 0 perdidas. Palabras: 3.616 → 3.678.
+
+## Cierre de continuidad de la vuelta 5
+
+Los cinco pasos de margen útil se cuentan desde el casco, como en cap-22. El americano es quien dispara contra el tambor en cap-32. La espera es de Wade Meridian.

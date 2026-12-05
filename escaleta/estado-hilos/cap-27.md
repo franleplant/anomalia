@@ -157,7 +157,7 @@ Tomás habilita la declaración, hace comprobar las fechas, rechaza la casa, pid
 ## Tema: hablar o callar
 
 - **Tomás.** Da su nombre y el de Anselmo, con el costo de exponerse al pueblo y perder la protección del visitante. Repite la versión del ahogo tres veces antes de acusar a quienes mandan al visitante. Se queda con la cuenta de Lucía y contesta a Pedro con lo que marca el reloj.
-- **Malena.** Deja que Tomás hable a su ritmo. Guarda silencio cuando él identifica a su padre como chofer. Acepta grabar el agregado, advierte que le falta respaldo para publicarlo y lo conserva.
+- **Malena.** Fotografía la foja que Lucía sacó de H-41 después de fotografiar la carbónica y el recibo. Deja que Tomás hable a su ritmo. Guarda silencio cuando él identifica a su padre como chofer. Acepta grabar el agregado, advierte que le falta respaldo para publicarlo y lo conserva.
 - **El visitante.** Ofrece la casa a cambio de silencio. Habla en voz baja de 1952 y obtiene una negativa.
 - **Lucía.** Da el dato que Pedro pide. Levanta la voz al enterarse de que él ya hizo la cuenta y se retira.
 - **Pedro.** Pregunta por el agua y admite el papel de su teléfono. Tomás responde con el reloj. Pedro sale sin retomar el asunto.

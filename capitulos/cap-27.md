@@ -252,7 +252,7 @@ Llegaron pasado el mediodía en el auto de la señora. Entraron juntos, sin cede
 
 —Todo. Lo del 52 ayer, y hoy lo del padre, con la tos y todo —dijo Malena, que seguía tecleando.
 
-La señora dejó un papel fino junto a la computadora. El marino desdobló el suyo al lado y Malena los fotografió juntos.
+La señora dejó un papel fino junto a la computadora. El marino desdobló el suyo al lado y Malena los fotografió juntos. La señora le alcanzó después la hoja con un seis a lápiz en la esquina y Malena la fotografió también.
 
 —¿Cuánto aguanto yo en el agua a cinco grados, quieto? —dijo el marino.
 

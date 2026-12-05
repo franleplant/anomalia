@@ -1,0 +1,12 @@
+# Cierre de continuidad del refinado · vuelta 5 · 5 de diciembre de 2026
+
+- Cotejé los doce capítulos del diff contra manuscrito-v6 y los registros de cambios de la vuelta 3. Verifiqué en cap-07, cap-18, cap-22 y cap-38 el recorrido de la piedra H-9 y su fragmento. En cap-26, el cotejo de las carbónicas con los avisos sigue basado en las fechas. La entrega del 13 de agosto y el primer memo del 14 figuran por separado.
+- Actualicé en el ledger el progreso de P-051, P-515 y P-522 y los pagos de P-029, P-062, P-071, P-124 y P-128, junto con las notas relacionadas. La cuenta de septiembre parte de cinco horas por noche vista con el casco despierto, unas noventa noches y hasta cuatro veces el costo con el casco dormido del todo. Si se sostiene la proporción de Capilla, Lucía proyecta de tres a once días para ella y horas para los demás. El kilo mide la vigilia del casco. El cobro registrado sigue siendo de diez días y once horas para Lucía y de seis a diez horas para los demás.
+- Corregí las costuras en los capítulos y en sus borradores cerrados. Cap-01 distingue el 0,592 medido del 0,593 de tabla. Cap-05 deja el regreso de la bomba el sábado 2 y la corrida el domingo 3. En cap-27 Malena fotografía también la foja que Lucía sacó de H-41, que cruza con el memo en cap-30. Cap-33 cuenta los cinco pasos desde el casco, pone a los ausentes contra el agua y atribuye el disparo al americano de cap-32. Cap-34 mantiene el aviso de Tomás antes del golpe. Cap-38 explicita que la misma jueza que oyó a Pedro en julio va a Bariloche para la declaración de septiembre. Cap-99 basa la edad estimada del chico en la altura desde la que Lucía vio la galería.
+- La columna de anclas conserva sus 610 citas. Restituí en cap-08 el texto literal de P-165. Las dos variantes de coma ya registradas en los epígrafes de cap-10 y cap-12, P-175 y P-185, coinciden palabra por palabra.
+- Actualicé trece resúmenes, quién sabe qué, la cronología, el glosario, el sistema y las fotos de los hilos afectadas. Quedaron asentados los doce minutos estimados de Tomás, la relectura de la posdata en cap-15 y el acuerdo de Nadia de llevar al hospital a quienes sigan ausentes al alba. Regeneré el índice de versiones y verifiqué la igualdad byte a byte y los SHA-256 de los 38 pares de capítulo y borrador.
+
+`python3 herramientas/libro.py siembras` devolvió **0 siembras perdidas y 0 promesas sin ancla**. El detalle quedó en `informes/siembras.md`.
+
+BLOQUEANTES: 0  
+AJUSTA: 0

@@ -9,3 +9,7 @@ Plan: `informes/refinado/plan-v6.md`, sección cap-01. Escritor, modo 3.
 Sin tocar: «0,731.», «tres corridas; 15/4, 22.41», anclas de P-001 y P-112, la lapicera, Kelvin. `siembras-version cap-01 43`: 0 perdidas.
 
 Palabras: 2372 → 2329.
+
+## Cierre de continuidad de la vuelta 5
+
+El 0,592 del patrón vuelve a figurar como valor medido cercano al 0,593 de tabla, en línea con cap-03 y cap-05.

@@ -11,3 +11,7 @@ Plan: `informes/refinado/plan-v6.md`, sección cap-05. Escritor, modo 3.
 Sin tocar: el termómetro en el aire, «Nicht ansehen», «¿Y cómo la mido sin mirarla?».
 
 Palabras: 2942 → 2935.
+
+## Cierre de continuidad de la vuelta 5
+
+La corrida del domingo 3 queda con la bomba de vacío ya disponible. El regreso del equipo sigue fijado al sábado 2 por el ancla de P-164.

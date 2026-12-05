@@ -19,7 +19,7 @@
 | H-11 La Anomalía | Abigail cita la caída local del campo del 23 de julio y la resolución de la jueza. El lóbulo africano queda como en cap-37 | 0 (eco) |
 | H-12 Hanna y los nombres | Cerrado en cap-38. Los 211 nombres entraron en la causa con el cuaderno de Nadia. El epígrafe de cap-99 confirma el registro | — |
 | H-13 La ley | Lucía puede viajar dentro del país y sigue impedida de salir. La causa queda abierta. El destino del núcleo sigue en suspenso desde cap-38 | 0 |
-| H-14 La mujer de la bahía | Se paga RV-11. Javier dice el nombre que guarda la familia de Abigail. Abigail escribe el nombre y Rosa lo fecha. Lucía comparte su deducción de octubre: el chico era Vogel y el recuerdo era de él de adulto, el oficial de las SS que tocó el casco en Silesia. La pregunta por la cara queda abierta | 0 (cierre) |
+| H-14 La mujer de la bahía | Se paga RV-11. Javier dice el nombre que guarda la familia de Abigail. Abigail escribe el nombre y Rosa lo fecha. Lucía comparte su hipótesis de octubre: el chico podría ser Vogel y el recuerdo, de él de adulto, el oficial de las SS que tocó el casco en Silesia. La pregunta por la cara queda abierta | 0 (cierre) |
 | H-15 La guardia | Cerrado en cap-38. En el cumpleaños Javier dice «Sin novedad, señor» y sigue con la cabeza al enfermero hasta la puerta | 0 (eco) |
 | H-16 Los epígrafes | Cierra el registro de la sesión de septiembre en el epígrafe de cap-99. En página, el registro de Lucía recoge «26°38′S 15°09′E. 1906. Un nombre» | 0 (cierre) |
 
@@ -58,7 +58,7 @@
 
 - En 1906 sacaron a la mujer de la isla para trabajar en la casa de un oficial alemán frente a la bahía. Cuidaba al chico de la casa. La devolvieron a la isla y murió allí. La hermana menor sobrevivió y transmitió lo ocurrido. Una mujer de cada generación guardó el nombre.
 - La palabra de Javier es ese nombre. Rosa ya había anotado la repetición y cómo sonaba el llamado el 28 de marzo de 2026 a las 03.40. La abuela lo reconoce por teléfono y Abigail lo escribe en el cuaderno de Los Tilos. La narración describe dos signos y deja el nombre fuera de página.
-- Lucía ubica la casa en Lüderitzbucht. En octubre juntó el renglón sobre E. Vogel de las fotocopias de Malena, el reconocimiento de la bahía por el pasajero de la bitácora y el uniforme de la ronda de Capilla. De ahí deduce que el chico era Vogel y que el recuerdo era de él de adulto, el oficial de las SS que tocó una vez el casco en Silesia. La edad del memo sitúa al chico hacia 1906. La abuela da 1906 como el año en que sacaron a la mujer de la isla. La cara sigue sin revelarse.
+- Lucía ubica la casa en Lüderitzbucht. En octubre juntó el renglón sobre E. Vogel de las fotocopias de Malena, el reconocimiento de la bahía por el pasajero de la bitácora y el uniforme de la ronda de Capilla. De ahí deduce que el chico era Vogel y que el recuerdo era de él de adulto, el oficial de las SS que tocó una vez el casco en Silesia. Las edades estimadas del memo y del chico sitúan la escena hacia 1906, con años de margen a ambos lados. La abuela da 1906 como el año en que sacaron a la mujer de la isla. La cara sigue sin revelarse.
 
 ## Curva de tensión
 

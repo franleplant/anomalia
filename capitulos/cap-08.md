@@ -134,7 +134,7 @@ Lucía guardó el teléfono sin contestar y cerró el bolso.
 
 * * *
 
-El viernes nevó por primera vez en el año. Manejaba Pedro, en el auto de él; el de Lucía había quedado en la entrada de la casa, a la vista de la calle. Frente al Centro, del otro lado de la Bustillo, había una *pick-up* gris plomo estacionada de culata, grande y nueva. El del volante tenía el pelo corto y mascaba algo. No bajó. Ninguno de los dos habló hasta el desvío.
+El viernes nevó por primera vez en el año. Manejaba Pedro, en el auto de él; el de Lucía había quedado en la entrada de la casa, a la vista de la calle. Frente al Centro, del otro lado de la Bustillo, había una pick-up gris plomo estacionada de culata, grande y nueva. El del volante tenía el pelo corto y mascaba algo. No bajó. Ninguno de los dos habló hasta el desvío.
 
 La cabaña era de troncos, con una estufa a leña y una mesa larga. Una mujer de botas de goma les dio la llave y contó los billetes mojándose el pulgar. Pedro prendió la estufa. Lucía se sentó a la mesa con un lápiz y una hoja suelta.
 

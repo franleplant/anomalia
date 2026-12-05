@@ -11,3 +11,7 @@ Plan: `informes/refinado/plan-v6.md`, sección cap-38 (G2). Modo 3, sin juez. Ba
 **Intacto:** «Diez días y once horas.», «la habían dado vuelta cada dos horas durante once días», el suero que baja de la viga, «Doscientos once». `consulta.py siembras-version cap-38 41`: 0 perdidas.
 
 Palabras: 3453 → 3467.
+
+## Cierre de continuidad de la vuelta 5
+
+Se explicita que la jueza que lo había oído en julio se trasladó al juzgado de Bariloche para tomarle declaración. Cap-28 conserva el trayecto al juzgado con jurisdicción sobre el Brazo.

@@ -8,7 +8,7 @@ Malena comprueba dos fechas de la lista. Tomás vincula los primeros domingos de
 
 Tomás imagina que su paso atrás se repite. El visitante le ofrece una casa por su silencio. Al oír que Anselmo conocía el lago, Tomás deduce que lo mataron. Rechaza la casa y promete quedarse la próxima vez cuando el visitante alude al 52. De noche coteja los dos relojes. Marchan a la par.
 
-El viernes Tomás conserva el vaso y llama a Malena. Vincula la alusión con la grabación y acusa a quienes mandan al visitante de matar a Anselmo. Malena guarda el audio. Le falta respaldo para publicarlo. El médico anuncia el alta para el lunes. Lucía y Pedro llegan, oyen del rechazo y las grabaciones. Ponen juntos la primera carbónica y el recibo de San Antonio Este para que Malena los fotografíe. Luego discuten la cuenta del agua fría. Pedro admite que su teléfono delató la carta. Tomás responde con el reloj.
+El viernes Tomás conserva el vaso y llama a Malena. Vincula la alusión con la grabación y acusa a quienes mandan al visitante de matar a Anselmo. Malena guarda el audio. Le falta respaldo para publicarlo. El médico anuncia el alta para el lunes. Lucía y Pedro llegan, oyen del rechazo y las grabaciones. Ponen juntos la primera carbónica y el recibo de San Antonio Este para que Malena los fotografíe. Ella también fotografía la foja 6 que Lucía le alcanza. Luego discuten la cuenta del agua fría. Pedro admite que su teléfono delató la carta. Tomás responde con el reloj.
 
 **Apertura.** Diálogo. **Cierre.** Imagen, nota baja. La última oración es «Miró el vaso de plástico del visitante, en la mesa de luz, con el té frío hasta la mitad y el saquito adentro.»
 

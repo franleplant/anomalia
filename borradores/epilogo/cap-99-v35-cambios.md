@@ -11,3 +11,7 @@ Plan: `informes/refinado/plan-v6.md`, sección cap-99 (M9 y G1). Modo 3, sin jue
 **Intacto:** «26°38′S 15°09′E. 1906. Un nombre» (ancla de P-046), «Creo que el chico que la llamaba era Vogel…» (P-045), «—Lo junté en octubre» (P-206), la pregunta por la cara. `consulta.py siembras-version cap-99 35`: 0 perdidas.
 
 Palabras: 2102 → 2121 (piso de 2000 respetado).
+
+## Cierre de continuidad de la vuelta 5
+
+Lucía calcula la edad del chico por la altura desde la que ve la galería en cap-37. La edad de Vogel en el memo de cap-04 también es aproximada.

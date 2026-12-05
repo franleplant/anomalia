@@ -2,7 +2,7 @@
 
 **Qué pasa.** Lunes 13/4/2026, pabellón viejo del Centro. Lucía fotografía el lacre de H-41, caja de plomo: «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO». A primera hora contó trescientas cuatro cajas. Kreimer trae bolas de fraile, el plazo (antes del viernes 29 de mayo), el concurso de junio por un cargo más alto y la frase de ella, «Lo que no se mide dos veces no existe». Protección Radiológica mide fondo (0,11) y frotis limpio y se la lleva sin abrir, por orden de la gerencia («material de la Armada»). Kreimer firma la custodia («Así por lo menos sabemos dónde está.»). Lucía pregunta dos veces dónde pone lo medido; nadie contesta; firma, y en su copia rosa escribe de su mano «0,11. Fondo. Frotis limpio». Kreimer: «Yo tampoco sabía.» Desde el marco le encarga las tres cajas de 1997, que ella ya contó. A la tarde encuentra once hojas en alemán sin traducir y, debajo, el asiento 88 de 1953 (H-9, «tibia al tacto»).
 
-Martes de noche, TOF-SIMS, S-114: litio de reactivo; debajo, iridio en capas que se turnan: 0,731 contra 0,593 de cualquier roca. La lapicera tiembla; ella cree un segundo que es su mano, como la de su padre, pero la mano está quieta y bajo la palma siente la bomba de apoyo; la deja temblar. En la planilla escribe «Material terrestre. Sin interés para el catálogo», lo borra y pone «En curso». El miércoles anota con el cuaderno en la rodilla, lejos de la mesa; el patrón da 0,592, cerca del 0,593 de tabla, y otro cráter da 0,729; la tercera corrida, a las 22.41 del cronómetro de su padre, 0,731. El gendarme le alumbra la credencial y la anota. En el pabellón, el sobre de S-114 lleva un rótulo viejo, «H-9», y, a lápiz, la letra de su padre.
+Martes de noche, TOF-SIMS, S-114: litio de reactivo; debajo, iridio en capas que se turnan: 0,731 contra 0,593 de cualquier roca. La lapicera tiembla; ella cree un segundo que es su mano, como la de su padre, pero la mano está quieta y bajo la palma siente la bomba de apoyo; la deja temblar. En la planilla escribe «Material terrestre. Sin interés para el catálogo», lo borra y pone «En curso». El miércoles el patrón da 0,592, cerca del 0,593 de tabla, y otro cráter da 0,729; la tercera corrida, a las 22.41 del cronómetro de su padre, 0,731. El gendarme le alumbra la credencial y la anota. En el pabellón, el sobre de S-114 lleva un rótulo viejo, «H-9», y, a lápiz, la letra de su padre.
 
 **Qué aprende.** Lucía: que S-114 no tiene explicación natural conocida, que H-41 se fue sin constancia oficial de lo medido y que su padre midió esa piedra en 1997 (no une «H-9» con el asiento 88). Kreimer: que ella va a medir todo, de noche. El gendarme: que entró sola al pabellón el miércoles pasadas las once.
 
@@ -21,6 +21,5 @@ Martes de noche, TOF-SIMS, S-114: litio de reactivo; debajo, iridio en capas que
 - La lapicera que tiembla; la mano quieta a dos centímetros.
 - Dos líneas que se turnan.
 - La línea escrita en la planilla y borrada.
-- El cuaderno sobre la rodilla, lejos de la mesa.
 - El lote a franjas, un tubo de cada dos.
 - Los sietes cruzados aprendidos de esa mano.

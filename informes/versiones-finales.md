@@ -1,27 +1,27 @@
 # Versiones finales
 
-Generado por `herramientas/libro.py versiones-finales` el 2026-12-05 17:44. Cambios posteriores: `informes/notas-de-fran.md`.
+Generado por `herramientas/libro.py versiones-finales` el 2026-12-05 18:20. Cambios posteriores: `informes/notas-de-fran.md`.
 
-**Palabras:** 101947
+**Palabras:** 102124
 
 | ID | versión | palabras | sha256 |
 |---|---|---|---|
 | cap-00 | v49 | 4122 | 503195fec527 |
-| cap-01 | v42 | 2376 | 0be13e5a44a9 |
+| cap-01 | v43 | 2334 | 945daaaa51d3 |
 | cap-02 | v55 | 2663 | a4d05eb29f54 |
 | cap-03 | v36 | 2064 | e3d12e474ceb |
 | cap-04 | v48 | 2376 | fba05454cc3a |
-| cap-05 | v45 | 2943 | af47c9ecdea9 |
-| cap-06 | v31 | 1827 | 81d412def87b |
+| cap-05 | v46 | 2936 | 14754680d829 |
+| cap-06 | v32 | 1835 | d31993d207cd |
 | cap-07 | v43 | 2808 | 4923e9dfda58 |
-| cap-08 | v28 | 1479 | fce79f0741eb |
+| cap-08 | v28 | 1479 | 44ae6d5e8d80 |
 | cap-09 | v27 | 1957 | e7e2222c8329 |
 | cap-10 | v21 | 2057 | 855afa29ead6 |
 | cap-11 | v35 | 1655 | afeadaae2667 |
-| cap-12 | v35 | 1571 | cb9bff96cf43 |
+| cap-12 | v36 | 1584 | 0f8cc82e2634 |
 | cap-13 | v33 | 2790 | 41fc3dd6e099 |
 | cap-14 | v25 | 1617 | 52976b208c98 |
-| cap-15 | v23 | 2074 | 26d8121588f8 |
+| cap-15 | v24 | 2099 | 64f298cb8245 |
 | cap-16 | v26 | 2481 | c0d1c7c0a1a8 |
 | cap-17 | v34 | 2093 | 7859fe86ec19 |
 | cap-18 | v25 | 3168 | aea49419b124 |
@@ -31,16 +31,16 @@ Generado por `herramientas/libro.py versiones-finales` el 2026-12-05 17:44. Camb
 | cap-22 | v41 | 3506 | 9b5d53eeb94f |
 | cap-23 | v30 | 2703 | 4eb1d9970f9b |
 | cap-24 | v38 | 2589 | 3daccb1704ac |
-| cap-25 | v33 | 1586 | 7e03ad867269 |
+| cap-25 | v34 | 1557 | 217f58640b72 |
 | cap-26 | v44 | 3404 | ea4f49908947 |
-| cap-27 | v43 | 2755 | 58f52c42f4b5 |
+| cap-27 | v43 | 2775 | 2a8dc9bb6fb9 |
 | cap-28 | v44 | 2625 | 77154facf1ef |
 | cap-29 | v47 | 3013 | 8c0a6c798e70 |
-| cap-30 | v41 | 3093 | ba9f0ac54b95 |
+| cap-30 | v42 | 3096 | 91d3a2e51bdc |
 | cap-31 | v47 | 2727 | 042b8a079362 |
 | cap-32 | v29 | 3389 | f8ed0ce5c85e |
-| cap-33 | v43 | 3619 | 236f276fa504 |
-| cap-34 | v34 | 4144 | 8a60dbab19b3 |
-| cap-37 | v47 | 4588 | 56bdf9f881f4 |
-| cap-38 | v40 | 3447 | a6ab0ea464e0 |
-| cap-99 | v34 | 2106 | e552def6765e |
+| cap-33 | v44 | 3685 | 9be2210e43e1 |
+| cap-34 | v35 | 4155 | 52f341cc2de7 |
+| cap-37 | v48 | 4646 | 0bcf487d3acb |
+| cap-38 | v41 | 3466 | 125dec9759fa |
+| cap-99 | v35 | 2138 | 162a65a96247 |

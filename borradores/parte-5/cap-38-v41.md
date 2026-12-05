@@ -90,7 +90,7 @@ Olaciregui lo vio en el banco y aflojó la marcha. —¿Cómo anda tu viejo?
 
 Pedro no le dio el parte, y Olaciregui entró a la sala del fondo.
 
-A Pedro lo llamaron a otra sala, donde lo esperaba la jueza. Pedro entregó las hojas de Dalldorf, y el secretario las contó para el acta.
+A Pedro lo llamaron a otra sala. La misma jueza de julio había venido a tomarle declaración. Pedro entregó las hojas de Dalldorf, y el secretario las contó para el acta.
 
 —«Preguntado por quién le impartió en 1997 la orden de entregar el sobre, se niega a responder» —leyó la jueza—. Es su acta del 13 de julio. Le hago la pregunta otra vez, capitán, con la misma advertencia: no está obligado a contestar lo que lo exponga a un proceso. ¿Quién le dio esa orden?
 

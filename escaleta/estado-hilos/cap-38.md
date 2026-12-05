@@ -6,7 +6,7 @@
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | Cobro de la cadena de cap-37. Los primeros regresan con frío y sed. Varios siguen ausentes al alba. Lucía queda con los ojos abiertos, primero con suero y después con sonda y pomada en el hospital. Despierta el 30. Nadia entrega la piedra en bolsa y Pedro da la astilla dentro del pañuelo anudado. Cero contactos nuevos y cero ausencias nuevas | 0 |
+| H-01 El objeto y sus reglas | Cobro de la cadena de cap-37. Los primeros regresan con frío y sed. Varios siguen ausentes al alba. Lucía queda con los ojos abiertos. Al alba Nadia pide el traslado al hospital previsto para quienes sigan ausentes y la jueza ordena llevar a Lucía. En el hospital le ponen sonda y pomada. Despierta el 30. Nadia entrega la piedra en bolsa y Pedro da la astilla dentro del pañuelo anudado. Cero contactos nuevos y cero ausencias nuevas | 0 |
 | H-02 La bitácora | Pedro entrega las hojas de Dalldorf en el juzgado el 24/9. El secretario las cuenta para el acta | 0 |
 | H-03 El topo | Cerrado en cap-37. La carbónica vincula a Kreimer con el sobre de 1997 y da el contexto de H-9 y del apartamiento de Raúl | 0 (eco) |
 | H-04 La galería y Tomás | La crecida tapa la boca bajo la visera y la excavación se aplaza. Lucía dicta el registro de Tomás. Pedro coteja la hora del reloj con la entrada de Rosa del 23/7 | 0 |
@@ -32,9 +32,9 @@
 | Estados Unidos (embajada) | El reclamo por tratado queda suspendido, según la radio | La audiencia sigue suspendida mientras dure la causa | 0 (consecuencia) |
 | Comunidad del Umbral | Ismael la disuelve y dicta los nombres. Nadia entrega la piedra de Julián | Los nombres quedan en el cuaderno incorporado a la causa | 0 (cierra) |
 | CNEA (Gerencia) | Última intervención en el mostrador en cap-37 | Lucía queda fuera del Centro y la causa sigue su curso | 1 |
-| Justicia federal y fiscalía | La jueza recibe el cuaderno y la piedra, cita testigos y remite lo de Lucía. El 24/9 recibe las hojas de Dalldorf, la ampliación de Pedro y la declaración sobre la astilla | Tramitar la causa y evaluar a Pedro y Malena | 0 |
+| Justicia federal y fiscalía | La jueza recibe el cuaderno y la piedra, cita testigos y remite lo de Lucía. El 24/9 se traslada a Bariloche y recibe las hojas de Dalldorf, la ampliación de Pedro y la declaración sobre la astilla | Tramitar la causa y evaluar a Pedro y Malena | 0 |
 | Prefectura | El superior retira al oficial el arma y la credencial | El núcleo está a disposición de la justicia. La situación del oficial queda abierta | 0 |
-| Policía y Gendarmería | Al alba llegan dos camionetas de Gendarmería con la jueza | Sostener las diligencias y el perímetro | 0 |
+| Policía y Gendarmería | Al alba llega la jueza en una camioneta de Gendarmería | Sostener las diligencias y el perímetro | 0 |
 | Prensa | Hay cámaras afuera. Malena filma el despertar, confirma que filmó la cadena, reenvía el correo y graba a Pedro frente a la Base | Malena tiene autorización para publicar todas las notas de Pedro | 0 |
 | La Armada | Abre un sumario y notifica la restricción el 6/10. Un marinero hace guardia en la Base el 10/10 | Tramitar el sumario de Pedro | 0 |
 
