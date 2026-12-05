@@ -10,7 +10,7 @@ Había abierto los ojos pasada la medianoche en el cartón del primer fuego, con
 
 —Yo miro la ladera —le dijo—. Usted mire a los suyos.
 
-Ahora Tomás tenía el agua a las rodillas, al lado de Olaciregui, y la cara hacia la misma ladera negra. Malena estaba a unos pasos, de cara a la playa, con la palma en el casco. Pedro sabía el croquis de memoria. Podía meterse y apoyar la mano al lado de la de ella. Podía gritarle que saliera. Ella había entrado sola, a su turno, y le había contestado a Lucía con un «Ya». Pedro pasó al ausente por la borda.
+Ahora Tomás tenía el agua a las rodillas, al lado de Olaciregui, y la cara hacia la misma ladera negra. Malena estaba a unos pasos, de cara a la playa, con la palma en el casco. Pedro sabía el croquis de memoria. Las tres cargas estaban marcadas arriba, en la boca de tierra. Podía meterse y apoyar la mano al lado de la de ella. Podía gritarle que saliera. Ella había entrado sola, a su turno, y le había contestado a Lucía con un «Ya». Pedro pasó al ausente por la borda.
 
 * * *
 
@@ -22,13 +22,13 @@ La teniente tiró del arranque. El motor tosió y agarró.
 
 Arriba, algo se soltó. Las primeras piedras bajaron a los saltos. Una rebotó en el canto rodado y entró al agua. Otra pasó por encima de la lancha.
 
-—¡Malena!
+—¡Malena! —gritó Pedro.
 
-Una le pegó en el hombro. Malena no se cayó. Quedó de pie, con la palma en el casco, la cara hacia la playa y los ojos abiertos, ida. El casco se corrió.
+Una le pegó en el hombro. Malena no se cayó. Quedó de pie, con la palma en el casco, la cara hacia la playa y los ojos abiertos, ida. El pedido de Malena se había cortado. El casco se corrió.
 
 —¡Malena! ¡Malena!
 
-Tomás dio un paso hacia lo hondo. Se hundió hasta la cintura. Apoyó la palma en el casco, y el casco dejó de correrse. Miraba las piedras que caían sobre la gente de la playa, debajo de la ladera. Con la otra mano abrió el reloj de su padre por atrás, con la uña, y apretó el pulgar adentro, contra la máquina, hasta pararla.
+Tomás dio un paso hacia lo hondo. Se hundió hasta la cintura. Apoyó la palma en el casco, y el casco dejó de correrse. Miraba las piedras que caían sobre la gente de la playa, debajo de la ladera. Pidió que se quedaran quietos el casco y las piedras que veía. Con la otra mano abrió el reloj de su padre por atrás, con la uña, y apretó el pulgar adentro, contra la máquina, hasta pararla.
 
 Las piedras se pararon.
 
@@ -56,7 +56,7 @@ Los tres viejos estaban en la orilla, con los fusiles. Uno miró la piedra que t
 
 La teniente arrancó con dos ausentes y un peregrino abrazado a los dos. Un muchacho de gorro estaba parado debajo de una piedra, con la cara para arriba.
 
-—¡Vos! ¡Abajo la cabeza! ¡Cargá!
+—¡Vos! ¡Abajo la cabeza! ¡Cargá! —gritó Lucía.
 
 El muchacho bajó la cabeza. Agarró de los pies a una mujer en manta plateada. Pedro la agarró de los hombros con el brazo doblado. La manta crujía. La llevaron hasta el agua, que les llegó a las rodillas y después a los muslos.
 
@@ -70,15 +70,15 @@ Dos traían a Kreimer entre los brazos, con el traje mojado y la cabeza colgando
 
 Pedro volvió a tierra por otro. Tropezó con un termo y lo pateó lejos. Las rodillas se le doblaron y se paró. Arriba de la cabeza tenía una piedra chata, quieta, del ancho de una pala.
 
-—Agáchese —dijo Nadia, a su lado, con un ausente de las axilas.
+—Agáchese —dijo Nadia, a su lado, sosteniendo a un ausente por las axilas.
 
 Lo cargaron entre los dos. Lucía tenía la planilla abierta y gritaba los nombres que quedaban.
 
 —¡Faltan cuatro! ¡La de gorro verde! ¡La chica de la punta!
 
-—¡Ya salió!
+—¡La de gorro verde ya salió!
 
-La linterna de Lucía barrió el cartón vacío y se paró en una chica que nadie había visto, sentada contra una piedra. Dos peregrinos fueron por ella agachados, mirando para arriba. Uno se pegó la frente contra una piedra quieta y se fue para atrás, sentado en el agua. Se levantó solo.
+La linterna de Lucía barrió el cartón vacío y se paró en la chica de la punta, que nadie había visto, sentada contra una piedra. Dos peregrinos fueron por ella agachados, mirando para arriba. Uno se pegó la frente contra una piedra quieta y se fue para atrás, sentado en el agua. Se levantó solo.
 
 —¡No las toquen! —gritó Lucía—. ¡Por abajo!
 
@@ -94,7 +94,7 @@ Un peregrino de barba se metió hacia el casco con la palma abierta, para ponerl
 
 La mano del reloj le temblaba, y la otra apretaba el casco con la palma entera. Pedro entró hasta Malena. El agua le apretó el pecho. Le agarró la muñeca y le separó la mano del casco. Pesaba entera. Se la cargó al hombro, el brazo malo atrás de las rodillas de ella, el bueno en la espalda.
 
-Volvió por debajo de las piedras. Tenía una a un palmo de la frente. Agachó la cabeza. Una piedra del fondo se le fue debajo del pie y se le torció el cuerpo. Le entró agua en la boca. Malena se le resbalaba del hombro. La agarró del buzo con la mano que no cerraba, con la muñeca. Se enderezó.
+Volvió por debajo de las piedras. Tenía una a un palmo de la frente. Agachó la cabeza. Una piedra del fondo se le fue debajo del pie y se le torció el cuerpo. Le entró agua en la boca. Malena se le resbalaba del hombro. Le trabó el buzo con la muñeca de la mano mala. Se enderezó.
 
 —¡Acá! —La teniente, de vuelta, de costado.
 
@@ -126,11 +126,11 @@ La lancha iba y venía. En un viaje, cuando tocó el canto rodado, Pedro dejó a
 
 —Ya sé. —Ella le miró la mano derecha, que le saltaba sobre la borda—. La enfermera dijo: «Los que tiemblan, de este lado». Usted tiembla.
 
-La teniente dio marcha atrás antes de que él pudiera agarrarse con la otra. Pedro volvió al cartón. Al viaje siguiente bajaron a una peregrina de túnica clara, flaca, con los pies descalzos. Nadie llegó a agarrarla. Funes bajó del bosque, la levantó en brazos sin que nadie se lo pidiera y la llevó hasta el fuego. La dejó acostada en un cartón, de costado, con la cara al calor. Volvió a su lugar, con el arma colgada del hombro.
+La teniente dio marcha atrás antes de que él pudiera agarrarse con la otra. Pedro volvió al cartón. Al viaje siguiente bajaron a una peregrina de túnica clara, flaca, con los pies descalzos. Nadie llegó a agarrarla, y cayó de costado en el canto rodado. Funes bajó del bosque, la levantó en brazos sin que nadie se lo pidiera y la llevó hasta el fuego. La dejó acostada en un cartón, de costado, con la cara al calor. Volvió a su lugar, con el arma colgada del hombro.
 
 Por el agua, al pie de la loma, venía un hombre solo. El agua le llegaba primero a la cintura y después a las rodillas. Salió del lago, cruzó el canto rodado sin apuro y se sentó en una piedra, al borde de la luz. Era Olaciregui. Miraba el fuego, y la mano que tenía en la rodilla se fue cerrando, un dedo y después otro, hasta quedar en puño. Entre los ausentes, Ismael se sentó de golpe en su manta, con la túnica mojada pegada al pecho.
 
-—Eran muertos —dijo, a nadie—. No eran ángeles. —Se levantó envuelto en la manta y fue hasta el agua, descalzo, a mirar lo que había caído.
+—Los que vi eran muertos —dijo, a nadie—. No eran ángeles. —Se levantó envuelto en la manta y fue hasta el agua, descalzo, a mirar lo que había caído.
 
 —Maestro —dijo Funes desde el bosque—. Sentate, que te vas a morir.
 
@@ -150,7 +150,7 @@ Lo dieron vuelta y lo acostaron en un cartón. Nadia, que había cruzado en uno 
 
 —¿Cuánto le falta?
 
-—Lo que haya pedido. —Nadia ya estaba con el ausente de al lado—. Eso no lo sabe nadie más que ella.
+—Depende de lo que haya pedido. —Nadia ya estaba con el ausente de al lado—. Eso no lo sabe nadie más que ella.
 
 Pedro tenía un dolor en el medio del pecho, chato, que no se iba. Se lo guardó. Desde el suelo no veía el lugar del casco: lo que había caído estaba en el medio, alto y negro. Por encima se movía el resplandor de las linternas. Abajo, en el agua, la lancha salía y entraba. Pedro perdió la cuenta de los viajes.
 
@@ -166,7 +166,7 @@ Lucía no le contestó. Alumbró las piedras que Tomás tenía sobre la cabeza y
 
 Tomás no la miró. Tenía la boca morada y los ojos en las piedras de los fuegos.
 
-—Esas no las va a ver usted, señora.
+—Las de los fogones no las va a ver usted, señora.
 
 —En los fuegos no hay nadie. Suelte, Tomás.
 
@@ -178,9 +178,9 @@ Las otras cayeron dentro del radio, las más bajas primero, sobre los fogones y 
 
 Dekker y Gastón entraron por la franja, por debajo de las piedras que ella tenía, y agarraron a Tomás de los brazos. Tenía los ojos abiertos y no los ayudó. La lancha volvía vacía. Lo pasaron por la borda y subieron con él.
 
-Lucía tuvo el puñado hasta que el motor se alejó detrás de la tierra caída, y lo soltó. Las piedras cayeron al agua donde habían estado los tres, y el agua se cerró encima.
+Lucía tuvo el puñado hasta que el motor se alejó detrás de la tierra caída, y lo soltó. Las piedras del paso cayeron al agua donde habían estado los tres, y el agua se cerró encima.
 
-Estaba sola con el casco.
+Estaba sola con el casco, con la mano todavía encima.
 
 * * *
 
@@ -190,7 +190,7 @@ Pedro se apoyó en el codo. Uno de los peregrinos le puso la mano en el pecho y 
 
 La lancha salió de atrás de la tierra con tres de pie. Al medio venía Tomás, entre Dekker y Gastón, con los ojos abiertos. Traía la mano cerrada contra el pecho, y nadie tuvo que separársela de nada. Gastón lo bajó en brazos y lo acostaron en la manta de Nadia, junto al fuego de Pedro. Dekker volvió a subir y la teniente dio marcha atrás.
 
-Tomás tenía la cara gris y la boca un poco abierta. Pedro había visto esa cara por primera vez en 1996, por un parabrisas, sin bajarse del auto.
+Tomás tenía la cara gris y la boca un poco abierta. Pedro había visto esa cara por primera vez en 1996, por un parabrisas, mientras esperaba a Olaciregui sin bajarse del auto.
 
 Nadia le tocó el cuello a Tomás y dejó los dedos ahí. Llamó a dos peregrinos más y los acostó contra él, uno de cada lado, como a Pedro.
 
@@ -226,13 +226,13 @@ Pedro cerró el puño sobre el reloj. Estaba frío.
 
 Gastón buscó el teléfono en la campera que humeaba junto al fuego y le dijo la hora. Lucía se sentó de golpe en el cartón y buscó la planilla. Vio la manta tapada y se arrastró hasta ahí.
 
-—¿Estabas con él? —le preguntó a Pedro—. ¿A qué hora?
+—¿Estabas con él? —le preguntó a Pedro—. ¿A qué hora lo dio por muerto Nadia?
 
 —A las tres y cincuenta —dijo Pedro, al rato.
 
 * * *
 
-Lucía cruzó otra vez en la lancha, antes de que hubiera luz, con la planilla debajo del brazo. Del otro lado de la tierra el relevo siguió toda la madrugada, diez minutos por mano. Los que entraban iban de a uno por el pie de la loma, con el agua a la cintura, y los que salían volvían en la lancha. Cuando Lucía pidió gente y no había, Nadia levantó la cabeza de los ausentes.
+Lucía cruzó otra vez en la lancha, antes de que hubiera luz, con la planilla debajo del brazo. Del otro lado de la tierra el relevo siguió hasta el alba, diez minutos por mano. Los que entraban iban de a uno por el pie de la loma, con el agua a la cintura, y los que salían volvían en la lancha. Cuando Lucía pidió gente y no había, Nadia levantó la cabeza de los ausentes.
 
 —El que volvió, que entre —dijo—. Ya no tengo otro.
 
@@ -314,7 +314,7 @@ Pedro siguió con la orden de clausura de 1953, el croquis y las tres cargas. Di
 
 Olaciregui tenía los ojos en el agua. El oficial escribió, y Pedro vio salir debajo del lápiz «contraalmirante (R)», con letra de imprenta.
 
-—¿A qué hora, señor?
+—¿A qué hora oyó los golpes, señor?
 
 —Dos y catorce. —Pedro le dio vuelta el reloj de Tomás para que viera las agujas.
 
@@ -356,7 +356,7 @@ Vadeó por el pie de la loma con el agua a la cintura. Del otro lado, antes de a
 
 Ya no nevaba. Los que habían bajado con velas por la senda estaban de pie en las dos playas y entre los árboles, sin velas, mirando el agua.
 
-Los buzos tomaron el casco desde abajo, con eslingas. La última mano encima del casco era la de la mujer de Cosquín. Un buzo le tocó el brazo, y ella la sacó y se quedó quieta en el agua, sin verlo, hasta que él la llevó del codo hacia la orilla. La grúa tensó despacio, y el casco salió del agua nivelado, gris oscuro, chorreando, delante de todos ellos. En las dos playas, la gente miró para arriba, a lo que quedaba de la ladera.
+Los buzos tomaron el casco desde abajo, con eslingas. La última mano encima del casco era la de la mujer de Cosquín. Un buzo le tocó el brazo, y ella la sacó y se quedó quieta en el agua, sin verlo, hasta que él la llevó del codo hacia la orilla. La grúa tensó despacio, y el casco salió del agua nivelado, gris oscuro, chorreando, delante de todos ellos. En las dos playas, la gente miró para arriba, a lo que quedaba de la ladera. En el aire ya no colgaba ninguna piedra.
 
 Las piedras aguantaron.
 
