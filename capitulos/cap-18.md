@@ -34,11 +34,11 @@ Pedro siguió en la vereda. Basualdo fumó, mirando el puerto.
 
 Tiró la ceniza al cordón.
 
-—Lo de Informaciones no fue nunca al archivo general, capitán. Estaba en el edificio de arriba, con su llave y su gente. Ahora dicen que la Base no se vende, y por las dudas se mudan. El lunes vienen los camiones, y las cajas del Especial 45 salen primero.
+—Lo de Informaciones no fue nunca al archivo general, capitán. Lo guardaba aparte un grupo de Informaciones, la Custodia. El lunes vienen los camiones, y las cajas del Especial 45 salen primero.
 
 —Busco a mi padre. Freire, Javier. San Antonio Este, 1945.
 
-—Con ese nombre no va a encontrar caja. —Lo miró por primera vez—. Busque el legajo de Zubiría. Lo que la Custodia, como le dicen arriba a la gente de Informaciones que guardaba esos papeles, no quería a la vista terminaba ahí, fuera del año que fuera. Si es esta semana, es mañana. El lunes ya no están.
+—Con ese nombre no va a encontrar caja. —Lo miró por primera vez—. Busque el legajo de Zubiría. Lo que la Custodia no quería a la vista terminaba ahí, fuera del año que fuera. Si va a entrar, es mañana.
 
 —Usted no tiene por qué venir.
 
@@ -60,7 +60,7 @@ La Base tenía guardia de feriado y la plaza de armas vacía. Entraron por la gu
 
 Cruzaron el patio. El galpón de buzos quedaba a la izquierda. Pedro miró al frente, hacia la dársena, donde el único submarino amarrado estaba a oscuras.
 
-El pabellón era de ladrillo, con un portón de chapa para los camiones y una puerta chica al costado. Basualdo metió la llave, apoyó el hombro contra la hoja y la hizo girar en dos tiempos. La puerta cedió hacia adentro.
+En el pabellón, Basualdo metió la llave en la puerta chica, al costado del portón, apoyó el hombro contra la puerta y giró la llave en dos tiempos. La puerta cedió.
 
 —Del 82 —dijo Basualdo, y prendió el primero—. Zubiría firmaba todo por orden del General. En todos mis años de archivo no vi una orden del General.
 
@@ -104,7 +104,7 @@ Debajo, a máquina, con otra cinta y otra fecha: «Rev. 9/70. Caja personal: rec
 
 Pedro la devolvió a su lugar, al fondo.
 
-La carpeta de al lado, en el mismo legajo, se llamaba «Clausura». Adentro había un procedimiento de 1953, cuatro hojas a máquina y un croquis: una ladera y una galería que bajaba desde una «boca de tierra» hasta una «cámara», con una línea de rayitas que decía «nivel del lago». No había un nombre de lugar ni una coordenada en ninguna de las cuatro hojas. En la última hoja, a mano, encima del sello violeta «S.I.N.» y de la firma «A. Zubiría, C.C.»:
+La carpeta de al lado, en el mismo legajo, se llamaba «Clausura». Adentro había un procedimiento de 1953, cuatro hojas a máquina, y un croquis: una ladera y una galería que bajaba desde una «boca de tierra» hasta una «cámara», con una línea que decía «nivel del lago». No había un nombre de lugar ni una coordenada en ninguna de las cuatro hojas. En la última hoja, a mano, encima del sello violeta «S.I.N.» y de la firma «A. Zubiría, C.C.»:
 
 «Tres (3) cargas: boca de tierra, túnel, cámara. Con lo que haya adentro».
 
@@ -114,15 +114,13 @@ La ladera dibujada caía como la que había visto el martes 9 desde la playa de 
 
 Comunicado a quién, no decía. Afuera, la punta del cigarrillo subía hasta la boca de Basualdo y volvía a bajar.
 
-Lo último del legajo era una hoja oficio escrita a lo largo de muchos años, con cintas distintas. Tenía una columna de apellidos y otra de fechas, con un encabezado a mano: «Bautismo». Todas las fechas eran de mayo. Algunos apellidos los había oído en la cámara de oficiales, dichos con respeto. El último renglón escrito tenía otra máquina.
+Lo último del legajo era una hoja oficio con un encabezado a mano: «Bautismo». Había fechas de distintos años, todas de mayo. Algunos apellidos los había oído en la cámara de oficiales, dichos con respeto. La letra a máquina cambiaba en el último renglón.
 
 «5/96. Freire, P. Candidato. Hijo de J. Freire. No apto por exceso de escrúpulo».
 
 En mayo de 1996 había manejado el 505 gris de la flota hasta el Brazo, con Olaciregui al lado, y lo había esperado al volante frente a la casa del viejo. A la vuelta, de noche, en la ruta, Olaciregui abrió en la falda el paquete de papel de diario, y Pedro le preguntó una sola cosa: «¿Quién es el viejo, señor?». Olaciregui no contestó. Pedro no volvió a preguntar en treinta años.
 
-Para llegar a esa hoja había sacado medio legajo. Pedro juntó las carpetas, las golpeó de canto contra la tapa de cartón hasta que quedaron parejas y recién entonces volvió a la hoja oficio.
-
-La hoja salía el lunes en un camión, con el resto, a un lugar donde él no iba a entrar nunca. Puso el teléfono encima y le sacó la foto, con su renglón en el medio.
+Sostuvo el teléfono sobre la hoja y le sacó la foto, con su renglón en el medio.
 
 Iba a guardar el legajo como lo había encontrado, con la hoja oficio todavía en la mano, y al agacharse la linterna dio en el estante de abajo. Entre dos cajas de cartón había una caja de plomo chica, envuelta en film, con un rótulo a mano: «H-9 — 1997».
 
@@ -154,21 +152,21 @@ Pedro la apagó. El teléfono le quedó en la mano, con la pantalla negra, a la 
 
 Pedro se guardó el teléfono en el bolsillo del pantalón. Ella vio adónde iba y no dijo nada. Le señaló la puerta con la linterna y salió detrás de él. En el escalón de la puerta, aplastado, había un cigarrillo a medio fumar. De Basualdo no quedaba otra cosa.
 
-En la guardia, la teniente se sentó a la mesa del oficial de servicio y dejó uno de los teléfonos boca abajo junto al codo. Sacó de un cajón un formulario impreso y lo llenó con letra de imprenta, rápido, sin preguntarle nada. Pedro estaba de pie del otro lado. Un cabo, en la puerta, miraba el piso.
+En la guardia, la teniente se sentó a la mesa del oficial de servicio, dejó uno de los teléfonos boca abajo junto al codo y llenó un formulario sin preguntarle nada. Un cabo esperaba en la puerta.
 
 —En observaciones podés poner lo que quieras —le dijo a Pedro—. Es tu derecho.
 
 —Que pedí los legajos por nota.
 
-Lo escribió así, con esas palabras, y cuando terminó le dio vuelta el formulario.
+Lo escribió así y le dio vuelta el formulario.
 
 —Leelo y firmá.
 
-Pedro lo leyó. «Lugar: pabellón portón de carga». «Causante: Freire, Pedro. CN (R)». En «Hora de ingreso» había escrito «21.08». Era la hora que la pantalla le había mostrado en la puerta, al prender la linterna. En «Elementos en poder del causante», con la misma letra de imprenta: «Sin elementos».
+En «Hora de ingreso» había escrito «21.08». Era la hora que la pantalla le había mostrado en la puerta, al prender la linterna. En «Elementos en poder del causante»: «Sin elementos».
 
 Pedro levantó la vista. Ella miraba el formulario. La hora no se la había preguntado. Y el teléfono no se lo había pedido a propósito.
 
-Firmó donde decía «Causante». La teniente firmó al lado, «V. Medina, TN», sin mirarlo, y levantó el interno. El oficial de servicio dispuso el arresto por teléfono, y ella lo asentó en el libro de novedades. A la mañana se resolvía si seguía. El cabo le pidió el cinturón.
+Pedro firmó. La teniente firmó al lado, «V. Medina, TN», sin mirarlo, y llamó por el interno al oficial de servicio, que dispuso el arresto. El cabo le pidió el cinturón.
 
 * * *
 
@@ -188,7 +186,7 @@ Pedro agarró el paquete y lo siguió por el pasillo hasta la guardia. Ahí esta
 
 —Teniente. Sentate, por favor, que es domingo.
 
-Ella no se sentó. Olaciregui le pidió al oficial de servicio el acta de la noche y la leyó entera, de pie, renglón por renglón. Pedro lo vio detenerse en la hora de ingreso y seguir. Firmó abajo, en el espacio en blanco, sin cambiar una palabra, y se la devolvió al oficial. El oficial firmó el cese del arresto debajo.
+Ella no se sentó. Olaciregui le pidió al oficial de servicio el acta de la noche y la leyó. Pedro lo vio detenerse en la hora de ingreso y seguir. Olaciregui firmó abajo sin cambiar una palabra, y el oficial firmó el cese del arresto.
 
 —Bien labrada —le dijo a Medina.
 
@@ -228,9 +226,9 @@ A la tarde fue a Los Tilos con el sobre de la cuota de mayo. La administradora l
 
 Buscó el recibo en una carpeta y se lo mostró. Donde iba el nombre del que pagaba decía «Consumidor final».
 
-—La trajo un señor, en efectivo. Un señor muy amable. —Le vio el sobre en la mano—. No se preocupe, que no es un desconocido. Es el mismo que en abril vino por las llaves de la casa de don Javier, usted ya se había ido. El sábado 18. Quería traerle el abrigo del ropero, por el frío. Las devolvió el lunes, como había dicho.
+—La trajo un señor, en efectivo. Un señor muy amable. No se preocupe, que no es un desconocido: es el mismo que en abril vino por las llaves de la casa de don Javier, el sábado 18, para traerle el abrigo del ropero. Las devolvió el lunes.
 
-Detrás de ella, en un estante, estaban los sobres con los papeles de los residentes, cada uno con su apellido. Las llaves de la casa del Puerto habían estado fuera de su sobre del sábado al lunes, y el domingo a la noche el hombre de la escalera había abierto con llave. Pedro guardó el sobre en la campera.
+Las llaves de la casa del Puerto, las que Los Tilos guardaba con los papeles de su padre, habían estado en manos de ese hombre del sábado al lunes, y el domingo a la noche el hombre de la escalera había abierto con llave. Pedro guardó el sobre.
 
 —Desde hoy, nadie retira nada de mi padre sin llamarme a mí —dijo—. Ni llaves ni ropa. Ni un papel.
 
@@ -262,7 +260,7 @@ El lunes, al salir del agua en la escollera, vio dos camiones grises que salían
 
 > La Armada Argentina informa que en la noche del sábado 20 de junio un oficial superior en situación de retiro ingresó sin autorización a dependencias de la Base Naval Mar del Plata en proceso de reorganización. […] El causante, que presenta episodios de desorientación de público conocimiento, fue asistido por personal de la Institución. […] La Institución lamenta lo ocurrido y acompaña a su familia.
 
-A la tarde, un portal de la ciudad lo levantó con un párrafo de más: «Según pudo saber este medio, el oficial había sido atendido en mayo en la guardia del hospital de San Antonio Oeste por un cuadro de amnesia global transitoria». En esa guardia, de madrugada, la médica había dicho «podría ser», y Pedro había firmado que no quería ir a Viedma a hacerse la tomografía para descartar otras causas. Cerró el portal y dejó el teléfono en la mesa de la cocina, con la pantalla para arriba. Al Tito no le contestó.
+A la tarde, un portal de la ciudad lo levantó con un párrafo de más: «Según pudo saber este medio, el oficial había sido atendido en mayo en la guardia del hospital de San Antonio Oeste por un cuadro de amnesia global transitoria». En esa guardia la médica había dicho «podría ser», y Pedro había firmado que no quería ir a Viedma a hacerse la tomografía. Al Tito no le contestó.
 
 Esa noche sonó el teléfono. En la pantalla decía «Malena». Pedro la había dejado sonar muchas veces desde abril. Lo agarró y atendió.
 

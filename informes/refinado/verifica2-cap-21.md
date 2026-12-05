@@ -1,0 +1,8 @@
+- AJUSTA · «Antes de tomar, ella sacó de la campera un aparato chico, lo apoyó en el costado de la taza y leyó un número.» · Al cortar la punta metálica se pierde el rasgo que permite reconocer el termómetro de contacto de cap-17, que Lucía vuelve a usar en cap-22. · Llamarlo termómetro al sacarlo y conservar el gesto de apoyarlo contra la taza.
+- AJUSTA · «La física buscó algo en el teléfono y lo guardó en el bolsillo de la campera.» · La búsqueda queda sin resultado visible antes de que Lucía pregunte la fecha. En cap-22 ya relaciona la visita del retirado con Pedro, que le había escrito desde La Angostura en cap-16. · Hacer que lea algo en la pantalla antes de guardarse el teléfono.
+- AJUSTA · «Ella subrayó algo. Al pie de la hoja escribió un número y lo encerró en un círculo.» · El corte deja el subrayado sin el renglón que Lucía acaba de escribir. En cap-22 relee la cuenta escrita esa mañana en la cocina, con el resultado en un círculo. · Al abrir la planilla, hacer que escriba un renglón antes de preguntar por los minutos.
+- AJUSTA · «Tomás hundió un remo parado contra la piedra hasta que el agua le llegó a la muñeca, y no tocó fondo.» · *Parado contra la piedra* puede leerse como la postura de Tomás. La orientación del remo es lo que permite entender el tanteo. · Cambiar *parado contra la piedra* por *en vertical junto a la piedra*.
+- AJUSTA · «Tomás bajó a las piedras con la linterna de mano y el reloj de su padre contra el pecho.» · Al cortar el gesto de Tomás en el muelle, la única linterna presentada para el cruce queda en la bolsa de Lucía. El artículo definido hace que parezca la misma que Tomás lleva al bajar y que Lucía usa al abrir cap-22. · Cambiar *la linterna de mano* por *su linterna de mano*.
+
+BLOQUEANTES: 0
+AJUSTA: 5

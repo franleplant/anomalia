@@ -18,9 +18,9 @@ El domingo a la noche había llamado a Los Tilos desde un hotel de El Cruce con 
 
 Pedro cortó y se quedó con el teléfono en la mano, frente al lago.
 
-El lunes había entrado en la huella con el auto alquilado, guiado por la dirección que se veía en la foto del sobre que le había mandado Lucía. En la segunda curva, entre unos ñires pelados, levantó el pie del acelerador. Los caños del guardaganado le golpearon el volante.
+El lunes había encontrado la casa por la dirección del sobre. Lucía le había mandado una foto.
 
-Ahora, desde el escalón, Pedro se dio vuelta. El auto estaba donde lo había dejado, con la trompa hacia la casa y la ventana de la cocina a la altura de los ojos del que maneja. Detrás de ese vidrio, una tarde de mayo de los noventa, había estado el viejo. Pedro lo había mirado por el parabrisas todo lo que duró el té, con el motor en marcha y el uniforme puesto. Cuando el viejo se asomó, Pedro le sostuvo la mirada.
+Ahora, desde el escalón, Pedro se dio vuelta. El auto alquilado estaba donde lo había dejado, frente a la ventana de la cocina. Detrás de ese vidrio, una tarde de mayo de los noventa, había estado el viejo. Pedro lo había mirado por el parabrisas todo lo que duró el té, con el motor en marcha y el uniforme puesto. Cuando el viejo se asomó, Pedro le sostuvo la mirada.
 
 Olaciregui había bajado del auto con un paquete chico, envuelto en papel de confitería. «Esperame acá». Había golpeado una vez y había entrado por esta puerta, la misma.
 
@@ -42,9 +42,9 @@ Llovía fino. El pasador volvió a sonar, y el viejo abrió lo justo para mirarl
 
 —Zubiría. En el recibo firma A. Zubiría, capitán de corbeta.
 
-—¿Y qué dice el papel que le dieron?
+—¿Y qué dice el recibo?
 
-—Un cuaderno —dijo Pedro—. Para destruirlo.
+—Que el oficial recibió un cuaderno —dijo Pedro—. Para destruirlo.
 
 La gata volvió a maullar, y nadie la hizo callar. El viejo miró por encima del hombro de Pedro, hacia la huella.
 
@@ -72,21 +72,17 @@ Tomás bajó la loza buena del aparador de a una pieza, con las dos manos. La te
 
 —Para eso hay que bajarse del auto.
 
-La gata se subió a la mesa. Tomás la levantó por debajo de las patas de adelante y la puso en el piso.
-
-—Usted abajo, señora, que hay gente.
-
 Antes de sentarse, Tomás fue hasta el reloj de pared, el del péndulo, y le abrió la puertita de vidrio. Apoyó la yema del dedo en la aguja larga. La dejó donde estaba y cerró la puertita. Pedro lo vio desde la mesa y siguió secando la tetera, que no estaba mojada.
 
-Eligió la silla que daba a la puerta. Tomás se sentó en el banco de la ventana, de costado, con la ladera de enfrente a la izquierda, del otro lado del Brazo. Arriba de la ladera había nieve nueva; abajo llovía.
+Eligió la silla que daba a la puerta. Tomás se sentó en el banco de la ventana, con la ladera de enfrente a la vista, del otro lado del Brazo. Arriba había nieve nueva.
 
 —El techo es nuevo —dijo Pedro.
 
-—La mitad. La otra mitad se vino abajo con el volcán. —Tomás sirvió el agua sobre las hebras—. La ceniza caía como sal gruesa, ¿sabe? Y mojada no había techo que la aguantara. Mi vecino y yo la paleábamos de noche, para que no nos tapara durmiendo. —Puso la tapa a la tetera—. ¿A usted quién lo mandó?
+—La mitad. La otra mitad se vino abajo con el volcán. —Tomás sirvió el agua sobre las hebras—. ¿A usted quién lo mandó?
 
 —Nadie.
 
-—El visitante suele venir una vez por año, el primer domingo de mayo. ¿Sabe que usted está acá?
+—El visitante suele venir el primer domingo de mayo. ¿Sabe que usted está acá?
 
 —No.
 
@@ -136,7 +132,7 @@ Tomás le acercó el plato del pan casero, que nadie había tocado.
 
 —Testigo —dijo Tomás—. ¿El papel lo trae?
 
-Pedro lo sacó del bolsillo de adentro de la campera, en un folio de plástico, y lo puso sobre el mantel, del lado del viejo. Tomás no lo tocó. Se inclinó sobre la hoja hasta que la nariz casi le dio en el plástico y la leyó moviendo los labios. Al final siguió con la uña, por encima del folio, la firma torcida de abajo.
+Pedro puso el recibo sobre el mantel, en su folio de plástico, del lado del viejo. Tomás siguió con la uña sobre el plástico la firma torcida de abajo.
 
 —Mro. —leyó—. ¿Qué es Mro.?
 
@@ -166,7 +162,7 @@ Tomás le devolvió el folio empujándolo con la punta de los dedos. La gata qui
 
 Tomás le sirvió a Pedro un chorrito en la taza llena, y el té se derramó en el plato.
 
-—A mí me dieron un farol —dijo Tomás—. El de civil me lo puso en la mano. Para que alumbrara. —Apoyó la mano abierta en el mantel—. A uno lo dejamos vivo.
+—El de civil me puso un farol en la mano —dijo Tomás, y apoyó la palma abierta en el mantel—. A uno lo dejamos vivo.
 
 Pedro secó el plato con el repasador.
 
@@ -222,9 +218,7 @@ Tomás lo acompañó hasta la puerta con la gata en brazos. Afuera la luz ya baj
 
 —El que lo trajo.
 
-El viejo miraba el auto. Del otro lado de la punta, donde la costa doblaba, salía humo de una chimenea. Tomás cerró la puerta despacio.
-
-Pedro caminó hasta el auto con el cordón suelto, sintiendo el ripio por la suela. Se sentó, puso las manos en el volante y, antes de arrancar, miró la ventana de la cocina. El viejo estaba detrás del vidrio, de pie, con la gata. Arrancó.
+Tomás cerró la puerta. Pedro caminó hasta el auto con el cordón suelto y, desde el asiento, miró la ventana de la cocina. El viejo estaba detrás del vidrio, de pie, con la gata.
 
 * * *
 
@@ -262,7 +256,7 @@ Se oyó un teclado, y paró.
 
 —¿Vos cómo sabés qué día venía?
 
-—Me lo dijo el viejo —dijo Pedro. Un camión pasó por el carril de al lado y el auto se sacudió con el viento.
+—Me lo dijo el viejo —dijo Pedro.
 
 —¿El oficial? ¿Tiene nombre?
 
@@ -286,13 +280,11 @@ Pedro apagó las balizas.
 
 Cortó sin despedirse. Abrió la conversación con Lucía y escribió con el pulgar.
 
-> Lucía: el de la carta existe. Se llama Tomás Yáñez, tiene noventa años, y está lúcido. Estuve ayer en su casa. Me contó lo del 52 a medias: un cajón largo desde la isla, en la lancha del padre, dos alemanes, los de la Marina. «A uno lo dejamos vivo». Dice que sabe dónde y no lo dice. Dice: «Que venga la física. Sola».
+> Lucía: el de la carta existe. Se llama Tomás Yáñez, tiene noventa años y está lúcido. Me contó lo del 52 a medias. Dice que sabe dónde está lo que usted busca. No me dijo el lugar. Dice: «Que venga la física. Sola».
 
 > Yo ya había estado en esa casa. En el 96 manejé el auto del que lo visita.
 
-Lo releyó y le sacó la coma que había puesto antes de «y está lúcido». La última línea la borró primero, entera.
-
-Ese teléfono lo podía estar leyendo cualquiera. Lo que Tomás le había contado, a Lucía se lo iba a decir en persona. Fue borrando de atrás para adelante hasta el nombre, y el nombre también: acababa de decirlo en voz alta por ese mismo aparato.
+La última línea la borró primero, entera. Ese teléfono lo podía estar leyendo cualquiera, y lo de Tomás se lo iba a contar a Lucía en persona. Borró hasta llegar al nombre. Lo borró también: acababa de decirlo en voz alta por ese mismo aparato.
 
 Antes de escribir lo otro miró por el espejo. La ruta estaba vacía hasta la curva de atrás, negra de agua.
 

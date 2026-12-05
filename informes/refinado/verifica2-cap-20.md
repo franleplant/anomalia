@@ -1,0 +1,8 @@
+- BLOQUEANTE · «Pedro buscó en su teléfono las fotos del sábado en el pabellón, lo abrió en la primera y se lo puso delante.» · Al cortar la carpeta, *lo abrió* pasó a referirse al teléfono y *en la primera* quedó colgado. · Escribir *Pedro abrió la primera de las fotos que había sacado el sábado en el pabellón y le puso el teléfono delante*.
+- AJUSTA · «La primera que abrió fue la de su renglón.» · Con Malena como sujeto de *abrió*, *su renglón* puede leerse como el de ella. La foto muestra la hoja de bautismos con el renglón de Pedro, como se ve en cap-18 y se retoma en cap-27. · Escribir *Primero abrió la foto de la hoja donde figuraba Pedro*.
+- BLOQUEANTE · «En abril firmó la venta de la casa de su familia.» · *Firmó la venta* todavía da a entender que la operación quedó cerrada. En cap-04 firmó el boleto y en cap-24 la escritura sigue pendiente, de modo que la cuota de junio queda sin pagar. · Cambiar *firmó la venta de la casa* por *firmó el boleto de la casa*.
+- AJUSTA · «Arriba había una foto de un parque.» · Al cortar el edificio de la foto, se pierde el vínculo visible entre el parque y la clínica que Caroline ofrece. La asociación con la vista de Javier en Los Tilos se apoya en ese vínculo. · Abrir la oferta con *Una clínica en Boston, con el parque de la foto*.
+- AJUSTA · «Caroline la guardó en el bolso y, con el bolso todavía abierto, dijo:» · Al unir las dos oraciones, *el bolso* se repite en el inciso y traba el paso a la amenaza. · Cambiar *la guardó en el bolso y, con el bolso todavía abierto,* por *guardó la carpeta en el bolso, lo dejó abierto y*.
+
+BLOQUEANTES: 2
+AJUSTA: 3
