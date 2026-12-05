@@ -1,12 +1,12 @@
 # Las mantas
 
-Las mantas estaban en el piso de la sala grande, dobladas en cuadrados, en filas de doce. Lucía las contaba en voz baja, de pie entre las filas, con el cronómetro de su padre en la mano izquierda y el pulgar lejos del botón. Todas juntas pesaban menos que una bolsa de leña. Doscientas sesenta y cuatro.
+El martes a la mañana, las mantas estaban en el piso de la sala grande del ahumadero, dobladas en cuadrados, en filas de doce. Lucía las contaba en voz baja, de pie entre las filas, con el cronómetro de su padre en la mano izquierda y el pulgar lejos del botón. Todas juntas pesaban menos que una bolsa de leña. Doscientas sesenta y cuatro.
 
-—No alcanzan —dijo Facundo desde la puerta de la cocina—. Y si ya saben el día, esconderse no sirve. Las dejamos acá.
+—No alcanzan —dijo Facundo desde la puerta de la cocina.
 
 Para una noche acostado en la nieve, una manta por persona era poco, y la caravana de Ismael no viajaba con frazadas.
 
-Nadia entró por la puerta del patio con la mochila del suero colgada de un hombro. Había llegado de Córdoba en el micro de la noche, con las mantas. Cruzó entre las filas sin pisar ninguna y, antes de saludar, le tomó el pulso a Lucía en la muñeca.
+Nadia entró por la puerta del patio con la mochila del suero colgada de un hombro. Había llegado de Córdoba en el micro de la noche, con las mantas que Lucía le había pedido para la espera en la playa. Cruzó entre las filas sin pisar ninguna y, antes de saludar, le tomó el pulso a Lucía en la muñeca.
 
 —Está acelerada.
 
@@ -40,7 +40,7 @@ Nadia dejó el tensiómetro sobre la mochila.
 
 —Y nadie toca —dijo Nadia.
 
-Facundo trajo de la cocina la pila de cartones de las cajas de trucha, se la puso a Nadia a los pies y volvió adentro. Nadia se arrodilló entre las filas y empezó a separar las mantas de a dos, una para cada cartón. Lucía se agachó del otro lado de la fila.
+Facundo trajo de la cocina la pila de cartones de las cajas de trucha, se la puso a Nadia a los pies y volvió adentro. Nadia se arrodilló entre las filas y empezó a separar las mantas, una para cada cartón. Lucía se agachó del otro lado de la fila.
 
 —La pregunta del papel de Julián era mía —dijo.
 
@@ -48,7 +48,7 @@ Facundo trajo de la cocina la pila de cartones de las cajas de trucha, se la pus
 
 —Y lo de «todo» lo aprendió de mí.
 
-Le contó lo de la senda, a la bajada de la ronda.
+Le contó lo que le había dicho a Julián en la senda, bajando de la ronda: que si uno le pedía todo a la piedra, la piedra cobraba todo, y que en la ronda se repartía el costo.
 
 —Le dije el precio —dijo Lucía—. Se fue a pagarlo solo.
 
@@ -56,13 +56,13 @@ Nadia dejó un par de mantas a medio separar.
 
 —¿Y para qué me lo dice hoy?
 
-—Mañana vienen trescientos porque los llamé yo.
+—Mañana van a venir trescientos porque los voy a llamar yo.
 
-—Entonces dígaselo a ellos. —Nadia juntó las dos mantas sobre el cartón—. A Juli lo bajaron los bomberos. Yo tenía una bolsa de suero contra la panza para cuando lo bajaran, y no hubo a quién ponérsela.
+—Entonces dígaselo a ellos. —Nadia puso una de las mantas sobre un cartón—. A Juli lo bajaron los bomberos. Yo tenía una bolsa de suero contra la panza para cuando lo bajaran, y no hubo a quién ponérsela.
 
 —En la cumbre, sin temblar, el suero ya no llegaba a tiempo.
 
-—No me haga la cuenta. —Nadia se levantó y se sacudió las rodillas—. No vine por usted. Si mañana se le van treinta juntos en la nieve, alguien tiene que tener las vías puestas. Me quedo por el suero. Y mañana ninguno de esos pide nada. Ni una pregunta. Se sientan y miran.
+—No me haga la cuenta. —Nadia se levantó y se sacudió las rodillas—. No vine por usted. Si mañana se le van treinta juntos en la nieve, alguien tiene que tener las vías puestas. Me quedo por el suero. Y mañana ninguno de esos pide nada. Ni una pregunta. Se sientan y miran la vela, no eso.
 
 —Ninguno.
 
@@ -182,7 +182,7 @@ Tomás miró la bujía contra la luz, le sopló la punta y la volvió a enroscar
 
 —¿Y quién le va a decir dónde cae a pique la costa? ¿Usted?
 
-Lucía se dio vuelta hacia el Brazo. Del muelle a la playa de la galería había dos kilómetros y medio de agua. Mañana los iban a cruzar a oscuras, hacia el núcleo despierto.
+Lucía se dio vuelta hacia el Brazo. Del muelle a la playa de la galería había dos kilómetros y medio de agua. Mañana los iban a cruzar a oscuras.
 
 —Nos lleva usted —dijo.
 
@@ -196,25 +196,21 @@ Gastón se quedó en el Brazo con la estación y le prestó el auto a Lucía. A 
 
 Lucía buscó la carpeta y le pasó el teléfono. En tres meses no había mandado a traducir once hojas para no ser la que rehabilitaba a un fraude. Dekker abrió la primera foto y la agrandó hasta que la letra se le deshizo en cuadrados. Era la letra alemana de antes, apretada y en punta, con las palabras técnicas en letra latina, sueltas en el medio.
 
-—*Die Kugel*, la bola. *Bleibt in der Luft*, queda en el aire. *Solange*…
-
-—La frase entera.
-
 —La bola queda en el aire mientras tengo la mano sobre Z —leyó Dekker.
 
 —¿Quién tiene la mano?
 
-—El que escribe. Dice «mi laboratorio», «mi llave». —Buscó en el protocolo de Pfister una página marcada y la abrió al lado del teléfono—. *Objekt Z*. En Silesia también era Z.
+—El que escribe. Dice «mi laboratorio», «mi llave». Es Richter, el doctor de la isla. —Buscó en el protocolo de Pfister una página marcada y la abrió al lado del teléfono—. *Objekt Z*. En Silesia también era Z.
 
 Lucía puso la planilla del péndulo del otro lado.
 
 —Siga.
 
-—*Die Zähler schweigen*. Los contadores se callan. Junto al cajón; cuando me aparto, vuelven a contar. —Dekker abrió la foto siguiente—. Acá hay dos horas al margen, una arriba de la otra, y entre las dos falta la tarde. *Beide Uhren stimmen überein*: los dos relojes están de acuerdo.
+—Los contadores se callan. Junto al cajón; cuando me aparto, vuelven a contar. —Dekker abrió la foto siguiente—. Acá hay dos horas al margen, una arriba de la otra, y entre las dos falta la tarde. Los dos relojes están de acuerdo.
 
 Lucía arrimó la planilla al teléfono, hasta que el borde del papel tocó la pantalla.
 
-—Pfister escribe *Aufhebung der Trägheit* —dijo Dekker—. Anulación de la inercia. Con esa palabra la empresa compró el proyecto. —Pasó de foto—. Y él, en la hoja once: *Z hat nie etwas gestoßen*. Z nunca empujó nada.
+—Pfister escribe *Aufhebung der Trägheit* —dijo Dekker—. Anulación de la inercia. Con esa palabra la empresa compró el proyecto. —Pasó de foto—. Y Richter, en la hoja once: Z nunca empujó nada.
 
 —Aquieta lo que uno tiene presente —dijo Lucía—. Lo que ve, lo que oye, lo que toca. Nada más.
 
@@ -224,9 +220,9 @@ Lucía arrimó la planilla al teléfono, hasta que el borde del papel tocó la p
 
 Dekker destapó la lapicera y escribió una línea larga en el cuaderno de tapa dura. Volvió a la pantalla y bajó por la misma hoja.
 
-—Es de la semana de la comisión. Septiembre de 1952. —Se acercó la pantalla—. *Seit dem Achtundzwanzigsten*. Desde el 28 de agosto la bola ya no se queda quieta y los contadores volvieron a contar. Y abajo, con otra tinta: de noche, en el muelle, dos hombres con el aparejo. Bajaron algo al agua con una soga.
+—Es de septiembre de 1952, la semana en que la comisión midió el arco en Huemul. La temperatura no alcanzaba para la fusión. —Se acercó la pantalla—. Desde el 28 de agosto la bola ya no se queda quieta y los contadores volvieron a contar. Y abajo, con otra tinta: de noche, en el muelle, dos hombres con el aparejo. Bajaron algo al agua con una soga.
 
-—El viejo y el muchacho —dijo Lucía.
+—El viejo y el muchacho —dijo Lucía—. Tienen que haber sido ellos. Lo habrán escondido en el agua, abajo del muelle, hasta noviembre, cuando lo cruzaron en la lancha del padre de Tomás.
 
 Dekker bajó el teléfono. Ella tomó el lápiz y escribió en el margen de la planilla, al lado de la columna del péndulo: «La comisión tenía razón. Richter también vio algo». Más arriba, en el mismo margen, estaba el «¿boyas?» del martes anterior.
 
@@ -242,9 +238,9 @@ Lucía escribió «¿playa?» al lado de «¿boyas?» y dejó el lápiz sobre la
 
 La teniente Medina desplegó al lado el plan impreso de la barcaza, con la rampa y las eslingas. Tenía los dos teléfonos sobre la mesa, uno boca abajo.
 
-—Ahora tiene fecha —dijo.
+—Olaciregui le puso fecha: el miércoles —dijo.
 
-El croquis tenía el sello del juzgado, y las cargas estaban marcadas en el túnel. La teniente apoyó el dedo en la boca de tierra y lo bajó por la ladera dibujada hasta donde, en el plan, apoyaba la rampa.
+El croquis del expediente tenía el sello del juzgado, y las cargas estaban marcadas en el túnel. La teniente apoyó el dedo en la boca de tierra y lo bajó por la ladera dibujada hasta donde el lunes habían apoyado la rampa para la maniobra del miércoles.
 
 —Si se corta una eslinga en la pendiente, baja por acá —dijo—. Con ese peso no lo para nadie.
 
@@ -254,7 +250,7 @@ Lucía repasó la línea con el lápiz. Rayó la franja de playa que quedaba deb
 
 —¿Y lo que rueda? —dijo Facundo—. Se te cae una bolsa de papas y no se quedan donde cayó.
 
-—Llegan a toda la playa. —Lucía apoyó el lápiz en la orilla dibujada—. Las cargas son para cuando el casco quede a la vista. Olaciregui va a estar acá abajo, dando órdenes, con trescientas personas y una cámara enfrente. Él es el seguro.
+—Las sueltas pueden llegar a los costados, con la franja vacía y todo. —Lucía apoyó el lápiz en la orilla dibujada—. Lo que vuela la ladera son las cargas, y las cargas son para cuando el casco quede a la vista. Olaciregui va a estar acá abajo, dando órdenes, con trescientas personas y una cámara enfrente. Él es el seguro.
 
 —¿Y si no? —dijo Nadia.
 

@@ -50,3 +50,18 @@ Anclas P-101, P-502, P-505, P-506 y P-520: literales, fuera de los tramos tocado
 No aplicados: ninguno.
 
 Para continuidad (recierre de citas de nota): cambian las citas de P-029, P-515 y P-514 según el plan; además, la nota técnica de Hermanus (glosario, fila «la nota técnica») ahora dice que la caída de junio salió también en Hermanus, con tormenta magnética, y la del 23 de julio no.
+
+## Arreglos de verificación
+
+Fuente: `informes/refinado/verifica-cap-37.md` (modo 3, 2026-12-05). Ninguna oración tocada es ancla del ledger (el pozo de Kreimer figura como cita de pago de P-104 y P-015, no como ancla; el ancla de P-520, el pedido por tratado y la audiencia del lunes 21, queda intacta).
+
+- BLOQUEANTE (fecha del traslado, R15 y ALTA-6): «El casco seguía donde el juzgado lo había mandado en agosto, al pabellón viejo del Centro Atómico, con guardia de Prefectura.» → «El 27 de julio la jueza había mandado el casco al pabellón viejo del Centro Atómico, donde seguía bajo custodia de Prefectura.»
+- BLOQUEANTE (el ensayo no reparte): «Si el casco está despierto y reparte, tiene que dar menos de la décima.» → «Con el casco dormido calculo la décima parte. Si ya despertó, tiene que dar menos.»
+- AJUSTA (de quién son los pozos): «más hondo que los suyos.» → «más hondo que los tuyos.» Para continuidad: P-104 y P-015 citan el pago con «los suyos».
+- AJUSTA (actividad geomagnética, no «tormenta»): «y esa noche hubo tormenta magnética;» → «y coincidía con actividad geomagnética;».
+- AJUSTA (la caída de julio y la voladura): «la del 23 de julio no salió allá.» → «la del 23 de julio, a la hora de la voladura, no salió allá.»
+- AJUSTA (qué cuesta setenta y siete días): «Es el techo, con el casco dormido. Mirado, baja.» → «Es el techo, con el casco dormido. Pido las primeras noches de papá, la comisión y la chica entera, y lo cuento desde lo que pagué en la cámara. Mirado, baja.»
+- AJUSTA (proporción de Ismael): «pagó la séptima parte.» → «pagó más o menos la séptima parte.»
+- AJUSTA (la mano de Susana): «Lucía sacó la palma del casco, con la mano de su madre todavía en la otra.» → «Lucía sacó la palma del casco sin soltarle la mano a su madre.»
+
+AJUSTA salteados: ninguno.

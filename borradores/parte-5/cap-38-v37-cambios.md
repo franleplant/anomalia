@@ -48,3 +48,18 @@ Palabras: 3503 → 3565.
 Anclas P-030, P-208 («Tomás Yáñez, 2026.», «Pedido: sostener.», «Costo: excede.»), P-097 (el renglón tapado de Rosa) y P-518: literales.
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+
+Fuente: `informes/refinado/verifica-cap-38.md` (modo 3, 2026-12-05). Ninguna oración tocada es ancla del ledger; «Pedro no retiró el sobre.» y «Todas. Publicalas.», citadas como pago de P-050, quedan igual.
+
+- BLOQUEANTE (el sobre lleva todas las notas, RV-10): «con las copias de sus notas de servicio: la de aquella guardia del 84, la del sobre del 97 y la del domingo de julio que empezaba «Para el relevo».» → «con las copias de todas sus notas de servicio, entre ellas la de aquella guardia del 84, la del sobre del 97 y la del domingo de julio que empezaba «Para el relevo».»
+- AJUSTA (cómo sabe Malena de la nota del 97, pegado al anterior): «Se lo extendió por encima de la puerta.» → «Se lo extendió por encima de la puerta. —Está la de la entrega del 97 —dijo.» La pregunta de Malena («¿Todas? ¿La del 97 también?») pasa a ser si puede publicarla.
+- AJUSTA (la piedra es la S-114): ««H-9: el fragmento desprendido se retira al archivo; la piedra, al lote».» → ««H-9: el fragmento desprendido se retira al archivo; la piedra, al lote»: la S-114 que Lucía le había mostrado en el Centro.» Mismo molde que el renglón de R. E. en la misma carbónica; el glosario fija que lo que quedó de H-9 es S-114.
+- AJUSTA (qué se encubre): ««Si el informe no se produce, el lote figurará como tenencia ilegal del Centro».» → ««Si el informe no se produce, se denunciará al Centro por tener material de la Armada sin autorización».»
+- AJUSTA (dos datos anunciados, tres citados): «Pedro alcanzó a leer la fecha y la hora en la letra redonda de Rosa» → «Pedro alcanzó a leer el comienzo del renglón en la letra redonda de Rosa».
+- AJUSTA (quién sale y adónde van): «El viernes le dieron el alta. El auto se lo prestó Gastón.» → «El viernes a Lucía le dieron el alta. El auto para ir a San Antonio Oeste se lo prestó Gastón.»
+- AJUSTA (las edades no están en lo que recibe la historiadora): «Los pueblos y las edades son compatibles» → «Los pueblos son compatibles».
+- AJUSTA (Javier no firma): «que a la mañana su padre sabía lo que firmaba.» → «que a la mañana su padre entendía la venta.»
+
+AJUSTA salteados: ninguno.

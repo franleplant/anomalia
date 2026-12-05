@@ -2,7 +2,7 @@
 
 En el galpón de Prefectura del puerto de La Villa había cuatro prefectos, uno en cada esquina de una lona verde, y los cuatro miraban la puerta. Debajo de la lona, sobre tacos de madera, estaba el casco. De un lado la lona no llegaba al piso, y asomaba una franja gris, mate. Lucía la vio de reojo y apartó la cara.
 
-Gastón la esperaba adentro, con la planilla de la playa en una carpeta de plástico. La jueza había venido en sábado y estaba en una mesa plegable junto a la puerta, con un secretario en la computadora. La silla del testigo también daba la espalda a la lona.
+Gastón la esperaba adentro, con la planilla de la playa en una carpeta de plástico. La jueza había venido el sábado, dos días después de la playa, y estaba en una mesa plegable junto a la puerta, con un secretario en la computadora. La silla del testigo también daba la espalda a la lona.
 
 —Los tengo así desde la primera noche —dijo la jueza—. Dos se quedaron mirándolo y perdieron media hora sin enterarse. Siéntese, doctora.
 
@@ -70,7 +70,7 @@ Gastón había venido detrás. —Decí algo, Lucía.
 
 Lucía no dijo nada. Se sentó en un tronco, frente a la ceniza, y el vecino se sentó al lado.
 
-—Vino un perito del juzgado —dijo—. El acta nueva ya no dice «estufa a leña».
+—Vino un perito del juzgado —dijo—. El acta nueva ya no dice «estufa a leña». Dice «intencional».
 
 La gata había bajado detrás de ellos por la nieve, a distancia.
 
@@ -88,7 +88,7 @@ El miércoles subió al piso de Kreimer con bolas de fraile de la panadería de 
 
 —Diez minutos, señora —dijo.
 
-Una enfermera salía con la bandeja del desayuno entera, con el film todavía puesto. —Con lo del páncreas ya no le pasa ni el té —le dijo a Lucía.
+Una enfermera salía con la bandeja del desayuno entera, con el film todavía puesto. —Tiene cáncer de páncreas. Ya no le pasa ni el té —le dijo a Lucía.
 
 Kreimer tenía puesto un pulóver de cuello alto encima del camisón, y al cuello le sobraban dos dedos.
 
@@ -96,7 +96,7 @@ Ella dejó la bolsa de las facturas en la mesa de luz y se sentó en la silla de
 
 —Las tres y doce —dijo Lucía.
 
-—La sesión la cerré a las cuatro y cuarenta. El cuarto pozo lo hice yo, más hondo que los suyos.
+—La sesión la cerré a las cuatro y cuarenta. El cuarto pozo de tu lámina lo hice yo, más hondo que los tuyos.
 
 Lucía le corrió la bolsa en la mesa de luz hasta donde él la alcanzaba con la mano.
 
@@ -142,15 +142,15 @@ Salió por la barrera de a pie. El molinete giró para afuera.
 
 * * *
 
-El jueves a la tarde la resolución estaba impresa sobre la mesa larga del ahumadero. Nadia empezó por el final: «No ha lugar». Estados Unidos había pedido el elemento por la vía del tratado, y la audiencia por ese pedido quedaba fijada para el lunes 21. A Lucía la jueza le ordenaba abstenerse de todo contacto. Citaba una sola línea:
+El jueves 10, a la tarde, la resolución estaba impresa sobre la mesa larga del ahumadero. Nadia empezó por el final: «No ha lugar». Estados Unidos había pedido el elemento por la vía del tratado, y la audiencia por ese pedido quedaba fijada para el lunes 21. El 27 de julio la jueza había mandado el casco al pabellón viejo del Centro Atómico, donde seguía bajo custodia de Prefectura. A Lucía la jueza le ordenaba abstenerse de todo contacto. Citaba una sola línea:
 
 > Conforme lo consignado por la propia presentante en la planilla acompañada, «fuera de la Anomalía, se duerme».
 
 —Con la coma y todo —dijo Lucía—. El Centro tardó veinte años en citarme así. No apelo.
 
-Malena publicó la nota a las seis, con el «no ha lugar» en el título. En la tele de la cocina, ante el Senado de Estados Unidos, Caroline se sacó el guante derecho y leyó una declaración de abogados, sin el abuelo dicho en inglés. Facundo apagó la tele.
+Malena publicó la nota a las seis, con el «no ha lugar» en el título. En la tele de la cocina, ante el Senado de Estados Unidos, Caroline se sacó el guante derecho y leyó una declaración de abogados, sin nombrar a su abuelo. Facundo apagó la tele.
 
-El martes llegó Gastón con la nota técnica que su amigo de Hermanus iba a hacer circular. Según la nota, su colega de Hermanus no veía una caída equivalente el 23 de julio, y la de junio coincidía con actividad geomagnética. Gastón leía como local la de las dos y catorce, de su estación frente al Brazo, y no le encontraba causa natural. En la tercera hoja, el lóbulo de África se ahondaba más del doble de rápido que el de acá.
+El martes llegó Gastón con la nota técnica que su amigo de Hermanus iba a hacer circular. La caída de junio, la de la noche de la galería, había salido también en Hermanus y coincidía con actividad geomagnética; la del 23 de julio, a la hora de la voladura, no salió allá. Gastón leía como local la de las dos y catorce, de su estación frente al Brazo, y no le encontraba causa natural. En la tercera hoja, el lóbulo de África se ahondaba más del doble de rápido que el de acá.
 
 —Pudiste separarlas —dijo Lucía.
 
@@ -160,11 +160,11 @@ El teléfono de Malena estaba en el medio de la mesa, en altavoz, con Pedro del 
 
 —Una persona inmóvil todo ese tiempo —dijo Nadia—. Aunque la cuide. Al tercer día ya no alcanza con suero. Sonda, darla vuelta, la piel del sacro.
 
-—Sola son setenta y siete días, y me mata —dijo Lucía, dio vuelta la resolución y escribió en el dorso—. Setenta y siete es el techo: la cuenta de la cámara, con el casco dormido. Ahí vi una noche de mi padre y un muerto, y me cobró cinco horas: estaba despierto y dividía por cuatro. Dormido, sin dividir, veinte. Ahora pido sus primeras noches, la comisión y la chica entera, para ciento ochenta: unas noventa y dos veces lo de la cámara, contado por lo peor. Noventa y dos por veinte horas da el techo. Mirado, baja.
+—Sola son setenta y siete días, y me mata —dijo Lucía, dio vuelta la resolución y escribió en el dorso—. Es el techo, con el casco dormido. Pido las primeras noches de papá, la comisión y la chica entera, y lo cuento desde lo que pagué en la cámara. Mirado, baja.
 
 —En Capilla éramos veinticuatro —dijo Nadia.
 
-—Y Ismael pagó tres horas de diecinueve. Con ciento ochenta no lo midió nadie. Si se sostiene, setenta y siete entre siete, once. Lo que sobra se reparte. De seis a diez horas cada uno. Vos prepará para once; yo espero menos.
+—Y Ismael, que era el foco, pagó más o menos la séptima parte. Si con ciento ochenta se sostiene, a mí me tocan once días, y a cada uno de ellos de seis a diez horas. Vos prepará para once días; yo espero menos.
 
 —¿Ciento ochenta de dónde?
 
@@ -268,7 +268,7 @@ La primera hora volvían tarde y de a muchos. Algunos volvían, miraban otra vez
 
 —Y antes de la cadena, algo que ya mediste —dijo Nadia, agachada del otro lado.
 
-—El kilo de yerba, un minuto, la mano en el casco. Con la astilla eran veinticinco; con el casco, la décima.
+—El kilo de yerba, un minuto, la mano en el casco. En mayo, con la astilla, me costó veinticinco minutos. Con el casco dormido calculo la décima parte. Si ya despertó, tiene que dar menos.
 
 —Si pasa de dos y medio, volvemos el sábado que viene.
 
@@ -290,13 +290,13 @@ Lucía volvió a su colchoneta. Pasada la medianoche, los renglones se acortaron
 
 Ismael sacó de la mochila de ella el paquete de yerba y lo hizo hamacar de un hilo, a un paso del casco. Lucía apoyó la mano en el gris, lo frenó un minuto y soltó.
 
-—Uno cuarenta —dijo Nadia cuando ella volvió, alto, para las filas—. Menos que dormido. Con ciento ochenta no lo midió nadie. El que se quiera ir, ahora.
+—Uno cuarenta —dijo Nadia cuando ella volvió, alto, para las filas—. Menos de dos y medio. Con ciento ochenta no lo midió nadie. El que se quiera ir, ahora.
 
 La mujer del poncho fue la primera en sentarse de espaldas al casco.
 
 Lo demás ya lo conocían de la playa. Las colchonetas formaron cuatro filas que salían de un punto junto al casco, con cartón abajo. La gente se sentó de a uno, mano con mano, sin guantes, de espaldas al centro para no mirarlo; Ismael encabezó una fila y Dekker otra. Nadia colgó el suero de una viga, y los voluntarios esperaron de pie con las mantas plateadas abiertas, para acostarlos de costado cuando soltaran. Malena filmaba desde la pared.
 
-Susana entró del brazo de un voluntario y se sentó en la colchoneta de la izquierda del casco, a la cabeza de la primera fila. Las filas se unieron de a pares por las puntas, una vez por el fondo y otra por el frente, hasta quedar en una sola cadena. A Susana le quedó una mano libre, y la estiró.
+Susana entró del brazo de un voluntario y se sentó en la colchoneta de la izquierda del casco, a la cabeza de la primera fila. Las cuatro filas se unieron por las puntas en una sola cadena. A Susana le quedó una mano libre, y la estiró.
 
 —Cronometrá vos —dijo Lucía, y le dio el cronómetro de su padre a Gastón.
 
@@ -304,7 +304,7 @@ Gastón lo abrió sobre la planilla. Lucía se sacó la campera y se la dio a Na
 
 En la puerta, Pedro la estaba mirando a ella.
 
-Lucía soltó. La sala de la comisión tenía una mesa larga y una ventana al lago. Le picaba el cuello de la blusa, recién planchada. Un hombre de bigote tomaba nota. Ella decía, con una voz de veintidós años que no reconoció enseguida, que los cuadernos de su padre mostraban confusión y que lo había visto tomar de noche. Lo decía bien.
+Lucía sacó la palma del casco sin soltarle la mano a su madre. La sala de la comisión tenía una mesa larga y una ventana al lago. Le picaba el cuello de la blusa, recién planchada. Un hombre de bigote tomaba nota. Ella decía, con una voz de veintidós años que no reconoció enseguida, que los cuadernos de su padre mostraban confusión y que lo había visto tomar de noche. Lo decía bien.
 
 Una mano escribía una hora en el margen de un cuaderno: «02.40». Tenía una quemadura vieja en el nudillo del índice. Al lado del cuaderno había un vaso de agua, lleno hasta la mitad. La mano no temblaba. Escribía la hora en cada renglón, antes de cada cosa, y la luz de la cocina de Melipal era la de la madrugada.
 

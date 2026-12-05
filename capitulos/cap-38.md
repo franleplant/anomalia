@@ -32,11 +32,11 @@ La jueza le pidió la planilla a Gastón. Gastón se la trajo con el cronómetro
 
 —Esto no es una declaración —le dijo la jueza a Pedro—. No le tomo juramento. Si no quiere contestar, no conteste. La puerta no está filmada. Por radio me dieron una versión. Quiero la de alguien que estaba. ¿Quién abrió?
 
-—Pedro —dijo Malena desde la pared.
+—Pedro —le dijo Malena a su padre, desde la pared.
 
 —Usted después, señorita —dijo la jueza, sin darse vuelta.
 
-—La abrió él. Nadie se lo pidió —dijo Pedro, mientras el secretario escribía—. Sabíamos que esta noche estaba él.
+—La abrió el oficial de anteojos. Nadie se lo pidió —dijo Pedro, mientras el secretario escribía—. Sabíamos que esta noche estaba él.
 
 —¿Usted tenía los turnos? —le preguntó la jueza a Malena, vuelta hacia la pared.
 
@@ -50,11 +50,11 @@ El oficial le dio el arma con la culata para adelante y la credencial encima. El
 
 —Doscientos once —dijo Nadia, y le alcanzó a la jueza el cuaderno abierto en la última hoja—. Sin repetir. Las cruces son los que dijeron dos o más personas.
 
-La jueza leyó el primer renglón de la primera hoja moviendo los labios. Las demás las pasó de corrido. Nadia sacó de la mochila una bolsa de plástico con una piedra chica, gris, y la puso encima del cuaderno.
+La jueza leyó el primer renglón de la primera hoja moviendo los labios. Las demás las pasó de corrido. Nadia sacó de la mochila una bolsa de plástico con la piedra de Julián, la que Funes le había devuelto en la playa, y la puso encima del cuaderno.
 
 —Esta no entró nunca en un acta —dijo—. Era de mi hermano.
 
-La jueza le dictó al secretario que incorporaba el cuaderno a la causa, y la piedra con su origen. Que citaba como testigos a los ciento ochenta de la planilla. Miró hacia adentro, hacia la colchoneta del casco. —Lo de la doctora Etchart lo mando a la fiscalía. —Volvió a Pedro—. La situación de usted y la de la señorita Freire la voy a evaluar. Que conste también.
+La jueza le dictó al secretario que incorporaba el cuaderno a la causa, y la piedra con su origen. Que citaba como testigos a los de la planilla de Gastón. Miró hacia adentro, hacia la colchoneta del casco. —Lo de la doctora Etchart lo mando a la fiscalía. —Volvió a Pedro—. La situación de usted y la de la señorita Freire la voy a evaluar. Que conste también.
 
 Pedro siguió en el marco.
 
@@ -98,7 +98,7 @@ La jueza mandó abrir una de las cajas de cartón que la teniente había entrega
 
 —Una copia carbónica sin firma —dictó el secretario, y se la puso a Pedro sobre la mesa.
 
-Con dos dedos, Pedro la acercó y la leyó de a renglones. Arriba decía «Portador: C.C. P. Freire». Debajo, «Destinatario: Dr. O. Kreimer». Después venían los renglones cortos, a máquina: «Conclusión de la asesoría: contaminación por reactivo de litio». «R. E.: sin acceso a la sala desde la entrega»: Raúl Etchart, el padre de Lucía. «H-9: se retira al archivo». El último estaba separado de los otros por un espacio: «De no producirse el informe, la tenencia del material de la Armada se informará como del Centro».
+Con dos dedos, Pedro la acercó y la leyó de a renglones. Arriba decía «Portador: C.C. P. Freire». Debajo, «Destinatario: Dr. O. Kreimer». Después venían los renglones cortos, a máquina: «Conclusión de la asesoría: contaminación por reactivo de litio». «R. E.: sin acceso a la sala desde la entrega»: Raúl Etchart, el padre de Lucía. «H-9: el fragmento desprendido se retira al archivo; la piedra, al lote»: la S-114 que Lucía le había mostrado en el Centro. El último estaba separado de los otros por un espacio: «Si el informe no se produce, se denunciará al Centro por tener material de la Armada sin autorización».
 
 Pedro apoyó la mano de la férula sobre su propio nombre. —Ernesto Olaciregui —dijo—. Era mi jefe.
 
@@ -112,13 +112,13 @@ Pedro miró la hora en el teléfono antes de levantarse. —30 de septiembre —
 
 —Nadia —dijo ella al rato, con una voz que la sonda hacía raspar—. La mochila.
 
-Nadia estaba en el pasillo. Entró con la mochila de Lucía, la abrió sobre la cama y Lucía señaló adentro. Nadia sacó el sobre de papel madera con las fotocopias del cuaderno de Rosa, que ella les había dado en mayo. Lucía las fue pasando sobre la sábana hasta marzo. Se detuvo en una. Desde la silla, Pedro alcanzó a leer la fecha y la hora en la letra redonda de Rosa: «28/3, 03.40». Lucía volvió a meter las hojas en el sobre y se lo devolvió a Nadia.
+Nadia estaba en el pasillo. Entró con la mochila de Lucía, la abrió sobre la cama y Lucía señaló adentro. Nadia sacó el sobre de papel madera con las fotocopias del cuaderno de Rosa, que ella les había dado en mayo. Lucía las fue pasando sobre la sábana hasta marzo. Se detuvo en una. Desde la silla, Pedro alcanzó a leer el comienzo del renglón en la letra redonda de Rosa: «28/3, 03.40. Hizo un ruido con la lengua». Lucía volvió a meter las hojas en el sobre y se lo devolvió a Nadia.
 
 Pedro no le preguntó qué buscaba. Fue a llamar al médico.
 
 * * *
 
-El auto se lo prestó Gastón. Manejó Lucía, porque Pedro no podía cerrar la mano sobre el volante.
+El viernes a Lucía le dieron el alta. El auto para ir a San Antonio Oeste se lo prestó Gastón. Manejó Lucía, porque Pedro no podía cerrar la mano sobre el volante.
 
 Salieron de Bariloche el sábado 3 a la mañana, con viento. Lucía manejaba con las dos manos, más abajo de la velocidad que Pedro le conocía, y cada hora paraba en la banquina a caminar alrededor del auto. En las rodillas, Pedro llevaba la carta vieja del golfo, que ella había sacado de la guantera del auto de él. En la meseta no servía de nada, y él la había desplegado igual.
 
@@ -130,11 +130,11 @@ Salieron de Bariloche el sábado 3 a la mañana, con viento. Lucía manejaba con
 
 —Entonces voy bien.
 
-En la radio dijeron que la audiencia por el pedido de Estados Unidos quedaba suspendida mientras durara la causa. Después, que la crecida había tapado la boca de agua, debajo de la visera, y que no se iba a excavar, por ahora.
+En la radio dijeron que la audiencia por el pedido de Estados Unidos quedaba suspendida mientras durara la causa. Después, que la crecida había tapado la boca de agua, debajo de la visera, que los dos cuerpos de la cámara quedaban adentro y que no se iba a excavar, por ahora.
 
-Cargaron nafta en Los Menucos. Al lado del surtidor, Pedro leyó en voz alta un correo que Malena le había reenviado, traducido. Era de una historiadora del museo de Gross-Rosen, en Polonia, que había recibido las actas de la Lista.
+Cargaron nafta en Los Menucos. Al lado del surtidor, Pedro leyó en voz alta un correo que Malena le había reenviado, traducido. Era de una historiadora del museo de Gross-Rosen, en Polonia, que había recibido una copia del cuaderno de Nadia.
 
-> Los pueblos, las edades y los transportes son compatibles con lo documentado para un subcampo de mujeres. De ese subcampo no se conserva ninguna lista nominal: lo más probable es que se perdiera en la evacuación de febrero de 1945.
+> Los pueblos son compatibles con lo documentado para un subcampo de mujeres. De ese subcampo no se conserva ninguna lista nominal: lo más probable es que se perdiera en la evacuación de febrero de 1945.
 
 Lucía le pidió el teléfono, lo leyó y se lo devolvió. —Doscientas once —dijo.
 
@@ -154,7 +154,7 @@ Marca no había. Pedro ubicó el lugar por la carta: la playa del otro lado de l
 
 —¿Por qué acá? —preguntó Lucía.
 
-—Porque ahí enfrente la levantó él.
+—Porque ahí enfrente la tuvo él en el puño.
 
 Sacó del bolsillo de la campera el pañuelo de su padre, anudado, con la astilla adentro, y se lo ofreció.
 
@@ -176,7 +176,7 @@ El martes 6 habían llegado a Mar del Plata.
 
 El sobre de la Armada lo esperaba debajo de la puerta. Pedro lo abrió de pie, en la cocina, con la mano izquierda en el bolsillo del pantalón, sobre el reloj de Tomás. Por lo que había declarado le abrían un sumario. Guardó la resolución en el placard, al lado de la gorra, arriba del uniforme en su funda. Su padre se había puesto uno a los diecisiete años para ser argentino de verdad.
 
-Esa semana firmó la escritura de la casa del Puerto, con un certificado que decía lo que la médica veía. En Los Tilos avisó que desde ese mes la cuota la pagaba él, y que devolvieran la de mayo a quien la había pagado.
+Esa semana firmó la escritura de la casa del Puerto, con un certificado que decía lo que la médica veía: que a la mañana su padre entendía la venta. En Los Tilos avisó que desde ese mes la cuota la pagaba él, y que devolvieran la de mayo a quien la había pagado.
 
 El miércoles, en Los Tilos, Rosa lo frenó en la puerta de la pieza. Tenía la birome verde enganchada en el bolsillo del ambo. —Cortito, mi hijo —dijo—. Anoche se levantó a buscar la ventana y la médica no quiere que lo agiten.
 
@@ -272,7 +272,7 @@ Malena apretó el costado del teléfono hasta que la pantalla se puso negra. —
 
 Malena se guardó el teléfono en el bolsillo del buzo y dejó la mano adentro. Fue hasta el auto, abrió la puerta del conductor y no subió. —¿Lo puedo publicar, pa? —preguntó desde ahí.
 
-Pedro cruzó hasta el auto. Sacó de la campera un sobre de papel madera con sus notas de servicio, desde la de aquella guardia hasta la del domingo de julio que empezaba «Para el relevo». Se lo extendió por encima de la puerta.
+Pedro cruzó hasta el auto. Sacó de la campera un sobre de papel madera con las copias de todas sus notas de servicio, entre ellas la de aquella guardia del 84, la del sobre del 97 y la del domingo de julio que empezaba «Para el relevo». Se lo extendió por encima de la puerta. —Está la de la entrega del 97 —dijo.
 
 —¿Todas? —preguntó Malena—. ¿La del 97 también?
 

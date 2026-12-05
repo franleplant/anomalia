@@ -34,3 +34,14 @@ Anclas P-010 y P-133 (renglón del 28/3) literales. Última oración del libro, 
 No aplicados: ninguno.
 
 Para continuidad: P-045 cambia su cita de nota (el renglón ahora va con «Age about 45» y el informe de la embajada de 1947).
+
+## Arreglos de verificación
+
+Fuente: `informes/refinado/verifica-cap-99.md` (modo 3, 2026-12-05). Anclas del ledger intactas: el registro «26°38′S 15°09′E. 1906. Un nombre» (P-046) queda palabra por palabra, y la entrada del 28/3 de Rosa (P-010) no se cita ni se toca.
+
+- AJUSTA (de quién es la mujer): «—Cuatro familias dicen que es de ellas —dijo Abigail—.» → «—Cuatro familias creen que la mujer de la nota es una abuela suya —dijo Abigail—.»
+- AJUSTA (de dónde sabe Lucía lo de Javier): «Javier hacía uno parecido de noche, desde marzo, y Rosa ponía que hacía el ruido.» → «Lucía recordó la anotación de Rosa del 28 de marzo. Javier había hecho un ruido con la lengua, como cuando la llamaba de noche.»
+- AJUSTA (1906 como estimación de octubre): ««Age about 45»: un chico de cuatro o cinco años en 1906.» → ««Age about 45». Si el chico de cuatro o cinco años que había visto era Vogel, la escena podía situarse hacia 1906.» El renglón del registro sigue igual.
+- AJUSTA (los dos apoyos del cotejo): «el pasajero del submarino que reconoció esa bahía. […] con el uniforme de las SS.» → «el pasajero del submarino que dijo que había nacido ahí. […] con el uniforme de las SS. Ese contacto lo vi en la ronda de Capilla.»
+
+AJUSTA salteados: ninguno.
