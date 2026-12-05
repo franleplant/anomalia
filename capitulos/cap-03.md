@@ -16,11 +16,11 @@ Kreimer entró y se sentó en la silla de las visitas sin que ella se la ofrecie
 
 —El patrón da bien. Si fuera el equipo, el patrón daría mal.
 
-—O el equipo se equivoca solo con las cosas raras. Para eso hay otro equipo.
+—O el equipo se equivoca solo con las cosas raras. Para eso hay otro laboratorio.
 
 —¿Cuál?
 
-—Constituyentes. Química analítica tiene un ICP. Disuelven y cuentan de otra manera, con otra mano, sin capas ni pozos. Si te da lo mismo, la cifra es de la piedra. Si da distinto, tenés tu error, y te lo encontró otro.
+—Constituyentes. Química analítica. Disuelven y cuentan de otra manera, con otra mano, sin capas ni pozos. Si te da lo mismo, la cifra es de la piedra. Si da distinto, tenés tu error, y te lo encontró otro.
 
 —Disuelven —repitió Lucía—. Es la única muestra que tengo.
 
@@ -28,7 +28,7 @@ Kreimer entró y se sentó en la silla de las visitas sin que ella se la ofrecie
 
 —Un tercio del grano, Osvaldo. Son ochenta micrones. Lo que no mandás, no lo vuelve a medir nadie.
 
-—Lo que mandás, lo mide otro. —Tomó un trago de café frío—. Te lo devuelven en una semana si llamo yo. Nosotros les medimos gratis durante veinte años; nos deben.
+—Lo que mandás, lo mide otro. —Tomó un trago de café frío—. El resultado te lo dan en una semana si llamo yo. Nosotros les medimos gratis durante veinte años; nos deben.
 
 Era el consejo que ella habría dado. Cerró el cuaderno. Debajo estaba la carpeta gris de la caja 1997-3, y dentro de la carpeta, el sobre.
 
@@ -48,9 +48,9 @@ Lucía dejó la mano sobre la carpeta gris. Él miró la carpeta y no preguntó.
 
 —Mandámelo hoy —dijo Kreimer, y se levantó—, que a la tarde los llamo yo y les explico que es tuyo y que tiene apuro.
 
-Por la tarde montó S-114 en la sierra de baja velocidad. El disco se llevaba más que el grano entero, así que iba a cortar paralelo a la cara pulida: arriba quedaba la lámina con los tres pozos; abajo, el tercio que viajaba. Antes de bajar el disco fotografió la cara pulida. Corrió el micrómetro hacia abajo, contra su propia cuenta, para que el tercio fuera un poco menos que un tercio, y cortó. En la cara recién cortada del bloque había un punto negro.
+Por la tarde, en la sierra, separó de S-114 un fragmento con cerca de un tercio de la inclusión y se quedó con la lámina de la cara pulida y sus tres pozos. En la cara recién cortada del fragmento había un punto negro.
 
-Rotuló el tercio S-114-B y escribió la nota técnica para Química analítica: la relación entre los dos isótopos del iridio y nada más. Si la cifra volvía igual, iba a volver limpia, medida por gente que no conocía la letra de nadie.
+Rotuló el fragmento S-114-B y escribió la nota técnica para Química analítica: la relación entre los dos isótopos del iridio y nada más. Si la cifra volvía igual, iba a volver limpia, medida por gente que no conocía la letra de nadie.
 
 Kreimer la llamó desde el auto: el martes 28, como mucho. La carpeta gris fue al cajón de abajo del escritorio, y el cajón, con llave. En el pasillo la paró uno de microscopía.
 
@@ -60,7 +60,7 @@ Kreimer la llamó desde el auto: el martes 28, como mucho. La carpeta gris fue a
 
 * * *
 
-El martes al mediodía, Gastón cebaba en el banco al sol, frente al pabellón donde él tenía la oficina, con la campera roja inflada por el viento. Le pasó el mate sin mirarla.
+El martes al mediodía, Gastón, que medía el campo magnético para el grupo, cebaba en el banco al sol, frente al pabellón donde él tenía la oficina. El viento le inflaba la campera roja. Le pasó el mate sin mirarla.
 
 —La Anomalía se muda al oeste, veinte kilómetros por año, como media Buenos Aires en enero.
 
@@ -100,7 +100,7 @@ Gastón se rio y habló de la estación que llevaba en el baúl desde marzo, por
 
 Gastón cebó y se lo pasó. Lucía tomó el mate hasta que sonó la bombilla, se lo devolvió vacío y se levantó.
 
-—Y decile al pibe de kelvin que los martes la compartida es mía —dijo Gastón, a la espalda de ella—. Me dejó tres sesiones abiertas con sus silicios y tuve que cargar lo de Sudáfrica a mano.
+—Y decile al pibe de kelvin que los martes la compartida es mía —dijo Gastón, a la espalda de ella—. En la computadora de la sala me dejó tres sesiones abiertas con sus silicios.
 
 * * *
 
@@ -122,9 +122,9 @@ Era una voz de hombre de sesenta o más, acostumbrada a que la dejaran terminar.
 
 Lucía tenía en la pantalla la planilla del lote. Abrió la foto 0412. En el centro del lacre decía Zubiría.
 
-—Eso salió en el diario el domingo —dijo.
+—Sí —dijo.
 
-—Yo tengo un papel que no salió en el diario.
+—Yo tengo un papel que no salió en la nota.
 
 —¿Es pariente de la periodista?
 
@@ -204,7 +204,7 @@ Susana se calló. Lucía se levantó, fue hasta la estufa y se agachó.
 
 Detrás del vidrio, la llama era amarilla. Tenía unos cuatro centímetros y se iba hacia arriba en puntas. Eso lo sabía decir.
 
-—Tiene que ser azul. Azul y chica, pegada al quemador. Amarilla es que le falta aire. Quema mal. Lo que sale de una combustión así no tiene olor ni color. ¿Cuándo te la revisaron?
+—Tiene que ser azul. Amarilla es que le falta aire. Puede largar un gas sin olor ni color. ¿Cuándo te la revisaron?
 
 —En el 2019, me parece. Vino el muchacho de la otra vez.
 

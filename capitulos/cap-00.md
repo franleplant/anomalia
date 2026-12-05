@@ -2,7 +2,7 @@
 
 A los centinelas los habían puesto de espaldas al mar.
 
-Eran cuatro, a unos treinta pasos uno de otro sobre el lomo del médano alto que cerraba la caleta por el este, y a los cuatro les tocaba la misma meseta: una raya más negra que el cielo, la jarilla que bajaba de ella hasta el pie de la arena y, entre la jarilla, la huella por donde el camión había bajado a la tarde con los faros apagados. Era la tierra más indiferente que la Armada había mandado vigilar; en cuatro siglos había visto pasar menos gente de la que cabía en un vagón de segunda, y no tenía nada que ofrecerle a un centinela salvo su tamaño. Javier Freire, marinero voluntario, dieciocho años cumplidos en marzo, la miraba porque se lo habían ordenado, con la manta terciada, el elástico de invierno debajo de la blusa y el Mauser con la bayoneta calada.
+Eran cuatro, a unos treinta pasos uno de otro sobre el lomo del médano alto que cerraba la caleta por el este, y a los cuatro les tocaba la misma meseta: una raya más negra que el cielo, la jarilla que bajaba de ella hasta el pie de la arena y, entre la jarilla, la huella por donde el camión había bajado a la tarde con los faros apagados. Era la tierra más indiferente que la Armada había mandado vigilar; en cuatro siglos había visto pasar menos gente de la que cabía en un vagón de segunda, y no tenía nada que ofrecerle a un centinela salvo su tamaño. Javier Freire, marinero voluntario, dieciocho años cumplidos en marzo de 1945, la miraba porque se lo habían ordenado, con la manta terciada, el elástico de invierno debajo de la blusa y el Mauser con la bayoneta calada.
 
 Del lado izquierdo, hacia el oeste, a varios kilómetros, sobre la barranca, había una ventana encendida, chica y amarilla. Un puestero que no se acostaba, pensó Javier, o una mujer con un chico enfermo. Al rato el cabo ensilló y salió al trote por la huella en esa dirección; Javier lo siguió de oído mientras pudo. La ventana duró todavía un poco y de golpe no estuvo. El cabo volvió al paso, desmontó junto a la camioneta y dijo que el puestero no iba a prender más la lámpara esa noche: había maniobras. En aquel territorio la palabra «maniobras» alcanzaba para casi todo lo que la gente de uniforme hacía de noche, y en el puesto la recibieron con la misma fe que el parte del tiempo. El cabo fue a desensillar.
 
@@ -54,7 +54,7 @@ La lancha del destacamento salió hacia el submarino con dos del puesto, los tre
 
 Volvió la lancha, hundida de proa, con el motor forzado y el agua casi a ras de la borda. Traía atravesado un cajón del largo de un ataúd y algo más, tapado con una lona que humeaba en el frío como el lomo del caballo del cabo después de un galope. Arriba de la lona venía sentado el muchacho del cigarrillo. La arrimaron de proa a la playa, sobre la tosca que la bajante dejaba cerca de la superficie, y tendieron dos tablones de la proa a la arena.
 
-El de civil se acercó hasta donde empezaba lo mojado y les dijo a los suyos dos palabras en alemán. Los alemanes volvieron la cara hacia el agua. Buscaron las agarraderas a tientas y lo bajaron por los tablones. Javier estaba en el agua junto a la proa, con el farol colgado del brazo y las manos en uno de los tablones, para que no se corriera. Le llegaba a los muslos.
+El de civil se acercó hasta donde empezaba lo mojado y les dijo a los suyos dos palabras en alemán. Los alemanes volvieron la cara hacia el agua. Buscaron las agarraderas a tientas y bajaron el cajón por los tablones. Javier estaba en el agua junto a la proa, con el farol colgado del brazo y las manos en uno de los tablones, para que no se corriera. Le llegaba a los muslos.
 
 En la arena seca, el de civil le hablaba a Zubiría de pie, rápido, en alemán. Entre una rompiente y la otra Javier pescaba pedazos. Un sonido volvía, «Mann», y otra vez «Mann», y al final de la frase, más fuerte, una palabra que sonaba a golpe de cajón contra cajón: «Kiste». Javier miraba la caja porque los demás no la miraban. El agua de los muslos había dejado de doler y quemaba.
 
@@ -106,7 +106,7 @@ Viajó en la caja de la camioneta, sentado contra la rueda de auxilio, con Monti
 
 * * *
 
-La lata pesaba veinte litros de querosén y tenía la manija de alambre forrada con un trapo para que no cortara. Tomás Yáñez, catorce años, la llevaba con las dos manos contra la pierna, golpeándose la rodilla a cada paso, por un sendero de pedregullo que subía del muelle entre dos hileras de piedras pintadas de un blanco cuartelero.
+La lata tenía veinte litros de querosén y la manija de alambre forrada con un trapo para que no cortara. Tomás Yáñez, catorce años, la llevaba con las dos manos contra la pierna, golpeándose la rodilla a cada paso, por un sendero de pedregullo que subía del muelle entre dos hileras de piedras pintadas de un blanco cuartelero.
 
 En la isla Huemul, a mediados de marzo de 1951, el zumbido de la usina se metía en los dientes a cualquier hora. Tomás conocía la isla desde la lancha: hasta esa tarde no lo habían dejado pasar del muelle.
 
@@ -114,15 +114,15 @@ En la isla Huemul, a mediados de marzo de 1951, el zumbido de la usina se metía
 
 El número estaba pintado sobre una tabla de álamo clavada con cuatro clavos donde alcanzaban dos. La puerta de atrás estaba cerrada. Tomás golpeó con los nudillos y después con la palma. Nadie. Al costado de la puerta, alta, había una ventana con el vidrio limpio. Tomás miró para los dos lados, puso la lata contra la pared, se subió encima y apoyó los dedos en el marco.
 
-Lo primero que vio fue la madera. Sobre dos caballetes había un cajón largo, de tablas viejas, grises de sal, con una del costado rajada de punta a punta; su padre la hubiera cambiado entera, porque una tabla así no se arregla. La tapa estaba corrida hasta la mitad. Al lado, en una mesa, había unas cajitas con un reloj de aguja en la cara y un cable cada una, y un muchacho de overol acercaba a las cajitas, con una pinza larga, una cosa chica y oscura; las agujas estaban caídas a cero, todas.
+Lo primero que vio fue la madera. Sobre dos caballetes había un cajón largo, de tablas viejas, grises de sal, con una del costado rajada de punta a punta; su padre la hubiera cambiado entera, porque una tabla así no se arregla. La tapa estaba corrida hasta la mitad. Al lado, en una mesa, había unas cajitas con un reloj de aguja en la cara; las agujas estaban caídas a cero, todas.
 
 Junto al cajón había un hombre grueso: el doctor, pensó Tomás, porque en la isla todos decían el doctor y no había otro. Transpiraba, tenía puesto un impermeable abrochado hasta arriba, adentro de la casa, y el pelo en mechones que apuntaban cada uno a otro lado. Tenía la mano derecha desnuda apoyada en el borde de lo que había dentro del cajón. Movía los labios.
 
-A un palmo de la tapa corrida, en el aire, había una bola de acero del tamaño de una nuez grande. Tomás se corrió para verla contra la pared blanca, por si el hilo era fino, y contra la pared blanca tampoco había hilo. La bola no bajaba ni giraba. El muchacho de la pinza escribía en una libreta, sin levantar la vista.
+A un palmo de la tapa corrida, en el aire, había una bola de acero del tamaño de una nuez grande. Tomás se corrió para verla contra la pared blanca, por si el hilo era fino, y contra la pared blanca tampoco había hilo. La bola no bajaba ni giraba. Un muchacho de overol escribía en una libreta, sin levantar la vista.
 
 Abajo, en el muelle, sonó la sirena de la lancha: dos toques largos, los de su padre, los de «venga».
 
-El hombre giró la cara hacia la ventana, y la mano se le despegó del cajón. Primero tabletearon las cajitas, todas a la vez, con las agujas en el tope; después sonó la bola contra la madera, un golpe de martillo chico, y Tomás la vio rodar por el piso hasta la pata de un caballete. La cara del hombre no se movió de la ventana. Lo estaba mirando a él.
+El hombre giró la cara hacia la ventana, y la mano se le despegó de lo que había en el cajón. Primero tabletearon las cajitas, todas a la vez, con las agujas en el tope; después sonó la bola contra la madera, un golpe de martillo chico, y Tomás la vio rodar por el piso hasta la pata de un caballete. La cara del hombre no se movió de la ventana. Lo estaba mirando a él.
 
 Tomás saltó de la lata y corrió. En la esquina del pabellón se le cruzó un guardia de la ronda, con el fusil en bandolera, que lo agarró de la oreja con dos dedos que olían a tabaco y lo miró de cerca.
 
@@ -156,7 +156,7 @@ En noviembre de 1952 los laboratorios de la isla ya no tenían luz al caer el so
 
 —Cada vez que yo le pregunte, me los cuenta.
 
-Subieron los dos alemanes de la isla. El viejo, más flaco que en invierno, con un sobretodo de cuero cuarteado en los codos, se paró en la borda y exigió en su castellano de diccionario que la carga viajara bajo cubierta.
+Subieron dos alemanes de la isla. El viejo, con un sobretodo de cuero cuarteado en los codos, se paró en la borda y exigió en su castellano de diccionario que la carga viajara bajo cubierta.
 
 —No tiene cubierta, señor —dijo Anselmo.
 
@@ -196,7 +196,9 @@ Los tres hombres ya tenían el arma en la mano cuando el de civil le dio a Tomá
 
 El alemán viejo quería ver la carga antes de firmar la entrega. Le hizo levantar la tapa al joven con una barreta, y los dos lo hicieron con la cara vuelta hacia la pared, a ciegas, haciendo palanca de memoria. Tomás miró porque tenía el farol. Adentro había algo curvo, gris oscuro, mate, más grande que un hombre, con la forma de un casco de lancha dado vuelta y ninguna costura de las que Tomás conocía.
 
-El viejo se sacudió la tierra del sobretodo y se dirigió al de civil. Quería su pasaje. Quería un comprobante.
+El viejo se sacudió la tierra del sobretodo y se dirigió al de civil.
+
+—El pasaje que me deben. Y un papel que lo diga.
 
 —El General quiere que esto no haya existido nunca —dijo el de civil.
 

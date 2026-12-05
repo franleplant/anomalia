@@ -31,3 +31,15 @@ Fuente: `informes/refinado/plan-parte-1.md`, `## cap-03`. Palabras: 2320 → 226
    - Anclas P-113 intactas.
 
 Todos los ítems aplicados. Nada más cambió.
+
+## Arreglos de verificación
+
+1. AJUSTA, pregunta por el laboratorio. «Para eso hay otro equipo.» → «Para eso hay otro laboratorio.» APLICADO (la respuesta «Constituyentes. Química analítica.» contesta ahora a lo que se preguntó).
+2. AJUSTA, el tercio. «separó de S-114 el tercio de abajo, con parte de la inclusión, y se quedó» → «separó de S-114 un fragmento con cerca de un tercio de la inclusión y se quedó»; «En la cara recién cortada del tercio» → «del fragmento»; «Rotuló el tercio S-114-B» → «Rotuló el fragmento S-114-B». APLICADO (coincide con el «tercio del grano» del diálogo).
+3. AJUSTA, la campera. «frente al pabellón donde él tenía la oficina, con la campera roja inflada por el viento. Le pasó el mate» → «frente al pabellón donde él tenía la oficina. El viento le inflaba la campera roja. Le pasó el mate». APLICADO.
+4. AJUSTA, la compartida. «Me dejó tres sesiones abiertas con sus silicios.» → «En la computadora de la sala me dejó tres sesiones abiertas con sus silicios.» APLICADO.
+5. AJUSTA, réplica repetida. «—Eso salió en la nota del domingo —dijo.» → «—Sí —dijo.» APLICADO (Pedro vuelve a nombrar la nota en la réplica siguiente).
+6. AJUSTA, qué sale de la estufa. «Lo que sale así no tiene olor ni color.» → «Puede largar un gas sin olor ni color.» APLICADO.
+
+Salteados:
+- AJUSTA «Si da distinto, tenés tu error, y te lo encontró otro.» → «Si da distinto, hay que revisar la medición.» SALTEADO: es una réplica de Kreimer, que simplifica a su favor y empuja a Lucía a mandar la muestra; cap-05 trae el resultado igual (0,730), así que en la página no queda contradicción con el 0,62 de cap-29, y la versión propuesta le saca la voz al personaje.

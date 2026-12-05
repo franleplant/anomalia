@@ -14,3 +14,11 @@ Palabras: 2925 → 2961.
 10. Gastón por su nombre. «—Vos no podés entrar. Ya sabés.» → «—Gastón, vos no podés entrar. Ya sabés.» APLICADO. Ancla P-016 contenida entera.
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+
+1. BLOQUEANTE, punto de vista. «—Y que usted mira. —Miró el cronómetro de su padre y anotó la hora en el margen.» → «—Y que usted mira. —Miró el cronómetro y anotó la hora en el margen.» APLICADO (desde Pedro, *su padre* leía como Javier; la lectura del cronómetro sigue antes del contacto).
+2. AJUSTA, qué es el 0,731. «Lo que no da ninguna roca de la Tierra.» → «Una proporción entre los dos isótopos del iridio que no da ninguna roca de la Tierra.» APLICADO.
+3. AJUSTA, el asiento 88 y lo que Lucía quiere comprobar. «—En el 53 la midieron con la mano —dijo ella—. Tibia al tacto, dice.» → «—En el 53 alguien la tocó y anotó que estaba tibia, nada más —dijo ella—. Quiero saber qué pasa cuando la tiene en la mano alguien que mide.» APLICADO (el asiento queda como observación de otro; «al tacto: tibia» sigue solo en el cuaderno, ancla de P-145 intacta).
+
+Salteados: ninguno.

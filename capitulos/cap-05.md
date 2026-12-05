@@ -1,8 +1,8 @@
 # La física de los marcianos
 
-Lucía le dio diez minutos a la piedra, con el cronómetro de su padre corriendo en el bolsillo, hasta que dejó de sentir los dedos. Volvió a medir. La piedra no había perdido una décima.
+En el porche, con Pedro de pie junto a la baranda, Lucía le dio diez minutos a la astilla, con el cronómetro de su padre corriendo en el bolsillo, hasta que dejó de sentir los dedos. Volvió a medir: no había perdido una décima.
 
-—Estuvo ochenta años en una caja —dijo él.
+—Estuvo ochenta años en una lata —dijo él.
 
 —Pase. Las manos donde las vea.
 
@@ -32,7 +32,7 @@ Volvió a la firma. Las dos letras, C.C., tenían los mismos trazos que en el la
 
 —Usted me dijo Zubiría por teléfono —dijo Lucía.
 
-—Y usted me dijo que había salido en el diario. Esto no salió.
+—Y usted me dijo que había salido en la nota. Esto no salió.
 
 —Lo vi en un lacre.
 
@@ -44,7 +44,7 @@ Volvió a la firma. Las dos letras, C.C., tenían los mismos trazos que en el la
 
 —Ahora la piedra, bajo la luz.
 
-Sacó del cajón de los cubiertos el termómetro de pinche, el de la carne, que daba la décima por contacto. La pistola leía lo que irradiaba una superficie, y una piedra oscura podía engañarla. Este la tocaba.
+Sacó del cajón de los cubiertos el termómetro de pinche, el de la carne, que daba la décima por contacto.
 
 Él desató el pañuelo debajo de la lámpara y se pasó la astilla a la palma de la mano izquierda, para que ella la viera entera. Lucía acercó la punta del termómetro. Los dedos le contestaban tarde todavía, y el mango se le resbaló en el guante. El termómetro pegó en el borde de la mesa y siguió hacia el piso. Él estiró hacia el termómetro la mano izquierda, la de la astilla.
 
@@ -84,11 +84,7 @@ Lucía le miró la mano derecha, apoyada en el hule, con la palma en carne viva.
 
 —Creo que no se enfría.
 
-—Eso ya lo sé.
-
-—Hace veinte minutos no lo sabía.
-
-—Hay otra cosa. Mi padre, cuando la vio, le puso la mano encima y dijo dos palabras. Se las repito —las dijo despacio, separadas—. *Nicht ansehen*.
+—Eso ya lo sé. Hay otra cosa. Mi padre, cuando la vio, le puso la mano encima y dijo dos palabras. Se las repito —las dijo despacio, separadas—. *Nicht ansehen*.
 
 Lucía buscó en el poco alemán que tenía, el de los manuales viejos.
 
@@ -114,7 +110,7 @@ Lucía buscó en el poco alemán que tenía, el de los manuales viejos.
 
 —¿Y el domingo qué mide?
 
-—La quiero en la misma corrida que una muestra del lote. Una que ya medí tres veces. —Se sacó los guantes y los juntó en una bola—. Y delante de alguien.
+—La quiero en la misma corrida que S-114, la muestra del lote que ya medí tres veces. —Se sacó los guantes y los juntó en una bola—. Y delante de alguien.
 
 —¿De quién?
 
@@ -136,15 +132,13 @@ Lucía buscó en el poco alemán que tenía, el de los manuales viejos.
 
 * * *
 
-El informe de Constituyentes llegó el martes a las once y diez, en un correo de dos líneas con un PDF. Lucía lo imprimió para leerlo con lapicera. Eran dos hojas con el logo de la CNEA arriba y «1 de 2» abajo.
+El informe de Constituyentes llegó el martes 28 a las once y diez, en un correo de dos líneas con un PDF. Lucía lo imprimió para leerlo con lapicera. Eran dos hojas con el logo de la CNEA arriba y «1 de 2» abajo.
 
 > Muestra: S-114-B. Fragmento de roca con inclusión opaca visible. Recibida el 21/4/2026.
 
-El método lo pasó de largo. Digestión en tubo de Carius, TIMS e ICP-MS: otra mano y otra ciudad.
+> ¹⁹¹Ir/¹⁹³Ir = 0,730 ± 0,002 (natural: 0,593).
 
-> ¹⁹³Ir/¹⁹¹Ir = 1,370 ± 0,003 (natural: 1,686).
-
-Lucía dio vuelta el cociente en el margen: 0,730. Constituyentes no sabía que había capas y medía con otro método, y le había dado lo mismo que a ella, dentro del error de sus tres corridas.
+Constituyentes no sabía que había capas y medía con otro método, y le había dado lo mismo que a ella, dentro del error de sus tres corridas.
 
 La última línea estaba aparte, en la hoja dos.
 
@@ -156,7 +150,7 @@ En el sobre de su padre decía «no cierra».
 
 La primera versión del resumen decía «una relación isotópica anómala». La borró. La segunda decía la cifra, el error y la frase de Constituyentes entre comillas, con el nombre del laboratorio al lado, para que la frase la firmara otro. Esa la dejó.
 
-Escribió el borrador esa tarde y la mañana siguiente, en la compartida, porque la figura 3 salía de un programa de perfiles que corría solo ahí. El miércoles a la tarde lo pasó a PDF en su oficina y, en el visor, agregó al pie de la figura 3 una caja en otra letra: «tres corridas; 15/4, 22.41».
+Escribió el borrador esa tarde y la mañana siguiente, en la compartida, la computadora común de la sala, porque la figura 3 salía de un programa de perfiles que corría solo ahí. El miércoles a la tarde lo pasó a PDF en su oficina y, en el visor, agregó al pie de la figura 3 un recuadro en otra letra: «tres corridas; 15/4, 22.41».
 
 Antes que a una revista, se lo mandó a Kreimer. Le mandaba todo a Kreimer desde la tesis de licenciatura, hacía más de veinte años, y él se lo devolvía con preguntas en rojo. Apretó enviar con la carpeta gris abierta al lado del teclado.
 
@@ -186,11 +180,9 @@ Sacó la caja del desecador, puso la lámina bajo el microscopio y contó en voz
 
 —Uno. Dos. Tres. Cuatro.
 
-El técnico se inclinó al ocular porque ella se lo pidió, y se enderezó.
+Ella había hecho tres de esos pozos. El técnico se inclinó al ocular porque ella se lo pidió, y se enderezó.
 
-—Cuatro. Para mí son cráteres.
-
-—Para el acta son pozos.
+—Cuatro.
 
 El de la gerencia había escrito «con perforaciones de análisis». Lucía le señaló la línea con la lapicera.
 
@@ -214,6 +206,10 @@ Firmó en «Presentes», debajo del técnico. Antes de que pegaran la faja, ley�
 
 —Va igual. Para cerrar el tema.
 
+—¿La muestra también?
+
+—Todo lo del lote, doctora.
+
 El registro salió poco antes de la una, en la impresora del pasillo de Mesa de Entradas. Delante de la ventanilla esperaban dos hombres que Lucía no conocía. Uno tenía el teléfono en la mano, con la foto de la credencial a la vista.
 
 —¿La hija del borracho del 97? —le dijo al otro.
@@ -226,7 +222,7 @@ El registro eran tres hojas de columnas angostas, con la hora hasta los segundos
 
 «29/04/2026 · 15.20.07 · gquiroga · borrador_S114.docx»
 
-A la derecha seguían otras columnas. En el *pendrive* tenía una sesión de las tres y doce de la madrugada con su propio usuario, y esa noche ella no había estado en la sala: un usuario no decía quién estaba sentado. Sacó la lapicera igual y escribió en el margen, al lado de la fila: «15.20 Gastón». Después dobló la hoja a lo largo, justo después del nombre del archivo, y la marcó con la uña.
+A la derecha seguían otras columnas; la última se llamaba «Acción». En el *pendrive* tenía una sesión de las tres y doce de la madrugada con su propio usuario, y esa noche ella no había estado en la sala: un usuario no decía quién estaba sentado. Sacó la lapicera igual y escribió en el margen, al lado de la fila: «15.20 Gastón». Después, sin leer qué decía esa fila en la columna «Acción», dobló la hoja a lo largo, justo después del nombre del archivo, y la marcó con la uña.
 
 A la una, en la sala de reuniones, estaban el jefe del grupo, dos de los nuevos y Gastón, con la campera roja colgada del respaldo. El jefe empezó a decir que la gerencia había abierto una revisión. Lucía, de pie, puso la hoja doblada delante de Gastón.
 
@@ -258,11 +254,11 @@ A las diez de la noche estaba sola en la sala. Las bombas de apoyo andaban, y la
 
 Contestó «Recibido». En la compartida abrió la figura 3 del borrador, y al lado, ampliada, la del portal.
 
-En el teléfono, a la mañana, la figura había sido una mancha con un círculo rojo. En la pantalla grande se leía el pie entero. Debajo del pie, en otra letra, estaba la caja: «tres corridas; 15/4, 22.41».
+En el teléfono, a la mañana, la figura había sido una mancha con un círculo rojo. En la pantalla grande se leía el pie entero. Debajo del pie, en otra letra, estaba el recuadro: «tres corridas; 15/4, 22.41».
 
-La figura de la compartida no la tenía.
+La figura de la compartida no lo tenía.
 
-Abrió en el correo el PDF del miércoles, para tener la segunda medición. Ahí estaba la caja, en el mismo lugar del pie, con la misma letra. Agarró las llaves.
+Abrió en el correo el PDF del miércoles, para tener la segunda medición. Ahí estaba el recuadro, en el mismo lugar del pie, con la misma letra. Agarró las llaves.
 
 Llegó a Dina Huapi pasadas las once, con el viento del oeste empujándole el auto desde atrás. La casa de Kreimer era de una planta, con los álamos del fondo doblados hacia el mismo lado. Tocó el timbre, volvió a tocar y el viento se llevó el segundo.
 
@@ -270,7 +266,7 @@ Kreimer abrió en pantuflas, con los anteojos puestos. En la cocina había una r
 
 —Pasá, que se vuela todo. Te hago un té.
 
-La estufa a leña del estudio estaba armada y sin prender, y Lucía no se sacó la campera. Puso el teléfono en la mesa de la cocina, con la figura ampliada en la pantalla y la caja en el medio.
+La estufa a leña del estudio estaba armada y sin prender, y Lucía no se sacó la campera. Puso el teléfono en la mesa de la cocina, con la figura ampliada en la pantalla y el recuadro en el medio.
 
 Kreimer llenó la pava, se acercó y leyó el pie sin levantar el teléfono.
 
@@ -278,7 +274,7 @@ Kreimer llenó la pava, se acercó y leyó el pie sin levantar el teléfono.
 
 —Te lo mandé a vos.
 
-—A mí y a nadie más, que es la razón por la que esa caja está en el pie y la razón por la que no te voy a decir otra cosa.
+—A mí y a nadie más. Ese recuadro solo estaba en el PDF que me mandaste.
 
 —¿Cuándo?
 
@@ -294,7 +290,7 @@ Kreimer llenó la pava, se acercó y leyó el pie sin levantar el teléfono.
 
 —Constituyentes dio lo mismo.
 
-—Constituyentes midió lo que había en el tubo. No sabe de dónde salió. La muestra la cortaste vos, sin testigo, y la rotulaste vos, sola. Y te la devolvieron en una semana porque llamé yo. A un revisor no le hace falta nada más.
+—Constituyentes midió lo que había en el tubo. No sabe de dónde salió. La muestra la cortaste vos, sin testigo, y la rotulaste vos, sola. Y el resultado llegó en una semana porque llamé yo. A un revisor no le hace falta nada más.
 
 —La vuelvo a cortar. Delante de quien quieras.
 
@@ -330,7 +326,7 @@ Kreimer se sentó.
 
 Lucía agarró el teléfono de la mesa y se lo guardó en el bolsillo de la campera.
 
-Fue hasta la puerta de atrás, que era de vidrio y daba al jardín. Afuera estaba oscuro, y en el vidrio la cara quedaba encima de las plantas. Un verano del doctorado, con él en un congreso en Trieste, se las había regado con una lista pegada en la heladera que decía cuántos litros tomaba cada una. No le preguntó de quién la protegía. La otra pregunta, la de su usuario, la empezó por el desecador: quién había sacado de ahí la lámina a las tres y doce de la madrugada. La dejó a la mitad. Se subió el cierre de la campera hasta arriba, sobre el bolsillo del *pendrive*.
+Fue hasta la puerta de atrás, que era de vidrio y daba al jardín. Afuera estaba oscuro, y en el vidrio la cara quedaba encima de las plantas. Un verano del doctorado, con él en un congreso en Trieste, se las había regado con una lista pegada en la heladera que decía cuántos litros tomaba cada una. No le preguntó de quién la protegía. La otra pregunta, la de su usuario, la empezó por el desecador: quién había sacado de ahí la lámina para hacer el cuarto pozo. ¿Había sido durante la sesión del equipo del 22, abierta con su usuario? Se la guardó. Se subió el cierre de la campera hasta arriba, sobre el bolsillo del *pendrive*.
 
 Kreimer habló detrás de ella.
 

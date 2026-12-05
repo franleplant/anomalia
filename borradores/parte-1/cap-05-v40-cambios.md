@@ -55,3 +55,14 @@ Fuente: `informes/refinado/plan-parte-1.md`, `## cap-05`. Aplicado después de c
 Todos los ítems aplicados. Nada más cambió.
 
 Para el corrector: «Por eso… y por eso» en el parlamento nuevo de Kreimer (ítem 8) es un *Por eso* de remate en boca de un secundario; lo fija el plan.
+
+## Arreglos de verificación
+
+1. AJUSTA, de quién es el cronómetro. «En el porche, Lucía le dio diez minutos a la astilla, con Pedro de pie junto a la baranda y el cronómetro de su padre corriendo en el bolsillo,» → «En el porche, con Pedro de pie junto a la baranda, Lucía le dio diez minutos a la astilla, con el cronómetro de su padre corriendo en el bolsillo,». APLICADO (*su padre* vuelve a ser el de Lucía).
+2. AJUSTA, los pozos. «Tres eran suyos.» → «Ella había hecho tres de esos pozos.» APLICADO.
+3. AJUSTA, la columna «Acción». «Después dobló la hoja a lo largo, justo después del nombre del archivo» → «Después, sin leer qué decía esa fila en la columna «Acción», dobló la hoja a lo largo, justo después del nombre del archivo». APLICADO (prepara «Leé la otra columna» y lo que Lucía cuenta en cap-15).
+4. AJUSTA, la pista del recuadro. «—A mí y a nadie más. Por eso el recuadro salió en el portal, y por eso no te voy a decir otra cosa.» → «—A mí y a nadie más. Ese recuadro solo estaba en el PDF que me mandaste.» APLICADO (además sale un *Por eso* de remate, 6.4).
+5. AJUSTA, la pregunta del desecador. «la empezó por el desecador, para adentro: quién había sacado de ahí la lámina la madrugada del 22, a la hora de la sesión con su nombre, para abrirle un cuarto pozo. Se la guardó.» → «la empezó por el desecador: quién había sacado de ahí la lámina para hacer el cuarto pozo. ¿Había sido durante la sesión del equipo del 22, abierta con su usuario? Se la guardó.» APLICADO (se conserva «Se la guardó.» en lugar del «Se guardó la pregunta.» propuesto, para no repetir *pregunta* dos oraciones después de «La otra pregunta»).
+
+Salteados:
+- AJUSTA «recuadro» en las tres menciones de Gastón en cap-15 («caja»). SALTEADO: el cambio va en cap-15, que no está en esta tarea, y cap-05 usa *recuadro* a propósito desde v40 para no confundirlo con la caja de guantes y la del desecador. Aviso a cap-15: en la escena de Gastón, «Esta caja la hacés vos», «una caja que el archivo no tenía» y «sin caja» deberían decir *recuadro*, como el «PDF con la caja» de Lucía en la misma escena.

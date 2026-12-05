@@ -22,3 +22,11 @@ Palabras: 2507 → 2472.
 10. Los veintinueve años. «y el catálogo ya había esperado veintinueve años» → «y las cajas del 97 ya habían esperado veintinueve años». APLICADO.
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+
+1. AJUSTA, año del salto. «a primera hora del lunes 13 de abril,» → «a primera hora del lunes 13 de abril de 2026,». APLICADO (después del prólogo de 1945–1952, el lector sabe desde la primera página en qué año está).
+2. BLOQUEANTE, la comprobación del litio. «Lucía limpió la inclusión con el haz hasta comerse lo que había dejado el pulido. El litio no estaba.» → «Lucía limpió la inclusión con el haz hasta comerse lo que había dejado el pulido, y midió el blanco antes y después. El litio no estaba.» APLICADO (cap-15: «Medí el blanco antes y después»).
+3. BLOQUEANTE, el cociente. «Sumó las dos masas a lo largo del perfil y dividió la de 191 por la de 193.» → «Sumó por separado la señal de cada isótopo a lo largo del perfil y dividió el total de 191 por el de 193.» APLICADO.
+
+Salteados: ninguno.

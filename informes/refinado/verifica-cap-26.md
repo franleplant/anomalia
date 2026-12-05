@@ -1,0 +1,9 @@
+- AJUSTA · «con la ele de cuando tenía veintidós años: la de la comisión.» · *La de la comisión* puede referirse a la firma o a la ele y deja implícito qué documento tiene delante. · Nombrar la fotocopia como copia de su declaración de 2003 ante la comisión y conservar el reconocimiento de la firma.
+- AJUSTA · «¿Muestra lo que trae el que toca, no solo lo que pasó al lado?» · *El que toca* puede leerse como quien tiene la visión. La bahía la ve el marinero T. y la reconoce el pasajero como su lugar de nacimiento. · Escribir *¿El casco puede guardar recuerdos de quien lo tocó y mostrárselos a otro?*
+- AJUSTA · «en la costa del puesto de Javier.» · La ubicación queda atribuida a la entrada que traduce Dekker. El epígrafe de cap-29 describe al muchacho con el farol y omite el puesto. La frase todavía deja implícito que el muchacho es Javier. · Cerrar la descripción en *metido en el agua* y hacer que Lucía vincule al muchacho con Javier, el vigía del parte de San Antonio Este.
+- AJUSTA · «Lo de Kreimer y el borrador.» · En el capítulo ya hay un borrador de informe de Kreimer junto a la constancia que Lucía acaba de darle a Pedro. La réplica puede apuntar a ese papel, aunque retoma el pedido de silencio de cap-15. · Escribir *Lo de Kreimer y la filtración de mi borrador*.
+- AJUSTA · «en el margen de la noche de la sala.» · *De la noche* queda ligado a *margen* y obliga a reconstruir que se trata de una anotación del cuaderno. · Escribir *en el margen de su cuaderno, la noche de la sala*.
+- AJUSTA · «Había oído mal una letra.» · El apellido anotado tiene otra grafía y el protocolo solo da la inicial del nombre. El cotejo por Breslau permite reconocer a la muchacha, cuyo nombre completo aparece en el epígrafe de cap-31. · Marcar que Lucía había anotado el nombre tal como lo oyó y que Breslau coincide.
+
+BLOQUEANTES: 0
+AJUSTA: 6

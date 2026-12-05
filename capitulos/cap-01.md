@@ -4,7 +4,7 @@ Lucía fotografió el sello antes de tocarlo. Sacó cuatro fotos con los guantes
 
 La caja era de plomo, del tamaño de una de zapatos, con un trébol pintado a mano en la tapa. En la planilla del depósito de Buenos Aires figuraba como H-41, con el peso y nada más. Era la primera de la fila y la única de plomo.
 
-Detrás estaba el lote Huemul, apilado contra las paredes del pabellón viejo. El remito decía «unas trescientas cajas». Lucía las había contado a primera hora del lunes, pasillo por pasillo, con el frío del piso de cemento subiéndole por las zapatillas: trescientas cuatro. Las cuatro de más ya estaban en la planilla.
+Detrás estaba el lote Huemul, apilado contra las paredes del pabellón viejo del Centro Atómico Bariloche. El remito decía «unas trescientas cajas». Lucía las había contado a primera hora del lunes 13 de abril de 2026, pasillo por pasillo, con el frío del piso de cemento subiéndole por las zapatillas: trescientas cuatro. Las cuatro de más ya estaban en la planilla.
 
 Osvaldo Kreimer entró sin golpear, con un paquete de la panadería abierto en la mano. Había dirigido sus dos tesis y todavía firmaba en el Centro como asesor del directorio.
 
@@ -66,7 +66,7 @@ Kreimer le dijo que se estaba volviendo cínica, que era lo que le pasaba a la g
 
 El técnico llegó antes del mediodía, empujando un carrito con ruedas de goma. Era un hombre joven, con el dosímetro prendido en la solapa y una carpeta de plástico bajo el brazo. Saludó a Kreimer por el apellido y a ella con la cabeza, y se agachó junto a H-41 antes de que nadie le dijera cuál era.
 
-Midió como se mide un bulto: la sonda del contador contra cada cara, una por una, y la tapa al final. El contador tenía la etiqueta de calibración al día. Lucía leía la pantalla por encima del hombro.
+Midió como se mide un bulto: la sonda del contador contra cada cara, una por una, y la tapa al final. Lucía leía la pantalla por encima del hombro.
 
 —Cero once —dijo él.
 
@@ -134,25 +134,25 @@ Lucía apoyó la copia rosa contra una caja y, con su propia lapicera, escribió
 
 Kreimer fue hacia la puerta y, desde el marco, señaló tres cajas de cartón contra la pared, más nuevas que el resto. Tenían un estarcido negro, «DISPOSICIÓN FINAL», y debajo una fecha de 1997.
 
-—Ah. Ya que estás, esas también. Son del lote y nunca se mandaron.
+—Ah. Ya que estás, esas también. Son del lote y nunca se mandaron. Ya las contaste.
 
 Del 97. Lucía dijo que sí antes de terminar de leer la fecha. Kreimer se fue por el pasillo, silbando algo que no terminaba.
 
-A la tarde abrió la primera caja de papeles. Arriba de todo estaba el inventario de 1953, escrito a máquina por un escribiente de la Dirección Nacional de la Energía Atómica que se tomaba en serio cada palabra. Lucía lo hojeó buscando números de caja y se detuvo en uno:
+A la tarde abrió la primera caja de papeles. Envuelto en un diario de 1952, había un sobre con once hojas manuscritas en una letra alemana antigua que ella no sabía leer. Las fotografió hoja por hoja. En la planilla escribió «Manuscrito, alemán, sin traducir».
+
+Debajo estaba el inventario de 1953, escrito a máquina por un escribiente de la Dirección Nacional de la Energía Atómica que se tomaba en serio cada palabra. Lucía lo hojeó buscando números de caja y se detuvo en uno:
 
 > 88. H-9. Una (1) piedra de procedencia mendocina según el rótulo y patagónica según el sentido común, tibia al tacto, circunstancia que el suscripto atribuye a la estufa.
 
 Lo leyó en voz alta, para nadie, entre las cajas. Le sacó una foto para mandársela a alguien, y no supo a quién.
 
-En la misma caja, envuelto en un diario de 1952, había un sobre con once hojas manuscritas en una letra alemana antigua que ella no sabía leer. Las fotografió hoja por hoja. En la planilla escribió «Manuscrito, alemán, sin traducir» y abrió la caja siguiente.
-
 * * *
 
-Lucía reservó el turno de noche del TOF-SIMS para el martes y el miércoles. Empezó por las bandejas de la caja 1997-3 porque eran las más rápidas. Alguien había montado esas piedras en resina y las había pulido, y después nadie las había medido, o nadie lo había anotado. Cada pastilla tenía un número escrito con marcador en el canto. Eligió la 14 de la segunda bandeja, S-114, porque era la única que tenía algo que mirar: una roca clara con una inclusión gris oscura cerca del borde, de unos ochenta micrones.
+Lucía reservó el turno de noche del TOF-SIMS, el espectrómetro de masas del Centro, para el martes y el miércoles. Empezó por las bandejas de la caja 1997-3 porque eran las más rápidas. Alguien había montado esas piedras en resina y las había pulido, y en la planilla no constaba ninguna medición. Cada pastilla tenía un número escrito con marcador en el canto. Eligió la 14 de la segunda bandeja, S-114, porque era la única que tenía algo que mirar: una roca clara con una inclusión gris oscura cerca del borde, de unos ochenta micrones.
 
-La tomó con la pinza, la metió en la precámara, dejó bajar el vacío y la pasó a la cámara. Sobre la mesa de la sala, la vibración sorda de las bombas de apoyo le llegaba a los codos. En la otra punta, el estudiante del Balseiro llevaba horas con sus obleas de silicio y no había dicho una palabra.
+La cargó en el equipo. Sobre la mesa de la sala, la vibración sorda de las bombas de apoyo le llegaba a los codos. En la otra punta, el estudiante del Balseiro llevaba horas con sus obleas de silicio y no había dicho una palabra.
 
-Hizo primero un espectro de la superficie de la inclusión. Había litio, mucho para una roca y en una proporción que la naturaleza no daba, y el mismo litio en la resina de al lado, donde no había piedra. Lo había dejado el pulido. En el cuaderno quedó «Li superficial, 7/6 ≈ 49. Reactivo empobrecido, etiqueta no lo dice. Contaminación. Limpiar». Un reactivo mentiroso era el mejor problema que podía tener un catálogo: se anotaba y se seguía.
+Hizo primero un espectro de la superficie de la inclusión. Había litio, mucho para una roca y en una proporción que la naturaleza no daba, y el mismo litio en la resina de al lado, donde no había piedra. Lo había dejado el pulido. En el cuaderno quedó «Li superficial. Reactivo empobrecido, etiqueta no lo dice. Contaminación. Limpiar». Un reactivo mentiroso era el mejor problema que podía tener un catálogo: se anotaba y se seguía.
 
 —¿La platina quedó a 21? —preguntó el estudiante desde su punta—. Así la dejé yo.
 
@@ -162,7 +162,7 @@ Hizo primero un espectro de la superficie de la inclusión. Había litio, mucho 
 
 —Kelvin.
 
-El estudiante volvió a su silicio. Lucía barrió la inclusión con el cesio hasta comerse lo que había dejado el pulido, y midió el blanco antes y después. El litio no estaba. Debajo de la contaminación, la piedra tenía iridio.
+El estudiante volvió a su silicio. Lucía limpió la inclusión con el haz hasta comerse lo que había dejado el pulido, y midió el blanco antes y después. El litio no estaba. Debajo de la contaminación, la piedra tenía iridio.
 
 Lanzó un perfil en profundidad, que iba a tardar, y apoyó la lapicera en el cuaderno abierto para anotar el cráter. La lapicera tembló sobre el papel.
 
@@ -174,11 +174,11 @@ En la pantalla, el perfil empezó a bajar por la inclusión. Lucía había puest
 
 A un alumno se lo habría dicho en dos frases. El iridio de cualquier roca de la Tierra traía sus dos isótopos mezclados en la misma proporción, la misma en un basalto que en un meteorito. Este venía en capas, una de cada uno, y nada que Lucía conociera en la naturaleza separaba isótopos en capas.
 
-Dividió el espesor de las capas de 191 por el de las de 193. Le dio 0,731. Cualquier roca daba 0,593, y de una a otra la cifra apenas se movía en el tercer decimal.
+Sumó por separado la señal de cada isótopo a lo largo del perfil y dividió el total de 191 por el de 193. Le dio 0,731. Cualquier roca daba 0,593, y de una a otra la cifra apenas se movía en el tercer decimal.
 
 En la planilla, la celda de S-114 pedía una línea. Escribió «Material terrestre. Sin interés para el catálogo» y la borró. Puso «En curso» y cerró la sesión. El registro guardó la corrida con su usuario, letchart, y con la hora.
 
-Durmió cuatro horas. El miércoles anotó con el cuaderno sobre la rodilla, lejos de la mesa. Montó al lado de S-114 un alambre de iridio del cajón de los patrones, y la máquina le dio el valor de tabla, a una milésima, sin una sola capa. Cambió el cañón, rehízo la calibración desde cero y abrió un cráter del otro lado de la inclusión: 0,729.
+Durmió cuatro horas. El miércoles anotó con el cuaderno sobre la rodilla, lejos de la mesa. Montó al lado de S-114 un alambre de iridio del cajón de los patrones, y la máquina le dio el valor de tabla, a una milésima, sin una sola capa. Abrió un cráter del otro lado de la inclusión: 0,729.
 
 Llevaba dos noches y una pastilla. La tercera corrida la lanzó con la sala vacía, en otro punto de la inclusión, y no miró el perfil mientras bajaba. Cuando la pantalla dejó de moverse, sacó del bolsillo del pantalón el cronómetro de su padre. Eran las diez y cuarenta y uno.
 
@@ -190,7 +190,7 @@ En el margen del cuaderno escribió «tres corridas; 15/4, 22.41» y lo subrayó
 
 La ficha de S-114 tenía todas las casillas llenas menos una. En «Procedencia» decía «1997-3, bandeja 2», y nada más. La caja 1997-3 tenía, según la planilla, una carpeta con los sobres de identificación, uno por pastilla. Lucía la había dejado en el pabellón el lunes, porque el lunes no le había parecido importante.
 
-El pabellón estaba del otro lado del estacionamiento, cerrado y a oscuras. La carpeta iba a estar en el mismo lugar a la mañana, y el catálogo ya había esperado veintinueve años.
+El pabellón estaba del otro lado del estacionamiento, cerrado y a oscuras. La carpeta iba a estar en el mismo lugar a la mañana, y las cajas del 97 ya habían esperado veintinueve años.
 
 Lucía apagó la pantalla y cruzó el estacionamiento con la llave del pabellón en la mano, entre dos autos escarchados. El gendarme de la ronda le alumbró la credencial y anotó el apellido entero en una libreta. Se quedó parado en el estacionamiento hasta que ella llegó a la puerta lateral.
 

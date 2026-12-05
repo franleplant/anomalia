@@ -1,0 +1,10 @@
+- AJUSTA · «—Constituyentes. Química analítica.» · Al salir el ICP, el nombre del laboratorio queda como respuesta a una pregunta por el equipo. · Cambiar *otro equipo* por *otro laboratorio* en la frase que motiva la pregunta.
+- AJUSTA · «Si da distinto, tenés tu error, y te lo encontró otro.» · Una diferencia entre fragmentos también puede venir de cuánta roca rodea la inclusión, como muestra el 0,62 de Raúl en cap-29. · Cambiar la conclusión por *Si da distinto, hay que revisar la medición.*
+- AJUSTA · «separó de S-114 el tercio de abajo, con parte de la inclusión» · En el diálogo se acuerda mandar un tercio del grano de ochenta micrones. En el corte, el tercio pasa a ser de la muestra entera. · Escribir *separó de S-114 un fragmento con cerca de un tercio de la inclusión* y usar *fragmento* al describir la cara cortada y el rótulo.
+- AJUSTA · «El martes al mediodía, Gastón, que medía el campo magnético para el grupo, cebaba en el banco al sol, frente al pabellón donde él tenía la oficina, con la campera roja inflada por el viento.» · El inciso nuevo demora la acción y la campera queda al final de dos referencias de lugar. · Pasar la campera a una oración aparte con *El viento le inflaba la campera roja.*
+- AJUSTA · «Me dejó tres sesiones abiertas con sus silicios.» · Tras el corte de Sudáfrica, *la compartida* sigue sin identificar en su primera aparición. Las sesiones del estudiante pueden confundirse con las del espectrómetro que Lucía consulta al cierre. · Empezar la segunda frase con *En la computadora de la sala me dejó*.
+- AJUSTA · «—Eso salió en la nota del domingo —dijo.» · La réplica repite lo que Pedro acaba de decir, incluida la expresión *la nota del domingo*. La respuesta de Pedro vuelve a nombrar la nota. · Dejar la confirmación de Lucía en *—Sí —dijo.*
+- AJUSTA · «Lo que sale así no tiene olor ni color.» · El corte de la referencia a la combustión deja impreciso qué sale de la estufa. · Escribir *Puede largar un gas sin olor ni color.*
+
+BLOQUEANTES: 0
+AJUSTA: 7

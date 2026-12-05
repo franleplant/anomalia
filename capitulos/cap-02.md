@@ -22,7 +22,7 @@ La administradora tenía el aviso en una carpeta de plástico y otra copia en la
 
 En febrero un decreto había disuelto la obra social militar, y desde entonces Pedro pagaba la cuota de su bolsillo y tarde.
 
-—El retiro de abril lo cobro el 30 —dijo—. Llega justo para la mudanza.
+—El retiro de abril lo cobro el 30 —dijo.
 
 —Entonces tráigame una garantía. Yo le doy plazo hasta el 30 y lo hablo con la Dirección. Sin garantía, no tengo nada que llevarles.
 
@@ -74,13 +74,13 @@ La puerta de la pieza estaba entornada. Adentro estaba la tele prendida sin volu
 
 Rosa cerró el cuaderno y dijo algo en guaraní, bajo, que no era para él.
 
-En el estacionamiento, Pedro buscó el número de la inmobiliaria. Más arriba, en la misma pantalla, estaba el de Olaciregui. Olaciregui se lo había dicho en el velorio de Silvia, con las dos manos encima de la suya: «lo que necesites». Pedro llamó a la inmobiliaria, pidió que fueran el lunes a sacar fotos y dijo que el domingo la casa iba a estar vacía.
+En el estacionamiento, Pedro buscó el número de la inmobiliaria. Más arriba, en la misma pantalla, estaba el de Olaciregui, el padrino de Malena. Olaciregui se lo había dicho en el velorio de Silvia, con las dos manos encima de la suya: «lo que necesites». Pedro llamó a la inmobiliaria, pidió que fueran el lunes a sacar fotos y dijo que el domingo la casa iba a estar vacía.
 
 * * *
 
 El domingo, Malena llegó antes que él. Estaba sentada en el escalón de la vereda y se levantó cuando lo vio doblar la esquina.
 
-—Salió esta mañana —dijo, y le puso el teléfono delante de la cara—. Leela.
+—Salió esta mañana en *La Sonda* —dijo, y le puso el teléfono delante de la cara—. Leela.
 
 —Después.
 
@@ -130,7 +130,7 @@ Malena apoyó el teléfono en la mesada, con la pantalla para arriba.
 
 —Te estoy grabando, eh. Para que después no digas que no te pregunté. ¿Debés más de una cuota?
 
-—Una. Una y unos días. La obra social nueva todavía no tiene sistema, y el banco, en abril, con los feriados, tarda en acreditar lo que manda el Instituto. Se arregla en mayo.
+—Una. Una y unos días. La obra social nueva todavía no tiene sistema. Se arregla en mayo.
 
 —Dos, entonces.
 
@@ -150,7 +150,7 @@ Pedro subió a terminar arriba, donde ella no lo siguiera. La escalera era angos
 
 La conocía. Su padre la bajaba una vez por año y la volvía a subir sin abrirla delante de nadie.
 
-Pedro hizo saltar con el pulgar la tapa, dura de óxido. Arriba había un atado de papeles de servicio con piolín, y entre ellos el lomo de un manual. Lo dejó atado. Debajo estaba la foto de su madre a los veinte, en el muelle, con el pelo atado y los ojos chicos por el sol. La sacó. Había un pañuelo anudado y, en el fondo, un papel de libreta, gastado en los dobleces hasta casi partirse.
+Pedro hizo saltar con el pulgar la tapa, dura de óxido. Arriba había un atado de papeles de servicio con piolín, y entre ellos el lomo de un manual. Lo dejó atado. Lo apoyó en el piso, y debajo quedó a la vista la foto de su madre a los veinte, en el muelle, con el pelo atado y los ojos chicos por el sol. Había un pañuelo anudado y, en el fondo, un papel de libreta, gastado en los dobleces hasta casi partirse.
 
 —Es la abuela —dijo Malena desde la puerta.
 
@@ -178,7 +178,7 @@ Pedro leyó lo que faltaba: el número del submarino, el nombre del suboficial. 
 
 —Dejame ver.
 
-Malena le sacó el papel de los dedos con cuidado, por una punta, y lo apoyó abierto sobre la valija de cartón. Puso al costado la regla de plástico, paralela al borde, y apuntó el teléfono.
+Malena le sacó el papel de los dedos con cuidado, por una punta, y lo apoyó abierto sobre la valija de cartón. Puso al costado una regla de plástico y apuntó el teléfono.
 
 Pedro levantó el papel de la valija antes de que ella hiciera foco. Lo dobló por sus dobleces. Así le había sacado su padre un papel de las manos, cuando él era chico.
 
@@ -260,7 +260,7 @@ Pedro subió la lata al estante de arriba del ropero de la pieza, con el atado a
 
 A la noche estacionó frente a la casa del Puerto y llamó a Malena antes de bajar.
 
-—¿De dónde sacaste el nombre?
+—¿De dónde sacaste lo de Zubiría?
 
 —¿Ahora te interesa?
 
@@ -286,12 +286,12 @@ La luz del teléfono, desde el piso, lo alumbró de abajo: la cara ancha, el pel
 
 El hombre salió al trote por el patio. Pedro se levantó y lo siguió en medias por el pasto helado. Llegó al fondo a tiempo de ver una sombra pasar por arriba de la medianera. Del otro lado, en la cortada, se cerró sin golpe la puerta de un auto. Lo oyó alejarse hasta la esquina y doblar.
 
-Volvió con la palma derecha despellejada y el hombro que no le dejaba levantar el brazo. Alumbró la cerradura del patio. El cilindro estaba entero, sin una marca, y la lengüeta entraba y salía. El hombre había abierto con llave.
+Volvió con la palma derecha despellejada y el hombro que no le dejaba levantar el brazo. Recogió el teléfono del piso y alumbró la cerradura del patio. El cilindro estaba entero, sin una marca, y la lengüeta entraba y salía. El hombre había abierto con llave.
 
 Subió. La puerta del ropero estaba abierta, y el estante de arriba seguía vacío desde la mañana. El pañuelo con su nudo y el recibo seguían en la campera.
 
 Nadie de la Armada se había acordado de esa lata en ochenta años. Se acordaban ahora, con la casa a punto de venderse. ¿Quién sabía que la vendía? La administradora. La inmobiliaria. Malena.
 
-La guardia de la Base estaba entre los favoritos del teléfono, debajo de Malena. Pensó en cómo sonaría el parte leído en la guardia. Guardó el teléfono. Lo volvió a sacar y, parado frente al ropero vacío, buscó la revista de su hija. La nota de esa mañana estaba arriba de todo. Bajó hasta el párrafo de la investigadora.
+La guardia de la Base estaba entre los favoritos del teléfono, debajo de Malena. Pensó en cómo sonaría el parte leído en la guardia. Guardó el teléfono. Lo volvió a sacar y, parado frente al ropero vacío, abrió *La Sonda*. La nota de su hija estaba arriba de todo. Bajó hasta el párrafo de la investigadora.
 
 Se llamaba Lucía Etchart.

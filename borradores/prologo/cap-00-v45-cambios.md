@@ -11,3 +11,11 @@ Palabras: 4467 → 4449.
 7. El pasaje. «Quería su pasaje. Quería un comprobante.» → «Quería el pasaje que le debían. Quería un comprobante.» APLICADO.
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+
+1. AJUSTA, verbo repetido. «La lata tenía veinte litros de querosén y tenía la manija de alambre» → «La lata tenía veinte litros de querosén y la manija de alambre». APLICADO.
+2. AJUSTA, artículo que presupone. «Subieron los dos alemanes de la isla.» → «Subieron dos alemanes de la isla.» APLICADO.
+3. AJUSTA, el pasaje y el papel. «Quería el pasaje que le debían. Quería un comprobante.» → réplica del viejo: «—El pasaje que me deben. Y un papel que lo diga.» APLICADO (la deuda la dice él delante de Tomás y el papel queda como el del pasaje, como en cap-22).
+
+Salteados: ninguno.

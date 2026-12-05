@@ -42,13 +42,13 @@ Volvió a entrar. Por la ventana, Pedro lo vio sentarse en su lugar y agarrar el
 
 Informaciones. Así le decían los viejos a la casa donde Pedro había servido en los noventa, con otro nombre en la puerta.
 
-Podía ir caminando hasta la guardia de la Base, al norte, por la escollera. Pedro sacó el teléfono y llamó a la inmobiliaria.
+Podía ir caminando hasta la guardia de la Base, al norte, por la escollera. La guardia podía esperar; el 30 de abril, no. Pedro sacó el teléfono y llamó a la inmobiliaria para cerrar el trato.
 
-El comprador era un desarrollador que llamaba desde febrero y colgaba su cartel en las casas viejas del barrio antes de tirarlas. Tenía el boleto listo, y en la escribanía bajó la oferta: había fecha, y el vendedor firmaba por otro. Por la casa del abuelo le dieron lo que valía el terreno. El escribano leyó la cláusula de arrepentimiento, la seña doblada para el que se echara atrás. Después preguntó si el señor Javier Freire estaba en condiciones.
+El comprador era un desarrollador que llamaba desde febrero y colgaba su cartel en las casas viejas del barrio antes de tirarlas. Tenía el boleto listo, y en la escribanía bajó la oferta, porque Pedro tenía apuro y firmaba con el poder de su padre. Por la casa del abuelo le dieron lo que valía el terreno. El escribano leyó la cláusula de arrepentimiento, la seña doblada para el que se echara atrás. Después preguntó si el señor Javier Freire estaba en condiciones.
 
 —Sí —dijo Pedro.
 
-Firmó. El comprador le dejó la llave hasta la escritura y le pidió el frente para el cartel. Pedro le dijo que sí también a eso.
+Firmó. La casa seguía en sus manos hasta la escritura, y el comprador le pidió el frente para el cartel. Pedro le dijo que sí también a eso.
 
 Al mediodía, en el auto, sonó el teléfono. Era Olaciregui.
 
@@ -78,7 +78,7 @@ Pedro le contó que comía poco y dormía de día. Que de noche hablaba, y que h
 
 —¿Y la enfermera qué hace con eso?
 
-—¿Cómo va el centenario? —dijo Pedro.
+—¿Cómo va el centenario de la Base? —dijo Pedro.
 
 Olaciregui no contestó enseguida.
 
@@ -108,7 +108,7 @@ Olaciregui le tapó la mano con las dos suyas, en el mantel.
 
 —Me dijo la nena que vendés lo del Puerto. Tu viejo guardaba todo, ¿no?
 
-La cuenta de la madrugada, frente al ropero, se había parado en Malena. Las manos del padrino estaban sobre la suya, manchadas, con el anillo de la promoción flojo en el anular. Pedro las miró y no siguió la cuenta.
+Esa madrugada, frente al ropero vacío, Pedro había repasado quién sabía que vendía la casa, y la cuenta se había detenido en Malena. Ahora podía sumar al padrino. Las manos del padrino estaban sobre la suya, manchadas, con el anillo de la promoción flojo en el anular. Pedro las miró y no siguió la cuenta.
 
 —Guardaba diarios —dijo—. Llenamos bolsas toda la tarde.
 
@@ -186,7 +186,7 @@ Pedro abrió la puerta de la pieza.
 
 —Ayer. Ya compraron la pintura.
 
-Su padre dormía en la pieza con la silla vuelta hacia la ventana, del lado donde estaría el mar si desde ahí se viera. Tenía la foto de Amparo en la falda, boca abajo, con la mano encima. La manta se le había caído. Pedro la levantó, la dobló y se la dejó en el brazo de la silla, al alcance de la mano. Puso los alfajores en la mesa de luz y salió.
+Su padre dormía en la pieza con la silla vuelta hacia la ventana, del lado donde estaría el mar si desde ahí se viera. Tenía la foto del muelle en la falda, boca abajo, con la mano encima. La manta se le había caído. Pedro la levantó, la dobló y se la dejó en el brazo de la silla, al alcance de la mano. Puso los alfajores en la mesa de luz y salió.
 
 A media tarde, desde el estacionamiento, llamó al Centro. La física le cortó cuando él dijo que lo otro no era para el teléfono.
 
@@ -208,9 +208,9 @@ Olaciregui cortó. Pedro le escribió a Malena:
 
 Ella lo dejó en visto.
 
-Salió el miércoles con el puerto todavía a oscuras. Dejó el pañuelo con la astilla en el asiento del acompañante y, antes de arrancar, le pasó el cinturón por encima y lo trabó, como a un pasajero. Durmió en Neuquén, en un hotel de la ruta, con el auto debajo de la ventana. A la mañana el auto estaba helado y el pañuelo no. El jueves, desde la salida de la ciudad, tenía en el espejo un sedán blanco que no lo pasaba nunca. En Piedra del Águila, cargando nafta, lo vio parar en el surtidor de enfrente. Al volante iba un hombre solo, con la cara vuelta hacia la ruta. Pedro anotó la patente en la libreta apoyado en el techo de su auto, donde el otro lo pudiera ver.
+Salió el miércoles con el puerto todavía a oscuras. Dejó el pañuelo con la astilla en el asiento del acompañante y, antes de arrancar, le pasó el cinturón por encima y lo trabó, como a un pasajero. Durmió en Neuquén, en un hotel de la ruta, con el auto debajo de la ventana. A la mañana el auto estaba helado y el pañuelo no. El jueves, desde la salida de la ciudad, tenía en el espejo un sedán blanco que no lo pasaba nunca. En Piedra del Águila, cargando nafta, lo vio parar en el surtidor de enfrente. Al volante iba un hombre solo, con la cara vuelta hacia la ruta. Pedro sacó la libreta de tapas negras que llevaba siempre en la campera y anotó la patente apoyado en el techo de su auto, donde el otro lo pudiera ver.
 
-Llegó a Bariloche a media tarde, con lluvia. La barrera del Centro daba a la Bustillo. Pedro estacionó del otro lado de la avenida y apagó el motor. El sedán no apareció. Al anochecer, bajo la luz de la garita, salió en un auto chico la mujer de pelo corto que él había buscado en el teléfono. Dejó pasar otro auto y salió detrás.
+Llegó a Bariloche a media tarde, con lluvia. La barrera del Centro daba a la Bustillo. Pedro estacionó del otro lado de la avenida y apagó el motor. El sedán no apareció. Al anochecer, bajo la luz de la garita, Pedro vio salir en un auto chico a la mujer de pelo corto que había buscado en el teléfono. Dejó pasar otro auto y salió detrás.
 
 La siguió por la Bustillo hacia el centro, con ese auto en el medio, hasta que ella dobló en Melipal. Paró frente a una casa de ciprés con una pila de leña más alta que la baranda del porche. Pedro estacionó media cuadra más allá. Cuando se prendió una ventana, agarró el pañuelo y bajó.
 
@@ -284,16 +284,12 @@ Apuntó a la baranda, a un costado del pañuelo, y apretó.
 
 —Baranda, 6,2 grados.
 
-Apuntó a la astilla y miró la pantalla.
-
-—Desde acá mide astilla y baranda juntas. —Sacó la cadena—. Y aun así da más que la baranda.
-
-Salió al porche en medias, se agachó junto a la baranda y acercó el termómetro a la astilla, a un palmo, sin la mano.
+Sacó la cadena, salió al porche en medias, se agachó junto a la baranda y acercó el termómetro a la astilla, a un palmo, sin la mano.
 
 —9,7 grados.
 
-Midió la baranda y la astilla otra vez y leyó los dos números en voz alta, para nadie. Eran los mismos. Desde arriba, Pedro le veía la nuca y la pantalla. Ella siguió agachada junto a la baranda más de lo que hacía falta.
+Repitió las dos mediciones y obtuvo los mismos números. Desde arriba, Pedro le veía la nuca y la pantalla. Ella siguió agachada junto a la baranda más de lo que hacía falta.
 
 —¿Eso es mucho? —dijo Pedro.
 
-—Una piedra no tiene de dónde sacar calor —dijo Lucía, y bajó el termómetro—. Si estuvo en un auto frío, tiene que estar como el aire, o un poco menos, por la madera mojada. Y está tres grados y medio arriba.
+—Una piedra no tiene de dónde sacar calor —dijo Lucía, y bajó el termómetro—. Si estuvo en un auto frío, tiene que estar como el aire, o un poco menos, por la madera mojada. Y está tres grados y medio más caliente que la baranda.

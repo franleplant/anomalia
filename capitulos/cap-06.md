@@ -1,6 +1,6 @@
 # La loza buena
 
-Tomás bajó la loza buena del aparador y lavó dos tazas que estaban limpias. Las secó con el repasador de los domingos y las puso en la mesa de la cocina, una frente a la otra, cada una en su plato de la guarda de espigas. Detrás de las tazas, en el vidrio, la ladera de enfrente todavía no tenía sol.
+Tomás Yáñez bajó la loza buena del aparador y lavó dos tazas que estaban limpias. Las secó con el repasador de los domingos y las puso en la mesa de la cocina, una frente a la otra, cada una en su plato de la guarda de espigas. Detrás de las tazas, en el vidrio, la ladera de enfrente todavía no tenía sol.
 
 Setenta y tres veces, el primer domingo de mayo, un oficial había bajado por la huella a tomar el té en esa mesa, y ninguna vez había faltado. La loza la había traído su madre de Puerto Montt. Tomás no la sacaba para nadie más.
 
@@ -86,7 +86,7 @@ La radio de Bariloche daba la hora con unos pitidos cortos y uno largo. Tomás l
 
 Doce minutos era lo que la tarde le había sacado en la ventana. Él no los tenía en ninguna parte del cuerpo. Lo puso en hora y lo colgó.
 
-El de pared había sido de su padre, con péndulo y una puertita de vidrio que se abría con una llave chica. Estaba en hora. Abrió la puertita y apoyó la yema del dedo en la aguja larga, y no la movió.
+El del comedor había sido de su padre, con péndulo y una puertita de vidrio que se abría con una llave chica. Estaba en hora. Abrió la puertita y apoyó la yema del dedo en la aguja larga, y no la movió.
 
 Creía que era la muerte, que a los viejos del pueblo les llegaba por cuotas. Capaz que también llevaba la cuenta de los ratos en blanco, uno un martes y otro un domingo, como la libreta del almacén donde su padre fiaba la yerba.
 

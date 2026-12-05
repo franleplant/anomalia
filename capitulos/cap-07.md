@@ -2,7 +2,7 @@
 
 —¿Y el Tito? ¿Cómo anda de la cadera?
 
-Olaciregui llamó a la hora del desayuno. Pedro estaba en la mesa del fondo del comedor del Ñirihuau, con la taza a medio levantar.
+El domingo, Olaciregui llamó a la hora del desayuno. Pedro estaba en la mesa del fondo del comedor del Ñirihuau, el hotel donde paraba en Bariloche, con la taza a medio levantar.
 
 —Mejor. Ya llega solo hasta la cocina, con el andador.
 
@@ -24,7 +24,7 @@ Cruzó la calle entre los autos. Adentro había un muchacho de civil, solo, con 
 
 Pedro estaba en el medio de la calle con la mano levantada. Un auto le tocó bocina, y la bajó.
 
-En el hotel había dado el documento y nada más. Lo habían encontrado igual. Quedaba el teléfono. Lo sacó para apagarlo y lo tuvo un momento en la palma, bajo la lluvia. Para seguir un teléfono hacía falta un juez. Y ese número lo tenían Los Tilos y Rosa. Lo dejó prendido.
+En el hotel había dado el documento y nada más. Lo habían encontrado igual. Quedaba el teléfono. Lo sacó para apagarlo y lo tuvo un momento en la palma, bajo la lluvia. Para seguir un teléfono hacía falta un juez. Y a ese número lo llamaban de Los Tilos si pasaba algo con su padre. Lo dejó prendido.
 
 Volvió a entrar. Desde el viernes 24 había salido cada tarde por la Bustillo a mirar la barrera del Centro desde la banquina de enfrente. El domingo anterior, por mirarla, había faltado a Los Tilos, y así supo que los domingos un solo gendarme hacía la barrera y la ronda. En el mostrador, el conserje levantó la vista del diario.
 
@@ -42,6 +42,8 @@ Pedro la tenía en el bolsillo. Cortó. Con ese mismo teléfono llamó a Lucía.
 
 —A las siete, en la esquina del hotel —dijo ella—. Traiga abrigo. La sala es fría.
 
+Pedro le pidió a la cocina del hotel un termo de café.
+
 * * *
 
 Llegaron a la barrera con la última luz. El gendarme salió de la garita con una tabla y una planilla, y se agachó a la ventanilla de Lucía. Era joven, y el grado se le notaba nuevo. Pedro se lo leyó en el uniforme antes que la cara.
@@ -56,7 +58,7 @@ Llegaron a la barrera con la última luz. El gendarme salió de la garita con un
 
 —¿Un domingo?
 
-—La bomba volvió el sábado. Si espero al lunes, pierdo una semana.
+—La bomba volvió el sábado. El lunes es tarde.
 
 El gendarme anotó a Pedro con el documento, puso a Lucía de anfitriona y dejó en blanco el egreso. Levantó la barrera.
 
@@ -92,11 +94,7 @@ Pedro abrió la derecha sobre la rodilla. Donde se había raspado en la escalera
 
 —Cerró.
 
-—Cicatriza mejor de lo que miente. La de *La Sonda* es su hija.
-
-—Sí.
-
-—¿Lo de los portales del jueves lo sacó ella?
+—Cicatriza mejor de lo que miente. ¿Lo de los portales del jueves lo sacó su hija?
 
 —Mi hija cree que estoy en Bahía Blanca. —Pedro cerró la mano.
 
@@ -138,11 +136,11 @@ Pedro esperó con ella lo que dura un relevo. Aparecieron curvas en la pantalla.
 
 —¿Es lo mismo?
 
-—La de su padre y la de la caja del mío. Y la astilla no la corté yo.
+—La de su padre y la de la caja del mío. Una proporción entre los dos isótopos del iridio que no da ninguna roca de la Tierra. Y la astilla no la corté yo.
 
 Anotó en el margen y buscó una foto en el teléfono. Pedro vio una hoja escrita a máquina, vieja, con números de asiento a la izquierda.
 
-—En el 53 la midieron con la mano —dijo ella.
+—En el 53 alguien la tocó y anotó que estaba tibia, nada más —dijo ella—. Quiero saber qué pasa cuando la tiene en la mano alguien que mide.
 
 Abrió el equipo y sacó la placa. Con la pinza levantó la astilla y la dejó sobre el pañuelo, al lado del termo. Se sacó el guante de la mano derecha.
 
@@ -152,7 +150,7 @@ Abrió el equipo y sacó la placa. Con la pinza levantó la astilla y la dejó s
 
 —Usted dijo «ni la suya ni la mía».
 
-—Y que usted mira. —Anotó la hora en el margen.
+—Y que usted mira. —Miró el cronómetro y anotó la hora en el margen.
 
 Pedro dio medio paso. A él, en la cocina de Melipal, le había costado un minuto. Se quedó donde estaba.
 
@@ -212,7 +210,7 @@ El gendarme se paró y dio un paso hacia ella, con la linterna en la mano. Pedro
 
 —Pasamos.
 
-Pedro cerró la puerta detrás de él y volvió a la pared. Lucía parpadeó. Sacó el cronómetro de su padre, lo comparó con el margen y dijo:
+Pedro cerró la puerta detrás de él y volvió a la pared. Lucía parpadeó. Sacó el cronómetro, lo comparó con el margen y dijo:
 
 —Dos horas y cuarenta y siete minutos.
 
@@ -222,7 +220,7 @@ Ella escribió debajo de la hora. Pedro alcanzó a leer la letra chica de ella: 
 
 —En el 53 esta piedra se llamaba H-9 y estaba tibia. Ahora no.
 
-—¿Adónde se fue? —Pedro no le preguntó qué era H-9. Prendió la lámpara.
+—¿Y usted adónde se fue? —Pedro no le preguntó qué era H-9. Prendió la lámpara.
 
 Lucía tardó. Tenía la mano derecha abierta sobre el cuaderno.
 
@@ -272,7 +270,7 @@ Entró a la sala. Pedro no pasó de la puerta. El de la gerencia dejó la carpet
 
 Pedro no alcanzó a contestar. Por el pasillo venía un hombre de campera roja, derecho a la sala. El de la gerencia salió a la puerta antes de que llegara.
 
-—Vos no podés entrar. Ya sabés.
+—Gastón, vos no podés entrar. Ya sabés.
 
 El de la campera roja buscó a Lucía con los ojos. Ella miraba la faja, y él se fue por donde había venido.
 

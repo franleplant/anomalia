@@ -1,0 +1,7 @@
+- BLOQUEANTE · «Nadia me llamó desde el retén. Ismael quiere hablar conmigo. Le dije que mañana.» · El ítem 6 pone a Nadia en Muelle de Piedra el domingo. La cronología la sitúa todavía en Córdoba ese día y en cap-31 llega de allí en el micro de la noche del lunes al martes. · Hacer que Nadia llame desde Córdoba y le pase a Lucía el recado de Ismael, que sigue en el retén.
+- AJUSTA · «Pedro dejó el portón y siguió por la ruta hasta lo del vecino, del lado de Tomás, enfrente de la ladera.» · En cap-23 el portón está a mitad de la huella. *Siguió por la ruta* omite el regreso a la 231, y *del lado de Tomás* deja implícito que la referencia es el muelle. · Cambiar por *Pedro volvió a la ruta y siguió hasta lo del vecino, en la orilla del muelle de Tomás, enfrente de la ladera*.
+- AJUSTA · «La popa quedaba sobre el agua oscura, colgada del ancla, y se movía.» · El corte del amarre en el ítem 7 deja *del ancla* sin presentación. Ese punto de sujeción vuelve a importar cuando se levanta el viento en cap-32. · Cambiar *colgada del ancla* por *sujeta por un ancla*.
+- AJUSTA · «El miércoles a la noche lo hundimos. Si no se puede, lo cerramos con lo que haya adentro.» · Falta aplicar el ítem 13. Los dos *lo* seguidos hacen que el casco parezca también lo que van a cerrar. · Cambiar la segunda oración por *Si no se puede, cerramos la galería con lo que haya adentro*.
+
+BLOQUEANTES: 1
+AJUSTA: 3

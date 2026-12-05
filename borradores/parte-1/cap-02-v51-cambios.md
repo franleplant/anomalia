@@ -35,3 +35,10 @@ Fuente: `informes/refinado/plan-parte-1.md`, `## cap-02`. Palabras: 2750 → 273
    - La última línea no se tocó.
 
 Todos los ítems aplicados. Nada más cambió.
+
+## Arreglos de verificación
+
+1. AJUSTA, la foto a la vista. «Lo dejó atado. Debajo estaba la foto de su madre» → «Lo dejó atado. Lo apoyó en el piso, y debajo quedó a la vista la foto de su madre». APLICADO (la foto queda descubierta en la lata y Malena la reconoce desde la puerta; el ancla de P-063, «entre ellos el lomo de un manual. Lo dejó atado.», queda intacta).
+2. AJUSTA, *levantar* repetido. «Levantó el teléfono del piso y alumbró la cerradura del patio.» → «Recogió el teléfono del piso y alumbró la cerradura del patio.» APLICADO.
+
+Salteados: ninguno.
