@@ -1,0 +1,21 @@
+# cap-37 v48: cambios
+
+## Vuelta 5
+
+Plan: `informes/refinado/plan-v6.md`, sección cap-37 (G1, G2). Modo 3, sin juez. Base: v47 (= `capitulos/cap-37.md`).
+
+1. **La unidad y el margen (G1).** «—Sola son setenta y siete días, y me mata. —Lucía dio vuelta la resolución y escribió en el dorso—. En la cámara vi una noche de papá y un muerto: cinco horas, con el casco despierto. Dormido, como está ahora, veinte. Lo que pido son las primeras noches de papá, la comisión y la chica entera: noventa y dos veces eso. Es el techo. Si lo miran, baja.» → «Lucía dio vuelta la resolución y escribió en el dorso. —En la cámara vi una noche de papá y la última del alemán que se murió ahí, y paré una gota: cinco horas, con el casco despierto. Cuento cinco por cada noche que se ve, y me sobra. Lo que pido son unas noventa noches: las primeras de papá, un mes de cuaderno; la tarde de la comisión; y la chica entera, que en el protocolo está meses: le pongo dos. Sola, semanas. Dormido del todo, como puede estar ahora, hasta cuatro veces eso: el cuatro que me dio la cámara. Me mata.»
+   - Ajuste: el plan decía «la última de Brandt». En `capitulos/` nadie identifica al muerto de la cámara (cap-22, «el recostado»; cap-23, «el alemán recostado») con Brandt, que solo aparece en cap-26 como el marinero que repite lo que dijo Vogel. Ponerle el nombre acá sería una identificación nueva sin ancla (notas de Fran: «nada aparece de la nada»). Quedó «el alemán que se murió ahí», que es lo que el lector vio. Si el arquitecto quiere el nombre, hace falta sembrarlo antes.
+2. **La cadena, con rango (G1).** «…a mí me tocan once días, y a cada uno de ellos de seis a diez horas. Si al foco le sigue tocando la séptima parte, digo; los otros sesenta y seis días se los reparten ellos. Espero menos.» → «…a mí me tocan de tres a once días, y a cada uno de ellos, horas. Cuanto más lo miren antes, más cerca de tres.»
+3. **El trato de Nadia (G2).** «Empezó una lista: veinte voluntarios, sonda, pañales de adulto. —Yo afuera de la cadena, con el suero, los once días.» → «Empezó una lista: veinte voluntarios, sonda, pañales de adulto, una ambulancia en la vereda. —Yo afuera de la cadena, con el suero. Acá nos dan una noche: a la mañana, el que siga ido va al hospital, con sonda, y yo con él, aunque sean los once.» Sigue «Y el que tiembla no entra.» sin cambios.
+4. **Qué mide el kilo (G1).** «Si ya despertó, tiene que dar menos.» → «Si ya despertó, tiene que dar menos. No mide lo que voy a pedir: mide cuánto despertó.»
+
+**Aritmética verificada.** Noches: un mes de Raúl (~30) + la tarde de la comisión (1) + dos meses de Hanna (~60) = ~91, «unas noventa». × 5 h = ~450 h ≈ 19 días: «sola, semanas». Dormido del todo, × 4 = ~1800 h ≈ 75 días. La séptima parte en la cadena: 450/7 ≈ 64 h ≈ 2,7 días y 1800/7 ≈ 257 h ≈ 10,7 días: «de tres a once días». El resto (6/7) entre 179: de unas 2 a unas 9 h cada uno: «horas». Resultado de cap-38 (10 días 11 h) y del epígrafe (6 a 10 h): dentro del margen, cerca del techo. Prueba del kilo: 25 min con la astilla, la décima parte dormido = 2 min 30 s (coincide con cap-33, «todo cobra la décima parte»); «Uno cuarenta» queda por debajo. «Aunque sean los once» de Nadia toma el techo que Lucía acaba de dar.
+
+**Intacto (no tocar del plan):** «¿Inmóvil cuántos días?…», «En Capilla éramos veinticuatro», «Si pasa de dos y medio, volvemos el sábado que viene.», «Uno cuarenta», «El reparto entre ciento ochenta no lo midió nadie.», la cita de la jueza («fuera de la Anomalía, se duerme»), el ancla de P-520, el pedido en voz alta junto al casco. `consulta.py siembras-version cap-37 48`: 0 perdidas.
+
+**Para continuidad:** actualizar las citas de progreso y pago de P-029 y P-515 (sale la del techo de 77 días) y la nota de recierre de cap-37 en `ledger.md` (línea 41: «Las veinte horas de la cámara… noventa y dos veces… techo de 77 días» ya no vale). 
+
+**Cifras viejas en otros archivos (grep):** en `capitulos/` solo quedan en `capitulos/cap-37.md` (el texto que esta versión reemplaza al cerrarse) y en `manuscrito/anomalia.md` (se recompila). Las «veinte horas» de `capitulos/cap-29.md` son otra cuenta (Capilla extrapolada al Brazo, ancla de P-515) y quedan. Ningún otro capítulo tiene «setenta y siete», «77 días», «noventa y dos» ni «sesenta y seis».
+
+Palabras: 4600 → 4658.

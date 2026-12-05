@@ -158,11 +158,11 @@ El teléfono de Malena estaba en el medio de la mesa, en altavoz, con Pedro del 
 
 —¿Inmóvil cuántos días? —dijo Nadia—. Al tercero ya no alcanza con suero.
 
-—Sola son setenta y siete días, y me mata. —Lucía dio vuelta la resolución y escribió en el dorso—. En la cámara vi una noche de papá y un muerto: cinco horas, con el casco despierto. Dormido, como está ahora, veinte. Lo que pido son las primeras noches de papá, la comisión y la chica entera: noventa y dos veces eso. Es el techo. Si lo miran, baja.
+Lucía dio vuelta la resolución y escribió en el dorso. —En la cámara vi una noche de papá y la última del alemán que se murió ahí, y paré una gota: cinco horas, con el casco despierto. Cuento cinco por cada noche que se ve, y me sobra. Lo que pido son unas noventa noches: las primeras de papá, un mes de cuaderno; la tarde de la comisión; y la chica entera, que en el protocolo está meses: le pongo dos. Sola, semanas. Dormido del todo, como puede estar ahora, hasta cuatro veces eso: el cuatro que me dio la cámara. Me mata.
 
 —En Capilla éramos veinticuatro —dijo Nadia.
 
-—Y Ismael, que era el foco, pagó más o menos la séptima parte. Si con ciento ochenta se sostiene, a mí me tocan once días, y a cada uno de ellos de seis a diez horas. Si al foco le sigue tocando la séptima parte, digo; los otros sesenta y seis días se los reparten ellos. Espero menos.
+—Y Ismael, que era el foco, pagó más o menos la séptima parte. Si con ciento ochenta se sostiene, a mí me tocan de tres a once días, y a cada uno de ellos, horas. Cuanto más lo miren antes, más cerca de tres.
 
 —¿Ciento ochenta de dónde?
 
@@ -172,7 +172,7 @@ El teléfono de Malena estaba en el medio de la mesa, en altavoz, con Pedro del 
 
 —Que vea a quién mueve. Por eso de frente, con la puerta abierta y la prensa afuera.
 
-Nadia agarró la resolución, leyó la cuenta del dorso y sacó de la mochila una hoja en blanco. Empezó una lista: veinte voluntarios, sonda, pañales de adulto. —Yo afuera de la cadena, con el suero, los once días. Y el que tiembla no entra. Y nadie lo toca hasta que los que lo miran vuelvan en menos de un minuto.
+Nadia agarró la resolución, leyó la cuenta del dorso y sacó de la mochila una hoja en blanco. Empezó una lista: veinte voluntarios, sonda, pañales de adulto, una ambulancia en la vereda. —Yo afuera de la cadena, con el suero. Acá nos dan una noche: a la mañana, el que siga ido va al hospital, con sonda, y yo con él, aunque sean los once. Y el que tiembla no entra. Y nadie lo toca hasta que los que lo miran vuelvan en menos de un minuto.
 
 —Doscientos platos —dijo Facundo—. Cocino en la vereda. Que sea público.
 
@@ -266,7 +266,7 @@ La primera hora volvían tarde y de a muchos. Algunos volvían, miraban otra vez
 
 —Y antes de la cadena, algo que ya mediste —dijo Nadia, agachada del otro lado.
 
-—El kilo de yerba, un minuto, la mano en el casco. En mayo, con la astilla, me costó veinticinco minutos. El casco es mucho más grande y frena más barato: dormido, calculo la décima parte, dos minutos y medio. Si ya despertó, tiene que dar menos.
+—El kilo de yerba, un minuto, la mano en el casco. En mayo, con la astilla, me costó veinticinco minutos. El casco es mucho más grande y frena más barato: dormido, calculo la décima parte, dos minutos y medio. Si ya despertó, tiene que dar menos. No mide lo que voy a pedir: mide cuánto despertó.
 
 —Si pasa de dos y medio, volvemos el sábado que viene.
 

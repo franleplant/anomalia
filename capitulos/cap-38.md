@@ -58,7 +58,9 @@ La jueza le dictó al secretario que incorporaba el cuaderno a la causa, y la pi
 
 Pedro siguió en el marco.
 
-—A ella llévenla al hospital —dijo la jueza—. Ahora.
+—La ambulancia está en el portón —dijo Nadia—. Ella y los que sigan idos, al hospital, como quedamos.
+
+—Llévenla —dijo la jueza—. Ahora.
 
 * * *
 
