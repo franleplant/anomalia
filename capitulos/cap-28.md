@@ -26,7 +26,7 @@ Le contó lo que Javier había firmado en 1945, a los dieciocho, sin leerlo: un 
 
 Le estiró el teléfono con el audio de Tomás. Ella lo oyó entero y se lo devolvió.
 
-—Ese no está escrito —dijo—. El que está escrito es el del Brazo. La orden de clausura me la dieron el martes para escanear. Dice que, si el objeto queda a la vista de alguien de afuera, se aplica el procedimiento de 1953: tres cargas explosivas en la galería. Qué queda abajo no lo dice. Eso lo decide el que la ejecuta, y no voy a ser yo.
+—Ese no está escrito —dijo—. El que está escrito es el del Brazo. La orden de clausura me la dieron el martes para escanear. Dice que, si no pueden ocultar el objeto a los de afuera, se aplica el procedimiento de 1953: tres cargas explosivas en la galería. Qué queda abajo no lo dice. Eso lo decide el que la ejecuta, y no voy a ser yo.
 
 Pedro le mostró la foto del croquis que había sacado en junio. En la pantalla se adivinaban el túnel en la ladera, la cámara a la altura del lago y la playa al pie; el resto era una mancha.
 
@@ -120,7 +120,7 @@ Rosa entró con la bandeja y dijo algo en guaraní, para ella sola, mirando a la
 
 —Le leo, nada más.
 
-Pedro desdobló la hoja. Era la traducción a mano que Lucía le había dejado: la entrada que el navegante escribió en el bote antes del desembarco de 1945, la del muchacho del farol que esperaba metido en el agua. Se paró al lado de la silla y leyó en castellano, frase por frase, con un silencio entre una y otra para que el viejo llegara.
+Pedro desdobló la hoja. Era la traducción a mano que Lucía le había dejado: la entrada que el navegante escribió en el bote antes de bajar él mismo, la del muchacho del farol que esperaba metido en el agua. Se paró al lado de la silla y leyó en castellano, frase por frase, con un silencio entre una y otra para que el viejo llegara.
 
 La leyó dos veces y empezó una tercera. El caldo se enfrió en el plato sin que Javier lo tocara, y la tarde se fue en eso.
 

@@ -10,7 +10,7 @@ Ismael acepta llevar testigos en los bordes de la chapa, con el centro libre, pa
 
 Gastón instala la estación magnética, con registro de campo magnético por segundo. Tres linternas seguidas indicarán al vecino que llame a la comisaría y a Prefectura. Tomás convence a Lucía de que le confíe el cruce.
 
-De noche, Dekker traduce las notas de Richter, vincula Z con Pfister y fecha el cese de los efectos el 28 de agosto de 1952. Lucía explica que Z aquieta lo que uno tiene presente por la vista, el oído o el tacto. Supone que eran el viejo y el muchacho. Habrían ocultado el cajón bajo el muelle hasta el cruce de noviembre en la lancha de Anselmo. El sondeo y las cotas apuntan a la playa. Medina señala la posible caída del casco. Lucía raya la franja y apuesta a que Olaciregui se contenga ante testigos y una cámara.
+De noche, Dekker traduce las notas de Richter, vincula Z con Pfister y fecha el cese de los efectos el 28 de agosto de 1952. Lucía explica que Z aquieta lo que uno tiene presente por la vista, el oído o el tacto. Supone que eran el viejo y el muchacho. Habrían ocultado el cajón bajo el muelle hasta el cruce de noviembre en la lancha de Anselmo. El sondeo y las cotas apuntan a la playa. Medina señala la posible caída del casco. Lucía raya la franja bajo la ladera. Dice que usarán las cargas si no logran hundir el casco y apuesta a que Olaciregui se contenga ante testigos y una cámara.
 
 Pedro anuncia que Gendarmería baja el jueves al alba. Malena graba su promesa de no tocar el casco. A solas, Lucía le explica qué señalan las velas. Pedro dice que Olaciregui le dio el sobre que llevó a Kreimer en 1997. Lucía lo enlaza con el Ernesto de la llamada de Kreimer.
 
@@ -21,4 +21,4 @@ Pedro anuncia que Gendarmería baja el jueves al alba. Malena graba su promesa d
 - Mantas en filas de doce, pulgar lejos del botón, suero contra la panza.
 - Cartón «DESCENSO», túnica al viento, sopa de sobre, mate en la nieve.
 - La Chola en la ventana, humo azul, bujía contra la luz.
-- Letra deshecha en cuadrados, planilla contra pantalla, grafito brillante, teléfono de cara al padre.
+- Letra deshecha en cuadrados, grafito brillante, teléfono de cara al padre.

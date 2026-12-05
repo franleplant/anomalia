@@ -10,7 +10,7 @@
 | H-02 La bitácora | En dormancia declarada, de cap-29 a cap-35 | 3 |
 | H-03 El topo | Lucía asocia el nombre de Olaciregui con el número que Kreimer marcó de memoria en Dina Huapi | 0 (tenue) |
 | H-04 La galería y Tomás | Tomás, de alta hace ocho días, prueba el motor y ofrece llevarlos en la lancha del vecino. Defiende su conocimiento de la costa y Lucía le confía el cruce | 0 |
-| H-05 La Custodia y la extracción | La teniente trae el plan de la barcaza, la rampa, las eslingas y el croquis sellado con las cargas. Lucía delimita la caída del casco y apuesta a la presencia de Olaciregui abajo ante testigos y una cámara. La orden de contingencia queda a cargo del jefe en el lugar | 0 |
+| H-05 La Custodia y la extracción | La teniente trae el plan de la barcaza, la rampa, las eslingas y el croquis sellado con las cargas. Lucía delimita la caída del casco y apuesta a la presencia de Olaciregui abajo ante testigos y una cámara. Si no pueden hundir el casco, la orden de volar la galería queda a cargo del jefe en el lugar | 0 |
 | H-06 Wade Meridian | La pregunta de Caroline por las boyas y la sonda del domingo cobran sentido con las cotas de Dekker. Los vehículos de fondo alcanzan la profundidad frente a la playa. El fondo bajo las boyas queda fuera de su alcance. «¿playa?» queda como hipótesis. PF-05 se desarma para Dekker | 0 |
 | H-07 El Umbral | Ismael acepta ir como testigo. Funes anuncia una huella a la 231 y se va con dos camionetas. Lucía habla en el primer colectivo y dos muchachos se bajan. El retén autoriza los colectivos hasta el estacionamiento de la senda, con exclusión de camionetas y armas | 0 |
 | H-08 La cortina de Hitler | Último avance en cap-30 con la publicación de Malena | 1 |
@@ -113,8 +113,8 @@ Las voces de origen están en `biblia/personajes.md`. Las líneas de capítulos 
 - **Gastón** (cap-31) «—Primera vez en veinte años que mido algo con público —dijo Gastón, por la gata—. Y el pronóstico para mañana está quieto como un domingo.» / «—Cada segundo, toda la noche, con la hora. Si mañana se mueve algo en esa playa, queda acá.» Más breve que en su voz de origen. Mantiene el humor y la precisión de la medición.
 - **Tomás** (cap-31) «—¿Y quién le va a decir dónde cae a pique la costa? ¿Usted?» / «—Al tiro». El saber práctico y el habla de origen se sostienen.
 - **El vecino** (cap-31) «Bajó a La Villa después de comer» / «—Yo de acá no me muevo. Tengo el único teléfono de la costa y una gata que no es mía.»
-- **Dekker** (cap-31) «—La bola queda en el aire mientras tengo la mano sobre Z —leyó Dekker.» / «Hasta ahí llegan los vehículos de fondo de la empresa. Debajo de las boyas, no.» Traduce por partes y anota al oír la lectura de Lucía, como en su voz de origen.
-- **Valeria** (cap-31) «—Ahora tiene fecha —dijo.» / «—La orden de la contingencia la da el jefe en el lugar —dijo la teniente—. Por procedimiento.» Conserva el registro de procedimiento.
+- **Dekker** (cap-31) «—La bola de acero queda en el aire mientras tengo la mano apoyada en Z —leyó Dekker.» / «Hasta ahí llegan los vehículos de fondo de la empresa. Debajo de las boyas, no.» Traduce por partes y anota al oír la lectura de Lucía, como en su voz de origen.
+- **Valeria** (cap-31) «—Olaciregui le puso fecha: el miércoles —dijo.» / «—La orden de volar la galería, si el casco no sale, la da el jefe en el lugar —dijo la teniente—. Por procedimiento.» Conserva el registro de procedimiento.
 - **Malena** (cap-31) «—Prometeme que no lo vas a tocar.» / «—En serio, Pedro.» El nombre propio marca el paso al pedido serio.
 - **Pedro** (cap-31) «—Afirmativo.» / «—Alguien tiene que quedarse de guardia —dijo Pedro.» El latiguillo de servicio se oye antes de que Malena le pida que hable en serio.
 - **Jefe del retén** (cap-31). Su condición está en estilo indirecto. El capítulo le reserva la libreta de requisas.
@@ -133,7 +133,7 @@ Las voces de origen están en `biblia/personajes.md`. Las líneas de capítulos 
 | teléfonos | Fijo y señal de linternas. El teléfono de Lucía con las fotos. El de Malena apagado y luego grabando. Uno de los de Medina boca abajo | Objetos de acción |
 | frío | Aislación con cartón, descripción de Nadia y bolsa de suero contra la panza | Se carga |
 
-- **Ahumadero.** Sala de mantas en cuadrados y filas de doce, cartones de trucha, mochila y tensiómetro. Mesa larga cubierta de papeles, planilla contra pantalla, franja de grafito brillante, teléfono sobre el croquis, frasco de lápices.
+- **Ahumadero.** Sala de mantas en cuadrados y filas de doce, cartones de trucha, mochila y tensiómetro. Mesa larga cubierta de papeles, franja de grafito brillante, teléfono sobre el croquis, frasco de lápices.
 - **Retén.** Banquina, cadenas, túnica levantada por el paso del colectivo, cartón «DESCENSO», sopa de sobre, mate tirado a la nieve y libreta de requisas.
 - **Casa del vecino.** La chapa retorcida enfrente, trípode en el patio y consola bajo el alero sobre una batería. La Chola en la ventana, el fijo en la pared, tres chalecos en el armario y la silla vuelta a la ladera. En el galpón, lancha en tablones, bote de remos amarrado, motor en un tacho con humo azul y bujía contra la luz.
 

@@ -16,7 +16,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Zubiría | Zubiría | capitán de corbeta de la Armada (1945), Servicio de Informaciones Navales; «de civil» en 1952 | cap-00 | firma «A. Zubiría, C.C.»; en cap-00, «el capitán Zubiría» una vez y «Zubiría» en la escena 1; en la escena 3 no se lo nombra («de civil») |
 | Vogel | Vogel | SS-Sturmbannführer Ewald Vogel, oficial de seguridad del Prüfgruppe Z (HS-04) | epígrafe de cap-04 («E. Vogel»; en cap-00 sin nombre: «el de civil» y «el del sobretodo» en la escena 1; «El alemán viejo», «el viejo» en la escena 3) | Zubiría lo trata de «señor Vogel». En el memo serial 17 y en la lectura de Malena en cap-27, «E. Vogel» (la inicial es la de Ewald). En cap-99 Lucía lo propone como el chico de la bahía. De los cerca de cuarenta y cinco años del memo de 1947 y los cuatro o cinco que le calculó al chico por la altura desde la que vio la galería obtiene una fecha tentativa hacia 1906 |
 | Brandt | Brandt | Werner Brandt, marinero alemán del U-530, diecinueve años en 1945 (HS-06) | — (en cap-00 sin nombre: «el más flaco», «el muchacho del cigarrillo»; en 1952, «al alemán joven», «el joven», «el muchacho») |  |
-| Dalldorf | Dalldorf | el suboficial navegante del U-530 que entrega el cuaderno | — (en cap-00 sin nombre: «el de la barba», «el de la proa») | en el recibo: «el suboficial navegante del submarino alemán» |
+| Dalldorf | Dalldorf | el suboficial navegante del U-530 que entrega el cuaderno | — (en cap-00 sin nombre: «el de la barba», «el de la proa») | en el recibo: «el suboficial navegante del submarino alemán». Escribe en el bote sobre el muchacho del farol antes de bajar él mismo (cap-26, cap-28) |
 | Montiel | Montiel | marinero conscripto correntino, de Goya, clase 24, compañero de Javier en la caleta | cap-00 | sin nombre de pila |
 | el cabo radiotelegrafista | el cabo radiotelegrafista | marinero del puesto de San Antonio Este | — | sin nombre |
 | Tomás Yáñez | Tomás Yáñez | hijo del lanchero; n. 9/5/1936 | cap-00 | nunca «Barría» (nombre descartado, `biblia/personajes.md`) |
@@ -78,7 +78,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | turbomoleculares | las turbomoleculares | bombas del TOF-SIMS | cap-03 | cap-01 no las nombra (solo «las bombas de apoyo»; recierre de cap-01, beta, 2026-11-24) |
 | bombas de apoyo | las bombas de apoyo | | cap-01 | |
 | precámara | precámara | | cap-01 | sin guion (`lugares.md`) |
-| perfil en profundidad | el perfil (en profundidad) | | cap-01 | |
+| perfil en profundidad | el perfil (en profundidad) | medición de la inclusión a distintas profundidades | cap-01 | |
 | haz de galio | el haz de galio | | — | |
 | portamuestras | portamuestras | | — | invariable; ningún capítulo cerrado lo usa (venía del texto archivado de cap-01; recierre de cap-01, beta, 2026-11-24) |
 | microsievert | microsievert por hora | | cap-01 | en letras en la narración (`hoja-de-estilo.md`) |
@@ -799,7 +799,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la playa del Brazo | la playa del Brazo | la playa bajo la ladera de la galería donde la Custodia apoya la rampa de la barcaza; la misma que «la playa de la galería» | cap-31 | Lucía a Ismael: «en la playa del Brazo» |
 | *Aufhebung der Trägheit* | *Aufhebung der Trägheit*; «Anulación de la inercia» | la palabra de Pfister en su protocolo, con la que la empresa compró el proyecto (PF-05) | cap-31 | en cursiva, con la traducción de Dekker |
 | las notas de Richter | las once hojas (del lote); «las fotos de abril» | el manuscrito alemán del lote Huemul (P-075), traducido por Dekker de las fotos del teléfono de Lucía | cap-31 | en la v25, en alemán y en cursiva, con la traducción de Dekker: *Die Kugel*, *Bleibt in der Luft*, *Solange*… (cortado por Lucía), *Z hat nie etwas gestoßen*, *Seit dem Achtundzwanzigsten*; del protocolo de Pfister, *Objekt Z* y *Aufhebung der Trägheit*; el resto en castellano («La bola de acero queda en el aire mientras tengo la mano apoyada en Z»; «de noche, en el muelle, dos hombres con el aparejo») |
-| la franja (bajo la ladera) | la franja | la franja de playa bajo la ladera que Lucía raya a lápiz en el croquis: «Ahí no se sienta nadie.» (P-503) | cap-31 | distinta de «la franja clara» de la ladera (cap-30) |
+| la franja (bajo la ladera) | la franja | la franja de playa bajo la ladera que Lucía raya a lápiz en el croquis: «Ahí no se sienta nadie.» (P-503). Las cargas quedan para el caso en que no puedan hundir el casco | cap-31 | distinta de «la franja clara» de la ladera (cap-30) |
 | «DESCENSO» | «DESCENSO» | lo que una peregrina escribe en un cartón contra el vidrio del colectivo | cap-31 | mayúsculas; el Descenso del Umbral |
 | *Objekt Z* | *Objekt Z* | el nombre del objeto en el protocolo de Pfister (Silesia); Dekker lo une con la Z de Richter (P-178) | cap-31 | en cursiva; Z sola, en redonda y mayúscula, como «material Z» |
 | la fosa (del Brazo) | la fosa; «sobre lo hondo» | lo hondo del Brazo, donde están las boyas de la Custodia: «Más afuera, sobre la fosa, estaban las boyas naranjas de la Custodia.» (cap-30); en cap-31, Lucía dice «Caroline le preguntó por las boyas de la Custodia» | cap-30 | minúscula |
