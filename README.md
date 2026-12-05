@@ -1,6 +1,6 @@
 # Anomalía
 
-**A novel of about 107,000 words, written end to end by a pipeline of AI agents in 34 days.** The novel itself is written in Rioplatense Spanish; this README is in English. The repo holds the finished book and everything that made it: the bible, the chapter cards, the 1,453 drafts, the reports from every round of criticism, and the tools.
+**A novel of about 106,000 words, written end to end by a pipeline of AI agents in 34 days.** The novel itself is written in Rioplatense Spanish; this README is in English. The repo holds the finished book and everything that made it: the bible, the chapter cards, the 1,453 drafts, the reports from every round of criticism, and the tools.
 
 > One person, Fran, set the rules, read samples and gave notes, but wrote no prose. Everything else was done by agents, and every number below says how it was measured.
 
@@ -14,17 +14,17 @@ Bariloche, autumn 2026. Lucía Etchart, a physicist at the Centro Atómico, is c
 
 | | |
 |---|---|
-| **Book** | 38 chapters (prologue, 5 Parts, epilogue) · **102,421 words** of chapters · **108,004** with epigraphs, table of contents, author's note and list of characters |
+| **Book** | 38 chapters (prologue, 5 Parts, epilogue) · **100,822 words** of chapters · **106,405** with epigraphs, table of contents, author's note and list of characters |
 | **Calendar** | first commit Nov 1, 2026 21:08 → last Dec 5, 2026 19:02 (**34 days**), with activity on **18** of them |
 | **Total tokens** | **≈9.4 billion** across Claude and Codex; 92% are cache reads |
 | **Claude tokens** | **≈8.5 billion** (Opus 5.5: 7,080 M · Haiku 5.5: 1,446 M · Sonnet 5.5: 20 M); **92%** are cache reads |
 | **Codex tokens** | **≈0.83 billion** in 783 sessions (from Nov 30); **92%** is cached input |
 | **Output tokens** (what the models wrote) | **≈98 million** (Claude 92 M + Codex 6 M) |
 | **Agents** | **≈10,400** Claude subagent runs · **≈81,000** API responses · **≈96,000** tool calls |
-| **Drafts** | **1,453** chapter versions in the repo (**4.39 million words**, about 43 times the book) · up to 55 versions of a single chapter |
+| **Drafts** | **1,488** chapter versions in the repo (**4.49 million words**, about 45 times the book) · up to 55 versions of a single chapter |
 | **Hours** | **≈166 h** of machine activity · **≈290 agent-hours** counting parallel agents · **91 messages** written by Fran |
 | **Cost at list price** | **≈US$5,500** for the Claude part alone (rough estimate, see below). Codex is not priced |
-| **Commits** | **780**, plus 9 tags `manuscrito-v1` … `manuscrito-v9` |
+| **Commits** | **780**, plus 11 tags `manuscrito-v1` … `manuscrito-v11` |
 
 ---
 
@@ -44,7 +44,7 @@ flowchart TD
     BE --> PB[6 · Post-beta]
     PB --> G[7 · Gamma<br/>polish, manuscrito-v1]
     G --> R[December refinement<br/>coherence · flow · clarity<br/>Codex rereads: GRAVES 6→4→3→2→0]
-    R --> M[(manuscrito/anomalia.md<br/>manuscrito-v9)]
+    R --> M[(manuscrito/anomalia.md<br/>manuscrito-v11)]
 
     subgraph Chapter["Each chapter, in the draft and the beta"]
       direction LR
@@ -77,13 +77,13 @@ Dates taken from the commit that created each phase report (`informes/fase-*.md`
 | 6 | Post-beta | post-beta plan applied | Dec 2 03:17 |
 | 7 | Gamma | polish, compile, `manuscrito-v1` | Dec 2 04:44 |
 | — | Dec 2 cuts | thriller reader, codas, Part Four plateau (`manuscrito-v2` to `v4`) | Dec 2 18:26 |
-| — | Dec 5 refinement | 7 passes (below), `manuscrito-v5` to `v9` | Dec 5 19:02 |
+| — | Dec 5 refinement | 9 passes (below), `manuscrito-v5` to `v11` | Dec 5 |
 
 Part One was written **three times** and Part Two **twice**: the Part evaluations and Fran's notes sent the chapter cards back to be redone and the prose rewritten from scratch (the entries are in `decisiones.md`; the discarded text was archived outside the repo).
 
 ### The December refinement
 
-Fran read `manuscrito-v4` and asked for less lab procedure, more internal coherence within each chapter, and for everything to be understandable. That led to seven passes over the 38 chapters ([`informes/refinado/informe-para-fran.md`](informes/refinado/informe-para-fran.md)):
+Fran read `manuscrito-v4` and asked for less lab procedure, more internal coherence within each chapter, and for everything to be understandable. That led to nine passes over the 38 chapters ([`informes/refinado/informe-para-fran.md`](informes/refinado/informe-para-fran.md)):
 
 | Pass | What | Result |
 |---|---|---|
@@ -92,6 +92,7 @@ Fran read `manuscrito-v4` and asked for less lab procedure, more internal cohere
 | 3 | Clarity: a "first-time" Codex reader marks where they get lost | 81 clarity blockers marked and addressed |
 | 4–6 | Codex rereads of the whole book and targeted fixes | **GRAVES: 6 → 4 → 3 → 2 → 0** |
 | 7 | Polish of the minor issues | 9 chapters |
+| 8–9 | **Scissors**: two whole-book Claude 1M readings (thriller reader 8/10 PASS; literary reader FLOW 8, PACE 7) found the clarity pass had over-glossed the last third; cuts of reminders, narrator analysis and arithmetic in prose | 24 + 11 chapters; PACE **7 → 8** |
 
 The GRAVES (serious issues) counts come from the `GRAVES: N` line of each `informes/refinado/libro-entero*.md`.
 
@@ -188,26 +189,26 @@ Split by date (Buenos Aires time); the stages overlap a little at the edges.
 
 | | Words |
 |---|---:|
-| Final book, chapters only | 102,421 |
-| Final compiled book (`wc -w manuscrito/anomalia.md`) | 108,004 |
-| All chapter versions in `borradores/` (1,453 files) | 4,388,209 |
+| Final book, chapters only | 100,822 |
+| Final compiled book (`wc -w manuscrito/anomalia.md`) | 106,405 |
+| All chapter versions in `borradores/` (1,488 files) | 4,489,518 |
 | Versions archived outside the repo (rewrites of Parts One and Two and others; 402 files) | ≈1,790,000 |
 | Background research (`investigacion/`, 12 files) | 102,702 |
 | Per-chapter dossiers (`dossiers/`, 40 files) | 160,755 |
 | Bible and decisions (`biblia/*.md` + `decisiones.md`) | 501,351 |
 
-By Part (chapters only, `manuscrito-v9`):
+By Part (chapters only, `manuscrito-v11`):
 
 | Part | Chapters | Words |
 |---|---:|---:|
 | Prologue | 1 | 4,135 |
-| Part One | 7 | 16,998 |
-| Part Two | 8 | 15,345 |
-| Part Three | 8 | 22,596 |
-| Part Four | 7 | 19,119 |
-| Part Five | 6 | 22,094 |
-| Epilogue | 1 | 2,134 |
-| **Total** | **38** | **102,421** |
+| Part One | 7 | 16,951 |
+| Part Two | 8 | 15,212 |
+| Part Three | 8 | 22,321 |
+| Part Four | 7 | 18,554 |
+| Part Five | 6 | 21,645 |
+| Epilogue | 1 | 2,004 |
+| **Total** | **38** | **100,822** |
 
 The original plan was 200,000 words. It ended up at half because every pass cut so the book would move forward, which was the priority Fran kept repeating in their notes. Each chapter went through an average of **37 versions** inside the repo (minimum 21, maximum 55 in cap-02).
 
@@ -264,7 +265,7 @@ There is an audiobook of about **12 hours**, generated locally on a Mac with **Q
 
 The book is in **[`manuscrito/anomalia.md`](manuscrito/anomalia.md)**: a single plain-text file with table of contents, prologue, five Parts with their epigraphs, epilogue, author's note (what is documented, what is legend and what is invention) and list of characters. It is the version at tag `manuscrito-v9`.
 
-To see how it changed: `git diff manuscrito-v4 manuscrito-v9 -- manuscrito/anomalia.md`, or a chapter's drafts in `borradores/<parte>/cap-NN-vX.md` along with their notes, judgments and corrections.
+To see how it changed: `git diff manuscrito-v4 manuscrito-v11 -- manuscrito/anomalia.md`, or a chapter's drafts in `borradores/<parte>/cap-NN-vX.md` along with their notes, judgments and corrections.
 
 ## Repo map
 
