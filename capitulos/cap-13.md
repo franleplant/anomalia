@@ -10,7 +10,7 @@ Pedro la vio por encima del hombro de Lucía, con la manguera del surtidor todav
 
 Lucía apagó la pantalla y pagó con la izquierda. La derecha la traía cerrada desde el domingo, y para agarrar el vuelto la abrió: una llave, con un cartoncito escrito a mano que decía «Garaje».
 
-El domingo, en Bahía Blanca, Pedro había parado frente a la terminal: esa noche salía un micro a Bariloche, y la madre de Lucía, que la había llamado, estaba sola. Lucía miró los andenes.
+El domingo, en Bahía Blanca, Pedro había parado frente a la terminal: la madre de Lucía estaba sola en Bariloche. Lucía miró los andenes.
 
 —Tiene vecina. La caleta no tiene a nadie.
 

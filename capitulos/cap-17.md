@@ -184,7 +184,7 @@ Se levantó y fue a buscar a su hermana. Lucía dio vuelta la hoja.
 
 Sumó las filas con los dedos entumecidos: unas diecinueve horas entre todos, y tres de esas eran de Ismael. Los que habían estado al lado de Ismael en la ronda, Julián y la mujer del gorro rojo, habían tardado más que los de lejos. Escribió abajo de la suma: «I.: 3 h de ~19. ¿1/6? ¿1/7?».
 
-La ronda entera se había repartido el costo de un solo pedido. Si Ismael hubiera subido solo, pidiendo lo mismo, todo eso era de él. Ella quería pedir una noche de noviembre de 1997, de las que su padre había anotado en el papel del cronómetro y que ella había tomado por ausencias: ver a su padre entrar al Centro y saber si estaba sobrio. Si con la astilla su pedido costaba algo parecido, sola eso podía costarle lo de toda la ronda junta, casi un día. En una ronda, unas horas.
+La ronda entera se había repartido el costo de un solo pedido. Si Ismael hubiera subido solo, pidiendo lo mismo, todo eso era de él. Ella quería pedir una noche de noviembre de 1997, de las que su padre había anotado en el papel del cronómetro y que ella había tomado por ausencias: ver a su padre entrar al Centro y saber si estaba sobrio. Si con la astilla su pedido costaba algo parecido, sola podía costarle casi un día. En una ronda, unas horas.
 
 Se levantó con la manta de Nadia sobre los hombros y fue hasta Ismael. Funes estaba a su lado.
 

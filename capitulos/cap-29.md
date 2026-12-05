@@ -14,7 +14,7 @@ Primero dudó del cronómetro. La repetición la dejó para la tarde.
 
 La fila de mayo era de la cabaña, pero el kilo, el minuto y la ciudad eran los mismos, y la astilla ahora le cobraba menos. En el margen escribió: «cobra menos cuanto más se la usa».
 
-El renglón de la galería decía «2 h / 5 h. ¿÷10? ¿menos despierto?». Había dividido por diez las veinte horas que la ronda de Capilla habría costado en el Brazo, y el núcleo, menos despierto, dividía menos. Tachó el diez y no puso otro número. A la columna de la derecha le puso título con birome: «Cuánto aguanta una mano».
+El renglón de la galería decía «2 h / 5 h. ¿÷10? ¿menos despierto?». Tachó el diez y no puso otro número. A la columna de la derecha le puso título con birome: «Cuánto aguanta una mano».
 
 De la carpeta gris sacó el sobre de S-114, la roca con la inclusión de iridio. La letra de su padre estaba ahí, a lápiz: «11/97. Ir: 0,62? no cierra. R. E.». Debajo, con el mismo lápiz, escribió: «7/26. 0,62: inclusión + roca de alrededor. Inclusión sola: 0,731. Cierra. L. E.».
 
@@ -48,11 +48,11 @@ Pedro se secó las manos antes que la cara y se sentó con el sobre en las rodil
 
 —Una jueza federal con Gendarmería en la puerta —dijo Pedro—. Alcanza.
 
-Lucía escribió al pie de la hoja: «J 23, 10.00». —¿Dónde está su teniente?
+Lucía escribió al pie de la hoja: «J 23, 10.00».
+
+—¿Dónde está su teniente?
 
 —En lo de Gastón, con su inglés. Vinimos en el mismo avión. El *pendrive* lo tiene ella; lo demás quedó en el juzgado. Hoy la relevaron.
-
-Tomás estaba en lo del vecino del bote desde el alta del lunes, y Pedro le iba a pasar el número del teléfono nuevo.
 
 Pedro abrió el sobre, seco por dentro. Era la copia que le habían dado en el juzgado, con el sello del juzgado y el folio del expediente en el ángulo; debajo seguía el sello de la copia autenticada de este año.
 
