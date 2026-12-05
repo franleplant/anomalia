@@ -10,7 +10,7 @@ Era Owen Dekker, el físico de Caroline Pfister que en Capilla había dejado de 
 
 —Desde la noche. No quise golpear con la casa dormida —dijo. Tenía la nariz roja y los labios partidos, y antes de cada frase se le veía buscar la palabra.
 
-—Lo traje entero —dijo él, y le mostró el lomo de la carpeta—. El protocolo, en alemán, como está. El domingo no fui a la oficina. Salí con esto y no avisé a nadie. En mi país esto tiene dos nombres. Uno es para un juez civil y el otro no.
+—Lo traje entero —dijo él, y le mostró en el lomo de la carpeta el apellido del abuelo de Caroline, Pfister—. El protocolo, en alemán, como está. El domingo no fui a la oficina. Me lo llevé sin permiso y no avisé a nadie. En mi país esto tiene dos nombres. Uno es para un juez civil y el otro no.
 
 —¿Quién le pagó el pasaje?
 
@@ -36,7 +36,7 @@ Dekker sacó uno de cada bolsillo. El de la izquierda estaba apagado. El de la d
 
 —Se fue el domingo con el protocolo de la familia. Ya sospechan.
 
-Lucía lo apagó. Le sacó la tarjeta al personal y se lo devolvió; el de la empresa tenía el costado liso, y se lo quedó. —Espere en el auto.
+Lucía lo apagó. Le sacó la tarjeta al personal y se lo devolvió; el de la empresa tenía el costado liso, y se lo quedó. No tenía ranura para sacarle la tarjeta. —Espere en el auto.
 
 Desde la ventana de la cocina lo vio subir al auto. Metió el teléfono en el horno apagado y cerró.
 
@@ -102,11 +102,11 @@ Pedro entró atrás. Probó la palanca de adentro y cerró.
 
 Se desabrochó dos botones de la camisa y sacó un repasador doblado, con algo chato adentro que tenía esquinas. Lo puso sobre el acero, entre los dos. No lo abrió.
 
-Lucía miró el repasador. Por un doblez asomaba el borde de un papel cuadriculado, amarillento, escrito a lápiz, y arriba de una columna de números se leía una sola palabra en letra latina: «Juni».
+Lucía miró el repasador. Por un doblez asomaba el borde de un papel cuadriculado, amarillento, escrito a lápiz, y arriba de una columna de números Lucía solo pudo leer una palabra: «Juni».
 
 —¿Es lo de su padre?
 
-—Lo guardó mi padre. Es de otro. Está en alemán. —Pedro dejó las dos manos a los costados, lejos del repasador—. Antes, esto.
+—Lo guardó mi padre. Es de otro. Está en alemán. —Pedro dejó las dos manos a los costados, lejos del repasador—. Antes tengo que contarle algo.
 
 —Entonces dígalo afuera. —Lucía puso la mano en la palanca de la puerta—. Acá no se puede estar.
 
@@ -122,27 +122,27 @@ Lucía pensó en un despacho que conocía: la ventana al lago y la silla de las 
 
 —Fue en noviembre. Y después todo el mundo dijo que era el borracho del 97 —dijo Lucía.
 
-—El mismo año. El nombre del que recibía iba a máquina, arriba de la raya donde firmé. Kreimer.
+—El mismo año. Mi sobre llegó unas semanas después de esa noche de su padre. El nombre del que recibía iba a máquina, arriba de la raya donde firmé. Kreimer.
 
 —Lo sospechaba —dijo Lucía.
 
 —¿Desde cuándo?
 
-—Que Kreimer estaba metido en esto, desde el viernes. Desde que pensé que el cuaderno podía estar en H-41.
+—Que Kreimer estaba metido en esto, desde el viernes. Desde que pensé que el cuaderno de navegación podía estar en la caja H-41.
 
 —Él se llevó H-41 en abril. ¿Y desde cuándo desconfía de él?
 
-—Desde abril. Alguien entró de noche al espectrómetro con mi usuario, y la contraseña me la había gestionado él. Nunca la cambié.
+—Desde abril. Alguien midió mi muestra de noche en el espectrómetro, con mi usuario, y la contraseña me la había gestionado él. Nunca la cambié.
 
 Una de las truchas giró en su gancho hasta mostrar el lomo, y volvió. El aliento de los dos subía blanco hacia el techo.
 
-—Lo de los portales también. «Lo hice para protegerte», me dijo en su cocina, en Dina Huapi. No le pregunté de quién. Ni si a mi papá también.
+—Lo de los portales también. Mi borrador. «Lo hice para protegerte», me dijo en su cocina, en Dina Huapi. No le pregunté de quién. Ni si a mi papá también.
 
 —¿Y le creyó?
 
 —Que él había filtrado el borrador lo sabía desde abril.
 
-—Yo tampoco pregunté —dijo Pedro.
+—Yo tampoco pregunté qué llevaba en el sobre —dijo Pedro.
 
 Lucía apoyó las dos manos en el acero helado, al lado del repasador, sin tocarlo.
 
@@ -162,4 +162,4 @@ El teléfono estaba en el bolsillo, apagado. En el semáforo del centro lo sacó
 
 El semáforo se puso en verde. Atrás le tocaron bocina, una vez y otra más larga. Lucía dejó el teléfono en la consola, apagado, y arrancó.
 
-Pasó la costanera y salió por la 40. Sacó del llavero la llave de la cinta verde, la de la puerta de vidrio de atrás. Kreimer se la había dado en el mirador, por las plantas y por si le pasaba algo. La dejó sola en el asiento del acompañante. Puso quinta en la recta de la estepa y apretó el acelerador hasta que el volante empezó a temblarle en las manos.
+Pasó la costanera y salió por la 40. Sacó del llavero la llave de la cinta verde, la de la puerta de vidrio de atrás de la casa de Kreimer. Kreimer se la había dado en el mirador, por las plantas y por si le pasaba algo. La dejó sola en el asiento del acompañante. Puso quinta en la recta de la estepa y apretó el acelerador hasta que el volante empezó a temblarle en las manos.
