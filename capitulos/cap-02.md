@@ -6,7 +6,7 @@
 >
 > …de no regularizarse el saldo antes del 30 de abril, la Dirección dispondrá el alta administrativa del residente, que será entregado a su familiar responsable…
 
-Pedro lo leyó con sal en las cejas. Desde que se había retirado nadaba en la escollera todas las mañanas del año, antes de que aclarara, y en abril el agua estaba menos fría que el viento de la salida.
+El sábado, en Mar del Plata, Pedro lo leyó con sal en las cejas. Desde que se había retirado nadaba en la escollera todas las mañanas del año, antes de que aclarara, y en abril el agua estaba menos fría que el viento de la salida.
 
 La administradora tenía el aviso en una carpeta de plástico y otra copia en la pantalla, vuelta hacia él.
 
@@ -20,11 +20,11 @@ La administradora tenía el aviso en una carpeta de plástico y otra copia en la
 
 —Es el término. Nosotros entendemos lo de la obra social, de verdad. Pero la residencia no es la obra social.
 
-En febrero un decreto había disuelto la obra social militar, y desde entonces Pedro pagaba la cuota de su bolsillo y tarde.
+En febrero un decreto había disuelto la obra social militar, y desde entonces Pedro pagaba la cuota de su bolsillo y tarde: el retiro no alcanzaba para la cuota y para el mes.
 
 —El retiro de abril lo cobro el 30 —dijo.
 
-—Entonces tráigame una garantía. Con la garantía le doy plazo hasta el 30 y lo hablo con la Dirección.
+—Entonces tráigame una garantía. Con la garantía le doy plazo hasta el 30 inclusive y lo hablo con la Dirección.
 
 —¿Qué consideran garantía?
 
@@ -42,7 +42,7 @@ La administradora anotó la dirección y nada más.
 
 Lo tenía en la guantera desde el día de la internación. Firmó el compromiso de pago con el poder abrochado atrás. La casa del Puerto quedó escrita en la segunda hoja, debajo de la palabra «Garantía».
 
-En el pasillo lo esperaba Rosa, frente a la puerta de la pieza de su padre, con el cuaderno de tapa azul contra el pecho y la birome verde enganchada en la tapa.
+En el pasillo lo esperaba Rosa, la enfermera de su padre, frente a la puerta de la pieza, con el cuaderno de tapa azul contra el pecho y la birome verde enganchada en la tapa.
 
 —Mi hijo. Venga.
 
@@ -74,7 +74,7 @@ La puerta de la pieza estaba entornada. Adentro estaba la tele prendida sin volu
 
 Rosa cerró el cuaderno y dijo algo en guaraní, bajo, que no era para él.
 
-En el estacionamiento, Pedro buscó el número de la inmobiliaria. Más arriba, en la misma pantalla, estaba el de Olaciregui, el padrino de Malena. Olaciregui se lo había dicho en el velorio de Silvia, con las dos manos encima de la suya: «lo que necesites». Pedro llamó a la inmobiliaria, pidió que fueran el lunes a sacar fotos y dijo que el domingo la casa iba a estar vacía.
+En el estacionamiento, Pedro buscó el número de la inmobiliaria. Más arriba, en la misma pantalla, estaba el de Olaciregui, el padrino de Malena. Olaciregui se lo había dicho en el velorio de Silvia, su mujer, con las dos manos encima de la suya: «lo que necesites». Pedro llamó a la inmobiliaria, pidió que fueran el lunes a sacar fotos y dijo que el domingo terminaba de vaciar la casa.
 
 * * *
 
@@ -84,7 +84,7 @@ El domingo, Malena llegó antes que él. Estaba sentada en el escalón de la ver
 
 —Después.
 
-—Pa. Es sobre la Base.
+—Pa. Es sobre la Armada.
 
 —Tengo la casa entera, Malena.
 
@@ -92,7 +92,7 @@ La puerta de calle rozaba el piso desde que la madera se había hinchado. Pedro 
 
 Malena lo siguió con las bolsas de consorcio y la nota.
 
-—Te la leo yo. El lote Huemul, en el Centro Atómico Bariloche. Unas trescientas cajas que llegaron en 1953 con un remito firmado «A. Zubiría, C.C.». Capitán de corbeta, Pedro.
+—Te la leo yo. El lote Huemul, en el Centro Atómico Bariloche. Unas trescientas cajas que llegaron en 1953 a un depósito de Buenos Aires, con un remito firmado «A. Zubiría, C.C.». Capitán de corbeta, Pedro.
 
 —Abrí esa bolsa.
 
@@ -106,7 +106,7 @@ Llenaron las bolsas de la cocina. Malena sacó de la alacena la olla del caldo d
 
 Malena se rio, una sola vez, de golpe.
 
-—No la vendas.
+—No vendas la casa.
 
 —No la vendo por gusto.
 
@@ -128,7 +128,7 @@ Malena apoyó el teléfono en la mesada, con la pantalla para arriba.
 
 —Te estoy grabando, eh. Para que después no digas que no te pregunté. ¿Debés más de una cuota?
 
-—Una. Una y unos días. La obra social nueva todavía no tiene sistema. Se arregla en mayo.
+—Una. La de marzo, y unos días de abril. La obra social nueva todavía no tiene sistema. Se arregla en mayo.
 
 —Dos, entonces.
 
@@ -144,7 +144,7 @@ Pedro sacó la radio de la alacena y la puso arriba de la olla.
 
 Malena no lo apagó.
 
-Pedro subió a terminar arriba, donde ella no lo siguiera. La escalera era angosta, pegada a la medianera, y no cabían dos; de chico la subía de memoria, a oscuras, salteando la tabla que crujía en el cuarto de los abuelos. El ropero de cedro ocupaba toda la pared del fondo. Lo vació de abajo para arriba: las sábanas, los sacos de su abuelo, que su madre nunca había querido regalar. Arriba de todo, detrás de una valija de cartón, había una caja de lata.
+Pedro subió a terminar arriba, donde ella no lo siguiera. La escalera era angosta, pegada a la medianera, y no cabían dos; de chico la subía de memoria, a oscuras, y arriba salteaba la tabla que crujía en el piso del cuarto de los abuelos. El ropero de cedro ocupaba toda la pared del fondo. Lo vació de abajo para arriba: las sábanas, los sacos de su abuelo, que su madre nunca había querido regalar. Arriba de todo, detrás de una valija de cartón, había una caja de lata.
 
 La conocía. Su padre la bajaba una vez por año y la volvía a subir sin abrirla delante de nadie.
 
@@ -172,7 +172,7 @@ Abajo firmaba un oficial, con la misma letra que había escrito el recibo: «A. 
 
 La otra firma era la de su padre, de testigo. Pedro la reconoció aunque nunca la había visto tan joven: torcida, cayéndose hacia la derecha, con la jota más larga que el resto. Debajo, con la letra apretada del oficial, decía «Mro. Javier Freire».
 
-Pedro leyó lo que faltaba: el número del submarino, el nombre del suboficial. De su padre constaba una sola cosa, que había estado ahí, mirando.
+Pedro reparó en lo que faltaba: el número del submarino, el nombre del suboficial. De su padre constaba una sola cosa, que había estado ahí, mirando.
 
 —Dejame ver.
 
@@ -186,7 +186,7 @@ Pedro levantó el papel de la valija antes de que ella hiciera foco. Lo dobló p
 
 —Eso dicen todos los de la Base.
 
-Malena guardó la regla y, en la puerta del cuarto, apagó el teléfono.
+Malena guardó la regla y, en la puerta del cuarto, cortó la grabación.
 
 —Pedro.
 
@@ -204,7 +204,7 @@ Miró la hora en el reloj de su madre, para llegar a la merienda de Los Tilos: e
 
 El minutero estaba una raya más adelante.
 
-Le pesaba el brazo con que la había sostenido. Se había dormido parado, como en las guardias de cadete. Juntó las puntas del pañuelo, le hizo el nudo y no la volvió a tocar.
+A él le habían parecido unos segundos. Le pesaba el brazo con que la había sostenido. Se había dormido parado, como en las guardias de cadete. Juntó las puntas del pañuelo, le hizo el nudo y no la volvió a tocar.
 
 A la hora de la merienda estaba en el *deck* de Los Tilos con la lata debajo del brazo. Su padre tenía una manta en las rodillas y la silla vuelta hacia el lado del mar, que desde ahí no se veía. Cuando Pedro se paró delante de él, Javier se llevó la mano a una gorra que no tenía.
 
@@ -224,7 +224,7 @@ Su padre agarró la punta del pañuelo con dos dedos, la pasó por encima de la 
 
 —*Nicht ansehen*.
 
-—¿Qué dijo?
+—¿Qué dijo, papá?
 
 Javier no lo repitió. La mano siguió donde estaba. Pedro oyó a su lado la birome de Rosa sobre el papel.
 
@@ -242,7 +242,7 @@ La mano de su padre temblaba encima del pañuelo, y no aflojaba. Pedro se echó 
 
 —Eso es mío.
 
-Su padre la agarró con las dos manos, y el pañuelo quedó libre. Pedro lo anudó sin tocar la astilla y se lo guardó. Cuando quiso volver a poner la tapa, se le resbaló de los dedos y dio contra las baldosas del *deck* con un ruido de cacerola.
+Su padre la agarró con las dos manos, como si Pedro se la fuera a sacar, y el pañuelo quedó libre. Pedro lo anudó sin tocar la astilla y se lo guardó. Cuando quiso volver a poner la tapa, se le resbaló de los dedos y dio contra las baldosas del *deck* con un ruido de cacerola.
 
 —*Carallo*.
 
@@ -274,7 +274,7 @@ Pedro se levantó sin arrastrar la silla y cruzó la cocina en medias hasta el p
 
 —El que esté arriba, que baje.
 
-El reflejo se apagó. Subió, y a mitad de camino oyó los pasos: el otro bajaba a ciegas, a la carrera. Pedro se plantó en el medio. El hombro del otro le entró en el esternón, le sacó el aire y lo tiró de espaldas contra la pared. El otro pasó apretándolo contra el revoque, y Pedro alcanzó a cerrarle los dedos en una manga. El peso del otro se lo llevó detrás, de cabeza, hasta el pie de la escalera.
+El reflejo se apagó. Subió, y a mitad de camino oyó los pasos: el otro bajaba a ciegas, a la carrera. Pedro se plantó en el medio. El hombro del otro le entró en el esternón, le sacó el aire y lo tiró de espaldas contra la pared. El otro pasó apretándolo contra el revoque, y Pedro alcanzó a cerrarle los dedos en una manga. El otro siguió bajando y lo arrastró detrás, de cabeza, hasta el pie de la escalera.
 
 Pegó con el hombro en las baldosas. El teléfono se le fue de la mano y patinó hasta la pared. Cuando buscó apoyo, el otro ya estaba parado. Pedro le enganchó el tobillo con el pie y tiró. El hombre trastabilló, resopló y se sostuvo.
 

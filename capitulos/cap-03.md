@@ -2,13 +2,13 @@
 
 —Medilo en otro laboratorio.
 
-Kreimer lo dijo desde la puerta de la oficina, con un vaso de café de la máquina. Era el lunes a las ocho y media. Lucía había llegado a las siete. El cuaderno estaba abierto sobre el escritorio, vuelto hacia la puerta, con la cifra arriba: «0,731 / nat. 0,593».
+Kreimer lo dijo desde la puerta de la oficina, con un vaso de café de la máquina. Era el lunes a las ocho y media. Lucía había llegado a las siete. El cuaderno estaba abierto sobre el escritorio, vuelto hacia la puerta, con la cifra del iridio arriba, 191 sobre 193: «0,731 / nat. 0,593».
 
-—No te pedí un consejo —dijo ella—. Te pedí el error.
+—No te pedí un consejo —dijo ella—. Te pedí que me encontraras el error.
 
 —Ya sé. Contame otra vez lo del litio.
 
-—El litio lo limpié. El patrón da 0,592. La piedra, en tres pozos, 0,731.
+—El litio lo limpié. El patrón da 0,592. La piedra, en tres pozos, entre 0,729 y 0,731.
 
 Kreimer entró y se sentó en la silla de las visitas sin que ella se la ofreciera. La escuchó hasta el final con el vaso entre las rodillas, sin interrumpirla, él, que interrumpía a los decanos. Cuando ella terminó, estuvo callado un rato.
 
@@ -20,13 +20,13 @@ Kreimer entró y se sentó en la silla de las visitas sin que ella se la ofrecie
 
 —¿Cuál?
 
-—Constituyentes. Química analítica. Disuelven y cuentan de otra manera, sin capas ni pozos. Si te da lo mismo, la cifra es de la piedra. Si da distinto, tenés tu error, y te lo encontró otro.
+—Constituyentes. Química analítica. Disuelven un pedazo y miden la proporción total, sin capas ni pozos. Si te da lo mismo, la cifra es de la piedra. Si da distinto, tenés tu error, y te lo encontró otro.
 
 —Disuelven —repitió Lucía—. Es la única muestra que tengo.
 
 —Un tercio les alcanza.
 
-—Un tercio del grano, Osvaldo. Son ochenta micrones.
+—Un tercio del grano, Osvaldo. El grano entero mide unos ochenta micrones.
 
 —Lo que mandás, lo mide otro. —Tomó un trago de café frío—. El resultado te lo dan en una semana si llamo yo. Nosotros les medimos gratis durante veinte años; nos deben.
 
@@ -52,11 +52,11 @@ Por la tarde Lucía cortó un fragmento de S-114 con un tercio de la inclusión 
 
 Rotuló el fragmento S-114-B. A Química analítica le pidió la relación entre los dos isótopos del iridio y nada más. Si la cifra volvía igual, iba a volver limpia, medida por gente que no conocía la letra de nadie.
 
-Kreimer la llamó desde el auto: el martes 28, como mucho. La carpeta gris fue al cajón de abajo del escritorio, y el cajón, con llave.
+Kreimer la llamó desde el auto: el resultado estaría el martes 28, como mucho. La carpeta gris fue al cajón de abajo del escritorio, y el cajón, con llave.
 
 * * *
 
-El martes al mediodía, Gastón, que medía el campo magnético para el grupo, cebaba en el banco al sol, frente al pabellón donde él tenía la oficina. El viento le inflaba la campera roja. Le pasó el mate sin mirarla.
+El martes al mediodía, Gastón, que medía para el grupo la Anomalía magnética del Atlántico Sur, cebaba en el banco al sol, frente al pabellón donde él tenía la oficina. El viento le inflaba la campera roja. Le pasó el mate sin mirarla.
 
 —La Anomalía se muda al oeste, veinte kilómetros por año, como media Buenos Aires en enero.
 
@@ -70,7 +70,7 @@ El martes al mediodía, Gastón, que medía el campo magnético para el grupo, c
 
 —Fue un experimento. Dio negativo.
 
-Gastón se rio y habló de la estación que llevaba en el baúl desde marzo, por si acaso. Hablaba rápido y le dejaba huecos. Lucía no los usó.
+Gastón se rio y habló de la estación magnética que llevaba en el baúl desde marzo, por si acaso. Hablaba rápido y le dejaba huecos. Lucía no los usó.
 
 —Tenés cara de haber medido algo —dijo Gastón al fin—. ¿Te retó Kreimer?
 
@@ -84,7 +84,7 @@ Gastón se rio y habló de la estación que llevaba en el baúl desde marzo, por
 
 Gastón cebó y se lo pasó. Lucía tomó el mate hasta que sonó la bombilla, se lo devolvió vacío y se levantó.
 
-—Y decile al pibe de kelvin que los martes la compartida es mía —dijo Gastón, a la espalda de ella—. En la computadora de la sala me dejó tres sesiones abiertas con sus silicios.
+—Y decile al pibe de kelvin que los martes la compartida es mía —dijo Gastón, a la espalda de ella—. En la compartida, la computadora de la sala, me dejó tres sesiones abiertas con sus silicios.
 
 * * *
 
@@ -156,7 +156,7 @@ Susana habló de un alumno de hacía treinta años que ahora era intendente de a
 
 Lucía apoyó el tenedor.
 
-—Ya sé. Es la misma.
+—Ya sé. Es la misma piedra.
 
 Una lenteja cayó del cucharón al mantel. Susana dejó el cucharón en la olla y se limpió los dedos en la servilleta, uno por uno.
 
@@ -175,6 +175,8 @@ Lucía buscó el número que cerraba la discusión y encontró el de la piedra. 
 —Sobrio, Lucía.
 
 En el 97 Lucía tenía dieciséis años y dormía mal. Desde la cama, en la casa de Melipal, oía la llave en la puerta, el perchero que se movía cuando él colgaba el sobretodo, la pregunta en voz baja: «¿Qué hora es?». A la mañana sonaba el teléfono, y era del Balseiro. Ella levantaba el tubo antes que su madre y decía que su papá estaba descompuesto, que no podía atender.
+
+Ahora su madre la miraba por encima del plato de la cabecera.
 
 —Cuando lo llamaron de la comisión —dijo Susana—, yo…
 
@@ -216,11 +218,11 @@ Susana cerró la mano con la llave adentro. La acompañó hasta la puerta, y ant
 
 El miércoles llegó a la sala del TOF-SIMS a las siete y cuarenta, todavía de noche. Las turbomoleculares zumbaban. Tenía que preparar la imagen de S-114 para el informe, con los pozos numerados.
 
-Sacó la lámina del desecador. Estaba en su hueco, con la cara pulida hacia arriba, como la dejaba ella. La sílica estaba azul. Montó la muestra en el microscopio, buscó la inclusión con el objetivo chico y cambió al grande.
+Sacó la lámina del desecador. Estaba en su hueco, con la cara pulida hacia arriba, como la dejaba ella. La sílica seguía azul: seca. Montó la muestra en el microscopio, buscó la inclusión con el objetivo chico y cambió al grande.
 
 El grano ocupaba el centro de la pantalla, oscuro sobre la roca clara. Ahí estaban sus pozos, tres cuadrados de 20 micrones. Junto al tercero había un cuarto.
 
-Contra la escala, a ojo, tenía el mismo lado que los suyos. Giró el foco para traer el fondo de sus pozos y lo tuvo nítido. Para traer el del cuarto tuvo que seguir girando. No lo midió.
+Contra la escala, a ojo, tenía el mismo lado que los suyos. Giró el foco para traer el fondo de sus pozos, que eran igual de hondos, y lo tuvo nítido. Para traer el del cuarto tuvo que seguir girando. No lo midió.
 
 En la computadora del espectrómetro abrió el registro de sesiones. Debajo de sus tres sesiones de abril había una fila más: «22/04/2026 · 03.12 · 04.40 · letchart · S114_perfil_04».
 
@@ -228,6 +230,6 @@ A las tres y doce de esa madrugada ella dormía en Melipal. Ahora tenía los ded
 
 En la puerta, la planilla de reservas tenía la letra del estudiante el martes a la tarde y nada después. Nadie había reservado la noche.
 
-Sacó un *pendrive* del cajón de la mesada, exportó la lista de sesiones entera, desde enero, y se lo guardó en el bolsillo del pantalón. El interno de Seguridad estaba pegado en la puerta, debajo de la planilla. La sesión tenía su usuario y su contraseña, y el concurso era en junio.
+Sacó un *pendrive* del cajón de la mesada, exportó la lista de sesiones entera, desde enero, y se lo guardó en el bolsillo del pantalón. El interno de Seguridad estaba pegado en la puerta, debajo de la planilla. Esa sesión se abría con su contraseña. Si llamaba, iba a tener que explicar una corrida a su nombre, con el concurso en junio.
 
 En la pantalla, la última fila seguía ahí, con su nombre.

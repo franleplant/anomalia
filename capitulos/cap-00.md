@@ -2,11 +2,11 @@
 
 A los centinelas los habían puesto de espaldas al mar.
 
-Eran cuatro, repartidos sobre el médano alto que cerraba la caleta, y a los cuatro les tocaba la misma meseta, una raya más negra que el cielo. Por la huella que bajaba de ella entre la jarilla, el camión había llegado a la tarde con los faros apagados. Javier Freire, marinero voluntario, dieciocho años cumplidos en marzo de 1945, tenía la manta al hombro, sostenía el Mauser con la bayoneta calada y miraba la meseta porque se lo habían ordenado.
+Eran cuatro, repartidos sobre el médano alto que cerraba la caleta, y a los cuatro les tocaba vigilar la misma meseta, una raya más negra que el cielo. Por la huella que bajaba de ella entre la jarilla, el camión había llegado a la tarde con los faros apagados. Javier Freire, marinero voluntario, dieciocho años cumplidos en marzo de 1945, tenía la manta al hombro, sostenía el Mauser con la bayoneta calada y miraba la meseta porque se lo habían ordenado.
 
 Hacia el oeste, lejos, sobre la barranca, había una ventana encendida. Al rato el cabo ensilló y salió al trote por la huella en esa dirección. La ventana duró todavía un poco y de golpe no estuvo. El cabo volvió al paso, desmontó junto a la camioneta y dijo que el puestero de la barranca no iba a prender más la lámpara esa noche: había maniobras.
 
-Arriba de la meseta, alto hacia el noroeste, había una luz que no parpadeaba y brillaba más que cualquier estrella. Javier no sabía cómo se llamaba. Los viejos del puerto les tenían nombre a todas las luces de la costa, desde el faro de Mogotes hasta el farolito de la punta de la escollera, y a ninguna del cielo; él había salido a ellos.
+Arriba de la meseta, alto hacia el noroeste, había una luz que no parpadeaba y brillaba más que cualquier estrella. Javier no sabía cómo se llamaba. Los viejos del puerto les tenían nombre a todas las luces de la costa, desde el faro de Mogotes hasta el farolito de la punta de la escollera, y a ninguna del cielo; en eso había salido a los viejos.
 
 A la derecha, el bulto más cercano era Montiel, un conscripto correntino de la clase 24 que había pasado la tarde explicando que en Goya el invierno mojaba y que este frío de acá, seco, no tenía de dónde agarrarse. Desde que oscureció no había vuelto a hablar. Javier tenía las orejas duras y le dolían las rodillas. Se tocó la blusa a la altura del pecho, donde un bulto chato le confirmó que la aguja de velero y el hilo encerado seguían ahí: su padre no bajaba al muelle sin ellos, y decía que el que cose en tierra cose dos veces.
 
@@ -42,7 +42,7 @@ Con las manos vacías, el de la barba buscó otra cara y encontró la de Javier,
 
 Javier no entendió las palabras. Entendió que eran para él.
 
-El del sobretodo volvió a su comprobante. Zubiría arrancó una hoja de una libreta, la apoyó en la rodilla y le pidió a Javier que acercara el farol. Lo tapó con la gorra del lado del agua, y la luz caía sobre la mano que escribía y apenas llegaba al papel. Escribió con lápiz, rápido, varias líneas. Le puso la hoja delante.
+El del sobretodo volvió a su comprobante. Zubiría arrancó una hoja de una libreta, la apoyó en la rodilla y le pidió a Javier que acercara el farol. Zubiría lo tapó con la gorra del lado del agua, y la luz caía sobre la mano que escribía y apenas llegaba al papel. Escribió con lápiz, rápido, varias líneas. Le puso la hoja delante.
 
 —Firme acá. De testigo.
 
@@ -56,11 +56,11 @@ La lancha volvió baja de proa. Llevaba atravesado un cajón algo más largo que
 
 El de civil se acercó hasta donde empezaba lo mojado y les dijo a los suyos dos palabras en alemán. Los alemanes volvieron la cara hacia el agua. Bajaron el cajón a tientas por los tablones. Junto a la proa, Javier sujetaba uno de los tablones para que no se corriera. Tenía el agua a los muslos y el farol colgado del brazo.
 
-En la arena seca, el de civil le hablaba a Zubiría rápido, en alemán. Entre una rompiente y otra Javier pescaba pedazos. Una palabra volvía, «Mann», y al final de la frase, más fuerte, otra que sonaba a cajón contra cajón: «Kiste». Javier miraba la caja porque los demás no la miraban. El agua de los muslos había dejado de doler y quemaba.
+En la arena seca, el de civil le hablaba a Zubiría rápido, en alemán. Entre una rompiente y otra Javier pescaba pedazos. Una palabra volvía, «Mann», y al final de la frase, más fuerte, otra que sonaba a cajón contra cajón: «Kiste». Javier miraba el cajón porque los demás no lo miraban. El agua de los muslos había dejado de doler y quemaba.
 
-Vino una ola más larga que las otras. Levantó la popa. El cajón corrió medio metro por los tablones y la punta de abajo pegó contra la tosca. Una tabla del costado se rajó de punta a punta con un ruido seco. El cajón se ladeó. Del otro lado, de espaldas, con las piernas metidas entre la borda y la tosca, estaba el muchacho del cigarrillo.
+Vino una ola más larga que las otras. Levantó la popa. El cajón corrió medio metro por los tablones y la punta de abajo pegó contra la tosca. Una tabla del costado se rajó de punta a punta con un ruido seco. El cajón se ladeó hacia la borda. Del otro lado, de espaldas, con las piernas metidas entre la borda y la tosca, estaba el muchacho del cigarrillo.
 
-Javier soltó el tablón y empujó con la mano abierta contra el costado roto. Los dedos se le fueron por la rajadura y dieron con algo liso, sin brillo, que guardaba el sol como las piedras del muelle al final de la tarde. La mano no encontró ningún lugar que fuera un borde. Javier apretó la palma contra aquello y no lo dejó seguir cayendo.
+Javier soltó el tablón y empujó con la mano abierta contra el costado roto. Los dedos se le fueron por la rajadura y dieron con algo liso, sin brillo, que guardaba el sol como las piedras del muelle al final de la tarde. La mano no encontró ningún lugar que fuera un borde. Javier apretó la palma contra aquello y lo sostuvo.
 
 El cajón se paró. Quedó inclinado sobre la tosca, en un ángulo en que nada se sostiene solo. La ola siguiente pegó de costado y no lo movió. Alrededor de la muñeca de Javier un palmo de agua se había alisado, quieta como la dársena a las cinco de la mañana. Un poco más allá el agua seguía revuelta y el farol se le bamboleaba en el brazo.
 
@@ -68,7 +68,7 @@ El muchacho del cigarrillo salió por debajo en cuatro patas, por la tosca, resb
 
 —Montiel. Ustedes dos. Los tablones.
 
-Montiel y otros dos vinieron chapoteando con los tablones de la lancha, los calzaron contra el cajón del lado de la tosca y apoyaron el hombro. Montiel tenía la cara a un palmo de la de Javier y respiraba por la boca.
+Montiel y otros dos vinieron chapoteando con dos tablones sueltos de la lancha, los calzaron contra el cajón del lado de la tosca y apoyaron el hombro. Montiel tenía la cara a un palmo de la de Javier y respiraba por la boca.
 
 Entonces el capitán se volvió hacia Javier y le habló en el mismo tono con que le había dado las gracias.
 
@@ -136,7 +136,7 @@ Lo bajó así hasta el muelle, de la oreja, por el sendero de las piedras blanca
 
 La lata quedó arriba, contra la pared. En la lancha, de vuelta, el padre no preguntó qué había visto.
 
-El sábado 24, a la hora del almuerzo, la radio estaba prendida en la cocina del puesto de la estancia Dörr, con la ventana sobre el Brazo, frente a la ladera de coihues. Un locutor leía un comunicado del Gobierno. Dijo la isla. Dijo «reacciones termonucleares bajo condiciones de control en escala técnica». Tomás dejó la cuchara en el plato.
+El sábado 24, a la hora del almuerzo, la radio estaba prendida en la cocina del puesto de la estancia Dörr, con la ventana sobre un brazo del Nahuel Huapi, frente a la ladera de coihues. Un locutor leía un comunicado del Gobierno. Anunció lo que se había logrado en la isla. Dijo «reacciones termonucleares bajo condiciones de control en escala técnica». Tomás dejó la cuchara en el plato.
 
 El padre se levantó, apagó la radio antes de que el locutor terminara y no sacó la mano de la perilla.
 
@@ -148,7 +148,7 @@ El padre se levantó, apagó la radio antes de que el locutor terminara y no sac
 
 Las letras estaban pintadas con plantilla sobre la tabla del cajón, negras, todas del mismo alto, y Tomás las leyó con la luz que quedaba. Huemul era la isla. Mendoza quedaba del otro lado de todo lo que conocía. El cajón era nuevo, de pino cepillado, reforzado con flejes de hierro clavados en cruz, y más largo que el ancho de la lancha.
 
-En noviembre de 1952 los laboratorios de la isla ya no tenían luz al caer el sol. El muelle estaba vacío salvo ellos. Alrededor de uno de los pilotes los tablones estaban mojados, aunque no había llovido, y del pilote colgaba el resto de una amarra que alguien había cortado a cuchillo en vez de largarla, con la punta abierta en hebras. Atrás, lejos del motor, el padre le hizo acomodar tres cajones chicos que decían «Explosivo» en letra roja.
+En noviembre de 1952 los laboratorios de la isla ya no tenían luz al caer el sol. El muelle estaba vacío salvo ellos. Alrededor de uno de los pilotes los tablones estaban mojados, aunque no había llovido, y del pilote colgaba el resto de una amarra que alguien había cortado a cuchillo en vez de largarla, con la punta abierta en hebras. En la lancha, lejos del motor, el padre le hizo acomodar tres cajones chicos que decían «Explosivo» en letra roja.
 
 —¿Cuántos son?
 
@@ -188,13 +188,13 @@ Anselmo abrió el reloj de bolsillo contra la brasa de un cigarrillo, lo cerró 
 
 A la derecha, donde la roca negra bajaba al agua, el lago crecido de primavera golpeaba contra algo que sonaba hueco.
 
-Arriba, entre los coihues, estaba la boca que había visto desde la cocina, ahora de cerca: un malacate de troncos, tablones, rodillos de palo. Subieron el cajón con el aparejo y lo bajaron por un túnel entibado con puntales de ciprés verde, cortados a hacha y no a sierra, que todavía largaban resina. El padre no bajó: lo necesitaban arriba, en el malacate. Abajo había una cámara de piedra, más ancha que la cocina de la casa, y en algún lado, detrás de la piedra, se oía el lago.
+Arriba, entre los coihues, estaba la boca del túnel que había visto desde la cocina, ahora de cerca. Delante tenía un malacate de troncos, con tablones y rodillos de palo. Subieron el cajón con el aparejo y lo bajaron por un túnel entibado con puntales de ciprés verde, cortados a hacha y no a sierra, que todavía largaban resina. El padre no bajó: lo necesitaban arriba, en el malacate. Abajo había una cámara de piedra, más ancha que la cocina de la casa, y en algún lado, detrás de la piedra, se oía el lago.
 
 Los tres hombres ya tenían el arma en la mano cuando el de civil le dio a Tomás un farol encendido.
 
 —Usted alumbre.
 
-El alemán viejo quería ver la carga antes de firmar la entrega. Le hizo levantar la tapa al joven con una barreta, y los dos lo hicieron con la cara vuelta hacia la pared, a ciegas, haciendo palanca de memoria. Tomás miró porque tenía el farol. Adentro había algo curvo, gris oscuro, mate, más grande que un hombre, con la forma de un casco de lancha dado vuelta y ninguna costura de las que Tomás conocía.
+El alemán viejo quería que abrieran el cajón antes de firmar la entrega. Le hizo levantar la tapa al joven con una barreta, y los dos lo hicieron con la cara vuelta hacia la pared, a ciegas, haciendo palanca de memoria. Tomás miró porque tenía el farol. Adentro había algo curvo, gris oscuro, mate, más grande que un hombre, con la forma de un casco de lancha dado vuelta y ninguna costura de las que Tomás conocía.
 
 El viejo se sacudió la tierra del sobretodo y se dirigió al de civil.
 
