@@ -1,1 +1,2 @@
 - cap-26 v43 (claridad): el escritor agregó que cada aviso repite en inglés lo mismo que su carbónica; no está confirmado en otros capítulos: continuidad lo verifica en el cierre de la vuelta 3.
+- cap-18 v25 (claridad): «la muestra de su caja, la S-114, se llamaba H-9»: verificar contra cap-01, cap-07 y cap-26 (H-9 = fragmento de la S-114).
