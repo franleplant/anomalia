@@ -8,13 +8,13 @@
 - AJUSTA · «El jueves 23, a las diez, va con buzos.» · El parte de Pedro da la hora y los buzos, pero deja tácito qué va a hacer la jueza allí · Agregar «a inspeccionar la galería».
 - AJUSTA · «Lucía vio tres cruces, de la boca de tierra a la cámara» · El lector tiene que recuperar del capítulo anterior que las cruces corresponden a las tres cargas para entender cómo Lucía pasa del dibujo al derrumbe · Agregar «una por cada carga».
 - AJUSTA · «—¿A cuánto está?» · Después de mirar el croquis, la pregunta puede leerse como una distancia. «Cinco grados» aclara que es temperatura y todavía obliga a inferir de qué · Cambiar por «¿A cuánto está el agua?».
-- AJUSTA · «—Éramos veinticuatro. Sola, un pedido así mata.» · «Un pedido así» puede apuntar a sostener la taza, que es lo último que Pedro propuso usar, en vez de a pedir todos los recuerdos en Capilla · Precisar «Pedirle todos los recuerdos a solas puede matar».
+- AJUSTA · «—Éramos veinticuatro. Sola, un pedido así mata.» · «Un pedido así» puede apuntar al ensayo con la taza del que vienen hablando. Lucía se refiere al pedido de todos los recuerdos que hizo en Capilla · Precisar «Pedirle todos los recuerdos a solas puede matar».
 - AJUSTA · «—El jueves a la tarde» · El jueves que acaba de fijarse en la planilla es el 23. El ensayo ocurre el jueves anterior, pero el corte de escena no da la fecha · Poner «El jueves 16 a la tarde».
 - AJUSTA · «cuando él apeló lo del informe» · La confesión deja implícito qué impugnaba Raúl y cómo el testimonio de Lucía favoreció el informe · Cambiar por «cuando apeló el informe que declaraba poco confiables sus registros».
 - AJUSTA · «—Dieciséis cuando volví yo —dijo—. Veintitrés cuando volvió usted.» · Son lecturas acumuladas del mismo cronómetro, pero entran como cifras sin unidad y pueden tomarse por las duraciones individuales · Poner «dieciséis minutos en el cronómetro» en la primera lectura.
 - BLOQUEANTE · «La taza, cero.» · Es la medición que prueba el relevo, pero su alcance queda implícito. El repasador mojado puede hacer pensar que la taza se movió durante el cambio de manos · Poner «En el relevo, la taza no bajó ni un centímetro».
 - AJUSTA · «con el renglón en blanco al lado.» · Lucía acaba de darle un minuto a Pedro, así que cuesta entender por qué deja vacía su casilla de cuánto aguanta · Agregar «El minuto era lo que había durado la prueba. Su límite seguía sin medir».
-- AJUSTA · «Era de una casa ajena, y Kreimer no la iba a denunciar» · «Era de una casa ajena» deja impreciso qué se llevó Lucía de lo de Kreimer y por qué aparece la posibilidad de una denuncia justo al devolver los cuadernos · Cambiar el arranque por «La carpeta con el informe se la había llevado de lo de Kreimer».
+- AJUSTA · «Era de una casa ajena, y Kreimer no la iba a denunciar» · «Era de una casa ajena» deja impreciso qué se llevó Lucía de lo de Kreimer y por qué aparece la posibilidad de una denuncia justo al devolver los cuadernos · Cambiar el arranque por «La carpeta con el informe se la había llevado de la casa de Kreimer».
 
 CLARIDAD: 7
 BLOQUEANTES: 2
