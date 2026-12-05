@@ -198,8 +198,6 @@ Lucía le pasó el teléfono. Dekker abrió la primera foto. Era la letra aleman
 
 —Junto al cajón, los contadores de radiación se callan. Cuando me aparto, vuelven a contar. —Dekker abrió la foto siguiente—. Acá hay dos horas al margen, una arriba de la otra, y entre las dos falta la tarde. Richter no se acuerda de esa tarde, y los dos relojes la cuentan igual.
 
-Lucía arrimó la planilla al teléfono, hasta que el borde del papel tocó la pantalla.
-
 —Pfister escribe *Aufhebung der Trägheit* —dijo Dekker—. Anulación de la inercia. Con esa palabra la empresa compró el proyecto. —Pasó de foto—. Y Richter, en la hoja once: Z nunca empujó nada.
 
 —Aquieta lo que uno tiene presente —dijo Lucía—. Lo que ve, lo que oye, lo que toca. Nada más.
@@ -234,7 +232,7 @@ Lucía rayó con el lápiz la franja de playa que quedaba debajo de la ladera, d
 
 —¿Y lo que rueda? —dijo Facundo—. Se te cae una bolsa de papas y no se quedan donde cayó.
 
-—Las piedras sueltas pueden llegar a los costados, con la franja vacía y todo. Lo que vuela la ladera son las cargas, y las cargas son para cuando el casco quede a la vista. Olaciregui va a estar acá abajo, dando órdenes, con trescientas personas y una cámara enfrente. Él es el seguro.
+—Las piedras sueltas pueden llegar a los costados, con la franja vacía y todo. Lo que vuela la ladera son las cargas, y las cargas son para si no pueden hundir el casco. Olaciregui va a estar acá abajo, dando órdenes, con trescientas personas y una cámara enfrente. Él es el seguro.
 
 —¿Y si no? —dijo Nadia.
 

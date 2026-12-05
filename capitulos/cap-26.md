@@ -210,7 +210,7 @@ Facundo juntó las migas de la tabla y fue a tirarlas en la pileta, a oscuras, a
 
 Facundo freía huevos en la plancha. Pedro había dejado la ventana cuando aclaró y estaba en su silla con otra taza.
 
-Quedaba una entrada en la última hoja, la del canto quemado, y Dekker la dejó para después. La anterior era de la misma noche de la costa, escrita en el bote, antes de bajar. Hablaba de un muchacho argentino con un farol, metido en el agua.
+Quedaba una entrada en la última hoja, la del canto quemado, y Dekker la dejó para después. La anterior era de la misma noche de la costa, escrita en el bote, antes de que Dalldorf bajara. Hablaba de un muchacho argentino con un farol, metido en el agua.
 
 Lucía copió la traducción de Dekker en una hoja limpia y al margen puso «J. F.». Dio la vuelta a la mesa y dejó la hoja al lado de la taza de Pedro, con la constancia de 1997 debajo, asomada un dedo.
 

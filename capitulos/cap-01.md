@@ -158,7 +158,7 @@ El primer espectro de la inclusión dio litio, mucho para una roca y con una pro
 
 El estudiante volvió a su silicio. Lucía limpió la inclusión con el haz hasta comerse lo que había dejado el pulido, y la volvió a medir. El litio no estaba. Debajo de la contaminación, la piedra tenía iridio.
 
-Lanzó un perfil en profundidad: el haz iba a ir comiendo la inclusión y midiendo el iridio a cada profundidad. Iba a tardar. Apoyó la lapicera en el cuaderno abierto para anotar el cráter. La lapicera tembló sobre el papel.
+Lanzó un perfil en profundidad, que iba a tardar. Apoyó la lapicera en el cuaderno abierto para anotar el cráter. La lapicera tembló sobre el papel.
 
 Por un segundo creyó que era su mano. A su padre el temblor le había empezado así, encima de un cuaderno, el año en que ella cumplió dieciséis. Se miró la mano. Estaba quieta, a dos centímetros de la lapicera.
 
