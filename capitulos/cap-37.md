@@ -6,13 +6,13 @@ Gastón la esperaba adentro, con la planilla de la playa en una carpeta de plás
 
 —Los tengo así desde la primera noche —dijo la jueza—. Dos se quedaron mirándolo y perdieron media hora sin enterarse. Siéntese, doctora.
 
-Tocó con la birome un oficio de Cancillería. Adjuntaba una nota de la embajada de Estados Unidos por el americano de la barranca, que Gendarmería había parado en el paso de Samoré, y avisaba que el casco lo iban a pedir para análisis por la vía del tratado. Cancillería le pedía prudencia.
+Tocó con la birome un oficio de Cancillería. Según el oficio, Gendarmería había parado en el paso de Samoré al americano de la barranca, y la embajada de Estados Unidos avisaba que iba a pedir el casco por la vía del tratado. Cancillería le pedía prudencia.
 
 —Lejos de acá, se duerme —dijo Lucía.
 
 —Eso lo voy a decidir yo. —La jueza abrió una carpeta—. En el parte de Prefectura, el capitán Freire dice que las horas las tiene usted en una planilla.
 
-Gastón le pasó la carpeta por encima del hombro, y Lucía dejó la planilla sobre la mesa.
+Gastón le alcanzó la planilla desde atrás, y Lucía la dejó sobre la mesa.
 
 —¿Cómo sabe lo que dice este papel? —preguntó la jueza, después de advertirle que no estaba obligada a declarar contra sí misma.
 
@@ -84,15 +84,15 @@ Lejos del tronco, la Chola se sentó en la nieve, de cara a la ceniza. Cuando Lu
 
 —Ella también, desde el miércoles.
 
-El miércoles subió al piso de Kreimer con bolas de fraile de la panadería de la esquina. El policía federal le pidió el documento y anotó el número en una hoja.
+El miércoles subió al piso de Kreimer con bolas de fraile de la panadería de la esquina.
 
-—Diez minutos, señora —dijo.
+—Diez minutos, señora —le dijo el policía federal.
 
 Una enfermera salía con la bandeja del desayuno entera, con el film todavía puesto. —Tiene cáncer de páncreas. Ya no le pasa ni el té —le dijo a Lucía.
 
 Kreimer tenía puesto un pulóver de cuello alto encima del camisón, y al cuello le sobraban dos dedos.
 
-Ella dejó la bolsa de las facturas en la mesa de luz y se sentó en la silla de las visitas. Él limpió los anteojos con el borde de la sábana y se los puso.
+Ella dejó la bolsa de las facturas en la mesa de luz. Él limpió los anteojos con el borde de la sábana y se los puso.
 
 —Las tres y doce —dijo Lucía.
 
@@ -106,9 +106,7 @@ Lucía le corrió la bolsa en la mesa de luz hasta donde él la alcanzaba con la
 
 Él asintió con la cabeza, una sola vez, y no le corrigió nada. —Gracias, querida.
 
-Ella salió. El policía anotó la hora en su hoja.
-
-El jueves, al subir a ver a Pedro, bajó del ascensor dos pisos antes. La silla de plástico estaba vacía contra la pared. Por la puerta abierta se veía la cama deshecha, con el colchón desnudo. Una enfermera que doblaba la frazada le dijo que había sido esa madrugada. Subió los dos pisos que faltaban por la escalera.
+El jueves, al subir a ver a Pedro, Lucía bajó del ascensor dos pisos antes. La silla de plástico estaba vacía contra la pared. Por la puerta abierta se veía la cama deshecha, con el colchón desnudo. Una enfermera que doblaba la frazada le dijo que había sido esa madrugada. Subió los dos pisos que faltaban por la escalera.
 
 Pedro estaba sentado en la cama, sin el suero, con una pelota de goma roja en la mano derecha. Los dedos no llegaban a tocarse alrededor de la goma. —¿Pasaste por abajo? —preguntó.
 
@@ -142,7 +140,7 @@ Salió por la barrera de a pie. El molinete giró para afuera.
 
 * * *
 
-El jueves 10, a la tarde, la resolución estaba impresa sobre la mesa larga del ahumadero. Nadia empezó por el final: «No ha lugar». Estados Unidos había pedido el elemento por la vía del tratado, y la audiencia por ese pedido quedaba fijada para el lunes 21. El 27 de julio la jueza había mandado el casco al pabellón viejo del Centro Atómico, donde seguía bajo custodia de Prefectura. A Lucía la jueza le ordenaba abstenerse de todo contacto. Citaba una sola línea:
+El jueves 10 llegó la resolución, y en el ahumadero Nadia la leyó empezando por el final: «No ha lugar». Estados Unidos había pedido el elemento por la vía del tratado, y la audiencia por ese pedido quedaba fijada para el lunes 21. La jueza había mandado el casco al pabellón viejo del Centro Atómico, bajo custodia de Prefectura. A Lucía le ordenaba abstenerse de todo contacto. Citaba una sola línea:
 
 > Conforme lo consignado por la propia presentante en la planilla acompañada, «fuera de la Anomalía, se duerme».
 
@@ -158,13 +156,13 @@ El martes llegó Gastón con la nota técnica que su amigo de Hermanus iba a hac
 
 El teléfono de Malena estaba en el medio de la mesa, en altavoz, con Pedro del otro lado, en Mar del Plata. Lucía puso la nota encima de la resolución. —Lo voy a hacer igual —dijo—. El sábado 19, de noche, en el pabellón.
 
-—Una persona inmóvil todo ese tiempo —dijo Nadia—. Aunque la cuide. Al tercer día ya no alcanza con suero. Sonda, darla vuelta, la piel del sacro.
+—¿Inmóvil cuántos días? —dijo Nadia—. Al tercero ya no alcanza con suero.
 
-—Sola son setenta y siete días, y me mata —dijo Lucía, dio vuelta la resolución y escribió en el dorso—. Es el techo, con el casco dormido. Pido las primeras noches de papá, la comisión y la chica entera, y lo cuento desde lo que pagué en la cámara. Mirado, baja.
+—Sola son setenta y siete días, y me mata. —Lucía dio vuelta la resolución y escribió en el dorso—. Es el techo con el casco dormido, para lo que pido: las primeras noches de papá, la comisión y la chica entera. Lo cuento desde lo que pagué en la cámara. Si lo miran, baja.
 
 —En Capilla éramos veinticuatro —dijo Nadia.
 
-—Y Ismael, que era el foco, pagó más o menos la séptima parte. Si con ciento ochenta se sostiene, a mí me tocan once días, y a cada uno de ellos de seis a diez horas. Vos prepará para once días; yo espero menos.
+—Y Ismael, que era el foco, pagó más o menos la séptima parte. Si con ciento ochenta se sostiene, a mí me tocan once días, y a cada uno de ellos de seis a diez horas. Espero menos.
 
 —¿Ciento ochenta de dónde?
 
@@ -192,7 +190,7 @@ Malena abrió un cuaderno sobre la mesa. Desde principios de septiembre tenía a
 
 —Va a ir preso igual.
 
-—Por lo que hizo él. Tu video no lo agrega.
+—Que vaya por abrir, no por tu video.
 
 Malena cerró el cuaderno. —La apertura, sin cámara —dijo.
 
@@ -212,11 +210,11 @@ La lápida decía «Raúl Etchart» y los dos años. Susana sacó las flores vie
 
 —No. Lo primero que voy a pedir es la comisión —dijo Lucía—. Lo que dije yo. Para que nadie diga que elegí qué mostrar. Delante de ciento ochenta personas, mamá. Delante de vos, que me planchaste la…
 
-Lucía abrió la boca para seguir y le salió un ruido de garganta, alto, que llegó hasta un hombre que barría dos filas más allá. Se tapó la cara con el antebrazo. El llanto le venía en golpes, como la tos. Aguantó de pie todo lo que pudo, frente a la piedra, con los hombros que se le iban para adelante.
+Lucía abrió la boca para seguir y le salió un ruido de garganta, alto. Dos filas más allá, un hombre dejó de barrer. El llanto le venía en golpes, como la tos.
 
 Susana se le paró a la izquierda, tan cerca que le tocaba la manga. —Yo también estaba —dijo—. Ponete a mi lado.
 
-Lucía bajó en cuclillas contra la lápida, con la espalda en la piedra fría y las rodillas contra el pecho, y siguió llorando ahí, con la boca abierta, mojándose la manga de la campera. El hombre de la escoba dejó de barrer. Susana no le hizo ninguna seña para que se fuera. Del bolsillo, Lucía sacó el cronómetro y lo abrió con el pulgar, sin mirarlo, para tomar la hora.
+Lucía bajó en cuclillas contra la lápida, con la espalda en la piedra, y siguió llorando ahí, con la boca abierta. Del bolsillo sacó el cronómetro y lo abrió con el pulgar, sin mirarlo, para tomar la hora.
 
 Susana le cerró la tapa del cronómetro con la palma y le dejó la mano encima, apretada, hasta que la tapa hizo clic. Cuando Lucía pudo respirar por la nariz, Susana la levantó tirándole del codo y juntó las flores viejas en el plástico de las nuevas. Miró la lápida. —Raúl —dijo.
 
@@ -234,7 +232,7 @@ Pedro llegó del aeropuerto poco antes de las diez, en un remís. Estaba más fl
 
 —Comemos guiso hasta las ocho y volvemos el sábado que viene.
 
-Todavía no había cámaras. El pabellón viejo estaba pegado al cerco. Su puerta, cruzada por la faja del juzgado, quedaba a unos pasos del portón de servicio del alambre, cerrado con una cadena y un candado. Los tres prefectos estaban del lado de adentro, entre el portón y la puerta. Un muchacho de Cosquín había enganchado los dedos en el rombo del alambre.
+Todavía no había cámaras. El pabellón viejo estaba pegado al alambre, a unos pasos de un portón de servicio con cadena y candado. Los tres prefectos estaban del lado de adentro, entre el portón y la puerta cruzada por la faja del juzgado. Un muchacho de Cosquín había enganchado los dedos en el rombo del alambre.
 
 —Nadie toca el alambre —le dijo Lucía—. Nadie entra antes de que él decida.
 
@@ -244,7 +242,7 @@ El oficial miró por encima de los anteojos a la gente de las mantas, que había
 
 Del cinturón, el oficial sacó un llavero. Abrió el candado, desenrolló la cadena y la dejó colgando del alambre. Empujó el portón hacia adentro. Caminó hasta la puerta del pabellón, metió la llave y abrió. La faja se partió por el medio, sobre el sello, con un ruido de papel seco.
 
-Uno de los otros dos se corrió contra el alambre. El tercero se plantó al lado de la puerta, se llevó la radio a la boca y habló sin sacarle los ojos de encima al oficial: «Puesto pabellón a Bariloche. El oficial de guardia abrió el portón y la puerta. Hay civiles ingresando. Solicito instrucciones». El oficial le sostuvo la mirada y lo dejó terminar.
+Uno de los otros dos se corrió contra el alambre. El tercero se plantó al lado de la puerta, se llevó la radio a la boca y habló sin sacarle los ojos de encima al oficial: «Puesto pabellón a Bariloche. El oficial de guardia abrió la puerta del pabellón. Solicito instrucciones». El oficial le sostuvo la mirada y lo dejó terminar.
 
 La gente empezó a entrar de a dos, por el lado que el tercer prefecto dejaba libre, con las colchonetas a cuestas. Lucía entró entre los primeros. Al pasar vio a Malena en la vereda, de espaldas al portón, con el teléfono en la oreja: «Sí. Abierta. Frente al Centro Atómico. Ahora». Pedro cruzó el portón y se puso en la puerta del pabellón.
 
@@ -300,7 +298,7 @@ Susana entró del brazo de un voluntario y se sentó en la colchoneta de la izqu
 
 —Cronometrá vos —dijo Lucía, y le dio el cronómetro de su padre a Gastón.
 
-Gastón lo abrió sobre la planilla. Lucía se sacó la campera y se la dio a Nadia. Se sentó entre el casco y Susana. Le tomó la mano a su madre, que estaba fría y apretaba. Apoyó la palma desnuda en el casco, sobre el borde áspero donde faltaba una astilla. —Lo que yo dije en 2003, ante la comisión —dijo en voz alta, para que la oyeran las cuatro filas—. Las noches de mi padre, las primeras. Y la diecisiete. La chica de los nombres. Entera.
+Gastón lo abrió sobre la planilla. Lucía se sentó entre el casco y Susana y le tomó la mano. Estaba fría y apretaba. Apoyó la palma desnuda en el casco, sobre el borde áspero donde faltaba una astilla. —Lo que yo dije en 2003, ante la comisión —dijo en voz alta, para que la oyeran las cuatro filas—. Las noches de mi padre, las primeras. Y la diecisiete. La chica de los nombres. Entera.
 
 En la puerta, Pedro la estaba mirando a ella.
 

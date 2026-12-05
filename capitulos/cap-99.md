@@ -2,7 +2,7 @@
 
 > *A young pilgrim who spent the night of 22 July on the beach described a bay in fog and an island of stone.*
 
-El teléfono avisó que se estaba recalentando y oscureció la pantalla. Abigail lo dejó en el piso de cemento, a la sombra de la silla, para que se enfriara. En la galería de atrás de la casa de su abuela la sombra de la chapa no llegaba al escalón, y la tierra del patio, roja, devolvía la luz blanca de las tres de la tarde de noviembre. La chapa crujía con el calor.
+El teléfono avisó que se estaba recalentando y oscureció la pantalla. Abigail lo dejó en el piso de cemento, a la sombra de la silla, para que se enfriara. En la galería de atrás de la casa de su abuela, la chapa crujía con el calor de noviembre.
 
 > *In a house with a veranda a woman was singing to a fair-haired boy, in a language the pilgrim did not know, «with little clicks of the tongue, like drops on a tin roof». The pilgrim saw her from behind and did not see her face.* («una señora que cantaba, en una casa con galería»)
 
@@ -28,7 +28,7 @@ Desde chica, Abigail sabía que había un nombre, por cómo se callaban las tía
 
 —La hermana chica. Estaba en la isla con ella y salió viva. Era mi abuela.
 
-Lo dijo con la misma voz con que le contaba quién se había casado con quién en el pueblo. Después dijo el nombre. Eran dos palabras, y cada una empezaba con un chasquido; en la segunda, el chasquido salía del costado de la lengua, de atrás, donde Abigail nunca lo ponía bien. Terminaba en *-s*, la marca del femenino singular. Abigail lo repitió.
+Lo dijo con la misma voz con que le contaba quién se había casado con quién en el pueblo. Después dijo el nombre. Eran dos palabras, y cada una empezaba con un chasquido. En la segunda, el chasquido salía del costado de la lengua, de atrás, donde Abigail nunca lo ponía bien. Abigail lo repitió.
 
 —Más atrás —dijo la abuela—. Con la lengua, no con los dientes. Parecés de Windhoek.
 
@@ -50,9 +50,9 @@ Abigail levantó el teléfono del piso, ya frío. Había encontrado el nombre de
 
 —Vos también lo decís mal. Y yo sé que es el mismo.
 
-Abigail escribió en inglés. Puso su cargo en el Servicio Geológico de Namibia y la caída del campo que consignaba la nota técnica de un tal Gastón Quiroga, a las dos y catorce del 23 de julio, sin correlato regional. De la resolución de una jueza copió la línea que venía de la planilla de una física: «fuera de la Anomalía, se duerme». Al final escribió que su familia podía tener relación con la mujer de la casa, y pidió hablar con la física que había sostenido la sesión.
+Abigail escribió en inglés. Se presentó con su cargo en el Servicio Geológico de Namibia. Citó la nota técnica de un tal Gastón Quiroga: una caída local del campo a las dos y catorce del 23 de julio. De la resolución de una jueza copió la línea que venía de la planilla de una física: «fuera de la Anomalía, se duerme». Al final escribió que su familia podía tener relación con la mujer de la casa, y pidió hablar con la física que había sostenido la sesión.
 
-La abuela tiró otra piedrita al patio. Abigail apretó «enviar» con el nombre en la boca, contra el paladar, donde su abuela le había dicho que se hacía el chasquido.
+La abuela tiró otra piedrita al patio. Abigail apretó «enviar» con el nombre en la boca y probó otra vez el segundo chasquido, con la lengua más atrás, como le había dicho su abuela.
 
 * * *
 
@@ -88,7 +88,7 @@ Rosa se rio y dijo algo en guaraní que hizo reír a la auxiliar. Pedro sopló l
 
 Rosa cortó la primera porción y se la puso a Javier en el plato. Le dejó la cuchara al lado y esperó hasta que él la agarró.
 
-Abigail llegó a las cinco menos cuarto, con una caja de cartón en los brazos y la etiqueta de aduana todavía pegada. Saludó en inglés, despacio, y dejó que Malena tradujera aunque Lucía ya la había entendido.
+Abigail llegó con una caja de cartón en los brazos. Saludó en inglés, despacio, y Lucía la entendió antes de que Malena tradujera.
 
 —Son dátiles confitados de mi pueblo —dijo, y Malena lo repitió en castellano—. Son blandos.
 
@@ -100,13 +100,13 @@ Javier comía. Cuando entró un enfermero con la bandeja de los remedios, dejó 
 
 Abigail se quedó de pie, y Lucía no le preguntó a qué venía. El nombre lo había oído una vez, adentro, en septiembre, y no sabía hacer esos sonidos con la boca. Lucía recordó la anotación de Rosa del 28 de marzo. Javier había hecho un ruido con la lengua, como cuando la llamaba de noche.
 
-Al rato Abigail sacó el teléfono y fue hacia la puerta del *deck*, para llamar lejos de la fiesta. Lucía la vio buscar un número en la lista.
+Al rato Abigail sacó el teléfono y fue hacia la puerta del *deck*. Lucía la vio buscar un número en la lista y entendió que iba a llamar lejos de la fiesta.
 
 —Acá.
 
 Abigail se dio vuelta. Lucía le señaló la silla vacía al lado de la de Javier.
 
-Entonces Abigail volvió. Se paró al lado de la silla, junto a Javier, sin sentarse, y llamó. Habló en la lengua de los chasquidos. Puso el altavoz.
+Abigail volvió, se paró junto a Javier, sin sentarse, y llamó. Habló en la lengua de los chasquidos. Puso el altavoz.
 
 Del otro lado contestó una voz de mujer vieja, lenta, con el ruido de una casa de noche atrás. Para Lucía eran clics secos y separados, cada uno con su silencio. Entendió una sola palabra en el medio, porque era un nombre que conocía: Abigail.
 
@@ -124,11 +124,11 @@ Preguntó despacio, para que Malena lo pasara: si alguien le había dicho esa pa
 
 —Tráigalo, Rosa —dijo.
 
-Rosa fue a la guardia y volvió con un cuaderno de tapa azul igual al otro, ya lleno, con las hojas abombadas de tanta birome. Era el del año pasado. Lo abrió sobre la mesa y fue para atrás, buscando marzo. En octubre se detuvo un segundo y pasó la hoja. Lucía, que estaba al lado, alcanzó a leer el renglón de costado, en verde:
+Rosa volvió de la guardia con el cuaderno del año pasado, otro de tapa azul, ya lleno, y fue para atrás buscando marzo. En octubre se detuvo un segundo y pasó la hoja. Lucía, al lado, alcanzó a leer el renglón de costado:
 
 «11/10, 13.30. Vino la doctora. Le hizo la venia. Comió todo».
 
-Rosa llegó a marzo y dejó el cuaderno abierto entre la torta y los dátiles. El renglón era este:
+Rosa llegó a marzo y dejó el cuaderno abierto entre la torta y los dátiles:
 
 «28/3, 03.40. Hizo un ruido con la lengua, como para llamar a un caballo. Lo repitió tres veces. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo».
 
@@ -146,7 +146,7 @@ En el teléfono, la abuela cortó primero. Rosa recuperó la birome y, debajo de
 
 «2/3, 17.20».
 
-Rosa cerró el cuaderno. En octubre Lucía había encontrado en las fotocopias de Malena, en el informe de la embajada de 1947, «E. Vogel, born Lüderitzbucht» y «Age about 45». Si el chico de cuatro o cinco años que había visto era Vogel, la escena podía situarse hacia 1906. En su registro había escrito entonces lo único que tenía: «26°38′S 15°09′E. 1906. Un nombre».
+Rosa cerró el cuaderno. En octubre, en las fotocopias de Malena, Lucía había encontrado el informe de la embajada de 1947: «E. Vogel, born Lüderitzbucht», «Age about 45». Si el chico de cuatro o cinco años que había visto era Vogel, la escena podía situarse hacia 1906. En su registro había escrito entonces lo único que tenía: «26°38′S 15°09′E. 1906. Un nombre».
 
 —La oí yo —dijo Lucía—. En septiembre. Al final, cuando ya no había nadie.
 
@@ -154,9 +154,7 @@ Malena tradujo. Abigail esperó.
 
 —No le vi la cara. La casa daba a la bahía de Lüderitzbucht. Creo que el chico que la llamaba era Vogel, el pasajero del submarino que dijo que había nacido ahí. Y que el recuerdo era de él de grande, cuando tocó el casco en Silesia, con el uniforme de las SS. Ese contacto lo vi en la ronda de Capilla.
 
-Malena lo pasó al inglés. No tuvo que buscar ninguna palabra.
-
-—Lo junté en octubre —le dijo Lucía a Abigail, y Malena tradujo eso también.
+—Lo junté en octubre —le dijo Lucía a Abigail. Malena tradujo.
 
 —*I wrote in November* —dijo Abigail.
 

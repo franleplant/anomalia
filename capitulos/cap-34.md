@@ -1,6 +1,6 @@
 # El alba
 
-Pasadas las dos, Pedro tenía a un ausente agarrado por debajo de los brazos, con el brazo bueno, y la borda de la lancha contra la cadera. La piedra donde se había sentado el de los guantes estaba vacía. Arriba, en la ladera, una piedra suelta rodó un trecho y se paró. Al rato rodó otra, más arriba. Alguien subía, y no se apuraba. Pedro se enderezó, y las dos mantas se le fueron de los hombros al agua.
+Pasadas las dos, Pedro sostenía a un ausente con el brazo bueno, junto a la borda de la lancha. La piedra donde se había sentado el de los guantes estaba vacía. Arriba, en la ladera, una piedra suelta rodó un trecho y se paró. Al rato rodó otra, más arriba. Alguien subía, y no se apuraba. Pedro se enderezó, y las dos mantas se le fueron de los hombros al agua.
 
 Había abierto los ojos pasada la medianoche en el cartón del primer fuego, con tres fogones donde antes había velas. El temblor le llegó después, y Nadia se lo cortó sin decir nada: una manta, otra encima y un termo entre las rodillas. Cuando pudo pararse, le llevó a Tomás otra manta del fogón. El viejo estaba de pie en la orilla, con los zapatos en el agua y la cara hacia la ladera, y la aceptó sin darse vuelta.
 
@@ -106,13 +106,13 @@ La lancha se apartó. Tomás seguía en el agua, y Lucía ya mandaba el viaje si
 
 * * *
 
-La lancha bordeó la tierra caída, entre ramas de coihue que flotaban con las hojas verdes. La teniente pasó tan pegada que una raíz le raspó la borda.
+La lancha bordeó la tierra caída, entre ramas de coihue que flotaban con las hojas verdes.
 
-—Agárrela, capitán —dijo, sin mirar atrás.
+—Agárrela, capitán —dijo la teniente, sin mirar atrás.
 
-Pedro le sostuvo la cabeza a Malena con la mano buena. En la playa del costado había un fuego nuevo, arriba del canto rodado, contra los primeros árboles. Dos peregrinos le echaban leña blanqueada de la orilla. La teniente varó la lancha de proa, y entre tres bajaron a Malena y la acostaron en un cartón, al lado de los otros que había cruzado la lancha. Pedro saltó al agua, cayó de rodillas y se levantó.
+Pedro le sostuvo la cabeza a Malena con la mano buena. En la playa del costado había un fuego nuevo, contra los primeros árboles. La teniente arrimó a la orilla. Entre tres bajaron a Malena y la acostaron en un cartón, al lado de los otros que había cruzado la lancha. Pedro saltó al agua, cayó de rodillas y se levantó.
 
-En el borde estaban Funes y sus seis, con las armas colgadas. Habrían cruzado por el bosque antes del derrumbe. Los ausentes quedaban a sus pies, en hilera sobre la nieve. Pedro se sentó junto a Malena de cara a los siete, con el fuego a la espalda, y le agarró la mano que había estado en el casco. Estaba helada y floja en la suya.
+En el borde del bosque estaban Funes y sus seis, con las armas colgadas. Los ausentes quedaban a sus pies, en hilera sobre la nieve. Pedro se sentó junto a Malena de cara a los siete, con el fuego a la espalda, y le agarró la mano que había estado en el casco. Estaba helada y floja en la suya.
 
 —Ya salimos, Male —le dijo.
 
@@ -136,13 +136,13 @@ Por el agua, al pie de la loma, venía un hombre solo. El agua le llegaba primer
 
 Pedro quiso pararse para ir hasta el agua, a ver la otra punta. Se paró, y la nieve le llegó a la cara.
 
-Lo dieron vuelta. Nadia, que había cruzado en uno de los últimos viajes con la mochila del suero, le metió una manta debajo y otra encima, y llamó a dos peregrinos para que se le acostaran uno de cada lado. Le buscó el pulso en el cuello. Sacó una bolsa de suero que traía adentro de la campera, contra el cuerpo, y le pinchó el brazo izquierdo.
+Lo dieron vuelta y lo acostaron en un cartón. Nadia, que había cruzado en uno de los últimos viajes, lo tapó con una manta y le buscó el pulso en el cuello. Llamó a dos peregrinos para que se le acostaran uno de cada lado. Le pinchó el brazo izquierdo y le colgó una bolsa de suero de una rama clavada en la nieve.
 
 —Quieto —dijo—. Horizontal. Usted no se para más.
 
 —Tomás.
 
-—Con nevada, usted para allá no vuelve a cruzar hasta la luz. —Le colgó la bolsa de una rama clavada en la nieve—. Esto es lo que hay.
+—Con nevada, usted para allá no vuelve a cruzar hasta la luz. Esto es lo que hay.
 
 —Mi hija.
 
@@ -158,7 +158,7 @@ Pedro tenía un dolor en el medio del pecho, chato, que no se iba. Se lo guardó
 
 La lancha se llevó al último ausente, y dentro de la piedra blanca no quedó nadie que cargar. Los fogones ardían solos entre las mantas pisadas. En la orilla estaban Dekker y Gastón, y en el agua, Tomás.
 
-Lucía fue hacia él con la linterna para arriba. Encima de Tomás colgaban piedras de todos los tamaños, algunas tan bajas que casi tocaban el agua. Buscó junto al casco un pedazo de agua que no tuviera nada encima. A la izquierda de él, a un paso, el haz subió limpio hasta la nieve. Se metió ahí. El frío le agarró las piernas y le cortó el aire.
+Lucía fue hacia él con la linterna para arriba. Encima de Tomás colgaban piedras de todos los tamaños. A la izquierda de Tomás, a un paso, el haz subió limpio hasta la nieve, sin una piedra. Se metió en el agua por ahí. El frío le agarró las piernas y le cortó el aire.
 
 —Nadia dijo que el que volvió no entra dos veces —dijo Gastón desde la orilla.
 
@@ -172,7 +172,7 @@ Tomás no la miró. Tenía la boca morada y los ojos en las piedras de los fuego
 
 Tomás sacó la mano. Nada de lo que ella había pedido se movió.
 
-Lucía paró el cronómetro con el pulgar de la mano de la linterna. Lo había largado cuando las piedras se quedaron quietas en el aire, y marcaba cuarenta y un minutos.
+Lucía paró el cronómetro. Lo había largado cuando las piedras se quedaron quietas en el aire, y marcaba cuarenta y un minutos.
 
 Las otras cayeron dentro del radio, las más bajas primero, sobre los fogones y las mantas. Un fuego reventó en chispas y se apagó en la nieve.
 
@@ -206,9 +206,9 @@ Gastón se agachó al lado de Pedro. Estaba mojado hasta el pecho y le castañet
 
 —Vos también, al fuego —le dijo Nadia a Gastón, sin levantar la vista de Tomás—. Sacate eso mojado o te acuesto al lado.
 
-Gastón se sacó la campera chorreando y se sentó tan cerca del fuego que le humearon las rodillas. La lancha volvió una vez más. La teniente traía a Lucía en brazos y la subió por el canto rodado hasta el cartón de al lado de Malena. Lucía tenía la mano derecha mojada hasta el codo. En la lancha faltaba Dekker, y Pedro entendió que se había quedado con la mano en el casco. Pedro tenía al lado, debajo de las mantas, la cara gris de Tomás.
+Gastón se sacó la campera chorreando y se sentó tan cerca del fuego que le humearon las rodillas. La lancha volvió una vez más, con Lucía y sin Dekker. Pedro supuso que Dekker se había quedado con la mano en el casco. La teniente la acostó, todavía inmóvil, en el cartón de al lado de Malena.
 
-—Salió el último ausente, Tomás —le dijo, bajo.
+—Salió el último ausente, Tomás —le dijo Pedro, bajo.
 
 Los peregrinos de los costados le daban calor y olor a lana mojada. A Tomás la nieve se le juntaba en la frente y no se derretía.
 
@@ -268,7 +268,7 @@ El gendarme que lo tenía miró a Funes. Funes se metió la mano en la campera y
 
 Funes sacó la piedra de Julián y se la dio. Nadia la guardó en la mochila, entre las bolsas vacías, y volvió con sus ausentes.
 
-La lancha de Prefectura entró al Brazo con la luz, y detrás, remolcado, el pontón con la grúa. Traía dos guardaparques y los buzos de traje negro que venían para el reconocimiento de la mañana. Dos prefectos subieron por el canto rodado con una camilla de verdad. El de más grado se agachó y le habló a Nadia, no a él.
+La lancha de Prefectura entró al Brazo con la luz, y detrás, remolcado, el pontón con la grúa y los buzos para el reconocimiento. El prefecto de más grado se agachó junto a la camilla y le habló a Nadia, no a él.
 
 —La primera lancha que vuelve, se lo lleva —dijo Nadia—. Le duele el pecho desde que se cayó.
 
@@ -290,10 +290,6 @@ El de más grado se enderezó y llamó a uno joven, de anteojos, con una libreta
 
 —Freire, Pedro. Capitán de navío, retirado.
 
-—¿Documento?
-
-—En una campera, del otro lado. La tiene Dekker, que está en el agua.
-
 En 1984, al dejar la guardia del galpón de buzos, Pedro había firmado «sin novedad». Pedro empezó por la hora.
 
 Contó la noche desde que oscureció, con el nombre de quien había mandado seguir izando con gente sentada en la rampa. El oficial escribía despacio. Cuando no entendía, preguntaba, y Pedro lo repetía más corto.
@@ -306,7 +302,7 @@ Contó la noche desde que oscureció, con el nombre de quien había mandado segu
 
 —Ya termino.
 
-Pedro siguió con lo que él sabía de la orden de clausura de 1953, del croquis y de las tres cargas. Dijo que había visto los tres cajones del custodio de guantes de cuero y después su piedra vacía, y que había oído a alguien subir a oscuras antes de los tres golpes. Para él, las cargas las había hecho estallar ese hombre, el que ahora custodiaban dos gendarmes. Le repitió, con las mismas palabras, lo que Olaciregui le había anunciado en el muelle quemado de Tomás: «Si no se puede, lo cerramos con lo que haya adentro». Le aclaró al oficial que eso lo había oído y que lo que seguía lo deducía él, y que lo firmaba igual.
+Pedro siguió con la orden de clausura de 1953, el croquis y las tres cargas. Dijo que había visto al de los guantes subir los tres cajones. Después había visto vacía la piedra donde se sentaba el hombre, y había oído a alguien subir a oscuras antes de los tres golpes. Para él, el de los guantes había hecho estallar las cargas. Le repitió lo que Olaciregui le había dicho en el muelle quemado de Tomás: «Si no se puede, lo cerramos con lo que haya adentro». Le aclaró al oficial que eso lo había oído y que lo que seguía lo deducía él, y que lo firmaba igual.
 
 —Por orden del contraalmirante retirado Ernesto Olaciregui —dijo.
 
@@ -326,15 +322,11 @@ Olaciregui tenía los ojos en el agua. El oficial escribió, y Pedro vio salir d
 
 —Voladura. Ponga voladura.
 
-El oficial borró con la otra punta del lápiz y volvió a escribir. Pedro dijo quién había sostenido las piedras y hasta cuándo.
+El oficial lo corrigió.
 
-—¿Cuánto tiempo, señor?
+—¿Muertos?
 
-—Hasta que salió el último ausente.
-
-—¿El nombre?
-
-—Tomás Yáñez. La enfermera lo dio por muerto a las tres y cincuenta.
+—Uno. Tomás Yáñez. Sostuvo las piedras hasta que salió el último ausente. La enfermera lo dio por muerto a las tres y cincuenta.
 
 —Yáñez, ¿cómo se escribe?
 

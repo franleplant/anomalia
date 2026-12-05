@@ -10,7 +10,7 @@ Los demás fueron despertando desde la madrugada, con frío y sed, a medida que 
 
 Su padre decía de noche una palabra con chasquidos que Rosa no sabía escribir, y Pedro esperaba oírla en alguna de esas bocas. Nadie la dijo.
 
-Ismael despertó de costado en su colchoneta, a la cabeza de la fila. Se sentó, se sacó la campera de *jean*, se pasó la túnica clara por encima de la cabeza y la dobló sobre la colchoneta. Se volvió a poner la campera. —La Comunidad se terminó —dijo, a los que tenía cerca—. Lo que hay ahora es esto.
+Ismael despertó de costado en su colchoneta, a la cabeza de la fila. Se sentó, se sacó la túnica clara y la dobló sobre la colchoneta. —La Comunidad se terminó —dijo, a los que tenía cerca—. Lo que hay ahora es esto.
 
 —¿Y los Hermanos, Ismael? —le preguntó una mujer de Cosquín, de su fila, que se le había acercado de rodillas.
 
@@ -22,15 +22,15 @@ Ismael le hizo una seña a Nadia y dictó los suyos. Dos ya tenían cruz. La muj
 
 Susana despertó antes que su hija. Le dictó a Nadia lo primero que había oído: una sala con ventana al lago, un hombre de bigote que escribía y su hija a los veintidós diciendo «confusión» y «de noche». Nadia lo anotó con la hora. Después Susana se sentó en la colchoneta, buscó la mano de Lucía y no se la soltó más. Lucía seguía de costado junto al casco, como la habían dejado los voluntarios, con los ojos abiertos y la otra mano sobre la manta, y el suero bajaba de la viga hasta el brazo.
 
-Aclaró tarde, con nieve fina. La luz entró gris por la puerta y le dio a Pedro en la espalda. En las colchonetas, varios seguían sin parpadear. En la vereda, la olla de Facundo estaba vacía y fría junto a la parada. Llegaron dos camionetas de Gendarmería y estacionaron entre las cámaras. De la segunda bajó la jueza, con un abrigo de viaje y una carpeta. La seguían el secretario y un prefecto de más grado que los tres de la guardia.
+Aclaró tarde, con nieve fina. La luz entró gris por la puerta y le dio a Pedro en la espalda. En las colchonetas, varios seguían sin parpadear. Entre las cámaras de la vereda estacionó una camioneta de Gendarmería, y de ella bajó la jueza, con el secretario y un prefecto de más grado que los tres de la guardia.
 
 La jueza cruzó el portón abierto y se paró delante de Pedro. Miró la faja del juzgado, partida en el piso a los pies de él, con el sello en dos mitades. —Freire —dijo—. ¿Usted quién es acá?
 
 —De guardia, señora.
 
-La jueza le pidió la planilla a Gastón. Gastón se la trajo con el cronómetro abierto encima. Ella le preguntó a Malena si había filmado, y Malena dijo que la cadena, desde la pared, entera. El de anteojos estaba a dos metros, entre los otros dos prefectos.
+La jueza le pidió la planilla a Gastón, y Gastón se la alcanzó. A Malena le preguntó si había filmado. Malena dijo que había filmado toda la cadena desde la pared. El de anteojos estaba a dos metros, entre los otros dos prefectos.
 
-—Esto no es una declaración —le dijo la jueza a Pedro—. No le tomo juramento. Si no quiere contestar, no conteste. La puerta no está filmada. Por radio me dieron una versión. Quiero la de alguien que estaba. ¿Quién abrió?
+—Esto no es una declaración —le dijo la jueza a Pedro—. Si no quiere contestar, no conteste. La puerta no está filmada, y por radio me dieron una versión. Quiero la de alguien que estaba. ¿Quién abrió?
 
 —Pedro —le dijo Malena a su padre, desde la pared.
 
@@ -62,13 +62,13 @@ Pedro siguió en el marco.
 
 * * *
 
-En el hospital la pusieron en una sala del tercer piso, con una ventana a la calle y una silla de acompañante al lado. El médico de guardia escribió «estupor» y le pusieron una sonda por la nariz, sujeta con cinta a la mejilla. Le ponían pomada en los ojos, porque no los cerraba.
+En el hospital, el médico de guardia escribió «estupor». Le pusieron una sonda por la nariz. Como no cerraba los ojos, se los untaron con pomada.
 
-El martes llegaron los estudios. El médico joven se los explicó a Pedro en el pasillo, junto al ascensor. —Todo normal —dijo—. Eso es lo que no le sé explicar a nadie. Y usted no duerme.
+El martes llegaron los estudios. El médico joven se los explicó a Pedro en el pasillo. —Todo normal —dijo—. Eso es lo que no le sé explicar a nadie. Y usted no duerme.
 
 —Duermo.
 
-—En la silla. Las enfermeras me cuentan.
+—En la silla de acompañante. Las enfermeras me cuentan.
 
 Pedro hizo turnos con Susana y con Nadia. El cuarto día Susana lo encontró dormido y le puso una llave en la mano. —La de casa. La cama del cuarto de atrás está hecha.
 
@@ -94,11 +94,9 @@ A Pedro lo llamaron a otra sala, donde lo esperaba la jueza. Pedro entregó las 
 
 El secretario esperó con las manos sobre el teclado. Pedro no contestó.
 
-La jueza mandó abrir una de las cajas de cartón que la teniente había entregado esa mañana con el archivo de la Custodia. Adentro, arriba de todo, había una hoja de papel cebolla, sin membrete y sin firma, con el sello violeta «S.I.N.» corrido por la humedad.
+La jueza mandó abrir una de las cajas que la teniente había traído con el archivo de la Custodia. Arriba de todo había una copia carbónica sin firma, en papel cebolla, con el sello violeta «S.I.N.» corrido por la humedad. El secretario se la puso a Pedro sobre la mesa.
 
-—Una copia carbónica sin firma —dictó el secretario, y se la puso a Pedro sobre la mesa.
-
-Con dos dedos, Pedro la acercó y la leyó de a renglones. Arriba decía «Portador: C.C. P. Freire». Debajo, «Destinatario: Dr. O. Kreimer». Después venían los renglones cortos, a máquina: «Conclusión de la asesoría: contaminación por reactivo de litio». «R. E.: sin acceso a la sala desde la entrega»: Raúl Etchart, el padre de Lucía. «H-9: el fragmento desprendido se retira al archivo; la piedra, al lote»: la S-114 que Lucía le había mostrado en el Centro. El último estaba separado de los otros por un espacio: «Si el informe no se produce, se denunciará al Centro por tener material de la Armada sin autorización».
+Pedro la leyó de a renglones. «Portador: C.C. P. Freire». «Destinatario: Dr. O. Kreimer». «Conclusión de la asesoría: contaminación por reactivo de litio». «R. E.: sin acceso a la sala desde la entrega»: Raúl Etchart, el padre de Lucía. «H-9: el fragmento desprendido se retira al archivo; la piedra, al lote»: la S-114 que Lucía le había mostrado en el Centro. Y al final, aparte: «Si el informe no se produce, se denunciará al Centro por tener material de la Armada sin autorización».
 
 Pedro apoyó la mano de la férula sobre su propio nombre. —Ernesto Olaciregui —dijo—. Era mi jefe.
 
@@ -106,13 +104,13 @@ La jueza se lo dictó al secretario con la misma voz. Antes de irse, Pedro dejó
 
 Más tarde, en la vereda, salió la teniente. —No declaró —dijo—. Ni el nombre. Pidió un té. Buenas tardes, capitán.
 
-El miércoles 30, a media mañana, Pedro estaba en la silla de acompañante con el diario cerrado sobre las rodillas. Lucía parpadeó. Fue un parpadeo solo, después otro. Los ojos le cambiaron de lugar, de la pared a la ventana y de la ventana a él.
+El miércoles siguiente, Pedro estaba en la silla, con el diario cerrado sobre las rodillas, cuando Lucía parpadeó. Fue un parpadeo solo, después otro. Los ojos le cambiaron de lugar, de la pared a la ventana y de la ventana a él.
 
 Pedro miró la hora en el teléfono antes de levantarse. —30 de septiembre —dijo—. Once y diez. Diez días y once horas.
 
 —Nadia —dijo ella al rato, con una voz que la sonda hacía raspar—. La mochila.
 
-Nadia estaba en el pasillo. Entró con la mochila de Lucía, la abrió sobre la cama y Lucía señaló adentro. Nadia sacó el sobre de papel madera con las fotocopias del cuaderno de Rosa, que ella les había dado en mayo. Lucía las fue pasando sobre la sábana hasta marzo. Se detuvo en una. Desde la silla, Pedro alcanzó a leer el comienzo del renglón en la letra redonda de Rosa: «28/3, 03.40. Hizo un ruido con la lengua». Lucía volvió a meter las hojas en el sobre y se lo devolvió a Nadia.
+Nadia entró del pasillo con la mochila y sacó el sobre con las fotocopias del cuaderno de Rosa, las que Rosa le había dado a Lucía en mayo. Lucía las fue pasando sobre la sábana hasta marzo y se detuvo en una. Desde la silla, Pedro alcanzó a leer el comienzo del renglón, en la letra redonda de Rosa: «28/3, 03.40. Hizo un ruido con la lengua».
 
 Pedro no le preguntó qué buscaba. Fue a llamar al médico.
 
@@ -146,7 +144,7 @@ Pedro se despertó a la hora de siempre, de noche cerrada. Afuera, el agua de la
 
 Calló. Se oyó el ruido del teléfono sobre la mesa de luz, y la respiración de ella, que tardó mucho en volverse la de alguien dormido. Pedro siguió con los ojos abiertos hasta que la ventana se puso gris. A la mañana no le dijo que la había oído.
 
-A la caleta llegaron por el desvío de ripio, a media mañana del domingo. Lucía estacionó arriba de la barranca, donde terminaba la huella. Había un cartel de área protegida, con la pintura comida por la sal, y nadie. En el acantilado, los agujeros de los loros estaban llenos. Entraban y salían en bandadas cortas, a los gritos.
+A la caleta llegaron el domingo a media mañana, por un desvío de ripio, y dejaron el auto arriba de la barranca. En el acantilado, los agujeros de los loros estaban llenos, y los loros entraban y salían en bandadas cortas, a los gritos.
 
 Bajaron por el ripio. Lucía se agarraba de él en los tramos sueltos; él le daba el brazo izquierdo. Abajo, la marea se iba rápido y dejaba la restinga al aire.
 
@@ -196,7 +194,7 @@ Javier sacó la vista de la ventana y la puso en él. Rosa había vuelto a la pu
 
 «23/7, 02.14. Dijo: “Ya lo están mirando todos. Que no tengan miedo”».
 
-Pedro sacó del bolsillo el reloj de Tomás. Desde la playa seguía envuelto en el tiento que le había puesto Nadia. Lo desenvolvió sobre la colcha. La tapa de atrás estaba abierta. Las agujas marcaban las dos y catorce.
+Pedro sacó del bolsillo el reloj de Tomás, envuelto en su tiento, como se lo había dado Nadia, y lo desenvolvió sobre la colcha. La tapa de atrás estaba abierta. Las agujas marcaban las dos y catorce.
 
 —Esa noche estaba yo de turno —dijo Rosa—. Se sentó en la cama derecho, como cuando le pasan revista, lo dijo una sola vez y durmió hasta el desayuno.
 
@@ -264,15 +262,15 @@ Pedro bajó y quedó con el muro a la espalda, de cara a ella. Detrás, lejos, d
 
 —¿Te diste vuelta?
 
-Pedro se dio vuelta. El galpón estaba lejos, detrás de otros techos. Levantó el brazo y lo señaló. —Ese —dijo—. Yo miraba para acá. —Se quedó así, con el brazo levantado, hasta que le dolió el hombro. Lo bajó y se volvió hacia ella—. En el muelle, Olaciregui me dijo que te lo iba a contar él —dijo—. Ante la jueza no abrió la boca. Seguí grabando.
+Pedro se dio vuelta hacia el galpón, lejos, detrás de otros techos, y lo señaló. —Ese —dijo, y se volvió hacia ella—. Yo miraba hacia afuera. En el muelle, Olaciregui me dijo que te lo iba a contar él. Ante la jueza no abrió la boca. Seguí grabando.
 
 Malena apretó el costado del teléfono hasta que la pantalla se puso negra. —A mamá se lo ibas a contar al retirarte. ¿Y a mí?
 
 —A vos no.
 
-Malena se guardó el teléfono en el bolsillo del buzo y dejó la mano adentro. Fue hasta el auto, abrió la puerta del conductor y no subió. —¿Lo puedo publicar, pa? —preguntó desde ahí.
+Malena se guardó el teléfono y fue hasta el auto. —¿Lo puedo publicar, pa? —preguntó, con la puerta abierta.
 
-Pedro cruzó hasta el auto. Sacó de la campera un sobre de papel madera con las copias de todas sus notas de servicio, entre ellas la de aquella guardia del 84, la del sobre del 97 y la del domingo de julio que empezaba «Para el relevo». Se lo extendió por encima de la puerta. —Está la de la entrega del 97 —dijo.
+Pedro cruzó hasta el auto. Sacó de la campera un sobre de papel madera con las copias de todas sus notas de servicio, entre ellas la de aquella guardia del 84, la del sobre del 97 y la del domingo de julio que empezaba «Para el relevo». Se lo extendió por encima de la puerta.
 
 —¿Todas? —preguntó Malena—. ¿La del 97 también?
 
