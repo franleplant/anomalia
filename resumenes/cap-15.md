@@ -2,7 +2,7 @@
 
 **POV** Lucía Etchart. 3–6 de junio de 2026. Ahumadero y mirador del Moreno.
 
-Facundo aloja a Lucía y la pone a pelar papas. El auto raspado de Pedro queda en el galpón y la figura 3 en la heladera. Gastón le tira una manta y se suma.
+Facundo aloja a Lucía y la pone a pelar papas. El auto raspado de Pedro queda en el galpón y la figura 3 del iridio en la heladera, con el pie ilegible desde la mesa. Gastón le tira una manta y se suma.
 
 El jueves 4, Kreimer la cita desde una cuenta ajena. Recuerda a Raúl anotando los cambios del Moreno y ofrece una cabaña sin registrar. Dice que la buscan el juzgado, la gerencia y la Marina. Le aconseja declarar contaminada la muestra y atribuir a exceso de celo el corte de la faja. Lucía defiende la muestra, rechaza la cabaña y acepta la llave de Kreimer.
 

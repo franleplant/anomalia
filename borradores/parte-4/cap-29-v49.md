@@ -82,7 +82,7 @@ Pedro buscó la última hoja y se la dio. Lo que en el teléfono había sido una
 
 —En enero, a catorce, no aguanté diez segundos.
 
-Pedro no dijo nada. Lucía le dio vuelta la planilla y le mostró las dos filas y el renglón tachado. —Lo de abajo está despierto, pero menos que la piedra de Capilla —dijo—. Me cobró cinco horas por una mano.
+Pedro no dijo nada. Lucía le dio vuelta la planilla y le mostró las dos filas y el renglón tachado. —Lo de abajo está despierto, pero menos que la piedra de Capilla —dijo—. Desde que apoyé la mano hasta que volví pasaron cinco horas.
 
 —¿Y si lo tocan para sacarlo?
 

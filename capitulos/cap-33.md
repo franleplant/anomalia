@@ -66,7 +66,7 @@ Nadia, Gastón, Dekker y Facundo habían llegado a la orilla con las mantas. La 
 
 —Se quiere que no se mueva. Nada más.
 
-Lucía contó los pasos de agua entre la orilla y la mano de Pedro, y caminó desde la orilla hacia la playa contando en voz baja, como en la cámara. Allá la gotera había seguido cayendo pasados los seis pasos; el borde estaba más acá y no lo había medido. Se quedó a cinco pasos del casco, donde había una piedra blanca de cuarzo, y la eligió de marca. En el croquis marcó a los ausentes contra el agua, lo más cerca del casco, y los fogones junto a la franja rayada, del lado de adentro de la piedra.
+Lucía contó los pasos de agua entre la orilla y la mano de Pedro, y caminó desde la orilla hacia la playa contando en voz baja, como en la cámara. Allá la gotera había seguido cayendo pasados los seis pasos. El borde no lo había medido. Se quedó a cinco pasos del casco, donde había una piedra blanca de cuarzo, y la eligió de marca. En el croquis marcó a los ausentes contra el agua, lo más cerca del casco, y los fogones junto a la franja rayada, del lado de adentro de la piedra.
 
 —Hasta la piedra blanca —dijo—. Los ausentes, acostados contra el agua. Los fuegos y los que vuelvan, de acá para adentro. Facundo: tres fuegos. Abajo de las cargas, fuera del radio, no queda nadie. Los de ese tramo, a la playa del costado.
 

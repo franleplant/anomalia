@@ -190,7 +190,7 @@ Se quedó quieto en el sillón el tiempo que Rosa tardó en servir la merienda d
 
 Rosa fue a juntar las tazas. Pedro dobló el recibo por sus dobleces y lo guardó.
 
-Lucía no sabía que él había llevado un sobre. Y el sobre lo había mandado Olaciregui. En ese mismo Centro, también en el 97, Lucía había visto a su propio padre junto a un sobre rotulado H-9. Antes de darle las hojas iba a decirle lo del sobre, aunque después ella no las quisiera de su mano.
+Lucía no sabía que él había llevado un sobre. Y el sobre lo había mandado Olaciregui. En la galería, Lucía había visto a su propio padre en ese mismo Centro, también en el 97, junto a un sobre rotulado H-9. Antes de darle las hojas iba a decirle lo del sobre, aunque después ella no las quisiera de su mano.
 
 Antes de irse pasó por la pieza. Su padre dormía de costado, con la boca abierta y una mano debajo de la cara. Pedro se agachó y le dijo bajo, cerca de la oreja, el recado que Rosa le daba de su parte los domingos en que Pedro faltaba: que el cabo volvía de guardia. El viejo siguió durmiendo.
 

@@ -120,7 +120,7 @@ Lucía se la hizo leer de nuevo, y Dekker encontró tres palabras que se le hab�
 
 —*Mit weißem Faden* —leyó—. Con hilo blanco. El número estaba cosido con hilo blanco.
 
-Ese hilo blanco lo había visto ella en la sala, en mayo. Lucía tenía esa línea en una hoja que nunca había fotografiado. La agregó a la planilla.
+Ese hilo blanco lo había visto en mayo, en la visión que tuvo en la sala del Centro. Lucía tenía esa línea en una hoja que nunca había fotografiado. La agregó a la planilla.
 
 —Hay más —dijo Dekker, pasando hojas—. A los que sujetaban el cajón por la madera, cuando rolaba, no les pasaba nada. Los que le tocaban lo de adentro quedaban ausentes horas. Y vuelven todos con lo mismo.
 

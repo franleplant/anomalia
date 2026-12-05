@@ -1,0 +1,13 @@
+# Cierre de continuidad del refinado · vuelta 7 · 5 de diciembre de 2026
+
+- Cotejé los ocho capítulos del diff contra manuscrito-v8 con sus registros de cambios y seguí sus referencias en los demás capítulos. Verifiqué los pendientes de claridad de la vuelta 3. La piedra que llevaba el código H-9 en 1953 queda diferenciada del fragmento que va al archivo y de la roca que vuelve al lote como S-114. En cap-26, Pedro empareja por fecha los avisos de MARINO y las carbónicas. La primera entrega es del 13 de agosto y el memo es del 14.
+- Actualicé en el ledger el gráfico de la heladera (P-508), el recuerdo compartido como hipótesis de Lucía (P-511), la lectura de Richter y los dos relojes (P-033, P-179 y P-182), la piedra de referencia y el relevo de Tomás (P-071 y P-066). P-028 recoge las manos tomadas de Capilla y los cuidados de la playa. P-029, P-170 y P-515 recogen el cálculo prudente por noche y la décima parte que Lucía estima para la prueba con el casco dormido.
+- Apliqué retoques en cinco capítulos y en sus borradores cerrados. En cap-24 v38, Pedro recuerda lo que Lucía vio en la galería sobre su padre en el Centro en 1997. En cap-26 v45, el hilo blanco remite a la visión que tuvo en el Centro en mayo. En cap-29 v49 y cap-37 v50, las cinco horas se cuentan desde que Lucía apoya la mano hasta que vuelve, como en cap-22 y cap-23. Para estimar el costo por noche en el pabellón, Lucía usa el total de la incursión en la que ve dos noches y para una gota. En cap-33 v46, el cuarzo a cinco pasos sirve de marca de trabajo y el borde del efecto queda sin medir.
+- Sincronicé doce resúmenes, quién sabe qué, la cronología y el glosario. Asenté la parte de la noche que fija el texto de cap-01, la conjetura de Capilla, el alcance observado en la galería, el orden de lectura de Richter, la maniobra de Lucía con las piedras del paso y los dos antecedentes de la cadena. Regeneré el índice de versiones y verifiqué byte a byte y por SHA-256 los 38 pares de capítulo y borrador.
+- La columna de anclas conserva sus 610 citas. El cotejo literal encontró todas las de los capítulos. En los epígrafes de cap-10 y cap-12 persisten las dos variantes de coma de P-175 y P-185 registradas en la vuelta anterior.
+- **AJUSTA · M1.** En cap-01 se acortó el camino al sobre. La explicación del cálculo del iridio sigue en página porque contiene un ancla de P-001. Cap-05 conserva las dos frases sobre la bomba que son anclas de P-164, tal como quedó asentado en su registro de cambios.
+
+`python3 herramientas/libro.py siembras` devolvió **0 siembras perdidas y 0 promesas sin ancla**. El detalle quedó en `informes/siembras.md`.
+
+BLOQUEANTES: 0  
+AJUSTA: 1
