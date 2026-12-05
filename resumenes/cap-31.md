@@ -6,13 +6,13 @@
 
 Lucía cuenta 264 mantas. Nadia advierte del frío y Facundo trae cartones para aislar a los idos. Nadia se entera de que Lucía le enseñó a Julián lo de pedir todo y le dijo el precio. Se queda por el suero y exige que nadie toque ni pida. Si alguien debe entrar al agua, Lucía irá primera y Nadia le tomará el pulso.
 
-Ismael acepta llevar testigos a ambos lados de la rampa para demorar la carga hasta el jueves a las diez, cuando llega la jueza. Funes anuncia un desvío hacia la 231 y se va con dos camionetas. Lucía dice en el primer colectivo que la nave no se lleva a nadie. Dos muchachos se bajan. El retén habilita el paso hasta el estacionamiento de la senda, sin camionetas ni armas.
+Ismael acepta llevar testigos en los bordes de la chapa, con el centro libre, para demorar la carga hasta el jueves a las diez, cuando llega la jueza. Funes anuncia un desvío hacia la 231 y se va con dos camionetas. Lucía dice en el primer colectivo que la nave no se lleva a nadie. Dos muchachos se bajan. El retén habilita el paso hasta el estacionamiento de la senda, sin camionetas ni armas.
 
-Gastón instala la estación magnética, con registro por segundo. Tres linternas seguidas indicarán al vecino que llame a la comisaría y a Prefectura. Tomás convence a Lucía de que le confíe el cruce.
+Gastón instala la estación magnética, con registro de campo magnético por segundo. Tres linternas seguidas indicarán al vecino que llame a la comisaría y a Prefectura. Tomás convence a Lucía de que le confíe el cruce.
 
 De noche, Dekker traduce las notas de Richter, vincula Z con Pfister y fecha el cese de los efectos el 28 de agosto de 1952. Lucía explica que Z aquieta lo que uno tiene presente por la vista, el oído o el tacto. Supone que eran el viejo y el muchacho. Habrían ocultado el cajón bajo el muelle hasta el cruce de noviembre en la lancha de Anselmo. El sondeo y las cotas apuntan a la playa. Medina señala la posible caída del casco. Lucía raya la franja y apuesta a que Olaciregui se contenga ante testigos y una cámara.
 
-Pedro anuncia que Gendarmería baja el jueves al alba. Malena graba su promesa de no tocar el casco. A solas, Lucía le explica qué señalan las velas. Pedro dice que el sobre vino de Olaciregui. Lucía lo enlaza con el Ernesto de la llamada de Kreimer.
+Pedro anuncia que Gendarmería baja el jueves al alba. Malena graba su promesa de no tocar el casco. A solas, Lucía le explica qué señalan las velas. Pedro dice que Olaciregui le dio el sobre que llevó a Kreimer en 1997. Lucía lo enlaza con el Ernesto de la llamada de Kreimer.
 
 **Apertura** en imagen quieta. **Cierre** en réplica sin respuesta. Última oración «—Alguien tiene que quedarse de guardia —dijo Pedro.»
 

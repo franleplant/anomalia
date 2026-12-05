@@ -134,7 +134,7 @@ Arriba de una columna, entre letras que no entendía, había una palabra que sí
 
 Su padre miraba las hojas.
 
-—Este no lo quemé. —Lo dijo claro, en el tono de los partes. El acta del archivo lo daba por quemado, con su padre de testigo.
+—Este no lo quemé. —Lo dijo claro, en el tono de los partes. El acta del archivo daba por quemado un cuaderno alemán, con su padre de testigo. Podía ser ese.
 
 —¿Quién te lo dio, papá? —Pedro le acercó la primera hoja—. ¿Qué es esto?
 

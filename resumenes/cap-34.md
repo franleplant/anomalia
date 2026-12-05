@@ -4,13 +4,13 @@
 
 Junto a la lancha, Pedro carga a un ausente y oye rodar piedras en la ladera. Recuerda que, pasada la medianoche, Nadia lo abrigó y Tomás se ofreció a vigilar la ladera. Tomás le preguntó por Javier y supo que Pedro lo visita los domingos y que su padre ignora lo de la playa.
 
-Tras tres golpes, una piedra alcanza a Malena y el casco se corre. Tomás apoya la palma, detiene el casco y para con el pulgar el reloj de Anselmo. Las piedras que mira sobre la gente quedan suspendidas. Fuera del radio cae la ladera sobre la franja vacía. Lucía dirige la evacuación. A pedido de Tomás, Pedro separa del casco la mano de Malena y la lleva a la lancha.
+Pedro recuerda las tres cargas marcadas entre la boca de tierra y la cámara. Tras tres golpes, una piedra alcanza a Malena, se interrumpe su pedido y el casco se corre. Tomás apoya la palma, detiene el casco y para con el pulgar el reloj de Anselmo. Pide quietud para el casco y las piedras que ve. Las que mira sobre la gente quedan suspendidas. Fuera del radio cae la ladera sobre la franja vacía. Lucía dirige la evacuación. A pedido de Tomás, Pedro separa del casco la mano de Malena y la lleva a la lancha.
 
 Medina le impide volver porque tiembla. Olaciregui vadea hasta la playa del costado. Ismael vuelve y dice que vio muertos. Pedro cae y Nadia le pone suero. Evacuado el último ausente, Lucía sostiene el casco y las piedras que alumbra sobre Tomás y su salida. Él suelta a los cuarenta y un minutos y las piedras de los fogones caen. Dekker y Gastón lo sacan. Lucía suelta las piedras del paso.
 
 Medina trae a Lucía y Pedro deduce que Dekker quedó al casco. Malena vuelve junto a su padre. Casi una hora después de que bajan a Tomás, Nadia lo da por muerto y le entrega a Pedro el reloj parado a las dos y catorce. Gastón consulta el teléfono. Lucía recobra el conocimiento, tutea a Pedro y recibe de él la hora a la que Nadia dio por muerto a Tomás, las tres y cincuenta. El relevo sigue hasta el alba.
 
-Facundo llega con Gendarmería e identifica la camioneta de la Custodia. Desarman a Funes y Nadia recupera la piedra de Julián. Pedro exige dar el parte antes del traslado. Repite la amenaza que oyó de Olaciregui y dice que firmará su deducción sobre quién ordenó y quién ejecutó la voladura. El oficial consigna el nombre pese a la objeción del superior. La mujer de Cosquín suelta el casco, la grúa lo iza y las piedras aguantan.
+Facundo llega con Gendarmería e identifica la camioneta de la Custodia. Desarman a Funes y Nadia recupera la piedra de Julián. Pedro exige dar el parte antes del traslado. Repite la amenaza que oyó de Olaciregui y dice que firmará su deducción sobre quién ordenó y quién ejecutó la voladura. El oficial consigna el nombre pese a la objeción del superior. La mujer de Cosquín suelta el casco, la grúa lo iza. Las piedras aguantan y ya no queda ninguna suspendida.
 
 **Apertura.** En acción, con una retrospección.  
 **Cierre.** Imagen del reloj, el parte en curso y la lancha a la espera. Última oración «La lancha de Prefectura lo esperaba con el motor prendido.»

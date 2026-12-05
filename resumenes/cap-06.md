@@ -1,10 +1,10 @@
 # cap-06 — La loza buena
 
-Sobre `capitulos/cap-06.md` (v25, recierre de la beta del 2026-11-25: `borradores/parte-1/cap-06-v25.md`; la lancha de enfrente alumbra la casa, la página de testigo y la carta más cortas).
+Sobre `capitulos/cap-06.md` (v31).
 
-**Qué pasa.** Domingo 3/5/2026, primer domingo de mayo. Tomás lava dos tazas limpias de la loza buena: setenta y tres veces un oficial bajó por la huella a tomar el té ese domingo. En la panadería de El Cruce, una pick-up gris plomo entra de culata de una sola vez; el caballero pregunta «Busco casas históricas. Inalco.» y la panadera lo manda a turismo: «¿La de Hitler? Esa es la casa de los folletos.» En la puerta mira un segundo a Tomás. En la tele, la foto de carnet de una mujer; a Tomás le llega una sola palabra, «Huemul», y la panadera pone el resto: «Ahora resulta que eso también es cosa de Hitler.» «¿Viene la visita hoy, don Tomás?» «Si Dios quiere.»
+**Qué pasa.** Domingo 3/5/2026, primer domingo de mayo. Tomás lava dos tazas limpias de la loza buena: setenta y tres veces un oficial bajó por la huella a tomar el té ese domingo. En la panadería de El Cruce, una pick-up gris plomo entra de culata de una sola vez; el conductor pregunta «Busco casas históricas. Inalco.» y la panadera lo manda a turismo: «¿La de Hitler? Esa es la casa de los folletos.» En la puerta mira un segundo a Tomás. En la tele, la foto de carnet de una mujer; a Tomás le llega una sola palabra, «Huemul», y la panadera pone el resto: «Ahora resulta que eso también es cosa de Hitler.» «¿Viene la visita hoy, don Tomás?» «Si Dios quiere.»
 
-Sirve las dos tazas. El guardaganado suena una vez: el vecino. En la ventana la vista se le va a la ladera, «donde la tierra se había cerrado»; vuelve con la luz más baja y la gata en la taza del visitante. La tutea, la taza se vuelca, el plato se parte por una espiga; vuelve al usted: «Perdone». Atrasa el reloj de la cocina a la hora del cuerpo. Recuerda el chofer de 1996 y la pregunta de siempre, contestada con masas.
+Sirve las dos tazas. El guardaganado suena una vez: el vecino. En la ventana la vista se le va a la ladera, «donde la tierra se había cerrado»; vuelve con la luz más baja y la gata en la taza del visitante. La tutea, la taza se vuelca, el platito se parte por una espiga; vuelve al usted: «Perdone». Atrasa el reloj de la cocina a la hora del cuerpo. Recuerda el chofer de 1996 y la pregunta de siempre, contestada con masas.
 
 De noche, contra los pitidos de la radio, el reloj de la cocina está doce minutos atrás; el del comedor, en hora. Cree que es la muerte, que llega por cuotas y capaz que lleva la cuenta. Un motor sin luces frente a la ladera; sale con la linterna apagada y no baja. El motor se corta; allá se prende una luz chica que busca por la orilla y se queda apuntada hacia él, con la cocina prendida a la espalda; se apaga. Deja la luz prendida. Quema dos borradores; el tercero, fechado y sin firma: «Sé dónde está lo que usted busca.» y la posdata de los relojes. Lo lleva al cajón, debajo del reloj de bolsillo de su padre.
 
@@ -16,10 +16,10 @@ De noche, contra los pitidos de la radio, el reloj de la cocina está doce minut
 - Lavar tazas limpias; el repasador de los domingos; la guarda de espigas.
 - La pick-up de culata («Su padre atracaba la lancha así.»); borceguíes sin barro; la pinza de las facturas.
 - La foto de carnet en la tele de arriba de la heladera; «a Tomás le llegó una sola palabra»; «Huemul era una palabra que en la casa de Tomás no se decía.»
-- La Chola «con el peso de una bolsa de harina»; la cara en la taza; el plato abierto «por el medio de una espiga».
+- La Chola «con el peso de una bolsa de harina»; la cara en la taza; el platito abierto «por el medio de una espiga».
 - «Tiene razón. Son de ayer.»; la silla que nadie había tocado.
 - Los pitidos cortos y uno largo; la yema en la aguja; la muerte «por cuotas»; la libreta del almacén donde se fiaba la yerba; «Usted no tiene la culpa».
 - «Encima había caído la ceniza del volcán. Abajo, eso estaba igual.»
 - Las dos manos de visera contra el vidrio; «la única luz era la de su cocina»; el destello de metal mojado.
-- La luz de enfrente «apuntada para este lado»; contar las olas que llegan al muelle hasta que el agua se aplana.
+- La luz de enfrente «apuntado hacia su casa»; contar las olas que llegan al muelle hasta que el agua se aplana.
 - La lapicera de pistón; el bollo a la estufa; la carta bajo el reloj de níquel, entre los pañuelos.

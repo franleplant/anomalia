@@ -50,7 +50,7 @@ Nadia, Gastón, Dekker y Facundo habían llegado a la orilla con las mantas. La 
 
 —¿Y cuánto queda ausente el que suelta? —preguntó Nadia.
 
-—Con el casco despierto, el patrón del kilo de mayo me da diez minutos de ausencia por cada minuto de mano: una hora y cuarenta. En mayo, con la astilla, un minuto con el péndulo de un kilo me costó veinticinco; despierto, el casco cobra menos. Es una cuenta. La primera que vuelve la confirma.
+—Con el casco despierto, el patrón del kilo de mayo me da diez minutos de ausencia por cada minuto de mano: una hora y cuarenta. En mayo, con la astilla, un minuto con el péndulo de un kilo me costó veinticinco. Acá sostenemos todo el casco. La pieza grande cobra menos, y despierta todavía menos. Es una cuenta. La primera que vuelve la confirma.
 
 —Todo ese tiempo mojados hasta la cintura, acostados en la nieve, sin temblar —dijo Nadia, agachada sobre la mochila, y sacó bolsas de suero—. Dijimos que nadie tocaba.
 
@@ -214,7 +214,7 @@ Olaciregui estaba en el agua. Había bajado de la orilla mientras Malena entraba
 
 Dos peregrinos entraron por Ismael, le abrieron a Olaciregui los dedos uno por uno y se llevaron a Ismael en andas. Olaciregui siguió en el agua, con la mano cerrada.
 
-El seguro estaba ido. Olaciregui seguía de pie, pero estaba ausente, y le había dado la espalda al de los guantes. Lucía entendió que ese hombre ya podía subir a la boca, donde estaban las cargas, sin que nadie lo frenara. A pie, por abajo de la ladera, Lucía no llegaba a cruzar a los ausentes a tiempo.
+El seguro estaba ido. Olaciregui seguía de pie, pero estaba ausente, y le había dado la espalda al de los guantes. Lucía entendió que ese hombre ya podía subir a la boca y llegar a las cargas sin que nadie lo frenara. A pie, por abajo de la ladera, Lucía no llegaba a cruzar a los ausentes a tiempo.
 
 —¡A la lancha! —gritó Lucía—. ¡Los que están del lado de la ladera, primero! ¡A la lancha!
 

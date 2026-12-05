@@ -1,46 +1,46 @@
 # Versiones finales
 
-Generado por `herramientas/libro.py versiones-finales` el 2026-12-02 15:53. Cambios posteriores: `informes/notas-de-fran.md`.
+Generado por `herramientas/libro.py versiones-finales` el 2026-12-05 17:05. Cambios posteriores: `informes/notas-de-fran.md`.
 
-**Palabras:** 105532
+**Palabras:** 101936
 
 | ID | versión | palabras | sha256 |
 |---|---|---|---|
-| cap-00 | v44 | 4454 | 5c959cf8fd7d |
-| cap-01 | v36 | 2510 | 36bfa8a93de4 |
-| cap-02 | v50 | 2736 | ae3d062ba11f |
-| cap-03 | v31 | 2312 | 6f00952d5692 |
-| cap-04 | v43 | 2444 | 3049bdbda10a |
-| cap-05 | v39 | 3209 | 9ffe7149b980 |
-| cap-06 | v26 | 1865 | ed8c44259a9e |
-| cap-07 | v37 | 2920 | 74a2b56b7869 |
-| cap-08 | v23 | 1634 | da3d2f9765cf |
-| cap-09 | v21 | 2056 | 11df99affcef |
-| cap-10 | v17 | 2194 | a103f863fb3f |
-| cap-11 | v30 | 1680 | 35cc9a5ad3da |
-| cap-12 | v29 | 1471 | 2475330f70f2 |
-| cap-13 | v28 | 2903 | 238236c0478e |
-| cap-14 | v21 | 1740 | 30bf304ae913 |
-| cap-15 | v18 | 2158 | 321916ff4e7a |
-| cap-16 | v22 | 2692 | cac7e88efcfe |
-| cap-17 | v30 | 2162 | a83bbe85b062 |
-| cap-18 | v21 | 3266 | 5aaea3b496dd |
-| cap-19 | v33 | 3329 | f8434fbd924b |
-| cap-20 | v21 | 2749 | 2a08e740c425 |
-| cap-21 | v26 | 2626 | a4d085543971 |
-| cap-22 | v36 | 3657 | e05965fdd397 |
-| cap-23 | v25 | 2705 | e17a642a256b |
-| cap-24 | v34 | 2600 | 61288faade1c |
-| cap-25 | v29 | 1661 | d28814c5b5e1 |
-| cap-26 | v39 | 3445 | 67a8c7e6a6da |
-| cap-27 | v38 | 2882 | fdc2aa911624 |
-| cap-28 | v39 | 2626 | b91457a237bc |
-| cap-29 | v41 | 3053 | 7cddf8558d47 |
-| cap-30 | v35 | 3155 | fa5e06153c2b |
-| cap-31 | v42 | 2830 | 245e8111a47e |
-| cap-32 | v24 | 3560 | 7b57820a943d |
-| cap-33 | v37 | 3808 | a49101665272 |
-| cap-34 | v29 | 4276 | 2ce93022ddd1 |
-| cap-37 | v41 | 4557 | 990cd993feca |
-| cap-38 | v36 | 3497 | 24dc0ea3c0e7 |
-| cap-99 | v29 | 2110 | 5e83956b001d |
+| cap-00 | v49 | 4122 | 503195fec527 |
+| cap-01 | v41 | 2421 | e80de21e6fb7 |
+| cap-02 | v55 | 2663 | a4d05eb29f54 |
+| cap-03 | v36 | 2064 | e3d12e474ceb |
+| cap-04 | v48 | 2376 | fba05454cc3a |
+| cap-05 | v44 | 2950 | 91d9a537a6fb |
+| cap-06 | v31 | 1827 | 81d412def87b |
+| cap-07 | v42 | 2836 | 54700c504605 |
+| cap-08 | v27 | 1508 | ffed5781be01 |
+| cap-09 | v26 | 1963 | 84d7f95319af |
+| cap-10 | v21 | 2057 | 855afa29ead6 |
+| cap-11 | v34 | 1653 | 1944881b7900 |
+| cap-12 | v34 | 1550 | c2f385e5aa00 |
+| cap-13 | v32 | 2787 | 9e6c21431a20 |
+| cap-14 | v25 | 1617 | 52976b208c98 |
+| cap-15 | v22 | 2055 | 10b6e1ee8abd |
+| cap-16 | v26 | 2481 | c0d1c7c0a1a8 |
+| cap-17 | v34 | 2093 | 7859fe86ec19 |
+| cap-18 | v25 | 3168 | aea49419b124 |
+| cap-19 | v37 | 3369 | d2e1589f9cd0 |
+| cap-20 | v25 | 2761 | 92985521e458 |
+| cap-21 | v30 | 2394 | 93e486049c38 |
+| cap-22 | v41 | 3503 | 3fa9600b4d98 |
+| cap-23 | v29 | 2677 | 61b9c3f2a84d |
+| cap-24 | v38 | 2589 | 3daccb1704ac |
+| cap-25 | v33 | 1586 | 7e03ad867269 |
+| cap-26 | v43 | 3420 | ef2e66388d7f |
+| cap-27 | v42 | 2722 | afff74bfe1dd |
+| cap-28 | v44 | 2625 | 77154facf1ef |
+| cap-29 | v46 | 3008 | 3f959fca02e1 |
+| cap-30 | v40 | 3083 | 8e61e704244f |
+| cap-31 | v46 | 2760 | aa3cb6b4fa11 |
+| cap-32 | v29 | 3389 | f8ed0ce5c85e |
+| cap-33 | v42 | 3559 | a5ead37f605a |
+| cap-34 | v33 | 4139 | fe2be68b7624 |
+| cap-37 | v46 | 4578 | 4ad2af965327 |
+| cap-38 | v40 | 3447 | a6ab0ea464e0 |
+| cap-99 | v33 | 2136 | c8df9f23a52c |

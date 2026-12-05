@@ -20,7 +20,7 @@ En la silla estaban los cuadernos de su padre. Abrió uno: la letra apretada, un
 
 «De esta asesoría» estaba escrito en rojo sobre palabras tachadas, y «no son confiables», subrayado. Detrás del informe había una constancia de entrega, la que Pedro le había descrito en la cámara de frío: «Kreimer», a máquina sobre la raya, y en la raya una firma y «P. Freire, capitán de corbeta».
 
-Entre los cuadernos había treinta hojas impresas: fotos de su propio cuaderno de este año. La última era la de la noche del 3 de mayo en la sala, con «al tacto: tibia» y «Ana Levín, Breslau» en el margen.
+Entre los cuadernos había treinta hojas impresas: fotos de su propio cuaderno de este año. La última era la de la noche del 3 de mayo en la sala, con «astilla, al tacto: tibia» y «Ana Levín, Breslau» en el margen.
 
 Arriba de la pila quedaba una fotocopia. Lucía vio primero la firma, porque era la suya, con la ele de cuando tenía veintidós años: la de su declaración de 2003 ante la comisión. Dio vuelta la hoja contra la pila antes de leer una línea. Por cómo estaba apilado junto a la estufa, Lucía pensó que lo de la silla iba al fuego, y la caja, de vuelta a la Marina.
 
@@ -168,7 +168,7 @@ Era la frase que Javier había dicho en Los Tilos. Pedro se levantó y abrió la
 
 —«Un cajón del largo de un ataúd, o algo más, cruzó el lago de noche en lancha, sin luces, y 6 hombres lo subieron a la casa de Inalco. Son los muebles del Führer».
 
-Pedro sacó unas fotocopias: los avisos de MARINO que la embajada copiaba a Washington, los que Lucía conocía de la cocina de Mar del Plata. Puso cada una debajo de la carbónica de su mismo día y su mismo mes. Cada aviso decía en inglés lo mismo que la carbónica de arriba. Agosto de 1945 era un mes después de la costa. En 1949 el cajón cruzaba el lago. El aviso de noviembre de 1952 llegaba dos días después de la noche del Brazo.
+Pedro sacó unas fotocopias: los avisos de MARINO que la embajada copiaba a Washington, los que Lucía conocía de la cocina de Mar del Plata. Puso cada una debajo de la carbónica de su mismo día y su mismo mes. Agosto de 1945 era un mes después de la costa. En 1949 el cajón cruzaba el lago. El aviso de noviembre de 1952 llegaba dos días después de la noche del Brazo.
 
 De vuelta en su punta, Pedro copió en otra servilleta, sin tachar, el parte que había encontrado en el archivo, y la puso a la cabeza de la fila.
 

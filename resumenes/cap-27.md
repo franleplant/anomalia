@@ -1,8 +1,8 @@
 # cap-27 — El último té
 
-**POV.** Tomás Yáñez. Hospital de Villa La Angostura, jueves 9 y viernes 10 de julio de 2026. Texto v37.
+**POV.** Tomás Yáñez. Hospital de Villa La Angostura, jueves 9 y viernes 10 de julio de 2026. Texto v42.
 
-Internado por neumonía, Tomás declara para la nota de Malena con su nombre y el de Anselmo. En noviembre de 1952 mataron al alemán del sobretodo en la cueva y dejaron vivo al joven que le pidió ayuda. Malena había leído que el viejo salió en barco en 1947. Cuando se apaga el teléfono, comprueba que se guardó la toma y sigue en audio. Tomás cuenta su retroceso, el despertar en la playa y las marcas de Anselmo. Da la entrada y dice que los dos alemanes siguen adentro.
+Internado por neumonía, Tomás declara para la nota de Malena con su nombre y el de Anselmo. En noviembre de 1952 mataron al alemán del sobretodo en la cueva y dejaron vivo al joven que le pidió ayuda. Malena había leído que el viejo salió en barco en 1947. Cuando el teléfono se queda sin batería, comprueba que se guardó la toma y sigue en audio. Tomás cuenta su retroceso, el despertar en la playa y las marcas de Anselmo. Da la entrada y dice que los cuerpos de los dos alemanes siguen adentro.
 
 Malena comprueba dos fechas de la lista. Tomás vincula los primeros domingos de mayo con el té y recuerda que el visitante miraba la ladera mientras él servía de espaldas. Pasa por el 84 sin detenerse. El último renglón le permite fechar en mayo de 1996 la visita en que Pedro fue el chofer. Malena, que ya lo sabía, guarda la tableta.
 

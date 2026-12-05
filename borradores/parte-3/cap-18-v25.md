@@ -64,7 +64,7 @@ En el pabellón, Basualdo metió la llave en la puerta chica, al costado del por
 
 —Del 82 —dijo Basualdo, y prendió el primero—. Zubiría firmaba todo por orden del General. En todos mis años de archivo no vi una orden del General.
 
-Pedro entró y cerró sin trabar. Prendió la linterna del teléfono; la pantalla le mostró la hora un segundo. Olía a cartón húmedo. Las estanterías de metal llegaban al techo y estaban llenas de cajas numeradas a mano, las más viejas con el sello violeta del Servicio de Inteligencia Naval, «S.I.N.», que la humedad había corrido.
+Pedro entró y cerró sin trabar. Prendió la linterna del teléfono; la pantalla le mostró la hora un segundo. Olía a cartón húmedo. Las estanterías de metal llegaban al techo y estaban llenas de cajas numeradas a mano, las más viejas con el sello violeta del Servicio de Informaciones Navales, «S.I.N.», que la humedad había corrido.
 
 Al lado del portón había una ventana alta, con un vidrio roto tapado con cartón. Por la parte sana se veía la punta encendida del cigarrillo de Basualdo.
 
@@ -124,7 +124,7 @@ Sostuvo el teléfono sobre la hoja y le sacó la foto, con su renglón en el med
 
 Iba a guardar el legajo como lo había encontrado, con la hoja oficio todavía en la mano, y al agacharse la linterna dio en el estante de abajo. Entre dos cajas de cartón había una caja de plomo chica, envuelta en film, con un rótulo a mano: «H-9 — 1997».
 
-Lucía había dicho ese código en la sala de Bariloche: que en 1953 la muestra de su caja, la S-114, se llamaba H-9 y estaba tibia. Pedro no la había entendido entonces. Le sacó una foto sin tocarla.
+Lucía había dicho ese código en la sala de Bariloche: que en 1953 la piedra de la que salió la lámina se llamaba H-9 y estaba tibia. Pedro no la había entendido entonces. Le sacó una foto sin tocarla.
 
 La caja de cartón de al lado tenía pegado en la tapa un índice de 1997, una hoja a máquina con renglones cortos: «Caja 44: sin novedad». «Caja 45: v. índice 1979». «Sobre para el Centro Atómico Bariloche: entregado; constancia en poder del destinatario». Pedro fotografió la tapa con todo lo demás y se enderezó. Por la ventana, la punta encendida ya no estaba.
 

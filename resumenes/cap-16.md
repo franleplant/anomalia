@@ -4,7 +4,7 @@
 
 ## Qué pasa
 
-El lunes, Tomás Yáñez reconoce a Pedro como el chofer de Olaciregui de los noventa y le cierra la puerta. Pedro recuerda el paquete de confitería y la orden de esperar. El domingo había avisado a Rosa que no visitaría a Javier. Vuelve a golpear: es hijo del marinero que firmó en 1945 el recibo de un cuaderno destinado a destruirse. Tomás lo deja entrar.
+El lunes, Tomás Yáñez reconoce a Pedro como el chofer de Olaciregui de los noventa y le cierra la puerta. Pedro recuerda el paquete de confitería y la orden de esperar. El domingo a la noche, ya perdida la visita, Pedro se lo había avisado a Rosa. Él era el cabo de guardia del recado. Vuelve a golpear: es hijo del marinero que firmó en 1945 el recibo de un cuaderno destinado a destruirse. Tomás lo deja entrar.
 
 Durante el té, Tomás lee el recibo y cuenta que en 1952 ayudó a su padre lanchero a transportar un cajón con flejes y sin luces. Iban un civil que mandaba y dos alemanes. Tomás alumbró con un farol: «A uno lo dejamos vivo.» Calla el contenido y el destino. Su padre se ahogó al año siguiente. Con los ojos en la ladera, queda inmóvil a mitad de frase; el té se enfría. Pedro lo atribuye a la edad. Tomás pide que vaya la física sola y advierte que quien llevó a Pedro ya lo conoce.
 
@@ -22,7 +22,7 @@ El martes, Pedro pide a Malena que investigue al visitante anual. Ella detecta s
 
 - Mano suspendida tras el portazo; zapatos ante el piso encerado.
 - Tetera con la tapa atada; yema en la aguja del reloj.
-- Ceniza «como sal gruesa»; uña sobre la firma en el folio.
+- Ceniza; uña sobre la firma en el folio.
 - Té derramado; taza detenida mientras el vapor desaparece.
 - Gata en brazos; cordón suelto sobre el ripio.
 - Mensaje borrado de atrás para adelante; cabo casi vertical; agua lisa junto a la piedra.

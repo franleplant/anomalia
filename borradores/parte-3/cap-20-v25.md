@@ -230,7 +230,7 @@ Caroline no contestó. Pedro cerró la carpeta y la empujó hacia el lado de ell
 
 —*Your friend the physicist keeps it in her pocket. I know. Seventeen minutes, in your kitchen*.
 
-Pedro recordó al americano guardándose el teléfono de Lucía en la barranca. Se había llevado también el video de la cocina: los diecisiete minutos que Lucía estuvo ausente, con la astilla contra la pesa del péndulo.
+Pedro recordó al americano guardándose el teléfono de Lucía en la barranca. Se había llevado también el video de la cocina: los diecisiete minutos que Lucía estuvo ausente después de apartar la mano de la pesa.
 
 —*I’d rather have a receipt* —dijo Caroline, y cerró el bolso—. *A stone with an invoice is an asset. A stone taken is a lawsuit*. Comprada, la piedra es nuestra. Si nos la llevamos, es un juicio.
 

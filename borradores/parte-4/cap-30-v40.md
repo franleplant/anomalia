@@ -178,7 +178,7 @@ Pedro descolgó el teléfono. La secretaria atendió, y él no alcanzó a decir 
 
 Pedro colgó despacio. A simple vista, la barcaza era una mancha gris al pie de la franja clara, y de noche, en esa playa, el único que iba a mirar era un testigo desde la otra orilla. Antes del mediodía, Malena llamó al fijo del vecino, con ruido de bar detrás.
 
-—Lo publiqué, pa. Se llama «Considerable baggage», como el primer memo. MARINO, el informante de la embajada, es el mismo que lacró H-41, la caja de las carbónicas de sus avisos: Zubiría. Y pongo lo que declaró el comandante del U-530 al rendirse: cincuenta y cuatro hombres, sin pasajeros de ninguna nacionalidad.
+—Lo publiqué, pa. Se llama «Considerable baggage», como el primer memo. MARINO, el informante de la embajada, es el mismo que lacró H-41, la caja de las carbónicas firmadas MARINO: Zubiría. Y pongo lo que declaró el comandante del U-530 al rendirse: cincuenta y cuatro hombres, sin pasajeros de ninguna nacionalidad.
 
 —¿Y la Armada?
 

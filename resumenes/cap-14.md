@@ -4,7 +4,7 @@
 
 ## Qué pasa
 
-El vecino avisa que el visitante de mayo llegará el domingo. Tomás sustituye el platito roto por uno de diario. El reloj de la cocina se atrasó más que nunca. Recuerda al visitante enyesado y al alemán que pedía *Hilfe*. Deja la carta bajo el azucarero, con una punta visible.
+El último sábado de mayo, el vecino avisa que el visitante de mayo llegará el domingo. Tomás sustituye el platito roto por uno de diario. El reloj de la cocina se atrasó más que nunca. Recuerda al visitante enyesado y al alemán que pedía *Hilfe*. Deja la carta bajo el azucarero, con una punta visible.
 
 El visitante llega con té por los noventa años de Tomás y un acompañante con guantes. Pregunta si alguien vino por el Brazo; menciona a Freire y a una física del Centro Atómico. Tomás niega saber nada desde 1952 y se adelanta cuando el visitante alcanza el azucarero. Al irse, este relaciona a la física con Huemul y los marcianos y admite que hizo ruido. El acompañante devuelve la silla a sus marcas.
 

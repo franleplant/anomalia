@@ -1,14 +1,14 @@
 # cap-28 — Boca arriba
 
-**POV.** Pedro Freire. 11–13 de julio de 2026. Mar del Plata y juzgado federal con jurisdicción sobre el Brazo. V40.
+**POV.** Pedro Freire. 11–13 de julio de 2026. Mar del Plata y juzgado federal con jurisdicción sobre el Brazo. V44.
 
 ## Qué pasa
 
-El sábado, Pedro prende el teléfono en la banquina y oye a Tomás atribuir la muerte de Anselmo a quienes mandan al visitante. Medina lo localiza, reconoce la ficha de Javier y se entera de lo que firmó en 1945 y de la inspección de su caja en 1970. Confirma que la Custodia observa la piedra desde mayo. Oye el audio y entrega el plan de extracción y el procedimiento autenticado de 1953. La clausura prevé tres cargas. Faltan sesenta metros de entibado para sacar la carga por la huella y llevarla en barcaza a lo hondo. Acuerdan declarar juntos. Según Medina, la Custodia ya tenía ubicado a Tomás y ahora accede al audio.
+El sábado, Pedro prende el teléfono en la banquina y oye a Tomás atribuir la muerte de Anselmo a quienes mandan al visitante. Medina lo localiza, reconoce la ficha de Javier y se entera de lo que firmó en 1945 y de la inspección de su caja en 1970. Confirma que la Custodia observa la piedra desde mayo. Oye el audio y entrega el plan de extracción y el procedimiento autenticado de 1953. Si el objeto queda a la vista de alguien de afuera, el procedimiento prevé tres cargas explosivas en la galería. Faltan sesenta metros de entibado para sacar la carga por la huella y llevarla en barcaza a lo hondo. Acuerdan declarar juntos. Según Medina, la Custodia ya tenía ubicado a Tomás y ahora accede al audio.
 
 El domingo, Pedro le lee a Javier la traducción de Lucía. La tele difunde el testimonio y la negativa de la Armada. Javier dice que estaba de guardia y miró pese a la orden del alemán. Rosa registra la frase y Medina la oye desde el umbral. Medina anuncia la caravana de Córdoba y prevé que la nota acelere el entibado. Pedro deja una nota de relevo sin firmar y le dice a Malena que siga con Anselmo y el chofer de 1996.
 
-El lunes, Medina declara sin invocar el secreto militar. Pedro calla que quieren sacar el casco para que Lucía cuente lo que vio. La jueza oye en el audio dónde se entra y que los dos alemanes siguen adentro. Para la obra, dispone gendarmes y manda identificar la barcaza. Fija el reconocimiento para el jueves 23 a las diez, con aviso la víspera. Pedro declara cómo entró al archivo y entregó el sobre de 1997. Reserva dos nombres y firma tras el anuncio del envío a fiscalía.
+El lunes vuelan hasta Neuquén y completan el viaje al juzgado con dos horas y media de ruta. Medina declara sin invocar el secreto militar. Pedro calla que quieren sacar el casco para que Lucía cuente lo que vio. La jueza oye en el audio dónde se entra y que los dos alemanes siguen adentro. Para la obra, dispone gendarmes y manda identificar la barcaza. Fija el reconocimiento para el jueves 23 a las diez, con aviso la víspera. Pedro declara cómo entró al archivo y entregó el sobre de 1997. Reserva dos nombres y firma tras el anuncio del envío a fiscalía.
 
 **Apertura.** Acción. **Cierre.** Decisión en un gesto. «Pedro firmó despacio, con la firma derecha.»
 

@@ -14,7 +14,7 @@ Esa noche, el del camión la agarra de la muñeca en el supermercado. Ella detie
 
 Lucía conoce la causa, la hipótesis de Raúl y el costo compartido. Pedro conoce el ataque y la hipótesis; ve el guante y la muñeca marcada. El hombre de los guantes sabe que Lucía lleva la astilla y ve a la muchacha. Gastón recibe su silencio. Lucía queda suspendida y su mentira, firmada en el acta.
 
-**Apertura:** diálogo del comisario. **Cierre:** decisión en movimiento. Última oración: «Dejó el bolso en el asiento de atrás, con el guante en la bolsa del pan, y rodeó el auto por la trompa, hacia la puerta del acompañante.»
+**Apertura:** diálogo del comisario. **Cierre:** decisión en movimiento. Última oración: «Dejó el bolso en el asiento de atrás, con el guante en la bolsa del pan, y rodeó el auto hacia la puerta del acompañante.»
 
 ## Imágenes ya usadas: no repetir
 

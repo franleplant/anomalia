@@ -24,7 +24,7 @@ Lucía parpadeó. Nadia paró el cronómetro.
 
 La escarcha se había ido de la sombra del espinillo. Lucía buscó el lápiz, se le cayó de los dedos y lo levantó del piso a la segunda.
 
-—Esto no lo vio nadie —dijo, y señaló la astilla—. La segunda piedra.
+—Sos la primera del Umbral que la ve —dijo, y señaló la astilla—. La segunda piedra.
 
 —¿Y a quién le voy a contar?
 

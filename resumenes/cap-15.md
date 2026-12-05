@@ -4,13 +4,13 @@
 
 Facundo aloja a Lucía y la pone a pelar papas. El auto raspado de Pedro queda en el galpón y la figura 3 en la heladera. Gastón le tira una manta y se suma.
 
-El jueves, Kreimer la cita desde una cuenta ajena. Recuerda a Raúl anotando los cambios del Moreno y ofrece una cabaña sin registrar. Dice que la buscan el juzgado, la gerencia y la Marina. Le aconseja declarar contaminada la muestra y atribuir a exceso de celo el corte de la faja. Lucía defiende la muestra, rechaza la cabaña y acepta la llave de Kreimer.
+El jueves 4, Kreimer la cita desde una cuenta ajena. Recuerda a Raúl anotando los cambios del Moreno y ofrece una cabaña sin registrar. Dice que la buscan el juzgado, la gerencia y la Marina. Le aconseja declarar contaminada la muestra y atribuir a exceso de celo el corte de la faja. Lucía defiende la muestra, rechaza la cabaña y acepta la llave de Kreimer.
 
-De noche, Gastón reconoce el recuadro hecho con el visor de Lucía. El borrador que cerró el 29 de abril tenía el pie viejo. Gastón insiste. Lucía admite que envió el PDF solo a Osvaldo antes que a la revista y lo sabe desde el 30. Gastón grita y barre la tabla del pan. Facundo sale de la cámara de frío y oye el pedido de silencio. Gastón pregunta por qué, cuelga la figura y al día siguiente deja un mate en silencio.
+De noche, Gastón reconoce el recuadro hecho con el visor de Lucía. El borrador que cerró el 29 de abril tenía el pie viejo. Gastón insiste. Lucía admite que envió el PDF solo a Osvaldo antes que a la revista y que desde el 30 de abril sabe que él lo filtró. Gastón grita y barre la tabla del pan. Facundo sale de la cámara de frío y oye el pedido de silencio. Gastón pregunta por qué, cuelga la figura y al día siguiente deja un mate en silencio.
 
 El viernes anota «¿Huemul?» en la planilla. Gastón trae el aviso del concurso en suspenso, la citación a declaración indagatoria del 4 de agosto y la carta de Tomás Yáñez. Él dice saber dónde está lo buscado, menciona relojes atrasados y pide que vaya sola. Sospecha una trampa y manda fotos al teléfono de Pedro. Él deduce una entrega en mano.
 
-De madrugada, Lucía encuentra las fotos del manuscrito alemán y el correo de Nadia. En el video adjunto, Ismael anuncia la vigilia del solsticio y Julián dice que perdió horas tras tocar una piedra. Lucía reconoce los síntomas, sospecha que hay otra piedra y pregunta a Nadia por la duración y los testigos. Deja la carta sin respuesta.
+De madrugada, Lucía encuentra las fotos del manuscrito alemán que se había enviado a su propio correo y el correo de Nadia. En el video adjunto, Ismael anuncia la vigilia del solsticio y Julián dice que perdió horas tras tocar una piedra. Lucía reconoce los síntomas, sospecha que hay otra piedra y pregunta a Nadia por la duración y los testigos. Deja la carta sin respuesta.
 
 **Apertura** Orden en diálogo, «—Vos, pelá.»
 

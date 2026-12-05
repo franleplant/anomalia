@@ -10,7 +10,7 @@ Había abierto los ojos pasada la medianoche en el cartón del primer fuego, con
 
 —Yo miro la ladera —le dijo—. Usted mire a los suyos.
 
-Ahora Tomás tenía el agua a las rodillas, al lado de Olaciregui, y la cara hacia la misma ladera negra. Malena estaba a unos pasos, de cara a la playa, con la palma en el casco. Pedro sabía el croquis de memoria. Las tres cargas estaban marcadas arriba, en la boca de tierra. Podía meterse y apoyar la mano al lado de la de ella. Podía gritarle que saliera. Ella había entrado sola, a su turno, y le había contestado a Lucía con un «Ya». Pedro pasó al ausente por la borda.
+Ahora Tomás tenía el agua a las rodillas, al lado de Olaciregui, y la cara hacia la misma ladera negra. Malena estaba a unos pasos, de cara a la playa, con la palma en el casco. Pedro sabía el croquis de memoria. Las tres cargas estaban marcadas desde la boca de tierra hasta la cámara. Podía meterse y apoyar la mano al lado de la de ella. Podía gritarle que saliera. Ella había entrado sola, a su turno, y le había contestado a Lucía con un «Ya». Pedro pasó al ausente por la borda.
 
 * * *
 

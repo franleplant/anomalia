@@ -1,6 +1,6 @@
 # cap-00 — Testigos (Prólogo)
 
-Texto cerrado: v43 (beta, 2026-11-25).
+Texto cerrado: v49, con el refinado de fluidez y claridad.
 
 **Qué pasa.** Noche del 6 al 7 de julio de 1945, una caleta del golfo. Javier Freire, dieciocho años cumplidos en marzo de 1945, centinela de espaldas al mar. Oye un diésel y se da vuelta. Zubiría lo manda al bote con el farol; de los cinco que bajan, el de civil (Vogel, sin nombre) pide un comprobante antes que pan. Javier le enciende un cigarrillo al más flaco (Brandt). El de la barba (Dalldorf) le da a Zubiría un paquete en hule que Zubiría no abre, y a Javier le dice «*Jemand soll lesen*». Javier firma sin poder leerla una hoja a lápiz: «Firme acá. De testigo.» Los alemanes bajan el cajón con la cara vuelta; Javier pesca «Mann» y «Kiste». Una ola ladea el cajón sobre Brandt; Javier empuja con la mano abierta, los dedos se le van por la rajadura y dan con algo liso que guarda el sol; aprieta la palma y el cajón se para; el agua alrededor de su muñeca se alisa. Montiel calza los tablones; «Suelte, marinero.» Despierta con la bajamar, otra luz en el cielo, el cajón y los alemanes idos, el bote tajeado, Montiel callado y algo envuelto en su pañuelo que le calienta la palma. «Usted no vio nada, marinero.» «Sí, señor.»
 
@@ -21,5 +21,5 @@ Noviembre de 1952: la lancha de Anselmo lleva el cajón «Muestras de mineral» 
 - Lo liso que «guardaba el sol como las piedras del muelle al final de la tarde»; agua quieta como la dársena a las cinco.
 - Bote en tres tajos; uña de luna; «lo que había adentro le calentaba la palma».
 - El zumbido de la usina que se mete en los dientes; la bola como «un golpe de martillo chico».
-- Zapatos «de una limpieza ofensiva»; Anselmo que les mira los zapatos y tarda en soltar la amarra.
+- Los zapatos limpios; Anselmo que les mira los zapatos y tarda en soltar la amarra.
 - Puntales de ciprés que largan resina; casco de lancha dado vuelta; reloj con tiento; lago sin marca.

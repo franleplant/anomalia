@@ -252,7 +252,7 @@ Malena miró la puerta de la pieza donde dormía Tomás.
 
 —¿Y dónde está? —preguntó Malena.
 
-—En el archivo hay un acta que dice que lo quemaron —dijo Pedro—. Con mi padre de testigo.
+—En el archivo hay un acta que dice que quemaron un cuaderno en alemán —dijo Pedro—. Con mi padre de testigo.
 
 Lucía agrandó con dos dedos la última hoja, la de las tres cargas, y apoyó el índice sobre el sello violeta y la firma: «A. Zubiría, C.C.».
 

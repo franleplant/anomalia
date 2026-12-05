@@ -8,7 +8,7 @@ Pedro lleva a Lucía y la astilla a Los Tilos. Rosa muestra su cuaderno: Javier 
 
 El lunes Malena llega antes de la hora y encuentra a Lucía en la cocina de Pedro. Él sostiene la mentira de Bahía Blanca. Malena trae avisos copiados a Washington. Un fragmento sitúa a una persona importante en una casa sobre el Nahuel Huapi, accesible por agua. Encontró once avisos y ninguna respuesta. Lucía rechaza la grabación, admite que la figura es suya y calla quién la filtró. Pedro se queda con el recibo y Malena se reserva el nombre de quien le habló de Zubiría.
 
-El martes, durante la llamada de Lucía a la defensora, Pedro ve cuatro marcas amarillentas en su muñeca. Calla y llama a Olaciregui. El miércoles lo espera abajo, pide que dejen tranquila a Lucía y apela a su padre: «Mi viejo cumplió». Olaciregui promete averiguar, menciona un té en el sur y demuestra saber dónde está Lucía. Pedro la ve iluminada desde la calle y le ordena apagar la luz. La casa deja de ofrecer resguardo.
+El martes, durante la llamada de Lucía a la defensora, Pedro ve cuatro marcas amarillentas en su muñeca. Calla y llama a Olaciregui. El miércoles lo espera abajo, pide que dejen tranquila a Lucía y apela al silencio de su padre al firmar. Olaciregui promete averiguar, menciona un té en el sur y demuestra saber dónde está Lucía. Pedro la ve iluminada desde la calle y le ordena apagar la luz. La casa deja de ofrecer resguardo.
 
 **Aprenden:** Lucía, el registro y los memos; Pedro, la herida y el alcance de Olaciregui; Malena, la autoría de la figura; Olaciregui, el pedido de Pedro.
 

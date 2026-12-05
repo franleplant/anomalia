@@ -130,7 +130,7 @@ Pedro esperó con ella lo que dura un relevo. Aparecieron curvas en la pantalla.
 
 Buscó una foto en el teléfono. Pedro vio una hoja vieja escrita a máquina, con números de asiento a la izquierda.
 
-—En el 53 alguien tocó la lámina y anotó que estaba tibia, nada más —dijo ella—. Quiero saber qué pasa cuando la astilla la tiene en la mano alguien que mide.
+—En el 53 alguien tocó la piedra de la que salió esta lámina y anotó que estaba tibia, nada más —dijo ella—. Quiero saber qué pasa cuando la astilla la tiene en la mano alguien que mide.
 
 Abrió el equipo, dejó la astilla sobre el pañuelo y se sacó el guante de la mano derecha.
 

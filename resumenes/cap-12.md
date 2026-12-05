@@ -4,11 +4,11 @@
 
 ## Qué pasa
 
-El jueves, Lucía aprieta la astilla contra la pesa de un kilo en la bajada. El péndulo se clava y ella cuenta sesenta. El video da diecisiete minutos y veinte segundos de ausencia, menos que en Bariloche y un minuto y medio menos de lo previsto por Gastón. Lucía anota la hipótesis del mar.
+El jueves, Lucía aprieta la astilla contra la pesa de un kilo en la bajada. El péndulo se clava. Lucía cuenta sesenta y aparta la mano. El video da diecisiete minutos y veinte segundos de ausencia frente a dieciocho minutos y cuarenta y ocho previstos con los datos de Gastón. Lucía anota la hipótesis del mar.
 
 Desde el teléfono de Pedro pide los cuadernos de noviembre del 97. Mientras suena, encuentra la llave del garaje en el bolsillo del broche. Susana se entera de que Lucía quiere comparar números, recuerda que Raúl hacía lo mismo y le cuenta que la llama ya está azul.
 
-El viernes, Lucía silencia el contador y pierde once minutos. Pedro ve que el traqueteo vuelve cuando se le afloja la mano. Toma el relevo y apoya la astilla contra la red con ocho kilos de yerba en lo alto del arco. La bolsa resiste el soplo y el lápiz y vuelve a caer al soltarla. Pedro pierde dieciséis minutos y cincuenta segundos tras medio minuto de quietud. Lucía tantea una raíz cúbica. Por temor a que el fiscal pida la piedra, copia el video del contador a una memoria y lo borra del teléfono y de la papelera.
+El viernes, Lucía silencia el contador y pierde once minutos. Pedro ve que el traqueteo vuelve cuando se le afloja la mano. Toma el relevo y apoya la astilla contra la red con ocho kilos de yerba en lo alto del arco. La bolsa resiste el soplo y el lápiz y vuelve a caer al soltarla. Pedro pierde dieciséis minutos y cincuenta segundos tras medio minuto de quietud. Lucía tantea la raíz cúbica: ocho veces la masa le costó a Pedro el doble de lo que habría costado medio minuto con un kilo. Por temor a que el fiscal pida la piedra, copia el video del contador a una memoria y lo borra del teléfono y de la papelera.
 
 El sábado, Pedro anota la patente de una camioneta gris plomo. Esa noche, Lucía le dice que busca la playa que vio. Pedro la orienta con el recibo de San Antonio Este. Discuten el riesgo del control y acuerdan que él maneje.
 

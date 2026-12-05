@@ -1,0 +1,13 @@
+# Cierre de continuidad del refinado · vueltas 2 y 3 · 5 de diciembre de 2026
+
+- Cotejé los 38 capítulos en el orden de lectura con el diff respecto de manuscrito-v4 y los registros de cambios de fluidez y claridad. Actualicé las citas de progreso y pago en 135 filas del ledger. Cuando se cortó un detalle, la nota recoge el testimonio que sigue en página. La columna de anclas quedó idéntica a la de inicio.
+- Restituí el ancla P-066 en cap-13. Lucía vuelve a decir «No suelto. Dejo de pedir.» y a continuación explicita que sigue atenta. El cotejo de las 610 anclas detectó tres variantes tipográficas previas. En P-165, *pick-up* lleva cursiva en cap-08. En P-175 y P-185, los epígrafes de cap-10 y cap-12 omiten respectivamente la coma después de *veces* y *verlo*. En los tres casos coinciden todas las palabras.
+- Resolví los dos pendientes de la vuelta 3. Cap-07 y cap-18 distinguen la piedra que en 1953 llevaba el código H-9 de la lámina que se cortó después. Cap-01 y cap-22 sostienen ese recorrido y cap-38 confirma el destino de las dos piezas en 1997. En cap-26, el cotejo entre los avisos de Malena y las carbónicas de MARINO queda respaldado por día y mes. Cap-30 conserva la identificación de Zubiría por el lacre de H-41 y la firma de las carbónicas.
+- Unifiqué el nombre del Servicio de Informaciones Navales en cap-18 con el glosario. En cap-19, Nadia es la primera persona del Umbral a la que Lucía muestra la astilla de Javier. En cap-20, el video de cap-12 registra la ausencia a partir de que Lucía aparta la mano. En cap-23 y cap-24, el acta certifica la quema de un cuaderno alemán y Pedro considera que podría ser el del recibo. Cap-33 distingue el patrón del péndulo del cálculo para sostener el casco entero. Cap-33 y cap-34 sitúan las cargas según el croquis de cap-18 y cap-29, desde la boca de tierra hasta la cámara.
+- Actualicé los 38 resúmenes, `quien-sabe-que.md`, la cronología y el glosario. Entre los datos asentados quedaron las lecturas de iridio de cap-01 y cap-03, el plazo inclusivo de Los Tilos, las 21.08 como hora de ingreso al pabellón y el viaje al juzgado por Neuquén. Registré la actualización de la biblia en `decisiones.md`.
+- Apliqué las correcciones en 11 capítulos y en sus borradores cerrados. El índice de versiones apuntaba al manuscrito anterior al refinado. Identifiqué las versiones vigentes por la bitácora y la igualdad de texto, regeneré `informes/versiones-finales.md` y verifiqué los 38 pares y sus SHA-256.
+
+`python3 herramientas/libro.py siembras` devolvió **0 siembras perdidas y 0 promesas sin ancla**. El detalle quedó en `informes/siembras.md`.
+
+BLOQUEANTES: 0  
+AJUSTA: 0

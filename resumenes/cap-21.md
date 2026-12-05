@@ -4,7 +4,7 @@
 
 ## Qué pasa
 
-Durante veintisiete madrugadas Tomás espera el primer colectivo de Chile. Un jueves, el chofer que se llevó su carta le alcanza «Voy. Sola. L. E.» El lunes mira la obra de enfrente y pierde once minutos según la radio. El obrero que recuerda con la pala en alto está en el suelo. Tomás deja de atribuir sus huecos a la muerte, ajusta los relojes, da cuerda al de bolsillo y cierra la cortina de día por primera vez desde 1953.
+Tomás espera el primer colectivo de Chile. El chofer que se llevó su carta le alcanza «Voy. Sola. L. E.» El lunes mira la obra de enfrente y pierde once minutos según la radio. El obrero que recuerda con la pala en alto está en el suelo. Tomás deja de atribuir sus huecos a la muerte, ajusta los relojes, da cuerda al de bolsillo y cierra la cortina de día por primera vez desde 1953.
 
 Lucía llega sola, mide la taza y registra los atrasos. Al oír que un marino retirado estuvo allí el segundo lunes del mes, consulta el teléfono. La visita apunta a Pedro. Tomás calla lo de 1996. Lucía dice que en Córdoba tocó una piedra como la de Huemul y vio dos cuerpos en una cámara. Tomás niega saber dónde queda.
 
@@ -20,7 +20,7 @@ El martes Lucía confirma que la referencia fue la radio y encierra una cifra en
 
 - Piernas que cuentan subidas. Poste del alambrado.
 - Papel bajo el azucarero, té frío y hombre de la pala en el cajón.
-- Péndulo «un pelo para cada lado». Cocina «del color de la tela».
+- Péndulo en hora. Cocina «del color de la tela».
 - Vidrio redondo junto al haz. Brasas bajo ceniza.
 - Mano abierta contra la roca. Remo hundido hasta la muñeca.
 - Raíz del amarre. Linterna entre los dientes.
