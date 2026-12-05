@@ -2,7 +2,7 @@
 
 **Una novela de unas 107.000 palabras, en castellano rioplatense, escrita de punta a punta por un pipeline de agentes de IA en 34 días.** Este repo tiene el libro terminado y todo lo que lo hizo: la biblia, las fichas, los 1.453 borradores, los informes de cada crítica y las herramientas.
 
-> **English summary.** *Anomalía* is a ~107,000-word Spanish-language (Rioplatense) techno-thriller written end to end by AI agents between 1 November and 5 December 2026, directed by one person (Fran) who set the rules, read samples and gave notes, but wrote no prose. Claude Code subagents (Opus 5.5 for prose and design, Haiku 5.5 for mechanical passes and shell steps, Sonnet 5.5 as a blind judge) did research, design, drafting and revision; from 30 November, OpenAI's Codex CLI took over criticism, verification and blind judging. Measured from local transcripts: **≈8.55 billion Claude tokens and ≈0.83 billion Codex tokens** (about 92% of both are cache reads), **≈81,000 Claude API responses, ≈10,400 subagent runs, ≈780 Codex sessions, 780 commits**, about **166 hours of machine activity** spread over 18 days, and **91 messages typed by the human**. The finished book is [`manuscrito/anomalia.md`](manuscrito/anomalia.md). Every number below says how it was measured.
+> **English summary.** *Anomalía* is a ~107,000-word Spanish-language (Rioplatense) techno-thriller written end to end by AI agents between 1 November and 5 December 2026, directed by one person (Fran) who set the rules, read samples and gave notes, but wrote no prose. Claude Code subagents (Opus 5.5 for prose and design, Haiku 5.5 for mechanical passes and shell steps, Sonnet 5.5 as a blind judge) did research, design, drafting and revision; from 30 November, OpenAI's Codex CLI took over criticism, verification and blind judging. Measured from local transcripts: **≈9.4 billion tokens in total** (≈8.5 billion Claude + ≈0.8 billion Codex; about 92% are cache reads), **≈81,000 Claude API responses, ≈10,400 subagent runs, ≈780 Codex sessions, 780 commits**, about **166 hours of machine activity** spread over 18 days, and **91 messages typed by the human**. The finished book is [`manuscrito/anomalia.md`](manuscrito/anomalia.md). Every number below says how it was measured.
 
 ---
 
@@ -16,8 +16,9 @@ Bariloche, otoño de 2026. Lucía Etchart, física del Centro Atómico, cataloga
 |---|---|
 | **Libro** | 38 capítulos (prólogo, 5 Partes, epílogo) · **102.421 palabras** de capítulos · **108.004** con epígrafes, índice, nota del autor y lista de personajes |
 | **Calendario** | primer commit 1/11/2026 21:08 → último 5/12/2026 19:02 (**34 días**), con actividad en **18** de ellos |
-| **Tokens de Claude** | **≈ 8.545 millones** (Opus 5.5: 7.080 M · Haiku 5.5: 1.446 M · Sonnet 5.5: 20 M); **92 %** son lecturas de caché |
-| **Tokens de Codex** | **≈ 828 millones** en 783 sesiones (desde el 30/11); **92 %** es entrada cacheada |
+| **Tokens en total** | **≈ 9.400 millones (9,4 mil millones)** entre Claude y Codex; el 92 % son lecturas de caché |
+| **Tokens de Claude** | **≈ 8.500 millones (8,5 mil millones)** (Opus 5.5: 7.080 M · Haiku 5.5: 1.446 M · Sonnet 5.5: 20 M); **92 %** son lecturas de caché |
+| **Tokens de Codex** | **≈ 830 millones** en 783 sesiones (desde el 30/11); **92 %** es entrada cacheada |
 | **Tokens de salida** (lo que los modelos escribieron) | **≈ 98 millones** (Claude 92 M + Codex 6 M) |
 | **Agentes** | **≈ 10.400** corridas de subagentes de Claude · **≈ 81.000** respuestas de la API · **≈ 96.000** llamadas a herramientas |
 | **Borradores** | **1.453** versiones de capítulo en el repo (**4,39 millones de palabras**, unas 43 veces el libro) · hasta 55 versiones de un mismo capítulo |
