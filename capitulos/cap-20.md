@@ -28,7 +28,7 @@ Faltaban el nombre y el grado. Un agregado que escribía *officer* sin grado lo 
 
 —Sí.
 
-—¿Alguien de Informaciones le pasaba avisos al FBI?
+—¿Alguien de Informaciones le pasaba avisos a la embajada americana?
 
 —Yo entré en los noventa.
 
@@ -50,9 +50,9 @@ Malena guardó el comunicado.
 
 —Es un viejo solo.
 
-—Vos me dijiste que lo visitaba un oficial. Todos los años, el primer domingo de mayo. Desde el 96.
+—Vos me dijiste que lo visitaba un oficial. Todos los años, el primer domingo de mayo. Que empezara por el 96.
 
-—Eso me dijo él.
+—Lo de las visitas me lo dijo él.
 
 —¿Qué hacías vos en el 96, Pedro?
 
@@ -88,7 +88,9 @@ Malena desenchufó el cable y le devolvió el teléfono.
 
 —Si sale por otro lado, sale. Yo no tapo a nadie, ni a vos.
 
-—Ya sé. —Guardó la regla y le mostró su teléfono—. El padrino me suspendió el almuerzo de mañana. —Leyó—: «Tengo una reunión. Otro día, querida». Los viernes almorzamos desde que murió mamá. Nunca suspendió uno.
+—Ya sé.
+
+Malena guardó la regla y le mostró su teléfono. —El padrino me suspendió el almuerzo de mañana. —Leyó—: «Tengo una reunión. Otro día, querida». Los viernes almorzamos desde que murió mamá. Nunca suspendió uno.
 
 —¿Dónde es la reunión?
 
@@ -140,7 +142,7 @@ Pedro dejó el café sin tocar y salió. Malena salió diez minutos después y e
 
 —¿Cuándo?
 
-—En abril, en un almuerzo. Que en Bariloche había cajas de Huemul con papeles de la Armada, y que una física las estaba catalogando. «Por si te sirve para lo de la Base. Mejor que lo escribas vos, que sos seria, y no alguno de esos de los nazis». Yo encontré lo de Zubiría. Lo demás me lo dio él.
+—En abril, en un almuerzo. Que en Bariloche había cajas de Huemul con papeles de la Armada, y que una física las estaba catalogando. «Por si te sirve para lo de la Base. Mejor que lo escribas vos, que sos seria, y no alguno de esos de los nazis». A Zubiría lo encontré yo, en el remito. Cuando me preguntaste de dónde había sacado el nombre, te contesté por el de ella, que lo pedí a prensa del Centro.
 
 Pedro se acordó del auto frente a la casa del Puerto, la noche del domingo, y de la voz de ella por teléfono: «De prensa del Centro». Unas horas después había un hombre en la escalera de su padre.
 
@@ -196,7 +198,7 @@ Pedro se guardó el teléfono en el bolsillo y no le contestó. A las cinco, Car
 
 Sacó una carpeta del bolso y la abrió sobre la mesa, de su lado, con las hojas hacia él. Arriba había una foto de un edificio de ladrillo con un parque. Debajo, un formulario a máquina con el nombre de su padre, Javier Freire, y la fecha de nacimiento, exacta.
 
-—Una clínica en Boston. Reciben pacientes de afuera; el pabellón de memoria tiene lista de espera. *We skipped it*. Avión sanitario, con un médico a bordo. La deuda de la residencia, cancelada el lunes. *My people* se ocupan de todo, usted no firma nada más que una autorización. —Pasó una hoja—. El avión solo pasa de cien mil dólares. *We cover it*.
+—Una clínica en Boston. Reciben pacientes de afuera; el pabellón de memoria tiene lista de espera. *We skipped it*. Avión sanitario. La deuda de la residencia, cancelada el lunes. *My people* se ocupan de todo. —Pasó una hoja—. El avión solo pasa de cien mil dólares. *We cover it*.
 
 Pedro miró la foto del parque. Su padre pedía todas las tardes que le dieran vuelta la silla hacia la ventana, del lado del mar, aunque desde Los Tilos el mar no se veía.
 
@@ -230,7 +232,7 @@ Caroline guardó la carpeta en el bolso. Con el bolso todavía abierto, dijo:
 
 —*Your friend the physicist keeps it in her pocket. I know. Seventeen minutes, in your kitchen*.
 
-Pedro vio el teléfono que filmaba sobre el tablero, en la barranca, y la mano que se lo guardaba.
+Pedro recordó al americano guardándose el teléfono de Lucía en la barranca. Se había llevado también el video de la cocina.
 
 —*I’d rather have a receipt* —dijo Caroline, y cerró el bolso—. *A stone with an invoice is an asset. A stone taken is a lawsuit*.
 
@@ -250,7 +252,7 @@ La teniente Medina estaba sentada en un banco, a mitad de camino entre el *hall*
 
 En el pabellón lo había tuteado. Pedro dejó el bolso en el piso, al lado del banco, y se quedó parado.
 
-—Lo que usted leyó en el archivo —dijo ella—. ¿Estaba dentro del procedimiento?
+—En el archivo —dijo ella—, ¿llegó a ver la carpeta «Clausura»?
 
 —Mi padre firmó en el 45 un parte de vigía que había escrito otro —dijo Pedro—. Tenía dieciocho años. Firmó lo que le pusieron delante, y la Armada lo anotó como testigo confiable.
 
@@ -298,7 +300,7 @@ Pedro abrió la conversación con Lucía. El último mensaje era suyo, del marte
 
 > Después le cuento.
 
-Lo del Brazo no lo escribió: eso solo podía habérselo dicho la teniente. Le escribió lo que podía leer cualquiera, y lo mandó.
+Que iban a mover algo en el Brazo no lo escribió: eso solo podía habérselo dicho la teniente. Le escribió lo que podía leer cualquiera, y lo mandó.
 
 > No vaya sola. Espéreme: llego el miércoles. P.
 

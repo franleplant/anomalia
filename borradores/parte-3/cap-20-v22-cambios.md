@@ -39,3 +39,10 @@ Fuente: `informes/refinado/plan-parte-3.md`, `## cap-20`. Copia de `capitulos/ca
    - después: «Que iban a mover algo en el Brazo no lo escribió: eso solo podía habérselo dicho la teniente.»
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+- AJUSTA · «—Eso me dijo él.» → «—Lo de las visitas me lo dijo él.» (el 96 lo pide Pedro en cap-16).
+- BLOQUEANTE · «Yo encontré lo de Zubiría, y el nombre de ella lo pedí a prensa del Centro. El lote me lo dio él.» → «A Zubiría lo encontré yo, en el remito. Cuando me preguntaste de dónde había sacado el nombre, te contesté por el de ella, que lo pedí a prensa del Centro.» Se suprime la última frase. No se agregó la parte de *una fuente* de cap-11: comprobado en `capitulos/cap-11.md`, ahí Malena dice «Una fuente» ante «¿Quién te pasó estos papeles?», que son las fotocopias de los avisos de la embajada, no el dato de Zubiría; no hay contradicción que explicar.
+- AJUSTA · «Pedro vio el teléfono de Lucía filmando sobre el tablero, en la barranca, y la mano que se lo guardaba, con el video de la cocina adentro.» → «Pedro recordó al americano guardándose el teléfono de Lucía en la barranca. Se había llevado también el video de la cocina.»
+- AJUSTA · «—Lo que usted leyó en el archivo —dijo ella—. ¿Llegó a la carpeta de la clausura?» → «—En el archivo —dijo ella—, ¿llegó a ver la carpeta «Clausura»?»
+- Salteados: ninguno.

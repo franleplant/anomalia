@@ -10,7 +10,7 @@ Pedro la vio por encima del hombro de Lucía, con la manguera del surtidor todav
 
 Lucía apagó la pantalla y pagó con la izquierda. La derecha la traía cerrada desde el domingo, y para agarrar el vuelto la abrió: una llave, con un cartoncito escrito a mano que decía «Garaje».
 
-El domingo Pedro ya había cargado nafta cuando ella bajó. Salieron al mediodía. Al anochecer, en Bahía Blanca, él paró frente a la terminal sin que ella se lo pidiera: esa noche salía un micro a Bariloche, y su madre estaba sola. Lucía miró los andenes.
+El domingo, cuando Pedro volvió de cargar nafta, Lucía le dijo que la había llamado su madre. Salieron al mediodía. Al anochecer, en Bahía Blanca, él paró frente a la terminal sin que ella se lo pidiera: esa noche salía un micro a Bariloche, y su madre estaba sola. Lucía miró los andenes.
 
 —Tiene vecina. La caleta no tiene a nadie.
 
@@ -28,9 +28,9 @@ Lucía la buscó en el espejo de su lado. —Salgamos de la ruta. Un camino de t
 
 —¿Y en la playa? ¿Quién va a estar a la vista en la playa?
 
-Pedro siguió a la misma velocidad. El viento del norte le empujaba el auto hacia la otra mano, y él lo corregía con la muñeca.
+Pedro siguió a la misma velocidad.
 
-A la noche, en un hotel de San Antonio Oeste, abrió sobre la cama la carta vieja del golfo y buscó dónde se arrimaría un submarino que no quisiera testigos. A un puerto no entraría. Buscaría agua honda pegada a la costa, para arrimarse sin tocar fondo, y una playa que no se viera desde ningún puesto, con algo alto entre la arena y el camino que tapara las luces. Pedro salió con el dedo de la bahía, siguió la costa hacia el este y lo paró en una entrada chica. En su carta, el veril pasaba casi por la orilla y había un médano dibujado como marca para el que venía de mar afuera.
+A la noche, en un hotel de San Antonio Oeste, abrió sobre la cama la carta náutica del golfo, que traía en el bolso desde Mar del Plata, y buscó dónde se arrimaría un submarino que no quisiera testigos. A un puerto no entraría. Buscaría agua honda pegada a la costa, para arrimarse sin tocar fondo, y una playa que no se viera desde ningún puesto, con algo alto entre la arena y el camino que tapara las luces. Pedro salió con el dedo de la bahía, siguió la costa hacia el este y lo paró en una entrada chica. En su carta, el veril pasaba casi por la orilla y había un médano dibujado como marca para el que venía de mar afuera.
 
 —Acá.
 
@@ -44,21 +44,23 @@ Lucía colgó el péndulo de la puerta trasera levantada y frenó la pesa con do
 
 Pedro buscó dónde se habría parado su padre, de centinela. Servía cualquier lado. Arriba, la *pick-up* no se movió en todo el rato.
 
-Lucía volvió con un parpadeo largo. Antes de hablar buscó el teléfono, que había dejado sobre el techo del auto. —Diecinueve diez —dijo—. La cuenta daba veintiuno y medio.
+Lucía volvió con un parpadeo largo. Antes de hablar buscó el teléfono, que había dejado sobre el techo del auto. —Diecinueve minutos y diez segundos —dijo—. Un minuto de contacto, como en la cocina. Por el campo, la cuenta daba veintiuno y medio.
 
-Abrió la planilla sobre el capó y escribió los dos números en un renglón nuevo, uno al lado del otro. —El campo lo explica. Y sobra más que allá. Mar abierto.
+Abrió la planilla sobre el capó y escribió los dos números en un renglón nuevo, uno al lado del otro. —Dos minutos y veinte menos que la cuenta. Allá sobraba un minuto y medio. Mar abierto.
 
 Debajo agregó «¿más mar, más resto?» y golpeó el signo con la punta del lápiz. —No me sirve que sobre si no sé de dónde sobra. —Levantó la vista del capó, hacia el agua que se iba—. ¿Fue acá?
 
 —Acá o en una igual.
 
-Pedro tenía la carta y la tabla de mareas que le habían fotocopiado en el hotel. —La bajamar es a media tarde. Si quiere medir más afuera, es hoy o mañana, y mañana más tarde. Del otro lado de la boca, pasando el caserío, hay una huella que baja por la barranca hasta la playa. Con el agua abajo, por la restinga se camina hasta donde rompe.
+Pedro tenía la carta y la tabla de mareas que le habían fotocopiado en el hotel. —La bajamar es a media tarde. Del otro lado de la boca, pasando el caserío, hay una huella que baja por la barranca hasta la playa. Con el agua abajo, por la restinga se camina hasta donde rompe, para medir más afuera.
 
 —¿Y esos?
 
 —La huella va por la cara de la barranca. Desde arriba no se ve.
 
 —Usted dijo que a la vista no hacen nada.
+
+—Desde el médano no se ve dónde dobla. Si no nos ven bajar, no nos siguen.
 
 Pedro dobló la carta, y Lucía cerró la planilla.
 
@@ -104,7 +106,7 @@ Lucía tenía los dedos blancos sobre la astilla. Pedro apoyó la palma encima, 
 
 —Sí.
 
-—Ahora dejo de pedir yo —dijo Lucía—. No suelto. Dejo de pedir.
+—Ahora dejo de pedir yo —dijo Lucía—. No suelto, y sigo atenta a la piedra. Dejo de pedir que el auto se quede quieto.
 
 Por debajo cayó una piedra suelta, una sola. El auto no se movió. Lucía dejó el cronómetro sobre el tablero y, con la mano libre, apoyó el teléfono contra el parabrisas y lo puso a filmar.
 
@@ -132,7 +134,7 @@ Subieron. La *pick-up* siguió cuesta abajo, sin prender las luces, y Pedro oyó
 
 El frío le llegó antes que la voz de Lucía. Era de noche, el cuerpo se le sacudía solo y tenía encima la campera de ella.
 
-—Más de cinco horas, usted —estaba diciendo Lucía, con el pañuelo anudado en el puño—. Yo volví antes. La piedra se la saqué de abajo de la mano con el pañuelo. Pedimos los dos, y a cada uno le cobró lo suyo.
+—Más de cinco horas, usted —estaba diciendo Lucía, con el pañuelo anudado en el puño—. Yo volví antes. Usted se fue con la mano encima, y siguió pagando hasta que le saqué la piedra de abajo con el pañuelo. Pedimos los dos, y a cada uno le cobró lo suyo.
 
 El auto había cedido un palmo hacia afuera, y la rueda de adelante estaba trabada contra la tosca. Abajo, el agua ya tapaba la restinga.
 
@@ -152,7 +154,7 @@ Lucía se miró el puño. —El teléfono no está.
 
 —Si soltaba, nos íbamos los dos.
 
-—Los videos. Las fotos de las hojas. Todas. No subí ninguna. —Abrió la planilla sobre las rodillas y pasó las hojas con el pulgar hasta que tocó la memoria, entre dos, donde la había dejado.
+—Los videos. Las fotos de las hojas de la planilla. Todas. No subí ninguna. —Abrió la planilla sobre las rodillas y pasó las hojas con el pulgar hasta que tocó la memoria con el video del contador, guardada entre dos hojas.
 
 Sacó del bolso el termómetro de pistola y le apuntó a Pedro a la frente. —34.
 
@@ -174,7 +176,7 @@ Se le fue la voz. Pedro esperó.
 
 Pedro quiso agarrarle las manos. Los dedos no le cerraron.
 
-—Una mesa. Es de día, hay sol en la mesa. Un papel ya escrito y una lapicera. El oficial dice: «Usted estaba de guardia».
+—Una mesa. Es otro día, hay sol en la mesa. Un papel ya escrito y una lapicera. El oficial dice: «Usted estaba de guardia».
 
 —Eso lo dice mi viejo —dijo Pedro.
 
@@ -190,23 +192,13 @@ Lo sacaron con ella al volante. Pedro se bajó del lado del talud, se agarró de
 
 Lucía giró el volante hasta que las ruedas quedaron derechas, y la de adelante se separó de la pared.
 
-—Primera. Despacio. Dos cuartas a babor.
-
-—¿Qué?
-
-—A la izquierda. Poco.
-
-Lucía giró el volante a fondo, y la rueda volvió a rozar la tosca.
-
-—Poco, dije.
-
-Ella devolvió media vuelta y soltó el embrague. El auto avanzó con un tirón y la cola volvió a la huella entera.
+Ella arrancó, bajó el freno de mano y soltó el embrague. El auto avanzó con un tirón y la cola volvió a la huella entera.
 
 Manejó ella hasta San Antonio Oeste, con la calefacción al máximo.
 
 * * *
 
-Pasada la medianoche, en la guardia del hospital, le pusieron dos mantas encima y un broche en el dedo. Una enfermera oyó el 34,2 de Lucía, dijo que en la frente, después de tanto frío, eso no valía, y le tomó la temperatura con el termómetro de la guardia. La médica era joven y tenía las preguntas en orden. Le pasó una linterna por los ojos y le hizo seguir con la vista una birome que iba y venía.
+Pasada la medianoche, en la guardia del hospital, le pusieron dos mantas encima y un broche en el dedo, y le tomaron la temperatura. La médica era joven y tenía las preguntas en orden. Le pasó una linterna por los ojos y le hizo seguir con la vista una birome que iba y venía.
 
 —¿Cómo se llama?
 
@@ -240,7 +232,7 @@ La médica tenía la birome levantada. Pedro no siguió. Tenía la mano abierta 
 
 Pedro firmó. Lucía tenía la planilla abierta sobre las rodillas. Escribió un renglón y lo dejó vuelto hacia él: «¿cambio de manos? el auto no se movió». Debajo hizo una cuenta.
 
-—¿Un minuto y medio?
+—Por lo que le cobró, ¿habrá sostenido usted un minuto y medio, como mucho?
 
 —No lo conté.
 

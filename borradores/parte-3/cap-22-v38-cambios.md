@@ -58,3 +58,15 @@ Fuente: `informes/refinado/plan-parte-3.md`, `## cap-22`. Copia de `capitulos/ca
     - Ancla P-193 («lo raro es que el de mi amigo de hermanus también, 04.06 de allá, que es la misma hora») literal.
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+- AJUSTA · «Lo que había costado Capilla, más caro acá» → «Lo que había costado la ronda del solsticio en Capilla, unas quince horas entre todos, más caro acá» (cifra de `biblia/sistema.md`). La frase anclada del diez queda igual.
+- BLOQUEANTE · «Con la otra mano apretó el cronómetro. La cifra subió […] Leyó la cifra en voz alta, hacia el túnel, para que la oyera Tomás, como leía el número de un precinto.» → se quita el clic de antes y la frase termina «…como leía el número de un precinto, y al decirla apretó el cronómetro con la otra mano.» Además «doce minutos, y los segundos» → «doce minutos y unos segundos».
+- BLOQUEANTE · «Desde el agua, sin darse vuelta, dijo que a la hora volvía. / Lucía sacó la planilla y anotó la hora. […] / Apoyó la palma desnuda en el casco.» → «Desde el agua, sin darse vuelta, le dijo la hora que marcaba el reloj de su padre: desde esa hora iba a contar, y a la hora volvía. / Lucía sacó la planilla y anotó esa hora. […] / Puso el cronómetro en cero y lo largó. Apoyó la palma desnuda en el casco.»
+- AJUSTA · «Es la del oficial de la mesa con sol que vio en la caleta, el que le puso a Javier delante un papel ya escrito» → «Es la del oficial del capote, el que en la visión de la caleta le puso a Javier delante, en una mesa con sol, un papel ya escrito».
+- AJUSTA · «Agarra la lapicera. Lucía lee con los ojos de él lo que escribe, en la letra apretada del papel del estuche del cronómetro:» → «Agarra la lapicera y escribe en el cuaderno. Lucía lee con los ojos de él lo que escribe, y reconoce la letra apretada del papel que encontró en el estuche del cronómetro:».
+- AJUSTA · «es el de la lancha, al que le había contado lo del mar.» → «es el muchacho al que, cruzando el lago en la lancha, le había hablado del mar.»
+- AJUSTA · «Le había separado la mano, y ella había seguido ausente.» → «Por el puño estirado de la manga supo que le había separado la mano mientras ella seguía ausente.»
+- AJUSTA · «la estación vio una caída corta a las 23.06.» → «el magnetómetro de la estación vio una caída corta del campo a las 23.06.» El ancla de Hermanus queda intacta.
+- AJUSTA · «anoche hubo una. no te digo que no.» → «anoche hubo actividad. no te digo que no.»
+- Salteados: ninguno.

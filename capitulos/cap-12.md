@@ -2,7 +2,7 @@
 
 —Cállese.
 
-Pedro le venía explicando por qué las lanchas amarillas salían todas juntas, y se calló. El péndulo de un kilo ya iba y venía colgado de la campana del extractor, sobre la hornalla apagada. El teléfono de Lucía lo filmaba apoyado contra el azucarero. En el margen de la planilla estaba la cuenta del martes, hecha con los números de Gastón: «MdP: 18,8».
+Pedro le venía explicando por qué las lanchas amarillas salían todas juntas, y se calló. Era jueves. El péndulo de un kilo ya iba y venía colgado de la campana del extractor, sobre la hornalla apagada. El teléfono de Lucía lo filmaba apoyado contra el azucarero. En el margen de la planilla estaba la cuenta del martes, hecha con los números de Gastón: los minutos de ausencia que tenía que costarle en Mar del Plata sostener un minuto el péndulo de un kilo. «MdP: 18,8».
 
 Lucía desató el pañuelo y, en la bajada, apretó la astilla contra la pesa con la palma. El péndulo se clavó en el aire. Ella contó sesenta. Al volver, las lanchas estaban afuera de la escollera, en fila, del tamaño de una uña contra el vidrio. Pedro tenía las dos manos sobre la mesa, abiertas, lejos de ella.
 
@@ -60,13 +60,13 @@ Del otro lado se oyó una silla que se arrastraba.
 
 —Uno que hace caldo gallego.
 
-—Vino el gasista. Está azul.
+—Vino el gasista por la estufa. La llama está azul.
 
 —Bien, mamá. Te llamo yo.
 
 * * *
 
-El viernes, delante de Pedro, Lucía abrió sobre la mesa la valija del contador del grupo, que nadie en el Centro le había reclamado. El sol entraba de frente y le pegaba en el vidrio del dial. Prendió el audio. Con la sonda al aire, el aparato daba un clic suelto, después otro. Apoyó el disco de verificación sobre la rejilla, con el trébol para arriba, y los clics se juntaron en un traqueteo parejo. La aguja se fue al fondo de la escala.
+El viernes, delante de Pedro, Lucía abrió sobre la mesa la valija del contador del grupo, que nadie en el Centro le había reclamado. Prendió el audio. Con la sonda al aire, el aparato daba un clic suelto, después otro. El sol daba en el centro del mantel. Apoyó sobre la rejilla el disco de prueba, la fuente de radiación que traía la valija, y los clics se juntaron en un traqueteo parejo. La aguja se fue al fondo de la escala.
 
 Puso la astilla al lado del disco, sobre el pañuelo abierto. El teléfono filmaba desde la tapa de la valija.
 
@@ -104,7 +104,7 @@ Lucía lo midió en el video, como había medido el suyo, y lo anotó debajo:
 
 Ocho veces la masa y la mitad del tiempo. Si la masa sumara derecho, Pedro tendría que haber tardado más de una hora, y había tardado casi lo mismo que ella con un kilo.
 
-Vieron el video de pie, inclinados sobre el teléfono. Lucía lo pasó cuadro por cuadro: el traqueteo se cortaba de una imagen a la siguiente, y la aguja caía después, en un barrido corto, hasta el cero. Después el traqueteo volvía, y al lado del aparato una mujer pasaba once minutos con los ojos abiertos, sin parpadear.
+Vieron de pie el video del contador, inclinados sobre el teléfono. En la pantalla, Lucía seguía inmóvil en la silla mientras el contador volvía a sonar.
 
 —Con esto le devuelven el concurso —dijo Pedro.
 
@@ -118,11 +118,11 @@ Copió el video a una memoria, lo borró del teléfono y de la papelera, y guard
 
 * * *
 
-El sábado, al volver del almacén, Pedro vio a media cuadra una *pick-up* gris plomo estacionada, grande y nueva. Se detuvo en la vereda, sacó la libreta y anotó la patente.
+El sábado, al volver del almacén, Pedro vio a media cuadra una *pick-up* gris plomo estacionada, grande y nueva. Se detuvo en la vereda, sacó la libreta de tapas negras y anotó la patente.
 
 A la noche, en la cocina, Pedro estaba sentado enfrente de Lucía. Ella tenía la planilla abierta sobre la mesa.
 
-—Lo que vi estaba en una playa. Quiero ir a esa playa.
+—En la sala vi unas manos que sostenían una caja contra la ola. Parecía una playa. Quiero encontrarla.
 
 —La de mi padre. La del recibo.
 

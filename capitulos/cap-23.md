@@ -2,7 +2,7 @@
 
 —Desde que amaneció está ahí.
 
-Lo dijo el vecino de la punta, agachado a la ventanilla antes de que Pedro apagara el motor, con los puños de la campera tiznados. Abajo, donde había estado la casa, Tomás estaba sentado en una piedra frente a la ceniza, de espaldas a la huella, con la gata en la falda. Contra los palos del muelle golpeaba el casco quemado de la lancha. Arriba del camino de piedras había un patrullero con la puerta abierta.
+Lo dijo el vecino de la punta, el miércoles a la mañana, agachado a la ventanilla antes de que Pedro apagara el motor, con los puños de la campera tiznados. Abajo, donde había estado la casa, Tomás estaba sentado en una piedra frente a la ceniza, de espaldas a la huella, con la gata en la falda. Contra los palos del muelle golpeaba el casco quemado de la lancha. Arriba del camino de piedras había un patrullero con la puerta abierta.
 
 —Los bomberos vinieron a las seis y media —dijo el vecino, más bajo—. Ya no había qué.
 
@@ -26,9 +26,9 @@ Tomás acariciaba a la gata entre las orejas. El agente escribió.
 
 —¿Vio algo cuando llegó? ¿Alguien en la huella?
 
-—Llegué recién —dijo Pedro—. De Bariloche.
+—Llegué recién —dijo Pedro—. De Bariloche. Anoche la 237 estaba cerrada por el hielo.
 
-Fue hasta la piedra de al lado y se sentó. Del otro lado del Brazo, al pie de la ladera, trabajaba un compresor. Los dos mensajes del domingo habían viajado por el mismo teléfono: el que los leyera sabía que Lucía llegaba antes que él. Pedro sacó el teléfono del bolsillo y lo apagó.
+Fue hasta la piedra de al lado y se sentó. Del otro lado del Brazo, al pie de la ladera, trabajaba un compresor. Los dos mensajes del domingo habían viajado por el mismo teléfono: el que los leyera sabía que Lucía llegaba antes que él. El de Gastón decía que ella salía el lunes y que Tomás la esperaba sola; el suyo, que él llegaba el miércoles. Pedro sacó el teléfono del bolsillo y lo apagó.
 
 Entre la ceniza, del lado donde había estado el comedor, asomaban el péndulo y la máquina de un reloj de pared. La caja de madera se había ido con el resto. Pedro lo había visto colgado en junio, con su puertita de vidrio.
 
@@ -93,8 +93,6 @@ Lucía sacó el teléfono del bolsillo del pulóver y lo desbloqueó. Se abrió 
 Volvió atrás hasta la conversación con él y dejó el teléfono sobre la mesa, entre los dos. Abajo, el aviso del domingo: «No vaya sola. Espéreme: llego el miércoles. P.». Arriba, más viejas, las dos fotos que ella le había mandado un viernes de junio: la carta de Tomás y el sobre con el remitente.
 
 —Usted fue tres días después de que le mandé esto —dijo Lucía—. Y yo me enteré por Tomás.
-
-—El vuelo aterrizó a las once —dijo Pedro—. La 237 estaba cerrada por la nieve y el hielo. La llamé desde el aeropuerto.
 
 Lucía apagó la pantalla y sacó la planilla, ondulada de agua en los bordes. Anotó en un renglón libre, debajo de lo escrito en la cámara, los doce minutos y los pasos. Al lado de «2 h / 5 h» puso otro renglón:
 
@@ -174,7 +172,7 @@ Cuando Pedro sacó la billetera, la mujer de la barra le dijo que el café ya es
 
 —*For the road, captain*.
 
-Pedro dejó el billete sobre la barra igual y salió. En el auto prendió el teléfono y devolvió una llamada perdida de Los Tilos: Rosa, que su padre estaba agitado desde el miércoles y pedía «la caja»; él, que iba el sábado. A Malena la llamó en seguida: que viniera con la cámara, que la obra estaba arriba de una cueva y que el acta que desmentía a la policía la había firmado él.
+Pedro dejó el billete sobre la barra igual y salió. En el auto prendió el teléfono y devolvió una llamada perdida de Los Tilos: Rosa, que su padre estaba agitado desde el miércoles y pedía «la caja»; él, que iba el sábado. A Malena la llamó en seguida: que viniera con la cámara, que la obra estaba arriba de una cueva y que la declaración que desmentía el acta de la policía la había firmado él.
 
 —Saco el del viernes a la tarde —dijo Malena—. ¿Esto me lo decís a mí o a los que te escuchan?
 
@@ -190,7 +188,7 @@ Lo puso una vez, con el volumen alto. Pedro estaba en la mesada cortando pan, oy
 
 Detrás de él, en el cuadro, había tres hombres parados contra una pared de piedra. El del medio tenía una mochila colgada de un hombro, y los tres tenían un arma larga cruzada sobre el pecho, con el pavón nuevo.
 
-—En Capilla tenían una sola —dijo Lucía—. En la mochila de ese.
+—El que habla es Ismael —dijo Lucía—. En Capilla tenían una sola, en la mochila de Funes. Es ese, el del medio.
 
 Lucía levantó la vista hacia él. Pedro no supo qué le estaba preguntando. Ella cerró el mensaje.
 
@@ -222,7 +220,7 @@ En la cabaña, Tomás se paró del sillón para darle la mano a Malena, con una 
 
 Malena quería filmar al día siguiente la costa donde había estado la casa.
 
-—Lo que hicieron lo vi yo, señorita. Filme la obra. Esa todavía está.
+—Desde el bote vi que la casa ya ardía, señorita. Filme la obra. Esa todavía está.
 
 Lucía le tocó la frente a Tomás con el dorso de la mano.
 
@@ -230,15 +228,7 @@ Lucía le tocó la frente a Tomás con el dorso de la mano.
 
 —No es nada, señora. Un resfrío.
 
-Con la última luz, Pedro bajó a la orilla, se desvistió sobre una piedra seca, miró el reloj y entró al lago hasta el pecho. Aguantó con los brazos abiertos debajo del agua hasta que dejó de sentir las manos, y al salir, tiritando, con la piel roja a manchas, miró el reloj antes que la toalla. Era menos que en la escollera. Se frotó de espaldas a la cabaña hasta que los dedos le cerraron.
-
-Cuando subió con el pelo mojado, en el escalón había dos leños en el piso, al lado de la pila. Adentro, Malena abría y cerraba las puertas de la alacena.
-
-—¿Dónde está el mate?
-
-—En el bolso azul.
-
-Pedro fue a buscar los leños del escalón.
+Con la última luz, Pedro bajó a la orilla, se desvistió sobre una piedra seca, miró el reloj y entró al lago hasta el pecho. Aguantó con los brazos abiertos debajo del agua hasta que dejó de sentir las manos, y al salir, tiritando, con la piel roja a manchas, miró el reloj antes que la toalla. Había aguantado menos que en la escollera. Se frotó de espaldas a la cabaña hasta que los dedos le cerraron.
 
 A la noche, con Tomás dormido en la pieza, se sentaron los tres a la mesa. Pedro puso el teléfono en el medio, con la foto del croquis de 1953 de la carpeta del archivo. Tenía el túnel y la cámara a la altura del lago. Malena pasó a la foto de la última hoja y leyó en voz alta.
 
@@ -258,17 +248,17 @@ A la noche, con Tomás dormido en la pieza, se sentaron los tres a la mesa. Pedr
 
 Malena miró la puerta de la pieza donde dormía Tomás.
 
-—Entonces lo dice el que estuvo. Con su nombre.
+—Entonces lo dice el que estuvo. Lo grabo contando lo del 52, con su nombre, para mi nota.
 
-—Falta una cosa —dijo Pedro—. El cuaderno del recibo. El de los alemanes. Lo recibió Zubiría.
+—Falta una cosa —dijo Pedro—. El cuaderno de navegación del recibo. El de los alemanes, que podría decir qué trajeron en el 45. Lo recibió Zubiría.
 
 —¿Y dónde está? —preguntó Malena.
 
-—En el archivo no estaba —dijo Pedro—. Leí su legajo entero.
+—En el archivo hay un acta que dice que lo quemaron —dijo Pedro—. Con mi padre de testigo.
 
 Lucía agrandó con dos dedos la última hoja, la de las tres cargas, y apoyó el índice sobre el sello violeta y la firma: «A. Zubiría, C.C.».
 
-—Este sello lo fotografié en un lacre el primer día, en el pabellón del Centro —dijo—. Si Zubiría recibió el cuaderno, lo guardó en la única caja que cerró con su nombre.
+—Este sello lo fotografié en un lacre el primer día, en el pabellón del Centro —dijo—. Si el cuaderno no se quemó, yo buscaría primero en la caja que vi lacrada con su nombre.
 
 —¿Eso lo dice algún papel? —dijo Malena.
 

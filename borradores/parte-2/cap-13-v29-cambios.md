@@ -57,3 +57,15 @@ Plan: `informes/refinado/plan-parte-2.md`, `## cap-13`. Palabras: 2.914 → 2.87
 
 ## No aplicado
 - Ninguno. Un solo ajuste de forma (ítem 6, sin «Por eso»). No se tocó ninguna otra frase.
+
+## Arreglos de verificación
+- BLOQUEANTE · «Lucía le contó lo del garaje.» → «Lucía le dijo que la había llamado su madre.»
+- AJUSTA · «—Diecinueve diez —dijo—. Un minuto, como en la cocina. La cuenta daba veintiuno y medio.» → «—Diecinueve minutos y diez segundos —dijo—. Un minuto de contacto, como en la cocina. Por el campo, la cuenta daba veintiuno y medio.»
+- AJUSTA · «por la restinga se camina hasta donde rompe.» → «por la restinga se camina hasta donde rompe, para medir más afuera.»
+- AJUSTA · «—Si no nos ven bajar, no nos siguen.» → «—Desde el médano no se ve dónde dobla. Si no nos ven bajar, no nos siguen.»
+- BLOQUEANTE · «—Ahora dejo de pedir yo —dijo Lucía—. No suelto. Dejo de pedir.» → «—Ahora dejo de pedir yo —dijo Lucía—. No suelto, y sigo atenta a la piedra. Dejo de pedir que el auto se quede quieto.» (deja de pedir la quietud sin quebrar la atención, R2; queda distinto del relevo de Pedro).
+- AJUSTA · «tocó la memoria con el video del contador, entre dos, donde la había dejado.» → «tocó la memoria con el video del contador, guardada entre dos hojas.»
+- AJUSTA · «Ella puso primera y soltó el embrague.» → «Ella arrancó, bajó el freno de mano y soltó el embrague.»
+- AJUSTA · «le pusieron dos mantas encima y un broche en el dedo.» → «le pusieron dos mantas encima y un broche en el dedo, y le tomaron la temperatura.»
+- BLOQUEANTE · «—¿Un minuto y medio, las dos manos juntas?» → «—Por lo que le cobró, ¿habrá sostenido usted un minuto y medio, como mucho?»
+- Salteado · AJUSTA de P-507 (sustituir la cita en el ledger): es tarea del recierre; el ledger no se toca en este paso.

@@ -32,13 +32,9 @@ Tomás la conoció de la televisión de la panadería, la de los marcianos. En p
 
 —Usted me lo pidió.
 
-—¿Y por qué tardó?
-
-—La encomienda.
-
 La hoja del chofer estaba desde el jueves en la mesa de la cocina, debajo del azucarero. Tomás le sacó la valija de la mano y la dejó en el pasillo, contra la pared.
 
-Puso la pava otra vez. Sacó dos tazas de las de todos los días: la loza buena era para los que venían una vez. La física se sentó en la silla de la ventana, delante de la cortina cerrada con el sol afuera.
+Puso la pava otra vez. Sacó dos tazas de las de todos los días. La física se sentó en la silla de la ventana, delante de la cortina cerrada con el sol afuera.
 
 Antes de tomar, ella sacó del bolsillo de la campera un aparato del tamaño de un encendedor, con una punta de metal. Apoyó la punta en el costado de la taza y leyó un número.
 
@@ -94,7 +90,7 @@ Ella anotó una fila nueva. Tomás le dejó tomar el té.
 
 La lapicera quedó arriba de la planilla. La física sacó el teléfono, lo despertó con el pulgar y subió por la pantalla hasta algo que leyó, y siguió subiendo hasta otra cosa. Guardó el teléfono en el bolsillo de la campera. Del mismo bolsillo asomaba la punta de un sobre, y Tomás conoció la letra del sobre, porque era la suya.
 
-—¿Qué día? —dijo.
+—¿Qué día? —dijo ella.
 
 —El segundo lunes del mes.
 
@@ -102,7 +98,7 @@ La lapicera quedó arriba de la planilla. La física sacó el teléfono, lo desp
 
 —Lo que dura un té.
 
-Lo del 96, el muchacho al volante del auto con la radio prendida, era del caballero. Que se lo contara él.
+El retirado era el chofer del 96, el que se quedó al volante con la radio prendida. Que Freire se lo contara a la física.
 
 —Hace unos días, en Córdoba, toqué una piedra de lo mismo que había en Huemul —dijo la física—. Vi una cámara de piedra, con dos cuerpos en el piso. ¿Dónde es?
 
@@ -118,7 +114,7 @@ La física cerró la planilla con la lapicera adentro y la tuvo debajo de la man
 
 * * *
 
-Al anochecer bajó al muelle a cerrar el galpón. Los pilotes tenían el verdín seco muy por arriba del agua: el lago seguía bajo. La lancha estaba atada a la bita con el nudo que no era suyo, dos medios nudos uno encima del otro, y Tomás lo dejó como estaba.
+Al anochecer bajó al muelle a cerrar el galpón. Los pilotes tenían el verdín seco muy por arriba del agua: el lago seguía bajo. La lancha estaba atada a la bita con el nudo de turista que había hecho él mismo, dos medios nudos uno encima del otro, y Tomás lo dejó como estaba.
 
 Pasaba el pasador del galpón cuando la luz de la obra, la que de noche alumbraba la ladera, bajó por el agua y se le vino encima. Se clavó sobre el muelle y la lancha, blanca, más fuerte que la luna, y no se corrió. Tomás se hizo sombra con la mano. A la izquierda de la luz, al pie de la ladera, brilló un vidrio redondo y chico a la altura de un hombre, como brillaban los binoculares de su padre cuando los apuntaba para el lado del sol. La luz se fue para arriba, a la ladera, y Tomás subió el camino de piedras.
 
@@ -142,7 +138,7 @@ En el comedor crujió el sillón.
 
 El compresor siguió hasta la hora del último pronóstico. Cuando paró, Tomás oyó el agua en los pilotes del muelle.
 
-En 1952, los de la obra habían tardado la primavera entera en bajar con el túnel hasta la cueva, a pala y con un compresor sacado de la isla. Ahora el túnel viejo estaba hecho, entibado, y solo había que sacar la tierra caída en la boca. Con dos máquinas y hombres pagados por día, a Tomás la cuenta le dio menos de una semana.
+En 1952, los de la obra habían tardado la primavera entera en bajar con el túnel hasta la cueva, a pala y con un compresor sacado de la isla. Ahora el túnel viejo estaba hecho, entibado, y solo había que sacar la tierra caída en la boca de arriba. Con dos máquinas y hombres pagados por día, a Tomás la cuenta le dio menos de una semana. Por abajo, desde el agua, a la misma cueva se llegaba en una noche.
 
 Se levantó antes del alba, a oscuras, y corrigió los relojes con la radio. El de bolsillo, que había andado toda la noche contra el pecho, estaba bien. Cuando la física se sentó en el sillón, con la manta sobre los hombros, Tomás le habló desde la puerta de la cocina.
 
@@ -200,9 +196,9 @@ Fueron por la costa hasta lo del vecino, con una aguanieve fina, de la que pica.
 
 —En este no entra ni un cajón de manzanas —dijo Tomás, mientras ella acomodaba las mantas en el fondo del bote.
 
-Remó pegado a la costa, al reparo de la ladera, despacio. El agua le mojaba los puños en cada palada y dejó de sentirlos. Los hombros le dolieron y dejaron de dolerle, que era peor. La física iba sentada en la popa, de cara a él, con la bolsa contra el pecho.
+Cruzó el Brazo a oscuras, y del otro lado remó pegado a la costa, al reparo de la ladera, despacio. El agua le mojaba los puños en cada palada y dejó de sentirlos. Los hombros le dolieron y dejaron de dolerle, que era peor. La física iba sentada en la popa, de cara a él, con la bolsa contra el pecho.
 
-A mitad de camino las nubes se abrieron. La luna salió entera y el Brazo se iluminó hasta la otra orilla, con el bote en el medio. Tomás lo pegó a la piedra y levantó los remos. Arriba, la luz de la obra dejó la ladera, bajó al agua y fue para el lado de su muelle, y de ahí vino por la costa, buscando. La física se tapó con la manta hasta la cabeza. La luz pasó por la piedra, un poco más arriba de ellos, volvió y pasó otra vez. Tomás tuvo el bote contra la roca con la mano abierta todo ese tiempo, y cuando las nubes volvieron a cerrar le costó cerrarla sobre el remo.
+Las nubes se abrieron. La luna salió entera y el Brazo se iluminó hasta la otra orilla. Tomás pegó el bote a la piedra y levantó los remos. Arriba, la luz de la obra dejó la ladera, bajó al agua y fue para el lado de su muelle, y de ahí volvió hacia la costa de la ladera, buscando. La física se tapó con la manta hasta la cabeza. La luz pasó por la piedra, un poco más arriba de ellos, volvió y pasó otra vez. Tomás tuvo el bote contra la roca con la mano abierta todo ese tiempo, y cuando las nubes volvieron a cerrar le costó cerrarla sobre el remo.
 
 En un tramo donde la roca bajaba derecha al agua, Tomás sacó un remo del escálamo y lo hundió parado contra la piedra. Lo hundió hasta que el agua le llegó a la muñeca, y no tocó fondo.
 

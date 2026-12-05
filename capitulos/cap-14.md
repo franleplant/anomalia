@@ -24,7 +24,7 @@ Lo de abajo de la ladera se acordaba de ese mayo, quizá mejor que él. Setenta 
 
 Se acostó. En el borde del sueño oyó la voz del muchacho alemán, la de la cámara, que le pedía en su idioma lo mismo que aquella noche: «Hilfe».
 
-Tomás se levantó a oscuras y sacó la carta de debajo del reloj de su padre. En la cocina la dejó sobre la mesa y le puso el azucarero encima. Una punta del papel quedó afuera, del lado de la silla del visitante.
+Tomás se levantó a oscuras y sacó la carta de debajo del reloj de su padre. En la cocina la dejó sobre la mesa y le puso el azucarero encima. Una punta del papel quedó afuera, del lado de la silla del visitante. Quería ver si el visitante le preguntaba por el papel.
 
 * * *
 
@@ -102,13 +102,13 @@ Tomás le abrió la puerta. El de los guantes iba último. Desde la puerta volvi
 
 * * *
 
-El lunes la niebla se levantó a media mañana, de golpe, y la ladera apareció entera, con una lancha delante. Estaba anclada sobre el agua quieta, frente a la parte de abajo de la ladera, sin bandera ni cartel. En la popa, dos hombres de negro, con capucha, se sentaron en la borda de espaldas al agua y se dejaron caer. Un tercero largaba por la banda un cabo con un plomo en la punta, lo dejaba bajar, lo recogía, corría la lancha un poco y lo volvía a largar. Medía el fondo pegado a la costa, debajo de la ladera, donde un lanchero no tiene nada que buscar.
+El lunes la niebla se levantó a media mañana, de golpe, y la ladera apareció entera, con una lancha delante. Estaba anclada sobre el agua quieta, frente a la parte de abajo de la ladera, sin bandera ni cartel. En la popa, dos hombres de negro, con capucha, se sentaron en la borda de espaldas al agua y se dejaron caer. Un tercero largaba por la banda un cabo con un plomo en la punta. Medía el fondo pegado a la costa, debajo de la ladera, donde un lanchero no tiene nada que buscar.
 
-Tomás se quedó en la ventana. Los buzos salían y volvían a bajar. El de la sondaleza seguía con su cabo. En algún momento el hombre dejó el cabo y fue hasta la proa, de cara a la casa. Tomás se acordó del chofer del 96, un muchacho de uniforme que no soltó el volante en toda la tarde.
+Tomás se quedó en la ventana. Los buzos salían y volvían a bajar. En algún momento el tercero dejó el cabo y fue hasta la proa, de cara a la casa. Tomás se acordó del chofer del 96, un muchacho de uniforme que no soltó el volante en toda la tarde.
 
 Cuando volvió a mirar el agua, el sol se había corrido. El brillo se había ido de la lancha a las piedras de la punta. Tenía las piernas frías, y la estufa se había apagado.
 
-Salió sin campera. Bajó el camino de piedras hasta el muelle de tablas, se arrodilló al lado de la bita y empezó a soltar la amarra de su lancha. Le dio una vuelta, otra. El cabo estaba duro de helada y le cortaba los dedos. Cuando tuvo la gaza afuera, la lancha empezó a irse hacia la de enfrente, y él la tuvo del cabo.
+Salió sin campera. Bajó el camino de piedras hasta el muelle de tablas, se arrodilló al lado de la bita y empezó a soltar la amarra de su lancha. Le dio una vuelta, otra. El cabo estaba duro de helada y le cortaba los dedos. Cuando tuvo la gaza afuera, la lancha empezó a irse hacia la de enfrente, y él la tuvo del cabo. Podía pedirle a la física que viniera.
 
 La volvió a atar. Pasó el cabo alrededor de la bita y lo cerró con un nudo de turista, de dos medios nudos, uno encima del otro. Su padre, cuando veía uno en un muelle, se lo hacía deshacer. No lo deshizo.
 
@@ -132,17 +132,17 @@ El martes salió con la linterna cuando todavía era de noche. Al vecino no se l
 
 Pasó el guardaganado pisando los caños y se paró al costado de la ruta con el sobre adentro del saco. Al rato aparecieron los faros, altos, viniendo del pueblo. Tomás levantó la linterna.
 
-El internacional frenó resoplando. Al abrirse la puerta salió el calor de adentro, con olor a café de termo.
+El colectivo internacional frenó resoplando. Al abrirse la puerta salió el calor de adentro, con olor a café de termo.
 
 —¡Don Tomás! ¿Se va para Chile?
 
 —No, mijo. Le traigo un encargo, si no es molestia. Para Bariloche.
 
-—Hoy voy para Osorno. A la vuelta se lo dejo en Bariloche, en el correo.
+Levantó el sobre. El chofer se inclinó desde el asiento y leyó el adelante a la luz del tablero.
+
+—Hoy voy para Osorno. A la vuelta se lo dejo en Bariloche, en el Centro Atómico.
 
 —Le agradezco.
-
-Levantó el sobre. El chofer se inclinó desde el asiento y leyó el adelante a la luz del tablero.
 
 —¿Es de amor, don Tomás?
 

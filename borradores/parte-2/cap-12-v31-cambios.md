@@ -35,3 +35,12 @@ Plan: `informes/refinado/plan-parte-2.md`, `## cap-12`. Palabras: 1.507 → 1.48
 
 ## No aplicado
 - Ninguno. No se tocó ninguna otra frase.
+
+## Arreglos de verificación
+- AJUSTA · «los minutos que tenía que costarle en Mar del Plata un kilo sostenido un minuto» → «los minutos de ausencia que tenía que costarle en Mar del Plata sostener un minuto el péndulo de un kilo». Rótulo «MdP: 18,8» intacto.
+- AJUSTA · «Vino el gasista por la estufa. Está azul.» → «Vino el gasista por la estufa. La llama está azul.»
+- AJUSTA · «la fuente chica que traía la valija» → «la fuente de radiación que traía la valija».
+- AJUSTA · Antes del ensayo: se agrega «El sol daba en el centro del mantel.» al comienzo de la frase del disco, para que «El sol se había corrido hasta el borde del mantel» marque el tiempo.
+- AJUSTA · «Vieron de pie el video del contador, inclinados sobre el teléfono.» → se agrega «En la pantalla, Lucía seguía inmóvil en la silla mientras el contador volvía a sonar.»
+- AJUSTA · «—Lo que vi en la sala, las manos que sostenían la caja contra la ola, estaba en una playa. Quiero ir a esa playa.» → «—En la sala vi unas manos que sostenían una caja contra la ola. Parecía una playa. Quiero encontrarla.»
+- Salteados: ninguno.

@@ -2,7 +2,7 @@
 
 —Vos, pelá.
 
-Facundo le puso delante un cuchillo de mango de madera y una bolsa de papas abierta, y volvió a la mesada sin decirle hola. El auto de Pedro, con el costado raspado, ya estaba en el galpón, y alguien había corrido el portón detrás. Lucía colgó la campera mojada en el respaldo de una silla y se sentó a la mesa larga.
+Facundo le puso delante un cuchillo de mango de madera y una bolsa de papas abierta, y volvió a la mesada sin decirle hola. El auto de Pedro, con el costado raspado, ya estaba en el galpón del ahumadero, donde ella lo había dejado al volver de San Antonio a Bariloche, y alguien había corrido el portón detrás. Lucía colgó la campera mojada en el respaldo de una silla y se sentó a la mesa larga.
 
 La primera cáscara le salió de medio centímetro. Facundo la levantó de la mesa, la miró contra la ventana y la tiró al balde.
 
@@ -68,7 +68,7 @@ Lucía pasó la manga por el vidrio de su lado.
 
 Antes de que ella abriera la puerta, Kreimer sacó del bolsillo del saco una llave atada con una cinta verde de regalo, con el moño mal hecho. —Por las plantas. Las del jardín se arreglan solas, pero las de adentro no, y vos sabés cuánto toma cada una, que me lo dejaste anotado en litros el verano de Trieste. —Se la dio—. Y por si me pasa algo.
 
-Era la de la puerta de atrás, la de vidrio.
+Era la de la puerta de atrás, la de vidrio, de la casa de Dina Huapi.
 
 * * *
 
@@ -86,7 +86,7 @@ Despegó la figura de la heladera, dejó el imán en la puerta y la alisó sobre
 
 —Los portales recortan y vuelven a armar todo —dijo Lucía—. Pasás un archivo por tres capturas y sale con cualquier cosa encima.
 
-—Una captura no le agrega a un archivo una caja que el archivo no tenía. —Gastón corrió la tabla del pan—. El 29 de abril a las tres y veinte cerré tu borrador en la compartida, porque lo habías dejado abierto, y tuve que esperar que guardara, y el pie era el viejo, sin caja, lo tuve delante todo el tiempo que tardó. Y Facundo que me pega esto en la heladera para que me ría, y yo me reía, te juro que me reía todas las mañanas con la leche en la mano, hasta que hoy la miré de cerca y…
+—Una captura no le agrega a un archivo una caja que el archivo no tenía. —Gastón corrió la tabla del pan—. El 29 de abril a las tres y veinte cerré tu borrador en la compartida, y el pie era el viejo, sin recuadro. Y Facundo que me pega esto en la heladera para que me ría, y yo me reía, te juro que me reía todas las mañanas con la leche en la mano, hasta que hoy la miré de cerca y…
 
 Se calló. Tenía el dedo sobre el recuadro.
 
@@ -104,7 +104,7 @@ Gastón levantó el dedo de la hoja.
 
 —Lo sé desde el 30 —dijo Lucía—. El PDF con la caja se lo mandé el 29 a la tarde, a él solo, antes que a la revista.
 
-—Y me tiraste lo de la tele en la cara. —Gastón se paró, y la silla se fue para atrás—. Y me dejaste cinco semanas ir a la biblioteca a cargar a mano, y anoche te sentaste a pelar en esta mesa y yo te tiré la manta, ¡yo te tiré la manta, Lucía, y vos sabías!
+—Y me tiraste el “avisale a la tele” en la cara, delante de todos. —Gastón se paró, y la silla se fue para atrás—. Y me dejaste cinco semanas ir a la biblioteca a cargar a mano, y anoche te sentaste a pelar en esta mesa y yo te tiré la manta, ¡yo te tiré la manta, Lucía, y vos sabías!
 
 Barrió la tabla del pan con el brazo. La tabla pegó contra la estufa y cayó boca abajo, entre las migas.
 
@@ -172,7 +172,7 @@ En el video estaba el hombre del mantel de croché. El canal se llamaba Comunida
 
 —Soy Julián, de Rosario. Yo crucé el Umbral. Pedí permiso a los Hermanos, toqué la piedra y me fui, y cuando volví habían pasado horas, horas, y para mí fue nada. Volví con la boca tan seca que no podía hablar, con las manos heladas, y con una cosa que no sé decir. Como que alguien me estaba leyendo.
 
-Lucía paró el video y abrió la planilla en la hoja de Los Coihues. Estaba todo ahí, con su letra.
+Lucía paró el video y abrió la planilla en la hoja de Los Coihues: tres ausencias, de cuarenta y un minutos, de veinticinco minutos y cuarenta segundos y de una hora y diez. Estaba todo ahí.
 
 Estiró la mano hacia el sobre, en la otra punta de la mesa, y la volvió a la planilla. —La piedra de Huemul.
 

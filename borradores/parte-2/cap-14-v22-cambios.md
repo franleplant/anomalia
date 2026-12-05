@@ -27,3 +27,10 @@ Plan: `informes/refinado/plan-parte-2.md`, `## cap-14`. Palabras: 1.754 → 1.74
 
 ## No aplicado
 - Ninguno. No se tocó ninguna otra frase.
+
+## Arreglos de verificación
+- AJUSTA · «Una punta del papel quedó afuera, del lado de la silla del visitante. La dejó así.» → «… del lado de la silla del visitante. Quería ver si el visitante le preguntaba por el papel.»
+- AJUSTA · «En algún momento el del cabo lo dejó y fue hasta la proa» → «En algún momento el tercero dejó el cabo y fue hasta la proa».
+- AJUSTA · «Lo que iba a decirles allá lo podía escribir.» → «Podía pedirle a la física que viniera.»
+- BLOQUEANTE · El chofer nombraba el Centro Atómico antes de leer el sobre. Se movió el párrafo «Levantó el sobre. El chofer se inclinó desde el asiento y leyó el adelante a la luz del tablero.» antes de «—Hoy voy para Osorno. A la vuelta se lo dejo en Bariloche, en el Centro Atómico.» y «—Le agradezco.». El resto del diálogo queda igual.
+- Salteados: ninguno.

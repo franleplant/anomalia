@@ -30,3 +30,13 @@ Plan: `informes/refinado/plan-parte-2.md`, `## cap-15`. Palabras: 2.173 → 2.19
 
 ## No aplicado
 - Ninguno. No se tocó ninguna otra frase.
+
+## Arreglos de verificación
+- AJUSTA · «ya estaba en el galpón, donde ella lo había dejado al llegar de San Antonio,» → «ya estaba en el galpón del ahumadero, donde ella lo había dejado al volver de San Antonio a Bariloche,».
+- AJUSTA · «Era la de la puerta de atrás, la de vidrio. La de Dina Huapi.» → «Era la de la puerta de atrás, la de vidrio, de la casa de Dina Huapi.»
+- BLOQUEANTE · «estaban ahí, lo único que no se había ido con el teléfono: en abril» → «estaban ahí: en abril» (quedaban también el PDF en el correo y el video del contador en la memoria).
+- AJUSTA · «41 min, 25 min 40 s, una hora diez.» → «tres ausencias, de cuarenta y un minutos, de veinticinco minutos y cuarenta segundos y de una hora y diez.»
+- BLOQUEANTE · «Estaba todo ahí, con su letra.» → «Estaba todo ahí.» (los 25 min 40 s los escribió Pedro en cap-09).
+- Salteados: ninguno.
+
+- Orquestador: «sin caja» → «sin recuadro», como en cap-05.

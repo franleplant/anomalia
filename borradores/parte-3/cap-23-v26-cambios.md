@@ -53,3 +53,12 @@ Fuente: `informes/refinado/plan-parte-3.md`, `## cap-23`. Copia de `capitulos/ca
     - «¿Eso lo dice algún papel?» queda. Anclas P-067 y P-073 intactas.
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+- AJUSTA · «El de Gastón decía que ella se iba sola el lunes;» → «El de Gastón decía que ella salía el lunes y que Tomás la esperaba sola;».
+- AJUSTA · «—Es Ismael —dijo Lucía—. En Capilla tenían una sola. En la mochila de ese, Funes.» → «—El que habla es Ismael —dijo Lucía—. En Capilla tenían una sola, en la mochila de Funes. Es ese, el del medio.»
+- BLOQUEANTE · «—Lo que hicieron lo vi yo, señorita, desde el bote.» → «—Desde el bote vi que la casa ya ardía, señorita.» El pedido de filmar la obra queda.
+- AJUSTA · «—Entonces lo dice el que estuvo. Con su nombre, grabado, en mi nota.» → «—Entonces lo dice el que estuvo. Lo grabo contando lo del 52, con su nombre, para mi nota.»
+- AJUSTA · «El de los alemanes. Lo recibió Zubiría.» → «El de los alemanes, que podría decir qué trajeron en el 45. Lo recibió Zubiría.»
+- AJUSTA · «Si Zubiría recibió el cuaderno, lo guardó en la caja que yo vi cerrada con su nombre.» → «Si el cuaderno no se quemó, yo buscaría primero en la caja que vi lacrada con su nombre.»
+- Salteados: ninguno.

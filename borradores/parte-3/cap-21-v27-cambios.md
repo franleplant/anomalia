@@ -32,3 +32,9 @@ Fuente: `informes/refinado/plan-parte-3.md`, `## cap-21`. Copia de `capitulos/ca
    - Anclas P-065 «Cae derecho.» y P-048 «Yo ya lo toqué una vez. No lo toco más.» intactas.
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+- AJUSTA · «Que el caballero era el muchacho del 96, el del volante y la radio prendida, se lo tenía que contar él.» → «El retirado era el chofer del 96, el que se quedó al volante con la radio prendida. Que Freire se lo contara a la física.»
+- AJUSTA · «a la misma cueva se llegaba esa noche.» → «a la misma cueva se llegaba en una noche.»
+- AJUSTA · «A mitad de camino las nubes se abrieron. […] Tomás lo pegó a la piedra […] y de ahí vino por la costa, buscando.» → «Las nubes se abrieron. […] Tomás pegó el bote a la piedra […] y de ahí volvió hacia la costa de la ladera, buscando.»
+- Salteados: ninguno.
