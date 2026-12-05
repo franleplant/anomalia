@@ -1,6 +1,6 @@
 # La boca de agua
 
-Veintisiete mañanas subió la huella a oscuras para ver pasar el colectivo de Chile. Era el primero del día y tomaba la curva de arriba antes de que aclarara, con las luces de adentro prendidas y la gente dormida contra los vidrios. Tomás llevaba la cuenta en las piernas, que cada semana le pedían un descanso más en la subida, siempre contra el mismo poste del alambrado. En veintisiete mañanas el colectivo frenó una vez, un jueves. El mismo chofer que se había llevado la carta abrió la ventanilla y le alcanzó una hoja de cuaderno doblada al medio, cuadriculada, que decía «Voy. Sola. L. E.» en letra de imprenta. Nadie se bajó en la huella.
+Veintisiete mañanas subió la huella a oscuras para ver pasar el colectivo de Chile. Era el primero del día y tomaba la curva de arriba antes de que aclarara. Tomás llevaba la cuenta en las piernas, que cada semana le pedían un descanso más en la subida. Un jueves, el colectivo frenó. El mismo chofer que se había llevado la carta abrió la ventanilla y le alcanzó una hoja cuadriculada, doblada al medio, que decía «Voy. Sola. L. E.» en letra de imprenta. Nadie se bajó en la huella.
 
 El lunes volvió con las manos heladas y la cocina todavía a oscuras. Puso la pava, prendió la radio de Bariloche y corrió la silla para quedar de espaldas a la ventana, como se sentaba cuando venía el visitante. Del otro lado del Brazo, en la parte de abajo de la ladera, había desde hacía unos días un generador, unos hombres de casco y un cartel blanco que desde la cocina no se leía. El vecino decía que el cartel decía «estudio geotécnico». Su padre, en 1952, había dicho «un cateo».
 
@@ -14,15 +14,15 @@ Lo levantaron entre dos y lo sentaron en un cajón al lado del compresor. El hom
 
 Había creído que los relojes atrasados eran la muerte, que le venía de a poco. Al pie de la misma ladera, ahora, se había quedado con la pala en el aire un muchacho de casco.
 
-Dejó la taza en la mesada y corrigió con la uña, contra la radio, el reloj de la cocina y después el de la mesa de luz. Al de péndulo de su padre, en el comedor, que estaba en hora porque nadie lo tocaba, le movió el minutero igual, un pelo para cada lado, y lo dejó donde estaba.
+Dejó la taza en la mesada y corrigió con la radio los relojes atrasados. El de péndulo de su padre, en el comedor, estaba en hora, porque nadie lo tocaba.
 
-En la cómoda, entre los pañuelos, guardaba el reloj de bolsillo de su padre. Era el único de la casa que no ponía en hora, y hacía años que no le daba cuerda. Le dio cuerda con la corona hasta que se puso dura, lo puso en hora con el de la cocina y se lo guardó en el bolsillo del chaleco, donde lo llevaba su padre.
+En la cómoda, entre los pañuelos, guardaba el reloj de bolsillo de su padre, al que hacía años que no le daba cuerda. Le dio cuerda, lo puso en hora con el de la cocina y se lo guardó en el bolsillo del chaleco, donde lo llevaba su padre.
 
 La cortina de la cocina estaba corrida a un costado. De día no la había cerrado nunca, desde 1953. Tomás la tironeó hasta el otro lado, y la cocina se puso del color de la tela.
 
 * * *
 
-A la tarde, con algo de sol, sonó el guardaganado y después sonaron unos pasos en el ripio. Tomás abrió antes de que golpearan. Era una mujer de pelo corto, sola, con una valija chica que traía levantada de la manija, porque en el ripio las rueditas no servían.
+A la tarde, con algo de sol, sonó el guardaganado. Tomás abrió antes de que golpearan. Era una mujer de pelo corto, sola, con una valija chica.
 
 —Etchart —dijo—. Del Centro Atómico.
 
@@ -32,11 +32,11 @@ Tomás la conoció de la televisión de la panadería, la de los marcianos. En p
 
 —Usted me lo pidió.
 
-La hoja del chofer estaba desde el jueves en la mesa de la cocina, debajo del azucarero. Tomás le sacó la valija de la mano y la dejó en el pasillo, contra la pared.
+La hoja del chofer estaba desde el jueves en la mesa de la cocina, debajo del azucarero.
 
-Puso la pava otra vez. Sacó dos tazas de las de todos los días. La física se sentó en la silla de la ventana, delante de la cortina cerrada con el sol afuera.
+Tomás puso la pava otra vez. La física se sentó en la silla de la ventana, delante de la cortina cerrada con el sol afuera.
 
-Antes de tomar, ella sacó del bolsillo de la campera un aparato del tamaño de un encendedor, con una punta de metal. Apoyó la punta en el costado de la taza y leyó un número.
+Antes de tomar, ella sacó de la campera un termómetro chico, lo apoyó en el costado de la taza y leyó un número.
 
 —Perdone —dijo—. Es una costumbre nueva.
 
@@ -64,8 +64,6 @@ Antes de tomar, ella sacó del bolsillo de la campera un aparato del tamaño de 
 
 —Es el de mi padre. Ese no lo pongo en hora.
 
-Ella se levantó, fue hasta el comedor y se paró delante del reloj de péndulo con el teléfono en la mano, mirando una cosa y la otra hasta que el minutero saltó. Volvió a la silla y escribió.
-
 —¿Y a usted? —dijo Tomás—. ¿Cuánto se le atrasa?
 
 —Depende del lugar. En Córdoba, menos de lo que esperaba. —Volvió a la planilla—. ¿Y hoy?
@@ -88,7 +86,7 @@ Ella anotó una fila nueva. Tomás le dejó tomar el té.
 
 —A principios de mes vino un caballero de la Armada. Retirado, dijo. Se sentó ahí donde está usted, y yo le dije que viniera usted. Sola.
 
-La lapicera quedó arriba de la planilla. La física sacó el teléfono, lo despertó con el pulgar y subió por la pantalla hasta algo que leyó, y siguió subiendo hasta otra cosa. Guardó el teléfono en el bolsillo de la campera. Del mismo bolsillo asomaba la punta de un sobre, y Tomás conoció la letra del sobre, porque era la suya.
+La lapicera quedó arriba de la planilla. La física buscó algo en el teléfono, lo leyó y lo guardó en el bolsillo de la campera. Del bolsillo asomaba la punta de un sobre, y Tomás conoció la letra: era la suya.
 
 —¿Qué día? —dijo ella.
 
@@ -114,7 +112,7 @@ La física cerró la planilla con la lapicera adentro y la tuvo debajo de la man
 
 * * *
 
-Al anochecer bajó al muelle a cerrar el galpón. Los pilotes tenían el verdín seco muy por arriba del agua: el lago seguía bajo. La lancha estaba atada a la bita con el nudo de turista que había hecho él mismo, dos medios nudos uno encima del otro, y Tomás lo dejó como estaba.
+Al anochecer bajó al muelle a cerrar el galpón. Los pilotes tenían el verdín seco muy por arriba del agua: el lago seguía bajo. La lancha estaba atada a la bita con el nudo de turista que había hecho él mismo, y Tomás lo dejó como estaba.
 
 Pasaba el pasador del galpón cuando la luz de la obra, la que de noche alumbraba la ladera, bajó por el agua y se le vino encima. Se clavó sobre el muelle y la lancha, blanca, más fuerte que la luna, y no se corrió. Tomás se hizo sombra con la mano. A la izquierda de la luz, al pie de la ladera, brilló un vidrio redondo y chico a la altura de un hombre, como brillaban los binoculares de su padre cuando los apuntaba para el lado del sol. La luz se fue para arriba, a la ladera, y Tomás subió el camino de piedras.
 
@@ -146,7 +144,7 @@ Se levantó antes del alba, a oscuras, y corrigió los relojes con la radio. El 
 
 * * *
 
-El martes amaneció con la primera aguanieve. La física se sentó a la mesa de la cocina sin sacarse la campera, abrió la planilla y escribió una línea larga con la letra apretada de las cuentas. Tomás la veía desde la mesada. Sin los anteojos no podía leerla, y los anteojos estaban en el aparador, donde los dejó.
+El martes amaneció con la primera aguanieve. La física se sentó a la mesa de la cocina sin sacarse la campera, abrió la planilla y escribió un renglón.
 
 —Los minutos de ayer —dijo ella sin levantar la cabeza—. ¿Eran de reloj o de radio?
 
@@ -192,15 +190,13 @@ A la vuelta, la física estaba en la puerta con la planilla doblada en la mano.
 
 Cuando estuvieron listos, Tomás sacó las brasas de la estufa con la pala de la ceniza y las tapó con ceniza hasta que no hubo nada rojo. La física lo miró hacer desde el pasillo, con las mantas en los brazos. En una bolsa de nailon llevaba la linterna, el cronómetro y la planilla.
 
-Fueron por la costa hasta lo del vecino, con una aguanieve fina, de la que pica. La luna estaba detrás de las nubes y dejaba ver la orilla sin linterna. En el muelle del vecino, Tomás tapó su linterna con la mano y alumbró apenas el reloj de su padre: eran más de las diez. En la ladera el compresor seguía andando, y arriba, entre los coihues, había luz.
+Salieron en el bote del vecino, con una aguanieve fina, de la que pica. La luna estaba detrás de las nubes. En la ladera el compresor seguía andando, y arriba, entre los coihues, había luz.
 
-—En este no entra ni un cajón de manzanas —dijo Tomás, mientras ella acomodaba las mantas en el fondo del bote.
-
-Cruzó el Brazo a oscuras, y del otro lado remó pegado a la costa, al reparo de la ladera, despacio. El agua le mojaba los puños en cada palada y dejó de sentirlos. Los hombros le dolieron y dejaron de dolerle, que era peor. La física iba sentada en la popa, de cara a él, con la bolsa contra el pecho.
+Tomás cruzó el Brazo a oscuras, y del otro lado remó pegado a la costa, al reparo de la ladera, despacio. El agua le mojaba los puños en cada palada y dejó de sentirlos. Los hombros le dolieron y dejaron de dolerle, que era peor. La física iba sentada en la popa, de cara a él, con la bolsa contra el pecho.
 
 Las nubes se abrieron. La luna salió entera y el Brazo se iluminó hasta la otra orilla. Tomás pegó el bote a la piedra y levantó los remos. Arriba, la luz de la obra dejó la ladera, bajó al agua y fue para el lado de su muelle, y de ahí volvió hacia la costa de la ladera, buscando. La física se tapó con la manta hasta la cabeza. La luz pasó por la piedra, un poco más arriba de ellos, volvió y pasó otra vez. Tomás tuvo el bote contra la roca con la mano abierta todo ese tiempo, y cuando las nubes volvieron a cerrar le costó cerrarla sobre el remo.
 
-En un tramo donde la roca bajaba derecha al agua, Tomás sacó un remo del escálamo y lo hundió parado contra la piedra. Lo hundió hasta que el agua le llegó a la muñeca, y no tocó fondo.
+Tomás hundió un remo en vertical junto a la piedra hasta que el agua le llegó a la muñeca, y no tocó fondo.
 
 —Acá no hay playa abajo —dijo—. Cae derecho.
 
@@ -218,6 +214,6 @@ La física pasó un pie a las piedras, con la bolsa de nailon en la mano.
 
 —Tres horas.
 
-Ella sacó la planilla de la bolsa, la apoyó en la rodilla, se puso la linterna entre los dientes y lo anotó. Guardó la planilla, agachó la cabeza y pasó debajo de la visera.
+Ella lo anotó en la planilla, agachó la cabeza y pasó debajo de la visera.
 
-Tomás bajó a las piedras con la linterna de mano y el reloj de su padre contra el pecho. Le dio la espalda a la cueva, se agachó debajo de la visera y entró para atrás, mirando el agua.
+Tomás bajó a las piedras con su linterna de mano y el reloj de su padre contra el pecho. Le dio la espalda a la cueva, se agachó debajo de la visera y entró para atrás, mirando el agua.

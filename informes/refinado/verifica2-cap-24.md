@@ -1,0 +1,11 @@
+- AJUSTA · «Pedro abrió el cuaderno en la entrada del miércoles y leyó sílaba por sílaba.» · Al cortar el gesto con el teléfono, recién en la frase siguiente se entiende que Pedro le está dictando al traductor. · Agregar *en voz alta* después de *leyó*.
+- AJUSTA · «Y en la contratapa había una costura.» · El párrafo anterior deja a Pedro intentando abrir el libro por el medio. El corte se lleva el movimiento que pone a la vista la cara de afuera de la contratapa. · Escribir *Dio vuelta el manual. En la contratapa había una costura.*
+- AJUSTA · «Pedro siguió punto por punto.» · Se cortó el momento en que cede el primer punto. *Siguió* da por empezado el descosido cuando Pedro apenas ha metido la punta de la navaja bajo el hilo. · Después de *El hilo era más duro que el cartón*, agregar *El primer punto cedió.*
+- AJUSTA · «dobladas al medio y cosidas por el doblez con el mismo hilo» · Al omitir dónde van sujetas, las hojas pueden parecer cosidas entre sí. La unión al manual recién se aclara cuando Pedro las separa. · Reponer *al manual* después de *por el doblez*.
+- AJUSTA · «El canto de la primera hoja estaba chamuscado, marrón y quebradizo» · El corte deja en página la quemadura de la primera hoja. En cap-26, la descripción de la última retoma el canto quemado. · Agregar *El canto de la última también estaba chamuscado.*
+- AJUSTA · «Él también había firmado una entrega.» · *Firmado una entrega* deja implícito el papel que enlaza la firma de Pedro con la que acaba de ver en el recibo de Javier. · Reponer *un papel de entrega*.
+- AJUSTA · «En la terminal sacó pasaje para el micro de la noche a Retiro, con el primer avión de la mañana a Bariloche.» · *Con el primer avión* queda ligado a *sacó pasaje* y se puede leer como parte del pasaje de micro. En cap-25 Pedro llama desde el aeropuerto y dice que pasó la noche en un micro. · Cerrar la oración en *Retiro* y seguir con *De ahí tomaría el primer avión de la mañana a Bariloche.*
+- AJUSTA · «sacó del repasador la primera hoja, a medias, tomada por el borde sano» · El repasador sigue bajo la camisa y el corte omite cómo llega Pedro a la hoja. Los dos incisos demoran ubicar qué hace con ella. · Escribir *se desabrochó un botón de la camisa y sacó a medias la primera hoja del repasador, por el borde sano*.
+
+BLOQUEANTES: 0
+AJUSTA: 8

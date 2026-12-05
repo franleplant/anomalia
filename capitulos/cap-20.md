@@ -46,7 +46,7 @@ Tomó la fotocopia por el borde y la dio vuelta. Debajo tenía una carpeta de ca
 
 Malena guardó el comunicado.
 
-—Busqué a tu viejo del Brazo. Yáñez, Tomás, nueve de mayo del treinta y seis. Una jubilación mínima. Ninguna causa. Ningún familiar vivo.
+—Busqué a tu viejo del Brazo. Yáñez, Tomás, nueve de mayo del treinta y seis. Ningún familiar vivo.
 
 —Es un viejo solo.
 
@@ -56,11 +56,11 @@ Malena guardó el comunicado.
 
 —¿Qué hacías vos en el 96, Pedro?
 
-La otra vez le había mentido con los grados que hacía. Pedro sacó el suyo. Buscó la carpeta donde había guardado las fotos del sábado en el pabellón, la abrió en la primera y le puso el teléfono delante.
+Pedro abrió la primera de las fotos que había sacado el sábado en el pabellón y le puso el teléfono delante.
 
 Malena tardó en tocarlo. Lo levantó y empezó a pasar. Agrandaba cada foto con dos dedos y leía lo que podía. «Avistado periscopio frente al puerto». Se detuvo en la firma de abajo, torcida, y Pedro vio que la reconocía. No preguntó nada. Pasó de largo el resto.
 
-Llegó a la hoja de los bautismos. Leyó el primer apellido y el segundo. Bajó por las fechas, todas de mayo, y se le fue apagando la voz. En el último renglón leyó «5/96» en voz alta, y «Freire, P. Candidato» ya no. Agrandó la foto un poco más y la dejó quieta en la pantalla.
+Llegó a la hoja de los bautismos. Leyó el primer apellido y el segundo. Bajó por las fechas, todas de mayo, y se le fue apagando la voz. En el último renglón leyó «5/96» en voz alta, y «Freire, P. Candidato» ya no. Dejó la foto quieta en la pantalla.
 
 —Manejé —dijo Pedro—. Esperé en el auto.
 
@@ -70,7 +70,7 @@ Malena estiró la mano hacia su teléfono, que seguía grabando entre los dos, y
 
 —Por cable.
 
-Malena buscó un cable en un cajón de la mesa, enchufó el teléfono de él a su computadora y miró cómo bajaban las fotos. La primera que bajó fue la de su renglón.
+Malena las pasó a su computadora. Primero abrió la foto de la hoja donde figuraba Pedro.
 
 —Mamá decía que vos no mentías —dijo Malena—. Que te callabas, y que eso era otra cosa.
 
@@ -78,7 +78,7 @@ Malena buscó un cable en un cajón de la mesa, enchufó el teléfono de él a s
 
 —Yo cubrí tres juicios por la Base.
 
-Malena desenchufó el cable y le devolvió el teléfono.
+Malena le devolvió el teléfono.
 
 —No publiques todavía.
 
@@ -122,7 +122,7 @@ Malena miró el teléfono apagado y no le preguntó quién. Se puso el suyo en e
 
 —A veces sí.
 
-En el hotel, un ruido de cubiertos tapaba las conversaciones de las otras mesas. Pedro se sentó en la barra, de espaldas al salón, delante de un espejo, y pidió un café. Malena entró después, fue a una mesa del fondo y apoyó el teléfono en el azucarero, con la cámara para el salón.
+En el hotel, Pedro se sentó en la barra, de espaldas al salón, delante de un espejo, y pidió un café. Malena entró después, fue a una mesa del fondo y apoyó el teléfono en el azucarero, con la cámara para el salón.
 
 Olaciregui llegó a la una en punto, con un paquete chico de una confitería. La mujer ya estaba sentada junto a la ventana, con unos guantes de cuero fino, claros; en el espejo, era la de la foto que Pedro había visto por encima del hombro de Lucía. Ni al llegar ni al irse se dieron la mano. Olaciregui dejó el paquete sobre la mesa, pidió un té y habló inclinado. Desde la barra no se oía nada.
 
@@ -192,13 +192,13 @@ Pedro se guardó el teléfono en el bolsillo y no le contestó. A las cinco, Car
 
 —La escucho.
 
-—*We know your situation*. Su padre está en una residencia de Mar del Plata, Los Tilos. Junio no está pagado. En abril vendió la casa de su familia.
+—*We know your situation*. Su padre está en una residencia de Mar del Plata, Los Tilos. Junio no está pagado. En abril firmó el boleto de la casa de su familia.
 
 —La casa era de mi abuelo.
 
-Sacó una carpeta del bolso y la abrió sobre la mesa, de su lado, con las hojas hacia él. Arriba había una foto de un edificio de ladrillo con un parque. Debajo, un formulario a máquina con el nombre de su padre, Javier Freire, y la fecha de nacimiento, exacta.
+Sacó una carpeta del bolso y la abrió sobre la mesa, de su lado, con las hojas hacia él. Arriba había una foto de un parque. Debajo, un formulario a máquina con el nombre de su padre, Javier Freire, y la fecha de nacimiento, exacta.
 
-—Una clínica en Boston. Reciben pacientes de afuera; el pabellón de memoria tiene lista de espera. *We skipped it*. Avión sanitario. La deuda de la residencia, cancelada el lunes. *My people* se ocupan de todo. —Pasó una hoja—. El avión solo pasa de cien mil dólares. *We cover it*.
+—Una clínica en Boston, con el parque de la foto. El pabellón de memoria tiene lista de espera. *We skipped it*. Avión sanitario. La deuda de la residencia, cancelada el lunes. El avión solo pasa de cien mil dólares. *We cover it*.
 
 Pedro miró la foto del parque. Su padre pedía todas las tardes que le dieran vuelta la silla hacia la ventana, del lado del mar, aunque desde Los Tilos el mar no se veía.
 
@@ -226,9 +226,7 @@ El mozo trajo el agua y el café. Ella no tocó el vaso.
 
 —¿Cómo sabe lo de Los Tilos? —dijo Pedro.
 
-Caroline corrió el vaso hacia el borde de la mesa, lejos de la carpeta, y no contestó. Pedro cerró la carpeta y la empujó hacia el lado de ella, hasta que tocó el vaso.
-
-Caroline guardó la carpeta en el bolso. Con el bolso todavía abierto, dijo:
+Caroline no contestó. Pedro cerró la carpeta y la empujó hacia el lado de ella. Caroline guardó la carpeta en el bolso, lo dejó abierto y dijo:
 
 —*Your friend the physicist keeps it in her pocket. I know. Seventeen minutes, in your kitchen*.
 

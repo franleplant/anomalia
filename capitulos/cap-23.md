@@ -10,9 +10,7 @@ Lo dijo el vecino de la punta, el miércoles a la mañana, agachado a la ventani
 
 —Pregúntele a él.
 
-Pedro bajó por el camino de piedras. Del lado de las piezas quedaba el elástico de una cama, negro, vencido hacia adentro, y Pedro se agachó junto al borde: entre los resortes había vidrio derretido y la hebilla de un cinturón.
-
-En la playa, junto al casco negro, estaba el bote a remo del vecino, entero, dado vuelta sobre las piedras: un bote para dos, al lado de una lancha de carga.
+Pedro bajó por el camino de piedras. En la playa, junto al casco negro, estaba el bote a remo del vecino, entero, dado vuelta sobre las piedras.
 
 El agente de la Policía del Neuquén era joven y le habló a Tomás de costado, con la birome lista.
 
@@ -30,9 +28,9 @@ Tomás acariciaba a la gata entre las orejas. El agente escribió.
 
 Fue hasta la piedra de al lado y se sentó. Del otro lado del Brazo, al pie de la ladera, trabajaba un compresor. Los dos mensajes del domingo habían viajado por el mismo teléfono: el que los leyera sabía que Lucía llegaba antes que él. El de Gastón decía que ella salía el lunes y que Tomás la esperaba sola; el suyo, que él llegaba el miércoles. Pedro sacó el teléfono del bolsillo y lo apagó.
 
-Entre la ceniza, del lado donde había estado el comedor, asomaban el péndulo y la máquina de un reloj de pared. La caja de madera se había ido con el resto. Pedro lo había visto colgado en junio, con su puertita de vidrio.
+Entre la ceniza, del lado donde había estado el comedor, asomaban el péndulo y la máquina del reloj de pared que Pedro había visto colgado en junio. La caja de madera se había ido con el resto.
 
-Tomás metió la mano en el bolsillo de la campera y sacó un reloj de bolsillo. Lo abrió, le dio cuerda con el pulgar y el índice y levantó la vista hacia la muñeca de Pedro. Pedro le acercó el brazo. Tomás corrió la aguja hasta dejarla igual, cerró la tapa y se lo guardó. Tenía el pantalón marcado de agua hasta los muslos, con una línea blanca de barro seco.
+Tomás sacó de la campera un reloj de bolsillo, le dio cuerda y miró la muñeca de Pedro. Pedro le acercó el brazo. Tomás abrió el reloj, lo puso a la hora del de Pedro y se lo guardó. Tenía el pantalón marcado de agua hasta los muslos, con una línea blanca de barro seco.
 
 Pedro estiró la mano hacia la gata. La Chola aplastó las orejas y se dio vuelta en la falda hasta quedar de cola para él.
 
@@ -74,7 +72,7 @@ Del alemán del banco dijo los tiros y la oscuridad. Al casco lo llamó el casco
 
 —A mi papá. En el laboratorio, de noche, en 1997. —Dejó el jarro—. Partió una piedra con una sierra. Al lado tenía un sobre con un rótulo viejo: H-9.
 
-Pedro apoyó la mano sobre el bolsillo de la campera. En el teléfono apagado, en la serie del archivo, tenía una caja de plomo rotulada «H-9 — 1997», una foto después de su propio renglón de 1996. Dejó la mano donde estaba.
+Pedro apoyó la mano sobre el bolsillo de la campera, donde tenía el teléfono apagado. En el teléfono tenía una foto de la caja de plomo rotulada «H-9 — 1997». La había sacado en el archivo, justo después de la de su propio renglón de 1996. Dejó la mano donde estaba.
 
 —¿Lo vio a él?
 
@@ -94,7 +92,7 @@ Volvió atrás hasta la conversación con él y dejó el teléfono sobre la mesa
 
 —Usted fue tres días después de que le mandé esto —dijo Lucía—. Y yo me enteré por Tomás.
 
-Lucía apagó la pantalla y sacó la planilla, ondulada de agua en los bordes. Anotó en un renglón libre, debajo de lo escrito en la cámara, los doce minutos y los pasos. Al lado de «2 h / 5 h» puso otro renglón:
+Lucía apagó la pantalla y sacó la planilla, ondulada de agua en los bordes. Anotó los doce minutos que perdió al mirar el casco y los pasos que había contado desde él. Al lado de «2 h / 5 h» puso otro renglón:
 
 «¿÷10? ¿menos despierto?»
 
@@ -114,7 +112,7 @@ Pedro dejó la campera a medio poner.
 
 * * *
 
-La huella de la obra salía de la 231 entre dos coihues. A la mitad habían puesto un portón de caño galvanizado, nuevo, con candado de cadena, y un cartel blanco que decía «estudio geotécnico». El de seguridad salió de una casilla de chapa y se paró del lado de adentro.
+En la huella de la obra habían puesto un portón nuevo, con candado de cadena y un cartel blanco que decía «estudio geotécnico». El de seguridad se paró del lado de adentro.
 
 —Es obra privada, señor.
 
@@ -124,9 +122,9 @@ La huella de la obra salía de la 231 entre dos coihues. A la mitad habían pues
 
 —¿Hasta el nivel del lago?
 
-El hombre habló por la radio. Más arriba, entre los coihues, otro con gorro cerraba con candado la cadena de un contenedor, de espaldas a la ruta. Lo hizo sin sacarse los guantes, de un solo gesto.
+El hombre habló por la radio. Más arriba, entre los coihues, otro hombre cerró con candado un contenedor, sin sacarse los guantes.
 
-Desde una curva de la ruta que se abría sobre el Brazo, Pedro vio la costa de enfrente. Debajo de una visera de roca negra había un bote amarrado con un hombre adentro, quieto, con capucha, sentado frente a ella como en un puesto de guardia.
+Desde una curva de la 231 sobre el Brazo, Pedro vio la costa de enfrente. Debajo de una visera de roca negra había un bote amarrado con un hombre adentro, quieto, con capucha, sentado frente a ella como en un puesto de guardia.
 
 La seccional de Parques era una casa de madera con una bandera en la entrada. El guardaparque tenía una birome atada con hilo a la carpeta. Le ofreció mate y Pedro dijo que no.
 
@@ -162,9 +160,9 @@ Pedro sacó el documento y lo dejó abierto sobre la carpeta. El guardaparque co
 
 —Esto lo elevo a la intendencia —dijo—. Con esto va a ir a la federal, y su nombre adelante.
 
-Le dio vuelta la carpeta y le señaló dónde firmar. Pedro firmó con el grado entero.
+Pedro firmó con el grado entero.
 
-En El Cruce, frente a un hotel de dos pisos, había una *pick-up* doble cabina gris plomo, estacionada de culata contra el cordón. Pedro entró a pedir un café en la barra. El americano de la barranca estaba en una mesa del fondo, de cara a la puerta, masticando chicle, y no se levantó.
+En El Cruce, frente a un hotel, había una *pick-up* gris plomo estacionada de culata. Pedro entró a pedir un café en la barra. El americano de la barranca estaba en una mesa del fondo, masticando chicle, y no se levantó.
 
 —*The ranger only had mate* —dijo desde la mesa.
 
@@ -172,7 +170,7 @@ Cuando Pedro sacó la billetera, la mujer de la barra le dijo que el café ya es
 
 —*For the road, captain*.
 
-Pedro dejó el billete sobre la barra igual y salió. En el auto prendió el teléfono y devolvió una llamada perdida de Los Tilos: Rosa, que su padre estaba agitado desde el miércoles y pedía «la caja»; él, que iba el sábado. A Malena la llamó en seguida: que viniera con la cámara, que la obra estaba arriba de una cueva y que la declaración que desmentía el acta de la policía la había firmado él.
+Pedro dejó el billete sobre la barra igual y salió. En el auto prendió el teléfono y devolvió una llamada perdida de Los Tilos. Su padre estaba agitado desde el miércoles, dijo Rosa, y pedía «la caja». Pedro prometió viajar el sábado a Mar del Plata. Llamó a Malena y le pidió que viniera con la cámara: la obra estaba arriba de una cueva, y él acababa de firmar una declaración contra el acta de la policía.
 
 —Saco el del viernes a la tarde —dijo Malena—. ¿Esto me lo decís a mí o a los que te escuchan?
 
@@ -206,7 +204,7 @@ Lo mandó.
 
 * * *
 
-El viernes a la mañana, antes del aeropuerto, Pedro subió por la huella de la obra. En el portón había una camioneta blanca. En la puerta tenía una oblea con el escudo y «Poder Judicial de la Nación». Un hombre de saco leía unos papeles que le había pasado el de seguridad; el guardaparque y otro con una cámara esperaban al lado. Cuando terminó, se los devolvió y miró la ladera hasta que el de la cámara le dijo algo. El de seguridad vio pasar el auto de Pedro y habló por la radio.
+El viernes a la mañana, antes del aeropuerto, Pedro subió por la huella de la obra. En el portón había una camioneta blanca. En la puerta tenía una oblea con el escudo y «Poder Judicial de la Nación». Un hombre de saco revisaba los papeles que le había pasado el de seguridad, con el guardaparque y otro con una cámara al lado. El de seguridad vio pasar el auto de Pedro y habló por la radio.
 
 A la tarde, en la puerta de arribos, Malena se acomodó la mochila de la cámara en el hombro y le miró la cara de cerca.
 
