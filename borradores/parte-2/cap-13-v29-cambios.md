@@ -69,3 +69,5 @@ Plan: `informes/refinado/plan-parte-2.md`, `## cap-13`. Palabras: 2.914 → 2.87
 - AJUSTA · «le pusieron dos mantas encima y un broche en el dedo.» → «le pusieron dos mantas encima y un broche en el dedo, y le tomaron la temperatura.»
 - BLOQUEANTE · «—¿Un minuto y medio, las dos manos juntas?» → «—Por lo que le cobró, ¿habrá sostenido usted un minuto y medio, como mucho?»
 - Salteado · AJUSTA de P-507 (sustituir la cita en el ledger): es tarea del recierre; el ledger no se toca en este paso.
+
+- Orquestador: repuesta el ancla del ledger que el arreglo de verificación había roto: «—Ahora dejo de pedir yo —dijo Lucía—. No suelto, y sigo atenta a la piedra. Dejo de pedir que el auto se quede quieto.» → «—Ahora dejo de pedir yo —dijo Lucía—. No suelto. Dejo de pedir. Sigo atenta, pero ya no pido que el auto se quede quieto.».

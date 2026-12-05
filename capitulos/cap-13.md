@@ -106,7 +106,7 @@ Lucía tenía los dedos blancos sobre la astilla. Pedro apoyó la palma encima, 
 
 —Sí.
 
-—Ahora dejo de pedir yo —dijo Lucía—. No suelto, y sigo atenta a la piedra. Dejo de pedir que el auto se quede quieto.
+—Ahora dejo de pedir yo —dijo Lucía—. No suelto. Dejo de pedir. Sigo atenta, pero ya no pido que el auto se quede quieto.
 
 Por debajo cayó una piedra suelta, una sola. El auto no se movió. Lucía dejó el cronómetro sobre el tablero y, con la mano libre, apoyó el teléfono contra el parabrisas y lo puso a filmar.
 

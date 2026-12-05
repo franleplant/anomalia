@@ -70,3 +70,5 @@ No aplicados: ninguno.
 - AJUSTA · «la estación vio una caída corta a las 23.06.» → «el magnetómetro de la estación vio una caída corta del campo a las 23.06.» El ancla de Hermanus queda intacta.
 - AJUSTA · «anoche hubo una. no te digo que no.» → «anoche hubo actividad. no te digo que no.»
 - Salteados: ninguno.
+
+- Orquestador: repuesta el ancla del ledger que el arreglo de verificación había roto: «Lo que había costado la ronda del solsticio en Capilla, unas quince horas entre todos, más caro acá» → «La ronda del solsticio en Capilla les había costado unas quince horas entre todos. Lo que había costado Capilla, más caro acá».
