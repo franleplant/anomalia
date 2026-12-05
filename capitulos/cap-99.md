@@ -146,7 +146,7 @@ En el teléfono, la abuela cortó primero. Rosa recuperó la birome y, debajo de
 
 «2/3, 17.20».
 
-Rosa cerró el cuaderno. En octubre, con la edad que la embajada le daba a Vogel, Lucía había fechado la escena hacia 1906 y en su registro había escrito lo único que tenía: «26°38′S 15°09′E. 1906. Un nombre».
+Rosa cerró el cuaderno. En octubre, por la edad de Vogel, Lucía había anotado en su registro: «26°38′S 15°09′E. 1906. Un nombre».
 
 —La oí yo —dijo Lucía—. En septiembre. Al final, cuando ya no había nadie.
 

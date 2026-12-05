@@ -144,13 +144,13 @@ El jueves 10 llegó la resolución, y en el ahumadero Nadia la leyó empezando p
 
 > Conforme lo consignado por la propia presentante en la planilla acompañada, «fuera de la Anomalía, se duerme».
 
-—Con la coma y todo —dijo Lucía—. En veinte años, el Centro nunca me citó así. No apelo.
+—Con la coma y todo —dijo Lucía—. Y Bariloche queda adentro. En veinte años, el Centro nunca me citó así. No apelo.
 
 Malena publicó la nota a las seis, con el «no ha lugar» en el título. En la tele de la cocina, ante el Senado de Estados Unidos, Caroline se sacó el guante derecho y leyó una declaración de abogados, sin nombrar a su abuelo. Facundo apagó la tele.
 
-El martes llegó Gastón con la nota técnica de su amigo de Hermanus: la caída del campo magnético de junio había salido también allá, y la del 23 de julio, a las dos y catorce, solo frente al Brazo. En la tercera hoja, el lóbulo de África se ahondaba más del doble de rápido que el de acá.
+El martes llegó Gastón con la nota técnica de su amigo de Hermanus: la caída del campo magnético de junio había salido también allá, y la del 23 de julio, a las dos y catorce, solo frente al Brazo. El lóbulo de África se ahondaba el doble de rápido.
 
-—Pudiste separarlas —dijo Lucía.
+—Pudiste separar la del Brazo de la tormenta —dijo Lucía.
 
 —Lo tenía crudo. Vos me dijiste.
 
@@ -158,7 +158,7 @@ El teléfono de Malena estaba en el medio de la mesa, en altavoz, con Pedro del 
 
 —¿Inmóvil cuántos días? —dijo Nadia—. Al tercero ya no alcanza con suero.
 
-Lucía dio vuelta la resolución y escribió en el dorso. —En la cámara vi una noche de papá y la última del alemán que se murió ahí, y paré una gota: cinco horas desde que apoyé la mano, con el casco despierto, aunque menos que la piedra de Capilla. Cuento las cinco enteras por cada noche que se ve, y me sobra. Lo que pido son meses de noches: las primeras de papá, la tarde de la comisión y la chica entera. Sola, con el casco despierto, semanas. Dormido, como puede estar ahora, más, y cuánto más no lo medí nunca. Me mata.
+Lucía dio vuelta la resolución y escribió en el dorso. —En la cámara vi una noche de papá y la última del alemán que se murió ahí, y paré una gota: cinco horas desde que apoyé la mano, con el casco despierto, aunque menos que la piedra de Capilla. Lo que pido son meses de noches: las primeras de papá, la tarde de la comisión y la chica entera. Sola, con el casco despierto, semanas. Dormido, como puede estar ahora, más, y cuánto más no lo medí nunca. Me mata.
 
 —En Capilla éramos veinticuatro —dijo Nadia.
 

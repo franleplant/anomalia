@@ -2,7 +2,7 @@
 
 Pasadas las dos, Pedro sostenía a un ausente con el brazo bueno, junto a la borda de la lancha. La piedra donde se había sentado el de los guantes estaba vacía. Arriba, en la ladera, una piedra suelta rodó un trecho y se paró. Al rato rodó otra, más arriba. Alguien subía, y no se apuraba. Pedro se enderezó, y las dos mantas se le fueron de los hombros al agua.
 
-Pasada la medianoche, cuando pudo pararse, le había llevado a Tomás una manta del fogón. El viejo estaba de pie en la orilla, con los zapatos en el agua y la cara hacia la ladera, y la aceptó sin darse vuelta.
+Pasada la medianoche le había llevado a Tomás una manta del fogón. El viejo estaba de pie en la orilla, con los zapatos en el agua y la cara hacia la ladera, y la aceptó sin darse vuelta.
 
 —¿Y su padre? —preguntó.
 

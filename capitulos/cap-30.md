@@ -156,7 +156,7 @@ Pedro descolgó el teléfono y llamó al juzgado.
 
 —La barcaza se movió. Está amarrada en la playa, al pie de la ladera, con la rampa baja.
 
-—Se puede mover dentro del Brazo, señor Freire. Tiene un permiso de Parques Nacionales para un estudio batimétrico. Lo que está ordenado es que no puede cargar ni salir del Brazo hasta el reconocimiento. La doctora mantiene el jueves, y Prefectura va hoy a notificar al patrón.
+—Se puede mover dentro del Brazo, señor Freire. Lo que está ordenado es que no puede cargar ni salir del Brazo hasta el reconocimiento. La doctora mantiene el jueves, y Prefectura va hoy a notificar al patrón.
 
 Pedro colgó despacio. A simple vista, la barcaza era una mancha gris al pie de la franja clara, y de noche, en esa playa, el único que iba a mirar era un testigo desde la otra orilla. Antes del mediodía, Malena llamó al fijo del vecino, con ruido de bar detrás.
 
@@ -204,7 +204,7 @@ Olaciregui bajó al muelle con las manos vacías. Pisó solo donde las tablas es
 
 Olaciregui habló con la voz del Centro Naval, la de pedir té.
 
-—Llamaste a tu jueza. Llamala de nuevo. Prefectura le pidió buzos a la Armada para el jueves. Y anoche te vieron en el agua con don Tomás, al pie de la ladera. La cifra del iridio de tu física, en veinte portales, en abril. El doctorcito firma. El ruido con Hitler lo hice yo. Al lado de Hitler, un número es un chiste, y lo que no se busca sigue siendo de la Patria. —Olaciregui miró la barcaza—. Ochenta años tuvo tu viejo esa lata en un ropero, y nadie se la pidió. Era una piedra. Tu física le puso un número.
+—Llamaste a tu jueza. Llamala de nuevo. Prefectura le pidió buzos a la Armada para el jueves. Y anoche te vieron en el agua con don Tomás, al pie de la ladera. La cifra del iridio, en veinte portales. El doctorcito firma. El ruido con Hitler lo hice yo. Al lado de Hitler, un número es un chiste, y lo que no se busca sigue siendo de la Patria. —Olaciregui miró la barcaza—. Ochenta años tuvo tu viejo esa lata en un ropero, y nadie se la pidió. Era una piedra. Tu física le puso un número.
 
 —Los de la guerra eran retratos, me dijiste.
 
