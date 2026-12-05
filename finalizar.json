@@ -1098,6 +1098,9 @@
     "relectura": "hecho: libro-entero-v5 (4) → v6 (3) → v7 (2) → v8 (0 GRAVES)",
     "vuelta8_tijera": {
       "estado": "hecho 2026-12-05: cortes de glosas tras lecturas 1M de v9 (thriller 8 PASA; FLUIDEZ 8 AVANCE 7); 24 capítulos; manuscrito-v10"
+    },
+    "vuelta9_tijera_final": {
+      "estado": "hecho 2026-12-05: sobre lectura fluidez v10 (FLUIDEZ 8, AVANCE 8); 11 capítulos; manuscrito-v11"
     }
   }
 }
