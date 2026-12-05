@@ -10,7 +10,7 @@ Era una hoja a máquina como las de mayo, con el encabezado tapado con papel bla
 
 > Informant MARINO, Argentine naval officer, Naval Intelligence, has again been most helpful. He reports that a man answering the description of HITLER was seen on the pier of the house known locally as Inalco, on Lake Nahuel Huapi.
 
-—«Argentine naval officer» —leyó Malena, con la regla debajo del renglón—. «Naval Intelligence». Los avisos que te traje en mayo los mandaba un marino. Uno de Informaciones.
+—«Argentine naval officer» —leyó Malena, con la regla debajo del renglón—. «Naval Intelligence». Dice que vieron a un hombre con la descripción de Hitler en el muelle de Inalco, en el Nahuel Huapi. Los avisos que te traje en mayo los mandaba un marino. Uno de Informaciones.
 
 Faltaban el nombre y el grado. Un agregado que escribía *officer* sin grado lo sabía y no quería ponerlo, o alguien le había pedido que no lo pusiera.
 
@@ -24,7 +24,7 @@ Faltaban el nombre y el grado. Un agregado que escribía *officer* sin grado lo 
 
 —Sabés que sí.
 
-—¿Con el padrino?
+—¿Con Olaciregui?
 
 —Sí.
 
@@ -34,13 +34,13 @@ Faltaban el nombre y el grado. Un agregado que escribía *officer* sin grado lo 
 
 —No te pregunté cuándo entraste.
 
-Tomó la fotocopia por el borde y la dio vuelta. Debajo tenía una carpeta de cartulina con su letra en la tapa.
+Malena tomó la fotocopia por el borde y la dio vuelta. Debajo tenía una carpeta de cartulina con su letra en la tapa.
 
 —¿Tenés más hojas como esa? —dijo Pedro.
 
 —Tengo esto. —Sacó de la carpeta una hoja impresa y le leyó un renglón—: «episodios de desorientación de público conocimiento». Lo publicó la Armada el martes. ¿Qué fuiste a buscar a la Base un sábado a la noche?
 
-—Los legajos de tu abuelo. Los pedí por nota y me los negaron.
+—El legajo de tu abuelo y el de Zubiría. Los pedí por nota y me los negaron.
 
 —¿Los encontraste?
 
@@ -58,9 +58,9 @@ Malena guardó el comunicado.
 
 Pedro abrió la primera de las fotos que había sacado el sábado en el pabellón y le puso el teléfono delante.
 
-Malena tardó en tocarlo. Lo levantó y empezó a pasar. Agrandaba cada foto con dos dedos y leía lo que podía. «Avistado periscopio frente al puerto». Se detuvo en la firma de abajo, torcida, y Pedro vio que la reconocía. No preguntó nada. Pasó de largo el resto.
+Malena tardó en tocarlo. Lo levantó y empezó a pasar. Agrandaba cada foto con dos dedos y leía lo que podía. «Avistado periscopio frente al puerto». Se detuvo en la firma de abajo, la de su abuelo, torcida, y Pedro vio que la reconocía. No preguntó nada. Pasó de largo el resto.
 
-Llegó a la hoja de los bautismos. Leyó el primer apellido y el segundo. Bajó por las fechas, todas de mayo, y se le fue apagando la voz. En el último renglón leyó «5/96» en voz alta, y «Freire, P. Candidato» ya no. Dejó la foto quieta en la pantalla.
+Llegó a la hoja titulada «Bautismo». Leyó el primer apellido y el segundo. Bajó por las fechas, todas de mayo, y se le fue apagando la voz. En el último renglón leyó «5/96» en voz alta, y «Freire, P. Candidato» ya no. Dejó la foto quieta en la pantalla.
 
 —Manejé —dijo Pedro—. Esperé en el auto.
 
@@ -124,7 +124,7 @@ Malena miró el teléfono apagado y no le preguntó quién. Se puso el suyo en e
 
 En el hotel, Pedro se sentó en la barra, de espaldas al salón, delante de un espejo, y pidió un café. Malena entró después, fue a una mesa del fondo y apoyó el teléfono en el azucarero, con la cámara para el salón.
 
-Olaciregui llegó a la una en punto, con un paquete chico de una confitería. La mujer ya estaba sentada junto a la ventana, con unos guantes de cuero fino, claros; en el espejo, era la de la foto que Pedro había visto por encima del hombro de Lucía. Ni al llegar ni al irse se dieron la mano. Olaciregui dejó el paquete sobre la mesa, pidió un té y habló inclinado. Desde la barra no se oía nada.
+Olaciregui llegó a la una en punto, con un paquete chico de una confitería. La mujer ya estaba sentada junto a la ventana, con unos guantes de cuero fino, claros; en el espejo, Pedro reconoció a la mujer de la foto del Centro Atómico, la que había visto por encima del hombro de Lucía en Viedma. Ni al llegar ni al irse se dieron la mano. Olaciregui dejó el paquete sobre la mesa, pidió un té y habló inclinado. Desde la barra no se oía nada.
 
 Ella puso una carpeta entre los dos, y él la hojeó sin sacarla de la mesa. Una vez levantó la vista al espejo de la barra, y Pedro se inclinó sobre el café hasta que el hombro del mozo se lo tapó. Al fondo, Malena pidió una ensalada que no comió, y cuando el mozo quiso llevarse el azucarero, le puso la mano encima.
 
@@ -144,7 +144,7 @@ Pedro dejó el café sin tocar y salió. Malena salió diez minutos después y e
 
 —En abril, en un almuerzo. Que en Bariloche había cajas de Huemul con papeles de la Armada, y que una física las estaba catalogando. «Por si te sirve para lo de la Base. Mejor que lo escribas vos, que sos seria, y no alguno de esos de los nazis». A Zubiría lo encontré yo, en el remito. Cuando me preguntaste de dónde había sacado el nombre, te contesté por el de ella, que lo pedí a prensa del Centro.
 
-Pedro se acordó del auto frente a la casa del Puerto, la noche del domingo, y de la voz de ella por teléfono: «De prensa del Centro». Unas horas después había un hombre en la escalera de su padre.
+Pedro se acordó del auto frente a la casa del Puerto, la noche del domingo, y de la voz de ella por teléfono: «De prensa del Centro». Unas horas después había un hombre en la escalera de la casa del Puerto.
 
 Miró la puerta giratoria, la única salida del hotel a la calle, hasta que dejó de girar. El número de Olaciregui lo sabía de memoria. Un mes antes lo habría marcado ahí mismo, desde la vereda, para preguntarle qué hacía tomando el té con esa mujer. Su teléfono estaba apagado en Almagro. Malena tenía el suyo en la mano.
 
@@ -192,13 +192,13 @@ Pedro se guardó el teléfono en el bolsillo y no le contestó. A las cinco, Car
 
 —La escucho.
 
-—*We know your situation*. Su padre está en una residencia de Mar del Plata, Los Tilos. Junio no está pagado. En abril firmó el boleto de la casa de su familia.
+—*We know your situation*. Su padre está en una residencia de Mar del Plata, Los Tilos. Junio no está pagado. En abril usted firmó el boleto de la casa de su familia.
 
 —La casa era de mi abuelo.
 
 Sacó una carpeta del bolso y la abrió sobre la mesa, de su lado, con las hojas hacia él. Arriba había una foto de un parque. Debajo, un formulario a máquina con el nombre de su padre, Javier Freire, y la fecha de nacimiento, exacta.
 
-—Una clínica en Boston, con el parque de la foto. El pabellón de memoria tiene lista de espera. *We skipped it*. Avión sanitario. La deuda de la residencia, cancelada el lunes. El avión solo pasa de cien mil dólares. *We cover it*.
+—Una clínica en Boston, con el parque de la foto. El pabellón de memoria tiene lista de espera, y a su padre ya lo pasamos adelante. Avión sanitario. Si acepta, el lunes pagamos la deuda de la residencia. El avión solo pasa de cien mil dólares. *We cover it*.
 
 Pedro miró la foto del parque. Su padre pedía todas las tardes que le dieran vuelta la silla hacia la ventana, del lado del mar, aunque desde Los Tilos el mar no se veía.
 
@@ -216,11 +216,11 @@ Pedro miró la foto del parque. Su padre pedía todas las tardes que le dieran v
 
 —¿Qué estudian en el lago?
 
-—Profundidades. Es un lago muy hondo, capitán, y nadie lo midió bien. —Juntó las manos sobre la mesa—. La Armada dice que usted tiene episodios de desorientación. Lo leímos. Si usted nos cuenta lo que vio, queda en nuestro informe con su firma, antes de que lo llamen así otra vez.
+—Profundidades. El Nahuel Huapi es muy hondo, capitán, y nadie lo midió bien. —Juntó las manos sobre la mesa—. La Armada dice que usted tiene episodios de desorientación. Lo leímos. Si usted nos cuenta lo que vio, queda en nuestro informe con su firma, antes de que lo llamen así otra vez.
 
 —A mi padre nadie le preguntó nada —dijo Pedro.
 
-—*Exactly* —dijo Caroline—. Nosotros le preguntaríamos.
+—*Exactly* —dijo Caroline—. Nosotros a él sí le preguntaríamos.
 
 El mozo trajo el agua y el café. Ella no tocó el vaso.
 
@@ -230,9 +230,9 @@ Caroline no contestó. Pedro cerró la carpeta y la empujó hacia el lado de ell
 
 —*Your friend the physicist keeps it in her pocket. I know. Seventeen minutes, in your kitchen*.
 
-Pedro recordó al americano guardándose el teléfono de Lucía en la barranca. Se había llevado también el video de la cocina.
+Pedro recordó al americano guardándose el teléfono de Lucía en la barranca. Se había llevado también el video de la cocina: los diecisiete minutos que Lucía estuvo ausente, con la astilla contra la pesa del péndulo.
 
-—*I’d rather have a receipt* —dijo Caroline, y cerró el bolso—. *A stone with an invoice is an asset. A stone taken is a lawsuit*.
+—*I’d rather have a receipt* —dijo Caroline, y cerró el bolso—. *A stone with an invoice is an asset. A stone taken is a lawsuit*. Comprada, la piedra es nuestra. Si nos la llevamos, es un juicio.
 
 —Negativo —dijo Pedro, y se puso de pie.
 
@@ -272,7 +272,7 @@ Ella se apartó el pelo de la cara.
 
 —Saben que el viejo le escribió.
 
-Las fotos de la carta y del sobre estaban en el teléfono de Pedro desde el viernes 5, y el nombre del viejo lo había dicho él, en voz alta, por ese mismo aparato. Ningún juez había firmado nada. Tampoco había sido Malena.
+Tomás le había escrito a Lucía. Las fotos de la carta y del sobre estaban en el teléfono de Pedro desde el viernes 5, y el nombre del viejo lo había dicho él, en voz alta, por ese mismo aparato. Ningún juez había firmado nada. Tampoco había sido Malena.
 
 —¿Por qué ahora? —dijo.
 

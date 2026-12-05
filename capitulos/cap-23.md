@@ -26,7 +26,7 @@ Tomás acariciaba a la gata entre las orejas. El agente escribió.
 
 —Llegué recién —dijo Pedro—. De Bariloche. Anoche la 237 estaba cerrada por el hielo.
 
-Fue hasta la piedra de al lado y se sentó. Del otro lado del Brazo, al pie de la ladera, trabajaba un compresor. Los dos mensajes del domingo habían viajado por el mismo teléfono: el que los leyera sabía que Lucía llegaba antes que él. El de Gastón decía que ella salía el lunes y que Tomás la esperaba sola; el suyo, que él llegaba el miércoles. Pedro sacó el teléfono del bolsillo y lo apagó.
+Fue hasta la piedra de al lado y se sentó. Del otro lado del Brazo, al pie de la ladera, trabajaba un compresor. Los dos mensajes del domingo habían viajado por el mismo teléfono: el que los leyera sabía que Lucía llegaba antes que él. Gastón le había escrito a Pedro que ella salía el lunes y que Tomás la esperaba sola; Pedro le había contestado a Lucía, desde ese mismo aparato, que él llegaba el miércoles. Pedro sacó el teléfono del bolsillo y lo apagó.
 
 Entre la ceniza, del lado donde había estado el comedor, asomaban el péndulo y la máquina del reloj de pared que Pedro había visto colgado en junio. La caja de madera se había ido con el resto.
 
@@ -54,9 +54,9 @@ Pedro se sentó enfrente. Ella le contó la cueva en pocas frases. Cuando llegó
 
 —Entró dos veces y no los miró.
 
-Del alemán del banco dijo los tiros y la oscuridad. Al casco lo llamó el casco.
+Del alemán recostado le contó cómo lo balearon y lo dejaron a oscuras. A la pieza gris de la cueva la llamó el casco.
 
-—¿Los vieron? —dijo Pedro.
+—¿Los de la obra los vieron? —dijo Pedro.
 
 —A la vuelta. El reflector de la obra bajó al agua y nos tuvo un segundo en el bote.
 
@@ -64,7 +64,7 @@ Del alemán del banco dijo los tiros y la oscuridad. Al casco lo llamó el casco
 
 —Cuando llegamos a la mitad del Brazo ya ardía. La casa, el muelle y la lancha. Él dejó de remar ahí. Remé yo hasta la orilla.
 
-—¿Cuánto estuvo adentro?
+—¿Cuánto tardó en volver desde que tocó el casco?
 
 —Cinco horas. Había calculado dos. —Levantó el jarro y no tomó—. Si un alumno me trae un error así, lo mando a medir de nuevo.
 
@@ -72,13 +72,13 @@ Del alemán del banco dijo los tiros y la oscuridad. Al casco lo llamó el casco
 
 —A mi papá. En el laboratorio, de noche, en 1997. —Dejó el jarro—. Partió una piedra con una sierra. Al lado tenía un sobre con un rótulo viejo: H-9.
 
-Pedro apoyó la mano sobre el bolsillo de la campera, donde tenía el teléfono apagado. En el teléfono tenía una foto de la caja de plomo rotulada «H-9 — 1997». La había sacado en el archivo, justo después de la de su propio renglón de 1996. Dejó la mano donde estaba.
+Pedro apoyó la mano sobre el bolsillo de la campera, donde tenía el teléfono apagado. En el teléfono tenía una foto de la caja de plomo rotulada «H-9 — 1997». La había sacado en el archivo, justo después de la de su propio renglón de 1996, en la hoja «Bautismo». Dejó la mano donde estaba.
 
 —¿Lo vio a él?
 
-—Vi lo que él veía. La cara no: uno no se ve la cara. Estaba solo. Estaba contento. Mi mamá tenía razón.
+—Vi lo que él veía. La cara no: uno no se ve la cara. Estaba solo. Estaba contento. Mi mamá tenía razón. Estaba sobrio.
 
-—¿Y usted? —dijo Pedro.
+—¿Y usted cómo quedó? —dijo Pedro.
 
 —Tomás me dijo que vino un caballero de la Armada —dijo ella—. Un lunes de junio.
 
@@ -86,13 +86,13 @@ Pedro apoyó la mano sobre el bolsillo de la campera, donde tenía el teléfono 
 
 Lucía sacó el teléfono del bolsillo del pulóver y lo desbloqueó. Se abrió en otra conversación, un mensaje largo en minúsculas, y Pedro alcanzó a leer un renglón: «Quién te tocó. Todo».
 
-—Eso es de Córdoba —dijo ella, y no siguió.
+—Es Nadia, de Córdoba —dijo ella, y no siguió.
 
 Volvió atrás hasta la conversación con él y dejó el teléfono sobre la mesa, entre los dos. Abajo, el aviso del domingo: «No vaya sola. Espéreme: llego el miércoles. P.». Arriba, más viejas, las dos fotos que ella le había mandado un viernes de junio: la carta de Tomás y el sobre con el remitente.
 
 —Usted fue tres días después de que le mandé esto —dijo Lucía—. Y yo me enteré por Tomás.
 
-Lucía apagó la pantalla y sacó la planilla, ondulada de agua en los bordes. Anotó los doce minutos que perdió al mirar el casco y los pasos que había contado desde él. Al lado de «2 h / 5 h» puso otro renglón:
+Lucía apagó la pantalla y sacó la planilla, ondulada de agua en los bordes. Anotó los doce minutos que perdió al mirar el casco y los pasos que había contado desde el casco hasta la gota quieta y hasta la piedra de la veta blanca. Al lado de «2 h / 5 h» puso otro renglón:
 
 «¿÷10? ¿menos despierto?»
 
@@ -136,7 +136,7 @@ La seccional de Parques era una casa de madera con una bandera en la entrada. El
 
 Le dio lo que había visto: en un lote rodeado por el Parque se movía tierra sobre una cueva a la altura del lago, y en junio, un martes a media mañana, una lancha sin nombre había fondeado al pie de esa piedra con dos buzos.
 
-—A la mañana me llegó el acta de la policía —dijo el guardaparque—. El incendio del vecino del lote. Dice «estufa a leña».
+—A la mañana me llegó el acta de la policía —dijo el guardaparque—. El incendio de la casa de enfrente del lote. Dice «estufa a leña».
 
 —La estufa estaba apagada —dijo Pedro—. La casa estaba vacía esa noche, y el dueño la apagó antes de salir. La obra tenía un reflector prendido sobre el agua.
 
@@ -166,7 +166,7 @@ En El Cruce, frente a un hotel, había una *pick-up* gris plomo estacionada de c
 
 —*The ranger only had mate* —dijo desde la mesa.
 
-Cuando Pedro sacó la billetera, la mujer de la barra le dijo que el café ya estaba pago. El americano levantó la taza.
+El mate se lo habían ofrecido en la seccional de Parques, una hora antes. Cuando Pedro sacó la billetera, la mujer de la barra le dijo que el café ya estaba pago. El americano levantó la taza.
 
 —*For the road, captain*.
 
@@ -190,7 +190,7 @@ Detrás de él, en el cuadro, había tres hombres parados contra una pared de pi
 
 Lucía levantó la vista hacia él. Pedro no supo qué le estaba preguntando. Ella cerró el mensaje.
 
-Buscó la página de la fundación de la americana. Debajo de la foto del abuelo, «pionero en la anulación de la inercia», había una foto del equipo, y agrandó la cara de la punta, la de un flaco.
+Buscó la página de la fundación de Caroline Pfister. Debajo de la foto del abuelo, «pionero en la anulación de la inercia», había una foto del equipo, y agrandó la cara de la punta, la de un flaco.
 
 —Este estaba en Capilla con la señora. Anotaba en un cuaderno y fue el que preguntó por el péndulo. —Bajó hasta el nombre—. Y ella dijo «My grandfather’s protocols».
 
@@ -210,7 +210,7 @@ A la tarde, en la puerta de arribos, Malena se acomodó la mochila de la cámara
 
 —Estás quemado del sol, pa.
 
-En la ruta le preguntó de a una cosa, empezando por el dueño del lote. Él le dio lo que tenía, también lo que Tomás había visto la noche de 1952, y del café de El Cruce no dijo nada.
+En la ruta le preguntó de a una cosa, empezando por el dueño del lote. Él le dio lo que tenía, también lo que Tomás había visto la noche de los tiros en la cueva, en 1952, y del café de El Cruce no dijo nada.
 
 En la cabaña, Tomás se paró del sillón para darle la mano a Malena, con una tos honda que le movió los hombros, y la Chola le saltó a la falda a ella apenas se sentó.
 
@@ -240,7 +240,7 @@ A la noche, con Tomás dormido en la pieza, se sentaron los tres a la mesa. Pedr
 
 —Y a un perito.
 
-—Con cinta, por el portón de los que tienen la llave. En dos días la cámara está vacía.
+—Con cinta, por el portón de los que tienen la llave —dijo Lucía—. Los de la obra los van a ver entrar. En dos días la cámara está vacía.
 
 —Y la llamada sale por el teléfono que leen —dijo Pedro.
 
@@ -248,7 +248,7 @@ Malena miró la puerta de la pieza donde dormía Tomás.
 
 —Entonces lo dice el que estuvo. Lo grabo contando lo del 52, con su nombre, para mi nota.
 
-—Falta una cosa —dijo Pedro—. El cuaderno de navegación del recibo. El de los alemanes, que podría decir qué trajeron en el 45. Lo recibió Zubiría.
+—Para probar de dónde salió el casco, falta una cosa —dijo Pedro—. El cuaderno de navegación del recibo que firmó mi padre. El de los alemanes, que podría decir qué trajeron en el 45. Lo recibió Zubiría.
 
 —¿Y dónde está? —preguntó Malena.
 
