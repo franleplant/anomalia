@@ -1,0 +1,8 @@
+- AJUSTA · «el dedo terminó en ella.» · El corte borró el recorrido del dedo. Funes parece estar contando solo a Lucía y el gesto queda sin un punto de partida. · Escribir *Funes contó las sillas con el dedo y la señaló al final*.
+- AJUSTA · «Se pasó la manga por la cara y fue con mantas hacia los que ya habían vuelto, a tomarles el pulso.» · Las mantas aparecen en manos de Nadia sin que se sepa de dónde salen. Al cierre, Funes saca las suyas de otra mochila. · Hacer que Nadia saque las mantas de su mochila antes de acercarse a tomarles el pulso.
+- BLOQUEANTE · «Julián volvió último.» · El corte borra la salvedad que dejaba a Ismael todavía ausente. Ismael también integra la ronda y vuelve dos horas después, una diferencia sobre la que Lucía hace la cuenta del foco. · Escribir *Julián fue el último en volver antes que Ismael*.
+- AJUSTA · «Ella quería pedir una noche de noviembre de 1997: ver a su padre entrar al Centro y saber si estaba sobrio.» · El corte deja sin ancla la elección de la noche. En cap-10 Lucía encuentra las horas anotadas por su padre en el estuche del cronómetro, y cap-19 retoma esas horas perdidas al preparar el pedido. · Agregar *de las que su padre había anotado en el papel del cronómetro* después de *1997*.
+- AJUSTA · «Sola, con la astilla, eso podía costarle lo de toda la ronda junta, casi un día. En una ronda, unas horas.» · La suma estima el costo del pedido de Ismael con la piedra del Umbral. Al quitar la condición, queda implícito que esa misma cuenta sirve para otro pedido con otra pieza. · Anteponer *Si la cuenta valía para su pedido con la astilla*.
+
+BLOQUEANTES: 1
+AJUSTA: 4

@@ -1,6 +1,6 @@
 # Cumplió
 
-Lucía puso la astilla sobre la mesa de la sala común, envuelta en el pañuelo. Pedro corrió el pañuelo hasta el borde, cerca de su padre, y lo abrió. Javier estaba de cara a la ventana, del lado del mar, que desde Los Tilos no se veía.
+En la sala común de Los Tilos, Lucía puso sobre la mesa la astilla envuelta en el pañuelo. Pedro la corrió hasta el borde, cerca de su padre, y abrió el pañuelo. Javier estaba de cara a la ventana del lado del mar. Desde ahí el agua no se veía.
 
 Rosa vino del office con el termo. Miró la astilla y después a Pedro.
 
@@ -8,7 +8,7 @@ Rosa vino del office con el termo. Miró la astilla y después a Pedro.
 
 —Siéntese, Rosa. Ella es Lucía, la física.
 
-Rosa se sentó del lado del viejo, con la silla de plástico entre él y la mesa. Le cebó el primer mate a Lucía.
+Rosa se sentó del lado del viejo y le cebó el primer mate a Lucía.
 
 —Tres domingos sin venir —dijo—. Y viene con esto.
 
@@ -24,7 +24,7 @@ Pedro lo dio vuelta hacia Lucía. «9/3, 04.10. Dijo: suai, drai. Cuenta con los
 
 —Así sonaba —dijo Rosa—. Yo pongo como suena. No sé qué idioma es.
 
-Pasó la hoja. Había una sola entrada en toda la página:
+Pasó la hoja:
 
 «28/3, 03.40. Hizo un ruido con la lengua, como para llamar a un caballo. Lo repitió tres veces. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo».
 
@@ -32,7 +32,7 @@ Pasó la hoja. Había una sola entrada en toda la página:
 
 —Un ratito. Después se duerme.
 
-En marzo Pedro venía los domingos, dejaba el caldo en el office y no leía nada. Lucía leyó cada entrada empezando por la hora. Copió las horas en el borde de su planilla, una debajo de otra, y le devolvió el cuaderno a Rosa.
+En marzo Pedro venía los domingos, dejaba el caldo en el office y no leía nada. Lucía copió las horas en el borde de su planilla y le devolvió el cuaderno a Rosa.
 
 El viejo seguía de cara a la ventana. Pedro se levantó, le soltó el freno a la silla y la giró de la ventana a la mesa.
 
@@ -84,7 +84,7 @@ Pedro contestó ese.
 
 * * *
 
-El lunes, Malena tenía que llegar a media mañana, y el portero sonó antes.
+El lunes, el portero sonó antes de las once.
 
 —Es ella —dijo Pedro—. Si quiere, baje por la escalera mientras sube.
 
@@ -138,11 +138,7 @@ Lucía acercó la silla. Malena leyó en voz alta:
 
 —¿Y nadie fue a ver la casa? —preguntó Lucía.
 
-—Eso es lo que busco.
-
-Malena alineó las fotocopias contra la regla y le preguntó a Lucía:
-
-—¿La puedo llamar otra vez?
+—Eso es lo que busco. ¿La puedo llamar otra vez?
 
 —Llame. Atiendo cuando puedo.
 
@@ -174,13 +170,11 @@ La puerta se cerró. Lucía sacó del fuego la pava, que hervía desde hacía ra
 
 El martes a la mañana Lucía habló con la defensora desde la cocina. Anotaba el número de la causa en el dorso de la resolución de la CNEA, debajo de los números de Gastón.
 
-—¿Y si la CNEA lo mueve? —preguntó, y escuchó la respuesta con la birome quieta—. Sí, doctora. Atiendo.
+—¿Y si la CNEA lo mueve? —preguntó y escuchó la respuesta—. Sí, doctora. Atiendo.
 
-Se estiró hacia la pava sin soltar el teléfono. La manga del buzo se le subió hasta el codo. En la muñeca tenía cuatro marcas en fila, del ancho de unos dedos, ya amarillas en los bordes.
+Se estiró hacia la pava sin soltar el teléfono, y la manga del buzo se le subió hasta el codo. Desde la mesa, Pedro le vio en la muñeca cuatro marcas en fila, del ancho de unos dedos, ya amarillas en los bordes. Se bajó la manga sin mirar a Pedro.
 
-Se bajó la manga sin mirar a Pedro, que estaba en la mesa con la taza, y siguió escribiendo con el teléfono apretado contra el hombro.
-
-Pedro salió al balcón. Buscó el número de Olaciregui, que no marcaba desde abril, y lo llamó. Atendió al segundo tono.
+Pedro salió al balcón y llamó a Olaciregui por primera vez desde abril.
 
 —Necesito verte.
 
@@ -194,9 +188,7 @@ Cuando Pedro volvió a entrar, Lucía había cortado y no le preguntó con quié
 
 El miércoles, después de cenar, Pedro bajó a esperarlo a la vereda para que no subiera. El viento venía del mar, del lado del puerto, y traía el olor de las harineras.
 
-Olaciregui llegó puntual. Bajó de un taxi con el sobretodo abrochado hasta arriba y las manos vacías. Le pidió al taxista que lo esperara.
-
-—Pedro —dijo, y le palmeó el brazo.
+Olaciregui bajó de un taxi con el sobretodo abrochado hasta arriba y le pidió al taxista que lo esperara.
 
 —¿Cómo está tu viejo?
 
@@ -220,7 +212,7 @@ Olaciregui llegó puntual. Bajó de un taxi con el sobretodo abrochado hasta arr
 
 —¿Y vos qué tenés que ver con una física?
 
-—La conocí por la nota de la nena. Salía el nombre de Zubiría, y el de ella.
+—La conocí por la nota de la nena. Nombraba a Zubiría y a la investigadora.
 
 —¿Y qué querés?
 
@@ -240,15 +232,15 @@ Olaciregui tardó en hablar. El viento le levantaba el faldón del sobretodo.
 
 —¿Con quién?
 
-Olaciregui ya iba hacia el taxi. Abrió la puerta de atrás y, antes de subir, miró la única ventana prendida del tercer piso.
+Olaciregui ya iba hacia el taxi. Antes de subir, miró la única ventana prendida del tercer piso.
 
 —Saludala a Lucía, que no se olvide de comer.
 
 Pedro no le había dicho dónde estaba.
 
-—Tu viejo fue un buen marinero —dijo Olaciregui, con un pie adentro del taxi—. Cumplió.
+—Tu viejo fue un buen marinero —dijo Olaciregui—. Cumplió.
 
-El taxi dobló en la esquina. Pedro buscó la ventana. Lucía estaba inclinada sobre la mesa, con papeles abiertos, entera bajo la lámpara. La llamó y la vio levantar la cabeza.
+El taxi dobló en la esquina. Por la ventana Pedro vio a Lucía inclinada sobre la mesa, entera bajo la lámpara. La llamó y la vio levantar la cabeza.
 
 —Apague la luz.
 

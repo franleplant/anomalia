@@ -6,7 +6,7 @@ Antes del almuerzo Lucía tocó la astilla con la mano desnuda, sin pedir nada, 
 
 —Un kilo que pesó una fábrica —dijo—. Eso lo repite cualquiera.
 
-La primera prueba con la yerba fue sin tope: ella quería saber cuánto aguantaba el paquete parado si nadie le ponía fin. Pedro tuvo el cronómetro. Pasado el minuto y medio apretó el botón sin pensarlo. El clic sobresaltó a Lucía y los dedos se le despegaron del paquete. Ella se fue, volvió y escribió:
+En la primera prueba con la yerba, Pedro tuvo el cronómetro. Con el paquete quieto desde hacía más de un minuto y medio, apretó el botón sin pensarlo. El clic sobresaltó a Lucía y los dedos se le despegaron del paquete. Ella se fue, volvió y escribió:
 
 > 9/5 | 11.20 | cabaña, viga central | yerba 1 kg, cerrada | que se pare | 1 min 38 s | 41 min | tic del cronómetro | Sin tope. Cronometró P. F.
 
@@ -14,31 +14,23 @@ Pedro tenía el cronómetro todavía en la palma, y el tic le seguía corriendo 
 
 —A la tarde le pongo tope —dijo.
 
-—A la tarde quiero saber cuánto aguanto.
+—A la tarde quiero saber cuánto aguanto. Si le pongo un tope, mido el tope.
 
-—Esta mañana la prueba la cortó un ruido. Si a la tarde no la corta nada, no sé cuándo vuelve.
+—Si nada corta la prueba, no sé cuándo vuelve.
 
 —Para eso está la columna.
 
-—La columna no la va a ir a buscar.
-
-—Si le pongo un tope, mido el tope. Lo que quiero saber es dónde se termina sola.
-
-—¿Y si no se termina?
-
-—Se termina. Esta mañana se terminó.
-
-—Porque apreté yo. La otra vez estuve al lado de la puerta sin saber si llamar a alguien.
+—La columna no la va a ir a buscar. Esta mañana se terminó porque apreté yo. La otra vez estuve al lado de la puerta sin saber si llamar a alguien.
 
 Lucía le sacó punta al lápiz con el cuchillo del pan.
 
 —Un minuto —dijo—. Lo cuenta usted, de cabeza y en voz baja. El cronómetro arranca cuando suelto.
 
-A la tarde el sol ya se había ido detrás del cerro y adentro la luz era pareja, sin sombras. Lucía llevó el paquete hasta la marca del poste y lo soltó. Lo dejó ir y volver; en la bajada siguiente le apoyó la palma encima, con la astilla entre la piel y el papel, y fue con él, el brazo flojo.
+Cuando el sol se fue detrás del cerro, Lucía soltó el paquete desde la marca del poste. En la segunda bajada le apoyó la palma desnuda encima, con la astilla entre la piel y el papel, y la mano acompañó al paquete.
 
 —Ahora.
 
-Pedro empezó a contar. El paquete subía hacia el otro lado y se clavó en el aire antes de terminar el viaje, con el nailon tirado en diagonal y la palma de ella encima. El nailon no temblaba. Pedro contaba por lo bajo y miraba la yerba.
+Pedro empezó a contar por lo bajo. El paquete se clavó en el aire antes de terminar el viaje, con el nailon tenso en diagonal. El nailon no temblaba.
 
 —Sesenta.
 
@@ -106,7 +98,7 @@ Pedro apoyó la palma sobre la astilla. Pensó en su padre a los dieciocho, en u
 
 Es de noche todavía y el agua de la dársena está negra, con olor a gasoil. Un motor chico se ahoga y agarra en un bote atracado de costado. Alguien larga un cabo antes de tiempo y una voz de viejo dice *carallo*, sin enojo, mientras lo recoge. Sopla del mar. Unas manos jóvenes se cierran en cueva delante de los ojos; adentro raspa un fósforo, que prende al segundo intento, y la llama les alumbra los nudillos. Alguien tose, corto, con el fósforo todavía prendido.
 
-Las piernas no le contestaron. Se le habían dormido de la cadera para abajo, y cuando quiso pararse tuvo que sostenerse de la mesa hasta que se le pasó. La ventana estaba en sombra y la estufa, apagada; la ceniza ya ni humeaba. Tenía la cara fría y mojada. Se la secó con la manga antes de levantarla. Caminó el largo de la cabaña, ida y vuelta, sin sentir las tablas bajo los pies, y recién entonces buscó a Lucía.
+Quiso pararse y las piernas no le contestaron; se le habían dormido de la cadera para abajo, y tuvo que esperar a que le volvieran. Tenía la cara fría y mojada, y la estufa estaba apagada.
 
 —Una hora diez —dijo ella.
 
@@ -118,7 +110,7 @@ Tenía la voz ronca. En el antebrazo de Pedro, donde se le había subido la mang
 
 —Hay que prender la estufa.
 
-Pedro se sentó frente a ella y se bajó la manga.
+Pedro se bajó la manga.
 
 —Era mi padre —dijo—. En el puerto, de noche, antes de salir a pescar con mi abuelo. —Juntó las manos en cueva, vacías, contra un viento que no había—. Prendía los fósforos así. Toda la vida, en el muelle.
 
@@ -126,7 +118,7 @@ Pedro se sentó frente a ella y se bajó la manga.
 
 —No. Lo que él tenía delante. Y la tos. —Abrió las manos—. El domingo de abril, en la cocina del Puerto, fue sin guantes. Cuando la solté, el minutero estaba una raya más adelante. Creí que me había dormido parado.
 
-Ella volvió al principio de la hoja y, con lo que le quedaba de punta al lápiz, escribió arriba de todo, por encima del renglón tachado del plomo, dos renglones:
+Con lo que le quedaba de punta al lápiz, Lucía escribió dos renglones por encima del renglón tachado del plomo:
 
 «19/4. Casa del Puerto, cocina. Mano desnuda, sin pedido. Ausencia: 1 raya del minutero».
 
@@ -146,7 +138,7 @@ El lunes temprano llamaron a Lucía. Miró la pantalla y se la mostró a Pedro a
 
 —Ya sé.
 
-Atendió en el *deck*, con la campera sobre el pijama, y Pedro oyó desde la mesa una voz de hombre que hablaba de corrido, en frases largas que llegaban hasta el final aunque ella intentara meterse. Ella dijo «sí» varias veces, «estoy bien» una, y a algo que Pedro no oyó le contestó con otra cosa. Cuando entró, dejó el teléfono sobre la planilla.
+Atendió en el *deck*, con la campera sobre el pijama. Desde la mesa, Pedro oyó una voz de hombre que hablaba de corrido y no la dejaba meterse. Al volver del *deck*, Lucía dejó el teléfono sobre la planilla.
 
 —El doctor —dijo Pedro.
 
@@ -166,7 +158,7 @@ Al volver, el sedán blanco salía de la huella. Venía en segunda y se abrió s
 
 La llave dio dos vueltas. Pedro había dado una sola a la mañana, porque con la segunda la cerradura se trababa.
 
-Entró primero y fue derecho a la puerta de atrás. Estaba cerrada, con la llave puesta, como la había dejado. Adentro no faltaba nada; hasta la yerba seguía colgada de la viga. La planilla estaba en el centro de la mesa, con el borde parejo con el de la madera y el lápiz al lado, derecho. Lucía la había dejado torcida, debajo del termo. A la vista quedaba el renglón del sábado, con el cuatro cerrado con una raya.
+Pedro entró primero y fue a la puerta de atrás. Estaba cerrada, con la llave puesta, como la había dejado. A primera vista no faltaba nada. La planilla estaba en el centro de la mesa, con el borde parejo con el de la madera. Lucía la había dejado torcida, debajo del termo. A la vista quedaba el renglón del sábado, con el cuatro cerrado con una raya.
 
 Pedro se tocó el bolsillo de adentro de la campera. La astilla estaba.
 

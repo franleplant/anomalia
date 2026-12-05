@@ -18,11 +18,11 @@
 
 > Me estaban leyendo.
 
-La hoja la había empezado en la sala y la había terminado en la mesa de la cocina, con la luz gris del lago encima. Habían vuelto en remís desde la barrera; Pedro tenía las llaves del auto de ella, que había quedado en el Centro.
+Lucía terminó la hoja en la mesa de la cocina, con la luz gris del lago encima. Su auto había quedado en el Centro, y las llaves las tenía Pedro.
 
-A la derecha de cada renglón, la columna angosta de las unidades estaba vacía. Empezó a poner una temperatura al lado del péndulo y levantó la lapicera antes del número: el aliento era de otro, y ella había mirado desde unos ojos más altos que los suyos. Sumó con margen lo que tardaba en verse cada cosa y no le dio ni una hora. El cronómetro decía otra cosa. Dejó las casillas sin tachar.
+La columna angosta de las unidades estaba vacía. Empezó a poner una temperatura al lado del péndulo y levantó la lapicera antes del número: el aliento era de otro, y ella había mirado desde unos ojos más altos que los suyos. Sumó con margen lo que tardaba en verse cada cosa y no le dio ni una hora. El cronómetro decía otra cosa. Dejó las casillas sin tachar.
 
-A las doce sonó el teléfono. Era el de la gerencia, el de la faja.
+Al mediodía la llamó el de la gerencia, el de la faja.
 
 —Doctora, le pedimos que no venga al Centro hasta que se aclare la revisión. Conserve el usuario y la entrada. Por ahora.
 
@@ -40,13 +40,9 @@ Se oyó un teclado del otro lado.
 
 —El acta se labra con el asesor, doctora. Usted no hace falta.
 
-—¿Hasta cuándo?
-
-—Hasta que se aclare.
-
 Lucía miró la columna vacía.
 
-—Sí —dijo.
+—Entiendo —dijo.
 
 Cortó y abrió la computadora. El usuario entraba. En la agenda del TOF-SIMS, sus turnos del jueves y del viernes decían «reasignado». Kreimer no llamó ese día.
 
@@ -58,9 +54,7 @@ El martes, Facundo, el marido de Gastón, estaba en el porche cuando ella abrió
 
 —Comé —dijo, y se lo puso contra el pecho—. Después pedile perdón.
 
-Lucía agarró el táper. Todavía quemaba a través del plástico. Abrió la puerta del todo y él pasó primero, derecho a la cocina.
-
-Ella dejó el táper encima del cuaderno. Facundo lo corrió a un costado, puso el cuaderno en la silla y sacó una cuchara del cajón sin preguntar en cuál estaban.
+Lucía agarró el táper. Todavía quemaba a través del plástico. Facundo pasó primero, derecho a la cocina, y sacó una cuchara del cajón sin preguntar en cuál estaban.
 
 —No dormiste —dijo, y le destapó el táper.
 
@@ -68,7 +62,7 @@ Ella dejó el táper encima del cuaderno. Facundo lo corrió a un costado, puso 
 
 —Se te nota en la boca. Sentate.
 
-Se sentó. Él le dio la cuchara y apoyó el teléfono al lado del táper.
+Se sentó. Dejó el táper en la mesa. Él le dio la cuchara y apoyó el teléfono al lado del táper.
 
 —Mi hermana, de Córdoba. Dice que en el pueblo ya lo vio todo el mundo.
 
@@ -76,7 +70,7 @@ Era un video vertical. Un hombre de túnica clara, detrás de un mantel de croch
 
 —La piedra de Huemul —decía—. Lo que trajeron los submarinos y el Gobierno escondió en una isla. La nave. Nos dijeron durante setenta años que estábamos locos. Y ahora la ciencia por fin nos da la razón.
 
-Apoyó dos dedos en la piedra, el índice y el mayor. Los levantó, y ahí terminaba el video.
+Apoyó dos dedos en la piedra. Los levantó, y ahí terminaba el video.
 
 —Otra —dijo Lucía.
 
@@ -90,9 +84,7 @@ Facundo le cargó la cuchara hasta el borde, se la puso en la mano y recién ent
 
 —La ración.
 
-Lucía se rio con la boca llena, y él también, por primera vez desde que había llegado. Ella comió.
-
-Lucía raspó el fondo del táper con la cuchara. Facundo se guardó el teléfono y abrió la puerta.
+Lucía se rio con la boca llena, y él también, por primera vez desde que había llegado. Lucía terminó de comer. Facundo se guardó el teléfono y abrió la puerta.
 
 —Gastón armó y desarmó la estación magnética dos veces —dijo—. En el galpón, el domingo.
 
@@ -150,9 +142,7 @@ Trazó las columnas con el borde del cuaderno.
 
 > Fecha | Hora | Lugar | Masa | Pedido | Sostenido | Ausencia | Cortó por | Notas
 
-Arriba, a la derecha, escribió «Testigo:» y dejó la línea en blanco. Su plan pedía una segunda persona que supiera qué estaba mirando. La única segunda persona estaba en cuclillas frente a la estufa, soplando una brasa.
-
-Pedro se acercó con las manos negras de hollín y leyó la planilla de pie.
+Arriba escribió «Testigo:» y dejó la línea en blanco. Necesitaba un testigo que supiera qué mirar. Pedro estaba en cuclillas frente a la estufa, soplando una brasa. Se acercó con las manos negras de hollín y leyó la planilla de pie.
 
 —¿Por qué un péndulo?
 
@@ -184,15 +174,7 @@ Pedro no se movió.
 
 —Eso puede hacerlo.
 
-Pedro fue hasta el auto y volvió con una bolsa del puerto, de las que tienen el nombre de una casa de pesca borrado por el agua. Adentro había plomos de varios tamaños y un carrete de nailon.
-
-—Mi abuelo pescaba con estos —dijo—. Los compré acá, pero son los mismos.
-
-El sábado temprano, Lucía eligió uno con forma de gota y lo pesó en la balanza de cocina. Pedro lo colgó de la viga con el nailon. Ella marcó con lápiz, en el poste, el punto desde donde lo iba a soltar, y le dio el cronómetro de su padre, que nunca había prestado.
-
-—Cuando lo suelte, apriete. Cuando se pare, apriete otra vez.
-
-Lo soltó. Pedro apretó el botón con el pulgar y no levantó la vista del plomo hasta el final.
+El sábado temprano, Lucía pesó uno de los plomos que había traído Pedro, y él lo colgó de la viga con el nailon. Ella marcó en el poste el punto desde donde lo iba a soltar y le dio el cronómetro de su padre, que nunca había prestado. Lucía soltó el plomo. Pedro cronometró cuánto tardaba en dejar de oscilar.
 
 > 9/5 | 08.20 | cabaña, viga central | plomo 85 g, nailon 1,1 m | — | — | — | se paró solo | Blanco, sin astilla: 4 min 10 s. Cronometró P. F.
 
@@ -208,6 +190,6 @@ Pedro le devolvió el cronómetro y se secó la mano en el pantalón.
 
 Pedro sacó el pañuelo del bolsillo de adentro y lo puso en la mesa, entre los dos, con el nudo arriba. Le dejó la mano encima.
 
-Ella le dio cuerda al cronómetro de su padre hasta el tope. Cuando lo dejó sobre la planilla, con el botón para arriba, Pedro retiró la mano.
+Ella le dio cuerda al cronómetro y lo dejó sobre la planilla. Pedro retiró la mano.
 
 Lucía desató el nudo sin ponerse los guantes.

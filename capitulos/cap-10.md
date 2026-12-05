@@ -6,7 +6,7 @@
 
 Lucía se cerró la campera hasta el cuello. La astilla iba en el bolsillo de adentro, envuelta en el pañuelo, contra las costillas.
 
-La gerencia la había citado el miércoles a las nueve en la sala del TOF-SIMS para cerrar lo de la faja. A las ocho había raspado la escarcha del parabrisas en la vereda de Melipal, adonde había vuelto el martes. El comisario llegó detrás de ella, con dos agentes de la Federal y un perito con una valija, y le dio una copia de la orden. La firmaba un juez federal, a pedido de la fiscalía, y los motivos copiaban la denuncia de la CNEA.
+La gerencia la había citado el miércoles a las nueve en la sala del TOF-SIMS para cerrar lo de la faja. El comisario llegó detrás de ella, con dos agentes de la Federal y un perito, y le dio una copia de la orden de un juez federal. Los motivos copiaban la denuncia de la CNEA.
 
 —«Sesiones del equipo con el usuario de la investigadora, el 22 de abril a las 03.12 y el 3 de mayo en horario nocturno, la última con la observación “muestra no inventariada”».
 
@@ -36,7 +36,7 @@ En su oficina, Lucía abrió con llave el cajón de abajo y sacó la carpeta gri
 
 * * *
 
-Pedro no había querido que volviera sola. Ella le había dicho, el martes en la cabaña, que le daba miedo que un fiscal tomara por fuga una noche fuera de su casa, y que la astilla la llevaba la que medía. Él la llevó hasta la puerta y volvió a Los Coihues, porque el sedán lo seguía a él. Desde entonces le escribía una vez por día.
+Pedro no había querido que volviera sola a su casa de Melipal. Ella le había dicho, el martes en la cabaña, que le daba miedo que un fiscal tomara por fuga una noche fuera de su casa, y que la astilla la llevaba la que medía. Él la llevó hasta la puerta y volvió a Los Coihues, porque el sedán lo seguía a él. Desde entonces le escribía una vez por día.
 
 > ¿La tiene encima?
 
@@ -52,11 +52,11 @@ El jueves a la noche abrió la carpeta gris en la mesa de Melipal. En el sobre d
 
 > en Constituyentes, la mitad
 
-Dos horas y media, dos y veinticinco, dos y media: lo que, supuso, había durado cada ausencia de su padre. Copió el papel en la planilla, renglón por renglón, y dejó su letra al lado de la de él. Constituyentes estaba en Buenos Aires, en la otra punta del país.
+Lucía supuso que cada ausencia de su padre había durado unas dos horas y media. Copió el papel en la planilla y dejó su letra al lado de la de él. Constituyentes estaba en Buenos Aires.
 
 El viernes a las cinco Gastón la esperaba en un banco de la costanera, con dos cafés en vasos de papel y un puñado de servilletas. Le dio uno.
 
-—Computadora no tengo, así que va en servilletas —dijo—. La estación la armé y la desarmé, eso ya te lo habrá contado Facundo, que cuenta todo, y Facundo, para levantarme el ánimo, me pegó en la heladera la figura 3 de los portales, impresa, con el imán de la pizzería, para que me acostumbre, dice, y yo cada vez que saco la leche…
+—Computadora no tengo, así que va en servilletas —dijo—. Facundo me pegó en la heladera la figura 3 de los portales, impresa, con el imán de la pizzería, para que me acostumbre, dice, y yo cada vez que saco la leche…
 
 —A ver —dijo Lucía—. La Anomalía.
 
@@ -114,11 +114,11 @@ La llave no entró. Pegó contra el tambor y resbaló. Se le cayó entre los pie
 
 Llamó a Pedro.
 
-—Veinticuatro —dijo, cuando él atendió—. Veinticuatro minutos. Él también, veinticuatro.
+—Veinticuatro minutos —dijo, cuando él atendió—. Él también.
 
-—¿Quién es él?
+—¿Quién?
 
-—El de los guantes. Se sacó uno. —Se tocó la muñeca—. Cuando yo solté, él también. La chica nos miró a los dos. Él vio la misma. Y a mí él me. Estaba en la góndola del pan, de espaldas. Las siete y cuarenta y cuatro. Las ocho y ocho.
+—El de los guantes. Se sacó uno y me agarró. —Se tocó la muñeca—. La chica nos miró a los dos. Él vio la misma.
 
 —¿Está sola? —preguntó Pedro.
 
@@ -132,15 +132,11 @@ La llave entró a la primera. Manejó hasta Los Coihues con el guante en el asie
 
 —¿Fue sola a un supermercado, de noche, con eso encima?
 
-Pedro se lo dijo el sábado, con el primer gris en la ventana de la cabaña. A la noche le había hecho un té, le había dado la cama y se había sentado en la silla de la cocina, con la puerta del cuarto abierta.
+Pedro se lo dijo el sábado, con el primer gris en la ventana de la cabaña. A la noche le había dado la cama y se había sentado en la silla de la cocina, con la puerta del cuarto abierta.
 
-—Fui a comprar pan.
+—Fui a comprar pan. Déjeme decirlo en orden.
 
-—Le escribí todos los días si la tenía encima.
-
-—Déjeme decirlo en orden.
-
-Lucía puso sobre la mesa el papel de su padre y la bolsa del pan con el guante adentro. Pedro se sentó enfrente. Ella se lo contó desde la góndola hasta la llave.
+Lucía puso sobre la mesa el papel de su padre y la bolsa del pan con el guante adentro, y le contó lo del supermercado.
 
 Pedro miró el guante a través de la bolsa y después le miró la muñeca. Tenía las marcas de unos dedos, moradas.
 
@@ -170,8 +166,8 @@ Pedro descolgó las llaves del clavo de la puerta.
 
 —En Mar del Plata está mi padre —dijo.
 
-Se puso la campera y salió. Lucía siguió hablando un momento sola, hasta que oyó el motor. Juntó lo de la mesa en el bolso. Afuera, el auto echaba humo blanco junto a la tranquera. Lucía se agachó a la ventanilla de Pedro, con la muñeca contra el pecho.
+Se puso la campera y salió. Lucía siguió hablando sola hasta que la cortó el motor. Juntó lo de la mesa en el bolso. Afuera, se agachó a la ventanilla de Pedro, con la muñeca contra el pecho.
 
 —Usted maneja.
 
-Dejó el bolso en el asiento de atrás, con el guante en la bolsa del pan, y rodeó el auto por la trompa, hacia la puerta del acompañante.
+Dejó el bolso en el asiento de atrás, con el guante en la bolsa del pan, y rodeó el auto hacia la puerta del acompañante.
