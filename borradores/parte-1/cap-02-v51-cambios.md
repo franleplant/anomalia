@@ -42,3 +42,5 @@ Todos los ítems aplicados. Nada más cambió.
 2. AJUSTA, *levantar* repetido. «Levantó el teléfono del piso y alumbró la cerradura del patio.» → «Recogió el teléfono del piso y alumbró la cerradura del patio.» APLICADO.
 
 Salteados: ninguno.
+
+- Orquestador: repuesta el ancla P-116 («Debajo estaba la foto de su madre a los veinte, en el muelle»), que el arreglo de verificación había roto: «Lo dejó atado. Lo apoyó en el piso, y debajo quedó a la vista la foto…» → «Lo dejó atado y lo apoyó en el piso. Debajo estaba la foto…».
