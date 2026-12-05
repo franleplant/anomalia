@@ -96,7 +96,7 @@ Lucía buscó en el poco alemán que tenía, el de los manuales viejos.
 
 Él no contestó a eso.
 
-—El equipo está sin la bomba turbomolecular —dijo Lucía—. La pidieron el miércoles a la mañana, por un ruido en el rodamiento. La mandaron a mantenimiento y vuelve el sábado 2. Con la bomba puesta, el equipo tiene vacío para medir el domingo 3 a la noche.
+—El equipo está sin la bomba turbomolecular —dijo Lucía—. La pidieron el miércoles a la mañana, por un ruido en el rodamiento. La mandaron a mantenimiento y vuelve el sábado 2. El domingo 3 a la noche puedo medir.
 
 —¿Y el domingo qué mide?
 
@@ -128,7 +128,7 @@ El informe de Constituyentes sobre el fragmento que había cortado de S-114 lleg
 
 > ¹⁹¹Ir/¹⁹³Ir = 0,730 ± 0,002 (natural: 0,593).
 
-Constituyentes no sabía que había capas y medía con otro método, con la muestra disuelta, y le había dado la misma proporción de iridio que a ella, dentro del error de sus tres corridas.
+Con la muestra disuelta, sin saber de las capas, Constituyentes le había dado la misma proporción que sus tres corridas.
 
 La última línea estaba aparte.
 
@@ -245,6 +245,8 @@ Contestó «Recibido». En la compartida abrió la figura 3 del borrador, y al l
 En el teléfono, a la mañana, la figura había sido una mancha con un círculo rojo. En la pantalla grande se leía el pie entero. Debajo del pie, en otra letra, estaba el recuadro: «tres corridas; 15/4, 22.41».
 
 La figura de la compartida no lo tenía.
+
+Desdobló la hoja del registro. En la fila de Gastón, la columna «Acción» decía «Cerrar».
 
 Abrió el PDF que le había mandado a Kreimer el miércoles. Ahí estaba el recuadro, en el mismo lugar del pie. Agarró las llaves.
 

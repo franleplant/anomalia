@@ -114,7 +114,7 @@ Sacó un bisturí y lo sostuvo arriba de la faja. Pedro la vio quedarse así y n
 
 Se puso los guantes. Pedro sacó el pañuelo y lo abrió sobre la mesa sin tocar lo que había dentro. Lucía levantó la astilla con una pinza y la puso al lado de una lámina clara que sacó de la caja.
 
-Les apuntó el termómetro de pistola. —La astilla está más caliente que la sala. La lámina, a temperatura ambiente. —Metió las dos en el equipo—. Lo primero que va a salir es la mano de su padre: la sal y la grasa de la superficie. Saco esa capa y mido la piedra.
+Metió las dos en el equipo. —Lo primero que sale es la mano de su padre, la grasa de la superficie. Después, la piedra.
 
 —Era de él.
 
