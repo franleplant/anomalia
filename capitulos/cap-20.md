@@ -230,7 +230,7 @@ Caroline no contestó. Pedro cerró la carpeta y la empujó hacia el lado de ell
 
 —*Your friend the physicist keeps it in her pocket. I know. Seventeen minutes, in your kitchen*.
 
-Pedro se acordó del americano en la barranca, guardándose el teléfono de Lucía.
+Pedro se acordó del video del péndulo, en el teléfono que el americano se había guardado en la barranca.
 
 —Comprada, la piedra es nuestra —dijo Caroline, y cerró el bolso—. Si nos la llevamos, es un juicio.
 

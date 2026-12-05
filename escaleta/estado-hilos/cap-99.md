@@ -19,7 +19,7 @@
 | H-11 La Anomalía | Abigail cita la caída local del campo del 23 de julio y la resolución de la jueza. El lóbulo africano queda como en cap-37 | 0 (eco) |
 | H-12 Hanna y los nombres | Cerrado en cap-38. Los 211 nombres entraron en la causa con el cuaderno de Nadia. El epígrafe de cap-99 confirma el registro | — |
 | H-13 La ley | Lucía puede viajar dentro del país y sigue impedida de salir. La causa queda abierta. El destino del núcleo sigue en suspenso desde cap-38 | 0 |
-| H-14 La mujer de la bahía | Se paga RV-11. Javier dice el nombre que guarda la familia de Abigail. Abigail escribe el nombre y Rosa lo fecha. Lucía comparte su hipótesis de octubre: el chico podría ser Vogel y el recuerdo, de él de adulto, el oficial de las SS que tocó el casco en Silesia. La pregunta por la cara queda abierta | 0 (cierre) |
+| H-14 La mujer de la bahía | Se paga RV-11. Javier dice el nombre que guarda la familia de Abigail. Abigail escribe el nombre y Rosa lo fecha. Lucía comparte su hipótesis de octubre: el chico podría ser Vogel, de unos cuarenta y cinco años según el informe del 47, y el recuerdo, de él de adulto, el oficial de las SS que tocó el casco en Silesia. La pregunta por la cara queda abierta | 0 (cierre) |
 | H-15 La guardia | Cerrado en cap-38. En el cumpleaños Javier dice «Sin novedad, señor» y sigue con la cabeza al enfermero hasta la puerta | 0 (eco) |
 | H-16 Los epígrafes | Cierra el registro de la sesión de septiembre en el epígrafe de cap-99. En página, el registro de Lucía recoge «26°38′S 15°09′E. 1906. Un nombre» | 0 (cierre) |
 

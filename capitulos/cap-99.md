@@ -146,7 +146,7 @@ En el teléfono, la abuela cortó primero. Rosa recuperó la birome y, debajo de
 
 «2/3, 17.20».
 
-Rosa cerró el cuaderno. En octubre, por la edad de Vogel, Lucía había anotado en su registro: «26°38′S 15°09′E. 1906. Un nombre».
+Rosa cerró el cuaderno. Vogel tenía, según el informe del 47, unos cuarenta y cinco años. En octubre Lucía había anotado en su registro: «26°38′S 15°09′E. 1906. Un nombre».
 
 —La oí yo —dijo Lucía—. En septiembre. Al final, cuando ya no había nadie.
 

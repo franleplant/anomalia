@@ -50,7 +50,7 @@ Nadia, Gastón, Dekker y Facundo habían llegado a la orilla con las mantas. La 
 
 —¿Y cuánto queda ausente el que suelta? —preguntó Nadia.
 
-—Cuento lo peor que sé. El patrón es el de mayo: un kilo, un minuto, veinticinco. Diez minutos de mano, unas cuatro horas. Despierto, menos; cuánto, lo dice el primero que vuelva.
+—Cuento lo peor que sé. El patrón es el de mayo: un kilo, un minuto, veinticinco minutos de ausencia. Para el casco dormido cuento lo mismo. Diez minutos de mano, unas cuatro horas. Despierto, menos; cuánto, lo dice el primero que vuelva.
 
 —Todo ese tiempo mojados hasta la cintura, acostados en la nieve, sin temblar —dijo Nadia, agachada sobre la mochila, y sacó bolsas de suero—. Dijimos que nadie tocaba.
 

@@ -10,3 +10,7 @@ No cortado:
 - «El pasajero del submarino dijo que había nacido en Lüderitzbucht.»: el epílogo no puede bajar de 2000 palabras (queda en 2001), y es información para Abigail, que no la tiene; además resolvía un BLOQUEANTE de `claridad-cap-99` (de qué se basa la identificación de Vogel).
 
 Palabras: 2017 → 2001.
+
+## Cierre de continuidad de la vuelta 9
+
+La edad aproximada del memo de 1947 vuelve en castellano junto a la fecha tentativa de octubre. Coincide con el perfil que Malena lee en cap-27 y con el epígrafe de cap-04.

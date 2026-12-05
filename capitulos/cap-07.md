@@ -208,7 +208,7 @@ Pedro cerró la puerta detrás de él y volvió a la pared. Lucía parpadeó. Sa
 
 Ella escribió debajo de la hora. Pedro alcanzó a leer: «astilla, al tacto: tibia». Lucía apoyó la punta de la pinza en la lámina de la caja.
 
-—En el 53 esta piedra se llamaba H-9 y estaba tibia. Ahora no.
+—En el 53 esta piedra se llamaba H-9 y estaba tibia. Ahora no. De esa piedra cortaron la lámina.
 
 Pedro prendió la lámpara. —¿Y usted adónde se fue?
 

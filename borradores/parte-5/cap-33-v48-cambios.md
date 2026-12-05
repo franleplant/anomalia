@@ -10,3 +10,7 @@ Modo 3 (tijera final), guía `informes/lectura-completa-fluidez-v10.md` (punto 2
 No cortado: la gotera de los seis pasos, porque es lo único que justifica la piedra a cinco pasos (BLOQUEANTE de `claridad-cap-33` sobre el radio).
 
 Palabras: 3542 → 3503.
+
+## Cierre de continuidad de la vuelta 9
+
+Lucía da en minutos de ausencia el patrón de mayo y precisa que lo usa para estimar el turno con el casco dormido. La prueba del pabellón de cap-37 mide el costo de frenar la yerba con la mano en el casco.

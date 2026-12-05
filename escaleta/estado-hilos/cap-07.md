@@ -52,7 +52,7 @@ Foto después de cap-07, La faja, cotejada con `capitulos/cap-07.md` en la beta 
 
 - Siguen las revelaciones registradas hasta cap-06.
 - Las dos lecturas de 0,731 vinculan la astilla de Javier con la lámina de la caja del padre de Lucía. Las temperaturas difieren: 19,6 en la astilla y 16,1 en la lámina, igual que la sala.
-- En 1953 midieron la piedra H-9 con la mano y estaba tibia. Lucía señala la lámina al hablar de ella.
+- En 1953 midieron la piedra H-9 con la mano y estaba tibia. Lucía apoya la pinza en la lámina y precisa que salió de la piedra que llevaba ese código en 1953.
 - La vibración cesa con la palma sobre la astilla. Al soltarla, Lucía queda ausente y vuelve sola tras dos horas y cuarenta y siete minutos.
 - La chica pelada que Lucía vio decía nombres. Lucía dice «Ana Levín, Breslau.» Pedro reconoce la anotación de Rosa y confirma que Javier también menciona la ciudad.
 - Pedro estuvo de uniforme en el Centro en los noventa. Dice que fue por un curso de seguridad.

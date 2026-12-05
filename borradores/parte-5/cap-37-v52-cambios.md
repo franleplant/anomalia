@@ -12,3 +12,7 @@ Modo 3 (tijera final), guía `informes/lectura-completa-fluidez-v10.md` (punto 3
 No cortado: el resto del parlamento de la cuenta, que resolvía los BLOQUEANTES de `claridad-cap-37` (la variable para extrapolar y la parte del foco).
 
 Palabras: 4546 → 4534.
+
+## Cierre de continuidad de la vuelta 9
+
+Se restituye la estimación de cinco horas por noche y se explicita qué reparto podría sostenerse. La caída de julio se distingue de la de junio. La nota conserva el ritmo de más del doble del lóbulo de África. La jueza identifica la sesión del espectrómetro como la del 22 de abril.

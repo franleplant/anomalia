@@ -37,8 +37,8 @@ Foto del texto vigente de `capitulos/cap-13.md`, recierre de la v28 del **2026-1
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Lucía Etchart | No toma el micro a Bariloche con su madre sola; calla el robo ante Pedro; mide en la caleta; no guarda la piedra cuando Pedro se lo pide; elige ver la noche del padre de Pedro; pierde el teléfono con sus videos y fotos de todas las hojas, y se lo reprocha; cuenta su visión; ante la médica cuenta que halló a Pedro frío y que le faltan horas, sin mencionar la astilla; decide volver a Bariloche | En su lugar: el costo de callar ya alcanza a otros y la sociedad se rompe por decisión |
-| Pedro Freire | Le ofrece el micro y el teléfono; no pregunta por la llamada («Pedro lo dejó ahí.»); reconoce la patente de la pick-up y se guarda que los siguen desde Mar del Plata; elige no salir de la ruta (costo: la barranca); miente al americano; fondea el auto con las manos; elige el auto antes que el teléfono; no cuenta lo suyo; el parte no le sale; deja ir a Lucía con su auto; dice que su padre lo miraba | En su lugar (pérdida de control de la Parte: el parte que no termina) |
+| Lucía Etchart | Sigue hacia la caleta aunque su madre está sola en Bariloche; calla el robo ante Pedro; mide en la caleta; no guarda la piedra cuando Pedro se lo pide; elige ver la noche del padre de Pedro; pierde el teléfono con sus videos y fotos de todas las hojas, y se lo reprocha; cuenta su visión; ante la médica cuenta que halló a Pedro frío y que le faltan horas, sin mencionar la astilla; decide volver a Bariloche | En su lugar: el costo de callar ya alcanza a otros y la sociedad se rompe por decisión |
+| Pedro Freire | Para frente a la terminal y le ofrece el teléfono; no pregunta por la llamada («Pedro lo dejó ahí.»); reconoce la patente de la pick-up y se guarda que los siguen desde Mar del Plata; elige no salir de la ruta (costo: la barranca); miente al americano; fondea el auto con las manos; elige el auto antes que el teléfono; no cuenta lo suyo; el parte no le sale; deja ir a Lucía con su auto; dice que su padre lo miraba | En su lugar (pérdida de control de la Parte: el parte que no termina) |
 | Hollis | Primer acto en página desde cap-08: la cuenta de un contratado, sin nombre | En su lugar |
 | Malena Freire | Fuera de página: la llaman desde el mostrador; viene al día siguiente | En su lugar |
 | Javier, Rosa, Olaciregui, Kreimer (en la foto, sin nombre), Gastón, Ibarra, Facundo, Ismael, Tomás, Susana | Fuera de página; Javier, por «Eso lo dice mi viejo» y «Mi padre, a los dieciocho, me miraba.» | — |
@@ -95,7 +95,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-12 s
 
 | relación | punto | capítulos sin beat |
 |---|---|---|
-| R-01 Lucía y Pedro | Deuda mutua y ruptura: ella no toma el micro y le esconde la llamada, él lo deja ahí; la mano al lado de la mano; él elige el auto antes que el teléfono de ella («¿Y lo dejó?»); ella lo cubre ante la médica; separados por decisión de los dos, con las llaves | 0 |
+| R-01 Lucía y Pedro | Deuda mutua y ruptura: ella sigue con él hacia la caleta y le esconde la llamada, él lo deja ahí; la mano al lado de la mano; él elige el auto antes que el teléfono de ella («¿Y lo dejó?»); ella lo cubre ante la médica; separados por decisión de los dos, con las llaves | 0 |
 | R-03 Pedro y Javier | «Eso lo dice mi viejo»; «Mi padre, a los dieciocho, me miraba.» Le cree | 0 |
 | R-13 Lucía y Dekker | Empieza, de lejos: «¿Quién es ese?» | 0 |
 | R-02 Pedro y Malena | Tenue: le dicta el número de memoria; «Mañana viene Malena» | 0 |
@@ -115,7 +115,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-12 s
 
 ## Agencia
 
-Pedro empuja: elige no salir de la ruta, elige la caleta y la huella, miente al americano, da marcha atrás, fondea el auto, pone la mano, no suelta, decide sacar el auto, se niega a Viedma y da las llaves. Lucía empuja: se queda en vez de tomar el micro, mide, no guarda la piedra, para el auto, prueba el relevo, elige irse a ver, omite la astilla ante la médica y decide volver. Sin alerta.
+Pedro empuja: elige no salir de la ruta, elige la caleta y la huella, miente al americano, da marcha atrás, fondea el auto, pone la mano, no suelta, decide sacar el auto, se niega a Viedma y da las llaves. Lucía empuja: sigue hacia la caleta, mide, no guarda la piedra, para el auto, prueba el relevo, elige irse a ver, omite la astilla ante la médica y decide volver. Sin alerta.
 
 ## Tema: hablar o callar
 
