@@ -32,3 +32,16 @@ Plan: `informes/refinado/plan-parte-4.md`, `## cap-27`. Notas de Fran del 2026-1
    - P-049, P-091 y P-047 literales.
 
 Ítems no aplicados: ninguno.
+
+## Arreglos de verificación
+
+Sobre `informes/refinado/verifica-cap-27.md` (1 BLOQUEANTE, 1 AJUSTA). Las anclas de P-049 y P-091 no se tocan.
+
+1. **Desde el piso, a unos pasos (BLOQUEANTE).**
+   - Antes: «—Al joven lo dejaron vivo —siguió Tomás—. Tirado en el piso, al lado de eso que traíamos. Me pidió ayuda en su idioma.»
+   - Después: «—Al joven lo dejaron vivo —siguió Tomás—. Desde el piso, a unos pasos de eso que traíamos, me pidió ayuda en su idioma.»
+2. **Los días y el año (AJUSTA).**
+   - Antes: «Miró solo los días: …, y lo pasó como a los otros.»
+   - Después: «Se fijó en los días: …, y siguió bajando.»
+
+No aplicados: ninguno.

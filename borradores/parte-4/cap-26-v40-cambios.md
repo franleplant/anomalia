@@ -33,3 +33,26 @@ Plan: `informes/refinado/plan-parte-4.md`, `## cap-26`. Notas de Fran del 2026-1
    - Va en párrafo propio porque la oración anterior cierra una réplica de Dekker; la siguiente ya nombra a Dekker.
 
 Ítems no aplicados: ninguno.
+
+## Arreglos de verificación
+
+Sobre `informes/refinado/verifica-cap-26.md` (0 BLOQUEANTE, 6 AJUSTA). Ninguna oración tocada es ancla del ledger. Para continuidad: las notas de progreso de P-009/P-172 citan el margen viejo de la planilla («Muestra lo que trae el que toca…»); el texto nuevo está abajo.
+
+1. **La fotocopia es la declaración (AJUSTA 1).**
+   - Antes: «…con la ele de cuando tenía veintidós años: la de la comisión.»
+   - Después: «…con la ele de cuando tenía veintidós años: la de su declaración de 2003 ante la comisión.»
+2. **Quién trae lo que se ve (AJUSTA 2).**
+   - Antes: «¿Muestra lo que trae el que toca, no solo lo que pasó al lado?»
+   - Después: «¿Guarda lo que trae el que lo tocó y se lo muestra a otro?»
+3. **El muchacho del farol y Javier (AJUSTA 3).**
+   - Antes: «…con un farol, metido en el agua, en la costa del puesto de Javier.» / «Lucía la escribió a mano en una hoja limpia.»
+   - Después: «…con un farol, metido en el agua.» / «Lucía la escribió a mano en una hoja limpia y al margen puso «J. F.», como al parte de San Antonio Este.»
+4. **Qué borrador (AJUSTA 4).**
+   - Antes: «Lo de Kreimer y el borrador.»
+   - Después: «Lo de Kreimer y la filtración de mi borrador.»
+5. **El margen del cuaderno (AJUSTA 5).**
+   - Antes: «…en el margen de la noche de la sala.»
+   - Después: «…en el margen de su cuaderno, la noche de la sala.»
+
+No aplicados:
+- AJUSTA 6 («Había oído mal una letra»): el número 17 y Breslau, que están en la misma réplica de Dekker, ya bastan para reconocer a la muchacha; marcar la coincidencia agrega una explicación que frena el cierre.

@@ -46,3 +46,23 @@ Base: `capitulos/cap-28.md` (copiada como v41). Palabras: 2646 → 2638.
     - Anclas P-068, P-107, P-196, P-197 y P-518, y «Playa de abajo: NO.», sin tocar.
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+
+Sobre `informes/refinado/verifica-cap-28.md` (1 BLOQUEANTE, 4 AJUSTA). Las anclas de P-068, P-107, P-189, P-196, P-197 y P-518 quedan literales.
+
+1. **La cámara se ve en la foto (BLOQUEANTE).** Las cruces y las cotas quedan para la copia en papel de cap-29.
+   - Antes: «En la pantalla se adivinaban el túnel en la ladera y la playa al pie; el resto era una mancha.»
+   - Después: «En la pantalla se adivinaban el túnel en la ladera, la cámara a la altura del lago y la playa al pie; el resto era una mancha.»
+2. **El amparo y la declaración de Pedro (AJUSTA 3).**
+   - Antes: «…la jueza del amparo del Parque, la que mandó la camioneta al portón…»
+   - Después: «…la jueza del amparo que presentó el Parque con mi declaración, la que mandó la camioneta al portón…»
+3. **El robo es lo que va a decir la Armada (AJUSTA 4).**
+   - Antes: «…es lo que le robó a la Armada un retirado desorientado, como dijo el comunicado.»
+   - Después: «…la Armada va a decir que se lo robó un retirado, el desorientado del comunicado.»
+4. **Qué entrada lee Pedro (AJUSTA 5).**
+   - Antes: «…la entrada del navegante escrita en el bote, la noche de la costa, antes de bajar, la del muchacho del farol.»
+   - Después: «…la entrada que el navegante escribió en el bote antes del desembarco de 1945, la del muchacho del farol que esperaba metido en el agua.»
+
+No aplicados:
+- AJUSTA 2 (el audio del jueves y el viernes): Pedro tiene un solo audio en todo el capítulo y la cita que pasa la secretaria la identifica sola; aclarar el archivo y el tramo es explicación que no cambia la lectura.

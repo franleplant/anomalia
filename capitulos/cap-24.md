@@ -10,7 +10,7 @@
 >
 > 5/7, 03.40. Levantado, descalzo, con la mano en la puerta del ropero. Dijo: la caja. Lo acostamos entre dos.
 
-La cuota de junio de Los Tilos iba a salir de la escritura, que no se hizo: el escribano pedía un certificado de que el señor estaba en condiciones.
+Pedro voló a Mar del Plata el sábado, y el domingo a la mañana llegó a Los Tilos con el pasaje de vuelta a Bariloche para la tarde. La cuota de junio de Los Tilos iba a salir de la escritura, que no se hizo: el escribano pedía un certificado de que el señor estaba en condiciones.
 
 Rosa le dio vuelta el cuaderno sobre el mostrador del ofis para que Pedro lo leyera derecho. Él tenía todavía en la mano la olla del caldo.
 
@@ -50,7 +50,7 @@ La pieza de su padre era la última del pasillo del fondo. El radiador golpeteab
 
 Pedro no pidió el certificado.
 
-—Papá. ¿Qué hay que leer?
+—Papá. ¿Qué querés de la caja?
 
 Su padre levantó la mano derecha y contó con los dedos, moviendo los labios sin voz. Pedro bajó la caja de lata del ropero y la puso sobre la cama, al alcance de la silla. El viejo miraba arriba, al estante vacío.
 
@@ -68,7 +68,7 @@ La primera vez la pantalla entendió una suela de zapato, y Rosa se tapó la boc
 
 Y debajo: «Leer. Alguien tiene que leer».
 
-Pedro sacó el recibo del bolsillo de adentro de la campera, doblado en cuatro y gastado en los dobleces. Lo abrió sobre la colcha, al lado del teléfono de Rosa, con la firma torcida para arriba. Rosa se inclinó a leer la pantalla.
+Pedro sacó del bolsillo de adentro de la campera el recibo de Zubiría por el cuaderno alemán, doblado en cuatro. Lo abrió sobre la colcha, al lado del teléfono de Rosa, con la firma torcida para arriba. Rosa se inclinó a leer la pantalla.
 
 —Alguien tiene que leer —dijo—. ¿Leer qué? Si el diario ya no lo quiere. Los domingos le leo los títulos y me dice que me calle. —Señaló el papel con la barbilla—. ¿Y eso?
 
@@ -104,7 +104,7 @@ Pedro sacó la navaja, la que usaba para el pan y para los cabos, y la abrió co
 
 —Ya pasó la hora, don Pedro.
 
-Rosa estaba en la puerta con el teléfono de las flores en la mano. Miró la navaja abierta y después el libro sobre las rodillas de él.
+Rosa estaba en la puerta con el teléfono de las flores en la mano. Miró la navaja abierta, el libro sobre las rodillas de él y la mano del viejo, quieta en el borde. Después le miró la cara: respiraba parejo.
 
 —¿Qué va a hacer con eso?
 
@@ -124,7 +124,7 @@ Si adentro no había nada, iba a romper delante de su padre un libro que nadie i
 
 —*Meu fillo*. —Sacó la mano y la puso sobre la rodilla.
 
-Pedro metió la punta de la navaja debajo del primer punto. El hilo no cedía: era más duro que el cartón, y el cartón se abrió un poco alrededor de la hoja antes de que el hilo saltara. Su padre movió la mano sobre la rodilla. Pedro retiró la navaja, la puso más chata, casi acostada contra la tapa, y cortó el segundo. Iba punto por punto, sin tirar del hilo para no rajar el cartón. Era hilo de velas, el de los remiendos de su abuelo en la banquina.
+Pedro metió la punta de la navaja debajo del primer punto. El hilo no cedía: era más duro que el cartón, y el cartón se abrió un poco alrededor de la hoja antes de que el hilo saltara. Su padre movió la mano sobre la rodilla. Pedro siguió punto por punto. Era hilo de velas, el de los remiendos de su abuelo en la banquina.
 
 El último punto cedió. Pedro levantó la contratapa y la tabla de banderas que venía pegada a ella.
 
@@ -164,7 +164,7 @@ Ella fue y volvió con uno a cuadros, planchado. Pedro puso las hojas en el medi
 
 Pedro se sentó en el sillón del rincón de la sala común y desdobló el recibo de su padre sobre la rodilla: «para su destrucción», y abajo, de testigo, la firma torcida. Debajo de la camisa, el repasador se le corría cada vez que respiraba hondo.
 
-Él también había firmado un papel de entrega. En 1997 llevó en mano un sobre cerrado desde Mar del Plata hasta un despacho del Centro Atómico Bariloche, no preguntó qué había adentro y firmó la constancia. Arriba de la raya donde él firmó iba el nombre del que recibía. El viernes, en la mesa de la cabaña, Lucía dijo un apellido, y él lo oyó como el del hombre que le había dirigido la tesis a ella, nada más. Ahora el apellido volvió a su lugar, escrito a máquina arriba de su propia firma: Kreimer.
+Él también había firmado un papel de entrega. En 1997 llevó en mano un sobre cerrado desde Mar del Plata hasta un despacho del Centro Atómico Bariloche, no preguntó qué había adentro y firmó la constancia. Arriba de la raya donde él firmó iba el nombre del que recibía. El viernes, en la mesa de la cabaña, Lucía dijo un apellido, el de su director, el que se había llevado la caja H-41, y él no lo juntó con el sobre de 1997. Ahora el apellido volvió a su lugar, escrito a máquina arriba de su propia firma: Kreimer.
 
 Con el apellido vino la cara: el hombre de anteojos del paraguas que goteaba, en mayo, en la puerta de la sala del Centro. En 1997 tenía el pelo oscuro y le ofrecía un café, del otro lado de un escritorio. Pedro no lo había tomado.
 
@@ -190,7 +190,7 @@ Se quedó quieto en el sillón el tiempo que Rosa tardó en servir la merienda d
 
 Rosa fue a juntar las tazas. Pedro dobló el recibo por sus dobleces y lo guardó.
 
-Lucía no sabía que él había llevado un sobre. Y el sobre lo había mandado Olaciregui. Antes de poner las hojas en la mesa iba a decirle eso, aunque después ella no las quisiera de su mano.
+Lucía no sabía que él había llevado un sobre. Y el sobre lo había mandado Olaciregui. Antes de darle las hojas iba a decirle lo del sobre, aunque después ella no las quisiera de su mano.
 
 Antes de irse pasó por la pieza. Su padre dormía de costado, con la boca abierta y una mano debajo de la cara. Pedro se agachó y le dijo bajo, cerca de la oreja, lo que le mandaba decir con Rosa los domingos que no venía: que el cabo volvía de guardia. El viejo siguió durmiendo.
 
@@ -232,6 +232,6 @@ El micro tomó la ruta 2 de noche cerrada. Cuando apagaron las luces del pasillo
 
 La letra de puntas seguía siendo de otro. Las columnas de horas bajaban por el margen. Entre dos de ellas, en el medio de la hoja, había dos palabras que no eran de esa letra. Mayúsculas de imprenta, apretadas contra el papel hasta marcarlo, y subrayadas dos veces.
 
-Pedro no sabía alemán. Las leyó bajo, letra por letra, y le salieron con la voz de su padre en el *deck*.
+Pedro no sabía alemán, pero esas dos palabras las conocía: en abril Lucía se las había traducido como una orden de no mirar. Las leyó bajo, letra por letra, y le salieron con la voz de su padre en el *deck*.
 
 «NICHT ANSEHEN».

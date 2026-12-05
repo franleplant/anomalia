@@ -4,7 +4,7 @@
 
 Se enderezó apoyado en el techo del auto alquilado, con una carpeta gruesa contra el pecho. El parabrisas estaba blanco de escarcha. Lucía lo había visto desde la ventana de la cocina a las ocho, todavía de noche: un hombre quieto en el patio de ripio, con el motor apagado y un cuaderno de tapa dura abierto sobre la carpeta.
 
-Era Owen Dekker, el físico de Caroline Pfister que en Capilla había dejado de escribir cuando ella dijo «péndulo». El domingo a la noche, desde el teléfono de Gastón, Lucía le había mandado la dirección del ahumadero con una sola condición: los dos teléfonos apagados desde que tocara Bariloche.
+Era Owen Dekker, el físico de Caroline Pfister que en Capilla había dejado de escribir cuando Lucía dijo «péndulo». El domingo a la noche, desde el teléfono de Gastón, Lucía le había mandado la dirección del ahumadero con una sola condición: los dos teléfonos apagados desde que tocara Bariloche.
 
 —¿Desde cuándo está acá?
 
@@ -24,7 +24,7 @@ Dekker miró la patente. Lucía pensó en el contrato del auto, con la patente y
 
 —Rapada. Con un cartón colgado del cuello, con el número. Decía nombres.
 
-Dekker abrió el cuaderno sobre la carpeta, escribió una línea corta con la lapicera y lo cerró. —Cuando leí su correo, la vi. Sé quién es.
+Dekker abrió el cuaderno sobre la carpeta, escribió una línea corta con la lapicera y lo cerró. —Cuando leí su correo, la busqué en el protocolo. Sé quién es.
 
 —¿Cómo se llama?
 
@@ -36,7 +36,7 @@ Dekker sacó uno de cada bolsillo. El de la izquierda estaba apagado. El de la d
 
 —Se fue el domingo con el protocolo de la familia. Ya sospechan.
 
-Lucía lo apagó. Le sacó la tarjeta al personal con un clip de la carpeta y se lo devolvió; el de la empresa tenía el costado liso, y se lo quedó. —Espere en el auto.
+Lucía lo apagó. Le sacó la tarjeta al personal y se lo devolvió; el de la empresa tenía el costado liso, y se lo quedó. —Espere en el auto.
 
 Desde la ventana de la cocina lo vio subir al auto. Metió el teléfono en el horno apagado y cerró.
 
@@ -122,9 +122,9 @@ Del otro lado de la chapa se oía la radio de la cocina y, más bajo, la voz de 
 
 Lucía pensó en un despacho que conocía: la ventana al lago y la silla de las visitas más baja que la de él. Ahí le había corregido la tesis en birome roja, hoja por hoja. En un bolsillo, contra los nudillos, tenía el llavero.
 
-—Qué había en el sobre no lo sé —siguió él—. Sé lo que usted me contó en La Angostura: que su padre estaba en el laboratorio una noche del 97, solo, y contento.
+—Qué había en el sobre no lo sé —siguió él—. Sé lo que usted me contó en La Angostura: que su padre estaba en el laboratorio una noche del 97, solo, y contento, con un sobre rotulado H-9 al lado.
 
-—Y después todo el mundo dijo que era el borracho del 97 —dijo Lucía.
+—Fue en noviembre. Y después todo el mundo dijo que era el borracho del 97 —dijo Lucía.
 
 —El mismo año. El nombre del que recibía iba a máquina, arriba de la raya donde firmé. Kreimer.
 
@@ -132,9 +132,9 @@ Lucía pensó en un despacho que conocía: la ventana al lago y la silla de las 
 
 —¿Desde cuándo?
 
-—Desde el viernes. Desde la caja.
+—Desde el viernes. Desde que pensé que el cuaderno podía estar en H-41.
 
-—La caja no es de este viernes. ¿Desde cuándo?
+—H-41 se la llevó en abril. ¿Desde cuándo desconfía de él?
 
 —En abril alguien entró de noche al espectrómetro con mi usuario. La contraseña me la gestionó él cuando me dieron la sala. Nunca la cambié.
 
@@ -144,7 +144,7 @@ Una de las truchas de la hilera de adelante giró en su gancho hasta mostrar el 
 
 —¿Y le creyó?
 
-—Lo sabía en mayo.
+—Que él había filtrado el borrador lo sabía desde abril.
 
 —Yo tampoco pregunté —dijo Pedro.
 

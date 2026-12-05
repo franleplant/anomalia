@@ -38,3 +38,20 @@ Palabras: 3824 → 3800. Anclas P-070 y P-521 intactas.
 - «—Soltá —le dijo ella.» → «—Soltá, Gastón —le dijo ella.»
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+
+Fuente: `informes/refinado/verifica-cap-33.md` (modo 3, 2026-12-05). Ninguna oración tocada es ancla del ledger (P-071, P-092 y P-503 tienen sus anclas en otros capítulos; las citas de progreso de P-503 cambian).
+
+- BLOQUEANTE (radio desde la orilla): «Caminó desde la orilla hacia la playa contando en voz baja los pasos del radio, como en la cámara.» → «Contó los pasos de agua entre la orilla y la mano de Pedro, y caminó desde la orilla hacia la playa contando en voz baja los que quedaban del radio, como en la cámara.»
+- BLOQUEANTE (qué se desaloja): «—En la franja no queda nadie […]. El que no esté en el radio, a la playa del costado.» → «—Abajo de las cargas, fuera del radio, no queda nadie […]. Los de ese tramo, a la playa del costado.» Y para los fogones: «—Hasta la piedra blanca —dijo—.» → «—Hasta la piedra blanca —dijo, y marcó los fuegos en el croquis, al lado de la franja rayada—.»
+- BLOQUEANTE (qué para la mano): «Si la ladera cae, lo que caiga adentro del radio lo puede parar esa mano, si el que la tiene lo pide» → «Si la ladera cae, el que tiene la mano en el casco puede parar las piedras que vea adentro del radio, si pide que se queden quietas».
+- AJUSTA (Olaciregui y las cargas, pegado al anterior): «Y él, mientras esté parado ahí.» → «Y las cargas no las vuela nadie mientras él esté parado ahí.»
+- AJUSTA (renglón en blanco): repuesto el blanco entre «…y de las linternas de cabeza.» y «Malena estaba en el borde del bosque».
+- AJUSTA (unidad y origen de la cuenta): «—Calculo diez por cada minuto de mano: una hora y cuarenta.» → «—Con el casco despierto, el patrón del kilo de mayo me da diez minutos de ausencia por cada minuto de mano: una hora y cuarenta.» Devuelve además el pago de P-170 (la cuenta del relevo con el patrón), que v39 había sacado.
+- AJUSTA (los segundos): «con la hora de cada entrada hasta el segundo.» → «con la hora de cada entrada, a veces hasta el segundo.»
+- AJUSTA (la piedra de Julián): «la piedra que se había quedado del cerro, la de Julián,» → «la piedra de Julián, la que había bajado del cerro cuando subió con los bomberos,».
+
+AJUSTA salteados: ninguno.
+
+Para continuidad: P-503 cita en su progreso «Si la ladera cae, lo único que los cubre es esa mano […] Y él, mientras esté parado ahí.», que ya no está en el texto; P-170 recupera su pago en cap-33.

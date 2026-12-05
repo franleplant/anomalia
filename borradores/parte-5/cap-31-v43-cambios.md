@@ -45,3 +45,20 @@ Palabras: 2840 → 2864. Anclas P-072, P-503 y P-504 intactas.
 No aplicados: ninguno.
 
 Para continuidad: cambian las citas de nota de P-094 y P-184 si citaban los pasajes tocados (plan).
+
+## Arreglos de verificación
+
+Fuente: `informes/refinado/verifica-cap-31.md` (modo 3, 2026-12-05). Anclas del ledger intactas («El viejo y el muchacho», «Ahí no se sienta nadie.», «Él es el seguro.», «Entonces no hay seguro.», la franja rayada de P-503).
+
+- BLOQUEANTE (identidad de los hombres de agosto): «—El viejo y el muchacho —dijo Lucía—. Lo escondieron en el agua, abajo del muelle, y en noviembre lo sacaron en la lancha.» → «—El viejo y el muchacho —dijo Lucía—. Tienen que haber sido ellos. Lo habrán escondido en el agua, abajo del muelle, hasta noviembre, cuando lo cruzaron en la lancha del padre de Tomás.» La réplica-ancla queda igual; el resto pasa a deducción y el viaje de noviembre se ata a la lancha del padre (cap-21).
+- BLOQUEANTE (la rampa en el plan): «hasta donde, en el plan, apoyaba la rampa.» → «hasta donde el lunes habían apoyado la rampa para la maniobra del miércoles.»
+- AJUSTA (las mantas de Nadia): «con las mantas. Cruzó» → «con las mantas que Lucía le había pedido para la espera en la playa. Cruzó».
+- AJUSTA (cuál manta): «Nadia dejó la manta sobre el cartón» → «Nadia puso una de las mantas sobre un cartón».
+- AJUSTA (sujeto de *cobraba*): «que si uno pedía todo, cobraba todo, y que en la ronda se repartía.» → «que si uno le pedía todo a la piedra, la piedra cobraba todo, y que en la ronda se repartía el costo.»
+- AJUSTA (Pfister o Richter): «Y él, en la hoja once:» → «Y Richter, en la hoja once:».
+- AJUSTA (qué dio por falso la comisión): «la semana en que la comisión de Buenos Aires le dio por falsa la fusión.» → «la semana en que la comisión midió el arco en Huemul. La temperatura no alcanzaba para la fusión.»
+- AJUSTA (piedras y seguro): «—Las piedras que arrastre llegan a toda la playa. […] Las cargas son para cuando» → «—Las sueltas pueden llegar a los costados, con la franja vacía y todo. […] Lo que vuela la ladera son las cargas, y las cargas son para cuando». La apuesta queda ligada a que Olaciregui no dé la orden de volar, que la teniente confirma enseguida.
+
+AJUSTA salteados: ninguno.
+
+Para continuidad: P-094 y P-184 citan «El viejo y el muchacho», que queda palabra por palabra; cambia la oración que la sigue.

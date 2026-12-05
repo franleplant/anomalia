@@ -25,3 +25,19 @@ Plan: `informes/refinado/plan-parte-4.md`, `## cap-25`. Notas de Fran del 2026-1
    - P-519 («No le pregunté de quién. Ni si a mi papá también.») literal.
 
 Ítems no aplicados: ninguno.
+
+## Arreglos de verificación
+
+Sobre `informes/refinado/verifica-cap-25.md` (1 BLOQUEANTE, 3 AJUSTA). El BLOQUEANTE se arregla en cap-24 v35 («Antes de darle las hojas»): acá Pedro sigue apoyando el repasador antes de hablar. Las anclas de P-195, P-519 y «—Lo sospechaba —dijo Lucía.» quedan literales.
+
+1. **Noviembre antes de diciembre (AJUSTA 1).**
+   - Antes: «—Y después todo el mundo dijo que era el borracho del 97 —dijo Lucía.»
+   - Después: «—Fue en noviembre. Y después todo el mundo dijo que era el borracho del 97 —dijo Lucía.»
+2. **Los dos «¿Desde cuándo?» (AJUSTA 2).**
+   - Antes: «—Desde el viernes. Desde H-41.» / «—H-41 se la llevó en abril. ¿Desde cuándo?»
+   - Después: «—Desde el viernes. Desde que pensé que el cuaderno podía estar en H-41.» / «—H-41 se la llevó en abril. ¿Desde cuándo desconfía de él?»
+3. **Qué sabía desde abril (AJUSTA 3).** Se deja «desde abril» y no «desde el 30 de abril», para no meter una fecha que la réplica no necesita.
+   - Antes: «—Que había sido él lo sabía desde abril.»
+   - Después: «—Que él había filtrado el borrador lo sabía desde abril.»
+
+No aplicados: ninguno.

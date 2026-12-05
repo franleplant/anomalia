@@ -60,3 +60,32 @@ Base: `capitulos/cap-29.md` (copiada como v43). Palabras: 3059 → 3038.
     - Ancla P-092 intacta.
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+
+Sobre `informes/refinado/verifica-cap-29.md` (1 BLOQUEANTE, 7 AJUSTA). Las anclas de P-088, P-089, P-090, P-092, P-138 y P-170 quedan literales («11/97. Ir: 0,62? no cierra. R. E.» no se toca; el cambio va en la oración de antes).
+
+1. **Una sola suelta (BLOQUEANTE).**
+   - Antes: «Lo llevó con la mano hasta la punta del arco y ahí le apoyó la astilla, en la palma desnuda; …» / «La pesa siguió arriba, …, y la mano de ella abierta detrás, acompañándola apenas.»
+   - Después: «Lo llevó con la mano hasta la punta del arco y lo soltó. Cuando la pesa empezó a bajar, le apoyó la astilla, en la palma desnuda; …» / «La pesa se quedó arriba, …, y la mano de ella abierta detrás.»
+2. **La duda y la repetición (AJUSTA 1).** Sale del párrafo de la mañana «En la hoja de Capilla, a «¿se despierta con el uso?», le borró los signos de pregunta.» y pasa, con «Recién entonces», detrás de «a las tres repitió y le dio lo mismo con medio minuto de diferencia.»
+3. **Por qué el diez (AJUSTA 2).** El cuatro y las cinco horas quedan igual.
+   - Antes: «Había dividido por diez como en Capilla, donde a la piedra la tocaban cada semana. Al núcleo, según las palmas que había visto en la cascada, lo tocaba una mano por año: estaba menos despierto y dividía menos.»
+   - Después: «Había dividido por diez, el número de la piedra de Capilla, que tocaban cada semana, porque creyó que las dos estaban igual de despiertas. Ahora sospechaba que al núcleo lo tocaban mucho menos: estaba menos despierto y dividía menos.»
+4. **S-114 es la roca (AJUSTA 3).**
+   - Antes: «…el sobre de S-114, la muestra del iridio.»
+   - Después: «…el sobre de S-114, la roca con la inclusión de iridio.»
+5. **El plan es de antes de la orden (AJUSTA 4).**
+   - Antes: «El casco, según el plan de la Custodia, lo iban a sacar cuando apuntalaran el túnel.»
+   - Después: «Antes de que la jueza parara la obra, el plan de la Custodia era sacar el casco cuando apuntalaran el túnel.»
+6. **El sello del juzgado (AJUSTA 5).**
+   - Antes: «…con el folio del expediente en el ángulo; …»
+   - Después: «…con el sello del juzgado y el folio del expediente en el ángulo; …»
+7. **Lo que no se midió en la barranca (AJUSTA 6).**
+   - Antes: «Lo anoté y no medí lo que le costó a cada uno. Quiero el cambio entero.»
+   - Después: «Lo anoté, pero las dos ausencias solo las pude estimar. Quiero el cambio entero, con las dos cronometradas.»
+8. **La causa de la gerencia, aparte (AJUSTA 7).** Oración nueva, desligada de la casa de Kreimer y de Susana (ficha de cap-29, beat 10, MEDIA-6); la forma «la gerencia» sigue a cap-22 y cap-37.
+   - Antes: «…lo que había adentro lo nombraba a él.»
+   - Después: «…lo que había adentro lo nombraba a él. La causa de la gerencia contra ella, la de mayo, seguía abierta, con la indagatoria el 4 de agosto.»
+
+No aplicados: ninguno.

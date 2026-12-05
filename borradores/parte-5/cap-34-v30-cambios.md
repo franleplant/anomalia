@@ -39,3 +39,17 @@ Palabras: 4292 → 4223. Anclas P-057 («Las agujas estaban en las dos y catorce
 - «Los buzos pasaron dos eslingas por debajo del casco, una de cada lado. Las cuatro puntas subieron al gancho.» → «Los buzos tomaron el casco desde abajo, con eslingas.»
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+
+Fuente: `informes/refinado/verifica-cap-34.md` (modo 3, 2026-12-05). Anclas del ledger intactas; «Pedro empezó por la hora.», citada como pago de P-039, queda palabra por palabra.
+
+- BLOQUEANTE (cuánto dura la espera hasta las tres y cincuenta): «Nadia tenía otra vez los dedos en el cuello de Tomás.» → «Casi una hora después de bajarlo, Nadia tenía otra vez los dedos en el cuello de Tomás.»
+- AJUSTA (salida del recuerdo): «Tomás tenía el agua a las rodillas, al lado de Olaciregui,» → «Ahora Tomás tenía el agua a las rodillas, al lado de Olaciregui,»; «y le contestaba a Lucía con un «Ya».» → «y le había contestado a Lucía con un «Ya».»
+- AJUSTA (por qué no puede relevarlo Pedro): «—Las piedras las tiene él, porque las ve él —dijo—. Si saca la mano, les caen encima a esos.» → «—Las piedras las tiene él, y algunas las ve solo él —dijo—. Si saca la mano, les caen encima a los que cargan.»
+- AJUSTA (lo que ve Pedro y lo que deduce): «Funes y sus seis habían cruzado por el bosque antes del derrumbe y estaban en el borde, con las armas colgadas.» → «En el borde estaban Funes y sus seis, con las armas colgadas. Habrían cruzado por el bosque antes del derrumbe.»
+- AJUSTA (el último qué): «—Salió el último, Tomás» → «—Salió el último ausente, Tomás».
+- AJUSTA (sujeto de *vio*): «Vio la manta tapada junto al fuego,» → «Facundo vio la manta tapada junto al fuego,».
+- AJUSTA (antecedente de *él*): «En 1984, al dejar la guardia del galpón, él había firmado «sin novedad».» → «En 1984, al dejar la guardia del galpón de buzos, Pedro había firmado «sin novedad».» Parte del arreglo no se aplicó: el sujeto de la oración siguiente («Pedro empezó por la hora.») se deja, porque el ledger la cita como pago de P-039.
+
+AJUSTA salteados: ninguno entero (ver el último, aplicado a medias).

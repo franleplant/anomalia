@@ -62,3 +62,20 @@ Base: `capitulos/cap-30.md` (copiada como v37). Palabras: 3188 → 3093.
 
 13. **El cierre, sin dos «lo» (C-7). NO APLICADO.**
     - Motivo: «Si no se puede, lo cerramos con lo que haya adentro» figura en la tabla de textos que se repiten iguales de `biblia/hoja-de-estilo.md` (réplica de Olaciregui, citada por Pedro en cap-34), y `capitulos/cap-34.md` la cita «con las mismas palabras»: «Si no se puede, lo cerramos con lo que haya adentro». Cambiarla acá rompe esa repetición literal, que el plan no vio. Si se quiere el cambio, hay que cambiar a la vez cap-34 y la hoja de estilo. El cierre queda como estaba.
+
+## Arreglos de verificación
+
+Sobre `informes/refinado/verifica-cap-30.md` (1 BLOQUEANTE, 3 AJUSTA). Las anclas de P-049, P-074, P-088, P-092, P-105 y P-516 quedan literales.
+
+1. **Nadia llama desde Córdoba (BLOQUEANTE).**
+   - Antes: «Nadia me llamó desde el retén. Ismael quiere hablar conmigo. Le dije que mañana.»
+   - Después: «Nadia me llamó desde Córdoba. Ismael, en el retén, quiere hablar conmigo. Le dije que mañana.»
+2. **La vuelta a la ruta (AJUSTA 1).**
+   - Antes: «Pedro dejó el portón y siguió por la ruta hasta lo del vecino, del lado de Tomás, enfrente de la ladera.»
+   - Después: «Pedro volvió a la ruta y siguió hasta lo del vecino, en la orilla del muelle de Tomás, enfrente de la ladera.»
+3. **El ancla presentada (AJUSTA 2).**
+   - Antes: «…colgada del ancla, y se movía.»
+   - Después: «…sujeta por un ancla, y se movía.»
+
+No aplicados:
+- AJUSTA 3 («Si no se puede, lo cerramos con lo que haya adentro»): es cita fija de la hoja de estilo (réplica de Olaciregui que Pedro retoma en cap-34); cambiarla rompe el eco. El «lo» se lee por la orden de clausura que el capítulo ya puso en escena.

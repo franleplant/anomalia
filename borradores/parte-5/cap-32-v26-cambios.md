@@ -41,3 +41,17 @@ Palabras: 3587 → 3551.
 - «Con la barcaza al garete, Olaciregui ya no llegaba a hundir el casco bajo sus boyas.» → «Con la barcaza girada sobre la amarra de proa, Olaciregui ya no llegaba a hundir el casco bajo sus boyas.» Queda «La popa de la barcaza, sin el cable que la apretaba contra la playa, se fue con el viento.»
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+
+Fuente: `informes/refinado/verifica-cap-32.md` (modo 3, 2026-12-05). Anclas del ledger intactas (la de P-516 está en cap-30; el pago conserva «se fue con el viento» y «La rampa saltó de la piedra»).
+
+- BLOQUEANTE (mecánica del corte): «La popa de la barcaza, sin el cable que la apretaba contra la playa, se fue con el viento. La rampa saltó de la piedra.» → «Sin la tensión del cable, el casco quedó suelto sobre la rampa, y ya nada tiraba de la barcaza hacia la playa. La popa se fue con el viento, colgada del ancla, y la barcaza giró, todavía fondeada. La rampa saltó de la piedra, su único apoyo.» El cable deja de ser la amarra de la barcaza; la barcaza sigue fondeada y gira con el viento.
+- AJUSTA (hora de la señal): «antes de las velas, se van» → «antes de las velas de las diez menos cuarto, se van».
+- AJUSTA (quién lleva las armas y quién manda de vuelta): «—Si Funes se cruza con la gente en la senda, con fierros, los vuelven a todos al retén» → «—Si los armados de Funes se cruzan con la gente en la senda, los gendarmes mandan a todos de vuelta al retén».
+- AJUSTA (*quedaran / quedaron*): «Las mantas que sobraban, para los que quedaran idos, quedaron atadas al borde del bosque.» → «Al borde del bosque dejaron atado un fardo de mantas para los que se fueran.»
+- AJUSTA (Pedro de espaldas a la rampa): «y los de la chapa se tiraron de la rampa a la playa.» → «y Pedro vio caer a las piedras, a sus costados, a los que estaban sentados en la chapa.»
+
+AJUSTA salteados: ninguno.
+
+Para continuidad: P-516 cita como pago la oración vieja del corte; el pago nuevo repite «se fue con el viento» y «La rampa saltó de la piedra».

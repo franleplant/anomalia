@@ -34,3 +34,26 @@ Plan: `informes/refinado/plan-parte-4.md`, `## cap-24`. Notas de Fran del 2026-1
    - P-149 (oración anterior) literal.
 
 Ítems no aplicados: ninguno.
+
+## Arreglos de verificación
+
+Sobre `informes/refinado/verifica-cap-24.md` (0 BLOQUEANTE, 5 AJUSTA) y el BLOQUEANTE de `verifica-cap-25.md` que se arregla en este capítulo. Ninguna oración tocada es ancla; las anclas de P-018 siguen literales.
+
+1. **El viaje del sábado (AJUSTA 1).**
+   - Antes: «El domingo a la mañana Pedro llegó a Los Tilos con el pasaje de vuelta a Bariloche para la tarde.»
+   - Después: «Pedro voló a Mar del Plata el sábado, y el domingo a la mañana llegó a Los Tilos con el pasaje de vuelta a Bariloche para la tarde.»
+2. **Qué ve Rosa antes de cambiar el plazo (AJUSTA 2).**
+   - Antes: «Miró la navaja abierta, el libro sobre las rodillas de él y la mano del viejo, quieta en el borde.»
+   - Después: «Miró la navaja abierta, el libro sobre las rodillas de él y la mano del viejo, quieta en el borde. Después le miró la cara: respiraba parejo.»
+3. **De quién era director y qué caja (AJUSTA 3).** En cap-23 Lucía dice «Mi director», no «director de tesis»; se sigue esa forma.
+   - Antes: «Lucía dijo un apellido, el del director que se había llevado la caja, y él no lo juntó con nada suyo.»
+   - Después: «Lucía dijo un apellido, el de su director, el que se había llevado la caja H-41, y él no lo juntó con el sobre de 1997.»
+4. **Las hojas no se apoyan antes de hablar (AJUSTA 4 y BLOQUEANTE de verifica-cap-25).**
+   - Antes: «Antes de poner las hojas en la mesa iba a decirle lo del sobre…»
+   - Después: «Antes de darle las hojas iba a decirle lo del sobre…»
+5. **La traducción de cap-05 (AJUSTA 5).**
+   - Antes: «Pedro no sabía alemán, pero esas dos palabras las conocía.»
+   - Después: «Pedro no sabía alemán, pero esas dos palabras las conocía: en abril Lucía se las había traducido como una orden de no mirar.»
+   - El alemán de la última línea queda igual.
+
+No aplicados: ninguno.
