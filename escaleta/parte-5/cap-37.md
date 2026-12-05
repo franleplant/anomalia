@@ -175,7 +175,7 @@ La Chola y el vecino («Ella también, desde el miércoles.»); Susana: «En el 
 - **Ismael y Dekker** (cap-34): Dekker sin el cuaderno en la cadena.
 
 ## Exposición
-1. **NECESARIO:** por qué hace falta la cadena: sola, setenta y siete días, y la mata; con ciento ochenta, unos once días ella y de seis a diez horas los demás. Vía: conflicto (la cuenta contra Nadia, escrita en el dorso de la resolución).
+1. **NECESARIO:** por qué hace falta la cadena: sola, semanas, y la mata (dormido, más, sin medida); con ciento ochenta, días ella (más de una semana si sigue dormido) y horas los demás. Órdenes de magnitud: lo que sostiene la decisión es el trato de Nadia (una noche; a la mañana, hospital con sonda, lo que dure). Vuelta 6 del refinado, `informes/refinado/plan-v7.md`. Vía: conflicto (la cuenta contra Nadia, escrita en el dorso de la resolución).
 2. **NECESARIO:** la jueza prohíbe la sesión y fija audiencia por el pedido de Estados Unidos. Vía: documento en fragmentos (Nadia lee «No ha lugar» y una sola línea citada).
 3. **NECESARIO:** la caída de las dos y catorce fue local; el 30 de junio fue la tormenta. Vía: hallazgo (la nota técnica en tres hojas, en estilo indirecto).
 - TEXTURA: Caroline en el Senado; Samoré; la olla en la vereda; las cámaras.

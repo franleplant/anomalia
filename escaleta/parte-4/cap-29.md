@@ -96,7 +96,7 @@ Progreso y siembras sin ID:
 
 ## Promesas que paga
 - **P-132** (el último aviso de MARINO; epígrafe de cap-07; pago parcial en cap-22; deriva de cap-26 v6, A-6: cap-26 no lo lee): en la mesa de la cocina, con la planilla, Lucía tiene las carbónicas que se llevó de H-41 (cap-26). Lee la última, la de diciembre del 52, la única que en el ahumadero nadie leyó: MARINO avisa que el personaje murió y que no va a haber nada que enterrar. Ella vio en la galería a Vogel muerto al pie del banco y a Brandt sentado contra la madera (cap-22). La deja arriba de la pila, sin anotarla. Una línea, sin explicación (beat 2 o 3). Eco de la siembra: «nada que enterrar».
-- **P-515** (de cap-22 y cap-23) El error de la galería: el renglón «¿÷10? ¿menos despierto?» se cierra con «no es el lugar, es el uso»: ÷4, cinco horas (beat 2). Eco de la siembra: «2 h / 5 h», en la misma planilla.
+- **P-515** (de cap-22 y cap-23) El error de la galería: el renglón «¿÷10? ¿menos despierto?» se cierra con «no es el lugar, es el uso»: tacha el diez sin poner otro número; el único dato son las cinco horas de una sola mano (beat 2; vuelta 6 del refinado, `informes/refinado/plan-v7.md`). Eco de la siembra: «2 h / 5 h», en la misma planilla.
 - **P-058** (los cuadernos robados de Raúl), en su destino: vuelven a la mesa de Raúl en el garaje.
 - **P-510** (de cap-12, alfa) Susana estaba en la casa cuando Ibarra entró al garaje y la apartó de la puerta por la muñeca: se paga en el patio (no lo cruza sola de noche), en la cerradura de dos vueltas y en la mano en la muñeca, sin una palabra. Eco de la siembra: la muñeca, que en cap-12 dijo por teléfono («Me agarró de acá.»).
 
