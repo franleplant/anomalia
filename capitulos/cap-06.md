@@ -4,7 +4,7 @@ Tomás Yáñez bajó la loza buena del aparador y lavó dos tazas que estaban li
 
 Setenta y tres veces, el primer domingo de mayo, un oficial había bajado por la huella a tomar el té en esa mesa, y ninguna vez había faltado. La loza la había traído su madre de Puerto Montt. Tomás no la sacaba para nadie más.
 
-A media mañana el vecino tocó la bocina en el guardaganado y lo llevó al pueblo. En El Cruce todo estaba a media persiana, menos la panadería. Adentro había dos señoras antes que él y una tele prendida arriba de la heladera de las tortas, con el volumen bajo.
+A media mañana el vecino lo llevó al pueblo. En la panadería de El Cruce había dos señoras antes que él y una tele prendida, con el volumen bajo.
 
 Por el vidrio de la puerta, Tomás vio entrar a la calle vacía una *pick-up* gris plomo, más nueva que cualquiera del pueblo. El que manejaba la metió de culata contra el cordón de una sola vez, sin corregir. Su padre atracaba la lancha así. En tierra, Tomás no se lo había visto hacer a nadie.
 
@@ -42,9 +42,9 @@ Se sentó en su silla. La Chola le subió a la falda y se acomodó con el peso d
 
 —Ya viene —le dijo a la gata—. Es puntual, usted lo conoce.
 
-La Chola no abrió los ojos. El guardaganado sonaba con cualquier auto que bajara por la huella, y sonó una vez en toda la tarde. Tomás se levantó tan de golpe que la gata cayó parada. Era el vecino, que volvía a lo suyo con el bote enganchado atrás. Le levantó la mano por la ventanilla y siguió de largo.
+La Chola no abrió los ojos. Los caños del guardaganado de la entrada sonaron una vez en toda la tarde, al paso de un auto, y Tomás se levantó tan de golpe que la gata cayó parada. Era el vecino. Pasó de largo con el bote enganchado atrás.
 
-No golpeó nadie más. Tomás fue a la ventana. Desde ahí se veía el camino hasta la curva de los coihues y, abajo, el agua del Brazo, quieta. Un hombre que venía a preguntar si uno se acordaba no dejaba de venir porque sí.
+Tomás fue a la ventana. Desde ahí se veía el camino hasta la curva de los coihues y, abajo, el agua del Brazo, quieta. Un hombre que venía a preguntar si uno se acordaba no dejaba de venir porque sí.
 
 La vista se le fue a la ladera de enfrente, a la parte de abajo, donde la tierra se había cerrado.
 
@@ -60,7 +60,7 @@ Le pegó a la mesa con la palma. La taza del visitante se volcó, rodó media vu
 
 —¡Esa no es tuya!
 
-La Chola saltó, cruzó la cocina pegada al piso y se metió debajo de la estufa. Tomás agarró la taza antes de que se cayera. El plato se había abierto en dos, en diagonal, por el medio de una espiga. Juntó los pedazos y apoyó la taza encima. La loza tintineó contra la loza hasta que la soltó.
+La Chola saltó y se metió debajo de la estufa. Tomás agarró la taza antes de que se cayera. El plato se había abierto en dos, por el medio de una espiga. Juntó los pedazos y apoyó la taza encima. La loza tintineó contra la loza hasta que la soltó.
 
 Desde abajo de la estufa, la gata lo miraba con los ojos redondos. Tomás se agachó, agarrado de la silla, hasta donde le daban las rodillas.
 
@@ -70,11 +70,11 @@ Sacó una masa del plato, de las que el té no había mojado, y se la puso delan
 
 —Tiene razón. Son de ayer.
 
-Se levantó en dos tiempos. El reloj de la cocina, colgado de su clavo al lado de la alacena, marcaba una hora que a él no le había pasado. Tomás lo descolgó, le corrió la aguja para atrás hasta donde sentía la tarde, sin mirar el número, y lo volvió a colgar.
+Se levantó en dos tiempos. El reloj de la cocina marcaba una hora que a él no le había pasado. Tomás le corrió la aguja para atrás hasta donde sentía la tarde, sin mirar el número.
 
 Secó el mantel. Enderezó la silla del visitante, que nadie había tocado.
 
-En mayo de 1996, el visitante había venido con un chofer, un muchacho de uniforme que no se bajó del auto y lo estuvo mirando por el parabrisas todo lo que duró el té. Esa vez, como todas, al irse le había preguntado lo mismo, «¿Se acuerda de algo, don Tomás?», y Tomás le había preguntado a su vez si no quería llevarse unas masas para el viaje.
+En mayo de 1996, el visitante había venido con un chofer, un muchacho de uniforme que no se bajó del auto y lo estuvo mirando por el parabrisas todo lo que duró el té. Al irse, el visitante le había preguntado lo de siempre, «¿Se acuerda de algo, don Tomás?», y Tomás le había ofrecido unas masas para el viaje.
 
 Mientras el visitante viniera, Tomás sabía en qué estaban. Le preguntaban, y él no se acordaba de nada, y el año pasaba.
 
@@ -110,9 +110,9 @@ Entró. El de allá no había venido a preguntarle si se acordaba.
 
 Cerró la cortina. La luz de la cocina la dejó prendida.
 
-Se sentó de espaldas a la ventana, entre las dos tazas frías. Del aparador sacó papel de carta y la lapicera de pistón, y la cargó. La Chola salió de abajo de la estufa y se le echó en los pies.
+Se sentó de espaldas a la ventana, entre las dos tazas frías, con papel de carta y la lapicera de pistón. La Chola salió de abajo de la estufa y se le echó en los pies.
 
-La primera hoja empezó por su padre, y en el segundo renglón ya estaba en la lancha. La hizo un bollo y la tiró a la estufa. La segunda empezó con «Señora» y no pasó de ahí, porque no sabía cómo se llamaba la física de la tele ni cómo se le escribía a una física. También fue a la estufa.
+La primera hoja empezó por su padre, y en el segundo renglón ya estaba en la lancha. La segunda empezó con «Señora» y no pasó de ahí, porque no sabía cómo se llamaba la física de la tele ni cómo se le escribía a una física. Las dos fueron a la estufa.
 
 En la tercera puso arriba la fecha, con la letra inclinada de la escuela del pueblo. Abajo escribió:
 

@@ -1,0 +1,9 @@
+- AJUSTA · «Era joven, y Pedro le leyó el grado nuevo en el uniforme antes que la cara.» · El recorte hace que se lea *la cara* como segundo objeto de *leyó*. · Escribir *Pedro le vio primero la insignia nueva y después la cara. Era joven.*
+- AJUSTA · «Le sacó tres fotos con el teléfono y la leyó en voz alta, mirándolo a él.» · La frase anterior presenta la caja y la tira de papel. Al juntar las dos acciones queda impreciso qué fotografió Lucía y qué leyó. · Escribir *Fotografió la faja tres veces con el teléfono y leyó en voz alta lo que decía, mirándolo a él.*
+- BLOQUEANTE · «Les apuntó el termómetro de pistola: la astilla estaba más caliente que la sala, y la lámina, como la sala.» · Al salir las palabras de Lucía, la narración desde Pedro da la comparación con la temperatura de la sala sin mostrar cómo la conoce. · Antes de cargar las muestras, hacer que Lucía diga que la astilla está más caliente que la sala y la lámina está a temperatura ambiente.
+- AJUSTA · «Lucía escribió algo en el cuaderno.» · El recorte quita el momento en que Lucía se sienta frente a la mesa. Después de tocar la astilla queda inmóvil y el gendarme la encuentra sentada frente a la pantalla. · Hacer que se siente antes de escribir en el cuaderno.
+- AJUSTA · «Una enfermera le anota todo lo que dice, y ese nombre está.» · Al salir *en un cuaderno*, *está* pierde su referencia. Es el cuaderno de Rosa que Pedro leyó en cap-02 y que Lucía consulta en cap-11. · Recuperar *en un cuaderno*.
+- AJUSTA · «En la barrera, un camión de la Armada daba la vuelta, con barro de ruta hasta las puertas.» · Tras el corte de la maniobra frente a la garita, el camión pasa de estar dando la vuelta a arrancar hacia la Bustillo. Falta la pausa en la que Pedro ve al acompañante de cerca. · Agregar *Paró frente a la garita* antes de describir al acompañante.
+
+BLOQUEANTES: 1
+AJUSTA: 5

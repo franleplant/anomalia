@@ -26,13 +26,13 @@ Pedro estaba en el medio de la calle con la mano levantada. Un auto le tocó boc
 
 En el hotel había dado el documento y nada más. Lo habían encontrado igual. Quedaba el teléfono. Lo sacó para apagarlo y lo tuvo un momento en la palma, bajo la lluvia. Para seguir un teléfono hacía falta un juez. Y a ese número lo llamaban de Los Tilos si pasaba algo con su padre. Lo dejó prendido.
 
-Volvió a entrar. Desde el viernes 24 había salido cada tarde por la Bustillo a mirar la barrera del Centro desde la banquina de enfrente. El domingo anterior, por mirarla, había faltado a Los Tilos, y así supo que los domingos un solo gendarme hacía la barrera y la ronda. En el mostrador, el conserje levantó la vista del diario.
+Volvió a entrar. Desde el viernes 24 miraba cada tarde la barrera del Centro desde la banquina de enfrente. El domingo anterior había faltado a Los Tilos para mirarla, y así supo que los domingos un solo gendarme hacía la barrera y la ronda. En el mostrador, el conserje levantó la vista del diario.
 
 —¿Alguien preguntó por mí? —dijo Pedro.
 
 —Nadie, señor Freire. ¿Espera a alguien?
 
-—A un sobrino. El hijo de mi hermana, que estudia acá y no tiene auto. Si viene, que me espere en el comedor.
+—A un sobrino, que estudia acá. Si viene, que me espere en el comedor.
 
 Subió a la pieza con la campera mojada y no se la sacó. A la hora de la merienda llamó a Los Tilos y pidió por Rosa.
 
@@ -46,11 +46,7 @@ Pedro le pidió a la cocina del hotel un termo de café.
 
 * * *
 
-Llegaron a la barrera con la última luz. El gendarme salió de la garita con una tabla y una planilla, y se agachó a la ventanilla de Lucía. Era joven, y el grado se le notaba nuevo. Pedro se lo leyó en el uniforme antes que la cara.
-
-—¿Visita?
-
-—Viene conmigo —dijo Lucía.
+Llegaron a la barrera con la última luz. El gendarme se agachó a la ventanilla de Lucía con una planilla. Pedro le vio primero la insignia nueva y después la cara. Era joven.
 
 —¿Motivo?
 
@@ -102,19 +98,13 @@ La ronda pasó tarde, con linterna. La luz rebotó en el vidrio de una puerta y 
 
 —Ahora —dijo Lucía.
 
-La sala tenía una sola puerta y ninguna ventana. Pedro lo vio antes que el equipo: un mal fondeadero, con una sola boca y el pasillo largo detrás. El equipo ocupaba media sala y zumbaba agudo, parejo. Al lado, sobre una mesa de metal, una bomba más chica hacía temblar todo lo que se apoyaba en ella.
+La sala tenía una sola puerta y ninguna ventana. Pedro lo vio antes que el equipo: un mal fondeadero, con una sola boca y el pasillo largo detrás. Al lado del equipo, una bomba chica hacía temblar la mesa de metal. Pedro apoyó el termo en la esquina, se sirvió café en la tapa, y el café tembló con la bomba.
 
-Lucía se sentó frente a esa mesa. A su izquierda había un frasco del tamaño de una olla, de paredes gruesas y tapa de vidrio. Pedro estaba de pie entre la mesa y la puerta. Apoyó el termo en la esquina de la mesa, se sirvió café en la tapa, y el café tembló con la bomba.
+Lucía sacó de un frasco de vidrio una caja chica de plástico, cruzada por una tira de papel engomado con un sello y una firma. Fotografió la tira tres veces con el teléfono y leyó en voz alta lo que decía, mirándolo a él.
 
-Ella abrió el frasco y sacó una caja chica de plástico. Por encima la cruzaba una tira de papel engomado, con un sello y una firma atravesada. Le sacó tres fotos con el teléfono. La leyó en voz alta, mirándolo a él.
+—Faja 0031. Puesta el 30 de abril, con acta. Hoy es el 3 de mayo. Acuérdese de la fecha. Se la van a preguntar.
 
-—Faja 0031. Puesta el 30 de abril, con acta. Hoy es el 3 de mayo.
-
-—Lo oí.
-
-—Acuérdese de la fecha. Se la van a preguntar.
-
-Sacó un bisturí de un cajón y lo sostuvo arriba de la faja. Pedro la vio quedarse así y no le dijo nada. Ella cortó de un solo tajo, al lado del sello. Tecleó en la computadora del equipo.
+Sacó un bisturí y lo sostuvo arriba de la faja. Pedro la vio quedarse así y no le dijo nada. Ella cortó de un solo tajo, al lado del sello. Tecleó en la computadora del equipo.
 
 —Mi usuario —dijo—. Queda en el registro, con la hora.
 
@@ -122,15 +112,15 @@ Sacó un bisturí de un cajón y lo sostuvo arriba de la faja. Pedro la vio qued
 
 —Mañana alguien va a saber que fui yo. Prefiero que lo sepa por el registro y no por usted.
 
-Se puso los guantes. Pedro sacó el pañuelo del bolsillo de la campera y lo abrió sobre la mesa sin tocar lo que había dentro. Lucía levantó la astilla con una pinza y la puso en una placa de metal con huecos. Al lado puso una lámina clara, del tamaño de una uña, que sacó de la caja. Apuntó el termómetro de pistola a la astilla.
+Se puso los guantes. Pedro sacó el pañuelo y lo abrió sobre la mesa sin tocar lo que había dentro. Lucía levantó la astilla con una pinza y la puso al lado de una lámina clara que sacó de la caja.
 
-—19,6. —Apuntó a la lámina—. 16,1. Lo mismo que la sala. —Metió la placa en el equipo por una puerta chica y cerró—. Lo primero que va a salir es la mano de su padre. Sal, grasa. Hay que limpiarla antes de medir.
+Les apuntó el termómetro de pistola. —La astilla está más caliente que la sala. La lámina, a temperatura ambiente. —Metió las dos en el equipo—. Lo primero que va a salir es la mano de su padre. Sal, grasa. Hay que limpiarla antes de medir.
 
 —Era de él.
 
 —Sigue siendo. Le saco la grasa, nomás.
 
-Pedro esperó con ella lo que dura un relevo. Aparecieron curvas en la pantalla. Lucía se acercó tanto que la luz le marcaba los pómulos. Escribió algo en el cuaderno. La lapicera temblaba sobre la hoja con la mesa.
+Pedro esperó con ella lo que dura un relevo. Aparecieron curvas en la pantalla. Lucía se sentó frente a ella y escribió algo en el cuaderno. La lapicera temblaba sobre la hoja con la mesa.
 
 —0,731 —dijo, bajo. Tocó el teclado y la imagen cambió de piedra—. 0,731.
 
@@ -138,11 +128,11 @@ Pedro esperó con ella lo que dura un relevo. Aparecieron curvas en la pantalla.
 
 —La de su padre y la de la caja del mío. Una proporción entre los dos isótopos del iridio que no da ninguna roca de la Tierra. Y la astilla no la corté yo.
 
-Anotó en el margen y buscó una foto en el teléfono. Pedro vio una hoja escrita a máquina, vieja, con números de asiento a la izquierda.
+Buscó una foto en el teléfono. Pedro vio una hoja vieja escrita a máquina, con números de asiento a la izquierda.
 
 —En el 53 alguien la tocó y anotó que estaba tibia, nada más —dijo ella—. Quiero saber qué pasa cuando la tiene en la mano alguien que mide.
 
-Abrió el equipo y sacó la placa. Con la pinza levantó la astilla y la dejó sobre el pañuelo, al lado del termo. Se sacó el guante de la mano derecha.
+Abrió el equipo, dejó la astilla sobre el pañuelo y se sacó el guante de la mano derecha.
 
 —¿Qué hace?
 
@@ -216,19 +206,19 @@ Pedro cerró la puerta detrás de él y volvió a la pared. Lucía parpadeó. Sa
 
 —No la pude despertar.
 
-Ella escribió debajo de la hora. Pedro alcanzó a leer la letra chica de ella: «al tacto: tibia». Lucía apoyó la punta de la pinza en la lámina de la caja.
+Ella escribió debajo de la hora. Pedro alcanzó a leer: «al tacto: tibia». Lucía apoyó la punta de la pinza en la lámina de la caja.
 
 —En el 53 esta piedra se llamaba H-9 y estaba tibia. Ahora no.
 
-—¿Y usted adónde se fue? —Pedro no le preguntó qué era H-9. Prendió la lámpara.
+Pedro prendió la lámpara. —¿Y usted adónde se fue?
 
-Lucía tardó. Tenía la mano derecha abierta sobre el cuaderno.
+Lucía tardó.
 
 —Había una chica pelada. Decía nombres. Ana Levín, Breslau.
 
-Pedro tenía la tapa del termo en la mano. Ese nombre lo había leído de pie en el pasillo de Los Tilos, en la tinta verde de Rosa.
+Ese nombre Pedro lo había leído en el pasillo de Los Tilos, en la tinta verde de Rosa.
 
-—Mi padre lo dice de noche, en la residencia —dijo Pedro, y ella apartó la mano del cuaderno—. Una enfermera le anota en un cuaderno todo lo que dice, y ese nombre está.
+—Mi padre lo dice de noche, en la residencia —dijo—. Una enfermera le anota en un cuaderno todo lo que dice, y ese nombre está.
 
 —¿Así, con la ciudad?
 
@@ -238,7 +228,7 @@ Lucía lo escribió en el margen. Le devolvió la campera y la astilla envuelta 
 
 * * *
 
-El lunes a las ocho y media, sin haber dormido, Pedro estaba en la puerta de la sala con el termo vacío.
+El lunes a la mañana, sin haber dormido, Pedro estaba en la puerta de la sala con el termo vacío.
 
 —Vamos —dijo otra vez.
 
@@ -300,15 +290,13 @@ Lucía se metió el cuaderno abajo del pulóver. Detrás de ellos, el de la gere
 
 Ella se levantó. Al primer paso se le fue el cuerpo para un costado. Pedro le ofreció el brazo, y ella lo tomó. Pasaron delante del hombre del paraguas, que no les dijo nada, y salieron por el pasillo.
 
-Pedro eligió la puerta del frente. Salieron del pabellón, cruzaron el estacionamiento bajo la lluvia, a la vista de todas las ventanas, y fueron caminando hasta la garita. El gendarme de la mañana era otro, y Pedro firmó el egreso en la planilla de la noche.
+Pedro eligió la puerta del frente y cruzaron el estacionamiento bajo la lluvia, a la vista de todas las ventanas, hasta la garita. El gendarme de la mañana era otro, y Pedro firmó el egreso en la planilla de la noche.
 
 —No se llevan nada —le dijo el gendarme a Lucía.
 
 —Hoy.
 
-En la barrera, un camión de la Armada daba la vuelta. Venía con barro de ruta hasta las puertas. Atrás llevaba la lona suelta, y la lona golpeaba contra los parantes de una caja vacía.
-
-El camión terminó la maniobra frente a la garita. En la cabina, del lado del acompañante, iba un hombre que no se había sacado los guantes de cuero. Tenía el pelo gris cortado al ras, y un papel doblado en la falda. Pedro conocía un remito a cualquier distancia.
+En la barrera, un camión de la Armada daba la vuelta, con barro de ruta hasta las puertas. Paró frente a la garita. La lona suelta golpeaba contra los parantes de una caja vacía. En la cabina, del lado del acompañante, iba un hombre que no se había sacado los guantes de cuero. Tenía el pelo gris cortado al ras, y un papel doblado en la falda. Pedro conocía un remito a cualquier distancia.
 
 —El del acompañante —le dijo a Lucía, bajo—. Es el de los guantes. El que me dijo capitán.
 
