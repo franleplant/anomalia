@@ -2,11 +2,16 @@
 
 Generado por `herramientas/libro.py siembras`. Una siembra perdida es bloqueante: el escritor la restaura como corrección.
 
-- Promesas: 231 · siembras perdidas: 0 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 2
+- Promesas: 231 · siembras perdidas: 6 · sin ancla (con texto ya escrito): 0 · sin texto todavía: 2
 
 ## Perdidas
 
-Ninguna.
+- P-001: «Dividió el espesor de las capas de 191 por el de las de 193. Le dio 0,731.» no está en cap-01
+- P-140: «El comprador le dejó la llave hasta la escritura y le pidió el frente para el ca» no está en cap-02, cap-04
+- P-147: «La de *La Sonda* es su hija.» no está en cap-03, cap-07, cap-07
+- P-149: «¿Lo de los portales del jueves lo sacó ella?» no está en cap-05, cap-24, cap-24, cap-07, cap-07
+- P-174: «Era la cifra más baja de la planilla y la única lejos del mar.» no está en cap-12, cap-17
+- P-507: «Las fotos de las hojas. Todas. No subí ninguna.» no está en cap-13
 
 ## Sin ancla
 

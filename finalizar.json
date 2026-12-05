@@ -878,8 +878,163 @@
    "recompilar",
    "relectura"
   ],
-  "criticas": "en curso: informes/refinado/critica-ID.md (Codex sol, consigna-critica.md) + informes/refinado/libro-entero.md",
-  "plan": "pendiente: informes/plan-refinado.md (arquitecto)",
-  "aplicar": {}
+  "criticas": "hecho",
+  "plan": "hecho: informes/refinado/plan-parte-{1..5}.md",
+  "aplicar": {
+   "cap-00": {
+    "v": 45,
+    "paso": "cerrado"
+   },
+   "cap-01": {
+    "v": 37,
+    "paso": "cerrado"
+   },
+   "cap-02": {
+    "v": 51,
+    "paso": "cerrado"
+   },
+   "cap-03": {
+    "v": 32,
+    "paso": "cerrado"
+   },
+   "cap-04": {
+    "v": 44,
+    "paso": "cerrado"
+   },
+   "cap-05": {
+    "v": 40,
+    "paso": "cerrado"
+   },
+   "cap-06": {
+    "v": 27,
+    "paso": "cerrado"
+   },
+   "cap-07": {
+    "v": 38,
+    "paso": "cerrado"
+   },
+   "cap-08": {
+    "v": 24,
+    "paso": "cerrado"
+   },
+   "cap-09": {
+    "v": 23,
+    "paso": "cerrado"
+   },
+   "cap-10": {
+    "v": 18,
+    "paso": "cerrado"
+   },
+   "cap-11": {
+    "v": 31,
+    "paso": "cerrado"
+   },
+   "cap-12": {
+    "v": 31,
+    "paso": "cerrado"
+   },
+   "cap-13": {
+    "v": 29,
+    "paso": "cerrado"
+   },
+   "cap-14": {
+    "v": 22,
+    "paso": "cerrado"
+   },
+   "cap-15": {
+    "v": 19,
+    "paso": "cerrado"
+   },
+   "cap-16": {
+    "v": 23,
+    "paso": "cerrado"
+   },
+   "cap-17": {
+    "v": 31,
+    "paso": "cerrado"
+   },
+   "cap-18": {
+    "v": 22,
+    "paso": "cerrado"
+   },
+   "cap-19": {
+    "v": 34,
+    "paso": "cerrado"
+   },
+   "cap-20": {
+    "v": 22,
+    "paso": "cerrado"
+   },
+   "cap-21": {
+    "v": 27,
+    "paso": "cerrado"
+   },
+   "cap-22": {
+    "v": 38,
+    "paso": "cerrado"
+   },
+   "cap-23": {
+    "v": 26,
+    "paso": "cerrado"
+   },
+   "cap-24": {
+    "v": 35,
+    "paso": "cerrado"
+   },
+   "cap-25": {
+    "v": 30,
+    "paso": "cerrado"
+   },
+   "cap-26": {
+    "v": 40,
+    "paso": "cerrado"
+   },
+   "cap-27": {
+    "v": 39,
+    "paso": "cerrado"
+   },
+   "cap-28": {
+    "v": 41,
+    "paso": "cerrado"
+   },
+   "cap-29": {
+    "v": 43,
+    "paso": "cerrado"
+   },
+   "cap-30": {
+    "v": 37,
+    "paso": "cerrado"
+   },
+   "cap-31": {
+    "v": 43,
+    "paso": "cerrado"
+   },
+   "cap-32": {
+    "v": 26,
+    "paso": "cerrado"
+   },
+   "cap-33": {
+    "v": 39,
+    "paso": "cerrado"
+   },
+   "cap-34": {
+    "v": 30,
+    "paso": "cerrado"
+   },
+   "cap-37": {
+    "v": 43,
+    "paso": "cerrado"
+   },
+   "cap-38": {
+    "v": 37,
+    "paso": "cerrado"
+   },
+   "cap-99": {
+    "v": 30,
+    "paso": "cerrado"
+   }
+  },
+  "continuidad": "pendiente: ledger (P-001,P-140,P-147,P-149,P-174,P-507 + progresos), glosario, hoja de estilo, resúmenes",
+  "vuelta2_fluidez": "pendiente"
  }
 }
