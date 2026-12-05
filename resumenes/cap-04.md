@@ -1,8 +1,8 @@
 # cap-04 — Disculpe, capitán
 
-Texto cerrado en `capitulos/cap-04.md` (v48). Punto de vista de Pedro.
+Texto cerrado en `capitulos/cap-04.md` (v49). Punto de vista de Pedro.
 
-El lunes 20 de abril, Pedro entra al café de los suboficiales. Ya cambió el cilindro del patio: el intruso entró con llave y tenían una Pedro, Malena y Los Tilos, que guarda la de Javier. Basualdo le dice en la vereda que el hombre es de Informaciones, donde Pedro sirvió. Pedro firma el boleto por la casa del abuelo, por el valor del terreno y afirma ante el escribano que Javier está en condiciones.
+El lunes 20 de abril, Pedro entra al café de los suboficiales. Ya cambió el cilindro del patio: el intruso entró con llave y tenían una Pedro, Malena y Los Tilos, que guarda la de Javier. Basualdo le dice en la vereda que el hombre es de Informaciones, donde Pedro sirvió. Pedro firma el boleto por la casa del abuelo, tras la rebaja del comprador, y afirma ante el escribano que Javier está en condiciones de entender la venta.
 
 En el Centro Naval, Olaciregui se entera de que Rosa anota lo que Javier dice de noche, incluso en alemán. Pedro descubre que Malena le contó al padrino la pelea y la venta. Suma al padrino a quienes sabían de la venta y dice que Javier guardaba diarios. Olaciregui esquiva la pregunta por Zubiría, ofrece pagar Los Tilos y deshacer el boleto. Pedro se niega: si se echa atrás, devuelve la seña doblada. Olaciregui le pide que guarde el cuaderno.
 

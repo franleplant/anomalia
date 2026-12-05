@@ -1,6 +1,6 @@
 # cap-28 — Boca arriba
 
-**POV.** Pedro Freire. 11–13 de julio de 2026. Mar del Plata y juzgado federal con jurisdicción sobre el Brazo. V44.
+**POV.** Pedro Freire. 11–13 de julio de 2026. Mar del Plata y juzgado federal con jurisdicción sobre el Brazo. V45.
 
 ## Qué pasa
 
@@ -8,7 +8,7 @@ El sábado, Pedro prende el teléfono en la banquina y oye a Tomás atribuir la 
 
 El domingo, Pedro le lee a Javier la traducción de lo que Dalldorf escribió en el bote antes de bajar. La tele difunde el testimonio y la negativa de la Armada. Javier dice que estaba de guardia y miró pese a la orden del alemán. Rosa registra la frase y Medina la oye desde el umbral. Medina anuncia la caravana de Córdoba y prevé que la nota acelere el entibado. Pedro deja una nota de relevo sin firmar y le dice a Malena que siga con Anselmo y el chofer de 1996.
 
-El lunes vuelan hasta Neuquén y completan el viaje al juzgado con dos horas y media de ruta. Medina declara sin invocar el secreto militar. Pedro calla que quieren sacar el casco para que Lucía cuente lo que vio. La jueza oye en el audio dónde se entra y que los dos alemanes siguen adentro. Para la obra, dispone gendarmes y manda identificar la barcaza. Fija el reconocimiento para el jueves 23 a las diez, con aviso la víspera. Pedro declara cómo entró al archivo y entregó el sobre de 1997. Reserva dos nombres y firma tras el anuncio del envío a fiscalía.
+El lunes vuelan hasta Neuquén y completan el viaje al juzgado con dos horas y media de ruta. Medina declara con su grado, su nombre y su destino. Espera que la releven y la pasen a disponibilidad, pero denuncia la orden que taparía a dos muertos. Pedro calla que quieren sacar el casco para que Lucía cuente lo que vio. La jueza oye en el audio dónde se entra y que los dos alemanes siguen adentro. Para la obra, dispone gendarmes y manda identificar la barcaza. Fija el reconocimiento para el jueves 23 a las diez, con aviso la víspera. Pedro declara cómo entró al archivo y entregó el sobre de 1997. Reserva dos nombres y firma tras el anuncio del envío a fiscalía.
 
 **Apertura.** Acción. **Cierre.** Decisión en un gesto. «Pedro firmó despacio, con la firma derecha.»
 

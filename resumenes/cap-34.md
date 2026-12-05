@@ -2,7 +2,7 @@
 
 **Punto de vista.** Pedro, con la cuarta sección desde Lucía. Jueves 23 de julio de 2026, de madrugada al alba.
 
-Junto a la lancha, Pedro carga a un ausente y oye rodar piedras en la ladera. Recuerda que, pasada la medianoche, Nadia lo abrigó y Tomás se ofreció a vigilar la ladera. Tomás le preguntó por Javier y supo que Pedro lo visita los domingos y que su padre ignora lo de la playa.
+Junto a la lancha, Pedro carga a un ausente y oye rodar piedras en la ladera. Recuerda que, pasada la medianoche, llevó una manta a Tomás y que él se ofreció a vigilar la ladera. Tomás le preguntó por Javier y supo que Pedro lo visita los domingos y que su padre ignora lo de la playa.
 
 Pedro recuerda las tres cargas marcadas entre la boca de tierra y la cámara. Malena sostiene a un brazo de Tomás. Tras tres golpes, él le grita que mire arriba. Una piedra la alcanza antes de que pueda pedir, se interrumpe su pedido y el casco se corre. Tomás apoya la palma, detiene el casco y para con el pulgar el reloj de Anselmo. Pide quietud para el casco y las piedras que ve. Las que mira sobre la gente quedan suspendidas. Más allá de la piedra blanca cae la ladera sobre la franja vacía. Medina carga de este lado de la piedra blanca y cruza a los ausentes en lancha hasta la playa del costado. Lucía ordena llevar dos ausentes por viaje y que alguien los sostenga en la lancha. A pedido de Tomás, Pedro separa del casco la mano de Malena y la lleva a la lancha.
 

@@ -218,7 +218,7 @@ Ismael miró los dos dedos y abrió la mano. Estuvo callado el turno entero. Mal
 
 Olaciregui estaba en el agua. Había bajado de la orilla mientras Malena entraba, y nadie lo había parado. Estaba a la espalda de Ismael, con el agua a las rodillas y la mano desnuda abierta a la altura de la muñeca del otro. Miraba la chapa donde un oficial joven había apoyado la palma antes de decir «Ya está». Olaciregui le agarró la muñeca mojada, y en ese instante Ismael soltó.
 
-Dos peregrinos entraron por Ismael, le abrieron a Olaciregui los dedos uno por uno y se llevaron a Ismael en andas. Olaciregui siguió en el agua, con la mano cerrada.
+Dos peregrinos entraron por Ismael, le abrieron a Olaciregui los dedos uno por uno y se llevaron a Ismael en andas. Olaciregui siguió en el agua, ausente, con la mano cerrada.
 
 El seguro estaba ido. A pie, por abajo de la ladera, Lucía no llegaba a cruzar a los ausentes a tiempo.
 

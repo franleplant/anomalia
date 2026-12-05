@@ -4,7 +4,7 @@
 
 ## Qué pasa
 
-El sábado, Lucía lee la posdata de los relojes atrasados y se pregunta si Tomás también pierde minutos. Nadia cronometra desde que la astilla cae en el pañuelo. Un minuto de contacto le cuesta a Lucía once de ausencia y le enlentece el pulso. Había pagado 13,2 el jueves y esperaba 17,5. Nadia es la primera del Umbral en ver la astilla de Javier. Sospecha que el uso reduce el costo.
+El sábado, Lucía lee la posdata de los relojes atrasados y se pregunta si Tomás también pierde minutos. Nadia cronometra desde que la astilla cae en el pañuelo. Un minuto de contacto le cuesta a Lucía once de ausencia y le enlentece el pulso. Había pagado 13,2 el jueves y esperaba 17,5. Nadia es la primera del Umbral en ver la astilla de Javier. Lucía sospecha que el uso reduce el costo.
 
 Esa noche Lucía le muestra el cronómetro a Funes y esconde la astilla. Como foco, explica el reparto del costo, pregunta «Quién te tocó.» y suelta la piedra. Ve la mano reciente de Pedro, una cámara con dos cuerpos, su propia figura sobre la bomba de vacío y la mano firme de Raúl. Al final oye sola a una mujer cantar. Vuelve tras dos horas y media largas. Nadia anotó los regresos. Lucía dice que su padre estaba sobrio. Ismael proclama que la nave está viva. Lucía miente que Pedro tiene la astilla. En la bajada le dice a Julián que pedirlo todo hace que la piedra cobre todo.
 

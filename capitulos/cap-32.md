@@ -206,7 +206,7 @@ El viejo aflojó. En la segunda lancha, Caroline se había puesto de pie y mirab
 
 Olaciregui seguía de pie detrás de Pedro, mirando la segunda lancha. Kreimer estaba en cuclillas a su lado, con el portafolios contra el pecho.
 
-El americano tiró una tercera ráfaga, más larga, contra el tambor. El cable se cortó con un chasquido seco. El chicote saltó contra la grúa y quedó colgando, y el casco quedó suelto sobre la rampa. Sin el cable, la popa se fue con el viento, colgada del ancla, y la barcaza giró sobre la amarra de proa. La rampa saltó de la piedra, su único apoyo. La lancha del americano quedó afuera, sobre lo hondo, con el motor en marcha.
+El americano tiró una tercera ráfaga, más larga, contra el tambor. El cable se cortó con un chasquido seco. El chicote saltó contra la grúa y quedó colgando, y el casco quedó suelto sobre la rampa. El cable mantenía la barcaza encarada a la playa. Sin él, la popa se fue con el viento, colgada del ancla, y la barcaza giró sobre la amarra de proa. La rampa saltó de la piedra, su único apoyo. La lancha del americano quedó afuera, sobre lo hondo, con el motor en marcha.
 
 En el pie de la rampa un muchacho de buzo se levantó de entre las mantas para correr hacia el bosque, y quedó parado en la línea vacía, sin saber para qué lado. Pedro le gritó que se tirara. Lucía llegó antes: lo agarró de la manta y lo arrastró hacia los suyos, a las piedras.
 

@@ -50,7 +50,7 @@ Abigail levantó el teléfono del piso, ya frío. Había encontrado el nombre de
 
 —Vos también lo decís mal. Y yo sé que es el mismo.
 
-Abigail escribió en inglés, desde el Servicio Geológico de Namibia, y citó la caída del campo medida frente al Brazo a las dos y catorce del 23 de julio. Escribió que su familia podía tener relación con la mujer de la casa, y pidió hablar con la física que había sostenido la sesión.
+Abigail escribió en inglés, desde el Servicio Geológico de Namibia, y citó la caída del campo magnético medida frente al Brazo a las dos y catorce del 23 de julio. Escribió que su familia podía tener relación con la mujer de la casa, y pidió hablar con la física que había sostenido la sesión.
 
 La abuela tiró otra piedrita al patio. Abigail apretó «enviar» con el nombre en la boca y probó otra vez el segundo chasquido, con la lengua más atrás, como le había dicho su abuela.
 
@@ -58,7 +58,7 @@ La abuela tiró otra piedrita al patio. Abigail apretó «enviar» con el nombre
 
 Malena estaba en la puerta de Los Tilos, con el teléfono en la mano, la grabación apagada. Lucía venía del micro de Bariloche, con el bolso al hombro.
 
-—Le escribí a la namibia en diciembre —dijo Malena, bajo—. Que vos oíste el nombre.
+—Le contesté a la namibia en diciembre —dijo Malena, bajo—. Que vos oíste el nombre.
 
 Lucía se lo había contado en el hospital, sin el nombre. Le dio el bolso y pasó. En la sala común, ese martes 2 de marzo de 2027, las ventanas estaban abiertas al calor del fin de la temporada, y la tele estaba prendida y muda. Rosa había vuelto la silla de Javier hacia la ventana, del lado del mar, aunque desde ahí el mar no se veía, y le había puesto una camisa planchada. Tenía el cuaderno de tapa azul en el bolsillo del uniforme, con la birome verde enganchada en la tapa.
 
@@ -152,9 +152,9 @@ Rosa cerró el cuaderno. En octubre, con la edad que la embajada le daba a Vogel
 
 Malena tradujo. Abigail esperó.
 
-—La oí cantar, y el chico la llamó por el nombre. No le vi la cara. Creo que el chico que la llamaba era Vogel, el pasajero del submarino que dijo que había nacido ahí. De grande tocó el casco en Silesia, con el uniforme de las SS. Al tocarlo se acordó de ella, y el casco se lo guardó.
+—La oí cantar, y el chico la llamó por el nombre. No le vi la cara. Creo que el chico que la llamaba era Vogel. El pasajero del submarino dijo que había nacido en Lüderitzbucht. Si era él, se acordó de ella al tocar el casco en Silesia, ya de grande, con el uniforme de las SS. El casco se lo guardó.
 
-—Lo junté en octubre —le dijo Lucía a Abigail. Malena tradujo.
+—Até esos cabos en octubre —le dijo Lucía a Abigail. Malena tradujo.
 
 —*I wrote in November* —dijo Abigail.
 

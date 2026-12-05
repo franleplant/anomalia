@@ -6,7 +6,7 @@ Gastón la esperaba adentro, con la planilla de la playa en una carpeta de plás
 
 —Los tengo así desde la primera noche —dijo la jueza—. Dos se quedaron mirándolo y perdieron media hora sin enterarse. Siéntese, doctora.
 
-Cancillería le pedía prudencia: la embajada de Estados Unidos iba a pedir el casco.
+Cancillería le pedía prudencia: Gendarmería había parado al americano de la barranca en Samoré y la embajada de Estados Unidos iba a pedir el casco.
 
 —Fuera de la Anomalía, se duerme —dijo Lucía—. Allá no le van a poder pedir casi nada.
 
@@ -148,7 +148,7 @@ El jueves 10 llegó la resolución, y en el ahumadero Nadia la leyó empezando p
 
 Malena publicó la nota a las seis, con el «no ha lugar» en el título. En la tele de la cocina, ante el Senado de Estados Unidos, Caroline se sacó el guante derecho y leyó una declaración de abogados, sin nombrar a su abuelo. Facundo apagó la tele.
 
-El martes llegó Gastón con la nota técnica de su amigo de Hermanus: la caída de junio había salido también allá, y la de las dos y catorce solo frente al Brazo. En la tercera hoja, el lóbulo de África se ahondaba más del doble de rápido que el de acá.
+El martes llegó Gastón con la nota técnica de su amigo de Hermanus: la caída del campo magnético de junio había salido también allá, y la del 23 de julio, a las dos y catorce, solo frente al Brazo. En la tercera hoja, el lóbulo de África se ahondaba más del doble de rápido que el de acá.
 
 —Pudiste separarlas —dijo Lucía.
 
