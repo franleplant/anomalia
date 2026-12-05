@@ -18,7 +18,7 @@ En el hotel él le ofreció su teléfono, y ella llamó a la madre desde el del 
 
 —Mi mamá. Nada.
 
-Pedro lo dejó ahí. El lunes, feriado, hicieron la ruta hasta Viedma.
+Pedro lo dejó ahí. El lunes hicieron la ruta hasta Viedma.
 
 Desde la estación salieron hacia el oeste. En el control, un policía les hizo seña de seguir sin levantar la vista del mate, y Pedro lo tuvo en el espejo hasta que lo tapó una *pick-up* gris. Se acomodó atrás, a una distancia que no cambió en toda la recta, ni cuando él aflojó el acelerador para dejarla pasar. Pedro abrió la libreta contra el volante: la patente estaba, anotada el sábado a media cuadra del departamento. Los seguían desde Mar del Plata. Por la ruta, hacia el sur, no hacía falta dejarse ver.
 
@@ -30,7 +30,7 @@ Lucía la buscó en el espejo de su lado. —Salgamos de la ruta. Un camino de t
 
 Pedro siguió a la misma velocidad.
 
-A la noche, en un hotel de San Antonio Oeste, abrió sobre la cama la carta náutica del golfo, que traía en el bolso desde Mar del Plata, y buscó dónde se arrimaría un submarino que no quisiera testigos. A un puerto no entraría. Buscaría agua honda pegada a la costa, para arrimarse sin tocar fondo, y una playa que no se viera desde ningún puesto, con algo alto entre la arena y el camino que tapara las luces. Pedro salió con el dedo de la bahía, siguió la costa hacia el este y lo paró en una entrada chica. En su carta, el veril pasaba casi por la orilla y había un médano dibujado como marca para el que venía de mar afuera.
+A la noche, en un hotel de San Antonio Oeste, abrió sobre la cama la carta náutica del golfo y buscó dónde se arrimaría un submarino que no quisiera testigos: agua honda pegada a la costa y una playa que no se viera desde ningún puesto. Siguió la costa con el dedo hacia el este y lo paró en una entrada chica. El veril pasaba casi por la orilla, y un médano, marcado para el que venía de mar afuera, la tapaba desde el camino.
 
 —Acá.
 
@@ -44,15 +44,15 @@ Lucía colgó el péndulo de la puerta trasera levantada y frenó la pesa con do
 
 Pedro buscó dónde se habría parado su padre, de centinela. Servía cualquier lado. Arriba, la *pick-up* no se movió en todo el rato.
 
-Lucía volvió con un parpadeo largo. Antes de hablar buscó el teléfono, que había dejado sobre el techo del auto. —Diecinueve minutos y diez segundos —dijo—. Un minuto de contacto, como en la cocina. Por el campo, la cuenta daba veintiuno y medio.
+Lucía volvió con un parpadeo largo y buscó el teléfono en el techo del auto. —Diecinueve minutos y diez segundos —dijo—. Un minuto de contacto, como en la cocina, y por el campo la cuenta daba veintiuno y medio.
 
-Abrió la planilla sobre el capó y escribió los dos números en un renglón nuevo, uno al lado del otro. —Dos minutos y veinte menos que la cuenta. Allá sobraba un minuto y medio. Mar abierto.
+Abrió la planilla sobre el capó y anotó los dos números. —En la cocina sobraba un minuto y medio —dijo—; acá, más de dos.
 
-Debajo agregó «¿más mar, más resto?» y golpeó el signo con la punta del lápiz. —No me sirve que sobre si no sé de dónde sobra. —Levantó la vista del capó, hacia el agua que se iba—. ¿Fue acá?
+Debajo escribió «¿más mar, más resto?» y levantó la vista hacia el agua que se iba. —¿Fue acá?
 
 —Acá o en una igual.
 
-Pedro tenía la carta y la tabla de mareas que le habían fotocopiado en el hotel. —La bajamar es a media tarde. Del otro lado de la boca, pasando el caserío, hay una huella que baja por la barranca hasta la playa. Con el agua abajo, por la restinga se camina hasta donde rompe, para medir más afuera.
+Pedro tenía la carta y la tabla de mareas. —La bajamar es a media tarde. Con el agua abajo, por la restinga se camina hasta donde rompe, para medir más afuera. Se baja por una huella, del otro lado de la boca.
 
 —¿Y esos?
 
@@ -98,7 +98,7 @@ El americano apoyó la mano abierta en el techo del auto. —*Out*.
 
 Pedro metió marcha atrás y soltó el embrague. El auto retrocedió un cuerpo y la rueda de atrás del lado de Lucía se fue al ripio suelto. Pedro lo sintió en el asiento antes que en el volante: la cola cedió hacia afuera, el auto se ladeó hacia ella y empezó a irse de culata con un ruido de piedras que caían por debajo. El cielo se le metió en el parabrisas. Lucía aplastó la mano contra la consola y el auto se paró en seco. Recién entonces apretó el cronómetro.
 
-Siguieron cayendo piedras, cada vez menos. El auto había quedado inclinado hacia el lado de ella, con la cola sobre el vacío y una sola rueda de atrás en la huella. Pedro tiró del freno de mano hasta arriba, puso primera, cortó el contacto y giró el volante a fondo hacia el talud, hasta que la rueda de adelante tocó la pared. Del otro lado del parabrisas, el americano lo miraba hacer, con la mano levantada en el aire donde había estado el techo. La puerta de Pedro daba al talud y se podía abrir. Se quedó.
+Siguieron cayendo piedras, cada vez menos. El auto había quedado con la cola sobre el vacío y una sola rueda de atrás en la huella. Pedro tiró del freno de mano y giró el volante a fondo, hasta calzar la rueda de adelante contra el talud. Cortó el contacto. Del otro lado del parabrisas, el americano tenía la mano levantada en el aire donde había estado el techo. La puerta de Pedro daba al talud y se podía abrir. Se quedó.
 
 Lucía tenía los dedos blancos sobre la astilla. Pedro apoyó la palma encima, al lado de los dedos de ella, y pidió lo mismo que pedía ella. La piedra estaba tibia; el dedo chico de Lucía, helado.
 
@@ -106,7 +106,7 @@ Lucía tenía los dedos blancos sobre la astilla. Pedro apoyó la palma encima, 
 
 —Sí.
 
-—Ahora dejo de pedir yo —dijo Lucía—. No suelto. Dejo de pedir. Sigo atenta, pero ya no pido que el auto se quede quieto.
+—No suelto. Dejo de pedir quietud, pero no me distraigo.
 
 Por debajo cayó una piedra suelta, una sola. El auto no se movió. Lucía dejó el cronómetro sobre el tablero y, con la mano libre, apoyó el teléfono contra el parabrisas y lo puso a filmar.
 
@@ -122,7 +122,7 @@ Pedro quedó solo con el auto. El viento entraba por el vidrio bajado y le enfri
 
 El americano dio la vuelta por delante y abrió la puerta de ella. De ese lado no había dónde pararse: puso un pie en la huella, apoyó la bota del otro en el borde y se inclinó hacia adentro, por encima de las rodillas de Lucía, con el brazo estirado hacia la consola. Pedro lo miró a la cara y dejó la mano donde estaba. Un pedazo de tosca se desarmó bajo la suela y cayó. Tardó en oírse abajo, contra la restinga.
 
-El americano miró la cola del auto, colgada sobre nada, y a Pedro. Retiró el brazo. Al retirarlo levantó del tablero el teléfono que filmaba y miró la pantalla: el cronómetro corriendo, la cara de Lucía con los ojos abiertos. Cortó la grabación y se lo guardó en un bolsillo de la campera.
+El americano miró la cola del auto, colgada sobre nada, y a Pedro. Al retirar el brazo, levantó del tablero el teléfono que filmaba. Miró la pantalla: el cronómetro corriendo, la cara de Lucía con los ojos abiertos. Cortó la grabación y se lo guardó en un bolsillo de la campera.
 
 Pedro lo vio y no soltó el auto.
 
@@ -198,25 +198,17 @@ Manejó ella hasta San Antonio Oeste, con la calefacción al máximo.
 
 * * *
 
-Pasada la medianoche, en la guardia del hospital, le pusieron dos mantas encima y un broche en el dedo, y le tomaron la temperatura. La médica era joven y tenía las preguntas en orden. Le pasó una linterna por los ojos y le hizo seguir con la vista una birome que iba y venía.
-
-—¿Cómo se llama?
-
-—Pedro Freire.
+Pasada la medianoche, en la guardia del hospital, le pusieron dos mantas encima y le tomaron la temperatura. La médica era joven y tenía las preguntas en orden.
 
 —¿Qué día es hoy?
 
 —Miércoles 27. —Pedro lo pensó—. Jueves, ya.
 
-—¿Dónde está?
-
-—En San Antonio Oeste. En el hospital.
-
 —¿Qué estaba haciendo a las tres de la tarde?
 
-—A las quince y veinte, aproximadamente, en una huella de ripio sobre la barranca, al oeste del caserío, rumbo este. Un vehículo nos cierra el paso por la proa. Retrocedo para salir. La rueda trasera de estribor pierde la huella. La acompañante…
+—A las quince y veinte, aproximadamente, en una huella de ripio sobre la barranca. Un vehículo nos cierra el paso por la proa. Retrocedo para salir. La acompañante…
 
-La médica tenía la birome levantada. Pedro no siguió. Tenía la mano abierta sobre la manta, la palma para abajo.
+Pedro no siguió. Tenía la mano abierta sobre la manta, la palma para abajo.
 
 —Lo encontré en el auto, de noche, frío —dijo Lucía, desde la silla—. Le faltan horas.
 
@@ -238,7 +230,7 @@ Pedro firmó. Lucía tenía la planilla abierta sobre las rodillas. Escribió un
 
 Ella puso una tilde. Pedro no leyó los números: vio la tilde y, al lado de la cifra más larga, P. F.
 
-Una enfermera le pidió el teléfono de algún familiar. Pedro le dictó el de Malena de memoria, y la enfermera llamó desde el mostrador.
+Pedro le dictó a una enfermera el teléfono de Malena. La enfermera volvió al rato: Malena salía para allá.
 
 —Mañana viene Malena —dijo Pedro—. Puede volver con nosotros.
 
@@ -248,6 +240,6 @@ Una enfermera le pidió el teléfono de algún familiar. Pedro le dictó el de M
 
 Sacó las llaves del auto de abajo de la manta y se las dio.
 
-Se durmió enseguida. A la hora de siempre, de noche cerrada, abrió los ojos. La guardia estaba en silencio y había una sola luz prendida, en el mostrador. Lucía seguía en la silla, con la planilla cerrada en la falda, despierta. Pedro se sentó en la camilla.
+Se durmió enseguida. A la hora de siempre, de noche cerrada, abrió los ojos. Lucía seguía en la silla, con la planilla cerrada en la falda, despierta. Pedro se sentó en la camilla.
 
 —En el auto me preguntó —dijo—. Mi padre, a los dieciocho, me miraba.

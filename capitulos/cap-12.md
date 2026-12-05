@@ -24,9 +24,9 @@ Lucía paró la grabación y corrió el video hasta el cuadro en que la mano se 
 
 —El mar no entra en una cocina. Ni con sudestada.
 
-—Présteme el teléfono —dijo Lucía, con la mano tendida—. El mío está ocupado.
+—Présteme el teléfono —dijo Lucía—. El mío está ocupado.
 
-Pedro se lo pasó por encima de la planilla. Lucía dejó el suyo contra el azucarero, detenido en el cuadro del parpadeo, y marcó el fijo de su madre sin buscarlo.
+Pedro se lo pasó. Lucía dejó el suyo abierto en el cuadro del parpadeo y marcó el fijo de su madre sin buscarlo.
 
 El teléfono sonó largo en la casa del barrio del Centro. Lucía metió la mano en el bolsillo derecho de la campera, el del broche, y tocó algo que no era suyo: una llave con un cartoncito atado con hilo de bordar. Decía «Garaje», en la letra de maestra de su madre.
 
@@ -90,7 +90,7 @@ Lucía tironeó del pañuelo. Pedro apretó los dedos sobre el pañuelo.
 
 —Medio minuto —dijo Lucía—. Con otro peso.
 
-En la mesada estaban los ocho paquetes de yerba de un kilo que Pedro había subido del almacén a la mañana. Lucía los metió cerrados en la bolsa de red de las verduras y la colgó del gancho de la lámpara, que Pedro probó antes con todo el peso del brazo. Empujó la bolsa. Pedro se paró junto a la mesa y, cuando la bolsa llegó arriba, le apoyó la astilla contra la red con la palma. La bolsa quedó ahí, en la punta del arco, torcida hacia la ventana. Lucía empezó a contar. La sopló. La empujó con el lápiz, primero de costado y después con la punta contra los paquetes. No se fue ni un milímetro.
+Lucía metió los ocho paquetes de yerba de un kilo que había en la mesada en la bolsa de red de las verduras. Colgó la bolsa del gancho de la lámpara y la hizo hamacar. Pedro se paró junto a la mesa y, cuando la bolsa llegó arriba, le apoyó la astilla contra la red con la palma. La bolsa quedó ahí, en la punta del arco, torcida hacia la ventana. Lucía empezó a contar. La sopló. Apoyó la punta del lápiz en uno de los paquetes y empujó. No se fue ni un milímetro.
 
 —No anula la inercia —dijo Lucía, para el teléfono—. La congela.
 
@@ -98,7 +98,7 @@ Al medio minuto le dijo «ya» y Pedro abrió la mano. La pesa bajó desde la pu
 
 —Como un barco fondeado —dijo.
 
-Lucía lo midió en el video, como había medido el suyo, y lo anotó debajo:
+Lucía midió en el video la ausencia de Pedro y la anotó debajo:
 
 «P. F., 8 kg, 30 s: 16 min 50 s. ×8 masa: ×2. ¿∛?».
 
@@ -108,7 +108,7 @@ Vieron de pie el video del contador, inclinados sobre el teléfono. En la pantal
 
 —Con esto le devuelven el concurso —dijo Pedro.
 
-—Si lo subo, el martes el fiscal pide la piedra, con orden y con un perito, y el perito dice cable flojo. Para la mujer de la silla piden un psiquiatra. La causa dice que me llevé algo; esto dice qué.
+—Si lo subo, el fiscal pide la piedra y manda un perito a mirar el video, y el perito dice cable flojo. Para la mujer de la silla piden un psiquiatra. La causa dice que me llevé algo; esto dice qué.
 
 —¿Qué haría su padre? —preguntó Pedro.
 
@@ -128,7 +128,11 @@ A la noche, en la cocina, Pedro estaba sentado enfrente de Lucía. Ella tenía l
 
 —¿Qué dice el recibo?
 
-—San Antonio Este. Es un puerto, y en el 45 nadie bajaba una caja en el muelle: la bajaba al norte o al sur, donde nadie mirara. Y usted tiene el domicilio fijado en Bariloche. Si la paran en Río Negro, el juez la detiene.
+—San Antonio Este. Es un puerto. En el 45 nadie bajaba una caja en el muelle: la bajaba al norte o al sur, donde nadie mirara.
+
+—Hay que buscar esa playa.
+
+—Usted tiene el domicilio fijado en Bariloche. Si la paran en Río Negro, el juez la detiene.
 
 —La defensora dice que no. Que me llaman, y que la causa duerme mientras la CNEA no la mueva.
 
@@ -144,7 +148,7 @@ El domingo a las ocho la niebla tapaba la calle hasta la esquina. Pedro había b
 
 Lucía soltó el cierre del bolso.
 
-—Las cajas están en el piso, abiertas —dijo Susana—. Las de mi letra. Las dejaron vacías. La bicicleta está, las herramientas de tu padre están. Las de la ropa ni las abrieron.
+—Las cajas están en el piso, abiertas —dijo Susana—. Las de los cuadernos, las que rotulé yo, vacías. Las de la ropa ni las abrieron.
 
 —No toques nada.
 

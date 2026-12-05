@@ -1,0 +1,19 @@
+# cap-28 v42: cambios (fluidez, modo 2)
+
+Base: copia del canónico (`capitulos/cap-28.md`). Lectura: `informes/refinado/fluidez-cap-28.md`. Palabras: 2654 → 2449 (cambio aproximado del 11 %). Anclas del ledger (P-068, P-107, P-189, P-196, P-197, P-518) y textos fijos de la hoja de estilo intactos.
+
+## Cambios
+1. **Firma del acta** (ítem 1, apagado). Fuera las dos hojas, la lapicera y la lectura renglón por renglón: «Mientras la jueza firmaba las órdenes para Gendarmería y Prefectura, la secretaria le puso delante el acta impresa, y él la leyó de una vez». La última frase («Pedro firmó despacio, con la firma derecha.») queda idéntica.
+2. **Llamada de la secretaria** (ítem 2, procedimiento). «Habló poco por teléfono. Dictó el número del expediente y tapó el tubo» → «hizo una llamada corta». En la orden de la jueza sale el «se volvió a la computadora» y el «Dejó que la secretaria terminara la línea»; la formulación de la orden (jueves 23, a las diez, urgente, sin audiencia de la contraria, un día de anticipación, P-067) queda intacta, igual que el pontón de Prefectura y los buzos de la Armada.
+3. **Entrega de pruebas en el juzgado** (ítem 3, procedimiento). Se resume en una frase lo que la teniente pone sobre la mesa (plan, fotocopia autenticada, orden) y sale la impresión desde el *pendrive* y el enchufe del teléfono. «Sesenta metros de entibado… Fin de mes» queda.
+4. **Pedro en el piso** (ítem 4, apagado). Fuera la espalda contra la cama, la hoja en la rodilla, la ventana desde abajo y las uñas y la mancha. Queda una sola percepción del pico: la mano del padre a la altura de la cara, sobre el apoyabrazos (lo prepara para el contar con los dedos). El registro de Rosa (P-056) intacto.
+5. **«Se observa y no se toca»** (ítem 5, trabado). La réplica se parte en tres oraciones; sale el doble «desde» y el estacionamiento. Quedan la regla con su formulación, la anotación desde mayo, la muñeca de la doctora y los veinticuatro minutos con la pregunta al volver.
+6. **Entrega del plan en la banquina** (ítem 6, estira). Fuera la campera, el «doblado en cuatro» (manía sin dueño), el color del *pendrive*, las dos biromes y la letra torcida. Sale también el intercambio «No tiene fecha / Cuando terminen de apuntalar, la tienen»: la jueza dice lo mismo en el juzgado y es ahí donde pesa. Quedan la copia a mano, el plan con sus anclas, el margen con el plazo y la playa descartada, y la fotocopia autenticada de 1953 (P-065, P-068).
+7. **El procedimiento no escrito** (ítem 7, trabado). Sale «el de enfrente de la ladera»; «si queda expuesto» pasa a «si la galería queda expuesta… tres cargas»; la última frase se parte en dos. Quedan la orden para el Brazo, las tres cargas de 1953 y el margen del ejecutor, que Medina no asume.
+8. **Convocatoria al juzgado** (ítem 8, trabado). «La jueza del amparo que presentó el Parque con mi declaración, la que mandó la camioneta al portón» → «la jueza que mandó la camioneta al portón». El amparo del Parque sigue anclado más adelante («En el expediente del amparo que había presentado el Parque…»).
+9. **Llegada al juzgado** (ítem 9, estira). Fuera «todavía de noche», el viento, el auto alquilado, la hora justa, la secretaria joven y el piolín. La disposición de la mesa queda en una frase.
+10. **Rosa recibe la olla** (ítem 10, estira). Fuera el repasador, la cadera y el ir y volver con la olla; el pasillo queda en una frase. Quedan la mirada a la teniente, la ausencia de don Ernesto y la visita sola.
+11. **Estacionamiento** (ítem 11, estira). Fuera «ya era de noche», el asiento, la distancia del teléfono y el parlante chiquito. Quedan las llaves (Pedro maneja) y los cantos del teléfono (P-055).
+
+## No atendido
+- Ninguno de los ítems quedó sin tocar. No corté más allá de la lectura: la escena de Los Tilos (la lectura de la traducción, «Yo estaba de guardia», la tele de la sala común) y la declaración de Pedro son el centro del capítulo y la lectura no las marca.

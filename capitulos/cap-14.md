@@ -24,7 +24,7 @@ Lo de abajo de la ladera se acordaba de ese mayo, quizá mejor que él. Setenta 
 
 Se acostó. En el borde del sueño oyó la voz del muchacho alemán, la de la cámara, que le pedía en su idioma lo mismo que aquella noche: «Hilfe».
 
-Tomás se levantó a oscuras y sacó la carta de debajo del reloj de su padre. En la cocina la dejó sobre la mesa y le puso el azucarero encima. Una punta del papel quedó afuera, del lado de la silla del visitante. Quería ver si el visitante le preguntaba por el papel.
+Tomás se levantó a oscuras y sacó la carta de debajo del reloj de su padre. En la cocina la dejó sobre la mesa y le puso el azucarero encima. Una punta del papel quedó afuera, del lado de la silla del visitante. Si preguntaba por el papel, se lo daba.
 
 * * *
 
@@ -34,9 +34,9 @@ El domingo golpearon a la hora del té, ni antes ni después. El visitante traí
 
 —Mayo todavía es, fíjese. Hasta esta noche.
 
-El visitante le dio el paquete: té en hebras, por los noventa. Tomás no sabía que él sabía la fecha. Lo guardó cerrado en la alacena.
+El visitante le dio el paquete: té en hebras, por los noventa. Tomás nunca le había dicho que acababa de cumplirlos. Lo guardó cerrado en la alacena.
 
-Detrás entró otro hombre, con guantes de cuero. Corrió hacia la pared la silla de la cabecera, la que no usaba nadie, y esperó en el hueco, de espaldas a la ventana. Esa silla la habían armado Tomás y su padre con cuñas de ciprés, y en setenta años las patas habían dejado en el piso cuatro marcas más claras que el resto de la madera.
+Detrás entró otro hombre, con guantes de cuero. Corrió hacia la pared la silla de la cabecera, la que no usaba nadie. En el piso quedaron a la vista las cuatro marcas claras de sus patas. Se quedó de pie en el hueco.
 
 —¿Le sirvo al caballero? —preguntó Tomás.
 
@@ -52,7 +52,7 @@ El visitante se sentó en su silla de siempre y Tomás en la suya. La Chola baj�
 
 —Le hace bien el frío. A los gatos viejos les hace bien el frío, decía mi mujer.
 
-Tomás le sirvió también al visitante. Desde su silla veía el borde blanco del papel debajo del azucarero, entre la tetera y la taza del visitante. El visitante tomó un sorbo, dejó la taza en el platito de diario y no preguntó por qué no hacía juego.
+Tomás le sirvió también al visitante, que tomó un sorbo. Debajo del azucarero, al lado de su taza, seguía asomando la punta del papel.
 
 —¿Se acuerda de algo, don Tomás?
 
@@ -84,19 +84,23 @@ Tomás llegó antes. Lo levantó, le puso una cucharada en la taza y lo volvió 
 
 El visitante revolvió el té. El de los guantes no se había movido.
 
-Abajo, en la costa, se oyó el motor del bote del vecino, que volvía al muelle. Bajó de tono y se apagó. Tomás le pasó la mano a la Chola a contrapelo, de la cola a la cabeza, y la gata se le bajó de la falda y se fue debajo de la cocina a leña.
+Abajo, en la costa, se apagó el motor del bote del vecino.
 
 —Si alguien viene, don Tomás, me manda decir —dijo el visitante—. Por el vecino, como siempre.
 
 —Como siempre.
 
-La visita duró hasta que la luz empezó a bajar en la ventana. Hablaron del invierno, que venía flojo de nieve. Al irse, en el comedor, el visitante señaló la tele chica, que estaba apagada, con el polvo en la pantalla.
+La visita duró hasta que la luz empezó a bajar en la ventana. Al irse, en el comedor, el visitante señaló la tele chica, que estaba apagada.
 
 —¿Anda?
 
 —Cuando quiere.
 
-—Ahí salió la física, ¿no? Con los marcianos. La gente oyó Huemul y pensó en marcianos. Un circo. —Se abrochó el sobretodo—. Hice ruido —dijo el visitante, hacia la pantalla.
+—Ahí salió la física, ¿no? Con los marcianos. La gente oyó Huemul y pensó en marcianos. Un circo.
+
+Tomás esperó.
+
+—Hice ruido —dijo el visitante, hacia la pantalla.
 
 Tomás le abrió la puerta. El de los guantes iba último. Desde la puerta volvió a la cocina, levantó la silla de la cabecera con los guantes puestos y la dejó donde estaba antes, cada pata sobre su marca clara. Salió sin saludar. Tomás oyó los caños del guardaganado, una vez, cuando el auto pasó por arriba.
 
@@ -108,11 +112,11 @@ Tomás se quedó en la ventana. Los buzos salían y volvían a bajar. En algún 
 
 Cuando volvió a mirar el agua, el sol se había corrido. El brillo se había ido de la lancha a las piedras de la punta. Tenía las piernas frías, y la estufa se había apagado.
 
-Salió sin campera. Bajó el camino de piedras hasta el muelle de tablas, se arrodilló al lado de la bita y empezó a soltar la amarra de su lancha. Le dio una vuelta, otra. El cabo estaba duro de helada y le cortaba los dedos. Cuando tuvo la gaza afuera, la lancha empezó a irse hacia la de enfrente, y él la tuvo del cabo. Podía pedirle a la física que viniera.
+Salió sin campera. Bajó el camino de piedras hasta el muelle de tablas y soltó la amarra de su lancha, con el cabo duro de helada cortándole los dedos. La lancha empezó a irse hacia la de enfrente, y tiró del cabo para frenarla. Podía pedirle a la física que viniera.
 
-La volvió a atar. Pasó el cabo alrededor de la bita y lo cerró con un nudo de turista, de dos medios nudos, uno encima del otro. Su padre, cuando veía uno en un muelle, se lo hacía deshacer. No lo deshizo.
+La volvió a atar con un nudo de turista, dos medios nudos uno encima del otro. Su padre, cuando veía uno en un muelle, se lo hacía deshacer. No lo deshizo.
 
-Subió a la casa con las manos rojas. Levantó el azucarero, sacó la carta y la desdobló sobre la mesa. Lo que había escrito el 3 lo leyó dos veces, y no lo tocó. Entre la línea y la posdata había quedado un renglón libre. Buscó la birome en el cajón del aparador y escribió ahí dos palabras, despacio, con la letra que le quedaba. La carta quedó así:
+Subió a la casa con las manos rojas. Sacó la carta de debajo del azucarero, la abrió y, en el renglón libre antes de la posdata, agregó en birome dos palabras, con la letra que le quedaba. La carta quedó así:
 
 > 3 de mayo de 2026.
 
