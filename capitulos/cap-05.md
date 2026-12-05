@@ -134,7 +134,7 @@ Se rio una vez, sola, con la puerta de la oficina cerrada. Había mandado un mil
 
 En el sobre de su padre decía «no cierra».
 
-En el resumen puso la cifra, el error y la frase de Constituyentes entre comillas, con el nombre del laboratorio al lado, para que la firmara otro. Escribió el borrador en la compartida, la computadora común de la sala, porque la figura 3 salía de un programa que corría solo ahí. El miércoles a la tarde lo pasó a PDF en su oficina y, en el visor, le agregó al pie de la figura 3 un recuadro en otra letra: «tres corridas; 15/4, 22.41».
+En el resumen puso la cifra, el error y la frase de Constituyentes entre comillas, con el nombre del laboratorio al lado, para que la firmara otro. Escribió el borrador en la compartida, porque la figura 3 salía de un programa que corría solo ahí. El miércoles a la tarde lo pasó a PDF en su oficina y, en el visor, le agregó al pie de la figura 3 un recuadro en otra letra: «tres corridas; 15/4, 22.41».
 
 Antes que a una revista, se lo mandó a Kreimer. Le mandaba todo desde la tesis de licenciatura, y él se lo devolvía con preguntas en rojo. Apretó enviar con la carpeta gris abierta al lado del teclado.
 

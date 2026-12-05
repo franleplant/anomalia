@@ -24,7 +24,7 @@ Cruzó la calle entre los autos. Adentro había un muchacho de civil, solo, con 
 
 Pedro estaba en el medio de la calle con la mano levantada. Un auto le tocó bocina, y la bajó.
 
-En el hotel había dado el documento y nada más. Lo habían encontrado igual. Quedaba el teléfono. Lo sacó para apagarlo y lo tuvo un momento en la palma, bajo la lluvia. Para seguir un teléfono hacía falta un juez. Y a ese número lo llamaban de Los Tilos si pasaba algo con su padre. Lo dejó prendido.
+En el hotel había dado el documento y nada más. Lo habían encontrado igual. Quedaba el teléfono. Lo sacó para apagarlo y lo tuvo un momento en la palma, bajo la lluvia. Y a ese número lo llamaban de Los Tilos si pasaba algo con su padre. Lo dejó prendido.
 
 Volvió a entrar. Desde el viernes 24 miraba cada tarde la barrera del Centro desde la banquina de enfrente. El domingo anterior había faltado a Los Tilos para mirarla, y así supo que los domingos un solo gendarme hacía la barrera y la ronda. En el mostrador, el conserje levantó la vista del diario.
 

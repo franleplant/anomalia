@@ -44,7 +44,7 @@ Informaciones. Así le decían los viejos a la casa, el servicio de inteligencia
 
 Podía ir caminando hasta la guardia de la Base, al norte, por la escollera. La guardia podía esperar; el plazo de Los Tilos vencía el 30 de abril. Pedro sacó el teléfono y llamó a la inmobiliaria para cerrar el trato.
 
-El comprador era un desarrollador que llamaba desde febrero y colgaba su cartel en las casas viejas del barrio antes de tirarlas. Tenía el boleto listo, y en la escribanía bajó la oferta, porque Pedro tenía apuro y firmaba con el poder de su padre. Por la casa del abuelo le dieron lo que valía el terreno. El escribano leyó la cláusula de arrepentimiento: si Pedro se echaba atrás, devolvía la seña doblada. Después preguntó si el señor Javier Freire estaba en condiciones. De entender la venta, quería decir.
+El comprador, un desarrollador que tiraba las casas viejas del barrio, bajó la oferta en la escribanía porque Pedro tenía apuro y firmaba con el poder de su padre. El escribano leyó la cláusula de arrepentimiento: si Pedro se echaba atrás, devolvía la seña doblada. Después preguntó si el señor Javier Freire estaba en condiciones. De entender la venta, quería decir.
 
 —Sí —dijo Pedro.
 
@@ -188,7 +188,7 @@ Pedro sostuvo la historia que le había contado a su padre.
 
 —Ayer. Ya compraron la pintura.
 
-Su padre dormía en la silla, vuelta hacia la ventana, del lado donde estaría el mar si desde ahí se viera. Tenía la foto del muelle en la falda, boca abajo, con la mano encima. La manta se le había caído, y Pedro volvió a taparle las rodillas. Dejó los alfajores en la mesa de luz y salió.
+Su padre dormía en la silla, vuelta hacia la ventana. Tenía la foto del muelle en la falda, boca abajo, con la mano encima. La manta se le había caído, y Pedro volvió a taparle las rodillas. Dejó los alfajores en la mesa de luz y salió.
 
 A media tarde, desde el estacionamiento, llamó al Centro por el papel de Zubiría. La física le cortó cuando él dijo que lo otro no era para el teléfono.
 

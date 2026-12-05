@@ -86,7 +86,7 @@ Facundo le cargó la cuchara hasta el borde, se la puso en la mano y recién ent
 
 Lucía se rio con la boca llena, y él también, por primera vez desde que había llegado. Lucía terminó de comer. Facundo se guardó el teléfono y abrió la puerta.
 
-—Gastón armó y desarmó dos veces la estación magnética, la que lleva en el baúl para medir el campo —dijo—. En el galpón, el domingo.
+—Gastón armó y desarmó dos veces la estación magnética —dijo—. En el galpón, el domingo.
 
 El miércoles a la tarde Pedro llegó en el auto de ella y habló de pie.
 

@@ -10,17 +10,17 @@ Pedro la vio por encima del hombro de Lucía, con la manguera del surtidor todav
 
 Lucía apagó la pantalla y pagó con la izquierda. La derecha la traía cerrada desde el domingo, y para agarrar el vuelto la abrió: una llave, con un cartoncito escrito a mano que decía «Garaje».
 
-El domingo, cuando Pedro volvió de cargar nafta, Lucía le dijo que la había llamado su madre. Salieron al mediodía. Al anochecer, en Bahía Blanca, él paró frente a la terminal sin que ella se lo pidiera: esa noche salía un micro a Bariloche, y su madre estaba sola. Lucía miró los andenes.
+El domingo, en Bahía Blanca, Pedro había parado frente a la terminal: esa noche salía un micro a Bariloche, y la madre de Lucía, que la había llamado, estaba sola. Lucía miró los andenes.
 
 —Tiene vecina. La caleta no tiene a nadie.
 
-En el hotel él le ofreció su teléfono, y ella llamó a la madre desde el del mostrador. Pedro oyó un solo lado: un cerrajero, dentro de una hora, «Sí, mamá». De los cuadernos que le había pedido el jueves, ni una palabra. Al colgar, Lucía se dio vuelta.
+En el hotel ella llamó a la madre desde el mostrador. Pedro oyó un solo lado: un cerrajero, «Sí, mamá», y de los cuadernos que le había pedido el jueves, ni una palabra. Al colgar, Lucía se dio vuelta.
 
 —Mi mamá. Nada.
 
-Pedro lo dejó ahí. El lunes hicieron la ruta hasta Viedma.
+Pedro lo dejó ahí.
 
-El martes, desde la estación de servicio de Viedma, salieron hacia el oeste. En el control, un policía les hizo seña de seguir sin levantar la vista del mate, y Pedro lo tuvo en el espejo hasta que lo tapó una *pick-up* gris. Se acomodó atrás, a una distancia que no cambió en toda la recta, ni cuando él aflojó el acelerador para dejarla pasar. Pedro abrió la libreta contra el volante: la patente estaba, anotada el sábado a media cuadra del departamento. Los seguían desde Mar del Plata. En el tramo hacia el sur, los de la *pick-up* habían podido seguirlos de lejos.
+El martes, desde la estación de servicio de Viedma, salieron hacia el oeste. En el control, un policía les hizo seña de seguir sin levantar la vista del mate, y Pedro lo tuvo en el espejo hasta que lo tapó una *pick-up* gris. Se acomodó atrás, a una distancia que no cambió en toda la recta, ni cuando él aflojó el acelerador para dejarla pasar. Pedro abrió la libreta contra el volante: la patente estaba, anotada el sábado a media cuadra del departamento. Los seguían desde Mar del Plata.
 
 Lucía la buscó en el espejo de su lado. —Salgamos de la ruta. Un camino de tierra cualquiera, y vemos si dobla.
 
