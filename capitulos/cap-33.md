@@ -66,9 +66,9 @@ Nadia, Gastón, Dekker y Facundo habían llegado a la orilla con las mantas. La 
 
 —Se quiere que no se mueva. Nada más.
 
-Lucía contó los pasos de agua entre la orilla y la mano de Pedro, y caminó desde la orilla hacia la playa contando en voz baja los que quedaban del radio, como en la cámara. Donde completó los pasos de alcance que había medido desde el casco en la cámara, había una piedra blanca de cuarzo. En el croquis marcó los fogones junto a la franja rayada, del lado de adentro de la piedra.
+Lucía contó los pasos de agua entre la orilla y la mano de Pedro, y caminó desde la orilla hacia la playa contando en voz baja, como en la cámara. Allá la gotera había seguido cayendo pasados los seis pasos. Se quedó en cinco, y en el quinto había una piedra blanca de cuarzo. En el croquis marcó a los ausentes contra el agua, lo más cerca del casco, y los fogones junto a la franja rayada, del lado de adentro de la piedra.
 
-—Hasta la piedra blanca —dijo—. Los fuegos y los que vuelvan, de acá para adentro. Facundo: tres fuegos. Abajo de las cargas, fuera del radio, no queda nadie. Los de ese tramo, a la playa del costado.
+—Hasta la piedra blanca —dijo—. Los ausentes, acostados contra el agua. Los fuegos y los que vuelvan, de acá para adentro. Facundo: tres fuegos. Abajo de las cargas, fuera del radio, no queda nadie. Los de ese tramo, a la playa del costado.
 
 Cuando los peregrinos de esa punta se levantaron con las velas, los contratados de casco amarillo y los dos del malacate se fueron con ellos por la orilla. Los tres viejos armados siguieron al lado del jefe.
 
@@ -108,7 +108,7 @@ La teniente subía por los tablones con los dos peregrinos detrás. Olaciregui d
 
 —Arriba, la boca abierta y nadie —dijo—. ¿Vuelvo a subir?
 
-—No. Ayude a llevar a los ausentes al fuego —dijo Lucía, y gritó—: ¡Gastón, anotá eso!
+—No. Ayude a acostar a los ausentes contra el agua —dijo Lucía, y gritó—: ¡Gastón, anotá eso!
 
 Gastón escribió apoyado en la rodilla. Ya había otro fuego prendido, y Facundo estaba en el tercero.
 
@@ -170,7 +170,7 @@ Los demás que habían vuelto contaban otra cosa, todos la misma: una chica sin 
 
 Se echó la manta sobre los hombros. Las rodillas tardaron en sostenerla. Desde una piedra dentro del radio, de espaldas al casco y con la planilla sobre las piernas, volvió a dar los turnos en voz alta. Uno por uno, hasta que cada uno le contestó. Escribió la hora de un cambio y se le fue lo que venía después. Cuando volvió a la hoja, la de Cosquín le estaba diciendo algo desde el fuego, y por cómo lo decía ya se lo había dicho antes.
 
-Un empujón al que sostenía alcanzaba para cortarle el pedido, y nadie lo había dado. Malena seguía filmando desde el borde del bosque: Wade necesitaba un accidente de obra, y un peregrino golpeado delante de ese teléfono era otra causa. Los custodios tenían las armas bajas y esperaban al frío, que el relevo se rompiera solo antes del alba.
+Un empujón al que sostenía alcanzaba para cortarle el pedido, y nadie lo había dado. Malena seguía filmando desde el borde del bosque. Contra el tambor, Wade había tirado a un cable, y un cable cortado pasaba por accidente de obra; un peregrino golpeado delante de ese teléfono, no. Le convenía esperar: si el relevo se rompía solo antes del alba, el casco volvía al agua, al lado de sus lanchas. Los custodios también esperaban, con las armas bajas, al frío.
 
 Las dos lanchas blancas habían varado de proa en el canto rodado. Caroline bajó, con el americano detrás, y en la orilla se sacó el guante de la mano derecha. Entró al lago hasta la cintura con el abrigo puesto y apoyó la palma desnuda en el casco, del otro lado del peregrino de barba que tenía el turno. —*I’m taking it* —dijo.
 
@@ -194,7 +194,7 @@ El peregrino que entraba apoyó la palma y pidió. Funes le agarró a Nadia la m
 
 —Osvaldo —dijo Olaciregui, sin levantar la voz, cuando Kreimer se levantó de al lado con el portafolios cerrado—. La lapicera.
 
-Kreimer cruzó la franja y dejó la lapicera sobre la piedra blanca, acostada en la nieve. Se sacó los anteojos y los guardó en el saco. Entró al agua con el traje puesto, agarrándose de las piedras con una mano, y apoyó la palma al lado de la de Gastón, que tenía el turno. Lucía bajó la vista a la planilla antes de que él la buscara. —Soltá, Gastón —le dijo ella.
+Kreimer cruzó la franja y dejó la lapicera sobre la piedra blanca, acostada en la nieve. Se sacó los anteojos y los guardó en el saco. Entró al agua con el traje puesto, agarrándose de las piedras con una mano, y apoyó la palma al lado de la de Gastón, que le había dejado la planilla a Lucía para entrar a su turno. Lucía bajó la vista a la planilla antes de que él la buscara. —Soltá, Gastón —le dijo ella.
 
 «01.10 O. Kreimer».
 
@@ -240,7 +240,7 @@ Sacó el reloj de su padre, lo abrió y lo tuvo vuelto hacia la ladera.
 
 —Saco a Tomás —dijo Dekker, que volvía de la lancha empapado hasta el pecho.
 
-—Déjelo —dijo Lucía—. Es el único que está mirando la ladera.
+—Déjelo —dijo Lucía—. Es el único que está mirando la ladera. Si arriba se mueve algo, se lo grita a Malena: está a un brazo.
 
 La lancha se apartó con los dos primeros y la teniente al motor, hacia la playa del costado. En la orilla, el de los guantes no le sacaba la vista al jefe. Tiró del puño de un guante y se acomodó los dedos de cuero uno por uno. Los tres viejos, al lado, tenían los fusiles bajos.
 
