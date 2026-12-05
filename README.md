@@ -139,7 +139,7 @@ They are in [`CLAUDE.md`](CLAUDE.md) and [`workflow.md`](workflow.md). The most 
 | [`.claude/workflows/anomalia.js`](.claude/workflows/anomalia.js) (1,700 lines) | the script that runs one phase (or one Part) per run, with idempotent, resumable steps |
 | [`herramientas/lectura-completa.sh`](herramientas/lectura-completa.sh) | whole-book reading in a 1M-context session |
 | [`herramientas/refinado/`](herramientas/refinado/) | the December scripts that call Codex: `critica.sh`, `fluidez.sh`, `juez.sh`, `verifica*.sh`, `claridad.sh`, `continuidad-v*.sh` |
-| [`herramientas/audiolibro_qwen.py`](herramientas/audiolibro_qwen.py) | the audiobook (see below) |
+| [`herramientas/audiolibro_qwen.py`](herramientas/audiolibro_qwen.py), [`audiolibro_m4b.py`](herramientas/audiolibro_m4b.py) | the audiobook ([how it's made](herramientas/AUDIOBOOK.md)) |
 
 ---
 
@@ -258,7 +258,7 @@ Fran wrote no prose. What Fran did, according to the logged messages:
 
 ## Audiobook
 
-There is an audiobook of about **12 hours**, generated locally with **Qwen3-TTS** (a 1.7 B model on MLX) cloning a reference voice, with different pauses for paragraph, title, scene change and epigraph ([`herramientas/audiolibro_qwen.py`](herramientas/audiolibro_qwen.py)). System voices and other variants were tried first and Fran discarded them. It is from `manuscrito-v4` and **the audio files are not in the repo**.
+There is an audiobook of about **12 hours**, generated locally on a Mac with **Qwen3-TTS** (a 1.7 B model on MLX) that clones one 17.6-second reference voice ([`herramientas/voz/narrador.wav`](herramientas/voz/narrador.wav)) for the whole book. Five engines were tried first (Piper, macOS `say`, Chatterbox, Voxtral, Qwen3 VoiceDesign); Fran picked the voice by ear. The full method, setup and commands are in **[`herramientas/AUDIOBOOK.md`](herramientas/AUDIOBOOK.md)**. The audio files are not in the repo (about 500 MB per version).
 
 ## How to read it
 
