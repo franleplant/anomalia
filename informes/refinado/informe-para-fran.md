@@ -7,7 +7,7 @@ Manuscrito final: `manuscrito/anomalia.md`, tag **manuscrito-v9** (38 capítulos
 |---|---|---|
 | 1 | coherencia y anclas (crítica Codex por capítulo, plan por Parte, arreglos) | 38 cerrados, 0 siembras perdidas |
 | 2 | fluidez: cortes de procedimiento, juez a ciegas pasaje por pasaje | 38 cerrados |
-| 3 | **claridad** («se tiene que entender lo que decimos»): un lector Codex de primera vez marca dónde se pierde; arreglos mínimos | 38 cerrados, unos 90 bloqueantes de claridad resueltos |
+| 3 | **claridad** («se tiene que entender lo que decimos»): un lector Codex de primera vez marca dónde se pierde; arreglos mínimos | 38 cerrados, 81 bloqueantes de claridad marcados y atendidos |
 | 4–6 | relectura Codex del libro entero y arreglos dirigidos | GRAVES 4 → 3 → 2 → **0** |
 | 7 | pulido de los menores | 9 capítulos |
 
