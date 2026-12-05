@@ -6,7 +6,7 @@ El teléfono avisó que se estaba recalentando y oscureció la pantalla. Abigail
 
 > *In a house with a veranda a woman was singing to a fair-haired boy, in a language the pilgrim did not know, «with little clicks of the tongue, like drops on a tin roof». The pilgrim saw her from behind and did not see her face.* («una señora que cantaba, en una casa con galería»)
 
-La nota la había levantado un diario de Windhoek de los testimonios que había publicado una periodista argentina. Abigail la había leído en inglés, salvo la línea en castellano. Se la pasaba al afrikáans a su abuela, que sacaba piedritas de un plato de porotos en el banco de la cocina.
+La nota la había levantado un diario de Windhoek de los testimonios que había publicado una periodista argentina. Abigail la había leído en inglés, salvo la línea en castellano. Se la pasaba al afrikáans a su abuela, que sacaba piedritas de un plato de porotos en el banco de la cocina: una bahía con niebla, una isla de piedra, una mujer que le cantaba a un chico rubio.
 
 —Cuatro familias creen que la mujer de la nota es una abuela suya —dijo Abigail—. Cuatro abuelas que cantaban.
 
@@ -20,9 +20,9 @@ Abigail lo leyó, las gotas en la chapa. La abuela dejó el plato en el banco y 
 
 —Ahora es tuyo —dijo.
 
-Desde chica, Abigail sabía que había un nombre, por cómo se callaban las tías cuando alguien preguntaba por los de antes. Lo guardaba una mujer en cada generación, la que se quedaba. A los diecinueve ella se había ido a Windhoek.
+Desde chica, Abigail sabía que había un nombre, por cómo se callaban las tías cuando alguien preguntaba por los de antes. Lo guardaba una mujer en cada generación, la que se quedaba en el pueblo. A los diecinueve Abigail se había ido a Windhoek.
 
-—En 1906 la sacaron de la isla —dijo la abuela—. Para trabajar en la casa de un oficial alemán, enfrente de la bahía. Cuidaba al chico de la casa. Después la devolvieron a la isla y se murió ahí.
+—En 1906 la sacaron de la isla, donde la tenían presa —dijo la abuela—. Para trabajar en la casa de un oficial alemán, enfrente de la bahía. Cuidaba al chico de la casa. Después la devolvieron a la isla y se murió ahí.
 
 —¿Quién lo contó?
 
@@ -40,7 +40,7 @@ Abigail levantó el teléfono del piso, ya frío. Había encontrado el nombre de
 
 —Le mando el nombre a la argentina. Si alguno de los que estuvieron en la playa lo oyó…
 
-—No. No se escribe y no se manda —dijo la abuela, sin levantar la vista del plato—. Y allá no lo decís vos. Ni yo, si me llamás. —Sacó una piedrita y la tiró al patio—. Si la vieron, van a saber cómo se llamaba. Lo tienen que decir ellos.
+—No. No se escribe y no se manda —dijo la abuela, sin levantar la vista del plato—. Y si vas a la Argentina, no lo decís vos. Ni yo, si me llamás. —Sacó una piedrita y la tiró al patio—. Si la oyeron nombrar, van a saber cómo se llamaba. Lo tienen que decir ellos.
 
 —Está bien —dijo Abigail.
 
@@ -50,7 +50,7 @@ Abigail levantó el teléfono del piso, ya frío. Había encontrado el nombre de
 
 —Vos también lo decís mal. Y yo sé que es el mismo.
 
-Abigail escribió en inglés. Se presentó con su cargo en el Servicio Geológico de Namibia. Citó la nota técnica de un tal Gastón Quiroga: una caída local del campo a las dos y catorce del 23 de julio. De la resolución de una jueza copió la línea que venía de la planilla de una física: «fuera de la Anomalía, se duerme». Al final escribió que su familia podía tener relación con la mujer de la casa, y pidió hablar con la física que había sostenido la sesión.
+Abigail escribió en inglés. Se presentó con su cargo en el Servicio Geológico de Namibia. Citó la nota técnica de un tal Gastón Quiroga: una caída local del campo magnético, medida frente al Brazo, a las dos y catorce del 23 de julio. De la resolución de una jueza copió la línea que venía de la planilla de una física: «fuera de la Anomalía, se duerme». Al final escribió que su familia podía tener relación con la mujer de la casa, y pidió hablar con la física que había sostenido la sesión.
 
 La abuela tiró otra piedrita al patio. Abigail apretó «enviar» con el nombre en la boca y probó otra vez el segundo chasquido, con la lengua más atrás, como le había dicho su abuela.
 
@@ -58,9 +58,9 @@ La abuela tiró otra piedrita al patio. Abigail apretó «enviar» con el nombre
 
 Malena estaba en la puerta de Los Tilos, con el teléfono en la mano, la grabación apagada. Lucía venía del micro de Bariloche, con el bolso al hombro.
 
-—Le escribí a la namibia en diciembre —dijo Malena, bajo—. Que vos la oíste.
+—Le escribí a la namibia en diciembre —dijo Malena, bajo—. Que vos oíste el nombre.
 
-Lucía se lo había contado en el hospital, sin el nombre. Le dio el bolso y pasó. En la sala común, ese martes 2 de marzo, las ventanas estaban abiertas al calor del fin de la temporada, y la tele estaba prendida y muda. Rosa había vuelto la silla de Javier hacia la ventana, del lado del mar, aunque desde ahí el mar no se veía, y le había puesto una camisa planchada. Tenía el cuaderno de tapa azul en el bolsillo del uniforme, con la birome verde enganchada en la tapa.
+Lucía se lo había contado en el hospital, sin el nombre. Le dio el bolso y pasó. En la sala común, ese martes 2 de marzo de 2027, las ventanas estaban abiertas al calor del fin de la temporada, y la tele estaba prendida y muda. Rosa había vuelto la silla de Javier hacia la ventana, del lado del mar, aunque desde ahí el mar no se veía, y le había puesto una camisa planchada. Tenía el cuaderno de tapa azul en el bolsillo del uniforme, con la birome verde enganchada en la tapa.
 
 Pedro entró desde el office con la torta en la mano izquierda, apoyada en el antebrazo. La derecha le colgaba al costado, cerrada a medias. La torta tenía un cien de crema y una vela sola.
 
@@ -84,7 +84,7 @@ Rosa se rio y dijo algo en guaraní que hizo reír a la auxiliar. Pedro sopló l
 
 —Ya va, papá.
 
-—Dale, pa, que se derrite.
+—Dale, pa, que se derrite —dijo Malena.
 
 Rosa cortó la primera porción y se la puso a Javier en el plato. Le dejó la cuchara al lado y esperó hasta que él la agarró.
 
@@ -94,11 +94,11 @@ Abigail llegó con una caja de cartón en los brazos. Saludó en inglés, despac
 
 Dejó la caja sobre la mesa, al lado de la torta. Rosa no tocó la caja y le habló a Pedro bajando apenas la voz.
 
-—Hoy no, mi hijo.
+—Hoy no lo agiten, mi hijo.
 
 Javier comía. Cuando entró un enfermero con la bandeja de los remedios, dejó la cuchara y lo siguió con la cabeza hasta la otra puerta, y recién entonces volvió a la torta.
 
-Abigail se quedó de pie, y Lucía no le preguntó a qué venía. El nombre lo había oído una vez, adentro, en septiembre, y no sabía hacer esos sonidos con la boca. Lucía recordó la anotación de Rosa del 28 de marzo. Javier había hecho un ruido con la lengua, como cuando la llamaba de noche.
+Abigail se quedó de pie, y Lucía no le preguntó a qué venía. El nombre lo había oído una vez, en la ausencia de septiembre, y no sabía hacer esos sonidos con la boca. Lucía recordó la anotación de Rosa del 28 de marzo del año anterior. Javier había hecho un ruido con la lengua, como cuando la llamaba de noche.
 
 Al rato Abigail sacó el teléfono y fue hacia la puerta del *deck*. Lucía la vio buscar un número en la lista y entendió que iba a llamar lejos de la fiesta.
 
@@ -118,7 +118,7 @@ Javier no la miraba a ella. En el teléfono, la abuela se había callado.
 
 Abigail le habló al teléfono en una tercera lengua, sin chasquidos. Fue una frase corta, y la abuela le contestó con una sílaba.
 
-—Le pregunté si lo había dicho ella —dijo Abigail en inglés—. Dice que no.
+—Es el nombre —dijo Abigail en inglés—. Le pregunté a mi abuela si lo había dicho ella. Dice que no.
 
 Preguntó despacio, para que Malena lo pasara: si alguien le había dicho esa palabra al señor, si la había podido leer en algún lado. Nadie le contestó. Rosa no se movió. Miró a Pedro, y Pedro asintió una vez.
 
@@ -138,7 +138,7 @@ Malena lo tradujo al inglés tal como estaba, con la fecha y la hora. Abigail le
 
 Le pidió una birome a Rosa. Rosa sacó la verde del bolsillo y no se la dio enseguida. Javier había vuelto a la torta. Se la dio.
 
-Abigail se agachó sobre el cuaderno y escribió en el renglón de abajo, al lado de la descripción. Escribió dos palabras. Al principio de cada una había un signo que Lucía no había visto nunca adentro de una palabra: en la primera, algo como un signo de admiración sin el punto; en la segunda, dos rayas paralelas. Rosa se acercó a los signos, que no sabía leer.
+Abigail se agachó sobre el cuaderno y escribió en el renglón de abajo, al lado de la descripción. Escribió dos palabras. Al principio de cada una había un signo que Lucía no había visto nunca adentro de una palabra: en la primera, algo como un signo de admiración sin el punto; en la segunda, dos rayas paralelas. Abigail los dijo en voz baja. Rosa se acercó a los signos, que no sabía leer.
 
 —Eso —dijo—. Eso es lo que dice.
 
@@ -146,13 +146,13 @@ En el teléfono, la abuela cortó primero. Rosa recuperó la birome y, debajo de
 
 «2/3, 17.20».
 
-Rosa cerró el cuaderno. En octubre, en las fotocopias de Malena, Lucía había encontrado el informe de la embajada de 1947: «E. Vogel, born Lüderitzbucht», «Age about 45». Si el chico de cuatro o cinco años que había visto era Vogel, la escena podía situarse hacia 1906. En su registro había escrito entonces lo único que tenía: «26°38′S 15°09′E. 1906. Un nombre».
+Rosa cerró el cuaderno. En octubre, en las fotocopias de Malena, Lucía había encontrado el informe de la embajada de 1947: «E. Vogel, born Lüderitzbucht», «Age about 45». Si Vogel tenía unos cuarenta y cinco años en 1947 y era el chico de cuatro o cinco que había visto, la escena podía situarse hacia 1906. En su registro había escrito entonces lo único que tenía: «26°38′S 15°09′E. 1906. Un nombre».
 
 —La oí yo —dijo Lucía—. En septiembre. Al final, cuando ya no había nadie.
 
 Malena tradujo. Abigail esperó.
 
-—No le vi la cara. La casa daba a la bahía de Lüderitzbucht. Creo que el chico que la llamaba era Vogel, el pasajero del submarino que dijo que había nacido ahí. Y que el recuerdo era de él de grande, cuando tocó el casco en Silesia, con el uniforme de las SS. Ese contacto lo vi en la ronda de Capilla.
+—La oí cantar, y el chico la llamó por el nombre. No le vi la cara. La casa daba a la bahía de Lüderitzbucht. Creo que el chico que la llamaba era Vogel, el pasajero del submarino que dijo que había nacido ahí. Y que el recuerdo era de él de grande, cuando tocó el casco en Silesia, con el uniforme de las SS. Ese contacto lo vi en la ronda de Capilla. Al tocarlo se acordó de ella, y el casco se lo guardó.
 
 —Lo junté en octubre —le dijo Lucía a Abigail. Malena tradujo.
 
@@ -162,7 +162,7 @@ Malena tradujo. Abigail esperó.
 
 Abigail no preguntó nada sobre Vogel. Repitió el apellido una vez, en voz baja, con la efe de los alemanes, y lo guardó.
 
-—¿Alguien le puede ver la cara?
+—¿Alguien le puede ver la cara a la mujer?
 
 Malena empezó a traducir y se calló a la mitad. Lucía había entendido.
 

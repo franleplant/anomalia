@@ -2,11 +2,11 @@
 
 —Mirla Grünspan. Zawiercie.
 
-Lo dijo una mujer de la playa que acababa de parpadear, antes de tomar el vaso de agua que había pedido. Todavía era de noche. Pedro la oyó desde el marco de la puerta del pabellón. Estaba ahí desde antes de la medianoche, de espaldas a la calle. Contra la pared, Malena levantó el teléfono y la enfocó. Un voluntario le sostuvo el vaso mientras tomaba.
+Lo dijo una mujer de la playa de julio que acababa de parpadear, antes de tomar el vaso de agua que había pedido. Todavía era de noche. Pedro la oyó desde el marco de la puerta del pabellón. Estaba ahí desde antes de la medianoche, de espaldas a la calle. Contra la pared, Malena levantó el teléfono y la enfocó. Un voluntario le sostuvo el vaso mientras tomaba.
 
 Nadia se sentó en el piso al lado de ella, con un cuaderno de hojas rayadas apoyado en la rodilla. Le había trazado tres columnas con una birome: la hora, el nombre, quién lo dijo. Escribió el renglón y le preguntó a la mujer cómo se llamaba ella.
 
-Los demás fueron despertando desde la madrugada, con frío y sed, a medida que se les terminaba la cuenta. Cada uno, antes de pararse, dictaba lo que había oído. Un muchacho de Cosquín dijo «Weisz Ilma, Debrecen», y media hora después lo dijo una señora de la otra punta de la sala, que no lo había oído a él. Nadia le hizo una cruz al costado. Algunos se pisaban de a dos, de a tres.
+Los demás fueron despertando desde la madrugada, con frío y sed, a medida que se les terminaba la cuenta. Cada uno, antes de pararse, dictaba lo que había oído. Un muchacho de Cosquín dijo «Weisz Ilma, Debrecen», y media hora después lo dijo una señora de la otra punta de la sala, que no lo había oído a él. Nadia le hizo una cruz al costado. Algunos nombres se repetían de a dos, de a tres.
 
 Su padre decía de noche una palabra con chasquidos que Rosa no sabía escribir, y Pedro esperaba oírla en alguna de esas bocas. Nadie la dijo.
 
@@ -18,9 +18,9 @@ Ismael despertó de costado en su colchoneta, a la cabeza de la fila. Se sentó,
 
 —Los Hermanos no tenían nombre —dijo ella.
 
-Ismael le hizo una seña a Nadia y dictó los suyos. Dos ya tenían cruz. La mujer de Cosquín lo oyó dictar hasta el último y volvió a su lugar.
+Ismael le hizo una seña a Nadia y dictó los nombres que había oído. Dos ya tenían cruz. La mujer de Cosquín lo oyó dictar hasta el último y volvió a su lugar.
 
-Susana despertó antes que su hija. Le dictó a Nadia lo primero que había oído: una sala con ventana al lago, un hombre de bigote que escribía y su hija a los veintidós diciendo «confusión» y «de noche». Nadia lo anotó con la hora. Después Susana se sentó en la colchoneta, buscó la mano de Lucía y no se la soltó más. Lucía seguía de costado junto al casco, como la habían dejado los voluntarios, con los ojos abiertos y la otra mano sobre la manta, y el suero bajaba de la viga hasta el brazo.
+Susana despertó antes que su hija. Le dictó a Nadia lo primero que había visto y oído: una sala con ventana al lago, un hombre de bigote que escribía y su hija a los veintidós diciendo «confusión» y «de noche». Nadia lo anotó con la hora. Después Susana se sentó en la colchoneta, buscó la mano de Lucía y no se la soltó más. Lucía seguía de costado junto al casco, como la habían dejado los voluntarios, con los ojos abiertos y la otra mano sobre la manta, y el suero bajaba de la viga hasta el brazo.
 
 Aclaró tarde, con nieve fina. La luz entró gris por la puerta y le dio a Pedro en la espalda. En las colchonetas, varios seguían sin parpadear. Entre las cámaras de la vereda estacionó una camioneta de Gendarmería, y de ella bajó la jueza, con el secretario y un prefecto de más grado que los tres de la guardia.
 
@@ -76,9 +76,9 @@ Pedro hizo turnos con Susana y con Nadia. El cuarto día Susana lo encontró dor
 
 —Va a querer que estés bañado.
 
-Pedro dejó la llave en el marco de la ventana. Ahí quedó hasta el final. Dormía de a pedazos, con la cabeza contra la pared, y se despertaba a cualquier hora. Desde que se había retirado se despertaba siempre a la misma.
+Pedro dejó la llave en el marco de la ventana. Ahí quedó hasta el final. Dormía de a pedazos, con la cabeza contra la pared, y se despertaba a cualquier hora. Antes no. Desde que se había retirado se despertaba siempre a la misma.
 
-El jueves lo hicieron esperar en un banco del pasillo del juzgado federal de Bariloche, con la bolsa de las hojas sobre las rodillas.
+El jueves lo hicieron esperar en un banco del pasillo del juzgado federal de Bariloche, con la bolsa de las hojas de Dalldorf sobre las rodillas.
 
 Por el fondo del pasillo pasaron dos federales con un carro de cajas de cartón precintadas, y detrás la teniente Medina, con una caja de plomo chica rotulada «H-9 — 1997».
 
@@ -96,13 +96,13 @@ El secretario esperó con las manos sobre el teclado. Pedro no contestó.
 
 La jueza mandó abrir una de las cajas que la teniente había traído con el archivo de la Custodia. Arriba de todo había una copia carbónica sin firma, en papel cebolla, con el sello violeta «S.I.N.» corrido por la humedad. El secretario se la puso a Pedro sobre la mesa.
 
-Pedro la leyó de a renglones. «Portador: C.C. P. Freire». «Destinatario: Dr. O. Kreimer». «Conclusión de la asesoría: contaminación por reactivo de litio». «R. E.: sin acceso a la sala desde la entrega»: Raúl Etchart, el padre de Lucía. «H-9: el fragmento desprendido se retira al archivo; la piedra, al lote»: la S-114 que Lucía le había mostrado en el Centro. Y al final, aparte: «Si el informe no se produce, se denunciará al Centro por tener material de la Armada sin autorización».
+Pedro la leyó de a renglones. «Portador: C.C. P. Freire». «Destinatario: Dr. O. Kreimer». «Conclusión de la asesoría: contaminación por reactivo de litio». «R. E.: sin acceso a la sala desde la entrega»: Raúl Etchart, el padre de Lucía. «H-9: el fragmento desprendido se retira al archivo; la piedra, al lote»: el fragmento era el de la caja de plomo de Medina; la piedra, la S-114 que Lucía le había mostrado en el Centro. Y al final, aparte: «Si el informe no se produce, se denunciará al Centro por tener material de la Armada sin autorización». Eso le exigían a Kreimer: que firmara que el resultado de Raúl era el reactivo.
 
 Pedro apoyó la mano de la férula sobre su propio nombre. —Ernesto Olaciregui —dijo—. Era mi jefe.
 
-La jueza se lo dictó al secretario con la misma voz. Antes de irse, Pedro dejó sobre la mesa el pañuelo de su padre, sin abrirlo, y la jueza hizo constar que era de la familia y se lo devolvió.
+La jueza se lo dictó al secretario con la misma voz. Después Pedro declaró la astilla de su padre. Antes de irse, Pedro dejó sobre la mesa el pañuelo de su padre, sin abrirlo, y la jueza hizo constar que era de la familia y se lo devolvió.
 
-Más tarde, en la vereda, salió la teniente. —No declaró —dijo—. Ni el nombre. Pidió un té. Buenas tardes, capitán.
+Más tarde, en la vereda, salió la teniente, que venía de la sala de Olaciregui. —No declaró —dijo—. Ni el nombre. Pidió un té. Buenas tardes, capitán.
 
 El miércoles siguiente, Pedro estaba en la silla, con el diario cerrado sobre las rodillas, cuando Lucía parpadeó. Fue un parpadeo solo, después otro. Los ojos le cambiaron de lugar, de la pared a la ventana y de la ventana a él.
 
@@ -148,7 +148,7 @@ A la caleta llegaron el domingo a media mañana, por un desvío de ripio, y deja
 
 Bajaron por el ripio. Lucía se agarraba de él en los tramos sueltos; él le daba el brazo izquierdo. Abajo, la marea se iba rápido y dejaba la restinga al aire.
 
-Marca no había. Pedro ubicó el lugar por la carta: la playa del otro lado de la boca, al pie del médano del este. En lo alto de ese médano se había dado vuelta una noche un centinela de dieciocho años. Abajo, en la orilla, le habían puesto un farol en la mano.
+Marca no había. Pedro ubicó el lugar por la carta: la playa del otro lado de la boca, al pie del médano del este. En lo alto de ese médano se había dado vuelta una noche su padre, centinela de dieciocho años. Abajo, en la orilla, le habían puesto un farol en la mano.
 
 —¿Por qué acá? —preguntó Lucía.
 
@@ -178,7 +178,7 @@ Esa semana firmó la escritura de la casa del Puerto, con un certificado que dec
 
 El miércoles, en Los Tilos, Rosa lo frenó en la puerta de la pieza. Tenía la birome verde enganchada en el bolsillo del ambo. —Cortito, mi hijo —dijo—. Anoche se levantó a buscar la ventana y la médica no quiere que lo agiten.
 
-Los domingos de agosto Pedro había venido y le había hablado del tiempo. Su padre estaba en la silla, vuelto hacia la ventana del lado del mar. Pedro le sirvió el caldo y se sentó en el borde de la cama, de costado, para verle la cara. —Papá. Te vengo a contar lo de julio.
+Los domingos de agosto Pedro había venido y le había hablado del tiempo. Ese miércoles, su padre estaba en la silla, vuelto hacia la ventana del lado del mar. Pedro le sirvió el caldo y se sentó en el borde de la cama, de costado, para verle la cara. —Papá. Te vengo a contar lo de julio.
 
 Le contó la playa en orden, aunque el viejo se iba a la ventana y volvía, y le puso delante la mano de la férula para que la viera.
 
@@ -236,7 +236,7 @@ Pedro bajó y quedó con el muro a la espalda, de cara a ella. Detrás, lejos, d
 
 —¿Sabés qué pasó en el galpón de buzos en el 84?
 
-—Lo sé mejor que vos, Pedro —dijo Malena, sin bajar el teléfono—. El 28 de junio entró la CONADEP con sobrevivientes. Fotografiaron la planta baja.
+—Lo sé mejor que vos, Pedro —dijo Malena, sin bajar el teléfono—. El 28 de junio entró la CONADEP con sobrevivientes del centro clandestino. Fotografiaron la planta baja.
 
 —Yo estaba en la puerta.
 
