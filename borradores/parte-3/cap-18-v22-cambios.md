@@ -55,3 +55,13 @@ Base: copia de `capitulos/cap-18.md` (v21). Plan: `informes/refinado/plan-parte-
     - Después: «En esa guardia, de madrugada, el médico había dicho «podría ser», y Pedro había firmado que no quería ir a Viedma a confirmarlo.»
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+
+1. BLOQUEANTE · «Detrás de ella, en un tablero, colgaban las llaves de los residentes, cada una con su apellido. Las de la casa del Puerto habían pasado fuera de ese tablero la noche del domingo, la del hombre en la escalera, que había abierto con llave.» → «Detrás de ella, en un estante, estaban los sobres con los papeles de los residentes, cada uno con su apellido. Las llaves de la casa del Puerto habían estado fuera de su sobre del sábado al lunes, y el domingo a la noche el hombre de la escalera había abierto con llave.» (cap-04: Los Tilos guarda la llave en un sobre con los papeles de los residentes).
+2. BLOQUEANTE · «En esa guardia, de madrugada, el médico había dicho «podría ser», y Pedro había firmado que no quería ir a Viedma a confirmarlo.» → «En esa guardia, de madrugada, la médica había dicho «podría ser», y Pedro había firmado que no quería ir a Viedma a hacerse la tomografía para descartar otras causas.» (cap-13).
+3. AJUSTA · «el del capitán de corbeta Zubiría que le había hecho firmar el recibo,» → «el del capitán de corbeta Zubiría, que le había hecho firmar el recibo a Javier,»
+4. AJUSTA · «En el primero, Zubiría mandaba a la caja 12, y la 12 mandaba a la 31.» → «En el primer índice que leyó, junto al apellido Zubiría figuraba la caja 12. Pedro la bajó y encontró adentro la referencia a la 31.»
+5. AJUSTA · «Era el papel ya escrito que Lucía le había contado en la caleta, sobre una mesa, con un oficial que decía «Usted estaba de guardia».» → «Era el parte que Lucía le había descrito en el auto. El papel ya estaba escrito sobre la mesa cuando el oficial dijo «Usted estaba de guardia».»
+
+Salteados: ninguno.

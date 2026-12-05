@@ -1,6 +1,6 @@
 # En un parte no se redondea
 
-Pedro salió a buscar leña y encontró en la huella las marcas de otro auto. Las cubiertas pisaban las de él en la nieve vieja, a la sombra de los coihues. El auto había llegado hasta la tranquera, había frenado y había girado en tres tiempos, como se gira una lancha en una dársena chica, para salir de punta. Nadie había bajado: alrededor de las cubiertas la nieve estaba lisa. Por la ventana de la cocina se veía a Lucía con los guantes puestos, inclinada sobre la mesa. Pedro borró las marcas con la suela hasta la curva, cargó los troncos y entró.
+El sábado, después de la prueba con el plomo, Pedro salió a buscar leña y encontró en la huella las marcas de otro auto. Las cubiertas pisaban las de él en la nieve vieja, a la sombra de los coihues. El auto había llegado hasta la tranquera, había frenado y había girado en tres tiempos, como se gira una lancha en una dársena chica, para salir de punta. Nadie había bajado: alrededor de las cubiertas la nieve estaba lisa. Por la ventana de la cocina se veía a Lucía con los guantes puestos, inclinada sobre la mesa. Pedro borró las marcas con la suela hasta la curva, cargó los troncos y entró.
 
 Antes del almuerzo Lucía tocó la astilla con la mano desnuda, sin pedir nada, y eso solo le costó un par de minutos con los ojos abiertos. Ni con guantes ni con la pinza pasaba nada. Tachó el renglón del plomo sin borrarlo y colgó de la viga, con el mismo nailon, el paquete de yerba de la alacena, todavía cerrado.
 
@@ -112,9 +112,7 @@ Las piernas no le contestaron. Se le habían dormido de la cadera para abajo, y 
 
 Tenía la voz ronca. En el antebrazo de Pedro, donde se le había subido la manga, había tres marcas rojas de uñas, una al lado de la otra. La punta del lápiz estaba rota sobre la planilla. En el margen del renglón había una fila de horas escritas una debajo de otra, y al lado de cada una la misma palabra: «igual».
 
-—Me sacudió.
-
-—Usted me dijo que eso no servía.
+—Me sacudió. Usted me dijo que eso no servía.
 
 —No sirve.
 
@@ -164,7 +162,7 @@ Atendió en el *deck*, con la campera sobre el pijama, y Pedro oyó desde la mes
 
 A media mañana pasaron por el almacén de la ruta y por la casa de Melipal, donde ella llenó un bolso de ropa sin prender la luz. Pedro se quedó en la vereda, con el motor en marcha.
 
-Al volver, el sedán blanco salía de la huella. Venía en segunda y se abrió sobre el ripio para dejarles lugar. Al volante iba el muchacho del hotel, la nuca rapada, las dos manos arriba y la cabeza fija: escuela de chofer de la Base, y Pedro la conocía. Pensó en dar la vuelta y seguirlo hasta el asfalto; Lucía tenía el bolso en la falda y lo apretaba con los dos brazos. Frenó en la tranquera y sacó la libreta de tapas negras: era la patente de Piedra del Águila y la del hotel.
+Al volver, el sedán blanco salía de la huella. Venía en segunda y se abrió sobre el ripio para dejarles lugar. Al volante iba el muchacho que lo había esperado frente al hotel, la nuca rapada, las dos manos arriba y la cabeza fija: escuela de chofer de la Base, y Pedro la conocía. Pensó en dar la vuelta y seguirlo hasta el asfalto; Lucía tenía el bolso en la falda y lo apretaba con los dos brazos. Frenó en la tranquera y sacó la libreta de tapas negras: era la patente de Piedra del Águila y la del hotel.
 
 La llave dio dos vueltas. Pedro había dado una sola a la mañana, porque con la segunda la cerradura se trababa.
 
@@ -180,9 +178,9 @@ Lucía no se acercó a la mesa. Pedro levantó la planilla por una esquina y se 
 
 —¿El del camión?
 
-—El de mi escalera.
+—El de mi escalera. Es el mismo.
 
-A la mujer de las botas le había dado el nombre y la plata, y ella no le había pedido el documento. El auto había pasado dos semanas estacionado frente al hotel, a la vista de cualquiera.
+A la mujer de las botas le había dado el nombre y la plata, y ella no le había pedido el documento. Durante dos semanas, Pedro había estacionado su auto frente al hotel, a la vista de cualquiera.
 
 —Nos vamos —dijo Lucía—. Hoy. Junto las cosas y nos vamos a otro lado.
 

@@ -2,7 +2,7 @@
 
 > Se informa al Sr. Capitán de Navío (R) D. Pedro Freire que la documentación solicitada no se encuentra disponible para su consulta en razón de hallarse el archivo en proceso de reorganización. […] Oportunamente se comunicará […]
 
-Pedro la leyó de pie en el pasillo de la oficina de personal, entre cajas de cartón con etiquetas de mudanza. A las nueve había pedido dos legajos, el de su padre y el de un capitán de corbeta Zubiría, y la nota contestaba los dos con la misma frase. El teniente que se la había dado ya le hablaba, de espaldas, a un cabo con una caja contra el pecho.
+El viernes, de vuelta en Mar del Plata, Pedro la leyó de pie en el pasillo de la oficina de personal de la Base, entre cajas de cartón con etiquetas de mudanza. A las nueve había pedido dos legajos, el de su padre y el del capitán de corbeta Zubiría, que le había hecho firmar el recibo a Javier, y la nota contestaba los dos con la misma frase. El teniente que se la había dado ya le hablaba, de espaldas, a un cabo con una caja contra el pecho.
 
 —Esa no. Esa va con las del 45, al pabellón del portón.
 
@@ -38,7 +38,7 @@ Tiró la ceniza al cordón.
 
 —Busco a mi padre. Freire, Javier. San Antonio Este, 1945.
 
-—Con ese nombre no va a encontrar caja. —Lo miró por primera vez—. Busque el legajo de Zubiría. Lo que la Custodia, como le dicen arriba, no quería a la vista terminaba ahí, fuera del año que fuera. Si es esta semana, es mañana. El lunes ya no están.
+—Con ese nombre no va a encontrar caja. —Lo miró por primera vez—. Busque el legajo de Zubiría. Lo que la Custodia, como le dicen arriba a la gente de Informaciones que guardaba esos papeles, no quería a la vista terminaba ahí, fuera del año que fuera. Si es esta semana, es mañana. El lunes ya no están.
 
 —Usted no tiene por qué venir.
 
@@ -68,9 +68,9 @@ Pedro entró y cerró sin trabar. Prendió la linterna del teléfono; la pantall
 
 Al lado del portón había una ventana alta, con un vidrio roto tapado con cartón. Por la parte sana se veía la punta encendida del cigarrillo de Basualdo.
 
-Cada caja tenía arriba un índice en papel cebolla que mandaba a otra: «v. C. 12, fs. 3». La 12 estaba en el último estante. Pedro la bajó y la abrió en el piso: carpetas de los años sesenta y un índice nuevo, que mandaba a la 31.
+Cada caja tenía arriba un índice en papel cebolla que mandaba a otra. En el primer índice que leyó, junto al apellido Zubiría figuraba la caja 12. Pedro la bajó y encontró adentro la referencia a la 31.
 
-Unas luces barrieron la ventana. Pedro apagó la linterna y se agachó contra la caja. Un motor cruzó el patio y se alejó hacia la guardia. Por el vidrio sano, la punta del cigarrillo seguía encendida.
+Unas luces barrieron la ventana. Pedro apagó la linterna y se agachó contra la caja. Un motor cruzó el patio y se alejó hacia la guardia. Por el vidrio sano, la punta del cigarrillo seguía encendida. Pedro volvió a prender la linterna.
 
 La 31 estaba en el estante de abajo, atada con cinta de embalar. Pedro la cortó con la llave del departamento. Adentro había un legajo grueso con una etiqueta en tinta: «ZUBIRÍA, A.». Una sola de sus carpetas tenía su apellido: «FREIRE, J. — San Antonio Este, 1945». La primera hoja era un parte de vigía, con el papel amarillo y los bordes comidos.
 
@@ -82,7 +82,7 @@ La 31 estaba en el estante de abajo, atada con cinta de embalar. Pedro la cortó
 
 La letra la conocía de la hoja de libreta de la lata: inclinada, pareja, con mayúsculas de escuela. Era la de Zubiría, desde la fecha hasta el nombre del vigía. La de su padre estaba en un solo lugar, en la firma, torcida como en el recibo.
 
-Lucía se lo había contado en la caleta: un papel ya escrito en una mesa y un oficial que decía «Usted estaba de guardia». Detrás, con un broche que había dejado su óxido en las dos hojas, había otro parte, este a máquina.
+Era el parte que Lucía le había descrito en el auto. El papel ya estaba escrito sobre la mesa cuando el oficial dijo «Usted estaba de guardia». Detrás, con un broche que había dejado su óxido en las dos hojas, había otro parte, este a máquina.
 
 > San Antonio Este, 7 de julio de 1945.
 
@@ -92,7 +92,7 @@ Lucía se lo había contado en la caleta: un papel ya escrito en una mesa y un o
 
 Dónde había estado el suscripto entre una hora y otra, el parte no lo decía. Su padre tenía dieciocho años y había estado esas horas con los ojos abiertos en una playa, y alguien había mirado el reloj al irse y al volver.
 
-Abrochada detrás, media hoja más: un acta del mismo 18 de julio. «Se incineraron los papeles del puesto, incluido un (1) cuaderno en idioma alemán; testigo, Mro. J. Freire». Abajo, otra vez la firma torcida. El recibo de la lata decía «para su destrucción».
+Abrochada detrás, media hoja más: un acta del 18 de julio, el día del periscopio. «Se incineraron los papeles del puesto, incluido un (1) cuaderno en idioma alemán; testigo, Mro. J. Freire». Abajo, otra vez la firma torcida. El recibo de la lata decía «para su destrucción».
 
 Fotografió las tres hojas, y en adelante cada una que leía. Al fondo de la carpeta, suelta, había una ficha de cartulina.
 
@@ -104,7 +104,7 @@ Debajo, a máquina, con otra cinta y otra fecha: «Rev. 9/70. Caja personal: rec
 
 Pedro la devolvió a su lugar, al fondo.
 
-La carpeta de al lado, en el mismo legajo, se llamaba «Clausura». Adentro había un procedimiento de 1953, cuatro hojas a máquina y un croquis en papel de calco: una ladera y una galería que bajaba desde una «boca de tierra» hasta una «cámara», con una línea de rayitas que decía «nivel del lago». Las cotas iban en metros desde la playa. No había un nombre de lugar ni una coordenada en ninguna de las cuatro hojas. En la última hoja, a mano, encima del sello violeta «S.I.N.» y de la firma «A. Zubiría, C.C.»:
+La carpeta de al lado, en el mismo legajo, se llamaba «Clausura». Adentro había un procedimiento de 1953, cuatro hojas a máquina y un croquis: una ladera y una galería que bajaba desde una «boca de tierra» hasta una «cámara», con una línea de rayitas que decía «nivel del lago». No había un nombre de lugar ni una coordenada en ninguna de las cuatro hojas. En la última hoja, a mano, encima del sello violeta «S.I.N.» y de la firma «A. Zubiría, C.C.»:
 
 «Tres (3) cargas: boca de tierra, túnel, cámara. Con lo que haya adentro».
 
@@ -128,11 +128,11 @@ Iba a guardar el legajo como lo había encontrado, con la hoja oficio todavía e
 
 Lucía había dicho ese código en la sala de Bariloche: que en 1953 esa piedra se llamaba H-9 y estaba tibia. Pedro no la había entendido entonces. Le sacó una foto sin tocarla.
 
-La caja de cartón de al lado tenía pegado en la tapa un índice de 1997, una hoja a máquina con renglones cortos: «Caja 44: sin novedad». «Caja 45: v. índice 1979». «sobre CAB: entregado; constancia en poder del destinatario». Pedro fotografió la tapa con todo lo demás y se enderezó. Por la ventana, la punta encendida ya no estaba.
+La caja de cartón de al lado tenía pegado en la tapa un índice de 1997, una hoja a máquina con renglones cortos: «Caja 44: sin novedad». «Caja 45: v. índice 1979». «sobre Centro Atómico Bariloche: entregado; constancia en poder del destinatario». Pedro fotografió la tapa con todo lo demás y se enderezó. Por la ventana, la punta encendida ya no estaba.
 
 * * *
 
-La linterna entró antes que ella y le dio en la cara. Detrás venía una teniente de navío joven, de fajina, con un teléfono en la mano de la linterna y otro en el bolsillo del pecho.
+La luz de un teléfono entró primero y le dio en la cara. La traía una teniente de navío joven, de fajina, con otro teléfono en el bolsillo del pecho.
 
 —Capitán Freire. —Bajó la luz al pecho de él—. Dejá eso en la caja, por favor.
 
@@ -142,7 +142,7 @@ Pedro dejó la hoja oficio arriba de la pila, donde la había tenido abierta. La
 
 Pedro la apagó. El teléfono le quedó en la mano, con la pantalla negra, a la vista de los dos.
 
-—Esto es material del AE en reorganización. No tenés acceso.
+—Esto es material del Especial 45 en reorganización. No tenés acceso.
 
 —Vine a buscar el legajo de mi padre.
 
@@ -230,7 +230,7 @@ Buscó el recibo en una carpeta y se lo mostró. Donde iba el nombre del que pag
 
 —La trajo un señor, en efectivo. Un señor muy amable. —Le vio el sobre en la mano—. No se preocupe, que no es un desconocido. Es el mismo que en abril vino por las llaves de la casa de don Javier, usted ya se había ido. El sábado 18. Quería traerle el abrigo del ropero, por el frío. Las devolvió el lunes, como había dicho.
 
-Detrás de ella, en un tablero, colgaban las llaves de los residentes, cada una con su apellido. Pedro guardó el sobre en la campera.
+Detrás de ella, en un estante, estaban los sobres con los papeles de los residentes, cada uno con su apellido. Las llaves de la casa del Puerto habían estado fuera de su sobre del sábado al lunes, y el domingo a la noche el hombre de la escalera había abierto con llave. Pedro guardó el sobre en la campera.
 
 —Desde hoy, nadie retira nada de mi padre sin llamarme a mí —dijo—. Ni llaves ni ropa. Ni un papel.
 
@@ -262,7 +262,7 @@ El lunes, al salir del agua en la escollera, vio dos camiones grises que salían
 
 > La Armada Argentina informa que en la noche del sábado 20 de junio un oficial superior en situación de retiro ingresó sin autorización a dependencias de la Base Naval Mar del Plata en proceso de reorganización. […] El causante, que presenta episodios de desorientación de público conocimiento, fue asistido por personal de la Institución. […] La Institución lamenta lo ocurrido y acompaña a su familia.
 
-A la tarde, un portal de la ciudad lo levantó con un párrafo de más: «Según pudo saber este medio, el oficial había sido atendido en mayo en la guardia del hospital de San Antonio Oeste por un cuadro de amnesia global transitoria». En esa guardia, de madrugada, Pedro había firmado que no quería ir a Viedma. Cerró el portal y dejó el teléfono en la mesa de la cocina, con la pantalla para arriba. Al Tito no le contestó.
+A la tarde, un portal de la ciudad lo levantó con un párrafo de más: «Según pudo saber este medio, el oficial había sido atendido en mayo en la guardia del hospital de San Antonio Oeste por un cuadro de amnesia global transitoria». En esa guardia, de madrugada, la médica había dicho «podría ser», y Pedro había firmado que no quería ir a Viedma a hacerse la tomografía para descartar otras causas. Cerró el portal y dejó el teléfono en la mesa de la cocina, con la pantalla para arriba. Al Tito no le contestó.
 
 Esa noche sonó el teléfono. En la pantalla decía «Malena». Pedro la había dejado sonar muchas veces desde abril. Lo agarró y atendió.
 

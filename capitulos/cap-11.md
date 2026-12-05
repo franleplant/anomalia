@@ -1,6 +1,6 @@
 # Cumplió
 
-Lucía puso la astilla sobre la mesa de la sala común, envuelta en el pañuelo. Pedro corrió el pañuelo hasta el borde, cerca de su padre. Javier estaba de cara a la ventana, del lado del mar, que desde Los Tilos no se veía.
+Lucía puso la astilla sobre la mesa de la sala común, envuelta en el pañuelo. Pedro corrió el pañuelo hasta el borde, cerca de su padre, y lo abrió. Javier estaba de cara a la ventana, del lado del mar, que desde Los Tilos no se veía.
 
 Rosa vino del office con el termo. Miró la astilla y después a Pedro.
 
@@ -146,7 +146,7 @@ Malena alineó las fotocopias contra la regla y le preguntó a Lucía:
 
 —Llame. Atiendo cuando puedo.
 
-—¿Y el recibo, ahora sí? —le dijo a su padre.
+—¿Y el recibo de San Antonio Este, ahora sí? —le dijo a su padre.
 
 —No.
 
@@ -158,11 +158,11 @@ Malena alineó las fotocopias contra la regla y le preguntó a Lucía:
 
 Pedro levantó las tazas y las llevó a la pileta. Habló de espaldas:
 
-—¿Quién te pasó lo de Zubiría?
+—¿Quién te pasó estos papeles?
 
 —Una fuente.
 
-Malena cerró la carpeta con la regla adentro. En la puerta le habló bajo, solo a él:
+Malena dejó las fotocopias sobre la mesa y cerró la carpeta con la regla adentro. En la puerta le habló bajo, solo a él:
 
 —Chau, pa.
 

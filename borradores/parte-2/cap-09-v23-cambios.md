@@ -23,3 +23,10 @@ Base: `capitulos/cap-09.md` (= v23 copiada). Palabras: 2083 → 2096.
    - Ajuste: el plan proponía «Su auto»; la oración anterior termina en «ella» (la mujer de las botas), y «Su» quedaba con dos referentes. «El auto de Pedro» nombra al dueño sin agregar información. La cita de P-107 que actualiza continuidad es esta.
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+
+1. AJUSTA · «Después del blanco, Pedro salió a buscar leña…» → «El sábado, después de la prueba con el plomo, Pedro salió a buscar leña…»
+2. AJUSTA · «El auto de Pedro había pasado dos semanas estacionado frente al hotel, a la vista de cualquiera.» → «Durante dos semanas, Pedro había estacionado su auto frente al hotel, a la vista de cualquiera.»
+
+Salteados: ninguno.

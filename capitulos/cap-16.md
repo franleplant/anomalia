@@ -18,13 +18,13 @@ El domingo a la noche había llamado a Los Tilos desde un hotel de El Cruce con 
 
 Pedro cortó y se quedó con el teléfono en la mano, frente al lago.
 
-El lunes había entrado en la huella con el auto alquilado. En la segunda curva, entre unos ñires pelados, levantó el pie del acelerador. Los caños del guardaganado le golpearon el volante.
+El lunes había entrado en la huella con el auto alquilado, guiado por la dirección que se veía en la foto del sobre que le había mandado Lucía. En la segunda curva, entre unos ñires pelados, levantó el pie del acelerador. Los caños del guardaganado le golpearon el volante.
 
 Ahora, desde el escalón, Pedro se dio vuelta. El auto estaba donde lo había dejado, con la trompa hacia la casa y la ventana de la cocina a la altura de los ojos del que maneja. Detrás de ese vidrio, una tarde de mayo de los noventa, había estado el viejo. Pedro lo había mirado por el parabrisas todo lo que duró el té, con el motor en marcha y el uniforme puesto. Cuando el viejo se asomó, Pedro le sostuvo la mirada.
 
 Olaciregui había bajado del auto con un paquete chico, envuelto en papel de confitería. «Esperame acá». Había golpeado una vez y había entrado por esta puerta, la misma.
 
-Podía volver a la ruta. Lo del recibo se lo había contado a una sola persona, a Lucía. Malena lo había leído por encima de su hombro, y nada más. Golpeó con la palma abierta.
+Podía volver a la ruta. Lo del recibo se lo había contado a una sola persona, a Lucía. Malena lo había leído por encima de su hombro. Golpeó con la palma abierta.
 
 —Señor Yáñez. Me llamo Pedro Freire. Mi padre es Javier Freire, marinero de la Armada. En julio de 1945, en San Antonio Este, firmó un recibo como testigo. Se lo hizo firmar un oficial de apellido Zubiría.
 
@@ -86,7 +86,7 @@ Eligió la silla que daba a la puerta. Tomás se sentó en el banco de la ventan
 
 —Nadie.
 
-—El visitante viene una vez por año. ¿Sabe que usted está acá?
+—El visitante suele venir una vez por año, el primer domingo de mayo. ¿Sabe que usted está acá?
 
 —No.
 
@@ -174,7 +174,7 @@ Pedro secó el plato con el repasador.
 
 Pedro pensó en la astilla, que a esa hora estaba en un bolsillo de Lucía, y en la mano abierta de su padre encima de ella, en Los Tilos.
 
-—No sé —dijo—. Ochenta años callado. Ahora, de noche, le dice a la enfermera que ella estaba de guardia.
+—No sé —dijo—. Ochenta años callado. Ahora le dice a la enfermera que ella estaba de guardia.
 
 —¿Ella le cree?
 
@@ -194,7 +194,7 @@ Pedro había visto eso en Los Tilos, en su padre, en mitad de un parte de servic
 
 El té estaba frío. Tomás lo tomó igual.
 
-—¿Dónde está? —preguntó Pedro.
+—¿Dónde dejaron al que quedó vivo? —preguntó Pedro.
 
 Tomás llamó a la gata con un chasquido y la gata volvió. Se la puso en la falda y le alisó el pelo con la palma, del cuello a la cola.
 
@@ -300,15 +300,15 @@ Antes de escribir lo otro miró por el espejo. La ruta estaba vacía hasta la cu
 
 > Después le cuento.
 
-Lo mandó. Dejó el auto en un ensanche, más cerca de la ruta que de la casa del viejo, y bajó por una senda de pescadores hasta una playa de canto rodado. En la punta había un hombre con una caña, mirando su boya.
+Lo mandó. Dejó el auto en un ensanche, más cerca de la ruta que de la casa del viejo, y bajó por una senda de pescadores hasta una playa de canto rodado. Quería ver desde la costa la parte baja de la ladera, la que el viejo había mirado con la taza en el aire. En la punta había un hombre con una caña, mirando su boya.
 
 Enfrente, del otro lado del Brazo, al pie de la ladera, casi contra la piedra, había una lancha. Arriba, en la ruta, pasó un auto.
 
 Pedro sacó del bolsillo unos prismáticos chicos. Era una lancha de trabajo. Buscó una identificación en el casco. No vio nombre ni bandera.
 
-Estaba fondeada a menos de un largo de la piedra, con un cabo de popa tendido a la roca. En la proa, un hombre seguía largando cabo, mano sobre mano, y el cabo entraba al agua casi derecho. Sobre un fondo que subiera hacia la costa, habría quedado tendido. Este bajaba a pique: el ancla tenía que estar muy abajo, al pie mismo de la ladera.
+Estaba fondeada a menos de un largo de la piedra, con un cabo de popa tendido a la roca. En la proa, un hombre seguía largando el cabo, mano sobre mano. Este bajaba a pique: el ancla tenía que estar muy abajo, al pie mismo de la ladera.
 
-En la borda se sentaron dos hombres de negro, con capucha y tanques. Se dejaron caer de espaldas y el agua gris los borró. Con la lancha ahí, iban a bajar pegados a la piedra, uno detrás del otro, por el cabo del ancla. El de la caña recogió la línea, cambió la carnada y volvió a tirar.
+En la borda se sentaron dos hombres de negro, con capucha y tanques. Se dejaron caer de espaldas y el agua gris los borró. El de la caña recogió la línea, cambió la carnada y volvió a tirar.
 
 Pedro buscó algo para escribir. Tenía la birome del hotel y el tique de la cena del domingo. Tomó el rumbo de la lancha con la brújula del teléfono y escribió en el dorso, apoyado en la rodilla: «Mar. 9. Lancha sin nombre, al 300 desde la playa, contra la ladera. Mucho cabo. Cae a pique. 2 buzos. 11.40».
 

@@ -44,3 +44,14 @@ Base: copia de `capitulos/cap-19.md` (v33). Plan: `informes/refinado/plan-parte-
    - Sale, como en el plan, «El lote y la causa se iban a quedar en Bariloche.»
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+
+1. BLOQUEANTE · «Sintió que Julián le apretaba la muñeca, y abrió la mano. La piedra cayó en la cajita, y bajo sus dedos Nadia apretó el botón.» → «Sintió que Julián le apretaba la muñeca, y abrió la mano. Con la piedra todavía en el aire, Nadia apretó el botón, y Lucía sintió el clic en la mano izquierda, debajo de los dedos de Nadia.»
+2. BLOQUEANTE · «—Porque lo vi el sábado: mientras están afuera, nadie tiembla.» → «—Porque el jueves estuve fuera de la ronda y los miré: mientras están afuera, nadie tiembla.» (cap-17: el jueves Lucía observó la ronda desde afuera).
+3. BLOQUEANTE · «Si la astilla le había mostrado a su padre, la pieza grande del fondo del galpón lo tenía entero,» → «Si la piedra del Umbral le había mostrado a su padre, quizá la pieza grande del fondo del galpón lo guardaba entero,»
+4. AJUSTA · «la astilla en la palma desnuda, la pesa frenada un minuto con la mano.» → «la astilla entre la palma desnuda y la pesa, y la pesa quieta en el arco durante un minuto.»
+5. AJUSTA · «Lo dijo por Funes, …: que a la astilla la buscaran lejos de su bolsillo, aunque fuera en el de Pedro.» → «Lo dijo por Funes, …: que Funes creyera la astilla en manos de Pedro y no le revisara el bolsillo a ella.»
+6. AJUSTA · «Julián fue detrás de él, a un paso de la cajita. Por el humo, Ismael dio la vigilia por cumplida antes del alba.» → «—Con este humo, bajamos sin esperar el solsticio —dijo.» (párrafo propio de Ismael) seguido de «Julián fue detrás de él, a un paso de la cajita.»
+
+Salteados: ninguno.

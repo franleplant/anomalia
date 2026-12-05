@@ -18,9 +18,9 @@
 
 > Me estaban leyendo.
 
-Lo había empezado en la sala y lo había terminado en la mesa de la cocina, con la luz gris del lago sobre la hoja. Habían vuelto en remís desde la barrera; Pedro tenía las llaves del auto de ella, que había quedado en el Centro.
+La hoja la había empezado en la sala y la había terminado en la mesa de la cocina, con la luz gris del lago encima. Habían vuelto en remís desde la barrera; Pedro tenía las llaves del auto de ella, que había quedado en el Centro.
 
-A la derecha de cada renglón, la columna angosta de las unidades estaba vacía. Empezó a poner una temperatura al lado del péndulo y levantó la lapicera antes del número: el aliento era de otro, y ella había mirado desde unos ojos más altos que los suyos. Ningún renglón tenía hora ni lugar, nada que llevara a un instrumento. Sumó con margen lo que tardaba en verse cada cosa y no le dio ni una hora. El cronómetro decía otra cosa. Las guías que conocía pedían tachar con una raya los espacios en blanco, para que nadie escribiera ahí después. Dejó los suyos abiertos.
+A la derecha de cada renglón, la columna angosta de las unidades estaba vacía. Empezó a poner una temperatura al lado del péndulo y levantó la lapicera antes del número: el aliento era de otro, y ella había mirado desde unos ojos más altos que los suyos. Sumó con margen lo que tardaba en verse cada cosa y no le dio ni una hora. El cronómetro decía otra cosa. Dejó las casillas sin tachar.
 
 A las doce sonó el teléfono. Era el de la gerencia, el de la faja.
 
@@ -94,11 +94,11 @@ Lucía se rio con la boca llena, y él también, por primera vez desde que habí
 
 Lucía raspó el fondo del táper con la cuchara. Facundo se guardó el teléfono y abrió la puerta.
 
-—La armó y la desarmó dos veces —dijo—. La estación. En el galpón, el domingo.
+—Gastón armó y desarmó la estación magnética dos veces —dijo—. En el galpón, el domingo.
 
 El miércoles a la tarde Pedro llegó en el auto de ella y habló de pie.
 
-—El gendarme de la ronda me paró en la barrera —dijo—. Se lo contó el de la mañana. El lunes, a la media hora, el del acompañante volvió a pie desde la Bustillo. Le pidió la planilla del domingo y le sacó una foto. Ya sabe dónde vive usted. Ya sabe que la astilla la tengo yo.
+—El gendarme de la ronda me paró en la barrera —dijo—. Se lo contó el de la mañana. El lunes, a la media hora de irnos nosotros, el del acompañante volvió a pie desde la Bustillo. Le pidió la planilla del domingo y le sacó una foto. Ya sabe dónde vive usted. Ya sabe que la astilla la tengo yo.
 
 —En la planilla no está mi dirección.
 
@@ -132,7 +132,7 @@ El teléfono de Pedro vibró sobre la mesa. En la pantalla decía «Malena». É
 
 Ella abrió la canilla y llenó la pava.
 
-—El viernes —dijo—. Y no le aviso a nadie del Centro.
+—El viernes —dijo—. Y no le aviso a nadie del Centro. Usted consiga plomos de pesca y un carrete de nailon para armar un péndulo.
 
 El jueves, mientras armaba el bolso, le escribió Kreimer.
 
@@ -160,7 +160,7 @@ Pedro se acercó con las manos negras de hollín y leyó la planilla de pie.
 
 Ella dio vuelta el lápiz.
 
-—Un péndulo que se para se cronometra —dijo—. Lo suelto siempre desde la misma marca. Primero solo, para saber lo que tarda sin nada. Después, con la astilla en la mano, le pido que se pare.
+—Un péndulo que se para se cronometra —dijo—. Primero solo, para saber lo que tarda sin nada. Después, con la astilla en la mano, le pido que se pare.
 
 —¿Y lo que usted pierde?
 

@@ -30,3 +30,11 @@ Base: `capitulos/cap-08.md` (= v24 copiada). Palabras: 1663 → 1637.
    - Después: «—Un péndulo que se para se cronometra —dijo—. Primero solo, …»
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+
+1. AJUSTA · «Dejó las casillas abiertas.» → «Dejó las casillas sin tachar.»
+2. AJUSTA · «—Gastón armó y desarmó la estación dos veces —dijo—.» → «—Gastón armó y desarmó la estación magnética dos veces —dijo—.»
+3. AJUSTA · «Usted consiga plomos de pesca y un carrete de nailon.» → «Usted consiga plomos de pesca y un carrete de nailon para armar un péndulo.»
+
+Salteados: ninguno.

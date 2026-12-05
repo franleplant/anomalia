@@ -33,3 +33,13 @@ Base: copia de `capitulos/cap-16.md` (v22). Plan: `informes/refinado/plan-parte-
    - Ancla P-065 («Este bajaba a pique: el ancla tenía que estar muy abajo, al pie mismo de la ladera.») y «Mucho cabo. Cae a pique.» del tique quedan literales.
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+
+1. BLOQUEANTE · «—El visitante viene una vez por año, el primer domingo de mayo.» → «—El visitante suele venir una vez por año, el primer domingo de mayo.»
+2. AJUSTA · «siguiendo el remitente de la foto del sobre que le había mandado Lucía» → «guiado por la dirección que se veía en la foto del sobre que le había mandado Lucía»
+3. AJUSTA · «—¿Dónde lo dejaron? —preguntó Pedro.» → «—¿Dónde dejaron al que quedó vivo? —preguntó Pedro.»
+4. AJUSTA · «…hasta una playa de canto rodado, a mirar desde la costa la parte baja de la ladera que el viejo no había dejado de mirar.» → «…hasta una playa de canto rodado. Quería ver desde la costa la parte baja de la ladera, la que el viejo había mirado con la taza en el aire.»
+5. AJUSTA · «un hombre seguía largando cabo, mano sobre mano, y el cabo entraba al agua casi derecho. Este bajaba a pique…» → «un hombre seguía largando el cabo, mano sobre mano. Este bajaba a pique…»
+
+Salteados: ninguno.

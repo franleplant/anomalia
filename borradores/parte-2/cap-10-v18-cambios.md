@@ -45,3 +45,12 @@ Base: `capitulos/cap-10.md` (= v18 copiada). Palabras: 2197 → 2129.
     - Después: «Esa misma noche, Lucía vio primero los guantes, en la góndola del pan…»
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+
+1. AJUSTA · «Los agentes volvieron del pabellón viejo con el inventario del secuestro…» → «Los agentes, que el comisario había mandado al pabellón viejo, volvieron con el inventario del secuestro…»
+2. AJUSTA · «Antes de que se fueran, le dieron los papeles. El de la CNEA la suspendía…» → «Antes de que se fueran, le entregaron la resolución de la CNEA. La suspendía…»
+3. AJUSTA · «Dos horas y media, dos y veinticinco, dos y media: lo que había estado ido cada vez.» → «Dos horas y media, dos y veinticinco, dos y media: lo que, supuso, había durado cada ausencia de su padre.»
+4. AJUSTA · «Fue escribiendo junto a cada ciudad lo que daba el campo. El de Mar del Plata era más bajo que el de Bariloche.» → «Fue escribiendo junto a cada ciudad la intensidad del campo magnético: cuanto más baja, más honda la Anomalía. La de Mar del Plata era más baja que la de Bariloche.»
+
+Salteados: ninguno.

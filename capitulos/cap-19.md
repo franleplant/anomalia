@@ -1,6 +1,6 @@
 # La ronda del solsticio
 
-El péndulo colgaba de la soga del tendedero, en el medio del patio, y la pesa de un kilo apuntaba a la tierra sin un temblor. En la mesa de chapa, debajo, Lucía tenía desplegada la carta de Tomás Yáñez, sujeta con una piedra del patio, al lado de la planilla. El pañuelo de Javier estaba atado junto al cronómetro.
+El sábado a la mañana, en el patio del hostal de Capilla, el péndulo colgaba de la soga del tendedero, y la pesa de un kilo apuntaba a la tierra sin un temblor. En la mesa de chapa, debajo, Lucía tenía desplegada la carta de Tomás Yáñez, sujeta con una piedra del patio, al lado de la planilla. El pañuelo de Javier estaba atado junto al cronómetro.
 
 La posdata era lo último de la hoja, en pluma, con la misma letra inclinada del resto:
 
@@ -16,7 +16,7 @@ Nadia entró al patio pasadas las diez a avisarle a qué hora la pasaban a busca
 
 Lucía desató el pañuelo. La astilla salió gris y mate contra la tela, del largo de un dedo. Nadia la vio salir y levantó el cronómetro, con el pulgar en el botón.
 
-Lucía empujó la pesa con un dedo y la hizo oscilar. Se apoyó la astilla en la palma desnuda, cerró la mano contra la pesa en el borde del arco y contó sesenta. La pesa se quedó ahí, sin volver. Soltó la astilla sobre el pañuelo, y Nadia apretó el botón.
+Lucía repitió el ensayo del jueves: la astilla entre la palma desnuda y la pesa, y la pesa quieta en el arco durante un minuto. Soltó la astilla sobre el pañuelo, y Nadia apretó el botón.
 
 —Once minutos —dijo Nadia. Tenía dos dedos en la muñeca de Lucía, y no los sacó—. Y está bradicárdica, doctora.
 
@@ -30,7 +30,7 @@ Lucía había pasado la columna de mayo en limpio a una hoja nueva, con los deci
 
 > Costo de 60 s de contacto (min)
 >
-> Bariloche: 25
+> Bariloche: 25,7
 >
 > MdP: 17,3 / esp. 18,8
 >
@@ -74,7 +74,7 @@ La astilla estaba en el bolsillo derecho del pantalón, envuelta en el pañuelo,
 
 Funes le miró el bolsillo derecho y tardó en correrse. Fue a la ronda, justo a la derecha de Julián, dos lugares más allá de ella, con la mochila detrás de los talones. Nadia se acomodó a la izquierda de Lucía. Cuando la luna se fue detrás de las sierras, Ismael pidió los frontales apagados y el pastizal desapareció. Quedó el pueblo abajo, y el crujido de las mantas plateadas al caer al pasto. Se sacaron los guantes. Ismael abrió la cajita de madera, le puso a Lucía la piedra en la palma derecha, dejó la cajita abierta en el piso, a sus pies, y fue a ocupar su lugar enfrente, con la túnica clara.
 
-La piedra estaba más caliente que la mano. En la izquierda tenía el cronómetro de su padre en marcha, y los dedos de Nadia cerrados sobre los suyos alrededor de la caja de metal. Le había pedido a Nadia una sola cosa: que cuando volviera le sacara el cronómetro de la mano y anotara la hora de cada uno, y que a los que volvieran antes les pidiera la hora de su propio teléfono. Julián, a la derecha, le tomó la muñeca con una mano más fría que la suya.
+La piedra estaba más caliente que la mano. En la izquierda tenía el cronómetro de su padre, y los dedos de Nadia cerrados sobre los suyos alrededor de la caja de metal. Le había pedido a Nadia una sola cosa: que cuando volviera le sacara el cronómetro de la mano y anotara la hora de cada uno, y que a los que volvieran antes les pidiera la hora de su propio teléfono. Julián, a la derecha, le tomó la muñeca con una mano más fría que la suya.
 
 —Antes de empezar, la cuenta —dijo Lucía, en voz alta, para que la oyeran los de la otra punta—. Esto cuesta lo que cuesta y se reparte entre todos. El foco paga más. Yo voy a pagar más o menos la séptima parte. Ustedes, entre media hora y tres cuartos cada uno. El que no quiera pagar eso, que suelte ahora.
 
@@ -88,7 +88,7 @@ Ismael dio la fórmula. Pidió permiso para subir, en plural y despacio, y la ro
 
 —Subimos —dijo Ismael.
 
-Sintió que Julián le apretaba la muñeca, y abrió la mano. La piedra cayó en la cajita.
+Sintió que Julián le apretaba la muñeca, y abrió la mano. Con la piedra todavía en el aire, Nadia apretó el botón, y Lucía sintió el clic en la mano izquierda, debajo de los dedos de Nadia.
 
 Una mano con cal en las uñas entra en un cajón de piedras al lado de una estufa, y se cierra sobre la más caliente. Al fondo del galpón hay otro cajón abierto, y adentro algo curvo, gris, mate, del largo de un hombre acostado. Una muchacha rapada dice nombres y no para. Un hombre con uniforme de las SS apoya la palma en lo gris, una vez, mirando hacia la puerta, y la saca. Un muchacho en una rompiente, con el agua a la cintura. Una mano de hombre en la consola de un auto, sobre una piedra negra. Una cámara de piedra, y dos cuerpos en el piso. Ella, vista desde arriba, inclinada sobre la bomba de vacío.
 
@@ -116,13 +116,17 @@ La mano de Pedro en la consola tenía tres semanas. La piedra seguía escribiend
 
 Ismael bajó los brazos. Buscó a Lucía con la cara, delante de todos.
 
-—Y la otra. La que tocó el señor de la barranca.
+—Y la otra. La que tocó el señor del auto.
 
 —La tiene él.
 
-Funes estaba a dos lugares, con la culata que ella le había visto el jueves en la mochila: que a la astilla la buscaran lejos de su bolsillo, aunque fuera en el de Pedro. Nadia le sacó la planilla de la mano y la guardó en la mochila.
+Lo dijo por Funes, que estaba a dos lugares, con la culata que ella le había visto el jueves en la mochila: que Funes creyera la astilla en manos de Pedro y no le revisara el bolsillo a ella. Nadia le sacó la planilla de la mano y la guardó en la mochila.
 
-Ismael se agachó, cerró la cajita y se la llevó contra el pecho. Julián fue detrás de él, a un paso de la cajita. Bajaron por la senda hacia la portada, y Julián se le puso al lado en la parte más empinada, donde había que bajar de costado.
+Ismael se agachó, cerró la cajita y se la llevó contra el pecho.
+
+—Con este humo, bajamos sin esperar el solsticio —dijo.
+
+Julián fue detrás de él, a un paso de la cajita. Bajaron por la senda hacia la portada, y Julián se le puso al lado en la parte más empinada, donde había que bajar de costado.
 
 —¿Usted vio todo porque le preguntó así? —dijo, en voz baja.
 
@@ -178,7 +182,7 @@ Una llovizna fina empezó a la tarde. Lucía fue a la comisaría caminando y cal
 
 —¿Y usted cómo sabe que no tiembla? —dijo el comisario, sin tocar la tapa.
 
-—Porque lo medí en otro.
+—Porque el jueves estuve fuera de la ronda y los miré: mientras están afuera, nadie tiembla.
 
 El comisario escribió en el renglón de observaciones «Según la declarante, horas, no días», y Lucía firmó al pie. Se guardó la tapa en el bolsillo antes de salir. El lunes a la mañana Nadia amplió la denuncia, con una foto de Julián impresa en un kiosco, y la causa pasó al fiscal de Cruz del Eje. Lucía no entró.
 
@@ -274,7 +278,7 @@ Del otro lado se oía la radio de la cocina. Lucía tenía la frase entera: *lo 
 
 Cortó. Pagó la llamada y llevó el bolso a la terminal.
 
-En el banco de la terminal, con el bolso entre los pies, sacó la planilla. A su padre entero lo tenía la pieza grande, la del fondo del galpón, y un viejo del Brazo Última Esperanza le había escrito en mayo que sabía dónde estaba. El lote y la causa se iban a quedar en Bariloche. Ella iba a seguir hasta el Brazo.
+En el banco de la terminal, con el bolso entre los pies, sacó la planilla. Si la piedra del Umbral le había mostrado a su padre, quizá la pieza grande del fondo del galpón lo guardaba entero, y un viejo del Brazo Última Esperanza le había escrito en mayo que sabía dónde estaba lo que ella buscaba. Ella iba a seguir hasta el Brazo.
 
 Arrancó una hoja en blanco del final de la planilla y escribió, para Tomás Yáñez, en letra de imprenta:
 

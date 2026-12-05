@@ -20,3 +20,9 @@ Base: `capitulos/cap-11.md` (= v31 copiada). Palabras: 1684 → 1696.
    - Después: «Malena dejó las fotocopias sobre la mesa y cerró la carpeta con la regla adentro.»
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+
+1. AJUSTA · «—¿Y el recibo de San Antonio, ahora sí? —le dijo a su padre.» → «—¿Y el recibo de San Antonio Este, ahora sí? —le dijo a su padre.»
+
+Salteados: ninguno.

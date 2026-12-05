@@ -8,11 +8,11 @@ Desde la estufa, a dos metros, Funes la contaba con el dedo. Nadia le había dic
 
 —Ya termino —dijo Lucía, con la sonda donde estaba.
 
-Viajó sola, con la astilla en el bolsillo de la campera, envuelta en el pañuelo de Javier.
+Había llegado a Capilla del Monte el jueves a la mañana, sola, con la astilla en el bolsillo de la campera, envuelta en el pañuelo de Javier.
 
-El número se asentó en poco más que el aire de la sala. La madera aislaba. Ismael venía de la cocina con un termo, en campera de *jean*, más bajo que en el video.
+Ismael venía de la cocina con un termo, en campera de *jean*, más bajo que en el video.
 
-Ismael dejó el termo en una silla y abrió la cajita. Adentro, sobre un paño de terciopelo azul, había una piedra gris del tamaño de una nuez. Ismael la levantó del paño con dos dedos, el índice y el mayor, y se la mostró de cerca.
+Lucía retiró la sonda. Ismael dejó el termo en una silla y abrió la cajita. Adentro, sobre un paño de terciopelo azul, había una piedra gris del tamaño de una nuez. Ismael la levantó del paño con dos dedos, el índice y el mayor, y se la mostró de cerca.
 
 —Mi abuelo era albañil en Huemul, en el 50 —dijo—. Esta la sacó del cajón de descarte del Laboratorio 2. Se la llevó porque estaba tibia.
 
@@ -30,7 +30,7 @@ Lucía lo anotó en la planilla, sin cifra: «I. retira los dedos: queda quieto,
 
 —La piedra está viva, hermanos —dijo Ismael, vuelto hacia el círculo, seis o siete sentados en las sillas—. Lo dice la física.
 
-—Lo dice un termómetro que compré en Córdoba, en una sola medición —dijo Lucía—. Sin blanco y sin repetir.
+—Lo dice un termómetro, en una sola medición —dijo Lucía.
 
 —Esta noche el foco es el maestro —le dijo alguien desde el círculo—. El que pide.
 
@@ -68,7 +68,7 @@ El hombre de la puerta había sacado el teléfono y lo tenía a la altura del pe
 
 Funes fue hasta la puerta, se puso entre el teléfono y la vitrina y le apoyó al hombre una mano en el codo. El americano bajó el teléfono, recorrió la sala con la vista hasta Lucía y se dejó llevar a la calle. Escupió el chicle en un papel y se subió a la *pick-up*. En la vereda, Funes miraba la esquina por donde había doblado.
 
-—¿Quién era? —preguntó Ismael cuando entró.
+—¿Quién era? —preguntó Ismael cuando Funes entró.
 
 —Un turista, maestro. Preguntaba por el cerro —dijo sin mirar a Lucía, y llamó a dos muchachos del círculo—. Esta noche el perímetro lo hago yo. Ustedes, la columna de atrás.
 
@@ -76,9 +76,9 @@ Al pasar al lado de Lucía, le miró el bolsillo.
 
 * * *
 
-En la pieza del hostal, Lucía colgó la pesa de un kilo de la percha de la puerta y apoyó el teléfono contra el vaso del baño. Empujó la pesa, le apoyó la astilla con la palma desnuda en el borde del arco, contó sesenta y abrió la mano sobre el pañuelo.
+En la pieza del hostal, Lucía repitió el ensayo de un kilo y un minuto y lo filmó con el teléfono.
 
-En el video se vio de pie junto a la puerta, con la mano abierta, sin un parpadeo hasta los trece minutos y doce segundos. Era la cifra más baja de la planilla y la única lejos del mar. La anotó en lápiz debajo de las de mayo, con su signo de pregunta: «Capilla: ¿13?».
+En el video se vio de pie junto a la puerta, con la mano abierta: desde que soltaba la astilla hasta el primer parpadeo pasaban trece minutos y doce segundos. Era la cifra más baja de la planilla, medida lejos del mar. La anotó en lápiz debajo de las de mayo, con su signo de pregunta: «Capilla: ¿13?».
 
 * * *
 
@@ -186,7 +186,7 @@ Se levantó y fue a buscar a su hermana. Lucía dio vuelta la hoja.
 
 Sumó las filas con los dedos entumecidos: unas diecinueve horas entre todos, y tres de esas eran de Ismael. Los que habían estado al lado de Ismael en la ronda, Julián y la mujer del gorro rojo, habían tardado más que los de lejos. Escribió abajo de la suma: «I.: 3 h de ~19. ¿1/6? ¿1/7?».
 
-Si Ismael hubiera subido solo, pidiendo lo mismo, todo eso era de él. Ella quería pedir una noche de noviembre de 1997: su padre entrando al Centro. Sola, con la astilla, podía costarle un día. En una ronda, si una noche de datos alcanzaba para creerle a la suma, unas horas.
+Si Ismael hubiera subido solo, pidiendo lo mismo, todo eso era de él. Ella quería pedir una noche de noviembre de 1997, de las que su padre había anotado con sus horas en el papel del cronómetro: verlo entrar al Centro y saber si estaba sobrio. Si esa cuenta valía también para la astilla, sola podía costarle lo de toda la ronda junta: casi un día. En una ronda, si una noche de datos alcanzaba para creerle a la suma, unas horas.
 
 Se levantó con la manta de Nadia sobre los hombros y fue hasta Ismael. Funes estaba a su lado.
 

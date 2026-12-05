@@ -10,13 +10,9 @@ La gerencia la había citado el miércoles a las nueve en la sala del TOF-SIMS p
 
 —«Sesiones del equipo con el usuario de la investigadora, el 22 de abril a las 03.12 y el 3 de mayo en horario nocturno, la última con la observación “muestra no inventariada”».
 
-La de las tres y doce le cayó a su nombre. Lucía no la discutió.
+La de las tres y doce, cuando ella dormía en Melipal, también le cayó a su nombre. Lucía no la discutió.
 
-El perito se puso guantes de nitrilo, cortó con una trincheta la faja nueva del desecador y sacó de la caja un sobre de papel madera.
-
-—Cero cero treinta y uno, cortada —leyó, con la faja vieja en la punta de los dedos.
-
-Los agentes volvieron del pabellón viejo con el inventario del secuestro, que abría el acta: «Se secuestran trescientas tres (303) cajas». Lucía bajó por la lista. De la H-40 se pasaba a la H-42.
+Los agentes, que el comisario había mandado al pabellón viejo, volvieron con el inventario del secuestro, que abría el acta: «Se secuestran trescientas tres (303) cajas». Lucía bajó por la lista. De la H-40 se pasaba a la H-42: la caja de plomo de abril no estaba.
 
 —Acá dice «muestra no inventariada» —dijo el comisario—. ¿Y la muestra?
 
@@ -30,9 +26,9 @@ Kreimer llegó cuando ya bajaban las cajas, sin la bolsa de la panadería. Le ex
 
 —Gracias, Osvaldo.
 
-Él le alcanzó el acta. Lucía dio vuelta la hoja de la lista y siguió leyendo. Firmó debajo de su respuesta. Dos de Mantenimiento, que habían mirado todo desde la puerta, firmaron como testigos.
+Él le alcanzó el acta. Lucía dio vuelta la hoja de la lista y siguió leyendo. Firmó debajo de su respuesta.
 
-Antes de que se fueran, le dieron los papeles. El del juzgado le pedía un domicilio real y otro procesal, que avisara si cambiaba y que se presentara cuando la citaran. El de la CNEA la suspendía mientras durara la causa y dejaba el concurso «en suspenso». La firma digital decía las ocho y cuarto de esa mañana. Era la primera vez que la gerencia le contestaba algo antes de que ella preguntara. Lucía llamó a la defensoría oficial desde la escalera. La defensora oyó la hora de la firma y no se asombró: «Esto duerme mientras la CNEA no lo mueva, doctora. Usted fije domicilio y atienda el teléfono».
+Antes de que se fueran, le entregaron la resolución de la CNEA. La suspendía mientras durara la causa y dejaba el concurso «en suspenso». La firma digital decía las ocho y cuarto de esa mañana. Era la primera vez que la gerencia le contestaba algo antes de que ella preguntara. Lucía llamó a la defensoría oficial desde la escalera. La defensora oyó la hora de la firma y no se asombró: «Esto duerme mientras la CNEA no lo mueva, doctora. Usted fije domicilio y atienda el teléfono».
 
 En el pasillo, del teléfono de uno de Administración salía la voz del hombre de la túnica: «La piedra de Huemul». El muchacho bajó el volumen cuando ella pasó.
 
@@ -56,7 +52,7 @@ El jueves a la noche abrió la carpeta gris en la mesa de Melipal. En el sobre d
 
 > en Constituyentes, la mitad
 
-Dos horas y media, dos y veinticinco, dos y media. Copió el papel en la planilla, renglón por renglón, y dejó su letra al lado de la de él. Constituyentes estaba en Buenos Aires, en la otra punta del país.
+Dos horas y media, dos y veinticinco, dos y media: lo que, supuso, había durado cada ausencia de su padre. Copió el papel en la planilla, renglón por renglón, y dejó su letra al lado de la de él. Constituyentes estaba en Buenos Aires, en la otra punta del país.
 
 El viernes a las cinco Gastón la esperaba en un banco de la costanera, con dos cafés en vasos de papel y un puñado de servilletas. Le dio uno.
 
@@ -66,13 +62,9 @@ El viernes a las cinco Gastón la esperaba en un banco de la costanera, con dos 
 
 Gastón dibujó en una servilleta la costa, de Ushuaia a Buenos Aires, y encima una línea cerrada que se comía media Patagonia.
 
-—Adentro está la Anomalía. La línea la dibujamos nosotros, para ponernos de acuerdo. Cuanto más adentro, más hondo. Y la mancha camina. —Le agregó una flecha hacia el oeste—. Veinte kilómetros por año.
+—Adentro está la Anomalía. La línea la dibujamos nosotros, para ponernos de acuerdo. Cuanto más adentro, más hondo. Y la mancha camina. —Le agregó una flecha hacia el oeste—. Veinte kilómetros por año. —En otra servilleta dibujó África y, al sudoeste, una segunda mancha—. Desde hace unos años son dos. La de allá se ahonda más rápido que la nuestra. En algún momento esto se parte.
 
-—Dieciocho. Está en el trabajo que me mandaste en marzo.
-
-—Dieciocho es el promedio desde 1945. Ahora anda en veinte. —En otra servilleta dibujó África y, al sudoeste, una segunda mancha—. Desde hace unos años son dos. La de allá se ahonda más rápido que la nuestra. En algún momento esto se parte.
-
-Fue escribiendo un número junto a cada ciudad. El de Mar del Plata era más bajo que el de Bariloche.
+Fue escribiendo junto a cada ciudad la intensidad del campo magnético: cuanto más baja, más honda la Anomalía. La de Mar del Plata era más baja que la de Bariloche.
 
 —Mar del Plata está más adentro que nosotros —dijo Lucía.
 
@@ -80,7 +72,7 @@ Fue escribiendo un número junto a cada ciudad. El de Mar del Plata era más baj
 
 —Para una cuenta.
 
-—A mí me sacaron el usuario el 30 a la noche —dijo Gastón—. Y el lote. Osvaldo dijo que lo iba a ver, y no lo vio. —Le dio un sorbo al café—. ¿Vas a decir que no fui yo?
+—A mí me sacaron el usuario el 30 a la noche —dijo Gastón—. Y el lote. Osvaldo dijo que lo iba a ver, y no lo vio. —Le dio un sorbo al café—. ¿Vas a decir que la figura no la pasé yo?
 
 Lucía tenía el vaso vacío en la mano. Lo aplastó contra la rodilla.
 
@@ -88,7 +80,7 @@ Gastón esperó. Después juntó las servilletas, las guardó en el bolsillo de 
 
 * * *
 
-Lucía vio primero los guantes, en la góndola del pan: cuero gastado en la palma, una mano que no agarraba nada. El hombre estaba de espaldas, sin canasto, frente a los precios. Lucía dejó la harina en el estante y empujó el carrito hasta las cajas. En la fila buscó los guantes. No estaban. Sobre la entrada, un reloj daba la hora en números rojos.
+Esa misma noche, Lucía vio primero los guantes, en la góndola del pan: cuero gastado en la palma, una mano que no agarraba nada. El hombre estaba de espaldas, sin canasto, frente a los precios. Lucía dejó la harina en el estante y empujó el carrito hasta las cajas. En la fila buscó los guantes. No estaban. Sobre la entrada, un reloj daba la hora en números rojos.
 
 Su auto estaba en el extremo de la playa, de trompa a la entrada, contra el paredón del depósito, donde siempre había lugar. Abrió el baúl y fue metiendo las bolsas sin ordenarlas, la del pan arriba. Le faltaban dos cuando oyó una puerta de auto cerrarse en la fila de atrás.
 

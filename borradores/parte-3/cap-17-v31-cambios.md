@@ -37,3 +37,14 @@ Base: copia de `capitulos/cap-17.md` (v30). Plan: `informes/refinado/plan-parte-
    - Ancla P-029 («Si Ismael hubiera subido solo, pidiendo lo mismo, todo eso era de él.», «I.: 3 h de ~19. ¿1/6? ¿1/7?», la oración de Julián y la mujer del gorro rojo) queda literal.
 
 No aplicados: ninguno.
+
+## Arreglos de verificación
+
+1. BLOQUEANTE · «En el video se vio de pie junto a la puerta, con la mano abierta, sin un parpadeo hasta los trece minutos y doce segundos.» → «En el video se vio de pie junto a la puerta, con la mano abierta: desde que soltaba la astilla hasta el primer parpadeo pasaban trece minutos y doce segundos.»
+2. AJUSTA · «Ismael dejó el termo en una silla y abrió la cajita.» → «Lucía retiró la sonda. Ismael dejó el termo en una silla y abrió la cajita.»
+3. AJUSTA · «…repitió el ensayo de un kilo y un minuto, con el teléfono filmándola apoyado contra el vaso del baño.» → «…repitió el ensayo de un kilo y un minuto y lo filmó con el teléfono.»
+4. AJUSTA · «Era la cifra más baja de la planilla, y lejos del mar.» → «Era la cifra más baja de la planilla, medida lejos del mar.»
+5. AJUSTA · «…de las que su padre había anotado con horas perdidas:» → «…de las que su padre había anotado con sus horas en el papel del cronómetro:» (lo que anotó Raúl son pares de horas; la ausencia la deduce Lucía).
+6. AJUSTA · «Sola, con la astilla, podía costarle lo de toda la ronda junta: casi un día.» → «Si esa cuenta valía también para la astilla, sola podía costarle lo de toda la ronda junta: casi un día.»
+
+Salteados: ninguno.
