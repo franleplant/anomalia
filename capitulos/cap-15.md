@@ -8,7 +8,7 @@ La primera cáscara le salió de medio centímetro. Facundo la levantó de la me
 
 —Más finito. Que pase la luz.
 
-La estufa de leña tiraba mal, y la cocina olía a ciprés quemado. En la heladera, sujeta con el imán de una pizzería, había una hoja impresa: la figura 3 de los portales. Era el gráfico del iridio que habían publicado los portales. Desde la mesa no se leía el pie. Lucía agarró otra papa.
+La estufa de leña tiraba mal, y la cocina olía a ciprés quemado. En la heladera, sujeta con el imán de una pizzería, había una hoja impresa: la figura 3, el gráfico del iridio que habían publicado los portales. Desde la mesa no se leía el pie. Lucía agarró otra papa.
 
 —¿No me vas a preguntar nada? —dijo.
 

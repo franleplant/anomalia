@@ -186,19 +186,13 @@ Lucía se dio vuelta hacia el Brazo. Del muelle a la playa de la galería había
 
 Gastón se quedó en el Brazo con la estación y le prestó el auto a Lucía. A la noche, la mesa larga del ahumadero estaba cubierta de papeles. Malena había llegado esa tarde y tenía el teléfono apagado sobre la mesa, como le había pedido la teniente Medina. Dekker le pidió a Lucía las fotos de abril.
 
-—¿Las tiene en el teléfono? Las once hojas manuscritas del lote Huemul. Si alguien tuvo eso dos años en un laboratorio, ¿no lo habrá anotado?
+—¿Las tiene en el teléfono? Las once hojas manuscritas del lote Huemul. Si alguien tuvo eso dos años en un laboratorio, habrá anotado el día en que dejó de andar.
 
 Lucía le pasó el teléfono. Dekker abrió la primera foto. Era la letra alemana de antes, apretada y en punta, con las palabras técnicas en letra latina.
 
-—La bola de acero queda en el aire mientras tengo la mano apoyada en Z —leyó Dekker.
+—La bola de acero queda en el aire mientras tengo la mano apoyada en Z —leyó Dekker—. Dice «mi laboratorio», «mi llave». Es Richter, el doctor de la isla. —Buscó en el protocolo de Pfister una página marcada y la abrió al lado del teléfono—. *Objekt Z*. En Silesia también llamaban Z al casco. —Pasó de foto—. Junto al cajón, los contadores de radiación se callan. Cuando me aparto, vuelven a contar. Y acá hay dos horas al margen, una arriba de la otra, y entre las dos falta la tarde. Richter no se acuerda de esa tarde, y los dos relojes la cuentan igual.
 
-—¿Quién tiene la mano?
-
-—El que escribe. Dice «mi laboratorio», «mi llave». Es Richter, el doctor de la isla. —Buscó en el protocolo de Pfister una página marcada y la abrió al lado del teléfono—. *Objekt Z*. En Silesia también llamaban Z al casco.
-
-—Junto al cajón, los contadores de radiación se callan. Cuando me aparto, vuelven a contar. —Dekker abrió la foto siguiente—. Acá hay dos horas al margen, una arriba de la otra, y entre las dos falta la tarde. Richter no se acuerda de esa tarde, y los dos relojes la cuentan igual.
-
-—Pfister escribe *Aufhebung der Trägheit* —dijo Dekker—. Anulación de la inercia. Con esa palabra la empresa compró el proyecto. —Pasó de foto—. Y Richter, en la hoja once: Z nunca empujó nada.
+—Pfister escribe *Aufhebung der Trägheit* —dijo Dekker—. Anulación de la inercia. Con esa palabra la empresa compró el proyecto. Y Richter, en la hoja once: Z nunca empujó nada.
 
 —Aquieta lo que uno tiene presente —dijo Lucía—. Lo que ve, lo que oye, lo que toca. Nada más.
 
@@ -206,7 +200,7 @@ Lucía le pasó el teléfono. Dekker abrió la primera foto. Era la letra aleman
 
 —Es palabra de Pfister.
 
-Dekker anotó una línea en el cuaderno y siguió leyendo la hoja once en el teléfono.
+Dekker siguió con la hoja once.
 
 —Es de septiembre de 1952, la semana en que la comisión midió la temperatura del arco eléctrico en Huemul. No alcanzaba para la fusión. Desde el 28 de agosto la bola ya no se queda quieta, y los contadores ya no se callan ni junto al cajón. Y abajo, con otra tinta: de noche, en el muelle, dos hombres con el aparejo. Bajaron algo al agua con una soga.
 

@@ -182,13 +182,11 @@ En el margen del cuaderno escribió «tres corridas; 15/4, 22.41» y lo subrayó
 
 En la ficha de S-114, la casilla «Procedencia» decía «1997-3, bandeja 2», y nada más. De dónde venía la piedra lo iba a decir su sobre de identificación, y los sobres estaban en el pabellón, en una carpeta dentro de la caja.
 
-El pabellón estaba del otro lado del estacionamiento, cerrado y a oscuras. La carpeta iba a estar en el mismo lugar a la mañana, y las cajas del 97 ya habían esperado veintinueve años.
-
 Lucía apagó la pantalla y cruzó el estacionamiento entre dos autos escarchados. El gendarme de la ronda le alumbró la credencial y anotó el apellido entero en una libreta.
 
-Lucía abrió el pabellón con su llave y tanteó la tecla de la luz. De cada dos tubos prendió uno, y el lote quedó a franjas: una hilera de cajas iluminada y otra en la sombra.
+Abrió el pabellón con su llave y tanteó la tecla de la luz. De cada dos tubos prendió uno, y el lote quedó a franjas: una hilera de cajas iluminada y otra en la sombra.
 
-La caja 1997-3 estaba abajo de las otras dos del 97. Lucía bajó las otras dos al piso y abrió la 1997-3. La carpeta estaba encima de todo, con los sobres en el orden de las bandejas. Llegó al que decía «1997-3 / B2 / 14» en la solapa.
+Lucía bajó al piso las otras dos cajas del 97 y abrió la 1997-3. La carpeta estaba encima de todo, con los sobres en el orden de las bandejas. Llegó al que decía «1997-3 / B2 / 14» en la solapa.
 
 En la cara, el sobre tenía tres cosas escritas. Arriba, a máquina, S-114. Más abajo, pegado con una cinta que se había puesto marrón, un rótulo más viejo decía «H-9» con una caligrafía de oficina. Y debajo, a lápiz, una línea.
 
