@@ -1,6 +1,6 @@
 # La física de los marcianos
 
-En el porche, con Pedro de pie junto a la baranda, Lucía le dio diez minutos a la astilla, con el cronómetro de su padre corriendo en el bolsillo, hasta que dejó de sentir los dedos. Volvió a medir: no había perdido una décima.
+En el porche, con Pedro de pie junto a la baranda, Lucía le dio diez minutos a la astilla, con el cronómetro de su padre corriendo en el bolsillo, hasta que dejó de sentir los dedos. Volvió a medir, y la astilla seguía a 9,7 grados.
 
 —Estuvo ochenta años en una lata —dijo él.
 
@@ -22,7 +22,7 @@ Se sentó del lado de la pared y dejó el pañuelo cerrado delante de él, del l
 
 —Ahí no la toca nadie.
 
-Él sacó de la campera un papel que había ido a buscar al auto antes de entrar. Lucía se puso un par de guantes y lo desplegó sobre la mesa. Era una hoja de libreta, amarillenta en los dobleces, escrita a lápiz. La leyó una vez.
+Él sacó de la campera un papel que había ido a buscar al auto antes de entrar. Lucía se puso un par de guantes y lo desplegó sobre la mesa. Era una hoja de libreta, amarillenta en los dobleces, escrita a lápiz: un recibo de 1945 por un cuaderno de navegación alemán. La leyó una vez.
 
 Volvió a la firma. Las dos letras, C.C., tenían los mismos trazos que en el lacre de H-41.
 
@@ -32,7 +32,7 @@ Volvió a la firma. Las dos letras, C.C., tenían los mismos trazos que en el la
 
 —Usted me dijo Zubiría por teléfono —dijo Lucía.
 
-—Y usted me dijo que había salido en la nota. Esto no salió.
+—Y le dije que el nombre había salido en la nota. Este recibo no salió.
 
 —Lo vi en un lacre.
 
@@ -46,7 +46,7 @@ Volvió a la firma. Las dos letras, C.C., tenían los mismos trazos que en el la
 
 Sacó del cajón de los cubiertos el termómetro de pinche, el de la carne.
 
-Él desató el pañuelo debajo de la lámpara y se pasó la astilla a la palma de la mano izquierda, para que ella la viera entera. Lucía acercó la punta. Los dedos le contestaban tarde todavía, y el mango se le resbaló en el guante. El termómetro pegó en el borde de la mesa y siguió hacia el piso. Él estiró hacia el termómetro la mano izquierda, la de la astilla.
+Él desató el pañuelo debajo de la lámpara y se pasó la astilla a la palma desnuda de la mano izquierda, para que ella la viera entera. Lucía acercó la punta. Los dedos le contestaban tarde todavía, y el mango se le resbaló en el guante. El termómetro pegó en el borde de la mesa y siguió hacia el piso. Él estiró hacia el termómetro la mano izquierda, la de la astilla.
 
 El termómetro quedó quieto en el aire, con la punta para abajo, a media altura entre la mesa y las baldosas.
 
@@ -64,7 +64,7 @@ Lucía sacó el cronómetro y anotó la lectura en la tapa de la caja de guantes
 
 Él se miró la mano vacía y después la astilla, en la mesa.
 
-—El domingo también. En la cocina de mi padre.
+—El domingo también, cuando la toqué. En la cocina de mi padre.
 
 —¿Cuánto?
 
@@ -96,11 +96,11 @@ Lucía buscó en el poco alemán que tenía, el de los manuales viejos.
 
 Él no contestó a eso.
 
-—El equipo está sin la bomba turbomolecular —dijo Lucía—. La pidieron el miércoles a la mañana, por un ruido en el rodamiento. La mandaron a mantenimiento y vuelve el sábado 2. El vacío está el domingo 3 a la noche.
+—El equipo está sin la bomba turbomolecular —dijo Lucía—. La pidieron el miércoles a la mañana, por un ruido en el rodamiento. La mandaron a mantenimiento y vuelve el sábado 2. Con la bomba puesta, el equipo tiene vacío para medir el domingo 3 a la noche.
 
 —¿Y el domingo qué mide?
 
-—La quiero en la misma corrida que S-114, la muestra del lote que ya medí tres veces. —Se sacó los guantes y los juntó en una bola—. Y delante de alguien.
+—La quiero en la misma corrida que S-114, la muestra del lote que ya medí tres veces, para ver si las dos dan la misma proporción de iridio. —Se sacó los guantes y los juntó en una bola—. Y delante de alguien.
 
 —¿De quién?
 
@@ -112,7 +112,7 @@ Lucía buscó en el poco alemán que tenía, el de los manuales viejos.
 
 —¿Por qué me lo muestra a mí? Usted no me conoce.
 
-—Mejor. Si sale mal, usted vuelve a su casa.
+—Mejor. Si esto me trae problemas en el Centro, usted vuelve a su casa.
 
 Él abrió el pañuelo apenas, con las puntas, para ver la astilla, y lo volvió a cerrar sin tocarla. Se lo guardó en el bolsillo de adentro de la campera.
 
@@ -122,13 +122,13 @@ Lucía buscó en el poco alemán que tenía, el de los manuales viejos.
 
 * * *
 
-El informe de Constituyentes llegó el martes 28. Lucía lo imprimió para leerlo con lapicera.
+El informe de Constituyentes sobre el fragmento que había cortado de S-114 llegó el martes 28. Lucía lo imprimió para leerlo con lapicera.
 
 > Muestra: S-114-B. Fragmento de roca con inclusión opaca visible. Recibida el 21/4/2026.
 
 > ¹⁹¹Ir/¹⁹³Ir = 0,730 ± 0,002 (natural: 0,593).
 
-Constituyentes no sabía que había capas y medía con otro método, y le había dado lo mismo que a ella, dentro del error de sus tres corridas.
+Constituyentes no sabía que había capas y medía con otro método, con la muestra disuelta, y le había dado la misma proporción de iridio que a ella, dentro del error de sus tres corridas.
 
 La última línea estaba aparte.
 
@@ -148,7 +148,7 @@ El jueves a las diez de la mañana el jefe del grupo le mandó un enlace sin una
 
 Era un portal de Buenos Aires. El título decía «LA FÍSICA DE LOS MARCIANOS». Debajo estaba su foto de la credencial, y debajo de la foto, la figura 3, con un círculo rojo alrededor de las capas. El texto citaba «fuentes del Centro».
 
-Llegó otro enlace, del mismo número, con la misma figura bajo otro título: «¿La caja de Hitler en el Nahuel Huapi?». La foto era de Inalco, la casa de la orilla de enfrente. Según el epígrafe, algunos investigadores decían que Hitler había pasado ahí sus últimos años. Alguien en una redacción había mirado un cociente de isótopos y había decidido que le faltaba un *Führer*.
+El jefe le mandó otro enlace, de otro portal, con la misma figura bajo otro título: «¿La caja de Hitler en el Nahuel Huapi?». La foto era de Inalco, una casa en la orilla de enfrente del Nahuel Huapi. Según el epígrafe, algunos investigadores decían que Hitler había pasado ahí sus últimos años. Alguien en una redacción había mirado un cociente de isótopos y había decidido que le faltaba un *Führer*.
 
 El teléfono vibró tres veces mientras lo leía, con números que no tenía agendados. Atendió solo el del jefe del grupo.
 
@@ -156,9 +156,9 @@ El teléfono vibró tres veces mientras lo leía, con números que no tenía age
 
 —A ningún lado. Está en la compartida y lo tengo yo.
 
-Cortó y le pidió a Sistemas el registro de accesos de la carpeta del grupo. A las once bajaron a la sala el de la gerencia, con una carpeta y un rollo de faja, y el técnico de Protección Radiológica.
+Del PDF que le había mandado a Kreimer no se acordó. Cortó y le pidió a Sistemas el registro de accesos de la carpeta del grupo. A las once bajaron a la sala el de la gerencia, con una carpeta y un rollo de faja, y el técnico de Protección Radiológica.
 
-—Se resguarda la muestra mientras dura la revisión interna —dijo el de la gerencia—. La custodia es la sala. Lo pidió el asesor del lote.
+—Se resguarda la muestra mientras dura la revisión interna —dijo el de la gerencia—. La muestra queda bajo custodia en la sala. Lo pidió el asesor del lote.
 
 El asesor del lote era Kreimer. Por lo menos, la muestra no salía del edificio.
 
@@ -168,7 +168,7 @@ Sacó la caja del desecador, puso la lámina bajo el microscopio y contó en voz
 
 —Uno. Dos. Tres. Cuatro.
 
-Ella había hecho tres de esos pozos. El técnico se inclinó al ocular porque ella se lo pidió, y se enderezó.
+Ahí seguía el cuarto pozo, el que ella no había hecho. El técnico se inclinó al ocular porque ella se lo pidió, y se enderezó.
 
 —Cuatro.
 
@@ -210,7 +210,7 @@ Lucía leyó el registro de pie, al lado de la impresora. En todas las filas del
 
 «29/04/2026 · 15.20.07 · gquiroga · borrador_S114.docx»
 
-En el *pendrive* tenía una sesión de las tres y doce de la madrugada con su propio usuario, de una noche en que ella no había estado en la sala: un usuario no decía quién estaba sentado. Escribió igual en el margen, al lado de la fila: «15.20 Gastón». La última columna se llamaba «Acción». Sin leerla, dobló la hoja a lo largo, justo después del nombre del archivo.
+En el *pendrive* tenía el registro del espectrómetro: una sesión de las tres y doce de la madrugada con su propio usuario, de una noche en que ella no había estado en la sala: un usuario no decía quién estaba sentado. Escribió igual en el margen, al lado de la fila: «15.20 Gastón». La última columna se llamaba «Acción». Sin leerla, dobló la hoja a lo largo, justo después del nombre del archivo.
 
 A la una, en la sala de reuniones, estaban el jefe del grupo, dos de los nuevos y Gastón, con la campera roja colgada del respaldo. El jefe empezó a decir que la gerencia había abierto una revisión. Lucía, de pie, puso la hoja doblada delante de Gastón.
 
@@ -218,7 +218,7 @@ A la una, en la sala de reuniones, estaban el jefe del grupo, dos de los nuevos 
 
 Gastón miró la hoja.
 
-—Avisale a la tele —dijo Lucía—. ¿No era eso? Te lo tomaste en serio.
+—Avisale a la tele —dijo Lucía—. Eso me dijiste, ¿no? Te lo tomaste en serio.
 
 —Lucía —dijo el jefe.
 
@@ -300,7 +300,7 @@ Kreimer se sentó.
 
 —Gastón tiene marido y tiene amigos. A la semana lo sabe el Centro, y a las dos, la gerencia.
 
-—Le suspendieron el usuario y lo sacaron del lote. Vos sos el asesor. Levantáselo.
+—Le suspendieron el usuario y lo sacaron del lote. Vos sos el asesor. Levantale la suspensión.
 
 —Si mañana el asesor levanta la suspensión del único nombre que aparece en el registro, alguien en la gerencia va a preguntar por qué, y esa pregunta termina en vos o en mí. Va a tener el usuario de vuelta cuando se cierre la revisión, en unas semanas.
 
@@ -310,7 +310,7 @@ Kreimer se sentó.
 
 Lucía agarró el teléfono de la mesa y se lo guardó en el bolsillo de la campera.
 
-Fue hasta la puerta de atrás, que era de vidrio y daba al jardín. Un verano del doctorado, con él en un congreso en Trieste, ella le había regado las plantas de adentro y le había dejado anotado en litros cuánto tomaba cada una. No le preguntó de quién la protegía. La otra pregunta, la de su usuario, la empezó por el desecador: quién había sacado de ahí la lámina para hacer el cuarto pozo. ¿Había sido durante la sesión del equipo del 22, abierta con su usuario? Se la guardó, y se subió el cierre de la campera hasta arriba, sobre el bolsillo de adentro, donde ahora llevaba el *pendrive*.
+Fue hasta la puerta de atrás, que era de vidrio y daba al jardín. Un verano del doctorado, con él en un congreso en Trieste, ella le había regado las plantas de adentro y le había dejado anotado en litros cuánto tomaba cada una. No le preguntó de quién la protegía. La otra pregunta, la de su usuario, la empezó por el desecador: quién había sacado de ahí la lámina para hacer el cuarto pozo. ¿Había sido durante la sesión de las 03.12 del 22, abierta con el usuario de ella? No la dijo en voz alta. Se la guardó, y se subió el cierre de la campera hasta arriba, sobre el bolsillo de adentro, donde ahora llevaba el *pendrive*.
 
 Kreimer habló detrás de ella.
 

@@ -1,6 +1,6 @@
 # Disculpe, capitán
 
-El lunes a media mañana Pedro entró al café de los suboficiales con el hombro duro y la palma derecha despellejada. A las ocho había puesto un cilindro nuevo en la puerta del patio. El hombre había abierto con llave, y llave tenían él, Malena desde los veranos y la administración de Los Tilos, que guardaba la de su padre en un sobre con los papeles de los residentes.
+El lunes 20, a media mañana, Pedro entró al café de los suboficiales con el hombro duro y la palma derecha despellejada. A las ocho había puesto un cilindro nuevo en la puerta del patio. El hombre había abierto con llave, y llave tenían Pedro, Malena desde los veranos y la administración de Los Tilos, que guardaba la de su padre en un sobre con los papeles de los residentes.
 
 El bar quedaba frente al puerto, entre la banquina de los pescadores y la Base, y su padre había tomado café ahí hasta el invierno en que dejó de encontrar la puerta. Olía a gasoil, y en un rincón la tele muda pasaba un partido. En la mesa larga del fondo estaban los retirados, cada uno con su vaso. Reconoció a Basualdo, que había sido archivero de la Base en los noventa y le había subido carpetas a la oficina más de una vez.
 
@@ -18,9 +18,9 @@ Nadie preguntó dónde.
 
 —Y de la Base no es —dijo el de la punta—. Si fuera de la Base, lo conoceríamos.
 
-—Por eso vengo acá.
+—Por eso les pregunto a ustedes, que conocieron a todos.
 
-—Lo de Freire se vende, dicen.
+—Lo de Freire se vende, dicen —dijo otro.
 
 —Basualdo —dijo Pedro, al único que no había abierto la boca—. Usted tuvo en la mano el legajo de cada uno que pasó por la Base.
 
@@ -40,11 +40,11 @@ Saludó y salió. En la vereda el viento venía del mar y traía el olor de la b
 
 Volvió a entrar. Por la ventana, Pedro lo vio sentarse en su lugar y agarrar el vaso.
 
-Informaciones. Así le decían los viejos a la casa donde Pedro había servido en los noventa, con otro nombre en la puerta.
+Informaciones. Así le decían los viejos a la casa, el servicio de inteligencia naval donde Pedro había servido en los noventa, con otro nombre en la puerta.
 
-Podía ir caminando hasta la guardia de la Base, al norte, por la escollera. La guardia podía esperar; el 30 de abril, no. Pedro sacó el teléfono y llamó a la inmobiliaria para cerrar el trato.
+Podía ir caminando hasta la guardia de la Base, al norte, por la escollera. La guardia podía esperar; el plazo de Los Tilos vencía el 30 de abril. Pedro sacó el teléfono y llamó a la inmobiliaria para cerrar el trato.
 
-El comprador era un desarrollador que llamaba desde febrero y colgaba su cartel en las casas viejas del barrio antes de tirarlas. Tenía el boleto listo, y en la escribanía bajó la oferta, porque Pedro tenía apuro y firmaba con el poder de su padre. Por la casa del abuelo le dieron lo que valía el terreno. El escribano leyó la cláusula de arrepentimiento, la seña doblada para el que se echara atrás. Después preguntó si el señor Javier Freire estaba en condiciones.
+El comprador era un desarrollador que llamaba desde febrero y colgaba su cartel en las casas viejas del barrio antes de tirarlas. Tenía el boleto listo, y en la escribanía bajó la oferta, porque Pedro tenía apuro y firmaba con el poder de su padre. Por la casa del abuelo le dieron lo que valía el terreno. El escribano leyó la cláusula de arrepentimiento: si Pedro se echaba atrás, devolvía la seña doblada. Después preguntó si el señor Javier Freire estaba en condiciones. De entender la venta, quería decir.
 
 —Sí —dijo Pedro.
 
@@ -108,7 +108,7 @@ Olaciregui le tapó la mano con las dos suyas, en el mantel.
 
 —Me dijo la nena que vendés lo del Puerto. Tu viejo guardaba todo, ¿no?
 
-Esa madrugada, frente al ropero vacío, Pedro se había preguntado quién sabía que vendía la casa: la administradora, la inmobiliaria, Malena. Ahora sumaba al padrino. Le miró las manos, manchadas, con el anillo de la promoción flojo, y no siguió la cuenta.
+Esa madrugada, frente al ropero vacío, Pedro se había preguntado quién sabía que vendía la casa: la administradora, la inmobiliaria, Malena. Ahora el padrino se lo confirmaba. Le miró las manos, manchadas, con el anillo de la promoción flojo, y no siguió la cuenta.
 
 —Guardaba diarios —dijo—. Llenamos bolsas toda la tarde.
 
@@ -184,13 +184,15 @@ Pedro abrió la puerta de la pieza.
 
 —¿Y la familia de Batán, la del electricista? —dijo ella a su espalda—. ¿Ya firmaron?
 
+Pedro sostuvo la historia que le había contado a su padre.
+
 —Ayer. Ya compraron la pintura.
 
-Su padre dormía en la pieza con la silla vuelta hacia la ventana, del lado donde estaría el mar si desde ahí se viera. Tenía la foto del muelle en la falda, boca abajo, con la mano encima. La manta se le había caído, y Pedro volvió a taparle las rodillas. Dejó los alfajores en la mesa de luz y salió.
+Su padre dormía en la silla, vuelta hacia la ventana, del lado donde estaría el mar si desde ahí se viera. Tenía la foto del muelle en la falda, boca abajo, con la mano encima. La manta se le había caído, y Pedro volvió a taparle las rodillas. Dejó los alfajores en la mesa de luz y salió.
 
-A media tarde, desde el estacionamiento, llamó al Centro. La física le cortó cuando él dijo que lo otro no era para el teléfono.
+A media tarde, desde el estacionamiento, llamó al Centro por el papel de Zubiría. La física le cortó cuando él dijo que lo otro no era para el teléfono.
 
-Sacó de la guantera el mapa de rutas y buscó Bariloche. Era el primer domingo que iba a faltar a Los Tilos.
+Sacó de la guantera el mapa de rutas y buscó Bariloche. Ese domingo iba a faltar por primera vez a Los Tilos.
 
 * * *
 
@@ -210,7 +212,7 @@ Ella lo dejó en visto.
 
 Salió el miércoles con el puerto todavía a oscuras. Dejó el pañuelo con la astilla en el asiento del acompañante y, antes de arrancar, le pasó el cinturón por encima y lo trabó, como a un pasajero. Durmió en Neuquén, en un hotel de la ruta. A la mañana el auto estaba helado y el pañuelo no. El jueves, desde la salida de la ciudad, tenía en el espejo un sedán blanco que no lo pasaba nunca. Mientras cargaba nafta en Piedra del Águila, Pedro vio que el sedán paraba en el surtidor de enfrente. Al volante iba un hombre solo. Sacó la libreta de tapas negras que llevaba siempre en la campera y anotó la patente donde el otro lo pudiera ver.
 
-Llegó a Bariloche a media tarde, con lluvia, y estacionó frente a la barrera del Centro. El sedán no apareció. Al anochecer, bajo la luz de la garita, vio salir en un auto chico a la mujer de pelo corto que había buscado en el teléfono. Dejó pasar otro auto y salió detrás.
+Llegó a Bariloche a media tarde, con lluvia, y estacionó frente a la barrera del Centro. El sedán no apareció. Al anochecer, bajo la luz de la garita, vio salir en un auto chico a la mujer de pelo corto cuya foto había buscado en el teléfono. Dejó pasar otro auto y salió detrás.
 
 La siguió con ese auto en el medio hasta Melipal. Ella paró frente a una casa de ciprés con porche. Pedro frenó media cuadra más allá. Cuando se prendió una ventana, agarró el pañuelo y bajó.
 
@@ -280,7 +282,7 @@ Apuntó a la baranda, a un costado del pañuelo, y apretó.
 
 —Baranda, 6,2 grados.
 
-Sacó la cadena, salió al porche en medias, se agachó junto a la baranda y acercó el termómetro a la astilla, a un palmo, sin la mano.
+Sacó la cadena, salió al porche en medias, se agachó junto a la baranda y acercó el termómetro a la astilla, a un palmo y sin tocarla.
 
 —9,7 grados.
 

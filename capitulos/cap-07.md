@@ -8,7 +8,7 @@ El domingo, Olaciregui llamó a la hora del desayuno. Pedro estaba en la mesa de
 
 —Cuidate, Pedro.
 
-Lo había cortado en el andador. Antes de que terminara el café, el teléfono vibró sobre el mantel.
+Olaciregui cortó apenas oyó lo del andador. Antes de que terminara el café, el teléfono vibró sobre el mantel.
 
 > dónde estás
 
@@ -38,7 +38,7 @@ Subió a la pieza con la campera mojada y no se la sacó. A la hora de la merien
 
 —Es el segundo domingo, mi hijo. Y él sigue buscando la piedra con la mano.
 
-Pedro la tenía en el bolsillo. Cortó. Con ese mismo teléfono llamó a Lucía. Atendió antes de que terminara el primer tono.
+Pedro la tenía en el bolsillo. Cortó. Con ese mismo teléfono llamó a Lucía. Atendió antes de que terminara el primer tono. Pedro le dio el nombre del hotel.
 
 —A las siete, en la esquina del hotel —dijo ella—. Traiga abrigo. La sala es fría.
 
@@ -54,7 +54,7 @@ Llegaron a la barrera con la última luz. El gendarme se agachó a la ventanilla
 
 —¿Un domingo?
 
-—La bomba volvió el sábado. El lunes es tarde.
+—La bomba volvió el sábado. El lunes se llevan el lote.
 
 El gendarme anotó a Pedro con el documento, puso a Lucía de anfitriona y dejó en blanco el egreso. Levantó la barrera.
 
@@ -66,7 +66,7 @@ Pasaron. Contra el cielo, el cerro era una sola mancha negra.
 
 —En los noventa. Un curso de seguridad de instalaciones, dos semanas. Nevó tanto ese invierno que el micro no pudo subir y nos alojaron adentro, en un pabellón. Había una perra ovejera que dormía en la guardia y se iba con el que hiciera la ronda.
 
-Lucía estacionó cerca de la puerta del pabellón y apagó el motor. Dejó la mano en la llave.
+Lucía estacionó cerca de la puerta del pabellón del laboratorio y apagó el motor. Dejó la mano en la llave.
 
 —Un curso.
 
@@ -82,7 +82,7 @@ Pedro se dio vuelta en el asiento. Del otro lado de la barrera, en la banquina d
 
 —Usted también me siguió a mí. —Lucía abrió la puerta del auto.
 
-La oficina de ella estaba en el mismo pasillo que la sala. Esperaron a oscuras, porque Lucía no quería una luz encendida en el pasillo antes de la ronda. Pedro dejó la puerta entornada un dedo.
+La oficina de ella estaba en el mismo pasillo que la sala del espectrómetro. Esperaron a oscuras, porque Lucía no quería una luz encendida en el pasillo antes de la ronda. Pedro dejó la puerta entornada un dedo.
 
 —¿Y la mano? —dijo Lucía.
 
@@ -114,7 +114,7 @@ Sacó un bisturí y lo sostuvo arriba de la faja. Pedro la vio quedarse así y n
 
 Se puso los guantes. Pedro sacó el pañuelo y lo abrió sobre la mesa sin tocar lo que había dentro. Lucía levantó la astilla con una pinza y la puso al lado de una lámina clara que sacó de la caja.
 
-Les apuntó el termómetro de pistola. —La astilla está más caliente que la sala. La lámina, a temperatura ambiente. —Metió las dos en el equipo—. Lo primero que va a salir es la mano de su padre. Sal, grasa. Hay que limpiarla antes de medir.
+Les apuntó el termómetro de pistola. —La astilla está más caliente que la sala. La lámina, a temperatura ambiente. —Metió las dos en el equipo—. Lo primero que va a salir es la mano de su padre: la sal y la grasa de la superficie. Saco esa capa y mido la piedra.
 
 —Era de él.
 
@@ -126,11 +126,11 @@ Pedro esperó con ella lo que dura un relevo. Aparecieron curvas en la pantalla.
 
 —¿Es lo mismo?
 
-—La de su padre y la de la caja del mío. Una proporción entre los dos isótopos del iridio que no da ninguna roca de la Tierra. Y la astilla no la corté yo.
+—La astilla de su padre y la lámina de la caja del mío. Una proporción entre los dos isótopos del iridio que no da ninguna roca de la Tierra. Y es la misma cifra en una astilla que trajo usted y que no corté yo.
 
 Buscó una foto en el teléfono. Pedro vio una hoja vieja escrita a máquina, con números de asiento a la izquierda.
 
-—En el 53 alguien la tocó y anotó que estaba tibia, nada más —dijo ella—. Quiero saber qué pasa cuando la tiene en la mano alguien que mide.
+—En el 53 alguien tocó la lámina y anotó que estaba tibia, nada más —dijo ella—. Quiero saber qué pasa cuando la astilla la tiene en la mano alguien que mide.
 
 Abrió el equipo, dejó la astilla sobre el pañuelo y se sacó el guante de la mano derecha.
 
@@ -140,7 +140,7 @@ Abrió el equipo, dejó la astilla sobre el pañuelo y se sacó el guante de la 
 
 —Usted dijo «ni la suya ni la mía».
 
-—Y que usted mira. —Miró el cronómetro y anotó la hora en el margen.
+—Y que usted mira. —Miró el cronómetro y anotó la hora en el margen. Eran casi las doce.
 
 Pedro dio medio paso. A él, en la cocina de Melipal, le había costado un minuto. Se quedó donde estaba.
 
@@ -154,7 +154,7 @@ La sala estaba fría. Pedro se sacó la campera, se la puso a ella sobre los hom
 
 Sacó el teléfono. A la guardia o a una ambulancia les iba a tener que explicar la piedra que había traído en el bolsillo y la faja cortada. Lo guardó.
 
-Su padre había tenido dieciocho años en una playa de San Antonio Este, con esa piedra en algún bolsillo. Pedro no sabía si alguien se había quedado al lado de ese muchacho hasta que volvió.
+Su padre había tenido dieciocho años en una playa de San Antonio Este, con esa piedra en algún bolsillo. Pedro no sabía si alguien se había quedado al lado de ese muchacho hasta que volvió en sí.
 
 Faltaba la segunda ronda. Apagó la luz del techo y la lámpara de la mesa. Quedó la pantalla, que a ella le alumbraba la cara de frente. Pedro se puso de espaldas a la pared, al lado de la puerta, con la mano en el picaporte.
 
@@ -206,7 +206,7 @@ Pedro cerró la puerta detrás de él y volvió a la pared. Lucía parpadeó. Sa
 
 —No la pude despertar.
 
-Ella escribió debajo de la hora. Pedro alcanzó a leer: «al tacto: tibia». Lucía apoyó la punta de la pinza en la lámina de la caja.
+Ella escribió debajo de la hora. Pedro alcanzó a leer: «astilla, al tacto: tibia». Lucía apoyó la punta de la pinza en la lámina de la caja.
 
 —En el 53 esta piedra se llamaba H-9 y estaba tibia. Ahora no.
 
@@ -274,7 +274,7 @@ Diez minutos después llegó un hombre mayor, de anteojos, del lado de la escale
 
 —El camión viene de muy lejos.
 
-—Con el acta, vuelve.
+—Que vuelva cuando esté el acta.
 
 —Yo tengo que dar cuenta de esto, doctor.
 
@@ -298,6 +298,6 @@ Pedro eligió la puerta del frente y cruzaron el estacionamiento bajo la lluvia,
 
 En la barrera, un camión de la Armada daba la vuelta, con barro de ruta hasta las puertas. Paró frente a la garita. La lona suelta golpeaba contra los parantes de una caja vacía. En la cabina, del lado del acompañante, iba un hombre que no se había sacado los guantes de cuero. Tenía el pelo gris cortado al ras, y un papel doblado en la falda. Pedro conocía un remito a cualquier distancia.
 
-—El del acompañante —le dijo a Lucía, bajo—. Es el de los guantes. El que me dijo capitán.
+—El del acompañante —le dijo a Lucía, bajo—. Es el que entró en la casa de mi padre. El de los guantes.
 
 El hombre miraba a Pedro. El camión arrancó hacia la Bustillo. Antes de que la cabina pasara la garita, el hombre bajó la vista a la campera de Pedro, al bolsillo donde iba la astilla, y la dejó ahí. Esta vez no se cuadró.
