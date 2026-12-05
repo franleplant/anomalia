@@ -182,7 +182,7 @@ Pedro colgó despacio. A simple vista, la barcaza era una mancha gris al pie de 
 
 —¿Y la Armada?
 
-—Un comunicado de tres líneas. —Malena bajó la voz—. De lo otro que puse, nada: un tripulante declaró en el 45 que el bote que llevaba la caja con manivela y el carrete quedó en tierra, de noche, en la costa sur. ¿El abuelo te habló alguna vez de un bote?
+—Un comunicado de tres líneas. —Malena bajó la voz—. De lo otro que puse, nada: un tripulante declaró en el 45 que un bote quedó en tierra, de noche, en la costa sur, y a la embajada MARINO le describía ese bote con su equipo. ¿El abuelo te habló alguna vez de un bote?
 
 Pedro oyó a su padre en Los Tilos: «Hay que entrar el bote».
 

@@ -84,7 +84,7 @@ La luz se fue de la mesa y después de la ladera. Tomás no levantó nada. Tapó
 
 La radio de Bariloche daba la hora con unos pitidos cortos y uno largo. Tomás los esperó de pie, con el reloj de la cocina en la mano. Cuando sonó el largo, lo miró. Estaba doce minutos atrás.
 
-Tomás hizo la cuenta. Doce minutos era lo que la tarde le había sacado en la ventana. Él no los tenía en ninguna parte del cuerpo. Lo puso en hora y lo colgó.
+Tomás hizo la cuenta, con la aguja que había corrido a ojo. Doce minutos era lo que la tarde le había sacado en la ventana. Él no los tenía en ninguna parte del cuerpo. Lo puso en hora y lo colgó.
 
 El del comedor había sido de su padre, con péndulo y una puertita de vidrio que se abría con una llave chica. Estaba en hora. Abrió la puertita y apoyó la yema del dedo en la aguja larga, y no la movió.
 

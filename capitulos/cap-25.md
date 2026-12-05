@@ -48,15 +48,11 @@ Facundo señaló la ventana con la pinza de las espinas. —¿Y este?
 
 A las nueve y pico Facundo llenó un termo de café. —En mi patio no se congela nadie —dijo—, y menos uno que no conozco.
 
-Lucía lo vio pasarle el termo por la ventanilla a medio bajar. A Pedro lo habían esperado el domingo hasta la madrugada, con la ruta helada y sin un aviso de ningún teléfono; Facundo había dejado una cama hecha en el galpón y a la mañana la encontró igual.
+Lucía lo vio pasarle el termo por la ventanilla a medio bajar. A Pedro lo habían esperado el domingo hasta la madrugada, sin un aviso.
 
 A media mañana Gastón atendió un número que no tenía agendado y le pasó el teléfono por encima de la mesa. —Para vos. El marino.
 
 —Es un teléfono prestado —dijo Pedro, y atrás de su voz un altavoz anunciaba algo en dos idiomas—. De un remisero, en el aeropuerto. Llego al mediodía. Traigo una cosa de mi padre. Antes de dársela le tengo que hablar. A solas.
-
-—¿Qué cosa?
-
-—Por teléfono no.
 
 —¿Dónde estuvo anoche?
 

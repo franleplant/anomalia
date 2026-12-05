@@ -172,9 +172,7 @@ Sumó por separado la señal de cada isótopo a lo largo del perfil y dividió e
 
 En la planilla, la celda de S-114 pedía una línea. Escribió «Material terrestre. Sin interés para el catálogo» y la borró. Puso «En curso» y cerró la sesión. El registro guardó la corrida con su usuario, letchart, y con la hora.
 
-Durmió cuatro horas. El miércoles anotó con el cuaderno sobre la rodilla, lejos de la mesa. Montó al lado de S-114 un alambre de iridio de los patrones: 0,592, casi el valor de tabla, sin una sola capa. Abrió un cráter del otro lado de la inclusión: 0,729.
-
-Llevaba dos noches y una pastilla. La tercera corrida la lanzó esa misma noche, con la sala vacía, en otro punto de la inclusión, y no miró el perfil mientras bajaba. Cuando la pantalla dejó de moverse, sacó del bolsillo del pantalón el cronómetro de su padre y miró la hora en la esfera. Eran las diez y cuarenta y uno.
+El miércoles, un alambre de iridio de los patrones le dio 0,592, el valor de tabla, sin una sola capa, y un cráter del otro lado de la inclusión, 0,729. La tercera corrida la lanzó esa noche, con la sala vacía, y no miró el perfil mientras bajaba. Cuando la pantalla dejó de moverse, el cronómetro de su padre marcaba las diez y cuarenta y uno.
 
 0,731.
 

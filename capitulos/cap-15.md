@@ -168,9 +168,9 @@ En el video estaba el hombre del mantel de croché. El canal se llamaba Comunida
 
 Lucía paró el video y abrió la planilla en la hoja de Los Coihues, la de las tres ausencias. Estaba todo ahí: las manos heladas y las horas perdidas después de tocar la piedra.
 
-Estiró la mano hacia el sobre, en la otra punta de la mesa, y la volvió a la planilla. —La piedra de Huemul.
+Estiró la mano hacia el sobre, en la otra punta de la mesa, y releyó la posdata de los relojes que se atrasaban. Volvió a la planilla. —La piedra de Huemul.
 
-La piedra que había tocado Julián era la de Ismael, y hacía lo mismo que la astilla. Si la de Ismael era otro pedazo de lo mismo, la isla no era la única piedra.
+La piedra que había tocado Julián era la de Ismael, y hacía lo mismo que la astilla. Si la de Ismael era otro pedazo de lo mismo, la isla no era la única piedra. Y un pedazo cerca de ese puesto del Brazo le podía atrasar los relojes a un viejo.
 
 A las tres le contestó a Nadia.
 
