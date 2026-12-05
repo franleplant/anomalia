@@ -1,6 +1,6 @@
 # Cumplió
 
-En la sala común de Los Tilos, Lucía puso sobre la mesa la astilla envuelta en el pañuelo. Pedro la corrió hasta el borde, cerca de su padre, y abrió el pañuelo. Javier estaba de cara a la ventana del lado del mar. Desde ahí el agua no se veía.
+El domingo, en la sala común de Los Tilos, en Mar del Plata, Lucía puso sobre la mesa la astilla envuelta en el pañuelo. Pedro la corrió hasta el borde, cerca de su padre, y abrió el pañuelo. Javier estaba de cara a la ventana del lado del mar. Desde ahí el agua no se veía.
 
 Rosa vino del office con el termo. Miró la astilla y después a Pedro.
 
@@ -50,7 +50,7 @@ Su padre vio la astilla. La miró un rato largo y empezó a hablar despacio.
 
 —No se entiende, *meu fillo*. Canta bajo.
 
-Lucía terminó el renglón, escribió algo en el margen y le acercó la planilla. Decía «dunas y niebla: no cuadra».
+Lucía terminó el renglón, escribió algo en el margen y le acercó la planilla a Pedro. Decía «dunas y niebla: no cuadra».
 
 —¿Cuándo estuvo ahí, papá? —dijo Pedro—. ¿Con quién?
 
@@ -58,7 +58,7 @@ Lucía terminó el renglón, escribió algo en el margen y le acercó la planill
 
 Lo dijo entero, con voz de mando, sin ninguna de las pausas de lo anterior. Pedro sacó el teléfono y se quedó con el pulgar sobre la pantalla. Lucía se lo sacó, tecleó y se lo devolvió. El traductor decía «Si buscas un hombre, no buscas una caja».
 
-—Cosas en alemán, sí —dijo Rosa, inclinada sobre la pantalla—. Esto no, nunca. —Destapó la birome verde y lo copió en el cuaderno, letra por letra—. Ya está. Tápela.
+—Cosas en alemán, sí —dijo Rosa, inclinada sobre la pantalla—. Esto no, nunca. —Destapó la birome verde y lo copió en el cuaderno, letra por letra—. Ya está. Tape la astilla.
 
 Pedro dobló las puntas del pañuelo sobre la astilla y se la pasó a Lucía, que la guardó en el bolsillo de adentro. Su padre siguió el pañuelo con los ojos hasta la campera de ella.
 
@@ -86,7 +86,7 @@ Pedro contestó ese.
 
 El lunes, el portero sonó antes de las once.
 
-—Es ella —dijo Pedro—. Si quiere, baje por la escalera mientras sube.
+—Es ella —dijo Pedro—. Si quiere, baje por la escalera mientras ella sube en el ascensor.
 
 —Tengo el agua en el fuego —dijo Lucía, y no se movió de la mesada.
 
@@ -128,13 +128,13 @@ Malena le apoyó la regla al costado de la primera hoja.
 
 —¿Para qué la regla? —dijo Lucía—. Es una fotocopia.
 
-—La fotocopiadora del archivo achica un cuatro por ciento.
+—Para sacar la medida del original. La fotocopiadora del archivo achica un cuatro por ciento.
 
 Lucía acercó la silla. Malena leyó en voz alta:
 
 > …a high personage… Source places him now in a house on Lake Nahuel Huapi, reached by water…
 
-—Avisos de un informante —dijo—. Un agregado de la embajada los copiaba a Washington. Once avisos. Busqué la respuesta y no hay ninguna.
+—Un pez gordo, en una casa sobre el Nahuel Huapi a la que se llega por agua —dijo—. Son avisos de un informante. Un agregado de la embajada los copiaba a Washington. Once avisos. Busqué la respuesta y no hay ninguna.
 
 —¿Y nadie fue a ver la casa? —preguntó Lucía.
 
@@ -142,7 +142,7 @@ Lucía acercó la silla. Malena leyó en voz alta:
 
 —Llame. Atiendo cuando puedo.
 
-—¿Y el recibo de San Antonio Este, ahora sí? —le dijo a su padre.
+—¿Y el recibo de San Antonio Este, el que firmaste de testigo, ahora sí? —le dijo a su padre.
 
 —No.
 
@@ -168,7 +168,7 @@ La puerta se cerró. Lucía sacó del fuego la pava, que hervía desde hacía ra
 
 * * *
 
-El martes a la mañana Lucía habló con la defensora desde la cocina. Anotaba el número de la causa en el dorso de la resolución de la CNEA, debajo de los números de Gastón.
+El martes a la mañana Lucía habló con la defensora desde la cocina. Anotaba el número de la causa en el dorso de la resolución de la CNEA, debajo de las intensidades de campo que le había dado Gastón.
 
 —¿Y si la CNEA lo mueve? —preguntó y escuchó la respuesta—. Sí, doctora. Atiendo.
 
@@ -220,7 +220,7 @@ Olaciregui bajó de un taxi con el sobretodo abrochado hasta arriba y le pidió 
 
 —¿Quiénes, Pedro? ¿Cómo se llama la investigadora?
 
-—Lo leíste en la nota. Mi viejo cumplió.
+—Lo leíste en la nota. Mi viejo cumplió cuando le tocó firmar y callarse.
 
 Olaciregui tardó en hablar. El viento le levantaba el faldón del sobretodo.
 

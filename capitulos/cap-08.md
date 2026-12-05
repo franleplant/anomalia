@@ -20,11 +20,11 @@
 
 Lucía terminó la hoja en la mesa de la cocina, con la luz gris del lago encima. Su auto había quedado en el Centro, y las llaves las tenía Pedro.
 
-La columna angosta de las unidades estaba vacía. Empezó a poner una temperatura al lado del péndulo y levantó la lapicera antes del número: el aliento era de otro, y ella había mirado desde unos ojos más altos que los suyos. Sumó con margen lo que tardaba en verse cada cosa y no le dio ni una hora. El cronómetro decía otra cosa. Dejó las casillas sin tachar.
+La columna angosta de las unidades estaba vacía. Empezó a poner una temperatura al lado del péndulo y levantó la lapicera antes del número: el aliento era de otro, y ella había mirado desde unos ojos más altos que los suyos. Sumó con margen lo que tardaba en verse cada cosa y no le dio ni una hora. El cronómetro decía otra cosa. Dejó en blanco la columna de las unidades.
 
 Al mediodía la llamó el de la gerencia, el de la faja.
 
-—Doctora, le pedimos que no venga al Centro hasta que se aclare la revisión. Conserve el usuario y la entrada. Por ahora.
+—Doctora, le pedimos que no venga al Centro hasta que se aclare la revisión. El usuario y la credencial del edificio siguen habilitados. Por ahora.
 
 —¿Me lo manda por escrito?
 
@@ -46,13 +46,13 @@ Lucía miró la columna vacía.
 
 Cortó y abrió la computadora. El usuario entraba. En la agenda del TOF-SIMS, sus turnos del jueves y del viernes decían «reasignado». Kreimer no llamó ese día.
 
-Desde la tesis fotografiaba cada hoja del cuaderno y la subía a la compartida antes de dormir. Cerró el cuaderno con la hoja treinta y uno sin fotografiar.
+Desde la tesis fotografiaba cada hoja del cuaderno y la subía a la carpeta compartida del grupo antes de dormir. Cerró el cuaderno con la hoja treinta y uno sin fotografiar.
 
 * * *
 
 El martes, Facundo, el marido de Gastón, estaba en el porche cuando ella abrió para sacar la basura. No saludó. Olía a humo de leña, el del ahumadero, y traía un táper.
 
-—Comé —dijo, y se lo puso contra el pecho—. Después pedile perdón.
+—Comé —dijo, y se lo puso contra el pecho—. Después pedile perdón a Gastón.
 
 Lucía agarró el táper. Todavía quemaba a través del plástico. Facundo pasó primero, derecho a la cocina, y sacó una cuchara del cajón sin preguntar en cuál estaban.
 
@@ -86,11 +86,11 @@ Facundo le cargó la cuchara hasta el borde, se la puso en la mano y recién ent
 
 Lucía se rio con la boca llena, y él también, por primera vez desde que había llegado. Lucía terminó de comer. Facundo se guardó el teléfono y abrió la puerta.
 
-—Gastón armó y desarmó la estación magnética dos veces —dijo—. En el galpón, el domingo.
+—Gastón armó y desarmó dos veces la estación magnética, la que lleva en el baúl para medir el campo —dijo—. En el galpón, el domingo.
 
 El miércoles a la tarde Pedro llegó en el auto de ella y habló de pie.
 
-—El gendarme de la ronda me paró en la barrera —dijo—. Se lo contó el de la mañana. El lunes, a la media hora de irnos nosotros, el del acompañante volvió a pie desde la Bustillo. Le pidió la planilla del domingo y le sacó una foto. Ya sabe dónde vive usted. Ya sabe que la astilla la tengo yo.
+—El gendarme de la ronda me paró en la barrera —dijo—. A él se lo contó el de la mañana. El lunes, a la media hora de irnos nosotros, el del acompañante volvió a pie desde la Bustillo. Le pidió la planilla del domingo y le sacó una foto. Debe de saber dónde vive usted. Y el lunes, en la barrera, me miró fijo el bolsillo donde llevo la astilla.
 
 —En la planilla no está mi dirección.
 
@@ -108,7 +108,7 @@ El teléfono de Pedro vibró sobre la mesa. En la pantalla decía «Malena». É
 
 —¿Y qué propone?
 
-—Ya alquilé una cabaña en Los Coihues, en efectivo. Tiene salida al lago por un camino de tierra.
+—Ya reservé una cabaña en Los Coihues. La pago en efectivo. Tiene salida al lago por un camino de tierra.
 
 —Antes de preguntarme.
 
@@ -150,11 +150,11 @@ Arriba escribió «Testigo:» y dejó la línea en blanco. Necesitaba un testigo
 
 Ella dio vuelta el lápiz.
 
-—Un péndulo que se para se cronometra —dijo—. Primero solo, para saber lo que tarda sin nada. Después, con la astilla en la mano, le pido que se pare.
+—Un péndulo que se para se cronometra —dijo—. Primero solo, para saber cuánto tarda en dejar de oscilar sin nada. Después, con la astilla en la mano, le pido que se pare. Usted anota cuánto dura quieto.
 
 —¿Y lo que usted pierde?
 
-—En la sala fueron casi tres horas. Hay que saber cuánto cuesta cada cosa antes de pedir otra.
+—También se anota: cuánto tardo en volver. En la sala fueron casi tres horas. Hay que saber cuánto cuesta cada cosa antes de pedir otra.
 
 —Si le pide que se pare y no se para, ¿qué?
 
@@ -182,7 +182,7 @@ Pedro le devolvió el cronómetro y se secó la mano en el pantalón.
 
 —Si no vuelve, ¿qué hago?
 
-—Anotar la hora.
+—Anotar la hora en que me fui.
 
 —¿Y a quién llamo?
 

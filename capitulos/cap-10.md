@@ -10,15 +10,15 @@ La gerencia la había citado el miércoles a las nueve en la sala del TOF-SIMS p
 
 —«Sesiones del equipo con el usuario de la investigadora, el 22 de abril a las 03.12 y el 3 de mayo en horario nocturno, la última con la observación “muestra no inventariada”».
 
-La de las tres y doce, cuando ella dormía en Melipal, también le cayó a su nombre. Lucía no la discutió.
+La de las tres y doce, la que había encontrado detrás del cuarto pozo de S-114, también le cayó a su nombre, aunque esa noche ella dormía en Melipal. Lucía no la discutió.
 
-Los agentes, que el comisario había mandado al pabellón viejo, volvieron con el inventario del secuestro, que abría el acta: «Se secuestran trescientas tres (303) cajas». Lucía bajó por la lista. De la H-40 se pasaba a la H-42: la caja de plomo de abril no estaba.
+Los agentes, que el comisario había mandado al pabellón viejo, volvieron con el inventario del secuestro, que abría el acta: «Se secuestran trescientas tres (303) cajas». Lucía bajó por la lista. De la H-40 se pasaba a la H-42: la caja de plomo de abril, la que se había llevado Protección Radiológica, no estaba.
 
-—Acá dice «muestra no inventariada» —dijo el comisario—. ¿Y la muestra?
+—Acá dice «muestra no inventariada» —dijo el comisario—. ¿Y esa muestra?
 
 —Era de un particular. Se la devolví.
 
-El perito pasó el detector por el desecador, por la mesa y por delante de ella, a la altura del bolsillo. Dio fondo normal. Del estante se llevaron en una caja de cartón los cuadernos de Lucía, del 2009 al año pasado; el de este año estaba en la cabaña. El lote quedó en depósito judicial, a disposición de la fiscalía. El comisario consultó a la fiscalía por teléfono y dictó que ella la había devuelto «sin aportar datos de su identidad».
+El perito pasó el detector por el desecador, por la mesa y por delante de ella, a la altura del bolsillo. No marcó nada por encima de lo normal. Del estante se llevaron en una caja de cartón los cuadernos de Lucía, del 2009 al año pasado; el de este año estaba en la cabaña. El lote Huemul quedó en depósito judicial, a disposición de la fiscalía. El comisario consultó a la fiscalía por teléfono y dictó que ella la había devuelto «sin aportar datos de su identidad».
 
 Kreimer llegó cuando ya bajaban las cajas, sin la bolsa de la panadería. Le explicó al comisario que nadie había cuidado esas cajas como ella y pidió que constara que «el Centro tiene ofrecidos fondos de la Fundación Pfister para equipar estas salas con cámaras y con un registro como corresponde». El comisario no lo anotó. Junto a la ventana, más bajo, Kreimer le dijo a ella:
 
@@ -28,15 +28,15 @@ Kreimer llegó cuando ya bajaban las cajas, sin la bolsa de la panadería. Le ex
 
 Él le alcanzó el acta. Lucía dio vuelta la hoja de la lista y siguió leyendo. Firmó debajo de su respuesta.
 
-Antes de que se fueran, le entregaron la resolución de la CNEA. La suspendía mientras durara la causa y dejaba el concurso «en suspenso». La firma digital decía las ocho y cuarto de esa mañana. Era la primera vez que la gerencia le contestaba algo antes de que ella preguntara. Lucía llamó a la defensoría oficial desde la escalera. La defensora oyó la hora de la firma y no se asombró: «Esto duerme mientras la CNEA no lo mueva, doctora. Usted fije domicilio y atienda el teléfono».
+Antes de que se fueran, le entregaron la resolución de la CNEA. La suspendía mientras durara la causa y dejaba su postulación al concurso «en suspenso». La firma digital decía las ocho y cuarto de esa mañana. Era la primera vez que la gerencia le contestaba algo antes de que ella preguntara. Lucía llamó a la defensoría oficial desde la escalera. La defensora oyó la hora de la firma y no se asombró: «Esto duerme mientras la CNEA no lo mueva, doctora. Usted fije domicilio y atienda el teléfono».
 
 En el pasillo, del teléfono de uno de Administración salía la voz del hombre de la túnica: «La piedra de Huemul». El muchacho bajó el volumen cuando ella pasó.
 
-En su oficina, Lucía abrió con llave el cajón de abajo y sacó la carpeta gris de la caja 1997-3. Salió del Centro con la carpeta y con la valija del contador del grupo, que nadie le reclamó.
+En su oficina, Lucía abrió con llave el cajón de abajo y sacó la carpeta gris de la caja 1997-3. Salió del Centro con la carpeta y con la valija del contador de radiación del grupo, que nadie le reclamó.
 
 * * *
 
-Pedro no había querido que volviera sola a su casa de Melipal. Ella le había dicho, el martes en la cabaña, que le daba miedo que un fiscal tomara por fuga una noche fuera de su casa, y que la astilla la llevaba la que medía. Él la llevó hasta la puerta y volvió a Los Coihues, porque el sedán lo seguía a él. Desde entonces le escribía una vez por día.
+Pedro no había querido que volviera sola a su casa de Melipal. Ella le había dicho, el martes en la cabaña, que le daba miedo que un fiscal tomara por fuga una noche fuera de su casa, y que la astilla la llevaba la que medía. Ese martes él la llevó hasta la puerta y volvió a Los Coihues, porque el sedán lo seguía a él. Desde entonces le escribía una vez por día.
 
 > ¿La tiene encima?
 
@@ -72,7 +72,7 @@ Fue escribiendo junto a cada ciudad la intensidad del campo magnético: cuanto m
 
 —Para una cuenta.
 
-—A mí me sacaron el usuario el 30 a la noche —dijo Gastón—. Y el lote. Osvaldo dijo que lo iba a ver, y no lo vio. —Le dio un sorbo al café—. ¿Vas a decir que la figura no la pasé yo?
+—A mí me sacaron el usuario el 30 a la noche —dijo Gastón—. Y me sacaron del lote. Osvaldo dijo que lo iba a ver, y no lo vio. —Le dio un sorbo al café—. ¿Vas a decir que la figura no la pasé yo?
 
 Lucía tenía el vaso vacío en la mano. Lo aplastó contra la rodilla.
 
@@ -98,7 +98,7 @@ La mano dejó de tirar. Siguió cerrada en la muñeca. El hombre hacía fuerza d
 
 Se miraron.
 
-Él tenía la boca abierta. A Lucía le dolía la muñeca. Se le aflojó una rodilla, después la otra, y los dedos se le abrieron adentro del bolsillo.
+Él tenía la boca abierta. A Lucía le dolía la muñeca. Se le aflojó una rodilla, después la otra, y los dedos se le abrieron adentro del bolsillo y soltaron la astilla.
 
 Frío de cemento. Una ventana alta, con nieve sucia contra el vidrio. Una muchacha rapada, a dos pasos, con una camisa gris. Dice un nombre. Dice un número. Otro nombre. Mira de frente a los que la miran.
 
@@ -152,7 +152,7 @@ Pedro lo leyó sin tocarlo.
 
 —¿La mitad de qué?
 
-—De lo que le costaba acá. En Constituyentes la Anomalía es más honda. Si mi papá midió bien, más adentro cuesta menos.
+—Del tiempo que se quedaba ido acá: dos horas y media. En Constituyentes la Anomalía es más honda. Si mi papá midió bien, más adentro cuesta menos.
 
 —¿Y si midió mal?
 
