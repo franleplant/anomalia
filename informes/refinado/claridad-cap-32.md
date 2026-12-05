@@ -1,0 +1,20 @@
+- AJUSTA · «y entre las sogas, sobre los rodillos, venía el casco» · En la primera mención del objeto, «casco» también puede remitir a los cascos amarillos de los obreros · Escribir «venía el casco de la galería».
+- AJUSTA · «—¿Viejos cuánto?» · Tomás acaba de chistar y Lucía lleva el recuento, así que la pregunta puede ser de cualquiera de los dos · Añadir «preguntó Lucía» si es ella quien sigue el recuento.
+- AJUSTA · «y supo que no veía nada» · Puede entenderse que el custodio tiene la vista en blanco como el obrero que cayó, o que desde la orilla no distingue la lancha · Si se trata del ocultamiento, escribir «supo que no distinguía la lancha».
+- AJUSTA · «—Lo lleva Tomás.» · Como Lucía acaba de preguntar por el casco, la respuesta parece decir que Tomás lo transporta · Escribir «Tomás le sigue el avance».
+- AJUSTA · «le dijo algo a dos de los suyos» · El viejo pertenece al grupo de los tres armados, pero «los suyos» también puede incluir a los obreros que están junto al caído · Nombrar al grupo de los dos que lo levantan.
+- AJUSTA · «Hacia la mitad de la espera» · Después de «Pasó la primera hora», no queda claro si los faros aparecen más tarde o si se vuelve a un momento de esa primera hora · Si la acción sigue de corrido, usar «Un rato después».
+- AJUSTA · «—Contra el que venía bajando. Por ahí no baja nadie esta noche.» · Con dos pares de faros y «Funes» como única identificación, cuesta ubicar quién atravesó el vehículo y qué paso bloqueó · Escribir «Funes le cortó la huella al que venía bajando».
+- AJUSTA · «—Conmigo, en la línea» · En el plan, la línea es el recorrido del casco y debe quedar libre. El llamado de Lucía parece invitar a Pedro a ocuparla, y «volver a la línea» repite la confusión · Usar «en la fila» en los dos llamados de Lucía.
+- AJUSTA · «Cruzaron la franja bajo la ladera de a dos o de a tres» · Tras la llegada de Lucía y la aparición de Medina, el plural deja en duda si cruzan ellas o la gente que están organizando · Empezar con «Los peregrinos cruzaron».
+- AJUSTA · «Pasó junto a la línea vacía sin mirar lo que estaba arriba de ella. Lo tenía a la espalda, sobre la rampa.» · «Arriba de ella» obliga a reconstruir si se trata de algo sobre la franja o más arriba en la pendiente · Nombrar el casco al pasar junto a la línea.
+- AJUSTA · «La mano que frotaba el vidrio había recibido su sobre en 1997, del otro lado de un escritorio. Kreimer. En ese portafolios tenía que venir su firma.» · Los dos «su» cambian de dueño en el momento de reconocer a Kreimer · Poner «el sobre que Pedro entregó en el 97» y «la firma de Kreimer».
+- AJUSTA · «Si vuelca con eso arriba, queda acá, al pie de la playa, donde bajan los buzos el jueves.» · El sujeto tácito de «vuelca» es la barcaza, pero el de «queda» puede leerse como la barcaza o el casco · Escribir «el casco queda acá».
+- BLOQUEANTE · «Ya nada tiraba de la barcaza hacia la playa. La popa se fue con el viento, colgada del ancla, y la barcaza giró, todavía fondeada.» · Cuesta entender qué sujetaba el cable si la proa tenía su propia amarra, y por qué el corte deja que se desplace la popa · Indicar al cortarse el cable que su tensión mantenía la barcaza encarada a la playa y que la proa sigue amarrada.
+- AJUSTA · «Con la barcaza girada sobre la amarra de proa, Olaciregui ya no llegaba a hundir el casco bajo sus boyas.» · «No llegaba» puede leerse como que se le acabó el tiempo, cuando la maniobra le impide embarcar el casco y llevarlo a las boyas · Escribir «ya no podía cargarlo para hundirlo bajo sus boyas».
+- BLOQUEANTE · «El casco bajaba por la rampa ladeada, por la línea que Lucía acababa de despejar» · La barcaza giró y la rampa saltó de su único apoyo, pero el casco sigue el corredor que se había dejado libre con la rampa en su posición original · Precisar que, al ladearse, el extremo bajo de la rampa siguió dando a la franja despejada.
+- AJUSTA · «Si pasaba el labio, se iba al fondo que había medido el americano.» · Hasta acá «labio» nombraba el borde de la rampa. Acá se trata del límite del bajo, ya dentro del agua · Escribir «Si pasaba el borde del bajo».
+
+CLARIDAD: 8
+BLOQUEANTES: 2
+AJUSTA: 14

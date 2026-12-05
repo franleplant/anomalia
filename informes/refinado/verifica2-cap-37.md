@@ -1,0 +1,8 @@
+- AJUSTA · «Gendarmería había parado en el paso de Samoré al americano de la barranca, y la embajada de Estados Unidos avisaba que iba a pedir el casco por la vía del tratado.» · Al salir la mención de la nota adjunta, queda implícito que Lucía se entera por el oficio. Su respuesta sobre el casco supone que acaba de conocer el pedido. · Abrir la frase con Según el oficio.
+- AJUSTA · «El jueves, al subir a ver a Pedro, bajó del ascensor dos pisos antes.» · Al cortar la salida de Lucía de la habitación, el salto al jueves queda pegado al agradecimiento de Kreimer, que es el último sujeto explícito. Hay que recuperar a Lucía al leer la acción. · Agregar Lucía antes de bajó.
+- AJUSTA · «Sola, setenta y siete, y me mata.» · Al salir la mención del techo y quedar los tres recuerdos en una frase aparte, hay que reconstruir que los setenta y siete días son el máximo calculado para ese pedido con el casco dormido. · Decir hasta setenta y siete días y ligar los tres recuerdos al cálculo.
+- AJUSTA · «El oficial de guardia abrió.» · El parte deja sin identificar qué abrió el oficial justo después de que abrió el portón y la puerta sellada. En cap-38, la jueza alude a ese parte al preguntar quién abrió la puerta. · Agregar la puerta del pabellón después de abrió.
+- AJUSTA · «Lucía se sentó entre el casco y Susana y le tomó la mano a su madre, que estaba fría y apretaba.» · Al unir las acciones, Susana aparece nombrada dos veces en la misma frase y el relativo puede remitir a la madre o a la mano. · Dejar le tomó la mano y atribuirle el frío y el apretón a la mano en una frase breve.
+
+BLOQUEANTES: 0
+AJUSTA: 5

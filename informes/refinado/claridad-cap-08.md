@@ -1,0 +1,14 @@
+- AJUSTA · «Dejó las casillas sin tachar.» · «Sin tachar» deja en duda si llegó a anotar alguna medida junto a las imágenes. · Cambiar por «Dejó en blanco la columna de unidades».
+- AJUSTA · «Conserve el usuario y la entrada. Por ahora.» · «Conserve» suena a una instrucción para Lucía y «la entrada» puede referirse a la credencial o al permiso de entrar. · Cambiar por «El usuario y el acceso al edificio siguen habilitados. Por ahora».
+- AJUSTA · «la subía a la compartida» · En el capítulo 5 «la compartida» era la computadora común de la sala. Acá se trata de un lugar al que Lucía puede subir fotos desde su casa. · Cambiar por «la subía a la carpeta compartida del grupo».
+- AJUSTA · «Después pedile perdón.» · La réplica deja tácito a quién le tiene que pedir perdón Lucía por la acusación sobre la filtración. · Agregar «a Gastón».
+- AJUSTA · «Gastón armó y desarmó la estación magnética dos veces» · Cuesta reconocer en ese nombre el equipo que Gastón llevaba en el baúl para medir el campo, mencionado de pasada en el capítulo 3. · Cambiar «la estación magnética» por «la estación portátil con que mide el campo magnético».
+- AJUSTA · «Se lo contó el de la mañana.» · Con dos gendarmes y el hombre del camión en el mismo parlamento, hay que releer para saber quién vio volver al hombre y quién se lo contó a Pedro. · Cambiar por «El de la mañana, el que nos tomó la salida, se lo contó al de la ronda».
+- BLOQUEANTE · «Ya sabe dónde vive usted. Ya sabe que la astilla la tengo yo.» · Pedro da como seguras las dos cosas que justifican irse de Melipal. La planilla solo ofrece los nombres y el indicio de la astilla quedó en la mirada del hombre al bolsillo en el capítulo anterior. · Cambiar por «Debe de saber dónde vive. Y el lunes, en la barrera, me miró fijo el bolsillo donde llevo la astilla».
+- AJUSTA · «Ya alquilé una cabaña en Los Coihues, en efectivo.» · Parece que Pedro ya pagó cuando habla el miércoles. El viernes, la mujer que entrega la llave cuenta los billetes al recibirlos. · Cambiar por «Ya reservé una cabaña en Los Coihues. La pago en efectivo».
+- BLOQUEANTE · «Un péndulo que se para se cronometra —dijo—. Primero solo, para saber lo que tarda sin nada. Después, con la astilla en la mano, le pido que se pare.» · «Lo que tarda» deja sin precisar qué mide el ensayo de control. En la prueba con la astilla queda tácito qué duración del péndulo se compara con la ausencia de Lucía. · Precisar «Primero mido cuánto tarda en dejar de oscilar solo» y sumar al final «Usted anota cuánto dura quieto y cuánto tardo en volver».
+- AJUSTA · «—Anotar la hora.» · Si Lucía sigue ausente, Pedro tiene que saber qué hora registrar. La respuesta puede entenderse como la del inicio de la ausencia o la de una comprobación posterior. · Cambiar por «Anote desde qué hora no respondo».
+
+CLARIDAD: 8
+BLOQUEANTES: 2
+AJUSTA: 8
