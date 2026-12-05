@@ -494,13 +494,11 @@ En el margen del cuaderno escribió «tres corridas; 15/4, 22.41» y lo subrayó
 
 En la ficha de S-114, la casilla «Procedencia» decía «1997-3, bandeja 2», y nada más. De dónde venía la piedra lo iba a decir su sobre de identificación, y los sobres estaban en el pabellón, en una carpeta dentro de la caja.
 
-El pabellón estaba del otro lado del estacionamiento, cerrado y a oscuras. La carpeta iba a estar en el mismo lugar a la mañana, y las cajas del 97 ya habían esperado veintinueve años.
-
 Lucía apagó la pantalla y cruzó el estacionamiento entre dos autos escarchados. El gendarme de la ronda le alumbró la credencial y anotó el apellido entero en una libreta.
 
-Lucía abrió el pabellón con su llave y tanteó la tecla de la luz. De cada dos tubos prendió uno, y el lote quedó a franjas: una hilera de cajas iluminada y otra en la sombra.
+Abrió el pabellón con su llave y tanteó la tecla de la luz. De cada dos tubos prendió uno, y el lote quedó a franjas: una hilera de cajas iluminada y otra en la sombra.
 
-La caja 1997-3 estaba abajo de las otras dos del 97. Lucía bajó las otras dos al piso y abrió la 1997-3. La carpeta estaba encima de todo, con los sobres en el orden de las bandejas. Llegó al que decía «1997-3 / B2 / 14» en la solapa.
+Lucía bajó al piso las otras dos cajas del 97 y abrió la 1997-3. La carpeta estaba encima de todo, con los sobres en el orden de las bandejas. Llegó al que decía «1997-3 / B2 / 14» en la solapa.
 
 En la cara, el sobre tenía tres cosas escritas. Arriba, a máquina, S-114. Más abajo, pegado con una cinta que se había puesto marrón, un rótulo más viejo decía «H-9» con una caligrafía de oficina. Y debajo, a lápiz, una línea.
 
@@ -3636,7 +3634,7 @@ La primera cáscara le salió de medio centímetro. Facundo la levantó de la me
 
 —Más finito. Que pase la luz.
 
-La estufa de leña tiraba mal, y la cocina olía a ciprés quemado. En la heladera, sujeta con el imán de una pizzería, había una hoja impresa: la figura 3 de los portales. Era el gráfico del iridio que habían publicado los portales. Desde la mesa no se leía el pie. Lucía agarró otra papa.
+La estufa de leña tiraba mal, y la cocina olía a ciprés quemado. En la heladera, sujeta con el imán de una pizzería, había una hoja impresa: la figura 3, el gráfico del iridio que habían publicado los portales. Desde la mesa no se leía el pie. Lucía agarró otra papa.
 
 —¿No me vas a preguntar nada? —dijo.
 
@@ -4280,7 +4278,7 @@ En el haz rojo, los de las mantas tenían la piel de alrededor de la boca gris. 
 
 —Que veintidós personas me hablaron de una señora.
 
-Alguien se puso a llorar, y alguien dijo gracias, a ella o a los Hermanos. Lucía bajó el frontal hacia la planilla, que tenía en las rodillas. En el margen escribió, con letra chica: «no inventa: lo que ve el que tiene más fuerte». El recuerdo más fuerte de la ronda había sido el de Julián.
+Alguien se puso a llorar, y alguien dijo gracias, a ella o a los Hermanos. Lucía bajó el frontal hacia la planilla, que tenía en las rodillas. En el margen escribió, con letra chica: «no inventa: lo que ve el que tiene más fuerte». Si era así, el de Julián había sido el recuerdo más fuerte de la ronda.
 
 Nadia llegó a ella con una manta doblada en el brazo. Le agarró la muñeca sin mirarla, dos dedos, y como no encontraba, le corrió la bufanda y le buscó el cuello. Tenía los dedos más fríos que los de Lucía.
 
@@ -6150,7 +6148,7 @@ Se quedó quieto en el sillón el tiempo que Rosa tardó en servir la merienda d
 
 Rosa fue a juntar las tazas. Pedro dobló el recibo por sus dobleces y lo guardó.
 
-Lucía no sabía que él había llevado un sobre. Y el sobre lo había mandado Olaciregui. En ese mismo Centro, también en el 97, Lucía había visto a su propio padre junto a un sobre rotulado H-9. Antes de darle las hojas iba a decirle lo del sobre, aunque después ella no las quisiera de su mano.
+Lucía no sabía que él había llevado un sobre. Y el sobre lo había mandado Olaciregui. En la galería, Lucía había visto a su propio padre en ese mismo Centro, también en el 97, junto a un sobre rotulado H-9. Antes de darle las hojas iba a decirle lo del sobre, aunque después ella no las quisiera de su mano.
 
 Antes de irse pasó por la pieza. Su padre dormía de costado, con la boca abierta y una mano debajo de la cara. Pedro se agachó y le dijo bajo, cerca de la oreja, el recado que Rosa le daba de su parte los domingos en que Pedro faltaba: que el cabo volvía de guardia. El viejo siguió durmiendo.
 
@@ -6492,7 +6490,7 @@ Lucía se la hizo leer de nuevo, y Dekker encontró tres palabras que se le hab�
 
 —*Mit weißem Faden* —leyó—. Con hilo blanco. El número estaba cosido con hilo blanco.
 
-Ese hilo blanco lo había visto ella en la sala, en mayo. Lucía tenía esa línea en una hoja que nunca había fotografiado. La agregó a la planilla.
+Ese hilo blanco lo había visto en mayo, en la visión que tuvo en la sala del Centro. Lucía tenía esa línea en una hoja que nunca había fotografiado. La agregó a la planilla.
 
 —Hay más —dijo Dekker, pasando hojas—. A los que sujetaban el cajón por la madera, cuando rolaba, no les pasaba nada. Los que le tocaban lo de adentro quedaban ausentes horas. Y vuelven todos con lo mismo.
 
@@ -7304,7 +7302,7 @@ Pedro buscó la última hoja y se la dio. Lo que en el teléfono había sido una
 
 —En enero, a catorce, no aguanté diez segundos.
 
-Pedro no dijo nada. Lucía le dio vuelta la planilla y le mostró las dos filas y el renglón tachado. —Lo de abajo está poco despierto —dijo—. Me cobró cinco horas por una mano.
+Pedro no dijo nada. Lucía le dio vuelta la planilla y le mostró las dos filas y el renglón tachado. —Lo de abajo está despierto, pero menos que la piedra de Capilla —dijo—. Desde que apoyé la mano hasta que volví pasaron cinco horas.
 
 —¿Y si lo tocan para sacarlo?
 
@@ -7916,19 +7914,13 @@ Lucía se dio vuelta hacia el Brazo. Del muelle a la playa de la galería había
 
 Gastón se quedó en el Brazo con la estación y le prestó el auto a Lucía. A la noche, la mesa larga del ahumadero estaba cubierta de papeles. Malena había llegado esa tarde y tenía el teléfono apagado sobre la mesa, como le había pedido la teniente Medina. Dekker le pidió a Lucía las fotos de abril.
 
-—¿Las tiene en el teléfono? Las once hojas manuscritas del lote Huemul. Si alguien tuvo eso dos años en un laboratorio, ¿no lo habrá anotado?
+—¿Las tiene en el teléfono? Las once hojas manuscritas del lote Huemul. Si alguien tuvo eso dos años en un laboratorio, habrá anotado el día en que dejó de andar.
 
 Lucía le pasó el teléfono. Dekker abrió la primera foto. Era la letra alemana de antes, apretada y en punta, con las palabras técnicas en letra latina.
 
-—La bola de acero queda en el aire mientras tengo la mano apoyada en Z —leyó Dekker.
+—La bola de acero queda en el aire mientras tengo la mano apoyada en Z —leyó Dekker—. Dice «mi laboratorio», «mi llave». Es Richter, el doctor de la isla. —Buscó en el protocolo de Pfister una página marcada y la abrió al lado del teléfono—. *Objekt Z*. En Silesia también llamaban Z al casco. —Pasó de foto—. Junto al cajón, los contadores de radiación se callan. Cuando me aparto, vuelven a contar. Y acá hay dos horas al margen, una arriba de la otra, y entre las dos falta la tarde. Richter no se acuerda de esa tarde, y los dos relojes la cuentan igual.
 
-—¿Quién tiene la mano?
-
-—El que escribe. Dice «mi laboratorio», «mi llave». Es Richter, el doctor de la isla. —Buscó en el protocolo de Pfister una página marcada y la abrió al lado del teléfono—. *Objekt Z*. En Silesia también llamaban Z al casco.
-
-—Junto al cajón, los contadores de radiación se callan. Cuando me aparto, vuelven a contar. —Dekker abrió la foto siguiente—. Acá hay dos horas al margen, una arriba de la otra, y entre las dos falta la tarde. Richter no se acuerda de esa tarde, y los dos relojes la cuentan igual.
-
-—Pfister escribe *Aufhebung der Trägheit* —dijo Dekker—. Anulación de la inercia. Con esa palabra la empresa compró el proyecto. —Pasó de foto—. Y Richter, en la hoja once: Z nunca empujó nada.
+—Pfister escribe *Aufhebung der Trägheit* —dijo Dekker—. Anulación de la inercia. Con esa palabra la empresa compró el proyecto. Y Richter, en la hoja once: Z nunca empujó nada.
 
 —Aquieta lo que uno tiene presente —dijo Lucía—. Lo que ve, lo que oye, lo que toca. Nada más.
 
@@ -7936,7 +7928,7 @@ Lucía le pasó el teléfono. Dekker abrió la primera foto. Era la letra aleman
 
 —Es palabra de Pfister.
 
-Dekker anotó una línea en el cuaderno y siguió leyendo la hoja once en el teléfono.
+Dekker siguió con la hoja once.
 
 —Es de septiembre de 1952, la semana en que la comisión midió la temperatura del arco eléctrico en Huemul. No alcanzaba para la fusión. Desde el 28 de agosto la bola ya no se queda quieta, y los contadores ya no se callan ni junto al cajón. Y abajo, con otra tinta: de noche, en el muelle, dos hombres con el aparejo. Bajaron algo al agua con una soga.
 
@@ -8310,7 +8302,7 @@ Nadia, Gastón, Dekker y Facundo habían llegado a la orilla con las mantas. La 
 
 —¿Y cuánto queda ausente el que suelta? —preguntó Nadia.
 
-—Cuento lo peor que sé. El patrón es el de mayo: un kilo, un minuto, veinticinco. El casco pesa mil veces más, y eso cobra diez veces más; pero con la mano en el casco todo cobra la décima parte. Queda igual: una tonelada, un minuto, veinticinco. Diez minutos de mano, unas cuatro horas. Despierto, menos; cuánto, lo dice el primero que vuelva.
+—Cuento lo peor que sé. El patrón es el de mayo: un kilo, un minuto, veinticinco. El casco pesa mil veces más, y eso cobra diez veces más; pero calculo que con la mano en el casco todo cobra la décima parte. Queda igual: una tonelada, un minuto, veinticinco. Diez minutos de mano, unas cuatro horas. Despierto, menos; cuánto, lo dice el primero que vuelva.
 
 —Todo ese tiempo mojados hasta la cintura, acostados en la nieve, sin temblar —dijo Nadia, agachada sobre la mochila, y sacó bolsas de suero—. Dijimos que nadie tocaba.
 
@@ -8326,7 +8318,7 @@ Nadia, Gastón, Dekker y Facundo habían llegado a la orilla con las mantas. La 
 
 —Se quiere que no se mueva. Nada más.
 
-Lucía contó los pasos de agua entre la orilla y la mano de Pedro, y caminó desde la orilla hacia la playa contando en voz baja, como en la cámara. Allá la gotera había seguido cayendo pasados los seis pasos. Se quedó a cinco pasos del casco: ahí había una piedra blanca de cuarzo. En el croquis marcó a los ausentes contra el agua, lo más cerca del casco, y los fogones junto a la franja rayada, del lado de adentro de la piedra.
+Lucía contó los pasos de agua entre la orilla y la mano de Pedro, y caminó desde la orilla hacia la playa contando en voz baja, como en la cámara. Allá la gotera había seguido cayendo pasados los seis pasos. El borde no lo había medido. Se quedó a cinco pasos del casco, donde había una piedra blanca de cuarzo, y la eligió de marca. En el croquis marcó a los ausentes contra el agua, lo más cerca del casco, y los fogones junto a la franja rayada, del lado de adentro de la piedra.
 
 —Hasta la piedra blanca —dijo—. Los ausentes, acostados contra el agua. Los fuegos y los que vuelvan, de acá para adentro. Facundo: tres fuegos. Abajo de las cargas, fuera del radio, no queda nadie. Los de ese tramo, a la playa del costado.
 
@@ -8708,7 +8700,7 @@ Las otras cayeron dentro del radio, las más bajas primero, sobre los fogones y 
 
 Dekker y Gastón entraron por la franja, por debajo de las piedras que ella tenía, y agarraron a Tomás de los brazos. Tenía los ojos abiertos y no los ayudó. La lancha volvía vacía. Lo pasaron por la borda y subieron con él.
 
-Lucía tuvo el puñado hasta que el motor se alejó detrás de la tierra caída, y lo soltó. Las piedras del paso cayeron al agua donde habían estado los tres, y el agua se cerró encima.
+Lucía sostuvo las piedras del paso hasta que el motor se alejó detrás de la tierra caída, y las soltó. Cayeron al agua donde habían estado los tres, y el agua se cerró encima.
 
 Estaba sola con el casco, con la mano todavía encima.
 
@@ -9098,7 +9090,7 @@ El teléfono de Malena estaba en el medio de la mesa, en altavoz, con Pedro del 
 
 —¿Inmóvil cuántos días? —dijo Nadia—. Al tercero ya no alcanza con suero.
 
-Lucía dio vuelta la resolución y escribió en el dorso. —En la cámara vi una noche de papá y la última del alemán que se murió ahí, y paré una gota: cinco horas, con el casco despierto. Cuento cinco por cada noche que se ve, y me sobra. Lo que pido son meses de noches: las primeras de papá, la tarde de la comisión y la chica entera. Sola, con el casco despierto, semanas. Dormido, como puede estar ahora, más, y cuánto más no lo medí nunca. Me mata.
+Lucía dio vuelta la resolución y escribió en el dorso. —En la cámara vi una noche de papá y la última del alemán que se murió ahí, y paré una gota: cinco horas desde que apoyé la mano, con el casco despierto, aunque menos que la piedra de Capilla. Cuento las cinco enteras por cada noche que se ve, y me sobra. Lo que pido son meses de noches: las primeras de papá, la tarde de la comisión y la chica entera. Sola, con el casco despierto, semanas. Dormido, como puede estar ahora, más, y cuánto más no lo medí nunca. Me mata.
 
 —En Capilla éramos veinticuatro —dijo Nadia.
 
@@ -9206,7 +9198,7 @@ La primera hora volvían tarde y de a muchos. Algunos volvían, miraban otra vez
 
 —Y antes de la cadena, algo que ya mediste —dijo Nadia, agachada del otro lado.
 
-—El kilo de yerba, un minuto, la mano en el casco. En mayo, con la astilla, me costó veinticinco minutos. El casco es mucho más grande y frena más barato: dormido, calculo la décima parte, dos minutos y medio. Si ya despertó, tiene que dar menos. No mide lo que voy a pedir: mide cuánto despertó.
+—El kilo de yerba, un minuto, la mano en el casco. En mayo, con la astilla, me costó veinticinco minutos. Con la mano en el casco calculo que todo cobra la décima parte: dormido, dos minutos y medio. Si ya despertó, tiene que dar menos. No mide lo que voy a pedir: mide cuánto despertó.
 
 —Si pasa de dos y medio, volvemos el sábado que viene.
 
@@ -9232,7 +9224,7 @@ Ismael sacó de la mochila de ella el paquete de yerba y lo hizo hamacar de un h
 
 La mujer del poncho fue la primera en sentarse de espaldas al casco.
 
-Lo demás ya lo conocían de la playa. Las colchonetas formaron cuatro filas que salían de un punto junto al casco, con cartón abajo. La gente se sentó de a uno, mano con mano, sin guantes, de espaldas al centro para no mirarlo; Ismael encabezó una fila y Dekker otra. Nadia colgó el suero de una viga, y los voluntarios esperaron de pie con las mantas plateadas abiertas, para acostarlos de costado cuando se soltaran las manos. Malena filmaba desde la pared.
+Tomarse de las manos para repartir lo traían de las rondas de Capilla; el cartón, el suero y las mantas, de la playa. Las colchonetas formaron cuatro filas que salían de un punto junto al casco, con cartón abajo. La gente se sentó de a uno, mano con mano, sin guantes, de espaldas al centro para no mirarlo; Ismael encabezó una fila y Dekker otra. Nadia colgó el suero de una viga, y los voluntarios esperaron de pie con las mantas plateadas abiertas, para acostarlos de costado cuando se soltaran las manos. Malena filmaba desde la pared.
 
 Susana entró del brazo de un voluntario y se sentó en la colchoneta de la izquierda del casco, a la cabeza de la primera fila. Las cuatro filas se unieron por las puntas en una sola cadena. A Susana le quedó una mano libre, y la estiró.
 
