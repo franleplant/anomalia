@@ -15,3 +15,5 @@ Informe: `informes/refinado/verifica2-cap-05.md` (vuelta de fluidez). Ninguna or
 - AJUSTA · «se subió el cierre de la campera hasta arriba, sobre el *pendrive*.» → «se subió el cierre de la campera hasta arriba, sobre el bolsillo de adentro, donde ahora llevaba el *pendrive*.» El *ahora* evita contradecir cap-03, donde se lo guardó en el bolsillo del pantalón.
 
 Ningún AJUSTA salteado.
+
+- Orquestador: repuestas las dos anclas de P-164 (pista de la bomba): «La sacaron el miércoles por un ruido y vuelve el sábado 2.» → «La pidieron el miércoles a la mañana, por un ruido en el rodamiento. La mandaron a mantenimiento y vuelve el sábado 2.».

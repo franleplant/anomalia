@@ -44,9 +44,9 @@ Volvió a la firma. Las dos letras, C.C., tenían los mismos trazos que en el la
 
 —Ahora la piedra, bajo la luz.
 
-Sacó del cajón de los cubiertos el termómetro de pinche, el de la carne, que daba la décima por contacto.
+Sacó del cajón de los cubiertos el termómetro de pinche, el de la carne.
 
-Él desató el pañuelo debajo de la lámpara y se pasó la astilla a la palma de la mano izquierda, para que ella la viera entera. Lucía acercó la punta del termómetro. Los dedos le contestaban tarde todavía, y el mango se le resbaló en el guante. El termómetro pegó en el borde de la mesa y siguió hacia el piso. Él estiró hacia el termómetro la mano izquierda, la de la astilla.
+Él desató el pañuelo debajo de la lámpara y se pasó la astilla a la palma de la mano izquierda, para que ella la viera entera. Lucía acercó la punta. Los dedos le contestaban tarde todavía, y el mango se le resbaló en el guante. El termómetro pegó en el borde de la mesa y siguió hacia el piso. Él estiró hacia el termómetro la mano izquierda, la de la astilla.
 
 El termómetro quedó quieto en el aire, con la punta para abajo, a media altura entre la mesa y las baldosas.
 
@@ -94,19 +94,9 @@ Lucía buscó en el poco alemán que tenía, el de los manuales viejos.
 
 —No mirarla, o no mirar. Mi alemán no da para el matiz. ¿Y cómo la mido sin mirarla?
 
-Él no contestó a eso. Señaló la ventana de la cocina, negra, con el lago del otro lado.
-
-—Esa da al nornoreste —dijo.
-
-—Un marino —dijo Lucía, que en su lugar habría dicho una cifra.
-
-—Retirado.
+Él no contestó a eso.
 
 —El equipo está sin la bomba turbomolecular —dijo Lucía—. La pidieron el miércoles a la mañana, por un ruido en el rodamiento. La mandaron a mantenimiento y vuelve el sábado 2. El vacío está el domingo 3 a la noche.
-
-—¿Y hasta el domingo?
-
-—Hasta el domingo es suya. Esa condición la puso usted.
 
 —¿Y el domingo qué mide?
 
@@ -132,7 +122,7 @@ Lucía buscó en el poco alemán que tenía, el de los manuales viejos.
 
 * * *
 
-El informe de Constituyentes llegó el martes 28 a las once y diez, en un correo de dos líneas con un PDF. Lucía lo imprimió para leerlo con lapicera. Eran dos hojas con el logo de la CNEA arriba y «1 de 2» abajo.
+El informe de Constituyentes llegó el martes 28. Lucía lo imprimió para leerlo con lapicera.
 
 > Muestra: S-114-B. Fragmento de roca con inclusión opaca visible. Recibida el 21/4/2026.
 
@@ -140,7 +130,7 @@ El informe de Constituyentes llegó el martes 28 a las once y diez, en un correo
 
 Constituyentes no sabía que había capas y medía con otro método, y le había dado lo mismo que a ella, dentro del error de sus tres corridas.
 
-La última línea estaba aparte, en la hoja dos.
+La última línea estaba aparte.
 
 > No se conoce material terrestre ni meteorítico con esta composición.
 
@@ -148,19 +138,17 @@ Se rio una vez, sola, con la puerta de la oficina cerrada. Había mandado un mil
 
 En el sobre de su padre decía «no cierra».
 
-La primera versión del resumen decía «una relación isotópica anómala». La borró. La segunda decía la cifra, el error y la frase de Constituyentes entre comillas, con el nombre del laboratorio al lado, para que la frase la firmara otro. Esa la dejó.
+En el resumen puso la cifra, el error y la frase de Constituyentes entre comillas, con el nombre del laboratorio al lado, para que la firmara otro. Escribió el borrador en la compartida, la computadora común de la sala, porque la figura 3 salía de un programa que corría solo ahí. El miércoles a la tarde lo pasó a PDF en su oficina y, en el visor, le agregó al pie de la figura 3 un recuadro en otra letra: «tres corridas; 15/4, 22.41».
 
-Escribió el borrador esa tarde y la mañana siguiente, en la compartida, la computadora común de la sala, porque la figura 3 salía de un programa de perfiles que corría solo ahí. El miércoles a la tarde lo pasó a PDF en su oficina y, en el visor, agregó al pie de la figura 3 un recuadro en otra letra: «tres corridas; 15/4, 22.41».
-
-Antes que a una revista, se lo mandó a Kreimer. Le mandaba todo a Kreimer desde la tesis de licenciatura, hacía más de veinte años, y él se lo devolvía con preguntas en rojo. Apretó enviar con la carpeta gris abierta al lado del teclado.
+Antes que a una revista, se lo mandó a Kreimer. Le mandaba todo desde la tesis de licenciatura, y él se lo devolvía con preguntas en rojo. Apretó enviar con la carpeta gris abierta al lado del teclado.
 
 * * *
 
 El jueves a las diez de la mañana el jefe del grupo le mandó un enlace sin una palabra.
 
-Era un portal de Buenos Aires. El título ocupaba media pantalla del teléfono: «LA FÍSICA DE LOS MARCIANOS». Debajo estaba su foto de la credencial, y debajo de la foto, la figura 3, con un círculo rojo alrededor de las capas. El texto citaba «fuentes del Centro».
+Era un portal de Buenos Aires. El título decía «LA FÍSICA DE LOS MARCIANOS». Debajo estaba su foto de la credencial, y debajo de la foto, la figura 3, con un círculo rojo alrededor de las capas. El texto citaba «fuentes del Centro».
 
-A los cinco minutos llegó otro enlace, del mismo número. Era la misma figura, más chica, bajo otro título: «¿La caja de Hitler en el Nahuel Huapi?». La foto era vieja, una casa grande de piedra y madera entre árboles, frente al agua. El epígrafe decía que era Inalco, en la orilla de enfrente, y que según algunos investigadores Hitler había pasado ahí sus últimos años. La nota estaba en condicional de punta a punta. Alguien en una redacción había mirado un cociente de isótopos y había decidido que le faltaba un *Führer*.
+Llegó otro enlace, del mismo número, con la misma figura bajo otro título: «¿La caja de Hitler en el Nahuel Huapi?». La foto era de Inalco, la casa de la orilla de enfrente. Según el epígrafe, algunos investigadores decían que Hitler había pasado ahí sus últimos años. Alguien en una redacción había mirado un cociente de isótopos y había decidido que le faltaba un *Führer*.
 
 El teléfono vibró tres veces mientras lo leía, con números que no tenía agendados. Atendió solo el del jefe del grupo.
 
@@ -168,7 +156,7 @@ El teléfono vibró tres veces mientras lo leía, con números que no tenía age
 
 —A ningún lado. Está en la compartida y lo tengo yo.
 
-Cortó y le pidió a Sistemas el registro de accesos de la carpeta del grupo. A las once bajaron a la sala el de la gerencia y el técnico de Protección Radiológica. El de la gerencia era joven y traía una carpeta de tapa transparente y un rollo de faja de papel engomado. El técnico traía el contador colgado del hombro, por lo que decía el rótulo del lote, y no lo prendió.
+Cortó y le pidió a Sistemas el registro de accesos de la carpeta del grupo. A las once bajaron a la sala el de la gerencia, con una carpeta y un rollo de faja, y el técnico de Protección Radiológica.
 
 —Se resguarda la muestra mientras dura la revisión interna —dijo el de la gerencia—. La custodia es la sala. Lo pidió el asesor del lote.
 
@@ -218,11 +206,11 @@ El registro salió poco antes de la una, en la impresora del pasillo de Mesa de 
 
 El hombre guardó el teléfono.
 
-El registro eran tres hojas de columnas angostas, con la hora hasta los segundos y una cuenta por fila. Las leyó de pie, al lado de la impresora. El martes a la tarde y el miércoles a la mañana, su borrador lo abría siempre la misma cuenta, letchart, la suya. Había una sola fila distinta.
+Lucía leyó el registro de pie, al lado de la impresora. En todas las filas del borrador figuraba su usuario, salvo en una.
 
 «29/04/2026 · 15.20.07 · gquiroga · borrador_S114.docx»
 
-A la derecha seguían otras columnas; la última se llamaba «Acción». En el *pendrive* tenía una sesión de las tres y doce de la madrugada con su propio usuario, y esa noche ella no había estado en la sala: un usuario no decía quién estaba sentado. Sacó la lapicera igual y escribió en el margen, al lado de la fila: «15.20 Gastón». Después, sin leer qué decía esa fila en la columna «Acción», dobló la hoja a lo largo, justo después del nombre del archivo, y la marcó con la uña.
+En el *pendrive* tenía una sesión de las tres y doce de la madrugada con su propio usuario, de una noche en que ella no había estado en la sala: un usuario no decía quién estaba sentado. Escribió igual en el margen, al lado de la fila: «15.20 Gastón». La última columna se llamaba «Acción». Sin leerla, dobló la hoja a lo largo, justo después del nombre del archivo.
 
 A la una, en la sala de reuniones, estaban el jefe del grupo, dos de los nuevos y Gastón, con la campera roja colgada del respaldo. El jefe empezó a decir que la gerencia había abierto una revisión. Lucía, de pie, puso la hoja doblada delante de Gastón.
 
@@ -248,7 +236,7 @@ Se puso la campera roja y salió. La puerta quedó abierta.
 
 * * *
 
-A las diez de la noche estaba sola en la sala. Las bombas de apoyo andaban, y la turbomolecular era un hueco con dos bridas tapadas. En el teléfono tenía un correo de la gerencia de las ocho y cuarto, dirigido al jefe del grupo, con copia a ella.
+A las diez de la noche estaba sola en la sala. En el teléfono tenía un correo de la gerencia, dirigido al jefe del grupo, con copia a ella.
 
 > Se suspende el usuario gquiroga en el servidor compartido del grupo y se lo excluye de las tareas del lote Huemul mientras dure la revisión interna. Se solicita acuse de recibo.
 
@@ -258,15 +246,11 @@ En el teléfono, a la mañana, la figura había sido una mancha con un círculo 
 
 La figura de la compartida no lo tenía.
 
-Abrió en el correo el PDF del miércoles, para tener la segunda medición. Ahí estaba el recuadro, en el mismo lugar del pie, con la misma letra. Agarró las llaves.
+Abrió el PDF que le había mandado a Kreimer el miércoles. Ahí estaba el recuadro, en el mismo lugar del pie. Agarró las llaves.
 
-Llegó a Dina Huapi pasadas las once, con el viento del oeste empujándole el auto desde atrás. La casa de Kreimer era de una planta, con los álamos del fondo doblados hacia el mismo lado. Tocó el timbre, volvió a tocar y el viento se llevó el segundo.
+Llegó a Dina Huapi pasadas las once, con viento del oeste. La casa de Kreimer era de una planta, con álamos al fondo. Kreimer abrió en pantuflas, con los anteojos puestos. —Pasá, que se vuela todo. Te hago un té.
 
-Kreimer abrió en pantuflas, con los anteojos puestos. En la cocina había una radio prendida.
-
-—Pasá, que se vuela todo. Te hago un té.
-
-La estufa a leña del estudio estaba armada y sin prender, y Lucía no se sacó la campera. Puso el teléfono en la mesa de la cocina, con la figura ampliada en la pantalla y el recuadro en el medio.
+Lucía no se sacó la campera. Puso el teléfono en la mesa de la cocina, con la figura ampliada y el recuadro en el medio.
 
 Kreimer llenó la pava, se acercó y leyó el pie sin levantar el teléfono.
 
@@ -278,7 +262,7 @@ Kreimer llenó la pava, se acercó y leyó el pie sin levantar el teléfono.
 
 —¿Cuándo?
 
-—El miércoles a la noche, después de leerlo dos veces, la segunda con la birome roja en la mano, que no encontró nada que corregir.
+—El miércoles a la noche, después de leerlo dos veces sin encontrar nada que corregir.
 
 —¿Por qué?
 
@@ -290,7 +274,7 @@ Kreimer llenó la pava, se acercó y leyó el pie sin levantar el teléfono.
 
 —Constituyentes dio lo mismo.
 
-—Constituyentes midió lo que había en el tubo. No sabe de dónde salió. La muestra la cortaste vos, sin testigo, y la rotulaste vos, sola. Y el resultado llegó en una semana porque llamé yo. A un revisor no le hace falta nada más.
+—Constituyentes midió lo que había en el tubo. No sabe de dónde salió. La muestra la cortaste vos, sin testigo, y la rotulaste vos, sola. Y el resultado llegó en una semana porque llamé yo.
 
 —La vuelvo a cortar. Delante de quien quieras.
 
@@ -326,7 +310,7 @@ Kreimer se sentó.
 
 Lucía agarró el teléfono de la mesa y se lo guardó en el bolsillo de la campera.
 
-Fue hasta la puerta de atrás, que era de vidrio y daba al jardín. Afuera estaba oscuro, y en el vidrio la cara quedaba encima de las plantas. Un verano del doctorado, con él en un congreso en Trieste, se las había regado con una lista pegada en la heladera que decía cuántos litros tomaba cada una. No le preguntó de quién la protegía. La otra pregunta, la de su usuario, la empezó por el desecador: quién había sacado de ahí la lámina para hacer el cuarto pozo. ¿Había sido durante la sesión del equipo del 22, abierta con su usuario? Se la guardó. Se subió el cierre de la campera hasta arriba, sobre el bolsillo del *pendrive*.
+Fue hasta la puerta de atrás, que era de vidrio y daba al jardín. Un verano del doctorado, con él en un congreso en Trieste, ella le había regado las plantas de adentro y le había dejado anotado en litros cuánto tomaba cada una. No le preguntó de quién la protegía. La otra pregunta, la de su usuario, la empezó por el desecador: quién había sacado de ahí la lámina para hacer el cuarto pozo. ¿Había sido durante la sesión del equipo del 22, abierta con su usuario? Se la guardó, y se subió el cierre de la campera hasta arriba, sobre el bolsillo de adentro, donde ahora llevaba el *pendrive*.
 
 Kreimer habló detrás de ella.
 
