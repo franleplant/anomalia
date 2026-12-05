@@ -252,6 +252,8 @@ Llegaron pasado el mediodía en el auto de la señora. Entraron juntos, sin cede
 
 —Todo. Lo del 52 ayer, y hoy lo del padre, con la tos y todo —dijo Malena, que seguía tecleando.
 
+La señora dejó un papel fino junto a la computadora. El marino desdobló el suyo al lado y Malena los fotografió juntos.
+
 —¿Cuánto aguanto yo en el agua a cinco grados, quieto? —dijo el marino.
 
 Sin mirar al marino, la señora abrió sobre la frazada una hoja cuadriculada llena de números, la de mayo: la yerba que había parado con la astilla y los minutos que ella había tardado en volver.

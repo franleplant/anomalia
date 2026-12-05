@@ -141,6 +141,6 @@ Las frases que vuelven idénticas a lo largo del libro (el recibo "para su destr
 | Quién te tocó. Todo. | cap-22 | texto del papel de Julián dentro del mensaje en bloque de Nadia. En cap-23 aparece como «Quién te tocó. Todo». |
 | «Para el relevo» | cap-28 | comienzo de la nota de Pedro, citado otra vez en cap-35. La nota completa figura en el epígrafe de cap-23 |
 | «J 23, 10.00» | cap-29 | anotación de Lucía que aparece dos veces en el capítulo |
-| «Si no se puede, lo cerramos con lo que haya adentro» | cap-30 | réplica de Olaciregui, citada por Pedro en cap-34 |
+| «Si no se puede, cerramos la galería con lo que haya adentro» | cap-30 | réplica de Olaciregui, citada por Pedro en cap-34 |
 | > Duración del pedido: 41 min. / Duración del pedido: cuarenta y un minutos. | epígrafe de cap-37 | forma escrita del registro de Tomás y forma que dicta Lucía en cap-38 |
 | «fuera de la Anomalía, se duerme» | cap-37 | la resolución cita la planilla de Lucía. Abigail copia la frase en cap-99 |

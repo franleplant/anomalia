@@ -10,7 +10,7 @@ De noche, Gastón reconoce el recuadro hecho con el visor de Lucía. El borrador
 
 El viernes anota «¿Huemul?» en la planilla. Gastón trae el aviso del concurso en suspenso, la citación a declaración indagatoria del 4 de agosto y la carta de Tomás Yáñez. Él dice saber dónde está lo buscado, menciona relojes atrasados y pide que vaya sola. Sospecha una trampa y manda fotos al teléfono de Pedro. Él deduce una entrega en mano.
 
-De madrugada, Lucía encuentra las fotos del manuscrito alemán que se había enviado a su propio correo y el correo de Nadia. En el video adjunto, Ismael anuncia la vigilia del solsticio y Julián dice que perdió horas tras tocar una piedra. Lucía reconoce los síntomas, sospecha que hay otra piedra y pregunta a Nadia por la duración y los testigos. Deja la carta sin respuesta.
+De madrugada, Lucía encuentra las fotos del manuscrito alemán que se había enviado a su propio correo. Evitó pedir una traducción por temor a rehabilitar el fraude de la fusión en Huemul. También encuentra el correo de Nadia. En el video adjunto, Ismael anuncia la vigilia del solsticio y Julián dice que perdió horas tras tocar una piedra. Lucía reconoce los síntomas, sospecha que hay otra piedra y pregunta a Nadia por la duración y los testigos. Deja la carta sin respuesta.
 
 **Apertura** Orden en diálogo, «—Vos, pelá.»
 

@@ -38,7 +38,7 @@ Más allá de la piedra blanca, la ladera se vino abajo. Pedro la sintió en el 
 
 —¡A la lancha! —gritó Lucía—. ¡Los de la punta! ¡Sigan cargando!
 
-Dekker y dos peregrinos cargaban un ausente entre los tres; Gastón arrastraba otro hasta la lancha, que estaba de costado contra el canto rodado. Por la franja ya no se pasaba: era una loma de tierra con raíces para arriba. A la playa del costado se llegaba solo en la lancha, y Medina cargaba de este lado de la piedra blanca. Pedro corrió al agua.
+Dekker y dos peregrinos cargaban un ausente entre los tres; Gastón arrastraba otro hasta la lancha, que estaba de costado contra el canto rodado. Por la franja ya no se pasaba: era una loma de tierra con raíces para arriba. A los ausentes los cruzaban en lancha a la playa del costado, y Medina cargaba de este lado de la piedra blanca. Pedro corrió al agua.
 
 —¡Pedro!
 
@@ -302,7 +302,7 @@ Contó la noche desde que oscureció, con el nombre de quien había mandado segu
 
 —Ya termino.
 
-Pedro siguió con la orden de clausura de 1953, el croquis y las tres cargas. Dijo que había visto al de los guantes subir los tres cajones. Después había visto vacía la piedra donde se sentaba el hombre, y había oído a alguien subir a oscuras antes de los tres golpes. Para él, el de los guantes había hecho estallar las cargas. Le repitió lo que Olaciregui le había dicho en el muelle quemado de Tomás: «Si no se puede, lo cerramos con lo que haya adentro». Le aclaró al oficial que eso lo había oído y que lo que seguía lo deducía él, y que lo firmaba igual.
+Pedro siguió con la orden de clausura de 1953, el croquis y las tres cargas. Dijo que había visto al de los guantes subir los tres cajones. Después había visto vacía la piedra donde se sentaba el hombre, y había oído a alguien subir a oscuras antes de los tres golpes. Para él, el de los guantes había hecho estallar las cargas. Le repitió lo que Olaciregui le había dicho en el muelle quemado de Tomás: «Si no se puede, cerramos la galería con lo que haya adentro». Le aclaró al oficial que eso lo había oído y que lo que seguía lo deducía él, y que lo firmaba igual.
 
 —Por orden del contraalmirante retirado Ernesto Olaciregui —dijo.
 

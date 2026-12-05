@@ -4,7 +4,7 @@
 
 La gerencia le pide que no vaya al Centro; sus turnos de TOF-SIMS están reasignados, aunque conserva el usuario y la credencial del edificio. No fotografía la hoja. El martes Facundo trae comida y un video: un hombre de túnica toca «La piedra de Huemul»; el video termina cuando levanta los dedos. Facundo pide que se disculpe con Gastón, que armó y desarmó la estación dos veces. El miércoles Pedro devuelve el auto de Lucía: el acompañante del camión fotografió la planilla. Ella acepta ir a la cabaña que Pedro reservó en Los Coihues y pagará en efectivo. Pedro no atiende a Malena; Lucía no responde a Kreimer.
 
-El viernes nevado pasan junto a una pick-up gris plomo frente al Centro. En la cabaña prepara una planilla con «Testigo:» en blanco: medirá un péndulo sin astilla, pedirá luego que se detenga y registrará su ausencia. Instruye a Pedro sobre cómo cuidarla. El sábado él cronometra el blanco del plomo de 85 g: 4 min 10 s. Lucía le presta el cronómetro de su padre y desata el pañuelo.
+El viernes nevado pasan junto a una pick-up gris plomo frente al Centro. En la cabaña prepara una planilla con «Testigo:» en blanco: medirá un péndulo sin astilla, pedirá luego que se detenga y registrará su ausencia. Instruye a Pedro sobre cómo cuidarla. El sábado Pedro cuelga el plomo de 85 g y Lucía lo suelta. Ella le presta el cronómetro de su padre y él registra el blanco de 4 min 10 s. Lucía desata el pañuelo.
 
 **Qué aprenden:** Lucía conoce el alcance de la revisión, el video y la foto de la planilla; Pedro conoce el ensayo y su tarea de testigo. **Qué cambia:** ella deja de compartir el cuaderno y decide medirse. **Apertura:** documento. **Cierre:** decisión en acto. Última oración: «Lucía desató el nudo sin ponerse los guantes.»
 

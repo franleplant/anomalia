@@ -1,0 +1,12 @@
+# Cierre de continuidad del refinado · vuelta 4 · 5 de diciembre de 2026
+
+- Cotejé los 38 registros de cambios y los 21 capítulos del diff contra manuscrito-v5. Actualicé las citas y notas de progreso o pago en 28 filas del ledger. La columna de anclas conserva sus 610 entradas. En P-165 la palabra *pick-up* lleva cursiva en cap-08. En P-175 y P-185 los epígrafes de cap-10 y cap-12 omiten una coma. Son las tres variantes tipográficas del cierre anterior y el cotejo palabra por palabra coincide.
+- P-045 suma el pago de cap-27, cuando Malena lee el nombre y el lugar de nacimiento de E. Vogel en el memo serial 17. Cap-99 conserva la hipótesis de Lucía, que fecha la escena en octubre y la cuenta en Los Tilos. En P-022 y P-151 asenté la siembra «Entregado en mano, 13/8» en cap-26 y su pago en cap-30. El primer memo es del 14 de agosto. En cap-27, Lucía y Pedro ponen la carbónica y el recibo juntos para que Malena los fotografíe antes de publicar.
+- Corregí siete capítulos y sus borradores cerrados. En cap-01, el patrón medido en 0,592 queda cerca del 0,593 de tabla que dan cap-03 y cap-05. Cap-21 y cap-22 tratan los once minutos de Tomás como una estimación. Cap-26 distingue la fecha de entrega de la del primer memo, y la llamada de MARINO del 18 de noviembre de 1952 del memo del 19. Cap-27 muestra cómo Malena obtiene la prueba. Cap-33 identifica la lancha como la del vecino, que Tomás lleva desde cap-31 y cap-32. Cap-34 precisa que los ausentes cruzan en lancha a la playa del costado, por donde también llegan personas que pueden vadear. El parte de Pedro repite palabra por palabra la amenaza que Olaciregui hizo en cap-30. Actualicé esa cita en la hoja de estilo.
+- Actualicé 20 resúmenes, quién sabe qué, la cronología y el glosario. Quedaron asentados la lectura de la columna «Acción» por Lucía en cap-05, la resistencia a traducir las once hojas en cap-15, el carácter inferido del divisor cuatro de cap-29, el cambio de acuerdo con los peregrinos en cap-33 y la cuenta de septiembre que lleva al techo de 77 días.
+- El índice de versiones todavía apuntaba a la vuelta anterior en los 21 capítulos del diff. Lo regeneré a partir del texto cerrado y verifiqué la igualdad byte a byte y el SHA-256 registrado de los 38 pares de capítulo y borrador.
+
+`python3 herramientas/libro.py siembras` devolvió **0 siembras perdidas y 0 promesas sin ancla**. El resultado está en `informes/siembras.md`.
+
+BLOQUEANTES: 0  
+AJUSTA: 0

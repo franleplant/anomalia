@@ -8,7 +8,7 @@ En Los Tilos, Malena le cuenta a Lucía que en diciembre le escribió a Abigail 
 
 Pedro pide el cuaderno de 2026. Lucía lee el renglón de octubre. Malena traduce la entrada de marzo sobre el llamado de Javier. A pedido de la abuela, Abigail escribe debajo el nombre. Rosa reconoce el sonido y fecha la anotación.
 
-Lucía cuenta que oyó cantar a la mujer en la ausencia de septiembre, y que oyó al chico llamarla por el nombre. En octubre leyó el informe de la embajada de 1947, que daba a E. Vogel unos 45 años y Lüderitzbucht como lugar de nacimiento. Supone que el chico podría haber sido Vogel hacia 1906. Relaciona lo que el pasajero de la bitácora dijo sobre su lugar de nacimiento con el recuerdo del contacto en Silesia que vio en la ronda de Capilla, cuando Vogel ya era oficial de las SS. Abigail menciona su correo de noviembre y Lucía responde en inglés que lo sabe. Abigail pregunta si alguien puede verle la cara. Lucía calla, la mano sobre la astilla tibia en el bolsillo.
+Lucía cuenta que oyó cantar a la mujer en la ausencia de septiembre, y que oyó al chico llamarla por el nombre. Con la edad que la embajada daba a Vogel en 1947, Lucía fechó tentativamente la escena hacia 1906 en octubre. Cree que el chico podría haber sido Vogel. Relaciona lo que el pasajero de la bitácora dijo sobre su lugar de nacimiento con el recuerdo del contacto en Silesia que vio en la ronda de Capilla, cuando Vogel ya era oficial de las SS. Abigail menciona su correo de noviembre y Lucía responde en inglés que lo sabe. Abigail pregunta si alguien puede verle la cara. Lucía calla, la mano sobre la astilla tibia en el bolsillo.
 
 **Apertura en documento. Cierre en imagen.** «Lucía tenía la mano en el bolsillo, sobre la astilla, y la astilla estaba tibia.»
 

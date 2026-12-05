@@ -1,6 +1,6 @@
 # cap-30 — Vista al frente
 
-**POV** Pedro Freire. Del 17 a medianoche al 20 de julio de 2026 al atardecer. Texto cerrado v40.
+**POV** Pedro Freire. Del 17 a medianoche al 20 de julio de 2026 al atardecer. Texto cerrado v41.
 
 ## Qué pasa
 
@@ -10,7 +10,7 @@ El sábado, en Muelle de Piedra, Gendarmería retiene la caravana por armas en t
 
 El domingo sube la consigna. Desde el bote, Pedro reconoce al americano y ve la sonda lejos de las boyas. Le dicta a Lucía su deducción de que la Custodia cargará en la playa. Ella dice que Nadia llamó desde Córdoba y que Ismael, en el retén, quiere hablar. De noche la secretaria lee el acta de la boca cerrada y comunica que faltan efectivos. Tomás lleva a Pedro al canto rodado. Pedro tantea el apoyo de la rampa, imagina el casco bajando y pierde un lapso sin cifra. Tomás lo sostiene con el reloj abierto.
 
-El lunes amarra la barcaza. Tomás advierte que el viento del oeste puede hacer saltar la rampa. Malena publica sobre el U-530 y el bote con la caja de manivela. Identifica a Zubiría como MARINO por el lacre de H-41 y las carbónicas. Pedro le calla la barcaza. Prefectura notifica al patrón que tiene prohibido cargar o salir del Brazo hasta el reconocimiento del jueves.
+El lunes amarra la barcaza. Tomás advierte que el viento del oeste puede hacer saltar la rampa. Malena publica sobre el U-530 y el bote con la caja de manivela. Identifica a Zubiría como MARINO por el lacre de H-41 y la anotación de entrega al pie de la primera carbónica, en la misma letra que el recibo de Javier. Pedro le calla la barcaza. Prefectura notifica al patrón que tiene prohibido cargar o salir del Brazo hasta el reconocimiento del jueves.
 
 En el muelle, Pedro reconoce al hombre de la escalera y rechaza la orden de apartarse. Olaciregui dice que usó la cortina de Hitler para desacreditar la cifra de Lucía y mantener la lata en secreto para la Patria. Admite que pagó mayo en Los Tilos. Pedro deduce que conocía la deuda y sabía cuándo quedaba vacía la casa del Puerto. Olaciregui amenaza con hablar del testigo de 1984. El miércoles a la noche hundirán el casco o cerrarán la galería.
 

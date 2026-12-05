@@ -4,13 +4,13 @@
 
 ## Qué pasa
 
-Tomás espera el primer colectivo de Chile. El chofer que se llevó su carta le alcanza «Voy. Sola. L. E.» El lunes mira la obra de enfrente y pierde once minutos según la radio. El obrero que recuerda con la pala en alto está en el suelo. Tomás deja de atribuir sus huecos a la muerte, ajusta los relojes, da cuerda al de bolsillo y cierra la cortina de día por primera vez desde 1953.
+Tomás espera el primer colectivo de Chile. El chofer que se llevó su carta le alcanza «Voy. Sola. L. E.» El lunes mira la obra de enfrente y estima que pierde unos once minutos al comparar la radio con el reloj que atrasó a ojo. El obrero que recuerda con la pala en alto está en el suelo. Tomás deja de atribuir sus huecos a la muerte, ajusta los relojes, da cuerda al de bolsillo y cierra la cortina de día por primera vez desde 1953.
 
 Lucía llega sola, mide la taza y registra los atrasos. Al oír que un marino retirado estuvo allí el segundo lunes del mes, consulta el teléfono. La visita apunta a Pedro. Tomás calla lo de 1996. Lucía dice que en Córdoba tocó una piedra como la de Huemul y vio dos cuerpos en una cámara. Tomás niega saber dónde queda.
 
 El reflector se clava en el muelle y la lancha. De noche, Lucía describe al recostado. Tomás reconoce al muchacho que le habló del mar en la lancha y le pidió ayuda en alemán. Cuenta que lo dejaron vivo en 1952. Calcula menos de una semana para destapar el túnel y decide llevarla.
 
-El martes Lucía confirma que la referencia fue la radio y encierra una cifra en la planilla. Tomás deja a la Chola con el vecino, consigue su bote de remos y apaga la estufa ante Lucía. Salen pasadas las diez. Tomás sujeta el bote contra la roca mientras pasa el reflector. En la visera, Lucía anota que Tomás perdió tres horas al tocar el objeto y se niega a repetirlo. Ella entra primero. Él la sigue de espaldas.
+El martes Tomás le explica a Lucía cómo ajustó el reloj. Ella subraya «≈ 11, a ojo» y encierra la cifra del pie de la planilla. Tomás deja a la Chola con el vecino, consigue su bote de remos y apaga la estufa ante Lucía. Salen pasadas las diez. Tomás sujeta el bote contra la roca mientras pasa el reflector. En la visera, Lucía anota que Tomás perdió tres horas al tocar el objeto y se niega a repetirlo. Ella entra primero. Él la sigue de espaldas.
 
 **Apertura.** Salto de tiempo. **Cierre.** Decisión en acto.
 

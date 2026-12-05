@@ -4,7 +4,7 @@
 
 ## Qué pasa
 
-Bajo la visera, Lucía lee que Julián murió de hipotermia con la piedra en el puño. Llevaba escrita la pregunta de Lucía, «Quién te tocó. Todo.» Funes tiene la piedra, fuera del acta. Lucía recuerda a la defensora y entra sin esperar a Pedro. La menor profundidad de la Anomalía encarece el uso. Estima que las quince horas acumuladas de Capilla serían veinte en el Brazo, y un divisor por diez, aún sin medir, las reduciría a dos si el casco estuviera igual de despierto. Le pide a Tomás que la separe a la hora y sincronizan los relojes.
+Bajo la visera, Lucía lee que Julián murió de hipotermia con la piedra en el puño. Llevaba escrita la pregunta de Lucía, «Quién te tocó. Todo.» Funes tiene la piedra, fuera del acta. Lucía recuerda a la defensora y entra sin esperar a Pedro. La menor profundidad de la Anomalía encarece el uso. Estima que las quince horas acumuladas de Capilla serían veinte en el Brazo, y un divisor por diez, aún sin medir, las reduciría a dos si el casco estuviera igual de despierto. Toma como indicio los aproximadamente once minutos que Tomás calcula haber perdido mirando desde su casa. Le pide a Tomás que la separe a la hora y sincronizan los relojes.
 
 En la cámara ve el casco sobre el cajón rotulado Huemul y dos cuerpos. Mide el metal, más caliente que el aire, y pierde doce minutos sin tocarlo. Tomás entra al ver la luz fija y le confirma el lapso.
 
