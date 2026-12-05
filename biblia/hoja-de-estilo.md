@@ -10,10 +10,10 @@ Dueño: el `corrector`. Cada decisión nueva se registra aquí con un ejemplo y 
 ## Números y fechas
 - En la narración y el diálogo, en letras los números que se escriben en una o dos palabras (*tres*, *cuarenta y dos*, *mil*, *dos mil*) y los aproximados (*unos trescientos metros*).
 - En cifras: años (*1945*), días del mes (*el 6 de julio*), designaciones (*U-530*, *la muestra S-114*, *Laboratorio 2*), clases de conscripción (*un conscripto de la clase 24*; cap-00), coordenadas, datos técnicos y de laboratorio (*0,0037*), y cualquier número dentro de un documento inserto.
-- Los años abreviados van en cifras en la narración («octubre del 97», cap-26), en el estilo indirecto libre («Del 97», cap-01) y en el diálogo («En el 52 también eran tres», cap-32). El día y el año de una fecha van en cifras también en el diálogo («el 9 de mayo de 1936», cap-27).
+- Los años abreviados van en cifras en la narración («octubre del 97», cap-26), en el estilo indirecto libre («Del 97», cap-01) y en el diálogo («En el 52 también eran tres cajones de explosivo», cap-32). El día y el año de una fecha van en cifras también en el diálogo («el 9 de mayo de 1936», cap-27).
 - Medidas de instrumento en la narración y el diálogo (cap-01): la cifra en número y la unidad en letras, sin símbolo (*0,11 microsievert por hora*, *a 10 nanómetros*, *un pozo de 20 micrones de lado*, *Está en 294*, dicho de kelvin). Los símbolos (*µSv/h*, *nm*) quedan para documentos, tablas y la cronología.
 - Medidas aproximadas, también las de laboratorio, en letras, como los demás aproximados (*una inclusión de unos ochenta micrones*, *unas cuarenta repeticiones*, *cada par de capas medía unos veinticuatro nanómetros*; cap-01). El *unos* marca la estimación; la cifra queda para el valor medido.
-- Masas e isótopos (cap-01): en letras cuando se nombran como cosa vista o dicha (*la masa ciento noventa y uno*, *el litio siete y el litio seis*, *Ciento noventa y uno arriba*); en cifras cuando son dato, relación o cociente (*191 sobre 193, 0,593*, *daba 49*, *7/6*).
+- Masas e isótopos (cap-01): en letras cuando se nombran como cosa vista o dicha (*Ciento noventa y uno*); en cifras cuando son dato, relación o cociente (*191 sobre 193*, *0,593*).
 - Las cantidades de la vida cotidiana siguen la regla general aunque aparezcan en una escena de laboratorio (*quince kilos*, *trescientas cuatro cajas*).
 - Decimales con coma (*3,5*); miles con punto en cifras de cinco o más dígitos (*12.000*), sin punto en cuatro (*4000*) y nunca en años.
 - Rangos de años y de cifras con raya corta (–), sin espacios (*1950–1952*, *1945–1955*; cap-01). Nunca guion.
@@ -96,7 +96,7 @@ Las frases que vuelven idénticas a lo largo del libro (el recibo "para su destr
 | «Es schreibt mit» | cap-08 | entre comillas y en redonda en el cuaderno de Lucía. Vuelve en la narración de cap-37 |
 | Ana Levín, Breslau | cap-00 | sin comillas; como lo oye Javier; vuelve en cap-02 |
 | —*Hilfe*. | cap-00 | réplica de Brandt, en cursiva |
-| un castellano de diccionario | cap-00 | la marca de Vogel; en 1952, «su castellano de diccionario» |
+| un castellano de diccionario | cap-00 | la marca de Vogel; en 1952, «su castellano de diccionario» (cap-00); ecos «un castellano de diccionario» (cap-16) y «El del castellano de diccionario» (cap-27) |
 | «Muestras de mineral. Yacimiento Huemul (Mendoza)» | cap-00 | rótulo del cajón de 1952 |
 | «Explosivo» | cap-00 | rótulo de los tres cajones chicos |
 | «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO» | cap-01 | sello de H-41; siglas con puntos |
@@ -110,7 +110,7 @@ Las frases que vuelven idénticas a lo largo del libro (el recibo "para su destr
 | «S-114. Caja de rocas, hilera 9. Etiqueta original 1952, etiqueta 1978 coincidente» | cap-01 | rótulo de la bolsa |
 | «Material terrestre. Sin interés para el catálogo» | cap-01 | celda de la S-114, borrada después |
 | «En curso» | cap-01 | celda de la S-114 |
-| «Li superficial, 7/6 ≈ 49. Reactivo empobrecido, etiqueta no lo dice. Contaminación. Limpiar» | cap-01 | cuaderno |
+| «Li superficial. Reactivo empobrecido, etiqueta no lo dice. Contaminación. Limpiar» | cap-01 | cuaderno |
 | «0,731 / nat. 0,593» | cap-03 | cuaderno abierto sobre el escritorio |
 | «tres corridas; 15/4, 22.41» | cap-01 | margen del cuaderno. Vuelve dos veces en el pie de la figura en cap-05 y otra en cap-15 |
 | > no te enamores de ninguna piedra. el viernes paso con facturas. O. | cap-01 | mensaje de Kreimer; bloque citado, minúsculas; subjuntivo en la forma general |
@@ -133,7 +133,7 @@ Las frases que vuelven idénticas a lo largo del libro (el recibo "para su destr
 | «Caja personal: recibo; pañuelo con piedra negra. Se deja» | cap-18 | en cap-18 lo precede «Rev. 9/70.» en la misma cita. Pedro lee este fragmento en cap-28 |
 | «Tres (3) cargas: boca de tierra, túnel, cámara. Con lo que haya adentro» | cap-18 | nota sobre la orden de clausura, leída en cap-23 |
 | «H-9 — 1997» | cap-18 | rótulo de la caja, con raya y espacios. Vuelve en cap-23 y cap-35 |
-| «Sin novedad, señor» | cap-18 | réplica de Javier, repetida en cap-99. En el recuerdo de cap-34 va con inicial minúscula |
+| «Sin novedad, señor» | cap-18 | réplica de Javier, repetida en cap-99. En cap-34, «sin novedad» es lo que Pedro firmó al dejar la guardia de 1984 |
 | «episodios de desorientación de público conocimiento» | cap-18 | fragmento del comunicado de la Armada que Malena lee en cap-20 |
 | «Quién te tocó» | cap-19 | apunte de Lucía en la planilla de Capilla. Vuelve en cap-29 |
 | > Voy. Sola. L. E. | cap-19 | respuesta de Lucía a Tomás, citada entre comillas en cap-21 |

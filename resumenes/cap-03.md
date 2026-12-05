@@ -1,8 +1,8 @@
 # cap-03 — El tercer plato
 
-**Qué pasa.** Lunes 20/4/2026, 08:30. Kreimer oye la cifra y los controles y no le da el error: «Medilo en otro laboratorio.» (Constituyentes, un tercio del grano). Lucía, mirando la carpeta gris: «¿Sabías de quién eran?» «Sí. Por eso te las di.» «¿Para qué?» «Para que las abriera alguien a quien le importaran.» Habla de Raúl joven: la llave de la sala, la hora en cada renglón, «Medía mejor que todos nosotros, querida.» Mira la carpeta y no pregunta. Por la tarde Lucía corta S-114: se queda con la lámina y sus tres pozos y manda S-114-B, un poco menos que un tercio; en la cara recién cortada hay un punto negro. Kreimer llama desde el auto: el martes 28. La carpeta, al cajón con llave. En el pasillo, uno de microscopía: salió en *La Sonda*.
+**Qué pasa.** Lunes 20/4/2026, 08:30. Kreimer oye la cifra y los controles y no le da el error: «Medilo en otro laboratorio.» (Constituyentes, un tercio del grano). Lucía, mirando la carpeta gris: «¿Sabías de quién eran?» «Sí. Por eso te las di.» «¿Para qué?» «Para que las abriera alguien a quien le importaran.» Habla de Raúl joven: la llave de la sala, la hora en cada renglón, «Medía mejor que todos nosotros, querida.» Mira la carpeta y no pregunta. Por la tarde Lucía corta S-114: se queda con la lámina y sus tres pozos y manda S-114-B, un fragmento con cerca de un tercio de la inclusión; en la cara recién cortada hay un punto negro. Kreimer llama desde el auto: el martes 28. La carpeta, al cajón con llave. En el pasillo, uno de microscopía: salió en *La Sonda*.
 
-Martes 21. Mate con Gastón: la Anomalía se muda al oeste; «saliste a los diez segundos»; «Avisale a la tele.»; la compartida. Ella no le cuenta. A media tarde: «Le habla Pedro Freire.» Zubiría, un papel que no salió en el diario, «Por teléfono, no.» «Entonces, no». Corta; la mano le queda en el tubo.
+Martes 21. Mate con Gastón: la Anomalía se muda al oeste; «saliste a los diez segundos»; «Avisale a la tele.»; la compartida. Ella no le cuenta. A media tarde: «Le habla Pedro Freire.» Zubiría, un papel que no salió en la nota, «Por teléfono, no.» «Entonces, no». Corta; la mano le queda en el tubo.
 
 Cena con Susana: Lucía saca el tercer plato y Susana lo vuelve a poner. «Ya sé. Es la misma.» «No estaba borracho las primeras noches»; «Sobrio, Lucía.» Lucía se traga la cifra. La pausa de 1997: «¿Qué hora es?»; Lucía le decía al Balseiro que su papá estaba descompuesto. Esquiva la comisión dos veces; la llama de la estufa es amarilla: anota un instalador y decide un termómetro infrarrojo. Rechaza la llave del garaje; Susana le cierra el broche del bolsillo.
 
@@ -15,7 +15,7 @@ Miércoles 22, 07:40. Un cuarto pozo, más hondo. En el registro, una sesión co
 **Imágenes ya usadas: no repetir**
 - Anteojos limpiados con el pulóver; «la voz que usaba para los cumpleaños».
 - «un día iba a anotar la hora en que se moría».
-- El micrómetro corrido «contra su propia cuenta»; el punto negro en la cara recién cortada.
+- El micrómetro corrido el punto negro en la cara recién cortada; el punto negro en la cara recién cortada.
 - La campera roja inflada por el viento; la mano que arrastra el mapa en el aire.
 - «Tengo cara de lunes.» / «Es martes.» / «Peor.»
 - La mano que queda en el tubo.

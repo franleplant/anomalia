@@ -10,7 +10,7 @@ En la cámara ve el casco sobre el cajón rotulado Huemul y dos cuerpos. Mide el
 
 Lucía apoya la palma y pide a su padre entero y lo ocurrido allí. Ve manos de distintas épocas, a la muchacha del 17 y a un oficial joven. Oye la pregunta por la astilla. La mano de Kreimer falta. Desde Raúl ve la sierra junto al sobre H-9 y lee con los ojos de él lo que anota. Desde el recostado presencia los disparos de 1952, ve a Tomás de muchacho y se queda hasta el último latido del herido.
 
-Tomás la separa por la manga y la abriga. Lucía escribe «2 h / 5 h», mide el alcance de la quietud y oye palas. El reflector alcanza el bote. Tomás cree que los reconocieron y oye que Lucía lo vio a los dieciséis. Gastón informa una caída simultánea en su estación y en Hermanus, quizá por la tormenta. Coincide con la hora del contacto. Lucía pide guardar los datos crudos.
+Tomás la separa por la manga y la abriga. Lucía escribe «2 h / 5 h», mide el alcance de la quietud y oye palas. El reflector alcanza el bote. Tomás cree que los reconocieron y oye que Lucía lo vio a los dieciséis. Gastón informa una caída simultánea en su estación y en Hermanus, quizá por la actividad geomagnética de esa noche. Coincide con la hora del contacto. Lucía pide guardar los datos crudos.
 
 **Apertura en continuación directa.** **Cierre en imagen.** «Del lado de su costa, abajo del cerro, la casa ardía entera arriba del camino de piedras, y en el agua ardían el muelle y la lancha.»
 

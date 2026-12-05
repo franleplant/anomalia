@@ -5,7 +5,7 @@
 ## Qué pasa
 
 1. **Jueves.** Malena graba a Pedro y muestra un memo: MARINO era oficial naval de Informaciones; un hombre semejante a Hitler fue visto en Inalco. Pedro entrega fotos del archivo; Malena lee «5/96» y calla «Freire, P. Candidato». Él admite que manejó en 1996. Ella apaga la grabación y copia las fotos. Averiguó dónde almorzará Olaciregui el viernes.
-2. **Viernes.** Pedro apaga su teléfono: lo siguen. Ve a Olaciregui con Caroline Pfister Wade, hojeando su carpeta. Malena los fotografía y revela que el padrino le dio el dato de Huemul. Pedro ata eso al hombre junto a la casa de su padre y no lo llama. Compran el pasaje del domingo; Malena elige dos fotos.
+2. **Viernes.** Pedro apaga su teléfono: lo siguen. Ve a Olaciregui con Caroline Pfister Wade, hojeando su carpeta. Malena los fotografía y revela que el padrino le dio el dato de Huemul. Ella encontró a Zubiría en el remito y pidió a Prensa del Centro el nombre de Lucía. Pedro ata eso al hombre junto a la casa de su padre y no lo llama. Compran el pasaje del domingo; Malena elige dos fotos.
 3. **Sábado.** Caroline ofrece cuidar a Javier en Boston y saldar Los Tilos a cambio de lo que guardó y del trabajo de Pedro en el lago. Conoce la astilla y la duración de una medición. Pedro rechaza el trato.
 4. **Domingo.** Medina pregunta por el archivo; Pedro le cuenta qué firmó Javier en 1945 y revela la lancha con buzos. Ella avisa que moverán lo de Última Esperanza. En el tren, Pedro deduce que le leen el teléfono. Gastón avisa que Lucía irá sola a La Angostura. Pedro le pide que espere; leído, sin respuesta. Compra el vuelo del martes.
 

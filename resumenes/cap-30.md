@@ -8,7 +8,7 @@ Tomás avisa de las luces en la ladera y del compresor callado. A Lucía, mirar 
 
 El sábado, en Muelle de Piedra, Gendarmería retiene la caravana por armas en tres vehículos. Pedro ve lámparas en la boca del túnel, avisa al juzgado y monta guardia con Tomás.
 
-El domingo sube la consigna. Desde el bote, Pedro reconoce al americano y ve la sonda lejos de las boyas. Le dicta a Lucía que cargarán en la playa descartada. Ella avisa que Ismael quiere hablar. De noche la secretaria lee el acta de la boca cerrada y comunica que faltan efectivos. Tomás lleva a Pedro al canto rodado. Pedro tantea el apoyo de la rampa, imagina el casco bajando y pierde un lapso sin cifra. Tomás lo sostiene con el reloj abierto.
+El domingo sube la consigna. Desde el bote, Pedro reconoce al americano y ve la sonda lejos de las boyas. Le dicta a Lucía que cargarán en la playa descartada. Ella dice que Nadia llamó desde Córdoba y que Ismael, en el retén, quiere hablar. De noche la secretaria lee el acta de la boca cerrada y comunica que faltan efectivos. Tomás lleva a Pedro al canto rodado. Pedro tantea el apoyo de la rampa, imagina el casco bajando y pierde un lapso sin cifra. Tomás lo sostiene con el reloj abierto.
 
 El lunes amarra la barcaza. Tomás advierte que el viento del oeste puede hacer saltar la rampa. Malena publica sobre el U-530, el bote y el informante que lacró la caja. Pedro le calla la barcaza. Prefectura notifica al patrón que tiene prohibido cargar o salir del Brazo hasta el reconocimiento del jueves.
 

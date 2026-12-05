@@ -8,7 +8,7 @@ El vecino avisa que el visitante de mayo llegará el domingo. Tomás sustituye e
 
 El visitante llega con té por los noventa años de Tomás y un acompañante con guantes. Pregunta si alguien vino por el Brazo; menciona a Freire y a una física del Centro Atómico. Tomás niega saber nada desde 1952 y se adelanta cuando el visitante alcanza el azucarero. Al irse, este relaciona a la física con Huemul y los marcianos y admite que hizo ruido. El acompañante devuelve la silla a sus marcas.
 
-El lunes, Tomás ve buzos y una sondaleza bajo la ladera. Pierde tiempo mirándolos, sin comprenderlo. Suelta su lancha, vuelve a atarla y añade «Venga sola.» a la carta. Escribe el sobre con su nombre y dirección. El martes evita al vecino y al correo del pueblo y entrega el sobre al chofer del internacional, que promete dejarlo en Bariloche tras volver de Osorno.
+El lunes, Tomás ve dos buzos y a un tercero que mide el fondo con un cabo con plomo bajo la ladera. Pierde tiempo mirándolos, sin comprenderlo. Suelta su lancha, vuelve a atarla y añade «Venga sola.» a la carta. Escribe el sobre con su nombre y dirección. El martes evita al vecino y al correo del pueblo y entrega el sobre al chofer del internacional, que promete dejarlo en el Centro Atómico Bariloche tras volver de Osorno.
 
 ## Qué aprende cada uno y qué cambia
 

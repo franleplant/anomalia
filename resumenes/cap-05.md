@@ -9,5 +9,5 @@ El martes 28, Constituyentes confirma la medición dentro del error. El miércol
 **Imágenes ya usadas: no repetir**
 
 - Los dedos que contestan tarde, la palma ladeada, la cifra torcida en la tapa de los guantes, la ventana negra al nornoreste.
-- El cociente invertido al margen, la credencial sobre el círculo rojo, la hoja marcada con la uña, las dos bridas tapadas.
+- La credencial sobre el círculo rojo, la hoja marcada con la uña, las dos bridas tapadas.
 - El viento se lleva el segundo timbre, la cara sobre las plantas en el vidrio, la lista de litros, el cierre sobre el *pendrive*.

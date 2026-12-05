@@ -1,10 +1,10 @@
 # cap-24 — El manual
 
-**POV:** Pedro Freire. Domingo 5 de julio de 2026, Los Tilos y el micro nocturno a Retiro. Abre la Parte Cuatro. Texto de la beta, v33.
+**POV:** Pedro Freire. Sábado 4 y domingo 5 de julio de 2026, Los Tilos y el micro nocturno a Retiro. Abre la Parte Cuatro. Texto de la beta, v33.
 
 ## Qué pasa
 
-Rosa le muestra a Pedro el cuaderno de guardia. Desde el taller de música del miércoles Javier pide la caja, repite una frase en alemán y no duerme. Rosa teme que se caiga y quiere llamar a la médica. Pedro consigue una hora y deja ir el avión de la tarde. La escritura sigue trabada por el certificado que pidió el escribano. En la pieza, Javier lo llama cabo. Pedro baja la lata y traduce la frase con el teléfono de Rosa: «Leer. Alguien tiene que leer». Ella ve el papel que Pedro abre en la colcha y sabe por él que Javier lo firmó.
+Pedro vuela a Mar del Plata el sábado. El domingo Rosa le muestra el cuaderno de guardia. Desde el taller de música del miércoles Javier pide la caja, repite una frase en alemán y no duerme. Rosa teme que se caiga y quiere llamar a la médica. Pedro consigue una hora y deja ir el avión de la tarde. La escritura sigue trabada por el certificado que pidió el escribano. En la pieza, Javier lo llama cabo. Pedro baja la lata y traduce la frase con el teléfono de Rosa: «Leer. Alguien tiene que leer». Ella ve el papel que Pedro abre en la colcha y sabe por él que Javier lo firmó.
 
 Mientras Rosa desvía a la médica, Javier pone la mano sobre el manual de señales de 1943. Pedro se sienta frente a él y encuentra una costura en la contratapa. Javier retira la mano y Pedro corta la costura de afuera. Aparecen hojas de navegación con horas, posiciones, «Juni» y los cantos chamuscados. Javier dice «Este no lo quemé». Rosa lo oye y escribe en verde. Pedro corta el hilo del doblez, devuelve el manual vacío y se guarda las hojas sin fotografiarlas, envueltas en un repasador. Rosa averigua que eran de otro y dice que hay que devolverlas.
 

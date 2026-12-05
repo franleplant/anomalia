@@ -8,9 +8,9 @@ Lucía viaja sola a Capilla del Monte con la astilla envuelta en el pañuelo de 
 
 Un visitante pregunta por la piedra. Lucía reconoce la pick-up de la barranca, estacionada de culata. Funes se interpone entre el teléfono del visitante y la vitrina y lo acompaña a la calle. El hombre mira a Lucía antes de irse. Funes le dice a Ismael que era un turista, toma a su cargo el perímetro de esa noche y le mira el bolsillo a Lucía.
 
-En el hostal, Lucía prueba la astilla contra una pesa: queda inmóvil trece minutos y doce segundos, su menor cifra y la única lejos del mar. Anota «Capilla: ¿13?».
+En el hostal, Lucía prueba la astilla contra una pesa: queda inmóvil trece minutos y doce segundos, su menor cifra, medida lejos del mar. Anota «Capilla: ¿13?».
 
-De noche, Ismael pide ver ángeles en una ronda de veinticuatro. Lucía interroga a quienes vuelven. El primero describe a una mujer con manta de hospital en una cocina de azulejos verdes. Julián reconoce a su madre. Ismael vuelve a las tres horas y le pide a Lucía que diga lo que midió. Ella declara que veintidós le dijeron lo mismo. Nadia confirma que también vio a la mujer. La planilla suma unas diecinueve horas. Lucía quiere ver a su padre entrando al Centro en 1997 y le pide a Ismael ser el foco el sábado para medir desde adentro. Él aplaza la respuesta. Ella ve un arma en la mochila de Funes. Él se da cuenta.
+De noche, Ismael pide ver ángeles en una ronda de veinticuatro. Lucía interroga a quienes vuelven. El primero describe a una mujer con manta de hospital en una cocina de azulejos verdes. Julián reconoce a su madre. Ismael vuelve a las tres horas y le pide a Lucía que diga lo que midió. Ella declara que veintidós le dijeron lo mismo. Nadia confirma que también vio a la mujer. La planilla suma unas diecinueve horas. Lucía quiere ver si su padre estaba sobrio al entrar al Centro en una de las noches de noviembre de 1997 que anotó en el papel del cronómetro y le pide a Ismael ser el foco el sábado para medir desde adentro. Él aplaza la respuesta. Ella ve un arma en la mochila de Funes. Él se da cuenta.
 
 **Qué cambia.** Ismael invoca la autoridad de Lucía ante el grupo. Ella calcula cuánto podría costarle ser el foco. Funes oye el pedido y advierte que Lucía vio el arma.
 
