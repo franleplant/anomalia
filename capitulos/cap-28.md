@@ -178,14 +178,6 @@ El lunes, en el aeropuerto de Mar del Plata, Pedro le devolvió a la teniente el
 
 La jueza los sentó frente a ella, del otro lado de una mesa cubierta de expedientes. La secretaria abrió el acta en la computadora. La teniente dio su grado, su nombre y su destino.
 
-—¿Va a invocar el secreto militar, teniente?
-
-—No.
-
-—Le puedo hacer la pregunta otra vez más tarde. Le conviene pensarlo.
-
-—Lo pensé en los dos aviones, doctora. No.
-
 —¿Sabe lo que le pasa mañana?
 
 —Me relevan y me pasan a disponibilidad. Con suerte, eso.
@@ -226,7 +218,7 @@ La secretaria lo paró. La jueza pasó con el dedo las fotos del teléfono de Pe
 
 Pedro no contestó. Se puso el sobre de papel madera en las rodillas.
 
-En el expediente del amparo que había presentado el Parque, la jueza paró la obra del lote. Puso gendarmes en el portón, sobre la huella, y mandó a Prefectura a identificar la barcaza del estudio batimétrico.
+En el expediente del amparo, la jueza paró la obra del lote. Puso gendarmes en el portón, sobre la huella, y mandó a Prefectura a identificar la barcaza del estudio batimétrico.
 
 —Y el reconocimiento judicial de la galería, con buzos de Prefectura —dijo—. Averigüe cuándo los tienen.
 

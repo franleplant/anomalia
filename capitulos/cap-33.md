@@ -26,7 +26,7 @@ Olaciregui hablaba bajo, a dos pasos del agua, con una mano guardada en el abrig
 
 —Que se lo lleven los yanquis. En un depósito de Alabama no lo mira nadie. Ni una jueza.
 
-La segunda lancha, la de Wade Meridian, se había arrimado, y la nieta de Pfister estaba en la proa, con los guantes puestos. Desde ahí, Caroline Pfister Wade le cortó la frase a Olaciregui, rápida y en inglés. —*Captain, let it go. We have a lab ready, and a clinic for you*.
+La segunda lancha se había arrimado, y Caroline estaba en la proa, con los guantes puestos. Desde ahí le cortó la frase a Olaciregui, rápida y en inglés. —*Captain, let it go. We have a lab ready, and a clinic for you*.
 
 —Raúl Etchart, rehabilitado, sin ruido —siguió Olaciregui por debajo de ella—. Nadie preso. Osvaldo firma acá mismo.
 
@@ -72,9 +72,7 @@ Lucía contó los pasos de agua entre la orilla y la mano de Pedro, y caminó de
 
 Cuando los peregrinos de esa punta se levantaron con las velas, los contratados de casco amarillo y los dos del malacate se fueron con ellos por la orilla. Los tres viejos armados siguieron al lado del jefe.
 
-—¿Y por qué no llevamos ahí a los que vuelvan? —dijo Gastón—. En la playa del costado no hay ladera.
-
-—Para llegar hay que pasar por abajo de las cargas. Si la ladera cae, el que tiene la mano en el casco puede parar las piedras que vea adentro del radio, si pide que se queden quietas. —Lucía levantó el lápiz hacia la orilla, donde estaba Olaciregui—. Y las cargas no las vuela nadie mientras él esté parado ahí. La lancha del vecino no se toca: es lo único que llega por agua al teléfono del vecino.
+—Si la ladera cae, el que tiene la mano en el casco puede parar las piedras que vea adentro del radio —dijo Lucía, y levantó el lápiz hacia la orilla, donde estaba Olaciregui—. Y las cargas no las vuela nadie mientras él esté parado ahí. La lancha del vecino no se toca: es lo único que llega por agua al teléfono del vecino.
 
 La teniente Medina apagó la linterna roja. —Las cargas quedaron solas —dijo—. El de los guantes está abajo, con el jefe. Subo a la boca con dos y me quedo arriba. Eligió a dos peregrinos con el dedo y salió hacia los tablones.
 
@@ -174,8 +172,6 @@ Los demás que habían vuelto contaban otra cosa, todos la misma: una chica sin 
 
 Se echó la manta sobre los hombros. Las rodillas tardaron en sostenerla. Desde una piedra dentro del radio, de espaldas al casco y con la planilla sobre las piernas, volvió a dar los turnos en voz alta. Uno por uno, hasta que cada uno le contestó. Escribió la hora de un cambio y se le fue lo que venía después. Cuando volvió a la hoja, la de Cosquín le estaba diciendo algo desde el fuego, y por cómo lo decía ya se lo había dicho antes.
 
-Un empujón al que sostenía alcanzaba para cortarle el pedido, y nadie lo había dado. Malena seguía filmando desde el borde del bosque. A Wade Meridian le convenía esperar: si el relevo se rompía solo antes del alba, el casco volvía al agua, al lado de sus lanchas. Los custodios también esperaban, con las armas bajas, al frío.
-
 Las dos lanchas blancas habían varado de proa en el canto rodado. Caroline bajó, con el americano detrás, y en la orilla se sacó el guante de la mano derecha. Entró al lago hasta la cintura con el abrigo puesto y apoyó la palma desnuda en el casco, del otro lado del peregrino de barba que tenía el turno. —*I’m taking it* —dijo.
 
 El peregrino siguió sosteniendo. A Caroline la mano se le había resbalado a una cuarta de la chapa, y ella quedó inmóvil en el agua. Lucía mandó a dos a sacarla, y la sentaron fuera de la piedra blanca, con el guante en la otra mano.
@@ -224,7 +220,7 @@ Olaciregui estaba en el agua. Había bajado de la orilla mientras Malena entraba
 
 Dos peregrinos entraron por Ismael, le abrieron a Olaciregui los dedos uno por uno y se llevaron a Ismael en andas. Olaciregui siguió en el agua, con la mano cerrada.
 
-El seguro estaba ido. Olaciregui seguía de pie, pero estaba ausente, y le había dado la espalda al de los guantes. Lucía entendió que ese hombre ya podía subir a la boca y llegar a las cargas sin que nadie lo frenara. A pie, por abajo de la ladera, Lucía no llegaba a cruzar a los ausentes a tiempo.
+El seguro estaba ido. A pie, por abajo de la ladera, Lucía no llegaba a cruzar a los ausentes a tiempo.
 
 —¡A la lancha! —gritó Lucía—. ¡Los que están del lado de la ladera, primero! ¡A la lancha!
 

@@ -14,37 +14,21 @@ Primero dudó del cronómetro. La repetición la dejó para la tarde.
 
 La fila de mayo era de la cabaña, pero el kilo, el minuto y la ciudad eran los mismos, y la astilla ahora le cobraba menos. En el margen escribió: «cobra menos cuanto más se la usa».
 
-El renglón de la galería decía «2 h / 5 h. ¿÷10? ¿menos despierto?». Había partido de las veinte horas que la ronda de Capilla habría costado en el Brazo y las había dividido por diez, como si el núcleo estuviera tan despierto como la piedra de Capilla, que tocaban cada semana. Ahora sospechaba que al núcleo lo tocaban mucho menos: estaba menos despierto y dividía menos. Tachó el diez y no puso otro número. Para saber cuánto menos dividía tenía solo esas cinco horas, y eran de una sola mano. A la columna de la derecha le puso título con birome: «Cuánto aguanta una mano».
+El renglón de la galería decía «2 h / 5 h. ¿÷10? ¿menos despierto?». Había dividido por diez las veinte horas que la ronda de Capilla habría costado en el Brazo, y el núcleo, menos despierto, dividía menos. Tachó el diez y no puso otro número. A la columna de la derecha le puso título con birome: «Cuánto aguanta una mano».
 
-De la carpeta gris sacó el sobre de S-114, la roca con la inclusión de iridio. La letra de su padre estaba ahí, a lápiz: «11/97. Ir: 0,62? no cierra. R. E.». Debajo, con el mismo lápiz, escribió: «7/26. 0,62: inclusión + roca de alrededor. Inclusión sola: 0,731. Cierra. L. E.». Su padre había medido la proporción de los dos isótopos de iridio con la roca de alrededor pegada, y la roca le diluía el exceso.
+De la carpeta gris sacó el sobre de S-114, la roca con la inclusión de iridio. La letra de su padre estaba ahí, a lápiz: «11/97. Ir: 0,62? no cierra. R. E.». Debajo, con el mismo lápiz, escribió: «7/26. 0,62: inclusión + roca de alrededor. Inclusión sola: 0,731. Cierra. L. E.».
 
 A las doce se cortó la luz y la heladera dejó de zumbar. Lucía llevó a la ventana las carbónicas que había sacado de lo de Kreimer. La de diciembre de 1952 era la última de la pila y nadie la había leído. Decía, con la letra corrida, «El personaje ha fallecido. No habrá nada que enterrar», y a la derecha, en mayúsculas, MARINO, la clave del informante de la embajada.
 
 En la cámara había visto al viejo tirado al pie del banco y al muchacho sentado contra la madera. Dejó la carbónica arriba de la pila, sin anotarla.
 
-A la tarde, con la luz de vuelta, repitió la prueba y le dio lo mismo, con medio minuto de diferencia. Recién entonces, en la hoja de Capilla, a «¿se despierta con el uso?» le borró los signos de pregunta. Gastón llamó a las cuatro al teléfono nuevo, el de junio. Ese número solo lo tenían él, Pedro y Susana. Ahí nadie le leía los mensajes. Le pasó enseguida a Dekker.
+A la tarde, con la luz de vuelta, repitió la prueba y le dio lo mismo, con medio minuto de diferencia. Recién entonces, en la hoja de Capilla, a «¿se despierta con el uso?» le borró los signos de pregunta. Gastón llamó a las cuatro al teléfono nuevo y le pasó enseguida a Dekker.
 
-—Doctora —Dekker hablaba bajo—. Caroline me escribió al correo personal. Lo leí en la computadora de Gastón; el teléfono de la empresa sigue apagado en el horno. Dice que no me denuncian por el protocolo y que el puesto me espera. A cambio me pregunta una sola cosa. Si sé dónde fondeó la Custodia sus boyas.
+—Doctora —Dekker hablaba bajo—. Caroline me escribió al correo personal. Dice que no me denuncian por el protocolo y que el puesto me espera. A cambio me pregunta una sola cosa. Si sé dónde fondeó la Custodia sus boyas.
 
 —¿La Custodia?
 
-—Así les dicen en la empresa. Los de la Armada que cuidan el lote desde el 53. No figuran en ningún organigrama.
-
-—¿Sabe dónde?
-
-—No sabía que tenían boyas. No le contesté.
-
-—¿Le va a contestar?
-
-—No sé qué le contestaría. —Se oyó la lapicera contra el papel—. Mentira. Sí sé. Nada.
-
-—Me lo contó —dijo Lucía.
-
-—¿Cómo dice?
-
-—Que me lo contó. Está bien.
-
-—¿Viste? —Gastón había recuperado el teléfono—. Te dije que era buena gente. Le pide perdón a la pava.
+—Los de la Armada que cuidan el lote desde el 53. No sabía que tenían boyas. No le contesté.
 
 Lucía cortó. Anotó «¿boyas?» en el margen.
 
@@ -68,7 +52,7 @@ Lucía escribió al pie de la hoja: «J 23, 10.00». —¿Dónde está su tenien
 
 —En lo de Gastón, con su inglés. Vinimos en el mismo avión. El *pendrive* lo tiene ella; lo demás quedó en el juzgado. Hoy la relevaron.
 
-Tomás estaba en lo del vecino del bote, con la gata, desde el alta del lunes. Antes de que la jueza parara la obra, el plan de la Custodia era sacar el casco cuando apuntalaran el túnel. Pedro le iba a pasar a Tomás el número del teléfono nuevo.
+Tomás estaba en lo del vecino del bote desde el alta del lunes, y Pedro le iba a pasar el número del teléfono nuevo.
 
 Pedro abrió el sobre, seco por dentro. Era la copia que le habían dado en el juzgado, con el sello del juzgado y el folio del expediente en el ángulo; debajo seguía el sello de la copia autenticada de este año.
 

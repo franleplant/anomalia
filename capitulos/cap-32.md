@@ -154,7 +154,7 @@ Olaciregui se volvió y lo miró por primera vez. Le miró la camisa, el chaleco
 
 Pedro dio un paso y se puso delante de él, entre su mentor y la rampa, con el casco a la espalda.
 
-A un paso de Olaciregui, el hombre de traje dejó el portafolios entre los zapatos, se sacó los anteojos y los limpió con la punta de la bufanda. La mano que frotaba el vidrio había recibido su sobre en 1997, del otro lado de un escritorio. Kreimer. El sobre se lo había entregado Pedro. En ese portafolios tenía que venir la firma de Kreimer.
+A un paso de Olaciregui, el hombre de traje dejó el portafolios entre los zapatos, se sacó los anteojos y los limpió con la punta de la bufanda. La mano que frotaba el vidrio había recibido su sobre en 1997, del otro lado de un escritorio. Kreimer. En ese portafolios tenía que venir la firma de Kreimer.
 
 Kreimer se puso los anteojos y lo vio. Ninguno de los dos dijo nada. Kreimer levantó el portafolios del suelo y lo apretó contra el costado.
 
@@ -190,7 +190,7 @@ Malena grababa con el teléfono de costado y los codos pegados al cuerpo. Olacir
 
 Los motores llegaron por el agua desde la boca del Brazo, por debajo del ruido del generador. Pedro los oyó cambiar de tono al virar. Dos lanchas blancas entraron en la luz del reflector de la barcaza, rápidas, una detrás de la otra, con la proa alta. Venían por el lado de la barcaza, lejos de la gente sentada.
 
-En la primera, de pie junto al parabrisas, iba el americano de la barranca. Masticaba. Tenía un fusil corto contra el hombro. En la segunda, sentada a popa, con guantes de cuero fino, iba Caroline Pfister Wade, la que en junio le había ofrecido un avión sanitario en el hotel del centro.
+En la primera, de pie junto al parabrisas, iba el americano de la barranca. Masticaba. Tenía un fusil corto contra el hombro. En la segunda, sentada a popa, con guantes de cuero fino, iba Caroline Pfister Wade.
 
 —¡Al suelo! —gritó Pedro hacia las velas.
 
@@ -206,17 +206,17 @@ El viejo aflojó. En la segunda lancha, Caroline se había puesto de pie y mirab
 
 Olaciregui seguía de pie detrás de Pedro, mirando la segunda lancha. Kreimer estaba en cuclillas a su lado, con el portafolios contra el pecho.
 
-El americano tiró una tercera ráfaga, más larga, contra el tambor. El cable se cortó con un chasquido seco. El chicote saltó contra la grúa y quedó colgando, y el casco quedó suelto sobre la rampa. Ya nada tiraba de la barcaza hacia la playa: la tensión del cable la había tenido encarada a la orilla, y ahora solo la retenía la amarra de proa. La popa se fue con el viento, colgada del ancla, y la barcaza giró, todavía fondeada. La rampa saltó de la piedra, su único apoyo. La lancha del americano quedó afuera, sobre lo hondo, con el motor en marcha. Con la barcaza girada sobre la amarra de proa, Olaciregui ya no llegaba a hundir el casco bajo sus boyas. El americano lo quería al pie de la playa, donde había pasado su sonda.
+El americano tiró una tercera ráfaga, más larga, contra el tambor. El cable se cortó con un chasquido seco. El chicote saltó contra la grúa y quedó colgando, y el casco quedó suelto sobre la rampa. Sin el cable, la popa se fue con el viento, colgada del ancla, y la barcaza giró sobre la amarra de proa. La rampa saltó de la piedra, su único apoyo. La lancha del americano quedó afuera, sobre lo hondo, con el motor en marcha.
 
 En el pie de la rampa un muchacho de buzo se levantó de entre las mantas para correr hacia el bosque, y quedó parado en la línea vacía, sin saber para qué lado. Pedro le gritó que se tirara. Lucía llegó antes: lo agarró de la manta y lo arrastró hacia los suyos, a las piedras.
 
 Detrás de Pedro hubo un ruido largo de chapa, y se dio vuelta. Al ladearse, la punta baja de la rampa había quedado todavía sobre la franja despejada. El casco bajaba por la rampa ladeada, por la línea que Lucía acababa de despejar, entre la gente tirada a los dos costados. Cruzó el canto rodado arrastrando piedras y entró al agua. Se paró un instante en el borde del bajo. Empezó a resbalar.
 
-Pedro lo miró de frente. Era la primera vez en toda la noche. Era gris oscuro, más grande que un hombre. Dos metros más allá el agua era negra. Aquí es hondo enseguida. Si pasaba el labio, se iba al fondo que había medido el americano.
+Pedro lo miró de frente. Era la primera vez en toda la noche. Era gris oscuro, más grande que un hombre. Dos metros más allá el agua era negra. Acá es hondo enseguida. Si pasaba el labio, se iba al fondo que había medido el americano.
 
 Malena se había levantado del suelo con el teléfono alzado. Pedro entró al lago.
 
-El agua le quemó los tobillos y le subió a las rodillas, y al llegar a la ingle le sacó el aire de golpe. Cerró la boca sobre el jadeo y avanzó hasta que el agua le dio en la cintura. Aquí no había brazada que lo calentara. Los pies ya no le decían dónde estaba la piedra, y el fondo bajaba bajo los talones. El casco se le corría de costado, hacia lo negro. Pedro dio otro paso, el último que había, y el canto rodado se le movió debajo. Estiró el brazo derecho y apoyó la mano desnuda en el borde del casco. Estaba tibio, más que el aire.
+El agua le quemó los tobillos y le subió a las rodillas, y al llegar a la ingle le sacó el aire de golpe. Cerró la boca sobre el jadeo y avanzó hasta que el agua le dio en la cintura. Acá no había brazada que lo calentara. Los pies ya no le decían dónde estaba la piedra, y el fondo bajaba bajo los talones. El casco se le corría de costado, hacia lo negro. Pedro dio otro paso, el último que había, y el canto rodado se le movió debajo. Estiró el brazo derecho y apoyó la mano desnuda en el borde del casco. Estaba tibio, más que el aire.
 
 El casco se detuvo. Alrededor de la muñeca, un palmo de agua se alisó. Quedó quieta como la dársena del puerto a la hora en que salían las lanchas de su abuelo, y un poco más allá el lago seguía picado por el viento del oeste. Volvió a nevar. Los primeros copos bajaban a la luz del reflector y se deshacían sobre el agua revuelta.
 

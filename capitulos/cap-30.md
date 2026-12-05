@@ -44,7 +44,7 @@ Salió en su auto con la primera luz. En Muelle de Piedra la fila empezaba antes
 
 —A un lago, dicen. Todos dicen que a un lago. Lago acá sobra.
 
-Pedro avanzó por el costado de la fila. Al pie de uno de los micros, Ismael, el de la túnica del video de Gastón, ahora de campera de *jean*, hablaba con un oficial. Más atrás, Funes, el de la mochila, les daba la espalda a los gendarmes y contaba a los suyos con el dedo. Contaba a los que le quedaban. Cuando pasó el auto, levantó la vista hasta Pedro, lo midió y siguió contando.
+Pedro avanzó por el costado de la fila. Al pie de uno de los micros, Ismael, de campera de *jean*, hablaba con un oficial. Más atrás, Funes les daba la espalda a los gendarmes y contaba a los suyos con el dedo. Contaba a los que le quedaban. Cuando pasó el auto, levantó la vista hasta Pedro, lo midió y siguió contando.
 
 Pedro cruzó Villa La Angostura sin parar y tomó la 231.
 
@@ -152,33 +152,15 @@ El lunes temprano, una barcaza salió de una caleta del fondo del Brazo. Pedro l
 
 —Esa no tiene dónde sentarse —dijo Tomás—. Con un poco de viento del oeste se le va la popa, y la rampa salta de la piedra.
 
-Pedro descolgó el teléfono. La secretaria atendió, y él no alcanzó a decir el apellido.
-
-—Señor Freire.
+Pedro descolgó el teléfono y llamó al juzgado.
 
 —La barcaza se movió. Está amarrada en la playa, al pie de la ladera, con la rampa baja.
 
-—Se puede mover dentro del Brazo. La contratista acompañó un permiso de Parques Nacionales para un estudio batimétrico, para medir la profundidad del Brazo.
-
-—Con rampa.
-
-—Lo que está ordenado es que no puede cargar ni salir del Brazo hasta el reconocimiento. Lo ordenó la doctora. Prefectura va hoy a verificar y a notificar al patrón.
-
-—Esa gente trabaja de noche.
-
-—Lo que usted dijo el sábado consta, señor Freire. Está agregado al expediente.
-
-—¿Y de noche quién mira?
-
-—Gendarmería informó que no tiene efectivos. Se lo leí ayer, señor.
-
-—¿Cuándo es el reconocimiento?
-
-—La doctora mantiene el jueves.
+—Se puede mover dentro del Brazo, señor Freire. Tiene un permiso de Parques Nacionales para un estudio batimétrico. Lo que está ordenado es que no puede cargar ni salir del Brazo hasta el reconocimiento. La doctora mantiene el jueves, y Prefectura va hoy a notificar al patrón.
 
 Pedro colgó despacio. A simple vista, la barcaza era una mancha gris al pie de la franja clara, y de noche, en esa playa, el único que iba a mirar era un testigo desde la otra orilla. Antes del mediodía, Malena llamó al fijo del vecino, con ruido de bar detrás.
 
-—Lo publiqué, pa. Se llama «Considerable baggage», como el primer memo. MARINO, el informante de la embajada, es Zubiría. Lacró la caja de las carbónicas, y en la primera anotó la entrega a mano, con la letra del recibo del abuelo. Y pongo lo que declaró el comandante del U-530 al rendirse: cincuenta y cuatro hombres, sin pasajeros de ninguna nacionalidad.
+—Lo publiqué, pa. Se llama «Considerable baggage», como el primer memo. MARINO es Zubiría. Lacró la caja de las carbónicas, y en la primera anotó la entrega a mano, con la letra del recibo del abuelo. Y pongo lo que declaró el comandante del U-530 al rendirse: cincuenta y cuatro hombres, sin pasajeros de ninguna nacionalidad.
 
 —¿Y la Armada?
 
@@ -222,13 +204,13 @@ Olaciregui bajó al muelle con las manos vacías. Pisó solo donde las tablas es
 
 Olaciregui habló con la voz del Centro Naval, la de pedir té.
 
-—Llamaste a tu jueza. Llamala de nuevo. Prefectura le pidió buzos a la Armada para el jueves. Y anoche te vieron en el agua con don Tomás, al pie de la ladera. La cifra del iridio de tu física, en veinte portales, en abril. El doctorcito firma. El ruido con Hitler lo hice yo. Al lado de Hitler, un número es un chiste. Por un chiste no viene nadie, y lo que no se busca sigue siendo de la Patria. —Olaciregui miró la barcaza—. Ochenta años tuvo tu viejo esa lata en un ropero, y nadie se la pidió. Era una piedra. Tu física le puso un número.
+—Llamaste a tu jueza. Llamala de nuevo. Prefectura le pidió buzos a la Armada para el jueves. Y anoche te vieron en el agua con don Tomás, al pie de la ladera. La cifra del iridio de tu física, en veinte portales, en abril. El doctorcito firma. El ruido con Hitler lo hice yo. Al lado de Hitler, un número es un chiste, y lo que no se busca sigue siendo de la Patria. —Olaciregui miró la barcaza—. Ochenta años tuvo tu viejo esa lata en un ropero, y nadie se la pidió. Era una piedra. Tu física le puso un número.
 
 —Los de la guerra eran retratos, me dijiste.
 
 —Y lo eran. Yo les limpiaba el marco. *Since no one has asked*. Lo leí esta mañana, en la nota de mi ahijada. Sigue sin preguntar nadie por la carga. La cuota de mayo de tu viejo la pagué yo, y la de junio te la dejé a vos.
 
-En abril, en el Centro Naval, le había ofrecido pagar Los Tilos antes de que Pedro dijera una palabra de la deuda. Esa tarde Pedro había sumado al padrino a los que sabían de la venta y había dejado la cuenta ahí. La terminó en el muelle. La cuota de mayo, según la administradora de Los Tilos, la había pagado el mismo hombre que en abril retiró las llaves de la casa del Puerto, las que abrieron la puerta la noche de la escalera.
+La cuota de mayo, según la administradora de Los Tilos, la había pagado el mismo hombre que en abril retiró las llaves de la casa del Puerto.
 
 Olaciregui bajó el volumen. Pedro tuvo que acercarse para oírlo, y lo primero que oyó fue el agua contra los pilotes quemados.
 
