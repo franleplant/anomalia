@@ -23,3 +23,20 @@ Transcriptas tal cual las dijo Fran (por chat), con lo que piden en concreto. AP
 > Esta muestra es mucho mejor, andá por acá. — APLICADA
 
 Fran aprueba el ancla de la escalera como dirección: ritmo, economía, Pedro que actúa y frases que fluyen. Es la vara de la tercera reescritura y la voz ancla del libro. APLICADA (`biblia/voz-ancla.md`, `biblia/estilo.md`, 2026-11-05)
+
+## 2026-12-05 · Lectura de manuscrito-v4, Parte Uno (hasta «La física de los marcianos»)
+
+Transcriptas de lo que dijo Fran por chat. Fran numera contando el prólogo: su «capítulo 5» es cap-04 y su «capítulo 6» es cap-05.
+
+> - cap-02 «La casa del Puerto»: al principio Malena le pone el teléfono en la cara con la nota sobre Lucía, y al final del capítulo dice que es una revista. Parece una inconsistencia, está mal redactado o se perdió algún detalle.
+> - cap-04 «Disculpe, capitán»: las cuentas de Malena, la libreta, no se entiende qué es. Tal vez quedó cortado.
+> - cap-05 «La física de los marcianos»: bastante durito de leer. No fluye; algunas cosas son raras, aparecen de la nada.
+> - En el procedimiento de laboratorio se excede en detalles; a veces se pasa.
+> - Revisar todo: usar Codex para las críticas, buscar este tipo de cosas capítulo por capítulo (cada capítulo tiene que tener estructura, cohesión y coherencia interna) y revisar también el libro entero. Seguir refinándolo.
+
+### Lo que piden
+1. **Coherencia interna.** Un mismo objeto o hecho se nombra igual dentro del capítulo y en el libro (la nota de Malena sale en un portal, no en una revista).
+2. **Nada aparece de la nada.** Todo objeto, nombre o hecho que vuelve de otro capítulo trae su ancla en la página (una frase basta); todo objeto nuevo se presenta antes de usarse (la libreta de Pedro).
+3. **Elipsis legibles.** Las alusiones que remiten a una escena lejana («la cuenta de la madrugada se había parado en Malena») se dicen en claro.
+4. **Procedimiento justo.** El detalle técnico (laboratorio, navegación, trámites) se corta a lo que la escena necesita para que el lector entienda qué se mide y qué significa.
+5. **Estructura por capítulo.** Cada capítulo tiene una forma reconocible: arranque orientado, una pregunta que avanza, un cierre.
