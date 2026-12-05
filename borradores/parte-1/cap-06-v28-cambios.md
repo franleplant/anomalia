@@ -1,0 +1,16 @@
+# cap-06 v28 · cambios (segunda vuelta, fluidez)
+
+Base: `capitulos/cap-06.md` (copiado a v28). Lectura: `informes/refinado/fluidez-cap-06.md`. Palabras: 1876 → 1666. Texto cambiado: 14 % aprox. Las 16 anclas del ledger presentes en el capítulo siguen letra por letra.
+
+## Cambios
+1. **La radio y los doce minutos** (ítem 1, apagado). Fuera la espera de pie, la secuencia de pitidos cortos y largo y el gesto de mirar el reloj en la mano. Queda una oración: la radio da los pitidos de la hora (se conservan porque el libro los retoma más adelante, «esperar los pitidos de la radio») y Tomás mira el reloj; siguen las dos anclas, «Estaba doce minutos atrás.» y «Doce minutos era lo que la tarde le había sacado en la ventana.». «Lo puso en hora y lo colgó» pasa a «Lo descolgó y lo puso en hora», porque ya no lo tenía en la mano.
+2. **El estallido con la gata** (ítem 2, estira). Fuera el segundo grito, la media vuelta de la taza con el asa en el borde y el recorrido de la gata pegada al piso. Quedan el golpe de palma que vuelca la taza, el té en las masas, «¡Esa no es tuya!», el plato partido por la espiga, la loza que tintinea y el perdón a la gata. La masa ofrecida y «Son de ayer» se quedan (es el humor de Tomás que pide la ficha).
+3. **El motor de noche** (ítem 3, trabado). Fuera la sombra con las manos contra el vidrio, el negro del Brazo y de la ladera, el muelle de tablas, las dos vueltas de amarra y la repetición del cruce del padre. Quedan el motor, la única luz de la cocina, el destello, las dos anclas de P-120, Tomás arriba con la linterna apagada, la luz de enfrente que se para apuntada hacia su cocina y el silencio. Las olas contadas se quedan: es la manera de Tomás de medir el tiempo.
+4. **La carta** (ítem 4, procedimiento). Fuera la carga de la lapicera, el bollo de la primera hoja, «ni cómo se le escribía a una física» y la espera de la tinta. Los dos descartes van a la estufa en una oración. Quedan la fecha, la carta con su posdata, la decisión de no firmarla porque El Cruce sabe su domingo y la carta doblada en tres debajo del reloj de bolsillo (anclas de P-076 y P-047).
+5. **Mayo del 96** (ítem 5, trabado). La segunda oración pasa a «Al irse le había preguntado lo de siempre, «¿Se acuerda de algo, don Tomás?», y Tomás le había ofrecido unas masas para el viaje.». Las anclas de P-017 y P-048 quedan enteras.
+6. **El guardaganado** (ítem 6, estira). Fuera la explicación de cuándo suena y el saludo por la ventanilla; fuera «No golpeó nadie más», que hacía preguntar quién había golpeado antes.
+7. **El reloj después del estallido** (ítem 7, procedimiento). Fuera el clavo junto a la alacena y descolgar y volver a colgar. Queda el ancla del ajuste al tanteo (P-047).
+8. **El viaje al pueblo** (ítem 8, estira). Fuera la bocina, las persianas y la heladera de las tortas. Quedan el traslado, las dos señoras (una se ríe después) y la tele prendida con el volumen bajo.
+
+## No atendido
+- **Ítem 9** («Setenta y tres veces…» contra el 96 de *Marino*). Es ancla de P-019 y la consigna prohíbe cortarla o cambiarla; la lectura también pide dejarla intacta. Queda para continuidad: si hace falta conciliar la cuenta, se hace en el epígrafe o en la ficha, no en esta oración.
