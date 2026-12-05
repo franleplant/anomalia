@@ -1,0 +1,9 @@
+- BLOQUEANTE · «En el video se vio de pie junto a la puerta, con la mano abierta, sin un parpadeo hasta los trece minutos y doce segundos.» · Al cortar el momento en que suelta la astilla, queda sin origen la cuenta y los trece minutos pueden leerse desde el inicio de la filmación. Cap-19 compara esa cifra con una medida tomada desde que Lucía suelta la astilla. · Indicar que en el video cuenta desde que soltó la astilla hasta el primer parpadeo.
+- AJUSTA · «—Ya termino —dijo Lucía, con la sonda donde estaba.» · El recorte deja en suspenso la medición de la tapa. La sonda sigue sobre la cajita cuando Ismael pasa a abrirla. · Mostrar que Lucía retira la sonda cuando Ismael se acerca.
+- AJUSTA · «con el teléfono filmándola apoyado contra el vaso del baño» · La posición de «apoyado» después de «filmándola» hace releer para ubicar qué está contra el vaso. · Decir que filmó el ensayo con el teléfono.
+- AJUSTA · «Era la cifra más baja de la planilla, y lejos del mar.» · «Lejos del mar» queda coordinado con «la cifra más baja» sin un verbo que lo ligue a la medición. · Escribir *Era la cifra más baja de la planilla, medida lejos del mar*.
+- AJUSTA · «de las que su padre había anotado con horas perdidas» · La frase confunde lo que Raúl anotó con lo que Lucía deduce. En cap-10 él anotó pares de horas y ella calculó los intervalos. · Decir que era una de las noches en que, según las horas que él había anotado, su padre había perdido tiempo.
+- AJUSTA · «Sola, con la astilla, podía costarle lo de toda la ronda junta: casi un día.» · Las diecinueve horas explican el redondeo, pero la cuenta anterior solo supone cuánto habría pagado Ismael por el mismo pedido. Lucía la traslada a otro pedido y otra piedra. · Condicionar la estimación a que esa cuenta sirva también para su pedido con la astilla.
+
+BLOQUEANTES: 1
+AJUSTA: 5
