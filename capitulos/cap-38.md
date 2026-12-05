@@ -98,7 +98,7 @@ El secretario esperó con las manos sobre el teclado. Pedro no contestó.
 
 La jueza mandó abrir una de las cajas que la teniente había traído con el archivo de la Custodia. Arriba de todo había una copia carbónica sin firma, en papel cebolla, con el sello violeta «S.I.N.» corrido por la humedad. El secretario se la puso a Pedro sobre la mesa.
 
-Pedro la leyó de a renglones. «Portador: C.C. P. Freire». «Destinatario: Dr. O. Kreimer». «Conclusión de la asesoría: contaminación por reactivo de litio». «R. E.: sin acceso a la sala desde la entrega»: Raúl Etchart, el padre de Lucía. «H-9: el fragmento desprendido se retira al archivo; la piedra, al lote»: el fragmento era el de la caja de plomo de Medina; la piedra, la S-114 que Lucía le había mostrado en el Centro. Y al final, aparte: «Si el informe no se produce, se denunciará al Centro por tener material de la Armada sin autorización». Eso le exigían a Kreimer: que firmara que el resultado de Raúl era el reactivo.
+Pedro la leyó de a renglones. «Portador: C.C. P. Freire». «Destinatario: Dr. O. Kreimer». «Conclusión de la asesoría: contaminación por reactivo de litio». «R. E.: sin acceso a la sala desde la entrega». «H-9: el fragmento desprendido se retira al archivo; la piedra, al lote». Y al final, aparte: «Si el informe no se produce, se denunciará al Centro por tener material de la Armada sin autorización». Eso le exigían a Kreimer.
 
 Pedro apoyó la mano de la férula sobre su propio nombre. —Ernesto Olaciregui —dijo—. Era mi jefe.
 
@@ -130,7 +130,7 @@ Salieron de Bariloche el sábado 3 a la mañana, con viento. Lucía manejaba con
 
 —Entonces voy bien.
 
-En la radio dijeron que la audiencia por el pedido de Estados Unidos quedaba suspendida mientras durara la causa. Después, que la crecida había tapado la boca de agua, debajo de la visera, que los dos cuerpos de la cámara quedaban adentro y que no se iba a excavar, por ahora.
+En la radio dijeron que la audiencia por el pedido de Estados Unidos quedaba suspendida. Después, que la crecida había tapado la boca de agua y que los dos cuerpos de la cámara quedaban adentro.
 
 Cargaron nafta en Los Menucos. Al lado del surtidor, Pedro leyó en voz alta un correo que Malena le había reenviado, traducido. Era de una historiadora del museo de Gross-Rosen, en Polonia, que había recibido una copia del cuaderno de Nadia.
 
@@ -180,7 +180,7 @@ Esa semana firmó la escritura de la casa del Puerto, con un certificado que dec
 
 El miércoles, en Los Tilos, Rosa lo frenó en la puerta de la pieza. Tenía la birome verde enganchada en el bolsillo del ambo. —Cortito, mi hijo —dijo—. Anoche se levantó a buscar la ventana y la médica no quiere que lo agiten.
 
-Los domingos de agosto Pedro había venido y le había hablado del tiempo. Ese miércoles, su padre estaba en la silla, vuelto hacia la ventana del lado del mar. Pedro le sirvió el caldo y se sentó en el borde de la cama, de costado, para verle la cara. —Papá. Te vengo a contar lo de julio.
+Los domingos de agosto Pedro había venido y le había hablado del tiempo. Ese miércoles, su padre estaba en la silla, vuelto hacia la ventana. Pedro le sirvió el caldo y se sentó en el borde de la cama, de costado, para verle la cara. —Papá. Te vengo a contar lo de julio.
 
 Le contó la playa en orden, aunque el viejo se iba a la ventana y volvía, y le puso delante la mano de la férula para que la viera.
 

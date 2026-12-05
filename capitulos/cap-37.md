@@ -6,7 +6,7 @@ Gastón la esperaba adentro, con la planilla de la playa en una carpeta de plás
 
 —Los tengo así desde la primera noche —dijo la jueza—. Dos se quedaron mirándolo y perdieron media hora sin enterarse. Siéntese, doctora.
 
-Tocó con la birome un oficio de Cancillería. Según el oficio, Gendarmería había parado en el paso de Samoré al americano de la barranca, y la embajada de Estados Unidos avisaba que iba a pedir el casco por la vía del tratado. Cancillería le pedía prudencia.
+Cancillería le pedía prudencia: la embajada de Estados Unidos iba a pedir el casco.
 
 —Fuera de la Anomalía, se duerme —dijo Lucía—. Allá no le van a poder pedir casi nada.
 
@@ -140,7 +140,7 @@ Salió por la barrera de a pie. El molinete giró para afuera.
 
 * * *
 
-El jueves 10 llegó la resolución, y en el ahumadero Nadia la leyó empezando por el final: «No ha lugar» al pedido de sesión. Estados Unidos había pedido el elemento por la vía del tratado, y la audiencia por ese pedido quedaba fijada para el lunes 21. La jueza había mandado el casco al pabellón viejo del Centro Atómico, bajo custodia de Prefectura. A Lucía le ordenaba abstenerse de todo contacto. Citaba una sola línea:
+El jueves 10 llegó la resolución, y en el ahumadero Nadia la leyó empezando por el final: «No ha lugar» al pedido de sesión. Estados Unidos había pedido el elemento por la vía del tratado, y la audiencia por ese pedido quedaba fijada para el lunes 21. La jueza había mandado el casco al pabellón viejo del Centro Atómico. Citaba una sola línea:
 
 > Conforme lo consignado por la propia presentante en la planilla acompañada, «fuera de la Anomalía, se duerme».
 
@@ -148,7 +148,7 @@ El jueves 10 llegó la resolución, y en el ahumadero Nadia la leyó empezando p
 
 Malena publicó la nota a las seis, con el «no ha lugar» en el título. En la tele de la cocina, ante el Senado de Estados Unidos, Caroline se sacó el guante derecho y leyó una declaración de abogados, sin nombrar a su abuelo. Facundo apagó la tele.
 
-El martes llegó Gastón con la nota técnica que su amigo de Hermanus iba a hacer circular. El amigo medía el campo magnético en Hermanus, en Sudáfrica, del lado africano de la Anomalía. La caída de junio, la de la noche de la galería, había salido también en Hermanus y coincidía con actividad geomagnética; la del 23 de julio, a la hora de la voladura, no salió allá. Gastón leía como local la de las dos y catorce, de su estación frente al Brazo, y no le encontraba causa natural. En la tercera hoja, el lóbulo de África se ahondaba más del doble de rápido que el de acá.
+El martes llegó Gastón con la nota técnica de su amigo de Hermanus: la caída de junio había salido también allá, y la de las dos y catorce solo frente al Brazo. En la tercera hoja, el lóbulo de África se ahondaba más del doble de rápido que el de acá.
 
 —Pudiste separarlas —dijo Lucía.
 
@@ -282,7 +282,7 @@ Un policía joven, recién bajado del patrullero, se asomó por encima del hombr
 
 El policía mayor habló por la radio desde el portón y le ordenaron esperar afuera. Cuando el joven volvió, miró la hora en el teléfono, y su compañero se lo llevó de un brazo hasta la vereda.
 
-Ahí ya había cámaras. Habían llegado a una puerta abierta. En la parada del colectivo, al lado de la olla del guiso, Facundo le alcanzaba un cuchillo a uno que cargaba un trípode, y Gastón le dibujaba a una periodista en una servilleta la caída de las dos y catorce.
+Ahí ya había cámaras. En la parada del colectivo, al lado de la olla del guiso, Facundo le alcanzaba un cuchillo a uno que cargaba un trípode, y Gastón le dibujaba a una periodista en una servilleta la caída de las dos y catorce.
 
 Lucía volvió a su colchoneta. Pasada la medianoche, los renglones se acortaron. Cuando dos seguidos de la misma fila volvieron en menos de un minuto, escribió el renglón con su letra, al lado del último de su padre, y cerró el cuaderno. —Ahora —dijo.
 
@@ -292,7 +292,7 @@ Ismael sacó de la mochila de ella el paquete de yerba y lo hizo hamacar de un h
 
 La mujer del poncho fue la primera en sentarse de espaldas al casco.
 
-Tomarse de las manos para repartir lo traían de las rondas de Capilla; el cartón, el suero y las mantas, de la playa. Las colchonetas formaron cuatro filas que salían de un punto junto al casco, con cartón abajo. La gente se sentó de a uno, mano con mano, sin guantes, de espaldas al centro para no mirarlo; Ismael encabezó una fila y Dekker otra. Nadia colgó el suero de una viga, y los voluntarios esperaron de pie con las mantas plateadas abiertas, para acostarlos de costado cuando se soltaran las manos. Malena filmaba desde la pared.
+Las colchonetas formaron cuatro filas que salían de un punto junto al casco, con cartón abajo. La gente se sentó de a uno, mano con mano, sin guantes, de espaldas al centro para no mirarlo; Ismael encabezó una fila y Dekker otra. Nadia colgó el suero de una viga, y los voluntarios esperaron de pie con las mantas plateadas abiertas, para acostarlos de costado cuando se soltaran las manos. Malena filmaba desde la pared.
 
 Susana entró del brazo de un voluntario y se sentó en la colchoneta de la izquierda del casco, a la cabeza de la primera fila. Las cuatro filas se unieron por las puntas en una sola cadena. A Susana le quedó una mano libre, y la estiró.
 

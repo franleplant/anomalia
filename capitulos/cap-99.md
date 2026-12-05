@@ -50,7 +50,7 @@ Abigail levantó el teléfono del piso, ya frío. Había encontrado el nombre de
 
 —Vos también lo decís mal. Y yo sé que es el mismo.
 
-Abigail escribió en inglés. Se presentó con su cargo en el Servicio Geológico de Namibia. Citó la nota técnica de un tal Gastón Quiroga: una caída local del campo magnético, medida frente al Brazo, a las dos y catorce del 23 de julio. De la resolución de una jueza copió la línea que venía de la planilla de una física: «fuera de la Anomalía, se duerme». Al final escribió que su familia podía tener relación con la mujer de la casa, y pidió hablar con la física que había sostenido la sesión.
+Abigail escribió en inglés, desde el Servicio Geológico de Namibia, y citó la caída del campo medida frente al Brazo a las dos y catorce del 23 de julio. Escribió que su familia podía tener relación con la mujer de la casa, y pidió hablar con la física que había sostenido la sesión.
 
 La abuela tiró otra piedrita al patio. Abigail apretó «enviar» con el nombre en la boca y probó otra vez el segundo chasquido, con la lengua más atrás, como le había dicho su abuela.
 
@@ -98,7 +98,7 @@ Dejó la caja sobre la mesa, al lado de la torta. Rosa no tocó la caja y le hab
 
 Javier comía. Cuando entró un enfermero con la bandeja de los remedios, dejó la cuchara y lo siguió con la cabeza hasta la otra puerta, y recién entonces volvió a la torta.
 
-Abigail se quedó de pie, y Lucía no le preguntó a qué venía. El nombre lo había oído una vez, en la ausencia de septiembre, y no sabía hacer esos sonidos con la boca. Lucía recordó la anotación de Rosa del 28 de marzo del año anterior. Javier había hecho un ruido con la lengua, como cuando la llamaba de noche.
+Abigail se quedó de pie, y Lucía no le preguntó a qué venía. El nombre lo había oído una vez, en la ausencia de septiembre, y no sabía hacer esos sonidos con la boca.
 
 Al rato Abigail sacó el teléfono y fue hacia la puerta del *deck*. Lucía la vio buscar un número en la lista y entendió que iba a llamar lejos de la fiesta.
 
@@ -146,13 +146,13 @@ En el teléfono, la abuela cortó primero. Rosa recuperó la birome y, debajo de
 
 «2/3, 17.20».
 
-Rosa cerró el cuaderno. En octubre, con los cerca de cuarenta y cinco años que la embajada le daba a Vogel en 1947 y los cuatro o cinco que le calculaba al chico por la altura desde la que había visto la galería, Lucía había fechado la escena hacia 1906, con años de error para cada lado, y en su registro había escrito lo único que tenía: «26°38′S 15°09′E. 1906. Un nombre».
+Rosa cerró el cuaderno. En octubre, con la edad que la embajada le daba a Vogel, Lucía había fechado la escena hacia 1906 y en su registro había escrito lo único que tenía: «26°38′S 15°09′E. 1906. Un nombre».
 
 —La oí yo —dijo Lucía—. En septiembre. Al final, cuando ya no había nadie.
 
 Malena tradujo. Abigail esperó.
 
-—La oí cantar, y el chico la llamó por el nombre. No le vi la cara. La casa daba a la bahía de Lüderitzbucht. Creo que el chico que la llamaba era Vogel, el pasajero del submarino que dijo que había nacido ahí. Y que el recuerdo era de él de grande, cuando tocó el casco en Silesia, con el uniforme de las SS. Ese contacto lo vi en la ronda de Capilla. Al tocarlo se acordó de ella, y el casco se lo guardó.
+—La oí cantar, y el chico la llamó por el nombre. No le vi la cara. Creo que el chico que la llamaba era Vogel, el pasajero del submarino que dijo que había nacido ahí. De grande tocó el casco en Silesia, con el uniforme de las SS. Al tocarlo se acordó de ella, y el casco se lo guardó.
 
 —Lo junté en octubre —le dijo Lucía a Abigail. Malena tradujo.
 
