@@ -57,4 +57,4 @@ The final voice came from listening tests, all run locally.
 5. **Qwen3-TTS VoiceDesign**, where you describe the voice in text. The "cálido / pausado" (warm, unhurried) narrator was the best, but the voice drifted from one paragraph to the next.
 6. **The fix:** take one 17.6 s stretch of the warm narrator's output, transcribe it with Whisper (`mlx-whisper`), and clone it with the **Base** model for the whole book. That clip is `voz/narrador.wav`, and the result is one stable voice throughout.
 
-Each audiobook is tied to a manuscript tag. The first full version read `manuscrito-v4`; the current one reads `manuscrito-v11`.
+Each audiobook is tied to a manuscript tag. The first full version read `manuscrito-v4`; the current one reads `manuscrito-v12`.
