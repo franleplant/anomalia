@@ -61,3 +61,10 @@ Transcriptas de lo que dijo Fran por chat. Fran numera contando el prólogo: su 
 5. **Diálogo con temperatura.** Pedro y Lucía se quiebran o se ablandan en momentos elegidos; cada personaje habla distinto según quién es.
 
 APLICADA en la guía (2026-12-06): 1 en `biblia/estilo.md` 5.4 (Experimentos legibles) y 2.5; 2 en 5.2 (Registro en resumen), 5.8 y 6.4; 3 en 2.1 (la escena tiene forma), 2.4, 5.7 y 6.5; 4 en 2.4 (Detalle a escala) y 3.1; 5 en 1.3 (Pedro y Lucía se ablandan), 5.2 y 6.5. Lecciones L-144 a L-148 en `biblia/lecciones.md`; registro en `decisiones.md`. La parte de trama (qué registros quedan en detalle, dónde se quiebra cada uno, cómo se reescriben cap-09 y cap-10) es del plan del arquitecto de la vuelta 10.
+
+## 2026-12-06 (2) · Las experiencias con el objeto
+
+> también hay un tema de que todas las "experiencias" tocando la anomalía están bastante mal narradas, es duro, y no hay engagement, es como que el lector tiene que imaginarse lo que está pasando, debería ser mucho más literario, acá es donde la influencia de Sanderson y Borges se debería notar, que estamos experimentando algo sobrenatural y de alguna manera explicarlo. Arreglemos esto.
+
+### Lo que pide
+6. **Las experiencias, narradas.** Cada vez que alguien toca el objeto y ve (visiones, recuerdos ajenos, la ausencia, el regreso), la escena tiene que hacer sentir lo sobrenatural desde adentro, con prosa literaria: qué se percibe, cómo cambia el tiempo y el cuerpo, qué se ve y cómo se sabe que es de otro. Borges: la precisión de lo imposible, el detalle exacto que lo vuelve creíble (el Aleph, «El milagro secreto»), sin listas. Sanderson: la regla visible en la experiencia misma, que el lector entienda qué está pasando y por qué cuesta, sin volcado. El lector no tiene que imaginarse lo que pasa: lo vive.
