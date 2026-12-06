@@ -1,0 +1,56 @@
+# Escenas de cap-25 · La cámara de frío
+
+## Mapa de escenas
+
+- E1 · Patio del ahumadero, lunes a las ocho, todavía oscuro · Lucía quiere saber qué trajo Dekker y comprobar si respetó la condición de los teléfonos apagados · establecimiento: FALTA nombrar a Dekker y ubicarlo frente a Lucía en la primera réplica. El patio y la cita se aclaran enseguida · nudo: Dekker encontró a la operadora 17 en el protocolo, reserva el nombre como garantía y trae encendido el teléfono de la empresa · cierre: Lucía retiene el teléfono y lo manda a esperar en el auto · transición desde la anterior: OK. El correo de cap-23 y el mensaje del domingo explican la llegada de Dekker. El viaje que cerró cap-24 sigue pendiente.
+- E2 · Cocina del ahumadero, de las ocho a las nueve y pico · Lucía quiere contener el riesgo del teléfono y decidir si hace entrar a Dekker · establecimiento: OK. La ventana mantiene a la vista el auto y la espera tiene una hora marcada · nudo: Gastón pone en duda el resguardo del horno y Facundo interviene al ver al hombre muerto de frío · cierre: el termo resuelve el frío inmediato. La espera de Dekker le recuerda a Lucía la de Pedro la noche anterior · transición desde la anterior: OK. Lucía entra con el teléfono que acaba de retener.
+- E3 · Cocina, a media mañana · Lucía quiere saber por qué Pedro faltó y cuándo vuelve · establecimiento: OK. La llamada y el teléfono de Gastón sitúan la acción · nudo: Pedro anuncia que trae algo que guardó su padre y exige hablar a solas antes de entregarlo · cierre: Gastón identifica el único lugar privado y prepara la escena de la cámara · transición desde la anterior: OK. La mención de la espera de Pedro abre la llamada y «En un micro» recoge el viaje nocturno de cap-24.
+- E4 · Patio del ahumadero, pasado el mediodía · Lucía quiere hablar con Pedro antes de hacer pasar a Dekker · establecimiento: OK. El remís cumple el anuncio de la llamada y el auto alquilado sigue en el patio · nudo: Pedro advierte que el teléfono pudo delatar el refugio. Lucía sostiene su decisión de hablar primero con él · cierre: Pedro pide una puerta y Facundo les señala la cámara · transición desde la anterior: OK. Pedro llega a la hora que anunció y encuentra a Dekker donde Lucía lo dejó.
+- E5 · Cámara de frío, inmediatamente después · Pedro quiere contarle qué hizo en 1997 antes de darle las hojas. Lucía quiere entender qué sabía Kreimer · establecimiento: OK. La puerta de chapa, las truchas y el repasador sitúan la confidencia y la prueba · nudo: Pedro nombra al destinatario del sobre y Lucía reúne la custodia de H-41, el uso de su cuenta y la filtración. La confesión queda a medias para ella porque Pedro deja al remitente en «mi jefe de entonces» · cierre: Lucía deja las manos junto a las hojas sin tocarlas. CORTA antes de que su reacción se convierta en una decisión de salir · transición desde la anterior: OK. La cámara cumple el pedido de privacidad que hizo Pedro.
+- E6 · Cocina y patio del ahumadero, apenas sale de la cámara · Lucía quiere conseguir un auto e irse enseguida · establecimiento: FALTA una señal de por qué decide salir en ese momento y deja para después las hojas y el protocolo · nudo: Dekker le pide una decisión y Lucía lo deja esperando otra vez · cierre: sale hacia el este, con el destino todavía en suspenso · transición desde la anterior: SALTO. Se puede reconstruir el motivo por la llave al final del capítulo, pero entre las manos sobre el acero y el pedido de las llaves falta el impulso que la saca de la cámara.
+- E7 · Semáforo del centro de Bariloche y salida hacia Dina Huapi, ese mediodía · Lucía quiere llegar a Kreimer sin darle tiempo de prepararla por teléfono · establecimiento: OK. El semáforo ubica la pausa y el teléfono apagado activa la tentación de llamarlo · nudo: anticipa que la voz de Kreimer todavía puede convencerla y deja el teléfono apagado · cierre: elige la llave de su casa y acelera hacia allí · transición desde la anterior: OK. El auto y el rumbo enlazan la salida del ahumadero con el centro y la ruta.
+
+## Arco del capítulo
+
+¿Puede Lucía conseguir el nombre de la operadora 17 sin exponer el ahumadero? La llegada de Pedro aplaza esa respuesta y pone a Kreimer en el centro de una entrega de la Armada, unas semanas después de la noche en que Raúl trabajó con H-9.  
+Lucía termina camino a la casa de Kreimer, con la llave que él le confió y el teléfono apagado. El arco se sostiene en cómo esa revelación le cambia la prioridad. Falta hacer visible el instante en que decide irse.
+
+## Experimentos
+
+Ninguno. «Alguien midió mi muestra de noche en el espectrómetro, con mi usuario, y la contraseña me la había gestionado él.» La medición de abril vuelve como indicio de acceso a la cuenta. El resultado que importa acá es que alguien usó sus credenciales y Lucía tiene un motivo concreto para sospechar de Kreimer. «Rapada. Con un cartón colgado del cuello, con el número. Decía nombres.» recupera la visión previa como descripción para cotejarla con el protocolo. Dekker dice haber encontrado a la muchacha y deja el nombre pendiente. En este capítulo no hay un contacto nuevo con la anomalía.
+
+## Registro
+
+- **RESUMIDO · E1, antecedente de Dekker en Capilla.** «en Capilla había dejado de escribir cuando Lucía dijo «péndulo».» La interrupción identifica al hombre que se interesó en la medición. El cuaderno abierto sobre la carpeta al comienzo prepara la anotación siguiente.
+- **MECÁNICO · E1, anotación de Dekker.** «Dekker abrió el cuaderno sobre la carpeta, escribió una línea corta con la lapicera y lo cerró.» Reducir a que anotó algo, si el gesto sirve para mostrar que se reserva información. La respuesta ya establece que encontró el nombre. Apertura, lapicera y cierre demoran ese dato.
+- **RESUMIDO · E5, firma de Pedro en 1997.** «Firmé una constancia de entrega.» y «El nombre del que recibía iba a máquina, arriba de la raya donde firmé. Kreimer.» Es el mismo registro evocado dos veces. Conservar la firma de Pedro y el nombre que leyó. La posición del nombre importa en cuanto permite atribuir la recepción.
+- **RESUMIDO · E5, hojas ya escritas.** «Por un doblez asomaba el borde de un papel cuadriculado, amarillento, escrito a lápiz, y arriba de una columna de números Lucía solo pudo leer una palabra: «Juni».» Lucía examina un registro previo. La palabra permite reconocer las hojas del manual de cap-24. Se puede llegar a ella con menos descripción del papel.
+
+## Micro-detalle
+
+- E1 · «El de la izquierda estaba apagado.» / «el de la empresa tenía el costado liso, y se lo quedó. No tenía ranura para sacarle la tarjeta.» Comprimir la orientación de los bolsillos y el examen del borde. Basta distinguir el personal, que Lucía devuelve sin la tarjeta, del de la empresa, que llegó encendido y que ella se queda. La llamada perdida merece quedar porque agrava la duda sobre quién lo busca.
+- E4 · «en un remís con el cartel de la agencia en el vidrio de atrás.» Cortar el cartel. El remís ya continúa la llamada desde el aeropuerto y la atención pasa al auto de Dekker.
+- E5 · «Se desabrochó dos botones de la camisa y sacó un repasador doblado, con algo chato adentro que tenía esquinas.» Ir directo al repasador que Pedro deja sobre el acero. Conservar que no lo abre y el «Juni» que alcanza a leer Lucía. Esos dos datos sostienen la entrega aplazada.
+- E7 · «Puso quinta en la recta de la estepa y apretó el acelerador hasta que el volante empezó a temblarle en las manos.» Cortar el cambio de marcha. La aceleración y el temblor del volante cierran la escena en el cuerpo de Lucía.
+
+## Diálogo
+
+- «—El mismo año.» / «—Lo sospechaba». Entre las dos réplicas se acumulan fechas, sobres y siglas. Pedro puede ir directo a la secuencia de noviembre y diciembre. La respuesta de Lucía puede señalar qué sospechaba de Kreimer o dejar una pausa después de oír el apellido. Acaba de acordarse del hombre que le corregía la tesis y la defensa automática le sale entera.
+- «—¿Desde cuándo?» / «—Él se llevó H-41 en abril. ¿Y desde cuándo desconfía de él?» Las dos preguntas vuelven la confidencia un interrogatorio cronológico. Fundirlas o dejar que Lucía junte por su cuenta la custodia de la caja, el acceso al espectrómetro y la filtración. «Ni si a mi papá también.» ya abre la grieta que pide la escena. Conviene darle lugar y explicitar que el verbo elidido es «proteger».
+- «—Yo tampoco pregunté qué llevaba en el sobre —dijo Pedro.» Pedro se reconoce en lo que Lucía se reprocha y deja de interrogarla. La parquedad funciona ahí. Puede sostener esa vulnerabilidad nombrando a quien le dio la orden en vez de cubrirlo con el cargo.
+- «En mi país esto tiene dos nombres. Uno es para un juez civil y el otro no.» La frase de Dekker suena preparada incluso en un hombre al que vemos buscar las palabras. Su negativa a entregar el nombre antes de entrar ya muestra cómo negocia. Gastón tiene la ironía de la heladera y Facundo habla desde la responsabilidad por su patio. Esas voces ya se distinguen de las de Lucía y Pedro.
+
+## Lista de cambios
+
+- GRAVE · E5, confesión · «mi jefe de entonces me dio una orden verbal» · Nombrar a Olaciregui en la orden. Cap-24 establece que él mandó el sobre y que Pedro quiere contárselo a Lucía antes de entregar las hojas. Si Pedro decide reservarse el nombre, hacer visible esa decisión y darle peso en el intercambio. Mantener como hipótesis la relación entre ese sobre de diciembre y el H-9 visto en noviembre.
+- GRAVE · E5–E6, transición · «Lucía apoyó las dos manos en el acero helado, al lado del repasador, sin tocarlo.» · Agregar una oración al final de la cámara o al pedir las llaves que conecte la noticia sobre Kreimer con la necesidad de verlo ese día. El recuerdo de la llave puede disparar la salida. La pausa del semáforo conserva la decisión de cómo acercarse a él.
+- MENOR · E1, establecimiento · «—Es muy temprano, lo sé —dijo.» · Identificar al interlocutor en la réplica o en la frase inmediata y adelantar que Lucía lo encuentra en el patio del ahumadero. El recuerdo de Capilla y el correo bastan para el resto.
+- MENOR · E5, precisión · «—Él se llevó H-41 en abril.» · Usar la distinción que Lucía ya hizo en cap-23. Kreimer firmó la custodia y un técnico de Radiológica retiró la caja. La firma fundamenta la sospecha sobre lo que Kreimer sabe. Fundir la segunda pregunta por la fecha con la respuesta sobre el usuario.
+- MENOR · E1, registro y micro-detalle · «Dekker abrió el cuaderno sobre la carpeta, escribió una línea corta con la lapicera y lo cerró.» · Resumir la anotación en una frase o cortarla. Comprimir también el manejo de los dos teléfonos y dejar clara la infracción de la condición de Lucía.
+- MENOR · E4, E5 y E7, micro-detalle · «Se desabrochó dos botones de la camisa y sacó un repasador doblado, con algo chato adentro que tenía esquinas.» · Recortar el cartel del remís, los botones, la descripción del envoltorio y el cambio de marcha. Conservar el repasador cerrado, «Juni» y el volante que tiembla.
+- MENOR · E5, diálogo · «Ni si a mi papá también.» · Nombrar el verbo que falta y darle una pausa a esa duda. La acusación por el borrador adquiere un costo personal cuando Lucía se pregunta qué hizo Kreimer con Raúl.
+
+ESCENAS: 7  
+SALTOS: 1  
+REGISTROS_MECANICOS: 1  
+GRAVES: 2
