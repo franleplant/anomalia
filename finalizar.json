@@ -838,11 +838,11 @@
     "cuando": "al terminar cortes_final, recompilar y verificar la calidad con una lectura del libro entero",
     "pedido": "Fran 2026-12-02: audiolibro para escuchar",
     "plan": "TTS local (piper es_AR o mejor voz disponible; fallback say Mónica), un MP3/M4B por capítulo + M4B con capítulos",
-    "salida": "audiolibro-qwen/ (m4a por pista + Anomalía.m4b) y copia en iCloud Drive «Anomalía audiolibro»",
-    "duracion_h": 12.0,
+    "salida": "audiolibro-qwen-v12/ (gitignored) + iCloud «Anomalía audiolibro v12»",
+    "duracion_h": 11.46,
     "pistas": 41,
-    "fuente": "manuscrito-v4",
-    "script": "herramientas/audiolibro_qwen.py (Qwen3-TTS 1.7B Base, mlx-audio, voz clonada de un diseño VoiceDesign v2c)"
+    "fuente": "manuscrito-v12",
+    "script": "herramientas/AUDIOBOOK.md"
   },
   "continuidad_cortes": {
     "cap-15": 18,
