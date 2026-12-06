@@ -40,3 +40,22 @@ Transcriptas de lo que dijo Fran por chat. Fran numera contando el prólogo: su 
 3. **Elipsis legibles.** Las alusiones que remiten a una escena lejana («la cuenta de la madrugada se había parado en Malena») se dicen en claro.
 4. **Procedimiento justo.** El detalle técnico (laboratorio, navegación, trámites) se corta a lo que la escena necesita para que el lector entienda qué se mide y qué significa.
 5. **Estructura por capítulo.** Cada capítulo tiene una forma reconocible: arranque orientado, una pregunta que avanza, un cierre.
+
+## 2026-12-06 · Lectura de manuscrito-v12 (Parte Dos)
+
+Transcriptas de lo que dijo Fran por chat. Fran numera contando el prólogo: su «capítulo 9 o 10» es cap-09 «En un parte no se redondea» y su «capítulo 10» es cap-10 «Se procede».
+
+> - cap-09: toda la experimentación con la astilla no se entiende. No se entiende qué están midiendo, qué está pasando ni de qué se están dando cuenta.
+> - Lucía registrando todo: si es del personaje, ok, pero el problema es el detalle («agarra el lápiz, va al último renglón, escribe X, Y, Z»). Es pesado y robótico. Alcanza con «Lucía registró el incidente». Una o dos instancias detalladas en el libro, para mostrar cómo actúa; hacerlo en cada evento es cargoso.
+> - Escenas sin cohesión: sucesos uno detrás de otro, cuesta imaginar y llenar los blancos entre escenas. Ejemplo cap-10: la agarran de la muñeca, habla con Gastón, le muestra la anomalía, auditoría, la policía, el supermercado: escenas disparejas, sin establecimiento ni contexto.
+> - Al mismo tiempo, demasiado detalle hiper micro (la columna, el lápiz, la punta, columna 1, columna 2).
+> - Estructura fractal: cada escena con establecimiento (dónde, cuándo, por qué), desarrollo, nudo y cierre; el capítulo igual; el libro igual. Una escena tiene que llevar a la otra.
+> - Diálogo rígido. Pedro (militar) y Lucía (científica) pueden ser parcos, pero en algún momento de debilidad tienen que ablandarse; si no, es robótico. Los demás personajes necesitan más variedad de habla según su personalidad y su lugar.
+> - Pedido: repasar todo como venimos haciendo y mejorar.
+
+### Lo que piden
+1. **Experimentos legibles.** Cada ensayo con la astilla dice antes qué se pregunta, qué se mide y qué se esperaría; después qué pasó y qué entienden. El resto del procedimiento, fuera.
+2. **Registro en resumen.** El hábito de Lucía de anotar se muestra en detalle una o dos veces en todo el libro; las demás veces, una frase («Lo anotó.») o nada.
+3. **Escenas con forma.** Cada escena: establecimiento (dónde, cuándo, quién, por qué estamos acá), desarrollo, nudo, cierre que empuja a la siguiente. Las transiciones se dicen. El capítulo tiene un arco; el libro, también.
+4. **Detalle a escala.** Sin micro-acciones mecánicas (agarrar, sacar punta, columna por columna) salvo cuando el gesto importa.
+5. **Diálogo con temperatura.** Pedro y Lucía se quiebran o se ablandan en momentos elegidos; cada personaje habla distinto según quién es.
