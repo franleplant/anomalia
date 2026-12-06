@@ -18,6 +18,9 @@ P
 mkdir -p .thrash/juicios-anteriores; for f in borradores/*/$id-juez-v$a-v$b.md; do [ -f "$f" ] && mv "$f" .thrash/juicios-anteriores/$(basename $f .md)-$(date +%s).md; done
 r=$(VEREDICTO=--nueva herramientas/refinado/juez.sh $id $a $b | tail -1)
 g=$(echo "$r" | python3 -c 'import sys,json;s=sys.stdin.read();print(json.loads(s[s.index("{"):])["ganador"])')
+# Vuelta 10: si las dos rondas prefieren la versión nueva en el veredicto global, entra entera (el ensamblado por pasajes rompe la cohesión).
+jf=$(ls borradores/*/$id-juez-v$a-v$b.md 2>/dev/null | head -1)
+grep -q "Veredicto global: ronda 1: v$b; ronda 2: v$b" "$jf" 2>/dev/null && g=$b
 [ -f informes/refinado/verifica2-$id.md ] && mv informes/refinado/verifica2-$id.md .thrash/verifica2-anteriores/verifica2-$id-$(date +%s).md
 v=$(herramientas/refinado/verifica2.sh $id $g x)
 echo "$id base=v$a nueva=v$b ganador=v$g · $r · $v"
