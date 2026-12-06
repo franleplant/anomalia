@@ -1,12 +1,12 @@
 # Estado de los hilos después de cap-17
 
-Foto de `capitulos/cap-17.md` tras los cortes del 2026-12-02 (v30). Segundo capítulo de la Parte Tres. Los cambios con efecto en fichas posteriores figuran en AJUSTA.
+Foto de `capitulos/cap-17.md` tras la compresión del 2026-12-05 (v38). Segundo capítulo de la Parte Tres.
 
 ## Hilos
 
 | hilo | dónde está después de cap-17 | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | Ismael retira los dedos de la piedra y queda quieto unos segundos; Lucía prueba la astilla contra la pesa con la palma desnuda y el video registra 13 min 12 s de ausencia; en la ronda sin guantes, veinticuatro piden ángeles; veintidós le cuentan a Lucía que vieron a la misma mujer y Nadia lo confirma después. Ismael paga tres horas de unas diecinueve; los dos vecinos del foco tardan más que los de lejos. Lucía anota «no inventa: lo que ve el que tiene más fuerte». La piedra está tres grados sobre el aire. No se revela que el objeto graba ni que esté vivo: la afirmación de Ismael es creencia suya | 0 |
+| H-01 El objeto y sus reglas | Ismael retira los dedos de la piedra y queda quieto unos segundos; Lucía mantiene quieto durante un minuto un péndulo de un kilo con la astilla y el video registra 13 min 12 s de ausencia; en la ronda sin guantes, veinticuatro piden ángeles; Lucía anota los tiempos de regreso y declara que veintidós le hablaron de una señora. Nadia lo confirma después. Ismael paga tres horas de unas diecinueve; los dos vecinos del foco tardan más que los de lejos. Lucía anota «no inventa: lo que ve el que tiene más fuerte». La piedra está tres grados sobre el aire. No se revela que el objeto graba ni que esté vivo: la afirmación de Ismael es creencia suya | 0 |
 | H-02 La bitácora | Sin mover | 2 |
 | H-03 El topo | Sin mover | 2 |
 | H-04 La galería y Tomás | Sin mover; la carta no se menciona | 1 |
@@ -29,7 +29,7 @@ Foto de `capitulos/cap-17.md` tras los cortes del 2026-12-02 (v30). Segundo cap�
 |---|---|---|---|
 | La Custodia | Nada en página | Valeria lee el teléfono de Pedro; Pedro va a Mar del Plata en cap-18 | 1 |
 | Wade Meridian | El americano pregunta por la piedra, apunta el teléfono a la vitrina, ve a Lucía y sale en la pick-up de culata | Hollis investiga la piedra; Caroline intentará comprarla el 23, en cap-19 | 0 |
-| Comunidad del Umbral | Primera ronda del jueves 18 con Ismael de foco; veinticuatro en la cadena, guía por fuera, Funes en guardia | El viernes 19 Lucía cronometra otra ronda; el sábado 20 pide ser foco | 0 |
+| Comunidad del Umbral | Primera ronda del jueves 18 con Ismael de foco; veinticuatro en la cadena, guía por fuera, Funes en guardia | El sábado 20 Ismael permite que Lucía sea el foco de la segunda ronda | 0 |
 | CNEA (Gerencia) | Sin acción en página | La causa de mayo sigue su trámite | 1 |
 | Iriarte y la televisión | Nada | Cap-36 | — |
 | Prensa | Nada | Sin movimiento previsto aquí | — |
@@ -52,7 +52,7 @@ Foto de `capitulos/cap-17.md` tras los cortes del 2026-12-02 (v30). Segundo cap�
 - Ismael dice que su abuelo sacó la piedra del descarte del Laboratorio 2 durante la obra de Huemul; el relato procede de él. La sonda marca tres grados sobre el aire.
 - En la ronda, los participantes vuelven con la misma imagen pese a pedir ángeles. Lucía calcula unas diecinueve horas en total, tres de Ismael, y observa que los vecinos del foco tardaron más.
 - El uso de la astilla en Capilla cuesta trece minutos y doce segundos, el menor valor de la planilla y el único lejos del mar. La causa de esa diferencia sigue abierta.
-- Lucía quiere pedir una noche de 1997 en la que su padre entra al Centro, y piensa que sola pagaría el costo entero.
+- Lucía quiere ver si su padre estaba sobrio al entrar al Centro una noche de 1997. Si el costo es parecido al del pedido de Ismael, calcula casi un día sola con la astilla y unas horas en ronda.
 - El lector no sabe si la madre de Julián está muerta, por qué aparece, qué vio Julián en mayo ni qué conserva la piedra. La afirmación de Ismael de que está viva sigue siendo una creencia.
 
 ## Curva de tensión
@@ -86,7 +86,7 @@ Las líneas anteriores siguen en las fotos de cap-00 a cap-16; la voz de origen 
 - Ismael (cap-17): «—La piedra está viva, hermanos —dijo Ismael, vuelto hacia el círculo, seis o siete sentados en las sillas—. Lo dice la física.» / «—Los Hermanos nos contestaron. Les pedimos ángeles y nos mandaron una madre.»
 - Julián (cap-17): «—Eso, Nadi. Es lo que dije.» / «—Es lo mismo —dijo Julián—. Ahora está en un papel.»
 - Nadia (cap-17): «—Yo le tomo el pulso a todo el mundo, doctora.» / «—Yo también la vi —dijo Nadia.»
-- Funes (cap-17): «—Eso no se toca —dijo, sin moverse de la estufa.» / «—Maestro —dijo Funes—. El foco es de la casa.»
+- Funes (cap-17): «—Eso no se toca —dijo, sin moverse.» / «—Maestro —dijo Funes—. El foco es de la casa.»
 - El americano (cap-17): «—Buenas tardes —dijo, con cada sílaba entera—. Pregunto por la piedra.»
 - El hombre de polar (cap-17): «—Frío —dijo él—. No me siento las manos.»
 
@@ -102,9 +102,9 @@ No se advierte deriva de voz respecto de las líneas de origen: Lucía habla con
 | silencio | Lucía oculta la astilla y el motivo del foco; Funes oculta lo ocurrido en la puerta; Nadia posterga su testimonio | medio |
 | guardia | Funes cuenta presentes, cubre la vitrina, arma el perímetro y vigila con arma | fuerte |
 | relojes | cronómetro de Raúl, video de 13 min 12 s, suma de la ronda | fuerte |
-| manos | dorso sobre el vidrio, dedos de Ismael en la piedra, palma desnuda con la astilla, cadena sin guantes, mano suspendida, dedos de Nadia en los pulsos | fuerte |
+| manos | dedos de Ismael en la piedra, cadena sin guantes, mano suspendida, dedos de Nadia en los pulsos | fuerte |
 
-**Lugares y detalles ya usados, para rotar.** Casa del Umbral: vitrina corrediza, cajita de madera y terciopelo azul, estufa, sillas en círculo, cocina y termo. Hostal: percha, vaso del baño y teléfono apoyado contra él. Cerro: libro de la confitería, linterna del guía, frío por las suelas, piedra del tamaño de un auto, frontal rojo, escarcha y mantas plateadas. La pick-up de culata y el teléfono contra la vitrina ya son imágenes de este capítulo.
+**Lugares y detalles ya usados, para rotar.** Casa del Umbral: vitrina corrediza, cajita de madera y terciopelo azul, estufa, sillas en círculo, cocina y termo. En el hostal, el teléfono filma el ensayo. En el cerro quedan el libro de la confitería, la piedra del tamaño de un auto, la piedra baja donde se sienta Lucía, el frontal rojo, la escarcha y las mantas plateadas. La pick-up de culata y el teléfono contra la vitrina ya son imágenes de este capítulo.
 
 ## Relaciones
 
@@ -147,13 +147,13 @@ Lucía mide la piedra sin esperar permiso, se filma con la astilla, interroga a 
 
 | quién / qué | última aparición |
 |---|---|
-| Lucía Etchart | cap-17, escena 4 (bajo el cerro, madrugada del viernes 19) |
-| Ismael Cejas | cap-17, escena 4 (la manta plateada sobre la túnica) |
-| Julián Acosta | cap-17, escena 4 (con los guantes puestos, va a buscar a su hermana) |
-| Nadia Acosta | cap-17, escena 4 (tomándole el pulso a un viejo) |
-| Sergio Funes | cap-17, escena 4 (sube el cierre de la mochila) |
-| Glenn Hollis | cap-17, escena 1 (se va en la pick-up, jueves 18 a media tarde) |
-| el guía de la excursión (sin nombre) | cap-17, escena 3 (encabeza la subida con la linterna) |
+| Lucía Etchart | cap-17, después de la primera ronda (bajo el cerro, madrugada del viernes 19) |
+| Ismael Cejas | cap-17, después de la primera ronda (la manta plateada sobre la túnica) |
+| Julián Acosta | cap-17, después de la primera ronda (con los guantes puestos, va a buscar a su hermana) |
+| Nadia Acosta | cap-17, después de la primera ronda (tomándole el pulso a un viejo) |
+| Sergio Funes | cap-17, después de la primera ronda (sube el cierre de la mochila) |
+| Glenn Hollis | cap-17, la casa del Umbral (se va en la pick-up, jueves 18 a media tarde) |
+| el guía de la excursión (sin nombre) | cap-17, subida desde la confitería (Lucía lo sigue con el grupo) |
 | Pedro Freire | cap-16, escena 3 (en cap-17, en la memoria de la barranca) |
 | Tomás Yáñez | cap-16, escena 2 |
 | Malena Freire | cap-16, escena 3, por teléfono |
@@ -164,38 +164,40 @@ Lucía mide la piedra sin esperar permiso, se filma con la astilla, interroga a 
 | Osvaldo Kreimer | cap-15, escena 2 |
 | Ibarra | cap-14, escena 2 |
 | Susana | ver cap-12 |
-| la astilla y el pañuelo de Javier | cap-17, escena 2 (Lucía abre la mano sobre el pañuelo al final de la prueba) |
-| la piedra del Umbral | cap-17, escena 3 (Ismael la suelta en la cajita abierta a sus pies) |
-| la pick-up gris plomo | cap-17, escena 1 (en Capilla) |
-| el arma de Funes | cap-17, escena 4 (en la mochila, bajo las mantas) |
-| el cronómetro de Raúl | cap-17, escena 3 |
-| el termómetro con sonda | cap-17, escena 1 |
-| la pesa de un kilo | cap-17, escena 2 (colgada de la percha) |
-| la planilla de Lucía | cap-17, escena 4 (con «señora» en las filas de quienes contestaron y la suma) |
+| la astilla y el pañuelo de Javier | cap-17, ensayo en la pieza del hostal (Lucía suelta la astilla al final de la prueba) |
+| la piedra del Umbral | cap-17, la primera ronda (Ismael la suelta en la cajita abierta a sus pies) |
+| la pick-up gris plomo | cap-17, la casa del Umbral (en Capilla) |
+| el arma de Funes | cap-17, después de la primera ronda (en la mochila, bajo las mantas) |
+| el cronómetro de Raúl | cap-17, la primera ronda |
+| el termómetro con sonda | cap-17, la casa del Umbral |
+| la pesa de un kilo | cap-17, ensayo en la pieza del hostal |
+| la planilla de Lucía | cap-17, después de la primera ronda (con «señora» en las filas de quienes contestaron y la suma) |
 | la carta de Tomás | cap-15, escena 4 (sin mención en cap-16 ni cap-17 por Lucía) |
-| el teléfono de Lucía | cap-17, escena 2 (filma la prueba en el hostal); el robado por Hollis, cap-13 |
-| el teléfono del americano | cap-17, escena 1 (apunta a la vitrina y después lo baja) |
+| el teléfono de Lucía | cap-17, el hostal (filma la prueba en el hostal); el robado por Hollis, cap-13 |
+| el teléfono del americano | cap-17, la casa del Umbral (apunta a la vitrina y después lo baja) |
 | la casa de Tomás; el Brazo | cap-16 |
-| casa del Umbral | cap-17, escena 1 |
-| hostal de Capilla | cap-17, escena 2 |
-| cerro y confitería de la subida | cap-17, escenas 3 y 4 |
+| casa del Umbral | cap-17, la casa del Umbral |
+| hostal de Capilla | cap-17, el hostal |
+| cerro y confitería de la subida | cap-17, subida y primera ronda |
 | Capilla del Monte | cap-17 |
 
 Capítulos desde el último respiro: 0 (Julián y Nadia, «Eso, Nadi»; «doctora»).
 
 ## Apertura y cierre
 
-- **Apertura:** acción: Lucía toca el vidrio y corre la vitrina para medir la cajita.
+- **Apertura:** acción: Lucía corre la vitrina y apoya la sonda en la cajita.
 - **Cierre:** peligro en un gesto: «Funes vio adónde apuntaba la luz y subió el cierre.»
 
 ## AJUSTA (para las fichas futuras)
 
 - **A-28, actualizado el 2026-12-02. Hollis.** La pick-up está «estacionada de culata en la calle de tierra», el teléfono apunta a la vitrina y la mirada de Hollis llega hasta Lucía. Funes actúa al ver el teléfono. Las fichas posteriores pueden apoyarse en que Funes reconoce al visitante, como ocurre en cap-19.
-- **A-29, 2026-11-30. Hostal.** Ya no figuran el caloventor, la comparación escrita de Bche/MdP/Caleta ni una mujer que vuelve en el video: Lucía se ve inmóvil de pie, sin parpadear, hasta los trece minutos y doce segundos. Queda la cifra como menor valor y único lejos del mar. Las fotos posteriores que atribuyan a cap-17 esos objetos o esa comparación deben tomar esta foto como corrección.
-- **A-30, 2026-11-30. Ronda.** La comparación de los vecinos del foco es con «los de lejos»; Lucía informa «Que veintidós personas me dijeron lo mismo.» y Nadia suma su propio testimonio después. La página no declara que la madre esté muerta. Las fotos posteriores que lo afirmen como dato conocido no se reescriben aquí.
+- **A-29, 2026-11-30. Hostal.** Ya no figuran el caloventor, la comparación escrita de Bche/MdP/Caleta ni una mujer que vuelve en el video: el video da trece minutos y doce segundos desde la suelta hasta el primer parpadeo. Queda la cifra como menor valor y único lejos del mar. Las fotos posteriores que atribuyan a cap-17 esos objetos o esa comparación deben tomar esta foto como corrección.
+- **A-30, 2026-11-30. Ronda.** La comparación de los vecinos del foco es con «los de lejos»; Lucía informa «Que veintidós personas me hablaron de una señora.» y Nadia suma su propio testimonio después. La página no declara que la madre esté muerta. Las fotos posteriores que lo afirmen como dato conocido no se reescriben aquí.
 - **A-31, 2026-11-30. Ledger.** Se actualizaron las frases de apoyo de P-002, P-029, P-044 y P-174 y las filas de conocimiento de cap-17. Las anclas vigentes están copiadas del capítulo; la formulación anterior queda documentada en el ledger.
 - **A-32, 2026-12-02. Concurso e indagatoria.** El corte retira el correo de Personal. Cap-15 fija la fecha de la indagatoria y cap-37 recoge el concurso y la causa en la oferta del gerente.
-- **A-33, 2026-12-02. Funes y el guía.** Ismael llama «Sergio» a Funes por primera vez en cap-19. Del guía quedan el registro de la confitería y la subida con la linterna.
+- **A-33, 2026-12-02. Funes y el guía.** Ismael llama «Sergio» a Funes por primera vez en cap-19. El jueves a las diez Lucía firma el libro debajo de veinticinco nombres y sigue al guía con el grupo.
+
+- **A-34, 2026-12-05. Subida y ensayo.** Las referencias al tramo anterior al refugio, la linterna del guía, la percha y el vaso pertenecen a borradores previos. En cap-19 el segundo ensayo usa la misma pesa, ahora en el patio. El pedido de permiso en grupo está en la segunda ronda.
 
 ## Para el próximo capítulo
 

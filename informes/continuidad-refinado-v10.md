@@ -1,0 +1,11 @@
+# Cierre de continuidad de la compresión de Capilla · vuelta 10 · 5 de diciembre de 2026
+
+- Cotejé cap-17 con el diff contra manuscrito-v11 y los registros de v37 y v38. Tomé como fuente v38, idéntica al capítulo cerrado. Verifiqué la medición del aire antes de apoyar la sonda, la firma del jueves 18 a las diez de la noche y el registro individual de los regresos. La primera ronda suma unas diecinueve horas de ausencia, tres de Ismael. Esa cuenta permite estimar cuánto pagaría Lucía si su pedido tuviera un costo parecido. En cap-19 repite el ensayo en el mismo hostal y con la misma pesa. La planilla distingue los 13,2 minutos del jueves, los 11,0 del sábado y los 17,5 esperados por el campo. La ronda del sábado empieza después de la subida de las once y Lucía vuelve tras dos horas y media largas. La conclusión sobre el reparto se retoma en cap-37 como una estimación.
+- Corregí una frase de cap-19 en el capítulo cerrado y en su borrador v38. Antes de la segunda ronda, la sobriedad de Raúl sigue dependiendo del relato de Susana en cap-03. Lucía la da por confirmada para sí cuando reconoce en la visión el cronómetro y la mano de su padre. Hollis sigue siendo para ella el hombre de la barranca. Funes lo reconoce el martes como el visitante del jueves.
+- Actualicé once filas del ledger y cotejé literalmente las citas nuevas de cap-17 y cap-19. P-034 y P-174 recogen el ensayo y su comparación con el del sábado. P-044 distingue lo que cuenta Ismael de lo que registra la sonda. P-511 ubica la mano de Pedro sobre la astilla en la barranca. Las 231 celdas de la columna de anclas son idénticas a las de entrada. Las anclas de ambos capítulos están en página.
+- Sincronicé los resúmenes de cap-17 y cap-19, quién sabe qué, la cronología, el glosario y la foto de hilos de cap-17. El jueves queda la firma debajo de veinticinco nombres y la subida con el guía. El pedido de permiso en grupo queda asentado en la segunda ronda. Regeneré el índice de versiones, que todavía apuntaba a v36 para cap-17, y cotejé los 38 pares de capítulo y borrador byte a byte.
+
+`python3 herramientas/libro.py siembras` devolvió **0 siembras perdidas y 0 promesas sin ancla**. El detalle quedó en `informes/siembras.md`.
+
+BLOQUEANTES: 0  
+AJUSTA: 0

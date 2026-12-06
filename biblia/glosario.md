@@ -689,18 +689,18 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el termómetro de contacto | el termómetro (con sonda); la sonda | de Lucía, comprado en Córdoba el jueves 18/6 (`decisiones.md`, deriva de cap-17 v5, A-6) | cap-17 | la pistola infrarroja sigue siendo suya; en página, el termómetro de contacto y «la sonda» (desde v17 la página no dice por qué no usó la pistola) |
 | la casa del Umbral | la casa del Umbral | la casa comunitaria de la Comunidad en Capilla del Monte, sobre una calle de tierra: la vitrina con la cajita de madera, el círculo de sillas, la estufa, la cocina | cap-17 | minúscula «casa»; la piedra de Ismael está en la cajita, sobre un paño de terciopelo azul |
 | el recogimiento | el recogimiento | en el Umbral, lo que hace Ismael cuando suelta la piedra: se queda un rato quieto, ojos abiertos | cap-17 | minúscula; **sin uso en página** desde cap-17 v17 (alfa, 2026-11-24): la quietud de Ismael queda sin nombre («I. retira los dedos: queda quieto, ojos abiertos. Segundos»); si otro capítulo lo usa, lo presenta |
-| subir | subir | en el Umbral, irse (la ausencia) | cap-17 | sin comillas en la narración; Ismael: «—Subimos —dijo cuando terminó el mantra.» |
-| pedir permiso | pedir permiso | en el Umbral, el mantra de antes de subir | cap-17 | minúscula; «algunos rezaban un mantra corto, para pedir permiso» |
+| subir | subir | en el Umbral, entrar en la ausencia | cap-17 | sin comillas en la narración. Ismael dice «Subimos.» al terminar el pedido, antes de soltar la piedra |
+| pedir permiso | pedir permiso | fórmula del Umbral antes de subir | cap-19 | Ismael pide permiso en plural y la ronda lo repite palabra por palabra |
 | los Hermanos | los Hermanos | los Hermanos Mayores, entre los miembros | cap-17 | mayúscula; ver «Hermanos Mayores» |
 | la ronda | la ronda | la cadena del Umbral: de pie, de la mano, sin guantes, alrededor del foco | cap-17 | veinticuatro; «Los demás vamos de la mano y cruzamos con él» (Julián); *las rondas de adentro* y *la vigilia* del domingo ya no están en página desde cap-17 v17 |
 | el foco | el foco | el que sostiene la piedra en la ronda y la suelta (R10: paga más) | cap-17 | minúscula; «El foco es de la casa» (Funes) |
 | el maestro | el maestro; «Maestro» | Ismael, para los suyos | cap-17 | minúscula en la narración; vocativo con mayúscula («Maestro.») |
 | la física | la física | Lucía, para Ismael y Julián | cap-17 | «La física estuvo toda la noche con su reloj.»; Nadia le dice «doctora», en minúscula dentro del diálogo |
 | el cajón de descarte | el cajón de descarte | el de las piedras que los alemanes tiraban, al lado del Laboratorio 2, en 1950, según Ismael | cap-17 | de ahí se llevó la piedra el abuelo albañil de Ismael «porque estaba tibia» (P-044) |
-| el guía | el guía | guía habilitado del cerro, amigo de Ismael y no miembro (`facciones.md` §3.3) | cap-17 | sin nombre; está a cargo del registro y encabeza la subida con su linterna |
-| el libro de la confitería | el libro de la confitería | el registro de la excursión nocturna, firmado al pie del cerro | cap-17 | veinticinco nombres a cargo del guía y el de Lucía abajo, en otra letra; es la pista que encuentra Malena |
+| el guía | el guía | guía habilitado del cerro, amigo de Ismael y no miembro (`facciones.md` §3.3) | cap-17 | sin nombre. Lucía lo sigue en la subida con el grupo |
+| el libro de la confitería | el libro de la confitería | el registro de la excursión nocturna, firmado al pie del cerro | cap-17 | el jueves a las diez de la noche Lucía firma debajo de veinticinco nombres |
 | la calle Techada | la calle Techada | calle peatonal techada del centro de Capilla del Monte, con marcianos de fibra de vidrio | — | mayúscula en «Techada»; fuera de página desde cap-17 v30 |
-| el hostal | el hostal | donde para Lucía en Capilla del Monte: la pieza del caloventor, la percha, el vaso del baño, la mesa de fórmica | cap-17 | la dueña, sin nombre |
+| el hostal | el hostal | donde para Lucía en Capilla del Monte. Filma el ensayo del jueves en su pieza y lo repite el sábado en el patio, con el péndulo colgado de la soga del tendedero | cap-17 | en cap-19 la dueña, sin nombre, le cobra las cinco noches |
 | Personal | Personal | la oficina de personal del Centro Atómico Bariloche | cap-15 | con mayúscula; «una nota de Personal» acompaña la cédula |
 | la mujer del gorro rojo | la mujer del gorro rojo; «gorro rojo» | miembro de la ronda, sostiene desde abajo la muñeca de Ismael | cap-17 | sin nombre; en la planilla, «gorro rojo» |
 | el hombre de polar | el hombre de polar | el primero en volver de la ronda del jueves 18 | cap-17 | sin nombre |
@@ -729,7 +729,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el comunicado | el comunicado (de la Armada) | el del martes 23 en el sitio de la Armada: «un oficial superior en situación de retiro», «episodios de desorientación de público conocimiento» | cap-18 | fragmentos con […] |
 | la mujer de campera violeta | la mujer de campera violeta | miembro de la ronda del sábado 20 | cap-19 | sin nombre; desde v19, en indirecto: «Una mujer de campera violeta le preguntó si ese era su papá.» |
 | el joven flaco del cuaderno | el joven flaco (del cuaderno) | Dekker, en la narración de Lucía | cap-19 | sin nombre en cap-19; *A pendulum*, en cursiva |
-| la ladera de afuera | la ladera de afuera (del complejo) | la subida al pie del cerro sin pasar por la confitería ni firmar el libro | cap-19 | «Subieron a las once por la ladera de afuera del complejo» (el guía salió en v9) |
+| la ladera de afuera | la ladera de afuera (del complejo) | el acceso a la explanada al pie del cerro que usa la ronda del sábado 20 | cap-19 | «Subieron a las once por la ladera de afuera del complejo» |
 | la explanada | la explanada | pastizal amarillo con espinillos al pie del cerro, donde se hace la ronda del sábado 20 | cap-19 | minúscula |
 | la portada | la portada (del complejo) | la entrada del complejo al pie del sendero | cap-19 | minúscula; «Bajaron por la senda hacia la portada» (la Virgen salió en v9) |
 | el cuartel | el cuartel de bomberos voluntarios | el de Capilla del Monte | — (salió de cap-19 en v19, recierre de la beta, 2026-11-24; ninguna página cerrada lo nombra) | «el voluntario», sin nombre; si vuelve, como dato nuevo |

@@ -52,7 +52,7 @@ Nadia le devolvió el cronómetro.
 
 —Es lo primero.
 
-En noviembre de 1997 su padre había perdido horas, sobrio, con algo de ese lote en las manos. Lucía escribió la pregunta arriba de la hoja de la noche, sin el nombre de nadie: «Quién te tocó».
+En noviembre de 1997 su padre había perdido horas con algo de ese lote en las manos. Si su madre tenía razón, estaba sobrio. Lucía escribió la pregunta arriba de la hoja de la noche, sin el nombre de nadie: «Quién te tocó».
 
 * * *
 
