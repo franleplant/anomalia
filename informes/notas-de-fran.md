@@ -59,3 +59,5 @@ Transcriptas de lo que dijo Fran por chat. Fran numera contando el prólogo: su 
 3. **Escenas con forma.** Cada escena: establecimiento (dónde, cuándo, quién, por qué estamos acá), desarrollo, nudo, cierre que empuja a la siguiente. Las transiciones se dicen. El capítulo tiene un arco; el libro, también.
 4. **Detalle a escala.** Sin micro-acciones mecánicas (agarrar, sacar punta, columna por columna) salvo cuando el gesto importa.
 5. **Diálogo con temperatura.** Pedro y Lucía se quiebran o se ablandan en momentos elegidos; cada personaje habla distinto según quién es.
+
+APLICADA en la guía (2026-12-06): 1 en `biblia/estilo.md` 5.4 (Experimentos legibles) y 2.5; 2 en 5.2 (Registro en resumen), 5.8 y 6.4; 3 en 2.1 (la escena tiene forma), 2.4, 5.7 y 6.5; 4 en 2.4 (Detalle a escala) y 3.1; 5 en 1.3 (Pedro y Lucía se ablandan), 5.2 y 6.5. Lecciones L-144 a L-148 en `biblia/lecciones.md`; registro en `decisiones.md`. La parte de trama (qué registros quedan en detalle, dónde se quiebra cada uno, cómo se reescriben cap-09 y cap-10) es del plan del arquitecto de la vuelta 10.
