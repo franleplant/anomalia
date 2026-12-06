@@ -4124,13 +4124,13 @@ Cuando levantó la vista del papel, el agua junto a la piedra estaba lisa.
 >
 > Firmé la constancia de entrega. Quedó en su poder.
 
-En la sala de la casa del Umbral, Lucía apoyó el dorso de la mano en el vidrio de la vitrina, lo sintió frío y corrió la puerta antes de que nadie le dijera que podía. Ya había medido el aire de la sala. Puso la sonda del termómetro sobre la tapa de la cajita de madera.
+En la sala de la casa del Umbral, Lucía corrió la puerta de la vitrina antes de que nadie le dijera que podía. Ya había medido el aire de la sala. Puso la sonda del termómetro sobre la tapa de la cajita de madera.
 
-Desde la estufa, Funes contaba a los presentes con el dedo. Nadia le había dicho el nombre en la puerta, bajito: Funes, el de la guardia. Tenía la mochila colgada de los dos hombros, y el dedo pasó de una silla a otra y terminó en ella. Uno más.
+Desde la estufa, Funes contaba a los presentes con el dedo. Nadia le había dicho el nombre en la puerta, bajito: Funes, el de la guardia. Funes tenía la mochila colgada de los dos hombros. El dedo pasó de una silla a otra y terminó en ella.
 
-—Eso no se toca —dijo, sin moverse de la estufa.
+—Eso no se toca —dijo, sin moverse.
 
-—Ya termino —dijo Lucía, con la sonda donde estaba.
+—Ya termino —dijo Lucía.
 
 Había llegado a Capilla del Monte el jueves a la mañana, sola, con la astilla en el bolsillo de la campera, envuelta en el pañuelo de Javier.
 
@@ -4190,39 +4190,31 @@ Desde la ventana, Lucía vio una *pick-up* gris plomo estacionada de culata en l
 
 El hombre de la puerta había sacado el teléfono y lo tenía a la altura del pecho, apuntado a la vitrina por encima del hombro de Ismael.
 
-Funes fue hasta la puerta, se puso entre el teléfono y la vitrina y le apoyó al hombre una mano en el codo. El americano bajó el teléfono, recorrió la sala con la vista hasta Lucía y se dejó llevar a la calle. Escupió el chicle en un papel y se subió a la *pick-up*. En la vereda, Funes miraba la esquina por donde había doblado.
+Funes se puso entre el teléfono y la vitrina y le apoyó al hombre una mano en el codo. El americano bajó el teléfono, recorrió la sala con la vista hasta Lucía y se dejó llevar a la calle. Desde la vereda, Funes miró doblar la *pick-up*.
 
-—¿Quién era? —preguntó Ismael cuando Funes entró.
+—¿Quién era? —preguntó Ismael cuando Funes volvió a entrar.
 
-—Un turista, maestro. Preguntaba por el cerro —dijo sin mirar a Lucía, y llamó a dos muchachos del círculo—. Esta noche el perímetro lo hago yo. Ustedes cierran la fila.
+—Un turista, maestro. Preguntaba por el cerro. —No miró a Lucía—. Esta noche el perímetro lo hago yo.
 
-Al pasar al lado de Lucía, le miró el bolsillo.
+Al pasar al lado de ella, le miró el bolsillo.
 
-* * *
+En la pieza del hostal, Lucía repitió con la astilla el ensayo de mantener quieto un péndulo de un kilo durante un minuto, y lo filmó con el teléfono. En el video, desde que soltaba la astilla hasta el primer parpadeo pasaban trece minutos y doce segundos. Era la cifra más baja de la planilla, medida lejos del mar. La anotó debajo de las de mayo: «Capilla: ¿13?».
 
-En la pieza del hostal, Lucía repitió el ensayo de frenar un minuto, con la astilla, un péndulo de un kilo, y lo filmó con el teléfono.
+A las diez de la noche del jueves firmó el libro de la confitería del pie del cerro, debajo de veinticinco nombres y siguió al guía con el grupo más de una hora hasta una piedra suelta del tamaño de un auto.
 
-En el video, desde que soltaba la astilla hasta el primer parpadeo pasaban trece minutos y doce segundos. Era la cifra más baja de la planilla, medida lejos del mar. La anotó debajo de las de mayo: «Capilla: ¿13?».
+—Usted, afuera —le dijo Funes—. Si se mete en la ronda, la saco yo.
 
-* * *
+Funes se sacó la mochila y la dejó contra una piedra, a un paso de donde se iba a parar.
 
-A las diez de la noche del jueves firmaron el libro de la confitería del pie del cerro: veinticinco nombres a cargo de un guía, y el de ella abajo, en otra letra. Subieron más de una hora detrás de la linterna del guía, con el frío entrando por las suelas, y antes del refugio bajaron del sendero a una piedra suelta del tamaño de un auto.
+Los de la ronda se sacaron los guantes. Lucía se sentó afuera, en una piedra baja, con la planilla en una tabla y el frontal en rojo. Tenía veinticuatro filas con un nombre o una seña en cada una: «gorro rojo», «Nadia», «I.».
 
-—Usted, afuera —le dijo Funes antes de que se sentara—. Si se mete en la ronda, la saco yo.
+Ismael, de túnica clara, tenía la piedra en la palma izquierda, abierta, y la mujer del gorro rojo le sostenía esa muñeca desde abajo. La derecha se la daba a Julián. Los demás se tomaron de las manos hasta cerrar la ronda.
 
-Se sacó la mochila y la dejó contra una piedra, a un paso de donde se iba a parar. Lucía nunca lo había visto sin ella, y lo anotó en un renglón suelto: «F. deja mochila, a un paso».
+—Hermanos Mayores —dijo Ismael—. Venimos con las manos abiertas. Que veamos a sus ángeles. Subimos.
 
-Los de la ronda se sacaron los guantes. Lucía se sentó afuera del círculo, en una piedra baja, con la planilla sujeta a una tabla de madera y el frontal en rojo. Había preparado veinticuatro filas, y en cada una puso un nombre que había oído en la subida, o una seña: «gorro rojo», «el de Central», «Nadia», «I.».
+Dio vuelta la mano y la piedra cayó en la cajita abierta a sus pies, sobre el terciopelo. Lucía apretó el cronómetro de su padre. Los veinticuatro siguieron de pie, con los ojos abiertos, y lo único que se movía en la ronda era el vapor de las bocas, que pasaba por el haz rojo y se iba.
 
-Ismael se había puesto una túnica clara encima de la campera. Tenía la piedra en la palma izquierda, abierta, y la mujer del gorro rojo le sostenía esa muñeca desde abajo. La derecha se la daba a Julián. Los demás se tomaron de las manos hasta cerrar la ronda, y algunos rezaban un mantra corto, para pedir permiso, en una lengua que Lucía no reconoció.
-
-—Hermanos Mayores —dijo Ismael—. Venimos con las manos abiertas. Que veamos a sus ángeles.
-
-—Subimos —dijo cuando terminó el mantra.
-
-Dio vuelta la mano y la piedra cayó en la cajita abierta a sus pies, sobre el terciopelo. Lucía apretó el cronómetro de su padre en ese instante. Los veinticuatro siguieron de pie, con los ojos abiertos, y lo único que se movía en la ronda era el vapor de las bocas, que pasaba por el haz rojo y se iba.
-
-A los treinta y cinco minutos un hombre de polar soltó las manos de sus vecinos y se miró los dedos. Lucía anotó la hora en su fila y se le puso delante antes de que hablara con nadie.
+A los treinta y cinco minutos un hombre de polar soltó las manos de sus vecinos y se miró los dedos. Lucía se le puso delante antes de que hablara con nadie.
 
 —¿Qué vio?
 
@@ -4240,7 +4232,7 @@ A los treinta y cinco minutos un hombre de polar soltó las manos de sus vecinos
 
 —No sé. Un nombre.
 
-Los demás volvieron de a uno y de a dos, y Lucía llegó a cada uno antes que nadie, con la tabla contra el pecho. Fila por fila, en la última columna, escribió la misma palabra. La del gorro rojo volvió de las últimas y soltó la muñeca de Ismael.
+Los demás volvieron de a uno y de a dos, y Lucía llegó a cada uno antes que nadie, con la tabla contra el pecho. Fila por fila anotó cuánto había tardado en volver y, en la última columna, la misma palabra. La del gorro rojo volvió de las últimas y soltó la muñeca de Ismael.
 
 Nadia volvió llorando, sin ruido, y a la pregunta de Lucía dijo «Después». Se pasó la manga por la cara, sacó mantas de su mochila y fue hacia los que ya habían vuelto, a tomarles el pulso.
 
@@ -4248,13 +4240,13 @@ Julián fue el último en volver, sin contar a Ismael. Soltó la mano de Ismael,
 
 —¿Qué vio?
 
-—Tenía frío —dijo Julián—. Estaba tapada y tenía frío igual.
+—Tenía frío. Estaba tapada y tenía frío igual.
 
 —¿Quién?
 
 —Es mi mamá.
 
-Miró la cajita a los pies de Ismael, y después a Nadia, que tenía dos dedos en el cuello de un viejo y no se dio vuelta. Alrededor, los que ya habían vuelto hablaban de una cocina.
+Miró a Nadia, que tenía dos dedos en el cuello de un viejo y no se dio vuelta. Alrededor, los que ya habían vuelto hablaban de una cocina.
 
 —Esta vez la vimos todos —dijo, más bajo.
 
@@ -4326,7 +4318,7 @@ Se levantó con la manta de Nadia sobre los hombros y fue hasta Ismael. Funes es
 
 —Lo vemos con los Hermanos —dijo Ismael, más dulce.
 
-Para los que todavía temblaban, Funes abrió la mochila en el pasto y empezó a sacar mantas plateadas. Debajo de la tercera, en el haz rojo del frontal de Lucía, apareció la culata de un arma, negra, con el dibujo de goma para la mano.
+Funes abrió la mochila en el pasto y empezó a sacar mantas plateadas para los que todavía temblaban. Debajo de la tercera, en el haz rojo del frontal de Lucía, apareció la culata de un arma, negra, con el dibujo de goma para la mano.
 
 Funes vio adónde apuntaba la luz y subió el cierre.
 
@@ -4664,7 +4656,7 @@ Nadia le devolvió el cronómetro.
 
 —Es lo primero.
 
-En noviembre de 1997 su padre había perdido horas, sobrio, con algo de ese lote en las manos. Lucía escribió la pregunta arriba de la hoja de la noche, sin el nombre de nadie: «Quién te tocó».
+En noviembre de 1997 su padre había perdido horas con algo de ese lote en las manos. Si su madre tenía razón, estaba sobrio. Lucía escribió la pregunta arriba de la hoja de la noche, sin el nombre de nadie: «Quién te tocó».
 
 * * *
 
