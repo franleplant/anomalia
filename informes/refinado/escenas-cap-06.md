@@ -1,0 +1,57 @@
+# Capítulo 06 · La loza buena
+
+## Mapa de escenas
+
+- E1 · Cocina de Tomás, domingo 3 de mayo a primera hora · Tomás quiere dejar lista la mesa para la visita anual · establecimiento: OK, la fecha, la cocina y los setenta y tres domingos sitúan el ritual · nudo: FALTA uno propio, la preparación fija la expectativa de que el oficial venga como siempre · cierre: la mesa queda puesta y Tomás baja al pueblo a buscar las masas · transición desde la anterior: OK, la fecha retoma el domingo acordado por Lucía y Pedro en cap-05 y abre el día desde otro punto de vista.
+- E2 · Panadería de El Cruce, a media mañana · Tomás quiere comprar las masas para el té y, cuando oye «Huemul», eludir la conversación · establecimiento: OK, el vecino lo lleva al pueblo y el pedido de siempre aclara a qué fue · nudo: un forastero pregunta por Inalco, lo mira al salir y se va hacia el lago. La tele liga a la física con Huemul y la panadera enseguida le pregunta por la visita · cierre: «Si Dios quiere.» deja abierta la pregunta por la llegada del oficial antes de volver a la mesa del té · transición desde la anterior: OK, el traslado y la hora están dichos.
+- E3 · Cocina y ventana de Tomás, de la hora del té a la tarde avanzada · Tomás quiere recibir al oficial como todos los años · establecimiento: OK, las masas y la leche en la taza reanudan el ritual · nudo: el único auto pasa de largo, Tomás pierde la noción del tiempo junto a la ventana y golpea la mesa al ver a la gata en la taza del visitante. Se parte el plato · cierre: mueve la aguja y endereza la silla vacía, que da pie al recuerdo de una visita · transición desde la anterior: OK, las masas de la panadería llegan a la mesa y la pregunta de la panadera queda pendiente.
+- E4 · La misma mesa, mayo de 1996, en el recuerdo · El oficial quiere saber si Tomás se acuerda de algo. Tomás sostiene el silencio y la cortesía · establecimiento: OK, la fecha, el chofer y el té sitúan una visita precisa · nudo: el chofer lo vigila desde el auto y el oficial le hace la pregunta de siempre · cierre: Tomás le ofrece masas y el recuerdo explica por qué la regularidad de la visita le daba seguridad · transición desde la anterior: OK, la silla vacía y la mención previa de la pregunta preparan el recuerdo.
+- E5 · Cocina, al anochecer del domingo · Tomás quiere dejar todo listo por si el oficial todavía viene · establecimiento: OK, la luz que se va de la mesa y de la ladera devuelve al presente · nudo: FALTA uno nuevo, la ausencia ya duró toda la tarde y Tomás decide estirar la espera · cierre: deja las dos tazas servidas para una visita de noche · transición desde la anterior: OK, las masas ofrecidas en el recuerdo pasan a ser las que tapa ahora.
+- E6 · Cocina y comedor, ya de noche · Tomás quiere orientarse con la señal horaria y los dos relojes después del rato en blanco · establecimiento: FALTA explicitar por qué espera la radio con el reloj en la mano, antes de que suene el pitido · nudo: el reloj que tocó marca doce minutos menos que la radio y el de su padre está en hora. Tomás lee la diferencia como tiempo que él perdió · cierre: pone en hora el reloj de la cocina, deja andar el péndulo y se dispone a cerrar la cortina, cuando oye el motor · transición desde la anterior: SALTO, de dejar el té preparado a esperar una señal horaria. El lector tiene que recuperar por su cuenta el ajuste de aguja hecho antes del recuerdo de 1996.
+- E7 · Ventana y alto de la barranca, esa misma noche · Tomás quiere averiguar quién llegó a la orilla del túnel · establecimiento: OK, el motor que viene de enfrente le da una razón para mirar y salir · nudo: el motor se corta al pie de la ladera y una luz barre la orilla hasta apuntar a su casa. Tomás se queda arriba con la linterna apagada · cierre: vuelve adentro convencido de que ese hombre viene por algo distinto de la pregunta del oficial. Eso lo lleva a escribir · transición desde la anterior: OK, el motor lo sorprende con la cortina en la mano.
+- E8 · Cocina, al volver de la barranca · Tomás quiere avisarle a la física que sabe dónde está el cajón · establecimiento: OK, vuelve a la misma mesa y la mujer de la tele reaparece como destinataria en el segundo intento · nudo: encuentra qué decirle, pero mandarle la carta lo expondría en El Cruce · cierre: la deja sin firmar y se la lleva al dormitorio · transición desde la anterior: OK, la idea de que el de enfrente vino por algo distinto precipita la escritura.
+- E9 · Dormitorio, esa noche, una vez seca la tinta · Tomás quiere guardar la carta donde nadie la vea · establecimiento: OK, el traslado al dormitorio y el cajón de la cómoda están dichos · nudo: FALTA uno propio, es el remate de la decisión tomada en la cocina · cierre: guarda la carta bajo el reloj de su padre y queda pendiente si se animará a mandarla · transición desde la anterior: OK, sigue el recorrido de la carta.
+
+## Arco del capítulo
+
+¿Va a venir el oficial a hacerle la pregunta de todos los años? Cuando falta, Tomás pierde la rutina que le permitía callar. La lancha junto al túnel vuelve urgente lo que vio de chico.
+Tomás acaba escribiéndole a la física para ofrecerle la pista del cajón. Guarda la carta sin firma porque en El Cruce se sabría que le escribió.
+
+## Experimentos
+
+- **E3–E6 · Reloj de cocina y señal horaria.** «Tomás le corrió la aguja para atrás hasta donde sentía la tarde, sin mirar el número.» Se entiende que quiere ajustar el reloj a la hora que siente. Más tarde, «Tomás los esperó de pie, con el reloj de la cocina en la mano. Cuando sonó el largo, lo miró. Estaba doce minutos atrás.» La radio da la referencia. Antes del pitido, falta decir que quiere comprobar si la hora que le pareció correcta coincide con la señal. Si el reloj estaba en hora al principio, los doce minutos indican cuánto movió la aguja. «Doce minutos era lo que la tarde le había sacado en la ventana.» convierte el ajuste hecho a ojo en la duración exacta del blanco. Dejar la cifra firme para el atraso observado y darle a Tomás un «habrían sido» para el rato que le falta.
+- **E6 · Reloj de péndulo.** «El del comedor había sido de su padre, con péndulo y una puertita de vidrio que se abría con una llave chica. Estaba en hora.» La proximidad con la señal permite entender el cotejo, aunque conviene explicitar que Tomás usa la misma referencia. Esperar que el del comedor coincida con la radio le da una comprobación sencilla. En ese momento el péndulo coincide y el reloj que ajustó queda atrás. El «desde hace unos años» de la carta habla de episodios anteriores. Acá alcanza con mostrar la diferencia entre los dos y la explicación que Tomás se da, la edad.
+- **E7 · Conteo de olas.** «Él contó las olas que llegaban al muelle hasta que el agua se aplanó, y el motor no volvió a arrancar.» Se entiende la espera. El resultado es que el agua vuelve a quedarse quieta y el motor sigue apagado. El conteo le da duración al silencio.
+
+## Registro
+
+- **E8 · RESUMIDO.** «La primera hoja empezó por su padre, y en el segundo renglón ya estaba en la lancha.» El renglón mide enseguida cuánto le cuesta contar lo del padre. El intento entero cabe en una frase.
+- **E8 · RESUMIDO.** «La segunda empezó con «Señora» y no pasó de ahí, porque no sabía cómo se llamaba la física de la tele ni cómo se le escribía a una física.» La única palabra escrita muestra dónde se traba. La dificultad cambia del recuerdo a la destinataria.
+- **E8 · MECÁNICO.** «En la tercera puso arriba la fecha, con la letra inclinada de la escuela del pueblo. Abajo escribió:» La posición de la fecha y de la escritura tiene el detalle de un asiento. La carta cumple una función narrativa propia. Conservar literalmente «Sé dónde está lo que usted busca.» y «P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.» Resumir cómo fechó la hoja y pasar a lo que le dice a Lucía.
+
+## Micro-detalle
+
+- **E3.** «La taza del visitante se volcó, rodó media vuelta sobre el mantel y quedó en el borde, con el asa para afuera.» Cortar «media vuelta» y «con el asa para afuera». El borde basta para que Tomás tenga que atajarla. La espiga partida y el tintineo sostienen el golpe del ritual roto.
+- **E6.** «y una puertita de vidrio que se abría con una llave chica.» Cortar la descripción de la llave. «Abrió la puertita y apoyó la yema del dedo en la aguja larga, y no la movió.» alcanza para mostrar que esta vez se contiene.
+- **E8–E9.** «Cuando se secó la tinta, la dobló en tres y se la llevó al dormitorio.» / «En el cajón de arriba de la cómoda, al fondo, entre los pañuelos, estaba el reloj de bolsillo de su padre, el de tapa de níquel.» Reducir el traslado y la enumeración del escondite. Basta que se lleve la carta al dormitorio y la guarde bajo el reloj de bolsillo de su padre. Ahí termina la decisión.
+
+## Diálogo
+
+- «—Buenos días. Busco casas históricas. Inalco.» Los dos últimos golpes suenan a palabras clave. Probar «Buenos días. ¿Por dónde se va a Inalco?». El saludo, el castellano de sílabas enteras y la salida sin comprar ya le dan al forastero una manera de hablar y de actuar.
+- La panadera tiene la confianza de quien conoce a Tomás y a sus clientes. «Pregunte en turismo, que le dan uno con foto y todo.» le da una voz propia y «—¿Viene la visita hoy, don Tomás?» muestra cuánto sabe el pueblo con una pregunta corriente.
+- Tomás ya se quiebra con «—¡Esa no es tuya!» y enseguida se ablanda con «—Perdone —le dijo—. No es con usted. Fíjese que no avisaron, y eso no se hace.» El paso del voseo al trato de usted deja oír que puede disculparse con la gata y quejarse de la ausencia sin tener al oficial delante. La pregunta del oficial en el recuerdo conserva el tono fijo de una visita repetida durante décadas.
+
+## Lista de cambios
+
+- GRAVE · Experimentos y transición, E6 · «Tomás los esperó de pie, con el reloj de la cocina en la mano.» / «Doce minutos era lo que la tarde le había sacado en la ventana.» · Abrir el cotejo recuperando el ajuste de aguja en una oración breve. Mantener los doce minutos de diferencia con la radio y formular como estimación de Tomás su duración del rato en blanco.
+- MENOR · Experimentos, E6 · «Estaba en hora.» · Ligar en esa frase el péndulo con la señal que acaba de oír, para que se entienda de dónde sale la segunda lectura.
+- MENOR · Registro, E8 · «En la tercera puso arriba la fecha, con la letra inclinada de la escuela del pueblo. Abajo escribió:» · Reducir la fecha a una mención y dejar el ofrecimiento y la posdata tal como los escribe.
+- MENOR · Diálogo, E2 · «—Buenos días. Busco casas históricas. Inalco.» · Darle al forastero una pregunta breve por Inalco que la panadera pueda contestar en el mismo tono.
+- MENOR · Micro-detalle, E3 · «rodó media vuelta sobre el mantel y quedó en el borde, con el asa para afuera.» · Dejar que la taza llegue al borde y pasar a la reacción de Tomás.
+- MENOR · Micro-detalle, E6 · «y una puertita de vidrio que se abría con una llave chica.» · Cortar la descripción de la cerradura y conservar el contacto con la aguja.
+- MENOR · Micro-detalle, E8–E9 · «Cuando se secó la tinta, la dobló en tres y se la llevó al dormitorio.» / «En el cajón de arriba de la cómoda, al fondo, entre los pañuelos, estaba el reloj de bolsillo de su padre, el de tapa de níquel.» · Comprimir el traslado y el inventario del cajón. Conservar la carta guardada bajo el reloj del padre.
+
+ESCENAS: 9
+SALTOS: 1
+REGISTROS_MECANICOS: 1
+GRAVES: 1
