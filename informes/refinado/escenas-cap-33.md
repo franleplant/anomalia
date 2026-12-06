@@ -1,0 +1,76 @@
+# Escenas de cap-33 · La guardia
+
+## Mapa de escenas
+
+- E1 · Playa del Brazo, noche del 22 de julio, segundos después de que Pedro detiene el casco · Lucía quiere sacarlo del agua y mantener el casco en el bajo hasta el alba, cuando esperan a Gendarmería · establecimiento: OK. La manta del muchacho, el agua quieta en la muñeca de Pedro y el teléfono alzado retoman el final de cap-32 desde Lucía · nudo: Olaciregui ofrece rehabilitar a Raúl a cambio de que suelten el casco. Lucía rechaza el arreglo y prueba en el lago el relevo ensayado con la taza · cierre: Pedro suelta y el casco queda quieto. Cuando Dekker releva a Lucía, ella queda ausente · transición desde la anterior: OK. Sigue el mismo peligro en el mismo lugar.
+- E2 · Durante la ausencia de Lucía, fuera de la playa, en un tiempo que ella no puede medir · Lucía recibe las imágenes y el relato deja implícito cómo intenta orientarse en ellas · establecimiento: FALTA un umbral sensorial que lleve del calor de la chapa y el frío del agua al primer nombre · nudo: algo que Lucía no puede ver parece tomarle nota mientras pasa de la muchacha al farol. Falta que ella perciba qué tiene de ajena esa mirada · cierre: CORTA con otro nombre. El farol encuentra su consecuencia al comparar los relatos al regreso · transición desde la anterior: SALTO. La suelta permite reconocer la ausencia. El lector tiene que construir por su cuenta cómo la vive Lucía y desde dónde ve la rompiente.
+- E3 · Misma playa, junto a los fuegos y en la orilla, desde las 00.14 del jueves · Lucía quiere saber cuánto estuvo ausente y recuperar la guardia · establecimiento: OK. El cartón, el fuego y Nadia tomando el pulso ubican el regreso antes de que Gastón dé la hora · nudo: los tiempos de retorno permiten sostener la ronda, pero Caroline y Funes intentan usar el contacto para fines propios. Kreimer, en cambio, deja la lapicera y toma un turno · cierre: Caroline y el americano se van. La guardia sigue con menos voluntarios, y la maniobra de Funes queda disponible para Olaciregui · transición desde la anterior: OK. El temblor devuelve a Lucía a su cuerpo y la medición da la duración del blanco.
+- E4 · Playa del Brazo, pasada la una, con Malena de turno a las 02.05 · Lucía quiere mantener cubierta la guardia y, cuando Olaciregui queda ausente, sacar de la ladera a quienes no pueden caminar · establecimiento: OK. La escasez de voluntarios y el turno de Ismael retoman la guardia. La entrada de Malena da la hora · nudo: Olaciregui agarra a Ismael y queda ausente. Se pierde el freno que contenía al hombre de los guantes mientras Malena sigue con la mano en el casco · cierre: la lancha vuelve por el segundo grupo y Lucía descubre las huellas hacia la ladera. La evacuación sigue y las cargas pueden quedar al alcance del custodio · transición desde la anterior: OK. El tiempo transcurrido se recupera con la ronda en marcha y su próxima hora visible.
+
+## Arco del capítulo
+
+¿Cómo impiden que el casco se hunda sin dejar a Pedro en el agua hasta el alba? Lucía consigue pasar la carga de mano en mano y convierte la playa en una guardia de la que la gente vuelve a distinto ritmo.
+El contacto que permite el relevo también permite a Olaciregui ausentarse sin tomar un turno. Con Malena sosteniendo y los ausentes todavía en la playa, la guardia se convierte en evacuación. Las huellas del custodio dejan el peligro en marcha.
+
+## Experimentos
+
+- **Cronómetro de Pedro y blanco de Malena (E1).** «Lucía soltó al muchacho, sacó el cronómetro de su padre y lo apretó.» El gesto llega con Pedro ya aferrado al casco. Falta saber qué intervalo empieza a contar Lucía y qué decisión depende de él. «Hay cuatro minutos en blanco» mide otro fenómeno, el efecto de mirar durante la filmación. Antes está el indicio del vapor entre respiraciones. Después se ordena filmar por la pantalla. Precisar qué marca del teléfono le revela a Malena esos cuatro minutos y qué espera evitar Lucía con la pantalla.
+- **Primer relevo y duración de las ausencias (E1–E4).** «El que entra apoya la palma entera al lado de la del otro y pide lo mismo, antes de que el otro suelte.» La pregunta y el resultado físico se leen bien gracias al ensayo de cap-29. «Pedro aflojó los dedos. El casco no se movió.» Para el costo, «El patrón es el de mayo: un kilo, un minuto, veinticinco minutos de ausencia» da una referencia de la astilla que Lucía extrapola al casco como previsión de seguridad. Nadia ya aporta el límite corporal de diez minutos. Al volver, «Una hora cuarenta. Menos de la mitad de lo que dijiste» se entiende como el lapso desde que Lucía soltó, y Pedro tarda dos horas veinte desde su propia suelta. Conviene nombrar ese punto de partida antes de pasar el cronómetro a Gastón. «Despertó» expresa lo que Lucía infiere porque puso gente a mirar. La primera vuelta respalda que el costo fue menor al previsto. Para afirmar «Cada ausencia duraba menos que la anterior», acotar la comparación a turnos equivalentes y dejar las pérdidas por mirar o por agarrar una muñeca fuera de la serie.
+- **Alcance alrededor del casco (E1).** «Allá la gotera había seguido cayendo pasados los seis pasos. Se quedó a cinco pasos del casco, donde había una piedra blanca de cuarzo, y la eligió de marca.» El recuerdo de cap-22 explica qué busca, hasta dónde llega la quietud. La playa aporta una distancia estimada y una marca conservadora. Basta el antecedente de la gotera y la elección de la piedra. Aclarar de qué lado quedan los fuegos, los ausentes y la franja que pueden alcanzar las cargas, porque de esa disposición depende la salida por agua.
+- **Actividad geomagnética (E3).** «Es el pronóstico de la tarde: actividad geomagnética baja» recupera la duda de cap-22. La estación estaba preparada en cap-31. Aquí solo se cita el pronóstico de la tarde. «Que conste que el cielo no tiene nada que ver con esto» cierra la hipótesis con más certeza de la que permite el dato. Reducirlo a lo que Gastón sabe o resumir el apunte si no altera su interpretación de las ausencias.
+- **Contactos fuera de turno (E3–E4).** «El peregrino siguió sosteniendo. A Caroline la mano se le había resbalado a una cuarta de la chapa, y ella quedó inmóvil en el agua.» El intento de Caroline permite comprobar que tocar y quedar ausente son compatibles con que otro conserve la guardia. Falta distinguir si llegó a pedir algo o si la palma se le despegó antes de establecer el relevo. Con Funes hay propósito previo en «Lo que vio el pibe lo veo yo». Nadia y él vuelven juntos, como en el contacto por muñeca de cap-10. Funes oye lo que vio Nadia y calla lo propio. Mantener abierta su experiencia y conservar el agarre a Nadia como antecedente del que repite Olaciregui.
+
+## Registro
+
+El recuento toma las dos horas de entrada y salida de Lucía como una sola instancia porque se leen en el mismo párrafo. El encargo de Lucía de anotar, «Quién entra, a qué hora, cuánto, quién vuelve. Lo que pase arriba también», fija qué sigue Gastón y cuándo cambia de manos el registro.
+
+- **E1 · RESUMIDO.** «En el croquis marcó a los ausentes contra el agua, lo más cerca del casco, y los fogones junto a la franja rayada, del lado de adentro de la piedra.» La escritura importa por cómo distribuye a la gente.
+- **E1 · MECÁNICO.** «Gastón escribió apoyado en la rodilla.» La postura se puede cortar después de la orden de registrar el aviso de Medina.
+- **E3 · MECÁNICO.** «En los renglones de abajo, la columna seguía en blanco.» El párrafo detalla letra, renglones, columnas y transcribe «22.24 L. E. entra. P. F. sale» y «22.34.20 L. E. sale. O. D. entra». El dato que necesita Lucía ya está en la respuesta oral de Gastón.
+- **E3 · MECÁNICO.** «22.30 3 linternas al vecino. ¿Llamó?». Conservar la señal y la duda en boca de Gastón.
+- **E3 · MECÁNICO.** «22.40 Facundo sale a pie a la ruta (la huella, cortada por la camioneta)». Resumir la salida y conservar la pregunta por su regreso.
+- **E3 · MECÁNICO.** «23.40 Funes y 6, armados, borde del bosque. No hicieron nada». Su presencia armada importa para lo que hace después. Alcanza con ubicarlo en el bosque.
+- **E3 · MECÁNICO.** «00.02 Tomás amarra la lancha adentro de la piedra blanca. Baja». Conservar dónde quedó la lancha porque permite la evacuación.
+- **E3 · MECÁNICO.** «Al margen, Gastón había escrito con otra birome» y «Kp 2. Noche de sobra quieta». Cortar margen y birome. Si queda el dato, incorporarlo al diálogo con su alcance de pronóstico.
+- **E3 · MECÁNICO.** «Al pie de su propia salida escribió, con la letra torcida por el temblor» y «Muchacho con farol, rompiente». Es la mejor candidata del capítulo para conservar un apunte literal. Lucía retiene la única imagen que nadie más ha contado y el temblor muestra cuánto le cuesta hacerlo. Pueden salir el préstamo del lápiz y el lugar exacto donde escribe.
+- **E3 · RESUMIDO.** «Escribió la hora de un cambio y se le fue lo que venía después.» Conservar el hueco que descubre mientras coordina.
+- **E3 · MECÁNICO.** «00.44 P. F. vuelve. 2 h 20. Mano der. no cierra». Integrar la duración al regreso. La dificultad de la mano ya se ve con el mate.
+- **E3 · MECÁNICO.** «01.10 O. Kreimer». Su entrada se acaba de ver. La hora puede pasar al relato solo si hace falta para situar la ronda.
+- **E4 · MECÁNICO.** «02.05 Malena». Dar la hora dentro de la frase en que entra. Mantener el instante en que Lucía baja la vista y Olaciregui aprovecha para acercarse.
+
+## Micro-detalle
+
+- **E1.** «Malena se corrió un paso y giró el teléfono.» Cortar el ajuste después de la orden de filmar de costado. La espalda de Lucía al casco sí fija una precaución que regirá la ronda.
+- **E1.** «La teniente Medina apagó la linterna roja.» y «Eligió a dos peregrinos con el dedo y salió hacia los tablones.» Comprimir a que Medina sube con dos peregrinos. La boca sin guardia y el descenso a empujones merecen el espacio.
+- **E1.** «Lo gritó otra vez, y otra, hasta que Ismael lo repitió para los suyos.» Dejar que Ismael tome el grito después de la primera orden. Su intervención vuelve visible su ascendiente.
+- **E3.** «Tengo un termo de cada uno, para no mezclar» y «le cebó con el de la derecha». Recortar el trámite del termo y guardar «corazón», Cosquín y las dos manos torpes de Lucía alrededor del mate.
+- **E3.** «Se sacó los anteojos y los guardó en el saco.» Reducir la preparación de Kreimer. Alcanzan la lapicera abandonada en la nieve y el traje dentro del agua.
+- **E4.** «le abrieron a Olaciregui los dedos uno por uno». Acortar a que separaron las manos para sacar a Ismael. La mano que le queda cerrada a Olaciregui sostiene la imagen. El gesto del custodio con el guante sí puede quedar como última acción visible antes de que aparezcan las huellas.
+
+## Diálogo
+
+- **E1.** «El patrón es el de mayo» y «Despierto, menos; cuánto, lo dice el primero que vuelva.» La cuenta suena a informe en medio del rescate. Que Lucía le diga primero a Nadia cuánto frío tendrán que aguantar los ausentes y de dónde sale ese máximo. «—Nadie toca solo.» ya responde con la precisión y la urgencia que necesita la escena.
+- **E1.** «Si tocan todos, cada uno pide otra cosa. Julián pidió todo, y estaba solo.» La segunda frase acumula regla y antecedente delante de Ismael, que conocía a Julián. Dejar que el nombre interrumpa la orden o que Lucía se tome un instante antes de decirlo. El rechazo del arreglo por Raúl y el «Suelte, Pedro» frente a la cara blanca ya le dan a Lucía otros grados de intimidad sin frenar la maniobra.
+- **E1 y E3.** Olaciregui mezcla «Pedrito» con la amenaza cortés de un depósito sin jueza. Caroline cambia de idioma y habla de laboratorio y clínica. Ismael llama hermanos a los suyos y Nadia piensa en temblores, cartón y suero. «Que conste que el cielo no tiene nada que ver con esto» es la réplica de Gastón que más suena a conclusión escrita. Puede quedar en su habla la duda entre lo que pronosticó y lo que ve.
+- **E3 y E4.** «¿Quién tiene la guardia?» le sale natural a Pedro al volver. El mate con la izquierda ya muestra su debilidad. Cuando ve a Malena en el agua y Lucía lo manda a cargar, cabe un instante en que vaya a llamarla y vea que ella sigue sosteniendo. Sus medias mojadas y el brazo bueno cargando a otro ya cuentan la decisión. «Me acuerdo de todo» le alcanza a Tomás para responder al silencio que le impusieron en 1952.
+
+## Lista de cambios
+
+- GRAVE · E4, causa de la evacuación · «El seguro estaba ido.» · Dar una oración que vincule la ausencia de Olaciregui con el hombre de los guantes y las cargas. Se tiene que entender por qué Lucía manda a la lancha antes de ver las huellas.
+- GRAVE · E1 y E4, disposición de la playa · «Los fuegos y los que vuelvan, de acá para adentro.» · Ubicar en una oración a los ausentes, los fuegos y la lancha respecto de la marca blanca y de la franja bajo las cargas. En la evacuación, precisar qué puede ver Malena al aviso de Tomás. La regla de detener las piedras depende de que las vea.
+- GRAVE · E2, experiencia de Lucía · «Un muchacho con un farol, en una rompiente de noche, con el agua hasta las rodillas, mira hacia el mar.» · Darle a la ausencia un umbral corporal al soltar y una percepción que Lucía reconozca como prestada, por ejemplo desde qué lado del farol ve la luz. Sostener la voz de la muchacha a través del cambio de imagen y dejar que el temblor y la hora midan el regreso. Evitar resolver por adelantado de quién es el recuerdo.
+- GRAVE · E1 y E3–E4, duración y regla de la guardia · «Cada ausencia duraba menos que la anterior» · Fijar antes del primer cambio que el costo se cuenta desde la suelta y que las cuatro horas son un máximo de trabajo extrapolado. Usar la vuelta de Lucía como el primer dato de la ronda y limitar la tendencia a los relevos comparables.
+- GRAVE · E3, lectura de la planilla · «En los renglones de abajo, la columna seguía en blanco.» · Resumir en el intercambio con Gastón la señal al vecino, la salida de Facundo, la presencia de Funes y el amarre de la lancha. Dar las dos duraciones decisivas cuando vuelven Lucía y Pedro. Si queda un apunte literal, que sea el del farol.
+- MENOR · E1, medición del blanco · «Hay cuatro minutos en blanco» · Decir de dónde sale la cifra del teléfono y distinguirla del intervalo que empieza a contar Lucía con el cronómetro.
+- MENOR · E3, lo que muestra el intento de Caroline · «A Caroline la mano se le había resbalado a una cuarta de la chapa» · Ordenar contacto, pérdida de la palma y ausencia para que se vea en qué punto falla su intento de tomar la guardia.
+- MENOR · E3, alcance de Kp · «Que conste que el cielo no tiene nada que ver con esto.» · Dejar el pronóstico como indicio de una noche tranquila o cortar el apunte si no tiene efecto en lo que deciden.
+- MENOR · E1 y E3, micro-detalle · «Eligió a dos peregrinos con el dedo» · Abreviar los movimientos de preparación de Medina y Kreimer y la elección del termo. Mantener la expulsión de Medina, la lapicera en la nieve y la dificultad con que Lucía y Pedro toman el mate.
+- MENOR · E1, diálogo · «Julián pidió todo, y estaba solo.» · Darle espacio al nombre de Julián dentro de la orden a Ismael. Nadia y Lucía ya discutieron qué le puede pasar a alguien que queda inmóvil en el frío.
+
+ESCENAS: 4
+
+SALTOS: 1
+
+REGISTROS_MECANICOS: 11
+
+GRAVES: 5
