@@ -23,8 +23,9 @@ Versiones y juicio
   nueva-version ID [vX]         copia el canónico (o la mejor versión, o vX) a la versión siguiente
   diff ID vX vY                 proporción de palabras cambiadas
   juicio ID vX vY [--global]    prepara el juicio a ciegas en .trabajo/juicio-ID-vX-vY/ (borra el anterior)
-  veredicto ID vX vY [--global] [--corte] lee los veredictos, decide, ensambla y escribe borradores/<c>/ID-juez-vX-vY.md
-                                (--corte: un pasaje con rondas divididas entra si lo nuevo es más corto)
+  veredicto ID vX vY [--global] [--corte] [--nueva] lee los veredictos, decide, ensambla y escribe borradores/<c>/ID-juez-vX-vY.md
+                                (--corte: un pasaje con rondas divididas entra si lo nuevo es más corto;
+                                 --nueva: un pasaje con rondas divididas entra siempre: vuelta que aplica notas de Fran)
   cerrar ID vX                  copia vX a capitulos/ID.md, verifica la copia y lo anota en la bitácora
   versiones-finales             → informes/versiones-finales.md (versión, palabras y huella de cada capítulo)
 
@@ -818,7 +819,7 @@ def leer_veredicto(ruta, hunks_esperados):
     return global_, votos
 
 
-def cmd_veredicto(i, va, vb, global_=False, corte=False):
+def cmd_veredicto(i, va, vb, global_=False, corte=False, nueva_div=False):
     vieja, nueva = sorted((num_version(va), num_version(vb)))
     d = dir_juicio(i, vieja, nueva)
     if not (d / "clave.json").exists():
@@ -876,7 +877,7 @@ def cmd_veredicto(i, va, vb, global_=False, corte=False):
         resultado += pv[previo:i1]
         dividido = vieja in por_hunk[hid] and nueva in por_hunk[hid]
         mas_corto = len(" ".join(pn[j1:j2]).split()) < len(" ".join(pv[i1:i2]).split())
-        if vieja in por_hunk[hid] and not (corte and dividido and mas_corto):
+        if vieja in por_hunk[hid] and not ((corte and dividido and mas_corto) or (nueva_div and dividido)):
             resultado += pv[i1:i2]
             rechazados.append(hid)
         else:
@@ -2081,7 +2082,7 @@ COMANDOS = {
     "nueva-version": (cmd_nueva_version, 1, 2, set()),
     "diff": (cmd_diff, 3, 3, set()),
     "juicio": (cmd_juicio, 3, 3, {"--global"}),
-    "veredicto": (cmd_veredicto, 3, 3, {"--global", "--corte"}),
+    "veredicto": (cmd_veredicto, 3, 3, {"--global", "--corte", "--nueva"}),
     "cerrar": (cmd_cerrar, 2, 2, set()),
     "versiones-finales": (cmd_versiones_finales, 0, 0, set()),
     "contexto": (cmd_contexto, 1, 1, set()),
@@ -2121,6 +2122,8 @@ def main(argv):
         kw["global_"] = True
     if "--corte" in banderas:
         kw["corte"] = True
+    if "--nueva" in banderas:
+        kw["nueva_div"] = True
     if "--borrador" in banderas:
         kw["borrador"] = True
     try:

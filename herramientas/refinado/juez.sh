@@ -9,4 +9,4 @@ for r in 1 2; do
     < /dev/null > .trabajo/logs/jlog-$id-$r.txt 2>&1 ) &
 done
 wait
-echo "$id $(python3 herramientas/libro.py veredicto $id v$a v$b --corte | tail -1)"
+echo "$id $(python3 herramientas/libro.py veredicto $id v$a v$b ${VEREDICTO:---corte} | tail -1)"

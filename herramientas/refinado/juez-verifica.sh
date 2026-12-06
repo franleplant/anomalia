@@ -16,7 +16,7 @@ P
 )
 [ -z "$a" ] && { echo "$id sin base"; exit 1; }
 mkdir -p .thrash/juicios-anteriores; for f in borradores/*/$id-juez-v$a-v$b.md; do [ -f "$f" ] && mv "$f" .thrash/juicios-anteriores/$(basename $f .md)-$(date +%s).md; done
-r=$(herramientas/refinado/juez.sh $id $a $b | tail -1)
+r=$(VEREDICTO=--nueva herramientas/refinado/juez.sh $id $a $b | tail -1)
 g=$(echo "$r" | python3 -c 'import sys,json;s=sys.stdin.read();print(json.loads(s[s.index("{"):])["ganador"])')
 [ -f informes/refinado/verifica2-$id.md ] && mv informes/refinado/verifica2-$id.md .thrash/verifica2-anteriores/verifica2-$id-$(date +%s).md
 v=$(herramientas/refinado/verifica2.sh $id $g x)
