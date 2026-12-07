@@ -23,3 +23,17 @@ No atendido:
 Aviso a cap-22: su línea 21 dice «con la cifra del pie en un círculo»; acá ya no hay círculo, solo «debajo hizo una cuenta» (plan §1.3 manda ajustarla en cap-22).
 
 Palabras: 2417 → 2408 (la ausencia de la ventana crece a unas 90 palabras, dentro de 60-150; lo demás sale de registro y micro-detalle).
+
+## Arreglos de verificación (vuelta 10)
+
+Informe: `informes/refinado/verifica2-cap-21.md`. Todo atendido.
+- BLOQUEANTE · «Puso en hora con la radio los otros relojes de la casa.» → «Puso en hora con la radio el de la cocina y los otros relojes de la casa.»
+- BLOQUEANTE · «Ella anotó los once minutos y debajo hizo una cuenta.» → «Ella anotó los once minutos, hizo una cuenta debajo y encerró el resultado en un círculo.» (preparación de P-515; deshace el aviso a cap-22 de arriba).
+- BLOQUEANTE · «Tomás tapó con ceniza las brasas de la estufa.» → «Tomás sacó las brasas de la estufa y las apagó con ceniza.» (P-087, pago en cap-23).
+- AJUSTA · «un hombre de casco amarillo tenía la pala arriba, a medio golpe, contra una tierra más clara que la del lugar» → «sobre una tierra más clara que la del lugar, un hombre de casco amarillo tenía la pala arriba, a medio golpe».
+- AJUSTA · «Por el redondel, la pala estaba todavía arriba.» → «Por encima del redondel, la pala seguía arriba.»
+- AJUSTA · El párrafo «Enfrente, lo levantaron entre dos…» pasa antes del reloj, pegado a la caída; el del reloj abre ahora con «Tomás descolgó…» para no dejarle el sujeto al de la pala.
+- AJUSTA · «—La ladera. A dos kilómetros, por agua, y a pleno día.» → «—La ladera, a dos kilómetros por agua. Cuando lo vi en el suelo, ya era de día.»
+- AJUSTA · «—Ayer me escribió que lo esperara» → «—El marino me escribió ayer para que lo esperara».
+- AJUSTA · la bolsa: «la linterna, el cronómetro y la planilla» → «la linterna, el cronómetro, el termómetro y la planilla».
+- AJUSTA · «con la linterna apagada» → «con su linterna apagada».

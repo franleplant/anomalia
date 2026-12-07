@@ -6,15 +6,17 @@ El lunes siguiente volvió de la curva con las manos heladas y la cocina todaví
 
 El compresor arrancó cuando empezaba a clarear. Llegaba parejo por el agua quieta y se cortaba cuando paraban los martillos. Tomás tomó el té de espaldas, oyendo los cortes. Al tercero se levantó con la taza y fue a la ventana.
 
-El té estaba frío, y en la ladera ya era de día. Descolgó el reloj de la cocina y le corrió la aguja para atrás, hasta donde le decía el cuerpo. La radio dio la hora con sus pitidos: el reloj marcaba once minutos menos.
+Al pie del compresor, sobre una tierra más clara que la del lugar, un hombre de casco amarillo tenía la pala arriba, a medio golpe. La sostenía ahí. Tomás sopló el té, que le quemaba los dedos a través de la loza, y el vapor le empañó un redondel del vidrio a la altura de la boca. Por encima del redondel, la pala seguía arriba.
 
-Al pie del compresor corrían hombres. Se juntaban alrededor de algo amarillo caído en una tierra más clara que la del lugar. A esa distancia tenía que ser un casco, y la raya de al lado, la pala. Lo último que Tomás recordaba antes de ese rato perdido era ese hombre de pie, quieto, con la pala arriba, a medio golpe. Después nada, y el hombre en el suelo con los otros corriendo hacia él.
+El té estaba frío. El vidrio, limpio. En la ladera ya era de día, y el hombre estaba en el suelo, con el casco a un costado y los otros corriendo hacia él desde el compresor.
 
-Lo levantaron entre dos y lo sentaron en un cajón al lado del compresor. El hombre movió un brazo. Los otros esperaban alrededor, de pie. El compresor arrancó otra vez, y el de la pala seguía sentado en el cajón, mirando para el agua.
+Enfrente, lo levantaron entre dos y lo sentaron en un cajón al lado del compresor. El hombre movió un brazo. Los otros esperaban alrededor, de pie. El compresor arrancó otra vez, y el de la pala seguía sentado en el cajón, mirando para el agua.
 
-Había creído que los relojes atrasados eran la muerte, que le venía de a poco. Al pie de la misma ladera, ahora, se había quedado con la pala en el aire un muchacho de casco. Le había pasado lo mismo que a él.
+Tomás descolgó el reloj de la cocina y le corrió la aguja para atrás, a ojo, hasta donde le decía el cuerpo. La radio dio la hora con sus pitidos: el reloj marcaba once minutos menos.
 
-Dejó la taza en la mesada y corrigió con la radio los relojes atrasados. El de péndulo de su padre, en el comedor, estaba en hora, porque nadie le corría la aguja.
+Había creído que los relojes atrasados eran la muerte, que le venía de a poco. Al pie de la misma ladera, ahora, un muchacho de casco se había quedado con la pala en el aire, como él con la taza. Le había pasado lo mismo que a él.
+
+Puso en hora con la radio el de la cocina y los otros relojes de la casa. El de péndulo de su padre, en el comedor, estaba en hora, porque nadie le corría la aguja.
 
 En la cómoda, entre los pañuelos, guardaba el reloj de bolsillo de su padre, al que hacía años que no le daba cuerda. Le dio cuerda, lo puso en hora con el de la cocina y se lo guardó en el bolsillo del chaleco, donde lo llevaba su padre.
 
@@ -36,14 +38,6 @@ La hoja del chofer estaba desde el jueves en la mesa de la cocina, debajo del az
 
 Tomás puso la pava otra vez. La física se sentó en la silla de la ventana, delante de la cortina cerrada con el sol afuera.
 
-Antes de tomar, ella sacó de la campera un termómetro chico, lo apoyó en el costado de la taza y leyó un número.
-
-—Perdone —dijo—. Es una costumbre nueva.
-
-—Está recién hervida, señora.
-
-—Ya sé —dijo, y guardó el aparato.
-
 —¿Dónde está? —dijo ella.
 
 —¿Usted comió algo en el viaje? —dijo Tomás, y se sentó enfrente, de cara a la cortina.
@@ -52,11 +46,11 @@ Antes de tomar, ella sacó de la campera un termómetro chico, lo apoyó en el c
 
 —¿Y quién sabe que usted vino?
 
-—Nadie que importe. Usted me escribió que sabía.
+—Un compañero del Centro. Usted me escribió que sabía.
 
 —Le escribí también lo de los relojes.
 
-—Entonces empecemos por ahí. —Ella abrió sobre la mesa una planilla de hojas cuadriculadas y sacó una lapicera—. ¿Cuánto le atrasa cada uno? ¿Y desde qué año?
+—Entonces empecemos por ahí. —Ella abrió una planilla sobre la mesa—. ¿Cuánto le atrasa cada uno? ¿Y desde qué año?
 
 —El de la cocina, el que más. Empezó hace seis o siete inviernos, con dos o tres minutos por día, y este otoño ya no me alcanzaban los dedos. El de la mesa de luz, la mitad que ese. El del comedor no atrasa nada.
 
@@ -66,29 +60,25 @@ Antes de tomar, ella sacó de la campera un termómetro chico, lo apoyó en el c
 
 —¿Y usted? —dijo Tomás—. ¿Cuánto tiempo pierde?
 
-—Depende del lugar. En Córdoba, menos de lo que esperaba. —Volvió a la planilla—. ¿Y hoy?
+—Depende del lugar. En Córdoba, menos de lo que esperaba. ¿Y hoy?
 
 —Esta mañana, once.
 
-—¿Dónde estaba usted?
+—¿Cómo se dio cuenta?
 
-—En la ventana.
+—Por el té. Lo llevé hirviendo a la ventana, y cuando lo fui a tomar estaba frío. Enfrente había un muchacho de la obra con la pala arriba, y de golpe estaba en el suelo.
 
-—¿Mirando qué?
+—¿Enfrente dónde?
 
-—La ladera de enfrente. A dos kilómetros, por agua.
+—La ladera, a dos kilómetros por agua. Cuando lo vi en el suelo, ya era de día.
 
-—¿De día?
-
-—A pleno día, señora.
-
-Ella anotó una fila nueva. Tomás le dejó tomar el té.
+Ella anotó una fila nueva y se dio vuelta en la silla, hacia la cortina que tenía a la espalda. Tomás le dejó tomar el té.
 
 —A principios de mes vino un caballero de la Armada. Retirado, dijo. Se sentó ahí donde está usted, y yo le dije que la esperaba a usted. Sola.
 
 La lapicera quedó arriba de la planilla. La física buscó algo en el teléfono, lo leyó y lo guardó en el bolsillo de la campera. Del bolsillo asomaba la punta de un sobre, y Tomás conoció la letra: era la suya.
 
-—¿Qué día? —dijo ella.
+—El marino me escribió ayer para que lo esperara —dijo ella—. ¿Qué día vino?
 
 —El segundo lunes del mes.
 
@@ -110,15 +100,19 @@ Le pasó la mano por el lomo, contra el pelo, que a la gata no le gustaba.
 
 La física cerró la planilla con la lapicera adentro y la tuvo debajo de la mano.
 
+—Hasta mañana no tengo cómo volver —dijo—. Si usted me deja, me quedo.
+
+—Hay cama.
+
 * * *
 
 Al anochecer bajó al muelle a cerrar el galpón. Los pilotes tenían el verdín seco muy por arriba del agua: el lago seguía bajo. La lancha estaba atada a la bita con el nudo de turista que había hecho él mismo, y Tomás lo dejó como estaba.
 
-Pasaba el pasador del galpón cuando la luz de la obra, la que de noche alumbraba la ladera, bajó por el agua y se le vino encima. Se clavó sobre el muelle y la lancha, blanca, más fuerte que la luna, y no se corrió. Tomás se hizo sombra con la mano. A la izquierda de la luz, al pie de la ladera, brilló un vidrio redondo y chico a la altura de un hombre, como brillaban los binoculares de su padre cuando los apuntaba para el lado del sol. La luz se fue para arriba, a la ladera, y Tomás subió el camino de piedras.
+Pasaba el pasador cuando la luz de la obra bajó de la ladera por el agua y se le vino encima. Se clavó sobre el muelle y la lancha, blanca, más fuerte que la luna, y no se corrió. Tomás se hizo sombra con la mano. A la izquierda de la luz, al pie de la ladera, brilló un vidrio redondo y chico a la altura de un hombre, como brillaban los binoculares de su padre cuando los apuntaba para el lado del sol. La luz se fue para arriba, a la ladera, y Tomás subió el camino de piedras.
 
 —¿Qué es esa luz? —dijo la física desde la ventana del comedor.
 
-—La de la obra. Trabajan con luz. —Tomás le echó un leño a la estufa—. ¿Le corro la cortina, para el frío?
+—La de la obra. Trabajan con luz. ¿Le corro la cortina, para el frío?
 
 Ella la corrió sola, y se acostó en el sillón del comedor, con una manta de la casa, porque la cama de él no la quiso. Tomás dejó abierta la puerta del dormitorio. La estufa hacía un poco de luz en el piso del pasillo, y en la ladera el compresor seguía.
 
@@ -144,13 +138,13 @@ Se levantó antes del alba, a oscuras, y corrigió los relojes con la radio. El 
 
 * * *
 
-El martes amaneció con la primera aguanieve. La física se sentó a la mesa de la cocina sin sacarse la campera, abrió la planilla y escribió un renglón.
+El martes amaneció con la primera aguanieve. La física se sentó a la mesa de la cocina sin sacarse la campera, con la planilla abierta.
 
 —Los minutos de ayer —dijo ella sin levantar la cabeza—. ¿Eran de reloj o de radio?
 
 —De radio. Pero el reloj lo corro yo, a ojo, hasta donde me dice el cuerpo. Once, más o menos.
 
-Ella anotó «≈ 11, a ojo» y lo subrayó. Al pie de la hoja escribió un número y lo encerró en un círculo.
+Ella anotó los once minutos, hizo una cuenta debajo y encerró el resultado en un círculo.
 
 —¿Cuánto se tarda remando? —dijo.
 
@@ -160,7 +154,7 @@ Ella anotó «≈ 11, a ojo» y lo subrayó. Al pie de la hoja escribió un núm
 
 —¿Usted le tiene miedo al agua, señora?
 
-Ella se subió el cierre de la campera hasta el mentón y volvió a la planilla. Tomás le llenó la taza.
+Ella se subió el cierre de la campera hasta el mentón.
 
 Antes de que oscureciera llevó a la Chola en brazos por la costa hasta lo del vecino, del otro lado de la punta. La gata iba con las uñas clavadas en el pulóver.
 
@@ -188,7 +182,7 @@ A la vuelta, la física estaba en la puerta con la planilla doblada en la mano.
 
 —Las mantas de la casa son oscuras —dijo Tomás—. Traiga las dos.
 
-Cuando estuvieron listos, Tomás sacó las brasas de la estufa con la pala de la ceniza y las tapó con ceniza hasta que no hubo nada rojo. La física lo miró hacer desde el pasillo, con las mantas en los brazos. En una bolsa de nailon llevaba la linterna, el cronómetro y la planilla.
+Cuando estuvieron listos, Tomás sacó las brasas de la estufa y las apagó con ceniza. La física esperaba en el pasillo con las mantas en los brazos y una bolsa de nailon con la linterna, el cronómetro, el termómetro y la planilla.
 
 Salieron en el bote del vecino, con una aguanieve fina, de la que pica. La luna estaba detrás de las nubes. En la ladera el compresor seguía andando, y arriba, entre los coihues, había luz.
 
@@ -207,6 +201,8 @@ Tomás arrimó el bote de costado y lo amarró a una raíz que salía de la pied
 La física pasó un pie a las piedras, con la bolsa de nailon en la mano.
 
 —Espéreme afuera —dijo.
+
+Tomás le señaló la boca de la cueva con su linterna apagada.
 
 —Yo ya lo toqué una vez. No lo toco más.
 

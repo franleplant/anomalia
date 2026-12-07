@@ -12,3 +12,13 @@ Fuente: `informes/refinado/escenas-cap-24.md` (el plan global no tiene filas par
 6. Diálogo: «—Llámela si se pone mal.» (eco de Rosa) → «—Usted decide, Rosa.»; «—Si se pierden, se perdieron.» → «—En mi teléfono no. Ni en el suyo.», negativa concreta que Pedro puede decir delante de Rosa sin explicar el seguimiento. Rosa gana «Usted tuvo su hora.», que cierra el trato.
 
 No atendido: E7 sin nudo (viñeta de salida de dos oraciones; se deja como transición, ya es corta).
+
+## Arreglos de verificación (vuelta 10)
+
+Informe: `informes/refinado/verifica2-cap-24.md` (sin BLOQUEANTE). Todo atendido.
+- AJUSTA · «No pensaba irse sin saber qué buscaba su padre. Si la hora se estiraba, el avión de la tarde salía sin él, y desde su teléfono…» → «No pensaba irse sin saber qué buscaba su padre, aunque el avión de la tarde saliera sin él. Desde su teléfono…»
+- AJUSTA (dos en uno) · «Faltaba más de media hora para que se cumpliera el plazo cuando Pedro vio pasar a la médica de guardia por la puerta entornada.» → «Antes de que venciera el plazo, por la puerta entornada, Pedro vio pasar a la médica de guardia.»
+- AJUSTA · «con su piolín, y entre los papeles, el manual.» → «con su piolín. Soltó el piolín, y entre los papeles estaba el manual.»
+- AJUSTA · «El hilo era más duro que el cartón, y cuando cedió su padre movió la mano» → «El hilo era más duro que el cartón. Cuando cedió el primer punto, su padre movió la mano»
+- AJUSTA · «En la puerta, Rosa lo anotó.» → «En la puerta, Rosa anotó lo del cuaderno que no había quemado.»
+- AJUSTA · «Pedro prendió la luz de lectura y sacó a medias» → «Pedro prendió la luz de lectura, se abrió la camisa lo justo y sacó a medias».

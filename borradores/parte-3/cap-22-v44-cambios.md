@@ -17,3 +17,21 @@ Consigna: `informes/refinado/consigna-escritor-v10.md`; plan `informes/refinado/
 - **E9**: «Lucía se sentó al lado de él con el remo de la pala rajada». «Lo vi… Usted tenía dieciséis.» gana «El farol le temblaba en la mano.» (crítica, diálogo; coincide con cap-27, «con el farol en la mano»). «Después tiró otra vez» → «y volvió a tirar». El cotejo de la hora y la respuesta a Gastón sin el manejo de planilla y pulgar.
 
 No atendido: «Mirarlo también cobraba.» queda en E8 como vuelta de lo que Lucía entendió en E2. No toco «Llega un golpe» (los tres golpes de `revelaciones.md` son de la ficha; la página siempre dijo uno).
+
+## Arreglos de verificación (vuelta 10)
+
+Informe: `informes/refinado/verifica2-cap-22.md`. Todo atendido; la cascada no se toca más que en los dos referentes que pidió el informe.
+- BLOQUEANTE · «Al día siguiente la defensora le pidió…» → «Al día siguiente, la defensora le contó que la gerencia había sumado a la causa la nota del portal de Córdoba, como uso del cargo. Le pidió…» (cap-15, cap-29).
+- BLOQUEANTE · «Le resta la hora que anotó al apoyar la mano y se ríe solo, por la nariz. Lucía reconoce en el cuaderno la letra apretada…» → «Anota en el cuaderno la hora del regreso, debajo de la que anotó al apoyar la mano, hace la resta y se ríe solo, por la nariz. Lucía reconoce la letra apretada…» (epígrafe de cap-34).
+- BLOQUEANTE · «Se puso las botas mojadas… y entró en el agua.» → «Guardó la planilla y el cronómetro en la bolsa de nailon. Se puso las botas mojadas… y entró en el agua con la bolsa en alto.» (planilla en el bote y cap-23; cronómetro en cap-26).
+- AJUSTA · «el titular del Uritorco» → «el titular sobre el hallazgo de Julián en el Uritorco».
+- AJUSTA · «sola, ella iba a pagar el total, y acá algo más, unas veinte.» → «sola, ella iba a pagar el total.» La oración siguiente (ancla de P-515) queda palabra por palabra.
+- AJUSTA · «—Me saca del agua y me abriga.» → «—Me saca las botas y me abriga en seco.»
+- AJUSTA · «le grito un número: desde ese grito cuenta usted con su reloj y yo con el mío, así sabemos los dos cuánto me fui.» → «le grito un número. Para esa prueba contamos los dos desde el grito, usted con su reloj y yo con el mío, así sabemos cuánto me fui.»
+- AJUSTA · «Tomás se tocó el bolsillo de la campera, donde llevaba un par de lana, secas.» → «Tomás sacó del bolsillo de la campera un par de lana, secas, y se lo mostró.»
+- AJUSTA · «La gritó hacia el túnel, que era la señal para Tomás, y al decirla apretó…» → «Le gritó la cifra a Tomás por el túnel y en ese momento apretó…»
+- AJUSTA · «Ese golpe se fue alejando» → «El ruido de la gotera se fue alejando», y al final del umbral vuelve «*La cascada*, pensó.» (cap-33).
+- AJUSTA · «Por debajo de todas las manos, en cada una, una muchacha rapada dice nombres y no para.» → «Entre esas manos le llega otra cosa: una muchacha rapada dice nombres y no para.»
+- AJUSTA · «debajo de la palma queda otra, apoyada en el mismo metal, que quema de fiebre mientras el resto del cuerpo se le enfría.» → «debajo de la palma de Lucía, sobre el casco, queda otra mano. Quema de fiebre, y el cuerpo del que la apoya se enfría.»
+- AJUSTA · «Tomás le había separado la mano a la hora, como habían quedado, y ella había seguido…» → «Si Tomás le había separado la mano a la hora, como habían quedado, ella había seguido…»
+- AJUSTA · «En la planilla, mojada en los bordes, la hora…» → «Sacó la planilla de la bolsa y la alumbró con la linterna. La hora que había anotado antes de apoyar la mano, en el papel mojado en los bordes, era esa.»

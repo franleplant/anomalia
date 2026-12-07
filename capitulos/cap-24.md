@@ -32,7 +32,7 @@ Pedro dejó la olla sobre el mostrador.
 
 —Papeles de él.
 
-—Por papeles un viejo no se levanta descalzo de noche, don Pedro. —Rosa cerró el cuaderno con la birome adentro, de señalador—. Y él pide muchas cosas. La señora Elvira pide el perro todos los días, y el perro se le murió en el 80. Usted tiene un avión.
+—Por papeles un viejo no se levanta descalzo de noche, don Pedro. —Rosa cerró el cuaderno—. Y él pide muchas cosas. La señora Elvira pide el perro todos los días, y el perro se le murió en el 80. Usted tiene un avión.
 
 —Deme una hora antes de llamarla.
 
@@ -42,7 +42,7 @@ Pedro dejó la olla sobre el mostrador.
 
 —Bueno —dijo—. Después la llamo, esté usted o no esté.
 
-No pensaba irse sin saber qué buscaba su padre, y el avión de la tarde no lo iba a esperar. Desde su teléfono no podía avisarle a Lucía sin avisarles también a los que se lo leían. Dejó ir el avión.
+No pensaba irse sin saber qué buscaba su padre, aunque el avión de la tarde saliera sin él. Desde su teléfono no podía avisarle a Lucía sin avisarles también a los que se lo leían. Lo aceptó.
 
 La pieza de su padre era la última del pasillo del fondo. El radiador golpeteaba debajo de la ventana. Su padre estaba sentado con la silla vuelta hacia la ventana, con la camisa de franela abrochada hasta el cuello. Al oír la puerta se enderezó.
 
@@ -68,17 +68,17 @@ La primera vez la pantalla entendió una suela de zapato, y Rosa se tapó la boc
 
 Y debajo: «Leer. Alguien tiene que leer».
 
-Pedro sacó del bolsillo de adentro de la campera el recibo de Zubiría por el cuaderno alemán, doblado en cuatro. Lo abrió sobre la colcha, al lado del teléfono de Rosa, con la firma torcida para arriba. Rosa se inclinó a leer la pantalla.
+Pedro sacó el recibo de Zubiría por el cuaderno alemán y lo abrió sobre la colcha, al lado del teléfono de Rosa, con la firma torcida para arriba. Rosa se inclinó a leer la pantalla.
 
 —Alguien tiene que leer —dijo—. ¿Leer qué? Si el diario ya no lo quiere. Los domingos le leo los títulos y me dice que me calle. —Señaló el papel con la barbilla—. ¿Y eso?
 
 —Algo que firmó él.
 
-Rosa se guardó el teléfono en el bolsillo del delantal con la aplicación abierta y se fue por el pasillo.
+Rosa se llevó el teléfono y se fue por el pasillo.
 
 * * *
 
-Desde la pieza, por la puerta entornada, Pedro vio pasar a la médica de guardia, y vio a Rosa salirle al cruce con una pregunta por la señora Elvira y llevársela para el otro lado. Pedro abrió la lata. Arriba estaba el atado de papeles de servicio, con su piolín. Desató el nudo, que se deshizo al primer tirón. Entre los papeles, el manual.
+Antes de que venciera el plazo, por la puerta entornada, Pedro vio pasar a la médica de guardia. Rosa le salió al cruce con una pregunta por la señora Elvira y se la llevó para el otro lado. La hora se la iba a dar entera. Pedro abrió la lata. Arriba estaba el atado de papeles de servicio, con su piolín. Soltó el piolín, y entre los papeles estaba el manual.
 
 Tenía tapas de tela gris, con las esquinas peladas. En la tapa decía «Manual de señales» y, más chico, «1943».
 
@@ -116,7 +116,7 @@ Rosa estaba en la puerta con el teléfono de las flores en la mano. Miró la nav
 
 —Si se pone mal, la llamo con usted adentro —dijo Rosa—. Y que la doctora vea quién lo puso mal.
 
-—Llámela si se pone mal.
+—Usted decide, Rosa.
 
 Rosa buscó el número de la médica y dejó el pulgar arriba de la tecla verde, sin apretar. Se apoyó en el marco a mirar.
 
@@ -124,9 +124,7 @@ Si adentro no había nada, iba a romper delante de su padre un libro que nadie i
 
 —*Meu fillo*. —Sacó la mano y la puso sobre la rodilla. Le había dicho hijo, no cabo.
 
-Pedro metió la punta de la navaja debajo del primer punto. El hilo era más duro que el cartón. El primer punto cedió. Su padre movió la mano sobre la rodilla. Pedro siguió punto por punto. Era hilo de velas, el de los remiendos de su abuelo en la banquina.
-
-El último punto cedió, y Pedro levantó la contratapa.
+Pedro metió la punta de la navaja debajo del primer punto. El hilo era más duro que el cartón. Cuando cedió el primer punto, su padre movió la mano sobre la rodilla. Era hilo de velas, el de los remiendos de su abuelo en la banquina. Pedro cortó los demás y levantó la contratapa.
 
 Bajo la contratapa había hojas cuadriculadas, sin tapas, dobladas al medio y cosidas por el doblez al manual con el mismo hilo. Estaban escritas a lápiz, de borde a borde, con una letra de puntas que él no sabía leer. A la izquierda iban las horas, y al lado, las posiciones. Eran las columnas de un cuaderno de navegación.
 
@@ -140,9 +138,9 @@ Su padre miraba las hojas.
 
 —Hay que entrar el bote —dijo su padre. Las manos le quedaron sobre las rodillas, quietas. Pedro le apoyó la suya en el hombro, sobre la franela, y se la dejó ahí.
 
-En la puerta, Rosa escribía en verde, de pie, con el cuaderno abierto contra el marco.
+En la puerta, Rosa anotó lo del cuaderno que no había quemado.
 
-—¿Qué quemó? —preguntó, con la birome en el papel.
+—¿Qué quemó? —preguntó.
 
 —Nada —dijo Pedro—. De este cuaderno dice que no.
 
@@ -150,7 +148,7 @@ Cortó el hilo del doblez, separó las hojas del manual y guardó el recibo. Su 
 
 —Sáqueles fotos —dijo Rosa desde la puerta—. Por si se pierden. Yo a mi cuaderno le hice fotocopias.
 
-—Si se pierden, se perdieron. —Pedro cerró la navaja—. ¿Me trae un repasador limpio?
+—En mi teléfono no. Ni en el suyo. —Pedro cerró la navaja—. ¿Me trae un repasador limpio?
 
 Ella volvió con uno a cuadros. Pedro envolvió las hojas y se las metió adentro de la camisa, contra la piel.
 
@@ -162,13 +160,13 @@ Ella volvió con uno a cuadros. Pedro envolvió las hojas y se las metió adentr
 
 * * *
 
-Pedro se sentó en el sillón del rincón de la sala común y desdobló el recibo de su padre sobre la rodilla: «para su destrucción», y abajo, de testigo, la firma torcida. Debajo de la camisa, el repasador se le corría cada vez que respiraba hondo.
+A media tarde, con la luz ya baja en los ventanales, Pedro se sentó en el sillón del rincón de la sala común y desdobló el recibo de su padre sobre la rodilla: «para su destrucción», y abajo, de testigo, la firma torcida. Debajo de la camisa, el repasador se le corría cada vez que respiraba hondo.
 
 Él también había firmado un papel de entrega. En 1997 llevó un sobre cerrado de Mar del Plata a un despacho del Centro Atómico Bariloche y firmó la constancia sin preguntar qué había adentro. Arriba de la raya donde él firmó iba el nombre del que recibía. El viernes, en la cabaña, Lucía había dicho el apellido de su director, el que se llevó la caja H-41, y Pedro no lo juntó con el sobre. Ahora el apellido volvió a su lugar, escrito a máquina arriba de su propia firma: Kreimer.
 
-Con el apellido vino la cara: el hombre de anteojos del paraguas que goteaba, en mayo, en la puerta de la sala del Centro. En 1997 tenía el pelo oscuro y le ofrecía un café, del otro lado de un escritorio. Pedro no lo había tomado.
+Con el apellido vino la cara: el hombre de anteojos del paraguas que goteaba, en mayo, en la puerta de la sala del Centro. En 1997 tenía el pelo oscuro y le ofrecía un café, del otro lado de un escritorio. Pedro no lo había tomado. Y el sobre lo había mandado Olaciregui.
 
-Se quedó quieto en el sillón el tiempo que Rosa tardó en servir la merienda de la fila de adelante, taza por taza, con una palabra para cada uno. Rosa, al terminar, vino con el cuaderno abierto y se lo mostró de pie, al pasar, con la birome verde todavía destapada.
+Se quedó quieto en el sillón el tiempo que Rosa tardó en servir la merienda de la fila de adelante, taza por taza, con una palabra para cada uno. Rosa, al terminar, vino con el cuaderno abierto y se lo mostró de pie, al pasar.
 
 «5/7, 16.40. Duerme solo».
 
@@ -176,7 +174,7 @@ Se quedó quieto en el sillón el tiempo que Rosa tardó en servir la merienda d
 
 —¿Y la médica?
 
-—Que atienda a otro. —Tapó la birome y le miró la camisa—. Eso que lleva ahí, ¿es de él?
+—Que atienda a otro. Usted tuvo su hora. —Le miró la camisa—. Eso que lleva ahí, ¿es de él?
 
 —Lo guardó él. Era de otro.
 
@@ -188,9 +186,9 @@ Se quedó quieto en el sillón el tiempo que Rosa tardó en servir la merienda d
 
 —Me voy de noche.
 
-Rosa fue a juntar las tazas. Pedro dobló el recibo por sus dobleces y lo guardó.
+Rosa fue a juntar las tazas. Pedro guardó el recibo.
 
-Lucía no sabía que él había llevado un sobre. Y el sobre lo había mandado Olaciregui. En la galería, Lucía había visto a su propio padre en ese mismo Centro, también en el 97, junto a un sobre rotulado H-9. Antes de darle las hojas iba a decirle lo del sobre, aunque después ella no las quisiera de su mano.
+Lucía no sabía que él había llevado un sobre. En la galería, Lucía había visto a su propio padre en ese mismo Centro, también en el 97, junto a un sobre rotulado H-9. Antes de darle las hojas iba a decirle lo del sobre, aunque después ella no las quisiera de su mano.
 
 Antes de irse pasó por la pieza. Su padre dormía de costado, con la boca abierta y una mano debajo de la cara. Pedro se agachó y le dijo bajo, cerca de la oreja, el recado que Rosa le daba de su parte los domingos en que Pedro faltaba: que el cabo volvía de guardia. El viejo siguió durmiendo.
 
@@ -224,11 +222,11 @@ Rosa lo alcanzó en el pasillo, cuando salía. Él ya tenía la campera cerrada 
 
 —Esta semana.
 
-Afuera ya era de noche. En la vereda sacó el teléfono, lo apagó y lo guardó apagado en el bolsillo del pantalón. Desde la esquina, por el costado del edificio, se veía la ventana de la pieza del fondo con la luz del pasillo detrás, y contra el vidrio el respaldo de la silla.
+Afuera ya era de noche. En la vereda apagó el teléfono. Desde la esquina, por el costado del edificio, se veía la ventana de la pieza del fondo con la luz del pasillo detrás, y contra el vidrio el respaldo de la silla.
 
 En la terminal sacó pasaje para el micro de la noche a Retiro. De ahí tomaría el primer avión de la mañana a Bariloche. Pasó al lado de un teléfono público y siguió de largo.
 
-El micro tomó la ruta 2 de noche cerrada. Cuando apagaron las luces del pasillo, Pedro prendió la luz de lectura y se desabrochó un botón de la camisa y sacó a medias la primera hoja del repasador, por el borde sano.
+El micro tomó la ruta 2 de noche cerrada. Cuando apagaron las luces del pasillo, Pedro prendió la luz de lectura, se abrió la camisa lo justo y sacó a medias la primera hoja del repasador, por el borde sano.
 
 La letra de puntas seguía siendo de otro. Las columnas de horas bajaban por el margen. Entre dos de ellas, en el medio de la hoja, había dos palabras que no eran de esa letra. Mayúsculas de imprenta, apretadas contra el papel hasta marcarlo, y subrayadas dos veces.
 

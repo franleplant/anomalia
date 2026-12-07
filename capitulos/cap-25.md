@@ -1,10 +1,10 @@
 # La cámara de frío
 
-—Es muy temprano, lo sé —dijo.
+—Es muy temprano, lo sé —dijo Dekker cuando Lucía cruzó el patio del ahumadero hasta él.
 
-Se enderezó apoyado en el techo del auto alquilado, con una carpeta gruesa contra el pecho. El parabrisas estaba blanco de escarcha. Lucía lo había visto desde la ventana de la cocina a las ocho, todavía de noche: un hombre quieto en el patio de ripio, con el motor apagado y un cuaderno de tapa dura abierto sobre la carpeta.
+Se enderezó apoyado en el techo del auto alquilado, con una carpeta gruesa contra el pecho. El parabrisas estaba blanco de escarcha. Lucía lo había visto desde la ventana de la cocina a las ocho, todavía de noche: un hombre quieto en el ripio, con el motor apagado y un cuaderno de tapa dura abierto sobre la carpeta.
 
-Era Owen Dekker, el físico de Caroline Pfister que en Capilla había dejado de escribir cuando Lucía dijo «péndulo». El domingo a la noche, desde el teléfono de Gastón, Lucía le había mandado la dirección del ahumadero con una sola condición: los dos teléfonos apagados desde que tocara Bariloche.
+Owen Dekker era el físico de Caroline Pfister que en Capilla había dejado de escribir cuando Lucía dijo «péndulo». El domingo a la noche, desde el teléfono de Gastón, Lucía le había mandado la dirección del ahumadero con una sola condición: los dos teléfonos apagados desde que tocara Bariloche.
 
 —¿Desde cuándo está acá?
 
@@ -24,7 +24,7 @@ Lucía pensó en el contrato del auto, a nombre de él. Era un rastro.
 
 —Rapada. Con un cartón colgado del cuello, con el número. Decía nombres.
 
-Dekker abrió el cuaderno sobre la carpeta, escribió una línea corta con la lapicera y lo cerró. —Cuando leí su correo, la busqué en el protocolo. Sé quién es.
+Dekker anotó algo en el cuaderno antes de contestar. —Cuando leí su correo, la busqué en el protocolo. Sé quién es.
 
 —¿Cómo se llama?
 
@@ -32,11 +32,11 @@ Dekker abrió el cuaderno sobre la carpeta, escribió una línea corta con la la
 
 —Voy a necesitar el protocolo. —Lucía extendió la mano—. Deme los teléfonos.
 
-Dekker sacó uno de cada bolsillo. El de la izquierda estaba apagado. El de la derecha lo retuvo contra la palma, con la pantalla encendida y una llamada perdida de un número sin nombre. —Es el de la empresa. Lo dejé prendido para que no sospechen.
+Dekker sacó los dos. El personal venía apagado; el otro tenía la pantalla encendida y una llamada perdida de un número sin nombre. —Es el de la empresa. Lo dejé prendido para que no sospechen.
 
 —Se fue el domingo con el protocolo de la familia. Ya sospechan.
 
-Lucía lo apagó. Le sacó la tarjeta al personal y se lo devolvió; el de la empresa tenía el costado liso, y se lo quedó. No tenía ranura para sacarle la tarjeta. —Espere en el auto.
+Lucía lo apagó. Le sacó la tarjeta al personal y se lo devolvió; el de la empresa tenía el costado liso, y se lo quedó. No tenía ranura para la tarjeta. —Espere en el auto.
 
 Desde la ventana de la cocina lo vio subir al auto. Metió el teléfono en el horno apagado y cerró.
 
@@ -64,7 +64,7 @@ Cortó. Lucía le devolvió el teléfono a Gastón. —Quiere hablar a solas.
 
 * * *
 
-Pedro llegó pasado el mediodía, en un remís con el cartel de la agencia en el vidrio de atrás. Bajó gris, sin afeitar, con la campera cerrada hasta el cuello. Lucía salió a buscarlo al patio. Él miró el auto alquilado y al hombre de adentro, un segundo, antes de mirarla a ella.
+Pedro llegó pasado el mediodía, en un remís. Bajó gris, sin afeitar, con la campera cerrada hasta el cuello. Lucía salió a buscarlo al patio. Él miró el auto alquilado y al hombre de adentro, un segundo, antes de mirarla a ella.
 
 —¿Ese quién es?
 
@@ -96,9 +96,7 @@ Facundo le indicó con el mentón la puerta de chapa de la cámara de frío, y L
 
 Pedro entró atrás. Probó la palanca de adentro y cerró.
 
-Se desabrochó dos botones de la camisa y sacó un repasador doblado, con algo chato adentro que tenía esquinas. Lo puso sobre el acero, entre los dos. No lo abrió.
-
-Lucía miró el repasador. Por un doblez asomaba el borde de un papel cuadriculado, amarillento, escrito a lápiz, y arriba de una columna de números Lucía solo pudo leer una palabra: «Juni».
+De adentro de la camisa sacó un repasador doblado y lo puso sobre el acero, entre los dos. No lo abrió. Por un doblez asomaba papel cuadriculado escrito a lápiz, y arriba de una columna de números Lucía solo pudo leer una palabra: «Juni».
 
 —¿Es lo de su padre?
 
@@ -118,15 +116,13 @@ Lucía pensó en un despacho que conocía: la ventana al lago y la silla de las 
 
 —Fue en noviembre. Y después todo el mundo dijo que era el borracho del 97 —dijo Lucía.
 
-—El mismo año. Mi sobre llegó unas semanas después de esa noche de su padre. El nombre del que recibía iba a máquina, arriba de la raya donde firmé. Kreimer.
+—Mi sobre llegó unas semanas después de esa noche. El nombre del que recibía iba a máquina, arriba de la raya donde firmé. Kreimer.
 
-—Lo sospechaba —dijo Lucía.
+Lucía no dijo nada. Le vino entera, sin que la llamara, la defensa de siempre: que el doctor recibía sobres de medio país, que en el 97 dirigía la mitad del Centro.
 
-—¿Desde cuándo?
+—Sospechaba que Kreimer estaba metido en esto —dijo después—. Desde el viernes, cuando pensé que el cuaderno de navegación podía estar en la caja H-41. La custodia la firmó él.
 
-—Que Kreimer estaba metido en esto, desde el viernes. Desde que pensé que el cuaderno de navegación podía estar en la caja H-41.
-
-—Él se llevó H-41 en abril. ¿Y desde cuándo desconfía de él?
+—¿Y desde cuándo desconfía de él?
 
 —Desde abril. Alguien midió mi muestra de noche en el espectrómetro, con mi usuario, y la contraseña me la había gestionado él. Nunca la cambié.
 
@@ -140,11 +136,11 @@ Una de las truchas giró en su gancho hasta mostrar el lomo, y volvió. El alien
 
 —Yo tampoco pregunté qué llevaba en el sobre —dijo Pedro.
 
-Lucía apoyó las dos manos en el acero helado, al lado del repasador, sin tocarlo.
+Lucía apoyó las dos manos en el acero helado, al lado del repasador, sin tocarlo. Al rato metió una en el bolsillo y la cerró sobre el llavero. Ese mismo día le iba a preguntar, en la cara, si había protegido así a su padre.
 
 * * *
 
-—Las llaves del auto —le dijo Lucía a Facundo.
+—Las llaves del auto —le dijo Lucía a Facundo cuando salió de la cámara.
 
 Facundo se las dio sin preguntar. Gastón la vio pasar con el mate quieto a mitad de camino de la boca. Las hojas habían quedado sobre el acero, dentro del repasador.
 
@@ -158,4 +154,4 @@ El teléfono estaba en el bolsillo, apagado. En el semáforo del centro lo sacó
 
 El semáforo se puso en verde. Atrás le tocaron bocina, una vez y otra más larga. Lucía dejó el teléfono en la consola, apagado, y arrancó.
 
-Pasó la costanera y salió por la 40. Sacó del llavero la llave de la cinta verde, la de la puerta de vidrio de atrás de la casa de Kreimer. Kreimer se la había dado en el mirador, por las plantas y por si le pasaba algo. La dejó sola en el asiento del acompañante. Puso quinta en la recta de la estepa y apretó el acelerador hasta que el volante empezó a temblarle en las manos.
+Pasó la costanera y salió por la 40. Sacó del llavero la llave de la cinta verde, la de la puerta de vidrio de atrás de la casa de Kreimer. Kreimer se la había dado en el mirador, por las plantas y por si le pasaba algo. La dejó sola en el asiento del acompañante. En la recta de la estepa apretó el acelerador hasta que el volante empezó a temblarle en las manos.
