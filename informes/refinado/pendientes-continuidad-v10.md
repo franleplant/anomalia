@@ -1,0 +1,1 @@
+- cap-31 (vuelta 10): Medina llama «contraalmirante» a Olaciregui; el glosario da cap-34 como primera aparición del grado: actualizar a cap-31.
