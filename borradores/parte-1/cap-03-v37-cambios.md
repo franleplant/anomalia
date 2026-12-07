@@ -19,3 +19,16 @@ Fuente: `informes/refinado/consigna-escritor-v10.md`, `informes/refinado/escenas
 No atendido:
 - «Lo que mandás, lo mide otro.» (Kreimer) queda: es ancla de P-014.
 - «Mañana iba a comprar un termómetro infrarrojo y a medirle esa estufa por fuera» queda, aunque la crítica pedía cortarla: es ancla de P-113 y prepara el termómetro de pistola de cap-04.
+
+## Arreglos de verificación (vuelta 10)
+
+Fuente: `informes/refinado/verifica2-cap-03.md`. Anclas intactas (`consulta.py siembras-version cap-03 37`: sin pérdidas).
+
+- AJUSTA: «El patrón da 0,592, contra 0,593 de la natural.» → «Para el iridio, el patrón da 0,592. La proporción natural es 0,593.»
+- AJUSTA: «Si da distinto, todavía hay que ver si falla tu equipo o si midieron otra parte del grano, pero ya sabés dónde buscar.» → «Si da distinto, puede ser el equipo o lo que entró en el tubo, incluida la roca de alrededor.» (cap-29).
+- AJUSTA: «y Lucía salió a buscar sol para no quedarse mirando el teléfono.» → «y Lucía salió a tomar un mate al sol.»
+- AJUSTA: «Lucía apuró el último mate y se levantó.» → «Lucía se levantó.» (Gastón ya le había sacado el mate).
+- AJUSTA: «Me dejó tres sesiones abiertas con sus silicios» → «En la computadora del grupo me dejó tres sesiones abiertas con sus silicios» (cap-05). El ancla de P-016, en la oración anterior, queda igual.
+- AJUSTA: «Esa noche Lucía fue a cenar a lo de su madre. […] Cuando Lucía llegó, la mesa tenía mantel y tres platos.» → «Esa noche, cuando Lucía llegó a cenar a lo de su madre, la mesa tenía mantel y tres platos.» seguido de la descripción de la casa. Ancla de P-142 intacta.
+- AJUSTA: «—No estaba borracho las primeras noches —dijo.» → «… —dijo Susana.» Queda la lenteja que cae.
+- AJUSTA: «Lucía le escribió en el margen el número de su gasista.» → «Lucía anotó en la factura el número de su propio gasista.»

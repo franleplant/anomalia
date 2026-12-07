@@ -18,3 +18,16 @@ Fuente: `informes/refinado/consigna-escritor-v10.md`, `informes/refinado/escenas
 
 No atendido:
 - E8 (la salida del Puerto) sigue sin nudo propio. Es un resumen de viaje y no lo amplié: va en un párrafo con la siembra del pañuelo y del sedán.
+
+## Arreglos de verificación (vuelta 10)
+
+Fuente: `informes/refinado/verifica2-cap-04.md`. Anclas intactas (`consulta.py siembras-version cap-04 50`: sin pérdidas).
+
+- BLOQUEANTE: «La única que trabajaba con algo de esa caja era la física de la nota de Malena. A media tarde la llamó al Centro, con el papel de Zubiría como entrada;» → «El recibo de la lata lo había firmado Zubiría, y Zubiría firmaba también el remito del lote que tenía a su cargo la física de la nota de Malena. A media tarde la llamó al Centro, con ese nombre como entrada;». La llamada se motiva por la firma (cap-02), sin dar por hecho que la astilla y el lote se tocan (eso es cap-07).
+- AJUSTA: «Su padre sabía de la astilla más de lo que podía decir, y alguien tenía que decirle qué era antes de que volviera el hombre de los guantes.» → «Su padre sabía de la astilla más de lo que podía decir. Pedro necesitaba saber qué era antes de que volviera el hombre de los guantes.»
+- AJUSTA: «Volvió a entrar y se sentó en su lugar.» → «Basualdo volvió a entrar. Por la ventana, Pedro lo vio sentarse en su lugar.»
+- AJUSTA: «A las once y media ya estaba en la escribanía.» → «A las once, Pedro ya estaba en la escribanía.» (cronología: boleto a las 11.00).
+- AJUSTA: «Anotó la patente en la libreta de tapas negras, donde el otro lo pudiera ver.» → «Sacó su libreta de tapas negras y anotó la patente a la vista del conductor.» (cap-07).
+- AJUSTA: «En la garita le iban a pedir el documento, y el del sedán, si andaba cerca, iba a saber en una tarde a quién buscaba.» → «Si daba el documento y preguntaba por Etchart, los dos nombres iban a quedar en la garita.»
+- AJUSTA: «¿Freire, como la periodista?» → «¿Es pariente de la periodista?»
+- AJUSTA: «—Entonces tuvo una hora para ponerse como todo lo que hay en este porche. Si el calor era del auto, me tiene que dar lo mismo que la baranda.» → «—Voy a comparar la astilla con la baranda. Si el calor viene del auto, acá debería ir perdiéndolo.» (el indicio fuerte queda para cap-05, 9,7 diez minutos después).

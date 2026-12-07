@@ -16,3 +16,19 @@ Fuentes: `informes/refinado/consigna-escritor-v10.md`, `informes/refinado/plan-v
 ### No atendido
 - «Reactivo empobrecido, etiqueta no lo dice. Contaminación. Limpiar» (crítica, registro E4): es ancla de P-112; queda tal cual.
 - El usuario «letchart» del registro: queda; cap-03 lo usa (la sesión de las 03.12).
+
+## Arreglos de verificación (vuelta 10)
+
+Fuente: `informes/refinado/verifica2-cap-01.md`. Anclas intactas (`consulta.py siembras-version cap-01 46`: sin pérdidas).
+
+- BLOQUEANTE (P-016, «el pibe de kelvin» de cap-03): se repone, después de la nota del litio, el intercambio breve de v45: «—¿La platina quedó a 21 grados? […] —Kelvin.» y «El estudiante volvió a su silicio.», que empalma con «Si el litio venía del pulido».
+- AJUSTA: «—Seis semanas —dijo.» → «—Seis semanas —dijo Lucía.»
+- AJUSTA: «se presenta en junio al concurso» → «se presenta en junio al concurso por un cargo más alto».
+- AJUSTA: «Con un papel de filtro frotó la tapa y el lacre, […] y lo pasó por el contador.» → «El técnico frotó la tapa y el lacre con un papel de filtro, […] y pasó el papel por el contador para ver si había juntado algo.»
+- AJUSTA: «Las fotografió y lo anotó como manuscrito alemán» → «Fotografió las hojas y las catalogó como manuscrito alemán».
+- AJUSTA: «Quería saber de qué estaba hecha esa mancha gris» → «Montó S-114 en el espectrómetro. Quería saber…».
+- AJUSTA: «Lucía esperaba dos líneas paralelas.» → «Lucía esperaba que las señales de 191 y 193 bajaran en la misma proporción, como dos líneas paralelas.»
+- AJUSTA: «iba a dar de más: dio 0,592» → «iba a dar de más. El alambre dio 0,592».
+- AJUSTA: «Si el cráter era un accidente, otro punto de la piedra iba a dar lo normal: la segunda corrida de S-114, del otro lado de la inclusión» → «Después midió otro punto de la misma inclusión, para ver si el hallazgo se repetía: la segunda corrida de S-114, del otro lado».
+- AJUSTA: «En el margen anotó» → «En el margen del cuaderno anotó».
+- AJUSTA: «En la caja 1997-3, la carpeta estaba encima de todo» → «Lucía abrió la caja 1997-3 y encontró la carpeta encima de todo».

@@ -42,7 +42,7 @@ La administradora anotó la dirección y nada más.
 
 Lo tenía en la guantera desde el día de la internación. Firmó el compromiso de pago con el poder abrochado atrás. La casa del Puerto quedó escrita en la segunda hoja, debajo de la palabra «Garantía».
 
-En el pasillo lo esperaba Rosa, la enfermera de su padre, frente a la puerta de la pieza, con el cuaderno de tapa azul contra el pecho y la birome verde enganchada en la tapa.
+En el pasillo lo esperaba Rosa, la enfermera de su padre, frente a la puerta de la pieza, con el cuaderno de tapa azul contra el pecho.
 
 —Mi hijo. Venga.
 
@@ -58,7 +58,7 @@ Abrió el cuaderno y se lo puso en las manos. Pedro leyó de pie, con el comprom
 
 —Yo tampoco, y la anoto igual. La nombra de noche.
 
-Rosa le pasó las hojas con el pulgar hasta la última entrada: «12/4, 16.20. Dijo: Usted estaba de guardia».
+Rosa recuperó el cuaderno y buscó la última entrada: «12/4, 16.20. Dijo: Usted estaba de guardia».
 
 —Me lo dijo a mí, mirándome —dijo Rosa—. El domingo, cuando usted ya se había ido.
 
@@ -204,7 +204,7 @@ Miró la hora en el reloj de su madre, para llegar a la merienda de Los Tilos: e
 
 El minutero estaba una raya más adelante.
 
-A él le habían parecido unos segundos. Le pesaba el brazo con que la había sostenido. Se había dormido parado, como en las guardias de cadete. Juntó las puntas del pañuelo, le hizo el nudo y no la volvió a tocar.
+Un minuto, y a él le habían parecido unos segundos. Le pesaba el brazo con que la había sostenido. Se había dormido parado, como en las guardias de cadete. Juntó las puntas del pañuelo, le hizo el nudo y no la volvió a tocar.
 
 A la hora de la merienda estaba en el *deck* de Los Tilos con la lata debajo del brazo. Su padre tenía una manta en las rodillas y la silla vuelta hacia el lado del mar, que desde ahí no se veía. Cuando Pedro se paró delante de él, Javier se llevó la mano a una gorra que no tenía.
 

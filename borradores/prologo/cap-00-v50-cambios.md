@@ -17,3 +17,16 @@ Fuentes: `informes/refinado/consigna-escritor-v10.md`, `informes/refinado/plan-v
 - **«Javier tomó dos tragos y se la devolvió»**: queda; es el único gesto de cuidado de Montiel y no traba.
 - **Las agujas de las cajitas (crítica, E3)**: no entra pista de qué miden; Tomás no lo sabe y el ancla «las agujas estaban caídas a cero, todas» (P-033) va con el comunicado. El orden mano que se aparta → agujas → bola ya está.
 - **«Tomás no se acordaba de ningún estruendo»** (crítica, E7): queda; ahora el lector vio hasta dónde llega lo que Tomás tiene (la mano en lo gris, el parpadeo que tarda).
+
+## Arreglos de verificación (vuelta 10)
+
+Fuente: `informes/refinado/verifica2-cap-00.md`. Anclas intactas (`consulta.py siembras-version cap-00 50`: sin pérdidas).
+
+- BLOQUEANTE (P-137, `revelaciones.md` §4): «y tropezó contra la punta del cajón. Para no caer tiró adelante la mano libre, y la palma fue a dar sobre lo gris. / Estaba más caliente que el aire de la cámara. […] y apretó la mano contra aquello como apretaba la borda cuando el lago se ponía malo.» → «y tropezó contra la punta del cajón. Quería no estar ahí, no tener delante esos ojos.» El umbral en presente queda (el lago que se va, el farol que no pesa, el parpadeo que tarda) y el regreso en las piedras también; «El farol sigue en su otra mano» → «El farol sigue en su mano», para no señalar la mano que toca. El contacto lo paga cap-21/cap-22.
+- AJUSTA: «Se abrió el capote» → «Se desabrochó el capote».
+- AJUSTA: «Zubiría arrancó una hoja […] Le había tapado a Javier el farol con la gorra del lado del agua, y la luz caía […] Le puso la hoja delante.» → «Zubiría le hizo acercar el farol a Javier y se lo tapó con la gorra del lado del agua. Arrancó una hoja […] La luz caía sobre la mano que escribía y apenas llegaba al papel. Le señaló la hoja sin levantarla de la rodilla.»
+- AJUSTA: «El capitán dobló la hoja» → «El capitán dobló la hoja en cuatro» (cap-24).
+- AJUSTA: «El agua que le quemaba los muslos se había ido sin que él la viera irse, y el pantalón se le había puesto tieso» → «El pantalón se le había puesto tieso»: la bajante se descubre en el párrafo siguiente.
+- AJUSTA: «Tomás miró para los dos lados y se subió a la lata.» → «Tomás miró para los dos lados, arrimó la lata a la pared y se subió.»
+- AJUSTA: «al pie de la ladera, y habló sin que nadie le preguntara.» → «al pie de la ladera.»; queda el de los tres cajones.
+- AJUSTA: «Tomás iba adelante, de espaldas, con el farol en alto.» → «Tomás iba adelante, mirando dónde pisaba, con el farol en alto.»

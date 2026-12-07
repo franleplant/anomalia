@@ -22,7 +22,7 @@ Los otros tres seguían de cara a la meseta. A más de un kilómetro, sobre la r
 
 La voz venía de la orilla y no era fuerte. Javier bajó la cuesta hundiéndose en la arena hasta los tobillos, sin pensar que lo habían visto mirando, o pensándolo y bajando igual. El capitán lo esperaba con el capote abrochado hasta el cuello y un farol apagado en la mano.
 
-—Usted, que sabe de botes. —Le dio el farol—. Con el farol.
+—Usted, que sabe de botes. —Le dio el farol—. Préndalo y recíbame el bote.
 
 El bote llegó remando, uno solo, de goma, bajo y gris, con cuatro remos que entraban al agua cada uno a su tiempo. Javier se metió hasta las rodillas, encendió el farol al abrigo del cuerpo y agarró el cabo de la borda cuando la resaca quiso llevárselo de costado. Eran cinco: tres marineros de su edad, con la piel del color del sebo frío; uno de barba en la proa; y atrás, junto a una caja con manivela y un carrete de alambre atados a la popa, uno de civil. Olían a gasoil y a pan con moho. Javier los midió como medía su padre a la gente del muelle, por si servirían en un bote, y de los cinco se habría quedado con uno: el de la proa, que había esperado a que pasara la ola antes de mandar remar.
 
@@ -34,7 +34,7 @@ El de civil bajó último y no se mojó más que los zapatos. Llevaba un sobreto
 
 El capitán no lo miró. Le contestó en alemán, cinco o seis palabras, y el del sobretodo se calló.
 
-El de la barba se acercó con un paquete envuelto en hule y atado con piolín. Se lo tendió a Zubiría con las dos manos, y mientras se lo daba no le sacó los ojos de la cara ni soltó el paquete enseguida. Zubiría no lo abrió. Se desabrochó dos botones del capote, metió el paquete adentro, contra el pecho, y se los volvió a abrochar.
+El de la barba se acercó con un paquete envuelto en hule y atado con piolín. Se lo tendió a Zubiría con las dos manos, y mientras se lo daba no le sacó los ojos de la cara ni soltó el paquete enseguida. Zubiría no lo abrió. Se desabrochó el capote, metió el paquete adentro, contra el pecho, y se lo volvió a abrochar.
 
 Con las manos vacías, el de la barba buscó otra cara y encontró la de Javier, que tenía la luz. Dio un paso hacia el farol.
 
@@ -42,11 +42,11 @@ Con las manos vacías, el de la barba buscó otra cara y encontró la de Javier,
 
 Javier no entendió las palabras. Entendió que eran para él.
 
-El del sobretodo volvió a su comprobante. Zubiría arrancó una hoja de una libreta, la apoyó en la rodilla y le pidió a Javier que acercara el farol. Zubiría lo tapó con la gorra del lado del agua, y la luz caía sobre la mano que escribía y apenas llegaba al papel. Escribió con lápiz, rápido, varias líneas. Le puso la hoja delante.
+El del sobretodo volvió a su comprobante. Zubiría le hizo acercar el farol a Javier y se lo tapó con la gorra del lado del agua. Arrancó una hoja de libreta y escribió sobre la rodilla, con lápiz, rápido, varias líneas. La luz caía sobre la mano que escribía y apenas llegaba al papel. Le señaló la hoja sin levantarla de la rodilla.
 
 —Firme acá. De testigo.
 
-Javier inclinó la cabeza hacia el papel. El capitán no movió la rodilla. Era una letra de oficial, inclinada y apretada, y el grafito brillaba de costado como los surcos que deja la bajante en la arena: se veían las rayas y no lo que decían. Tenía los dedos duros. Agarró el lápiz como pudo y firmó donde la uña del capitán le marcaba, y la firma le salió torcida, bajando hacia la derecha, con la jota más larga que el resto. Zubiría escribió debajo, con su letra, una línea más corta; por el largo, Javier pensó que era su nombre. El capitán dobló la hoja en dos, después en cuatro, y se la guardó en el bolsillo del capote, del otro lado del hule.
+Javier inclinó la cabeza hacia el papel. El capitán no movió la rodilla. Era una letra de oficial, inclinada y apretada, y el grafito brillaba de costado como los surcos que deja la bajante en la arena: se veían las rayas y no lo que decían. Tenía los dedos duros. Agarró el lápiz como pudo y firmó donde la uña del capitán le marcaba, y la firma le salió torcida, bajando hacia la derecha, con la jota más larga que el resto. Zubiría escribió debajo, con su letra, una línea más corta; por el largo, Javier pensó que era su nombre. El capitán dobló la hoja en cuatro y se la guardó en el bolsillo del capote, del otro lado del hule.
 
 —Gracias, marinero.
 
@@ -78,7 +78,7 @@ Javier sacó la mano de la rajadura, y el agua alrededor de la muñeca volvió a
 
 * * *
 
-Estaba acostado en arena seca, arriba de la línea de la marea, debajo de una manta que no era la suya. Era de noche todavía. Buscó primero la luz de la meseta; el cielo del noroeste tenía estrellas comunes y nada más. Del otro lado, por encima del lomo del médano, donde a la tarde no había nada, había una luz blanca, fija, más fuerte que la otra, a la que tampoco sabía ponerle nombre.
+Estaba acostado en arena seca, arriba de la línea de la marea, debajo de una manta que no era la suya. Las piernas no le contestaban. El pantalón se le había puesto tieso de sal y de frío, pegado a las rodillas como una lona mojada que se hiela. Era de noche todavía. Buscó primero la luz de la meseta; el cielo del noroeste tenía estrellas comunes y nada más. Del otro lado, por encima del lomo del médano, donde a la tarde no había nada, había una luz blanca, fija, más fuerte que la otra, a la que tampoco sabía ponerle nombre.
 
 Lo segundo fue el silencio: el mar ya no se oía. Javier se apoyó en un codo. Donde había estado parado con el agua a los muslos había una planicie de limo y charcos que se extendía hacia el sur cientos de metros, hasta una franja blanca y finita que era la rompiente.
 
@@ -112,7 +112,7 @@ En la isla Huemul, a mediados de marzo de 1951, el zumbido de la usina se metía
 
 —La puerta de atrás del Laboratorio 2 —le había dicho el padre—. La deja y se vuelve.
 
-La puerta de atrás estaba cerrada, y cuando Tomás golpeó no contestó nadie. Al costado de la puerta, alta, había una ventana con el vidrio limpio. Tomás miró para los dos lados, puso la lata contra la pared, se subió encima y apoyó los dedos en el marco.
+La puerta de atrás estaba cerrada, y cuando Tomás golpeó no contestó nadie. Al costado de la puerta, alta, había una ventana con el vidrio limpio. Tomás miró para los dos lados, arrimó la lata a la pared y se subió.
 
 Lo primero que vio fue la madera. Sobre dos caballetes había un cajón largo, de tablas viejas, grises de sal, con una del costado rajada de punta a punta; su padre la hubiera cambiado entera, porque una tabla así no se arregla. La tapa estaba corrida hasta la mitad. Al lado, en una mesa, había unas cajitas con un reloj de aguja en la cara; las agujas estaban caídas a cero, todas.
 
@@ -182,17 +182,19 @@ Ya de noche, Anselmo le pasó al alemán joven la petaca del tabaco y el papel, 
 
 En lo más cerrado de la noche pasaron a oscuras frente a la casa. Tomás la reconoció por el filo del techo contra el cerro y por el muelle de tablas; no había nadie para prender una luz. El padre no torció el timón. Siguió derecho hacia la ladera de enfrente, donde desde septiembre Tomás había visto, desde la cocina, subir el humo de un compresor y bajar tierra, un cateo, según el padre.
 
-Anselmo abrió el reloj de bolsillo contra la brasa de un cigarrillo, lo cerró y lo guardó en el chaleco. Poco después arrimó de proa a una playa de piedras angosta, al pie de la ladera, y habló sin que nadie le preguntara.
+Anselmo miró el reloj de bolsillo a la luz de la brasa de un cigarrillo. Poco después arrimó de proa a una playa de piedras angosta, al pie de la ladera.
 
 —Acá es hondo enseguida.
 
 A la derecha, donde la roca negra bajaba al agua, el lago crecido de primavera golpeaba contra algo que sonaba hueco.
 
-Arriba, entre los coihues, estaba la boca del túnel que había visto desde la cocina, ahora de cerca. Delante tenía un malacate de troncos, con tablones y rodillos de palo. Subieron el cajón con el aparejo y lo bajaron por un túnel entibado con puntales de ciprés verde, cortados a hacha y no a sierra, que todavía largaban resina. El padre no bajó: lo necesitaban arriba, en el malacate. Abajo había una cámara de piedra, más ancha que la cocina de la casa, y en algún lado, detrás de la piedra, se oía el lago.
-
-Los tres hombres ya tenían el arma en la mano cuando el de civil le dio a Tomás un farol encendido.
+Arriba, entre los coihues, estaba la boca del túnel que había visto desde la cocina, ahora de cerca. Delante tenía un malacate de troncos, con tablones y rodillos de palo. Los tres cajones chicos quedaron al pie del malacate, y Tomás los contó sin que nadie le preguntara. En la boca, el de civil le dio un farol encendido.
 
 —Usted alumbre.
+
+Subieron el cajón con el aparejo y lo bajaron por un túnel entibado con puntales de ciprés verde, cortados a hacha y no a sierra, que todavía largaban resina. Tomás iba adelante, mirando dónde pisaba, con el farol en alto. El padre no bajó: lo necesitaban arriba, en el malacate. Abajo había una cámara de piedra, más ancha que la cocina de la casa, y en algún lado, detrás de la piedra, se oía el lago.
+
+Cuando Tomás se dio vuelta con la luz, los tres hombres ya tenían el arma en la mano.
 
 El alemán viejo quería que abrieran el cajón antes de firmar la entrega. Le hizo levantar la tapa al joven con una barreta, y los dos lo hicieron con la cara vuelta hacia la pared, a ciegas, haciendo palanca de memoria. Tomás miró porque tenía el farol. Adentro había algo curvo, gris oscuro, mate, más grande que un hombre, con la forma de un casco de lancha dado vuelta y ninguna costura de las que Tomás conocía.
 
@@ -214,11 +216,11 @@ Uno de los hombres levantó el arma. El de civil le puso la mano en el caño y s
 
 —Déjelo. Ese ya no está. —Y a todos, con la misma voz—: Que nadie se acerque al cajón.
 
-Tomás retrocedió de esos ojos que parpadeaban, un paso, otro, y tropezó contra la punta del cajón.
+Tomás retrocedió de esos ojos que parpadeaban, un paso, otro, y tropezó contra la punta del cajón. Quería no estar ahí, no tener delante esos ojos.
 
-* * *
+El lago, detrás de la piedra, se va primero. El farol sigue en su mano y ya no le pesa. El muchacho tiene los ojos abiertos en la luz, y Tomás espera el parpadeo siguiente, que tarda.
 
-El cielo estaba claro arriba, de un gris que ya era celeste, y la playa seguía en la sombra de la ladera. Tomás estaba sentado sobre las piedras, con su padre al lado. Tenía en la mano el reloj de bolsillo de Anselmo, el de tapa de níquel, con un tiento por cadena; alguien se lo había puesto ahí, abierto. Marcaba las cinco y media.
+En lugar del parpadeo vino el frío de unas piedras debajo, y una luz que no salía de ningún farol. El cielo estaba claro arriba, de un gris que ya era celeste, y la playa seguía en la sombra de la ladera. Tomás estaba sentado sobre las piedras, con su padre al lado. Tenía en la mano el reloj de bolsillo de Anselmo, el de tapa de níquel, con un tiento por cadena; alguien se lo había puesto ahí, abierto. Marcaba las cinco y media.
 
 La ladera tenía una herida nueva, de tierra suelta y piedras recién movidas, que bajaba desde los coihues hasta pocos metros de la playa. La boca ya no estaba. Tomás no se acordaba de ningún estruendo. Miró a su padre. Anselmo tenía las manos negras de tierra hasta las muñecas, y en la frente una raspadura fresca, todavía con la sangre brillando.
 

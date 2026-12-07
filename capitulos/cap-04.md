@@ -18,8 +18,6 @@ Nadie preguntó dónde.
 
 —Y de la Base no es —dijo el de la punta—. Si fuera de la Base, lo conoceríamos.
 
-—Por eso les pregunto a ustedes, que conocieron a todos.
-
 —Lo de Freire se vende, dicen —dijo otro.
 
 —Basualdo —dijo Pedro, al único que no había abierto la boca—. Usted tuvo en la mano el legajo de cada uno que pasó por la Base.
@@ -38,13 +36,13 @@ Saludó y salió. En la vereda el viento venía del mar y traía el olor de la b
 
 —Usted no me preguntó nada.
 
-Volvió a entrar. Por la ventana, Pedro lo vio sentarse en su lugar y agarrar el vaso.
+Basualdo volvió a entrar. Por la ventana, Pedro lo vio sentarse en su lugar.
 
 Informaciones. Así le decían los viejos a la casa, el servicio de inteligencia naval donde Pedro había servido en los noventa, con otro nombre en la puerta.
 
 Podía ir caminando hasta la guardia de la Base, al norte, por la escollera. La guardia podía esperar; el plazo de Los Tilos vencía el 30 de abril. Pedro sacó el teléfono y llamó a la inmobiliaria para cerrar el trato.
 
-El comprador, un desarrollador que tiraba las casas viejas del barrio, bajó la oferta en la escribanía porque Pedro tenía apuro y firmaba con el poder de su padre. El escribano leyó la cláusula de arrepentimiento: si Pedro se echaba atrás, devolvía la seña doblada. Después preguntó si el señor Javier Freire estaba en condiciones. De entender la venta, quería decir.
+A las once, Pedro ya estaba en la escribanía. El comprador, un desarrollador que tiraba las casas viejas del barrio, bajó la oferta porque Pedro tenía apuro y firmaba con el poder de su padre. El escribano leyó la cláusula de arrepentimiento: si Pedro se echaba atrás, devolvía la seña doblada. Después preguntó si el señor Javier Freire estaba en condiciones. De entender la venta, quería decir.
 
 —Sí —dijo Pedro.
 
@@ -62,7 +60,7 @@ Olaciregui entró a la hora justa, de saco gris, con una caja de alfajores atada
 
 —Para tu viejo.
 
-Le dio la mano con las dos, la izquierda encima, y apretó. Pidió té. Pedro pidió café.
+Le dio la mano con las dos y apretó. Pidieron té y café.
 
 —¿Cómo está Javier?
 
@@ -138,7 +136,7 @@ Deshacerlo era devolver la seña doblada, y Olaciregui no había preguntado cuá
 
 —La oferta no vence —dijo Olaciregui—. Guardá ese cuaderno, Pedro.
 
-Levantó la mano para el mozo, pagó con billetes y empujó la caja de alfajores hacia el lado de Pedro.
+Pagó él y empujó la caja de alfajores hacia el lado de Pedro.
 
 —Para Javier, igual.
 
@@ -156,7 +154,7 @@ En el pasillo lo esperaba Rosa, con el cuaderno azul.
 
 —Dijo una cosa. Anoche.
 
-Abrió el cuaderno en la última hoja escrita y se lo dio vuelta.
+Le mostró la última hoja escrita.
 
 —Me agarró de acá —se tocó la muñeca— y lo dijo bien clarito, como cuando pide el agua. Lo anoté enseguida.
 
@@ -190,7 +188,7 @@ Pedro sostuvo la historia que le había contado a su padre.
 
 Su padre dormía en la silla, vuelta hacia la ventana. Tenía la foto del muelle en la falda, boca abajo, con la mano encima. La manta se le había caído, y Pedro volvió a taparle las rodillas. Dejó los alfajores en la mesa de luz y salió.
 
-A media tarde, desde el estacionamiento, llamó al Centro por el papel de Zubiría. La física le cortó cuando él dijo que lo otro no era para el teléfono.
+En el estacionamiento no arrancó. Su padre sabía de la astilla más de lo que podía decir. Pedro necesitaba saber qué era antes de que volviera el hombre de los guantes. El recibo de la lata lo había firmado Zubiría, y Zubiría firmaba también el remito del lote que tenía a su cargo la física de la nota de Malena. A media tarde la llamó al Centro, con ese nombre como entrada; cuando dijo que lo otro no era para el teléfono, ella le cortó.
 
 Sacó de la guantera el mapa de rutas y buscó Bariloche. Ese domingo iba a faltar por primera vez a Los Tilos.
 
@@ -210,9 +208,9 @@ Olaciregui cortó. Pedro le escribió a Malena:
 
 Ella lo dejó en visto.
 
-Salió el miércoles con el puerto todavía a oscuras. Dejó el pañuelo con la astilla en el asiento del acompañante y, antes de arrancar, le pasó el cinturón por encima y lo trabó, como a un pasajero. Durmió en Neuquén, en un hotel de la ruta. A la mañana el auto estaba helado y el pañuelo no. El jueves, desde la salida de la ciudad, tenía en el espejo un sedán blanco que no lo pasaba nunca. Mientras cargaba nafta en Piedra del Águila, Pedro vio que el sedán paraba en el surtidor de enfrente. Al volante iba un hombre solo. Sacó la libreta de tapas negras que llevaba siempre en la campera y anotó la patente donde el otro lo pudiera ver.
+Salió el miércoles con el puerto todavía a oscuras. Dejó el pañuelo con la astilla en el asiento del acompañante y, antes de arrancar, le pasó el cinturón por encima y lo trabó, como a un pasajero. Durmió en Neuquén, en un hotel de la ruta. A la mañana el auto estaba helado y el pañuelo no. El jueves, desde la salida de la ciudad, tenía en el espejo un sedán blanco que no lo pasaba nunca. Mientras cargaba nafta en Piedra del Águila, Pedro vio que el sedán paraba en el surtidor de enfrente. Al volante iba un hombre solo. Sacó su libreta de tapas negras y anotó la patente a la vista del conductor.
 
-Llegó a Bariloche a media tarde, con lluvia, y estacionó frente a la barrera del Centro. El sedán no apareció. Al anochecer, bajo la luz de la garita, vio salir en un auto chico a la mujer de pelo corto cuya foto había buscado en el teléfono. Dejó pasar otro auto y salió detrás.
+Llegó a Bariloche a media tarde, con lluvia, y estacionó frente a la barrera del Centro. Si daba el documento y preguntaba por Etchart, los dos nombres iban a quedar en la garita. La esperó afuera. El sedán no apareció. Al anochecer, bajo la luz de la garita, vio salir en un auto chico a la mujer de pelo corto cuya foto había buscado en el teléfono. Dejó pasar otro auto y salió detrás.
 
 La siguió con ese auto en el medio hasta Melipal. Ella paró frente a una casa de ciprés con porche. Pedro frenó media cuadra más allá. Cuando se prendió una ventana, agarró el pañuelo y bajó.
 
@@ -220,19 +218,17 @@ Golpeó dos veces. La puerta se abrió hasta donde daba la cadena.
 
 —¿Lucía Etchart?
 
-Por la abertura se le veía todavía la campera de la calle.
-
 —Usted me llamó.
 
 —Y usted me cortó.
 
-—Y ahora me siguió. Freire. Como la periodista.
+—Y ahora me siguió. ¿Es pariente de la periodista?
 
 —Es mi hija. No vengo por ella.
 
 —Que no venía por ella, eso me dijo por teléfono. ¿Cuántos más vienen detrás de usted?
 
-La calle estaba vacía hasta la esquina, con la lluvia en los charcos y su auto solo, media cuadra más allá. El sedán blanco se había quedado en Piedra del Águila, o en algún otro lado.
+La calle estaba vacía hasta la esquina. El sedán blanco se había quedado en Piedra del Águila, o en algún otro lado.
 
 —Ninguno que yo haya visto.
 
@@ -262,15 +258,15 @@ Ella no se movió de la puerta. Miraba la astilla.
 
 —En el auto. Primero esto. No se enfría.
 
-—Si es una piedra que viene de una calefacción, en un minuto se lo digo y se va.
+—Si lo que tiene es calor del auto, en un minuto se lo digo y se va.
 
 —Me parece justo.
 
 —Espere acá.
 
-Se metió adentro con la cadena puesta. Pedro oyó un cajón. Ella volvió a la abertura con un termómetro de pistola que todavía tenía pegada en el mango la etiqueta del precio.
+Se metió adentro con la cadena puesta y volvió a la abertura con un termómetro de pistola que todavía tenía pegada en el mango la etiqueta del precio.
 
-—Lo compré ayer, para la estufa de mi madre. Lo estrena usted. —Le apuntó al pañuelo sin apretar el gatillo—. ¿Dónde estuvo esto la última hora?
+—Lo compré ayer, para la estufa de mi madre. Lo estrena usted. ¿Dónde estuvo esto la última hora?
 
 —En el asiento del auto, con la calefacción apagada. Y de la puerta del auto hasta acá, en el pañuelo.
 
@@ -278,11 +274,13 @@ Se metió adentro con la cadena puesta. Pedro oyó un cajón. Ella volvió a la 
 
 —No la toqué.
 
+—Voy a comparar la astilla con la baranda. Si el calor viene del auto, acá debería ir perdiéndolo.
+
 Apuntó a la baranda, a un costado del pañuelo, y apretó.
 
 —Baranda, 6,2 grados.
 
-Sacó la cadena, salió al porche en medias, se agachó junto a la baranda y acercó el termómetro a la astilla, a un palmo y sin tocarla.
+Sacó la cadena, salió al porche en medias, se agachó junto a la baranda y le apuntó a la astilla de cerca, sin tocarla.
 
 —9,7 grados.
 
@@ -290,4 +288,4 @@ Repitió las dos mediciones y obtuvo los mismos números. Desde arriba, Pedro le
 
 —¿Eso es mucho? —dijo Pedro.
 
-—Una piedra no tiene de dónde sacar calor —dijo Lucía, y bajó el termómetro—. Si el calor viniera del auto, tendría que ir perdiéndolo. Y está tres grados y medio más caliente que la baranda.
+—Una piedra no tiene de dónde sacar calor —dijo Lucía, y bajó el termómetro—. Esta está tres grados y medio más caliente que la baranda, y no sé cuánto le dura.
