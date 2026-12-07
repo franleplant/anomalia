@@ -147,7 +147,7 @@ Lo que cree el lector al empezar cap-24: la bitácora la tiene la Custodia, o es
 **Mapa de pistas: el sobre.**
 | pista | capítulo | cómo se esconde | vis. | qué cree el lector |
 |---|---|---|---|---|
-| "Acompañé al C.N. Olaciregui a tomar el té con un anciano en Villa La Angostura. No me dejaron entrar." (1996) | epígrafe de cap-16 (Parte Tres) | nota de servicio entre otras, sobre otra cosa | 2 | Pedro fue chofer del secreto sin saberlo |
+| "Acompañé al C.N. a tomar el té con un anciano en Villa La Angostura. No me dejaron entrar." (1996; sin el apellido desde la vuelta 11 del refinado: el nombre llega en el capítulo, por Pedro) | epígrafe de cap-16 (Parte Tres) | nota de servicio entre otras, sobre otra cosa | 2 | Pedro fue chofer del secreto sin saberlo |
 | "Llevé un sobre cerrado al Centro Atómico Bariloche. Lo entregué en mano a un doctor del Centro. Me ofreció café. No pregunté." (1997) | epígrafe de cap-17 (Parte Tres) | sin el apellido; el capítulo que sigue es en Capilla | 3 | una orden más, una culpa menor |
 | Pedro, al pasar la barrera del Centro: «Yo ya estuve acá» / «De uniforme.» (en página, partida por el inciso: «—Yo ya estuve acá —dijo Pedro—. De uniforme.») | cap-07 (y cap-08, en la Bustillo) | comentario al pasar, en una escena de desconfianza | 1 | — |
 | en el Archivo Especial 45, la ficha "no apto por exceso de escrúpulo" y, en el índice de 1997, "sobre CAB: entregado; constancia en poder del destinatario" | cap-18 | la escena es su propio nombre en la lista; la constancia original la tiene Kreimer (M-10) | 2 | lo probaron en 1996 |
