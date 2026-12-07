@@ -7,3 +7,4 @@ __pycache__/
 audiolibro/
 audiolibro-qwen/
 audiolibro-qwen-v*/
+.venv-tts/
