@@ -84,7 +84,7 @@ La mano de Tomás seguía en el hombro. Cuando ella se movió, tardó en irse. �
 
 Lucía anotó esa hora en la planilla y dejó la manta a mano, en el banco.
 
-Puso el cronómetro en cero y lo largó. Apoyó la palma desnuda en el casco. Estaba liso, sin poro, y parecía mojado sin mojarle la mano.
+Puso el cronómetro en cero y lo largó. Apoyó la palma desnuda en el casco. Estaba liso, sin poro.
 
 —Mi padre, entero —dijo, con la linterna en la mano libre—. Y lo que pasó acá.
 

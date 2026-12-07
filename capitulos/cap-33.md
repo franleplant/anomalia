@@ -50,7 +50,7 @@ Nadia, Gastón, Dekker y Facundo habían llegado a la orilla con las mantas. La 
 
 —¿Y cuánto queda ausente el que suelta? —preguntó Nadia.
 
-—Cuento lo peor que sé. El patrón es el de mayo: un kilo, un minuto, veinticinco minutos de ausencia. Para el casco dormido cuento lo mismo. Diez minutos de mano, unas cuatro horas. Despierto, menos; cuánto, lo dice el primero que vuelva.
+—Cuento lo peor que sé. El patrón es el de mayo: un kilo, un minuto, veinticinco minutos de ausencia. Con la mano en el casco dormido, cuento lo mismo que la astilla. Diez minutos de mano, unas cuatro horas. Despierto, menos; cuánto, lo dice el primero que vuelva.
 
 —Todo ese tiempo mojados hasta la cintura, acostados en la nieve, sin temblar —dijo Nadia, agachada sobre la mochila, y sacó bolsas de suero—. Dijimos que nadie tocaba.
 
@@ -66,19 +66,19 @@ Nadia, Gastón, Dekker y Facundo habían llegado a la orilla con las mantas. La 
 
 —Se quiere que no se mueva. Nada más.
 
-Lucía contó los pasos de agua entre la orilla y la mano de Pedro, y caminó desde la orilla hacia la playa contando en voz baja, como en la cámara. Allá la gotera había seguido cayendo pasados los seis pasos. Se quedó a cinco pasos del casco, donde había una piedra blanca de cuarzo, y la eligió de marca. El radio alrededor del casco abarcaba un pedazo de orilla a cada lado: uno contra la playa del costado y el otro debajo de la ladera, al pie de la franja rayada. En el croquis marcó a los ausentes contra el agua, adentro del radio, y los fogones entre ellos y la piedra.
+Lucía contó los pasos de agua entre la orilla y la mano de Pedro, y caminó desde la orilla hacia la playa contando en voz baja, como en la cámara. Allá la gotera había seguido cayendo pasados los seis pasos. Se quedó a cinco pasos del casco, uno menos por las dudas, donde había una piedra blanca de cuarzo, y la eligió de marca. El radio alrededor del casco abarcaba un pedazo de orilla a cada lado: uno contra la playa del costado y el otro debajo de la ladera, al pie de la franja rayada. En el croquis marcó a los ausentes contra el agua, adentro del radio, y los fogones entre ellos y la piedra.
 
 —Hasta la piedra blanca —dijo—. Los ausentes, acostados contra el agua. Los fuegos y los que vuelvan, de acá para adentro. Facundo: tres fuegos. Abajo de las cargas, fuera del radio, no queda nadie. Los de ese tramo, a la playa del costado.
 
 Cuando los peregrinos de esa punta se levantaron con las velas, los contratados de casco amarillo y los dos del malacate se fueron con ellos por la orilla. Los tres viejos armados siguieron al lado del jefe.
 
-—Si la ladera cae, el que tiene la mano en el casco puede parar las piedras que vea adentro del radio —dijo Lucía, y levantó el lápiz hacia la orilla, donde estaba Olaciregui—. Y las cargas no las vuela nadie mientras él esté parado ahí. La lancha del vecino no se toca: es lo único que llega por agua al teléfono del vecino.
+—Si la ladera cae, el que tiene la mano en el casco puede parar las piedras que vea cerca del casco —dijo Lucía, y levantó el lápiz hacia la orilla, donde estaba Olaciregui—. Y las cargas no las vuela nadie mientras él esté parado ahí. La lancha del vecino no se toca: es lo único que llega por agua al teléfono del vecino.
 
 —Las cargas quedaron solas —dijo la teniente Medina—. El de los guantes está abajo, con el jefe. Subo a la boca con dos de la fila y me quedo arriba.
 
 Salió hacia los tablones con dos peregrinos.
 
-—Los del bosque, que lo miren —le dijo Lucía a Nadia—. Si lo miran, se despierta, y cada turno cobra menos.
+—Los del bosque, que lo miren —le dijo Lucía a Nadia—. Si lo miran, creo que se despierta, y cada turno cobra menos.
 
 —Quedamos en la vela.
 
@@ -120,13 +120,13 @@ Dekker entró al agua con la cara torcida por el frío. Se le cortó el aire y l
 
 Lucía dejó de pedir. Soltó.
 
-Primero se le fue el calor de la palma. El frío de las piernas tardó un poco más, y el crujido de los fuegos fue lo último en irse.
+Se le fue el calor de la palma.
 
-Está sentada en un piso de tablas, con las rodillas contra el pecho, y las rodillas no son las suyas: son dos huesos debajo de una tela gris, y le duelen de otra manera. Nieva sobre un techo bajo de madera, y por una rendija entra un hilo de nieve que nadie barre. A un brazo, una muchacha rapada, con un cartón colgado del cuello, dice nombres en voz baja. Un apellido, un número, un pueblo, en una lengua que Lucía no sabe, y otro apellido. La que mira con estos ojos sí la sabe. Mueve los labios detrás de cada nombre de la muchacha, y Lucía siente en una boca que no es la suya consonantes que no podría pronunciar. A la muchacha le sale vapor con cada nombre, y entre uno y otro no toma aire.
+Está sentada en un piso de tablas, con las rodillas contra el pecho, y las rodillas no son las suyas. Nieva sobre un techo bajo de madera. A un brazo, alguien dice nombres en voz baja, y la boca que Lucía tiene puesta los repite sin sonido.
 
 El techo se va sin que nadie lo apague. Ahora mira desde el agua, más bajo que desde cualquier muelle, y el que mira rema: los brazos tiran solos, a un compás que no es el de ella. En una rompiente de noche, un muchacho con un farol tiene el agua hasta las rodillas y mira hacia el mar. Lleva la luz pegada al cuerpo para que no se la apague el viento, y la cara le queda alumbrada de abajo, flaca, de chico. No se da vuelta hacia el bote. El que rema baja la vista al remo, y el muchacho se termina ahí.
 
-Entre una cosa y otra, algo que no tiene ojos le toma nota a ella, de la palma para adentro, lo que piensa y lo que es, como un instrumento que registra sin aguja. Vuelve el piso de tablas. La muchacha dice otro nombre.
+Vuelve el piso de tablas, y la voz, con otro nombre.
 
 * * *
 

@@ -124,7 +124,7 @@ A principios de septiembre, con el escrito a la jueza todavía sin respuesta, el
 
 El gerente lo dijo del lado de adentro, con un termo y la hoja. —Tu concurso por la plaza queda como estaba, intacto. Y la gerencia retira la presentación que hizo contra vos en mayo. Ya fuiste a la indagatoria, sabés lo que es.
 
-La hoja tenía dos párrafos. El primero desistía del pedido de sesión. El segundo decía que las declaraciones de la firmante a la prensa «obedecieron a un estado de agotamiento y confusión, del que la firmante se encuentra recuperada». En 2003, delante de una comisión interna, Lucía había dicho que los cuadernos de su padre mostraban confusión. Lo había dicho con la blusa planchada.
+La hoja tenía dos párrafos. El primero desistía del pedido de sesión. El segundo decía que las declaraciones de la firmante a la prensa «obedecieron a un estado de agotamiento y confusión, del que la firmante se encuentra recuperada». En 2003, delante de una comisión interna, Lucía había dicho que los cuadernos de su padre mostraban confusión.
 
 —¿Y si no estoy recuperada?
 
@@ -132,15 +132,13 @@ La hoja tenía dos párrafos. El primero desistía del pedido de sesión. El seg
 
 Lucía dejó la credencial sobre el mostrador, al lado del termo, con la foto para arriba. —Ya la tenía —dijo.
 
-Salió de a pie, por el molinete.
-
 * * *
 
 El jueves 10 llegó la resolución, y en el ahumadero Nadia la leyó empezando por el final: «No ha lugar» al pedido de sesión. Estados Unidos había pedido el elemento por la vía del tratado, y la audiencia por ese pedido quedaba fijada para el lunes 21. La jueza había mandado el casco al pabellón viejo del Centro Atómico. Citaba una sola línea:
 
 > Conforme lo consignado por la propia presentante en la planilla acompañada, «fuera de la Anomalía, se duerme».
 
-—Con la coma y todo —dijo Lucía—. Y Bariloche queda adentro. En veinte años, el Centro nunca me citó así. No apelo.
+—Con la coma y todo —dijo Lucía—. Y Bariloche queda adentro. No apelo.
 
 A las seis Malena publicó la nota, con el «no ha lugar» en el título, y en la tele de la cocina, ante el Senado de Estados Unidos, Caroline se sacó el guante derecho para leer una declaración de abogados, sin nombrar a su abuelo. Facundo apagó la tele.
 
@@ -270,9 +268,9 @@ La primera hora volvían tarde y de a muchos. Algunos volvían, miraban otra vez
 
 —Y antes de la cadena, algo que ya mediste —dijo Nadia, agachada del otro lado.
 
-—El kilo de yerba, frenado un minuto. En mayo, con la astilla, ese minuto me costó veinticinco. Con la mano en el casco, la misma quietud cobra la décima parte si está dormido: dos minutos y medio de ausencia, desde que suelto. Es una cuenta de partida. Si despertó, tiene que dar menos. No mide lo que voy a pedir: mide cuánto despertó.
+—El kilo de yerba, frenado un minuto. En mayo, con la astilla, ese minuto me costó veinticinco. Con la mano en el casco dormido, cuento lo mismo que la astilla, como en el lago. Despierto, menos. No mide lo que voy a pedir: mide cuánto despertó.
 
-—Si pasa de dos y medio, volvemos el sábado que viene.
+—Yo pongo el techo: dos y medio —dijo Nadia—. Si pasa, volvemos el sábado que viene.
 
 Una señora de las que se habían ido dos veces se acercó con la manta apretada y le dijo que se quería ir, que tenía nietos. Lucía le señaló la puerta. —Está abierta —dijo.
 
@@ -300,7 +298,7 @@ La mujer del poncho fue la primera en sentarse de espaldas al casco.
 
 Las colchonetas formaron cuatro filas que salían de un punto junto al casco. La gente se sentó de a uno, mano con mano, sin guantes, de espaldas al centro para no mirarlo; Ismael encabezó una fila y Dekker otra. Nadia colgó el suero de una viga, y los voluntarios esperaron con las mantas plateadas abiertas, para acostarlos de costado en cuanto se fueran. Malena filmaba desde la pared.
 
-Susana entró del brazo de un voluntario y se sentó en la colchoneta de la izquierda del casco, a la cabeza de la primera fila. Las cuatro filas se unieron por las puntas en una sola cadena. A Susana le quedó una mano libre, y la estiró.
+Susana entró del brazo de un voluntario y se sentó en la colchoneta de la izquierda del casco, a la cabeza de la primera fila. Las cuatro filas se unieron por las puntas, de cola a cola y de cabeza a cabeza, en una sola cadena. A Susana le quedó una mano libre, y la estiró.
 
 —Cronometrá vos —dijo Lucía, y le dio el cronómetro de su padre a Gastón.
 
@@ -330,7 +328,7 @@ A Rachela no le sigue ningún pueblo. Queda un hueco del largo de un pueblo. Cua
 
 Entre dos nombres, la muchacha gira la cabeza hacia la de al lado, otra rapada con otro número, y le dice en voz baja, para ella sola: «Es schreibt mit». Vuelve a los nombres. Lucía entiende a quién se los dice: a lo que tiene debajo de la palma. La muchacha sabe que eso anota, y le da los nombres para que los guarde.
 
-Los pueblos cambian de lengua a mitad de una frase. Para la muchacha pasa un nombre. La cadena se sigue aflojando de a una mano, sin que Lucía sepa cuál, hasta que la presión de la izquierda se va. Ya no hay manos.
+Los pueblos cambian de lengua a mitad de una frase. La cadena se sigue aflojando de a una mano, sin que Lucía sepa cuál, hasta que la presión de la izquierda se va. Ya no hay manos.
 
 Hay una galería de madera, alta, con las tablas grises de sal. La ve desde abajo, desde la altura de un chico, con la baranda a la altura de los ojos. Contra la baranda, de espaldas, hay una mujer a contraluz. Tiene las manos en la madera y canta bajo, en una lengua de golpes y de aire. Más allá, la niebla está tan baja sobre la bahía que no se ve dónde termina el agua. Detrás de ella, en la niebla, hay una isla de piedra.
 

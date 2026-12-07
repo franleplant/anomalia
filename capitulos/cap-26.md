@@ -128,7 +128,7 @@ Lucía tenía ese hilo blanco en una hoja que nunca había fotografiado.
 
 La entrada siguiente tenía entre comillas la orden del pasajero. —*Nicht ansehen* —dijo Dekker—. En el protocolo es una norma de Pfister. —Buscó la tira y leyó en castellano—: «El objeto no se mira. Sin fundamento experimental; norma de seguridad». —Volvió al cuaderno—. Debajo, el navegante agrega algo sobre el pasajero. Lo dijo un marinero, Brandt. Que el viejo quiere llevárselo lejos, donde nadie lo mire, porque cree que sin ojos encima se duerme.
 
-—En Silesia no tenía base —dijo Lucía—. Frente a Brasil, sí. Mirarlo cobraba. El marinero R. no lo tocó y perdió once minutos.
+—En Silesia, fuera de la Anomalía, no tenía fundamento —dijo Lucía—. Frente a Brasil, sí. Mirarlo cobraba. El marinero R. no lo tocó y perdió once minutos.
 
 —En Silesia daba poco —dijo Dekker—. Contactos de horas para que se parara un péndulo, nunca dos veces igual. Las operadoras duraban poco. Pfister anota cuándo las cambia, no por qué.
 

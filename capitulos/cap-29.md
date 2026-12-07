@@ -14,7 +14,7 @@ Volvió por los tobillos, que tenía helados. El cronómetro marcaba diecisiete 
 
 Primero dudó del cronómetro. La repetición la dejó para la tarde.
 
-Si la astilla cobraba menos con el uso, la cuenta de la galería se apoyaba en algo que nadie había medido. El renglón decía «2 h / 5 h. ¿÷10? ¿menos despierto?». Dos horas era lo que había previsto para el casco: lo de Capilla, más caro en el Brazo porque allá la Anomalía era menos profunda, y dividido por diez porque lo creía tan despierto como la piedra del Umbral. Cinco, lo que tardó de verdad en volver. Si cada pieza se despertaba con su propio uso, el casco y la piedra no tenían por qué estar igual de despiertos. Tachó el diez, que no lo había medido nadie, y no puso otro número. A la columna del «¿Más?» le puso título: «Cuánto aguanta una mano».
+Si la astilla cobraba menos con el uso, la cuenta de la galería se apoyaba en algo que nadie había medido. El renglón decía «2 h / 5 h. ¿÷10? ¿menos despierto?». El diez lo había sacado de la piedra del Umbral, que tocaban cada semana. Si cada pieza se despertaba con su propio uso, el casco y la piedra no tenían por qué estar igual de despiertos. Tachó el diez, que no lo había medido nadie, y no puso otro número. A la columna del «¿Más?» le puso título: «Cuánto aguanta una mano».
 
 De la carpeta gris sacó el sobre de S-114, la roca con la inclusión de iridio. La letra de su padre estaba ahí, a lápiz: «11/97. Ir: 0,62? no cierra. R. E.». Lo más probable era que él hubiera medido la inclusión con la roca pegada; ella la había medido sola. Debajo escribió: «7/26. 0,62: inclusión + roca de alrededor. Inclusión sola: 0,731. Cierra. L. E.».
 
