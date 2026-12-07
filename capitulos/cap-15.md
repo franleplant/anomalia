@@ -2,7 +2,7 @@
 
 —Vos, pelá.
 
-Facundo le puso delante un cuchillo de mango de madera y una bolsa de papas abierta, y volvió a la mesada sin decirle hola. Lucía había vuelto de la costa el miércoles a la tarde y, en vez de subir a Melipal, donde suponía que la buscarían primero, había seguido hasta el ahumadero de Colonia Suiza. El auto de Pedro, con el costado raspado, estaba en el galpón, y alguien había corrido el portón detrás. Se sentó a la mesa larga.
+Facundo le puso delante un cuchillo de mango de madera y una bolsa de papas abierta, y volvió a la mesada sin decirle hola. Lucía había vuelto de la costa el miércoles 3 de junio, a la tarde y, en vez de subir a Melipal, donde suponía que la buscarían primero, había seguido hasta el ahumadero de Colonia Suiza. El auto de Pedro, con el costado raspado, estaba en el galpón, y alguien había corrido el portón detrás. Se sentó a la mesa larga.
 
 La primera cáscara le salió de medio centímetro. Facundo la levantó de la mesa, la miró contra la ventana y la tiró al balde.
 

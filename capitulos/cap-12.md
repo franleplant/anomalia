@@ -70,7 +70,7 @@ La astilla aquietaba lo que se movía. Lucía quería saber si también aquietab
 
 Puso la astilla al lado del disco, sobre el pañuelo abierto. El teléfono filmaba desde la tapa de la valija.
 
-Lucía apoyó la palma desnuda sobre la astilla y pidió que se parara lo que salía del disco, eso solo. La piedra tenía en la mano la humedad de una pizarra que no moja. El traqueteo se cortó de un golpe, sin bajar, y quedó el zumbido de la heladera. Lucía buscó con el oído el clic del fondo, el que la sonda daba sola contra el aire de la cocina, y contó: uno, dos, tres. Hasta el tres, la heladera sola. El clic del fondo tampoco volvió, y la aguja estaba en cero, quieta contra el tope. Quiso pensar qué quería decir eso y no llegó a la palabra.
+Lucía apoyó la palma desnuda sobre la astilla y pidió que se parara lo que salía del disco, eso solo. El traqueteo se cortó de un golpe, sin bajar, y quedó el zumbido de la heladera. Lucía buscó con el oído el clic del fondo, el que la sonda daba sola contra el aire de la cocina, y contó: uno, dos, tres. Hasta el tres, la heladera sola. El clic del fondo tampoco volvió, y la aguja estaba en cero, quieta contra el tope. Quiso pensar qué quería decir eso y no llegó a la palabra.
 
 El traqueteo sonaba otra vez en la mesa. El sol se había corrido hasta el borde del mantel, y Lucía tenía la campera de Pedro sobre los hombros. Según el video, había estado once minutos ausente.
 

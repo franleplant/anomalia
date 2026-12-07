@@ -94,11 +94,11 @@ Se miraron.
 
 Él tenía la boca abierta. A Lucía le dolía la muñeca y le temblaban las rodillas. Por encima del capó, el reloj de la entrada daba 19.44 en números rojos cuando los dedos se le abrieron adentro del bolsillo y soltaron la astilla.
 
-El ruido de la avenida se fue primero, como un motor que se aleja. La luz de la playa tardó un poco más. Lo último que quedó de este lado fue la mano de él en la muñeca, cerrada y caliente.
+De este lado le quedó solo la mano de él en la muñeca, cerrada y caliente.
 
 Hace frío de cemento. Lo sabe por las rodillas, que no son las suyas: son flacas, están en el piso y no tienen nada debajo. Mira desde abajo, desde la altura de alguien arrodillado, y en los muslos tiene apoyadas unas manos con los nudillos partidos. Arriba hay una ventana alta, con nieve sucia contra el vidrio.
 
-A dos pasos, una muchacha rapada, con una camisa gris, dice un nombre y después un número. Lucía la vio mover los labios la noche del tres, en el laboratorio, sin oírla. Ahora la oye. La voz es baja y no se apura, y entre nombre y nombre toma aire por la nariz. Lucía cuenta: cuatro nombres, cuatro números.
+A dos pasos, una muchacha rapada, con una camisa gris, dice un nombre y después un número. La noche del tres, en el laboratorio, la había oído de lejos y de perfil. Ahora la tiene de frente. La voz es baja y no se apura, y entre nombre y nombre toma aire por la nariz. Lucía cuenta: cuatro nombres, cuatro números.
 
 La muchacha no baja la vista. Mira de frente al dueño de estas rodillas. En ese cuarto todo está frío, y lo único caliente es una mano que viene de afuera, cerrada en la muñeca de Lucía, y que no aparece en nada de lo que ve. El que mira baja los ojos al cemento, y la muchacha se termina ahí, a mitad de un nombre.
 

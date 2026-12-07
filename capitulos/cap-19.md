@@ -76,7 +76,7 @@ Ismael dio la fórmula. Pidió permiso para subir, en plural y despacio, y la ro
 
 —Subimos —dijo Ismael.
 
-Sintió que Julián le apretaba la muñeca, y volcó la palma sobre la cajita. Con la piedra todavía en el aire, Nadia apretó el botón, y Lucía sintió el clic en la mano izquierda, debajo de los dedos de Nadia. Esos dedos fueron lo primero que se borró: el cronómetro le quedó en la mano sin nadie alrededor. La presión de Julián en la muñeca duró un poco más, y cuando se fue, se llevó la muñeca.
+Sintió que Julián le apretaba la muñeca, y volcó la palma sobre la cajita. Con la piedra todavía en el aire, Nadia apretó el botón, y Lucía sintió el clic en la mano izquierda, debajo de los dedos de Nadia. Cuando la presión de Julián en la muñeca se fue, se llevó la muñeca.
 
 La mano que tiene ahora es más corta que la suya, de dedos duros, con cal en las uñas y en las rayas de los nudillos. Entra en un cajón de piedras al lado de una estufa, y se cierra sobre la más caliente mientras alguien le grita en cordobés desde un andamio. Con la piedra todavía en la mano, los ojos de él pasan por el fondo del galpón, por otro cajón abierto, y adentro hay algo curvo, gris, mate, del largo de un hombre acostado. Lucía tira para volver a ese cajón, y los ojos no vuelven: él ya está mirando el patio.
 

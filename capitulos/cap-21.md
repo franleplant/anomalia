@@ -1,6 +1,10 @@
 # La boca de agua
 
-Veintisiete mañanas subió la huella a oscuras para ver pasar el colectivo de Chile. Era el primero del día y tomaba la curva de arriba antes de que aclarara. Tomás llevaba la cuenta en las piernas, que cada semana le pedían un descanso más en la subida. Un jueves, el colectivo frenó. El mismo chofer que se había llevado la carta abrió la ventanilla y le alcanzó una hoja cuadriculada, doblada al medio, que decía «Voy. Sola. L. E.» en letra de imprenta. Nadie se bajó en la huella.
+Veintisiete mañanas subió la huella a oscuras para ver pasar el colectivo de Chile. Era el primero del día y tomaba la curva de arriba antes de que aclarara. Tomás llevaba la cuenta en las piernas, que cada semana le pedían un descanso más en la subida. Un jueves, el colectivo frenó. El mismo chofer que se había llevado la carta abrió la ventanilla y le alcanzó una hoja cuadriculada, doblada al medio, que decía «Voy. Sola. L. E.» en letra de imprenta.
+
+—Me la dio una señora en la terminal de Bariloche —dijo el chofer.
+
+Nadie se bajó en la huella.
 
 El lunes siguiente volvió de la curva con las manos heladas y la cocina todavía a oscuras. Puso la pava, prendió la radio de Bariloche y corrió la silla para quedar de espaldas a la ventana, como se sentaba cuando venía el visitante. Del otro lado del Brazo, en la parte de abajo de la ladera, había desde hacía unos días un generador, unos hombres de casco y un cartel blanco que desde la cocina no se leía. El vecino decía que el cartel decía «estudio geotécnico». Su padre, en 1952, había llamado «un cateo» a la excavación de esa misma ladera.
 

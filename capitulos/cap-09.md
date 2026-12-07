@@ -2,7 +2,7 @@
 
 El sábado a la mañana, en la mesa de la cabaña, Lucía tenía el pañuelo abierto delante.
 
-—Primero sin pedirle nada —dijo—. Si cobra por tocarla, cobra poco. Usted, en mi cocina, se fue un minuto.
+—Primero sin pedirle nada —dijo—. Si cobra por tocarla, cobra poco.
 
 Apoyó la palma desnuda sobre la astilla y la retiró. Pedro tenía el cronómetro. Lucía se quedó con los ojos fijos y la respiración corta. Volvió al cabo de un par de minutos. Después se puso los guantes de nitrilo y la tocó, y siguió ahí, mirándolo. Con la pinza, lo mismo.
 
@@ -16,7 +16,7 @@ Lucía había descolgado el plomo de la viga.
 
 Antes del almuerzo le explicó la prueba: le iba a pedir al paquete que se parara en la mitad de un viaje, y lo iba a sostener lo que aguantara. Pedro tenía que medir dos cosas, cuánto quedaba quieto y cuánto tardaba ella en volver. Lo que iba a salir no lo sabía nadie.
 
-Soltó el paquete, le apoyó la palma con la astilla y el paquete se clavó en el aire. Pedro largó el cronómetro. Había pasado un minuto y medio largo cuando el pulgar, de tanto apretar el borde, se le fue sobre el botón. El clic sonó fuerte en la cabaña. Lucía dio un respingo, los dedos se le despegaron del papel, y se fue. Pedro puso el cronómetro en cero y midió la ausencia.
+Soltó el paquete, le apoyó encima la palma, con la astilla entre la mano y el paquete, y el paquete se clavó en el aire. Pedro largó el cronómetro. Había pasado un minuto y medio largo cuando el pulgar, de tanto apretar el borde, se le fue sobre el botón. El clic sonó fuerte en la cabaña. Lucía dio un respingo, los dedos se le despegaron del papel, y se fue. Pedro puso el cronómetro en cero y midió la ausencia.
 
 Volvió a los cuarenta y un minutos, y lo primero que miró fue el paquete, que colgaba derecho. Anotó en la planilla 1 min 38 s de quietud y 41 min de ausencia.
 
@@ -102,7 +102,7 @@ Pedro desató el pañuelo y lo dejó abierto en el medio de la mesa.
 
 Lucía anotó la hora y el pedido tal como él lo dijo, y se sentó enfrente.
 
-Pedro apoyó la palma sobre la astilla. Estaba más tibia que la madera de la mesa, lisa, sin un poro donde agarrarse. Pensó en su padre a los dieciocho, en un muchacho que él no había conocido, y levantó la mano. El ruido de la estufa se le fue primero; la cara de Lucía, enfrente, tardó un poco más.
+Pedro apoyó la palma sobre la astilla. Estaba más tibia que la madera de la mesa, lisa, sin un poro donde agarrarse. Pensó en su padre a los dieciocho, en un muchacho que él no había conocido, y levantó la mano. La cara de Lucía, enfrente, se le borró.
 
 Es de noche todavía y el agua de la dársena está negra, con olor a gasoil. Un motor chico se ahoga y agarra en un bote atracado de costado. Alguien larga un cabo antes de tiempo y una voz de viejo dice *carallo*, sin enojo, mientras lo recoge. Es la voz de su abuelo, que Pedro conoció ya cascada, en la casa del Puerto. Sopla del mar: lo sabe por el frío en una mejilla que no es la suya. Unas manos jóvenes se cierran en cueva delante de los ojos; adentro raspa un fósforo, que prende al segundo intento, y la llama les alumbra los nudillos. Pedro conoce esas manos con manchas y con venas, sobre una frazada de Los Tilos. Estas son lisas y se mueven solas, y él va adentro.
 
