@@ -1,1 +1,2 @@
 - cap-31 (vuelta 10): Medina llama «contraalmirante» a Olaciregui; el glosario da cap-34 como primera aparición del grado: actualizar a cap-31.
+- cap-16 (vuelta 11): epígrafe «Acompañé al C.N. Olaciregui a tomar el té…» → «Acompañé al C.N. a tomar el té con un anciano en Villa La Angostura. No me dejaron entrar.»; ancla de P-017 reemplazada en `ledger.md` (y la copia en `epigrafes/parte-3-pistas.md`); no estaba copiado en `capitulos/cap-16.md` ni en `cap-16-v28.md`; falta recompilar `manuscrito/anomalia.md`.

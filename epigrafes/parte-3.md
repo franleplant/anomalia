@@ -1,6 +1,6 @@
 ## cap-16
 
-> 5.5.96. Acompañé al C.N. Olaciregui a tomar el té con un anciano en Villa La Angostura. No me dejaron entrar.
+> 5.5.96. Acompañé al C.N. a tomar el té con un anciano en Villa La Angostura. No me dejaron entrar.
 >
 > El C.N. entró con un paquete de confitería y salió con otro, envuelto en papel de diario. Lo abrió en la ruta, de noche.
 >
