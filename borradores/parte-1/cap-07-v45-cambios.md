@@ -17,3 +17,21 @@ Modo 2 sobre la copia del canónico (consigna `informes/refinado/consigna-escrit
 - E05 (la experiencia vista por Pedro) no crece: el plan la da por buena (~600).
 - El gendarme y su padre en Madryn quedan: la crítica pide conservarlos.
 - Extensión: +36 palabras netas, todas de orientación (dentro de los 15 a 40 del plan §4).
+
+## Arreglos de verificación (vuelta 10)
+
+Informe: `informes/refinado/verifica2-cap-07.md` (BLOQUEANTES 2, AJUSTA 9). Atendidos todos.
+
+1. BLOQUEANTE · «Lucía le devolvió la campera y la astilla envuelta en el pañuelo.» → «Lucía escribió en el margen, debajo de «tibia»: «Ana Levín, Breslau». Le devolvió a Pedro la campera y la astilla envuelta en el pañuelo.» (el margen que Lucía reconoce en cap-26).
+2. BLOQUEANTE · «La barrera los dejaba medir, pero la caja de S-114 tenía una faja, y Lucía no quería que la ronda la encontrara cortándola.» → réplica de Lucía: «—La muestra está fajada —le dijo Lucía—. No quiero que la ronda me encuentre cortando la faja. Esperamos a que pase.» (Pedro ya no sabe de la faja por narración; sale el «la barrera los dejaba medir»).
+3. AJUSTA · «el hotel donde paraba en Bariloche hasta la medición de esa noche» → «el hotel donde paraba en Bariloche»; la medición pasa a la cita: «—Esta noche medimos. A las siete, en la esquina del hotel».
+4. AJUSTA · «Pedro la cotejó con la libreta de tapas negras, donde la había anotado en Piedra del Águila. Era la misma patente.» → «Pedro cotejó el número de chapa del sedán con el que había anotado en Piedra del Águila, en la libreta de tapas negras. Era la misma patente.» (ancla de P-002 intacta).
+5. AJUSTA · «Pedro se sirvió café en la tapa del termo, y el café tembló con la bomba.» → «…en la tapa del termo y la dejó sobre la mesa. El café tembló con la bomba.»
+6. AJUSTA · «La fotografió y le leyó…» → «Fotografió la faja y le leyó…»
+7. AJUSTA · «Si la astilla daba la misma proporción de iridio, las dos eran de la misma materia.» → réplica de Lucía antes de la corrida: «—El iridio tiene dos isótopos —dijo—. Voy a comparar la proporción entre los dos en cada pieza. Si da la misma, son de la misma materia.»
+8. AJUSTA · «Usted tardó un minuto en contestarme, en Melipal. Si cobra lo mismo, en un minuto vuelvo.» → «Usted tardó un minuto y seis segundos en contestarme, en Melipal. Si cobra lo mismo, vuelvo en más o menos un minuto.»
+9. AJUSTA · «El gendarme se paró y dio un paso hacia ella» → «El gendarme dejó la tapa en la mesa, se paró y dio un paso hacia ella»
+10. AJUSTA · «Sacó el cronómetro, lo comparó con la hora del margen, la de antes de apoyar la palma, y dijo:» → «Leyó la hora en el cronómetro, contó desde la del margen, que era la de cuando había soltado la astilla, y dijo:»
+11. AJUSTA · «…la punta de un termómetro y anotó dos números, el de la lámina y el de la sala. Daban lo mismo.» → «…la punta de un termómetro: estaba a la temperatura de la sala.» La réplica siguiente («En el 53 esta piedra se llamaba H-9 y estaba tibia. Ahora no.») es ancla del ledger y queda palabra por palabra; la tibieza de H-9 sigue como dato de 1953.
+
+`siembras-version cap-07 45`: sin pérdidas (tras restituir «Era la misma patente.»).

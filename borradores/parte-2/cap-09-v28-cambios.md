@@ -15,3 +15,21 @@ Fuentes: `informes/refinado/consigna-escritor-v10.md`, `informes/refinado/plan-v
 9. **Los minutos de abril (plan §1.3; crítica, GRAVE).** Los dos renglones citados → una oración; sale «Pedido sin decir» (inferencia) y el termómetro (Pedro no lo sabe, ficha beat 8).
 10. **Ida a Melipal (crítica, MENOR).** Motivo en media oración: si la cabaña iba para largo, necesitaba ropa.
 11. **Cierre (plan §1.3, MÍNIMA).** El renglón con barras → una oración con la hora y «leída».
+
+## Arreglos de verificación (vuelta 10)
+
+Informe: `informes/refinado/verifica2-cap-09.md` (BLOQUEANTES 3, AJUSTA 8). Atendidos todos.
+
+1. AJUSTA · «—Primero sin pedirle nada —dijo Lucía, con el pañuelo abierto delante—.» → «El sábado a la mañana, en la mesa de la cabaña, Lucía tenía el pañuelo abierto delante. / —Primero sin pedirle nada —dijo—.»
+2. BLOQUEANTE · «Apoyó la palma desnuda sobre la astilla.» → «Apoyó la palma desnuda sobre la astilla y la retiró.»
+3. AJUSTA · «A ella se le fijaron los ojos y la respiración se le hizo corta, por la nariz, y volvió antes de que él se pusiera nervioso: un par de minutos.» → «Lucía se quedó con los ojos fijos y la respiración corta. Volvió al cabo de un par de minutos.»
+4. AJUSTA · «Mientras ella repetía lo de los guantes, Pedro salió a buscar leña» → «Pedro salió a buscar leña»
+5. AJUSTA · «Pedro volvió a largar el cronómetro.» → «Pedro puso el cronómetro en cero y midió la ausencia.»
+6. BLOQUEANTE · tras «…el paquete, que colgaba derecho.» se agrega «Anotó en la planilla 1 min 38 s de quietud y 41 min de ausencia.»
+7. AJUSTA · «Si salgo cuarenta,» → «Si vuelvo a los cuarenta minutos,»
+8. BLOQUEANTE · «Pedro contaba y lo miraba, y tuvo que volver a la cuenta dos números atrás.» → «Pedro contaba sin sacarle los ojos de encima.» (el «Sesenta.» queda).
+9. AJUSTA · «Lo anotó, con las palabras de él, y se sentó enfrente.» → «Lucía anotó la hora y el pedido tal como él lo dijo, y se sentó enfrente.»
+10. AJUSTA · «Quiso pararse y las piernas no le contestaron» → «En la cabaña, Pedro quiso pararse y las piernas no le contestaron»
+11. AJUSTA · «y debajo el que ella le había medido en Melipal.» → «y debajo el minuto y seis segundos que ella había medido en Melipal.»
+
+`siembras-version cap-09 28`: sin pérdidas.

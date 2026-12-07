@@ -56,7 +56,7 @@ La gata tenía la boca mojada de leche y siguió en la mesa.
 
 —¡Salí, te digo!
 
-Le pegó a la mesa con la palma. La taza del visitante se volcó, rodó media vuelta sobre el mantel y quedó en el borde, con el asa para afuera. El té le llegó a las masas.
+Le pegó a la mesa con la palma. La taza del visitante se volcó y rodó hasta el borde de la mesa. El té le llegó a las masas.
 
 —¡Esa no es tuya!
 
@@ -82,11 +82,11 @@ La luz se fue de la mesa y después de la ladera. Tomás no levantó nada. Tapó
 
 * * *
 
-La radio de Bariloche daba la hora con unos pitidos cortos y uno largo. Tomás los esperó de pie, con el reloj de la cocina en la mano. Cuando sonó el largo, lo miró. Estaba doce minutos atrás.
+Ya de noche, Tomás prendió la radio de Bariloche, que daba la hora con unos pitidos cortos y uno largo. Quería saber cuántos minutos separaban la hora de la radio de la que había puesto a ojo. Esperó los pitidos de pie, con el reloj de la cocina en la mano. Cuando sonó el largo, lo miró. Estaba doce minutos atrás.
 
-Tomás hizo la cuenta, con la aguja que había corrido a ojo. Doce minutos era lo que la tarde le había sacado en la ventana. Él no los tenía en ninguna parte del cuerpo. Lo puso en hora y lo colgó.
+Doce minutos era lo que la tarde le había sacado en la ventana. No los tenía en ninguna parte. Lo puso en hora y lo colgó.
 
-El del comedor había sido de su padre, con péndulo y una puertita de vidrio que se abría con una llave chica. Estaba en hora. Abrió la puertita y apoyó la yema del dedo en la aguja larga, y no la movió.
+El reloj de péndulo del comedor había sido de su padre. Marcaba la hora que acababa de dar la radio. Abrió la puertita de vidrio y apoyó la yema del dedo en la aguja larga, y no la movió.
 
 Creía que esos atrasos eran cosa de la muerte, que a los viejos del pueblo les llegaba por cuotas. Capaz que también llevaba la cuenta de los ratos en blanco, uno un martes y otro un domingo, como la libreta del almacén donde su padre fiaba la yerba.
 
@@ -114,12 +114,10 @@ Se sentó de espaldas a la ventana, entre las dos tazas frías, con papel de car
 
 La primera hoja empezó por su padre, y en el segundo renglón ya estaba en la lancha. La segunda empezó con «Señora» y no pasó de ahí, porque no sabía cómo se llamaba la física de la tele ni cómo se le escribía a una física. Las dos fueron a la estufa.
 
-Pensó en el cajón que habían sacado de la isla Huemul. En la tercera puso arriba la fecha, con la letra inclinada de la escuela del pueblo. Abajo escribió:
+Pensó en el cajón que habían sacado de la isla Huemul. La tercera la fechó, y abajo escribió:
 
 > Sé dónde está lo que usted busca.
 >
 > P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.
 
-La dejó sin firmar. Mandarla era otra cosa: había que bajar a El Cruce con un sobre en la mano, y ahí se iba a saber enseguida que le escribía a la física. Cuando se secó la tinta, la dobló en tres y se la llevó al dormitorio.
-
-En el cajón de arriba de la cómoda, al fondo, entre los pañuelos, estaba el reloj de bolsillo de su padre, el de tapa de níquel. Puso la carta debajo y cerró el cajón.
+La dejó sin firmar. Mandarla era otra cosa: había que bajar a El Cruce con un sobre en la mano, y ahí se iba a saber enseguida que le escribía a la física. Cuando se secó la tinta, la dobló en tres y se la llevó al dormitorio. En el cajón de los pañuelos estaba el reloj de bolsillo de su padre, el de tapa de níquel. Puso la carta debajo y cerró el cajón.

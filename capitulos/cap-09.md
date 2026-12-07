@@ -1,36 +1,44 @@
 # En un parte no se redondea
 
-El sábado, después de la prueba con el plomo, Pedro salió a buscar leña y encontró en la huella las marcas de otro auto. Las cubiertas pisaban las de él en la nieve vieja, a la sombra de los coihues. El auto había llegado hasta la tranquera, había frenado y había girado en tres tiempos, como se gira una lancha en una dársena chica, para salir de punta. Nadie había bajado: alrededor de las cubiertas la nieve estaba lisa. Por la ventana de la cocina se veía a Lucía con los guantes puestos, inclinada sobre la mesa. Pedro borró las marcas con la suela hasta la curva, cargó los troncos y entró.
+El sábado a la mañana, en la mesa de la cabaña, Lucía tenía el pañuelo abierto delante.
 
-Antes del almuerzo Lucía tocó la astilla con la mano desnuda, sin pedir nada, y eso solo le costó un par de minutos con los ojos abiertos. Ni con guantes ni con la pinza pasaba nada. Descartó el plomo: tachó su renglón sin borrarlo y colgó de la viga el paquete de yerba de la alacena, todavía cerrado.
+—Primero sin pedirle nada —dijo—. Si cobra por tocarla, cobra poco. Usted, en mi cocina, se fue un minuto.
 
-—Un kilo que pesó una fábrica —dijo—. Eso lo repite cualquiera.
+Apoyó la palma desnuda sobre la astilla y la retiró. Pedro tenía el cronómetro. Lucía se quedó con los ojos fijos y la respiración corta. Volvió al cabo de un par de minutos. Después se puso los guantes de nitrilo y la tocó, y siguió ahí, mirándolo. Con la pinza, lo mismo.
 
-En la primera prueba con la yerba, Pedro tuvo el cronómetro y lo largó cuando el paquete se quedó quieto. Pasado más de un minuto y medio, lo paró sin pensarlo. El clic sobresaltó a Lucía y los dedos se le despegaron del paquete. Ella se fue, volvió y escribió:
+—La piel paga algo aunque no pida nada —dijo—. El guante la aísla.
 
-> 9/5 | 11.20 | cabaña, viga central | yerba 1 kg, cerrada | que se pare | 1 min 38 s | 41 min | tic del cronómetro | Sin tope. Cronometró P. F.
+Pedro salió a buscar leña y encontró en la huella las marcas de otro auto. Las cubiertas pisaban las de él en la nieve vieja, a la sombra de los coihues. El auto había llegado hasta la tranquera, había frenado y había girado en tres tiempos, como se gira una lancha en una dársena chica, para salir de punta. Nadie había bajado: alrededor de las cubiertas la nieve estaba lisa. Por la ventana de la cocina se veía a Lucía inclinada sobre la mesa. Pedro borró las marcas con la suela hasta la curva, cargó los troncos y entró.
 
-Pedro tenía el cronómetro todavía en la palma, y el tic le seguía corriendo contra los dedos.
+Lucía había descolgado el plomo de la viga.
 
-—A la tarde le pongo tope —dijo.
+—Ese plomo lo pesé en la balanza de la cocina —dijo—. Nadie más tiene esa balanza. —Colgó en su lugar el paquete de yerba de la alacena, todavía cerrado—. Un kilo que pesó una fábrica. Eso lo repite cualquiera.
+
+Antes del almuerzo le explicó la prueba: le iba a pedir al paquete que se parara en la mitad de un viaje, y lo iba a sostener lo que aguantara. Pedro tenía que medir dos cosas, cuánto quedaba quieto y cuánto tardaba ella en volver. Lo que iba a salir no lo sabía nadie.
+
+Soltó el paquete, le apoyó la palma con la astilla y el paquete se clavó en el aire. Pedro largó el cronómetro. Había pasado un minuto y medio largo cuando el pulgar, de tanto apretar el borde, se le fue sobre el botón. El clic sonó fuerte en la cabaña. Lucía dio un respingo, los dedos se le despegaron del papel, y se fue. Pedro puso el cronómetro en cero y midió la ausencia.
+
+Volvió a los cuarenta y un minutos, y lo primero que miró fue el paquete, que colgaba derecho. Anotó en la planilla 1 min 38 s de quietud y 41 min de ausencia.
+
+—Un susto me corta —dijo.
+
+—A la tarde le pongo tope.
 
 —A la tarde quiero saber cuánto aguanto. Si le pongo un tope, mido el tope.
 
 —Si nada corta la prueba, no sé cuándo vuelve.
 
-—Para eso está la columna de la ausencia.
+—Usted se sienta enfrente y me mira. Ya lo hizo una vez.
 
-—La columna no la va a ir a buscar. Esta mañana se terminó porque apreté yo. La otra vez estuve al lado de la puerta sin saber si llamar a alguien.
+—Y no supe qué hacer. Esta mañana se terminó porque apreté yo, sin querer. La otra vez estuve al lado de la puerta sin saber si llamar a alguien.
 
-Lucía le sacó punta al lápiz con el cuchillo del pan.
+—Un minuto, entonces —dijo Lucía—. Lo cuenta usted, en voz baja, y cuando levanto la mano arranca el cronómetro. Por un minuto y medio largo me fui cuarenta y uno. Si cobra parejo, por uno tengo que irme unos veinticinco. Si vuelvo a los cuarenta minutos, no cobra parejo y empiezo de nuevo.
 
-—Un minuto —dijo—. Lo cuenta usted, de cabeza y en voz baja. Cuando levanto la mano, usted arranca el cronómetro.
-
-Cuando el sol se fue detrás del cerro, Lucía soltó el paquete desde la marca del poste. En la segunda bajada le apoyó la palma desnuda encima, con la astilla entre la piel y el papel, y la mano acompañó al paquete.
+A la tarde soltó el paquete y, en la segunda bajada, le apoyó la palma con la astilla entre la piel y el papel. La mano acompañó al paquete.
 
 —Ahora.
 
-Pedro empezó a contar por lo bajo. El paquete se clavó en el aire antes de terminar el viaje, con el nailon tenso en diagonal. El nailon no temblaba.
+Pedro empezó a contar por lo bajo. El paquete se clavó en el aire antes de terminar el viaje, con el nailon tenso en diagonal. El nailon no temblaba, y el kilo colgaba torcido hacia la ventana, como si alguien lo tuviera agarrado del otro lado. Pedro contaba sin sacarle los ojos de encima.
 
 —Sesenta.
 
@@ -50,7 +58,7 @@ Pedro le mostró la esfera.
 
 —Entonces van con usted. En un parte no se redondea.
 
-Pedro agarró el lápiz y escribió «25 min 40 s» en la columna de la ausencia, en letra de imprenta, apretando. Se lo dejó cerca. Lucía miró el renglón.
+Pedro agarró el lápiz y escribió «25 min 40 s» en la columna de la ausencia. Lucía miró el renglón.
 
 —Su cuatro parece un nueve.
 
@@ -64,7 +72,7 @@ El domingo, después de almorzar, Pedro dejó el mate sobre la planilla y pidió
 
 —Usted ya sabe cuánto cuesta.
 
-—Sé cuánto me cuesta a mí. No hay médico ni nadie a quien llamar, y eso lo decidimos para mí, no para usted. Nadie sabe qué le hacen a un cuerpo de su edad tres horas sentado en una cabaña que se enfría.
+—Sé cuánto me cuesta a mí. No hay médico ni nadie a quien llamar, y eso lo decidimos para mí, no para usted. Nadie sabe qué le hacen a usted tres horas sentado en una cabaña que se enfría.
 
 —Yo tengo tiempo de sobra.
 
@@ -72,9 +80,9 @@ Lucía se rio y bajó la bombilla.
 
 —Eso no es un argumento.
 
-—Es lo único que me sobra.
+—No. —Pedro tardó en seguir—. A esta hora estaría entrando a Los Tilos con el caldo. Me da las gracias como a un enfermero. Yo a él no lo conocí antes de que fuera mi padre.
 
-—Entonces un minuto con el paquete, como yo, y lo mido.
+—Un minuto con el paquete, como yo —dijo Lucía, más bajo—. Así por lo menos sé cuánto.
 
 —No quiero parar nada.
 
@@ -86,29 +94,29 @@ Lucía se rio y bajó la bombilla.
 
 —Ver a mi padre. De muchacho.
 
-Lucía tenía el lápiz levantado sobre la columna del pedido. Pedro desató el pañuelo y lo dejó abierto en el medio de la mesa. Era domingo; en Mar del Plata, a esa hora, habría estado entrando a Los Tilos con el caldo que hacía los sábados.
+Pedro desató el pañuelo y lo dejó abierto en el medio de la mesa.
 
 —¿Y si no vuelve? —preguntó Lucía.
 
 —Anote la hora.
 
-Ella anotó la hora en un renglón nuevo y, en la columna del pedido, lo que él había dicho, con sus palabras. Se sentó enfrente.
+Lucía anotó la hora y el pedido tal como él lo dijo, y se sentó enfrente.
 
-Pedro apoyó la palma sobre la astilla. Pensó en su padre a los dieciocho, en un muchacho que él no había conocido, y levantó la mano.
+Pedro apoyó la palma sobre la astilla. Estaba más tibia que la madera de la mesa, lisa, sin un poro donde agarrarse. Pensó en su padre a los dieciocho, en un muchacho que él no había conocido, y levantó la mano. El ruido de la estufa se le fue primero; la cara de Lucía, enfrente, tardó un poco más.
 
-Es de noche todavía y el agua de la dársena está negra, con olor a gasoil. Un motor chico se ahoga y agarra en un bote atracado de costado. Alguien larga un cabo antes de tiempo y una voz de viejo dice *carallo*, sin enojo, mientras lo recoge. Sopla del mar. Unas manos jóvenes se cierran en cueva delante de los ojos; adentro raspa un fósforo, que prende al segundo intento, y la llama les alumbra los nudillos. Alguien tose, corto, con el fósforo todavía prendido.
+Es de noche todavía y el agua de la dársena está negra, con olor a gasoil. Un motor chico se ahoga y agarra en un bote atracado de costado. Alguien larga un cabo antes de tiempo y una voz de viejo dice *carallo*, sin enojo, mientras lo recoge. Es la voz de su abuelo, que Pedro conoció ya cascada, en la casa del Puerto. Sopla del mar: lo sabe por el frío en una mejilla que no es la suya. Unas manos jóvenes se cierran en cueva delante de los ojos; adentro raspa un fósforo, que prende al segundo intento, y la llama les alumbra los nudillos. Pedro conoce esas manos con manchas y con venas, sobre una frazada de Los Tilos. Estas son lisas y se mueven solas, y él va adentro.
 
-En la cabaña, Pedro quiso pararse y las piernas no le contestaron; se le habían dormido de la cadera para abajo, y tuvo que esperar a que le volvieran. Tenía la cara fría y mojada, y la estufa estaba apagada.
+Quiere verle la cara a su padre y no puede darse vuelta: la cara la tiene puesta, del lado de adentro, y solo le llega lo que esos ojos miran. Miran la llama. Alguien tose, corto, con el fósforo todavía prendido. La tos le sube por un pecho angosto, de muchacho, y Pedro la conoce de la residencia, sin los años encima. La llama no llega a la mitad del palito.
 
-—Una hora diez —dijo ella.
+En la cabaña, Pedro quiso pararse y las piernas no le contestaron; se le habían dormido de la cadera para abajo, y tuvo que esperar a que le volvieran. Tenía la cara fría y mojada. La estufa estaba apagada y la ventana ya no tenía sol. Las manos, sobre la mesa, eran otra vez las suyas, con las manchas.
+
+—Una hora diez desde que levantó la mano —dijo ella.
 
 Tenía la voz ronca. En el antebrazo de Pedro, donde se le había subido la manga, había tres marcas rojas de uñas, una al lado de la otra. La punta del lápiz estaba rota sobre la planilla. En el margen del renglón había una fila de horas escritas una debajo de otra, y al lado de cada una la misma palabra: «igual».
 
 —Me sacudió. Usted me dijo que eso no servía.
 
-—No sirve.
-
-—Hay que prender la estufa.
+—No sirve. —Lucía se frotó la garganta—. Lo hice igual. Hay que prender la estufa.
 
 Pedro se bajó la manga.
 
@@ -118,11 +126,7 @@ Pedro se bajó la manga.
 
 —No. Lo que él tenía delante. Y la tos. —Abrió las manos—. Aquel domingo de abril, en la cocina del Puerto, yo la toqué sin guantes. Cuando la solté, el minutero estaba una raya más adelante. Creí que me había dormido parado.
 
-Con lo que le quedaba de punta al lápiz, Lucía escribió dos renglones por encima del renglón tachado del plomo:
-
-«19/4. Casa del Puerto, cocina. Mano desnuda, sin pedido. Ausencia: 1 raya del minutero, un minuto».
-
-«23/4. Melipal, cocina. Mano desnuda. Termómetro quieto en el aire. Pedido sin decir. Ausencia: 1 min 6 s».
+Lucía anotó arriba de la hoja ese minuto de abril, el de la raya del minutero, y debajo el minuto y seis segundos que ella había medido en Melipal.
 
 —¿No pone lo del sueño?
 
@@ -152,7 +156,7 @@ Atendió en el *deck*, con la campera sobre el pijama. Desde la mesa, Pedro oyó
 
 —Le dije que estaba bien.
 
-A media mañana pasaron por el almacén de la ruta y por la casa de Melipal, donde ella llenó un bolso de ropa sin prender la luz. Pedro se quedó en la vereda, con el motor en marcha.
+Si la cabaña iba para largo, Lucía necesitaba ropa. A media mañana pasaron por el almacén de la ruta y por la casa de Melipal, donde ella llenó un bolso de ropa sin prender la luz. Pedro se quedó en la vereda, con el motor en marcha.
 
 Al volver, el sedán blanco salía de la huella. Venía en segunda y se abrió sobre el ripio para dejarles lugar. Al volante iba el muchacho que lo había esperado frente al hotel, la nuca rapada, las dos manos arriba y la cabeza fija: escuela de chofer de la Base, y Pedro la conocía. Pensó en dar la vuelta y seguirlo hasta el asfalto; Lucía tenía el bolso en la falda y lo apretaba con los dos brazos. Frenó en la tranquera y sacó la libreta de tapas negras: era la misma patente que había anotado en Piedra del Águila y vuelto a ver frente al hotel.
 
@@ -194,6 +198,4 @@ Lucía lo agarró y lo sostuvo lejos del cuerpo.
 
 —Hasta que termine la hoja —dijo.
 
-A Pedro el bolsillo le quedó liviano contra el pecho. Lucía dejó el pañuelo al lado de la planilla, alisó la hoja y buscó el primer renglón libre, debajo del domingo. Miró la hora en el teléfono y escribió.
-
-> 11/5 | 12.40 | cabaña, mesa | — | — | — | — | — | leída
+A Pedro el bolsillo le quedó liviano contra el pecho. Lucía dejó el pañuelo al lado de la planilla y, debajo del renglón del domingo, escribió la hora, las doce y cuarenta, y una sola palabra: «leída».

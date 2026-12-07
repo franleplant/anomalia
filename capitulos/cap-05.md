@@ -1,6 +1,6 @@
 # La física de los marcianos
 
-En el porche, con Pedro de pie junto a la baranda, Lucía le dio diez minutos a la astilla, con el cronómetro de su padre corriendo en el bolsillo, hasta que dejó de sentir los dedos. Volvió a medir, y la astilla seguía a 9,7 grados.
+En el porche, con Pedro de pie junto a la baranda, Lucía dejó la astilla diez minutos al aire. Si el calor venía del auto, la temperatura de la astilla tenía que acercarse a los 6,2 grados de la baranda. Cuando volvió a medir ya no sentía los dedos, y la astilla seguía a 9,7 grados.
 
 —Estuvo ochenta años en una lata —dijo él.
 
@@ -50,13 +50,15 @@ Sacó del cajón de los cubiertos el termómetro de pinche, el de la carne.
 
 El termómetro quedó quieto en el aire, con la punta para abajo, a media altura entre la mesa y las baldosas.
 
+Ni oscilaba ni giraba. Lucía había visto caer cosas toda la vida, y caían dando vueltas; esta tenía la punta fija sobre una misma junta de las baldosas. La sombra del mango, en el piso, tampoco se movía. Lo único cerca era la mano de él, abierta, sin tocarlo.
+
 —¡Eh! —gritó Lucía.
 
-Cayó y rebotó contra la pata de la silla. La palma se le había ladeado, y la astilla resbaló a la mesa. Él tenía la mano estirada y los ojos abiertos sobre el lugar vacío, y no parpadeaba.
+El termómetro cayó y rebotó contra la pata de la silla. La palma se le había ladeado, y la astilla resbaló a la mesa. Él tenía la mano estirada y los ojos abiertos sobre el lugar vacío, y no parpadeaba.
 
 —Freire.
 
-Lucía sacó el cronómetro y anotó la lectura en la tapa de la caja de guantes. La cifra le salió torcida. Se miró la mano y la escribió de nuevo al lado. Le dijo el nombre otra vez, más cerca, y le pasó el guante delante de los ojos. Cuando él parpadeó y cerró la mano vacía, escribió la segunda lectura debajo de la primera, restó y volvió a hacer la cuenta.
+Lucía largó el cronómetro de su padre, le dijo el nombre otra vez, más cerca, y le pasó el guante delante de los ojos. Lo paró cuando él parpadeó y cerró la mano vacía.
 
 —Se le cayó —dijo él, y buscó el termómetro en la mesa.
 
@@ -82,7 +84,7 @@ Lucía le miró la mano derecha, apoyada en el hule, con la palma en carne viva.
 
 —¿Qué cree que es? —dijo él.
 
-—Creo que no se enfría.
+—Sé que en diez minutos no se enfrió.
 
 —Eso ya lo sé. Hay otra cosa. Mi padre, cuando la vio, le puso la mano encima y dijo dos palabras. Se las repito —las dijo despacio, separadas—. *Nicht ansehen*.
 
@@ -118,7 +120,7 @@ Lucía buscó en el poco alemán que tenía, el de los manuales viejos.
 
 * * *
 
-El informe de Constituyentes sobre el fragmento que había cortado de S-114 llegó el martes 28. Lucía lo imprimió para leerlo con lapicera.
+El informe de Constituyentes sobre el fragmento que había cortado de S-114 llegó el martes 28. Lucía lo abrió esperando la palabra contaminación: si el fragmento disuelto daba la proporción natural, tendría que revisar sus tres corridas.
 
 > Muestra: S-114-B. Fragmento de roca con inclusión opaca visible. Recibida el 21/4/2026.
 
@@ -130,7 +132,7 @@ La última línea estaba aparte.
 
 > No se conoce material terrestre ni meteorítico con esta composición.
 
-Se rio una vez, sola, con la puerta de la oficina cerrada. Había mandado un milímetro de piedra a Buenos Aires para que alguien le dijera contaminación, y le volvía con la frase que ella no se había animado a escribir.
+Se rio una vez, sola, con la puerta de la oficina cerrada. Había mandado un milímetro de piedra a Buenos Aires para que otro le encontrara el error, y le volvía con la frase que ella no se había animado a escribir.
 
 En el sobre de su padre decía «no cierra».
 
@@ -140,7 +142,7 @@ Antes que a una revista, se lo mandó a Kreimer. Le mandaba todo desde la tesis 
 
 * * *
 
-El jueves a las diez de la mañana el jefe del grupo le mandó un enlace sin una palabra.
+El jueves a las diez de la mañana, en la oficina, le entró un enlace del jefe del grupo, sin una palabra.
 
 Era un portal de Buenos Aires. El título decía «LA FÍSICA DE LOS MARCIANOS». Debajo estaba su foto de la credencial, y debajo de la foto, la figura 3, con un círculo rojo alrededor de las capas. El texto citaba «fuentes del Centro».
 
@@ -152,7 +154,7 @@ El teléfono vibró tres veces mientras lo leía, con números que no tenía age
 
 —A ningún lado. Está en la compartida y lo tengo yo.
 
-Del PDF que le había mandado a Kreimer no se acordó. Cortó y le pidió a Sistemas el registro de accesos de la carpeta del grupo. A las once bajaron a la sala el de la gerencia, con una carpeta y un rollo de faja, y el técnico de Protección Radiológica.
+Pensaba en la compartida, que abría cualquiera del grupo. El PDF de Kreimer ni se le cruzó. Cortó y le pidió a Sistemas el registro de accesos de la carpeta del grupo. A las once bajaron a la sala el de la gerencia, con una carpeta y un rollo de faja, y el técnico de Protección Radiológica.
 
 —Se resguarda la muestra mientras dura la revisión interna —dijo el de la gerencia—. La muestra queda bajo custodia en la sala. Lo pidió el asesor del lote.
 
@@ -168,15 +170,15 @@ Ahí seguía el cuarto pozo, el que ella no había hecho. El técnico se inclin�
 
 —Cuatro.
 
-El de la gerencia había escrito «con perforaciones de análisis». Lucía le señaló la línea con la lapicera.
+El de la gerencia había escrito «con perforaciones de análisis». Lucía le señaló la línea.
 
 —Póngale cuatro.
 
-Lo tachó y lo escribió. Lucía leyó el acta antes de firmar.
+El de la gerencia corrigió la línea.
 
 > Se coloca faja N.º 0031 sobre caja con muestra S-114 (lámina con cuatro (4) pozos de análisis), que queda en el desecador de la sala. Presentes:
 
-Firmó en «Presentes», debajo del técnico. Antes de que pegaran la faja, leyó el número.
+Lucía firmó debajo del técnico y, antes de que pegaran la faja, leyó el número en voz alta.
 
 —Cero cero treinta y uno.
 
@@ -206,7 +208,7 @@ Lucía leyó el registro de pie, al lado de la impresora. En todas las filas del
 
 «29/04/2026 · 15.20.07 · gquiroga · borrador_S114.docx»
 
-En el *pendrive* tenía el registro del espectrómetro: una sesión de las tres y doce de la madrugada con su propio usuario, de una noche en que ella no había estado en la sala: un usuario no decía quién estaba sentado. Escribió igual en el margen, al lado de la fila: «15.20 Gastón». La última columna se llamaba «Acción». Sin leerla, dobló la hoja a lo largo, justo después del nombre del archivo.
+Sabía lo que valía esa fila. En el *pendrive* tenía el registro del espectrómetro, con una sesión de las tres y doce de la madrugada abierta con su usuario una noche en que ella dormía en Melipal: un usuario no decía quién estaba sentado. Escribió igual en el margen, al lado de la fila: «15.20 Gastón». Faltaban cinco minutos para la reunión con el jefe. La última columna se llamaba «Acción». Sin leerla, dobló la hoja a lo largo, justo después del nombre del archivo.
 
 A la una, en la sala de reuniones, estaban el jefe del grupo, dos de los nuevos y Gastón, con la campera roja colgada del respaldo. El jefe empezó a decir que la gerencia había abierto una revisión. Lucía, de pie, puso la hoja doblada delante de Gastón.
 
@@ -232,7 +234,7 @@ Se puso la campera roja y salió. La puerta quedó abierta.
 
 * * *
 
-A las diez de la noche estaba sola en la sala. En el teléfono tenía un correo de la gerencia, dirigido al jefe del grupo, con copia a ella.
+A las diez de la noche estaba sola en la sala. En el teléfono leyó un correo de la gerencia, dirigido al jefe del grupo, con copia a ella.
 
 > Se suspende el usuario gquiroga en el servidor compartido del grupo y se lo excluye de las tareas del lote Huemul mientras dure la revisión interna. Se solicita acuse de recibo.
 
@@ -250,7 +252,7 @@ Llegó a Dina Huapi pasadas las once, con viento del oeste. La casa de Kreimer e
 
 Lucía no se sacó la campera. Puso el teléfono en la mesa de la cocina, con la figura ampliada y el recuadro en el medio.
 
-Kreimer llenó la pava, se acercó y leyó el pie sin levantar el teléfono.
+Kreimer puso la pava y leyó el pie sin levantar el teléfono.
 
 —Fui yo.
 
@@ -276,7 +278,7 @@ Kreimer llenó la pava, se acercó y leyó el pie sin levantar el teléfono.
 
 —La vuelvo a cortar. Delante de quien quieras.
 
-—Lo que te queda para cortar es una lámina, y esa lámina tiene desde esta mañana una faja que pidió el asesor del lote, de modo que antes de cortarla vas a tener que pedírmelo a mí.
+—Lo que te queda para cortar es una lámina guardada en la caja que fajaron esta mañana por pedido mío, de modo que antes de cortarla me lo vas a tener que pedir a mí.
 
 La pava empezó a sonar. Kreimer la apagó y sirvió dos tazas.
 
