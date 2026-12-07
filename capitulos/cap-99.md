@@ -58,7 +58,7 @@ La abuela tiró otra piedrita al patio. Abigail apretó «enviar» con el nombre
 
 Malena estaba en la puerta de Los Tilos, con el teléfono en la mano, la grabación apagada. Lucía venía del micro de Bariloche, con el bolso al hombro.
 
-—Le contesté a la namibia en diciembre —dijo Malena, bajo—. Que vos oíste el nombre. Le dije que hoy venías al cumpleaños del abuelo, y que si quería conocerte viniera acá.
+—Le contesté a la namibia —dijo Malena, bajo—. Que vos oíste el nombre. Le dije que hoy venías al cumpleaños del abuelo, y que si quería conocerte viniera acá.
 
 Lucía se lo había contado en el hospital, sin el nombre. Le dio el bolso y pasó. En la sala común, ese martes 2 de marzo de 2027, las ventanas estaban abiertas al calor del fin de la temporada, y la tele estaba prendida y muda. Rosa había vuelto la silla de Javier hacia la ventana, del lado del mar, aunque desde ahí el mar no se veía, y le había puesto una camisa planchada. Tenía el cuaderno de tapa azul en el bolsillo del uniforme, con la birome verde enganchada en la tapa.
 
@@ -158,13 +158,7 @@ En octubre Lucía había anotado en su registro: «26°38′S 15°09′E. 1906. 
 
 Lucía dejó que Malena lo tradujera antes de seguir.
 
-—Si era él, se acordó de ella al tocar el casco en Silesia, ya de grande, con el uniforme de las SS. Y el casco se lo guardó. Até esos cabos en octubre.
-
-Malena tradujo también eso.
-
-—*I wrote in November* —dijo Abigail.
-
-—*I know* —dijo Lucía, en inglés, antes que Malena.
+—Si era él, se acordó de ella al tocar el casco en Silesia, ya de grande, con el uniforme de las SS. Y el casco se lo guardó.
 
 Abigail no preguntó nada sobre Vogel. Repitió el apellido una vez, en voz baja, con la efe de los alemanes, y lo guardó.
 

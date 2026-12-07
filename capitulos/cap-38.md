@@ -8,8 +8,6 @@ Nadia se sentó en el piso al lado de ella, con un cuaderno de hojas rayadas en 
 
 Los demás fueron despertando desde la madrugada, con frío y sed, a medida que se les terminaba la cuenta. Cada uno, antes de pararse, dictaba lo que había oído. Un muchacho de Cosquín dijo «Weisz Ilma, Debrecen», y media hora después lo dijo una señora de la otra punta de la sala, que no lo había oído a él. Nadia le puso una cruz al lado. Desde ahí marcó así cada nombre que llegaba por dos bocas. Algunos llegaron por tres.
 
-Su padre decía de noche una palabra con chasquidos que Rosa no sabía escribir, y Pedro esperaba oírla en alguna de esas bocas. Nadie la dijo.
-
 Ismael despertó de costado en su colchoneta, a la cabeza de la fila. Se sentó, se sacó la túnica clara y la dobló sobre la colchoneta. —La Comunidad se terminó —dijo, a los que tenía cerca—. Lo que hay ahora es esto.
 
 —¿Y los Hermanos, Ismael? —le preguntó una mujer de Cosquín, de su fila, que se le había acercado de rodillas.
@@ -286,6 +284,6 @@ Pedro cruzó hasta el auto. Sacó de la campera un sobre de papel madera y se lo
 
 Pedro no retiró el sobre. —Todas. Publicalas.
 
-El domingo 11 Pedro almorzó en Los Tilos con su padre, como antes, y esa vez fueron también Lucía y Malena. Malena llegó última, con el sobre de papel madera lleno de señaladores, y se sentó al lado de él. Rosa sacó el cuaderno de tapa azul de la cartera y la birome verde, y escribió un renglón. Lo tapó con la mano mientras escribía.
+El domingo 11 Pedro almorzó en Los Tilos con su padre, como antes, y fueron también Lucía y Malena. Rosa sacó el cuaderno de tapa azul de la cartera y la birome verde, y escribió un renglón. Lo tapó con la mano mientras escribía.
 
 Pedro se despertó con luz de día. Era lunes, feriado, y el reloj de la mesa de luz marcaba las ocho. Desde la cama oyó los colectivos de la costanera, y tardó en entender qué era lo raro. Había dormido de corrido.
