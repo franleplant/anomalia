@@ -36,7 +36,7 @@ Lo repitió y esta vez la abuela no la corrigió. Volvió al plato de porotos.
 
 —La cara no la tenemos. La tenía mi abuela, y cuando se murió se la llevó.
 
-Abigail levantó el teléfono del piso, ya frío. Había encontrado el nombre de la periodista al pie de la nota, Malena Freire, y un correo del medio.
+Abigail levantó el teléfono, ya frío. La nota citaba los testimonios que había juntado una periodista argentina, Malena Freire, y al pie daba el correo de su medio.
 
 —Le mando el nombre a la argentina. Si alguno de los que estuvieron en la playa lo oyó…
 
@@ -50,7 +50,7 @@ Abigail levantó el teléfono del piso, ya frío. Había encontrado el nombre de
 
 —Vos también lo decís mal. Y yo sé que es el mismo.
 
-Abigail escribió en inglés, desde el Servicio Geológico de Namibia, y citó la caída del campo magnético medida frente al Brazo a las dos y catorce del 23 de julio. Escribió que su familia podía tener relación con la mujer de la casa, y pidió hablar con la física que había sostenido la sesión.
+Abigail escribió en inglés, desde el Servicio Geológico de Namibia, y citó la caída del campo magnético medida frente al Brazo a las dos y catorce del 23 de julio, la misma noche en que la peregrina había visto la bahía. Escribió que su familia podía tener relación con la mujer de la casa, y pidió hablar con la física que había sostenido la sesión.
 
 La abuela tiró otra piedrita al patio. Abigail apretó «enviar» con el nombre en la boca y probó otra vez el segundo chasquido, con la lengua más atrás, como le había dicho su abuela.
 
@@ -58,7 +58,7 @@ La abuela tiró otra piedrita al patio. Abigail apretó «enviar» con el nombre
 
 Malena estaba en la puerta de Los Tilos, con el teléfono en la mano, la grabación apagada. Lucía venía del micro de Bariloche, con el bolso al hombro.
 
-—Le contesté a la namibia en diciembre —dijo Malena, bajo—. Que vos oíste el nombre.
+—Le contesté a la namibia en diciembre —dijo Malena, bajo—. Que vos oíste el nombre. Le dije que hoy venías al cumpleaños del abuelo, y que si quería conocerte viniera acá.
 
 Lucía se lo había contado en el hospital, sin el nombre. Le dio el bolso y pasó. En la sala común, ese martes 2 de marzo de 2027, las ventanas estaban abiertas al calor del fin de la temporada, y la tele estaba prendida y muda. Rosa había vuelto la silla de Javier hacia la ventana, del lado del mar, aunque desde ahí el mar no se veía, y le había puesto una camisa planchada. Tenía el cuaderno de tapa azul en el bolsillo del uniforme, con la birome verde enganchada en la tapa.
 
@@ -72,7 +72,7 @@ Pedro entró desde el office con la torta en la mano izquierda, apoyada en el an
 
 —Don Pedro —dijo la recepcionista desde el mostrador del pasillo—. Ya que está. Lo de febrero.
 
-Pedro le pasó la torta a Malena. Fue hasta el mostrador, sacó la billetera con la izquierda, pagó de pie, derecho, y pidió el recibo. Lo leyó entero antes de guardarlo.
+Pedro le pasó la torta a Malena. Pagó en el mostrador, de pie, derecho, y leyó el recibo entero antes de guardarlo.
 
 Cantaron. Rosa empezó, dos residentes de la mesa de al lado la siguieron fuera de tiempo, y Malena cantó más fuerte que todos para taparlos.
 
@@ -100,13 +100,13 @@ Javier comía. Cuando entró un enfermero con la bandeja de los remedios, dejó 
 
 Abigail se quedó de pie, y Lucía no le preguntó a qué venía. El nombre lo había oído una vez, en la ausencia de septiembre, y no sabía hacer esos sonidos con la boca.
 
-Al rato Abigail sacó el teléfono y fue hacia la puerta del *deck*. Lucía la vio buscar un número en la lista y entendió que iba a llamar lejos de la fiesta.
+Al rato Abigail sacó el teléfono y fue hacia la puerta del *deck*, lejos de la fiesta.
 
 —Acá.
 
 Abigail se dio vuelta. Lucía le señaló la silla vacía al lado de la de Javier.
 
-Abigail volvió, se paró junto a Javier, sin sentarse, y llamó. Habló en la lengua de los chasquidos. Puso el altavoz.
+Abigail volvió y llamó de pie, junto a Javier. Habló en la lengua de los chasquidos. Puso el altavoz.
 
 Del otro lado contestó una voz de mujer vieja, lenta, con el ruido de una casa de noche atrás. Para Lucía eran clics secos y separados, cada uno con su silencio. Entendió una sola palabra en el medio, porque era un nombre que conocía: Abigail.
 
@@ -124,7 +124,7 @@ Preguntó despacio, para que Malena lo pasara: si alguien le había dicho esa pa
 
 —Tráigalo, Rosa —dijo.
 
-Rosa volvió de la guardia con el cuaderno del año pasado, otro de tapa azul, ya lleno, y fue para atrás buscando marzo. En octubre se detuvo un segundo y pasó la hoja. Lucía, al lado, alcanzó a leer el renglón de costado:
+Rosa volvió de la guardia con el cuaderno del año pasado, otro de tapa azul, ya lleno, y lo hojeó hacia atrás. Al pasar Rosa por las páginas de octubre, Lucía alcanzó a leer un renglón:
 
 «11/10, 13.30. Vino la doctora. Le hizo la venia. Comió todo».
 
@@ -136,25 +136,31 @@ Malena lo tradujo al inglés tal como estaba, con la fecha y la hora. Abigail le
 
 —Dice que lo escriba yo. No ustedes.
 
-Le pidió una birome a Rosa. Rosa sacó la verde del bolsillo y no se la dio enseguida. Javier había vuelto a la torta. Se la dio.
+Le pidió una birome a Rosa. Rosa desenganchó la verde y no se la dio enseguida. Javier había vuelto a la torta. Se la dio.
 
-Abigail se agachó sobre el cuaderno y escribió en el renglón de abajo, al lado de la descripción. Escribió dos palabras. Al principio de cada una había un signo que Lucía no había visto nunca adentro de una palabra: en la primera, algo como un signo de admiración sin el punto; en la segunda, dos rayas paralelas. Abigail los dijo en voz baja. Rosa se acercó a los signos, que no sabía leer.
+Abigail escribió dos palabras debajo de la descripción. Al principio de cada una había un signo que Lucía no había visto nunca adentro de una palabra: en la primera, algo como un signo de admiración sin el punto; en la segunda, dos rayas paralelas. Abigail los dijo en voz baja. Rosa se acercó a los signos, que no sabía leer.
 
 —Eso —dijo—. Eso es lo que dice.
 
-En el teléfono, la abuela cortó primero. Rosa recuperó la birome y, debajo de los signos, anotó la fecha y la hora.
-
-«2/3, 17.20».
-
-Rosa cerró el cuaderno. Vogel tenía, según el informe del 47, unos cuarenta y cinco años. En octubre Lucía había anotado en su registro: «26°38′S 15°09′E. 1906. Un nombre».
+En el teléfono, la abuela cortó primero. Rosa recuperó la birome y fechó el renglón: «2/3, 17.20». Después cerró el cuaderno.
 
 —La oí yo —dijo Lucía—. En septiembre. Al final, cuando ya no había nadie.
 
 Malena tradujo. Abigail esperó.
 
-—La oí cantar, y el chico la llamó por el nombre. No le vi la cara. Creo que el chico que la llamaba era Vogel. El pasajero del submarino dijo que había nacido en Lüderitzbucht. Si era él, se acordó de ella al tocar el casco en Silesia, ya de grande, con el uniforme de las SS. El casco se lo guardó.
+—La oí cantar, en una galería alta, contra la baranda. Yo la veía desde abajo, por los ojos de un chico, y lo oí llamarla por el nombre. No le vi la cara.
 
-—Até esos cabos en octubre —le dijo Lucía a Abigail. Malena tradujo.
+Malena tradujo. Lucía buscó algo más que darle y le dio lo único que tenía: las manos en la madera, gris de sal, y la niebla baja sobre la bahía.
+
+En octubre Lucía había anotado en su registro: «26°38′S 15°09′E. 1906. Un nombre». Las coordenadas marcaban la isla de la bahía de Lüderitzbucht, y Vogel tenía, según el informe del 47, unos cuarenta y cinco años.
+
+—Creo que el chico era Vogel —dijo—. El pasajero del submarino dijo que había nacido en Lüderitzbucht.
+
+Lucía dejó que Malena lo tradujera antes de seguir.
+
+—Si era él, se acordó de ella al tocar el casco en Silesia, ya de grande, con el uniforme de las SS. Y el casco se lo guardó. Até esos cabos en octubre.
+
+Malena tradujo también eso.
 
 —*I wrote in November* —dijo Abigail.
 
