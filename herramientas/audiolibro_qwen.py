@@ -74,7 +74,8 @@ class Voz:
             parts = []
             for r in self.m.generate(text=txt, ref_audio=self.ref_wav, ref_text=self.ref_txt,
                                      language="English" if lang == "en" else "Spanish",
-                                     temperature=0.6 if intento == 0 else 0.5):
+                                     temperature=0.6 if intento == 0 else 0.5,
+                                     max_tokens=int(12 * (0.8 * n + 5))):  # tope: evita generaciones desbocadas (12 tokens/s)
                 parts.append(np.array(r.audio, dtype=np.float32)); self.sr = r.sample_rate
             a = recortar(np.concatenate(parts) if parts else np.zeros(1, np.float32), self.sr)
             d = len(a) / self.sr
