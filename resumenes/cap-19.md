@@ -4,19 +4,18 @@
 
 ## Qué pasa
 
-El sábado, Lucía lee la posdata de los relojes atrasados y se pregunta si Tomás también pierde minutos. Repite el ensayo del jueves con la misma pesa. Nadia cronometra desde que la astilla cae en el pañuelo. Un minuto de contacto le cuesta a Lucía once de ausencia y le enlentece el pulso. Había pagado 13,2 el jueves y esperaba 17,5. Nadia es la primera del Umbral en ver la astilla de Javier. Lucía sospecha que el uso reduce el costo. Aún quiere comprobar lo que Susana le contó sobre la sobriedad de Raúl.
+El sábado, la posdata de Tomás lleva a Lucía a preguntarse si él también pierde minutos. Nadia le trae el permiso de Ismael para ser el foco y cronometra la repetición del ensayo del jueves. El mismo kilo y minuto de quietud le cobran once minutos, frente a trece el jueves y unos diecisiete y medio previstos por el campo. Tierra adentro también sobra una diferencia. Lucía abandona la explicación del mar y pregunta si la astilla se despierta con el uso. Nadia es la primera del Umbral en verla.
 
-Esa noche Lucía le muestra el cronómetro a Funes y esconde la astilla. Como foco, explica el reparto del costo, pregunta «Quién te tocó.» y suelta la piedra. Ve la mano reciente de Pedro, una cámara con dos cuerpos, su propia figura sobre la bomba de vacío y la mano firme de Raúl. Al final oye sola a una mujer cantar. Vuelve tras dos horas y media largas. Nadia anotó los regresos. Lucía dice que su padre estaba sobrio. Ismael proclama que la nave está viva. Lucía miente que Pedro tiene la astilla. En la bajada le dice a Julián que pedirlo todo hace que la piedra cobre todo.
+Esa noche Lucía esconde la astilla y, antes de soltar la piedra, estima que pagará cerca de un séptimo del costo. Pide «Quién te tocó». Desde manos y ojos ajenos ve al albañil que elige la piedra, a la muchacha rapada que dice nombres, al uniformado con la calavera, a Javier en la rompiente y a Pedro en el auto. Ve desde sí misma la mesa del laboratorio del 3 de mayo y, de paso, dos cuerpos en una cámara de piedra. Reconoce el cronómetro y la mano firme de Raúl, que anota la 01.10. Al final oye sola un canto. Vuelve tras dos horas y media largas y dice que su padre estaba sobrio. Entiende que una pieza guarda lo que se graba en las otras. Ismael proclama que la nave está viva. Lucía miente que Pedro tiene la astilla y le advierte a Julián que pedirlo todo cobra todo.
 
-El domingo faltan Julián y la piedra. Cierran el cerro por un incendio. Ismael se niega a denunciar y Nadia tira la cajita. Lucía lleva la tapa a la comisaría y firma la denuncia. El comisario asienta «Según la declarante, horas, no días». El lunes Nadia lleva suero y amplía la denuncia con una foto. Cuenta que Julián ya había abierto la vitrina a solas en mayo y quería ver a su madre.
+El domingo faltan Julián y la piedra. Cierran el cerro por un incendio. Ismael se niega a denunciar y Nadia tira la cajita. Lucía lleva la tapa a la comisaría y firma. El lunes Nadia amplía la denuncia con una foto y cuenta que Julián ya había abierto la vitrina a solas en mayo.
 
-El martes Caroline ofrece comprar la piedra y financiar a Lucía. Dekker oye la medición del péndulo. Funes echa a los visitantes. Ismael dice que Julián ascendió. Nadia despide a Lucía y le entrega el cronómetro y la planilla con el tiempo de Julián. Lucía relee el mensaje de Pedro y llama a Susana. Se guarda lo de Raúl. En la terminal decide seguir hasta el Brazo y escribe a Tomás.
+El martes Caroline ofrece comprar la piedra. Dekker oye la medición del péndulo. Funes reconoce al visitante del jueves y echa a los tres. Nadia le da a Lucía el cronómetro y la planilla. Lucía comprueba que pagó una sexta parte larga, se guarda lo de Raúl al hablar con Susana y le escribe a Tomás.
 
-**Apertura** Imagen quieta, el péndulo en el tendedero. **Cierre** Decisión escrita. Última oración «Sola.» antes de la firma.
-
-Nota con firma «Voy. Sola. L. E.»
+**Apertura** Imagen quieta del péndulo en el tendedero. **Cierre** Decisión escrita. Última oración «Sola.» antes de la firma.
 
 ## Imágenes ya usadas: no repetir
 
-- Espinillo sin escarcha, mantas plateadas y uñas con cal.
-- Tapa en el mostrador y suero contra la panza.
+- La sombra del espinillo sin escarcha, el clic sin intervalo y las mantas plateadas.
+- La cal en los nudillos del albañil, el parabrisas lleno de cielo y el botón duro del cronómetro.
+- El suero contra la panza y la tapa en el mostrador.

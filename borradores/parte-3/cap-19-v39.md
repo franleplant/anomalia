@@ -90,7 +90,7 @@ La mano siguiente es angosta, sin guante, y Lucía la conoce antes de saber por 
 
 Otra mano, ancha, de nudillos gruesos, se apoya en la consola de un auto torcido. Al lado de esa mano, unos dedos blancos aprietan la astilla. Son los de Lucía, vistos desde el asiento de Pedro. El parabrisas está lleno de cielo.
 
-Entra un pedazo que nadie pidió, con olor a agua quieta: una cámara de piedra, y dos cuerpos en el piso. Se va antes de que ella sepa dónde es.
+Entra un pedazo que nadie pidió, con olor a agua quieta. Una cámara de piedra, y dos cuerpos en el piso. Se va antes de que ella sepa dónde es.
 
 Lucía busca entre las manos una sola, y está al final. Es de noche, en una mesa de laboratorio, bajo una lámpara. La mano aprieta el botón de un cronómetro con el pulgar entero, y no tiembla. Es este cronómetro, el que ella trajo en la izquierda: la misma cadena, el mismo botón duro. La misma mano anota la hora, «01.10». Lucía conoce la letra y el número: cierran el primer renglón del papel que guarda debajo del forro. Los ojos no se levantan del papel: de su padre no tiene más que la mano, a la una y diez de la mañana, quieta sobre la hoja. Quiere quedarse ahí, y la mano se va como se fueron las otras.
 

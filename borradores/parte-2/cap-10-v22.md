@@ -42,7 +42,7 @@ Pedro le escribía desde Los Coihues una vez por día, siempre lo mismo.
 
 Ella contestaba «Sí». En el teléfono tenía, además, dos llamadas perdidas de «M. Freire, *La Sonda*». No devolvió ninguna.
 
-El jueves a la noche abrió la carpeta gris en la mesa de Melipal, buscando una hora. En el sobre de S-114 estaba la letra de su padre, «11/97. Ir: 0,62? no cierra. R. E.». No tenía hora, y él a todo le anotaba la hora. El cronómetro también era de él: con ese medía todo lo que medía. Lucía lo sacó del estuche y levantó con la uña el forro de pana. Debajo había un papel doblado chico, amarillo en los dobleces, con la letra apretada de su padre: tres noches de noviembre del noventa y siete, con dos horas anotadas en cada una. La primera decía «23.10 – 01.42». Abajo, en lápiz:
+El jueves a la noche abrió la carpeta gris en la mesa de Melipal, buscando una hora. En el sobre de S-114 estaba la letra de su padre, «11/97. Ir: 0,62? no cierra. R. E.». No tenía hora, y él a todo le anotaba la hora. El cronómetro también era de él: con ese medía todo lo que medía. Lucía lo sacó del estuche y levantó con la uña el forro de pana. Debajo había un papel doblado chico, amarillo en los dobleces, con la letra apretada de su padre: tres noches de noviembre del noventa y siete, con dos horas anotadas en cada una. La primera decía «18/11/97, 22.40 a 01.10». Abajo, en lápiz:
 
 > en Constituyentes, la mitad
 

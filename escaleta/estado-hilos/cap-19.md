@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-19
 
-Foto después de La ronda del solsticio, cuarto capítulo de la Parte Tres. El texto vigente coincide con `borradores/parte-3/cap-19-v33.md`. Cuenta el epígrafe de cap-19 de `epigrafes/parte-3.md`.
+Foto después de La ronda del solsticio, cuarto capítulo de la Parte Tres. El texto vigente coincide con `borradores/parte-3/cap-19-v39.md`. Cuenta el epígrafe de cap-19 de `epigrafes/parte-3.md`.
 
 ## Hilos
 
@@ -14,9 +14,9 @@ Foto después de La ronda del solsticio, cuarto capítulo de la Parte Tres. El t
 | H-06 Wade Meridian | Caroline ofrece doscientos mil dólares por la piedra, invoca los protocolos del abuelo y deja una tarjeta. Le ofrece financiar a Lucía y revela que leyó su borrador. Dekker oye la medición del péndulo. Lucía reconoce a Hollis por la barranca. Funes reconoce al visitante del jueves y los echa. Ismael guarda la tarjeta | 0 |
 | H-07 El Umbral | Ismael dice que la nave está viva. Funes dice que los alemanes están volviendo. Julián falta y la caja está vacía. Ismael sostiene que Julián subió y rechaza la denuncia. Nadia le grita y tira la cajita. El martes Ismael rechaza la compra de Wade, habla de ascensión y echa a Lucía | 0 |
 | H-08 La cortina de Hitler | Sin movimiento | 7 (alerta) |
-| H-09 Raúl y 2003 | Lucía reconoce a Raúl por el cronómetro y la mano firme. Dice en público que estaba sobrio. Guarda para sí esa confirmación cuando llama a Susana | 0 |
+| H-09 Raúl y 2003 | Lucía reconoce a Raúl por el cronómetro, la mano firme y la letra con que anotó la 01.10, la hora final del primer par del papel que encontró en cap-10. Dice en público que estaba sobrio. Guarda para sí esa confirmación cuando llama a Susana | 0 |
 | H-10 Pedro y la Armada | Lucía relee el último mensaje de Pedro y guarda el teléfono | 0 (tenue) |
-| H-11 La Anomalía | Mide 11,0 frente a unos 17,5 esperados por profundidad y 13,2 del jueves con la misma pesa y en el mismo hostal. La diferencia tierra adentro desarma PF-04. Lucía anota «¿se despierta con el uso?» y deja el verbo a medio tachar | 0 |
+| H-11 La Anomalía | Mide 11,0 frente a unos 17,5 esperados por profundidad y 13,2 del jueves con la misma pesa y en el mismo hostal. La diferencia tierra adentro desarma PF-04. Lucía anota «¿se despierta con el uso?» | 0 |
 | H-12 Hanna y los nombres | La muchacha rapada dice nombres en la ronda. Julián la había visto en mayo. Los nombres siguen ininteligibles. La visión muestra a un hombre con uniforme de las SS que apoya la palma en lo gris | 0 (alerta cerrada) |
 | H-13 La ley | El incendio cierra el cerro al mediodía. El domingo Lucía presenta y firma la denuncia. El lunes Nadia la amplía con una foto y la causa pasa al fiscal de Cruz del Eje. | 0 |
 | H-14 La mujer de la bahía | «Una voz de mujer cantaba lejos, sin nada que ver, en una lengua que Lucía no conocía.» Lucía escribe «al final, sola: una voz» (P-512) | 0 |
@@ -53,7 +53,7 @@ Foto después de La ronda del solsticio, cuarto capítulo de la Parte Tres. El t
 - Sigue vigente lo revelado hasta cap-18. El epígrafe agrega que el padre de Pedro le pidió la radio al oír la pregunta por San Antonio Este. Al volver, Pedro encuentra que la lata ya no está.
 - En la visión, una mano con cal elige la piedra más caliente de un cajón junto a una estufa. Otro cajón del galpón contiene algo curvo, gris y mate, del largo de un hombre acostado.
 - Una muchacha rapada dice nombres. Un hombre con uniforme de las SS toca el bulto gris una vez. Un muchacho está en la rompiente y hay dos cuerpos en el piso de una cámara de piedra.
-- La piedra del Umbral muestra contactos de otras piezas, incluido el propio de Lucía y el de Pedro de hace tres semanas. Lucía concluye «La piedra seguía escribiendo.»
+- La piedra del Umbral muestra contactos de otras piezas, incluido el propio de Lucía y el de Pedro de hace tres semanas. Lucía concluye «Lo que tocaba una pieza quedaba en todas, y la piedra seguía escribiendo.»
 - Raúl toca el cronómetro en el laboratorio de noche con la mano firme. Lucía lo reconoce y dice que estaba sobrio.
 - Al final de la ausencia del foco, Lucía oye sola a una mujer que canta en una lengua que desconoce.
 - La medición tierra adentro da menos que lo esperado por profundidad. Lucía sospecha que el uso baja el costo.
@@ -197,11 +197,11 @@ Capítulos desde el último respiro 0. La llamada a Susana da un breve descenso 
 1. **Tiempos y planilla.** En el patio el cronómetro arranca cuando la astilla toca el pañuelo. En la ronda Nadia lo recupera al regresar y tiene instrucciones de reunir las horas de los teléfonos de quienes vuelven antes. El tiempo de Julián queda registrado. La columna de cuánto aguanta una mano se siembra en cap-29 (P-090). La conversación del patio ya deja la pregunta como primer paso y la sostiene con el gesto de escribirla.
 2. **Cierre del cerro y ropa.** El vecino anuncia el cierre al mediodía. La campera de algodón gris falta del perchero. En cap-22, el hallazgo por los bomberos se conoce por el mensaje de Nadia.
 3. **Denuncia y ampliación.** Lucía presenta y firma la denuncia el domingo. Nadia la amplía el lunes y el expediente pasa a Cruz del Eje.
-4. **La barranca en el diálogo.** Ismael dice «—Y la otra. La que tocó el señor de la barranca.» La visión solo muestra el interior del auto. Sigue pendiente de dónde saca Ismael el lugar. Lucía sí lo conoce por haber estado ahí.
+4. **El auto en el diálogo.** Ismael pregunta por la pieza que tocó el señor del auto. Lucía conoce la barranca por haber estado ahí. Nadia sabe que Lucía lleva la astilla desde el ensayo del patio.
 5. **Comunicado y causa.** Pedro lee el comunicado y el portal sobre San Antonio Oeste en cap-18. Cap-22 introduce en la visita a la defensora la nota del portal de Córdoba y su incorporación a la causa.
 6. **Epígrafe.** La foto de cap-20 alude a un cap-19 sin epígrafe. El registro del 7/7/1990 ya se lee y mueve H-02, H-16 y R-03.
 
-**Nota sobre RV-02.** La visión vigente pone la mano de Pedro antes de Lucía y Raúl. La ficha y `biblia/revelaciones.md` ordenan de otro modo los fragmentos compartidos. P-005 y P-037 se pagan con la visión y la conclusión de Lucía sobre Pedro.
+**Nota sobre RV-02.** La visión va de los contactos del albañil y de la ronda a la muchacha, Javier, Lucía en el laboratorio, Pedro en la barranca, la cámara y Raúl. El cronómetro enlaza el último contacto compartido con la nota de cap-10. P-005 y P-037 se pagan al reconocer los contactos recientes y la memoria común. El canto que sigue le llega a Lucía sola.
 
 **Ledger.** Siembras del capítulo P-030, P-078, P-099, P-512, P-513 y P-514. P-063 se siembra también en el epígrafe. P-078 conserva «Julián fue detrás de él, a un paso de la cajita.» (2026-11-30: ancla movida en la beta).
 

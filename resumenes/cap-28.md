@@ -1,6 +1,6 @@
 # cap-28 — Boca arriba
 
-**POV.** Pedro Freire. 11–13 de julio de 2026. Mar del Plata y juzgado federal con jurisdicción sobre el Brazo. V45.
+**POV.** Pedro Freire. 11–13 de julio de 2026. Mar del Plata y juzgado federal con jurisdicción sobre el Brazo. V46.
 
 ## Qué pasa
 

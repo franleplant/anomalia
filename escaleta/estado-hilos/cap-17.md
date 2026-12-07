@@ -1,6 +1,6 @@
 # Estado de los hilos después de cap-17
 
-Foto de `capitulos/cap-17.md` tras la compresión del 2026-12-05 (v38). Segundo capítulo de la Parte Tres.
+Foto de `capitulos/cap-17.md` tras la refinado del 2026-12-07 (v39). Segundo capítulo de la Parte Tres.
 
 ## Hilos
 

@@ -1,6 +1,6 @@
 # cap-25 — La cámara de frío
 
-**POV** Lucía Etchart. Lunes 6 de julio de 2026. Del ahumadero de Colonia Suiza a la ruta 40, rumbo a Dina Huapi. Texto cerrado v34.
+**POV** Lucía Etchart. Lunes 6 de julio de 2026. Del ahumadero de Colonia Suiza a la ruta 40, rumbo a Dina Huapi. Texto cerrado v35.
 
 ## Qué pasa
 
@@ -14,7 +14,7 @@ Lucía deja las hojas sobre la mesa, pide las llaves del auto de Facundo y le di
 
 **Apertura en diálogo.** «—Es muy temprano, lo sé —dijo.»
 
-**Cierre en decisión y movimiento.** «Puso quinta en la recta de la estepa y apretó el acelerador hasta que el volante empezó a temblarle en las manos.»
+**Cierre en decisión y movimiento.** «En la recta de la estepa apretó el acelerador hasta que el volante empezó a temblarle en las manos.»
 
 ## Imágenes ya usadas: no repetir
 

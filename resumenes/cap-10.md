@@ -1,14 +1,14 @@
 # cap-10 — Se procede
 
-**POV:** Lucía. Martes 12, recordado, a sábado 16 de mayo de 2026. Beta: 2026-11-30.
+**POV:** Lucía. Martes 12, recordado, a sábado 16 de mayo de 2026.
 
 ## Qué pasa
 
 El miércoles, la orden basada en la denuncia de la CNEA cita una sesión bajo el usuario de Lucía. El perito corta la faja; el inventario secuestra 303 cajas y omite H-41. Lucía, con la astilla oculta, miente sobre la muestra y firma. Dos de Mantenimiento atestiguan. Kreimer ofrece fondos Pfister y desconoce al fiscal. La CNEA la suspende y congela el concurso; la defensora pide domicilio. Lucía oye en el pasillo el video del hombre de la túnica. Sale con la carpeta gris y el Geiger.
 
-El jueves, en Melipal, busca bajo el forro del estuche una nota de Raúl: tres noches de 1997 y «en Constituyentes, la mitad». Pedro le escribe cada día; ella ignora dos llamadas de «M. Freire, *La Sonda*». El viernes, Gastón dibuja una Anomalía que camina y se ahonda, con otra mancha cerca de África. Mar del Plata y Buenos Aires, más adentro que Bariloche. Él pregunta si ella lo exonera. Lucía calla.
+El jueves, en Melipal, encuentra bajo el forro del estuche una nota de Raúl con tres pares de horas de noviembre de 1997. La primera noche va del 18 a las 22.40 al 19 a la 01.10. Abajo lee «en Constituyentes, la mitad». Pedro le escribe cada día; ella ignora dos llamadas de «M. Freire, *La Sonda*». El viernes, Gastón dibuja una Anomalía que camina y se ahonda, con otra mancha cerca de África. Mar del Plata y Buenos Aires, más adentro que Bariloche. Él pregunta si ella lo exonera. Lucía calla.
 
-Esa noche, el del camión la agarra de la muñeca en el supermercado. Ella detiene su mano; al soltar la astilla, ambos ven a la muchacha rapada y pierden veinticuatro minutos. Él huye sin la astilla. Lucía recoge su guante, se descompone ante el volante y llama a Pedro. Al alba le muestra la nota. Ella quiere medir donde la Anomalía sea más honda; Pedro propone Mar del Plata, donde vive su padre. Salen en su auto.
+Esa noche, el del camión la agarra de la muñeca en el supermercado. Ella detiene su mano; al soltar la astilla, ambos ven a la muchacha rapada y pierden veinticuatro minutos. Durante la visión Lucía siente la mano de él en su muñeca, ajena a la escena que está viendo. Él huye sin la astilla. Lucía recoge su guante, se descompone ante el volante y llama a Pedro. Al alba le muestra la nota. Ella quiere medir donde la Anomalía sea más honda; Pedro propone Mar del Plata, donde vive su padre. Salen en su auto.
 
 ## Qué aprende y qué cambia
 

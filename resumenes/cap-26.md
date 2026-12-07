@@ -1,6 +1,6 @@
 # cap-26 — La mesa larga
 
-**POV** Lucía Etchart. Del 6 al 7 de julio de 2026. Dina Huapi, ruta 40 y ahumadero de Colonia Suiza. Texto cerrado v46.
+**POV** Lucía Etchart. Del 6 al 7 de julio de 2026. Dina Huapi, ruta 40 y ahumadero de Colonia Suiza. Texto cerrado v47.
 
 ## Qué pasa
 

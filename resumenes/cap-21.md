@@ -10,7 +10,7 @@ Lucía llega sola, mide la taza y registra los atrasos. Al oír que un marino re
 
 El reflector se clava en el muelle y la lancha. De noche, Lucía describe al recostado. Tomás reconoce al muchacho que le habló del mar en la lancha y le pidió ayuda en alemán. Cuenta que lo dejaron vivo en 1952. Calcula menos de una semana para destapar el túnel y decide llevarla.
 
-El martes Tomás le explica a Lucía cómo ajustó el reloj. Ella subraya «≈ 11, a ojo» y encierra la cifra del pie de la planilla. Tomás deja a la Chola con el vecino, consigue su bote de remos y apaga la estufa ante Lucía. Salen pasadas las diez. Tomás sujeta el bote contra la roca mientras pasa el reflector. En la visera, Lucía anota que Tomás perdió tres horas al tocar el objeto y se niega a repetirlo. Ella entra primero. Él la sigue de espaldas.
+El martes Tomás le explica a Lucía cómo ajustó el reloj. Ella anota unos once minutos, hace una cuenta y encierra el resultado. Tomás deja a la Chola con el vecino, consigue su bote de remos y apaga la estufa ante Lucía. Salen pasadas las diez. Tomás sujeta el bote contra la roca mientras pasa el reflector. En la visera, Lucía anota que Tomás perdió tres horas al tocar el objeto y se niega a repetirlo. Ella entra primero. Él la sigue de espaldas.
 
 **Apertura.** Salto de tiempo. **Cierre.** Decisión en acto.
 

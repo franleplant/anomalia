@@ -1,6 +1,6 @@
 # cap-24 — El manual
 
-**POV:** Pedro Freire. Sábado 4 y domingo 5 de julio de 2026, Los Tilos y el micro nocturno a Retiro. Abre la Parte Cuatro. Texto cerrado v39.
+**POV:** Pedro Freire. Sábado 4 y domingo 5 de julio de 2026, Los Tilos y el micro nocturno a Retiro. Abre la Parte Cuatro. Texto cerrado v40.
 
 ## Qué pasa
 

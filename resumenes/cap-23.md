@@ -1,6 +1,6 @@
 # cap-23 — El acta
 
-**POV:** Pedro. Villa La Angostura y el Brazo, 1 al 3 de julio de 2026. V31. Cierra la Parte Tres.
+**POV:** Pedro. Villa La Angostura y el Brazo, 1 al 3 de julio de 2026. V32. Cierra la Parte Tres.
 
 ## Qué pasa
 
@@ -10,7 +10,7 @@ El jueves, Tomás le dice solo a Pedro que apagó la estufa. Pedro ve el portón
 
 El viernes, Pedro ve la camioneta judicial y le cuenta a Malena lo que Tomás vio en 1952. Tomás tiene fiebre. Pedro mide cuánto aguanta en el lago. Malena ve los planos, quiere denunciar los muertos y acepta esperar el testimonio con nombre. Pedro cuenta que el acta da por quemado un cuaderno alemán. Lucía reconoce el sello de Zubiría y, si el del recibo sobrevivió, propone buscarlo en H-41. Kreimer firmó la custodia. Un técnico de Radiológica retiró la caja.
 
-**Apertura:** diálogo del vecino. **Cierre:** acto de escritura. Última oración textual «Arriba de todo, en mayúsculas, escribió el apellido.»
+**Apertura:** diálogo del vecino. **Cierre:** acto de escritura. Última oración textual «Lucía abrió la planilla en una hoja limpia y escribió el apellido arriba de todo, en mayúsculas.»
 
 ## Imágenes ya usadas: no repetir
 

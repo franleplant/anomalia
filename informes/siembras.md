@@ -30,12 +30,12 @@ Ninguna.
 | cap-11 | 11 | 3 |
 | cap-12 | 9 | 3 |
 | cap-13 | 8 | 5 |
-| cap-14 | 6 | 2 |
+| cap-14 | 7 | 2 |
 | cap-15 | 9 | 3 |
 | cap-16 | 3 | 1 |
 | cap-17 | 9 | 1 |
 | cap-18 | 6 | 10 |
-| cap-19 | 8 | 13 |
+| cap-19 | 10 | 13 |
 | cap-20 | 4 | 6 |
 | cap-21 | 4 | 1 |
 | cap-22 | 6 | 26 |
@@ -56,7 +56,7 @@ Ninguna.
 | cap-99 | 2 | 20 |
 
 - Capítulos sin siembras: ninguno
-- Capítulos con más de seis siembras: cap-00, cap-01, cap-02, cap-03, cap-04, cap-05, cap-06, cap-07, cap-08, cap-09, cap-10, cap-11, cap-12, cap-13, cap-15, cap-17, cap-19, cap-23, cap-24, cap-28, cap-30, cap-37
+- Capítulos con más de seis siembras: cap-00, cap-01, cap-02, cap-03, cap-04, cap-05, cap-06, cap-07, cap-08, cap-09, cap-10, cap-11, cap-12, cap-13, cap-14, cap-15, cap-17, cap-19, cap-23, cap-24, cap-28, cap-30, cap-37
 
 ## Huecos de más de 12 capítulos entre toques de una promesa
 

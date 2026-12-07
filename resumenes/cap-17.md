@@ -14,7 +14,7 @@ A las diez, Lucía firma el libro de la confitería debajo de veinticinco nombre
 
 La planilla suma unas diecinueve horas, tres de Ismael. Sus vecinos tardaron más que los de lejos. Lucía quiere saber si su padre estaba sobrio al entrar al Centro una noche de noviembre de 1997. Si el pedido cuesta algo parecido con la astilla, calcula casi un día sola y unas horas en ronda. Pide ser el foco el sábado y dice que quiere medir desde adentro. Ismael aplaza la respuesta. Lucía ve un arma bajo las mantas de Funes y él se da cuenta.
 
-**Apertura de acción.** Lucía corre la puerta de la vitrina y apoya la sonda en la cajita. **Cierre de peligro.** La última oración es «Funes vio adónde apuntaba la luz y subió el cierre.»
+**Apertura de acción.** Lucía corre la puerta de la vitrina, mide el aire y apoya la sonda en la cajita. **Cierre de peligro.** La última oración es «Funes vio adónde apuntaba la luz y subió el cierre.»
 
 ## Imágenes ya usadas: no repetir
 
