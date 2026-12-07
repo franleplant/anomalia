@@ -36,7 +36,7 @@
 | Justicia federal y fiscalía | La resolución que lee Abigail cita la planilla. Lucía confirma la restricción de salida | Tramitar la causa y evaluar la situación de Pedro y Malena | 1 (sin actuación nueva) |
 | Prefectura | Sin intervención | El depósito sigue a disposición del juzgado | 1 |
 | Policía y Gendarmería | Sin intervención | Las diligencias quedan en manos de la justicia | 1 |
-| Prensa | El diario de Windhoek levanta los testimonios de Malena. Después de oír a Lucía en el hospital, Malena escribe a Abigail en diciembre. Recibe a Lucía con la grabación apagada y traduce en la fiesta | Siguen circulando los testimonios ya publicados | 0 |
+| Prensa | El diario de Windhoek levanta los testimonios de Malena. Después de oír a Lucía en el hospital, Malena contesta a Abigail antes del cumpleaños de Javier. Recibe a Lucía con la grabación apagada y traduce en la fiesta | Siguen circulando los testimonios ya publicados | 0 |
 | La Armada | Sin intervención | Actuaciones fuera de página | 3 (alerta, actuaciones abiertas) |
 | Asociación de memoria en Namibia | Abigail dice que la asociación atribuye el testimonio a cuatro familias | La búsqueda familiar continúa por Abigail | 0 (mención) |
 
@@ -44,11 +44,11 @@
 
 | personaje | dónde está | dónde debería estar |
 |---|---|---|
-| Lucía Etchart | Le contó a Malena en el hospital que había oído a la mujer. En Los Tilos acerca la llamada a Javier y dice lo que oyó en septiembre y lo que juntó en octubre sobre Vogel. Reconoce en inglés que sabía del correo de noviembre. Guarda silencio ante la pregunta por la cara, con el pañuelo anudado todavía en el bolsillo | Cuenta en la sala lo que antes había confiado solo en parte a Malena. Cierra el testimonio de la sesión de septiembre. La última imagen deja pendiente su decisión sobre la astilla |
+| Lucía Etchart | Le contó a Malena en el hospital que había oído a la mujer. En Los Tilos acerca la llamada a Javier y dice lo que oyó en septiembre y lo que juntó en octubre sobre Vogel. Guarda silencio ante la pregunta por la cara, con el pañuelo anudado todavía en el bolsillo | Cuenta en la sala lo que antes había confiado solo en parte a Malena. Cierra el testimonio de la sesión de septiembre. La última imagen deja pendiente su decisión sobre la astilla |
 | Pedro Freire | Paga febrero de pie, lee el recibo y sopla la vela de Javier. Asiente a Rosa y le pide el cuaderno. Al final está pendiente de Lucía | Cierre de su responsabilidad por el padre y de su decisión sobre el cuaderno |
 | Javier Freire | Cumple cien años, llama cabo a Pedro y dice el nombre al oír los chasquidos de la llamada. Al final mira la puerta por donde salió el enfermero | Cierre como testigo |
 | Rosa Benítez | Trae el cuaderno de 2026 con permiso de Pedro, presta la birome, reconoce lo que dice Javier y fecha el nombre | Cierre de R-16 y del registro que abrió en cap-02 |
-| Malena Freire | Recibe la confidencia de Lucía en el hospital. Se la comunica a Abigail en diciembre. En la mesa traduce la entrada de marzo y la declaración de Lucía. Se interrumpe cuando Lucía entiende la pregunta | Cierre como vínculo entre Abigail y Los Tilos |
+| Malena Freire | Recibe la confidencia de Lucía en el hospital. Se la comunica a Abigail al contestar su correo. En la mesa traduce la entrada de marzo y la declaración de Lucía. Se interrumpe cuando Lucía entiende la pregunta | Cierre como vínculo entre Abigail y Los Tilos |
 | Abigail Boois | Recibe el nombre y lo reserva al escribir el correo. Llama junto a Javier y escribe el nombre con el permiso de su abuela. Pregunta si alguien puede verle la cara | Cierra la búsqueda del nombre. La cara queda fuera del alcance de este capítulo |
 | la abuela de Abigail | Pasa el nombre a la nieta que se fue, escucha a Javier y decide que Abigail lo escriba. Corta primero | Cierre de la transmisión |
 | Nadia, Susana, Gastón, Ismael y el oficial del parte | Sus arcos cierran en cap-38. De Gastón llega su nota técnica | Cierres ya cumplidos |
@@ -110,11 +110,11 @@ La fiesta da el último respiro. La tensión sube con el nombre en el altavoz y 
 
 Las voces de origen están en `biblia/personajes.md`. Las muestras previas conservan su ID en las fotos correspondientes.
 
-- **Abigail (cap-99).** «—Le pregunté si lo había dicho ella —dijo Abigail en inglés—. Dice que no.» / «—*I wrote in November* —dijo Abigail.» Mantiene la precisión y la economía de su voz de origen.
+- **Abigail (cap-99).** «—Es el nombre —dijo Abigail en inglés—. Le pregunté a mi abuela si lo había dicho ella. Dice que no.» / «—¿Alguien le puede ver la cara a la mujer?» Mantiene la precisión y la economía de su voz de origen.
 - **La abuela de Abigail (cap-99).** «—Más atrás —dijo la abuela—. Con la lengua, no con los dientes. Parecés de Windhoek.» / «—Vos también lo decís mal. Y yo sé que es el mismo.»
-- **Lucía (cap-99).** «—Lo junté en octubre —le dijo Lucía a Abigail, y Malena tradujo eso también.» / «—*I know* —dijo Lucía, en inglés, antes que Malena.» La sequedad de su voz se sostiene también en inglés.
+- **Lucía (cap-99).** «—La oí yo —dijo Lucía—. En septiembre. Al final, cuando ya no había nadie.» / «—Creo que el chico era Vogel —dijo—. El pasajero del submarino dijo que había nacido en Lüderitzbucht.»
 - **Pedro (cap-99).** «—Mar del Plata, por ahora, es el país.» / «—Tráigalo, Rosa —dijo.» Conserva el humor bajo y el trato de usted.
-- **Malena (cap-99).** «—Le escribí a la namibia en diciembre —dijo Malena, bajo—. Que vos la oíste.» / «—Dale, pa, que se derrite.»
+- **Malena (cap-99).** «—Le contesté a la namibia —dijo Malena, bajo—. Que vos oíste el nombre.» / «—Dale, pa, que se derrite —dijo Malena.»
 - **Javier (cap-99).** «—Sin novedad, señor —dijo Javier.» / «—Cabo. La torta.» Conserva las fórmulas de servicio al hablar con la familia.
 - **Rosa (cap-99).** «—Hoy no, mi hijo.» / «—Eso —dijo—. Eso es lo que dice.» Conserva el modo de dirigirse a Pedro y la precisión de lo que anota.
 - **La recepcionista (cap-99).** «—Don Pedro —dijo la recepcionista desde el mostrador del pasillo—. Ya que está. Lo de febrero.» Se repite la fórmula del pedido de junio de cap-24.
@@ -160,7 +160,7 @@ Las voces de origen están en `biblia/personajes.md`. Las muestras previas conse
 | R-18 Malena y Olaciregui | Cerrada antes del epílogo | — |
 | R-19 El oficial del parte | Cerrada en cap-38 | — |
 | Lucía y Malena | Lucía le confía en el hospital que oyó a la mujer. En Los Tilos, Malena le cuenta que se lo escribió a Abigail y traduce lo que Lucía amplía en la mesa | 0 |
-| Lucía y Abigail | Abigail llama junto a Javier a pedido de Lucía. Lucía le cuenta lo que dedujo sobre Vogel y confirma que sabía del correo de noviembre. Queda la pregunta por la cara | 0 |
+| Lucía y Abigail | Abigail llama junto a Javier a pedido de Lucía. Lucía le cuenta lo que dedujo sobre Vogel . Queda la pregunta por la cara | 0 |
 | Pedro y Hollis | El cierre queda en cap-35 con la detención, según la auditoría del ledger | — (cerrada) |
 
 ## Agencia
@@ -174,7 +174,7 @@ Abigail escribe desde Namibia, hace la llamada, comprueba con la abuela quién d
 - Malena cuenta lo del correo y presta su voz a los otros al traducir. En la puerta la grabación está apagada.
 - Rosa comparte el cuaderno ante la familia y los presentes. Le cuesta entregar la birome y fija la hora cuando la recupera.
 - Pedro autoriza que el cuaderno se abra delante de Abigail. Javier pronuncia en público el nombre que Rosa había oído de noche.
-- Lucía compartió lo que oyó con Malena en el hospital y reservó el nombre. En Los Tilos dice lo que dedujo sobre Vogel en octubre. Cuando Abigail menciona el correo de noviembre, Lucía reconoce que lo sabía y su demora queda expuesta. Guarda silencio ante la pregunta por la cara.
+- Lucía compartió lo que oyó con Malena en el hospital y reservó el nombre. En Los Tilos dice lo que dedujo sobre Vogel en octubre. Guarda silencio ante la pregunta por la cara.
 
 ## Última aparición
 
@@ -213,8 +213,8 @@ P-009, P-010, P-011, P-045, P-046, P-056, P-070, P-097, P-133, P-194, P-206, P-5
 
 ## AJUSTA
 
-1. **Ficha y final.** La ficha aún presenta como certeza lo que Lucía juntó en octubre. El asentimiento de Pedro está en página. La versión cerrada incorpora el intercambio en inglés sobre noviembre y conserva la grabación apagada a la entrada. La ficha y el diseño aún describen la preparación de la traducción, el teléfono boca abajo, la afirmación de que Javier es el único vivo que vio la cara y hechos del lóbulo africano o del núcleo retirados en la alfa. Javier mira la puerta del enfermero.
-2. **Cronología.** En el hospital, Lucía le cuenta a Malena que oyó a la mujer y guarda el nombre. En octubre la edad del memo sitúa al chico hacia 1906. En noviembre la abuela le da a Abigail el año preciso. El 2/3 Lucía comparte su deducción sobre el chico y el oficial de Silesia. La abuela confirma que ella no pronunció el nombre. El correo de noviembre queda fechado por la réplica de Abigail. El mensaje del domingo sobre el apetito y la fecha en que apagaron el radiador pertenecen a una versión anterior.
+1. **Ficha y final.** La ficha aún presenta como certeza lo que Lucía juntó en octubre. El asentimiento de Pedro está en página. La versión cerrada conserva la grabación apagada a la entrada. La ficha y el diseño aún describen la preparación de la traducción, el teléfono boca abajo, la afirmación de que Javier es el único vivo que vio la cara y hechos del lóbulo africano o del núcleo retirados en la alfa. Javier mira la puerta del enfermero.
+2. **Cronología.** En el hospital, Lucía le cuenta a Malena que oyó a la mujer y guarda el nombre. En octubre la edad del memo sitúa al chico hacia 1906. En noviembre la abuela le da a Abigail el año preciso. El 2/3 Lucía comparte su deducción sobre el chico y el oficial de Silesia. La abuela confirma que ella no pronunció el nombre. El calor de noviembre sitúa la escena del envío del correo. El mensaje del domingo sobre el apetito y la fecha en que apagaron el radiador pertenecen a una versión anterior.
 3. **Glosario.** El regalo se nombra como dátiles confitados. La lengua de la llamada se describe por sus chasquidos y la grafía por los signos iniciales de las dos palabras.
 4. **Puntuación del cuaderno.** El renglón del 28/3 repite las palabras de cap-11. En cap-99 el punto final está dentro de las comillas. Cap-11 y la hoja de estilo lo dejan fuera.
 

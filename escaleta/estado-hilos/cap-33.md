@@ -17,7 +17,7 @@ Recierre gamma sobre la v38 de `capitulos/cap-33.md`. Punto de vista de Lucía, 
 | H-09 Raúl y 2003 | Olaciregui ofrece rehabilitar a Raúl sin ruido y Lucía rechaza la firma en la playa: «Lo de mi papá no se firma de noche en una playa, para que no lo lea nadie.» El cronómetro de Raúl pasa a Gastón | 0 |
 | H-10 Pedro y la Armada | Tenue: «Soltalo, Pedrito»; Pedro habla «alto y parejo, para toda la playa», con voz de cubierta; «¿Quién tiene la guardia?» | 0 (tenue) |
 | H-11 La Anomalía | **Se mueve en la cabeza de Lucía**: «Hundido en el Brazo o dormido en Alabama con la chica de los nombres adentro» (desde v13 ya no lo dice en voz alta); «Kp 2. Noche de sobra quieta» y «Que conste que el cielo no tiene nada que ver con esto.» (Gastón) | 0 |
-| H-12 Hanna y los nombres | **Se mueve**: la muchacha rapada con el cartón para Lucía y casi todos los que vuelven; Dekker: «La del protocolo. La del cartón». Ningún nombre entero | 0 |
+| H-12 Hanna y los nombres | **Se mueve**: una voz que dice nombres para Lucía y la muchacha rapada según los testimonios de los que vuelven; Dekker: «La del protocolo. La del cartón». Ningún nombre entero | 0 |
 | H-13 La ley | Tenue: «de día y con buzos» (Pedro); «Ni una jueza.» (Olaciregui, dentro de la oferta) | 0 (tenue) |
 | H-14 La mujer de la bahía | Una chica que vuelve de la ausencia vio a una mujer de espaldas en una casa con galería y la oyó cantar: «Hacía unos ruiditos con la lengua, como gotas en una chapa. Le cantaba a un nene rubio.» La chica ignora el idioma; Lucía la oye mientras se lo cuenta a Nadia (P-070) | 0 |
 | H-15 La guardia | **Punto más alto**: la guardia de cuatro hecha relevo de muchos, con planilla; «¿Quién tiene la guardia?» / «Nadia» | 0 |
@@ -117,13 +117,13 @@ Las voces de origen están en `biblia/personajes.md`. Las citas anteriores queda
 - **La mujer de Cosquín** (cap-33) «—¿Dulce o amargo, corazón?» / «Yo soy de Cosquín. Allá también nieva, pero de día, y una lo mira desde la cocina.» Voz nueva, doméstica y cercana.
 - **La chica junto al fuego** (cap-33) «—Había una señora que cantaba —dijo—. En una casa con galería. De espaldas. No le vi la cara.» / «Hacía unos ruiditos con la lengua, como gotas en una chapa.» Voz nueva, recuerda por el oído.
 
-Kreimer y Hollis guardan silencio toda la escena. De la recitación de la muchacha en la visión llega el ritmo, con apellidos, números y pueblos.
+Kreimer y Hollis guardan silencio toda la escena. En la ausencia Lucía oye nombres en voz baja y los repite sin sonido con una boca ajena.
 
 ## Motivos
 
 | motivo | dónde apareció | estado |
 |---|---|---|
-| testigo | los del bosque miran para que no se duerma; Malena filma de costado; «Algo que no tiene ojos le toma nota a ella» | **se carga** |
+| testigo | Lucía cree que las miradas de los del bosque despiertan el casco. Malena filma de costado | **se carga** |
 | grabación | El teléfono registra de costado; Lucía lee que condiciona la conducta de Wade. Malena lo guarda para tomar el turno | se carga |
 | memoria | «Me acuerdo de todo»; la voz del oficial de la cascada; Olaciregui mirando la chapa donde el oficial apoyó la palma | **se gasta** (P-048 pagada) |
 | silencio | Kreimer no habla; Lucía no le habla; Ismael callado un turno entero; Hollis | **fuerte** |
@@ -207,7 +207,7 @@ Lucía rechaza la oferta, mide hasta dónde puede proteger a quienes vuelven, or
 | los contratados y los del malacate | cap-33 (en la playa del costado) |
 | la de Cosquín | cap-33 (junto al fuego, con los dos termos; le ofrece el mate a Pedro) |
 | la chica junto al fuego | cap-33 (le cuenta a Nadia que vio a la mujer de la galería) |
-| la muchacha que dice nombres y el muchacho del farol | cap-33 (en la ausencia de Lucía) |
+| la chica de los nombres y el muchacho del farol | cap-33 (la voz y el farol en la ausencia de Lucía, la chica en los testimonios) |
 | el vecino del bote | cap-33 (la ventana de enfrente; fuera de página) |
 | Raúl Etchart | cap-33 (nombrado por Olaciregui) |
 | el patrón de mayo (un kilo, un minuto, veinticinco) | cap-33 (la cuenta del relevo) |

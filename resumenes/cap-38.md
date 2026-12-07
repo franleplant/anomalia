@@ -2,7 +2,7 @@
 
 **POV** Pedro Freire. Del 20 de septiembre al 12 de octubre de 2026.
 
-Los de la cadena despiertan con frío y sed y dictan nombres. Nadia registra hora, nombre y declarante y marca las coincidencias. Pedro espera oír los chasquidos de Javier. Ismael da por terminada la Comunidad y dicta. Susana dicta el fragmento de la declaración de Lucía de 2003 que oyó durante la ausencia.
+Los de la cadena despiertan con frío y sed y dictan nombres. Nadia registra hora, nombre y declarante y marca las coincidencias. Ismael da por terminada la Comunidad y dicta. Susana dicta el fragmento de la declaración de Lucía de 2003 que oyó durante la ausencia.
 
 Al alba, Pedro dice que el oficial de anteojos abrió por su cuenta y que sabían su turno. Malena confirma que tenía los turnos. El superior le retira al oficial el arma y la credencial. La jueza incorpora el cuaderno con 211 nombres y la piedra del hermano de Nadia, cita a los testigos de la planilla de Gastón y remite lo de Lucía a la fiscalía. Nadia pide cumplir el traslado al hospital de Lucía y quienes sigan idos. La jueza ordena llevar a Lucía.
 
@@ -10,7 +10,7 @@ Pedro hace turnos en el hospital con Susana y Nadia. El 24, la misma jueza de ju
 
 Lucía recibe el alta el viernes 2. El sábado oyen que la audiencia ya había quedado suspendida y la crecida había tapado la boca de agua de la galería, con los dos cuerpos adentro. Una historiadora de Gross-Rosen recibe una copia del cuaderno de Nadia y confirma que los pueblos son compatibles con los de un subcampo de mujeres. Pedro informa a Lucía que Nadia contó 211 nombres. En el hotel la oye dictar el registro de Tomás y hacer una pausa antes de asentar el costo. En la caleta le entrega la astilla en el pañuelo.
 
-El 6 abre el sobre del sumario de la Armada. Esa semana firma la escritura de la casa del Puerto con un certificado de que Javier entendía la venta a la mañana y asume la cuota de Los Tilos. Pide que la de mayo se la devuelvan a Olaciregui. El 7 le cuenta a Javier lo de la playa, coteja el reloj de Tomás con las 02.14 de Rosa y le pide que reserve el cuaderno. El 10 le confiesa a Malena su guardia de 1984, le da copias de todas sus notas de servicio, incluida la de 1997, y autoriza publicarlas. El 11 Rosa escribe y tapa un renglón.
+El 6 abre el sobre del sumario de la Armada. Esa semana firma la escritura de la casa del Puerto con un certificado de que Javier entendía la venta a la mañana y asume la cuota de Los Tilos. Pide que la de mayo se la devuelvan a Olaciregui. El 7 le cuenta a Javier lo de la playa, coteja el reloj de Tomás con las 02.14 de Rosa. Oye los chasquidos de Javier y Rosa le dice que la llama así desde marzo. Pedro le pide que reserve el cuaderno. El 10 le confiesa a Malena su guardia de 1984, le da copias de todas sus notas de servicio, incluida la de 1997, y autoriza publicarlas. El 11 Lucía y Malena se suman al almuerzo de Pedro con Javier. Rosa escribe y tapa un renglón.
 
 **Apertura en diálogo. Cierre en consecuencia sin gancho.** Última oración «Había dormido de corrido.»
 

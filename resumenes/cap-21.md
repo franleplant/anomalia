@@ -4,7 +4,7 @@
 
 ## Qué pasa
 
-Tomás espera el primer colectivo de Chile. El chofer que se llevó su carta le alcanza «Voy. Sola. L. E.» El lunes mira la obra de enfrente y estima que pierde unos once minutos al comparar la radio con el reloj que atrasó a ojo. El obrero que recuerda con la pala en alto está en el suelo. Tomás deja de atribuir sus huecos a la muerte, ajusta los relojes, da cuerda al de bolsillo y cierra la cortina de día por primera vez desde 1953.
+Tomás espera el primer colectivo de Chile. El jueves el chofer que se llevó su carta le alcanza «Voy. Sola. L. E.» y dice que una señora le dio la hoja en la terminal de Bariloche. El lunes mira la obra de enfrente y estima que pierde unos once minutos al comparar la radio con el reloj que atrasó a ojo. El obrero que recuerda con la pala en alto está en el suelo. Tomás deja de atribuir sus huecos a la muerte, ajusta los relojes, da cuerda al de bolsillo y cierra la cortina de día por primera vez desde 1953.
 
 Lucía llega sola, mide la taza y registra los atrasos. Al oír que un marino retirado estuvo allí el segundo lunes del mes, consulta el teléfono. La visita apunta a Pedro. Tomás calla lo de 1996. Lucía dice que en Córdoba tocó una piedra como la de Huemul y vio dos cuerpos en una cámara. Tomás niega saber dónde queda.
 

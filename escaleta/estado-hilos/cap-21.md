@@ -167,7 +167,7 @@ Tomás empuja los hechos. Interroga a Lucía, decide cuándo contar y cuándo cr
 | el cronómetro de Raúl y la planilla | cap-21, escena 4. Van en la bolsa. En la visera Lucía saca la planilla para anotar las tres horas |
 | el termómetro de contacto y el teléfono de Lucía | cap-21, escena 2. Mide la taza y guarda el aparato. Consulta el teléfono y lo devuelve al bolsillo de la campera |
 | la carta de Tomás | cap-21, escena 2. El sobre asoma del bolsillo de la campera de Lucía |
-| la hoja del chofer | cap-21, escena 2. Debajo del azucarero desde el jueves |
+| la hoja del chofer | cap-21. El chofer dice que se la dio una señora en la terminal de Bariloche. Queda debajo del azucarero desde el jueves |
 | los relojes de la cocina y de la mesa de luz, y el péndulo | cap-21, escena 3. Tomás vuelve a cotejar los relojes con la radio antes del alba |
 | el reloj de bolsillo de Anselmo | cap-21, escena 4. Contra el pecho de Tomás al entrar |
 | la estufa de Tomás | cap-21, escena 4. Brasas cubiertas antes de salir |
@@ -191,11 +191,11 @@ Capítulos desde el último respiro: 0. Tomás lleva a la Chola al vecino y le h
 - **A-17. Cálculo del túnel.** «Con dos máquinas y hombres pagados por día, a Tomás la cuenta le dio menos de una semana.» La beta quitó la frase que atribuía el cálculo al ruido del lunes. La ficha de cap-21 todavía lo da por errado porque el compresor sigue el martes de noche. En la página, menos de una semana es la estimación de Tomás. El compresor en marcha sostiene la urgencia de Lucía en cap-22.
 - **A-18. Linterna de Tomás.** La página vigente muestra su linterna de mano en el muelle y al bajar a la visera. Salió la procedencia del clavo de la puerta que registra la ficha de cap-22. El objeto y su uso siguen en página.
 - **A-19. El recuerdo del mar.** «Me lo contaba en la lancha, mientras.» La corrección post-beta ubica allí la conversación de 1952, como en cap-00. Las referencias al galpón como lugar de esa conversación quedaron desactualizadas. El pedido de ayuda en alemán ocurre después, en la cámara.
-- **A-20. Las veintisiete mañanas.** Si se cuentan de corrido hasta el lunes 29 de junio inclusive, empiezan el miércoles 3. Coincide con `dossiers/cap-21.md`. La fila de `biblia/cronologia.md` aún da dos posibles días de comienzo con días de semana incorrectos.
+- **A-20. Las veintisiete mañanas.** Si se cuentan de corrido hasta el lunes 29 de junio inclusive, empiezan el miércoles 3. Coincide con `dossiers/cap-21.md`. Ese comienzo queda como deducción en `biblia/cronologia.md`.
 
 **Arrastre de los recierres anteriores.** A-1 a A-5 y A-9 a A-11 quedan cotejadas con cap-22. La luna se abre sobre el bote, el haz busca a la ida, Tomás ya está en el umbral al comienzo de cap-22, Lucía lleva linterna de mano y sabe lo del muchacho y de la vigilancia. Las medias secas salen del bolsillo de Tomás en cap-22. A-7 y A-8 siguen como datos para las fichas. La obra llevaba unos días instalada y el reloj de la cocina empezó a atrasarse hace seis o siete inviernos.
 
-**A-6 y A-12 a A-16.** En cap-22 el mensaje de Nadia entra en el agua, frente a la punta, y se abre bajo la visera. Gastón escribe por su cuenta y Lucía recuerda que escribió la cuenta esa mañana. La hoja del chofer sigue debajo del azucarero. El subtexto de la excusa se sostiene con la hoja en la mesa y con Tomás llevando la valija al pasillo. El silencio sobre la cifra queda en «Tomás le llenó la taza.»
+**A-6 y A-12 a A-16.** En cap-22 el mensaje de Nadia entra en el agua, frente a la punta, y se abre bajo la visera. Gastón escribe por su cuenta y Lucía recuerda que escribió la cuenta esa mañana. La hoja del chofer sigue debajo del azucarero. Tomás lleva la valija al pasillo y la hoja queda en la mesa. El silencio sobre la cifra queda en «Tomás le llenó la taza.»
 
 **Nota de continuidad anterior.** Tomás ubica a Pedro donde está sentada Lucía, junto a la ventana. En cap-16 Pedro eligió la silla que daba a la puerta y Tomás se sentó en el banco de la ventana.
 

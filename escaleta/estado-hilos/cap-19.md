@@ -209,5 +209,5 @@ Capítulos desde el último respiro 0. La llamada a Susana da un breve descenso 
 
 - Cap-20 sigue a Pedro en Buenos Aires. Todavía no sabe nada de la ronda. Su último mensaje del martes 9 en el teléfono de Lucía es «Después le cuento.»
 - Wade oyó la medición del péndulo de boca de Lucía. El conocimiento del bolsillo viene de las fotos de la planilla (P-507). Los doscientos mil dólares fueron la oferta a Ismael.
-- Lucía tiene el pasaje a Córdoba con combinación a Bariloche, la astilla, la planilla, el cronómetro y la hoja para Tomás. En cap-21 se fija la encomienda. Julián y la piedra siguen ausentes al cierre.
+- Lucía tiene el pasaje a Córdoba con combinación a Bariloche, la astilla, la planilla, el cronómetro y la hoja para Tomás. En cap-21 el chofer dice que recibió la hoja de una señora en la terminal de Bariloche. Julián y la piedra siguen ausentes al cierre.
 - Alertas de espera H-08 (7), R-17 (9) y Javier y Brandt (19). Para las imágenes de Capilla, ver `resumenes/cap-19.md`.

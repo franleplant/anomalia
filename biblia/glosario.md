@@ -197,7 +197,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la faja | «una faja naranja enrollada»; «¡Eslingas!» | la eslinga de faja que revolea uno del malacate y resbala por la curva del casco | cap-33 | término náutico, sin glosa; *eslinga* solo en el grito y en la respuesta de Pedro |
 | la de Cosquín | la de Cosquín; «una mujer con dos termos en bandolera» | la peregrina que ceba mate a los que vuelven, un termo dulce y uno amargo «para no mezclar» | cap-33 | sin nombre; «¿Dulce o amargo, corazón?»; «Yo soy de Cosquín.» |
 | Cosquín | Cosquín | ciudad de las sierras de Córdoba, de donde es la peregrina de los termos | cap-33 | — |
-| la chica de los nombres | «la chica de los nombres»; «una chica sin pelo que decía nombres»; «Una muchacha rapada, con un cartón colgado del cuello» | lo que el testigo tiene en primer plano para casi todos los que vuelven | cap-33 | nadie la nombra; Dekker: «La del protocolo. La del cartón» (desde el recierre sobre v18; antes `Era la del protocolo`) |
+| la chica de los nombres | «la chica de los nombres»; «una chica sin pelo que decía nombres» | la figura que describen casi todos los que vuelven | cap-33 | Lucía oye la voz y la reconoce por los testimonios. Dekker: «La del protocolo. La del cartón» |
 | la planilla (de Lucía), textos de cap-33 | «22.30 3 linternas al vecino. ¿Llamó?» y «Muchacho con farol, rompiente» | Gastón asienta los turnos, los regresos y la señal. Lucía agrega lo que vio, las dos horas veinte de ausencia de Pedro y la una y diez del turno de Kreimer | cap-33 | La hora de Facundo y el Kp 2 los dice Gastón. La hora del relevo de Malena la da la narración |
 | Huntsville | Huntsville | adonde Caroline dice que se lleva el casco si se va al fondo | cap-33 | — |
 | Alabama | «un depósito de Alabama» | adonde, según Olaciregui, se lo llevan «los yanquis» | cap-33 | — |
@@ -211,7 +211,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la grúa (del pontón) | el pontón con la grúa | la que saca el casco del agua con dos eslingas, a la mañana | cap-34 | ver «el pontón» (cap-28) |
 | los buzos | «los buzos de traje negro» | los de Prefectura, para el reconocimiento | cap-34 | — |
 | la camilla de troncos | «una camilla hecha con dos troncos blanqueados y una manta atada» | donde llevan a Pedro desde la madrugada; Prefectura trae después «una camilla de verdad» | cap-34 | — |
-| contraalmirante (R) | «contraalmirante Olaciregui» y «contraalmirante retirado» (dichos), «contraalmirante (R)» (escrito) | el grado de Ernesto Olaciregui | cap-31 | Medina lo dice por primera vez al identificar al jefe en el lugar. El oficial escribe el grado en el parte de Pedro en cap-34 |
+| contraalmirante (R) | «contraalmirante Olaciregui» y «contraalmirante retirado» (dichos), «contraalmirante (R)» (escrito) | el grado de Ernesto Olaciregui | cap-31 | Medina dice «el contraalmirante Olaciregui» al identificar al jefe en el lugar. En cap-34 se precisa que está retirado y el oficial escribe «contraalmirante (R)» en el parte de Pedro |
 | voladura | «Voladura. Ponga voladura.» | lo que Pedro hace escribir en lugar de «Derrumbe» | cap-34 | — |
 | «Al tiro» | «Al tiro, caballero.» | Tomás a Pedro, al mandarlo con Malena | cap-34 | giro chilote de su voz |
 | la enfermera (Nadia) | «La enfermera» | Nadia, en boca de la teniente («La enfermera dijo: «Los que tiemblan, de este lado».») y de Pedro («La enfermera es testigo.») | cap-34 | en cap-34, «la doctora» es Lucía, nunca Nadia (deriva de cap-34 v3, P-3) |
@@ -775,7 +775,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | la piedra de la veta blanca | la piedra de la veta blanca | la referencia de Lucía en el borde del banco, a seis pasos del casco (P-071) | cap-22 | «una piedra con una veta blanca» la primera vez. La gota queda quieta a tres pasos del casco y la gotera sigue cayendo más allá de la piedra |
 | Kp | Kp | índice de actividad geomagnética | cap-33 | en el chat de cap-22 Gastón menciona actividad geomagnética; en cap-33, en la planilla, «Kp 2. Noche de sobra quieta» (no `Kp 0`) |
 | notas de servicio de Pedro | las notas de servicio (de Pedro) | notas a mano, privadas y sin firma, de 1984 a 2026; en castellano, los epígrafes de la Parte Tres; Pedro se las da a Malena en cap-38  («Publicalas.») | epígrafe de cap-16 | fechas con día y mes en cifras y el año en dos («28.6.84.»); horas de 24 con punto («23.40»); números en cifras («4 min.»); nunca nombran la bitácora ni qué puerta |
-| C.N. | el C.N.; «el C.N. Olaciregui» | capitán de navío, abreviado, en la nota de 1996 | epígrafe de cap-16 | con puntos, como «C.C.» en el recibo; en la nota de 2021 Olaciregui va sin grado |
+| C.N. | «el C.N.» | capitán de navío, abreviado, en la nota de 1996 | epígrafe de cap-16 | con puntos, como «C.C.» en el recibo. El apellido lo da Pedro en cap-16. En la nota de 2021 Olaciregui va sin grado |
 | el anciano | un anciano | Tomás en la nota de 1996 | epígrafe de cap-16 | sin nombre en la nota |
 | el doctor del Centro | «un doctor del Centro» | el destinatario del sobre de 1997 (Kreimer, HS-16) | epígrafe de cap-17 | sin apellido en la nota (P-018, RV-05) |
 | el capellán de la Base | el capellán (de la Base) | el que da el responso en el velorio de Silvia, 9/10/2021 | epígrafe de cap-22 | sin nombre; minúscula |

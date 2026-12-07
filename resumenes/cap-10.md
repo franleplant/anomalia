@@ -8,7 +8,7 @@ El miércoles, la orden basada en la denuncia de la CNEA cita una sesión bajo e
 
 El jueves, en Melipal, encuentra bajo el forro del estuche una nota de Raúl con tres pares de horas de noviembre de 1997. La primera noche va del 18 a las 22.40 al 19 a la 01.10. Abajo lee «en Constituyentes, la mitad». Pedro le escribe cada día; ella ignora dos llamadas de «M. Freire, *La Sonda*». El viernes, Gastón dibuja una Anomalía que camina y se ahonda, con otra mancha cerca de África. Mar del Plata y Buenos Aires, más adentro que Bariloche. Él pregunta si ella lo exonera. Lucía calla.
 
-Esa noche, el del camión la agarra de la muñeca en el supermercado. Ella detiene su mano; al soltar la astilla, ambos ven a la muchacha rapada y pierden veinticuatro minutos. Durante la visión Lucía siente la mano de él en su muñeca, ajena a la escena que está viendo. Él huye sin la astilla. Lucía recoge su guante, se descompone ante el volante y llama a Pedro. Al alba le muestra la nota. Ella quiere medir donde la Anomalía sea más honda; Pedro propone Mar del Plata, donde vive su padre. Salen en su auto.
+Esa noche, el del camión la agarra de la muñeca en el supermercado. Ella detiene su mano; al soltar la astilla, ambos ven a la muchacha rapada y pierden veinticuatro minutos. Al soltar, la presión de la mano de él en la muñeca es lo único que le queda de afuera. Ahora ve a la muchacha de frente y cuenta cuatro nombres y cuatro números. El 3 de mayo la había oído de lejos y de perfil. Él huye sin la astilla. Lucía recoge su guante, se descompone ante el volante y llama a Pedro. Al alba le muestra la nota. Ella quiere medir donde la Anomalía sea más honda; Pedro propone Mar del Plata, donde vive su padre. Salen en su auto.
 
 ## Qué aprende y qué cambia
 

@@ -4,7 +4,7 @@
 
 ## Qué pasa
 
-El lunes, Tomás Yáñez reconoce a Pedro como el chofer de Olaciregui de los noventa y le cierra la puerta. Pedro recuerda el paquete de confitería y la orden de esperar. El domingo a la noche, ya perdida la visita, Pedro se lo había avisado a Rosa. Él era el cabo de guardia del recado. Vuelve a golpear: es hijo del marinero que firmó en 1945 el recibo de un cuaderno destinado a destruirse. Tomás lo deja entrar.
+La nota del 5 de mayo de 1996 dice que Pedro llevó al C.N. a tomar el té con un anciano. El lunes, Tomás Yáñez reconoce al chofer y le cierra la puerta. Pedro recuerda que su jefe era Olaciregui, el paquete de confitería y la orden de esperar. El domingo a la noche, ya perdida la visita, Pedro se lo había avisado a Rosa. Él era el cabo de guardia del recado. Vuelve a golpear: es hijo del marinero que firmó en 1945 el recibo de un cuaderno destinado a destruirse. Tomás lo deja entrar.
 
 Durante el té, Tomás lee el recibo y cuenta que en 1952 ayudó a su padre lanchero a transportar un cajón con flejes y sin luces. Iban un civil que mandaba y dos alemanes. Tomás alumbró con un farol: «A uno lo dejamos vivo.» Calla el contenido y el destino. Su padre se ahogó al año siguiente. Con los ojos en la ladera, queda inmóvil a mitad de frase; el té se enfría. Pedro lo atribuye a la edad. Tomás pide que vaya la física sola y advierte que quien llevó a Pedro ya lo conoce.
 
@@ -14,7 +14,7 @@ El martes, Pedro pide a Malena que investigue al visitante anual. Ella detecta s
 
 - **Pedro:** conoce parte del traslado de 1952 y ve la actividad de buceo; le debe a Tomás avisar a Lucía.
 - **Tomás:** conoce el vínculo de Pedro con Javier, Zubiría y el recibo; sabe que vino solo.
-- **Malena:** obtiene nombre, lugar y patrón de visitas; reconoce la mentira paterna. **Lucía:** recibe solo la ubicación de Pedro.
+- **Malena:** obtiene el nombre de Tomás, la ubicación del puesto y el patrón de visitas. Reconoce la mentira paterna. **Lucía:** recibe solo la ubicación de Pedro.
 
 **Apertura:** diálogo y portazo. **Cierre:** imagen. Última oración: «Cuando levantó la vista del papel, el agua junto a la piedra estaba lisa.»
 

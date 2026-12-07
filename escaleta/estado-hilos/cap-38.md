@@ -19,7 +19,7 @@
 | H-11 La Anomalía | La última medición discutida es la caída local de julio en cap-37. En este capítulo se conoce la crecida y el aplazamiento de la excavación | 1 |
 | H-12 Hanna y los nombres | El cuaderno llega a 211 nombres distintos. Las cruces señalan los dichos por dos o más personas. Gross-Rosen considera compatibles los datos con un subcampo de mujeres cuya lista nominal probablemente se perdió en 1945 | 0 (cierra) |
 | H-13 La ley | En el pabellón la jueza incorpora el cuaderno y la piedra, cita a los 180 de la planilla, remite lo de Lucía y queda por evaluar a Pedro y Malena. El 24/9 la astilla queda asentada como propiedad de la familia. Pedro se la entrega a Lucía el 4/10. La audiencia por el pedido estadounidense queda suspendida. El destino del núcleo sigue abierto | 0 |
-| H-14 La mujer de la bahía | Pedro espera la palabra de Javier en los dictados. Lucía pide las fotocopias al despertar y busca el 28/3 a las 03.40. El 7/10 Javier vuelve a pronunciarla delante de Pedro y Rosa. Rosa explica cómo la registra. Lucía queda con la astilla dentro del pañuelo anudado | 0 |
+| H-14 La mujer de la bahía | Lucía pide las fotocopias al despertar y busca el 28/3 a las 03.40. El 7/10 Javier vuelve a pronunciarla delante de Pedro y Rosa. Rosa explica cómo la registra. Lucía queda con la astilla dentro del pañuelo anudado | 0 |
 | H-15 La guardia | Marco del pabellón, silla del hospital y madrugada del hotel. Frente a la Base, Pedro se da vuelta y señala el galpón de 1984. El lunes 12 duerme de corrido | 0 (cierra) |
 | H-16 Los epígrafes | Pedro oye a Lucía dictar al teléfono el registro de Tomás. La duración se dice en palabras y queda en cifras en el epígrafe de cap-37 | 0 |
 
