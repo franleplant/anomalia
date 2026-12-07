@@ -27,3 +27,17 @@ Fuentes: `informes/refinado/plan-v10-global.md` (sin filas para cap-27), `inform
 **No atendido.**
 - «—Al viejo lo mataron adentro —dijo Tomás—. El del sobretodo. El del castellano de diccionario.»: ancla entera, no se toca.
 - «Yo fui al Brazo en junio, a su cocina…»: ancla entera; queda.
+
+## Arreglos de verificación (vuelta 10)
+
+- BLOQUEANTE · «se le hizo neumonía, y Malena había esperado a que pudiera hablar para grabar lo del 52 con su nombre.» → «se le hizo neumonía.» Queda el enlace Brazo-internación; el propósito lo dice Malena («Va en la nota, con su nombre»).
+- AJUSTA · «Se subió la frazada» → «Tomás se subió la frazada».
+- AJUSTA · «Lo grabado se había guardado. Enchufó el teléfono en la cabecera y siguió» → «Enchufó el teléfono en la cabecera, miró la pantalla y dijo que lo grabado se había guardado. Siguió».
+- AJUSTA · «Tomás miró solo los días. En el medio había un año, un ochenta y cuatro, … y siguió bajando.» → «Tomás bajó por la columna fijándose en los días. En el medio había un año, un ochenta y cuatro, con la tinta más negra que la de arriba.»
+- AJUSTA · «Puso él los saquitos y el agua» → «Puso un saquito en cada vaso y sirvió el agua».
+- BLOQUEANTE · «con los papeles de la noche anterior para que Malena los fotografiara antes del vuelo» → fuera; al sacar los papeles, la señora pide: «—Fotografíelos antes de que él se suba al avión».
+- AJUSTA · «—La misma letra —dijo Malena—. Esto prueba lo del barco.» → «—La anotación de la carbónica y el recibo son de la misma mano —dijo Malena—. Y la hoja del seis dice que bajaron carga en la costa. Eso prueba lo del barco.»
+- BLOQUEANTE · «Si hay que pararlo, va a ser con el agua encima.» → «Si se les va al agua y hay que pararlo, va a ser con el agua encima.»
+- AJUSTA · «lo abrió contra el de arriba de la puerta» → «lo abrió y comparó la hora con la del reloj de arriba de la puerta».
+
+Siembras: `consulta.py siembras-version cap-27 45` → sin pérdidas.

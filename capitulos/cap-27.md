@@ -2,13 +2,13 @@
 
 —Del lado bueno, si no le molesta.
 
-Malena bajó el teléfono y dejó la grabación andando. Tomás le mostró el brazo derecho, el del suero, con el moretón violeta alrededor de la cinta, y volvió la cara hacia el otro lado. La otra cama de la habitación estaba vacía, con el colchón forrado en plástico. Era jueves y feriado. Se subió la frazada hasta el pecho y le estiró las arrugas, como si recibiera visita.
+Malena bajó el teléfono y dejó la grabación andando. Tomás le mostró el brazo derecho, el del suero, con el moretón violeta alrededor de la cinta, y volvió la cara hacia el otro lado. La otra cama de la habitación estaba vacía, con el colchón forrado en plástico. Era jueves y feriado. Lo habían internado el sábado, cuando la fiebre que se había traído del Brazo se le hizo neumonía. Tomás se subió la frazada hasta el pecho y le estiró las arrugas, como si recibiera visita.
 
 —Lo estoy grabando, eh —dijo Malena.
 
 —Ya sé, señorita. Deje que me peine.
 
-En cinco días de neumonía, el pelo se le había parado del lado de la almohada. Malena apoyó el teléfono parado contra la jarra de agua de la mesa de luz, lo enderezó y se sentó en el borde de la silla.
+En cinco días de neumonía, el pelo se le había parado del lado de la almohada. Malena apoyó el teléfono contra la jarra de agua y se sentó en el borde de la silla.
 
 —¿Y la Chola? —dijo Tomás.
 
@@ -56,7 +56,7 @@ Ella cerró la carpeta.
 
 El teléfono se quedó sin batería.
 
-—La puta madre —dijo Malena. Enchufó el teléfono en la cabecera y lo dejó sobre la almohada, al lado de la oreja de él. Comprobó que la grabación se había guardado y volvió a grabar, solo el audio.
+—La puta madre —dijo Malena. Enchufó el teléfono en la cabecera, miró la pantalla y dijo que lo grabado se había guardado. Siguió solo con el audio, con el aparato en la almohada, al lado de la oreja de él.
 
 —Desde «me fui para atrás» —dijo.
 
@@ -70,7 +70,7 @@ Entró la enfermera de la guardia del feriado, una muchacha de Zapala.
 
 —Declare con el termómetro puesto, entonces.
 
-Se lo calzó debajo del brazo, le tocó la bolsa del suero con un dedo para ver cuánto quedaba y se fue diciendo que a las doce pasaba la sopa, que no se la dejara como ayer. Con el termómetro apretado, Tomás no podía levantar el brazo.
+Se lo calzó debajo del brazo y se fue diciendo que a las doce pasaba la sopa, que no se la dejara como ayer. Con el termómetro apretado, Tomás no podía levantar el brazo.
 
 —Al alba, mi padre tenía las manos negras de tierra. Hasta acá. —Se marcó la muñeca con la otra mano, y después la frente, arriba de la ceja—. Y una raspadura acá, fresca, con la sangre todavía brillando. Nunca le pregunté de qué.
 
@@ -78,7 +78,7 @@ Se calló, y Malena lo dejó callar.
 
 —La cueva está debajo de la ladera de enfrente de donde estaba mi casa —dijo Tomás—, a la altura del agua. Se entra por abajo de una piedra grande, cuando el lago está bajo. Los cuerpos de los dos alemanes siguen adentro. Eso es lo que usted vino a buscar, y ya está dicho.
 
-Malena sacó del bolso una tableta, la prendió y se la puso sobre la frazada, encima de las rodillas.
+Malena le puso sobre la frazada una tableta prendida.
 
 —Esto lo fotografió mi papá en un archivo de la Marina —dijo—. Una hoja que dice «Bautismo»: apellidos y fechas. ¿Le dice algo algún apellido?
 
@@ -88,7 +88,7 @@ Era una hoja larga, escrita a máquina. A la izquierda había apellidos de ofici
 
 —¿Y las fechas?
 
-A la derecha estaban las fechas. Eran todas de mayo. Tomás bajó por la columna con la uña. Se fijó en los días: un cuatro, un siete, un dos, un seis, un tres. En el medio había un año, un ochenta y cuatro, con la tinta más negra que la de arriba, y siguió bajando.
+A la derecha estaban las fechas, todas de mayo. Tomás bajó por la columna fijándose en los días. En el medio había un año, un ochenta y cuatro, con la tinta más negra que la de arriba.
 
 —Ninguna pasa del siete —dijo.
 
@@ -116,9 +116,7 @@ Malena no contestó. Apagó la tableta y la metió en el bolso. Tomás no le exp
 
 —El visitante se sentaba siempre en la misma silla. La que da a la ventana, de frente a la ladera. Yo me sentaba de espaldas, sirviendo.
 
-Malena tocó la pantalla del teléfono para ver si seguía grabando.
-
-—¿Quiere que corte algo?
+—¿Quiere que corte algo? —dijo Malena.
 
 —Nada. Déjelo así, con los dos nombres. El de mi padre y el mío.
 
@@ -142,7 +140,7 @@ Se acercó a la cama y le dio la mano con las dos, la izquierda encima, cuidánd
 
 —En un pueblo se sabe todo. Usted me lo enseñó.
 
-Salió al pasillo y volvió con la enfermera, que traía un termo y dos vasos de plástico. El visitante le dio las gracias llamándola Romina. Puso él un saquito en cada vaso y sirvió el agua. Dejó un vaso en la mesa de luz, al alcance de Tomás, y se sentó con el otro en la silla de la ventana, la que daba a la calle.
+Salió al pasillo y volvió con la enfermera, que traía un termo y dos vasos de plástico. El visitante le dio las gracias llamándola Romina. Puso un saquito en cada vaso y sirvió el agua, le dejó un vaso a Tomás en la mesa de luz y se sentó con el otro en la silla de la ventana, la que daba a la calle.
 
 —¿Y la Chola?
 
@@ -198,9 +196,9 @@ El visitante dejó el vaso en la mesa de luz, a medio tomar, al lado del suyo. S
 
 * * *
 
-A la noche, con la luz del pasillo prendida, Tomás sacó de abajo de la almohada el reloj de bolsillo de su padre, el de tapa de níquel con el tiento por cadena. Era lo único que había salido entero del fuego, porque lo llevaba encima la noche del bote, con la señora. Desde la cabaña no lo había abierto. Abrió la tapa para ponerlo en hora con el reloj de pared, encima de la puerta.
+A la noche, con la luz del pasillo prendida, Tomás sacó de abajo de la almohada el reloj de bolsillo de su padre, el de tapa de níquel con el tiento por cadena. Era lo único que había salido entero del fuego, porque lo llevaba encima la noche del bote, con la señora. Desde la cabaña no lo había abierto. En el Brazo a veces le parecía atrasado. Abrió la tapa para ponerlo en hora con el reloj de pared, encima de la puerta.
 
-No hizo falta. Las agujas del de su padre iban con las de la pared, minuto por minuto. En el Brazo a veces le parecía atrasado.
+No hizo falta. Las agujas del de su padre iban con las de la pared, minuto por minuto.
 
 Se quedó mirándolo con la tapa abierta hasta que entró la enfermera de la noche a cambiarle la bolsa del suero. Pasó la noche despierto.
 
@@ -250,17 +248,27 @@ Llegaron pasado el mediodía en el auto de la señora. Entraron juntos, sin cede
 
 —¿Quedó grabado? —le dijo la señora a Malena.
 
-—Todo. Lo del 52 ayer, y hoy lo del padre, con la tos y todo —dijo Malena, que seguía tecleando.
+—Todo. Lo del 52 ayer, y hoy lo del padre, con la tos y todo —dijo Malena.
 
-La señora dejó un papel fino junto a la computadora. El marino desdobló el suyo al lado y Malena los fotografió juntos. La señora le alcanzó después la hoja con un seis a lápiz en la esquina y Malena la fotografió también.
+La señora dejó un papel fino junto a la computadora y el marino desdobló el suyo al lado.
+
+—Fotografíelos antes de que él se suba al avión —dijo la señora.
+
+Malena los fotografió juntos, y después la hoja con un seis a lápiz en la esquina que le alcanzó la señora.
+
+—La anotación de la carbónica y el recibo son de la misma mano —dijo Malena—. Y la hoja del seis dice que bajaron carga en la costa. Eso prueba lo del barco. Lo de su padre, todavía no.
+
+—El casco está a la altura del lago —dijo el marino—. Si se les va al agua y hay que pararlo, va a ser con el agua encima.
+
+La señora no lo miró.
 
 —¿Cuánto aguanto yo en el agua a cinco grados, quieto? —dijo el marino.
 
-Sin mirar al marino, la señora abrió sobre la frazada una hoja cuadriculada llena de números, la de mayo: la yerba que había parado con la astilla y los minutos que ella había tardado en volver.
+La señora abrió sobre la frazada una hoja cuadriculada llena de números, la de mayo: la yerba que había parado con la astilla y los minutos que ella había tardado en volver.
 
 —Un kilo, un minuto, con la astilla: veinticinco minutos, en mayo. Haga la cuenta.
 
-—Ya la hice —dijo el marino.
+—Ya la hice —dijo el marino—. Lo que no sé es cuánto pesa lo que hay que parar.
 
 —Entonces no me la pregunte a mí.
 
@@ -272,11 +280,11 @@ El marino siguió al pie de la cama, con el bolso en el hombro.
 
 —Don Tomás —dijo—. Lo de su casa. Yo fui al Brazo en junio, a su cocina, y por mi teléfono supieron lo de la carta. Tenía ahí las fotos de la que usted le mandó a ella.
 
-En la posdata de esa carta Tomás había escrito que en su casa se le atrasaban los relojes. Sacó de abajo de la almohada el reloj de su padre. Lo abrió, miró las agujas y miró el reloj de arriba de la puerta.
+En la posdata de esa carta Tomás había escrito que en su casa se le atrasaban los relojes. Sacó de abajo de la almohada el reloj de su padre, lo abrió y comparó la hora con la del reloj de arriba de la puerta.
 
 —Acá no atrasa —dijo.
 
-Lo cerró y lo guardó debajo de la almohada. El marino se acomodó el bolso, le dijo que lo iba a llamar por Malena y salió detrás de la señora. Malena volvió a escribir.
+El marino se acomodó el bolso, le dijo que lo iba a llamar por Malena y salió detrás de la señora.
 
 Tomás oía sin atenderla la radio de la enfermería: un submarino alemán rendido en Mar del Plata hacía ochenta y un años, y la temperatura del pueblo.
 

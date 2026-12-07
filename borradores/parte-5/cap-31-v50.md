@@ -1,6 +1,6 @@
 # Las mantas
 
-El martes a la mañana, las mantas estaban en el piso de la sala grande del ahumadero, dobladas en cuadrados, en filas de doce. Lucía las contaba en voz baja, de pie entre las filas, con el cronómetro de su padre en la mano izquierda y el pulgar lejos del botón. Todas juntas pesaban menos que una bolsa de leña. Doscientas sesenta y cuatro.
+Pedro la había llamado el lunes a la noche desde el fijo del vecino: Olaciregui iba a hundir el casco el miércoles a la noche, y si no podía, a cerrar la galería. El martes a la mañana, las mantas para la espera estaban en el piso de la sala grande del ahumadero, dobladas en cuadrados, en filas de doce. Lucía las contaba en voz baja, de pie entre las filas, con el cronómetro de su padre en la mano izquierda y el pulgar lejos del botón. Todas juntas pesaban menos que una bolsa de leña. Doscientas sesenta y cuatro.
 
 —No alcanzan —dijo Facundo desde la puerta de la cocina.
 
@@ -38,7 +38,7 @@ Soltó la muñeca y dejó la mochila en el piso.
 
 —Y nadie toca —dijo Nadia.
 
-Facundo trajo de la cocina la pila de cartones de las cajas de trucha, se la puso a Nadia a los pies y volvió adentro. Nadia se arrodilló entre las filas y empezó a separar las mantas, una para cada cartón. Lucía se agachó del otro lado de la fila.
+Facundo trajo los cartones de la cocina. Nadia se arrodilló entre las filas y empezó a separar las mantas, una para cada cartón. Lucía se agachó del otro lado de la fila.
 
 —La pregunta del papel de Julián, «Quién te tocó», era mía —dijo.
 
@@ -64,7 +64,7 @@ Nadia dejó un par de mantas a medio separar.
 
 Lucía tenía el cronómetro en la mano, parado. Lo guardó.
 
-—Si alguien tiene que meterse al agua, la primera soy yo.
+—No lo toco. Pero si alguien tiene que meterse al agua, la primera soy yo.
 
 —Entonces le tomo el pulso antes de que entre. —Nadia se colgó la mochila del hombro—. Y cuando sale.
 
@@ -86,13 +86,13 @@ Ismael la esperaba al pie del primer colectivo, con la campera de *jean* sobre l
 
 —El solsticio fue suyo —dijo Ismael, más bajo.
 
-—Mañana a la noche van a bajar el casco de la ladera a una barcaza, en la playa del Brazo —dijo Lucía—. Los necesito sentados sobre la rampa, en los bordes de la chapa, con el centro libre por donde baja, y que no dejen levantar la rampa ni llevarse el casco hasta las diez del jueves, cuando llega la jueza.
+—Mañana a la noche van a bajar el casco de la ladera a una barcaza, en la playa del Brazo —dijo Lucía—. Los necesito sentados sobre la rampa de la barcaza, en los dos bordes de la chapa. Con gente encima, la rampa no se levanta y la barcaza no sale. El centro queda libre, que es por donde baja el casco. Hasta las diez del jueves, cuando llega la jueza.
 
 —Sentados —dijo Ismael.
 
 —¿Sentados en la nieve, con los armados de la obra en la ladera? Nos quiere de colchón, maestro. Sentaditos adelante, para que los de arriba lo piensen dos veces.
 
-—Con trescientas personas mirando, nadie tira —dijo Lucía.
+—Los quiero adelante, donde se vean —dijo Lucía—. Si tiran, van a tirar delante de trescientos.
 
 —A nosotros nos sacaron tres autos por llevar con qué cuidarnos. —Funes se acomodó la mochila—. Hay una huella de ripio que sale a la 231 sin pasar por acá. La columna pasa de noche, y pasa como tiene que pasar.
 
@@ -124,7 +124,7 @@ Ismael tardó en contestar. Un colectivo de línea pasó por el carril de enfren
 
 —Maestro —dijo Funes.
 
-Se llevó dos dedos a la boca y silbó. Los hombres de las camionetas tiraron el mate en la nieve y subieron. Funes subió el último. Las dos camionetas dieron la vuelta en la banquina y se fueron hacia Dina Huapi. Ningún gendarme las paró.
+Se llevó dos dedos a la boca y silbó. Los hombres de las camionetas tiraron el mate en la nieve y subieron. Funes subió con ellos. Las dos camionetas dieron la vuelta en la banquina y se fueron hacia Dina Huapi. Ningún gendarme las paró.
 
 Lucía subió al primer colectivo. Adentro olía a ropa húmeda y a sopa de sobre. Les dijo desde el pasillo lo de la nave, y nadie contestó. Una mujer de la tercera fila levantó la mano.
 
@@ -138,7 +138,7 @@ Cuando Lucía bajó, el jefe del retén le leía a Ismael la libreta de requisas
 
 * * *
 
-Desde el patio del vecino se veía, del otro lado de la punta, la chapa retorcida de la casa de Tomás. Gastón clavó ahí el trípode, de cara a la playa, y puso la consola bajo el alero. La Chola lo miraba desde la ventana de la cocina, y el auto de Pedro no estaba.
+De vuelta del retén, Gastón paró en lo del vecino, en el Brazo, frente a la playa de la galería. Lucía se acordaba del mensaje que Gastón le había mandado cuando ella salió de la cámara: la caída del campo la había visto su estación y, a la misma hora, la de un amigo en Hermanus. Eso decía cuándo, pero no dónde. Desde el patio se veía, del otro lado de la punta, la chapa retorcida de la casa de Tomás. Gastón clavó ahí el trípode, de cara a la playa, y puso la consola bajo el alero. La Chola lo miraba desde la ventana de la cocina, y el auto de Pedro no estaba.
 
 —Bajó a La Villa después de comer —dijo el vecino.
 
@@ -148,7 +148,7 @@ Lucía se agachó junto a la consola. La línea de la pantalla tenía un temblor
 
 —¿Cada cuánto guarda?
 
-—Cada segundo, toda la noche, con la hora. Si mañana cambia el campo magnético en esa playa, queda acá.
+—Cada segundo, toda la noche, con la hora. Si mañana cambia el campo magnético en esa playa, queda acá. Después lo cotejo con Hermanus: si allá no cae, es de esta playa.
 
 —¿Y si no cambia?
 
@@ -172,7 +172,7 @@ La silla de Tomás estaba junto a la ventana, vuelta hacia la ladera de enfrente
 
 —Pedro sabe manejar una lancha.
 
-Tomás miró la bujía contra la luz, le sopló la punta y la volvió a enroscar.
+Tomás volvió a enroscar la bujía.
 
 —¿Y quién le va a decir dónde cae a pique la costa? ¿Usted?
 
@@ -180,21 +180,21 @@ Lucía se dio vuelta hacia el Brazo. Del muelle a la playa de la galería había
 
 —Nos lleva usted —dijo.
 
-—Al tiro —dijo Tomás, y le pidió al vecino que tirara otra vez de la cuerda.
+—Al tiro —dijo Tomás, y le pidió al vecino que tirara otra vez de la cuerda. El motor arrancó al primer tirón, parejo y sin humo.
 
 * * *
 
-Gastón se quedó en el Brazo con la estación y le prestó el auto a Lucía. A la noche, la mesa larga del ahumadero estaba cubierta de papeles. Malena había llegado esa tarde y tenía el teléfono apagado sobre la mesa, como le había pedido la teniente Medina. Dekker le pidió a Lucía las fotos de abril.
+Gastón se quedó en el Brazo con la estación y le prestó el auto a Lucía. A la noche, la mesa larga del ahumadero estaba cubierta de papeles. Querían saber dónde pensaba Olaciregui hundir el casco. Las notas de la isla podían darles una pista sobre lo que habían hecho con él en 1952. Malena había llegado esa tarde y tenía el teléfono apagado sobre la mesa, como le había pedido la teniente Medina. Dekker le pidió a Lucía las fotos de abril.
 
-—¿Las tiene en el teléfono? Las once hojas manuscritas del lote Huemul. Si alguien tuvo eso dos años en un laboratorio, habrá anotado el día en que dejó de andar.
+—¿Las tiene en el teléfono? Las once hojas manuscritas del lote Huemul. Perdón, pero si alguien tuvo eso dos años en un laboratorio, ¿no habrá anotado cuándo dejó de andar y qué hizo con él después?
 
 Lucía le pasó el teléfono. Dekker abrió la primera foto. Era la letra alemana de antes, apretada y en punta, con las palabras técnicas en letra latina.
 
-—La bola de acero queda en el aire mientras tengo la mano apoyada en Z —leyó Dekker—. Dice «mi laboratorio», «mi llave». Es Richter, el doctor de la isla. —Buscó en el protocolo de Pfister una página marcada y la abrió al lado del teléfono—. *Objekt Z*. En Silesia también llamaban Z al casco. —Pasó de foto—. Junto al cajón, los contadores de radiación se callan. Cuando me aparto, vuelven a contar. Y acá hay dos horas al margen, una arriba de la otra, y entre las dos falta la tarde. Richter no se acuerda de esa tarde, y los dos relojes la cuentan igual.
+—La bola de acero queda en el aire mientras tengo la mano apoyada en Z —leyó Dekker—. Dice «mi laboratorio», «mi llave». Es Richter, el doctor de la isla. —Abrió el protocolo de Pfister al lado del teléfono—. *Objekt Z*. En Silesia también llamaban Z al casco. —Dekker volvió a las notas de Richter—. Junto al cajón, los contadores de radiación se callan. Cuando me aparto, vuelven a contar. Y acá Richter anotó la hora de antes y la de después. Los dos relojes coinciden. Entre esas horas, a él le falta una tarde.
 
 —Pfister escribe *Aufhebung der Trägheit* —dijo Dekker—. Anulación de la inercia. Con esa palabra la empresa compró el proyecto. Y Richter, en la hoja once: Z nunca empujó nada.
 
-—Aquieta lo que uno tiene presente —dijo Lucía—. Lo que ve, lo que oye, lo que toca. Nada más.
+—Richter tenía la bola delante —dijo Lucía—. Z la sostenía quieta. Aquieta lo que uno tiene presente y quiere que se quede quieto. Lo que ve, lo que oye, lo que toca. Nada más.
 
 —¿Y la inercia?
 
@@ -206,7 +206,7 @@ Dekker siguió con la hoja once.
 
 —El viejo y el muchacho, los dos alemanes que vi en la cámara —dijo Lucía—. Tienen que haber sido ellos. Si bajaron el cajón, eso explica que las pruebas dejaran de dar. Lo habrán escondido en el agua, abajo del muelle, hasta noviembre, cuando lo cruzaron en la lancha del padre de Tomás.
 
-Tomó el lápiz y escribió en el margen de la planilla: «La comisión tenía razón. Richter también vio algo». Más arriba, en el mismo margen, estaba el «¿boyas?» del martes anterior.
+Anotó en el margen de la planilla: «La comisión tenía razón. Richter también vio algo».
 
 —Caroline le preguntó por las boyas de la Custodia —dijo Lucía—. El domingo una lancha de la empresa pasó una sonda a un largo de bote de la orilla, debajo de la galería. Lejos de las boyas.
 
@@ -214,15 +214,15 @@ Dekker buscó el croquis entre los papeles y apoyó el dedo junto a la playa.
 
 —Acá la costa cae a ciento y pico de metros. Hasta ahí llegan los vehículos de fondo de la empresa. Debajo de las boyas, no.
 
-Lucía escribió «¿playa?» al lado de «¿boyas?». El plan de la Custodia lo mandaba a lo hondo, debajo de las boyas; la empresa lo quería al pie de la playa, donde lo pudiera ir a buscar.
+—El plan dice que lo hunden en lo hondo —dijo Lucía—. Las boyas de la Custodia están sobre la fosa. Lo de la empresa lo saco de la sonda: lo quieren al pie de la playa, donde lo puedan ir a buscar.
 
 La teniente Medina desplegó al lado el plan impreso de la barcaza, con la rampa y las eslingas.
 
 —Olaciregui le puso fecha: el miércoles —dijo. En el croquis, las cargas estaban marcadas en el túnel; la teniente bajó el dedo por la ladera, desde la boca de tierra hasta donde el lunes habían apoyado la rampa. —Si se corta una eslinga en la pendiente, el casco baja por acá. Con ese peso no lo para nadie.
 
-Lucía rayó con el lápiz la franja de playa que quedaba debajo de la ladera, del pie de la rampa hasta el agua, hasta que el grafito brilló.
+Lucía rayó en el croquis la línea de caída, de la boca de tierra al pie de la rampa y por el centro de la chapa. Rayó también la franja de playa bajo la ladera, del pie de la rampa al agua.
 
-—Ahí no se sienta nadie. Van sobre la rampa, en los bordes de la chapa, la mitad de cada lado de la raya.
+—Ahí no se sienta nadie. Van en los bordes de la rampa, la mitad de cada lado de la raya.
 
 —¿Y lo que rueda? —dijo Facundo—. Se te cae una bolsa de papas y no se quedan donde cayó.
 
@@ -232,7 +232,7 @@ Lucía rayó con el lápiz la franja de playa que quedaba debajo de la ladera, d
 
 —Entonces no hay seguro.
 
-—La orden de volar la galería, si el casco no sale, la da el jefe en el lugar —dijo la teniente—. Por procedimiento.
+—Si no consiguen hundir el casco, queda la orden de volar la galería con lo que haya adentro —dijo la teniente—. Esa orden la da el jefe en el lugar. El miércoles, el jefe en el lugar es el contraalmirante Olaciregui.
 
 Pedro entró pasadas las once. Venía de La Angostura en su auto, y habló de pie.
 
@@ -240,7 +240,7 @@ Pedro entró pasadas las once. Venía de La Angostura en su auto, y habló de pi
 
 Malena miró el teléfono apagado y después a la teniente. Lo prendió igual, lo puso a grabar y lo dejó sobre el croquis, de cara a su padre.
 
-—Prometeme que no lo vas a tocar.
+—El casco, pa. Prometeme que no lo vas a tocar.
 
 —Afirmativo.
 
@@ -252,7 +252,7 @@ Pedro miró el teléfono.
 
 Malena cortó la grabación y se fue a dormir, y la mesa se vació detrás de ella.
 
-Pedro estaba del otro lado del croquis. Lucía le marcó con el lápiz el borde del bosque: las velas encendidas ahí, a las diez menos cuarto, eran la señal para la lancha.
+Pedro estaba del otro lado del croquis. Lucía le mostró el borde del bosque, arriba de la playa: ahí iban a esperar los de Ismael desde que bajaran de la senda. El miércoles a las diez menos cuarto encendían las velas y bajaban a los bordes de la rampa, y esas velas eran la señal para la lancha.
 
 —¿Y la lancha quién la lleva?
 
