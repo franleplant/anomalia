@@ -2,25 +2,21 @@
 
 > Se informa al Sr. Capitán de Navío (R) D. Pedro Freire que la documentación solicitada no se encuentra disponible para su consulta en razón de hallarse el archivo en proceso de reorganización. […] Oportunamente se comunicará […]
 
-El viernes 19 de junio, de vuelta en Mar del Plata, Pedro la leyó de pie en el pasillo de la oficina de personal de la Base, entre cajas de cartón con etiquetas de mudanza. A las nueve había pedido dos legajos, el de su padre y el del capitán de corbeta Zubiría, que le había hecho firmar el recibo a Javier, y la nota contestaba los dos con la misma frase. El teniente que se la había dado ya le hablaba, de espaldas, a un cabo con una caja contra el pecho.
+El viernes 19 de junio, de vuelta en Mar del Plata, Pedro la leyó de pie en el pasillo de la oficina de personal de la Base, entre cajas de cartón con etiquetas de mudanza. A las nueve había pedido dos legajos, el de su padre y el del capitán de corbeta Zubiría, que le había hecho firmar el recibo a Javier. Del Brazo traía la historia del cajón que Tomás había cruzado para la Marina en el 52. Zubiría había firmado el recibo de su padre y el remito del lote Huemul. La nota contestaba los dos pedidos con la misma frase. El teniente que se la había dado ya le hablaba, de espaldas, a un cabo con una caja contra el pecho.
 
 —Esa no. Esa va con las del 45, al pabellón del portón.
 
 El cabo dio media vuelta. Pedro guardó la nota y salió.
 
-En la guardia de la entrada habían colgado los carteles del centenario, uno por reja. Pedro caminó hasta el café de los retirados sin abrocharse la campera.
+En la guardia de la entrada habían colgado los carteles del centenario, uno por reja. Pedro caminó hasta el café de los retirados, donde pasaba las mañanas Basualdo, que había sido archivero de la Base hasta el 98.
 
 Basualdo estaba en la mesa de siempre, contra la ventana, con el diario abierto en los avisos fúnebres. Lo vio entrar, dobló el diario y salió a la vereda con el atado en la mano.
 
 —Capitán.
 
-—Usted fue archivero de la Base.
-
-—Hasta el 98.
-
 Prendió el cigarrillo con la espalda contra el viento. Pedro le dio la nota. Basualdo la leyó entera, con el cigarrillo en la boca, y se la devolvió por el mismo doblez.
 
-—Las cajas están en el pabellón del portón de carga —dijo Pedro—. ¿Tiene llave?
+—Las cajas están en el pabellón del portón de carga —dijo Pedro—. ¿Le quedó la llave?
 
 —La devolví cuando me retiré.
 
@@ -34,7 +30,7 @@ Pedro siguió en la vereda. Basualdo fumó, mirando el puerto.
 
 Tiró la ceniza al cordón.
 
-—Lo de Informaciones no fue nunca al archivo general, capitán. La Custodia, un grupo de Informaciones, lo guardaba aparte, en el Especial 45. El lunes vienen los camiones, y esas cajas salen primero.
+—Lo de Informaciones no fue nunca al archivo general, capitán. La Custodia, un grupo del servicio, lo guardaba aparte en el Especial 45. El lunes vienen los camiones, y esas cajas salen primero.
 
 —Busco a mi padre. Freire, Javier. San Antonio Este, 1945.
 
@@ -60,7 +56,7 @@ El sábado a la noche, la Base tenía guardia de feriado y la plaza de armas vac
 
 Cruzaron el patio. El galpón de buzos quedaba a la izquierda. Pedro miró al frente, hacia la dársena, donde el único submarino amarrado estaba a oscuras.
 
-En el pabellón, Basualdo metió la llave en la puerta chica, al costado del portón, apoyó el hombro contra la puerta y giró la llave en dos tiempos. La puerta cedió.
+En el pabellón, Basualdo metió la llave en la puerta chica, al costado del portón, apoyó el hombro contra la puerta y giró. La puerta cedió.
 
 —Del 82 —dijo Basualdo, y prendió el primero—. Zubiría firmaba todo por orden del General. En todos mis años de archivo no vi una orden del General.
 
@@ -68,11 +64,11 @@ Pedro entró y cerró sin trabar. Prendió la linterna del teléfono; la pantall
 
 Al lado del portón había una ventana alta, con un vidrio roto tapado con cartón. Por la parte sana se veía la punta encendida del cigarrillo de Basualdo.
 
-Cada caja tenía arriba un índice en papel cebolla que mandaba a otra. En el primer índice que leyó, junto al apellido Zubiría figuraba la caja 12. Pedro la bajó y encontró adentro la referencia a la 31.
+Cada caja tenía arriba un índice en papel cebolla que mandaba a otra. Por el apellido Zubiría encontró la caja 12. La bajó, y el índice de adentro lo mandó a la 31.
 
 Unas luces barrieron la ventana. Pedro apagó la linterna y se agachó contra la caja. Un motor cruzó el patio y se alejó hacia la guardia. Por el vidrio sano, la punta del cigarrillo seguía encendida. Pedro volvió a prender la linterna.
 
-La 31 estaba en el estante de abajo, atada con cinta de embalar. Pedro la cortó con la llave del departamento. Adentro había un legajo grueso con una etiqueta en tinta: «ZUBIRÍA, A.». Una sola de sus carpetas tenía su apellido: «FREIRE, J. — San Antonio Este, 1945». La primera hoja era un parte de vigía, con el papel amarillo y los bordes comidos.
+La 31 estaba en el estante de abajo, atada con cinta de embalar. Pedro cortó la cinta. Adentro había un legajo grueso con una etiqueta en tinta: «ZUBIRÍA, A.». Una sola de sus carpetas tenía su apellido: «FREIRE, J. — San Antonio Este, 1945». La primera hoja era un parte de vigía, con el papel amarillo y los bordes comidos.
 
 > San Antonio Este, 18 de julio de 1945.
 
@@ -82,7 +78,7 @@ La 31 estaba en el estante de abajo, atada con cinta de embalar. Pedro la cortó
 
 La letra la conocía de la hoja de libreta de la lata: inclinada, pareja, con mayúsculas de escuela. Era la de Zubiría, desde la fecha hasta el nombre del vigía. La de su padre estaba en un solo lugar, en la firma, torcida como en el recibo.
 
-Era el papel de la visión de Lucía: ya estaba escrito sobre la mesa cuando el oficial dijo «Usted estaba de guardia». Detrás, con un broche que había dejado su óxido en las dos hojas, había otro parte, este a máquina.
+Era el papel de la visión de Lucía: ya estaba escrito sobre la mesa cuando el oficial dijo «Usted estaba de guardia». Detrás, con un broche que había dejado su óxido en las dos hojas, había otro parte, a máquina, fechado once días antes.
 
 > San Antonio Este, 7 de julio de 1945.
 
@@ -90,7 +86,7 @@ Era el papel de la visión de Lucía: ya estaba escrito sobre la mesa cuando el 
 
 > A. Zubiría, C.C.
 
-Dónde había estado el suscripto entre una hora y otra, el parte no lo decía. Su padre tenía dieciocho años y había estado esas horas con los ojos abiertos en una playa, y alguien había mirado el reloj al irse y al volver.
+El parte fijaba dos horas, la de la orden y la de encontrarlo consciente, y nada en el medio. Su padre, a los dieciocho, se había quedado ido en una playa. Quién había estado a su lado mientras tanto, el parte no lo decía.
 
 Abrochada detrás, media hoja más: un acta del 18 de julio, el día del periscopio. «Se incineraron los papeles del puesto, incluido un (1) cuaderno en idioma alemán; testigo, Mro. J. Freire». Abajo, otra vez la firma torcida. El cuaderno sería el de navegación, el del recibo. El recibo de la lata decía «para su destrucción».
 
@@ -102,13 +98,13 @@ Pedro había escrito esa palabra en las calificaciones de sus cabos buenos, los 
 
 Debajo, a máquina, con otra cinta y otra fecha: «Rev. 9/70. Caja personal: recibo; pañuelo con piedra negra. Se deja».
 
-Habían revisado la caja de su padre en el 70 y habían dejado las dos cosas adentro. Pedro devolvió la ficha a su lugar, al fondo.
+Habían revisado la caja de su padre en el 70 y habían dejado las dos cosas adentro.
 
 La carpeta de al lado, en el mismo legajo, se llamaba «Clausura». Adentro había un procedimiento de 1953, cuatro hojas a máquina, y un croquis: una ladera y una galería que bajaba desde una «boca de tierra» hasta una «cámara», con una línea que decía «nivel del lago». No había un nombre de lugar ni una coordenada en ninguna de las cuatro hojas. En la última hoja, a mano, encima del sello violeta «S.I.N.» y de la firma «A. Zubiría, C.C.»:
 
 «Tres (3) cargas: boca de tierra, túnel, cámara. Con lo que haya adentro».
 
-La ladera dibujada caía como la del Brazo, donde el martes 9 había visto bajar a los buzos, o como cualquier otra. En la tapa del legajo, sujeta con un clip nuevo, había una ficha en lápiz rojo, con otra letra.
+En el 52 Tomás había cruzado el cajón largo de noche. A uno de los dos alemanes lo habían dejado vivo. Tomás no le había dicho dónde. La ladera dibujada caía como la del Brazo, donde el martes 9 había visto bajar a los buzos, o como cualquier otra. En la tapa del legajo, sujeta con un clip nuevo, había una ficha en lápiz rojo, con otra letra.
 
 «Freire, P. — pregunta en el café del puerto por personal de Informaciones. 20/4. Comunicado».
 
@@ -120,13 +116,13 @@ Lo último del legajo era una hoja oficio con un encabezado a mano: «Bautismo»
 
 En mayo de 1996 había manejado el 505 gris de la flota hasta el Brazo, con Olaciregui al lado, y lo había esperado al volante frente a la casa de Tomás Yáñez. A la vuelta, de noche, en la ruta, Olaciregui abrió en la falda el paquete de papel de diario, y Pedro le preguntó una sola cosa: «¿Quién es el viejo, señor?». Olaciregui no contestó. Pedro no volvió a preguntar en treinta años.
 
-Sostuvo el teléfono sobre la hoja y le sacó la foto, con su renglón en el medio.
+Esa hoja también la fotografió, con su renglón en el medio.
 
 Iba a guardar el legajo como lo había encontrado, con la hoja oficio todavía en la mano, y al agacharse la linterna dio en el estante de abajo. Entre dos cajas de cartón había una caja de plomo chica, envuelta en film, con un rótulo a mano: «H-9 — 1997».
 
 Lucía había dicho ese código en la sala de Bariloche: que en 1953 la piedra de la que salió la lámina se llamaba H-9 y estaba tibia. Pedro no la había entendido entonces. Le sacó una foto sin tocarla.
 
-La caja de cartón de al lado tenía pegado en la tapa un índice de 1997, una hoja a máquina con renglones cortos: «Caja 44: sin novedad». «Caja 45: v. índice 1979». «Sobre para el Centro Atómico Bariloche: entregado; constancia en poder del destinatario». Pedro fotografió la tapa con todo lo demás y se enderezó. Por la ventana, la punta encendida ya no estaba.
+La caja de cartón de al lado tenía pegado en la tapa un índice de 1997, una hoja a máquina con renglones cortos: «Caja 44: sin novedad». «Caja 45: v. índice 1979». «Sobre para el Centro Atómico Bariloche: entregado; constancia en poder del destinatario». Fotografió la tapa. Por la ventana, la punta encendida ya no estaba.
 
 * * *
 
@@ -140,13 +136,13 @@ Pedro dejó la hoja oficio arriba de la pila, donde la había tenido abierta. La
 
 Pedro la apagó. El teléfono le quedó en la mano, con la pantalla negra, a la vista de los dos.
 
-—Esto es material del Especial 45 en reorganización. No tenés acceso.
+—No tenés acceso a este material.
 
 —Vine a buscar el legajo de mi padre.
 
 —Lo pediste por nota el viernes. Te contestaron.
 
-—La puerta estaba abierta. La cerradura es vieja, cede si uno se apoya. Cualquiera de la ronda lo sabe.
+—La puerta estaba abierta. Esa cerradura cede si uno se apoya.
 
 —Capitán. —No levantó la voz—. Vamos a la guardia.
 
@@ -158,7 +154,7 @@ En la guardia, la teniente se sentó a la mesa del oficial de servicio, dejó un
 
 —Que pedí los legajos por nota.
 
-Lo escribió así y le dio vuelta el formulario.
+Lo escribió y le pasó el formulario.
 
 —Leelo y firmá.
 
@@ -220,7 +216,7 @@ Olaciregui frenó frente al edificio de Pedro. Dejó el motor en marcha.
 
 * * *
 
-A la tarde fue a Los Tilos con el sobre de la cuota de mayo. La administradora lo recibió en su oficina y no quiso agarrarlo.
+A la tarde fue a Los Tilos con el sobre para pagar la cuota de mayo, que creía pendiente. La administradora lo recibió en su oficina y no quiso agarrarlo.
 
 —La de mayo está paga, don Pedro.
 
@@ -230,13 +226,9 @@ Buscó el recibo en una carpeta y se lo mostró. Donde iba el nombre del que pag
 
 El domingo a la noche, el hombre de la escalera había abierto con llave la puerta del patio. Pedro guardó el sobre.
 
-—Desde hoy, nadie retira nada de mi padre sin llamarme a mí —dijo—. Ni llaves ni ropa. Ni un papel.
+—Desde hoy, nadie retira nada de mi padre sin llamarme a mí —dijo—. Ni llaves ni ropa. Ni un papel. Anótelo en el legajo, por favor.
 
-—Claro, don Pedro.
-
-—Anótelo en el legajo, por favor. Yo firmo al lado.
-
-Ella escribió el pedido en el legajo de Javier, con su letra redonda, y Pedro firmó al lado.
+Ella lo escribió en el legajo de Javier, con su letra redonda, y Pedro firmó al lado.
 
 En la sala común, su padre estaba en la silla que daba a la ventana, con la manta en las rodillas. Rosa se levantó al verlo entrar y le vio la cara.
 
@@ -250,9 +242,9 @@ Su padre se enderezó en la silla. Lo miró de abajo arriba, la cara, los hombro
 
 Pedro le acercó una silla y se sentó al lado. Rosa trajo del office un plato hondo con el caldo que él había llevado el domingo anterior.
 
-—Se lo guardé en el *freezer* —dijo, y le acercó la primera cucharada.
+—Se lo guardé en el *freezer* —dijo, y le fue dando el caldo a Javier a cucharadas.
 
-Su padre tomó dos cucharadas y dejó que Rosa siguiera. Pedro dejó el paquete de galletitas en la mesa, cerrado, y no lo abrió nadie.
+Pedro dejó el paquete de galletitas en la mesa, cerrado, y no lo abrió nadie.
 
 El lunes, al salir del agua en la escollera, vio dos camiones grises que salían de la Base por el portón de carga, con la lona atada. El martes, a media mañana, el Tito Garmendia le mandó desde Punta Alta un enlace al sitio de la Armada y una línea debajo.
 

@@ -18,7 +18,7 @@ El domingo a la noche, con la visita ya perdida, había llamado a Los Tilos desd
 
 Pedro cortó y se quedó con el teléfono en la mano, frente al lago. El cabo de guardia era él.
 
-Esa mañana, lunes, había encontrado la casa por la dirección del sobre, que Lucía le había mandado en una foto.
+Esa mañana, lunes, había encontrado la casa por la dirección del sobre, que Lucía le había mandado en una foto. Lucía le había dicho por teléfono que la carta era de un loco, y Pedro dudaba que fuera a contestar. Pero el sobre no tenía estampilla. Antes de que Lucía fuera sola, Pedro quería hablar con el remitente.
 
 Ahora, desde el escalón, Pedro se dio vuelta. El auto alquilado estaba donde lo había dejado, frente a la ventana de la cocina. Detrás de ese vidrio, una tarde de mayo de los noventa, había estado el viejo. Pedro lo había mirado por el parabrisas todo lo que duró el té, con el motor en marcha y el uniforme puesto. Cuando el viejo se asomó, Pedro le sostuvo la mirada. El té lo tomaba con Olaciregui, su jefe de entonces.
 
@@ -26,7 +26,7 @@ Olaciregui había bajado del auto con un paquete chico, envuelto en papel de con
 
 Podía volver a la ruta. Lo del recibo se lo había contado a una sola persona, a Lucía. Malena lo había leído por encima de su hombro. Golpeó con la palma abierta.
 
-—Señor Yáñez. Me llamo Pedro Freire. Mi padre es Javier Freire, marinero de la Armada. En julio de 1945, en San Antonio Este, firmó un recibo como testigo. Se lo hizo firmar un oficial de apellido Zubiría.
+—Señor Yáñez. Me llamo Pedro Freire. Mi padre, Javier Freire, era marinero en el 45. Un oficial de apellido Zubiría le hizo firmar un recibo como testigo.
 
 Adentro, la gata maulló una vez. Alguien la hizo callar.
 
@@ -62,7 +62,7 @@ El viejo tardó en seguir. Tenía la gata contra el pecho.
 
 * * *
 
-Tomás bajó la loza buena del aparador de a una pieza, con las dos manos. La tetera tenía la tapa atada al asa con un hilo. Pedro se ofreció a ayudar y Tomás le dio un repasador.
+Tomás bajó la loza buena del aparador. La tetera tenía la tapa atada al asa con un hilo. Pedro se ofreció a ayudar y Tomás le dio un repasador.
 
 —Esto es para las visitas —dijo Pedro.
 
@@ -72,7 +72,7 @@ Tomás bajó la loza buena del aparador de a una pieza, con las dos manos. La te
 
 —Para eso hay que bajarse del auto.
 
-Antes de sentarse, Tomás fue hasta el reloj de pared, el del péndulo, y le abrió la puertita de vidrio. Apoyó la yema del dedo en la aguja larga. La dejó donde estaba y cerró la puertita. Pedro lo vio desde la mesa y siguió secando la tetera, que no estaba mojada.
+Antes de sentarse, Tomás abrió la puertita del reloj de péndulo y apoyó la yema del dedo en la aguja larga, sin moverla. Pedro lo vio desde la mesa y siguió secando la tetera, que no estaba mojada.
 
 Eligió la silla que daba a la puerta. Tomás se sentó en el banco de la ventana, con la ladera de enfrente a la vista, del otro lado del Brazo. Arriba había nieve nueva.
 
@@ -110,9 +110,9 @@ Sirvió. El té salió negro, y Tomás no le ofreció azúcar ni leche. Se puso 
 
 —Retirado.
 
-—¿Eso qué quiere decir?
+—¿Y a los retirados los dejan tranquilos?
 
-—Que ya no me mandan.
+—Ya no me mandan.
 
 —A mí no me mandaron nunca, y vienen igual. —Tomás sopló el té—. ¿Por qué no se bajó del auto, aquella vez?
 
@@ -142,7 +142,7 @@ Pedro puso el recibo sobre el mantel, en su folio de plástico, del lado del vie
 
 —Dieciocho años.
 
-Tomás le devolvió el folio empujándolo con la punta de los dedos. La gata quiso subírsele a las rodillas y él la apartó con el dorso de la mano.
+Tomás le devolvió el folio.
 
 —Mi padre era lanchero —dijo—. Llevaba la leña y la carne a la isla. A la del alemán, ¿sabe cuál?
 
@@ -192,7 +192,7 @@ El té estaba frío. Tomás lo tomó igual.
 
 —¿Dónde dejaron al que quedó vivo? —preguntó Pedro.
 
-Tomás llamó a la gata con un chasquido y la gata volvió. Se la puso en la falda y le alisó el pelo con la palma, del cuello a la cola.
+Tomás llamó a la gata con un chasquido y la gata se acercó. Se la puso en la falda y le alisó el pelo con la palma, del cuello a la cola.
 
 —¿Y yo qué sé, fíjese? Era de noche. Yo era un chico, con un farol. Uno se acuerda de la luz y no de adónde la llevaba.
 
@@ -222,7 +222,7 @@ Tomás cerró la puerta. Pedro caminó hasta el auto con el cordón suelto y, de
 
 * * *
 
-El martes, con lluvia fina, paró en la banquina de una curva de la 231 sobre el Brazo. Ahí el teléfono agarraba una raya; abajo, en la costa, no había señal. Prendió las balizas. Pensó en llamar primero a Lucía. Llamó a Malena, que sabía buscar a un hombre en un archivo.
+El martes, con lluvia fina, paró en la banquina de una curva de la 231 sobre el Brazo. Ahí el teléfono agarraba una raya; abajo, en la costa, no había señal. Prendió las balizas. Pensó en llamar primero a Lucía. Pero antes de mandar a Lucía sola a esa casa quería un papel que identificara al oficial que visitaba a Tomás, y llamó a Malena, que sabía buscar a un hombre en un archivo.
 
 —Hola, pa.
 
@@ -278,13 +278,13 @@ Pedro apagó las balizas.
 
 —Pedro.
 
-Cortó sin despedirse. Abrió la conversación con Lucía y escribió con el pulgar.
+Cortó sin despedirse. Abrió la conversación con Lucía y escribió.
 
 > Lucía: el de la carta existe. Se llama Tomás Yáñez, tiene noventa años y está lúcido. Me contó lo del 52 a medias. Dice que sabe dónde está lo que usted busca. No me dijo el lugar. Dice: «Que venga la física. Sola».
 
 > Yo ya había estado en esa casa. En el 96 manejé el auto del que lo visita.
 
-La última línea la borró primero, entera. Ese teléfono lo podía estar leyendo cualquiera, y lo de Tomás se lo iba a contar a Lucía en persona. Borró hasta llegar al nombre. Lo borró también: acababa de decirlo en voz alta por ese mismo aparato.
+La última línea la borró primero, entera. Ese teléfono lo podía estar leyendo cualquiera, y lo de Tomás se lo iba a contar a Lucía en persona. Borró el resto, incluido el nombre del viejo: acababa de decirlo en voz alta por ese mismo aparato.
 
 Antes de escribir lo otro miró por el espejo. La ruta estaba vacía hasta la curva de atrás, negra de agua.
 
@@ -302,6 +302,6 @@ Estaba fondeada a menos de un largo de la piedra, con un cabo de popa tendido a 
 
 En la borda se sentaron dos hombres de negro, con capucha y tanques. Se dejaron caer de espaldas y el agua gris los borró. El de la caña recogió la línea, cambió la carnada y volvió a tirar.
 
-Pedro buscó algo para escribir. Tenía la birome del hotel y el tique de la cena del domingo. Tomó el rumbo de la lancha con la brújula del teléfono y escribió en el dorso, apoyado en la rodilla: «Mar. 9/6. Lancha sin nombre, rumbo 300° desde la playa, contra la ladera. Mucho cabo. Cae a pique. 2 buzos. 11.40».
+Pedro tomó el rumbo de la lancha con la brújula del teléfono y lo anotó con la hora en el dorso del tique del hotel: «Mar. 9/6. Lancha sin nombre, rumbo 300° desde la playa, contra la ladera. Mucho cabo. Cae a pique. 2 buzos. 11.40».
 
 Cuando levantó la vista del papel, el agua junto a la piedra estaba lisa.

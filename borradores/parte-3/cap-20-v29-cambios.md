@@ -26,3 +26,18 @@ No atendido:
 - «En la barra, de espaldas…» y demás réplicas con remate: una por escena, quedan.
 
 Palabras: 2679 → 2719 (orientación de escenas, dentro de lo que suma el plan §4).
+
+## Arreglos de verificación (vuelta 10)
+- BLOQUEANTE · «la mujer que el día anterior le había llevado una carpeta a su padrino» → «… al padrino de Malena».
+- BLOQUEANTE · «diecisiete minutos ido en su cocina, con la bolsa de ocho kilos en la mano» → «diecisiete minutos ido en su cocina, después de soltar la astilla de la bolsa de ocho kilos» (cap-12).
+- AJUSTA · «le acercó una fotocopia.» → «le acercó una fotocopia, con una regla al lado.» (la regla aparece antes de usarse).
+- AJUSTA · «los mandaba él, un marino» → «los mandaba MARINO».
+- AJUSTA · «El agregado los sabía, o alguien le había pedido que no los pusiera.» → «Si el agregado los sabía, podía haberlos omitido por su cuenta o a pedido de alguien.»
+- AJUSTA · «Llegó al hotel» → «Pedro llegó al hotel».
+- AJUSTA · «la noche del domingo, en la casa del Puerto» → «… frente a la casa del Puerto».
+- AJUSTA · «*My grandfather* trabajó con algo que vino a parar a este país.» se mueve, palabra por palabra (es ancla), al lado de «Lo que su padre guardó.»; sale de detrás de la respuesta sobre profundidades.
+- AJUSTA · «La cuota de mayo la había pagado en efectivo un señor muy amable.» → «Pedro recordó que, según la administradora, un señor muy amable había pagado mayo en efectivo.» (conserva el fragmento ancla).
+- AJUSTA · «el café y la propina justa» → «la plata del café y la propina justa».
+- AJUSTA · «Pedro vio el croquis …» → «Pedro recordó el croquis … ¿Sería la ladera del Brazo?».
+- AJUSTA · «Tenía el teléfono apagado, y a la altura de los primeros campos seguía apagado.» → «El teléfono de Lucía estaba apagado.»
+- AJUSTA · «compró el único lugar que le quedaba» → «compró el único asiento que quedaba».

@@ -19,3 +19,16 @@ No atendido:
 - «Lo que te aconsejo es que hagas como la otra vez» (E2): la crítica pide precisar el episodio. No se toca: la ficha lo fija como pista de 2003 (P-042, visibilidad 2), y nombrarlo la quemaría.
 
 Anclas: `siembras-version cap-15 26` sin pérdidas.
+
+## Arreglos de verificación (vuelta 10)
+- BLOQUEANTE · «Las manos heladas y las horas perdidas estaban ahí, con su letra.» → «Las tres ausencias estaban ahí, anotadas, con las horas perdidas. El frío en las manos no lo había escrito nadie: se lo acordaba.» (la cifra la escribió Pedro en cap-09).
+- AJUSTA · «donde la iban a buscar primero» → «donde suponía que la buscarían primero».
+- AJUSTA · «quién lee la tuya. —Tengo una cabaña» → «quién lee la tuya. Tengo una cabaña».
+- AJUSTA · «Si el iridio fuera del equipo, estaba en el blanco, y no estaba.» → «Si venía del equipo, el iridio habría aparecido en el blanco. No apareció.»
+- AJUSTA · «se la puso delante, en la mesa» → «la puso sobre la mesa, delante de Lucía».
+- AJUSTA · «Lucía abrió la planilla en lo único que le quedaba por buscar después de la caleta» → «Lucía volvió a la hoja del 17 de mayo de la planilla, a la pista que le quedaba después de la caleta» (coincide con cap-26).
+- AJUSTA · «a su nombre» → «a nombre de Lucía».
+- AJUSTA · «Si alguien leía el teléfono de Pedro» → «Si le leían el teléfono a Pedro».
+- AJUSTA · «buscaba en el correo algo que pudiera seguir sin contestarle a nadie» → «buscaba en el correo otra pista que seguir».
+- AJUSTA · «hacía lo que hacía la astilla, era otro pedazo de lo mismo, y la isla no era la única piedra» → «causaba las mismas ausencias, podía ser otro fragmento del mismo material que la astilla».
+- AJUSTA · «Para saberlo … le hacía falta la cuenta» → «Para comparar las dos piedras … le hacía falta un tiempo medido».

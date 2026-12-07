@@ -18,3 +18,12 @@ No atendido:
 - El salto E1→E2 (llamada del domingo en retroceso): la crítica lo da OK y la ficha lo pide así.
 
 Siembras: `consulta.py siembras-version cap-16 27` sin pérdidas.
+
+## Arreglos de verificación (vuelta 10)
+- BLOQUEANTE · «Pedro quería verle la cara a ese alguien antes de que la viera ella.» → «Pero el sobre no tenía estampilla. Antes de que Lucía fuera sola, Pedro quería hablar con el remitente.»
+- AJUSTA · «Ella no iba a contestar: para ella la carta era de un loco, o una trampa de dos palabras.» → «Lucía le había dicho por teléfono que la carta era de un loco, y Pedro dudaba que fuera a contestar.» (se ancla en lo que Pedro oyó en cap-15).
+- AJUSTA · «Firmó un recibo como testigo, y se lo hizo firmar un oficial de apellido Zubiría.» → «Un oficial de apellido Zubiría le hizo firmar un recibo como testigo.»
+- AJUSTA · «y la gata volvió» → «y la gata se acercó».
+- AJUSTA · «antes de mandarla sola a esa casa quería una constancia de quién la visitaba» → «antes de mandar a Lucía sola a esa casa quería un papel que identificara al oficial que visitaba a Tomás».
+- AJUSTA · «Borró hacia atrás hasta el nombre del viejo, y el nombre también:» → «Borró el resto, incluido el nombre del viejo:».
+- AJUSTA · «Tomó el rumbo» → «Pedro tomó el rumbo».

@@ -23,3 +23,15 @@ No atendido:
 - El final con Malena queda sin réplica de Pedro: «Pa» y las fotos pasadas sin cortar alcanzan.
 
 Siembras: `consulta.py siembras-version cap-18 27` sin pérdidas.
+
+## Arreglos de verificación (vuelta 10)
+- BLOQUEANTE · «Del Brazo traía el cajón que Tomás había cruzado … y Zubiría era el único nombre que podía atarlo a la firma de su padre.» → «Del Brazo traía la historia del cajón que Tomás había cruzado para la Marina en el 52. Zubiría había firmado el recibo de su padre y el remito del lote Huemul.» (remito de cap-02).
+- BLOQUEANTE · «Su padre, a los dieciocho, había pasado esas cuatro horas ido en una playa.» → «la de la orden y la de encontrarlo consciente, y nada en el medio. Su padre, a los dieciocho, se había quedado ido en una playa.»
+- AJUSTA · «Estaba en la mesa de siempre» → «Basualdo estaba en la mesa de siempre».
+- AJUSTA · «Lo guardaban aparte los de la Custodia, en el Especial 45.» → «La Custodia, un grupo del servicio, lo guardaba aparte en el Especial 45.»
+- AJUSTA · «y el apellido Zubiría lo llevó de la 12 a la 31.» → «. Por el apellido Zubiría encontró la caja 12. La bajó, y el índice de adentro lo mandó a la 31.»
+- AJUSTA · «este a máquina y once días anterior» → «a máquina, fechado once días antes».
+- AJUSTA · «y a uno lo habían dejado vivo. Adónde, el viejo no quiso decirlo.» → «. A uno de los dos alemanes lo habían dejado vivo. Tomás no le había dicho dónde.»
+- AJUSTA · «con el sobre de la cuota de mayo, que todavía debía» → «con el sobre para pagar la cuota de mayo, que creía pendiente».
+- AJUSTA · «es el mismo que en abril le trajo a don Javier el abrigo del ropero.» + «—¿Cómo entró a la casa? / —Con las llaves … Se las llevó el sábado 18 y las devolvió el lunes.» → se restaura el ancla del ledger palabra por palabra: «es el mismo que en abril vino por las llaves de la casa de don Javier, el sábado 18, para traerle el abrigo del ropero. Las devolvió el lunes». La pregunta de Pedro se quita porque el ancla ya trae cuándo tuvo las llaves; repetirla duplicaba el dato.
+- AJUSTA · «y se lo fue dando a cucharadas» → «y le fue dando el caldo a Javier a cucharadas».

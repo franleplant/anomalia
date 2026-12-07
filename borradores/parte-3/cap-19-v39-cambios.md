@@ -44,3 +44,18 @@ Fuentes: `informes/refinado/consigna-escritor-v10.md`, `informes/refinado/plan-v
 - La advertencia de la bajada a Julián (crítica, MENOR): queda tal cual. Es ancla de P-030 y la ficha quiere que Lucía conteste «como física, sin mirarlo» y que Julián oiga la mitad que quería oír; volverla personal le quita la culpa que cobra cap-22.
 - El estallido de Nadia y la comisaría quedan (la crítica los da por buenos).
 - La línea «Ella iba a seguir más al sur.» de la ficha no está en v38 y no se agrega (no es trama de esta vuelta).
+
+## Arreglos de verificación (vuelta 10)
+La experiencia de la ronda queda entera: se tocan solo las frases señaladas, sin cortar imágenes.
+- BLOQUEANTE · «dejó escrita la pregunta de otra manera, sin el nombre de nadie» → «… de otra manera, arriba de la hoja de la ronda, sin el nombre de nadie» (cap-22, cap-29).
+- BLOQUEANTE · «que al volver le sacara el cronómetro de la mano y anotara la hora de regreso de cada uno.» → «que al volver anotara la hora de regreso de cada uno, con la de los teléfonos de los que hubieran vuelto antes que ella, y que le sacara el cronómetro de la mano.» (sostiene la planilla de vueltas y la cuenta de cap-22).
+- BLOQUEANTE · «Al salir, con la piedra en el bolsillo, los ojos de él pasan» → «Con la piedra todavía en la mano, los ojos de él pasan» (R13, contacto de piel).
+- BLOQUEANTE · «El agua llega a la cintura y no se siente, de tan fría.» → «El agua llega a los muslos y ya no duele: quema.» (prólogo).
+- BLOQUEANTE · «Debajo de ella, unos dedos blancos» → «Al lado de esa mano, unos dedos blancos» (cap-13, cap-29).
+- AJUSTA · «por debajo de los diecisiete y medio, como en la costa» → «por debajo de lo que daba la cuenta, igual que en la costa».
+- AJUSTA · «A tres bajo cero, el frío no le entraba.» → «Afuera helaba, y en la palma la seguía sintiendo tibia.»
+- AJUSTA · «Esa rompiente Lucía la vio en la caleta, desde la arena.» → «Esa caja contra la ola Lucía la anotó en mayo.» (visión de cap-08).
+- AJUSTA · «Son sus ojos, inclinados sobre la mesa, la noche del 3 de mayo. … y la tiene.» → «Es la suya, la noche del 3 de mayo, sobre la mesa del laboratorio. La piedra del Umbral no estuvo nunca en esa sala, y le muestra esa noche.»
+- AJUSTA · «lo que quedaba lo miraba sola» → «lo que quedaba le llegó a ella sola».
+- AJUSTA · «me costó la noche» → «me costó más de dos horas y media».
+- AJUSTA · «En la última hoja de la planilla, que estaba en blanco, le contestó a Tomás Yáñez:» → «Arrancó la última hoja de la planilla, que estaba en blanco, y le contestó a Tomás Yáñez en letra de imprenta:» (cap-21).
