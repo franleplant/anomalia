@@ -16,3 +16,17 @@ Base: copia del canónico (v25). Edición pasaje por pasaje; sin reescritura de 
 10. **E4, la carta y el sobre** (registro MECÁNICO ×2): se resume la adición («le agregó dos palabras en birome») sin el renglón; el documento muestra dónde quedó. El sobre: el destinatario (ancla de P-076) queda textual; el remitente se resume («su nombre y dónde vivía, en imprenta»), porque cap-15 lo transcribe al leerlo Lucía (estilo 3.4: un documento se transcribe una vez).
 
 No atendido: nada de la lista de cambios. Anclas: `siembras-version cap-14 26` sin pérdidas.
+
+## Arreglos de verificación (vuelta 10)
+Informe: `informes/refinado/verifica2-cap-14.md`.
+
+- BLOQUEANTE (R15, a esa distancia se pierden minutos): «Tenía los ojos donde los había puesto, en la lancha, y la mañana había pasado igual, entera, por adentro de esa sola mirada.» → «Se le había ido un rato con la vista puesta en la lancha.»
+- AJUSTA (sujeto y referencia a cap-06): «Cuando sonó el largo, estaba más atrás que los doce minutos de aquel domingo.» → «Al pitido largo, el reloj marcaba más de doce minutos de atraso. El domingo en que faltó el visitante, el atraso había sido de doce.»
+- AJUSTA (azúcar): «Tomás llegó antes, le puso él la cucharada y devolvió el azucarero encima del papel.» → «Tomás se adelantó, le puso una cucharada de azúcar en la taza y volvió a dejar el azucarero sobre el papel.»
+- AJUSTA (la luz): «El brillo del sol le daba a la lancha en la popa, y sin que Tomás parpadeara le daba a las piedras de la punta.» → «El brillo del sol le daba a la lancha en la popa. De golpe, sin que Tomás parpadeara, le daba a las piedras de la punta.»
+- AJUSTA (distancia, cap-21): se quita «, con un termo».
+- AJUSTA (referente): «donde estaba él solo con el cabo en la mano.» → «donde estaba Tomás solo con el cabo en la mano.»
+- AJUSTA (la carta doblada): «sacó la carta de debajo del azucarero y le agregó» → «sacó la carta de debajo del azucarero, la abrió y le agregó».
+- AJUSTA (remitente, hoja de estilo y cap-15): «Atrás puso su nombre y dónde vivía, en imprenta.» → «Atrás, en imprenta: «TOMÁS YÁÑEZ. PUESTO DE LA ESTANCIA DÖRR. BRAZO ÚLTIMA ESPERANZA. VILLA LA ANGOSTURA».»
+
+Ningún AJUSTA salteado.

@@ -19,3 +19,20 @@ Consigna: `informes/refinado/consigna-escritor-v10.md`. Fuentes: `plan-v10-globa
 **No atendido.** El soplo de E11 queda (el plan lo cita: «Con el soplo y el lápiz»). La conclusión «La congela.» no se acota: es ancla. La escena 3 en el punto de vista de Pedro sin `* * *` es de la versión canónica y no se tocó.
 
 **Largo.** Crece por E10 (experiencia, §5) y por las preguntas y expectativas que 5.4 exige y la crítica marcaba GRAVES; lo demás compensa en parte. Anclas: `consulta.py siembras-version cap-12 39` sin pérdidas.
+
+## Arreglos de verificación (vuelta 10)
+Informe: `informes/refinado/verifica2-cap-12.md`.
+
+- BLOQUEANTE (P-080, el video solo en la memoria): «lo borró del teléfono y guardó» → «lo borró del teléfono y de la papelera, y guardó».
+- BLOQUEANTE (control de Viedma, cap-13): «—A la entrada de Viedma hay control de la provincia.» → «—En Viedma hay un control de la provincia.»
+- AJUSTA (deducción de Lucía; patrón; pronóstico): «Lucía había venido a probar lo que decía el papel de su padre: … En la cabaña, un kilo quieto un minuto le había costado veinticinco minutos de ausencia. Con los valores … la cuenta del martes daba para Mar del Plata dieciocho minutos y cuarenta y ocho.» → «Lucía había venido a probar lo que había sacado de cruzar el papel de su padre con el mapa de Gastón: … le había costado veinticinco minutos y cuarenta segundos de ausencia, y para la cuenta usaba veinticinco. El martes, con los valores del campo magnético de Gastón, había hecho la cuenta en la planilla: para el mismo kilo y el mismo minuto, en Mar del Plata le daba dieciocho minutos y cuarenta y ocho segundos de ausencia.»; en la lectura, «como decía el papel» → «como ella había deducido».
+- AJUSTA (el mar): «Lo único que la cocina tenía y la cabaña no era el mar, a una cuadra.» → «En Mar del Plata tenía el mar a una cuadra. ¿Vendría de ahí la diferencia?»
+- AJUSTA (POV): «Sonó largo, en la casa del barrio del Centro. Lucía metió» → «Lucía oyó el tono largo en el teléfono prestado. Metió».
+- AJUSTA (el fondo): «El aire también se había callado, todo el aire alrededor de su mano, y la aguja» → «El clic del fondo tampoco volvió, y la aguja»; el zumbido de la heladera queda.
+- AJUSTA (contacto de Pedro): «Pedro ya tenía la mano encima.» → «Pedro ya sujetaba un borde del pañuelo.»
+- AJUSTA (medición): «Lucía contó en el video, como con ella, de la mano abierta al primer parpadeo, y lo anotó:» → «Lucía midió en el video la ausencia de Pedro igual que la suya, de la mano abierta al primer parpadeo, y la anotó:».
+- AJUSTA (sujeto): «La hora larga no había llegado ni a diecisiete minutos.» → «Pedro había vuelto en menos de diecisiete minutos.»
+- AJUSTA (Pedro en la cocina): «A la noche, en la cocina, Lucía abrió» → «A la noche, en la cocina, con Pedro sentado enfrente, Lucía abrió».
+- AJUSTA (la muñeca de Susana, cap-29): «—Me dejó los dedos marcados.» → «—Me quedaron las marcas de los dedos en la muñeca.» «Me agarró de acá.» queda: es ancla de P-510.
+
+Ningún AJUSTA salteado.

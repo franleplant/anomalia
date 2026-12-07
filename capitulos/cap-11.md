@@ -1,6 +1,6 @@
 # Cumplió
 
-El domingo, en la sala común de Los Tilos, en Mar del Plata, Lucía puso sobre la mesa la astilla envuelta en el pañuelo. Pedro la corrió hasta el borde, cerca de su padre, y abrió el pañuelo. Javier estaba de cara a la ventana.
+El domingo, en la sala común de Los Tilos, en Mar del Plata, Lucía puso sobre la mesa la astilla envuelta en el pañuelo. Habían llegado de Bariloche la noche anterior para medir donde la Anomalía era más honda, y antes de medir nada Pedro la había traído a oír a su padre. Pedro corrió la astilla hasta el borde, cerca de su padre, y abrió el pañuelo. Javier estaba de cara a la ventana.
 
 Rosa vino del office con el termo. Miró la astilla y después a Pedro.
 
@@ -16,7 +16,7 @@ Rosa se sentó del lado del viejo y le cebó el primer mate a Lucía.
 
 —De cada cosa. Si no, ¿cómo sé cuándo fue?
 
-Lucía señaló el cuaderno con la bombilla. Rosa no se lo pasó. Lo abrió en marzo, unas hojas antes de lo que Pedro había leído en abril, y se lo puso delante a él.
+Lucía señaló el cuaderno de Rosa. Rosa lo abrió en marzo, unas hojas antes de lo que Pedro había leído en abril, y se lo puso delante a él.
 
 —Esto es de su papá, mi hijo. No es de la residencia. Se lo muestro a usted.
 
@@ -32,9 +32,9 @@ Pasó la hoja:
 
 —Un ratito. Después se duerme.
 
-En marzo Pedro venía los domingos, dejaba el caldo en el office y no leía nada. Lucía copió las horas en el borde de su planilla y le devolvió el cuaderno a Rosa.
+En marzo Pedro venía los domingos, dejaba el caldo en el office y no leía nada. Lucía copió las horas en su planilla y le devolvió el cuaderno a Rosa.
 
-El viejo seguía de cara a la ventana. Pedro se levantó, le soltó el freno a la silla y la giró de la ventana a la mesa.
+El viejo seguía de cara a la ventana. Pedro le soltó el freno a la silla y la giró de la ventana a la mesa. Si Javier decía algo parecido con la astilla delante, Lucía podría compararlo con lo que Rosa anotaba de noche.
 
 Su padre vio la astilla. La miró un rato largo y empezó a hablar despacio.
 
@@ -44,23 +44,25 @@ Su padre vio la astilla. La miró un rato largo y empezó a hablar despacio.
 
 —Viento. No para nunca.
 
-—La gente está con cadenas —dijo Javier, mientras Lucía escribía—. Cargan. Hay una galería de madera, larga. Y una señora que canta.
+—La gente está con cadenas —dijo Javier—. Cargan. Hay una galería de madera, larga. Y una señora que canta.
+
+Se calló y levantó la cara. Un dedo se le movía sobre la rodilla, a compás.
 
 —¿Qué canta, papá?
 
 —No se entiende, *meu fillo*. Canta bajo.
 
-Lucía terminó el renglón, escribió algo en el margen y le acercó la planilla a Pedro. Decía «dunas y niebla: no cuadra».
+Lucía anotó la isla en la planilla, con la niebla, la arena alta y las cadenas, y al margen «dunas y niebla: no cuadra». Se lo mostró a Pedro.
 
 —¿Cuándo estuvo ahí, papá? —dijo Pedro—. ¿Con quién?
 
 —*Wer einen Mann sucht, sucht keine Kiste*.
 
-Lo dijo entero, con voz de mando, sin ninguna de las pausas de lo anterior. Pedro sacó el teléfono y se quedó con el pulgar sobre la pantalla. Lucía se lo sacó, tecleó y se lo devolvió. El traductor decía «Si buscas un hombre, no buscas una caja».
+Lo dijo entero, con voz de mando, sin ninguna de las pausas de lo anterior. Pedro no habría sabido escribirlo. Lucía lo escribió en el teléfono de él como lo había oído, y el traductor devolvió «Si buscas un hombre, no buscas una caja».
 
-—Cosas en alemán, sí —dijo Rosa, inclinada sobre la pantalla—. Esto no, nunca. —Destapó la birome verde y lo copió en el cuaderno, letra por letra—. Ya está. Tape la astilla.
+—Cosas en alemán, sí —dijo Rosa, inclinada sobre la pantalla—. Esto no, nunca. —Copió la frase en alemán en su cuaderno—. Ya está. Tape la astilla.
 
-Pedro dobló las puntas del pañuelo sobre la astilla y se la pasó a Lucía, que la guardó en el bolsillo de adentro. Su padre siguió el pañuelo con los ojos hasta la campera de ella.
+Pedro la tapó con el pañuelo y Lucía la guardó. Su padre siguió el pañuelo con los ojos hasta la campera de ella.
 
 —Son fotocopias del cuaderno —dijo Rosa, de vuelta del office con un sobre de papel madera—. Las tenía hechas por si el doctor las pedía. Hasta el viernes.
 
@@ -102,7 +104,7 @@ Malena entró con una carpeta de cartón y la regla de plástico asomada por el 
 
 —Y la semana pasada. Tampoco me atendió.
 
-Pedro no sabía lo de la semana pasada. Sacó otra taza del escurridor y la puso en la mesa.
+Pedro no sabía lo de la semana pasada. Puso otra taza en la mesa.
 
 Malena abrió la carpeta. Eran fotocopias de hojas a máquina, con un papel blanco pegado donde habría estado el encabezado. Las puso en fila y sacó el teléfono.
 
@@ -122,9 +124,9 @@ Malena guardó el teléfono en el bolsillo.
 
 —¿Sabe quién la pasó?
 
-—Sí. Y no se lo voy a decir.
+—Sí.
 
-Malena le apoyó la regla al costado de la primera hoja.
+Malena esperó el nombre. Después apoyó la regla al costado de la primera hoja.
 
 —¿Para qué la regla? —dijo Lucía—. Es una fotocopia.
 
@@ -158,7 +160,7 @@ Pedro levantó las tazas y las llevó a la pileta. Habló de espaldas:
 
 —Una fuente.
 
-Malena dejó las fotocopias sobre la mesa y cerró la carpeta con la regla adentro. En la puerta le habló bajo, solo a él:
+Malena dejó las fotocopias sobre la mesa. En la puerta le habló bajo, solo a él:
 
 —Chau, pa.
 
@@ -168,13 +170,13 @@ La puerta se cerró. Lucía sacó del fuego la pava, que hervía desde hacía ra
 
 * * *
 
-El martes a la mañana Lucía habló con la defensora desde la cocina. Anotaba el número de la causa en el dorso de la resolución de la CNEA, debajo de las intensidades de campo que le había dado Gastón.
+El martes a la mañana, desde la mesa de la cocina, Pedro oyó a Lucía preguntarle a la defensora si podía quedarse fuera de Bariloche. Anotaba el número de la causa en el dorso de la resolución de la CNEA, debajo de las intensidades de campo que le había dado Gastón.
 
 —¿Y si la CNEA lo mueve? —preguntó y escuchó la respuesta—. Sí, doctora. Atiendo.
 
 Se estiró hacia la pava sin soltar el teléfono, y la manga del buzo se le subió hasta el codo. Desde la mesa, Pedro le vio en la muñeca cuatro marcas en fila, del ancho de unos dedos, ya amarillas en los bordes. Se bajó la manga sin mirar a Pedro.
 
-Pedro salió al balcón y llamó a Olaciregui por primera vez desde abril.
+Pedro salió al balcón y llamó a Olaciregui.
 
 —Necesito verte.
 

@@ -27,3 +27,16 @@ Fuentes: `informes/refinado/consigna-escritor-v10.md`, `informes/refinado/plan-v
 - **La recapitulación de Pedro a Olaciregui** («Una investigadora del Centro Atómico Bariloche tiene un juez encima…»): queda. La ficha (escena 4) pide que Pedro dé demasiados datos; es su mentira (estilo 5.2: cuando miente, da datos de más).
 - **La regla de Malena**: queda «cuatro por ciento», que la ficha marca como respiro y dato exacto de su voz; solo sale el gesto de guardarla.
 - **Las marcas en la muñeca** (crítica, GRAVE E4): ya estaba el impulso en que ella se baja la manga sin mirarlo; queda así, sin pensamiento del narrador (ficha, beat 8).
+
+## Arreglos de verificación (vuelta 10)
+Informe: `informes/refinado/verifica2-cap-11.md`.
+
+- BLOQUEANTE (registro de la isla, que usan cap-15 y cap-26): «Lucía anotó al margen «dunas y niebla: no cuadra» y se lo mostró a Pedro.» → «Lucía anotó la isla en la planilla, con la niebla, la arena alta y las cadenas, y al margen «dunas y niebla: no cuadra». Se lo mostró a Pedro.»
+- AJUSTA (pronombre): «Él la corrió hasta el borde, cerca del viejo, y abrió el pañuelo.» → «Pedro corrió la astilla hasta el borde, cerca de su padre, y abrió el pañuelo.»
+- AJUSTA (entrada del cuaderno): «Rosa no le pasó el cuaderno a Lucía. Lo abrió en marzo,» → «Lucía señaló el cuaderno de Rosa. Rosa lo abrió en marzo,»
+- AJUSTA (sujeto y comparación): «Si con la astilla delante decía de día lo que Rosa anotaba de noche, Lucía lo iba a oír con la hora en la mano.» → «Si Javier decía algo parecido con la astilla delante, Lucía podría compararlo con lo que Rosa anotaba de noche.»
+- AJUSTA (referente): «—Lo anotó en verde—.» → «—Copió la frase en alemán en su cuaderno—.»
+- AJUSTA (espera): «Malena le dejó lugar para el nombre. Como no llegó, le apoyó la regla al costado de la primera hoja.» → «Malena esperó el nombre. Después apoyó la regla al costado de la primera hoja.» (*el nombre* en vez del *un momento* propuesto: el capítulo ya tiene *un rato largo*).
+- AJUSTA (POV de Pedro): «El martes a la mañana Lucía llamó a la defensora desde la cocina, para saber si la causa la dejaba estar lejos de Bariloche.» → «El martes a la mañana, desde la mesa de la cocina, Pedro oyó a Lucía preguntarle a la defensora si podía quedarse fuera de Bariloche.»
+
+Ningún AJUSTA salteado.

@@ -25,3 +25,19 @@ Fuentes: `informes/refinado/consigna-escritor-v10.md`, `informes/refinado/plan-v
 - La crítica pedía acortar más la explicación de Gastón: queda África porque es ancla (P-035, P-193) y el imán de la heladera (P-508).
 - El cierre del capítulo (bolso, guante en la bolsa del pan, puerta del acompañante) queda: la ficha pide que la última línea sea el acto, y lleva ancla de P-079.
 - Extensión: 2.060 → 2.361. Lo que creció es la experiencia E09 (unas +210) y la orientación de E1–E4 (unas +90, por encima de las 15 a 40 del plan: E2 y E3 necesitaban la pregunta que las cose). Se compensó en parte con los cortes de mecánica.
+
+## Arreglos de verificación (vuelta 10)
+Informe: `informes/refinado/verifica2-cap-10.md`.
+
+- BLOQUEANTE (R1, contacto desnudo): «apretó la astilla por encima del pañuelo, con la yema contra la piedra» → «apretó la yema contra la astilla por la abertura del pañuelo».
+- BLOQUEANTE (R9, visión compartida): «Mira de frente a los que la miran, y los que la miran son dos. Lucía lo sabe por la muñeca. En ese cuarto todo está frío, y lo único caliente es la mano de él, que sigue cerrada en la muñeca y no aparece en nada de lo que ve.» → «Mira de frente al dueño de estas rodillas. En ese cuarto todo está frío, y lo único caliente es una mano que viene de afuera, cerrada en la muñeca de Lucía, y que no aparece en nada de lo que ve.»; en la llamada, «La chica nos miró a los dos. Él vio la misma.» → «La chica pelada, la de los nombres. Él vio la misma.» (el ancla de P-028, «Él vio la misma.», queda)
+- AJUSTA (motivo de volver a Melipal): tras «aunque Pedro no quería» se agrega «: si el fiscal la buscaba, no iba a encontrarla escondida en una cabaña. La astilla se la había quedado ella, porque las mediciones las hacía ella.»
+- AJUSTA (salida de los agentes): «y le dio una copia.» → «y le dio una copia. Mandó a los agentes al pabellón viejo.»
+- AJUSTA (firma): «Lucía leyó el acta hasta su respuesta y la firmó.» → «Lucía leyó el acta hasta su respuesta. Firmó debajo.»
+- AJUSTA (valija del contador): se quita «, lo único del Centro que la causa no se había llevado».
+- AJUSTA (hora; hallazgo buscado; pares de horas): «…R. E.», y ninguna hora, y él a todo le anotaba la hora. El cronómetro también era de él. Al sacarlo del estuche para darle cuerda, el forro de pana se despegó de una esquina. … cada una con su hora de entrada y de salida, todas de unas dos horas y media.» → «…R. E.». No tenía hora, y él a todo le anotaba la hora. El cronómetro también era de él: con ese medía todo lo que medía. Lucía lo sacó del estuche y levantó con la uña el forro de pana. … tres noches de noviembre del noventa y siete, con dos horas anotadas en cada una. La primera decía «23.10 – 01.42».»
+- AJUSTA (Constituyentes e hipótesis): «Si eran ausencias, en Constituyentes le habían costado la mitad que acá, y lo único que cambiaba de una ciudad a otra era el campo.» → «Constituyentes estaba en Buenos Aires. Si los pares eran ausencias, allá le habían costado la mitad que acá, y entre una ciudad y otra cambiaba el campo. Si era el campo, se podía medir.»
+- AJUSTA (bolsas): «Estaba cargando el baúl cuando oyó» → «Le quedaban dos bolsas en el carrito cuando oyó».
+- AJUSTA (llave): tras «se le cayó entre los pies.» se agrega «La juntó del piso.»
+
+Ningún AJUSTA salteado. Anclas del ledger intactas (P-079, P-101, P-028).

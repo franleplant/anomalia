@@ -2,7 +2,7 @@
 
 El cajón de los pañuelos había quedado entreabierto. Adentro asomaba el reloj de bolsillo de Anselmo, el de tapa de níquel, y debajo, un papel doblado en tres. En el banco de la ventana dormía la Chola, contra el vidrio empañado.
 
-El último sábado de mayo, Tomás oyó pasos en el camino de piedras y cerró el cajón con la cadera. Era el vecino del bote, con la gorra mojada de niebla. No quiso pasar.
+El último sábado de mayo, en el puesto sobre el Brazo Última Esperanza, Tomás oyó pasos en el camino de piedras que subía del muelle y cerró el cajón con la cadera. Era el vecino del bote, con la gorra mojada de niebla. No quiso pasar.
 
 —Me pararon en el pueblo —dijo desde la puerta—. Que mañana viene el caballero de mayo. A la tarde.
 
@@ -18,7 +18,7 @@ Bajó otra vez la loza del aparador y la lavó con el agua de la pava. El platit
 
 La Chola se acomodó.
 
-A la noche descolgó el reloj de la cocina para esperar los pitidos de la radio. Se había atrasado más que nunca. Con el reloj en la mano se acordó de un mayo, uno solo: el del visitante que bajó por la huella con el brazo enyesado hasta el hombro. Tomás le había partido las masas en pedacitos, en el platito de esa taza, y el hombre se las comió de a una, con la izquierda. Todos habían llegado por tierra, y él miraba el agua.
+A la noche descolgó el reloj de la cocina y lo tuvo en la mano hasta los pitidos de la radio, para ver cuánto se le había ido esta vez. Al pitido largo, el reloj marcaba más de doce minutos de atraso. El domingo en que faltó el visitante, el atraso había sido de doce. Con el reloj en la mano se acordó de un mayo, uno solo: el del visitante que bajó por la huella con el brazo enyesado hasta el hombro. Tomás le había partido las masas en pedacitos, en el platito de esa taza, y el hombre se las comió de a una, con la izquierda. Todos habían llegado por tierra, y él miraba el agua.
 
 Lo de abajo de la ladera se acordaba de ese mayo, quizá mejor que él. Seguía detrás de la boca tapada del túnel. Cada mayo, durante setenta y tres años, había bajado alguien a ver si el viejo se iba olvidando.
 
@@ -72,13 +72,13 @@ Hacía cuarenta años que se lo decía.
 
 —La tele la prendo para el pronóstico, nomás.
 
-—Una mujer joven, que mide todo lo que toca. Si viene, usted la va a reconocer.
+—Pelo corto. Pasaron una foto de carnet en todos los canales. Si viene, usted la va a reconocer.
 
 Tomás arrimó la tetera a su lado de la mesa. Afuera la niebla había tapado la ladera de enfrente.
 
 El visitante estiró el brazo hacia el azucarero.
 
-Tomás llegó antes. Lo levantó, le puso una cucharada en la taza y lo volvió a dejar en su lugar, encima del papel.
+Tomás se adelantó, le puso una cucharada de azúcar en la taza y volvió a dejar el azucarero sobre el papel.
 
 —¿Y quién va a venir a ver a un viejo, señor?
 
@@ -96,13 +96,13 @@ La visita duró hasta que la luz empezó a bajar en la ventana. Al irse, en el c
 
 —Cuando quiere.
 
-—Ahí salió la física, ¿no? Con los marcianos. La gente oyó Huemul y pensó en marcianos. Un circo.
+—Ahí salió la física, ¿no? Con los marcianos. La gente oyó Huemul y pensó en marcianos, y nadie preguntó más. Un circo.
 
 Tomás esperó.
 
 —Hice ruido —dijo el visitante, hacia la pantalla.
 
-Tomás le abrió la puerta. El de los guantes iba último. Desde la puerta volvió a la cocina, levantó la silla de la cabecera con los guantes puestos y la dejó donde estaba antes, cada pata sobre su marca clara. Salió sin saludar. Tomás oyó los caños del guardaganado, una vez, cuando el auto pasó por arriba.
+Tomás le abrió la puerta. El de los guantes iba último. Desde la puerta volvió a la cocina, levantó la silla de la cabecera y la dejó donde estaba antes, cada pata sobre su marca clara. Salió sin saludar. Tomás oyó los caños del guardaganado, una vez, cuando el auto pasó por arriba.
 
 * * *
 
@@ -110,13 +110,13 @@ El lunes la niebla se levantó a media mañana, de golpe, y la ladera apareció 
 
 Tomás se quedó en la ventana. Los buzos salían y volvían a bajar. En algún momento el tercero dejó el cabo y fue hasta la proa, de cara a la casa. Tomás se acordó del chofer del 96, un muchacho de uniforme que no soltó el volante en toda la tarde.
 
-Cuando volvió a mirar el agua, el sol se había corrido. El brillo se había ido de la lancha a las piedras de la punta. Tenía las piernas frías, y la estufa se había apagado.
+Miraba al de la proa, que miraba la casa. El brillo del sol le daba a la lancha en la popa. De golpe, sin que Tomás parpadeara, le daba a las piedras de la punta. El de la proa estaba sentado, de espaldas. Tomás tenía la frente en el mismo lugar del vidrio, las manos en el mismo lugar del marco. Las piernas se le habían enfriado de abajo para arriba, como cuando uno se queda en el agua, y a la espalda la estufa se había apagado sin que él oyera asentarse la leña. Se le había ido un rato con la vista puesta en la lancha.
 
-No recordaba haber apartado la vista. Salió sin campera. Bajó el camino de piedras hasta el muelle de tablas y soltó la amarra de su lancha para cruzar, con el cabo duro de helada cortándole los dedos. La lancha empezó a irse hacia la de enfrente, y tiró del cabo para frenarla. Podía pedirle a la física que viniera.
+Salió sin campera. Bajó el camino de piedras hasta el muelle de tablas y soltó la amarra de su lancha para cruzar, con el cabo duro de helada cortándole los dedos. La lancha empezó a irse hacia la de enfrente. Allá uno de los hombres se enderezó en la popa y miró para el muelle, donde estaba Tomás solo con el cabo en la mano. Tomás tiró del cabo para frenarla. Podía pedirle a la física que viniera.
 
-La volvió a atar con un nudo de turista, dos medios nudos uno encima del otro. Su padre, cuando veía uno en un muelle, se lo hacía deshacer. No lo deshizo.
+La volvió a atar con un nudo de turista. Su padre, cuando veía uno en un muelle, se lo hacía deshacer. No lo deshizo.
 
-Subió a la casa con las manos rojas. Sacó la carta de debajo del azucarero, la abrió y, en el renglón libre antes de la posdata, agregó en birome dos palabras, con la letra que le quedaba. La carta quedó así:
+Subió a la casa con las manos rojas, sacó la carta de debajo del azucarero, la abrió y le agregó dos palabras en birome, con la letra que le dejaban los dedos. La carta quedó así:
 
 > 3 de mayo de 2026.
 
@@ -126,7 +126,7 @@ Subió a la casa con las manos rojas. Sacó la carta de debajo del azucarero, la
 
 > P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.
 
-La dobló en tres, sin firmar. En un sobre de los que tenía para las boletas escribió adelante: «A la física del Centro Atómico, la de la televisión. Bariloche». Atrás, con letra de imprenta, puso su nombre y debajo dónde vivía: «TOMÁS YÁÑEZ. PUESTO DE LA ESTANCIA DÖRR. BRAZO ÚLTIMA ESPERANZA. VILLA LA ANGOSTURA».
+La dobló en tres, sin firmar, y la metió en un sobre de los de las boletas. Adelante escribió: «A la física del Centro Atómico, la de la televisión. Bariloche». Atrás, en imprenta: «TOMÁS YÁÑEZ. PUESTO DE LA ESTANCIA DÖRR. BRAZO ÚLTIMA ESPERANZA. VILLA LA ANGOSTURA».
 
 Cuando terminó, la lancha de enfrente ya no estaba.
 

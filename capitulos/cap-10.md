@@ -6,19 +6,19 @@
 
 Lucía se cerró la campera hasta el cuello. La astilla iba en el bolsillo de adentro, envuelta en el pañuelo, contra las costillas.
 
-La gerencia la había citado el miércoles a las nueve en la sala del TOF-SIMS para cerrar lo de la faja. El comisario llegó detrás de ella, con dos agentes de la Federal y un perito, y le dio una copia de la orden de un juez federal. Los motivos copiaban la denuncia de la CNEA.
+La gerencia la había citado ese miércoles a las nueve en la sala del TOF-SIMS, para cerrar lo de la faja, y ella había manejado desde Melipal con escarcha en el parabrisas: desde el martes dormía otra vez en su casa, aunque Pedro no quería: si el fiscal la buscaba, no iba a encontrarla escondida en una cabaña. La astilla se la había quedado ella, porque las mediciones las hacía ella. El comisario apareció detrás de ella con dos agentes de la Federal, un perito y la orden de un juez federal, y le dio una copia. Mandó a los agentes al pabellón viejo. Los motivos copiaban la denuncia de la CNEA que Kreimer le había anunciado el lunes por teléfono.
 
 —«Sesiones del equipo con el usuario de la investigadora, el 22 de abril a las 03.12 y el 3 de mayo en horario nocturno, la última con la observación “muestra no inventariada”».
 
-La de las tres y doce, la que había encontrado detrás del cuarto pozo de S-114, también le cayó a su nombre, aunque esa noche ella dormía en Melipal. Lucía no la discutió.
+La de las tres y doce la había encontrado ella en el registro del espectrómetro, cuando buscaba quién había hecho el cuarto pozo de S-114. También le cayó a su nombre, aunque esa noche ella dormía en Melipal. Lucía no la discutió.
 
-Los agentes, que el comisario había mandado al pabellón viejo, volvieron con el inventario del secuestro, que abría el acta: «Se secuestran trescientas tres (303) cajas». Lucía bajó por la lista. De la H-40 se pasaba a la H-42: la caja de plomo de abril, la que se había llevado Protección Radiológica, no estaba.
+Los agentes volvieron del pabellón viejo con el inventario del secuestro: «Se secuestran trescientas tres (303) cajas». Lucía bajó por la lista. De la H-40 se pasaba a la H-42: la caja de plomo de abril, la que se había llevado Protección Radiológica, no estaba.
 
 —Acá dice «muestra no inventariada» —dijo el comisario—. ¿Y esa muestra?
 
 —Era de un particular. Se la devolví.
 
-El perito pasó el detector por el desecador, por la mesa y por delante de ella, a la altura del bolsillo. No marcó nada por encima de lo normal. Del estante se llevaron en una caja de cartón los cuadernos de Lucía, del 2009 al año pasado; el de este año estaba en la cabaña. El lote Huemul quedó en depósito judicial, a disposición de la fiscalía. El comisario consultó a la fiscalía por teléfono y dictó que ella la había devuelto «sin aportar datos de su identidad».
+El perito pasó el detector por la sala y después por delante de ella, a la altura del bolsillo. No marcó nada por encima de lo normal. Del estante se llevaron en una caja de cartón los cuadernos de Lucía, del 2009 al año pasado; el de este año estaba en la cabaña. El lote Huemul quedó en depósito judicial, a disposición de la fiscalía. El comisario consultó a la fiscalía por teléfono y dictó que ella la había devuelto «sin aportar datos de su identidad».
 
 Kreimer llegó cuando ya bajaban las cajas, sin la bolsa de la panadería. Le explicó al comisario que nadie había cuidado esas cajas como ella y pidió que constara que «el Centro tiene ofrecidos fondos de la Fundación Pfister para equipar estas salas con cámaras y con un registro como corresponde». El comisario no lo anotó. Junto a la ventana, más bajo, Kreimer le dijo a ella:
 
@@ -26,45 +26,39 @@ Kreimer llegó cuando ya bajaban las cajas, sin la bolsa de la panadería. Le ex
 
 —Gracias, Osvaldo.
 
-Él le alcanzó el acta. Lucía dio vuelta la hoja de la lista y siguió leyendo. Firmó debajo de su respuesta.
+Lucía leyó el acta hasta su respuesta. Firmó debajo.
 
 Antes de que se fueran, le entregaron la resolución de la CNEA. La suspendía mientras durara la causa y dejaba su postulación al concurso «en suspenso». La firma digital decía las ocho y cuarto de esa mañana. Era la primera vez que la gerencia le contestaba algo antes de que ella preguntara. Lucía llamó a la defensoría oficial desde la escalera. La defensora oyó la hora de la firma y no se asombró: «Esto duerme mientras la CNEA no lo mueva, doctora. Usted fije domicilio y atienda el teléfono».
 
 En el pasillo, del teléfono de uno de Administración salía la voz del hombre de la túnica: «La piedra de Huemul». El muchacho bajó el volumen cuando ella pasó.
 
-En su oficina, Lucía abrió con llave el cajón de abajo y sacó la carpeta gris de la caja 1997-3. Salió del Centro con la carpeta y con la valija del contador de radiación del grupo, que nadie le reclamó.
+De su oficina se llevó la carpeta gris de la caja 1997-3: los papeles de su padre del noventa y siete. Salió con la carpeta y con la valija del contador de radiación del grupo, que nadie le reclamó.
 
 * * *
 
-Pedro no había querido que volviera sola a su casa de Melipal. Ella le había dicho, el martes en la cabaña, que le daba miedo que un fiscal tomara por fuga una noche fuera de su casa, y que la astilla la llevaba la que medía. Ese martes él la llevó hasta la puerta y volvió a Los Coihues, porque el sedán lo seguía a él. Desde entonces le escribía una vez por día.
+Pedro le escribía desde Los Coihues una vez por día, siempre lo mismo.
 
 > ¿La tiene encima?
 
 Ella contestaba «Sí». En el teléfono tenía, además, dos llamadas perdidas de «M. Freire, *La Sonda*». No devolvió ninguna.
 
-El jueves a la noche abrió la carpeta gris en la mesa de Melipal. En el sobre de S-114 estaba la letra de su padre: «11/97. Ir: 0,62? no cierra. R. E.». En el sobre no había una sola hora, y él a todo le anotaba la hora. Lucía sacó el cronómetro del estuche y levantó con la uña el forro de pana. Debajo había un papel doblado chico, amarillo en los dobleces, con la misma letra.
-
-> 18/11/97, 22.40 a 01.10
-
-> 20/11, 23.05 a 01.30
-
-> 25/11, 22.50 a 01.20
+El jueves a la noche abrió la carpeta gris en la mesa de Melipal, buscando una hora. En el sobre de S-114 estaba la letra de su padre, «11/97. Ir: 0,62? no cierra. R. E.». No tenía hora, y él a todo le anotaba la hora. El cronómetro también era de él: con ese medía todo lo que medía. Lucía lo sacó del estuche y levantó con la uña el forro de pana. Debajo había un papel doblado chico, amarillo en los dobleces, con la letra apretada de su padre: tres noches de noviembre del noventa y siete, con dos horas anotadas en cada una. La primera decía «23.10 – 01.42». Abajo, en lápiz:
 
 > en Constituyentes, la mitad
 
-Lucía supuso que cada ausencia de su padre había durado unas dos horas y media. Copió el papel en la planilla y dejó su letra al lado de la de él. Constituyentes estaba en Buenos Aires.
+Copió el papel en la planilla y dejó su letra al lado de la de él. Constituyentes estaba en Buenos Aires. Si los pares eran ausencias, allá le habían costado la mitad que acá, y entre una ciudad y otra cambiaba el campo. Si era el campo, se podía medir. Para saber si allá la Anomalía era más honda necesitaba los números de Gastón. Le escribió esa misma noche.
 
-El viernes a las cinco Gastón la esperaba en un banco de la costanera, con dos cafés en vasos de papel y un puñado de servilletas. Le dio uno.
+Gastón contestó con un lugar y una hora. El viernes a las cinco la esperaba en un banco de la costanera, con dos cafés en vasos de papel y un puñado de servilletas. No se hablaban desde que ella lo había acusado delante de todos, y Facundo, en el porche de ella, le había dicho que le pidiera perdón. Gastón le dio un café.
 
 —Computadora no tengo, así que va en servilletas —dijo—. Facundo me pegó en la heladera la figura 3 de los portales, impresa, con el imán de la pizzería, para que me acostumbre, dice, y yo cada vez que saco la leche…
 
 —A ver —dijo Lucía—. La Anomalía.
 
-Gastón dibujó en una servilleta la costa, de Ushuaia a Buenos Aires, y encima una línea cerrada que se comía media Patagonia.
+Gastón dibujó en una servilleta la costa, de Ushuaia a Buenos Aires, y encima una línea cerrada que se comía media Patagonia. En la esquina de la misma servilleta puso África, y al sudoeste de África, otra mancha.
 
-—Adentro está la Anomalía. La línea la dibujamos nosotros, para ponernos de acuerdo. Cuanto más adentro, más hondo. Y la mancha camina. —Le agregó una flecha hacia el oeste—. Veinte kilómetros por año. —En otra servilleta dibujó África y, al sudoeste, una segunda mancha—. Desde hace unos años son dos. La de allá se ahonda más rápido que la nuestra. En algún momento esto se parte.
+—Adentro de la línea está la Anomalía, y la línea la dibujamos nosotros, que conste, para ponernos de acuerdo, porque el campo no sabe dónde termina. Cuanto más adentro, más hondo. —Golpeó la esquina con la birome—. Desde hace unos años son dos. La de allá se ahonda más rápido que la nuestra. En algún momento esto se parte.
 
-Fue escribiendo junto a cada ciudad la intensidad del campo magnético: cuanto más baja, más honda la Anomalía. La de Mar del Plata era más baja que la de Bariloche.
+Al lado de cada ciudad anotó la intensidad del campo magnético: cuanto más baja, más honda la Anomalía. Mar del Plata daba menos que Bariloche.
 
 —Mar del Plata está más adentro que nosotros —dijo Lucía.
 
@@ -80,9 +74,9 @@ Gastón esperó. Después juntó las servilletas, las guardó en el bolsillo de 
 
 * * *
 
-Esa misma noche, Lucía vio primero los guantes, en la góndola del pan: cuero gastado en la palma, una mano que no agarraba nada. El hombre estaba de espaldas, sin canasto, frente a los precios. Lucía dejó la harina en el estante y empujó el carrito hasta las cajas. En la fila buscó los guantes. No estaban. Sobre la entrada, un reloj daba la hora en números rojos.
+De vuelta de la costanera, esa misma noche, Lucía paró en el supermercado de la avenida a comprar pan, sola y con la astilla encima. Vio primero los guantes, en la góndola del pan: cuero gastado en la palma, una mano que no agarraba nada. El hombre estaba de espaldas, sin canasto, frente a los precios. Lucía dejó la harina en el estante y empujó el carrito hasta las cajas. En la fila buscó los guantes. Ya no estaban. Sobre la entrada, un reloj daba la hora en números rojos.
 
-Su auto estaba en el extremo de la playa, de trompa a la entrada, contra el paredón del depósito, donde siempre había lugar. Abrió el baúl y fue metiendo las bolsas sin ordenarlas, la del pan arriba. Le faltaban dos cuando oyó una puerta de auto cerrarse en la fila de atrás.
+Su auto estaba en el extremo de la playa, de trompa a la entrada, contra el paredón del depósito, donde siempre había lugar. Le quedaban dos bolsas en el carrito cuando oyó una puerta de auto cerrarse en la fila de atrás.
 
 Se enderezó. El hombre estaba del otro lado del auto, junto a la puerta del conductor. Tenía la cara ancha. Era el de la cabina del camión. Entre ella y la entrada quedaban la playa vacía y un carrito suelto.
 
@@ -92,33 +86,37 @@ Lucía metió la mano derecha en la campera y buscó la astilla por la abertura 
 
 El hombre rodeó el auto por la cola, entre el carrito y el paredón. Se sacó el guante derecho con los dientes y lo dejó caer. Le agarró la muñeca por encima del bolsillo, piel contra piel, y tiró.
 
-Lucía clavó el codo contra el cuerpo. Por encima del capó, el reloj de la entrada daba las siete y cuarenta y cuatro. Pidió una sola cosa: que esa mano dejara de tirar.
+Lucía clavó el codo contra el cuerpo y apretó la yema contra la astilla por la abertura del pañuelo. La piedra no tenía el frío del bolsillo. Pidió una sola cosa: que esa mano dejara de tirar.
 
-La mano dejó de tirar. Siguió cerrada en la muñeca. El hombre hacía fuerza desde el hombro y el brazo no le avanzaba un milímetro.
+El tirón se cortó en seco. La mano siguió cerrada en la muñeca, quieta donde estaba. El hombre hacía fuerza desde el hombro, se le marcaba el cuello, y el brazo no le avanzaba un milímetro.
 
 Se miraron.
 
-Él tenía la boca abierta. A Lucía le dolía la muñeca. Se le aflojó una rodilla, después la otra, y los dedos se le abrieron adentro del bolsillo y soltaron la astilla.
+Él tenía la boca abierta. A Lucía le dolía la muñeca y le temblaban las rodillas. Por encima del capó, el reloj de la entrada daba 19.44 en números rojos cuando los dedos se le abrieron adentro del bolsillo y soltaron la astilla.
 
-Frío de cemento. Una ventana alta, con nieve sucia contra el vidrio. Una muchacha rapada, a dos pasos, con una camisa gris. Dice un nombre. Dice un número. Otro nombre. Mira de frente a los que la miran.
+El ruido de la avenida se fue primero, como un motor que se aleja. La luz de la playa tardó un poco más. Lo último que quedó de este lado fue la mano de él en la muñeca, cerrada y caliente.
 
-Volvieron a la vez. El reloj de la entrada daba las ocho y ocho. La mano de él se abrió de golpe y le soltó la muñeca. El hombre miró el reloj y después la mano desnuda.
+Hace frío de cemento. Lo sabe por las rodillas, que no son las suyas: son flacas, están en el piso y no tienen nada debajo. Mira desde abajo, desde la altura de alguien arrodillado, y en los muslos tiene apoyadas unas manos con los nudillos partidos. Arriba hay una ventana alta, con nieve sucia contra el vidrio.
+
+A dos pasos, una muchacha rapada, con una camisa gris, dice un nombre y después un número. Lucía la vio mover los labios la noche del tres, en el laboratorio, sin oírla. Ahora la oye. La voz es baja y no se apura, y entre nombre y nombre toma aire por la nariz. Lucía cuenta: cuatro nombres, cuatro números.
+
+La muchacha no baja la vista. Mira de frente al dueño de estas rodillas. En ese cuarto todo está frío, y lo único caliente es una mano que viene de afuera, cerrada en la muñeca de Lucía, y que no aparece en nada de lo que ve. El que mira baja los ojos al cemento, y la muchacha se termina ahí, a mitad de un nombre.
+
+Volvieron a la vez. Lucía tenía las rodillas dobladas contra el paragolpes, y eran las suyas. El reloj de la entrada daba 20.08. La mano de él se abrió de golpe y le soltó la muñeca. El hombre miró el reloj, se miró la mano desnuda.
 
 —¿Quién es la femenina?
 
-Retrocedió dos pasos, se dio vuelta y se fue corriendo entre los autos, hacia la avenida. Lucía apoyó la espalda en el baúl abierto hasta que lo perdió detrás de un colectivo.
+Retrocedió dos pasos, se dio vuelta y se fue corriendo entre los autos, hacia la avenida. Lucía apoyó la espalda en el baúl abierto hasta que lo perdió detrás de un colectivo. Él la tenía agarrada, piel con piel, cuando ella soltó.
 
 El guante había quedado en el asfalto, al lado de la rueda. Lucía lo levantó. Tenía la costura abierta en un dedo. Bajó la tapa del baúl con dos bolsas todavía en el carrito y se sentó al volante.
 
-La llave no entró. Pegó contra el tambor y resbaló. Se le cayó entre los pies. La buscó en la alfombra, la encontró, y tampoco entró. Lucía apoyó la palma en el volante y apretó. La bocina sonó larga sobre la playa. Dos filas más allá, un hombre que cargaba un carrito se dio vuelta. Ella no sacó la mano. Cuando por fin levantó la palma, el hombre del carrito cerró su baúl.
-
-Llamó a Pedro.
+La llave pegó contra el tambor y resbaló; al segundo intento se le cayó entre los pies. La juntó del piso. Lucía apoyó la palma en el volante y apretó. La bocina sonó larga sobre la playa. Dos filas más allá, un hombre que cargaba un carrito se dio vuelta. Ella no sacó la mano. Cuando por fin levantó la palma, el hombre del carrito cerró su baúl, y Lucía llamó a Pedro.
 
 —Veinticuatro minutos —dijo, cuando él atendió—. Él también.
 
 —¿Quién?
 
-—El de los guantes. Se sacó uno y me agarró. —Se tocó la muñeca—. La chica nos miró a los dos. Él vio la misma.
+—El de los guantes. Se sacó uno y me agarró. —Se tocó la muñeca—. La chica pelada, la de los nombres. Él vio la misma.
 
 —¿Está sola? —preguntó Pedro.
 
@@ -156,9 +154,9 @@ Pedro lo leyó sin tocarlo.
 
 —¿Y si midió mal?
 
-—Lo mido yo. Donde sea más hondo.
+—Lo mido yo. El mismo kilo, el mismo minuto que acá, donde sea más hondo, y comparo lo que me cobra.
 
-—Usted tiene una causa. El martes le daba miedo que el fiscal tomara por fuga una noche fuera de su casa.
+—¿Y si la llama el fiscal y usted está a mil kilómetros?
 
 —Si me quedo, vuelve el de los guantes.
 
