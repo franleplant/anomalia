@@ -1,8 +1,8 @@
 # En un parte no se redondea
 
-Las cubiertas de otro auto pisaban las del suyo en la nieve vieja de la huella. Pedro había salido a buscar leña a media mañana del sábado, mientras Lucía preparaba adentro la prueba del kilo. A la sombra de los coihues, donde la nieve no se había ido, leyó la maniobra entera: el auto había llegado hasta la tranquera, había frenado y había girado en tres tiempos para salir de punta, como se gira una lancha en una dársena chica. Alrededor de las cubiertas la nieve estaba lisa. Nadie había bajado. Pedro pensó que habían venido a ver si el auto de él estaba. Pedro borró las marcas con la suela hasta la curva, cargó los troncos y entró.
+Las cubiertas de otro auto pisaban las del suyo en la nieve vieja de la huella. Pedro había salido a buscar leña a media mañana del sábado, mientras Lucía preparaba adentro la prueba del kilo. A la sombra de los coihues, donde la nieve no se había ido, leyó la maniobra entera: el auto había llegado hasta la tranquera, había frenado y había girado en tres tiempos para salir de punta, como se gira una lancha en una dársena chica. Alrededor de las cubiertas la nieve estaba lisa: nadie había bajado. Habían venido a ver si el auto de él estaba. Pedro borró las marcas con la suela hasta la curva, cargó los troncos y entró.
 
-Lucía estaba descolgando el plomo de la viga. Desde que había desatado el pañuelo, a las nueve, había tocado tres veces la astilla, gris oscura y del largo de un dedo, sin pedirle nada, para saber si el solo contacto cobraba. Con la mano desnuda se le habían quedado los ojos fijos, y Pedro, con el cronómetro del padre de ella, había contado un par de minutos hasta que parpadeó y lo volvió a mirar. Con los guantes de nitrilo, nada; con la pinza, tampoco. Lucía lo había resumido en dos frases: la piel pagaba algo aunque no pidiera nada, y el guante la aislaba.
+Lucía estaba descolgando el plomo de la viga. Desde que había desatado el pañuelo, a las nueve, había tocado tres veces la astilla, gris oscura y del largo de un dedo, sin pedirle nada, para saber si el solo contacto cobraba. Con la mano desnuda se le habían quedado los ojos fijos un par de minutos, contados por Pedro con el cronómetro del padre de ella. Con los guantes de nitrilo, nada; con la pinza, tampoco. La piel pagaba algo aunque no pidiera nada, y el guante la aislaba.
 
 —Este plomo lo pesé en la balanza de la cocina —dijo ahora, con el plomo en la palma—. Nadie más tiene esa balanza.
 
@@ -10,21 +10,21 @@ Tachó el renglón del plomo sin borrarlo y colgó del mismo nailon el paquete d
 
 —Un kilo que pesó una fábrica. Eso lo repite cualquiera.
 
-La primera prueba con el kilo la hicieron antes del almuerzo. Lucía le explicó que quería saber cuánto costaba tener quieto un peso y cuánto aguantaba ella sosteniéndolo. Llevó el paquete hasta la marca del poste y lo soltó; en la segunda bajada, antes de llegar a lo más bajo del arco, le apoyó contra el costado la palma con la astilla y le pidió que se parara. El paquete se clavó a mitad de camino. Pedro largó el cronómetro. Iba un minuto y medio largo cuando el pulgar, de tanto apretar el borde, se le corrió sobre el botón. El clic sonó fuerte en la cabaña, Lucía dio un respingo y la mano se le despegó del papel. Pedro volvió el cronómetro a cero y midió la ausencia hasta que ella parpadeó: cuarenta y un minutos.
+La primera prueba con el kilo la hicieron antes del almuerzo. Lucía quería dos cifras: cuánto tiempo aguantaba ella el paquete quieto en el aire, y cuánto tiempo se iba después, cuando lo soltaba. Llevó el paquete hasta la marca del poste y lo soltó; en la segunda bajada, antes de llegar a lo más bajo del arco, le apoyó contra el costado la palma con la astilla y le pidió que se parara. El paquete se clavó a mitad de camino. Pedro largó el cronómetro. Iba un minuto y medio largo cuando el pulgar, de tanto apretar el borde, se le corrió sobre el botón. El clic sonó fuerte en la cabaña, Lucía dio un respingo y la mano se le despegó del papel. Pedro volvió el cronómetro a cero y midió la ausencia hasta que ella parpadeó: cuarenta y un minutos.
 
 —Un susto me corta —dijo Lucía cuando pudo hablar.
 
-En cuanto pudo agarrar el lápiz, anotó en la planilla «1 min 38 s» y «41 min».
+Lo anotó en cuanto los dedos le agarraron el lápiz.
 
-—A la tarde le pongo tope.
+—A la tarde le pongo tope —dijo Pedro.
 
-—Si le pongo tope, mido el tope. Quiero saber cuánto aguanto.
+—Si me pone tope, mido el tope. Quiero saber cuánto aguanto.
 
 —Esta mañana se terminó porque apreté yo, sin querer. —Pedro dejó el cronómetro en la mesa—. La otra vez le cuidé la puerta casi tres horas, sin saber a quién llamar, y en el medio tuve que atender a un gendarme.
 
 Lucía miró el paquete, que colgaba derecho.
 
-—Un minuto, entonces. Lo cuenta usted en voz baja, y cuando levanto la mano arranca el cronómetro. Si cobra parejo, por un minuto me voy unos veinticinco.
+—Un minuto, entonces. Lo cuenta usted en voz baja, y cuando levanto la mano arranca el cronómetro. Un minuto y medio largo me costó cuarenta y uno. Si cobra parejo, por un minuto me voy unos veinticinco.
 
 —¿Y si no?
 
@@ -50,7 +50,7 @@ Pedro le mostró la esfera.
 
 —Veinticinco y cuarenta.
 
-—Esta mañana fue un minuto y medio largo y me fui cuarenta y uno. Cobró parejo. Es un patrón: un kilo, un minuto, veinticinco. Los segundos se me van en cualquier cosa, en lo que tardo en parpadear, en lo que tarda usted en apretar.
+—Cobró parejo. Es un patrón: un kilo, un minuto, veinticinco. Los segundos se me van en cualquier cosa, en lo que tardo en parpadear, en lo que tarda usted en apretar.
 
 —Para la cuenta, veinticinco. En un parte no se redondea.
 
@@ -122,7 +122,7 @@ Pedro llegó a la estufa apoyándose en el respaldo de la silla. Los fósforos e
 
 —¿Le vio la cara?
 
-—No. Lo que él tenía delante. Y la tos. —Acercó el fósforo al papel de diario—. Aquel domingo de abril, en la cocina del Puerto, fue lo de la raya del minutero que le conté. Creí que me había dormido parado.
+—No. Lo que él tenía delante. Y la tos. —Acercó el fósforo al papel de diario—. La raya del minutero que le conté, aquel domingo de abril en la cocina del Puerto: era esto. Y yo creí que me había dormido parado.
 
 Cuando se dio vuelta, Lucía había anotado arriba de la hoja ese minuto del Puerto, contado por el reloj de la cocina, y debajo el minuto y seis segundos que ella le había medido en Melipal.
 
@@ -152,7 +152,7 @@ Atendió en el *deck*, con la campera sobre el pijama. Desde la mesa, Pedro oía
 
 Si la cabaña iba para largo, Lucía necesitaba ropa. A media mañana fueron a Melipal, y ella llenó un bolso sin prender la luz de la casa, con Pedro en la vereda y el motor en marcha.
 
-Al volver, un sedán blanco salía de la huella de la cabaña. Venía en segunda y se abrió sobre el ripio para dejarles lugar. Al volante iba el muchacho que había esperado a Pedro frente al hotel, la nuca rapada, las dos manos arriba y la cabeza fija: escuela de chofer de la Base. Pedro le leyó la patente al cruzarse y no le hizo falta la libreta: era la que había anotado en Piedra del Águila y vuelto a ver frente al hotel. Pensó en dar la vuelta y seguirlo hasta el asfalto; Lucía tenía el bolso en la falda y lo apretaba con los dos brazos. Siguió hasta la tranquera. Si eran los mismos, el sábado habían venido a ver si estaban. Hoy habían venido cuando no estaban.
+Al volver, un sedán blanco salía de la huella de la cabaña. Venía en segunda y se abrió sobre el ripio para dejarles lugar. Al volante iba el muchacho que había esperado a Pedro frente al hotel, la nuca rapada, las dos manos arriba y la cabeza fija: escuela de chofer de la Base. La patente era la de Piedra del Águila. Pensó en dar la vuelta y seguirlo hasta el asfalto; Lucía tenía el bolso en la falda y lo apretaba con los dos brazos. Siguió hasta la tranquera. Si eran los mismos, el sábado habían venido a ver si estaban. Hoy habían venido cuando no estaban.
 
 Pedro abrió la puerta de la cabaña. La llave dio dos vueltas. Él había dado una sola a la mañana, porque con la segunda la cerradura se trababa.
 
