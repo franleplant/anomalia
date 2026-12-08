@@ -1,6 +1,6 @@
 # Disculpe, capitán
 
-El lunes 20, a media mañana, Pedro entró al café de los suboficiales retirados a buscar al hombre que la noche anterior lo había tirado por la escalera de su padre. De la caída le quedaban un hombro que no lo dejaba levantar el brazo más arriba del pecho y la palma derecha despellejada. A las ocho había cambiado el cilindro de la puerta del patio, aunque el viejo estaba sano: el hombre había abierto con llave. Llave tenían Pedro, Malena desde los veranos y la administración de Los Tilos, que guardaba la de su padre en un sobre con los papeles de los residentes. Y el jueves 30 vencía el plazo de Los Tilos. Si la cuota seguía impaga, le daban a su padre el alta administrativa y se lo entregaban a él, con la silla y la manta.
+El lunes 20, a media mañana, Pedro entró al café de los suboficiales retirados a buscar al hombre que la noche anterior lo había tirado por la escalera de su padre. Le quedaban de la caída un hombro que no subía más arriba del pecho y la palma derecha en carne viva. A las ocho había cambiado el cilindro de la puerta del patio, aunque la cerradura estaba sana: el hombre había entrado con llave. Llave tenían tres. Pedro, Malena desde los veranos y Los Tilos, que guardaba la de su padre en un sobre con los papeles de los residentes.
 
 El bar quedaba frente al puerto, entre la banquina de los pescadores y la Base, y su padre había tomado café ahí hasta el invierno en que dejó de encontrar la puerta. En la mesa larga del fondo estaban los retirados, cada uno con su vaso. Pedro reconoció a Basualdo, que había sido archivero de la Base en los noventa y le había subido carpetas a la oficina más de una vez.
 
@@ -36,7 +36,9 @@ Salió. En la vereda el viento venía del mar con olor a gasoil. Oyó la puerta 
 
 Basualdo volvió a entrar.
 
-Informaciones. Así le decían los viejos al servicio de inteligencia naval donde Pedro había servido en los noventa, cuando en la puerta decía otro nombre. Basualdo no le había dicho que sí, pero había salido a la vereda para decírselo. Y uno de Informaciones no entraba con llave a una casa por su cuenta, ni abría un solo mueble: alguien de arriba lo había mandado al ropero, y desde esa mañana ocho retirados sabían que Pedro andaba preguntando por él. La guardia de la Base quedaba a diez cuadras, por la escollera. Ir a denunciar a un hombre de Informaciones ante la guardia de la Armada era contárselo a quien lo había mandado. Pedro sacó el teléfono y llamó a la inmobiliaria para cerrar el trato.
+Informaciones. Así le decían los viejos al servicio de inteligencia naval donde Pedro había servido en los noventa, cuando en la puerta decía otro nombre. Basualdo no le había dicho que sí, pero había salido a la vereda para decírselo. Si el hombre era de Informaciones, el que lo había mandado al ropero también. Y desde esa mañana ocho retirados sabían que Pedro andaba preguntando. La guardia de la Base quedaba a diez cuadras, por la escollera. Denunciar ahí a uno de Informaciones era contárselo a quien lo había mandado.
+
+Y el jueves 30 vencía el plazo de Los Tilos. Si la cuota seguía impaga, le daban a su padre el alta administrativa y se lo entregaban a él, con la silla y la manta. Pedro sacó el teléfono y llamó a la inmobiliaria para cerrar el trato.
 
 A las once estaba en la escribanía. El comprador era un desarrollador que tiraba las casas viejas del barrio y que llamaba desde febrero; bajó la oferta porque sabía que había fecha y porque Pedro firmaba con el poder de su padre. El escribano leyó la cláusula de arrepentimiento: si el vendedor se echaba atrás, devolvía la seña doblada. Después preguntó si el señor Javier Freire estaba en condiciones. De entender la venta, quería decir, y lo preguntó mirando el poder, no a Pedro.
 
@@ -84,7 +86,7 @@ Olaciregui le tapó la mano con las dos suyas, sobre el mantel.
 
 —Me dijo la nena que vendés lo del Puerto. Tu viejo guardaba todo, ¿no?
 
-Esa madrugada, frente al ropero abierto, Pedro había mirado el estante de arriba, donde hasta el domingo había estado la lata que ahora guardaba su padre en Los Tilos. Después había contado quién sabía que la casa se vaciaba: la administradora, la inmobiliaria, Malena. Malena se lo había contado al padrino. Pedro le miró las manos, manchadas, con el anillo de la promoción flojo en el anular, y no siguió la cuenta.
+Esa madrugada, frente al ropero vacío, Pedro había contado quién sabía que la casa se vaciaba: la administradora, la inmobiliaria, Malena. Ahí había parado. Malena se lo había contado al padrino. Pedro le miró las manos, manchadas, con el anillo de la promoción flojo en el anular, y no siguió la cuenta.
 
 —Guardaba diarios —dijo—. Llenamos bolsas toda la tarde.
 
@@ -156,7 +158,7 @@ La familia de Batán no existía. Pedro se la había inventado el domingo, delan
 
 Su padre dormía en la silla, vuelta hacia la ventana. Tenía la foto del muelle en la falda, boca abajo, con la mano encima. La manta se le había caído al piso. Pedro se la dejó al alcance de la mano y puso los alfajores en la mesa de luz.
 
-En el estacionamiento no arrancó. Su padre sabía de la astilla más de lo que podía decir, y alguien de Informaciones había abierto el ropero donde había estado la lata. La astilla y el recibo de 1945 los llevaba él desde el domingo. El recibo era por un cuaderno de navegación alemán entregado para destruir, con la firma de A. Zubiría y la de su padre como testigo. Y en la nota de Malena, la misma firma cerraba el remito de unas trescientas cajas de piedras de Huemul que catalogaba en Bariloche una física, Lucía Etchart. La misma mano había firmado el papel que su padre guardaba con la astilla y el remito de esas piedras. Si alguien podía decirle qué era, era quien las tenía sobre la mesa.
+En el estacionamiento no arrancó. Su padre sabía de la astilla más de lo que podía decir, y alguien de Informaciones había venido a buscarla. En la campera llevaba el recibo de 1945, con la firma de A. Zubiría y la de su padre de testigo. La misma firma cerraba, en la nota de Malena, el remito de las cajas de Huemul que catalogaba en Bariloche Lucía Etchart. Si alguien podía decirle qué era la astilla, era quien tenía las piedras sobre la mesa.
 
 A media tarde llamó al Centro Atómico y pidió por ella. Le mencionó a Zubiría como entrada; cuando le dijo que lo otro no era para el teléfono, ella le cortó.
 
@@ -178,7 +180,7 @@ Olaciregui cortó. Pedro le escribió a Malena:
 
 Ella lo dejó en visto.
 
-Salió el miércoles con el puerto todavía a oscuras. Dejó el pañuelo con la astilla en el asiento del acompañante y, antes de arrancar, le pasó el cinturón por encima y lo trabó, como a un pasajero. Cruzó la provincia por la 22 y durmió en Neuquén, en un hotel de la ruta. A la mañana el auto estaba helado, con escarcha por dentro del parabrisas. Pedro apoyó la palma sobre el pañuelo antes de rascar el vidrio. En el auto helado, la tela estaba tibia, como el domingo en la cocina helada del Puerto.
+Salió el miércoles con el puerto todavía a oscuras. Dejó el pañuelo con la astilla en el asiento del acompañante y, antes de arrancar, le pasó el cinturón por encima y lo trabó, como a un pasajero. Cruzó la provincia por la 22 y durmió en Neuquén, en un hotel de la ruta. A la mañana el auto estaba helado, con escarcha por dentro del parabrisas. Pedro apoyó la palma sobre el pañuelo antes de rascar el vidrio. La tela estaba tibia, como el domingo en la cocina del Puerto.
 
 Desde la salida de la ciudad tuvo en el espejo un sedán blanco que no lo pasaba nunca, ni en las rectas. En Piedra del Águila paró a cargar nafta, y el sedán paró en el surtidor de enfrente. Al volante iba un hombre solo, que no se bajó. Si lo seguían, Pedro quería que el otro supiera que lo había visto. Sacó la libreta de tapas negras donde anotaba, desde la Escuela, lo que no le confiaba al teléfono, y copió la patente parado al lado de la bomba, a la vista del conductor. El hombre siguió mirando su celular. Cuando Pedro salió a la 237, el sedán seguía en el surtidor, y ya no apareció en el espejo. Pedro no supo si lo había espantado o si al otro ya no le hacía falta mirarlo.
 
