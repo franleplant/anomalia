@@ -2,13 +2,13 @@
 
 —Perdón —dijo Dekker—. Es muy temprano.
 
-Estaba parado junto al auto alquilado, en el patio de ripio del ahumadero, con una carpeta gruesa contra el pecho. El parabrisas seguía blanco de escarcha. Lucía lo había visto desde la ventana de la cocina a las ocho del lunes, todavía de noche: un hombre quieto detrás del volante, con el motor apagado. Al cruzar el ripio, por la ventanilla lateral, le vio un cuaderno de tapa dura abierto sobre la carpeta. Después él bajó.
+Eran las ocho del lunes y todavía era de noche. Lucía había visto desde la cocina del ahumadero el auto alquilado en el patio de ripio, con el parabrisas blanco de escarcha y un hombre quieto al volante, el motor apagado. Cuando ella cruzó el patio, el hombre bajó con una carpeta gruesa contra el pecho y un cuaderno de tapa dura encima.
 
-Owen Dekker era el físico de Caroline Pfister, el que en Capilla había dejado de escribir cuando ella dijo «péndulo». El jueves a la noche Lucía le había mandado un correo de cuatro líneas. Lo que había visto con la palma sobre el casco, una muchacha con un número colgado del cuello, necesitaba un papel que lo dijera también, y ese papel lo tenía la familia Pfister. El domingo a la noche, desde el teléfono de Gastón, le había pasado la dirección con una sola condición: los dos teléfonos apagados desde que tocara Bariloche.
+Owen Dekker era el físico de Caroline Pfister, el que en Capilla había dejado de escribir cuando ella dijo «péndulo». El jueves Lucía le había escrito. Lo que ella había visto con la palma sobre el casco, una muchacha con un número colgado del cuello, no valía nada sin un papel que dijera lo mismo, y ese papel lo tenía la familia Pfister. El domingo, desde el teléfono de Gastón, le había pasado la dirección con una sola condición: los dos teléfonos apagados desde que tocara Bariloche.
 
 —¿Desde cuándo está acá?
 
-—Desde las cuatro. No sabía si acá se golpea a las cuatro. Pensé que no. —Tenía la nariz roja y los labios partidos. Giró la carpeta para mostrarle el lomo, donde decía *Pfister*—. *Protokoll*. El protocolo. Entero, en alemán, como está. El domingo no fui a la oficina. Lo saqué del archivo de la familia sin pedir.
+—Desde las cuatro. No sabía si acá se golpea a las cuatro. Pensé que no. —Tenía la nariz roja y los labios partidos. Giró la carpeta para mostrarle el lomo, donde decía *Pfister*—. *Protokoll*. El protocolo. Entero, en alemán, como está. Lo saqué del archivo de la familia sin pedir, y el domingo me vine sin avisar.
 
 —¿Qué le van a hacer?
 
@@ -42,7 +42,7 @@ Sacó dos. El personal venía apagado. El otro tenía la pantalla encendida y un
 
 —Se fue el domingo con el protocolo de la familia. Ya sospechan.
 
-Lo apagó ella. Con un clip de la carpeta le sacó la tarjeta al personal, se la puso a él en la palma y le devolvió el teléfono vacío. En cambio, el de la empresa tenía el costado liso, y se lo quedó: no tenía ranura para la tarjeta.
+Lucía le sacó de la mano el prendido y lo apagó. Al personal le sacó la tarjeta con un clip de la carpeta, se la puso a él en la palma y le devolvió el teléfono vacío. Pero el de la empresa tenía el costado liso, y se lo quedó: no tenía ranura para la tarjeta.
 
 Lucía no sabía si tenía delante a un desertor o a un anzuelo, y el teléfono prendido toda la noche servía de prueba para las dos cosas. Si lo mandaba al aeropuerto, se iba con él lo único escrito que podía decir quién era la diecisiete. Si lo hacía pasar, entraba con él lo que fuera que lo siguiera.
 
@@ -52,7 +52,7 @@ Dekker abrió la boca y la cerró. Se sentó al volante y se puso la carpeta en 
 
 * * *
 
-Desde la ventana de la cocina, Lucía lo vio maniobrar marcha atrás por el ripio hasta esconder la trompa detrás del galpón. Metió el teléfono en el horno apagado y cerró la puerta.
+Desde la ventana de la cocina, Lucía lo vio maniobrar marcha atrás por el ripio hasta meter el auto detrás del galpón. Metió el teléfono en el horno apagado y cerró la puerta.
 
 —Si es de los nuevos, el horno no te garantiza nada, que conste —dijo Gastón, que cebaba el primer mate—. Una heladera, por ahí, pero la puerta del horno tiene vidrio, y el vidrio para esas cosas es como dejar la ventana abierta.
 
@@ -74,7 +74,7 @@ A Pedro lo habían esperado el domingo hasta la madrugada, sin un aviso. A media
 
 —Para vos. El marino.
 
-—Es un teléfono prestado —dijo Pedro, y detrás de su voz un altavoz anunciaba algo en dos idiomas—. De un remisero, en el aeropuerto. Llego al mediodía. Traigo una cosa de mi padre. Antes de dársela le tengo que hablar. A solas.
+—Es un teléfono prestado —dijo Pedro, y detrás de su voz un altavoz anunciaba algo en dos idiomas—. De un remisero, en el aeropuerto. Llego antes del mediodía. Traigo una cosa de mi padre. Antes de dársela le tengo que hablar. A solas.
 
 —¿Dónde estuvo anoche?
 
@@ -90,7 +90,7 @@ Cortó. Lucía le devolvió el teléfono a Gastón.
 
 * * *
 
-Pedro llegó pasado el mediodía, en un remís. Bajó gris, sin afeitar, con la campera cerrada hasta el cuello. Lucía salió a buscarlo al patio. Desde donde había bajado él se veía la trompa del auto, que asomaba detrás del galpón. Pedro la miró, y al hombre de adentro, antes de mirarla a ella.
+Pedro llegó a las once, en un remís. Bajó gris, sin afeitar, con la campera cerrada hasta el cuello. Lucía salió a buscarlo al patio. Detrás del galpón asomaba la trompa del auto alquilado, y Pedro la miró, y al hombre de adentro, antes de mirarla a ella.
 
 —¿Ese quién es?
 
@@ -130,7 +130,7 @@ De adentro de la camisa sacó un repasador a cuadros doblado y lo puso sobre el 
 
 —Afuera está Gastón.
 
-Del otro lado de la chapa se oía la radio de la cocina y, más bajo, a Gastón contándole algo a Facundo. Con el zumbido del ventilador, desde la cocina no se iba a oír una palabra de adentro. Lucía soltó la palanca.
+Del otro lado de la chapa se oía la radio de la cocina y, más bajo, a Gastón contándole algo a Facundo. Con el zumbido del ventilador, de adentro no iba a salir una palabra. Lucía soltó la palanca.
 
 —En el noventa y siete, a principios de diciembre, mi jefe de entonces me dio una orden verbal —dijo Pedro—. Llevar un sobre cerrado de Mar del Plata al Centro Atómico, en mano. Me recibió un doctor en su despacho. Me ofreció café y no lo tomé, porque quería hacer la ruta con luz. Firmé una constancia de entrega. No pregunté qué había adentro.
 
@@ -160,9 +160,7 @@ Una de las truchas giró en su gancho hasta mostrar el lomo, y volvió. El alien
 
 —Lo de los portales también. Mi borrador se lo pasó él a la prensa. «Lo hice para protegerte», me dijo el 30 de abril, en su cocina, en Dina Huapi. No le pregunté de quién. Ni si a mi papá también.
 
-—¿Y le creyó?
-
-—Desde el 30 de abril sabía que él había filtrado el borrador.
+Pedro no dijo nada. El ventilador cortó y volvió a arrancar.
 
 —Yo tampoco pregunté qué llevaba en el sobre —dijo Pedro.
 
@@ -184,7 +182,7 @@ En el patio el sol llegaba a la mitad del ripio. Cuando la vio salir, Dekker baj
 
 El auto de Facundo olía a humo de leña de manzano. Lucía salió a la Bustillo hacia el este, más rápido de lo que pedían las curvas, con el lago a la izquierda.
 
-Su propio teléfono estaba en el bolsillo, apagado. En el semáforo del centro lo sacó. Si lo prendía, lo llamaba. Él iba a atender al segundo timbre, como siempre, y a decirle «querida», y después una frase larga de profesor, con incisos, que iba a terminar en un dato que ella iba a querer creer. Le conocía veinticinco años de frases así. Lo que no le había preguntado en abril no se preguntaba por teléfono.
+Su propio teléfono estaba en el bolsillo, apagado. En el semáforo del centro lo sacó. Si lo prendía, lo llamaba. Él iba a atender al segundo timbre, como siempre, y a decirle «querida». Después vendría una frase larga de profesor, con incisos, que terminaría en un dato que ella iba a querer creer. Le conocía veinticinco años de frases así.
 
 El semáforo se puso en verde. Atrás le tocaron bocina, una vez y otra más larga. Lucía dejó el teléfono en la consola y arrancó.
 
