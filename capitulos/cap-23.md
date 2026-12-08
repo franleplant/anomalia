@@ -26,7 +26,7 @@ Tomás le rascaba a la gata entre las orejas. El agente asentó la estufa como c
 
 —Llegué recién.
 
-No le correspondía hablar por Tomás, y Tomás no hablaba. Pedro se sentó en la piedra de al lado. Del otro lado del Brazo, al pie de la ladera, trabajaba un compresor. El domingo, Gastón le había escrito que Lucía salía el lunes temprano para La Angostura, y él le había contestado a ella que lo esperara, que llegaba el miércoles. Los dos mensajes del domingo habían viajado por el mismo teléfono: el que los leyera sabía que Lucía llegaba antes que él. En el andén de Constitución, la teniente Medina se lo había dicho de otra manera: desde que él fue al Brazo, aceleraron. Sacó el teléfono y lo apagó.
+Delante del agente, Pedro no preguntó por Lucía, y Tomás no hablaba. Se sentó en la piedra de al lado. Del otro lado del Brazo, al pie de la ladera, trabajaba un compresor. El domingo, Gastón le había escrito que Lucía salía el lunes, y él le había contestado a ella que lo esperara. Los dos mensajes del domingo habían viajado por el mismo teléfono: el que los leyera sabía que Lucía llegaba antes que él. En el andén de Constitución, la teniente Medina se lo había dicho de otra manera: desde que él fue al Brazo, aceleraron. Sacó el teléfono y lo apagó.
 
 Entre la ceniza, donde había estado el comedor, asomaban el péndulo y la máquina del reloj de pared que Pedro había visto colgado en junio. La caja de madera se había ido con el resto.
 
@@ -46,25 +46,17 @@ A la tarde, cuando Pedro entró a la cocina del vecino, Lucía estaba sentada a 
 
 —Las manos ya me cierran. Los dedos de los pies todavía no los siento.
 
-Él se sentó enfrente. Ella le contó la cueva en pocas frases: la visera a ras del agua, el agua helada hasta las rodillas, la cámara, el casco gris sobre un banco de roca, y dos muertos. Un viejo al pie del banco, en el agua baja. Un joven recostado arriba, al lado del casco.
-
-—¿Tomás los vio?
-
-—Entró dos veces a buscarme y no los miró. —Lucía apretó el jarro—. Al joven del banco lo balearon en el 52. Tomás estaba ahí, con un farol, y el joven le pidió ayuda. Lo vi desde los ojos del joven.
+Él se sentó enfrente. Ella le contó la cueva en pocas frases: el agua helada hasta las rodillas, el casco gris sobre un banco de roca y dos muertos, un viejo en el agua baja y un joven recostado arriba, al lado del casco. Al joven lo habían baleado en el 52, con Tomás de dieciséis años sosteniendo el farol. Ella lo había visto desde los ojos del joven.
 
 Era la noche que Tomás le había contado a medias en junio.
 
-—¿Los de la obra los vieron a ustedes?
+—¿Y los de la obra?
 
-—Saliendo, cerca de la visera. El reflector de la ladera bajó al agua, nos tuvo en el blanco y siguió de largo. Tomás dijo que no paráramos, que ya sabían quién era.
+—Nos alumbraron con el reflector cuando salíamos, y siguieron de largo. A mitad del Brazo, Tomás dejó de remar. La casa ya ardía.
 
-—¿Y la casa?
+—¿Cuánto tardó en volver en sí?
 
-—A mitad del Brazo él dejó de remar. Ardían la casa, el muelle y la lancha. Remé yo hasta la orilla.
-
-—¿Cuánto tardó en volver?
-
-—Puse el cronómetro en cero al tocar el casco. Tomás me habrá separado la mano a la hora, como habíamos quedado. Cuando me desperté en el banco, tapada con la manta, marcaba cinco horas. Había calculado perder dos. Si un alumno me trae un error así, lo mando a medir de nuevo.
+—Cinco horas desde que toqué el casco: me desperté en el banco y el cronómetro las marcaba. Tomás me separó la mano a la hora, como habíamos quedado. Yo había calculado dos. Si un alumno me trae un error así, lo mando a medir de nuevo.
 
 —¿Cinco horas mirando qué?
 
@@ -76,7 +68,9 @@ Pedro apoyó la mano sobre el bolsillo de la campera, donde tenía el teléfono 
 
 —Vi lo que él veía. La cara no: uno no se ve la cara. Estaba solo. Estaba contento. Mi mamá tenía razón. Estaba sobrio.
 
-—Tomás me dijo que vino un caballero de la Armada —dijo ella—. Un lunes de junio.
+Dejó el jarro en la mesa.
+
+—Tomás me dijo que vino un caballero de la Armada. Un lunes de junio.
 
 —Fui.
 
@@ -94,7 +88,7 @@ Lucía dejó pasar un silencio, y Pedro no habló de junio. Ella apagó la panta
 
 —¿Qué divide por diez?
 
-—La cuenta de las dos horas. Las quince horas de Capilla, pagadas por mí sola y en el Brazo, me daban veinte. A la piedra de Capilla la tocan todas las semanas, y le estimé que cobraba diez veces menos que una piedra quieta. Al casco le apliqué la misma rebaja: veinte dividido diez, dos. —Tapó la birome—. Si el casco está menos despierto, cobra más, y el diez sobra. Hasta que lo mida, no sé por cuánto dividir.
+—La rebaja que le di al casco. A la piedra de Capilla la tocan todas las semanas, y le estimé que cobraba diez veces menos. Supuse que el casco estaba igual de despierto. —Tapó la birome—. Si está menos, cobra más, y el diez sobra. Hasta que lo mida, no sé por cuánto dividir.
 
 —Esta noche no duermen en la costa —dijo Pedro, y salió a buscar a Tomás.
 
@@ -170,7 +164,7 @@ Cuando Pedro sacó la billetera, la mujer de la barra le dijo que el café ya es
 
 —Para el camino, *captain*.
 
-Pedro dejó un billete sobre la barra igual y salió. Lo tenían contado desde la mañana.
+Pedro dejó un billete sobre la barra igual y salió.
 
 En el auto prendió el teléfono. Tenía una llamada perdida de Los Tilos y la devolvió. Rosa le dijo que su padre estaba agitado desde el miércoles y que pedía «la caja».
 
@@ -210,7 +204,7 @@ Buscó la página de la fundación Pfister. Debajo de la foto del abuelo decía 
 
 —¿Qué quiere de él?
 
-—Un papel. Lo que vi en la cámara no lo respalda nadie. El casco me mostró a una muchacha rapada que decía nombres sin parar. Tenía un cartón colgado del cuello con un 17. La misma voz la oí en Capilla: la muchacha decía los nombres mientras un hombre de las SS tocaba el metal gris.
+—Un papel. Lo que vi en la cámara no lo respalda nadie. La muchacha rapada que dice nombres, la de la noche del Centro, tenía colgado del cuello un cartón con un 17. En Capilla la vi al lado del metal gris, mientras lo tocaba un hombre de las SS.
 
 —A los presos los numeraban.
 
@@ -278,7 +272,7 @@ A la noche, con Tomás dormido en la pieza, se sentaron los tres a la mesa. Pedr
 
 —Lo que tiene el juzgado es mi declaración —dijo Pedro—. Una obra sobre una cueva y un acta que miente. Hoy lo vi revisar los papeles que le pasó el de seguridad. De muertos no sabe nada.
 
-—La denuncia se hace en la comisaría de acá, y la policía que escribió «estufa a leña» entra con un perito —dijo Lucía—. Por tierra, por el portón de los que tienen la llave. Para buscar los cuerpos le tienen que pedir a la obra que abra, y eso les da tiempo. Yo oí las palas del otro lado del túnel. En dos días la cámara está vacía.
+—La denuncia se hace en la comisaría de acá, y la policía que escribió «estufa a leña» entra con un perito —dijo Lucía—. Por el portón, pidiéndole a la obra que abra, y ese aviso les da tiempo de vaciar la cámara. Yo oí las palas del otro lado del túnel: en dos días la cámara está vacía.
 
 —Y la llamada sale por el teléfono que leen —dijo Pedro.
 
@@ -286,7 +280,7 @@ Malena miró la puerta de la pieza donde dormía Tomás.
 
 —Entonces lo dice el que estuvo. Lo grabo contando lo del 52, con su nombre, para mi nota.
 
-—Tomás prueba los tiros —dijo Pedro—. Para probar de dónde salió el casco falta otra cosa. El recibo que firmó mi padre en el 45 dice que Zubiría recibió el cuaderno de navegación del submarino alemán para destruirlo. Si sobrevivió, puede decir qué trajeron.
+—Tomás prueba los tiros —dijo Pedro—. Para probar de dónde salió el casco falta otra cosa: el cuaderno del submarino, el del recibo de mi padre. Si sobrevivió, puede decir qué trajeron.
 
 —¿Y dónde está? —preguntó Malena.
 
@@ -298,4 +292,8 @@ Lucía tomó el teléfono y, en esa misma foto, agrandó el sello violeta y la f
 
 —¿Eso lo dice algún papel?
 
-—No. Lo digo yo. Era la única de plomo, con su sello y un «NO ABRIR». Es la H-41, y se la llevó Kreimer, mi director. Firmó la custodia ahí mismo, en el pabellón, y un técnico de Radiológica sacó la caja en un carrito, bajo la lluvia.
+—No. Lo digo yo. Era la única de plomo, con su sello y un «NO ABRIR»: la H-41. Salió del pabellón ese mismo día, en un carrito, bajo la lluvia, con una firma de custodia.
+
+—¿De quién? —dijo Pedro.
+
+—De mi director. Kreimer.
