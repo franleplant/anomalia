@@ -1,6 +1,6 @@
 # cap-00 — Testigos (Prólogo)
 
-Texto cerrado: v54, reescritura de la vuelta 12.
+Texto cerrado en la vuelta 13 (v55).
 
 **Qué pasa.** Noche del 6 al 7 de julio de 1945, una caleta del golfo. Javier Freire, dieciocho años cumplidos en marzo de 1945, centinela de espaldas al mar. Oye un diésel y se da vuelta. Zubiría le da el farol y le ordena prenderlo para recibir el bote; de los cinco que bajan, el de civil (Vogel, sin nombre) pide un comprobante antes que pan. Javier le enciende un cigarrillo al más flaco (Brandt). El de la barba (Dalldorf) le da a Zubiría un paquete en hule que Zubiría no abre, y a Javier le dice «*Jemand soll lesen*». Javier firma sin poder leerla una hoja a lápiz: «Firme acá. De testigo.» Los alemanes bajan el cajón con la cara vuelta; Javier pesca «Mann» y «Kiste». Una ola ladea el cajón hacia las piernas de Brandt; Javier empuja con la mano abierta, los dedos se le van por la rajadura y dan con algo liso que guarda el sol; aprieta la palma y el cajón se para; el agua alrededor de su muñeca se alisa. Montiel calza los tablones; «Suelte, marinero.» Despierta con la bajamar, otra luz en el cielo, el cajón y los alemanes idos, el bote tajeado, Montiel callado y algo envuelto en su pañuelo que le calienta la palma. «Usted no vio nada, marinero.» «Sí, señor.»
 

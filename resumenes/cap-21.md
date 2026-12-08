@@ -14,7 +14,7 @@ El martes Tomás le explica a Lucía cómo ajustó el reloj. Ella anota unos onc
 
 **Apertura.** Salto de tiempo. **Cierre.** Decisión en acto.
 
-**Última oración.** «Le dio la espalda a la cueva y se metió de espaldas bajo la visera, hasta el umbral, mirando el agua.»
+**Última oración.** «Le dio la espalda a la cueva y entró así, para atrás, bajo la visera, hasta el umbral, mirando el agua.»
 
 ## Imágenes ya usadas: no repetir
 

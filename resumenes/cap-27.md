@@ -1,6 +1,6 @@
 # cap-27 — El último té
 
-**POV.** Tomás Yáñez. Hospital de Villa La Angostura, jueves 9 y viernes 10 de julio de 2026. Texto v47.
+**POV.** Tomás Yáñez. Hospital de Villa La Angostura, jueves 9 y viernes 10 de julio de 2026. Texto v48.
 
 Internado por neumonía, Tomás declara para la nota de Malena con su nombre y el de Anselmo. En noviembre de 1952 mataron al alemán del sobretodo en la cueva y dejaron vivo al joven que le pidió ayuda. Malena lee el nombre de E. Vogel, nacido en Lüderitzbucht, en el memo que lo da por salido del país en barco en 1947. Tomás sostiene que vio allí al viejo en 1952. Cuando el teléfono se queda sin batería, comprueba que se guardó la toma y sigue en audio. Tomás cuenta su retroceso, el despertar en la playa y las marcas de Anselmo. Da la entrada y dice que los cuerpos de los dos alemanes siguen adentro.
 

@@ -1,6 +1,6 @@
 # cap-33 — La guardia
 
-**Punto de vista.** Lucía. Noche del 22 al 23 de julio de 2026. V52.
+**Punto de vista.** Lucía. Noche del 22 al 23 de julio de 2026. V53.
 
 ## Qué pasa
 

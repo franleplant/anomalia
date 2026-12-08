@@ -4,7 +4,7 @@
 
 ## Qué pasa
 
-El miércoles, la orden basada en la denuncia de la CNEA cita una sesión bajo el usuario de Lucía. El perito corta la faja; el inventario secuestra 303 cajas y omite H-41. Lucía, con la astilla oculta, miente sobre la muestra y firma. Dos de Mantenimiento atestiguan. Kreimer ofrece fondos Pfister y desconoce al fiscal. La CNEA la suspende y congela el concurso; la defensora pide domicilio. Lucía oye en el pasillo el video del hombre de la túnica. Sale con la carpeta gris y el Geiger.
+El miércoles, la orden basada en la denuncia de la CNEA cita una sesión bajo el usuario de Lucía. El perito corta la faja; el inventario secuestra 303 cajas y omite H-41. Lucía, con la astilla oculta, miente sobre la muestra y firma. Dos de Mantenimiento atestiguan. Kreimer dice que la Fundación Pfister ofreció fondos para equipar el Centro y que él desconoce al fiscal. La CNEA la suspende y congela el concurso; la defensora pide domicilio. Lucía oye en el pasillo el video del hombre de la túnica. Sale con la carpeta gris y el Geiger.
 
 El jueves, en Melipal, encuentra bajo el forro del estuche una nota de Raúl con tres pares de horas de noviembre de 1997. La primera noche va del 18 a las 22.40 al 19 a la 01.10. Abajo lee «en Constituyentes, la mitad». Pedro le escribe cada día; ella ignora dos llamadas de «M. Freire, *La Sonda*». El viernes, Gastón dibuja una Anomalía que camina y se ahonda, con otra mancha cerca de África. Mar del Plata y Buenos Aires, más adentro que Bariloche. Él pregunta si ella lo exonera. Lucía calla.
 

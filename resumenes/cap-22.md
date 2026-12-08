@@ -4,7 +4,7 @@
 
 ## Qué pasa
 
-Bajo la visera, con el compresor todavía en marcha, Lucía lee que Julián murió de hipotermia el domingo 21, en horas. Lo encontraron el miércoles 24 con la piedra en el puño y el papel «Quién te tocó. Todo.» Funes tiene la piedra, fuera del acta. Lucía se equivoca al contar los días y entra sin esperar a Pedro. Estima que las quince horas de Capilla serían veinte en el Brazo por el campo y dos si se sostiene su divisor por diez. A la hora Tomás deberá separarla por la manga. Sincronizan los relojes.
+Bajo la visera, con el compresor todavía en marcha, Lucía lee que Julián murió de hipotermia el domingo 21, en horas. Lo encontraron el miércoles 24 con la piedra en el puño y el papel «Quién te tocó. Todo.» Funes tiene la piedra, fuera del acta. Lucía se equivoca al contar los días y entra sin esperar a Pedro. Bajo la visera consulta la cuenta que hizo en la cocina de Tomás. Las quince horas de Capilla serían veinte en el Brazo por el campo, y dos si se sostiene su divisor por diez. A la hora Tomás deberá separarla por la manga. Sincronizan los relojes.
 
 Lucía ve el casco en el cajón de Huemul y dos cuerpos. Mide el metal, más caliente que el aire, grita la cifra y arranca el cronómetro. Pierde doce minutos sin contacto. Tomás entra por su cuenta tras llamarla tres veces y cotejan el lapso.
 

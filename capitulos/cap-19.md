@@ -222,7 +222,7 @@ El martes, Lucía volvió a la casa del Umbral con la tapa en el bolsillo. Ismae
 
 Afuera frenó una *pick-up* gris plomo. Del volante bajó el americano de la barranca, el que se había llevado el teléfono de Lucía con los videos de los ensayos adentro. Entraron una mujer de tapado claro, que no se lo sacó, y un muchacho flaco con un cuaderno de tapa dura. El americano se quedó en la puerta. La mujer se sentó, dejó una tarjeta sobre la mesa, Caroline Pfister Wade y el nombre de una fundación, y le pidió a Ismael agua sin gas, si tenía, y que no estuviera fría.
 
-—Los protocolos de mi abuelo describen una piedra como la de ustedes —dijo, en un castellano cuidado, con las erres cortas—. Ofrecemos doscientos mil dólares.
+—Los protocolos de mi abuelo describen una piedra como la de ustedes —dijo, en un castellano cuidado, con las erres blandas—. Ofrecemos doscientos mil dólares.
 
 —La piedra no es nuestra, señora —dijo Ismael, con la voz más dulce que Lucía le había oído—. Es de los Hermanos. No se vende.
 

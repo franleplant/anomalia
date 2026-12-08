@@ -1,16 +1,16 @@
 # cap-23 — El acta
 
-**POV:** Pedro. Villa La Angostura y el Brazo, 1 al 3 de julio de 2026. V34. Cierra la Parte Tres.
+**POV:** Pedro. Villa La Angostura y el Brazo, 1 al 3 de julio de 2026. V35. Cierra la Parte Tres.
 
 ## Qué pasa
 
-El miércoles Pedro encuentra a Tomás con la Chola frente a la casa quemada. Un agente atribuye el incendio a la estufa. Pedro recuerda el aviso de Medina en Constitución y piensa que quien leyera los mensajes del domingo sabría que Lucía llegaba antes que él. Apaga el teléfono. En lo del vecino, Lucía cuenta los dos muertos, el reflector sobre el bote y las cinco horas que pasaron desde que tocó el casco. Vio a Raúl serrar una piedra junto al rótulo H-9. Pedro calla que tiene una foto de la caja del mismo rótulo. Lucía le reprocha la visita de junio y registra los doce minutos sin tocar, las distancias y su duda sobre el divisor diez. Esa noche Pedro los lleva a La Villa.
+El miércoles Pedro encuentra a Tomás con la Chola frente a la casa quemada. Un agente atribuye el incendio a la estufa. Pedro recuerda el aviso de Medina en Constitución y piensa que quien leyera los mensajes del domingo sabría que Lucía llegaba antes que él. Apaga el teléfono. En lo del vecino, Lucía cuenta los dos muertos, el reflector sobre el bote y las cinco horas desde que tocó el casco hasta que despertó en el banco. Vio a Raúl serrar una piedra junto al rótulo H-9. Pedro calla que tiene una foto de la caja del mismo rótulo. Lucía le reprocha la visita de junio y registra los doce minutos sin tocar, las distancias y su duda sobre el divisor diez. Esa noche Pedro los lleva a La Villa.
 
 El jueves Tomás le dice a Pedro que apagó la estufa. Pedro encuentra el portón cerrado y un bote de guardia. Firma ante el guardaparque una declaración que contradice el acta policial. El americano de la barranca sabe que Pedro rechazó el mate. Rosa avisa que Javier pide la caja. Pedro llama a Malena para que venga con la cámara y dice que quiere que lo escuchen. En el video de Gastón hay tres armas largas. Lucía reconoce a Dekker en la página de la fundación y busca respaldo para la muchacha del cartón. Le escribe que vio a la operadora 17.
 
-El viernes Pedro ve la camioneta judicial y le cuenta a Malena que Tomás presenció lo de 1952. Tomás tiene fiebre. Pedro prueba cuánto tarda en dejar de sentir los dedos en el lago. Malena lee la orden de colocar tres cargas, quiere denunciar los muertos y acepta esperar el testimonio de Tomás. Pedro habla del acta de incineración. Lucía reconoce el sello de Zubiría y propone buscar en H-41 si el cuaderno sobrevivió. Dice que Kreimer firmó la custodia.
+El viernes Pedro ve la camioneta judicial y le cuenta a Malena que Tomás presenció lo de 1952. Tomás tiene fiebre. Pedro prueba cuánto tarda en dejar de sentir los dedos en el lago. Malena lee la orden de colocar tres cargas, quiere denunciar los muertos y acepta esperar el testimonio de Tomás. Pedro habla del acta de incineración. Lucía reconoce el sello de Zubiría y propone buscar en H-41 si el cuaderno sobrevivió. Describe el retiro de la caja en un carrito, bajo la lluvia. Pedro pregunta quién firmó la custodia y ella identifica a Kreimer.
 
-**Apertura** en diálogo. **Cierre** en la declaración de Lucía. Última oración «Firmó la custodia ahí mismo, en el pabellón, y un técnico de Radiológica sacó la caja en un carrito, bajo la lluvia.»
+**Apertura** en diálogo. **Cierre** en la declaración de Lucía. Última oración «—De mi director. Kreimer.»
 
 ## Imágenes ya usadas: no repetir
 

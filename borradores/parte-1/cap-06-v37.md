@@ -84,7 +84,7 @@ La luz se fue de la mesa y después de la ladera. Tomás no levantó la mesa. Ta
 
 Ya de noche prendió la radio de Bariloche, que daba la hora con unos pitidos cortos y uno largo, y descolgó el reloj de la cocina, el que había atrasado a ojo. Cuando sonó el largo, lo miró. Estaba doce minutos atrás.
 
-De esos minutos no se acordaba de nada: ni de estar parado, ni de la gata subiendo a la mesa a sus espaldas. Doce minutos era lo que la tarde le había sacado en la ventana, si el cuerpo no se había equivocado también. Lo puso en hora y lo colgó.
+De esos minutos no se acordaba de nada: ni de estar parado, ni de la gata subiendo a la mesa a sus espaldas. Doce minutos era lo que la tarde le había sacado en la ventana. Eso daba la cuenta, si el cuerpo no se había equivocado también. Lo puso en hora y lo colgó.
 
 El reloj de péndulo del comedor había sido de su padre. Ese no lo corregía nunca, y marcaba la hora que acababa de dar la radio. Tomás abrió la puertita de vidrio y apoyó la yema del dedo en la aguja larga, sin moverla.
 

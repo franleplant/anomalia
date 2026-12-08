@@ -8,7 +8,7 @@ El martes, a la salida de Viedma, Lucía mira una foto de Caroline Pfister Wade 
 
 El miércoles Lucía aquieta el kilo un minuto en la playa. Mide 19 min 10 s frente a 21,5 previstos, sin imágenes durante la ausencia. Todavía sospecha del mar. En la barranca la pick-up les corta el paso. Pedro retrocede, la rueda cede y Lucía detiene la caída. Él traba una rueda, sostiene el auto con la palma en la astilla y toma la quietud antes de que ella suelte para ver la noche de Javier. El americano se cuelga del marco al ceder la tosca y roba el teléfono. Cuando se va, Pedro piensa en su padre en la playa. Se corta el pedido, el auto se asienta y la mano sigue encima.
 
-Pedro ve a Javier joven por encima del fósforo y vuelve tras más de cinco horas. Lucía volvió antes, le retiró la astilla y comprueba que conserva el video del contador. Wade se lleva los videos de la cabaña, los dos ensayos de la cocina y las fotos de la planilla. Lucía reconoce la caleta por el escalón de la barranca y cuenta lo que vio desde dos pares de ojos. Pedro liga la orden de la guardia a su padre.
+Pedro ve a Javier joven por encima del fósforo y vuelve tras más de cinco horas. Lucía volvió antes, le retiró la astilla y comprueba que conserva el video del contador. Hollis se lleva el teléfono con los videos de la cabaña, los ensayos del péndulo y de los ocho kilos y las fotos de la planilla. Lucía reconoce la caleta por el escalón de la barranca y cuenta lo que vio desde dos pares de ojos. Pedro liga la orden de la guardia a su padre.
 
 Sacan el auto. En el hospital la médica propone una posible amnesia y una tomografía. Pedro se niega. Lucía tantea cuánto duró el relevo y cuánto cobró la mano encima. Pedro le da las llaves y a las cuatro le cuenta lo que vio.
 

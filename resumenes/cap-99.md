@@ -6,7 +6,7 @@ Abigail traduce al afrikáans el testimonio que un diario de Windhoek tomó de M
 
 En Los Tilos, Malena le cuenta a Lucía que le contestó a Abigail, le dijo que Lucía había oído un nombre y la invitó a Los Tilos. Lucía le había pedido reserva en el hospital. Javier cumple cien años. Pedro paga febrero y sopla la vela por su padre. Abigail trae dátiles. Lucía le pide a Abigail que llame a su abuela junto a Javier. Él dice el nombre. Abigail confirma que coincide con el que guarda su familia y que su abuela no lo dijo durante la llamada.
 
-Pedro pide el cuaderno de 2026. Lucía lee el renglón de octubre. Malena traduce la entrada de marzo sobre el llamado de Javier. A pedido de la abuela, Abigail escribe debajo el nombre. Rosa reconoce el sonido y fecha la anotación.
+Lucía guarda en el bolso la fotocopia de la entrada de marzo. Pedro pide el cuaderno de 2026 y Lucía lee el renglón de octubre. Malena traduce la entrada de marzo sobre el llamado de Javier. A pedido de la abuela, Abigail escribe debajo el nombre. Rosa reconoce el sonido y fecha la anotación.
 
 Lucía cuenta que oyó cantar a la mujer en la ausencia de septiembre, y que oyó al chico llamarla por el nombre, desde los ojos de él. En octubre, Lucía había anotado 1906 como fecha estimada y las coordenadas de la isla en la bahía de Lüderitzbucht. El informe de 1947 le daba a Vogel unos cuarenta y cinco años. Cree que Vogel pudo haber sido el chico y relaciona lo que el pasajero dijo de Lüderitzbucht con la hipótesis de que el casco guardó ese recuerdo cuando él lo tocó ya de adulto en Silesia. Abigail pregunta si alguien puede verle la cara. Lucía calla, la mano sobre la astilla tibia en el bolsillo.
 

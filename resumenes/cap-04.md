@@ -1,6 +1,6 @@
 # cap-04 — Disculpe, capitán
 
-Texto cerrado en `capitulos/cap-04.md` (v53). Punto de vista de Pedro.
+Texto cerrado en `capitulos/cap-04.md` (v54). Punto de vista de Pedro.
 
 El lunes 20 de abril, Pedro entra al café de los suboficiales. Ya cambió el cilindro del patio: el intruso entró con llave y tenían una Pedro, Malena y Los Tilos, que guarda la de Javier. Basualdo le dice en la vereda que el hombre es de Informaciones, donde Pedro sirvió. A las once, Pedro firma el boleto por la casa del abuelo, tras la rebaja del comprador, y afirma ante el escribano que Javier está en condiciones de entender la venta.
 
