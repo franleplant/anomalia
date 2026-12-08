@@ -20,7 +20,7 @@ Hablaba un castellano de sílabas enteras, como leído en un papel. La panadera 
 
 No compró nada. En la puerta miró a Tomás, que era el único que lo estaba mirando a él, y salió. La *pick-up* se fue para el lado del lago.
 
-—Mire, don Tomás, justo —dijo la panadera, y le subió el volumen a la tele con el control.
+—Mire, don Tomás, justo —dijo la panadera, y le subió el volumen a la tele.
 
 En la pantalla había una foto de carnet de una mujer de pelo corto, seria, de las que se sacan para una credencial. De lo que decía una voz de Buenos Aires, a Tomás le llegó una sola palabra: «Huemul».
 
@@ -44,9 +44,9 @@ Se sentó en su silla. La Chola le subió a la falda y se acomodó con el peso d
 
 La Chola no abrió los ojos. Los caños del guardaganado de la entrada sonaron una sola vez en toda la tarde, y Tomás se levantó tan de golpe que la gata cayó parada. Era el vecino, que pasó de largo con el bote enganchado atrás.
 
-Tomás fue a la ventana. Desde ahí se veía el camino hasta la curva de los coihues y, abajo, el agua del Brazo, quieta. Un hombre que venía a preguntar si uno se acordaba no dejaba de venir porque sí. Si no venían, iba a pasar algo.
+Tomás fue a la ventana. Desde ahí se veía el camino hasta la curva de los coihues y, abajo, el agua del Brazo, quieta. Un hombre que venía a preguntar si uno se acordaba no dejaba de venir porque sí.
 
-La vista se le fue a la ladera de enfrente, a la parte de abajo, donde la tierra se había cerrado. Ahí había quedado tapada la boca del túnel. Los coihues habían vuelto a crecer encima, y él buscó abajo, donde los troncos se abrían sobre la playa, la piedra más grande, la que tenía el pie en el agua.
+La vista se le fue a la ladera de enfrente, a la parte de abajo, donde la tierra se había cerrado. Ahí había quedado tapada la boca del túnel. Los coihues habían vuelto a crecer encima, y él buscó abajo, donde los troncos se abrían sobre la playa, la piedra más grande, la que tenía el pie en el agua. Se quedó mirando hacia la playa, donde el agua llegaba y se retiraba.
 
 Primero fueron las piernas. Las tenía duras en las rodillas, de haber estado mucho tiempo parado, y a él le parecía que acababa de llegar a la ventana. Después, la luz: estaba en otro lado, más baja y más naranja. Oyó un lengüeteo a su espalda y se volvió. La Chola estaba arriba de la mesa, con la cara metida en la taza del visitante.
 
@@ -56,7 +56,7 @@ La gata tenía los bigotes blancos de leche y siguió en la mesa.
 
 —¡Salí, te digo!
 
-Le pegó a la mesa con la palma. La taza del visitante se volcó, su plato saltó y pegó contra el de las masas. La taza rodó hasta el borde y el té les llegó a las masas.
+Le pegó a la mesa con la palma. La taza del visitante se volcó y rodó hacia el borde, el platito saltó contra el plato grande y el té les llegó a las masas.
 
 —¡Esa no es tuya!
 
@@ -82,15 +82,15 @@ La luz se fue de la mesa y después de la ladera. Tomás no levantó la mesa. Ta
 
 * * *
 
-Ya de noche prendió la radio de Bariloche, que daba la hora con unos pitidos cortos y uno largo, y descolgó el reloj de la cocina. Mientras él estaba en la ventana, el reloj había seguido andando un rato que él no sintió pasar. Por eso le había puesto a ojo la hora que le decía el cuerpo, y la radio le iba a decir la diferencia. Cuando sonó el largo, lo miró. Estaba doce minutos atrás.
+Ya de noche prendió la radio de Bariloche, que daba la hora con unos pitidos cortos y uno largo, y descolgó el reloj de la cocina, el que había atrasado a ojo. Cuando sonó el largo, lo miró. Estaba doce minutos atrás.
 
-De esos minutos no se acordaba de nada: ni de estar parado, ni de la gata subiendo a la mesa a sus espaldas. Doce minutos era lo que la tarde le había sacado en la ventana. Eso daba la cuenta, si el cuerpo no se había equivocado también. Lo puso en hora y lo colgó.
+De esos minutos no se acordaba de nada: ni de estar parado, ni de la gata subiendo a la mesa a sus espaldas. Doce minutos era lo que la tarde le había sacado en la ventana, si el cuerpo no se había equivocado también. Lo puso en hora y lo colgó.
 
 El reloj de péndulo del comedor había sido de su padre. Ese no lo corregía nunca, y marcaba la hora que acababa de dar la radio. Tomás abrió la puertita de vidrio y apoyó la yema del dedo en la aguja larga, sin moverla.
 
-Creía que esos atrasos eran cosa de la muerte, que a los viejos del pueblo les llegaba por cuotas: un rato un martes, otro un domingo, hasta que un día se llevaba el rato entero. Pero la muerte se los llevaba para gastarlos, y lo de la ventana capaz que no se gastaba: alguien lo iba anotando, como el almacenero anotaba en la libreta la yerba que su padre fiaba, y una libreta así no se tiraba hasta que se pagaba la cuenta.
+Creía que esos atrasos eran cosa de la muerte, que a los viejos del pueblo les llegaba por cuotas: un rato un martes, otro un domingo, hasta que un día se llevaba el rato entero. Pero la muerte se los llevaba para gastarlos, y lo de la ventana capaz que no se gastaba. Capaz que alguien lo iba anotando, como el almacenero anotaba en la libreta la yerba que su padre fiaba. Una libreta así no se tiraba hasta que se pagaba la cuenta.
 
-La tierra que se cerró tampoco había tirado nada. Tenía esa noche entera: a su padre con las manos negras al alba, al muchacho que le había pedido ayuda en una lengua que Tomás no sabía y después había quedado sentado contra el cajón con los ojos abiertos, y a Tomás, a los dieciséis, dando un paso para atrás. Encima habían crecido los coihues y había caído la ceniza del volcán. Abajo, la noche seguía igual. La tierra no se la contaba a nadie, y se acordaba.
+La tierra que se cerró tampoco había tirado nada. Tenía esa noche entera. Tenía a su padre con las manos negras al alba y al muchacho que le había pedido ayuda en una lengua que Tomás no sabía, sentado después contra el cajón con los ojos abiertos. Y tenía a Tomás, a los dieciséis, dando un paso para atrás. Encima habían crecido los coihues y había caído la ceniza del volcán. Abajo, la noche seguía igual. La tierra no se la contaba a nadie, y se acordaba.
 
 —Usted no tiene la culpa —le dijo al reloj, y cerró la puertita.
 
@@ -102,7 +102,7 @@ Era grave y parejo, y de lejos se perdía y volvía. Venía de enfrente. Tomás 
 
 De noche no se navegaba. Su padre decía que el que andaba sin luces era porque no pensaba pedir permiso, y una noche había cruzado ese Brazo así, con el chico en la proa.
 
-Descolgó la linterna y salió. Abajo, al pie de la barranca, estaba el muelle de tablas, y la lancha atada con dos vueltas, como la dejaba siempre. Tomás sabía por dónde había cruzado su padre aquella noche. Las piernas no le daban para bajar la barranca a oscuras, y paró arriba, con la linterna apagada. El motor se cortó al pie de la ladera, donde había sido el destello.
+Descolgó la linterna y salió. Abajo, al pie de la barranca, estaba el muelle de tablas, y la lancha atada con dos vueltas, como la dejaba siempre. Las piernas no le daban para bajar la barranca a oscuras, y paró arriba, con la linterna apagada. El motor se cortó al pie de la ladera, donde había sido el destello.
 
 Allá se prendió una luz chica, a ras del agua. Recorrió la orilla de enfrente, buscando, se quedó quieta en la tierra que se había cerrado, y después giró hacia su casa y quedó fija, un punto blanco. Tomás tenía la cocina prendida a la espalda. La luz se apagó. Él contó las olas que llegaban al muelle hasta que el agua se aplanó, y el motor no volvió a arrancar.
 
