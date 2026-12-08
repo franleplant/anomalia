@@ -70,3 +70,29 @@ APLICADA en la guía (2026-12-06): 1 en `biblia/estilo.md` 5.4 (Experimentos leg
 6. **Las experiencias, narradas.** Cada vez que alguien toca el objeto y ve (visiones, recuerdos ajenos, la ausencia, el regreso), la escena tiene que hacer sentir lo sobrenatural desde adentro, con prosa literaria: qué se percibe, cómo cambia el tiempo y el cuerpo, qué se ve y cómo se sabe que es de otro. Borges: la precisión de lo imposible, el detalle exacto que lo vuelve creíble (el Aleph, «El milagro secreto»), sin listas. Sanderson: la regla visible en la experiencia misma, que el lector entienda qué está pasando y por qué cuesta, sin volcado. El lector no tiene que imaginarse lo que pasa: lo vive.
 
 APLICADA en la guía (2026-12-06): 6 en `biblia/estilo.md` 3.9 (La experiencia del objeto: umbral, imágenes con dueño, detalle exacto, la regla visible adentro, salida y lo que queda, cuánto; antes de cap-19 y después), que reemplaza a «Las visiones del objeto» y levanta su tope de 40 a 120 palabras; ajustes en 2.4, 2.5, 3.3, 5.4, 6.4 y 6.5. Lección L-149 en `biblia/lecciones.md`; registro en `decisiones.md`. Qué experiencias se reescriben y en qué orden es del plan del arquitecto.
+
+## 2026-12-07 · Lectura de manuscrito-v11/v12 (cap-13 a cap-20)
+
+Transcriptas de lo que dijo Fran por chat (las notas las juntó en el teléfono).
+
+> - **La barranca (cap-13)** es un capítulo importante y está muy mal. La experiencia sobrenatural no se entiende («que se tocan las manos, no sé qué»). Y la escena de acción es un fallido: lo van a agarrar, no lo agarran, no lo paran, se cae; parece hecha con checkboxes, sin tensión real, sin resolución, sin lógica. Revisar seriamente esta y cualquier otra escena de acción.
+> - **Los finales de capítulo.** El remate tiene que quedar al final. Ejemplo (cap-14): el chofer pregunta «¿es una carta de amor, Tomás?», Tomás contesta «Fíjese que algo así», y el capítulo sigue con «Tomás se lo dio.» Tendría que terminar en la respuesta. En «La primera noche» (cap-17) el remate (el arma de Funes) se diluye en las últimas oraciones: Funes abre la mochila, ve que Lucía mira, la cierra, pero ella ya vio el arma: y termina ahí.
+> - **Las aperturas.** «Vos, pelá» (cap-15) es el ejemplo de lo que sí: aunque saltea pedazos de historia, plantea la situación y el contexto con eficiencia (Lucía con el auto de Pedro, refugiada, intercalado con lo que pasa ahí). Cada capítulo tiene que meterte en situación así.
+> - **«El muchacho del auto» (cap-16)** es un desastre: inentendible, incoherente, se mezclan partes; «bien AI slop». El contenido está bueno: si estuviera bien contado, estaría bien. Tal vez ese sea el tema general del libro hoy: **la historia está buena, la implementación está bastante mala.**
+> - Pedro le pide a Malena datos del viejo: ¿de dónde saca Malena esa información? Que haya registro público de adónde van los militares en una misión secreta es una idiotez.
+> - **Los detalles tienen que tener propósito narrativo y no repetirse.** Que Lucía anote todo está bien; contarlo cada vez, no. Vara para cada detalle: ¿sirve a la narrativa, tiene payoff, construye un personaje importante, ubica el mundo? Ejemplo malo (cap-18): la enfermera que anota lo que dice Pedro y hasta su letra redonda; abrir el acta y escribir el acta. «Se hizo. Move on.»
+> - **Caroline (cap-20, «Marino»)** habla demasiado en inglés y queda raro: que hable en castellano, a lo sumo notando que no es su lengua materna.
+> - **Realismo:** Pedro paga un café con monedas. En la Argentina de 2026 un café cuesta al menos unos 2.000 pesos; serían billetes. Las monedas casi no tienen valor.
+> - **Método propuesto por Fran:**
+>   1. Darle a un subagente el capítulo entero, solo, y preguntarle qué no tiene sentido, qué no se explica, qué falta. Con ese informe, ver si cada cosa se explicó antes o se explica después; lo que no se resuelve en ningún lado está mal. Cambiar de escena está bien; saltar sin motivo es un error de la IA.
+>   2. Varias pasadas por capítulo, con Codex, con agentes de contexto nuevo y poco contexto: fluidez, detalles que construyen, todo este feedback.
+>   3. Después, **reescribir cada capítulo entero, de una**, con las influencias originales: hoy está quedando robótico, un collage de recortes y toqueteos, no algo escrito de una.
+>   4. Ir de a pocos capítulos: escribirlos, generar el audio, pasárselos, y que Fran dé feedback, en lugar de reescribir todo el libro de una. Empezar por el capítulo por el que va.
+
+### Lo que piden
+7. **Acción con lógica y tensión:** objetivo, obstáculo, intento, giro, resultado; cada movimiento con causa y consecuencia en el espacio; nada de amagues que no llevan a nada.
+8. **Remates al final:** la última oración del capítulo es el golpe; lo que viene después del golpe, se corta o se lleva antes.
+9. **Aperturas que ubican** (modelo: cap-15).
+10. **Cada detalle con propósito** (narrativa, payoff, personaje, mundo); el resto, «se hizo, move on».
+11. **Verosimilitud:** fuentes plausibles de la información (Malena), voces extranjeras en castellano, la Argentina de 2026 (precios, billetes).
+12. **Escrito de una:** cada capítulo reescrito entero, con la voz ancla y las influencias (Borges, Sanderson), no parchado.
