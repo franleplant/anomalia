@@ -48,7 +48,7 @@ Al pie de la nota estaba el nombre de la periodista, Malena Freire, y el correo 
 
 —No. —La abuela sacó una piedrita del plato y la tiró al patio—. Eso no se escribe ni se manda. Y si vas allá, no lo decís vos. Yo tampoco, si me llamás. El chico la llamaba por el nombre. Si alguno oyó al chico llamarla, que lo diga primero.
 
-Abigail iba a discutir y se calló. Era un control: si la familia callaba, nadie allá podía repetir un nombre oído de ellos. La abuela lo había pensado antes que ella.
+Abigail iba a discutir y se calló. La abuela lo había pensado antes que ella.
 
 —Está bien.
 
@@ -58,7 +58,7 @@ Abigail iba a discutir y se calló. Era un control: si la familia callaba, nadie
 
 —Vos también lo decís mal. Y yo sé que es el mismo.
 
-Abigail escribió en inglés, con la firma del Servicio Geológico de Namibia. Se había decidido en octubre, al leer en la lista de correo de los geofísicos del Atlántico Sur la nota técnica de un tal Gastón Quiroga, que cotejaba su medición con la del observatorio de Hermanus: una caída del campo magnético frente al Brazo del Nahuel Huapi a las dos y catorce del 23 de julio, hora argentina, que en Hermanus no aparecía. Era la noche que la peregrina había pasado en la playa. Debajo, alguien de la lista había pegado un recorte sobre una física de Bariloche: en septiembre, decían los diarios, había puesto la mano en lo que sacaron del lago, que los diarios llamaban el casco, al frente de una cadena de gente, y había tardado diez días en volver en sí, en un hospital.
+Abigail escribió en inglés, con la firma del Servicio Geológico de Namibia. En octubre, en la lista de correo de los geofísicos del Atlántico Sur, había leído la nota técnica de un tal Gastón Quiroga: una caída del campo magnético frente al Brazo del Nahuel Huapi a las dos y catorce del 23 de julio, hora argentina, que el observatorio de Hermanus no registraba. Era la noche que la peregrina había pasado en la playa. Debajo, alguien de la lista había pegado un recorte: en septiembre, una física de Bariloche había puesto la mano en lo que sacaron del lago, al frente de una cadena de gente, y había tardado diez días en volver en sí.
 
 En el correo puso que era geofísica, que había leído la nota de Quiroga y el testimonio de la peregrina, que su familia podía tener relación con la mujer de la galería, y pidió hablar con la física. El nombre lo dejó afuera.
 
@@ -66,15 +66,15 @@ La abuela tiró otra piedrita al patio. Abigail apretó «enviar» y probó sin 
 
 * * *
 
-Javier Freire cumplía cien años el martes 2 de marzo de 2027. Lucía bajó del micro de Bariloche a las tres de la tarde y fue derecha a Los Tilos, la residencia de Mar del Plata donde él vivía. Con la causa abierta viajaba lo menos posible y no le pedía nada a nadie, pero a ese cumpleaños no iba a faltar. Lucía no había contestado los correos que Malena le reenvió en noviembre y en diciembre. En febrero la namibia le contestó por fin a Malena que venía a la Argentina, y Malena la invitó al cumpleaños: Javier no salía de Los Tilos y Lucía no podía salir del país.
+Javier Freire cumplía cien años el martes 2 de marzo de 2027. Lucía bajó del micro de Bariloche a las tres de la tarde y fue derecha a Los Tilos, la residencia de Mar del Plata donde él vivía. Con la causa abierta no le pedía nada a nadie, pero a ese cumpleaños no iba a faltar. Los correos de la namibia que Malena le reenvió en noviembre y en diciembre no los había contestado. En febrero la namibia avisó que venía a la Argentina, y Malena la invitó al cumpleaños: Javier no salía de Los Tilos.
 
 Malena la esperaba en la puerta.
 
 —Le escribí en diciembre —dijo, bajo—. Que vos oíste cómo la llamaban. Nada más que eso.
 
-En el hospital, Lucía le había contado que oyó un nombre, sin decírselo, y le había pedido reserva. Lucía la miró y pasó, con el bolso al hombro.
+En el hospital, Lucía le había contado que oyó un nombre, sin decir cuál, y le había pedido reserva. La miró y pasó, con el bolso al hombro.
 
-En la sala común las ventanas estaban abiertas al calor del fin de la temporada y la tele estaba prendida sin volumen. Rosa le había puesto a Javier una camisa planchada y había vuelto su silla hacia la ventana, del lado del mar, aunque desde ahí el mar no se veía. Tenía la birome verde enganchada en el bolsillo del ambo.
+En la sala común las ventanas estaban abiertas al calor del fin de la temporada y la tele estaba prendida sin volumen. Rosa le había puesto a Javier una camisa planchada y había vuelto su silla hacia la ventana, del lado del mar, aunque desde ahí el mar no se veía. Rosa tenía la birome verde enganchada en el bolsillo del ambo.
 
 Pedro salió del office con la torta en la mano izquierda, apoyada en el antebrazo. La derecha le colgaba al costado, cerrada a medias. La torta tenía un cien de crema y una vela sola.
 
@@ -114,9 +114,9 @@ Dejó la caja en la mesa, al lado de la torta. Rosa no la tocó. Se inclinó hac
 
 Javier comía con la vista en la puerta por la que había entrado Abigail. Cuando pasó un enfermero con la bandeja de los remedios, dejó la cuchara y lo siguió con la cabeza hasta la otra puerta, y recién entonces volvió a la torta.
 
-Abigail se quedó de pie, mirando a Lucía. Lucía sabía a qué venía. En el bolso tenía la fotocopia del cuaderno de Rosa que guardaba desde mayo, y la dejó donde estaba: después de esa hoja venía la pregunta que esta mujer había cruzado el océano para hacer. Y el nombre lo diría mal. Lo había oído una sola vez, en septiembre, al final de la ausencia, cuando los otros de la cadena ya se habían despertado y a ella la tenían en el hospital, y no sabía hacer esos sonidos con la boca.
+Abigail se quedó de pie, mirando a Lucía. Lucía sabía a qué venía. En el bolso tenía la fotocopia del cuaderno de Rosa donde estaba anotado el ruido que Javier hizo con la lengua en marzo, y la dejó donde estaba: después de esa hoja venía la pregunta que esta mujer había cruzado el océano para hacer. Y el nombre lo diría mal: lo había oído una sola vez, al final de la ausencia de septiembre, y no sabía hacer esos sonidos con la boca.
 
-Abigail sacó el teléfono, buscó un contacto y fue hacia la puerta del *deck*, lejos de la fiesta. Lucía supuso que llamaba a su familia, y que si le contestaban en esa lengua Javier la podía reconocer. Miró a Javier. Según la hoja que tenía en el bolso, él hacía un chasquido con la misma entonación con que llamaba a Rosa cuando tenía miedo.
+Abigail sacó el teléfono, buscó un contacto y fue hacia la puerta del *deck*, lejos de la fiesta. Lucía supuso que llamaba a su familia, y que si le contestaban en esa lengua Javier la podía reconocer.
 
 —Acá —dijo Lucía.
 
@@ -150,7 +150,7 @@ Rosa siguió hasta marzo y dejó el cuaderno abierto entre la torta y los dátil
 
 «28/3, 03.40. Hizo un ruido con la lengua, como para llamar a un caballo. Lo repitió tres veces. No es guaraní. Lo dice como cuando me llama a mí de noche si tiene miedo».
 
-Era marzo de 2026, cuatro meses antes de la noche del lago y de todos los diarios. Lucía tenía esa hoja fotocopiada desde mayo, y la había buscado apenas Nadia le trajo la mochila en el hospital.
+Era marzo de 2026, cuatro meses antes de la noche del lago y de todos los diarios.
 
 Malena la tradujo al inglés tal como estaba, con la fecha y la hora. Abigail le habló al teléfono, que seguía abierto. La abuela contestó algo largo, y Abigail lo escuchó entero antes de traducirlo.
 
@@ -164,7 +164,7 @@ Abigail escribió dos palabras debajo de la entrada de marzo. Al principio de ca
 
 La abuela cortó primero. Rosa recuperó la birome y, debajo de los signos, anotó lo que anotaba siempre: «2/3, 17.20». Después cerró el cuaderno.
 
-Esa grafía no la tenía nadie de este lado del mar, ni Rosa ni ella. En octubre, con las fotocopias de Malena, Lucía había llegado hasta donde pudo. En la bitácora del submarino, un marinero volvía de una ausencia contando una bahía con dunas y una isla de piedra, y el pasajero decía «Lüderitzbucht. Ahí nací». En un memo del FBI de 1947 estaba el mismo hombre: «E. Vogel, born Lüderitzbucht», de unos cuarenta y cinco años. El chico de la galería tenía cuatro o cinco; eso daba un año cerca de 1906, y la galería daba a la bahía donde el pasajero decía haber nacido. De los que habían tocado el casco y ella podía nombrar, el único nacido ahí era él. Buscó la isla en un mapa y anotó en su registro: «26°38′S 15°09′E. 1906. Un nombre». Y en la ronda del Umbral había visto a un hombre de uniforme de las SS apoyar una vez la palma en el casco, sin nombre; podía ser él. El casco guardaba entero al que lo tocaba con la piel, y quien apoyaba la mano después podía pedirle al casco que le mostrara una de esas noches, a cambio de horas de ausencia.
+Esa grafía no la tenía nadie de este lado del mar, ni Rosa ni ella. En octubre, con las fotocopias de Malena, Lucía había llegado hasta donde pudo. En la bitácora del submarino, un marinero volvía de una ausencia contando una bahía con dunas y una isla de piedra, y el pasajero decía «Lüderitzbucht. Ahí nací». En un memo del FBI de 1947 estaba el mismo hombre: «E. Vogel, born Lüderitzbucht», de unos cuarenta y cinco años. El chico de la galería tenía cuatro o cinco; eso daba un año cerca de 1906. De los que habían andado cerca del casco y ella podía nombrar, el único nacido en esa bahía era él. Buscó la isla en un mapa y anotó en su registro: «26°38′S 15°09′E. 1906. Un nombre».
 
 —Yo oí el nombre —dijo Lucía—. En septiembre, al final, cuando los demás ya se habían despertado.
 
@@ -180,9 +180,9 @@ Abigail no preguntó nada sobre Vogel. Repitió el apellido una vez, en voz baja
 
 Malena empezó a traducir y se calló a la mitad. Lucía había entendido.
 
-Miró a Javier. En 1945 él había apretado la palma contra el casco, en la caleta, y en mayo, en esa misma sala, había contado la galería y la señora que canta. Si alguien vivo le había visto la cara por los ojos de ese chico, era él, y miraba la puerta por donde se había ido el enfermero. Pedro la miraba a ella.
+Miró a Javier. En 1945 él había apretado la palma contra el casco, en la caleta, y en mayo, delante de ella, había contado la galería y la señora que canta. Si alguien vivo le había visto la cara por los ojos de ese chico, era él, y miraba la puerta por donde se había ido el enfermero. Pedro la miraba a ella.
 
-La astilla daba pedazos, los que quería, y la cara entera solo se pedía con la mano en el casco, bajo el sello de la jueza, que en julio le había prohibido tocarlo y en septiembre, cuando lo tocó igual, había mandado su caso a la fiscalía. En esa sala solo se podía probar suerte con un pedazo, y la astilla la tenía ella.
+La astilla daba pedazos, los que quería. La cara entera solo se le podía pedir al casco, con la mano encima, y el casco estaba bajo el sello de la jueza, que en julio le había prohibido tocarlo y en septiembre, cuando lo tocó igual, había mandado su caso a la fiscalía. En esa sala solo se podía probar suerte con un pedazo, y la astilla la tenía ella.
 
 Abigail esperó. En la tele sin volumen la imagen cambió dos veces. Javier no sacó los ojos de la puerta.
 
