@@ -1,10 +1,10 @@
 # Las mantas
 
-Las mantas estaban en el piso de la sala grande del ahumadero, dobladas en cuadrados plateados, en filas de doce. Lucía las contaba en voz baja, de pie entre las filas, con el cronómetro de su padre en la mano izquierda y el pulgar lejos del botón. Era martes. La noche anterior Pedro la había llamado desde el fijo del vecino: el miércoles a la noche la Custodia, la gente de Olaciregui, iba a bajar el casco de la galería a una barcaza, y si no podía, iba a cerrar la galería con las cargas del túnel. La jueza llegaba el jueves a las diez a reconocer el lugar. Había que llegar al jueves con el casco en la playa y la galería abierta, y para eso Lucía iba a pedirle a mucha gente que pasara una noche en la nieve. Todas juntas, las mantas pesaban menos que una bolsa de leña. Doscientas sesenta y cuatro.
+Las mantas estaban en el piso de la sala grande del ahumadero, dobladas en cuadrados plateados, en filas de doce. Lucía las contaba en voz baja, de pie entre las filas, con el cronómetro de su padre en la mano izquierda y el pulgar lejos del botón. Era martes. La noche anterior Pedro la había llamado desde el fijo del vecino: el miércoles a la noche la Custodia, la gente de Olaciregui, iba a bajar el casco de la galería a una barcaza, y si no podía, iba a cerrar la galería con las cargas del túnel. La jueza llegaba el jueves a las diez. Había que llegar al jueves con el casco en la playa y la galería abierta, y para eso Lucía iba a pedirle a mucha gente que pasara una noche en la nieve. Todas juntas, las mantas pesaban menos que una bolsa de leña. Doscientas sesenta y cuatro.
 
 —No alcanzan —dijo Facundo desde la puerta de la cocina.
 
-Él había corrido las mesas contra la pared el lunes, cuando ella le dijo que ya no tenía sentido esconderse: desde que Olaciregui había dicho la fecha, esconderse no cuidaba a nadie, y la sala del ahumadero era la única con piso para tanto. El humo de los hornos ya se había metido en las mantas.
+Había corrido las mesas contra la pared después de la llamada. Desde que Olaciregui había dicho la fecha, esconderse no cuidaba a nadie. El humo de los hornos ya se había metido en las mantas.
 
 Nadia entró por la puerta del patio con la mochila del suero colgada de un hombro. Había llegado de Córdoba en el micro de la noche, con las mantas en dos bolsos. Cruzó entre las filas sin pisar ninguna y, antes de saludar, le tomó el pulso a Lucía en la muñeca.
 
@@ -24,11 +24,11 @@ Nadia le soltó la muñeca.
 
 —Julián también miraba.
 
-—Julián subió solo y le pidió todo a la piedra. —Lucía dejó de contar—. Mirar el casco despierto cobra minutos. A mí me cobró doce la otra noche, dentro de la cámara, a un palmo: el reloj de Tomás siguió andando y yo no. Por eso las velas: que miren la vela y no eso.
+—Julián subió solo y le pidió todo a la piedra. —Lucía dejó de contar—. Mirar el casco despierto cobra minutos. A mí me cobró doce, a un palmo, sin tocarlo. Por eso las velas: que miren la vela y no eso.
 
 Nadia se arrodilló entre las filas y empezó a separar las mantas de a pares. Lucía se puso a hacer lo mismo del otro lado.
 
-—La pregunta del papel de Julián era mía —dijo—. «Quién te tocó.» Y lo de «todo» lo aprendió de mí, en la senda: le dije que si le pedía todo a la piedra, la piedra le cobraba todo. En la ronda, las horas quieto se repartían entre veinticuatro y a cada uno le tocaba un pedazo. Solo, las pagó enteras, en la nieve.
+—La pregunta del papel de Julián era mía —dijo—. «Quién te tocó.» Y lo de «todo» lo aprendió de mí, en la senda: le dije que si le pedía todo a la piedra, la piedra le cobraba todo. En la ronda la cuenta se repartía entre veinticuatro. Solo, la pagó entera, en la nieve.
 
 Nadia dejó un par a medio separar.
 
@@ -64,7 +64,7 @@ Lucía guardó el cronómetro en el bolsillo.
 
 * * *
 
-Ismael había pedido verla, y al mediodía Gastón la llevó en su auto hasta Muelle de Piedra. La caravana seguía en la banquina desde el sábado, antes del retén de Gendarmería, con tres autos menos: los de las armas. Ismael no quería pasar sin las camionetas de Funes. Los colectivos tenían cadenas en las ruedas. Del otro lado de la ruta, turistas con ropa de esquí sacaban fotos a una fila de mujeres que rezaban de rodillas en la nieve, y dos gendarmes jóvenes miraban la fila, como si no supieran qué hacer.
+Ismael había pedido verla, y al mediodía Gastón la llevó en su auto hasta Muelle de Piedra. La caravana seguía en la banquina desde el sábado, antes del retén de Gendarmería, con tres autos menos: los de las armas. Ismael no quería pasar sin las camionetas de Funes. Los colectivos tenían cadenas en las ruedas. Del otro lado de la ruta, turistas con ropa de esquí sacaban fotos a una fila de mujeres que rezaban de rodillas en la nieve, y dos gendarmes jóvenes miraban la fila como si no supieran qué hacer.
 
 Ismael la esperaba al pie del primer colectivo, con la campera de *jean* sobre la túnica. Dos pasos detrás estaba Funes, con la mochila puesta, contando con el dedo a los hombres que tomaban mate junto a dos camionetas.
 
@@ -74,7 +74,7 @@ Ismael la esperaba al pie del primer colectivo, con la campera de *jean* sobre l
 
 —El solsticio fue suyo —dijo Ismael, más bajo.
 
-En la ronda del solsticio ella había sostenido la piedra y los otros veintitrés habían visto casi todo lo que vio ella. Julián estaba a su derecha. Lucía no se lo discutió.
+Aquella noche, Julián le sostenía la muñeca. Lucía no se lo discutió.
 
 —Mañana a la noche bajan el casco por la ladera hasta una barcaza, en la playa del Brazo —dijo—. Los necesito sentados al pie de la rampa, a los dos costados, y algunos en los bordes de la chapa. El medio queda libre, que es por donde baja el casco. Aunque lo suban, con gente encima la rampa no se levanta y la barcaza no sale de la playa. Hasta el jueves a las diez, cuando llega la jueza. Sentarse no es tocar.
 
@@ -108,7 +108,7 @@ En el vidrio del segundo colectivo, una mujer había pegado un cartón escrito c
 
 —Maestro —dijo Funes, como si escupiera.
 
-Se llevó dos dedos a la boca y silbó. Los hombres de las camionetas tiraron el mate en la nieve y subieron. Funes subió con ellos. Las dos camionetas dieron la vuelta en la banquina y se fueron hacia Dina Huapi. Ningún gendarme las paró. Eran los que no iban a estar sentados en la playa.
+Se llevó dos dedos a la boca y silbó. Los hombres de las camionetas tiraron el mate en la nieve y subieron. Funes subió con ellos. Las dos camionetas dieron la vuelta en la banquina y se fueron hacia Dina Huapi. Ningún gendarme las paró.
 
 Adentro del primer colectivo olía a ropa húmeda y a sopa de sobre. Lucía habló desde el pasillo. Les dijo que la nave no iba a recibir a nadie. Les dijo que iban a pasar la noche sentados en las piedras, frente a una obra con hombres armados, que los podían filmar, empujar o algo peor, y que si se quedaban era para mirar, no para pedir. Nadie contestó. Una mujer de campera violeta, en la tercera fila, levantó la mano. Lucía la conocía de la ronda.
 
@@ -134,7 +134,7 @@ Lucía se agachó junto a la consola. La línea de la pantalla tenía un temblor
 
 —¿Cada cuánto guarda?
 
-—Cada segundo, toda la noche, con la hora. La caída del campo de junio la vimos mi estación y la de Hermanus a la misma hora, y eso dice cuándo pero no dónde. Dos estaciones a medio mundo una de otra pudieron medir la misma perturbación de todo el cielo. Es lo que va a decir cualquiera que… Bueno. Si mañana cae acá y en Hermanus no, tengo algo para mostrar. Qué es, lo discutimos después.
+—Cada segundo, toda la noche, con la hora. La caída de junio la vimos mi estación y la de Hermanus a la misma hora, y eso dice cuándo pero no dónde: pudo ser algo de todo el cielo. Si mañana cae acá y en Hermanus no, tengo algo para mostrar. Qué es, lo discutimos después.
 
 —Mañana usted no se queda con la consola.
 
@@ -142,17 +142,15 @@ Lucía se agachó junto a la consola. La línea de la pantalla tenía un temblor
 
 —Entonces las linternas las tiene usted. —Lucía señaló la cocina del vecino—. Si hay un tiro o un herido que Nadia no puede sostener, tres seguidas hacia acá, y los doce de Nadia lo suben al borde del bosque.
 
-Al pie del galpón, la lancha del vecino estaba fuera del agua, sobre dos tablones. El fuera de borda tenía la pata metida en un tacho y largaba humo azul. Tomás estaba en cuclillas al lado, más flaco que en el hospital, con la perita del tanque en la mano. Vivía en lo del vecino desde que le habían dado el alta. El vecino soltó la cuerda de arranque.
-
-—Mañana los llevo yo, señora —dijo Tomás, sin levantar la vista.
-
-El vecino se llevó a Lucía a la cocina y le mostró el fijo de disco, en la pared, junto a la puerta.
+El vecino se la llevó a la cocina y le mostró el fijo de disco, en la pared, junto a la puerta.
 
 —Si desde acá ve tres linternas seguidas en la playa —dijo Lucía—, llame a la comisaría y a Prefectura.
 
 —Yo de acá no me muevo. Tengo el único teléfono de la costa y una gata que no es mía. —Abrió el armario de al lado de la puerta—. Chalecos tengo tres.
 
-La silla de Tomás estaba junto a la ventana, vuelta hacia la ladera de enfrente, con un almohadón aplastado en el asiento. Afuera, Tomás había apagado el motor y le sacaba la bujía. Lucía salió.
+La silla de Tomás estaba junto a la ventana, vuelta hacia la ladera de enfrente, con un almohadón aplastado en el asiento. Afuera, al pie del galpón, la lancha del vecino estaba fuera del agua, sobre dos tablones, con el fuera de borda metido en un tacho, y Tomás en cuclillas al lado, más flaco que en el hospital, sacándole la bujía. Lucía salió.
+
+—Mañana los llevo yo, señora —dijo Tomás, sin levantar la vista.
 
 —Le dieron el alta hace ocho días, Tomás.
 
@@ -168,15 +166,15 @@ Del muelle a la playa de la galería había dos kilómetros y medio de agua, y a
 
 —Nos lleva usted.
 
-—Al tiro —dijo Tomás, y le pidió al vecino que tirara otra vez de la cuerda. El motor arrancó al primer tirón, parejo y sin humo.
+—Al tiro —dijo Tomás, y le pidió al vecino que tirara de la cuerda. El motor arrancó al primer tirón, parejo y sin humo.
 
 * * *
 
-A la noche, en el auto que le había prestado Gastón, Lucía volvió al ahumadero. La mesa larga estaba cubierta de papeles. Malena había llegado esa tarde y, porque Medina se lo había pedido, tenía el teléfono apagado sobre la mesa: desde que sabía que se lo leían, lo usaba para grabar y para nada más. Dekker esperaba con el protocolo de Pfister abierto.
+A la noche, en el ahumadero, la mesa larga estaba cubierta de papeles. Malena había llegado esa tarde y tenía el teléfono apagado sobre la mesa, como le había pedido la teniente Medina: desde que sabía que se lo leían, lo usaba solo para grabar. Dekker esperaba con el protocolo de Pfister abierto.
 
 —¿Tiene las fotos de abril? Las once hojas de Richter, del lote Huemul. Si alguien tuvo a Z dos años en un laboratorio, tiene que haber anotado el último día que respondió, y qué hizo con él cuando dejó de responder.
 
-Lucía las había sacado en abril, al catalogar el lote, y se las había mandado por correo. En junio las había abierto en esa misma mesa y la letra no se había dejado leer. En tres meses no había mandado a traducir once hojas para no ser la que rehabilitaba a un fraude. Su institución vivía de que Balseiro había desenmascarado a Richter. Desbloqueó el teléfono y se lo pasó.
+Las había fotografiado en abril, al catalogar el lote, y en tres meses no las había mandado a traducir para no ser la que rehabilitaba a un fraude: su institución vivía de que Balseiro había desenmascarado a Richter. Desbloqueó el teléfono y se lo pasó.
 
 Dekker agrandó la primera foto con dos dedos. Era la letra alemana de antes, apretada y en punta, con las palabras técnicas en letra latina. Leyó en voz baja, palabra por palabra, y después la frase entera.
 
@@ -228,7 +226,7 @@ Tomás le había contado a Lucía que en noviembre de 1952 su padre había carga
 
 Anotó en el margen de la planilla, con su letra chica: «La comisión tenía razón. Richter también vio algo». Lo dejó ahí, sin mandárselo a nadie.
 
-La teniente Medina desplegó al lado el plan impreso de la barcaza, con la rampa, el malacate y las eslingas, y encima la fotocopia del croquis de 1953, con las cotas de la playa escritas a mano y el sello del juzgado en el ángulo. En el túnel había tres cruces.
+La teniente desplegó al lado el plan impreso de la barcaza, con la rampa, el malacate y las eslingas, y encima la fotocopia del croquis de 1953, con las cotas de la playa escritas a mano y el sello del juzgado en el ángulo. En el túnel había tres cruces.
 
 —El plan dice que lo hunden en lo hondo —dijo la teniente—. Donde están las boyas, sobre la fosa.
 
@@ -248,15 +246,13 @@ Lucía pasó la línea a lápiz: de la boca de tierra, cruzando la playa, hasta 
 
 —¿Y lo que rueda? —dijo Facundo—. Se te cae una bolsa de papas y no se quedan donde cayó.
 
-—Las piedras pueden llegar a los costados, con la franja vacía y todo. Si empiezan a caer, se corren por la orilla hasta la playa del costado, la de la izquierda. —Lucía la marcó con una flecha—. Las cargas son para si no pueden hundir el casco. Con gente sentada en la rampa, la rampa no se levanta y no se lo pueden llevar. Pero Olaciregui va a estar acá abajo, dando órdenes, con sus hombres alrededor y la ladera encima, y con trescientos y una cámara enfrente. Para dar esa orden tiene que sacar primero a los suyos de abajo del cerro, a la vista de todos, y eso se ve venir. Él es el seguro.
+—Las piedras pueden llegar a los costados, con la franja vacía y todo. Si empiezan a caer, se corren por la orilla hasta la playa del costado, la de la izquierda. —Lucía la marcó con una flecha—. Las cargas son para si no pueden hundir el casco, y con gente sentada en la rampa no van a poder. Pero Olaciregui va a estar acá abajo, dando órdenes, con sus hombres alrededor y la ladera encima, y con trescientos y una cámara enfrente. Para dar esa orden tiene que sacar primero a los suyos de abajo del cerro, a la vista de todos, y eso se ve venir. Él es el seguro.
 
 —¿Y si no? —dijo Nadia.
 
 —Entonces no hay seguro.
 
 —La orden de la contingencia la da el jefe en el lugar —dijo la teniente—. El miércoles, el jefe en el lugar es Olaciregui.
-
-Nadie se rio.
 
 Pedro entró pasadas las once. Venía de La Angostura y habló de pie, sin sacarse la campera.
 
@@ -292,7 +288,7 @@ Pedro dio la vuelta a la mesa hasta quedar del lado de ella, de espaldas a la pu
 
 —Sí.
 
-En lo de Kreimer, en Dina Huapi, con la caja del padre de Lucía abierta en el escritorio, Kreimer había marcado un número de memoria: «Ernesto. Vino Lucía». El hombre que le había dado el sobre a Pedro era el mismo al que Kreimer había llamado para entregarla a ella, y el mismo que mañana iba a estar de pie en la orilla. Lucía dejó el lápiz sobre la mesa.
+En Dina Huapi, con la caja de su padre abierta en el escritorio, Kreimer había marcado un número de memoria: «Ernesto. Vino Lucía». El que le había dado el sobre a Pedro era el mismo al que Kreimer había llamado para entregarla a ella, y el mismo que mañana iba a estar de pie en la orilla, con la ladera encima. Lucía dejó el lápiz sobre la mesa.
 
 Pedro apoyó la palma sobre la raya del medio, la línea por donde bajaría el casco, en el lugar donde un momento antes había estado el teléfono de Malena.
 
