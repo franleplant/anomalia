@@ -11,8 +11,8 @@ log() { echo "$(date +%H:%M) $id $*" | tee -a "$L"; }
 escritor() {  # $1 = tarea; corre al escritor en una sesión aparte
   for try in 1 2; do
     timeout 3600 claude -p --model opus --permission-mode acceptEdits \
-      --allowedTools "Read" "Write" "Edit" "Glob" "Grep" "Bash(python3 herramientas/consulta.py:*)" "Bash(python3 herramientas/libro.py:*)" "Bash(grep:*)" "Bash(wc:*)" \
-      "Repo: /Users/franguijarro/code/libro-anomalia (novela «Anomalía»). Leé \`.claude/agents/escritor.md\` (tu rol). $1 Sin git. Respuesta: una línea." \
+      --allowedTools "Read,Write,Edit,Glob,Grep,Bash(python3 herramientas/consulta.py:*),Bash(python3 herramientas/libro.py:*),Bash(grep:*),Bash(wc:*)" \
+      -- "Repo: /Users/franguijarro/code/libro-anomalia (novela «Anomalía»). Leé \`.claude/agents/escritor.md\` (tu rol). $1 Sin git. Respuesta: una línea." \
       < /dev/null >> "$L" 2>&1 && return 0
   done; return 1
 }
