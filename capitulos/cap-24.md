@@ -10,9 +10,9 @@
 >
 > 5/7, 03.40. Levantado, descalzo, con la mano en la puerta del ropero. Dijo: la caja. Lo acostamos entre dos.
 
-Rosa le dio vuelta el cuaderno sobre el mostrador del ofis para que Pedro lo leyera derecho. Era domingo a la mañana en Los Tilos, la residencia de Mar del Plata donde vivía su padre, y Pedro tenía todavía en la mano la olla del caldo. Había volado desde Bariloche el sábado. El pasaje de vuelta era para la tarde.
+Rosa le dio vuelta el cuaderno sobre el mostrador del ofis para que Pedro lo leyera derecho. Era domingo a la mañana en Los Tilos, y Pedro tenía todavía en la mano la olla del caldo. Había volado de Bariloche a Mar del Plata el sábado; el pasaje de vuelta era para la tarde.
 
-—Lo último es de esta madrugada —dijo ella—. Desde el miércoles duerme de a ratos, media hora, y se levanta. Pero así, junto al ropero, descalzo, no lo había encontrado nunca. Un viejo que se levanta descalzo se cae, mi hijo, y a los noventa y nueve no se levanta más. La médica de guardia está hasta la tarde. Si la llamo, viene y le da algo para que duerma.
+—Lo último es de esta madrugada —dijo ella—. Así, junto al ropero, descalzo, no lo había encontrado nunca. Un viejo que se levanta descalzo se cae, mi hijo, y a los noventa y nueve no se levanta más. La médica de guardia está hasta la tarde. Si la llamo, viene y le da algo para que duerma.
 
 Pedro dejó la olla sobre el mostrador.
 
@@ -26,7 +26,7 @@ Pedro dejó la olla sobre el mostrador.
 
 —Deme una hora antes de llamarla.
 
-—Usted se va a la tarde, y el que lo levanta del piso a la noche es el de la guardia, que pesa menos que él. Al de la pieza doce, en marzo, lo dejé una noche así, sin la médica, y no caminó más.
+—Usted se va a la tarde, y el que lo levanta del piso a la noche es el de la guardia, que pesa menos que él.
 
 —Una hora, Rosa.
 
@@ -34,7 +34,7 @@ Pedro dejó la olla sobre el mostrador.
 
 Si una hora no alcanzaba, se quedaría aunque perdiera el avión. Desde su teléfono no podía avisarle a Lucía sin avisarles también a los que se lo leían.
 
-La casa del Puerto, la de su padre, seguía sin vender. La cuota de junio de Los Tilos iba a salir de la escritura, que no se hizo: el escribano pedía un certificado de que el señor estaba en condiciones de vender, o al señor en persona. La médica de guardia, si lo encontraba lúcido, podía firmarlo esa misma tarde.
+La casa del Puerto seguía sin vender. La cuota de junio de Los Tilos iba a salir de la escritura, que no se hizo: el escribano pedía un certificado de que el señor estaba en condiciones de vender, o al señor en persona. La médica de guardia, si lo encontraba lúcido, podía firmarlo esa misma tarde.
 
 En la última pieza del pasillo del fondo, su padre estaba sentado con la silla vuelta hacia el vidrio, del lado del mar, con la camisa de franela abrochada hasta el cuello. Al oír la puerta se enderezó.
 
@@ -74,7 +74,7 @@ A la media hora, por la puerta entornada, Pedro vio pasar a la médica de guardi
 
 Pedro abrió la lata. Arriba estaba el atado de papeles de servicio, con su piolín. Lo soltó, y entre los papeles estaba el manual: tapas de tela gris, las esquinas peladas, y en la tapa «Manual de señales» y, más chico, «1943».
 
-Su padre se inclinó desde la silla. Estiró el brazo por encima de los papeles, sin mirarlos, y apoyó la mano abierta sobre la tapa, con los dedos separados. Pedro conocía esa mano. En abril, en el *deck*, la misma mano había tapado la astilla con el pañuelo y se había quedado encima, firme, mientras su padre le decía que no la mirara.
+Su padre se inclinó desde la silla. Estiró el brazo por encima de los papeles, sin mirarlos, y apoyó la mano abierta sobre la tapa, con los dedos separados. Pedro conocía esa mano. En abril, en el *deck*, la misma mano había tapado la astilla con el pañuelo y se había quedado encima, firme, mientras su padre decía en alemán que no la mirara.
 
 —Baja la marea, cabo —dijo su padre, a la ventana—. Hay que entrar el bote.
 
@@ -140,13 +140,13 @@ Lo dijo claro, en el tono de los partes. Pedro le acercó la primera hoja.
 
 Las manos le quedaron sobre las rodillas, quietas. Pedro le apoyó la suya en el hombro, sobre la franela.
 
-En la puerta, Rosa apartó el pulgar de la tecla y anotó lo que Javier había dicho del cuaderno, de pie.
+En la puerta, Rosa apartó el pulgar de la tecla y lo anotó de pie, en verde.
 
 —¿Qué quemó? —preguntó.
 
 —El acta dice que quemaron uno en alemán. De este dice que no.
 
-Cortó el hilo del doblez y separó las hojas del manual. Dobló el recibo y lo guardó en la billetera. Su padre buscaba un borde con la mano abierta sobre la rodilla. Pedro le puso el manual en las manos, vacío, con la contratapa suelta, y el viejo lo cerró y lo apretó contra la camisa.
+Cortó el hilo del doblez y separó las hojas del manual. Su padre buscaba un borde con la mano abierta sobre la rodilla. Pedro le puso el manual en las manos, vacío, con la contratapa suelta, y el viejo lo cerró y lo apretó contra la camisa.
 
 —Sáqueles fotos —dijo Rosa—. Por si se pierden. Yo a mi cuaderno le hice fotocopias.
 
@@ -168,7 +168,7 @@ A la hora del avión, Pedro seguía en la mesa del almuerzo. A media tarde se se
 
 Con el apellido vino la cara: el hombre de anteojos del paraguas que goteaba, en mayo, en la puerta de la sala del Centro. En 1997 tenía el pelo oscuro y le ofrecía un café del otro lado de un escritorio. Y el sobre lo había mandado Olaciregui, su jefe de entonces.
 
-En abril, en el café, cuando Pedro le contó que una enfermera anotaba lo que su padre decía de noche, Olaciregui había preguntado qué hacía la enfermera con eso.
+En abril, en el Centro Naval, Olaciregui le había traído alfajores para su padre. Cuando Pedro le contó que una enfermera anotaba lo que su padre decía de noche, había preguntado qué hacía ella con eso.
 
 Después de la merienda, Rosa vino con el cuaderno abierto y se lo mostró de pie, al pasar.
 
@@ -190,7 +190,7 @@ Después de la merienda, Rosa vino con el cuaderno abierto y se lo mostró de pi
 
 —Me voy de noche.
 
-Lucía no sabía que él había llevado un sobre. El miércoles ella le había contado el sobre H-9 al lado de su padre, en el 97, y Pedro se había callado el suyo y la caja de plomo del archivo. Antes de darle las hojas iba a contarle lo del sobre, aunque después ella no las quisiera de su mano.
+El miércoles Lucía le había contado el sobre H-9 al lado de su padre, en el 97, y Pedro se había callado el suyo y la caja de plomo del archivo. Antes de darle las hojas iba a contarle lo del sobre, aunque después ella no las quisiera de su mano.
 
 Antes de irse pasó por la pieza. Su padre dormía de costado, con la boca abierta y una mano debajo de la cara, el manual vacío entre la almohada y la pared. Pedro se agachó y le dijo bajo, cerca de la oreja, el recado que Rosa le daba de su parte los domingos en que él faltaba: que el cabo volvía de guardia.
 
