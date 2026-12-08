@@ -2,115 +2,107 @@
 
 —Te estoy grabando, eh.
 
-Malena dejó el teléfono entre los dos y le acercó una fotocopia, con una regla al lado. Era jueves, y Pedro había llegado a Almagro en el micro de la mañana porque ella tenía algo que por teléfono no le iba a mandar.
+Malena dejó el teléfono entre los dos, con el punto rojo prendido, y puso al lado una fotocopia y la regla. Era jueves. Pedro había llegado a Almagro en el micro de la mañana porque su hija tenía algo que no le iba a mandar por teléfono.
 
-—Desde el segundo párrafo —dijo ella.
+Pedro corrió el teléfono un poco hacia el lado de ella.
 
-Era una hoja a máquina como las de mayo, con el encabezado tapado con papel blanco. Esta tenía un párrafo más.
+—Es del mismo legajo que las de mayo —dijo Malena—. Estaba traspapelada al final, detrás de un informe de aduanas. Mirá la a.
+
+Era una hoja a máquina con un papel blanco pegado sobre el encabezado, como las once que ella le había mostrado a Lucía en la cocina. La a saltaba un poco por encima del renglón, igual que en las otras.
 
 > Informant MARINO, Argentine naval officer, Naval Intelligence, has again been most helpful. He reports that a man answering the description of HITLER was seen on the pier of the house known locally as Inalco, on Lake Nahuel Huapi.
 
-—«Argentine naval officer» —leyó Malena, con la regla debajo del renglón—. «Naval Intelligence». Dice que vieron a un hombre con la descripción de Hitler en el muelle de Inalco, en el Nahuel Huapi. «Has again been most helpful»: otra vez. Los avisos que te traje en mayo los mandaba MARINO. Uno de Informaciones.
+—La misma máquina, el mismo agregado —dijo Malena—. Al informante le dicen MARINO: un oficial naval argentino, de Inteligencia Naval. Avisa que en el muelle de Inalco, la casa a la que se llega por agua, vieron a un hombre parecido a Hitler. Los once eran de un informante sin nombre, y este dice «again»: otra vez. Los mandaba él. MARINO y nada más: sin nombre y sin grado.
 
-Faltaban el nombre y el grado. Si el agregado los sabía, podía haberlos omitido por su cuenta o a pedido de alguien.
+Si el agregado sabía el nombre, lo había callado por su cuenta o porque alguien se lo había pedido.
 
-—¿De dónde la sacaste?
+—¿Inteligencia existía en el 45? —dijo ella.
 
-—De donde salieron las otras. ¿Informaciones existía en el 45?
+—Con otro nombre.
 
-—Con ese nombre o con otro. No sé.
-
-—¿Vos estuviste en Informaciones?
+—¿Vos estuviste ahí?
 
 —Sabés que sí.
 
-—¿Con Olaciregui?
+—¿Con el padrino?
 
-—Era mi jefe.
+—Olaciregui era mi jefe.
 
-—¿Alguien de Informaciones le pasaba avisos a la embajada americana?
+—¿Alguien de ahí le pasaba papeles a la embajada americana?
 
 —Yo entré en los noventa.
 
 —No te pregunté cuándo entraste.
 
-—¿Tenés más hojas como esa? —dijo Pedro.
+Malena sacó de la carpeta una hoja impresa y le leyó un renglón:
 
-—Tengo esto. —Sacó de una carpeta una hoja impresa y le leyó un renglón—: «episodios de desorientación de público conocimiento». Lo publicó la Armada el martes. ¿Qué fuiste a buscar a la Base un sábado a la noche?
+—«El causante, que presenta episodios de desorientación de público conocimiento». Lo publicó la Armada el martes. Lo de público conocimiento es la guardia de San Antonio Oeste, donde te fui a buscar. ¿Qué fuiste a buscar a la Base un sábado a la noche?
 
-—El legajo de tu abuelo y el de Zubiría. Los pedí por nota y me los negaron.
+—El legajo de tu abuelo y el de Zubiría. El mismo Zubiría que firmó el remito del lote de tu nota y el recibo por el cuaderno alemán, el papel que estaba en la lata del abuelo. Los pedí por nota y me los negaron.
 
-—¿Los encontraste?
+—¿Y los encontraste?
 
-Pedro tardó en contestar, y ella no lo esperó.
+Pedro tardó en contestar, y ella no le dio tiempo.
 
-—Busqué a tu viejo del Brazo. Yáñez, Tomás, nueve de mayo del treinta y seis. Ningún familiar vivo.
+—Busqué a Tomás Yáñez, tu viejo del Brazo. Una radio de La Angostura le hizo una nota en mayo, cuando cumplió noventa: «el lanchero más viejo del lago». Nueve de mayo del treinta y seis. Vive solo, ningún familiar. En los papeles no lo visita nadie.
 
 —Es un viejo solo.
 
-—Vos me dijiste que lo visitaba un oficial. Todos los años, el primer domingo de mayo. Que empezara por el 96.
+—Vos me dijiste que lo visitaba un oficial. Todos los años, el primer domingo de mayo. Que empezara por el 96. —Lo miró—. ¿Quién visitó a Tomás en el 96? ¿Quién llevó al oficial?
 
-—Lo de las visitas me lo dijo él.
+Pedro abrió en su teléfono la primera de las fotos que había sacado el sábado en el pabellón de la Base y se lo puso delante.
 
-—¿Qué hacías vos en el 96, Pedro?
+Malena tardó en tocarlo. Pasó las fotos leyendo en voz baja lo que se entendía: «Avistado periscopio frente al puerto». Se detuvo en una firma torcida, la de su abuelo a los dieciocho años, y Pedro vio que la reconocía. No preguntó nada.
 
-Pedro abrió la primera de las fotos que había sacado el sábado en el pabellón y le puso el teléfono delante.
-
-Malena tardó en tocarlo. Pasó las fotos leyendo en voz baja lo que se entendía: «Avistado periscopio frente al puerto». Se detuvo en la firma de abajo, la de su abuelo, torcida, y Pedro vio que la reconocía. No preguntó nada. Pasó de largo el resto.
-
-Llegó a la hoja titulada «Bautismo». Leyó el primer apellido y el segundo. Bajó por las fechas, todas de mayo, y se le fue apagando la voz. En el último renglón leyó «5/96» en voz alta, y «Freire, P. Candidato» ya no. Dejó la foto quieta en la pantalla.
+Llegó a la hoja titulada «Bautismo». Bajó por los apellidos y las fechas, todas de mayo, y la voz se le fue apagando. En el último renglón leyó «5/96» en voz alta, y «Freire, P. Candidato» ya no. Dejó la foto quieta en la pantalla.
 
 —Manejé —dijo Pedro—. Esperé en el auto.
 
-Malena estiró la mano hacia su teléfono, que seguía grabando entre los dos, y tocó la pantalla. El punto rojo se apagó.
+Había llevado a Olaciregui hasta la casa del viejo y lo había esperado con el motor en marcha. Eso no lo dijo, ni lo que había preguntado a la vuelta.
+
+Malena estiró la mano hacia su teléfono y tocó la pantalla. El punto rojo se apagó.
 
 —Pasámelas.
 
 —Por cable.
 
-Malena las pasó a su computadora. Primero abrió la foto de la hoja donde figuraba Pedro.
+Malena las pasó a su computadora. La primera que abrió fue la de la hoja donde figuraba él.
 
 —Mamá decía que vos no mentías —dijo Malena—. Que te callabas, y que eso era otra cosa.
 
-—Tu madre era más generosa que yo.
-
-Malena le devolvió el teléfono.
-
-—No publiques todavía.
+—Tu madre era más generosa que yo. —Pedro guardó el teléfono que ella le devolvía—. No publiques todavía.
 
 —¿Hasta cuándo?
 
 —Unas semanas.
 
-—Cubrí tres juicios por la Base, y en los tres alguien me pidió unas semanas. Si sale por otro lado, sale. Yo no tapo a nadie, ni a vos.
+—Cubrí tres juicios por la Base, y en los tres alguien me pidió unas semanas. Si sale por otro lado, sale. Yo no tapo a nadie. Ni a vos.
 
 —Ya sé.
 
-Malena le mostró su teléfono. —El padrino me suspendió el almuerzo de mañana. —Leyó—: «Tengo una reunión. Otro día, querida». Los viernes almorzamos desde que murió mamá. Nunca suspendió uno.
+Malena le dio vuelta su teléfono para que viera un mensaje.
 
-—¿Dónde es la reunión?
+—El padrino me suspendió el almuerzo de mañana. «Tengo una reunión. Otro día, querida». Almorzamos los viernes desde que murió mamá, y nunca suspendió uno. Si alguien de Inteligencia le pasaba papeles a los americanos, el padrino sabe cómo se hacía. Y no me quiere decir con quién se reúne mañana.
 
-—No me dijo. Cuando viene al centro almuerza en dos hoteles. Ayer llamé a los dos de parte de su secretaria. En uno me confirmaron la mesa de mañana: a la una, a nombre de él, para dos.
+—¿Dónde?
 
-—¿Vas a ir?
-
-—A ver con quién. Si alguien de Informaciones sigue pasando papeles afuera, el padrino sabe quién es.
+—No me dijo. Cuando viene al centro almuerza en dos hoteles. Ayer llamé a los dos de parte de su secretaria. En uno me confirmaron la mesa: a la una, a nombre de él, para dos.
 
 —Te acompaño.
 
-—Te va a reconocer —dijo ella.
+—Te va a reconocer.
 
 —En la barra, de espaldas y con un café, soy cualquier jubilado.
 
 * * *
 
-El viernes, antes de salir, Pedro apagó el teléfono y lo dejó sobre la mesa de Malena.
+El viernes, antes de salir, Pedro apagó su teléfono y lo dejó sobre la mesa de Malena, al lado de la regla. Desde que Olaciregui le había nombrado La Angostura sin que él se la dijera, volvía a sospechar que alguien leía ese aparato o lo seguía a él por la calle. Cuál de las dos, no lo sabía.
 
 —Me siguen.
 
-Malena miró el teléfono apagado y no le preguntó quién. Se puso el suyo en el bolsillo del saco.
+Malena miró el teléfono apagado y no le preguntó quién.
 
-—Entrás diez minutos después que yo —dijo Pedro—. Mesa del fondo, contra la pared. Si te ve, viniste a almorzar igual y vas a saludarlo.
+—Entrás diez minutos después que yo —dijo Pedro—. Mesa del fondo, contra la pared. Si te ve, viniste a almorzar igual y vas a saludarlo. Al salir, doblá a la derecha. Te espero pasando la esquina, en el kiosco.
 
 —Hago esto desde antes de que me lo expliques. En los juicios, con los abogados de los acusados en la mesa de al lado.
 
@@ -118,15 +110,15 @@ Malena miró el teléfono apagado y no le preguntó quién. Se puso el suyo en e
 
 —A veces sí.
 
-Pedro llegó al hotel de la reserva a la una menos cuarto y se sentó en la barra, de espaldas al salón, delante de un espejo, y pidió un café. Malena entró después, fue a una mesa del fondo y apoyó el teléfono en el azucarero, con la cámara para el salón.
+El bar del hotel era de mármol y de ruido. Pedro llegó a la una menos cuarto y se sentó en la barra, de espaldas al salón. Delante tenía un espejo largo, con las botellas abajo, y en el espejo tenía el salón entero y la puerta giratoria. Pidió un café. Malena entró a la hora que habían dicho, fue a una mesa del fondo y apoyó el teléfono en el azucarero, con la cámara para el salón.
 
-Olaciregui llegó a la una en punto, con un paquete chico de una confitería. La mujer ya estaba sentada junto a la ventana, con unos guantes de cuero fino, claros; en el espejo, Pedro reconoció a la mujer de la foto del Centro Atómico, la que había visto por encima del hombro de Lucía en Viedma. Ni al llegar ni al irse se dieron la mano. Olaciregui dejó el paquete sobre la mesa, pidió un té y habló inclinado. Desde la barra no se oía nada.
+La mujer ya estaba sentada junto a la ventana, con guantes de cuero fino, claros. Pedro la reconoció en el espejo: era la de la foto del Centro Atómico, la que había visto por encima del hombro de Lucía en una estación de servicio de Viedma. Olaciregui llegó a la una en punto, con un paquete chico de una confitería. Le ofreció la mano, con las dos, y ella le señaló la silla. Al irse tampoco se la dieron. Olaciregui pidió un té y habló inclinado. Desde la barra no se oía nada.
 
-Ella puso una carpeta entre los dos, y él la hojeó sin sacarla de la mesa. Una vez levantó la vista al espejo de la barra, y Pedro se inclinó sobre el café hasta que el hombro del mozo se lo tapó. Al fondo, Malena pidió una ensalada que no comió, y cuando el mozo quiso llevarse el azucarero, le puso la mano encima.
+Ella puso una carpeta entre los dos, y él la hojeó sin levantarla de la mesa. Una vez Olaciregui alzó la vista hacia el espejo. Pedro se inclinó sobre el café hasta que el hombro del mozo, que le servía agua, le tapó la cara en el reflejo. Al fondo, Malena pidió una ensalada que no comió y cada tanto tocaba la pantalla del teléfono, como quien mira la hora. Cuando el mozo quiso llevarse el azucarero, le puso la mano encima.
 
-Olaciregui vino a pagar a la barra, a dos taburetes de Pedro, y esperó el vuelto con la billetera abierta. Pedro se agachó a buscar debajo del taburete una moneda que no se le había caído. Vio pasar por detrás los zapatos de Olaciregui, con el paso corto de siempre, hacia la puerta. Cuando se enderezó, la mujer seguía en la mesa y pedía agua.
+A las dos menos diez Olaciregui vino a pagar a la barra, a dos taburetes de Pedro. Pedro abrió el diario del bar sobre el mostrador y bajó la cabeza a los avisos fúnebres. Oyó el vuelto, y después el paso corto de siempre hacia la puerta. Cuando levantó la vista, la mujer seguía en la mesa y pedía agua.
 
-Pedro dejó el café sin tocar y salió. Malena salió diez minutos después y en la vereda le mostró la pantalla. En primer plano estaba la carta abierta. Al fondo, chico pero nítido, Olaciregui hojeaba la carpeta de la mujer. Tenía la mano abierta sobre las hojas.
+Pedro dejó un billete de diez mil debajo del plato, sin esperar el vuelto, y salió. Desde el kiosco de la esquina veía la puerta giratoria sin que nadie lo viera desde el salón. Malena dobló la esquina diez minutos después y le mostró la pantalla. En primer plano estaba la carta abierta. Al fondo, chico pero nítido, Olaciregui hojeaba la carpeta de la mujer. Tenía la mano abierta sobre las hojas.
 
 —Salió de fondo —dijo Pedro.
 
@@ -134,13 +126,13 @@ Pedro dejó el café sin tocar y salió. Malena salió diez minutos después y e
 
 —No.
 
-—Saqué seis. En otra se le ve la cara a ella. Caroline Pfister Wade. —Guardó el teléfono—. El dato del lote me lo pasó él.
+—Saqué seis. En otra se le ve la cara a ella. La busqué antes de salir: Caroline Pfister Wade. —Guardó el teléfono—. El dato del lote me lo pasó él.
 
 —¿Cuándo?
 
-—En abril, en un almuerzo. Que en Bariloche había cajas de Huemul con papeles de la Armada, y que una física las estaba catalogando. «Por si te sirve para lo de la Base. Mejor que lo escribas vos, que sos seria, y no alguno de esos de los nazis». A Zubiría lo encontré yo, en el remito. Cuando me preguntaste de dónde lo había sacado, te dije Prensa del Centro para no nombrarlo a él.
+—En abril, en un almuerzo. Que en Bariloche había cajas de Huemul con papeles de la Armada y que una física las estaba catalogando. «Por si te sirve para lo de la Base. Mejor que lo escribas vos, que sos seria, y no alguno de esos de los nazis». A Zubiría lo encontré yo, en el remito. Cuando me preguntaste de dónde lo había sacado, te mentí para dejar al padrino afuera.
 
-Pedro se acordó de la noche del domingo, frente a la casa del Puerto: la había llamado desde su auto, y ella le había contestado «De Prensa del Centro». Unas horas después había un hombre en la escalera.
+Pedro se acordó del domingo 19, frente a la casa del Puerto: la había llamado desde el auto, y ella le había contestado «De Prensa del Centro». Que vaciaban la casa, el padrino lo sabía por ella («Me dijo la nena»). Unas horas después de esa llamada, un hombre con llave de la puerta del patio había subido derecho al ropero donde había estado la lata y lo había tirado a él por la escalera. Lo de la escalera, Pedro se lo guardó.
 
 Miró la puerta giratoria, la única salida del hotel a la calle, hasta que dejó de girar. El número de Olaciregui lo sabía de memoria. Un mes antes lo habría marcado ahí mismo, desde la vereda, para preguntarle qué hacía tomando el té con esa mujer. Su teléfono estaba apagado en Almagro. Malena tenía el suyo en la mano.
 
@@ -154,21 +146,21 @@ Fueron en subte a Constitución a sacar el pasaje del domingo, y en un bar del *
 
 —Usá la de la mano.
 
-—La de la mano no prueba nada, pa. Dos personas miran un papel. Hay que ver la cara de ella.
+—La de la mano no prueba nada, pa. Dos personas miran un papel. Hay que verle la cara a ella.
 
 —Te vi la ensalada. Ni la tocaste.
 
-—Costaba lo que cobro por una nota.
+—Costaba lo que me pagan por una nota.
 
-Se rio él primero. Ella le mostró en el teléfono las dos que iba a usar, la de la cara y la de la mano.
+Se rio él primero. Ella le mostró en el teléfono las dos: la de la cara y la de la mano.
 
-—La de la mano es para vos, pa.
+—La de la cara va en la nota, el día que salga. Si sale por otro lado, sale. —Le pasó la otra—. La de la mano es para vos, pa.
 
 * * *
 
-El sábado a media mañana, en el sillón de Malena donde había dormido, le entró un mensaje de un número que no conocía. No nombraba el hotel, y no hacía falta: era el del viernes.
+El sábado a media mañana Pedro prendió el teléfono para llamar a Los Tilos, y antes de que marcara entró un mensaje de un número que no conocía.
 
-> Capitán Freire: la señora Caroline Pfister Wade le agradecería un café hoy a las cinco. Lo esperamos en el bar del hotel.
+> Capitán Freire: la señora Caroline Pfister Wade le agradecería un café hoy a las cinco, en el mismo hotel de ayer.
 
 Pedro le mostró la pantalla a Malena.
 
@@ -178,29 +170,33 @@ Pedro le mostró la pantalla a Malena.
 
 —Ayer sí.
 
-—Ayer no sabían que estabas ahí. Si hoy te ven con el teléfono en el azucarero, la próxima foto es la tuya, y no la sacás vos.
+—Dice «el mismo hotel de ayer». Saben que estuve ahí ayer. No sé desde dónde ni quién, y no sé a quién más vieron. Si te ven hoy con el teléfono en el azucarero, la próxima foto es la tuya, y no la sacás vos.
 
-—Grabalo, por lo menos —dijo Malena.
+—Grabalo, por lo menos.
 
-Pedro se guardó el teléfono sin contestarle. Iba a ir, y solo, a saber qué quería de él la mujer que el día anterior le había llevado una carpeta al padrino de Malena. A las cinco, Caroline Pfister Wade estaba en una mesa del medio, lejos de la ventana, con un bolso de cuero apoyado en la silla de al lado. Le señaló la silla de enfrente con el guante claro del viernes, sin ofrecerle la mano, y le pidió al mozo agua sin gas, a temperatura ambiente, y después le explicó al mozo qué quería decir temperatura ambiente. Pedro pidió un café.
+Pedro se guardó el teléfono sin contestarle.
 
-—*Thank you for coming*, capitán. Sé que usted no tiene mucho tiempo.
+A las cinco Caroline Pfister Wade estaba en una mesa del medio, lejos de la ventana, con un bolso de cuero en la silla de al lado. Le señaló la silla de enfrente con el guante, sin ofrecerle la mano, y le pidió al mozo agua sin gas, que no estuviera fría. Pedro pidió un café.
+
+—Muchas gracias por venir, capitán. Sé que usted no tiene mucho tiempo.
+
+Hablaba un castellano de escuela, limpio, con las erres cortas, y elegía cada palabra antes de decirla.
 
 —La escucho.
 
-—*We know your situation*. Su padre está en una residencia de Mar del Plata, Los Tilos. Junio no está pagado. En abril usted firmó el boleto de la casa de su familia.
+—Conocemos su situación. Su padre está en una residencia de Mar del Plata, Los Tilos. El mes de junio no está pagado. En abril usted firmó el boleto de la casa de su familia.
 
 —La casa era de mi abuelo.
 
-Sacó una carpeta del bolso y la abrió sobre la mesa, de su lado, con las hojas hacia él. Arriba había una foto de un parque. Debajo, un formulario a máquina con el nombre de su padre, Javier Freire, y la fecha de nacimiento, exacta.
+Sacó una carpeta del bolso y la abrió sobre la mesa, con las hojas hacia él. Arriba había una foto de un parque con árboles grandes. Debajo, un formulario con el nombre de su padre, Javier Freire, y su fecha de nacimiento.
 
-—Una clínica en Boston, con el parque de la foto. El pabellón de memoria tiene lista de espera, y a su padre ya lo pasamos adelante. Avión sanitario. Si acepta, el lunes pagamos la deuda de la residencia. El avión solo pasa de cien mil dólares. *We cover it*.
+—Una clínica en Boston, con ese parque. El pabellón de memoria tiene lista de espera, y a su padre ya lo pusimos adelante. Avión sanitario, con médico. Si usted acepta, el lunes pagamos la deuda de la residencia. Solamente el avión cuesta más de cien mil dólares. Mi gente se ocupa de todo.
 
 Pedro miró la foto del parque. Su padre pedía todas las tardes que le dieran vuelta la silla hacia la ventana.
 
-—Mi padre no sabe en qué año está —dijo—. ¿Quién le explica en Boston dónde lo llevaron?
+—Mi padre no sabe en qué año está —dijo—. ¿Quién le explica en Boston adónde lo llevaron?
 
-—Hay enfermeras que hablan español. *We checked*.
+—Hay enfermeras que hablan español. Lo verificamos.
 
 —¿Y gallego?
 
@@ -208,69 +204,73 @@ Pedro miró la foto del parque. Su padre pedía todas las tardes que le dieran v
 
 —Nada. ¿A cambio de qué?
 
-—Lo que su padre guardó. *My grandfather* trabajó con algo que vino a parar a este país. Y su colaboración con nuestro estudio batimétrico del lago. Usted conoce el agua y conoce a la Armada. Nosotros preferimos trabajar con la Armada, no contra ella.
+—De lo que su padre guardó. Mi abuelo trabajó con algo que vino a parar a este país. Y de su colaboración con nuestro estudio batimétrico del lago. Usted conoce el agua y conoce a la Armada. Nosotros preferimos trabajar con la Armada, no en contra.
 
 —¿Qué estudian en el lago?
 
-—Profundidades. El Nahuel Huapi es muy hondo, capitán, y nadie lo midió bien. —Juntó las manos sobre la mesa—. La Armada dice que usted tiene episodios de desorientación. Lo leímos. Si usted nos cuenta lo que vio, queda en nuestro informe con su firma, antes de que lo llamen así otra vez.
+—Fondo y sedimentos, con sonar. Al terminar publicamos los datos. —Apoyó los guantes uno sobre otro—. La Armada dice que usted tiene episodios de desorientación. Lo leímos. Si usted nos cuenta lo que vio, queda en nuestro informe con su firma, antes de que lo llamen así otra vez.
 
-—A mi padre nadie le preguntó nada —dijo Pedro.
+—A mi padre la Armada lo anotó en el 45 como testigo confiable —dijo Pedro—. En ochenta años la Armada no le preguntó qué vio.
 
-—*Exactly* —dijo Caroline—. Nosotros a él sí le preguntaríamos.
+—Nosotros sí le preguntaríamos —dijo Caroline—. En Boston hay mucho tiempo para preguntar.
 
 El mozo trajo el agua y el café. Ella no tocó el vaso.
 
-—¿Cómo sabe lo de Los Tilos? —dijo Pedro.
+Pedro vio el formulario otra vez, la fecha de nacimiento exacta. En abril, en el Centro Naval, Olaciregui le había ofrecido pagar la cuota de Los Tilos «entre marinos». Según la administradora, un señor muy amable había pagado en efectivo la cuota de mayo.
 
-Caroline no contestó. Pedro recordó que, según la administradora, un señor muy amable había pagado mayo en efectivo. Pedro cerró la carpeta y la empujó hacia el lado de ella. Caroline guardó la carpeta en el bolso, lo dejó abierto y dijo:
+—¿Cómo sabe lo de Los Tilos? —dijo.
 
-—*Your friend the physicist keeps it in her pocket. I know. Seventeen minutes, in your kitchen*.
+Caroline sonrió y no contestó. Pedro cerró la carpeta y la empujó hacia el lado de ella. Ella la guardó en el bolso y lo dejó abierto.
 
-Para Pedro eran los suyos: diecisiete minutos ido en su cocina, después de soltar la astilla de la bolsa de ocho kilos, mientras Lucía filmaba. El video estaba en el teléfono que el americano se había guardado en la barranca. Lo que su padre había guardado en la lata andaba ahora en el bolsillo de Lucía, y esa mujer lo sabía.
+—Su amiga, la física, la lleva en el bolsillo. Lo sé. Diecisiete minutos, en su cocina.
 
-—Comprada, la piedra es nuestra —dijo Caroline, y cerró el bolso—. Si nos la llevamos, es un juicio.
+En su cocina, Lucía había colgado de la lámpara una bolsa de red con ocho kilos de yerba y la había hecho hamacar. Cuando la bolsa llegó arriba, en la punta del arco, él le apoyó la astilla de su padre, y la bolsa se quedó en el aire. Al medio minuto Lucía le dijo «ya» y él abrió la mano. Lo siguiente que vio fue la bolsa colgando quieta bajo la lámpara, y a Lucía con el teléfono, que había filmado todo. Los diecisiete minutos eran los que él había estado ido. El video y la foto de la planilla estaban en el teléfono que el americano se había guardado en la barranca.
+
+—Yo prefiero un recibo, capitán —dijo Caroline—. Si usted nos la vende, o si su amiga nos la vende porque usted se lo pide, la piedra es nuestra con factura. Si nosotros la tomamos, es un juicio. Los juicios son lentos para todos.
+
+Sabían dónde estaba la astilla. Querían comprársela. Si no había trato, podían ir a buscarla.
 
 —Negativo —dijo Pedro, y se puso de pie.
 
-—Junio sigue sin pagar, capitán —dijo ella, y levantó por fin el vaso—. *We’ll be in touch*.
+—Junio sigue sin pagar, capitán. —Levantó por fin el vaso—. Vamos a estar en contacto.
 
-Pedro dejó en el plato la plata del café y la propina justa, y salió por la puerta giratoria.
+Pedro dejó dos billetes en el plato del café y salió por la puerta giratoria.
 
 * * *
 
-El domingo, cuando Pedro llegó al andén con el pasaje del viernes, el tren a Mar del Plata ya estaba abierto.
+El domingo, cuando Pedro llegó al andén de Constitución, el tren a Mar del Plata ya estaba abierto.
 
-La teniente Medina estaba sentada en un banco, a mitad de camino entre el *hall* y la locomotora. Tenía una campera de civil y el pelo suelto, y un teléfono boca abajo sobre la rodilla. Pedro la conoció por el teléfono antes que por la cara. Ella siguió sentada.
+La teniente Medina estaba sentada en un banco, a mitad de camino entre el *hall* y la locomotora. Tenía una campera de civil, el pelo suelto y un teléfono boca abajo sobre la rodilla. Pedro la conoció por el teléfono antes que por la cara: la había visto por última vez en la guardia de la Base, con el teléfono boca abajo junto al acta. Ella siguió sentada.
 
 —Usted no me conoce de ningún lado —dijo.
 
 En el pabellón lo había tuteado. Pedro se quedó de pie.
 
-—En el archivo —dijo ella—, ¿llegó a ver la carpeta «Clausura»?
+—En el archivo —dijo ella—, ¿llegó a ver la carpeta «Clausura»? ¿Lo de las tres cargas estaba dentro del procedimiento?
 
 —Mi padre firmó en el 45 un parte de vigía que había escrito otro —dijo Pedro—. Tenía dieciocho años. Firmó lo que le pusieron delante, y la Armada lo anotó como testigo confiable.
 
-—Eso no es lo que le pregunté.
+—No es lo que le pregunté.
 
 —Es lo que leí.
 
-La teniente apretó el teléfono contra la rodilla, con la pantalla para abajo. El viento que entraba por la punta del andén le tapó la cara con el pelo, y ella lo dejó. Los parlantes anunciaron el tren de Pedro con el andén y la hora.
+La teniente apretó el teléfono contra la rodilla. El viento que entraba por la punta del andén le tapó la cara con el pelo, y ella lo dejó. Los parlantes anunciaron el tren de Pedro.
 
 —Van a mover lo de Última Esperanza —dijo.
 
-Pedro recordó el croquis de «Clausura», la ladera sin nombre y la cámara al pie, «con lo que haya adentro». ¿Sería la ladera del Brazo?
+Pedro tenía en la cabeza el croquis de «Clausura»: una ladera sin nombre y una cámara al pie, «con lo que haya adentro». En el Brazo había visto una lancha sin nombre fondeada al pie de una ladera, enfrente del muelle de Tomás.
 
 —¿Qué van a mover?
 
 La teniente miró hacia el *hall*, por donde había venido.
 
-—Había una lancha sin nombre frente a la ladera —dijo Pedro—. Con buzos.
+—Había una lancha frente a la ladera —dijo Pedro—. Con buzos.
 
 Ella se apartó el pelo de la cara.
 
 —Saben que el viejo le escribió.
 
-Tomás le había escrito a Lucía, y vivía enfrente de esa ladera.
+Las fotos de la carta y del sobre se las había mandado Lucía desde el ahumadero, a ese teléfono que él llevaba en el bolsillo. Lo sospechaba desde el Brazo, y aun así había dicho «Yáñez» en voz alta por ese aparato.
 
 —¿Por qué ahora? —dijo.
 
@@ -286,18 +286,20 @@ Llamó primero a Los Tilos. Lo atendió una enfermera del turno de la tarde, que
 
 —Él pregunta por el cabo, don Pedro. Rosa le dice que está de guardia.
 
+Desde abril, para su padre, Pedro era el cabo que volvía de la guardia.
+
 —Dígale que el cabo vuelve de guardia el lunes.
 
-Cuando el tren salió, probó con Lucía. El teléfono de Lucía estaba apagado. Al rato le escribió Gastón, el compañero de Lucía en el Centro, desde un número que Pedro no tenía.
+Cuando el tren salió, llamó a Lucía. El teléfono estaba apagado. Antes de Chascomús le escribió Gastón, el compañero de Lucía en el Centro, desde un número que Pedro no tenía.
 
 > Mañana temprano se va a La Angostura. Dice que el viejo la espera a ella sola. No me dijo más.
 
-Pedro abrió la conversación con Lucía. El último mensaje era suyo, del martes 9:
+Podían sacar lo que hubiera en la cámara o volarlo con las tres cargas que indicaba el procedimiento. En los dos casos, la casa de Tomás estaba enfrente. Pedro abrió la conversación con Lucía. El último mensaje era suyo, del martes 9:
 
 > Después le cuento.
 
-Que iban a mover algo en el Brazo no lo escribió: eso solo podía habérselo dicho la teniente. El lunes era de su padre, y con suerte llegaba al Brazo el miércoles. Le escribió lo que podía leer cualquiera, y lo mandó.
+Solo la teniente que se acababa de ir por el andén le había dicho que iban a mover algo en el Brazo y que habían acelerado. Todo lo que él escribiera en ese teléfono lo iban a leer antes de que llegara al Brazo. Le escribió lo que podía leer cualquiera, y lo mandó.
 
 > No vaya sola. Espéreme: llego el miércoles. P.
 
-A los pocos minutos el mensaje figuró como leído. Abajo no apareció nada. Pedro buscó el último vuelo del martes a Bariloche, el que aterrizaba de noche, y compró el único asiento que quedaba.
+El lunes era de su padre. Buscó en el mismo teléfono el último vuelo del martes a Bariloche, el que aterrizaba de noche, y compró el único asiento que quedaba: con la primera luz del miércoles podía estar en el Brazo. Cuando volvió a la conversación, el mensaje figuraba como leído. Abajo no apareció nada.
