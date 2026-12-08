@@ -1,6 +1,6 @@
 # Cumplió
 
-La astilla estaba en la mesa de la sala común, envuelta en el pañuelo, entre el cuaderno azul de Rosa y la planilla de Lucía. Era domingo al mediodía en Los Tilos, la residencia del padre de Pedro, y la silla de Javier miraba la ventana del lado del mar. Pedro y Lucía habían llegado de Bariloche la noche anterior. El jueves ella iba a repetir en Mar del Plata el ensayo de la cabaña, el kilo quieto un minuto: si acá la Anomalía era más honda, la astilla tenía que dejarla ida menos tiempo. Antes de medir nada, Pedro la había traído a oír a su padre.
+La astilla estaba en la mesa de la sala común, envuelta en el pañuelo, entre el cuaderno azul de Rosa y la planilla de Lucía. Era domingo al mediodía en Los Tilos, la residencia del padre de Pedro, y la silla de Javier miraba la ventana del lado del mar. Pedro y Lucía habían llegado de Bariloche la noche anterior. Ella venía a medir si acá, más adentro de la Anomalía, la astilla cobraba menos. Antes de medir nada, Pedro la había traído a oír a su padre.
 
 Rosa vino del office con el termo. Miró el pañuelo y después a Pedro.
 
@@ -50,7 +50,7 @@ Javier levantó la cara hacia él.
 
 —No se entiende, *meu fillo*. Canta bajo.
 
-Un dedo se le movía sobre la rodilla, a compás. Lucía anotó la isla y al margen escribió «dunas y niebla: no cuadra». Le dio vuelta la planilla a Pedro. Él había visto esa semana, desde la costa de Bariloche, una isla de piedra adentro de una bahía del lago, y alrededor del lago había bosque.
+Un dedo se le movía sobre la rodilla, a compás. Lucía anotó la isla y al margen escribió «dunas y niebla: no cuadra». Le dio vuelta la planilla a Pedro. En esos días, desde la costa de Bariloche, él había visto una isla de piedra adentro de una bahía del lago. Alrededor había bosque, no médanos.
 
 El dedo de la rodilla iba cada vez más rápido.
 
@@ -72,9 +72,9 @@ Javier lo repitió igual, la misma voz de mando. La pantalla escribió la frase 
 
 —Cosas en alemán, sí —dijo Rosa, inclinada sobre el teléfono—. Esto no, nunca.
 
-Copió la frase de la pantalla al cuaderno, y cerró ella misma el pañuelo sobre la astilla. Lucía la guardó. Javier siguió el pañuelo con los ojos hasta el bolsillo de la campera de ella.
+Copió la frase de la pantalla al cuaderno y cerró ella misma el pañuelo sobre la astilla. Lucía la guardó. Javier siguió el pañuelo con los ojos hasta el bolsillo de la campera de ella.
 
-—También dice cosas en alemán de noche —le dijo Lucía a Pedro, bajo—. En lo que vimos de marzo no aparece la isla. —Dobló la planilla—. Esta hoja la guardo hasta saber qué bahía es.
+—En lo que vimos de marzo no aparece la isla —le dijo Lucía a Pedro, bajo, y dobló la planilla—. Esta hoja la guardo hasta saber qué bahía es.
 
 Rosa fue al office y volvió con un sobre de papel madera.
 
@@ -152,7 +152,7 @@ Malena puso las hojas en fila y apoyó la regla sobre la primera, contra el pape
 
 Lucía acercó la silla.
 
-—El recibo que firmó el abuelo es de 1945 —le dijo Malena—. Un oficial, Zubiría, recibió el cuaderno de un submarino alemán para destruirlo, y el abuelo firmó de testigo. Estos avisos empiezan ese año y le siguen el rastro a un hombre. Los quiero poner al lado.
+—El recibo que firmó el abuelo es de 1945 —le dijo Malena—: el del cuaderno del submarino alemán que Zubiría tenía que destruir. Estos avisos empiezan ese año y le siguen el rastro a un hombre. Los quiero poner al lado.
 
 Leyó en voz alta:
 
@@ -194,11 +194,11 @@ La puerta se cerró. Lucía sacó del fuego la pava, que hervía desde hacía ra
 
 * * *
 
-El martes a la mañana, en la mesa de la cocina, Lucía hablaba con la defensora y anotaba el número de la causa en el dorso de la resolución de la CNEA, debajo de los valores de campo que le había dado Gastón.
+El martes a la mañana, en la mesa de la cocina, Lucía hablaba con la defensora y anotaba el número de la causa en el dorso de la resolución de la CNEA, debajo de los números de Gastón.
 
 —Si me citan por la causa, ¿tengo que volver a Bariloche? —Escuchó—. Sí, doctora. El teléfono, siempre prendido.
 
-Se estiró a bajar la yerba del estante sin soltar el teléfono, y la manga del buzo se le subió hasta el codo. En la muñeca tenía cuatro moretones del agarre del hombre de los guantes. El sábado, en la cabaña, Pedro los había visto morados; ahora amarilleaban en los bordes. Ella se bajó la manga sin mirarlo y siguió anotando.
+Se estiró a bajar la yerba del estante sin soltar el teléfono, y la manga del buzo se le subió hasta el codo. En la muñeca tenía los cuatro moretones del supermercado. El sábado, en la cabaña, Pedro los había visto morados; ahora amarilleaban en los bordes. Ella se bajó la manga sin mirarlo y siguió anotando.
 
 Pedro salió al balcón. Para el juez, ella tenía a la defensora. Para los guantes no tenía a nadie. Buscó el número de quien había sido su jefe en Inteligencia Naval; no lo llamaba desde abril.
 
