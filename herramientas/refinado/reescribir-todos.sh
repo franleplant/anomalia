@@ -3,5 +3,4 @@
 cd /Users/franguijarro/code/libro-anomalia
 n=$1; shift
 printf '%s\n' "$@" | xargs -P "$n" -I{} herramientas/refinado/reescribir.sh {}
-git push -q origin main 2>&1 | tail -2
 echo "TODOS FIN"

@@ -48,5 +48,4 @@ fi
 until mkdir .trabajo/reescribir/candado 2>/dev/null; do sleep 5; done
 log "$(herramientas/refinado/cerrar-lote.sh "Vuelta 12 (reescritura): cierre de" ${id#cap-}:$v 2>&1 | tr '\n' ' ')"
 rmdir .trabajo/reescribir/candado
-grep -q "^$id " .trabajo/reescribir/cerrados 2>/dev/null || { [ "$(git log -1 --format=%s)" != "${id}" ] && git log -1 --format=%s | grep -q "$id" && echo "$id v$v" >> .trabajo/reescribir/cerrados; }
 log "FIN"
