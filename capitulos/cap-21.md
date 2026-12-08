@@ -1,6 +1,6 @@
 # La boca de agua
 
-Veintisiete mañanas subió Tomás la huella a oscuras para ver pasar el colectivo de Chile. Era el primero del día y tomaba la curva de arriba antes de que aclarara. Su chofer se había llevado a principios de junio la carta en que Tomás le decía a la física del Centro Atómico que sabía dónde estaba lo que ella buscaba. Un jueves, el colectivo frenó. El chofer abrió la ventanilla y le alcanzó una hoja cuadriculada, doblada al medio, en letra de imprenta: «Voy. Sola. L. E.»
+Veintisiete mañanas subió Tomás la huella a oscuras para ver pasar por la curva de arriba el primer colectivo de Chile, el mismo que a principios de junio se había llevado su carta para la física del Centro Atómico. Un jueves, el colectivo frenó. El chofer abrió la ventanilla y le alcanzó una hoja cuadriculada, doblada al medio, en letra de imprenta: «Voy. Sola. L. E.»
 
 —Me la dejaron en encomiendas, en la terminal de Bariloche —dijo el chofer—. Viene de Córdoba.
 
@@ -14,13 +14,13 @@ Al pie del compresor, sobre una tierra más clara que la del lugar, un hombre de
 
 El vapor empaña un redondel del vidrio a la altura de la boca. Por encima del redondel la pala sigue arriba. La taza quema, y Tomás espera que el hombre baje la pala.
 
-La taza estaba fría. Lo último que tenía era la pala en alto sobre el vidrio empañado, y después la taza fría en la misma mano, que no se había movido. El vidrio estaba limpio. En la radio sonaba un chamamé; antes estaban dando el pronóstico. En la ladera ya era de día: el hombre era una mancha en el suelo, con el amarillo del casco un poco más allá, y los otros corrían hacia él desde el compresor.
+La taza estaba fría, en la misma mano, que no se había movido. El vidrio estaba limpio. En la radio sonaba un chamamé; antes estaban dando el pronóstico. En la ladera ya era de día: el hombre era una mancha en el suelo, con el amarillo del casco un poco más allá, y los otros corrían hacia él desde el compresor.
 
 Lo levantaron entre dos y lo sentaron en un cajón. El hombre movió un brazo. El compresor arrancó otra vez, y él seguía en el cajón, mirando para el agua.
 
 Tomás descolgó el reloj de la cocina y le corrió la aguja para atrás, hasta la hora del té caliente, la que le decía el cuerpo. La radio dio la hora con sus pitidos. Cuando sonó el largo, el reloj iba once minutos atrás: once minutos, más o menos, que la cocina había vivido y él no.
 
-Siete inviernos había creído que los relojes atrasados eran la muerte, que se le venía de a poco y le comía las tardes. Pero la muerte no le llegaba a un muchacho de casco en el mismo momento que a él. Tomás no lo había visto caer. Lo había visto con la pala arriba y lo había visto en el suelo, como había tenido la taza caliente y la taza fría. Al muchacho también debía de faltarle un rato, entre una cosa y la otra.
+Siete inviernos había creído que los relojes atrasados eran la muerte, que se le venía de a poco y le comía las tardes. Pero la muerte no le llegaba a un muchacho de casco en el mismo momento que a él. Tomás no lo había visto caer. Lo había visto con la pala arriba y lo había visto en el suelo, como había tenido la taza caliente y la taza fría. Al muchacho, que cavaba encima de la cámara, también debía de faltarle un rato entre una cosa y la otra.
 
 Puso en hora el de la cocina y el de la mesa de luz. El de péndulo de su padre, en el comedor, marcaba lo mismo que la radio, porque nadie le corría la aguja. En la cómoda, entre los pañuelos, estaba el reloj de bolsillo de Anselmo, el de tapa de níquel, al que hacía años que no le daba cuerda. Le dio cuerda, lo puso en hora y se lo guardó en el bolsillo del chaleco, donde lo llevaba su padre.
 
@@ -118,7 +118,7 @@ La física cerró la planilla con la lapicera adentro y la tuvo debajo de la man
 
 Al anochecer bajó al muelle a cerrar el galpón. Los pilotes tenían el verdín seco muy por arriba del agua: desde el verano el lago estaba casi un metro más bajo. La lancha seguía atada a la bita con el nudo de turista que él mismo le había hecho a principios de mes. Tomás lo dejó como estaba.
 
-Pasaba el pasador del galpón cuando la luz de la obra bajó de la ladera, cruzó el agua y se le vino encima. Se clavó sobre el muelle y la lancha, blanca, más fuerte que la luna, y no se corrió. Tomás se hizo sombra con la mano. Abajo de la luz, en la costa de enfrente, chispeó un vidrio y se apagó, y Tomás se acordó de los binoculares de su padre cuando los apuntaba para el lado del sol. Le estaban mirando la lancha, a ver quién salía en ella. Él, con la física. La luz volvió a la ladera, y Tomás subió el camino de piedras.
+Pasaba el pasador del galpón cuando la luz de la obra bajó de la ladera, cruzó el agua y se le vino encima. Se clavó sobre el muelle y la lancha, blanca, más fuerte que la luna, y no se corrió. Tomás se hizo sombra con la mano. Abajo de la luz, en la costa de enfrente, chispeó un vidrio y se apagó, y Tomás se acordó de los binoculares de su padre cuando los apuntaba para el lado del sol. Le estaban mirando la lancha, a ver si salía en ella con la física. La luz volvió a la ladera, y Tomás subió el camino de piedras.
 
 —¿Qué es esa luz? —dijo la física desde la ventana del comedor.
 
@@ -160,7 +160,7 @@ El martes amaneció con la primera aguanieve. La física se sentó a la mesa de 
 
 —Los minutos de ayer —dijo sin levantar la cabeza—. ¿Eran de reloj o de radio?
 
-—De radio. El reloj lo atrasé yo, a ojo, hasta donde me decía el cuerpo. Once, más o menos.
+—De radio. El reloj lo atrasé yo, a ojo.
 
 Ella escribió una línea larga de números y signos, con una letra apretada que Tomás no podía leer sin los anteojos. Al pie encerró una cifra en un círculo. Tomás no preguntó qué cifra era.
 
@@ -212,11 +212,9 @@ Cruzó el Brazo a oscuras y del otro lado remó pegado a la costa, al reparo de 
 
 Las nubes se abrieron. La luna salió entera y el Brazo se iluminó hasta la otra orilla. Tomás metió el bote debajo de una roca que salía sobre el agua, levantó los remos y se agachó contra la borda, con una mano abierta en la piedra para tenerlo pegado. Arriba, la luz de la obra dejó la ladera, bajó al agua y fue hacia su muelle; de ahí volvió hacia la costa de la ladera, buscando. La física se tapó con una manta hasta la cabeza. Tomás se echó la otra sobre la nuca y se dobló en la sombra de la roca, con la cara contra las rodillas. La luz pasó por la piedra, un poco más arriba de ellos, volvió y pasó otra vez. Cuando las nubes cerraron de nuevo, a Tomás le costó cerrar la mano sobre el remo.
 
-Más adelante hundió un remo en vertical junto a la piedra, hasta que el agua le llegó a la muñeca, y no tocó fondo.
+De noche, la visera se buscaba tanteando la hondura. Más adelante Tomás hundió un remo en vertical junto a la piedra, hasta que el agua le llegó a la muñeca, y no tocó fondo.
 
 —Acá no hay playa abajo —dijo—. Cae derecho.
-
-Así se encontraba de noche la visera: donde la costa caía a pique.
 
 La visera apareció como una mancha más oscura en el gris, a ras del agua. Era la roca negra que su padre buscaba en los temporales para meter la lancha. El lago bajo había dejado debajo una franja de piedras sueltas, y adentro el agua golpeaba hueco.
 
@@ -236,4 +234,4 @@ Tomás le señaló la boca con su linterna apagada.
 
 Ella lo anotó, agachó la cabeza y pasó debajo de la visera.
 
-Tomás bajó a las piedras con la linterna de mano y el reloj de su padre contra el pecho. Lo de adentro ya lo había visto una vez. Le dio la espalda a la cueva y se metió de espaldas bajo la visera, hasta el umbral, mirando el agua.
+Tomás bajó a las piedras con la linterna de mano y el reloj de su padre contra el pecho. Le dio la espalda a la cueva y entró así, para atrás, bajo la visera, hasta el umbral, mirando el agua.
