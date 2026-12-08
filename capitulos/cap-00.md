@@ -2,9 +2,9 @@
 
 A los centinelas los habían puesto de espaldas al mar.
 
-Eran cuatro, repartidos por el médano alto que cerraba la caleta del lado del este, en la costa norte del golfo San Matías, una noche de julio de 1945. A los cuatro les tocaba vigilar la misma meseta, una raya más negra que el cielo. Por la huella que bajaba de ella entre la jarilla, el camión y la camioneta del destacamento habían llegado a la tarde con los faros apagados. Javier Freire, marinero voluntario, dieciocho años cumplidos en marzo de 1945, tenía el Mauser con la bayoneta calada y la manta al hombro, y miraba la meseta porque se lo habían ordenado.
+Eran cuatro, repartidos por el médano alto que cerraba la caleta del lado del este, en la costa norte del golfo San Matías, una noche de julio de 1945. Vigilaban la meseta, una raya más negra que el cielo, y la huella entre la jarilla por la que el camión y la camioneta del destacamento habían bajado a la tarde con los faros apagados. Javier Freire, marinero voluntario, dieciocho años cumplidos en marzo, tenía el Mauser con la bayoneta calada y la manta al hombro, y miraba la meseta porque se lo habían ordenado.
 
-Hacia el oeste, lejos, sobre la barranca, había una ventana encendida. El cabo ensilló y salió al trote por la huella en esa dirección. Al rato la ventana se apagó. El cabo volvió al paso y dijo, junto a la camioneta, que el puestero de la barranca no iba a prender más la lámpara esa noche: había maniobras.
+Hacia el oeste, lejos, sobre la barranca, había una ventana encendida. El cabo ensilló y salió al trote para ese lado. Al rato la ventana se apagó, y el cabo volvió al paso y dijo que el puestero no iba a prender más la lámpara esa noche, porque había maniobras.
 
 Arriba de la meseta, alta hacia el noroeste, había una luz que no parpadeaba y brillaba más que cualquier estrella. Javier no sabía cómo se llamaba. Los viejos del puerto de Mar del Plata tenían nombre para todas las luces de la costa, desde el faro de Mogotes hasta el farolito de la escollera, y para ninguna del cielo; en eso había salido a ellos.
 
@@ -58,7 +58,7 @@ La lancha salió hacia el submarino con dos del puesto y cuatro de los cinco del
 
 La lancha volvió hundida de proa. Traía atravesado, de borda a borda, un cajón algo más largo que un ataúd, tapado con una lona que humeaba en el frío. Arriba de la lona venía sentado el muchacho del cigarrillo. La arrimaron de proa sobre la tosca que la bajante empezaba a dejar cerca de la superficie y tendieron dos tablones de la proa a la arena. Javier se puso en el agua junto al tablón de la izquierda, para sujetarlo, con el farol colgado del brazo. Tenía el agua a los muslos.
 
-El de civil se acercó hasta donde empezaba lo mojado y les dijo a los suyos dos palabras en alemán. Los alemanes volvieron la cara hacia el agua. Así, a tientas, giraron el cajón sobre la bancada hasta ponerlo de punta hacia la playa y lo hicieron correr por los tablones, la punta primero. El muchacho del cigarrillo había bajado por la izquierda y tiraba de un cabo atado a la punta de atrás para frenarlo, un poco detrás de Javier, de espaldas al cajón, con las piernas metidas en el hueco entre la borda izquierda y la tosca, cerca de la proa, debajo del tablón.
+El de civil se acercó hasta donde empezaba lo mojado y les dijo a los suyos dos palabras en alemán. Los alemanes volvieron la cara hacia el agua. Así, a tientas, giraron el cajón sobre la bancada hasta ponerlo de punta hacia la playa y lo hicieron correr por los tablones, la punta primero. El muchacho del cigarrillo había bajado por ese lado y lo frenaba con un cabo atado a la punta de atrás. Estaba un poco detrás de Javier, de espaldas al cajón, con las piernas metidas en el hueco entre la borda y la tosca, debajo del tablón.
 
 En la arena seca, el de civil le hablaba a Zubiría rápido, en alemán. Entre una rompiente y otra Javier pescaba pedazos. Una palabra volvía, «Mann», y al final, más fuerte, otra que sonaba a cajón contra cajón: «Kiste». Javier miraba el cajón porque los demás no lo miraban. El agua de los muslos había dejado de doler y quemaba.
 
@@ -206,9 +206,9 @@ Cuando el cajón quedó asentado, Tomás dio un paso hacia el túnel. El de civi
 
 Lo dijo alto, de cara a la boca del túnel. Arriba, el malacate se calló. Tomás volvió al banco, contra la pared del fondo, al lado del cajón, y levantó el farol. Los tres hombres estaban al pie del túnel, entre él y la salida, y ya tenían el arma en la mano.
 
-El alemán viejo pidió que abrieran el cajón antes de firmar la entrega. Le hizo levantar la tapa al joven con una barreta, parados los dos en las gradas, y los dos lo hicieron con la cara vuelta hacia la pared, a ciegas, haciendo palanca de memoria. Tomás miró porque tenía el farol. Adentro había algo curvo, gris oscuro, mate, más grande que un hombre, con la forma de un casco de lancha dado vuelta y ninguna costura de las que Tomás conocía.
+El alemán viejo pidió que abrieran el cajón antes de firmar la entrega. Hizo que el joven levantara la tapa con una barreta, parados los dos en las gradas, y los dos lo hicieron con la cara vuelta hacia la pared, a ciegas, haciendo palanca de memoria. Tomás miró porque tenía el farol. Adentro había algo curvo, gris oscuro, mate, más grande que un hombre, con la forma de un casco de lancha dado vuelta y ninguna costura de las que Tomás conocía.
 
-El viejo se sacudió la tierra del sobretodo, sacó un papel ya escrito y bajó un escalón hacia el de civil.
+El viejo se sacudió la tierra del sobretodo, sacó un papel ya escrito y subió un escalón hacia el de civil.
 
 —El pasaje que me deben. Y esto, que dice que yo entregué. Con su firma, esta vez.
 
@@ -248,4 +248,4 @@ Subió entre los coihues con los suyos, con la primera luz. Anselmo no se movió
 
 —No viste nada.
 
-Tomás no contestó. Abajo, a dos pasos de sus zapatos, el lago estaba quieto y no tenía una sola marca. Tomás miró la ladera con el reloj de su padre en la mano. Adentro, detrás de esa tierra, había un muchacho de veintiséis años al que había visto parpadear.
+Tomás no contestó. A dos pasos de sus zapatos el lago estaba quieto, sin una sola marca. Miró la ladera con el reloj de su padre en la mano. Adentro, detrás de esa tierra, había un muchacho de veintiséis años al que había visto parpadear.
