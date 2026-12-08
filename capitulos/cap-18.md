@@ -22,21 +22,17 @@ Basualdo la leyó.
 
 —En abril usted me preguntó por uno que no toma café con nosotros —dijo—. Zubiría tampoco tomaba. Ya sé para qué es.
 
-—Las cajas del 45 están en el pabellón del portón de carga. ¿Le quedó la llave?
-
-—La devolví cuando me retiré. —Fumó, mirando el puerto—. Devolví una. Esa cerradura es del 82. Después de Malvinas cambiaron todas las de la Base, y esa se les pasó porque nadie entraba.
-
 —Busco a mi padre. Freire, Javier. San Antonio Este, 1945.
 
 —Con ese nombre no va a encontrar caja. Lo de Informaciones no fue nunca al archivo general de Buenos Aires, capitán. Lo apartaban en el Especial 45.
 
 —¿Quiénes?
 
-—La Custodia. Así les dicen arriba. —Tiró la ceniza al cordón—. Busque el legajo de Zubiría. Lo que la Custodia no quería a la vista terminaba en ese legajo, fuera del año que fuera.
+—La Custodia. Así les dicen arriba. —Tiró la ceniza al cordón—. Lo de su padre, si está, está en el de Zubiría. Lo que la Custodia no quería a la vista terminaba en ese legajo, fuera del año que fuera.
 
-—¿Y por qué están en el pabellón?
+—Las cajas del 45 las mandan al pabellón del portón de carga. ¿Le quedó la llave?
 
-—Porque el lunes vienen los camiones y esas salen primero. —Lo miró por primera vez—. Mañana es feriado, hay media guardia y nadie hace la ronda del fondo. El domingo viene la gente de la mudanza a armar los pallets. Si va a entrar, es mañana a la noche.
+—La devolví cuando me retiré. —Fumó, mirando el puerto—. Devolví una. Esa cerradura es del 82. Después de Malvinas cambiaron todas las de la Base, y esa se les pasó porque nadie entraba. —Lo miró por primera vez—. El lunes vienen los camiones, y esas cajas salen primero. Mañana es feriado, hay media guardia y nadie hace la ronda del fondo. El domingo viene la gente de la mudanza a armar los pallets. Si va a entrar, es mañana a la noche.
 
 —Usted no tiene por qué venir.
 
@@ -80,7 +76,7 @@ La 31 estaba en el estante de abajo, atada con cinta de embalar. Pedro cortó la
 
 La letra la conocía de la hoja de libreta de la lata: inclinada, pareja, con mayúsculas de escuela. Era la de Zubiría, desde la fecha hasta el nombre del vigía. La de su padre estaba en un solo lugar, en la firma, torcida como en el recibo.
 
-En el auto, frente a la caleta, Lucía le había contado lo que vio después de soltar la astilla: una mesa con sol, una mano flaca con los nudillos pelados de sal, un papel ya escrito y una lapicera, y un oficial que decía «Usted estaba de guardia». Rosa había anotado esa misma frase en el cuaderno de Los Tilos. Ese era el papel. Se lo habían llevado escrito, y Javier había puesto el nombre.
+En el auto, frente a la caleta, Lucía le había contado lo que vio después de soltar la astilla: una mano flaca con los nudillos pelados de sal, un papel ya escrito y un oficial que decía «Usted estaba de guardia». Rosa había anotado esa misma frase en el cuaderno de Los Tilos. Ese era el papel. Se lo habían llevado escrito, y Javier había puesto el nombre.
 
 Detrás, con un broche que había dejado su óxido en las dos hojas, había otro parte, a máquina, de once días antes.
 
@@ -90,7 +86,7 @@ Detrás, con un broche que había dejado su óxido en las dos hojas, había otro
 
 > A. Zubiría, C.C.
 
-Pedro lo leyó por lo que no constaba. Zubiría había anotado dos horas de su reloj, la de la orden y la de encontrarlo despierto, y había escrito la resta como si hubiera estado mirando. Qué carga, no decía. Lucía había visto a su padre tirado en la arena de la caleta, con los ojos abiertos, sin moverse, y el agua hasta las rodillas. Lo había visto desde los ojos de otro hombre, de pie a su lado. Después lo había visto ya despierto, apoyado en un codo con una manta, cuando bajó sin luces la camioneta del oficial. Al lado del chico, en la arena, había estado otro.
+Pedro lo leyó por lo que no constaba. Qué carga, no decía. Zubiría había anotado dos horas de su reloj, la de la orden y la de encontrarlo despierto, y la resta, como si hubiera estado mirando. Lucía había visto otra cosa en la caleta. Había visto a su padre tirado en la arena, con los ojos abiertos y el agua hasta las rodillas, desde los ojos de un hombre de pie a su lado. Cuando bajó la camioneta del oficial, sin luces, el chico ya estaba despierto en la arena, apoyado en un codo y cubierto con una manta. Zubiría no había estado mirando. Al lado del chico, en la arena, había estado otro.
 
 Abrochada detrás, media hoja más: un acta del 18 de julio, el día del periscopio.
 
@@ -104,7 +100,7 @@ Pedro había escrito esa palabra en las calificaciones de sus cabos buenos, los 
 
 Debajo, a máquina, con otra cinta y otra fecha: «Rev. 9/70. Caja personal: recibo; pañuelo con piedra negra. Se deja».
 
-En el 70 alguien había abierto la lata de su padre, había visto la astilla en el pañuelo y la había dejado adentro. Pedro fotografió la ficha y pasó a la carpeta de al lado.
+En el 70 alguien había abierto la lata, había visto la astilla y la había dejado donde estaba. Pedro fotografió la ficha y pasó a la carpeta de al lado.
 
 Se llamaba «Clausura». Adentro había un procedimiento de 1953, cuatro hojas a máquina, y un croquis: una ladera y una galería que bajaba desde una «boca de tierra» hasta una «cámara», con una línea que decía «nivel del lago» y cotas en metros desde la playa. No había un nombre de lugar ni una coordenada en ninguna de las cuatro hojas. En la última hoja, a mano, encima del sello violeta «S.I.N.» y de la firma «A. Zubiría, C.C.»:
 
@@ -122,13 +118,13 @@ Lo último del legajo era una hoja oficio con un encabezado a mano: «Bautismo»
 
 «5/96. Freire, P. Candidato. Hijo de J. Freire. No apto por exceso de escrúpulo».
 
-En mayo de 1996 había manejado el 505 gris de la flota hasta el Brazo, con Olaciregui al lado, y lo había esperado al volante frente a la casa de Tomás Yáñez. A la vuelta, de noche, en la ruta, Olaciregui abrió en la falda el paquete de papel de diario, y Pedro le preguntó una sola cosa: «¿Quién es el viejo, señor?». Olaciregui no contestó, y Pedro no volvió a preguntar en treinta años. Una pregunta en todo el viaje, y el único que la había oído era Olaciregui.
+En mayo de 1996 había llevado a Olaciregui hasta el Brazo y lo había esperado al volante frente a la casa de Tomás Yáñez. A la vuelta, de noche, en la ruta, Olaciregui abrió en la falda el paquete de papel de diario, y Pedro le preguntó una sola cosa: «¿Quién es el viejo, señor?». Olaciregui no contestó, y Pedro no volvió a preguntar en treinta años. Una pregunta en todo el viaje, y el único que la había oído era Olaciregui.
 
 Enderezó la pila de carpetas que había desordenado, juntó los cantos contra la mano y recién entonces fotografió la hoja, con su renglón en el medio.
 
 Iba a guardar el legajo, con la hoja oficio todavía en la mano, y al agacharse la linterna dio en el estante de abajo. Entre dos cajas de cartón había una caja de plomo chica, envuelta en film, con un rótulo a mano: «H-9 — 1997».
 
-Lucía había dicho esa sigla en la sala de Bariloche, con la astilla de Javier al lado de la lámina que había salido de la caja de Raúl, su padre, las dos con la misma proporción de isótopos del iridio: en 1953, la piedra de la que salió la lámina se llamaba H-9. Esa noche Lucía había apoyado la palma sobre la astilla y se había ido dos horas y cuarenta y siete minutos, con los ojos abiertos, sin contestarle. Lo que hubiera en esa caja podía hacerle lo mismo a cualquiera que la abriera. Le sacó una foto sin tocarla.
+Lucía le había dicho esa sigla en la sala de Bariloche, la noche de la faja: H-9 se llamaba en 1953 la piedra de donde salió la lámina de ella, la de la caja de Raúl. Esa misma noche ella había apoyado la palma en la astilla y se había ido casi tres horas, con los ojos abiertos, sin contestarle. Le sacó una foto sin tocarla.
 
 La caja de cartón de al lado tenía pegado en la tapa un índice de 1997. En uno de los renglones leyó: «Sobre para el Centro Atómico Bariloche: entregado; constancia en poder del destinatario». Fotografió la tapa.
 
@@ -174,11 +170,11 @@ El cabo le sacó el cinturón y lo llevó a la celda con el teléfono en el bols
 
 La celda tenía un banco de cemento, una puerta de chapa con mirilla y una luz detrás de una rejilla que no se apagaba. El frío subía del piso por las suelas. Pedro se tocó el bolsillo de la campera, el del pañuelo. Estaba vacío.
 
-Apoyó las palmas contra la pared y empezó con las flexiones, como en la escollera antes de entrar al agua. Bajaba y veía la firma de su padre debajo de la letra de Zubiría. Subía y la veía igual. Se lo habían llevado escrito. El frío le llegó a las rodillas. Su padre había puesto el nombre donde le dijeron, y lo había vuelto a poner debajo de la quema. Le ardían los brazos. Encima de todo, en otra hoja, el hijo no servía porque había preguntado.
+Apoyó las palmas contra la pared y empezó con las flexiones, como en la escollera antes de entrar al agua. Bajaba y veía la firma de su padre debajo de la letra de Zubiría. Subía y la veía igual. El frío le llegó a las rodillas. Su padre había puesto el nombre donde le dijeron, y lo había vuelto a poner debajo de la quema. Le ardían los brazos. Encima de todo, en otra hoja, el hijo no servía porque había preguntado.
 
 A la madrugada, al levantarse del banco, la rodilla izquierda le avisó. Cargó el peso en la otra pierna, con la mano en la pared, hasta que la rodilla aguantó. El teléfono seguía en el bolsillo del pantalón.
 
-A media mañana se abrió la puerta. Detrás del cabo estaba Olaciregui, de sobretodo, con un paquete de galletitas en la mano. Contraalmirante retirado, había sido su jefe en los noventa y ahora estaba en la comisión del centenario.
+A media mañana se abrió la puerta. Detrás del cabo estaba Olaciregui, de sobretodo, con un paquete de galletitas en la mano.
 
 —Pedro. —Le dio la mano con las dos, la izquierda encima, y apretó—. Para tu viejo. Son las de agua, las que le gustan.
 
@@ -240,7 +236,7 @@ Ella lo buscó en el registro del sobre de las llaves.
 
 —El sábado 18. A ese mismo señor le prestamos la copia de don Javier, y la devolvió el lunes 20.
 
-La noche del domingo 19 de abril, en la casa del Puerto, el hombre de la escalera había abierto con llave la puerta del patio. Pedro guardó el sobre de la cuota.
+La noche del 19 al 20 de abril, en la casa del Puerto, el hombre de la escalera había entrado con llave. Pedro guardó el sobre de la cuota.
 
 —Desde hoy nadie retira nada de mi padre sin llamarme a mí —dijo—. Ni llaves ni ropa. Ni un papel. Anótelo en el legajo, por favor.
 
@@ -256,7 +252,7 @@ Su padre se enderezó en la silla. Lo miró de abajo arriba, la cara, los hombro
 
 —Sin novedad, señor.
 
-Pedro le acercó una silla y se sentó a su lado. Rosa trajo del office un plato hondo con el caldo que él había llevado el domingo anterior.
+Pedro le acercó una silla y se sentó a su lado. Rosa trajo del office un plato hondo de caldo.
 
 —Se lo guardé en el *freezer* —dijo, y se lo fue dando a Javier a cucharadas.
 
@@ -268,7 +264,7 @@ El lunes, al salir del agua en la escollera, Pedro vio dos camiones grises que s
 
 A la tarde, un portal de la ciudad lo levantó con un párrafo de más: «Según pudo saber este medio, el oficial había sido atendido en mayo en la guardia del hospital de San Antonio Oeste por un cuadro de amnesia global transitoria». En esa guardia la médica había dicho «podría ser», y Pedro había firmado que no quería ir a Viedma a hacerse la tomografía. Al Tito no le contestó.
 
-Esa noche se sentó a la mesa de la cocina y pasó las fotos del sábado con el pulgar, desde el parte del periscopio hasta la hoja oficio, sin cortar. Estaba en la de su renglón cuando sonó el teléfono. En la pantalla decía «Malena». La última vez, después de contestarle lo del 96 y oírla decir que mentía, Pedro le había cortado sin despedirse. Atendió.
+Esa noche se sentó a la mesa de la cocina y pasó las fotos del sábado con el pulgar, desde el parte del periscopio hasta la hoja oficio, una por una. Estaba en la de su renglón cuando sonó el teléfono. En la pantalla decía «Malena». La última vez, después de contestarle lo del 96 y oírla decir que mentía, Pedro le había cortado sin despedirse. Atendió.
 
 Del otro lado se cerró una puerta, y la calle dejó de oírse.
 
