@@ -1,0 +1,47 @@
+## No se entiende
+
+- **Grave.** «un audio de Malena, del viernes» llega con «Lo de Tomás, el jueves y el viernes. Completo». Pedro le pasa a Medina «el audio de Tomás» y en el juzgado se escucha «Tomás carraspeaba antes de cada frase». No queda claro si Malena grabó una introducción y adjuntó el testimonio, si el teléfono tiene dos audios o si Pedro oyó desde el comienzo a Tomás. Importa distinguir quién afirma que mataron a Anselmo y de quién es la grabación que se incorpora al expediente.
+- «Ese mes uno de los nuestros le agarró la muñeca a la doctora. Los dos perdieron veinticuatro minutos. Al volver, él preguntó por una mujer.» ¿Los vieron quedarse inmóviles, desaparecieron o siguieron actuando y después no recordaron nada? La precisión de los veinticuatro minutos presupone alguna forma de medirlos. Tampoco queda claro dónde estaba la piedra cuando se tocaron, de modo que no se puede inferir qué desencadenó el episodio.
+- **Grave.** «En mayo volvieron a anotar lo mismo para la piedra de su padre.» Poco después, Pedro pregunta «¿Y el procedimiento para el que la toca?» y Medina contesta con el procedimiento del Brazo. El salto deja la impresión de que la piedra y el objeto de la galería son la misma cosa, hasta que Pedro piensa que quieren sacar «el casco». Falta una relación mínima entre lo que guarda Javier y lo que la Custodia quiere sacar del lago para entender por qué ambas conversaciones son una sola.
+- «El alemán me dijo que no mirara. Miré.» Se entiende que Javier acaba de admitir que desobedeció al alemán. Queda abierta la parte que provoca la reacción de Pedro. La traducción menciona a un navegante y a un muchacho con un farol, pero no permite saber si Pedro acaba de reconocer a su padre en ese muchacho o si Javier vio otra cosa. «Ya sé, papá» da por hecha una conexión a la que al lector le falta un paso.
+
+## Falta
+
+- **Grave.** «Pedro tenía que declarar también el sobre que había llevado él en el 97.» Ese deber aparece justo antes de que Pedro presente la constancia. La firma prueba que entregó algo en el Centro Atómico Bariloche y «Kreimer» da un nombre, pero el capítulo no dice qué vincula la entrega con el Brazo, la Custodia o los muertos. Sin ese vínculo, se entiende que Pedro se expone y cuesta entender qué revela en el momento central de su declaración.
+- «En el 96, a los treinta y cuatro, manejé un auto hasta La Angostura» reaparece en «con el chofer del 96, también». Se puede deducir que Malena está por investigar a Pedro. Queda sin piso la importancia de ese viaje y su relación con la entrega de diciembre de 1997. Basta una referencia a quién llevaba Pedro o a qué fue a esperar.
+- «Los de Ismael salieron de Córdoba» presenta al grupo por un nombre que el capítulo no ubica. Un convoy con velas sugiere una movilización, pero falta saber por qué van al sur y si se dirigen al Brazo. De eso depende que «la Custodia va a apurar el entibado» se lea como una consecuencia del viaje.
+- «El amparo para frenar la obra lo presentó el Parque con mi declaración.» Se entiende que ya hay una causa y que la jueza intervino en el portón. Falta ubicar qué papel tiene el Parque en el lugar y qué estaba en condiciones de frenar el amparo antes de que aparecieran el plan y el testimonio. Esa distinción permitiría medir qué cambia el lunes.
+- «Nadie vino a preguntar por lo que dijo su papá. Ni don Ernesto.» El inciso parece pedir que uno desconfíe de Ernesto o se tranquilice por su ausencia. Sin una señal de quién es o qué interés tiene en Javier, la mención no permite ninguna de las dos lecturas.
+
+## No tiene sentido
+
+- **Grave.** «Pedro sabía que querían sacar el casco y se calló. Eso lo tenía que decir Lucía, que había estado adentro.» Es comprensible que el testimonio directo le corresponda a Lucía. No se entiende por qué Pedro, que fue a pedir una medida urgente, omite incluso decirle a la jueza que existe una testigo que puede identificar el objeto. Su silencio es decisivo para lo que la jueza puede ordenar y el motivo queda a medio dar.
+- «Los tienen el jueves 23. Antes no.» La jueza pide un reconocimiento urgente con buzos de Prefectura y la secretaria informa que el apoyo depende de la Armada. El riesgo es concreto porque la denuncia alcanza a gente de esa fuerza. La jueza acepta el dispositivo y ordena avisar con un día de anticipación sin preguntar quiénes serán los buzos ni quién recibirá el aviso. Al menos una reacción permitiría distinguir si asume el riesgo a sabiendas.
+- «Si lo lleva usted sola, la Armada va a decir que todos esos papeles los sacó del archivo un retirado». Medina tiene una orden que recibió para escanear y una copia autenticada, además de un plan copiado por ella. Que Pedro asuma la autoría de sus fotos tiene sentido. Su argumento mete en la misma bolsa pruebas de procedencia distinta y hace difícil ver por qué la presencia de Medina sola dejaría todas expuestas a esa objeción.
+- «Mañana. Los Tilos, a las once.» La visita termina con «Ya era de noche en el estacionamiento». Entre la llegada y la salida hay tres lecturas de una hoja, y «la tarde se fue en eso». El efecto de una espera larga funciona, pero el texto sugiere que pasaron casi todo el día en una habitación con visitas restringidas. Si hubo un intervalo o la lectura empezó mucho después, falta marcarlo.
+
+## Acción
+
+- «Ruta: boca de tierra – huella – portón – costa. Ahí recibe la barcaza.» La ruta se puede seguir por escrito, y el descarte de la playa de abajo explica por qué el plan depende del acceso por tierra. En la escena judicial se entiende qué bloquean los gendarmes, pero cuesta ubicar cómo los buzos podrían llegar a la misma cámara por el lago. «Se entra por abajo de una piedra grande, cuando el lago está bajo» introduce una condición que nadie verifica al fijar el jueves. Queda incierto si la fecha corresponde a una entrada posible o si van a comprobarla ese día.
+- «Notifíquese con un día de anticipación.» El giro del juzgado es concreto: la jueza frena la obra y consigue fecha para entrar a la galería. El aviso previo y la posibilidad de clausura dejan un peligro abierto, pero cuesta medirlo. El capítulo pone «Fin de mes» al lado de «Jueves 23, a las diez» sin establecer si detener el entibado también impide clausurar. Esa diferencia define qué puede pasar entre la orden y el reconocimiento.
+- «Ella se fue entre los puestos. Pedro se guardó el teléfono prendido.» La advertencia de Medina genera una decisión visible y «Acá me encuentran rápido» ya sugiere que Pedro acepta que lo localicen. Lo que queda abierto es el alcance del riesgo nuevo: «Ahora tienen también lo que dijo» puede significar acceso al audio o conocimiento de algo ya divulgado. Según cuál sea, dejar el teléfono prendido es exponerse él o exponer además a un testigo.
+
+## Detalles sin propósito
+
+- «Tenía el mismo gorro de lana.» El primer gorro ayuda a presentar a Medina de civil. Repetirlo a la mañana siguiente no agrega nada a su llegada a Los Tilos. La mirada de Rosa «desde el gorro hasta las zapatillas» ya recupera el detalle con una función.
+- «se sentó ahí, con la birome verde en la mano» anticipa «Rosa lo anotó en verde». Que Rosa anote la admisión de Javier y después cierre el cuaderno sí importa. Dos menciones a la tinta de color llaman la atención sobre un dato que no interviene en la escena.
+- «La jueza dio vuelta la fotocopia» y poco después «dejó la fotocopia boca arriba sobre el plan». La segunda indicación repite el gesto del título en un momento en que da igual de qué lado quede la hoja. El gesto inicial con el teléfono y el de Pedro al poner la constancia frente a la jueza cargan mejor esa imagen.
+
+## Apertura y final
+
+- «El sábado, de vuelta en Mar del Plata, Pedro prendió el teléfono en la banquina de los pescadores, frente a la Base». La apertura fija el día, la ciudad y un punto desde donde Pedro sabe que pueden encontrarlo. La persiana baja lo inquieta antes de que sepamos qué hace ahí. «Lo mataron los que mandan al visitante» introduce el peligro enseguida, aunque todavía no sabemos a quién llaman visitante. El motivo inmediato para volver y prender el teléfono se termina de entender recién con «Acá me encuentran rápido».
+- «Pedro firmó despacio, con la firma derecha.» Cortaría exactamente ahí. «Esto lo voy a tener que mandar a la fiscalía» fija el costo antes de la firma, así que el último gesto tiene una consecuencia que el lector ya conoce. También recupera al padre que firmó sin leer en 1945. Pedro acaba de leer entera su propia declaración.
+
+## Diálogo
+
+- «También copié el plan anoche, a mano, porque el papel no se hackea.» La copia de resguardo caracteriza a Medina por lo que hace. La explicación remata como una frase preparada y no aclara qué riesgo corre el archivo escaneado. Si ese riesgo importa, conviene que hable de lo que pueden hacerle a esa copia.
+- «Niegan la versión» repite el zócalo que se acaba de leer. «En la franja, de los dos muertos, ni una palabra» queda impreciso porque el primer zócalo sí los menciona. Si Medina está señalando que el comunicado de la Armada elude a los muertos, su réplica puede apuntar directamente al comunicado.
+- «¿Y usted fue, cuando tenía mis años?» recibe «En el 96, a los treinta y cuatro, manejé un auto hasta La Angostura». El desvío hacia el auto puede funcionar como admisión elíptica de Pedro. Parece una frase puesta para introducir el año y el viaje porque Medina no acusa recibo de lo que él acaba de admitir y pasa enseguida a entregarle la prueba.
+
+ITEMS: 24
+GRAVES: 4
