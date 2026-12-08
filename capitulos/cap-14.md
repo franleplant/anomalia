@@ -2,7 +2,7 @@
 
 —Que mañana viene el caballero de mayo —dijo el vecino desde la puerta—. A la tarde. Me pararon en el pueblo para que le avisara.
 
-Era el último sábado de mayo, con niebla sobre el Brazo Última Esperanza. Tomás había oído los pasos en el camino de piedras y había cerrado con la cadera el cajón de los pañuelos. Adentro, el reloj de bolsillo de su padre, el de tapa de níquel, apretaba un papel doblado en tres: la carta para la física de las piedras de Huemul, la que había salido en la tele de la panadería. De la isla Huemul habían sacado su padre y él, la noche del 52, el cajón que quedó en la cámara. Tomás había escrito la carta la noche del 3 de mayo, y desde entonces dormía entre los pañuelos.
+Era el último sábado de mayo, con niebla sobre el Brazo Última Esperanza. Tomás había oído los pasos en el camino de piedras y había cerrado con la cadera el cajón de los pañuelos. Adentro, el reloj de bolsillo de su padre, el de tapa de níquel, apretaba un papel doblado en tres: la carta para la física de la tele de la panadería, la que quería saber de dónde habían salido las piedras de Huemul. Tomás sabía dónde había quedado el cajón que decía Huemul, y sospechaba que algo tenía que ver: su padre y él lo habían llevado, en el 52, a la cámara de enfrente. La carta la había escrito la noche del 3 de mayo, y desde entonces dormía entre los pañuelos.
 
 —¿Mañana domingo?
 
@@ -10,9 +10,9 @@ Era el último sábado de mayo, con niebla sobre el Brazo Última Esperanza. Tom
 
 Setenta y tres años los de mayo habían bajado por la huella el primer domingo, sin faltar uno. Este año, el 3, Tomás había esperado al visitante con la loza servida hasta que se fue la luz, y no había venido nadie. Ahora venía con cuatro semanas de atraso, y a Tomás eso le gustaba menos que la falta.
 
-Le ofreció un mate. El vecino no quiso: tenía el bote en el muelle y quería volver antes de la noche.
+Cuando el vecino se fue, Tomás puso la loza buena en la mesa. El platito de la taza del visitante seguía en dos pedazos al fondo del aparador, desde la tarde en que la Chola le tomó la leche. Tomás le puso uno blanco, de diario, que no hacía juego.
 
-Tomás puso la loza buena en la mesa. El platito de la taza del visitante seguía en dos pedazos al fondo del aparador, desde la tarde en que la Chola le tomó la leche. Tomás le puso uno blanco, de diario, que no hacía juego.
+En ese platito, un mayo, le había partido las masas en pedacitos a otro visitante, el que venía antes que este caballero. Aquel había bajado por la huella con el brazo enyesado hasta el hombro y se las comió de a una, con la izquierda. Tomás le tuvo lástima toda la tarde, y eso todavía se lo reprochaba.
 
 —Usted mañana se porta —le dijo a la Chola, que dormía en el banco de la ventana—. Nada de subirse a la mesa, ¿cierto? Viene gente.
 
@@ -20,9 +20,7 @@ La gata se acomodó contra el vidrio empañado.
 
 A la noche prendió la radio de Bariloche y descolgó el reloj de la cocina para tenerlo en la mano cuando dieran la hora. Al pitido largo, el reloj estaba más de doce minutos atrás. El primer domingo de mayo, después de la tarde en la ventana, habían sido doce justos. Acaso lo que se atrasaba era él: la muerte, a los viejos, les empieza a sacar la hora antes que lo demás. Lo puso en hora y lo colgó.
 
-Se acordó de un mayo, uno solo. El visitante de entonces, el que venía antes que este caballero, bajó por la huella con el brazo enyesado hasta el hombro, y Tomás le partió las masas en pedacitos en el platito de esa taza. El hombre se las comió de a una, con la izquierda. Los de mayo llegaban siempre por la huella. Le tuvo lástima toda la tarde, y eso todavía se lo reprochaba.
-
-Enfrente, en el 52, la tierra había tapado la boca del túnel, y al fondo, en la cámara de piedra, había quedado el muchacho alemán, sentado contra el cajón, con la mano en el casco. Tomás creía desde chico que el casco no olvidaba nada. Le parecía que tenía la noche de los tiros, y quizá también cada mayo de este lado del agua, la taza, el yeso, las masas partidas para un hombre que venía a ver si el viejo se iba olvidando. Para eso bajaban: para que el que olvidara fuera él. Al que se acordaba de todo nadie le servía té.
+Enfrente, en el 52, la tierra había tapado la boca del túnel, y al fondo, en la cámara de piedra, había quedado el muchacho alemán, sentado contra el cajón, con la mano en el casco. Tomás creía desde chico que el casco no olvidaba nada. Tenía la noche de los tiros, y quizá también cada mayo de este lado del agua, la taza, el yeso, las masas partidas para un hombre que venía a ver si el viejo se iba olvidando. Para eso bajaban: para que el que olvidara fuera él. Al que se acordaba de todo nadie le servía té.
 
 Se acostó. En el borde del sueño oyó la voz del muchacho, como si le llegara de la cámara, pidiéndole en su idioma lo mismo que aquella noche: «Hilfe». Aquella noche, Tomás había dado un paso para atrás.
 
@@ -106,17 +104,19 @@ Tomás le abrió la puerta. El de los guantes iba último. Desde la puerta volvi
 
 El lunes la niebla se levantó a media mañana, de golpe, y la ladera de enfrente apareció entera, con una lancha delante. Estaba anclada a ras de la piedra, sin bandera ni cartel. Dos hombres de negro, con capucha, se sentaron en la borda de espaldas al agua y se dejaron caer. Un tercero largaba por la banda un cabo con un plomo en la punta, lo recogía y lo volvía a largar unos metros más allá. Su padre sondeaba así.
 
-Medían el fondo justo debajo de donde, en el 52, había estado la boca del túnel. La tierra la había tapado desde arriba, y ellos buscaban por el agua. Si encontraban por dónde, iban a llegar a la cámara, al casco y al muchacho con la mano encima.
+Medían el fondo justo debajo de la boca tapada. Por tierra no se entraba, y ellos buscaban por el agua. Si encontraban por dónde, iban a llegar a la cámara, al casco y al muchacho con la mano encima.
 
 Los buzos salían y volvían a bajar. El tercero dejó el cabo, fue hasta la proa y se paró de cara a la casa, quieto. Así lo había mirado en el 96 el chofer del visitante, un muchacho de uniforme que no se bajó del auto en toda la tarde. Cada vez que Tomás se asomaba, el muchacho seguía mirándolo.
 
-Tomás le sostuvo la mirada al de la proa, con la frente contra el vidrio y las manos en el marco. El sol le daba a la lancha en la popa. Tomás no parpadeó. El brillo estaba en las piedras de la punta, lejos de la lancha, y el de la proa estaba sentado, de espaldas. Tomás seguía mirándolo. Tomás tenía la frente en el mismo lugar del vidrio y las manos en el mismo lugar del marco. Las piernas se le habían enfriado de abajo para arriba, como cuando uno se queda en el agua, y a la espalda la estufa estaba apagada sin que él oyera asentarse la leña. Era lo del primer domingo de mayo, en esa misma ventana: él quieto y la luz en otro lado. Las dos veces tenía los ojos en la ladera.
+Tomás le sostuvo la mirada, con la frente contra el vidrio y las manos en el marco. El sol le daba a la lancha en la popa. No parpadeó.
+
+El brillo estaba en las piedras de la punta, lejos de la lancha, y el de la proa estaba sentado en la borda, de espaldas. Tomás tenía la frente en el mismo lugar del vidrio y las manos en el mismo lugar del marco. Las piernas se le habían enfriado de abajo para arriba, como cuando uno se queda en el agua, y a la espalda la estufa estaba apagada sin que él hubiera oído asentarse la leña. Era lo del primer domingo de mayo, en esa misma ventana: él quieto y la luz corrida. Las dos veces tenía los ojos en la ladera.
 
 Salió sin campera. Quería acercarse adonde habían sondeado, a ver si había una entrada. Bajó el camino de piedras hasta el muelle de tablas, donde la lancha estaba atada a la bita con dos vueltas, como la dejaba siempre. Soltó el cabo, duro de helada, que le cortaba los dedos, y con la bota le empujó la proa para afuera, para que la lancha girara y le arrimara la popa al muelle. Entonces podría saltar a bordo. La lancha se abrió del muelle más rápido de lo que él contaba y quedó flotando al largo del cabo, con Tomás en las tablas y la otra punta en la mano.
 
 Enfrente, el de la proa se paró. Miraba el muelle, y en el muelle estaba Tomás, solo, sin campera, con su lancha en la punta de un cabo.
 
-Del plomo ya no iba a ver nada. Tomás tiró. La lancha volvió de costado y golpeó contra los pilotes. Mientras la ataba se acordó del caballero, que había preguntado por los dos juntos, el marino y la física. Si los de la lancha eran del caballero, estaban esperando a los dos, y para Tomás un marino era siempre de los que bajaban en mayo: de la Marina eran los que habían tirado en la cámara.
+Con ese hombre mirando, no iba a cruzar. Tomás tiró. La lancha volvió de costado y golpeó contra los pilotes. Mientras la ataba pensó en el caballero, que había preguntado por los dos juntos, el marino y la física. Si los de la lancha eran suyos, esperaban a los dos. Y un marino, para Tomás, era de los que bajaban en mayo: de la Marina eran los que habían tirado en la cámara.
 
 La ató a la bita con un nudo de turista. Su padre, cuando veía uno en un muelle, se lo hacía deshacer. Lo dejó así.
 
