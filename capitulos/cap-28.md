@@ -4,7 +4,7 @@ El sábado a la mañana, de vuelta en Mar del Plata, Pedro prendió el teléfono
 
 Del otro lado de las dársenas, detrás del muro, estaba el galpón de los buzos. Pedro le vio de reojo la persiana de chapa del frente, baja, y apartó la vista.
 
-Con la señal entró una semana de mensajes. Uno era de Malena, del viernes, con un archivo de audio adjunto: «Lo de Tomás, el jueves y el viernes. Completo». Pedro lo abrió. Primero se oyó un carraspeo y después la voz de Tomás, que ya no se trababa. Lo escuchó hasta el agregado del viernes, el de Anselmo, el padre de Tomás, el que según el pueblo se había ahogado: «Lo mataron los que mandan al visitante». El visitante era el de los primeros domingos de mayo, el que el jueves le había ofrecido a Tomás una casa a cambio de callarse.
+Con la señal entró una semana de mensajes. Uno era de Malena, del viernes, con un archivo de audio adjunto: «Lo de Tomás, el jueves y el viernes. Completo». Pedro lo abrió. Primero se oyó un carraspeo y después la voz de Tomás, que ya no se trababa. Lo escuchó hasta el agregado del viernes, el de su padre: «Lo mataron los que mandan al visitante».
 
 Medina llegó una hora después, de civil, con un gorro de lana y dos teléfonos. Uno lo traía en la mano con la pantalla contra la palma. Se sentó en un bolardo de enfrente, fuera del alcance de un brazo.
 
@@ -16,15 +16,15 @@ Pedro cruzó hasta el bolardo y le alcanzó la foto impresa de una ficha de cart
 
 —Es del legajo que usted abrió en el Especial 45 aquella noche —dijo ella—. En el acta de su detención yo puse «Sin elementos», y usted tenía el teléfono en el bolsillo.
 
-—Usted lo puso. Yo lo firmé. Es mi padre.
+—Usted lo puso y yo lo firmé —dijo Pedro—. Ese es mi padre.
 
 Le contó lo que Javier había firmado en 1945, a los dieciocho años, sin leerlo: un recibo por un cuaderno alemán «para su destrucción» y un parte por un periscopio que no había visto. Después le leyó el renglón de abajo de la ficha.
 
 —«Rev. 9/70. Caja personal: recibo; pañuelo con piedra negra. Se deja». El año que se retiró, los de la Custodia le abrieron la caja, le vieron la astilla y se la dejaron. Para ver a quién se la mostraba.
 
-—Se observa y no se toca —dijo Medina—. En mayo se volvió a anotar lo mismo para la astilla de su padre. Ese mes, en el estacionamiento de un supermercado de Bariloche, uno de los nuestros le agarró la muñeca a la doctora Etchart, con la mano desnuda, y ella tenía su astilla apretada en el bolsillo. Cuando la soltó, los dos perdieron veinticuatro minutos sin moverse del lugar, y él volvió preguntando por una mujer. Desde ese día, a las astillas se las mira, y a quien las tiene no se lo toca.
+—Se observa y no se toca —dijo Medina—. En mayo se volvió a anotar lo mismo. Ese mes uno de los nuestros le agarró la muñeca a la doctora Etchart con la mano desnuda en un supermercado, y cuando ella soltó la astilla perdieron veinticuatro minutos los dos. Volvió preguntando por una mujer. Desde ese día, a las astillas se las mira, y a quien las tiene no se lo toca.
 
-Era la razón por la que nadie había vuelto al ropero de Los Tilos. Pedro se guardó la ficha.
+Por eso nadie había vuelto al ropero de Los Tilos. Pedro se guardó la ficha.
 
 —Mi padre bajaba la caja una vez por año —dijo—, se encerraba solo y salía sin hablar. Yo creía que era por mi madre.
 
@@ -34,7 +34,7 @@ Le estiró el teléfono con el audio de Tomás. Medina lo oyó entero, con el go
 
 —Para la astilla no hay nada escrito, fuera de esa línea. —Le devolvió el teléfono—. Lo escrito es para la carga del Brazo. La orden de clausura me la dieron el martes para escanear. Si no pueden ocultar el objeto a los de afuera, se aplica el procedimiento de 1953: tres cargas explosivas en la galería. Qué queda abajo no lo dice. Eso lo decide el que la ejecuta, y no voy a ser yo.
 
-La carga del Brazo era el casco que Lucía había visto en la cámara, a ras del lago. Pedro buscó en el teléfono la foto del croquis que había sacado en junio en el archivo. En la pantalla se adivinaban el túnel en la ladera, la cámara al final y la playa al pie; el resto era una mancha de flash.
+La carga del Brazo era el casco. Pedro buscó en el teléfono la foto del croquis que había sacado en junio en el archivo. En la pantalla se adivinaban el túnel en la ladera, la cámara al final y la playa al pie; el resto era una mancha de flash.
 
 —Usted me está pidiendo que tire doce años de carrera, capitán, y para un juez tengo un viejo en un hospital y una cartulina.
 
@@ -166,7 +166,7 @@ Ya era de noche en el estacionamiento. Medina le dio las llaves de su auto y sub
 
 Ella apagó el teléfono. Los cantos se cortaron.
 
-A la noche, en la mesa de la ventana del departamento, al lado de la foto de Silvia, Pedro metió en un sobre de papel madera el plan de la teniente, la fotocopia y la constancia de 1997 que Lucía le había dejado debajo de la traducción. Escribió a mano una nota de servicio que empezaba «Para el relevo». La dejó sin firmar, debajo del sobre.
+A la noche, en la mesa de la ventana del departamento, al lado de la foto de Silvia, Pedro metió en un sobre de papel madera la constancia de 1997 que Lucía le había dejado debajo de la traducción. Escribió a mano una nota de servicio que empezaba «Para el relevo». La dejó sin firmar, debajo del sobre.
 
 El teléfono se iluminó sobre la mesa. Era Malena:
 
@@ -178,7 +178,7 @@ El chofer era él, y se lo había dicho él mismo a Malena. Pensó en pedirle un
 
 * * *
 
-El lunes, en el aeropuerto, Pedro le devolvió a la teniente sus papeles y el *pendrive*, y se quedó con el sobre de papel madera, con la constancia adentro. Volaron a Neuquén con el temporal empezando en la cordillera, y a la tarde, después de dos horas y media de ruta por la meseta, llegaron al juzgado federal que tenía el Brazo en su jurisdicción.
+El lunes, en el aeropuerto, Pedro le devolvió a la teniente el plan, la fotocopia y el *pendrive*. Volaron a Neuquén, y a la tarde, después de dos horas y media de ruta por la meseta, llegaron al juzgado federal que tenía el Brazo en su jurisdicción.
 
 La jueza los recibió en su despacho, del otro lado de una mesa cubierta de expedientes. Era el juzgado del amparo del Parque, el que había mandado la camioneta al portón. La secretaria abrió el acta en la computadora. Medina dio su grado, su nombre y su destino.
 
@@ -206,7 +206,7 @@ La jueza buscó en el croquis la boca y la playa, y siguió con la birome, en el
 
 —Ahí no se pregunta, doctora.
 
-Pedro sabía que era el casco. Lo había visto Lucía, adentro, y eso tenía que decirlo ella, con su nombre, cuando decidiera; el teléfono de él ya la había expuesto una vez. Para entrar a la cámara alcanzaba con lo que tenía la jueza en la mesa. Se calló.
+Pedro sabía que era el casco. Lo había visto Lucía, adentro, y eso tenía que decirlo ella, con su nombre, cuando decidiera. El teléfono de él ya la había expuesto una vez. Para entrar a la cámara alcanzaba con lo que tenía la jueza en la mesa. Se calló.
 
 —¿Y a la cámara esa se entra solo por la boca de tierra? —dijo la jueza.
 
@@ -262,7 +262,7 @@ La jueza dejó de escribir.
 
 —Es lo que voy a decir de la llave.
 
-La jueza le hizo una seña a la secretaria para que siguiera. Entre las fotos que la secretaria acababa de copiar estaba la de una caja de plomo chica, cerrada, rotulada «H-9 — 1997». Ese año Raúl Etchart había partido esa piedra en el Centro Atómico, con un sobre rotulado H-9 al lado, y unas semanas después Pedro había llevado un sobre cerrado de la Base al despacho de Kreimer, en el Centro. La jueza ya tenía la foto del rótulo. Qué había en la caja, Pedro no lo sabía. Con la constancia, la jueza podía sumarle el viaje del sobre al Centro. Sacó la constancia y la dejó sobre los expedientes, de cara a ella. «Kreimer», a máquina, sobre la raya, y en la raya su firma de capitán de corbeta.
+La jueza le hizo una seña a la secretaria para que siguiera. Entre las fotos que la secretaria acababa de copiar estaba la de una caja de plomo chica, cerrada, rotulada «H-9 — 1997». Qué había adentro, Pedro no lo sabía. Con la constancia, la jueza podía sumarle a ese rótulo el viaje de un sobre de la Base al Centro Atómico, el mismo año. Sacó la constancia y la dejó sobre los expedientes, de cara a ella. «Kreimer», a máquina, sobre la raya, y en la raya su firma de capitán de corbeta.
 
 —Que en diciembre de 1997, por una orden, llevé un sobre cerrado al Centro Atómico Bariloche y lo entregué en mano. Que firmé esta constancia.
 
@@ -282,6 +282,6 @@ La secretaria leyó en voz alta lo que había tipeado: «Preguntado por quién l
 
 —Esto lo voy a tener que mandar a la fiscalía, señor Freire —dijo la jueza—. Lo del archivo y lo del sobre.
 
-La secretaria le alcanzó la declaración impresa. Pedro la leyó entera, al lado de la constancia, mientras la jueza firmaba las órdenes para Gendarmería y Prefectura.
+La secretaria le alcanzó la declaración impresa. Pedro la leyó entera, renglón por renglón, con la constancia al lado, mientras la jueza firmaba las órdenes para Gendarmería y Prefectura.
 
 Pedro firmó despacio, con la firma derecha.
