@@ -2,13 +2,13 @@
 
 —¿Y el Tito? ¿Cómo anda de la cadera?
 
-Olaciregui llamó el domingo 3 de mayo a la hora del desayuno, cuando Pedro tenía la taza a medio levantar en el comedor del Ñirihuau, el hotel del centro de Bariloche donde paraba desde hacía diez días. El Tito Garmendia era la coartada: un compañero de promoción operado de la cadera en Punta Alta, la razón que Pedro le había dado al almirante para irse a Bahía Blanca.
+Olaciregui llamó el domingo 3 de mayo, a la hora del desayuno. Pedro tenía la taza a medio levantar en el comedor del Ñirihuau, un hotel del centro de Bariloche donde paraba desde hacía diez días. El Tito Garmendia era la coartada: un compañero de promoción operado de la cadera en Punta Alta, la razón que Pedro le había dado al almirante para irse a Bahía Blanca.
 
 —Mejor. Ya llega solo hasta la cocina, con el andador. La mujer volvió de Neuquén y le hace puchero tres veces por semana.
 
 —Cuidate, Pedro.
 
-Olaciregui cortó. Había llamado un domingo para preguntar por una cadera ajena, y Pedro le había contestado con el andador y el puchero, que nadie le había pedido. Sabían dónde estaba.
+Olaciregui cortó sin preguntarle dónde estaba. Pedro le había dado el andador y el puchero, que nadie le pedía, como un recluta cuando miente. Sabían dónde estaba.
 
 Antes de que terminara el café, el teléfono vibró sobre el mantel.
 
@@ -26,15 +26,15 @@ Cruzó entre los autos. Quería que el que manejaba bajara el vidrio y le dijera
 
 Pedro estaba en el medio de la calle con la mano levantada. Un auto le tocó bocina, y la bajó.
 
-En el hotel, el conserje le dijo que nadie había preguntado por él. Había dado el documento y nada más, y lo habían encontrado igual. Quedaba el teléfono. Lo sacó para apagarlo. Para seguir un teléfono hacía falta la firma de un juez, y ningún juez firmaba eso por un capitán retirado que visitaba a un amigo. A ese número, además, lo llamaban de Los Tilos si pasaba algo con su padre. Lo dejó prendido.
+En el hotel, el conserje le dijo que nadie había preguntado por él. Pedro había dado el documento y nada más, y lo habían encontrado igual. Quedaba el teléfono. Lo sacó para apagarlo. Para seguir un teléfono hacía falta un juez, y ningún juez firmaba eso por un capitán retirado que visitaba a un amigo. Además, a ese número lo llamaban de Los Tilos si pasaba algo con su padre. Lo dejó prendido.
 
-Desde el viernes 24, cada tarde, había ido por la avenida Bustillo hasta el Centro Atómico, donde trabajaba Lucía, y había mirado la barrera desde la banquina de enfrente: a qué hora cambiaba la guardia, cuántos gendarmes había, quién salía a hacer la ronda. El domingo anterior había faltado a Los Tilos para mirarla, y así había aprendido que los domingos un solo gendarme hacía la barrera y la ronda.
+Desde el viernes 24, cada tarde, había mirado la barrera del Centro Atómico desde la banquina de enfrente, en la Bustillo: a qué hora cambiaba la guardia, cuántos gendarmes había, quién salía a hacer la ronda. Por mirarla había faltado el domingo anterior a Los Tilos, y así supo que los domingos un solo gendarme hacía la barrera y la ronda.
 
-A la hora de la merienda llamó a la residencia y pidió por Rosa, la enfermera que le anotaba a su padre en un cuaderno lo que decía de noche.
+A la hora de la merienda llamó a Los Tilos y pidió por Rosa.
 
 —Es el segundo domingo, mi hijo. Y él sigue buscando la piedra con la mano.
 
-La piedra la tenía Pedro en el bolsillo, en el pañuelo, desde que la había sacado de la lata de su padre, en Mar del Plata. Le prometió el domingo siguiente y cortó. Con el mismo teléfono llamó a Lucía al número que ella le había dado en Melipal. Atendió al primer tono.
+La piedra la tenía Pedro en el bolsillo, envuelta en el pañuelo. Le prometió el domingo siguiente y cortó. Después llamó a Lucía. Atendió al primer tono.
 
 —Hoy hay un solo gendarme —dijo Pedro, y le dio el nombre del hotel.
 
@@ -256,7 +256,7 @@ El lunes a las ocho y media, sin haber dormido, Pedro estaba en la puerta de la 
 
 —En mi casa no me voy a acordar.
 
-Se lo venía pidiendo desde que el vidrio se puso gris, y no se iba sin ella: le había dado su nombre al gendarme para hacerse cargo.
+Se lo venía pidiendo desde que el vidrio se puso gris. Sin ella no se iba. Le había dado su nombre al gendarme para responder por ella.
 
 Pedro salió al pasillo. Por la puerta del pabellón entró un hombre joven, con una carpeta abajo del brazo y la campera mojada. Pedro lo vio antes de que el otro lo viera a él.
 
@@ -316,7 +316,7 @@ Lucía se metió el cuaderno abajo del pulóver. El de la gerencia les daba la e
 
 Ella se levantó. Al primer paso se le fue el cuerpo para un costado. Pedro le ofreció el brazo, ella lo tomó, y pasaron por detrás del hombre del paraguas, que siguió dictando.
 
-Pedro eligió la puerta del frente: el egreso se firmaba en la garita. Las llaves del auto se las había guardado él: ella no estaba para manejar. Cruzaron el estacionamiento a pie, bajo la lluvia, a la vista de todas las ventanas, hasta la garita. El gendarme de la mañana era otro, y Pedro firmó el egreso en la planilla de la noche, en la columna que había quedado en blanco.
+Salieron por la puerta del frente y no por la de emergencia, porque el egreso se firmaba en la garita. Las llaves del auto de ella las tenía Pedro: no estaba para manejar. Cruzaron el estacionamiento a pie, bajo la lluvia, a la vista de todas las ventanas. El gendarme de la mañana era otro, y Pedro firmó el egreso en la planilla de la noche, en la columna que había quedado en blanco.
 
 —No se llevan nada —le dijo el gendarme a Lucía.
 
