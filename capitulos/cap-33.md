@@ -2,7 +2,7 @@
 
 —¡Eslingas! —gritaba el de los guantes—. ¡Pasen eslingas por el casco, que se va al fondo!
 
-Bajaba a los saltos por los tablones de la boca de tierra, y se plantó en la orilla al lado de Olaciregui. Lucía estaba al pie de la rampa ladeada, todavía agarrada a la manta del muchacho que había sacado del paso del casco. Eran las diez y pico de la noche y nevaba con copos grandes. Pedro tenía el agua del Brazo a la cintura y el brazo derecho estirado hasta el borde del casco, que se había parado en el labio del bajo, con medio cuerpo sobre lo negro. Alrededor de su muñeca el agua estaba quieta, y un poco más allá el lago seguía picado. Lucía soltó al muchacho y largó el cronómetro de su padre para contarle a Pedro los minutos en el agua.
+Bajaba a los saltos por los tablones de la boca de tierra, y se plantó en la orilla al lado de Olaciregui. Eran las diez y pico de la noche y nevaba con copos grandes. Lucía estaba al pie de la rampa ladeada, todavía agarrada a la manta del muchacho que había sacado del paso del casco. Pedro tenía el agua a la cintura y la mano derecha en el borde del casco, que se había parado en el labio del bajo, con medio cuerpo sobre lo negro. Lucía soltó al muchacho y largó el cronómetro de su padre. Los minutos de Pedro en el agua los iba a contar ella.
 
 —Nada de eslingas —dijo Pedro sin darse vuelta, alto y parejo, para toda la playa—. Es liso y está en el borde. Un tirón de costado y se va a lo hondo. El malacate no tiene cable y la rampa está rota. Esto se saca desde abajo, de día y con buzos.
 
@@ -24,15 +24,13 @@ La segunda lancha blanca se había arrimado a la orilla con el motor en marcha. 
 
 —Si se va al fondo, nosotros lo sacamos en tres semanas, con robots —decía Caroline—. Lo llevamos a Huntsville a terminar el trabajo de mi abuelo.
 
-Lucía conocía la voz de Olaciregui. Era pareja y educada. Bajaba al final de la frase. En la cascada, con la palma sobre el casco, la había oído decir «Ya está» desde la boca de un oficial joven de solapas anchas, al que no le había visto la cara. Era el mismo hombre. Había mirado el casco de joven y ahora lo quería en un galpón de Alabama, donde no lo mirara nadie. Detrás de él, Kreimer tenía preparado el papel que retiraba el informe de 1997. Lo había corregido él, y había hecho de las mediciones de Raúl las de un borracho.
+Lucía conocía la voz de Olaciregui. Era pareja y educada. Bajaba al final de la frase. En la cascada, con la palma sobre el casco, la había oído decir «Ya está» desde la boca de un oficial joven de solapas anchas, al que no le había visto la cara. Era el mismo hombre. Había mirado el casco de joven, y ahora le daba lo mismo hundido en el Brazo o dormido en Alabama, fuera de la Anomalía, con la chica de los nombres adentro, mientras nadie se lo pudiera pedir. Detrás de él, Kreimer tenía preparado el papel que retiraba el informe de 1997. Lo había corregido él, y había hecho de las mediciones de Raúl las de un borracho.
 
 —No —le dijo a Olaciregui.
 
 Kreimer tapó la lapicera.
 
 —Lo de mi papá no se firma de noche en una playa —dijo Lucía—, para que no lo lea nadie.
-
-Hundido en el Brazo o dormido en Alabama con la chica de los nombres adentro: para él daba lo mismo, mientras no lo mirara nadie. Huntsville quedaba fuera de la Anomalía, donde el casco se dormía y lo que guardaba no se lo podía pedir nadie. Y a las diez de la mañana llegaba la jueza a reconocer un casco que ya no iba a estar.
 
 Se dio vuelta para buscar a los suyos y vio a Malena. Estaba en el borde del bosque, a diez pasos de las últimas velas, con el teléfono alzado hacia su padre, y no se movía. En las puntas de la fila, dos peregrinos tenían las velas a la altura del pecho, y la cera les corría por los dedos sin que la sacudieran. Lucía le siguió a Malena el vapor de la boca: salía una nube, y la siguiente tardaba lo que nadie tarda en respirar. Cuando llegó hasta ella, Malena parpadeó sola y bajó el teléfono.
 
@@ -60,7 +58,7 @@ Nadia, Gastón, Dekker y Facundo bajaban con las mantas del fardo. La teniente M
 
 —¿Cada uno? —Nadia ya estaba agachada sobre la mochila—. Mojados hasta la cintura, acostados en la nieve. El ausente no tirita, Lucía. No hace calor propio. No traga.
 
-—En mayo, con la astilla, un kilo de yerba quieto un minuto me costó veinticinco. Con la mano en el casco dormido cuento lo mismo. Despierto cobra menos. Cuánto menos lo va a decir el primero que vuelva.
+—En mayo, un minuto de astilla contra un kilo de yerba me costó veinticinco. Para el casco dormido cuento lo mismo por minuto. Despierto cobra menos. Cuánto menos lo va a decir el primero que vuelva.
 
 Nadia sacó las bolsas de suero y las fue contando sobre la manta.
 
@@ -90,13 +88,13 @@ De la piedra blanca para adentro quedaba un semicírculo de canto rodado de unos
 
 —¿Y la lancha del vecino?
 
-—Cuatro plazas, y al que va acostado lo mojás de nuevo. Es lo único que llega por agua al fijo de la casa de enfrente. Queda para lo último.
+—Cuatro plazas, y al que va acostado lo mojás de nuevo. Queda para lo último.
 
 Levantó el lápiz hacia la ladera.
 
 —Si cae, acá los cubre el que tiene la mano en el casco: si ve las piedras cerca del casco y las pide quietas a ellas también, se quedan en el aire. Nada más. —Bajó el lápiz hacia la orilla, donde estaba Olaciregui—. Y mientras él esté parado ahí, las cargas no las vuela nadie.
 
-Lo habían hablado con Pedro sobre el croquis: las cargas eran para el caso de que no consiguieran hundir el casco, y ese hombre no iba a dar la orden delante de trescientos y de un teléfono. Era el seguro de ella.
+Era el seguro que había contado con Pedro sobre el croquis: delante de trescientos y de un teléfono, ese hombre no daba la orden.
 
 —Abajo de las cargas, fuera del radio, no queda nadie —gritó—. ¡Los de esa punta, a la playa del costado!
 
@@ -218,7 +216,7 @@ Lucía le pidió el lápiz a Gastón y, al pie de su propia salida, escribió «
 
 Se echó la manta sobre los hombros. Las rodillas tardaron en sostenerla. Se sentó en una piedra dentro del radio, de espaldas al casco, con la planilla sobre las piernas, y volvió a dar los turnos en voz alta, uno por uno, hasta que cada uno le contestó. Escribió la hora de un cambio y se le fue lo que venía después. Cuando volvió a la hoja, la de Cosquín le estaba diciendo algo desde el fuego, y por cómo lo decía ya se lo había dicho antes. El casco le cobraba aunque no lo mirara, porque no dejaba de pensar en él.
 
-Para cortar el relevo bastaba un golpe al que tenía la mano en el casco. Nadie lo daba, y Lucía lo leía en cómo esperaban. A Wade le servía que la noche pareciera un accidente de obra, y un peregrino herido delante del teléfono de Malena era otra causa y otro país. Los viejos de Olaciregui no tiraban delante de trescientos: esperaban al frío, que no deja marcas. Funes no había bajado a sacar a nadie.
+Para cortar el relevo bastaba un golpe al que tenía la mano en el casco. Nadie lo daba, y Lucía lo leía en cómo esperaban. Los viejos de Olaciregui no tiraban delante de trescientos: esperaban al frío, que no deja marcas. Funes no había bajado a sacar a nadie.
 
 Pasadas las doce y media vararon las lanchas blancas. Caroline bajó con el americano detrás y se sacó el guante de la mano derecha. Entró al lago hasta la cintura con el abrigo puesto y apoyó la palma desnuda en el casco, del otro lado del peregrino de barba que tenía el turno.
 
@@ -304,6 +302,6 @@ Olaciregui no se movió. Tomás sacó el reloj de bolsillo de su padre, lo abri�
 
 Malena tenía la cara hacia la playa. Tomás, a un brazo de ella, la tenía hacia la ladera.
 
-La lancha se apartó con los dos primeros, un peregrino para bajarlos y Medina al motor, hacia la playa del costado, donde los de casco amarillo ya esperaban con el agua a las rodillas. En la orilla, el de los guantes no le sacaba la vista al jefe. Tiró del puño de un guante y se acomodó los dedos de cuero uno por uno, sin sacárselo. Los tres viejos, a su lado, tenían los fusiles bajos y lo miraban hacer.
+La lancha se apartó con los dos primeros, un peregrino para bajarlos y Medina al motor, hacia la playa del costado, donde los de casco amarillo ya esperaban con el agua a las rodillas. En la orilla, sentado en una piedra, el de los guantes no le sacaba la vista al jefe. Tiró del puño de un guante y se acomodó los dedos de cuero uno por uno, sin sacárselo. Los tres viejos, a su lado, tenían los fusiles bajos y lo miraban hacer.
 
 Medina volvió a los pocos minutos con la lancha vacía y la arrimó de costado. Estaban pasando por la borda al primero del segundo viaje cuando Lucía, de espaldas al casco, contó por costumbre a los de la orilla y le faltó uno. Arriba, la ladera estaba negra hasta la nieve, sin ninguna luz. Donde había estado el de los guantes quedaba una piedra con la nieve barrida, y unas huellas que salían de ella hacia la ladera.
