@@ -2,39 +2,35 @@
 
 —Medilo en otro laboratorio.
 
-Kreimer lo dijo desde la puerta de la oficina, con un vaso de café de la máquina. Era el lunes a las ocho y media. Lucía había llegado a las siete y tenía el cuaderno abierto en la cifra del iridio.
+Kreimer lo dijo desde la puerta de la oficina, con un vaso de café de la máquina. Era el lunes 20, a las ocho y media, y Lucía estaba desde las siete con el cuaderno abierto en la cifra del iridio. Le había pedido a él que le encontrara el error. Si se había equivocado al medir S-114, el sobre donde su padre había anotado otra cifra de iridio para esa misma piedra volvía a ser un papel viejo de una caja.
 
 —No te pedí un consejo —dijo ella—. Te pedí que me encontraras el error.
 
 —Ya sé. Contame otra vez lo del litio.
 
-—Era del pulido, y lo limpié. Para el iridio, el patrón da 0,592. La proporción natural es 0,593. La piedra, en tres pozos, entre 0,729 y 0,731.
+—Era del pulido, y lo limpié. El patrón de iridio da 0,592, y la proporción natural es 0,593. La piedra, en tres pozos, da entre 0,729 y 0,731.
 
-Kreimer entró y se sentó en la silla de las visitas sin que ella se la ofreciera. La escuchó hasta el final con el vaso entre las rodillas, sin interrumpirla, él, que interrumpía a los decanos. Cuando ella terminó, estuvo callado un rato.
+Kreimer entró y se sentó en la silla de las visitas sin que ella se la ofreciera. La escuchó hasta el final con el vaso entre las rodillas, sin interrumpirla él, que interrumpía a los decanos.
 
-—Entonces no es un error tuyo —dijo—. O es uno que no se ve con ese equipo.
+—Entonces no es un error tuyo —dijo—. O es uno que ese equipo no puede ver.
 
 —El patrón da bien. Si fuera el equipo, el patrón daría mal.
 
-—O el equipo se equivoca solo con las cosas raras. Para eso hay otro laboratorio.
+—O el equipo se equivoca solo con lo raro, que es justo lo que no tenemos para calibrarlo. Para eso está Constituyentes, en Buenos Aires: Química analítica disuelve el pedazo entero y mide el iridio de todo lo que entró en el tubo, de una vez. Las capas se pierden, y entra también la roca de alrededor. Si les da cerca de 0,73, lo raro está en el pedazo que mandaste y no en tu máquina. Si les da 0,593, revisás tus corridas y vemos cuánto pesó la roca.
 
-—¿Cuál?
-
-—Constituyentes. Química analítica. Disuelven un pedazo y miden la proporción total, sin capas ni pozos. Si te da lo mismo, la cifra es de la piedra. Si da distinto, puede ser el equipo o lo que entró en el tubo, incluida la roca de alrededor.
-
-—Disuelven —repitió Lucía—. Es la única muestra que tengo.
+—Disuelven —dijo Lucía—. Es la única muestra que tengo.
 
 —Un tercio les alcanza.
 
 —Un tercio del grano, Osvaldo. El grano entero mide unos ochenta micrones.
 
-—Lo que mandás, lo mide otro. —Tomó un trago de café frío—. El resultado te lo dan en una semana si llamo yo. Nosotros les medimos gratis durante veinte años; nos deben.
+—Lo que mandás, lo mide otro. —Kreimer tomó un trago de café, que ya estaba frío—. Si llamo yo, te dan el resultado en una semana. Nosotros les medimos gratis durante veinte años, querida, y nos deben.
 
-Era el consejo que ella habría dado. Cerró el cuaderno. Debajo estaba la carpeta gris de la caja 1997-3, con el sobre de su padre adentro.
+Era el consejo que ella le habría dado a un estudiante. Cerró el cuaderno. Debajo estaba la carpeta gris de la caja 1997-3, con el sobre de su padre adentro.
 
-—Las cajas del 97 —dijo, mirando la carpeta—. ¿Sabías de quién eran?
+—Las cajas del 97 —dijo, sin levantar la vista de la carpeta—. ¿Sabías de quién eran?
 
-Kreimer se sacó los anteojos y los limpió con el borde del pulóver. Tardó.
+Kreimer se sacó los anteojos y los limpió con el borde del pulóver.
 
 —Sí. Por eso te las di.
 
@@ -42,25 +38,25 @@ Lo dijo con la voz que usaba para los cumpleaños.
 
 —¿Para qué?
 
-—Para que las abriera alguien a quien le importaran. Tu viejo, cuando yo entré, ya tenía la llave de la sala y no se la prestaba a nadie. Anotaba la hora en cada renglón, la de prender la bomba y la de ir a buscar un café, y yo le decía que un día iba a anotar la hora en que se moría. Medía mejor que todos nosotros, querida.
+—Para que las abriera alguien a quien le importaran. Tu viejo, cuando yo entré, ya tenía la llave de la sala y no se la prestaba a nadie; anotaba la hora en cada renglón, la de prender la bomba y la de ir a buscar un café, y yo le decía que un día iba a anotar la hora en que se moría. Medía mejor que todos nosotros.
 
 Lucía dejó la mano sobre la carpeta gris. Él miró la carpeta y no preguntó.
 
-—Mandámelo hoy —dijo Kreimer, y se levantó—, que a la tarde los llamo yo y les explico que es tuyo y que tiene apuro.
+—Mandámelo hoy —dijo Kreimer, y se levantó—, que a la tarde los llamo y les explico que es tuyo y que tiene apuro.
 
-Por la tarde, en la mesada de preparación, Lucía cortó un fragmento de S-114 con un tercio de la inclusión y se quedó con la lámina de la cara pulida y sus tres pozos. Rotuló el fragmento S-114-B. A Química analítica le pidió la relación entre los dos isótopos del iridio y nada más. Si la cifra volvía igual, iba a volver limpia, medida por gente que no conocía la letra de nadie.
+Esa tarde, en la mesada de preparación, Lucía cortó sola un fragmento de S-114 con un tercio de la inclusión. Un testigo habría preguntado por qué esa piedra y no otra de las trescientas tres cajas. Se quedó con la lámina de la cara pulida y sus tres pozos, rotuló el fragmento S-114-B, y en la nota para Química analítica pidió la relación entre los dos isótopos del iridio y nada más. Del sobre no escribió una palabra. Si la cifra volvía igual, iba a volver limpia, medida por gente que no conocía la letra de nadie.
 
 Kreimer la llamó desde el auto: el resultado estaría el martes 28, como mucho. La carpeta gris fue al cajón de abajo del escritorio, y el cajón, con llave.
 
 * * *
 
-El martes al mediodía el fragmento ya viajaba a Buenos Aires, y Lucía salió a tomar un mate al sol. Gastón, que medía para el grupo la Anomalía magnética del Atlántico Sur, cebaba en el banco frente a su pabellón, con la campera roja inflada por el viento. Ella se sentó al lado, y él le pasó el mate sin mirarla.
+El martes al mediodía el fragmento ya viajaba a Buenos Aires, y Lucía salió al sol con la idea de no hablar del lote con nadie. Gastón Quiroga cebaba en el banco frente a su pabellón. Medía para el grupo la Anomalía magnética del Atlántico Sur y era el único del Centro con quien ella tomaba mate. Le pasó el mate sin mirarla.
 
 —La Anomalía se muda al oeste, veinte kilómetros por año, como media Buenos Aires en enero.
 
 —Media Buenos Aires en enero se va a la costa. Al este.
 
-—Detalle de porteño. —Gastón arrastró la mano en el aire, de derecha a izquierda—. El punto es que un día se va a pasar la cordillera y los chilenos van a tener que poner la plata para el magnetómetro.
+—Detalle de porteño. —Gastón arrastró la mano en el aire, de derecha a izquierda—. Lo que yo digo es que un día se nos pasa la cordillera, y ahí el magnetómetro que lo paguen los chilenos, que conste. Yo la estación portátil la llevo en el baúl para lo que haga falta, pero no la pienso pasar por Cardenal Samoré con un gendarme preguntándome para qué son los cables.
 
 —Yo en enero quiero una semana sin teléfono. Una. Al lado de un agua.
 
@@ -68,13 +64,13 @@ El martes al mediodía el fragmento ya viajaba a Buenos Aires, y Lucía salió a
 
 —Fue un experimento. Dio negativo.
 
-Gastón se rio y habló de la estación magnética que llevaba en el baúl desde marzo, por si acaso. Hablaba rápido y le dejaba huecos. Lucía no los usó.
+Gastón se rio y siguió hablando rápido, con huecos para que ella entrara. Lucía no los usó.
 
-—Tenés cara de haber medido algo —dijo Gastón al fin—. ¿Te retó Kreimer?
+—Tenés cara de haber medido algo —dijo él al fin—. ¿Te retó Kreimer?
 
 —No.
 
-—Leí la nota de *La Sonda*. —Le sacó el mate de la mano—. «No quiso hacer declaraciones». A mí me podés hacer declaraciones. Yo no tengo diario.
+—Leí la nota de *La Sonda*. —Le sacó el mate de la mano—. «No quiso hacer declaraciones». A mí me podés hacer declaraciones, yo no tengo diario.
 
 —Son piedras, Gastón. Trescientas tres cajas de piedras de una isla.
 
@@ -82,11 +78,11 @@ Gastón se rio y habló de la estación magnética que llevaba en el baúl desde
 
 Lucía se levantó.
 
-—Y decile al pibe de kelvin que los martes la compartida es mía —dijo Gastón, a la espalda de ella—. En la computadora del grupo me dejó tres sesiones abiertas con sus silicios, y uno no sabe si cerrárselas o tirarle la máquina por la ventana.
+—Y decile al pibe de kelvin que los martes la compartida es mía —dijo Gastón a su espalda—. Esta mañana me dejó tres sesiones abiertas con sus silicios en la computadora del grupo, y uno no sabe si cerrárselas o tirar la máquina por la ventana.
 
 * * *
 
-A media tarde sonó el teléfono de línea, el que casi nunca sonaba.
+A media tarde sonó en la oficina el teléfono de línea, el que casi nunca sonaba.
 
 —Doctora, le paso un señor Freire, por el lote.
 
@@ -96,23 +92,29 @@ Freire era el apellido de la periodista del viernes. Lucía tenía la respuesta 
 
 —Buenas tardes. Le habla Pedro Freire.
 
-Era una voz de hombre de sesenta o más, acostumbrada a que la dejaran terminar.
+Era una voz de hombre mayor, acostumbrada a que la dejaran terminar.
 
-—El Centro no da entrevistas sobre el lote —dijo Lucía—. Prensa tiene un correo, se lo puedo pasar.
+—El Centro no da entrevistas sobre el lote —dijo Lucía—. Prensa tiene un correo, se lo paso.
 
 —No soy de la prensa. Llamo por un nombre que figura en la nota del domingo. Zubiría.
 
-Lucía abrió en la pantalla la foto del lacre. En el centro decía Zubiría.
+Lucía abrió en la pantalla la foto del lacre de H-41, la caja de plomo que el técnico se había llevado cerrada, por orden de la gerencia. En el centro del sello decía Zubiría.
 
 —Sí —dijo.
 
-—Yo tengo un papel que no salió en la nota.
+—Yo tengo un papel que no salió en la nota. Lo firmó él.
 
 —¿Es pariente de la periodista?
 
-—No llamo por ella. El papel era de mi padre.
+—No llamo por ella. El papel era de mi padre. Se lo puedo llevar a Bariloche esta semana, para que lo vea usted.
 
-Lucía esperó. Del otro lado tampoco hablaron; se oyó un motor que pasaba, lejos.
+—Escanéelo y mándeselo a Prensa.
+
+—A Prensa, no.
+
+—Dígame de qué se trata.
+
+Del otro lado se oyó un motor que pasaba, lejos.
 
 —Y otra cosa —dijo el hombre—. Por teléfono, no.
 
@@ -122,7 +124,7 @@ La mano le quedó en el tubo mientras cerraba la foto del lacre.
 
 * * *
 
-Esa noche, cuando Lucía llegó a cenar a lo de su madre, la mesa tenía mantel y tres platos. Susana vivía en el barrio del Centro, en una casa más chica que la de Melipal, con una estufa de tiro balanceado en la pared del comedor.
+Los martes cenaba en lo de su madre. Susana vivía en el barrio del Centro, en una casa más chica que la de Melipal, con una estufa de tiro balanceado en la pared del comedor. Esa noche, cuando Lucía llegó, la mesa tenía mantel y tres platos.
 
 Su madre estaba en la cocina. Lucía levantó el plato de la cabecera y lo llevó al aparador.
 
@@ -132,27 +134,23 @@ Susana salió con la olla y la apoyó en la mesa. Fue al aparador, sacó el plat
 
 —Ya sé contar, Lucía. Fui maestra treinta y un años. —Le pasó la panera por encima del plato de la cabecera, sin rozarlo—. Sentate.
 
-—Hace veintidós años.
+—Hace veintidós años que se murió.
 
-—Y vos hace veintidós años que no lo mirás. —Se sentó—. Comé, que se enfría. Le puse panceta de la buena, la del almacén de la esquina, que la corta fina.
+—Y vos hace veintidós años que no lo mirás. —Se sentó—. Comé, que se enfría.
 
 Comieron. El plato de la cabecera echaba vapor y después dejó de echarlo. Lucía contó, sin mirarlo, cuántas veces su madre le llenaba el vaso de agua sin que ella lo hubiera vaciado: dos.
 
 —¿Y el concurso? —preguntó Susana.
 
-—En junio. Antes tengo que terminar el catálogo, para fin del mes que viene.
+—En junio. Antes tengo que terminar el catálogo, para fin de mayo.
 
-—Me lo dijiste en Pascua.
-
-Susana habló de un alumno de hacía treinta años que ahora era intendente de algún lado y la había saludado por la tele. Lucía contestaba con monosílabos y con cifras: cuántas cajas le quedaban, cuántas noches de equipo.
-
-—Leí lo de la revista —dijo Susana.
+—Me lo dijiste en Pascua. —Susana levantó el cucharón para servirle más—. Leí lo de la revista.
 
 —No es una revista. Es un portal.
 
-—Lo que sea. Te nombran. —Susana levantó el cucharón para servirle más—. Tu padre también empezó con unas muestras viejas.
+—Lo que sea. Te nombran. Tu padre también empezó con unas muestras viejas.
 
-Lucía apoyó el tenedor.
+Lucía apoyó el tenedor. En el cajón de su escritorio había un sobre con el código S-114, el rótulo viejo H-9 y una medición de iridio con la letra de él.
 
 —Ya sé. Es la misma piedra.
 
@@ -164,15 +162,15 @@ Una lenteja cayó del cucharón al mantel.
 
 —Volvía a las cuatro y me preguntaba qué hora era. Con el reloj puesto. Lo miraba, después me preguntaba a mí, y lo anotaba.
 
-—Una sola persona que dice que vio algo no es una prueba.
+—Que preguntara la hora no prueba que le faltaran horas.
 
-—Yo no digo que vi algo. Digo que le olí el aliento. Todas esas primeras noches.
+—Yo no digo que le faltaran. Digo que le olí el aliento. Todas esas primeras noches.
 
 Lucía buscó el número que cerraba la discusión y encontró el de la piedra. Se lo tragó.
 
 —Sobrio, Lucía.
 
-En el 97 Lucía tenía dieciséis años y dormía mal. Desde la cama, en la casa de Melipal, oía la llave en la puerta, el perchero que se movía cuando él colgaba el sobretodo, la pregunta en voz baja: «¿Qué hora es?». A la mañana sonaba el teléfono, y era del Balseiro. Ella levantaba el tubo antes que su madre y decía que su papá estaba descompuesto, que no podía atender.
+En el 97 Lucía tenía dieciséis años y dormía mal. Desde la cama, en la casa de Melipal, oía la llave en la puerta, el perchero que se movía cuando él colgaba el sobretodo y la pregunta en voz baja: «¿Qué hora es?». A la mañana sonaba el teléfono, y era del Balseiro. Ella atendía antes que su madre y decía que su papá estaba descompuesto.
 
 Ahora su madre la miraba por encima del plato de la cabecera.
 
@@ -180,29 +178,39 @@ Ahora su madre la miraba por encima del plato de la cabecera.
 
 —¿Esto tiene comino?
 
-—Lo de siempre. Cuando lo llamaron de la comisión, yo me senté.
+—Lo de siempre. Cuando lo llamaron de la comisión, yo agarré los cuadernos y me senté.
 
 —¿Te llegó la factura del gas?
 
-Susana se calló. Lucía se levantó, fue hasta la estufa y se agachó.
+Susana se calló. Lucía se levantó, fue hasta la estufa y se agachó frente a la mirilla.
 
-Detrás del vidrio, la llama era amarilla. Eso lo sabía decir.
+Detrás del vidrio, la llama era amarilla. Eso sí lo sabía decir.
 
-—Tiene que ser azul. Amarilla es que le falta aire. Puede largar un gas sin olor ni color. ¿Dónde está la factura?
+—Tiene que ser azul. Amarilla es que le falta aire, y cuando le falta aire larga monóxido, que no tiene olor ni color. —Giró la perilla hasta que la llama se apagó y fue a abrir la ventana del comedor—. ¿Dónde está la factura?
 
-—Está bien la estufa, Lucía. Calienta.
+—Me vas a helar la casa. Está bien la estufa, Lucía. Calienta.
 
-—Calienta y te puede matar, mamá.
+—¡Calienta y te puede matar, mamá!
 
-Susana trajo la factura del aparador y la dejó en la punta de la mesa, lejos de Lucía.
+El frío de la calle entró por la ventana y movió el mantel. Susana trajo la factura del aparador y la dejó en la punta de la mesa, lejos de Lucía.
 
-Lucía anotó en la factura el número de su propio gasista. Mañana iba a comprar un termómetro infrarrojo y a medirle esa estufa por fuera.
+Lucía anotó en el margen el número de su propio gasista.
 
-—Perdoname —dijo—. Llamalo mañana a la mañana. No a la tarde. A la mañana.
+—Hasta que venga, apagada. Dormí con la eléctrica.
+
+—La eléctrica me seca la garganta.
+
+—Mamá.
+
+—Apagada —dijo Susana.
+
+Mañana iba a comprar un termómetro infrarrojo. El gasista iba a arreglarla y decir que estaba todo bien, y después ella le iba a medir el caño de salida, para tener un número propio.
+
+—Perdoname —dijo Lucía—. Llamalo mañana a la mañana. No a la tarde. A la mañana.
 
 —Sí, hija.
 
-En el pasillo, mientras Lucía se ponía la campera, Susana le mostró la llave del garaje, con un cartoncito que decía «Garaje» en su letra de maestra.
+En el pasillo, mientras Lucía se ponía la campera, Susana le mostró la llave del garaje.
 
 —Los cuadernos están donde siempre.
 
@@ -214,20 +222,18 @@ Susana cerró la mano con la llave adentro. La acompañó hasta la puerta, y ant
 
 * * *
 
-El miércoles llegó a la sala del TOF-SIMS a las siete y cuarenta, todavía de noche. Las turbomoleculares zumbaban. Tenía que preparar la imagen de S-114 para el informe, con los pozos numerados.
+El miércoles a las siete y cuarenta, todavía de noche, Lucía entró en la sala del TOF-SIMS a preparar la imagen de S-114 para el informe, con los pozos numerados. Las turbomoleculares zumbaban.
 
-Sacó la lámina del desecador. Estaba en su hueco, con la cara pulida hacia arriba, como la dejaba ella. La sílica seguía azul: seca. La puso bajo el microscopio.
+Sacó la lámina del desecador. Estaba en su hueco, con la cara pulida hacia arriba, como la dejaba ella, y la sílica seguía azul. La puso bajo el microscopio.
 
-El grano ocupaba el centro de la pantalla, oscuro sobre la roca clara. Ahí estaban sus pozos, tres cuadrados de 20 micrones. Junto al tercero había un cuarto.
+El grano ocupaba el centro de la pantalla, oscuro sobre la roca clara. Ahí estaban sus pozos, tres cuadrados de veinte micrones de lado. Junto al tercero había un cuarto.
 
-Contra la escala, a ojo, tenía el mismo lado que los suyos. Giró el foco para traer el fondo de sus pozos, que eran igual de hondos, y lo tuvo nítido. Para traer el del cuarto tuvo que seguir girando. No lo midió.
+Contra la escala, a ojo, tenía el mismo lado que los suyos. Giró el foco hasta traer nítido el fondo de sus pozos, que eran igual de hondos. Para traer el del cuarto tuvo que seguir girando. No lo midió.
 
-En la computadora del espectrómetro abrió el registro de sesiones. Debajo de sus tres sesiones de abril había una fila más: «22/04/2026 · 03.12 · 04.40 · letchart · S114_perfil_04».
+En la computadora del espectrómetro, la que no salía de esa sala, abrió el registro de sesiones. Debajo de sus tres sesiones de abril había una fila más: «22/04/2026 · 03.12 · 04.40 · letchart · S114_perfil_04».
 
 A las tres y doce de esa madrugada ella dormía en Melipal. Ahora tenía los dedos fríos.
 
-En la puerta, la planilla de reservas tenía la letra del estudiante el martes a la tarde y nada después. Nadie había reservado la noche.
+En la puerta, la planilla de reservas tenía la letra del estudiante de los silicios el martes a la tarde, y nada después. Nadie había reservado la noche.
 
-Copió en un *pendrive* la lista de sesiones entera, desde enero, y se lo guardó. El interno de Seguridad estaba pegado en la puerta, debajo de la planilla. Esa sesión se abría con su contraseña. Si llamaba, iba a tener que explicar una corrida a su nombre, con el concurso en junio.
-
-En la pantalla, la última fila seguía ahí, con su nombre.
+Copió en un *pendrive* la lista de sesiones entera, desde enero, y se lo guardó en el bolsillo del pantalón. Debajo de la planilla estaba pegado el interno de Seguridad. Llamar era abrir una revisión sobre su propio usuario. Temía que se enterara el jurado de junio. Ahí siempre había alguien que se acordaba de su padre. La sesión estaba a su nombre, como si la hubiera abierto ella.
