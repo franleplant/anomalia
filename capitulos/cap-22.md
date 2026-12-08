@@ -1,6 +1,6 @@
 # La galería
 
-El compresor de la ladera seguía andando, y el lunes, a esa hora, ya se había callado. Lucía lo oía desde las piedras sueltas de la boca, agachada debajo de la visera, con el agua golpeando hueco contra la roca. Eran las diez y media del martes. Según la cuenta de Tomás, a la obra le faltaba menos de una semana para destapar el túnel de arriba, y trabajando de noche, menos.
+Eran las diez y media del martes y el compresor de la ladera seguía andando. Lucía lo oía desde las piedras sueltas de la boca, agachada debajo de la visera, con el agua golpeando hueco contra la roca. Tomás le daba a la obra menos de una semana para destapar el túnel de arriba. Trabajando de noche, menos.
 
 Adentro, al final del túnel de agua, estaba el casco, y ella venía a pedirle que le mostrara a su padre. Tomás estaba en el umbral, de espaldas a la cueva, mirando el bote amarrado a la raíz. Lucía sacó el teléfono del bolsillo de la campera. El mensaje de Nadia había entrado en la ida, frente a la punta, y ella lo había dejado sin leer en todo el cruce. Lo abrió ahí, debajo de la visera, y tapó la pantalla con la otra mano para que la luz no saliera al lago.
 
@@ -14,17 +14,17 @@ Adentro, al final del túnel de agua, estaba el casco, y ella venía a pedirle q
 
 Contó los días desde el 24 hasta hoy y le dieron cinco. Los contó de nuevo, empezando por el miércoles, y le dieron cinco otra vez: se le caía siempre el mismo día y no sabía cuál. La tercera cuenta la dejó por la mitad.
 
-El 24, en Bariloche, el titular le había aparecido arriba de la pantalla, «Encuentran sin vida a un joven en el Uritorco», y ella había apagado el teléfono sin abrirlo. Al día siguiente la defensora le contó que la gerencia había sumado a la causa la nota del portal de Córdoba, como uso del cargo, y le pidió que no saliera de la provincia sin avisar al juzgado y que no hablara como física del Centro hasta el 4 de agosto, «que es cuando le van a preguntar por Córdoba». Lucía dijo que sí y no le dijo adónde iba.
+El 24, en Bariloche, le había aparecido el titular arriba de la pantalla, «Encuentran sin vida a un joven en el Uritorco», y había apagado el teléfono sin abrirlo. Al día siguiente la defensora le contó que la gerencia había sumado a la causa la nota del portal de Córdoba, como uso del cargo: que no saliera de la provincia sin avisar al juzgado ni hablara como física del Centro hasta el 4 de agosto, «que es cuando le van a preguntar por Córdoba». Lucía dijo que sí y no le dijo adónde iba.
 
-La pregunta del papel era suya. Se la había hecho a la piedra en Capilla, en voz alta, delante de veintitrés personas, con Julián a la derecha agarrándole la muñeca, y la había escrito arriba de la planilla. Él había vuelto a subir solo, a buscar a su madre con esa pregunta. El «Todo» era de él; Lucía pensó que lo había agregado para no perderla entre las manos.
+La pregunta del papel era suya. Se la había hecho a la piedra en Capilla, en voz alta, delante de veintitrés personas, con Julián a la derecha agarrándole la muñeca. Él había vuelto a subir solo, a buscar a su madre con esa pregunta. El «Todo» lo había puesto él. Esa noche, bajando el cerro, ella le había dicho que si uno le pide todo, cobra todo.
 
 Debajo, en la misma pantalla, estaba el mensaje de Pedro, del domingo, que ya había leído.
 
 > No vaya sola. Espéreme: llego el miércoles. P.
 
-El miércoles era mañana, y para mañana la obra podía tener hueco, y lo que hubiera abajo iba a ser de los que la pagaban. Tomás había dicho «Esta noche». Y Pedro, que le pedía que lo esperara, había estado en la cocina de Tomás antes que ella y no se lo había dicho. Apagó la pantalla y metió el teléfono en la bolsa de nailon.
+El miércoles era mañana. Para mañana la obra podía tener hueco, y lo que hubiera abajo iba a ser de los que la pagaban. Tomás había dicho «Esta noche». Y Pedro, que le pedía que lo esperara, había estado en la cocina de Tomás antes que ella y no se lo había dicho. Apagó la pantalla y metió el teléfono en la bolsa de nailon.
 
-Con la astilla, la ausencia la había tomado al soltarla sobre el pañuelo; en Capilla, al dejar la piedra en la cajita. Con el casco no había nada que soltar: si levantaba la mano antes de tiempo, iba a tener fragmentos, como con la piedra. Para tener a su padre entero tenía que dejar la palma encima, y la mano que queda encima sigue pagando. Julián se había muerto con el puño cerrado.
+Con la astilla, la ausencia la había tomado al soltarla sobre el pañuelo; en Capilla, al dejar la piedra en la cajita. Con el casco no había nada que soltar. Si levantaba la mano antes de tiempo, iba a tener fragmentos, como con la piedra; para tener a su padre entero tenía que dejar la palma encima, y la mano que queda encima sigue pagando. Julián se había muerto con el puño cerrado.
 
 Sacó la planilla y la alumbró con la linterna, contra el pecho. La cuenta la había hecho esa mañana en la cocina, con la primera aguanieve. En Capilla se habían repartido quince horas de ausencia entre veinticuatro; sola, iba a pagarlas enteras. Lo que había costado Capilla, más caro acá porque la Anomalía era menos profunda, y eso dividido por diez, le daba dos horas. Dos horas fuera de sí, contando la de la mano encima. El diez era la rebaja que ella le estimaba a la piedra de Capilla, de tanto que la tocaban, y los minutos que Tomás perdía en la ventana le decían que el casco estaba igual de despierto. El divisor no lo había medido nadie. No rehízo la cuenta. Si el diez estaba mal, la que la iba a sacar no era la cuenta: era la mano de Tomás en la manga, a la hora. Julián había estado solo, a cuatro bajo cero. Ella iba a estar fuera del agua, abrigada, y con alguien.
 
@@ -68,9 +68,9 @@ Al pie del casco, sobre el banco, había un hombre sentado contra la madera, con
 
 Subió por las gradas del lado opuesto al recostado y vació las botas. Del techo caía una gotera sobre el borde del banco, al lado de una piedra con una veta blanca, y la alumbró.
 
-En Capilla la piedra había estado más caliente que el aire, sin nada que la calentara. Lucía apoyó la linterna en el banco y la sonda del termómetro en el metal, y la cifra subió por encima de la del aire. Le gritó el número a Tomás por el túnel y en el mismo momento apretó el cronómetro con la otra mano.
+Lucía apoyó la linterna en el banco y la sonda del termómetro en el metal. La cifra subió por encima de la del aire, como en Capilla. Le gritó el número a Tomás por el túnel y en el mismo momento apretó el cronómetro con la otra mano.
 
-Sacó la sonda, dejó el termómetro en el banco y volvió a tomar la linterna con la mano libre. Si pedía a su padre entero, lo que viera iba a decir si había tenido razón en 2003, cuando declaró ante una comisión que los cuadernos de su padre eran los de un hombre confundido. Abrió la otra mano y la puso a un palmo del casco. El vaho se le deshacía contra el gris. La luz de la linterna estaba fija en una mancha de humedad de la pared, y ella armaba la frase del pedido palabra por palabra, para no pedir de más.
+Dejó el termómetro y volvió a tomar la linterna. Si pedía a su padre entero, lo que viera iba a decir si había tenido razón en 2003, cuando declaró ante una comisión que los cuadernos de su padre eran los de un hombre confundido. Abrió la otra mano y la puso a un palmo del casco. El vaho se le deshacía contra el gris. La luz de la linterna estaba fija en una mancha de humedad de la pared, y ella armaba la frase del pedido palabra por palabra, para no pedir de más.
 
 Le apretaban el hombro.
 
@@ -88,7 +88,7 @@ Tomás no le discutió. Lucía miró el cronómetro: doce minutos y unos segundo
 
 La mano de Tomás seguía en su hombro. Cuando ella se movió, tardó en irse, y a Lucía le pareció que él también se había ido un rato, a un brazo del casco. Bajó por las gradas de a una y entró en el agua de espaldas al banco. Desde el túnel, sin darse vuelta, le dijo la hora del reloj de bolsillo: desde esa hora contaba, y a la hora volvía.
 
-Lucía anotó la hora. Si se ponía a rehacer la cuenta, el casco le iba a cobrar también eso. Dejó la manta a mano en el banco, puso el cronómetro en cero y lo largó.
+Lucía anotó la hora en la planilla: 23.06. Si se ponía a rehacer la cuenta, el casco le iba a cobrar también eso. Dejó la manta a mano en el banco, puso el cronómetro en cero y lo largó.
 
 Apoyó la palma desnuda en el casco. Era liso, sin poro, como una pizarra húmeda que no moja, y más caliente que su mano.
 
@@ -214,7 +214,7 @@ Lucía sacó el teléfono de la bolsa. Tenía una raya, y entró un mensaje de G
 >
 > puede ser una tormenta magnética: anoche hubo actividad. no te digo que no.
 
-Sacó la planilla y la alumbró. La hora que había anotado antes de apoyar la mano, en el papel mojado en los bordes, era esa.
+Era la hora que había anotado antes de apoyar la mano.
 
 Le contestó:
 
