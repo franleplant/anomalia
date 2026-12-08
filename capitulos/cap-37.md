@@ -18,7 +18,7 @@ Gastón le pasó la carpeta por encima del hombro, y Lucía dejó la planilla so
 
 —Porque lo medí antes. Con una astilla del mismo material, sin autorización del Centro, desde mayo.
 
-La jueza dejó la birome. Lucía le dio los lugares y las fechas. De entre las hojas de la planilla sacó una memoria, y el secretario la conectó: era el video de mayo: la astilla al lado de la fuente de prueba, su mano apoyada encima y su voz que pedía que se parara lo que salía de la fuente. En la pantalla, el traqueteo del contador se cortaba de un cuadro al siguiente, y la aguja caía hasta el cero con la fuente todavía ahí.
+La jueza dejó la birome. Lucía le dio los lugares y las fechas. De entre las hojas de la planilla sacó una memoria, y el secretario la conectó. Era el video de mayo, en la cocina de Pedro: la astilla al lado de la fuente de prueba, la mano de ella encima, su voz que pedía que se parara lo que salía de la fuente. El traqueteo del contador se cortaba de un cuadro al siguiente, y la aguja caía a cero con la fuente todavía ahí.
 
 —¿Y esa astilla dónde está ahora?
 
@@ -56,7 +56,7 @@ Lucía sacó el pasaporte del bolso y lo dejó al lado de la memoria.
 
 A la tarde manejó hasta el hospital de Bariloche. El ascensor paró dos pisos antes del de Pedro, frente a un policía federal sentado en una silla de plástico, junto a una puerta con una tarjeta: «O. Kreimer». Kreimer también estaba en el parte de Prefectura. Las puertas se cerraron y siguió subiendo. Arriba, Malena la esperaba en el pasillo.
 
-—El plan era tuyo —dijo, tan alto que una enfermera frenó el carro de las medicaciones—. Papá se metió al agua a sacarme a mí, que estaba ida con la mano en esa cosa. «Hipotermia grave», dice la historia clínica. La mano no la vuelve a cerrar del todo. No vuelve a navegar. Y vos estabas midiendo.
+—El plan era tuyo —dijo, tan alto que una enfermera frenó el carro de las medicaciones—. Papá se metió al agua a sacarme a mí. «Hipotermia grave», dice la historia clínica. La mano no la vuelve a cerrar del todo. No vuelve a navegar. Y vos estabas midiendo.
 
 Lucía apretó la correa del bolso y no se defendió. Malena bajó por la escalera.
 
@@ -70,15 +70,15 @@ Sacó del bolso el pañuelo de Javier, anudado, y lo puso en la mesa de luz.
 
 Pedro lo agarró con la izquierda y lo guardó en el cajón sin desatar el nudo.
 
-A Tomás lo enterraron el lunes en el cementerio de arriba de El Cruce, con Pedro todavía internado. Había sostenido el casco y las piedras de la ladera cuarenta y un minutos, con el agua a la cintura, para que sacaran a la gente de la playa, y Nadia lo había dado por muerto a las tres y cincuenta. La cruz era de ciprés y la había hecho el vecino. Del cementerio, el vecino llevó a Lucía a la orilla del Brazo, frente a lo que había sido la casa de Tomás. La ceniza estaba debajo de la nieve nueva, y asomaban puntas de caño.
+A Tomás lo enterraron el lunes en el cementerio de arriba de El Cruce, con Pedro todavía internado. La cruz era de ciprés y la había hecho el vecino. Del cementerio, el vecino llevó a Lucía a la orilla del Brazo, frente a lo que había sido la casa. La ceniza estaba debajo de la nieve nueva, y asomaban puntas de caño.
 
 Gastón había bajado detrás de ellos.
 
 —Decí algo, Lucía.
 
-Lucía se sentó en un tronco frente a la ceniza. El vecino se sentó al lado.
+Lucía se sentó en un tronco frente a la ceniza, sin decir nada. El vecino se sentó al lado.
 
-—Vino un perito del juzgado —dijo—. El acta nueva ya no dice «estufa a leña». Dice «intencional».
+—Vino un perito del juzgado —dijo él—. El acta nueva ya no dice «estufa a leña». Dice «intencional».
 
 La gata había bajado por la nieve, a distancia.
 
@@ -92,7 +92,7 @@ La Chola se sentó lejos del tronco, de cara a la ceniza. Cuando Lucía se iba a
 
 —Ella también, desde el incendio.
 
-El miércoles, Lucía subió al piso de Kreimer con bolas de fraile de la panadería de la esquina. La jueza había leído una hora, las tres y doce, y Lucía sabía quién más tenía su contraseña: se la había gestionado Kreimer cuando ella entró al Centro, y nunca la había cambiado.
+El miércoles, Lucía subió al piso de Kreimer con bolas de fraile de la panadería de la esquina. La jueza había leído una hora, las tres y doce, y Lucía sabía quién más tenía su contraseña.
 
 —Diez minutos, señora —dijo el federal.
 
@@ -170,7 +170,7 @@ El martes, Gastón llegó al ahumadero con tres hojas que le había mandado su a
 
 —Pudiste separarlas —le dijo Lucía a Gastón.
 
-—Lo tenía crudo desde junio, pero crudo no sirve. Sin una noche quieta para comparar, es todo tormenta. Esa noche fue la del 23. —Pasó a la tercera hoja—. Y esto no es nuestro, pero que conste: el lóbulo de África se ahonda más del doble de rápido que el de acá.
+—Lo tenía crudo desde junio. Me faltaba una noche quieta para comparar. La del 23. —Pasó a la tercera hoja—. Y esto no es nuestro, pero que conste: el lóbulo de África se ahonda más del doble de rápido que el de acá.
 
 Lucía puso la nota encima de la resolución.
 
@@ -180,11 +180,11 @@ Lucía puso la nota encima de la resolución.
 
 Lucía dio vuelta la resolución y escribió en el dorso.
 
-—En la cámara del Brazo vi dos noches y paré una gota, con el casco despierto, y me costó cinco horas. No sé cuánto fue cada cosa. Le cargo las cinco a cada noche que quiero ver: sobra, pero da el orden. —Subrayó la cifra—. Lo que pido son meses de noches. Sola, semanas. Me mata.
+—En la cámara del Brazo vi dos noches y paré una gota, con el casco despierto, y me costó cinco horas. No sé cuánto fue cada cosa. Le cargo las cinco a cada noche que quiero ver: sobra, pero da el orden. —Subrayó la cifra—. Lo que quiero ver son meses de noches. Sola, me cuesta semanas. Me mata.
 
 Nadia leyó el dorso sin tocarlo.
 
-—Y está dormido —siguió Lucía—. Dos meses debajo de una lona, con los prefectos de espaldas. Dormido cobra más, y cuánto más no lo medí nunca. Si cobrara el doble, por ejemplo.
+—Y eso despierto —siguió Lucía—. Lleva dos meses debajo de una lona, con los prefectos de espaldas. Dormido cobra más, y cuánto más no lo medí nunca.
 
 —En Capilla éramos veinticuatro —dijo Nadia.
 
@@ -196,7 +196,7 @@ Nadia leyó el dorso sin tocarlo.
 
 —Lo de la comisión no pasó al lado del casco.
 
-—En mayo la astilla me grabó entera cuando la toqué. El casco guarda lo mismo. Y al final, la diecisiete.
+—Pasó adentro mío. En mayo la astilla me leyó entera cuando la toqué, y el casco guarda lo mismo. Y al final, la diecisiete.
 
 —¿La chica?
 
@@ -286,7 +286,7 @@ Todavía no había cámaras. El pabellón viejo estaba pegado al alambre, a unos
 
 —Nadie toca el alambre —le dijo Lucía—. Nadie entra antes de que él decida.
 
-Cruzó la vereda hasta quedar delante del portón, sin credencial, con la mochila al hombro. La gente se fue callando detrás de ella. El oficial de anteojos miró la gente de la fila, que llegaba hasta la esquina, cara por cara, como si buscara las de la playa, y después la faja de la puerta, sobre el sello, el tiempo que se tarda en leer un renglón. Pasó un colectivo por la Bustillo y frenó en la parada. Nadie bajó, y Lucía oyó cerrarse las puertas. Uno de los otros dos prefectos le dijo «Señor», bajo, una sola vez.
+Cruzó la vereda hasta quedar delante del portón, sin credencial, con la mochila al hombro. La gente se fue callando detrás de ella. El oficial de anteojos miró la fila, que llegaba hasta la esquina, cara por cara, como si buscara las de la playa. Después miró la faja de la puerta el tiempo que se tarda en leer un renglón. Pasó un colectivo por la Bustillo y frenó en la parada. Nadie bajó, y Lucía oyó cerrarse las puertas. Uno de los otros dos prefectos le dijo «Señor», bajo, una sola vez.
 
 El oficial sacó un llavero del cinturón, abrió el candado y empujó el portón hacia adentro. Caminó hasta la puerta del pabellón, metió la llave y abrió. La faja se partió por el medio, sobre el sello, con un ruido de papel seco.
 
@@ -326,7 +326,7 @@ Nadia se agachó del otro lado.
 
 —Y antes de la cadena, algo que ya mediste.
 
-—El kilo de yerba, frenado un minuto. En mayo, con la astilla, ese minuto me costó veinticinco. Con la mano en el casco dormido cuento lo mismo que con la astilla, como en la playa. Despierto, menos. No mide lo que voy a pedir: mide cuánto lo despertaron.
+—El kilo de yerba, frenado un minuto. En mayo, con la astilla, ese minuto me costó veinticinco. Si el casco sigue dormido, tomo esos veinticinco como techo. Despierto, espero menos. No mide lo que voy a pedir: mide cuánto lo despertaron.
 
 —Yo pongo el techo: dos minutos y medio de ausencia —dijo Nadia—. Si pasa, cerramos. Y volvemos el sábado que viene, si todavía está acá.
 
@@ -356,7 +356,7 @@ Una señora de la fila dos, de las que se habían ido dos veces, se acercó con 
 
 La señora salió entre Pedro y el marco. Lucía la sacó de la cuenta, y en el mismo momento Susana entró del brazo de un voluntario. Volvían a ser ciento ochenta.
 
-La mujer del poncho fue la primera en darle la espalda al casco. Las cuatro filas iban del casco a la pared del fondo, y la gente se sentó de espaldas al centro y se dio las manos sin guantes. Gastón fue uniendo las puntas: la cola de la primera fila con la de la segunda, contra la pared; la cabeza de la segunda, la de Ismael, con la de la tercera, la de Dekker, al lado del casco; la cola de la tercera con la de la cuarta, otra vez contra la pared. La cuarta volvía hacia el casco y terminaba en el muchacho de Cosquín, con una mano en la rodilla. Era una sola cadena, y las dos puntas quedaban junto al casco. Nadia colgó el suero de una viga. Los voluntarios esperaron con las mantas plateadas abiertas, de a dos por fila, para acostar de costado al que se fuera, volcado hacia el vecino y sin separarle las manos. Malena filmaba desde la pared.
+La mujer del poncho fue la primera en darle la espalda al casco. La gente se sentó de espaldas al centro y se dio las manos sin guantes. Gastón unió las filas por las puntas, una contra la pared del fondo y la siguiente junto al casco, hasta hacer una sola cadena que salía del casco y volvía a él. En una punta quedó el muchacho de Cosquín, con la mano libre en la rodilla. Nadia colgó el suero de una viga. Los voluntarios esperaron con las mantas plateadas abiertas, de a dos por fila, para acostar de costado al que se fuera, volcado hacia el vecino y sin separarle las manos. Malena filmaba desde la pared.
 
 Susana se sentó a la cabeza de la primera fila, en la colchoneta de la izquierda del casco, le dio la mano al primero de la fila y estiró la otra.
 
@@ -372,7 +372,7 @@ Lucía despegó la palma, sin soltarle la mano a su madre. El clic del cronómet
 
 Le pica el cuello de la blusa. Está recién planchada, y el almidón le raspa la nuca cada vez que gira la cabeza hacia la mesa larga. La sala tiene una ventana al lago. Del otro lado de la mesa, un hombre de bigote toma nota.
 
-La voz sale de su boca y Lucía tarda en reconocerla. Es más aguda que la suya y no se traba: tiene veintidós años. Dice que los cuadernos de su padre muestran confusión. Dice que lo vio tomar de noche. Lucía quiere cerrar esa boca, y la boca sigue, porque es la boca de la otra y el recuerdo quedó guardado entero, sin un hueco donde meter una pausa. Veintitrés años se acordó de esa tarde con la voz quebrada. Lo decía bien.
+La voz sale de su boca y Lucía tarda en reconocerla. Es más aguda que la suya y no se traba: tiene veintidós años. Dice que los cuadernos de su padre muestran confusión. Dice que lo vio tomar de noche. Lucía quiere cerrar esa boca, y la boca sigue, porque es la boca de la otra y el recuerdo quedó guardado entero, sin un hueco donde meter una pausa. Veintitrés años se acordó de esa tarde con la voz quebrada. Esa tarde no se le quebró.
 
 La mano izquierda sigue apretada, y Lucía sabe de quién es. Su madre está en esta sala, mirando por estos mismos ojos al hombre de bigote, oyéndola. Detrás de su madre, mano con mano, hay ciento setenta y nueve más en la misma silla, y todos la oyen decir confusión.
 
@@ -396,4 +396,6 @@ Los pueblos cambian de lengua a mitad de una frase. Por la mano de su madre le l
 
 Hay una galería de madera, alta, con las tablas grises de sal. La ve desde abajo, desde la altura de un chico, con la baranda a la altura de los ojos. Contra la baranda, de espaldas, hay una mujer a contraluz. Tiene las manos en la madera y canta bajo, en una lengua de golpes y de aire. Más allá, la niebla está tan baja sobre la bahía que no se ve dónde termina el agua, y en la niebla hay una isla de piedra.
 
-El viento le mete en los ojos el pelo, muy rubio. Llama a la mujer. Dice un nombre que tiene chasquidos, como agua que se corta. La mujer no se da vuelta. Lucía lo había oído entero, y no sabía de quién era.
+El viento le mete en los ojos el pelo, muy rubio. Llama a la mujer. Dice un nombre que tiene chasquidos, como agua que se corta. La mujer no se da vuelta.
+
+Lucía oye el nombre entero, chasquido por chasquido, y no sabe de quién es.
