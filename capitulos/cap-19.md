@@ -1,6 +1,6 @@
 # La ronda del solsticio
 
-El péndulo colgaba de la soga del tendedero, en el patio de tierra del hostal, y la pesa de un kilo apuntaba al suelo sin un temblor. Era el sábado 20, a media mañana; la escarcha seguía en la sombra del espinillo, y esa noche Lucía iba a ser el foco de la ronda del Umbral. Antes quería saber si los trece minutos del jueves habían sido un error. El jueves, en su pieza, había frenado ese mismo kilo un minuto con la astilla contra el plomo, y al abrir la mano se había ido trece minutos. La cuenta de su padre, que bajaba el costo cuanto más hondo era el campo, daba para Capilla unos diecisiete minutos y medio de ausencia.
+El péndulo colgaba de la soga del tendedero, en el patio de tierra del hostal, y la pesa de un kilo apuntaba al suelo sin un temblor. Era el sábado 20, a media mañana, y la escarcha seguía en la sombra del espinillo. Ismael todavía no le había contestado si esa noche la dejaba ser el foco de la ronda del Umbral. Antes, Lucía quería saber si los trece minutos del jueves habían sido un error. El jueves, en su pieza, había frenado ese mismo kilo un minuto con la astilla contra el plomo, y al abrir la mano se había ido trece minutos. La cuenta de su padre, que bajaba el costo cuanto más hondo era el campo, daba para Capilla unos diecisiete y medio.
 
 En la mesa de chapa, debajo del péndulo, tenía la planilla y, al lado, la carta de Tomás Yáñez, desplegada y sujeta con una piedra del patio. La posdata era lo último de la hoja, con la misma letra inclinada del resto:
 
@@ -28,7 +28,7 @@ Las manos le empezaron a temblar tarde, y Lucía las apretó entre las rodillas.
 
 —¿Y a quién le voy a contar?
 
-Anotó el once debajo del trece. Los dos daban menos que la cuenta, como en Mar del Plata y en la caleta, donde le había echado la culpa al mar, y en Capilla no había mar a quinientos kilómetros. Los minutos que no perdía no eran cosa del agua. Y de trece a once, en dos días, en el mismo pueblo y a veinte pasos de la pieza, el campo no se mueve. Lo que costaba menos cada vez que se lo usaba tenía que estar en la piedra. Lo escribió como pregunta: «¿se despierta con el uso?».
+Anotó el once debajo del trece. Los dos daban menos que la cuenta. En Mar del Plata y en la caleta también le había sobrado tiempo, y le había echado la culpa al mar; en Capilla el mar quedaba a quinientos kilómetros. Y de trece a once, en dos días y a veinte pasos de la pieza, el campo no se mueve. Lo que costaba menos cada vez que se lo usaba tenía que estar en la piedra. Lo escribió como pregunta: «¿se despierta con el uso?».
 
 Corrió la carta hasta que tocó la planilla. ¿Un viejo que vivía al lado de algo y perdía minutos, y que primero les había echado la culpa a los relojes, igual que ella al mar?
 
@@ -46,7 +46,7 @@ Nadia le devolvió el cronómetro.
 
 —Es lo primero.
 
-En noviembre de 1997 su padre había dejado pares de horas en un papel, debajo del forro del estuche del cronómetro, y en el Centro decían que esas noches tomaba. La piedra del Umbral, según Ismael, salía del cajón de descarte del Laboratorio 2 de Huemul, y parecía del mismo material que la astilla de Javier y que la lámina que él había tenido en las manos esas noches. Arriba de la hoja de la ronda, Lucía escribió la pregunta sin el nombre de nadie: «Quién te tocó».
+Lo otro no se lo dijo. En noviembre de 1997 su padre había dejado pares de horas en un papel, debajo del forro del estuche del cronómetro, y en el Centro decían que esas noches tomaba. Si la piedra del Umbral había salido de Huemul, como decía Ismael, podía ser del mismo material que la lámina que su padre había tenido en las manos esas noches. Arriba de la hoja de la ronda, Lucía escribió la pregunta sin el nombre de nadie: «Quién te tocó».
 
 * * *
 
@@ -104,7 +104,7 @@ Entra un pedazo que nadie pidió, con olor a agua quieta. Una cámara de piedra,
 
 Lucía busca entre las manos la de su padre, la que vino a pedir, y la encuentra. Es de noche, en una mesa de laboratorio, bajo una lámpara de brazo. La mano aprieta el botón de un cronómetro con el pulgar entero, y no tiembla. La cabeza de él está clara, y en la boca tiene gusto a mate frío, a nada más. Es este cronómetro, el que ella tiene en la otra mano: la misma cadena, el mismo botón duro. La mano anota la hora, «01.10», al lado de la de la partida, «22.40». Conoce la letra y conoce el renglón: es el primero del papel que guarda debajo del forro. Los ojos de él no vuelven a levantarse, y de su padre no tiene más que eso, la mano y el renglón, a la una y diez de la mañana. Quiere quedarse. La mano se va como se fueron las otras.
 
-La última es angosta, sin guante, y Lucía la conoce antes de saber por qué. Debajo, la mesa de la bomba de vacío deja de vibrar, y en la tapa de un termo el café se queda liso. Es la suya, la noche del 3 de mayo, en su laboratorio. La piedra del Umbral no estuvo nunca en esa sala ni en el auto de Pedro, y los tiene. Lo que tocó una pieza está en todas, y la mano de Pedro tiene casi cuatro semanas: la cosa sigue escribiendo.
+La última es angosta, sin guante, y Lucía la conoce antes de saber por qué. Debajo, la mesa de la bomba de vacío deja de vibrar, y en la tapa de un termo el café se queda liso. Es la suya, la noche del 3 de mayo, en su laboratorio. La piedra del Umbral no estuvo nunca en esa sala ni en el auto de Pedro, y los tiene. Lo que tocó una pieza está en todas, y lo de la barranca no tiene un mes: la cosa sigue escribiendo.
 
 Ya no había manos, y lo que quedaba le llegó a ella sola. Una voz de mujer cantaba lejos, sin nada que ver, en una lengua que Lucía no conocía.
 
@@ -166,7 +166,7 @@ En el patio estaban casi todos los de la ronda. Lucía fue hasta la mesa.
 
 Nadia cruzó el patio y le llegó tan cerca a Ismael que él tuvo que echar la cabeza para atrás.
 
-—¿Se cuida solo? ¿Y la llave? ¿Quién dejó la llave colgada en la cocina? Se lo dije en esa cocina, que esa llave no podía estar colgada, ¿y qué me contestó? ¿La frecuencia? ¿Qué frecuencia? Anoche lo vio mirar la caja, lo vio toda la bajada, ¿y la llave dónde estaba? ¿Colgada? ¿Ahí la dejó? ¿Se cuida solo con una campera de algodón?
+—¿Se cuida solo? ¿Y la llave colgada en la cocina? Se lo dije en esa cocina, que no podía estar ahí, ¿y qué me contestó? ¿La frecuencia? Anoche lo vio mirar la caja toda la bajada, ¿y la llave dónde estaba? ¿Colgada? ¿Se cuida solo con una campera de algodón?
 
 Agarró la cajita de la mesa y la tiró contra el piso de tierra. La tapa saltó y fue a parar contra la pata de una silla. Funes dio un paso hacia ella; Ismael lo paró con la mano abierta, sin mirarlo. Nadia se sentó en el escalón de la cocina y se calló. Lucía levantó la tapa y se la guardó en el bolsillo.
 
@@ -220,9 +220,9 @@ El martes, Lucía volvió a la casa del Umbral con la tapa en el bolsillo. Ismae
 
 —La piedra está con los Hermanos, hermana. Y Julián también.
 
-Afuera frenó una *pick-up* gris plomo. Del volante bajó el americano que en la barranca se había llevado el teléfono de Lucía, con los videos de los ensayos y las fotos de la planilla adentro. Entraron primero una mujer de tapado claro, que no se lo sacó, y un muchacho flaco con un cuaderno de tapa dura. El americano se quedó en la puerta. La mujer se sentó, dejó una tarjeta sobre la mesa, Caroline Pfister Wade y el nombre de una fundación, y le pidió a Ismael agua sin gas, si tenía, y que no estuviera fría.
+Afuera frenó una *pick-up* gris plomo. Del volante bajó el americano de la barranca, el que se había llevado el teléfono de Lucía con los videos de los ensayos adentro. Entraron una mujer de tapado claro, que no se lo sacó, y un muchacho flaco con un cuaderno de tapa dura. El americano se quedó en la puerta. La mujer se sentó, dejó una tarjeta sobre la mesa, Caroline Pfister Wade y el nombre de una fundación, y le pidió a Ismael agua sin gas, si tenía, y que no estuviera fría.
 
-—Los protocolos de mi abuelo describen una piedra como la de ustedes —dijo, en un castellano cuidado, con las erres blandas—. Ofrecemos doscientos mil dólares.
+—Los protocolos de mi abuelo describen una piedra como la de ustedes —dijo, en un castellano cuidado, con las erres cortas—. Ofrecemos doscientos mil dólares.
 
 —La piedra no es nuestra, señora —dijo Ismael, con la voz más dulce que Lucía le había oído—. Es de los Hermanos. No se vende.
 
@@ -260,11 +260,11 @@ En la esquina de la terminal Nadia abrió la mochila y le dio el cronómetro y l
 
 —Están todos —dijo—. El de Juli también, la hora en que volvió de la ronda.
 
-Se fue hacia el centro con la mochila del suero en los dos hombros. Lucía compró un pasaje para el colectivo de la noche a Córdoba, con combinación a Bariloche, lo más cerca de Villa La Angostura que vendían, y volvió al hostal por el bolso. En el teléfono, el último mensaje de Pedro seguía siendo el del martes 9:
+Se fue hacia el centro con la mochila del suero en los dos hombros. Lucía sacó pasaje para el colectivo de la noche a Bariloche y volvió al hostal por el bolso. En el teléfono, el último mensaje de Pedro seguía siendo el del martes 9:
 
 > Después le cuento.
 
-Tuvo el dedo sobre su nombre. Guardó el teléfono, cuyo número su madre todavía no tenía, y le pidió a la dueña el de la pared. Su madre atendió al tercer timbre.
+Tuvo el dedo sobre su nombre. Guardó el teléfono nuevo, que su madre todavía no tenía, y le pidió a la dueña el de la pared. Su madre atendió al tercer timbre.
 
 —¿Lucía? ¿Desde dónde me llamás?
 
@@ -282,7 +282,7 @@ Del otro lado se oía la radio de la cocina. Lucía tenía la frase entera: *lo 
 
 —Ahora como, ma.
 
-En el banco de la terminal, con el bolso entre los pies, sumó la planilla: unas quince horas entre todos; ella, una sexta parte larga; Julián, entre los últimos. La piedra le había dado a su padre a pedazos, una mano y un renglón, como le daba todo lo que no era suyo. Entero, tal vez se lo mostrara la pieza grande, la del largo de un hombre, en el fondo de aquel galpón de Huemul donde el abuelo de Ismael cargaba cal en 1950, o donde la hubieran llevado. Tomás Yáñez, un viejo del Brazo Última Esperanza que les había echado la culpa a sus relojes, le había escrito en mayo que sabía dónde estaba lo que ella buscaba.
+En el banco de la terminal, con el bolso entre los pies, sumó la planilla: unas quince horas entre todos; ella, una sexta parte larga; Julián, entre los últimos. La piedra le había dado a su padre a pedazos, una mano y un renglón, como le daba todo lo que no era suyo. Entero, tal vez se lo mostrara la pieza grande, la del largo de un hombre, en el fondo de aquel galpón de Huemul donde el abuelo de Ismael cargaba cal en 1950, o donde la hubieran llevado. Tomás Yáñez, el viejo del Brazo que les había echado la culpa a sus relojes, le había escrito que sabía dónde estaba lo que ella buscaba.
 
 Arrancó la última hoja de la planilla, que estaba en blanco, y le contestó en letra de imprenta:
 
