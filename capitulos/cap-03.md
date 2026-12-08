@@ -2,7 +2,7 @@
 
 —Medilo en otro laboratorio.
 
-Kreimer lo dijo desde la puerta de la oficina, con un vaso de café de la máquina. Era el lunes 20, a las ocho y media, y Lucía estaba desde las siete con el cuaderno abierto en la cifra del iridio. Le había pedido a él que le encontrara el error. Si se había equivocado al medir S-114, el sobre donde su padre había anotado otra cifra de iridio para esa misma piedra volvía a ser un papel viejo de una caja.
+Kreimer lo dijo desde la puerta, con un vaso de café de la máquina. Era el lunes 20, a las ocho y media, y Lucía estaba en su oficina del Centro desde las siete, con el cuaderno abierto en la cifra del iridio. Le había pedido a él que le encontrara el error. Si había uno, S-114 volvía a ser una piedra más del lote, y el sobre de su padre, con su «Ir: 0,62?» a lápiz, un papel viejo en una caja.
 
 —No te pedí un consejo —dijo ella—. Te pedí que me encontraras el error.
 
@@ -10,13 +10,13 @@ Kreimer lo dijo desde la puerta de la oficina, con un vaso de café de la máqui
 
 —Era del pulido, y lo limpié. El patrón de iridio da 0,592, y la proporción natural es 0,593. La piedra, en tres pozos, da entre 0,729 y 0,731.
 
-Kreimer entró y se sentó en la silla de las visitas sin que ella se la ofreciera. La escuchó hasta el final con el vaso entre las rodillas, sin interrumpirla él, que interrumpía a los decanos.
+Kreimer entró y se sentó en la silla de las visitas sin que ella se la ofreciera. La escuchó hasta el final con el vaso entre las rodillas, sin interrumpirla, él, que interrumpía a los decanos.
 
 —Entonces no es un error tuyo —dijo—. O es uno que ese equipo no puede ver.
 
 —El patrón da bien. Si fuera el equipo, el patrón daría mal.
 
-—O el equipo se equivoca solo con lo raro, que es justo lo que no tenemos para calibrarlo. Para eso está Constituyentes, en Buenos Aires: Química analítica disuelve el pedazo entero y mide el iridio de todo lo que entró en el tubo, de una vez. Las capas se pierden, y entra también la roca de alrededor. Si les da cerca de 0,73, lo raro está en el pedazo que mandaste y no en tu máquina. Si les da 0,593, revisás tus corridas y vemos cuánto pesó la roca.
+—O el equipo se equivoca solo con lo raro, que es justo lo que no tenemos para calibrarlo. Para eso está Constituyentes, en Buenos Aires: Química analítica disuelve el pedazo entero y mide el iridio de todo junto: las capas se pierden, y entra también la roca de alrededor. Si les da cerca de 0,73, lo raro está en la piedra y no en tu máquina. Si les da 0,593, revisás tus corridas y vemos cuánto pesó la roca.
 
 —Disuelven —dijo Lucía—. Es la única muestra que tengo.
 
@@ -56,7 +56,7 @@ El martes al mediodía el fragmento ya viajaba a Buenos Aires, y Lucía salió a
 
 —Media Buenos Aires en enero se va a la costa. Al este.
 
-—Detalle de porteño. —Gastón arrastró la mano en el aire, de derecha a izquierda—. Lo que yo digo es que un día se nos pasa la cordillera, y ahí el magnetómetro que lo paguen los chilenos, que conste. Yo la estación portátil la llevo en el baúl para lo que haga falta, pero no la pienso pasar por Cardenal Samoré con un gendarme preguntándome para qué son los cables.
+—Detalle de porteño. —Gastón arrastró la mano en el aire, de derecha a izquierda—. Lo que yo digo es que un día se nos pasa la cordillera, y ahí el magnetómetro que lo paguen los chilenos. Yo la estación portátil la llevo en el baúl, pero por Cardenal Samoré no la paso, con un gendarme preguntándome para qué son los cables.
 
 —Yo en enero quiero una semana sin teléfono. Una. Al lado de un agua.
 
@@ -138,7 +138,7 @@ Susana salió con la olla y la apoyó en la mesa. Fue al aparador, sacó el plat
 
 —Y vos hace veintidós años que no lo mirás. —Se sentó—. Comé, que se enfría.
 
-Comieron. El plato de la cabecera echaba vapor y después dejó de echarlo. Lucía contó, sin mirarlo, cuántas veces su madre le llenaba el vaso de agua sin que ella lo hubiera vaciado: dos.
+Comieron. El plato de la cabecera echaba vapor y después dejó de echarlo.
 
 —¿Y el concurso? —preguntó Susana.
 
@@ -150,7 +150,7 @@ Comieron. El plato de la cabecera echaba vapor y después dejó de echarlo. Luc�
 
 —Lo que sea. Te nombran. Tu padre también empezó con unas muestras viejas.
 
-Lucía apoyó el tenedor. En el cajón de su escritorio había un sobre con el código S-114, el rótulo viejo H-9 y una medición de iridio con la letra de él.
+Lucía apoyó el tenedor. En el cajón con llave estaba el sobre de S-114, con la letra de él.
 
 —Ya sé. Es la misma piedra.
 
@@ -204,7 +204,7 @@ Lucía anotó en el margen el número de su propio gasista.
 
 —Apagada —dijo Susana.
 
-Mañana iba a comprar un termómetro infrarrojo. El gasista iba a arreglarla y decir que estaba todo bien, y después ella le iba a medir el caño de salida, para tener un número propio.
+Mañana iba a comprar un termómetro infrarrojo. El gasista iba a decir que estaba todo bien, y ella iba a querer un número propio.
 
 —Perdoname —dijo Lucía—. Llamalo mañana a la mañana. No a la tarde. A la mañana.
 
@@ -236,4 +236,6 @@ A las tres y doce de esa madrugada ella dormía en Melipal. Ahora tenía los ded
 
 En la puerta, la planilla de reservas tenía la letra del estudiante de los silicios el martes a la tarde, y nada después. Nadie había reservado la noche.
 
-Copió en un *pendrive* la lista de sesiones entera, desde enero, y se lo guardó en el bolsillo del pantalón. Debajo de la planilla estaba pegado el interno de Seguridad. Llamar era abrir una revisión sobre su propio usuario. Temía que se enterara el jurado de junio. Ahí siempre había alguien que se acordaba de su padre. La sesión estaba a su nombre, como si la hubiera abierto ella.
+Copió en un *pendrive* la lista de sesiones entera, desde enero, y se lo guardó en el bolsillo del pantalón. Debajo de la planilla estaba pegado el interno de Seguridad. Llamar era abrir una revisión sobre su propio usuario antes del concurso, con un jurado donde siempre había alguien que se acordaba de su padre.
+
+La sesión estaba a su nombre, como si la hubiera abierto ella.
