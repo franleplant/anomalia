@@ -3,7 +3,7 @@
 # entero (solo bloqueantes), manuscrito-v15 y el audiolibro completo en iCloud.
 cd /Users/franguijarro/code/libro-anomalia
 n=$1
-grep -o 'cap-[0-9a-z]*' escaleta/orden.md | xargs -P "$n" -I{} herramientas/refinado/final.sh {}
+grep -o 'cap-[0-9a-z]*' escaleta/orden.md | while read i; do grep -q FIN .trabajo/logs/final-$i.txt 2>/dev/null || echo $i; done | xargs -P "$n" -I{} herramientas/refinado/final.sh {}
 echo "== sin cerrar:"; for id in $(grep -o 'cap-[0-9a-z]*' escaleta/orden.md); do grep -q FIN .trabajo/logs/final-$id.txt 2>/dev/null || echo "$id"; done
 herramientas/refinado/continuidad-v15.sh
 git add -A biblia borradores capitulos escaleta resumenes quien-sabe-que.md ledger.md informes/continuidad-refinado-v15.md informes/versiones-finales.md
