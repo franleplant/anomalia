@@ -2,7 +2,7 @@
 
 —Te estoy grabando, eh.
 
-Malena dejó el teléfono entre los dos, con el punto rojo prendido, y puso al lado una fotocopia y la regla. Era jueves. Pedro había llegado a Almagro en el micro de la mañana porque su hija tenía algo que no le iba a mandar por teléfono.
+Malena dejó el teléfono entre los dos, en la mesa de su cocina de Almagro, con el punto rojo prendido, y puso al lado una fotocopia y la regla. Era el jueves 25. Pedro había venido de Mar del Plata en el micro de la mañana porque su hija tenía algo que no le iba a mandar por teléfono.
 
 Pedro corrió el teléfono un poco hacia el lado de ella.
 
@@ -12,7 +12,7 @@ Era una hoja a máquina con un papel blanco pegado sobre el encabezado, como las
 
 > Informant MARINO, Argentine naval officer, Naval Intelligence, has again been most helpful. He reports that a man answering the description of HITLER was seen on the pier of the house known locally as Inalco, on Lake Nahuel Huapi.
 
-—La misma máquina, el mismo agregado —dijo Malena—. Al informante le dicen MARINO: un oficial naval argentino, de Inteligencia Naval. Avisa que en el muelle de Inalco, la casa a la que se llega por agua, vieron a un hombre parecido a Hitler. Los once eran de un informante sin nombre, y este dice «again»: otra vez. Los mandaba él. MARINO y nada más: sin nombre y sin grado.
+—La misma máquina, el mismo agregado —dijo Malena—. El informante MARINO, oficial de Inteligencia Naval, otra vez muy útil: en el muelle de Inalco, la casa a la que se llega por agua, vieron a un hombre parecido a Hitler. Los once eran de un informante sin nombre. Este dice «again», otra vez. Los mandaba él. Ni nombre ni grado: MARINO y nada más.
 
 Si el agregado sabía el nombre, lo había callado por su cuenta o porque alguien se lo había pedido.
 
@@ -38,7 +38,7 @@ Malena sacó de la carpeta una hoja impresa y le leyó un renglón:
 
 —«El causante, que presenta episodios de desorientación de público conocimiento». Lo publicó la Armada el martes. Lo de público conocimiento es la guardia de San Antonio Oeste, donde te fui a buscar. ¿Qué fuiste a buscar a la Base un sábado a la noche?
 
-—El legajo de tu abuelo y el de Zubiría. El mismo Zubiría que firmó el remito del lote de tu nota y el recibo por el cuaderno alemán, el papel que estaba en la lata del abuelo. Los pedí por nota y me los negaron.
+—El legajo de tu abuelo y el de Zubiría. Los pedí por nota y me los negaron.
 
 —¿Y los encontraste?
 
@@ -58,7 +58,7 @@ Llegó a la hoja titulada «Bautismo». Bajó por los apellidos y las fechas, to
 
 —Manejé —dijo Pedro—. Esperé en el auto.
 
-Había llevado a Olaciregui hasta la casa del viejo y lo había esperado con el motor en marcha. Eso no lo dijo, ni lo que había preguntado a la vuelta.
+No dijo a quién había llevado hasta la casa del viejo, con el motor en marcha, ni lo que le había preguntado a la vuelta.
 
 Malena estiró la mano hacia su teléfono y tocó la pantalla. El punto rojo se apagó.
 
@@ -96,7 +96,7 @@ Malena le dio vuelta su teléfono para que viera un mensaje.
 
 * * *
 
-El viernes, antes de salir, Pedro apagó su teléfono y lo dejó sobre la mesa de Malena, al lado de la regla. Desde que Olaciregui le había nombrado La Angostura sin que él se la dijera, volvía a sospechar que alguien leía ese aparato o lo seguía a él por la calle. Cuál de las dos, no lo sabía.
+El viernes, antes de salir, Pedro apagó su teléfono y lo dejó sobre la mesa de Malena, al lado de la regla. Desde que Olaciregui le había nombrado La Angostura sin que él se la dijera, sospechaba que alguien leía ese aparato o lo seguía por la calle, y no sabía cuál de las dos.
 
 —Me siguen.
 
@@ -112,7 +112,7 @@ Malena miró el teléfono apagado y no le preguntó quién.
 
 El bar del hotel era de mármol y de ruido. Pedro llegó a la una menos cuarto y se sentó en la barra, de espaldas al salón. Delante tenía un espejo largo, con las botellas abajo, y en el espejo tenía el salón entero y la puerta giratoria. Pidió un café. Malena entró a la hora que habían dicho, fue a una mesa del fondo y apoyó el teléfono en el azucarero, con la cámara para el salón.
 
-La mujer ya estaba sentada junto a la ventana, con guantes de cuero fino, claros. Pedro la reconoció en el espejo: era la de la foto del Centro Atómico, la que había visto por encima del hombro de Lucía en una estación de servicio de Viedma. Olaciregui llegó a la una en punto, con un paquete chico de una confitería. Le ofreció la mano, con las dos, y ella le señaló la silla. Al irse tampoco se la dieron. Olaciregui pidió un té y habló inclinado. Desde la barra no se oía nada.
+La mujer ya estaba sentada junto a la ventana, con guantes de cuero fino, claros. Pedro la reconoció en el espejo: era la de la foto del Centro Atómico, la que había visto por encima del hombro de Lucía en una estación de servicio de Viedma. Olaciregui llegó a la una en punto, con un paquete chico de una confitería. Le tendió la mano y ella le señaló la silla. Olaciregui pidió un té y habló inclinado. Desde la barra no se oía nada.
 
 Ella puso una carpeta entre los dos, y él la hojeó sin levantarla de la mesa. Una vez Olaciregui alzó la vista hacia el espejo. Pedro se inclinó sobre el café hasta que el hombro del mozo, que le servía agua, le tapó la cara en el reflejo. Al fondo, Malena pidió una ensalada que no comió y cada tanto tocaba la pantalla del teléfono, como quien mira la hora. Cuando el mozo quiso llevarse el azucarero, le puso la mano encima.
 
@@ -132,15 +132,15 @@ Pedro dejó un billete de diez mil debajo del plato, sin esperar el vuelto, y sa
 
 —En abril, en un almuerzo. Que en Bariloche había cajas de Huemul con papeles de la Armada y que una física las estaba catalogando. «Por si te sirve para lo de la Base. Mejor que lo escribas vos, que sos seria, y no alguno de esos de los nazis». A Zubiría lo encontré yo, en el remito. Cuando me preguntaste de dónde lo había sacado, te mentí para dejar al padrino afuera.
 
-Pedro se acordó del domingo 19, frente a la casa del Puerto: la había llamado desde el auto, y ella le había contestado «De Prensa del Centro». Que vaciaban la casa, el padrino lo sabía por ella («Me dijo la nena»). Unas horas después de esa llamada, un hombre con llave de la puerta del patio había subido derecho al ropero donde había estado la lata y lo había tirado a él por la escalera. Lo de la escalera, Pedro se lo guardó.
+Pedro se acordó del domingo 19 de abril. Desde el auto le había preguntado de dónde sacaba el dato, y ella le había contestado «De Prensa del Centro». Que ese domingo se vaciaba la casa, el padrino lo sabía por ella: «Me dijo la nena». Esa misma noche, un hombre con llave del patio había subido derecho al ropero de la lata y lo había tirado a él por la escalera. Lo de la escalera, Pedro se lo guardó.
 
-Miró la puerta giratoria, la única salida del hotel a la calle, hasta que dejó de girar. El número de Olaciregui lo sabía de memoria. Un mes antes lo habría marcado ahí mismo, desde la vereda, para preguntarle qué hacía tomando el té con esa mujer. Su teléfono estaba apagado en Almagro. Malena tenía el suyo en la mano.
+Miró la puerta giratoria hasta que dejó de girar. El número de Olaciregui lo sabía de memoria. Un mes antes lo habría marcado ahí mismo, desde la vereda, para preguntarle qué hacía tomando el té con esa mujer. Su teléfono estaba apagado en Almagro. Malena tenía el suyo en la mano.
 
 —¿Lo vas a llamar? —dijo ella.
 
 —Me lo va a explicar, y le voy a creer.
 
-Fueron en subte a Constitución a sacar el pasaje del domingo, y en un bar del *hall* comieron de parados dos sándwiches de miga con café con leche.
+En un bar del *hall* de Constitución, con el pasaje del domingo en el bolsillo, comieron de parados dos sándwiches de miga con café con leche.
 
 —Seis fotos son muchas —dijo Malena—. Uso dos.
 
@@ -154,7 +154,7 @@ Fueron en subte a Constitución a sacar el pasaje del domingo, y en un bar del *
 
 Se rio él primero. Ella le mostró en el teléfono las dos: la de la cara y la de la mano.
 
-—La de la cara va en la nota, el día que salga. Si sale por otro lado, sale. —Le pasó la otra—. La de la mano es para vos, pa.
+—La de la cara va en la nota, el día que salga. —Le pasó la otra—. La de la mano es para vos, pa.
 
 * * *
 
@@ -180,7 +180,7 @@ A las cinco Caroline Pfister Wade estaba en una mesa del medio, lejos de la vent
 
 —Muchas gracias por venir, capitán. Sé que usted no tiene mucho tiempo.
 
-Hablaba un castellano de escuela, limpio, con las erres cortas, y elegía cada palabra antes de decirla.
+Hablaba un castellano de escuela, limpio, con las erres blandas, y elegía cada palabra antes de decirla.
 
 —La escucho.
 
@@ -188,7 +188,7 @@ Hablaba un castellano de escuela, limpio, con las erres cortas, y elegía cada p
 
 —La casa era de mi abuelo.
 
-Sacó una carpeta del bolso y la abrió sobre la mesa, con las hojas hacia él. Arriba había una foto de un parque con árboles grandes. Debajo, un formulario con el nombre de su padre, Javier Freire, y su fecha de nacimiento.
+Ella sacó una carpeta del bolso y la abrió sobre la mesa, con las hojas hacia él. Arriba había una foto de un parque con árboles grandes. Debajo, un formulario con el nombre de su padre, Javier Freire, y su fecha de nacimiento.
 
 —Una clínica en Boston, con ese parque. El pabellón de memoria tiene lista de espera, y a su padre ya lo pusimos adelante. Avión sanitario, con médico. Si usted acepta, el lunes pagamos la deuda de la residencia. Solamente el avión cuesta más de cien mil dólares. Mi gente se ocupa de todo.
 
@@ -222,19 +222,19 @@ Pedro vio el formulario otra vez, la fecha de nacimiento exacta. En abril, en el
 
 Caroline sonrió y no contestó. Pedro cerró la carpeta y la empujó hacia el lado de ella. Ella la guardó en el bolso y lo dejó abierto.
 
-—Su amiga, la física, la lleva en el bolsillo. Lo sé. Diecisiete minutos, en su cocina.
+—Su amiga, la física, lleva la piedra en el bolsillo. Diecisiete minutos, en su cocina.
 
-En su cocina, Lucía había colgado de la lámpara una bolsa de red con ocho kilos de yerba y la había hecho hamacar. Cuando la bolsa llegó arriba, en la punta del arco, él le apoyó la astilla de su padre, y la bolsa se quedó en el aire. Al medio minuto Lucía le dijo «ya» y él abrió la mano. Lo siguiente que vio fue la bolsa colgando quieta bajo la lámpara, y a Lucía con el teléfono, que había filmado todo. Los diecisiete minutos eran los que él había estado ido. El video y la foto de la planilla estaban en el teléfono que el americano se había guardado en la barranca.
+Eran los de él: dieciséis minutos y cincuenta segundos ido, en mayo, por sostener con la astilla medio minuto la bolsa de ocho kilos de yerba en la punta del arco. Lucía lo había filmado con el teléfono que el americano se llevó en la barranca.
 
 —Yo prefiero un recibo, capitán —dijo Caroline—. Si usted nos la vende, o si su amiga nos la vende porque usted se lo pide, la piedra es nuestra con factura. Si nosotros la tomamos, es un juicio. Los juicios son lentos para todos.
 
-Sabían dónde estaba la astilla. Querían comprársela. Si no había trato, podían ir a buscarla.
+Si no había trato, iban a ir a buscarla.
 
-—Negativo —dijo Pedro, y se puso de pie.
+Pedro dejó dos billetes en el plato del café y se puso de pie.
+
+—Negativo.
 
 —Junio sigue sin pagar, capitán. —Levantó por fin el vaso—. Vamos a estar en contacto.
-
-Pedro dejó dos billetes en el plato del café y salió por la puerta giratoria.
 
 * * *
 
@@ -286,8 +286,6 @@ Llamó primero a Los Tilos. Lo atendió una enfermera del turno de la tarde, que
 
 —Él pregunta por el cabo, don Pedro. Rosa le dice que está de guardia.
 
-Desde abril, para su padre, Pedro era el cabo que volvía de la guardia.
-
 —Dígale que el cabo vuelve de guardia el lunes.
 
 Cuando el tren salió, llamó a Lucía. El teléfono estaba apagado. Antes de Chascomús le escribió Gastón, el compañero de Lucía en el Centro, desde un número que Pedro no tenía.
@@ -298,8 +296,8 @@ Podían sacar lo que hubiera en la cámara o volarlo con las tres cargas que ind
 
 > Después le cuento.
 
-Solo la teniente que se acababa de ir por el andén le había dicho que iban a mover algo en el Brazo y que habían acelerado. Todo lo que él escribiera en ese teléfono lo iban a leer antes de que llegara al Brazo. Le escribió lo que podía leer cualquiera, y lo mandó.
+Solo Medina le había dicho que iban a mover lo del Brazo y que habían acelerado. Si lo escribía en ese teléfono, lo iban a leer antes que Lucía, y sabrían de quién venía. Le escribió lo que podía leer cualquiera.
 
 > No vaya sola. Espéreme: llego el miércoles. P.
 
-El lunes era de su padre. Buscó en el mismo teléfono el último vuelo del martes a Bariloche, el que aterrizaba de noche, y compró el único asiento que quedaba: con la primera luz del miércoles podía estar en el Brazo. Cuando volvió a la conversación, el mensaje figuraba como leído. Abajo no apareció nada.
+El lunes era de su padre. Desde el mismo teléfono compró el último asiento del vuelo del martes a la noche a Bariloche. Cuando volvió a la conversación, el mensaje figuraba como leído. Abajo no apareció nada.
