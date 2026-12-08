@@ -1,6 +1,6 @@
 # La física de los marcianos
 
-Lucía le dio diez minutos a la astilla. Era el jueves 23 a la noche, en el porche de su casa de Melipal, y el hombre que la había seguido desde el Centro esperaba de pie junto a la baranda, con las manos a la vista. Si el calor venía del auto, diez minutos al aire de abril tenían que bajarla hacia la temperatura de la madera. Cuánto, no lo sabía; algo. Cuando volvió a apretar el gatillo de la pistola térmica ya no sentía los dedos, y la pantalla dio lo mismo que antes, al décimo de grado.
+Lucía le dio diez minutos a la astilla. Era el jueves 23 a la noche, en el porche de su casa de Melipal, y el hombre que la había seguido desde el Centro esperaba de pie junto a la baranda. Cuando volvió a apretar el gatillo del termómetro ya no sentía los dedos. La pantalla dio 9,7, igual que antes, al décimo de grado.
 
 —Estuvo ochenta años en una lata —dijo él.
 
@@ -26,9 +26,9 @@ Dejó el pañuelo anudado delante de él, al alcance de la mano izquierda. La de
 
 —Ahí no la toca nadie.
 
-Él sacó de la campera un papel que había ido a buscar al auto antes de entrar. Lucía se puso un par de guantes y lo abrió sobre la mesa. Era una hoja de libreta, amarillenta en los dobleces, escrita a lápiz: un recibo de 1945 por un cuaderno de navegación alemán, con un marinero Javier Freire de testigo: el apellido que él le había dado por teléfono. Abajo firmaba un oficial, A. Zubiría, y al lado del apellido iban dos letras, C.C.
+Él sacó de la campera un papel que había ido a buscar al auto antes de entrar. Lucía se puso un par de guantes y lo abrió sobre la mesa. Era una hoja de libreta, amarillenta en los dobleces, escrita a lápiz. Un recibo de 1945 por un cuaderno de navegación alemán, con un marinero Javier Freire de testigo, el apellido que él le había dado por teléfono. Abajo firmaba un oficial, A. Zubiría, y al lado del apellido iban dos letras, C.C.
 
-Ella había fotografiado antes de tocarlo el lacre de la caja de plomo del lote, la H-41, la que el técnico se había llevado del depósito sin abrir. Ahí estaban el mismo apellido y las dos letras, con el mismo trazo en la segunda C, que no cerraba.
+Diez días antes ella había fotografiado el lacre de H-41, la caja de plomo que el técnico se llevó del depósito sin abrir. Ahí estaban el mismo apellido y las mismas dos letras, con la segunda C que no cerraba.
 
 —Zubiría —dijo.
 
@@ -54,7 +54,7 @@ Sacó del cajón de los cubiertos el termómetro de pinche, el de la carne. Quer
 
 —¡Eh! Los guantes —dijo Lucía, y le fue a la muñeca con la misma mano del termómetro.
 
-Los dedos todavía le contestaban tarde. El mango se le resbaló en el nitrilo, pegó en el borde de la mesa y siguió hacia el piso. Él estiró detrás la mano izquierda, la de la astilla.
+Los dedos todavía le contestaban tarde. El mango se le resbaló en el nitrilo, pegó en el borde de la mesa y siguió hacia el piso. Él estiró la izquierda detrás, la de la astilla.
 
 El termómetro se quedó en el aire, con la punta para abajo y el mango al ras del borde de la mesa.
 
@@ -72,7 +72,7 @@ La palma de él se ladeó entonces hacia la mesa y la astilla resbaló al hule. 
 
 —Estuvo un minuto y seis segundos sin contestarme.
 
-Él se miró la palma, y la astilla, sobre el hule.
+Él se miró la palma vacía y después la astilla, sobre el hule.
 
 —El domingo también, cuando la toqué. En la cocina de mi padre. Miré el reloj de mi madre, la agarré, la miré de cerca y la dejé en el pañuelo. Cuando la solté, el minutero estaba una raya más adelante. A mí me parecieron segundos.
 
@@ -80,7 +80,7 @@ Lucía levantó el termómetro del piso y lo dejó en la mesada. Lo del aire se 
 
 —Nada de manos. Ni la suya ni la mía. ¿Y por qué no me la mandó por correo? Un sobre acolchado y una nota. Es lo que hace la gente con una piedra.
 
-—Porque el domingo a la noche alguien entró a buscarla —dijo él, y anudó el pañuelo con la izquierda—. Un suboficial, guantes de cuero. Me dijo «Disculpe, capitán» y salió por el patio.
+—Porque el domingo a la noche alguien entró a buscarla —dijo él, y la arrimó al pañuelo con una punta de la tela antes de anudarlo—. Un suboficial, guantes de cuero. Me dijo «Disculpe, capitán» y salió por el patio.
 
 Lucía le miró la palma derecha, pelada en el talón de la mano.
 
@@ -118,7 +118,7 @@ Lucía se sacó los guantes y los juntó en una bola.
 
 —¿Qué pasó con el vacío?
 
-—La bomba. La pidieron el miércoles a la mañana, por un ruido en el rodamiento. La mandaron a mantenimiento y vuelve el sábado 2. —Volvió a lo que importaba—. Y la quiero delante de alguien.
+—La bomba. La pidieron el miércoles a la mañana, por un ruido en el rodamiento. La mandaron a mantenimiento y vuelve el sábado 2. Y la quiero delante de alguien.
 
 —¿De quién?
 
@@ -136,7 +136,7 @@ Lucía se sacó los guantes y los juntó en una bola.
 
 * * *
 
-Cinco días después, el martes 28, llegó el informe de Constituyentes sobre el fragmento de S-114 que ella había cortado y cuyo análisis Kreimer había apurado. Lucía lo abrió en su oficina esperando la palabra contaminación. Si el fragmento disuelto daba la proporción natural, tendría que revisar sus tres corridas.
+El martes 28 llegó de Constituyentes el informe sobre S-114-B, el fragmento que Kreimer había hecho apurar. Lucía lo abrió en su oficina esperando la palabra contaminación. Si daba la proporción natural, tendría que revisar sus tres corridas.
 
 > Muestra: S-114-B. Fragmento de roca con inclusión opaca visible. Recibida el 21/4/2026.
 
@@ -148,7 +148,7 @@ Constituyentes había disuelto la muestra sin saber nada de las capas, y le devo
 
 Se rio una vez, sola, con la puerta cerrada. Había mandado un milímetro de piedra a Buenos Aires para que otro le encontrara el error, y le volvía la frase que ella no se había animado a escribir. En la carpeta gris, el sobre de su padre decía «no cierra».
 
-Esa misma tarde empezó el borrador, en la compartida del grupo, donde estaban los datos de las tres corridas. En el resumen puso la cifra, el error y la frase de Constituyentes entre comillas, con el nombre del laboratorio al lado, para que la firmara otro. El miércoles lo pasó a PDF en la computadora de su oficina y, en el visor, le agregó al pie de la figura 3 un recuadro en otra letra: «tres corridas; 15/4, 22.41».
+Esa misma tarde empezó el borrador en la carpeta compartida del grupo, junto a los datos de las tres corridas. En el resumen puso la cifra, el error y la frase de Constituyentes entre comillas, con el nombre del laboratorio al lado, para que la firmara otro. El miércoles lo pasó a PDF en la computadora de su oficina y, en el visor, le agregó al pie de la figura 3 un recuadro en otra letra: «tres corridas; 15/4, 22.41».
 
 Antes que a una revista, se lo mandó a Kreimer. Le mandaba todo desde la tesis de licenciatura, y él se lo devolvía con preguntas en rojo. Apretó enviar con la carpeta gris abierta al lado del teclado.
 
@@ -166,7 +166,7 @@ El teléfono vibró tres veces con números que no tenía agendados. Atendió el
 
 —A ningún lado. Está en la compartida.
 
-Se acordó del PDF de Kreimer y lo descartó en el mismo pensamiento: desde la tesis le confiaba todos sus borradores. La compartida, en cambio, la abría cualquiera del grupo. Cortó y le pidió a Sistemas el registro de accesos de la carpeta.
+Se acordó del PDF de Kreimer y lo descartó en el mismo pensamiento. La compartida, en cambio, la abría cualquiera del grupo. Cortó y le pidió a Sistemas el registro de accesos de la carpeta.
 
 A las once bajaron a la sala del espectrómetro uno de la Gerencia, con una carpeta y un rollo de faja, y el técnico de Protección Radiológica.
 
@@ -258,7 +258,7 @@ En el teléfono, a la mañana, la del portal había sido una mancha con un círc
 
 La figura de la compartida no lo tenía. La del portal no había salido de ahí.
 
-Entonces sacó la hoja y la desdobló. En la fila de Gastón, la columna «Acción» decía «Cerrar». Quizá había abierto el borrador solo para cerrarlo, como cerraba las sesiones que le dejaba el pibe de kelvin. Lo que hubiera visto, en todo caso, era una figura sin recuadro.
+Entonces sacó la hoja y la desdobló. En la fila de Gastón, la columna «Acción» decía «Cerrar». Quizá había abierto el borrador solo para cerrarlo, como cerraba en la computadora del grupo las sesiones que dejaba abiertas el pibe de kelvin. Lo que hubiera visto, en todo caso, era una figura sin recuadro.
 
 Abrió el PDF que le había mandado a Kreimer el miércoles. El recuadro estaba ahí, en el mismo lugar del pie. Ese PDF lo había mandado una vez, a una sola dirección.
 
@@ -294,7 +294,7 @@ Lucía no se sacó la campera. Puso el teléfono en la mesa de la cocina, con la
 
 —La vuelvo a cortar. Delante de quien quieras.
 
-—Lo que te queda para cortar es una lámina guardada en la caja que fajaron esta mañana por pedido mío, de modo que antes de cortarla me lo vas a tener que pedir a mí.
+—Lo que te queda para cortar está en la caja que fajaron esta mañana. Por pedido mío. Antes de cortarla me lo vas a tener que pedir a mí.
 
 La pava empezó a sonar. Kreimer la apagó y sirvió dos tazas. Lucía no tocó la suya.
 
@@ -322,10 +322,12 @@ Kreimer se sentó.
 
 —Gastón no hizo nada.
 
-—Lo sé mejor que vos, porque yo sé lo que hice, y por eso te pido que me dejes arreglarlo a mi manera y a mi tiempo.
+—Lo sé mejor que vos. Yo sé lo que hice. Dejame arreglarlo a mi manera y a mi tiempo.
 
 Lucía agarró el teléfono de la mesa.
 
 —Unas semanas —dijo.
 
-Salió por la puerta de atrás, la de vidrio, la de las plantas que ella le había regado el verano de Trieste. No le preguntó de quién la protegía. La otra pregunta, la de su usuario, la empezó por el desecador: quién había sacado de ahí la lámina para hacerle el cuarto pozo. Después venía la sesión de las 03.12 del 22, abierta con su contraseña mientras ella dormía. Y después, el que le acababa de servir el té. Se las guardó y se subió el cierre de la campera hasta arriba, sobre el bolsillo de adentro, donde llevaba el *pendrive* con esa sesión.
+No le preguntó de quién la protegía. Salió por la puerta de atrás, la de vidrio, la de las plantas que ella le había regado el verano de Trieste, y se subió el cierre de la campera hasta arriba, sobre el bolsillo donde llevaba el *pendrive*.
+
+La otra pregunta, la de su usuario, la empezó por el desecador: quién había sacado de ahí la lámina para hacerle el cuarto pozo. Después venía la sesión de las 03.12 del 22, abierta con su contraseña mientras ella dormía. Y después, el que le acababa de servir el té.
