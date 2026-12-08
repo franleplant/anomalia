@@ -2,7 +2,7 @@
 
 —Del lado bueno, si no le molesta.
 
-Tomás le mostró a Malena el brazo derecho, el del suero, con el moretón violeta alrededor de la cinta, y volvió la cara hacia la izquierda. Estaba en el hospital de Villa La Angostura desde el sábado, a quince kilómetros del Brazo donde había estado su casa, en una habitación de dos camas con la otra vacía. La fiebre que se había traído de la noche de la cueva se le había hecho neumonía. Era jueves 9 de julio, feriado, y por la ventana se veían la calle y dos autos con patente de afuera. Se subió la frazada hasta el pecho y le estiró las arrugas, como si recibiera visita.
+Tomás le mostró a Malena el brazo derecho, el del suero, con el moretón violeta alrededor de la cinta, y volvió la cara hacia la izquierda. Estaba en el hospital de Villa La Angostura desde el sábado, a quince kilómetros del Brazo donde había estado su casa, en una pieza de dos camas con la otra vacía. La fiebre que se había traído de la noche de la cueva se le había hecho neumonía. Se subió la frazada hasta el pecho y le estiró las arrugas, como si recibiera visita.
 
 —Lo estoy grabando, eh —dijo Malena.
 
@@ -92,7 +92,7 @@ Tomás se puso los anteojos. Era una hoja larga escrita a máquina, con apellido
 
 —¿Y las fechas?
 
-Estaban a la derecha, todas de mayo. Tomás bajó por la columna fijándose en los días de los renglones que los tenían. En el medio había un año, el ochenta y cuatro, con la tinta más negra que la de arriba.
+Estaban a la derecha, todas de mayo, algunas con el día. En el medio había un año, el ochenta y cuatro, con la tinta más negra que la de arriba.
 
 —Ninguna pasa del siete —dijo.
 
@@ -110,7 +110,7 @@ Malena eligió una y la buscó en el calendario del teléfono.
 
 —El primer domingo de mayo —dijo Tomás—. Esos días yo sacaba la loza buena. Venía el visitante.
 
-En otoño el lago bajaba y la piedra de la boca de agua asomaba frente a la ladera. Tomás la había visto muchos mayos. El primer domingo no la había visto nunca, porque ese día estaba en la cocina, de espaldas a la ventana, sirviendo el té.
+En otoño el lago bajaba y asomaba frente a la ladera la piedra de la boca de agua. Tomás la había visto muchos mayos, pero nunca un primer domingo: ese día estaba en la cocina, de espaldas a la ventana, sirviendo el té.
 
 —El visitante se sentaba siempre en la misma silla —le dijo al teléfono—. La que da a la ventana, de frente a la ladera. Yo me sentaba de espaldas. Él miraba para allá toda la tarde, y en la puerta, ya con el sombrero, me preguntaba si me acordaba de algo.
 
@@ -128,7 +128,7 @@ Malena no contestó. Apagó la tableta y la metió en el bolso.
 
 La sopa llegó a las doce y se la llevaron fría. Tomás no durmió la siesta.
 
-En el bote, de vuelta de la cueva, la señora le había dicho que lo había visto. Que el farol le temblaba en la mano, que él tenía dieciséis. Ella no había estado esa noche: lo había visto con la mano en el casco, como si la noche estuviera guardada ahí. Él había seguido remando. Ahora, sin remos, le llegaba la cuenta que no había hecho en el agua. Si ella había podido verlo setenta y tres años después, el muchacho del farol seguía allá abajo, metido en esa cosa gris, y seguía dando el paso para atrás. Tomás se lo imaginaba dándolo otra vez cada vez que alguien apoyaba la mano en el casco, igual, sin poder quedarse. Eso que había en la cueva no lo perdonaba ni lo condenaba: lo repetía. Tomás había tenido todos esos años para hacerse viejo y callarse en el almacén. El muchacho no había tenido ni un día.
+En el bote, de vuelta de la cueva, la señora le había dicho que lo había visto: el farol que le temblaba en la mano, los dieciséis años. Ella no había estado esa noche; lo había visto con la mano en el casco. Él había seguido remando. Ahora, sin remos, le llegaba la cuenta que no había hecho en el agua. Si ella lo había visto casi setenta y cuatro años después, el muchacho del farol seguía allá abajo, adentro de esa cosa gris, y daba el paso para atrás otra vez cada vez que alguien le apoyaba la mano, igual, sin poder quedarse. Eso que había en la cueva no lo perdonaba ni lo condenaba: lo repetía. Tomás había tenido todos esos años para hacerse viejo y callarse en el almacén. El muchacho no había tenido ni un día.
 
 Por el pasillo vinieron unos zapatos de suela, a la hora en que abrían las visitas. Tomás los conocía del ripio de la huella.
 
@@ -192,7 +192,7 @@ El visitante dejó de mirar la calle y lo miró a él. Bajó la voz.
 
 —Usted siempre supo cuándo irse, don Tomás. En el 52 también.
 
-Tomás oyó otra voz debajo de esa, la del de civil en la playa, al alba, con el farol apagado en la mano, hablándole a su padre sin mirarlo a él: «Usted y el chico». El hombre de la silla sabía que esa noche él se había echado atrás. Eso no lo había visto nadie más que los que estaban abajo esa noche.
+Tomás oyó otra voz debajo de esa, la del de civil en la playa, al alba, con el farol apagado en la mano, hablándole a su padre sin mirarlo a él: «Usted y el chico». El hombre de la silla sabía que esa noche él se había echado atrás. Eso no lo había visto nadie más que los que estaban abajo.
 
 —La próxima vez no me voy —dijo Tomás.
 
@@ -200,9 +200,9 @@ El visitante dejó el vaso en la mesa de luz, a medio tomar, al lado del otro. S
 
 * * *
 
-A la noche, con la luz del pasillo prendida, Tomás sacó de abajo de la almohada el reloj de bolsillo de su padre, el de tapa de níquel con el tiento por cadena. Era lo único que se había salvado del fuego, porque lo llevaba encima la noche de la cueva. El miércoles 1, frente a la ceniza de la casa, lo había puesto a la hora del reloj del marino. Desde la cabaña no lo había abierto. En el Brazo a veces le parecía atrasado. Abrió la tapa y levantó la vista al de la pared, el de arriba de la puerta, para ver cuánto tenía que corregirlo.
+A la noche, con la luz del pasillo prendida, Tomás sacó de abajo de la almohada el reloj de bolsillo de su padre, el de tapa de níquel con el tiento por cadena. Lo había llevado encima la noche de la cueva, y era lo único que se había salvado del fuego. El miércoles 1, frente a la ceniza, lo había puesto en la hora del reloj del marino. Desde que salió de la cabaña no lo había abierto. En el Brazo a veces le parecía atrasado. Abrió la tapa y levantó la vista al reloj de arriba de la puerta, para ver cuánto tenía que corregirlo.
 
-No hizo falta. El de su padre y el de la pared iban juntos, minuto por minuto.
+No hizo falta. Iban juntos, minuto por minuto.
 
 Se quedó mirándolo hasta que entró la enfermera de la noche a cambiarle la bolsa del suero. Pasó la noche despierto.
 
@@ -240,7 +240,7 @@ Del lado de Malena se cerró una puerta.
 
 —Guárdelo, entonces. Y tráigame a los dos, si puede. A la señora y al marino. Antes de que el marino se vaya.
 
-La señora era la de la carta, la que había cruzado el Brazo con él en el bote y había entrado a la cueva. El marino había estado en la ceniza de su casa y en la cabaña. Los dos se habían metido en eso por él, y todavía no les había contado que había rechazado la casa.
+Los dos se habían metido en eso por él, y todavía no les había contado que había rechazado la casa.
 
 —Pedro vuela hoy a la tarde, desde Bariloche.
 
@@ -248,7 +248,7 @@ La señora era la de la carta, la que había cruzado el Brazo con él en el bote
 
 A media mañana el médico le anunció el alta para el lunes. Tomás se quedaría con el vecino del bote. Tomás le preguntó si la gata podía dormir en la cama. El médico dijo que eso no era cosa del hospital.
 
-Llegaron pasado el mediodía, en el auto de la señora, cien kilómetros desde Bariloche. Por cómo entraron, juntos y sin cederse el paso, a Tomás le pareció que venían sin hablarse. El marino traía un bolso de viaje colgado del hombro. Malena estaba desde temprano en la silla de la ventana, pasando en limpio en la computadora lo de la mañana, y el marino se quedó un instante mirándola trabajar desde la puerta. Ninguno se sentó. La señora quedó del lado del suero; el marino, del lado de la cama vacía.
+Llegaron pasado el mediodía, en el auto de la señora, cien kilómetros desde Bariloche. Por cómo entraron, juntos y sin cederse el paso, a Tomás le pareció que venían sin hablarse. El marino traía un bolso de viaje colgado del hombro. Malena había vuelto después del desayuno y estaba en la silla de la ventana, pasando en limpio en la computadora lo de la mañana, y el marino se quedó un instante mirándola trabajar desde la puerta. Ninguno se sentó. La señora quedó del lado del suero; el marino, del lado de la cama vacía.
 
 —Le dije que no —dijo Tomás, al techo.
 
@@ -264,9 +264,9 @@ La señora puso un papel fino al lado de la computadora. Era una copia carbónic
 
 Malena los fotografió juntos. Después la señora le alcanzó una hoja escrita a máquina, y Malena la fotografió sola.
 
-—La carbónica es un aviso de 1945 firmado MARINO, y abajo alguien anotó que se entregó en mano. El recibo es el de San Antonio Este, el que firmó de testigo Javier Freire. La nota al pie de la carbónica es de la misma letra que el recibo, la de Zubiría —dijo Malena—. Y en esta foja el navegante del submarino, Dalldorf, declara que bajaron carga de noche en la costa, antes de entrar a puerto. Eso prueba quién era MARINO y lo del submarino. Lo de su padre, todavía no.
+—La misma letra, la de Zubiría —dijo Malena—. Con esto sale quién era MARINO, y la carga que bajó el submarino en la costa. Lo de su padre, todavía no.
 
-—El casco está en la cámara, sobre un banco de roca, al pie de la ladera, a la altura del lago —dijo el marino, a Malena, pero lo decía para la cama—. Los de la obra lo van a querer bajar hasta la orilla para sacarlo en barcaza. Si se les resbala a lo hondo, alguien va a tener que meterse en el agua y apoyarle la mano para que se quede quieto.
+—El casco está en la cámara, sobre un banco de roca, al pie de la ladera, a la altura del lago —dijo el marino. Se lo decía a Malena, pero miraba a la señora—. Los de la obra lo van a querer bajar hasta la orilla para sacarlo en barcaza. Si se les resbala a lo hondo, alguien va a tener que meterse en el agua y apoyarle la mano para que se quede quieto.
 
 La señora no lo miró.
 
@@ -288,6 +288,6 @@ En la radio de la enfermería, un locutor de efemérides dijo que un día como h
 
 —Don Tomás —dijo—. Lo de su casa. La señora me mandó fotos de la carta que usted le escribió. En el sobre estaba su dirección. Yo tenía las fotos en el teléfono cuando fui al Brazo, en junio, y por el teléfono supieron que usted le había escrito, y dónde…
 
-En la posdata de esa carta, Tomás le había escrito a la señora que en su casa se le atrasaban los relojes. Sacó de abajo de la almohada el reloj de su padre, lo abrió y lo levantó hacia el de arriba de la puerta, para que el marino viera que marcaban la misma hora.
+En la posdata de esa carta, Tomás había escrito que en su casa se le atrasaban los relojes. Sacó de abajo de la almohada el reloj de su padre, lo abrió y lo levantó hacia el de arriba de la puerta, para que el marino viera que marcaban la misma hora.
 
 —Acá no atrasa —dijo.
