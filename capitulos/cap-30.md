@@ -34,7 +34,7 @@ Pedro le sacó el teléfono de la mano a Lucía y apretó el altavoz. Era casi l
 
 Pedro fue a buscar los zapatos.
 
-Salió con la primera luz. En Muelle de Piedra, antes de Villa La Angostura, la fila empezaba antes de la curva: micros y autos de Córdoba detenidos en la banquina, con velas apagadas pegadas por dentro de los parabrisas. Sobre el capó de una camioneta de Gendarmería, al lado de la garita, había tres bultos largos envueltos en una frazada. Cuando le tocó, Pedro bajó el vidrio.
+Salió con la primera luz. En Muelle de Piedra, camino a Villa La Angostura, la fila arrancaba antes de la curva: micros y autos de Córdoba detenidos en la banquina, con velas apagadas pegadas por dentro de los parabrisas. Sobre el capó de una camioneta de Gendarmería, al lado de la garita, había tres bultos largos envueltos en una frazada. Cuando le tocó, Pedro bajó el vidrio.
 
 —¿Qué pasa con la columna? —preguntó, sin el buen día.
 
@@ -56,13 +56,13 @@ Cruzó el pueblo, lleno de autos con esquíes en el techo, y tomó la 231. La hu
 
 —La playa es de Prefectura, señor. Yo tengo el portón.
 
-La playa quedaba abajo, al pie de la ladera, y desde el portón la tapaban los coihues. Para verla hacía falta la otra orilla. Pedro siguió por la ruta hasta lo del vecino, del lado de Tomás, enfrente de la ladera: la casa desde donde Tomás había llamado. Tenía la cocina hacia el Brazo. Tomás estaba en una silla junto a la ventana, con la Chola en la falda. Había adelgazado desde el hospital; el saco le sobraba en los hombros, y del bolsillo de arriba le salía el tiento del reloj de su padre. En la pared, junto a la puerta, había un teléfono negro de disco, con el cable enroscado hasta el piso.
+La playa quedaba abajo, al pie de la ladera, y desde el portón la tapaban los coihues. Para verla hacía falta la otra orilla. Pedro siguió por la ruta hasta la otra orilla, a lo del vecino, la casa desde donde había llamado Tomás, con la cocina de cara a la ladera. Tomás estaba en una silla junto a la ventana, con la Chola en la falda. Había adelgazado desde el hospital; el saco le sobraba en los hombros, y del bolsillo de arriba le salía el tiento del reloj de su padre. En la pared, junto a la puerta, había un teléfono negro de disco, con el cable enroscado hasta el piso.
 
 —¿Y la señora? —preguntó Tomás.
 
 —Se quedó con la cuenta.
 
-—Hoy va a estar limpio, como anoche —dijo Tomás—. Las otras noches, con las nubes, esa gente trabajaba tranquila.
+—Esta noche va a estar limpio, como anoche —dijo Tomás—. Las otras noches tenían las nubes a favor.
 
 A la luz, la ladera era un claro entre coihues y nada más: la boca no se veía desde la ventana. Había que esperar las lámparas.
 
@@ -80,10 +80,6 @@ Pedro tuvo la lámpara quieta en el cuadro hasta que otra se le acercó y las do
 
 La secretaria tomó nota. Gendarmería no tenía a quién mandar de noche: el refuerzo estaba en Muelle de Piedra, con la columna. Los del portón iban a subir con luz.
 
-—Si quiere volver a Bariloche, mañana temprano bajo al pueblo —le dijo el vecino.
-
-—Me quedo.
-
 El frío entraba por la junta del vidrio como por una escotilla mal trincada. Pedro se echó encima una frazada del vecino. Tomás arrimó su silla a la de él.
 
 —¿Usted hacía guardias así, en la Armada?
@@ -98,9 +94,9 @@ El frío entraba por la junta del vidrio como por una escotilla mal trincada. Pe
 
 Las lámparas se apagaron poco antes del alba. Los gendarmes subieron el domingo a media mañana: la camioneta dejó el portón, tomó la huella y apareció arriba, chica, en el claro del lote. Dos hombres de verde caminaron hasta donde la noche anterior salían las lámparas, y volvieron. La camioneta bajó antes de que el vecino terminara la segunda pava.
 
-A la tarde salieron en el bote del vecino. Pedro quería ver de cerca dónde podía apoyar una rampa al pie de la ladera. Remaba él, y Tomás iba a popa con la caña del timón. Pasada la punta se abría una caleta del mismo lado que la ladera, con dos lanchas grandes, blancas, una botada con la proa a la playa.
+A la tarde salieron en el bote del vecino. Pedro quería ver de cerca dónde podía apoyar una rampa al pie de la ladera. Remaba él, y Tomás iba a popa con la caña del timón. Pasada la punta se abría una caleta del mismo lado que la ladera, con dos lanchas grandes, blancas, una varada de proa.
 
-Pedro levantó los remos y los prismáticos. En la lancha más cercana, un hombre alto de pelo muy corto miraba la ladera con binoculares, y masticaba. Pedro le conocía esa mandíbula de la barranca de la costa atlántica, la tarde que el mismo hombre estiró el brazo hacia la consola de su auto. Era la gente de Wade. El americano bajó los binoculares, encontró el bote, levantó la mano abierta y volvió a la ladera.
+Pedro levantó los remos y los prismáticos. En la lancha más cercana, un hombre alto de pelo muy corto miraba la ladera con binoculares, y masticaba. Pedro conocía esa mandíbula: la había tenido a un brazo en la barranca, colgada del marco de su auto. Era la gente de Wade. El americano bajó los binoculares, encontró el bote, levantó la mano abierta y volvió a la ladera.
 
 La otra lancha llevaba una sonda colgada de la borda. Bordeaba la playa de la galería a un largo de bote de las piedras; al final viraba y volvía por una línea paralela. Más afuera, sobre la fosa, estaban las boyas naranjas de la Custodia. La lancha de la sonda no se les acercaba. El americano medía la orilla. Pedro puso la línea de la lancha contra la de las boyas y se quedó con la pregunta.
 
@@ -148,7 +144,7 @@ Arriba estaba la boca. De ahí a las piedras bajaba derecho entre los coihues un
 
 La raíz blanca estaba en su lugar, y enseguida tenía la mano de Tomás cerrada en el brazo. Un instante antes esa mano estaba en la caña, a un largo de bote. Entre las dos cosas no hubo nada: ni oscuro ni sueño. La raíz, y la mano ya puesta, apretando con la fuerza de quien lleva mucho apretando. El agua había dejado de estar fría. Las piernas estaban, pero no le contestaban. Arriba, la lámpara quieta se había ido de la boca, y otra bajaba entre los troncos.
 
-Tomás había arrimado el bote y se inclinaba desde la borda. En la otra mano tenía el reloj abierto, y la aguja grande ya no estaba sobre la corona: había bajado un buen trecho mientras él miraba una raíz con el casco encima, en la cabeza. Lucía había perdido sus doce minutos a un palmo del casco, pensando el pedido. Él estaba abajo, en el agua, con el casco arriba, adentro de la tierra, y le había bastado pensarlo entero. Mientras tanto el lago le había tomado las piernas.
+Tomás había arrimado el bote y se inclinaba desde la borda. En la otra mano tenía el reloj abierto, y la aguja grande ya no estaba sobre la corona: había bajado un buen trecho mientras él miraba una raíz con el casco encima, en la cabeza. Lucía había perdido doce minutos a un palmo del casco, pensando qué pedirle. A él, con el casco adentro de la tierra, le había bastado pensarlo entero.
 
 —No lo mire así, caballero.
 
@@ -218,7 +214,7 @@ Fue a pie por la costa. Sobre lo que había sido la casa de Tomás había nieve 
 
 La lancha llegó con la última luz, desde el lado de la ladera. Era gris, sin nombre en el casco, y arrimó de costado en una sola maniobra. Olaciregui venía sentado a popa, con un sobretodo oscuro. El que iba al timón tenía el pelo gris al ras y guantes de cuero, y no miraba a Pedro: miraba la ladera.
 
-Pedro le miró los guantes, nuevos, con las costuras sanas. El que Lucía había levantado del asfalto del estacionamiento tenía una costura abierta en un dedo. La cara la había visto en la escalera de la casa del Puerto, la noche que ese hombre entró con llave. No dijo nada.
+Pedro le miró los guantes, nuevos. Uno del par viejo lo tenía Lucía, levantado del asfalto del supermercado. La cara la conocía de la escalera de la casa del Puerto, la noche que ese hombre entró con llave. No dijo nada.
 
 Olaciregui bajó al muelle con las manos vacías y pisó solo donde las tablas estaban sanas. Pedro ya había sacado la derecha del bolsillo. Olaciregui no le tendió la mano, ni se la cubrió con las dos como en el velorio de Silvia, y Pedro la volvió a guardar. Olaciregui miró lo que quedaba de la casa.
 
@@ -234,7 +230,7 @@ Olaciregui siguió con la voz del Centro Naval, la de pedir el té.
 
 —Llamaste a tu jueza. Llamala de nuevo. Prefectura le pidió buzos a la Armada para el jueves.
 
-Pedro lo había oído en la sala del juzgado, en boca de la secretaria, y no lo había unido a nada. Los buzos eran de la Armada, y la Armada le contaba a Olaciregui lo que pasaba en el juzgado.
+Pedro lo había oído en el juzgado y no lo había unido a nada: los buzos de la jueza eran de la Armada.
 
 —Y anoche te vieron en el agua con don Tomás, al pie de la ladera. La cifra del iridio de tu física anduvo por veinte portales. El doctorcito firma.
 
@@ -248,7 +244,7 @@ Pedro tardó en entender que hablaba de Kreimer. Dejó pasar la firma sin pregun
 
 —Y lo eran. Yo les limpiaba el marco. *Since no one has asked*: lo leí esta mañana, en la nota de mi ahijada. Sigue sin preguntar nadie por la carga. —Se cerró el sobretodo—. La cuota de mayo de tu viejo la pagué yo, y la de junio te la dejé a vos.
 
-En abril, en el té del Centro Naval, Olaciregui le había ofrecido hacerse cargo de Los Tilos, lo atrasado y lo que viniera. Esa tarde, en la mesa, Pedro había dejado una cuenta por la mitad. La cuota de mayo, según la administradora de Los Tilos, la había traído un señor muy amable, el mismo que en abril se llevó la copia de las llaves de la casa del Puerto la víspera de la escalera. La cuenta la terminó en el muelle.
+En abril, en el té del Centro Naval, Olaciregui le había ofrecido pagar Los Tilos, y Pedro lo había sumado a los que sabían que la casa del Puerto se vaciaba. En junio, la administradora de Los Tilos le había contado que la cuota de mayo la trajo un señor muy amable, el mismo que en abril retiró la llave de Javier, la víspera de la escalera. El señor muy amable acababa de decir que pagó mayo: la copia la había retirado Olaciregui, y se la había pasado al que estaba al timón.
 
 Olaciregui bajó el volumen. Pedro tuvo que acercarse, y lo primero que oyó fue el agua contra los pilotes quemados.
 
