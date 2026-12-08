@@ -8,9 +8,9 @@ Pedro tenía la mano levantada para golpear otra vez. Era el lunes 8 de junio, a
 
 El auto alquilado estaba donde lo había dejado, al pie de la loma, pasando el guardaganado, con la trompa hacia la ventana de la cocina. Al bajar desde la ruta, la curva entre los ñires le había resultado conocida, y había frenado ahí sin pensarlo, como se frena en el lugar de siempre. Ahora sabía por qué. En mayo de 1996, de uniforme, había dejado en ese mismo lugar un auto de la flota con el motor en marcha, mientras Olaciregui, que entonces era su jefe, tomaba el té adentro. La orden había sido esperar. De la casa no se acordaba. Se acordaba del vidrio de esa ventana y de un viejo que se asomaba cada tanto y lo encontraba mirándolo.
 
-Había venido por Lucía. A ella le había llegado la carta el viernes, al Centro Atómico, y le había mandado una foto: un tal Tomás Yáñez le escribía que sabía dónde estaba lo que ella buscaba, y le pedía que fuera sola. Por teléfono, Lucía le había dicho que era otro loco. Pero el sobre no tenía estampilla. Alguien lo había llevado en mano. Quien se toma ese trabajo para ofrecerle a una mujer lo que busca desde abril sabe que ella va a ir, tarde o temprano. Pedro quería ver antes quién la llamaba.
+Había venido por Lucía. El viernes ella le había mandado la foto de la carta y le había dicho que era otro loco. Pero alguien se había tomado el trabajo de llevar ese sobre en mano, y quien le ofrece a una mujer lo que busca desde abril sabe que ella va a ir, tarde o temprano. Pedro quería ver antes quién la llamaba.
 
-Para eso había faltado a Los Tilos. La noche anterior, desde un hotel de El Cruce con la mitad de las persianas bajas hasta julio, había llamado a Rosa, la enfermera de su padre.
+Para eso había faltado a Los Tilos. La noche anterior, desde un hotel de El Cruce con la mitad de las persianas bajas hasta julio, había llamado a Rosa.
 
 —Este domingo no fui, Rosa.
 
@@ -18,7 +18,7 @@ Para eso había faltado a Los Tilos. La noche anterior, desde un hotel de El Cru
 
 El cabo de guardia era él.
 
-Podía volver a la ruta. Lo del recibo no se lo había contado a nadie más que a Lucía, y el viejo de la puerta lo había visto una vez, al volante del auto de otro. Pedro golpeó con la palma abierta.
+Podía volver a la ruta. Para el viejo de la puerta él era eso, el del volante del auto de otro. Lo único que tenía para ofrecerle era el recibo, que fuera de la familia solo le había mostrado a Lucía. Golpeó con la palma abierta.
 
 —Señor Yáñez. Me llamo Pedro Freire. Mi padre, Javier Freire, era marinero en el 45. Un oficial de apellido Zubiría le hizo firmar un recibo como testigo.
 
@@ -142,7 +142,7 @@ Pedro secó el plato con la servilleta. No preguntó a quién.
 
 —El que quedó vivo era el joven. Me habló en alemán, desde el suelo —dijo Tomás—. Me miraba a mí, que tenía la luz. Yo no sé alemán, pero pedía ayuda, y eso se entiende en cualquier idioma. ¿Su padre qué vio?
 
-Pedro se acordó de la mano de su padre abierta sobre el pañuelo que tapaba la astilla, aquella tarde de abril en Los Tilos, y de lo que le había oído decir entonces, en alemán, por primera vez.
+Pedro se acordó de la mano de su padre abierta sobre el pañuelo que tapaba la astilla, en abril, y de las dos palabras en alemán que le había oído esa tarde.
 
 —No sé —dijo—. Ochenta años callado. Ahora le dice a Rosa, la enfermera: «Usted estaba de guardia».
 
@@ -240,7 +240,7 @@ Cortó sin despedirse. Abrió la conversación con Lucía y escribió.
 
 Borró la última línea, entera.
 
-Releyó lo que quedaba. La cita del viejo le devolvió lo que el viejo le había dicho en la puerta, «A usted lo conocen». Si en El Cruce sabían adónde había ido sin que él lo dijera, el que lo había nombrado en mayo podía saber más. Ese teléfono lo podía estar leyendo cualquiera. El nombre de Tomás se lo había dicho a Malena en voz alta por ese mismo aparato, hacía un minuto, y eso ya no tenía arreglo. Lo que el viejo había contado y la cita, todavía podía guardarlos para decírselos a Lucía en persona. Borró el resto.
+Releyó lo que quedaba. «A usted lo conocen», le había dicho el viejo en la puerta. Si en El Cruce sabían adónde había ido sin que él lo dijera, el que lo había nombrado en mayo podía saber más. Ese teléfono lo podía estar leyendo cualquiera. El nombre de Tomás se lo había dicho a Malena en voz alta por ese mismo aparato, hacía un minuto, y eso ya no tenía arreglo. Lo que había contado el viejo, y su pedido, podía guardarlos para decírselos a Lucía en persona. Borró el resto.
 
 Antes de escribir lo otro miró por el espejo. La ruta estaba vacía hasta la curva de atrás, negra de agua.
 
@@ -248,7 +248,7 @@ Antes de escribir lo otro miró por el espejo. La ruta estaba vacía hasta la cu
 
 > Después le cuento.
 
-Lo mandó. Bajó por la huella hasta un ensanche, a un kilómetro de la casa del viejo, del lado de la ruta, dejó el auto y siguió a pie por una senda de pescadores hasta una playa de canto rodado. Desde esa playa tenía de frente, del otro lado del Brazo, la parte baja de la ladera que Tomás había mirado con la taza en el aire, lo único que el viejo le había señalado sin querer, sin volver a pasar por la casa de Tomás. En la punta, un hombre con una caña miraba su boya.
+Lo mandó. Bajó por la huella hasta un ensanche, a un kilómetro de la casa del viejo, dejó el auto y siguió a pie por una senda de pescadores hasta una playa de canto rodado. Desde ahí tenía de frente, del otro lado del Brazo, la parte baja de la ladera que Tomás había mirado con la taza en el aire: lo único que el viejo le había señalado, y sin querer. En la punta, un hombre con una caña miraba su boya.
 
 Enfrente, casi contra la piedra, había una lancha. Pedro la buscó con los prismáticos chicos que llevaba en el bolso. Era una lancha de trabajo, sin nombre en el casco y sin bandera.
 
