@@ -4,7 +4,7 @@
 
 > 3/5, 23.50 a 4/5, 02.37: ausencia, 2 h 47 min (cronómetro).
 
-Debajo del encabezado no quedaba nada que sirviera. Lucía lo había escrito en la sala del Centro, apenas volvió, y lo que puso después, hasta que amaneció, lo tachó el lunes a media mañana en la mesa de la cocina de Melipal: eran adjetivos. Pedro la había dejado en la puerta a las nueve y se había llevado las llaves del auto de ella, que quedó en el estacionamiento del Centro. Lucía seguía sin dormir. Quería la hoja como cualquier otra, un renglón por cosa vista y al lado su medida, y para poner la primera medida tuvo que volver a la sala, de memoria.
+Debajo del encabezado no quedaba nada que sirviera. El resto lo había escrito en la sala del Centro, hasta que amaneció, y el lunes a media mañana, en la cocina de Melipal, lo tachó entero: eran adjetivos. Seguía sin dormir. Quería la hoja como cualquier otra, un renglón por cosa vista y al lado su medida, y para poner la primera medida tuvo que volver a la sala, de memoria.
 
 Había apoyado la palma desnuda sobre la astilla para conocerla al tacto. Era una pizarra húmeda que no mojaba, más caliente que el metal de la mesa, y la mesa temblaba con la bomba de vacío. Quiso que dejara de temblar, para leer la pantalla. La mesa se calló, y la lapicera quedó quieta sobre la hoja, con la punta en la última letra. Entonces quiso saber qué era eso que la callaba, y levantó la mano. El zumbido de la bomba se apagó antes que la luz de la pantalla, y la luz se fue sin apagarse, hasta no estar en ningún lado.
 
@@ -18,9 +18,9 @@ Entonces la altura se le va. Está más abajo, y el frío es otro: es agua. Una 
 
 Por debajo de todo hay otra cosa, que no es una imagen. Un instante, en la palma derecha, Lucía siente la mesa de la sala y su propia mano, fría, mientras las del muchacho siguen alrededor del fósforo. Algo la recorre a ella como ella recorre una corrida, de arriba abajo, sin saltearse un renglón: el tajo en la faja, el 0,731 repetido en la pantalla, el minuto y seis segundos que Pedro tardó en contestarle en su cocina, la letra de su padre con una hora al principio de cada línea. Quiere cerrar algo, una tapa, un cuaderno, y las manos que tiene están alrededor de un fósforo.
 
-Lo primero que volvió fue su mano, chica y helada, sobre la mesa de metal. Tenía una campera que no era suya sobre los hombros, y la lapicera seguía en la misma letra. Pedro estaba contra la pared, al lado de la puerta, sin decir nada. Pedro le alcanzó el cronómetro. Lucía leyó cuánto marcaba y miró la hora en la pantalla.
+Lo primero que volvió fue su mano, chica y helada, sobre la mesa de metal. Tenía sobre los hombros una campera que no era suya, y la lapicera seguía en la misma letra. Pedro, contra la pared, le alcanzó el cronómetro.
 
-Ahora, en la cocina, sumó con margen lo que había tardado en verse cada cosa, del péndulo al fósforo, y no le dio ni una hora. El cronómetro había dicho casi tres. Escribió los renglones de corrido, sin levantar la lapicera.
+Ahora, en la cocina, sumó con margen lo que había tardado en verse cada cosa, del péndulo al fósforo, y no le dio ni una hora. El cronómetro había dicho casi tres. Escribió los renglones de corrido, sin levantar la lapicera, y la columna de las unidades le quedó en blanco de arriba abajo.
 
 > Péndulo de bronce detenido en la mitad del arco, inclinado. No lo sostiene nadie. Cuarto frío: el aliento hace vapor.
 
@@ -35,8 +35,6 @@ Ahora, en la cocina, sumó con margen lo que había tardado en verse cada cosa, 
 > Fósforo prendido en una mano hecha cueva. Afuera de la mano, viento.
 
 > Me estaban leyendo.
-
-La columna de las unidades quedó en blanco de arriba abajo.
 
 Al mediodía la llamó el de la gerencia, el de la faja.
 
@@ -80,7 +78,7 @@ Era un video vertical. Un hombre de túnica clara, detrás de un mantel de croch
 
 —La piedra de Huemul —decía—. Lo que trajeron los submarinos y el Gobierno escondió en una isla. La nave. Setenta años nos dijeron que estábamos locos, hermanos. Y ahora la ciencia por fin nos da la razón.
 
-La ciencia era una figura de su borrador. El jueves anterior un portal la había puesto debajo del titular de la caja de Hitler, y ahora él la invocaba como aval. El hombre apoyó dos dedos en la piedra. Los levantó, y ahí terminaba el video.
+La ciencia era la figura 3 de su borrador, la que el jueves un portal había puesto bajo «¿La caja de Hitler en el Nahuel Huapi?». Ahora era un aval. El hombre apoyó dos dedos en la piedra. Los levantó, y ahí terminaba el video.
 
 —Otra —dijo Lucía.
 
@@ -97,6 +95,8 @@ Facundo le cargó la cuchara y le acercó el teléfono.
 Lucía se rio con la boca llena, y Facundo también. Cuando ella terminó de comer, Facundo ya estaba en la puerta, con el táper vacío.
 
 —A Gastón no lo dejan entrar a la sala del lote. El domingo armó la estación magnética en el galpón de casa. La armó y la desarmó dos veces.
+
+* * *
 
 El miércoles a la tarde Pedro le trajo el auto desde el Centro, dejó las llaves en la mesada y no se quiso sentar.
 
@@ -142,11 +142,13 @@ El jueves, mientras armaba el bolso, le escribió Kreimer, a quien ella no le ha
 
 > todo bien con la revisión. quedate tranquila. O.
 
+No le contestó.
+
 * * *
 
 El viernes nevó por primera vez en el año. Fueron en el auto de Pedro; el de ella quedó en la entrada de la casa, a la vista de la calle. Frente al Centro, del otro lado de la Bustillo, había una pick-up gris plomo estacionada de culata, grande y nueva, con el motor en marcha. El del volante tenía el pelo corto y mascaba algo. Pedro no aflojó el pie, y Lucía le vio los ojos ir al espejo hasta la curva. Cuando doblaron, la pick-up seguía ahí. Ninguno de los dos habló hasta el desvío.
 
-La cabaña era de troncos, con una estufa a leña, una mesa larga y dos puertas, una al camino y otra al lago. Una mujer de botas de goma les dio la llave. Pedro abrió las dos, miró afuera y las cerró antes de prender la estufa. Lucía armó en una hoja suelta la planilla del ensayo: qué le pedía a la astilla, cuánto se quedaba quieto lo pedido y cuánto tardaba ella en volver desde que soltaba. Abajo dejó un renglón que decía «Testigo:», en blanco. Pedro se acercó con las manos negras de hollín y la leyó de pie.
+Una mujer de botas de goma les dio la llave de una cabaña de troncos, con estufa a leña, una mesa larga y dos puertas, una al camino y otra al lago. Pedro abrió las dos, miró afuera y las cerró antes de prender la estufa. Lucía armó en una hoja suelta la planilla del ensayo: qué le pedía a la astilla, cuánto se quedaba quieto lo pedido y cuánto tardaba ella en volver desde que soltaba. Abajo dejó un renglón que decía «Testigo:», en blanco. Pedro se acercó con las manos negras de hollín y la leyó de pie.
 
 —¿Por qué un péndulo?
 
@@ -168,7 +170,7 @@ Pedro siguió con la hoja en la mano, sin devolvérsela.
 
 —Eso puede hacerlo.
 
-El sábado temprano, Pedro colgó de la viga, con el nailon, uno de los plomos, que Lucía había pesado en la balanza de la cocina. Ella volvió a darle el cronómetro de su padre y soltó el plomo. Fue y vino, cada viaje más corto, sin clavarse en ningún punto, y a los cuatro minutos colgaba derecho. Pedro lo cronometró. Lucía anotó en el primer renglón: «Sin astilla, cuatro minutos».
+El sábado temprano, Pedro colgó de la viga uno de los plomos, que Lucía había pesado en la balanza de la cocina. Ella volvió a darle el cronómetro de su padre y soltó el plomo. Fue y vino, cada viaje más corto, sin clavarse en ningún punto, y a los cuatro minutos colgaba derecho. Lucía anotó en el primer renglón: «Sin astilla, cuatro minutos».
 
 —Si no vuelve, ¿qué hago? —preguntó Pedro, y le devolvió el cronómetro.
 
