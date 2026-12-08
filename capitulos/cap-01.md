@@ -2,9 +2,9 @@
 
 Con los guantes de látex ya puestos, Lucía fotografió el sello antes de tocarlo, y recién entonces lo leyó: «S.I.N. C.C. A. Zubiría. NO ABRIR. MATERIAL ACTIVO».
 
-La caja era de plomo, del tamaño de una de zapatos, con un trébol pintado a mano en la tapa. Era la primera de la fila y la única de plomo. En el remito figuraba como H-41, en un renglón agregado a mano al pie de la última hoja, con el peso y nada más.
+La caja era de plomo, del tamaño de una de zapatos, con un trébol pintado a mano en la tapa. Era la primera de la fila y la única de plomo. En el remito figuraba como H-41, en un renglón agregado con birome al pie de la última hoja, con el peso y nada más.
 
-Detrás estaba el lote Huemul, apilado contra las paredes del pabellón viejo del Centro Atómico Bariloche. Según el remito, había entrado en 1953 a un depósito de la Comisión en Buenos Aires, y el jueves anterior había vuelto a Bariloche en un camión, para que alguien lo catalogara antes de tirarlo. El remito decía «unas trescientas cajas» y tenía trescientos renglones a máquina. Lucía las había contado a primera hora del lunes 13 de abril de 2026, pasillo por pasillo, con el frío del piso de cemento subiéndole por las zapatillas: trescientas cuatro. Las cuatro de más ya estaban en la planilla. Eran la de plomo, que alguien había agregado al remito con birome, y tres de cartón contra la pared del fondo, más nuevas que el resto, que no figuraban en el remito.
+Detrás estaba el lote Huemul, apilado contra las paredes del pabellón viejo del Centro Atómico Bariloche. Según el remito, la partida que documentaba había entrado en 1953 a un depósito de la Comisión en Buenos Aires, y el jueves anterior un camión la había traído de vuelta para que alguien la catalogara antes de tirarla. El remito decía «unas trescientas cajas». Lucía las había contado a primera hora de ese lunes, 13 de abril de 2026, pasillo por pasillo, con el frío del cemento subiéndole por las zapatillas: trescientas cuatro. Las cuatro de más ya estaban en la planilla. Eran la de plomo y tres de cartón contra la pared del fondo, más nuevas que el resto, que no figuraban en el remito.
 
 Osvaldo Kreimer entró sin golpear, con un paquete de la panadería abierto en la mano. Había dirigido sus dos tesis y todavía firmaba en el Centro como asesor del directorio.
 
@@ -44,7 +44,7 @@ Era lo que ella les decía a los alumnos de primer año cada marzo, cuando algui
 
 —Los papeles, de día, acá. Foto, número, una línea. Las piedras las llevo al TOF-SIMS de noche, una bandeja por noche. El catálogo pide de qué está hecha cada muestra, y eso no lo dice ningún rótulo.
 
-—De noche ese equipo lo usan los estudiantes que no consiguieron turno, querida, y vos dejaste de ser estudiante hace por lo menos veinte años, aunque yo me acuerde de cuando lo eras.
+—De noche ese equipo es de los estudiantes que no consiguieron turno, querida. Vos dejaste de ser estudiante hace veinte años, aunque yo me acuerde.
 
 —De día lo tienen los que tienen proyecto.
 
@@ -58,7 +58,7 @@ Era lo que ella les decía a los alumnos de primer año cada marzo, cuando algui
 
 * * *
 
-Lucía había pedido una persona para abrir una caja. El técnico llegó antes del mediodía con un carrito de ruedas de goma, el dosímetro prendido en la solapa y una carpeta de plástico bajo el brazo. Saludó a Kreimer por el apellido y a ella con la cabeza, y se agachó junto a H-41 antes de que nadie le dijera cuál era.
+Había pedido una persona para abrir la caja. Antes del mediodía llegó un técnico de Radiológica con un carrito de ruedas de goma, el dosímetro prendido en la solapa y una carpeta de plástico bajo el brazo. Saludó a Kreimer por el apellido y a ella con la cabeza, y se agachó junto a H-41 antes de que nadie le dijera cuál era.
 
 —¿Ya sabía cuál? —dijo Lucía.
 
@@ -80,7 +80,7 @@ El técnico abrió la carpeta de plástico.
 
 La orden era de la gerencia, firmada esa mañana, y cabía en una línea: «material de la Armada; no es catálogo; disposición final». Abajo venía el formulario de Protección Radiológica, con casillas para tres firmas.
 
-—Esto se avisa —le dijo Kreimer al técnico, que no había escrito la orden—. Hay una investigadora trabajando acá desde temprano, con un plazo que le puso la misma gerencia que ahora le saca la primera caja, y esto se avisa con un día, por lo menos.
+—Esto se avisa con un día, por lo menos —le dijo Kreimer al técnico, que no había escrito la orden—. La misma gerencia que le puso el plazo le saca ahora la primera caja.
 
 —A mí me avisaron hace una hora, doctor.
 
@@ -106,7 +106,7 @@ Nadie le contestó.
 
 Firmó debajo de Kreimer. El técnico le dio la copia rosa y empujó el carrito hacia la puerta, hacia la llovizna del patio. H-41 se fue con el lacre entero.
 
-Lucía apoyó la copia contra una caja y, en el renglón de quien entregaba, debajo de su nombre, escribió «0,11. Fondo. Frotis limpio». Ahí quedaban dos cosas: quién había asumido la custodia y qué habían medido antes del retiro. Levantó la vista hacia Kreimer.
+Lucía apoyó la copia contra una caja y, en el renglón de quien entregaba, debajo de su nombre, escribió «0,11. Fondo. Frotis limpio». Levantó la vista hacia Kreimer.
 
 —No me mires así. Yo tampoco sabía.
 
@@ -144,7 +144,7 @@ El estudiante se quedó con la mano en el mouse.
 
 —Kelvin —dijo Lucía, sin levantar la vista.
 
-Si el litio venía del pulido, tenía que irse con la superficie. Midió el blanco de la resina, limpió la inclusión con el haz y volvió a medir el blanco y la inclusión limpia. El litio no estaba. Debajo de la contaminación, la piedra tenía iridio, y el blanco no.
+Si el litio venía del pulido, tenía que irse con la superficie. Limpió la inclusión con el haz y volvió a medir. El litio no estaba. Debajo de la contaminación, la piedra tenía iridio, y la resina de al lado no.
 
 Lanzó un perfil en profundidad, que iba a tardar. El haz iba a comerse la inclusión hacia abajo y el equipo a seguir las dos masas del iridio, la 191 y la 193. En una roca, las dos señales tenían que bajar juntas, como dos líneas paralelas. Apoyó la lapicera en el cuaderno abierto para anotar el cráter. La lapicera tembló sobre el papel.
 
@@ -160,7 +160,7 @@ Sumó por separado la señal de cada isótopo a lo largo del perfil y dividió e
 
 En la planilla, la celda de S-114 pedía una línea. Escribió «Material terrestre. Sin interés para el catálogo» y la borró. Puso «En curso» y cerró la sesión. El registro guardó la corrida con su usuario, letchart, y con la hora.
 
-El miércoles quedaban dos culpables posibles, el equipo y el cráter. Si el equipo mentía, un alambre de iridio de los patrones también iba a dar de más: dio 0,592, casi el valor de tabla, sin una sola capa. Si el culpable era el cráter, las capas no tenían por qué volver en otro punto de la misma inclusión: la segunda corrida, del otro lado, dio 0,729, con las mismas capas. La tercera la lanzó esa noche, con la sala vacía, y no miró el perfil mientras bajaba. Sobre la mesa tenía el cronómetro de su padre, que usaba de reloj desde que medía de noche. Cuando la pantalla dejó de moverse, marcaba las diez y cuarenta y uno.
+El miércoles quedaban dos culpables posibles, el equipo y el cráter. Si el equipo mentía, un alambre de iridio de los patrones también iba a dar de más: dio 0,592, casi el valor de tabla, sin una sola capa. Si el culpable era el cráter, las capas no tenían por qué volver en otro punto de la misma inclusión: la segunda corrida, del otro lado, dio 0,729, con las mismas capas. La tercera la lanzó esa noche, con la sala vacía, y no miró el perfil mientras bajaba. Sobre la mesa tenía el cronómetro de su padre, el único reloj que llevaba a la sala. Cuando la pantalla dejó de moverse, marcaba las diez y cuarenta y uno.
 
 La tercera dio lo mismo que la primera. Lo anotó en el margen del cuaderno con la hora: «tres corridas; 15/4, 22.41».
 
