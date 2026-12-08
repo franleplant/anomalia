@@ -1071,3 +1071,4 @@ Una línea por evento. La escribe `herramientas/libro.py bitacora`.
 - 2026-12-08 14:20 · cap-30: cerrado con v48 (3587 palabras)
 - 2026-12-08 14:21 · cap-29: cerrado con v56 (3423 palabras)
 - 2026-12-08 14:22 · cap-31: cerrado con v53 (3448 palabras)
+- 2026-12-08 14:23 · cap-32: cerrado con v34 (3926 palabras)
