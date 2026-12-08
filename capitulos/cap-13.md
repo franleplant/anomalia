@@ -2,7 +2,7 @@
 
 La foto ocupaba la pantalla entera. Una mujer rubia, con guantes de cuero, en un pasillo de azulejos; a su lado, un hombre mayor de anteojos que le mostraba una puerta abierta; atrás, cortado por el borde, uno más joven con un cuaderno de tapa dura apretado contra el pecho, que no miraba a la cámara sino adentro de la puerta. Abajo decía: «Caroline Pfister Wade, presidenta de la fundación que lleva el nombre de su abuelo, recorrió los laboratorios del Centro Atómico Bariloche».
 
-Pedro la vio por encima del hombro de Lucía, con la manguera del surtidor en la mano. Era martes, temprano, en una estación de servicio a la salida de Viedma. Iban a buscar en la costa de San Antonio la playa que Lucía había visto en la sala del Centro: unas manos de muchacho que sostenían una caja contra la ola. Pedro creía que eran las de su padre, que en julio de 1945 había firmado allá un recibo, y Lucía quería medir la astilla en el agua donde había estado. La fundación la había buscado ella: en el allanamiento, le había contado a Pedro, Kreimer la nombró al hablar de los fondos para el Centro. Pasó el pulgar por encima del hombre de anteojos sin detenerse y agrandó al del cuaderno hasta que la cara se le deshizo en cuadros.
+Pedro la vio por encima del hombro de Lucía, con la manguera del surtidor en la mano. Era martes, temprano, en una estación de servicio a la salida de Viedma, a tres horas del puerto donde su padre había firmado el recibo en 1945. En esa costa iban a buscar la playa que Lucía había visto en la sala del Centro. La fundación la había buscado ella: el día del allanamiento, le había contado a Pedro, Kreimer había nombrado los fondos de esa fundación para el Centro. Pasó el pulgar por encima del hombre de anteojos sin detenerse y agrandó al del cuaderno hasta que la cara se le deshizo en cuadros.
 
 —Todos miran a la cámara menos ese —dijo—. ¿Quién es?
 
@@ -36,7 +36,7 @@ Lucía la buscó en el espejo de su lado.
 
 Pedro siguió a la misma velocidad.
 
-A la noche, en un hotel de San Antonio Oeste, abrió sobre la cama la carta náutica del golfo. El recibo de su padre era por el cuaderno de navegación de un submarino alemán, y un submarino que no quiere testigos no se arrima a un muelle. Pedro siguió la costa con el dedo hacia el este y lo paró en una caleta chica: el agua se hacía honda pegada a la orilla, y un médano alto tapaba la playa desde el camino.
+A la noche, en un hotel de San Antonio Oeste, abrió sobre la cama la carta náutica del golfo. Un submarino que no quiere testigos no se arrima a un muelle. Pedro siguió la costa con el dedo hacia el este y lo paró en una caleta chica: el agua se hacía honda pegada a la orilla, y un médano alto tapaba la playa desde el camino.
 
 —Acá.
 
@@ -50,7 +50,7 @@ El miércoles a media mañana el mar ya se iba. La playa de la caleta, del lado 
 
 Lucía colgó el péndulo de la puerta trasera levantada y dejó el teléfono filmando en el techo del auto. Era la prueba de la cocina de Mar del Plata, al lado del agua: un kilo quieto un minuto, y medir cuánto se iba ella.
 
-—Con el campo de acá, la cuenta da veintiuno y medio —dijo—. En Mar del Plata me fui menos de lo que daba la cuenta, y lo que sobraba se lo eché al mar. El campo ya está en la cuenta. Si acá, con el agua a diez pasos, sobra más, es el mar.
+—Con el campo de acá, la cuenta da veintiún minutos y medio —dijo—. En Mar del Plata me fui un minuto y medio menos que la cuenta, y se lo eché al mar. Si acá, con el agua a diez pasos, sobra más, es el mar.
 
 Hizo hamacar el péndulo. Pedro se puso entre ella y el médano. Lucía se sacó el guante, y en la bajada le apoyó la astilla a la pesa con la palma desnuda. La pesa se clavó en el aire. Lucía contó sesenta moviendo los labios, y al sesenta apartó la mano y ya no estaba: tenía los ojos en el agua y no parpadeaba. Pedro frenó el péndulo con el brazo y la sentó en el paragolpes.
 
@@ -58,7 +58,7 @@ Buscó dónde se habría parado su padre, de centinela. Servía cualquier lado. 
 
 Lucía volvió con un parpadeo largo y fue derecho al teléfono.
 
-—Diecinueve minutos y diez segundos, desde que saqué la mano. En Mar del Plata sobraba un minuto y medio; acá, más de dos.
+—Diecinueve minutos y diez segundos, desde que saqué la mano. Sobran más de dos. Es poco, pero es para el lado del mar.
 
 —¿Y adentro?
 
@@ -124,13 +124,13 @@ En la cocina de Mar del Plata, la bolsa de yerba había caído desde donde la ha
 
 La puerta de Pedro daba al talud y se podía abrir. La de Lucía daba al vacío. Para sacarla había que pasarla por encima de él, y ella no podía levantar la mano de la piedra: el que la levantaba se iba ahí mismo, con los ojos abiertos, y el auto con él.
 
-Lucía tenía los dedos blancos sobre la astilla. Pedro apoyó la palma encima, al lado de los dedos de ella, y pidió lo mismo que pedía ella. La piedra se sentía húmeda y no le mojaba la piel; el dedo chico de Lucía, contra el suyo, estaba helado. Pidió como se toma una guardia, sin pensar en otra cosa: el auto quieto. En la mano no pesaba nada. El peso estaba afuera, en la cola colgada, y Pedro lo sabía por el viento del sur, que pegaba en la chapa del lado del borde y no la hacía temblar.
+Lucía tenía los dedos blancos sobre la astilla. En la cocina, un kilo quieto un minuto le había costado diecisiete. Esto era un auto, y ella lo pagaba desde que se había parado. Pedro apoyó la palma encima, al lado de los dedos de ella, y pidió lo mismo que pedía ella. La piedra se sentía húmeda y no le mojaba la piel; el dedo chico de Lucía, contra el suyo, estaba helado. Pidió como se toma una guardia, sin pensar en otra cosa: el auto quieto. En la mano no pesaba nada. El peso estaba afuera, en la cola colgada, y Pedro lo sabía por el viento del sur, que pegaba en la chapa del lado del borde y no la hacía temblar.
 
 —¿Lo está pidiendo? —Lucía no apartó los dedos.
 
 —Sí.
 
-—No suelto. Dejo de pedir. El auto se lo dejo a usted. Sigo con la cabeza en la piedra. Si se mueve, vuelvo.
+—No suelto. Dejo de pedir. Sigo con la cabeza en la piedra, y si el auto se mueve, vuelvo a pedirlo yo.
 
 Se le aflojó la cara, como cuando dejaba de contar. Por debajo cayó una piedra suelta, una sola. El auto no se movió.
 
@@ -142,21 +142,23 @@ Lucía dejó el cronómetro corriendo en el tablero y apoyó el teléfono contra
 
 —No se van a ir. Si me voy igual, quiero ver la noche de su padre. Acá, donde pasó. Si es esta playa, la voy a reconocer.
 
-Sacó la mano. Los ojos le quedaron abiertos sobre el parabrisas.
+Movió los labios sin voz, pidiendo eso, y sacó la mano. Los ojos le quedaron abiertos sobre el parabrisas.
 
 Pedro quedó solo con el auto. El viento entraba por el vidrio a medio bajar y le enfriaba la mitad de la cara.
 
-El americano dio la vuelta por delante y abrió la puerta de ella. De ese lado no había dónde pararse: puso un pie en la huella, apoyó la bota del otro en el borde y se inclinó adentro, por encima de las rodillas de Lucía, con el brazo estirado hacia la consola, hacia la mano de Pedro sobre la piedra. Por el lado del talud bajó otro de la cabina y vino hacia la puerta de Pedro, con las manos vacías.
+El americano dio la vuelta por delante y abrió la puerta de ella. De ese lado no había dónde pararse: puso un pie en la huella, apoyó la bota del otro en el borde y se inclinó adentro, por encima de las rodillas de Lucía, con el brazo estirado hacia la consola, hacia la mano de Pedro sobre la piedra. Por el lado del talud bajó otro de la cabina, abrió la puerta de Pedro y lo agarró del cuello de la campera para sacarlo.
 
-Pedro tenía la izquierda libre y el brazo del americano a un palmo. Para agarrarlo tenía que pensar en el brazo, y el auto se le iba a ir de la cabeza. Dejó la mano donde estaba.
+Pedro tenía la izquierda libre y el brazo del americano a un palmo. Para defenderse tenía que pensar en el brazo, y el auto se le iba a ir de la cabeza. Dejó que lo tironearan y no levantó la palma.
 
-La tosca se desarmó bajo la bota. El americano se fue de costado y se colgó con todo el peso del marco de la puerta. El auto no acusó nada, ni un crujido ni un balanceo, y Pedro no sintió nada en la palma. Un pedazo de tosca tardó en oírse abajo, contra la restinga.
+La tosca se desarmó bajo la bota. El americano se fue de costado y se colgó con todo el peso del marco de la puerta, con las piernas sobre el vacío. El auto no acusó nada, ni un crujido ni un balanceo, y Pedro no sintió nada en la palma. Un pedazo de tosca tardó en oírse abajo, contra la restinga.
 
-El americano recuperó el pie. Miró la cola del auto, colgada sobre nada, después su bota, después a Pedro, que no le había sacado los ojos de encima. Pedro también lo había visto: si soltaba mientras el hombre se colgaba del marco, el americano se iba abajo con el auto. Al retirar el brazo, el americano levantó del tablero el teléfono que filmaba. Miró la pantalla: el cronómetro corriendo, la cara de Lucía con los ojos abiertos. Volvió a mascar. Cortó la grabación y se lo guardó en un bolsillo de la campera.
+El americano recuperó el pie. Miró la cola del auto, colgada sobre nada, después su bota, después la mano de Pedro. Pedro le vio en la cara que había entendido: lo único que sostenía ese auto era esa mano, y él estaba colgado de la puerta.
+
+—*Leave it* —le dijo al de la otra puerta.
+
+La mano soltó el cuello de Pedro. Al retirar el brazo, el americano levantó del tablero el teléfono que filmaba. Miró la pantalla: el cronómetro corriendo, la cara de Lucía con los ojos abiertos. Volvió a mascar. Cortó la grabación y se lo guardó en un bolsillo de la campera.
 
 Para quitárselo, Pedro tenía que soltar. Siguió pidiendo el auto.
-
-—*Leave it* —le dijo el americano al de la puerta de Pedro.
 
 Subieron. La *pick-up* siguió cuesta abajo, sin prender las luces, y Pedro oyó el motor trepar lejos, por el otro lado del médano, hasta que se lo llevó el viento. Con el alivio se le cortó el pedido, y la cabeza se le fue abajo, a la playa, a su padre con la caja contra la ola. La palma siguió sobre la piedra. El auto bajó apenas, la panza raspó la tosca del borde y se asentó ahí, con la rueda de adelante contra la pared.
 
@@ -164,7 +166,7 @@ Quiso sacar la mano y la mano tardó. El viento le seguía dando en la mitad de 
 
 Es de noche y no hay luna. Pedro está de pie con el agua tirándole de las rodillas, y el frío le entra por una ropa empapada que no es la suya. Delante, a un palmo, dos manos jóvenes se cierran en cueva contra el viento, y adentro raspa un fósforo. El primero se apaga. Raspa otro, y prende. Después le llega el humo del cigarrillo. Pedro conoce esas manos antes que la cara: así se prendían los fósforos en el muelle del Puerto, toda la vida. En la cabaña las vio desde atrás, con los ojos de su padre. Ahora las tiene enfrente.
 
-A un costado rompe el agua contra la tosca, con el mismo golpe corto de esta tarde. Detrás de la llama hay un muchacho flaco, con la boca apretada para que no le tiemble. Tiene dieciocho años y es su padre. Lo mira a él, de frente, a los ojos.
+A un costado rompe el agua contra la tosca, con el mismo golpe corto de esta tarde. Detrás de la llama hay un muchacho flaco, con la boca apretada para que no le tiemble. Tiene dieciocho años y es su padre.
 
 Pedro quiere girar la cabeza. Quiere contar quién más hay en la playa, ubicar el médano, la huella, por dónde se sale, que es lo primero que hace en cualquier lado. Los ojos no se mueven. Miran lo que miraban, y lo que no miraron no está: detrás del muchacho, todo es negro. Cerca, alguien tose, corto.
 
@@ -222,7 +224,7 @@ Pedro le buscó las manos. Ella las tenía cerradas sobre el pañuelo y no las a
 
 —Una mesa. Es otro día, hay sol en la mesa. La mano que tengo encima es flaca, con los nudillos pelados de sal. Un papel ya escrito y una lapicera. El oficial dice: «Usted estaba de guardia».
 
-—Eso lo dice mi viejo —dijo Pedro—. En Los Tilos. Rosa lo anotó en el cuaderno que le dio a usted fotocopiado. —Tardó en seguir—. Se lo dijeron a él.
+—Eso lo dice mi viejo —dijo Pedro—. En Los Tilos. Está en las fotocopias de Rosa. —Tardó en seguir—. Se lo dijeron a él.
 
 Lucía siguió, más bajo.
 
@@ -266,7 +268,7 @@ Pedro no siguió. Tenía la mano abierta sobre la manta, la palma para abajo.
 
 —Me bajé a buscar ayuda y no había nadie —dijo Lucía, desde la silla—. Cuando volví, estaba en el auto, frío, y no se acordaba de nada desde la tarde. Le faltan más de cinco horas.
 
-Lucía se callaba la piedra, y cómo lo había encontrado. Pedro la dejó decirlo.
+De la piedra, ni una palabra. Pedro la dejó mentir.
 
 —¿Se metió al agua? —preguntó la médica—. ¿Hizo algún esfuerzo grande?
 
@@ -282,7 +284,7 @@ A Viedma se iba por el control de la provincia, y Lucía no lo iba a dejar ir so
 
 Pedro firmó. Lucía tenía la planilla abierta sobre las rodillas. Escribió un renglón y lo dejó vuelto hacia él: «¿cambio de manos? el auto no se movió».
 
-—Un auto pesa como mil veces el kilo del péndulo —dijo—. Sus ocho kilos los sostuvo medio minuto: a igual tiempo, ocho veces la masa cobra el doble. Si eso sirve, mil veces la masa cobra diez veces más. Con los diecinueve minutos del kilo de esta mañana, cada minuto de auto son más de tres horas. ¿Habrá sostenido un minuto y medio? Lo que le cobró después, con la mano encima y sin pedir, no lo sé separar.
+—Un auto pesa como mil kilos —dijo—. Con sus ocho kilos vimos que ocho veces la masa, en el mismo tiempo, cobra el doble. Si la cuenta sirve, mil veces la masa cobra diez veces más. Con los diecinueve minutos del kilo de esta mañana, cada minuto de auto son más de tres horas. ¿Lo habrá sostenido un minuto y medio? Lo que le cobró después, con la mano encima y sin pedir, no lo sé separar.
 
 —No lo conté.
 
