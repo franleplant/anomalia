@@ -1,14 +1,14 @@
 # La primera noche
 
-Lucía corrió la puerta de la vitrina antes de que nadie le dijera que podía, con la sonda del termómetro en la mano. El aire de la sala ya lo había medido. Era jueves, media mañana, en la sala de la casa del Umbral, en Capilla del Monte. Había venido a ver si la piedra de Ismael era del mismo material que la astilla que llevaba en el bolsillo de la campera, envuelta en el pañuelo de Javier, y si lo era, a medir cuánto le cobraba a quien la tocaba.
+Lucía corrió la puerta de la vitrina antes de que nadie le dijera que podía, con la sonda del termómetro en la mano. El aire de la sala ya lo había medido. Era jueves 18 de junio, media mañana, en la casa del Umbral, en Capilla del Monte. Había venido a ver si la piedra de Ismael era de lo mismo que la astilla que llevaba en el bolsillo, envuelta en el pañuelo de Javier. Si lo era, iba a medir cuánto le cobraba a quien la tocaba.
 
 Desde la estufa, un hombre de mochila colgada de los dos hombros contaba a los presentes con el dedo. Nadia le había dicho el nombre en la puerta, bajito: Funes, el de la guardia. El dedo pasó de una silla a otra y terminó en ella.
 
 —Eso no se toca —dijo, sin moverse.
 
-—Ya termino —dijo Lucía.
+—Es un minuto —dijo Lucía.
 
-Había llegado esa mañana, sola, doce días después de contestarle el correo a Nadia. La hermana de Julián no le había dicho cuánto había estado ido él; le había mandado la dirección y le había avisado que el jueves había ronda, dos noches antes de la del solsticio.
+Había llegado esa mañana, sola, doce días después de contestarle el correo a Nadia. La hermana de Julián le había mandado la dirección y un aviso: el jueves había ronda, dos noches antes de la del solsticio.
 
 Ismael venía de la cocina con un termo, en campera de *jean*, más bajo que en el video. Dejó el termo en una silla y abrió él la cajita. Adentro, sobre un paño de terciopelo azul, había una piedra gris del tamaño de una nuez. La levantó con dos dedos y se la mostró de cerca.
 
@@ -60,17 +60,17 @@ Desde la ventana, Lucía vio una *pick-up* gris plomo estacionada de culata en l
 
 El hombre de la puerta había sacado el teléfono y lo tenía a la altura del pecho, apuntado a la vitrina por encima del hombro de Ismael.
 
-Funes se puso entre el teléfono y la vitrina y le apoyó al hombre una mano en el codo. En el círculo, los de las sillas se habían dado vuelta; para llegar a la vitrina, el americano tenía que pasar por encima de Funes delante de todos. El americano bajó el teléfono, recorrió la sala con la vista hasta Lucía y se dejó llevar a la calle. La mirada se le había detenido en ella, y Lucía supo que la había encontrado. Desde la vereda, Funes lo miró doblar en la *pick-up*.
+Funes se puso entre el teléfono y la vitrina y le apoyó al hombre una mano en el codo. En el círculo, los de las sillas se habían dado vuelta; para llegar a la vitrina, el americano tenía que pasar por encima de Funes delante de todos. El americano bajó el teléfono, recorrió la sala con la vista hasta Lucía y se dejó llevar a la calle. Lucía supo que la había encontrado. Desde la vereda, Funes lo miró doblar en la *pick-up*.
 
 —¿Quién era? —preguntó Ismael cuando Funes volvió a entrar.
 
 —Un turista, maestro. Preguntaba por el cerro. —No miró a Lucía—. Esta noche el perímetro lo hago yo.
 
-Ismael había oído «la piedra» igual que ella, y asintió. Funes, al pasar, le miró a Lucía el bolsillo de la campera. Ella podía decir de dónde conocía esa camioneta, pero para eso tenía que contar la barranca, y la barranca llevaba a lo que tenía en el bolsillo. Si esa tarde la astilla quedaba a la vista, a la noche no la dejaban cronometrar a nadie. Se calló.
+Ismael había oído «la piedra» igual que ella, y asintió. Funes, al pasar, le miró a Lucía el bolsillo de la campera. Ella podía decir de dónde conocía esa camioneta, pero la barranca llevaba a lo que tenía en el bolsillo. Si esa tarde la astilla quedaba a la vista, a la noche no la dejaban cronometrar a nadie. Se calló.
 
 Antes de que se fuera el sol, en la pieza del hostal, hizo la prueba que hacía en cada lugar nuevo: un kilo quieto un minuto. En Bariloche, en mayo, le había costado veinticinco minutos de ausencia. La cuenta de su padre bajaba el costo cuanto más hondo era el campo, y con el campo de Capilla daba unos diecisiete. En Mar del Plata le había cobrado menos de lo que daba la cuenta, y ella había pensado en el mar. Acá no había mar.
 
-Colgó la pesa de la percha de la puerta, tendió el pañuelo de Javier en la silla de abajo, dejó el teléfono nuevo filmando contra el vaso del baño y empujó la pesa. En la punta del arco la alcanzó con la palma desnuda, la astilla contra el plomo, y la pesa se clavó en el aire. En la cocina del hostal una radio daba el pronóstico. Contó el minuto y abrió la mano: el costo llegaba al soltar.
+Colgó la pesa de la percha de la puerta, tendió el pañuelo de Javier en la silla de abajo, dejó el teléfono nuevo filmando y empujó la pesa. En la punta del arco la alcanzó con la palma desnuda, la astilla contra el plomo, y la pesa se clavó en el aire. En la cocina del hostal una radio daba el pronóstico. Contó el minuto y abrió la mano: el costo llegaba al soltar.
 
 La astilla le salió de la palma y la radio ya pasaba un chamamé. No hubo nada en el medio, ni oscuridad ni sueño: la voz del pronóstico cortada en la palabra helada y un acordeón entrando en la mitad de un compás. La mancha de sol de la pared de enfrente había subido un palmo. La pesa iba y venía con un arco corto, cansado. La mano con que había soltado estaba fría hasta la muñeca y tardó en cerrarse.
 
@@ -182,7 +182,7 @@ Se levantó y fue a buscar a su hermana.
 
 Lucía sumó las filas con los dedos entumecidos: unas diecinueve horas entre todos, y tres de esas eran de Ismael. Los que habían estado al lado de Ismael en la ronda, Julián y la mujer del gorro rojo, habían tardado más que los de lejos. Escribió abajo de la suma: «I.: 3 h de ~19. ¿1/6? ¿1/7?». Ismael había pagado cerca de una sexta o una séptima parte, y los demás se habían repartido el resto.
 
-Lo más simple era suponer que la ronda no achicaba la cuenta, que solo la repartía. Si Ismael hubiera subido solo, pidiendo lo mismo, todo eso era de él. Ella quería pedir una noche de noviembre de 1997. Su padre había dejado pares de horas en un papel, debajo del forro del estuche del cronómetro. En el Centro decían que esas noches él tomaba; ella leía en las horas ausencias. Su madre juraba que las primeras noches él llegaba sobrio. Quería verlo entrar al Centro una de esas noches y saber cuál de las dos lecturas era la buena. Si el pedido le costaba algo parecido al de Ismael, con la astilla, sola, podía costarle casi un día a la intemperie. En una ronda, unas horas.
+Lo más simple era suponer que la ronda no achicaba la cuenta, que solo la repartía. Si Ismael hubiera subido solo, pidiendo lo mismo, todo eso era de él. Ella quería pedir una de las noches de noviembre de 1997 que su padre había dejado debajo del forro del estuche: verlo entrar al Centro. Allá decían que esas noches él tomaba; su madre juraba que llegaba sobrio; Lucía leía en esas horas ausencias. Sola, con la astilla, un pedido así podía costarle casi un día a la intemperie. En una ronda, unas horas.
 
 Se levantó y fue hasta Ismael. Funes estaba a su lado.
 
