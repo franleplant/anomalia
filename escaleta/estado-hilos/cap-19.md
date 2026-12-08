@@ -1,12 +1,14 @@
 # Estado de los hilos después de cap-19
 
+**Vuelta 12 · v42.** Las referencias precisas son 13 min 12 s de ausencia el jueves y once minutos el sábado. El pulso baja a cuarenta y el temblor llega al volver. En la ronda, la piedra muestra los contactos grabados en otras piezas. Raúl anota 01.10 al lado de 22.40. El canto llega solo a Lucía. La planilla de Nadia suma unas quince horas, con una sexta parte larga para el foco.
+
 Foto después de La ronda del solsticio, cuarto capítulo de la Parte Tres. El texto vigente coincide con `borradores/parte-3/cap-19-v39.md`. Cuenta el epígrafe de cap-19 de `epigrafes/parte-3.md`.
 
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
 |---|---|---|
-| H-01 El objeto y sus reglas | El ensayo se cronometra desde la suelta sobre el pañuelo. Sesenta segundos de contacto contra la pesa cuestan once minutos y dejan a Lucía bradicárdica. En la ronda avisa el reparto, toma la piedra como foco y la suelta en la cajita al «Subimos». Los dedos de Nadia y la mano de Julián cierran el contacto de piel. Nadia recupera el cronómetro al volver y registra los regresos. Lucía pidió que quienes volvieran antes le dieran la hora de su teléfono. Lucía vuelve tras dos horas y media largas. Reconoce su propio contacto y el de Pedro de hace tres semanas. Oye sola el canto final | 0 |
+| H-01 El objeto y sus reglas | El ensayo se cronometra desde la suelta sobre el pañuelo. Sesenta segundos de contacto contra la pesa cuestan once minutos y dejan a Lucía bradicárdica. En la ronda avisa el reparto, toma la piedra como foco y la suelta en la cajita al «Subimos». Los dedos de Nadia y la mano de Julián cierran el contacto de piel. Nadia recupera el cronómetro al volver y registra los regresos. Lucía pidió que quienes volvieran antes le dieran la hora de su teléfono. Lucía vuelve tras dos horas y media largas. Reconoce su propio contacto y el de Pedro de hace casi cuatro semanas. Oye sola el canto final | 0 |
 | H-02 La bitácora | En el epígrafe de 1990, la lata de galletitas desaparece de la mesa mientras Pedro busca la radio (P-063) | 0 (tenue) |
 | H-03 El topo | Sin movimiento | 2 |
 | H-04 La galería y Tomás | Lucía toma en serio la posdata de los relojes. Ve una cámara de piedra con dos cuerpos. En la terminal asocia la pieza grande del galpón con la carta del hombre del Brazo y decide buscarla. Escribe «Voy. Sola. L. E.» | 0 |
@@ -53,7 +55,7 @@ Foto después de La ronda del solsticio, cuarto capítulo de la Parte Tres. El t
 - Sigue vigente lo revelado hasta cap-18. El epígrafe agrega que el padre de Pedro le pidió la radio al oír la pregunta por San Antonio Este. Al volver, Pedro encuentra que la lata ya no está.
 - En la visión, una mano con cal elige la piedra más caliente de un cajón junto a una estufa. Otro cajón del galpón contiene algo curvo, gris y mate, del largo de un hombre acostado.
 - Una muchacha rapada dice nombres. Un hombre con uniforme de las SS toca el bulto gris una vez. Un muchacho está en la rompiente y hay dos cuerpos en el piso de una cámara de piedra.
-- La piedra del Umbral muestra contactos de otras piezas, incluido el propio de Lucía y el de Pedro de hace tres semanas. Lucía concluye «Lo que tocaba una pieza quedaba en todas, y la piedra seguía escribiendo.»
+- La piedra del Umbral muestra contactos de otras piezas, incluido el propio de Lucía y el de Pedro de hace casi cuatro semanas. Lucía concluye «Lo que tocó una pieza está en todas»
 - Raúl toca el cronómetro en el laboratorio de noche con la mano firme. Lucía lo reconoce y dice que estaba sobrio.
 - Al final de la ausencia del foco, Lucía oye sola a una mujer que canta en una lengua que desconoce.
 - La medición tierra adentro da menos que lo esperado por profundidad. Lucía sospecha que el uso baja el costo.
@@ -88,15 +90,15 @@ Foto después de La ronda del solsticio, cuarto capítulo de la Parte Tres. El t
 Las líneas de origen están en `biblia/personajes.md`. Las de capítulos anteriores constan en sus respectivas fotos.
 
 - **Lucía** (cap-19) «—Porque lo medí en otro.» / «—Era mi papá. Estaba sobrio.» Respuestas breves que parten de lo que vio o midió.
-- **Nadia** (cap-19) «Y está bradicárdica, doctora.» / «—Váyase —dijo Nadia—. Usted ya hizo la cuenta.» Sostiene el vocabulario clínico y el trato formal. El grito en el patio es un quiebre de situación.
+- **Nadia** (cap-19) «El pulso se le fue a cuarenta. Está bradicárdica, doctora.» / «—Váyase —dijo Nadia—. Usted ya hizo la cuenta.» Sostiene el vocabulario clínico y el trato formal. El grito en el patio es un quiebre de situación.
 - **Julián** (cap-19) «—¿Usted vio todo porque le preguntó así?» Pregunta en voz baja y sostiene el trato de usted.
 - **Ismael** (cap-19) «—El Umbral se cuida solo —dijo Ismael—.» / «Julián ascendió, y los que ascienden no se buscan con la policía.» Recurre a la doctrina para cerrar la discusión.
 - **Funes** (cap-19) «—Maestro. La piedra no se le da a una de afuera.» / «—Usted ya vino —le dijo—. Afuera. Los tres.» Orden directa y atención al perímetro.
-- **Caroline** (cap-19) «—*My grandfather’s protocols* describen una piedra como la de ustedes. Ofrecemos doscientos mil dólares.» Cortesía, plural institucional y cambios de idioma.
-- **Dekker** (cap-19) «—*A pendulum*. ¿Con un péndulo?» Repite el término técnico antes de preguntar.
+- **Caroline** (cap-19) «Los protocolos de mi abuelo describen una piedra como la de ustedes» / «Ofrecemos doscientos mil dólares.» Cortesía y plural institucional.
+- **Dekker** (cap-19) «¿Con un péndulo?» Interrumpe la escritura para preguntar.
 - **Susana** (cap-19) «—¿Lucía? ¿Desde dónde me llamás?» / «—¿Comiste? —dijo Susana.» Pasa de ubicar a Lucía a cuidarla con una pregunta cotidiana.
 - **El comisario** (cap-19) «La de los marcianos.» / «Le tomo la denuncia.»
-- **La mujer del gorro rojo** (cap-19) «El de la gorra con la calavera, maestro. Eso no era un ángel.»
+- **La mujer de campera violeta** (cap-19) «¿Esa era usted?» / «¿Ese era su papá?»
 
 La pregunta de la mujer de campera violeta y la intervención del vecino quedan en discurso indirecto. El canto se oye en una lengua que Lucía desconoce. Hollis permanece en silencio. Sin deriva de voz registrada.
 
@@ -114,7 +116,7 @@ La pregunta de la mujer de campera violeta y la intervención del vecino quedan 
 
 - **Hostal.** Patio de tierra, mesa de chapa, soga del tendedero, espinillo y escarcha, teléfono de la pared.
 - **Ladera y explanada.** Frontales en rojo, pastizal amarillo, franja de humo gris bajo la media luna, mantas plateadas y pendiente que obliga a bajar de costado.
-- **Casa del Umbral.** Paño azul, perchero, escalón de la cocina, llave y vitrina, ceniza fina en los capós, vaso lleno junto a la tarjeta.
+- **Casa del Umbral.** Paño azul, perchero, escalón de la cocina, llave y vitrina, ceniza fina en los capós, la tarjeta.
 - **Comisaría y terminal.** Llovizna y algodón, tapa en el mostrador, renglón de observaciones, ventanilla y banco con el bolso entre los pies.
 
 ## Relaciones
@@ -189,8 +191,7 @@ Capítulos desde el último respiro 0. La llamada a Susana da un breve descenso 
 
 ## Apertura y cierre
 
-- **Apertura.** Imagen quieta, la pesa suspendida bajo la soga del tendedero junto a la carta, la planilla y el pañuelo atado.
-- **Cierre.** Decisión escrita en una hoja de la planilla. La nota completa es «Voy. Sola. L. E.»
+**Apertura en imagen quieta. Cierre con la decisión por escrito.** Última oración en página «Voy. Sola. L. E.»
 
 ## AJUSTA para las fichas y fotos posteriores
 

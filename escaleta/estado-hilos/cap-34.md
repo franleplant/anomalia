@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-34
 
+**Vuelta 12 · v42.** Tomás entra hasta la cintura, detiene las piedras que alcanza a ver y para el reloj cuando están en el aire. Lucía releva solo las que ilumina por donde lo van a sacar. Los cuarenta y un minutos salen del cronómetro de ella. Pedro da lo que oyó y deja asentada la deducción sobre la orden de Olaciregui.
+
 Foto del estado del libro **después de cap-34** («El alba»). Jueves 23 de julio de 2026, de la madrugada al alba. Pedro lleva el punto de vista y la cuarta sección pasa a Lucía. **Recierre gamma.** Malena entra a las 02:05. El reloj fija la voladura a las 02:14 y el cronómetro mide cuarenta y un minutos hasta el relevo, a las 02:55 por suma. Pedro da dos veces las 03:50 como hora de la muerte de Tomás. Gendarmería llega «Con la primera claridad» y Prefectura «con la luz».
 
 ## Hilos
@@ -230,8 +232,7 @@ Capítulos desde el último respiro: 0 (la de Cosquín; «Yáñez, ¿cómo se es
 
 ## Apertura y cierre
 
-- **Apertura.** En acción, con Pedro cargando a un ausente. Dentro de la primera sección, vuelve a su despertar pasada la medianoche y a la entrada de Malena a las 02:05.
-- **Cierre.** Imagen. La grúa saca el casco y las piedras aguantan. Pedro tiene el reloj en el puño y el oficial sigue escribiendo. Última oración «La lancha de Prefectura lo esperaba con el motor prendido.»
+**Apertura en acción, con una retrospección. Cierre en una constatación.** Última oración en página «Las piedras aguantaron.»
 
 ## AJUSTA (para las fichas futuras)
 

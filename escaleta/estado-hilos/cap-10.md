@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-10
 
+**Vuelta 12 · v27.** En el estacionamiento, Lucía se separa de la astilla a las 19.44 con Ibarra todavía agarrado a su muñeca. Los dos vuelven a las 20.08. Ella reconoce a la muchacha y cuenta cuatro nombres y cuatro números. Ibarra se va y deja el guante.
+
 Foto del estado del libro **después de cap-10** («Se procede»), sobre el texto cerrado en `capitulos/cap-10.md`. Recierre sobre el texto vigente de la beta, **2026-11-30**. Ficha rehecha del 2026-11-12. Solo lo que está en página; lo que todavía no se reveló no entra. Cap-10 no es el último capítulo cerrado en orden de lectura; las diferencias con las fotos posteriores figuran en AJUSTA.
 
 ## Hilos
@@ -190,8 +192,7 @@ Capítulos desde el último respiro: 1 (el de cap-09; las servilletas son pausa,
 
 ## Apertura y cierre
 
-- **Apertura:** en diálogo: la voz del comisario que lee la denuncia desde la puerta. Distinta de cap-09 (acción).
-- **Cierre:** decisión puesta en movimiento; última oración: «Dejó el bolso en el asiento de atrás, con el guante en la bolsa del pan, y rodeó el auto por la trompa, hacia la puerta del acompañante.» Distinto de cap-09 (dato).
+**Apertura en diálogo. Cierre con la decisión de viajar.** Última oración en página «—Usted maneja.»
 
 ## AJUSTA (beta del 2026-11-30; fotos posteriores sin reescribir)
 

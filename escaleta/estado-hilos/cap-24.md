@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-24
 
+**Vuelta 12 · v42.** Pedro encuentra las hojas de navegación en la contratapa del manual. Javier dice que esas hojas no se quemaron. Pedro solo decide contarle a Lucía su entrega del sobre de 1997. Conserva en reserva la foto de H-9 del archivo.
+
 Recierre de la beta sobre la v33 de El manual, primer capítulo de la Parte Cuatro. POV Pedro Freire. Domingo 5 de julio de 2026 en Los Tilos y, por la noche, en el micro a Retiro. El epígrafe de Dalldorf del 11 de junio está en `epigrafes/parte-4.md`. La astilla aparece en el recuerdo de abril. En el presente nadie la usa y no hay tiempo perdido.
 
 ## Hilos
@@ -185,8 +187,7 @@ Capítulos desde el último respiro: 0. Javier duerme solo. Rosa le acomoda la c
 
 ## Apertura y cierre
 
-- **Apertura en documento.** «1/7, 15.10. Dijo: lésen. iémant sol lésen.» El cuaderno de Rosa abre el capítulo y responde al encargo de destruir el otro cuaderno en el epígrafe.
-- **Cierre en dato.** Última oración: «NICHT ANSEHEN».
+**Apertura en documento.** **Cierre en dato.** Última oración: «NICHT ANSEHEN».
 
 ## AJUSTA
 

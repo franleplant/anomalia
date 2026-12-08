@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-31
 
+**Vuelta 12 · v52.** Lucía perdió doce minutos dentro de la cámara, a un palmo del casco. La gente pasa a la chapa con el malacate parado. Medina da el grado de Olaciregui y Pedro cuenta quién le dio el sobre de 1997.
+
 *Las mantas*. Lucía Etchart, martes 21 de julio de 2026, de la mañana a pasadas las once. Abre la Parte Cinco. Recierre sobre el texto gamma (v42).
 
 ## Hilos
@@ -233,8 +235,7 @@ Lucía lleva la iniciativa. Prepara la atención con Nadia, dice lo de Julián, 
 
 ## Apertura y cierre
 
-- **Apertura en imagen quieta.** «Las mantas estaban en el piso de la sala grande, dobladas en cuadrados, en filas de doce.»
-- **Cierre en réplica sin respuesta.** «—Alguien tiene que quedarse de guardia —dijo Pedro.»
+**Apertura** en imagen quieta. **Cierre** en réplica sin respuesta. Última oración «—Alguien tiene que quedarse de guardia —dijo Pedro.»
 
 ## AJUSTA
 

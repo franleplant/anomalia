@@ -42,7 +42,7 @@ Sacó dos. El personal venía apagado. El otro tenía la pantalla encendida y un
 
 —Se fue el domingo con el protocolo de la familia. Ya sospechan.
 
-Lo apagó ella. Con un clip de la carpeta le sacó la tarjeta al personal, se la puso a él en la palma y le devolvió el teléfono vacío. El de la empresa tenía el costado liso, y se lo quedó: no tenía ranura para la tarjeta.
+Lo apagó ella. Con un clip de la carpeta le sacó la tarjeta al personal, se la puso a él en la palma y le devolvió el teléfono vacío. En cambio, el de la empresa tenía el costado liso, y se lo quedó: no tenía ranura para la tarjeta.
 
 Lucía no sabía si tenía delante a un desertor o a un anzuelo, y el teléfono prendido toda la noche servía de prueba para las dos cosas. Si lo mandaba al aeropuerto, se iba con él lo único escrito que podía decir quién era la diecisiete. Si lo hacía pasar, entraba con él lo que fuera que lo siguiera.
 

@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-27
 
+**Vuelta 12 · v47.** Tomás da la entrada de agua en la grabación del jueves y su sospecha sobre la muerte de Anselmo en el audio del viernes. Malena fotografía la primera carbónica, el recibo y la foja. Tomás responde a Pedro levantando el reloj de Anselmo hacia el del hospital.
+
 Foto del recierre de *El último té*, cotejada con `capitulos/cap-27.md` (v37). POV de Tomás Yáñez. Hospital de Villa La Angostura, jueves 9 y viernes 10 de julio de 2026. La lista, la silla del té y el agregado sobre Anselmo sostienen RV-07.
 
 ## Hilos
@@ -198,8 +200,7 @@ Capítulos desde el último respiro: **0** (la Chola y el hígado).
 
 ## Apertura y cierre
 
-- **Apertura.** Diálogo. «—Del lado bueno, si no le molesta.»
-- **Cierre.** Imagen, nota baja. «Miró el vaso de plástico del visitante, en la mesa de luz, con el té frío hasta la mitad y el saquito adentro.»
+**Apertura en diálogo. Cierre con el cotejo del reloj.** Última oración en página «—Acá no atrasa —dijo.»
 
 ## AJUSTA de recierres anteriores
 

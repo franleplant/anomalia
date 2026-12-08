@@ -74,7 +74,7 @@ El viernes, en la misma cocina, Lucía quiso saber si la astilla también aquiet
 
 Puso la astilla al lado del disco, sobre el pañuelo abierto. El teléfono filmaba desde la tapa de la valija.
 
-Apoyó la palma desnuda sobre la astilla y pidió que se parara lo que salía del disco, eso solo. El traqueteo se cortó de un golpe, sin bajar, y en la cocina quedó el zumbido de la heladera. Lucía buscó con el oído el clic del fondo, el que la sonda daba sola contra el aire, y contó. Uno, dos, tres: la heladera sola. El fondo tampoco volvía. La aguja estaba en cero, apretada contra el tope, más abajo de donde la deja el aire de cualquier cuarto del mundo. Eso no lo había pedido. Quiso pensar qué quería decir, y la palabra se le fue a la mitad, y con la palabra se le fue el disco, y con el disco, el pedido.
+Apoyó la palma desnuda sobre la astilla y pidió en voz baja que se parara lo que salía del disco, eso solo. El traqueteo se cortó de un golpe, sin bajar, y en la cocina quedó el zumbido de la heladera. Lucía buscó con el oído el clic del fondo, el que la sonda daba sola contra el aire, y contó. Uno, dos, tres: la heladera sola. El fondo tampoco volvía. La aguja estaba en cero, apretada contra el tope, más abajo de donde la deja el aire de cualquier cuarto del mundo. Eso no lo había pedido. Quiso pensar qué quería decir, y la palabra se le fue a la mitad, y con la palabra se le fue el disco, y con el disco, el pedido.
 
 El traqueteo sonaba otra vez en la mesa. El sol se había corrido hasta el borde del mantel, y Lucía tenía los pies helados adentro de las zapatillas. Según el video, había estado once minutos ausente.
 
@@ -116,7 +116,7 @@ Metió en la bolsa de red de las verduras los ocho paquetes de yerba que había 
 
 —No anula la inercia —dijo Lucía, para el teléfono—. La congela. Ayer la pesa salió con la velocidad que traía.
 
-Al medio minuto le dijo «ya». Pedro abrió la mano y la astilla cayó sobre el pañuelo. La pesa bajó desde la punta del arco, como si la hubieran soltado recién, y le pasó por delante del pecho sin que él la siguiera con los ojos. Lucía lo agarró de los hombros y lo bajó a la silla. Se dejó sentar entero, pesado, sin doblar el cuello, con la palma todavía abierta en el aire. Ella se quedó de pie al lado, con el teléfono filmándolo, mientras la bolsa se iba aquietando sola debajo de la lámpara.
+Al medio minuto le dijo «ya». Pedro abrió la mano y la astilla cayó sobre el pañuelo. La pesa bajó desde la punta del arco, como si la hubieran soltado recién. Le pasó por delante del pecho sin que él la siguiera con los ojos. Lucía lo agarró de los hombros y lo bajó a la silla. Se dejó sentar entero, pesado, sin doblar el cuello, con la palma todavía abierta en el aire. Ella se quedó de pie al lado, con el teléfono filmándolo, mientras la bolsa se iba aquietando sola debajo de la lámpara.
 
 Cuando él volvió, miró primero la bolsa, que colgaba quieta.
 
@@ -196,7 +196,7 @@ Lucía soltó el cierre del bolso.
 
 —Mamá, el jueves. El jueves yo te llamé desde el teléfono de… ¿A qué hora entraron?
 
-—Anoche —dijo Susana, después de un silencio—. Oí el portón y salí al patio. Uno de guantes me agarró de acá. Me sacó de la puerta del garaje y me soltó contra la pileta del patio, sin una palabra. Después entró.
+—Anoche —dijo Susana, después de un silencio—. Oí el portón y salí al patio. Uno de guantes. Me agarró de acá. Me sacó de la puerta del garaje y me soltó contra la pileta del patio, sin una palabra. Después entró.
 
 —¿Te lastimó?
 

@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-04
 
+**Vuelta 12 · v53.** Rosa pide que no lleve más la astilla y Pedro acepta. Deja sin respuesta el pedido de volver con ella si Javier la busca. El «Ya está» es de Olaciregui al pagar. Lucía plantea la comparación con la baranda y le da diez minutos a la piedra.
+
 Foto después de «Disculpe, capitán», sobre el texto cerrado en `capitulos/cap-04.md` (v42, recierre postbeta del 2026-12-02). El capítulo abarca del lunes 20 al jueves 23 de abril y sigue el punto de vista de Pedro Freire. La réplica de Lucía en el porche distingue lo que oyó por teléfono de lo que confirma en persona. Pedro piensa en las cuotas de mayo y junio antes de rechazar la oferta en el té.
 
 ## Hilos
@@ -168,8 +170,7 @@ Capítulos desde el último respiro: 0. En cap-04, Pedro se ríe con el busto y 
 
 ## Apertura y cierre
 
-- **Apertura en acción.** Pedro entra al café de los suboficiales. La frase siguiente sitúa el cambio de cilindro a las ocho.
-- **Cierre de revelación.** Lucía da la diferencia y explica lo que habría esperado de una piedra. Última oración textual: «Y está tres grados y medio arriba.»
+**Apertura en acción. Cierre con la hipótesis del calor y la prueba pendiente.** Última oración en página «Si en diez minutos sigue así, esta lo saca de algún lado.»
 
 ## Recierre v42
 

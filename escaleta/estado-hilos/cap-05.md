@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-05
 
+**Vuelta 12 · v53.** Lucía confirma la temperatura al cabo de diez minutos y cronometra a Pedro hasta el parpadeo, tras el grito que corta su atención. Se guarda la suspensión del termómetro. Tras descubrir que Kreimer filtró el PDF, sale con el pendrive que guarda el registro de la sesión.
+
 Foto después de cap-05 («La física de los marcianos»), recerrada sobre `capitulos/cap-05.md` en la gamma (2026-12-02). La quietud del termómetro ocurre con la astilla en contacto. Al empezar la ausencia, la astilla resbala a la mesa (R17, A-38). El recierre beta del 2026-11-25 queda registrado en A-30 a A-37.
 
 ## Hilos
@@ -168,8 +170,7 @@ Capítulos desde el último respiro: 0 («Esa da al nornoreste» / «Un marino»
 
 ## Apertura y cierre
 
-- **Apertura:** escena de acción y medición en el porche, en pretérito: «Lucía le dio diez minutos a la piedra, con el cronómetro de su padre corriendo en el bolsillo, hasta que dejó de sentir los dedos.»; continuación directa del porche de cap-04; las condiciones pasan a la cocina en la cuarta réplica (desde v31).
-- **Cierre:** pregunta, en boca de Kreimer; última oración: «¿Por qué no te quedás a dormir, y lo terminamos de hablar mañana, en el desayuno?» (antes: imagen, la radio y la mano sobre el cronómetro).
+**Apertura en la medición del porche. Cierre con la decisión de callar y guardar la prueba.** Última oración en página «Se las guardó y se subió el cierre de la campera hasta arriba, sobre el bolsillo de adentro, donde llevaba el *pendrive* con esa sesión.»
 
 ## AJUSTA (para las fichas futuras)
 

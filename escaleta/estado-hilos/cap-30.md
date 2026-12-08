@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-30
 
+**Vuelta 12 · v47.** Pedro pierde tiempo sin contacto, con la atención puesta en el casco desde el agua. Tomás lo agarra desde el bote. Malena identifica a MARINO por el lacre y la letra de la entrega del 13/8 cotejada con el recibo. Olaciregui dice qué hará si no consigue hundir el casco.
+
 Foto después de cap-30 (*Vista al frente*, POV Pedro Freire, de la medianoche del viernes 17 al atardecer del lunes 20 de julio de 2026). Recierre gamma sobre `capitulos/cap-30.md`, v36. Cierra la Parte Cuatro.
 
 ## Hilos
@@ -225,8 +227,7 @@ Capítulos desde el último respiro: 1. En cap-29, Lucía le habla a Pedro duran
 
 ## Apertura y cierre
 
-- **Apertura en acción.** «Pedro le sacó el teléfono de la mano a Lucía y apretó el altavoz.» Continúa la llamada cortada de cap-29, que abría con un documento.
-- **Cierre de peligro.** Olaciregui anuncia el miércoles y la clausura como alternativa. Última oración «Si no se puede, lo cerramos con lo que haya adentro.»
+**Apertura en acción. Cierre de peligro.** Última oración «Si no se puede, cerramos la galería con lo que haya adentro.»
 
 ## AJUSTA
 

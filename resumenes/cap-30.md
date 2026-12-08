@@ -1,10 +1,10 @@
 # cap-30 — Vista al frente
 
-**POV** Pedro Freire. Del 17 a medianoche al 20 de julio de 2026 al atardecer. Texto cerrado v45.
+**POV** Pedro Freire. Del 17 a medianoche al 20 de julio de 2026 al atardecer. Texto cerrado v47.
 
 ## Qué pasa
 
-Tomás avisa de las luces en la ladera y del compresor callado. A Lucía, mirar el casco le costó doce minutos. Pedro sale al alba. Ella se queda con la cuenta para atender a Nadia.
+Tomás avisa de las luces en la ladera y del compresor callado. Lucía perdió doce minutos pensando en el pedido con la mano a un palmo del casco. Pedro sale al alba. Ella se queda con la cuenta para atender a Nadia.
 
 El sábado, en Muelle de Piedra, Gendarmería retiene la caravana por armas en tres vehículos. Pedro ve lámparas en la boca del túnel, avisa al juzgado y monta guardia con Tomás.
 
@@ -24,3 +24,4 @@ En el muelle, Pedro reconoce al hombre de la escalera y rechaza la orden de apar
 - Rampa apoyada de una esquina y popa colgada del ancla.
 - Huellas sobre ceniza nevada, péndulo torcido y hielo entre pilotes.
 - Guantes de costuras sanas, lata como piedra y chapa contra la espalda.
+- La raíz blanca que no se mueve mientras cambia la posición de la mano de Tomás.

@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-02
 
+**Vuelta 12 · v61.** El retiro cubre marzo sin resolver abril y mayo. Pedro suelta la astilla sobre el pañuelo antes de perder el minuto. Malena lee el remito del traslado de 1953 al depósito porteño. Pedro traba la puerta de calle y el intruso entra por el patio con llave.
+
 Foto sobre `capitulos/cap-02.md`, cotejado con la v49. La acción presente va del sábado 18 a la madrugada del lunes 20 de abril de 2026.
 
 ## Hilos
@@ -143,8 +145,7 @@ Capítulos desde el último respiro **0**. La risa de Malena al oír la respuest
 
 ## Apertura y cierre
 
-- **Apertura en documento.** El aviso de Los Tilos en tres bloques.
-- **Cierre en decisión.** Pedro elige buscar la nota y llega al párrafo de la investigadora. Última oración «Se llamaba Lucía Etchart.»
+**Apertura en documento. Cierre en decisión.** «Se llamaba Lucía Etchart.»
 
 ## AJUSTA
 

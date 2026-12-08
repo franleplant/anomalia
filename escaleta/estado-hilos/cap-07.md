@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-07
 
+**Vuelta 12 · v48.** La palma sola calla la mesa. Lucía vuelve a las 02.37 tras 2 h 47 min. Reconoce H-9 como nombre de la piedra entera en 1953. La lámina de S-114 es lo que quedó en el lote. Pedro identifica al hombre por la escalera y ve adónde baja los ojos al irse el camión.
+
 Foto después de cap-07, La faja, cotejada con `capitulos/cap-07.md` en la beta v36. Domingo 3 y lunes 4 de mayo de 2026, Bariloche, punto de vista de Pedro. El recierre anterior fue sobre v33.
 
 ## Hilos
@@ -180,8 +182,7 @@ Capítulos desde el último respiro: 0 (el café del termo y el buque con viento
 
 ## Apertura y cierre
 
-- **Apertura:** en diálogo: «—¿Y el Tito? ¿Cómo anda de la cadera?» Distinta de cap-06 (imagen quieta).
-- **Cierre:** peligro, en imagen; última oración: «Esta vez no se cuadró.» (borde de la Parte Uno según la ficha).
+**Apertura en diálogo. Cierre en una imagen de amenaza.** Última oración en página «El camión arrancó hacia la Bustillo, y antes de que la cabina pasara la garita el hombre bajó la vista a la campera de Pedro, al bolsillo donde iba la astilla.»
 
 ## AJUSTA para las fichas futuras
 

@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-28
 
+**Vuelta 12 · v48.** Pedro lee en Los Tilos la hoja que Lucía dejó el martes. La jueza oye el audio del jueves sobre la entrada y ve la foto de la caja cerrada H-9. Pedro declara su entrega de 1997 y reserva dos nombres. La consigna queda en la huella de la carga y los buzos verifican el acceso de agua.
+
 Foto del recierre de *Boca arriba*, cotejada con `capitulos/cap-28.md` (v40). POV de Pedro Freire, sábado 11 a lunes 13 de julio de 2026. Puerto de Mar del Plata, Los Tilos y juzgado federal con jurisdicción sobre el Brazo.
 
 ## Hilos
@@ -218,8 +220,7 @@ Capítulos desde el último respiro: **0**. Javier saluda a Medina como en la gu
 
 ## Apertura y cierre
 
-- **Apertura.** Acción. Pedro prende el teléfono en la banquina.
-- **Cierre.** Decisión en un gesto. «Pedro firmó despacio, con la firma derecha.»
+**Apertura.** Acción. **Cierre.** Decisión en un gesto. «Pedro firmó despacio, con la firma derecha.»
 
 ## AJUSTA de recierres anteriores
 

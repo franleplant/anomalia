@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-26
 
+**Vuelta 12 · v50.** Lucía reconoce por primera vez escrita la advertencia que Pedro le repitió en abril en Melipal. Los avisos y las carbónicas se emparejan por fecha. La primera carbónica registra la entrega del 13/8 y su letra coincide con el recibo de San Antonio Este. El aviso del 19/11/1952 anota la llamada del 18. La traducción del muchacho del farol queda al lado de la taza el martes.
+
 Foto de La mesa larga sobre la gamma revisada. POV de Lucía Etchart. Del lunes 6 de julio de 2026 por la tarde al alba del martes 7. H-41 contiene papeles. Las ausencias que se leen ocurrieron durante la travesía de 1945.
 
 ## Hilos
@@ -193,8 +195,7 @@ Lucía entra por su cuenta, recupera los papeles, fuerza una respuesta, fija el 
 
 ## Apertura y cierre
 
-- **Apertura en acción.** La llave de cinta verde se traba: «La llave de la cinta verde se trabó a mitad de la cerradura.»
-- **Cierre en revelación.** Gastón reconoce el tercer nombre al leer a Rosa. Última oración: «Jérshel.»
+**Apertura en acción.** Se traba la llave. **Cierre en revelación.** Última oración textual «Jérshel.»
 
 ## AJUSTA
 

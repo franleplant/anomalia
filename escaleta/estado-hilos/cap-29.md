@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-29
 
+**Vuelta 12 · v55.** Lucía tacha el diez que había extrapolado de una pieza usada semanalmente. El ensayo de la taza distingue los dos momentos de soltar y las dos ausencias. Pedro y Lucía no pierden el mismo lapso. El fijo del vecino abre la última llamada.
+
 *La taza*. POV de Lucía Etchart, 14, 16 y 17 de julio de 2026. Melipal y casa de Susana. Recierre gamma sobre `capitulos/cap-29.md` (v42).
 
 ## Hilos
@@ -218,8 +220,7 @@ Capítulos desde el último respiro: 0. Lucía habla de la campera, el café y e
 
 ## Apertura y cierre
 
-- **Apertura:** documento (la fila de mayo de la planilla: «Mayo. Cabaña, viga central. Yerba, 1 kg. Astilla en la palma: 1 min. Ausencia: 25 min 40 s»). Distinta de cap-28 (acción).
-- **Cierre:** mitad de un acto (la llamada de Tomás, cortada en su presentación). Última oración: «En la costa el celular no agarra.» Distinto de cap-28 (decisión).
+**Apertura en documento**, con el registro de mayo. **Cierre a mitad de un acto**, con la llamada de Tomás. La última oración es «En la costa el celular no agarra.»
 
 ## AJUSTA
 

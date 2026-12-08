@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-25
 
+**Vuelta 12 · v37.** Dekker llegó después del correo del jueves y pasó la noche del domingo en el auto con el teléfono de la empresa encendido. Lucía lo apaga y lo guarda en el horno. Pedro da el nombre de Kreimer como destinatario del sobre. Lucía admite qué sospechaba y separa la llave de la cinta verde al tomar la ruta.
+
 Recierre de la gamma sobre la v29 de La cámara de frío. POV de Lucía Etchart. Lunes 6 de julio de 2026, en el ahumadero de Colonia Suiza y en la ruta hacia Dina Huapi. Incluye el epígrafe de Dalldorf del 28 de junio. La astilla queda fuera de escena y en el presente no hay tiempo perdido.
 
 ## Hilos
@@ -197,8 +199,7 @@ Ha pasado un capítulo desde el último respiro, el sueño de Javier y el caldo 
 
 ## Apertura y cierre
 
-- **Apertura en diálogo.** «—Es muy temprano, lo sé —dijo.»
-- **Cierre en decisión y movimiento.** «Puso quinta en la recta de la estepa y apretó el acelerador hasta que el volante empezó a temblarle en las manos.»
+**Apertura en diálogo. Cierre con un acto que anticipa la entrada a lo de Kreimer.** Última oración en página «Sacó del llavero la llave chica de la cinta verde y la dejó sola en el asiento del acompañante: la de la puerta de vidrio de atrás de la casa de Kreimer.»
 
 ## AJUSTA
 

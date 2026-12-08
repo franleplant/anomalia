@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-32
 
+**Vuelta 12 · v33.** El de los guantes sube tres cajones. Se corta el cable del malacate y el viento del oeste deja a la rampa sin apoyo. Pedro entra a cinco grados, frena el casco con la palma y se alisa el agua en un palmo. Empieza a nevar.
+
 *La rompiente*. Pedro Freire, miércoles 22 de julio de 2026, de noche. Recierre gamma (v25). La ficha sitúa la acción entre las 19:15 y las 22:12. En página pasa la primera hora con el contratado todavía ido. Hacia la mitad de la espera, Lucía anota la hora de los faros en el margen de la planilla.
 
 ## Hilos
@@ -218,8 +220,7 @@ Pedro decide esperar las velas, se planta ante Olaciregui, baja el fusil del cus
 
 ## Apertura y cierre
 
-- **Apertura** En acción. Pedro ve caer al hombre de casco amarillo por los prismáticos.
-- **Cierre** Imagen de peligro físico. El casco queda inmóvil, Pedro sigue en el agua y vuelve a nevar. Última oración «El agua estaba a cinco grados.»
+**Apertura en acción. Cierre en una imagen que cumple el pronóstico de Tomás.** Última oración en página «Empezó a nevar.»
 
 ## AJUSTA
 

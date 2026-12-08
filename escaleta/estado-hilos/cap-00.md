@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-00
 
+**Vuelta 12 · v54.** En la rompiente, el cajón se ladea hacia el hueco donde está Brandt. Javier pide quietud y pierde el lapso al soltar. En 1952, el civil deja a Tomás con el farol al lado del cajón. Brandt parpadea antes del contacto y se queda inmóvil con la palma encima. Tomás pierde el ruido del lago y el peso del farol al tropezar.
+
 Foto del estado del libro **después del prólogo** (cap-00, «Testigos»), sobre el texto cerrado en `capitulos/cap-00.md` (v43, beta, 2026-11-25: juez v38-v39 y correcciones sin juez hasta v43; antes v22, correcciones mecánicas sin juez de v17 a v22, 2026-11-24; v16 de la alfa, 2026-11-23, v12, 2026-11-22, y v6, ficha rediseñada del 2026-11-04). Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
@@ -134,8 +136,7 @@ Capítulos desde el último respiro: 0 (el cigarrillo de Brandt; la cuenta de lo
 
 ## Apertura y cierre
 
-- **Apertura:** imagen quieta («A los centinelas los habían puesto de espaldas al mar.»).
-- **Cierre:** imagen («el lago estaba quieto y no tenía una sola marca.»).
+**Apertura en imagen quieta. Cierre en imagen y recuerdo.** Última oración en página «Adentro, detrás de esa tierra, había un muchacho de veintiséis años al que había visto parpadear.»
 
 ## AJUSTA (para las fichas futuras)
 

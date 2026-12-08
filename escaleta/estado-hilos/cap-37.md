@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-37
 
+**Vuelta 12 · v56.** La prueba pasa con 1 min 40 s frente al techo de 2 min 30 s. Tras el reemplazo de una mujer por Susana siguen siendo ciento ochenta. Lucía suelta el casco con la mano de su madre todavía tomada. Susana es la última en aflojar la mano. El fragmento de la galería llega a Lucía sola.
+
 **Recierre gamma sobre el texto vigente de `capitulos/cap-37.md`.** Lucía lleva el punto de vista. Del 25 al 31 de julio declara en el galpón, visita el hospital, entierra a Tomás, recibe la admisión de Kreimer y envía el pedido de sesión. En septiembre de 2026, la oferta cae el lunes 7 según la ficha. El jueves 10 por la tarde, Nadia empieza por la negativa de la resolución impresa y Malena publica a las seis. El plan se discute el martes 15. Lucía avisa a Susana el jueves 17. El sábado 19 la gente se reúne desde las nueve y Pedro llega poco antes de las diez. La primera ausencia por mirada que Lucía registra va de las 22.20 a las 22.45. El policía joven se ausenta antes de medianoche, sin duración indicada. Pasada la medianoche del 20, dos personas seguidas de la misma fila vuelven en menos de un minuto. Lucía usa el casco para frenar un kilo de yerba durante un minuto y vuelve en 1 min 40 s. Nadia había fijado un máximo de 2 min 30 s. Tras la prueba se arma la cadena y la ausencia compartida empieza cuando Lucía suelta el casco después de hacer el pedido. Nadia tiene preparado el suero y los voluntarios esperan para acostar de costado a los ausentes. La audiencia por el pedido estadounidense queda fijada para el lunes 21.
 
 ## Hilos
@@ -242,8 +244,7 @@ El último respiro es de este capítulo (0 capítulos). El guiso y la servilleta
 
 ## Apertura y cierre
 
-- **Apertura en imagen quieta.** «En el galpón de Prefectura del puerto de La Villa había cuatro prefectos, uno en cada esquina de una lona verde, y los cuatro miraban la puerta.»
-- **Cierre en pregunta, dentro de la ausencia.** «Lucía lo había oído entero, y no sabía de quién era.»
+**Apertura en imagen quieta. Cierre en pregunta implícita.** Última oración «Lucía lo había oído entero, y no sabía de quién era.»
 
 ## AJUSTA
 

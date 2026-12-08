@@ -122,7 +122,7 @@ Pedro llegó a la estufa apoyándose en el respaldo de la silla. Los fósforos e
 
 —¿Le vio la cara?
 
-—No. Lo que él tenía delante. Y la tos. —Acercó el fósforo al papel de diario—. Aquel domingo de abril, en la cocina del Puerto, yo la toqué sin guantes. Cuando la solté, el minutero estaba una raya más adelante. Creí que me había dormido parado.
+—No. Lo que él tenía delante. Y la tos. —Acercó el fósforo al papel de diario—. Aquel domingo de abril, en la cocina del Puerto, fue lo de la raya del minutero que le conté. Creí que me había dormido parado.
 
 Cuando se dio vuelta, Lucía había anotado arriba de la hoja ese minuto del Puerto, contado por el reloj de la cocina, y debajo el minuto y seis segundos que ella le había medido en Melipal.
 

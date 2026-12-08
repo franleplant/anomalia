@@ -1,6 +1,6 @@
 # cap-25 — La cámara de frío
 
-**POV** Lucía Etchart. Lunes 6 de julio de 2026. Del ahumadero de Colonia Suiza a la ruta 40, rumbo a Dina Huapi. Texto cerrado v35.
+**POV** Lucía Etchart. Lunes 6 de julio de 2026. Del ahumadero de Colonia Suiza a la ruta 40, rumbo a Dina Huapi. Texto cerrado v37.
 
 ## Qué pasa
 
@@ -10,11 +10,9 @@ A las ocho, Lucía encuentra a Owen Dekker en el patio, donde espera desde la no
 
 Esperaron a Pedro el domingo hasta la madrugada sin un aviso. Pedro llama desde el teléfono de un remisero y llega pasado el mediodía. Se entera de lo ocurrido con el teléfono de la empresa. En la cámara de frío, deja sobre el acero las hojas ajenas en alemán que guardó Javier. Lucía alcanza a leer «Juni» en el borde que asoma del repasador. Pedro le cuenta que a principios de diciembre de 1997 entregó un sobre cerrado a Kreimer por orden verbal de su jefe y firmó la constancia. Pedro relaciona la entrega con la noche en que Raúl trabajó solo con el sobre H-9 a su lado. Lucía precisa que esa noche fue en noviembre. Pedro calcula que entregó el sobre unas semanas después. Lucía admite que sospechaba de Kreimer. Pedro se entera de la entrada nocturna al espectrómetro en abril con el usuario de Lucía y de quién le había gestionado la contraseña. Lucía dice que sabía desde abril que Kreimer había filtrado el borrador y que se guardó las preguntas sobre a quién protegía Kreimer y de quién.
 
-Lucía deja las hojas sobre la mesa, pide las llaves del auto de Facundo y le dice a Dekker que se quede. En la ruta considera llamar a Kreimer, deja el teléfono apagado y separa la llave de cinta verde de su llavero.
+Lucía deja las hojas sobre la mesa, pide las llaves del auto de Facundo y le dice a Dekker que se quede. En el semáforo del centro considera llamar a Kreimer y deja el teléfono apagado. Ya por la ruta 40 separa la llave de cinta verde y la deja sola en el asiento del acompañante.
 
-**Apertura en diálogo.** «—Es muy temprano, lo sé —dijo.»
-
-**Cierre en decisión y movimiento.** «En la recta de la estepa apretó el acelerador hasta que el volante empezó a temblarle en las manos.»
+**Apertura en diálogo. Cierre con un acto que anticipa la entrada a lo de Kreimer.** Última oración en página «Sacó del llavero la llave chica de la cinta verde y la dejó sola en el asiento del acompañante: la de la puerta de vidrio de atrás de la casa de Kreimer.»
 
 ## Imágenes ya usadas: no repetir
 
@@ -23,3 +21,4 @@ Lucía deja las hojas sobre la mesa, pide las llaves del auto de Facundo y le di
 - El repasador sobre el acero, la trucha que gira hasta mostrar el lomo y el aliento blanco hacia el techo.
 - La silla de visitas más baja, la birome roja de la tesis y el llavero contra los nudillos.
 - El mate a medio camino de la boca, los bocinazos y la llave sola en el asiento junto al volante que tiembla.
+- La trucha que gira ante el ventilador y la llave sola en el asiento del acompañante.

@@ -224,13 +224,13 @@ El joven estaba vivo y miraba a Tomás.
 
 A Tomás le tembló el farol. Se apretó contra la piedra.
 
-El muchacho miró lo que había en el cajón. Subió las gradas con los codos, los dos metros que lo separaban, se agarró del borde de la tabla y apoyó la mano en el casco. Quedó sentado contra la madera, con los ojos abiertos, a un brazo de Tomás. A la luz del farol parpadeaba muy de tanto en tanto, y el aliento le salía en un vaho corto.
+El muchacho miró lo que había en el cajón. Subió las gradas con los codos, los dos metros que lo separaban. A la luz del farol parpadeaba, y el aliento le salía en un vaho corto. Se arrimó a la madera, se agarró del borde de la tabla y apoyó la mano en el casco. Quedó sentado, con los ojos abiertos, a un brazo de Tomás.
 
-Uno de los hombres levantó el arma y se acercó al banco. El de civil subió al banco, alumbrado desde abajo por el farol que habían dejado al pie de las gradas, y miró la mano del muchacho sobre lo gris. Después le puso la mano en el caño al otro y se lo bajó.
+Uno de los hombres levantó el arma y se acercó al banco. El de civil subió al banco, alumbrado por el farol de Tomás, y miró la mano del muchacho sobre lo gris. Después le puso la mano en el caño al otro y se lo bajó.
 
 —Déjelo. Ese ya no está. —Y a todos, con la misma voz—: Que nadie se acerque al cajón.
 
-Tomás retrocedió de esos ojos que parpadeaban, pegado a la pared, un paso, otro, a lo largo del banco, hacia el lado del túnel, y tropezó contra la punta del cajón.
+Tomás retrocedió de esos ojos abiertos, pegado a la pared, un paso, otro, a lo largo del banco, hacia el lado del túnel, y tropezó contra la punta del cajón.
 
 El golpe le sube por el empeine. El lago, detrás de la piedra, se calla primero, lejos, como una puerta que alguien cierra en otra casa. Después se le va el peso del farol: la manija sigue en la mano y la mano ya no carga nada. El muchacho tiene los ojos abiertos en la luz, y Tomás espera el parpadeo siguiente, que tarda.
 

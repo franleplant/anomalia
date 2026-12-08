@@ -6,12 +6,13 @@ Lucía lo hace entrar como visita. Pedro dice que ya estuvo allí de uniforme y 
 
 Lucía vuelve tras dos horas y cuarenta y siete minutos. Explica que H-9 era el código de la piedra, tibia en 1953, de la que salió la lámina de S-114 y cuenta que vio a una chica pelada decir nombres. Ella dice «Ana Levín, Breslau.» y Pedro confirma que Javier pronuncia el nombre con la ciudad. Lucía lo anota y escribe hasta el alba.
 
-El lunes 4, a las ocho y media, el de la gerencia descubre el corte, llama al asesor e impide que Gastón entre. El asesor detiene la entrega hasta que se labre el acta. Pedro firma el egreso, identifica al acompañante como el hombre de los guantes que entró en la casa de su padre y recibe la mirada del hombre sobre el bolsillo de la astilla mientras el camión se va vacío.
+El lunes 4, a las ocho y media, el de la gerencia descubre el corte, llama al asesor e impide que Gastón entre. El asesor detiene la entrega hasta que se labre el acta con él presente. Pedro firma el egreso, identifica al acompañante como el hombre de los guantes que entró en la casa de su padre y recibe la mirada del hombre sobre el bolsillo de la astilla mientras el camión se va vacío.
 
-**Apertura:** diálogo. **Cierre:** peligro en imagen. Última oración: «Esta vez no se cuadró.»
+**Apertura en diálogo. Cierre en una imagen de amenaza.** Última oración en página «El camión arrancó hacia la Bustillo, y antes de que la cabina pasara la garita el hombre bajó la vista a la campera de Pedro, al bolsillo donde iba la astilla.»
 
 **Imágenes ya usadas: no repetir**
 
 - El punto del parte, la lluvia hecha hielo, los nudillos contra el vidrio.
 - El fondeadero de una sola boca, el café y la lapicera inmóviles.
 - La palma en el picaporte, el paraguas que gotea, la lona contra la caja vacía.
+- El remito de tres copias de colores sobre la falda del acompañante.

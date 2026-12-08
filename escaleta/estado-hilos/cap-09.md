@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-09
 
+**Vuelta 12 · v32.** Lucía anota 1 min 38 s de contacto y 41 min de ausencia. El patrón posterior da 25 min 40 s. Pedro vuelve con una hora y diez y aún no ve la cara de Javier. La segunda vuelta de llave y la planilla alineada delatan la entrada.
+
 Foto del estado del libro **después de cap-09** («En un parte no se redondea»), cotejada con el capítulo cerrado tras la gamma y la corrección v22.
 
 ## Hilos
@@ -163,8 +165,7 @@ Capítulos desde el último respiro: 0 («Yo tengo tiempo de sobra.» y la risa 
 
 ## Apertura y cierre
 
-- **Apertura en acción.** Pedro encuentra y borra las marcas en la nieve.
-- **Cierre con un dato en documento.** Último renglón «> 11/5 | 12.40 | cabaña, mesa | — | — | — | — | — | leída».
+**Apertura en acción, con las huellas de un auto en la nieve. Cierre con un dato asentado en la planilla.** Última oración en página «Ella dejó el pañuelo al lado de la planilla y, debajo del renglón del domingo, anotó la hora, las doce y cuarenta, y una sola palabra: «leída».»
 
 ## AJUSTA (para las fichas futuras)
 

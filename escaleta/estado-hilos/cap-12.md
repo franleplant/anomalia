@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-12
 
+**Vuelta 12 · v42.** El jueves filmado da 17 min 20 s para un kilo quieto un minuto. El viernes el contador vuelve al cortarse la atención antes de que la palma resbale. La bolsa de ocho kilos queda quieta treinta segundos y Pedro paga 16 min 50 s. La memoria conserva el contador. El teléfono conserva los otros dos ensayos.
+
 Recierre de la gamma (v30 de `capitulos/cap-12.md`). Del jueves 21 al domingo 24 de mayo de 2026 en Mar del Plata. El punto de vista es de Lucía, con un pasaje breve desde Pedro al volver del almacén.
 
 ## Hilos
@@ -155,7 +157,7 @@ Capítulos desde el último respiro: **0**. El caldo gallego y la llama azul ali
 
 ## Apertura y cierre
 
-**Apertura.** Orden en diálogo, «—Cállese.», con el péndulo ya en marcha. **Cierre.** Pregunta de Susana por teléfono después de contar el robo. La última oración es «¿Qué tenían esos cuadernos?»
+**Apertura.** Diálogo con el péndulo en marcha. **Cierre.** Pregunta de Susana por teléfono. Última oración «¿Qué tenían esos cuadernos?»
 
 ## AJUSTA para fotos y fichas posteriores
 

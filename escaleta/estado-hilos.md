@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-99
 
+**Vuelta 12 · v41.** El 14 de noviembre Abigail traduce el testimonio al afrikáans. El 2 de marzo la abuela oye el nombre primero por Javier y pide que lo escriba Abigail. Lucía propone a Vogel por el lugar, la edad y el contacto que vio sin identificar al hombre en Capilla. Desde el hospital, Pedro conoce el llamado desde la galería y Malena sabe que Lucía oyó el nombre.
+
 *Cien años*, epílogo. Recierre gamma sobre `capitulos/cap-99.md`. Abigail es el punto de vista de la primera escena, en la galería de su abuela a las tres de la tarde de noviembre de 2026. Keetmanshoop y el día exacto los fija la ficha. Lucía lleva la segunda escena, en Los Tilos, el martes 2 de marzo de 2027. Abigail llega a las 16.45 y Rosa fecha el nombre a las 17.20.
 
 ## Hilos
@@ -110,21 +112,21 @@ La fiesta da el último respiro. La tensión sube con el nombre en el altavoz y 
 
 Las voces de origen están en `biblia/personajes.md`. Las muestras previas conservan su ID en las fotos correspondientes.
 
-- **Abigail (cap-99).** «—Es el nombre —dijo Abigail en inglés—. Le pregunté a mi abuela si lo había dicho ella. Dice que no.» / «—¿Alguien le puede ver la cara a la mujer?» Mantiene la precisión y la economía de su voz de origen.
+- **Abigail (cap-99).** «¿Alguien le puede ver la cara a la mujer?» Mantiene la precisión y la economía de su voz de origen.
 - **La abuela de Abigail (cap-99).** «—Más atrás —dijo la abuela—. Con la lengua, no con los dientes. Parecés de Windhoek.» / «—Vos también lo decís mal. Y yo sé que es el mismo.»
-- **Lucía (cap-99).** «—La oí yo —dijo Lucía—. En septiembre. Al final, cuando ya no había nadie.» / «—Creo que el chico era Vogel —dijo—. El pasajero del submarino dijo que había nacido en Lüderitzbucht.»
-- **Pedro (cap-99).** «—Mar del Plata, por ahora, es el país.» / «—Tráigalo, Rosa —dijo.» Conserva el humor bajo y el trato de usted.
-- **Malena (cap-99).** «—Le contesté a la namibia —dijo Malena, bajo—. Que vos oíste el nombre.» / «—Dale, pa, que se derrite —dijo Malena.»
+- **Lucía (cap-99).** «En septiembre, al final, cuando los demás ya se habían despertado.» / «Creo que el chico era Vogel»
+- **Pedro (cap-99).** «Le dije que venías» / «De Los Tilos no sale.» Conserva el humor bajo y el trato de usted.
+- **Malena (cap-99).** «Que vos oíste cómo la llamaban. Nada más que eso.» / «Dale, pa, que se derrite»
 - **Javier (cap-99).** «—Sin novedad, señor —dijo Javier.» / «—Cabo. La torta.» Conserva las fórmulas de servicio al hablar con la familia.
-- **Rosa (cap-99).** «—Hoy no, mi hijo.» / «—Eso —dijo—. Eso es lo que dice.» Conserva el modo de dirigirse a Pedro y la precisión de lo que anota.
-- **La recepcionista (cap-99).** «—Don Pedro —dijo la recepcionista desde el mostrador del pasillo—. Ya que está. Lo de febrero.» Se repite la fórmula del pedido de junio de cap-24.
+- **Rosa (cap-99).** «Hoy no me lo agiten, don Pedro. Quiero que coma.» / «—Eso —dijo—. Eso es lo que dice.» Conserva el modo de dirigirse a Pedro y la precisión de lo que anota.
+- **La recepcionista (cap-99).** «Ya que está. Lo de febrero.» Se repite la fórmula del pedido de junio de cap-24.
 
 ## Motivos
 
 | motivo | dónde apareció | estado |
 |---|---|---|
 | Testigo | La peregrina, la prueba de la abuela, Javier que dice el nombre y Lucía que cuenta lo que oyó | Se paga |
-| Grabación | El teléfono de Malena empieza con la grabación apagada. El cuaderno reúne por escrito el nombre y la fecha | Eco |
+| Grabación | El cuaderno reúne por escrito el nombre y la fecha | Eco |
 | Memoria | La hermana que sobrevivió, las mujeres que guardaron el nombre y el renglón de marzo | Se paga |
 | Silencio | El nombre queda fuera del correo y de la confidencia en el hospital. Lucía dice lo que juntó sobre Vogel en octubre y calla ante la pregunta por la cara | Se carga en el cierre |
 | Guardia | Javier dice «Sin novedad, señor» y sigue con la cabeza al enfermero | Eco de hospital y residencia |
@@ -133,7 +135,7 @@ Las voces de origen están en `biblia/personajes.md`. Las muestras previas conse
 | Comida | Porotos en la galería, torta con un cien, cuchara de Javier, dátiles confitados y el renglón del almuerzo | Respiro y eco del cuidado |
 
 - **Galería de la abuela.** Chapa que cruje, tierra roja, escalón al sol, cemento bajo la silla, plato de porotos y banco de la cocina.
-- **Los Tilos.** Puerta de entrada, sala común con tele muda y ventanas abiertas, silla del lado del mar, office, mostrador del pasillo, guardia de los cuadernos, puerta del *deck* y radiador apagado.
+- **Los Tilos.** Puerta de entrada, sala común con tele muda y ventanas abiertas, silla del lado del mar, office, mostrador del pasillo, guardia de los cuadernos, puerta del *deck*.
 - **Bahía de Lüderitzbucht e isla.** En el testimonio aparecen la niebla, la isla de piedra, la galería y el chico rubio. La abuela sitúa la casa del oficial frente a la bahía.
 
 ## Relaciones
@@ -204,8 +206,7 @@ Capítulos desde el último respiro: 0 (el cumpleaños en Los Tilos).
 
 ## Apertura y cierre
 
-- **Apertura en documento.** El testimonio en inglés del diario de Windhoek se intercala con la escena de la galería. Cap-38 abre en diálogo.
-- **Cierre en imagen.** «Lucía tenía la mano en el bolsillo, sobre la astilla, y la astilla estaba tibia.»
+**Apertura en documento. Cierre en imagen.** «Lucía tenía la mano en el bolsillo, sobre la astilla, y la astilla estaba tibia.»
 
 ## Ledger
 
@@ -213,10 +214,9 @@ P-009, P-010, P-011, P-045, P-046, P-056, P-070, P-097, P-133, P-194, P-206, P-5
 
 ## AJUSTA
 
-1. **Ficha y final.** La ficha aún presenta como certeza lo que Lucía juntó en octubre. El asentimiento de Pedro está en página. La versión cerrada conserva la grabación apagada a la entrada. La ficha y el diseño aún describen la preparación de la traducción, el teléfono boca abajo, la afirmación de que Javier es el único vivo que vio la cara y hechos del lóbulo africano o del núcleo retirados en la alfa. Javier mira la puerta del enfermero.
+1. **Ficha y final.** La ficha aún presenta como certeza lo que Lucía juntó en octubre. El asentimiento de Pedro está en página. La ficha y el diseño aún describen la preparación de la traducción, el teléfono boca abajo, la afirmación de que Javier es el único vivo que vio la cara y hechos del lóbulo africano o del núcleo retirados en la alfa. Javier mira la puerta del enfermero.
 2. **Cronología.** En el hospital, Lucía le cuenta a Malena que oyó a la mujer y guarda el nombre. En octubre la edad del memo sitúa al chico hacia 1906. En noviembre la abuela le da a Abigail el año preciso. El 2/3 Lucía comparte su deducción sobre el chico y el oficial de Silesia. La abuela confirma que ella no pronunció el nombre. El calor de noviembre sitúa la escena del envío del correo. El mensaje del domingo sobre el apetito y la fecha en que apagaron el radiador pertenecen a una versión anterior.
 3. **Glosario.** El regalo se nombra como dátiles confitados. La lengua de la llamada se describe por sus chasquidos y la grafía por los signos iniciales de las dos palabras.
-4. **Puntuación del cuaderno.** El renglón del 28/3 repite las palabras de cap-11. En cap-99 el punto final está dentro de las comillas. Cap-11 y la hoja de estilo lo dejan fuera.
 
 ## Para el próximo capítulo
 

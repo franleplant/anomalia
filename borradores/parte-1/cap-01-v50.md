@@ -144,7 +144,7 @@ El estudiante se quedó con la mano en el mouse.
 
 —Kelvin —dijo Lucía, sin levantar la vista.
 
-Si el litio venía del pulido, tenía que irse con la superficie. Midió el blanco de la resina, limpió la inclusión con el haz y volvió a medir el blanco y la inclusión. En la inclusión limpia, el litio no estaba. Debajo de la contaminación, la piedra tenía iridio, y el blanco no.
+Si el litio venía del pulido, tenía que irse con la superficie. Midió el blanco de la resina, limpió la inclusión con el haz y volvió a medir el blanco y la inclusión limpia. El litio no estaba. Debajo de la contaminación, la piedra tenía iridio, y el blanco no.
 
 Lanzó un perfil en profundidad, que iba a tardar. El haz iba a comerse la inclusión hacia abajo y el equipo a seguir las dos masas del iridio, la 191 y la 193. En una roca, las dos señales tenían que bajar juntas, como dos líneas paralelas. Apoyó la lapicera en el cuaderno abierto para anotar el cráter. La lapicera tembló sobre el papel.
 

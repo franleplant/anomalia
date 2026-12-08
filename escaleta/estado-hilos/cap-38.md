@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-38
 
+**Vuelta 12 · v46.** La cadena empezó a pagar a las 00.10 del 20/9. El primer parpadeo de Lucía es a las 11.10 del 30/9. El oficial de la puerta es el que anotó a Olaciregui en el parte. El 24, Pedro declara el fragmento de Javier en poder de la familia. La carbónica destina el fragmento H-9 al archivo y la roca S-114 al lote.
+
 *La herencia*. POV de Pedro Freire. Del domingo 20 de septiembre al lunes 12 de octubre de 2026. Los de la cadena vuelven desde la madrugada del 20. Lucía vuelve el 30 a las 11.10, tras diez días y once horas. La coda va del pabellón a la Base y termina el lunes feriado en Mar del Plata.
 
 ## Hilos
@@ -244,8 +246,7 @@ Capítulos desde el último respiro: 0. El diálogo del estesudeste y el almuerz
 
 ## Apertura y cierre
 
-- **Apertura en diálogo.** «—Mirla Grünspan. Zawiercie.» El salto desde la cadena queda implícito.
-- **Cierre en consecuencia sin gancho.** Última oración «Había dormido de corrido.»
+**Apertura en diálogo. Cierre en consecuencia sin gancho.** Última oración «Había dormido de corrido.»
 
 ## AJUSTA
 

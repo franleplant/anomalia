@@ -104,7 +104,7 @@ Entra un pedazo que nadie pidió, con olor a agua quieta. Una cámara de piedra,
 
 Lucía busca entre las manos la de su padre, la que vino a pedir, y la encuentra. Es de noche, en una mesa de laboratorio, bajo una lámpara de brazo. La mano aprieta el botón de un cronómetro con el pulgar entero, y no tiembla. La cabeza de él está clara, y en la boca tiene gusto a mate frío, a nada más. Es este cronómetro, el que ella tiene en la otra mano: la misma cadena, el mismo botón duro. La mano anota la hora, «01.10», al lado de la de la partida, «22.40». Conoce la letra y conoce el renglón: es el primero del papel que guarda debajo del forro. Los ojos de él no vuelven a levantarse, y de su padre no tiene más que eso, la mano y el renglón, a la una y diez de la mañana. Quiere quedarse. La mano se va como se fueron las otras.
 
-La última es angosta, sin guante, y Lucía la conoce antes de saber por qué. Debajo, la mesa de la bomba de vacío deja de vibrar, y en la tapa de un termo el café se queda liso. Es la suya, la noche del 3 de mayo, en su laboratorio. La piedra del Umbral no estuvo nunca en esa sala ni en el auto de Pedro, y los tiene. Lo que tocó una pieza está en todas, y la mano de Pedro tiene tres semanas: la cosa sigue escribiendo.
+La última es angosta, sin guante, y Lucía la conoce antes de saber por qué. Debajo, la mesa de la bomba de vacío deja de vibrar, y en la tapa de un termo el café se queda liso. Es la suya, la noche del 3 de mayo, en su laboratorio. La piedra del Umbral no estuvo nunca en esa sala ni en el auto de Pedro, y los tiene. Lo que tocó una pieza está en todas, y la mano de Pedro tiene casi cuatro semanas: la cosa sigue escribiendo.
 
 Ya no había manos, y lo que quedaba le llegó a ella sola. Una voz de mujer cantaba lejos, sin nada que ver, en una lengua que Lucía no conocía.
 
@@ -220,7 +220,7 @@ El martes, Lucía volvió a la casa del Umbral con la tapa en el bolsillo. Ismae
 
 —La piedra está con los Hermanos, hermana. Y Julián también.
 
-Afuera frenó una *pick-up* gris plomo. Del volante bajó el americano que en la barranca se había llevado el teléfono de Lucía, con el video y las fotos de la planilla adentro. Entraron primero una mujer de tapado claro, que no se lo sacó, y un muchacho flaco con un cuaderno de tapa dura. El americano se quedó en la puerta. La mujer se sentó, dejó una tarjeta sobre la mesa, Caroline Pfister Wade y el nombre de una fundación, y le pidió a Ismael agua sin gas, si tenía, y que no estuviera fría.
+Afuera frenó una *pick-up* gris plomo. Del volante bajó el americano que en la barranca se había llevado el teléfono de Lucía, con los videos de los ensayos y las fotos de la planilla adentro. Entraron primero una mujer de tapado claro, que no se lo sacó, y un muchacho flaco con un cuaderno de tapa dura. El americano se quedó en la puerta. La mujer se sentó, dejó una tarjeta sobre la mesa, Caroline Pfister Wade y el nombre de una fundación, y le pidió a Ismael agua sin gas, si tenía, y que no estuviera fría.
 
 —Los protocolos de mi abuelo describen una piedra como la de ustedes —dijo, en un castellano cuidado, con las erres blandas—. Ofrecemos doscientos mil dólares.
 

@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-01
 
+**Vuelta 12 · v50.** Lucía pide ayuda para abrir H-41. El técnico ya trae la orden de retiro cerrado. Lucía firma que recibió la notificación y conserva las lecturas en la copia rosa. El patrón da 0,592 frente al 0,593 de tabla. En la caja 1997-3, el sobre de S-114 lleva también el rótulo H-9.
+
 Foto del estado del libro **después de cap-01** («El lote»), sobre el texto cerrado en `capitulos/cap-01.md` (v35, recierre de la beta del 2026-11-25: v32 ensamblada por el juez de v30 y v31, con las correcciones sin juez de v33 a v35; ver A-17; antes v20, recierre de la beta del 2026-11-24: copia letra por letra de v18, ver A-16; v18, cierre de la alfa del 2026-11-23: v17, ítem 2 de `informes/plan-revision.md`, LC-F y V1, más la corrección de `cap-01-v18-mecanico.md`, «la 14»; antes v16, del 2026-11-22). La v17 aprieta la sesión del TOF-SIMS y la custodia de Kreimer y resuelve los dos CORREGIR de `cap-01-v16-mecanico.md` (ver A-15). Ficha de la tercera reescritura del 2026-11-05; la v16 solo recorta y aprieta frases de v10 (ver A-14): los hechos, las cifras, las horas y las anclas no cambian. Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
@@ -130,8 +132,7 @@ Capítulos desde el último respiro: 0 (las bolas de fraile; el asiento 88 leíd
 
 ## Apertura y cierre
 
-- **Apertura:** en acción («Lucía fotografió el sello antes de tocarlo.»).
-- **Cierre:** revelación, la letra transcripta («11/97. Ir: 0,62? no cierra. R. E.»).
+**Apertura:** en acción. **Cierre:** revelación. Última oración: «11/97. Ir: 0,62? no cierra. R. E.»
 
 ## AJUSTA (para las fichas futuras)
 

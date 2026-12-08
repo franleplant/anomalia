@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-08
 
+**Vuelta 12 · v33.** En la hoja 31, Lucía registra ojos prestados que no alcanzan a leer el número, la voz alemana, la caja en la rompiente y el fósforo. Deja de fotografiar el cuaderno para la carpeta del grupo. Una mujer de botas de goma les da la llave de la cabaña. Pedro vuelve a manejar el cronómetro que usó en la sala del Centro.
+
 Foto rehecha el 2026-11-30 sobre `capitulos/cap-08.md`, después de la revisión beta. Registra solo lo que está en página hasta este capítulo; los antecedentes de otras versiones quedan en AJUSTA. Cap-08 no es el último capítulo cerrado en orden de lectura: esta foto no se copia a `escaleta/estado-hilos.md` ni se trasladan sus cambios a fotos posteriores.
 
 ## Hilos
@@ -14,7 +16,7 @@ Foto rehecha el 2026-11-30 sobre `capitulos/cap-08.md`, después de la revisión
 | H-06 Wade Meridian | Una línea: la pick-up gris plomo de culata frente al Centro, el del volante masca algo y no baja (Hollis, vis. 1); nadie la comenta | 0 |
 | H-07 El Umbral | Empieza: el video del hombre de túnica (Ismael, sin nombre), «La piedra de Huemul», «La nave», dos dedos sobre la piedra; circula en un pueblo de Córdoba | 0 |
 | H-08 La cortina de Hitler | Sin mover (el video habla de submarinos y una isla, no de Hitler) | 2 |
-| H-09 Raúl y 2003 | Lucía le presta a Pedro el cronómetro de su padre, «que nunca había prestado»; él cronometra el blanco | 0 |
+| H-09 Raúl y 2003 | Lucía vuelve a darle a Pedro el cronómetro de su padre. Él mide el blanco de cuatro minutos | 0 |
 | H-10 Pedro y la Armada | Tenue: «Mi abuelo pescaba con estos»; los nombres que Pedro dice que hay en la foto | 0 |
 | H-11 La Anomalía | Sin nombrar | 5 |
 | H-12 Hanna y los nombres | «Muchacha rapada, de perfil. Mueve los labios. Nombres, y entre los nombres, números.»; «Es schreibt mit», voz de mujer; el número cosido sobre tela gris. Lucía no lo une en página con *Ana Levín, Breslau* | 0 |

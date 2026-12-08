@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-15
 
+**Vuelta 12 · v29.** El miércoles Lucía llega al ahumadero desde la costa. El jueves recibe la llave de cinta verde. Cuando Nadia le escribe sobre Julián, Lucía relee la posdata de Yáñez y guarda la carta sin contestar.
+
 Recierre gamma sobre el texto vigente de `capitulos/cap-15.md`. Lucía lleva el punto de vista. El capítulo cierra la Parte Dos entre el miércoles 3 y la madrugada del sábado 6 de junio de 2026.
 
 ## Hilos
@@ -184,8 +186,7 @@ Capítulos desde el último respiro: **0**. Las papas, la manta y la leche dan a
 
 ## Apertura y cierre
 
-- **Apertura.** Orden en diálogo, «—Vos, pelá.»
-- **Cierre.** Correo con dos preguntas, «¿Cuánto tiempo exactamente? ¿Quién lo vio volver?» La última oración es «¿Quién lo vio volver?»
+**Apertura** Orden en diálogo, «—Vos, pelá.»
 
 ## AJUSTA
 

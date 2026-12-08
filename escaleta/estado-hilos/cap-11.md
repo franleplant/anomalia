@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-11
 
+**Vuelta 12 · v41.** Rosa muestra a Pedro y Lucía la entrada del 28 de marzo sobre el chasquido que Javier usa para llamarla. Zubiría recibió el cuaderno para destruirlo y Javier firmó como testigo. Lucía se guarda la filtración. Pedro apaga la exposición de la cocina llamando desde la vereda.
+
 Foto del texto vigente de `capitulos/cap-11.md` tras el recierre del **2026-12-02** (v30). Las consecuencias para las fotos posteriores figuran en AJUSTA.
 
 ## Hilos
@@ -149,7 +151,7 @@ Capítulos desde el último respiro: **0**. Javier da un parte de servicio y Luc
 
 ## Apertura y cierre
 
-**Apertura:** imagen quieta, astilla envuelta sobre la mesa, Javier de cara a la ventana. **Cierre:** imagen de peligro; última oración: «Pedro quedó debajo del farol, con el teléfono en la oreja.»
+**Apertura en imagen quieta. Cierre en una imagen de exposición.** Última oración en página «En toda la cuadra lo único a la luz era él, debajo del farol, con el teléfono todavía en la oreja.»
 
 ## AJUSTA para las fotos y fichas posteriores
 

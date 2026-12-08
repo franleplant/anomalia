@@ -106,7 +106,7 @@ En el medio de la mesa, sobre un paño, estaban las hojas que Pedro había traí
 
 —En alemán primero —le dijo—. Después en castellano. La palabra que no sepa, la deja en alemán.
 
-Dekker se puso unos guantes de algodón. En el medio de la primera hoja, entre dos columnas de letra de puntas, había dos palabras en mayúsculas de imprenta, apretadas hasta marcar el papel y subrayadas: NICHT ANSEHEN. Pedro se las había dicho en mayo, y ella las había traducido. Escritas, las veía por primera vez. Dekker comparó esas mayúsculas con las columnas.
+Dekker se puso unos guantes de algodón. En el medio de la primera hoja, entre dos columnas de letra de puntas, había dos palabras en mayúsculas de imprenta, apretadas hasta marcar el papel y subrayadas: NICHT ANSEHEN. Pedro se las había dicho en abril, en Melipal, y ella las había traducido. Escritas, las veía por primera vez. Dekker comparó esas mayúsculas con las columnas.
 
 —La misma mano, otra letra. Arriba hay un nombre. Dalldorf. *Ostrm.*, *Obersteuermann*. Es el navegante.
 

@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-03
 
+**Vuelta 12 · v40.** Constituyentes disuelve el fragmento completo. Lucía corta sola. Distingue la computadora del grupo de la del espectrómetro y se lleva el registro de esta última en un pendrive. Susana apaga con Lucía la estufa y cierra el broche de la campera al despedirla.
+
 Foto del estado del libro **después de cap-03** («El tercer plato»), sobre el texto cerrado en `capitulos/cap-03.md` (v6, ficha de la tercera reescritura del 2026-11-05; recerrado el 2026-11-22 en la alfa con las correcciones de v10 y el 2026-11-23 con v17, cambio 4 de la alfa; recerrado el 2026-11-25 en la beta con v29, ensamblada por el juez sobre v27/v28: ver las tres secciones de recierre al final). Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
@@ -155,8 +157,7 @@ Capítulos desde el último respiro: 0 (el mate: «Media Buenos Aires en enero s
 
 ## Apertura y cierre
 
-- **Apertura:** en diálogo: «Medilo en otro laboratorio.»
-- **Cierre:** imagen, sobre una decisión implícita (callar): «En la pantalla, la última fila seguía ahí, con su nombre.» Cierra en la fila, como pedía la ficha; la decisión de no denunciar la deduce el lector de la oración anterior («La sesión tenía su usuario y su contraseña, y el concurso era en junio.»). Desde la beta, cap-02 y cap-03 cierran los dos en un nombre leído («Se llamaba Lucía Etchart.»); cap-04 cierra en una cifra dicha (NOTA, no alerta).
+**Apertura en diálogo. Cierre en la decisión de guardar el registro.** Última oración en página «La sesión estaba a su nombre, como si la hubiera abierto ella.»
 
 ## AJUSTA (para las fichas futuras)
 

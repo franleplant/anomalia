@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-06
 
+**Vuelta 12 · v36.** La panadera le da a Tomás la pista de Huemul. Recuerda el nombre en el cajón que sacaron de la isla. Ajusta a ojo el reloj de la cocina y estima por la radio que perdió doce minutos. La carta queda sin firma debajo del reloj de bolsillo.
+
 Foto del estado del libro **después de cap-06** («La loza buena»), sobre el texto cerrado en `capitulos/cap-06.md` (v25, recierre de la beta del 2026-11-25, `borradores/parte-1/cap-06-v25.md`; antes, v14 de la alfa del 2026-11-23). Cambian, sobre v14: la lancha de enfrente alumbra la casa de Tomás y se queda; la página de testigo, más corta (sale «se lo guardaba» y el refrán del padre); la carta va directo al cajón; Hollis ya no es «alto» ni «de pelo muy corto». Ninguna ancla del ledger cambia. Ficha de la tercera reescritura del 2026-11-05. Solo lo que está en página; lo que todavía no se reveló no entra.
 
 ## Hilos
@@ -152,8 +154,7 @@ Capítulos desde el último respiro: 0 (la masa que la Chola desprecia: «Tiene 
 
 ## Apertura y cierre
 
-- **Apertura:** imagen quieta: «Tomás bajó la loza buena del aparador y lavó dos tazas que estaban limpias.»; la ladera en el vidrio. Distinta de cap-05 (continuación directa).
-- **Cierre:** decisión a medias en imagen; última oración: «Puso la carta debajo y cerró el cajón.» (la ficha pedía el cajón como última línea: está).
+**Apertura:** imagen quieta (las dos tazas, la ladera en el vidrio). **Cierre:** decisión a medias, en imagen. Última oración: «Puso la carta debajo y cerró el cajón.»
 
 ## AJUSTA (para las fichas futuras)
 

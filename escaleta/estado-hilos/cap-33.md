@@ -1,5 +1,7 @@
 # Estado de los hilos después de cap-33
 
+**Vuelta 12 · v52.** El video de Malena conserva las ofertas durante los cuatro minutos que ella pierde. Lucía releva a Pedro y vuelve a las 00.14 tras 1 h 40 min. Las miradas reducen el costo. Las cargas son la contingencia si la Custodia no hunde el casco. Tomás queda a las rodillas al lado de Malena antes de que falte el de los guantes.
+
 Recierre gamma sobre la v38 de `capitulos/cap-33.md`. Punto de vista de Lucía, noche del miércoles 22 al jueves 23 de julio de 2026. La ficha ubica los extremos hacia las 22.12 y las 02.10. La página da las horas de la planilla y la vuelta de Lucía a las 00.14.
 
 ## Hilos
@@ -247,8 +249,7 @@ Capítulos desde el último respiro: 0 (el mate de la mujer de Cosquín y la lec
 
 ## Apertura y cierre
 
-- **Apertura:** continuación directa en pleno conflicto, con el grito del hombre de los guantes mientras baja de la boca de tierra. «—¡Eslingas! —gritaba el de los guantes—. ¡Pasen eslingas por el casco, que se va al fondo!»
-- **Cierre:** peligro inmediato. La lancha vuelve por más ausentes. Las huellas del hombre de los guantes llevan hacia la ladera. Última oración: «Arriba no había ninguna luz.»
+**Apertura en diálogo en plena maniobra. Cierre en peligro inmediato.** Última oración en página «Donde había estado el de los guantes quedaba una piedra con la nieve barrida, y unas huellas que salían de ella hacia la ladera.»
 
 ## AJUSTA (para las fichas futuras)
 
