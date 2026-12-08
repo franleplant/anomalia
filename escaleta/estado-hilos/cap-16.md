@@ -2,6 +2,10 @@
 
 Foto del estado del libro **después de cap-16** («El muchacho del auto»), sobre el texto vigente de `capitulos/cap-16.md`. Recierre del 2026-12-01 tras la beta del 2026-11-30; conserva la memoria anterior y corrige las frases y hechos movidos. Primer capítulo de la Parte Tres. Solo lo que está en página; lo que todavía no se reveló no entra. `epigrafes/parte-3.md` existe: el lector ya leyó la nota de 1996 que abre el capítulo. Cap-16 **no** es el último capítulo cerrado en orden de lectura: esta foto no se copia a `escaleta/estado-hilos.md`. Citas: entre « », copia exacta del capítulo vigente; entre ‹ ›, texto de otro archivo o que salió de esta página. Las fotos de cap-17 en adelante no se reescriben; los cambios que deban tener en cuenta están en **AJUSTA**.
 
+## Recierre de la vuelta 12 (v29)
+
+Pedro recuerda el apellido de Olaciregui y su orden de esperar en 1996. A Malena le da el primer domingo como deducción y finge que lo dijo Tomás. Lo que se oye en el teléfono es el nombre de Yáñez. A Lucía le manda dos mensajes sin el relato de 1952. El detalle del amarre cambia: un cabo de popa a la roca y el otro en la proa, a pique.
+
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
@@ -72,6 +76,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-15 s
 - **Malena** (cap-16): «—Hola, pa.» / «—Yáñez con zeta —dijo Malena—. Dörr con diéresis, supongo.» / «El primer domingo de mayo del 96 fue el 5.» / «—Cuando me mentís sabés hasta los grados.» / «—Pedro.» Coincide: el dato exacto, lee lo anotado, preguntas cerradas una detrás de otra con su padre, «pa» y «Pedro». Sin ‹Te estoy grabando, eh› en este capítulo.
 - **Rosa** (cap-16, por teléfono): «—Ya me di cuenta, mi hijo» / «El caldo se lo guardo.» Coincide («mi hijo», guaraní lejos del teléfono).
 - **Olaciregui** (cap-16, en el recuerdo de Pedro): «Esperame acá».
+- **Tomás (cap-16, vuelta 12)** «—Y usted no venga más, si me hace el favor. A usted lo conocen.»
 
 ## Motivos
 

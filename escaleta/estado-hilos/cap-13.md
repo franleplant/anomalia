@@ -2,6 +2,10 @@
 
 Foto del texto vigente de `capitulos/cap-13.md`, recierre de la v28 del **2026-12-02**. Registra lo visto hasta este capítulo. El libro está cerrado hasta cap-99, por lo que esta foto no sustituye `escaleta/estado-hilos.md`. Las diferencias que afectan fotos posteriores constan en AJUSTA.
 
+## Recierre de la vuelta 12 (v38)
+
+Lucía sigue hacia la caleta por el domicilio fijado. El ensayo sin imágenes da 19 min 10 s. Pedro toma la quietud, pierde la atención al pensar en Javier y ve los dos fósforos desde otros ojos. Vuelve tras más de cinco horas. Lucía reconoce la barranca por el escalón. El marcador de P-507 enumera los videos de la cabaña, los dos ensayos de Mar del Plata y las fotos de la planilla. La memoria del contador queda con Lucía. En la guardia, Pedro vuelve a hablar a las cuatro.
+
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
@@ -71,6 +75,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-12 s
 - **Lucía (cap-13):** «—No me sirve que sobre si no sé de dónde sobra.» / «—Ahora dejo de pedir yo —dijo Lucía—. No suelto. Dejo de pedir.» Precisión y prueba incluso bajo presión.
 - **El americano (cap-13):** «—*What are you carrying?*» / «—*Out.*» Orden seca en inglés y castellano de academia; sin deriva respecto de su origen.
 - **La médica (cap-13):** «—Podría ser una amnesia global transitoria. Con lo que sé, no lo puedo asegurar.» Prudencia clínica.
+- **Hollis (cap-13, vuelta 12)** «—¿Qué lleva?» / «—Abra la guantera.»
 
 ## Motivos
 

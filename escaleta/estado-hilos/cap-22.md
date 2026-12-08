@@ -2,6 +2,10 @@
 
 Recierre gamma de *La galería*, séptimo capítulo de la Parte Tres, sobre el texto cerrado. La foto incluye el epígrafe de Pedro sobre el velorio de Silvia.
 
+## Recierre de la vuelta 12 (v47)
+
+Los dos instrumentos comprueban los doce minutos: Tomás cuenta desde el grito y Lucía lo coteja con el cronómetro. El costo de mostrar es de casi cinco horas desde el contacto, una de ellas con la mano encima. Brandt se hace el ido y un golpe le corta la atención. El fósforo identifica a Javier para el lector. H-9 y S-114 siguen ligadas por la piedra original. La señal permite enviar el pedido a Gastón. La autoría del incendio y el costo de Tomás quedan abiertos en página.
+
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
@@ -98,6 +102,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las muestras de cap-00 a
 - **El recostado** (cap-22). «—*Hilfe*.»
 - **Una voz de la excavación** (cap-22). «—Dale, que a las siete quiere ver hueco».
 - **La defensora** (cap-22, recordada por Lucía). «que es cuando le van a preguntar por Córdoba».
+- **Tomás (cap-22, vuelta 12)** «A la hora justa, fíjese, por el reloj.»
 
 ## Motivos
 
@@ -206,7 +211,7 @@ Ha pasado un capítulo desde el último respiro, en cap-21 con la Chola.
 - **A-1.** Lucía ve al muchacho del fósforo como un desconocido. La identificación con Javier paga P-100 del lado del lector.
 - **A-2.** Tomás conoce el pedido sobre la galería por lo que Lucía le anticipa bajo la visera. Ella pide a su padre ya en la cámara. El costo de las dos entradas de Tomás queda sin cifra. En el bote está helado, antes de la fiebre de cap-23.
 - **A-3.** Lucía acepta el pedido de la defensora y le oculta adónde va. Si avisó al juzgado queda indeterminado.
-- **A-4.** El mensaje de Gastón llega al teléfono de Lucía y ella responde «guardalo crudo. todo. no lo limpies». La señal se pierde después del envío, antes de que la respuesta figure como leída. Cap-37 confirma que Gastón conservó el registro.
+- **A-4.** El mensaje de Gastón llega al teléfono de Lucía y ella responde «guardalo crudo. todo. no lo limpies». La escena registra el envío. Cap-37 confirma que Gastón conservó el registro.
 - **A-5. H-9.** Lucía ve la astilla en los dedos de Raúl, junto al sobre H-9. La foto de cap-23 reúne la astilla y el pañuelo en la visión de 1997. La última aparición del pañuelo a esta altura es cap-19. La temperatura medida es la del casco en la cámara. Lucía lee la anotación de Raúl con los ojos de él, de acuerdo con su relato de cap-23.
 - **A-6. P-515.** La gamma conserva la menor profundidad de la Anomalía como explicación del mayor costo y explicita que ese costo es el que se divide por diez. La proyección de dos horas sigue dependiendo del divisor por diez sin medir. En cap-22, lo único que Lucía escribe al volver es «2 h / 5 h». Cap-23 añade la pregunta sobre el divisor en otro renglón y cap-29 la lee junto a las cifras. El ajuste a cuatro y el pago de cinco horas se sostienen.
 - **A-7. El incendio y la excavación.** La voz de la obra fija las siete como plazo para ver hueco. La identificación de quién prendió fuego a la casa pertenece al plan de la facción.

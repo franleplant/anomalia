@@ -4,14 +4,15 @@
 
 ## Qué pasa
 
-1. **Jueves.** Malena graba a Pedro y muestra un memo: MARINO era oficial naval de Informaciones; un hombre semejante a Hitler fue visto en Inalco. Pedro entrega fotos del archivo; Malena lee «5/96» y calla «Freire, P. Candidato». Él admite que manejó en 1996. Ella apaga la grabación y copia las fotos. Averiguó dónde almorzará Olaciregui el viernes.
-2. **Viernes.** Pedro apaga su teléfono: lo siguen. Ve a Olaciregui con Caroline Pfister Wade, hojeando su carpeta. Malena los fotografía y revela que el padrino le dio el dato de Huemul. Ella encontró a Zubiría en el remito y admite que dijo «De Prensa del Centro» para ocultar la intervención de Olaciregui. Pedro ata eso al hombre junto a la casa de su padre y no lo llama. Compran el pasaje del domingo; Malena elige dos fotos.
-3. **Sábado.** Caroline ofrece un lugar adelantado en una clínica de Boston para Javier, con avión sanitario, y pagar Los Tilos el lunes si Pedro acepta. Pide lo que guardó Javier y un estudio del Nahuel Huapi. Sabe que Lucía lleva la astilla y cuánto tardó en volver después de soltar el péndulo. Pedro recuerda que el video estaba en el teléfono que se llevó el americano. Caroline dice que comprada la piedra sería de ellos y que llevársela acabaría en juicio. Pedro rechaza el trato.
-4. **Domingo.** Medina pregunta por el archivo; Pedro le cuenta qué firmó Javier en 1945 y revela la lancha con buzos. Ella avisa que moverán lo de Última Esperanza. Pedro identifica a Lucía como destinataria de la carta. En el tren, Gastón avisa que Lucía irá sola a La Angostura. Pedro le pide a ella que espere sin delatar lo que le contó la teniente. El mensaje queda leído, sin respuesta. Compra el vuelo del martes.
+El jueves, Malena graba a Pedro y le muestra un memo del mismo legajo que los avisos de mayo. MARINO era un oficial argentino de Inteligencia Naval. Pasó a la embajada el aviso de que habían visto a un hombre parecido a Hitler en Inalco. La fecha de nacimiento de Tomás sale de una nota de una radio de La Angostura por sus noventa años. Pedro entrega las fotos de los legajos y admite que manejó en 1996. Malena reconoce la firma de Javier y lee el renglón de mayo de 1996.
 
-**Aprendizajes y cambio:** Pedro descubre el vínculo Olaciregui-Caroline y la aceleración de la Custodia; entrega pruebas, rechaza la oferta y viaja. Malena ve el renglón de su padre y fotografía al padrino: son socios. Medina recibe el dato de la lancha; Caroline, la negativa.
+El viernes Pedro deja el teléfono apagado y ve en el espejo del hotel a Olaciregui con Caroline Pfister Wade. Malena los fotografía. Confiesa que su padrino le dio el dato de Huemul y que ella encontró a Zubiría en el remito. Había dicho «De Prensa del Centro» para dejar al padrino afuera. Pedro piensa en el hombre que abrió la casa de Javier y calla lo de la escalera. Malena elige dos fotos.
 
-**Apertura:** diálogo, «—Te estoy grabando, eh.» **Cierre:** compra del vuelo. Última oración: «Apoyó la tarjeta en la rodilla, copió el número en la pantalla y pagó.»
+El sábado Caroline ofrece una clínica, un avión sanitario y pagar la deuda de Los Tilos. Pide lo que guardó Javier y ayuda con el estudio batimétrico. Sabe que Lucía lleva la astilla y menciona diecisiete minutos en la cocina. Pedro reconoce sus 16 min 50 s tras sostener los ocho kilos el viernes y deduce que Wade tiene el video y la foto de la planilla del teléfono robado. Caroline prefiere comprar con factura. Pedro rechaza el trato.
+
+El domingo, en Constitución, Medina le anuncia que moverán lo de Última Esperanza y que saben de la carta. Pedro le menciona la lancha con buzos. En el tren, Gastón le avisa que Lucía irá sola el lunes. Pedro le pide que lo espere y compra el vuelo del martes. Ella lee el mensaje y el capítulo termina sin respuesta.
+
+**Apertura** en diálogo. **Cierre** en silencio. Última oración «Abajo no apareció nada.»
 
 ## Imágenes ya usadas: no repetir
 

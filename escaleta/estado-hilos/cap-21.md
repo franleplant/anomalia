@@ -2,6 +2,10 @@
 
 Foto después de La boca de agua, sobre el texto vigente de `capitulos/cap-21.md`, que coincide con la v25. Sexto capítulo de la Parte Tres. Incluye el registro de Pedro en `epigrafes/parte-3.md`.
 
+## Recierre de la vuelta 12 (v35)
+
+El chofer recibe la hoja en encomiendas de la terminal de Bariloche y dice que viene de Córdoba. Tomás solo deduce que el obrero perdió un rato. Marca once minutos a ojo, ajusta dos relojes y da cuerda al de bolsillo. El péndulo del comedor coincide con la radio. Apaga la estufa ante Lucía. Cierra bajo la visera, con Tomás de espaldas, en el umbral.
+
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
@@ -86,6 +90,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de los capítulos an
 - **Lucía** (cap-21). «—Los minutos de ayer —dijo ella sin levantar la cabeza—. ¿Eran de reloj o de radio?» / «—Hoy hay luna llena —dijo ella—. A dos kilómetros, un bote en el agua se ve.» Conserva la precisión de las preguntas. Se aleja del humor de su voz de origen, en un capítulo de mediciones y respuestas cortas.
 - **El vecino** (cap-21). «—Los remos están en el galpón —dijo—. Uno tiene la pala rajada, pero rema igual.» Responde al pedido y da el dato que hace falta.
 - **Pedro** (cap-21, epígrafe). «Salí a los 4 min. No sentía las manos.» / «Mañana, a la misma hora.» El frío y el tiempo entran en el registro con la concisión de un parte.
+- **Tomás (cap-21, vuelta 12)** «—Yo ya lo toqué una vez. No lo toco más.»
 
 ## Motivos
 

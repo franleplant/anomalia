@@ -1,16 +1,16 @@
 # cap-23 — El acta
 
-**POV:** Pedro. Villa La Angostura y el Brazo, 1 al 3 de julio de 2026. V32. Cierra la Parte Tres.
+**POV:** Pedro. Villa La Angostura y el Brazo, 1 al 3 de julio de 2026. V34. Cierra la Parte Tres.
 
 ## Qué pasa
 
-El miércoles, Pedro encuentra a Tomás y la Chola frente a la casa quemada. Un agente atribuye el incendio a la estufa y escribe. Pedro piensa que quien leyera los dos mensajes del domingo sabría que Lucía llegaba primero y apaga el teléfono. En lo del vecino, Lucía cuenta los dos muertos, el reflector sobre el bote y las cinco horas que pasaron desde que tocó el casco hasta que volvió, frente a las dos que esperaba. Anota los doce minutos de ausencia tras mirar el casco y los pasos del casco a la gota quieta y a la piedra de veta blanca. Vio a su padre serrar una piedra en 1997 junto a un sobre H-9. Pedro se guarda la foto de la caja del mismo rótulo. Lucía le reprocha la visita de junio. Él responde con la hora del vuelo y el cierre de la 237. Ella anota «¿÷10? ¿menos despierto?». Esa noche Pedro los lleva a La Villa.
+El miércoles Pedro encuentra a Tomás con la Chola frente a la casa quemada. Un agente atribuye el incendio a la estufa. Pedro recuerda el aviso de Medina en Constitución y piensa que quien leyera los mensajes del domingo sabría que Lucía llegaba antes que él. Apaga el teléfono. En lo del vecino, Lucía cuenta los dos muertos, el reflector sobre el bote y las cinco horas que pasaron desde que tocó el casco. Vio a Raúl serrar una piedra junto al rótulo H-9. Pedro calla que tiene una foto de la caja del mismo rótulo. Lucía le reprocha la visita de junio y registra los doce minutos sin tocar, las distancias y su duda sobre el divisor diez. Esa noche Pedro los lleva a La Villa.
 
-El jueves, Tomás le dice solo a Pedro que apagó la estufa. Pedro ve el portón y el bote de guardia. En Parques, el guardaparque cuestiona su credibilidad. Pedro presenta el documento y firma con su grado una declaración contra el acta. El americano de El Cruce sabe de la visita. Rosa avisa que Javier pide la caja. Malena acepta venir con la cámara y oye que su padre cuenta con que lo escuchen. El video de Gastón muestra tres armas largas. Lucía reconoce al hombre del péndulo en la foto de la fundación y le escribe sobre la operadora 17. Si la muchacha del cartón figura en el protocolo, Lucía tendría un primer respaldo documental para lo que vio en la cámara.
+El jueves Tomás le dice a Pedro que apagó la estufa. Pedro encuentra el portón cerrado y un bote de guardia. Firma ante el guardaparque una declaración que contradice el acta policial. El americano de la barranca sabe que Pedro rechazó el mate. Rosa avisa que Javier pide la caja. Pedro llama a Malena para que venga con la cámara y dice que quiere que lo escuchen. En el video de Gastón hay tres armas largas. Lucía reconoce a Dekker en la página de la fundación y busca respaldo para la muchacha del cartón. Le escribe que vio a la operadora 17.
 
-El viernes, Pedro ve la camioneta judicial y le cuenta a Malena lo que Tomás vio en 1952. Tomás tiene fiebre. Pedro mide cuánto aguanta en el lago. Malena ve los planos, quiere denunciar los muertos y acepta esperar el testimonio con nombre. Pedro cuenta que el acta da por quemado un cuaderno alemán. Lucía reconoce el sello de Zubiría y, si el del recibo sobrevivió, propone buscarlo en H-41. Kreimer firmó la custodia. Un técnico de Radiológica retiró la caja.
+El viernes Pedro ve la camioneta judicial y le cuenta a Malena que Tomás presenció lo de 1952. Tomás tiene fiebre. Pedro prueba cuánto tarda en dejar de sentir los dedos en el lago. Malena lee la orden de colocar tres cargas, quiere denunciar los muertos y acepta esperar el testimonio de Tomás. Pedro habla del acta de incineración. Lucía reconoce el sello de Zubiría y propone buscar en H-41 si el cuaderno sobrevivió. Dice que Kreimer firmó la custodia.
 
-**Apertura:** diálogo del vecino. **Cierre:** acto de escritura. Última oración textual «Lucía abrió la planilla en una hoja limpia y escribió el apellido arriba de todo, en mayúsculas.»
+**Apertura** en diálogo. **Cierre** en la declaración de Lucía. Última oración «Firmó la custodia ahí mismo, en el pabellón, y un técnico de Radiológica sacó la caja en un carrito, bajo la lluvia.»
 
 ## Imágenes ya usadas: no repetir
 

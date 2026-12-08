@@ -1,2 +1,4 @@
 - **Resuelto, cap-31.** El glosario registra la primera mención del grado por Medina en cap-31 y la forma escrita del parte en cap-34.
 - **Resuelto, cap-16.** El epígrafe dice «Acompañé al C.N. a tomar el té con un anciano en Villa La Angostura. No me dejaron entrar.». El ancla de P-017 y la tabla de pistas coinciden. El texto cerrado de cap-16 es v27 y Pedro identifica allí a su jefe como Olaciregui. La cronología y el glosario distinguen ambas apariciones. El epígrafe vigente figura en `manuscrito/anomalia.md`.
+- **Resuelto, cap-20.** Malena obtiene el 9 de mayo de 1936 de una nota de una radio de La Angostura por los noventa años de Tomás.
+- **Resuelto, P-507.** Caroline dice «Diecisiete minutos, en su cocina.» El ledger registra los 16 min 50 s del ensayo del viernes con los ocho kilos de Pedro. El video y la foto de la planilla iban en el teléfono robado en la barranca.

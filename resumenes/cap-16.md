@@ -4,24 +4,20 @@
 
 ## Qué pasa
 
-La nota del 5 de mayo de 1996 dice que Pedro llevó al C.N. a tomar el té con un anciano. El lunes, Tomás Yáñez reconoce al chofer y le cierra la puerta. Pedro recuerda que su jefe era Olaciregui, el paquete de confitería y la orden de esperar. El domingo a la noche, ya perdida la visita, Pedro se lo había avisado a Rosa. Él era el cabo de guardia del recado. Vuelve a golpear: es hijo del marinero que firmó en 1945 el recibo de un cuaderno destinado a destruirse. Tomás lo deja entrar.
+El epígrafe recuerda el té de 1996. El lunes 8, Tomás reconoce a Pedro como el chofer del auto y le cierra la puerta. Pedro recuerda la orden de esperar al volante y el motor en marcha. Su jefe era Olaciregui. La noche anterior había llamado a Rosa desde El Cruce para avisar que faltó a Los Tilos. Rosa le dijo a Javier que el cabo estaba de guardia.
 
-Durante el té, Tomás lee el recibo y cuenta que en 1952 ayudó a su padre lanchero a transportar un cajón con flejes y sin luces. Iban un civil que mandaba y dos alemanes. Tomás alumbró con un farol: «A uno lo dejamos vivo.» Calla el contenido y el destino. Su padre se ahogó al año siguiente. Con los ojos en la ladera, queda inmóvil a mitad de frase; el té se enfría. Pedro lo atribuye a la edad. Tomás pide que vaya la física sola y advierte que quien llevó a Pedro ya lo conoce.
+Pedro se presenta como hijo del marinero que firmó el recibo de un cuaderno destinado a destruirse. Tomás lo deja pasar, pregunta qué significa Mro. y conoce la edad de Javier. En el té cuenta que en 1952, a los dieciséis, ayudó a su padre a llevar un cajón con flejes. Iban de noche, con un civil que mandaba y dos alemanes. Tomás sostuvo el farol, vio los tiros y oyó al alemán joven pedir ayuda. Su padre se ahogó al año siguiente. Se queda inmóvil a mitad de frase, mirando la ladera. Pedro lo atribuye a la edad porque le recuerda a Javier. Tomás pide que vaya Lucía sola, y le dice que el visitante de mayo ya había nombrado a Freire.
 
-El martes, Pedro pide a Malena que investigue al visitante anual. Ella detecta su mentira sobre 1996. Pedro redacta lo averiguado para Lucía, pero sospecha que leen su teléfono y envía solo su ubicación. Desde una playa ve una lancha sin nombre ni bandera, el cabo casi vertical y dos buzos. Infiere profundidad y lo anota en un tique.
+El martes, Pedro pide a Malena que identifique al visitante anual. Deduce el primer domingo a partir de su viaje del 5 de mayo de 1996 y finge que Tomás se lo dijo. Malena reconoce su manera de mentir. Como Pedro sospecha que leen su teléfono, borra el relato de 1952 y su antecedente de chofer. Ya había dicho el nombre de Tomás en la llamada. Lucía recibe la ubicación y la promesa de contarle más tarde.
 
-## Qué aprende cada personaje y qué cambia
+Desde una playa, Pedro observa una lancha sin bandera ni nombre, con un cabo a pique y dos buzos. Anota el rumbo y la hora en un tique.
 
-- **Pedro:** conoce parte del traslado de 1952 y ve la actividad de buceo; le debe a Tomás avisar a Lucía.
-- **Tomás:** conoce el vínculo de Pedro con Javier, Zubiría y el recibo; sabe que vino solo.
-- **Malena:** obtiene el nombre de Tomás, la ubicación del puesto y el patrón de visitas. Reconoce la mentira paterna. **Lucía:** recibe solo la ubicación de Pedro.
-
-**Apertura:** diálogo y portazo. **Cierre:** imagen. Última oración: «Cuando levantó la vista del papel, el agua junto a la piedra estaba lisa.»
+**Apertura** en diálogo y portazo. **Cierre** en imagen. Última oración «Cuando levantó la vista del papel, el agua junto a la piedra estaba lisa.»
 
 ## Imágenes ya usadas: no repetir
 
 - Mano suspendida tras el portazo; zapatos ante el piso encerado.
-- Tetera con la tapa atada; yema en la aguja del reloj.
+- Yema en la aguja larga del péndulo.
 - Ceniza; uña sobre la firma en el folio.
 - Té derramado; taza detenida mientras el vapor desaparece.
 - Gata en brazos; cordón suelto sobre el ripio.

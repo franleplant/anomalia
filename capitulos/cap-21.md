@@ -236,4 +236,4 @@ Tomás le señaló la boca con su linterna apagada.
 
 Ella lo anotó, agachó la cabeza y pasó debajo de la visera.
 
-Tomás bajó a las piedras con la linterna de mano y el reloj de su padre contra el pecho. Lo de adentro ya lo había visto una vez. Le dio la espalda a la cueva, se agachó debajo de la visera y entró para atrás, mirando el agua.
+Tomás bajó a las piedras con la linterna de mano y el reloj de su padre contra el pecho. Lo de adentro ya lo había visto una vez. Le dio la espalda a la cueva y se metió de espaldas bajo la visera, hasta el umbral, mirando el agua.

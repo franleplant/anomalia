@@ -200,4 +200,4 @@ Se levantó y fue hasta Ismael. Funes estaba a su lado.
 
 —Lo vemos con los Hermanos —dijo Ismael, más dulce.
 
-Detrás de ella, a los que no tenían manta les castañeteaban los dientes. Funes fue hasta su mochila, la abrió en el pasto y metió la mano para sacar mantas. Lucía se dio vuelta hacia el ruido del cierre, y el haz rojo del frontal fue con ella. Funes vio adónde apuntaba la luz y subió el cierre, pero antes de que llegara arriba, entre las mantas plateadas, apareció la culata de un arma, negra, con el dibujo de goma para la mano.
+Detrás de ella, a los que no tenían manta les castañeteaban los dientes. Funes fue hasta su mochila, la abrió en el pasto y metió la mano para sacar mantas. Lucía se dio vuelta hacia el ruido del cierre, y el haz rojo del frontal fue con ella. Funes vio adónde apuntaba la luz y subió el cierre. Entre las mantas plateadas, justo antes de que se cerrara la mochila, apareció la culata de un arma, negra, con el dibujo de goma para la mano.

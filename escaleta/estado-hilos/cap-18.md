@@ -2,6 +2,10 @@
 
 Foto rehecha sobre el texto vigente de `capitulos/cap-18.md` (2026-11-30). Cap-18 no es el último capítulo cerrado: `escaleta/estado-hilos.md` y las fotos posteriores no se modifican. Los datos de esta foto son posteriores a cap-18; las inferencias quedan señaladas como tales.
 
+## Recierre de la vuelta 12 (v29)
+
+Pedro cruza el parte de 4 h 11 min con los dos momentos que Lucía vio en la caleta. La lámina sale de la piedra original que llevaba el código H-9 en 1953. La caja de plomo que Pedro fotografía dice «H-9 — 1997» y queda cerrada. La fecha del préstamo de la llave llega por el registro de Los Tilos. El comunicado vuelve pública una hipótesis que en la guardia quedó sin confirmar. Cierra con la llamada de Malena, después de que Pedro repasó las fotos.
+
 ## Hilos
 
 | hilo | dónde está después de cap-18 | capítulos sin moverse |
@@ -98,6 +102,7 @@ Las líneas de cap-00 a cap-17 quedan conservadas en las fotos anteriores y la v
 - Tito (cap-18, mensaje): «¿esto es con vos?»
 
 No se advierte deriva de voz: Pedro es conciso salvo al encubrir la entrada, Basualdo habla desde el oficio, Medina desde el procedimiento y Olaciregui combina cortesía con orden.
+- **Malena (cap-18, vuelta 12)** «—Pa —dijo Malena.»
 
 ## Motivos y lugares
 

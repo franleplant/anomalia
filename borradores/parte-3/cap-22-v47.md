@@ -12,13 +12,13 @@ Adentro, al final del túnel de agua, estaba el casco, y ella venía a pedirle q
 >
 > hoy lo enterramos.
 
-Contó los días desde el 24 hasta hoy, los del teléfono apagado, y le dieron cinco. Los contó de nuevo, empezando por el miércoles, y le dieron cinco otra vez: se le caía siempre el mismo día y no sabía cuál. La tercera cuenta la dejó por la mitad.
+Contó los días desde el 24 hasta hoy y le dieron cinco. Los contó de nuevo, empezando por el miércoles, y le dieron cinco otra vez: se le caía siempre el mismo día y no sabía cuál. La tercera cuenta la dejó por la mitad.
 
 El 24, en Bariloche, el titular le había aparecido arriba de la pantalla, «Encuentran sin vida a un joven en el Uritorco», y ella había apagado el teléfono sin abrirlo. Al día siguiente la defensora le contó que la gerencia había sumado a la causa la nota del portal de Córdoba, como uso del cargo, y le pidió que no saliera de la provincia sin avisar al juzgado y que no hablara como física del Centro hasta el 4 de agosto, «que es cuando le van a preguntar por Córdoba». Lucía dijo que sí y no le dijo adónde iba.
 
 La pregunta del papel era suya. Se la había hecho a la piedra en Capilla, en voz alta, delante de veintitrés personas, con Julián a la derecha agarrándole la muñeca, y la había escrito arriba de la planilla. Él había vuelto a subir solo, a buscar a su madre con esa pregunta. El «Todo» era de él; Lucía pensó que lo había agregado para no perderla entre las manos.
 
-Debajo, en la misma pantalla, estaba el mensaje de Pedro, del domingo, leído la única vez que había prendido el teléfono.
+Debajo, en la misma pantalla, estaba el mensaje de Pedro, del domingo, que ya había leído.
 
 > No vaya sola. Espéreme: llego el miércoles. P.
 

@@ -2,6 +2,10 @@
 
 Foto vigente **después de cap-20** («Marino»), recerrada el 2026-11-30 sobre `capitulos/cap-20.md`. Quinto capítulo de la Parte Tres. Cuenta el epígrafe de cap-20 de `epigrafes/parte-3.md`. La foto de cap-19 y las de capítulos posteriores conservan su estado histórico; esta no se copia a `escaleta/estado-hilos.md` porque cap-20 no es el último capítulo cerrado.
 
+## Recierre de la vuelta 12 (v31)
+
+P-507 se paga con la ausencia de 16 min 50 s de Pedro en el ensayo de los ocho kilos del viernes. Caroline dice diecisiete minutos en castellano. Pedro deduce que oyen el teléfono y solo Medina le avisó que moverán lo del Brazo. Malena saca de una nota radial la fecha de nacimiento de Tomás. El cierre sigue a la compra del vuelo: Pedro ve el mensaje leído y sin respuesta. P-190 queda abierta desde la beta.
+
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
@@ -78,6 +82,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las de cap-00 a cap-19 s
 - **Valeria** (cap-20): «—Usted no me conoce de ningún lado —dijo.» / «—Eso no es lo que le pregunté.» / «—Van a mover lo de Última Esperanza —dijo.» / «—Desde que usted fue al Brazo, aceleraron.» **Se aleja de su voz de cap-18** a propósito: del tuteo del pabellón («Dejá eso en la caja») al «usted» (AJUSTA A-6); sigue corta y de procedimiento.
 - **La enfermera de la tarde de Los Tilos** (cap-20, sin nombre): «—Él pregunta por el cabo, don Pedro. Rosa le dice que está de guardia.»
 - **Gastón** (cap-20, por mensaje): «Mañana temprano se va a La Angostura. Dice que el viejo la espera a ella sola. No me dijo más.» Coincide (directo, sin chiste por escrito). Escribe desde un número que Pedro no tenía; no habla en escena.
+- **Caroline (cap-20, vuelta 12)** «Diecisiete minutos, en su cocina.»
 
 ## Motivos
 
@@ -185,7 +190,7 @@ Capítulos desde el último respiro: 0 (Constitución: los sándwiches de miga y
 ## AJUSTA (2026-11-30, beta)
 
 - **A-1. Vuelo comprado.** El cierre ya no queda suspendido en la copia del número de la tarjeta: Pedro «pagó». Las fotos posteriores no se reescriben; las fichas que traten el pasaje del martes deben contar la compra como un hecho.
-- **A-2. El origen de la cifra de Caroline.** «Seventeen minutes, in your kitchen» permanece; el recierre de cap-13 dejó «Los videos. Las fotos de las hojas. Todas. No subí ninguna.» sin identificar el video del jueves. La fuente precisa de Caroline queda abierta para continuidad.
+- **A-2. El origen de la cifra de Caroline.** Resuelto en la vuelta 12. Dos fuentes en el teléfono robado, el video y la foto de la planilla. La cifra alude al ensayo de Pedro del viernes con los ocho kilos.
 - **A-3. Las fotos del hotel.** P-190 sigue ABIERTA: Malena elige dos, la de la cara y la de la mano, y le reserva esta última a Pedro. La nota de cap-35 que las pagaba salió en la beta. Hace falta un pago futuro o una decisión de arquitectura. No se modifica ninguna foto posterior.
 - **A-4. Detalles que salieron de página.** La oferta de Caroline cifra el avión por encima de cien mil dólares; no da costo total. Pedro deduce la vigilancia del teléfono sin nombrar a quien dio el dato de la cuota. Gastón escribe desde un número desconocido para Pedro; la página ya no dice que su nombre aparezca en la pantalla. El tren termina con la compra del vuelo, sin llegada a Mar del Plata narrada.
 

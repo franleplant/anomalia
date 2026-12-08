@@ -178,7 +178,7 @@ Pedro guardó el recibo.
 
 —Gracias por el té.
 
-Tomás lo acompañó hasta la puerta con la gata en brazos. Afuera la luz ya bajaba por la ladera. Pedro se calzó en el escalón, apoyado en el marco.
+Tomás lo acompañó hasta la puerta con la gata en brazos. Afuera la luz caía de lado sobre la ladera. Pedro se calzó en el escalón, apoyado en el marco.
 
 —Que venga la física —dijo Tomás—. Sola.
 

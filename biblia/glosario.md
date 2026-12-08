@@ -19,7 +19,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Dalldorf | Dalldorf | el suboficial navegante del U-530 que entrega el cuaderno | — (en cap-00 sin nombre: «el de la barba», «el de la proa») | en el recibo: «el suboficial navegante del submarino alemán». Escribe en el bote sobre el muchacho del farol antes de bajar él mismo (cap-26, cap-28) |
 | Montiel | Montiel | marinero conscripto correntino, de Goya, clase 24, compañero de Javier en la caleta | cap-00 | sin nombre de pila |
 | el cabo radiotelegrafista | el cabo radiotelegrafista | marinero del puesto de San Antonio Este | — | sin nombre |
-| Tomás Yáñez | Tomás Yáñez | hijo del lanchero; n. 9/5/1936 | cap-00 | nunca «Barría» (nombre descartado, `biblia/personajes.md`) |
+| Tomás Yáñez | Tomás Yáñez | hijo del lanchero; n. 9/5/1936 | cap-00 | Malena obtiene la fecha de una nota de una radio de La Angostura por sus noventa años (cap-20). En la nota lo llaman «el lanchero más viejo del lago». Nunca Barría, el apellido descartado en personajes.md |
 | Anselmo Yáñez | Anselmo Yáñez | lanchero, padre de Tomás; muere en 1953 | cap-00 | trata de usted a su hijo; lo tutea una sola vez («No viste nada.»); «Anselmo Yáñez» una vez, en el muelle; después «el padre», «Anselmo» |
 | el doctor | el doctor | Richter, visto por Tomás en el Laboratorio 2 | cap-00 | no se lo nombra en el prólogo |
 | el de civil | el de civil | Zubiría en 1952, visto por Tomás | cap-00 | AJUSTA de cap-00: en la escena 1 el rótulo es de Vogel («El de civil bajó último»; alterna con «el del sobretodo»); en la escena 3, de Zubiría. Las fichas que citen el prólogo aclaran a quién se refiere |
@@ -29,7 +29,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Base Naval Mar del Plata | Base Naval Mar del Plata; la Base | | — | «la Base» con mayúscula |
 | San Antonio Este | San Antonio Este | puesto del destacamento; lugar del recibo | — | |
 | golfo San Matías | el golfo San Matías | | — | |
-| la playa exterior | la playa exterior | playa al pie del médano, fuera de la caleta | — | minúscula; en cap-13, «La playa de este lado de la boca de la caleta», de canto rodado y tosca |
+| la playa exterior | la playa exterior | playa al pie del médano, fuera de la caleta | — | minúscula; en cap-13, «La playa de la caleta, del lado este de la boca», de canto rodado y tosca |
 | isla Huemul | isla Huemul |  | cap-00 | «isla» en minúscula; en cap-00, «la isla Huemul» y «la isla» |
 | Laboratorio 2 | Laboratorio 2 | pabellón de Huemul | cap-00 | número en cifra |
 | estancia Dörr | estancia Dörr |  | cap-00 | con diéresis; «las casas de la estancia» (no «el casco», reservado al objeto); en cap-00, «el puesto de la estancia Dörr»; en el remitente de cap-14, en imprenta: «TOMÁS YÁÑEZ. PUESTO DE LA ESTANCIA DÖRR. BRAZO ÚLTIMA ESPERANZA. VILLA LA ANGOSTURA» (texto que se repite idéntico) |
@@ -303,7 +303,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | Freire, de *La Sonda* | «Freire, de *La Sonda*» | cómo se presentó Malena por teléfono a Lucía el viernes 17 | — | |
 | un señor Freire | «un señor Freire, por el lote.» | cómo anuncia la central la llamada de Pedro a Lucía, el martes 21 (P-154) | — | |
 | la estación magnética | la estación (magnética) | la de Gastón, en el baúl de su auto | cap-03 | distinta del magnetómetro de mano |
-| nanoteslas | nanoteslas | | cap-22 | en página por primera vez en cap-22, en el chat de Gastón («unos nanoteslas»); cap-03 y cap-10 no dan cifras del campo (recierre de cap-10, 2026-11-24: la línea de 32.000 salió) |
+| nanoteslas | nanoteslas | | cap-22 | en página por primera vez en cap-22, en el chat de Gastón (el mensaje anuncia una caída corta y una posible tormenta. La magnitud queda fuera de página); cap-03 y cap-10 no dan cifras del campo (recierre de cap-10, 2026-11-24: la línea de 32.000 salió) |
 | el pibe de kelvin | «el pibe de kelvin» | el estudiante del Balseiro, en boca de Gastón | cap-03 | minúscula |
 | el Catedral | el Catedral | el cerro Catedral | — | |
 | el Otto | el Otto | el cerro Otto | — | (ficha de cap-03); **no está en la página de cap-03**: la corrección N-1 de la deriva cambió «bajaba del Otto» por «bajaba de la cordillera» (el Otto queda al este del Centro, `lugares.md` §1) |
@@ -346,7 +346,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el reloj de pared | el reloj de pared; el del péndulo | reloj de la casa de Tomás que fue de Anselmo | cap-06 | con péndulo y puertita de vidrio; no confundir con el de bolsillo |
 | el reloj de la cocina (Tomás) | el reloj de la cocina | colgado de un clavo al lado de la alacena | cap-06 | el que Tomás atrasa al volver de una pérdida |
 | la AM de Bariloche | una AM de Bariloche | la radio de Tomás | cap-06 | en cap-06, «La radio de Bariloche» |
-| el reloj de Anselmo | el reloj de su padre, el de bolsillo |  | cap-00 | el único reloj de la casa que Tomás no pone en hora hasta cap-21; en cap-00, «el reloj de bolsillo de Anselmo, el de tapa de níquel, con un tiento por cadena»; Anselmo tiene además el reloj de pared: decir siempre «el de bolsillo» |
+| el reloj de Anselmo | el reloj de su padre, el de bolsillo |  | cap-00 | Tomás vuelve a darle cuerda en cap-21. El que marcha a la par de la radio sin ajuste es el péndulo del comedor; en cap-00, «el reloj de bolsillo de Anselmo, el de tapa de níquel, con un tiento por cadena»; Anselmo tiene además el reloj de pared: decir siempre «el de bolsillo» |
 | P. D. | P. D. | posdata de la carta de Tomás | cap-06 | con espacio entre las letras; «P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.», texto que se repite idéntico (ficha de cap-06) |
 | Sé dónde está lo que usted busca. | «Sé dónde está lo que usted busca.» | la línea de la carta de Tomás del 3 de mayo | cap-06 | texto que se repite idéntico |
 | Garmendia | Garmendia; «el Tito Garmendia»; «el Tito» | compañero de promoción de Pedro, en Punta Alta, operado de la cadera | — | pendiente del modo riesgos |
@@ -425,9 +425,9 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | cuarta | cuarta (de rumbo) | la treintaidosava parte del círculo de la rosa, en boca de Pedro | cap-13 | «Dos cuartas a babor»; Lucía: «¿Qué?» / «A la izquierda. Poco.»; un símil naval por capítulo como mucho |
 | amnesia global transitoria | «amnesia global transitoria» | el diagnóstico de la guardia (PF-07), que sale de un parte de Pedro que no termina y de lo que Lucía le dice a la médica | cap-13 | en minúscula |
 | la 23 | la 23 | la ruta de San Antonio Oeste a Bariloche | cap-13 | «por la 23», sin «ruta» |
-| What are you carrying? | «*What are you carrying?*» | lo que pregunta Hollis en la barranca | — | en cursiva, sin traducir |
+| ¿Qué lleva? | «¿Qué lleva?» | pregunta de Hollis a Pedro por la ventanilla en la barranca | cap-13 | Hollis habla castellano con acento. Sigue con «Abra la guantera.» |
 | Leave it | «*Leave it*» | lo que dice Hollis al irse | — | en cursiva, sin traducir |
-| el correntino | el correntino | Montiel, visto por Lucía en la ausencia; sin nombre en página | — | en cap-13 la palabra no está: «otro», «al chico del pañuelo», «con tonada de Corrientes» |
+| el correntino | el correntino | Montiel, visto por Lucía en la ausencia; sin nombre en página | — | en cap-13 la palabra no está: «otro», «con tonada de Corrientes» |
 | el caballero de mayo | «el caballero de mayo» | Olaciregui, en el recado del vecino; para Tomás, «el visitante» | cap-14 | solo en el recado: «Que mañana viene el caballero de mayo.»; no confundir con «el caballero» de cap-06, que es Hollis en la panadería; Tomás dice «el caballero» de Ibarra («¿Le sirvo al caballero?») |
 | el de los guantes | el de los guantes; el hombre de los guantes | Ibarra, visto por Tomás; sin nombre en página | cap-14 | la página dice «otro hombre, con guantes de cuero», después «El hombre de los guantes» y «El de los guantes»; Tomás no sabe su nombre; mudo en cap-14 |
 | el internacional | el internacional | el colectivo internacional que va a Osorno por la ruta y pasa antes del alba | cap-14 | minúscula; la página no dice «colectivo»; el chofer, sin nombre, conoce a Tomás («¡Don Tomás!») |
@@ -652,7 +652,6 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | babor; estribor; popa | babor, estribor, popa | lados del auto en la percepción de Pedro | cap-13 | minúscula |
 | amnesia global transitoria | «amnesia global transitoria» | el diagnóstico del médico de guardia (PF-07) | cap-13 | en minúscula; «Es un nombre largo para algo que suele pasar solo.» |
 | la 23 | la 23 | la ruta de San Antonio Oeste a Bariloche por la que Lucía se lleva el auto | cap-13 | «Por la 23», sin «ruta» |
-| What are you carrying? | «*What are you carrying?*» | lo que pregunta Hollis en la barranca | cap-13 | en cursiva, sin traducir; texto que se repite idéntico |
 | Leave it | «*Leave it*» | lo que dice Hollis hacia la *pick-up* al irse | cap-13 | en cursiva, sin traducir |
 | el correntino | el correntino | Montiel, visto por Lucía en la ausencia; sin nombre en página | cap-13 | «Hablaba como los de Corrientes, con la ese que se le iba.» |
 | el caballero de mayo | «el caballero de mayo» | Olaciregui, en el recado del vecino; para Tomás, «el visitante» | cap-14 | no confundir con «el caballero» de cap-06, que es Hollis en la panadería |
@@ -745,10 +744,10 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el hotel (del centro) | el hotel; «un hotel del centro» | el hotel céntrico donde Olaciregui ve a Caroline el viernes 26 y Caroline cita a Pedro el sábado 27; Caroline para ahí | cap-20 | sin nombre en página (el mensaje de Olaciregui no lo dice; Malena lo saca llamando a los dos hoteles donde él almuerza); la puerta giratoria, «la única salida del hotel a la calle»; el espejo de la barra; el ruido de cubiertos |
 | la asistente (de Caroline) | la asistente | firma el mensaje que cita a Pedro | cap-20 | sin nombre; «en un castellano sin una falta» |
 | el mensaje de la asistente | «Capitán Freire: la señora Caroline Pfister Wade le agradecería un café hoy a las cinco. Lo esperamos en el bar del hotel.» | | cap-20 | texto que se repite idéntico |
-| la clínica de Boston | «Una clínica en Boston» | lo que Caroline ofrece para Javier, con avión sanitario y un pabellón de memoria con lista de espera | cap-20 | sin nombre (INVENCIÓN NUESTRA); «El avión solo pasa de cien mil dólares. *We cover it*.» |
+| la clínica de Boston | «Una clínica en Boston» | Caroline ofrece un lugar adelantado para Javier en el pabellón de memoria y un avión sanitario con médico | cap-20 | sin nombre. Caroline dice «Solamente el avión cuesta más de cien mil dólares.» |
 | estudio batimétrico | «nuestro estudio batimétrico del lago» | lo que Wade dice estudiar en el lago (PF-05) | cap-20 | en boca de Caroline; «Profundidades.» |
-| el inglés de Caroline | *My people*; *My grandfather*; *We know your situation*.; *We checked*.; *Sorry*?; *Exactly*; *We’ll be in touch* | | cap-19, cap-20 | en cursiva, sin traducir; apóstrofo curvo (’) |
-| las frases de Caroline sobre la astilla | «*Your friend the physicist keeps it in her pocket. I know. Seventeen minutes, in your kitchen*.» / «*I’d rather have a receipt*» / «*A stone with an invoice is an asset. A stone taken is a lawsuit*.» | | cap-20 | textos que se repiten idénticos, en cursiva con la puntuación final en redonda; apóstrofo curvo |
+| diálogo de Caroline | Caroline habla castellano en el hotel | plural de empresa. Ante la pregunta por el gallego, suelta «*Sorry*?» | cap-20 | en cap-19 mezcla inglés y castellano: *My grandfather’s protocols*, *And you* |
+| los diecisiete minutos | «Diecisiete minutos, en su cocina.» | Caroline alude a la ausencia de Pedro del viernes 22/5, de 16 min 50 s, tras sostener ocho kilos durante medio minuto | cap-20 | P-507. Video y foto de la planilla en el teléfono robado en cap-13. Su propuesta distingue compra con factura de tomar la astilla |
 | «Negativo» | «Negativo» | la negativa de Pedro a Caroline, en serio | cap-20 | |
 | Constitución | Constitución | la estación de trenes de Buenos Aires: un bar en el *hall*, el andén del tren a Mar del Plata | cap-20 | sin «Plaza» ni «estación» delante |
 | el tren a Mar del Plata | el tren (a Mar del Plata) | el del domingo 28 | cap-20 | sin hora en página (el de las 14:52, `dossiers/cap-20.md`) |
@@ -767,7 +766,7 @@ Grafía canónica de nombres propios, lugares, barcos, instituciones, rangos y t
 | el volcán | «el volcán» | la erupción del Puyehue-Cordón Caulle de 2011, en boca de Tomás | cap-06 | primera vez en cap-06 («Encima había caído la ceniza del volcán.», en el pensamiento de Tomás); en boca de Tomás en cap-16; sin año ni nombre en página; la ceniza ceniza del borde del incendio |
 | la visera | la visera | la roca que tapa la boca de agua de la galería, en la ladera del Brazo; debajo, las piedras sueltas de la boca y el bote amarrado a una raíz | cap-21 | minúscula; «debajo de la visera» |
 | Correntoso | Correntoso | lugar de la costa (hipérbole de lanchero, a unos diez kilómetros: «El motor se oye hasta Correntoso.») | cap-21 | sin artículo; real (dossier) |
-| el colectivo de Chile | «el colectivo de Chile» | el internacional, en la narración de Tomás en cap-21 («el colectivo de Chile», «el de la tarde, el que iba para Chile») | cap-21 | variante admitida en la narración de cap-21 (N-3 de la foto de cap-21); en boca de Tomás, «el colectivo de Chile» sigue siendo la canónica |
+| el colectivo de Chile | «el colectivo de Chile» | el internacional, en la narración de Tomás en cap-21 («el colectivo de Chile») | cap-21 | variante admitida en la narración de cap-21 (N-3 de la foto de cap-21); en boca de Tomás, «el colectivo de Chile» sigue siendo la canónica |
 | la obra (de la ladera) | la obra; «la luz de la obra» | la reapertura de la Custodia en la parte de abajo de la ladera de enfrente: generador, compresor, hombres de casco, un cartel blanco; de noche, un reflector | cap-21 | el cartel, según el vecino: «estudio geotécnico» (minúscula, entre comillas); Tomás: «Los de la luz» |
 | el bote de remos (del vecino) | el bote (de remos); «el de remos» | el bote del vecino: dos personas y nada más («En este no entra ni un cajón de manzanas»), un remo con la pala rajada | cap-21 | distinto de la lancha del vecino (cap-31) y de la lancha de Tomás |
 | la cámara | la cámara | la cámara de piedra de la galería de 1952: piso inundado del lado del túnel, banco de roca seco medio metro más alto, el casco contra la pared | cap-22 | minúscula; el túnel de entrada desde la visera es natural, con agua a las rodillas; «el túnel viejo» es el de 1952, cerrado con tierra y puntales rotos |

@@ -2,6 +2,10 @@
 
 Recierre de la beta sobre la v24 de El acta, último capítulo de la Parte Tres. POV Pedro Freire. Del miércoles 1 al viernes 3 de julio de 2026. Cinco escenas: la costa quemada; la cocina del vecino; el traslado a La Villa y la estufa del jueves; la obra, Parques, El Cruce y los mensajes del jueves; el viernes hasta el apellido en la planilla.
 
+## Recierre de la vuelta 12 (v34)
+
+Pedro recuerda a Medina en Constitución. Lucía describe agua hasta las rodillas y limita lo del arma de Funes a la que ella vio. El jueves la Intendencia remite el informe al juzgado y el viernes llega la camioneta. Cap-28 identifica el amparo; el plazo comprimido queda como ajuste de verosimilitud. El reloj de pared de cap-30 conserva el péndulo y la caja de madera ya se perdió en el fuego. Cierra con el testimonio de Lucía sobre la custodia de H-41.
+
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
@@ -95,6 +99,7 @@ Las líneas de origen están en `biblia/personajes.md`. Las muestras de cap-00 a
 - **Hollis (cap-23, sin nombre)** «—*The ranger only had mate*» / «—*For the road, captain.*»
 - **Ismael (cap-23, en video, sin nombre)** «—Nos llamaron, hermanos, y vamos. Bajamos todos juntos al lugar donde la nave espera.»
 - Rosa se oye en narración indirecta. La mujer de la barra le dice a Pedro, también en indirecta, que el café ya está pagado.
+- **Hollis (cap-23, vuelta 12)** «Usted no aceptó el mate del guardaparque»
 
 ## Motivos
 
@@ -200,7 +205,7 @@ Capítulos desde el último respiro: 0. La Chola se instala en la falda de Malen
 
 ## Pendiente del texto cerrado
 
-- **BLOQUEANTE 1, heredado de v22.** El paso de la declaración del jueves a la presencia del Poder Judicial el viernes sigue objetado en el dossier (PROPUESTA 1), en `borradores/parte-3/cap-23-v22-continuidad.md` y en `informes/pendientes.md`. La v24 preserva la visita que pide la ficha, sin dar el trámite. Los otros tres bloqueantes de v22 se resolvieron en v24: el traslado de H-41, el dato de 1952 para Malena y la restitución literal de P-106.
+- **AJUSTA.** Sigue comprimido el plazo entre la remisión del jueves y la constatación del viernes (dossier, propuesta 1). La vuelta 12 hace visible el envío al juzgado; cap-28 establece que el Parque presentó un amparo con la declaración de Pedro.
 
 ## Para el próximo capítulo
 
@@ -210,5 +215,5 @@ Capítulos desde el último respiro: 0. La Chola se instala en la falda de Malen
 - Anclas de siembra y progreso del capítulo: P-067, P-073, P-087, P-106, P-191 y P-515. P-067 lleva ahora la réplica completa. P-106 conserva su frase restaurada en v24. Las pistas PF-03, PF-05 y PF-11 progresan con H-41, la página de la fundación y el nado.
 - Los relojes, las manos y el silencio quedaron cargados. Rotar los detalles de los lugares según esta foto y las imágenes de `resumenes/cap-23.md`.
 
-BLOQUEANTES: 1  
+BLOQUEANTES: 0  
 AJUSTA: 8

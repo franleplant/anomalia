@@ -26,7 +26,7 @@ Tomás le rascaba a la gata entre las orejas. El agente asentó la estufa como c
 
 —Llegué recién.
 
-No le correspondía hablar por Tomás, y Tomás no hablaba. Pedro se sentó en la piedra de al lado. Del otro lado del Brazo, al pie de la ladera, trabajaba un compresor. El domingo, Gastón le había escrito que Lucía salía el lunes temprano para La Angostura, y él le había contestado a ella que lo esperara, que llegaba el miércoles. Los dos mensajes del domingo habían viajado por el mismo teléfono: el que los leyera sabía que Lucía llegaba antes que él. En la estación de Mar del Plata, la teniente Medina se lo había dicho de otra manera: desde que él fue al Brazo, aceleraron. Sacó el teléfono y lo apagó.
+No le correspondía hablar por Tomás, y Tomás no hablaba. Pedro se sentó en la piedra de al lado. Del otro lado del Brazo, al pie de la ladera, trabajaba un compresor. El domingo, Gastón le había escrito que Lucía salía el lunes temprano para La Angostura, y él le había contestado a ella que lo esperara, que llegaba el miércoles. Los dos mensajes del domingo habían viajado por el mismo teléfono: el que los leyera sabía que Lucía llegaba antes que él. En el andén de Constitución, la teniente Medina se lo había dicho de otra manera: desde que él fue al Brazo, aceleraron. Sacó el teléfono y lo apagó.
 
 Entre la ceniza, donde había estado el comedor, asomaban el péndulo y la máquina del reloj de pared que Pedro había visto colgado en junio. La caja de madera se había ido con el resto.
 
@@ -46,7 +46,7 @@ A la tarde, cuando Pedro entró a la cocina del vecino, Lucía estaba sentada a 
 
 —Las manos ya me cierran. Los dedos de los pies todavía no los siento.
 
-Él se sentó enfrente. Ella le contó la cueva en pocas frases: la visera a ras del agua, el agua helada hasta la cintura, la cámara, el casco gris sobre un banco de roca, y dos muertos. Un viejo al pie del banco, en el agua baja. Un joven recostado arriba, al lado del casco.
+Él se sentó enfrente. Ella le contó la cueva en pocas frases: la visera a ras del agua, el agua helada hasta las rodillas, la cámara, el casco gris sobre un banco de roca, y dos muertos. Un viejo al pie del banco, en el agua baja. Un joven recostado arriba, al lado del casco.
 
 —¿Tomás los vio?
 
@@ -198,7 +198,7 @@ Lo puso una vez, con el volumen alto. Pedro cortaba pan en la mesada y se acerc�
 
 Detrás de él, contra una pared de piedra, había tres hombres parados. El del medio tenía una mochila colgada de un hombro, y los tres llevaban un arma larga cruzada sobre el pecho, con el pavón nuevo.
 
-—El que habla es Ismael —dijo Lucía—. En Capilla tenían una sola arma, en la mochila de Funes. Es ese, el del medio.
+—El que habla es Ismael —dijo Lucía—. En Capilla les vi una sola arma, en la mochila de Funes. Es ese, el del medio.
 
 Levantó la vista hacia Pedro. Él no supo qué le preguntaba. Ella cerró el video.
 

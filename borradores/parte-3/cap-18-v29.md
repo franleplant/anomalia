@@ -90,7 +90,7 @@ Detrás, con un broche que había dejado su óxido en las dos hojas, había otro
 
 > A. Zubiría, C.C.
 
-Pedro lo leyó por lo que no constaba. Zubiría había anotado dos horas de su reloj, la de la orden y la de encontrarlo despierto, y había escrito la resta como si hubiera estado mirando. Qué carga, no decía. Lucía había visto a su padre tirado en la arena de la caleta, con los ojos abiertos, sin moverse, y el agua hasta las rodillas. Lo había visto desde los ojos de otro hombre, de pie a su lado. Después lo había visto ya despierto, sentado con una manta, cuando bajó sin luces la camioneta del oficial. Al lado del chico, en la arena, había estado otro.
+Pedro lo leyó por lo que no constaba. Zubiría había anotado dos horas de su reloj, la de la orden y la de encontrarlo despierto, y había escrito la resta como si hubiera estado mirando. Qué carga, no decía. Lucía había visto a su padre tirado en la arena de la caleta, con los ojos abiertos, sin moverse, y el agua hasta las rodillas. Lo había visto desde los ojos de otro hombre, de pie a su lado. Después lo había visto ya despierto, apoyado en un codo con una manta, cuando bajó sin luces la camioneta del oficial. Al lado del chico, en la arena, había estado otro.
 
 Abrochada detrás, media hoja más: un acta del 18 de julio, el día del periscopio.
 

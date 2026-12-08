@@ -130,7 +130,7 @@ Lucía tenía los dedos blancos sobre la astilla. Pedro apoyó la palma encima, 
 
 —Sí.
 
-—No suelto. Dejo de pedir que se quede quieto, pero sigo con la cabeza en la piedra. Si se mueve, vuelvo.
+—No suelto. Dejo de pedir. El auto se lo dejo a usted. Sigo con la cabeza en la piedra. Si se mueve, vuelvo.
 
 Se le aflojó la cara, como cuando dejaba de contar. Por debajo cayó una piedra suelta, una sola. El auto no se movió.
 
@@ -162,7 +162,7 @@ Subieron. La *pick-up* siguió cuesta abajo, sin prender las luces, y Pedro oyó
 
 Quiso sacar la mano y la mano tardó. El viento le seguía dando en la mitad de la cara, después le dio desde más lejos, y se apagó antes que el frío.
 
-Es de noche y no hay luna. Pedro está de pie con los pies en el agua, que le tira de los tobillos, y el frío le entra por una ropa empapada que no es la suya. Delante, a un palmo, dos manos jóvenes se cierran en cueva contra el viento, y adentro raspa un fósforo. El primero se apaga. Raspa otro, y prende. Pedro conoce esas manos antes que la cara: así se prendían los fósforos en el muelle del Puerto, toda la vida. En la cabaña las vio desde atrás, con los ojos de su padre. Ahora las tiene enfrente.
+Es de noche y no hay luna. Pedro está de pie con el agua tirándole de las rodillas, y el frío le entra por una ropa empapada que no es la suya. Delante, a un palmo, dos manos jóvenes se cierran en cueva contra el viento, y adentro raspa un fósforo. El primero se apaga. Raspa otro, y prende. Después le llega el humo del cigarrillo. Pedro conoce esas manos antes que la cara: así se prendían los fósforos en el muelle del Puerto, toda la vida. En la cabaña las vio desde atrás, con los ojos de su padre. Ahora las tiene enfrente.
 
 A un costado rompe el agua contra la tosca, con el mismo golpe corto de esta tarde. Detrás de la llama hay un muchacho flaco, con la boca apretada para que no le tiemble. Tiene dieciocho años y es su padre. Lo mira a él, de frente, a los ojos.
 
@@ -216,7 +216,7 @@ Pedro subió el vidrio de su lado, que había quedado a la mitad desde la tarde.
 
 Se le fue la voz. Pedro se sacó la campera de encima y se la puso a ella sobre los hombros. Quiso subirle el cierre, y los dedos no le agarraron el tirador.
 
-—Después cambian los ojos. Estoy sentado en la arena seca, con una manta encima. Las piernas son largas, de varón, y tengo un peso contra el muslo. Baja una camioneta sin luces. Un oficial va derecho al que está a mi lado y le habla al oído. No se oye qué. El otro dice «Sí, señor», con tonada de Corrientes.
+—Después cambian los ojos. Estoy apoyado en un codo en la arena seca, con una manta encima. Las piernas son largas, de varón, y tengo un peso contra el muslo. Baja una camioneta sin luces. Un oficial va derecho al que está a mi lado y le habla al oído. No se oye qué. El otro dice «Sí, señor», con tonada de Corrientes.
 
 Pedro le buscó las manos. Ella las tenía cerradas sobre el pañuelo y no las abrió.
 

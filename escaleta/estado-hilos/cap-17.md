@@ -2,6 +2,10 @@
 
 Foto de `capitulos/cap-17.md` tras la refinado del 2026-12-07 (v39). Segundo capítulo de la Parte Tres.
 
+## Recierre de la vuelta 12 (v41)
+
+La medición térmica se hace sobre la piedra. El ensayo del jueves se verifica desde la mano abierta en el video y da 13 min 12 s. El ensayo del sábado en cap-19 responde a la hipótesis del mar. Los ausentes de la ronda no tiemblan y al hombre de polar le tiemblan los dedos cuando vuelve. La primera ronda da unas diecinueve horas en total, tres de Ismael. Las dos frases de P-054 sobre el cierre y la culata quedan literales.
+
 ## Hilos
 
 | hilo | dónde está después de cap-17 | capítulos sin moverse |
@@ -91,6 +95,7 @@ Las líneas anteriores siguen en las fotos de cap-00 a cap-16; la voz de origen 
 - El hombre de polar (cap-17): «—Frío —dijo él—. No me siento las manos.»
 
 No se advierte deriva de voz respecto de las líneas de origen: Lucía habla con medidas, Ismael en nombre del grupo, Nadia desde el cuidado, Funes desde la guardia y el visitante con dicción deliberada.
+- **Lucía (cap-17, vuelta 12)** «—Anoté lo que dijeron.»
 
 ## Motivos
 

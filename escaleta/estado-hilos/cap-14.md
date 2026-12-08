@@ -2,6 +2,10 @@
 
 Foto rehecha el 2026-11-30 sobre la beta de capitulos/cap-14.md. Registra solo lo que el lector ya vio hasta este capítulo; los hechos entre bambalinas quedan señalados como tales. Las fotos de cap-15 en adelante se conservan. Cap-14 no es el último capítulo cerrado, de modo que esta foto no se copia a escaleta/estado-hilos.md.
 
+## Recierre de la vuelta 12 (v29)
+
+Tomás mide el sábado más de doce minutos de atraso frente a los doce del 3 de mayo. El lunes reconoce el salto de luz mirando la ladera. Los buzos sondean bajo la boca vieja y él presume que buscan la cámara. El nudo de turista queda en la bita. El sobre viaja sin estampilla; el chofer promete dejarlo en Mesa de Entradas al volver de Osorno. Abre con el aviso del vecino y cierra con la respuesta de Tomás al chofer.
+
 ## Hilos
 
 | hilo | dónde está | capítulos sin moverse |
@@ -70,6 +74,7 @@ Las voces anteriores siguen en las fotos hasta cap-13. Las líneas nuevas son co
 - **Vecino del bote (cap-14):** «—Me pararon en el pueblo —dijo desde la puerta—. Que mañana viene el caballero de mayo. A la tarde.»
 - **Chofer (cap-14):** «—¡Don Tomás! ¿Se va para Chile?» / «—¿Es de amor, don Tomás?»
 - **Hombre de los guantes:** no habla.
+- **Tomás (cap-14, vuelta 12)** «—Fíjese que algo así.»
 
 ## Motivos
 
