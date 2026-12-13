@@ -6,21 +6,21 @@
 
 Lucía se cerró la campera hasta el cuello. La astilla iba en el bolsillo de adentro, envuelta en el pañuelo, contra las costillas.
 
-La gerencia la había citado ese miércoles a las nueve en la sala del TOF-SIMS, para cerrar lo de la faja 0031, la que ella había cortado el domingo 3. A las nueve y cinco entró el comisario, con dos agentes de la Federal, un perito y la orden de un juez federal. Le dio una copia. Los motivos eran los de la denuncia de la CNEA que Kreimer le había anunciado el lunes por teléfono. El comisario mandó a los agentes al pabellón viejo y siguió leyendo.
+La gerencia la había citado ese miércoles a las nueve en la sala del TOF-SIMS, para cerrar lo de la faja 0031, la que ella había cortado el domingo 3. A las nueve y cinco entró el comisario, con dos agentes de la Federal, un perito y la orden de un juez federal. Era la denuncia de la CNEA que Kreimer le había anunciado el lunes por teléfono. Lo que Lucía necesitaba saber era cuánto sabían, y el comisario se lo fue leyendo.
 
 —«Sesiones del equipo con el usuario de la investigadora, el 22 de abril a las 03.12 y el 3 de mayo en horario nocturno, la última con la observación “muestra no inventariada”».
 
-La de las tres y doce la había encontrado ella en abril, junto al cuarto pozo de S-114. Esa noche ella dormía en Melipal, y ahora le caía a su nombre. Lucía la dejó pasar.
+La del 3 era suya. La de las tres y doce la había encontrado ella misma en abril, junto al cuarto pozo de S-114, y esa noche ella dormía en Melipal. Alguien había entrado con su usuario, y ahora la cuenta le llegaba a su nombre. Para negarlo tenía que contar qué había ido a buscar en abril a esa máquina. Lucía la dejó pasar.
 
-Los agentes volvieron del pabellón viejo con el inventario del secuestro: «Se secuestran trescientas tres (303) cajas». Lucía bajó por la lista. De la H-40 se pasaba a la H-42. Faltaba H-41, la caja de plomo que en abril se había llevado Protección Radiológica: figuraba en la planilla del lote y no en el inventario.
+—¿Y esa muestra? —preguntó el comisario.
 
-—Acá dice «muestra no inventariada» —dijo el comisario—. ¿Y esa muestra?
-
-La muestra era la astilla de Pedro, que la noche del 3 había dado 0,731 al lado de la lámina de S-114. La tenía contra las costillas.
+Era la astilla de Pedro, la que la noche del 3 había dado 0,731 al lado de la lámina de S-114. La tenía contra las costillas.
 
 —Era de un particular. Se la devolví.
 
-El perito pasó el detector por la sala y después por delante de ella, a la altura del bolsillo. El aparato dio el fondo, nada más. El comisario consultó a la fiscalía por teléfono, de espaldas, y dictó para el acta que la doctora la había devuelto «sin aportar datos de su identidad». Del estante se llevaron en una caja de cartón sus cuadernos, del 2009 al año pasado. El de este año estaba en la cabaña. El lote Huemul quedó en depósito judicial, a disposición de la fiscalía, y el camión que el lunes 4 había venido a llevarse el lote ya no tenía a qué volver.
+El perito pasó el detector por la sala y al final por delante de ella, a la altura del bolsillo. El aparato dio el fondo, nada más. El comisario consultó a la fiscalía por teléfono, de espaldas, y dictó para el acta que la doctora había devuelto la muestra «sin aportar datos de su identidad».
+
+En media hora se llevaron en una caja de cartón sus cuadernos, del 2009 al año pasado; el de este año estaba en la cabaña. El lote Huemul quedó en depósito judicial, y el camión que el lunes 4 había venido a llevárselo ya no tenía a qué volver.
 
 Kreimer llegó cuando bajaban las cajas, sin la bolsa de la panadería con que entraba siempre a su oficina. Le aseguró al comisario que nadie había cuidado ese material como la doctora, y pidió que constara que «el Centro tiene ofrecidos fondos de la Fundación Pfister para equipar estas salas con cámaras y con un registro como corresponde». El comisario no lo anotó. Kreimer la llevó hasta la ventana y le habló más bajo.
 
@@ -28,7 +28,9 @@ Kreimer llegó cuando bajaban las cajas, sin la bolsa de la panadería con que e
 
 —Gracias, Osvaldo.
 
-Lucía terminó de leer el acta y la firmó.
+El acta terminaba con el inventario del secuestro: trescientas tres cajas. Lucía buscó una sola. De la H-40 se pasaba a la H-42. La H-41, la caja de plomo que en abril se había llevado Protección Radiológica, era del lote y no estaba en el acta. Para el juzgado no había existido nunca, y nadie iba a salir a buscarla.
+
+Si preguntaba por la caja que faltaba, el comisario le iba a preguntar por qué le importaba tanto una caja de plomo, y después por el bolsillo. Lucía firmó debajo de su mentira.
 
 Antes de que se fueran, alguien de la gerencia le dio en mano la resolución de la CNEA. La suspendía mientras durara la causa y dejaba «en suspenso» su postulación al concurso de junio. La firma digital era de esa misma mañana, de antes de que llegara el comisario. Era la primera vez que la gerencia le contestaba algo antes de que ella preguntara.
 
@@ -40,9 +42,9 @@ Llamó a la defensoría oficial desde la escalera. La defensora quiso saber, ant
 
 En el pasillo, del teléfono de uno de Administración salía la voz del hombre de la túnica: «La piedra de Huemul». El muchacho bajó el volumen cuando ella pasó.
 
-De su oficina sacó la carpeta gris de la caja 1997-3, los papeles de su padre, lo único del lote que la causa no le había sacado. Salió con la carpeta y con la valija del contador de radiación del grupo. El de la gerencia la vio pasar con las dos cosas y no le reclamó ninguna.
+De su oficina sacó lo único del lote que la causa no le había sacado, la carpeta gris de la caja 1997-3, con los papeles de su padre, y la valija del contador de radiación del grupo. El de la gerencia la vio pasar con las dos cosas y no le reclamó ninguna.
 
-Manejó hasta Melipal. Desde el martes dormía otra vez en su casa: con la denuncia encima, una cabaña pagada en efectivo podía leerse como una fuga. Pedro no había querido. La había llevado hasta la puerta y había vuelto a Los Coihues, porque el sedán blanco lo seguía a él. La astilla la tenía ella, que era la que medía.
+Desde el martes dormía otra vez en Melipal: con la denuncia encima, una cabaña pagada en efectivo podía leerse como una fuga. Pedro no había querido. La había llevado hasta la puerta y había vuelto a Los Coihues, porque el sedán blanco lo seguía a él. La astilla la tenía ella, que era la que medía.
 
 * * *
 
@@ -52,19 +54,19 @@ Pedro le escribía una vez por día, siempre lo mismo.
 
 Ella contestaba «Sí». En el teléfono tenía, además, dos llamadas perdidas de «M. Freire, *La Sonda*». No devolvió ninguna.
 
-El jueves a la noche abrió la carpeta gris en la mesa de la cocina. En el sobre de S-114 estaba la letra de su padre: «11/97. Ir: 0,62? no cierra. R. E.». Su padre le ponía la hora a todo, y ese sobre no tenía ninguna. Fue al cronómetro de la repisa a ver si su padre guardaba ahí las horas. Lucía lo sacó del estuche. El forro de pana del fondo hacía una loma en una esquina: algo plano lo empujaba de abajo. Lo levantó con la uña.
+El jueves a la noche abrió la carpeta gris en la mesa de la cocina. En el sobre de S-114 su padre había escrito «11/97. Ir: 0,62? no cierra. R. E.»: había medido esa misma muestra en el 97 y tampoco le había cerrado. Pero su padre le ponía la hora a todo, y ese sobre no tenía ninguna. Las horas estaban en otra parte. Lucía bajó de la repisa el cronómetro de él y lo sacó del estuche. El forro de pana del fondo hacía una loma en una esquina.
 
-Había un papel doblado chico, amarillo en los dobleces, con la letra apretada de su padre. Tres noches de noviembre del noventa y siete, con dos horas anotadas en cada una. La primera decía «18/11/97, 22.40 a 01.10». Abajo, en lápiz:
+Abajo había un papel doblado chico, amarillo en los dobleces, con la letra apretada de su padre. Tres noches de noviembre del noventa y siete, con dos horas en cada una. La primera decía «18/11/97, 22.40 a 01.10». Abajo, en lápiz:
 
 > en Constituyentes, la mitad
 
-Eran pares, como los que ella había anotado en el cuaderno la noche del 3: la hora en que se iba y la hora en que volvía. Si los de su padre eran lo mismo, en Bariloche se quedaba ido dos horas y media, y en Constituyentes, en Buenos Aires, la mitad. Entre una ciudad y otra cambiaba el campo magnético. Para saber si la Anomalía era más honda en Constituyentes necesitaba los datos de Gastón.
+Lo copió en la hoja de las pruebas y dejó su letra al lado de la de él. Eran pares como los que ella había escrito la noche del 3, en la sala del espectrómetro: la hora en que se iba y la hora en que volvía. Si eran eso, su padre se iba: la primera noche, dos horas y media en Bariloche, y en Constituyentes, en Buenos Aires, la mitad. Nunca se lo había dicho.
 
-Copió el papel en la planilla y dejó su letra al lado de la de él. Después le escribió a Gastón.
+Si allá costaba la mitad porque la Anomalía era más honda, los números los tenía Gastón, que había armado la estación del campo. Le escribió esa misma noche.
 
 * * *
 
-Él contestó con un lugar y una hora. El viernes a las cinco la esperaba en un banco de la costanera, con dos cafés en vasos de papel y un puñado de servilletas. No se hablaban desde que ella, delante del grupo, lo había acusado de pasarle al portal el gráfico del iridio, el de «La física de los marcianos». Facundo le había dicho que le pidiera perdón, y ella seguía sin pedírselo. Ahora la suspendida era ella, y Gastón, que había armado la estación del campo, tenía los números que necesitaba.
+Gastón contestó con un lugar y una hora: el viernes a las cinco, en un banco de la costanera. Llegó con dos cafés en vasos de papel y un puñado de servilletas. Delante del grupo, ella lo había acusado de pasarle al portal el gráfico del iridio, el de «La física de los marcianos». Facundo le había dicho que le pidiera perdón, y ella seguía sin pedírselo. Ahora la suspendida era ella, y venía a pedirle algo.
 
 Le dio un café.
 
@@ -72,23 +74,27 @@ Le dio un café.
 
 —La Anomalía —dijo Lucía—. Con números.
 
-Gastón dibujó la costa, de Ushuaia a Buenos Aires, y en la esquina de la misma servilleta, África. Después una sola línea cerrada, con forma de poroto, que se comía media Patagonia, cruzaba el mar y terminaba al sudoeste de África. Adentro marcó dos cruces, los dos puntos donde el campo era más débil: una frente a la costa argentina y otra cerca de África.
+Gastón dibujó en una servilleta la costa, de Ushuaia a Buenos Aires, África en la esquina, y entre las dos una mancha con forma de poroto que se comía media Patagonia y cruzaba el mar. Adentro marcó dos cruces, donde el campo era más débil: una frente a la costa argentina, otra cerca de África.
 
-—Esta línea la dibujamos nosotros, que conste, para ponernos de acuerdo, porque el campo no sabe dónde termina. Cuanto más adentro, más hondo. —Golpeó la cruz de África con la birome—. Desde hace unos años son dos. La de allá se ahonda más rápido que la nuestra. En algún momento esto se parte. —Pasó la birome por la cintura del poroto—. Acá. Dos líneas, dos Anomalías. Y camina, además, veinte kilómetros por año para el oeste, que yo digo que algún día la tenemos en Santiago.
+—La línea la dibujamos nosotros, que conste, porque el campo no sabe dónde termina. Cuanto más adentro, más hondo. —Golpeó la cruz de África con la birome—. Desde hace unos años son dos. La de allá se ahonda más rápido que la nuestra. En algún momento esto se parte. —Pasó la birome por la cintura del poroto—. Acá. Y camina, además, veinte kilómetros por año para el oeste, que yo digo que algún día la tenemos en Santiago.
 
-Al lado de cada ciudad anotó un número: la intensidad del campo. Cuanto más bajo, más honda la Anomalía. El de Mar del Plata era más bajo que el de Bariloche.
+—¿Y Buenos Aires?
 
-—Mar del Plata está más adentro que nosotros.
+Gastón anotó al lado de cada ciudad la intensidad del campo: más débil en Mar del Plata que en Bariloche, y más débil todavía en Buenos Aires.
 
-—Y Buenos Aires, más todavía. ¿Para qué lo querés?
+—Mar del Plata está más adentro que nosotros. Buenos Aires, más todavía. ¿Para qué lo querés?
 
 —Para una cuenta.
 
 —A mí me sacaron el usuario el 30 a la noche. Y me sacaron del lote. Osvaldo dijo que lo iba a ver, y no lo vio. —Dejó el vaso en el banco—. ¿Vas a decir que la figura no la pasé yo?
 
-Lucía sabía quién la había pasado. Se lo había dicho el que la pasó, esa misma noche. Tenía el vaso vacío en la mano y lo aplastó contra la rodilla.
+Lucía sabía quién la había pasado. Se lo había dicho Osvaldo esa misma noche, en Dina Huapi: si contaba que había sido él, ella se quedaba sin el único que la defendía adentro. Tenía el vaso vacío en la mano y lo aplastó contra la rodilla.
 
-Gastón juntó las servilletas, las guardó en el bolsillo de la campera roja y se fue por la costanera sin apurarse. En el auto, antes de prender el motor, Lucía copió los números de memoria en el dorso de la resolución de la CNEA.
+Gastón esperó lo que tarda un colectivo en pasar.
+
+—Ya sé —dijo—. Para una cuenta.
+
+Juntó las servilletas, las guardó en el bolsillo de la campera roja y se fue por la costanera sin apurarse. Los números se iban con él. En el auto, antes de prender el motor, Lucía los escribió de memoria en el dorso de la resolución de la CNEA.
 
 * * *
 
@@ -152,7 +158,7 @@ Pedro se lo dijo el sábado, con el primer gris en la ventana de la cabaña. A l
 
 —Fui a comprar pan. Déjeme decirlo en orden.
 
-Lucía puso sobre la mesa el papel de su padre y la bolsa del pan con el guante adentro, y le contó lo del supermercado, con las horas.
+Le contó lo del supermercado, con las horas, y dejó sobre la mesa la bolsa del pan con el guante adentro.
 
 Pedro miró el guante a través de la bolsa y después le miró la muñeca. Tenía las marcas de cuatro dedos, moradas.
 
@@ -162,17 +168,15 @@ Pedro miró el guante a través de la bolsa y después le miró la muñeca. Ten�
 
 —Le pregunté si le duele.
 
-—Un poco. —Le corrió el papel de su padre—. Esto es de mi papá.
+—Un poco. —Le puso delante el papel de su padre—. Esto es de mi papá.
 
 Pedro lo leyó sin tocarlo.
 
-—¿La mitad de qué?
+—Creo que mi papá se iba, como yo —dijo Lucía—. Acá, una noche, dos horas y media; en Constituyentes, la mitad. Gastón dice que Buenos Aires está más adentro de la Anomalía que nosotros, y Mar del Plata queda entre las dos. Si mi papá midió bien, más adentro cuesta menos.
 
-—Si es lo que creo, del tiempo que se quedaba ido. Acá, dos horas y media. En Constituyentes la Anomalía es más honda, y Mar del Plata está entre las dos. Si mi papá midió bien, más adentro cuesta menos.
+—Por algo no se lo dijo. —Pedro tardó en seguir—. ¿Y si midió mal?
 
-—¿Y si midió mal?
-
-—Lo mido yo. Lo mismo que acá: el kilo de yerba quieto un minuto. Donde sea más hondo, y comparo cuánto tiempo me deja ida.
+—Lo mido yo. Lo mismo que acá: el kilo de yerba quieto un minuto, donde sea más hondo, y comparo cuánto tiempo me deja ida.
 
 —¿Y si la llama el fiscal y usted está a mil kilómetros?
 
@@ -182,6 +186,6 @@ Pedro descolgó las llaves del clavo de la puerta.
 
 —En Mar del Plata tengo casa. Y está mi padre. —Se puso la campera—. Usted mide. Yo lo voy a ver.
 
-Lucía iba a contestarle, pero Pedro salió. Afuera arrancó el motor. Lucía juntó en el bolso la planilla, el papel de su padre, la resolución y la bolsa del pan. El auto echaba humo blanco en la escarcha. Tiró el bolso al asiento de atrás, con el guante en la bolsa del pan, y se agachó a la ventanilla de Pedro, con la muñeca contra el pecho.
+Lucía iba a contestarle, pero Pedro salió. Afuera arrancó el motor, y el auto echó humo blanco en la escarcha. Ella metió en el bolso el papel de su padre y la resolución con los números de Gastón en el dorso. Tiró el bolso al asiento de atrás, con el guante en la bolsa del pan, y se agachó a la ventanilla de Pedro, con la muñeca contra el pecho.
 
 —Usted maneja.
