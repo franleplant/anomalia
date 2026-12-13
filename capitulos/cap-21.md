@@ -60,35 +60,11 @@ Mide todo, le había dicho el marino retirado a principios de mes. Y el visitant
 
 —Un compañero del Centro. Sabe adónde vine. A qué, no.
 
-—Le escribí también lo de los relojes.
+—Hay otro que sabía que usted venía —dijo Tomás—. A principios de mes estuvo un caballero de la Armada. Retirado, dijo. Se sentó ahí donde está usted, y yo le dije que la esperaba a usted. Sola.
 
-—Entonces empecemos por ahí. —Abrió una planilla sobre la mesa—. ¿Cuánto le atrasa cada uno? ¿Desde qué año?
+La física sacó el teléfono, lo prendió, buscó algo y lo leyó. Después lo guardó en el bolsillo de la campera, donde asomaba la punta de un sobre. Tomás conoció la letra del sobre: era la suya.
 
-—El de la cocina, el que más. Empezó hace seis o siete inviernos, con dos o tres minutos por día, y este otoño ya no me alcanzaban los dedos. El de la mesa de luz, la mitad. El del comedor no atrasa nada.
-
-—¿Nada?
-
-—Es el de mi padre. Ese no lo pongo en hora.
-
-—¿Y usted se da cuenta cuando le pasa?
-
-—A veces. Esta mañana, sí.
-
-Ella levantó la vista de la planilla.
-
-—Llevé el té hirviendo a la ventana —dijo Tomás—. Enfrente, en la obra, había un muchacho con la pala arriba. Soplé el té, y el té estaba frío y el muchacho en el suelo. Con la radio me dio once minutos.
-
-—¿Enfrente dónde?
-
-—La ladera, señora. A dos kilómetros, por agua.
-
-La física anotó los once minutos y se dio vuelta en la silla, hacia la cortina que tenía a la espalda, y se quedó así un momento. Tomás le dejó tomar el té.
-
-—A principios de mes vino un caballero de la Armada —dijo—. Retirado, dijo. Se sentó ahí donde está usted, y yo le dije que la esperaba a usted. Sola.
-
-La lapicera quedó quieta arriba de la planilla. La física sacó el teléfono, lo prendió, buscó algo y lo leyó. Después lo guardó en el bolsillo de la campera, donde asomaba la punta de un sobre. Tomás conoció la letra del sobre: era la suya.
-
-—¿Qué día vino? —dijo ella.
+—¿Qué día vino?
 
 —El segundo lunes del mes.
 
@@ -96,21 +72,53 @@ La lapicera quedó quieta arriba de la planilla. La física sacó el teléfono, 
 
 —Lo que dura un té.
 
-El caballero era Freire, el que en mayo del 96 había traído al visitante de los mayos en auto y se había quedado toda la tarde al volante con la radio prendida. Lo del 96, que se lo contara él. Tomás no se metía entre dos que todavía se tenían que hablar.
+—¿Y qué le contó usted, en ese té?
 
-—Hace unos días, en Córdoba, toqué la piedra de la ronda —dijo la física—. De lo mismo que salió de Huemul: está más caliente que el aire, siempre. Vi una cámara de piedra con dos cuerpos en el piso. ¿Dónde es?
+—Eso pregúnteselo a él, señora.
+
+—Se lo estoy preguntando a usted.
+
+Tomás le llenó la taza.
+
+—Freire tampoco me lo contó —dijo ella.
+
+Freire era el que en mayo del 96 había traído al visitante de los mayos en auto y se había quedado toda la tarde al volante con la radio prendida. Lo del 96, que se lo contara él. Tomás no se metía entre dos que todavía se tenían que hablar.
+
+Después ella le preguntó por los relojes, que él le había nombrado en la carta. El de la cocina había empezado a atrasarse hacía seis o siete inviernos, dos o tres minutos por día, y este otoño ya no le alcanzaban los dedos. El de la mesa de luz, la mitad.
+
+—¿Y el del comedor?
+
+—Nada. Es el de mi padre. Ese no lo pongo en hora.
+
+—¿Usted se da cuenta cuando le pasa?
+
+—A veces. Esta mañana, sí. Llevé el té hirviendo a la ventana. Enfrente, en la obra, había un muchacho con la pala arriba. Soplé el té, y el té estaba frío y el muchacho en el suelo. Con la radio me dio once minutos.
+
+—¿Enfrente dónde?
+
+—La ladera, señora. A dos kilómetros, por agua.
+
+La física se dio vuelta en la silla, hacia la cortina que tenía a la espalda, y le puso la mano en el borde de la tela.
+
+—¿Desde cuándo la tiene cerrada?
+
+—Desde esta mañana.
+
+Ella sacó la mano de la cortina sin correrla. La física se volvió hacia él.
+
+—Hace unos días, en Córdoba, toqué la piedra de la ronda. De lo mismo que salió de Huemul: está más caliente que el aire, siempre. Vi una cámara de piedra con dos cuerpos en el piso. ¿Dónde es?
 
 La Chola dormía en la silla de al lado. Tomás la levantó y se la puso en la falda.
 
 —No sé dónde es eso.
 
-Le pasó la mano por el lomo, contra el pelo, que a la gata no le gustaba.
+—Está enfrente —dijo ella.
+
+Tomás le pasó la mano a la gata por el lomo, contra el pelo, que no le gustaba.
 
 —¿Y usted qué quiere ver ahí?
 
-La física cerró la planilla con la lapicera adentro y la tuvo debajo de la mano.
-
-—Hasta mañana no tengo cómo volver —dijo—. Si usted me deja, me quedo.
+—Hasta mañana no tengo cómo volver —dijo ella—. Si usted me deja, me quedo.
 
 —Hay cama.
 
@@ -156,9 +164,9 @@ Se levantó antes del alba y corrigió los relojes con la radio. El de bolsillo,
 
 * * *
 
-El martes amaneció con la primera aguanieve. La física se sentó a la mesa de la cocina sin sacarse la campera, con la planilla abierta.
+El martes amaneció con la primera aguanieve. La física pasó la mañana en la mesa de la cocina, sin sacarse la campera, con una planilla abierta y los once minutos de él. Le hizo una sola pregunta.
 
-—Los minutos de ayer —dijo sin levantar la cabeza—. ¿Eran de reloj o de radio?
+—Los minutos de ayer. ¿Eran de reloj o de radio?
 
 —De radio. El reloj lo atrasé yo, a ojo.
 
@@ -186,7 +194,7 @@ El vecino miró hacia la punta, para el lado del muelle de Tomás, donde estaba 
 
 —Los remos están en el galpón. Uno tiene la pala rajada, pero rema igual.
 
-A la vuelta, la física lo esperaba en la puerta con la planilla doblada en la mano.
+A la vuelta, la física lo esperaba en la puerta.
 
 —¿Por qué no la suya?
 
