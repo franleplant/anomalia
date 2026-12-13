@@ -158,7 +158,7 @@ La familia de Batán no existía. Pedro se la había inventado el domingo, delan
 
 Su padre dormía en la silla, vuelta hacia la ventana. Tenía la foto del muelle en la falda, boca abajo, con la mano encima. La manta se le había caído al piso. Pedro se la dejó al alcance de la mano y puso los alfajores en la mesa de luz.
 
-En el estacionamiento no arrancó. Su padre sabía de la astilla más de lo que podía decir, y alguien de Informaciones había venido a buscarla. En la campera llevaba el recibo de 1945, con la firma de A. Zubiría y la de su padre de testigo. La misma firma cerraba, en la nota de Malena, el remito de las cajas de Huemul que catalogaba en Bariloche Lucía Etchart. Si alguien podía decirle qué era la astilla, era quien tenía las piedras sobre la mesa.
+En el estacionamiento no arrancó. Su padre sabía de la astilla más de lo que podía decir, y alguien de Informaciones había venido a buscarla. El recibo de 1945 llevaba la firma de A. Zubiría y la de su padre de testigo. La nota de Malena ponía la misma firma en el remito de las cajas de Huemul, y esas cajas las catalogaba en Bariloche Lucía Etchart. Si alguien podía decirle qué era la astilla, era quien tenía las piedras sobre la mesa.
 
 A media tarde llamó al Centro Atómico y pidió por ella. Le mencionó a Zubiría como entrada; cuando le dijo que lo otro no era para el teléfono, ella le cortó.
 
@@ -252,7 +252,7 @@ Sacó la cadena, salió al porche en medias y se agachó junto a la baranda. Le 
 
 —9,7.
 
-Repitió las dos mediciones. Desde arriba, Pedro vio repetirse en la pantalla los mismos dos números. Ella siguió agachada junto a la baranda más de lo que hacía falta.
+Repitió las dos mediciones. Desde arriba, Pedro vio volver a la pantalla los mismos dos números. Ella siguió agachada más de lo que hacía falta.
 
 —¿Eso es mucho?
 
