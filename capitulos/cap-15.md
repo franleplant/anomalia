@@ -76,69 +76,75 @@ Era la de la puerta de atrás, la de vidrio, de la casa de Dina Huapi.
 
 * * *
 
-A la noche, Facundo entró a la cámara de frío a colgar las truchas del día siguiente, y la puerta de chapa se cerró detrás de él. Lucía dijo que se iba a acostar. Gastón estaba secando la tabla del pan.
+A la noche, Facundo entró a la cámara de frío a colgar las truchas del día siguiente, y la puerta de chapa se cerró detrás de él. Lucía dijo que se iba a acostar.
 
-—Sentate un minuto.
+—Sentate un minuto —dijo Gastón.
 
-—Mañana. Estoy muerta.
+Había despegado la figura de la heladera y la tenía sobre la mesa larga, con el dedo en el pie. Ahí, dentro de un recuadro, decía «tres corridas; 15/4, 22.41».
 
-—Un minuto.
+—¿A quién le mandaste esto?
 
-Despegó la figura de la heladera y la puso sobre la mesa larga, al lado de la tabla. En el pie, dentro de un recuadro, decía «tres corridas; 15/4, 22.41».
-
-—Esta caja la hacés vos, en el visor de la oficina —dijo Gastón—. Les escribís a los PDF en el margen igual que a los cuadernos. El 29 de abril, a las tres y veinte, yo cerré tu borrador en la compartida. Ese cierre figuraba en la hoja que me pusiste delante del grupo. Y el pie era el viejo, sin caja. Y Facundo que me pega esto en la heladera para que me ría, y yo me reía, te juro que me reía todas las mañanas con la leche en la mano, hasta que hoy la miré de cerca y…
-
-Se calló, con el dedo sobre el recuadro.
-
-—¿A quién se lo mandaste?
+Lucía no se sentó. Tenía la campera puesta, y en el bolsillo, la llave de la cinta verde.
 
 —A la revista.
 
-—Antes de la revista.
+—Esta caja la hacés vos, en el visor de la oficina. —Gastón no levantó el dedo—. El 29 de abril, a las tres y veinte, yo cerré tu borrador en la compartida, y ese es el acceso a mi nombre que me pusiste delante del grupo. Ese borrador tenía el pie viejo, sin caja. Lo que salió en los portales no salió de mi pantalla. Facundo me pegó esto en la heladera para que me riera, y me reía, te juro, hasta que hoy lo miré de cerca. ¿A quién se lo mandaste antes?
 
-Lucía tenía la campera puesta, y en el bolsillo, la llave de la cinta verde. Cerró la mano alrededor.
+Lucía cerró la mano alrededor de la llave.
 
-—A Osvaldo.
+—A Osvaldo. A la revista no le llegó antes que a los portales.
 
 Gastón levantó el dedo de la hoja.
 
-—El PDF con la caja se lo mandé el 29 a la tarde, a él solo —dijo Lucía—. A la revista todavía no le había llegado cuando salió en los portales. El 30 de abril, en su cocina, me dijo que la había pasado él.
+—¿A él solo?
 
-—Y vos me acusaste delante de todos. —Gastón se paró, y la silla se fue para atrás—. Por esa hoja me suspendieron el usuario, y me dejaste cinco semanas ir a la biblioteca a cargar los datos a mano, y anoche te sentaste a pelar en esta mesa y yo te tiré la manta, ¡yo te tiré la manta, Lucía, y vos sabías!
+—A él solo, el 29 a la tarde. Al otro día, en su cocina, me dijo que la había pasado él.
+
+—Al otro día. —Gastón se paró, y la silla se fue para atrás—. Vos lo sabés desde el 30 de abril. Por esa hoja me suspendieron el usuario, me dejaste cinco semanas ir a la biblioteca a cargar los datos a mano, y anoche te sentaste a pelar en esta mesa y yo te tiré la manta, ¡yo te tiré la manta, Lucía, y vos sabías!
 
 Barrió la tabla del pan con el brazo. La tabla pegó contra la estufa y cayó boca abajo, entre las migas.
 
 La puerta de chapa se abrió y salió Facundo, con un repasador en las manos. Gastón lo miró, y Facundo se quedó en la puerta.
 
-Lucía apretó la llave. En abril, en la cocina de Dina Huapi, Osvaldo le había dicho que Gastón tenía marido y tenía amigos, y que el Centro tardaba una semana en enterarse de lo que supiera Gastón. Horas antes, en el mirador, le había dado la llave, por si le pasaba algo.
+—El lunes lo digo en el grupo —dijo Gastón—. Con la hoja y con la fecha.
+
+—No.
+
+—¿No? ¿Vos me vas a decir a mí que no?
 
 —Ya sé lo que te hice —dijo ella—. No lo digas. Todavía no. A nadie.
 
 —¿Por qué?
 
-La mano de Lucía siguió en el bolsillo. Gastón miró la figura. La dobló en cuatro y la volvió a poner en la heladera, con el mismo imán.
+Lucía apretó la llave. En abril, en la cocina de Dina Huapi, Osvaldo le había dicho que Gastón tenía marido y tenía amigos, y que el Centro tardaba una semana en enterarse de lo que supiera Gastón. Esa tarde, en el mirador, el mismo Osvaldo le había dado la llave de su casa, por si le pasaba algo. Si Gastón hablaba, Osvaldo lo sabía en una semana, y ella todavía no sabía si el hombre de la llave la cuidaba o la vigilaba.
+
+No contestó. Gastón esperó con las dos manos en el respaldo de la silla. Después miró la figura, la dobló en cuatro y la volvió a poner en la heladera, con el mismo imán.
 
 * * *
 
-El viernes a la mañana Gastón le dejó un mate al lado de la planilla y salió para el Centro sin una palabra sobre la noche, y Lucía no le preguntó qué iba a decir allá. Abrió la hoja del 17 de mayo, la de la isla que le había descrito Javier. La caleta le había dado la playa, pero no de dónde había salido la astilla, y esa isla era la única pista que le quedaba. Al lado de su «dunas y niebla: no cuadra» escribió «¿Huemul?». Huemul era de piedra y no tenía dunas, pero era la isla que tenía a mano, y de las agencias de la costanera ninguna tenía lancha a Huemul en junio.
+El viernes a la mañana Gastón le dejó un mate al lado de la planilla y salió para el Centro sin una palabra sobre la noche. Lucía no le preguntó qué iba a decir allá.
 
-Gastón volvió al mediodía con un sobre grande de Mesa de Entradas, a nombre de Lucía. Dijo que lo había sacado del casillero del grupo, donde se le juntaba la correspondencia desde que no iba.
+Le quedaba una sola pista, y era mala. La caleta le había dado la playa de Javier, pero no de dónde había salido la astilla, y lo único que apuntaba a otra parte era la isla de dunas y niebla que Javier había descrito en Los Tilos el 17 de mayo. Huemul era de piedra y no tenía dunas, y aun así se preguntó si esa isla podía ser Huemul. Llamó a las agencias de la costanera, y ninguna tenía lancha a Huemul en junio.
+
+Gastón volvió al mediodía con un sobre grande de Mesa de Entradas que se le había juntado a ella en el casillero del grupo.
 
 —El López se tapó entero —dijo—. Esta noche hiela.
 
-Adentro venía una nota de Personal: el jurado del concurso sesionaba el martes 16, y su postulación seguía «en suspenso» mientras durara la causa. En una cédula del juzgado la citaban a declaración indagatoria el martes 4 de agosto.
+Personal le avisaba que el jurado del concurso sesionaba el martes 16 y que su postulación seguía «en suspenso» mientras durara la causa. En una cédula del juzgado la citaban a declaración indagatoria el martes 4 de agosto.
 
-Al fondo había un sobre chico, sin estampilla. Adelante decía «A la física del Centro Atómico, la de la televisión. Bariloche». Atrás, en una imprenta grande de chico de escuela: «TOMÁS YÁÑEZ. PUESTO DE LA ESTANCIA DÖRR. BRAZO ÚLTIMA ESPERANZA. VILLA LA ANGOSTURA». Lucía lo abrió con el cuchillo de las papas. La carta estaba escrita a pluma y fechada el 3 de mayo.
+Al fondo había un sobre chico, sin estampilla, «A la física del Centro Atómico, la de la televisión». Atrás, en una imprenta grande de chico de escuela, venía el remitente: «TOMÁS YÁÑEZ. PUESTO DE LA ESTANCIA DÖRR. BRAZO ÚLTIMA ESPERANZA. VILLA LA ANGOSTURA». Lucía lo abrió con el cuchillo de las papas. La carta estaba escrita a pluma y fechada el 3 de mayo.
 
 > Sé dónde está lo que usted busca.
 
-Se llevó la mano al bolsillo del pantalón, donde tenía la astilla en el pañuelo, y la dejó ahí. Abajo venía una posdata sobre unos relojes que se atrasaban, y en el renglón que había quedado libre, en birome y apretado, otra línea:
+Se llevó la mano al bolsillo del pantalón, donde tenía la astilla en el pañuelo, y la dejó ahí. Abajo venía una posdata sobre unos relojes que se atrasaban, y en el renglón libre entre las dos, agregada en birome y apretada, otra línea:
 
 > Venga sola.
 
 —Eso es lo que pasan en el noticiero —dijo Gastón— la semana antes de que encuentren a alguien en un pozo.
 
-Lucía lo tomó en serio. Para sacar a alguien de su escondite, ella habría escrito eso mismo, con esas dos palabras. La habían alcanzado dos veces en tres semanas, en el súper y en la barranca, y el americano de la barranca se había llevado su teléfono con las fotos de la planilla: cualquiera que lo hubiera abierto sabía qué buscaba ella.
+—Ya sé.
+
+Para sacar a alguien de su escondite, ella habría escrito esas mismas dos palabras. En tres semanas la habían alcanzado dos veces, en el súper y en la barranca, y el americano de la barranca se había llevado su teléfono con las fotos de la planilla: cualquiera que lo hubiera abierto sabía qué buscaba ella.
 
 A la tarde llamó a Pedro desde el inalámbrico del ahumadero.
 
@@ -154,7 +160,7 @@ A la tarde llamó a Pedro desde el inalámbrico del ahumadero.
 
 —Entonces no le cuesta nada mandármela.
 
-Le sacó una foto a la carta y otra al sobre, con el remitente para arriba, y se las mandó desde el teléfono nuevo. Sabía adónde iban: al teléfono desde el que había llamado a su madre aquel jueves, tres días antes del garaje. Abajo escribió «Otra de un loco. No la contesto.» Si alguien leía ese teléfono y la carta era una trampa, iba a leer las dos cosas: que le había llegado y que ella la tiraba. Con el remitente iba también el nombre de un hombre que quizá no mentía. Pero sin ver el sobre Pedro no podía decirle nada, y no tenía a nadie más a quien mostrárselo.
+Le sacó una foto a la carta y otra al sobre, con el remitente para arriba, y se las mandó desde el teléfono nuevo. Sabía adónde iban: al teléfono desde el que había llamado a su madre aquel jueves, tres días antes del garaje. Abajo escribió «Otra de un loco. No la contesto.» Si alguien leía ese teléfono y la carta era una trampa, iba a leer las dos cosas: que le había llegado y que ella la tiraba. Si no era una trampa, acababa de mandarle a quien leyera el nombre de un hombre que quizá no mentía. Pero no tenía a nadie más a quien mostrársela.
 
 —La fecha es de hace un mes —dijo Pedro cuando le llegaron— y el sobre no tiene estampilla. A esto lo trajo alguien en mano.
 
@@ -162,19 +168,25 @@ Le sacó una foto a la carta y otra al sobre, con el remitente para arriba, y se
 
 Cortó. Dejó la carta en la otra punta de la mesa larga, lejos de la planilla.
 
-A las dos de la mañana del sábado, con la manta en los hombros y la casa dormida, buscaba en su correo algo que no fuera Huemul. Arriba de todo estaban las fotos de las once hojas del manuscrito alemán, las que se había mandado a sí misma en abril, y la letra seguía sin dejarse leer. Para traducirlas tenía que pasárselas a alguien del Centro que leyera alemán viejo, con la causa abierta y su nombre en una cédula. La última vez que le había mandado un archivo a una sola persona, había salido en los portales. Las dejó donde estaban. Más abajo, sin abrir, había un mensaje del miércoles, de una Nadia Acosta, desde Rosario, con un video adjunto.
+* * *
+
+A las dos de la mañana del sábado, con la manta en los hombros y la casa dormida, buscaba en el correo algo que no fuera Huemul. Arriba de todo estaban las fotos de las once hojas del manuscrito alemán, las que se había mandado a sí misma en abril. Para leerlas tenía que dárselas a alguien del Centro que supiera alemán viejo, y la última vez que le había mandado un archivo a una sola persona había salido en los portales. Las dejó donde estaban.
+
+Más abajo, sin abrir, había un mensaje del miércoles, de una Nadia Acosta, desde Rosario, con un video.
 
 > Doctora, perdone que le escriba así. El del video es mi hermano. Desde que volvió le tomo el pulso y la temperatura. Soy enfermera y no sé qué tengo que anotar.
 
-En el video estaba el hombre de túnica del mantel de croché, el que Facundo le había mostrado en mayo tocando una piedra oscura. Ahora el canal tenía nombre, Comunidad del Umbral, y él también: Ismael, de Capilla del Monte, en Córdoba. Hablaba en plural. Los esperaban arriba, en el cerro, la noche del sábado 20; el domingo 21 a las cinco y veinticuatro empezaba el invierno, y ellos iban a estar despiertos para recibirlo. Al final le dejaba la silla a un chico flaco, de unos veinte años.
+En el video estaba el hombre de túnica que Facundo le había mostrado en mayo, el que tocaba una piedra oscura sobre un mantel de croché. Ahora el canal tenía nombre, Comunidad del Umbral, y él también: Ismael, de Capilla del Monte, en Córdoba. Los esperaban arriba, en el cerro, la noche del sábado 20; el domingo 21 a las cinco y veinticuatro empezaba el invierno, y ellos iban a estar despiertos para recibirlo. Al final le dejaba la silla a un chico flaco, de unos veinte años.
 
 —Soy Julián, de Rosario. Yo crucé el Umbral. Pedí permiso a los Hermanos, toqué la piedra y me fui, y cuando volví habían pasado horas, horas, y para mí fue nada. Volví con la boca tan seca que no podía hablar, con las manos heladas, y con una cosa que no sé decir. Como que alguien me estaba leyendo.
 
-Lucía paró el video. A ella le había pasado en la sala del Centro, al levantar la mano de la astilla: casi tres horas de cronómetro que a ella no le habían llegado a una, y adentro un péndulo de bronce clavado en la mitad del arco, visto desde unos ojos más altos que los suyos. Al pie de la hoja había escrito «Me estaban leyendo». Abrió la planilla en la hoja de Los Coihues, donde estaban las tres ausencias con sus horas perdidas. El frío en las manos no lo había anotado. Se lo acordaba.
+Lucía paró el video.
+
+En mayo, en la sala del Centro, al levantar la mano de la astilla, el cronómetro había corrido casi tres horas que a ella no le habían llegado a una, y adentro había visto un péndulo de bronce clavado en la mitad del arco, desde unos ojos más altos que los suyos. En la planilla, al pie de esa noche, había escrito «Me estaban leyendo». El frío en las manos no lo había anotado. Se lo acordaba.
 
 Buscó en el teléfono la foto de la carta y agrandó la posdata. Los relojes de esa casa se atrasaban desde hacía unos años.
 
-«La piedra de Huemul», la había llamado Ismael en mayo. De dónde la había sacado no lo sabía; el nombre se lo podía haber puesto él. Pero si a Julián le había sacado horas, con la boca seca y las manos heladas, a lo mejor era del mismo material que la astilla del pañuelo, y entonces había más de un pedazo suelto. Otro, cerca de un puesto en el Brazo, le podía atrasar los relojes a Yáñez. O eso quería alguien que ella creyera. A Huemul no había cómo cruzar, y a Pedro ya le había dicho que no iba a contestar la carta. A la piedra de Ismael, en Capilla, se llegaba en colectivo. Un chico que decía «horas, horas» no era una medición.
+«La piedra de Huemul», la había llamado Ismael en mayo, y el nombre se lo podía haber puesto él. Pero a Julián le había sacado horas, con la boca seca y las manos heladas, como la astilla a ella. Si la piedra de Ismael era del mismo material, la astilla no era el único pedazo suelto. Y si había dos, podía haber otro cerca de un puesto en el Brazo, atrasándole los relojes a Yáñez. O eso quería alguien que ella creyera. A Huemul no había cómo cruzar, y a Pedro ya le había dicho que la carta no la iba a contestar. A la piedra de Ismael, en Capilla, se llegaba en colectivo. Y un chico que decía «horas, horas» no era una medición.
 
 A las tres le contestó a Nadia.
 
