@@ -110,7 +110,7 @@ Sirvió. El té salió negro, y no le ofreció azúcar ni leche.
 
 —Testigo —dijo Tomás—. ¿El papel lo trae?
 
-Pedro puso el recibo sobre el mantel, en su folio de plástico, del lado del viejo. Tomás siguió con la uña la firma torcida de abajo.
+Pedro le dejó el recibo delante, en su folio. Tomás siguió con la uña la firma torcida de abajo.
 
 —Mro. ¿Qué es Mro.?
 
@@ -232,7 +232,7 @@ Pedro no contestó. Apagó las balizas.
 
 —Pedro.
 
-Cortó sin despedirse. Abrió la conversación con Lucía y escribió.
+Cortó sin despedirse y le escribió a Lucía.
 
 > Lucía: el de la carta existe y no está loco. Estuve con él. Me contó a medias lo que vio en el 52 y dice: «Que venga la física. Sola».
 
@@ -240,7 +240,7 @@ Cortó sin despedirse. Abrió la conversación con Lucía y escribió.
 
 Borró la última línea, entera.
 
-Releyó lo que quedaba. «A usted lo conocen», le había dicho el viejo en la puerta. Si en El Cruce sabían adónde había ido sin que él lo dijera, el que lo había nombrado en mayo podía saber más. Ese teléfono lo podía estar leyendo cualquiera. El nombre de Tomás se lo había dicho a Malena en voz alta por ese mismo aparato, hacía un minuto, y eso ya no tenía arreglo. Lo que había contado el viejo, y su pedido, podía guardarlos para decírselos a Lucía en persona. Borró el resto.
+«A usted lo conocen», le había dicho el viejo en la puerta. Si en El Cruce sabían adónde había ido sin que él lo dijera, el que lo había nombrado en mayo podía saber más. Ese teléfono lo podía estar leyendo cualquiera. El nombre de Tomás se lo había dicho a Malena en voz alta por ese mismo aparato, hacía un minuto, y eso ya no tenía arreglo. Lo que había contado el viejo, y su pedido, podía guardarlos para decírselos a Lucía en persona. Borró el resto.
 
 Antes de escribir lo otro miró por el espejo. La ruta estaba vacía hasta la curva de atrás, negra de agua.
 
@@ -252,10 +252,10 @@ Lo mandó. Bajó por la huella hasta un ensanche, a un kilómetro de la casa del
 
 Enfrente, casi contra la piedra, había una lancha. Pedro la buscó con los prismáticos chicos que llevaba en el bolso. Era una lancha de trabajo, sin nombre en el casco y sin bandera.
 
-Estaba amarrada por la popa a la roca, con un cabo corto. En la proa, un hombre largaba otro cabo, mano sobre mano, y ya había largado demasiado cabo para fondear tan cerca de la costa. En una costa con playa debajo, ese cabo habría quedado tendido hacia afuera. Este bajaba a pique: el ancla tenía que estar muy abajo, al pie mismo de la ladera.
+Estaba amarrada por la popa a la roca, con un cabo corto. En la proa, un hombre largaba otro cabo, mano sobre mano, y ya había largado demasiado cabo para fondear tan cerca de la costa. Fondeaban sobre el punto exacto que había mirado el viejo, y el cabo no se abría hacia afuera. Este bajaba a pique: el ancla tenía que estar muy abajo, al pie mismo de la ladera.
 
 En la borda se sentaron dos hombres de negro, con capucha y tanques. Se dejaron caer de espaldas y el agua gris los borró.
 
-Pedro tomó el rumbo de la lancha con la brújula del teléfono y lo anotó con la hora en el dorso del tique del hotel: «Mar. 9/6. Lancha sin nombre, rumbo 300° desde la playa, contra la ladera. Mucho cabo. Cae a pique. 2 buzos. 11.40».
+Pedro tomó el rumbo con la brújula del teléfono y lo anotó en el dorso del tique del hotel: «Mar. 9/6. Lancha sin nombre, rumbo 300° desde la playa, contra la ladera. Mucho cabo. Cae a pique. 2 buzos. 11.40».
 
 Cuando levantó la vista del papel, el agua junto a la piedra estaba lisa.
