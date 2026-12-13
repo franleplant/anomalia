@@ -16,7 +16,7 @@ Kreimer entró y se sentó en la silla de las visitas sin que ella se la ofrecie
 
 —El patrón da bien. Si fuera el equipo, el patrón daría mal.
 
-—O el equipo se equivoca solo con lo raro, que es justo lo que no tenemos para calibrarlo. Para eso está Constituyentes, en Buenos Aires: Química analítica disuelve el pedazo entero y mide el iridio de todo junto: las capas se pierden, y entra también la roca de alrededor. Si les da cerca de 0,73, lo raro está en la piedra y no en tu máquina. Si les da 0,593, revisás tus corridas y vemos cuánto pesó la roca.
+—O el equipo se equivoca solo con lo raro, que es justo lo que no tenemos para calibrarlo. Para eso está Constituyentes, en Buenos Aires. Química analítica disuelve el pedazo entero y mide el iridio de todo junto. Las capas se pierden, y entra también la roca de alrededor. Si les da cerca de 0,73, lo raro está en la piedra y no en tu máquina. Si les da 0,593, revisás tus corridas y vemos cuánto pesó la roca.
 
 —Disuelven —dijo Lucía—. Es la única muestra que tengo.
 
@@ -44,7 +44,7 @@ Lucía dejó la mano sobre la carpeta gris. Él miró la carpeta y no preguntó.
 
 —Mandámelo hoy —dijo Kreimer, y se levantó—, que a la tarde los llamo y les explico que es tuyo y que tiene apuro.
 
-Esa tarde, en la mesada de preparación, Lucía cortó sola un fragmento de S-114 con un tercio de la inclusión. Un testigo habría preguntado por qué esa piedra y no otra de las trescientas tres cajas. Se quedó con la lámina de la cara pulida y sus tres pozos, rotuló el fragmento S-114-B, y en la nota para Química analítica pidió la relación entre los dos isótopos del iridio y nada más. Del sobre no escribió una palabra. Si la cifra volvía igual, iba a volver limpia, medida por gente que no conocía la letra de nadie.
+Esa tarde, en la mesada de preparación, Lucía cortó sola un fragmento de S-114 con un tercio de la inclusión. Un testigo habría preguntado por qué esa piedra y no otra de las trescientas tres cajas. Se quedó con la lámina de la cara pulida y sus tres pozos. Al fragmento lo llamó S-114-B, y a Química analítica le pidió la relación entre los dos isótopos del iridio y nada más. Del sobre no escribió una palabra. Si la cifra volvía igual, iba a volver limpia, medida por gente que no conocía la letra de nadie.
 
 Kreimer la llamó desde el auto: el resultado estaría el martes 28, como mucho. La carpeta gris fue al cajón de abajo del escritorio, y el cajón, con llave.
 
@@ -228,7 +228,7 @@ Sacó la lámina del desecador. Estaba en su hueco, con la cara pulida hacia arr
 
 El grano ocupaba el centro de la pantalla, oscuro sobre la roca clara. Ahí estaban sus pozos, tres cuadrados de veinte micrones de lado. Junto al tercero había un cuarto.
 
-Contra la escala, a ojo, tenía el mismo lado que los suyos. Giró el foco hasta traer nítido el fondo de sus pozos, que eran igual de hondos. Para traer el del cuarto tuvo que seguir girando. No lo midió.
+Contra la escala, a ojo, tenía el mismo lado que los suyos. Giró el foco hasta traer nítido el fondo de sus pozos, que eran igual de hondos. Para traer el del cuarto tuvo que seguir girando. No lo midió. Era más hondo.
 
 En la computadora del espectrómetro, la que no salía de esa sala, abrió el registro de sesiones. Debajo de sus tres sesiones de abril había una fila más: «22/04/2026 · 03.12 · 04.40 · letchart · S114_perfil_04».
 
