@@ -2,7 +2,7 @@
 
 —Cállese.
 
-Pedro le venía explicando por qué las lanchas amarillas del puerto salían todas juntas, y se calló. Era jueves, en la cocina de su departamento de Mar del Plata, con la escollera en la ventana. Del extractor colgaba el péndulo de un kilo, ya hamacándose, y el teléfono de Lucía lo filmaba apoyado contra el azucarero. Pedro iba a mirarla mientras ella no estuviera. Era el ensayo de la cabaña, el mismo kilo quieto el mismo minuto, pero más adentro de la Anomalía. Con los valores de campo de Gastón, la cuenta decía que en esa cocina le iba a costar dieciocho minutos y cuarenta y ocho segundos de ausencia.
+Pedro le venía explicando por qué las lanchas amarillas del puerto salían todas juntas, y se calló. Era jueves, en la cocina de su departamento de Mar del Plata, con la escollera en la ventana. Del extractor colgaba el péndulo de un kilo, ya hamacándose, y el teléfono de Lucía lo filmaba apoyado contra el azucarero. Era el ensayo de la cabaña, el mismo kilo quieto el mismo minuto, pero más adentro de la Anomalía. Si lo hondo del campo abarataba la astilla, acá tenía que cobrar menos: con los valores de Gastón, la cuenta decía dieciocho minutos y cuarenta y ocho segundos de ausencia. Pedro iba a mirarla mientras ella no estuviera.
 
 Desató el pañuelo y, en la bajada, apretó la astilla contra la pesa con la palma. El péndulo se clavó en el aire. Contó sesenta y apartó la mano.
 
@@ -10,27 +10,29 @@ No hubo nada en el medio. La palma se despegó de la pesa y, en el mismo gesto, 
 
 —No la toqué —dijo—. Le hablé un poco, al principio.
 
-Lucía fue al teléfono y llevó el video hasta el cuadro en que la mano se le abría. En el cuadro siguiente la pesa ya seguía la bajada con la velocidad que traía, sin arrancar de cero. Ella estaba de pie junto a la mesada, con los ojos abiertos y sin parpadear. La voz de Pedro decía su nombre dos veces, y después una mano de él le pasaba por delante de la cara. Ella no la seguía.
+En el video, la pesa salía de la mano abierta con la velocidad que traía, sin arrancar de cero. Lucía estaba de pie junto a la mesada, con los ojos abiertos, y una mano de Pedro le pasaba por delante de la cara sin que ella la siguiera.
 
 —Ya sé. Está en el video.
 
 —¿Cuánto?
 
-—Espere.
+—Diecisiete minutos y veinte.
 
-De la mano abierta al primer parpadeo había diecisiete minutos y veinte segundos. En la cabaña habían sido veinticinco y cuarenta. Más hondo, más barato: eso se cumplía. Pero también era menos que la cuenta: sobraba un minuto y medio, y los números de Gastón no tenían de dónde sacarlo. Esa cocina tenía algo que la cabaña no tenía, a una cuadra. Lo escribió debajo de la cuenta:
+En la cabaña habían sido veinticinco minutos y cuarenta segundos. Más hondo, más barato: eso se cumplía. Pero la cuenta pedía casi diecinueve: la astilla le había cobrado de menos, y sobraba un minuto y medio que el campo no explicaba. Abajo de la cuenta escribió:
 
 «más hondo: confirma. Y algo más: ¿el mar?».
 
 —¿Qué es lo del mar? —preguntó Pedro.
 
-—Todavía no sé.
+—Lo único que tiene esta cocina y la cabaña no. Está a una cuadra.
 
 —El mar no entra en una cocina. Ni con sudestada.
 
-Había una manera de saberlo sin ir a ningún lado. En noviembre del 97 su padre había medido en Constituyentes, en Buenos Aires, más adentro todavía que Mar del Plata en el poroto de Gastón, y sin mar. Con las horas de sus cuadernos y el campo de aquel año, que Gastón tendría, podía hacer para él la misma cuenta. Si a él no le había sobrado nada, lo que sobraba en esa cocina podía ser del mar. Los cuadernos estaban en el garaje de su madre.
+—Por eso el signo. Mi padre midió en Constituyentes, en noviembre del 97. En Buenos Aires, más adentro que acá, y sin mar. Si Gastón me consigue el campo de ese año y a él la cuenta le dio justa, el mar podría explicar la diferencia.
 
-—Présteme el teléfono —dijo—. El mío está ocupado.
+—¿Y si le sobró?
+
+—Entonces es otra cosa, y no sé cuál. Los cuadernos están en el garaje de mi madre. —Le tendió la mano—. Présteme el teléfono. El mío está ocupado.
 
 Marcó en el de Pedro el fijo de su madre. Mientras sonaba, metió la mano en el bolsillo derecho de la campera, el del broche, y tocó algo que no era suyo: una llave con un cartoncito atado con hilo de bordar. Decía «Garaje», en la letra de maestra de su madre. Se acordó del broche: en abril, al despedirla, su madre se lo había cerrado con un golpecito seco, la mano cerrada sobre algo.
 
@@ -70,9 +72,9 @@ Del otro lado se arrastró una silla.
 
 * * *
 
-El viernes, en la misma cocina, Lucía quiso saber si la astilla también aquietaba lo que no se veía. Se sentó a la mesa y abrió la valija del contador de radiación del grupo, la que nadie le había reclamado el día de la suspensión, y prendió el audio. El sol daba en el centro del mantel. Con la sonda al aire, el aparato soltaba un clic, y al rato otro: el fondo, la radiación que llega de todos lados. Lucía apoyó junto a la sonda el disco de prueba que traía la valija, una pastilla de cesio que emite para calibrar, y los clics se juntaron en un traqueteo parejo; la aguja se fue al final de la escala. Si la astilla callaba el disco y nada más, el aparato tenía que volver a los clics sueltos del aire.
+El viernes, en la misma cocina, Lucía quiso saber si la astilla también aquietaba lo que no se veía. Tenía la valija del contador de radiación del grupo, la que nadie le había reclamado el día de la suspensión. Se sentó a la mesa y prendió el audio. Con la sonda al aire, el aparato soltaba un clic de tanto en tanto: el fondo, la radiación que llega de todos lados. Apoyó al lado el disco de prueba, una pastilla de cesio para calibrar, y los clics se juntaron en un traqueteo parejo. La aguja se fue al final de la escala. Si la astilla callaba el disco y nada más, tenían que volver los clics sueltos del aire.
 
-Puso la astilla al lado del disco, sobre el pañuelo abierto. El teléfono filmaba desde la tapa de la valija.
+Puso la astilla al lado del disco, sobre el pañuelo abierto. El sol daba en el centro del mantel, y el teléfono filmaba desde la tapa de la valija.
 
 Apoyó la palma desnuda sobre la astilla y pidió en voz baja que se parara lo que salía del disco, eso solo. El traqueteo se cortó de un golpe, sin bajar, y en la cocina quedó el zumbido de la heladera. Lucía buscó con el oído el clic del fondo, el que la sonda daba sola contra el aire, y contó. Uno, dos, tres: la heladera sola. El fondo tampoco volvía. La aguja estaba en cero, apretada contra el tope, más abajo de donde la deja el aire de cualquier cuarto del mundo. Eso no lo había pedido. Quiso pensar qué quería decir, y la palabra se le fue a la mitad, y con la palabra se le fue el disco, y con el disco, el pedido.
 
@@ -86,7 +88,7 @@ La aguja temblaba arriba, en el final de la escala.
 
 —¿Cuál de las dos?
 
-—No sé. Otra, con el dosímetro de lapicera de la valija al lado del disco. El dosímetro suma lo que le llega, y nadie lo escucha. Un rato con el disco solo, el mismo rato contra el aire del cuarto, y el mismo con la piedra. Si da como el aire, paré la radiación. Si da como el disco, paré la sonda.
+—No sé. Hay un dosímetro de lapicera en la valija, que suma lo que le llega y no hace ruido. Si con la piedra da como el aire, paré la radiación. Si da como el disco, paré la sonda.
 
 Fue a agarrar la astilla. Pedro ya sujetaba un borde del pañuelo.
 
@@ -112,7 +114,7 @@ Lucía soltó el pañuelo. El dosímetro quedaba para ella, otro día. Si el rel
 
 —A los treinta le digo «ya» y abre la mano. Y le pongo una silla atrás.
 
-Metió en la bolsa de red de las verduras ocho paquetes de yerba de un kilo, cerrados, una masa que cualquiera podía repetir, y la colgó del gancho de la lámpara, a la altura del pecho de él. Pedro se paró junto a la mesa. Ella le arrimó una silla por detrás de las rodillas y extendió el pañuelo debajo de la mano de él. Hizo hamacar la bolsa. Cuando la bolsa llegó arriba, Pedro le apoyó la astilla contra la red con la palma. La bolsa quedó ahí, en la punta del arco, torcida hacia la ventana. Lucía empezó a contar. La sopló. Apoyó la punta del lápiz en uno de los paquetes y empujó. No se fue ni un milímetro.
+Metió en la bolsa de red de las verduras ocho paquetes de yerba de un kilo, cerrados, una masa que cualquiera podía repetir, y la colgó del gancho de la lámpara, a la altura del pecho de él. Extendió el pañuelo debajo de la mano de Pedro, le arrimó la silla a las rodillas e hizo hamacar la bolsa. Cuando la bolsa llegó arriba, Pedro le apoyó la astilla contra la red con la palma. La bolsa quedó ahí, en la punta del arco, torcida hacia la ventana. Lucía empezó a contar. La sopló. Apoyó la punta del lápiz en uno de los paquetes y empujó. No se fue ni un milímetro.
 
 —No anula la inercia —dijo Lucía, para el teléfono—. La congela. Ayer la pesa salió con la velocidad que traía.
 
@@ -120,15 +122,23 @@ Al medio minuto le dijo «ya». Pedro abrió la mano y la astilla cayó sobre el
 
 Cuando él volvió, miró primero la bolsa, que colgaba quieta.
 
-—Como un barco fondeado —dijo.
+—Como un barco fondeado —dijo—. ¿Cuánto me fui?
 
-Lucía midió en el video la ausencia de Pedro como había medido la suya, de la mano abierta al primer parpadeo, y la anotó:
+Lucía lo midió en el video como había medido lo suyo, de la mano abierta al primer parpadeo, y lo anotó:
 
 «P. F., 8 kg, 30 s: 16 min 50 s. ×8 masa: ×2. ¿∛?».
 
-Había calculado más de una hora. Ocho veces la masa y la mitad del tiempo. Medio minuto con ocho kilos le había costado a él casi lo mismo que a ella un minuto con uno: eso era lo único firme. Si el costo crecía parejo con el tiempo, y si el cuerpo de él pagaba como el de ella, un minuto entero le habría costado el doble, no ocho veces más, y dos es la raíz cúbica de ocho. Eran dos sies y un solo ensayo: por eso el signo de pregunta.
+—Dieciséis minutos y cincuenta.
 
-Vieron de pie el video del contador, inclinados sobre el teléfono. En la pantalla, Lucía seguía inmóvil en la silla mientras el aparato volvía a sonar.
+—Le dije que me habían tocado peores.
+
+—Yo le dije más de una hora. Ocho veces la masa y la mitad del tiempo, y le costó casi lo mismo que a mí un kilo un minuto. Si el costo crece parejo con el tiempo y los dos pagamos igual, con el minuto entero sería el doble. No ocho veces: el doble, y dos es la raíz cúbica de ocho. —Miró la bolsa, que ya no se movía—. Puede ser casualidad.
+
+—En la Escuela, las cúbicas las sacaba el de al lado.
+
+—Si no es casualidad, lo pesado casi no cuesta más. Ocho kilos le salieron casi al precio de uno.
+
+Volvió a pasar el video del contador, y los dos lo miraron de pie, inclinados sobre el teléfono. En la pantalla, ella seguía inmóvil en la silla mientras el aparato volvía a sonar.
 
 —¿Con esto no le devuelven la plaza del concurso? —preguntó Pedro.
 
@@ -150,29 +160,31 @@ El sábado, al volver del almacén, Pedro vio a media cuadra del edificio una *p
 
 * * *
 
-A la noche, después de comer, Lucía abrió la planilla en la hoja del jueves, la del mar. Pedro estaba sentado enfrente.
+A la noche, después de comer, Pedro se quedó parado junto a la ventana, mirando la calle. Lucía le habló a la espalda.
 
-—Si es el mar, al lado del agua tiene que sobrar más —dijo ella—. Los cuadernos me esperan en Bariloche. Antes de volver, quiero repetir el kilo en una playa, con el agua al lado. Y no en cualquiera.
+—Si es el mar, al lado del agua tiene que sobrar más. Los cuadernos me esperan en Bariloche, y el agua está a una cuadra. Antes de volver quiero repetir el kilo en una playa. Y no en cualquiera: en la que vi en la sala del Centro, si era una playa. Estaba adentro de alguien que sostenía una caja contra una ola. Tenía el agua en el pecho, y el peso me tiraba de los antebrazos, y no eran mis brazos. Eran de un muchacho. Si voy a medir al lado del agua, que sea donde estuvo la piedra.
 
-—¿En cuál?
+Pedro se dio vuelta. Tardó en contestar.
 
-—En la que vi en la sala del Centro, si era una playa. Estaba adentro de alguien que sostenía una caja contra una ola. Tenía el agua en el pecho, y el peso me tiraba de los antebrazos, y no eran mis brazos. Eran de un muchacho. Quiero encontrar esa playa. Si voy a medir al lado del agua, que sea donde estuvo la piedra.
+—Puede ser mi padre.
 
-Pedro tardó en contestar.
+Lucía dejó el repasador sobre la mesada.
 
-—Puede ser la de mi padre. Usted vio unas manos de muchacho alrededor de un fósforo, y en la cabaña yo vi las mismas: eran las de él. En julio del 45 tenía dieciocho años y estaba en San Antonio Este, donde firmó el recibo del cuaderno alemán. Lo que baja de un submarino llega a la costa por el agua. Si su muchacho es él, la playa está en esa costa.
-
-—¿Y eso dónde queda?
-
-—En el golfo San Matías. Es un puerto. La playa no va a ser el muelle; va a ser la costa de alrededor.
+—Usted vio unas manos de muchacho alrededor de un fósforo —dijo él—. En la cabaña yo vi las mismas, desde adentro. En julio del 45 mi padre tenía dieciocho años y estaba en San Antonio Este, donde firmó el recibo del cuaderno alemán. Lo que baja de un submarino llega a la costa por el agua. Si su muchacho es él, la playa no es el muelle: es la costa de alrededor, en el golfo San Matías.
 
 —Entonces vamos ahí.
 
-—En Viedma hay un control de la provincia. Al que maneja le piden el registro, y al de al lado, si está despierto, el documento. Si el sistema le muestra la causa y el domicilio fijado en Bariloche, el policía llama al juzgado de turno, el fiscal pide que revisen el auto, y tiene lo que quería: la imputada en la otra punta de la provincia, con la piedra en el bolso.
+—En Viedma hay un control de la provincia. Al de al lado, si está despierto, le piden el documento, y si el sistema le muestra la causa y el domicilio fijado en Bariloche, el fiscal tiene lo que quería: la imputada en la otra punta de la provincia, con la piedra en el bolso.
 
-—No me prohibieron salir. La defensora dijo que la causa duerme mientras la CNEA no la mueva, y que si la mueve me llaman a mí antes que a nadie. Mientras duerma, puedo ir.
+—No me prohibieron salir. La defensora dijo que la causa duerme mientras la CNEA no la mueva. Mientras duerma, puedo ir.
 
-—La defensora no va a estar en el control de Viedma. —Pedro apagó la luz de la cocina—. Manejo yo. En los controles, usted duerme.
+—La defensora no va a estar en el control de Viedma.
+
+—Entonces voy sola.
+
+Pedro volvió a mirar la calle. Después apagó la luz de la cocina.
+
+—Manejo yo. En los controles, usted duerme.
 
 —Salimos temprano.
 
@@ -202,6 +214,6 @@ Lucía soltó el cierre del bolso.
 
 —Me quedaron las marcas de los dedos en la muñeca. Ya se van.
 
-Lucía se tocó la suya por encima de la manga y fue hasta la ventana. En la niebla no se veía el auto de Pedro.
+Lucía se tocó la suya por encima de la manga. Por teléfono, a los cuadernos los había nombrado una sola vez: el jueves, desde el de Pedro. Alguien pudo haberla oído. Fue hasta la ventana. En la niebla no se veía el auto de él.
 
 —Hice la denuncia —dijo Susana—. Vino un patrullero y se fue. Lucía. ¿Qué tenían esos cuadernos?
