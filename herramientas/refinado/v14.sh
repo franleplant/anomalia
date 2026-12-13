@@ -29,6 +29,26 @@ if [ ! -f $st.editado ]; then
   log "vuelta 14 v$v ($antes palabras)"
   escritor "Después leé \`informes/refinado/consigna-v14.md\` y seguila al pie de la letra. Capítulo: $id. Versión a editar en el lugar (copia del canónico): \`$f\`. Vecinos: $vecinos." && touch $st.editado || { log "pasada FALLO"; exit 1; }
 fi
+if [ ! -f $st.critica ]; then
+  cr=$R/critica-v14c-$id.md
+  for try in 1 2; do
+    timeout 2400 claude -p --model fable --permission-mode acceptEdits --allowedTools "Read,Write,Glob,Grep" \
+      -- "Repo: /Users/franguijarro/code/libro-anomalia (novela «Anomalía»). Leé \`informes/refinado/consigna-critica-v14-cap.md\` y seguila al pie de la letra. Capítulo: $id. Antes: \`capitulos/$id.md\`. Después: \`$f\`. Vecinos: ${ant:+resumenes/$ant.md }${sig:+resumenes/$sig.md}. Escribí tu informe en \`$cr\`. Sin git. Respuesta: una línea." \
+      < /dev/null >> "$L" 2>&1 && grep -q '^NOTA_NUEVA' $cr && break
+  done
+  grep -q '^NOTA_NUEVA' $cr || { log "critica FALLO"; exit 1; }
+  log "critica: $(grep -E '^(NOTA_VIEJA|NOTA_NUEVA|VEREDICTO):' $cr | tr '\n' ' ')"
+  grep -q '^VEREDICTO: VIEJA' $cr && { log "NO CIERRA: el crítico prefiere la vieja"; exit 1; }
+  touch $st.critica
+fi
+if [ ! -f $st.mejora ]; then
+  cr=$R/critica-v14c-$id.md
+  if grep -qE '^- (PAPELERÍO|ENTERRADO|CRÍPTICO|RESCATE|COSTURA|TENSIÓN)' $cr; then
+    escritor "Es la vuelta 14 del libro (\`informes/refinado/consigna-v14.md\`, releela). Reescribiste \`$f\` y un crítico independiente lo leyó contra la versión vieja (\`capitulos/$id.md\`): su informe es \`$cr\`. Aplicá **solo la sección Arreglos**, una sola ronda, con Edit sobre \`$f\`. Cada arreglo cambia pocas oraciones; no agregues hechos ni manejo de papeles. Si un arreglo contradice la consigna, la trama o un ancla de \`ledger.md\`, no lo hagas y decí por qué. Lo que agregues lo pagás cortando: el capítulo no puede terminar más largo que $((antes * 102 / 100)) palabras. Agregá al \`-cambios.md\` de la versión \`## Arreglos del crítico (vuelta 14)\` con cada arreglo: hecho o no, y antes → después. Al terminar, \`python3 herramientas/consulta.py siembras-version $id $v\` sin pérdidas." \
+      || { log "mejora FALLO"; exit 1; }
+  fi
+  touch $st.mejora
+fi
 despues=$(wc -w < $f)
 [ "$despues" -le $((antes * 102 / 100)) ] || { log "NO CIERRA: creció $antes → $despues"; exit 1; }
 s=$(python3 herramientas/consulta.py siembras-version $id $v 2>&1 | tail -1)
