@@ -8,39 +8,25 @@ El teniente que se la había dado ya le hablaba, de espaldas, a un cabo con una 
 
 —Esa no. Esa va con las del 45, al pabellón del portón.
 
-El cabo dio media vuelta. Pedro dobló la nota y salió, entre los carteles del centenario colgados en la reja, a buscar a Basualdo.
+El cabo dio media vuelta. Pedro salió, entre los carteles del centenario colgados en la reja, a buscar a Basualdo.
 
-Basualdo, que había sido archivero de la Base en los noventa, pasaba las mañanas en el café de los suboficiales, frente al puerto. Desde la puerta, Pedro lo vio levantarse de la mesa larga del fondo y salir a la vereda con el atado en la mano.
+Basualdo, que había sido archivero de la Base en los noventa, pasaba las mañanas en el café de los suboficiales, frente al puerto. Desde la puerta, Pedro lo vio levantarse de la mesa larga del fondo y salir a la vereda con el atado en la mano. Prendió el cigarrillo de espaldas al viento y leyó la nota que Pedro le alcanzó.
 
-—Capitán.
+—Pedí el legajo de Zubiría —dijo Pedro.
 
-Prendió el cigarrillo de espaldas al viento. Pedro le dio la nota.
-
-—Pedí el legajo de Zubiría.
-
-Basualdo la leyó.
-
-—En abril usted me preguntó por uno que no toma café con nosotros —dijo—. Zubiría tampoco tomaba. Ya sé para qué es.
+—En abril usted me preguntó por uno que no toma café con nosotros. Zubiría tampoco tomaba. Ya sé para qué es.
 
 —Busco a mi padre. Freire, Javier. San Antonio Este, 1945.
 
-—Con ese nombre no va a encontrar caja. Lo de Informaciones no fue nunca al archivo general de Buenos Aires, capitán. Lo apartaban en el Especial 45.
+—Con ese nombre no va a encontrar caja. Lo de Informaciones no fue nunca al archivo general de Buenos Aires, capitán. Lo apartaba la Custodia en el Especial 45. Así les dicen arriba. —Tiró la ceniza al cordón—. Lo de su padre, si está, está en el de Zubiría. Lo que la Custodia no quería a la vista terminaba en ese legajo, fuera del año que fuera.
 
-—¿Quiénes?
-
-—La Custodia. Así les dicen arriba. —Tiró la ceniza al cordón—. Lo de su padre, si está, está en el de Zubiría. Lo que la Custodia no quería a la vista terminaba en ese legajo, fuera del año que fuera.
-
-—Las cajas del 45 las mandan al pabellón del portón de carga. ¿Le quedó la llave?
+—Las cajas del 45 se van al pabellón del portón de carga. ¿Le quedó la llave?
 
 —La devolví cuando me retiré. —Fumó, mirando el puerto—. Devolví una. Esa cerradura es del 82. Después de Malvinas cambiaron todas las de la Base, y esa se les pasó porque nadie entraba. —Lo miró por primera vez—. El lunes vienen los camiones, y esas cajas salen primero. Mañana es feriado, hay media guardia y nadie hace la ronda del fondo. El domingo viene la gente de la mudanza a armar los pallets. Si va a entrar, es mañana a la noche.
 
 —Usted no tiene por qué venir.
 
-—La llave no gira si no la empujo yo. Tiene su maña.
-
-—¿Y si viene alguien?
-
-—Yo me quedo afuera, fumando. Usted me ve por la ventana de al lado del portón. Si lo apago, viene alguien.
+—La llave no gira si no la empujo yo. Tiene su maña. Y yo me quedo afuera, fumando. Usted me ve por la ventana de al lado del portón. Si lo apago, viene alguien.
 
 —¿Cuántos le quedan?
 
@@ -54,19 +40,19 @@ El sábado 20 a la noche la plaza de armas estaba vacía. En la barrera, Pedro m
 
 Cruzaron el patio. El galpón de buzos quedaba a la izquierda. Pedro miró al frente, hacia la dársena, donde el único submarino amarrado estaba a oscuras.
 
-En el pabellón, Basualdo metió la llave en la puerta chica del costado del portón, apoyó el hombro y giró. La puerta cedió.
-
-Basualdo prendió un cigarrillo.
+En el pabellón, Basualdo metió la llave en la puerta chica del costado del portón, apoyó el hombro y giró. La puerta cedió. Basualdo prendió un cigarrillo.
 
 —Zubiría firmaba todo por orden del General. En todos mis años de archivo no vi una orden del General.
 
-Pedro entró y cerró sin trabar. Prendió la linterna del teléfono, y la pantalla le mostró la hora un segundo. Las estanterías de metal llegaban al techo; las cajas más viejas tenían el sello violeta del Servicio de Informaciones Navales, «S.I.N.». Por una ventana alta, al lado del portón, se veía la brasa del cigarrillo de Basualdo.
+Pedro entró y cerró sin trabar. Prendió la linterna del teléfono, y la pantalla le mostró la hora un segundo. Las estanterías de metal llegaban al techo, y las cajas más viejas tenían el sello violeta del Servicio de Informaciones Navales, «S.I.N.». Por una ventana alta, al lado del portón, se veía la brasa del cigarrillo de Basualdo. El índice de la fila del 45 mandaba a «Zubiría, A.» a la caja 31, en el estante de abajo.
 
-La primera caja de la fila del 45 tenía pegado en la tapa un índice en papel cebolla. «Zubiría, A.» mandaba a la caja 31.
+En la 31 había un legajo grueso con el apellido en tinta. En la tapa, sujeta con un clip nuevo, había una ficha en lápiz rojo, con otra letra.
 
-Unas luces barrieron la ventana. Pedro apagó la linterna y se agachó. Un motor cruzó el patio hacia la guardia y se alejó. La brasa seguía en su lugar, y Pedro volvió a prender la linterna.
+«Freire, P. — pregunta en el café del puerto por personal de Informaciones. 20/4. Comunicado».
 
-La 31 estaba en el estante de abajo, atada con cinta de embalar. Pedro cortó la cinta. Adentro había un legajo grueso con una etiqueta en tinta, «ZUBIRÍA, A.», y entre sus carpetas una sola con su apellido: «FREIRE, J. — San Antonio Este, 1945». La primera hoja era un parte de vigía, en papel amarillo, con los bordes comidos.
+El 20 de abril había preguntado en ese café, y el que le había contestado, en la vereda, era Basualdo. Comunicado a quién, no decía. Por la ventana, la brasa subía hasta la boca de Basualdo y volvía a bajar. Pedro la miró hasta que bajó, y abrió el legajo.
+
+Entre las carpetas de Zubiría había una sola con su apellido: «FREIRE, J. — San Antonio Este, 1945». La primera hoja era un parte de vigía, en papel amarillo, con los bordes comidos.
 
 > San Antonio Este, 18 de julio de 1945.
 
@@ -74,61 +60,40 @@ La 31 estaba en el estante de abajo, atada con cinta de embalar. Pedro cortó la
 
 > Vigía: Marinero Javier Freire
 
-La letra la conocía de la hoja de libreta de la lata: inclinada, pareja, con mayúsculas de escuela. Era la de Zubiría, desde la fecha hasta el nombre del vigía. La de su padre estaba en un solo lugar, en la firma, torcida como en el recibo.
+La letra era la del recibo de la lata, inclinada, pareja, con mayúsculas de escuela: la de Zubiría, desde la fecha hasta el nombre del vigía. La de su padre estaba en un solo lugar, en la firma, torcida.
 
 En el auto, frente a la caleta, Lucía le había contado lo que vio después de soltar la astilla: una mano flaca con los nudillos pelados de sal, un papel ya escrito y un oficial que decía «Usted estaba de guardia». Rosa había anotado esa misma frase en el cuaderno de Los Tilos. Ese era el papel. Se lo habían llevado escrito, y Javier había puesto el nombre.
 
-Detrás, con un broche que había dejado su óxido en las dos hojas, había otro parte, a máquina, de once días antes.
+Pedro le sacó la foto con la firma en el medio.
 
-> San Antonio Este, 7 de julio de 1945.
+Detrás venía otro parte, a máquina, de once días antes, con la firma de Zubiría. Alcanzó a leer un renglón.
 
 > […] el marinero Freire, J., permaneció 4 h 11 min sin responder a estímulos, desde las 01.31, en que el suscripto le ordenó soltar la carga, hasta las 05.42, en que el suscripto lo encontró consciente. […]
 
-> A. Zubiría, C.C.
+Unas luces barrieron la ventana. Pedro apagó la linterna y se agachó contra el estante. Un motor cruzó el patio hacia la guardia, despacio, y se alejó. La brasa seguía en su lugar.
 
-Pedro lo leyó por lo que no constaba. Qué carga, no decía. Zubiría había anotado dos horas de su reloj, la de la orden y la de encontrarlo despierto, y la resta, como si hubiera estado mirando. Lucía había visto otra cosa en la caleta. Había visto a su padre tirado en la arena, con los ojos abiertos y el agua hasta las rodillas, desde los ojos de un hombre de pie a su lado. Cuando bajó la camioneta del oficial, sin luces, el chico ya estaba despierto en la arena, apoyado en un codo y cubierto con una manta. Zubiría no había estado mirando. Al lado del chico, en la arena, había estado otro.
+Cuando volvió a prender la linterna, el haz le dio en el estante de más abajo. Entre dos cajas de cartón había una caja de plomo chica, envuelta en film, con un rótulo a mano: «H-9 — 1997».
 
-Abrochada detrás, media hoja más: un acta del 18 de julio, el día del periscopio.
+Lucía le había dicho esa sigla en la sala de Bariloche, la noche de la faja: H-9 se llamaba en 1953 la piedra de donde salió la lámina de ella, la de la caja de Raúl. Esa misma noche ella había apoyado la palma en la astilla y se había ido casi tres horas, con los ojos abiertos, sin contestarle. Le sacó una foto sin tocarla. En la caja de cartón de al lado, un índice de 1997 decía: «Sobre para el Centro Atómico Bariloche: entregado; constancia en poder del destinatario». ¿Lo que Raúl había medido en el 97 había salido de ese estante? Pedro bajó la tapa de la caja de cartón y volvió al legajo.
+
+No sabía cuánto le quedaba del atado de Basualdo. El parte del 7 lo fotografió sin terminar de leerlo. Detrás había media hoja, un acta del 18 de julio, el día del periscopio.
 
 «Se incineraron los papeles del puesto, incluido un (1) cuaderno en idioma alemán; testigo, Mro. J. Freire».
 
-Abajo, otra vez la firma torcida. Pedro fotografió las tres hojas. Al fondo de la carpeta, suelta, había una ficha de cartulina.
-
-«J. Freire. Testigo. Confiable».
-
-Pedro había escrito esa palabra en las calificaciones de sus cabos buenos, los que no traían problemas y no hacían preguntas. La había escrito muchas veces.
-
-Debajo, a máquina, con otra cinta y otra fecha: «Rev. 9/70. Caja personal: recibo; pañuelo con piedra negra. Se deja».
-
-En el 70 alguien había abierto la lata, había visto la astilla y la había dejado donde estaba. Pedro fotografió la ficha y pasó a la carpeta de al lado.
-
-Se llamaba «Clausura». Adentro había un procedimiento de 1953, cuatro hojas a máquina, y un croquis: una ladera y una galería que bajaba desde una «boca de tierra» hasta una «cámara», con una línea que decía «nivel del lago» y cotas en metros desde la playa. No había un nombre de lugar ni una coordenada en ninguna de las cuatro hojas. En la última hoja, a mano, encima del sello violeta «S.I.N.» y de la firma «A. Zubiría, C.C.»:
+Abajo, otra vez la firma torcida. Al fondo de la carpeta, una ficha de cartulina lo resumía: «J. Freire. Testigo. Confiable». Pedro había escrito esa palabra en las calificaciones de sus cabos buenos, los que no traían problemas y no hacían preguntas. La había escrito muchas veces. Debajo, a máquina, con otra cinta, alguien había agregado: «Rev. 9/70. Caja personal: recibo; pañuelo con piedra negra. Se deja». En el 70 alguien había abierto la lata, había visto la astilla y la había dejado donde estaba.
+La carpeta de al lado se llamaba «Clausura». Era un procedimiento de 1953, cuatro hojas a máquina y un croquis: una galería que bajaba por una ladera desde una «boca de tierra» hasta una «cámara», con una línea que decía «nivel del lago» y cotas en metros desde la playa. No había un nombre de lugar ni una coordenada en ninguna de las cuatro hojas. En la última hoja, a mano, encima del sello violeta «S.I.N.» y de la firma «A. Zubiría, C.C.»:
 
 «Tres (3) cargas: boca de tierra, túnel, cámara. Con lo que haya adentro».
 
-En el Brazo, Tomás le había contado la noche del 52: el cajón llevado a tierra, los tiros, y el alemán joven que quedó vivo y le pedía ayuda desde el suelo, mirándolo a él, que tenía el farol. Un año después, Zubiría firmaba volar una cámara con lo que hubiera adentro. La ladera del croquis caía como aquella donde el martes 9 había visto bajar a los buzos, o como cualquier otra. Pedro fotografió las cuatro hojas.
+En el Brazo, Tomás le había contado la noche del 52: el cajón llevado a tierra, los tiros, y el alemán joven que quedó vivo y le pedía ayuda desde el suelo, mirándolo a él, que tenía el farol. Un año después, Zubiría firmaba volar una cámara con lo que hubiera adentro. La ladera del croquis caía como aquella donde el martes 9 había visto bajar a los buzos. Si era esa, lo que Zubiría había tapado en el 53 era lo que los buzos buscaban ahora.
 
-En la tapa del legajo, sujeta con un clip nuevo, había una ficha en lápiz rojo, con otra letra.
-
-«Freire, P. — pregunta en el café del puerto por personal de Informaciones. 20/4. Comunicado».
-
-Comunicado a quién, no decía. Por la ventana, la brasa de Basualdo subía hasta su boca y volvía a bajar.
-
-Lo último del legajo era una hoja oficio con un encabezado a mano: «Bautismo». Debajo había renglones de distintos años, cada uno con su fecha, todas de mayo, y un apellido. Algunos los había oído en la cámara de oficiales, dichos con respeto. El último renglón estaba escrito con otra máquina.
+Al final del legajo quedaba una hoja oficio suelta, con un encabezado a mano: «Bautismo». Eran renglones de distintos años, todos de mayo, cada uno con un apellido. Algunos los había oído en la cámara de oficiales, dichos con respeto. El último estaba escrito con otra máquina.
 
 «5/96. Freire, P. Candidato. Hijo de J. Freire. No apto por exceso de escrúpulo».
 
 En mayo de 1996 había llevado a Olaciregui hasta el Brazo y lo había esperado al volante frente a la casa de Tomás Yáñez. A la vuelta, de noche, en la ruta, Olaciregui abrió en la falda el paquete de papel de diario, y Pedro le preguntó una sola cosa: «¿Quién es el viejo, señor?». Olaciregui no contestó, y Pedro no volvió a preguntar en treinta años. Una pregunta en todo el viaje, y el único que la había oído era Olaciregui.
 
-Enderezó la pila de carpetas que había desordenado, juntó los cantos contra la mano y recién entonces fotografió la hoja, con su renglón en el medio.
-
-Iba a guardar el legajo, con la hoja oficio todavía en la mano, y al agacharse la linterna dio en el estante de abajo. Entre dos cajas de cartón había una caja de plomo chica, envuelta en film, con un rótulo a mano: «H-9 — 1997».
-
-Lucía le había dicho esa sigla en la sala de Bariloche, la noche de la faja: H-9 se llamaba en 1953 la piedra de donde salió la lámina de ella, la de la caja de Raúl. Esa misma noche ella había apoyado la palma en la astilla y se había ido casi tres horas, con los ojos abiertos, sin contestarle. Le sacó una foto sin tocarla.
-
-La caja de cartón de al lado tenía pegado en la tapa un índice de 1997. En uno de los renglones leyó: «Sobre para el Centro Atómico Bariloche: entregado; constancia en poder del destinatario». Fotografió la tapa.
-
-Del lado del portón chirrió la puerta chica. Pedro levantó la vista a la ventana. La brasa ya no estaba.
+Fotografió la hoja y no la devolvió al legajo. La tenía todavía en la mano cuando del lado del portón chirrió la puerta chica. Pedro levantó la vista a la ventana. La brasa ya no estaba.
 
 * * *
 
@@ -154,13 +119,11 @@ Pedro la apagó. El teléfono le quedó en la mano, con la pantalla negra, a la 
 
 Pedro se guardó el teléfono en el bolsillo del pantalón. Ella vio adónde iba y le señaló la puerta con la linterna. En el escalón, aplastado, había un cigarrillo a medio fumar. De Basualdo no quedaba otra cosa.
 
-En la guardia, la teniente dejó uno de sus teléfonos boca abajo junto al codo, llenó el acta de la detención sin preguntarle nada y se la pasó para que firmara.
-
-En «Hora de ingreso al pabellón» había escrito «21.08». Era la hora que la pantalla le había mostrado en la puerta, al prender la linterna. En «Elementos en poder del causante»: «Sin elementos».
+En la guardia, la teniente llenó el acta de la detención sin preguntarle nada, con uno de sus teléfonos boca abajo junto al acta, y se la pasó para que firmara. Como hora de ingreso al pabellón había puesto «21.08». Era la hora que la pantalla le había mostrado en la puerta, al prender la linterna. En los elementos en poder del causante decía «Sin elementos».
 
 Pedro levantó la vista. Ella miraba el acta. La hora no se la había preguntado: alguien lo había visto entrar, al minuto, y nadie había abierto esa puerta hasta que él tuvo las fotos. Ella lo había visto ir al bolsillo. Y el teléfono no se lo había pedido a propósito.
 
-Pedro firmó. La teniente firmó al lado, «V. Medina, TN», y llamó por el interno al oficial de servicio, que dispuso el arresto hasta que un superior se hiciera cargo de él. Pedro no pidió un abogado. Si discutía el arresto, alguien podía acordarse del teléfono.
+Pedro firmó. La teniente firmó al lado, «V. Medina, TN», y el oficial de servicio dispuso por el interno el arresto hasta que un superior se hiciera cargo. Pedro no pidió un abogado. Si discutía el arresto, alguien podía acordarse del teléfono.
 
 —El cinturón —le dijo Medina al cabo.
 
@@ -170,7 +133,9 @@ El cabo le sacó el cinturón y lo llevó a la celda con el teléfono en el bols
 
 La celda tenía un banco de cemento, una puerta de chapa con mirilla y una luz detrás de una rejilla que no se apagaba. El frío subía del piso por las suelas. Pedro se tocó el bolsillo de la campera, el del pañuelo. Estaba vacío.
 
-Apoyó las palmas contra la pared y empezó con las flexiones, como en la escollera antes de entrar al agua. Bajaba y veía la firma de su padre debajo de la letra de Zubiría. Subía y la veía igual. El frío le llegó a las rodillas. Su padre había puesto el nombre donde le dijeron, y lo había vuelto a poner debajo de la quema. Le ardían los brazos. Encima de todo, en otra hoja, el hijo no servía porque había preguntado.
+Apoyó las palmas contra la pared y empezó con las flexiones, como en la escollera antes de entrar al agua. Bajaba y veía la firma de su padre debajo de la letra de Zubiría. Subía y veía el otro parte, el que no había terminado. Qué carga, no decía. Zubiría había anotado las cuatro horas y once minutos como si hubiera estado mirando. Lucía había visto otra cosa en la caleta, desde los ojos de un hombre de pie al lado del chico: su padre tirado en la arena, con los ojos abiertos y el agua hasta las rodillas. Cuando bajó la camioneta del oficial, sin luces, el chico ya estaba despierto, apoyado en un codo y cubierto con una manta. Zubiría no había estado mirando. Al lado del chico, en la arena, había estado otro.
+
+Le ardían los brazos. Su padre había puesto el nombre donde le dijeron, y lo había vuelto a poner debajo de la quema. Encima de todo, en otra hoja, el hijo no servía porque había preguntado.
 
 A la madrugada, al levantarse del banco, la rodilla izquierda le avisó. Cargó el peso en la otra pierna, con la mano en la pared, hasta que la rodilla aguantó. El teléfono seguía en el bolsillo del pantalón.
 
@@ -188,7 +153,7 @@ Ella siguió de pie. El oficial de servicio le alcanzó el acta a Olaciregui ant
 
 —El comandante llamó a las ocho, señor. Queda a su cargo.
 
-Olaciregui leyó el acta entera. Pedro lo vio detenerse en la hora de ingreso y seguir. Firmó abajo, en el renglón del que recibe al causante, sin cambiar una palabra, y el oficial de servicio firmó el cese del arresto.
+Olaciregui leyó el acta entera. Pedro lo vio detenerse en la hora de ingreso y seguir. La firmó como el que recibe al causante, sin cambiar una palabra.
 
 —Bien labrada —le dijo a Medina.
 
@@ -232,15 +197,15 @@ Miró el paquete que Pedro tenía en la mano.
 
 —¿Cuándo?
 
-Ella lo buscó en el registro del sobre de las llaves.
+Ella lo buscó en el registro de las llaves.
 
 —El sábado 18. A ese mismo señor le prestamos la copia de don Javier, y la devolvió el lunes 20.
 
 La noche del 19 al 20 de abril, en la casa del Puerto, el hombre de la escalera había entrado con llave. Pedro guardó el sobre de la cuota.
 
-—Desde hoy nadie retira nada de mi padre sin llamarme a mí —dijo—. Ni llaves ni ropa. Ni un papel. Anótelo en el legajo, por favor.
+—Desde hoy nadie retira nada de mi padre sin llamarme a mí —dijo—. Ni llaves ni ropa. Ni un papel.
 
-Ella lo anotó y Pedro firmó al lado. Dejó las galletitas en el escritorio de la administradora y fue a la sala.
+Dejó las galletitas en el escritorio de la administradora y fue a la sala.
 
 Su padre estaba en la silla que daba a la ventana, con la manta en las rodillas. Rosa se levantó al verlo entrar y le vio la cara.
 
@@ -264,7 +229,7 @@ El lunes, al salir del agua en la escollera, Pedro vio dos camiones grises que s
 
 A la tarde, un portal de la ciudad lo levantó con un párrafo de más: «Según pudo saber este medio, el oficial había sido atendido en mayo en la guardia del hospital de San Antonio Oeste por un cuadro de amnesia global transitoria». En esa guardia la médica había dicho «podría ser», y Pedro había firmado que no quería ir a Viedma a hacerse la tomografía. Al Tito no le contestó.
 
-Esa noche se sentó a la mesa de la cocina y pasó las fotos del sábado con el pulgar, desde el parte del periscopio hasta la hoja oficio, una por una. Estaba en la de su renglón cuando sonó el teléfono. En la pantalla decía «Malena». La última vez, después de contestarle lo del 96 y oírla decir que mentía, Pedro le había cortado sin despedirse. Atendió.
+Esa noche, en la mesa de la cocina, pasó las fotos del sábado una por una: el parte del periscopio, el acta de la quema, la ficha de su padre, el índice del 97, «Clausura» con el croquis y la hoja oficio. Estaba en la de su renglón cuando sonó el teléfono. En la pantalla decía «Malena». La última vez, después de contestarle lo del 96 y oírla decir que mentía, Pedro le había cortado sin despedirse. Atendió.
 
 Del otro lado se cerró una puerta, y la calle dejó de oírse.
 
