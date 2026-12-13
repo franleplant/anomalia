@@ -26,9 +26,9 @@ Dejó el pañuelo anudado delante de él, al alcance de la mano izquierda. La de
 
 —Ahí no la toca nadie.
 
-Él sacó de la campera un papel que había ido a buscar al auto antes de entrar. Lucía se puso un par de guantes y lo abrió sobre la mesa. Era una hoja de libreta, amarillenta en los dobleces, escrita a lápiz. Un recibo de 1945 por un cuaderno de navegación alemán, con un marinero Javier Freire de testigo, el apellido que él le había dado por teléfono. Abajo firmaba un oficial, A. Zubiría, y al lado del apellido iban dos letras, C.C.
+Él no discutió. Puso en el hule, al lado del pañuelo, el papel que había ido a buscar al auto antes de entrar. Era un recibo de 1945: un oficial se hacía cargo de un cuaderno de navegación alemán, y un marinero Javier Freire, el apellido que él le había dado por teléfono, firmaba de testigo. Lucía no pasó de la firma del oficial. A. Zubiría, y al lado del apellido dos letras, C.C., con la segunda C que no cerraba.
 
-Diez días antes ella había fotografiado el lacre de H-41, la caja de plomo que el técnico se llevó del depósito sin abrir. Ahí estaban el mismo apellido y las mismas dos letras, con la segunda C que no cerraba.
+Diez días antes había fotografiado el lacre de H-41, la caja de plomo que el técnico se llevó del depósito sin abrir. Tenía el mismo apellido y las mismas C.C., con la segunda C abierta.
 
 —Zubiría —dijo.
 
@@ -44,7 +44,7 @@ Diez días antes ella había fotografiado el lacre de H-41, la caja de plomo que
 
 —En una caja que ya no está.
 
-Él esperó a que dijera de dónde. Ella dobló el papel y se lo devolvió.
+Él esperó a que dijera de dónde. Ella le devolvió el papel.
 
 —Ahora la piedra, bajo la luz.
 
@@ -136,29 +136,21 @@ Lucía se sacó los guantes y los juntó en una bola.
 
 * * *
 
-El martes 28 llegó de Constituyentes el informe sobre S-114-B, el fragmento que Kreimer había hecho apurar. Lucía lo abrió en su oficina esperando la palabra contaminación. Si daba la proporción natural, tendría que revisar sus tres corridas.
+El martes 28 llegó de Constituyentes el resultado de S-114-B, el fragmento que Kreimer había hecho apurar. Si daba la proporción natural, sus tres corridas eran un error del equipo. Lo abrió en la oficina, con la puerta cerrada, buscando la palabra contaminación.
 
-> Muestra: S-114-B. Fragmento de roca con inclusión opaca visible. Recibida el 21/4/2026.
-
-> ¹⁹¹Ir/¹⁹³Ir = 0,730 ± 0,002 (natural: 0,593).
-
-Constituyentes había disuelto la muestra sin saber nada de las capas, y le devolvía su propia cifra. La última línea estaba aparte.
+No estaba. Constituyentes había disuelto la muestra sin saber nada de las capas y le devolvía su propia cifra: ¹⁹¹Ir/¹⁹³Ir de 0,730 ± 0,002, contra 0,593 de la natural. La última línea iba aparte.
 
 > No se conoce material terrestre ni meteorítico con esta composición.
 
-Se rio una vez, sola, con la puerta cerrada. Había mandado un milímetro de piedra a Buenos Aires para que otro le encontrara el error, y le volvía la frase que ella no se había animado a escribir. En la carpeta gris, el sobre de su padre decía «no cierra».
+Se rio una vez, sola. Había mandado un milímetro de piedra a Buenos Aires para que otro le encontrara el error, y le volvía la frase que ella no se había animado a escribir. En la carpeta gris, el sobre de su padre decía «no cierra».
 
-Esa misma tarde empezó el borrador en la carpeta compartida del grupo, junto a los datos de las tres corridas. En el resumen puso la cifra, el error y la frase de Constituyentes entre comillas, con el nombre del laboratorio al lado, para que la firmara otro. El miércoles lo pasó a PDF en la computadora de su oficina y, en el visor, le agregó al pie de la figura 3 un recuadro en otra letra: «tres corridas; 15/4, 22.41».
-
-Antes que a una revista, se lo mandó a Kreimer. Le mandaba todo desde la tesis de licenciatura, y él se lo devolvía con preguntas en rojo. Apretó enviar con la carpeta gris abierta al lado del teclado.
+Esa tarde empezó el artículo en la carpeta compartida del grupo, con la cifra en el resumen y la frase de Constituyentes entre comillas, para que la firmara otro laboratorio. El miércoles lo pasó a PDF y, antes de mandarlo, le agregó en el visor un recuadro al pie de la figura 3, en otra letra: «tres corridas; 15/4, 22.41». Antes que a una revista, se lo mandó a Kreimer, como le mandaba todo desde la tesis de licenciatura, para que se lo devolviera con preguntas en rojo.
 
 * * *
 
 El jueves a las diez de la mañana le entró un enlace del jefe del grupo, sin una palabra.
 
-Era un portal de Buenos Aires. El título decía «LA FÍSICA DE LOS MARCIANOS». Debajo estaba su foto de la credencial, y debajo de la foto, la figura 3, con un círculo rojo alrededor de las capas. El texto citaba «fuentes del Centro».
-
-El jefe le mandó un enlace de otro portal, con la misma figura bajo otro título: «¿La caja de Hitler en el Nahuel Huapi?». La foto era de Inalco, una casa en la orilla de enfrente del lago, donde según el epígrafe algunos investigadores ubicaban los últimos años de Hitler. Alguien en una redacción había mirado un cociente de isótopos y había decidido que le faltaba un *Führer*.
+«LA FÍSICA DE LOS MARCIANOS», decía un portal de Buenos Aires. Debajo estaba su foto de la credencial, y debajo de la foto, la figura 3, con un círculo rojo alrededor de las capas. El texto citaba «fuentes del Centro». El segundo enlace era de otro portal, con la misma figura bajo otro título: «¿La caja de Hitler en el Nahuel Huapi?». La foto era de Inalco, una casa en la orilla de enfrente del lago, donde según el epígrafe algunos investigadores ubicaban los últimos años de Hitler. Alguien en una redacción había mirado un cociente de isótopos y había decidido que le faltaba un *Führer*.
 
 El teléfono vibró tres veces con números que no tenía agendados. Atendió el del jefe.
 
@@ -166,25 +158,25 @@ El teléfono vibró tres veces con números que no tenía agendados. Atendió el
 
 —A ningún lado. Está en la compartida.
 
-Se acordó del PDF de Kreimer y lo descartó en el mismo pensamiento. La compartida, en cambio, la abría cualquiera del grupo. Cortó y le pidió a Sistemas el registro de accesos de la carpeta.
+Se acordó del PDF de Kreimer y lo descartó en el mismo pensamiento. La compartida, en cambio, la abría cualquiera del grupo. Cortó y le pidió a Sistemas el registro de accesos.
 
-A las once bajaron a la sala del espectrómetro uno de la Gerencia, con una carpeta y un rollo de faja, y el técnico de Protección Radiológica.
+A las once bajaron a la sala del espectrómetro uno de la Gerencia y el técnico de Protección Radiológica, a fajar la caja de S-114 mientras durara la revisión interna.
 
-—Se resguarda la muestra mientras dura la revisión interna, doctora —dijo el de la Gerencia, y buscó en la carpeta la hoja que correspondía—. Es de forma, no se lo tome a mal. La custodia es la sala. Lo pidió el asesor del lote.
+—Es de forma, doctora, no se lo tome a mal —dijo el de la Gerencia—. La custodia es la sala. Lo pidió el asesor del lote.
 
-El asesor del lote era Kreimer. Por lo menos, la muestra no salía del edificio. El domingo la bomba ya iba a estar de vuelta, y S-114 iba a estar adentro de una caja fajada.
+El asesor del lote era Kreimer. Por lo menos, la muestra no salía del edificio.
 
 —Antes de cerrar, la miramos —dijo Lucía.
 
-Sacó la caja del desecador, puso la lámina bajo el microscopio y contó en voz alta, para que hubiera dos que lo oyeran.
+Puso la lámina bajo el microscopio y contó en voz alta, para que hubiera dos que lo oyeran.
 
 —Uno. Dos. Tres. Cuatro.
 
-El cuarto pozo, el más hondo, el que había aparecido el miércoles 22 sin que ella lo hiciera, seguía ahí. Le pidió al técnico que mirara. Él se inclinó al ocular y se enderezó.
+El cuarto pozo, el más hondo, el que había aparecido el miércoles 22 sin que ella lo hiciera, seguía ahí. El técnico se inclinó al ocular y se enderezó.
 
 —Cuatro.
 
-El de la Gerencia había escrito «con perforaciones de análisis». Lucía le señaló la línea.
+El de la Gerencia había puesto «con perforaciones de análisis». Lucía le señaló la línea.
 
 —Póngale cuatro.
 
@@ -194,7 +186,7 @@ Lucía firmó debajo del técnico y, antes de que pegaran la faja, leyó el núm
 
 —Cero cero treinta y uno.
 
-—Otra cosa —dijo el de la Gerencia, con la carpeta ya cerrada contra el pecho—. Por los papeles de 1953 el lote es material de la Armada. Se le entrega el lunes 4.
+—Otra cosa —dijo el de la Gerencia, ya en la puerta—. Por los papeles de 1953 el lote es material de la Armada. Se le entrega el lunes 4.
 
 —El catálogo lo tengo hasta el 29 de mayo.
 
@@ -208,21 +200,21 @@ Lucía firmó debajo del técnico y, antes de que pegaran la faja, leyó el núm
 
 —Todo lo del lote, doctora. Ya le llega la nota.
 
-El registro salió poco antes de la una, en la impresora del pasillo de Mesa de Entradas. Delante de la ventanilla esperaban dos hombres que Lucía no conocía. Uno tenía el teléfono en la mano, con la foto de la credencial de Lucía a la vista.
+Se fueron. La bomba volvía el sábado y el camión de la Armada llegaba el lunes. La corrida del domingo con Freire iba a ser la primera y la última, y S-114 estaba adentro de una caja con una faja numerada.
+
+El registro salió poco antes de la una, en la impresora del pasillo de Mesa de Entradas, cinco minutos antes de la reunión del grupo. Delante de la ventanilla esperaban dos hombres que Lucía no conocía. Uno tenía el teléfono en la mano, con la foto de la credencial de Lucía a la vista.
 
 —¿La hija del borracho del 97? —le dijo al otro.
 
 —La misma —dijo Lucía, en voz alta—. Él tomaba de noche. Usted habla de día.
 
-El hombre guardó el teléfono.
-
-Lucía leyó el registro de pie, al lado de la impresora. En todas las filas del borrador figuraba su usuario, salvo en una.
+El hombre guardó el teléfono. Lucía leyó el registro de pie, con la cara caliente. En todas las filas del borrador figuraba su usuario, salvo en una.
 
 «29/04/2026 · 15.20.07 · gquiroga · borrador_S114.docx»
 
-Sabía lo que valía esa fila. En el *pendrive* tenía el registro del espectrómetro, con una sesión de las tres y doce de la madrugada abierta con su usuario una noche en que ella dormía en Melipal: un usuario no decía quién estaba sentado. Escribió igual en el margen: «15.20 Gastón». Faltaban cinco minutos para la reunión. Dobló la hoja a lo largo para meterla en la carpeta, y el doblez cayó justo después del nombre del archivo.
+Sabía lo que valía esa fila: en el *pendrive* tenía una sesión del espectrómetro abierta con su usuario a las tres y doce de la madrugada, una noche en que ella dormía en Melipal, y un usuario no decía quién estaba sentado. Pero «la hija del borracho» le seguía en el oído. No leyó más allá del nombre. Escribió al lado «15.20 Gastón» y fue a la reunión.
 
-En la sala de reuniones estaban el jefe del grupo, dos de los nuevos y Gastón, con la campera roja colgada del respaldo. El jefe empezó a decir que la Gerencia había abierto una revisión. Lucía, de pie, puso la hoja doblada delante de Gastón.
+En la sala estaban el jefe del grupo, dos de los nuevos y Gastón, con la campera roja colgada del respaldo. El jefe empezó a decir que la Gerencia había abierto una revisión. Lucía, de pie, le puso la hoja delante a Gastón.
 
 —Miércoles, tres y veinte. Tu usuario y mi borrador.
 
@@ -234,33 +226,37 @@ Gastón miró la hoja.
 
 —No. Que conteste. Me pusieron al lado de Hitler, Gastón. Con la foto de la credencial. En el pasillo de Mesa de Entradas ya soy la hija del borracho.
 
-Gastón levantó la hoja por una punta, miró el doblez y la dejó sobre la mesa, del lado de ella.
+Gastón leyó la fila hasta el final, sin apuro, y le devolvió la hoja por encima de la mesa.
 
 —Leé la otra columna.
 
 Se puso la campera roja y salió. La puerta quedó abierta.
 
-Lucía tenía la hoja debajo de la mano. Le bastaba abrirla. El jefe y los dos nuevos la miraban, y si la columna decía otra cosa la iba a leer delante de ellos.
+Lucía tenía la hoja debajo de la mano. Le bastaba bajar la vista. El jefe y los dos nuevos la miraban, y si la columna decía otra cosa la iba a leer delante de ellos.
 
 —La revisión la lleva la Gerencia —dijo el jefe—. Hasta que termine, nadie habla con la prensa.
 
-—Yo no hablé con nadie —dijo Lucía, y guardó la hoja en la carpeta, doblada como estaba.
+—Yo no hablé con nadie —dijo Lucía, y guardó la hoja en la carpeta sin mirarla.
 
 * * *
 
-A las diez de la noche estaba sola en la sala. Le entró un correo de la Gerencia para el jefe del grupo, con copia a ella.
+A las diez de la noche seguía sola en la sala cuando le entró un correo de la Gerencia para el jefe del grupo, con copia a ella.
 
 > Se suspende el usuario gquiroga en el servidor compartido del grupo y se lo excluye de las tareas del lote Huemul mientras dure la revisión interna. Se solicita acuse de recibo.
 
-Contestó «Recibido». La hoja estaba en la carpeta, sobre la mesa; la dejó para después. Primero abrió en la pantalla grande la figura 3 de la compartida y, al lado, ampliada, la del portal.
+Eso lo había hecho ella, con una hoja y delante de todos. Contestó «Recibido» y sacó el registro de la carpeta.
 
-En el teléfono, a la mañana, la del portal había sido una mancha con un círculo rojo. En la pantalla se leía el pie entero, y debajo del pie, en otra letra, estaba el recuadro: «tres corridas; 15/4, 22.41».
+En la fila de Gastón, después del nombre del archivo, la columna «Acción» decía «Cerrar».
 
-La figura de la compartida no lo tenía. La del portal no había salido de ahí.
+Gastón cerraba todo. En la computadora del grupo cerraba las sesiones que dejaba abiertas el pibe de kelvin, y el miércoles a las tres y veinte podía haber cerrado su borrador por la misma costumbre. Eso no probaba que antes no lo hubiera leído. Lucía buscó el número de Gastón en el teléfono y, con el dedo encima, no llamó. Abrió el portal.
 
-Entonces sacó la hoja y la desdobló. En la fila de Gastón, la columna «Acción» decía «Cerrar». Quizá había abierto el borrador solo para cerrarlo, como cerraba en la computadora del grupo las sesiones que dejaba abiertas el pibe de kelvin. Lo que hubiera visto, en todo caso, era una figura sin recuadro.
+A la mañana, en la pantalla chica, la figura había sido una mancha con un círculo rojo. La pasó a la pantalla grande y la amplió hasta leer el pie. Debajo, en otra letra, estaba el recuadro: «tres corridas; 15/4, 22.41».
 
-Abrió el PDF que le había mandado a Kreimer el miércoles. El recuadro estaba ahí, en el mismo lugar del pie. Ese PDF lo había mandado una vez, a una sola dirección.
+En la compartida, la figura 3 no lo tenía. Lo que había salido en los portales no había salido de ahí, ni de Gastón.
+
+El recuadro lo había agregado ella el miércoles, en el visor, antes de mandar el PDF. Ese PDF lo había mandado una vez, a una sola dirección, la de Kreimer.
+
+—Osvaldo —dijo, en la sala vacía.
 
 Agarró las llaves.
 
