@@ -4,7 +4,7 @@
 
 > 3/5, 23.50 a 4/5, 02.37: ausencia, 2 h 47 min (cronómetro).
 
-Debajo del encabezado no quedaba nada que sirviera. El resto lo había escrito en la sala del Centro, hasta que amaneció, y el lunes a media mañana, en la cocina de Melipal, lo tachó entero: eran adjetivos. Seguía sin dormir. Quería la hoja como cualquier otra, un renglón por cosa vista y al lado su medida, y para poner la primera medida tuvo que volver a la sala, de memoria.
+Lo que había escrito en la sala hasta que amaneció eran adjetivos. El lunes a media mañana, sin haber dormido, Lucía lo tachó entero en la cocina de Melipal. Quería saber qué había visto en esas casi tres horas y cuánto le había costado cada cosa. Sin una medida, para cualquiera que leyera la hoja aquello había sido un desmayo. Para medir tuvo que volver a la sala, de memoria.
 
 Había apoyado la palma desnuda sobre la astilla para conocerla al tacto. Era una pizarra húmeda que no mojaba, más caliente que el metal de la mesa, y la mesa temblaba con la bomba de vacío. Quiso que dejara de temblar, para leer la pantalla. La mesa se calló, y la lapicera quedó quieta sobre la hoja, con la punta en la última letra. Entonces quiso saber qué era eso que la callaba, y levantó la mano. El zumbido de la bomba se apagó antes que la luz de la pantalla, y la luz se fue sin apagarse, hasta no estar en ningún lado.
 
@@ -20,7 +20,7 @@ Por debajo de todo hay otra cosa, que no es una imagen. Un instante, en la palma
 
 Lo primero que volvió fue su mano, chica y helada, sobre la mesa de metal. Tenía sobre los hombros una campera que no era suya, y la lapicera seguía en la misma letra. Pedro, contra la pared, le alcanzó el cronómetro.
 
-Ahora, en la cocina, sumó con margen lo que había tardado en verse cada cosa, del péndulo al fósforo, y no le dio ni una hora. El cronómetro había dicho casi tres. Escribió los renglones de corrido, sin levantar la lapicera, y la columna de las unidades le quedó en blanco de arriba abajo.
+En la cocina hizo la única cuenta posible. A cada cosa le dio el tiempo que había tardado en verse, contando largo, y del péndulo al fósforo no llegó a una hora. El cronómetro había dicho casi tres. Las dos horas que faltaban no estaban en ninguna imagen. Escribió lo que había visto, y a nada le pudo poner una cifra.
 
 > Péndulo de bronce detenido en la mitad del arco, inclinado. No lo sostiene nadie. Cuarto frío: el aliento hace vapor.
 
@@ -36,13 +36,9 @@ Ahora, en la cocina, sumó con margen lo que había tardado en verse cada cosa, 
 
 > Me estaban leyendo.
 
-Al mediodía la llamó el de la gerencia, el de la faja.
+Desde la tesis fotografiaba cada hoja del cuaderno y la subía a la carpeta compartida del grupo antes de dormir. Cerró el cuaderno con la hoja treinta y uno sin fotografiar.
 
-—Doctora, le pedimos que no venga al Centro hasta que se aclare la revisión: la faja de la S-114 y el uso del equipo el domingo a la noche. El usuario y la credencial del edificio siguen habilitados.
-
-—¿Me lo manda por escrito?
-
-—No es una suspensión. Es un pedido de la Gerencia, para cuidarla a usted también.
+Al mediodía la llamó el de la gerencia, el de la faja. Le pidió que no fuera al Centro hasta que se aclarara la revisión: la faja de la S-114 y el uso del equipo el domingo a la noche. Lucía le pidió que se lo mandara por escrito. No era una suspensión, dijo él: era un pedido de la Gerencia, para cuidarla a ella también.
 
 —¿Y el acta de la faja? La corté yo. Tengo que estar.
 
@@ -52,9 +48,7 @@ Se oyó un teclado del otro lado.
 
 —Está bien —dijo Lucía, y cortó.
 
-Abrió la computadora. El usuario entraba. En la agenda del TOF-SIMS, sus turnos del jueves y del viernes decían «reasignado». Kreimer no llamó en todo el día.
-
-Desde la tesis fotografiaba cada hoja del cuaderno y la subía a la carpeta compartida del grupo antes de dormir. Cerró el cuaderno con la hoja treinta y uno sin fotografiar.
+El usuario entraba, y la credencial del edificio, le había confirmado él, seguía habilitada. En la agenda del TOF-SIMS, sus turnos del jueves y del viernes decían «reasignado». Kreimer no llamó en todo el día.
 
 * * *
 
@@ -148,21 +142,31 @@ No le contestó.
 
 El viernes nevó por primera vez en el año. Fueron en el auto de Pedro; el de ella quedó en la entrada de la casa, a la vista de la calle. Frente al Centro, del otro lado de la Bustillo, había una pick-up gris plomo estacionada de culata, grande y nueva, con el motor en marcha. El del volante tenía el pelo corto y mascaba algo. Pedro no aflojó el pie, y Lucía le vio los ojos ir al espejo hasta la curva. Cuando doblaron, la pick-up seguía ahí. Ninguno de los dos habló hasta el desvío.
 
-Una mujer de botas de goma les dio la llave de una cabaña de troncos, con estufa a leña, una mesa larga y dos puertas, una al camino y otra al lago. Pedro abrió las dos, miró afuera y las cerró antes de prender la estufa. Lucía armó en una hoja suelta la planilla del ensayo: qué le pedía a la astilla, cuánto se quedaba quieto lo pedido y cuánto tardaba ella en volver desde que soltaba. Abajo dejó un renglón que decía «Testigo:», en blanco. Pedro se acercó con las manos negras de hollín y la leyó de pie.
+Una mujer de botas de goma les dio la llave de una cabaña de troncos, con estufa a leña, una mesa larga y dos puertas, una al camino y otra al lago. Pedro abrió las dos, miró afuera y las cerró antes de prender la estufa.
+
+Lucía escribió en una hoja suelta lo que iba a pedirle a la astilla y lo que había que medir. Abajo dejó un renglón que decía «Testigo:», en blanco. Pedro la levantó de la mesa y la leyó de pie, con las manos negras de hollín.
 
 —¿Por qué un péndulo?
 
-—Porque es lo que vi. —Lucía le dio la hoja—. Primero lo largo sin la astilla y usted me dice cuánto tarda en colgar derecho. Después lo largo otra vez, apoyo la palma sobre la astilla y le pido que se pare. Si se queda clavado en mitad del viaje, torcido, con el nailon tirante y lejos de la viga, eso no lo hizo el aire. Usted mide cuánto dura quieto, y cuánto tardo yo en volver desde que saco la mano.
+—Porque es lo que vi. Primero lo largo sin la astilla y usted me dice cuánto tarda en colgar derecho. Después lo largo otra vez, apoyo la palma en la astilla y le pido que lo pare. Si se queda clavado a mitad del viaje, torcido y con el nailon tirante, eso no lo hizo el aire. Usted mide cuánto dura quieto y cuánto tardo yo en volver desde que saco la mano.
 
 —¿Cuánto puede tardar?
 
 —En la sala fueron casi tres horas. No sé si cobra siempre lo mismo. Para eso se mide: hay que saber cuánto cuesta una cosa antes de pedir otra.
 
-—¿Qué más vio? Aparte de la chica pelada de la que me habló en la sala.
+—¿Qué más vio? Aparte de la chica pelada.
 
 —Lo anoté.
 
-Pedro siguió con la hoja en la mano, sin devolvérsela.
+—En la sala le conté lo que dice mi padre de noche. Con Breslau y todo.
+
+—Ya sé. Lo que vi no tiene cifra todavía. Cuando la tenga, se lo cuento.
+
+—Yo no le pedí cifras.
+
+—Yo sí.
+
+Lucía le tendió la mano para que le devolviera la hoja. Pedro no se la dio.
 
 —Si me voy, no me sacuda —dijo Lucía—. En la sala ya probó y no sirvió.
 
@@ -170,7 +174,7 @@ Pedro siguió con la hoja en la mano, sin devolvérsela.
 
 —Eso puede hacerlo.
 
-El sábado temprano, Pedro colgó de la viga uno de los plomos, que Lucía había pesado en la balanza de la cocina. Ella volvió a darle el cronómetro de su padre y soltó el plomo. Fue y vino, cada viaje más corto, sin clavarse en ningún punto, y a los cuatro minutos colgaba derecho. Lucía anotó en el primer renglón: «Sin astilla, cuatro minutos».
+El sábado temprano, Pedro colgó de la viga uno de los plomos, que Lucía había pesado en la balanza de la cocina. Ella volvió a darle el cronómetro de su padre y soltó el plomo sin la astilla. Fue y vino, cada viaje más corto, y a los cuatro minutos colgaba derecho. Pedro lo anotó en la hoja.
 
 —Si no vuelve, ¿qué hago? —preguntó Pedro, y le devolvió el cronómetro.
 
@@ -188,7 +192,7 @@ Lucía le dio cuerda al cronómetro antes de contestar.
 
 —Eso lo pone usted por escrito.
 
-Lucía lo escribió al lado del renglón del testigo, y Pedro firmó debajo.
+Pedro le devolvió la hoja. Lucía lo escribió al lado del renglón del testigo, y él lo leyó entero antes de firmar debajo.
 
 Pedro sacó el pañuelo del bolsillo de adentro y lo puso en la mesa, entre los dos, con el nudo arriba. Le dejó la mano encima.
 

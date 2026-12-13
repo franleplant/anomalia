@@ -1,0 +1,6 @@
+- BLOQUEANTE · «Las dos horas que faltaban no estaban en ninguna imagen. Estaban debajo, en la palma.» · Lucía pasa de detectar un desfase a dar por medida y explicada la parte del tiempo que falta. La cronología de cap-08 y quien-sabe-que.md dejan la causa sin determinar, cap-15 retoma solo el desfase y biblia/sistema.md (R2) no asigna ese tiempo a la lectura de la palma · conservar la diferencia entre la estimación y el cronómetro y dejar sin atribuir el tiempo que falta.
+- BLOQUEANTE · «El usuario entraba.» · Lucía ya solo comprueba el acceso informático. Se perdió el aviso de que la credencial física sigue habilitada, dato fijado en resumenes/cap-08.md y biblia/cronologia.md que establece el estado previo a la credencial bloqueada de cap-37 · añadir al resumen de la llamada que la Gerencia le confirmó que la credencial del edificio seguía habilitada.
+- BLOQUEANTE · «Usted mide cuánto dura quieto y cuánto tardo yo en volver.» · Falta el instante desde el cual Pedro debe medir la ausencia, y el resto del capítulo no se lo indica. Cap-07 fijó el mismo procedimiento y cap-09 lo ejecuta al despegarse la mano, con una medición separada del tiempo de quietud · añadir «desde que saco la mano» al final de la réplica.
+
+BLOQUEANTES: 3
+AJUSTA: 0
