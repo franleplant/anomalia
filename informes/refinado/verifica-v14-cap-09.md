@@ -1,0 +1,7 @@
+- BLOQUEANTE · «Un susto me corta» · Sigue en escena el resultado de la prueba sin tope, pero se perdió la constancia de que Lucía la registró. Ibarra obtiene de la hoja los 41 minutos en la ficha de cap-09 y en `biblia/facciones.md`, y en cap-15 Lucía vuelve a la hoja de Los Coihues con las tres ausencias. · Decir en una frase que quedó registrado el resultado de la prueba sin tope, incluidos los 41 minutos.
+- AJUSTA · «A la astilla, que andaba con él en el pañuelo, no la habían buscado.» · La narración da por cierta una acción de los intrusos que Pedro no presenció ni puede deducir de que la astilla siguiera con él. · Limitar la frase a lo que Pedro sabe: llevaba la astilla en el pañuelo.
+- AJUSTA · «Ahora sabe que por cada minuto me quedo veinticinco sentada, con los ojos abiertos, sin ver quién entra.» · La réplica vuelve general la proporción de un ensayo con un kilo. En el mismo capítulo Lucía distingue el costo de sostener el kilo del costo de ver, y en cap-12 y cap-29 el minuto de la prueba patrón da otros tiempos. · Vincular los veinticinco minutos al minuto que sostuvo el kilo en esa prueba.
+- AJUSTA · «A la mujer de la llave le di mi nombre, y durante dos semanas dejé el auto frente al hotel, a la vista de cualquiera.» · Se perdió el dato de que la mujer no le pidió el documento, que acota la hipótesis de Pedro sobre cómo dieron con la cabaña en P-107 y en `biblia/facciones.md`. · Añadir que dio su nombre y pagó en efectivo, sin que le pidieran el documento.
+
+BLOQUEANTES: 1
+AJUSTA: 3

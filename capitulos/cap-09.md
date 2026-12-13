@@ -6,15 +6,13 @@ Lucía estaba descolgando el plomo de la viga. Desde que había desatado el pañ
 
 —Este plomo lo pesé en la balanza de la cocina —dijo ahora, con el plomo en la palma—. Nadie más tiene esa balanza.
 
-Tachó el renglón del plomo sin borrarlo y colgó del mismo nailon el paquete de yerba de la alacena, todavía cerrado.
+Dejó el plomo en la mesa y colgó del mismo nailon el paquete de yerba de la alacena, todavía cerrado.
 
 —Un kilo que pesó una fábrica. Eso lo repite cualquiera.
 
 La primera prueba con el kilo la hicieron antes del almuerzo. Lucía quería dos cifras: cuánto tiempo aguantaba ella el paquete quieto en el aire, y cuánto tiempo se iba después, cuando lo soltaba. Llevó el paquete hasta la marca del poste y lo soltó; en la segunda bajada, antes de llegar a lo más bajo del arco, le apoyó contra el costado la palma con la astilla y le pidió que se parara. El paquete se clavó a mitad de camino. Pedro largó el cronómetro. Iba un minuto y medio largo cuando el pulgar, de tanto apretar el borde, se le corrió sobre el botón. El clic sonó fuerte en la cabaña, Lucía dio un respingo y la mano se le despegó del papel. Pedro volvió el cronómetro a cero y midió la ausencia hasta que ella parpadeó: cuarenta y un minutos.
 
-—Un susto me corta —dijo Lucía cuando pudo hablar.
-
-Lo anotó en cuanto los dedos le agarraron el lápiz.
+—Un susto me corta —dijo Lucía, y le hizo anotar los cuarenta y uno.
 
 —A la tarde le pongo tope —dijo Pedro.
 
@@ -110,7 +108,7 @@ Las piernas no le contestaron. Pedro quiso pararse y no pudo: se le habían dorm
 
 —Una hora diez desde que levantó la mano —dijo Lucía.
 
-Tenía la voz ronca. En el antebrazo de Pedro, donde se le había subido la manga, había tres marcas rojas de uñas. La punta del lápiz estaba rota sobre la planilla, y en el margen había una fila de horas escritas una debajo de otra, cada una con la misma palabra al lado: «igual».
+Tenía la voz ronca. En el antebrazo de Pedro, donde se le había subido la manga, había tres marcas rojas de uñas. La punta del lápiz estaba rota, y en la hoja había una fila de horas, cada una con la misma palabra al lado: «igual».
 
 —Me sacudió. Usted me dijo que eso no servía.
 
@@ -124,7 +122,9 @@ Pedro llegó a la estufa apoyándose en el respaldo de la silla. Los fósforos e
 
 —No. Lo que él tenía delante. Y la tos. —Acercó el fósforo al papel de diario—. La raya del minutero que le conté, aquel domingo de abril en la cocina del Puerto: era esto. Y yo creí que me había dormido parado.
 
-Cuando se dio vuelta, Lucía había anotado arriba de la hoja ese minuto del Puerto, contado por el reloj de la cocina, y debajo el minuto y seis segundos que ella le había medido en Melipal.
+Cuando se dio vuelta, Lucía ya lo había puesto en la hoja, arriba de la hora y diez: el minuto del Puerto, por el reloj de la cocina, y el minuto y seis segundos que ella le había medido en Melipal.
+
+—Tres veces, no una —dijo, sin levantar la vista.
 
 —¿No pone lo del sueño?
 
@@ -142,6 +142,8 @@ Atendió en el *deck*, con la campera sobre el pijama. Desde la mesa, Pedro oía
 
 —La gerencia hizo una denuncia. Contra mí: por cortar la faja de la caja de S-114 y por meter la astilla en el TOF-SIMS de noche, con mi usuario. Medir es para lo que está ese equipo, pero bueno.
 
+—Con una denuncia la van a mandar a buscar.
+
 —¿Y él?
 
 —«No pude pararla», eso dijo.
@@ -152,44 +154,46 @@ Atendió en el *deck*, con la campera sobre el pijama. Desde la mesa, Pedro oía
 
 Si la cabaña iba para largo, Lucía necesitaba ropa. A media mañana fueron a Melipal, y ella llenó un bolso sin prender la luz de la casa, con Pedro en la vereda y el motor en marcha.
 
-Al volver, un sedán blanco salía de la huella de la cabaña. Venía en segunda y se abrió sobre el ripio para dejarles lugar. Al volante iba el muchacho que había esperado a Pedro frente al hotel, la nuca rapada, las dos manos arriba y la cabeza fija: escuela de chofer de la Base. La patente era la de Piedra del Águila. Pensó en dar la vuelta y seguirlo hasta el asfalto; Lucía tenía el bolso en la falda y lo apretaba con los dos brazos. Siguió hasta la tranquera. Si eran los mismos, el sábado habían venido a ver si estaban. Hoy habían venido cuando no estaban.
+Al volver, un sedán blanco salía de la huella de la cabaña. Venía en segunda y se abrió sobre el ripio para dejarles lugar. Al volante iba el muchacho que había esperado a Pedro frente al hotel, la nuca rapada, las dos manos arriba y la cabeza fija: escuela de chofer de la Base. La patente era la de Piedra del Águila. Pedro pensó en dar la vuelta y seguirlo hasta el asfalto; Lucía tenía el bolso en la falda y lo apretaba con los dos brazos. Siguió hasta la tranquera. Si eran los mismos, el sábado habían venido a ver si estaban. Hoy habían venido cuando no estaban.
 
 Pedro abrió la puerta de la cabaña. La llave dio dos vueltas. Él había dado una sola a la mañana, porque con la segunda la cerradura se trababa.
 
-Entró primero y fue derecho a la puerta de atrás, la que daba al lago: cerrada, con la llave puesta del lado de adentro, como la había dejado. A primera vista no faltaba nada. La planilla estaba en el centro de la mesa, con el borde parejo con el de la madera; Lucía la había dejado torcida, debajo del termo. A la vista quedaba el renglón del sábado, con el cuatro cerrado con una raya.
+Entró primero y fue derecho a la puerta de atrás, la que daba al lago: cerrada, con la llave puesta del lado de adentro. No faltaba nada y nada estaba revuelto. A la astilla, que andaba con él en el pañuelo, no la habían buscado.
 
-Pedro se tocó el bolsillo de adentro de la campera. La astilla estaba.
+Lucía se había quedado en el vano, con el bolso contra el pecho, mirando la mesa. La planilla estaba en el centro, con el borde parejo con el de la madera; ella la había dejado torcida, debajo del termo. A la vista quedaba el renglón del sábado, con el cuatro cerrado con una raya.
 
-—Quieren que sepamos —dijo.
+—Quieren que sepamos —dijo Pedro.
 
-Lucía no se acercó a la mesa. Pedro levantó la planilla por una esquina y se la llevó a la cara. El papel olía a cuero, apenas.
+Levantó la hoja y se la llevó a la cara. Olía a cuero, apenas.
 
-—Cuero, como de guantes —dijo.
+—Guantes. El del camión los usaba. El de la escalera, el que entró con llave en la casa del Puerto, también. Puede ser uno solo.
 
-—¿El del camión?
+Lucía soltó el bolso en el piso y le sacó la hoja de la mano.
 
-—Ese usaba guantes. El de la escalera, el que entró con llave en la casa del Puerto, también. Puede ser uno solo.
-
-Pedro repasó cómo habían dado con la cabaña. A la mujer que les había dado la llave le había dejado su nombre y la plata en efectivo, y ella no le había pedido el documento. Y durante dos semanas había estacionado frente al hotel, a la vista de cualquiera.
-
-—Nos vamos —dijo Lucía—. Hoy. Junto las cosas y nos vamos a otro lado.
-
-—Si nos mudamos, nos siguen a la otra. Acá conozco las puertas. —Señaló con la cabeza la de atrás—. Esa da al lago, y al que suba por la huella lo veo desde el *deck* antes de que llegue a la tranquera. Si sube alguien, salimos por atrás, por la orilla.
-
-Lo de las cubiertas del sábado se lo guardó. Las había borrado él, para que ella midiera tranquila, y ahora no había manera de contarlo sin contar eso.
-
-—¡Entraron con llave! —Lucía le sacó la planilla de la mano—. ¡Se sentaron acá y leyeron!
+—¡Entraron con llave! ¡Se sentaron acá y leyeron!
 
 —La piedra anda conmigo.
 
-—Lo que leyeron es lo que me costó a mí. Y lo de su padre, con sus palabras.
+—La piedra, ese la viene a buscar cuando quiera. Lo que leyó es lo que me costó a mí. Ahora sabe que por cada minuto me quedo veinticinco sentada, con los ojos abiertos, sin ver quién entra. —Bajó la voz—. Y lo de su padre, con sus palabras.
+
+Pedro miró la ventana. Afuera la huella estaba vacía hasta la curva.
+
+—Me encontraron a mí. A la mujer de la llave le di mi nombre, y durante dos semanas dejé el auto frente al hotel, a la vista de cualquiera.
+
+—Entonces nos vamos. Hoy. Junto las cosas y nos vamos a otro lado.
+
+—Si nos mudamos, nos siguen a la otra. Acá conozco las puertas. —Señaló con la cabeza la de atrás—. Esa da al lago, y al que suba por la huella lo veo desde el *deck* antes de que llegue a la tranquera. Si sube alguien, salimos por atrás, por la orilla.
+
+—¿Y esta noche? ¿Dormimos con la llave puesta hasta que vuelva a leer?
 
 Pedro sacó el pañuelo de la campera, con la astilla envuelta, y se lo puso delante.
 
 —Usted la mide. Yo miro la huella desde el *deck*.
 
+Lo de las cubiertas del sábado se lo guardó. Las había borrado él, para que ella midiera tranquila, y ahora no había manera de contarlo sin contar eso.
+
 Lucía lo agarró y lo sostuvo lejos del cuerpo.
 
-—Hasta que pase en limpio esta hoja —dijo—. Después vemos dónde duermo.
+—Hasta que pase en limpio esta hoja —dijo, y la puso sobre la mesa—. Después vemos dónde duermo.
 
 Ella dejó el pañuelo al lado de la planilla y, debajo del renglón del domingo, anotó la hora, las doce y cuarenta, y una sola palabra: «leída».
