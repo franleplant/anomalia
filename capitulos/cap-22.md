@@ -14,27 +14,27 @@ Adentro, al final del túnel de agua, estaba el casco, y ella venía a pedirle q
 
 Contó los días desde el 24 hasta hoy y le dieron cinco. Los contó de nuevo, empezando por el miércoles, y le dieron cinco otra vez: se le caía siempre el mismo día y no sabía cuál. La tercera cuenta la dejó por la mitad.
 
-El 24, en Bariloche, le había aparecido el titular arriba de la pantalla, «Encuentran sin vida a un joven en el Uritorco», y había apagado el teléfono sin abrirlo. Al día siguiente la defensora le contó que la gerencia había sumado a la causa la nota del portal de Córdoba, como uso del cargo: que no saliera de la provincia sin avisar al juzgado ni hablara como física del Centro hasta el 4 de agosto, «que es cuando le van a preguntar por Córdoba». Lucía dijo que sí y no le dijo adónde iba.
+El 24, en Bariloche, le había aparecido el titular arriba de la pantalla, «Encuentran sin vida a un joven en el Uritorco», y había apagado el teléfono sin abrirlo.
 
 La pregunta del papel era suya. Se la había hecho a la piedra en Capilla, en voz alta, delante de veintitrés personas, con Julián a la derecha agarrándole la muñeca. Él había vuelto a subir solo, a buscar a su madre con esa pregunta. El «Todo» lo había puesto él. Esa noche, bajando el cerro, ella le había dicho que si uno le pide todo, cobra todo.
 
-Debajo, en la misma pantalla, estaba el mensaje de Pedro, del domingo, que ya había leído.
+Debajo del de Nadia estaba el mensaje de Pedro, del domingo, que ya había leído.
 
 > No vaya sola. Espéreme: llego el miércoles. P.
 
-El miércoles era mañana. Para mañana la obra podía tener hueco, y lo que hubiera abajo iba a ser de los que la pagaban. Tomás había dicho «Esta noche». Y Pedro, que le pedía que lo esperara, había estado en la cocina de Tomás antes que ella y no se lo había dicho. Apagó la pantalla y metió el teléfono en la bolsa de nailon.
+El miércoles era mañana. Para mañana la obra podía tener hueco, y lo que hubiera abajo iba a ser de los que la pagaban. Tomás había dicho «Esta noche». Y Pedro, que le pedía que lo esperara, había estado en la cocina de Tomás antes que ella y no se lo había dicho. El jueves 25 la defensora le había dicho que la gerencia sumó a la causa de mayo la nota del portal de Córdoba, como uso del cargo, y le pidió que hasta el 4 de agosto, «que es cuando le van a preguntar por Córdoba», no hablara como física del Centro ni saliera de la provincia sin avisar al juzgado. Lucía dijo que sí y no le dijo adónde iba. Estaba en Neuquén, debajo de una roca, sin avisarle a nadie. Apagó la pantalla y metió el teléfono en la bolsa de nailon.
 
 Con la astilla, la ausencia la había tomado al soltarla sobre el pañuelo; en Capilla, al dejar la piedra en la cajita. Con el casco no había nada que soltar. Si levantaba la mano antes de tiempo, iba a tener fragmentos, como con la piedra; para tener a su padre entero tenía que dejar la palma encima, y la mano que queda encima sigue pagando. Julián se había muerto con el puño cerrado.
 
-Sacó la planilla y la alumbró con la linterna, contra el pecho. La cuenta la había hecho esa mañana en la cocina, con la primera aguanieve. En Capilla se habían repartido quince horas de ausencia entre veinticuatro; sola, iba a pagarlas enteras. Lo que había costado Capilla, más caro acá porque la Anomalía era menos profunda, y eso dividido por diez, le daba dos horas. Dos horas fuera de sí, contando la de la mano encima. El diez era la rebaja que ella le estimaba a la piedra de Capilla, de tanto que la tocaban, y los minutos que Tomás perdía en la ventana le decían que el casco estaba igual de despierto. El divisor no lo había medido nadie. No rehízo la cuenta. Si el diez estaba mal, la que la iba a sacar no era la cuenta: era la mano de Tomás en la manga, a la hora. Julián había estado solo, a cuatro bajo cero. Ella iba a estar fuera del agua, abrigada, y con alguien.
+La cuenta la había hecho esa mañana en la cocina, con la primera aguanieve. En Capilla se habían repartido quince horas de ausencia entre veinticuatro; sola, iba a pagarlas enteras. Lo que había costado Capilla, más caro acá porque la Anomalía era menos profunda, y eso dividido por diez, le daba dos horas. Dos horas fuera de sí, contando la de la mano encima. Una pieza muy tocada cobra menos. El diez era la rebaja que ella le estimaba a la piedra de Capilla, de tanto que la tocaban, y los minutos que Tomás perdía en la ventana le decían que el casco estaba igual de despierto. El divisor no lo había medido nadie. Si estaba mal, a ella no la iba a sacar la cuenta: la iba a sacar la mano de Tomás en la manga, a la hora. Julián había estado solo, a cuatro bajo cero. Ella iba a estar fuera del agua, abrigada, y con alguien.
 
-Le pasó la planilla a Tomás por encima del hombro. Él la tuvo lejos de la cara, sin darse vuelta.
+—Le traje la cuenta —dijo, y le tendió la planilla por encima del hombro.
+
+Tomás no la agarró ni se dio vuelta.
 
 —De noche no leo sin los anteojos, señora. Dígamela corta.
 
 —Una hora, con mi mano en el casco. No la voy a levantar. Si a la hora no salí, usted entra, me la separa y me abriga en seco. Me mira a mí, al casco no. Y me agarra de la manga, no de la piel.
-
-Tomás le devolvió la planilla.
 
 —Yo le dije que no lo toco más.
 
@@ -122,11 +122,11 @@ Su padre no tenía por qué haber bajado a esta cámara para que ella lo encontr
 
 Es de noche y él está solo. Hay una sola lámpara prendida y, debajo, dos cuadernos abiertos. Antes de tocar, anota la hora. Apoya la mano desnuda sobre la astilla, y la mano no tiembla. Lo que él ve cuando se va es poco: una playa de noche, una muchacha que dice nombres, la misma que a ella le dio la piedra en Capilla.
 
-Cuando vuelve, aprieta el cronómetro. Es este, el mismo, con la tapa todavía sin rayar. Anota la hora del regreso en uno de los cuadernos, debajo de la otra, hace la resta y se ríe solo. Lucía reconoce la letra apretada del papel del estuche, y la pregunta que él se hace al margen: «¿cambia con el campo?». En el sobre de la piedra escribe «no cierra».
+Cuando vuelve, aprieta el cronómetro. Es este, el mismo, con la tapa todavía sin rayar. Anota la hora del regreso en uno de los cuadernos, debajo de la otra, hace la resta y se ríe solo. Lucía reconoce la letra apretada del papel del estuche, y la pregunta que él se hace con esa letra: «¿cambia con el campo?». En el sobre de la piedra escribe «no cierra».
 
 Lucía siente el pecho de él, que respira más rápido. En la sala no hay nadie más, y él no piensa en nadie más que en la medición y en su hija, que tiene dieciséis años y a esa hora duerme. Arma la primera frase que le va a decir cuando sea física. Empieza por el blanco.
 
-Está sobrio, y mide cuánto se va. Lucía quiere quedarse en esa mano. La conocía de afuera: de la mesa de la cocina, de los dos cuadernos abiertos donde no se podía apoyar la pava, de la última vez, en 2004, cuando ya no le hablaba de física.
+Está sobrio, y mide cuánto se va. Los cuadernos que ella había llamado de un hombre confundido eran estos. Lucía quiere quedarse en esa mano. La conocía de afuera: de la mesa de la cocina, de los dos cuadernos abiertos donde no se podía apoyar la pava, de la última vez, en 2004, cuando ya no le hablaba de física.
 
 Pero pidió dos cosas, y la segunda la tira de la palma. La mano ancha se afloja, el nudillo deja de arder, y debajo de la palma de Lucía, sobre el casco, queda otra mano. Quema de fiebre, y el cuerpo del que la apoya se enfría. Lucía la siente desde adentro, y desde adentro sabe quién es: el muchacho del pueblo donde el mar se iba lejos, el recostado, el que dejaron con la mano encima.
 
@@ -148,7 +148,7 @@ El muchacho del farol da un paso para atrás. El herido sube las gradas con los 
 
 Está. Tiene que parecer ido para que no lo rematen, y la herida lo ayuda: solo mueve los párpados. Oye todo y ve todo, con la mano encima. Ve al muchacho del farol retroceder hasta que no hay más pared, tropezar con la punta del cajón y apoyar la mano en el casco. Desde afuera de la luz alguien baja, le separa la mano al muchacho y se lo lleva.
 
-Los faroles se van. Queda la oscuridad, con olor a pólvora. Él está despierto, con la palma en el metal, la herida que le late en el costado y el frío que le sube desde la roca. Arriba, en la boca de tierra, alguien trabaja. Palas. Él cuenta las paladas, pierde la cuenta y vuelve a empezar. Tiene sed y la voz no le sale. Pasan horas así. Después el trabajo de arriba para.
+Los faroles se van. Queda la oscuridad, con olor a pólvora. Él está despierto, con la palma en el metal, la herida que le late en el costado y el frío que le sube desde la roca. Arriba, en la boca de tierra, alguien trabaja. Palas. Él cuenta las paladas, pierde la cuenta y vuelve a empezar. Tiene sed y la voz no le sale. Pasan horas así. Después el trabajo de arriba para, y la boca de tierra estalla.
 
 Llega un golpe que le sacude el pecho, y con el golpe se le corta lo que estaba pensando. Desde ahí no oye nada más. La ausencia lo toma con la mano todavía encima. El corazón va más lento, y después más lento. La boca se le seca y no le importa. En algún momento está en el barro de su pueblo, con el mar lejos, y el mar vuelve, cada día un poco más tarde. La palma sigue contra el casco, y es lo único que no tiene frío.
 
