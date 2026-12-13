@@ -1,14 +1,8 @@
 # La ronda del solsticio
 
-El péndulo colgaba de la soga del tendedero, en el patio de tierra del hostal, y la pesa de un kilo apuntaba al suelo sin un temblor. Era el sábado 20, a media mañana, y la escarcha seguía en la sombra del espinillo. Ismael todavía no le había contestado si esa noche la dejaba ser el foco de la ronda del Umbral. Antes, Lucía quería saber si los trece minutos del jueves habían sido un error. El jueves, en su pieza, había frenado ese mismo kilo un minuto con la astilla contra el plomo, y al abrir la mano se había ido trece minutos. La cuenta de su padre, que bajaba el costo cuanto más hondo era el campo, daba para Capilla unos diecisiete y medio.
+El sábado 20, a media mañana, Nadia cruzó el patio de tierra del hostal con la respuesta de Ismael: Lucía iba a ser el foco de la ronda del Umbral, y la pasaban a buscar a las diez de la noche. Lucía ya tenía el péndulo colgado de la soga del tendedero, con la pesa de un kilo quieta sobre el suelo, y en la mesa de chapa la planilla y la carta de Tomás Yáñez. La escarcha seguía en la sombra del espinillo. Antes de la noche quería saber si los trece minutos del jueves habían sido un error. El jueves, en su pieza, había frenado ese mismo kilo un minuto con la astilla contra el plomo, y al abrir la mano se había ido trece minutos. La cuenta de su padre, que bajaba el costo cuanto más hondo era el campo, daba para Capilla unos diecisiete y medio. Si la cuenta servía, sabía lo que iba a pagar esa noche. Si no, iba a subir al cerro sin saber cuánto les cobraba a los demás.
 
-En la mesa de chapa, debajo del péndulo, tenía la planilla y, al lado, la carta de Tomás Yáñez, desplegada y sujeta con una piedra del patio. La posdata era lo último de la hoja, con la misma letra inclinada del resto:
-
-> P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.
-
-Subrayó con lápiz la última oración. A una trampa le alcanzaba con «Venga sola»; esta, además, sabía de minutos que se pierden.
-
-Nadia entró al patio a avisarle que Ismael le daba el foco y que la pasaban a buscar a las diez de la noche. Lucía le puso el cronómetro de su padre en la mano antes de que se sentara.
+Le puso el cronómetro de su padre en la mano antes de que Nadia se sentara.
 
 —Cuando yo abra la mano, apretás acá. Cuando parpadee, otra vez. Y me decís el número antes de que te pregunte nada.
 
@@ -28,9 +22,13 @@ Las manos le empezaron a temblar tarde, y Lucía las apretó entre las rodillas.
 
 —¿Y a quién le voy a contar?
 
-Anotó el once debajo del trece. Los dos daban menos que la cuenta. En Mar del Plata y en la caleta también le había sobrado tiempo, y le había echado la culpa al mar; en Capilla el mar quedaba a quinientos kilómetros. Y de trece a once, en dos días y a veinte pasos de la pieza, el campo no se mueve. Lo que costaba menos cada vez que se lo usaba tenía que estar en la piedra. Lo escribió como pregunta: «¿se despierta con el uso?».
+Once, después de trece, y los dos debajo de la cuenta. En Mar del Plata y en la caleta también le había sobrado tiempo, y le había echado la culpa al mar; en Capilla el mar quedaba a quinientos kilómetros. Y de trece a once, en dos días y a veinte pasos de la pieza, el campo no se mueve. Lo que costaba menos cada vez que se lo usaba tenía que estar en la piedra. En la hoja de Capilla quedaron los dos tiempos, el del jueves y el de hoy, y al lado la pregunta: «¿se despierta con el uso?».
 
-Corrió la carta hasta que tocó la planilla. ¿Un viejo que vivía al lado de algo y perdía minutos, y que primero les había echado la culpa a los relojes, igual que ella al mar?
+La carta de Tomás seguía al lado. La posdata era lo último de la hoja, con la misma letra inclinada del resto:
+
+> P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.
+
+A una trampa le alcanzaba con «Venga sola»; esta, además, sabía de minutos que se pierden. Un viejo que vivía al lado de algo y perdía minutos, y que primero les había echado la culpa a los relojes, igual que ella al mar. Si la astilla se despertaba con el uso, ¿qué tenía ese viejo al lado de su casa, y quién lo usaba?
 
 Nadia le devolvió el cronómetro.
 
@@ -72,7 +70,7 @@ Nadia se puso a la izquierda de Lucía, Julián a la derecha. Cuando la luna se 
 
 En la izquierda, Lucía tenía el cronómetro, y los dedos de Nadia cerrados sobre los suyos alrededor de la caja de metal: Nadia iba a apretar al soltar y, al volver, a sacárselo de la mano. Julián le tomó la muñeca derecha con una mano más fría que la suya. Alrededor, la ronda se cerró mano con mano.
 
-—Cuando vuelvan —dijo Lucía, alto, para que la oyeran del otro lado—, antes de hablar con nadie, miren la hora en el teléfono y acuérdensela. Nadia la anota. Y antes de empezar, la cuenta: cada uno de ustedes va a perder entre media hora y tres cuartos.
+—Cuando vuelvan —dijo Lucía, alto, para que la oyeran del otro lado—, antes de hablar con nadie, miren la hora en el teléfono y acuérdensela. Nadia la anota. Y antes de empezar, la cuenta para esta noche, sacada de lo del jueves, que puede fallar: cada uno de ustedes va a perder entre media hora y tres cuartos.
 
 —¿Y usted? —preguntó una mujer de campera violeta.
 
@@ -114,7 +112,7 @@ Volvió por la palma derecha, vacía y helada. Quiso dar un paso y las rodillas 
 
 —Era mi papá. Estaba sobrio.
 
-La mujer se ajustó la manta. Nadia le puso la planilla en las manos: veintitrés vueltas, las primeras con la hora que cada uno había leído en su teléfono, las demás con la que había visto ella. Le preguntaban por la muchacha rapada, por el de la calavera en la gorra, por el auto. Por la voz que cantaba no preguntó nadie. Lucía anotó en su fila «al final, sola: una voz».
+La mujer se ajustó la manta. Los demás le preguntaban por la muchacha rapada, por el de la calavera en la gorra, por el auto. Por la voz que cantaba no preguntó nadie. En la planilla de Nadia estaban las vueltas de los veintitrés, con las horas que le dijeron los primeros en volver y las que ella vio después, y en su propia fila Lucía puso «al final, sola: una voz».
 
 Ismael abrió los brazos, con la túnica abierta sobre la campera.
 
@@ -152,7 +150,7 @@ A las siete del domingo Nadia le golpeó la puerta de la pieza, con la ropa de l
 
 —Cuando bajamos se acostó en el colchón de al lado del mío. Después no sé. —Se le enredó la correa de la mochila en el brazo y tironeó—. No sé.
 
-En la casa del Umbral faltaba del perchero una campera de algodón gris. Ismael puso la cajita vacía sobre la mesa del patio, en el paño azul, y pasó la mañana en el teléfono preguntando si alguien había llevado a Julián a la terminal. A las doce el patio olía a pasto quemado y en el capó de los autos se juntaba una ceniza fina. Un vecino que pasaba con una radio de bolsillo avisó desde la tranquera que la provincia había cerrado el cerro por un foco al norte y que no subía nadie hasta nuevo aviso.
+En la casa del Umbral faltaba del perchero una campera de algodón gris. Ismael puso la cajita vacía sobre la mesa del patio y pasó la mañana en el teléfono preguntando si alguien había llevado a Julián a la terminal. A las doce el patio olía a pasto quemado y en el capó de los autos se juntaba una ceniza fina. Un vecino que pasaba con una radio de bolsillo avisó desde la tranquera que la provincia había cerrado el cerro por un foco al norte y que no subía nadie hasta nuevo aviso.
 
 —Cae uno por año —agregó—. Pero en verano, no ahora.
 
@@ -176,13 +174,9 @@ Nadie la acompañó. Lucía fue caminando a la comisaría, con una llovizna fina
 
 —La del Centro Atómico.
 
-—Eso. —Abrió el libro de guardia—. ¿Qué es usted del chico?
+Le tomó la denuncia en el libro de guardia sin preguntarle mucho más: un chico de los del Umbral, que había estado con ella en la ronda del sábado a la noche. Cuando terminó, Lucía puso la tapa de la cajita sobre el mostrador.
 
-—Nada. Estuvimos en la misma reunión el sábado a la noche, al pie del cerro.
-
-—Los del Umbral. Le tomo la denuncia.
-
-—Anote también esto. —Lucía puso la tapa de la cajita sobre el mostrador—. De esta caja falta una piedra. Si se la llevó y la tocó, ese chico no está caminando. Está quieto donde se sentó, y quieto no tiembla. El jueves miré a veinticuatro durante horas, y mientras estaban idos no temblaba ninguno.
+—De esta caja falta una piedra. Si se la llevó y la tocó, ese chico no está caminando. Está quieto donde se sentó, y quieto no tiembla. El jueves miré a veinticuatro durante horas, y mientras estaban idos no temblaba ninguno.
 
 —¿Y eso qué me cambia, señora?
 
@@ -211,6 +205,12 @@ Nadia cerró la mochila.
 —¿Y qué quería ver, llevándosela?
 
 —La señora tapada del jueves, la de la cocina de casa, era mamá. —Nadia miró la calle—. Quería verla solo. Sin veinticuatro mirándolo.
+
+«Si uno le pide todo, cobra todo»: se lo había dicho ella, en la bajada.
+
+—Nadia, el sábado, cuando bajábamos, Juli me…
+
+Nadia levantó la vista, y Lucía no terminó.
 
 * * *
 
@@ -256,7 +256,7 @@ Ismael le abrió la puerta del patio. Nadia estaba en la tranquera, y bajaron ju
 
 —Váyase. Usted ya hizo la cuenta.
 
-En la esquina de la terminal Nadia abrió la mochila y le dio el cronómetro y la planilla de la ronda, doblada al medio.
+En la esquina de la terminal Nadia abrió la mochila y le dio el cronómetro y la planilla de la ronda.
 
 —Están todos —dijo—. El de Juli también, la hora en que volvió de la ronda.
 
@@ -282,8 +282,8 @@ Del otro lado se oía la radio de la cocina. Lucía tenía la frase entera: *lo 
 
 —Ahora como, ma.
 
-En el banco de la terminal, con el bolso entre los pies, sumó la planilla: unas quince horas entre todos; ella, una sexta parte larga; Julián, entre los últimos. La piedra le había dado a su padre a pedazos, una mano y un renglón, como le daba todo lo que no era suyo. Entero, tal vez se lo mostrara la pieza grande, la del largo de un hombre, en el fondo de aquel galpón de Huemul donde el abuelo de Ismael cargaba cal en 1950, o donde la hubieran llevado. Tomás Yáñez, el viejo del Brazo que les había echado la culpa a sus relojes, le había escrito que sabía dónde estaba lo que ella buscaba.
+En el banco de la terminal, con el bolso entre los pies, sacó la cuenta de la ronda: unas quince horas entre todos, contra las diecinueve del jueves. Otra vez menos. La primera noche del papel de su padre no había sido de copas: la lámina le había cobrado de las 22.40 a la 01.10, dos horas y media, como a ella. La piedra le había dado a su padre a pedazos, una mano y un renglón, como le daba todo lo que no era suyo. Entero, tal vez se lo mostrara la pieza grande, la del largo de un hombre, en el fondo de aquel galpón de Huemul donde el abuelo de Ismael cargaba cal en 1950, o donde la hubieran llevado. A Tomás Yáñez, el viejo del Brazo, se le atrasaban los relojes desde hacía años, y lo que un viejo así tiene al lado no es una astilla; le había escrito que sabía dónde estaba lo que ella buscaba. Quedaba saber quién usaba la pieza.
 
-Arrancó la última hoja de la planilla, que estaba en blanco, y le contestó en letra de imprenta:
+En la última hoja de la planilla, que estaba en blanco, le contestó en letra de imprenta:
 
 > Voy. Sola. L. E.
