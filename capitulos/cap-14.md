@@ -24,7 +24,7 @@ Enfrente, en el 52, la tierra había tapado la boca del túnel, y al fondo, en l
 
 Se acostó. En el borde del sueño oyó la voz del muchacho, como si le llegara de la cámara, pidiéndole en su idioma lo mismo que aquella noche: «Hilfe». Aquella noche, Tomás había dado un paso para atrás.
 
-Se levantó a oscuras. Los de mayo eran los únicos que alguna vez le habían preguntado algo. Sacó la carta de debajo del reloj de su padre, la llevó a la cocina y le puso el azucarero encima, con una punta afuera, del lado de la silla del visitante. Si el caballero preguntaba por el papel, le iba a contestar. Lo que pasara después, que pasara en la mesa, a la vista.
+Se levantó a oscuras. Los de mayo eran los únicos que alguna vez le habían preguntado algo. Sacó la carta del cajón de los pañuelos y la dejó en la cocina, debajo del azucarero, con una punta afuera, del lado de la silla del visitante. Si el caballero preguntaba por el papel, le iba a contestar. Lo que pasara después, que pasara en la mesa, a la vista.
 
 * * *
 
@@ -72,7 +72,7 @@ Se lo decía desde que había empezado a bajar él, hacía cuarenta años.
 
 —Puede que venga un marino retirado —siguió el visitante—. Un tal Freire, alto, que camina como si estuviera en cubierta. Y puede que venga con él una física del Centro Atómico, la que salió en la televisión. Si viene, usted la va a reconocer.
 
-La carta que le decía a la física dónde buscar estaba a un palmo de la taza del hombre que la esperaba. El caballero no había preguntado por el papel. Preguntaba por ella.
+La carta para la física estaba a un palmo de la taza del hombre que la esperaba. El caballero no había preguntado por el papel. Preguntaba por ella.
 
 El visitante estiró el brazo hacia el azucarero.
 
@@ -116,11 +116,11 @@ Salió sin campera. Quería acercarse adonde habían sondeado, a ver si había u
 
 Enfrente, el de la proa se paró. Miraba el muelle, y en el muelle estaba Tomás, solo, sin campera, con su lancha en la punta de un cabo.
 
-Con ese hombre mirando, no iba a cruzar. Tomás tiró. La lancha volvió de costado y golpeó contra los pilotes. Mientras la ataba pensó en el caballero, que había preguntado por los dos juntos, el marino y la física. Si los de la lancha eran suyos, esperaban a los dos. Y un marino, para Tomás, era de los que bajaban en mayo: de la Marina eran los que habían tirado en la cámara.
+Con ese hombre mirando, no iba a cruzar. Tiró, y la lancha volvió de costado y golpeó contra los pilotes. La ató a la bita con un nudo de turista. Su padre, cuando veía uno en un muelle, se lo hacía deshacer. Lo dejó así.
 
-La ató a la bita con un nudo de turista. Su padre, cuando veía uno en un muelle, se lo hacía deshacer. Lo dejó así.
+Subió a la casa con las manos rojas. El caballero había preguntado por los dos juntos, el marino y la física, y los de la lancha, si eran suyos, esperaban a los dos. Un marino, para Tomás, era de los que bajaban en mayo: de la Marina eran los que habían tirado en la cámara. A la física le iba a decir dónde. Al marino, no.
 
-Subió a la casa con las manos rojas, sacó la carta de debajo del azucarero y, en el renglón libre que quedaba entre la línea y la posdata, agregó dos palabras en birome, con la letra que le dejaban los dedos. La carta quedó así:
+Sacó la carta de debajo del azucarero y, entre lo que había escrito el 3 de mayo y la posdata, agregó dos palabras en birome, con la letra que le dejaban los dedos:
 
 > 3 de mayo de 2026.
 
@@ -130,7 +130,7 @@ Subió a la casa con las manos rojas, sacó la carta de debajo del azucarero y, 
 
 > P. D. Los relojes de esta casa se me atrasan desde hace unos años. Al principio pensé que eran los relojes.
 
-La dobló en tres, sin firmar, y la metió en uno de los sobres de las boletas. El nombre de la física no lo sabía, pero en la tele la habían puesto con el Centro, y en el Centro la iban a conocer. Adelante escribió: «A la física del Centro Atómico, la de la televisión. Bariloche». Atrás, en imprenta, puso lo suyo, para que supiera adónde venir: «TOMÁS YÁÑEZ. PUESTO DE LA ESTANCIA DÖRR. BRAZO ÚLTIMA ESPERANZA. VILLA LA ANGOSTURA».
+No la firmó. El nombre de la física no lo sabía, pero en la tele la habían puesto con el Centro, y en el Centro la iban a conocer. En un sobre de las boletas escribió: «A la física del Centro Atómico, la de la televisión. Bariloche». Atrás, en imprenta, puso lo suyo, para que supiera adónde venir: «TOMÁS YÁÑEZ. PUESTO DE LA ESTANCIA DÖRR. BRAZO ÚLTIMA ESPERANZA. VILLA LA ANGOSTURA».
 
 Cuando terminó, la lancha de enfrente ya no estaba.
 
