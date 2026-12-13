@@ -18,13 +18,7 @@ El sábado 18 de abril, a media mañana, en la oficina de Los Tilos, la residenc
 
 —Es el término. Nosotros entendemos lo de la obra social, de verdad. Pero la residencia no es la obra social.
 
-En febrero un decreto había disuelto la obra social militar, y desde entonces la cuota salía del retiro de Pedro, que no alcanzaba para la cuota y para el mes. La obra social nueva todavía no reintegraba nada.
-
-—El retiro lo cobro el 30 —dijo.
-
-—Y con eso me termina de pagar marzo. Abril le queda colgado, y el 10 vence mayo. —La administradora dio vuelta la birome entre los dedos—. Tráigame una garantía y la Dirección acepta que el 30 me complete marzo. Sin garantía, el aviso corre por todo el saldo.
-
-Pedro hizo la cuenta que ella ya tenía hecha. El retiro tapaba un mes viejo, y cada mes quedaba un poco más atrás.
+En febrero un decreto había disuelto la obra social militar, y desde entonces la cuota salía del retiro de Pedro. El retiro tapaba un mes viejo por vez: el 30 pagaba marzo y ya debía abril. La administradora tenía esa cuenta hecha antes de que él se sentara. Lo que le ofreció fue tiempo: con una garantía, la Dirección aceptaba que el 30 completara solo marzo; sin ella, el aviso corría por todo el saldo, marzo y abril.
 
 —¿Qué consideran garantía?
 
@@ -34,13 +28,7 @@ Pensó en el recibo de sueldo de Malena y lo descartó. Su hija no iba a salir d
 
 —Hay una casa. En el barrio del Puerto. La levantó mi abuelo cuando llegó de Galicia, con dos hermanos y sin un arquitecto. La cocina da al norte y tiene sol toda la tarde. Está a nombre de mi padre.
 
-La administradora anotó la dirección y nada más.
-
-—¿Usted tiene un poder que lo habilite para inmuebles, don Pedro?
-
-—Lo tengo.
-
-Lo tenía en la guantera desde el día de la internación. Firmó el compromiso de pago con el poder abrochado atrás. La casa del Puerto quedó escrita en la segunda hoja, debajo de la palabra «Garantía». Con eso tenía hasta el 30, y una seña podía llegar antes. Para lo que venía después, la casa tenía que venderse.
+La administradora anotó la dirección y nada más, y le preguntó si tenía un poder para inmuebles. Lo tenía en la guantera desde el día de la internación. Firmó por poder el compromiso de pago. La casa del Puerto quedó escrita en la segunda hoja, debajo de la palabra «Garantía». Con eso llegaba al 30. Para lo que venía después, la casa tenía que venderse.
 
 En el pasillo lo esperaba Rosa, la enfermera de su padre, con el cuaderno de tapa azul contra el pecho.
 
@@ -50,7 +38,7 @@ En el pasillo lo esperaba Rosa, la enfermera de su padre, con el cuaderno de tap
 
 —Alguien se tiene que acordar por él, y yo no doy abasto.
 
-Le puso el cuaderno abierto en las manos. Pedro leyó de pie, de mala gana. Cada entrada, en birome verde, empezaba con una fecha y una hora, y después venía «Dijo:» y lo que su padre había dicho. En una página decía «es shraib mit», escrito como suena. Dos más abajo, «El nueve de febrero». En la siguiente, «Ana Levín, Breslau».
+Le abrió el cuaderno delante de los ojos. Era lo que su padre decía de noche, cada cosa con su fecha y su hora, en birome verde, y Pedro lo leyó de pie, de mala gana. Su padre decía «es shraib mit», escrito como suena. Decía «El nueve de febrero». Decía «Ana Levín, Breslau».
 
 —¿Quién es Ana Levín? —preguntó Rosa.
 
@@ -58,7 +46,7 @@ Le puso el cuaderno abierto en las manos. Pedro leyó de pie, de mala gana. Cada
 
 —Yo tampoco, y la anoto igual. La nombra de noche.
 
-Rosa recuperó el cuaderno y buscó la última entrada: «12/4, 16.20. Dijo: Usted estaba de guardia».
+Rosa pasó a la última entrada y la leyó ella, en voz alta: «12/4, 16.20. Dijo: Usted estaba de guardia».
 
 —Me lo dijo a mí, mirándome —dijo Rosa—. El domingo, cuando usted ya se había ido.
 
@@ -156,37 +144,33 @@ Ella no lo apagó.
 
 Pedro subió a terminar arriba, donde ella no lo siguiera. La escalera era angosta, pegada a la medianera, y no cabían dos. De chico la subía a oscuras, y arriba salteaba la tabla que crujía en el piso del cuarto de los abuelos. El ropero de cedro ocupaba toda la pared del fondo. Lo vació de abajo para arriba: las sábanas, los sacos del abuelo que su madre nunca había querido regalar. Arriba de todo, detrás de una valija de cartón, había una caja de lata.
 
-La conocía. Su padre la bajaba una vez por año y la volvía a subir sin abrirla delante de nadie.
+La conocía. Su padre la bajaba una vez por año y la volvía a subir sin abrirla delante de nadie. Al otro día venían a sacar fotos, y lo que hubiera adentro se iba con él o con la casa.
 
-La tapa estaba dura de óxido, y Pedro la hizo saltar con el pulgar. Primero venía un atado de papeles de servicio con piolín, y entre ellos el lomo de un manual. Lo dejó atado y lo apoyó en el piso. Debajo estaba la foto de su madre a los veinte, en el muelle, con el pelo atado y los ojos chicos por el sol. Había un pañuelo anudado y, en el fondo, un papel de libreta gastado en los dobleces hasta casi partirse.
+La tapa saltó con el pulgar. Primero venía un atado de papeles de servicio con piolín, y entre ellos el lomo de un manual. Lo dejó atado y lo apoyó en el piso. Debajo estaba la foto de su madre a los veinte, en el muelle, con el pelo atado y los ojos chicos por el sol. Había un pañuelo anudado y, en el fondo, un papel de libreta doblado en cuatro.
 
 —Es la abuela —dijo Malena desde la puerta.
 
-Había subido sin que él la oyera. Pedro desdobló el papel. Era lápiz común, y en los pliegues casi no se leía.
+Había subido sin que él la oyera, con el teléfono todavía grabando. Pedro desdobló el papel. Estaba escrito a lápiz, y ella se le puso al lado para leer por encima de su hombro.
 
 > San Antonio Este, 7 de julio de 1945.
-
-—¿Qué hacía el abuelo en Río Negro?
-
-—Estaría de servicio. Dejame leer.
-
+>
 > Recibí del suboficial navegante del submarino alemán, cuyo número no consta, un (1) cuaderno de navegación en idioma alemán, para su destrucción.
 
-Malena se le había puesto al lado y leía por encima de su hombro.
+—Mirá quién firma —dijo Malena.
 
-—Mirá la firma.
+Abajo firmaba el oficial que había recibido, con la misma letra que había escrito el recibo entero: «A. Zubiría, C.C.».
 
-Abajo firmaba un oficial, con la misma letra del recibo: «A. Zubiría, C.C.».
+—Zubiría. Ese es mi Zubiría. El del remito. Pa, esto es la nota.
 
-—Zubiría —dijo Malena—. Ese es mi Zubiría. El del remito.
+Pedro miraba la otra firma, la del testigo. Era la de su padre. La reconoció aunque nunca la había visto tan joven: torcida, cayéndose hacia la derecha, con la jota más larga que el resto. Debajo, con la letra del oficial, decía «Mro. Javier Freire». Del suboficial alemán no constaba ni el nombre. De su padre constaba una sola cosa, que había estado ahí, mirando.
 
-La otra firma era la de su padre, de testigo. Pedro la reconoció aunque nunca la había visto tan joven: torcida, cayéndose hacia la derecha, con la jota más larga que el resto. Debajo, con la letra apretada del oficial, decía «Mro. Javier Freire».
+—Julio del 45, pa —dijo Malena—. ¿Qué hacía un submarino alemán en Río Negro, y el abuelo ahí?
 
-Pedro reparó en lo que faltaba: el número del submarino, el nombre del suboficial. De su padre constaba una sola cosa, que había estado ahí, mirando.
+—Dejame ver —dijo ella, y le sacó el papel de los dedos por una punta. Lo apoyó abierto sobre la valija de cartón, con su regla de plástico al costado, para la escala. Apuntó el teléfono.
 
-—Dejame ver.
+—Eso es del abuelo, Malena.
 
-Malena le sacó el papel de los dedos por una punta, con cuidado, y lo apoyó abierto sobre la valija de cartón. Puso al costado una regla de plástico y apuntó el teléfono.
+—La casa también es del abuelo, y la vendés.
 
 Pedro levantó el papel de la valija antes de que ella hiciera foco. Lo dobló por sus dobleces. Así le había sacado su padre un papel de las manos, cuando él era chico.
 
@@ -266,7 +250,7 @@ Pedro subió la lata al estante de arriba del ropero de la pieza, con el atado a
 
 * * *
 
-A la noche estacionó frente a la casa del Puerto. El remito con el nombre de Zubiría, Malena lo había sacado de algún lado. Antes de bajar, la llamó.
+A la noche estacionó frente a la casa del Puerto. Antes de bajar llamó a Malena: el nombre de Zubiría, ella lo había sacado de algún lado.
 
 —¿De dónde sacaste lo de Zubiría?
 
