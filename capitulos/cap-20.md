@@ -2,75 +2,67 @@
 
 —Te estoy grabando, eh.
 
-Malena dejó el teléfono entre los dos, en la mesa de su cocina de Almagro, con el punto rojo prendido, y puso al lado una fotocopia y la regla. Era el jueves 25. Pedro había venido de Mar del Plata en el micro de la mañana porque su hija tenía algo que no le iba a mandar por teléfono.
+Malena dejó el teléfono entre los dos, con el punto rojo prendido, en la mesa de su cocina de Almagro. Era el jueves 25. Pedro había venido de Mar del Plata en el micro de la mañana porque su hija tenía algo que no le iba a mandar por teléfono.
 
-Pedro corrió el teléfono un poco hacia el lado de ella.
+—El martes la Armada publicó un comunicado —dijo Malena—. «El causante, que presenta episodios de desorientación de público conocimiento». El público soy yo, que te fui a buscar a la guardia de San Antonio Oeste. Si no hablás vos, de tu viaje queda eso. ¿Qué fuiste a buscar a la Base un sábado a la noche?
 
-—Es del mismo legajo que las de mayo —dijo Malena—. Estaba traspapelada al final, detrás de un informe de aduanas. Mirá la a.
+Pedro corrió el teléfono un poco hacia el lado de ella, y no contestó.
 
-Era una hoja a máquina con un papel blanco pegado sobre el encabezado, como las once que ella le había mostrado a Lucía en la cocina. La a saltaba un poco por encima del renglón, igual que en las otras.
+—Mientras vos andabas por el sur, yo encontré esto.
+
+Le puso delante una fotocopia. Era del legajo de mayo, el de los once avisos de la embajada americana sobre Hitler en el sur. La misma máquina, la misma a que saltaba sobre el renglón.
 
 > Informant MARINO, Argentine naval officer, Naval Intelligence, has again been most helpful. He reports that a man answering the description of HITLER was seen on the pier of the house known locally as Inalco, on Lake Nahuel Huapi.
 
-—La misma máquina, el mismo agregado —dijo Malena—. El informante MARINO, oficial de Inteligencia Naval, otra vez muy útil: en el muelle de Inalco, la casa a la que se llega por agua, vieron a un hombre parecido a Hitler. Los once eran de un informante sin nombre. Este dice «again», otra vez. Los mandaba él. Ni nombre ni grado: MARINO y nada más.
-
-Si el agregado sabía el nombre, lo había callado por su cuenta o porque alguien se lo había pedido.
-
-—¿Inteligencia existía en el 45? —dijo ella.
+—«Again» —dijo Malena—. Otra vez. Los once avisos eran de él. Un oficial nuestro, de Inteligencia Naval, le contaba a la embajada que habían visto a un hombre parecido a Hitler en el muelle de Inalco. El agregado sabía cómo se llamaba y escribió MARINO. ¿Inteligencia ya existía en el 45?
 
 —Con otro nombre.
 
-—¿Vos estuviste ahí?
+—Vos estuviste ahí.
 
 —Sabés que sí.
 
-—¿Con el padrino?
+—Con el padrino.
 
 —Olaciregui era mi jefe.
 
-—¿Alguien de ahí le pasaba papeles a la embajada americana?
+—¿Alguien de ahí le pasaba papeles a los americanos?
 
 —Yo entré en los noventa.
 
 —No te pregunté cuándo entraste.
 
-Malena sacó de la carpeta una hoja impresa y le leyó un renglón:
+Pedro no agregó nada. Malena tocó la pantalla del teléfono que grababa, sin cortar, y le leyó un mensaje.
 
-—«El causante, que presenta episodios de desorientación de público conocimiento». Lo publicó la Armada el martes. Lo de público conocimiento es la guardia de San Antonio Oeste, donde te fui a buscar. ¿Qué fuiste a buscar a la Base un sábado a la noche?
+—«Tengo una reunión. Otro día, querida». El padrino. Almorzamos los viernes desde que murió mamá, y nunca suspendió uno. Si alguien de Inteligencia le pasaba papeles a los americanos, él sabe cómo se hacía. Y mañana se reúne con alguien que no me quiere nombrar. Cuando viene al centro almuerza en dos hoteles. Llamé a los dos de parte de su secretaria: en uno tiene mesa a la una, para dos.
 
-—El legajo de tu abuelo y el de Zubiría. Los pedí por nota y me los negaron.
+—Eso no es una prueba.
 
-—¿Y los encontraste?
+—Por eso voy a ir.
 
-Pedro tardó en contestar, y ella no le dio tiempo.
+Pedro no dijo nada, y ella se inclinó sobre la mesa.
 
-—Busqué a Tomás Yáñez, tu viejo del Brazo. Una radio de La Angostura le hizo una nota en mayo, cuando cumplió noventa: «el lanchero más viejo del lago». Nueve de mayo del treinta y seis. Vive solo, ningún familiar. En los papeles no lo visita nadie.
+—Vos me pediste que buscara a un oficial que visitaba a tu viejo del Brazo, Tomás Yáñez, todos los primeros domingos de mayo, desde el 96. Tiene noventa años y vive solo. En ningún papel lo visita nadie. ¿Quién lo visitó en el 96, pa? ¿Quién llevó al oficial?
 
-—Es un viejo solo.
+Pedro abrió en su teléfono las fotos del pabellón de la Base y se lo puso delante.
 
-—Vos me dijiste que lo visitaba un oficial. Todos los años, el primer domingo de mayo. Que empezara por el 96. —Lo miró—. ¿Quién visitó a Tomás en el 96? ¿Quién llevó al oficial?
+Malena tardó en tocarlo. Pasó el parte del periscopio, y en la firma torcida de su abuelo, la de los dieciocho años, se detuvo lo que tarda uno en reconocer una letra de la familia. No preguntó nada. Siguió hasta una hoja titulada «Bautismo»: renglones de distintos años, todos de mayo, un apellido en cada uno. El último lo leyó en voz alta.
 
-Pedro abrió en su teléfono la primera de las fotos que había sacado el sábado en el pabellón de la Base y se lo puso delante.
+—«5/96. Freire, P. Candidato. Hijo de J. Freire». —La voz se le fue apagando—. «No apto por exceso de escrúpulo».
 
-Malena tardó en tocarlo. Pasó las fotos leyendo en voz baja lo que se entendía: «Avistado periscopio frente al puerto». Se detuvo en una firma torcida, la de su abuelo a los dieciocho años, y Pedro vio que la reconocía. No preguntó nada.
+Dejó la foto quieta en la pantalla.
 
-Llegó a la hoja titulada «Bautismo». Bajó por los apellidos y las fechas, todas de mayo, y la voz se le fue apagando. En el último renglón leyó «5/96» en voz alta, y «Freire, P. Candidato» ya no. Dejó la foto quieta en la pantalla.
+—Tu nombre está en mayo del 96.
 
 —Manejé —dijo Pedro—. Esperé en el auto.
 
 No dijo a quién había llevado hasta la casa del viejo, con el motor en marcha, ni lo que le había preguntado a la vuelta.
 
-Malena estiró la mano hacia su teléfono y tocó la pantalla. El punto rojo se apagó.
+Malena estiró la mano hacia su teléfono. El punto rojo se apagó.
 
-—Pasámelas.
+—Mamá decía que vos no mentías —dijo—. Que te callabas, y que eso era otra cosa.
 
-—Por cable.
-
-Malena las pasó a su computadora. La primera que abrió fue la de la hoja donde figuraba él.
-
-—Mamá decía que vos no mentías —dijo Malena—. Que te callabas, y que eso era otra cosa.
-
-—Tu madre era más generosa que yo. —Pedro guardó el teléfono que ella le devolvía—. No publiques todavía.
+—Tu madre era más generosa que yo. No publiques todavía.
 
 —¿Hasta cuándo?
 
@@ -80,15 +72,9 @@ Malena las pasó a su computadora. La primera que abrió fue la de la hoja donde
 
 —Ya sé.
 
-Malena le dio vuelta su teléfono para que viera un mensaje.
+Pedro le dejó copiar las fotos igual, todas, la de su renglón primero. Mientras pasaban por el cable, le habló a la pantalla.
 
-—El padrino me suspendió el almuerzo de mañana. «Tengo una reunión. Otro día, querida». Almorzamos los viernes desde que murió mamá, y nunca suspendió uno. Si alguien de Inteligencia le pasaba papeles a los americanos, el padrino sabe cómo se hacía. Y no me quiere decir con quién se reúne mañana.
-
-—¿Dónde?
-
-—No me dijo. Cuando viene al centro almuerza en dos hoteles. Ayer llamé a los dos de parte de su secretaria. En uno me confirmaron la mesa: a la una, a nombre de él, para dos.
-
-—Te acompaño.
+—Mañana te acompaño.
 
 —Te va a reconocer.
 
@@ -96,7 +82,7 @@ Malena le dio vuelta su teléfono para que viera un mensaje.
 
 * * *
 
-El viernes, antes de salir, Pedro apagó su teléfono y lo dejó sobre la mesa de Malena, al lado de la regla. Desde que Olaciregui le había nombrado La Angostura sin que él se la dijera, sospechaba que alguien leía ese aparato o lo seguía por la calle, y no sabía cuál de las dos.
+El viernes, antes de salir, Pedro apagó su teléfono y lo dejó sobre la mesa de Malena. Desde que Olaciregui le había nombrado La Angostura sin que él se la dijera, sospechaba que alguien leía ese aparato o lo seguía por la calle, y no sabía cuál de las dos.
 
 —Me siguen.
 
@@ -132,7 +118,7 @@ Pedro dejó un billete de diez mil debajo del plato, sin esperar el vuelto, y sa
 
 —En abril, en un almuerzo. Que en Bariloche había cajas de Huemul con papeles de la Armada y que una física las estaba catalogando. «Por si te sirve para lo de la Base. Mejor que lo escribas vos, que sos seria, y no alguno de esos de los nazis». A Zubiría lo encontré yo, en el remito. Cuando me preguntaste de dónde lo había sacado, te mentí para dejar al padrino afuera.
 
-Pedro se acordó del domingo 19 de abril. Desde el auto le había preguntado de dónde sacaba el dato, y ella le había contestado «De Prensa del Centro». Que ese domingo se vaciaba la casa, el padrino lo sabía por ella: «Me dijo la nena». Esa misma noche, un hombre con llave del patio había subido derecho al ropero de la lata y lo había tirado a él por la escalera. Lo de la escalera, Pedro se lo guardó.
+Pedro se acordó del domingo 19 de abril, cuando desde el auto ella le había contestado «De Prensa del Centro». Que ese domingo se vaciaba la casa, el padrino lo había sabido por ella: «Me dijo la nena». El padrino le había dado a Malena el lote, y Malena le había dado al padrino el domingo. Esa misma noche, un hombre con llave del patio había subido derecho al ropero de la lata y lo había tirado a él por la escalera. Lo de la escalera, Pedro se lo guardó.
 
 Miró la puerta giratoria hasta que dejó de girar. El número de Olaciregui lo sabía de memoria. Un mes antes lo habría marcado ahí mismo, desde la vereda, para preguntarle qué hacía tomando el té con esa mujer. Su teléfono estaba apagado en Almagro. Malena tenía el suyo en la mano.
 
@@ -220,15 +206,13 @@ Pedro vio el formulario otra vez, la fecha de nacimiento exacta. En abril, en el
 
 —¿Cómo sabe lo de Los Tilos? —dijo.
 
-Caroline sonrió y no contestó. Pedro cerró la carpeta y la empujó hacia el lado de ella. Ella la guardó en el bolso y lo dejó abierto.
+Caroline sonrió y no contestó. Pedro le devolvió la carpeta por encima de la mesa.
 
 —Su amiga, la física, lleva la piedra en el bolsillo. Diecisiete minutos, en su cocina.
 
 Eran los de él: dieciséis minutos y cincuenta segundos ido, en mayo, por sostener con la astilla medio minuto la bolsa de ocho kilos de yerba en la punta del arco. Lucía lo había filmado con el teléfono que el americano se llevó en la barranca.
 
 —Yo prefiero un recibo, capitán —dijo Caroline—. Si usted nos la vende, o si su amiga nos la vende porque usted se lo pide, la piedra es nuestra con factura. Si nosotros la tomamos, es un juicio. Los juicios son lentos para todos.
-
-Si no había trato, iban a ir a buscarla.
 
 Pedro dejó dos billetes en el plato del café y se puso de pie.
 
@@ -248,17 +232,13 @@ En el pabellón lo había tuteado. Pedro se quedó de pie.
 
 —En el archivo —dijo ella—, ¿llegó a ver la carpeta «Clausura»? ¿Lo de las tres cargas estaba dentro del procedimiento?
 
-—Mi padre firmó en el 45 un parte de vigía que había escrito otro —dijo Pedro—. Tenía dieciocho años. Firmó lo que le pusieron delante, y la Armada lo anotó como testigo confiable.
-
-—No es lo que le pregunté.
-
-—Es lo que leí.
+—Mi padre firmó en el 45, a los dieciocho años, un parte de vigía que había escrito otro —dijo Pedro—. Desde entonces está en su ficha como testigo confiable.
 
 La teniente apretó el teléfono contra la rodilla. El viento que entraba por la punta del andén le tapó la cara con el pelo, y ella lo dejó. Los parlantes anunciaron el tren de Pedro.
 
 —Van a mover lo de Última Esperanza —dijo.
 
-Pedro tenía en la cabeza el croquis de «Clausura»: una ladera sin nombre y una cámara al pie, «con lo que haya adentro». En el Brazo había visto una lancha sin nombre fondeada al pie de una ladera, enfrente del muelle de Tomás.
+Pedro tenía en la cabeza el croquis de «Clausura»: una ladera sin nombre y la cámara al pie. En el Brazo había visto una lancha sin nombre fondeada al pie de una ladera, enfrente del muelle de Tomás.
 
 —¿Qué van a mover?
 
@@ -292,7 +272,7 @@ Cuando el tren salió, llamó a Lucía. El teléfono estaba apagado. Antes de Ch
 
 > Mañana temprano se va a La Angostura. Dice que el viejo la espera a ella sola. No me dijo más.
 
-Podían sacar lo que hubiera en la cámara o volarlo con las tres cargas que indicaba el procedimiento. En los dos casos, la casa de Tomás estaba enfrente. Pedro abrió la conversación con Lucía. El último mensaje era suyo, del martes 9:
+Vaciaran la cámara o la volaran, la casa de Tomás estaba enfrente. Pedro abrió la conversación con Lucía. El último mensaje era suyo, del martes 9:
 
 > Después le cuento.
 
