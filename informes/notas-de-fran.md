@@ -96,3 +96,17 @@ Transcriptas de lo que dijo Fran por chat (las notas las juntó en el teléfono)
 10. **Cada detalle con propósito** (narrativa, payoff, personaje, mundo); el resto, «se hizo, move on».
 11. **Verosimilitud:** fuentes plausibles de la información (Malena), voces extranjeras en castellano, la Argentina de 2026 (precios, billetes).
 12. **Escrito de una:** cada capítulo reescrito entero, con la voz ancla y las influencias (Borges, Sanderson), no parchado.
+
+## 2026-12-13 · La investigación como trámite (cap-26 «La mesa larga», cap-28 «Boca arriba»)
+
+Transcriptas de lo que dijo Fran por chat.
+
+> - El capítulo de la mesa larga (cap-26) es asqueroso: columnas, papeles, entradas, y nada de tensión. Nos concentramos en la burocracia y el papelerío y no en lo que significa para la trama lo que están haciendo.
+> - Lo mismo en el capítulo en el que Pedro habla con la teniente (cap-28): no paramos de hablar de cuadernito, planillita, papelito, doblez, columnita, buscar. Está bien indicar que se buscan papeles y se investiga, pero muchas veces no lleva a ningún lado, no queda claro qué se logra después, y el proceso en sí es muy largo.
+> - Es increíblemente aburrido escuchar a gente sentada en una mesa haciendo burocracia. Pedro abre un papelito, lo lleva para acá y para allá, la otra le muestra otro papelito: no tiene sentido.
+> - Se puede contar de otra manera, más narrativa y divertida: están investigando varios papeles, uno de Pedro, otro de acá, otro de allá, y se llega a una conclusión o a un misterio más grande. El propósito es contar una historia divertida, no el procedimiento de un banco o de una diligencia estatal.
+> - Cada detalle tiene que importar y ser relevante al resto del libro. Creíamos que ya habíamos hecho una pasada así; no alcanzó.
+> - Se tiene que arreglar bien, sin que quede robótico y sin que sea un acto de cortar: es un acto de reescribir. Una pasada por todo el libro, como venimos haciendo, que lo mejore drásticamente.
+
+### Lo que pide
+13. **La investigación se cuenta como relato.** Cada escena en la que se buscan, leen, comparan o traducen papeles se construye alrededor de su pregunta y de lo que descubre: qué buscan y por qué importa ahora, cada hallazgo que cambia la pregunta, y una conclusión o un misterio mayor al final. El manejo físico de los papeles (abrir, pasar, poner en fila, doblar, anotar al margen, columnas, planillas) sale, salvo el único gesto que es la prueba. La tensión sale de las personas en la mesa y del peligro de afuera, no del papelerío. Se reescribe la escena entera, no se recorta.
