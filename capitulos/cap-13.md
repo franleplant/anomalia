@@ -2,7 +2,7 @@
 
 La foto ocupaba la pantalla entera. Una mujer rubia, con guantes de cuero, en un pasillo de azulejos; a su lado, un hombre mayor de anteojos que le mostraba una puerta abierta; atrás, cortado por el borde, uno más joven con un cuaderno de tapa dura apretado contra el pecho, que no miraba a la cámara sino adentro de la puerta. Abajo decía: «Caroline Pfister Wade, presidenta de la fundación que lleva el nombre de su abuelo, recorrió los laboratorios del Centro Atómico Bariloche».
 
-Pedro la vio por encima del hombro de Lucía, con la manguera del surtidor en la mano. Era martes, temprano, en una estación de servicio a la salida de Viedma, a tres horas del puerto donde su padre había firmado el recibo en 1945. En esa costa iban a buscar la playa que Lucía había visto en la sala del Centro. La fundación la había buscado ella: el día del allanamiento, le había contado a Pedro, Kreimer había nombrado los fondos de esa fundación para el Centro. Pasó el pulgar por encima del hombre de anteojos sin detenerse y agrandó al del cuaderno hasta que la cara se le deshizo en cuadros.
+Pedro la vio por encima del hombro de Lucía, con la manguera del surtidor en la mano. Era martes, temprano, en una estación de servicio a la salida de Viedma, a tres horas del puerto donde su padre había firmado el recibo en 1945. En esa costa iban a buscar la playa que Lucía había visto en la sala del Centro. La fundación la había nombrado Kreimer el día del allanamiento: de ahí salía la plata del Centro. Lucía pasó el pulgar por encima del hombre de anteojos sin detenerse y agrandó al del cuaderno hasta que la cara se le deshizo en cuadros.
 
 —Todos miran a la cámara menos ese —dijo—. ¿Quién es?
 
@@ -24,9 +24,9 @@ En el hotel, él le ofreció su teléfono para llamar a la madre, y ella llamó 
 
 El lunes, feriado, siguieron hasta Viedma.
 
-El martes, desde la estación, tomaron la 3 hacia el oeste. En el control de la provincia, Lucía se hizo la dormida contra la ventanilla y el policía les hizo seña de seguir sin levantar la vista del mate. Pedro lo tuvo en el espejo hasta que lo tapó una *pick-up* gris plomo. Se acomodó atrás, a una distancia que no cambió en toda la recta, ni cuando él aflojó el acelerador para dejarla pasar. Pedro sacó la libreta de tapas negras y la abrió contra el volante. La patente estaba, anotada el sábado a media cuadra del departamento. Los seguían desde Mar del Plata.
+El martes, desde la estación, tomaron la 3 hacia el oeste. En el control de la provincia, Lucía se hizo la dormida contra la ventanilla y el policía les hizo seña de seguir sin levantar la vista del mate. Pedro lo tuvo en el espejo hasta que lo tapó una *pick-up* gris plomo. Se acomodó atrás, a una distancia que no cambió en toda la recta, ni cuando él aflojó el acelerador para dejarla pasar. Pedro conocía esa patente: la había anotado el sábado, a media cuadra de su casa. Los seguían desde Mar del Plata.
 
-Lucía la buscó en el espejo de su lado.
+Lucía la miró un rato largo en el espejo de su lado.
 
 —Salgamos de la ruta. Un camino de tierra cualquiera, y vemos si dobla.
 
@@ -40,7 +40,7 @@ A la noche, en un hotel de San Antonio Oeste, abrió sobre la cama la carta náu
 
 —Acá.
 
-Lucía se sentó en la otra cama, con la planilla cerrada sobre las rodillas, y se inclinó a ver dónde estaba el dedo.
+Lucía se inclinó desde la otra cama a ver dónde estaba el dedo.
 
 —Lo que yo vi era mar abierto —dijo—. Agua negra, y nada de muelle.
 
@@ -62,7 +62,7 @@ Lucía volvió con un parpadeo largo y fue derecho al teléfono.
 
 —¿Y adentro?
 
-—Nada. La pesa clavada y después la pesa colgando, y el agua más lejos. Le pedí que se quedara quieta; no le pedí que me mostrara nada. —Lo anotó y levantó la vista hacia el mar—. ¿Fue acá?
+—Nada. La pesa clavada y después la pesa colgando, y el agua más lejos. Le pedí que se quedara quieta; no le pedí que me mostrara nada. —Levantó la vista hacia el mar—. ¿Fue acá?
 
 —Acá o en una igual.
 
@@ -196,9 +196,9 @@ Lucía tanteó la consola.
 
 —Si soltaba, nos íbamos los dos.
 
-—Los videos de la cabaña. El del péndulo, el jueves. Sus ocho kilos. Las fotos de las hojas de la planilla. Todas. No subí ninguna. —Abrió la planilla sobre las rodillas y pasó las hojas hasta que tocó la memoria con el video del contador, entre dos hojas, donde la había dejado. La apretó con el pulgar.
+—Los videos de la cabaña. El del péndulo, el jueves. Sus ocho kilos. Las fotos de las hojas de la planilla. Todas. No subí ninguna. —Buscó en el bolso hasta dar con la memoria del video del contador y la cerró en el puño—. Esto no se lo llevó.
 
-Sacó del bolso el termómetro de pistola y le apuntó a Pedro a la frente.
+Después sacó el termómetro de pistola y le apuntó a Pedro a la frente.
 
 —34.
 
@@ -226,9 +226,9 @@ Pedro le buscó las manos. Ella las tenía cerradas sobre el pañuelo y no las a
 
 —Eso lo dice mi viejo —dijo Pedro—. En Los Tilos. Está en las fotocopias de Rosa. —Tardó en seguir—. Se lo dijeron a él.
 
-Lucía siguió, más bajo.
+Lucía lo miró.
 
-—Entonces eran los ojos de su padre. Los de la manta y los de la mesa. El mismo oficial, con el capote abrochado hasta el cuello. Me da un papel doblado. «Guárdelo usted. Para que se acuerde de lo que firmó».
+—Entonces el chico de la arena era él. Estaba ido, con la piedra en el puño. —Siguió, más bajo—. Los ojos de la manta y los de la mesa eran los de su padre. El mismo oficial, con el capote abrochado hasta el cuello. Me da un papel doblado. «Guárdelo usted. Para que se acuerde de lo que firmó».
 
 Ahí se cortó. Abajo se oía el mar, que seguía subiendo contra la barranca. Lucía se limpió la cara con la manga.
 
@@ -274,7 +274,7 @@ De la piedra, ni una palabra. Pedro la dejó mentir.
 
 —Hoy no —dijo Pedro.
 
-—Podría ser una amnesia global transitoria. Se ve a su edad, después de un frío o de un susto, y se va sola, pero con lo que tengo no lo puedo asegurar. —La médica lo anotó—. Hay que descartar otras cosas, y para eso hace falta una tomografía. Se la consigo en Viedma esta noche.
+—Podría ser una amnesia global transitoria. Se ve a su edad, después de un frío o de un susto, y se va sola, pero con lo que tengo no lo puedo asegurar. Hay que descartar otras cosas, y para eso hace falta una tomografía. Se la consigo en Viedma esta noche.
 
 —A Viedma no voy.
 
@@ -282,9 +282,9 @@ A Viedma se iba por el control de la provincia, y Lucía no lo iba a dejar ir so
 
 —Entonces se queda en observación hasta que le suba la temperatura, y me firma que no quiso ir.
 
-Pedro firmó. Lucía tenía la planilla abierta sobre las rodillas. Escribió un renglón y lo dejó vuelto hacia él: «¿cambio de manos? el auto no se movió».
+Pedro firmó. Cuando la médica salió, Lucía sacó la planilla del bolso, escribió un renglón y se lo mostró: «¿cambio de manos? el auto no se movió».
 
-—Un auto pesa como mil kilos —dijo—. Con sus ocho kilos vimos que ocho veces la masa, en el mismo tiempo, cobra el doble. Si la cuenta sirve, mil veces la masa cobra diez veces más. Con los diecinueve minutos del kilo de esta mañana, cada minuto de auto son más de tres horas. ¿Lo habrá sostenido un minuto y medio? Lo que le cobró después, con la mano encima y sin pedir, no lo sé separar.
+—Un auto pesa como mil kilos —dijo—. Si ocho veces el peso le costó el doble, mil veces le costarían unas diez veces más: cada minuto de auto, acá, cobraría diez veces los diecinueve minutos del kilo en la caleta, más de tres horas. ¿Lo habrá sostenido un minuto y medio? Lo que le cobró después, con la mano encima y sin pedir, no lo sé separar. Necesito saber cuánto tiempo pidió usted.
 
 —No lo conté.
 
@@ -298,6 +298,6 @@ Una enfermera llamó a Malena desde el teléfono de la guardia. Malena salía pa
 
 Sacó las llaves del auto de abajo de la manta y se las dio.
 
-Se durmió enseguida. A las cuatro, la hora en que se despertaba desde guardiamarina, abrió los ojos. Lucía seguía en la silla, despierta, con la planilla cerrada en la falda. Pedro se sentó en la camilla.
+Se durmió enseguida. A las cuatro, la hora en que se despertaba desde guardiamarina, abrió los ojos. Lucía seguía en la silla, despierta. Pedro se sentó en la camilla.
 
 —En el auto me preguntó qué había visto yo —dijo—. Mi padre, a los dieciocho, me miraba.
