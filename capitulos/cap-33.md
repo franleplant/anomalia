@@ -172,25 +172,17 @@ Lucía buscó el borde del bosque. En la fila, un peregrino tenía la vela quiet
 
 —Igual el que volvió no entra de nuevo —dijo Nadia.
 
-A partir del renglón de Lucía, la letra era de Gastón. Al lado de cada nombre, lo que había tardado en volver; debajo, la columna en blanco de los que todavía no. Entre los turnos había otras líneas.
+—¿Viene alguien? —preguntó Lucía.
 
-«22.30. 3 linternas al vecino. ¿Llamó?»
+—Que yo sepa, no. —Gastón bajó la planilla—. A las diez y media le hice tres señas con la linterna al vecino, para que llame a la comisaría y a Prefectura. La ventana de enfrente se apagó y se volvió a prender, que yo digo que fue a la cocina, donde tiene el teléfono. A las once menos veinte Facundo salió a pie para la ruta, porque la camioneta de ellos corta la huella. No volvió. Y Funes y seis más, armados, en el borde del bosque desde las doce menos veinte. Miran. No hicieron nada.
 
-—Para que llame a la comisaría y a Prefectura —dijo Gastón—. La ventana de enfrente se apagó y se volvió a prender, que yo digo que fue a la cocina, donde tiene el teléfono.
+Lucía miró hacia el bosque, por encima del fuego. Entre tantas velas, no los encontró.
 
-«22.40. Facundo a pie a la ruta. Huella cortada por la camioneta.»
+—Y que conste otra cosa —dijo Gastón—. El pronóstico daba Kp 2, campo quieto. Si mi estación marca algo esta noche en lo del vecino, no fue el cielo.
 
-—¿Y Facundo?
+—Ponelo con la hora.
 
-—No volvió.
-
-«23.40. Funes y 6, armados, borde del bosque. No hicieron nada.»
-
-Más abajo, en el margen, Gastón había puesto «Kp 2. Noche de sobra quieta».
-
-—Que conste —dijo él—. El pronóstico daba Kp 2, campo quieto. Si mi estación marca algo esta noche en lo del vecino, no fue el cielo.
-
-Según la planilla, a la medianoche Tomás había amarrado la lancha del vecino del lado de adentro de la piedra blanca. Ahora estaba de pie en el canto rodado, de espaldas al casco, mirando la ladera.
+La lancha del vecino estaba amarrada del lado de adentro de la piedra blanca. Tomás estaba de pie en el canto rodado, de espaldas al casco, mirando la ladera.
 
 —¿Dulce o amargo, corazón? —Una mujer de unos setenta años, con dos termos en bandolera, se agachó al lado de Lucía.
 
@@ -212,7 +204,9 @@ Los demás que habían vuelto habían visto a una chica sin pelo que decía nomb
 
 —¿La del protocolo? —le preguntó a Lucía—. La del cartón colgado del cuello, el diecisiete.
 
-Lucía le pidió el lápiz a Gastón y, al pie de su propia salida, escribió «Muchacho con farol, rompiente». Era lo único que nadie más había contado.
+—Esa —dijo Lucía—. Lewin.
+
+Le pidió el lápiz a Gastón y, al pie de su propia salida, escribió «Muchacho con farol, rompiente». Era Javier, el padre de Pedro, el muchacho que Dalldorf había descrito desde el bote, y nadie más lo había contado.
 
 Se echó la manta sobre los hombros. Las rodillas tardaron en sostenerla. Se sentó en una piedra dentro del radio, de espaldas al casco, con la planilla sobre las piernas, y volvió a dar los turnos en voz alta, uno por uno, hasta que cada uno le contestó. Escribió la hora de un cambio y se le fue lo que venía después. Cuando volvió a la hoja, la de Cosquín le estaba diciendo algo desde el fuego, y por cómo lo decía ya se lo había dicho antes. El casco le cobraba aunque no lo mirara, porque no dejaba de pensar en él.
 
@@ -264,7 +258,7 @@ Se fue solo hacia el borde del bosque, y Nadia volvió a su suero. Al rato el am
 
 * * *
 
-Pasada la una, cada uno que soltaba tardaba menos en volver que el anterior, y en la columna, con la letra de Gastón y con la de ella, los tiempos bajaban de a poco: la hora cuarenta de Lucía no había sido un error de cuenta. También costaba más encontrar quién entrara. Lucía tenía que pedir cada turno con nombre y apellido, y repetirlo.
+Pasada la una, cada uno que soltaba tardaba un poco menos en volver que el anterior, y la hora cuarenta de Lucía dejó de parecer un error de cuenta. También costaba más encontrar quién entrara. Lucía tenía que pedir cada turno con nombre y apellido, y repetirlo.
 
 Ismael entró al suyo con la campera de *jean* sobre la túnica. Llegó hasta el peregrino que sostenía y le acercó al casco dos dedos, como en las vigilias.
 
@@ -278,7 +272,7 @@ Cuando Lucía levantó la vista, Olaciregui estaba a la espalda de Ismael, con e
 
 Dos peregrinos entraron a buscar a Ismael. Le despegaron a Olaciregui los dedos de la muñeca y se llevaron a Ismael en andas hasta las mantas. Olaciregui siguió en el agua, de pie, ausente, con la mano cerrada sobre nada.
 
-El seguro estaba ido. Lucía miró los tablones que subían a la boca de tierra: nadie, desde que habían bajado a Medina. Nadie le daba ya órdenes al de los guantes, y nadie lo iba a frenar si subía. Contó las mantas plateadas contra el agua. Eran once. Llevarlos a pie por abajo de la ladera, de a uno, con cuatro que cargaran, era media hora; un hombre subía esa ladera en menos.
+Se había colgado de otro, como Funes, para volver a mirar lo que había mirado de joven sin hacer el turno en el agua. El seguro estaba ido. Lucía miró los tablones que subían a la boca de tierra: nadie, desde que habían bajado a Medina. Nadie le daba ya órdenes al de los guantes, y nadie lo iba a frenar si subía. Contó las mantas plateadas contra el agua. Eran once. Llevarlos a pie por abajo de la ladera, de a uno, con cuatro que cargaran, era media hora; un hombre subía esa ladera en menos.
 
 —¡A la lancha! —gritó—. ¡Los del lado de la ladera, primero! ¡Medina, el motor!
 
