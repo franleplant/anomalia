@@ -42,17 +42,17 @@ En el pasillo alguien empujaba el carro de la ropa. Tomás pensó en el almacén
 
 —Jueves 9 de julio. Día de la Independencia, que no es mala fecha para empezar. —Se acomodó contra la almohada—. Me llamo Tomás Yáñez. Nací acá, en Villa La Angostura, el 9 de mayo de 1936. Mi padre se llamaba Anselmo Yáñez. Era lanchero del lago y yo lo ayudaba. Lo que voy a contar lo vi yo, a los dieciséis años, y no me lo contó nadie.
 
-Contó la noche de noviembre de 1952 en orden y sin adornos: la lancha sin luces, el cajón largo, los dos alemanes, los hombres de la Marina, el túnel en la ladera. Malena no lo interrumpió. Tenía en las rodillas una carpeta con fotocopias y no la abría.
+Contó la noche de noviembre de 1952 en orden y sin adornos: la lancha sin luces, el cajón largo, los dos alemanes, los hombres de la Marina, el túnel en la ladera. Malena no lo interrumpió.
 
 —Al viejo lo mataron adentro —dijo Tomás—. El del sobretodo de cuero, flaco, de anteojos. El que hablaba un castellano de diccionario.
 
-Malena levantó la vista y abrió la carpeta en una fotocopia en inglés.
-
-—¿En el cincuenta y dos? Un informe de la embajada tiene a uno así: alemán, flaco, de anteojos, que andaba con otro nombre. E. Vogel, nacido en Lüderitzbucht. Acá dice que se fue del país en barco en el cuarenta y siete, para España o Portugal.
+—No puede ser —dijo Malena—. A ese lo tengo. La embajada americana lo daba por ido: alemán, flaco, de anteojos, con otro nombre. E. Vogel, nacido en Lüderitzbucht. Se embarcó en el cuarenta y siete para España o Portugal. Es lo único firme que tengo de él.
 
 —Estaba ahí.
 
-Ella cerró la carpeta y no preguntó más.
+Malena lo miró un rato largo. Él no agregó nada.
+
+—Entonces lo pongo muerto en el cincuenta y dos —dijo ella—. Y que la embajada se arregle.
 
 —Al joven lo dejaron vivo —siguió Tomás—. Yo estaba arriba, contra el cajón, con el farol. Él estaba en el piso, herido, a unos pasos. Me pidió ayuda en su idioma. Yo el idioma no lo sabía, pero eso se entiende en cualquiera. Después se arrastró hasta el casco.
 
@@ -78,47 +78,43 @@ Malena lo dejó callar hasta que él quiso seguir.
 
 —A la cueva se llega por el agua, debajo de la ladera de enfrente de donde estaba mi casa. Yo entré este invierno, a buscar a la señora a la que le había escrito la carta, que se había metido sola. Al pie de las gradas, en el agua, el pie me dio contra algo, y no miré. Ella los miró a los dos. Me dijo que el del agua tenía sobretodo de cuero, y que el otro estaba sentado arriba, al lado del casco. Se entra por abajo de una piedra grande, cuando el lago está bajo. Los dos alemanes siguen adentro.
 
-—¿Pongo que los vio usted?
+—¿Escribo que los vio usted?
 
 —Ponga que yo los tuve al lado y que ella los miró. Usted vino a buscar eso, y ya está dicho.
 
 Malena le puso sobre la frazada una tableta prendida.
 
-—Esto lo fotografió mi papá en un archivo de la Marina. Una hoja que dice «Bautismo»: apellidos y fechas. ¿Le suena algún apellido?
+—Esto lo fotografió mi papá en un archivo de la Marina. Arriba dice «Bautismo». Son apellidos de oficiales, cada uno con una fecha. No sé qué bautizaban. ¿Conoce a alguno?
 
-Tomás se puso los anteojos. Era una hoja larga escrita a máquina, con apellidos de oficiales a la izquierda, de los que se escriben con zeta o con dos erres. Los leyó de arriba abajo.
+Tomás se puso los anteojos y leyó los apellidos, de los que se escriben con zeta o con dos erres, de arriba abajo.
 
 —Ninguno.
 
-—¿Y las fechas?
+Las fechas eran todas de mayo, de punta a punta de su vida; la del ochenta y cuatro, a mitad de la hoja, tenía la tinta más negra.
 
-Estaban a la derecha, todas de mayo, algunas con el día. En el medio había un año, el ochenta y cuatro, con la tinta más negra que la de arriba.
+—Ninguna pasa del siete —dijo—. Fíjese qué día de la semana cayó una. La que quiera.
 
-—Ninguna pasa del siete —dijo.
+Malena buscó una en el calendario del teléfono, y después otra.
 
-—¿Y eso qué quiere decir?
+—Domingo. Y domingo.
 
-—Fíjese qué día de la semana cayó una. La que quiera.
+—El primer domingo de mayo —dijo Tomás—. Esos días yo sacaba la loza buena.
 
-Malena eligió una y la buscó en el calendario del teléfono.
+No siguió enseguida. Malena esperó.
 
-—Domingo.
+—En mayo el lago está bajo —le dijo al teléfono, no a ella—. Asoma la piedra de enfrente, la de la boca de agua, por donde se entra. Esos domingos el visitante se sentaba en la silla que da a la ventana, de frente a la ladera, y no le sacaba los ojos en toda la tarde. Yo me sentaba de espaldas, a servirle. —Se sacó los anteojos—. Bautismo, dice ahí. Los bautizaban allá enfrente, y yo le servía el té al que miraba. Y en la puerta, ya con el sombrero, me preguntaba si me acordaba de algo.
 
-—Busque otra.
+Tosió, y esperó a tener aire.
 
-—Domingo.
+—Setenta y tres años les puse la mesa. Ponga eso también.
 
-—El primer domingo de mayo —dijo Tomás—. Esos días yo sacaba la loza buena. Venía el visitante.
+El último renglón era de otra máquina y no tenía día: mayo de 1996, y «Freire», el apellido del marino. Tomás lo leyó sin levantar la vista de la tableta.
 
-En otoño el lago bajaba y asomaba frente a la ladera la piedra de la boca de agua. Tomás la había visto muchos mayos, pero nunca un primer domingo: ese día estaba en la cocina, de espaldas a la ventana, sirviendo el té.
+—Ese mayo el visitante vino con chofer, un muchacho que esperó en el auto toda la tarde, con la radio puesta. En junio me golpeó la puerta y le conocí la cara. —Levantó la vista—. El muchacho del auto, el del noventa y seis, era su padre de usted. No se bajó del auto.
 
-—El visitante se sentaba siempre en la misma silla —le dijo al teléfono—. La que da a la ventana, de frente a la ladera. Yo me sentaba de espaldas. Él miraba para allá toda la tarde, y en la puerta, ya con el sombrero, me preguntaba si me acordaba de algo.
+—Ya sé.
 
-El último renglón de la hoja era de otra máquina, con las letras más gordas, y no tenía día: mayo de 1996, y después «Freire», el apellido del marino. En junio de este año, cuando el marino golpeó la puerta de su casa, Tomás lo había reconocido por la cara: era el muchacho que aquel mayo había esperado en el auto con la radio puesta, toda la tarde.
-
-—El muchacho del auto, el del noventa y seis, era su padre de usted —dijo, sin mirarla—. No se bajó del auto.
-
-Malena no contestó. Apagó la tableta y la metió en el bolso.
+Malena apagó la tableta y la metió en el bolso.
 
 —¿Quiere que corte algo? —dijo después.
 
@@ -248,7 +244,7 @@ Los dos se habían metido en eso por él, y todavía no les había contado que h
 
 A media mañana el médico le anunció el alta para el lunes. Tomás se quedaría con el vecino del bote. Tomás le preguntó si la gata podía dormir en la cama. El médico dijo que eso no era cosa del hospital.
 
-Llegaron pasado el mediodía, en el auto de la señora, cien kilómetros desde Bariloche. Por cómo entraron, juntos y sin cederse el paso, a Tomás le pareció que venían sin hablarse. El marino traía un bolso de viaje colgado del hombro. Malena había vuelto después del desayuno y estaba en la silla de la ventana, pasando en limpio en la computadora lo de la mañana, y el marino se quedó un instante mirándola trabajar desde la puerta. Ninguno se sentó. La señora quedó del lado del suero; el marino, del lado de la cama vacía.
+Llegaron pasado el mediodía, en el auto de la señora, cien kilómetros desde Bariloche. Por cómo entraron, juntos y sin cederse el paso, a Tomás le pareció que venían sin hablarse. El marino traía colgado del hombro el bolso del avión. Malena había vuelto después del desayuno y estaba en la silla de la ventana, pasando en limpio en la computadora lo de la mañana, y el marino se quedó un instante mirándola trabajar desde la puerta. Ninguno se sentó. La señora quedó del lado del suero; el marino, del lado de la cama vacía.
 
 —Le dije que no —dijo Tomás, al techo.
 
@@ -258,21 +254,23 @@ Nadie le preguntó a quién.
 
 —Todo. Lo del cincuenta y dos ayer, y hoy lo del padre, con la tos y todo.
 
-La señora puso un papel fino al lado de la computadora. Era una copia carbónica, y abajo, a mano, decía «Entregado en mano, 13/8». El marino abrió un sobre y dejó al lado un recibo amarillento.
+Traían papeles de una noche en Colonia Suiza que Tomás no conocía, y el marino quería que Malena los tuviera antes de subirse al avión. Ella los fotografió sobre la mesa de luz sin preguntar de dónde salían; entre ellos venía la declaración de un tripulante en Dalldorf que dejaba un bote en tierra, de noche, en la costa sur.
 
-—Fotografialos juntos antes de que yo me suba al avión —dijo el marino.
+—La letra de la entrega del 13 de agosto, en la primera carbónica, es la de Zubiría, el oficial que firmó el recibo por el cuaderno de navegación —dijo el marino.
 
-Malena los fotografió juntos. Después la señora le alcanzó una hoja escrita a máquina, y Malena la fotografió sola.
+—Entonces MARINO era Zubiría —dijo Malena—. Lo de su padre, todavía no.
 
-—La misma letra, la de Zubiría —dijo Malena—. Con esto sale quién era MARINO, y la carga que bajó el submarino en la costa. Lo de su padre, todavía no.
+—Mi padre no tiene apuro —dijo Tomás—. Yo sí.
 
-—El casco está en la cámara, sobre un banco de roca, al pie de la ladera, a la altura del lago —dijo el marino. Se lo decía a Malena, pero miraba a la señora—. Los de la obra lo van a querer bajar hasta la orilla para sacarlo en barcaza. Si se les resbala a lo hondo, alguien va a tener que meterse en el agua y apoyarle la mano para que se quede quieto.
+El marino dejó el bolso en el piso.
+
+—El casco está en la cámara, sobre un banco de roca, al pie de la ladera, a la altura del lago —dijo. Se lo decía a Malena, pero miraba a la señora—. Los de la obra lo van a querer bajar hasta la orilla para sacarlo en barcaza. Si se les resbala a lo hondo, alguien va a tener que meterse en el agua y apoyarle la mano para que se quede quieto.
 
 La señora no lo miró.
 
-—¿Cuánto aguanta un hombre de sesenta y cuatro en el agua a cinco grados, quieto, con la mano puesta? ¿Y sale después por sus medios? —dijo el marino.
+—¿Cuánto aguanta un hombre de mi edad en el agua a cinco grados, quieto, con la mano puesta? ¿Y sale después por sus medios? —dijo el marino.
 
-La señora sacó de la mochila una hoja cuadriculada, la de mayo, y la abrió sobre la frazada, a la altura de las rodillas de Tomás.
+La señora sacó de la mochila una hoja cuadriculada y la abrió sobre la frazada, a la altura de las rodillas de Tomás.
 
 —Un kilo de yerba, colgado de un hilo. Lo largué a hamacarse, le puse la mano encima con la astilla, y se quedó parado en el aire. Un minuto lo tuve. Cuando saqué la mano, estuve ida veinticinco minutos. Eso en mayo, con un kilo. Haga la cuenta.
 
@@ -282,7 +280,7 @@ La señora sacó de la mochila una hoja cuadriculada, la de mayo, y la abrió so
 
 Lo dijo alto, y la de Zapala se asomó desde el pasillo. La hoja le quedaba a Tomás al revés, con los números para el lado de ella. No la dio vuelta.
 
-La señora la dobló y se la guardó. Le apretó a Tomás el pie por encima de la frazada y salió. Desde el pasillo dijo que esperaba en el auto.
+La señora se llevó la hoja, le apretó a Tomás el pie por encima de la frazada y salió. Desde el pasillo dijo que esperaba en el auto.
 
 En la radio de la enfermería, un locutor de efemérides dijo que un día como hoy, hace ochenta y un años, un submarino alemán se había rendido en Mar del Plata. El marino levantó la cabeza hacia la puerta, y después la bajó.
 
