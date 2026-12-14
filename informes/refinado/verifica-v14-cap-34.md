@@ -1,0 +1,7 @@
+- BLOQUEANTE · «Pedro siguió con lo que había visto» · La subida a oscuras pasa a ser algo que Pedro vio. En la apertura ve rodar piedras y ve vacío el lugar del custodio. En la versión anterior declara que oyó a alguien subir antes de los tres golpes. De ese indicio deduce quién detonó las cargas. · Separar en una frase lo que vio de lo que oyó y precisar que la subida precedió a los tres golpes.
+- BLOQUEANTE · «El aire no le alcanzaba para la clausura y el croquis» · El oficial deja de recibir el vínculo entre las tres cargas y la orden de clausura de 1953 con su croquis. La cronología y P-026 del ledger fijan ese dato en el parte. · Resumir en una frase que Pedro vinculó las tres cargas con la orden de 1953 y su croquis.
+- AJUSTA · «Ahora dio nombre y grado, capitán de navío retirado, y contó la noche desde que oscureció.» · Se pierde que Pedro identifica ante Prefectura a Olaciregui como quien mandó seguir izando con gente en la rampa. Pedro oye esa orden en cap-32 y la cronología la registra por separado de la atribución de la voladura. · Mencionar en el resumen del parte que Pedro le atribuyó a Olaciregui la orden de seguir izando con la rampa ocupada.
+- AJUSTA · «al de los guantes lo bajaron de la ladera entre dos» · Queda sin confirmar que llevaba puestos los guantes de cuero cuando lo bajaron. Ese dato cierra P-027, que progresa cuando se acomoda los dedos del guante en cap-33. · Precisar en la misma oración que todavía llevaba puestos los guantes de cuero.
+
+BLOQUEANTES: 2
+AJUSTA: 2

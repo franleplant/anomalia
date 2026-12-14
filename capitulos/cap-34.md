@@ -66,7 +66,7 @@ La mano del reloj le temblaba. Tenía la otra palma entera apoyada en la chapa. 
 
 Volvió por abajo de las piedras. Una chata, quieta, a la altura de los ojos. El agua al pecho. A la cintura.
 
-—¡Faltan cuatro! —gritaba Lucía con la planilla abierta—. ¡La de gorro verde! ¡La chica de la punta!
+—¡Faltan cuatro! —gritaba Lucía—. ¡La de gorro verde! ¡La chica de la punta!
 
 —¡La de gorro verde ya cruzó! —gritó Gastón.
 
@@ -196,7 +196,7 @@ Pedro cerró el puño sobre el reloj.
 
 —La hora —le pidió a Gastón.
 
-Gastón buscó el teléfono en la campera que humeaba junto al fuego y se la dijo. Lucía volvió más tarde. Se sentó de golpe en el cartón y buscó la planilla. Vio la manta tapada y se arrastró hasta ahí. Le miró a Tomás los zapatos, que asomaban.
+Gastón buscó el teléfono en la campera y se la dijo. Lucía volvió más tarde. Se sentó de golpe en el cartón y buscó la planilla. Vio la manta tapada y se arrastró hasta ahí. Le miró a Tomás los zapatos, que asomaban.
 
 —¿Estabas con él? —le preguntó a Pedro—. ¿A qué hora lo dio por muerto Nadia?
 
@@ -228,7 +228,7 @@ Facundo vio la manta tapada junto al fuego, y los zapatos que asomaban. Pedro ab
 
 —Allá —dijo Pedro, y señaló con la cabeza la playa del casco—. La de la planilla.
 
-Los gendarmes desarmaron a Funes y a los suyos en el borde del bosque y a los tres viejos en la otra punta; al de los guantes lo bajaron de la ladera entre dos, con los guantes de cuero puestos, y a Olaciregui le dejaron un gendarme al lado, en la piedra donde estaba sentado desde la noche. Nadia cruzó hasta Funes con la mochila del suero.
+Los gendarmes desarmaron a Funes y a los suyos en el borde del bosque y a los tres viejos en la otra punta; al de los guantes lo bajaron de la ladera entre dos, y a Olaciregui le dejaron un gendarme al lado, en la piedra donde estaba sentado desde la noche. Nadia cruzó hasta Funes con la mochila del suero.
 
 —La piedra —le dijo.
 
@@ -242,7 +242,9 @@ La lancha de Prefectura entró al Brazo con la luz, y detrás, remolcado, el pon
 
 —La primera lancha que vuelve, se lo lleva —le dijo Nadia—. Le duele el pecho desde que se cayó.
 
-—Primero el parte —dijo Pedro.
+Si Pedro se iba en esa lancha, el parte lo escribía otro, con la palabra que le conviniera a la Armada.
+
+—Primero el parte —dijo.
 
 —Señor, usted está muy mal.
 
@@ -254,45 +256,11 @@ La lancha de Prefectura entró al Brazo con la luz, y detrás, remolcado, el pon
 
 —Que conste que se niega —dijo el prefecto—. Y que yo no estoy de acuerdo.
 
-Llamó a uno joven, de anteojos, con una libreta de tapa dura y un lápiz. Pedro pidió que lo llevaran hasta la orilla, y lo levantaron dos gendarmes, con troncos y todo. Desde ahí se veía la playa del casco y a Lucía, sentada en una piedra con la planilla. Olaciregui quedó a unos pasos, en el canto rodado, con su gendarme. El oficial se sentó en una piedra y la abrió en la rodilla.
+Llamó a uno joven, de anteojos, con una libreta de tapa dura y un lápiz. Pedro pidió que lo llevaran hasta la orilla, y dos gendarmes levantaron la camilla, con troncos y todo. Desde ahí se veía la playa del casco. Olaciregui quedó a unos pasos, en el canto rodado, con su gendarme al lado.
 
-—Nombre.
+En 1984, del otro lado de una persiana de chapa, un testigo había reconocido el lugar donde lo habían tenido. Pedro había mirado la calle, y al terminar la guardia había firmado «sin novedad». Ahora dio nombre y grado, capitán de navío retirado, y contó la noche desde que oscureció.
 
-—Freire, Pedro. Capitán de navío, retirado.
-
-En 1984, del otro lado de una persiana de chapa, un testigo había reconocido el lugar donde lo habían tenido. Pedro había mirado la calle, y al terminar la guardia había firmado «sin novedad». Ahora empezó por la hora, y contó la noche desde que oscureció, con el nombre de quien había mandado seguir izando con gente sentada en la rampa.
-
-—¿Las horas, señor?
-
-—Las tiene la doctora Etchart, en una planilla. —Señaló la playa del casco—. Yo le doy las que vi.
-
-—Señor. —El de más grado volvió a agacharse—. El médico de la lancha dice que no espera más.
-
-—Ya termino.
-
-Siguió con la orden de clausura de 1953, el croquis y las tres cargas. Había visto al de los guantes subir los tres cajones a la boca de tierra. Había visto vacía la piedra donde se sentaba, y había oído a alguien subir a oscuras antes de los tres golpes. Repitió lo que Olaciregui le había dicho en el muelle quemado de Tomás: «Si no se puede, cerramos la galería con lo que haya adentro». Le dijo al oficial que eso lo había oído, y que lo que seguía lo deducía él y lo firmaba igual.
-
-—Las cargas las hizo volar el de los guantes. Por orden del contraalmirante retirado Ernesto Olaciregui.
-
-El lápiz se paró. El oficial levantó la vista hacia el canto rodado, donde estaba sentado el viejo.
-
-—¿Él?
-
-—Él.
-
-—Eso no va en un parte —le dijo el de más grado.
-
-Olaciregui tenía los ojos en el agua. El oficial escribió, y Pedro vio salir debajo del lápiz «contraalmirante (R)», con letra de imprenta.
-
-—¿A qué hora oyó los golpes, señor?
-
-—Un poco antes de las dos y catorce. —Pedro le dio vuelta el reloj de Tomás para que viera las agujas—. A las dos y catorce las piedras ya estaban en el aire, y él paró esto.
-
-—¿Derrumbe, pongo?
-
-—Voladura. Ponga voladura.
-
-El oficial lo corrigió.
+—Las horas las tiene la doctora Etchart, en una planilla —dijo, y señaló a Lucía, sentada en una piedra de la otra playa—. Yo le doy las que vi.
 
 —¿Muertos?
 
@@ -307,6 +275,36 @@ Pedro se lo deletreó y no siguió hasta ver el apellido bien escrito en la libr
 —Malena Freire. Mi hija.
 
 Malena estaba sentada en un tronco, a dos pasos, con la manta sobre la cabeza. Levantó la cara cuando oyó el nombre.
+
+—¿Derrumbe, pongo?
+
+—Voladura. Ponga voladura.
+
+El lápiz dudó sobre la hoja. El de más grado levantó la vista. Pedro le dio vuelta el reloj de Tomás para que vieran las agujas.
+
+—Los golpes sonaron un poco antes. A las dos y catorce las piedras ya estaban en el aire, y él paró esto para que quedara la hora.
+
+El oficial escribió la palabra. Pedro siguió con lo que había visto: al de los guantes subir tres cajones a la boca de tierra, su piedra vacía. Antes de los tres golpes había oído a alguien trepar a oscuras. Iba a empezar por la orden de clausura de 1953 cuando el de más grado volvió a agacharse.
+
+—El médico de la lancha dice que no espera más.
+
+Pedro se apretó el pecho con la mano buena. El aire le alcanzó para una frase: las tres cargas eran las de la orden de clausura de 1953 y su croquis, y eso lo iba a leer la jueza. Pedro fue a lo que no estaba en ningún papel. Repitió lo que Olaciregui le había dicho en el muelle quemado de Tomás: «Si no se puede, cerramos la galería con lo que haya adentro». Le dijo al oficial que eso lo había oído, y que lo que seguía lo deducía él y lo firmaba igual.
+
+Esta vez no miró la calle: miró al hombre del canto rodado antes de hablar.
+
+—Las cargas las hizo volar el de los guantes. Por orden del contraalmirante retirado Ernesto Olaciregui.
+
+El lápiz se paró. El oficial levantó la vista hacia el canto rodado.
+
+—¿Él?
+
+—Él.
+
+—Eso no va en un parte —le dijo el de más grado.
+
+—Va lo que yo declaro. —Pedro miró al joven—. Si no lo escribe, ponga que su superior no lo dejó.
+
+El de más grado no le contestó a él. Miró al joven, y el joven miró la libreta. Olaciregui tenía los ojos en el agua. El oficial escribió, y Pedro vio salir debajo del lápiz «contraalmirante (R)», con letra de imprenta.
 
 La de Cosquín andaba por la playa con lo último del termo, preguntándole el nombre a cada uno, hasta a un buzo que se sacaba la capucha. Llegó a la camilla.
 
