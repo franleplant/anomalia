@@ -2,11 +2,9 @@
 
 Por los prismáticos, el obrero de casco amarillo tiraba de una soga con la cara vuelta hacia el bosque. Pisó mal un tablón y cayó de rodillas, y al caer la cara se le fue hacia lo que estaban bajando. Quedó así, con los ojos abiertos y la soga floja en las manos. Mirar el casco despierto cobraba minutos, y a ese se los estaba cobrando. Los otros siguieron tirando sin él y le pasaron por al lado de perfil, sin mirarlo.
 
-Pedro bajó los prismáticos. Era miércoles, las siete pasadas, y la lancha del vecino estaba apagada frente a la playa de la galería, lo bastante afuera para que nadie la distinguiera desde abajo de los reflectores. Tomás iba al timón; Lucía, en el banco del medio, con la planilla bajo la campera. Esperaban las velas. A las diez menos cuarto los de Ismael iban a bajar del bosque y sentarse en los bordes de la rampa de la barcaza. El casco podían subirlo igual, por el centro libre; lo que no iban a poder, con gente en la chapa, era levantar la rampa y zarpar. Había que aguantar así hasta el alba, cuando bajaba Gendarmería, y a las diez llegaba la jueza con los buzos.
+Pedro bajó los prismáticos. Era miércoles, las siete pasadas, y la lancha del vecino estaba apagada frente a la playa de la galería, lo bastante afuera para que nadie la distinguiera desde abajo de los reflectores. Tomás iba al timón; Lucía, en el banco del medio. Esperaban las velas. A las diez menos cuarto los de Ismael iban a bajar del bosque y sentarse en los bordes de la rampa de la barcaza. El casco podían subirlo igual, por el centro libre; lo que no iban a poder, con gente en la chapa, era levantar la rampa y zarpar. Había que aguantar así hasta el alba, cuando bajaba Gendarmería, y a las diez llegaba la jueza con los buzos.
 
-—Uno menos —dijo Pedro.
-
-Lucía anotó, y Pedro volvió a los prismáticos.
+—Uno menos —dijo Pedro, y volvió a los prismáticos.
 
 Desde el agua no se había oído la caída. El generador de la obra tapaba la costa entera, y por encima llegaba a ratos el malacate. Dos reflectores colgaban de un poste junto a la boca de tierra y un tercero alumbraba la playa desde la barcaza. De la boca bajaba hasta el canto rodado un camino de tablones con rodillos atravesados, y sobre los rodillos, entre sogas, venía el casco: una pieza curva, gris oscuro, más larga que un hombre acostado, la misma que Lucía había visto en la cámara sobre las tablas podridas del cajón.
 
@@ -54,7 +52,7 @@ Pedro oyó el tirón más grave del tambor y el silencio que le siguió. Se lo c
 
 —A usted la levantan de un brazo y la suben a la barcaza con el casco —dijo Pedro—. Esperamos las velas.
 
-Lucía apretó la planilla contra la rodilla y no le contestó. Pedro corrió los prismáticos hacia la boca del Brazo, a la caleta donde el americano tenía botadas sus dos lanchas blancas, con la proa a la piedra. Estaban a oscuras y vacías.
+Lucía no le contestó. Pedro corrió los prismáticos hacia la boca del Brazo, a la caleta donde el americano tenía botadas sus dos lanchas blancas, con la proa a la piedra. Estaban a oscuras y vacías.
 
 El tambor seguía parado. De la barcaza bajó un hombre ancho, de pelo gris al ras, con un cajón de madera contra el pecho. Pedro le vio los guantes antes que la cara, y después la cara: era el de la escalera de la casa del Puerto, el que le había pedido disculpas con el grado. Cruzó la playa entre los tres viejos sin que nadie le hablara, subió con el cajón por el borde de los tablones, donde no tiraba nadie, y entró en el túnel.
 
@@ -72,11 +70,7 @@ El de los guantes bajó una vez más y subió con el tercero. Detrás de él, el
 
 Más tarde, arriba, unos faros bajaban por la huella del portón cuando se toparon con otro par atravesado. Llegó un bocinazo largo por encima del generador, y después las luces quedaron cruzadas y quietas.
 
-—Debe ser Funes —dijo Pedro—. Lucía me contó a la tarde que iba a entrar por esa huella. Alguien bajaba y le cortaron el paso. Mientras tenga la camioneta atravesada, por ahí no baja nadie más.
-
-—¿Y si los de Funes se cruzan con la gente en la senda?
-
-—La huella es de la obra. La gente baja por la senda, del otro lado del bosque.
+—Funes —dijo Pedro—. Le cortó el paso al que bajaba. Mientras tenga la camioneta atravesada, por ahí no baja nadie más.
 
 Lucía se dio vuelta hacia popa.
 
@@ -88,7 +82,7 @@ Lucía se dio vuelta hacia popa.
 
 Pedro también tenía el frío del lago subiéndole por las suelas, a través del piso de fibra. Casi tres horas quieto en un bote apagado le pesaban más que cualquier brazada.
 
-Las velas aparecieron en el borde del bosque, a la izquierda de la playa, del lado donde no llegaba la ladera. Primero fueron diez, chicas, amarillas, dentro de frascos, y Pedro las contó. Detrás se encendieron otras, y otras al lado, y de golpe fueron cien, una franja de luz baja entre los troncos. Siguieron prendiéndose de una vela a la otra, hacia adentro del bosque y hacia la orilla, y Pedro dejó de contar. Lucía se había parado a medias en el banco para verlas.
+Las velas aparecieron en el borde del bosque, a la izquierda de la playa, del lado donde no llegaba la ladera, por la senda. Primero fueron diez, chicas, amarillas, dentro de frascos, y Pedro las contó. Detrás se encendieron otras, y otras al lado, y de golpe fueron cien, una franja de luz baja entre los troncos. Siguieron prendiéndose de una vela a la otra, hacia adentro del bosque y hacia la orilla, y Pedro dejó de contar. Lucía se había parado a medias en el banco para verlas.
 
 Pedro dejó los prismáticos en el piso del bote. De espaldas a ella se sacó la campera y los zapatos, y se quedó en chaleco y en medias, como en la escollera antes de entrar.
 
@@ -106,7 +100,7 @@ La lancha se apartó y se apagó a un largo de la orilla. Desde tierra, Pedro ya
 
 —Voy detrás de usted.
 
-Subieron hacia las velas. En el borde del bosque, Lucía le pasó la planilla a Gastón, que la esperaba con una birome lista, y no le dijo nada más. La teniente Medina, que había declarado con su grado contra su propia fuerza, separaba a la gente en dos filas con una linterna roja.
+Subieron hacia las velas. En el borde del bosque los esperaba Gastón. La teniente Medina, que había declarado con su grado contra su propia fuerza, separaba a la gente en dos filas con una linterna roja.
 
 —Capitán —le dijo a Pedro—. Usted va al final de la izquierda.
 
@@ -210,7 +204,7 @@ El viejo tiró para soltarlo. Pedro le apretó el caño contra el suelo con el p
 
 —Bajá eso —dijo Olaciregui detrás de ellos, con la voz de siempre.
 
-El viejo aflojó. El americano tiraba al tambor y a la grúa, nunca a la playa, y Pedro ya le había visto hacer esa cuenta en una barranca de la costa atlántica, con el brazo estirado hacia la consola de un auto. Un muerto en un Parque Nacional, con una cámara filmando, era otra causa y otro país; un cable cortado en una obra que no existía no lo iba a denunciar el dueño. Y la lancha que el domingo pasaba la sonda pegada a esa playa, lejos de las boyas, dejó de ser una pregunta: Caroline lo quería acá, en el fondo que había medido su gente.
+El viejo aflojó. El americano tiraba al tambor y a la grúa, nunca a la playa, y Pedro ya le había visto hacer esa cuenta en una barranca de la costa atlántica, con el brazo estirado hacia la consola de un auto. Un muerto en un Parque Nacional, con una cámara filmando, era otra causa y otro país; un cable cortado en una obra que no existía no lo iba a denunciar el dueño. Y la lancha que el domingo pasaba la sonda pegada a esa playa, lejos de las boyas, dejó de ser una pregunta: Caroline quería el casco hundido acá, en el fondo que había sondeado su gente, para sacarlo ella después.
 
 En la segunda lancha, Caroline se había puesto de pie y miraba la rampa.
 
@@ -222,7 +216,7 @@ Detrás de ella hubo un ruido largo de chapa. El casco bajaba por la rampa ladea
 
 Pedro lo miró de frente, una sola vez, la primera en toda la noche, y bajó los ojos al agua. Dos metros más allá del casco el agua era negra. Acá es hondo enseguida. Se lo había dicho Tomás en esa misma playa, mirando por la borda. Si el casco pasaba el labio, se iba al fondo que había medido el americano, y la lancha esperaba encima.
 
-Malena se había levantado de las piedras con el teléfono alzado, apuntado a su padre, como la noche anterior sobre el croquis, cuando él le había dicho «Te lo prometo».
+Malena se había levantado de las piedras con el teléfono alzado, apuntado a su padre, como la noche anterior sobre el croquis, cuando ella le había pedido que no lo tocara y él le había dicho «Te lo prometo».
 
 Pedro entró al lago.
 
