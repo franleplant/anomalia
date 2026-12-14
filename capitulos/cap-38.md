@@ -4,9 +4,13 @@
 
 Lo dijo una mujer que acababa de parpadear, todavía de costado en su colchoneta, antes de pedir agua. Pedro la oyó desde la puerta del pabellón viejo del Centro Atómico, donde estaba de guardia desde antes de la medianoche, de espaldas a la calle. Era la madrugada del domingo 20 de septiembre y afuera todavía era de noche. Contra la pared, Malena levantó el teléfono y la enfocó.
 
-Nadia se arrodilló al lado de la mujer con un cuaderno de hojas rayadas. Le dio el vaso, le tomó el pulso y le preguntó qué había oído. Anotaba cada nombre con la hora y quién lo había dicho.
+Nadia se arrodilló al lado de la mujer con un cuaderno de hojas rayadas. Le dio el vaso, le tomó el pulso y le preguntó qué había oído.
 
-Los demás fueron volviendo de a uno, con frío y con sed. A las doce y diez, cuando Lucía soltó el casco, se habían ido todos juntos; ahora cada uno volvía cuando terminaba de pagar lo suyo, y antes de pararse le dictaba a Nadia lo que había oído. Un muchacho de Cosquín dijo «Weisz Ilma, Debrecen», y media hora después lo dijo una señora de la otra punta de la sala, que no lo había oído a él. Nadia le puso una cruz al lado. Desde ahí tomó el dictado de a uno, en voz baja, y le puso cruz a cada nombre que llegaba por dos bocas. Algunos llegaron por tres.
+A las doce y diez, cuando Lucía soltó el casco, se habían ido todos juntos. Ahora volvían de a uno, con frío y con sed, cada cual cuando terminaba de pagar lo suyo. A la mañana alguien iba a llegar con una orden y una pregunta: si esa gente había traído algo o si cada uno había soñado lo suyo. Un muchacho de Cosquín dijo «Weisz Ilma, Debrecen». Media hora después, una señora de la otra punta de la sala dijo el mismo nombre y el mismo pueblo. No lo había oído a él.
+
+—Que nadie diga en voz alta lo que trae —dijo Nadia, y le puso una cruz al nombre.
+
+Desde ahí el dictado fue al oído, y la cruz era para cada nombre que llegaba por dos bocas. Algunos llegaron por tres.
 
 Pedro esperaba otra cosa: la palabra con chasquidos que su padre decía de noche en Los Tilos. Nadie la dijo.
 
@@ -38,7 +42,17 @@ La jueza cruzó el portón y se paró delante de Pedro. Miró la faja del juzgad
 
 —De guardia, señora.
 
-La jueza recibió la planilla de Gastón y la pasó al secretario. A Malena le preguntó qué había filmado.
+—¿Qué trajo esta gente? —dijo la jueza—. Si es que trajo algo.
+
+Nadia le abrió el cuaderno.
+
+—Doscientos once nombres. Sin repetir. La cruz es cuando lo dijeron dos que no se oían.
+
+Sacó de la mochila una bolsa de plástico con la piedra de Julián, la del Umbral, y la puso encima del cuaderno.
+
+—Esta no entró nunca en un acta —dijo—. Era de mi hermano.
+
+Gastón le dio a la jueza la planilla de la cadena. Ella miró a los de las colchonetas, uno por uno, y después le dictó al secretario que incorporaba el cuaderno a la causa, y la piedra con su origen, y que citaba como testigos a los de la planilla de Gastón. A Malena le preguntó qué había filmado.
 
 —La cadena entera, desde la pared —dijo Malena—. La puerta no. Empecé a filmar después de que la abrieron.
 
@@ -68,17 +82,7 @@ El prefecto de más grado estiró la mano.
 
 El de anteojos se desabrochó la funda. Le dio el arma con la culata para adelante y la credencial encima. Pasó al lado de Pedro sin mirarlo. El otro le indicó la camioneta, y el muchacho fue solo.
 
-Nadia se acercó con el cuaderno. La jueza lo abrió por la última hoja.
-
-—¿Cuántos son?
-
-—Doscientos once. Sin repetir. La cruz es cuando lo dijeron dos que no se oían.
-
-Nadia sacó de la mochila una bolsa de plástico con la piedra de Julián, la del Umbral, y la puso encima del cuaderno.
-
-—Esta no entró nunca en un acta —dijo—. Era de mi hermano.
-
-La jueza le dictó al secretario que incorporaba el cuaderno a la causa, y la piedra con su origen, y que citaba como testigos a los de la planilla de Gastón. Miró hacia adentro, hacia la colchoneta del casco.
+La jueza miró hacia adentro, hacia la colchoneta del casco.
 
 —La sesión que hizo esta noche la doctora Etchart, contra mi resolución, la mando a la fiscalía. —Volvió a Pedro—. La situación de usted y la de la señorita Freire la voy a evaluar. Que conste también.
 
@@ -112,7 +116,7 @@ Pedro hacía turnos con Susana y con Nadia. El cuarto día Susana lo encontró d
 
 Pedro dejó la llave en el marco de la ventana, y ahí quedó. Desde que se había retirado se despertaba todas las noches a la misma hora, como si tuviera guardia. En esa silla ni eso: dormía de a pedazos, con la cabeza contra la pared.
 
-El jueves 24 lo citaron al juzgado federal. Lo hicieron esperar en un banco del pasillo con la bolsa de las hojas de Dalldorf sobre las rodillas. Por el fondo pasaron dos federales con un carro de cajas precintadas, y detrás la teniente Medina, con una caja de plomo chica rotulada «H-9 — 1997».
+El jueves 24 lo citaron al juzgado federal, a responder la pregunta que en julio había dejado sin contestar. Lo hicieron esperar en un banco del pasillo con la bolsa de las hojas de Dalldorf sobre las rodillas. Por el fondo pasaron dos federales con un carro de cajas precintadas, y detrás la teniente Medina, con una caja de plomo chica rotulada «H-9 — 1997».
 
 Después trajeron a Olaciregui, entre otros dos federales, sin esposas, con su paso de siempre. Pedro siguió sentado. Desde 1984 se ponía de pie cada vez que ese hombre entraba a un lugar.
 
@@ -122,7 +126,7 @@ Olaciregui lo vio en el banco y aflojó la marcha.
 
 Pedro no le dio el parte, y Olaciregui entró a la sala del fondo.
 
-A Pedro lo llamaron a otra sala. Lo esperaba la misma jueza. Pedro entregó las hojas de Dalldorf y el secretario las contó para el acta.
+A Pedro lo llamaron a otra sala. Lo esperaba la misma jueza. Pedro entregó las hojas de Dalldorf y el secretario las contó para el acta. Después declaró la astilla de su padre y puso sobre la mesa el pañuelo, anudado, sin abrirlo. La jueza hizo constar que la pieza era de la familia y quedaba en custodia del declarante, a disposición de la fiscalía, y se la devolvió.
 
 —«Preguntado por quién le impartió en 1997 la orden de entregar el sobre, se niega a responder» —leyó la jueza—. Es su acta del 13 de julio. Le hago la pregunta otra vez, capitán, con la misma advertencia: no está obligado a contestar lo que lo exponga a un proceso. ¿Quién le dio esa orden?
 
@@ -130,7 +134,7 @@ Pedro no contestó.
 
 La jueza mandó abrir una de las cajas del archivo de la Custodia que había traído Medina. Arriba de todo había una copia carbónica sin firma, en papel cebolla, con el sello violeta «S.I.N.» corrido por la humedad. El secretario se la puso delante.
 
-Era la nota que iba en el sobre que él había llevado en 1997. Lo primero que leyó fue su nombre: «Portador: C.C. P. Freire». Después, «Destinatario: Dr. O. Kreimer» y «Conclusión de la asesoría: contaminación por reactivo de litio»: eso era lo que le exigían firmar a Kreimer. «R. E.: sin acceso a la sala.» «H-9: el fragmento desprendido se retira al archivo; la piedra, al lote.» El fragmento estaba en la caja de plomo que acababa de pasar por el pasillo. La piedra había vuelto al lote con otro número, S-114, y era la primera que Lucía había medido. Al final, aparte: «Si el informe no se produce, se denunciará al Centro por tener material de la Armada sin autorización».
+Era la nota que iba adentro del sobre que él le había llevado a Kreimer en 1997. Lo primero que leyó fue su nombre: «Portador: C.C. P. Freire». «Destinatario: Dr. O. Kreimer.» A Kreimer le exigían firmar una frase, «Conclusión de la asesoría: contaminación por reactivo de litio», y aparte venía la orden: el fragmento de H-9 al archivo, en la caja de plomo que Medina acababa de pasar por el pasillo, y la piedra de vuelta al lote con otro número. Era la S-114, la primera que Lucía había medido. Y un renglón más: «R. E.: sin acceso a la sala desde la entrega». R. E. era el padre de ella. Al final, aparte, estaba lo que pasaba si Kreimer no firmaba: «Si el informe no se produce, se denunciará al Centro por tener material de la Armada sin autorización».
 
 Había llevado eso en la mano con su nombre arriba. El papel tenía portador y no tenía remitente. En veintinueve años, de toda esa cadena, el único nombre que constaba era el suyo.
 
@@ -138,7 +142,7 @@ Apoyó la mano de la férula sobre su propio nombre.
 
 —Ernesto Olaciregui —dijo—. Era mi jefe.
 
-La jueza se lo dictó al secretario con la misma voz. Después Pedro declaró la astilla de su padre. Puso sobre la mesa el pañuelo, anudado, sin abrirlo. La jueza hizo constar que la pieza era de la familia y quedaba en custodia del declarante, a disposición de la fiscalía, y se la devolvió.
+La jueza se lo dictó al secretario con la misma voz.
 
 En la vereda lo alcanzó la teniente, que venía de la sala de Olaciregui.
 
@@ -154,7 +158,7 @@ Pedro miró la hora en el teléfono antes de levantarse. Gastón había abierto 
 
 —Nadia —dijo ella al rato, con la voz raspada por la sonda—. La mochila.
 
-Nadia entró del pasillo con la mochila y sacó el sobre con las fotocopias de mayo del cuaderno de Rosa. Lucía las fue pasando sobre la sábana hasta marzo y paró en una. Desde la silla, Pedro alcanzó a leer el comienzo del renglón, en la letra redonda de Rosa: «28/3, 03.40. Hizo un ruido con la lengua».
+Nadia entró del pasillo con la mochila y sacó el sobre con las fotocopias de mayo del cuaderno de Rosa. Lucía fue derecho a marzo. Desde la silla, Pedro alcanzó a leer el comienzo del renglón, en la letra redonda de Rosa: «28/3, 03.40. Hizo un ruido con la lengua».
 
 —Así llamaba un chico a una mujer —dijo Lucía—. Desde abajo de una galería.
 
@@ -176,7 +180,7 @@ Salieron de Bariloche el sábado 3 a la mañana, con viento, en el auto de Gast�
 
 En la radio dijeron que la audiencia por el pedido de Estados Unidos había quedado suspendida mientras durara la causa. Después, que la crecida del lago había tapado la boca de agua de la galería y que los cuerpos de los dos alemanes de la cámara quedaban adentro, por ahora. Lucía bajó el volumen.
 
-Cargaron nafta en Los Menucos. Al lado del surtidor, Pedro leyó en voz alta un correo que le había reenviado Malena, traducido: la respuesta de una historiadora del museo de Gross-Rosen, en Polonia, a la que ella le había mandado una copia del cuaderno de Nadia.
+En Los Menucos, mientras cargaban nafta, Pedro le leyó en voz alta lo que Malena le había reenviado. Malena había mandado una copia del cuaderno de Nadia al museo de Gross-Rosen, en Polonia, para saber si esos nombres eran de alguna parte, y le había contestado una historiadora.
 
 > Los pueblos son compatibles con lo documentado para un subcampo de mujeres. De ese subcampo no se conserva ninguna lista nominal: lo más probable es que se perdiera en la evacuación de febrero de 1945.
 
@@ -252,7 +256,7 @@ Cuando llegó a Tomás, Pedro bajó la voz.
 
 —Un señor se quedó en el agua sosteniendo. Para que los demás pudiéramos salir.
 
-Javier sacó la vista de la ventana y la puso en él. Rosa había vuelto a la puerta. Trajo el cuaderno de tapa azul y se lo abrió a Pedro sobre la rodilla, en una hoja de julio.
+Javier sacó la vista de la ventana y la puso en él. Rosa, que había vuelto a la puerta, entró con el cuaderno de tapa azul abierto en una hoja de julio.
 
 «23/7, 02.14. Dijo: “Ya lo están mirando todos. Que no tengan miedo”».
 
@@ -270,7 +274,7 @@ Su padre dijo bajo una palabra con chasquidos. Rosa cruzó la pieza y se paró a
 
 —Así me llama de noche —le dijo a Pedro en voz baja—. La dice desde marzo. Yo no la sé escribir. Pongo que hizo el ruido.
 
-Javier volvió a la ventana. Pedro cerró el cuaderno sin marcar la hoja y se lo devolvió a Rosa.
+Javier volvió a la ventana. Pedro cerró el cuaderno y se lo devolvió a Rosa.
 
 —Esto no sale de Los Tilos, Rosa. Ni para un juzgado.
 
