@@ -1,6 +1,6 @@
 # Vista al frente
 
-Pedro le sacó el teléfono de la mano a Lucía y apretó el altavoz. Era casi la medianoche del viernes, en la cocina de Melipal, y la planilla de la taza seguía abierta sobre la mesa, con la fotocopia del croquis debajo. Lucía ya se había puesto la campera.
+Pedro le sacó el teléfono de la mano a Lucía y apretó el altavoz. Era casi la medianoche del viernes, en la cocina de Melipal. Lucía ya se había puesto la campera.
 
 —Don Tomás. Habla Freire. ¿Qué ve?
 
@@ -20,7 +20,7 @@ Pedro le sacó el teléfono de la mano a Lucía y apretó el altavoz. Era casi l
 
 —¿Para qué?
 
-—Para la cuenta. —Pedro apoyó la mano abierta sobre la planilla—. Si allá hay que sostener el casco, alguien tiene que saber antes cuánto puede sostenerlo cada uno y cuánto tarda en volver cuando suelta. Lo de la taza, con más gente. Hágala en lo de Gastón, con él, el inglés y la teniente.
+—Para la cuenta. Si allá hay que sostener el casco, alguien tiene que saber antes cuánto aguanta cada uno y cuánto tarda en volver cuando suelta. Lo de la taza, con más gente. Hágala en lo de Gastón, con él, el inglés y la teniente.
 
 —Usted va solo.
 
@@ -98,7 +98,7 @@ A la tarde salieron en el bote del vecino. Pedro quería ver de cerca dónde pod
 
 Pedro levantó los remos y los prismáticos. En la lancha más cercana, un hombre alto de pelo muy corto miraba la ladera con binoculares, y masticaba. Pedro conocía esa mandíbula: la había tenido a un brazo en la barranca, colgada del marco de su auto. Era la gente de Wade. El americano bajó los binoculares, encontró el bote, levantó la mano abierta y volvió a la ladera.
 
-La otra lancha llevaba una sonda colgada de la borda. Bordeaba la playa de la galería a un largo de bote de las piedras; al final viraba y volvía por una línea paralela. Más afuera, sobre la fosa, estaban las boyas naranjas de la Custodia. La lancha de la sonda no se les acercaba. El americano medía la orilla. Pedro puso la línea de la lancha contra la de las boyas y se quedó con la pregunta.
+La otra lancha llevaba una sonda colgada de la borda. Bordeaba la playa de la galería a un largo de bote de las piedras; al final viraba y volvía por una línea paralela. Más afuera, sobre la fosa, estaban las boyas naranjas de la Custodia. La lancha de la sonda no se les acercaba. El americano medía la orilla. La Custodia cuidaba lo hondo; ¿qué buscaba Wade al pie de la ladera, donde la costa se iba a pique? Pedro puso la línea de la lancha contra la de las boyas y se quedó con la pregunta.
 
 —Acá es hondo enseguida —dijo Tomás, mirando por la borda.
 
@@ -126,7 +126,7 @@ Lucía tardó en contestar.
 
 —Nadia me llamó desde Córdoba. La caravana sigue parada en el retén, e Ismael quiere hablar conmigo. A Nadia le dije que mañana.
 
-A la noche sonó el fijo. Era la secretaria, con el acta de los gendarmes: en la boca de tierra había una chapa con candado, sin personal ni máquinas. Para una guardia nocturna en el lote, Gendarmería seguía sin efectivos mientras durara lo de la columna en la ruta.
+A la noche llamó la secretaria con el acta de los gendarmes: en la boca de tierra había una chapa con candado, sin personal ni máquinas. Para el juzgado, en esa boca no trabajaba nadie, y la palabra de Pedro quedaba contra un acta.
 
 Arriba ya había lámparas. Una estaba quieta en la boca, con el haz clavado en la tierra, y las otras habían entrado. Ninguna barría el agua.
 
@@ -158,21 +158,11 @@ El lunes temprano, una barcaza salió de una caleta del fondo del Brazo. Pedro l
 
 —Esa no tiene dónde sentarse —dijo Tomás—. Con un poco de viento del oeste se le va la popa, y la rampa salta de la piedra.
 
-Pedro descolgó el fijo y llamó al juzgado.
+Pedro llamó al juzgado. La secretaria ya sabía de la barcaza: la contratista había presentado un permiso de Parques para un estudio batimétrico.
 
-—Habla Freire. La barcaza se movió. Está amarrada en la playa, al pie de la ladera, con la rampa baja.
+—Se puede mover dentro del Brazo, señor Freire. Lo que está ordenado es que no puede cargar ni salir del Brazo hasta el reconocimiento. Prefectura va hoy a notificar al patrón. La doctora mantiene el jueves.
 
-—Se puede mover, señor Freire. La contratista presentó un permiso de Parques para un estudio batimétrico.
-
-—¿Y cargar?
-
-—No. Se puede mover dentro del Brazo. Lo que está ordenado es que no puede cargar ni salir del Brazo hasta el reconocimiento. Prefectura va hoy a verificar y a notificar al patrón.
-
-—¿Cuándo es el reconocimiento?
-
-—La doctora mantiene el jueves. El pontón y los buzos están recién el jueves.
-
-—¿Y de noche quién mira esa playa?
+—Hasta el jueves hay tres noches. ¿Quién mira esa playa de noche?
 
 La secretaria tardó en contestar.
 
@@ -180,21 +170,27 @@ La secretaria tardó en contestar.
 
 Pedro colgó despacio. Desde la ventana, la barcaza era una mancha gris al pie de la franja clara. De noche, en esa playa, el único que iba a mirar era un testigo desde la otra orilla.
 
-Antes del mediodía, Malena llamó al fijo, con ruido de bar detrás.
+Antes del mediodía llamó Malena, con ruido de bar detrás. La nota había salido a la mañana.
 
-—Lo publiqué, pa. «Considerable baggage», como el primer memo. Y pongo el nombre: MARINO es Zubiría. Las carbónicas de sus avisos estaban en una caja con su lacre, y en la primera, abajo de MARINO, él anotó la entrega: «Entregado en mano, 13/8». Es la letra del recibo del abuelo, la misma te. Las puse una al lado de la otra.
+—Se llama «Considerable baggage», pa, como el primer memo. Puse el nombre. MARINO, el que le contaba a la embajada lo de Hitler, es Zubiría. El que le firmó el recibo al abuelo. Anotó de su puño la entrega en la primera carbónica, y la te es la misma del recibo.
 
 —¿Y la Armada?
 
-—Un comunicado de tres líneas. Lo del comandante del U-530, que llegaron cincuenta y cuatro hombres, sin pasajeros, eso no lo discute nadie. —Bajó la voz—. Lo otro que puse no lo contestaron. En las declaraciones del 45 hay un tripulante que dice que un bote quedó en tierra, de noche, en la costa sur. Y MARINO le describía a la embajada el equipo que llevaba ese bote: una caja con manivela y un carrete. ¿El abuelo te habló alguna vez de un bote?
+—Tres líneas. Que el U-530 llegó con cincuenta y cuatro hombres y sin pasajeros, y eso no lo discute nadie. —Bajó la voz—. Lo otro no lo contestaron. En las declaraciones del 45 hay un tripulante que dice que un bote quedó en tierra, de noche, en la costa sur. Y MARINO le describía a la embajada lo que llevaba ese bote: una caja con manivela y un carrete.
 
-Pedro oyó a su padre en Los Tilos: «Hay que entrar el bote».
+Pedro oyó a su padre en Los Tilos: «Hay que entrar el bote». Era el bote de goma que había llegado a remo a esa costa, y el muchacho que lo sostuvo del cabo, con el farol en la otra mano, era su padre.
+
+—¿El abuelo te habló alguna vez de un bote?
 
 —No.
 
-—El padrino no me contestó. Siempre me contesta. ¿Y qué ves desde ahí?
+—Pa. Te lo pregunto yo, no la nota.
 
-Ella hablaba desde un bar, y lo que él dijera podía terminar en una nota.
+—No me habló de ningún bote.
+
+Malena tardó en volver a hablar.
+
+—El padrino no me contestó. Siempre me contesta. ¿Y qué ves desde ahí?
 
 —El lago.
 
@@ -230,13 +226,13 @@ Olaciregui siguió con la voz del Centro Naval, la de pedir el té.
 
 —Llamaste a tu jueza. Llamala de nuevo. Prefectura le pidió buzos a la Armada para el jueves.
 
-Pedro lo había oído en el juzgado y no lo había unido a nada: los buzos de la jueza eran de la Armada.
+—Los buzos son tuyos.
 
-—Y anoche te vieron en el agua con don Tomás, al pie de la ladera. La cifra del iridio de tu física anduvo por veinte portales. El doctorcito firma.
+—Son de la Armada. Como vos. Y anoche te vieron en el agua con don Tomás, al pie de la ladera. La cifra del iridio de tu física anduvo por veinte portales. El doctorcito firma.
 
-Pedro tardó en entender que hablaba de Kreimer. Dejó pasar la firma sin preguntar qué firmaba.
+Pedro tardó en entender que hablaba de Kreimer.
 
-—¿Y lo de Hitler?
+—MARINO era Zubiría. Lo de Hitler lo armaron ustedes.
 
 —El ruido con Hitler lo hice yo. Al lado de Hitler, un número es un chiste, y lo que no se busca sigue siendo de la Patria. —Olaciregui miró la barcaza—. Ochenta años tuvo tu viejo esa lata en un ropero, y nadie se la pidió. Era una piedra. Tu física le puso un número.
 
@@ -244,9 +240,11 @@ Pedro tardó en entender que hablaba de Kreimer. Dejó pasar la firma sin pregun
 
 —Y lo eran. Yo les limpiaba el marco. *Since no one has asked*: lo leí esta mañana, en la nota de mi ahijada. Sigue sin preguntar nadie por la carga. —Se cerró el sobretodo—. La cuota de mayo de tu viejo la pagué yo, y la de junio te la dejé a vos.
 
-En abril, en el té del Centro Naval, Olaciregui le había ofrecido pagar Los Tilos, y Pedro lo había sumado a los que sabían que la casa del Puerto se vaciaba. En junio, la administradora de Los Tilos le había contado que la cuota de mayo la trajo un señor muy amable, el mismo que en abril retiró la llave de Javier, la víspera de la escalera. El señor muy amable acababa de decir que pagó mayo: la copia la había retirado Olaciregui, y se la había pasado al que estaba al timón.
+En junio, la administradora de Los Tilos le había contado a Pedro que la cuota de mayo la trajo un señor muy amable, el mismo que en abril había retirado la copia de la llave de su padre, la víspera de la escalera.
 
-Olaciregui bajó el volumen. Pedro tuvo que acercarse, y lo primero que oyó fue el agua contra los pilotes quemados.
+Pedro no lo dijo: Olaciregui sabía cuándo quedaba vacía la casa del Puerto, retiró la copia y se la pasó al hombre del timón.
+
+El del timón siguió mirando la ladera. Olaciregui bajó el volumen, y Pedro tuvo que acercarse; lo primero que oyó fue el agua contra los pilotes quemados.
 
 —Te elegí en el 84 porque sabías mirar para adelante. Cuando en el galpón de buzos, del otro lado de la persiana, empezó a hablar aquel testigo, no te diste vuelta. Y al terminar la guardia firmaste el parte: sin novedad. Lo tengo. —Señaló con el mentón la barcaza, del otro lado del agua—. Si estás en esa playa, o si esto lo lee mi ahijada, hablo yo.
 
