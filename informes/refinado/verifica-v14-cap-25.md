@@ -1,0 +1,6 @@
+- AJUSTA · «Afuera tengo a un hombre con el nombre de la diecisiete en una carpeta.» · Pedro pasa a saber que Dekker encontró el nombre de la operadora. En cap-23 vio el correo de Lucía y todavía tenía la duda de si figuraba en el protocolo. En la versión anterior de cap-25, Dekker solo le confirma el hallazgo a Lucía. · Que Lucía lo apure diciéndole que Dekker la espera con el protocolo.
+- AJUSTA · «Mi sobre entró al Centro unas semanas después.» · Se pierde la aclaración expresa de Pedro de que desconoce el contenido. Decir que no preguntó en el momento de la entrega deja abierta la posibilidad de que lo haya averiguado después. Lucía recién encuentra la constancia junto al informe sobre Raúl en cap-26. · Agregar «No sé qué tenía.» después de esta frase.
+- AJUSTA · «Lo de los portales también fue él.» · El «también fue él» presenta a Kreimer ante Pedro como autor de la entrada al espectrómetro, que Lucía había formulado como una sospecha fundada en quién tenía su contraseña. Cap-36 conserva esa distinción entre la sesión abierta con el usuario de Lucía y lo que ella sabe sobre la contraseña. · Decir «Él le pasó mi borrador a la prensa.» y mantener lo que Kreimer le dijo el 30 de abril.
+
+BLOQUEANTES: 0
+AJUSTA: 3

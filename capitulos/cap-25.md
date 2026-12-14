@@ -2,7 +2,7 @@
 
 —Perdón —dijo Dekker—. Es muy temprano.
 
-Eran las ocho del lunes y todavía era de noche. Lucía había visto desde la cocina del ahumadero el auto alquilado en el patio de ripio, con el parabrisas blanco de escarcha y un hombre quieto al volante, el motor apagado. Cuando ella cruzó el patio, el hombre bajó con una carpeta gruesa contra el pecho y un cuaderno de tapa dura encima.
+Eran las ocho del lunes y todavía era de noche. Lucía había visto desde la cocina del ahumadero el auto alquilado en el patio de ripio, con el parabrisas blanco de escarcha y un hombre quieto al volante, el motor apagado. Cuando ella cruzó el patio, el hombre bajó con una carpeta gruesa contra el pecho.
 
 Owen Dekker era el físico de Caroline Pfister, el que en Capilla había dejado de escribir cuando ella dijo «péndulo». El jueves Lucía le había escrito. Lo que ella había visto con la palma sobre el casco, una muchacha con un número colgado del cuello, no valía nada sin un papel que dijera lo mismo, y ese papel lo tenía la familia Pfister. El domingo, desde el teléfono de Gastón, le había pasado la dirección con una sola condición: los dos teléfonos apagados desde que tocara Bariloche.
 
@@ -26,7 +26,7 @@ El contrato del auto estaba a nombre de él. Lucía hizo la suma: dos rastros, s
 
 —Cuando toqué el casco. Una muchacha rapada, ahí, a un metro, con un cartón colgado del cuello. Diecisiete. La oí decir nombres y no paraba.
 
-Dekker escribió algo en el cuaderno antes de contestar.
+Dekker miró la carpeta.
 
 —Busqué el número en el protocolo. Sé quién es.
 
@@ -42,17 +42,17 @@ Sacó dos. El personal venía apagado. El otro tenía la pantalla encendida y un
 
 —Se fue el domingo con el protocolo de la familia. Ya sospechan.
 
-Lucía le sacó de la mano el prendido y lo apagó. Al personal le sacó la tarjeta con un clip de la carpeta, se la puso a él en la palma y le devolvió el teléfono vacío. Pero el de la empresa tenía el costado liso, y se lo quedó: no tenía ranura para la tarjeta.
+Lucía apagó el prendido. Al personal le sacó la tarjeta y se lo devolvió vacío. Pero el de la empresa tenía el costado liso, y se lo quedó: no tenía ranura para la tarjeta.
 
-Lucía no sabía si tenía delante a un desertor o a un anzuelo, y el teléfono prendido toda la noche servía de prueba para las dos cosas. Si lo mandaba al aeropuerto, se iba con él lo único escrito que podía decir quién era la diecisiete. Si lo hacía pasar, entraba con él lo que fuera que lo siguiera.
+No sabía si tenía delante a un desertor o a un anzuelo, y el teléfono prendido toda la noche servía de prueba para las dos cosas. Si lo mandaba al aeropuerto, se iba con él lo único escrito que podía decir quién era la diecisiete. Si lo hacía pasar, entraba con él lo que fuera que lo siguiera.
 
 —Va a esperar en el auto —dijo—. Detrás del galpón de la leña, donde no se ve desde el camino. Hasta que yo decida.
 
-Dekker abrió la boca y la cerró. Se sentó al volante y se puso la carpeta en las rodillas.
+Dekker no discutió. Se sentó al volante y se puso la carpeta en las rodillas.
 
 * * *
 
-Desde la ventana de la cocina, Lucía lo vio maniobrar marcha atrás por el ripio hasta meter el auto detrás del galpón. Metió el teléfono en el horno apagado y cerró la puerta.
+Desde la ventana de la cocina, Lucía lo vio esconder el auto marcha atrás detrás del galpón. Metió el teléfono en el horno apagado y cerró la puerta.
 
 —Si es de los nuevos, el horno no te garantiza nada, que conste —dijo Gastón, que cebaba el primer mate—. Una heladera, por ahí, pero la puerta del horno tiene vidrio, y el vidrio para esas cosas es como dejar la ventana abierta.
 
@@ -118,31 +118,45 @@ Entró detrás de ella a la cocina y saludó a Gastón y a Facundo con la cabeza
 
 Gastón miró a Lucía. Facundo indicó con el mentón la puerta de chapa del fondo.
 
-El termómetro de la puerta marcaba dos grados. Adentro, las truchas colgaban por la cabeza de una fila de ganchos alrededor de una mesa de acero, y el ventilador del equipo zumbaba en el techo. Lucía entró primero. Pedro probó la palanca de adentro y, cuando la puerta se abrió, volvió a cerrarla.
+El termómetro de la puerta marcaba dos grados. Adentro, las truchas colgaban por la cabeza alrededor de una mesa de acero, y el ventilador del equipo zumbaba en el techo. Pedro probó la palanca de adentro antes de cerrar.
 
-De adentro de la camisa sacó un repasador a cuadros doblado y lo puso sobre el acero, entre los dos. No lo abrió. Por un doblez asomaba papel cuadriculado escrito a lápiz, y arriba de una columna de números Lucía alcanzó a leer una palabra: «Juni».
+De la camisa sacó un repasador a cuadros y lo dejó sobre el acero, entre los dos, sin abrirlo. Por un borde asomaba papel cuadriculado escrito a lápiz, y Lucía alcanzó a leer una palabra: «Juni».
 
 —¿Es lo de su padre?
 
-—Lo guardó mi padre. Es de otro. Está en alemán. —Pedro dejó las manos a los costados, lejos del repasador—. Antes de esto le tengo que decir una cosa.
+—Lo guardó mi padre. Es de otro, en alemán. —Pedro dejó las manos a los costados, lejos del repasador—. Antes de dárselo le tengo que contar una cosa.
 
-—Entonces dígala afuera. —Lucía puso la mano en la palanca—. Acá no se puede estar.
+—Afuera tengo a un hombre con el nombre de la diecisiete en una carpeta. —Lucía puso la mano en la palanca—. Dígalo rápido, o dígalo afuera.
 
 —Afuera está Gastón.
 
-Del otro lado de la chapa se oía la radio de la cocina y, más bajo, a Gastón contándole algo a Facundo. Con el zumbido del ventilador, de adentro no iba a salir una palabra. Lucía soltó la palanca.
-
-—En el noventa y siete, a principios de diciembre, mi jefe de entonces me dio una orden verbal —dijo Pedro—. Llevar un sobre cerrado de Mar del Plata al Centro Atómico, en mano. Me recibió un doctor en su despacho. Me ofreció café y no lo tomé, porque quería hacer la ruta con luz. Firmé una constancia de entrega. No pregunté qué había adentro.
-
-Lucía conocía un despacho en el Centro con la ventana al lago y la silla de las visitas más baja que la del escritorio. Ahí le habían corregido la tesis en birome roja, hoja por hoja. En el bolsillo, contra los nudillos, tenía el llavero, con la llave que Kreimer le había dado en el mirador, por las plantas y por si le pasaba algo.
+Del otro lado de la chapa se oía la radio de la cocina. Con el zumbido del ventilador, de adentro no iba a salir una palabra. Lucía soltó la palanca.
 
 —En La Angostura usted me habló de un sobre al lado de su padre —dijo Pedro—. En el Centro. El H-9.
 
 —Fue en noviembre. Estaba sobrio. —Lucía tardó en seguir—. Después todo el mundo dijo que era el borracho del noventa y siete.
 
-—Mi sobre entró al Centro unas semanas después. No sé qué tenía. Dos sobres en el mismo lugar, el mismo fin de año, y uno lo llevé yo sin preguntar. Puede ser que no tengan nada que ver. Yo no lo creo. —Pedro no bajó la vista—. El nombre del que recibía iba a máquina, arriba de la raya donde firmé. Kreimer.
+—En el noventa y siete, a principios de diciembre, mi jefe de entonces me dio una orden verbal. Llevar un sobre cerrado de Mar del Plata al Centro Atómico, en mano. No pregunté qué había adentro. Me recibió un doctor en su despacho y me ofreció café. No lo tomé, porque quería hacer la ruta con luz.
 
-La defensa le vino entera, sin que la llamara: que el doctor recibía sobres de medio país, que en el noventa y siete dirigía la mitad del Centro. No la dijo.
+Lucía conocía un despacho en el Centro con la ventana al lago y la silla de las visitas más baja que la del escritorio. Ahí le habían corregido la tesis en birome roja, hoja por hoja. En el bolsillo, contra los nudillos, tenía el llavero, con la llave que Kreimer le había dado en el mirador, por las plantas y por si le pasaba algo.
+
+—Firmé una constancia de entrega —dijo Pedro—. El nombre del que recibía iba a máquina, arriba de la raya donde firmé.
+
+Esperó a que ella lo mirara.
+
+—Kreimer.
+
+Lucía cerró la mano sobre el llavero.
+
+—Kreimer recibía sobres de medio país. En el noventa y siete dirigía la mitad del Centro.
+
+—Puede ser. Mi sobre entró al Centro unas semanas después. Dos sobres en el mismo lugar, el mismo fin de año, y uno lo llevé yo sin preguntar. Puede que no tengan nada que ver. —Pedro no bajó la vista—. Yo no lo creo.
+
+—El viernes, en la cabaña, le dije su apellido. ¿Y me lo cuenta hoy?
+
+—Lo junté ayer, con el recibo del cuarenta y cinco delante, el que firmó mi padre. ¿Y usted? Lo defiende como si no lo hubiera pensado nunca.
+
+El ventilador cortó y volvió a arrancar. Lucía soltó el llavero.
 
 —Lo sospechaba.
 
@@ -158,9 +172,9 @@ Lucía contestó como quien dicta valores para que otro los copie.
 
 Una de las truchas giró en su gancho hasta mostrar el lomo, y volvió. El aliento de los dos subía blanco hacia el ventilador.
 
-—Lo de los portales también. Mi borrador se lo pasó él a la prensa. «Lo hice para protegerte», me dijo el 30 de abril, en su cocina, en Dina Huapi. No le pregunté de quién. Ni si a mi papá también.
+—Lo de los portales también fue él. Mi borrador se lo pasó a la prensa. «Lo hice para protegerte», me dijo el 30 de abril, en su cocina, en Dina Huapi. No le pregunté de quién. Ni si a mi papá también.
 
-Pedro no dijo nada. El ventilador cortó y volvió a arrancar.
+Pedro no dijo nada.
 
 —Yo tampoco pregunté qué llevaba en el sobre —dijo Pedro.
 
