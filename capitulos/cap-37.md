@@ -2,39 +2,39 @@
 
 Cuatro prefectos custodiaban el casco en el galpón de Prefectura del puerto de La Villa, uno en cada esquina de una lona verde, y los cuatro miraban la puerta. Debajo de la lona, sobre tacos de madera, estaba lo que la grúa había izado del Brazo dos días antes. De un lado la lona no llegaba al piso y asomaba una franja gris, mate. Lucía la vio de reojo y apartó la cara.
 
-Era el sábado 25 de julio, y la jueza había venido igual. Despachaba en una mesa plegable junto a la puerta, con gorro de lana y un secretario en la computadora. La silla del testigo también daba la espalda a la lona. Gastón esperaba atrás, con la planilla de la playa en una carpeta de plástico.
+Era el sábado 25 de julio, y la jueza había venido igual. Despachaba en una mesa plegable junto a la puerta, con gorro de lana y un secretario en la computadora. La silla del testigo también daba la espalda a la lona. Gastón esperaba atrás, con la planilla de la playa.
 
-—Los tengo así desde la primera noche —dijo la jueza—. Dos se quedaron mirándolo y perdieron media hora sin enterarse. Siéntese, doctora.
+—Los tengo así desde la primera noche —dijo la jueza—. Dos se quedaron mirándolo y perdieron media hora sin enterarse. Siéntese, doctora. Se lo quieren llevar.
 
-Tenía abierto sobre la mesa un oficio de Cancillería. Gendarmería había parado en Samoré al americano de la barranca, el que había cortado a tiros el cable del malacate, y la embajada de Estados Unidos anunciaba que iba a pedir el casco.
+Gendarmería había parado en Samoré al americano de la barranca, el que había cortado a tiros el cable del malacate, y Cancillería avisaba por oficio que la embajada de Estados Unidos iba a pedir el casco.
 
 —Fuera de la Anomalía, se duerme —dijo Lucía—. Si se lo llevan, allá no le van a poder pedir casi nada. Y lo que guarda se queda adentro, sin nadie que lo lea.
 
-—Eso lo voy a decidir yo. —La jueza abrió una carpeta—. En el parte de Prefectura, el capitán Freire dice que las horas las tiene usted en una planilla.
+—Eso lo voy a decidir yo. —La jueza señaló con la birome la planilla, que Gastón ya le había alcanzado—. El capitán Freire declaró que las horas de esa noche las tiene usted. Acá dice cuánto le cobró a cada uno. ¿Cómo sabe usted lo que cobra?
 
-Gastón le pasó la carpeta por encima del hombro, y Lucía dejó la planilla sobre la mesa. La jueza le hizo escribir al pie lo que acababa de decir y firmarlo. Después le advirtió que no estaba obligada a declarar contra sí misma.
-
-—¿Cómo sabe lo que dice este papel?
+La jueza le hizo escribir al pie de la planilla la frase sobre la Anomalía, y firmarla. Le advirtió que no estaba obligada a declarar contra sí misma. Lucía declaró igual.
 
 —Porque lo medí antes. Con una astilla del mismo material, sin autorización del Centro, desde mayo.
 
-La jueza dejó la birome. Lucía le dio los lugares y las fechas. De entre las hojas de la planilla sacó una memoria, y el secretario la conectó. Era el video de mayo, en la cocina de Pedro: la astilla al lado de la fuente de prueba, la mano de ella encima, su voz que pedía que se parara lo que salía de la fuente. El traqueteo del contador se cortaba de un cuadro al siguiente, y la aguja caía a cero con la fuente todavía ahí.
+Dio los lugares y las fechas de cada medición, y puso en la mesa la memoria con el video de mayo, y el secretario lo pasó. En la cocina de Pedro, la astilla al lado de la fuente de prueba, la mano de ella encima, su voz que pedía que se parara lo que salía de la fuente. De un cuadro al siguiente la aguja del contador caía a cero, con la fuente todavía ahí. La jueza dejó la birome.
 
 —¿Y esa astilla dónde está ahora?
 
-Lucía tenía la mano en el cierre del bolso. La jueza no esperó la respuesta. Sacó de la carpeta una fotocopia con sello de Bariloche, con «Acta 13/5» escrito arriba en birome, y leyó:
+Lucía tenía la mano en el cierre del bolso. La jueza no esperó la respuesta. Ya tenía en la carpeta la fotocopia del acta de Bariloche del 13 de mayo, y leyó:
 
 —«Preguntada por el paradero de la muestra mencionada, la Dra. Etchart manifiesta que pertenecía a un particular y que le fue restituida, sin aportar datos de su identidad».
 
+Había pedido el acta antes de sentarla.
+
 —En mayo firmé que la había devuelto. No la devolví. Está acá. —Se acercó el bolso—. Es de Javier Freire, que la guarda desde el desembarco de 1945. Me la prestó el hijo para medir. Si la pone debajo de esa lona, la familia no la vuelve a ver.
 
-La jueza miró el bolso y no estiró la mano. Le dictó al secretario:
+La jueza miró el bolso y no estiró la mano. Dictó de corrido que el fragmento no había estado en el lugar del hecho, que no se secuestraba y que quedaba en poder de la familia, a disposición de la fiscalía. Para lo que la testigo había medido le alcanzaban el video, la planilla y la declaración.
 
-—La testigo manifiesta tener en su poder un fragmento que pertenece a la familia Freire. No estuvo en el lugar del hecho ni se usó en él: no se secuestra. Queda en poder de la familia, a disposición de la fiscalía. —Levantó la vista—. Para lo que usted midió me alcanzan el video, la planilla y su declaración. Si hace falta examinar el fragmento, lo pido. Que lo declare el hijo, y hasta entonces responde usted.
+—Que lo declare el hijo —le dijo después—. Y hasta entonces responde usted.
 
-Dio vuelta una hoja.
+Se volvió hacia atrás, hacia Gastón.
 
-—Quiroga, Gastón, del grupo de la doctora. Acá dice que a fin de abril le suspendieron el usuario por la filtración de un borrador, y que el 22 de abril, con el usuario de ella, alguien abrió una sesión del espectrómetro sobre la muestra S-114 a las tres y doce de la madrugada.
+—Quiroga, Gastón, del grupo de la doctora. Suspendido a fin de abril por filtrar un borrador, y el 22 de abril, a las tres y doce de la madrugada, alguien abre con el usuario de ella una sesión del espectrómetro sobre la muestra S-114.
 
 Lucía habló antes que Gastón.
 
@@ -42,15 +42,19 @@ Lucía habló antes que Gastón.
 
 —Repítalo para el acta. Con el nombre.
 
-Lucía lo repitió con el nombre entero, Gastón Quiroga, y el secretario lo tecleó. Atrás, Gastón no dijo nada.
-
-La jueza cerró la carpeta.
+Lucía lo repitió con el nombre entero, Gastón Quiroga, y el secretario lo tecleó. Atrás, Gastón no dijo nada. Quién había sido, la jueza no lo preguntó, y Lucía no lo dijo.
 
 —El elemento no sale del país. Por ahora. Para el pedido que anuncia Estados Unidos fijé audiencia en septiembre.
 
 —Lo tienen de espaldas —dijo Lucía—. Si nadie lo mira, se apaga. Alguien lo va a tener que medir.
 
-—Usted es testigo, doctora. No es perito. No lo va a tocar. —La jueza le hizo una seña al secretario—. Voy a mandar copia de esto a la fiscalía de Bariloche. Le van a pedir el pasaporte.
+—Usted es testigo, doctora. No es perito. No lo va a tocar.
+
+—Entonces que lo mida alguien. El perito que usted elija.
+
+La jueza le hizo una seña al secretario.
+
+—Voy a mandar copia de esto a la fiscalía de Bariloche. Le van a pedir el pasaporte.
 
 Lucía sacó el pasaporte del bolso y lo dejó al lado de la memoria.
 
@@ -148,11 +152,15 @@ El molinete giró para afuera.
 
 * * *
 
-El jueves 10 llegó la resolución. En el ahumadero de Colonia Suiza, Nadia la leyó empezando por el final: «No ha lugar» al pedido de sesión. El elemento seguía en el pabellón viejo del Centro Atómico, donde la jueza lo había mandado a fines de julio, bajo faja y con la custodia de espaldas, «atento a las pérdidas de conciencia constatadas en el personal». Estados Unidos había pedido el elemento por la vía del tratado, y la audiencia por ese pedido quedaba fijada para el lunes 21. Para ese pedido, la jueza citaba una sola línea:
+El jueves 10 llegó la resolución. En el ahumadero de Colonia Suiza, Nadia la leyó empezando por el final, y lo primero que leyó en voz alta fue «no ha lugar». La jueza le negaba la sesión. El elemento seguía en el pabellón viejo del Centro Atómico, donde lo había mandado a fines de julio, bajo faja y con la custodia de espaldas, «atento a las pérdidas de conciencia constatadas en el personal». Estados Unidos había pedido el elemento por la vía del tratado, y la audiencia por ese pedido quedaba fijada para el lunes 21.
+
+Nadia siguió para atrás y se paró en un renglón.
+
+—Para que se lo puedan llevar, usa una frase tuya.
 
 > Conforme lo consignado por la propia presentante en la planilla acompañada, «fuera de la Anomalía, se duerme».
 
-—Con la coma y todo —dijo Lucía—. Me cita para decir que allá no es peligroso. Tiene razón: allá apenas responde.
+—Con la coma y todo —dijo Lucía—. Se lo dije para que no se lo llevaran, y con eso dice que allá no es peligroso. Tiene razón: allá apenas responde.
 
 —¿Y acá? —preguntó Nadia.
 
@@ -164,13 +172,17 @@ El jueves 10 llegó la resolución. En el ahumadero de Colonia Suiza, Nadia la l
 
 A las seis Malena publicó la nota, con el «no ha lugar» en el título. En la tele de la cocina, ante el Senado de Estados Unidos, Caroline Pfister Wade se sacó el guante derecho, como en la playa, para leer una declaración de sus abogados que no nombraba a su abuelo. Facundo apagó la tele.
 
-El martes, Gastón llegó al ahumadero con tres hojas que le había mandado su amigo del observatorio de Hermanus, en Sudáfrica. El teléfono de Malena estaba en el medio de la mesa, en altavoz, con Pedro del otro lado, en Mar del Plata. La nota técnica comparaba los registros del campo magnético de Hermanus con los de la estación de Gastón frente al Brazo. La caída del 30 de junio había salido igual en los dos: era la tormenta. La del 23 de julio, a las dos y catorce, solo la tenía la estación del Brazo.
+El martes, Gastón llegó al ahumadero con una nota técnica: el cotejo de sus datos con los que le había mandado su amigo del observatorio de Hermanus, en Sudáfrica. Pedro escuchaba desde Mar del Plata, en el altavoz del teléfono de Malena, en el medio de la mesa.
+
+—La noche de la galería del Brazo, el 30 de junio, el campo bajó acá y en Hermanus a la misma hora —dijo Gastón antes de sentarse—. Pareció que algo contestaba desde África. Era la tormenta: la vio medio planeta. Me faltaba una noche quieta para comparar, y fue la del 23 de julio. A las dos y catorce el campo cayó en una sola estación, la mía, frente al Brazo. En Hermanus, nada.
 
 —Tengo el reloj de Tomás acá —dijo Pedro por el altavoz—. Tomás lo paró a las dos y catorce, cuando ya tenía las piedras en el aire.
 
-—Pudiste separarlas —le dijo Lucía a Gastón.
+—Y nada natural que lo explique —dijo Gastón—. Salió de ahí abajo.
 
-—Lo tenía crudo desde junio. Me faltaba una noche quieta para comparar. La del 23. —Pasó a la tercera hoja—. Y esto no es nuestro, pero que conste: el lóbulo de África se ahonda más del doble de rápido que el de acá.
+—Entonces del otro lado no hay nada —dijo Lucía—. Está solo.
+
+—Y esto no es nuestro, pero que conste: el lóbulo de África se ahonda más del doble de rápido que el de acá.
 
 Lucía puso la nota encima de la resolución.
 
@@ -178,13 +190,7 @@ Lucía puso la nota encima de la resolución.
 
 —¿Inmóvil cuántos días? —dijo Nadia—. Al tercero ya no alcanza con suero.
 
-Lucía dio vuelta la resolución y escribió en el dorso.
-
-—En la cámara del Brazo vi dos noches y paré una gota, con el casco despierto, y me costó cinco horas. No sé cuánto fue cada cosa. Le cargo las cinco a cada noche que quiero ver: sobra, pero da el orden. —Subrayó la cifra—. Lo que quiero ver son meses de noches. Sola, me cuesta semanas. Me mata.
-
-Nadia leyó el dorso sin tocarlo.
-
-—Y eso despierto —siguió Lucía—. Lleva dos meses debajo de una lona, con los prefectos de espaldas. Dormido cobra más, y cuánto más no lo medí nunca.
+—En la cámara del Brazo vi dos noches y paré una gota, con el casco despierto, y me costó cinco horas. No sé cuánto fue cada cosa. Le cargo las cinco a cada noche que quiero ver: sobra, pero da el orden. Lo que quiero ver son meses de noches. Sola, me cuesta semanas. Me mata. —Lucía no bajó la vista—. Y eso despierto. Lleva dos meses debajo de una lona, con los prefectos de espaldas. Dormido cobra más, y cuánto más no lo medí nunca.
 
 —En Capilla éramos veinticuatro —dijo Nadia.
 
@@ -196,11 +202,7 @@ Nadia leyó el dorso sin tocarlo.
 
 —Lo de la comisión no pasó al lado del casco.
 
-—Pasó adentro mío. En mayo la astilla me leyó entera cuando la toqué, y el casco guarda lo mismo. Y al final, la diecisiete.
-
-—¿La chica?
-
-—«Nr. 17, Lewin, H., Breslau.» Lo leyó Dekker en el protocolo de Pfister. Es la que dice nombres. Yo la oí a pedazos en mayo. Nadia volvió hablando de ella en la playa.
+—Pasó adentro mío. En mayo la astilla me leyó entera cuando la toqué, y el casco guarda lo mismo. —Miró a Nadia—. Y al final, la diecisiete, la chica que dice nombres. Dekker la leyó en el protocolo de Pfister: «Nr. 17, Lewin, H., Breslau.» Yo la oí a pedazos en mayo. Vos volviste hablando de ella en la playa. Entera no la oyó nadie.
 
 —¿Ciento ochenta de dónde? —preguntó Nadia.
 
@@ -210,15 +212,11 @@ Nadia leyó el dorso sin tocarlo.
 
 —Por eso de frente, con la puerta abierta y la prensa afuera. Que vea a quién mueve.
 
-—Que vea, pero que me oiga. Si entran, salgo yo al marco. A un ausente boca arriba, al frío, se le va la lengua para atrás, y eso lo digo yo, no vos.
-
-Nadia agarró la birome y empezó una lista debajo de la cuenta: veinte voluntarios, sonda, una ambulancia en la vereda.
-
-—Mis condiciones —dijo—. Una noche, ni una más. A la mañana, el que siga ido va al hospital, con sonda, y yo con él, lo que dure. De los veinte, diez miran a los ausentes y no al casco, y diez cargan. El que tiembla no entra. Y nadie lo toca hasta que dos seguidos de la misma fila vuelvan de mirarlo en menos de un minuto.
+—Que vea, pero que me oiga. Si entran, salgo yo al marco. A un ausente boca arriba, al frío, se le va la lengua para atrás, y eso lo digo yo, no vos. —Nadia contó con los dedos—. Mis condiciones. Veinte voluntarios, sonda y una ambulancia en la vereda. Una noche, ni una más. A la mañana, el que siga ido va al hospital, con sonda, y yo con él, lo que dure. De los veinte, diez miran a los ausentes y no al casco, y diez cargan. El que tiembla no entra. Y nadie lo toca hasta que dos seguidos de la misma fila vuelvan de mirarlo en menos de un minuto.
 
 —Doscientos platos —dijo Facundo—. Cocino en la vereda. Que sea público.
 
-Malena llevaba desde principios de septiembre los turnos de la guardia del pabellón, anotados desde la parada del colectivo de enfrente. Abrió el cuaderno sobre la mesa. Los sábados a la noche se repetía el mismo oficial, con un dibujo de anteojos al lado de la hora.
+Malena tenía los turnos de la guardia del pabellón desde principios de septiembre, tomados desde la parada del colectivo de enfrente. Los sábados a la noche se repetía el mismo oficial, uno joven, de anteojos.
 
 —Ese sábado está él —dijo Lucía.
 
@@ -234,7 +232,7 @@ Malena llevaba desde principios de septiembre los turnos de la guardia del pabel
 
 —Que vaya por abrir, no por tu video.
 
-Malena cerró el cuaderno.
+Malena tardó en contestar.
 
 —La apertura, sin cámara. Después filmo todo.
 
@@ -308,11 +306,11 @@ Nadie se dio vuelta. Lucía arrancó la faja a tientas y tiró de la lona por en
 
 —Mírenlo. Los de las cuatro filas.
 
-Dejaron de oírse las colchonetas. Lucía bajó la vista, lejos del casco. En la fila tres, una mujer de poncho tenía la mano detenida a la altura del pecho, con un cigarrillo apagado entre los dedos, camino de la boca. Los botines de Gastón apuntaban de costado al casco, y se oía su lápiz sobre la planilla.
+Dejaron de oírse las colchonetas. Lucía bajó la vista, lejos del casco. En la fila tres, una mujer de poncho tenía la mano detenida a la altura del pecho, con un cigarrillo apagado entre los dedos, camino de la boca. Los botines de Gastón apuntaban de costado al casco, y se oía su lápiz.
 
-Lucía se sentó en una colchoneta, de espaldas al casco, y abrió el último cuaderno de su padre. Las columnas de él terminaban en la mitad de una página: hora de antes, hora de después y una observación en letra chica, todo trazado con regla. Siguió en las de él, debajo de su último renglón, y apretó la birome para que su letra no le quedara más grande que la de su padre. A las 22.45 la mujer del poncho terminó de llevarse el cigarrillo a la boca, y Lucía escribió el primer renglón con la hora en que la había visto quedarse quieta: «22.20 / 22.45. Fila 3, poncho».
+Lucía se sentó en una colchoneta, de espaldas al casco, y abrió el último cuaderno de su padre. Lo de él terminaba en la mitad de una página, con su letra apretada. Siguió debajo de su último renglón, y apretó la birome para que su letra no le quedara más grande que la de su padre. A las 22.45 la mujer del poncho terminó de llevarse el cigarrillo a la boca, y Lucía escribió el primer renglón con la hora en que la había visto quedarse quieta: «22.20 / 22.45. Fila 3, poncho».
 
-La primera hora volvían tarde y de a muchos. Algunos volvían, miraban otra vez y se iban de nuevo. Lucía anotaba sin levantar la vista del papel.
+La primera hora volvían tarde y de a muchos. Algunos volvían, miraban otra vez y se iban de nuevo.
 
 —¿Ya? —preguntó Ismael a su lado, pasada una hora—. Está despierto. Lo sentimos todos.
 
@@ -320,7 +318,7 @@ La primera hora volvían tarde y de a muchos. Algunos volvían, miraban otra vez
 
 —Hermana, la gente tiene frío.
 
-—Todavía vuelven a la media hora —dijo Lucía, y le dio vuelta el cuaderno para que viera los renglones.
+—Todavía vuelven a la media hora —dijo Lucía.
 
 Nadia se agachó del otro lado.
 
@@ -338,7 +336,7 @@ Un policía joven, recién bajado del patrullero, se asomó por encima del hombr
 
 El policía mayor habló por la radio desde el portón, y le ordenaron esperar afuera. Cuando el joven volvió, miró la hora en el teléfono, y su compañero se lo llevó del brazo hasta la vereda.
 
-Ahí ya había cámaras. En la parada, al lado de la olla del guiso de Facundo, Gastón le dibujaba a una periodista en una servilleta la caída de las dos y catorce.
+Ahí ya había cámaras. En la parada, al lado de la olla del guiso de Facundo, Gastón le explicaba a una periodista la caída de las dos y catorce.
 
 Lucía volvió a su colchoneta. Pasada la medianoche, los renglones se acortaron. Gastón le cantó dos seguidos de la fila uno: los dos volvieron en menos de un minuto. Lucía escribió el renglón con su letra al lado del último de su padre y cerró el cuaderno.
 
