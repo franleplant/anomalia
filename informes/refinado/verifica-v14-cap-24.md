@@ -1,0 +1,9 @@
+- AJUSTA · «el escribano pedía un certificado de que el señor estaba en condiciones de vender la casa del Puerto» · Se pierde la otra vía para escriturar prevista en el capítulo anterior a la reescritura y en la ficha de cap-24, que Javier fuera en persona · Agregar «o que Javier fuera en persona» al requisito del escribano.
+- AJUSTA · «Lo que buscaba no se veía en la lata. Estaba en lo que decía de noche» · La narración da por sabido qué busca Javier antes de que Pedro traduzca sus palabras y encuentre el cuaderno dentro de la lata · Formularlo como una hipótesis de Pedro sobre dónde encontrar una pista.
+- BLOQUEANTE · «Pedro cerró la navaja y la dejó sobre la colcha.» · La versión nueva solo dice que Pedro la sacó. El cierre y la reapertura posterior dependen de que ya esté abierta · Cambiar «Pedro sacó la navaja» por «Pedro abrió la navaja».
+- BLOQUEANTE · «El canto de la primera hoja estaba chamuscado, marrón y quebradizo, y un pedacito negro se le quedó en la yema del dedo.» · Se pierde que Pedro ve chamuscado también el canto de la última hoja, el mismo que Dekker identifica al apartarla en cap-26 y que figura en la historia secreta · Agregar «El canto de la última también estaba chamuscado».
+- BLOQUEANTE · «Para la Armada esto es ceniza desde el 45» · Pedro le presenta a Rosa como segura la identidad entre las hojas halladas y el cuaderno del acta. En el original ambos quedan con el alcance de cada fuente, el acta registra la quema de un cuaderno en alemán y Javier dice que no quemó este · Hacer que Pedro enuncie esa distinción en una sola réplica.
+- BLOQUEANTE · «Lucía le había contado que en noviembre del 97 Raúl, su padre, trabajaba solo, de noche, en el Centro, con un sobre rotulado H-9 al lado.» · En cap-23 Lucía le cuenta que fue en 1997. Recién en cap-25 le precisa noviembre y Pedro sitúa su propia entrega unas semanas después · Cambiar «en noviembre del 97» por «en el 97».
+
+BLOQUEANTES: 4
+AJUSTA: 2
