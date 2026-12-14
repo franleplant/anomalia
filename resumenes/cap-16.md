@@ -10,7 +10,7 @@ Pedro se presenta como hijo del marinero que firmó el recibo de un cuaderno des
 
 El martes, Pedro pide a Malena que identifique al visitante anual. Deduce el primer domingo a partir de su viaje del 5 de mayo de 1996 y finge que Tomás se lo dijo. Malena reconoce su manera de mentir. Como Pedro sospecha que leen su teléfono, borra el relato de 1952 y su antecedente de chofer. Ya había dicho el nombre de Tomás en la llamada. Lucía recibe la ubicación y la promesa de contarle más tarde.
 
-Desde una playa, Pedro observa una lancha sin bandera ni nombre, con un cabo a pique y dos buzos. Anota el rumbo y la hora en un tique.
+Desde una playa, Pedro observa una lancha sin bandera ni nombre frente al tramo de ladera que Tomás miraba. El cabo baja a pique. Ve dos buzos. Anota el rumbo y la hora en un tique.
 
 **Apertura** en diálogo y portazo. **Cierre** en imagen. Última oración «Cuando levantó la vista del papel, el agua junto a la piedra estaba lisa.»
 

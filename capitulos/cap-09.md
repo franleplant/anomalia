@@ -174,7 +174,7 @@ Lucía soltó el bolso en el piso y le sacó la hoja de la mano.
 
 —La piedra anda conmigo.
 
-—La piedra, ese la viene a buscar cuando quiera. Lo que leyó es lo que me costó a mí. Ahora sabe que por cada minuto me quedo veinticinco sentada, con los ojos abiertos, sin ver quién entra. —Bajó la voz—. Y lo de su padre, con sus palabras.
+—La piedra, ese la viene a buscar cuando quiera. Lo que leyó es lo que me costó a mí. Ahora sabe que por ese minuto con el kilo me quedé veinticinco sentada, con los ojos abiertos, sin ver quién entra. —Bajó la voz—. Y lo de su padre, con sus palabras.
 
 Pedro miró la ventana. Afuera la huella estaba vacía hasta la curva.
 

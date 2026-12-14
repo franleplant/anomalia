@@ -74,7 +74,7 @@ Un dedo se le movía sobre la rodilla, a compás.
 
 —Entonces la isla también.
 
-Escribió en su planilla lo que Javier había dicho, la isla de piedra en la bahía, la galería, la señora que canta, y al lado «dunas y niebla: no cuadra». Pedro no la miró. Si la isla era la del lago, su padre había estado ahí, y alguien lo había llevado.
+Escribió en su planilla lo que Javier había dicho, la isla de piedra en la bahía, la galería, la señora que canta, y al lado «dunas y niebla: no cuadra». Pedro no la miró. Si la isla era la del lago, ¿habría estado ahí su padre? ¿Con quién?
 
 El dedo de la rodilla iba cada vez más rápido.
 
@@ -98,7 +98,7 @@ Javier lo repitió igual, la misma voz de mando. La pantalla escribió la frase 
 
 Cerró ella misma el pañuelo sobre la astilla, sin pedirle permiso a Pedro, y se lo puso a Lucía en la mano. Lucía lo guardó. Javier siguió el pañuelo con los ojos hasta el bolsillo de la campera de ella.
 
-—En marzo no está la isla, ni esto —le dijo Lucía a Pedro, bajo—. Con la astilla delante dice otra cosa.
+—En lo que vimos de marzo no está la isla, ni esto —le dijo Lucía a Pedro, bajo—. Con la astilla delante dice otra cosa.
 
 Se paró para irse. Javier se enderezó en la silla, con la espalda separada del respaldo.
 
@@ -164,7 +164,7 @@ Apoyó la regla sobre la primera hoja, donde un papel blanco pegado tapaba el en
 
 —¿Para qué la regla? —dijo Lucía—. Es una fotocopia.
 
-—El parche está a la misma altura en las once, con la misma esquina cortada torcida. Una sola mano, de una vez, tapó quién los mandaba.
+—El parche está a la misma altura en las once, con la misma esquina cortada torcida. Para mí, una sola mano tapó quién los mandaba.
 
 Lucía acercó la silla. Malena aprovechó.
 

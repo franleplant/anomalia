@@ -86,7 +86,7 @@ Cuando el viejo volvió la cara, Pedro le habló a él.
 
 Levantó el manual de abajo de la mano y se sentó en la cama, frente a la silla. Su padre no lo soltó: la mano vino con el libro, apoyada en el borde.
 
-Pesaba de más. En la Escuela Naval, Pedro había llevado el suyo de cadete en el bolsillo del uniforme. Este tenía el doble de lomo, y por el medio no se abría.
+Pesaba de más. En la Escuela Naval, Pedro había llevado el suyo de cadete en el bolsillo del uniforme. Este tenía el doble de lomo. Por el medio no se abría.
 
 Y en la contratapa había una costura.
 

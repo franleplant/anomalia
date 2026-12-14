@@ -10,11 +10,11 @@ Pedro corrió el teléfono un poco hacia el lado de ella, y no contestó.
 
 —Mientras vos andabas por el sur, yo encontré esto.
 
-Le puso delante una fotocopia. Era del legajo de mayo, el de los once avisos de la embajada americana sobre Hitler en el sur. La misma máquina, la misma a que saltaba sobre el renglón.
+Le puso delante una fotocopia. Era del legajo de los once avisos de la embajada americana sobre Hitler en el sur que Malena le había mostrado en mayo. La misma máquina, la misma a que saltaba sobre el renglón.
 
 > Informant MARINO, Argentine naval officer, Naval Intelligence, has again been most helpful. He reports that a man answering the description of HITLER was seen on the pier of the house known locally as Inalco, on Lake Nahuel Huapi.
 
-—«Again» —dijo Malena—. Otra vez. Los once avisos eran de él. Un oficial nuestro, de Inteligencia Naval, le contaba a la embajada que habían visto a un hombre parecido a Hitler en el muelle de Inalco. El agregado sabía cómo se llamaba y escribió MARINO. ¿Inteligencia ya existía en el 45?
+—«Again» —dijo Malena—. Otra vez. Los once avisos eran de él. Un oficial nuestro, de Inteligencia Naval, le contaba a la embajada que habían visto a un hombre parecido a Hitler en el muelle de Inalco. El agregado puso MARINO, sin nombre ni grado. ¿Inteligencia ya existía en el 45?
 
 —Con otro nombre.
 
@@ -46,9 +46,7 @@ Pedro no dijo nada, y ella se inclinó sobre la mesa.
 
 Pedro abrió en su teléfono las fotos del pabellón de la Base y se lo puso delante.
 
-Malena tardó en tocarlo. Pasó el parte del periscopio, y en la firma torcida de su abuelo, la de los dieciocho años, se detuvo lo que tarda uno en reconocer una letra de la familia. No preguntó nada. Siguió hasta una hoja titulada «Bautismo»: renglones de distintos años, todos de mayo, un apellido en cada uno. El último lo leyó en voz alta.
-
-—«5/96. Freire, P. Candidato. Hijo de J. Freire». —La voz se le fue apagando—. «No apto por exceso de escrúpulo».
+Malena tardó en tocarlo. Pasó el parte del periscopio, y en la firma torcida de su abuelo, la de los dieciocho años, se detuvo lo que tarda uno en reconocer una letra de la familia. No preguntó nada. Siguió hasta una hoja titulada «Bautismo»: renglones de distintos años, todos de mayo, un apellido en cada uno. Del último leyó en voz alta la fecha, «5/96». Siguió para sí: «Freire, P. Candidato. Hijo de J. Freire. No apto por exceso de escrúpulo».
 
 Dejó la foto quieta en la pantalla.
 
@@ -118,7 +116,7 @@ Pedro dejó un billete de diez mil debajo del plato, sin esperar el vuelto, y sa
 
 —En abril, en un almuerzo. Que en Bariloche había cajas de Huemul con papeles de la Armada y que una física las estaba catalogando. «Por si te sirve para lo de la Base. Mejor que lo escribas vos, que sos seria, y no alguno de esos de los nazis». A Zubiría lo encontré yo, en el remito. Cuando me preguntaste de dónde lo había sacado, te mentí para dejar al padrino afuera.
 
-Pedro se acordó del domingo 19 de abril, cuando desde el auto ella le había contestado «De Prensa del Centro». Que ese domingo se vaciaba la casa, el padrino lo había sabido por ella: «Me dijo la nena». El padrino le había dado a Malena el lote, y Malena le había dado al padrino el domingo. Esa misma noche, un hombre con llave del patio había subido derecho al ropero de la lata y lo había tirado a él por la escalera. Lo de la escalera, Pedro se lo guardó.
+Pedro se acordó del domingo 19 de abril, cuando él la llamó desde el auto y ella le contestó «De Prensa del Centro». Que ese domingo se vaciaba la casa, el padrino lo había sabido por ella: «Me dijo la nena». El padrino le había dado a Malena el lote, y Malena le había dado al padrino el domingo. Esa misma noche, un hombre con llave del patio había subido derecho al ropero de la lata y lo había tirado a él por la escalera. Lo de la escalera, Pedro se lo guardó.
 
 Miró la puerta giratoria hasta que dejó de girar. El número de Olaciregui lo sabía de memoria. Un mes antes lo habría marcado ahí mismo, desde la vereda, para preguntarle qué hacía tomando el té con esa mujer. Su teléfono estaba apagado en Almagro. Malena tenía el suyo en la mano.
 

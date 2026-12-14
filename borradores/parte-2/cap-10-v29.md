@@ -6,7 +6,7 @@
 
 Lucía se cerró la campera hasta el cuello. La astilla iba en el bolsillo de adentro, envuelta en el pañuelo, contra las costillas.
 
-La gerencia la había citado ese miércoles a las nueve en la sala del TOF-SIMS, para cerrar lo de la faja 0031, la que ella había cortado el domingo 3. A las nueve y cinco entró el comisario, con dos agentes de la Federal, un perito y la orden de un juez federal. Era la denuncia de la CNEA que Kreimer le había anunciado el lunes por teléfono. Lo que Lucía necesitaba saber era cuánto sabían, y el comisario se lo fue leyendo.
+La gerencia la había citado ese miércoles a las nueve en la sala del TOF-SIMS, para cerrar lo de la faja 0031, la que ella había cortado el domingo 3. A las nueve y cinco entró el comisario, con dos agentes de la Federal, un perito y la orden de un juez federal. La orden venía por la denuncia de la CNEA que Kreimer le había anunciado el lunes por teléfono. Lo que Lucía necesitaba saber era cuánto sabían, y el comisario se lo fue leyendo.
 
 —«Sesiones del equipo con el usuario de la investigadora, el 22 de abril a las 03.12 y el 3 de mayo en horario nocturno, la última con la observación “muestra no inventariada”».
 
@@ -28,7 +28,7 @@ Kreimer llegó cuando bajaban las cajas, sin la bolsa de la panadería con que e
 
 —Gracias, Osvaldo.
 
-El acta terminaba con el inventario del secuestro: trescientas tres cajas. Lucía buscó una sola. De la H-40 se pasaba a la H-42. La H-41, la caja de plomo que en abril se había llevado Protección Radiológica, era del lote y no estaba en el acta. Para el juzgado no había existido nunca, y nadie iba a salir a buscarla.
+El acta terminaba con el inventario del secuestro: trescientas tres cajas. Lucía buscó una sola. De la H-40 se pasaba a la H-42. La H-41, la caja de plomo que en abril se había llevado Protección Radiológica, era del lote y no estaba en el acta.
 
 Si preguntaba por la caja que faltaba, el comisario le iba a preguntar por qué le importaba tanto una caja de plomo, y después por el bolsillo. Lucía firmó debajo de su mentira.
 
@@ -54,7 +54,7 @@ Pedro le escribía una vez por día, siempre lo mismo.
 
 Ella contestaba «Sí». En el teléfono tenía, además, dos llamadas perdidas de «M. Freire, *La Sonda*». No devolvió ninguna.
 
-El jueves a la noche abrió la carpeta gris en la mesa de la cocina. En el sobre de S-114 su padre había escrito «11/97. Ir: 0,62? no cierra. R. E.»: había medido esa misma muestra en el 97 y tampoco le había cerrado. Pero su padre le ponía la hora a todo, y ese sobre no tenía ninguna. Las horas estaban en otra parte. Lucía bajó de la repisa el cronómetro de él y lo sacó del estuche. El forro de pana del fondo hacía una loma en una esquina.
+El jueves a la noche abrió la carpeta gris en la mesa de la cocina. En el sobre de S-114 su padre había escrito «11/97. Ir: 0,62? no cierra. R. E.»: había medido S-114 en el 97 y tampoco le había cerrado. Pero su padre le ponía la hora a todo, y ese sobre no tenía ninguna. Las horas estaban en otra parte. Lucía bajó de la repisa el cronómetro de él y lo sacó del estuche. El forro de pana del fondo hacía una loma en una esquina.
 
 Abajo había un papel doblado chico, amarillo en los dobleces, con la letra apretada de su padre. Tres noches de noviembre del noventa y siete, con dos horas en cada una. La primera decía «18/11/97, 22.40 a 01.10». Abajo, en lápiz:
 

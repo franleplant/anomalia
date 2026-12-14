@@ -32,11 +32,11 @@ Le ofrecían el puesto y el perdón, y él llamaba a contarlo. Lucía tardó en 
 
 —Gracias por contármelo, Dekker.
 
-Para qué quería Caroline las boyas de la Custodia, no lo sabía. Sabía que con toda su plata los de Wade no las habían encontrado, y que se lo preguntaban a un traductor sin trabajo.
+Para qué quería Caroline las boyas de la Custodia, no lo sabía. Sabía que con toda su plata los de Wade no las habían encontrado, y que se lo preguntaban a un físico sin trabajo.
 
 El segundo corte llegó con la noche. Lucía prendió una vela en la mesa y sacó de la carpeta gris lo último que le quedaba por mirar antes de devolverle a su madre los cuadernos de su padre, que tenía en su casa hacía ocho días: el sobre de S-114, la roca con la inclusión de iridio. La letra de él estaba ahí, a lápiz: «11/97. Ir: 0,62? no cierra. R. E.».
 
-Ella había medido la inclusión sola, y le había dado 0,731 contra el 0,593 de cualquier roca de la Tierra. Su padre, con la misma piedra, había sacado menos, y en veintinueve años nadie había sabido por qué. En el cuaderno de noviembre de 1997, el asiento decía «S-114, corte entero, con la matriz».
+Ella había medido la inclusión sola, y le había dado 0,731 contra el 0,593 de cualquier roca de la Tierra. Su padre, con la misma piedra, había sacado menos, y ella todavía no sabía por qué. En el cuaderno de noviembre de 1997, el asiento decía «S-114, corte entero, con la matriz».
 
 Con la matriz. Su padre había medido la inclusión junto con la roca gris de alrededor, y el iridio común de la roca le había aguado la mezcla. En 1997 había visto lo mismo que ella.
 
@@ -50,7 +50,7 @@ Pedro estaba en el felpudo, empapado de los hombros a los zapatos, con un sobre 
 
 —Siéntese —dijo Lucía, y le alcanzó una toalla del baño.
 
-Pedro se sentó cuando ella se lo dijo por segunda vez, con la rodilla izquierda estirada y el sobre en las rodillas. Contó lo de Neuquén con la toalla en el cuello. Medina, la teniente de la Custodia, había declarado con él y había denunciado con su nombre y su grado la orden de volar la galería. En diez minutos la jueza paró la obra, puso Gendarmería en el portón y mandó identificar la barcaza. A Medina la habían relevado esa mañana. Estaba en lo de Gastón, con Dekker, y el *pendrive* lo tenía ella.
+Pedro se sentó cuando ella se lo dijo por segunda vez, con la rodilla izquierda estirada y el sobre en las rodillas. Contó lo de Neuquén con la toalla en el cuello. Medina, la teniente de la Custodia, había declarado con él y había denunciado con su nombre y su grado la orden de volar la galería. En diez minutos la jueza paró la obra, puso Gendarmería en el portón y mandó identificar la barcaza. A Medina la habían relevado ese día. Estaba en lo de Gastón, con Dekker, y el *pendrive* lo tenía ella.
 
 —¿Y eso alcanza?
 
@@ -60,11 +60,11 @@ Pedro se sentó cuando ella se lo dijo por segunda vez, con la rodilla izquierda
 
 —Lo del archivo. Y que en diciembre del 97 le llevé un sobre cerrado a Kreimer.
 
-El sobre de S-114 seguía al lado de la vela, con el «11/97» de su padre para arriba. Noviembre, la nota. Diciembre, el sobre de Pedro. Un mes después de que su padre midiera eso, un sobre cerrado le llegaba a Kreimer, y lo había llevado el hombre que tenía sentado enfrente.
+El sobre de S-114 seguía al lado de la vela, con el «11/97» de su padre para arriba. Noviembre, la nota. Diciembre, el sobre de Pedro. A principios de diciembre, después de que su padre midiera eso, un sobre cerrado le llegaba a Kreimer, y lo había llevado el hombre que tenía sentado enfrente.
 
 —¿Quién se lo dio?
 
-—Eso no lo declaré. —Pedro se pasó la toalla por la cara—. En la cámara de frío del ahumadero no le dije todo.
+—El nombre no lo declaré. —Pedro se pasó la toalla por la cara—. En la cámara de frío del ahumadero no le dije todo.
 
 Lucía dio vuelta el sobre de su padre, con la letra contra la mesa.
 
@@ -72,9 +72,9 @@ Lucía dio vuelta el sobre de su padre, con la letra contra la mesa.
 
 —Doctora…
 
-—Después. Antes le debo yo una, y va el jueves. ¿Qué trae ahí?
+—Después. Antes le debo yo una, y va pasado mañana. ¿Qué trae ahí?
 
-Pedro abrió el sobre de papel madera, seco por dentro, y le dio la fotocopia del procedimiento de 1953, la que le había dado la secretaria del juzgado. La copia era de este año, y la había pedido la Custodia.
+Pedro abrió el sobre de papel madera, seco por dentro, y le dio la fotocopia del procedimiento de 1953, la que le había dado la secretaria del juzgado. Reproducía la copia autenticada que había pedido la Custodia ese año.
 
 Lucía fue a la última hoja, el croquis. Lo que en el teléfono de Pedro había sido una mancha de flash tenía ahora letras y cotas. Lo leyó como un espectro, buscando lo que sobraba. Tres cruces, una por cada carga, de la boca de tierra a la cámara. Y unas flechas que bajaban de la ladera hasta la playa. Alguien había pagado el sello de una copia autenticada para tirar abajo un cerro.
 

@@ -174,7 +174,7 @@ Lucía buscó el borde del bosque. En la fila, un peregrino tenía la vela quiet
 
 —¿Viene alguien? —preguntó Lucía.
 
-—Que yo sepa, no. —Gastón bajó la planilla—. A las diez y media le hice tres señas con la linterna al vecino, para que llame a la comisaría y a Prefectura. La ventana de enfrente se apagó y se volvió a prender, que yo digo que fue a la cocina, donde tiene el teléfono. A las once menos veinte Facundo salió a pie para la ruta, porque la camioneta de ellos corta la huella. No volvió. Y Funes y seis más, armados, en el borde del bosque desde las doce menos veinte. Miran. No hicieron nada.
+—Que yo sepa, no. —Gastón bajó la planilla—. A las diez y media le hice tres señas seguidas con la linterna al vecino, para que llame a la comisaría y a Prefectura. La ventana de enfrente se apagó y se volvió a prender, que yo digo que fue a la cocina, donde tiene el teléfono. A las once menos veinte Facundo salió a pie para la ruta, porque la camioneta de ellos corta la huella. No volvió. Y Funes y seis más, armados, en el borde del bosque desde las doce menos veinte. Miran. No hicieron nada.
 
 Lucía miró hacia el bosque, por encima del fuego. Entre tantas velas, no los encontró.
 

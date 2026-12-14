@@ -4,7 +4,7 @@
 
 ## Qué pasa
 
-El jueves, Lucía aprieta la astilla contra la pesa de un kilo en la bajada. El péndulo se clava. Lucía cuenta sesenta y aparta la mano. En el video la pesa retoma el arco con la velocidad que traía. Del instante en que suelta al primer parpadeo pasan 17 min 20 s, frente a 18 min 48 s previstos. Lucía anota la hipótesis del mar.
+El jueves, Lucía aprieta la astilla contra la pesa de un kilo en la bajada. El péndulo se clava. Lucía cuenta sesenta y aparta la mano. El video muestra a Lucía inmóvil con la palma abierta. Mide 17 min 20 s hasta el primer parpadeo, frente a 18 min 48 s previstos. Lucía anota la hipótesis del mar.
 
 Pide desde el teléfono de Pedro los cuadernos de noviembre del 97. Los ensayos de Constituyentes le permitirían contrastar la hipótesis del mar con las cifras de otro lugar de campo hondo. Mientras suena, encuentra la llave del garaje en el bolsillo del broche. Susana se entera de que Lucía quiere comparar números, recuerda que Raúl hacía lo mismo y le cuenta que la llama ya está azul.
 

@@ -122,7 +122,7 @@ Abigail sacó el teléfono, buscó un contacto y fue hacia la puerta del *deck*,
 
 Rosa dejó el cuchillo de la torta.
 
-—Le pedí una sola cosa, doctora.
+—Le pedí una sola cosa a Pedro, doctora.
 
 —Tiene cien años, Rosa.
 
@@ -152,7 +152,7 @@ Nadie le contestó. Rosa, agachada, miró a Pedro, y después a la extranjera co
 
 —Tráigalo, Rosa. De Los Tilos no sale, ni para un juzgado. Hasta esta mesa, sí.
 
-Rosa volvió de la guardia con el cuaderno del año pasado, el de tapa azul, ya lleno, y lo hojeó para atrás. En octubre, Lucía alcanzó a leer un renglón:
+Rosa volvió de la guardia con el cuaderno del año pasado, el de tapa azul, ya lleno, y lo hojeó para atrás. Lucía alcanzó a leer un renglón de octubre.
 
 «11/10, 13.30. Vino la doctora. Le hizo la venia. Comió todo».
 

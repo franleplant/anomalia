@@ -124,7 +124,7 @@ No contestó. Gastón esperó con las dos manos en el respaldo de la silla. Desp
 
 El viernes a la mañana Gastón le dejó un mate al lado de la planilla y salió para el Centro sin una palabra sobre la noche. Lucía no le preguntó qué iba a decir allá.
 
-Le quedaba una sola pista, y era mala. La caleta le había dado la playa de Javier, pero no de dónde había salido la astilla, y lo único que apuntaba a otra parte era la isla de dunas y niebla que Javier había descrito en Los Tilos el 17 de mayo. Huemul era de piedra y no tenía dunas, y aun así se preguntó si esa isla podía ser Huemul. Llamó a las agencias de la costanera, y ninguna tenía lancha a Huemul en junio.
+Le quedaba una sola pista, y era mala. La caleta le había dado la playa de Javier, pero no de dónde había salido la astilla, y lo único que apuntaba a otra parte era la isla de dunas y niebla que Javier había descrito en Los Tilos el 17 de mayo. Huemul era de piedra y no tenía dunas. En la planilla dejó «¿Huemul?». Llamó a las agencias de la costanera, y ninguna tenía lancha a Huemul en junio.
 
 Gastón volvió al mediodía con un sobre grande de Mesa de Entradas que se le había juntado a ella en el casillero del grupo.
 
@@ -132,7 +132,7 @@ Gastón volvió al mediodía con un sobre grande de Mesa de Entradas que se le h
 
 Personal le avisaba que el jurado del concurso sesionaba el martes 16 y que su postulación seguía «en suspenso» mientras durara la causa. En una cédula del juzgado la citaban a declaración indagatoria el martes 4 de agosto.
 
-Al fondo había un sobre chico, sin estampilla, «A la física del Centro Atómico, la de la televisión». Atrás, en una imprenta grande de chico de escuela, venía el remitente: «TOMÁS YÁÑEZ. PUESTO DE LA ESTANCIA DÖRR. BRAZO ÚLTIMA ESPERANZA. VILLA LA ANGOSTURA». Lucía lo abrió con el cuchillo de las papas. La carta estaba escrita a pluma y fechada el 3 de mayo.
+Al fondo había un sobre chico, sin estampilla, «A la física del Centro Atómico, la de la televisión. Bariloche». Atrás, en una imprenta grande de chico de escuela, venía el remitente: «TOMÁS YÁÑEZ. PUESTO DE LA ESTANCIA DÖRR. BRAZO ÚLTIMA ESPERANZA. VILLA LA ANGOSTURA». Lucía lo abrió con el cuchillo de las papas. La carta estaba escrita a pluma y fechada el 3 de mayo.
 
 > Sé dónde está lo que usted busca.
 

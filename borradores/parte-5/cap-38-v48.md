@@ -10,9 +10,9 @@ A las doce y diez, cuando Lucía soltó el casco, se habían ido todos juntos. A
 
 —Que nadie diga en voz alta lo que trae —dijo Nadia, y le puso una cruz al nombre.
 
-Desde ahí el dictado fue al oído, y la cruz era para cada nombre que llegaba por dos bocas. Algunos llegaron por tres.
+Desde ahí el dictado fue en voz baja, y la cruz era para cada nombre que llegaba por dos bocas. Algunos llegaron por tres.
 
-Pedro esperaba otra cosa: la palabra con chasquidos que su padre decía de noche en Los Tilos. Nadie la dijo.
+Pedro esperaba otra cosa: la palabra con chasquidos que su padre decía de noche en Los Tilos. Pedro no la oyó.
 
 Ismael volvió en su colchoneta, a la cabeza de la fila. Se sentó, se sacó la túnica clara y la dobló sobre la colchoneta.
 
@@ -134,7 +134,7 @@ Pedro no contestó.
 
 La jueza mandó abrir una de las cajas del archivo de la Custodia que había traído Medina. Arriba de todo había una copia carbónica sin firma, en papel cebolla, con el sello violeta «S.I.N.» corrido por la humedad. El secretario se la puso delante.
 
-Era la nota que iba adentro del sobre que él le había llevado a Kreimer en 1997. Lo primero que leyó fue su nombre: «Portador: C.C. P. Freire». «Destinatario: Dr. O. Kreimer.» A Kreimer le exigían firmar una frase, «Conclusión de la asesoría: contaminación por reactivo de litio», y aparte venía la orden: el fragmento de H-9 al archivo, en la caja de plomo que Medina acababa de pasar por el pasillo, y la piedra de vuelta al lote con otro número. Era la S-114, la primera que Lucía había medido. Y un renglón más: «R. E.: sin acceso a la sala desde la entrega». R. E. era el padre de ella. Al final, aparte, estaba lo que pasaba si Kreimer no firmaba: «Si el informe no se produce, se denunciará al Centro por tener material de la Armada sin autorización».
+Era la nota que iba adentro del sobre que él le había llevado a Kreimer en 1997. Lo primero que leyó fue su nombre: «Portador: C.C. P. Freire». «Destinatario: Dr. O. Kreimer». A Kreimer le exigían firmar una frase, «Conclusión de la asesoría: contaminación por reactivo de litio», y aparte venía la orden: el fragmento de H-9 al archivo, en una caja de plomo, y la piedra de vuelta al lote con otro número. Era la S-114, la primera que Lucía había medido. Y un renglón más: «R. E.: sin acceso a la sala desde la entrega». R. E. era el padre de ella. Al final, aparte, estaba la amenaza. «Si el informe no se produce, se denunciará al Centro por tener material de la Armada sin autorización».
 
 Había llevado eso en la mano con su nombre arriba. El papel tenía portador y no tenía remitente. En veintinueve años, de toda esa cadena, el único nombre que constaba era el suyo.
 

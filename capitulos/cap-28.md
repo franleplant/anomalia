@@ -20,7 +20,7 @@ Pedro cruzó hasta el bolardo y le dio impresa una ficha de cartulina, una de la
 
 Abajo, a máquina, decía: «Rev. 9/70. Caja personal: recibo; pañuelo con piedra negra. Se deja».
 
-—El año que se retiró le abrieron la caja —dijo Pedro—. Le vieron el recibo del cuaderno que firmó a los dieciocho sin leerlo, igual que el parte de un periscopio que no vio. Le vieron la astilla. Y se la dejaron.
+—El año que se retiró le abrieron la caja —dijo Pedro—. Le vieron el recibo por el cuaderno alemán, el que firmó a los dieciocho sin leerlo. Como firmó el parte de un periscopio que no vio. Le vieron la astilla. Y se la dejaron.
 
 —Para ver a quién se la mostraba. —Medina le devolvió la foto—. No se la mostró a nadie.
 

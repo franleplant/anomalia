@@ -132,7 +132,7 @@ Lucía lo midió en el video como había medido lo suyo, de la mano abierta al p
 
 —Le dije que me habían tocado peores.
 
-—Yo le dije más de una hora. Ocho veces la masa y la mitad del tiempo, y le costó casi lo mismo que a mí un kilo un minuto. Si el costo crece parejo con el tiempo y los dos pagamos igual, con el minuto entero sería el doble. No ocho veces: el doble, y dos es la raíz cúbica de ocho. —Miró la bolsa, que ya no se movía—. Puede ser casualidad.
+—Yo le dije más de una hora. Ocho veces la masa y la mitad del tiempo. Y le costó casi lo mismo que a mí un kilo un minuto. Si el costo crece parejo con el tiempo y los dos pagamos igual, con el minuto entero sería el doble. No ocho veces: el doble, y dos es la raíz cúbica de ocho. —Miró la bolsa, que ya no se movía—. Puede ser casualidad.
 
 —En la Escuela, las cúbicas las sacaba el de al lado.
 

@@ -1,6 +1,6 @@
 # cap-06 — La loza buena
 
-Sobre `capitulos/cap-06.md` (v37).
+Sobre `capitulos/cap-06.md` (v38).
 
 **Qué pasa.** Domingo 3/5/2026, primer domingo de mayo. Tomás lava dos tazas limpias de la loza buena: setenta y tres veces un oficial bajó por la huella a tomar el té ese domingo. En la panadería de El Cruce, una pick-up gris plomo entra de culata de una sola vez; el conductor pregunta «Busco casas históricas. Inalco.» y la panadera lo manda a turismo: «¿La de Hitler? Esa es la casa de los folletos.» En la puerta mira un segundo a Tomás. En la tele, la foto de carnet de una mujer; la panadera le cuenta que a la física le aparecieron unas piedras de Huemul y quiere saber de dónde salieron. Tomás recuerda las letras pintadas en el cajón que sacaron de la isla. «¿Viene la visita hoy, don Tomás?» «Si Dios quiere.»
 

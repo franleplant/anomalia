@@ -172,13 +172,13 @@ Pedro colgó despacio. Desde la ventana, la barcaza era una mancha gris al pie d
 
 Antes del mediodía llamó Malena, con ruido de bar detrás. La nota había salido a la mañana.
 
-—Se llama «Considerable baggage», pa, como el primer memo. Puse el nombre. MARINO, el que le contaba a la embajada lo de Hitler, es Zubiría. El que le firmó el recibo al abuelo. Anotó de su puño la entrega en la primera carbónica, y la te es la misma del recibo.
+—Se llama «Considerable baggage», pa, como el primer memo. Puse el nombre. MARINO, el que le contaba a la embajada lo de Hitler, es Zubiría. El que escribió el recibo que el abuelo firmó de testigo. Anotó de su puño la entrega en la primera carbónica, y la te es la misma del recibo.
 
 —¿Y la Armada?
 
-—Tres líneas. Que el U-530 llegó con cincuenta y cuatro hombres y sin pasajeros, y eso no lo discute nadie. —Bajó la voz—. Lo otro no lo contestaron. En las declaraciones del 45 hay un tripulante que dice que un bote quedó en tierra, de noche, en la costa sur. Y MARINO le describía a la embajada lo que llevaba ese bote: una caja con manivela y un carrete.
+—Tres líneas. Repiten lo que declaró el comandante del U-530: que llegó con cincuenta y cuatro hombres y sin pasajeros. —Bajó la voz—. Lo otro no lo contestaron. En las declaraciones del 45 hay un tripulante que dice que un bote quedó en tierra, de noche, en la costa sur. Y MARINO le describía a la embajada lo que llevaba ese bote: una caja con manivela y un carrete.
 
-Pedro oyó a su padre en Los Tilos: «Hay que entrar el bote». Era el bote de goma que había llegado a remo a esa costa, y el muchacho que lo sostuvo del cabo, con el farol en la otra mano, era su padre.
+Pedro oyó a su padre en Los Tilos: «Hay que entrar el bote». El muchacho que sostuvo el bote del cabo, con el farol en la otra mano, era su padre.
 
 —¿El abuelo te habló alguna vez de un bote?
 
@@ -226,13 +226,13 @@ Olaciregui siguió con la voz del Centro Naval, la de pedir el té.
 
 —Llamaste a tu jueza. Llamala de nuevo. Prefectura le pidió buzos a la Armada para el jueves.
 
-—Los buzos son tuyos.
+—Por ahí te enteraste del jueves.
 
 —Son de la Armada. Como vos. Y anoche te vieron en el agua con don Tomás, al pie de la ladera. La cifra del iridio de tu física anduvo por veinte portales. El doctorcito firma.
 
 Pedro tardó en entender que hablaba de Kreimer.
 
-—MARINO era Zubiría. Lo de Hitler lo armaron ustedes.
+—MARINO era Zubiría. Y lo de Hitler en los portales lo armaron ustedes.
 
 —El ruido con Hitler lo hice yo. Al lado de Hitler, un número es un chiste, y lo que no se busca sigue siendo de la Patria. —Olaciregui miró la barcaza—. Ochenta años tuvo tu viejo esa lata en un ropero, y nadie se la pidió. Era una piedra. Tu física le puso un número.
 

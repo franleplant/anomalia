@@ -46,7 +46,7 @@ A la tarde, cuando Pedro entró a la cocina del vecino, Lucía estaba sentada a 
 
 —Fui.
 
-—Tres días después de que le mandé la carta de Tomás. Fue con la dirección del sobre que le mandé yo. Y yo me enteré por Tomás. Y el domingo usted me pidió que lo esperara.
+—Tres días después de que le mandé las fotos de la carta y el sobre de Tomás. La dirección del remitente se la mandé yo. Y yo me enteré por Tomás. Y el domingo usted me pidió que lo esperara.
 
 —El vuelo aterrizó a las once. La ruta estaba cortada hasta las ocho. En el corte no pensé en el casco. Pensé que llegaba tarde.
 

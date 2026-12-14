@@ -8,7 +8,7 @@ Lucía abre la vitrina del Umbral con el aire ya medido. Ismael atribuye la pied
 
 Hollis pregunta por la piedra y apunta el teléfono a la vitrina. Lucía reconoce al hombre y la pick-up de la barranca. Funes lo saca, dice que era un turista y asume el perímetro. Lucía oculta su astilla para que la dejen cronometrar.
 
-En el hostal filma el péndulo de un kilo quieto durante un minuto. Desde el cuadro en que abre la mano hasta que parpadea pasan 13 min 12 s. Es su cifra más baja y está lejos del mar. Decide repetir el sábado antes de descartar esa hipótesis.
+En el hostal filma el péndulo de un kilo quieto durante un minuto. En el video se ve caer la astilla al abrir la mano y a Lucía inmóvil hasta que parpadea, 13 min 12 s después. Es su cifra más baja y está lejos del mar. Decide repetir el sábado antes de descartar esa hipótesis.
 
 Sale de la confitería a las diez y sube detrás de Funes. Ismael pide ver a los ángeles en una ronda de veinticuatro. Lucía mide los regresos desde afuera. Nadie tiembla durante la ausencia. Al hombre de polar le tiemblan los dedos al volver a los 35 minutos. Lucía entrevista por separado y marca quién pudo oír a otros: los testimonios coinciden en una mujer. Julián y Nadia reconocen a su madre. Ismael vuelve a las tres horas. Lucía conjetura que la piedra dio el recuerdo más fuerte y estima que el foco pagó cerca de una sexta o séptima parte de las diecinueve horas.
 

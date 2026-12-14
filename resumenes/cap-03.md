@@ -6,7 +6,7 @@ Martes 21. Mate con Gastón: la Anomalía se muda al oeste; «saliste a los diez
 
 Cena con Susana: Lucía saca el tercer plato y Susana lo vuelve a poner. «Ya sé. Es la misma piedra.» «No estaba borracho las primeras noches»; «Sobrio, Lucía.» Lucía se traga la cifra. La pausa de 1997: «¿Qué hora es?»; Lucía le decía al Balseiro que su papá estaba descompuesto. Esquiva la comisión dos veces; la llama de la estufa es amarilla: anota un instalador y decide un termómetro infrarrojo. Apaga la estufa y abre la ventana. Acuerdan usar la eléctrica hasta el arreglo y medir luego con un termómetro infrarrojo. Susana guarda la llave en la mano y le cierra el broche del bolsillo.
 
-Miércoles 22, 07:40. Un cuarto pozo, más hondo. En el registro, una sesión con su usuario de 03.12 a 04.40. Copia la lista desde enero a un *pendrive*. La sesión irregular está en la computadora del espectrómetro. Las sesiones de los silicios pertenecen a la computadora del grupo. Llamar a Seguridad la obligaría a explicar la corrida a su nombre antes del concurso.
+Miércoles 22, 07:40. Lucía observa un cuarto pozo y por el foco estima que es más hondo. En el registro, una sesión con su usuario de 03.12 a 04.40. Copia la lista desde enero a un *pendrive*. La sesión irregular está en la computadora del espectrómetro. Las sesiones de los silicios pertenecen a la computadora del grupo. Llamar a Seguridad la obligaría a explicar la corrida a su nombre antes del concurso.
 
 **Qué aprende.** Lucía: que Kreimer le dio las cajas a propósito y para qué; el nombre de Pedro Freire; que, según Susana, su padre estaba sobrio las primeras noches; que alguien midió S-114 con su nombre. Kreimer: la cifra y que el tercio viaja. Susana: que es la misma muestra. Pedro: que ella le corta.
 
@@ -15,7 +15,7 @@ Miércoles 22, 07:40. Un cuarto pozo, más hondo. En el registro, una sesión co
 **Imágenes ya usadas: no repetir**
 - Anteojos limpiados con el pulóver; «la voz que usaba para los cumpleaños».
 - «un día iba a anotar la hora en que se moría».
-- El micrómetro corrido el punto negro en la cara recién cortada; el punto negro en la cara recién cortada.
+- El punto negro en la cara recién cortada.
 - La campera roja inflada por el viento; la mano que arrastra el mapa en el aire.
 - La mano que queda en el tubo.
 - El plato que deja de echar vapor; la lenteja en el mantel.

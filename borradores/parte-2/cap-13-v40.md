@@ -2,7 +2,7 @@
 
 La foto ocupaba la pantalla entera. Una mujer rubia, con guantes de cuero, en un pasillo de azulejos; a su lado, un hombre mayor de anteojos que le mostraba una puerta abierta; atrás, cortado por el borde, uno más joven con un cuaderno de tapa dura apretado contra el pecho, que no miraba a la cámara sino adentro de la puerta. Abajo decía: «Caroline Pfister Wade, presidenta de la fundación que lleva el nombre de su abuelo, recorrió los laboratorios del Centro Atómico Bariloche».
 
-Pedro la vio por encima del hombro de Lucía, con la manguera del surtidor en la mano. Era martes, temprano, en una estación de servicio a la salida de Viedma, a tres horas del puerto donde su padre había firmado el recibo en 1945. En esa costa iban a buscar la playa que Lucía había visto en la sala del Centro. La fundación la había nombrado Kreimer el día del allanamiento: de ahí salía la plata del Centro. Lucía pasó el pulgar por encima del hombre de anteojos sin detenerse y agrandó al del cuaderno hasta que la cara se le deshizo en cuadros.
+Pedro la vio por encima del hombro de Lucía, con la manguera del surtidor en la mano. Era martes, temprano, en una estación de servicio a la salida de Viedma, a tres horas del puerto donde su padre había firmado el recibo en 1945. En esa costa iban a buscar la playa que Lucía había visto en la sala del Centro. Lucía le había contado que Kreimer nombró la fundación el día del allanamiento: ofrecía plata para equipar las salas del Centro. Lucía pasó el pulgar por encima del hombre de anteojos sin detenerse y agrandó al del cuaderno hasta que la cara se le deshizo en cuadros.
 
 —Todos miran a la cámara menos ese —dijo—. ¿Quién es?
 

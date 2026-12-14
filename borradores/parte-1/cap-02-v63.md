@@ -38,7 +38,7 @@ En el pasillo lo esperaba Rosa, la enfermera de su padre, con el cuaderno de tap
 
 —Alguien se tiene que acordar por él, y yo no doy abasto.
 
-Le abrió el cuaderno delante de los ojos. Era lo que su padre decía de noche, cada cosa con su fecha y su hora, en birome verde, y Pedro lo leyó de pie, de mala gana. Su padre decía «es shraib mit», escrito como suena. Decía «El nueve de febrero». Decía «Ana Levín, Breslau».
+Le abrió el cuaderno delante de los ojos. Era lo que decía su padre, cada cosa con su fecha y su hora, en birome verde, y Pedro lo leyó de pie, de mala gana. Su padre decía «es shraib mit», escrito como suena. Decía «El nueve de febrero». Decía «Ana Levín, Breslau».
 
 —¿Quién es Ana Levín? —preguntó Rosa.
 
@@ -250,7 +250,7 @@ Pedro subió la lata al estante de arriba del ropero de la pieza, con el atado a
 
 * * *
 
-A la noche estacionó frente a la casa del Puerto. Antes de bajar llamó a Malena: el nombre de Zubiría, ella lo había sacado de algún lado.
+A la noche estacionó frente a la casa del Puerto. Antes de bajar llamó a Malena: el remito de Zubiría, ella lo había sacado de algún lado.
 
 —¿De dónde sacaste lo de Zubiría?
 

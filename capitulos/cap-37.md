@@ -34,7 +34,7 @@ La jueza miró el bolso y no estiró la mano. Dictó de corrido que el fragmento
 
 Se volvió hacia atrás, hacia Gastón.
 
-—Quiroga, Gastón, del grupo de la doctora. Suspendido a fin de abril por filtrar un borrador, y el 22 de abril, a las tres y doce de la madrugada, alguien abre con el usuario de ella una sesión del espectrómetro sobre la muestra S-114.
+—Quiroga, Gastón, del grupo de la doctora. Le suspendieron el usuario a fin de abril por la filtración de un borrador, y el 22 de abril, a las tres y doce de la madrugada, alguien abre con el usuario de ella una sesión del espectrómetro sobre la muestra S-114.
 
 Lucía habló antes que Gastón.
 
@@ -174,13 +174,13 @@ A las seis Malena publicó la nota, con el «no ha lugar» en el título. En la 
 
 El martes, Gastón llegó al ahumadero con una nota técnica: el cotejo de sus datos con los que le había mandado su amigo del observatorio de Hermanus, en Sudáfrica. Pedro escuchaba desde Mar del Plata, en el altavoz del teléfono de Malena, en el medio de la mesa.
 
-—La noche de la galería del Brazo, el 30 de junio, el campo bajó acá y en Hermanus a la misma hora —dijo Gastón antes de sentarse—. Pareció que algo contestaba desde África. Era la tormenta: la vio medio planeta. Me faltaba una noche quieta para comparar, y fue la del 23 de julio. A las dos y catorce el campo cayó en una sola estación, la mía, frente al Brazo. En Hermanus, nada.
+—La noche de la galería del Brazo, el 30 de junio, el campo magnético bajó acá y en Hermanus a la misma hora —dijo Gastón antes de sentarse—. Pareció que algo contestaba desde África. Era la tormenta: la vio medio planeta. Me faltaba una noche quieta para comparar, y fue la del 23 de julio. A las dos y catorce el campo cayó en una sola estación, la mía, frente al Brazo. En Hermanus, nada.
 
 —Tengo el reloj de Tomás acá —dijo Pedro por el altavoz—. Tomás lo paró a las dos y catorce, cuando ya tenía las piedras en el aire.
 
 —Y nada natural que lo explique —dijo Gastón—. Salió de ahí abajo.
 
-—Entonces del otro lado no hay nada —dijo Lucía—. Está solo.
+—Entonces lo de junio no fue un eco —dijo Lucía.
 
 —Y esto no es nuestro, pero que conste: el lóbulo de África se ahonda más del doble de rápido que el de acá.
 

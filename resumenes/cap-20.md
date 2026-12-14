@@ -4,7 +4,7 @@
 
 ## Qué pasa
 
-El jueves, Malena graba a Pedro y le muestra un memo del mismo legajo que los avisos de mayo. MARINO era un oficial argentino de Inteligencia Naval. Pasó a la embajada el aviso de que habían visto a un hombre parecido a Hitler en Inalco. Malena obtiene el 9 de mayo de 1936 de una nota de una radio de La Angostura por los noventa años de Tomás. Pedro entrega las fotos de los legajos y admite que en 1996 manejó y esperó en el auto. Se reserva el nombre de Olaciregui. Malena reconoce la firma de Javier y lee el renglón de mayo de 1996.
+El jueves, Malena graba a Pedro y le muestra un memo del mismo legajo que los avisos de mayo. MARINO era un oficial argentino de Inteligencia Naval. Pasó a la embajada el aviso de que habían visto a un hombre parecido a Hitler en Inalco. Malena sabe que Tomás tiene noventa años y vive solo. Pedro entrega las fotos de los legajos y admite que en 1996 manejó y esperó en el auto. Se reserva el nombre de Olaciregui. Malena reconoce la firma de Javier. Del renglón de Bautismo lee en voz alta solo mayo de 1996 y en silencio que Pedro figuró como candidato no apto.
 
 El viernes Pedro deja el teléfono apagado y ve en el espejo del hotel a Olaciregui con Caroline Pfister Wade. Malena los fotografía. Confiesa que su padrino le dio el dato de Huemul y que ella encontró a Zubiría en el remito. Había dicho «De Prensa del Centro» para dejar al padrino afuera. Pedro piensa en el hombre que abrió la casa de Javier y calla lo de la escalera. Malena elige dos fotos.
 

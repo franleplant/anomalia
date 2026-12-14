@@ -60,7 +60,7 @@ Mide todo, le había dicho el marino retirado a principios de mes. Y el visitant
 
 —Un compañero del Centro. Sabe adónde vine. A qué, no.
 
-—Hay otro que sabía que usted venía —dijo Tomás—. A principios de mes estuvo un caballero de la Armada. Retirado, dijo. Se sentó ahí donde está usted, y yo le dije que la esperaba a usted. Sola.
+—Hay otro al que le dije que la esperaba —dijo Tomás—. A principios de mes estuvo un caballero de la Armada. Retirado, dijo. Se sentó ahí donde está usted, y yo le dije que la esperaba a usted. Sola.
 
 La física sacó el teléfono, lo prendió, buscó algo y lo leyó. Después lo guardó en el bolsillo de la campera, donde asomaba la punta de un sobre. Tomás conoció la letra del sobre: era la suya.
 

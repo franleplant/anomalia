@@ -258,7 +258,7 @@ Si Pedro se iba en esa lancha, el parte lo escribía otro, con la palabra que le
 
 Llamó a uno joven, de anteojos, con una libreta de tapa dura y un lápiz. Pedro pidió que lo llevaran hasta la orilla, y dos gendarmes levantaron la camilla, con troncos y todo. Desde ahí se veía la playa del casco. Olaciregui quedó a unos pasos, en el canto rodado, con su gendarme al lado.
 
-En 1984, del otro lado de una persiana de chapa, un testigo había reconocido el lugar donde lo habían tenido. Pedro había mirado la calle, y al terminar la guardia había firmado «sin novedad». Ahora dio nombre y grado, capitán de navío retirado, y contó la noche desde que oscureció.
+En 1984, del otro lado de una persiana de chapa, un testigo había reconocido el lugar donde lo habían tenido. Pedro había mirado la calle, y al terminar la guardia había firmado «sin novedad». Ahora dio su nombre y su grado, capitán de navío retirado, y contó la noche desde que oscureció.
 
 —Las horas las tiene la doctora Etchart, en una planilla —dijo, y señaló a Lucía, sentada en una piedra de la otra playa—. Yo le doy las que vi.
 

@@ -92,7 +92,7 @@ Tomás se puso los anteojos y leyó los apellidos, de los que se escriben con ze
 
 Las fechas eran todas de mayo, de punta a punta de su vida; la del ochenta y cuatro, a mitad de la hoja, tenía la tinta más negra.
 
-—Ninguna pasa del siete —dijo—. Fíjese qué día de la semana cayó una. La que quiera.
+—Las que tienen día no pasan del siete —dijo—. Fíjese en qué día de la semana cayó una.
 
 Malena buscó una en el calendario del teléfono, y después otra.
 
@@ -102,7 +102,7 @@ Malena buscó una en el calendario del teléfono, y después otra.
 
 No siguió enseguida. Malena esperó.
 
-—En mayo el lago está bajo —le dijo al teléfono, no a ella—. Asoma la piedra de enfrente, la de la boca de agua, por donde se entra. Esos domingos el visitante se sentaba en la silla que da a la ventana, de frente a la ladera, y no le sacaba los ojos en toda la tarde. Yo me sentaba de espaldas, a servirle. —Se sacó los anteojos—. Bautismo, dice ahí. Los bautizaban allá enfrente, y yo le servía el té al que miraba. Y en la puerta, ya con el sombrero, me preguntaba si me acordaba de algo.
+—En mayo el lago está bajo —le dijo al teléfono, no a ella—. Asoma la piedra de enfrente, la de la boca de agua, por donde se entra. Esos domingos el visitante se sentaba en la silla que da a la ventana, de frente a la ladera, y no le sacaba los ojos en toda la tarde. Yo me sentaba de espaldas, a servirle. —Se sacó los anteojos—. Bautismo, dice ahí. Para mí, los bautizaban allá enfrente, y yo le servía el té al que miraba. Y en la puerta, ya con el sombrero, me preguntaba si me acordaba de algo.
 
 Tosió, y esperó a tener aire.
 
@@ -254,13 +254,11 @@ Nadie le preguntó a quién.
 
 —Todo. Lo del cincuenta y dos ayer, y hoy lo del padre, con la tos y todo.
 
-Traían papeles de una noche en Colonia Suiza que Tomás no conocía, y el marino quería que Malena los tuviera antes de subirse al avión. Ella los fotografió sobre la mesa de luz sin preguntar de dónde salían; entre ellos venía la declaración de un tripulante en Dalldorf que dejaba un bote en tierra, de noche, en la costa sur.
+Traían papeles de una noche en Colonia Suiza que Tomás no conocía, y el marino quería que Malena los tuviera antes de subirse al avión. Ella los fotografió sobre la mesa de luz sin preguntar de dónde salían; entre ellos iba la foja 6, donde Dalldorf declaraba que un bote había quedado en tierra, de noche, en la costa sur.
 
 —La letra de la entrega del 13 de agosto, en la primera carbónica, es la de Zubiría, el oficial que firmó el recibo por el cuaderno de navegación —dijo el marino.
 
 —Entonces MARINO era Zubiría —dijo Malena—. Lo de su padre, todavía no.
-
-—Mi padre no tiene apuro —dijo Tomás—. Yo sí.
 
 El marino dejó el bolso en el piso.
 

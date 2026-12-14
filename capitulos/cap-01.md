@@ -4,7 +4,7 @@ Con los guantes de látex ya puestos, Lucía fotografió el sello antes de tocar
 
 La caja era de plomo, del tamaño de una de zapatos, con un trébol pintado a mano en la tapa. Encabezaba la fila y era la única de plomo. El remito la nombraba H-41 en un renglón agregado con birome al pie, con el peso y nada más.
 
-Detrás, apilado contra las paredes del pabellón viejo del Centro Atómico Bariloche, estaba el lote Huemul. El grueso era la partida que en 1953 había entrado a un depósito de la Comisión en Buenos Aires y que un camión había traído de vuelta el jueves anterior, para que alguien la catalogara antes de tirarla. El remito decía «unas trescientas cajas». Lucía las había contado a primera hora de ese lunes, 13 de abril de 2026, con el frío del cemento subiéndole por las zapatillas: trescientas cuatro. Las cuatro de más ya estaban en la planilla. Eran la de plomo y tres de cartón contra la pared del fondo, más nuevas que el resto, que el remito no nombraba.
+Detrás, apilado contra las paredes del pabellón viejo del Centro Atómico Bariloche, estaba el lote Huemul. El grueso era la partida que en 1953 había entrado a un depósito de la Comisión en Buenos Aires y que un camión había traído de vuelta el jueves anterior, para que alguien la catalogara antes de tirarla. El remito decía «unas trescientas cajas». Lucía las había contado a primera hora de ese lunes, 13 de abril de 2026, con el frío del cemento subiéndole por las zapatillas: trescientas cuatro. Las cuatro de más ya estaban en la planilla. Eran la de plomo, agregada al pie, y tres de cartón contra la pared del fondo, más nuevas que el resto, que no figuraban en el remito.
 
 Osvaldo Kreimer entró sin golpear, con un paquete de la panadería abierto en la mano. Había dirigido sus dos tesis y todavía firmaba en el Centro como asesor del directorio.
 
@@ -156,7 +156,7 @@ La tercera dio lo mismo que la primera. Lo anotó en el margen del cuaderno con 
 
 * * *
 
-Faltaba saber de dónde venía. El número del canto era de 1997; antes, en Huemul, la piedra había tenido otro, y ese estaba en su sobre, en la carpeta gris de la caja 1997-3. Alguien la había montado y pulido en 1997 para medirla, y en el lote no había quedado una sola cifra. Podía ir a la mañana.
+Faltaba saber de dónde venía. El número del canto era de 1997; antes, en Huemul, la piedra había tenido otro, y ese estaba en su sobre, en la carpeta gris de la caja 1997-3. Parecía preparada para medirla. En el registro de la muestra no había quedado una sola cifra. Podía ir a la mañana.
 
 Fue esa misma noche. Cruzó el estacionamiento entre dos autos escarchados. El gendarme de la ronda le alumbró la credencial y anotó el apellido entero, Etchart, en una libreta.
 

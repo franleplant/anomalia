@@ -126,7 +126,7 @@ De la camisa sacó un repasador a cuadros y lo dejó sobre el acero, entre los d
 
 —Lo guardó mi padre. Es de otro, en alemán. —Pedro dejó las manos a los costados, lejos del repasador—. Antes de dárselo le tengo que contar una cosa.
 
-—Afuera tengo a un hombre con el nombre de la diecisiete en una carpeta. —Lucía puso la mano en la palanca—. Dígalo rápido, o dígalo afuera.
+—Afuera tengo a un hombre que me espera con el protocolo. —Lucía puso la mano en la palanca—. Dígalo rápido, o dígalo afuera.
 
 —Afuera está Gastón.
 
@@ -172,7 +172,7 @@ Lucía contestó como quien dicta valores para que otro los copie.
 
 Una de las truchas giró en su gancho hasta mostrar el lomo, y volvió. El aliento de los dos subía blanco hacia el ventilador.
 
-—Lo de los portales también fue él. Mi borrador se lo pasó a la prensa. «Lo hice para protegerte», me dijo el 30 de abril, en su cocina, en Dina Huapi. No le pregunté de quién. Ni si a mi papá también.
+—Mi borrador se lo pasó él a la prensa. «Lo hice para protegerte», me dijo el 30 de abril, en su cocina, en Dina Huapi. No le pregunté de quién. Ni si a mi papá también.
 
 Pedro no dijo nada.
 

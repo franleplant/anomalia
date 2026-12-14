@@ -4,7 +4,7 @@
 
 ## Qué pasa
 
-El martes, a la salida de Viedma, Lucía mira una foto de Caroline Pfister Wade en el Centro y pregunta por el joven del cuaderno. Pedro reconoce la patente de la pick-up que anotó en Mar del Plata y se guarda que los siguen. El domingo había parado en Bahía Blanca para que Lucía pudiera volver con su madre. Ella sigue hacia la caleta porque tiene el domicilio fijado en Bariloche. Llama por la cerradura del garaje desde el mostrador del hotel y calla el robo de los cuadernos. En San Antonio Oeste Pedro ubica la caleta en la carta náutica.
+El martes, a la salida de Viedma, Lucía mira una foto de Caroline Pfister Wade en el Centro y pregunta por el joven del cuaderno. Le había contado que Kreimer mencionó la oferta de la fundación para equipar las salas. Pedro reconoce la patente de la pick-up que anotó en Mar del Plata y se guarda que los siguen. El domingo había parado en Bahía Blanca para que Lucía pudiera volver con su madre. Ella sigue hacia la caleta porque tiene el domicilio fijado en Bariloche. Llama por la cerradura del garaje desde el mostrador del hotel y calla el robo de los cuadernos. En San Antonio Oeste Pedro ubica la caleta en la carta náutica.
 
 El miércoles Lucía aquieta el kilo un minuto en la playa. Mide 19 min 10 s frente a 21,5 previstos, sin imágenes durante la ausencia. Todavía sospecha del mar. En la barranca la pick-up les corta el paso. Pedro retrocede, la rueda cede y Lucía detiene la caída. Él traba una rueda, sostiene el auto con la palma en la astilla y toma la quietud antes de que ella suelte para ver la noche de Javier. El americano se cuelga del marco al ceder la tosca y roba el teléfono. Cuando se va, Pedro piensa en su padre en la playa. Se corta el pedido, el auto se asienta y la mano sigue encima.
 

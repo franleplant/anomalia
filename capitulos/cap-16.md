@@ -232,7 +232,7 @@ Pedro no contestó. Apagó las balizas.
 
 —Pedro.
 
-Cortó sin despedirse y le escribió a Lucía.
+Cortó sin despedirse y empezó a escribirle a Lucía.
 
 > Lucía: el de la carta existe y no está loco. Estuve con él. Me contó a medias lo que vio en el 52 y dice: «Que venga la física. Sola».
 
@@ -252,7 +252,7 @@ Lo mandó. Bajó por la huella hasta un ensanche, a un kilómetro de la casa del
 
 Enfrente, casi contra la piedra, había una lancha. Pedro la buscó con los prismáticos chicos que llevaba en el bolso. Era una lancha de trabajo, sin nombre en el casco y sin bandera.
 
-Estaba amarrada por la popa a la roca, con un cabo corto. En la proa, un hombre largaba otro cabo, mano sobre mano, y ya había largado demasiado cabo para fondear tan cerca de la costa. Fondeaban sobre el punto exacto que había mirado el viejo, y el cabo no se abría hacia afuera. Este bajaba a pique: el ancla tenía que estar muy abajo, al pie mismo de la ladera.
+Estaba amarrada por la popa a la roca, con un cabo corto. En la proa, un hombre largaba otro cabo, mano sobre mano, y ya había largado demasiado cabo para fondear tan cerca de la costa. Fondeaban frente al tramo de ladera que había mirado el viejo, y el cabo no se abría hacia afuera. Este bajaba a pique: el ancla tenía que estar muy abajo, al pie mismo de la ladera.
 
 En la borda se sentaron dos hombres de negro, con capucha y tanques. Se dejaron caer de espaldas y el agua gris los borró.
 

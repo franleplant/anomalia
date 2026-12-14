@@ -20,7 +20,7 @@ Por debajo de todo hay otra cosa, que no es una imagen. Un instante, en la palma
 
 Lo primero que volvió fue su mano, chica y helada, sobre la mesa de metal. Tenía sobre los hombros una campera que no era suya, y la lapicera seguía en la misma letra. Pedro, contra la pared, le alcanzó el cronómetro.
 
-En la cocina hizo la única cuenta posible. A cada cosa le dio el tiempo que había tardado en verse, contando largo, y del péndulo al fósforo no llegó a una hora. El cronómetro había dicho casi tres. Las dos horas que faltaban no estaban en ninguna imagen. Escribió lo que había visto, y a nada le pudo poner una cifra.
+En la cocina hizo la única cuenta posible. A cada cosa le dio el tiempo que había tardado en verse, contando largo, y del péndulo al fósforo no llegó a una hora. El cronómetro había dicho casi tres. La cuenta dejaba casi dos horas sin asignar. Escribió lo que había visto, y a nada le pudo poner una cifra.
 
 > Péndulo de bronce detenido en la mitad del arco, inclinado. No lo sostiene nadie. Cuarto frío: el aliento hace vapor.
 

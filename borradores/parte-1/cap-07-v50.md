@@ -230,7 +230,7 @@ Ella miró el cronómetro y después la hora de la pantalla.
 
 Lucía anotó «astilla, al tacto: tibia» y apoyó la punta de un termómetro en la lámina.
 
-—En el 53 esta piedra se llamaba H-9 y estaba tibia. Ahora no. Lo que queda de ella está como la sala. La astilla de su padre, no. Esta mañana vienen por una piedra fría. La viva se va con usted.
+—En el 53 esta piedra se llamaba H-9 y estaba tibia. Ahora no. Lo que queda de ella está como la sala. La astilla de su padre, no. Esta mañana vienen por una piedra fría. La tibia se va con usted.
 
 Pedro prendió la lámpara.
 

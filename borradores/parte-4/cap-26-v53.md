@@ -8,7 +8,7 @@ En la mesada escurrían dos tazas y la tetera, lavadas. En el estudio, la estufa
 
 La estufa armada, la pila al lado, la caja en el escritorio. Lucía lo leyó antes de tocar nada: lo que comprometía a Kreimer iba al fuego, y lo demás volvía a la Marina.
 
-Lo de la caja era poco. Una foja escrita a máquina, la 6, amarilla en los dobleces: la declaración de un tal Dalldorf, tomada en Mar del Plata en julio de 1945 por un intérprete sin nombre. Había bajado carga en la costa sur, de noche, y un bote había quedado en tierra; qué carga, dijo que no sabía. Debajo, copias carbónicas en papel cebolla que terminaban todas igual, a la derecha, en mayúsculas: MARINO.
+Lo de la caja era poco. Una foja escrita a máquina, la 6, amarilla en los dobleces: la declaración de un tal Dalldorf, hecha en Mar del Plata en julio de 1945 por medio de un intérprete sin nombre. Había bajado carga en la costa sur, de noche, y un bote había quedado en tierra; qué carga, dijo que no sabía. Debajo, copias carbónicas en papel cebolla que terminaban todas igual, a la derecha, en mayúsculas: MARINO.
 
 Lo del fuego era su propia vida. Arriba de la pila estaban los cuadernos de su padre, con la letra apretada y una hora al principio de cada renglón: los que en mayo se habían llevado del garaje de su madre. Quién había entrado al garaje, eso los cuadernos no lo decían.
 
